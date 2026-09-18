@@ -28,7 +28,8 @@
     "reading_depth": [
       "abstract",
       "full_text_partial",
-      "repository_readme"
+      "repository_readme",
+      "implementation_static_partial"
     ],
     "task": "spot prediction benchmark",
     "input": "H&E patches; context depends on model",
@@ -36,30 +37,40 @@
     "training_extra": "paired ST; encoder varies for architectural exceptions",
     "inference_extra": "model-specific reference and gene/organ metadata require audit",
     "data": "Visium and Xenium pooled pseudo-spots; multiple cancer sources; source-patient mapping not independently verified",
-    "patient_split": "authors describe patient folds except inherited HEST folds; exact mapping not audited",
+    "patient_split": "split_data uses GroupKFold if case_id present, otherwise KFold; existing fold columns retained. case_id provenance not audited. BaseDataModule/STDataset selected path reuses phase=test dataset.ids in fit-validation and testing.",
     "pretraining_overlap": "not_audited",
-    "preprocessing": "HMHVG over all slides; see root_audit.md",
+    "preprocessing": "Current default preparation selects HMHVG over all ids.csv samples before fold creation; caller may supply prespecified panel. External ref_data_dir can reuse training panel. See B02 conditional audit.",
     "metrics_unit": "gene correlations within slide; average slide/fold; fold SD",
     "fairness": "partial encoder unification and documented architecture changes; see root_audit.md",
-    "code": "https://github.com/NEXGEM/STP-Bench",
+    "code": "https://github.com/NEXGEM/STP-Bench/tree/dd476415a2dd86800ea27ab02d5b6ff88a37d178",
     "weights": "not_audited",
     "license": "not_audited",
     "independent_reproduction": "none by this project",
     "author_claims": "unified encoder changes rankings",
-    "evidence": "D1; Methods HMHVG, training/evaluation and deconvolution inspected",
-    "limitations": "preprint; actual code/configs not reproduced; low-performing deconvolution samples excluded from aggregate",
+    "evidence": "D1 primary article and static partial implementation audit; no source execution or quantitative bias estimate. Multi-checkpoint test-score selection is conditional, not universal.",
+    "limitations": "Read commit is after arXiv v1; actual paper configs/results-to-commit mapping unknown. Predefined panels, custom datasets, loader policies, single-checkpoint and independent external routes can differ.",
     "unknowns": [
-      "patient independence source audit",
-      "pretraining contamination",
-      "nested epoch selection",
-      "code license"
+      "Patient/source provenance of case_id",
+      "Model-specific datamodule/loader policy and actual configuration",
+      "Pretraining contamination",
+      "Paper-result-to-code/checkpoint mapping and bias magnitude",
+      "Full code license review"
     ],
     "sources": [
       "https://arxiv.org/html/2609.05956v1",
-      "https://github.com/NEXGEM/STP-Bench"
+      "https://github.com/NEXGEM/STP-Bench",
+      "https://github.com/NEXGEM/STP-Bench/blob/dd476415a2dd86800ea27ab02d5b6ff88a37d178/src/core/base_datamodule.py"
     ],
     "study_id": "STP_BENCH_2026",
-    "title": "STP-BENCH: A Unified Systematic Benchmark for Virtual Spatial Transcriptomics from Histopathology Images"
+    "title": "STP-BENCH: A Unified Systematic Benchmark for Virtual Spatial Transcriptomics from Histopathology Images",
+    "audit_updates": [
+      {
+        "batch": "B02",
+        "date": "2026-09-18",
+        "audit_file": "literature/b02_benchmarks.md",
+        "status": "static_conditional_paths_only"
+      }
+    ]
   },
   {
     "authors": [
@@ -268,13 +279,15 @@
     ],
     "reading_depth": [
       "abstract",
-      "full_text_partial"
+      "full_text_partial",
+      "metadata",
+      "implementation_static_partial"
     ],
     "task": "spot expression distribution prediction and separate cell-type classification",
     "input": "H&E patches",
     "output": "NB parameters; ensemble uncertainty; separate type classifier",
     "training_extra": "paired ST, image foundation models depending variant",
-    "inference_extra": "H&E model input; preprocessing contract remains to audit",
+    "inference_extra": "Read image-tile regression interface uses no target RNA; full preprocessing/ensemble/deployment pipeline still not audited.",
     "data": "multiple tissue/platform settings; author counts must not be equated to independent patients",
     "patient_split": "Results describe several held-out/LOOCV/external modes; patient-source mapping unresolved",
     "pretraining_overlap": "not_audited",
@@ -287,14 +300,45 @@
     "independent_reproduction": "none by this project",
     "author_claims": "NB distribution and ensemble quantify aleatoric/epistemic uncertainty",
     "evidence": "D1 Results prediction uncertainty; Methods uncertainty decomposition; Code availability",
-    "limitations": "uncertainty decomposition is not itself patient-shift coverage guarantee; top-predictable genes differ from a prespecified endpoint",
+    "limitations": "NB and ensemble variance decomposition is distinct from finite-sample patient-shift coverage; supplementary PDF not read; clinical endpoint nested validation does not establish spot expression interval coverage.",
     "unknowns": [
-      "source-patient mapping",
-      "pretraining overlap",
-      "supplementary material and actual code audit"
+      "Source-patient mapping",
+      "Pretraining overlap",
+      "Ensemble/preprocessing call chain and full supplements",
+      "Independent scientific reproduction"
     ],
     "sources": [
-      "https://www.nature.com/articles/s41467-026-68487-0?error=cookies_not_supported"
+      "https://www.nature.com/articles/s41467-026-68487-0?error=cookies_not_supported",
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12917206/fullTextXML",
+        "locations": [
+          "Par61",
+          "Par67-Par68",
+          "Par14",
+          "Par20",
+          "Par94"
+        ]
+      },
+      {
+        "repo": "BiomedicalMachineLearning/STimage",
+        "commit": "5a9696c3568a4f2728c96ed978bd60780eb437ec",
+        "path": "stimage/_model.py",
+        "lines": [
+          [
+            36,
+            77
+          ],
+          [
+            80,
+            114
+          ],
+          [
+            184,
+            249
+          ]
+        ],
+        "url": "https://github.com/BiomedicalMachineLearning/STimage/blob/5a9696c3568a4f2728c96ed978bd60780eb437ec/stimage/_model.py"
+      }
     ],
     "study_id": "STIMAGE_TAN_2026",
     "title": "Robust and interpretable prediction of gene markers and cell types from spatial transcriptomics data.",
@@ -302,6 +346,66 @@
       {
         "doi": "10.1101/2023.05.14.540710",
         "relation": "possible earlier STimage version; lineage changes not compared"
+      }
+    ],
+    "audit_updates": [
+      {
+        "study_id": "STIMAGE_TAN_2026",
+        "identifiers": {
+          "doi": "10.1038/s41467-026-68487-0",
+          "pmcid": "PMC12917206"
+        },
+        "reading_depth": [
+          "metadata",
+          "abstract",
+          "full_text_partial",
+          "implementation_static_partial"
+        ],
+        "estimand": "Per-gene H&E-conditioned NB count distribution; model ensemble variance decomposition; separate cell classification entropy.",
+        "training": "paired images/ST; image encoder variants; ensembles varied by random seed/model",
+        "calibration": "No independent conformal calibration protocol established in the selected Methods; supplemental analyses remain unread.",
+        "deployment": "Inspected CNN_NB_multiple_genes interface consumes image tile only. Full preprocessing/prediction contract not audited.",
+        "guarantee": "NB likelihood and total-variance decomposition are modeling statements, not distribution-free finite-sample patient-shift coverage guarantees.",
+        "cross_patient_evidence": "Reported external prediction/OOD and downstream clinical evaluations; they do not directly establish calibrated spot/gene coverage.",
+        "source_anchors": [
+          {
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12917206/fullTextXML",
+            "locations": [
+              "Par61",
+              "Par67-Par68",
+              "Par14",
+              "Par20",
+              "Par94"
+            ]
+          },
+          {
+            "repo": "BiomedicalMachineLearning/STimage",
+            "commit": "5a9696c3568a4f2728c96ed978bd60780eb437ec",
+            "path": "stimage/_model.py",
+            "lines": [
+              [
+                36,
+                77
+              ],
+              [
+                80,
+                114
+              ],
+              [
+                184,
+                249
+              ]
+            ]
+          }
+        ],
+        "limitations": [
+          "72,227,480-byte main supplement not downloaded due budget",
+          "ensemble/prediction code and paper-run commit not yet mapped",
+          "No independent reproduction or formal theorem validation"
+        ],
+        "batch": "B02",
+        "date": "2026-09-18",
+        "audit_file": "literature/b02_uncertainty.md"
       }
     ]
   }

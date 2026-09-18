@@ -2,9 +2,9 @@
   "date": "2026-09-18",
   "cutoff": "2026-09-18",
   "status": "initial_open_not_saturated",
-  "curated_extraction_observations": 48,
-  "curated_study_groups": 48,
-  "curated_records_with_2026_year": 30,
+  "curated_extraction_observations": 53,
+  "curated_study_groups": 53,
+  "curated_records_with_2026_year": 35,
   "temporal_conflicts": [
     "genst_wood"
   ],
@@ -19,12 +19,17 @@
   "inputs": [
     {
       "path": "literature/extractions/2026.json",
-      "sha256": "0dc8d7c6905fc4eecd3f24f098272cb217db4cb6551364c81c83d55a2778549f",
+      "sha256": "0dd79281d4493b93115dde83a7aa916390bfb14c2047ed08223c6076e61448f0",
       "records": 25
     },
     {
+      "path": "literature/extractions/conferences_b02.json",
+      "sha256": "7aa59fe22eaa859cd5aaff265ca2272083511d368c16892b32be334525c9c2b2",
+      "records": 5
+    },
+    {
       "path": "literature/extractions/foundations.json",
-      "sha256": "4392906fe38495498872ad83c5fb5cb7ae00bb53555a056b108b324037d87379",
+      "sha256": "3fbc4f2523f38b9ee2c51ba06a1d48bde2521e2e632ac153aa4e6b7172b84f5c",
       "records": 14
     },
     {
@@ -34,7 +39,7 @@
     },
     {
       "path": "literature/extractions/root.json",
-      "sha256": "b0382f585b384a401f44815a569544171e92f70c52d90271adfe1d3bca4653bb",
+      "sha256": "3eef49bc0de9fb02ae777091f2a0edaaba2874134ae9965cf8610e382f97df7f",
       "records": 5
     }
   ]

@@ -1,0 +1,394 @@
+[
+  {
+    "authors": [
+      "Taejin Jeong",
+      "Joohyeok Kim",
+      "Jinyeong Kim",
+      "Chanyoung Kim",
+      "Seong Jae Hwang"
+    ],
+    "year": 2026,
+    "identifiers": {
+      "cvf": "Jeong_FEAST_CVPR_2026"
+    },
+    "versions": [
+      {
+        "id": "CVPR2026 pp26793-26802",
+        "date": "2026-06",
+        "status": "official_proceedings_metadata_indexed_direct_page_blocked",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_FEAST_Fully_Connected_Expressive_Attention_for_Spatial_Transcriptomics_CVPR_2026_paper.html"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "discovery_only"
+    ],
+    "task": "histology_to_spatial_expression_candidate",
+    "input": "histology (indexed official abstract; direct reading pending)",
+    "output": "spatial expression candidate",
+    "training_extra": "unknown",
+    "inference_extra": "unknown",
+    "data": "unknown",
+    "patient_split": "unknown",
+    "pretraining_overlap": "unknown",
+    "preprocessing": "unknown",
+    "metrics_unit": "unknown",
+    "fairness": "unknown",
+    "code": "reported_url_unverified: https://github.com/starforTJ/FEAST",
+    "weights": "unknown",
+    "license": "unknown",
+    "independent_reproduction": "not_performed",
+    "author_claims": "not_extracted_from_search_snippets",
+    "evidence": [
+      {
+        "location": "CVF indexed metadata/BibTeX; B02-C-Q04 batch",
+        "kind": "discovery_metadata",
+        "summary": "CVPR 2026 title/authors/pages located; direct HTML 403, no scientific extraction"
+      }
+    ],
+    "limitations": "尚未读取论文正文/补充/实现；不得抽取性能结论",
+    "unknowns": [
+      "data/source_patient mapping",
+      "split and preprocessing",
+      "pretraining overlap",
+      "inference information",
+      "full text",
+      "code version/license"
+    ],
+    "sources": [
+      {
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_FEAST_Fully_Connected_Expressive_Attention_for_Spatial_Transcriptomics_CVPR_2026_paper.html",
+        "access": "indexed_official_metadata; direct_403"
+      }
+    ],
+    "date_audited": "2026-09-18",
+    "registry_action": "propose_new_study_registration",
+    "already_registered_study": false,
+    "novel_method_claim": "not_assessed",
+    "study_id": "FEAST_CVPR_2026",
+    "title": "FEAST: Fully Connected Expressive Attention for Spatial Transcriptomics",
+    "audit_updates": [
+      {
+        "batch": "B02",
+        "date": "2026-09-18",
+        "source": "literature/b02_conferences.md",
+        "scope": "Official indexed metadata only; direct full text inaccessible. Not a verified methods extraction."
+      }
+    ]
+  },
+  {
+    "authors": [
+      "Ruikun Zhang",
+      "Yan Yang",
+      "Liyuan Pan"
+    ],
+    "year": 2026,
+    "identifiers": {
+      "cvf": "Zhang_From_Spots_to_Pixels_CVPR_2026"
+    },
+    "versions": [
+      {
+        "id": "CVPR2026 pp19791-19800",
+        "date": "2026-06",
+        "status": "official_proceedings_metadata_indexed_direct_page_blocked",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_From_Spots_to_Pixels_Dense_Spatial_Gene_Expression_Prediction_from_CVPR_2026_paper.html"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "discovery_only"
+    ],
+    "task": "dense_expression_prediction_candidate; aggregation/scale contract unknown",
+    "input": "histology images (title)",
+    "output": "dense spatial gene expression (title)",
+    "training_extra": "unknown",
+    "inference_extra": "unknown",
+    "data": "unknown",
+    "patient_split": "unknown",
+    "pretraining_overlap": "unknown",
+    "preprocessing": "unknown",
+    "metrics_unit": "unknown",
+    "fairness": "unknown",
+    "code": "reported_url_unverified: https://github.com/wangzrk/From-Spots-to-Pixels",
+    "weights": "unknown",
+    "license": "unknown",
+    "independent_reproduction": "not_performed",
+    "author_claims": "not_extracted_from_search_snippets",
+    "evidence": [
+      {
+        "location": "CVF indexed metadata/BibTeX; B02-C-Q04 batch",
+        "kind": "discovery_metadata",
+        "summary": "CVPR 2026 metadata located; task-specific estimation scale requires full text"
+      }
+    ],
+    "limitations": "尚未读取论文正文/补充/实现；不得抽取性能结论",
+    "unknowns": [
+      "data/source_patient mapping",
+      "split and preprocessing",
+      "pretraining overlap",
+      "inference information",
+      "full text",
+      "code version/license"
+    ],
+    "sources": [
+      {
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_From_Spots_to_Pixels_Dense_Spatial_Gene_Expression_Prediction_from_CVPR_2026_paper.html",
+        "access": "indexed_official_metadata; direct_403"
+      }
+    ],
+    "date_audited": "2026-09-18",
+    "registry_action": "propose_new_study_registration",
+    "already_registered_study": false,
+    "novel_method_claim": "not_assessed",
+    "study_id": "PIXNET_CVPR_2026",
+    "title": "From Spots to Pixels: Dense Spatial Gene Expression Prediction from Histology Images",
+    "audit_updates": [
+      {
+        "batch": "B02",
+        "date": "2026-09-18",
+        "source": "literature/b02_conferences.md",
+        "scope": "Official indexed metadata only; direct full text inaccessible. Not a verified methods extraction."
+      }
+    ]
+  },
+  {
+    "authors": [
+      "Kazuya Nishimura",
+      "Ryoma Bise",
+      "Shinnosuke Matsuo",
+      "Haruka Hirose",
+      "Yasuhiro Kojima"
+    ],
+    "year": 2026,
+    "identifiers": {
+      "cvf": "Nishimura_Cell_Type_Prototype_CVPR_2026"
+    },
+    "versions": [
+      {
+        "id": "CVPR2026 pp19801-19811",
+        "date": "2026-06",
+        "status": "official_proceedings_metadata_indexed_direct_page_blocked",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Nishimura_Cell-Type_Prototype-Informed_Neural_Network_for_Gene_Expression_Estimation_from_Pathology_CVPR_2026_paper.html"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "discovery_only"
+    ],
+    "task": "image_expression_estimation_candidate; spot/slide conditions pending",
+    "input": "pathology images (title)",
+    "output": "gene expression (title)",
+    "training_extra": "cell-type prototype source unknown",
+    "inference_extra": "unknown",
+    "data": "unknown",
+    "patient_split": "unknown",
+    "pretraining_overlap": "unknown",
+    "preprocessing": "unknown",
+    "metrics_unit": "unknown",
+    "fairness": "unknown",
+    "code": "reported_url_unverified: https://github.com/naivete5656/CPNN",
+    "weights": "unknown",
+    "license": "unknown",
+    "independent_reproduction": "not_performed",
+    "author_claims": "not_extracted_from_search_snippets",
+    "evidence": [
+      {
+        "location": "CVF indexed metadata/BibTeX; B02-C-Q04 batch",
+        "kind": "discovery_metadata",
+        "summary": "Potential competitor for composition/reference assumptions; mechanism and independence not audited"
+      }
+    ],
+    "limitations": "尚未读取论文正文/补充/实现；不得抽取性能结论",
+    "unknowns": [
+      "data/source_patient mapping",
+      "split and preprocessing",
+      "pretraining overlap",
+      "inference information",
+      "full text",
+      "code version/license"
+    ],
+    "sources": [
+      {
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Nishimura_Cell-Type_Prototype-Informed_Neural_Network_for_Gene_Expression_Estimation_from_Pathology_CVPR_2026_paper.html",
+        "access": "indexed_official_metadata; direct_403"
+      }
+    ],
+    "date_audited": "2026-09-18",
+    "registry_action": "propose_new_study_registration",
+    "already_registered_study": false,
+    "novel_method_claim": "not_assessed",
+    "study_id": "CPNN_CVPR_2026",
+    "title": "Cell-Type Prototype-Informed Neural Network for Gene Expression Estimation from Pathology Images",
+    "audit_updates": [
+      {
+        "batch": "B02",
+        "date": "2026-09-18",
+        "source": "literature/b02_conferences.md",
+        "scope": "Official indexed metadata only; direct full text inaccessible. Not a verified methods extraction."
+      }
+    ]
+  },
+  {
+    "authors": [
+      "Donghai Fang",
+      "Yongheng Li",
+      "Zhen Wang",
+      "Yuansong Zeng",
+      "Wenwen Min"
+    ],
+    "year": 2026,
+    "identifiers": {
+      "cvf": "Fang_Adapting_Pretrained_SingleCell_CVPR_2026"
+    },
+    "versions": [
+      {
+        "id": "CVPR2026 pp5720-5729",
+        "date": "2026-06",
+        "status": "official_proceedings_metadata_indexed_direct_page_blocked",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Fang_Adapting_a_Pre-trained_Single-Cell_Foundation_Model_to_Spatial_Gene_Expression_CVPR_2026_paper.html"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "discovery_only"
+    ],
+    "task": "conditional_spatial_expression_generation_candidate",
+    "input": "histology images (title)",
+    "output": "spatial gene expression (title)",
+    "training_extra": "pretrained single-cell foundation model (title); training corpus/overlap unknown",
+    "inference_extra": "unknown",
+    "data": "unknown",
+    "patient_split": "unknown",
+    "pretraining_overlap": "unknown",
+    "preprocessing": "unknown",
+    "metrics_unit": "unknown",
+    "fairness": "unknown",
+    "code": "unknown",
+    "weights": "unknown",
+    "license": "unknown",
+    "independent_reproduction": "not_performed",
+    "author_claims": "not_extracted_from_search_snippets",
+    "evidence": [
+      {
+        "location": "CVF indexed metadata/BibTeX; B02-C-Q04 batch",
+        "kind": "discovery_metadata",
+        "summary": "Direct target-task theory-transfer competitor located; no claim of mechanism validity or performance extracted"
+      }
+    ],
+    "limitations": "尚未读取论文正文/补充/实现；不得抽取性能结论",
+    "unknowns": [
+      "data/source_patient mapping",
+      "split and preprocessing",
+      "pretraining overlap",
+      "inference information",
+      "full text",
+      "code version/license"
+    ],
+    "sources": [
+      {
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Fang_Adapting_a_Pre-trained_Single-Cell_Foundation_Model_to_Spatial_Gene_Expression_CVPR_2026_paper.html",
+        "access": "indexed_official_metadata; direct_403"
+      }
+    ],
+    "date_audited": "2026-09-18",
+    "registry_action": "propose_new_study_registration",
+    "already_registered_study": false,
+    "novel_method_claim": "not_assessed",
+    "study_id": "SCFM_ADAPTATION_CVPR_2026",
+    "title": "Adapting a Pre-trained Single-Cell Foundation Model to Spatial Gene Expression Generation from Histology Images",
+    "audit_updates": [
+      {
+        "batch": "B02",
+        "date": "2026-09-18",
+        "source": "literature/b02_conferences.md",
+        "scope": "Official indexed metadata only; direct full text inaccessible. Not a verified methods extraction."
+      }
+    ]
+  },
+  {
+    "authors": [
+      "Arbel Hizmi",
+      "Artemii Bakulin",
+      "Shai Bagon",
+      "Nir Yosef"
+    ],
+    "year": 2026,
+    "identifiers": {
+      "cvf": "Hizmi_CrossModal_Distillation_CVPRW_CVMI_2026"
+    },
+    "versions": [
+      {
+        "id": "CVPR Workshops 2026 pp6505-6514",
+        "date": "2026",
+        "status": "official_workshop_metadata_indexed_not_directly_opened",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026W/CVMI/html/Hizmi_Cross-Modal_Knowledge_Distillation_from_Spatial_Transcriptomics_to_Histology_CVPRW_2026_paper.html"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "discovery_only"
+    ],
+    "task": "adjacent_histology_niche_distillation_candidate; not assumed gene-expression prediction",
+    "input": "histology candidate",
+    "output": "unknown; indexed abstract suggests niche structure, requires full-text verification",
+    "training_extra": "unknown",
+    "inference_extra": "unknown",
+    "data": "unknown",
+    "patient_split": "unknown",
+    "pretraining_overlap": "unknown",
+    "preprocessing": "unknown",
+    "metrics_unit": "unknown",
+    "fairness": "unknown",
+    "code": "unknown",
+    "weights": "unknown",
+    "license": "unknown",
+    "independent_reproduction": "not_performed",
+    "author_claims": "not_extracted_from_search_snippets",
+    "evidence": [
+      {
+        "location": "CVF workshop indexed metadata; B02-C-Q04 batch; local screening queue",
+        "kind": "discovery_metadata",
+        "summary": "Already present as two title-only metadata records; not in curated studies. Do not count as wholly new discovery or duplicate independent evidence"
+      }
+    ],
+    "limitations": "尚未读取论文正文/补充/实现；不得抽取性能结论",
+    "unknowns": [
+      "data/source_patient mapping",
+      "split and preprocessing",
+      "pretraining overlap",
+      "inference information",
+      "full text",
+      "code version/license"
+    ],
+    "sources": [
+      {
+        "url": "https://openaccess.thecvf.com/content/CVPR2026W/CVMI/html/Hizmi_Cross-Modal_Knowledge_Distillation_from_Spatial_Transcriptomics_to_Histology_CVPRW_2026_paper.html",
+        "access": "indexed_official_metadata_only"
+      }
+    ],
+    "date_audited": "2026-09-18",
+    "registry_action": "propose_new_study_registration",
+    "already_registered_study": false,
+    "novel_method_claim": "not_assessed",
+    "study_id": "CROSS_MODAL_DISTILLATION_CVPRW_2026",
+    "title": "Cross-Modal Knowledge Distillation from Spatial Transcriptomics to Histology",
+    "related_records": [
+      {
+        "record_id": "META0357",
+        "relation": "same_title; authors/version not confirmed in this pass"
+      },
+      {
+        "record_id": "META0360",
+        "relation": "same_title; arxiv2604.09076 version relation pending"
+      }
+    ],
+    "audit_updates": [
+      {
+        "batch": "B02",
+        "date": "2026-09-18",
+        "source": "literature/b02_conferences.md",
+        "scope": "Official indexed metadata only; direct full text inaccessible. Not a verified methods extraction."
+      }
+    ]
+  }
+]

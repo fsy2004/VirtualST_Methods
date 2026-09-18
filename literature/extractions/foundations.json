@@ -559,7 +559,8 @@
     "reading_depth": [
       "metadata",
       "abstract",
-      "full_text_partial"
+      "full_text_partial",
+      "implementation_static_partial"
     ],
     "task": "Benchmark: spot prediction, transfer and pseudobulk clinical utility",
     "input": "not_audited",
@@ -569,10 +570,10 @@
     "data": "11 methods; five SRT datasets; TCGA-BRCA. Source-patient map not independently audited.",
     "patient_split": "HER2+/cSCC grouped patient four-fold; kidney within-one-slide quadrants; Methods states default best test-performing fold.",
     "pretraining_overlap": "not_audited",
-    "preprocessing": "All-section HVG/filter selection; HSG rule uses training and test sparsity.",
+    "preprocessing": "Paper describes all-section HVG/HSG subset selection; inspected Rmd derives HVG analysis subsets from whole processed tables. Training target-panel code not thereby established.",
     "metrics_unit": "28 metrics; hierarchy differs by endpoint.",
     "fairness": "BLEEP excluded for execution difficulty at study time; DeepPT adapted; differing transforms/patch sizes retained.",
-    "code": "https://github.com/SydneyBioX/HEtoSGEBench (paper-reported)",
+    "code": "https://github.com/SydneyBioX/HEtoSGEBench/tree/4706dc8e8e8b7cb2387eb32929d8b79d289deac3",
     "weights": "not_audited",
     "license": "Apache-2.0 for code per Code availability; source-specific data terms uninspected.",
     "independent_reproduction": "not_performed_by_this_project",
@@ -593,7 +594,8 @@
     ],
     "limitations": [
       "Contests include only methods considered up to January 2024.",
-      "Benchmark is useful failure evidence, not unbiased 2026 ranking."
+      "Benchmark is useful failure evidence, not unbiased 2026 ranking.",
+      "Paper default test-based fold choice has a TCGA validation-based exception. Rmd can aggregate multiple input folds; upstream RDS contents/selection unknown. Do not generalize default rule to every figure."
     ],
     "unknowns": [
       "Implementation, supplement, patient/source provenance and pretraining overlap not independently audited."
@@ -603,10 +605,23 @@
         "url": "https://www.nature.com/articles/s41467-025-56618-y",
         "location": "Results; Methods: selection criteria, datasets, Gene expression prediction; Code availability",
         "accessed": "2026-09-18"
+      },
+      {
+        "url": "https://github.com/SydneyBioX/HEtoSGEBench/blob/4706dc8e8e8b7cb2387eb32929d8b79d289deac3/benchmark%20pipeline/02-BenchmarkPredictedExprs.Rmd",
+        "location": "L89-116,168-182,394-411",
+        "accessed": "2026-09-18"
       }
     ],
     "study_id": "HETOSGEBENCH_WANG_2025",
-    "title": "Benchmarking the translational potential of spatial gene expression prediction from histology"
+    "title": "Benchmarking the translational potential of spatial gene expression prediction from histology",
+    "audit_updates": [
+      {
+        "batch": "B02",
+        "date": "2026-09-18",
+        "audit_file": "literature/b02_benchmarks.md",
+        "status": "paper_and_aggregation_paths_not_fully_reconciled"
+      }
+    ]
   },
   {
     "authors": [

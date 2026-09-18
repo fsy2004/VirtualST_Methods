@@ -15,3 +15,7 @@
 
 - [STimage 正式版](https://www.nature.com/articles/s41467-026-68487-0?error=cookies_not_supported) 的原站发表日为 **2026-01-16**。Results “Prediction uncertainty can be quantified for each gene” 与 Methods 的NB/ensemble分解表明其已估计数据与模型不确定性；这不自动等于患者迁移下的区间覆盖保证。Code availability 声明 BSD 3-Clause；实际仓库版本未核验。已补入STimage独立条目，与同名资源/工具分开。原文也承认Hist2ST的分布建模，不采纳“此前全部工具仅点预测”的笼统说法。
 - [2026 DeepHis2Exp assessment](https://doi.org/10.1093/bioadv/vbag202) 的公开XML已取得，局部读§3.2、4.1、4.2：报告若干跨来源技术变化下性能下降；部分HVG从all samples选择，ID按sample留一。它增加作者层面的对照证据，但来源患者映射及与既有benchmark数据重叠未核实，仍为D1，不能升级独立复现等级。
+
+## B02后续限定
+
+2025基准的“默认测试选最佳折”来自Methods原文；本批同时确认TCGA段落描述按验证表现选fold，而公开Rmd可对输入中的多个fold求均值，上游RDS内容未知。现应表述为各任务的文稿与汇总路径尚未闭合，不能直接说所有结果都只来自最佳一折。STP-Bench当前固定源码有可核查的信息边界条件路径，但版本晚于v1论文且没有结果对应配置；详见b02_benchmarks.md。首版观察保留，当前主张强度按这次限定使用。

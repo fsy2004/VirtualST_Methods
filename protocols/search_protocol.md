@@ -27,6 +27,8 @@
 
 缺失字段写 unknown/not_audited/not_applicable，不能用空白暗示已确认。阅读深度：metadata、abstract、full_text_partial、full_text、supplement、implementation；可多项并列，不因页面可访问而称全文已审计。
 
+静态源码局部审查单列implementation_static_partial，扩展图/补充说明单列supplement_caption_partial；二者不能解释为已经运行实现或完整读取补充。历史读取受阻被新渠道解决时，更新当前限制并保留有日期的审计差量。
+
 去重先标识精确匹配，再标题/作者人工核对；研究族与版本数分开。相关但不确定同族只连 possible_same_study 边，不静默合并。正式版和预印本重要结果差异单列。
 
 缺陷证据等级：D0 搜索线索；D1 作者报告/原文观察但未独立核实；D2 多项独立研究报告（需查来源独立性）；D3 本项目在审计数据上独立重现。论文未报告、理论风险、可重现失败分栏。

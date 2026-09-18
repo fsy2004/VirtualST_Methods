@@ -1,0 +1,69 @@
+{
+  "batch": "B02",
+  "date": "2026-09-18",
+  "started_at_utc": "2026-09-18T14:21:07+00:00",
+  "audit_checked_at_utc": "2026-09-18T14:43:46.607240+00:00",
+  "status": "evidence_audit_complete_with_declared_gaps; literature_search_still_open",
+  "budget": {
+    "time_window_minutes": 45,
+    "keyword_limit_after_recorded_reallocation": 16,
+    "direct_read_limit_after_recorded_reallocation": 52,
+    "request_total_limit": 68,
+    "keyword_used": 11,
+    "direct_reads_used": 52,
+    "operations_used": 63,
+    "additional_cache_limit_bytes": 83886080,
+    "project_work_limit_bytes": 262144000
+  },
+  "counts": {
+    "registry_records": 53,
+    "full_text_partial_records": 18,
+    "implementation_static_partial_records": 4,
+    "new_discovery_metadata_records": 5,
+    "updated_existing_studies": 5,
+    "data_source_candidates": 2,
+    "unchanged_title_screen_records": 475
+  },
+  "verification": {
+    "metadata_behavior_tests_passed": 8,
+    "legacy_file_hashes_checked": 28,
+    "historic_core_hashes_checked": 3,
+    "registry_schema_checked": 53,
+    "title_identity_checked": 475,
+    "total_search_logs_checked": 205,
+    "independent_static_review_changes_adopted": 3,
+    "data_declared_byte_sums_checked": true
+  },
+  "scientific_execution": {
+    "third_party_models_run": false,
+    "third_party_code_executed": false,
+    "real_data_downloaded": false,
+    "training_runs": 0,
+    "novel_method_selected": false,
+    "A1_A3_status": "frozen"
+  },
+  "logs": {
+    "search_b02_benchmarks.jsonl": {
+      "records": 16,
+      "sha256": "830f10312b3938ea757f24e861b809d46e686fde948bd0fe6e07c7a8361172a1"
+    },
+    "search_b02_conferences.jsonl": {
+      "records": 20,
+      "sha256": "f7ea5056c84091aa48f82818b303afd81da204dd996acc33833d352c1f18b145"
+    },
+    "search_b02_data.jsonl": {
+      "records": 15,
+      "sha256": "ac817bdcdabaa311c0d1ec074587aa6e0641d00caa25db01a79ff99a98e4a6c8"
+    },
+    "search_b02_uncertainty.jsonl": {
+      "records": 12,
+      "sha256": "c2e29d2109d35038a3516ef97d8fa363eff1ad146a641e7c4c1e2695810d92f4"
+    }
+  },
+  "limitations": [
+    "No complete source coverage or citation/lineage freeze",
+    "New conference methods remain indexed metadata only",
+    "Counterexample is analytic code/formula behavior, not real-data performance",
+    "Patient-source cross-resource identity, actual benchmark run configs and theorem applicability remain incomplete"
+  ]
+}

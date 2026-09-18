@@ -309,7 +309,8 @@
     "year": 2026,
     "identifiers": {
       "doi": "10.64898/2026.03.01.708850",
-      "pmid": "41847009"
+      "pmid": "41847009",
+      "pmcid": "PMC12991153"
     },
     "versions": [
       {
@@ -323,13 +324,16 @@
       "metadata",
       "discovery_only",
       "official_readme",
-      "abstract"
+      "abstract",
+      "full_text_partial",
+      "implementation_static_partial",
+      "supplement_caption_partial"
     ],
     "task": "model_agnostic_multiscale_confidence",
     "input": "H&E plus calibration resources; ROI expression/cell type files described in README",
-    "output": "multiscale confidence for genes/metagenes/cell types/classes",
-    "training_extra": "calibration expression and labels; histology clustering; README uses UNI/HistoSweep",
-    "inference_extra": "ROI expression/cell-type calibration dependency documented; exact out-of-sample deployment contract not_audited",
+    "output": "Per-gene/metagene/type threshold-exceedance conformal tests, cluster-wise BH and transformed confidence score; not an expression confidence interval.",
+    "training_extra": "Observed molecular calibration data from measured ROI/source samples; spatial surrogate cross-calibration.",
+    "inference_extra": "Two documented modes: target-sample measured ROI, or N1-source training/calibration with N2 RNA masked; N1/N2 image features jointly clustered after unpublished in-house batch correction. Test prediction quantiles may enter code tolerance; actual call flags unverified.",
     "data": "not_audited",
     "patient_split": "not_audited",
     "pretraining_overlap": "not_audited",
@@ -343,31 +347,74 @@
     "author_claims": "context-aware calibrated confidence and FDR control across spatial/biological scales",
     "evidence": [
       {
-        "location": "Abstract indexed at original bioRxiv URL",
-        "kind": "author_claim",
-        "summary": "claims multiscale confidence and FDR control; theorem assumptions not accessed"
-      },
-      {
-        "location": "README Input data; web HTML L197–248",
-        "kind": "official_implementation_documentation",
-        "summary": "requires expression/cell annotation files and ROI configuration before calibration"
+        "kind": "author_report_and_static_code",
+        "location": "Methods S14-S18/S22; conformal.py commit 1649fbd3f480ef7c5a09eb09ab10e247be104a0c",
+        "summary": "Cluster-conditional exchangeability is assumed; empirical N1-to-N2 example exists, with unpublished embedding correction. Source-level tied-score counterexample recorded separately, not a real-data replication."
       }
     ],
     "limitations": [
-      "full text access failed; FDR theorem and dependence assumptions not audited",
-      "cannot infer H&E-only zero-target-RNA deployment from model-agnostic wording"
+      "Whole theory and PDF formula correspondence not audited; XML accessible for selected Methods/Results.",
+      "One cross-patient example is not general shift guarantee; joint image adaptation and unpublished encoder correction constrain reproducibility.",
+      "Current p-value function with tied predictions has an analytic counterexample under stated construction; not demonstrated in author data."
     ],
     "unknowns": [
-      "patient/source identity mapping",
-      "independent reproduction",
-      "pretraining overlap",
-      "implementation/weight version and license unless stated",
-      "Indexed method/result details require primary full-text verification"
+      "Source patient mapping across resources",
+      "Actual function call flags and result-to-code-version mapping",
+      "PDF/MathML equation correspondence; applicability of cited FDR theorem to full pipeline",
+      "Pretraining overlap, full supplementary evidence, independent real-data reproduction"
     ],
     "sources": [
       "https://www.biorxiv.org/content/10.64898/2026.03.01.708850v1",
       "https://pubmed.ncbi.nlm.nih.gov/41847009/",
-      "https://github.com/kaitianjin/UTOPIA"
+      "https://github.com/kaitianjin/UTOPIA",
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12991153/fullTextXML",
+        "locations": [
+          "P39-P41",
+          "S14-S18",
+          "S22-S23"
+        ]
+      },
+      {
+        "repo": "kaitianjin/UTOPIA",
+        "commit": "1649fbd3f480ef7c5a09eb09ab10e247be104a0c",
+        "path": "UTOPIA/inference/conformal.py",
+        "lines": [
+          [
+            23,
+            39
+          ],
+          [
+            53,
+            63
+          ],
+          [
+            67,
+            97
+          ],
+          [
+            100,
+            138
+          ]
+        ],
+        "url": "https://github.com/kaitianjin/UTOPIA/blob/1649fbd3f480ef7c5a09eb09ab10e247be104a0c/UTOPIA/inference/conformal.py"
+      },
+      {
+        "repo": "kaitianjin/UTOPIA",
+        "commit": "1649fbd3f480ef7c5a09eb09ab10e247be104a0c",
+        "path": "UTOPIA/inference/fdr.py",
+        "lines": [
+          [
+            4,
+            10
+          ],
+          [
+            12,
+            49
+          ]
+        ],
+        "url": "https://github.com/kaitianjin/UTOPIA/blob/1649fbd3f480ef7c5a09eb09ab10e247be104a0c/UTOPIA/inference/fdr.py"
+      }
     ],
     "abstract_verification": {
       "source": "Europe PMC API abstract",
@@ -375,7 +422,120 @@
       "local_provenance": "work/metadata/API-EPMC-ALL.json",
       "verified_on": "2026-09-18"
     },
-    "discovery_boundary": "Search-indexed snippets/extracts are discovery leads only. Details beyond verified abstract/official README remain unverified; primary full text not read unless full_text_partial is listed."
+    "discovery_boundary": "Search-indexed snippets/extracts are discovery leads only. Details beyond verified abstract/official README remain unverified; primary full text not read unless full_text_partial is listed.",
+    "audit_updates": [
+      {
+        "study_id": "utopia_2026",
+        "identifiers": {
+          "doi": "10.64898/2026.03.01.708850",
+          "pmcid": "PMC12991153"
+        },
+        "reading_depth": [
+          "metadata",
+          "abstract",
+          "full_text_partial",
+          "implementation_static_partial",
+          "supplement_caption_partial"
+        ],
+        "supersedes": "Earlier primary full-text unavailable limitation; now selected Methods/Results obtained via Europe PMC XML.",
+        "estimand": "Threshold-exceedance tests for gene/metagene expression or cell-type count; cluster-wise conformal p-values plus BH; displayed confidence is transformed adjusted p-value.",
+        "deployment_modes": [
+          {
+            "mode": "within_sample_ROI_broadcast",
+            "training": "measured target-sample ROI RNA/types",
+            "calibration": "spatial block or FOV out-of-fold surrogate predictions",
+            "deployment": "unmeasured target region H&E/predictions"
+          },
+          {
+            "mode": "cross_individual_gastric_N1_to_N2",
+            "training": "N1 molecular data",
+            "calibration": "N1; N2 molecular data withheld per paper P39",
+            "deployment": "N1+N2 H&E joint clustering; unpublished in-house corrected embeddings (S22)"
+          }
+        ],
+        "guarantee": "Authors state FDR under calibration/test exchangeability; assume this within histology clusters. Applicability to dependent spatial cross-fitting, batch correction, and arbitrary patient shift not independently proved.",
+        "cross_patient_evidence": "One N1 to N2 normal gastric example from different individuals; empirical evidence, not universal shift guarantee.",
+        "source_anchors": [
+          {
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12991153/fullTextXML",
+            "locations": [
+              "P39-P41",
+              "S14-S18",
+              "S22-S23"
+            ]
+          },
+          {
+            "repo": "kaitianjin/UTOPIA",
+            "commit": "1649fbd3f480ef7c5a09eb09ab10e247be104a0c",
+            "path": "UTOPIA/inference/conformal.py",
+            "lines": [
+              [
+                23,
+                39
+              ],
+              [
+                53,
+                63
+              ],
+              [
+                67,
+                97
+              ],
+              [
+                100,
+                138
+              ]
+            ]
+          },
+          {
+            "repo": "kaitianjin/UTOPIA",
+            "commit": "1649fbd3f480ef7c5a09eb09ab10e247be104a0c",
+            "path": "UTOPIA/inference/fdr.py",
+            "lines": [
+              [
+                4,
+                10
+              ],
+              [
+                12,
+                49
+              ]
+            ]
+          }
+        ],
+        "issues_to_verify": [
+          {
+            "id": "B02-U-ISSUE1",
+            "kind": "paper_code_consistency_not_confirmed_fault",
+            "detail": "XML FD3 ranking orientation differs from negative-score tail count in code; PDF/MathML and original derivation must be compared."
+          },
+          {
+            "id": "B02-U-ISSUE2",
+            "kind": "static_control_flow_observation",
+            "detail": "min_calib_pts skip resides under verbose at conformal.py 120-126; actual callers/configurations and numerical consequences not examined."
+          },
+          {
+            "id": "B02-U-ISSUE3",
+            "kind": "assumption_mapping_unknown",
+            "detail": "Batch-effect tolerance helper defaults enabled and can use target prediction quantiles; whether used in paper runs and covered by cited guarantee not audited."
+          },
+          {
+            "id": "B02-U-ISSUE4",
+            "kind": "analytic_counterexample_not_executed",
+            "detail": "At one cluster with n=1000, all calib y=0, all calib/test predictions=0.5, null=0, tolerance=0, left insertion counts zero and p=1/1001 for every test. BH retains this p; q=0.05 rejects all true nulls, FDP=1. Default quantile correction gives zero in this example. This challenges the exact function with ties, not empirically the published dataset; requires primary review."
+          }
+        ],
+        "limitations": [
+          "Supplement PDF not downloaded/read; only captions in XML",
+          "No independent numerical reproduction",
+          "No patient-level broad shift coverage established by this audit",
+          "Target-domain image adaptation must be declared"
+        ],
+        "batch": "B02",
+        "date": "2026-09-18",
+        "audit_file": "literature/b02_uncertainty.md"
+      }
+    ]
   },
   {
     "study_id": "deepspotm_2026",
@@ -827,7 +987,8 @@
     ],
     "year": 2026,
     "identifiers": {
-      "pmlr": "v316/wood26a"
+      "pmlr": "v316/wood26a",
+      "possible_openreview": "LHVSSaCKL6"
     },
     "versions": [
       {
@@ -875,7 +1036,32 @@
       "implementation/weight version and license unless stated"
     ],
     "sources": [
-      "https://proceedings.mlr.press/v316/wood26a.html"
+      "https://proceedings.mlr.press/v316/wood26a.html",
+      {
+        "url": "https://proceedings.mlr.press/v316/wood26a.html",
+        "access": "direct_success",
+        "locator": "title/authors/abstract/BibTeX/footer"
+      },
+      {
+        "url": "https://openreview.net/forum?id=LHVSSaCKL6",
+        "access": "browser_verification"
+      },
+      {
+        "url": "https://api2.openreview.net/notes?id=LHVSSaCKL6",
+        "access": "403"
+      }
+    ],
+    "audit_updates": [
+      {
+        "batch": "B02",
+        "date": "2026-09-18",
+        "audit_file": "literature/b02_conferences.md",
+        "page_visible_by_cutoff": true,
+        "bibliographic_date": "2026-09-27",
+        "footer_compile_date": "2026-07-05",
+        "earlier_openreview_posting_date": "not_verified",
+        "summary": "Directly readable PMLR page does not establish future bibliographic publication event; do not add a second study."
+      }
     ]
   },
   {

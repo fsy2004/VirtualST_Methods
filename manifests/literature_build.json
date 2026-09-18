@@ -2,9 +2,9 @@
   "date": "2026-09-18",
   "cutoff": "2026-09-18",
   "status": "initial_open_not_saturated",
-  "curated_extraction_observations": 53,
-  "curated_study_groups": 53,
-  "curated_records_with_2026_year": 35,
+  "curated_extraction_observations": 61,
+  "curated_study_groups": 61,
+  "curated_records_with_2026_year": 41,
   "temporal_conflicts": [
     "genst_wood"
   ],
@@ -12,8 +12,8 @@
   "metadata_observations": 994,
   "metadata_unique_identifier_groups": 532,
   "metadata_duplicate_observations_collapsed": 462,
-  "metadata_queue_linked_to_curated": 29,
-  "metadata_queue_pending": 503,
+  "metadata_queue_linked_to_curated": 39,
+  "metadata_queue_pending": 493,
   "endpoint_probe_only_groups": 30,
   "dedup_rule": "Exact shared identifiers; explicit recorded version links. No title-only merge. Study-family verification incomplete.",
   "inputs": [
@@ -23,13 +23,18 @@
       "records": 25
     },
     {
+      "path": "literature/extractions/citations_b03.json",
+      "sha256": "5c045569662220677b5414d23c30bedc036bbd4cf44acb76a1617b24bd8c2042",
+      "records": 8
+    },
+    {
       "path": "literature/extractions/conferences_b02.json",
-      "sha256": "7aa59fe22eaa859cd5aaff265ca2272083511d368c16892b32be334525c9c2b2",
+      "sha256": "48f58caf456f40e9a36f37b9c7e1d4bd238b7320d9831452dd6165c7465eb877",
       "records": 5
     },
     {
       "path": "literature/extractions/foundations.json",
-      "sha256": "3fbc4f2523f38b9ee2c51ba06a1d48bde2521e2e632ac153aa4e6b7172b84f5c",
+      "sha256": "a5a82543b1f99aa4f093cc4fe2023c24e6696e391ab4931287ef6fd52de61d3d",
       "records": 14
     },
     {

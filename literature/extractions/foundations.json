@@ -156,7 +156,8 @@
     ],
     "reading_depth": [
       "metadata",
-      "abstract"
+      "abstract",
+      "implementation_static_partial"
     ],
     "task": "H&E/coordinates-to-spot prediction; dense sampling extension",
     "input": "H&E patches and spot spatial coordinates",
@@ -164,27 +165,41 @@
     "training_extra": "Paired spatial expression",
     "inference_extra": "not_audited",
     "data": "Abstract: 32 HER2+ samples, 9,612 spots, 785 genes; patient mapping not audited.",
-    "patient_split": "not_audited",
+    "patient_split": "Fixed public dataset.py uses slice holdout; actual paper input directory/run revision unknown. names[1:33] over exactly the36 original filenames implies7patients32slices; this condition is not verified for the paper.",
     "pretraining_overlap": "not_audited",
-    "preprocessing": "not_audited",
+    "preprocessing": "np.around array x/y creates spot ID; counts left-join positions; precomputed HVG file boundary unknown. No third-party code executed.",
     "metrics_unit": "not_audited",
     "fairness": "not_audited",
-    "code": "not_audited",
+    "code": {
+      "repository": "https://github.com/maxpmx/HisToGene",
+      "dataset_py_blob": "e22ee43ebfeaa63922db9c8d90dc2c1f6ec7cd3b",
+      "depth": "dataset and README only; not run; paper-result commit unknown"
+    },
     "weights": "not_audited",
     "license": "not_audited",
     "independent_reproduction": "not_performed_by_this_project",
     "author_claims": "Vision Transformer improves prediction and tissue-region clustering relative to ST-Net.",
-    "evidence": [],
+    "evidence": [
+      {
+        "kind": "static_code_conditional_path",
+        "summary": "Slice holdout and key construction are explicit; actual performance bias and paper directory cannot be inferred."
+      }
+    ],
     "limitations": [
       "Dense prediction or improved clustering alone does not validate true subspot expression."
     ],
     "unknowns": [
-      "Implementation, supplement, patient/source provenance and pretraining overlap not independently audited."
+      "Actual input directory and paper code version; gene selection fitting boundary; supplement/source patients and pretraining overlap not fully audited."
     ],
     "sources": [
       {
         "url": "https://www.biorxiv.org/content/10.1101/2021.11.28.470212v1",
         "location": "Primary preprint abstract indexed in search; full-text open returned 403",
+        "accessed": "2026-09-18"
+      },
+      {
+        "url": "https://api.github.com/repos/maxpmx/HisToGene/git/blobs/e22ee43ebfeaa63922db9c8d90dc2c1f6ec7cd3b",
+        "location": "dataset.py L84-92,166-185,207-213 and ViT equivalents; B03 data provenance report",
         "accessed": "2026-09-18"
       }
     ],
@@ -461,6 +476,10 @@
         "type": "documented_protocol",
         "location": "§5.1, PDF p6",
         "finding": "Patient-split protection and all-sample gene-panel rule coexist; do not conflate them."
+      },
+      {
+        "kind": "source_provenance",
+        "summary": "36 HER2ST sections map to the same8source patients; HEST and HER2ST are not independent cohorts for these entries. Pretraining inclusion remains unknown."
       }
     ],
     "limitations": [
@@ -479,6 +498,11 @@
       {
         "url": "https://github.com/mahmoodlab/HEST",
         "location": "README Updates, HEST-Benchmark, license and download notes",
+        "accessed": "2026-09-18"
+      },
+      {
+        "url": "https://api.github.com/repos/mahmoodlab/HEST/git/blobs/c4348a7787c030e403bebd73639892305b61970d",
+        "location": "HEST_v1_1_0.csv exact study/Zenodo filter:36sections A1-H3=SPA154-SPA119",
         "accessed": "2026-09-18"
       }
     ],

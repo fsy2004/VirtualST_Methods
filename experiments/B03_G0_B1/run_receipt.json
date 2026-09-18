@@ -1,0 +1,17 @@
+{
+  "run_id": "B03_G0_B1_20260918",
+  "command": [
+    "src/audit_data_contract.py",
+    "--manifest",
+    "manifests/her2st_b1_acquisition.json",
+    "--output",
+    "experiments/B03_G0_B1/contract_result.json"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 3.046,
+  "stdout": "{\"run_id\": \"B03_G0_B1_20260918\", \"status\": \"passed_structural_contract_only\", \"errors\": []}\n",
+  "stderr": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\PIL\\Image.py:3578: DecompressionBombWarning: Image size (91785120 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.\n  warnings.warn(\n",
+  "code_sha256": "cfe8bd77e5662429021099625814907b43c7459d24f4f0c65e08ec96463e3f45",
+  "protocol_sha256": "af3ec9a77aead7a68cb526ccb489ba0f20dcbcf262f40a621397d3c5dcf9e5ac",
+  "scientific_model_runs": 0
+}

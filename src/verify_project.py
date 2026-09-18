@@ -58,6 +58,48 @@ def main():
     if len(screen_ids) != len(set(screen_ids)):
         errors.append("Duplicate initial title-screen record; adjudications must be separate observations")
     checks["title_screen_identity_and_scope_checked"] = len(screens)
+    citation_path = ROOT / "literature/citation_screen_b03.jsonl"
+    if citation_path.exists():
+        citation_rows = [json.loads(l) for l in citation_path.read_text(encoding="utf-8").splitlines()]
+        snapshot_bytes = (ROOT / "work/metadata/API-EPMC-FWD.json").read_bytes()
+        snapshot_hash = hashlib.sha256(snapshot_bytes).hexdigest()
+        snapshot = json.loads(snapshot_bytes)["citationList"]["citation"]
+        original = {r["source"] + "/" + r["id"]: r for r in snapshot}
+        observed_keys = [r["source_key"] for r in citation_rows]
+        if len(observed_keys) != len(set(observed_keys)) or set(observed_keys) != set(original):
+            errors.append("Citation snapshot record set changed/duplicated")
+        for r in citation_rows:
+            source = original.get(r["source_key"])
+            if source != r["source_record"] or r["source_snapshot_sha256"] != snapshot_hash:
+                errors.append("Citation source binding changed: " + r["source_key"])
+            canonical = json.dumps(source, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode()
+            if hashlib.sha256(canonical).hexdigest() != r["source_record_sha256"]:
+                errors.append("Citation source record hash changed: " + r["source_key"])
+            if source and source["title"] != r["source_title_immutable"]:
+                errors.append("Citation source title changed: " + r["source_key"])
+        checks["forward_citation_snapshot_bindings_checked"] = len(citation_rows)
+    acquisition_path = ROOT / "manifests/her2st_b1_acquisition.json"
+    if acquisition_path.exists():
+        from audit_data_contract import verify_file
+        acquisition = json.loads(acquisition_path.read_text(encoding="utf-8"))
+        receipts = ROOT / "experiments/B03_G0_B1"
+        result = json.loads((receipts / "contract_result.json").read_text(encoding="utf-8"))
+        run = json.loads((receipts / "run_receipt.json").read_text(encoding="utf-8"))
+        if result["manifest_sha256"] != hashlib.sha256(acquisition_path.read_bytes()).hexdigest():
+            errors.append("G0 acquisition manifest changed after run")
+        if run["protocol_sha256"] != hashlib.sha256((receipts / "registered_protocol.md").read_bytes()).hexdigest():
+            errors.append("G0 registered protocol snapshot mismatch")
+        if run["code_sha256"] != hashlib.sha256((ROOT / "src/audit_data_contract.py").read_bytes()).hexdigest():
+            errors.append("G0 executed code differs; preserve source snapshot before further changes")
+        for item in acquisition["files"]:
+            try:
+                verified = verify_file(item["local_path"], expected_bytes=item["declared_bytes"], expected_git_blob=item["git_blob_sha1"])
+                if verified != result["files"][item["role"]]:
+                    errors.append("G0 source receipt mismatch: " + item["role"])
+            except (ValueError, OSError) as exc:
+                errors.append("G0 source verification: " + str(exc))
+        checks["g0_original_files_hash_checked"] = len(acquisition["files"])
+        checks["g0_structural_status"] = result["status"]
     for path in sorted((ROOT / "literature").glob("search_*.jsonl")):
         for line in path.read_text(encoding="utf-8-sig").splitlines():
             row = json.loads(line)
@@ -78,7 +120,7 @@ def main():
         errors.append("Current work cache exceeded 250 MiB cap")
     # Check authored/tracked-candidate content, not raw third-party responses.
     secret_pattern = re.compile(r"(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}|-----BEGIN (?:RSA |OPENSSH )?PRIVATE KEY-----)")
-    for folder in ("literature", "protocols", "manifests", "src", "tests", "outputs"):
+    for folder in ("literature", "protocols", "manifests", "src", "tests", "outputs", "experiments"):
         for path in (ROOT / folder).rglob("*"):
             if path.is_file() and path.suffix in {".md", ".json", ".jsonl", ".py", ".tsv"}:
                 if secret_pattern.search(path.read_text(encoding="utf-8-sig")):

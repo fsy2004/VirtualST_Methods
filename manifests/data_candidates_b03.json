@@ -1,0 +1,1938 @@
+{
+  "schema_version": "b03_data_provenance_v1",
+  "audit_date": "2026-09-18",
+  "scope": "fixed-source metadata and static data-contract audit; no raw component downloaded by data subagent; root acquisition tracked separately",
+  "source_study": {
+    "doi": "10.1038/s41467-021-26271-2",
+    "pmid": "34650042",
+    "dataset": "HER2ST",
+    "repository": "https://github.com/almaan/her2st",
+    "source_commit": "85df7411b987a7dec3feff9718b869a7a82091ec",
+    "source_commit_date": "2022-11-27T02:00:43Z",
+    "source_tree": "a7d6df2e392afde7357f2f9697b2748e95a3fb33",
+    "commit_verification": "GET /repos/almaan/her2st/commits/master response.sha and response.commit.tree.sha; fixed tree response.sha matches nested tree",
+    "b02_correction": "B02 git_tree_sha value 85df7411b987a7dec3feff9718b869a7a82091ec is a verified commit, not its tree; B02 retained as historical record"
+  },
+  "identity": {
+    "patients": 8,
+    "sections": 36,
+    "grouping_rule": "source study + patient letter A-H; all corresponding HER2ST/Zenodo/HEST records stay in same source-patient group",
+    "patient_id_is_public_source_label": true,
+    "unknown_patient_replacement_forbidden": true,
+    "tissue_blocks": "unknown",
+    "spacing_um": "unknown; source methods need audit",
+    "paired_orthogonal_truth": "not established"
+  },
+  "files": [
+    {
+      "section_id": "A1",
+      "patient_id": "A",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/A1.tsv.gz",
+      "declared_bytes": 1033376,
+      "git_blob_sha": "ed06cdd5316bcbf9fabf38f7675cdc99d5ecc12e",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/A1.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "A2",
+      "patient_id": "A",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/A2.tsv.gz",
+      "declared_bytes": 1340590,
+      "git_blob_sha": "798793783f58c33f5a4a9a077bc2fd22c5ed1c38",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/A2.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "A3",
+      "patient_id": "A",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/A3.tsv.gz",
+      "declared_bytes": 1358980,
+      "git_blob_sha": "696f7cdc75e9b99bbce2d0ab9105afc01d48306f",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/A3.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "A4",
+      "patient_id": "A",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/A4.tsv.gz",
+      "declared_bytes": 1297246,
+      "git_blob_sha": "916edc64381a0c65df0c7511240d4aa3d5a87537",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/A4.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "A5",
+      "patient_id": "A",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/A5.tsv.gz",
+      "declared_bytes": 1247949,
+      "git_blob_sha": "fd77bda622b3d1c18bd178b4a55e5d65be9eb9ff",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/A5.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "A6",
+      "patient_id": "A",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/A6.tsv.gz",
+      "declared_bytes": 1314417,
+      "git_blob_sha": "75988489c3567ed91fd3d7009e7eb5d73456ccd3",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/A6.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "B1",
+      "patient_id": "B",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/B1.tsv.gz",
+      "declared_bytes": 657516,
+      "git_blob_sha": "3334df264f77ecb89c3111f49d37336753462ee7",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/B1.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "B2",
+      "patient_id": "B",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/B2.tsv.gz",
+      "declared_bytes": 596436,
+      "git_blob_sha": "a6948f1587ca0c8a55eb434075fe6cd6374e8fd6",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/B2.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "B3",
+      "patient_id": "B",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/B3.tsv.gz",
+      "declared_bytes": 613993,
+      "git_blob_sha": "14d4a1303360f2cd78db150d0413b07fb7744fa4",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/B3.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "B4",
+      "patient_id": "B",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/B4.tsv.gz",
+      "declared_bytes": 563881,
+      "git_blob_sha": "7df7de55db781f5bdd356a58a9dd354fe53fafa5",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/B4.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "B5",
+      "patient_id": "B",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/B5.tsv.gz",
+      "declared_bytes": 688429,
+      "git_blob_sha": "11bced96a7d4dc8d280d8da4098fd3577cf5f011",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/B5.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "B6",
+      "patient_id": "B",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/B6.tsv.gz",
+      "declared_bytes": 625356,
+      "git_blob_sha": "8cd6db3760f85dad3275958f1864ad3acf6ce795",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/B6.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "C1",
+      "patient_id": "C",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/C1.tsv.gz",
+      "declared_bytes": 752999,
+      "git_blob_sha": "d1ec7da82a26808fc292e10d65b9dd11b225ff31",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/C1.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "C2",
+      "patient_id": "C",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/C2.tsv.gz",
+      "declared_bytes": 821408,
+      "git_blob_sha": "4a82b07e53fda5334f3318dd83cbf3024608f7c2",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/C2.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "C3",
+      "patient_id": "C",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/C3.tsv.gz",
+      "declared_bytes": 847901,
+      "git_blob_sha": "5d9cdcc0a1cec8e54074e4db185c8e74412d55d9",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/C3.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "C4",
+      "patient_id": "C",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/C4.tsv.gz",
+      "declared_bytes": 886246,
+      "git_blob_sha": "7d1b9779d0ea4873d02822b495faba18fa251ce7",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/C4.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "C5",
+      "patient_id": "C",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/C5.tsv.gz",
+      "declared_bytes": 845308,
+      "git_blob_sha": "068a62a721f2f6ff95bdf4c41252700776a10fbb",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/C5.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "C6",
+      "patient_id": "C",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/C6.tsv.gz",
+      "declared_bytes": 892853,
+      "git_blob_sha": "5cf0fd7945d5d6445b06cceca60fce1f2def7e67",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/C6.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "D1",
+      "patient_id": "D",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/D1.tsv.gz",
+      "declared_bytes": 1251370,
+      "git_blob_sha": "265843364b2d2d3842b0665bc35efd89e5408e5b",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/D1.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "D2",
+      "patient_id": "D",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/D2.tsv.gz",
+      "declared_bytes": 990376,
+      "git_blob_sha": "4a2ac48659bad39e183e66051ee1610499ddbec8",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/D2.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "D3",
+      "patient_id": "D",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/D3.tsv.gz",
+      "declared_bytes": 1061872,
+      "git_blob_sha": "dc243401bc58c006600118b3495fe4bebeb6ee1b",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/D3.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "D4",
+      "patient_id": "D",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/D4.tsv.gz",
+      "declared_bytes": 1023224,
+      "git_blob_sha": "b87c0f54355e211418b0ba3a33c2c639c901ffb0",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/D4.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "D5",
+      "patient_id": "D",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/D5.tsv.gz",
+      "declared_bytes": 1073620,
+      "git_blob_sha": "13799f783c8695969648fb9c2b44f7b8acd7542d",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/D5.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "D6",
+      "patient_id": "D",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/D6.tsv.gz",
+      "declared_bytes": 1011895,
+      "git_blob_sha": "162d6ffe8e391a25eecc0e7747e05987983c80cc",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/D6.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "E1",
+      "patient_id": "E",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/E1.tsv.gz",
+      "declared_bytes": 1017499,
+      "git_blob_sha": "622c33652fe59d7bb2279fd2cfb19c6ed943e38f",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/E1.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "E2",
+      "patient_id": "E",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/E2.tsv.gz",
+      "declared_bytes": 1256268,
+      "git_blob_sha": "5a97fa91c5142e8d89ffb1646f059ba3c031237d",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/E2.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "E3",
+      "patient_id": "E",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/E3.tsv.gz",
+      "declared_bytes": 1237843,
+      "git_blob_sha": "bf92570ea3c5e9b5e27cc1638c590324de660105",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/E3.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "F1",
+      "patient_id": "F",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/F1.tsv.gz",
+      "declared_bytes": 1778749,
+      "git_blob_sha": "251239709026e4ee83f7bc55724dcf82ee44151e",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/F1.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "F2",
+      "patient_id": "F",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/F2.tsv.gz",
+      "declared_bytes": 1880241,
+      "git_blob_sha": "11974082c3d132f0ac8141aecbc827a2eb5c0839",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/F2.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "F3",
+      "patient_id": "F",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/F3.tsv.gz",
+      "declared_bytes": 1900113,
+      "git_blob_sha": "95cb0ed789fff572b119ea016cb251f1e1b67ecb",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/F3.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "G1",
+      "patient_id": "G",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/G1.tsv.gz",
+      "declared_bytes": 852454,
+      "git_blob_sha": "3e652b201c7177397cf988499297e86ac244edec",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/G1.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "G2",
+      "patient_id": "G",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/G2.tsv.gz",
+      "declared_bytes": 954118,
+      "git_blob_sha": "fea756a9da507fc7c6ab2c3081d9755ea151c65f",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/G2.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "G3",
+      "patient_id": "G",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/G3.tsv.gz",
+      "declared_bytes": 837354,
+      "git_blob_sha": "6e324e5713a25c1b7fa0d4583f16c5d841996645",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/G3.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "H1",
+      "patient_id": "H",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/H1.tsv.gz",
+      "declared_bytes": 972770,
+      "git_blob_sha": "0e1caaadf4d222ca6e676c0c990fea9b6d07d1ba",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/H1.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "H2",
+      "patient_id": "H",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/H2.tsv.gz",
+      "declared_bytes": 1023577,
+      "git_blob_sha": "89281de0ce675d1ee9c64fc2047111f7b3f41eb3",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/H2.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "H3",
+      "patient_id": "H",
+      "role": "counts",
+      "relative_path": "data/ST-cnts/H3.tsv.gz",
+      "declared_bytes": 733852,
+      "git_blob_sha": "57fcb104140fe563e271de43f48a19518d5d7224",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/H3.tsv.gz",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "A1",
+      "patient_id": "A",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/A/A1/9769_C1_HE_small.jpg",
+      "declared_bytes": 28071304,
+      "git_blob_sha": "9e3ffa0bc368b2c89fb56f6db66f124aca2d8805",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/A/A1/9769_C1_HE_small.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "A2",
+      "patient_id": "A",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/A/A2/9769_C2_HE_small.jpg",
+      "declared_bytes": 25949164,
+      "git_blob_sha": "fac2f91748e04e6ddcd11d38bb8578d17e9c466c",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/A/A2/9769_C2_HE_small.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "A3",
+      "patient_id": "A",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/A/A3/9769_D1_HE_small.jpg",
+      "declared_bytes": 27558937,
+      "git_blob_sha": "ce582dea438de7231b253ea442aafa8110411e6d",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/A/A3/9769_D1_HE_small.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "A4",
+      "patient_id": "A",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/A/A4/9769_D2_HE_small.jpg",
+      "declared_bytes": 25109197,
+      "git_blob_sha": "0ff7e4aec940feb63670953c4399b01128b674f7",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/A/A4/9769_D2_HE_small.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "A5",
+      "patient_id": "A",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/A/A5/9769_E1_HE_small.jpg",
+      "declared_bytes": 27369086,
+      "git_blob_sha": "16e736aed143d7c6a38845722111734bc2e8d29e",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/A/A5/9769_E1_HE_small.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "A6",
+      "patient_id": "A",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/A/A6/9769_E2_HE_small.jpg",
+      "declared_bytes": 21798488,
+      "git_blob_sha": "2655460c930e21f0bb865cbfbfd472cfba7fc9a3",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/A/A6/9769_E2_HE_small.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "B1",
+      "patient_id": "B",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/B/B1/BT10737_C1_HE.jpg",
+      "declared_bytes": 4850462,
+      "git_blob_sha": "2f88e1cdbf5fc2ddc79a21e0d61353b659a6915c",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/B/B1/BT10737_C1_HE.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "B2",
+      "patient_id": "B",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/B/B2/BT10737_C2_HE.jpg",
+      "declared_bytes": 4879943,
+      "git_blob_sha": "081fb671960850911a0c796fcf80f6509e3ae947",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/B/B2/BT10737_C2_HE.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "B3",
+      "patient_id": "B",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/B/B3/BT10737_D1_HE.jpg",
+      "declared_bytes": 4749643,
+      "git_blob_sha": "317b9ea3406243173f117c6b7675a0ed645ad2eb",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/B/B3/BT10737_D1_HE.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "B4",
+      "patient_id": "B",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/B/B4/BT10737_D2_HE.jpg",
+      "declared_bytes": 4076552,
+      "git_blob_sha": "3f2911165330e7cf352ecc380ba9e826117ed925",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/B/B4/BT10737_D2_HE.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "B5",
+      "patient_id": "B",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/B/B5/BT10737_E1_HE.jpg",
+      "declared_bytes": 4341374,
+      "git_blob_sha": "d095e63aaa5d173c57211fdf5fb05c61add344d9",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/B/B5/BT10737_E1_HE.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "B6",
+      "patient_id": "B",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/B/B6/BT10737_E2_HE.jpg",
+      "declared_bytes": 4230190,
+      "git_blob_sha": "3c904f992aa1f001fe951d1d29b422db22ce877e",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/B/B6/BT10737_E2_HE.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "C1",
+      "patient_id": "C",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/C/C1/5714_HE_BT_C1.jpg",
+      "declared_bytes": 4888799,
+      "git_blob_sha": "3b128d5006a5d7a67a11fd3be5e3d482063663c7",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/C/C1/5714_HE_BT_C1.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "C2",
+      "patient_id": "C",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/C/C2/5714_HE_BT_C2.jpg",
+      "declared_bytes": 3990230,
+      "git_blob_sha": "771d9063017f286c0290a6c6ca3488f8402346de",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/C/C2/5714_HE_BT_C2.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "C3",
+      "patient_id": "C",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/C/C3/5714_HE_BT_D1.jpg",
+      "declared_bytes": 3915842,
+      "git_blob_sha": "d1dc707439af463f581879a18fa723ee4d8a0bf5",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/C/C3/5714_HE_BT_D1.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "C4",
+      "patient_id": "C",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/C/C4/5714_HE_BT_D2.jpg",
+      "declared_bytes": 3806070,
+      "git_blob_sha": "2e0232d8b67b64759a67daa58ca1a486bf6231d6",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/C/C4/5714_HE_BT_D2.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "C5",
+      "patient_id": "C",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/C/C5/5714_HE_BT_E1.jpg",
+      "declared_bytes": 3719130,
+      "git_blob_sha": "9be7a134e17b963183a4ebb154ae139a07b3958f",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/C/C5/5714_HE_BT_E1.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "C6",
+      "patient_id": "C",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/C/C6/5714_HE_BT_E2.jpg",
+      "declared_bytes": 3941039,
+      "git_blob_sha": "4a1c0375c2b6743c66fdcd70c6f1991ad0b61e19",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/C/C6/5714_HE_BT_E2.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "D1",
+      "patient_id": "D",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/D/D1/10426_HE_BT_C1.jpg",
+      "declared_bytes": 6944209,
+      "git_blob_sha": "0666416fa4640d15994a949397390f02a7bf6952",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/D/D1/10426_HE_BT_C1.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "D2",
+      "patient_id": "D",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/D/D2/10426_HE_BT_C2.jpg",
+      "declared_bytes": 5265859,
+      "git_blob_sha": "e9041416ece731aad3e47be37c4af37259d02116",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/D/D2/10426_HE_BT_C2.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "D3",
+      "patient_id": "D",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/D/D3/10426_HE_BT_D1.jpg",
+      "declared_bytes": 5555570,
+      "git_blob_sha": "0b277a7bd72f9d3d430b904e456a8937d7c8d116",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/D/D3/10426_HE_BT_D1.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "D4",
+      "patient_id": "D",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/D/D4/10426_HE_BT_D2.jpg",
+      "declared_bytes": 5701704,
+      "git_blob_sha": "29a7f39c9f6641398d70df65a17ad9285e694151",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/D/D4/10426_HE_BT_D2.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "D5",
+      "patient_id": "D",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/D/D5/10426_HE_BT_E1.jpg",
+      "declared_bytes": 5586641,
+      "git_blob_sha": "891c8e83304a1fd3b6eeba7f4c364141033fe7a0",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/D/D5/10426_HE_BT_E1.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "D6",
+      "patient_id": "D",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/D/D6/10426_HE_BT_E2.jpg",
+      "declared_bytes": 5672214,
+      "git_blob_sha": "c4b63fa0ca5939d681b0acea378e776b764952d4",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/D/D6/10426_HE_BT_E2.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "E1",
+      "patient_id": "E",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/E/E1/HE_BT23567_D2.jpg",
+      "declared_bytes": 9502957,
+      "git_blob_sha": "002df3eb261e101533c481d2f8c29ec3a558f94a",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/E/E1/HE_BT23567_D2.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "E2",
+      "patient_id": "E",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/E/E2/HE_BT23567_E1.jpg",
+      "declared_bytes": 9808505,
+      "git_blob_sha": "9ff4b135b74955e4f42e7712e2ffcc8cadc24dad",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/E/E2/HE_BT23567_E1.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "E3",
+      "patient_id": "E",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/E/E3/HE_BT23567_E2.jpg",
+      "declared_bytes": 9849103,
+      "git_blob_sha": "ca100ef000f50efcd6625c51c38983d0c6529f9f",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/E/E3/HE_BT23567_E2.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "F1",
+      "patient_id": "F",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/F/F1/HE_BT23810_D2.jpg",
+      "declared_bytes": 10224131,
+      "git_blob_sha": "d0863987f72d96517b28c7515854700cfbb4556d",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/F/F1/HE_BT23810_D2.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "F2",
+      "patient_id": "F",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/F/F2/HE_BT23810_E1.jpg",
+      "declared_bytes": 10362128,
+      "git_blob_sha": "a9ce69a96e8f9ac6048f652320181e0465ef7cc6",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/F/F2/HE_BT23810_E1.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "F3",
+      "patient_id": "F",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/F/F3/HE_BT23810_E2.jpg",
+      "declared_bytes": 10207409,
+      "git_blob_sha": "636f267974dac208c34bac44488614a87528d1b9",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/F/F3/HE_BT23810_E2.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "G1",
+      "patient_id": "G",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/G/G1/HE_BT23903_C1a.jpg",
+      "declared_bytes": 5828713,
+      "git_blob_sha": "a27a666047d394035ea369123a02485583256ba5",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/G/G1/HE_BT23903_C1a.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "G2",
+      "patient_id": "G",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/G/G2/HE_BT23903_C2a.jpg",
+      "declared_bytes": 6150751,
+      "git_blob_sha": "19914bbc8169a2e33799c6e295a5b5afb6e496a0",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/G/G2/HE_BT23903_C2a.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "G3",
+      "patient_id": "G",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/G/G3/HE_BT23903_D1a.jpg",
+      "declared_bytes": 5417039,
+      "git_blob_sha": "4e3178f618b990a4a5548f791794bb2d4aac9279",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/G/G3/HE_BT23903_D1a.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "H1",
+      "patient_id": "H",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/H/H1/HE_BT24044_D2.jpg",
+      "declared_bytes": 7154315,
+      "git_blob_sha": "9a9b455fa697252cd9faa63b1b0b91c18e600566",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/H/H1/HE_BT24044_D2.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "H2",
+      "patient_id": "H",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/H/H2/HE_BT24044_E1.jpg",
+      "declared_bytes": 6681141,
+      "git_blob_sha": "a8dde449dfd8ee9c988b0c49451eae9e894071d2",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/H/H2/HE_BT24044_E1.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "H3",
+      "patient_id": "H",
+      "role": "he_image",
+      "relative_path": "data/ST-imgs/H/H3/HE_BT24044_E2.jpg",
+      "declared_bytes": 6505100,
+      "git_blob_sha": "e1f23756d6926a4b41d95669f6e16141cdda943f",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/H/H3/HE_BT24044_E2.jpg",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "A1",
+      "patient_id": "A",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/A1_selection.tsv",
+      "declared_bytes": 12879,
+      "git_blob_sha": "93243b2efdc34bbc0c744903482f2f206a221f08",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/A1_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "A2",
+      "patient_id": "A",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/A2_selection.tsv",
+      "declared_bytes": 11958,
+      "git_blob_sha": "e897958f4aeb659848f63e5211ffb174bce663f2",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/A2_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "A3",
+      "patient_id": "A",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/A3_selection.tsv",
+      "declared_bytes": 13441,
+      "git_blob_sha": "c0de79aa9527155da6fa21d0c9a92f9ad08647fc",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/A3_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "A4",
+      "patient_id": "A",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/A4_selection.tsv",
+      "declared_bytes": 12712,
+      "git_blob_sha": "5164c0ddb26839b067df7fa09a3b1bf9dbae46e4",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/A4_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "A5",
+      "patient_id": "A",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/A5_selection.tsv",
+      "declared_bytes": 12398,
+      "git_blob_sha": "73a9b31ebd4f6b03d2786af681a4fa2827e86d62",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/A5_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "A6",
+      "patient_id": "A",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/A6_selection.tsv",
+      "declared_bytes": 11860,
+      "git_blob_sha": "0d3272f518bf9b4f2256aa45e21ce150245551d8",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/A6_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "B1",
+      "patient_id": "B",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/B1_selection.tsv",
+      "declared_bytes": 10794,
+      "git_blob_sha": "355370440f6b328172f08f57266244f3fa7c902c",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/B1_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "B2",
+      "patient_id": "B",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/B2_selection.tsv",
+      "declared_bytes": 9838,
+      "git_blob_sha": "c22fd2fe145f91cc44fe04438170c3cf25438a21",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/B2_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "B3",
+      "patient_id": "B",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/B3_selection.tsv",
+      "declared_bytes": 10924,
+      "git_blob_sha": "5f35c6fc44595a64b7b539ba48b0f4e48472eab3",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/B3_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "B4",
+      "patient_id": "B",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/B4_selection.tsv",
+      "declared_bytes": 10560,
+      "git_blob_sha": "76fd789fb18a8746160eda594241ccec309f058c",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/B4_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "B5",
+      "patient_id": "B",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/B5_selection.tsv",
+      "declared_bytes": 10631,
+      "git_blob_sha": "c0bb5a917fe315c3253a11f7d4bde9ecff468f4f",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/B5_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "B6",
+      "patient_id": "B",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/B6_selection.tsv",
+      "declared_bytes": 10247,
+      "git_blob_sha": "9d2ba938b3110542083b94e602f29606a9f12667",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/B6_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "C1",
+      "patient_id": "C",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/C1_selection.tsv",
+      "declared_bytes": 6631,
+      "git_blob_sha": "ee2ba654f40812ab2e7331f15b811109ec1b7cc2",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/C1_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "C2",
+      "patient_id": "C",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/C2_selection.tsv",
+      "declared_bytes": 7053,
+      "git_blob_sha": "ae0147fd6fc7e81e3a1bc23e35a7c86274357f79",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/C2_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "C3",
+      "patient_id": "C",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/C3_selection.tsv",
+      "declared_bytes": 6728,
+      "git_blob_sha": "8b6dbbd08f07c444f350693a9b1d35eb37f9340a",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/C3_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "C4",
+      "patient_id": "C",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/C4_selection.tsv",
+      "declared_bytes": 6960,
+      "git_blob_sha": "7ff3ad4ddc19451916d2f5d10e23564db53851c1",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/C4_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "C5",
+      "patient_id": "C",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/C5_selection.tsv",
+      "declared_bytes": 6802,
+      "git_blob_sha": "070390da1f2a4690c9540624befb9a28d3f167db",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/C5_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "C6",
+      "patient_id": "C",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/C6_selection.tsv",
+      "declared_bytes": 6655,
+      "git_blob_sha": "9101c7d64d329d97ae269ab34725549e7ac4a365",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/C6_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "D1",
+      "patient_id": "D",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/D1_selection.tsv",
+      "declared_bytes": 11444,
+      "git_blob_sha": "853761f0c066c051717307908ed56d8a22600a93",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/D1_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "D2",
+      "patient_id": "D",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/D2_selection.tsv",
+      "declared_bytes": 11223,
+      "git_blob_sha": "9385e63d91bb91c486b6c83152adefbd459c8f6b",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/D2_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "D3",
+      "patient_id": "D",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/D3_selection.tsv",
+      "declared_bytes": 11120,
+      "git_blob_sha": "0a711ec7f09392b574db8f4336619dc2264f238b",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/D3_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "D4",
+      "patient_id": "D",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/D4_selection.tsv",
+      "declared_bytes": 11260,
+      "git_blob_sha": "68f1e7f878935e013fa15ffc7fcbfc3e10af1234",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/D4_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "D5",
+      "patient_id": "D",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/D5_selection.tsv",
+      "declared_bytes": 11517,
+      "git_blob_sha": "77228c6c750def28a25df945be153cff9acaf827",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/D5_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "D6",
+      "patient_id": "D",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/D6_selection.tsv",
+      "declared_bytes": 11921,
+      "git_blob_sha": "e8858ff2f697f091ac3c55d3f6c41f376b730451",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/D6_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "E1",
+      "patient_id": "E",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/E1_selection.tsv",
+      "declared_bytes": 21672,
+      "git_blob_sha": "50315a36068f5270dab12dd618fa4f176d0e8d60",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/E1_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "E2",
+      "patient_id": "E",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/E2_selection.tsv",
+      "declared_bytes": 21116,
+      "git_blob_sha": "10278ee1f260e3ef7dd59a107856a04bfd21b368",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/E2_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "E3",
+      "patient_id": "E",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/E3_selection.tsv",
+      "declared_bytes": 21146,
+      "git_blob_sha": "04bd8c5a4c5db5d21823bb10d855a1e39ceb365f",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/E3_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "F1",
+      "patient_id": "F",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/F1_selection.tsv",
+      "declared_bytes": 25344,
+      "git_blob_sha": "ed572bf182aab691c540d7d77df6cb2723668807",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/F1_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "F2",
+      "patient_id": "F",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/F2_selection.tsv",
+      "declared_bytes": 25504,
+      "git_blob_sha": "b0648050dea844c1b29b3c4e71593c69951ae2d9",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/F2_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "F3",
+      "patient_id": "F",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/F3_selection.tsv",
+      "declared_bytes": 26018,
+      "git_blob_sha": "33bd2a18ca77b3ad37268c8061a929c3c7bb53bd",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/F3_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "G1",
+      "patient_id": "G",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/G1_selection.tsv",
+      "declared_bytes": 16203,
+      "git_blob_sha": "6647e81c7171023fe5bed981d8385f93052e0f85",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/G1_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "G2",
+      "patient_id": "G",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/G2_selection.tsv",
+      "declared_bytes": 17128,
+      "git_blob_sha": "41cf95ce0b656b4297496bbce7d1507deed13c76",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/G2_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "G3",
+      "patient_id": "G",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/G3_selection.tsv",
+      "declared_bytes": 17139,
+      "git_blob_sha": "22617456d5bbe4f6eb6c69d86e54c68e72924108",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/G3_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "H1",
+      "patient_id": "H",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/H1_selection.tsv",
+      "declared_bytes": 22695,
+      "git_blob_sha": "5e6def09397fc55b7119e9180bcfa499b4ada758",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/H1_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "H2",
+      "patient_id": "H",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/H2_selection.tsv",
+      "declared_bytes": 22331,
+      "git_blob_sha": "f0849180009bd468b17e37e2e97c4fa37d8ccd43",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/H2_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    },
+    {
+      "section_id": "H3",
+      "patient_id": "H",
+      "role": "spot_selection",
+      "relative_path": "data/ST-spotfiles/H3_selection.tsv",
+      "declared_bytes": 18964,
+      "git_blob_sha": "a66424dd31e1adcb2beb9820258c3318a1b526b6",
+      "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/H3_selection.tsv",
+      "sha256": "not_downloaded_by_data_agent"
+    }
+  ],
+  "source_sections_hest_crosswalk": [
+    {
+      "section_id": "A1",
+      "patient_id": "A",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA154",
+      "hest_patient": "Patient A",
+      "hest_subseries": "A1",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 346,
+      "hest_image_dimensions_metadata": [
+        6954,
+        7435
+      ],
+      "hest_pixel_size_um_estimated": 0.9206065959882214
+    },
+    {
+      "section_id": "A2",
+      "patient_id": "A",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA153",
+      "hest_patient": "Patient A",
+      "hest_subseries": "A2",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 325,
+      "hest_image_dimensions_metadata": [
+        6966,
+        7441
+      ],
+      "hest_pixel_size_um_estimated": 0.9411179424126747
+    },
+    {
+      "section_id": "A3",
+      "patient_id": "A",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA152",
+      "hest_patient": "Patient A",
+      "hest_subseries": "A3",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 359,
+      "hest_image_dimensions_metadata": [
+        6935,
+        7437
+      ],
+      "hest_pixel_size_um_estimated": 0.9209606456771364
+    },
+    {
+      "section_id": "A4",
+      "patient_id": "A",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA151",
+      "hest_patient": "Patient A",
+      "hest_subseries": "A4",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 343,
+      "hest_image_dimensions_metadata": [
+        6975,
+        7424
+      ],
+      "hest_pixel_size_um_estimated": 0.9206066535426747
+    },
+    {
+      "section_id": "A5",
+      "patient_id": "A",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA150",
+      "hest_patient": "Patient A",
+      "hest_subseries": "A5",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 332,
+      "hest_image_dimensions_metadata": [
+        6966,
+        7419
+      ],
+      "hest_pixel_size_um_estimated": 0.9463330494889763
+    },
+    {
+      "section_id": "A6",
+      "patient_id": "A",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA149",
+      "hest_patient": "Patient A",
+      "hest_subseries": "A6",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 360,
+      "hest_image_dimensions_metadata": [
+        6980,
+        7404
+      ],
+      "hest_pixel_size_um_estimated": 0.9227165061456946
+    },
+    {
+      "section_id": "B1",
+      "patient_id": "B",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA148",
+      "hest_patient": "Patient B",
+      "hest_subseries": "B1",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 295,
+      "hest_image_dimensions_metadata": [
+        9260,
+        9912
+      ],
+      "hest_pixel_size_um_estimated": 0.6936657966779244
+    },
+    {
+      "section_id": "B2",
+      "patient_id": "B",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA147",
+      "hest_patient": "Patient B",
+      "hest_subseries": "B2",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 270,
+      "hest_image_dimensions_metadata": [
+        9282,
+        9897
+      ],
+      "hest_pixel_size_um_estimated": 0.6926184269391435
+    },
+    {
+      "section_id": "B3",
+      "patient_id": "B",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA146",
+      "hest_patient": "Patient B",
+      "hest_subseries": "B3",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 298,
+      "hest_image_dimensions_metadata": [
+        9259,
+        9912
+      ],
+      "hest_pixel_size_um_estimated": 0.6959708560361918
+    },
+    {
+      "section_id": "B4",
+      "patient_id": "B",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA145",
+      "hest_patient": "Patient B",
+      "hest_subseries": "B4",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 283,
+      "hest_image_dimensions_metadata": [
+        9272,
+        9923
+      ],
+      "hest_pixel_size_um_estimated": 0.6888828977730672
+    },
+    {
+      "section_id": "B5",
+      "patient_id": "B",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA144",
+      "hest_patient": "Patient B",
+      "hest_subseries": "B5",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 289,
+      "hest_image_dimensions_metadata": [
+        9284,
+        9906
+      ],
+      "hest_pixel_size_um_estimated": 0.6705761196605857
+    },
+    {
+      "section_id": "B6",
+      "patient_id": "B",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA143",
+      "hest_patient": "Patient B",
+      "hest_subseries": "B6",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 277,
+      "hest_image_dimensions_metadata": [
+        9271,
+        9931
+      ],
+      "hest_pixel_size_um_estimated": 0.6904221999079566
+    },
+    {
+      "section_id": "C1",
+      "patient_id": "C",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA142",
+      "hest_patient": "Patient C",
+      "hest_subseries": "C1",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 176,
+      "hest_image_dimensions_metadata": [
+        9252,
+        9932
+      ],
+      "hest_pixel_size_um_estimated": 0.6621175001151953
+    },
+    {
+      "section_id": "C2",
+      "patient_id": "C",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA141",
+      "hest_patient": "Patient C",
+      "hest_subseries": "C2",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 187,
+      "hest_image_dimensions_metadata": [
+        9274,
+        9911
+      ],
+      "hest_pixel_size_um_estimated": 0.6961064252183218
+    },
+    {
+      "section_id": "C3",
+      "patient_id": "C",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA140",
+      "hest_patient": "Patient C",
+      "hest_subseries": "C3",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 180,
+      "hest_image_dimensions_metadata": [
+        9270,
+        9936
+      ],
+      "hest_pixel_size_um_estimated": 0.6690534212479609
+    },
+    {
+      "section_id": "C4",
+      "patient_id": "C",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA139",
+      "hest_patient": "Patient C",
+      "hest_subseries": "C4",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 184,
+      "hest_image_dimensions_metadata": [
+        9278,
+        9916
+      ],
+      "hest_pixel_size_um_estimated": 0.6900578857770314
+    },
+    {
+      "section_id": "C5",
+      "patient_id": "C",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA138",
+      "hest_patient": "Patient C",
+      "hest_subseries": "C5",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 181,
+      "hest_image_dimensions_metadata": [
+        9272,
+        9901
+      ],
+      "hest_pixel_size_um_estimated": 0.6907169913592274
+    },
+    {
+      "section_id": "C6",
+      "patient_id": "C",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA137",
+      "hest_patient": "Patient C",
+      "hest_subseries": "C6",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 178,
+      "hest_image_dimensions_metadata": [
+        9288,
+        9907
+      ],
+      "hest_pixel_size_um_estimated": 0.6982306588663388
+    },
+    {
+      "section_id": "D1",
+      "patient_id": "D",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA136",
+      "hest_patient": "Patient D",
+      "hest_subseries": "D1",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 306,
+      "hest_image_dimensions_metadata": [
+        9275,
+        9885
+      ],
+      "hest_pixel_size_um_estimated": 0.6880719352712251
+    },
+    {
+      "section_id": "D2",
+      "patient_id": "D",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA135",
+      "hest_patient": "Patient D",
+      "hest_subseries": "D2",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 303,
+      "hest_image_dimensions_metadata": [
+        9277,
+        9892
+      ],
+      "hest_pixel_size_um_estimated": 0.689577354
+    },
+    {
+      "section_id": "D3",
+      "patient_id": "D",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA134",
+      "hest_patient": "Patient D",
+      "hest_subseries": "D3",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 301,
+      "hest_image_dimensions_metadata": [
+        9297,
+        9918
+      ],
+      "hest_pixel_size_um_estimated": 0.6881743106330616
+    },
+    {
+      "section_id": "D4",
+      "patient_id": "D",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA133",
+      "hest_patient": "Patient D",
+      "hest_subseries": "D4",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 302,
+      "hest_image_dimensions_metadata": [
+        9307,
+        9881
+      ],
+      "hest_pixel_size_um_estimated": 0.6833005603041675
+    },
+    {
+      "section_id": "D5",
+      "patient_id": "D",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA132",
+      "hest_patient": "Patient D",
+      "hest_subseries": "D5",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 306,
+      "hest_image_dimensions_metadata": [
+        9272,
+        9900
+      ],
+      "hest_pixel_size_um_estimated": 0.6824424314508847
+    },
+    {
+      "section_id": "D6",
+      "patient_id": "D",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA131",
+      "hest_patient": "Patient D",
+      "hest_subseries": "D6",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 315,
+      "hest_image_dimensions_metadata": [
+        9286,
+        9885
+      ],
+      "hest_pixel_size_um_estimated": 0.6940194135175455
+    },
+    {
+      "section_id": "E1",
+      "patient_id": "E",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA130",
+      "hest_patient": "Patient E",
+      "hest_subseries": "E1",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 587,
+      "hest_image_dimensions_metadata": [
+        9322,
+        9922
+      ],
+      "hest_pixel_size_um_estimated": 0.6851167650869021
+    },
+    {
+      "section_id": "E2",
+      "patient_id": "E",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA129",
+      "hest_patient": "Patient E",
+      "hest_subseries": "E2",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 572,
+      "hest_image_dimensions_metadata": [
+        9308,
+        9862
+      ],
+      "hest_pixel_size_um_estimated": 0.6884642978169921
+    },
+    {
+      "section_id": "E3",
+      "patient_id": "E",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA128",
+      "hest_patient": "Patient E",
+      "hest_subseries": "E3",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 570,
+      "hest_image_dimensions_metadata": [
+        9344,
+        9907
+      ],
+      "hest_pixel_size_um_estimated": 0.6842805224169591
+    },
+    {
+      "section_id": "F1",
+      "patient_id": "F",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA127",
+      "hest_patient": "Patient F",
+      "hest_subseries": "F1",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 691,
+      "hest_image_dimensions_metadata": [
+        9307,
+        9855
+      ],
+      "hest_pixel_size_um_estimated": 0.7021435974670117
+    },
+    {
+      "section_id": "F2",
+      "patient_id": "F",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA126",
+      "hest_patient": "Patient F",
+      "hest_subseries": "F2",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 695,
+      "hest_image_dimensions_metadata": [
+        9322,
+        9906
+      ],
+      "hest_pixel_size_um_estimated": 0.6970624951112893
+    },
+    {
+      "section_id": "F3",
+      "patient_id": "F",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA125",
+      "hest_patient": "Patient F",
+      "hest_subseries": "F3",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 712,
+      "hest_image_dimensions_metadata": [
+        9328,
+        9900
+      ],
+      "hest_pixel_size_um_estimated": 0.6892993157645751
+    },
+    {
+      "section_id": "G1",
+      "patient_id": "G",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA124",
+      "hest_patient": "Patient G",
+      "hest_subseries": "G1",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 441,
+      "hest_image_dimensions_metadata": [
+        9310,
+        9910
+      ],
+      "hest_pixel_size_um_estimated": 0.6831669696941085
+    },
+    {
+      "section_id": "G2",
+      "patient_id": "G",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA123",
+      "hest_patient": "Patient G",
+      "hest_subseries": "G2",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 467,
+      "hest_image_dimensions_metadata": [
+        9326,
+        9863
+      ],
+      "hest_pixel_size_um_estimated": 0.6844831452938953
+    },
+    {
+      "section_id": "G3",
+      "patient_id": "G",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA122",
+      "hest_patient": "Patient G",
+      "hest_subseries": "G3",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 463,
+      "hest_image_dimensions_metadata": [
+        9309,
+        9861
+      ],
+      "hest_pixel_size_um_estimated": 0.6878643531495587
+    },
+    {
+      "section_id": "H1",
+      "patient_id": "H",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA121",
+      "hest_patient": "Patient H",
+      "hest_subseries": "H1",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 613,
+      "hest_image_dimensions_metadata": [
+        9301,
+        9869
+      ],
+      "hest_pixel_size_um_estimated": 0.6835569258745612
+    },
+    {
+      "section_id": "H2",
+      "patient_id": "H",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA120",
+      "hest_patient": "Patient H",
+      "hest_subseries": "H2",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 603,
+      "hest_image_dimensions_metadata": [
+        9314,
+        9873
+      ],
+      "hest_pixel_size_um_estimated": 0.6885150934263474
+    },
+    {
+      "section_id": "H3",
+      "patient_id": "H",
+      "source_tissue_block": "unknown",
+      "source_section_spacing_um": "unknown",
+      "hest_id": "SPA119",
+      "hest_patient": "Patient H",
+      "hest_subseries": "H3",
+      "hest_source": "https://zenodo.org/records/4751624",
+      "hest_platform": "Spatial Transcriptomics",
+      "hest_spots_under_tissue_metadata": 510,
+      "hest_image_dimensions_metadata": [
+        9319,
+        9889
+      ],
+      "hest_pixel_size_um_estimated": 0.6872394639930496
+    }
+  ],
+  "minimal_acquisition": {
+    "id": "HER2ST_B1_contract_only",
+    "files": [
+      {
+        "section_id": "B1",
+        "patient_id": "B",
+        "role": "counts",
+        "relative_path": "data/ST-cnts/B1.tsv.gz",
+        "declared_bytes": 657516,
+        "git_blob_sha": "3334df264f77ecb89c3111f49d37336753462ee7",
+        "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/B1.tsv.gz",
+        "sha256": "not_downloaded_by_data_agent"
+      },
+      {
+        "section_id": "B1",
+        "patient_id": "B",
+        "role": "he_image",
+        "relative_path": "data/ST-imgs/B/B1/BT10737_C1_HE.jpg",
+        "declared_bytes": 4850462,
+        "git_blob_sha": "2f88e1cdbf5fc2ddc79a21e0d61353b659a6915c",
+        "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-imgs/B/B1/BT10737_C1_HE.jpg",
+        "sha256": "not_downloaded_by_data_agent"
+      },
+      {
+        "section_id": "B1",
+        "patient_id": "B",
+        "role": "spot_selection",
+        "relative_path": "data/ST-spotfiles/B1_selection.tsv",
+        "declared_bytes": 10794,
+        "git_blob_sha": "355370440f6b328172f08f57266244f3fa7c902c",
+        "immutable_url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-spotfiles/B1_selection.tsv",
+        "sha256": "not_downloaded_by_data_agent"
+      }
+    ],
+    "declared_payload_bytes": 5518772,
+    "root_batch_limit_bytes": 8388608,
+    "purpose": "local parsing, ID matching, geometry contract; development material; no scientific training or method validity result",
+    "suggested_local_directory": "work/data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1",
+    "redistribution": "prohibited by project pending file-specific license clarification; raw files excluded from Git"
+  },
+  "license_and_access": {
+    "github_data_file_license": "unknown; no LICENSE file found in fixed recursive tree and fixed README does not state file-specific redistribution license",
+    "github_access_evidence": "Fixed README L8 includes all data/results/code; L25-28 enumerates 36-section counts/HE/spot subset files; public GitHub read requires no newly accepted data agreement in audited route",
+    "zenodo_v1": "3957257, CC BY 4.0, DOI10.5281/zenodo.3957257, metadata directly read this batch",
+    "zenodo_v3": "4751624, CC BY4.0 per B02 metadata; not reread this batch",
+    "license_transfer_limit": "Zenodo license is not automatically assigned to byte-unverified GitHub components; code licensing and dataset licensing are separate",
+    "histogene_repo_api_license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "histogene_license_limit": "Repository search API metadata only; LICENSE blob not read, no code reused/executed",
+    "root_local_read_interpretation": "Parent authorizes necessary small public data read for local audit; this is not redistribution permission; no encountered additional click-through/account terms accepted",
+    "credentials_retained": false,
+    "readme_cache_note": "Public archive passphrases removed from cached README; corresponding cache hashes refer to redacted bytes, original-response SHA retained separately"
+  },
+  "local_duplicate_audit": {
+    "scope": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop",
+        "max_relative_directory_depth": 3
+      },
+      {
+        "path": "C:\\Users\\fsy\\Documents\\Codex\\2026-09-16\\prompt-x20-he-spot-x20-x20",
+        "max_relative_directory_depth": 6
+      }
+    ],
+    "method": "names/size/mtime only; no file content or old prototype implementation read; excluded .git node_modules virtual env cache symlinks",
+    "directories_scanned": 258,
+    "filenames_scanned": 5990,
+    "pruned_directory_count": 327,
+    "matching_b1_raw_component_names": [],
+    "candidate_existing_her2st_raw_directory": "not identified within bounded filenames/metadata scan",
+    "limits": "bounded inventory cannot prove whole-machine absence; arbitrary renamed/repacked copies may be missed",
+    "raw_file_content_hashed": false,
+    "legacy_implementation_read": false,
+    "cache": "work/b03_data/local_inventory.json"
+  },
+  "aggregate_reuse": {
+    "hest": {
+      "metadata_path": "assets/HEST_v1_1_0.csv",
+      "metadata_git_blob": "c4348a7787c030e403bebd73639892305b61970d",
+      "metadata_sha256": "61367f7991591550672cd214aa9d70263a65aff751a722ccb513dcab439110c5",
+      "sample_ids": [
+        "SPA154",
+        "SPA153",
+        "SPA152",
+        "SPA151",
+        "SPA150",
+        "SPA149",
+        "SPA148",
+        "SPA147",
+        "SPA146",
+        "SPA145",
+        "SPA144",
+        "SPA143",
+        "SPA142",
+        "SPA141",
+        "SPA140",
+        "SPA139",
+        "SPA138",
+        "SPA137",
+        "SPA136",
+        "SPA135",
+        "SPA134",
+        "SPA133",
+        "SPA132",
+        "SPA131",
+        "SPA130",
+        "SPA129",
+        "SPA128",
+        "SPA127",
+        "SPA126",
+        "SPA125",
+        "SPA124",
+        "SPA123",
+        "SPA122",
+        "SPA121",
+        "SPA120",
+        "SPA119"
+      ],
+      "patient_mapping": "exact patient/subseries/source-publication mapping; not just image similarity",
+      "independent_cohort": false,
+      "byte_identity": "not established; HEST transformed/aligned content not downloaded",
+      "foundation_pretraining_exposure": "unknown; dataset membership alone does not establish use by any particular encoder"
+    },
+    "stp_hest_brca": {
+      "source_commit": "dd476415a2dd86800ea27ab02d5b6ff88a37d178",
+      "ids_path": "input/hest/BRCA/ids.csv",
+      "ids": [
+        "TENX99",
+        "TENX95",
+        "NCBI783",
+        "NCBI785"
+      ],
+      "overlap_with_her2st_hest_ids": [],
+      "scope_limit": "only this BRCA config fixed IDs audited; no whole-STP/no-pretraining-overlap claim"
+    },
+    "histogene": {
+      "repository": "https://github.com/maxpmx/HisToGene",
+      "dataset_blob": "e22ee43ebfeaa63922db9c8d90dc2c1f6ec7cd3b",
+      "readme_blob": "3a341e073bf7c7b1691899e57cfa1793472b5a71",
+      "source_link": "README references almaan/her2st; dataset.py uses same source directory layout",
+      "selection_rule": "sort local counts filenames, take first two characters, then names[1:33]; single selected section for test, remainder train",
+      "conditional_selected_sections_if_exact_original_36_files": [
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "E1",
+        "E2",
+        "E3",
+        "F1",
+        "F2",
+        "F3",
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "conditional_patient_count_if_exact_original_36_files": 7,
+      "actual_paper_input_listing": "unknown; filename-based conditional mapping is not confirmed paper subset",
+      "scientific_bias_magnitude": "not estimated; no model executed"
+    }
+  },
+  "data_contract_evidence": {
+    "zenodo_v1_description": "counts [n_spots]x[n_genes]; selections map array to pixel coordinates",
+    "histogene_fixed_dataset_lines": {
+      "counts": "166-169 and 368-372: .tsv read index_col=0; decompression required before original loader",
+      "position_id": "171-185 and 374-388: np.around x/y to integer then concatenate x + letter x + y",
+      "join": "207-213 and 410-415: cnt.join(pos.set_index(id)) default left join; missing coordinates possible and need explicit audit",
+      "pixel": "113 and268: floor(pixel_x,pixel_y); source coordinates should be preserved before crop index conversion"
+    },
+    "safe_ingestor_requirements": [
+      "retain original x/y and pixel_x/pixel_y",
+      "validate counts/coordinate key uniqueness and missing keys",
+      "report rounding collisions and missing coordinates rather than silently dropping",
+      "verify declared bytes and git blob object SHA1 after local read, then compute SHA256",
+      "check coordinates against original image size; bounds success is not visual-registration proof"
+    ]
+  },
+  "requests": {
+    "keyword_queries": 4,
+    "direct_reads": 12,
+    "all_succeeded": true,
+    "raw_data_downloaded_by_subagent": 0
+  },
+  "unknowns": [
+    "HER2ST tissue-block and exact section spacing",
+    "GitHub file-specific redistribution license",
+    "GitHub/Zenodo/HEST byte/transformation equivalence",
+    "actual HisToGene paper input file listing and result-to-code mapping",
+    "foundation model training inclusion or exclusion",
+    "STimage-1K4M sample-level crosswalk",
+    "no independent final-confirmation candidate selected"
+  ]
+}

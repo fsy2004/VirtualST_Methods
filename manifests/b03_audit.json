@@ -1,0 +1,96 @@
+{
+  "batch": "B03",
+  "date": "2026-09-18",
+  "started_at_utc": "2026-09-18T15:06:37Z",
+  "audit_checked_at_utc": "2026-09-18T15:33:31.391283+00:00",
+  "status": "evidence_and_G0_contract_completed_with_gaps; G1_not_run; search_open",
+  "budget": {
+    "time_window_minutes": 50,
+    "keyword_limit": 18,
+    "direct_read_limit": 54,
+    "keyword_used": 8,
+    "direct_reads_used": 53,
+    "data_reads_included": 3,
+    "operations_used": 61,
+    "new_literature_cache_limit_bytes": 41943040,
+    "raw_input_cap_bytes": 8388608,
+    "raw_input_acquired_bytes": 5518772,
+    "work_limit_bytes": 262144000
+  },
+  "counts": {
+    "registry_records": 61,
+    "full_text_partial": 29,
+    "implementation_static_partial": 5,
+    "updated_existing_observations": 7,
+    "new_manual_registration_from_existing_queue": 8,
+    "new_discovery_titles_from_citation_snapshot": 0,
+    "forward_index_records": 51,
+    "seed_in_forward_index": 1,
+    "provisional_family_groups_after_three_links": 47,
+    "same_version_reference_confirmed": 7,
+    "later_version_only_reference_confirmed": 1,
+    "title_screen_records_unchanged": 475,
+    "total_operations": 266
+  },
+  "G0": {
+    "run_id": "B03_G0_B1_20260918",
+    "patient_count": 1,
+    "section_count": 1,
+    "spots": 295,
+    "genes": 15109,
+    "registered_manifest": "manifests/her2st_b1_acquisition.json",
+    "result": "experiments/B03_G0_B1/contract_result.json",
+    "independent_check": "outputs/b03_data_independent_check.json",
+    "claim_boundary": "structural_input_contract_only; no registration/pathology/performance proof",
+    "Pillow_warning_preserved": true
+  },
+  "verification": {
+    "behavior_tests": 19,
+    "intake_tests": 11,
+    "metadata_tests": 8,
+    "independent_G0_checks": 23,
+    "code_review_fixes_adopted_before_input_read": 2,
+    "G1_protocol_review_fixes_adopted_before_performance": 4,
+    "legacy_file_hashes": 28,
+    "historical_core_hashes": 3
+  },
+  "scientific_execution": {
+    "training_runs": 0,
+    "third_party_code_executed": false,
+    "raw_inputs_downloaded": 3,
+    "large_downloads": 0,
+    "installations": 0,
+    "new_method_selected": false,
+    "A1_A3": "frozen"
+  },
+  "logs": {
+    "search_b03_citations.jsonl": {
+      "records": 14,
+      "sha256": "3cdb770a38d67adb04b0447918bcc685d8ab127155ebe75177586b4d2993bd97"
+    },
+    "search_b03_conferences.jsonl": {
+      "records": 22,
+      "sha256": "a352b3eb0fbaa67d587c8da7c4ed198bc60a2e6686a94658e63bbec9d02fe71c"
+    },
+    "search_b03_data.jsonl": {
+      "records": 16,
+      "sha256": "1a7b67e7d8c99c5d6bda7765ea542a37c6ad0afdb5b754bd244e424f187b5c3e"
+    },
+    "search_b03_root.jsonl": {
+      "records": 9,
+      "sha256": "005a11eae5f5dea3e9ab215efc32912595ba421343047d792f4e4a753fb4f83b"
+    }
+  },
+  "retention": {
+    "original_data": "data/HER2ST/<fixedcommit>/B1; retained locally, Gitignored; no redistribution",
+    "fulltext_caches": "work/b03_*; local only",
+    "protocol_at_G0": "experiments/B03_G0_B1/registered_protocol.md; bytes preserved by gitattributes"
+  },
+  "limitations": [
+    "No literature saturation or complete family audit",
+    "No method efficacy or true defect magnitude estimated",
+    "G1 descriptors/scale/resource freeze still pending",
+    "GitHub component redistribution license unknown; local public read only",
+    "HEST source identity does not establish encoder pretraining inclusion"
+  ]
+}

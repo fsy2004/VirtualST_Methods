@@ -1,0 +1,292 @@
+[
+  {
+    "authors": [
+      "Xiaohang Fu",
+      "Yue Cao",
+      "Beilei Bian",
+      "Chuhan Wang",
+      "Dinny Graham",
+      "Nirmala Pathmanathan",
+      "Ellis Patrick",
+      "Jinman Kim",
+      "Jean Yee Hwa Yang"
+    ],
+    "year": 2025,
+    "identifiers": {
+      "doi": "10.1038/s41592-025-02795-z",
+      "biorxiv": "10.1101/2024.07.02.601790"
+    },
+    "versions": [
+      {
+        "date": "2024-07-04",
+        "status": "preprint_v1",
+        "url": "https://www.biorxiv.org/content/10.1101/2024.07.02.601790v1"
+      },
+      {
+        "date": "2025-09-15",
+        "status": "published",
+        "journal": "Nature Methods",
+        "doi": "10.1038/s41592-025-02795-z"
+      }
+    ],
+    "reading_depth": [
+      "full_text_partial",
+      "repository_readme"
+    ],
+    "task": "单细胞表达预测；另 spot 适配",
+    "input": "H&E",
+    "output": "cell-by-gene expression; spot variant",
+    "training_extra": "配对 SST；分割/参考注释标签；可选 scRNA profiles",
+    "inference_extra": "固定参考 R 可选；TCGA 另有疾病知识规则；无目标样本 RNA",
+    "data": "Xenium breast/lung/melanoma; HER2ST; TCGA-BRCA; DCIS；完整映射未审计",
+    "patient_split": "Xenium默认五折为同图横向区域；HER2ST四折按患者；另BreastCancer1留出检查",
+    "pretraining_overlap": "not_audited",
+    "preprocessing": "Hover-Net/BIDCell/scClassify；训练图均值/方差；表达log-normalized",
+    "metrics_unit": "PCC/SSIM先图像再患者、基因汇总；细胞标签/SVG另评",
+    "fairness": "作者称相同数据及划分；监督/容量预算未审计",
+    "code": "https://github.com/SydneyBioX/GHIST",
+    "weights": "not_audited",
+    "license": "GPL-3.0 (repository label)",
+    "independent_reproduction": "not_performed",
+    "author_claims": "多任务增强单细胞表达预测并支持下游应用",
+    "evidence": "D1：HER2ST全基因PCC 0.16；不等同跨患者细胞级有效性",
+    "limitations": "低表达/非SVG低相关；面板与训练样本有限；代理标签含误差",
+    "unknowns": [
+      "补充材料",
+      "完整患者映射",
+      "预训练重叠",
+      "版本差异",
+      "独立复现"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nature.com/articles/s41592-025-02795-z",
+        "locator": "Fig.3; Methods Overview/Practical implementation/Application to TCGA-BRCA; Discussion"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/10.1101/2024.07.02.601790v1",
+        "locator": "metadata/abstract"
+      },
+      {
+        "url": "https://github.com/SydneyBioX/GHIST",
+        "locator": "README/license label"
+      }
+    ],
+    "study_id": "GHIST",
+    "title": "Spatial gene expression at single-cell resolution from histology using deep learning with GHIST",
+    "version_changes": "not_audited"
+  },
+  {
+    "authors": [
+      "Amelia Schroeder",
+      "Melanie L. Loth",
+      "Chunyu Luo",
+      "Sicong Yao",
+      "Hanying Yan",
+      "Daiwei Zhang",
+      "Sarbottam Piya",
+      "Edward Plowey",
+      "Wenxing Hu",
+      "Jean R. Clemenceau",
+      "Inyeop Jang",
+      "Minji Kim",
+      "Isabel Barnfather",
+      "Su Jing Chan",
+      "Taylor L. Reynolds",
+      "Thomas Carlile",
+      "Patrick Cullen",
+      "Ji-Youn Sung",
+      "Hui-Hsin Tsai",
+      "Jeong Hwan Park",
+      "Tae Hyun Hwang",
+      "Baohong Zhang",
+      "Mingyao Li"
+    ],
+    "year": 2025,
+    "identifiers": {
+      "doi": "10.1038/s41592-025-02770-8"
+    },
+    "versions": [
+      {
+        "date": "2025-09-15",
+        "status": "published",
+        "journal": "Nature Methods",
+        "doi": "10.1038/s41592-025-02770-8"
+      }
+    ],
+    "reading_depth": [
+      "full_text_partial",
+      "repository_readme",
+      "license"
+    ],
+    "task": "多捕获配准/融合/超分辨率；另新样本预测",
+    "input": "母H&E + daughter ST（in-sample）；H&E（out-of-sample）",
+    "output": "superpixel expression; tissue/cell-type annotation",
+    "training_extra": "多daughter ST；层次病理特征",
+    "inference_extra": "按情境区分目标相关ST是否用于拟合；注释用markers",
+    "data": "胃Xenium：3样本/2患者；MS：2样本/1患者",
+    "patient_split": "胃Normal1→Normal2跨患者；MS Sample1→2同患者",
+    "pretraining_overlap": "not_audited",
+    "preprocessing": "配准、融合、归一化；全拟合边界not_audited",
+    "metrics_unit": "每基因RMSE/SSIM/PCC；out-of-sample Spearman/二值χ²；superpixel为观测",
+    "fairness": "not_audited",
+    "code": "https://github.com/amesch441/iSCALE",
+    "weights": "README列Box中的两个DINO checkpoint；未下载核验",
+    "license": "Penn non-profit research custom license; LICENSE.txt",
+    "independent_reproduction": "not_performed",
+    "author_claims": "扩展ST覆盖与组织结构解释",
+    "evidence": "D1：pseudo-Visium/Xenium比较；MS邻片MOG/CD68与病理支持部分标志物/结构",
+    "limitations": "作者称out-of-sample初步；MS非独立患者；ROI选择未优化",
+    "unknowns": [
+      "全部补充材料",
+      "预训练重叠",
+      "跨版本谱系",
+      "预算公平性"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nature.com/articles/s41592-025-02770-8",
+        "locator": "Fig.4/Fig.6; Methods tissue specimens; Discussion; Data availability"
+      },
+      {
+        "url": "https://github.com/amesch441/iSCALE",
+        "locator": "README"
+      },
+      {
+        "url": "https://github.com/amesch441/iSCALE/blob/main/LICENSE.txt",
+        "locator": "copyright and permission notice"
+      }
+    ],
+    "study_id": "iSCALE",
+    "title": "Scaling up spatial transcriptomics for large-sized tissues: uncovering cellular-level tissue architecture beyond conventional platforms with iSCALE"
+  },
+  {
+    "authors": [
+      "Daiwei Zhang",
+      "Amelia Schroeder",
+      "Hanying Yan",
+      "Haochen Yang",
+      "Jian Hu",
+      "Michelle Y. Y. Lee",
+      "Kyung S. Cho",
+      "Katalin Susztak",
+      "George X. Xu",
+      "Michael D. Feldman",
+      "Edward B. Lee",
+      "Emma E. Furth",
+      "Linghua Wang",
+      "Mingyao Li"
+    ],
+    "year": 2024,
+    "identifiers": {
+      "doi": "10.1038/s41587-023-02019-9"
+    },
+    "versions": [
+      {
+        "date": "2024-01-02",
+        "status": "published",
+        "journal": "Nature Biotechnology",
+        "doi": "10.1038/s41587-023-02019-9"
+      }
+    ],
+    "reading_depth": [
+      "abstract",
+      "metadata",
+      "repository_readme"
+    ],
+    "task": "ST/图像融合超分辨率；摘要另述仅H&E切片预测",
+    "input": "标准软件契约：H&E、counts、spot coordinates/scale",
+    "output": "near-single-cell superpixel expression",
+    "training_extra": "ST配对监督；HIPT/DINO特征",
+    "inference_extra": "必须按具体训练/应用情境审计；不可统标H&E-only",
+    "data": "Xenium breast/mouse brain; HER2ST; Visium breast/colorectal/prostate等",
+    "patient_split": "not_audited",
+    "pretraining_overlap": "not_audited",
+    "preprocessing": "not_audited",
+    "metrics_unit": "not_audited",
+    "fairness": "not_audited",
+    "code": "https://github.com/daviddaiweizhang/istar",
+    "weights": "仓库含download_checkpoints.sh；未运行",
+    "license": "GPL-3.0；README另列commercial contact提示，复用前核查",
+    "independent_reproduction": "not_performed",
+    "author_claims": "以层次图像特征提高ST空间分辨率",
+    "evidence": "摘要支持任务存在，不提取未读正文性能",
+    "limitations": "原站订阅预览；PMC本轮reCAPTCHA；未完成全文",
+    "unknowns": [
+      "全文/补充",
+      "患者映射",
+      "具体切分",
+      "基因选择",
+      "预训练重叠",
+      "预印本谱系"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nature.com/articles/s41587-023-02019-9",
+        "locator": "Abstract; metadata; Data availability"
+      },
+      {
+        "url": "https://github.com/daviddaiweizhang/istar",
+        "locator": "README Data format/License/Acknowledgements"
+      }
+    ],
+    "study_id": "iStar",
+    "title": "Inferring super-resolution tissue architecture by integrating spatial transcriptomics with histology"
+  },
+  {
+    "authors": [
+      "Yimin Zheng",
+      "Ernesto Abila",
+      "Eva Chrenková",
+      "Iva Buljan",
+      "Juliane Winkler",
+      "André F. Rendeiro"
+    ],
+    "year": 2026,
+    "identifiers": {
+      "doi": "10.1038/s41592-026-03044-7"
+    },
+    "versions": [
+      {
+        "date": "2026-03-20",
+        "status": "published",
+        "journal": "Nature Methods",
+        "doi": "10.1038/s41592-026-03044-7"
+      }
+    ],
+    "reading_depth": [
+      "full_text_partial"
+    ],
+    "task": "邻近：WSI分析/多模态互操作软件；非独立spot表达预测算法",
+    "input": "WSI; optional omics",
+    "output": "图像特征/分割/多模态分析",
+    "training_extra": "not_audited",
+    "inference_extra": "not_audited",
+    "data": "GTEx; breast-cancer PDX WSI",
+    "patient_split": "not_audited",
+    "pretraining_overlap": "not_audited",
+    "preprocessing": "not_audited",
+    "metrics_unit": "软件工作流/实现复杂度及分类分割评估",
+    "fairness": "标准工作流、隔离Docker（作者报告）",
+    "code": "https://github.com/RendeiroLab/LazySlide",
+    "weights": "not_audited",
+    "license": "not_audited",
+    "independent_reproduction": "not_performed",
+    "author_claims": "简化WSI与scverse/多组学衔接",
+    "evidence": "可借鉴复现与资源设计；不支持本项目表达预测效果",
+    "limitations": "不是当前核心任务的直接算法基线",
+    "unknowns": [
+      "仓库版本/许可",
+      "独立复现",
+      "预训练重叠"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nature.com/articles/s41592-026-03044-7",
+        "locator": "Abstract; Main; Benchmarking; Data/Code availability"
+      }
+    ],
+    "study_id": "LazySlide",
+    "title": "LazySlide: accessible and interoperable whole-slide image analysis"
+  }
+]

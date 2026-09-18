@@ -1,0 +1,4 @@
+# Preserve exact JSON evidence bytes referenced by snapshot manifests.
+# Windows CRLF is part of some saved byte snapshots, not trailing content.
+*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+*.jsonl -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

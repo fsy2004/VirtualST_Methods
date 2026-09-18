@@ -1,0 +1,41 @@
+{
+  "date": "2026-09-18",
+  "cutoff": "2026-09-18",
+  "status": "initial_open_not_saturated",
+  "curated_extraction_observations": 48,
+  "curated_study_groups": 48,
+  "curated_records_with_2026_year": 30,
+  "temporal_conflicts": [
+    "genst_wood"
+  ],
+  "duplicate_extraction_groups": [],
+  "metadata_observations": 994,
+  "metadata_unique_identifier_groups": 532,
+  "metadata_duplicate_observations_collapsed": 462,
+  "metadata_queue_linked_to_curated": 29,
+  "metadata_queue_pending": 503,
+  "endpoint_probe_only_groups": 30,
+  "dedup_rule": "Exact shared identifiers; explicit recorded version links. No title-only merge. Study-family verification incomplete.",
+  "inputs": [
+    {
+      "path": "literature/extractions/2026.json",
+      "sha256": "0dc8d7c6905fc4eecd3f24f098272cb217db4cb6551364c81c83d55a2778549f",
+      "records": 25
+    },
+    {
+      "path": "literature/extractions/foundations.json",
+      "sha256": "4392906fe38495498872ad83c5fb5cb7ae00bb53555a056b108b324037d87379",
+      "records": 14
+    },
+    {
+      "path": "literature/extractions/journal.json",
+      "sha256": "ec1a8a33776bd8f8cc48113aef0dd90e0522b65a81f57abec0fea1fe59d87243",
+      "records": 4
+    },
+    {
+      "path": "literature/extractions/root.json",
+      "sha256": "b0382f585b384a401f44815a569544171e92f70c52d90271adfe1d3bca4653bb",
+      "records": 5
+    }
+  ]
+}

@@ -5,7 +5,12 @@
 
 # Preserve bytes of executed code and its registered protocol/receipts.
 src/audit_data_contract.py -text
+src/method_contract.py -text
+src/n1_relations.py -text
+src/n3_reporting.py -text
+src/run_b05_behavior.py -text
 experiments/** -text
+experiments/B05_behavior/tests_final.txt whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 
 # Preserve the original user message byte for byte across clones/checkouts.
 USER_RESEARCH_PROMPT.md -text whitespace=blank-at-eol,space-before-tab,cr-at-eol

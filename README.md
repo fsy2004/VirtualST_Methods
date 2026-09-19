@@ -2,7 +2,7 @@
 
 目标：从 H&E/组织病理图像预测空间基因表达，以 spot 级任务为核心，研究具有实质方法学意义的新算法或重大改进。Nature Methods 是研究设计质量参照，不是已取得的成果等级。
 
-当前：2026-09-19，用户已选N1与N3并行深入；B04完成首轮理论迁移、直接对照、假设账本与方法范式草案，进入阶段4最小规范准备。当前交付见 `outputs/B04_THEORY_TO_METHOD.md`。未新增第三条独立路线，A2为有条件储备。阶段1覆盖缺口仍开放；已有B1结构审计，没有模型性能、方法有效性或新颖性结论。最新计数/限制见 STATE.md 和 manifests/。
+当前：2026-09-19，用户已选N1与N3并行深入；B05完成阶段4直接基线、信息契约和67项行为测试，见 `outputs/B05_MINIMAL_METHODS.md`。N1固定条件矩罚项等价二次基线，停止该具体创新主张，保留问题；N3仅实现固定报告及保守LTT。下一步按 `protocols/n1_n3_pilot.md` 闭合真实否证入口。没有真实模型训练、有效性或新颖性结论。A2为条件储备；A1–A3旧实现冻结。
 
 接续顺序：遵循 `AGENTS.md`，压缩/新会话/交接后先完整读 `USER_RESEARCH_PROMPT.md`、`PLAN.md`、`STATE.md`，再读相关 `DECISIONS.md`、协议和证据。原始 prompt 已逐字保存并登记 SHA-256；后续用户修订进入决策记录，不静默重写原文。唯一当前总方案是 `PLAN.md`。
 
@@ -29,3 +29,6 @@ src/search_metadata.py 是首轮有界接口脚本，遇已有日志会拒绝覆
 
 
 B03数据入口：`manifests/data_candidates_b03.json`为当前固定来源/HEST对应表（纠正B02的commit/tree误标）；`manifests/her2st_b1_acquisition.json`与`experiments/B03_G0_B1/`保存注册、hash、实际结果和协议快照。`src/audit_data_contract.py`只读检查输入，拒绝覆盖已有输出。数据在被忽略的`data/`目录，克隆仓库不会得到原数据；本地读取不等于再分发许可。`protocols/development_defect_check.md` 的G1保留为未运行的候选工具，已撤销默认接续地位；主线选择后再判断其是否服务具体否证。
+
+
+B05行为重放：`python src/run_b05_behavior.py --config experiments/B05_behavior/config.json --output work/b05_behavior_replay.json`。仅接受固定人工夹具配置，已有输出拒绝覆盖；结果不是患者实证。实际接口与边界见 `protocols/method_spec_v0.1.md`，源hash和修复前后结果在 `experiments/B05_behavior/`。依赖为现有Python 3.12.5/NumPy 2.4.6；其他版本未测试。

@@ -1,0 +1,227 @@
+{
+  "scope": "constructed computational checks only; no real patients, performance or novelty evidence",
+  "contract": {
+    "status": "declared_contract_passed",
+    "record_count": 2,
+    "source_groups_by_role": {
+      "train": [
+        "p1",
+        "p2"
+      ]
+    },
+    "prediction_lineage": [
+      "predictor"
+    ],
+    "external_overlap": {},
+    "scope": "declared identity/fit/dependency boundaries only; not proof of data independence or biological validity"
+  },
+  "n1": {
+    "fit_calls": 5,
+    "anchor_predictions": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "conditional_residual_moments": [
+      [
+        [
+          -2.0
+        ]
+      ],
+      [
+        [
+          2.0
+        ]
+      ]
+    ],
+    "context_predictions": [
+      -1.0000000000000002,
+      1.0000000000000002,
+      1.0000000000000002,
+      -1.0000000000000002
+    ],
+    "moment_predictions": [
+      4.916150184386931e-17,
+      -4.916150184386931e-17,
+      4.916150184386931e-17,
+      -4.916150184386931e-17
+    ],
+    "mechanism_status": "direct_quadratic_baseline_not_new_algorithm",
+    "complete_pair_loss": 3.111111111111111,
+    "twice_centered_loss": 3.1111111111111107
+  },
+  "n3": {
+    "nonmonotone_threshold_reports": [
+      {
+        "n_claims": 2,
+        "n_false_claims": 1,
+        "fdp": 0.5,
+        "false_claim_ids": [
+          "AR"
+        ],
+        "measured_deltas": {
+          "AR": -0.5,
+          "BR": 0.5
+        },
+        "target_union_area": 2.0,
+        "reported_support_area": 3.0,
+        "target_area_fraction": 0.6666666666666666,
+        "target_area_weighted_mean_region_area": 1.0,
+        "maximum_target_region_area": 1.0,
+        "area_unit": "fixture_area"
+      },
+      {
+        "n_claims": 1,
+        "n_false_claims": 1,
+        "fdp": 1.0,
+        "false_claim_ids": [
+          "AR"
+        ],
+        "measured_deltas": {
+          "AR": -0.5
+        },
+        "target_union_area": 1.0,
+        "reported_support_area": 2.0,
+        "target_area_fraction": 0.3333333333333333,
+        "target_area_weighted_mean_region_area": 1.0,
+        "maximum_target_region_area": 1.0,
+        "area_unit": "fixture_area"
+      }
+    ],
+    "coarsening_changes_estimand": [
+      {
+        "n_claims": 2,
+        "n_false_claims": 1,
+        "fdp": 0.5,
+        "false_claim_ids": [
+          "AR"
+        ],
+        "measured_deltas": {
+          "AR": -1.0,
+          "BR": 3.0
+        },
+        "target_union_area": 2.0,
+        "reported_support_area": 3.0,
+        "target_area_fraction": 0.6666666666666666,
+        "target_area_weighted_mean_region_area": 1.0,
+        "maximum_target_region_area": 1.0,
+        "area_unit": "fixture_area"
+      },
+      {
+        "n_claims": 1,
+        "n_false_claims": 0,
+        "fdp": 0.0,
+        "false_claim_ids": [],
+        "measured_deltas": {
+          "PR": 1.0
+        },
+        "target_union_area": 2.0,
+        "reported_support_area": 3.0,
+        "target_area_fraction": 0.6666666666666666,
+        "target_area_weighted_mean_region_area": 2.0,
+        "maximum_target_region_area": 2.0,
+        "area_unit": "fixture_area"
+      }
+    ],
+    "direct_hoeffding_ltt": [
+      {
+        "n_patients": 8,
+        "n_strategies": 1,
+        "empirical_risks": [
+          0.0
+        ],
+        "p_values": [
+          0.8521437889662113
+        ],
+        "passing_strategy_ids": [],
+        "selected_strategy_id": null,
+        "alpha": 0.1,
+        "delta": 0.05,
+        "assumptions": [
+          "iid complete source patients from the deployment distribution",
+          "policies and ranking fixed before calibration labels",
+          "calibration patients disjoint from all fitting and policy construction",
+          "bounded loss fixed before calibration; finite complete strategy family"
+        ],
+        "fallback": "analytic_reject_all_when_no_strategy_passes"
+      },
+      {
+        "n_patients": 150,
+        "n_strategies": 1,
+        "empirical_risks": [
+          0.0
+        ],
+        "p_values": [
+          0.049787068367863924
+        ],
+        "passing_strategy_ids": [
+          "policy0"
+        ],
+        "selected_strategy_id": "policy0",
+        "alpha": 0.1,
+        "delta": 0.05,
+        "assumptions": [
+          "iid complete source patients from the deployment distribution",
+          "policies and ranking fixed before calibration labels",
+          "calibration patients disjoint from all fitting and policy construction",
+          "bounded loss fixed before calibration; finite complete strategy family"
+        ],
+        "fallback": "analytic_reject_all_when_no_strategy_passes"
+      },
+      {
+        "n_patients": 150,
+        "n_strategies": 2,
+        "empirical_risks": [
+          0.0,
+          0.0
+        ],
+        "p_values": [
+          0.049787068367863924,
+          0.049787068367863924
+        ],
+        "passing_strategy_ids": [],
+        "selected_strategy_id": null,
+        "alpha": 0.1,
+        "delta": 0.05,
+        "assumptions": [
+          "iid complete source patients from the deployment distribution",
+          "policies and ranking fixed before calibration labels",
+          "calibration patients disjoint from all fitting and policy construction",
+          "bounded loss fixed before calibration; finite complete strategy family"
+        ],
+        "fallback": "analytic_reject_all_when_no_strategy_passes"
+      }
+    ]
+  },
+  "run_id": "B05_behavior_v1",
+  "status": "behavior_checks_passed",
+  "timestamp_utc": "2026-09-19T05:36:34.578487+00:00",
+  "elapsed_seconds": 0.0,
+  "python": "3.12.5",
+  "numpy": "2.4.6",
+  "git_base_head": "4584c374968d45bf3d37a931e3ab766d43dfbf23",
+  "source_sha256": {
+    "src/method_contract.py": "52216072cf5e66aa4d64fd87855ddf49662314af2280c0fd4dd4f264918cd899",
+    "src/n1_relations.py": "714881f661ee90f795165dac82c4b59bd00029461588c77777b35758b812fe52",
+    "src/n3_reporting.py": "cb7e07b3abcb4a329b75842b9dd1df41994c788809df02eaaf85583a45b45c4c",
+    "src/run_b05_behavior.py": "7e1b3f9f863d24b3216bc93100a1ff8ea27eee5306432cd59f03557b228bf7e8"
+  },
+  "config_sha256": "c81316e3e796a67397ec57f03a1465beea6d4410752fd37b656bdeb5fca67e0b",
+  "seed": 0,
+  "random_draws": 0
+}

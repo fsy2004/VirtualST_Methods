@@ -1,0 +1,16 @@
+{
+  "at_utc": "2026-09-19T05:39:27.081649+00:00",
+  "unit_tests": 67,
+  "test_exit_code": 0,
+  "tests_log_sha256": "7933b7a74bc2bb3fa37e3949fd35c1fd4f89f60ff28ebe9a853ab56cc5c63c95",
+  "behavior_exit_code": 0,
+  "overwrite_rejected_exit_code": 1,
+  "output_unchanged": true,
+  "independent_review_fixes": [
+    "reject NA/N/A/UNK/? source identities",
+    "reject duplicate source sections under record aliases"
+  ],
+  "red_before_fix": "18 contract tests, 5 subtest failures (4 missing tokens + duplicate section); followed by 67 full-suite green",
+  "pre_audit_result": "result.json binds original contract; original contract preserved in pre_audit_sources/method_contract.py",
+  "scope": "computational checks only"
+}

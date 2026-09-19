@@ -1,0 +1,149 @@
+{
+  "batch": "B05",
+  "started_at_utc": "2026-09-19T05:12:58Z",
+  "recorded_at_utc": "2026-09-19T05:45:06.218536+00:00",
+  "budget_wall_minutes": 45,
+  "scope": "stage4 direct baselines and constructed behavior only; no real-data model fit",
+  "search": {
+    "keyword_queries": 3,
+    "direct_reads": 11,
+    "operations": 14,
+    "cumulative_keywords": 97,
+    "cumulative_operations": 363,
+    "budget_keywords": 4,
+    "budget_direct_reads": 12,
+    "saturation": "not_established"
+  },
+  "cache_bytes": 690924,
+  "cache_manifest": [
+    {
+      "path": "work/b05_root/phikon_api.json",
+      "bytes": 2247,
+      "sha256": "63790b186fb7e3e9e7681828abdfa7322945ac96e34368b1a73fb6f714e3404c"
+    },
+    {
+      "path": "work/b05_root/phikon_LICENSE.txt",
+      "bytes": 26629,
+      "sha256": "a8fe2d02adfb8745e0ac26b0e40c105dfb22d73bf313aa614d356abcca6beeb7"
+    },
+    {
+      "path": "work/b05_root/phikon_README.md",
+      "bytes": 2492,
+      "sha256": "e8a4662af14db31c603e83c29fd838efed0066d4a1a0ab53ca29b224037dfdc3"
+    },
+    {
+      "path": "work/b05_root/phikon_search.json",
+      "bytes": 14553,
+      "sha256": "a21bfb2c2a25286452f62453346c6c5510a71f3bf3cc926e0e09e0fcf39d62cc"
+    },
+    {
+      "path": "work/b05_resources/build_resource_manifest.py",
+      "bytes": 9394,
+      "sha256": "d3ee5da504869ca7256f13cd299cc4b79faffcf084f0e76dc6ee4c0464c45c45"
+    },
+    {
+      "path": "work/b05_resources/fetch_meta.py",
+      "bytes": 1932,
+      "sha256": "f24492aada6e4bbcf7b38e547d3236dc59142ae47c5cbad50ab9d29bee8e9864"
+    },
+    {
+      "path": "work/b05_resources/hest_bench_hf.json",
+      "bytes": 58063,
+      "sha256": "098c1efe4ac9b7c389baa677ae6e22745cebec9bfcec6943c150f999ab4ce3f3"
+    },
+    {
+      "path": "work/b05_resources/hest_readme_blob.json",
+      "bytes": 16304,
+      "sha256": "c6075ce28da3ac961dae8187537a2e2af45436934398be1a0fc2b6d66b7aa26e"
+    },
+    {
+      "path": "work/b05_resources/hest_readme_blob.txt",
+      "bytes": 11792,
+      "sha256": "5d2057c6cbfbff0df665b18f94a2c0f7923ace0cd8a9fddd4d3517906e742a77"
+    },
+    {
+      "path": "work/b05_resources/receipt.json",
+      "bytes": 641,
+      "sha256": "11a3dfae1a46801b5f55ce07cf2c52fc25fea3912d14482c0d53c5166d8bb376"
+    },
+    {
+      "path": "work/b05_resources/seal_commit.json",
+      "bytes": 227280,
+      "sha256": "8bbd80af727dbd325e15720443da56622e7cf837c61ae558548f47551a889a6c"
+    },
+    {
+      "path": "work/b05_resources/seal_hf_model.json",
+      "bytes": 2071,
+      "sha256": "e8609ff1e9c07ff3fd8f915c049e502c185e435f8f1a0de52701f20e0c5812ac"
+    },
+    {
+      "path": "work/b05_resources/seal_load_model.py",
+      "bytes": 25027,
+      "sha256": "44b672088a9b1ff8f43325f50ca61718bb422dda79675e5d6f8bc40c9068867e"
+    },
+    {
+      "path": "work/b05_resources/seal_load_model_blob.json",
+      "bytes": 33908,
+      "sha256": "05892a3c556d006b0f37cf440f3c974905de910322fc3b1309632dd049714813"
+    },
+    {
+      "path": "work/b05_resources/seal_readme.json",
+      "bytes": 9087,
+      "sha256": "e2d7e34374f007667a09a739539e6479e74cd0164b0fdc581c599130552286de"
+    },
+    {
+      "path": "work/b05_resources/seal_readme.txt",
+      "bytes": 6107,
+      "sha256": "ab91aa809daf7c5866956047075b5f3ba93f3ab54eaadb6ce4572ddc75e826ee"
+    },
+    {
+      "path": "work/b05_resources/seal_tree.json",
+      "bytes": 10046,
+      "sha256": "bc9d2ed49ff98ddadd230fe40371d353a0151c30dd2266f6123bda815b1e914a"
+    },
+    {
+      "path": "work/b05_resources/search_response.json",
+      "bytes": 31597,
+      "sha256": "225e5c871e136fd21494d61a92a55b10fc2e75f130a61fbef43f378c7417d3a0"
+    },
+    {
+      "path": "work/b05_resources/stnet_hest_metadata.json",
+      "bytes": 74185,
+      "sha256": "949c800e88d491dcd7d26107119a11d5337bc02b6e391c84fc51f8b9daa93375"
+    },
+    {
+      "path": "work/b05_resources/stnet_mendeley.html",
+      "bytes": 121632,
+      "sha256": "e530635a9ac9182511ac67ba333f9efca2b00c22ed5268b05232f941724d222e"
+    },
+    {
+      "path": "work/b05_resources/stnet_mendeley_text.txt",
+      "bytes": 1598,
+      "sha256": "d5e6a11ebb8dec0f0624ca1f20b935cec52fc277211a141a16567bc99ff3080e"
+    },
+    {
+      "path": "work/b05_resources/__pycache__/fetch_meta.cpython-312.pyc",
+      "bytes": 4339,
+      "sha256": "02ac13e0fc0a63b5ed3404f7316b3b2022b9ef39a6506dd3684f80d921d73cc7"
+    }
+  ],
+  "new_raw_data_bytes": 0,
+  "new_weights_bytes": 0,
+  "installs": 0,
+  "terms_accepted": false,
+  "scientific_fits": 0,
+  "behavior_full_runs": 2,
+  "fixture_fits_per_run": 5,
+  "unit_tests": 67,
+  "independent_targeted_rechecks": 4,
+  "source_sha256": {
+    "src/method_contract.py": "395800995190dc6ce5dc0178573027918ec3af188d7a97888e2a58da7eb62cbc",
+    "src/n1_relations.py": "714881f661ee90f795165dac82c4b59bd00029461588c77777b35758b812fe52",
+    "src/n3_reporting.py": "cb7e07b3abcb4a329b75842b9dd1df41994c788809df02eaaf85583a45b45c4c",
+    "src/run_b05_behavior.py": "7e1b3f9f863d24b3216bc93100a1ff8ea27eee5306432cd59f03557b228bf7e8"
+  },
+  "pre_audit_contract_preserved": true,
+  "original_prompt_sha256": "3074d6b77664cf10b2d55a0989930cc0b752619c30e211f3f79abb2c8f48f350",
+  "review_scope": "local adversarial code/protocol review, not independent scientific replication",
+  "next_batch_started": false
+}

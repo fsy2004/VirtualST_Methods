@@ -2,13 +2,17 @@
   "date": "2026-09-19",
   "cutoff": "2026-09-19",
   "status": "initial_open_not_saturated",
-  "curated_extraction_observations": 93,
-  "curated_study_groups": 89,
-  "curated_records_with_2026_year": 50,
+  "curated_extraction_observations": 111,
+  "curated_study_groups": 103,
+  "curated_records_with_2026_year": 58,
   "temporal_conflicts": [
     "genst_wood"
   ],
   "duplicate_extraction_groups": [
+    [
+      "program_diffusion_2026",
+      "program_diffusion_2026"
+    ],
     [
       "histogpa_2026",
       "histogpa_2026"
@@ -18,19 +22,28 @@
       "CPNN_CVPR_2026"
     ],
     [
-      "UQ_MULTIMODAL_CANCER_ISBI_2026",
-      "UQ_MULTIMODAL_CANCER_ISBI_2026"
+      "S2_OMICS_YUAN_2025",
+      "S2OMICS_2025"
+    ],
+    [
+      "STIMAGE_TAN_2026",
+      "STIMAGE_TAN_2026"
     ],
     [
       "STFLOW_HUANG_2025",
+      "STFLOW_HUANG_2025",
       "STFLOW_HUANG_2025"
+    ],
+    [
+      "UQ_MULTIMODAL_CANCER_ISBI_2026",
+      "UQ_MULTIMODAL_CANCER_ISBI_2026"
     ]
   ],
   "metadata_observations": 994,
   "metadata_unique_identifier_groups": 532,
   "metadata_duplicate_observations_collapsed": 462,
-  "metadata_queue_linked_to_curated": 41,
-  "metadata_queue_pending": 491,
+  "metadata_queue_linked_to_curated": 42,
+  "metadata_queue_pending": 490,
   "endpoint_probe_only_groups": 30,
   "dedup_rule": "Exact shared identifiers; explicit recorded version links. No title-only merge. Study-family verification incomplete.",
   "inputs": [
@@ -43,6 +56,26 @@
       "path": "literature/extractions/alternatives_b04.json",
       "sha256": "afca4fb4769f3105aba8376a4276ae6ce1be540aec396892ff554c56abb6b846",
       "records": 2
+    },
+    {
+      "path": "literature/extractions/b08_n1.json",
+      "sha256": "78b695ac4300d644f10cf1f3bb1764545c37438036019fa008766aea3a1d186a",
+      "records": 4
+    },
+    {
+      "path": "literature/extractions/b08_n3.json",
+      "sha256": "892316a27dab128b7c3d14154c956b1b295e11ef8c3eaa1aea409c98a49e958e",
+      "records": 6
+    },
+    {
+      "path": "literature/extractions/b08_review.json",
+      "sha256": "51385e8895ccebdb8e56a894cfa5524f6a0a18f75377a15e23d66658c8ff4287",
+      "records": 4
+    },
+    {
+      "path": "literature/extractions/b08_root.json",
+      "sha256": "508b2af6cb24b4a8058bc2f487b16deb7bc3f4713410ba4733892b739c94492a",
+      "records": 4
     },
     {
       "path": "literature/extractions/citations_b03.json",

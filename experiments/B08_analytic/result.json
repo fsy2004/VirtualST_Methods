@@ -1,0 +1,31 @@
+{
+  "status": "exact_arithmetic_matches_written_examples",
+  "run_at_utc": "2026-09-19T09:10:51.597653+00:00",
+  "elapsed_seconds": 0.0007547999994130805,
+  "scientific_training": false,
+  "parameter_search": false,
+  "config_sha256": "304d0dd329d3ccdb14eed83f24a85e8d8e08ab9041a84b743a965027f68ba604",
+  "source_sha256": "5cc525fd9525498ddfcedea30ee396a61067d2bad5f96bf97bd1414f59dc0f4d",
+  "n1_squared_error": {
+    "shared": "4",
+    "context": "1",
+    "right_projection": "0",
+    "wrong_projection": "5"
+  },
+  "n3_contrast_error_variance": {
+    "common_errors": "0",
+    "opposite_errors": "4"
+  },
+  "ecp_counterexample": {
+    "base_mean": "1",
+    "sym_mean": "1",
+    "base_q95": "0",
+    "sym_q95": "1",
+    "base_cvar95": "20",
+    "sym_cvar95": "1",
+    "gap": "19",
+    "published_upper_bound_in_example": "0"
+  },
+  "scope": "Algebraic examples only; eCP conclusion concerns the specified v1 bound, not all results of that paper",
+  "ecp_cached_source_sha256": "4a9ec6933bf6d8368b20ef6e423cfd861a41763f43154b97ac15b3f114c40727"
+}

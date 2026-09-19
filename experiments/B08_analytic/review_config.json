@@ -1,0 +1,8 @@
+{
+  "status": "registered_before_execution",
+  "purpose": "Independent-review counterexamples; exact arithmetic, not patient evidence or new method validation",
+  "cpu_wall_limit_seconds": 30,
+  "checks": ["overlapping_queries_nonadditive", "shared_parameter_stopgrad_bypass", "low_rank_infeasible_error_union", "radius_infeasibility_not_global_lower_bound", "positive_epsilon_misses_strict_weight", "zero_field_all_queries_fail"],
+  "scientific_training": false,
+  "parameter_search": false
+}

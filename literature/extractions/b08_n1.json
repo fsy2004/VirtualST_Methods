@@ -1,0 +1,333 @@
+[
+  {
+    "study_id": "program_diffusion_2026",
+    "title": "Program-space Diffusion for Morphology-to-Transcriptomics Prediction",
+    "authors": [
+      "Swann Ruyter",
+      "Reuben Dorent",
+      "Daniel Racoceanu"
+    ],
+    "year": 2026,
+    "identifiers": {
+      "arxiv": "2608.14330",
+      "doi": "10.48550/arXiv.2608.14330"
+    },
+    "versions": [
+      {
+        "id": "2608.14330",
+        "url": "https://arxiv.org/abs/2608.14330",
+        "date": "2026-08-14",
+        "status": "preprint"
+      },
+      {
+        "id": "arXiv:2608.14330v1",
+        "url": "https://arxiv.org/html/2608.14330v1",
+        "date": "2026-08-14",
+        "status": "preprint_version_partial_read_B08; same family"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "abstract",
+      "full_text_partial"
+    ],
+    "task": "spot_prediction_conditional_generation",
+    "input": "H&E patch",
+    "output": "expression reconstructed from generated cNMF program activations in shifted Pearson-residual space",
+    "training_extra": "paired ST; train-fold cNMF basis",
+    "inference_extra": "fixed basis; NNLS with test RNA is an oracle diagnostic only, not predictor",
+    "data": "HER2+; 36 sections/8 patients; 35 sections retained (author report)",
+    "patient_split": "patient-held-out; cNMF training-only (§3). Gene selection pools per-slide HVGs then ranks concatenated data; training-only boundary not established.",
+    "pretraining_overlap": "not_audited",
+    "preprocessing": "Pearson residuals theta=100 clipped ±10 then shifted; panel-dependent proportions; gene panels 300/800/2000",
+    "metrics_unit": "gene PCC; Top-M ranks genes by achieved PCC, averaged across slides; per-slide Wilcoxon; patient-level inference not demonstrated",
+    "fairness": "matched Pearson comparison against STEM; different training batch sizes at large panel disclosed",
+    "code": "not_audited",
+    "weights": "not_audited",
+    "license": "not_audited",
+    "independent_reproduction": "not_performed",
+    "author_claims": "compact program space improves scalability; moderate predictive gains in one cohort",
+    "evidence": [
+      {
+        "location": "§3 Dataset/Gene selection; HTML L135–145",
+        "kind": "author_report",
+        "summary": "patient exclusion and train-fold basis are explicit, while pooled gene-panel selection needs audit"
+      },
+      {
+        "location": "Table 1, Fig 1–2; §4; HTML L145–172",
+        "kind": "author_report",
+        "summary": "normalization changes target and reported PCC; authors explicitly limit evidence to single HER2+ cohort"
+      },
+      {
+        "location": "section2.1-2.3 Eq1-9; sections3-4; HTML L70-171",
+        "kind": "primary_method_read_upgrade",
+        "summary": "Train-fold cNMF and fixed decoder give a direct program-space comparator. Oracle reconstruction separates basis truncation from H&E inference. Relative target processing and full-map reconstruction are existing methods, not unoccupied concepts."
+      }
+    ],
+    "limitations": [
+      "single cohort; no external generalization or biological utility established",
+      "Top-M by achieved PCC is not a fixed biologically prespecified endpoint",
+      "gene selection and Pearson fit boundary need implementation audit"
+    ],
+    "unknowns": [
+      "patient/source identity mapping",
+      "independent reproduction",
+      "pretraining overlap",
+      "implementation/weight version and license unless stated"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2608.14330",
+      "https://arxiv.org/html/2608.14330v1"
+    ],
+    "related_studies": [
+      {
+        "title": "Normalization Bias in Morpho-Transcriptomic Prediction",
+        "relation": "reference 11; incomplete bibliographic locator; not independently resolved"
+      }
+    ],
+    "date_audited": "2026-09-19",
+    "registry_action": "merge_same_study_observation",
+    "already_registered_study": true,
+    "novel_method_claim": "not_assessed",
+    "audit_updates": [
+      {
+        "batch": "B08-N1",
+        "date": "2026-09-19",
+        "source": "literature/innovation_n1_b08.md",
+        "scope": "Re-read closest program-space method; no new study family or project reproduction."
+      }
+    ]
+  },
+  {
+    "study_id": "DML_CMR_2025",
+    "title": "Double Machine Learning for Conditional Moment Restrictions: IV regression, Proximal Causal Learning and Beyond",
+    "authors": [
+      "Daqian Shao",
+      "Ashkan Soleymani",
+      "Francesco Quinzan",
+      "Marta Kwiatkowska"
+    ],
+    "year": 2025,
+    "identifiers": {
+      "arxiv": "2506.14950"
+    },
+    "versions": [
+      {
+        "id": "arXiv:2506.14950v1",
+        "url": "https://arxiv.org/html/2506.14950v1",
+        "date": "2025-06-17",
+        "status": "preprint_partial_read; later versions not audited"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "full_text_partial"
+    ],
+    "task": "theory_conditional_moment_restrictions_two_stage_neural_estimation",
+    "input": "observations Y,X,C",
+    "output": "parameterized CMR function",
+    "training_extra": "estimated conditional outcome and conditional operator, K-fold cross-fitting",
+    "inference_extra": "not_ST_H&E_pipeline",
+    "data": "original examples not independently reproduced",
+    "patient_split": "not_applicable_to_original_non_ST_task",
+    "pretraining_overlap": "not_audited",
+    "preprocessing": "independent-observation random folds in Algorithm1; ST patient folds would be task modification",
+    "metrics_unit": "original theory or evaluation; no project empirical result",
+    "fairness": "not a matched ST comparison",
+    "code": "https://github.com/shaodaqian/DML-CMR ; URL in original source; implementation/commit/license not read",
+    "weights": "not_downloaded",
+    "license": "paper reading only; code reuse license not_audited",
+    "independent_reproduction": "not_performed",
+    "author_claims": "Two-stage CMR with a squared nuisance-prediction difference score, cross-fitting and claimed parametric rate under technical conditions.",
+    "evidence": [
+      {
+        "location": "Eq5; section4.2 Algorithm1; section4.3(d-f), HTML L191-208,245-280",
+        "kind": "primary_theory_partial_read",
+        "summary": "Squared score, finite-dimensional parameterization, nonzero Jacobian/score covariance and nuisance-rate assumptions directly read."
+      },
+      {
+        "location": "local report DML-CMR note",
+        "kind": "independent_analytic_concern_not_external_replication",
+        "summary": "At true CMR functions, written squared score and its parameter derivative vanish pointwise, conflicting with listed nondegeneracy requirements. A deterministic first-stage offset shifts the argmin at first order. Concern restricted to audited v1 notation; later clarification unknown."
+      }
+    ],
+    "limitations": [
+      "Do not transfer the claimed root-n guarantee before resolving the score/assumption inconsistency.",
+      "Random independent-observation folds do not address patient-cluster dependence."
+    ],
+    "unknowns": [
+      "later version or author clarification",
+      "full proof/code review",
+      "ST applicability"
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2506.14950v1",
+        "access": "primary_partial_read",
+        "query_id": "B08-N1-R14"
+      }
+    ],
+    "date_audited": "2026-09-19",
+    "registry_action": "propose_new_study_after_exact_identifier_review",
+    "already_registered_study": false,
+    "novel_method_claim": "not_established_for_project",
+    "audit_updates": [
+      {
+        "batch": "B08-N1",
+        "date": "2026-09-19",
+        "source": "literature/innovation_n1_b08.md",
+        "scope": "innovation/transfer audit and analytic counterexamples; no scientific model run"
+      }
+    ]
+  },
+  {
+    "study_id": "FROZEN_CLIP_POISSON_2026",
+    "title": "Frozen CLIP Priors for Robust Self-Supervised Poisson Inverse Problems",
+    "authors": [
+      "Laura C. Diaz-Delgado",
+      "Emmanuel Martinez",
+      "Henry Arguello"
+    ],
+    "year": 2026,
+    "identifiers": {
+      "arxiv": "2608.20524"
+    },
+    "versions": [
+      {
+        "id": "arXiv:2608.20524v1",
+        "url": "https://arxiv.org/html/2608.20524v1",
+        "date": "2026-08-20",
+        "status": "preprint_partial_read"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "full_text_partial"
+    ],
+    "task": "self_supervised_poisson_inverse_problem",
+    "input": "measured y and linear operator A; noise scale known or pre-estimated",
+    "output": "recovered image under measurement consistency",
+    "training_extra": "measurement recorruption and frozen representation prior",
+    "inference_extra": "actual target measurement y; therefore not a direct H&E-only expression predictor",
+    "data": "original examples not independently reproduced",
+    "patient_split": "not_applicable_to_original_non_ST_task",
+    "pretraining_overlap": "not_audited",
+    "preprocessing": "Poisson observation equation and noise assumptions; not fully audited",
+    "metrics_unit": "original theory or evaluation; no project empirical result",
+    "fairness": "not a matched ST comparison",
+    "code": "not_audited",
+    "weights": "not_downloaded",
+    "license": "paper reading only; code reuse license not_audited",
+    "independent_reproduction": "not_performed",
+    "author_claims": "Frozen CLIP priors combined with self-supervised Poisson inverse-problem reconstruction.",
+    "evidence": [
+      {
+        "location": "section2 Eq1,section3.2,section3.5,AppendixB; HTML L83-85,120-122,165-175,301-312",
+        "kind": "primary_method_partial_read",
+        "summary": "Measured y participates in reconstruction; self-supervised loss uses recorrupted measurements. Noise and operator conditions limit transfer."
+      }
+    ],
+    "limitations": [
+      "H&E-only deployment lacks target RNA measurements required for direct data-consistency transfer.",
+      "Recorruption proof and all noise-extension details not fully audited."
+    ],
+    "unknowns": [
+      "code commit/license",
+      "full proofs",
+      "transfer performance"
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2608.20524v1",
+        "access": "primary_partial_read",
+        "query_id": "B08-N1-R08"
+      }
+    ],
+    "date_audited": "2026-09-19",
+    "registry_action": "propose_new_study_after_exact_identifier_review",
+    "already_registered_study": false,
+    "novel_method_claim": "not_established_for_project",
+    "audit_updates": [
+      {
+        "batch": "B08-N1",
+        "date": "2026-09-19",
+        "source": "literature/innovation_n1_b08.md",
+        "scope": "innovation/transfer audit and analytic counterexamples; no scientific model run"
+      }
+    ]
+  },
+  {
+    "study_id": "GNM_AUTHOR_VIGNETTE",
+    "title": "gnm package author vignette (gnmOverview.pdf; bibliographic title/version not fully audited)",
+    "authors": [
+      "unknown_in_this_partial_read"
+    ],
+    "year": null,
+    "identifiers": {
+      "official_document_url": "https://cran.r-project.org/web/packages/gnm/vignettes/gnmOverview.pdf"
+    },
+    "versions": [
+      {
+        "id": "gnmOverview.pdf accessed2026-09-19",
+        "url": "https://cran.r-project.org/web/packages/gnm/vignettes/gnmOverview.pdf",
+        "date": "unknown",
+        "status": "official_package_vignette_partial_read; exact package version not audited"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "full_text_partial"
+    ],
+    "task": "generalized_nonlinear_row_column_and_GAMMI_models",
+    "input": "table response, row/column factors and low-rank interaction",
+    "output": "fitted generalized nonlinear mean model",
+    "training_extra": "not_applicable_theory",
+    "inference_extra": "unseen patient image-to-parameter mapping not supplied by original table model",
+    "data": "original examples not independently reproduced",
+    "patient_split": "not_applicable_to_original_non_ST_task",
+    "pretraining_overlap": "not_applicable",
+    "preprocessing": "not_audited",
+    "metrics_unit": "original theory or evaluation; no project empirical result",
+    "fairness": "not a matched ST comparison",
+    "code": "gnm official package documentation; R implementation/version/license not audited or executed",
+    "weights": "not_applicable",
+    "license": "paper reading only; code reuse license not_audited",
+    "independent_reproduction": "not_performed",
+    "author_claims": "Illustrates row-column association and generalized additive main effects/multiplicative interaction models.",
+    "evidence": [
+      {
+        "location": "sections3.1,7.1,7.4; PDFpp6,25,39",
+        "kind": "official_technical_document_partial_read",
+        "summary": "RC log mean equals row plus column effects plus bilinear interaction; GAMMI extends to multiple interaction components. Low-rank field plus row/column effects is a direct established statistical comparator."
+      }
+    ],
+    "limitations": [
+      "Current PDF metadata gives61pages; exact authors/date/version not audited.",
+      "Vignette references older primary model papers; those papers not independently read in B08."
+    ],
+    "unknowns": [
+      "exact document bibliography/version",
+      "code license/commit",
+      "image-conditioned transfer performance"
+    ],
+    "sources": [
+      {
+        "url": "https://cran.r-project.org/web/packages/gnm/vignettes/gnmOverview.pdf",
+        "access": "official_primary_technical_document_partial_read",
+        "query_id": "B08-N1-R12"
+      }
+    ],
+    "date_audited": "2026-09-19",
+    "registry_action": "propose_new_study_after_exact_identifier_review",
+    "already_registered_study": false,
+    "novel_method_claim": "not_established_for_project",
+    "audit_updates": [
+      {
+        "batch": "B08-N1",
+        "date": "2026-09-19",
+        "source": "literature/innovation_n1_b08.md",
+        "scope": "innovation/transfer audit and analytic counterexamples; no scientific model run"
+      }
+    ]
+  }
+]

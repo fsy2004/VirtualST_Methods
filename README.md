@@ -2,7 +2,7 @@
 
 目标：从 H&E/组织病理图像预测空间基因表达，以 spot 级任务为核心，研究具有实质方法学意义的新算法或重大改进。Nature Methods 是研究设计质量参照，不是已取得的成果等级。
 
-当前：2026-09-19，用户已选N1/N3并要求优先创新范式、计算机迁移、模型代码与实施准备。B06已形成条件交互场/保护恢复及共享参照语义预算两个候选；B07补齐配平原生对照、四角色校准、特征文件和完成模型状态恢复，142项行为测试通过；见 [本次实施交付](outputs/B07_IMPLEMENTATION.md)、[方法蓝图](outputs/B06_METHOD_BLUEPRINT.md)、[完整规范](protocols/method_spec_v0.2.md)、[架构图](outputs/B06_METHOD_ARCHITECTURE.svg)。下一步闭合具体真实资源与R0否证设计。没有真实训练、有效性、新颖性或期刊达标结论。A1–A3旧实现冻结；未来租卡意向未启动服务器。
+当前：2026-09-19，D024/D025要求先以最新理论和独立思考实质推进核心瓶颈，不因已有同类方法退到狭小切口。B08形成[N1/N3创新主线](outputs/B08_INNOVATION_MAINLINE.md)及[v0.3研究蓝图](protocols/innovation_program_v0.3.md)：N1面向新患者完整表达图的共享关系与情境协同；N3面向全片空间分子查询的共同场风险与可扩展求解。二者是新提案，尚未实现/验证。现有代码仍对应[B07实施](outputs/B07_IMPLEMENTATION.md)、[v0.2规范](protocols/method_spec_v0.2.md)，此前142项行为测试通过；本轮未重新训练或扩展原型。下一步B09统一对象、实现最小分工/双界机制，再进入真实否证。无有效性、新颖性或期刊达标结论，A1–A3仍冻结。
 
 接续顺序：遵循 `AGENTS.md`，压缩/新会话/交接后先完整读 `USER_RESEARCH_PROMPT.md`、`PLAN.md`、`STATE.md`，再读相关 `DECISIONS.md`、协议和证据。原始 prompt 已逐字保存并登记 SHA-256；后续用户修订进入决策记录，不静默重写原文。唯一当前总方案是 `PLAN.md`。
 

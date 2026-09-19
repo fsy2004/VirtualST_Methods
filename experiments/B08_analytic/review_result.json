@@ -1,0 +1,31 @@
+{
+  "status": "all_exact_review_counterexamples_verified",
+  "at_utc": "2026-09-19T09:20:44.490038+00:00",
+  "elapsed_seconds": 0.00017559999832883477,
+  "config_sha256": "4c5a7b05ed6e224fa31e782315d71105a1f9f61b916fff353113e03b0e61a47f",
+  "source_sha256": "cf2604868862ae11f6fc6998725586a64a3ff1199750815ddbcc5c4d7407e525",
+  "row_risk_differences": [
+    "-3/4",
+    "-3/4"
+  ],
+  "full_field_risks": {
+    "H": "100",
+    "C": "1"
+  },
+  "shared_parameter_before_after": [
+    "1",
+    "1/2"
+  ],
+  "low_rank_attack_feasible": false,
+  "pinv_projection": [
+    "0",
+    "0"
+  ],
+  "radius_q": "1/4",
+  "global_attack_cost": "1",
+  "strict_bad_weight": "5000001/10000000",
+  "eta": "1/2",
+  "scientific_training": false,
+  "parameter_search": false,
+  "scope": "Checks the written counterexamples only; no algorithm performance or novelty claim"
+}

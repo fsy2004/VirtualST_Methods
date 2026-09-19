@@ -1,0 +1,545 @@
+[
+  {
+    "study_id": "S2_OMICS_YUAN_2025",
+    "title": "Smart spatial omics (S2-omics) optimizes region of interest selection to capture molecular heterogeneity in diverse tissues",
+    "authors": [
+      "Musu Yuan",
+      "Kaitian Jin",
+      "Hanying Yan",
+      "Amelia Schroeder",
+      "Chunyu Luo",
+      "Sicong Yao",
+      "Bernhard Dumoulin",
+      "Jonathan Levinsohn",
+      "Tianhao Luo",
+      "Jean R. Clemenceau",
+      "Inyeop Jang",
+      "Minji Kim",
+      "Yunhe Liu",
+      "Minghua Deng",
+      "Emma E. Furth",
+      "Parker Wilson",
+      "Anupma Nayak",
+      "Idania Lubo",
+      "Luisa Maren Solis Soto",
+      "Linghua Wang",
+      "Jeong Hwan Park",
+      "Katalin Susztak",
+      "Tae Hyun Hwang",
+      "Mingyao Li"
+    ],
+    "year": 2025,
+    "identifiers": {
+      "doi": "10.1038/s41556-025-01811-w",
+      "pmid": "41298871",
+      "pmcid": "PMC12662399"
+    },
+    "versions": [
+      {
+        "id": "formal article; PMC XML accessed 2026-09-19",
+        "url": "https://www.nature.com/articles/s41556-025-01811-w",
+        "status": "published",
+        "date": "2025-11-26"
+      },
+      {
+        "id": "modified publication 2026 noted in PMC license metadata",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12662399/",
+        "date": "2026; exact notice/date not audited",
+        "status": "update_notice_not_read"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "abstract",
+      "full_text_partial"
+    ],
+    "task": "H&E-driven ROI/FOV design; optional assay-assisted cell label broadcast",
+    "input": "H&E image; user ROI size and optional histology-cluster preferences",
+    "output": "Selected physical ROIs/FOVs; optional whole-slide cell/community labels after actual ROI assays",
+    "training_extra": "UNI pathology embeddings; actual ROI labels for broadcasting only",
+    "inference_extra": "ROI selection H&E-only; broadcasting requires measured labels from selected ROIs",
+    "data": "Gastric Xenium, colorectal and kidney examples among tissue-specific analyses; source independence not audited",
+    "patient_split": "Sec23: each ROI-selection analysis n=1 by design; not a patient-held-out predictive benchmark",
+    "pretraining_overlap": "not_audited",
+    "preprocessing": "Sec13: image standardized to 0.5 micrometre pixels and 8 micrometre superpixels; UNI/local-global morphology features",
+    "metrics_unit": "ROI score; cell type/community broadcasting metrics and ROI/pathologist overlap; no statistical tests according to Sec23",
+    "fairness": "No project head-to-head experiment performed",
+    "code": "https://github.com/ddb-qiwang/S2Omics ; paper software v1.0.0; repository not read",
+    "weights": "not_audited",
+    "license": "Article CC BY-NC-ND4.0; code license not audited",
+    "independent_reproduction": "not_performed",
+    "author_claims": "Morphology-based selection captures molecular heterogeneity while controlling acquisition area/cost",
+    "evidence": [
+      {
+        "location": "Sec16-19",
+        "kind": "primary_full_text_partial",
+        "summary": "ROI score combines histology-cluster balance, tissue coverage and size; sampled candidates/pairwise greedy; prior weights and multiple slides are supported."
+      },
+      {
+        "location": "Sec23",
+        "kind": "primary_full_text_partial",
+        "summary": "Each reported ROI optimization analysis uses one sample and no statistical test; code version1.0.0."
+      },
+      {
+        "location": "Results colorectal/CosMx kidney examples",
+        "kind": "primary_full_text_partial",
+        "summary": "Some broadcast evaluation uses overlap with measured expert ROI or model-enhanced labels; those are not measurements of every suggested ROI."
+      }
+    ],
+    "limitations": [
+      "Question-specific molecular discrimination must be compared with this existing ROI method; generic H&E ROI selection or prior-aware selection is not novel",
+      "Morphology cluster balance and pseudo-label consistency do not establish true molecular relationships everywhere",
+      "Formal article update notice and preprint lineage not yet fully audited"
+    ],
+    "unknowns": [
+      "Independent reproduction; complete version history and implementation audit"
+    ],
+    "sources": [
+      "https://www.nature.com/articles/s41556-025-01811-w",
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12662399/fullTextXML"
+    ],
+    "extraction_source": "literature/extractions/b08_n3.json",
+    "audit_date": "2026-09-19",
+    "cache": "work/b08_n3/s2omics.xml"
+  },
+  {
+    "study_id": "ICRC_ZHOU_2025",
+    "title": "Calibrating Decision Robustness via Inverse Conformal Risk Control",
+    "authors": [
+      "Wenbin Zhou",
+      "Shixiang Zhu"
+    ],
+    "year": 2025,
+    "identifiers": {
+      "arxiv": "2510.07750"
+    },
+    "versions": [
+      {
+        "id": "2510.07750v2",
+        "url": "https://arxiv.org/html/2510.07750v2",
+        "status": "preprint",
+        "date": "2026-01-29"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "abstract",
+      "full_text_partial"
+    ],
+    "task": "Risk estimation for robust predict-then-optimize; miscoverage-regret tradeoff",
+    "input": "Frozen predictor/robust policy family; exchangeable labeled calibration examples",
+    "output": "Conservative risk estimates and decision robustness tradeoff",
+    "training_extra": "Predictor independent of corresponding risk assessment sample",
+    "inference_extra": "Chosen robustness parameter; re-calibration sample for post-selection assessment",
+    "data": "not_audited",
+    "patient_split": "not_applicable_for_theory",
+    "pretraining_overlap": "not_audited",
+    "preprocessing": "not_audited",
+    "metrics_unit": "Expected loss/miscoverage/regret; fixed-lambda expectation guarantee distinguished from PAC statements",
+    "fairness": "No project head-to-head experiment performed",
+    "code": "not_audited",
+    "weights": "not_audited",
+    "license": "Article CC BY4.0; code license not audited",
+    "independent_reproduction": "not_performed",
+    "author_claims": "Inverse conformal risk estimates help select decision robustness via a calibrated miscoverage-regret frontier",
+    "evidence": [
+      {
+        "location": "Assumptions3.1-3.2, Thm3.4, Prop3.5",
+        "kind": "primary_full_text_partial",
+        "summary": "Exchangeability and bounded loss give a fixed-lambda expectation bound; an iid finite-sample deviation result is separate."
+      },
+      {
+        "location": "Sec3.3, Algorithm1, Corollary3.9",
+        "kind": "primary_full_text_partial",
+        "summary": "Selecting lambda on the same risk-assessment data can invalidate the fixed-lambda guarantee; independent selection and assessment splits are proposed."
+      },
+      {
+        "location": "Assumption3.6, AppendixC",
+        "kind": "primary_full_text_partial",
+        "summary": "Monotone regret tradeoff needs majorant consistency; the authors give an explicit nested-set counterexample when it fails."
+      }
+    ],
+    "limitations": [
+      "Not a patient-conditional guarantee",
+      "Risk-versus-information tradeoff and post-hoc robustness selection are prior work, not N3 novelty",
+      "Spatial report usefulness need not be monotone in set size"
+    ],
+    "unknowns": [
+      "Independent reproduction; complete version history and implementation audit"
+    ],
+    "sources": [
+      "https://arxiv.org/html/2510.07750v2"
+    ],
+    "extraction_source": "literature/extractions/b08_n3.json",
+    "audit_date": "2026-09-19",
+    "cache": "work/b08_n3/icrc.html"
+  },
+  {
+    "study_id": "ECP_BOUSIAS_2026",
+    "title": "eCP: Informative uncertainty quantification via Equivariantized Conformal Prediction with pre-trained models",
+    "authors": [
+      "Nikolaos Bousias",
+      "Lars Lindemann",
+      "George Pappas"
+    ],
+    "year": 2026,
+    "identifiers": {
+      "arxiv": "2602.03986"
+    },
+    "versions": [
+      {
+        "id": "2602.03986v1",
+        "url": "https://arxiv.org/html/2602.03986v1",
+        "status": "preprint",
+        "date": "2026-02-03"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "abstract",
+      "full_text_partial"
+    ],
+    "task": "Symmetry-based conformal uncertainty refinement",
+    "input": "Pretrained predictor, group action, labeled calibration data",
+    "output": "Equivariantized predictions and conformal sets",
+    "training_extra": "Frozen predictor; symmetry/group-invariant distribution assumptions",
+    "inference_extra": "Group transformations/averaging",
+    "data": "not_audited",
+    "patient_split": "not_applicable_for_theory",
+    "pretraining_overlap": "not_audited",
+    "preprocessing": "not_audited",
+    "metrics_unit": "Increasing-convex score order, CVaR and set-volume efficiency claims",
+    "fairness": "No project head-to-head experiment performed",
+    "code": "not_audited",
+    "weights": "not_audited",
+    "license": "Article CC BY4.0; code license not audited",
+    "independent_reproduction": "not_performed",
+    "author_claims": "Group symmetrization improves uncertainty informativeness and some score risks",
+    "evidence": [
+      {
+        "location": "Definitions4-6, Assumption1, Thm1-3",
+        "kind": "primary_full_text_partial",
+        "summary": "Group-invariant population/action and convex invariant scores support exchangeability-based CP and increasing-convex/CVaR consequences."
+      },
+      {
+        "location": "Sec4.2 Thm4",
+        "kind": "primary_full_text_partial",
+        "summary": "Stated random-quantile average inequality is a mean-score inequality, not fixed-quantile contraction."
+      },
+      {
+        "location": "Sec4.2 Thm5 and Sec5.1",
+        "kind": "project_analytic_counterexample_not_empirical",
+        "summary": "A project analytic counterexample under a finite cyclic group contradicts the stated general CVaR-gap upper bound in v1; see audit report for complete construction."
+      }
+    ],
+    "limitations": [
+      "Do not transfer Thm5 or fixed95%-quantile shrinkage without resolving the counterexample",
+      "The counterexample does not refute standard split conformal coverage",
+      "Real technical/patient shifts need not be exact group symmetries"
+    ],
+    "unknowns": [
+      "Independent reproduction; complete version history and implementation audit"
+    ],
+    "sources": [
+      "https://arxiv.org/html/2602.03986v1"
+    ],
+    "extraction_source": "literature/extractions/b08_n3.json",
+    "audit_date": "2026-09-19",
+    "cache": "work/b08_n3/ecp.html"
+  },
+  {
+    "authors": [
+      "Tan X",
+      "Mulay O",
+      "Xie J",
+      "MacDonald S",
+      "Kim T",
+      "Zhou C",
+      "Xiong Z",
+      "Tan SX",
+      "Ye N",
+      "McCart Reed A",
+      "Khosrotehrani K",
+      "Roosta F",
+      "Trzaskowski M",
+      "Simpson PT",
+      "Nguyen Q"
+    ],
+    "year": 2026,
+    "identifiers": {
+      "doi": "10.1038/s41467-026-68487-0",
+      "pmid": "41545411",
+      "pmcid": "PMC12917206"
+    },
+    "versions": [
+      {
+        "id": "10.1038/s41467-026-68487-0",
+        "date": "2026-01-16",
+        "status": "journal",
+        "url": "https://doi.org/10.1038/s41467-026-68487-0"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "abstract",
+      "full_text_partial"
+    ],
+    "task": "spot expression distribution prediction and separate cell-type classification",
+    "input": "H&E patches",
+    "output": "NB parameters; ensemble uncertainty; separate type classifier",
+    "training_extra": "paired ST, image foundation models depending variant",
+    "inference_extra": "Read image-tile regression interface uses no target RNA; full preprocessing/ensemble/deployment pipeline still not audited.",
+    "data": "multiple tissue/platform settings; author counts must not be equated to independent patients",
+    "patient_split": "Results describe several held-out/LOOCV/external modes; patient-source mapping unresolved",
+    "pretraining_overlap": "not_audited",
+    "preprocessing": "stain normalization and tile QC; gene-fit boundary not audited",
+    "metrics_unit": "PCC, spatial scores; NB ensemble variance; calibration coverage not established by this audit",
+    "fairness": "multiple encoder/ensemble variants; capacity/information budgets require separate matching",
+    "code": "https://github.com/BiomedicalMachineLearning/STimage",
+    "weights": "not_audited",
+    "license": "BSD3-Clause reported explicitly in formal article Code availability; repository not independently inspected",
+    "independent_reproduction": "not_performed",
+    "author_claims": "NB distribution and ensemble quantify aleatoric/epistemic uncertainty",
+    "evidence": [
+      {
+        "location": "Sec25 Eq7",
+        "kind": "primary_full_text_partial",
+        "summary": "Gene-by-spot NB mixture variance decomposes into variance of ensemble means and mean conditional NB variances; this does not identify across-region covariance."
+      },
+      {
+        "location": "Sec15/32",
+        "kind": "primary_full_text_partial",
+        "summary": "Authors evaluate bulk expression and clinical associations, including a separate treatment-response cohort with nested5fold analysis; these endpoints do not validate every local spatial relationship."
+      }
+    ],
+    "limitations": "NB and ensemble variance decomposition is distinct from finite-sample patient-shift coverage; supplementary PDF not read; clinical endpoint nested validation does not establish spot expression interval coverage.",
+    "unknowns": [
+      "Source-patient mapping",
+      "Pretraining overlap",
+      "Ensemble/preprocessing call chain and full supplements",
+      "Independent scientific reproduction"
+    ],
+    "sources": [
+      "https://doi.org/10.1038/s41467-026-68487-0",
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12917206/fullTextXML"
+    ],
+    "study_id": "STIMAGE_TAN_2026",
+    "title": "Robust and interpretable prediction of gene markers and cell types from spatial transcriptomics data.",
+    "related_studies": [
+      {
+        "doi": "10.1101/2023.05.14.540710",
+        "relation": "possible earlier STimage version; lineage changes not compared"
+      }
+    ],
+    "audit_updates": [
+      {
+        "study_id": "STIMAGE_TAN_2026",
+        "identifiers": {
+          "doi": "10.1038/s41467-026-68487-0",
+          "pmcid": "PMC12917206"
+        },
+        "reading_depth": [
+          "metadata",
+          "abstract",
+          "full_text_partial",
+          "implementation_static_partial"
+        ],
+        "estimand": "Per-gene H&E-conditioned NB count distribution; model ensemble variance decomposition; separate cell classification entropy.",
+        "training": "paired images/ST; image encoder variants; ensembles varied by random seed/model",
+        "calibration": "No independent conformal calibration protocol established in the selected Methods; supplemental analyses remain unread.",
+        "deployment": "Inspected CNN_NB_multiple_genes interface consumes image tile only. Full preprocessing/prediction contract not audited.",
+        "guarantee": "NB likelihood and total-variance decomposition are modeling statements, not distribution-free finite-sample patient-shift coverage guarantees.",
+        "cross_patient_evidence": "Reported external prediction/OOD and downstream clinical evaluations; they do not directly establish calibrated spot/gene coverage.",
+        "source_anchors": [
+          {
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12917206/fullTextXML",
+            "locations": [
+              "Par61",
+              "Par67-Par68",
+              "Par14",
+              "Par20",
+              "Par94"
+            ]
+          },
+          {
+            "repo": "BiomedicalMachineLearning/STimage",
+            "commit": "5a9696c3568a4f2728c96ed978bd60780eb437ec",
+            "path": "stimage/_model.py",
+            "lines": [
+              [
+                36,
+                77
+              ],
+              [
+                80,
+                114
+              ],
+              [
+                184,
+                249
+              ]
+            ]
+          }
+        ],
+        "limitations": [
+          "72,227,480-byte main supplement not downloaded due budget",
+          "ensemble/prediction code and paper-run commit not yet mapped",
+          "No independent reproduction or formal theorem validation"
+        ],
+        "batch": "B02",
+        "date": "2026-09-18",
+        "audit_file": "literature/b02_uncertainty.md"
+      }
+    ],
+    "extraction_source": "literature/extractions/b08_n3.json",
+    "audit_date": "2026-09-19",
+    "cache": "work/b08_n3/stimage.xml",
+    "audit_update": "B08 independently read formal XML Sec3/5/6/15/24/25/32; retain earlier observation/history separately"
+  },
+  {
+    "study_id": "STFLOW_HUANG_2025",
+    "title": "Scalable Generation of Spatial Transcriptomics from Histology Images via Whole-Slide Flow Matching",
+    "authors": [
+      "Tinglin Huang",
+      "Tianyu Liu",
+      "Mehrtash Babadi",
+      "Wengong Jin",
+      "Zhitao Ying"
+    ],
+    "year": 2025,
+    "identifiers": {
+      "arxiv": "2506.05361",
+      "pmlr": "v267/huang25t"
+    },
+    "versions": [
+      {
+        "id": "arxiv2506.05361v1; ICML2025 same family",
+        "url": "https://arxiv.org/html/2506.05361v1",
+        "status": "inspected_version; see date/lineage note",
+        "date": "see version ID; first-submission history not fully audited"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "abstract",
+      "full_text_partial"
+    ],
+    "task": "Whole-slide H&E-to-expression generation",
+    "input": "Whole-slide H&E patch features from pathology foundation models plus spatial coordinates",
+    "output": "Joint whole-slide gene expression generated by a flow-matching denoiser",
+    "training_extra": "Paired ST labels; foundation image features; flow interpolation between observed expression and prior draws. Exact fit boundaries not audited.",
+    "inference_extra": "Image features, coordinates, prior expression draw and iterative denoising; no measured target expression in the described generation algorithm.",
+    "data": "Author evaluates HEST-1k and STImage-1K4M;17 benchmark datasets reported in introduction. Counts and source independence not independently verified.",
+    "patient_split": "AppendixA2 distinguishes HEST patient splits from STImage slide-level random8:1:1; source mapping not independently audited.",
+    "pretraining_overlap": "not_audited",
+    "preprocessing": "AppendixA2 predicts top50HVG; fitting boundary not established in this reading.",
+    "metrics_unit": "Author PCC/marker and efficiency claims; precise patient/source aggregation not audited in this partial read",
+    "fairness": "No new head-to-head comparison performed",
+    "code": "https://github.com/Graph-and-Geometric-Learning/STFlow",
+    "weights": "not_audited",
+    "license": "Repository API license unknown; no source reuse authorized by this metadata",
+    "independent_reproduction": "not_performed",
+    "author_claims": "Section3 models whole-slide joint expression using flow matching, a ZINB-compatible prior and spatial invariant denoising.",
+    "evidence": [
+      {
+        "location": "Sec3.2-3.3",
+        "kind": "primary_full_text_partial",
+        "summary": "Flow matching generates joint whole-slide expression; neighborhood attention includes evolving expression and spatial features."
+      },
+      {
+        "location": "AppendixB/TableA2",
+        "kind": "primary_full_text_partial",
+        "summary": "HEST source patients/splits listed separately from STImage slide-level8:1:1; selected STImage organs must exceed correlation0.1 according to appendix. Selection history requires source/code audit."
+      },
+      {
+        "location": "Sec4.2",
+        "kind": "primary_full_text_partial",
+        "summary": "Marker prediction examples and fold/seed averaging do not independently establish downstream clinical benefits."
+      }
+    ],
+    "limitations": [
+      "Generative samples do not by themselves certify conditional distributions or atomic report purity. This read does not independently verify splits, pretraining overlap or performance."
+    ],
+    "unknowns": [
+      "Full proof/code/version-history audit incomplete; novelty and empirical transfer not established"
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2506.05361v1",
+        "location": "Sections2 and3.1-3.3; repo metadata read",
+        "accessed": "2026-09-19"
+      }
+    ],
+    "extraction_source": "literature/extractions/b08_n3.json",
+    "audit_date": "2026-09-19",
+    "audit_update": "B08 local cached primary-text reread extends B06 methods reading to AppendixB/A2; no network re-fetch.",
+    "cache": "work/b06_n3/stflow.html"
+  },
+  {
+    "study_id": "TRUECAM_ZHANG_2026",
+    "title": "Implementing trust in non-small cell lung cancer diagnosis with a conformalized uncertainty-aware AI framework",
+    "authors": [
+      "Xiaoge Zhang",
+      "Tao Wang",
+      "Chao Yan",
+      "Fedaa Najdawi",
+      "Kai Zhou",
+      "Yuan Ma",
+      "Yiu-ming Cheung",
+      "Maximus C. F. Yeung",
+      "Bradley A. Malin"
+    ],
+    "year": 2026,
+    "identifiers": {
+      "doi": "10.1038/s41551-026-01694-8",
+      "pmid": "42337062"
+    },
+    "versions": [
+      {
+        "id": "formal article",
+        "url": "https://www.nature.com/articles/s41551-026-01694-8",
+        "status": "published",
+        "date": "2026-06-23"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "abstract"
+    ],
+    "task": "Adjacent pathology diagnostic classification",
+    "input": "Histopathology images",
+    "output": "Diagnostic classification and uncertainty",
+    "training_extra": "not_applicable_or_not_audited",
+    "inference_extra": "not_applicable_or_not_audited",
+    "data": "not_audited",
+    "patient_split": "not_applicable_for_theory",
+    "pretraining_overlap": "not_audited",
+    "preprocessing": "not_audited",
+    "metrics_unit": "not_audited",
+    "fairness": "No project head-to-head experiment performed",
+    "code": "not_audited",
+    "weights": "not_audited",
+    "license": "not_audited",
+    "independent_reproduction": "not_performed",
+    "author_claims": "Uncertainty-aware pathology diagnosis combines OOD handling, tile selection and conformalization",
+    "evidence": [
+      {
+        "location": "Author abstract and exact-DOI EuropePMC metadata",
+        "kind": "primary_abstract_metadata",
+        "summary": "Diagnostic classification adjacent to N3; detailed formal methods not accessed."
+      }
+    ],
+    "limitations": [
+      "Not spot expression prediction",
+      "Nature full-text access returned challenge/redirect; methods and guarantees not audited"
+    ],
+    "unknowns": [
+      "Independent reproduction; complete version history and implementation audit"
+    ],
+    "sources": [
+      "https://www.nature.com/articles/s41551-026-01694-8"
+    ],
+    "extraction_source": "literature/extractions/b08_n3.json",
+    "audit_date": "2026-09-19"
+  }
+]

@@ -1,0 +1,399 @@
+[
+  {
+    "date_audited": "2026-09-19",
+    "reading_depth": [
+      "metadata",
+      "full_text_partial"
+    ],
+    "registry_action": "propose_new_study_after_exact_identifier_review",
+    "already_registered_study": false,
+    "pretraining_overlap": "not_independently_audited",
+    "independent_reproduction": "not_performed",
+    "weights": "not_downloaded",
+    "novel_method_claim": "not_established_for_project",
+    "audit_updates": [
+      {
+        "batch": "B08-REVIEW",
+        "date": "2026-09-19",
+        "source": "literature/innovation_review_b08.md",
+        "scope": "task-driven concepts saved before B08 search; targeted use-case and competing mechanism review; no scientific fitting"
+      }
+    ],
+    "study_id": "TISSUE_2024",
+    "title": "TISSUE: uncertainty-calibrated prediction of single-cell spatial transcriptomics improves downstream analyses",
+    "authors": [
+      "Eric D. Sun",
+      "Rong Ma",
+      "Paloma Navarro Negredo",
+      "Anne Brunet",
+      "James Zou"
+    ],
+    "year": 2024,
+    "identifiers": {
+      "doi": "10.1038/s41592-024-02184-y",
+      "preprint_doi": "10.1101/2023.04.25.538326",
+      "pmcid": "PMC10168375",
+      "pmid": "38347138"
+    },
+    "versions": [
+      {
+        "id": "PMC10168375.2",
+        "date": "2023-09-03",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168375/",
+        "status": "updated_preprint_body_partial_read"
+      },
+      {
+        "id": "Nature Methods 21:444-454",
+        "date": "2024-02-12",
+        "url": "https://doi.org/10.1038/s41592-024-02184-y",
+        "status": "published_metadata_and_abstract_located; full_published_pdf_body_not_downloaded"
+      }
+    ],
+    "task": "reference_driven_single_cell_expression_completion_with_uncertainty_and_downstream_analysis",
+    "input": "Spatial coordinates, measured target-tissue RNA panel, scRNA reference and base imputation predictions",
+    "output": "Unmeasured expression with calibrated intervals; uncertainty-aware tests, filtering, clustering and supervised analyses",
+    "training_extra": "RNA across measured calibration genes and reference data; tenfold gene holdout in read preprint",
+    "inference_extra": "Target-tissue measured RNA required in demonstrated completion workflow; not H&E-only",
+    "data": "Preprint benchmark and mouse SVZ MERFISH case study; Results opening says eight datasets while other sections/abstract say eleven; no independent count/patient mapping audit",
+    "patient_split": "Gene holdout/cell-gene score strata; not demonstrated new-patient calibration protocol",
+    "preprocessing": "Neighborhood variability; predicted-expression PCA/kmeans cell/gene strata; small strata pooled; exact full-version differences unknown",
+    "metrics_unit": "Cell-gene coverage; downstream false discoveries/classification/clustering; no audited patient-level head-to-head",
+    "fairness": "A matched H&E-only adaptation must replace target RNA similarity and recalibrate across independent patients; original direct use has extra deployment information",
+    "code": "https://github.com/sunericd/TISSUE (paper linked); attempted raw main/README.md returned404; existence/commit/license not independently inspected",
+    "license": "Read preprint XML CC BY4.0; code license and published PDF reuse not audited",
+    "author_claims": "Uncertainty calibration improves imputed-gene downstream analyses",
+    "evidence": [
+      {
+        "location": "Methods: Cross-validated spatial gene expression prediction; Stratified cell and gene grouping",
+        "kind": "primary_preprint_fulltext_partial",
+        "summary": "Measured genes are held out in ten folds; score distributions stratify cell-gene groups."
+      },
+      {
+        "location": "Methods: Coverage guarantee, Proposition1",
+        "kind": "primary_preprint_theory_partial",
+        "summary": "Assumption states iid gene columns; not a theorem for independent new patients or selected spatial-region FDP."
+      },
+      {
+        "location": "Methods: multiple imputation and modified two-sample tests; Discussion",
+        "kind": "primary_preprint_methods_partial",
+        "summary": "Imputations sample calibrated errors and inflate uncertainty in downstream testing; sparse genes/rare noncolocalized types listed as limits."
+      }
+    ],
+    "limitations": [
+      "Published versus updated-preprint method/result changes not verified",
+      "Original target-RNA/reference information differs from H&E-only",
+      "Local uncertainty can miss uniform biased predictions; statement is a project analytic concern, not independently reproduced failure"
+    ],
+    "unknowns": [
+      "Published fulltext changes",
+      "Patient/source independence",
+      "Official code branch/version/license",
+      "Matched H&E-only performance"
+    ],
+    "sources": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10168375/fullTextXML",
+        "access": "primary_preprint_partial_read",
+        "query_id": "B08-REVIEW-R10",
+        "cachehash": "f566906fba6b83e708e4a4452cfab900d8553f0b23205e892d7058c833111d65"
+      },
+      {
+        "url": "https://web.stanford.edu/group/brunet/Sun%20et%20al%202024.pdf",
+        "access": "headers_only_body_declined_19423650bytes",
+        "query_id": "B08-REVIEW-R07"
+      }
+    ]
+  },
+  {
+    "date_audited": "2026-09-19",
+    "reading_depth": [
+      "metadata",
+      "full_text_partial"
+    ],
+    "registry_action": "propose_new_study_after_exact_identifier_review",
+    "already_registered_study": false,
+    "pretraining_overlap": "not_independently_audited",
+    "independent_reproduction": "not_performed",
+    "weights": "not_downloaded",
+    "novel_method_claim": "not_established_for_project",
+    "audit_updates": [
+      {
+        "batch": "B08-REVIEW",
+        "date": "2026-09-19",
+        "source": "literature/innovation_review_b08.md",
+        "scope": "task-driven concepts saved before B08 search; targeted use-case and competing mechanism review; no scientific fitting"
+      }
+    ],
+    "study_id": "S2OMICS_2025",
+    "title": "Smart spatial omics (S2-omics) optimizes region of interest selection to capture molecular heterogeneity in diverse tissues",
+    "authors": [
+      "Musu Yuan",
+      "Kaitian Jin",
+      "Hanying Yan",
+      "Amelia Schroeder",
+      "Chunyu Luo",
+      "Sicong Yao",
+      "Bernhard Dumoulin",
+      "Jonathan Levinsohn",
+      "Tianhao Luo",
+      "Jean R. Clemenceau",
+      "Inyeop Jang",
+      "Minji Kim",
+      "Yunhe Liu",
+      "Minghua Deng",
+      "Emma E. Furth",
+      "Parker Wilson",
+      "Anupma Nayak",
+      "Idania Lubo",
+      "Luisa Maren Solis Soto",
+      "Linghua Wang",
+      "Jeong Hwan Park",
+      "Katalin Susztak",
+      "Tae Hyun Hwang",
+      "Mingyao Li"
+    ],
+    "year": 2025,
+    "identifiers": {
+      "doi": "10.1038/s41556-025-01811-w",
+      "preprint_doi": "10.1101/2025.09.21.677634",
+      "pmcid": "PMC12458107"
+    },
+    "versions": [
+      {
+        "id": "PMC12458107.1",
+        "title": "Designing smart spatial omics experiments with S2Omics",
+        "date": "2025-09-21",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12458107/",
+        "status": "preprint_body_partial_read"
+      },
+      {
+        "id": "Nature Cell Biology27(12):2225-2238",
+        "date": "2025-11-26",
+        "print_date": "2025-12",
+        "url": "https://doi.org/10.1038/s41556-025-01811-w",
+        "status": "published_metadata_verified; body_not_read_in_this_subtask"
+      }
+    ],
+    "task": "histology_guided_spatial_omics_ROI_FOV_experiment_design",
+    "input": "H&E foundation-model embeddings and physical ROI size; optional prior tissue priorities",
+    "output": "Selected ROIs/FOVs; optional whole-slide cell-type/community broadcasting",
+    "training_extra": "No target RNA for basic ROI selection; molecular labels from profiled regions for broadcasting",
+    "inference_extra": "ROI selector H&E-only; downstream broadcaster uses target-region RNA, a separate information budget",
+    "data": "Read examples: full gastric Xenium, colon VisiumHD with expert-selected regions, kidney CosMx with incomplete capture; total independent source-patient count not audited",
+    "patient_split": "Multiple tissue examples; not verified patient-calibrated risk or independent prospective selection test",
+    "preprocessing": "Histology clustering; coverage/balance/size score; multi-ROI sampled pair search; multi-section concatenation",
+    "metrics_unit": "ROI scores, measured-label broadcasting accuracy, enhanced-label consistency, expert ROI overlap; these support distinct conclusions",
+    "fairness": "Selection is a strong H&E-only baseline. Do not treat RNA-informed broadcasting as RNA-free or enhanced labels as independent truth",
+    "code": "https://github.com/ddb-qiwang/S2Omics (preprint linked); commit/implementation not read",
+    "license": "Read preprint XML CC BY-NC-ND4.0; published and code licenses not audited",
+    "author_claims": "Representative histological ROI selection can preserve molecular heterogeneity and guide spatial-omics design",
+    "evidence": [
+      {
+        "location": "Methods: ROI selection without prior knowledge; ROI scores; optimal number of ROIs",
+        "kind": "primary_preprint_methods_partial",
+        "summary": "Balances histology cluster representation, valid tissue coverage and size; multi-ROI strategy and marginal score stopping are already present."
+      },
+      {
+        "location": "Results: gastric, colon, kidney applications; Evaluation criteria",
+        "kind": "primary_preprint_results_partial",
+        "summary": "Gastric complete-measurement retrospective comparison is distinct from partially measured colon regions and kidney enhanced-label consistency."
+      },
+      {
+        "location": "Crossref publication metadata",
+        "kind": "official_metadata",
+        "summary": "Online2025-11-26 and print2025-12; volume27 issue12 pages2225-2238. Corrects initial 2026 attribution."
+      }
+    ],
+    "limitations": [
+      "Composition/community preservation is not automatically molecular-state contrast recovery",
+      "Preprint-to-final body changes not compared",
+      "Unknown patient independence and encoder overlap"
+    ],
+    "unknowns": [
+      "Formal-version result changes",
+      "Prospective external evaluation breadth",
+      "Fixed official code/license",
+      "Matched query-risk performance"
+    ],
+    "sources": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12458107/fullTextXML",
+        "access": "primary_preprint_partial_read",
+        "query_id": "B08-REVIEW-R06",
+        "cachehash": "5dbca326a7d173629b232ebabcdede43830f2470c1d3cb2f7cdabc57c35a565e"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1038/s41556-025-01811-w",
+        "access": "official_publication_metadata",
+        "query_id": "B08-REVIEW-R11",
+        "cachehash": "b4750b080f7ba4157b8c77511d4df6107de9c70f093b044780fa50f96f17beb3"
+      }
+    ]
+  },
+  {
+    "date_audited": "2026-09-19",
+    "reading_depth": [
+      "metadata",
+      "full_text_partial"
+    ],
+    "registry_action": "propose_new_study_after_exact_identifier_review",
+    "already_registered_study": false,
+    "pretraining_overlap": "not_independently_audited",
+    "independent_reproduction": "not_performed",
+    "weights": "not_downloaded",
+    "novel_method_claim": "not_established_for_project",
+    "audit_updates": [
+      {
+        "batch": "B08-REVIEW",
+        "date": "2026-09-19",
+        "source": "literature/innovation_review_b08.md",
+        "scope": "task-driven concepts saved before B08 search; targeted use-case and competing mechanism review; no scientific fitting"
+      }
+    ],
+    "study_id": "SPATIALFINDER_2026",
+    "title": "SpatialFinder: a human-in-the-loop vision-language framework for prioritizing high-value regions in spatial transcriptomics",
+    "authors": [
+      "Jonathan Xu",
+      "Michelle Jiang",
+      "Shunsuke Koga",
+      "Nancy Zhang",
+      "Zhi Huang"
+    ],
+    "year": 2026,
+    "identifiers": {
+      "doi": "10.3389/fbinf.2026.1746714",
+      "pmcid": "PMC13124733",
+      "pmid": "42064250"
+    },
+    "versions": [
+      {
+        "id": "Frontiers in Bioinformatics2026",
+        "date": "2026-04-15",
+        "url": "https://doi.org/10.3389/fbinf.2026.1746714",
+        "status": "published_body_methods_results_limitations_partial_read"
+      }
+    ],
+    "task": "histology_and_expert_guided_ROI_prioritization_for_spatial_profiling",
+    "input": "MUSK patch embeddings; PLIP nucleus embeddings; per-tissue pathologist labels/text query",
+    "output": "Non-overlapping physically sized ROIs ranked for diversity or target-cell enrichment",
+    "training_extra": "Single pathologist annotated each of four tissues; reported19-49min per tissue; pretrained pathology VLMs",
+    "inference_extra": "Human feedback on target tissue in studied workflow; no target RNA used to compute selection scores",
+    "data": "Four public10x VisiumHD tissue types: lung/colon/prostate cancer and noncancer kidney; independent patient count/mapping not audited",
+    "patient_split": "Per-tissue expert fitting; cross-patient deployment not established by four-tissue result",
+    "preprocessing": "Nuclear segmentation; fixed VLM; UMAP fitted across current tissue patches; diversity and target-cell weighted scores",
+    "metrics_unit": "RNA-marker-derived cell-type entropy/tumor enrichment ranking; Spearman/overlap; no patient-tail molecular-query guarantee",
+    "fairness": "Expert time and extra target annotations must be matched; RNA-marker composition proxy should not be relabeled biological state truth",
+    "code": "No official repository/license audited in this subtask; manuscript references TissueLab/NuClass",
+    "license": "Published XML CC BY; upstream encoder/code licenses not audited",
+    "author_claims": "Human-guided semantic/structural ROI ranking improves diversity and targeted selection",
+    "evidence": [
+      {
+        "location": "Methods2.3-2.5: pathologist classification, ROI scoring, experimental validation",
+        "kind": "primary_published_methods_partial",
+        "summary": "VLM and expert-cell scores select approximately500um ROIs; reference ranking derives cell types from normalized RNA marker means."
+      },
+      {
+        "location": "Limitations",
+        "kind": "primary_published_discussion",
+        "summary": "Single annotator, per-tissue retraining, four-tissue VisiumHD scope and mismatch between global ranking and top-few selection are acknowledged."
+      }
+    ],
+    "limitations": [
+      "Composition proxy cannot establish same-composition state discovery",
+      "No independent prospective sampling or diagnostic validation established here",
+      "No donor-level risk audit"
+    ],
+    "unknowns": [
+      "Source patient mapping",
+      "Representation contamination",
+      "Interobserver variability",
+      "Matched-budget molecular-query utility"
+    ],
+    "sources": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13124733/fullTextXML",
+        "access": "primary_published_partial_read",
+        "query_id": "B08-REVIEW-R05",
+        "cachehash": "1251e3e776851c4abb7cef9e9ddde93b3edd50ff9b521ca8e3d5c998ca398fe7"
+      }
+    ]
+  },
+  {
+    "date_audited": "2026-09-19",
+    "reading_depth": [
+      "metadata",
+      "full_text_partial"
+    ],
+    "registry_action": "propose_new_study_after_exact_identifier_review",
+    "already_registered_study": false,
+    "pretraining_overlap": "not_independently_audited",
+    "independent_reproduction": "not_performed",
+    "weights": "not_downloaded",
+    "novel_method_claim": "not_established_for_project",
+    "audit_updates": [
+      {
+        "batch": "B08-REVIEW",
+        "date": "2026-09-19",
+        "source": "literature/innovation_review_b08.md",
+        "scope": "task-driven concepts saved before B08 search; targeted use-case and competing mechanism review; no scientific fitting"
+      }
+    ],
+    "study_id": "GMP_MMDG_2026",
+    "title": "Balancing Multimodal Domain Generalization via Gradient Modulation and Projection",
+    "authors": [
+      "Hongzhao Li",
+      "Guohao Shen",
+      "Shupan Li",
+      "Mingliang Xu",
+      "Muhammad Haris Khan"
+    ],
+    "year": 2026,
+    "identifiers": {
+      "arxiv": "2603.14175"
+    },
+    "versions": [
+      {
+        "id": "arXiv2603.14175v1",
+        "date": "2026-03-15",
+        "url": "https://arxiv.org/html/2603.14175v1",
+        "status": "preprint_body_partial_read; final_venue_not_verified"
+      }
+    ],
+    "task": "computer_method_multimodal_domain_generalization_gradient_conflict",
+    "input": "Modality-specific classification and domain-invariance losses/gradients",
+    "output": "Confidence-modulated and conflict-adaptive gradient updates",
+    "training_extra": "Modality/task/domain identities and gradients",
+    "inference_extra": "No target RNA; original task not ST",
+    "data": "Multimodal source/target domain benchmarks; no project ST experiments",
+    "patient_split": "not_an_ST_study",
+    "preprocessing": "Original representations/training pipeline not fully audited",
+    "metrics_unit": "Original source/target classification and optimizer ablations; no independent reproduction",
+    "fairness": "Directly relevant to adaptive protection claims; compare same-task objectives rather than importing extra modalities",
+    "code": "Official implementation/commit/license not inspected",
+    "license": "arXiv perpetual non-exclusive paper license; code reuse unknown",
+    "author_claims": "Separate and modulate classification/domain gradients; protect weaker task when conflict arises",
+    "evidence": [
+      {
+        "location": "Method: Conflict-Adaptive Gradient Projection; Experiments adaptive-projection ablation",
+        "kind": "primary_preprint_algorithm_partial",
+        "summary": "Selectively projects the stronger conflicting gradient, retaining the weaker; compares PCGrad, fixed protection and reverse protection."
+      }
+    ],
+    "limitations": [
+      "Gradient strength/confidence is not validation of transported biological relations",
+      "Domain-generalization results do not prove arbitrary patient-shift invariance"
+    ],
+    "unknowns": [
+      "Official code/final venue",
+      "Full theoretical assumptions and matched H&E-expression performance"
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2603.14175v1",
+        "access": "primary_preprint_partial_read",
+        "query_id": "B08-REVIEW-R08",
+        "cachehash": "51f00105b45c7e9c70581e9ccf0a7e0c86160b0740ecea7fa049eb878bffcf91"
+      }
+    ]
+  }
+]

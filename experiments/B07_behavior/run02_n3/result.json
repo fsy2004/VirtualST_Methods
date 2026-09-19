@@ -1,0 +1,399 @@
+{
+  "task": "N3",
+  "evidence_kind": "artificial_behavior",
+  "config_sha256": "68424fa4e400f51c1fda766858a51203a574047b229ac03ff9dfd07b59279f01",
+  "manifest_sha256": "60734d7a1fc8101a594432a9f3ee15313d942d6a6b44b436989f77c2ed58a034",
+  "manifest_snapshot_sha256": "60734d7a1fc8101a594432a9f3ee15313d942d6a6b44b436989f77c2ed58a034",
+  "source_sha256": {
+    "feature_io.py": "49318611fc12b23a3ad9ed2a9bed84b610832598238fe63ba3a6fb7d04bb3816",
+    "run_feature_experiment.py": "c695b6d8a958518700aaee42212f7697407e70f3e88925b0dac69d7c968eb444",
+    "method_contract.py": "395800995190dc6ce5dc0178573027918ec3af188d7a97888e2a58da7eb62cbc",
+    "method_training.py": "2addb6e1e0fcd5820dc54ed54536119cd29a16e785a84e3291ef075f1589d257",
+    "n1_conditional_field.py": "37fa5a8fdf9b9bfaa37a7f76822da902b7543af02175659ac81ba639b2cf8243",
+    "n1_product_moment.py": "3cfa114aae6f329e9ecc5f9a2e6a8e3f03efcc7fa41d5a361ca593b579177386",
+    "n1_benchmark.py": "0e9df99dafb32400c43306d8bc62fc28994b104cfc7210f249af28ca7c5da3c5",
+    "n3_semantic_budget.py": "06f02b4ced0e58131d6c901d14d665fb3590cb7b886e3e85bc0f7d92895c82d5",
+    "n3_pipeline.py": "4b9e5b0338b3beb7a4cce32076ae995844e2629ae2f51c8b7ff7c24f8cee7e3b"
+  },
+  "scientific_validity_established": false,
+  "raw_data_copied": false,
+  "installed_or_downloaded": false,
+  "result": {
+    "status": "completed",
+    "trace": [
+      {
+        "step": 1,
+        "patient_mean_joint_mask_nll": 0.9993260779407838,
+        "n_patients": 2,
+        "elapsed_seconds": 0.030999999999039574
+      },
+      {
+        "step": 2,
+        "patient_mean_joint_mask_nll": 0.9990409834294651,
+        "n_patients": 2,
+        "elapsed_seconds": 0.030999999999039574
+      }
+    ],
+    "steps_completed": 2,
+    "fit_config": {
+      "max_steps": 2,
+      "max_wall_seconds": 10.0,
+      "seed": 17,
+      "hidden_dim": 3,
+      "learning_rate": 0.001,
+      "quadrature_points": 5,
+      "device": "cpu",
+      "objective": "shared_reference_joint_probit_mask_nll_patient_equal",
+      "elapsed_seconds": 0.030999999999039574,
+      "time_scope": "cooperative_total_call"
+    },
+    "calibration": {
+      "plan_signature": "84857a3550e59dd8a3516d5652b2b027b4a0efce45fdf00944e2fb10bbce755d",
+      "fit_signature": "944faf29efcd3d23e6c22df89a3a3d1fd2c554abd78e68f0e8042bd45041e115",
+      "geometry_signature": "856517fae8567f08afbddf73ce9e583c9ac09c3a20afadf7f96a08b785a48aa9",
+      "calibration_inputs": [
+        [
+          "C0",
+          "98255caa0cbdf463f6323fa524209edba8b3fc037da6098b3f149f1a9c39c907",
+          "fbe3103c9681ba1992969bf0b911fc463385e25b7342b9d8a9f66e59a1d7a799",
+          "5bc9c4def74b903b945b911eb0932c21aa708667e076f2784f2c25b0c453ca4e"
+        ],
+        [
+          "C1",
+          "8e456d898b7167bdca692c30cfd092bf782fb07cac1cf207ac6c1840fcb1551e",
+          "7ee0e95563c8e0c2436d1531ebd56fcc4648cd2488efff1b7715da86ca8e76af",
+          "5bc9c4def74b903b945b911eb0932c21aa708667e076f2784f2c25b0c453ca4e"
+        ],
+        [
+          "C2",
+          "b4565da1825fc9f4cb91d2f94872250b9f2400acfd3fad236c652ec17a13b807",
+          "03d635f813cdf9d6cd5e0b02a6a3e9e9156a384e33fabf6592fef56f1aad0df6",
+          "5bc9c4def74b903b945b911eb0932c21aa708667e076f2784f2c25b0c453ca4e"
+        ]
+      ],
+      "scores": [
+        [
+          "shared_reference",
+          [
+            {
+              "fraction": [
+                81129638414606681695789005144064,
+                114141437159306181148275758943829
+              ]
+            },
+            {
+              "fraction": [
+                0,
+                1
+              ]
+            },
+            {
+              "fraction": [
+                0,
+                1
+              ]
+            }
+          ]
+        ],
+        [
+          "marginal_max",
+          [
+            {
+              "fraction": [
+                81129638414606681695789005144064,
+                114141437159306181148275758943829
+              ]
+            },
+            {
+              "fraction": [
+                0,
+                1
+              ]
+            },
+            {
+              "fraction": [
+                0,
+                1
+              ]
+            }
+          ]
+        ],
+        [
+          "marginal_sum",
+          [
+            {
+              "fraction": [
+                81129638414606681695789005144064,
+                114141437159306181148275758943829
+              ]
+            },
+            {
+              "fraction": [
+                0,
+                1
+              ]
+            },
+            {
+              "fraction": [
+                0,
+                1
+              ]
+            }
+          ]
+        ],
+        [
+          "residual_shared_reference",
+          [
+            {
+              "fraction": [
+                946598711700342022227972483055653730446384324152991586356227892243732875341021806358679257088,
+                451693533702954476876796419957289798134028157295132669144164616353644153871663260780312645593
+              ]
+            },
+            {
+              "fraction": [
+                0,
+                1
+              ]
+            },
+            {
+              "fraction": [
+                0,
+                1
+              ]
+            }
+          ]
+        ]
+      ],
+      "budgets": [
+        [
+          "shared_reference",
+          {
+            "q": {
+              "fraction": [
+                81129638414606681695789005144064,
+                114141437159306181148275758943829
+              ]
+            },
+            "n_patients": 3,
+            "alpha": {
+              "fraction": [
+                1,
+                4
+              ]
+            },
+            "assumptions": [
+              "One predeclared H&E-only episode of at most 24 atoms per source patient",
+              "Calibration and new patients exchangeable; model/score/candidate rule fixed independently",
+              "Calibration patients disjoint from all model fitting and episode-rule construction",
+              "Marginal decision budget coverage; no RNA interval or arbitrary-shift guarantee"
+            ],
+            "score_family": "shared_reference"
+          }
+        ],
+        [
+          "marginal_max",
+          {
+            "q": {
+              "fraction": [
+                81129638414606681695789005144064,
+                114141437159306181148275758943829
+              ]
+            },
+            "n_patients": 3,
+            "alpha": {
+              "fraction": [
+                1,
+                4
+              ]
+            },
+            "assumptions": [
+              "One predeclared H&E-only episode of at most 24 atoms per source patient",
+              "Calibration and new patients exchangeable; model/score/candidate rule fixed independently",
+              "Calibration patients disjoint from all model fitting and episode-rule construction",
+              "Marginal decision budget coverage; no RNA interval or arbitrary-shift guarantee"
+            ],
+            "score_family": "marginal_max"
+          }
+        ],
+        [
+          "marginal_sum",
+          {
+            "q": {
+              "fraction": [
+                81129638414606681695789005144064,
+                114141437159306181148275758943829
+              ]
+            },
+            "n_patients": 3,
+            "alpha": {
+              "fraction": [
+                1,
+                4
+              ]
+            },
+            "assumptions": [
+              "One predeclared H&E-only episode of at most 24 atoms per source patient",
+              "Calibration and new patients exchangeable; model/score/candidate rule fixed independently",
+              "Calibration patients disjoint from all model fitting and episode-rule construction",
+              "Marginal decision budget coverage; no RNA interval or arbitrary-shift guarantee"
+            ],
+            "score_family": "marginal_sum"
+          }
+        ],
+        [
+          "residual_shared_reference",
+          {
+            "q": {
+              "fraction": [
+                946598711700342022227972483055653730446384324152991586356227892243732875341021806358679257088,
+                451693533702954476876796419957289798134028157295132669144164616353644153871663260780312645593
+              ]
+            },
+            "n_patients": 3,
+            "alpha": {
+              "fraction": [
+                1,
+                4
+              ]
+            },
+            "assumptions": [
+              "One predeclared H&E-only episode of at most 24 atoms per source patient",
+              "Calibration and new patients exchangeable; model/score/candidate rule fixed independently",
+              "Calibration patients disjoint from all model fitting and episode-rule construction",
+              "Marginal decision budget coverage; no RNA interval or arbitrary-shift guarantee"
+            ],
+            "score_family": "residual_shared_reference"
+          }
+        ]
+      ],
+      "signature": "ca3043352790fc741bdfb319d1048b912a930d155d81a800c7206e4ad50db5dc"
+    },
+    "patient_results": [
+      {
+        "patient_id": "E0",
+        "episode_id": "episode_E0",
+        "prediction_signature": "b36425c082cdd924914f66b266d8f614f4a9f4a7d2ee90c4d45279a317f61bf5",
+        "plan_signature": "84857a3550e59dd8a3516d5652b2b027b4a0efce45fdf00944e2fb10bbce755d",
+        "families": {
+          "shared_reference": {
+            "fdp": 0.3333333333333333,
+            "fdp_exact": "1/3",
+            "n_reported_atoms": 3,
+            "n_wrong_atoms": 1,
+            "reported_area": 3.0,
+            "correct_reported_area": 2.0,
+            "tail_exceeded": false
+          },
+          "marginal_max": {
+            "fdp": 0.3333333333333333,
+            "fdp_exact": "1/3",
+            "n_reported_atoms": 3,
+            "n_wrong_atoms": 1,
+            "reported_area": 3.0,
+            "correct_reported_area": 2.0,
+            "tail_exceeded": false
+          },
+          "marginal_sum": {
+            "fdp": 0.3333333333333333,
+            "fdp_exact": "1/3",
+            "n_reported_atoms": 3,
+            "n_wrong_atoms": 1,
+            "reported_area": 3.0,
+            "correct_reported_area": 2.0,
+            "tail_exceeded": false
+          },
+          "residual_shared_reference": {
+            "fdp": 0.3333333333333333,
+            "fdp_exact": "1/3",
+            "n_reported_atoms": 3,
+            "n_wrong_atoms": 1,
+            "reported_area": 3.0,
+            "correct_reported_area": 2.0,
+            "tail_exceeded": false
+          }
+        },
+        "scope": "one measured patient episode; per-family marginal guarantees require assumptions; no family selection guarantee",
+        "scientific_validity_established": false
+      }
+    ],
+    "checkpoint": {
+      "path": "geometry.pt",
+      "bytes": 3084,
+      "sha256": "f160ca9155a24b1e540cf01edcacf1ef8deff39197448760483b850e7192bd0e",
+      "format": "torch_state_dict_load_weights_only_true"
+    },
+    "pipeline_metadata_sha256": "534b13877f52e23a118528d13c1906d46bc80b15ebe488a4716c2fec39738cd7",
+    "comparison_scope": "same fixed mean/geometry; per-family marginal guarantee only",
+    "calibration_executed": true,
+    "evaluation_executed": true
+  },
+  "elapsed_seconds": 0.14099999999962165,
+  "access_log": [
+    {
+      "path": "G0_features.npz",
+      "bytes": 1730,
+      "sha256": "a5b5def2b101d44c668664356403d822505ecd2af2175f0cca0ce831afd052c8"
+    },
+    {
+      "path": "G0_labels.npz",
+      "bytes": 586,
+      "sha256": "1ee043fb2eeffda5a0cc34c3a06776a05a6d0f20c990c509d2329ca859350d94"
+    },
+    {
+      "path": "G1_features.npz",
+      "bytes": 1730,
+      "sha256": "a5b5def2b101d44c668664356403d822505ecd2af2175f0cca0ce831afd052c8"
+    },
+    {
+      "path": "G1_labels.npz",
+      "bytes": 586,
+      "sha256": "47b3a6154660d59b4787969b37539ab1c7654421796139a68c899cb15522d71f"
+    },
+    {
+      "path": "C0_features.npz",
+      "bytes": 1730,
+      "sha256": "a5b5def2b101d44c668664356403d822505ecd2af2175f0cca0ce831afd052c8"
+    },
+    {
+      "path": "C0_labels.npz",
+      "bytes": 586,
+      "sha256": "1ee043fb2eeffda5a0cc34c3a06776a05a6d0f20c990c509d2329ca859350d94"
+    },
+    {
+      "path": "C1_features.npz",
+      "bytes": 1730,
+      "sha256": "a5b5def2b101d44c668664356403d822505ecd2af2175f0cca0ce831afd052c8"
+    },
+    {
+      "path": "C1_labels.npz",
+      "bytes": 586,
+      "sha256": "47b3a6154660d59b4787969b37539ab1c7654421796139a68c899cb15522d71f"
+    },
+    {
+      "path": "C2_features.npz",
+      "bytes": 1730,
+      "sha256": "a5b5def2b101d44c668664356403d822505ecd2af2175f0cca0ce831afd052c8"
+    },
+    {
+      "path": "C2_labels.npz",
+      "bytes": 586,
+      "sha256": "47b3a6154660d59b4787969b37539ab1c7654421796139a68c899cb15522d71f"
+    },
+    {
+      "path": "E0_features.npz",
+      "bytes": 1730,
+      "sha256": "a5b5def2b101d44c668664356403d822505ecd2af2175f0cca0ce831afd052c8"
+    },
+    {
+      "path": "E0_features.npz",
+      "bytes": 1730,
+      "sha256": "a5b5def2b101d44c668664356403d822505ecd2af2175f0cca0ce831afd052c8"
+    },
+    {
+      "path": "E0_labels.npz",
+      "bytes": 586,
+      "sha256": "1ee043fb2eeffda5a0cc34c3a06776a05a6d0f20c990c509d2329ca859350d94"
+    }
+  ]
+}

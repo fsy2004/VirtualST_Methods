@@ -1,0 +1,32 @@
+{
+  "scope": "artificial_behavior_only",
+  "fixed_config": "config.json",
+  "runs": [
+    {
+      "id": "run01",
+      "status": "completed",
+      "optimizer_updates": 14,
+      "reason": "first complete disk roundtrip"
+    },
+    {
+      "id": "run02",
+      "status": "completed",
+      "optimizer_updates": 14,
+      "reason": "required replay after propagate remaining outer wall budget into fit; same config; not tuning"
+    }
+  ],
+  "failed_checks_preserved": [
+    "feature_header_red.txt",
+    "tests_first_red.txt",
+    "interfaces_before.json"
+  ],
+  "tests": {
+    "final_full_count": 142,
+    "new_count": 32,
+    "post_budget_targeted_count": 1
+  },
+  "checkpoints_and_artificial_npz": "rebuildable ignored work/b07_behavior_run01 and run02; never committed",
+  "raw_real_data_used_for_fit": false,
+  "training_resume_implemented": false,
+  "completed_state_restore_implemented": true
+}

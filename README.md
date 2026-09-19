@@ -2,7 +2,7 @@
 
 目标：从 H&E/组织病理图像预测空间基因表达，以 spot 级任务为核心，研究具有实质方法学意义的新算法或重大改进。Nature Methods 是研究设计质量参照，不是已取得的成果等级。
 
-当前：2026-09-19，用户已选N1/N3并要求优先创新范式、计算机迁移、模型代码与实施准备。B06已形成条件交互场/保护恢复及共享参照语义预算两个候选，模型、精确推断、特征训练入口和110项行为测试完成；见 [方法与实施蓝图](outputs/B06_METHOD_BLUEPRINT.md)、[完整规范](protocols/method_spec_v0.2.md)、[可编辑架构图](outputs/B06_METHOD_ARCHITECTURE.svg)。下一步按PLAN B07补强直接对照及真实特征连接。没有真实训练、有效性、新颖性或期刊达标结论。A1–A3旧实现冻结；未来租卡意向未启动服务器。
+当前：2026-09-19，用户已选N1/N3并要求优先创新范式、计算机迁移、模型代码与实施准备。B06已形成条件交互场/保护恢复及共享参照语义预算两个候选；B07补齐配平原生对照、四角色校准、特征文件和完成模型状态恢复，142项行为测试通过；见 [本次实施交付](outputs/B07_IMPLEMENTATION.md)、[方法蓝图](outputs/B06_METHOD_BLUEPRINT.md)、[完整规范](protocols/method_spec_v0.2.md)、[架构图](outputs/B06_METHOD_ARCHITECTURE.svg)。下一步闭合具体真实资源与R0否证设计。没有真实训练、有效性、新颖性或期刊达标结论。A1–A3旧实现冻结；未来租卡意向未启动服务器。
 
 接续顺序：遵循 `AGENTS.md`，压缩/新会话/交接后先完整读 `USER_RESEARCH_PROMPT.md`、`PLAN.md`、`STATE.md`，再读相关 `DECISIONS.md`、协议和证据。原始 prompt 已逐字保存并登记 SHA-256；后续用户修订进入决策记录，不静默重写原文。唯一当前总方案是 `PLAN.md`。
 
@@ -35,3 +35,5 @@ B05行为重放：`python src/run_b05_behavior.py --config experiments/B05_behav
 
 
 B06复跑：`python -m src.run_method_behavior --output work/b06_replay_unique`，CPU float64、固定人工夹具，目录已存在则拒绝覆盖。模型依赖现有PyTorch2.6.0+cu124；CPU验证不等于CUDA已验证。`from src.method_training import fit_n1_sections` 提供来源角色/整切片特征训练入口，具体契约见method_spec_v0.2。`python src/server_preflight.py`只读机器能力，不安装或启动计算。最终科学运行仍需测量、数据、许可、角色及预算冻结。
+
+B07文件级重放：`python -m src.run_feature_behavior --config experiments/B07_behavior/config.json --output work/b07_replay_unique`。生成固定人工NPZ并执行六模式N1及N3 geometry/四族校准/保存恢复；不是患者数据。`python -m src.run_feature_experiment --config experiments/R0_R1_draft/n1_run.json --preflight`（N3用n3_run.json）只报告缺口，draft不能训练。当前入口从已审计特征开始，未完成WSI编码或optimizer中断续训；真实资源清单见 [B07_RESOURCES](outputs/B07_RESOURCES.md)。

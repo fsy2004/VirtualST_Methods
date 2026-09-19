@@ -1,0 +1,24 @@
+{
+  "scope": "B07 N3 pipeline artificial behavior only",
+  "tests": 12,
+  "last_result": "PASS",
+  "test_body_seconds": 3.53,
+  "last_process_cpu_seconds_including_import": 1.15625,
+  "all_run_cpu_seconds": "not_separately_instrumented",
+  "sha256": {
+    "src/n3_pipeline.py": "4b9e5b0338b3beb7a4cce32076ae995844e2629ae2f51c8b7ff7c24f8cee7e3b",
+    "tests/test_n3_pipeline.py": "7cfc4445ca939ff1182690d1824928498266d0f55519fccb4763feee27a499e7"
+  },
+  "red_phases": [
+    "missing_module",
+    "empty_episode_rejected_and_changed_episode_not_rejected",
+    "missing_export_function",
+    "257_valid_candidates_and_4097_reference_atoms_not_rejected"
+  ],
+  "max_atoms": 24,
+  "max_candidates": 256,
+  "max_reference_atoms": 4096,
+  "real_data_training": false,
+  "cuda_tested": false,
+  "scientific_validity_established": false
+}

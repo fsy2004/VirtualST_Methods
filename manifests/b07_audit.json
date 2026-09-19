@@ -1,0 +1,64 @@
+{
+  "batch": "B07_METHOD",
+  "start_utc": "2026-09-19T07:38:33Z",
+  "verified_at_utc": "2026-09-19T08:05:21.590114+00:00",
+  "deadline_utc": "2026-09-19T08:38:33Z",
+  "evidence_type": "method_implementation_and_artificial_behavior_only",
+  "search_keyword_queries": 0,
+  "direct_resource_reads": 8,
+  "cumulative_keyword_queries": 121,
+  "cumulative_operations": 447,
+  "cache_bytes_all_responses": 887040,
+  "work_total_bytes": 41786903,
+  "unit_tests": 142,
+  "unit_tests_new": 32,
+  "full_suite_seconds": 9.879,
+  "necessary_post_budget_runner_tests": 1,
+  "test_log_sha256": "65b82a32d180476b07468601530b78bf2970b115188fdc609050e1bbb2b65e81",
+  "source_sha256": {
+    "src/feature_io.py": "49318611fc12b23a3ad9ed2a9bed84b610832598238fe63ba3a6fb7d04bb3816",
+    "src/n1_benchmark.py": "0e9df99dafb32400c43306d8bc62fc28994b104cfc7210f249af28ca7c5da3c5",
+    "src/n3_pipeline.py": "4b9e5b0338b3beb7a4cce32076ae995844e2629ae2f51c8b7ff7c24f8cee7e3b",
+    "src/run_feature_behavior.py": "88d02848e2a250031031fabb4a2de86774c392b411f02731a5647f07fb902815",
+    "src/run_feature_experiment.py": "c695b6d8a958518700aaee42212f7697407e70f3e88925b0dac69d7c968eb444",
+    "tests/test_n1_benchmark.py": "a23c0f257b3d244b09ed65658da2dacc5cdb055597c5789689485dc77f01c95f",
+    "tests/test_n3_pipeline.py": "2ca265a22957f716a5256c0f080b0aee4a5fdaf2d57a8fa6e488a5dbcb4f202d",
+    "tests/test_feature_io.py": "e4a9496917ed0e5afa858fa73fe13f1d76b6019cfcd7d85029f76acecdb546c5",
+    "tests/test_run_feature_experiment.py": "7e0a179c2750664054b9963adf85796691cdca40cf5b99f88093ed6d79196801"
+  },
+  "historical_b06_source_hashes_checked": 11,
+  "artificial_runs": 2,
+  "updates_per_artificial_run": 14,
+  "resource_budget": {
+    "keyword_cap": 2,
+    "direct_read_cap": 8,
+    "new_cache_cap_bytes": 10485760,
+    "work_cap_bytes": 262144000,
+    "artificial_cpu_cap_seconds": 300
+  },
+  "compute_accounting": "No total process CPU meter for every call; measured test-body and run times plus conservative process wall receipts remain below five minutes; no tuning or real fit. Do not treat test durations as server performance.",
+  "cpu_evidence": {
+    "n1_agent_reported_test_seconds": 13.3,
+    "n1_agent_wall_including_import_seconds_approx": 47.1,
+    "n3_agent_final_process_cpu_seconds": 1.15625,
+    "n3_agent_all_cpu_seconds": "not_separately_instrumented",
+    "review_targeted_body_seconds": 3.285,
+    "review_targeted_wall_seconds": 8.157,
+    "root_full_red_seconds": 10.168,
+    "root_full_green_seconds": 9.879,
+    "root_two_integration_process_wall_seconds": [
+      9.4790616,
+      8.9329107
+    ]
+  },
+  "no_raw_data_weights_download_install_server": true,
+  "scientific_training_performed": false,
+  "cuda_tested": false,
+  "limitations": [
+    "Starts with prepared audited features, not raw WSI encoder",
+    "Completed state restore, no optimizer resume",
+    "Real count law, image signal, patient independence and exchangeability unverified",
+    "Matched transparent direct goals, no official competitor reproduction",
+    "Resource/physical scale/encoder licensing/scientific freeze still unresolved"
+  ]
+}

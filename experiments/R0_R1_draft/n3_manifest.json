@@ -1,0 +1,19 @@
+{
+  "schema": "virtualst.features.v1",
+  "task": "N3",
+  "status": "draft",
+  "evidence_kind": "real_development",
+  "resource_manifest": "../../manifests/resources_b07.json",
+  "unresolved": [
+    "Real input and encoder prerequisites shared with N1",
+    "Audited mean predictor and its entire fit/preprocessing patient lineage",
+    "Disjoint mean-fit/geometry-fit/calibration/evaluation canonical patients",
+    "One program, reference and measured-contrast transform, all frozen before calibration",
+    "Image-only episode and candidate rule; at most 24 equal-area targets, no empty patient deletion",
+    "Real alpha/eta/tau and primary score family; no choice using calibration utility",
+    "Enough independent calibration patients: finite q is necessary, not useful-report evidence",
+    "Exchangeability justification and separately labeled shift stress tests",
+    "Fixed risk/utility endpoints, fit count and actual runtime budget",
+    "Export separate feature/label NPZ with program/reference/transform hashes"
+  ]
+}

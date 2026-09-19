@@ -27,5 +27,18 @@ experiments/B06_behavior/*.txt whitespace=blank-at-eol,blank-at-eof,space-before
 # Raw unittest output contains a trailing space before an interrupted test line.
 experiments/B06_behavior/training_regression_red.txt -whitespace
 
+# B07 executed inputs/code: preserve bytes for source and state receipts.
+src/n1_benchmark.py -text
+src/n3_pipeline.py -text
+src/feature_io.py -text
+src/run_feature_experiment.py -text
+src/run_feature_behavior.py -text
+tests/test_n1_benchmark.py -text
+tests/test_n3_pipeline.py -text
+tests/test_feature_io.py -text
+tests/test_run_feature_experiment.py -text
+experiments/B07_behavior/*.txt whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+experiments/B07_behavior/*_red.txt -whitespace
+
 # Preserve the original user message byte for byte across clones/checkouts.
 USER_RESEARCH_PROMPT.md -text whitespace=blank-at-eol,space-before-tab,cr-at-eol

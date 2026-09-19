@@ -88,3 +88,36 @@
 |独立确认与复现|完整冻结manifest、一次预定确认、全部偏离、代码环境许可证和独立复跑|待R3/R4|
 
 本规范的数学推导是有限条件下的设计依据；它不证明真实计数模型、独立患者交换性、新颖性或 Nature Methods 匹配已满足。最终论文优先一个经否证后仍成立的主问题；两方向当前分别准备实施。
+
+## 7. B07实施接口补充（2026-09-19，D022/D023）
+
+本节更新第5节“磁盘loader未验证”的实施状态；不改写B06历史快照或科学证据。已完成特征NPZ→配平fit→冻结校准→先保存预测再读评价标签→完成状态回读的人工集成。WSI/H&E编码、真实配准、真实资源/科学设计冻结、CUDA实跑、训练中途optimizer恢复仍未完成。
+
+### 配平对象与入口
+
+`src.n1_benchmark.run_n1_comparison`默认conditional、poisson、nb、product_moment、protected、joint。`fit_n1_mode`另支持product_protected；输入沿用FeatureSection与contract。公共field初始化完全一致；NB多G个dispersion；active与allocated参数分开报。点监督Poisson/NB/joint梯度可更新关系，protected只让关系目标更新关系。所有模式患者等权，患者内分别按固定quad数/spot×gene数聚合；学习率、seed、步数和墙时从固定配置读取，没有搜索器。未来公平调参须给不同尺度目标同等机会，不能把此一次配置称最强性能对照。
+
+`src.n3_pipeline.N3Plan`声明mean-fit、geometry-fit、calibration、evaluation四路非空/不交的canonical患者集合；mean_model、program、episode_rule三SHA及tau/alpha/eta/feature_dim。mean模型不在此API内训练，其完整预处理/训练来源要由上游审计。`fit_geometry`仅用geometry患者标签；`calibrate_pipeline`固定同一geometry一次校准四族；`predict_episode`没有RNA参数；`evaluate_prediction`分开读取实测contrast。每族保证和四族择优后的保证不同，不许按calibration效用改主score。
+
+四路role的简单split是首版可审计实现，不声称样本效率最优。一个患者一个预定episode，允许image-selected空episode并保留其0 score/FDP/效用及患者K。目标≤24个等面积原子、候选≤256、参照≤4096；超限拒绝，不能见标签后缩域。计划签名绑定这些计算限制及实现源码。参考支持不与目标重叠；数据源患者映射仍不能靠哈希自动证明。
+
+### 文件格式和信息流
+
+`src.feature_io.FeatureStore(manifest_path)`接受`schema=virtualst.features.v1`、`status=frozen`、`evidence_kind=artificial_behavior`或`real_development`。metadata包含data_root、单archive及累计compressed+uncompressed读取bytes上限、provenance（源版本/身份审计、encoder版本/hash/许可、物理尺度/预处理证据、pretraining_overlap、H&E/image_geometry输入声明）。真实开发还需license_verified和physical_scale_verified的审计声明。未知预训练重叠合法但不能写无污染。首次加载保存原bytes SHA及规范化内容签名，后续内存改动拒绝。
+
+每个文件descriptor为相对data_root的path、bytes、sha256。路径不得越界/逃逸；NPZ只读且allow_pickle=False，检查ZIP/NPY声明大小与实际payload，拒绝object/复杂dtype/额外键，不解压到磁盘。Unicode ID数组必须有序且无占位/重复，不自动重排。数值数组当前支持有符号整型/浮点，训练数值API继续拒绝非整数count及非法范围；转换不得损失精度。
+
+|任务文件|必需NPZ键|附加metadata|
+|---|---|---|
+|N1 features|features,context,spot_ids,gene_ids,spot_edges,gene_edges|contract所有record的complete_support、connected_design、有序support_sha256；sections的record_id|
+|N1 labels|counts,spot_ids,gene_ids|仅prediction_artifact对应train_fit可加载训练标签；必须与feature顺序完全相同|
+|N3 features|atom_ids,reference_atom_ids,atom_features,reference_features,predicted_contrasts,atom_areas；可选reference_weights|patient_id/episode_id/role、candidate及顺序、mean/program/episode_rule/contrast_transform hashes|
+|N3 labels|atom_ids,observed_contrasts|program/episode_rule/contrast_transform hashes及reference_atom_ids先与feature元数据匹配，再打开文件|
+
+N3 manifest还有patient_sources（canonical键→source_accession/source_patient/identity_evidence）与plan；数值对象不会从切片ID推断患者。contrast_transform的来源定义须包括程序、归一化、参照权重和单位；仅比对hash仍是声明一致性。`load_n1_inference`不触碰labels descriptor路径；`load_n3_role(...,include_labels=False)`只返回图像侧episode，开关必须是真布尔值。API不是阻止人在别处读标签的访问沙箱，研究运行索引仍不可省略。
+
+`src.run_feature_experiment`接受`schema=virtualst.feature_run.v1`、frozen状态、manifest路径及SHA、evidence_kind、fit参数、max_run_wall_seconds；N1另需artifact_id，N3明确patients_exchangeable。真实开发另需固定protocol文件/hash、resource_authorization_evidence、predefined_endpoints。字段存在不代表授权/设计真实成立，运行前必须核实际来源。`experiments/R0_R1_draft/`留null并列具体缺口，不能执行科学fit。
+
+输出只写新目录：配置/manifest snapshot、源码hash、文件访问清单、各目标trace/完成度、参数数、tensor-only权重、成功或失败状态。整体墙时为协作上限，已开始的文件/张量/oracle操作可能越界；剩余总预算传入fit，超时不能默增预算或当完整公平比较。评价前保存N3 predictions、完整pipeline metadata和checkpoint；之后才开评价labels。restore_n1/restore_n3核源码、完整snapshot、权重及校准metadata签名，N3重新算score quantile并恢复已预测episode锁。JSON显式编码Fraction/∞，torch.load使用weights_only=True、CPU回读。完成状态回读不等于训练中断后的optimizer续训。
+
+固定人工文件配置/证据入口为`experiments/B07_behavior/`；真实实验仍按R0–R4及原假设账本推进。每次同配置必要重跑都记录原因，不按结果挑选最好run。

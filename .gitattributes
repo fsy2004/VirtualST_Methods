@@ -6,3 +6,6 @@
 # Preserve bytes of executed code and its registered protocol/receipts.
 src/audit_data_contract.py -text
 experiments/** -text
+
+# Preserve the original user message byte for byte across clones/checkouts.
+USER_RESEARCH_PROMPT.md -text whitespace=blank-at-eol,space-before-tab,cr-at-eol

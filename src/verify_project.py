@@ -12,6 +12,13 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def main():
     errors, checks = [], {}
+    prompt_manifest = json.loads((ROOT / "manifests/research_prompt.json").read_text(encoding="utf-8"))
+    prompt_bytes = (ROOT / prompt_manifest["file"]).read_bytes()
+    if (hashlib.sha256(prompt_bytes).hexdigest() != prompt_manifest["sha256"]
+            or len(prompt_bytes) != prompt_manifest["bytes"]
+            or len(prompt_bytes.decode("utf-8")) != prompt_manifest["characters"]):
+        errors.append("Original user research prompt differs from recorded source")
+    checks["original_research_prompt_hash_checked"] = True
     manifest = json.loads((ROOT / "manifests/legacy_freeze.json").read_text(encoding="utf-8-sig"))
     old_root = Path(manifest["source_root"])
     checked = 0

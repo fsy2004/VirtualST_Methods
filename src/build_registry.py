@@ -4,6 +4,8 @@ Input observations remain in literature/extractions. Different identifiers with
 matching titles are only flagged for manual lineage review, never auto-merged.
 """
 from collections import Counter, defaultdict
+import argparse
+from datetime import date
 import hashlib
 import html
 import json
@@ -119,7 +121,11 @@ def validate_screen_binding(observation, queue_record):
         raise ValueError("Screening identity changed; explicit review/migration required: " + observation["record_id"])
 
 
-def main():
+def main(as_of=None):
+    # Rebuilding preserves the recorded search cutoff; advance it explicitly.
+    if as_of is None:
+        as_of = json.loads((ROOT / "manifests/literature_build.json").read_text(encoding="utf-8"))["cutoff"]
+    as_of = date.fromisoformat(as_of).isoformat()
     records, inputs = [], []
     for path in sorted((ROOT / "literature/extractions").glob("*.json")):
         raw = path.read_bytes()
@@ -174,7 +180,7 @@ def main():
     for q in queue:
         q["title_screening"] = screening_by_id.get(q["record_id"], [])
     write_jsonl(ROOT / "literature/screening_queue.jsonl", queue)
-    report = {"date": "2026-09-18", "cutoff": "2026-09-18", "status": "initial_open_not_saturated", "curated_extraction_observations": len(records), "curated_study_groups": len(studies), "curated_records_with_2026_year": sum(str(s["year"]) == "2026" for s in studies), "temporal_conflicts": [s["study_id"] for s in studies if "conflict" in s["temporal_status"]], "duplicate_extraction_groups": [s["extraction_ids"] for s in studies if len(s["extraction_ids"]) > 1], "metadata_observations": len(observations), "metadata_unique_identifier_groups": len(queue), "metadata_duplicate_observations_collapsed": len(observations) - len(queue), "metadata_queue_linked_to_curated": sum(bool(x["curated_study_ids"]) for x in queue), "metadata_queue_pending": sum(x["screening_status"] == "pending" for x in queue), "endpoint_probe_only_groups": sum(x["purpose"] == "endpoint_probe_only" for x in queue), "dedup_rule": "Exact shared identifiers; explicit recorded version links. No title-only merge. Study-family verification incomplete.", "inputs": inputs}
+    report = {"date": as_of, "cutoff": as_of, "status": "initial_open_not_saturated", "curated_extraction_observations": len(records), "curated_study_groups": len(studies), "curated_records_with_2026_year": sum(str(s["year"]) == "2026" for s in studies), "temporal_conflicts": [s["study_id"] for s in studies if "conflict" in s["temporal_status"]], "duplicate_extraction_groups": [s["extraction_ids"] for s in studies if len(s["extraction_ids"]) > 1], "metadata_observations": len(observations), "metadata_unique_identifier_groups": len(queue), "metadata_duplicate_observations_collapsed": len(observations) - len(queue), "metadata_queue_linked_to_curated": sum(bool(x["curated_study_ids"]) for x in queue), "metadata_queue_pending": sum(x["screening_status"] == "pending" for x in queue), "endpoint_probe_only_groups": sum(x["purpose"] == "endpoint_probe_only" for x in queue), "dedup_rule": "Exact shared identifiers; explicit recorded version links. No title-only merge. Study-family verification incomplete.", "inputs": inputs}
     (ROOT / "manifests/literature_build.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     screen_report = {"date": "2026-09-18", "scope": "provisional single-screener title triage; not final eligibility or full-text exclusion", "observations": len(screens), "unique_metadata_records_screened": len(screening_by_id), "decision_counts": dict(Counter(s["decision"] for s in screens)), "pending_discovery_title_screen": sum(q["purpose"] == "discovery" and q["screening_status"] == "pending" and not q["title_screening"] for q in queue), "screened_already_linked_to_curated": sum(bool(q["title_screening"]) and q["screening_status"] == "linked_to_curated_record" for q in queue)}
     (ROOT / "manifests/screening_build.json").write_text(json.dumps(screen_report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -183,4 +189,6 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--as-of", help="Reviewed search cutoff YYYY-MM-DD; omitted preserves the existing manifest cutoff")
+    main(parser.parse_args().as_of)

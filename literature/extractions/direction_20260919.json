@@ -1,0 +1,97 @@
+[
+  {
+    "study_id": "UQ_MULTIMODAL_CANCER_ISBI_2026",
+    "title": "Uncertainty Quantification for Multimodal Generation in Cancer Ai",
+    "authors": [
+      "Samiran Dey",
+      "Ruby Wood",
+      "Partha Basuchowdhuri",
+      "Sanjoy Kumar Saha",
+      "Tapabrata Chakraborti"
+    ],
+    "year": 2026,
+    "identifiers": {
+      "doi": "10.1109/isbi61048.2026.11515703",
+      "ucl_eprint": "10227128"
+    },
+    "versions": [
+      {
+        "id": "10.1109/isbi61048.2026.11515703",
+        "url": "https://doi.org/10.1109/isbi61048.2026.11515703",
+        "date": "2026",
+        "status": "proceedings_paper_listed_by_author_institution; publisher_full_text_not_read",
+        "date_note": "UCL lists ISBI2026 event dates 2026-04-08 to 2026-04-11; exact publication date unverified and not inferred from event dates"
+      },
+      {
+        "id": "UCL:10227128 accepted manuscript",
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10227128/",
+        "date": "unknown",
+        "status": "author_accepted_manuscript_landing_page_metadata_and_abstract_read; PDF_not_read"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "abstract"
+    ],
+    "task": "uncertainty_quantification_for_histology_conditioned_transcriptomic_generation; exact_bulk_and_spatial_task_contracts_not_audited",
+    "input": "Digital histopathology images described in abstract; exact conditioning inputs and target-domain information unknown",
+    "output": "Author describes calibrated uncertainty bounds for generated transcriptomic predictions; spatial unit, expression scale, and formal estimand unknown",
+    "training_extra": "Conformal calibration proposed; calibration labels, split unit, base generator training data, and any extra supervision not_audited",
+    "inference_extra": "not_audited; target RNA/reference/transductive input requirements unknown",
+    "data": "Author abstract names TCGA, CPTAC and STImage, and glioma-glioblastoma, renal and breast cohorts; patient, slide, source and cohort mappings/counts unknown",
+    "patient_split": "not_audited; abstract describes independent cohorts but no patient-level split or source independence verified",
+    "pretraining_overlap": "not_audited",
+    "preprocessing": "not_audited; gene panels, normalization and fitting boundaries unknown",
+    "metrics_unit": "Desired ground-truth coverage and subgroup calibration claimed in abstract; exact metrics, nominal levels, numerical results and inference unit unknown",
+    "fairness": "not_audited; baseline information budgets, calibration sizes and tuning opportunities unknown",
+    "code": "not_audited",
+    "weights": "not_audited",
+    "license": "UCL landing page says reuse is subject to publisher terms; manuscript redistribution, code and data licenses not_audited",
+    "independent_reproduction": "not_performed",
+    "author_claims": "Conformal methodology quantifies and calibrates generative uncertainty, with desired coverage and fairness across gene categories/demographic subgroups; abstract also claims spatial-transcriptomics and covariate-shift applicability",
+    "evidence": [
+      {
+        "location": "UCL Discovery landing page, displayed lines 28-47, accessed 2026-09-19",
+        "kind": "primary_institutional_metadata_and_author_abstract",
+        "summary": "Title, five authors, ISBI2026 proceedings attribution, DOI and accepted-manuscript availability verified on UCL page; conformal, STImage, subgroup and covariate-shift statements are author abstract claims only",
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10227128/"
+      }
+    ],
+    "limitations": [
+      "No full paper, supplement, proof or implementation read; an abstract claim does not establish a coverage or shift guarantee",
+      "No independently reproduced numerical performance or patient-level failure evidence",
+      "Bulk versus spot-level estimands and deployment information budgets remain unresolved"
+    ],
+    "unknowns": [
+      "exact publication/deposit dates and full version lineage",
+      "formal estimand and spatial aggregation unit",
+      "exchangeability/shift and dependence assumptions",
+      "patient/source mappings and split/calibration units",
+      "target-domain RNA or transductive information access",
+      "generator and encoder identities/pretraining overlap",
+      "gene selection, normalization and learning boundaries",
+      "baseline fairness and numerical results",
+      "code, weights, software versions and licenses",
+      "independent replication"
+    ],
+    "sources": [
+      {
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10227128/",
+        "access": "primary institutional metadata and author abstract read; linked accepted PDF listed as 276kB but not read or downloaded"
+      }
+    ],
+    "date_audited": "2026-09-19",
+    "registry_action": "propose_new_study_after_exact_identifier_review",
+    "already_registered_study": false,
+    "registration_note": "New primary-source entry from bounded direction refresh; local literature/manifests search found no matching title, DOI or UCL ID. Broader study-family lineage remains unverified.",
+    "novel_method_claim": "not_assessed",
+    "audit_updates": [
+      {
+        "batch": "direction_20260919",
+        "date": "2026-09-19",
+        "source": "literature/direction_refresh_20260919.md",
+        "scope": "Metadata and abstract only, DR-Q02 and DR-R03/R04; no additional network access for this extraction"
+      }
+    ]
+  }
+]

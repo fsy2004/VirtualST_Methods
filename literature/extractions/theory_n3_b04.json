@@ -1,0 +1,605 @@
+[
+  {
+    "study_id": "UQ_MULTIMODAL_CANCER_ISBI_2026",
+    "title": "Uncertainty Quantification for Multimodal Generation in Cancer Ai",
+    "authors": [
+      "Samiran Dey",
+      "Ruby Wood",
+      "Partha Basuchowdhuri",
+      "Sanjoy Kumar Saha",
+      "Tapabrata Chakraborti"
+    ],
+    "year": 2026,
+    "identifiers": {
+      "doi": "10.1109/isbi61048.2026.11515703",
+      "ucl_eprint": "10227128"
+    },
+    "versions": [
+      {
+        "id": "10.1109/isbi61048.2026.11515703",
+        "url": "https://doi.org/10.1109/isbi61048.2026.11515703",
+        "date": "2026",
+        "status": "proceedings_paper_listed_by_author_institution; publisher_full_text_not_read",
+        "date_note": "UCL lists ISBI2026 event dates 2026-04-08 to 2026-04-11; exact publication date unverified and not inferred from event dates"
+      },
+      {
+        "id": "UCL:10227128 accepted manuscript",
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10227128/1/ISBI%20(1).pdf",
+        "date": "unknown",
+        "status": "same accepted manuscript; initially landing metadata/abstract only, B04 Methods/Results partial fulltext read; not a new manuscript version"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "abstract",
+      "full_text_partial"
+    ],
+    "task": "bulk and spatial expression prediction calibration; subgroup split-conformal intervals",
+    "input": "WSI for bulk; WSI patch for spatial; associated gene-category/demographic subgroup for group calibration",
+    "output": "symmetric absolute-residual intervals; marginal and predeclared subgroup coverage; formal unit across genes/patients not fully specified",
+    "training_extra": "Pretrained PathGen/SEQUOIA bulk and BLEEP/GenST spatial; heldout paired expression calibration. CPTAC target-cohort calibration labels explicitly listed.",
+    "inference_extra": "Group identity used for subgroup calibration. Target-cohort RNA labels used in CPTAC calibration; per-test RNA is evaluation truth.",
+    "data": "Section3.1: TCGA-GBMLGG cal86/test104; TCGA-KIRC144/153; CPTAC-GBM453/273; CPTAC-CCRCC1119/693 WSI-transcriptome pairs. STImage-Breast4422/4421 patch-ST pairs. These are pairs, not audited distinct patients.",
+    "patient_split": "Patient counts/mapping and patient-disjoint spatial calibration/test split not stated in accepted manuscript; unknown, not confirmed leakage.",
+    "pretraining_overlap": "not_audited",
+    "preprocessing": "Absolute residual score; finite sample quantile correction; group-specific thresholds; selected transcriptomic features match prior multimodal model; precise normalization/fit boundaries not audited.",
+    "metrics_unit": "nMAE, Spearman, marginal/group coverage and interval half width; exact pooling of patient/gene observations unclear.",
+    "fairness": "Gene-category and demographic coverage presented; overlapping gene categories declared; no independent split audit.",
+    "code": "not_audited",
+    "weights": "not_audited",
+    "license": "UCL landing page says reuse is subject to publisher terms; manuscript redistribution, code and data licenses not_audited",
+    "independent_reproduction": "not_performed",
+    "author_claims": "Distribution-free marginal/group coverage and calibration across TCGA-to-CPTAC covariate shift; applications to personalized reliability are discussed by the authors.",
+    "evidence": [
+      {
+        "location": "UCL Discovery landing page, displayed lines 28-47, accessed 2026-09-19",
+        "kind": "primary_institutional_metadata_and_author_abstract",
+        "summary": "Title, five authors, ISBI2026 proceedings attribution, DOI and accepted-manuscript availability verified on UCL page; conformal, STImage, subgroup and covariate-shift statements are author abstract claims only",
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10227128/"
+      },
+      {
+        "location": "Accepted manuscript pp2-4, section2 Eqs1-5, section3.1,section3.3",
+        "kind": "primary_full_text_partial",
+        "summary": "Absolute-residual quantile method and predeclared subgroup calibration; spatial 4422/4421 patch-ST pairs; target CPTAC labelled calibration explicitly listed. Patient independence remains unknown.",
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10227128/1/ISBI%20(1).pdf"
+      }
+    ],
+    "limitations": [
+      "Spatial patch pair counts do not establish independent patient sample size.",
+      "CPTAC target-label calibration does not evidence zero-target-RNA transfer coverage.",
+      "Group-conditional marginal coverage does not imply coverage conditional on every patient.",
+      "Mathematical vector/coordinate estimand and gene aggregation remain unclear.",
+      "No scientific replication; PDF bytes403 and exact size/hash unknown."
+    ],
+    "unknowns": [
+      "source patient map and spatial split unit",
+      "normalization/gene fitting boundaries",
+      "code/weights/licenses",
+      "pretraining overlap",
+      "exact publication and deposit lineage",
+      "formal multiple-gene coverage object"
+    ],
+    "sources": [
+      {
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10227128/",
+        "access": "Earlier direction-refresh observation: institutional metadata/abstract, PDF not read at that time. B04 PDF reading recorded separately below."
+      },
+      {
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10227128/1/ISBI%20(1).pdf",
+        "access": "web PDF Methods/Results read; local byte GET403; UCL approximate276kB only"
+      }
+    ],
+    "date_audited": "2026-09-19",
+    "registry_action": "update_existing_study",
+    "already_registered_study": true,
+    "registration_note": "Same DOI/UCL study_id retained; B04 full-text observation extends previous abstract-only audit.",
+    "novel_method_claim": "not_assessed",
+    "audit_updates": [
+      {
+        "batch": "direction_20260919",
+        "date": "2026-09-19",
+        "source": "literature/direction_refresh_20260919.md",
+        "scope": "Metadata and abstract only, DR-Q02 and DR-R03/R04; no additional network access for this extraction"
+      },
+      {
+        "batch": "B04_N3",
+        "date": "2026-09-19",
+        "source": "literature/theory_n3_b04.md",
+        "scope": "Raises metadata/abstract reading to partial full text. Previous observation retained in audit history; no performance replication."
+      }
+    ]
+  },
+  {
+    "study_id": "CRC_2022",
+    "title": "Conformal Risk Control",
+    "authors": [
+      "Anastasios N. Angelopoulos",
+      "Stephen Bates",
+      "Adam Fisch",
+      "Lihua Lei",
+      "Tal Schuster"
+    ],
+    "year": 2022,
+    "identifiers": {
+      "arxiv": "2208.02814"
+    },
+    "versions": [
+      {
+        "id": "arXiv:2208.02814v4",
+        "url": "https://arxiv.org/html/2208.02814v4",
+        "date": "unknown",
+        "status": "primary HTML requested version; selected methods/theorems read; complete version lineage not audited"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "abstract",
+      "full_text_partial"
+    ],
+    "task": "statistical_theory_transfer_for_N3",
+    "input": "Fixed predictor outputs/features and independent labelled calibration units; original applications vary",
+    "output": "Expected bounded monotone loss control under exchangeability; known-weight shift extension.",
+    "training_extra": "Calibration labels; fixed model/strategy fitting must be separate or satisfy source symmetry conditions",
+    "inference_extra": "Method dependent; transductive variants access test features explicitly; no general permission to use target RNA",
+    "data": "General theoretical paper; experimental datasets not independently audited",
+    "patient_split": "not_applicable_to_original_theory; proposed transfer uses patients as units only under explicit assumptions",
+    "pretraining_overlap": "not_applicable_to_theorem; empirical model sources not audited",
+    "preprocessing": "Source loss, score and strategy definitions; task preprocessing must be fit in proper boundary",
+    "metrics_unit": "Expected bounded monotone loss control under exchangeability; known-weight shift extension.",
+    "fairness": "No empirical head-to-head reproduction in this project",
+    "code": "https://github.com/aangelopoulos/conformal-risk",
+    "weights": "not_audited",
+    "license": "MIT identified by GitHub repo API; LICENSE full text not read.",
+    "independent_reproduction": "not_performed",
+    "author_claims": "Expected bounded monotone loss control under exchangeability; known-weight shift extension.",
+    "evidence": [
+      {
+        "location": "S1.1;S2.1 Theorem1;S2.4 Corollary1;S4.1",
+        "kind": "primary_full_text_partial",
+        "summary": "Monotone right-continuous bounded loss, safe endpoint, exchangeability; weighted shift additionally absolute continuity and known weights / invariant conditional law. Estimated shift weights not settled in this paper.",
+        "url": "https://arxiv.org/html/2208.02814v4"
+      }
+    ],
+    "limitations": [
+      "Original theoretical conditions must be checked for task transfer; no unconditional patient-shift guarantee.",
+      "Proofs only selectively read; own proposed spatial mechanism not proven.",
+      "No real-data verification in this project."
+    ],
+    "unknowns": [
+      "full version genealogy and exact posting history",
+      "all proof details and applicable extensions",
+      "implementation commit/source audit",
+      "empirical behavior under source-patient independence"
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2208.02814v4",
+        "access": "primary HTML locally cached; selected theory sections read",
+        "cache_path": "work/b04_n3/crc.html"
+      }
+    ],
+    "date_audited": "2026-09-19",
+    "registry_action": "propose_new_study_after_exact_identifier_review",
+    "already_registered_study": false,
+    "registration_note": "Exact arXiv ID search in current JSON/JSONL found no prior record; preprint/publication lineage not fully audited.",
+    "novel_method_claim": "not_assessed_for_project; source is competitor/transfer theory",
+    "audit_updates": [
+      {
+        "batch": "B04_N3",
+        "date": "2026-09-19",
+        "source": "literature/theory_n3_b04.md",
+        "scope": "S1.1;S2.1 Theorem1;S2.4 Corollary1;S4.1"
+      }
+    ]
+  },
+  {
+    "study_id": "LTT_2021",
+    "title": "Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control",
+    "authors": [
+      "Anastasios N. Angelopoulos",
+      "Stephen Bates",
+      "Emmanuel J. Candes",
+      "Michael I. Jordan",
+      "Lihua Lei"
+    ],
+    "year": 2021,
+    "identifiers": {
+      "arxiv": "2110.01052"
+    },
+    "versions": [
+      {
+        "id": "arXiv:2110.01052v5",
+        "url": "https://arxiv.org/html/2110.01052v5",
+        "date": "unknown",
+        "status": "primary HTML requested version; selected methods/theorems read; complete version lineage not audited",
+        "date_note": "Rendered HTML displays August24,2026 despite requested version URL; do not infer publication/version date from display. abs version history not fully read."
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "abstract",
+      "full_text_partial"
+    ],
+    "task": "statistical_theory_transfer_for_N3",
+    "input": "Fixed predictor outputs/features and independent labelled calibration units; original applications vary",
+    "output": "High-probability control of population risks through valid risk tests and familywise error control.",
+    "training_extra": "Calibration labels; fixed model/strategy fitting must be separate or satisfy source symmetry conditions",
+    "inference_extra": "Method dependent; transductive variants access test features explicitly; no general permission to use target RNA",
+    "data": "General theoretical paper; experimental datasets not independently audited",
+    "patient_split": "not_applicable_to_original_theory; proposed transfer uses patients as units only under explicit assumptions",
+    "pretraining_overlap": "not_applicable_to_theorem; empirical model sources not audited",
+    "preprocessing": "Source loss, score and strategy definitions; task preprocessing must be fit in proper boundary",
+    "metrics_unit": "High-probability control of population risks through valid risk tests and familywise error control.",
+    "fairness": "No empirical head-to-head reproduction in this project",
+    "code": "https://github.com/aangelopoulos/ltt",
+    "weights": "not_audited",
+    "license": "MIT identified by GitHub repo API; LICENSE full text not read.",
+    "independent_reproduction": "not_performed",
+    "author_claims": "High-probability control of population risks through valid risk tests and familywise error control.",
+    "evidence": [
+      {
+        "location": "S1.1 Definition1;S2 Theorem1,Proposition1;S3.1-3.3",
+        "kind": "primary_full_text_partial",
+        "summary": "i.i.d. calibration units; valid superuniform risk p-values; fixed strategy family and FWER procedure. Can treat one complete patient report as an observation if patients satisfy sampling assumptions.",
+        "url": "https://arxiv.org/html/2110.01052v5"
+      }
+    ],
+    "limitations": [
+      "Original theoretical conditions must be checked for task transfer; no unconditional patient-shift guarantee.",
+      "Proofs only selectively read; own proposed spatial mechanism not proven.",
+      "No real-data verification in this project."
+    ],
+    "unknowns": [
+      "full version genealogy and exact posting history",
+      "all proof details and applicable extensions",
+      "implementation commit/source audit",
+      "empirical behavior under source-patient independence"
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2110.01052v5",
+        "access": "primary HTML locally cached; selected theory sections read",
+        "cache_path": "work/b04_n3/ltt.html"
+      }
+    ],
+    "date_audited": "2026-09-19",
+    "registry_action": "propose_new_study_after_exact_identifier_review",
+    "already_registered_study": false,
+    "registration_note": "Exact arXiv ID search in current JSON/JSONL found no prior record; preprint/publication lineage not fully audited.",
+    "novel_method_claim": "not_assessed_for_project; source is competitor/transfer theory",
+    "audit_updates": [
+      {
+        "batch": "B04_N3",
+        "date": "2026-09-19",
+        "source": "literature/theory_n3_b04.md",
+        "scope": "S1.1 Definition1;S2 Theorem1,Proposition1;S3.1-3.3"
+      }
+    ]
+  },
+  {
+    "study_id": "SCRC_2025",
+    "title": "Selective Conformal Risk Control",
+    "authors": [
+      "Yunpeng Xu",
+      "Wenge Guo",
+      "Zhi Wei"
+    ],
+    "year": 2025,
+    "identifiers": {
+      "arxiv": "2512.12844"
+    },
+    "versions": [
+      {
+        "id": "arXiv:2512.12844v1",
+        "url": "https://arxiv.org/html/2512.12844v1",
+        "date": "unknown",
+        "status": "primary HTML requested version; selected methods/theorems read; complete version lineage not audited"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "abstract",
+      "full_text_partial"
+    ],
+    "task": "statistical_theory_transfer_for_N3",
+    "input": "Fixed predictor outputs/features and independent labelled calibration units; original applications vary",
+    "output": "Two-stage selection rate and conditional predictive-set risk; transductive and calibration-only versions.",
+    "training_extra": "Calibration labels; fixed model/strategy fitting must be separate or satisfy source symmetry conditions",
+    "inference_extra": "Method dependent; transductive variants access test features explicitly; no general permission to use target RNA",
+    "data": "General theoretical paper; experimental datasets not independently audited",
+    "patient_split": "not_applicable_to_original_theory; proposed transfer uses patients as units only under explicit assumptions",
+    "pretraining_overlap": "not_applicable_to_theorem; empirical model sources not audited",
+    "preprocessing": "Source loss, score and strategy definitions; task preprocessing must be fit in proper boundary",
+    "metrics_unit": "Two-stage selection rate and conditional predictive-set risk; transductive and calibration-only versions.",
+    "fairness": "No empirical head-to-head reproduction in this project",
+    "code": "not_found_in_read_text",
+    "weights": "not_audited",
+    "license": "unknown",
+    "independent_reproduction": "not_performed",
+    "author_claims": "Two-stage selection rate and conditional predictive-set risk; transductive and calibration-only versions.",
+    "evidence": [
+      {
+        "location": "S4.1 Lemma1;S4.2-4.5 Theorem2,Proposition4",
+        "kind": "primary_full_text_partial",
+        "summary": "Transductive selection symmetry, exchangeability, monotone bounded second-stage loss; calibration-only PAC argument not independently proof-verified.",
+        "url": "https://arxiv.org/html/2512.12844v1"
+      }
+    ],
+    "limitations": [
+      "Original theoretical conditions must be checked for task transfer; no unconditional patient-shift guarantee.",
+      "Proofs only selectively read; own proposed spatial mechanism not proven.",
+      "No real-data verification in this project."
+    ],
+    "unknowns": [
+      "full version genealogy and exact posting history",
+      "all proof details and applicable extensions",
+      "implementation commit/source audit",
+      "empirical behavior under source-patient independence"
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2512.12844v1",
+        "access": "primary HTML locally cached; selected theory sections read",
+        "cache_path": "work/b04_n3/scrc.html"
+      }
+    ],
+    "date_audited": "2026-09-19",
+    "registry_action": "propose_new_study_after_exact_identifier_review",
+    "already_registered_study": false,
+    "registration_note": "Exact arXiv ID search in current JSON/JSONL found no prior record; preprint/publication lineage not fully audited.",
+    "novel_method_claim": "not_assessed_for_project; source is competitor/transfer theory",
+    "audit_updates": [
+      {
+        "batch": "B04_N3",
+        "date": "2026-09-19",
+        "source": "literature/theory_n3_b04.md",
+        "scope": "S4.1 Lemma1;S4.2-4.5 Theorem2,Proposition4"
+      }
+    ]
+  },
+  {
+    "study_id": "CRC_NONMONOTONE_ANG_2026",
+    "title": "Conformal Risk Control for Non-Monotonic Losses",
+    "authors": [
+      "Anastasios N. Angelopoulos"
+    ],
+    "year": 2026,
+    "identifiers": {
+      "arxiv": "2602.20151"
+    },
+    "versions": [
+      {
+        "id": "arXiv:2602.20151v1",
+        "url": "https://arxiv.org/html/2602.20151v1",
+        "date": "unknown",
+        "status": "primary HTML requested version; selected methods/theorems read; complete version lineage not audited",
+        "date_note": "Rendered HTML displays August24,2026 despite requested version URL; do not infer publication/version date from display. abs version history not fully read."
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "abstract",
+      "full_text_partial"
+    ],
+    "task": "statistical_theory_transfer_for_N3",
+    "input": "Fixed predictor outputs/features and independent labelled calibration units; original applications vary",
+    "output": "Nonmonotone or multidimensional risk guarantees through algorithm stability.",
+    "training_extra": "Calibration labels; fixed model/strategy fitting must be separate or satisfy source symmetry conditions",
+    "inference_extra": "Method dependent; transductive variants access test features explicitly; no general permission to use target RNA",
+    "data": "General theoretical paper; experimental datasets not independently audited",
+    "patient_split": "not_applicable_to_original_theory; proposed transfer uses patients as units only under explicit assumptions",
+    "pretraining_overlap": "not_applicable_to_theorem; empirical model sources not audited",
+    "preprocessing": "Source loss, score and strategy definitions; task preprocessing must be fit in proper boundary",
+    "metrics_unit": "Nonmonotone or multidimensional risk guarantees through algorithm stability.",
+    "fairness": "No empirical head-to-head reproduction in this project",
+    "code": "https://github.com/aangelopoulos/nonmonotonic-crc",
+    "weights": "not_audited",
+    "license": "not_audited",
+    "independent_reproduction": "not_performed",
+    "author_claims": "Nonmonotone or multidimensional risk guarantees through algorithm stability.",
+    "evidence": [
+      {
+        "location": "S2.1-2.2 Theorem1/Propositions;S2.4",
+        "kind": "primary_full_text_partial",
+        "summary": "Symmetric algorithm, exchangeability, valid stability beta bound and oracle risk margin; bootstrap beta estimates are not automatically finite-sample-valid.",
+        "url": "https://arxiv.org/html/2602.20151v1"
+      }
+    ],
+    "limitations": [
+      "Original theoretical conditions must be checked for task transfer; no unconditional patient-shift guarantee.",
+      "Proofs only selectively read; own proposed spatial mechanism not proven.",
+      "No real-data verification in this project."
+    ],
+    "unknowns": [
+      "full version genealogy and exact posting history",
+      "all proof details and applicable extensions",
+      "implementation commit/source audit",
+      "empirical behavior under source-patient independence"
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2602.20151v1",
+        "access": "primary HTML locally cached; selected theory sections read",
+        "cache_path": "work/b04_n3/nonmonotone.html"
+      }
+    ],
+    "date_audited": "2026-09-19",
+    "registry_action": "propose_new_study_after_exact_identifier_review",
+    "already_registered_study": false,
+    "registration_note": "Exact arXiv ID search in current JSON/JSONL found no prior record; preprint/publication lineage not fully audited.",
+    "novel_method_claim": "not_assessed_for_project; source is competitor/transfer theory",
+    "audit_updates": [
+      {
+        "batch": "B04_N3",
+        "date": "2026-09-19",
+        "source": "literature/theory_n3_b04.md",
+        "scope": "S2.1-2.2 Theorem1/Propositions;S2.4"
+      }
+    ]
+  },
+  {
+    "study_id": "CRC_NONMONOTONE_ALD_2026",
+    "title": "Conformal Risk Control under Non-Monotone Losses: Theory and Finite-Sample Guarantees",
+    "authors": [
+      "Tareq Aldirawi",
+      "Yun Li",
+      "Wenge Guo"
+    ],
+    "year": 2026,
+    "identifiers": {
+      "arxiv": "2604.01502"
+    },
+    "versions": [
+      {
+        "id": "arXiv:2604.01502v1",
+        "url": "https://arxiv.org/html/2604.01502v1",
+        "date": "unknown",
+        "status": "primary HTML requested version; selected methods/theorems read; complete version lineage not audited",
+        "title_observed": "Non-monotonicity in Conformal Risk Control",
+        "date_note": "HTML title differs from abs/search metadata title. Same arXiv identifier; retain observation instead of new study."
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "abstract",
+      "full_text_partial"
+    ],
+    "task": "statistical_theory_transfer_for_N3",
+    "input": "Fixed predictor outputs/features and independent labelled calibration units; original applications vary",
+    "output": "Finite-grid nonmonotone CRC bounds with grid-size and calibration-size slack.",
+    "training_extra": "Calibration labels; fixed model/strategy fitting must be separate or satisfy source symmetry conditions",
+    "inference_extra": "Method dependent; transductive variants access test features explicitly; no general permission to use target RNA",
+    "data": "General theoretical paper; experimental datasets not independently audited",
+    "patient_split": "not_applicable_to_original_theory; proposed transfer uses patients as units only under explicit assumptions",
+    "pretraining_overlap": "not_applicable_to_theorem; empirical model sources not audited",
+    "preprocessing": "Source loss, score and strategy definitions; task preprocessing must be fit in proper boundary",
+    "metrics_unit": "Finite-grid nonmonotone CRC bounds with grid-size and calibration-size slack.",
+    "fairness": "No empirical head-to-head reproduction in this project",
+    "code": "not_found_in_read_text",
+    "weights": "not_audited",
+    "license": "unknown",
+    "independent_reproduction": "not_performed",
+    "author_claims": "Finite-grid nonmonotone CRC bounds with grid-size and calibration-size slack.",
+    "evidence": [
+      {
+        "location": "S3-S5 Theorem1,Proposition1-3;S7 Proposition4",
+        "kind": "primary_full_text_partial",
+        "summary": "i.i.d. bounded losses, finite candidate grid, legitimate conservative endpoint; lower-bound quantifiers versus zero-loss endpoint require further audit and are not adopted.",
+        "url": "https://arxiv.org/html/2604.01502v1"
+      }
+    ],
+    "limitations": [
+      "Original theoretical conditions must be checked for task transfer; no unconditional patient-shift guarantee.",
+      "Proofs only selectively read; own proposed spatial mechanism not proven.",
+      "No real-data verification in this project."
+    ],
+    "unknowns": [
+      "full version genealogy and exact posting history",
+      "all proof details and applicable extensions",
+      "implementation commit/source audit",
+      "empirical behavior under source-patient independence"
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2604.01502v1",
+        "access": "primary HTML locally cached; selected theory sections read",
+        "cache_path": "work/b04_n3/nonmonotone2.html"
+      }
+    ],
+    "date_audited": "2026-09-19",
+    "registry_action": "propose_new_study_after_exact_identifier_review",
+    "already_registered_study": false,
+    "registration_note": "Exact arXiv ID search in current JSON/JSONL found no prior record; preprint/publication lineage not fully audited.",
+    "novel_method_claim": "not_assessed_for_project; source is competitor/transfer theory",
+    "audit_updates": [
+      {
+        "batch": "B04_N3",
+        "date": "2026-09-19",
+        "source": "literature/theory_n3_b04.md",
+        "scope": "S3-S5 Theorem1,Proposition1-3;S7 Proposition4"
+      }
+    ]
+  },
+  {
+    "study_id": "SCIP_2026",
+    "title": "Conformalized Large-Scale Selective Inference with Informative and Trustworthy Prediction Sets",
+    "authors": [
+      "Wangcheng Li",
+      "Guanlan Zhao",
+      "Xu Guo",
+      "Wenguang Sun"
+    ],
+    "year": 2026,
+    "identifiers": {
+      "arxiv": "2605.27012"
+    },
+    "versions": [
+      {
+        "id": "arXiv:2605.27012v1",
+        "url": "https://arxiv.org/html/2605.27012v1",
+        "date": "unknown",
+        "status": "primary HTML requested version; selected methods/theorems read; complete version lineage not audited"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "abstract",
+      "full_text_partial"
+    ],
+    "task": "statistical_theory_transfer_for_N3",
+    "input": "Fixed predictor outputs/features and independent labelled calibration units; original applications vary",
+    "output": "Selective informative prediction sets with false coverage rate control.",
+    "training_extra": "Calibration labels; fixed model/strategy fitting must be separate or satisfy source symmetry conditions",
+    "inference_extra": "Method dependent; transductive variants access test features explicitly; no general permission to use target RNA",
+    "data": "General theoretical paper; experimental datasets not independently audited",
+    "patient_split": "not_applicable_to_original_theory; proposed transfer uses patients as units only under explicit assumptions",
+    "pretraining_overlap": "not_applicable_to_theorem; empirical model sources not audited",
+    "preprocessing": "Source loss, score and strategy definitions; task preprocessing must be fit in proper boundary",
+    "metrics_unit": "Selective informative prediction sets with false coverage rate control.",
+    "fairness": "No empirical head-to-head reproduction in this project",
+    "code": "not_found_in_read_text",
+    "weights": "not_audited",
+    "license": "unknown",
+    "independent_reproduction": "not_performed",
+    "author_claims": "Selective informative prediction sets with false coverage rate control.",
+    "evidence": [
+      {
+        "location": "S1-S4;Assumption1,Definition1,Theorem3",
+        "kind": "primary_full_text_partial",
+        "summary": "Conditional on training, calibration and test units jointly exchangeable; informative-set constructor and trust score permutation-invariant. Spatially selected correlated spots not automatically covered.",
+        "url": "https://arxiv.org/html/2605.27012v1"
+      }
+    ],
+    "limitations": [
+      "Original theoretical conditions must be checked for task transfer; no unconditional patient-shift guarantee.",
+      "Proofs only selectively read; own proposed spatial mechanism not proven.",
+      "No real-data verification in this project."
+    ],
+    "unknowns": [
+      "full version genealogy and exact posting history",
+      "all proof details and applicable extensions",
+      "implementation commit/source audit",
+      "empirical behavior under source-patient independence"
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2605.27012v1",
+        "access": "primary HTML locally cached; selected theory sections read",
+        "cache_path": "work/b04_n3/scip.html"
+      }
+    ],
+    "date_audited": "2026-09-19",
+    "registry_action": "propose_new_study_after_exact_identifier_review",
+    "already_registered_study": false,
+    "registration_note": "Exact arXiv ID search in current JSON/JSONL found no prior record; preprint/publication lineage not fully audited.",
+    "novel_method_claim": "not_assessed_for_project; source is competitor/transfer theory",
+    "audit_updates": [
+      {
+        "batch": "B04_N3",
+        "date": "2026-09-19",
+        "source": "literature/theory_n3_b04.md",
+        "scope": "S1-S4;Assumption1,Definition1,Theorem3"
+      }
+    ]
+  }
+]

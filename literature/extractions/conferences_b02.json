@@ -272,7 +272,7 @@
     "task": "reference_informed_slide_and_spot_expression_prediction",
     "input": "Histology patch or slide embeddings",
     "output": "Gene expression and prototype compositional weights",
-    "training_extra": "Public scRNA, cell-type labels, NB prototypes; cell2location deconvolution consistency; modality correction; prototypes updated in supervised fit",
+    "training_extra": "scRNA cell-type prototypes. Section 3.1 bulk: NB plus deconvolution consistency. Section 3.2 spot: PCC with prototype-only regularization; do not transfer the bulk composition-consistency claim to spots.",
     "inference_extra": "Image to weights using trained prototypes; no target RNA described for deploy inference; implementation unverified",
     "data": "Three TCGA slide tasks BRCA/KIRC/LUAD; ST tasks CSCC/HER2ST/STNet. scRNA GSE144240 for CSCC, GSE176078 for breast",
     "patient_split": "ST §4.2 patient-level leave-one-out explicitly reported; CSCC matched patient scRNA exclusion from held-out folds unknown. Slide task 4-fold and 30-patient validation are separate",
@@ -295,6 +295,18 @@
         "location": "arXiv:2603.18461v1 §3.1.2–3.1.4, §4.1–4.3, supplement §8",
         "kind": "primary_text_audit",
         "summary": "Patient LOO and no spatial smoothing stated; scRNA reference supplies additional information. Held-out reference patient handling remains unknown."
+      },
+      {
+        "location": "§3.1.4 versus §3.2; arXiv HTML lines 148–168",
+        "kind": "primary_text_correction",
+        "summary": "Bulk objective and spot objective differ: the spot adaptation states PCC with prototype-only regularization.",
+        "url": "https://arxiv.org/html/2603.18461v1#S3.SS2"
+      },
+      {
+        "location": "Supplement §11; HTML lines 359–362",
+        "kind": "author_method_description",
+        "summary": "Prototypes are adapted; fixed-reference-only characterization is inaccurate.",
+        "url": "https://arxiv.org/html/2603.18461v1"
       }
     ],
     "limitations": "Matched CSCC reference calls for fold-specific donor exclusion audit; not proof of leakage. Learned weights and expression-derived regularization do not establish composition truth",
@@ -335,6 +347,13 @@
         "date": "2026-09-18",
         "source": "literature/b03_conferences.md",
         "scope": "Primary preprint selected-section audit; not conference version comparison or independent reproduction"
+      },
+      {
+        "batch": "B04",
+        "date": "2026-09-19",
+        "source": "literature/alternatives_b04.md",
+        "correction": "Bulk consistency not a spot requirement; see section3.2. Prior wording in Git 95e1b88.",
+        "prior_training_extra": "Public scRNA, cell-type labels, NB prototypes; cell2location deconvolution consistency; modality correction; prototypes updated in supervised fit"
       }
     ],
     "prior_extraction": {

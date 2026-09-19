@@ -50,3 +50,9 @@ B02更新：UTOPIA已取得选定Methods/Results，原“完整条件未取得�
 5个会议条目已经取得作者arXiv原文（终版差量仍待核），补充HINGE条件生成、CPNN参考驱动spot/slide、FEAST平滑表达、PixNet密集预测与细胞niche蒸馏的对象区别。另登记CPS坐标补全、MISO噪声/多尺度、DeepPathway通路目标、BiSCALE bulk+spot监督等已有队列研究，不能跨信息预算排行。上文B02“会议仅索引”及“51条均未核”仅为历史状态。
 
 前向快照包含seed自身；50非seed记录经3组版本关系形成47暂定族组，7个原版本引用已确认，其他仍未闭合。B1结构审计及HER2ST–HEST来源对应提供数据入口/去重证据，不是D3性能缺陷。当前无任何候选的独立科学有效性结论。
+
+## B04更新：已选缺陷与理论来源分层
+
+用户选择N1/N3；当前方法范式见outputs/B04_THEORY_TO_METHOD.md。N1连接within/anchor/DRO/差分回归条件，N3连接hierarchical conformal、CRC/LTT及2026选择/非单调风险方法。新理论条目与虚拟ST预测方法分开解释，不能按条目数混称新算法数。
+
+任务边界纠错：CPNN bulk有cell2location一致性，spot用PCC及prototype正则；ISBI2026接受稿的CPTAC使用目标队列校准标签，STImage患者映射未给。目标RNA校准、H&E-only部署、参考重建和选择后保证不能混为一类。新增解析反例只界定条件，不提升为独立真实失败证据。A2/N2未新增晋级，参见alternatives_b04.md。

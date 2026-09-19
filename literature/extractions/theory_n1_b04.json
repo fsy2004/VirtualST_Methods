@@ -1,0 +1,489 @@
+[
+  {
+    "study_id": "MUNDLAK_1978",
+    "title": "On the Pooling of Time Series and Cross Section Data",
+    "authors": [
+      "Yair Mundlak"
+    ],
+    "year": 1978,
+    "identifiers": {
+      "journal_citation": "Econometrica 46(1):69-85"
+    },
+    "versions": [
+      {
+        "id": "Econometrica 46(1):69-85",
+        "url": "https://pages.stern.nyu.edu/~wgreene/Econometrics/Mundlak-1978.pdf",
+        "date": "1978",
+        "status": "primary_paper_partial_read; exact_version_date_not_fully_audited"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "full_text_partial"
+    ],
+    "task": "theory_correlated_individual_effects_panel_regression",
+    "input": "not_applicable_theory; see task",
+    "output": "predictor or theoretical condition; no project experiment",
+    "training_extra": "not_applicable_theory",
+    "inference_extra": "not_applicable_theory",
+    "data": "theoretical or original non-ST examples; no project data",
+    "patient_split": "not_applicable_theory",
+    "pretraining_overlap": "not_applicable_theory",
+    "preprocessing": "not_applicable_theory",
+    "metrics_unit": "theoretical risk; not project patient performance",
+    "fairness": "not an ST head-to-head result",
+    "code": "not_audited",
+    "weights": "not_applicable_theory",
+    "license": "paper local reading only; implementation reuse license not_audited",
+    "independent_reproduction": "not_performed",
+    "author_claims": "Correctly accounting for correlation between individual effects and explanatory variables reconciles within and appropriately specified GLS estimators.",
+    "evidence": [
+      {
+        "location": "pp70-72, section2 Eq2.1-2.11; PDFpages3-5 visually read",
+        "kind": "primary_theory_partial",
+        "summary": "Linear common-slope model, orthogonality conditions and within/between operators examined."
+      }
+    ],
+    "limitations": [
+      "Scanned paper; only selected three pages visually read. Shared slope and orthogonality are not established for patient ST data."
+    ],
+    "unknowns": [
+      "complete proof/version audit",
+      "empirical applicability to spot expression",
+      "DOI not verified"
+    ],
+    "sources": [
+      {
+        "url": "https://pages.stern.nyu.edu/~wgreene/Econometrics/Mundlak-1978.pdf",
+        "access": "primary_source_partial_read"
+      }
+    ],
+    "date_audited": "2026-09-19",
+    "registry_action": "propose_new_study_after_exact_identifier_review",
+    "already_registered_study": false,
+    "novel_method_claim": "not_assessed",
+    "audit_updates": [
+      {
+        "batch": "B04-N1",
+        "date": "2026-09-19",
+        "source": "literature/theory_n1_b04.md",
+        "scope": "theory transfer conditions and direct competitors; no model execution"
+      }
+    ]
+  },
+  {
+    "study_id": "ANCHOR_REGRESSION_2021",
+    "title": "Anchor regression: Heterogeneous data meet causality",
+    "authors": [
+      "Dominik Rothenhäusler",
+      "Nicolai Meinshausen",
+      "Peter Bühlmann",
+      "Jonas Peters"
+    ],
+    "year": 2021,
+    "identifiers": {
+      "doi": "10.1111/rssb.12398",
+      "arxiv": "1801.06229"
+    },
+    "versions": [
+      {
+        "id": "10.1111/rssb.12398",
+        "url": "https://people.math.ethz.ch/~buhlmann/publications/anchor-JRSSB.pdf",
+        "date": "2021",
+        "status": "primary_paper_partial_read; exact_version_date_not_fully_audited"
+      },
+      {
+        "id": "arXiv:1801.06229",
+        "url": "https://arxiv.org/abs/1801.06229",
+        "date": "2018-01-18",
+        "status": "preprint_family_found_in_search; version_differences_not_audited"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "full_text_partial"
+    ],
+    "task": "theory_linear_shift_robust_prediction",
+    "input": "not_applicable_theory; see task",
+    "output": "predictor or theoretical condition; no project experiment",
+    "training_extra": "not_applicable_theory",
+    "inference_extra": "not_applicable_theory",
+    "data": "theoretical or original non-ST examples; no project data",
+    "patient_split": "not_applicable_theory",
+    "pretraining_overlap": "not_applicable_theory",
+    "preprocessing": "not_applicable_theory",
+    "metrics_unit": "theoretical risk; not project patient performance",
+    "fairness": "not an ST head-to-head result",
+    "code": "Paper points to github.com/rothenhaeusler; exact implementation and license not verified",
+    "weights": "not_applicable_theory",
+    "license": "paper local reading only; implementation reuse license not_audited",
+    "independent_reproduction": "not_performed",
+    "author_claims": "Population anchor criterion equals worst-case squared error under a specified linear-SEM shift class.",
+    "evidence": [
+      {
+        "location": "section2.1 Eq8; Theorem1 Eq11 p227/PDFp13",
+        "kind": "primary_theory_partial",
+        "summary": "Exogenous anchor/noise independence, finite second moments, invertible I-B and bounded shift directions are explicit; theorem equation visually checked."
+      }
+    ],
+    "limitations": [
+      "Patient ID exogeneity and permitted-shift assumptions not established; mean anchor residual misses zero-mean slope changes."
+    ],
+    "unknowns": [
+      "complete proof/version audit",
+      "empirical applicability to spot expression"
+    ],
+    "sources": [
+      {
+        "url": "https://people.math.ethz.ch/~buhlmann/publications/anchor-JRSSB.pdf",
+        "access": "primary_source_partial_read"
+      }
+    ],
+    "date_audited": "2026-09-19",
+    "registry_action": "propose_new_study_after_exact_identifier_review",
+    "already_registered_study": false,
+    "novel_method_claim": "not_assessed",
+    "audit_updates": [
+      {
+        "batch": "B04-N1",
+        "date": "2026-09-19",
+        "source": "literature/theory_n1_b04.md",
+        "scope": "theory transfer conditions and direct competitors; no model execution"
+      }
+    ]
+  },
+  {
+    "study_id": "GROUP_DRO_ICLR_2020",
+    "title": "Distributionally Robust Neural Networks for Group Shifts: On the Importance of Regularization for Worst-Case Generalization",
+    "authors": [
+      "Shiori Sagawa",
+      "Pang Wei Koh",
+      "Tatsunori B. Hashimoto",
+      "Percy Liang"
+    ],
+    "year": 2020,
+    "identifiers": {
+      "arxiv": "1911.08731"
+    },
+    "versions": [
+      {
+        "id": "1911.08731",
+        "url": "https://arxiv.org/pdf/1911.08731",
+        "date": "2020",
+        "status": "current_unversioned_arxiv_PDF_read; front_page_ICLR2020; PDFhash_frozen"
+      },
+      {
+        "id": "arXiv:1911.08731 initial",
+        "url": "https://arxiv.org/abs/1911.08731",
+        "date": "2019-11-20",
+        "status": "initial_metadata_from_search; version_lineage_not_compared"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "full_text_partial"
+    ],
+    "task": "theory_group_mixture_distributionally_robust_learning",
+    "input": "not_applicable_theory; see task",
+    "output": "predictor or theoretical condition; no project experiment",
+    "training_extra": "not_applicable_theory",
+    "inference_extra": "not_applicable_theory",
+    "data": "theoretical or original non-ST examples; no project data",
+    "patient_split": "not_applicable_theory",
+    "pretraining_overlap": "not_applicable_theory",
+    "preprocessing": "not_applicable_theory",
+    "metrics_unit": "theoretical risk; not project patient performance",
+    "fairness": "not an ST head-to-head result",
+    "code": "https://github.com/kohpangwei/group_DRO ; README read; commit and loss.py not audited",
+    "weights": "not_applicable_theory",
+    "license": "MIT label on official repository verified; license text/dependencies not yet reviewed",
+    "independent_reproduction": "not_performed",
+    "author_claims": "Worst-group generalization needs regularization in overparameterized models; group mixture robustness and a convex-case algorithm analysis.",
+    "evidence": [
+      {
+        "location": "section2 Eq2-4; section3.1; Proposition1; official README",
+        "kind": "primary_theory_and_readme_partial",
+        "summary": "Uncertainty set is mixtures of existing groups; near-zero worst training loss need not give good worst test loss; convex and nonconvex cases separated."
+      }
+    ],
+    "limitations": [
+      "New patient conditional laws need not be mixtures of training patient laws; spots cannot be treated as independent group replicates."
+    ],
+    "unknowns": [
+      "complete proof/version audit",
+      "empirical applicability to spot expression"
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/pdf/1911.08731",
+        "access": "primary_source_partial_read"
+      }
+    ],
+    "date_audited": "2026-09-19",
+    "registry_action": "propose_new_study_after_exact_identifier_review",
+    "already_registered_study": false,
+    "novel_method_claim": "not_assessed",
+    "audit_updates": [
+      {
+        "batch": "B04-N1",
+        "date": "2026-09-19",
+        "source": "literature/theory_n1_b04.md",
+        "scope": "theory transfer conditions and direct competitors; no model execution"
+      }
+    ]
+  },
+  {
+    "study_id": "IRM_RISKS_ICLR_2021",
+    "title": "The Risks of Invariant Risk Minimization",
+    "authors": [
+      "Elan Rosenfeld",
+      "Pradeep Ravikumar",
+      "Andrej Risteski"
+    ],
+    "year": 2021,
+    "identifiers": {
+      "arxiv": "2010.05761"
+    },
+    "versions": [
+      {
+        "id": "2010.05761",
+        "url": "https://arxiv.org/pdf/2010.05761",
+        "date": "2021",
+        "status": "current_unversioned_arxiv_PDF_read; front_page_ICLR2021; PDFhash_frozen"
+      },
+      {
+        "id": "arXiv:2010.05761 initial",
+        "url": "https://arxiv.org/abs/2010.05761",
+        "date": "2020-10-12",
+        "status": "initial_metadata_from_search; version_lineage_not_compared"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "full_text_partial"
+    ],
+    "task": "theory_failure_conditions_invariant_classification",
+    "input": "not_applicable_theory; see task",
+    "output": "predictor or theoretical condition; no project experiment",
+    "training_extra": "not_applicable_theory",
+    "inference_extra": "not_applicable_theory",
+    "data": "theoretical or original non-ST examples; no project data",
+    "patient_split": "not_applicable_theory",
+    "pretraining_overlap": "not_applicable_theory",
+    "preprocessing": "not_applicable_theory",
+    "metrics_unit": "theoretical risk; not project patient performance",
+    "fairness": "not an ST head-to-head result",
+    "code": "not_audited",
+    "weights": "not_applicable_theory",
+    "license": "paper local reading only; implementation reuse license not_audited",
+    "independent_reproduction": "not_performed",
+    "author_claims": "Under a specified latent classification model, linear and nonlinear IRM solutions can fail to recover a predictor that generalizes to new environments.",
+    "evidence": [
+      {
+        "location": "Theorems5.1,5.3,6.1; Assumption1",
+        "kind": "primary_theory_partial",
+        "summary": "Environment count/dimension conditions and a nonlinear low-penalty failing construction are model-specific."
+      }
+    ],
+    "limitations": [
+      "Not a count-regression theorem or universal evidence against IRM; original IRM objective paper not separately audited this batch."
+    ],
+    "unknowns": [
+      "complete proof/version audit",
+      "empirical applicability to spot expression"
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/pdf/2010.05761",
+        "access": "primary_source_partial_read"
+      }
+    ],
+    "date_audited": "2026-09-19",
+    "registry_action": "propose_new_study_after_exact_identifier_review",
+    "already_registered_study": false,
+    "novel_method_claim": "not_assessed",
+    "audit_updates": [
+      {
+        "batch": "B04-N1",
+        "date": "2026-09-19",
+        "source": "literature/theory_n1_b04.md",
+        "scope": "theory transfer conditions and direct competitors; no model execution"
+      }
+    ]
+  },
+  {
+    "study_id": "SEAL_2026",
+    "title": "Towards Spatial Transcriptomics-driven Pathology Foundation Models",
+    "authors": [
+      "Konstantin Hemker",
+      "Andrew H. Song",
+      "Cristina Almagro-Pérez",
+      "Guillaume Jaume",
+      "Sophia J. Wagner",
+      "Anurag Vaidya",
+      "Nikola Simidjievski",
+      "Mateja Jamnik",
+      "Faisal Mahmood"
+    ],
+    "year": 2026,
+    "identifiers": {
+      "arxiv": "2602.14177"
+    },
+    "versions": [
+      {
+        "id": "arXiv:2602.14177v1",
+        "url": "https://arxiv.org/html/2602.14177v1",
+        "date": "2026-02-15",
+        "status": "preprint_partial_fulltext_audited; later_versions_not_audited"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "full_text_partial"
+    ],
+    "task": "ST_guided_pathology_representation_and_spot_prediction",
+    "input": "H&E patch; paired ST during encoder adaptation",
+    "output": "image embeddings; expression via downstream probe; slide tasks separately",
+    "training_extra": "Paired ST VAE reconstruction and image-omics alignment; LoRA pathology encoders; study-domain adversarial loss",
+    "inference_extra": "Image encoder and downstream model; no target RNA described for expression prediction",
+    "data": "Author reports MAPLE-Train723250 pairs/353 patient samples across14organs; number of unique patients and source identity not independently mapped",
+    "patient_split": "Author Methods patient-grouped80/10/10; MAPLE test and separate HEST-Bench evaluation reported; implementation not audited",
+    "pretraining_overlap": "unknown; pretrained pathology corpora and HEST overlap require source mapping",
+    "preprocessing": "Local six-neighbor smoothing; normalized/log1p expression; training panel2000HVG+COSMIC; test10HVG selected on MAPLE-Train; other fitting boundaries unverified; printed normalization1e-4 requires code check",
+    "metrics_unit": "PCC/MSE downstream patch tasks and separate slide tasks; patient-level recalculation not performed",
+    "fairness": "Author matched Virchow-v2 for selected baseline comparisons except OmiCLIP; large paired-ST resources differ from small-cohort model budgets",
+    "code": "https://github.com/mahmoodlab/SEAL/ ; README says inference code; training completeness and fixedcommit not audited",
+    "weights": "Official README lists CONCH/UNI-v2 availability and token access; no download or terms acceptance",
+    "license": "not_verified_on_visited_repository_page; do not infer reuse license",
+    "independent_reproduction": "not_performed",
+    "author_claims": "ST-guided adaptation improves several downstream tasks and OOD expression prediction.",
+    "evidence": [
+      {
+        "location": "Online Methods L171-187; L239-245; Results L108-118",
+        "kind": "primary_text_partial",
+        "summary": "Patient split, target smoothing, study-domain gradient reversal and strong frozen-encoder linear probe confirmed in author text.",
+        "url": "https://arxiv.org/html/2602.14177v1"
+      }
+    ],
+    "limitations": [
+      "Author evidence only; no runtime or patient/source/pretraining audit",
+      "Domain adaptation already exists; it does not supply arbitrary shift guarantees."
+    ],
+    "unknowns": [
+      "source-patient identity and pretraining overlap",
+      "gene filter and smoothing evaluation fit boundaries",
+      "printed normalization constant versus implementation",
+      "codecommit training completeness and license",
+      "independent reproduction"
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2602.14177v1",
+        "access": "primary_source_partial_read"
+      }
+    ],
+    "date_audited": "2026-09-19",
+    "registry_action": "propose_new_study_after_exact_identifier_review",
+    "already_registered_study": false,
+    "novel_method_claim": "not_assessed",
+    "audit_updates": [
+      {
+        "batch": "B04-N1",
+        "date": "2026-09-19",
+        "source": "literature/theory_n1_b04.md",
+        "scope": "theory transfer conditions and direct competitors; no model execution"
+      }
+    ],
+    "registration_note": "Existing title-screen queue META0309 upgraded; not a new independent family relative to that metadata record.",
+    "metadata_record_id": "META0309"
+  },
+  {
+    "study_id": "histogpa_2026",
+    "title": "HistoGPA: A Context-Conditioned Gene-Prior Attention Framework for Histology-Based Spatial Gene Expression Prediction",
+    "authors": [
+      "Ziang Liu",
+      "Xinhai Chen",
+      "Yigui Feng",
+      "Shuai Li",
+      "Qingyang Zhang",
+      "Jie Liu"
+    ],
+    "year": 2026,
+    "identifiers": {
+      "arxiv": "2607.24364"
+    },
+    "versions": [
+      {
+        "id": "2607.24364",
+        "url": "https://arxiv.org/abs/2607.24364",
+        "date": "2026-07-27",
+        "status": "preprint"
+      }
+    ],
+    "reading_depth": [
+      "metadata",
+      "abstract",
+      "full_text_partial"
+    ],
+    "task": "spot_prediction_gene_prior",
+    "input": "H&E patch plus slide context and coordinates",
+    "output": "gene expression",
+    "training_extra": "frozen GigaPath/scGPT; paired RNA",
+    "inference_extra": "slide context and fixed pretrained gene embeddings; no validation/test RNA to construct priors stated",
+    "data": "HEST-1k ten cancer types; separately trained per cancer",
+    "patient_split": "two predefined HistoPrism slide-level split configurations; patient/source mapping not audited",
+    "pretraining_overlap": "not_audited",
+    "preprocessing": "1500 HVGs training set only; reported top50 chosen by variance in each test slide",
+    "metrics_unit": "per-gene PCC across spots; 20 random seeds; cancer macroaverage; selected-slide expression-derived cluster concordance",
+    "fairness": "same splits, preprocessing and panels claimed for STEM/STFlow/HistoPrism",
+    "code": "not_audited",
+    "weights": "not_audited",
+    "license": "not_audited",
+    "independent_reproduction": "not_performed",
+    "author_claims": "context-conditioned prior has highest macroaverage among tested methods",
+    "evidence": [
+      {
+        "location": "Experimental Setup; HTML L160–166",
+        "kind": "author_report",
+        "summary": "training HVGs and no test RNA gene prior, but top50 endpoint uses measured test variance"
+      },
+      {
+        "location": "Comparison; HTML L170–171",
+        "kind": "author_report",
+        "summary": "does not win every tissue"
+      },
+      {
+        "location": "Methods L95-121, v1",
+        "kind": "primary_text_partial",
+        "summary": "Patch-specific gate conditions local features on shared slide context; context-conditioned gene priors are existing mechanism.",
+        "url": "https://arxiv.org/html/2607.24364v1"
+      }
+    ],
+    "limitations": [
+      "20 seeds do not create 20 independent patients",
+      "expression-derived clusters are not independent biological truth",
+      "patient independence and encoder overlap not established"
+    ],
+    "unknowns": [
+      "patient/source identity mapping",
+      "independent reproduction",
+      "pretraining overlap",
+      "implementation/weight version and license unless stated"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/2607.24364",
+      "https://arxiv.org/html/2607.24364v1"
+    ],
+    "date_audited": "2026-09-19",
+    "already_registered_study": true,
+    "registry_action": "propose_update_existing_study",
+    "audit_updates": [
+      {
+        "batch": "B04-N1",
+        "date": "2026-09-19",
+        "source": "literature/theory_n1_b04.md",
+        "scope": "Context mechanism primary reread; unchanged study family; no implementation or new patient audit"
+      }
+    ]
+  }
+]

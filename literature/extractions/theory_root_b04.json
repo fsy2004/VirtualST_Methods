@@ -1,0 +1,211 @@
+[
+  {
+    "reading_depth": [
+      "full_text_partial"
+    ],
+    "training_extra": "not_applicable_theory_or_original_domain_only",
+    "inference_extra": "see task and assumptions; no target-patient RNA permitted in proposed transfer",
+    "data": "Original-domain experiments not audited; no ST data or independent run in this batch",
+    "patient_split": "not_applicable_to_original_theory; transfer requires explicit patient-unit sampling",
+    "pretraining_overlap": "not_applicable_to_original_theory",
+    "preprocessing": "not_audited_original_experiments",
+    "metrics_unit": "theory estimand, not independent ST performance",
+    "fairness": "no matched ST comparison performed",
+    "code": "not_audited",
+    "weights": "not_applicable",
+    "license": "not_audited; local primary text reading only",
+    "independent_reproduction": "not_performed",
+    "date_audited": "2026-09-19",
+    "evidence_status": "original_theory_conditions_and_partial_text_only",
+    "study_id": "PADRE_2021",
+    "title": "Pairwise Difference Regression: A Machine Learning Meta-algorithm for Improved Prediction and Uncertainty Quantification in Chemical Search",
+    "authors": [
+      "Michael Tynes",
+      "Wenhao Gao",
+      "Daniel J. Burrill",
+      "Enrique R. Batista",
+      "Danny Perez",
+      "Ping Yang",
+      "Nicholas Lubbers"
+    ],
+    "year": 2021,
+    "identifiers": {
+      "doi": "10.1021/acs.jcim.1c00670"
+    },
+    "versions": [
+      {
+        "id": "10.1021/acs.jcim.1c00670",
+        "url": "https://wenhao-gao.github.io/assets/publications/2021_PADRE_JCIM/paper.pdf",
+        "date": "2021-08-04",
+        "status": "published_author_hosted_copy_partial_read"
+      }
+    ],
+    "task": "pairwise difference regression in chemical prediction; theory transfer source, not a virtual-ST algorithm",
+    "input": "paired covariate representations; training reference labels",
+    "output": "difference prediction; absolute prediction via training anchors",
+    "author_claims": "Pairwise regression improves prediction and offers empirical uncertainty in original chemical tasks.",
+    "evidence": [
+      {
+        "location": "Discussion Eq12-20",
+        "kind": "primary_analytic_boundary",
+        "summary": "For separable difference predictors, complete pairwise squared loss reduces to centered squared loss; the anchor-derived variance in that separable case does not depend on the test input."
+      }
+    ],
+    "limitations": [
+      "Not all nonseparable pair predictors reduce to centered point regression.",
+      "Empirical reference variance is not a calibrated confidence interval.",
+      "Original chemical benchmarks were not independently reproduced."
+    ],
+    "unknowns": [
+      "official implementation/license",
+      "original data split and reproduction",
+      "all version lineage"
+    ],
+    "sources": [
+      {
+        "url": "https://wenhao-gao.github.io/assets/publications/2021_PADRE_JCIM/paper.pdf",
+        "access": "B04-ROOT-R05/R07; methods and discussion partial"
+      }
+    ]
+  },
+  {
+    "reading_depth": [
+      "full_text_partial"
+    ],
+    "training_extra": "not_applicable_theory_or_original_domain_only",
+    "inference_extra": "see task and assumptions; no target-patient RNA permitted in proposed transfer",
+    "data": "Original-domain experiments not audited; no ST data or independent run in this batch",
+    "patient_split": "not_applicable_to_original_theory; transfer requires explicit patient-unit sampling",
+    "pretraining_overlap": "not_applicable_to_original_theory",
+    "preprocessing": "not_audited_original_experiments",
+    "metrics_unit": "theory estimand, not independent ST performance",
+    "fairness": "no matched ST comparison performed",
+    "code": "Paper points to https://github.com/rebeccawillett/Distribution-free-inference-with-hierarchical-data ; repository not read",
+    "weights": "not_applicable",
+    "license": "not_audited; local primary text reading only",
+    "independent_reproduction": "not_performed",
+    "date_audited": "2026-09-19",
+    "evidence_status": "original_theory_conditions_and_partial_text_only",
+    "study_id": "HCP_2023",
+    "title": "Distribution-free inference with hierarchical data",
+    "authors": [
+      "Yonghoon Lee",
+      "Rina Foygel Barber",
+      "Rebecca Willett"
+    ],
+    "year": 2023,
+    "identifiers": {
+      "arxiv": "2306.06342"
+    },
+    "versions": [
+      {
+        "id": "2306.06342",
+        "date": "2023-06-10",
+        "status": "first_preprint_date_from_primary_search_metadata; v1_not_read"
+      },
+      {
+        "id": "2306.06342v4",
+        "url": "https://arxiv.org/html/2306.06342",
+        "date": "2025-08-02",
+        "status": "rendered_v4_partial_fulltext_read; journal_version_not_verified"
+      }
+    ],
+    "task": "hierarchical conformal prediction for a sampled observation in a new group",
+    "input": "training groups and separately held-out calibration groups",
+    "output": "prediction set with marginal coverage for the specified new-group observation",
+    "author_claims": "Distribution-free inference under hierarchical exchangeability.",
+    "evidence": [
+      {
+        "location": "Definition1, Section2.2 Eq6/Theorem1",
+        "kind": "primary_conditions_and_construction",
+        "summary": "Requires group and within-group permutation invariance. Calibration gives equal total weight per group and an infinity mass 1/(Kcal+1). Coverage target is the specified sampled observation, not arbitrary selected regions or all spots simultaneously."
+      }
+    ],
+    "limitations": [
+      "Spatial dependence alone neither proves nor disproves the required exchangeability; sampling/selection scheme matters.",
+      "HCP2 repeated outcomes at a common covariate do not automatically describe heterogeneous ST spots.",
+      "No ST guarantee audited or independently demonstrated."
+    ],
+    "unknowns": [
+      "journal DOI and version changes",
+      "source code and license",
+      "valid patient/spot sampling model for this project"
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2306.06342",
+        "access": "B04-ROOT-R02/R03/R04/R08; decisive theorem window R08"
+      }
+    ]
+  },
+  {
+    "reading_depth": [
+      "full_text_partial"
+    ],
+    "training_extra": "not_applicable_theory_or_original_domain_only",
+    "inference_extra": "see task and assumptions; no target-patient RNA permitted in proposed transfer",
+    "data": "Original-domain experiments not audited; no ST data or independent run in this batch",
+    "patient_split": "not_applicable_to_original_theory; transfer requires explicit patient-unit sampling",
+    "pretraining_overlap": "not_applicable_to_original_theory",
+    "preprocessing": "not_audited_original_experiments",
+    "metrics_unit": "theory estimand, not independent ST performance",
+    "fairness": "no matched ST comparison performed",
+    "code": "not_audited",
+    "weights": "not_applicable",
+    "license": "not_audited; local primary text reading only",
+    "independent_reproduction": "not_performed",
+    "date_audited": "2026-09-19",
+    "evidence_status": "original_theory_conditions_and_partial_text_only",
+    "study_id": "CONDITIONAL_INFERENCE_LIMITS_2021",
+    "title": "The limits of distribution-free conditional predictive inference",
+    "authors": [
+      "Rina Foygel Barber",
+      "Emmanuel J. Candes",
+      "Aaditya Ramdas",
+      "Ryan J. Tibshirani"
+    ],
+    "year": 2021,
+    "identifiers": {
+      "doi": "10.1093/imaiai/iaaa017",
+      "arxiv": "1903.04684"
+    },
+    "versions": [
+      {
+        "id": "1903.04684",
+        "date": "2019",
+        "status": "preprint_family_from_primary_search; full version chain not audited"
+      },
+      {
+        "id": "10.1093/imaiai/iaaa017",
+        "url": "https://www.stat.berkeley.edu/~ryantibs/papers/limits.pdf",
+        "date": "2020-08-25",
+        "status": "advance_online; journal_volume_2021_10_455_482"
+      }
+    ],
+    "task": "limits of distribution-free conditional predictive coverage",
+    "input": "exchangeable or iid training/calibration observations under respective results",
+    "output": "prediction sets and conditional-coverage impossibility boundaries",
+    "author_claims": "Exact distribution-free conditional coverage is generally nontrivial only under additional restrictions.",
+    "evidence": [
+      {
+        "location": "Section2.1 Theorem2.1; Proposition2.2; Section3",
+        "kind": "primary_theorem_conditions_partial_read",
+        "summary": "Marginal split coverage and unrestricted conditional coverage are different. Under the stated all-distribution/non-atomic covariate setting, exact conditional coverage entails infinite expected interval length."
+      }
+    ],
+    "limitations": [
+      "Not a universal impossibility statement for all bounded/discrete outcomes, structured models or restricted subgroup targets.",
+      "All proof details and later restricted-class results were not audited."
+    ],
+    "unknowns": [
+      "complete proof and all allowed subgroup families",
+      "implementation not applicable to current conceptual boundary"
+    ],
+    "sources": [
+      {
+        "url": "https://www.stat.berkeley.edu/~ryantibs/papers/limits.pdf",
+        "access": "B04-ROOT-R01; first sections and conditions partial"
+      }
+    ]
+  }
+]

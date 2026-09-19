@@ -2,7 +2,7 @@
 
 目标：从 H&E/组织病理图像预测空间基因表达，以 spot 级任务为核心，研究具有实质方法学意义的新算法或重大改进。Nature Methods 是研究设计质量参照，不是已取得的成果等级。
 
-当前：2026-09-19，用户已选N1与N3并行深入；B05完成阶段4直接基线、信息契约和67项行为测试，见 `outputs/B05_MINIMAL_METHODS.md`。N1固定条件矩罚项等价二次基线，停止该具体创新主张，保留问题；N3仅实现固定报告及保守LTT。下一步按 `protocols/n1_n3_pilot.md` 闭合真实否证入口。没有真实模型训练、有效性或新颖性结论。A2为条件储备；A1–A3旧实现冻结。
+当前：2026-09-19，用户已选N1/N3并要求优先创新范式、计算机迁移、模型代码与实施准备。B06已形成条件交互场/保护恢复及共享参照语义预算两个候选，模型、精确推断、特征训练入口和110项行为测试完成；见 [方法与实施蓝图](outputs/B06_METHOD_BLUEPRINT.md)、[完整规范](protocols/method_spec_v0.2.md)、[可编辑架构图](outputs/B06_METHOD_ARCHITECTURE.svg)。下一步按PLAN B07补强直接对照及真实特征连接。没有真实训练、有效性、新颖性或期刊达标结论。A1–A3旧实现冻结；未来租卡意向未启动服务器。
 
 接续顺序：遵循 `AGENTS.md`，压缩/新会话/交接后先完整读 `USER_RESEARCH_PROMPT.md`、`PLAN.md`、`STATE.md`，再读相关 `DECISIONS.md`、协议和证据。原始 prompt 已逐字保存并登记 SHA-256；后续用户修订进入决策记录，不静默重写原文。唯一当前总方案是 `PLAN.md`。
 
@@ -32,3 +32,6 @@ B03数据入口：`manifests/data_candidates_b03.json`为当前固定来源/HEST
 
 
 B05行为重放：`python src/run_b05_behavior.py --config experiments/B05_behavior/config.json --output work/b05_behavior_replay.json`。仅接受固定人工夹具配置，已有输出拒绝覆盖；结果不是患者实证。实际接口与边界见 `protocols/method_spec_v0.1.md`，源hash和修复前后结果在 `experiments/B05_behavior/`。依赖为现有Python 3.12.5/NumPy 2.4.6；其他版本未测试。
+
+
+B06复跑：`python -m src.run_method_behavior --output work/b06_replay_unique`，CPU float64、固定人工夹具，目录已存在则拒绝覆盖。模型依赖现有PyTorch2.6.0+cu124；CPU验证不等于CUDA已验证。`from src.method_training import fit_n1_sections` 提供来源角色/整切片特征训练入口，具体契约见method_spec_v0.2。`python src/server_preflight.py`只读机器能力，不安装或启动计算。最终科学运行仍需测量、数据、许可、角色及预算冻结。

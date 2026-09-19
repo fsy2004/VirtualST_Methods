@@ -1,0 +1,77 @@
+test_count_dtype_and_id_container_rejected (test_method_training.MethodTrainingTests.test_count_dtype_and_id_container_rejected) ... 
+  test_count_dtype_and_id_container_rejected (test_method_training.MethodTrainingTests.test_count_dtype_and_id_container_rejected) (defect='bool') ... ERROR
+  test_count_dtype_and_id_container_rejected (test_method_training.MethodTrainingTests.test_count_dtype_and_id_container_rejected) (defect='complex') ... ERROR
+  test_count_dtype_and_id_container_rejected (test_method_training.MethodTrainingTests.test_count_dtype_and_id_container_rejected) (defect='spot_string') ... FAIL
+  test_count_dtype_and_id_container_rejected (test_method_training.MethodTrainingTests.test_count_dtype_and_id_container_rejected) (defect='gene_string') ... FAIL
+test_disconnected_relationship_only_and_false_connected_rejected (test_method_training.MethodTrainingTests.test_disconnected_relationship_only_and_false_connected_rejected) ... ok
+test_fit_reproducible_bounded_and_input_unchanged (test_method_training.MethodTrainingTests.test_fit_reproducible_bounded_and_input_unchanged) ... ok
+test_import_from_project_root_without_sys_path_injection (test_method_training.MethodTrainingTests.test_import_from_project_root_without_sys_path_injection) ... FAIL
+test_invalid_numbers_and_noncomplete_support_rejected (test_method_training.MethodTrainingTests.test_invalid_numbers_and_noncomplete_support_rejected) ... ok
+test_nontraining_fit_rejected (test_method_training.MethodTrainingTests.test_nontraining_fit_rejected) ... ok
+test_patient_weights_do_not_depend_on_section_count (test_method_training.MethodTrainingTests.test_patient_weights_do_not_depend_on_section_count) ... ok
+test_reject_misalignment_hash_missing_fit_and_wrong_section (test_method_training.MethodTrainingTests.test_reject_misalignment_hash_missing_fit_and_wrong_section) ... ok
+test_time_budget_is_not_reported_completed (test_method_training.MethodTrainingTests.test_time_budget_is_not_reported_completed) ... ok
+
+======================================================================
+ERROR: test_count_dtype_and_id_container_rejected (test_method_training.MethodTrainingTests.test_count_dtype_and_id_container_rejected) (defect='bool')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\tests\test_method_training.py", line 49, in test_count_dtype_and_id_container_rejected
+    with self.assertRaises(ValueError): self.fit(sections, contract)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\tests\test_method_training.py", line 52, in fit
+    return fit_n1_sections(sections, contract, 'model', max_steps=2,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\src\method_training.py", line 171, in fit_n1_sections
+    if not torch.isfinite(s.counts).all() or (s.counts < 0).any() or (s.counts != s.counts.round()).any() or (s.counts > 2**50).any():
+                                                                                  ^^^^^^^^^^^^^^^^
+RuntimeError: "round_vml_cpu" not implemented for 'Bool'
+
+======================================================================
+ERROR: test_count_dtype_and_id_container_rejected (test_method_training.MethodTrainingTests.test_count_dtype_and_id_container_rejected) (defect='complex')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\tests\test_method_training.py", line 49, in test_count_dtype_and_id_container_rejected
+    with self.assertRaises(ValueError): self.fit(sections, contract)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\tests\test_method_training.py", line 52, in fit
+    return fit_n1_sections(sections, contract, 'model', max_steps=2,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\src\method_training.py", line 171, in fit_n1_sections
+    if not torch.isfinite(s.counts).all() or (s.counts < 0).any() or (s.counts != s.counts.round()).any() or (s.counts > 2**50).any():
+                                              ^^^^^^^^^^^^
+RuntimeError: "lt_cpu" not implemented for 'ComplexDouble'
+
+======================================================================
+FAIL: test_count_dtype_and_id_container_rejected (test_method_training.MethodTrainingTests.test_count_dtype_and_id_container_rejected) (defect='spot_string')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\tests\test_method_training.py", line 49, in test_count_dtype_and_id_container_rejected
+    with self.assertRaises(ValueError): self.fit(sections, contract)
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_count_dtype_and_id_container_rejected (test_method_training.MethodTrainingTests.test_count_dtype_and_id_container_rejected) (defect='gene_string')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\tests\test_method_training.py", line 49, in test_count_dtype_and_id_container_rejected
+    with self.assertRaises(ValueError): self.fit(sections, contract)
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_import_from_project_root_without_sys_path_injection (test_method_training.MethodTrainingTests.test_import_from_project_root_without_sys_path_injection)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\tests\test_method_training.py", line 36, in test_import_from_project_root_without_sys_path_injection
+    self.assertEqual(result.returncode, 0, result.stderr)
+AssertionError: 1 != 0 : Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\src\method_training.py", line 17, in <module>
+    from method_contract import UNKNOWN, audit_contract, fit_row_groups
+ModuleNotFoundError: No module named 'method_contract'
+
+
+----------------------------------------------------------------------
+Ran 9 tests in 8.227s
+
+FAILED (failures=3, errors=2)

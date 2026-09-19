@@ -9,8 +9,23 @@ src/method_contract.py -text
 src/n1_relations.py -text
 src/n3_reporting.py -text
 src/run_b05_behavior.py -text
+src/n1_conditional_field.py -text
+src/n1_product_moment.py -text
+src/n3_semantic_budget.py -text
+src/method_training.py -text
+src/run_method_behavior.py -text
+src/server_preflight.py -text
+src/draw_method_architecture.py -text
+tests/test_n1_conditional_field.py -text
+tests/test_n1_product_moment.py -text
+tests/test_n3_semantic_budget.py -text
+tests/test_method_training.py -text
+outputs/B06_METHOD_ARCHITECTURE.svg -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 experiments/** -text
 experiments/B05_behavior/tests_final.txt whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+experiments/B06_behavior/*.txt whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Raw unittest output contains a trailing space before an interrupted test line.
+experiments/B06_behavior/training_regression_red.txt -whitespace
 
 # Preserve the original user message byte for byte across clones/checkouts.
 USER_RESEARCH_PROMPT.md -text whitespace=blank-at-eol,space-before-tab,cr-at-eol

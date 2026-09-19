@@ -2,9 +2,9 @@
   "date": "2026-09-19",
   "cutoff": "2026-09-19",
   "status": "initial_open_not_saturated",
-  "curated_extraction_observations": 80,
-  "curated_study_groups": 77,
-  "curated_records_with_2026_year": 46,
+  "curated_extraction_observations": 93,
+  "curated_study_groups": 89,
+  "curated_records_with_2026_year": 50,
   "temporal_conflicts": [
     "genst_wood"
   ],
@@ -20,13 +20,17 @@
     [
       "UQ_MULTIMODAL_CANCER_ISBI_2026",
       "UQ_MULTIMODAL_CANCER_ISBI_2026"
+    ],
+    [
+      "STFLOW_HUANG_2025",
+      "STFLOW_HUANG_2025"
     ]
   ],
   "metadata_observations": 994,
   "metadata_unique_identifier_groups": 532,
   "metadata_duplicate_observations_collapsed": 462,
-  "metadata_queue_linked_to_curated": 40,
-  "metadata_queue_pending": 492,
+  "metadata_queue_linked_to_curated": 41,
+  "metadata_queue_pending": 491,
   "endpoint_probe_only_groups": 30,
   "dedup_rule": "Exact shared identifiers; explicit recorded version links. No title-only merge. Study-family verification incomplete.",
   "inputs": [
@@ -44,6 +48,11 @@
       "path": "literature/extractions/citations_b03.json",
       "sha256": "5c045569662220677b5414d23c30bedc036bbd4cf44acb76a1617b24bd8c2042",
       "records": 8
+    },
+    {
+      "path": "literature/extractions/competition_b06.json",
+      "sha256": "940dd044d31059bddbb56a4a99c602858aaf24246bd3eed6596989cc74beb8a5",
+      "records": 4
     },
     {
       "path": "literature/extractions/conferences_b02.json",
@@ -64,6 +73,16 @@
       "path": "literature/extractions/journal.json",
       "sha256": "ec1a8a33776bd8f8cc48113aef0dd90e0522b65a81f57abec0fea1fe59d87243",
       "records": 4
+    },
+    {
+      "path": "literature/extractions/mechanism_n1_b06.json",
+      "sha256": "75ffb5ed3131907958750b45dfd28ce6125b76e635d7bfbc3a19c2ba66ceb36e",
+      "records": 3
+    },
+    {
+      "path": "literature/extractions/mechanism_n3_b06.json",
+      "sha256": "c0a4f38df05887ed03bcb23da6e60f1d8c0f6a12d259ee33c4072cd4515ffd9b",
+      "records": 6
     },
     {
       "path": "literature/extractions/root.json",

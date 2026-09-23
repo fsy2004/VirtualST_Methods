@@ -42,3 +42,12 @@ experiments/B07_behavior/*_red.txt -whitespace
 
 # Preserve the original user message byte for byte across clones/checkouts.
 USER_RESEARCH_PROMPT.md -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+
+# B09 executed sources: preserve bytes used by run and test receipts.
+src/n3_field_oracle.py -text
+src/n3_generic_qp.py -text
+src/n3_joint_field.py -text
+src/run_b09_joint_field.py -text
+tests/test_n3_field_oracle.py -text
+tests/test_n3_generic_qp.py -text
+tests/test_n3_joint_field.py -text

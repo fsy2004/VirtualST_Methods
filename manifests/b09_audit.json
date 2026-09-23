@@ -1,0 +1,143 @@
+{
+  "schema": "virtualst.b09_audit.v1",
+  "snapshot_at_utc": "2026-09-23T13:15:07.439707+00:00",
+  "scope": "B09 finite artificial-query prototype, exact certificates, strong baseline and negative results; no scientific validity claim",
+  "base_commit": "7e879dbba056a4655198edad3d331fe6731d83b3",
+  "windows": [
+    {
+      "start_utc": "2026-09-19T10:06:43Z",
+      "registered_deadline_utc": "2026-09-19T11:06:43Z",
+      "status": "Research run01 completed; final documentation interrupted. No continuous wall or CPU accounting across the date gap.",
+      "cpu_limit_seconds": 300
+    },
+    {
+      "start_utc": "2026-09-23T12:33:23Z",
+      "registered_deadline_utc": "2026-09-23T13:03:23Z",
+      "first_resumed_clock_utc": "2026-09-23T13:11:05Z",
+      "status": "Overall finishing window exceeded; retained as a deviation. After discovery, only documentation, byte preservation, bookkeeping and authorized private sync. No further experiments/tests.",
+      "cpu_limit_seconds": 120
+    }
+  ],
+  "timing_receipts": {
+    "run01": {
+      "wall_seconds": 2.3885521000011067,
+      "cpu_seconds": 0.3125
+    },
+    "run02": {
+      "wall_seconds": 1.7180154999996375,
+      "cpu_seconds": 0.421875
+    },
+    "final_targeted_tests": {
+      "wall_seconds": 2.1719663000003493,
+      "cpu_seconds": 0.484375
+    },
+    "note": "These are measured process receipts, not total task CPU. Other earlier commands and agent checks have partial timing only; a fully measured cumulative CPU total is unavailable. No budget-compliance claim is inferred from these three receipts."
+  },
+  "mechanisms_attempted": 2,
+  "third_mechanism_implemented": false,
+  "B10_started": false,
+  "final_tests": {
+    "receipt": "experiments/B09_joint_field/verification_20260923_run02.json",
+    "tests": 46,
+    "failures": 0,
+    "errors": 0,
+    "current_source_hashes_match": true,
+    "old_142_test_suite_rerun": false,
+    "scientific_evidence": false
+  },
+  "source_sha256": {
+    "src/n3_joint_field.py": "919428139d5e7ac6ee4de1e200dceccef7fb9c8d4ebb48393a0953985349ba16",
+    "src/n3_generic_qp.py": "640038249f2099943cec75fb7cecabf160fcff0f4ad802253b54f3463abcca66",
+    "src/n3_field_oracle.py": "635605618bc1e81466cc860245da1eb1c7498891b8f4fde1c34b97703406a320",
+    "src/run_b09_joint_field.py": "6ad3d34975d372bd2629aa313036f7a2d54e917fd96fe7e24960ce922e3ae496",
+    "experiments/B09_joint_field/config.json": "07fa6d24641adaf224148d63fbf99f50f3da7c45ab63489018cf515260be5ca3",
+    "tests/test_n3_field_oracle.py": "0788306b5ae9b31f3b34716f52f76bc079d57cdb8c9d2f89a4ec966c51b9b5f1",
+    "tests/test_n3_joint_field.py": "f8d54dc8016aec19f83296602e7efee923645111786e997cb633166ad0a4ac19",
+    "tests/test_n3_generic_qp.py": "d0d3cf3a0e5f8800a939ea4dd716c8b0f1678c00097968dd666122e2ede30fc0"
+  },
+  "evidence_sha256": {
+    "experiments/B09_joint_field/config.json": "07fa6d24641adaf224148d63fbf99f50f3da7c45ab63489018cf515260be5ca3",
+    "experiments/B09_joint_field/run01.json": "ad0f65ee3bb03b417cd6f1c4f5ba733707bb072be8c38e9aeb4d1902fd8e0664",
+    "experiments/B09_joint_field/run02.json": "20179290b9177016c852feae6fbd59de3a08c328af865fa451535b22a396632d",
+    "experiments/B09_joint_field/verification_20260923.json": "bc3da5744b6f25ca145bbd9e83557c49fbd7beca44ed571501abdd8bb9969882",
+    "experiments/B09_joint_field/verification_20260923_run02.json": "0019010b02d45b9f370dc580857500ba7462a26c735c9f8fdce2bf3482cb7722",
+    "experiments/B09_joint_field/failures.jsonl": "225a26f0fb6af3ed698da33965c69b389467bb93610aa3ffc876a05d9ccf2008",
+    "experiments/B09_joint_field/source_run01/n3_joint_field.py": "71f617168fe5206abdf95f7d0c89f1c797fc6e90b0b99f14d80a29fe7997a1d2",
+    "experiments/B09_joint_field/source_run01/n3_generic_qp.py": "3ae7d5d5c20b2c6b885d1c69fd0c66494919391390a0973176c3fc2de27b9ca1",
+    "manifests/b09_file_audit.json": "ad8e4f68b7ecb02f28eb560563ca3bbac89da5f6987ff1bd54eabbb93f15883b"
+  },
+  "preservation": {
+    "prompt_sha256": "3074d6b77664cf10b2d55a0989930cc0b752619c30e211f3f79abb2c8f48f350",
+    "B06_B07_live_source_matches": 20,
+    "B08_manifest_has_individual_hash_map": false,
+    "run01_current_sources_match": 3,
+    "run01_expected_changed_sources": 2,
+    "run01_preserved_source_copies_match": 2,
+    "run02_sources_match": 5
+  },
+  "research_search": {
+    "keywords": 0,
+    "direct_reads": 6,
+    "failed_reads": 2,
+    "new_study_families": 0,
+    "new_paper_cache_bytes": 0,
+    "cumulative_keywords": 143,
+    "cumulative_operations": 537,
+    "cumulative_source_families": 103,
+    "cumulative_observations": 111,
+    "logs": [
+      "literature/search_b09_root.jsonl",
+      "literature/search_b09_competition.jsonl"
+    ],
+    "model_documentation_lookup_excluded": true
+  },
+  "delegation": [
+    {
+      "agent": "astra_mechanism_gate",
+      "model": "gpt-6-astra",
+      "reasoning_effort": "ultra",
+      "role": "independent mechanism gate",
+      "output": "outputs/B09_DESIGN_GATE.md"
+    },
+    {
+      "agent": "sol_spec",
+      "model": "gpt-6-sol",
+      "reasoning_effort": "ultra",
+      "role": "actual implementation protocol and results",
+      "outputs": [
+        "protocols/n3_joint_field_v0.4.md",
+        "outputs/B09_N3_IMPLEMENTATION.md"
+      ]
+    },
+    {
+      "agent": "luna_receipt_audit",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "role": "deterministic file/receipt audit",
+      "output": "manifests/b09_file_audit.json",
+      "user_exception_authorized": true
+    }
+  ],
+  "project_verification": {
+    "receipt": "outputs/verification.json",
+    "passed_at_snapshot": true,
+    "scope": "provenance, preservation, schemas and secret-pattern checks; no scientific performance"
+  },
+  "negative_results": [
+    "heteroscedastic six-query J=9/4>q=2: generic certifies, V1/V2 remains undecided",
+    "antipodal apparent advantage disappears after exact Farkas is enabled for the baseline",
+    "99 artificial reports: both methods release 99; tiny single-run timing does not show realistic speed advantage",
+    "analytic calibration leaf counterexample: true T=3, union UB=6; not an executed fixture"
+  ],
+  "boundaries": {
+    "scientific_training": false,
+    "real_patient_validation": false,
+    "raw_data_or_weight_acquisition": false,
+    "installations": false,
+    "server_compute": false,
+    "public_release": false,
+    "new_terms_accepted": false,
+    "only_authorized_private_sync": true
+  },
+  "sync_receipt": "work/git_sync_receipt_b09.json (ignored, generated after reviewed commit; exact final remote state must be checked there or via GitHub)"
+}

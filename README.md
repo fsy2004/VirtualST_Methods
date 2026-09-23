@@ -2,7 +2,7 @@
 
 目标：从 H&E/组织病理图像预测空间基因表达，以 spot 级任务为核心，研究具有实质方法学意义的新算法或重大改进。Nature Methods 是研究设计质量参照，不是已取得的成果等级。
 
-当前：2026-09-19，D028用户已确定在新对话单线深入N3，N1暂缓备用，全部原始研究要求保持。新对话从[移交提示词](HANDOFF_N3.md)恢复并执行PLAN v1.7的B09_N3。N3研究共同表达场上的可靠空间分子查询及可扩展推断，必须超越同条件收缩协方差＋直接CRC＋通用求解器。v0.3仍为待实施蓝图，现有v0.2代码此前142项行为测试通过，无真实训练、效用、新颖性或期刊达标结论；A1–A3继续冻结。
+当前：2026-09-23，单线深入N3，N1暂缓备用，全部原始要求保持。B09共同场query与安全证书原型、精确oracle及同条件OSQP强对照已实现，新增46项行为测试通过；异方差反例中候选仍劣于通用求解，未证明方法优势。见[实际规范](protocols/n3_joint_field_v0.4.md)、[B09结果](outputs/B09_N3_IMPLEMENTATION.md)及[机制裁定](outputs/B09_DESIGN_GATE.md)。当前PLAN/STATE优先于历史移交提示。无真实训练、效用、新颖性或期刊达标结论；A1–A3继续冻结。
 
 接续顺序：遵循 `AGENTS.md`，压缩/新会话/交接后先完整读 `USER_RESEARCH_PROMPT.md`、`PLAN.md`、`STATE.md`，再读相关 `DECISIONS.md`、协议和证据。原始 prompt 已逐字保存并登记 SHA-256；后续用户修订进入决策记录，不静默重写原文。唯一当前总方案是 `PLAN.md`。
 
@@ -37,3 +37,5 @@ B05行为重放：`python src/run_b05_behavior.py --config experiments/B05_behav
 B06复跑：`python -m src.run_method_behavior --output work/b06_replay_unique`，CPU float64、固定人工夹具，目录已存在则拒绝覆盖。模型依赖现有PyTorch2.6.0+cu124；CPU验证不等于CUDA已验证。`from src.method_training import fit_n1_sections` 提供来源角色/整切片特征训练入口，具体契约见method_spec_v0.2。`python src/server_preflight.py`只读机器能力，不安装或启动计算。最终科学运行仍需测量、数据、许可、角色及预算冻结。
 
 B07文件级重放：`python -m src.run_feature_behavior --config experiments/B07_behavior/config.json --output work/b07_replay_unique`。生成固定人工NPZ并执行六模式N1及N3 geometry/四族校准/保存恢复；不是患者数据。`python -m src.run_feature_experiment --config experiments/R0_R1_draft/n1_run.json --preflight`（N3用n3_run.json）只报告缺口，draft不能训练。当前入口从已审计特征开始，未完成WSI编码或optimizer中断续训；真实资源清单见 [B07_RESOURCES](outputs/B07_RESOURCES.md)。
+
+B09固定人工夹具重放：`python -m src.run_b09_joint_field --output work/b09_replay_unique.json`，已有输出拒绝覆盖。使用现有Python 3.12.5、NumPy 2.4.6、SciPy 1.16.3、OSQP 1.1.3；精确有理证书仅针对给定数值问题。复跑不代表真实患者验证，旧R0/R1 draft仍不能启动本版真实研究。

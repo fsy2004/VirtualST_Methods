@@ -1,0 +1,18 @@
+{
+  "schema": "virtualst.B09.joint_field.v1",
+  "started_at_utc": "2026-09-19T10:06:43Z",
+  "deadline_utc": "2026-09-19T11:06:43Z",
+  "scope": "artificial_math_and_computation_only",
+  "mechanism": "verified reusable query conflict certificates and calibration union witnesses",
+  "max_mechanism_versions": 2,
+  "max_cpu_seconds_total": 300,
+  "seed": 29,
+  "fixtures": ["orthogonal_triple_pair_failure", "orthogonal_six_hyperedge_gap", "heteroscedastic_joint_failure", "opposite_query_energy_failure", "collinear_no_gain", "strict_radius_tie", "cycle_five_lattice", "report_union_calibration", "cached_direct_comparison"],
+  "pre_run_revision": "Two mechanism versions: V1 verified reusable conflict cover; V2 adds a verified energy capacity bound after analytic V1 counterexamples. Heteroscedastic V2 failure is retained; no third mechanism in this batch.",
+  "generic_baseline": "same B, margins, weights, eta and report bank; exact active-set QP plus installed OSQP with shared factorization, warm starts, subset caching and the identical rational witness checker",
+  "repeated_report_fixture": {"query_count": 8, "report_sizes": [4,6,8], "eta": "1/2", "q": "2", "purpose": "fixed single artificial timing comparison, not a performance search"},
+  "scientific_training": false,
+  "success_boundary": "certificate soundness and explicit computational comparisons only; no novelty, patient-risk or biological-effect claim",
+  "cpu_allocation_seconds": {"oracle_agent": 45, "theory_agent": 30, "root": 225},
+  "network_allocation": {"root": {"queries": 2, "reads": 8}, "competition_agent": {"queries": 2, "reads": 4}}
+}

@@ -1,0 +1,14 @@
+{
+  "scope": "B10 restricted scalar frontier targeted behavior checks; no scientific data",
+  "tests": 6,
+  "failures": 0,
+  "errors": 0,
+  "successful": true,
+  "wall_seconds": 0.11545079999996233,
+  "cpu_seconds": 0.015625,
+  "source_sha256": {
+    "src/n3_scalar_frontier.py": "5a2630f7cefa9046cde159862c7c9dacd89f6316f069cf2d2d538b0d33ff5dac",
+    "tests/test_n3_scalar_frontier.py": "1f58cd1858608f07709d6ccd277d59226fb8cb82dd03e24f49de93a040e4619c"
+  },
+  "output": "test_calibration_mask_selects_reports_but_J_uses_all_query_rows (test_n3_scalar_frontier.ScalarFrontierTests.test_calibration_mask_selects_reports_but_J_uses_all_query_rows) ... ok\ntest_calibration_single_leaf_is_exact_J_not_old_union_cost (test_n3_scalar_frontier.ScalarFrontierTests.test_calibration_single_leaf_is_exact_J_not_old_union_cost) ... ok\ntest_heteroscedastic_failure_becomes_exact_frontier (test_n3_scalar_frontier.ScalarFrontierTests.test_heteroscedastic_failure_becomes_exact_frontier) ... ok\ntest_hinge_zero_order_ties_empty_eta_one_and_cache (test_n3_scalar_frontier.ScalarFrontierTests.test_hinge_zero_order_ties_empty_eta_one_and_cache) ... ok\ntest_shared_scalar_and_mixed_signs_match_independent_exact_oracle (test_n3_scalar_frontier.ScalarFrontierTests.test_shared_scalar_and_mixed_signs_match_independent_exact_oracle) ... ok\ntest_structure_and_query_identity_are_mandatory (test_n3_scalar_frontier.ScalarFrontierTests.test_structure_and_query_identity_are_mandatory) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.090s\n\nOK\n"
+}

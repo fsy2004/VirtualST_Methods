@@ -1,0 +1,94 @@
+{
+  "schema": "virtualst.b10_audit.v1",
+  "snapshot_at_utc": "2026-09-23T14:32:08.152217+00:00",
+  "base_commit": "c5162188cf84bb6429d8c5e8f3399c08630ca177",
+  "start_utc": "2026-09-23T13:41:55Z",
+  "registered_deadline_utc": "2026-09-23T14:21:55Z",
+  "overrun_discovered_utc": "2026-09-23T14:29:57Z",
+  "finishing_window_exceeded": true,
+  "deviation": "After discovery only preservation, documentation, registry rebuild, bookkeeping and authorized private sync; no further experiments or research reads.",
+  "mechanisms": 1,
+  "source_sha256": {
+    "src/n3_field_oracle.py": "635605618bc1e81466cc860245da1eb1c7498891b8f4fde1c34b97703406a320",
+    "src/n3_joint_field.py": "919428139d5e7ac6ee4de1e200dceccef7fb9c8d4ebb48393a0953985349ba16",
+    "src/n3_generic_qp.py": "640038249f2099943cec75fb7cecabf160fcff0f4ad802253b54f3463abcca66",
+    "src/n3_scalar_frontier.py": "5a2630f7cefa9046cde159862c7c9dacd89f6316f069cf2d2d538b0d33ff5dac",
+    "src/run_b10_scalar_frontier.py": "4e773f5af2f60fe1f4f2cb7a36cec1f884f8a1bd2493ea8a3d9437df8cdd1918",
+    "experiments/B10_scalar_frontier/config.json": "2735786eb188dd13bbb4ed695dab236055321d8b8b3f051406f778f1e6fe5cc5",
+    "tests/test_n3_scalar_frontier.py": "1f58cd1858608f07709d6ccd277d59226fb8cb82dd03e24f49de93a040e4619c"
+  },
+  "evidence_sha256": {
+    "experiments/B10_scalar_frontier/config.json": "2735786eb188dd13bbb4ed695dab236055321d8b8b3f051406f778f1e6fe5cc5",
+    "experiments/B10_scalar_frontier/run01.json": "479ad2f1fd4b86dbb41e46be0d2a2040fa6588806b869ea36d1e58c3ef96cc89",
+    "experiments/B10_scalar_frontier/verification.json": "0ac4251b75771d468a2814b9a80ee51ced0ac072fe8545cab6e3a62925a61e4c",
+    "literature/extractions/b10_root.json": "9fc0d06ee0e182314c6adca7c2c8737a1bcf7d4658530617d55df8c18c2d6a8d",
+    "literature/search_b10_root.jsonl": "d0367e5826dde4e04a459e49e0b7a417aa63febc4a24f0f4234241eb8d227439"
+  },
+  "tests": {
+    "tests": 6,
+    "failures": 0,
+    "errors": 0,
+    "successful": true,
+    "wall_seconds": 0.11545079999996233,
+    "cpu_seconds": 0.015625
+  },
+  "run_timing": {
+    "wall_seconds": 1.9497498000000633,
+    "cpu_seconds": 0.375
+  },
+  "measured_artificial_process_cpu_seconds": 0.390625,
+  "timing_boundary": "Receipts measure Python workloads; not model reasoning or complete session CPU. No old test suites repeated.",
+  "research_search": {
+    "queries": 2,
+    "direct_reads": 6,
+    "failures": 0,
+    "new_reliable_families": 1,
+    "withdrawn_candidate_excluded": 1,
+    "new_fulltext_cache_bytes": 0,
+    "cumulative_queries": 145,
+    "cumulative_operations": 545,
+    "families": 104,
+    "observations": 112
+  },
+  "preserved_B09_source_and_config_hash_count": 8,
+  "original_prompt_sha256": "3074d6b77664cf10b2d55a0989930cc0b752619c30e211f3f79abb2c8f48f350",
+  "project_verification": {
+    "passed": true,
+    "receipt": "outputs/verification.json"
+  },
+  "delegation": [
+    {
+      "agent": "astra_mechanism_gate",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "output": "outputs/B10_MECHANISM_GATE.md"
+    },
+    {
+      "agent": "sol_spec",
+      "model": "gpt-6-sol",
+      "effort": "ultra",
+      "outputs": [
+        "src/n3_scalar_frontier.py",
+        "tests/test_n3_scalar_frontier.py"
+      ]
+    },
+    {
+      "agent": "luna_receipt_audit",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "output": "outputs/B10_LOCAL_RESOURCE_GATE.md"
+    }
+  ],
+  "boundaries": {
+    "real_patient_validation": false,
+    "scientific_training": false,
+    "server_connected_or_run": false,
+    "raw_data_or_weights_downloaded": false,
+    "installed": false,
+    "public_release": false,
+    "whole_slide_or_method_advantage_claim": false
+  },
+  "key_result": "Four exact fixtures agree; 99 reports both release 52, candidate slower in this single artificial run; restricted equality only.",
+  "next_gate": "one legal real development input package and complete query geometry before broader implementation/server request",
+  "sync_receipt": "work/git_sync_receipt_b10.json (ignored, after commit)"
+}

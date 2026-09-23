@@ -1,0 +1,35 @@
+[
+  {
+    "study_id": "LTS_ARRANGEMENT_2026",
+    "title": "Computation of Least Trimmed Squares: A Branch-and-Bound framework with Hyperplane Arrangement Enhancements",
+    "authors": ["Xiang Meng", "Andrés Gómez", "Rahul Mazumder"],
+    "year": 2026,
+    "identifiers": {"arxiv": "2604.11584", "doi": "10.48550/arXiv.2604.11584"},
+    "versions": [
+      {"id":"2604.11584v1","url":"https://arxiv.org/html/2604.11584v1","date":"2026-04-13","status":"preprint_partial_primary_read"},
+      {"id":"2604.11584v2","url":"https://arxiv.org/abs/2604.11584v2","date":"2026-04-14","status":"latest_preprint_metadata_and_abstract_only"}
+    ],
+    "reading_depth": ["full_text_partial", "latest_version_abstract"],
+    "task": "penalized least trimmed squares optimization; theory transfer source",
+    "input": "regression design, response, regularization and trimming penalty",
+    "output": "regression optimum or certified optimization gap",
+    "training_extra": "not_applicable_to_ST",
+    "inference_extra": "not_applicable_to_ST",
+    "data": "original experiments not audited",
+    "patient_split": "not_applicable_to_original_task",
+    "pretraining_overlap": "not_applicable",
+    "preprocessing": "not_audited",
+    "metrics_unit": "optimization, not patient-level biology",
+    "fairness": "original comparisons not independently audited",
+    "code": "not_audited_or_executed",
+    "weights": "not_applicable",
+    "license": "v1 HTML displays CC BY 4.0; no code license verified",
+    "independent_reproduction": "not_performed",
+    "author_claims": "A perspective formulation strengthened by arrangement logic and a tailored branch-and-bound algorithm improve penalized LTS optimization.",
+    "evidence": [{"location":"v1 sections 1 and 2.2","kind":"partial_primary_text","summary":"Low-dimensional arrangement reasoning predates the proposed B10 scalar attack specialization."}],
+    "limitations": ["Different original objective from one-sided fixed-cardinality query attacks", "No patient risk guarantee transfers from regression optimization"],
+    "unknowns": ["v2 full-text differences", "code and empirical benchmark reproduction", "complete publication lineage"],
+    "sources": [{"url":"https://arxiv.org/html/2604.11584v1","access":"B10-ROOT-R01/R05"},{"url":"https://arxiv.org/abs/2604.11584","access":"B10-ROOT-R03/R06"}],
+    "date_audited": "2026-09-23"
+  }
+]

@@ -1,117 +1,113 @@
-# N1/N3实质方法推进蓝图 v0.3
+# N1/N3 substantive method development blueprint v0.3
 
-2026-09-19；D024/D025。这是B08根据竞争原文与独立推导提出的研究方案，尚未实施。现有代码继续对应method_spec_v0.2/B07；不把新方案写成已实现或有效。N1/N3已获用户选择，无需重复方向审批；最终论文主线/重大范围仍由用户据证据决定。
+> Historical English reconstruction of the 2026-09-19 B08/D024–D025 proposal. It was not implemented in this version. Existing code remained at method_spec_v0.2/B07; this English rewrite adds no execution or new result.
 
-## 1. 一项核心瓶颈对应一个机制命题
+The user had selected both N1 and N3 for investigation, so that choice did not need repeating. The final paper mainline and material scope changes remained the user's decision based on evidence. These were two mechanism proposals, not one combined architecture, and N3 would also need testing over a strong predictor other than N1.
 
-|方向|拟解决的核心瓶颈|明确方法命题|预期实质推进|
+## 1. One consequential bottleneck per mechanism
+
+| Route | Core bottleneck | Explicit proposition | Substantive result sought |
 |---|---|---|---|
-|N1|跨患者时，局部形态可复用的分子关系与真实情境依赖混在一起；全部自由拟合可能产生错误迁移，全部强制共享又可能锁住错误|从训练患者的迁移证据学习关系与情境的分工，在一致完整表达场中选择性共享、选择性修正|同一新患者的完整spot×gene图、区域分子差异和异质性定位同时改善；不是只提高受保护四格得分|
-|N3|预测分布/方差与实际空间结论的可靠性之间仍有距离；共享误差、区域组合与有限测量预算可能导致错误解释或无用拒绝|将共同表达场产生的相关分子查询作为推断对象，以完整研究操作族的错误风险校准，并用方向安全的界扩展求解规模|使全片预测更可靠地支持区域比较、异质性发现和后续测量，在相同风险与测量预算下增加真实确认收益|
+| N1 | Reusable local morphological molecular relations and true context dependence become mixed across patients. Fully free fitting may transfer wrong relations; compulsory sharing may lock in wrong ones. | Learn the division between relation and context from transfer evidence in training patients, and selectively share and repair within one coherent complete expression field. | Improve the same new patient's complete spot×gene map, regional molecular differences, and heterogeneity localization, not only four-cell protected scores. |
+| N3 | Predictive distributions or variances do not automatically make spatial conclusions reliable; shared errors, combined regions, and limited measurement budgets can yield false interpretation or useless rejection. | Make correlated molecular queries of a joint expression field the inferential target; calibrate error risk over the complete allowed operation family and use directionally safe bounds for scalable solving. | At the same risk and measurement budget, support whole-slide regional comparisons, heterogeneity discovery, and follow-up measurement with more real confirmation value. |
 
-两者可在已有强方法上作重大改进。相同统计工具、研究主题或用途已存在不构成否决；检验实质机制、完整任务收益和成本。二者不预先捆成一个网络；N3需要在强已有预测器上也验证，防止只与自家N1配合才显得有用。
+Important improvements may build on existing strong methods. A prior use of the same statistical tool, theme, or application is not itself disqualifying. Test mechanism difference, whole-task gain, and cost. The routes were not bundled as a network of modules.
 
-## 2. N1：选择性共享与情境修正
+## 2. N1: selective sharing and context correction
 
-### 2.1 统一估计对象和部署信息
+### Common estimand and permitted deployment inputs
 
-首个新机制版本推荐在一个预先声明的表达测量变换T下，以`m(X)=E[T(Y)|H&E,坐标,声明的图像上下文]`为完整spot场目标。所有关系算子作用于同一m；T的拟合参数与面板由对应训练折确定，评价标签可应用冻结规则。表达图的数值单位、物理支持、区域/程序聚合规则在R0前固定。训练及评价可以使用RNA标签，部署输入没有目标患者RNA或其派生特征。
+The proposed first version targeted a complete spot field m(X)=E[T(Y)|H&E, coordinates, declared image context] under one prespecified measured-expression transform T. Every relation operator acts on that same m. Fit parameters of T and gene panel inside the corresponding training fold; apply frozen rules to evaluation labels. Before R0 fix units, physical support, and region/program aggregation. Training and evaluation may use RNA labels; deployment receives no target-patient RNA or derived features.
 
-B06的Fisher四格目标是latent log-mean双比，在Poisson等条件下才有相应意义；它一般不等于`D E[T(Y)|X]`。故不把旧四格头直接硬约束到不同单位的新点头。它与product-moment/count模型保留为观测模型/直接对照；若将其作为主关系监督，必须另行推导兼容的完整场目标。这里改变的是拟议版本，旧规范、代码和结果不覆写。
+The B06 Fisher quartet target is a latent log-mean double ratio under Poisson-like assumptions; generally it is not D E[T(Y)|X]. Do not hard-lock its quartet head to a new point head with different units. Preserve that head and product-moment/count versions as observational/direct controls. If a quartet relation becomes the main new supervision, first derive a compatible complete-field target. This is a proposal for a later version, not a rewrite of prior code or results.
 
-### 2.2 最小结构与训练流程
+### Minimal structure and training sequence
 
-1. 使用同一合法强图像表示，得到局部及全片上下文。共享关系头H预测完整场中的局部关系，强情境头C可修正水平及局部变化。第一版均为确定性网络；允许从已有HistoGPA/强全片解码器出发，不因复用降低其研究价值。
-2. 建立跨患者可重建的关系载体D_X：共同gene/program对比、物理距离/区域及H&E上下文。不同患者spot索引不能当共同坐标。首版使用预定共同gene contrasts和统一计分metric；若折内学习cNMF/PCA基，必须先映回共同gene完整场，再计算预定query/实际投影风险，不能跨折直接平均同编号program。保存每折变换、尺度、面板和部署映射；程序基另有oracle表示误差审计。
-3. 在内层患者交叉拟合中，产生未用该患者拟合的H/C预测。对候选P，直接计算实际`Pi_X(P)=(P D_X)†(P D_X)`重建后完整场的患者级相对风险，再学习集合选择/收缩规则；非正交或重叠query不能逐行gain相加后决定整体P。固定正交/加权正交公共基下才可采用相容的可加版本。患者间变异和形态支持用于诊断，不以单独置信度、训练重建方差或患者方差小替代可预测收益。
-4. 冻结相应训练边界中的P，构造`A_X=P_X D_X`。硬约束基线输出`z=C+A_X† A_X(stopgrad(H)−C)`；它是标准输出投影，保证`A_X z=A_X H`。首版分阶段冻结共享encoder、H的全部上游参数以及P/D构造，仅C的私有参数参与此后点损失optimizer；情境修正及任何水平头均受同一核空间约束。只写stopgrad(H)不能阻止点损失经共享encoder间接改变H。A_X/P_X不能从当前部署RNA计算；参数身份、optimizer包含关系及跨step保护须单独验证。
-5. 在真实证据支持前，先比较固定方向选择与连续收缩；图像条件化P仅在固定版本存在可复现不足且样本支持时增加。软混合不继承正交投影的精确风险分解，需单独说明其目标和代价。
+1. On one legal strong image representation, combine local and whole-slide context. A shared relation head H predicts local relations within a complete field, while a strong context head C may correct level and local variation. The first version is deterministic. HistoGPA or a strong whole-field decoder may be used as a starting point; reuse does not itself reduce research value.
+2. Construct a carrier D_X that can be reconstructed across patients: common gene/program contrasts, physical distance and region, and H&E context. Spot indices from different patients are not a shared coordinate system. Initially use prespecified common-gene contrasts and one scoring metric. If fold-specific cNMF/PCA bases are learned, map them back into the common full-gene field before comparing queries and actual projection risk. Never average equally numbered programs across folds without alignment. Save fold transform, scale, panel, deployment mapping, and an audit of program-basis oracle representation error.
+3. In inner patient cross-fitting, obtain H and C predictions for patients excluded from their fit. For candidate P compute the actual patient-level relative risk of the complete field after Π_X(P)=(P D_X)†(P D_X) reconstruction. Learn set selection or shrinkage from this quantity. Overlapping or nonorthogonal queries cannot have their individual gains summed to choose P. An additive form is allowed only under a fixed common orthogonal or appropriately weighted orthogonal basis. Use between-patient variation and morphological support as diagnostics; neither model confidence, reconstruction variance, nor low patient variance alone is a substitute for predictive gain.
+4. Freeze P inside its fitting boundary and set A_X=P_X D_X. A hard-protection direct version emits z=C+A_X†A_X(stopgrad(H)−C), a standard output projection satisfying A_X z=A_X H. For the first version, freeze the shared encoder, all upstream H parameters, and P/D construction during point-loss optimization; update only C-private parameters. Context corrections and any level head obey the same kernel constraint. stopgrad(H) alone does not block point gradients from indirectly changing H through a shared encoder. P/A cannot depend on deployment RNA. Verify parameter identities, optimizer membership, and stepwise protection.
+5. Compare fixed direction selection with continuous shrinkage first. Add image-conditional P only if the fixed version demonstrably lacks capacity and patient evidence permits it. A soft mixture does not inherit the exact hard-orthogonal risk decomposition; specify its estimand and cost separately.
 
-组别交叉拟合只是避免训练/选择信息混用的工具；不自动给DML、因果或任意新来源保证。B09须明示折内T/基如何映回共同评价单位、P的训练来源和部署组成。首版不默默以全train refit替换OOF配套头：保留逐折部署组合或单独登记并在开发层评估refit版本；若选择流程还用同一OOF资料报泛化效果，应再有外层患者评价。最终全训练头与交叉拟合条件的分布差异也要测试，避免新型teacher-forcing失配。
+Patient cross-fitting avoids some information reuse; it does not grant DML, causal, or arbitrary new-source guarantees. A subsequent version must specify how fold-specific T and bases map to common evaluation units, how P is trained, and what deployment comprises. Do not silently replace OOF heads with an all-train refit: retain fold-based deployment ensembles or register and evaluate a refit separately. If OOF material selects the rule and also reports its generalization, add an outer patient evaluation. Check the distribution shift between cross-fitted conditions and a final all-train head to avoid a teacher-forcing mismatch.
 
-### 2.3 为什么可能产生明显进步
+### Potential and failure shown by exact algebra
 
-对同一白化目标t及固定正交Π，`f=ΠH+(I−Π)C`有
+For a single whitened target t and fixed orthogonal Π, let f=ΠH+(I−Π)C. Then ||f−t||²=||Π(H−t)||²+||(I−Π)(C−t)||². This is existing algebra, not the innovation. The proposed research asks whether a useful relative-error division can be learned from finite correlated multisource patients and improve a strong full-field model. Protecting all relations retains H's error floor; freeing all corrections may lose correct relations.
 
-`||f−t||²=||Π(H−t)||²+||(I−Π)(C−t)||²`。
+For t=(1,1), H=(1,−1), C=(0,1), full H squared error is 4 and full C error is 1. The right Π=diag(1,0) yields zero; the opposite Π yields 5. The example shows possible benefit and how selection may be worse than either head, not learned patient performance.
 
-它清楚指出创新应落在哪里：学会在新患者仍成立的**相对误差分工**，同时利用两种预测能力。若只把全部关系锁定，就保留H在该空间的误差下限；若全部自由修正，又可能失去正确关系。理论恒等式是旧代数，本项目研究的是分工如何由有限、相关、多来源训练资料可靠学习，以及这种机制能否实质改进强完整图模型。
+Independent review gave a further counterexample: t=0,H=(0,10),C=(1,0); two nearly parallel queries v±=(1,±0.05) each reduce squared query error from 1 to 0.25, yet jointly span the complete space. Protecting both raises full error from 1 to 100. Selection must optimize actual joint projection risk, not sum gains of individually improved queries.
 
-直接反例`t=(1,1), H=(1,-1), C=(0,1)`：全H误差4、全C误差1；正确Π=diag(1,0)为0，选反Π为5。它同时展示潜在大收益和选择失败可比两个头都坏。不是患者实证，不能据此宣称已学到Π。
+### Cross-field transfer and direct competition
 
-独立审查进一步给出组合反例：`t=0,H=(0,10),C=(1,0)`，两个近似平行query `v±=(1,±0.05)`各自平方误差由1降至0.25；但二者张成全空间，同时保护后完整误差由1升至100。因此上述选择目标必须作用于实际整体投影，不能把单条关系变好当作整图变好的证据。
+STFlow flow matching offers a strong joint-field carrier. Program-space Diffusion provides program coordinates and an oracle decomposition. PoissonNet suggests local relations combined with a coherent global field. Keep native methods as matched competitors. The proposed change is to condition sharing on training-patient transfer evidence and let the context model use complementary expression freedom, rather than discarding all basis-outside variation according to reconstruction variance.
 
-### 2.4 计算机成果的正向迁移路线
+A later complementary generative parameterization might be z=h_P+N_X ξ, with N_X spanning ker A_X. Training would use H&E cross-fitted predicted conditions, not true RNA relations. That spans only a fixed affine subspace, not the full RNA predictive distribution; uncertainty of protected coordinates and count noise would remain. Establish the deterministic full-field mechanism first, then ask whether generation adds independent value. Extra samples or parameters alone cannot substantiate novelty.
 
-STFlow的全片flow matching提供强联合场载体；Program-space Diffusion提供程序坐标与oracle分解；PoissonNet提供局部关系与全局一致场的设计思想。原生方法先保留并配平。拟议改变是将源患者迁移证据决定的共享关系作为条件，让情境模型学习互补表达自由度，而非按重建方差永久截去所有基外变化。
+Compete against shared-encoder HistoGPA or an appropriate recent whole-field model, STFlow/GenAR, and a fixed program version. Cheap mechanism controls include ridge, within/context random-slope shrinkage, Poisson/NB/count targets, fixed scalar or directional mixing, stacking/gating with identical OOF information, full/zero/same-rank random protection, same-support weighting, and applicable PCGrad/GMP. If orthogonal coordinate selection is mathematically equivalent to ordinary coordinate-wise stacking, name it as the direct version; a "protection" label creates no new method.
 
-可研究`z=h_P+N_X xi`的互补坐标生成，其中N_X张成ker A_X；训练使用H&E交叉拟合预测条件，不给真实RNA关系。此形式只覆盖固定仿射子空间，不能称完整RNA预测分布；保护坐标不确定性和计数噪声尚未建模。先验证同一机制的确定性完整图，再判断生成是否有独立收益，不靠多采样或更大参数量支持创新。
+Required evidence: the inner-trained relative-gain rule selects useful coordinates in new patients; complete maps improve; real context-dependent signal survives; prespecified regional molecular use improves. If a simple random-slope or fixed mixture achieves the same gain, it might still be a valuable simple method, but the complex selector explanation must be withdrawn. A gain restricted to a few highly expressed genes or inner-fold scores cannot support a complete-map claim.
 
-### 2.5 必须比赢什么、何时改变解释
+## 3. N3: reliable spatial molecular queries of a joint field
 
-强模型：共同encoder的HistoGPA/适用最新全片模型、STFlow或GenAR及固定程序版本。便宜机制对照：ridge、within/context随机斜率收缩、Poisson/NB/count直接目标、固定标量/方向混合、同一OOF信息的可学习stacking/gate、全/零/同秩随机保护、同支持加权、适用PCGrad/GMP。若正交坐标选择版本与普通按坐标stacking严格等价，必须标为该直接版本；任务分工不能只靠“保护”命名产生新意。
+### Wide scope, explicit semantics
 
-关键证据须出现：训练内相对收益规则在新患者有可重复的选择价值；完整图改善；情境依赖信号没有被抹掉；预定分子区域用途随之改善。若普通随机斜率/固定混合即可同样改善，可发展高价值简洁方法，但撤回复杂选择机制的解释。若只剩少数高表达基因或内层得分优势，不扩大完整图主张。
+Take any frozen H&E expression predictor and an error geometry learned independently of calibration. Still output the complete predicted expression map. A query may represent one region's program level, a contrast between regions, or a prespecified regional relation. The first derivable version uses linear Δ_i=a_i^T y from one shared field. Nonlinear enrichment, cell-state definitions, and resolution changes require their own operators and reference validation and are not included for free.
 
-## 3. N3：共同场约束下的可靠空间分子查询
+The permissible research-operation family F(X) could cover multiple regions, programs, and references across a whole section under real rules for physical sample size, number, mutual exclusion, and cost. F is the legitimate action space, not a convenient subset selected after results. B06's 24 atoms and one reference were solver restrictions, not the proposed final scope. Main utility was confirmed molecular heterogeneity and error tracing at a fixed total measurement budget, not certified area alone.
 
-### 3.1 对象保持宽，语义须明确
+For a report S, define W(S,Y), the wrong-claim fraction at fixed directions and thresholds, and choose explicitly between query weights and union of tissue area. Querying several programs in one tissue area cannot count the same tissue area repeatedly and still be called a tissue error rate. Reference measurement belongs in total cost. Freeze programs, thresholds, reference, allowed operations, geometry, and primary risk before calibration.
 
-输入为任何冻结H&E表达预测器及其训练独立的误差几何。完整表达图仍输出；查询可以是单区域程序水平、区域间程序对比或预定区域关系。第一可推导版用线性查询`Delta_i=a_i^T y`，用同一共同表达场生成它们；非线性程序富集、细胞状态定义或分辨率变换需要相应算子/参照验证，不能无代价称已覆盖。
+### Joint-error geometry and calibration
 
-实际研究操作族F(X)可覆盖全片多区域、多程序、多参照，在物理取样大小/数量/互斥/成本等真实规则下定义。它是研究操作的合法空间，而非为了好看结果临时减少目标。24原子、单参照只是B06求解器条件，新方案不把它当最终范围。主效用为固定总测量预算下确认的分子异质性与错误追踪，不只比较认证面积。
+Write e=L_X ξ with cost ||ξ||². L may be learned from training-independent residuals of a frozen predictor, joint references, and low-rank program structure. It is an attack/sensitivity geometry, not automatically a true Gaussian error model. For a wrong-claim set E, I_X(E) is its minimum joint perturbation cost. Shared field constraints capture the cost of co-occurring errors at a specified budget and reuse overlap and shared reference. With homogeneous linear queries and nonnegative thresholds, y=0 may make every query wrong if the full field is reachable; do not claim the construction automatically excludes logically impossible subsets. Requiring non-E claims to remain correct would change the target and require a new monotonicity audit; this proposal did not add that condition.
 
-对于报告S，定义固定阈值/方向下的错误比例W(S,Y)，明确按query权重还是组织面积并集；同一组织多程序不能重复计面积后仍称组织错误率。参照测量计入总成本。固定程序/阈值/参照/允许操作、几何、主风险均在校准前冻结。
+For a report S define J_η(S)=min_{E: W(E in S)>η}I_X(E), i.e. the cheapest way for its error weight to strictly exceed η. On a calibration patient with observed labels, define T_F=max{J_η(S):S∈F(X), W(S,Y)>η}; no bad report gives T_F=0. Use the standard split-conformal q quantile over independent exchangeable patients' T_F. Deployment chooses only S∈F with J_η(S)>q.
 
-### 3.2 从联合预测到决策几何
+True error is d_iΔ_i≤τ_i, with ties wrong; a bad report has W>η; release requires J>q, so ties at q fail. Freeze η before calibration. Empty S has W=0, no bad report gives T=0, no feasible attack gives J=∞, and q=∞ bars every nonempty release; ∞>∞ is false. Selecting η after looking at the same calibration outcomes loses the fixed-η argument.
 
-误差写为`e=L_X xi`，代价为`||xi||²`；L可从固定预测器的独立训练残差、共同参照和低秩程序结构拟合。它是攻击/敏感性几何，不自动是真实高斯模型。对于一组错误主张E，求最小代价I_X(E)使这些查询同时失败。共同场约束刻画给定代价预算下错误共同发生的成本，复用共享参照/重叠支持。齐次线性query、非负阈值且全场可达时，y=0能使所有query失败；因此不能笼统声称该构造排除逻辑不可能的失败子集。若另要求E外正确，须重新定义对象并审单调性，本版不偷偷加入。
+On the common event T_F(test)≤q, every released report in the frozen F meets its risk condition, permitting H&E-based utility choice within that F. This uses existing conformal and monotone binary-risk reasoning, not a new universal theorem. Compared with a full-error score, T_F≤I(E_actual); a smaller quantile expands potential feasibility but proves neither optimal utility nor a nonempty report.
 
-定义`J_eta(S)=min I_X(E)`，其中E使S的错误权重超过eta。利用校准患者实测标签，定义`T_F=max{J_eta(S):S∈F(X), W(S,Y)>eta}`（没有坏报告取0）。以独立、交换患者的T_F取标准split-conformal分位数q。部署在F内选择满足`J_eta(S)>q`的报告。
+### Safe bounds for a large query family
 
-语义约定：真错误为`d_i Delta_i<=tau_i`（平局算错），坏报告为`W>eta`，发布为`J>q`（等号拒绝）；eta在校准前冻结。空S取W=0，没有坏报告取T=0，没有攻击集合取J=∞。q=∞不发布非空报告，不能把∞>∞判为通过。不能根据同一校准结果后选eta并沿用固定eta保证。
+The proposed computational target was full-slide, multi-program combination and calibration tightness, rather than shrinking the estimand to a toy. The initial algorithm was detailed in literature/innovation_root_b08.md.
 
-在`T_F(test)<=q`的同一事件上，所有通过的报告都满足风险要求；可在该冻结F内按H&E效用选择。这个结论来自已有CP/单调二值风险控制，不能冠名新普适定理。相对于全错误集合score，`T_F<=I(E_actual)`；分位数更低只说明可行族包含，不证明效用最优或非空。
+For calibration, a branch of reports has query union U_B and measured wrong set E_actual. T_B≤I(E_actual∩U_B). Any joint perturbation verified feasible for every relevant wrong-query constraint gives a safe upper bound. A true residual outside the range of low-rank L or a pseudoinverse residual without feasibility does not give one. With no feasible witness, retain ∞. A low-rank plus positive diagonal geometry might help, but its extra scales need training-only fitting and review. Branch using physical/spatial structure and reuse matrix work and feasible witnesses.
 
-### 3.3 候选实质算法：以可核验的上下界处理大规模查询
+At deployment, route A asks whether any perturbation in the radius-q joint cost ball can create excessive errors. Use valid big-M values from that radius for convex feasibility relaxations. A verified relaxation-infeasible status proves J>q; a feasible status means undecided. A radius-truncated objective or ∞ result is not a global numerical lower bound for J. Route B may emit J_lower≤J only from another relaxation/dual covering the global optimum domain. Infinite q, singular unattainable sets, and numerical uncertainty need explicit handling.
 
-必须攻克的环节是全片/多程序查询族的组合求解和校准紧度，而不是把问题缩小到可枚举玩具。初步算法见innovation_root_b08.md：
+With fixed T, geometry, and F, any calibration upper bound U_i≥T_i yields q_U≥q_T. Deployment may directly certify J>q_U by route A, or J_lower>q_U by a legitimate route B. Tightening computational bounds adaptively without changing score or semantics still uses one ordering event; it does not consume a new patient risk budget at every search node.
 
-- 校准：报告搜索分支的query并集U_B和实际错误E_actual给出`T_B<=I(E_actual∩U_B)`；任意使该并集失败的可行共同场扰动给安全上界。实际残差仅在可由L表示、或另找到经验证满足全部相关失败约束的扰动时可用；低秩伪逆残差未必可行，不能据其范数发上界。找不到可行扰动时上界保留∞。可研究低秩加严格正对角项，但其额外误差尺度须训练独占拟合和审查。按物理/空间结构分支，复用共同矩阵与可行扰动，逐步收紧。
-- 部署路线A：在半径q的共同场代价球中求是否可同时造成超额错误。半径导出的合法big-M用于凸可行性松弛；经验证的松弛不可行才证明`J>q`，可行只代表未决。半径截断后的目标/∞不是全局J的数值下界。路线B：只有另有覆盖全局最优域的松弛/对偶才输出`J_lower<=J`。q无穷、奇异不可达和数值未决必须显式处理。
-- 固定T/几何/F后，任何校准上界U_i≥T_i都有q_U≥q_T；部署路线A直接认证`J>q_U`，或路线B取得`J_lower>q_U`。自适应收紧只改变界，不改变原score或语义时，仍依靠同一排序事件；不是每次搜索重新花一份患者风险额度。
+Strict excess error weight cannot be imposed by an arbitrary epsilon. For equal weights use k=floor(ηn)+1. For audited integer/rational weights use their exact attainable threshold; a generic conservative closed relaxation can use Σw_i z_i≥ηΣw_i at the cost of extra rejection. Replacing the strict condition with ≥ηΣw_i+1e−6 can omit genuinely bad sets and create false infeasibility. NaN, timeout, and ordinary solver unknown are not infeasibility certificates. Register residual tolerances and checkable conservative certificates. Floating solver status is not a theorem.
 
-严格超额权重的计算不能任意加正epsilon：等权用`k=floor(eta*n)+1`，已审整数/有理权重用精确可达阈值；通用安全松弛可用`sum(w*z)>=eta*sum(w)`闭包，代价是可能更保守。`>=eta*sum(w)+1e-6`可能漏掉真坏集合、制造假不可行。NaN、timeout、普通solver的unknown都不是不可行证书；B09须登记残差容差与可核验的保守证书，不把近似求解状态当定理。
+Convex QP, mixed-integer convex programs, branch-and-bound, and conformal prediction already exist. A contribution would require joint computation specific to spatial-query structure, correct bound directions, and measured tightness and runtime that improve real whole-slide use. Generic query graphs have no promised polynomial exact solver. If bounds stay vacuous or compute costs exceed measurement benefit, this algorithmic route fails; GPU capacity does not change the evidence.
 
-凸QP、MICP、branch-and-bound和CP都已有。候选方法贡献要落在空间查询结构的共同计算、严格界方向和可量化的紧度/运行成本，以及由此带来的全片研究用途改善。一般query图没有多项式精确保证；若界始终空泛或计算成本超过测量收益，该算法路线失败，GPU不能代替这个判断。
+### Strong starting comparisons and truth
 
-### 3.4 不能跳过的强起点
+UTOPIA/STimage studied uncertainty; TISSUE studied uncertain spatial completion and downstream differences/structure; STFlow modeled a joint field; excursion sets covered regional joint thresholds; 2025 RAC and 2026 AC-RAC/Everywhere-FDP/inverse CRC advanced decision risk control; S2-omics/SpatialFinder selected tissue ROIs. Three B08 literature tables detail their actual boundaries. Their existence raises the comparison standard but is neither project validation nor automatic disqualification.
 
-UTOPIA/STimage已有不确定性；TISSUE已有空间补全不确定性与下游差异/结构分析；STFlow已有联合场；excursion sets已有区域联合超阈值；2025RAC及2026 AC-RAC/Everywhere-FDP/逆CRC推进决策与风险控制；S2-omics/SpatialFinder已选择组织ROI。逐方法边界见三份B08文献表。
+At matched input, support, risk, and utility compare max/sum; low-rank or shrinkage covariance with full-field calibration; analytic single-relation cost m²/(a^TΣa); native decision calibration; and direct diversity or representative-ROI selection. Keep two factorial axes separate: same geometry with different score/solver, and same score with different geometry. At identical measurement budgets, compare real research benefit, not merely reject-all or a weak independent-marginal baseline.
 
-必须在同一输入/支持/风险/效用下比较：max/sum、低秩/收缩协方差的完整场校准、解析单关系代价`m²/(a^T Sigma a)`、原生决策校准、直接多样性/代表性ROI选择。两个factorial轴分开：同几何改score/solver，同score改几何；另比较同测量预算的研究收益，不能只胜过全拒绝或独立边际弱基线。
+Image-only region selection can be replayed blindly against an already measured complete field. Such retrospective use supports sampling-strategy assessment, not a claim that new wet-lab measurements occurred. ST measurement needs capture/count/registration error checks. Composition pseudo-labels, model broadcast, and residuals are not automatically state truth.
 
-### 3.5 取样与生物真值
+T_F protects only the declared operational error; the cost ball need not contain the whole true RNA field. Any future update after new RNA measurement needs a frozen complete measurement-policy episode and its own evaluation, or a separate full-field coverage and measurement-noise model. Intersection of the cost ball with observed RNA does not inherit posterior or adaptive coverage. Orthogonal RNA/protein and blinded pathology support different claims when actually available; no clinical utility should be invented.
 
-H&E-only阶段选区可以用既有全测场做盲化回顾评价；它支持采样策略的研究用途，不代表真实新增湿实验已经执行。ST参照需要捕获/计数/配准误差审计；组成伪标签、模型广播和预测残差不能直接充当状态真值。
+## 4. Staged evidence and intended figures
 
-T_F只保证所定义操作错误，代价球不一定包含完整真实RNA场。未来取得新RNA后做更新，必须冻结和评估完整测量策略episode，或另建完整场覆盖与测量噪声模型；不能把这一步自动接到本证书上。正交RNA/蛋白或盲法病理各支持不同结论，按可获得证据选择，不强造临床效益。
-
-## 4. 两方向共同的证据推进与图表
-
-|阶段|应获得的事实|核心对照/图表|失败或转向|
+| Stage | Required fact | Key control or figure | Failure or change |
 |---|---|---|---|
-|B09数学与最小算法|N1同对象、可迁移算子、严格训练边界；N3双界方向、共同场和大族求解契约|两机制信息流、解析反例、计算复杂度与小型行为记录|等价/不合法保证先修正；不以代码通过证明科学收益|
-|R0真实缺陷确认|强表示/预处理修复后仍有问题；确认测量可支持目标|逐患者完整图与关系错迁移；共同错误及直接可靠性基线的用途曲线|主要由数据错误/简单处理解释则不扩大相应机制|
-|R1机制否证|N1分工可迁移；N3同风险同成本提高确认收益|正确保留/错误修复二维诊断；geometry×score/solver配平；失败患者全列|固定混合/简单层级或协方差/CRC完全解释，则回退相应简单改进|
-|R2多来源开发|不同机构/组织/平台条件中哪些收益保持|患者配对效应、稀有区/边界/低表达/配准等目标压力测试；成本与数据量曲线|标适用边界，不把同源切片包装新队列|
-|R3冻结确认|用户确定论文主线后全部规则冻结，独立来源确认|完整预定主次终点、置信与失败图谱|用结果改法即降级开发，保留失败并另找确认资料|
-|R4论文复现|每条核心主张对应真实数据、输出和图表|主张—假设—实验—图表—限制映射；独立审查/环境/许可|未完成证据不由讨论替代；公开/投稿另授权|
+| B09 mathematics and minimal algorithm | N1 common estimand, transferable operators, strict fit boundaries; N3 safe bound directions, joint field, and large-family solver contract. | Mechanism information flow, analytic counterexamples, complexity, small behavior records. | Fix equivalence or invalid guarantee first; passing code does not establish scientific gain. |
+| R0 real defect | A problem remains after strong representation/preprocessing; measurement supports its estimand. | Patient maps and N1 wrong transfer; N3 joint errors and utility curve against direct risk controls. | If data error or a simple process explains it, do not expand the mechanism. |
+| R1 mechanism falsification | N1 relative-error division transfers; N3 improves confirmed utility at same risk and cost. | Correct-retention versus wrong-repair diagnostic; geometry×score/solver factorial; every failed patient. | If a fixed mix/simple hierarchy or covariance/CRC explains gain, return to that simpler method. |
+| R2 multisource development | Which gains survive different centers, tissue, and platform settings. | Paired patient effects, rare region/boundary/low-expression/registration stresses, cost and sample-size curves. | Record applicability; repeated source sections are not new cohorts. |
+| R3 frozen confirmation | Final mainline and every rule frozen before independent sources. | Every prespecified endpoint, uncertainty, and failure map. | A method change demotes data to development; retain failure and seek new confirmation. |
+| R4 manuscript/reproduction | Every main claim traces to data, output, and figure. | Claim–assumption–experiment–figure–limit map, independent review, environment, license. | Discussion cannot replace missing evidence; public release/submission need separate permission. |
 
-候选主终点：N1完整表达误差与预定空间分子差异/用途必须共同支持完整图主张；N3患者错误尾部和固定测量预算的确认收益必须共同支持可靠性主张。具体主终点顺序、效应容限与患者数量在真实数据/可行性信息充分后、观察性能前固定。未知保持待定，不任设一个PCC或效应总分。
+A candidate N1 primary claim needs both complete-expression error and prespecified regional molecular use. N3 needs both patient tail error and confirmed benefit under fixed measurement budget. Endpoint order, effect tolerance, and patient number awaited real data and feasibility evidence and must be fixed before performance is viewed. No arbitrary PCC or combined innovation score was set.
 
-## 5. 下一批可执行工作及边界
+## 5. Next-batch scope as proposed then
 
-下一B09仍在用户已选两方向内：先完成同目标数据契约、N1患者OOF选择器/投影直接版本、N3共同场query及精确小例/可证明上下界原型；每方向最多两项机制版本，不额外堆模块。执行时登记60分钟研究/实现窗，人工CPU验证≤5分钟；必要定向CS补查≤4查询/12原文读、缓存≤15MiB；原始数据/权重/服务器/条款尚不自动授权。若预算不够，保留具体未决而非暗中追加。生成版、大范围query实测和真实性能需先看直接版本是否解决核心障碍。
+The next B09 was to remain within the two selected routes: common-target contract, N1 patient-OOF selector and direct projection, and N3 joint-field queries with exact small cases and provably directed bounds. At most two mechanism versions per route, no extra modules. At execution start, register a 60-minute research/implementation window, ≤5 minutes manual CPU checks, at most four directed CS searches and 12 primary reads if necessary, and ≤15 MiB cache. Raw data, weights, server, and terms were not automatically authorized. Leave precise gaps when budget expires. Generative versions, large query families, and real performance awaited proof that the direct version addressed the bottleneck.
 
-随后依据R0所需而核资源、测量与真实患者split。H800/RTX PRO 6000可扩大训练证据，机器授权/实际运行预算另核；它们不会解决独立患者不足、H&E缺失分子信息或未成立的理论条件。已有原prompt、A1–A3、B06/B07与负结果保持不变；本版本不触发旧执行队列。
+Next audit resources, measurement, and genuine patient splits for R0. H800/RTX PRO 6000 might permit more training evidence, but actual machine use and run budget required checking. Hardware cannot fix too few independent patients, missing molecular information in H&E, or a failed theoretical assumption. The original mandate, frozen A1–A3, B06/B07 results, and negative findings remained intact; this blueprint did not relaunch an old queue.

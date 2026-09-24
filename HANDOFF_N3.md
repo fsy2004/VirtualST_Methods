@@ -1,64 +1,53 @@
-# N3新对话移交提示词
+# N3 continuation handoff
 
-用户已明确要求新建对话继续深入N3，全部原始研究要求保持不变。请直接推进已授权工作，不再询问选N1还是N3。N1暂缓并保留为备用，旧A1–A3继续原位冻结。本次确定的是深入方向；具体方法、最终论文主张和确认方案仍须证据支持，重大改变由用户决定。
+Current update, 2026-09-24: B11 has completed two matched algorithm comparisons and an artificial calibration-family check. Both versions retained checked safety but failed the net-gain gate; neither is promoted. Begin with PLAN.md v2.3, STATE.md and outputs/B11_RESULTS.md. The next unexecuted geometry-learning hypothesis is outputs/B12_DESIGN_ENTRY.md (D036), with a matched direct-CRC absorption gate. The prepared public-data manifest is manifests/public_data_b11.json; raw core data remain unacquired. Active files are English editorial reconstructions, while byte-preserved historical Chinese sources are under archive/20260924_pre_english/. Later entries below retain their historical scope.
 
-## 唯一工作空间与必须恢复的原始要求
+This file began as the handoff that moved the selected N3 direction into a new task in D028. It is retained as a continuity route, updated for D034 on 2026-09-24. The user has already chosen N3 for deeper work; do not ask again whether to choose N1 or N3. N1 is paused as a backup and the old A1–A3 materials remain frozen in their original location. The selected problem does not predetermine a final algorithm, valid paper claim, confirmation dataset, or journal outcome. Preserve counterexamples and bring a material mainline reversal to the user with evidence.
 
-唯一研究项目：`C:\Users\fsy\Desktop\VirtualST_Methods`。无论新对话的启动目录在哪里，所有研究命令使用这个明确workdir；不另建研究副本、不移动原始数据、不恢复旧队列。原对话目录仅是任务入口。
+## Workspace, restoration, and current authority
 
-在任何实质工作之前依序完整读取：
+The sole research project is C:\Users\fsy\Desktop\VirtualST_Methods. Run project commands with that explicit working directory, regardless of the task's launch directory. Do not create another research copy, relocate raw data, or resume a historical execution queue.
 
-1. `AGENTS.md`。
-2. `USER_RESEARCH_PROMPT.md`全文；不是只读摘要、标题或前几行。按`manifests/research_prompt.json`核验，SHA-256应为`3074d6b77664cf10b2d55a0989930cc0b752619c30e211f3f79abb2c8f48f350`。保留原文，不因新路线改写它。
-3. `PLAN.md`、`STATE.md`、`DECISIONS.md`的D016、D020、D024–D028。D028是用户已选N3的最新决定，覆盖D027尚待选线和早期双线并行安排。
-4. `outputs/N1_N3_PRIORITY.md`、`outputs/B08_INNOVATION_MAINLINE.md`、`protocols/innovation_program_v0.3.md`、`protocols/assumption_ledger.md`。
-5. `literature/innovation_n3_b08.md`、`literature/innovation_root_b08.md`、`literature/innovation_review_b08.md`及其中涉及本次机制的原文证据；随后核当前Git/配置/运行时。
+At the start of a substantive batch, after context compression or handoff, and before a key decision, read AGENTS.md; **all of USER_RESEARCH_PROMPT.md**; the current PLAN.md and STATE.md; D034 and relevant prior entries of DECISIONS.md; then the active protocol, original evidence, Git state, configuration, and runtime. The current English USER_RESEARCH_PROMPT.md is an authorized editorial reconstruction of the complete original requirements. The exact earlier Chinese text and SHA-256 3074d6b77664cf10b2d55a0989930cc0b752619c30e211f3f79abb2c8f48f350 remain in archive/20260924_pre_english/ and historical provenance. That hash does not identify the rewritten English bytes. Chat summaries and this handoff cannot replace full-source reading.
 
-上下文压缩后重复项目规定的恢复流程。此提示词只负责路由，不能替代原始prompt。遇文件缺失/hash不符查来源/Git，不用聊天摘要拼造原文。
+Historical B08 routes are outputs/N1_N3_PRIORITY.md, outputs/B08_INNOVATION_MAINLINE.md, protocols/innovation_program_v0.3.md, protocols/assumption_ledger.md, and literature/innovation_n3_b08.md, innovation_root_b08.md, and innovation_review_b08.md. Read original source anchors when a claim depends on them. B09 is in protocols/n3_joint_field_v0.4.md, outputs/B09_N3_IMPLEMENTATION.md, and the corrected run02. B10 is in outputs/B10_RESULTS.md, outputs/B10_MECHANISM_GATE.md, and outputs/B10_LOCAL_RESOURCE_GATE.md. Current PLAN/STATE and D034-D037 supersede the historical B09 startup budget below.
 
-## 不变的研究标准与当前重点
+## Research standard and decisive question
 
-目标是以Nature Methods为设计质量目标，形成有价值的新算法或实质方法改进。不要声称期刊等级/录用或用一个总分自评达标。既有方法研究过同方向不构成淘汰理由；应从重要、可重复、有科学后果的剩余问题出发争取大幅进步。不要为了新颖性回避竞争而缩成狭小任务，也不要靠更多模块/数据/算力或PCC提升单独宣称原创。
+The study seeks a valuable new method or substantial improvement for predicting spatial expression from histology, using Nature Methods as a design target. A target journal does not confer a grade or acceptance guarantee. Existing work on a similar task does not eliminate the direction; neither a niche left unstudied nor additional modules, data, compute, or PCC alone establish a major method contribution. Seek a consequential, repeated problem that a strong predictor and fair direct controls have not already solved, with a mechanism that can be falsified and a measured use in regional molecular comparisons or heterogeneity analysis.
 
-当前要把N3的创新机制、理论、架构与代码做实，并准备实施；计算机领域最新理论的迁移与任务本身的独立推导都需要，继承与原创分别说明。不要把持续检索、资源表、接口测试或文档增量代替方法推进；也不能因已有原型能运行而保留失效机制。
+N3 asks whether shared expression-field error structure can support reliable, scalable spatial molecular queries and preserve more **measured, useful** information under the same error risk and measurement cost. The first use is a predefined molecular-program contrast between regions; ROI choice or follow-up measurement may extend only when evidence supports it, without assuming an active closed loop or clinical benefit. The decisive control uses the same strong H&E expression predictor, canonical patient roles, query family, available information, risk, and measurement budget as a low-rank or shrinkage covariance plus direct CRC and a generic solver with legitimate warm starts, factorization, cache, and identical exact validation. Repeat later with a second strong predictor. A method that merely rejects more, claims a confidence label, or beats a weak marginal score or all-reject policy has not passed this gate.
 
-N3主问题：如何利用共同表达场中的相关错误结构，对复杂空间分子查询作可扩展推断，在相同错误风险下增加真实可用的空间信息，使虚拟ST支持区域比较、异质性定位与有限成本后续验证？第一用途聚焦预定分子程序的区域差异；选区/测量策略按证据逐层扩展，不预先捆上主动闭环或诊疗效益。
+D031 and D033 have already falsified two computational routes as established advantages. B09 V1/V2 certificates were safe but loose in a heteroscedastic fixture and lost an apparent antipodal advantage once OSQP used an exactly checked Farkas certificate. B10's scalar-local frontier exactly recovered J and T in its restricted matrix, yet in one fixed 99-report artificial run both methods released 52/99 and the candidate was slower than cached OSQP. Treat these as useful tools and negative controls, not a demonstrated main algorithm or whole-slide result. Any solver comparison must address both deployment J and calibration T on the same declared original geometry with a predefined failure condition. D036 separately proposes a geometry-learning experiment: hold the predictor and direct solver fixed, grant all arms the same full-rank metric family and information/search budget, and independently recalibrate each metric. Its identity/absorption gate precedes implementation. If no gain survives a strong direct solver, improve or stop that mechanism while preserving N3's scientific question. In parallel, D034 authorizes preparation of a public-source real-development input with source identity, lawful use, physical support, predictor lineage, and separate patient roles. Preparation alone does not show a defect or scientific benefit.
 
-**首个决定性比较**：固定强H&E表达预测器、同患者角色、同查询族/信息/风险/测量预算，新机制是否超越“低秩或收缩协方差＋直接CRC＋通用求解器”，获得更多实测支持的区域分子差异？之后检查在另一强预测器上是否保持。不要只比弱边际方法、全拒绝或自家N1模型。
+## Mathematical and evidence contracts that cannot be dropped
 
-## 当前真实完成状态
+In the first linear-query formulation, query i is Delta_i = a_i^T y with directional error d_i Delta_i <= tau_i. Let e = L_X xi and charge ||xi||^2. I(E) is the minimum perturbation cost that makes each query in E fail; J_eta(S) is the minimum cost that makes the error weight in report S strictly exceed eta times its total query weight; T_F is the largest J among genuinely bad reports in the frozen operation family F. After independent patient calibration, release only reports proved to satisfy J > q. Convex QP duality, conformal ranking, and their basic consequences are inherited tools, not new theory.
 
-- 文献登记103来源族/111提取观察，58条year=2026；包括理论/相邻任务，不能当103篇全读或58篇2026首次发表。累计143关键词/531操作，仍未饱和。继续从现有登记和缓存做必要差量，不重启无界综述。
-- B08有逐方法比较、七列迁移、独立构思记录、反例及v0.3蓝图；**v0.3尚未实现、没有真实科学训练或效果证据**。两个精确算术运行只验证反例。
-- B06/B07 v0.2原型此前142项行为测试通过。`src/n3_semantic_budget.py`、`src/n3_pipeline.py`和相关tests/运行记录可复用；24目标/单参照等只是旧计算边界，不构成最终科学范围。当前代码从审计后的特征文件开始，不是已完成WSI/CUDA全流程。
-- TISSUE、STimage、UTOPIA、STFlow、excursion/functional CP、RAC/AC-RAC/逆CRC、S2-omics/SpatialFinder都是重要先例或强起点。不冒称首次UQ、首次ROI选择、新CP排序定理。原文/版本/许可证/独立复现缺口保持可见。
-- ST-Net源metadata有68片/23患者标签，患者/块独立与跨库重叠仍需审；HER2ST–HEST同源不能当独立队列。仅有B1单片输入结构审计及来源元数据，没有完整训练队列。B07_RESOURCES保存具体成本和许可缺口，原数据/权重未下载。
+Freeze F, molecular programs, reference, thresholds, eta, geometry generation, risk, cost, and utility rules before calibration. Query error weights differ from the union of tissue areas or measurements; shared references count once in the physical measurement budget. H&E-only deployment cannot read target RNA or RNA-derived compartment or state features. A calibration approximation must upper-bound T; deployment needs a global lower bound on J or a valid proof that every bad attack is impossible within radius q. An optimum restricted to the radius, including infinity from an empty truncated feasible set, is not automatically a global numeric lower bound.
 
-## N3不可丢失的数学和证据边界
+For low-rank L, the actual residual may lie outside its image. Only a common-field perturbation checked against the original constraints gives a finite upper bound on I; a pseudoinverse norm alone does not. Include threshold ties in true errors; bad reports have weight strictly greater than eta, and a release needs J strictly greater than q. Use exact attainable weighted thresholds or a conservative closed relaxation, not an arbitrary positive epsilon. Infinite q, NaN, timeout, and unknown solver status cannot authorize a nonempty release. Handle empty reports as specified by the active protocol.
 
-参照v0.3第3节，首版线性查询`Delta_i=a_i^T y`，误差几何`e=L_X xi`、成本`||xi||²`。I(E)为使指定查询同时失败的最低成本；J_eta(S)为使报告错误权重超过eta的最小攻击成本；T_F为允许操作族F中真实坏报告的最大J。患者独立校准后仅发布J>q的报告。公式/CP排序本身不是新贡献。
+A common field changes the cost of co-occurring errors within a finite budget. In a homogeneous linear-query model with nonnegative thresholds and a full-field support, the zero field may make all queries fail, so do not assert that the construction intrinsically rules out every failure pattern. Safe computational bounds may tighten under a frozen score, geometry, and F, but recalibrating after label-guided selection of score, family, geometry, or eta requires its own design. Split-calibration coverage is marginal over exchangeable calibration and new patients, not conditional for every patient, PAC by default, or valid for arbitrary shift. At alpha=0.05, at least 19 independent calibration patients are necessary for a finite standard upper split quantile; this is not a sufficient cohort design. Spots, sections of one patient, and seeds cannot supply independent patients.
 
-- F、程序、参照、阈值、eta、几何、风险/效用语义在相应校准前冻结；query比例与组织面积并集分开，参照测量计总成本。H&E-only部署不得读取目标RNA及其派生组成/状态。
-- 校准近似必须上界T；部署可用全局下界J，或证明半径q内松弛不可行的阈值证书。半径截断目标/∞不是全局J下界。
-- 低秩L下真实残差未必可表示；只有经验证可行的共同场扰动才给I的上界，伪逆范数不能冒充。没有可行扰动保留∞。
-- 真错误含阈值平局，坏报告W>eta，发布J>q。严格加权门槛用精确可达阈值或保守闭包，不任加正epsilon；q=∞、NaN、timeout、unknown不能给非空发布证书。空集规则见规范。
-- 共同场改变有限预算内共同错误的成本。齐次线性query/非负阈值/全场支持下零场可使全部失败，不能靠“天然排除不可能失败组合”讲机制。
-- 固定T/F/几何后安全界可逐步收紧；看校准标签重设score/F或挑主族不在该结论内。保证是声明条件下对校准和新患者联合随机性的边际保证，不是每患者条件安全/PAC/任意shift保证。
-- 当前标准95%上侧split分位数至少19个独立校准患者才可能有限q，只是必要条件，不是样本量充分性。不能用spots、同患者切片、种子补足患者数。
-- T_F控制操作错误，不意味着敏感球覆盖完整真实RNA，更不能自动保证取得新RNA后的自适应更新。组成伪标签、广播和预测残差不是细胞状态真值；ST捕获/计数/配准误差需审计。
+T_F controls the declared operation errors; it does not prove the sensitivity ball contains the entire true RNA field or guarantee an adaptive update after new RNA measurement. Composition pseudo-labels and prediction residuals are not verified cell-state truth. Audit ST capture, count noise, registration, and physical resolution. The older 24-target, equal-area, one-reference n3_manifest draft cannot execute the current weighted multiquery objective.
 
-## 到新对话后立即推进
+## Historical evidence and unfinished real-data requirements
 
-按PLAN v1.7的B09_N3登记实际启动和预算，先以当前竞争证据确认一个可反驳的核心机制，具体设计共同场query、报告族表示与安全求解；完成最小规范、原生强对照和计算原型。关键数学/泄漏/数值行为用必要测试和独立复核，遇反例先修机制，不把测试通过当科学验证。
+At the D028 handoff the literature registry held 103 source families and 111 extracted observations, with 58 entries labeled year=2026. These counts included theory and neighboring tasks, not 103 fully read papers or 58 papers first published in 2026. The recorded cumulative search then was 143 keyword queries and 531 operations, without saturation. B08 compared nearby methods, conditions of theory transfer, independent task reasoning, and rational counterexamples; it was a proposed v0.3 design, not a trained method. TISSUE, STimage, UTOPIA, STFlow, excursion or functional CP, RAC/AC-RAC/inverse CRC, and S2-omics/SpatialFinder are material prior art or strong starting points. No claim of first uncertainty quantification, first ROI selection, or a new conformal ranking theorem is warranted. Retain version, license, original-text, and independent-reproduction gaps.
 
-本批上限60分钟、至多两项N3机制版本、人工CPU≤5分钟；只为实质缺口做≤4关键词/12原文读取，新增缓存≤15MiB、work≤250MiB。这是有界执行批次，不是整个研究限时；预算不够记录具体未决和扩展理由，不静默追加。可并行独立理论/竞争/实现审查，明确文件归属，主代理整合核查。N1不继续实现或调参。
+The earlier B06/B07 v0.2 prototype had 142 recorded behavior tests; B09 and B10 later ran their own targeted checks, not a single cumulative suite. B06/B07 code begins with audited feature files and does not constitute a raw-WSI-to-output CUDA pipeline. The 24-target or single-reference limits belonged to that implementation, not the scientific task. ST-Net source metadata mapped 68 slides to 23 patient labels, but block independence and cross-database overlap were unverified. HER2ST and HEST can contain the same source samples and cannot be counted as independent cohorts. The locally acquired and audited input was only a B1 single-slide structural package, with no complete multi-patient training cohort or strong model weights. outputs/B07_RESOURCES.md holds recorded sizes, legal uncertainties, and alternatives; live availability and licenses must be verified before use.
 
-同时把独立患者、测量支持和全片计算紧度作为早期可行性门槛，服务R0真实缺陷→R1机制否证→多来源公平开发→冻结独立确认→论文复现。没有资源授权时完成其余可推进工作，形成一次性具体资源清单。若收益被简单方法完全解释、证书持续空泛或用途不成立，保留负结果并重构，重大回退交用户决定。
+Before a real R0/R1 run, bind accession -> canonical patient/donor -> tissue block -> slide -> spot, including repeat publications. Establish original H&E to ST registration, physical support, assay and transformation, a legal strong H&E predictor and all pretraining and fit lineage, a fixed panel, program, reference, direction, threshold, query weight, report family/generator, measurement support and cost, patient-disjoint mean-fit, geometry-fit, calibration and evaluation, exchangeability, primary endpoint, and finite total fit/time/storage budget. An R0 descriptive defect check may proceed with a properly audited development cohort without claiming finite split coverage when K is inadequate. A coverage-bearing R1 requires adequate independent calibration patients and a frozen protocol. More GPU memory does not solve missing patient identity, biological information, or mathematical tightness.
 
-## 文件、Git和授权
+## Historical batch and present authorization
 
-唯一私有远程`fsy2004/VirtualST_Methods`，main；接手核实际HEAD/dirty/远程私有状态。交接前基础提交`c6b24fd`，交接更新在其后；以Git和`work/git_sync_receipt.json`实际输出为准。常规范围内私有同步已授权，逐次检查diff/暂存/敏感信息并核验远程，不force push。原数据、权重、论文PDF、凭据/个人信息、缓存不入Git。
+The original B09 handoff specified a 60-minute batch, up to two N3 mechanism versions, <=5 minutes artificial CPU work, <=4 keyword queries and 12 direct reads, <=15 MiB new cache, and <=250 MiB work/; it did not authorize training, raw data or weight downloads, installs, server actions, or account-term acceptance. That batch ran on 2026-09-19 and was later closed with an explicitly recorded 2026-09-23 overrun. It is historical, not a renewed budget. The current batch, limits, and next action belong to PLAN.md and the latest DECISIONS.md entries, including D036/D037. Do not use further interface tests or literature gathering as a substitute for a discriminating mechanism experiment.
 
-用户计划后期租H800或RTX PRO 6000，尚未授权租赁、付费、服务器执行、安装、大下载或接受数据/账户条款。普通只读研究、可恢复编辑、必要本地小型验证和已授权私有同步持续推进，不逐阶段询问。公开发布/投稿/对外联系和后台自动任务未授权。
+The matching private remote was fsy2004/VirtualST_Methods on main, with earlier handoff base commit c6b24fd; inspect current local Git and remote state rather than repeating those as current facts. Routine in-scope private sync is authorized after diff, staging, sensitivity, and visibility review. Never force-push. Keep raw data, weights, copyrighted paper PDFs, personal information, credentials, and caches outside Git. The user's possible future H800 or RTX PRO 6000 rental is not authorization to rent, pay for, connect to, or run a server. Under D032, if local work truly requires a server, present the exact task, inputs, dependencies, machine, time and disk budget, and stop rule so the user can start it. No public release, journal submission, external contact, or background automation is authorized.
 
-新对话收到任务即开始上述工作。先用一段中文说明已恢复的N3目标与本轮假设，然后实质推进；不要只复述移交、再次推荐选线或等待“继续”。每轮结束简短说明实际完成、未知/失败、方案变化与下一依赖，并更新唯一PLAN/STATE/DECISIONS。
+At a handoff, first state the N3 objective and the current falsifiable hypothesis in Chinese, then continue the authorized work. End each work round with actual evidence, failures and unknowns, any plan change, and the next dependency. Use English for active research files and evidence under D034.
+
+## D037 continuation transfer procedure
+
+Fully read the active mandate and current PLAN.md after every context compaction or task transfer; recover any truncated output with bounded reads. Reconcile STATE.md and the latest decisions before substantive work, and record the inspected hashes in manifests/context_recovery.json. If context pressure warrants a new task, first save this handoff and STATE.md, including live Git state and dirty ownership, exact pending work, evidence, agent/job ownership, remaining budgets and the server trigger. Create the continuation against the same saved project, carry the absolute file paths and full-read requirement into its prompt, and verify receipt. Avoid simultaneous writers. The user has authorized this continuity action; no repeated permission question is needed. Exact remaining context capacity may be unavailable. The current closeout can finish here; the next scientific entry remains B12, unexecuted, and no server is currently required.

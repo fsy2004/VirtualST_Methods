@@ -1,41 +1,31 @@
-# B03独立复核与采纳
+# B03 independent reviews and disposition
 
-# B03 开发缺陷协议独立复核
+> Historical English reconstruction of the 2026-09-18 review record. Reviewers did not run a scientific model. Original file hashes below refer to the pre-rewrite snapshots, not this English derivative.
 
-审查对象：protocols/development_defect_check.md v0.1；日期2026-09-18；只读，未参与协议设计，未运行数据或模型。以下是G1入口应闭合的4项；不阻止已限定的G0数据契约审计。
+## Review of the G1 defect-check protocol
 
-1. **MAE基线应包含训练中位数。** 主终点是MAE，M0却是每基因均值；均值不是MAE下的最佳常数，M1胜均值可能只反映校正偏态而非图像信息。建议加入患者等权经验分布的加权中位数常数基线（每患者总权重相同），将继续门槛与该基线一并比较；均值基线可保留。无需新调参。
-2. **明确ridge样本权重。** 协议规定特征缩放和外层评分患者等权，但未规定ridge训练目标的spot权重。默认等spot拟合会让大切片主导。应冻结是否使用每患者内spot权重1/n_patient，以及正则项/总权重的归一化定义；所有内层重拟合和M2匹配。若选择等spot，也应将其列为预设经验选择。
-3. **空间诊断尚缺可计算定义。** “预测/参照空间变异”和“空间结构未恢复”不能直接驱动预定停止分支。建议先冻结一个最小定义、坐标邻接规则、无定义情形和描述性判定；若暂不设置容限，则该分支只生成观察，不作为有阈值的通过/失败门槛。PCC的NA规则已经合理。
-4. **M2的配对交换和判断边界应明示。** 同一患者内应对整个基因向量作同一个spot置换，以保留基因间关系；在每个训练边界生成可追溯置换，验证/测试标签和图像配对维持原状。M1/M2使用相同面板、权重、调参机会。“类似增量”已承认没有等效容限，因而当前继续门槛中的“M2未保留同等增量”也应明确只是描述性提示，或在G1冻结前给出操作规则。
+A reviewer who had not designed the protocol read protocols/development_defect_check.md v0.1, without executing data or models. Four requirements blocked G1 but not the limited G0 contract intake:
 
-已合理处理：单片G0不作科学有效性结论；不把弱描述符失败当图像不可预测；一患者一片且8患者仅开发；内层重拟合所有学习步骤；跨fold面板差异披露；不以spot bootstrap伪造患者层不确定性；最终主线未提前选定。
+1. MAE needed a training-derived median baseline. M0 was a per-gene mean, which is not the optimal constant under MAE; beating it might only correct skew rather than demonstrate image information. Add a patient-equally weighted empirical median, compare the continuation gate to it, and retain mean as secondary, without adding tuning.
+2. Ridge sample weights were unspecified despite patient-equal feature scaling and scoring. Equal-spot fitting lets a large section dominate. Freeze within-patient spot weight 1/n_patient and the normalization of the penalty and total weight; match M2 and refit in all inner folds. If equal-spot fitting were chosen instead, label it a prespecified empirical choice.
+3. "Predicted versus reference spatial variation" and "spatial structure not recovered" lacked a computable adjacency and undefined-case rule. Freeze a minimal diagnostic, coordinate adjacency, and descriptive interpretation. Without an equivalence tolerance, this cannot be a thresholded pass/fail gate. The PCC NA rule was already appropriate.
+4. M2 should apply one common spot permutation to each patient's entire gene vector inside every training boundary, preserving gene relations. Record its seed and hash; keep validation/test pairing unchanged. M1/M2 need the same panel, weights, and tuning opportunity. Since "similar gain" had no equivalence tolerance, "M2 did not retain equal gain" in the continuation gate also had to become descriptive or receive a rule before G1 freeze.
 
+The reviewer agreed with G0's bounded claim, the refusal to infer that weak descriptors prove no image signal, one-section-per-patient and eight-patient development scope, nested refitting, fold-specific panel disclosure, no spot-bootstrap patient uncertainty, and deferred mainline selection.
 
-# B03 单片摄取独立静态审查
+## Independent static review of G0 intake code
 
-范围：2026-09-18，读取`src/audit_data_contract.py`、`tests/test_data_contract.py`、`protocols/development_defect_check.md`、`manifests/data_candidates_b03.json`。未运行代码、未访问网络、未读取/下载原始数据、未修改实现。行号对应首次审读159行实现、76行测试；主代理若已更新需重新对应。审查发现不代表当前B1源文件发生错误。
+On 2026-09-18 a separate reviewer read src/audit_data_contract.py, tests/test_data_contract.py, protocols/development_defect_check.md, and manifests/data_candidates_b03.json. This was read-only: no code run, network access, raw data acquisition, or implementation edit. Line numbers refer to the first reviewed 159-line implementation and 76-line test snapshot, and need remapping after changes. Findings did not assert that B1 itself was corrupt.
 
-## 实质问题
+- P2 exact-integer risk: src/audit_data_contract.py:55–58 converted float(raw), checked is_integer(), then converted back to int. Decimal 9007199254740993 becomes 9007199254740992 without a failure, potentially altering library size and total counts. This was a static language-level counterexample, not an executed data error. Parse decimal integers exactly or reject lossy representations, and specify whether scientific notation is accepted. Tests at lines 40–43 covered NaN, infinity, negative, fractional, and empty values but not this boundary. Actual B1 count range was unknown at review.
+- P2 geometry risk: lines 87–90 checked grid (x,y) uniqueness while line 85 checked pixel bounds. Different grids mapping to the same (pixel_x,pixel_y) could still let match_spots pass at line 146, then produce two spots with one patch center. Report duplicate pixel groups and mark one-to-one geometry failed or requiring review instead of silently passing. Whether hard failure is needed follows the physical-scale contract. This differs from an already detected collision after rounding grid IDs.
 
-1. **P2：整数计数经过float转换会静默失真。** `src/audit_data_contract.py:55–58`先执行`float(raw)`，随后以`is_integer()`验证并转回`int`。合法十进制整数`9007199254740993`会在此变为`9007199254740992`而不失败；同类大整数可改变library/总计数，破坏G0精确只读审计。此为语言数值表示的静态反例，未执行。建议严格解析十进制整数，或显式拒绝不能无损转换的数值；保留科学计数法是否允许的清楚契约。当前tests第40–43行只覆盖NaN/inf/负数/小数/空值，未覆盖此边界。当前B1的实际数值范围未知，不能据此声称其摘要已经错误。
+Safeguards already present: bytes and Git blob SHA-1 were checked separately from raw SHA-1, with SHA-256 recorded (implementation lines 16–28; tests 64–72). Count headers, duplicate spots, missing columns, invalid or negative/fractional values, and empty matrices had failure paths; zero-library spots and all-zero genes were recorded without deletion. Position duplicate/missing/width/finite/bounds checks existed. Rounding rule had to be explicit and post-rounding ID collision failed (97–102). Tests for that collision, an invalid rule, and a selected spot missing expression were advised after repair. Extra count IDs outside selected positions were logged; selected positions without counts failed. Since the source file was a selected-spot table, extra counts did not automatically mean improper filtering, but source selection needed explanation.
 
-2. **P2：不同grid可落在完全相同的像素坐标而仍整体通过。** `src/audit_data_contract.py:87–90`检查的唯一性是`(x,y)`，像素只在第85行检查边界。若两条不同grid/round ID对应相同`(pixel_x,pixel_y)`，`match_spots`可通过并在第146行返回pass，尽管后续两spot将取相同中心patch。建议至少输出重复像素组并将“一对一几何”列为未通过/需审查，而非未经解释整体通过；是否硬失败由物理尺度契约决定，不应静默舍弃任何条目。它不同于已防范的round后ID碰撞。
+The G0 protocol explicitly said bounds are not biological registration and made no patient generalization or model-validity claim. Fixed raw values were retained. B03 manifest still marked license, block, section distance, and pretraining overlap unknown. The CLI did not verify the remote commit-to-blob chain; the separate provenance manifest audit was responsible. A structural pass was not license or patient-source verification. G1 had not run and no eight-fold or spot count became independent experiments.
 
-## 已有防护与解释边界
+The review found two local repairable parse/geometry boundaries, no path silently dropping unmatched IDs, and no existing path passing a rounded-ID collision; there was no scientific performance conclusion.
 
-- 源文件核验检查字节和Git blob对象哈希，并另记SHA256（16–28行）；未把raw SHA1和Git blob SHA1混同。测试64–72行覆盖。
-- count原header唯一性、spot重复、缺列、非有限/负/小数、空矩阵均有失败路径；零library和全零gene被记录，不删除。
-- position列重复/缺失/宽度、非有限、bounds均检查。round规则必须显式声明，round后ID碰撞会失败（97–102行）。目前测试尚未直接覆盖round碰撞、错误规则和选定spot缺表达；建议这些是修正后的关键回归用例。
-- counts有未选取position的ID会逐条记录；selected position缺counts会失败。因为原文件是选取spot表，允许额外counts并非自动认定删行，后续应解释源选取流程。
-- G0协议18行明确bounds不是配准正确性，且不作患者泛化/模型有效声明；原始值保留在固定源文件。未知许可、组织块、切片间距及预训练重叠在B03 manifest仍保留unknown；未发现其升级为已核实独立患者或可再分发许可。
-- CLI未验证source commit到blob的远端链，这是独立来源manifest审计负责的范围；不能把结构pass视为重新核实许可/患者来源。当前研究统计协议明确G1未运行，不把8fold或spot误充独立实验。
+Snapshot SHA-256 values recorded by the reviewer: implementation 500e7c313a97e91cfe3d37c28c12888710c4d7492d0c913a239e242393722278; tests 264bfca5eb6e009d942ec497d4ff0850c0d9c55496bebaE689c254ace2d5e1eb; protocol af3ec9a77aead7a68cb526ccb489ba0f20dcbcf262f40a621397d3c5dcf9e5ac; data manifest e5eb56bd7abde7c26d9285bc9805ebef98855fe59efb4b33090eac809132c378.
 
-结论：有两项可局部修复的解析/几何异常边界；未见静默删掉不配对ID或通过round碰撞的现行路径。没有科学性能结论。
-
-审读快照SHA256：实现`500e7c313a97e91cfe3d37c28c12888710c4d7492d0c913a239e242393722278`；测试`264bfca5eb6e009d942ec497d4ff0850c0d9c55496bebaE689c254ace2d5e1eb`；协议`af3ec9a77aead7a68cb526ccb489ba0f20dcbcf262f40a621397d3c5dcf9e5ac`；数据manifest`e5eb56bd7abde7c26d9285bc9805ebef98855fe59efb4b33090eac809132c378`。
-
-
-## 主代理处理
-
-G1四项意见均已纳入v0.2，性能尚未运行。G0两项代码意见先增加失败测试，再修复精确整数和重复像素检查；追加round碰撞/缺ID测试。11项摄取测试通过后才取得B1内容。检查只支持计算与记录质量，不是科学独立复现。
+The lead agent adopted all four G1 suggestions in v0.2, with performance still unrun. For G0, it first added failing tests for exact integers and duplicate pixels, repaired both, and added rounding-collision and missing-ID tests. Eleven intake tests passed before B1 acquisition. This validated computation and documentation, not independent scientific reproduction.

@@ -1,64 +1,58 @@
-# B04：额外候选的公平复核
+# B04: fair review of additional candidates
 
-日期：2026-09-19。服务 H-B04-ALT。结论：**本批不新增第三条独立推进路线。A2保留为最值得重新开启的问题储备；N2进入N1/N3的测量假设核查，不升级为独立创新方向。** 这是一项资源与证据判断，不是永久淘汰，不是“已有论文所以不能研究”。A1–A3旧实现、文件和执行队列均未读取或启用。
+**2026-09-19; H-B04-ALT. Decision:** **Do not advance a third independent route in this batch. A2 remains the most promising conditional reserve; N2 enters measurement-assumption checks for N1/N3 rather than an independent innovation route.** This is a judgment about evidence and resources, not permanent rejection or the claim that previous papers make a problem unresearchable. Frozen A1–A3 implementations, files, and execution queue were not read or activated.
 
-用户已选择N1/N3；本次不重新要求二选一。进入理论审查也不等于缺陷和创新已经成立。以下四条均无本项目独立真实数据失败结果；本次解析反例只证明某个推论不成立。
+The user had selected N1/N3; this round did not reopen that choice. Entering theory review establishes neither a defect nor novelty. None of the four alternatives below had an independent real-data failure result from this project. New analytic counterexamples disprove specified inferences only.
 
-## 四项比较与当前取舍
+## Four-way comparison
 
-|候选|有后果的缺陷与证据等级|强对手及未闭合缺口|可能有意义的机制差异|廉价反证与晋级条件|
+| Candidate | Consequential defect and evidence grade | Strong comparator and unresolved gap | Potential substantive mechanism | Cheap falsifier and advancement condition |
 |---|---|---|---|---|
-|A2：组成之外的形态支持信号|若预测只复述组成，会把“细胞变多”误读为“同类细胞状态改变”，影响分子区域解释。目标spot任务目前D0；参考模型/程序预测论文不是该失败的独立证明。|CPNN已将细胞原型用于spot预测；DeepPathway已有特定缺氧/PIMO参照。尚无独立证据证明二者在组成匹配区域系统性失效。|有条件的机会是：把组成代理误差显式纳入可检验的增量预测对象，区分“超出所测代理”与“超出真实组成”；不能仅增加残差头或程序损失。|先找到不由目标RNA循环生成、误差可审计的组成参照及预先定义状态参照。与组成均值、同表示ridge/MLP、直接CPNN和直接程序目标比较；若增量随组成测量改善消失、受参考误差解释或没有跨患者信息，停止状态机制。当前未满足数据/识别前提，保持储备。|
-|N2：测量噪声及尺度|同一生物量可能因捕获与尺度不同呈不同标签，进而改变空间结论。技术噪声重要性有作者论证D1，当前目标部署中它是否为主瓶颈及生物后果仍D0。|MISO已有条件Poisson噪声界，PixNet已有支持域聚合及跨尺度预测；EPS有互信息主题线索，全文仍未知。|只有在共同生物量、捕获/聚合关系可识别时，任务特定的观测模型或可检验限制才可能超出归一化修复。换成NB或增加计数损失不足以构成差异。|先同一测量支持域、固定面板与简单count模型；用独立重复测量/可信尺度关系区分测量与患者差异。若校正归一化/配准即消除问题，停止新机制。当前无所需配对资料，不增加独立路线。|
-|A1：上下文条件映射|D0；需要证明背景改变局部关系，而非仅全局偏移或训练量差异。|HistoGPA等及已选N1直接覆盖问题区域。|只有与N1共享已证缺陷且有明确不同假设时，旧思想才作为候选机制比较。|当前不另立第三题、不恢复旧模块；由N1同信息预算对照检验。|
-|A3：参考失配敏感性集合|D0；有数学多解可能，尚缺重要用途下的实际错误及可信扰动范围。|UTOPIA/STimage对象不同；这既不证明已解决，也不证明A3新颖。|有根据的参考容限与可证伪、非空且非平凡的功能结论集合可能有价值。|先与参考凸包/简单区间比较；若容限无根据或集合几乎总是空/全域则停止。当前不够晋级，且不能把其集合包装成N3置信区间。|
+| A2: morphology-supported signal beyond composition | If prediction only echoes mixture, “more cells” may be mistaken for “state change within a cell type,” distorting molecular-region interpretation. D0 for the target spot task; reference/program papers are not independent evidence of this failure. | CPNN already uses cell prototypes for spot prediction; DeepPathway has a specific hypoxia/PIMO comparison. No independent evidence shows systematic failure in composition-matched regions. | Explicitly model error in the composition proxy within a falsifiable incremental-prediction estimand, distinguishing “beyond measured proxy” from “beyond true composition.” A residual head or program loss alone is insufficient. | Find composition and prespecified state references not circularly derived from target RNA, with auditable errors. Compare mixture mean, same-representation ridge/MLP, native CPNN, direct program target. Stop state-mechanism claim if better mixture measurement erases gain, proxy error explains it, or it fails across patients. Prerequisites unmet: reserve only. |
+| N2: measurement noise and scale | Different capture/scale may label one biological quantity differently and change spatial conclusions. Importance of technical noise has D1 author arguments; whether it is the bottleneck or harms the target deployment remains D0. | MISO has a conditional-Poisson noise bound; PixNet has support aggregation and cross-scale prediction; EPS is a mutual-information lead with unavailable full text. | Only with an identifiable common biological quantity and capture/aggregation relation could a task-specific observation model or testable constraint exceed normalization repair. Merely using NB or another count loss is insufficient. | Match measurement support and panel with a simple count model; use independent replicates or reliable scale relations to separate measurement from patient changes. Stop new-mechanism claim if normalization/registration suffices. Required paired material absent, so no new route. |
+| A1: context-conditional mapping | D0; must show local relation change rather than only global shift or training-size difference. | HistoGPA and selected N1 directly cover this problem region. | Legacy ideas can enter same-problem mechanism comparisons only if a shared established defect and distinct hypothesis emerge. | No separate third problem or legacy restart; evaluate with N1 under matched information. |
+| A3: sensitivity sets under reference mismatch | D0; mathematical multiple explanations lack observed errors in an important use and a credible perturbation range. | UTOPIA/STimage target different objects; that proves neither prior solution nor A3 novelty. | Justified reference tolerance and falsifiable nonempty, nontrivial functional-conclusion sets could matter. | Compare reference convex hull/simple intervals; stop if tolerance is unjustified or sets are almost always empty/uninformative. Do not promote yet or call its set an N3 confidence interval. |
 
-上述D0指目标缺陷尚未实证；D1指已读作者证据，非本项目独立复现。A1/A3本批只复核既有登记与问题边界，没有新增理论/原文全面审计。
+`D0` indicates no empirical demonstration of the target defect; `D1` indicates read author evidence rather than independent replication. A1/A3 received boundary review only, not a new complete theory/full-text audit.
 
-## 会改变比较的原文事实及一项纠错
+## Original-text facts that change the comparison
 
-- **CPNN必须分开bulk与spot版本。** [§3.1.4](https://arxiv.org/html/2603.18461v1#S3.SS1.SSS4)有NB及cell2location一致性；[§3.2](https://arxiv.org/html/2603.18461v1#S3.SS2)改为PCC且仅保留prototype regularization。B03将bulk的一致性约束泛化到spot版的表述应收紧。患者LOO与参考逐折隔离未知的边界不变；本次未审源码。不能据prototype权重直接宣布真实细胞组成或状态可识别。§11说明原型可更新，故也不能把它弱化为完全固定参考的稻草人。
-- **DeepPathway提供了真正有价值的反对证据。** [§3.4](https://doi.org/10.1093/bioinformatics/btag643)在独立GBM样本相邻切片比较H&E预测与PIMO染色，正文描述为视觉符合；作者承认仍需进一步泛化验证。它不证明组成条件下的状态识别，但否定“现有方法完全没有程序用途或正交参照”的说法。本批在线XML失败，实际复读B03缓存sec8、sec9、sec18和讨论，未冒充本次成功联网取得。
-- [MISO Methods “Modeling noise in spatial transcriptomic data”](https://www.nature.com/articles/s41467-025-66691-y)给出潜在强度与计数的oracle相关；强度可含技术因素。本批复读原缓存Sec15，不把其界等同H&E信息界。
-- [PixNet §3](https://arxiv.org/html/2503.01347v4#S3)已有密集预测后按测量支持域聚合。其存在要求同对象对照，不能以“多尺度”本身立创新。log目标与求和的关系仍待实现审计，不据此声称已发生实测失败。
+- **Separate CPNN bulk and spot versions.** [§3.1.4](https://arxiv.org/html/2603.18461v1#S3.SS1.SSS4) has NB and cell2location consistency; [§3.2](https://arxiv.org/html/2603.18461v1#S3.SS2) moves to PCC and retains only prototype regularization. B03's generalization of bulk consistency to the spot model was too broad. Patient LOOCV and unknown reference isolation remain as before; code was not audited. Prototype weights cannot directly establish true mixture or state identifiability. §11 says prototypes may update, so treating it as an entirely fixed weak reference would also be unfair.
+- **DeepPathway is real contrary evidence.** [§3.4](https://doi.org/10.1093/bioinformatics/btag643) compares H&E predictions on an independent GBM sample with adjacent-section PIMO staining; main text describes visual agreement and authors call for further generalization validation. It does not prove state recognition conditional on mixture, but refutes “no existing program use or orthogonal reference.” Online XML failed in this batch, so B03-cached sec8, sec9, sec18, and Discussion were reread locally; this was not portrayed as a new successful network retrieval.
+- [MISO Methods, “Modeling noise in spatial transcriptomic data”](https://www.nature.com/articles/s41467-025-66691-y) gives an oracle correlation involving latent intensity and counts; intensity may include technical effects. The B03-cached Sec15 was reread. That ceiling is not an H&E information ceiling.
+- [PixNet §3](https://arxiv.org/html/2503.01347v4#S3) predicts densely then aggregates over measurement support. Precedent requires a same-estimand comparison; “multiscale” itself is not novelty. The relationship of log target to summation still needs code audit; observed numerical failure is not claimed.
 
-## A2的明确反例：精确交叉拟合也不能让残差成为真实状态
+## A2 analytic counterexample: exact cross-fitting does not turn residuals into true state
 
-这是本批自建的解析条件检查，不是模拟结果、论文定理或真实数据证据。
+This is a project-created conditional calculation, neither simulation, paper theorem, nor real-data evidence. Let true binary composition `C ~ Bernoulli(1/2)`, image feature `H=C`, and expression `Y=C`. There is no state beyond composition. Let independent proxy error `U ~ Bernoulli(q)`, `0<q<1/2`, and measured proxy `W=C xor U`. Even if `W` is independently measured, omits target genes, and the true conditional mean is known,
 
-令真实组成二值变量 C ~ Bernoulli(1/2)，图像特征 H=C，表达 Y=C。这个世界完全没有组成之外的状态。独立误差 U ~ Bernoulli(q)，0<q<1/2；观测组成代理 W=C xor U。即使W来自独立测量、未包含目标基因，且我们拥有真条件均值，
+`E[Y|W] = q + (1-2q)W`,
 
-E[Y|W] = q + (1-2q)W，
-R = Y - E[Y|W]，
-Cov(H,R) = E[Var(C|W)] = q(1-q) > 0。
+`R = Y - E[Y|W]`,
 
-因而图像仍可预测“去组成残差”，但这全部源于残留组成信息。无限数据、正确拟合和患者交叉拟合都不会把q变成0。结论不是A2必然失败，而是**仅凭RNA去卷积残差增量不能识别真实状态**。
+`Cov(H,R) = E[Var(C|W)] = q(1-q) > 0`.
 
-若未来重新开启，估计对象先限定为“超出已审计组成代理的预测增量”；要把它解释成状态，需要额外独立组成/状态信息和误差识别条件。独立于目标基因的代理是必要控制之一，不是充分识别条件。模型残差及参考误差灵敏度范围也不是状态真值。
+Images predict a “composition-adjusted residual” entirely because true composition remains unmeasured. Infinite data, correct regression, and patient cross-fitting do not set `q=0`. This does not prove A2 always fails; it proves that **an incremental gain over RNA-deconvolution residuals alone cannot identify true state**. If reopened, first define “prediction beyond an audited composition proxy.” To interpret it as state requires additional independent composition/state information and error-identification assumptions. A proxy independent of target genes is one necessary control, not sufficient identification; residual and reference-error sensitivity ranges are not state truth.
 
-## N2的两个不可识别性检查
+## N2 identifiability checks
 
-1. 若 Y|B,s ~ Poisson(sB)，B为生物量、s为捕获强度，只有计数及不能单独识别s的图像，那么对任何k>0，B'=kB、s'=s/k产生相同观测分布。只靠换损失函数无法区分两者。若要分离，需要已知标尺、重复测量或可核验的结构假设；不同患者在不同平台各测一次不够。
-2. 令lambda与H独立，lambda等概率为0或100，Y|lambda ~ Poisson(lambda)。MISO类型的oracle相关为sqrt(2500/2550)，约0.990；任何方差非零的图像函数f(H)与Y相关仍为0。这说明**低计数噪声/高oracle上限不证明形态含有信息**，不是对MISO公式的反驳。
+1. If `Y|B,s ~ Poisson(sB)` with biological quantity `B` and capture strength `s`, and images cannot identify `s` separately, then `B'=kB, s'=s/k` has the same observation distribution for any `k>0`. Changing the loss cannot separate them. A known scale, repeat measurement, or verified structural assumption is needed; one measurement each in different patients on different platforms is insufficient.
+2. Let `lambda` be independent of `H`, equally likely 0 or 100, and `Y|lambda ~ Poisson(lambda)`. A MISO-type oracle correlation is `sqrt(2500/2550)≈0.990`, but any nonconstant image function `f(H)` has correlation zero with `Y`. **A high oracle ceiling or low count noise does not imply morphologic information.** This does not refute MISO's formula.
 
-上述只支持信息边界审查，不能作为新颖性或真实平台缺陷证据。N1/N3应把测量表达、潜在生物量及可靠性事件分别写清。
+These identify information boundaries, not novelty or a real platform defect. N1/N3 must separately name measured expression, latent biological quantity, and reliability event.
 
-## 若A2未来晋级，必须先接受的七列迁移检查
+## Seven-column transfer gate if A2 is ever advanced
 
-这里是储备路线的入口审查，不代表额外方向已获晋级或任何定理已可用。[DML原文版本页及摘要](https://arxiv.org/abs/1608.00060v7)说明正交得分与cross-fitting解决特定估计中的正则化/过拟合偏差；本批未读全定理，因此其定理均不登记为可直接使用。以下行为判断来自上面的自建反例。
+This is a reserve-route entrance check, not promotion or a directly applicable theorem. The [DML abstract/version page](https://arxiv.org/abs/1608.00060v7) describes orthogonal scores and cross-fitting for regularization/overfitting bias in specified estimators. Full theorem conditions were not read, so none are registered as directly usable. Behavioral judgments below follow the counterexample above.
 
-|原问题与估计对象|理论条件/适用场景|目标任务是否满足|直接迁移预测行为|必须改变的假设或目标|拟议修改|可验证后果|
+| Original object | Theory conditions | Do they hold here? | Direct-transfer behavior | What must change | Proposed adaptation | Falsifiable result |
 |---|---|---|---|---|---|---|
-|DML的低维参数正交估计；本任务可先用普通残差化作简单基线|得分、目标、nuisance及抽样条件必须逐定理确认；摘要不足以担保|真实组成未观测；spots相关；少患者。此处未核完整条件|对所测W残差化可减少拟合偏差，但保留q引起的真实组成残留；不产生状态识别|把“真实状态”改为明确代理条件下的增量；若坚持真实组成条件对象需额外误差识别|先用独立组成参照/重复测量估计误差，患者层交叉拟合全部nuisance；误差模型正确性仍待验证|当代理精度提高，若增量消失则否定状态解释；仅换cross-fitting而保留增量不能救回该解释|
-|CPNN原型混合的表达预测|参考与部署关系、图像权重及训练可调原型；没有已核状态识别定理|参考同源/逐折隔离与权重意义须审，部署无目标RNA|预测表达中体现参考构成；学得权重可能吸收状态/技术差异|必须区分参考基底中的拟合权重与独立细胞计数|保留原生CPNN；再在同参考同标签预算比较代理误差敏感的增量对象，尚无新算法方案|独立组成测量能检验权重；若增量只因更丰富参考/额外标签产生，撤回机制创新|
-|计数观测模型与oracle噪声界（N2关联控制）|条件计数模型与尺度/捕获关系成立|s/B未识别，配准误差及空间依赖待审|可估某模型下噪声限制；不能恢复H未携带的信息|避免将生物量与计数oracle、跨尺度和跨平台混为一谈|原生Poisson/NB及支持域聚合作为基线；先核共同尺度和外部标尺|技术处理足以解释收益则停止新机制；高oracle界而无形态信号不视为实现失败|
+| DML low-dimensional orthogonal parameter; ordinary residualization can first serve as baseline | Check score, target, nuisance, and sampling conditions theorem by theorem; abstract is insufficient. | True composition unobserved, spots correlated, few patients; full conditions unaudited. | Residualizing measured `W` can reduce fit bias but leaves `q`-driven true-composition residue; no state identification. | Change target to proxy-conditional increment, or add error identification for true-composition conditioning. | Estimate proxy error from independent composition reference/repeats and cross-fit all nuisance at patient level, then check error model. | If better proxy erases gain, state interpretation fails; cross-fitting alone cannot rescue it. |
+| CPNN prototype-mixture expression prediction | Reference/deployment relation, image weights, trainable prototype; no audited state-identification theorem. | Reference provenance and per-fold isolation/weight meaning pending; deployment has no target RNA. | Reference structure affects prediction; weights may absorb state or technical effects. | Separate fitted reference-basis weights from independent cell counts. | Retain native CPNN and compare proxy-error-sensitive increment under same reference/label budget; no new algorithm yet. | Independent composition measurement can check weights. Withdraw mechanism claim if gain is extra labels/richer reference. |
+| Count observation model and oracle noise ceiling (N2 control) | Conditional count and capture/scale relation hold. | `s/B` not identified; registration and spatial dependence pending. | Quantifies a modeled noise limit, not information missing from `H`. | Do not conflate biological amount, count oracle, scale, and platform. | Native Poisson/NB and support aggregation first; check shared scale/external calibration. | Stop new mechanism if technical repair explains benefit; a high oracle ceiling without morphology signal is not an implementation failure. |
 
-没有“状态解耦定理”、因果结论、覆盖保证或新网络架构。加入误差模型本身也不是创新；只有在真实缺陷成立、同信息的直接迁移不足且新限制带来可反驳预测后，才值得新增路线。
+No state-disentanglement theorem, causal conclusion, coverage guarantee, or new network architecture follows. Adding an error model alone is not novelty. Advance only if a real defect, an insufficient equal-information transfer baseline, and a new falsifiable constraint are demonstrated.
 
-## 本批实际范围与未完成项
+## Actual scope and omissions
 
-- 实际网络：2关键词查询、11原站读取；4个读取未取得目标正文（OUP错误、EPMC错误、Nature指定段错误、SciSt验证码）。搜索片段仅定位。关键词同批调用的返回未逐查询给出命中数，故不编造各库命中/去重计数，也不称系统检索完成。
-- 已读新增原文深度：CPNN spot/bulk及原型更新边界；PixNet方法局部；DML只有摘要/版本页。既有MISO、DeepPathway缓存重新审读，分别不是新网络命中。
-- 缓存：仅web文本响应，共131,690 bytes，在work/b04_alt/；具体文件hash见local_receipt.json。另有小型本地审计收据。无数据/权重、PDF大下载、安装、训练或第三方执行。
-- 搜索发现SpatioCell/SciSt等邻近参考/重建线索，未读全文，不把摘要当作同任务竞争证据；Morpho-FM/STAG等与既有登记重叠不重复算方法。没有检索饱和或无人做过的结论。
-- 后续会改变A2判断的最小新事实是：可追溯的独立组成/状态参照可用，且在相同信息预算下发现可重复、有用途后果的条件失败。当前不为增加题目而先搜理论模块或搭原型。
+This branch used two keyword queries and 11 original-site reads; four reads failed to obtain target body (OUP error, EPMC error, Nature targeted-section error, SciSt captcha). Snippets only located sources. The merged keyword response did not provide per-query hit counts, so database totals/dedup counts and systematic-search completion are not invented. New body reading covered CPNN bulk/spot and prototype updates plus part of PixNet; DML was abstract/version only. Existing MISO and DeepPathway caches were reread, not counted as new network hits. Web-text caches totaled 131,690 bytes in `work/b04_alt/`, with hashes in `local_receipt.json`; there was a small local audit receipt. No data/weights, large PDFs, installation, training, or third-party execution. SpatioCell/SciSt were neighboring reference/reconstruction leads without full text; Morpho-FM/STAG overlapped existing registrations. Neither saturation nor priority-absence is claimed. The minimal fact needed to reconsider A2 is a traceable independent composition/state reference and a repeated, consequential conditional failure under equal information. No theory-module search or prototype is started just to add a topic.

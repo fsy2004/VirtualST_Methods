@@ -1,12 +1,25 @@
 {
-  "schema_version": 1,
-  "captured_on": "2026-09-19",
-  "source": "Exact original user message extracted from current task local transcript; no summary reconstruction",
-  "source_task_id": "01a0b37a-e946-7c20-bf16-021c19b6a3f0",
-  "file": "USER_RESEARCH_PROMPT.md",
-  "encoding": "UTF-8",
-  "bytes": 27936,
-  "characters": 10586,
-  "sha256": "3074d6b77664cf10b2d55a0989930cc0b752619c30e211f3f79abb2c8f48f350",
-  "policy": "Preserve verbatim. Later user corrections are recorded in DECISIONS.md and reflected in PLAN.md and STATE.md; the original is not silently rewritten."
+  "schema_version": 2,
+  "authority": "D034: user authorized rereading and fresh English reconstruction of the mandate and evidence on 2026-09-24",
+  "original_source": {
+    "source": "Exact original user message extracted from current task local transcript; no summary reconstruction",
+    "source_task_id": "01a0b37a-e946-7c20-bf16-021c19b6a3f0",
+    "encoding": "UTF-8",
+    "bytes": 27936,
+    "characters": 10586,
+    "sha256": "3074d6b77664cf10b2d55a0989930cc0b752619c30e211f3f79abb2c8f48f350",
+    "file": "archive/20260924_pre_english/USER_RESEARCH_PROMPT.md",
+    "captured_on": "2026-09-19"
+  },
+  "active_english": {
+    "file": "USER_RESEARCH_PROMPT.md",
+    "encoding": "UTF-8",
+    "bytes": 32877,
+    "characters": 32847,
+    "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "status": "Editorial restatement after full reading; not a verbatim user message"
+  },
+  "policy": "Preserve original source bytes and historical execution hashes. Keep every substantive requirement in the active English mandate; register later changes in DECISIONS/PLAN/STATE. Hash changes require review and an explicit manifest update.",
+  "rewrite_manifest": "manifests/english_rewrite_20260924.json",
+  "latest_continuity_amendment": "D037, 2026-09-24: mandatory full-source recovery and authorized continuation task when useful"
 }

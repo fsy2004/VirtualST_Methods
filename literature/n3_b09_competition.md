@@ -1,102 +1,100 @@
-# B09 N3：强对照、可区分贡献与真实实验门槛
+# B09/N3: strong comparator, distinguishable contribution, and real-experiment gate
 
-2026-09-19；D028/D029；独立竞争/可行性审查。仅本文件和对应检索日志由本代理写入。当前结论是审查与实验设计，不是N3有效性、速度优势或原创性结论。原始要求全文及SHA-256核验一致；以PLAN v1.7、STATE、v0.3和当前Git为准。使用env-resume流程恢复，相关memory检索无命中。
+**2026-09-19; D028/D029; independent competition/feasibility review.** This agent wrote only this file and its search log. Findings are an audit and experiment design, not N3 efficacy, speed, or novelty. The full original request and SHA-256 were checked; PLAN v1.7, STATE, v0.3, and current Git controlled the review. The `env-resume` flow was used, with no relevant memory hit.
 
-## 1. 本轮结论
+## Verdict and decisive comparator
 
-**共同query空间的对偶、证书复用、约束共享和分支剪枝可组成可靠计算原型，但目前不足以单独建立新的统计机制。** 同一个L、query、margin、允许报告族和精确score之下，field primal与query dual描述相同攻击问题；精确求解后应给出相同T、q和可发布集合。有限时间内更紧的安全界、更大的可处理报告族及由此保留的实测支持信息，才是该计算版本可反驳的潜在收益。它是否超出通用优化器的成熟能力，尚待实测。
+**Duality in a shared query space, certificate reuse, shared constraints, and branch pruning can form a sound computational prototype, but alone do not establish a new statistical mechanism.** Given the same `L`, queries, margins, allowed report family, and exact score, the field primal and query dual represent the same attack. Exact solutions must give identical `T`, `q`, and releasable reports. The computational version's falsifiable possible gain is tighter safe bounds within a time limit, a larger tractable report family, and more retained measured-support information. Whether mature generic optimizers already deliver it is untested.
 
-首个决定性对照须给基线完整能力：低秩/收缩几何、同F/CRC、结构化输入、warm start、合法factorization/子问题缓存、相同数值验证和总时间预算。不得只与每次冷启动的穷举、边际独立score或全拒绝比较。直接方法若同样好，应保留简洁成功方案并撤下特定复杂机制的解释，不因此自动否定N3研究问题。
+The first decisive baseline must have low-rank/shrinkage geometry, the same `F`/CRC, structured input, warm starts, legitimate factorization and subproblem caches, identical numerical verification, and the same overall time budget. Cold exhaustive search, independent marginal scores, and reject-all alone are too weak. If the direct solution performs as well, keep the simpler successful method and withdraw the complex mechanism explanation; the N3 problem itself remains.
 
-## 2. 精确强对照契约
+## Exact strong-comparator contract
 
-令B=diag(d) A L，margin为m；指定失败集合E的直接基线是：
+Let `B=diag(d) A L` with margin `m`. For a specified failed set `E`, the direct problem is
 
-`I(E)=min_xi ||xi||^2, subject to B_E xi <= -m_E`。
+`I(E)=min_xi ||xi||^2, subject to B_E xi <= -m_E`.
 
-拉格朗日推导给任意lambda>=0的全局下界：
+Lagrangian algebra gives a global lower bound for every `lambda>=0`:
 
-`D_E(lambda)=lambda^T m_E - (1/4) lambda^T (B_E B_E^T) lambda <= I(E)`。
+`D_E(lambda)=lambda^T m_E - (1/4) lambda^T (B_E B_E^T) lambda <= I(E)`.
 
-任意经验证满足失败约束的xi给上界`I(E)<=||xi||^2`。可行QP达到强对偶的条件需按规范陈述；单个有效dual witness的下界只依赖弱对偶，不依赖求解器收敛或强对偶。这里是直接推导，不是本项目新定理。B的行空间投影保留全部约束且不增加范数，因而query空间降维也是该直接问题的等价表示。
+Every validated feasible `xi` gives upper bound `I(E)<=||xi||^2`. Conditions for strong duality of a feasible QP belong in the specification; a single valid dual-witness lower bound uses only weak duality and does not require solver convergence or strong duality. This is direct algebra, not a project theorem. Projection onto the row space of `B` keeps all constraints without increasing norm, so query-space dimension reduction is another equivalent representation of the direct problem.
 
-**边界：** 如果实现只读Gram矩阵G，必须保证它对应冻结的B B^T。把G任意舍入为另一矩阵后得到的精确证书只证明舍入问题；应由原输入精确算G或给误差包络。query数M大时，存G需O(M^2)，不能把避开spot维度当作免费全片扩展。保留稀疏A、低秩B或矩阵算子路径及其实际内存账。
+If an implementation reads only Gram matrix `G`, it must correspond to frozen `B B^T`. An exact certificate for an independently rounded `G` certifies only that rounded problem. Compute `G` exactly from original inputs or provide an error envelope. Storing `G` for `M` queries costs `O(M^2)`; avoiding spot dimension is not free whole-slide scaling. Account for sparse `A`, low-rank `B`, or matrix-operator paths and actual memory.
 
-|比较轴|固定项|基线与候选|能支持的结论|
+| Axis | Fixed factors | Baseline versus candidate | Supported inference |
 |---|---|---|---|
-|C0 精确一致性|L/A/m、权重、eta、F、全部患者score|独立primal QP/小例穷举，对偶/复用oracle|应在同一数值语义下相等；不等先查实现，不能当效用增益|
-|C1 同几何计算|同C0，另固定每患者总墙时、CPU/线程/内存上限|带warm start/缓存的通用QP+报告搜索，对比候选证书/共享剪枝|安全界gap、到固定gap的时间、有限预算q上界、发布集合与用途；只支持计算机制|
-|C2 几何学习|同score、solver、训练患者/标签/表示预算|对角、低秩+正对角或收缩协方差，对比拟议新几何|独立患者校准和用途差异；本批未实现新几何，不得由C1代替|
-|C3 score对象|同几何、F、预测器、数值安全标准|完整场/完整错误score、同F直接操作CRC|max/sum仅辅助；若F不同不能把q变小归于方法|
-|C4 实际用途|同目标/参照/测量支持与成本、风险语义|强预测器+最强C1/C2直接方法，对比完整N3|正确区域程序差异数、患者错误尾部、漏掉的重要区域；随后在第二强预测器重复|
+| C0 exact consistency | `L/A/m`, weights, `eta`, `F`, all patient scores | Independent primal QP/small exhaustive cases versus dual/reuse oracle | Same numerical semantics should agree; disagreement is an implementation issue, not utility gain. |
+| C1 same-geometry computation | C0 plus wall time per patient, CPU/thread/memory caps | Warm-start/cache generic QP with report search versus certificates/shared pruning | Bound gap, time to fixed gap, finite-budget `q` upper bound, reports and use; computational mechanism only. |
+| C2 geometry learning | Score, solver, training patients/labels/representation budget | Diagonal and low-rank-plus-positive-diagonal/shrinkage covariance versus proposed new geometry | Independent-patient calibration/use differences; no new geometry was implemented here and C1 cannot substitute. |
+| C3 score object | Geometry, `F`, predictor, numerical safety | Full-field/full-error score and same-`F` direct operation CRC | Max/sum are auxiliary; if `F` differs, a smaller `q` cannot be credited to method alone. |
+| C4 actual use | Target/reference/measurement support/cost and risk semantics | Strong predictor + strongest C1/C2 direct method versus full N3, then repeat with a second strong predictor | Correct regional program differences, patient error tail, important regions missed. |
 
-公平实现细节：计入矩阵构造、编译、certificate验证、校准与部署成本，分别报冷启动和多报告摊销；不能只报oracle调用数。基线可共享全局B和合法子问题结果。若候选得到精确有理验证，基线的primal/dual候选也可送同一个验证器。缓存key至少绑定患者/场、几何、query支持、margin、方向和阈值版本；半径冲突另绑定q或有效q范围。不得跨患者直接复用数值证书，也不得在q增加后继续使用只对旧小半径成立的冲突结论。
+Count matrix construction, compilation, certificate validation, calibration, and deployment in cost; report cold-start and amortized multi-report times. A baseline may share global `B` and valid subproblem results. If the candidate has exact rational validation, send baseline primal/dual proposals through the same validator. Cache keys must at least bind patient/field, geometry, query support, margin, direction, and threshold version; radius-specific conflicts also bind `q` or its valid range. Do not reuse a numerical certificate across patients, or a conflict proved at an old small radius after increasing `q`.
 
-## 3. 哪些是继承工具，哪里仍有可检验机会
+## Inherited tools and the remaining opportunity
 
-- [CVXPY官方Solver Features，Warm start](https://www.cvxpy.org/tutorial/solvers/index.html#warm-start)明确支持从已有解开始并复用矩阵分解。相关QP共享计算已经是成熟通用能力，不能单独命名为原创；文档示例的速度不是本机实测。
-- [OSQP官方求解器说明](https://osqp.org/docs/solver/index.html#infeasible-problems)同时给primal/dual residual、不可行证书和数值容差检查；polishing通过猜测活跃约束再解线性系统提高精度。本项目应把严格witness核验定位为安全实现契约，不能宣称通用QP没有证书。普通容差内“infeasible”仍不自动等于本项目严格发布证书。
-- query Gram、QP对偶、单调集合包含、证书缓存及branch-and-bound均是继承或直接代数；本次SCIP官方冲突页访问失败，未据此页声称已核对具体冲突算法。既有B08关于通用优化工具的判断不因这次失败升级。
+- [CVXPY Solver Features, warm start](https://www.cvxpy.org/tutorial/solvers/index.html#warm-start) explicitly supports starting from previous solutions and reusing factorization. Shared QP computation is mature generic capability, not standalone novelty. Documentation speed is not this machine's measurement.
+- [OSQP solver documentation](https://osqp.org/docs/solver/index.html#infeasible-problems) describes primal/dual residuals, infeasibility certificates, tolerance checks, and polishing through active-set guesses and a linear solve. Strict-witness validation is a safety contract; generic QP is not certificate-free. A tolerance-level “infeasible” message is not automatically this project's strict release certificate.
+- Query Gram, QP duality, monotone set containment, certificate caching, and branch-and-bound are inherited/direct algebra. The official SCIP conflicts page failed to load in this batch; this page cannot be cited as a checked account of a specific conflict algorithm. Earlier B08 generic-optimization conclusions were not strengthened by the failure.
 
-**可检验机会：** 真实空间报告族中，共享参照、重叠支持和程序关系是否造成大量重复攻击核心，使经过核验的少量证书覆盖许多报告，从而在相同时间内明显缩小校准上界及部署未决区？需要证明的是该任务结构带来的摊销收益及用途，而非把所有关系压进一个Gram的表示变化。
+**Falsifiable opportunity:** real spatial report families might have shared references, overlapping supports, and program relations that repeatedly reuse the same attack core. A small validated certificate set could then cover many reports, tighten calibration upper bounds, and reduce unresolved deployment decisions under equal time. Show task-structured amortized gain and use, not merely a new Gram representation.
 
-必要反证组包括：无共享参照/几乎无重叠、同边际但改变相关结构、query图高度稠密、近奇异几何、强局部异质性、校准坏报告极多、证书紧贴q。前两种人工构造检验计算解释，真实患者病例检验实际用途；模拟生成不能代替真实缺陷证据。若只在有利人工重复结构上少调几次oracle，不能升级为全片可扩展结论。
+Counterexamples to include are no shared reference/negligible overlap, matched marginals with changed correlation, a dense query graph, nearly singular geometry, strong local heterogeneity, many bad calibration reports, and certificates close to `q`. Synthetic cases check a computation explanation; real patients are needed for use. Fewer oracle calls only on favorable synthetic repetition do not establish whole-slide scalability.
 
-有限预算的成功判据先写为可测关系：在同几何和安全标准下，候选需以更少总资源达到同gap，或在固定资源下产生更紧合法界且增加正确可报告信息。效应幅度与运行预算需由真实输入规模及预定用途冻结，当前不任设“快两倍即成功”。若成熟通用solver加同等缓存完全吸收收益，C1的特定机制主张被否证；若最坏病例持续全拒绝，先定位数值/组合紧度，不能把求解未决写成生物不确定性。
+Before execution, success is relational: at equal geometry/safety, reach the same gap with fewer **total** resources, or within fixed resources produce tighter valid bounds and more correct reportable information. Effect threshold and budget must be fixed from real input size and intended use; no arbitrary “2× faster” rule is set now. If a mature solver with equal caching absorbs C1 gain, that mechanism fails. Persistent reject-all because of loose computation must be traced to numerical/combinatorial tightness, not called biological uncertainty.
 
-## 4. 最近科学先例的复核边界
+## Scientific neighbors reread only at their B08 depth
 
-沿用`innovation_n3_b08.md`、`innovation_root_b08.md`及`innovation_review_b08.md`的逐方法证据，本批只为机制复核已有原文缓存：
+This batch reused the item-level B08 evidence in `innovation_n3_b08.md`, `innovation_root_b08.md`, and `innovation_review_b08.md`, and revisited only necessary local caches:
 
-1. [STimage正式版](https://doi.org/10.1038/s41467-026-68487-0)，本地`work/b08_n3/stimage.xml` Sec25/Eq7：重读NB输出和ensemble全方差分解。其方差对象为gene/spot；这段不能单独识别跨query协方差。它仍是重要强预测器/原生UQ起点；本批未复现30模型训练或审完整版本差异。
-2. [iCRC v2](https://arxiv.org/html/2510.07750v2)，本地`work/b08_n3/icrc.txt` Thm3.4/Prop3.5/Assump3.6：重读固定lambda的期望保守性、高概率误差界及额外majorant consistency条件。固定点结果不授权看同一校准效用后选点；风险—用途曲线和决策校准已有先例。没有独立复核全部证明。
-3. RAC/AC-RAC、coherent/functional CP、TISSUE、UTOPIA、STFlow、S2-omics/SpatialFinder仍按B08原文深度登记；本批没有重读其全部正文，不新增论文族或宣称更新饱和。现有任务差异不自动证明新颖性。
+1. [Formal STimage](https://doi.org/10.1038/s41467-026-68487-0), `work/b08_n3/stimage.xml` Sec25/Eq7, for NB output and ensemble total-variance decomposition. It describes gene/spot variance; that section alone does not identify cross-query covariance. It is still a strong-predictor/native-UQ starting point. No 30-model training was reproduced or complete version delta audited.
+2. [iCRC v2](https://arxiv.org/html/2510.07750v2), `work/b08_n3/icrc.txt` Thm 3.4/Prop. 3.5/Assump. 3.6, for fixed-`lambda` expectation conservatism, high-probability error bound, and additional majorant-consistency condition. A fixed-point result does not allow choosing a point after inspecting utility on the same calibration data. Risk–utility curves and decision calibration have prior art. Full proofs were not independently checked.
+3. RAC/AC-RAC, coherent/functional CP, TISSUE, UTOPIA, STFlow, and S2-omics/SpatialFinder retained B08 reading depths; their full bodies were not reread here. No new study family or saturation claim follows. A task distinction alone is not novelty.
 
-## 5. 第一真实缺陷实验：最小依赖与当前不能运行的字段
+## First real defect study: dependencies and fields still blocking execution
 
-R0先回答：固定强H&E预测器后，预定区域程序查询的共同错误是否真实损害研究结论，且廉价收缩几何/直接CRC是否已足够。它不要求先重训全片生成器，也不以N1作为唯一预测器。
+R0 should ask whether shared errors on prespecified regional program queries actually harm a research conclusion after a fixed strong H&E predictor, and whether cheap shrinkage geometry/direct CRC already suffices. Retraining a full-slide generator or using N1 as the only predictor is unnecessary.
 
-|依赖|当前磁盘证据|运行前需要闭合|
+| Dependency | Disk evidence then | Must close before run |
 |---|---|---|
-|输入与身份|B07源表68片/23 patient标签；22患者3片、1患者2片；原RNA/图像未取得|accession→患者→组织块→切片、跨库重复、原文件hash与排除历史；标签计数不等于独立性认证|
-|最小资源|B07按每患者前两片的成本场景510,205,571 bytes含metadata；完整核心输入757,994,033 bytes；当前只有B1单片结构审计|科学纳排后精确清单、获取授权、许可、解压存储与读取计时；前两片仅成本场景，不能当已冻结纳排|
-|强预测器|Phikon候选权重345,579,424 bytes，许可/机构资格未闭合；无已审完整特征队列|选择可合法使用的强表达predictor/表示，固定版本和全部fit/pretraining lineage；编码器自身不等于表达预测器|
-|测量支持|原ST-Net metadata缺扫描尺度；HEST衍生尺度不能直接套原JPEG|原图/spot对应、物理支持/配准；区域聚合单位、count变换、程序权重与噪声敏感性|
-|患者角色|mean/geometry/calibration/evaluation必须患者隔离|每角色真实ID和全部学习步骤；若用外部冻结模型，外部来源/预训练重叠也核清|
-|校准人数|标准95%上侧split至少19名独立calibration才可能有限q|ST-Net23总标签若给19校准，其余三角色合计只剩4：不是数学不可能，但尚无充分训练/评价设计；不能把23当23校准或默改alpha|
-|query和风险|v0.3允许多程序/多参照/不等权；旧R0草案仍24等面积单程序|F生成器、候选query、方向、tau、eta、alpha、权重/面积语义、参照测量成本和H&E-only访问隔离|
-|计算与终点|`n3_run.json`仍draft且多字段null|predefined_endpoints、fit、patients_exchangeable、max_run_wall_seconds、protocol/manifest hashes、resource_authorization_evidence；不得运行时猜默认|
+| Identity/input | B07 source table: 68 slides/23 patient labels, 22 with three slides and one with two; original RNA/images not acquired. | Accession→patient→block→slide, interlibrary duplicates, original hashes/exclusion history. Label count is not independence certification. |
+| Minimal resources | B07 first-two-slides-per-patient cost scenario: 510,205,571 bytes including metadata; full core input 757,994,033 bytes; only B1 one-slide structural audit local. | Exact list after scientific eligibility, acquisition authorization, license, unpacked storage/read time. First-two is a cost scenario, not frozen inclusion. |
+| Strong predictor | Phikon candidate weights 345,579,424 bytes, license/institutional eligibility unresolved; no audited full feature cohort. | Choose legal strong expression predictor/representation; pin version, fit and pretraining lineage. An image encoder alone is not an expression predictor. |
+| Measurement support | Original ST-Net metadata lack scan scale; processed HEST scale cannot automatically be assigned to original JPEG. | Original image/spot linkage, physical support/registration; region aggregation units, count transform, program weights, noise sensitivity. |
+| Patient roles | Mean/geometry/calibration/evaluation must be patient-disjoint. | Actual IDs per role and every learned step; check external frozen model provenance/overlap too. |
+| Calibration count | Conventional 95% upper split quantile needs at least 19 independent calibration patients to be finite. | With 23 total labels and 19 calibration, only four remain for the other three roles. Not mathematically impossible, but adequacy of fit/evaluation is unknown. Never treat 23 as 23 calibration or silently change `alpha`. |
+| Query/risk | v0.3 permits multiple programs/references and unequal weights; older R0 draft still 24 equal-area atoms and one program. | `F` generator, query candidates, direction, `tau`, `eta`, `alpha`, area/weight semantics, reference measurement cost, H&E-only access boundary. |
+| Computation/endpoints | `n3_run.json` remained draft with null fields. | `predefined_endpoints`, fit, `patients_exchangeable`, `max_run_wall_seconds`, protocol/manifest hashes, `resource_authorization_evidence`; no guessed defaults at run time. |
 
-以上大小来自当前`outputs/B07_RESOURCES.md`和固定资源manifest，本批未重新访问下载服务；它们是已记录版本文件量，不是新可用性证明或解压/RAM预算。HER2ST 8患者不能满足同一95%标准校准必要条件；HER2ST/HEST同源不能增加独立K。与ST-Net合并也需先查重复及交换性，不能凭名称不同合并。
+Sizes came from then-current `outputs/B07_RESOURCES.md` and pinned resource manifest, not a fresh service check or unpacked/RAM budget. HER2ST's eight patients cannot meet that same 95% calibration requirement; HER2ST/HEST overlap cannot increase `K`. Combining with ST-Net needs duplicate/exchangeability checks rather than trusting names.
 
-**可推进的最小顺序：** 先取得有合法来源的固定强predictor与真实配准输入，在独立开发患者上做预定query的经验错误与协方差诊断，所有患者都保留并报失败病例；若独立K尚不足，可做不带有限CP声明的R0经验诊断。正式受控R1需要足够患者分配，或经审计的额外独立fit资料/冻结预测器来节省当前队列的fit患者，不能从测试结果选择方案。保持95%目标时先解决资源/设计，不以换90%来遮掩不足。
+Minimum sequence: obtain a legal fixed strong predictor and genuinely registered inputs; on independent development patients, diagnose empirical error/covariance for prespecified queries while retaining every patient and failed case. If `K` is insufficient, run R0 as an empirical defect diagnosis without finite-CP claim. Controlled R1 needs enough role-separated patients or audited extra independent fitting data/frozen predictor to spare current patients for calibration, fixed before test outcomes. Maintain 95% as specified until resource/design is solved rather than concealing the shortfall by switching to 90%.
 
-旧`protocols/n1_n3_pilot.md`标明自身B05未冻结且是期望FDP；`experiments/R0_R1_draft/n3_manifest.json`仍限制24等面积/单参照。它们不能直接执行B09的加权多query尾风险任务。主代理应在未来真实运行前更新唯一活动运行契约并保留旧记录；本代理不改这些共享文件。
+`protocols/n1_n3_pilot.md` labels itself a B05 unfrozen draft with expected FDP. `experiments/R0_R1_draft/n3_manifest.json` still limits 24 equal-area atoms/one reference. Neither can directly execute B09's weighted multi-query tail-risk task. The lead agent should update a single active run contract before future real execution while preserving old records; this reviewer did not change shared files.
 
-## 6. 本批执行和遗留
+## Original review operations and unknowns
 
-0关键词查询，4次原站读取操作：CVXPY一次成功；SCIP一次Internal Error；OSQP首次打开及定位重读各一次成功。计2个成功官方页面，不把定位重读算独立来源。日志见`search_b09_competition.jsonl`。无新增本地缓存（0 bytes）、无数据/权重/安装/训练/服务器；没有科学CPU运行或新研究族。本报告中的代数是解析核查，未另跑性能实验。
+Zero keyword queries and four original-site reads: CVXPY succeeded once; SCIP returned Internal Error; OSQP original and targeted reread succeeded. These are two successful official pages, with a targeted reread not counted as a new source (`search_b09_competition.jsonl`). No local cache bytes, raw data, weights, installation, training, server, scientific CPU run, or new paper family. The algebra above was checked analytically, not in a new performance run.
 
-尚未知：任务结构在真实患者的出现频率；同等缓存/验证下相对通用solver的速度和gap；新几何是否有独立科学收益；合法强预测器和足够独立患者；实际measurement支持、许可和完整运行预算。当前可继续原型与行为复核，不能启动或宣称完成真实R0/R1。
+Unknowns remained real-patient frequency of exploitable structure; time/gap against equally cached/verified generic solvers; independently useful new geometry; legal strong predictor and enough independent patients; measurement support, license, and a complete runtime budget. Prototype/behavior review could continue, but real R0/R1 could neither start nor be declared complete.
 
-## 7. 追加实现审查与行为复核（10:17–10:24Z，无新增网络）
+## Added implementation review and behavior verification, 10:17–10:24Z, no new network
 
-只读审查`src/n3_joint_field.py`及独立小例oracle，按追加授权独占新增`tests/test_n3_joint_field.py`，没有修改源码。发现一个会影响校准范围的实质契约漏洞：初版`PatientCalibration`仅保存design_id，丢失`CalibrationUpper.family_fingerprint`；19个来自空报告族的零score可得到q=0，部署若同design_id改成新增非空报告族，仍进入认证路径。此反例由静态调用链构造发现，未保存修前失败测试运行，不能写成修前实跑证据。
+The reviewer read `src/n3_joint_field.py` and an independent small-case oracle and, under the added assignment, exclusively added `tests/test_n3_joint_field.py` without changing source. A substantive calibration-scope hole was found: initial `PatientCalibration` stored only `design_id` and dropped `CalibrationUpper.family_fingerprint`. Nineteen zero scores from an empty report family could yield `q=0`; a deployment with the same design ID but newly nonempty family could enter certification. The counterexample came from static call-chain analysis, with **no saved pre-fix failing test run**, so it is not described as a pre-fix execution.
 
-主代理随后修订：当前有限原型固定同一个explicit报告bank，跨校准患者和部署均校验family fingerprint与query ID/顺序；保存fit患者，拒绝重复fit ID；部署显式要求patient_id并拒绝calibration/fit患者复用。新增回归实际验证了混F、空F扩张、query顺序、患者角色混用均被拒绝。按患者H&E生成不同F的通用规则尚未实现；该限制是当前接口边界，不是收窄最终科学目标。
+The lead agent then fixed the prototype to require one explicit report bank across calibration patients and deployment, validating family fingerprint and query ID/order; it retains fit patients, rejects duplicate fit IDs, and requires a deployment `patient_id` distinct from fit/calibration IDs. Added regressions actually rejected mixed `F`, expansion from empty `F`, query-order change, and role reuse. An H&E-generated patient-specific `F` rule was not yet implemented; the fixed-bank interface was a prototype boundary, not a narrowed final scientific aim.
 
-数值核查结论：dual下界从原始精确B/m重算；浮点QP仅提议乘子，近似Gram不进入最终witness校验。primal上界需对原始B逐约束精确满足；投影或未验证残差不发有限上界。V2谱容量用精确Gershgorin或对原矩阵的有理PSD检查；再按权重精确格点下取整，保留坏报告的严格超额语义。bank绑定完整system fingerprint和半径，几何或q变化会拒绝复用。这里支持 supplied finite inputs 的计算证书，不自动证明其等同真实拟合几何或连续上游模型。
+Numerical review found that dual lower bounds recompute from original exact `B/m`; floating QP only proposes multipliers, and approximate Gram is not used in final witness checks. Primal upper bounds require exact satisfaction of each original `B` constraint; projection or unverified residual never issues a finite upper bound. V2 spectral capacity uses exact Gershgorin or rational PSD check on the original matrix, followed by exact weighted-grid downward rounding that preserves strict excess of a bad report. Bank binds complete system fingerprint and radius, rejecting reuse after geometry or `q` changes. These certify supplied finite inputs, not that they are the correctly fitted real geometry or continuous upstream model.
 
-最终22项测试包括：field→query方向/阈值/二进制浮点映射，原B primal/dual界，低秩不可行、正/零/负margin与q平局，NaN/inf，空/越界报告，参照共享成本、未知support，篡改dual、改几何/半径，strict有理权重，限node校准UB≥独立exact T，18/19患者分位门槛，重复/未知/跨角色ID，混design/eta/F/query语义及部署扩大F。
+Final 22 tests covered field→query sign/threshold/binary-float mapping; original-`B` primal/dual bounds; low-rank infeasibility; positive/zero/negative margin and `q` ties; NaN/inf; empty/out-of-range reports; shared-reference cost and unknown support; tampered dual and changed geometry/radius; strict rational weights; node-limited calibration UB ≥ independent exact `T`; 18/19-patient quantile gate; duplicate/unknown/cross-role IDs; mixed design/`eta`/`F`/query semantics and expanded deployment `F`.
 
-三个预定否证夹具已独立运行：
-
-|人工夹具|半径/错误门槛|exact J|候选实际行为|解释|
+| Prespecified artificial fixture | Radius/error threshold | Exact `J` | Candidate behavior | Interpretation |
 |---|---|---|---|---|
-|B=I3、m=w=1，V1仅pair cuts|q=2，eta=2/3|3|undecided；pair攻击代价=2在发布边界不能形成严格冲突|V1不完备，不把安全未决当方法成功|
-|B=I6、m=w=1，V2|q=2，eta=1/3|3|误差权重UB=2，certified|V2修复该正交能量累计例；不是患者科学效果|
-|B=diag(2,1,1,1,1,1)、m=w=1，V2与全部63个非空subset提议|q=2，eta=1/3|9/4|误差权重UB=4，undecided|仍有明显松弛缺口；精确J>q并不保证候选证书可获得|
+| `B=I3`, `m=w=1`, V1 pair cuts only | `q=2, eta=2/3` | 3 | Undecided; pair attack cost 2 at release boundary is not a strict conflict. | V1 incomplete; safe indecision is not method success. |
+| `B=I6`, `m=w=1`, V2 | `q=2, eta=1/3` | 3 | Error-weight UB 2, certified. | V2 resolves this orthogonal energy-accumulation fixture, not patient efficacy. |
+| `B=diag(2,1,1,1,1,1)`, `m=w=1`, V2 with all 63 nonempty-subset proposals | `q=2, eta=1/3` | 9/4 | Error-weight UB 4, undecided. | Material relaxation gap remains; exact `J>q` does not ensure candidate certifies it. |
 
-首轮21项通过，随后新增query语义回归，第二轮22项通过；第二轮wall 1.369 s、process CPU 0.25 s；两轮累计process CPU **0.53125 s**，在划拨30 s内。命令：`python -c`调用`unittest.defaultTestLoader.discover('tests', pattern='test_n3_joint_field.py')`，OPENBLAS_NUM_THREADS/OMP_NUM_THREADS均设1。最终测试文件SHA-256：`f8d54dc8016aec19f83296602e7efee923645111786e997cb633166ad0a4ac19`。这是必要行为测试，未进行真实训练或规模速度比较；第二轮是新增回归后的相关重跑。
+First 21 tests passed, then a query-semantics regression was added and all 22 passed; second run wall time 1.369 s and process CPU 0.25 s; combined process CPU **0.53125 s** within 30 s. Command: `python -c` invoking `unittest.defaultTestLoader.discover('tests', pattern='test_n3_joint_field.py')` with `OPENBLAS_NUM_THREADS=OMP_NUM_THREADS=1`. Final test-file SHA-256: `f8d54dc8016aec19f83296602e7efee923645111786e997cb633166ad0a4ac19`. These were needed behavior tests, not real training or scale-speed comparisons; the second was a relevant rerun after the new regression.
 
-**仍需诚实保留的接口边界：** design_id是声明的冻结标识，现原型不能证明每个患者B/weights确由同一冻结模型/规则产生；真实adapter必须核geometry-model、程序/权重/阈值生成规则和训练lineage。ReportFamily按已声明support做成本并集，不能自行证明support包含query算子的全部实际测量来源及参照；`from_field`和物理support的来源链接仍待真实审计。字符串去重检查不能证明19个ID对应19名独立患者，也不验证上游图像是否含RNA派生输入。上述内容必须由来源manifest/adapter/真实运行前审计补齐，不能用本轮22测试替代。
+**Interface limits:** `design_id` declares a freeze but cannot prove every patient's `B/weights` came from the same frozen model/rule. A real adapter must audit geometry-model, program/weight/threshold rule, and training lineage. `ReportFamily` costs declared support unions but cannot verify that support includes every actual measurement/reference used by a query; `from_field` and physical-support provenance need real audit. String deduplication cannot prove 19 IDs are 19 independent people or that upstream images contain no RNA-derived input. Source manifests, adapters, and pre-run review must close these; 22 tests do not.

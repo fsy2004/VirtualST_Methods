@@ -1,53 +1,51 @@
-# B03：2025基准的前向引文筛查与谱系审计
+# B03: forward-citation screening and version lineage of the 2025 benchmark
 
-执行日：2026-09-18；输入为首版已保存的`work/metadata/API-EPMC-FWD.json`，seed为MED/39934114。逐条结果见`citation_screen_b03.jsonl`，访问及失败见`search_b03_citations.jsonl`。本批没有重新拉取前向列表，因而51是既有快照的记录数，不是截至今日完整引文数。
+**Executed 2026-09-18.** Input was the previously saved `work/metadata/API-EPMC-FWD.json`, seeded by `MED/39934114`. Item-level decisions are in `citation_screen_b03.jsonl`, and reads/failures in `search_b03_citations.jsonl`. The forward list was not fetched anew. Its 51 records describe that saved snapshot, not all citations as of today.
 
-## 实际范围与计数
+## Scope and counts
 
-保留全部51个source+ID及原题名：22条待全文纳入判断、25条背景/综述、2条摘要层面暂定范围外、1条不确定、1条seed本身。2条范围外分别为GWAS转化综述和以生物序列为输入的UNICORN；没有删除原队列判断。
+All 51 source-plus-ID pairs and original titles were retained: 22 awaiting a full-text inclusion decision, 25 background/reviews, two provisionally out of scope from abstracts, one uncertain, and one seed record. The provisional exclusions are a GWAS translation review and sequence-input UNICORN; original queue judgments were not deleted.
 
-- 前向索引含seed自身，原因未确定；扣除后是50个索引记录，不能写成51篇真实前向论文。
-- 发现3组列表内预印本—正式版关系：VRI、SpatialEx、视觉ST综述。按这3组关系归并后是47个暂定研究族组；其余族关系未完全审计，47不是最终独立证据数。
-- 47/51可经本批精确标识补齐后关联原队列，另4条仅有题名匹配；所有51条在原队列已有标识或题名线索。因此本批新增外部发现题名为0，但它显著提高了已有条目的读取深度和去重质量。
-- 7条可精确关联现有`studies.jsonl`。未登记不等于未发现；不能把新增人工登记数量当新增文献检索收益。
-- 6篇XML中核见seed参考文献，另1篇SpatialEx期刊预览的参考表确认，共7条原记录的引用关系已确认。DeepPathway正式版也核见seed，但51列表含的是旧预印本，故另记1条后续版本确认，不能替代旧版引用核实。
-- 完成14次直接读取、0条关键词查询；7篇全文XML取得并局部审读，另有摘要/版本/参考表阅读。EPS正文网页不可访问，源XML HTTP429；SpatialEx Methods为订阅内容，未取得。没有运行第三方代码或下载数据、权重。
+- The forward index contains the seed itself for an unresolved reason. Removing it leaves 50 indexed records, not 51 genuine forward-citing papers.
+- Three preprint–publication pairs were identified within the list: VRI, SpatialEx, and a visual-ST review. Grouping these yields 47 provisional family groups; other relationships were not fully audited, so 47 is not a final independent-evidence count.
+- After exact-identifier enrichment, 47/51 linked to the existing queue precisely and four by title only. All 51 had an identifier or title lead in that queue. Thus this batch added zero externally discovered titles, while increasing reading depth and deduplication quality.
+- Seven items precisely linked to `studies.jsonl`. Absence from that registry does not imply absence from search; manual registration count is not literature-search yield.
+- Six full-text XML sources were checked for the seed in their references, and one SpatialEx journal reference list confirmed it: seven original-list citation relations. DeepPathway's later formal version also cited the seed, but the 51-list item is the older preprint; the newer citation is an additional version confirmation, not proof for the earlier version.
+- Fourteen direct reads and zero keyword queries were used. Seven full-text XMLs were obtained and read locally in part, alongside abstracts, versions, and reference lists. EPS full text was inaccessible (source XML HTTP 429), and SpatialEx Methods were paywalled. No third-party code, data, or weights were run or downloaded.
 
-## 版本关系及日期
+## Version relationships
 
-| 研究族 | 列表中的记录/标识 | 可支持关系与限制 |
+| Family | List record and identifier | Supported linkage and boundary |
 |---|---|---|
-| VRI | MED/40803647：10.1016/j.modpat.2025.100866；PPR1008124：10.1101/2025.04.22.25326170 | PubMed正式版Update of包含旧DOI；PPR连接另注明title-first-author匹配。主要摘要数值一致，尚未比较全部结果/补充材料。 |
-| SpatialEx | MED/41407925：10.1038/s41592-025-02926-6；PPR984010：10.1101/2025.02.23.639721 | Europe PMC双向CrossRef preprint关系；原站在线日期2025-12-17，卷期为2026。不能仅按pubYear说首次公开于2026。 |
-| 视觉ST综述 | MED/42184118：10.1093/bib/bbag255；PPR1102267：10.1101/2025.10.13.682148 | 正式版PubMed Update of给出精确旧DOI和MED/41280008；题名变化保留。 |
-| DeepPathway | 列表PPR1056189：10.1101/2025.07.21.665956；后续MED/42647188：10.1093/bioinformatics/btag643 | 双向索引title-first-author连接，正式版首发2026-08-26，原队列已有META0005。正式版摘要扩为多癌数据；完整版本变更未比较，不双算独立方法。 |
+| VRI | `MED/40803647`, `10.1016/j.modpat.2025.100866`; `PPR1008124`, `10.1101/2025.04.22.25326170` | PubMed's formal-version “Update of” includes the old DOI; the PPR also gives a title/first-author match. Major abstract numbers agree, but full results and supplements have not been compared. |
+| SpatialEx | `MED/41407925`, `10.1038/s41592-025-02926-6`; `PPR984010`, `10.1101/2025.02.23.639721` | Europe PMC gives reciprocal preprint CrossRef relationships. Original-site online date is 2025-12-17, with a 2026 volume/issue; `pubYear` alone cannot set first-public date to 2026. |
+| Visual-ST review | `MED/42184118`, `10.1093/bib/bbag255`; `PPR1102267`, `10.1101/2025.10.13.682148` | PubMed “Update of” gives the exact older DOI and `MED/41280008`; retain the title change. |
+| DeepPathway | List `PPR1056189`, `10.1101/2025.07.21.665956`; later `MED/42647188`, `10.1093/bioinformatics/btag643` | Reciprocal index title/first-author linkage; formal first publication 2026-08-26, already in the queue as `META0005`. Its abstract expands to multiple cancer datasets. Full version changes remain unchecked; do not double-count methods. |
 
-其余provider链接逐条保留在JSONL，尤其CPS、MISO、STimage、GHIST、Path2Omics、SpatialFinder；未读取连接目标的条目只作为后续线索。相同“MISO”缩写不足以合并：本批Schmauch等的H&E预测MISO（10.1038/s41467-025-66691-y）不同于SpatialEx参考表中的Coleman等空间多组学整合MISO。
+Other provider links remain itemized in JSONL, especially CPS, MISO, STimage, GHIST, Path2Omics, and SpatialFinder; unread targets are leads only. The shared acronym “MISO” does not justify merging Schmauch et al.'s H&E predictor (`10.1038/s41467-025-66691-y`) with Coleman et al.'s spatial multi-omics integration MISO in SpatialEx's references.
 
-## 优先正文审计：信息边界与反证
+## Priority full-text audit: information boundaries and counterevidence
 
-以下均为作者报告或原文所述流程；没有本项目独立性能复现。XML是正文来源，不代表补充资料或完整实现已审计。
+These are author reports or procedures described in the original text, not independent performance replications. XML is a main-text source, not proof that supplements or full implementation were audited.
 
-| 方法/原文锚点 | 本批确认 | 比较所需边界/未知 |
+| Method and source anchor | Confirmed in this batch | Boundary or unknown for comparison |
 |---|---|---|
-| [DFCE-KanT](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13499228/fullTextXML)，§2.1、§2.2.3、§3.1、§3.3；seed ref `btag502-B43` | H&E—表达/坐标对比学习，推理从已知表达库KNN检索；HER2+作者用32片/7患者，cSCC12片/4患者，LOOCV留一切片。§3.3另按新方法选出的top10基因比较可视化。 | 同患者多片LOOCV不能支持患者完全独立；§2.1每片HVG与训练片表达率过滤分别报告，需代码确认最终面板。K选择、检索库边界和预训练污染未核。top10子分析不能替代全预定面板结论。 |
-| [CPS](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13340176/fullTextXML)，§2.2–2.6、§3.1、结论；seed ref `btag218-B11` | ST表达/邻接训练教师，蒸馏到坐标学生，估计补全、去噪及连续重建；结论明确不依赖辅助组织图像。 | 不能作为同信息预算的H&E-only新患者预测基线。超分辨的空间平滑指标及H&E视觉符合不等于独立分子金标准；遮蔽细则在未读补充资料。 |
-| [HiST](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12955878/fullTextXML)，`advs73517-sec-0050`、`sec-0140`、`sec-0210`；seed ref `advs73517-bib-0028` | 目标基因Moran's I在每癌种所有样本计算，并按跨样本中位数选择；结果用样本LOOCV。另明确有BRCA训练→HER2跨队列例，不能说完全没有外部验证。 | 全样本目标选择是原文流程；它对泛化估计的数值影响未测。LOOCV的源患者映射、源码实现、附录表未审。TCGA生存任务与spot表达任务的证据单位不同。 |
-| [MISO—Schmauch等](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12748640/fullTextXML)，Methods `Sec12`、`Sec15`、`Sec17`、`Sec19`、`Sec28`；seed `CR40` | PETACC8训练48位不同患者，另24样本在开发后取得；作者有HEST跨域和HER2ST匹配原基准划分。噪声模型给出Poisson混合下相关上界；H0-mini预训练来源含TCGA。 | MOSAIC Methods写348样本/328患者，Discussion笼统说不同患者，不能用348当独立患者。MOSAIC五折是否患者分组待代码；跨平台/患者污染未审。TCGA下游应用与编码器预训练可能重合，不能写全无重叠。 |
-| [BiSCALE](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13159098/fullTextXML)，§4.1、4.2.1、4.4；seed `advs74561-bib-0025` | 同时使用bulk与spot监督；作者写患者级五折、训练内部10%验证及额外保留HTAN样本。基因按图像特征—表达相关性联合排序选1000。 | Methods的选择段未明说每内层训练边界重拟合，不能据此断言真实泄漏；应核代码。监督和预训练资源须配平，bulk外部CPTAC不能当独立spot外部队列。 |
-| [DeepPathway正式版](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13585171/fullTextXML)，§2.3–2.5、§3.2、§3.4；seed `btag643-B41` | 直接预测UCell通路分数；大前列腺数据两患者，分别比较混合切片与患者留出；有不同研究来源的ST示例。GBM的相邻切片PIMO染色构成特定缺氧用途的正交参照。 | 两患者不能支持广泛人群推断。UCell Rmax按全部样本spot取中位数的流程需划分审计；通路不是基因表达等价目标。正文PIMO主要为视觉符合，未读补充图不能宣称盲法量化已完成。 |
+| [DFCE-KanT](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13499228/fullTextXML), §§2.1, 2.2.3, 3.1, 3.3, seed ref `btag502-B43` | Contrastive H&E–expression/coordinate learning; inference retrieves KNNs from a known-expression library. Authors used 32 HER2+ slides/7 patients and 12 cSCC slides/4 patients, with leave-one-slide-out CV. §3.3 additionally visualizes the new method's chosen top 10 genes. | Multiple slides per patient make slide LOOCV insufficient for strict patient independence. Per-slide HVG and training-slide expression-rate filters in §2.1 need code tracing to establish the final panel. K, library boundary, and pretraining overlap are unchecked. A selected top-10 visualization cannot replace a prespecified full-panel conclusion. |
+| [CPS](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13340176/fullTextXML), §§2.2–2.6, 3.1, conclusion, seed ref `btag218-B11` | A teacher learns from ST expression/adjacency and distills to a coordinate student for completion, denoising, and continuous reconstruction. Its conclusion explicitly says no auxiliary histology is required. | It is not an equal-information H&E-only new-patient predictor baseline. Spatial-smoothing metrics and visual H&E agreement in super-resolution are not an independent molecular gold standard. Masking details were in unread supplements. |
+| [HiST](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12955878/fullTextXML), `advs73517-sec-0050`, `sec-0140`, `sec-0210`, seed ref `advs73517-bib-0028` | Target-gene Moran's I was computed over all samples within each cancer and selected by cross-sample median; results used sample LOOCV. A BRCA-training→HER2 cross-cohort example exists, contrary to “no external test.” | The all-sample target rule is text-supported; its numerical effect on generalization was not measured. Source patient mapping, code, and appendix tables were not audited. TCGA survival and spot-expression tasks have different evidence units. |
+| [MISO, Schmauch et al.](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12748640/fullTextXML), Methods `Sec12`, `Sec15`, `Sec17`, `Sec19`, `Sec28`, seed `CR40` | PETACC8 trained on 48 distinct patients; 24 additional samples were acquired after development. Authors include HEST cross-domain evaluation and HER2ST matching the original benchmark split. Their Poisson-mixture noise model gives a correlation ceiling; H0-mini pretraining sources include TCGA. | MOSAIC Methods state 348 samples/328 patients, while Discussion broadly describes different patients; 348 is not an independent-patient count. Patient grouping in MOSAIC five-fold CV needs code review. Cross-platform/patient contamination is unaudited. TCGA downstream data may overlap encoder pretraining, so zero overlap cannot be claimed. |
+| [BiSCALE](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13159098/fullTextXML), §§4.1, 4.2.1, 4.4, seed `advs74561-bib-0025` | Uses both bulk and spot supervision. Authors describe patient-level five folds, an inner 10% validation allocation, and additional held-out HTAN samples. A joint ranking by image-feature/expression correlation selects 1,000 genes. | Methods do not state that selection is refitted within every inner training boundary. Code is needed; leakage is not established. Match supervision and pretraining resources. External CPTAC bulk is not an independent spot cohort. |
+| [formal DeepPathway](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13585171/fullTextXML), §§2.3–2.5, 3.2, 3.4, seed `btag643-B41` | Predicts UCell pathway scores directly. A large prostate dataset has two patients, and authors compare mixed-slide and held-out-patient settings; ST examples also span different study sources. Adjacent-section PIMO staining in GBM provides an orthogonal reference for a specific hypoxia use. | Two patients cannot support broad population inference. The described UCell `Rmax` as the median across all sample spots needs split audit; pathways are not equivalent to gene-expression targets. Main-text PIMO is largely visual agreement; unread supplemental figures prevent a claim of blinded quantification. |
 
-MISO的`Rmax=sqrt(1-mean/variance)`来自条件Poisson计数模型和能访问潜在强度的oracle；原文承认强度可含技术效应。它不是“图像包含多少生物信息”的无条件上界，也不能把高Rmax等同于形态可辨识。抽样估计、过度离散和技术混杂需另审。EPS摘要则直接以图像—表达互信息定义可预测分数；其[官方版本接口](https://api.biorxiv.org/details/biorxiv/10.1101/2025.11.04.686651)返回2025-11-05 v1，正文未取得。二者使“预测难度/信息上限尚无人处理”成为不受支持的表述，但不自动淘汰改善这些问题的候选。
+MISO's `Rmax=sqrt(1-mean/variance)` follows a conditional Poisson-count model and an oracle able to access latent intensity; the text acknowledges that intensity can contain technical effects. It is not an unconditional ceiling on biological information in images, nor does a high `Rmax` imply morphology identifies the signal. Sampling estimation, overdispersion, and technical confounding need separate review. The EPS abstract instead defines a predictability score through image–expression mutual information; its [official version API](https://api.biorxiv.org/details/biorxiv/10.1101/2025.11.04.686651) returned v1 on 2025-11-05, but the full text was unavailable. Together, they refute a blanket statement that nobody has studied predictability or information ceilings; they do not preclude a better solution.
 
-[SpatialEx期刊页](https://www.nature.com/articles/s41592-025-02926-6)支持单细胞表达预测和跨切片多组学整合的对象区别，并可确认参考文献34指向seed；Methods不可访问。这里没有把摘要的百万细胞规模换算成独立患者证据。
+The [SpatialEx journal page](https://www.nature.com/articles/s41592-025-02926-6) distinguishes cell-level expression prediction from cross-section multi-omics integration and identifies reference 34 as the seed. Its Methods were inaccessible. The abstract's million-cell scale is not converted into independent-patient evidence here.
 
-## 对当前计划的影响
+## Implications for the plan
 
-1. 保留预测、参考驱动重建、坐标补全、跨尺度表达、通路/组成签名及蛋白预测的分别比较。CPS、Image2Count、SpatialEx等可提供思想，但不是同一部署输入下可直接排序的竞品。
-2. 泛化/目标选择仍值得做真实数据诊断；同时必须保留MISO、BiSCALE、HiST、DeepPathway已报告的患者或外部验证反证，不能笼统称全领域没有这些设计。
-3. 组成/状态、信息限度与噪声分解候选须比较EPS、MISO噪声界、通路目标和现有独立用途证据；没有形成获胜主线，也没有证明新方法贡献。
-4. 本批闭合的是单个seed的既有列表初筛与局部原文核对。其余43个非seed记录的原版本引用尚未逐项确认（其中DeepPathway后续版已确认）；其他seed的前向和各关键节点后向追踪仍未完成。零新题名来自复用旧列表，不是检索饱和证据。
+1. Keep prediction, reference-driven reconstruction, coordinate completion, cross-resolution expression, pathway/composition signatures, and protein prediction as distinct comparisons. CPS, Image2Count, and SpatialEx may supply ideas but cannot be ranked as equal-input competitors without task alignment.
+2. Generalization and target selection merit real-data diagnostics. At the same time, preserve patient or external validation already reported by MISO, BiSCALE, HiST, and DeepPathway; a field-wide “none exists” claim would be false.
+3. Composition/state, information-limit, and noise-decomposition candidates must face EPS, MISO's noise bound, pathway targets, and existing independent-use evidence. No mainline winner or novel contribution follows.
+4. This batch screened a pre-existing list for one seed and checked partial full text. Citation relations for the original versions of the other 43 nonseed records remain unconfirmed item by item (DeepPathway's later version was confirmed). Other seeds' forward and key-node backward tracing remain open. Zero new titles from a reused list is not search saturation.
 
-## 保留与复核
-
-原51条原题名、source+ID和快照SHA-256绑定保留；每项补充DOI、精确ID/仅题名的两类关联、出处日期、provider谱系关系及原版本引用状态。原文响应仅在`work/b03_citations/`，不入Git；审计锚点与逐条记录可入Git。没有改写原`screening_queue.jsonl`或`studies.jsonl`。
+The original 51 titles, source-plus-ID pairs, and snapshot SHA-256 remain bound. Each item gained DOI, exact-identifier versus title-only match, source date, provider lineage, and original-version citation status as appropriate. Raw responses remain in `work/b03_citations/`, outside Git; anchors and item records may enter Git. Neither `screening_queue.jsonl` nor `studies.jsonl` was rewritten.

@@ -6,6 +6,8 @@ import json
 from pathlib import Path
 import re
 from build_registry import validate_screen_binding
+from evidence_provenance import (resolve_historical_source, verify_recorded_file,
+                                 verify_english_rewrite_sources)
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -13,11 +15,16 @@ ROOT = Path(__file__).resolve().parents[1]
 def main():
     errors, checks = [], {}
     prompt_manifest = json.loads((ROOT / "manifests/research_prompt.json").read_text(encoding="utf-8"))
-    prompt_bytes = (ROOT / prompt_manifest["file"]).read_bytes()
-    if (hashlib.sha256(prompt_bytes).hexdigest() != prompt_manifest["sha256"]
-            or len(prompt_bytes) != prompt_manifest["bytes"]
-            or len(prompt_bytes.decode("utf-8")) != prompt_manifest["characters"]):
-        errors.append("Original user research prompt differs from recorded source")
+    try:
+        if prompt_manifest["schema_version"] >= 2:
+            verify_recorded_file(ROOT, prompt_manifest["original_source"])
+            verify_recorded_file(ROOT, prompt_manifest["active_english"])
+            checks["active_english_research_prompt_hash_checked"] = True
+            checks["english_rewrite_original_snapshots_checked"] = verify_english_rewrite_sources(ROOT)
+        else:
+            verify_recorded_file(ROOT, prompt_manifest)
+    except (OSError, ValueError, KeyError) as exc:
+        errors.append("Research mandate provenance: " + str(exc))
     checks["original_research_prompt_hash_checked"] = True
     manifest = json.loads((ROOT / "manifests/legacy_freeze.json").read_text(encoding="utf-8-sig"))
     old_root = Path(manifest["source_root"])
@@ -94,8 +101,12 @@ def main():
         run = json.loads((receipts / "run_receipt.json").read_text(encoding="utf-8"))
         if result["manifest_sha256"] != hashlib.sha256(acquisition_path.read_bytes()).hexdigest():
             errors.append("G0 acquisition manifest changed after run")
-        if run["protocol_sha256"] != hashlib.sha256((receipts / "registered_protocol.md").read_bytes()).hexdigest():
-            errors.append("G0 registered protocol snapshot mismatch")
+        try:
+            historical_protocol = resolve_historical_source(ROOT,
+                "experiments/B03_G0_B1/registered_protocol.md", run["protocol_sha256"])
+            checks["g0_executed_protocol_source"] = historical_protocol.relative_to(ROOT).as_posix()
+        except (OSError, ValueError, KeyError) as exc:
+            errors.append("G0 registered protocol snapshot mismatch: " + str(exc))
         if run["code_sha256"] != hashlib.sha256((ROOT / "src/audit_data_contract.py").read_bytes()).hexdigest():
             errors.append("G0 executed code differs; preserve source snapshot before further changes")
         for item in acquisition["files"]:

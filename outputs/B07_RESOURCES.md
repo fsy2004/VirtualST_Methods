@@ -1,51 +1,51 @@
-# B07：最小实施资源与仍需闭合的条件
+# B07 minimal implementation resources and unresolved gates
 
-2026-09-19；D022。本轮仅读取官方 metadata/许可，未取得表达矩阵、组织图像或权重，未接受条款、安装或启动服务器。完整文件名、bytes、源声明 SHA256、患者—切片—组件映射见 `manifests/resources_b07.json`；逐请求记录见 `literature/search_b07_resources.jsonl`。
+> Historical English reconstruction of the 2026-09-19 D022 audit. Only official metadata and license material were read in this batch; no expression matrix, tissue image, or weights were obtained, no terms were accepted, and no server or installation started.
 
-## 已闭合的具体缺口
+Exact filenames, bytes, source-declared SHA-256, and patient–section–component mapping are in manifests/resources_b07.json. literature/search_b07_resources.jsonl records each request.
 
-[ST-Net 对应 Mendeley v5 原站](https://data.mendeley.com/datasets/29ntw7sh4r/5)的 [官方 file-list API](https://data.mendeley.com/public-api/datasets/29ntw7sh4r/files?folder_id=root&version=5)返回 **273 个文件、758,214,615 bytes**。其中包含68切片各4组件与一份 metadata.csv。API为所有文件给出大小、内容 SHA256、文件/内容 ID；原始文件未取得，这些 hash 仍是源声明。
+## Source inventory closed at metadata level
 
-本轮读取 metadata.csv **7,857 bytes**，本地 SHA256 `997ba1b948fdff8529442a0c28f1f0a02cdb74c92b5bb3d21c4910244bb63e56` 与 API 一致。原表为 **68切片/23患者**；22患者3片，BC23901为2片，与原站早期移除坏数据23901_C1的历史一致。每行4个文件引用全部在源清单内。HEST同源68条的 patient/subseries 可逐项对应，不能再算另一套独立数据。
+The [ST-Net Mendeley v5 source](https://data.mendeley.com/datasets/29ntw7sh4r/5) [official file-list API](https://data.mendeley.com/public-api/datasets/29ntw7sh4r/files?folder_id=root&version=5) returned 273 files totaling 758,214,615 bytes, comprising four components per each of 68 sections plus metadata.csv. It supplied size, content SHA-256, and file/content IDs for every file. These remain source assertions because original files were not acquired.
 
-**接口关键纠错：源表 `spot_coordinates` 指向 `spots_BT*.csv.gz`，而 `*_Coords.tsv.gz` 是 `tumor_annotation`。** 不能根据“Coords”文件名将肿瘤标注当成 spot 坐标，也不能让这些标注悄悄进入 H&E-only 部署特征。
+The 7,857-byte metadata.csv was read and its local SHA-256, 997ba1b948fdff8529442a0c28f1f0a02cdb74c92b5bb3d21c4910244bb63e56, matched the API. It listed 68 sections from 23 patients: 22 with three sections and BC23901 with two, consistent with prior removal of poor-quality 23901_C1. All four file references on every row appeared in the source list. HEST's 68 matching patient/subseries records were the same source, not another independent dataset.
 
-## 可审查成本场景
+A consequential interface correction: source column spot_coordinates points to spots_BT*.csv.gz; *_Coords.tsv.gz is tumor_annotation. A filename containing "Coords" must not be treated as spot locations or secretly fed as H&E-only features.
 
-|材料|范围与确切传输量|服务的实验|当前状态与位置|
+## Exact transfer-size scenarios, not selected cohorts
+
+| Material | Scope and bytes | Intended use | Then-current status |
 |---|---|---|---|
-|ST-Net v5 全部核心输入|68片/23患者，counts+H&E+spot coordinates **757,994,033 bytes**；另 metadata 7,857 bytes|完整多片开发资料；患者切分后N1关系比较和N3患者episode构建|原文件未取得；拟 `data/STNet/mendeley_v5/`|
-|ST-Net 每患者两片成本场景|按replicate字母序前两片，46片/23患者，3组件 **510,197,714 bytes**；含metadata **510,205,571 bytes**|多患者多片较小起步，保留同患者其他片诊断所需结构|只是metadata成本场景，不是科学纳排或最终split；选片仍须按用途冻结|
-|HER2ST 既有较小替代|A1/A2至H1/H2，16片/8患者，48组件 **167,986,171 bytes**；已有B1三组件 **5,518,772 bytes**，需新增 **162,467,399 bytes**|较低成本N1多片开发与管线可行性|来源commit `85df7411b987a7dec3feff9718b869a7a82091ec`；拟继续其已登记目录；较大获取未授权，GitHub组件再分发许可未知|
-|Phikon v1 一份权重|固定revision `057cc0295895c2df3dd7681a89680da6015cbefe`，model.safetensors **345,579,424 bytes**|两机制配平的候选强病理表示|已登记目标目录不存在，未下载；另一个bin格式不必重复取。大小来自本日B05官方API快照|
-|Phikon预训练坐标归档|**134,874,238 bytes**，独立于权重|预训练患者/切片重叠审计的候选材料|未取得；不能因同为乳腺或不同数据集名就宣称无污染|
+| ST-Net v5 all core inputs | 68 sections/23 patients, counts+H&E+spot coordinates 757,994,033 bytes, plus 7,857-byte metadata. | Full multi-section development for grouped N1 relations and N3 episodes. | Raw files absent; proposed data/STNet/mendeley_v5/. |
+| ST-Net first two sections per patient | Alphabetically first two replicates, 46 sections/23 patients, three components 510,197,714 bytes; including metadata 510,205,571 bytes. | Smaller multi-patient, multi-section scenario for a same-patient information diagnostic. | Metadata-based cost scenario only, not scientific inclusion or final split; freeze section choice by purpose first. |
+| Existing smaller HER2ST option | A1/A2 through H1/H2, 16 sections/eight patients, 48 components 167,986,171 bytes; B1's three components 5,518,772 bytes already local; incremental 162,467,399 bytes. | Cheaper N1 multi-section development and pipeline feasibility. | Source commit 85df7411b987a7dec3feff9718b869a7a82091ec; continuation in registered location proposed. Larger acquisition not authorized, GitHub-component redistribution license unknown. |
+| Phikon v1 one weight | Fixed revision 057cc0295895c2df3dd7681a89680da6015cbefe, model.safetensors 345,579,424 bytes. | Candidate strong pathology representation shared fairly by routes. | Target directory absent; no download. A second bin format need not be duplicated. Size came from B05 official API snapshot. |
+| Phikon pretraining coordinate archive | 134,874,238 bytes, separate from weights. | Potential patient/section pretraining overlap audit. | Not acquired; disease or dataset naming alone cannot prove no overlap. |
 
-ST-Net原站已读许可为CC BY 4.0；保留归属及版本。HER2ST同8患者的HEST再发布不能补独立样本。以上数字是下载文件量，不是解压后存储、embedding大小、RAM或服务器运行费；后者尚无真实文件/运行，不编数字。没有确认到可直接取得、带患者与预训练来源证明的小型官方预计算 embedding。
+ST-Net source license was CC BY 4.0, requiring attribution and version. HEST republication of the same eight HER2ST patients does not add independent patients. Byte numbers are transfer sizes, not decompressed storage, embeddings, RAM, or server cost; real files/runs were unavailable for those estimates. No small official precomputed embedding with verified patient and pretraining provenance was identified as directly obtainable.
 
-## 物理支持与测量边界
+## Physical scale and measurement
 
-ST-Net原metadata只有类型、患者、replicate和4组件名，没有扫描尺度字段。既有HEST记录为spot直径100 μm、中心间距200 μm，estimated mpp范围 **0.6711664349890365–0.7033720742830405 μm/px**，68条均无embedded mpp。这些参数属于衍生图像记录，尚未证明与待取得原JPEG的尺寸、方向、裁切和坐标变换相同。
+Original ST-Net metadata gave tissue type, patient, replicate, and four component names, but no scanning scale. Existing HEST derivative metadata recorded spot diameter 100 μm, center pitch 200 μm, and estimated mpp 0.6711664349890365–0.7033720742830405 μm/px; none of 68 records had embedded mpp. Those are derivative-image parameters, not yet proven to match original JPEG dimensions, orientation, cropping, and coordinate transform.
 
-可执行的闭合路径是核原图尺寸/方向与 spot linkage，取得原标尺，或在来源支持200 μm格距时用坐标格点拟合像素尺度并报告残差、估计状态及尺度敏感性。不能把224像素固定patch直接解释为同一个物理范围，也不应把暂缺扫描器元数据误写成永远无法估尺度。HER2ST的物理支持与配准仍需同样审计。ST实测count是匹配支持的含噪参照，不是均值double-log contrast的无误差真值。
+A route to closure is to inspect original dimensions and orientation against spot linkage, obtain original scale, or fit pixel pitch to the 200 μm grid where source evidence supports it, reporting residuals, estimated status, and scale sensitivity. A fixed 224-pixel patch cannot be declared one constant physical field. Missing scanner metadata is not proof scale can never be estimated. HER2ST needs its own physical-support and registration audit. Measured ST counts remain a noisy matched-support reference, not an error-free mean double-log-contrast truth.
 
-## Phikon尚缺的授权信息
+## Phikon license and authorization still unknown
 
-本轮将模型卡链接的许可固定到 [LICENSE.txt commit 371d1dc](https://raw.githubusercontent.com/owkin/HistoSSLscaling/371d1dc40fe8016be2d2dce81d1aba2da72298cd/LICENSE.txt)，bytes/hash与B05缓存完全一致。其开头及Section 1/2/3把非营利实体、非商业研究、接受条款的代表权限以及衍生物/结果下游用途列入条件；公开、ungated或“科研目的”本身不能证明资格。
+The model card's license was pinned to [LICENSE.txt at commit 371d1dc](https://raw.githubusercontent.com/owkin/HistoSSLscaling/371d1dc40fe8016be2d2dce81d1aba2da72298cd/LICENSE.txt), matching B05 cached bytes and hash. Its opening and Sections 1–3 included nonprofit entity, noncommercial research, representative authority to accept, and downstream conditions on derivatives/results. Ungated public availability or a general research purpose did not establish eligibility.
 
-真正需要核对的是：使用主体的法律实体及营利属性；谁可代表该实体接受条款；是否含委托研究、商业资助/向营利实体转移结果的安排；embeddings、训练衍生物和结果计划怎样分享及其下游条件，若有专利/商业计划也需相应核对。当前没有这些事实，故保持授权未知，不代接受条款。本轮没有要求用户逐项回应，先给出这一集中清单。
+Unresolved facts were the legal entity and profit status using the weights, who could accept on its behalf, any commissioned research, commercial sponsor, or transfer of results to a for-profit entity, and planned sharing and downstream terms for embeddings, trained derivatives, and results, including patent or commercial plans where relevant. No one accepted terms for the user. The audit recorded these together rather than asking piecemeal questions.
 
-如果已有合法取得且来源清楚的强病理表示，可作为替代再核来源/输入规范；否则另审适合的明确许可编码器。手工图像描述符可验证adapter行为，但不能替代强表示后宣称N1缺陷成立或不存在。
+A legally obtained, provenance-clear strong pathology representation could be reviewed as an alternative, or an encoder with suitable clear license considered. Handcrafted descriptors can test an adapter but cannot establish presence or absence of the N1 defect under a strong representation.
 
-## 对N1/N3能支持什么
+## Consequences for N1 and N3
 
-- N1：ST-Net来源表已具备多患者多片映射及逐文件成本，足以准备真实适配和患者分组计划。尚不证明组织块独立、预训练不重叠、计数模型正确或关系缺陷存在。须按R0用途先选条件分布/均值关系对象，不能依赖有利指标临时选择。
-- N3：有限 corrected split-conformal q 的必要条件为 `ceil((K+1)(1-alpha))<=K`；alpha=0.10需K≥9，alpha=0.05需K≥19。这只避免必然q=∞，不保证非空或有用报告。HER2ST全部只有8患者，即使全给calibration也不满足前者，真实训练/校准分开后更少。ST-Net的23个source patient标签在数量上可分出9名校准及训练/评价患者，实际角色、交换性和效用仍须冻结/核查，23不能直接写成23名校准患者。
-- 本轮没有跨库独立性认证，不能未经来源核查把HER2ST与ST-Net直接相加为新独立队列，也没有选择最终确认资料。源metadata和文件清单不是科学结果。
+For N1, ST-Net source metadata now supported preparation of multi-patient/multi-section mapping and file costs. It did not prove block independence, pretraining nonoverlap, a correct count model, or a relation defect. R0 had to choose whether the target was a conditional distribution or mean relation before seeing favorable metrics.
 
-本轮只复查已登记的项目data/encoder目录：ST-Net和Phikon目标不存在；B1三文件在原位，大小与重新计算SHA256保留manifest。没有全盘或隐私目录扫描。
+For N3, a finite corrected split-conformal q requires ceil((K+1)(1−alpha))≤K. At alpha=.10 it needs K≥9; at .05, K≥19. These are necessary only to avoid q=∞, not to ensure nonempty useful reports. All eight HER2ST patients would fail the former even if allocated entirely to calibration; role separation leaves fewer. ST-Net's 23 source-patient labels could numerically allocate nine calibration patients plus training/evaluation, but actual roles, exchangeability, and utility remained to freeze and audit. Twenty-three total patients cannot be called 23 calibration patients.
 
-## 实际预算及下一依赖
+No cross-database independence certification was performed. HER2ST and ST-Net cannot be summed as separate cohorts without source checking; no final confirmation set was selected. A source manifest is not a scientific result. The batch inspected only registered project data/encoder locations: ST-Net and Phikon target directories were absent, B1 remained in place and its size and recomputed SHA-256 matched its manifest. There was no full-disk or private-directory scan.
 
-0关键词查询、8次直接读取；6次内容成功，1次HTTP404、1次HTTP200内应用400均保留。成功内容缓存 **887,040 bytes**；静态官方UI bundle仅用于查明公开API路径，未执行。metadata.csv属于样本来源信息读取，不是RNA/图像下载。未使用剩余关键词额度补无关材料。
+No keyword searches and eight direct reads occurred: six content successes, one HTTP 404, and one HTTP 200 with application error 400. Successful content cached 887,040 bytes. A static official UI bundle was read only to locate its public API, not executed. metadata.csv was source-identity information, not an RNA/image download. Unused keyword capacity was not spent on unrelated material.
 
-资源阶段已收束：文件清单与Phikon固定许可缺口已具体化。下一实际依赖是原文件/强表示获取授权、真实物理支持与身份审计、测量对象和患者角色/有限运行预算冻结；方法接口实现与人工行为检查可并行继续。
+The resource audit ended with a concrete inventory and Phikon license gap. Subsequent prerequisites were authorized original files or strong representation, genuine physical-support and identity audit, estimand and patient-role freeze, and bounded compute. Method interfaces and artificial behavior checks could continue independently.

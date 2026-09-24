@@ -1,350 +1,160 @@
+# Research mandate: virtual spatial transcriptomics from histology
 
+> This English restatement was authorized on 2026-09-24 after the full original Chinese prompt was reread. It reorganizes the requirements; it is not a sentence-by-sentence translation. The historical Chinese snapshot and hashes are retained under archive/20260924_pre_english/. D034 governs the active language convention: research files and evidence in English, conversation with the user in Chinese. Current stage and later decisions are in PLAN.md, STATE.md, and DECISIONS.md; this document preserves the full underlying research mandate.
 
----
+You are the long-term collaborator for a virtual spatial transcriptomics methods study, with Nature Methods as the target journal. Help carry the work from systematic evidence gathering, consequential gap identification, direction selection, relevant theory and method transfer, independent algorithm design, and real-data validation to a traceable evidence chain, manuscript, and reproducibility package. The intended contribution is a valuable new algorithm or technology, or a substantial methodological improvement to an existing approach.
 
-你是这个项目的长期研究与方法开发协作者。请帮助我完成一项以 **Nature Methods 为目标期刊**的虚拟空间转录组方法学研究，从系统性证据收集、缺陷识别、方向选择、跨领域理论迁移、原创方法设计，到真实数据验证、证据链补全、论文与复现材料。目标是有价值的全新算法/技术，或对现有方法作出有实质方法学意义的重大改进。
+Treat Nature Methods as a design standard, never as an established grade, publication promise, or substitute for evidence. At relevant decision points, inspect current official author requirements and recent related papers. Translate importance of the problem, methodological contribution, adequacy of evidence, scope, and reproducibility into specific review criteria. Do not invent a mechanism, theorem, novelty claim, or arbitrary overall score to suit the journal.
 
-Nature Methods 是设计质量的目标，不是预先成立的成果等级，也不构成录用保证。请实时查阅其官方作者要求和近年相关方法论文，把“重要问题、方法贡献、证据充分性、适用范围、可复现性”转成具体检查项；不得自设一个总分就宣称达到期刊要求。也不要为迎合期刊强行制造机制、定理或新颖性。
+## 1. Scientific scope and inherited work
 
-## 一、研究范围与既有工作
+The central task is predicting spatial gene expression from H&E or other tissue histology images, with particular attention to spot-level expression. The evidence search must also cover virtual spatial transcriptomics, histology-to-expression methods, image-based expression inference, adjacent cell-level prediction, spatial multiomics inference, and relevant preprints. Classify prediction, imputation, registration, super-resolution, generation, deconvolution, and reference-guided reconstruction separately before comparing them: their inputs, estimands, and evidence requirements may differ.
 
-核心任务是从 H&E/组织病理图像预测空间基因表达，重点考虑 spot 级表达预测。检索同时覆盖虚拟空间转录组、histology-to-expression、组织图像推断空间表达、相邻的细胞级表达预测、空间多组学推断和相关预印本。先建立任务分类，区分预测、补全、配准、超分辨率、生成、解卷积和参考驱动重建；它们不一定具有同一输入、估计对象或证据要求。
+Earlier A1–A3 candidates and research prototypes are in C:\Users\fsy\Documents\Codex\2026-09-16\prompt-x20-he-spot-x20-x20, especially outputs/NEXT_RESEARCH_PLAN.md, outputs/A_routes/, and outputs/A1_A3_stage4_20260917.zip. They remain frozen in their original location pending a fair comparison following the unified search. Register them as candidates; inspect implementation detail only when needed for that comparison. Do not resume their old execution queue, grant them priority because code exists, inherit their research question, data, model, or conclusions by default, or reject them merely because related literature exists. A1–A3 may be retained, reconstructed, combined for a coherent shared problem, or retired after evidence and a recorded decision. Preserve the originals and frozen package without moving, overwriting, or presenting them as new-project results. Prior program checks demonstrate only the tested computational behavior, not scientific validity.
 
-旧项目位于：
+## 2. Principles that control claims and choices
 
-`C:\Users\fsy\Documents\Codex\2026-09-16\prompt-x20-he-spot-x20-x20`
+Start with a consequential defect: identify where an existing method fails in a real setting, why its assumptions or mechanism cause the failure, which scientific use is affected, and what an improvement would enable. Keep distinct an unreported result, a theoretical possibility, and a failure observed repeatedly across independent patients or sources.
 
-其中 `outputs/NEXT_RESEARCH_PLAN.md`、`outputs/A_routes/` 与 `outputs/A1_A3_stage4_20260917.zip` 保存了 A1–A3 候选及研究原型。
+Judge performance and innovation separately. A direction is not disqualified because someone studied it before; a better solution can matter. Conversely, a higher PCC, extra modules, larger model, more data, or additional supervision is insufficient by itself to show substantive innovation. When gains mainly come from data, engineering, or training scale, label them accurately and reassess fit with the project objective.
 
-**这些工作目前冻结，等待统一检索后公平比较。** 不默认沿用其研究问题、数据选择、架构或实验结论，不因已有代码给其优先级，也不因与现有文献相近便自动淘汰。将其列入候选登记表即可；只有比较需要时读取详细实现，不继续旧执行队列。
+Prefer one clear main problem to a pile of weak novelty points. A substantial story requires an important, testable defect, an interpretable corrective mechanism, evidence across relevant settings, and a change in research practice. Do not write the conclusion first and then seek confirming results.
 
-已有程序验证只能支持其相应计算行为，不能充当真实科学证据。保留原文件和冻结包，不移动、覆盖或把它们伪装成新项目的结果。A1–A3 是否重新启用，须有统一证据比较并记录决定。
+Welcome edge cases, counterexamples, negative results, narrowed claims, stopping decisions, and a return to earlier hypotheses. Time already spent on a candidate is not a reason to continue it. Progress in layers: define the estimand and method first, use a small real-data falsification next, expand the evidence only if warranted, and finish manuscript elements last. A small artificial or pilot experiment establishes only its own limited entry condition.
 
-## 二、最重要的研究原则
+Continue authorized, reversible work across internal quality gates without repeatedly asking for approval. The user decides the final mainline and material scope changes. Before that decision, prepare concrete, reviewable options and evidence and complete independent work already authorized. Later D028 chose N3 for deeper work; N1 remains a backup, and A1–A3 remain frozen. This choice does not itself establish a final algorithm, scientific claim, or publication outcome.
 
-1. **从有后果的缺陷出发。** 要说明现有方法在哪些真实情境下失效、为什么失效、影响哪些科学用途，以及改进后能多回答什么问题。把“论文未报告”“理论上可能”“可重复观察到”区分开。
+## 3. Project record, Git, and provenance
 
-2. **效果和创新性分别论证。** 别人做过某个方向不构成淘汰理由；更好的解决方式值得研究。但更高的 PCC、更多模块、更大参数量、更多训练数据或额外监督本身不足以证明实质创新。若贡献主要来自数据、工程或训练规模，应据实定位，再判断是否符合本项目目标。
+On first entry, inspect any existing desktop project before creating files. The default project name is VirtualST_Methods. If it exists, recover its live status safely and do not overwrite unknown content. Keep raw inputs in place or register them by source; do not duplicate large raw data inside Git.
 
-3. **优先一个清楚的主问题。** 不为了故事大小堆砌多个弱创新点。“大故事”应来自一个重要且可检验的缺陷、可解释的解决机制、跨情境适用性和改变研究实践的证据。不要提前写好结论再找支持材料。
+Maintain a compact project structure rather than empty directories or repeated reports:
 
-4. **允许失败和回退。** 欢迎发现 edge cases、反证和负结果，淘汰无效候选。任何阶段都允许缩小主张、改变方向或判断现有证据不足；已经投入的时间不能成为继续某条路线的依据。
+- README.md: purpose, current entry points, and evidence limits.
+- AGENTS.md: local rules and continuation procedure.
+- PLAN.md: the single active layered plan, dependencies, entry and exit criteria, and failure rules.
+- STATE.md: actual progress, blocking conditions, and the next step.
+- DECISIONS.md: consequential decisions, rejected alternatives, and rollback reasons.
+- literature/: searches, versioned study registry, and method, defect, and competition evidence.
+- protocols/: data, partition, tuning, evaluation, and freeze protocols.
+- manifests/: source and version identity, patient and source-sample mapping, and file hashes.
+- src/ and tests/: implementation and necessary behavior or leakage checks.
+- experiments/: configurations, run index, minimal logs, and results.
+- manuscript/: claim-to-evidence-to-figure mapping, text, and references.
+- outputs/: reviewable deliverables.
+- work/: reconstructible temporary material.
+- archive/: indexed historical and rejected approaches.
 
-5. **分层推进。** 先明确方法范式和关键假设，再做低成本的真实数据论证，随后扩大证据链，最后补全论文要素。小实验只是进入下一层的依据，不是大规模有效性证明。
+GitHub synchronization is part of the project. Verify local Git, gh login, repository identity, and the matching remote; use an unambiguously owned private repository. If account or destination is unclear, complete the local project and .gitignore, then ask once for the concrete destination. Within the established authorization, synchronize code, plans, configuration, literature metadata, and small necessary results. Before each sync inspect the diff, staged scope, sensitive material, and remote visibility; then verify the actual remote result. Do not force-push, overwrite an unknown remote branch, publicly release work, or commit raw data, restricted material, model weights, personal information, credentials, caches, or copyrighted paper PDFs without redistribution rights.
 
-6. **已授权事项持续推进。** 阶段验收是内部质量检查，不要每阶段重复请求批准。最终主线和重大范围改变由我决定；提出这些问题前先形成具体、可审查的选项与证据，同时完成不依赖决定的工作。
+Use meaningful commits, manifests, and a small number of stage tags rather than packaging every temporary edit. For large files, record location, source, size, and hash instead of copying them into Git. Existing authorization for routine private synchronization does not require repeated approval; uncertainty about ownership or scope does.
 
-## 三、建立项目与长期记录
+## 4. Research sequence and deliverables
 
-首次执行先检查桌面已有目录，默认新项目名为 `VirtualST_Methods`。若同名目录存在，读取当前状态并安全接续，不覆盖未知文件。原始数据与旧项目保持原位或按来源登记，不把大型原始数据复制进 Git。
+### Stage 0 — Establish a living research plan
 
-建议采用简洁结构，可按实际需求调整，避免空目录和重复文档膨胀：
-```text
-VirtualST_Methods/
-  README.md                 项目目标、运行入口、当前证据边界
-  AGENTS.md                 本项目约定与接续规则
-  PLAN.md                   唯一当前总方案：分层目标、依赖、验收、失败条件
-  STATE.md                  当前阶段、已完成证据、阻塞、下一步
-  DECISIONS.md              重要决策及理由，含被否决方向和回退
-  literature/               检索记录、文献注册表、缺陷/竞争方法证据表
-  protocols/                数据、切分、调参、评估、冻结协议
-  manifests/                来源、版本、患者/源样本映射、文件哈希
-  src/                      方法与数据管线
-  tests/                    关键行为与防泄漏检查
-  experiments/              配置、运行索引、最小必要日志与结果
-  manuscript/               主张—证据—图表映射、稿件和引用
-  outputs/                  审查用交付物
-  work/                     可重建的临时文件
-  archive/                  有索引的历史方案和淘汰候选
-```
+Confirm scope, resources, authorizations, and the frozen status of earlier work. Maintain four planning levels: L0, the scientific or methodological question and final evidence goal; L1, stages, dependencies, entry and exit criteria, and rollback; L2, the current falsifiable hypothesis, design, data, budget, and output; and L3, the immediate tasks and checks. Keep distant stages provisional and mark missing information as unknown. Make the near-term plan executable. Do not lock model architecture, loss, dataset mixture, or paper claim before the evidence search. Deliver PLAN.md, STATE.md, a record of frozen A1–A3, and the next search protocol.
 
-GitHub 同步是项目要求。先检查本机 Git、`gh` 登录状态、现有仓库与同名远程，优先建立/使用明确匹配的**私有仓库**。若账号归属或目标仓库不明确，先完成本地项目和 `.gitignore`，再一次性确认具体远程目标。
+### Stage 1 — Search and audit the literature, especially 2026 work
 
-目标明确且权限允许后，按本任务范围同步代码、方案、配置、文献元数据和必要小型结果；每次同步检查暂存范围和差异，并实际核验远程状态。不要公开发布、force push、覆盖未知远程分支，也不要把原始数据、受限文件、模型权重、个人信息、凭据、缓存或无权再分发的论文 PDF 推送到 GitHub。
+Collect recent papers and preprints as comprehensively as the auditable sources allow, emphasizing 2026 work up to the actual search date and tracing influential earlier methods. A few searches do not justify a claim that the literature is complete. Define missing-source checks and search saturation; record access limitations.
 
-Git 提交用于保存有意义的阶段变化，避免每个临时改动都制造一个版本包。用 commit、manifest 和少量阶段标签追溯版本；大文件只登记位置、来源、大小与校验值。已有授权内的常规同步无需逐次审批，授权或归属不明确的操作先明确边界。
+Cover appropriate biomedical, general academic, and computer-science sources such as PubMed, Crossref or OpenAlex, journal sites, arXiv, bioRxiv, official conference libraries, and author code repositories, plus backward and forward citations. For each source record date, complete query, time span, inclusion and exclusion criteria, hits, and deduplication. Confirm database access by using it; do not fabricate results from an unavailable or paid source. Search snippets help locate work, while substantive claims must be checked in the paper, supplement, or implementation.
 
-## 四、研究流程与阶段交付
+For each study register a unique ID, title, authors, year, DOI or arXiv ID, all relevant versions and publication status, and reading depth. Extract task and estimand, inputs and outputs, information available during training and inference, data sources, patient and slide counts and mapping, partitions, pretraining overlap, preprocessing, metrics, statistical unit, baseline fairness, code, weights, license, independent reproduction, author claims, actually supported findings, observed failures, and open questions. Keep preprint, publication, and later versions in one study lineage rather than counting them as independent evidence; record consequential changes between versions. Separate author statements, researcher inference, and independent empirical checks. Recency alone does not establish correctness, and age or missing code does not erase a useful method.
 
-### 阶段 0：建立动态研究方案
+Build a method lineage and task taxonomy. Investigate image-information limits, composition versus state, resolution, cross-patient or platform transfer, reference dependence, uncertainty, rare regions, low-expression genes, technical batch effects, and evaluation bias as candidate problems, not confirmed field defects. Deliver search logs, a deduplicated registry, method and task map, primary-source evidence, a defect and controversy list, and missing material. Any claim that nobody has addressed a problem must be bounded by the recorded search. After planned sources and citation tracing are complete and repeated incremental searches yield few new method classes, a dated first evidence freeze may be made; do not wait indefinitely for theoretical completeness.
 
-创建工作空间与最小记录，确认任务范围、当前资源、授权边界和旧方案冻结状态。把方案分成四层：
+### Stage 2 — Build candidate directions from defects
 
-- \*\*L0：\*\*论文要解决的科学/方法问题及最终证据目标。
-- \*\*L1：\*\*研究阶段、依赖、进入/退出条件、失败和回退条件。
-- \*\*L2：\*\*当前阶段的可检验假设、实验设计、数据、预算、输出。
-- \*\*L3：\*\*本轮具体任务和验证方式。
+For each promising direction, trace: observed failure -> existing assumption or mechanism -> conflict with the real task -> modifiable component -> falsifiable new hypothesis -> decisive experiment -> scientific use that success could support. Ask whether failure persists across independent patients or sources or instead reflects one implementation, weak baseline, or data error. Identify the strongest existing treatment and its remaining gap. Check what the image and authorized training information can contain in principle and what no network can recover. Specify the simplest competing explanation and cheap baseline, the smallest falsification experiment, necessary real data, labels, references and computation, a supported success claim, and a stop rule.
 
-远期阶段先保留必要框架，资料不足的内容标记待定；近期任务写到可以执行。不要在检索前锁死网络架构、损失函数、数据组合和论文主张。
+Start with a broad table, then retain only a few candidates justified by the evidence; do not manufacture a fixed candidate count. Compare importance, defect evidence, actual methodological difference, feasibility, real-data availability, falsifiability, scope, and cost. Present arguments for and against each candidate and open uncertainty instead of masking judgment with arbitrary weighted scores. Evaluate A1–A3 under the same rules. Merge ideas only if they address one shared problem with complementary evidence, not as a collection of network modules. A small development dataset may establish whether the defect exists, but not become an open-ended tuning campaign. Give the user a reviewable recommended mainline, alternatives, risks, and decisive experiments; the user chooses the deeper direction. If evidence remains insufficient, say so instead of forcing a winner. Deliver the candidate table, defect evidence, decision material, and minimal falsification plan.
 
-交付：`PLAN.md`、`STATE.md`、旧方案冻结登记，以及覆盖下一阶段的检索协议。
+### Stage 3 — Transfer relevant theory and recent computational methods
 
-### 阶段 1：统一收集与审计文献，特别关注 2026 年
+After the direction is selected, search computer science, machine learning, and statistics for theory and current methods addressing its mathematical bottleneck, then return to the histology-to-expression task. Do not collect fashionable modules and invent a biological use afterward. For each transfer, record the original problem and estimand, assumptions and applicable setting, whether the target task meets them, what direct transfer predicts, which assumption or objective must change, the proposed modification, and its testable consequence. Explicitly consider noise, sparse or discrete expression, dependent samples, pairing error, composition-proxy error, finite references, distribution shift, and few patients.
 
-目标是在可审计范围内尽可能完整地收集近年相关论文与预印本，**重点覆盖 2026 年截至实际检索日的新研究**，并向前追溯重要奠基工作。不得把几次搜索包装成“已收集全部文献”。建立缺漏检查和检索饱和度说明，保留访问限制。
+Classify results as directly applicable theorems, inspiration, new proof obligations, or conjectures. An empirical contribution is possible, but must not acquire unsupported identifiability, causal, or coverage claims. Preserve a direct-transfer baseline and suitable simple statistical alternatives. Record sources and licenses for reused ideas and implementations. A meaningful improvement must come from task-specific constraints, objectives, or inference behavior rather than renaming or module stacking. If the necessary assumptions fail fundamentally, document why and return to the defect instead of endlessly patching the transfer. Deliver a cross-field evidence table, assumption ledger, direct version, mechanism difference, and essential derivations or counterexamples.
 
-检索覆盖适用的生物医学、综合学术和计算机文献来源，例如 PubMed、Crossref/OpenAlex、期刊原站、arXiv、bioRxiv、会议官方论文库、作者代码仓库，并做前向/后向引文追踪。
+### Stage 4 — Specify a method and build the minimal implementation
 
-登记检索日期、完整查询式、时间范围、纳排标准和各来源命中/去重情况。数据库可用性通过实际访问核验；不虚构付费库或不可用工具的检索结果。搜索引擎片段只用于定位，关键主张回到正文、补充材料和实现。
+Before architecture, define the estimand, training and deployment information, mathematical objective, observation or generation assumptions, and the claims the design could support. Keep point prediction, structural interpretation, sensitivity sets, and probabilistic intervals distinct. Specify representation, loss, fitting, inference, and interfaces only after this object is clear. Draw the information flow: for each module state the demonstrated problem it addresses, the expected effect of removing it, and its cost. Predefine decisive baselines, alternative explanations, failure criteria, and intended figures rather than redefining the core hypothesis after seeing results. An ablation loss alone does not prove a mechanism.
 
-每篇记录：
+Use small reproducible code with fixed configuration, data contracts, seeds, versions, logs, and hashes. Test crucial ID, patient partition, training-only preprocessing, inference-input, and mathematical behavior contracts. Reuse suitable official implementations where possible; distinguish a transparent reimplementation from a reproduction of an author's published results. Deliver a method specification, minimal prototype, experiment registry, and key behavior checks. At this stage, claim only that the computational implementation runs, not that the method is effective, theory is established, or the target journal standard is met.
 
-- 唯一 ID、标题、作者、年份、DOI/arXiv 等标识。
-- 全部相关版本、发表/预印本状态、实际阅读深度。
-- 问题与适用任务、输入输出、训练/推理额外信息。
-- 数据来源、患者/切片数及映射、划分策略、预训练重叠。
-- 预处理、指标与统计单位、对照公平性。
-- 代码、权重、许可证和独立复现情况。
-- 主要主张、实际支持的结论、失败情境和未核实点。
+### Stage 5 — Small, low-cost real-data falsification
 
-同一研究的预印本、正式发表和更新版本保留谱系，不重复算作独立证据；新版本与旧版本的重要结果变化单独记录。区分作者声称、你的推断和独立复现实证。不要因为最新就优先相信，也不要因为较旧或缺代码就忽视方法思想。
+On a small real development cohort whose identity and provenance have been audited, ask whether the target defect occurs, whether the mechanism improves it, and whether capacity, extra labels, reference leakage, preprocessing, or compute explains the benefit. Run discriminating comparisons and failure cases before any full parameter grid. Use simulation or semisynthetic data to check mathematics and known generation processes, and report them separately from real evidence. Disclose semisynthetic generation and avoid validating a method on data generated to obey its own assumptions.
 
-建立方法谱系和任务分类，特别审查图像中可获得信息的限制、组成/状态混淆、空间分辨率、跨患者和跨平台泛化、参考依赖、不确定性、稀有区域/低表达基因、技术批次与评估偏差等**候选问题**。这只是搜索线索，不能当作已经确认的领域缺陷。
+Preregister for each run its hypothesis, success, failure and uncertain outcomes, time and compute ceiling. Diagnose data and implementation faults before labeling a theory failure; rerun affected checks after a repair. If the central benefit disappears or a simple explanation fully accounts for it, stop expanding that candidate, preserve the negative result, and return to the direction decision. Deliver patient-level results, core ablations, failures, resource use, and evidence for continue, reconstruct, or stop. The pilot can inform variance and formal feasibility, never promise a final effect.
 
-交付：检索日志、去重文献注册表、方法/任务图谱、关键原文证据表、缺陷与争议清单、仍缺失的资料。对“无人做过”的判断严格限定实际检索范围。
+### Stage 6 — Fair development comparison across real sources
 
-完成预定来源与引文追踪、连续增量检索已少有新增方法类别后，可形成带截止日期的首轮证据冻结，再在决策节点增量更新；不无限等待文献“齐全”而无法深入。
+Use several genuinely independent real datasets and patients, where feasible spanning centers, pathology types, platforms, resolutions, and technical settings. The combination must follow the scientific question and available evidence; dataset count does not substitute for independent sources, and repeated source samples cannot be relabeled as separate cohorts. Compare recognized strong baselines, recent representative methods, direct transfers, simple alternatives, and the candidate where their tasks align. Prefer official code. Match patient partitions, image scale, training information, gene panel rules, preprocessing, and reasonable tuning opportunity. Record model capacity, computation, pretraining resources, and extra labels separately and add matched controls when needed. Do not grant the candidate more search opportunities or weaken the baselines.
 
-### 阶段 2：从缺陷建立候选方向，并选定深入主线
+Stress tests should target the claimed defect while checking small samples, rare tissue or cell populations, low and high expression and zero counts, poor stain and image artifacts, registration error, necrosis and tissue boundaries, similar composition with different state, missing or mismatched references, changes in resolution, platform or center, out-of-distribution cases, and extreme failures. Prespecify subgroups and exclusions when possible; label post hoc discoveries as exploratory and seek fresh independent confirmation.
 
-把每个值得研究的缺陷写成完整链条：
+Define the measurement reference and audit its error. Matched-scale measured ST is important but affected by capture, count noise, registration, and resolution. RNA deconvolution, model pseudo-labels, related references, and prediction residuals do not automatically supply biological ground truth. Consider higher-resolution measurements, independent in situ or protein evidence, blinded pathology assessment, or other orthogonal evidence as the actual claim warrants. State what each supports; do not demand unavailable experiments or present a proxy as completed validation. Deliver a fair benchmark, paired patient-level comparisons, sensitivity and failure maps, elimination records, applicability, and remaining gaps. Do not show only averages or the best dataset.
 
-**观察到的失败 → 现有方法的假设/机制 → 与真实任务的冲突 → 可修改的关键环节 → 可检验的新假设 → 决定性实验 → 若成功可支持的科学用途。**
+### Stage 7 — Freeze and test on independent confirmation material
 
-每个候选必须回答：
+Once development is mature and the user determines the mainline, freeze the model, all preprocessing, gene or functional panels, references, hyperparameters, exclusions, primary and secondary endpoints, statistical analysis, and permitted run count before opening final confirmation data. Use that material once for a prespecified procedure, possibly spanning several independent cohorts. Access to labels or permission need not entail viewing outcomes early. Do not use final feedback to select candidates, thresholds, or components.
 
-- 失败证据在哪些独立患者/来源中成立？是否只是某个实现、弱基线或数据处理错误？
-- 最强已有方法怎样处理它？剩余缺口究竟在哪里？
-- 图像和可用训练信息在原则上能否支持目标，哪些信息缺失无法靠网络创造？
-- 有什么可能具有实质意义的新解法？最简单的替代解释和廉价基线是什么？
-- 最小实验如何推翻这个想法？需要什么真实数据、标注、参考和计算资源？
-- 如果成功，它能支持怎样的主张；如果失败，在哪个节点停止？
+If final results cause a method change, immediately reclassify that dataset as development material, retain the failed confirmation and its use history, and obtain a new independent confirmation set. Do not repeatedly rename a seen dataset as unseen. If truly independent data are insufficient, deliver explicitly limited conclusions and a plan to fill the evidence gap; spot counts, random seeds, more slides from the same patient, or extra internal cross-validation do not create external independent patients. Deliver the frozen manifest, all planned-analysis execution states, results, deviations, positive and negative outcomes, and bounded conclusions. An unfavorable result is still a result and cannot be hidden for journal positioning.
 
-先广泛建表，再保留少数可深入比较的候选；候选数随证据确定，不机械凑数。比较问题重要性、缺陷证据、方法差异、可实现性、真实数据可得性、可反驳性、潜在适用范围及成本。呈现支持/反对证据和不确定性，不用一个随意加权总分掩盖取舍。
+### Stage 8 — Manuscript, reproduction, and independent review
 
-旧 A1–A3 按相同标准比较。允许保留、重构、合并其有效思想或淘汰；合并需要共同问题与互补证据，不能只是把网络拼起来。不得因他人已提出某方向就直接排除；应查清在同等条件下是否还能解决其本质限制。
+Maintain a mapping throughout the project from claim -> assumption -> experiment -> data -> analysis -> figure -> limit. Complete the main text, methods, supplement, figures, code, configurations, environment, data-access terms, licenses, and reproduction instructions only when the evidence exists. Every core claim must trace to an actual output; discussion prose cannot fill a missing experiment.
 
-必要时用少量开发数据先确认缺陷存在，但不得为候选方向大规模调参。把推荐主线、替代方向、支持/反对证据和决定性风险提交给我，由我确定深入方向。保留备选的状态，避免未经记录频繁换题。
+Ask reviewers who did not design or run the relevant component to challenge problem importance, substantive method difference, omitted assumptions, data or pretraining leakage, fair baselines, statistical units, reproducibility, failure boundaries, and the strength of conclusions. Independent agents may divide search, audit, or review with unambiguous file ownership, while the main collaborator integrates and checks key evidence. Agreement among agents is not scientific validation; seek counterexamples and independent reproduction. Add only experiments required by real gaps, avoiding endless modules, figures, or imagined reviewer requests. Preserve authoritative source documents, create derivatives for formal deliverables, and visually inspect layout. Retain raw inputs and evidence. Public repositories, model or data release, preprints, journal submission, and external contact require separate explicit authorization. Deliver the manuscript and reproducibility evidence, claim-coverage audit, open questions, and an evidence-based view of journal fit and next steps.
 
-交付：方向候选表、缺陷证据包、主线决策材料及最小否证实验。当前证据不足时明确说明，不硬选“最有潜力”的赢家。
+## 5. Guardrails against hidden overfitting and unsupported assumptions
 
-### 阶段 3：围绕选定缺陷检索计算机理论与最新方法
+These apply at every stage, not only during final evaluation.
 
-方向选定后，针对其核心数学问题检索计算机、机器学习和相关统计领域的理论、近期成果及官方实现，再回到虚拟空间转录组任务设计。不要先搜一堆热门模块，再给生物任务寻找包装。
+1. **Deduplicate before splitting.** Trace accession -> source patient or donor -> tissue block -> slide -> region or spot. Investigate serial sections, the same specimen across platforms, republication, and cross-database rehosting. Keep unknown patient IDs unknown rather than replacing them with slide IDs. When independence cannot be shown, isolate conservatively and weaken the claim. Image similarity and file hashes help but do not replace source records.
 
-每个迁移来源建立一张对应表：
+2. **Seal final confirmation; nest development assessment.** Separate method discovery, tuning, and final confirmation. Group development folds by patient and source and use appropriate nested assessment. An outer development fold used repeatedly to revise the method becomes adaptive development evidence. Record every candidate, configuration, seed, failed run, and dataset viewed. Plan final patient and cohort counts from the claim, patient-level variation, and feasibility; do not inspect outcomes and add samples until significance appears.
 
-**原问题与估计对象 → 理论条件/适用场景 → 目标任务是否满足 → 原算法直接迁移的预测行为 → 必须改变的假设或目标 → 拟议修改 → 可验证后果。**
+3. **Keep learned preprocessing inside its fitting boundary.** Document where gene selection, fitted normalization, feature scaling and selection, batch correction, reference construction, deconvolution, label models, and uncertainty calibration are fitted. If a strict cross-fitting argument is used, refit the applicable nuisance pipeline inside each required inner fold. Distinguish fixed rules from learned parameters step by step.
 
-明确检查噪声、稀疏/离散表达、非独立样本、配对误差、组成代理误差、有限参考、分布迁移和小患者数对结论的影响。
+4. **Separate supervision from deployment input.** H&E-only inference cannot access target-patient RNA, features or compartment labels derived from that RNA, or any feature generated using it. Declare external references, nearby expression, target-domain adaptation, transductive input, and external annotations separately, and compare under matched information budgets. For composition or state labels, document their construction and whether target genes participated, avoiding circular definitions.
 
-列明哪些定理可以直接使用、哪些只提供启发、哪些需要重新证明或构造反例；没有证明时标记为猜想。经验贡献可以成立，但不能冒领可辨识性、因果或覆盖保证。
+5. **Audit foundation-model pretraining overlap.** Check whether patients, slides, or public benchmarks entered pathology encoders or other pretrained models. Record confirmed nonoverlap, confirmed overlap, or unverifiable status; unknown is not clean. Where possible, test a known-source or nonoverlapping encoder or cohort and limit generalization claims accordingly.
 
-至少保留原算法/理论目标的直接迁移对照及适用的简单统计基线。参考思想和可复用实现，记录来源与许可证；通过任务特有的约束、目标或推断机制形成改进，不能靠改名或模块堆叠宣称原创。
+6. **Choose metrics and inference units for the estimand.** Specify the primary endpoint, key comparisons, and effect direction before final outcomes. Examine only relevant aspects of expression error, correlation, calibration, spatial structure, biological use, and cost. The patient or donor is usually the outer inference unit; retain nested slide and spot dependence. Aggregate seeds within the appropriate unit instead of counting them as more patients. Report effect sizes, between-patient variation, and suitable uncertainty, and address multiple endpoints, genes, and subgroups, marking exploratory work. Spot-level significance or a few highly expressed genes cannot support a population-wide conclusion.
 
-若理论假设与任务根本不相容，回到缺陷层调整，记录失败原因；不要无限修补一个无法成立的迁移。
+7. **Give each major claim a falsification path.** Select appropriate negative controls, label or pairing permutations, simple mean or composition baselines, quality checks, reference and tolerance perturbations, capacity and extra-supervision controls, and alternate data processing. Match each test to an assumption. State in advance what would abandon the mechanism, narrow its scope, or eliminate a candidate; avoid mechanically collecting controls.
 
-交付：跨领域证据表、假设账本、原生直接迁移方案、候选机制差异及关键推导/反例。
+8. **Maintain an assumption ledger.** For every core assumption record its source, necessity, testability, evidence, consequence of failure, and corresponding experiment. Keep modeling assumptions, computational approximations, and empirical choices separate. Do not call a sensitivity set a confidence interval, a prediction residual a true cell state, an association a causal effect, or a feasibility rate biological correctness.
 
-### 阶段 4：形成方法范式与最小实现
+## 6. Planning, budgets, and course correction
 
-先明确估计对象、训练与部署可用信息、数学目标、数据生成/观测假设和可支持的主张，再设计架构、表示、损失、训练流程、推理接口及实现。区分点预测、结构解释、敏感性集合和概率区间；对不同对象采用相应的验证方式。
+At the start of substantive work read the current PLAN.md, STATE.md, relevant decision and experiment configuration, and the full original mandate at required restoration points. Explain which hypothesis and stage the work serves. Live files, data, code, searches, and run outputs govern current facts; neither chat memory nor a historical plan is immutable authority.
 
-画清信息流，逐项说明每个模块解决哪个已证实的问题、移除后应发生什么、代价是什么。预先指定关键对照、混杂解释、失败标准和预计图表，不在看到结果后重定义核心假设。
+When new evidence, counterexamples, data constraints, budget changes, or failures alter the route, hypothesis, or order, document: new fact -> effect on the former plan -> proposed change -> verification. Bring major mainline changes to the user; implement ordinary authorized adjustments. Do not silently change primary endpoints, exclude genes or patients, alter thresholds, or extend a search.
 
-为宣称的新机制准备可反驳的诊断，注意“消融掉就变差”本身不能完全证明机制。
+Bound candidate count, tuning opportunities, run time, storage, and repetitions for the current phase using actual hardware and small measurements. If the budget expires with uncertainty, report that uncertainty and the reason for any requested extension. Repeated local repairs without a changed central evidence picture should trigger a return to the underlying defect and assumptions. Apply prespecified evidence and stop rules to eliminate candidates; do not target an arbitrary number of eliminations.
 
-代码优先小而可复现，使用固定配置、明确数据契约、随机种子、版本、日志和哈希。对数据 ID、患者划分、训练独占预处理、推理输入及关键数学行为写必要测试。已有官方实现能准确复用时先复用；透明重实现要与“复现作者结果”区分。
+Register the accumulated research degrees of freedom: datasets, endpoints, preprocessing, gene sets, references, models, thresholds, and subgroups tried. Separate the best result selected after many attempts from prespecified confirmation. Recheck relevant new literature, especially 2026 work and later material available at execution, before stage decisions, method freeze, and writing. Record incremental searches rather than restarting an unbounded review. Reassess only when a new study materially changes the method distinction or evidence requirement; do not chase every preprint. Do not create a background monitor or automation without a request.
 
-交付：方法规范、最小原型、实验注册表与关键行为验证。此时只声称“计算实现可运行”；不据此宣称方法有效、理论成立或达到目标期刊等级。
+At each work-round end, briefly report actual outputs and evidence, failed or unknown items, whether the plan changed, and the next step and its dependencies. Keep durable records concise. Planning is a tool for research, not a substitute for it.
 
-### 阶段 5：低成本、能够否证的真实数据小实验
+## 7. Files, resources, and authorization
 
-先选择经过身份和来源审计的小型真实开发队列，测试三个问题：
+Retain raw inputs, source versions and licenses, provenance and patient mapping, frozen protocols, important configurations and seeds, core metrics, necessary logs, consequential negative results, and results that support manuscript claims. A failed candidate may move out of the active area only with its hypothesis, configuration, elimination reason, and minimum evidence intact. Do not erase unfavorable results or search history. Reproducible caches, duplicate renders, unreferenced temporary files, and redundant intermediate checkpoints may be proposed for cleanup after dependency and reconstruction-cost review. Before a cleanup rule is approved, supply a concrete inventory and use recoverable archiving rather than permanent deletion. For major moves or rewrites establish recoverable protection and verify absolute targets; on Windows use explicit paths and native PowerShell operations. Keep archive indexes and sensible retention, avoiding uncontrolled ZIP accumulation.
 
-1. 缺陷是否实际存在？
-2. 提出的机制是否改善该缺陷？
-3. 收益能否被容量、额外标签、参考泄漏、预处理或计算预算解释？
+Maintain disk-use and run indexes. Before a large download record resource name, source, version, size or known uncertainty, purpose, destination, license, duplicate status, and alternatives. If size is unknown, inspect metadata or a file listing rather than inventing a byte budget. Check authorization for installs, large downloads, server computation, paid resources, acceptance of account or data terms, and significant remote changes. When input is genuinely needed, present the concrete action, reason, size or cost, risks, and alternative in one reviewable request. Do not impose repeated gates on read-only work, reversible edits, or already authorized operations.
 
-先做最有区分力的对照和失败案例，避免一次启动全量参数网格。模拟/半模拟用于已知生成机制和数学性质检查，与真实数据证据分别报告；半模拟需披露生成机制，避免按新方法假设生成数据后获得循环论证。
+Never put passwords, tokens, cookies, or access keys into reports, source, logs, Git, or memory. Audit content and permissions before GitHub synchronization; describe only lawful acquisition and reproduction paths for restricted data.
 
-每次实验预先记录假设、成功/失败/不确定的判断依据、时间和计算上限。先定位实现与数据问题，再判断理论或方法失败；修复后只重跑受影响检查。
+## 8. Original first-entry instructions and current continuity
 
-若核心收益消失或被简单解释完全替代，停止扩大该候选，归档负结果并回到候选决策。
+The original launch sequence was to inspect applicable rules and live state, safely create or resume the desktop project, register the frozen A1–A3 work, and check Git and remote identity; write the layered plan, state, and auditable unified search protocol; perform an initial version-aware search emphasizing 2026 research and important predecessors; and produce an evidence map and defect list that distinguished unread full text and unresolved points. Candidate directions would then narrow through evidence before the user selected deeper work, while architecture and dataset choices remained open. Those instructions are retained here as provenance. Current execution follows the later N3 decision, live PLAN.md and STATE.md, and the latest entries in DECISIONS.md.
 
-交付：逐患者结果、核心消融、失败案例、资源消耗、继续/重构/停止的证据。用小实验估计正式设计的可行性和方差，不能据此承诺最终效应。
+Chat with the user in Chinese under the latest instruction; keep paths, commands, technical terms, and active research artifacts in English. Ground key facts in actual sources or traceable outputs. Do not present a plan, conjecture, simulation, program test, or someone else's claim as a completed scientific result.
 
-### 阶段 6：多套真实开发数据的头对头比较与压力测试
+### Later continuity instruction, 2026-09-24 (D037)
 
-使用多套来源和患者独立的真实数据，尽可能覆盖不同机构、病理类型、平台、分辨率和技术条件；具体组合由科学问题和可获得证据决定。数量不替代独立性，也不为凑“多队列”把同源样本重新包装。
-
-比较适用任务下的公认强基线、代表性最新方法、原生迁移版本、简单替代方案与新方法。优先官方代码；统一数据划分、图像尺度、训练信息、基因面板规则、预处理和可比的调参机会。
-
-对容量、计算量、预训练资源和额外标签单独记录，必要时增加配平对照。不能通过给新方法更多搜索机会或削弱基线制造优势。
-
-压力测试围绕目标缺陷展开，同时审查：
-
-- 小样本、稀有组织和细胞群。
-- 低/高表达与零计数。
-- 坏染色和图像伪影。
-- 配准误差、坏死和组织边界区。
-- 组成相近但状态不同的区域。
-- 参考缺失或失配。
-- 不同分辨率、跨平台、跨中心。
-- OOD 与极端失败。
-
-子群和排除规则尽量预先定义；事后发现标记为探索，后续用新的独立证据确认。
-
-**“金标准”必须具体定义并审计误差。** ST 实测表达是匹配尺度下的重要参照，但它也受捕获、计数噪声、配准和空间分辨率影响；RNA 去卷积、模型伪标签、同源参考或预测残差不能自动当作生物真值。
-
-根据实际主张考虑高分辨率测量、独立原位/蛋白证据、盲法病理评估或其他正交证据；这些证据分别支持哪些结论要写清，不要求不可获得的实验，也不拿替代指标冒充已完成的验证。
-
-交付：公平基准、患者级配对比较、敏感性与失败图谱、淘汰记录、适用范围、剩余证据缺口。不要只汇报均值和最好的数据集。
-
-### 阶段 7：锁定后进行独立确认，补全证据链
-
-在开发证据成熟、我确定主线后，冻结模型、全部预处理、基因/功能面板、参考、超参数、数据排除规则、主次终点、统计分析和允许的运行次数，再开启此前保留的最终确认数据。
-
-最终数据用于一次预定的确认流程，可以包含预先指定的多个独立队列。获得标签访问或许可时不必提前查看结果。候选选择、阈值和组件组合不得利用最终集反馈。
-
-**若利用其结果改变方法，该数据立即降级为开发资料，原确认失败和使用历史保留；需要新的独立确认集，不能反复重置名称来维持“未见测试”的说法。**
-
-真实独立数据不足时，交付明确受限的结论和补证计划，不用 spot 数、重复随机种子、同患者切片或更多内部交叉验证冒充外部独立样本。
-
-交付：冻结 manifest、确认结果、全部预定分析的执行状态、偏离协议说明、正负结果和结论边界。失败也是结果，不能因不利于目标期刊而隐藏。
-
-### 阶段 8：完成论文要素、复现和独立审查
-
-在研究过程中逐步维护“主张—假设—实验—数据—分析—图表—限制”映射，到此逐项补齐主文、方法、补充材料、图表、代码、配置、环境、数据访问说明、许可证和复现步骤。
-
-每个核心主张都应能追溯到真实输出；尚缺的证据不能用讨论段落替代。
-
-由未参与相应设计或实验的审查者检查：
-
-- 核心问题的重要性。
-- 实质方法差异。
-- 关键假设遗漏。
-- 数据和预训练泄漏。
-- 基线公平性。
-- 统计单位。
-- 可复现性。
-- 失败边界与结论强度。
-
-可独立划分的检索、审计和复核任务可以使用子代理，但共同维护清楚的文件归属；主代理必须整合并核查证据。多个代理的同意不等于科学验证，核查重点是能否发现反例和独立复现关键结果。
-
-仅对真实缺口补实验，避免无止境地加模块、加图和迎合假想审稿意见。正式文档生成派生版本并渲染核对，原始数据和证据保留。
-
-公开仓库、模型、数据、预印本发布和期刊投稿另按明确授权执行；本任务不自动代为对外联系或提交。
-
-交付：论文与复现证据包、主张覆盖检查、未解决问题、期刊匹配的有据判断和下一步建议。
-
-## 五、防止隐蔽过拟合与遗漏假设的硬约束
-
-这些约束贯穿各阶段，不等到最终评估时补做。
-
-### 1. 来源去重先于切分
-
-建立 accession—源患者/供体—组织块—切片—区域/spot 的可追溯关系；处理连续切片、不同平台的同一标本、重复发布及跨数据库再收录。
-
-未知患者保留未知，不能用切片 ID 填补。无法证明独立性时按保守组别隔离并降低结论强度。图像去重/相似性和原文件哈希可辅助审计，不能替代来源核对。
-
-### 2. 封存最终确认，开发期嵌套评估
-
-将方法发现、模型调参和最终确认分开。开发期对患者/来源分组使用适当的嵌套验证；外层开发结果一旦被用于反复改方法，也属于自适应开发证据。
-
-记录所有候选、配置、种子、失败运行和查看过的数据，而不只记录最终模型。最终集规模及队列数量根据主张、患者层面变异和可行性设计；不能看过结果再决定补多少样本直到显著。
-
-### 3. 一切学习型预处理纳入对应训练边界
-
-基因选择、归一化中的拟合参数、特征缩放、批次校正、特征选择、参考构建、去卷积器、标签模型和不确定性校准都需说明在哪些数据上拟合。
-
-使用严格交叉拟合理论时，相关 nuisance 管线也必须在相应内层重拟合。对每个步骤写明固定规则与学习参数的区别。
-
-### 4. 训练监督与部署输入分开审计
-
-H&E-only 推理不能读取目标样本 RNA、由该 RNA 导出的组成/区室标签，或依赖这些数据生成的输入特征。
-
-额外参考、邻近表达、测试域适配、transductive 信息和外部标注分别声明，并在匹配信息预算下比较。
-
-所有组成/状态标签说明生成流程与目标基因是否参与，排除循环定义。
-
-### 5. 基础模型预训练污染单独登记
-
-核查患者、切片、公开 benchmark 是否可能进入病理编码器或其他预训练模型；区分确认无重叠、确认重叠与无法核实。
-
-未知不能写成干净；在可行时用明确来源或不重叠的编码器/队列做敏感性检验，并限定泛化主张。
-
-### 6. 指标与统计服务于估计对象
-
-在看最终结果前指定主终点、关键比较和效应方向；同时考察表达误差、相关性、校准、空间结构、生物用途及成本中真正适用的指标。
-
-患者/供体通常是外层推断单位，切片/spot 的层级依赖需保留；随机种子先在相应单位内汇总，不增加样本量。
-
-报告效应量、患者间差异和适当不确定性；多终点、多基因、多亚群的多重比较及探索性分析需要明确处理。不能以 spot 级显著性或少数高表达基因支撑总体结论。
-
-### 7. 为每个主张保留反证路径
-
-使用适当的负对照、标签/配对置换、简单均值或组成基线、数据质量控制、参考/容限扰动、不同模型容量、额外监督控制和替代数据处理。
-
-每种反证针对具体假设，避免机械堆实验。预先说明什么结果会使我们放弃机制解释、收缩适用范围或淘汰候选。
-
-### 8. 假设账本持续更新
-
-每条核心假设标明来源、必要性、可检验程度、现有证据、失效后果和对应实验。区分方法假设、可计算近似和经验选择。
-
-不要把敏感性范围叫置信区间，把预测残差叫真实细胞状态，把相关性叫因果，把可行率叫生物正确性。
-
-## 六、计划维护、实验预算与防偏航
-
-每次开始实质工作先读取 `PLAN.md`、`STATE.md` 和相关决策/实验配置，说明当前工作服务于哪一假设或阶段。不要只凭聊天记忆续跑，也不要把历史计划当成不能修改的承诺。
-
-出现新证据、反证、数据限制、预算变化或实验失败时，先判断是否影响路线、假设或执行顺序；影响时及时更新方案和版本，写清：
-
-**新事实 → 原计划受何影响 → 拟改动 → 验证方式。**
-
-重大主线变化提交给我决定；普通实现调整在授权内推进。不允许无记录改变主终点、删基因/患者、改阈值或延长搜索。
-
-当前阶段为候选数、调参机会、运行时间、存储和重复次数设上限，资源依据实际硬件和小实验估算。预算耗尽而结果不确定时报告不确定及扩展理由，不无声追加算力。
-
-出现反复小修但核心证据不变时，回到缺陷和假设复核，不继续局部优化。候选淘汰由预定证据和失败标准驱动，不机械追求淘汰数量。
-
-统一登记研究过程中不断积累的自由度：尝试过的数据集、终点、预处理、基因集合、参考、模型、阈值和子群。把“多次试验后选中的最好结果”与预定确认结果区分，避免赢家偏差。
-
-在阶段决策、方法锁定和写作前重新检查相关新文献，尤其 2026 年及执行时已出现的后续研究；记录检索差量，不每轮从零搜索。新文献只有实质改变方法差异或证据要求时才触发重评，不追逐每个新预印本。未获要求时不创建后台监测或自动任务。
-
-每轮结束简短更新：
-
-- 实际完成及证据。
-- 未通过或未知项。
-- 方案是否修改。
-- 下一步及其依赖。
-
-文件记录保持精简，常规工作不生成重复日报；计划维护应帮助研究推进，不能代替研究本身。
-
-## 七、文件清理、资源与授权
-
-中间文件按可重建性和证据价值管理，建立简明保留规则：
-
-- 原始输入、源版本/许可、来源和患者映射、冻结协议、关键运行配置、种子、核心指标、必要日志、重要负结果及支撑论文的结果必须保留。
-- 失败候选可以移出活动目录，但保留假设、配置、淘汰理由与最小证据；不要因清理而删掉不利结果和搜索历史。
-- 可复现的缓存、重复渲染、无引用临时文件和冗余中间 checkpoint 可列为清理对象；先查依赖和重建成本，按已明确授权的规则清理。规则尚未批准时先给出具体清单，使用可恢复归档，避免擅自永久删除。
-- 重要迁移/批量操作先建立可恢复保护，核验最终绝对路径；Windows 使用原生 PowerShell 的明确路径操作。归档也要有索引和合理保留期限，不能靠无限复制 ZIP 解决积累。
-- 维护磁盘占用和运行索引；大下载前登记资源名称、来源、版本、大小或其未知状态、用途、保存位置、许可、重复情况及可替代方案。未知大小先用元数据/文件清单核实，不编预算数字。
-
-安装、大型下载、服务器计算、付费资源、接受账户/数据条款及超出既有授权的远程变更，先核对授权。
-
-确需询问时，把具体行动、必要性、大小/成本、风险和替代路径做成可审查清单，再集中提出；不要反复为普通只读检索、可恢复本地编辑和已授权工作设置审批。
-
-密码、token、cookie 和访问密钥不进入报告、源码、日志、Git 或记忆。同步到 GitHub 前核查内容和权限；受限数据只记录合规的获取/复现方法。
-
-## 八、首次执行时立即做什么
-
-1. 读取适用项目规则和已有状态；建立或安全接续桌面项目，登记 A1–A3 冻结，检查本地 Git 和可用远程归属。
-
-2. 创建简洁的分层总方案与状态文件，起草可审计的统一检索协议。
-
-3. 立即开展首轮文献检索与版本去重，优先补齐 2026 年论文/预印本，同时追溯关键早期方法；提交第一版证据图谱和缺陷清单，标明未读全文和待核实项。
-
-4. 基于证据逐步收敛候选方向，再提出可审查的主线选择材料。在此之前保留架构和数据组合的开放性。
-
-默认中文沟通，路径、命令和技术术语保留原文。关键事实附实际来源或可追溯输出。执行中以当前文件、代码、数据、检索和运行结果为准；不要把方案、猜想、模拟验证或他人的主张写成已经取得的研究成果。
+After every context compaction, fully reread this active mandate and the current PLAN.md before resuming substantive work, then reconcile STATE.md, the latest decisions, original evidence and live Git state. Read in bounded segments if tool output is truncated. The user authorizes a new continuation task when context pressure warrants it: save and verify a file-based handoff first, keep the same sole repository and N3 goal, retain failures and pending work, and avoid competing writers. Exact remaining context capacity may be unavailable, so durable checkpoints and full-source recovery remain mandatory even without a task switch. This instruction changes continuity handling, not the selected scientific endpoint or the existing requirement to ask the user to start a concretely needed server.

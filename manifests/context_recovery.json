@@ -1,0 +1,64 @@
+{
+  "schema": "virtualst.context_recovery.v1",
+  "checked_at_utc": "2026-09-24T12:52:26.279608+00:00",
+  "trigger": "Context compaction followed by explicit user continuity instruction D037",
+  "mode": "Full active mandate and plan read in bounded tool-output segments, followed by review of the lead-written amendments",
+  "full_read_files": [
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "bytes": 32877,
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 27299,
+      "sha256": "4c486f89f16a0b338156960a6ef905b9054cfad3d76e1b3388509092a40d47f3"
+    }
+  ],
+  "reconciled_files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8443,
+      "sha256": "77bd5c3686c25fcd61fc7db180366a89ebb817453c01135c01b56230654091c6"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 15457,
+      "sha256": "99b955d3aa5eeb6d9237dc607501f4290aac287f88396911335353ccbfb42129"
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "bytes": 14846,
+      "sha256": "5cd2a140ddba08391c5666a49e659324451177722fb9d892aa2716620ae954e8"
+    },
+    {
+      "path": "DECISIONS.md",
+      "bytes": 61688,
+      "sha256": "3b15be4ab844e76ecefa3bee391ebc9bc3b7e0cbcb8a57f988701c9524791668"
+    },
+    {
+      "path": "outputs/B11_RESULTS.md",
+      "bytes": 9134,
+      "sha256": "da8c4ea1ff19f8b868fccdf1c6df50378b14372c444c4fdc941a5592f881db92"
+    },
+    {
+      "path": "outputs/B12_DESIGN_ENTRY.md",
+      "bytes": 7424,
+      "sha256": "1c29a6b11eea29f0fcbcfd5548947cbeb8b00a5833992fba764f6af4420b9fcf"
+    }
+  ],
+  "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "base_commit_before_closeout": "919ca6662ec91ed9f33b3736cc42666a7fb03aaf",
+  "branch": "main",
+  "dirty_ownership": "Task-owned editorial, B11, provenance and continuity changes; pre-turn worktree was clean",
+  "objective": "N3 reliable spatial molecular queries from histology under matched information, risk and measurement budget",
+  "current_stage": "Stage 3/4; no real-patient scientific validation",
+  "latest_completed_gate": "B11: no demonstrated net gain against the strongest matched comparator",
+  "next_action": "Evaluate B12 identity/absorption before registering or implementing its finite comparison; prepare public-source provenance in parallel",
+  "scientific_jobs_running": false,
+  "delegated_writers_running": false,
+  "budgets": "B11 closed. B12 proposed limits require concrete preregistration; no inherited unused allowance.",
+  "server": "No server needed for this closeout; request the user to start one only with a concrete necessary task.",
+  "task_transfer": "Authorized by D037 when useful; no new task created during this recovery",
+  "limits": "A file receipt documents the recovery procedure and byte identity; it cannot prove perfect semantic recall or expose remaining context capacity."
+}

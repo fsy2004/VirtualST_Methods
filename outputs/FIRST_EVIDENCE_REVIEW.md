@@ -1,49 +1,40 @@
-# VirtualST_Methods 首版证据审查包
+# First VirtualST_Methods evidence review package
 
-检索截止与本版日期：2026-09-18。项目位于 `C:\Users\fsy\Desktop\VirtualST_Methods`；[私有GitHub仓库](https://github.com/fsy2004/VirtualST_Methods)。这是阶段0建立与阶段1首版证据交付，文献检索仍开放；尚无新方法有效性、原创性或期刊适配完成结论。
+> Historical English reconstruction of the 2026-09-18 Stage 0/Stage 1 snapshot. Search was open; the rewrite adds no retrieval or scientific run.
 
-## 已完成到什么程度
+The project was at C:\Users\fsy\Desktop\VirtualST_Methods with a [private GitHub repository](https://github.com/fsy2004/VirtualST_Methods). There was no demonstrated new-method efficacy, originality, or completed journal-fit assessment.
 
-| 输出 | 实际范围与边界 |
+| Deliverable | Actual scope and limit |
 |---|---|
-| 研究记录 | 唯一分层PLAN、STATE、决策及检索/实验契约；不预先指定架构或数据组合 |
-| 统一检索 | 55条定向网页查询；PubMed、Europe PMC、Crossref、OpenAlex等实际接口访问；合计142条查询/访问操作日志，失败和限流保留 |
-| 元数据去重 | 994条接口观察→532个精确标识组，折叠462条重复观察；其中30组仅用于端点探测，不算主题纳入；研究族去重仍待完成 |
-| 针对性登记 | 48条研究/资源/软件登记，17条读过正文局部；30条year=2026，但其中GenST有截止日后的正式日期冲突。不是48篇全文完成或48个独立算法 |
-| 题名分流 | 475条初筛：219待全文、174背景、44暂定排除、38不确定。未关联主题队列题名待筛0；所有决定仍属暂定，无完整双人纳排 |
-| 期刊要求 | 已将官方目标、作者/报告要求转成逐项检查，区分官方要求与本项目质量约束；未设任意总分或PCC门槛 |
-| 旧方案保存 | A1–A3保持冻结；28个旧文件与历史3个核心校验值一致；没有读取详细实现、续跑或挪动旧结果 |
-| 记录验证 | 8项身份/版本/绑定行为测试；475条初筛身份、48条登记字段、来源缓存hash核查。全部只支持记录正确性 |
+| Research record | One layered PLAN, STATE, decisions, search and experiment contracts; no architecture or data mixture locked early. |
+| Unified search | 55 targeted web queries; actual interfaces including PubMed, Europe PMC, Crossref, and OpenAlex; 142 logged query/access operations, retaining failures and rate limits. |
+| Metadata deduplication | 994 API observations → 532 exact-identifier groups, folding 462 duplicate observations; 30 groups were endpoint probes, not topical inclusions. Study-family resolution was still open. |
+| Focused registration | 48 studies/resources/software, with 17 partial main-text readings; 30 records carried year=2026, including a GenST formal-date conflict beyond cutoff. These were neither 48 completed full texts nor 48 independent algorithms. |
+| Title routing | 475 provisional screens: 219 to full text, 174 background, 44 tentative exclusion, 38 uncertain. Zero unlinked topical queue titles remained, but no complete dual eligibility review occurred. |
+| Journal expectations | Official aims/author/reporting statements mapped to individual checks, separating official requirements from project quality rules; no arbitrary score or PCC threshold. |
+| Old work | A1–A3 frozen; 28 old files and three historical core hashes matched. No detailed implementation read, rerun, or relocation. |
+| Record checks | Eight identity/version/binding behavior tests; screened identities, 48 registry fields, and source cache hashes checked. These support record integrity only. |
 
-532组元数据和48条针对性登记相互重叠，不能相加。11条初筛无DOI等标识，以非空规范化题名绑定，身份仍需补证。没有下载原始组学、WSI或权重，没有训练、安装、服务器计算或独立复现。
+The 532 metadata groups and 48 focused entries overlap and cannot be summed. Eleven screened records lacked DOI or other identifier and were bound to nonempty normalized titles while awaiting identity evidence. No original omics/WSI/weight download, training, installation, server compute, or independent reproduction occurred.
 
-## 最先改变研究设计的证据
+## Evidence affecting design first
 
-1. **先对齐任务和部署输入。** spot预测、超分辨率、目标RNA补全和细胞表达有不同估计对象。GHIST含固定参考场景，iSCALE含目标ST参与的重建和另行评估的新样本预测；其证据不能直接混为一个H&E-only排行榜。[GHIST原文](https://www.nature.com/articles/s41592-025-02795-z)、[iSCALE原文](https://www.nature.com/articles/s41592-025-02770-8)。
-2. **更复杂模型的增量需要公平对照。** STP-Bench作者报告统一部分表示后排名变化，且简单线性方法值得比较；但该预印本的面板构建、样本排除和患者映射也有待审计。本项目尚未复现，不能据此否定复杂方法或声称已发现新机制。[STP-Bench v1](https://arxiv.org/html/2609.05956v1)。
-3. **现有基准的部分流程不能直接成为本项目确认协议。** 2025基准原文默认使用测试表现选择最佳折，部分基因筛选涉及全体切片。本项目须在对应训练边界内选择并报告全部预定患者结果；观察到流程差异，不等于已经量化其偏差。[原文公开XML](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11814321/fullTextXML)。
-4. **不确定性已有直接竞争研究。** STimage正式版已建模计数分布与集成不确定性；UTOPIA也构成需要查清的竞争线索。后续应比较目标、信息预算、校准条件与迁移限制，不能将“提供不确定性”本身当作新颖性。[STimage正式版](https://www.nature.com/articles/s41467-026-68487-0)、[UTOPIA官方仓库](https://github.com/kaitianjin/UTOPIA)。UTOPIA完整理论条件尚未取得和审计。
-5. **期刊目标应落实为证据要求。** 官方强调重要用途、实质方法改进、验证及可复现描述。相关实例提供设计参照，不能替代本项目证据，也没有统一最低患者数或评分达标规则。[Nature Methods Aims & Scope](https://www.nature.com/nmeth/submission-guidelines/about/aims)、[Reporting standards](https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards)。
+1. Match task and deployment information. Spot prediction, super-resolution, target-RNA completion, and cell expression have different targets. GHIST uses a fixed-reference setting; iSCALE includes target-ST-guided reconstruction and a separately evaluated new-sample prediction setting. Their evidence cannot form one H&E-only leaderboard. [GHIST](https://www.nature.com/articles/s41592-025-02795-z), [iSCALE](https://www.nature.com/articles/s41592-025-02770-8).
+2. Complex-model gain needs a fair control. STP-Bench authors reported ranking changes after partially unifying representations and reasons to compare simple linear methods. Its preprint's panel construction, sample exclusion, and patient mapping still needed audit. This project had not reproduced it, refuted complex methods, or established a new mechanism. [STP-Bench v1](https://arxiv.org/html/2609.05956v1).
+3. Some published benchmark paths cannot be used unchanged as this project's confirmation design. A 2025 paper's default selected a best fold on test performance and some gene filtering used all sections. This project would fit selection within the relevant training boundary and report all planned patient outcomes. The observed process difference was not a quantified bias. [Public XML](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11814321/fullTextXML).
+4. Uncertainty already had close competitors. Published STimage modeled count distributions and ensemble uncertainty; UTOPIA needed fuller condition review. Compare target, information budget, calibration conditions, and transfer rather than claiming "uncertainty" itself as novelty. [STimage publication](https://www.nature.com/articles/s41467-026-68487-0), [UTOPIA official repository](https://github.com/kaitianjin/UTOPIA). UTOPIA full theory conditions had not been obtained then.
+5. Translate the journal target into evidence: important use, substantive improvement, validation, and reproducibility. Related papers guide design, not project evidence, and no universal minimum-patient count or passing score was specified. [Nature Methods Aims](https://www.nature.com/nmeth/submission-guidelines/about/aims), [Reporting standards](https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards).
 
-这些主要是作者报告或原文流程观察（D1）；本项目没有已核实跨来源独立的D2性能缺陷结论，也没有独立重现的D3证据。组成/状态、可恢复性和分布迁移等仍是待检验问题。
+Most findings were author reports or primary-text process observations (D1). The project had no confirmed independent-source D2 performance defect or independent D3 reproduction. Composition/state, information recoverability, and shift remained questions.
 
-## 候选与当前决定
+A1 (context information), A2 (expression gain beyond composition), and A3 (finite-reference sensitivity sets) were registered frozen, with no priority for existing implementation. N1 (representation/architecture gain), N2 (measurement scale and estimand), and N3 (transfer-time reliable reporting/rejection) were candidate problems, not original solutions. The [candidate ledger](https://github.com/fsy2004/VirtualST_Methods/blob/main/literature/candidates.md) listed chain, counterexamples, and stop rules. Evidence then did not support a winner or a submitted mainline choice.
 
-A1（上下文信息）、A2（超越组成的表达增量）、A3（有限参考敏感性集合）仅登记，不获优先权。新增N1（表示与架构增量）、N2（测量尺度与估计对象）、N3（迁移下可靠报告/拒绝）也只是问题候选，尚不构成原创解法。候选链条、反例和停止条件见[候选表](https://github.com/fsy2004/VirtualST_Methods/blob/main/literature/candidates.md)。当前证据不足以推荐赢家，主线选择尚未提交。
+Two record issues were corrected: invalid site-filter syntax in some journal queries was retained and supplemented with corrected queries; independent title review recalled four tentative exclusions, retaining original decisions. No endpoint was changed because of favorable results, and no negative lead was removed.
 
-本轮修正了两类记录问题：期刊组部分site过滤语法无效，保留原查询并补查；独立初筛复核回收4条暂定排除，保留全部原判断。没有据有利结果改研究终点，没有删除负面线索。
+## Open gaps and continuation
 
-## 尚缺什么，下一步解决什么
+Coverage had not saturated: 2026 conference libraries, full-year bioRxiv topical search, and backward/forward tracing were incomplete. Access failures could not be counted as read. GenST date conflict, STimage preprint lineage, GHIST/GHIST+ boundary, and important version-result differences needed verification. Patient/source mapping, pretraining overlap, duplicated sources, true baseline runs, and defect consequences lacked independent checking.
 
-- 来源覆盖未饱和：2026会议库、bioRxiv全年主题检索及前后向引文追踪不完整，访问受限不能写成已读。没有首轮证据冻结。
-- 版本与全文：GenST日期冲突、STimage预印本谱系、GHIST/GHIST+边界以及重要结果变化需核验；先深读能改变候选判断的原文/补充/配置。
-- 科学证据：患者/源样本映射、预训练重叠、同源数据重复、基线真实运行和缺陷后果均未独立核实。
-- 下一批先登记有界预算，完成优先全文与信息预算审计，再列小开发数据的来源、大小、许可和最小否证实验。最终主线仍由用户在具体证据选项形成后决定。
+The next batch needed a bounded budget for important full texts and information-budget audit, followed by source, size, license, and minimum falsification plan for a small development dataset. The user would choose the mainline after concrete options. L0 remained unchanged; D004–D007 held sequence and corrections. Real data, theory transfer, model design, and confirmation experiments had not begun at this snapshot.
 
-研究范围和L0目标未改变；近期顺序及纠错已写入DECISIONS D004–D007。真实数据、理论迁移、模型设计及确认实验均尚未启动。
-
-## 接续入口
-
-[总方案](https://github.com/fsy2004/VirtualST_Methods/blob/main/PLAN.md) · [当前状态](https://github.com/fsy2004/VirtualST_Methods/blob/main/STATE.md) · [检索覆盖与缺漏](https://github.com/fsy2004/VirtualST_Methods/blob/main/literature/search_coverage.md) · [任务和证据图谱](https://github.com/fsy2004/VirtualST_Methods/blob/main/literature/evidence_map.md) · [期刊要求矩阵](https://github.com/fsy2004/VirtualST_Methods/blob/main/literature/nature_methods_requirements.md)
-
-私有同步只包含方案、代码、配置、文献元数据及必要小型审查结果。全文响应保留在本地且有hash，仓库不含全文、原始数据、权重或凭据。当前私人协作不等于论文最终公开复现已经完成。
+Continuation links: [PLAN](https://github.com/fsy2004/VirtualST_Methods/blob/main/PLAN.md), [STATE](https://github.com/fsy2004/VirtualST_Methods/blob/main/STATE.md), [search coverage](https://github.com/fsy2004/VirtualST_Methods/blob/main/literature/search_coverage.md), [task/evidence map](https://github.com/fsy2004/VirtualST_Methods/blob/main/literature/evidence_map.md), [journal requirements](https://github.com/fsy2004/VirtualST_Methods/blob/main/literature/nature_methods_requirements.md). Private synchronization contained plans, code, configuration, literature metadata, and small review outputs. Full-text responses remained local with hashes; raw data, weights, and credentials were excluded. Private collaboration was not completed public reproducibility.

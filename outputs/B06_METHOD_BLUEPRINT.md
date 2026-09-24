@@ -1,49 +1,47 @@
-# N1/N3 原创方法候选与实施准备
+# B06 N1/N3 candidate mechanisms and implementation preparation
 
-2026-09-19；本批按用户D020将重心转为方法、理论和代码。H800或RTX PRO 6000作为后续证据链的算力选项，当前没有租赁、远程启动、安装或新数据/权重下载。
+> Historical English reconstruction of the 2026-09-19 D020 result. No new run, rental, installation, data acquisition, or scientific claim is implied.
 
-## 可审查结果
+The user shifted B06 toward method, theory, and code. H800 or RTX PRO 6000 were options for later evidence work; no server rental or remote run, install, or raw-data/weight download occurred.
 
-|候选|本批形成的技术方案|实质差异需证明什么|当前最大风险|
+| Candidate | Technical design made in B06 | Substantive difference to establish | Largest risk then |
 |---|---|---|---|
-|N1|计数双条件关系目标、相容神经交互场、图覆盖、关系不被点损失改写的水平恢复|在同网络/同信息条件下，超越直接条件模型与简单count/context/乘积准矩；改善可解释的关系用途|一般NB破坏Fisher条件law；保护也阻止点监督修复关系错误；可能只是已知估计器的实现组合|
-|N3|错误集合的语义代价、可训练共享参照几何、患者校准、一维精确报告oracle|与max/sum单原子score、完整残差预算及同生成底座比较，证明固定原子纯度下有额外用途|独立校准K与患者shift；最初仅≤24等面积原子/单参考；简单semantic score可能已经足够|
+| N1 | Count-based double-conditional relation target, coherent neural interaction field, graph coverage, and level restoration protected from point-loss rewrite. | At matched network and information, beat direct conditional models and simple count/context/product-moment controls on interpretable relation use. | General NB breaks Fisher conditional law; protection blocks point supervision from fixing relation bias; design might combine known estimators. |
+| N3 | Semantic cost of error sets, trainable shared-reference geometry, patient calibration, and exact one-dimensional report oracle. | Show utility at fixed atom purity against max/sum single-atom scores, complete-residual budget, and the same generative base. | Independent calibration K and patient shift; first version restricted to ≤24 equal-area atoms and one reference; simple semantic scoring might suffice. |
 
-N3的任务—推断机制差异目前更具体，N1保留但对直接等价更严格检查。不把这项判断当真实性能排序，不强行合成一个模型/论文，不增加第三路线。Nature Methods的检查落实在完整规范中，当前没有“达标”判断。
+N3's task-to-inference mechanism distinction was more concrete, while N1 required stricter direct-equivalence review. That was not a real-performance ranking. No forced combined model or paper and no third route followed. There was no Nature Methods achievement verdict.
 
-完整设计： [method_spec_v0.2.md](../protocols/method_spec_v0.2.md)，包含对象/信息流、推导、训练/部署、成本、R0–R4证据链、对照、压力/确认/复现、服务器实施顺序及未冻结字段。七列跨领域迁移和2026竞争来源：[N1](../literature/mechanism_n1_b06.md)、[N3](../literature/mechanism_n3_b06.md)、[独立竞争](../literature/competition_b06.md)。
+[Full v0.2 specification](../protocols/method_spec_v0.2.md) gives objects, information flow, derivations, train/deploy contracts, cost, R0–R4 evidence chain, comparators, stress, confirmation, reproduction, server order, and unfrozen fields. Seven-column transfers and 2026 competition sources are in [N1](../literature/mechanism_n1_b06.md), [N3](../literature/mechanism_n3_b06.md), and [competition](../literature/competition_b06.md). The editable [SVG architecture](B06_METHOD_ARCHITECTURE.svg) came from src/draw_method_architecture.py; its ignored work/b06_root/architecture.png preview was visually checked for text, paths, and boundaries. It depicts proposed mechanism and implementation flow, not fabricated real results.
 
-架构图为可编辑 [SVG](B06_METHOD_ARCHITECTURE.svg)，生成器 `src/draw_method_architecture.py`；渲染预览在被忽略的 `work/b06_root/architecture.png`，已目视检查文字、路径和边界。图示的是候选方案，不含虚构真实结果。
+## Implementation and replay at that time
 
-## 模型与复跑
+Core modules were src/n1_conditional_field.py, src/n1_product_moment.py, and src/n3_semantic_budget.py: differentiable conditional target and two-branch neural field, plus differentiable geometry head and rational exact inference. The max/sum/full-residual controls were retained. Official theory transfer and the project's transparent implementation were distinguished; unverified-license code was not copied.
 
-核心实现：`src/n1_conditional_field.py`、`src/n1_product_moment.py`、`src/n3_semantic_budget.py`。前者可微条件目标与双分支神经场；后者可微几何head与有理精确推断，并保留marginal_max/sum/full_residual对照。官方理论转移与自行透明实现分别注明，没有复制未核许可代码。
+src/method_training.py connected audited complete-section features and original counts. fit_n1_sections bound train role, numerical rows, source patient, fixed gene/spot order, and support hash; used two optimizers, patient-equal weighting, step and wall limits, and explicit completion. predict_n1_features had no RNA argument and withdrew point output for disconnected graphs. A source/hash declaration was consistency evidence, not proof of real provenance. CUDA path had not been exercised.
 
-`src/method_training.py`连接已审计的整切片特征/原counts：`fit_n1_sections`绑定train角色、数值行与来源患者，固定基因/spot顺序及support hash；两个optimizer、患者等权、step/wall上限和明确完成状态。`predict_n1_features`无RNA参数，断连图撤下点输出。来源/hash只是声明一致性，不能证明真实来源；CUDA代码路径尚未实测。调用见方法规范的实施入口。
+Recorded commands:
 
-```powershell
-Set-Location 'C:\Users\fsy\Desktop\VirtualST_Methods'
-python -m unittest discover -s tests -v
-python -m src.run_method_behavior --output work/b06_replay_unique
-python src/server_preflight.py
-```
+    Set-Location 'C:\Users\fsy\Desktop\VirtualST_Methods'
+    python -m unittest discover -s tests -v
+    python -m src.run_method_behavior --output work/b06_replay_unique
+    python src/server_preflight.py
 
-人工集成运行各分支3步，9次optimizer更新、固定seed，无参数搜索。N1关系在level更新后逐值保持，重建double contrast误差约1.25e-16，checkpoint回读一致；N3head梯度和精确oracle可调用。结果与源hash见 `experiments/B06_behavior/`。这些不是跨患者训练、校准成功率或真实性能证据。preflight只读当前运行时，不验证服务器吞吐或授权。
+The artificial integration took three steps per branch and nine optimizer updates total at fixed seed, without parameter search. N1 relation values stayed unchanged after level updates; reconstructed double-contrast error was about 1.25e-16; checkpoint values restored equally. N3 geometry-head gradients and exact oracle were callable. experiments/B06_behavior/ held results and source hashes. None of this was cross-patient scientific training, calibration success rate, or real performance. server_preflight was read-only for the current runtime and did not verify server throughput or permission.
 
-最终110项测试通过；独立训练入口审查进一步修复包导入、字符串计数ID容器、非法counts类型及optimizer后非有限参数不得返回成功。修复前失败和修复后实际输出均保留，没有用全量通过掩盖反例。
+The final 110 tests passed. A separate training-entry review repaired package import, string-count ID containers, invalid count types, and nonfinite post-optimizer parameters falsely returning success. Failures before and actual outputs after repair remained visible; passing tests did not erase counterexamples.
 
-## 独立审查改变了什么
+## What independent review corrected
 
-- N1直接logZ相减在极端odds出现负NLL，修为以观测表为锚的精确权重递推，未截断支持。
-- N1断连图有额外component×gene自由度，当前点head无法补全；限定为关系输出，不能强连组织空隙。
-- N1独立NB下均值关系与条件分布目标可以不同。规范撤下把Fisher held-out NLL单独作为普遍主终点的建议；真实用途与测量先定对象，再冻结端点。
-- N3字符串患者容器被误拆成多个单位、漏拒部分未知ID，已先复现后修复并独立重测。
-- N3同geometry下semantic预算可行族包含完整残差方案，但不能据此声称贪心效用必增；max/sum简单semantic对照进入实现。
+- At extreme odds, direct subtraction of N1 logZ produced negative NLL. Exact weight recurrence anchored at the observed table replaced it without truncating support.
+- A disconnected N1 graph had extra component×gene freedoms, beyond the current point head; output was limited to relations instead of connecting tissue gaps.
+- Under independent NB, mean relation and conditional-law targets diverged. The specification withdrew Fisher held-out NLL as a universal primary endpoint; real use and measurement must choose the target before endpoint freeze.
+- N3 erroneously split a string patient container into several units and missed some unknown IDs; the failures were reproduced before repair and independently retested.
+- With the same geometry, the semantic budget's certifiable family contains the full-residual version, but that does not ensure greedy utility increases. Simple max/sum semantic controls entered implementation.
 
-完整证据及负例见 [独立审查](../literature/b06_independent_review.md)。代理一致不算科学验证；这里的审查贡献是实际发现错误、构造反例和核算小例。
+The [independent review](../literature/b06_independent_review.md) contains detailed evidence and negatives. Agent agreement was not science validation; concrete error discovery, counterexamples, and small-case calculations were the review's contribution.
 
-## 实施前还缺什么
+## Remaining study prerequisites
 
-原始来源/患者/切片/坐标/物理尺度、编码器许可与预训练交集、基因/程序/参考/阈值、真实主端点及患者拆分尚需闭合。模型层已准备，原始WSI到合法固定特征的全流程尚未验证；不能提交服务器就宣称真实实验可直接启动。N3所有fit之外还需足够独立calibration患者，GPU不能增加独立样本数。
+Original source, patient, section, coordinates, and physical scale; encoder license and pretraining intersection; genes/programs, reference and thresholds; real primary endpoints; and patient splits still needed closure. Model modules were available, but original WSI to legal frozen features had not been verified end to end. Submitting to a server would not make real experiments ready. N3 also required enough independent calibration patients; GPU memory could not create them.
 
-下一步围绕这两个具体方法连接审计后的特征，先做R0/R1最小真实否证；数据许可或大资源要一次给具体大小/用途/替代清单，再进入获授权的运行。方法和公平对照无须等待租卡才能完善。正式规模、hyperparameter搜索总额和确认队列在真实测量/小批计时后冻结；任何真实主线改变仍由用户决定。
+The intended next step was to connect both methods to audited features and first perform small R0/R1 real falsification. A request for data license or large resources would provide a concrete size, purpose, and alternative inventory; only an authorized run would follow. Fair comparators and method specification could improve without renting a card. Full training scope, total hyperparameter search, and confirmation cohort would freeze after real measurement and small-batch timing. Material mainline changes remained the user's decision.

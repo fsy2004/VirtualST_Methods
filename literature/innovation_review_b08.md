@@ -1,138 +1,124 @@
-# B08 独立任务推导、用途与竞争审查
+# B08: Independent task derivation, intended use, and adversarial comparison
 
-## 1. 检索前的独立构思记录
+## Preserved pre-search design record
 
-保存时间：2026-09-19T08:40:00Z（clock工具在首次写入后立即返回；首次B08网络检索尚未开始）。依据：原始研究prompt、D024、N1/N3已有任务约束、B06/B07反例与本人已有知识。这里的“独立”指本轮先从任务推导并冻结草案，再查近邻；不意味着无知识先验，也不能证明优先权或原创性。以下最多两个概念均服务已选问题，不额外晋级第三路线，不修改原型。
+The initial ideas were saved at **2026-09-19T08:40:00Z**. The clock tool returned immediately after the first write, before this B08 pass's first web search. Inputs were the original research prompt, D024, the established N1/N3 task constraints, B06/B07 counterexamples, and the reviewer's prior knowledge. “Independent” here means deriving and freezing a task-specific proposal *before searching its nearest neighbors in this round*. It does not mean absence of prior knowledge, demonstrate research priority, or establish originality. At most two concepts serve the already selected problems; no third route was promoted and no prototype was modified.
 
-### 概念 I：N1不必保护所有关系，保护训练中可重复迁移的关系子空间
+### Concept I: N1 should protect transferable relationship directions, not every relationship
 
-任务冲突：原型把全部double contrast隔离于point梯度；这既可能防止patient-level捷径，也会阻止点监督修复本来可迁移的交互。某些形态—表达关系随组织背景改变，某些跨患者稳定；两者都应能在完整spot预测中表示，不能把全部背景变化叫技术噪声。
+**Problem.** The prototype isolates every double contrast from the point-loss gradient. This can prevent patient-level shortcuts, but it can also stop point supervision from correcting a relationship that is systematically wrong. Some morphology–expression relationships change with tissue context while others transfer across patients. A complete spot prediction must represent both; background change is not universally technical noise.
 
-独立推导的改动：从预先定义、服务真实区域/程序对比的线性查询族L出发，在训练患者间估计这些可测局部变化的稳定支持，并用训练内留出与H&E上下文决定一个有限秩关系子空间P。预测仍为完整spot×gene场，但只让直接point目标沿未保护方向更新；P内由关系目标更新，P外允许context-dependent correction。B06“全部关系保护”和“完全联合”是两个端点。P不能利用目标患者RNA；未知context没有支持时显式退回直接模型或不做迁移主张。
+**Pre-search proposal.** Start with a predefined family `L` of linear queries serving real region/program comparisons. Estimate support for repeatable, H&E-measurable local variation across *training patients*; use inner held-out patients and visible context to select a finite-rank relationship subspace `P`. The predictor still outputs every spot and gene. The direct point objective updates only unprotected directions, protected directions receive relationship supervision, and the complement permits context-dependent correction. B06 full protection and fully joint fitting are endpoint controls. No target-patient RNA may define `P`; outside observed contextual support, fall back to a direct model or refrain from a transfer claim.
 
-可成立的创新命题（待查重/实证）：**如果训练中可估计的关系支持可以预测新患者哪些局部变化值得保护，那么对这些方向作有条件的梯度/输出约束，可同时减少跨患者局部用途错误与避免全面保护损害点值。** 关键不是“多一个gate”，而是从任务支持估计到可反驳输出行为的链接；当前没有该链接的证明。
+The falsifiable innovation hypothesis was: **if support inferred in development patients predicts which local variations deserve protection in a new patient, conditional gradient/output constraints might reduce patient-transfer errors without the point-value cost of full protection.** A gate itself is not the contribution. The missing link is from support estimation to externally testable output behavior; no proof of it exists.
 
-最简单反证：同容量shared/context模型或PCGrad已经同样有效；P与随机同秩子空间无异；它只选择高表达/高组成差异的容易方向；P在训练患者间稳定却在新context改变符号。必须比较全部保护、完全联合、训练固定同秩随机子空间、相同支持筛选但不保护等；P学习的额外标签与验证机会计入预算。若没有incremental能力，归为训练工程，不宣称新范式。
+Cheap adversarial controls include a same-capacity shared/context model, PCGrad, a random subspace of the same rank, selection of the same support without protection, full protection, and fully joint fitting. Check whether `P` merely chooses highly expressed or composition-driven easy directions, and whether an apparently stable direction reverses under new context. Count selector labels and validation opportunities in the budget. If no incremental capability remains, call it training engineering rather than a new paradigm. Stable association is not causal invariance; few patients make `P` noisy; a direction stable in training need not transfer. If it is only gradient-conflict filtering, compare native multitask/domain-generalization projections. A cheap falsification should precede a new large network.
 
-硬伤：稳定关联不能等同因果不变性；少患者估P极不稳，学习P会增加自由度；直接估出的“稳定方向”不保证新患者可迁移。若它只是经验梯度冲突过滤，与现有多任务/域泛化投影算法可能等价，必须查清。低成本否证可以早于新增网络。
+The practical use would be to preserve H&E-supported program hotspots/boundary contrasts in unseen patients to guide independent RNA in-situ or protein validation. Endpoints include truly heterogeneous regions captured by the selection, paired regional contrasts, and complete spot error—not mean PCC alone. Lower wasted sampling is a potential translational benefit; there is no clinical-use claim.
 
-拟议实际用途：在未见患者中保留由H&E可支持的程序热点/边界差异，用于决定哪些组织区域值得做独立RNA原位或蛋白验证。比较终点是选区捕获的真实异质性、配对区域contrast与完整spot误差，不能只报平均PCC。潜在转化意义是减少无效取样；没有诊疗可用性主张。
+### Concept II: N3 should spend reliability and measurement budgets on heterogeneous regions
 
-### 概念 II：N3把可靠性预算用于有限测量预算下的异质区域选择
+**Problem.** Choosing `K` regions for orthogonal assays by the most confidently “high” predicted signal can put them all in one common compartment, missing rare boundaries or different program states. Larger certified area alone does not equal sampling value, and coarsening regions changes the meaning of an atom.
 
-任务冲突：在一张组织图上选K个区域做正交测量，仅报告最有把握的“高区域”可能全部落在同一个常见区室，错过不同程序状态或稀有边界。只扩大正确区域面积不能代表取样价值；将区域粗化又会改变原子含义。
+**Pre-search proposal.** Output auditable atom/region-between-program contrast queries and `K` physically feasible sampling regions. Each query retains a fixed resolution, direction, and effect threshold. Multiple shared references and pairwise comparisons are allowed through a linear contrast matrix applied to one underlying expression field. Calibrate the cost of erroneous query *combinations* for one patient, then select physically measurable regions under a budget to cover prespecified distinct morphological/program patterns. Report which contrasts are certified and which unresolved directions must not be treated as known.
 
-独立推导的改动：将输出定义为一组可审计的原子/区域间程序对比查询，以及对应的K个物理采样区域。每个查询保留同一分辨率、方向与效应门槛；允许多个共享参照或成对比较，用线性contrast矩阵把同一底层表达场映射到查询。先校准一位患者的错误查询组合代价，再在预算内选择覆盖预定不同形态/程序模式且物理可采样的区域集；报告哪些对比得到认证，以及哪些不确定方向不应当作已知。
+The falsifiable innovation hypothesis was: **at equal `K`, orthogonal assay budget, and erroneous-query risk, selection informed by shared references and interquery dependence could recover more real repeatable spatial heterogeneity than independent ROI intervals, highest mean, or standard diversity sampling.** Conformal tools supply a risk budget; possible value lies in a task- and action-aligned score, safe tractable selection, and useful outcomes.
 
-可成立的创新命题（待查重/实证）：**在同样K次正交测量与错误查询风险下，利用参照共享结构及查询间依赖选择区域，比对每个ROI独立置信阈值/最高均值/标准多样性取样，发现更多真实、可重复的空间异质性。** 借鉴conformal只是给预算，潜在贡献应来自与空间查询/采样动作一致的score、可计算安全选择和有用途的结果。
+The candidate computation extends B06's one-dimensional shared reference to a predeclared multireference/query graph and low-rank error structure; bound the cost of the worst `k` errors safely or solve a finite version with a certificate. Multireference structure may revive a combinatorial problem. Compare generic robust optimization, max/sum scores, random/image diversity, and native excursion sets. If a lower bound is too loose, stop that solver rather than restrict the use to a single convenient toy case.
 
-算法差异候选：把B06一维shared-reference改为由预定多参照/查询图诱导的低秩误差结构；对最坏k错误求安全下界或有证书的有限求解。独立推导判断：一般多参照不再一维，可能恢复组合困难。必须保留通用robust optimization/简单max-sum/随机或图像多样性/原生excursion对照；若安全下界太松，停止该求解器而不是把用途裁成唯一小例。
+Risk control concerns **reported-query errors**. It does not guarantee detection of every rare state, information gain after measurement, or optimal regret; those need measured utility. Query family, programs, `K`, and sampling cost must be fixed before evaluation. Target RNA is available only to score a held-out example or after a permitted downstream assay. A use case without a morphology-visible target and clear measured program difference cannot be dressed up as “clinical heterogeneity.” A retrospective masked-sampling study on complete ST can evaluate the decision, but is neither prospective sampling nor clinical validation.
 
-硬伤：风险约束只保证已报查询错误率，不保证发现全部稀有状态、采样后信息增益或最优regret；这些需要独立测量定义效用。尚未找到形态中可见、实测程序差异清楚的用途时，不能用“临床异质性”作包装。query family、程序、K与采样成本在评价前预定；目标RNA只在评价/获准的后续测量阶段可见。
+## Post-search assessment and adjacent use evidence
 
-拟议实际用途：依据常规H&E为一个预定程序选择空间分离、对比明确的组织区域做RNA原位/蛋白或更深空间测量；终点为固定测量次数下命中的独立确认程序差异/稀有区域，以及误导性对比数。可先在已有完整ST上做遮蔽后模拟取样的真实数据回顾性实验；该实验是决策评估，不等于前瞻采样或临床验证。
+The following assessment was made on 19 September 2026 UTC **after** the design above was frozen. The pre-search record and its work snapshot are retained. All four keyword searches and 12 direct accesses, including failed or body-size-rejected requests, were used; no additional network search followed. D024 and the user's renewed requirement for a substantial advance on the core defect guide the assessment.
 
-## 2. 随后查新、用途证据与敌对比较
+The strongest N1 question remains how to learn local expression relationships that repeat across patients while allowing relationships that depend on true tissue context to change, improving the *complete* spot expression field. Conditional likelihoods, moment methods, and projection are candidate tools. A substantial improvement could resolve both patient-background shortcutting and overzealous background removal; narrowing success to a few stable high-expression double differences would not.
 
-以下为检索后审查，2026-09-19 UTC；第一部分及其work快照保留，不改写独立构思历史。预算4关键词查询、12直接访问已用完，含访问失败和大文件体未取得的请求；不追加网络。以D024及本轮用户再次强调的“实质推进核心缺陷、允许重大改进”为准。
+The strongest N3 question remains how a complete virtual expression map can support reliable molecular queries and budgeted measurement decisions. Useful outputs include molecular differences, regional comparisons, and capture of heterogeneity, not only per-spot intervals. Shared-error geometry and risk calibration over permissible operations might reduce unhelpful conservatism. Existing conformal theory, decision risk control, and ROI selection do not rule out a major task-specific improvement. Demonstrate fewer wrong follow-ups and more measured spatial differences at the same model, independent patients, assay cost, and error budget.
 
-### 2.1 实质建议：保留完整用途，攻克两个关键难点
+These routes can be evaluated separately. N3 could be a research interface for several predictors without automatically merging the papers or promoting a third route. Four-cell, one-reference, and 24-atom choices are initial implementation constraints. Physical study operations legitimately restrict the operation family; narrowing it to the few easy regions merely to favor the algorithm needs explicit challenge.
 
-**N1值得深入的主创新命题是：把跨患者能重复的局部表达关系与必须由组织上下文修正的关系分开学习，改善完整spot表达场的迁移。** 条件似然、准矩、投影均可作为起点；不要求每个工具新造。潜在重大改进来自解决“患者背景捷径”和“过度去背景丢掉真实生物信息”的共同冲突，不能把结果裁成几个稳定高表达基因的双差。第一部分的选择性保护只是一个可实施机制候选，真正需要证明的是支持估计能预测何时保护有益、何时允许纠错有益。
+| Newly audited neighbor/version | Established capability and information budget | What it means for this project |
+| --- | --- | --- |
+| [TISSUE formal 2024](https://doi.org/10.1038/s41592-024-02184-y); this pass read the [preprint updated 3 September 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10168375/), not the formal full text | Completes unmeasured genes using RNA genes already measured in the target ST and an scRNA reference. It uses gene cross-validation and cell×gene-stratified calibration; downstream uses include multiply imputed differential tests, SVG, filtering/clustering, and supervised learning. The preprint's coverage proposition assumes iid gene columns, which does not directly give a new-patient tail-FDP guarantee. | Expression uncertainty already has substantive downstream precedents. Compare direct transfer of local-variation/stratified-error ideas under matched H&E-only information before claiming incremental spatial-query geometry and patient calibration. Different tasks require a fair configuration; they do not justify excluding TISSUE. |
+| [S2-omics formal 2025](https://doi.org/10.1038/s41556-025-01811-w); this pass read its [21 September 2025 preprint](https://pmc.ncbi.nlm.nih.gov/articles/PMC12458107/) and formal bibliographic record | Clusters H&E representations and chooses ROI/FOV by tissue coverage, category balance, and sample size, with optional priors. ROI choice itself uses no target RNA; subsequent cell-type/community broadcasting uses measured ROI RNA. | Fixed budgets, common/rare morphology, multiple ROIs, and real measurement platforms are already in scope. N3 must add reliable molecular-effect queries and greater measured-heterogeneity benefit; “representative ROI selection” is not new. Broadcasting or model-enhanced labels are not independent biological truth. |
+| [SpatialFinder, 15 April 2026](https://doi.org/10.3389/fbinf.2026.1746714) | MUSK image and PLIP nucleus representations plus active annotation by one pathologist per tissue; approximately 500 μm windows. Four Visium HD tissues are ranked using RNA-marker-derived composition entropy or tumor abundance. | Direct evidence that ROI choice is useful and a strong comparator. Those labels chiefly support composition/tumor-enrichment ranking, not molecular-state differences within composition-matched regions. The article notes top-few evaluation, expert bias, and limited cross-patient generalization. |
+| [GMP, v1 dated 15 March 2026](https://arxiv.org/html/2603.14175v1) | Multimodal domain generalization separates classification/domain gradients; semantic/domain confidence and relative strength choose which task to protect in a conflict. Methods and ablations compare fixed projection, PCGrad, and reverse protection. | Adaptive gradient protection exists. N1 must add transferable expression-relationship support and contextual correction, not rename gradient strength. Native GMP/CAGP transfer is an essential starting competitor. |
 
-**N3值得深入的主创新命题是：使完整虚拟表达图产生可以据此开展空间分子研究的可靠查询和测量决策。** 主张应包括有用的分子差异、区域比较和预算内异质性捕获，而不是仅给每个spot一个区间。共享误差结构和允许操作族的风险校准有机会显著减少无用保守性；已存在conformal、决策风险控制或ROI选择，并不消除重大改进的可能。需要证明在同样模型、独立患者、测量费用和错误预算下，它能减少错误追踪并发现更多实测支持的空间差异。
+The formal S2-omics date was corrected from misleading 2026-related search pages: Crossref records online **2025-11-26**, print **December 2025**, *Nature Cell Biology* **27(12):2225–2238**. Preprint and formal article are one family; textual changes were not compared in this pass. The TISSUE 2023 preprint and 2024 formal article are also one lineage. The preprint's “8/11 datasets” cannot be silently presented as a count of independent formal-version cohorts. Patient independence remains unaudited.
 
-两条可以独立评估，也可将N3作为多种预测器的共用研究接口；本审查不据此自动合并论文或新增第三路线。已有四格、单参照和24原子只是初版实现条件。将用途限制为真实物理操作是合理的，将候选范围限制到算法容易成功的少数区域则需要反证。
+## How to test a substantial improvement in use
 
-### 2.2 新增近邻及其实际证据边界
+The common use is reliable investigation of **spatial heterogeneity across a whole tissue**. Start with retrospective masked evaluation on existing complete ST: in unseen patients the model sees only H&E, produces a complete expression field and region choices, and only then is measured RNA opened to score prespecified region/program contrasts. This cheaply evaluates decisions on that measurement scale, but does not replace prospective sampling or diagnostic validation.
 
-| 原文/版本 | 已有能力与输入预算 | 对本项目的作用与尚可研究处 |
-|---|---|---|
-| [TISSUE，正式版2024](https://doi.org/10.1038/s41592-024-02184-y)；本轮正文读到[2023-09-03更新预印本](https://pmc.ncbi.nlm.nih.gov/articles/PMC10168375/)，正式版正文未取得 | 用目标ST中的已测基因及scRNA参考补全未测基因；按基因交叉验证，细胞×基因分层校准；下游包含multiple imputation差异检验、SVG、过滤/聚类和监督学习。预印本覆盖命题假设基因列iid，不能直接转写为新患者尾部FDP保证 | “表达不确定性改善下游分析”已有实质先例。须比较其局部变异/分层误差思想在H&E-only匹配信息下的直接迁移，再检验空间查询误差结构和患者校准的增量。任务不同应影响公平配置，不构成排除理由 |
-| [S2-omics，正式版2025](https://doi.org/10.1038/s41556-025-01811-w)；本轮读[2025-09-21预印本](https://pmc.ncbi.nlm.nih.gov/articles/PMC12458107/)与正式题录 | H&E基础表示聚类；以组织覆盖、类别均衡、取样规模选ROI/FOV；可加入先验。ROI选择本身不需目标RNA，后续cell-type/community broadcasting需要已测ROI RNA | 已覆盖固定预算、常见/稀有形态、多ROI及实际测量平台。N3应争取分子效应查询的可靠性与更高实测异质性收益，不能把“代表性ROI选择”说成新方向。其broadcasting及模型增强标签不能替代独立生物真值 |
-| [SpatialFinder，2026-04-15](https://doi.org/10.3389/fbinf.2026.1746714) | MUSK图像表示、PLIP核表示及单病理专家在每张组织的主动标注；选择约500μm窗口。四种Visium HD组织上，以RNA marker派生的组成熵或肿瘤丰度排名评估 | 直接证明ROI问题有实际需求，也构成强对照。该真值主要支持组成/肿瘤富集排序，不能自动支持组成相近的分子状态差异。原文承认top-few、专家偏倚、跨患者推广仍有限 |
-| [GMP，2026-03-15v1](https://arxiv.org/html/2603.14175v1) | 多模态域泛化；分开分类/域目标梯度，用语义/域置信度调节；冲突时保留较弱任务、投影较强任务。§Method及消融直接比较固定投影、PCGrad与反向保护 | “动态选择保护哪条梯度”已存在。N1的差异必须是可迁移表达关系支持和上下文纠错，而非将梯度强弱换名；GMP/CAGP原生直接迁移是必要竞争起点 |
+- For **N1**, require simultaneous improvement in complete-map patient-transfer error and within-patient spatial-contrast error. In prespecified cases such as composition-matched regions with different background levels, boundaries, or rare areas, the support rule should predict when protection and correction help. Retain all patients, low-expression targets, and negative results; selected easy relationships cannot stand for whole-field performance.
+- For **N3**, count distinct predeclared program–region contrasts confirmed by independent measurements at identical physical area/ROI count/cost; also count misleading contrasts and useful regions missed. Error control, discoveries, rare-region recall, and cost are separate outcomes. A risk guarantee does not grant the latter three.
+- **A reference consumes budget.** For edge versus tumor interior or lesion versus nearby reference queries, both target and reference ROIs cost measurement. Existing reference RNA is extra deployment information and must be given to every comparator, not treated as free truth.
+- **Do not self-validate with a proxy.** RNA-marker composition labels, RNA deconvolution, broadcasting, and model residuals have distinct targets. None is universal cell-state ground truth. Composition-matched molecular states need independent assay evidence for prespecified programs where possible, and RNA–protein discordance must be retained.
 
-S2年份已纠正：Crossref正式元数据为online **2025-11-26**、print **2025-12**，Nature Cell Biology 27(12):2225–2238；不得因检索返回2026相关页面而记为2026首发。预印本与正式版同族保留，但本轮未比较正文改动。TISSUE同样保留2023预印本→2024正式版谱系，不能把预印本中的8/11数据集混用为正式版独立队列数；当前未审患者独立性。
+The full gastric Xenium example in S2 supports retrospective region discrimination. Its colon example has partially unmeasured regions; its kidney example uses consistency with augmented predicted labels. SpatialFinder's marker-composition ranking is a reusable baseline task, not the final molecular-state endpoint. These applications establish value of the problem, not benefit of the proposed method.
+## Concept I after review: selective protection in a complete expression field
 
-### 2.3 用途应怎样验证，才有“大进步”的含义
+### Computable object and architectural distinction
 
-以**完整组织中空间异质性的可靠研究**为共同用途。首先做已有完整ST的回顾性遮蔽评价：在未见患者上，模型只看H&E生成完整表达及选区；随后开启实测RNA，评估预先指定的区域/程序对比。该设计能低成本测量实际决策收益，仍不能代替前瞻性取样或诊疗验证。
+The present fully protected head has the same double contrasts as the identically initialized direct relationship model. This only proves that point-loss updates cannot change those contrasts; it does **not** prove that they are correct. It also prevents repair of interaction errors caused by true context. Preserve complete spot×gene output, with a shared relationship field `H`, contextual correction `C`, and a global-level readout. Apply hard or soft constraints only to relationships supported by training evidence.
 
-- **N1主要结果**：跨患者完整表达误差与患者内空间对比误差同时改善；在组成相近、背景水平不同、边界/稀有区域等预定情境中，支持规则能预测保护和纠错的受益方向。要保留所有患者、低表达与负结果，不能只对选出的容易关系宣称完整场改善。
-- **N3主要结果**：相同物理面积/ROI数量/测量预算下，独立测量确认了多少不同的预定程序—区域对比，误导性对比有多少，漏掉了多少有用途区域。分别报告错误控制、发现收益、稀有区域召回和成本；风险控制本身不保证后三项。
-- **参照也计成本**：若查询为肿瘤边缘相对内部或病灶相对邻近参照，目标与参照ROI都占测量预算。已有参照RNA应列为额外部署信息并给所有对照；不能把参照测量作为免费真值。
-- **不靠代理自证**：RNA marker组成标签、RNA去卷积、broadcasting、模型预测残差各有具体对象；它们不是普遍细胞状态真值。组成相近的状态差异应由预定基因程序的独立测量或适用正交证据支持；RNA—蛋白不一致也要保留。
+Spot counts and geometries differ across patients. **A matrix subspace indexed by one patient's spots cannot be reused directly** on another. Define query operators `Q_X` in shared gene/program coordinates, physical radius, and H&E context. Estimate which queries merit protection on held-out development patients, then form `A_X=P_X Q_X` for a new slide. The hard version imposes `A_X C=0`; a standard linear correction is `C_safe=(I−A_X^+ A_X)C`. Soft shrinkage offers a bias–variance alternative. Neither is new linear algebra. Unprotected relationships can still vary with whole-slide context.
 
-S2的胃癌完整Xenium例支持回顾性选区有区分力；其结肠例部分区域未测、肾脏例使用增强预测标签一致性，分别有证据边界。SpatialFinder的marker组成排序是可复用基线任务，而非最终分子状态终点。原论文的应用表明问题有价值；本项目收益仍未观测。
+The gradient path and expression scale must be explicit. The point readout must use `stopgrad(H)` if a point loss would otherwise alter protected relationships through `H`; constraining `C` alone would fail. The relationship objective still updates `H`. Apply `A` to one prespecified expression-scale field. Protecting a linear log-mean contrast does not automatically preserve a program difference in raw counts; a nonlinear program query needs a separate derived constraint and evaluation. The global-level readout must also lie in `ker(A)` if it could otherwise bypass protection.
 
-## 3. 对概念I的深化：完整表达场的选择性关系保护
+“Support” means predictive evidence in training patients, not identifiability, causal invariance, or a guarantee in unseen domains. Fit support and its threshold entirely in inner training patients. With few patients, begin with prespecified low-dimensional query candidates, local support estimation, and a direct no-learned-`P` comparator. This limits estimation degrees of freedom; it does not redefine the final target as a few genes.
 
-### 3.1 可计算对象与架构差异
+| Adjacent method/object | Conditions and direct transfer | What N1 would change | Falsifiable consequence |
+| --- | --- | --- | --- |
+| **PCGrad/GMP:** multitask gradient interference and update choice. GMP uses task/domain confidence and relative strength to select protected gradient directions. | Point and relationship gradients can be defined. Native negative-inner-product/strength projection may improve optimization, but a weak gradient is not evidence that a relationship transfers. | Estimate protection support from inner held-out patients and query semantics, retaining visible-context correction. | The support index must predict new-patient benefit by relationship type. If PCGrad/CAGP works equally well, the proposed task adaptation lacks incremental evidence. |
+| **Conditional Poisson or cross-product moments:** relationship estimation under their respective count/moment conditions; NB conditional law differs from Poisson. | Real measurement assumptions need audit. Direct moment estimators are strong alternatives. A relationship field plus arbitrary point head is a native design. | Full protection blocks wrong-interaction correction; fully joint training can be dominated by aggregate point loss. Protect only supported subspace and correct the complement, with complete-expression evaluation unchanged. | Explainable benefit over *both* endpoints, not merely extra context or parameters. |
+| **Linear-constraint projection:** feasible correction given fixed or rule-generated `A`, controlled pseudoinverse/numerical error. | Patients require compatible query semantics and physical scale. Native projection already enforces `A C=0`. | Train-only support decides which `A` to protect, with random/fixed-`A` controls. | Removing support learning or substituting a same-rank random `A` should lose benefit; otherwise this is regularization engineering. |
 
-当前全保护头的双对比与同初始化直接关系模型相同；这只能保证点损失不改关系，不能保证关系正确。它也无法修复真实上下文导致的interaction误差。建议把完整spot×gene场保留为输出，以共享关系场H、上下文纠正C及整体水平读出构成预测，而让被支持关系满足硬/软保护约束。
+The minimum fair design keeps the same representation, context, and capacity for Poisson, NB, conditional, and product-moment estimators; fully protected and fully joint training; PCGrad or native GMP/CAGP; random/fixed same-rank protection; and support selection used only for weighting without protection. It need not train every expensive network at once. Establish incremental behavior on shared features and small fixed models, then compare strong representations and official competitors.
 
-跨患者spot图和spot数不同，**P不能直接沿用某一患者矩阵的坐标**。需要在共享基因/程序、物理半径和H&E上下文中定义关系查询Q_X，利用训练患者内部留出估计哪些查询应保护，再对新片得到A_X=P_X Q_X。硬版本要求A_X C=0，可用已知线性投影C_safe=(I−A_X^+A_X)C实现；软版本可作为偏差—方差替代。二者都不是新线性代数定理。完整输出继续保有不在受保护关系中的上下文变化。
+Three prior falsification cases sharpen interpretation:
 
-保护还需明确梯度和尺度：点读出使用stopgrad(H)，否则点损失仍可经H改变受保护关系，单独约束C无效。关系目标仍正常更新H。A必须作用于同一预定尺度的场；若H是log均值，保持线性log对比不能直接称保持原计数均值的程序差异，非线性程序查询需另推约束/评价。整体水平读出也必须属于所保护A的核，否则同样能绕开保护。
+1. **Support is not guaranteed transfer.** If all development patients share one relationship sign but a new patient has an H&E-invisible opposite biological state, every support rule learned from development can fail. This rules out arbitrary-shift validity, though an empirically visible-context benefit remains possible.
+2. **Visible context can make protection redundant.** If `Delta=(1−2z)f(I)` with visible `z`, a direct relationship/context model with the same `z` may solve the task. Any gain cannot automatically be credited to protection.
+3. **Simple configuration may explain everything.** If random same-rank projection, ordinary loss weighting, or additional context replicates the gain—or complete spot error worsens without greater use benefit—withdraw this mechanism explanation. Keep the N1 question, revise target or architecture, and do not hunt for a narrow unoccupied corner.
 
-这里的“支持”是训练证据下的预测性支持，不是可辨识性、因果不变性或未见域保证。支持估计及选择阈值必须只用训练患者内层资料。少患者时先用固定低维候选查询、局部支持估计和不学习P的直接对照，避免新gate带来无边界调参；这属于估计预算约束，不是最终只能分析少数基因。
+The mechanism merits a real test, but the full chain from **support estimation → protection policy → benefit in external patients** remains unproved. A computed projection is no answer to whether support can be estimated from the available patient count.
+## Concept II and the lead agent's operation-family score
 
-### 3.2 最近理论的七列对应
+### Appropriate family and actual difficulty
 
-| 原问题/对象 | 条件 | 本任务满足？ | 直接迁移行为 | 必须改变处 | 拟议修改 | 可反驳后果 |
-|---|---|---|---|---|---|---|
-| PCGrad/GMP：多任务梯度干扰，任务更新 | 有各任务梯度；GMP以任务/域置信与相对强弱选择保护方向 | 可定义点值/关系任务；但梯度弱不等于关系更可信 | 直接按负内积/强弱投影；可能改善优化 | 需判断关系是否跨患者可迁移，而非只判断当步冲突 | 从内层患者留出及query语义估计保护支持；保留上下文纠错 | 支持指标须预测新患者哪类关系保护有益；若PCGrad/CAGP同样好则任务修改缺少增量 |
-| 条件Poisson或cross-product准矩：关系估计 | 各自计数/矩条件；NB条件law不等于Poisson条件law | 真实测量条件待审；直接准矩是强替代 | 直接估完整关系场，再任意加点头 | 全保护禁止改正错误interaction；全联合又可受总体点误差驱动 | 保护支持子空间，允许补空间纠正；所有完整表达评价不变 | 新方法在两端之间取得可解释改善，且不只是附加context或更多参数造成 |
-| 线性约束投影：给定A的可行纠正 | A固定或按既定规则产生；伪逆/近似误差可控 | 不同患者须有一致query语义及物理尺度 | 已知投影可保持A C=0 | A本身该保护什么尚未知，不能由代数推出 | 训练独占支持规则+明确随机/固定A对照 | 去掉支持估计或用同秩随机A会丢失收益；否则投影只是正则化工程 |
+The permitted operation family `F` may reflect platform FOV size, ROI count and connectivity, measured area, anatomical constraints, and predeclared programs. A frozen algorithm may derive it from H&E. These are real physical constraints, not inherently a narrow task. One may not delete difficult regions after viewing calibration RNA or deploy operations outside the calibrated family. Whole tissue, multiple programs, and multiple references are appropriate extension targets; 24 atoms and a one-dimensional solver need not appear as the final scientific claim.
 
-### 3.3 决定性比较与停止条件
+The lead agent defined `T_F=max_{S in F, true FDP(S)>eta} J_eta(S)`, taking 0 if no bad report exists. If complete patients are exchangeable calibration units and the usual upper quantile is `q`, then on `T_F<=q` every permitted report with `J_eta(S)>q` meets the loss limit. The earlier erroneous-set cost `I(E)` is monotone and yields `T_F<=I(E)`, so its quantile cannot rise on the same patient scores with the same geometry. **This is direct conformal risk/decision logic, not a new ordering theorem.** The lead agent handled the final positioning against 2025/2026 decision-risk papers; this review did not repeat those searches.
 
-最小公平比较保留：同表示/同context/同容量的Poisson、NB、conditional和product-moment；全保护、全联合；PCGrad或GMP/CAGP直接迁移；同秩随机/固定保护；相同支持选择但只加权不保护。无需一次训练所有高成本网络，可先在共同特征和固定小模型上验证增量方向，然后再扩大强表示/官方竞品。
+The potential algorithmic problem remains substantial: safe and sufficiently tight certificates over physically realistic `F` with many shared references/programs, using expression-error structure to move from all-field conservatism to operation-related mistakes. Compare generic CRC and robust optimization under the *same* `F`, along with max/sum semantic scores. A method need not invent each statistical tool, but must change computational reach or useful spatial information convincingly.
 
-三项先验反证：
+### Both certificate inequalities must point the right way
 
-1. **支持不等于迁移**：训练中所有患者有同符号关系，新患者存在H&E无法区分的反向生物状态，则任何训练支持规则都可失败。这否定任意shift保证，不否定可观测context下的经验改进。
-2. **可观测context的充分替代**：若关系Δ=(1−2z)f(I)且z可见，加入相同z的直接关系/上下文模型已可解决；新方法不能将这个收益归因于保护。应先击败该对照。
-3. **简单配置完全解释**：同秩随机投影、普通loss权重或多给context即可复制收益，或完整spot误差恶化且未带来更重要用途改进，则撤回该机制主张。保留N1问题，改进目标或架构，不为避重合寻找小角落。
+- At **deployment**, if exact `J_eta(S)` is unavailable, certify only with a proven global **lower bound** `J_lower(S)>q`. A lower bound preserves conservative release.
+- At **calibration**, approximating the maximum `T_F` requires a proven **upper bound**. Maximizing over only some bad reports ordinarily gives a *lower* bound and can make calibration anticonservative. `I(E)` is a fallback upper bound; safe branch-and-bound/relaxation may tighten it.
+- If using an approximate deployment score, define the true operational risk relative to that score and match calibration computation to it. Calibrating with one solver and deploying a different solver that admits more reports does not inherit the event.
+- A lower `q` expands the set of potentially certifiable reports under otherwise identical conditions; it does not guarantee a greedy selector's realized utility, rare-region recall, or improvement in every patient. The error probability `alpha` is marginal over calibration and a new patient, not a conditional guarantee for any given patient.
 
-本审查认为该机制有值得验证的实质改进空间，但“支持估计—保护策略—外部患者收益”的链条目前完全待证。关键不确定性是有效支持能否在现有患者数下估计，不能以代码已能计算投影作回答。
+The double-certificate problem can be falsified: with fixed error field, calibration split, and `F`, compare tightness and cost against exact small examples, general optimizers, and fallback `I(E)`; then compare patient-level risk and molecular use on real data. A scalable exact or safely approximate solver that materially increases the tractable scale and application utility could be a substantial technical contribution without claiming a new conformal theorem.
 
-## 4. 对概念II及主代理T_F的深化：操作相关风险与分子查询几何
+### A use failure that risk control alone cannot prevent
 
-### 4.1 合理范围与真正困难
+Consider a large easy common compartment with all its reports correct and a small unusual-state compartment still unresolved. Maximizing certified area repeatedly chooses the common compartment. FDP can be zero while the heterogeneity study fails. The positive objective should be confirmation of diverse prespecified program–region contrasts under a fixed assay budget; an exploratory study may also report how often unknown states were missed. The model's own clusters cannot certify that it found a new biological state.
 
-允许操作族F可以由成像平台的FOV尺寸、ROI数量/连通性、取样面积、解剖约束和预定研究程序决定；这是实际问题的约束，并非天然过窄。F也可由当前H&E经一个冻结算法生成。不能看校准RNA结果后删掉难区域，或令部署允许的操作超过校准定义。全组织、多程序、多参照是合理扩展目标，24原子和一维solver无需写进最终科学主张。
+Match S2/SpatialFinder-style H&E morphological/composition diversity sampling, including any extra pathologist-annotation budget; highest predicted effect; random/spatially uniform/morphological-diversity selection; TISSUE-style local variability and stratified intervals under equal input information; current max/sum/full-residual scores; and generic decision-risk calibration on the same `F`. Holding mean and geometry fixed while changing score isolates risk-geometry gains; holding score fixed while changing selector isolates ROI-optimization gains.
 
-主代理提出T_F=max_{S∈F且真实FDP(S)>η}J_η(S)；无错误报告时可取0。若用完整患者作为exchangeable单位校准其分位数q，则在T_F≤q事件内任何J_η(S)>q的允许报告均满足要求。按已有I(E)的单调性质有T_F≤I(E)，同几何/同校准患者下分位数不增。**这是直接风险/决策conformal原理，不宜宣称新的排序定理。** 主代理正在读的2025/2026决策风险论文负责最终近邻定位，本审查不重复联网。
+| Nearby task | Conditions and native transfer | Needed change | Falsifiable result |
+| --- | --- | --- | --- |
+| **TISSUE:** uncertainty in unmeasured-gene completion and downstream analysis. | It has measured RNA from the target sample and a reference, with gene-stratified calibration and its own coverage conditions. H&E-only inference lacks that RNA and uses a different new-patient hierarchy. A matched-information baseline could replace RNA similarity with H&E-neighborhood/prediction variability and recalibrate on held-out patients. | Address selectable whole-patient spatial queries and shared-reference error directly through operation-risk calibration and a structured solver. | Fewer wrong follow-ups or more confirmations at equal information/patient count. If simple transferred intervals match it, revise N3. |
+| **S2/SpatialFinder:** representative ROI selection from morphology/composition. | A physical FOV and image representation are available; SpatialFinder also uses expert annotations. Direct transfer chooses diverse or high-target-abundance ROIs under the same budget. | Model molecular-contrast reliability and multiquery errors explicitly; select ROIs under semantics, cost, and risk without rewriting fine-scale ground truth. | More measured program differences captured than representative sampling *while* controlling misleading claims, not simply more area. |
+| **Decision risk/CRC:** monotone loss under thresholded operations. | Requires a frozen policy family, exchangeable patient units, and correct finite-sample calibration. Patient data and shift conditions remain to be checked; within-patient atoms need not be independent. Native `L_q=1{T_F>q}` calibration is a baseline. | Compute the max bad report over a large multireference family using safe common-structure upper/lower bounds, with `I(E)` fallback. | Correct certificates on small instances and usable gap/cost on large ones that improve real use; if a generic solver matches it without benefit, withdraw implementation-specific claims. |
 
-仍有实质算法机会：在大规模、多个共享参照/程序、真实物理约束的F上，用表达误差结构求出足够紧且安全的证书；从保守全场误差转向操作相关错误，提升真实用途。它不以每一统计工具原创为前提。需要与同样F的通用CRC/robust optimization及max/sum语义分数公平比较。
+## Judgment and audit boundary as of 19 September 2026
 
-### 4.2 求解器必须同时尊重两种相反的界方向
+Both lines remain worth testing around complete virtual expression and spatial research. N1 asks how to remove patient shortcuts while retaining real contextual molecular change. N3 asks how to certify useful complex spatial-molecule queries tightly and tractably. Selective relationship support and operation-risk geometry are possible answers, **not established winners**. Begin with the cheapest matched real experiment able to disprove each mechanism. Prior work alone does not dispose of the problem, and a slightly different mathematical object alone does not justify acceptance.
 
-- 部署时若无法算精确J_η(S)，使用**J的可证下界**，下界>q才认证，才能保持保守性。
-- 校准时若无法精确最大化T_F，使用**T_F的可证上界**；仅枚举部分错误报告得到的最大值通常是下界，用它校准可能反保守。原I(E)可作为保底上界，安全分支定界/松弛应逐步收紧。
-- 如部署采用近似分数，应按该分数定义真实操作风险并匹配校准计算。不能用一个solver校准、另一个允许更多报告的solver部署而沿用保证。
-- q降低只保证同条件的认证可行族包含，不保证某个贪心选择器的效用、稀有区域召回或全部患者表现单调。α是校准与新患者联合的边际概率，不是任意患者条件保证。
+This review completed the timestamped pre-search concepts; original-text checks of three biological-use neighbors and one 2026 gradient competitor; correction of version dates; explicit claims and strong alternatives; the cross-patient projection-mapping issue; and the N3 opposite-bound-direction check. It did **not** establish a real patient defect or utility gain, transferability of support, a general multireference solver proof or implementation, full formal/preprint differences for TISSUE/S2, pretraining contamination, or independent patient mappings. It made no code change, scientific training run, third-route promotion, raw-data/weight download, terms-of-use change, or remote modification.
 
-上述双证书方向提供可反驳的算法研究目标：固定误差场/校准划分和F，与完整枚举小例、通用优化器、保底I(E)比较紧度及代价；再在真实患者上比较风险和分子用途。可扩展精确/安全近似本身若改变可处理规模与应用并有显著实际收益，可以构成实质技术贡献，无需伪称新的conformal理论。
-
-### 4.3 用途反证和必要强对照
-
-“一个大而容易的常见区室全部正确、一个小而独特的状态区不确定”的例子中，最大化认证面积会一直选择常见区室，FDP可为0而异质性研究失败。因此正面目标宜是：在固定预算下，覆盖预定不同程序—区域对比且得到独立测量确认；一般探索可另报告漏检未知状态的能力。不能用模型自身的聚类来定义它找到了多少新状态。
-
-需要比较S2/SpatialFinder思想的H&E形态/组成多样性取样（额外病理标注预算配平）；最高预测效应、随机/空间均匀/形态diversity；TISSUE式局部变异及分层区间在匹配信息下的迁移；当前max/sum/full residual；同F通用决策风险校准。增加“相同mean/同geometry仅换score”和“相同score仅换选择器”可区分风险几何收益与标准ROI优化收益。
-
-| 原问题/对象 | 条件 | 本任务满足？ | 直接迁移行为 | 必须改变处 | 拟议修改 | 可反驳后果 |
-|---|---|---|---|---|---|---|
-| TISSUE：未测基因补全不确定性与下游分析 | 目标样本已测RNA、参考，基因分层校准及其覆盖条件 | H&E-only不提供该RNA；新患者层级不同 | 用H&E邻域/预测变异替代RNA相似度，患者留出重校准；这是迁移基线 | 必须面对整份患者的可选空间查询及共享参照误差 | 直接校准错误查询/操作风险，并提供结构求解器 | 在匹配信息/患者数下更少错误追踪或更高确认收益；若简单区间同样好则重构 |
-| S2/SpatialFinder：形态/组成代表性ROI选择 | 有物理FOV、图像表示；后者额外专家标注 | 实際用途可满足；分子状态不等于组成类别 | 同预算选多样/高目标丰度ROI | 分子对比可靠性和多查询误差尚需专门估计 | 以查询语义、成本与风险筛选和优化ROI；不改写细尺度真值 | 比代表性选择多捕获实测程序差异，同时控制错误而非只扩面积 |
-| 决策风险/CRC：阈值化单调操作损失 | 冻结策略族、患者exchangeability、正确有限样本校准 | 数据与shift仍待证；原子依赖本身无需独立 | 对L_q=1{T_F>q}直接校准 | 大规模允许族及多个参照的max错误报告难求 | 共享结构的安全下界/上界联合求解；原I(E)回退 | 小例证书正确，大例实际紧度/成本改变用途；若通用solver等效且无收益则撤下特定实现主张 |
-
-## 5. 本轮裁定与实际交付边界
-
-**正面推荐**：两条继续围绕完整虚拟表达/空间研究用途推进。N1把“怎样在去捷径时保存真实context变化”作为主机制问题；N3把“怎样让复杂可用的空间分子查询获得紧而可计算的错误控制”作为主机制问题。选择性支持和操作风险几何分别是可实施答案，不是既定赢家。先做最便宜但足以推翻机制的配平真实实验；不要以“别人已有”否决，也不要以“数学对象略不同”接受。
-
-已完成：预检索独立概念及时间快照、三项生物用途近邻和一项2026梯度竞争原文审查、版本纠错、明确创新命题与强替代、具体投影映射问题和N3双界方向反例。未完成：真实患者缺陷/效用、支持可迁移性、广义多参照solver证明/实现、正式版TISSUE/S2全文版本对比、预训练污染及真实数据独立性。没有代码修改、科学训练、第三路线晋级、原数据/权重、条款或远程变更。
-
-检索记录：`literature/search_b08_review.jsonl`。4关键词+12直接请求；5直接成功（3篇XML、1篇HTML、1份正式题录），4次challenge/安全重定向失败、1次作者README 404、2个文件按响应大小拒绝body。TISSUE正式PDF响应为19,423,650 bytes，CVPR2025梯度论文为9,823,969 bytes，均未下载正文。请求数不等于读完论文数。论文缓存和预检索快照仅在work保留；源证据摘要及标识登记`literature/extractions/b08_review.json`，未获取和版本差异保留未知。
+Search log: `literature/search_b08_review.jsonl`. Four keyword queries and 12 direct requests yielded five direct successes (three XML articles, one HTML page, one formal bibliographic record), four challenge/security-redirect failures, one author README 404, and two bodies refused because of response size. The TISSUE formal PDF response was **19,423,650 bytes** and a CVPR 2025 gradient-paper response was **9,823,969 bytes**; neither body was downloaded. Request count is not a count of full papers read. Paper cache and the pre-search snapshot remain in work; source evidence and identifiers are registered in `literature/extractions/b08_review.json`. Unobtained text and version differences remain unknown.

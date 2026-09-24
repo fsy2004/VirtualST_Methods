@@ -1,68 +1,69 @@
-# 开发期最小缺陷检查 v0.2
+# Minimal development defect check v0.2
 
-2026-09-19状态修订（D014）：G0既有运行与快照保留；以下G1作为未运行的可选诊断草案，已撤销默认下一步地位。用户确定深入缺陷问题后才判断是否需要重构/启用。每患者一片、弱描述符与ridge不能单独检验患者特异背景混淆，亦不检验N3患者迁移校准；不能以冻结该草案代替方向决策。本次未改既有终点/数值规则、未执行实验。
+> Historical English reconstruction of the pre-rewrite snapshot. G0 receipts and their original protocol hash remain untouched. G1 below was a draft, not an executed experiment; this rewrite is neither a protocol amendment nor a new run.
 
-登记：2026-09-18 / B03 / H-B03-3；状态：G0数据契约可按清单执行，G1性能诊断待前提满足。服务阶段1→2候选比较；不是新方法、主线决定、最终确认或临床研究。A1–A3保持冻结。
+D014 revised the status on 2026-09-19: preserve the completed G0 run and snapshot, and withdraw G1 as the default next step. Reconsider or rebuild G1 only after the user selects the defect for deeper work. One slide per patient, weak descriptors, and ridge alone cannot test patient-specific background confounding; this design also cannot test N3 transfer calibration. Freezing the draft cannot substitute for a direction decision. No endpoint or numerical rule changed and no experiment ran in that revision.
 
-## 问题、估计对象及最小证据
+Registration: 2026-09-18 / B03 / H-B03-3. G0 data-contract acquisition could proceed under its checklist; G1 performance diagnostics required unmet prerequisites. This served Stage 1 to Stage 2 candidate comparison, not a new method, mainline choice, final confirmation, or clinical study. A1–A3 remained frozen.
 
-先问：在患者不重叠、训练独占处理且H&E-only推理的条件下，一个透明的图像基线是否在预定基因集合上超越训练均值？若成立，再问它能否保留同患者内部的空间变化。这个低成本入口对应N1的部分假设，不检验A2的“组成之外状态”、A3的敏感性集合或N3的覆盖保证。
+## Question, estimand, and minimum evidence
 
-ST参照定义为测得计数的固定逐spot变换 `log1p(10000 * count / library_size)`，library_size使用该源计数矩阵全部基因；这是观测量，不是潜在无噪声表达。目标RNA只能用于训练标签或离线评分，不能用于图像预测接口、测试域适配、测试集特征或测试患者校准。零library单列无定义，不静默补零。
+With disjoint patients, preprocessing fitted inside training, and H&E-only inference, does a transparent image baseline beat a training-derived constant on a prespecified gene set? If so, does it retain spatial variation within a patient? This inexpensive entry check addresses only part of N1. It does not test A2's state beyond composition, A3's sensitivity sets, or N3's coverage guarantee.
 
-## G0：单片摄取（本批允许，不训练）
+The ST reference is the fixed per-spot transformation of measured counts, log1p(10000 * count / library_size), where library_size uses all genes in that source count matrix. It is observed expression, not latent noise-free expression. Target RNA may serve as training labels or offline scoring reference; it cannot enter the image prediction interface, target-domain adaptation, test features, or test-patient calibration. A zero-library column is undefined and must not silently be filled with zero.
 
-- 数据为源HER2ST患者B切片1；源患者身份来自作者命名说明，不从文件名自行发明。选择B1因为B02已登记其小载荷；该选择早于本项目读取其表达/图像，不能称随机样本或代表性样本。
-- 获取前：固定作者commit/tree、三组件路径/角色/字节/blob、许可范围、已知本机副本、用途development及保存位置；总下载≤8MiB，不拉全库或受控原始序列。
-- 原文件只读保留，下载后核大小、Git blob与SHA-256；若存在副本先复用/验证。任何缺失/异常保留失败结果，不能覆盖为成功。
-- 解析检查：原始header及类型、唯一gene/spot ID、计数有限/非负/整数、表达ID与选定spot的一对一关系、原坐标与像素列有限且在图像边界、图像实际解码与尺寸。小数网格坐标如何映射spot ID必须从源证据确定，禁止根据匹配率自动搜索转换。
-- 保留未配对ID及排除原因；上游spot选取与RNA质控分别记录。元数据、数据契约统计及必要小日志可入Git；原图、矩阵、病理标注和下载全文不入Git。
-- 可支持：固定文件已读取，契约条件满足/失败，后续输入能被准确关联。不能支持：患者独立性完全核实、图像配准生物正确、H&E表达可预测、任何算法收益。即使像素在图内，也不等于对齐正确；视觉坐标检查可作为下一项独立验收。
+## G0: one-slide intake, no training
 
-## G1：8患者开发诊断（尚未运行）
+- Use source HER2ST patient B, slide 1. The patient identity follows the authors' naming description and is not inferred independently from a filename. B1 was selected because B02 registered its small payload before this project read its expression or image; it is neither a random nor a representative sample.
+- Before acquisition, fix the author commit and tree, each of three components' path, role, byte size and blob identity, license scope, known local copies, development purpose, and storage location. The total download ceiling is 8 MiB. Do not fetch the full repository or controlled raw sequencing.
+- Preserve original files read-only. After retrieval, verify size, Git blob, and SHA-256, or reuse and verify a pre-existing copy. Retain any missing-file or mismatch failure; do not overwrite a failed receipt with success.
+- Parse original headers and types; verify unique gene and spot IDs, finite nonnegative integer counts, a one-to-one relation between expression IDs and selected spots, finite original coordinates and pixel columns within image bounds, and actual image decoding and dimensions. Establish the mapping from decimal grid coordinates to spot IDs using source evidence, never by searching transformations for the highest match rate.
+- Keep unmatched IDs and exclusion reasons. Record upstream spot selection separately from RNA quality control. Small metadata, contract statistics, and necessary logs may enter Git; raw images, matrices, pathology labels, and downloaded full text may not.
+- G0 can show that fixed files were read, whether contracts passed, and whether later inputs can be joined accurately. It cannot establish full patient independence, biologically correct registration, predictability from H&E, or any algorithmic benefit. A pixel inside image bounds is not proof of alignment; a visual coordinate check may be the next independent acceptance task.
 
-候选资源为源A1/B1/C1/D1/E1/F1/G1/H1，按每患者首片固定，不按质量或结果择优；B1已经用于G0，因此所有8患者只能作开发资料。B02声明三组件总载荷85,909,285 bytes，须再绑定不可变文件清单并核本机副本；不自动继承本批8MiB下载预算。源患者A–H为外层单位，组织块未知；其他聚合资源内的同片属于同源重复，不能用作外部确认。
+## G1: eight-patient development diagnostic, never run
 
-进入条件：全部8片契约通过；图像坐标和物理尺度可审计；计数是否为原始加工矩阵、上游固定过滤范围已明确；环境版本记录；下载/计算预算写入新批次；代码与协议配置在第一项性能输出前冻结。若少患者/缺文件，不静默改变为另一面板或用另一切片替换。
+Candidate source slides were A1/B1/C1/D1/E1/F1/G1/H1, the first slide per patient fixed in advance, without choosing by quality or outcome. Because B1 had already been used for G0, all eight patients would be development data. B02 gave a three-component total payload of 85,909,285 bytes, requiring an immutable component manifest and local-copy audit. The earlier 8 MiB ceiling did not transfer to G1. Source patients A–H are outer units; block identities are unknown. Duplicate slides in aggregators from the same source cannot serve as external confirmation.
 
-| 环节 | 固定规则/学习参数 | 拟合与查看边界 |
+Entry required all eight slide contracts to pass; auditable image coordinates and physical scale; clarity on whether counts are a processed raw-count matrix and on upstream fixed filtering; environment versions; a separately registered acquisition and compute budget; and code/configuration frozen before the first performance output. Missing patients or files must not silently trigger another panel or replacement section.
+
+| Component | Prespecified rule or learned parameter | Fitting and viewing boundary |
 |---|---|---|
-| 外层 | 留一患者法，共8外层；一片对应一患者 | 外层结果一旦用于改法即自适应开发，永不改称最终确认 |
-| 内层 | 7训练患者逐患者留一验证；所有学习步骤在各内层重拟合 | 禁止外层患者参与基因排序/缩放/超参数或epoch选择 |
-| 目标面板 | 各训练边界内，至少10%训练spot计数>0的基因；按患者等权平均的患者内log表达方差选前500；并列按gene ID | 此为廉价诊断预设，不代表生物最佳面板；少于500则报告实际数量，不从测试患者补选 |
-| 标签变换 | 上述固定逐spotCP10k+log1p；不用跨患者batch fitting | 测试RNA仅计算参照。缺失基因列必须查来源；未经确认不能当0 |
-| 图像表示 | 不使用外部预训练/额外RNA监督；固定H&E颜色/纹理描述符的透明基线 | patch物理尺度、描述符清单须在G1入口单独冻结；当前未锁定，故G1还不能执行性能分析 |
-| 学习型缩放 | 图像特征的患者等权均值/方差 | 只在相应训练边界拟合；图像本身不作RNA引导调色或区域筛选 |
-| 模型M0mean/M0med | 训练患者等权的每基因均值及加权中位数，测试spot均为常数预测；每患者总权重1/P、患者内每spot权重1/(P*n_p)，加权中位数取累计权重首次≥0.5的值 | 无调参；两种常数均报告，MAE的主比较是M0med，面板随训练边界变化 |
-| 模型M1 | 多输出ridge；优化sum_i w_i*sum_g(y_ig-a_g-x_i B_g)^2+alpha*sum_g ||B_g||²，w_i=1/(P*n_p)，总权重=1，截距不惩罚；alpha仅0.1/10/1000，内层患者等权MAE选优，并列取较大alpha | 不增加参数网格、不挑seed、不加入网络/组成标签；解释为本项目透明实现，不是复现强竞品 |
-| 模型M2 | M1结构/权重/调参机会不变；各训练边界内按患者对完整基因向量用同一个spot置换，seed=20260918并由split/patient ID稳定派生，保存置换hash；验证/测试配对原样 | 面板与M1共用相应未置换训练标签生成的面板；只诊断配对依赖，空间自相关使它不是随机化显著性检验；不能作为空间机制证明 |
+| Outer assessment | Leave one patient out: eight outer folds, one slide per patient. | An outer result used to revise the method becomes adaptive development evidence and can never be called final confirmation. |
+| Inner selection | Among seven training patients, leave one patient out in turn; refit every learned step in every inner fold. | The outer patient cannot enter gene ranking, scaling, hyperparameter choice, or epoch selection. |
+| Gene panel | Inside each training boundary, require positive counts in at least 10% of training spots. Rank by the patient equally weighted average of within-patient log-expression variance, keep 500 genes, and break ties by gene ID. | This is a cheap diagnostic panel, not a biologically optimal panel. If fewer than 500 qualify, report the actual number; never top up from test patients. |
+| Label transformation | Fixed per-spot CP10k plus log1p above, without cross-patient batch fitting. | Test RNA computes the reference only. Investigate a missing gene column; an unverified absence is not a zero. |
+| Image representation | No external pretraining or extra RNA supervision; use fixed, transparent H&E color and texture descriptors. | Patch physical scale and descriptor list were still unfrozen, so G1 performance analysis could not begin. No RNA-guided coloring or region filtering. |
+| Learned feature scaling | Patient equally weighted image-feature mean and variance. | Fit only within the corresponding training fold. |
+| M0mean and M0med | Each gene's training-patient equally weighted mean and weighted median, yielding constant predictions at every test spot. Each patient totals 1/P and each spot 1/(P*n_p). The weighted median is the first value whose cumulative weight reaches at least 0.5. | No tuning. Report both constants; M0med is the primary comparator for MAE. The panel changes with training fold. |
+| M1 | Multioutput ridge minimizes sum_i w_i sum_g (y_ig-a_g-x_i B_g)^2 + alpha sum_g ||B_g||^2, with w_i=1/(P*n_p), total weight 1, and unpenalized intercept. Alpha is restricted to 0.1, 10, or 1000; select by patient equally weighted inner-fold MAE, breaking ties toward the larger alpha. | No wider grid, chosen seed, network, or composition labels. This is a transparent project implementation, not a reproduction of a strong competitor. |
+| M2 | Same structure, weighting, and tuning opportunity as M1. Within each training boundary and patient, permute the entire gene vector across spots with one shared permutation, seed 20260918 stably derived from split and patient IDs; save the permutation hash. Leave validation and test pairing intact. | Share M1's panel built from unpermuted training labels. This diagnoses pairing dependence only. Spatial autocorrelation precludes interpreting it as a randomization significance test or proof of spatial mechanism. |
 
-预算草案供下一批估算：M1/M2各 `8*(7*3+1)=176` 次ridge拟合，共352次；M0mean/M0med无需搜索。每个内层重拟合面板/缩放。先测一个内层运行时间、内存且不查看外层性能，再登记总时限；若超限，改协议并保留版本后才能跑，不通过少跑不利fold控制成本。无神经网络、无GPU需求、无额外标签。该草案尚非计算运行授权清单，需下一执行批具体登记。
+The provisional compute estimate was 8*(7*3+1)=176 ridge fits each for M1 and M2, 352 total, with no search for M0mean or M0med. Refit panel and scaling at every inner fold. First time and measure memory for one inner fit without viewing outer performance, then register the full limit. If too expensive, version and amend the protocol before running; do not omit adverse folds to save time. No neural network, GPU, or extra labels were planned. This draft did not itself authorize a compute run; a subsequent execution batch would need a concrete registration.
 
-## 终点、统计和反证路径
+## Endpoints, inference, and falsification
 
-主比较使用患者等权经验分布的每基因加权中位数常数基线M0med；均值M0mean保留为次要对照，不能因MAE仅胜均值就宣称有图像增量。主诊断量为每患者、每基因MAE先对spot平均再对其训练面板基因平均；记录M0与M1的配对差 `MAE(M0med)-MAE(M1)`，大于0表示图像增量。报告8个患者值、均值、中位数及范围；fold间基因集合可能不同，汇总是“训练选择目标的患者外流程表现”，不能称统一500基因的性能。另记录面板交并集，不能事后选稳定交集当新主终点。
+The primary comparison is the patient equally weighted empirical distribution's per-gene weighted-median constant M0med. Keep M0mean as secondary; beating a mean alone under MAE is not evidence of image information. For each patient and gene, first average MAE over spots and then over the training-selected panel. Record the paired difference MAE(M0med)-MAE(M1), positive for image gain. Report all eight patient values, their mean, median, and range. Since each fold can use a different gene set, the summary is the leave-patient-out performance of a training-selected-target procedure, not performance on one fixed 500-gene panel. Report panel intersections and unions without selecting a stable intersection post hoc as a new primary endpoint.
 
-空间诊断逐患者逐基因计算spot PCC，另记D=(1/|E|)*sum_(i,j in E)(z_i-z_j)^2，z为在该患者内中心化并除以总体标准差的向量；E为原array网格round后曼哈顿距离恰为1的无向边，不补不存在spot。分别计算参照/预测D及差值，以真实array轴距适用性核验为G1入口；无边或常数时记NA。这是局部对比诊断，不能用D相同推出完整空间结构恢复。当前无D等效容限，因此仅描述，不能作为二元通过门槛。常数真值或预测时PCC记NA并列数量，不填0，不因不利而删基因。常数基线的PCC无定义，因此不以它与M1的PCC差作为主检验。不能把所有spot拼接后得到的相关当患者外空间恢复。
+For each patient and gene, calculate spot PCC. Also report D=(1/|E|)*sum_(i,j in E)(z_i-z_j)^2, where z is centered within that patient and divided by its population standard deviation, and E is the set of undirected edges exactly one Manhattan step apart on the rounded original array grid, without inventing missing spots. Compute D for reference and prediction and their difference. Whether actual array-axis distance supports this adjacency rule was a G1 entry audit. If there is no edge or a constant vector, record NA. D is a local-contrast diagnostic; matching D does not establish full spatial-structure recovery. No equivalence tolerance for D had been set, so it remained descriptive, not a binary gate. Record the number of constant true or predicted genes and assign their PCC NA, never zero; do not remove adverse genes. PCC is undefined for a constant baseline, so its difference from M1 PCC is not a primary test. Pooling all spots for one correlation cannot establish patient-out spatial recovery.
 
-本轮不作多基因显著性或总体FDR结论，不把8个交叉验证fold当完全独立随机实验，也不以重复种子增加n。区间估计若后续需要，应另设患者层推断与训练重叠敏感性，不能用spot bootstrap冒充患者不确定性。
+This diagnostic makes no many-gene significance or global FDR claim. Eight cross-validation folds are not fully independent randomized experiments, and repeated seeds cannot increase n. Any future interval analysis needs a patient-level inferential plan and sensitivity to overlapping training sets; a spot bootstrap cannot stand in for patient uncertainty.
 
-| 结果模式 | 决策与不能声称的内容 |
+| Observed pattern | Consequence and claim boundary |
 |---|---|
-| 身份/坐标/hash不通过 | 停止性能分析，定位数据错误；没有方法失败结论 |
-| M1在≥6/8患者MAE优于M0med且患者差值中位数>0 | 仅作为继续与强表示/强竞品比较的工作门槛；M2差值并列呈现，尚无等效容限，不能据此形成通过结论。6/8不是显著性、期刊标准或最终成功判定 |
-| M2仍有类似增量 | 检查均值/染色/来源捷径及评价实现；撤回“局部配对机制”解释，不继续堆模型 |
-| M1效果不稳定或不胜M0med | 只能说明该描述符+ridge不足；不能推断图像无分子信息，不能据弱基线宣称领域失败；登记负结果后转强表示可行性审查 |
-| MAE改善但PCC/D提示空间差异（描述性，不设事后阈值） | 收缩为平均水平预测线索；不能支持区域选择/空间程序发现 |
-| 简单基线已足够 | 不开发更复杂模型来制造创新；先定位剩余有后果的缺陷，允许停止N1新算法方向 |
+| Identity, coordinate, or hash contract fails | Stop performance analysis and diagnose data. This is not a method failure. |
+| M1 beats M0med on MAE for at least 6 of 8 patients and median paired patient difference is positive | Only a working gate to compare with strong representations and competitors. Show M2 differences alongside; without an equivalence tolerance, do not declare M2 equivalent. Six of eight is neither significance, a journal standard, nor final success. |
+| M2 retains a similar gain | Investigate mean, stain, or source shortcuts and scoring code; withdraw the local-pairing mechanism explanation and do not add model complexity. |
+| M1 is unstable or fails to beat M0med | Conclude only that these descriptors plus ridge are insufficient. Do not infer that images lack molecular information or claim a field defect from a weak baseline. Preserve the negative result and assess strong representation feasibility. |
+| MAE improves but PCC or D suggests spatial disagreement, descriptively without post hoc threshold | Narrow to a clue about average-level prediction; do not claim support for region selection or spatial program discovery. |
+| A simple baseline suffices | Locate a consequential residual defect before developing a complex model; stopping a new N1 algorithm is allowed. |
 
-“类似增量”在后续强机制检验须指定等效/非劣容限；本小诊断仅并列呈现差值，不据未经设定的阈值宣称等效。任何事后子群均标探索。
+A later strong-mechanism comparison would need a prespecified equivalence or noninferiority tolerance for "similar gain." Here M2 differences would only be displayed; no unregistered threshold could establish equivalence. Mark any post hoc subgroup exploratory.
 
-## 本资源不能单独解决的候选
+## Questions this resource cannot resolve alone
 
-A2需要不由目标RNA循环定义的组成/状态证据；源stereoscope结果不能作为无误真值。原论文的部分签名在同批患者中选择，复用只能作已知来源的探索。A3需要可校核参考与容限，N3需要足够患者层校准，N2需要拆开平台与患者/来源混杂；B1或8首片均不自动满足。最强竞品与外部患者尚未引入，因此任何G1结果只能帮助决定下一项证据工作，不构成新方法获胜。
+A2 needs independent composition and state evidence not circularly derived from target RNA; source stereoscope output is not error-free truth. Some source-paper signatures were selected within the same patient cohort, so reuse could only be an explicitly sourced exploratory analysis. A3 needs a checkable reference and tolerance. N3 needs sufficient independent calibration patients. N2 needs platform effects separated from patient and source confounding. Neither B1 nor eight first slides automatically meet these requirements. Strong competitors and external patients were absent, so any G1 result could only guide the next evidence task, not establish a new method's win.
 
-来源锚点：[HER2ST原论文](https://www.nature.com/articles/s41467-021-26271-2)，Methods的Pre-processing、Normalization、Single-cell data、TLS signature；数据清单见manifests/data_candidates_b02.json及B03固定版本记录。文章为生物来源证据，不是上述新协议的性能证据。
+Source anchor: [original HER2ST paper](https://www.nature.com/articles/s41467-021-26271-2), Methods sections Pre-processing, Normalization, Single-cell data, and TLS signature. The data inventory is in manifests/data_candidates_b02.json and the fixed B03 version record. The paper supports biological source provenance, not this protocol's performance.
 
-
-B03独立复核修订：采纳MAE中位数基线、ridge权重、空间局部对比定义、完整向量置换4项意见。G0于v0.1完成；该原始协议快照保存在experiments/B03_G0_B1/registered_protocol.md并与run_receipt hash一致。G1未运行、图像描述符及运行预算尚未冻结；本修订不利用任何性能结果。
+The B03 independent review led to four changes: M0med as the MAE comparator, ridge weights, the spatial local-contrast definition, and whole-vector permutation. G0 completed under v0.1; its original protocol snapshot remains in experiments/B03_G0_B1/registered_protocol.md and matches the run_receipt hash. G1 did not run and its descriptors and execution budget remained unfrozen. This revision used no performance result.

@@ -1,43 +1,45 @@
-# 证据与后续实验契约 v0.1
+# Evidence and experiment contract v0.1
 
-日期：2026-09-18；当前只有文献证据，未选真实数据。以下是贯穿项目的约束；具体终点、患者数、资源预算在主问题确定后填写，不以模板值假装注册完成。
+> Historical English reconstruction of the 2026-09-18 pre-rewrite snapshot. This document records the contract as it stood then; the rewrite is not a new registration or execution.
 
-## 数据身份、用途与访问历史
+At this date the project had literature evidence only and had not selected real data. The following rules apply across the project. Primary endpoints, patient counts, and resource budgets remain to be specified after the main problem is defined; an empty template is not a completed registration.
 
-每条数据须有 resource/version/accession/source_patient/source_block/section/region/spot；未知保留 unknown。跨库重复、相邻切片、同标本不同平台需同源分组。原始哈希和图像相似性用于辅助，不替代来源核对。
+## Data identity, role, and access history
 
-无法证明来源独立时按保守组别隔离，并降低结论强度；未知患者不以切片ID填充。开发期按患者/来源分组使用适当的嵌套验证，相关拟合只使用所在训练边界。
+Each data record requires resource, version, accession, source patient, source block, section, region, and spot. Retain unknown values as unknown. Rehosted data, adjacent sections, and the same specimen on different platforms must be grouped by their common source. Raw hashes and image similarity help investigate identity but cannot replace source records.
 
-每资源标明 development 或 sealed_confirmation，记录谁何时查看了标签/结果、用其作过什么决定。确认集只能在方法、预处理、参考、面板、排除、阈值、统计和运行次数冻结后开启；任何反馈改法均降级开发并保留历史。重新确认必须取得新的独立数据，不能重命名旧数据保持“未见”资格。
+If source independence cannot be established, isolate conservatively and narrow the inference. A slide ID must never substitute for an unknown patient ID. During development, group by patient and source in an appropriate nested assessment, and fit each learned step only within its assigned training boundary.
 
-## 拟合边界和部署信息
+Assign each resource the role development or sealed_confirmation. Log who saw labels or results, when, and which decisions used them. Open confirmation data only after method, preprocessing, reference, panel, exclusions, thresholds, analysis, and allowed run count have been frozen. If confirmation feedback changes the method, reclassify that material as development and preserve its use history. A new confirmation requires genuinely independent data; relabeling a seen set does not restore its unseen status.
 
-为每个步骤填：固定规则/学习参数、拟合 ID、验证 ID、推理需何输入、输出依赖。包括基因筛选、归一化参数、batch correction、reference、deconvolution、proxy labels、calibration 和所有 nuisance。
+## Fitting boundaries and deployment information
 
-H&E-only 必须明示是否含固定外部参考、坐标、组织类型、目标域无标签图像适配。H&E-only 推理禁止读取目标样本 RNA、其衍生标签及依赖这些数据生成的输入特征；使用目标RNA/anchor时必须重新命名并单列任务信息层级，不能仅披露后仍称 H&E-only。目标基因是否参与组成标签必须审计。
+For every processing step, record whether it is a fixed rule or a learned parameter, its fitting IDs, validation IDs, inputs required at inference, and output dependencies. This includes gene selection, normalization parameters, batch correction, references, deconvolution, proxy labels, calibration, and all nuisance models.
 
-严格 cross-fitting 时，相关 nuisance 预处理在相应内层重拟合。外层开发结果被用于改法就属于自适应开发，不伪称最终无偏检验。
+Declare whether H&E-only inference includes a fixed external reference, coordinates, tissue type, or adaptation to unlabeled target-domain images. H&E-only inference cannot access target-sample RNA, RNA-derived labels, or features built from those data. A task using target RNA or an anchor must be named and reported as a distinct information tier; disclosure alone does not make it H&E-only. Audit whether target genes participated in construction of composition labels.
 
-## 预训练与公平比较
+Under strict cross-fitting, refit the relevant nuisance processing within each required inner fold. An outer development result reused to revise the method is adaptive development evidence, not an unbiased final test.
 
-编码器版本、训练集说明、已知患者/切片重叠、无法核实部分分别记录。不以“公开基础模型”推定干净。
+## Pretraining and fair comparison
 
-比较至少包括：适用强官方基线、直接理论迁移、简单均值/ridge等廉价替代。统一可比较的数据分组、基因规则、图像尺度、训练与部署信息、调参机会；保留原生法和配平法区别，修改模型不写成作者原始复现。
+Register encoder version, training-set description, confirmed patient or slide overlap, and any overlap that cannot be checked. Public availability of a foundation model does not establish nonoverlap.
 
-## 估计对象、金标准和统计
+Comparisons must include applicable strong official baselines, direct transfers of relevant theory, and simple alternatives such as a mean predictor or ridge regression. Match patient grouping, gene rules, image scale, training and deployment information, and reasonable tuning opportunity. Distinguish an author's native method from a matched adaptation; do not describe a modified comparator as a reproduction of the author's original result.
 
-分别定义 latent abundance、observed counts、normalized expression、program score、cell composition、sensitivity set 或 predictive interval。ST 是带计数/捕获/尺度/配准误差的参照；RNA-derived composition 及模型残差不是独立状态真值。
+## Estimand, reference measurement, and inference
 
-患者/供体为通常外层单位，层级内 spot 与切片依赖保留，种子先汇总。每次实验预先填核心比较、效应方向、终点、配对规则、缺失/常数基因处理、multiplicity、停止条件；不根据好看结果换面板/删患者。
+Define latent abundance, observed counts, normalized expression, program score, cell composition, sensitivity set, and predictive interval separately when relevant. Measured ST is a reference affected by counting, capture, spatial scale, and registration error. RNA-derived composition and model residuals are not independent ground truth for cell state.
 
-## 每个实验的最小登记
+The patient or donor is ordinarily the outer inference unit. Preserve slide and spot dependence within it, and aggregate seeds before patient-level analysis. Before each experiment, set the key comparison, expected effect direction, endpoints, pairing, handling of missing or constant genes, multiplicity plan, and stopping rule. Attractive results cannot justify changing the panel or dropping patients afterward.
 
-run_id、hypothesis_id、status、protocol_commit、data_manifest_hash、split_hash、config_hash、code_commit、environment、seed、fit/selection/evaluation边界、时间/存储/计算上限、实际消耗、输出/日志、全部失败与偏离。尚未运行时不创建成功占位记录。
+## Minimum run registration
 
-同时登记候选/阶段累计的配置数、调参次数、总运行时间、存储与重复次数上限，不能用多个合规小运行绕过累计预算。所有试过的数据集、终点、预处理、基因面板、参考、模型、阈值和子群都进入自由度账本；预算耗尽而证据不确定时停止扩展并报告原因。
+Record run_id, hypothesis_id, status, protocol_commit, data_manifest_hash, split_hash, config_hash, code_commit, environment, seed, fit/selection/evaluation boundaries, time/storage/compute ceilings, actual resource use, outputs and logs, every failure, and every deviation. Do not create a successful placeholder before a run occurs.
 
-每个候选保留最简单反解释和否证路径（适用时容量/标签/参考控制、配对置换、proxy误差、尺度/容限扰动）；不存在“消融下降就证明机制”的默认规则。假设来源/必要性/可检验性/失败后果在候选表开始登记，选定后再细化数学账本。
+Also register cumulative limits and use for configurations, tuning attempts, runtime, storage, and repetitions at the candidate or stage level. A sequence of individually compliant small runs cannot bypass the aggregate budget. Enter every tried dataset, endpoint, preprocessing rule, gene panel, reference, model, threshold, and subgroup in the degrees-of-freedom ledger. Stop expansion and report the uncertainty when the budget expires.
 
-## 留存与清理
+For each candidate, retain the simplest competing explanation and a falsification path, using capacity, label, and reference controls; pairing permutations; proxy-error checks; and scale or tolerance perturbations as applicable. A worse ablation score is not, by default, proof of mechanism. Start the assumption ledger in the candidate table with each assumption's source, necessity, testability, and consequence of failure; refine its mathematics after selection.
 
-保留原始输入索引、来源/许可、患者映射、协议冻结、重要配置/种子/日志/结果、负结果和全部选择历史。work/metadata 中本轮原始响应须保留本地，查询、时间、响应哈希和抽取元数据入库；重新访问可重建检索流程，但动态来源未必返回相同快照，不能因此直接删除用于核对的原始响应。清理动作本轮为零；不得自动删除旧项目、失败运行或关键证据。缓存超过预算时停止新增并出具体清单。论文全文/摘要快照不再分发到GitHub。
+## Retention and cleanup
+
+Preserve the raw-input index, source and license, patient mapping, frozen protocol, important configurations and seeds, logs, positive and negative results, and the complete choice history. Keep the raw responses from this round under work/metadata locally. Register query, time, response hash, and extracted metadata in the repository. The query can be reconstructed, but a changing source may not reproduce the same response, so do not delete the raw response solely because the query is recorded. This round authorized no cleanup: do not automatically remove old projects, failed runs, or key evidence. If a cache exceeds its budget, stop additions and produce a concrete inventory. Do not redistribute full papers or abstract snapshots through GitHub.

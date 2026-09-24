@@ -1,56 +1,53 @@
-# B03：五项会议线索的原文与版本审计
+# B03: full-text and version audit of five conference leads
 
-截止2026-09-18；服务H-B03-1。实际使用4条关键词查询、18次直接读取（含5次初始HTML视图、5次指定段落视图、5次完整HTML缓存、3次版本页），共22条操作，日志见`search_b03_conferences.jsonl`。5项均由发现层推进至`full_text_partial`，未审代码或复现。访问的是作者在arXiv公开的原文，未绕过CVF访问限制；会议版与预印本逐字/结果对应仍未完成。未新增研究族。
+**Cutoff 2026-09-18; H-B03-1.** Four keyword queries and 18 direct reads (five initial HTML views, five targeted paragraph views, five complete HTML caches, and three version pages) totaled 22 logged operations in `search_b03_conferences.jsonl`. All five leads advanced from discovery to `full_text_partial`. No code audit, replication, or new study family resulted. The text was the authors' public arXiv version; CVF access restrictions were not bypassed. Exact conference-versus-preprint text/result correspondence remains unchecked.
 
-初始web视图只显示选定窗口，后续完整HTML请求用于本地逐段审读和保全；它们分别计请求，没有将缓存命中伪装成新增独立来源。web响应原样保存，HTML SHA256与本地逐行文本保留于`work/b03_conferences/`，不推送全文。新增HTML共1,588,944字节，低于15MiB上限；检索/正文总缓存大小由本轮验证记录核算。
+Initial web views showed only selected windows; complete HTML was then requested for local paragraph review and preservation. Requests are counted separately, without treating a cache hit as a new source. Original web responses, HTML SHA-256, and line-numbered local text remain in `work/b03_conferences/`; full texts were not pushed. New HTML totaled 1,588,944 bytes, below 15 MiB. Total search/text cache size is in this round's verification record.
 
-## 版本关系
+## Lineage
 
-|现有study_id|本轮原文|日期及谱系边界|
+| Existing study ID | Text read | Timing and boundary |
 |---|---|---|
-|FEAST_CVPR_2026|[2603.25247v1](https://arxiv.org/html/2603.25247v1)|2026-03-26；标题/五作者匹配CVF索引；未另查最新版历史|
-|PIXNET_CVPR_2026|[2503.01347v4](https://arxiv.org/html/2503.01347v4)|[版本页](https://arxiv.org/abs/2503.01347)：v1 2025-03-03，v2 08-02，v3 11-24，v4 11-25；属于2025预印本—2026会议谱系，不能算2026首次出现。旧版正文差量未审|
-|CPNN_CVPR_2026|[2603.18461v1](https://arxiv.org/html/2603.18461v1)|[版本页](https://arxiv.org/abs/2603.18461)只有v1，2026-03-19，注明CVPR2026接收；标题/五作者一致|
-|SCFM_ADAPTATION_CVPR_2026|[2603.19766v1](https://arxiv.org/html/2603.19766v1)|方法名HINGE；[版本页](https://arxiv.org/abs/2603.19766)只有v1，2026-03-20，注明CVPR2026接收；不是另一个新研究|
-|CROSS_MODAL_DISTILLATION_CVPRW_2026|[2604.09076v1](https://arxiv.org/html/2604.09076v1)|2026-04-10；标题/四作者匹配，关联META0357/0360；未另查最新版历史|
+| `FEAST_CVPR_2026` | [arXiv:2603.25247v1](https://arxiv.org/html/2603.25247v1) | 2026-03-26; title and five authors match the CVF index; newer-version history not separately checked. |
+| `PIXNET_CVPR_2026` | [arXiv:2503.01347v4](https://arxiv.org/html/2503.01347v4) | [Version page](https://arxiv.org/abs/2503.01347): v1 2025-03-03, v2 08-02, v3 11-24, v4 11-25. This is a 2025 preprint–2026 conference lineage, not a first appearance in 2026. Older full-text differences were not audited. |
+| `CPNN_CVPR_2026` | [arXiv:2603.18461v1](https://arxiv.org/html/2603.18461v1) | [Version page](https://arxiv.org/abs/2603.18461): only v1, 2026-03-19; notes CVPR 2026 acceptance; title and five authors match. |
+| `SCFM_ADAPTATION_CVPR_2026` | [arXiv:2603.19766v1](https://arxiv.org/html/2603.19766v1) | Method named HINGE; [version page](https://arxiv.org/abs/2603.19766) has only v1, 2026-03-20, and notes CVPR 2026 acceptance. HINGE is not another study. |
+| `CROSS_MODAL_DISTILLATION_CVPRW_2026` | [arXiv:2604.09076v1](https://arxiv.org/html/2604.09076v1) | 2026-04-10; title/four authors match and link to `META0357/0360`; newer-version history not separately checked. |
 
-## 改变比较条件的原文事实
+## Original-text facts that change comparison conditions
 
-### HINGE：未见切片与未见患者必须区分
+### HINGE: unseen slides differ from unseen patients
 
-[Appendix A.2](https://arxiv.org/html/2603.19766v1#A1.SS2)明确规定：HER2ST的A1–H1作为8张候选测试片，每折其余切片，包括该测试患者的其他切片，均可参与训练；训练池另留10%验证。因此此项结果是未见切片预测，不能直接支撑未见患者部署。这里是原文明确的设计，尚未量化它使性能改变多少，也不等于论文所有结果无效。
+[Appendix A.2](https://arxiv.org/html/2603.19766v1#A1.SS2) defines A1–H1 in HER2ST as eight candidate test slides. In each fold, all other slides, including others from the test patient's tumor, may train the model; 10% of the training pool is held for validation. These are unseen-slide results, not direct evidence for unseen-patient deployment. The performance effect is unquantified, and the design does not invalidate every result.
 
-保留有利反证：[§4.1/A.3](https://arxiv.org/html/2603.19766v1#A1.SS3)明确在training slices上构造HMHVG，并与CellFM词表求交；不能将其基因选择说成已确认全数据泄漏。[§3.2](https://arxiv.org/html/2603.19766v1#S3.SS2)推理从全mask零向量启动，条件为H&E特征；逐步补入的是生成值，不能因“partially observed”字样误认它读取测试RNA。额外训练资源包含CellFM、UNI、CONCH；预训练重叠未知。主文按切片统计、3种子汇总；A.6单一seed描述与主文3seed对应尚未闭合。Kidney主文23片/22人，附录文字“23 patient samples”，不把samples直接等同23独立患者。[Appendix A.5](https://arxiv.org/html/2603.19766v1#A1.SS5)MERGE保留SPCS，目标平滑是否配平待代码审计。
+Favorable counterevidence matters. [§4.1/A.3](https://arxiv.org/html/2603.19766v1#A1.SS3) constructs HMHVGs on training slides and intersects them with the CellFM vocabulary; all-data gene-selection leakage is not established. [§3.2](https://arxiv.org/html/2603.19766v1#S3.SS2) starts inference at an all-masked zero vector conditioned on H&E; subsequent filled values are generated, so “partially observed” alone does not mean test RNA is read. Extra training resources include CellFM, UNI, and CONCH; pretraining overlap is unknown. Main text summarizes three seeds by slide, while Appendix A.6 describes one seed; their correspondence remains open. Kidney has 23 slides/22 people in main text but “23 patient samples” in the appendix; samples are not silently equated with 23 independent patients. [Appendix A.5](https://arxiv.org/html/2603.19766v1#A1.SS5) says MERGE retains SPCS; matching the smoothed target needs code audit.
 
-### CPNN：已有组成参考方法与患者级评估
+### CPNN: composition-reference competition with patient-level evaluation
 
-[§3.1](https://arxiv.org/html/2603.18461v1#S3.SS1)使用scRNA生成cell-type prototype，图像预测权重，加入跨模态尺度/偏置及cell2location去卷积一致性正则；prototype可在监督拟合中更新。故“组成约束/参考驱动”已有直接竞争方案，但预测权重的解释性仍需独立真值。
+[§3.1](https://arxiv.org/html/2603.18461v1#S3.SS1) constructs cell-type prototypes from scRNA, predicts weights from images, adds cross-modal scale/bias terms and a consistency regularizer with cell2location deconvolution; prototypes may update during supervised fitting. Reference-driven composition constraints therefore have a direct competitor. Independent truth is still needed to interpret predicted weights biologically.
 
-[§4.2](https://arxiv.org/html/2603.18461v1#S4.SS2)明确ST任务采用patient-level leave-one-out，并去掉spatial smoothing。CSCC参考来自GSE144240，HER2ST/STNet来自GSE176078；保留基因分别10,118/9,279/7,716。原文指出CSCC的scRNA与ST来自同患者，这使**留出患者的scRNA是否同时从每折参考中去除**成为具体未知项；本轮没有证明其存在参考泄漏。整体三套TCGA slide任务与三套ST patch任务应分列，TCGA的30患者验证集不能挪作ST验证说明。代码链接在正文，但版本/许可/逐折管线未审。
+[§4.2](https://arxiv.org/html/2603.18461v1#S4.SS2) explicitly uses patient-level leave-one-out for ST tasks and removes spatial smoothing. CSCC reference is GSE144240; HER2ST/STNet reference is GSE176078; retained genes are 10,118/9,279/7,716 respectively. The text states CSCC scRNA and ST came from the same patients, making per-fold removal of held-out-patient scRNA from the reference a concrete **unknown**, not a proven leak. Three TCGA slide tasks and three ST patch tasks must be reported separately; a TCGA 30-patient validation set cannot be transplanted into an ST claim. Code is linked, but version, license, and per-fold pipeline were not audited.
 
-### FEAST：预测对象含SPCS平滑，注意力解释需额外证据
+### FEAST: smoothed targets and interpretation of attention
 
-[§4](https://arxiv.org/html/2603.25247v1#S4)报告ST-Net/HER2ST/SCC，分别68/36/12切片和23/8/4患者；250高均值基因；训练与评估目标均为SPCS平滑表达；8折按slides描述，患者隔离是否实现未知。Table1基线数值引用MERGE，FEAST使用UNI2-h；声明相同split/预处理不等于编码器信息量或调参机会已配平。
+[§4](https://arxiv.org/html/2603.25247v1#S4) reports ST-Net/HER2ST/SCC at 68/36/12 slides and 23/8/4 patients, 250 high-mean genes, and SPCS-smoothed expression for both training and evaluation. Eight folds are described by slides; patient isolation is unknown. Table 1 baseline numbers are cited from MERGE. FEAST uses UNI2-h; claims of equal splits/preprocessing do not demonstrate equal encoder information or tuning opportunities.
 
-[§3.3与§4.4](https://arxiv.org/html/2603.25247v1#S3.SS3)从正负attention差值构造新权重，展示组织形态/表达模式对应。本项目判断：该证据支持计算权重与预测关联，不足以把负attention认定为生物抑制或因果相互作用；需任务外正交证据，不能从消融提升推出机制。off-grid增加的是图像上下文，未见将pseudo-spots当额外实测RNA的描述。
+[§3.3 and §4.4](https://arxiv.org/html/2603.25247v1#S3.SS3) form weights from positive-minus-negative attention and display association with tissue morphology and expression patterns. This supports a computational association, not biological inhibition or causal interaction. Orthogonal evidence is needed; ablation gain alone is insufficient. Off-grid spots add image context; this reading did not find a description of pseudo-spots as extra measured RNA.
 
-### PixNet：尺度问题已有方法，源数据与估计对象仍须校对
+### PixNet: scale has precedent, but source and estimand need checking
 
-[§3.3–3.4](https://arxiv.org/html/2503.01347v4#S3.SS3)输出密集map，再对指定半径区域求和，以spot标签稀疏监督；[Table5](https://arxiv.org/html/2503.01347v4#S4.SS2)有STNet 100μm训练、Visium HD 2/8/16μm测试。因此不能把跨尺度预测称为无人研究；密集输出本身也不证明细胞级准确性。
+[§§3.3–3.4](https://arxiv.org/html/2503.01347v4#S3.SS3) produce a dense map and sum it over chosen-radius regions under sparse spot-label supervision. [Table 5](https://arxiv.org/html/2503.01347v4#S4.SS2) trains on STNet 100 µm and tests on Visium HD 2/8/16 µm. Cross-scale prediction has prior work, yet dense output alone does not establish cell-level accuracy.
 
-[§4](https://arxiv.org/html/2503.01347v4#S4)列STNet68片、HER2ST36片及两套各2片的HD资料；“brain cancer”数据名称和随后“Mouse Brain”源描述存在身份疑点，accession/供体须回源核对。正文同时出现UNI2-h预训练编码器与“entirely from scratch”，本轮不擅自选择一种解释；全数据高均值250基因描述的训练边界、患者分组及代码实现未闭合。Eq9空间求和针对log归一化标签的跨尺度含义需检查；这是估计对象问题，不是已证实数值失效。
+[§4](https://arxiv.org/html/2503.01347v4#S4) lists 68 STNet slides, 36 HER2ST slides, and two HD resources of two slides each. A “brain cancer” dataset name conflicts with a subsequent “Mouse Brain” source description; accession and donor must be checked upstream. The text mentions a UNI2-h pretrained encoder and “entirely from scratch”; this audit does not choose an interpretation. The training boundary for all-data high-mean 250-gene selection, patient grouping, and code remain unresolved. Eq. 9's spatial sum of log-normalized labels requires an estimand check across scales; numerical failure has not been shown.
 
-### Cross-modal distillation：邻近的细胞niche任务
+### Cross-modal distillation: a neighboring cell-niche task
 
-[§4–5.1](https://arxiv.org/html/2604.09076v1#S4)以scVI/NOLAN的表达派生niche监督UNIv2学生，输出cell niche logits/labels，非spot基因定量预测。16个Xenium数据采用**同片四横条、第二条留出**，有crop buffer、分区内邻域与训练端半径估计；不能把它写成跨患者验证。推理仍依赖cell位置与图像crop，其位置取得流程/上游teacher拟合边界未完全审计。
+[§§4–5.1](https://arxiv.org/html/2604.09076v1#S4) uses scVI/NOLAN expression-derived niche labels to supervise a UNIv2 student outputting cell-niche logits/labels, not quantitative spot-gene predictions. Each of 16 Xenium datasets is split into **four horizontal bands on the same slide, holding out the second**. There is a crop buffer, within-partition neighborhood, and training-side radius estimate. This is not cross-patient validation. Inference still needs cell positions and image crops; their acquisition and upstream teacher-fitting boundaries were not fully audited.
 
-[§5.4–5.6](https://arxiv.org/html/2604.09076v1#S5.SS4)ARI/NMI主要是对teacher的一致性，作者称teacher为gold standard，本项目登记为模型派生参照。三套数据有表达派生cell-type标签一致性，卵巢数据另有病理标签probe；保留这些支持证据，且它们不自动成为独立患者上的表达真值。作者[§7](https://arxiv.org/html/2604.09076v1#S7)承认新组织需配对bridge数据；基线不使用RNA监督，故比较首先估计额外分子监督收益。
+[§§5.4–5.6](https://arxiv.org/html/2604.09076v1#S5.SS4) primarily evaluate ARI/NMI agreement with a teacher the authors call a gold standard; this project records a model-derived reference. Three datasets also assess agreement with expression-derived cell-type labels, and ovarian data include a pathology-label probe. These are supporting observations, but not automatically expression ground truth in independent patients. [§7](https://arxiv.org/html/2604.09076v1#S7) acknowledges that a new tissue needs paired bridge data. Baselines lack RNA supervision, so the first comparison is the value of added molecular supervision.
 
-## 对候选和下一步的影响
+## Consequences and open work
 
-- 明确的同患者切片训练事实支持把“部署对象与评估隔离层级不一致”列为待真实实验量化的问题；CPNN的患者LOO构成重要反证，不能概括整个领域都缺患者评估。
-- 组成/参考与跨尺度候选必须对照CPNN、PixNet；已有方法不自动淘汰方向，也不允许仅改名宣称新颖性。
-- FEAST平滑目标、HINGE基因面板与生成资源、CPNN参考患者、distillation监督强度分别登记，禁止跨任务PCC直接排行。
-- 仍未完成：5份会议终版与预印本差量；PixNet v1–v4结果变更；所有代码/权重/许可和预训练污染；reference患者隔离、HD来源以及独立复现。不形成主线赢家或检索饱和。
+Training on other slides from the test patient supports studying mismatch between deployment target and evaluation isolation, with actual effect still requiring real-data measurement. CPNN's patient LOOCV is important counterevidence against claiming the whole field lacks patient-level evaluation. Composition/reference and cross-scale candidates must face CPNN and PixNet; precedent neither eliminates them nor allows renaming as novelty. Record FEAST's smoothed target, HINGE's panel/generative resources, CPNN's reference patients, and distillation's supervision strength rather than ranking PCCs across tasks.
 
-结构化建议在`work/b03_conference_updates.json`，由主代理核查后合并现有5条，勿新增5个研究族。本文原文事实与本项目推断分开，全部独立实证状态为`not_performed`。
+Unfinished are final conference-versus-preprint differences for five studies; PixNet v1–v4 result changes; all code, weights, licenses, and pretraining overlap; reference-patient isolation; HD provenance; and independent replication. No direction winner or search saturation follows. Structured suggestions in `work/b03_conference_updates.json` should update the five existing entries after lead-agent review, not add five study families. Original-text observations and project inferences are separated; all independent empirical status is `not_performed`.

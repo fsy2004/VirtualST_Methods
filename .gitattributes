@@ -40,8 +40,17 @@ tests/test_run_feature_experiment.py -text
 experiments/B07_behavior/*.txt whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 experiments/B07_behavior/*_red.txt -whitespace
 
-# Preserve the original user message byte for byte across clones/checkouts.
+# Preserve the active mandate byte for byte; the historical original has its own archive rule.
 USER_RESEARCH_PROMPT.md -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+
+# User-authorized English rewrites have separate, byte-preserved historical sources.
+archive/20260924_pre_english/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve reviewed English reconstruction bytes and their migration hashes.
+/*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/literature/*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/protocols/*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/outputs/*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 
 # B09 executed sources: preserve bytes used by run and test receipts.
 src/n3_field_oracle.py -text
@@ -54,3 +63,9 @@ tests/test_n3_joint_field.py -text
 src/n3_scalar_frontier.py -text
 src/run_b10_scalar_frontier.py -text
 tests/test_n3_scalar_frontier.py -text
+src/n3_completion_search.py -text
+src/run_b11_completion_search.py -text
+tests/test_n3_completion_search.py -text
+src/evidence_provenance.py -text
+tests/test_evidence_provenance.py -text
+experiments/B11_completion_search/*.txt whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

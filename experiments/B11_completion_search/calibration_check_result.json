@@ -1,0 +1,889 @@
+{
+  "design": {
+    "scope": "Post-comparison mathematical calibration-score check, not patient calibration or new timing search",
+    "registered_masks": [
+      "all_false",
+      "all_true",
+      "alternating_even",
+      "last_ceiling_half"
+    ],
+    "input": "run02/result.json repetition=0 complete report intervals",
+    "target": "T_F is max J over observed bad FULL reports; labels do not restrict the attack universe",
+    "oracle": "Independent exact_family_score on original B and full reports"
+  },
+  "run02_sha256": "38779de4305467cea3ad126fa5d2247761e2eb75bdbf37cb73c69a81ccd3e318",
+  "checks": [
+    {
+      "case": "diagonal6",
+      "mask": "all_false",
+      "mode": "generic_energy",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "diagonal6",
+      "mask": "all_false",
+      "mode": "conditioned_energy",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "diagonal6",
+      "mask": "all_false",
+      "mode": "direct_enumeration",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "diagonal6",
+      "mask": "all_true",
+      "mode": "generic_energy",
+      "oracle_T": "9/4",
+      "lower": "9/4",
+      "upper": "9/4",
+      "passed": true
+    },
+    {
+      "case": "diagonal6",
+      "mask": "all_true",
+      "mode": "conditioned_energy",
+      "oracle_T": "9/4",
+      "lower": "9/4",
+      "upper": "9/4",
+      "passed": true
+    },
+    {
+      "case": "diagonal6",
+      "mask": "all_true",
+      "mode": "direct_enumeration",
+      "oracle_T": "9/4",
+      "lower": "9/4",
+      "upper": "9/4",
+      "passed": true
+    },
+    {
+      "case": "diagonal6",
+      "mask": "alternating_even",
+      "mode": "generic_energy",
+      "oracle_T": "9/4",
+      "lower": "9/4",
+      "upper": "9/4",
+      "passed": true
+    },
+    {
+      "case": "diagonal6",
+      "mask": "alternating_even",
+      "mode": "conditioned_energy",
+      "oracle_T": "9/4",
+      "lower": "9/4",
+      "upper": "9/4",
+      "passed": true
+    },
+    {
+      "case": "diagonal6",
+      "mask": "alternating_even",
+      "mode": "direct_enumeration",
+      "oracle_T": "9/4",
+      "lower": "9/4",
+      "upper": "9/4",
+      "passed": true
+    },
+    {
+      "case": "diagonal6",
+      "mask": "last_ceiling_half",
+      "mode": "generic_energy",
+      "oracle_T": "9/4",
+      "lower": "9/4",
+      "upper": "9/4",
+      "passed": true
+    },
+    {
+      "case": "diagonal6",
+      "mask": "last_ceiling_half",
+      "mode": "conditioned_energy",
+      "oracle_T": "9/4",
+      "lower": "9/4",
+      "upper": "9/4",
+      "passed": true
+    },
+    {
+      "case": "diagonal6",
+      "mask": "last_ceiling_half",
+      "mode": "direct_enumeration",
+      "oracle_T": "9/4",
+      "lower": "9/4",
+      "upper": "9/4",
+      "passed": true
+    },
+    {
+      "case": "calibration_leaf6",
+      "mask": "all_false",
+      "mode": "generic_energy",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "calibration_leaf6",
+      "mask": "all_false",
+      "mode": "conditioned_energy",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "calibration_leaf6",
+      "mask": "all_false",
+      "mode": "direct_enumeration",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "calibration_leaf6",
+      "mask": "all_true",
+      "mode": "generic_energy",
+      "oracle_T": "3",
+      "lower": "3",
+      "upper": "3",
+      "passed": true
+    },
+    {
+      "case": "calibration_leaf6",
+      "mask": "all_true",
+      "mode": "conditioned_energy",
+      "oracle_T": "3",
+      "lower": "3",
+      "upper": "3",
+      "passed": true
+    },
+    {
+      "case": "calibration_leaf6",
+      "mask": "all_true",
+      "mode": "direct_enumeration",
+      "oracle_T": "3",
+      "lower": "3",
+      "upper": "3",
+      "passed": true
+    },
+    {
+      "case": "calibration_leaf6",
+      "mask": "alternating_even",
+      "mode": "generic_energy",
+      "oracle_T": "3",
+      "lower": "3",
+      "upper": "3",
+      "passed": true
+    },
+    {
+      "case": "calibration_leaf6",
+      "mask": "alternating_even",
+      "mode": "conditioned_energy",
+      "oracle_T": "3",
+      "lower": "3",
+      "upper": "3",
+      "passed": true
+    },
+    {
+      "case": "calibration_leaf6",
+      "mask": "alternating_even",
+      "mode": "direct_enumeration",
+      "oracle_T": "3",
+      "lower": "3",
+      "upper": "3",
+      "passed": true
+    },
+    {
+      "case": "calibration_leaf6",
+      "mask": "last_ceiling_half",
+      "mode": "generic_energy",
+      "oracle_T": "3",
+      "lower": "3",
+      "upper": "3",
+      "passed": true
+    },
+    {
+      "case": "calibration_leaf6",
+      "mask": "last_ceiling_half",
+      "mode": "conditioned_energy",
+      "oracle_T": "3",
+      "lower": "3",
+      "upper": "3",
+      "passed": true
+    },
+    {
+      "case": "calibration_leaf6",
+      "mask": "last_ceiling_half",
+      "mode": "direct_enumeration",
+      "oracle_T": "3",
+      "lower": "3",
+      "upper": "3",
+      "passed": true
+    },
+    {
+      "case": "cross_local2",
+      "mask": "all_false",
+      "mode": "generic_energy",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "cross_local2",
+      "mask": "all_false",
+      "mode": "conditioned_energy",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "cross_local2",
+      "mask": "all_false",
+      "mode": "direct_enumeration",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "cross_local2",
+      "mask": "all_true",
+      "mode": "generic_energy",
+      "oracle_T": "5/4",
+      "lower": "5/4",
+      "upper": "5/4",
+      "passed": true
+    },
+    {
+      "case": "cross_local2",
+      "mask": "all_true",
+      "mode": "conditioned_energy",
+      "oracle_T": "5/4",
+      "lower": "5/4",
+      "upper": "5/4",
+      "passed": true
+    },
+    {
+      "case": "cross_local2",
+      "mask": "all_true",
+      "mode": "direct_enumeration",
+      "oracle_T": "5/4",
+      "lower": "5/4",
+      "upper": "5/4",
+      "passed": true
+    },
+    {
+      "case": "cross_local2",
+      "mask": "alternating_even",
+      "mode": "generic_energy",
+      "oracle_T": "1",
+      "lower": "1",
+      "upper": "1",
+      "passed": true
+    },
+    {
+      "case": "cross_local2",
+      "mask": "alternating_even",
+      "mode": "conditioned_energy",
+      "oracle_T": "1",
+      "lower": "1",
+      "upper": "1",
+      "passed": true
+    },
+    {
+      "case": "cross_local2",
+      "mask": "alternating_even",
+      "mode": "direct_enumeration",
+      "oracle_T": "1",
+      "lower": "1",
+      "upper": "1",
+      "passed": true
+    },
+    {
+      "case": "cross_local2",
+      "mask": "last_ceiling_half",
+      "mode": "generic_energy",
+      "oracle_T": "1",
+      "lower": "1",
+      "upper": "1",
+      "passed": true
+    },
+    {
+      "case": "cross_local2",
+      "mask": "last_ceiling_half",
+      "mode": "conditioned_energy",
+      "oracle_T": "1",
+      "lower": "1",
+      "upper": "1",
+      "passed": true
+    },
+    {
+      "case": "cross_local2",
+      "mask": "last_ceiling_half",
+      "mode": "direct_enumeration",
+      "oracle_T": "1",
+      "lower": "1",
+      "upper": "1",
+      "passed": true
+    },
+    {
+      "case": "antipodal4",
+      "mask": "all_false",
+      "mode": "generic_energy",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "antipodal4",
+      "mask": "all_false",
+      "mode": "conditioned_energy",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "antipodal4",
+      "mask": "all_false",
+      "mode": "direct_enumeration",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "antipodal4",
+      "mask": "all_true",
+      "mode": "generic_energy",
+      "oracle_T": Infinity,
+      "lower": Infinity,
+      "upper": Infinity,
+      "passed": true
+    },
+    {
+      "case": "antipodal4",
+      "mask": "all_true",
+      "mode": "conditioned_energy",
+      "oracle_T": Infinity,
+      "lower": Infinity,
+      "upper": Infinity,
+      "passed": true
+    },
+    {
+      "case": "antipodal4",
+      "mask": "all_true",
+      "mode": "direct_enumeration",
+      "oracle_T": Infinity,
+      "lower": Infinity,
+      "upper": Infinity,
+      "passed": true
+    },
+    {
+      "case": "antipodal4",
+      "mask": "alternating_even",
+      "mode": "generic_energy",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "antipodal4",
+      "mask": "alternating_even",
+      "mode": "conditioned_energy",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "antipodal4",
+      "mask": "alternating_even",
+      "mode": "direct_enumeration",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "antipodal4",
+      "mask": "last_ceiling_half",
+      "mode": "generic_energy",
+      "oracle_T": Infinity,
+      "lower": Infinity,
+      "upper": Infinity,
+      "passed": true
+    },
+    {
+      "case": "antipodal4",
+      "mask": "last_ceiling_half",
+      "mode": "conditioned_energy",
+      "oracle_T": Infinity,
+      "lower": Infinity,
+      "upper": Infinity,
+      "passed": true
+    },
+    {
+      "case": "antipodal4",
+      "mask": "last_ceiling_half",
+      "mode": "direct_enumeration",
+      "oracle_T": Infinity,
+      "lower": Infinity,
+      "upper": Infinity,
+      "passed": true
+    },
+    {
+      "case": "correlated6",
+      "mask": "all_false",
+      "mode": "generic_energy",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "correlated6",
+      "mask": "all_false",
+      "mode": "conditioned_energy",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "correlated6",
+      "mask": "all_false",
+      "mode": "direct_enumeration",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "correlated6",
+      "mask": "all_true",
+      "mode": "generic_energy",
+      "oracle_T": "81/41",
+      "lower": "29887625121811276/15128304074003241",
+      "upper": "81/41",
+      "passed": true
+    },
+    {
+      "case": "correlated6",
+      "mask": "all_true",
+      "mode": "conditioned_energy",
+      "oracle_T": "81/41",
+      "lower": "81/41",
+      "upper": "81/41",
+      "passed": true
+    },
+    {
+      "case": "correlated6",
+      "mask": "all_true",
+      "mode": "direct_enumeration",
+      "oracle_T": "81/41",
+      "lower": "81/41",
+      "upper": "81/41",
+      "passed": true
+    },
+    {
+      "case": "correlated6",
+      "mask": "alternating_even",
+      "mode": "generic_energy",
+      "oracle_T": "81/41",
+      "lower": "29887625121811276/15128304074003241",
+      "upper": "81/41",
+      "passed": true
+    },
+    {
+      "case": "correlated6",
+      "mask": "alternating_even",
+      "mode": "conditioned_energy",
+      "oracle_T": "81/41",
+      "lower": "81/41",
+      "upper": "81/41",
+      "passed": true
+    },
+    {
+      "case": "correlated6",
+      "mask": "alternating_even",
+      "mode": "direct_enumeration",
+      "oracle_T": "81/41",
+      "lower": "81/41",
+      "upper": "81/41",
+      "passed": true
+    },
+    {
+      "case": "correlated6",
+      "mask": "last_ceiling_half",
+      "mode": "generic_energy",
+      "oracle_T": "81/41",
+      "lower": "29887625121811276/15128304074003241",
+      "upper": "81/41",
+      "passed": true
+    },
+    {
+      "case": "correlated6",
+      "mask": "last_ceiling_half",
+      "mode": "conditioned_energy",
+      "oracle_T": "81/41",
+      "lower": "81/41",
+      "upper": "81/41",
+      "passed": true
+    },
+    {
+      "case": "correlated6",
+      "mask": "last_ceiling_half",
+      "mode": "direct_enumeration",
+      "oracle_T": "81/41",
+      "lower": "81/41",
+      "upper": "81/41",
+      "passed": true
+    },
+    {
+      "case": "mixed_sign6",
+      "mask": "all_false",
+      "mode": "generic_energy",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "mixed_sign6",
+      "mask": "all_false",
+      "mode": "conditioned_energy",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "mixed_sign6",
+      "mask": "all_false",
+      "mode": "direct_enumeration",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "mixed_sign6",
+      "mask": "all_true",
+      "mode": "generic_energy",
+      "oracle_T": "1/6",
+      "lower": "1/6",
+      "upper": "1/6",
+      "passed": true
+    },
+    {
+      "case": "mixed_sign6",
+      "mask": "all_true",
+      "mode": "conditioned_energy",
+      "oracle_T": "1/6",
+      "lower": "1/6",
+      "upper": "1/6",
+      "passed": true
+    },
+    {
+      "case": "mixed_sign6",
+      "mask": "all_true",
+      "mode": "direct_enumeration",
+      "oracle_T": "1/6",
+      "lower": "1/6",
+      "upper": "1/6",
+      "passed": true
+    },
+    {
+      "case": "mixed_sign6",
+      "mask": "alternating_even",
+      "mode": "generic_energy",
+      "oracle_T": "1/6",
+      "lower": "1/6",
+      "upper": "1/6",
+      "passed": true
+    },
+    {
+      "case": "mixed_sign6",
+      "mask": "alternating_even",
+      "mode": "conditioned_energy",
+      "oracle_T": "1/6",
+      "lower": "1/6",
+      "upper": "1/6",
+      "passed": true
+    },
+    {
+      "case": "mixed_sign6",
+      "mask": "alternating_even",
+      "mode": "direct_enumeration",
+      "oracle_T": "1/6",
+      "lower": "1/6",
+      "upper": "1/6",
+      "passed": true
+    },
+    {
+      "case": "mixed_sign6",
+      "mask": "last_ceiling_half",
+      "mode": "generic_energy",
+      "oracle_T": "11/120",
+      "lower": "11/120",
+      "upper": "11/120",
+      "passed": true
+    },
+    {
+      "case": "mixed_sign6",
+      "mask": "last_ceiling_half",
+      "mode": "conditioned_energy",
+      "oracle_T": "11/120",
+      "lower": "11/120",
+      "upper": "11/120",
+      "passed": true
+    },
+    {
+      "case": "mixed_sign6",
+      "mask": "last_ceiling_half",
+      "mode": "direct_enumeration",
+      "oracle_T": "11/120",
+      "lower": "11/120",
+      "upper": "11/120",
+      "passed": true
+    },
+    {
+      "case": "unequal6",
+      "mask": "all_false",
+      "mode": "generic_energy",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "unequal6",
+      "mask": "all_false",
+      "mode": "conditioned_energy",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "unequal6",
+      "mask": "all_false",
+      "mode": "direct_enumeration",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "unequal6",
+      "mask": "all_true",
+      "mode": "generic_energy",
+      "oracle_T": "1/20",
+      "lower": "1/20",
+      "upper": "1/20",
+      "passed": true
+    },
+    {
+      "case": "unequal6",
+      "mask": "all_true",
+      "mode": "conditioned_energy",
+      "oracle_T": "1/20",
+      "lower": "1/20",
+      "upper": "1/20",
+      "passed": true
+    },
+    {
+      "case": "unequal6",
+      "mask": "all_true",
+      "mode": "direct_enumeration",
+      "oracle_T": "1/20",
+      "lower": "1/20",
+      "upper": "1/20",
+      "passed": true
+    },
+    {
+      "case": "unequal6",
+      "mask": "alternating_even",
+      "mode": "generic_energy",
+      "oracle_T": "1/20",
+      "lower": "1/20",
+      "upper": "1/20",
+      "passed": true
+    },
+    {
+      "case": "unequal6",
+      "mask": "alternating_even",
+      "mode": "conditioned_energy",
+      "oracle_T": "1/20",
+      "lower": "1/20",
+      "upper": "1/20",
+      "passed": true
+    },
+    {
+      "case": "unequal6",
+      "mask": "alternating_even",
+      "mode": "direct_enumeration",
+      "oracle_T": "1/20",
+      "lower": "1/20",
+      "upper": "1/20",
+      "passed": true
+    },
+    {
+      "case": "unequal6",
+      "mask": "last_ceiling_half",
+      "mode": "generic_energy",
+      "oracle_T": "1/20",
+      "lower": "1/20",
+      "upper": "1/20",
+      "passed": true
+    },
+    {
+      "case": "unequal6",
+      "mask": "last_ceiling_half",
+      "mode": "conditioned_energy",
+      "oracle_T": "1/20",
+      "lower": "1/20",
+      "upper": "1/20",
+      "passed": true
+    },
+    {
+      "case": "unequal6",
+      "mask": "last_ceiling_half",
+      "mode": "direct_enumeration",
+      "oracle_T": "1/20",
+      "lower": "1/20",
+      "upper": "1/20",
+      "passed": true
+    },
+    {
+      "case": "nearly_collinear6",
+      "mask": "all_false",
+      "mode": "generic_energy",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "nearly_collinear6",
+      "mask": "all_false",
+      "mode": "conditioned_energy",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "nearly_collinear6",
+      "mask": "all_false",
+      "mode": "direct_enumeration",
+      "oracle_T": "0",
+      "lower": "0",
+      "upper": "0",
+      "passed": true
+    },
+    {
+      "case": "nearly_collinear6",
+      "mask": "all_true",
+      "mode": "generic_energy",
+      "oracle_T": "400/401",
+      "lower": "400/401",
+      "upper": "400/401",
+      "passed": true
+    },
+    {
+      "case": "nearly_collinear6",
+      "mask": "all_true",
+      "mode": "conditioned_energy",
+      "oracle_T": "400/401",
+      "lower": "400/401",
+      "upper": "400/401",
+      "passed": true
+    },
+    {
+      "case": "nearly_collinear6",
+      "mask": "all_true",
+      "mode": "direct_enumeration",
+      "oracle_T": "400/401",
+      "lower": "400/401",
+      "upper": "400/401",
+      "passed": true
+    },
+    {
+      "case": "nearly_collinear6",
+      "mask": "alternating_even",
+      "mode": "generic_energy",
+      "oracle_T": "2000/2009",
+      "lower": "2000/2009",
+      "upper": "355221175454490824957156612657361563600/356819668795572047033220915170688099529",
+      "passed": true
+    },
+    {
+      "case": "nearly_collinear6",
+      "mask": "alternating_even",
+      "mode": "conditioned_energy",
+      "oracle_T": "2000/2009",
+      "lower": "2000/2009",
+      "upper": "355221175454490824957156612657361563600/356819668795572047033220915170688099529",
+      "passed": true
+    },
+    {
+      "case": "nearly_collinear6",
+      "mask": "alternating_even",
+      "mode": "direct_enumeration",
+      "oracle_T": "2000/2009",
+      "lower": "2000/2009",
+      "upper": "2000/2009",
+      "passed": true
+    },
+    {
+      "case": "nearly_collinear6",
+      "mask": "last_ceiling_half",
+      "mode": "generic_energy",
+      "oracle_T": "2000/2009",
+      "lower": "2000/2009",
+      "upper": "355221175454490824957156612657361563600/356819668795572047033220915170688099529",
+      "passed": true
+    },
+    {
+      "case": "nearly_collinear6",
+      "mask": "last_ceiling_half",
+      "mode": "conditioned_energy",
+      "oracle_T": "2000/2009",
+      "lower": "2000/2009",
+      "upper": "355221175454490824957156612657361563600/356819668795572047033220915170688099529",
+      "passed": true
+    },
+    {
+      "case": "nearly_collinear6",
+      "mask": "last_ceiling_half",
+      "mode": "direct_enumeration",
+      "oracle_T": "2000/2009",
+      "lower": "2000/2009",
+      "upper": "2000/2009",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "cpu_seconds": 0.046875,
+  "observed_error_subset_counterexample": {
+    "case": "diagonal6",
+    "full_report_J": "9/4",
+    "observed_only_attack_cost": "3",
+    "conclusion": "Restricting attacks to the three observed errors would incorrectly return 3 instead of 9/4; the check uses full reports"
+  }
+}

@@ -1,24 +1,26 @@
-# B10 本机机制验证与研究门槛
+# B10 local mechanism result and research gate
 
-2026-09-23；原目标保持：从H&E预测空间表达，围绕N3可靠空间分子查询形成有实质意义的方法改进，以Nature Methods要求约束证据质量。N1备用，A1–A3冻结。当前工作是算法否证与实现，尚无真实患者方法有效性证据。
+> Historical English reconstruction of the 2026-09-23 result; no computation was rerun for this rewrite.
 
-本批实现一个受限的精确求解器 `src/n3_scalar_frontier.py`。只接受原始矩阵恰为 `B=[g|diag(ell)]`、非零局部系数、等权query；利用共享标量上的激活与排序分界覆盖实轴，求严格错误数门槛下的最小共同代价。它返回原矩阵上的有理可行扰动，并用同一J计算校准T。拒绝相关局部列、多个共享因子和不等权，不能把拒绝解释为不可行或安全发布。该计算利用已有条件消元/低维分区思路；理论门槛见B10_MECHANISM_GATE，近邻与版本核查见literature/n3_b10_transfer.md。
+The original goal remained H&E-to-spatial-expression prediction, with N3 reliable spatial molecular queries developed toward a substantive method contribution under Nature Methods evidence standards. N1 was backup and A1–A3 frozen. B10 was algorithm falsification and implementation, with no real-patient efficacy evidence.
 
-固定配置先于运行保存于 `experiments/B10_scalar_frontier/config.json`，实际结果为同目录 `run01.json`。四个例均与独立有理QP oracle相等：
+src/n3_scalar_frontier.py implemented a restricted exact solver. It accepted only original matrices exactly B=[g|diag(ell)], nonzero exclusive local coefficients, and equally weighted queries. Activation and order breakpoints over one shared scalar covered the real line to find minimum joint attack cost at a strict wrong-count threshold. It returned a rational feasible perturbation of the original matrix and used the same J for calibration T. It rejected cross-correlated local columns, several shared factors, and unequal weights. Rejection is not infeasibility or certification. Conditional elimination and low-dimensional partition are existing ideas; theory boundaries are in B10_MECHANISM_GATE.md and nearest methods/versions in literature/n3_b10_transfer.md.
 
-|人工例|精确J|当前结果|
+The fixed config preceded execution in experiments/B10_scalar_frontier/config.json, with output run01.json. Four artificial cases exactly matched an independent rational QP oracle:
+
+| Artificial case | Exact J | Observed interpretation |
 |---|---:|---|
-|异方差六query|9/4|恢复B09保守筛选遗漏的可发布报告|
-|六query全错校准叶|3|同一T从B09的union上界6收紧到精确3|
-|同方向共享四query|3/4|与独立oracle一致|
-|混合符号及负/零margin|2/3|与独立oracle一致|
+| Heteroscedastic six queries | 9/4 | Recovered a releasable report missed by B09 conservative screens. |
+| Six-query all-wrong calibration leaf | 3 | Tightened the same T from B09 union UB 6 to exact 3. |
+| Four same-direction shared queries | 3/4 | Matched independent oracle. |
+| Mixed signs and negative/zero margins | 2/3 | Matched independent oracle. |
 
-这修复的是B09特定计算松弛，强直接QP原本已经能处理；不能将其称为超过强方法的科学收益。99个固定人工报告，双方均发布52个；候选查询一次墙时0.3546秒，对照0.1481秒，另有各自setup。候选本次更慢，没有速度优势证据。对照允许warm start、共享factorization、子集cache和同一精确primal/dual/Farkas核验。
+These repaired specific B09 computational relaxations; strong direct QP could already solve them. They are not scientific gain beyond a strong competitor. In a fixed 99-report artificial case both methods released 52 reports. One candidate query wall time was 0.3546 s versus 0.1481 s direct, with setup additional for each. The candidate was slower and showed no speed advantage. The direct control had warm starts, shared factorization, subset cache, and identical exact primal/dual/Farkas verification.
 
-8/16/24 query的单次原型分别处理48/184/356个区间，求分数墙时约0.0118/0.1588/0.3091秒。大于10 query未运行现有直接接口对照，不能用接口上限冒充算法胜出；也没有现代MIO/LTS求解器头对头比较。run01整体墙时1.9497秒、进程CPU0.375秒，不包含此前单独的行为测试。
+Single prototype sizes of 8, 16, and 24 queries traversed 48, 184, and 356 intervals, taking approximately 0.0118, 0.1588, and 0.3091 s to score. The existing direct interface was not benchmarked above 10 queries; its interface cap is not a candidate win. No head-to-head modern MIO/LTS solver comparison occurred. The complete run01 wall time was 1.9497 s and process CPU 0.375 s, excluding earlier separate behavior tests.
 
-本批的新测试及实际源码hash见 `experiments/B10_scalar_frontier/verification.json`；B09的46测试是历史证据，旧源保持，本批不重复加总声称全部重跑。校准error mask仅决定哪些报告纳入T的max，J仍在该报告全部query上优化。相关残差反例给出真实J=5/4、错误独立化后J=2；q=3/2时会错误发布，故原矩阵结构拒绝是实质边界。
+New tests and actual source hashes are in experiments/B10_scalar_frontier/verification.json. B09's 46 passing tests were historical, not claimed rerun or added to a new total. A calibration error mask only chose reports for the max in T; J still optimized every query of each report. A correlated-residual counterexample had true J=5/4 but forced-independent J=2. At q=3/2, the altered geometry would falsely release, so strict original-matrix structure rejection matters.
 
-**裁定：通过受限计算等价性门槛，未通过实质方法优势和真实用途门槛。** 不能将主线缩成一维数学玩具，也不继续仅优化该特例来维持创新。下一步先连接预定区域/共享参照算子，审查训练独占拟合的完整误差几何是否实际允许低维耦合；保留交叉残差，检查跨报告复用是否仍有收益，并闭合真实输入身份与合法强表示。需要扩大维数或不等权时重新给出有效界与预算，不自动推广本定理。
+Verdict: the restricted computational equivalence gate passed; substantive method advantage and real utility gates did not. The mainline could not be narrowed to a one-dimensional toy, and extra optimization of this special case alone would not sustain innovation. Next, compile prespecified region and shared-reference operators, check whether a training-only complete real error geometry genuinely has low-dimensional coupling without discarding cross-residuals, and see if cross-report reuse still helps. Close actual input identity and lawful strong representation. More dimensions or unequal weights need newly valid bounds and a registered budget, not an automatic extension of this result.
 
-当前无需服务器。资源核查见 `B10_LOCAL_RESOURCE_GATE.md`：项目内只有已审计HER2ST B1单片输入，没有已登记多患者特征或权重。许可、独立患者、测量支持、预训练谱系和角色冻结不能由开机解决。确需多患者WSI提特征/拟合时，先形成任务、输入、依赖、机器及时间/磁盘预算和停止条件，请用户开机；不预先启动服务器或虚报硬件需求。
+No server was needed at B10. B10_LOCAL_RESOURCE_GATE.md documented only audited one-slide HER2ST B1 input and no registered multi-patient features or weights. Server startup cannot resolve license, independent patients, measurement support, pretraining lineage, or role freeze. A necessary multi-patient WSI feature/fit job would first need its task, inputs, dependencies, machine and time/disk budget, and stop condition, then user authorization to start.

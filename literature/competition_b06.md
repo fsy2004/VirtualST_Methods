@@ -1,70 +1,68 @@
-# B06 独立竞争与反例审查
+# B06 independent competition and counterexample audit
 
-2026-09-19；D020。范围为用户已选 N1/N3 的机制差异，不承担新路线选择。原始 prompt、PLAN v1.1、D020、B04/B05 对象及实现边界已读。检索截止本日；6 个完整关键词查询、14 次原站/官方读取（含重读和失败），无网络追加、原始数据、权重、安装或训练。原文缓存与哈希见 search_b06_competition.jsonl；本文不构成穷尽检索或新颖性认证。
+**2026-09-19, D020.** Scope was mechanism differentiation for user-selected N1/N3, not selection of another direction. The reviewer read the original prompt, PLAN v1.1, D020, and B04/B05 estimands and implementation boundaries. Search cutoff was the same day. Six complete keyword queries and 14 original-site/official reads, including rereads and failures, were logged in `search_b06_competition.jsonl` with full-text caches and hashes. No added network work, raw data, weights, installation, or training followed. This is neither exhaustive search nor novelty certification.
 
-## 当前判断
+## Current judgment
 
-N1 的“学习边场再 Poisson 积分”有过近的原生架构，并且环一致性看不到从同一实测 spot 值导出的计数噪声；主代理已停止晋级这个探索种子。它仍可作条件成立时的直接迁移对照，不能据此淘汰全部局部关系研究。
+N1's exploratory “learn an edge field and integrate it with Poisson” is close to native architectures, and a cycle-consistency objective cannot observe count noise generated from the same measured spot values. The lead agent stopped advancing that seed. It may remain a direct-transfer comparator under its assumptions; the result does not eliminate all local-relationship research.
 
-N1 后续“2 spots × 2 genes 条件计数交互”有明确对象与可反驳差异，值得完成原型审查；目前只能称任务机制候选。新机会须是：在限定的测量扰动族下，用信息边界明确的交互监督改善可迁移局部预测，并保留独立可识别性不足的点水平。Fisher 条件分布、消固定效应或 double log-contrast 本身不是新定理。必须证明收益超出正确的固定效应计数模型、相同交互监督和同容量点预测器。
+The later N1 **2 spots × 2 genes conditional-count interaction** has a defined estimand and falsifiable difference worth prototype review, but remains a task-mechanism candidate. A real opportunity would require showing, under a specified measurement-perturbation family and explicit information boundary, that interaction supervision improves transferable local prediction while retaining separately identifiable point levels. Fisher conditional distributions, removal of fixed effects, and double log-contrasts are not new theorems. Benefit must exceed a correctly specified fixed-effects count model, identical interaction supervision, and an equal-capacity point predictor.
 
-N3 固定细尺度原子真值可避免粗化换对象，但无损树编码本身不增加预测信息或降低风险。剩余机会在实际报告复杂度/空间用途约束下的选择构造，且必须比较固定叶选择、空间分数传播、直接层级选择和适用的同时推断。没有依据额外晋级第三方向；不恢复 A1–A3。
+N3's frozen fine-scale atom truth prevents a coarse representation from silently changing the estimand, but lossless tree coding itself creates neither information nor lower risk. The remaining opportunity concerns feasible selection under actual report-complexity and spatial-use constraints. It must face fixed-leaf selection, spatial score propagation, direct hierarchical selection, and applicable simultaneous inference. There was no basis to advance a third direction or restart A1–A3.
 
-## 原文七列迁移核查
+## Seven-column source transfer check
 
-|来源：原问题与估计对象|条件/场景|本任务是否满足|直接迁移行为|必须修改的条件或目标|任务修改候选|可验证后果|
+| Source: original problem and estimand | Conditions | Do they hold here? | Direct transfer | Necessary change | Candidate task-specific modification | Falsifiable consequence |
 |---|---|---|---|---|---|---|
-|PoissonNet，2025，网格标量特征/形变|三角网格梯度与 Poisson 变分问题|ST 不自动具有其几何离散化与形变条件|局部梯度变换，经 Poisson 恢复标量；NJF 已使用最终积分层|表达差分相关噪声、组分水平及组织边界|若再研究，必须指明测量模型及非保守预测误差来源|守恒 spot 噪声反例下不能声称 cycle 去噪；需胜过直接 Poisson/NJF 风格头|
-|R 官方 fisher.test：固定边际 2×2 交叉积比|非负整数表，条件行列边际|独立 Poisson 乘法均值下可推导；NB 不自动适用|非中心超几何条件似然估计 odds ratio|从单表参数到 H&E 驱动共享交互；重叠表依赖与零信息表|明确 neural interaction 场、患者权重和点水平读出|同边际不同 nuisance 条件律一致；NB/选择偏差反例必须暴露|
-|statsmodels ConditionalPoisson：组截距条件消除|分组计数、条件 likelihood|仅是单组固定效应直接基线，不能冒充双向固定边际实现|拟合斜率而不输出被消除组截距|双向 nuisance、图像非线性及部署点水平|相同表示的单向 conditional / 双向固定效应 Poisson 对照|若简单计数基线已达同样收益，不能以条件化命名称创新|
-|RW-CP，2026：二值分割固定像素对象|固定模型、特征图随机游走分数；交换图像、单调有界 FNR|空间分数可迁移；FNR 与当前效应报告 FDP 不同|空间传播后阈值集合，CRC 控制漏报风险|需要原子效应方向与选择后错误，而非真前景召回|相同分数传播作为报告层直接对照，另校准完整患者损失|只有比它更有用途且保持目标风险才支持任务增量|
-|Hierarchical conformal e-values，2501.02514|组间/组内交换性、组大小非信息性；个体阈值选择|患者内空间设计、informative spot/ROI 数须审计；不能只因相关就判不适用|构造个体/组 e-values，控制选择池 FDR|映射单新患者、面积权重和固定原子比较；不能偷换 pooled FDR|满足条件时实施原生层级选择，或保留整患者损失校准|检查其原风险与目标风险是否相同；失配不等于新方法必要|
-|Permutation ARI，2023：固定 voxel 活动真值、任意 ROI 的 TDP|有效原子证据，或零假设下保持分布的置换；临界向量成立|H&E 新患者没有目标 RNA 检验统计量；不可直接置换残差冒充有效 p 值|同时给所有子集的真实发现下界，可事后钻取|从目标测量检验变成未知表达的预测选择证据|若构造合法原子预测证据，必须与直接 closed testing 比较|固定叶语义/多尺度集合不是空白；普通点预测分数不能直接当 p/e 值|
+| PoissonNet 2025: mesh scalar features/deformation | Triangular-grid gradients and a Poisson variational problem | ST does not automatically share that geometry or deformation model. | Transform local gradients, then integrate to a scalar; NJF already uses a final integration layer. | Correlated expression-difference noise, component level, tissue boundaries. | Any further work must specify a measurement model and source of nonconservative prediction error. | Cycle denoising cannot be claimed under conservative spot-noise counterexamples; beat a direct Poisson/NJF-style head. |
+| Official R `fisher.test`: fixed-margin 2×2 cross-product odds | Nonnegative integer table, conditional row/column margins | Derivable under independent Poisson multiplicative means; NB does not automatically qualify. | Noncentral hypergeometric conditional likelihood estimates an odds ratio. | From one-table parameter to H&E-driven shared interaction; overlapping-table dependence and uninformative tables. | Explicit neural interaction field, patient weighting, and point-level readout. | Conditional law stable under changed nuisance with same margins; reveal NB/selection-bias counterexamples. |
+| `statsmodels ConditionalPoisson`: conditional group-intercept removal | Grouped counts and conditional likelihood | Direct one-way fixed-effect baseline, not a two-way fixed-margin implementation. | Fits slopes without the eliminated group intercept. | Two-way nuisance, nonlinear images, and deployed point level. | Same-representation one-way conditional and two-way fixed-effects Poisson comparators. | If a simple count baseline matches benefit, “conditioning” alone cannot establish novelty. |
+| RW-CP 2026: fixed-pixel binary-segmentation target | Fixed model, feature-map random-walk score, exchangeable images, monotone bounded FNR | Spatial scores may transfer; FNR is not the present selected-effect FDP. | Threshold a spatially propagated score; CRC controls miss risk. | Atom-effect direction and false selected reports rather than foreground recall. | Same score propagation as a direct report-layer comparator, then calibrate full patient loss. | Only improved use under the same target risk supports an increment. |
+| Hierarchical conformal e-values, 2501.02514 | Across/within-group exchangeability and noninformative group size; individual-threshold selection | Spatial design and informative patient spot/ROI counts need audit; correlation alone does not disqualify it. | Group/individual e-values control pooled-selection FDR. | Map to one new patient, area weighting, and fixed-atom comparison without substituting pooled FDR. | Implement native hierarchical selection if conditions hold, or retain whole-patient loss calibration. | Compare the original risk target with ours; target mismatch alone does not necessitate a new method. |
+| Permutation ARI 2023: fixed voxel truth and TDP for any ROI | Valid atom evidence or a null-preserving permutation; critical vector | An H&E-only new patient lacks target-RNA test statistics; residual permutation cannot be assumed valid. | Simultaneous lower bounds on true discoveries for all subsets allow post hoc exploration. | Replace measured-target testing with evidence for prediction selection. | If valid atom-level predictive evidence is constructed, compare with direct closed testing. | Fixed-leaf/multiscale claims are not a blank field; a point-prediction score is not a p/e-value. |
 
-原文位置：[PoissonNet §2–4](https://arxiv.org/html/2510.14146v1)；[R fisher.test Details/Value](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/fisher.test.html)；[ConditionalPoisson 官方接口](https://www.statsmodels.org/stable/generated/statsmodels.discrete.conditional_models.ConditionalPoisson.html)；[RW-CP §3.2–3.4](https://arxiv.org/html/2601.18997v1)；[层级选择 Assumption 1、Eq2–4](https://arxiv.org/html/2501.02514v1)；[Permutation ARI §2 Theorem 1、§3](https://onlinelibrary.wiley.com/doi/full/10.1002%2Fsim.9725)。上述来源均仅局部阅读；未独立复现其性能。R 文档不是已阅读 Fisher 1935 原论文的替代，文档所列旧论文未冒充全文已审。
+Consulted locations: [PoissonNet §§2–4](https://arxiv.org/html/2510.14146v1); [R `fisher.test` Details/Value](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/fisher.test.html); [official ConditionalPoisson interface](https://www.statsmodels.org/stable/generated/statsmodels.discrete.conditional_models.ConditionalPoisson.html); [RW-CP §§3.2–3.4](https://arxiv.org/html/2601.18997v1); [hierarchical selection Assumption 1, Eq. 2–4](https://arxiv.org/html/2501.02514v1); [Permutation ARI §2 Theorem 1 and §3](https://onlinelibrary.wiley.com/doi/full/10.1002%2Fsim.9725). These were partial reads without independent performance replication. R documentation is not a read of Fisher's 1935 paper, which was not presented as audited full text.
 
-## N1 条件交互：必须保留的推导与反例
+## N1 conditional interaction: derivation and counterexamples to retain
 
-设同患者同片的非负整数计数独立满足
-`Y_ig ~ Pois(s_i a_pg exp(h_ig))`。对两 spot i,j 与两 gene g,k，固定 2×2 行列边际后，A=Y_ig 的支持为
-`max(0,c_g-r_j) <= A <= min(r_i,c_g)`，
-条件质量正比于
-`exp(A δ) / [A! (r_i-A)! (c_g-A)! (r_j-c_g+A)!]`，
-其中 `δ=h_ig+h_jk-h_ik-h_jg`。
-乘法 `s_i,a_pg` 在这一条件律中消失。这是既有条件列联表机制在给定生成模型下的直接推导，不是新的可辨识性定理。
+Assume independent nonnegative integer counts within one patient/slide with `Y_ig ~ Pois(s_i a_pg exp(h_ig))`. For spots `i,j` and genes `g,k`, condition on the row and column margins of the 2×2 table. `A=Y_ig` has support
 
-1. **对象不能滑回单基因差异。** `h_ig -> h_ig+u_i+v_g` 不改变任何 δ。所有基因随局部图像同倍增加属于 row gauge，也被消掉；该分支单独不能识别每个基因的 spot 表达差、绝对水平或“真实状态”。点水平头是另一个估计问题，其监督、恢复约定、误差及部署信息须分开。把 a_pg 全称技术批次同样没有依据。
-2. **局部精确不等于全局精确。** 同一计数反复进入多个 quartet 时，相加的是重叠局部条件复合目标；不能称整矩阵精确独立似然。患者数是外层样本量。不能用表数直接给标准误或置信保证。
-3. **独立 NB 反例。** 四个 spot×gene 计数独立为 size=1 的 NB，均值矩阵 `[[1,3],[2,6]]` 完全行列可分、均值 odds ratio=1。给定全部行列边际均为1，对角表/反对角表的概率比为 `6/7`，故对角条件概率 `6/13`，而 Poisson 条件目标给 `1/2`。可产生伪交互。此反例不能扩大成“所有 NB 均失效”：共同 row Gamma 混合等结构可能仍可条件化消除，必须区分噪声生成方式。
-4. **零信息不等于零效应。** `[[0,0],[1,2]]` 的条件支持仅一个表，任何 δ 的条件 loss 都相同。跳过此类表可按边际定义，但须逐患者/基因登记支持与丢失的用途；不能只留下高表达基因再称全谱改进。
-5. **按 RNA 内部构型挑表会改变目标。** 边际均为(1,1)、真实 δ=0时两种表各概率1/2；只选对角表会把条件 MLE 推向 +∞。quartet 选择应预定，或只依赖合法图像/几何/已注册基因及已条件化边际。若按实测差异筛选，必须处理选择事件/抽样权重并解释新目标，不能仍引用原条件律。
-6. **消 nuisance 不等于对 nuisance 无代价。** 边际随机性、信息量和可用表数量仍随深度及基因丰度变化。高深度患者/高表达基因可主导优化；等患者权重、固定计算机会、稀疏度分层需要真实检查。
-7. **强制最简反证对照。** 同表示/同 head 容量的 Poisson/NB 点回归；含 spot 与患者×gene 固定效应的 Poisson（训练期 nuisance，不在测试读取）；单向条件多项式；固定双向交互的 count-aware loss；CLR/双 log-ratio 作为近似对照，明确 pseudocount 与低计数偏差。对比只改目标，不给候选额外 RNA、搜索次数或更大 head。若优势由 double-contrast 监督本身或简单固定效应解释，收缩到相应方法增量，不能强称新范式。
+`max(0,c_g-r_j) <= A <= min(r_i,c_g)`,
 
-这里的推导和具体数字是解析反例，不是来自患者数据的观察。核心真实缺陷——在强图像/context 基线后仍存在可修改、且符合上述扰动模型的迁移错误——尚未证明。即使条件模型数学正确，价值仍需患者配对结果支持。
+and conditional mass proportional to
 
-## N3 固定原子语义：最有区分力的反证
+`exp(A δ) / [A! (r_i-A)! (c_g-A)! (r_j-c_g+A)!]`,
 
-令每个已冻结原子 a 有固定效应 Δ_a、方向 d_a 与面积 w_a；树节点只编码其覆盖原子的既定主张。所选集合 S 的错误面积率为
-`sum_(a in S) w_a 1[d_a Δ_a <= τ] / sum_(a in S) w_a`，
-空报告为0且效用为0。若仍用条目 FDP，则应明确它与面积风险是不同对象，不能无记录切换 B05 主张。
+where `δ=h_ig+h_jk-h_ik-h_jg`. Multiplicative `s_i,a_pg` cancel in this conditional law. This is a direct derivation from the existing conditional-contingency-table mechanism under the stated generator, not a new identifiability theorem.
 
-- **无损编码的恒等式。** 若两份树报告展开后 S 与 d_a 完全一致，它们的固定叶风险和面积效用逐样本完全相同。树只减少描述长度。不能将此恒等式写成新校准理论；需要真实且预先声明的条目数/描述长度/可读性约束，证明该约束下选择比简单策略更有用。
-- **合并洗错反例。** 两等面积叶 Δ=[4,-2]、τ=.5，全部报告正向时叶错误率=.5；父区域均值为1而正向区域主张成立。若用父均值算0错误，已经换目标。固定叶计分必须保留第二叶错误，不能因编码而豁免。
-- ** pooled 风险不等于患者平均风险。** 一个患者选1个全错原子，另一个选99个全对原子，池化 FDP=1%，患者平均 FDP=50%。层级方法的测试池风险需逐条映射；相同人数或同一个符号 FDR 不能替代此检查。
-- **空间平滑仍会牺牲小区。** 全局面积错误率可把错误集中在稀有区域；新增树结构不自动解决这一问题。若声称保护稀有用途，需预定分组风险/硬保留约束并独立检验，不能在结果后改变区域。
-- **校准不替局部风险分数担保。** 训练出的原子错误分数不是概率真值。完整患者损失的固定策略 LTT 可以独立评估最终选择，但若校准后又修改树、风险预算、τ或压缩标准，原固定策略保证不能照用。
+1. **The target is not a one-gene spot difference.** Replacing `h_ig` by `h_ig+u_i+v_g` leaves every `δ` unchanged. Equal multiplicative increases for all genes with local morphology are row gauge and also disappear. This branch alone cannot identify per-gene spot differences, absolute levels, or “true state.” A point-level head is a separate estimand with separate supervision, recovery convention, error, and deployed information. Calling all `a_pg` technical batch is unsupported.
+2. **Local exactness does not imply a globally exact likelihood.** Reusing counts across overlapping quartets yields a composite sum of local conditional objectives, not independent full-matrix likelihood. Outer sample size remains patient count; table count cannot provide standard errors or coverage.
+3. **Independent-NB counterexample.** Four spot-by-gene counts independently follow size-1 NB with mean matrix `[[1,3],[2,6]]`, which is row–column separable with mean odds ratio 1. Condition on all row/column margins being 1. Diagonal versus antidiagonal table probability ratio is `6/7`, giving diagonal probability `6/13`; the Poisson conditional target gives `1/2`. A spurious interaction can result. This does **not** show all NB conditioning fails: common row-Gamma mixing, for example, may cancel under another structure. Noise generators must be distinguished.
+4. **Zero information is not zero effect.** For `[[0,0],[1,2]]`, conditional support has one table and every `δ` has equal conditional loss. A margin-based skip is possible, but support and lost uses should be registered by patient and gene. Keeping only high-expression genes cannot justify a whole-transcriptome claim.
+5. **RNA-selected quartets change the target.** With both margins `(1,1)` and true `δ=0`, diagonal and antidiagonal tables each have probability 1/2. Selecting only diagonal tables drives conditional MLE to `+∞`. Prespecify quartets or use only permitted image/geometry/registered genes and conditioned margins. Selection on measured differences requires handling the selection event or weights and declaring the new target.
+6. **Nuisance cancellation has a cost.** Margin randomness, information, and usable-table count still depend on depth and gene abundance. High-depth patients or expressed genes may dominate fitting. Equal-patient weighting, equal compute opportunity, and sparsity strata need empirical checks.
+7. **Force the simplest falsifiers.** Compare same-representation, same-head-capacity Poisson/NB point regression; a Poisson model with spot and patient-by-gene fixed effects fitted in training only; one-way conditional multinomial; a fixed two-way interaction count-aware loss; and CLR/double log-ratio approximation with declared pseudocount and low-count bias. Change only the objective, not RNA access, search attempts, or head size. If standard double-contrast supervision or fixed effects explain the gain, narrow the method increment accordingly.
 
-真正应比的是同一原子/方向对象、同一模型分数、同一风险定义、同一压缩/空间约束下的可实现选择：固定叶阈值＋后置无损压缩；空间传播分数＋同样选择；直接树动态规划/约束背包；适用的层级选择/更紧风险控制。比较参数、运行机会和患者信息完全一致。若只胜过粗化区域均值计分或弱 Hoeffding 基线，不足以证明新机制。
+These derivations and numbers are analytic counterexamples, not patient observations. The key empirical defect—transfer error after strong image/context baselines that is modifiable and compatible with this perturbation model—remains unproven. Even a mathematically sound conditional model needs patient-matched evidence of use.
 
-## 2026 增量与访问限制
+## N3 fixed-atom semantics: decisive counterexamples
 
-- RW-CP 原文已读到 Eq6/11 为 FNR，以及特征 kNN/random-walk 和 CRC 接口。它是最近且具体的空间可靠性近邻，不可笼统写成“现有方法忽略空间结构”。
-- 层级 conformal e-values 的已访问端点为 2501.02514v1，页头为2025提交标识，但正文显示 August 24, 2026；v2访问失败。保留版本异常，不将该HTML擅自断定为最终2026正式版。
-- STAG 2026已在项目注册；本轮原站读取失败，仍为检索定位，未提升正文深度、未增加独立研究计数。HINGE/HGGEP 等仅搜索定位，未根据片段判定核心机制。
-- PoissonNet 是2025近邻，并非因较旧降低证据权重。未另核其作者代码许可/固定 commit，不复用代码。
-- 两次 Wiley/Europe PMC 路由失败后，编码 DOI 的原站地址成功取得 ARI 正文；所有失败保留。未访问收费库，不接受条款，不宣称检索饱和。
+For each frozen atom `a`, define effect `Δ_a`, direction `d_a`, and area `w_a`; a tree node only encodes a prespecified claim about its covered atoms. The error-area fraction for selected `S` is
 
-## 审查结论与下一步
+`sum_(a in S) w_a 1[d_a Δ_a <= τ] / sum_(a in S) w_a`,
 
-保持 N1 条件计数交互与 N3 固定原子报告作为可反驳候选；原创性均未成立。优先让 N1 原型暴露 gauge、NB、零信息与选择偏差边界，让 N3 原型证明展开后计分及约束选择行为。先完成独立数学/行为验证，再进入已有草案的真实否证层。本文不要求用户重复批准两条方向，不替用户确定最终单一论文主线。
+with empty report risk and utility both zero. If using item FDP instead, label it as a different estimand rather than silently switching from B05.
+
+- **Lossless coding identity.** Two tree reports expanding to the same `S` and `d_a` have identical atom risk and area utility for every sample. A tree can shorten description. It does not create new calibration theory. A real prespecified item-count/description-length/readability constraint and a useful selection gain under that constraint are needed.
+- **Merge-hides-error counterexample.** Two equal-area leaves have `Δ=[4,-2]`, `τ=.5`, both reported positive. Leaf error fraction is `.5`; parent mean is 1 and its positive region claim holds. Scoring zero error from the parent mean changes the target. Fixed-leaf scoring must count the second error even after compression.
+- **Pooled versus patient risk.** If one patient reports one all-wrong atom and another reports 99 all-correct atoms, pooled FDP is 1% but patient-mean FDP is 50%. Map a hierarchical method's pooled risk to the target patient risk explicitly; the same acronym FDR or patient count is not enough.
+- **Spatial smoothing can sacrifice small regions.** A global area error bound may concentrate errors in a rare region. A rare-use claim needs prespecified group risk or hard-retention constraints and independent evaluation, not a post-result region change.
+- **Calibration does not validate the local score.** A learned atom-error score is not true probability. Fixed-policy LTT on whole-patient loss can evaluate the selected output separately; modifying the tree, risk budget, `τ`, or compression rule after calibration voids the original fixed-policy guarantee.
+
+The decisive comparison fixes atoms/directions, model score, risk definition, and compression/spatial constraint across feasible selection methods: fixed-leaf threshold plus lossless compression; spatially propagated score plus the same selector; direct tree dynamic programming or constrained knapsack; and appropriate hierarchical selection/tighter risk control. Match parameters, run opportunities, and patient information. Beating only a coarse-parent-mean score or weak Hoeffding baseline would not establish a new mechanism.
+
+## 2026 increment and access limits
+
+RW-CP text was read at Eqs. 6/11 (FNR), feature kNN/random-walk, and CRC interface. It is a recent concrete spatial-reliability neighbor; “existing methods ignore spatial structure” is untenable. The visited hierarchical-conformal-e-values endpoint was 2501.02514v1, with a 2025 submission marker at its header but “August 24, 2026” within text; v2 access failed. Keep this version anomaly rather than declaring that HTML the final formal 2026 version. STAG 2026 was already registered; its original-site read failed, so it remained a discovery lead. HINGE/HGGEP were search leads only, without mechanism claims from snippets. PoissonNet's 2025 date does not reduce its relevance; code license and pinned commit were not checked and code was not reused. Two Wiley/Europe PMC routes failed before a DOI-encoded original page yielded ARI full text; failures were retained. No paid database, accepted terms, or saturation claim.
+
+N1 conditional counts and N3 fixed-atom reports remain falsifiable candidates; originality was not established. Next expose gauge, NB, zero-information, and selection-bias boundaries in N1 prototypes, and verify N3 scoring after report expansion and constrained selection. Independent mathematical/behavior checks precede the planned real-data falsification layer. This review neither asks the user to reapprove N1/N3 nor chooses the eventual single-paper mainline.

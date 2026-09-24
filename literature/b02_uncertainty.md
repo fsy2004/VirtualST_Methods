@@ -1,93 +1,74 @@
-# B02：UTOPIA / STimage 不确定性对象与保证条件审计
+# B02: uncertainty targets and guarantee conditions in UTOPIA and STimage
 
-日期：2026-09-18；服务 PLAN v0.5 的 H-B02-1；状态：可审查初版。未改变 N3/A3 状态、未选择主线、未运行模型或他人代码。仅静态阅读，所有性能仍为作者报告（D1）。
+**2026-09-18; PLAN v0.5 H-B02-1.** This is a reviewable first audit. It did not change N3/A3 status, select a main direction, run a model, or execute author code. All performance statements remain author reports (D1) from static reading.
 
-## 本批实际阅读与版本
+## Sources and versions actually read
 
-UTOPIA 正文通过 [Europe PMC fullTextXML / PMC12991153](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12991153/fullTextXML) 可取得；本批读取相关结果、Methods S11/S14–S18/S22/S23，以及 XML 内附的扩展图说明。外链 Supplement 1 PDF 为 2,439,309 bytes，未下载，不能称完整补充审计。此前 bioRxiv 403 不再构成正文不可读，但其独立图表/PDF仍未核对。
+UTOPIA's main text was available from [Europe PMC fullTextXML / PMC12991153](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12991153/fullTextXML). This batch read relevant Results, Methods S11/S14–S18/S22/S23, and extended-figure captions embedded in XML. External Supplement 1 was a 2,439,309-byte PDF and was not downloaded, so this is not a complete supplement audit. Earlier bioRxiv 403 no longer prevented main-text reading, but separate figures/PDF remained unchecked.
 
-STimage 正文通过 [Europe PMC fullTextXML / PMC12917206](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12917206/fullTextXML) 读取结果中的 uncertainty/OOD 及 Methods 中数据、NB模型和不确定性分解。Supplementary Information 元数据为 72,227,480 bytes，超过本子任务 15 MiB 缓存上限，未下载；其他补充/源数据也未下载。
+STimage's [Europe PMC fullTextXML / PMC12917206](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12917206/fullTextXML) provided Results on uncertainty/OOD and Methods on data, the NB model, and uncertainty decomposition. Supplementary Information metadata indicated 72,227,480 bytes, exceeding this subtask's 15 MiB cache limit; it and other supplements/source data were not downloaded.
 
-官方仓库本次默认分支最新提交：
+The then-current default-branch code anchors were UTOPIA commit `1649fbd3f480ef7c5a09eb09ab10e247be104a0c` (2026-05-28T21:13:05Z), tree `4dd1eb23462b51db0dc5032e2acba49257677a91`; and STimage commit `5a9696c3568a4f2728c96ed978bd60780eb437ec` (2025-10-28T02:49:22Z), tree `9cbe95ecfa1fb5a3b03d79d02aac3ca371d91187`. Both tree responses reported `truncated=false`. These are code versions read, not proven versions for every paper experiment. Only the three source files identified below were read; the full implementations and notebooks were not traversed.
 
-- UTOPIA：`1649fbd3f480ef7c5a09eb09ab10e247be104a0c`，提交时间 2026-05-28T21:13:05Z。树 SHA `4dd1eb23462b51db0dc5032e2acba49257677a91`。
-- STimage：`5a9696c3568a4f2728c96ed978bd60780eb437ec`，提交时间 2025-10-28T02:49:22Z。树 SHA `9cbe95ecfa1fb5a3b03d79d02aac3ca371d91187`。
+## Estimands, information, and bounded conclusions
 
-这些是本次读取的代码锚点，不等于已证明与论文所有实验使用同一版本。两个树均返回 truncated=false；仅读取后文明确的 3 个源码文件，未遍历全部实现和 notebook。
-
-## 对象、信息预算和结论边界
-
-| 项目 | UTOPIA | STimage |
+| Dimension | UTOPIA | STimage |
 |---|---|---|
-| 估计/报告对象 | 每基因、metagene 或细胞类别的阈值超过事件；conformal p 值经 BH 调整后变换为置信分数 | 给定 H&E spot 的每基因 NB 计数分布参数；多模型均值/方差分解；另有独立的细胞分类输出 |
-| 不应混同的对象 | 分数不是后验存在概率，也不是表达值置信区间或参考扰动敏感性集合 | NB/ensemble 方差不是无模型假设的区间覆盖保证；细胞分类熵也不是基因表达覆盖率 |
-| 训练/校准 | 有分子测量的 ROI 或来源样本；空间块/FOV 留出产生 surrogate 模型预测用于校准 | 配对 H&E/ST监督；模型间随机种子/编码器变化形成 ensemble；已读内容未建立独立conformal校准集 |
-| 部署模式一 | 同一样本已测 ROI 向未测区域扩展；目标样本的 ROI 分子数据参与训练/校准 | 训练完成后模型接口输入图像 tile；参数/基因面板/预处理仍需全管线审计 |
-| 部署模式二 | 胃 N1→N2 跨个体例：N1供训练及校准，N2 RNA隐藏；N1/N2 H&E联合聚类且使用内部未公开图像批次校正方法 | 报告外部样本、技术条件与组织的预测效果；这些经验准确度评价不自动建立迁移覆盖保证 |
-| 理论条件 | Methods S16 将 cluster 内校准和测试数据可交换性作为条件；逐cluster进行BH | NB分布与基因独立建模假设、全方差分解；已读主文未给患者迁移有限样本覆盖定理 |
-| 当前可支持的边界 | 具有明确误差控制目标的竞争方法，且已有跨个体经验示例；不能扩大为任意患者/平台迁移保证 | 已有概率分布建模及数据/模型不确定性量化；不能宣称本领域只有点预测，也不能从方差分解推断校准成立 |
+| Estimated/reported object | Per-gene, metagene, or cell-class threshold-exceedance event; conformal p-values undergo BH adjustment and transformation to a confidence score. | Per-gene NB count-distribution parameters for an H&E spot; ensemble mean/variance decomposition; separate cell-classification output. |
+| What the object is not | The displayed score is neither a posterior probability of biological presence, an expression confidence interval, nor a sensitivity set under reference perturbation. | NB/ensemble variance is not assumption-free interval coverage. Cell-classification entropy is not coverage for gene expression. |
+| Fitting/calibration information | Molecularly measured ROIs or source samples; held-out spatial blocks/FOVs yield surrogate-model predictions for calibration. | Paired H&E/ST supervision; changing seeds/encoders supplies an ensemble. Read material did not establish an independent conformal-calibration set. |
+| Deployment mode 1 | Extend measured ROIs to unmeasured parts of the same sample; target-sample ROI molecules participate in fitting/calibration. | After training, model inference takes image tiles; parameters, panel, and preprocessing still require a full-pipeline audit. |
+| Deployment mode 2 | Gastric N1→N2 example: N1 supplies training/calibration, N2 RNA is hidden; N1/N2 H&E are clustered jointly using an unpublished in-house image batch-correction method. | External samples, technologies, and tissues are evaluated for empirical prediction; accuracy does not establish transfer coverage. |
+| Theoretical condition | Methods S16 assumes exchangeability of calibration and test data within each cluster; BH is applied per cluster. | Gene-independent NB modeling and total-variance decomposition. No finite-sample out-of-patient coverage theorem was found in the main text read. |
+| Supported scope | A substantive competitor with a specified error-control target and an empirical cross-person example; no guarantee for arbitrary patient/platform transfer follows. | Distributional modeling and data/model uncertainty already exist. The field is not point-prediction-only, and variance decomposition is not proof of calibration. |
 
-UTOPIA Methods S17 将基因“存在”主要定义为 ROI 中归一至 [0,1] 后超过 0.05，细胞类别阈值为 0；用户可更改。这是特定测量与处理下的事件。低计数测量不等于生物学绝对缺失。Methods S18 的显示分数对 BH 调整值取对数再截断/缩放；分数大小不可当作生物真实性的直接概率。[原文](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12991153/fullTextXML)
+UTOPIA Methods S17 principally defines gene “presence” as expression exceeding 0.05 after normalization to [0,1] within an ROI; the cell-class threshold is 0, and users may change it. This is an event under particular measurement and processing, not proof of absolute biological absence at low counts. Methods S18 log-transforms, clips, and scales BH-adjusted values for display; score magnitude is not a direct probability of biological truth. See the [source XML](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12991153/fullTextXML).
 
-## UTOPIA：保证与代码的具体锚点
+## UTOPIA: guarantees and code anchors
 
-### 原文明示和没有完成的证明审查
+**What the text states, with theorem audit unfinished.** S14–S15 require real molecular observations for calibration and hold variable rectangular blocks out of ROI training to get surrogate predictions rather than resubstitution. Default block widths and the rule retaining tissue-cluster diversity are empirical implementation choices. A spatial holdout is not a patient holdout. In S16, the authors aim to reject below-threshold nulls and state BH FDR control under exchangeability, then cluster tissue images and assume exchangeability within clusters. **Cluster similarity does not prove that assumption.** This batch did not verify the cited theorem, effects of spatial dependence, cross-fold surrogate versus full-model differences, or joint selection across clusters, genes, and scales. Results P39–P41 and S22 do include N2 molecular truth hidden for empirical cross-person testing; this is not a within-sample-only study. Yet S22 uses unpublished internal batch-corrected image features for joint clustering. **One N1→N2 demonstration does not establish exchangeability or coverage for arbitrary patient transfer.** S23 uses each CosMx FOV as a cross-calibration fold; FOV counts are not independent-donor counts. These section/paragraph IDs are in [PMC12991153 XML](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12991153/fullTextXML); this audit records author-stated conditions rather than adding a theorem.
 
-- **S14–S15**：校准需真实分子观测；ROI 内可变矩形块留出训练 surrogate，避免直接训练集回代。默认块宽度列表和保留组织簇多样性的规则属于该实现的经验设计。空间留出不是患者留出。
-- **S16**：目标是拒绝阈值以下的原假设，作者陈述在可交换条件下经 BH 达到 FDR 目标；随后按组织图像簇划分，并假定簇内校准与测试可交换。**聚类相似不构成该条件的证明**。本批未核验相关引用中的完整定理，也未核验空间相关、cross-fold surrogate 与完整模型差异、多个簇/基因/尺度共同选择对保证的影响。
-- **Results P39–P41 / S22**：跨个体胃实例不是“只在同样本内做过”；它有 N2 分子真值被遮蔽的经验验证。与此同时，S22 明确该例采用未公开内部批次校正图像特征后联合聚类，因此复现材料仍有实质缺口。**单次 N1→N2 示范不证明任意患者迁移可交换性或覆盖。**
-- **S23**：CosMx 每个 FOV 作为交叉校准折；不能把 FOV 数当独立供体数。
-
-原文出处为 [PMC12991153 XML](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12991153/fullTextXML) 的 section/paragraph ID；只把已陈述条件登记为作者条件，不替作者补充新定理。
-
-### 已读官方实现
-
-| 静态锚点 | 所见计算 | 意义与剩余验证 |
+| Pinned static code | Observed computation | Meaning and remaining condition |
 |---|---|---|
-| [conformal.py L23–39](https://github.com/kaitianjin/UTOPIA/blob/1649fbd3f480ef7c5a09eb09ab10e247be104a0c/UTOPIA/inference/conformal.py#L23) | 对 null 标签的分数用负预测；超过null的校准标签给无穷；排序计数生成 p 值 | 计数针对阈值事件，未输出表达区间 |
-| [conformal.py L53–63](https://github.com/kaitianjin/UTOPIA/blob/1649fbd3f480ef7c5a09eb09ab10e247be104a0c/UTOPIA/inference/conformal.py#L53) | 校准/测试分数后调用 BH 函数；BH细节在L3–21 | 是具体多重检验实现，不等于已验证其对实际空间相关结构的控制 |
-| [conformal.py L67–97](https://github.com/kaitianjin/UTOPIA/blob/1649fbd3f480ef7c5a09eb09ab10e247be104a0c/UTOPIA/inference/conformal.py#L67) | 可由校准与测试预测的分位差计算 tolerance | 使用目标预测分布的适配操作；无需目标RNA，但须声明目标域信息使用及其理论条件 |
-| [conformal.py L100–138](https://github.com/kaitianjin/UTOPIA/blob/1649fbd3f480ef7c5a09eb09ab10e247be104a0c/UTOPIA/inference/conformal.py#L100) | 逐簇计算；helper 默认开启批次修正，逐簇BH | 调用方/实际配置未读，不能声称所有论文结果都启用了默认值；跨簇、跨目标总体FDR未由此单函数建立 |
-| [fdr.py L4–10、L12–49](https://github.com/kaitianjin/UTOPIA/blob/1649fbd3f480ef7c5a09eb09ab10e247be104a0c/UTOPIA/inference/fdr.py#L4) | 给定实测标签计算每张图的 realized FDP；绘图可只展示发现数≥mask的1%的阈值 | 这是经验实现FDP曲线，不能将单张图观测值直接说成跨患者期望FDR的验证 |
+| [conformal.py L23–39](https://github.com/kaitianjin/UTOPIA/blob/1649fbd3f480ef7c5a09eb09ab10e247be104a0c/UTOPIA/inference/conformal.py#L23) | Scores null labels using negative predictions; calibration labels above the null get infinity; rank counts generate p-values. | The target is a threshold event, not an expression interval. |
+| [conformal.py L53–63](https://github.com/kaitianjin/UTOPIA/blob/1649fbd3f480ef7c5a09eb09ab10e247be104a0c/UTOPIA/inference/conformal.py#L53) | Applies the BH function after calibration/test scores (BH details at L3–21). | A concrete multiple-testing implementation, not verification of control under real spatial dependence. |
+| [conformal.py L67–97](https://github.com/kaitianjin/UTOPIA/blob/1649fbd3f480ef7c5a09eb09ab10e247be104a0c/UTOPIA/inference/conformal.py#L67) | Can compute a tolerance from calibration-versus-test predicted quantile differences. | Uses target-domain predictions but not target RNA; the information use and theoretical conditions need explicit treatment. |
+| [conformal.py L100–138](https://github.com/kaitianjin/UTOPIA/blob/1649fbd3f480ef7c5a09eb09ab10e247be104a0c/UTOPIA/inference/conformal.py#L100) | Calculates per cluster; helper defaults to batch correction on and BH within clusters. | Caller and actual experimental configuration were not read. The default cannot be assigned to all paper results, and this function alone does not establish aggregate FDR across clusters/targets. |
+| [fdr.py L4–10, L12–49](https://github.com/kaitianjin/UTOPIA/blob/1649fbd3f480ef7c5a09eb09ab10e247be104a0c/UTOPIA/inference/fdr.py#L4) | Computes each image's realized FDP from measured labels; plots may display only discoveries above a threshold of 1% of the mask. | An empirical realized-FDP curve for an image is not verification of expected FDR across patients. |
 
-**需回核的具体一致性问题（静态发现，未运行）：**
+Three specific consistency issues arose from static reading, **without execution**:
 
-1. XML 中 S16 的 FD3 使用的预测排序方向，与 `conformal.py` L25–28/L35–39 所编码的尾部方向不同；FD1 与 FD3 的指标记法也不一致。应先比较作者 PDF、原式及实现，区分排版/MathML 转换问题与方法定义问题。当前不据此宣布理论无效。
-2. `get_adj_pvals` 的最小校准点跳过条件嵌套在 `if verbose` 内（L120–126）；静态控制流表明 logging 参数可能影响是否跳过小簇。未读调用方，未知实际实验参数，未执行复现，不写成已证实数值影响。
-3. tolerance 引入的目标域预测分位校正、空间交叉拟合以及组织簇条件可交换性的组合，是否落在作者所引用原始有限样本保证的条件内，本批未完成证明核验。登记为假设/实现对应疑点，而非已经确定的理论缺陷。
+1. XML S16's FD3 prediction-ranking direction differs from the tail encoded in `conformal.py` L25–28/L35–39; FD1 and FD3 also use inconsistent index notation. Compare the author PDF, original equations, and implementation before deciding whether this is a layout/MathML conversion issue or a method-definition issue. It does not yet invalidate the theory.
+2. In `get_adj_pvals`, the minimum-calibration-size skip is nested under `if verbose` (L120–126). Static control flow suggests that logging could affect whether a small cluster is skipped. Caller and actual configuration were not read; no numerical effect has been reproduced.
+3. The combination of target-prediction quantile tolerance, spatial cross-fitting, and within-image-cluster exchangeability has not been shown here to meet all conditions of the cited finite-sample result. This is a correspondence question, not an established theoretical defect.
 
-### 当前 p 值函数的并列分数反例（解析推演，未运行）
+### Analytical tied-score counterexample for the pinned p-value function
 
-固定上述代码版本，令一个簇的1000个校准观测和全部测试真值均为y=0，所有校准与测试预测均为0.5，null=0.05，tolerance=0。这是允许并列分数的可交换退化数据；选正阈值也避开y与null相等的边界。L35–39给所有分数-0.5；L27的side='left'计数为0，因此所有测试p值均为1/1001。相同p值经BH仍为1/1001，于q=0.05全部拒绝；实际所有null均为真，FDP=1。默认分位修正在该例中也产生0 tolerance。
+Take one cluster with 1,000 calibration observations and all test truths at `y=0`; every calibration and test prediction is `0.5`, the null is `0.05`, and tolerance is `0`. This is an exchangeable degenerate dataset with ties; a positive null also avoids equality between `y` and the null. L35–39 assign score `-0.5` throughout. The L27 `side='left'` count is zero, so every test p-value is `1/1001`. Equal values remain `1/1001` after BH; at `q=0.05` all nulls are rejected although all are true, yielding `FDP=1`. The default quantile correction is also zero in this construction.
 
-这是由已读源码直接推演的极端反例，**未执行官方代码，也未证明论文数据出现该后果**。它说明当前具体函数的严格小于计数需要核查并列值处理，不能仅凭可交换性宣称对所有有限样本分布有效。它首先是实现/理论对应审计问题，不能直接当作N3实质方法创新成立的证据；作者PDF原式、调用链和相应文献理论仍须主代理回核。
+This is an analytic implication of the read source, **not an official-code run or evidence that paper data have this outcome**. It flags tie handling in this exact function: exchangeability alone cannot certify it for every finite-sample distribution. Initially it is an implementation/theory correspondence issue, not evidence that N3 has an original solution. The author PDF formula, call chain, and cited theorem still need review.
 
-主代理回核（B02-B15/B16）：已另取完整XML与上述固定版本源码，确认S16/S22文字、负预测分数、side='left'、BH单调调整及verbose控制流。对上述全部同分且全部null的构造，计数为0、原p值及BH后值均为1/1001的解析结论成立；默认分位修正在此构造为0。结论限于当前函数与构造条件。XML中FD1/FD3的指标与尾部方向疑点仍待PDF/作者原式核对，未将其判为完整理论被推翻。
+The lead agent's B02-B15/B16 recheck separately obtained complete XML and the same pinned code and confirmed S16/S22 wording, negative-prediction scores, `side='left'`, BH monotone adjustment, and `verbose` control flow. Under the specified all-tied, all-null construction, count zero and raw/adjusted p-values of `1/1001` follow analytically; the default correction remains zero. The conclusion is limited to that function and construction. FD1/FD3 notation and direction in XML still await PDF/original-formula review; the full theory was not declared refuted.
 
-## STimage：分布模型与迁移验证的边界
+## STimage: distribution modeling versus transfer validation
 
-[Methods “STimage regression model” Par61](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12917206/fullTextXML) 以 H&E spot 估计每基因 NB 参数，描述了基因独立的模型假设。Methods “Uncertainty assessment” Par67–68 使用全方差分解：单模型内 NB 变异对应数据不确定性，模型均值间差异对应模型不确定性。文中使用多随机种子模型组合；种子不是新增患者。
+[“STimage regression model,” Methods Par61](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12917206/fullTextXML) estimates per-gene NB parameters from an H&E spot under a gene-independence modeling assumption. “Uncertainty assessment,” Par67–68, applies total-variance decomposition: within-model NB variation represents data uncertainty and between-model means represent model uncertainty. Ensembles use multiple random seeds; seeds are not additional patients.
 
-[官方 `stimage/_model.py`](https://github.com/BiomedicalMachineLearning/STimage/blob/5a9696c3568a4f2728c96ed978bd60780eb437ec/stimage/_model.py#L36)：
+The pinned official [`stimage/_model.py`](https://github.com/BiomedicalMachineLearning/STimage/blob/5a9696c3568a4f2728c96ed978bd60780eb437ec/stimage/_model.py#L36) shows softplus/sigmoid mapping of two outputs to positive count and [0,1] probability parameters at L36–77; NB likelihood loss at L80–114; and image-tile input, a per-gene output head, and compilation with that loss at L184–249. That interface does not itself read target expression. Ensemble training/inference scripts, image preprocessing, external prediction entry, and notebooks were not read, so the complete deployment contract and paper-result reproduction remain unaudited.
 
-- L36–77：由两个输出经 softplus/sigmoid 形成正的计数参数与 [0,1] 概率参数。
-- L80–114：负二项似然损失。
-- L184–249：以图像 tile 为输入，为每个基因设置参数输出头，并用上述损失编译。该接口自身不读取目标表达。
-- 未读取 ensemble训练/预测脚本、图像预处理、外部预测入口和所有 notebook，不能声称已完成部署契约或论文结果复现。
+Results sections “Prediction uncertainty can be quantified for each gene” and “An ensemble approach improves uncertainty performance” demonstrate gene distributions and model differences; an OOD section covers external measurement settings. The external clinical-use Methods at Par94 additionally include patient-level nested CV for response classification. **These are different endpoints: validation of clinical classification does not establish coverage of spot/gene probability intervals for a new patient.** No independent finite-sample coverage guarantee was found in the main-text Methods read; the unread supplement prevents a whole-paper claim that no calibration analysis exists.
 
-原文 Results “Prediction uncertainty can be quantified for each gene” 与 “An ensemble approach improves uncertainty performance” 使用基因分布和多模型差异做示范；OOD章节有外部测量情境。Methods中的外部临床用途（Par94）还包含患者级嵌套CV的疗效分类。**这些是不同终点；临床分类验证不建立 spot/gene 概率区间在新患者上的覆盖。**本批所读 Methods 未发现独立的有限样本覆盖保证；未读补充不能写成全文断言“没有任何校准分析”。
+## Relevance to N3 and A3 without selecting either
 
-## 对 N3 与 A3 的支持/反对证据（不作选择）
-
-| 候选 | 支持其值得继续核查的证据 | 对宽泛新颖性/主张的约束 |
+| Candidate | Reason to examine further | Constraint on a broad novelty claim |
 |---|---|---|
-| N3：可部署拒绝/报告机制 | UTOPIA显示可靠性依赖空间尺度、目标粒度及测量质量，并有跨个体错误信号过滤案例；部署和可交换条件可具体审计 | “首次不确定性”“首次多尺度可信度”“已有方法完全无跨患者例子”均不成立。若仅对既有分数加阈值，需另证实方法差异；本批不能保证存在剩余可解决缺口 |
-| A3：参考/容限扰动下的功能结论集合 | UTOPIA的阈值检验、STimage的分布/方差与A3敏感性集合在对象上不同，可避免错误合并 | 对象不同本身不证明创新或用途。A3没有依据就不能借用FDR/覆盖术语；必须先证明参考失配造成真实后果，且集合在合理扰动下不空/不无用。未读取旧实现、未重启路线 |
+| N3: deployable refusal/report mechanism | UTOPIA makes scale, target granularity, and measurement quality consequential for reliability, and has a cross-person erroneous-signal filtering example. Deployment and exchangeability conditions can be audited concretely. | “First uncertainty,” “first multiscale confidence,” and “no previous cross-patient example” are false. Adding a threshold to an existing score would require separate methodological differentiation. This audit does not prove a solvable residual gap. |
+| A3: sets of functional conclusions under reference/tolerance perturbation | UTOPIA's threshold tests, STimage's distribution/variance, and A3's sensitivity sets target different objects. | Different targets alone prove neither novelty nor utility. A3 cannot borrow FDR/coverage language without evidence; it first needs real consequences of reference mismatch and nonempty/useful sets under reasonable perturbations. Old code was not read and A3 was not restarted. |
 
-## 资源、访问与剩余工作
+## Budget, cache, and next checks
 
-本批使用 **0/4 关键词查询、12/12 直接API/小文本读取**：5次 XML 读取、2次commit、2次tree、3次固定SHA源码。XML重复读取原因：第一轮 PowerShell title 提取适配错误导致只看到补充元数据，第二轮大输出截断后对 UTOPIA Methods 定向再读；均为成功响应，不是重复重试403。日志逐条保留。
+Actual use was **0/4 keyword queries and 12/12 direct API/small-text reads**: five XML, two commits, two trees, and three pinned-SHA source files. XML was reread because the first PowerShell title extraction exposed only supplement metadata and later large output was truncated, prompting a targeted UTOPIA Methods read. These were successful responses, not retries of a 403. Each is logged.
 
-收尾时按主代理要求，原样保留了已有工具响应（仅规范文件换行；无新增网络读取）：`work/b02_utopia_methods_response.json`（14,449 bytes）含选读Methods段落和公式MathML；`work/b02_uncertainty_code_response.jsonl`（21,352 bytes）含3份固定SHA源码的完整带行号响应。它们不是完整XML缓存，未补造未保留内容。前者数组索引3为S16，`formulas[0]`、`formulas[1]`、`formulas[2]`分别为FD1、FD2、FD3；索引6为S22。后者第1、2、3个JSONL记录分别为UTOPIA conformal.py、UTOPIA fdr.py、STimage _model.py。原始XML字节未缓存。
+At close, the existing tool responses were retained verbatim apart from newline normalization, without another network read: `work/b02_utopia_methods_response.json` (14,449 bytes) contains selected Methods paragraphs and MathML equations; `work/b02_uncertainty_code_response.jsonl` (21,352 bytes) contains complete numbered responses for the three pinned source files. They are not complete XML caches, and absent material was not reconstructed. In the first file, array index 3 is S16 with `formulas[0]`, `[1]`, `[2]` corresponding to FD1, FD2, FD3; index 6 is S22. The code JSONL records, in order, are UTOPIA `conformal.py`, UTOPIA `fdr.py`, and STimage `_model.py`. Raw XML bytes were not cached.
 
-无原始数据、权重、安装或训练。当前工作服务证据分层，未产生真实数据验证结果。后续优先回核公式与代码方向、跨个体例的公开复现依赖、调用配置及理论原条件；需要新增预算的读取留待下一批，未悄悄超额。
+There was no raw-data/weight acquisition, installation, or training. This evidence audit produced no real-data validation. Priorities are to check formula/tail correspondence, public reproduction requirements for the cross-person example, actual caller configuration, and the original theorem assumptions. Reads needing another budget belong to a future batch.

@@ -1,13 +1,15 @@
-# B06 计算行为记录
+# B06 computational behavior record
 
-本目录没有真实患者实验。固定人工 Poisson/误差mask仅检查优化、梯度、序列化与精确推断，不支持生物模型、泛化、校准有效性或创新性结论。原始数据、权重不入Git。
+> Historical English reconstruction of the pre-rewrite README. It records the existing artificial run and review history; this rewrite executes no test and changes no run receipt or hash.
 
-运行：`python -m src.run_method_behavior --output work/b06_replay_unique`。输出目录必须不存在；CPU float64，seed=20260919，各分支3次全批更新，共9次optimizer更新，非调参搜索。3个人工训练组、19个人工校准组不是人类患者。源hash随每次输出记录；依赖现有Python3.12.5/NumPy2.4.6/PyTorch2.6.0+cu124。
+This directory contains no real-patient experiment. Fixed artificial Poisson cases and error masks test optimization, gradients, serialization, and exact inference only. They cannot validate a biological model, generalization, calibration under real sampling, or originality. Raw data and weights were excluded from Git.
 
-- `run01_pre_review.json`：首次模型联合调用成功，发生于N1断连读出条件和N3简单基线/ID修复前。保留历史hash及结果；旧未提交中间源码未完整快照，不作为当前源码的可复现实证。
-- `run02_post_review.json`：必要修复后的重跑，当前源hash绑定；关系分支在水平更新后逐值不变，double-contrast最大误差约1.25e-16，checkpoint回读逐值相等。人工loss下降只表示本夹具优化可运行。
-- `tests.txt`：最终110项全项目行为检查通过（测试体8.545秒）。单元夹具、数值反例和声明校验不能验证来源真实性。新增训练入口另有患者权重/身份绑定测试；`training_regression_red.txt`保留修复前回归失败，`training_review.json`保留独立复核及optimizer溢出失败/修复。
+The recorded command was python -m src.run_method_behavior --output work/b06_replay_unique. The output directory had to be absent before execution. The run used CPU float64, seed=20260919, and three full-batch updates for each branch, nine optimizer updates in all, without a tuning search. The three artificial training groups and 19 artificial calibration groups were not human patients. Source hashes were recorded in every output. Recorded environment: Python 3.12.5, NumPy 2.4.6, PyTorch 2.6.0+cu124.
 
-审查前后重要反例/失败均保留在 `literature/b06_independent_review.md`、两机制文档及测试。N1极端log-odds旧直接logZ相减出现负NLL，修为观测表锚定递推；N3字符形式患者列表曾被拆成多个单位且漏拒占位符，修复前6失败子项的原始输出在本任务工具记录，独立复现与修复摘要进入review，并未另存完整owner测试日志。root新增准矩测试首次用不存在的tests包路径调用失败，改用unittest discover后4项通过；此命令错误不算方法失败或有意TDD红灯。
+- run01_pre_review.json: the initial joint call succeeded before fixes for N1 disconnected-support point output and N3 simple baselines and patient ID validation. Preserve its historical hash and result. The old uncommitted intermediate source was not fully snapshotted, so this is not a reproducible experiment under the current code.
+- run02_post_review.json: a necessary rerun after repairs, bound to then-current source hashes. The relation branch remained elementwise unchanged after level updates; maximum double-contrast error was about 1.25e-16; checkpoint restoration matched elementwise. Declining artificial loss shows only optimization on this fixture.
+- tests.txt: 110 final project behavior tests passed, taking 8.545 seconds of test execution. Unit fixtures, numerical counterexamples, and declaration checks cannot verify source provenance. The added training interface had patient-weight and identity-binding checks. training_regression_red.txt preserves the regression failure before repair; training_review.json records independent review and optimizer-overflow failure and fix.
 
-Checkpoint仅在被忽略的work运行目录保留并登记hash；当前不承诺不同PyTorch/硬件的位级一致。SVG架构图为假说/实现信息流，未加入任何人工结果冒充真实图表。
+Consequential pre- and post-review counterexamples and failures remain in literature/b06_independent_review.md, the two mechanism documents, and tests. The old direct subtraction of N1 logZ at extreme log odds produced negative NLL; an observed-table-anchored recurrence replaced it. N3 had previously split a string patient list into several units and missed placeholder rejection. Raw output for six pre-fix failures remained in this task's tool record, while the independent reproduction and repair summary entered the review; a complete owner test log was not saved separately. A root-added quasi-moment test initially failed to invoke an absent tests package path; switching to unittest discover passed four tests. That command error was neither a method failure nor an intentional TDD red test.
+
+Checkpoints existed only in ignored work run directories with recorded hashes. Bitwise agreement across PyTorch versions or hardware was not promised. The SVG architecture depicts the hypothesis and implementation information flow; it does not present artificial results as real figures.

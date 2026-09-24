@@ -1,90 +1,90 @@
-# B06 独立理论与实现审查
+# B06 independent theory and implementation review
 
-日期：2026-09-19；审查者：独立竞争/反例代理。依据 D020、原始 USER_RESEARCH_PROMPT 全文、当前 PLAN、两份 mechanism_b06 文档及对应源码。本轮不新增网络，不运行真实数据，不改方法作者源码。审查结论针对计算与条件命题，不能代替真实缺陷、有效性或新颖性证据。
+**2026-09-19; reviewer:** independent competition/counterexample agent. Inputs were D020, the full original `USER_RESEARCH_PROMPT`, the current PLAN, both `mechanism_b06` documents, and corresponding source. This round added no network access, ran no real data, and did not modify the method author's source. The conclusions concern computations and conditional propositions, not evidence that a real defect, efficacy, or novelty has been established.
 
-## 结论与必须处理项
+## Review disposition and issue requiring repair
 
-- N3 的固定原子错误集合预算能够导出同时选择后的患者尾部 FDP 控制；下述条件和严格不等号不可省略。未发现 oracle 的代数阻塞。它不是 RNA 置信区间，也不是条件于已实现校准集的 PAC 保证。
-- N1 的精确条件四格似然、双差分兼容性、等患者归一与梯度保护在已审实现中相符；这些构件本身具有明确直接来源。实质贡献尚需与同网络的标准条件模型、普通分头和下述 NB 均值矩替代比较。
-- **已复现并独立验收修复的 P1：N3 `_ids` 原先接受字符串并逐字符计患者，且接受已知未知占位符。** `calibrate_semantic_budget([0]*9, 'ABCDEFGHI', Fraction(1,10), 三个声明=True)` 原先返回 `n_patients=9,q=0`；`['N/A']`、`['UNK']`、`['unresolved']`、`['not_audited']` 原先各被接受。作者改为明确 list/tuple 并复用项目未知值规则；06:57 UTC 本审查者重跑这5例均被拒绝，同时9个合法患者仍返回 q=0。原错误能把一个 ID 错当九名患者，保留负记录，不仅是显示问题。
-- N1 断连比较图的额外 gauge 是实施范围缺口，不能靠增加 GPU 消除。作者已在源码返回状态中注明 `connected_spatial_and_gene_design_required`、`connectivity_audited_here=False`，断连只发布关系；运行入口仍须把设计审计与点表达发布绑定。
+- N3's fixed-atom error-set budget yields a patient-level tail-FDP bound even after selection, subject to the conditions and strict inequality below. No algebraic blocker was found for the oracle. This is neither an RNA confidence interval nor a PAC guarantee conditional on the realized calibration set.
+- N1's exact conditional four-cell likelihood, double-difference compatibility, equal-patient normalization, and gradient protection matched the inspected implementation. These ingredients have clear direct precedents. A substantive contribution still needs comparison with the same-network standard conditional model, an ordinary split-head model, and the cheap NB-compatible mean-moment alternative below.
+- **P1, reproduced and independently checked after repair:** N3 `_ids` formerly accepted a string and counted its characters as patients, and accepted known unknown-ID placeholders. `calibrate_semantic_budget([0]*9, 'ABCDEFGHI', Fraction(1,10),` with all three declarations true formerly returned `n_patients=9,q=0`; `['N/A']`, `['UNK']`, `['unresolved']`, and `['not_audited']` also passed. The author changed the interface to require an explicit list/tuple and use the project's unknown-value rule. At 06:57 UTC, the reviewer reran all five invalid examples and saw rejection; nine valid patient IDs still gave `q=0`. The original bug could turn one ID into nine patients. Its negative record must remain; it was not merely a display issue.
+- Disconnected N1 comparison graphs create additional gauge freedoms, an implementation-scope issue no GPU increase can solve. Returned source status now states `connected_spatial_and_gene_design_required` and `connectivity_audited_here=False`, releasing only relationships for disconnected designs. The execution entry must still bind design audit to any point-expression release.
 
-## N3：同时选择命题的完整证明
+## N3: proof for simultaneous post-selection control
 
-固定一位患者的有限候选域 U、单一预定参照/程序、正 margin 与 scales、等面积原子、固定方向。真实错误集合为 `E={i:d_i Delta_i<=tau}`。定义
+For one patient, fix a finite candidate domain `U`, one prespecified reference/program, positive margins and scales, equal-area atoms, and fixed directions. Let the true error set be `E={i:d_i Delta_i<=tau}` and define
 
-`I(E)=min_t[t^2/sR^2 + sum_(i in E) [m_i-d_i t]_+^2/s_i^2]`。
+`I(E)=min_t[t^2/sR^2 + sum_(i in E) [m_i-d_i t]_+^2/s_i^2]`.
 
-对 E1 包含于 E2，固定 t 的代价逐点不减，故 `I(E1)<=I(E2)`。对任意 S 和 `k=floor(eta*|S|)+1`，有限最小值可交换：
+If `E1 ⊆ E2`, the cost at any fixed `t` does not decrease, hence `I(E1)<=I(E2)`. For any candidate report `S`, let `k=floor(eta*|S|)+1`. Finiteness permits interchange of minima:
 
-`J_k(S)=min_(A subset S, |A|=k) I(A)`。
+`J_k(S)=min_(A subset S, |A|=k) I(A)`.
 
-这正是每个 t 上挑 k 个最小 hinge 代价的 oracle。若 `I(E)<=q` 且 S 中至少有 k 个错误，取 `A subset E intersect S, |A|=k`，则 `J_k(S)<=I(A)<=I(E)<=q`。所以 **`J_k(S)>q`** 排除这种错误配置，保证 `FDP(S)<=eta`。论证对 U 内全部 S 同时成立，故可以依赖 X、q 选择 S，无须对这些 S 再做 Bonferroni。等号不能认证。
+This is the oracle that chooses the `k` least costly hinge terms at each `t`. If `I(E)<=q` and `S` contains at least `k` errors, choose `A ⊆ E ∩ S` of size `k`. Then `J_k(S)<=I(A)<=I(E)<=q`. Consequently, **`J_k(S)>q`** excludes this error configuration and establishes `FDP(S)<=eta`. The argument holds simultaneously for every `S` in `U`, permitting selection using `X` and `q` without another Bonferroni correction over those reports. Equality cannot certify.
 
-现有 selector 对互不重叠的各区域分别认证，再报告并集。每个区域在同一个 `I(E)<=q` 事件上满足 FDP<=eta，因此并集错误比例为区域大小加权平均，也<=eta。无需假设区域错误独立。逐区域要求可能比直接认证并集更保守；当前实现不宣称最优保留量。
+The current selector certifies disjoint regions separately and reports their union. Each certified region satisfies `FDP<=eta` on the same event `I(E)<=q`, so the union's FDP is their size-weighted average and also ≤`eta`; no independence of regional errors is needed. Region-by-region certification may be more conservative than directly certifying the union, and the implementation does not claim optimal retained area.
 
-独立训练、固定 score/候选规则、K 个校准患者与新患者交换时，q 为第 `ceil((K+1)(1-alpha))` 顺序统计量，越界则无穷。由标准 split-conformal 排序有 `P(I(E_new)<=q)>=1-alpha`，从而 `P(FDP(S_new)>eta)<=alpha`。概率同时涉及校准样本与新患者，不是每次校准集上的条件保证。又有 `E[FDP]<=eta+(1-eta)*alpha`，不能写成<=eta。
+Assume independent fitting, fixed score/candidate rules, and exchangeability of `K` calibration patients with a new patient. Set `q` to the `ceil((K+1)(1-alpha))` order statistic, or infinity if out of range. Standard split-conformal ordering gives `P(I(E_new)<=q)>=1-alpha`, so `P(FDP(S_new)>eta)<=alpha`. Probability covers calibration sampling and the new patient; it is not a conditional guarantee for every realized calibration set. Also `E[FDP]<=eta+(1-eta)*alpha`, **not** generally ≤`eta`.
 
-该推导不要求患者内 atoms 交换或独立，也不要求 probit/高斯形状为真实生成机制。几何差会降低效用。需要固定同一种患者 episode 生成规则；不能校准一个 episode 后多次试不同程序、参照或困难区域，挑最好的一次仍声称同一患者保证。若一次患者输出多个 episode，要重新把整套部署输出定义为患者 score 对象或显式配置联合控制。
+Atoms within a patient need not be exchangeable or independent, and probit/Gaussian geometry need not be the true generating law; geometry mismatch reduces utility. The same patient-episode generation rule must be fixed. One cannot calibrate an episode, try multiple programs/references/difficult regions, select the most attractive, and keep the same patient guarantee. Multiple output episodes per patient require redefining the score for the entire deployed patient output or explicitly controlling them jointly.
 
-`alpha`、`eta`、tau、域选择、程序、参照、score family、geometry fit 版本与校准患者必须在实际运行清单中绑定。当前布尔声明和 dataclass 仅表达条件，不认证数据使用历史。K 不足得到 q=inf 时必须全拒绝，不能用 spots/多片/重复种子补 K。等面积、最多24原子是本版 oracle 的实施范围，不是全片报告能力。
+Bind `alpha`, `eta`, `tau`, domain choice, program, reference, score family, geometry-fit version, and calibration patients in the actual run manifest. Boolean declarations and a dataclass represent conditions; they do not verify data lineage. If too few patients yield `q=inf`, release nothing; spots, multiple slides, or repeated seeds cannot increase `K`. Equal-area atoms and at most 24 atoms describe this oracle's implementation range, not whole-slide reporting capacity.
 
-## N3：相对全残差 score 的可证优势及其边界
+## N3: containment versus a full-residual score
 
-固定同一几何，设真实对比残差 `e_i=Delta_i-Deltahat_i`，全残差直接基线为
+At fixed geometry, write the true contrast residual as `e_i=Delta_i-Deltahat_i`. A direct full-residual score is
 
-`R(e)=min_t[t^2/sR^2+sum_(all i)(e_i+t)^2/s_i^2]`。
+`R(e)=min_t[t^2/sR^2+sum_(all i)(e_i+t)^2/s_i^2]`.
 
-若 i 属于真实错误集合，则 `d_i e_i<=-m_i`。固定 t 时，`epsilon_i=e_i+t` 满足 `d_i epsilon_i<=d_i t-m_i`；在这一半空间中最小平方代价正是 `[m_i-d_i t]_+^2`。因此对每个 t，全残差代价至少是错误集合所需代价，进而 **`I(E)<=R(e)`**。
+For `i` in the true error set, `d_i e_i<=-m_i`. At fixed `t`, `epsilon_i=e_i+t` obeys `d_i epsilon_i<=d_i t-m_i`; the minimum squared cost in that half-space is `[m_i-d_i t]_+^2`. Thus the full-residual cost at each `t` is at least the error-set cost, giving **`I(E)<=R(e)`**.
 
-使用同一校准患者、候选域、几何及顺序统计量规则，有 `q_semantic<=q_residual`。若两个方法使用同一 J oracle，则全残差可认证的集合族包含于 semantic 可认证的集合族。这是固定几何下的可行集合包含关系，不依赖真实高斯分布。
+On the same calibration patients, candidate domain, geometry, and order-statistic rule, `q_semantic<=q_residual`. If both use the same `J` oracle, reports certified by the full-residual procedure form a subset of those certifiable by the semantic procedure. This fixed-geometry feasible-family containment does not need a true Gaussian law.
 
-此结论不保证任意 greedy 顺序实际保留面积更大：较低 q 可能使前面的重叠小候选先被选中，排除后面更大候选。也不适用于重新训练不同几何后的机械比较；K 太少两者都为无穷时没有非空效用。这个推导是投影与单调性的直接结果，不能单独称原创理论或实证优势。
+It does not guarantee that an arbitrary greedy selection order retains more area: a lower `q` could admit an early small overlapping candidate and exclude a later large one. Refit geometry also breaks a mechanical comparison; if `K` is too small and both thresholds are infinite, neither yields nonempty utility. The result is a direct projection/monotonicity argument, not a standalone original theorem or empirical advantage.
 
-## N3：必须保留的更廉价 semantic 对照
+## N3: inexpensive semantic comparators that must remain
 
-取单原子代价 `v_i=m_i^2/(s_i^2+sR^2)`。以下两种集合 score 均单调，不需要错误独立：
+For one atom set `v_i=m_i^2/(s_i^2+sR^2)`. Two monotone set scores need no error independence:
 
-1. `I_max(E)=max_(i in E) v_i`，空集0；其 k-error oracle 是 S 中第 k 小的 v。
-2. `I_sum(E)=sum_(i in E) v_i`；其 oracle 是 S 中 k 个最小 v 之和。
+1. `I_max(E)=max_(i in E) v_i`, zero for the empty set; its `k`-error oracle is the `k`th smallest `v` in `S`.
+2. `I_sum(E)=sum_(i in E) v_i`; its oracle sums the `k` smallest values in `S`.
 
-对它们各自作同一患者级校准，上面的同时尾部 FDP 证明仍成立。作者已加入对应 `semantic_marginal_score`、`marginal_flip_energy` 和 score-family 分派。应在相同 mean、原子域、训练患者与调参机会下比较：共享参照联合几何相对 max/sum 的收益，才能与“只惩罚语义错误、不惩罚仍正确的大残差”的一般收益分开。若简单 score 已同样有效，应收缩共享参照机制贡献，不必淘汰 N3 问题。
+With their own patient-level calibration, the simultaneous tail-FDP proof applies. The author added `semantic_marginal_score`, `marginal_flip_energy`, and score-family dispatch. Compare shared-reference joint geometry against max/sum under the same mean, atom domain, training patients, and tuning opportunity to separate any joint-geometry gain from the general gain of penalizing semantic errors without penalizing large but still-correct residuals. If a simple score works as well, narrow the shared-reference contribution while retaining the N3 question.
 
-匹配对象的 LTT 对照可使用患者指标 `1(FDP>eta)`；旧 E[FDP] 保证与新尾部保证不相同，不能按同一目标宣布胜出。任何 mean head、STFlow/完整残差头都须在独立训练资料内拟合，不能用校准错误 mask 继续学 score。
+A matched LTT comparator may use the patient indicator `1(FDP>eta)`. Its older `E[FDP]` guarantee targets a different object from the new tail guarantee and cannot be called inferior on the same endpoint. Mean heads and STFlow/full-residual heads must fit on separate training material; calibration error masks cannot flow back into score learning.
 
-## N1：可识别对象与保护机制的代价
+## N1: identifiable object and cost of protection
 
-独立 Poisson 四格在固定行列边际后为经典非中心超几何族，充分统计量为左上格，参数为 double log-contrast；NLL 梯度为条件均值减观测格，曲率为条件方差。重叠四格的求和是 composite likelihood，不使 quartet 成为独立统计单位。
+For an independent-Poisson four-cell table conditioned on row and column margins, the classical noncentral hypergeometric family has the upper-left cell as sufficient statistic and double log-contrast as parameter. NLL gradient is conditional expected minus observed cell; curvature is conditional variance. A sum over overlapping quartets is a composite likelihood, not a way to make quartets independent evidence units.
 
-共享场 H 的设计是 `D(H)=B_s H B_g^T`。两个图连通时 rank 为 `(n-1)(G-1)`，核为行项+列项；断连时 rank 为 `(n-c_s)(G-c_g)`，会出现更多不可见自由度。比如两块各两个 spots、两个 genes：第一块每 spot 均值(1,1)，第二块均值(2,1)。所有块内 double contrast 都为0，H=0可拟合全部关系；但行项+全片列项不能恢复两块不同的基因比值。可选择只发布块内关系，或另外设计/证明 component-aware gauge；不能强连跨组织空隙来制造可辨识性。
+The shared-field design is `D(H)=B_s H B_g^T`. With connected spatial and gene graphs, its rank is `(n-1)(G-1)` and its kernel contains row plus column terms. With component counts `c_s,c_g`, rank becomes `(n-c_s)(G-c_g)` and additional invisible freedoms arise. Example: two disconnected blocks with two spots each and two genes; each spot in block one has mean `(1,1)`, each in block two `(2,1)`. All within-block double contrasts are zero, so `H=0` fits relationships, but row terms plus one whole-slide column term cannot recover the blocks' distinct gene ratios. Either release only within-block relationships or design and prove a component-aware gauge; connecting across tissue gaps just to manufacture identifiability is invalid.
 
-`logmean=stopgrad(H_tilde)+row+column` 严格保持全部 double contrast。因此点表达损失不能修复关系场的 interaction 错误，也失去这部分绝对计数监督。保护是可检验取舍，不是免费改进。最强直接替代应为同 encoder/参数/quad 设计的标准条件网络+普通独立 level head、允许联合训练的模型、简单 centered/CLR 与条件 multinomial；若保护仅靠额外容量或训练差别取得收益，不支持新机制。
+`logmean=stopgrad(H_tilde)+row+column` preserves every double contrast exactly. Thus point-expression loss cannot repair an interaction error in the relationship field, and the field also loses that source of absolute-count supervision. Protection is a testable tradeoff, not a free gain. Strong direct comparators include a standard conditional network with the same encoder, parameters, and quartet design plus an ordinary separate level head; a jointly trainable model; simple centered/CLR; and conditional multinomial. Gains due only to capacity or training differences do not establish the protected mechanism.
 
-输入完整支持声明不证明实际完整；任意 minibatch 重新双中心会改变 gauge。冻结 image feature/context 的 detach 已阻断隐藏 encoder 梯度，但外部 fit loop 仍须按同一完整 source section 支持处理并登记患者/切片。
+A declaration of complete input support does not establish actual completeness. Double centering arbitrary minibatches changes the gauge. Detaching fixed image features/context blocks hidden encoder gradients, but the outside fit loop still has to operate on a complete source-section support and register patients/slides.
 
-## N1：不依赖 Poisson 条件律的廉价均值矩对照
+## N1: a cheap mean-moment comparator without a Poisson conditional law
 
-主代理提出仅作为直接对照的乘积 quasi-loss：`A=Y_ig Y_jk`、`B=Y_ik Y_jg`，`l(delta)=A exp(-delta/2)+B exp(delta/2)`。条件于输入 X，若 `a=E[A|X]`、`b=E[B|X]` 均正且有限，则期望损失严格凸，唯一最小值 `delta*=log(a/b)`。若各对交叉细胞 covariance 为0，a、b 等于均值乘积，最优值恰为均值 double log-contrast；独立 NB 亦满足。这说明 Poisson 条件律失配本身不够支撑新机制优势，必须比较这类简单矩目标。
+The lead agent proposed a direct comparator using `A=Y_ig Y_jk`, `B=Y_ik Y_jg` and quasi-loss `l(delta)=A exp(-delta/2)+B exp(delta/2)`. Conditional on `X`, if `a=E[A|X]` and `b=E[B|X]` are positive and finite, expected loss is strictly convex with unique optimum `delta*=log(a/b)`. If the covariance within each cross-cell pair is zero, `a,b` equal products of means, so the optimum is the mean double log-contrast; independent NB also meets this condition. A mismatch of Poisson conditional law alone cannot justify a new mechanism without this simple moment comparison.
 
-边界与反例：
+Boundaries and counterexamples:
 
-- 若交叉 covariance 非零，目标变为 `log((mu_ig mu_jk+cov_A)/(mu_ik mu_jg+cov_B))`，不再是均值 contrast。
-- 若 a=0 或 b=0，最优值在无穷边界；两者皆0完全无信息。有限样本乘积稀疏、重尾及方差是效能问题，需预先处理，不能删掉零信息患者。
-- 行列水平是 a、b 的共同乘法权重；逐 X 的理想最优值不变，但共享网络/模型错设时各 X 权重改变整体最优模型。因此不是观测条件似然意义的 nuisance 消除。
-- **不能用 RNA 的 A+B 随机归一化而默认目标不变**：A恒1，B取0或3各半（四格三项恒1，另一项取0/3，所有交叉 covariance 为0）。原最优值 `log(2/3)`；除以 A+B 后 `E[A/(A+B)]=5/8`、`E[B/(A+B)]=3/8`，最优值 `log(5/3)`，方向反转。RNA 自适应 weights 需单独证明，固定图像权重不改变逐 X 条件目标。
+- With nonzero cross covariances the target becomes `log((mu_ig mu_jk+cov_A)/(mu_ik mu_jg+cov_B))`, not the mean contrast.
+- If one of `a,b` is zero, the optimum is at an infinite boundary; if both are zero, there is no information. Sparse, heavy-tailed finite-sample products and variance are efficacy issues to prespecify, not grounds to remove zero-information patients.
+- Row/column levels multiply both `a,b`. The ideal pointwise optimum in `X` is invariant, but weighting across `X` changes the best shared model under misspecification. This is not nuisance removal in the conditional-likelihood sense.
+- **Normalizing by the RNA-derived random `A+B` does not preserve the target by default.** Let `A` always be 1 and `B` be 0 or 3 with equal probability (three quartet cells fixed at 1, the fourth 0/3, with zero cross covariances). The original optimum is `log(2/3)`. After normalization, `E[A/(A+B)]=5/8` and `E[B/(A+B)]=3/8`, giving `log(5/3)`, a reversed direction. RNA-adaptive weights need their own proof; fixed image weights do not change the pointwise conditional target.
 
-这是解析直接替代，当前未检索其专名/优先权，不称原创。主代理随后透明实现为 `src/n1_product_moment.py` 的小型对照原语，未增加新的候选研究分支。若原条件机制只比错误的 Poisson 基线强、不能胜过该矩对照，必须收缩方法贡献。
+This was an analytic direct alternative; its special name/priority was not searched and originality is not claimed. The lead agent transparently implemented it as the small `src/n1_product_moment.py` comparator, without creating a new research branch. If the conditional mechanism beats only a misspecified Poisson baseline but not this comparator, narrow its contribution.
 
-**统一规范的终点风险（已回应，独立复核关闭文档缺口）：** 当观测不满足 Poisson 时，Fisher 条件 held-out NLL 与均值 double-log contrast 不是同一估计对象。独立几何 NB、均值 [[1,2],[3,6]] 的均值 contrast 为0；在四个边际皆1的事件下，真实条件 odds 为6/7，Fisher条件NLL的最优参数为log(6/7)。因此它会惩罚均值目标正确的 moment 参数0。已核 `protocols/method_spec_v0.2.md` 统计段明确区分两对象、保留此反例、要求R0按科学用途与测量契约确定对象并在R1前锁定终点；不允许按结果择优，也不把噪声计数log ratio当真值。配平矩阵现已显式列入 product-moment 及 N3 marginal_max/sum。此次回应修正了设计表述；真实主终点及其测量依据仍待冻结，并未因此完成真实验证。
+**Endpoint risk in the unified specification (document gap addressed after independent review).** Under non-Poisson observations, held-out Fisher conditional NLL and the mean double-log contrast target different estimands. For independent geometric NB counts with mean matrix `[[1,2],[3,6]]`, the mean contrast is zero; conditioned on all four margins equaling 1, true conditional odds are `6/7` and the Fisher NLL optimum is `log(6/7)`. It would penalize the moment parameter 0 even though that parameter is right for the mean target. The audited statistics section of `protocols/method_spec_v0.2.md` now distinguishes these objects, keeps this counterexample, requires R0 to choose an estimand based on scientific use and measurement, and freezes the endpoint before R1. It forbids outcome-based selection and treating noisy-count log ratios as truth. The matched matrix now explicitly includes product-moment and N3 marginal max/sum. The revised wording does not establish a real primary endpoint, its measurement basis, or real validation.
 
-## 已执行的定向验证
+## Targeted verification actually run
 
-2026-09-19 UTC，使用本机已有 Python/PyTorch，`python -B`，无科学训练。未重跑全量测试。
+On 2026-09-19 UTC, existing local Python/PyTorch was used with `python -B`; there was no scientific training and the entire test suite was not rerun.
 
-- 上述 ID 错误已实跑复现并验收修复；精确输入/返回见首节。修复后独立5个拒绝案例和1个正常路径通过。其余身份声明也不能代替 accession/source 审计。
-- seed=611 的10个新增四原子有理数几何，每个 k=1..4，精确 oracle 共40次与小规模子集/主动集穷举参考一致。参考求解器来自已审测试模块，新增 fixtures 由独立审查指定；不能称第二套独立生产实现。
-- 四原子(方向++--)、两段 disjoint 报告、eta=1/2、q=3/4，枚举全部16错误 masks；共享参照/max/sum预算内分别3/4/3 masks，所有输出并集 FDP<=eta。这是有限行为夹具，不是对一般定理的替代。
-- 定向7测试通过，测试运行3.056秒：N1两表梯度、point梯度隔离、relation/encoder隔离、患者等权和零信息保留、完整支持/无RNA推断接口；N3严格边界/无穷预算与匹配 max/sum score oracle。
-- 主代理补入 product-moment 对照后，独立阅读其源码/4测试并运行：`python -B -m unittest discover -s tests -p test_n1_product_moment.py -v`，4项通过，测试时间0.905秒。最初用 `tests.test_n1_product_moment` 模块路径调用失败（tests 非可导入包），改用 discover；不是实现失败。计数/梯度公式与上述解析一致，无新增主要数学阻塞。
+- The ID error was reproduced and the fix independently accepted: five rejection cases and one valid path passed as specified above. Other identity declarations still do not substitute for accession/source auditing.
+- With seed 611, ten new four-atom rational geometries and each `k=1..4` yielded 40 exact-oracle comparisons matching small subset/active-set exhaustive references. The reference solver came from an already inspected test module; these independently chosen fixtures are not a second production implementation.
+- For four atoms with directions `++--`, two disjoint report segments, `eta=1/2`, and `q=3/4`, all 16 error masks were enumerated. Shared-reference, max, and sum budgets respectively admitted 3/4/3 masks, and every released union had `FDP<=eta`. This is a finite behavior fixture, not a replacement for the general proof.
+- Seven targeted tests passed in 3.056 s: N1 two-table gradient, isolation of point/relation/encoder gradients, patient equality and retention of zero-information cases, complete support/no-RNA inference interface; N3 strict boundary/infinite budget and matched max/sum oracle.
+- After the lead agent added the product-moment comparator, the reviewer read its source and four tests, then ran `python -B -m unittest discover -s tests -p test_n1_product_moment.py -v`: four passed in 0.905 s. An initial `tests.test_n1_product_moment` module invocation failed because `tests` is not an importable package; switching to discover resolved the invocation issue, not an implementation defect. Counts and gradients matched the derivation with no new major mathematical blocker.
 
-可进入下一层的是已有条件推导、可运行原型和明确反证设计。尚不能认证真实患者交换性、数据独立性、尺度匹配、episode用途、信息可得性、非空报告、泛化或实质创新；下一真实否证应优先对最简单足够替代开展配平比较。
+The conditional derivation, runnable prototype, and falsification design were ready for the next layer. Patient exchangeability, data independence, scale matching, episode utility, available information, nonempty reports, generalization, and substantive originality were **not** certified. A first real falsification should match the simplest adequate alternative.

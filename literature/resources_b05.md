@@ -1,77 +1,65 @@
-# B05：服务N1/N3的资源与可行性审计
+# B05: resource and feasibility audit for N1/N3
 
-日期：2026-09-19；D018。只读元数据与固定源码，不进行科学拟合、原始数据/权重下载、安装或条款接受。完整清单、文件字节、固定版本和来源hash见 manifests/resources_b05.json；实际网络日志见 search_b05_resources.jsonl。
+**2026-09-19, D018.** This was read-only metadata and pinned-source work. No scientific fit, raw-data/weight download, installation, or term acceptance occurred. The full inventory, byte sizes, versions, and source hashes are in `manifests/resources_b05.json`; requests are in `search_b05_resources.jsonl`.
 
-主代理后续增量另见search_b05_root.jsonl（1查询/3读取）。[Phikon v1固定revision](https://huggingface.co/owkin/phikon/tree/057cc0295895c2df3dd7681a89680da6015cbefe) API显示public、gated=false，一份model.safetensors为345,579,424 bytes，LFS SHA256见manifest；pytorch_model.bin是另一格式，无需两份都取。模型卡称40M TCGA tiles；预训练坐标归档另134,874,238 bytes，未取得，不宣称与候选患者无重叠。[模型卡所链接的许可](https://github.com/owkin/HistoSSLscaling/blob/main/LICENSE.txt)对非营利实体、非商业使用以及衍生结果有要求，不是Apache 2.0；链接main的许可本轮以本地字节hash固定、未核commit。需机构/用途及条款授权核对，未下载、使用模型或接受条款。已核标准缓存没有此模型不等于全盘不存在。原下文Phikon仅候选的记录是此次跟进前状态。
+The lead agent later added one query and three reads (`search_b05_root.jsonl`). The [pinned Phikon v1 revision](https://huggingface.co/owkin/phikon/tree/057cc0295895c2df3dd7681a89680da6015cbefe) API reported public and `gated=false`; one `model.safetensors` was 345,579,424 bytes, with LFS SHA-256 in the manifest. `pytorch_model.bin` is another format, not a second required copy. The model card says 40M TCGA tiles. A pretraining-coordinate archive of 134,874,238 bytes was not acquired, so patient overlap is not excluded. The [license linked by the card](https://github.com/owkin/HistoSSLscaling/blob/main/LICENSE.txt) imposes non-profit-entity, non-commercial-use, and derivative-result conditions; it is not Apache 2.0. The linked `main` license bytes were locally hashed but not pinned to a commit. Institutional purpose and terms need checking before use. The model was not downloaded, used, or accepted through a gate. Absence from standard caches does not prove absence anywhere on disk. Older text below calling Phikon only a candidate predates this follow-up.
 
-**建议下一步优先闭合ST-Net原始文件清单，同时核一个可直接取得的基础病理编码器。** ST-Net的多患者、多切片结构更贴近N1的固定测试片配对诊断。HER2ST是已有成本清楚的较小备选；SEAL是需单列访问与预训练预算的强对照。不能因为SEAL受限、完整HEST很大，就判定真实实验不可开展。
+**Next resource priority at this historical point:** close the original ST-Net file manifest and audit one directly obtainable strong pathology encoder. ST-Net's multi-patient, multi-slide structure is closer to N1's fixed-test-slide paired diagnosis. HER2ST is a smaller costed fallback; SEAL needs separate access/pretraining budget. SEAL restrictions or full HEST size do not make all real experiments impossible.
 
-## 多患者多片：新增了什么可执行依据
+## Multi-patient, multi-slide input: what became concrete
 
-[ST-Net对应Mendeley v5原站](https://data.mendeley.com/datasets/29ntw7sh4r/5)实际可读，DOI为10.17632/29ntw7sh4r.5，2021-11-30；页面明确23位患者的三重复、metadata.csv记录患者/重复/分型，许可CC BY 4.0。其v2已经删除坏spot资料23901_C1；这是原始版本历史，不能当本项目新排除或悄悄恢复。
+The [ST-Net Mendeley v5 original page](https://data.mendeley.com/datasets/29ntw7sh4r/5) was readable: DOI `10.17632/29ntw7sh4r.5`, 2021-11-30, three replicates from 23 patients, `metadata.csv` for patient/replicate/subtype, CC BY 4.0. Its v2 had already removed a bad-spot record `23901_C1`; this is source-version history, not a new project exclusion or a reason to restore it silently.
 
-复用已固定的HEST_v1_1_0.csv（Git blob c4348a7787c030e403bebd73639892305b61970d），按完整来源标题筛得68片、23个患者标签：22人各3片，BC23901有2片，与原站历史一致。**这还不是原始metadata.csv逐项回核，也未证明与其他来源患者完全独立。** HEST的study_link指向来源测量协议论文，不应误当He等预测论文的DOI。此次没有读取标签性能、按表现选患者。
+Reusing the pinned `HEST_v1_1_0.csv` (Git blob `c4348a7787c030e403bebd73639892305b61970d`), a full-source-title filter yielded 68 slides and 23 patient labels: 22 with three slides and BC23901 with two, consistent with source history. **This is not a row-by-row check of original `metadata.csv` or proof of independence from all other sources.** HEST `study_link` points to a source measurement-protocol paper, not He et al.'s prediction-paper DOI. No patient was selected by label performance.
 
-接收的Mendeley HTML只有Files容器，没有文件大小与可下载文件列表；所以总量、具体两个切片/患者的大小均保持unknown。后续应先取原站文件metadata，再选定版本/映射和预算，不能先启动Download All。
+The retrieved Mendeley HTML exposed only a Files container, not downloadable filenames/sizes. Total size and exact per-patient first-two-slide costs remain unknown. Read original file metadata before fixing version, crosswalk, and budget; do not start “Download All.”
 
-|资源|患者/切片及用途|已核大小|当前限制|
+| Resource | Patient/slide and intended role | Checked size | Limitation |
 |---|---|---:|---|
-|ST-Net Mendeley v5|原站23患者；HEST68片；适合审计多片患者留出诊断|unknown；未取得文件列表|原始metadata.csv、大小/hash、图像标尺和可用强表示待核|
-|HER2ST每人前两片成本场景|A1/A2…H1/H2，8患者16片；仅用于估算多片诊断资源|48组件167,986,171 bytes；扣已有B1后162,467,399 bytes|这是成本示例，不是选定实验切片；需要大资源授权核对，GitHub各文件再分发许可未知|
-|完整HEST-bench固定列表|296个文件；应按来源和器官子集考虑|42,245,069,877 bytes|不建议全量；大部分是图像patch和adata，不能把sample数当患者数|
+| ST-Net Mendeley v5 | Original page: 23 patients; HEST: 68 slides; appropriate for auditing multi-slide patient holdout | Unknown; no file list obtained | Original `metadata.csv`, byte/hash manifest, image scale, and strong legal representation remain to check. |
+| HER2ST first two slides per patient, cost scenario | A1/A2…H1/H2: 8 patients, 16 slides | 48 components, 167,986,171 bytes; 162,467,399 beyond existing B1 | Cost illustration, not selected experimental slides; larger acquisition needs authorization check; GitHub file redistribution rights unknown. |
+| Complete pinned HEST-bench list | 296 files; choose by origin/organ instead | 42,245,069,877 bytes | Full download not advised; mostly image patches and adata; sample count is not patient count. |
 
-HER2ST与HEST的SPA119–SPA154仍是同源8患者。已有B1仅5,518,772 bytes，三个文件保持原位。没有新增原始输入。
+HER2ST and HEST SPA119–SPA154 remain the same eight source patients. Existing B1 is only 5,518,772 bytes in three unmoved files. This audit added no raw input.
 
-## 比例尺和坐标不能省略
+## Physical scale and coordinates are indispensable
 
-ST-Net的HEST metadata为Spatial Transcriptomics，spot直径100 μm、中心间距200 μm；estimated pixel size范围0.6711664349890365–0.7033720742830405 μm/px。这里的“estimated”必须保留：不能当作本项目已核的原扫描标尺。各片参数不同，不能用固定224像素便称同物理支持域。
+For ST-Net, HEST metadata describe Spatial Transcriptomics, spot diameter 100 µm, center spacing 200 µm, and **estimated** pixel size 0.6711664349890365–0.7033720742830405 µm/px. “Estimated” is material: it is not a project-verified scanner scale. Values vary by slide, so a fixed 224-pixel crop is not automatically a fixed physical support.
 
-后续具体检查必须覆盖：
+Subsequent checks must establish that original/reprocessed images and spots use the same image version rather than mixing original coordinates with a HEST-transformed image; preserve floating `pixel_x/pixel_y`, array `x/y`, and rounded spot IDs separately; audit row/column and x/y order, scaling, rotation, and image bounds, then visually inspect tissue location because in-bounds is not registration. Array spacing and estimated MPP can serve as consistency leads, not circular independent validation of the estimate. Define N1 context and N3 merging scale in µm. Correctness of a coarse region cannot be projected into its fine interior.
 
-- 原图、重加工图、spot坐标是否属于同一图像版本；不能混用原坐标和HEST变换后的图像。
-- 原始浮点pixel_x/pixel_y、array x/y与由舍入生成的spot ID分开，检查行列/xy顺序、缩放、旋转及图内范围；图内范围通过仍需组织位置视觉核对。
-- 阵列中心间距与估计MPP可以作一致性线索，但不能拿该估计反过来“独立证实”自身。
-- N1的图像上下文范围和N3区域合并尺度在μm下定义；粗区域正确不能扩散为内部细区域正确。
+## Strong representations: a SEAL version, not the only option
 
-## 强表示：SEAL取得具体版本，但不是唯一选择
+The official SEAL [pinned commit](https://github.com/mahmoodlab/SEAL/tree/2137d8d892a9aa889c200b7794ce0c9b7afadf7e) is `2137d8d892a9aa889c200b7794ce0c9b7afadf7e`, tree `cfc01e9be10df7732bc4db338bfe4356280249fe`. No LICENSE or precomputed embedding files appeared in the full tree; `cache/organ_ids.json` is metadata, not expression features. README describes inference code, not a complete published training reproduction.
 
-SEAL的官方[固定commit](https://github.com/mahmoodlab/SEAL/tree/2137d8d892a9aa889c200b7794ce0c9b7afadf7e)为2137d8d892a9aa889c200b7794ce0c9b7afadf7e，tree为cfc01e9be10df7732bc4db338bfe4356280249fe。完整树未发现LICENSE或预计算embedding文件；cache/organ_ids.json是元数据，不是表达特征。README定位为inference code，不能据此宣布完整训练复现资源已发布。
+[Hugging Face model metadata](https://huggingface.co/api/models/MahmoodLab/SEAL?blobs=true) returned revision `c20762e7a04551e21e62c083a9c443bdbc48cb89`, `private=false`, `gated=auto`, and card license `cc-by-nc-nd-4.0`. Only public metadata were queried; no login, term acceptance, or files were downloaded.
 
-[HF模型metadata](https://huggingface.co/api/models/MahmoodLab/SEAL?blobs=true)读取成功，revision c20762e7a04551e21e62c083a9c443bdbc48cb89、private=false、gated=auto、模型卡license为cc-by-nc-nd-4.0。只查询了公开metadata，没有登录、接受条款或下载文件。
-
-|HF文件|声明bytes|
+| HF file | Declared bytes |
 |---|---:|
-|seal_conch_vision.pth|10,708,654|
-|seal_conch_omics.pth|23,797,029|
-|seal_univ2_vision.pth|19,065,552|
-|seal_univ2_omics.pth|39,565,235|
+| `seal_conch_vision.pth` | 10,708,654 |
+| `seal_conch_omics.pth` | 23,797,029 |
+| `seal_univ2_vision.pth` | 19,065,552 |
+| `seal_univ2_omics.pth` | 39,565,235 |
 
-这些不是完整运行成本。固定load_model.py第139–187行经encoder_factory初始化预训练基础模型，完整基础权重、额外依赖、许可证与计算成本仍待逐项核定。不得以“vision文件只有10.7 MB”暗示编码器全部可立即使用。模型卡与代码/基础模型许可也不能互相替代。
+These are not complete run costs. Pinned `load_model.py` L139–187 initializes a pretrained base model through `encoder_factory`; base weights, dependencies, licenses, and computation remain to be costed. A 10.7 MB vision file does not make the whole encoder immediately runnable. Model-card, source-code, and base-model rights are distinct.
 
-可行替代应独立核查[Phikon](https://huggingface.co/owkin/phikon)、[Phikon-v2](https://huggingface.co/owkin/phikon-v2)等。它们由实际读取的HEST官方README提供链接，本资源分支未再调用各自API，具体大小、许可和访问条件保持unknown；不把未知写成受限。SEAL的训练患者/源样本及基础编码器污染仍未知，若取得其特征也须单列分子监督与预训练信息预算。
+Possible alternatives include [Phikon](https://huggingface.co/owkin/phikon) and [Phikon-v2](https://huggingface.co/owkin/phikon-v2), linked from the HEST README actually read. At the original resource-branch stage their APIs were not queried, so access, size, and license were unknown; the lead-agent Phikon v1 follow-up above narrows that status. SEAL training patients/source samples and base-encoder contamination remain unknown. Its features, if acquired, carry a separate molecular-supervision/pretraining information budget.
 
-本项目data目录只有B1；本分支检查标准HF缓存下已知病理模型名称，未找到对应仓库目录。主代理还核了标准torch缓存与运行时；此处不声称全磁盘没有重命名权重/特征，也未读凭据。
+The project `data` directory held only B1. This branch checked standard HF cache paths for named pathology models and found no corresponding repository; the lead agent also checked standard torch caches and runtime. This is not an exhaustive disk search for renamed weights/features, and credentials were not read.
 
-## HEST-bench：有可选子集，尚未找到已核的小embedding包
+## HEST-bench subsets, with no verified small embedding package
 
-[HF数据metadata](https://huggingface.co/api/datasets/MahmoodLab/hest-bench?blobs=true)固定revision b039b5965ed7092f280d4f336da7972ef9a10e1a，public且gated=false；296文件总量42,245,069,877 bytes。[固定HEST README blob](https://api.github.com/repos/mahmoodlab/HEST/git/blobs/fd1dab1e1d652296986e879c7dfd0aa7bc42250e)声明HEST/benchmark为CC BY-NC-SA 4.0，不能据本次无gate省去来源许可核查。
+[HF dataset metadata](https://huggingface.co/api/datasets/MahmoodLab/hest-bench?blobs=true) at revision `b039b5965ed7092f280d4f336da7972ef9a10e1a` showed a public ungated resource of 296 files totaling 42,245,069,877 bytes. The [pinned HEST README blob](https://api.github.com/repos/mahmoodlab/HEST/git/blobs/fd1dab1e1d652296986e879c7dfd0aa7bc42250e) declares HEST/benchmark CC BY-NC-SA 4.0; lack of a gate does not remove source-license review.
 
-列表包含adata、patches、切分/基因JSON以及两份111,292,151-byte CTransPath权重，没有独立feature/embed命名文件；**H5内部未读，因此只说没有查到单独的预计算embedding发布包，不能断言所有H5都不含特征。** 也未穷尽其他发布渠道。
+The listing contains adata, patches, split/gene JSON, and two CTransPath weight files of 111,292,151 bytes each, but no separately named feature/embed files. **H5 internals were not read.** Thus no separate precomputed embedding package was found in this listing; one cannot assert that no H5 contains features or that no other distributor exists.
 
-将文件ID与已有固定metadata关联后：
+Mapping file IDs to pinned metadata gives: PRAD 23 slides but only two patient labels (not 23 N3 calibration patients), about 1.18 GB adata and 9.79 GB patches; CCRCC 24 slides and 24 patient labels, about 2.37 GB adata and 11.60 GB patches, with source-patient/pretraining independence still needing audit and only one slide per patient for N1's same-patient-other-slide contrast; IDC four slides/four labels and LYMPH_IDC another four/four, requiring provenance checks before combination; COAD has empty patient fields, which cannot be filled with sample IDs. Select resources for the question: N1 needs multi-slide patients, N3 genuinely independent calibration patients and predefined report units. A convenient single benchmark may not serve both.
 
-- PRAD有23片但只有2个患者标签，不能变成N3的23位校准患者；adata约1.18 GB、patches约9.79 GB。
-- CCRCC有24片及24个患者标签；adata约2.37 GB、patches约11.60 GB。这些是metadata标签，源患者和预训练独立性仍须审核；单片/患者也不能独自做N1同患者其他片可见的对照。
-- IDC4片对应4标签，LYMPH_IDC4片对应另4标签；来源/关系核对后再定是否合并，不能以器官目录当独立机构。
-- COAD存在空patient字段。unknown不得用sample ID补齐。
+## Minimal falsification, guarantee boundary, and next action
 
-因此资源选择要服务问题：N1优先多片患者来源，N3优先真正独立的校准患者与预定义报告单位；同一个便利benchmark未必同时满足。
+1. **N1 development diagnosis:** after original ST-Net identity, files, and scale are resolved, fix a test slide and compare training with other same-patient slides versus entirely excluded patient, matching representation, training amount, panel, and tuning opportunity. Report spatial differences/ranking, levels, and prespecified region utility separately. If a strong-representation simple baseline suffices, stop adding a conditional-relation mechanism. A deployment gap alone does not prove background causality.
+2. **N3 calibration feasibility:** 23 total patients must be divided among training, policy development, calibration, and testing; they are not 23 calibration patients. Eight HER2ST patients are especially useful for development diagnostics, but cannot promise nonvacuous 95% coverage or low-error-report certification. More spots, repeated sections, or seeds cannot replace independent patients.
+3. **Concrete blockers then:** original ST-Net file metadata/bytes and patient crosswalk; pathology-encoder license/size; original image scale/alignment; preregistered patient roles, report unit, and fit/time budget. Local specification and behavior checks can continue; a weak image descriptor should not be run and called an N1 failure merely because resources are incomplete.
+4. Final confirmation data were not fixed. Data used for mechanism/endpoint selection become development data. Larger downloads, model terms, and installation need authorization against a concrete manifest; none was initiated here.
 
-## 最小否证、认证边界和下一实际动作
-
-1. **N1开发诊断**：原始ST-Net身份/文件/标尺核齐后，固定测试切片，在训练含同患者其他片与完全排除患者两条件下比较，配平表示、训练量、面板与调参机会；差异/排序、水平和预定义区域效用分别报告。若强表示简单基线已足够，则停止新增条件关系机制。仅出现部署差距不证明背景因果。
-2. **N3先算可认证性**：23总患者还需分给训练、策略开发、校准和测试，不等于23校准患者。8位HER2患者尤其适合开发诊断，不应承诺95%非平凡覆盖或低错误报告认证。用更大spot数、重复切片或种子不能补足患者数。
-3. **当前真实阻塞具体为**：ST-Net文件metadata/bytes和原始患者crosswalk；基础病理编码器实际许可/大小；原图标尺与对齐；预注册的患者角色、报告单位与拟合/时间预算。普通本地规范与行为验证可继续，资料未齐时不以弱图像描述符运行后宣称N1已失败。
-4. 没有锁定最终确认数据；后续读取用于挑选机制/端点的数据必须标开发。大下载、模型条款与安装需在具体清单齐备后核授权，本批没有发起。
-
-本分支实际2关键词＋8直接原站/API/源码读取，全部传输成功；Mendeley HTML不是JSON，helper的返回预览标为error仅指JSON解析不适用，不是网络失败。日志逐项保留URL/status/cachehash，达到额度即停止。没有科学结果、新数据或权重。
+The resource branch used two keyword queries and eight direct original-site/API/source reads, all transfers successful. Mendeley HTML was not JSON; the helper's preview “error” described an inapplicable JSON parser, not a network failure. Logs preserve URL, status, and cache hash; work stopped at the budget. There was no scientific result, new raw input, or weight.

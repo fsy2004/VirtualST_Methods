@@ -1,77 +1,77 @@
-# N1/N3假设账本 v0.2
+# N1/N3 assumption ledger v0.2
 
-2026-09-19；B04。状态按“已核代数/原文条件、待检验方法假设、可计算近似、经验选择”区分。本表不宣称目标任务已经满足任何跨患者保证。来源锚点及七列迁移表见literature/theory_n1_b04.md、theory_n3_b04.md、alternatives_b04.md与outputs/B04_THEORY_TO_METHOD.md。
+> Historical English reconstruction of the pre-rewrite ledger. Each dated addition retains its original evidence status; this rewrite adds no new proof, test, or scientific run.
 
-|ID/类型|假设与必要性|来源及现有证据|可检验程度/失败后果|对应行动或反证|
+Started 2026-09-19 for B04. Categories distinguish checked algebra or source conditions, untested method assumptions, computational approximations, and empirical choices. Nothing here establishes cross-patient validity in the target task. Source anchors and the seven-column transfers are in literature/theory_n1_b04.md, literature/theory_n3_b04.md, literature/alternatives_b04.md, and outputs/B04_THEORY_TO_METHOD.md.
+
+| ID / type | Assumption and necessity | Source and evidence at B04 | Testability or failure consequence | Action or counterexample |
 |---|---|---|---|---|
-|S01 方法|源患者独立且同源切片不跨角色；支持外层推断|原prompt；HER2ST–HEST36片同8患者已审；其他来源未知|可核accession/供体；未知独立性则结论降级|来源映射先于split；未知保守归组，不用section补patient|
-|S02 方法|Y及区域差异对应一致assay、预处理与物理支持|N2计数乘积不可识别例；目前B1只结构审计|配准/捕获/尺度会改变目标；latent真值不能由此认领|原生图像尺度和计数规则审计；独立误差依据与扰动；固定测量目标|
-|S03 方法|部署仅H&E及明确坐标/context；训练派生量不读目标RNA|原prompt；ISBI目标域校准预算已更正|可测试输入访问与全部fit边界；违规即比较无效|逐fold重拟合所有学习预处理/代理/校准，记录额外参考|
-|S04 经验/近似|基因面板、pair/区域、program、权重及共同支持规则有固定定义|B04尚无冻结值；新自由度登记于规范|可审运行配置；看外层结果反复改即自适应开发|预注册有限选择与完整失败记录；不事后删困难患者/基因|
-|N1-01 方法|C含可迁移的局部关系信息；P(Y given Z,C)在声明范围可预测|HistoGPA等作者证据；本项目未知；两世界反例限制|无法由有限数据证明所有shift；不可观察变化不能靠模型恢复|上下文替代/打乱与患者外验证；限定支持、测量和用途|
-|N1-02 已核代数|中心化/pair平方损失等价；patient均值anchor不检测均衡斜率差异|PADRE Eq12–20；本批解析构造|可复算；不能把等价重参数化称新目标|within/anchor作为直接基线；要求剩余局部行为差异|
-|N1-03 待检验机制|条件局部残差矩约束可改善可修正关系错误|B04假说，无新证明、无真实数据结果|可能抹去生物异质性或退化已知方法|同context/容量/PCC/平滑预算对照；去掉真实差异则停止|
-|N1-04 理论条件|anchor外生线性SEM、DRO既有组混合等原条件适用|原文条件已读，ST满足性未知|patient×image交互不自动外生；新患者非源组混合|只在成立条件引用保证；否则经验基线/猜想|
-|N3-01 方法|校准患者与目标患者满足所用交换/iid或有依据shift模型|CRC/LTT/HCP；本项目未知|外部压力可反驳不能有限样本证明；P(X)一致不能排除P(Y given X)变|整患者损失保持片内依赖；假设不成立只报告经验/敏感性|
-|N3-02 理论条件|HCP需组及组内置换不变，并匹配新组抽样点目标|HCP Definition1/Eq6/Thm1局部已读|空间相关本身不决定是否满足；预测选ROI可破坏抽样目标|审采样设计；不把随机点覆盖写成全图/选择后覆盖|
-|N3-03 理论条件|所用CRC损失随参数单调，或换成有条件的非单调方法|FDP解析反例；CRC/LTT/2026理论|更严格拒绝可能FDP更高；错误套用保证失效|优先固定患者报告LTT；有限网格、FWER、空报告定义|
-|N3-04 理论条件|非单调稳定性余量β有有效上界而非仅估计值|2602.20151 Thm1/§2.4已核|bootstrap有效性原文未解决；小K不稳定|β先为诊断；没有证明不宣称有限样本认证|
-|N3-05 方法|方向参照、FDP/FCR/覆盖/效用相互区分；区域合并支持域可审|B04对象定义，未运行|粗化可能制造表面成功或稀有区消失|固定最大尺度、非重复区域，逐尺度面积/数目/风险报告|
-|N3-06 待检验机制|受约束区域合并比固定区+直接校准/拒绝有实质用途收益|B04-M1假说；直接SCIP/LTT强竞争|若仅增区域大小/拒绝比例则机制不成立|同风险、信息、网格、分辨率配平；简单法足够则停|
-|N3-07 可计算边界|独立校准患者足够使所选规则非平凡|K=8构造边界，非普遍样本量阈值|全拒绝/全集区间不能当有用成功|先算可行性；不足则仅开发诊断/寻找合法独立资料|
-|S05 方法|预训练、参考、组成标签来源明确且信息预算可比|SEAL/CPNN预训练与参考隔离部分未知|未知不得称干净；代理误差可制造残差“状态”|重叠登记三态；同预算敏感性与独立标签，禁止状态过读|
-|S06 理论/方法|计数噪声/参考误差的简化模型适用|Poisson/NB只是候选；MISO为条件oracle界|零计数、过度离散、有限参考、配对错位均可改变风险|检验残差/计数与配准扰动；不把噪声上限当形态信息界|
-|A2-01 方法储备|独立组成代理精度与状态参照足以解释条件增量|误差代理反例Cov(H,R)=q(1−q)>0|cross-fitting不消除结构测量误差|参照不足不晋级；先称所测代理外增量，旧实现冻结|
+| S01 method | Source patients are independent; related sections never cross roles. | Original mandate; HER2ST–HEST 36 sections from the same 8 patients audited; other sources unknown. | Check accession and donor; unknown independence narrows inference. | Build source map before splitting; group unknowns conservatively and never replace patient with section. |
+| S02 method | Y and regional differences share assay, preprocessing, and physical support. | N2 nonidentifiable count-product example; B1 then had only structural audit. | Registration, capture, and scale change target; latent truth is unsupported. | Audit image/count scale and independent error evidence; perturb alignment; fix measured estimand. |
+| S03 method | Deployment uses H&E and declared coordinate/context only, no target RNA-derived feature. | Original mandate; ISBI target-domain calibration budget corrected. | Test inference access and all fitting boundaries; a violation invalidates comparison. | Refit learned preprocessing, proxies, and calibration per fold; declare external references. |
+| S04 empirical/approximate | Panel, pairs/regions, program, weights, and common support are fixed. | B04 had no frozen values. | Run configurations can be audited; changing them after outer outcomes makes adaptive development. | Prespecify limited choices and failures; do not remove hard patients or genes post hoc. |
+| N1-01 method | C carries transferable local-relation information and P(Y given Z,C) is predictable in the stated scope. | HistoGPA author evidence; no project result; two-world counterexample. | Finite data cannot prove all shifts; an unobserved change cannot be recovered by architecture. | Context substitution/shuffle, patient-out tests, and bounded support and use. |
+| N1-02 checked algebra | Centered or pairwise square loss is equivalent; a mean anchor misses balanced slope change. | PADRE Eq. 12–20 and project analytic examples. | Recomputable; reparameterization is not a new objective. | Use within/anchor as direct baselines and require residual local-behavior difference. |
+| N1-03 untested mechanism | Conditional local residual moments might repair relation errors. | B04 hypothesis, with no new proof or real result. | Could erase biological heterogeneity or reduce to a known method. | Match context, capacity, PCC, and smoothing; stop if real differences are removed. |
+| N1-04 theoretical condition | Exogenous linear SEM for anchor and source-group mixture for DRO match original assumptions. | Primary conditions read, ST applicability unknown. | Patient×image interaction is not automatically exogenous; new patient need not be a source-group mixture. | Cite guarantees only under their conditions; otherwise label empirical baseline/conjecture. |
+| N3-01 method | Calibration and target patients are exchangeable/iid or a shift model is justified. | CRC/LTT/HCP; project setting unknown. | Stress tests can refute, not prove all cases; equal P(X) does not preclude changed P(Y given X). | Retain within-patient dependence in whole-patient loss; otherwise report empirical/sensitivity findings. |
+| N3-02 theoretical condition | HCP needs group and within-group permutation invariance and matching new-group point sampling. | HCP Definition 1, Eq. 6, and Theorem 1 partially read. | Spatial correlation alone does not decide validity; selected ROI changes sampling target. | Audit sampling; do not turn random-point coverage into whole-map or post-selection coverage. |
+| N3-03 theoretical condition | CRC loss is monotone in its parameter, or a qualified nonmonotone method is used. | FDP analytic counterexample; CRC/LTT/2026 theory. | Stricter rejection can increase FDP, invalidating a borrowed guarantee. | Prefer fixed patient-report LTT, finite grid/FWER, explicit empty report. |
+| N3-04 theoretical condition | Nonmonotone stability margin β has a valid upper bound rather than an estimate alone. | 2602.20151 Theorem 1 / §2.4 checked. | Source left bootstrap validity unresolved; small K unstable. | Use β diagnostically unless proved; do not claim finite-sample certification. |
+| N3-05 method | Reference direction, FDP/FCR/coverage/utility, and region-union support are separate objects. | B04 definitions, unrun. | Coarsening can create apparent success or erase rare regions. | Freeze max scale and nonduplicate regions; report area/count/risk at every scale. |
+| N3-06 untested mechanism | Constrained merging adds real utility over fixed regions plus direct calibration/rejection. | B04-M1 hypothesis; SCIP/LTT are strong competitors. | Gain only from larger regions or rejection would not support mechanism. | Match risk, information, grid, resolution; stop if simple methods suffice. |
+| N3-07 computability | Enough independent calibration patients exist for nontrivial selection. | K=8 construction, not a universal sample threshold. | Reject-all or full-set intervals are not useful success. | Compute feasibility first; otherwise development diagnostics or legitimate independent data. |
+| S05 method | Pretraining, reference, and composition-label provenance and budgets are known. | SEAL/CPNN pretraining/reference overlap partly unknown. | Unknown is not clean; proxy error can masquerade as residual state. | Three-state overlap record, matched-budget sensitivity, independent labels, restrained state claims. |
+| S06 theory/method | Simplified count-noise and reference-error models apply. | Poisson/NB candidates; MISO conditional oracle bound. | Zeros, overdispersion, finite references, and pairing error change risk. | Residual/count checks and registration perturbation; noise ceiling is not morphology-information ceiling. |
+| A2-01 reserve | Independent composition proxy and state reference are accurate enough for conditional interpretation. | Error-prone proxy example Cov(H,R)=q(1−q)>0. | Cross-fitting does not remove structural measurement error. | Do not advance without reference; call only gain beyond measured proxy; old code stays frozen. |
 
-每次新证据须更新“事实→受影响假设→改动→验证”，保留旧决定。未证实主张不因代理一致、代数检查或原文定理存在而升级。
+New evidence must be recorded as fact → affected assumption → change → verification while preserving earlier decisions. Agreement among proxies, algebra, or existence of an external theorem cannot upgrade an unverified claim.
 
-## B05增量（D019）
+## B05 additions (D019)
 
-- N1-03：固定pair/psi/支持的矩惩罚等价增广二次最小二乘，13项N1行为测试含完整矩阵等价。停止该具体目标的创新性主张；它保留为直接基线，未推翻N1问题。观察context交互解决人工斜率反例，不证明真实患者已解决。
-- N3-05/06：固定比较+贪心报告已实现，tau不足算错误、父子排斥、并集面积及粗化对象重算。尚无新合并机制、坐标/直径控制或真实用途结果；效应阈值未冻结。
-- N3-07：当前保守Hoeffding-LTT在人工K=8全零损失不认证；不是普适患者数下界。更紧直接控制须比较，不以该基线的弱界支持原创性。
-- S01/S03：声明DAG/角色检查和数值行绑定已实现；独立复核修复常见未知患者token及同一源切片多record别名。该契约不能证明源身份、影像输入内容或外部预训练；原始crosswalk仍必要。
-- S02/S05：ST-Net源metadata/文件大小/原标尺仍缺，Phikon固定权重大小可核但许可/机构用途、预训练交集及实际运行未闭合。没有新数据或权重取得。
+- N1-03: with fixed pairs, psi, and support, the moment penalty equals augmented quadratic least squares; 13 N1 behavior checks included full matrix equivalence. Stop the innovation claim for this exact objective. It remains a direct baseline, without rejecting the N1 problem. A context interaction solved an artificial slope example, not a real-patient defect.
+- N3-05/06: fixed comparison and greedy reporting implemented; tau below threshold counted as error, parent-child exclusion enforced, union area computed, and coarsened estimand recalculated. There was no new merger mechanism, coordinate/diameter control, or real-use result; effect threshold had not frozen.
+- N3-07: conservative Hoeffding-LTT could not certify an artificial K=8 all-zero-loss case. This is not a universal patient lower bound. Compare sharper direct controls; do not exploit a weak baseline to support originality.
+- S01/S03: declared DAG, roles, and numeric-row binding were implemented. Independent review fixed common unknown-patient tokens and duplicate records for one source section. The contract does not prove original identity, image content, or external pretraining; source crosswalk remains necessary.
+- S02/S05: original ST-Net metadata, file sizes, and scale were missing. Phikon fixed-weight size was checkable, but institutional-use/license, pretraining intersection, and actual operation were not closed. No new data or weights were acquired.
 
-## B06_METHOD增量（D020）
+## B06_METHOD additions (D020)
 
-|ID/类型|条件与必要性|现有证据/失效后果|反证与实施边界|
+| ID / type | Condition and necessity | Evidence or failure | Falsification and boundary |
 |---|---|---|---|
-|N1-05 方法|四格独立Poisson或足以导出同一条件law的观测结构|Fisher标准分布；独立NB已有6/13反例|真实原始计数失配诊断；Poisson/NB/两维FE/简单乘积矩强对照；不把行列项当纯技术|
-|N1-06 代数/计算|完整Cartesian图覆盖；连通才能只剩行列gauge|Kronecker秩；断连新增component×gene自由度|图秩与零计数信息分开；断连只发布关系；不强连组织空隙|
-|N1-07 方法|点分支梯度不能改变关系对象；完整支持规范一致|可微代码及独立梯度检查；严格保护可能损失有用监督|分头/联合/PCGrad对照；关系估计错误无法靠level修复，必须报告代价|
-|N1-08 简单替代条件|cross-product准损失需两个cross-cell covariance=0及正有限均值乘积|独立NB也符合，期望最优log(EA/EB)；不需Fisher law|相关噪声反例；不得除观测A+B，已构造目标方向翻转；不称新算法|
-|N3-08 方法|固定一个基因/程序、共享参照、等面积≤24原子episode|错误集合与完整场是不同对象；当前为有限支持方法|不能把多个episode/程序当独立患者；目标RNA不得选容易原子；全片扩展另证明|
-|N3-09 理论条件|固定score/模型/参照/episode规则后，独立calibration与新患者交换|标准split-conformal；q越界为∞|给校准+新患者联合边际tail概率，不给条件PAC/任意shift/每患者保证|
-|N3-10 计算|精确J_k>q且score_family一致|有理求解、主动集穷举、严格tie/∞检查；float输入作为精确binary值|任何近似需安全界；不等面积拒绝；不能用tolerance宣布边界通过|
-|N3-11 方法|几何head只用训练边界内独立预测误差，不用calibration再拟合|一因子probit只是形状学习；Gaussian真模型不必要|固定max/sum/shape、full residual及同生成底座对照；错geometry可全拒绝|
-|N3-12 代数|同geometry同域的I(E)≤R(e)|保证q_sem≤q_res与可认证集合族包含|不意味着greedy实际效用单调，不能变成真实性能结论|
+| N1-05 method | Independent Poisson quartets or another structure yielding the same conditional law. | Standard Fisher distribution; independent NB gives 6/13 counterexample. | Diagnose raw-count mismatch; compare Poisson/NB/two-way FE/product moment; row/column effects are not purely technical. |
+| N1-06 algebra/computation | Complete Cartesian graph; connectedness leaves only row/column gauge. | Kronecker rank; disconnection adds component×gene freedom. | Separate graph rank from count information; publish only relations on disconnected support; do not connect tissue gaps. |
+| N1-07 method | Point gradients cannot alter relation target; complete-support normalization must be coherent. | Differentiable code and independent gradient checks; hard protection may lose useful supervision. | Split/joint/PCGrad tests; relation bias cannot be repaired by level head and its cost must be reported. |
+| N1-08 cheap alternative | Cross-product quasi-loss requires both cross-cell covariances zero and positive finite mean products. | Independent NB qualifies, optimum log(EA/EB), Fisher law unnecessary. | Correlated-noise counterexample; never divide by observed A+B, which reverses an artificial direction; no novelty claim. |
+| N3-08 method | One frozen gene/program, shared reference, equal-area at most 24 atoms per episode. | Error set differs from full field; finite-support method only. | Do not count episodes/programs as patients; target RNA cannot choose easy atoms; whole-slide extension needs separate work. |
+| N3-09 theory | Fixed score/model/reference/episode before independent exchangeable calibration and test patient. | Standard split conformal; quantile becomes ∞ if rank exceeds K. | Joint marginal tail probability only; no conditional PAC, arbitrary shift, or every-patient claim. |
+| N3-10 computation | Exact J_k>q using the same score family. | Rational solver, active-set enumeration, strict tie/∞ checks; binary floats become exact input values. | Approximation needs safe bounds; reject unequal areas and tolerance-based boundary passes. |
+| N3-11 method | Geometry fit uses only training-boundary independent prediction errors, never calibration labels. | One-factor probit learns shape; true Gaussian assumption unnecessary. | Compare max/sum/shape/full residual under shared model; bad geometry can lead to reject-all. |
+| N3-12 algebra | Same geometry and domain yield I(E)≤R(e). | Therefore q_sem≤q_res and semantic certifiable family contains residual family. | Does not imply greedy utility monotonicity or a real performance gain. |
 
-新增自由度：N1计数双差分替代旧单基因差分作为机制目标；N3患者尾部原子FDP替代旧期望区域FDP作为机制目标。两者已在真实数据读取前登记，旧指标继续作辅助/直接对照，原版本不删除。新增神经rank/hidden、quad图、support预算、probit积分节点、episode规模、score_family均需在真实实验冻结；人工值不自动成为真实默认。
+Registered new freedom before real performance: N1 count double-difference replaced the old one-gene difference as the proposed mechanism target; N3 patient-tail atomic FDP replaced expected regional FDP. Older metrics remain auxiliary/direct comparators; older versions are not deleted. Neural rank/hidden width, quartet graph, support budget, probit integration nodes, episode size, and score_family need freezing for real studies. Artificial values are not defaults for real data.
 
-## B08提案增量（D024/D025；尚未实施）
+## B08 proposals (D024/D025), unimplemented
 
-|ID/类型|条件、来源与必要性|现有证据和可检验程度|失效后果及对应反证|
+| ID / type | Condition and necessity | Available evidence | Failure and decisive check |
 |---|---|---|---|
-|B08-N1-H1 方法假说|H/C在共同形态支持内具有可迁移的相对误差分工；由任务推导|正交风险分解仅代数，患者机制尚无证据|选择不迁移可比两头都差；患者嵌套OOF、同信息stacking、随机/全/零保护|
-|B08-N1-H2 对象条件|两头、query、选择收益均作用于同一E[T(Y)\|X]或另一个完整一致的模型对象|B06 latent log-mean与T(Y)通常不等，已识别混用风险|强行约束错误单位；先写同目标契约，观测模型另列强对照|
-|B08-N1-H3 可计算近似|关系载体可跨患者/折映回共同gene和计分单位，P只依赖训练及合法图像|独立审查给出逐query均改善而整体误差1升100反例；学P的有限患者精度未知|选择按实际整体投影OOF风险，不能累加重叠query gain；折内基/部署映射/refit另冻结|
-|B08-N1-H4 方法条件|点损失不经H/P或共享encoder绕过保护，C及水平在同一核内|瞬时投影等式不保证跨optimizer步；新代码尚未实现|首版冻结encoder/H全上游/P/D，仅C私有参数更新；核参数身份及跨step保护，软收缩不冒用硬投影分解|
-|B08-N3-H1 方法假说|共同场错误依赖对真实空间研究操作有重要后果，且可学习|同边际异协方差的解析反例；真实剩余价值未知|简单收缩协方差足够或geometry不可迁移；同score×geometry配平、STFlow联合场强对照|
-|B08-N3-H2 理论条件|F/query/阈值/几何与T_F固定；校准单位为独立交换患者|标准CP/单调binary risk应用，不是新定理|看校准改score或把spots充K则保证不适用；冻结manifest及patient角色|
-|B08-N3-H3 可计算条件|校准T上界、部署J全局下界或半径不可行证书全程方向正确|低秩残差不可达和半径∞非全局下界反例；新solver未实现|可行扰动才发UB；半径松弛不发全局LB；strict eta不任加epsilon，unknown不当证书；精确小例/全片gap/成本评估|
-|B08-N3-H4 用途条件|研究操作错误可由声明测量检验，参照计成本，面积与query比例分开|TISSUE/S2/SpatialFinder支持用途存在，不支持本项目优越|用广播/残差当状态真值或多程序重复算面积；真实ST盲化回放、适用正交测量|
-|B08-N3-H5 保证边界|T_F控制操作错误，不等于完整真实场覆盖|事件定义直接推出；后测量更新未校准|代价球与RNA相交不能继承后验/自适应覆盖；完整测量策略episode另冻结或使用全场覆盖基线|
+| B08-N1-H1 method hypothesis | H and C have transferable relative-error roles within common morphology support. | Orthogonal risk split is algebra only; patient mechanism absent. | Selection could fail worse than both heads; use patient-nested OOF, matched stacking, and random/full/zero protection. |
+| B08-N1-H2 target condition | Heads, queries, and selector gain address one E[T(Y) given X], or another fully coherent target. | B06 latent log mean differs from T(Y); mixed units identified. | Wrong-unit hard constraint; write common estimand first and keep observation model as comparator. |
+| B08-N1-H3 approximation | Relation carriers map across patients/folds into common gene and scoring units; P uses legal training/image information. | Review showed each near-parallel query improving while total error rises 1→100; few-patient precision unknown. | Choose P by actual whole-projection OOF risk, not sum of overlapping gains; freeze basis/deployment mapping and refit. |
+| B08-N1-H4 method | Point loss cannot bypass H/P through shared encoder; C and level share one kernel. | Instant projection equality is no guarantee across optimizer steps; no new code then. | Initially freeze encoder, H upstream, P/D; update C private parameters only. Test parameter identity and stepwise protection; soft shrinkage does not inherit hard-projection theorem. |
+| B08-N3-H1 method hypothesis | Joint-field error dependence matters to real spatial operations and can be learned. | Equal margins with different covariance gave analytic counterexample; real incremental value unknown. | Compare with shrinkage covariance and STFlow at matched score×geometry; test transfer. |
+| B08-N3-H2 theory | F, queries, thresholds, geometry, T_F fixed; independent exchangeable patient calibration. | Existing CP/binary monotone-risk result, not a new theorem. | Changing score after calibration or counting spots as K invalidates it; freeze manifest and roles. |
+| B08-N3-H3 computation | Calibration T upper bound and global deployment J lower bound or valid radius-infeasibility certificate point safely. | Low-rank unattainable residual and radius-∞ counterexamples; solver unimplemented then. | Feasible perturbation required for UB; radius relaxation is not global LB; no epsilon on strict η; unknown is not proof; test exact small cases and whole-slide cost/gap. |
+| B08-N3-H4 use | Operational errors can be tested against declared measurement; reference counts toward cost; union area distinct from query proportion. | TISSUE/S2/SpatialFinder show uses exist, not candidate superiority. | No broadcast or residual as state truth; blinded real-ST replay and matched orthogonal measurement as available. |
+| B08-N3-H5 guarantee scope | T_F controls operational errors, not full true-field coverage. | Follows directly from event definition; post-measurement updating uncalibrated. | Intersection of cost ball with RNA does not inherit adaptive/posterior coverage; freeze a complete measurement-policy episode or use a full-field coverage baseline. |
 
-新增研究自由度已在真实性能运行前登记：N1同目标T、query载体、P的固定/条件化选择、hard/soft合成、确定性/互补flow；N3共同场几何、F、query-weight/union-area、calibration/solver界与预算。当前只是最多两条机制方案，不产生真实配置搜索结果。已有code/指标仍属v0.2，禁止把计划修订当旧实验换目标。
+New degrees of freedom were logged before real testing: N1 common T, query carriers, fixed or conditional P, hard/soft combination, deterministic or complementary flow; N3 joint geometry, F, query weights/union area, calibration and solver bounds, budget. At most two candidate mechanisms were proposed, with no real configuration search. Existing code and endpoints still belonged to v0.2, so the proposal could not rewrite old experiments. Local negative theoretical checks appear in literature/innovation_n1_b08 (DML-CMR v1 score/identification concern) and innovation_n3_b08 (eCP v1 CVaR-gap counterexample). Do not rely on those questioned guarantees or turn the counterexamples into the project's main novelty.
 
-最新理论审读的局部负结果另见innovation_n1_b08（DML-CMR v1 score/识别条件疑点）及innovation_n3_b08（eCP v1 CVaR-gap反例）。不使用这些有疑点的保证，不因此否定完整领域或把反例包装为本项目主要创新。
+## B10 additions (D032/D033)
 
-## B10增量（D032/D033）
-
-|ID/类型|条件与当前证据|边界与下一否证|
+| ID / type | Condition and evidence | Limit and next falsification |
 |---|---|---|
-|B10-N3-C1 计算特例|原矩阵恰为一个共享列及独占非零局部列、等权；分区完整覆盖后给精确J/T|不支持多因子、相关局部块或不等权，不允许先改几何来声称求解优势|
-|B10-N3-C2 校准语义|实测错误仅筛选坏报告；报告内J对全部query优化|只对实测错query取最小会改变T；独立oracle与反例检查|
-|B10-N3-H1 待证结构|真实空间算子/误差几何具有可利用的少量共享耦合|目前只有人工特例；下一步核完整编译后的结构，不能把区域不重叠等同残差独立|
-|B10-N3-H2 待证贡献|结构复用在配平强对照后改善总成本和真实用途|本批99报告52/52且候选更慢；没有晋级方法优势；必须比较校准和部署两端|
+| B10-N3-C1 computational special case | The original matrix has one shared column and exclusive nonzero local columns, equal weights, and complete partition coverage, giving exact J/T. | No multi-factor, correlated local block, or unequal-weight result; altering geometry first cannot create a solver advantage. |
+| B10-N3-C2 calibration semantics | Measured errors only identify bad reports; J optimizes over all queries in a report. | Restricting the minimization to measured-wrong queries changes T; check independent oracle and counterexamples. |
+| B10-N3-H1 unproved structure | Real spatial operators/error geometry may have exploitable few shared couplings. | Only artificial special cases existed; inspect fully compiled real matrices and retain cross-residuals. Nonoverlapping regions do not imply independent residuals. |
+| B10-N3-H2 unproved contribution | Reuse improves total cost and real use beyond a fair strong solver. | In the batch, 52/52 of 99 reports were certifiable by both and the candidate was slower. No method advantage advanced; compare both calibration and deployment cost. |

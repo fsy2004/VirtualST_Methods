@@ -1,27 +1,29 @@
-# B09 N3 有限原型：实现、负结果与下一道门槛
+# B09 N3 finite prototype: implementation, negative results, and next gate
 
-2026-09-23；D029–D030。规范见 `protocols/n3_joint_field_v0.4.md`；同配置最终人工运行 `experiments/B09_joint_field/run02.json`，原 `run01.json` 保留。两份运行均无真实患者、H&E 图像、RNA 训练或参数搜索。run02 修复的公平性问题是：通用 QP 基线现在会读取 OSQP 不可行向量，并仅在精确 Farkas 校核通过后采用 `I=∞`；旧 run01 在 antipodal 例未认证。求解器的浮点 status 本身始终不是证明。
+> Historical English reconstruction of the 2026-09-23 D029–D030 record. No run was repeated for this rewrite.
 
-原型接口分为精确小例 `n3_field_oracle.py`、有限报告的 V1/V2 安全界 `n3_joint_field.py`、允许 warm start/共享矩阵分解/子问题缓存的直接 OSQP 基线 `n3_generic_qp.py`。`QuerySystem` 把 `B,m,w,query_ids,design_id` 绑定为 fingerprint；`ReportFamily` 把显式报告、测量支持、atom 费用、预算及 design_id 绑定。冲突 bank 还绑定半径；患者校准记录显式 family fingerprint、query ID 顺序、拟合及校准患者 ID。校准可读实测错误掩码；部署只调用冻结系统、报告、分位半径和患者 ID。所有证书针对传入的有限数值问题。
+The specification is protocols/n3_joint_field_v0.4.md. The final same-configuration artificial record is experiments/B09_joint_field/run02.json; run01.json remains. Neither contains real patients, H&E image or RNA training, or parameter search. run02 repaired comparator fairness: the generic QP baseline reads an OSQP infeasibility vector and adopts I=∞ only after exact Farkas verification. Old run01 could not certify the antipodal case. Float solver status itself was never a proof.
 
-run02 的预定人工夹具如下。“是/否”表示在表列半径 q 下发布；`U1` 是三元内 V1 cover 上界，`U2` 是 V2 谱上界。发布需上界不超过 `ηW`；`J` 由小例精确 oracle 计算。表中的 `∞` 是经精确验证的不可行，不是 OSQP 的 status 替身。
+Interfaces divide into n3_field_oracle.py for exact small cases, n3_joint_field.py for safe V1/V2 bounds on finite reports, and n3_generic_qp.py for direct OSQP with warm start, shared factorization, and cached subsets. QuerySystem fingerprints B,m,w,query_ids,design_id; ReportFamily binds explicit reports, measurement supports, atom costs and budget, and design_id. ConflictBank also binds radius. Calibration records family fingerprint, query order, and fit/calibration patient IDs. Calibration may read measured Boolean error masks; deployment sees only frozen system, reports, quantile radius, and patient ID. Certificates concern the supplied finite numerical input.
 
-|夹具（q, η）|精确 J|直接 QP|V1/V2 最终|U1 / U2|解释|
+The prespecified artificial run02 fixtures are below. Yes/no indicates release at the stated q; U1 is V1 cover bound with triples, U2 the V2 spectral bound. Release needs an upper bound no larger than ηW, while J was computed with an independent exact small oracle. ∞ means exactly verified infeasibility, not a substitute for OSQP status.
+
+| Fixture (q, η) | Exact J | Direct QP | V1/V2 final | U1 / U2 | Interpretation |
 |---|---:|:---:|:---:|---:|---|
-|正交三元（2, 2/3）|3|是|是|2 / 2|仅 pair 时上界 3，三元 cut 修复|
-|正交六元（2, 1/3）|3|是|是|4 / 2|V1 松；V2 认证|
-|异方差六元（2, 1/3）|9/4|是|**否**|4 / 6|V1+V2 仍松，保留负结果|
-|反向两 query（1, 1/2）|∞|是|是|1 / 2|直接基线用精确 Farkas；V1 胜过 V2|
-|共线三元（1, 2/3）|1|否|否|3 / 3|无真实可发布报告|
-|严格半径平局（3, 2/3）|3|否|否|3 / 3|`J=q` 不发布|
-|五环格距（1, 2/5）|5/2|是|是|2 / 3|有理权重格距使 V1 上界为 2|
+| Orthogonal triple (2, 2/3) | 3 | Yes | Yes | 2 / 2 | Pair-only bound was 3; triple cut repairs it. |
+| Orthogonal six (2, 1/3) | 3 | Yes | Yes | 4 / 2 | V1 loose; V2 certifies. |
+| Heteroscedastic six (2, 1/3) | 9/4 | Yes | **No** | 4 / 6 | V1+V2 remain loose; retain the negative result. |
+| Antipodal two queries (1, 1/2) | ∞ | Yes | Yes | 1 / 2 | Direct control uses exact Farkas; V1 beats V2. |
+| Collinear triple (1, 2/3) | 1 | No | No | 3 / 3 | No truly releasable report. |
+| Strict radius tie (3, 2/3) | 3 | No | No | 3 / 3 | J=q is not released. |
+| Five-cycle weight lattice (1, 2/5) | 5/2 | Yes | Yes | 2 / 3 | Rational weight lattice makes V1 bound 2. |
 
-另一个显式 8-query、99-report、`η=1/2,q=2` 正交人工例中，闭式真值、直接基线和候选均发布 **99/99**。直接基线实际缓存 182 个不同 QP 子集，不能把重复报告计算当作每次冷启动。run02 的一次墙时为候选 0.0791 秒、直接查询 0.1234 秒加 setup 0.0025 秒；run01 对应为 0.0966 与 0.1091 秒（setup 另计）。这是极小且单次的人工例，不支持速度优势或全片成本推断；有意义的比较要在同几何、同验证器、同总墙时/内存及真实重叠报告族下测界的 gap 与患者用途。
+In a separate explicit eight-query, 99-report orthogonal artificial case at η=1/2,q=2, closed-form truth, direct baseline, and candidate all released 99/99. The direct baseline cached 182 distinct QP subsets; repeated reports must not be costed as repeated cold starts. Single-run run02 wall times were 0.0791 s candidate versus 0.1234 s direct queries plus 0.0025 s setup; run01 was 0.0966 versus 0.1091 s, setup separate. Tiny one-off fixtures do not establish speed or whole-slide cost. Meaningful comparison needs same geometry and verifier, total time/memory, real overlapping report families, bound gaps, and patient utility.
 
-校准人工例有两份反向单 query 报告：真实 `T_F=1`，不拆根并集上界 `∞`，拆为两叶后上界 1；19 个**重复指定的人工分数**在 `α=0.05` 时给有限 `q=1`，18 个给 `∞`。这只核排序和界方向，不能当作 19 名独立患者。即便拆到单报告，上界仍可能是全体实测错误的 `I` 而非极小坏子集的 `J`；例如六元正交全错例，`T=3` 而单叶 UB=6。任意加节点不保证收敛到精确 T。
+A calibration fixture had two antipodal single-query reports: true T_F=1, unsplit root-union UB=∞, split two-leaf UB=1. Nineteen repeated specified artificial scores at α=.05 gave finite q=1; eighteen gave q=∞. This tested rank and bound direction, not 19 independent patients. Even one-report leaves can bound the full observed-wrong set's I rather than the minimal bad subset's J; in the all-wrong orthogonal six example T=3 but one-leaf UB=6. Adding nodes does not necessarily converge to exact T.
 
-`experiments/B09_joint_field/verification_20260923_run02.json` 记录最终**定向 46 项**行为检查全部通过（20 个 oracle、22 个 joint、4 个 generic；墙时 2.172 秒、CPU 0.484375 秒）。它们覆盖精确界、退化/不可行、严格平局、ID/角色、费用并集、Farkas 和缓存变更；不是完整项目测试套件或科学验证。原 run01、首次 runner 语法失败、测试入口失败与必要修复历史继续保留，不回写旧 B06/B07 产物。
+experiments/B09_joint_field/verification_20260923_run02.json recorded 46 focused behavior checks passing: 20 oracle, 22 joint, and four generic; wall 2.172 s, CPU 0.484375 s. They covered exact bounds, degenerate/infeasible cases, strict ties, IDs and roles, cost union, Farkas, and cache changes. This was not the complete project suite or scientific validation. Original run01, first runner syntax failure, test-entry failure, and repairs remained; old B06/B07 outputs were not rewritten.
 
-目前的可审查结论只是有限显式报告上的安全计算原型。V1/V2 运用标准 QP 弱对偶、Farkas、覆盖与谱不等式；同 `L,F` 精确计算时，与强直接 QP/CRC 的 `J,T,q` 和统计发布目标相同。它们是否能在真实重叠报告族以同成本获得更多**实测支持的**区域程序差异尚未知；异方差失败提示校准上界和部署容量需要一起审。动态 H&E 生成的操作族、真实 query/support/患者来源绑定、geometry fit、WSI 接入和全片时间/内存都未实现，不能称全片可扩展已证。
+The reviewable result was safe finite-explicit-report computation. V1/V2 used standard QP weak duality, Farkas, cover, and spectral inequalities. With the same L and F and exact computation, their J,T,q and statistical release target coincide with strong direct QP/CRC. Whether they produce more measured-supported region/program differences per cost on real overlapping families was unknown. Heteroscedastic failure highlighted simultaneous calibration-UB and deployment-capacity limits. Dynamic H&E operation generation, actual query/support/patient mapping, geometry fit, WSI integration, and whole-slide time/memory did not exist; whole-slide scalability was not shown.
 
-下一入口为 R0/R1 的真实冻结草案：先审 accession 与患者/组织块独立性、物理测量支持和合法强预测器；明确 mean-fit、geometry-fit、calibration、evaluation 四类患者及所有学习型预处理的隔离，再冻结程序/参照、`A,d,τ,w,η,α,F`、query ID、atom 成本、主终点、强直接基线和总运行预算。R0 检查真实共同错误及其科学后果；后续候选须先通过机制与计算门槛，R1 才在同风险与测量费用下对比强直接 QP/CRC 的有限计算收益、正确报告和负病例。V1/V2 留作已知保守筛选与负对照，不默认作为真实主算法。旧 `experiments/R0_R1_draft/n3_manifest.json` 仍限定 24 等面积目标/单参照，不能用它启动本版多 query 加权方案。
+R0/R1 needed a new real frozen manifest: source accession and patient/block independence, physical measurement support, lawful strong predictor; disjoint mean-fit, geometry-fit, calibration, and evaluation patients with training-only learned preprocessing; frozen program/reference, A,d,τ,w,η,α,F, query IDs, atom costs, endpoints, strong direct baseline, and total run budget. R0 would test real shared error and scientific consequence. Only after mechanism and computation gates would R1 compare finite-compute gains, correct reports, and failures against strong direct QP/CRC at equal risk and measurement cost. V1/V2 were conservative screens and negative controls, not default real-study algorithms. The old experiments/R0_R1_draft/n3_manifest.json still encoded 24 equal-area targets and one reference and could not run this weighted multi-query version.

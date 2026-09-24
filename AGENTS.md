@@ -1,32 +1,30 @@
-# 项目接续与证据约定
+# Project continuity and evidence rules
 
-当前方向（D028）：用户已确定新对话继续深入N3，N1暂缓备用，原研究要求不变。交接入口HANDOFF_N3.md；当前PLAN/STATE优先于旧双线安排。不要再次等待N3选线确认；重大方向回退仍由用户决定。
+D028 selected N3 for deeper work. N1 remains a backup and A1–A3 remain frozen. The full research mandate is in USER_RESEARCH_PROMPT.md; current execution is governed by PLAN.md, STATE.md, and the latest DECISIONS.md entries, including D034. HANDOFF_N3.md is a continuity route, not a substitute for live state. Do not ask the user to choose N3 again. A material retreat from the selected direction still belongs to the user.
 
-模型分工（D030）：用户明确要求Astra ultra承担顶层设计/深度机制修改，Sol ultra承担适合的实现与大量token工作，Luna max承担轻量审计/整理（用户已同意Luna不支持ultra的例外）。以实际工具接受配置为准；优先子代理分担当前任务，分文件避免冲突。模型分工不改变证据/资源/远程授权边界。
+D030 records the user's model division: Astra ultra for high-level design and deep mechanism review; Sol ultra for appropriate implementation and token-intensive work; Luna max for lighter audit and organization, with the user's explicit exception where ultra is unavailable. Record the model and effort actually accepted by the tools. Allocate independent files to agents and let the main agent integrate and verify; agreement among agents is not scientific validation. This division changes no resource, evidence, or remote authorization.
 
-## 上下文压缩后的恢复入口
+## Required recovery and language convention
 
-- 原始任务全文为 `USER_RESEARCH_PROMPT.md`，逐字保存，校验登记在 `manifests/research_prompt.json`。它是原始用户要求，摘要和本文件均不能替代全文；仍服从当前更高优先级指令和用户后续明确修订。
-- 新会话、上下文压缩后、接收交接后：在任何实质检索、数据操作或实验前，完整读取 `USER_RESEARCH_PROMPT.md`、`PLAN.md`、`STATE.md`，再读取相关 `DECISIONS.md` 条目和当前协议/证据。不能仅凭压缩摘要续跑。
-- 每次后续实质工作仍先读 PLAN/STATE 及相关决策/配置；明确本轮服务的缺陷假设、阶段、预期证据、预算及停止条件。若摘要与文件冲突，回到原文和最新用户决策核对。
-- 压缩交接至少保留：项目绝对路径、本入口、原文路径、当前阶段、尚待用户决定事项、已执行/未执行边界、下一步及依赖。文件缺失或校验不符时先查 Git/来源，不能用摘要重建一个貌似完整的 prompt。
-- 原文不随计划修改而重写；用户后续修订进入 DECISIONS，再更新唯一 PLAN 和 STATE。阶段验收不新增用户审批；最终主线及重大范围改变仍由用户决定。
-- 防偏航检查：每个数据准备或实验必须关联具体候选问题和可反驳判断；不能以持续补文献/准备数据代替提交候选比较。推荐研究优先方向与证明缺陷、证明新颖性、选定主线是不同状态。
+- At each new substantive batch, after every context compaction or handoff, and before a key scientific or scope decision, read the **entire** USER_RESEARCH_PROMPT.md and **entire** current PLAN.md, then STATE.md, D034 and the latest relevant decisions, and the active protocol, code, configuration, and evidence. Complete this read-only recovery before substantive edits or experiments. If tool output is truncated, read bounded segments until all required text has been seen. Do not rely on a compressed summary. At smaller continuation steps, recheck live plan/state and the applicable decision and configuration.
+- D037 authorizes autonomous continuation in a new task when context pressure or handoff needs warrant it. First save a concrete checkpoint in STATE.md/HANDOFF_N3.md: sole absolute repository path, live Git branch/commit and dirty ownership, objective, active hypothesis, accepted and failed evidence, exact next action, pending agents/jobs, budgets and server trigger. Record the full-read paths, hashes and reconciliation in manifests/context_recovery.json. Create a follow-on task only when useful, carry these paths and the mandatory full-read procedure into its prompt, and verify that it has received the handoff. Avoid simultaneous writers and a duplicate repository. Exact remaining context capacity may be unavailable; do not promise an automatic threshold or rely on task creation as the only recovery mechanism.
+- The 2026-09-24 English mandate is an authorized editorial restatement of the full historical Chinese user message. The original Chinese snapshot and original SHA-256 provenance are under archive/20260924_pre_english/ and the historical manifests. manifests/research_prompt.json schema 2 independently binds original_source to the archived Chinese bytes and active_english to the English mandate; never interchange these hashes. If recovery material is missing or hashes conflict, inspect Git and the archive, not a reconstructed chat summary.
+- Research documents, evidence, code-facing reports, and new records are written in English. Converse with the user in Chinese. Preserve literal paths, IDs, formulas, data labels, and proper names where changing them would alter identity. Record later user amendments in DECISIONS.md and update the single active PLAN.md and STATE.md; do not silently revise prior evidence.
+- A handoff should retain the absolute project path, current stage, decisions still reserved for the user, completed and uncompleted work, next dependency, and resource limits. Cite actual files and outputs. State which defect hypothesis, research stage, expected evidence, budget, and stop rule a new data action or experiment serves. Do not let recurring literature or data preparation replace a decisive candidate comparison.
 
-## 执行约定
+## Scientific and implementation discipline
 
-- 默认中文。开始实质工作先读 PLAN.md、STATE.md、相关 DECISIONS.md 条目和协议，以当前文件/工具输出为准。
-- 用户的完整研究要求是上位任务约束；Nature Methods 是设计目标，不是评级。不得总分打分认定达标。
-- 本项目从统一检索开始。旧 A1–A3 仅为冻结候选，不续跑、不修改、不挪动。启用须有公平证据比较及记录，最终主线由用户决定。
-- 分开记录作者声称、原文支持、研究者推断、独立实证。缺失报告不等于未做；未找到不等于无人做过。
-- 来源去重先于患者/供体分组切分；未知患者不可用切片 ID 填充。开发/调参/确认分开；确认结果用于改方法即降级为开发。
-- 学习型预处理、参考、去卷积、校准及 nuisance 模型纳入对应训练边界；训练监督与部署输入分开。
-- 预训练污染登记为确认无重叠、确认重叠、无法核实；未知不得写成干净。
-- 外层推断通常以患者/供体为单位，种子先在单位内汇总。保持所有尝试、失败和协议偏离记录。
-- 不把模拟/行为测试当科学验证；不把残差当真实状态、敏感性集合当置信区间、相关当因果。
-- 阶段验收为内部检查，普通可恢复本地工作持续推进。最终主线和重大范围变化交用户决定；安装、大下载、付费、服务器计算、数据条款或公开发布需核对授权。
-- 用户已授权明确归属的同名私有 GitHub 仓库及范围内常规同步。每次检查 diff、暂存范围、敏感信息和远程可见性，不 force push，不覆盖未知远程分支。
-- 只提交代码、配置、协议、文献元数据和必要小型结果。原始数据、论文 PDF、权重、个人信息、凭据、缓存不入库。
-- 子代理负责不重叠文件，主代理整合并核验关键来源；代理同意不是科学验证。
-- 保留原始输入及重要负结果。清理需依赖审计，规则未明确前不永久删除。work/ 可重建且默认不入库，关键证据不能只留 work/。
-- 不创建自动监测、后台任务，不对外联系，不提交期刊或预印本。
+- Nature Methods is a design target, never a rating or publication promise. The original research requirements outrank summaries. Do not turn an unreported item into a claim that no one studied it, or a search failure into a priority claim. Separate author claims, primary-source support, researcher inference, and independent results.
+- Deduplicate sources before patient or donor partitioning. An unknown patient ID stays unknown; a slide ID is not a patient substitute. Keep discovery, development/tuning, calibration, evaluation, and untouched final confirmation separate. A confirmation dataset used to revise a method becomes development evidence.
+- Fit learned preprocessing, gene or feature selection, references, deconvolution, geometry, calibration, and other nuisance models only within their declared training role. Audit supervision separately from H&E-only deployment input. Record foundation-model pretraining overlap as confirmed absent, confirmed present, or unverifiable; unknown is not clean.
+- Patients or donors are normally the outer inference units. Retain slide and spot dependence and aggregate repeated seeds within the proper unit. Keep all attempts, failures, negative evidence, and protocol deviations. Behavior tests, artificial examples, and simulation do not establish real scientific performance. Residuals are not biological states; sensitivity sets are not confidence intervals; association is not causation.
+- N3 currently seeks reliable spatial molecular queries under shared-field errors and a real measurement-cost budget. B09's safe V1/V2 certificates and B10's exact restricted scalar computation did not show a gain over a strong cached direct QP baseline. Preserve them as tools and negative controls, not as an established main method. A solver comparison must challenge its mechanism on the same declared original geometry and both calibration T and deployment J, with fair reuse and a stop condition. D036 explicitly separates the unexecuted B12 geometry-learning experiment: all arms receive the same full-rank metric family, predictor, direct solver, information/search budget and separate calibration, and the identity/absorption gate precedes implementation. If no gain survives, revise or stop that mechanism while retaining the N3 research problem. Public-source data preparation is authorized under D034, with source, patient, assay, license, physical support, and predictor lineage audited before scientific use.
+- The old A1–A3 remain untouched in their original location. Reusing their ideas requires the recorded fair comparison. Do not resume a historical execution queue.
+
+## Files, authorization, and completion
+
+- Use the live source, Git state, and tool outputs as facts. Inspect the diff and preserve unrelated user or agent edits before changing files. Keep authoritative raw inputs and important negative results. Clean only after a dependency and recovery audit; work/ is reconstructible and is not the sole home of key evidence.
+- Routine reversible local work, read-only checks, necessary small verification, and authorized private synchronization continue without new stage approval. Check the authorization for installs, large downloads, paid resources, server computation, account or data terms, public release, or significant remote changes. D032 says to present a concrete server task, inputs, dependencies, machine, time/disk budget, and stop rule when server execution is genuinely needed; the user will start it. Public-source preparation does not itself establish training rights, patient independence, or a server budget.
+- The matching private GitHub repository and routine in-scope sync are authorized. Before sync check diff, staged scope, sensitive content, and remote visibility; verify the remote result. Never force-push or overwrite an unknown branch. Commit code, configuration, protocols, metadata, and necessary small results, not raw data, full paper PDFs, weights, personal information, credentials, or caches.
+- Keep passwords, tokens, cookies, and access keys out of source, reports, logs, Git, and memory. Do not create monitors or background jobs, contact outsiders, or submit a preprint or journal article without explicit authorization.
+- Explain actual changes, verification, failed or unknown items, and the next dependency. Stop optional testing after relevant checks pass; do not equate a syntax check or test count with scientific completion. Formal derivatives need layout review and protected sources remain intact.

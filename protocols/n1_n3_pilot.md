@@ -1,55 +1,55 @@
-# N1/N3真实否证实验草案 v0.1
+# N1/N3 real-data falsification pilot v0.1
 
-> B06/D020修订：本文件保留B05原始草案及来源/配准前提；当前机制、不同估计对象、最强替代和分层证据设计以 `method_spec_v0.2.md` 为准。旧B06“先做30分钟通用资源核查”的执行顺序已撤下，未运行。本文件不能直接作为当前科学运行配置，亦不能把旧单基因差分/期望区域FDP冒称当前double contrast/尾部原子FDP。
+> Historical English reconstruction of the B05 snapshot and its B06/D020 annotation. It records an unrun draft, not a frozen executable science configuration. Current mechanisms, distinct estimands, strongest alternatives, and staged evidence design are in method_spec_v0.2.md. The earlier B06 order of a 30-minute generic resource check was withdrawn without execution. Do not relabel this draft's single-gene differences or expected regional FDP as the later double contrast or atomic tail FDP.
 
-2026-09-19，B05。**未运行、尚未冻结为可执行科学协议**。服务D016选定的两个缺陷；本文件替代通用G1作为近期设计入口，不授权下载或大规模训练。B05人工夹具的值、患者数、tau和损失不进入真实效应估计。
+Dated 2026-09-19, this B05 draft served the two defects selected in D016 and replaced generic G1 as a near-term design entry. It authorized neither downloads nor large training. Values, patient numbers, tau, and losses in the B05 artificial fixtures cannot enter real effect estimation.
 
-## 先闭合的进入条件
+## Entry conditions to close first
 
-1. 源accession—患者—组织块—切片—spot映射，重复发布合并；每名纳入患者至少两张来源已核的切片。患者未知保留未知，不填section ID。原数据发布者的排除历史保留。
-2. 原图与坐标对应的确切版本、MPP或可追溯标尺、坐标变换及叠加图复核。N1局部pair距离和context视野、N3原子支持/区域面积必须明确。像素范围通过不等于配准正确。
-3. 固定H&E表示及合法访问：同一编码器/物理视野用于全部直接基线；预训练交集三态登记。只用染色统计得到的负结果不能淘汰N1，强表示下同方向结果仍须检查训练预算。
-4. 在性能读取前冻结基因/功能目标、归一化、所有训练拟合量、pair生成/方向/共同支持、区域/参考、tau、主终点及预算。当前这些值待测量契约后确定，不能把缺值当运行时默认。
-5. 运行配置必须提供数据/代码/表示hash、split manifest、所有查看历史。每个内层重新拟合基因选择、缩放及nuisance。最终确认资料不进入本轮。
+1. Build source accession → patient → tissue block → section → spot mapping and merge repeat publications. Each included patient needs at least two source-verified sections. Preserve unknown patient identity instead of filling it with a section ID, and preserve the original publisher's exclusion history.
+2. Identify exact original-image and coordinate versions, MPP or a traceable scale, coordinate transform, and visual overlay verification. N1 local-pair distance and context field of view, and N3 atom support and region area, must be explicit. Pixel bounds alone do not prove registration.
+3. Fix a legally usable H&E representation: use the same encoder and physical field of view across direct baselines and register pretraining overlap as verified absent, verified present, or unknown. A negative result from stain statistics alone cannot eliminate N1. If a strong representation gives the same result, inspect the training budget.
+4. Before seeing performance, freeze gene or functional target, normalization, all learned preprocessing, pair generation and direction and common support, region and reference, tau, primary endpoints, and budget. These values awaited the measurement contract and could not be inferred from runtime defaults.
+5. Include data, code, and representation hashes; a split manifest; and the complete viewing history in the run configuration. Refit gene selection, scaling, and nuisance processing within each inner fold. Final confirmation data do not enter this round.
 
-## 数据选择的具体取舍
+## Resource tradeoffs known at registration
 
-ST-Net优先做来源核查：原站23患者重复切片、HEST固定元数据68片，较适合相同测试片的训练条件配对。仍缺原始metadata.csv、逐文件大小和原标尺；不能宣布已可运行。HER2ST的8患者至少两片可作廉价开发备选，但外层患者少，不能支持广泛可靠性结论；与HEST再发布不构成外部队列。每人前两片的162,467,399新增bytes仅是成本场景，未按科学纳排选定。
+ST-Net was first in line for source audit: the publisher reported 23 patients with repeated sections, and HEST fixed metadata listed 68 sections, making matched test-section training-information comparisons plausible. The original metadata.csv, per-file sizes, and original scale were still missing, so ST-Net was not ready to run. HER2ST had at least two sections for each of eight patients and could offer cheaper development material, but too few outer patients for broad reliability claims. Its republication through HEST would not create an external cohort. The estimated 162,467,399 additional bytes for the first two sections per patient was a cost scenario, not a scientifically selected inclusion set.
 
-Phikon v1单份safetensors为345,579,424 bytes，需核机构/用途及许可条款；本轮未接受或取得。预训练坐标包另134,874,238 bytes，仅在重叠审计需要时另列。SEAL包含基础编码器成本与访问条件。详见manifests/resources_b05.json；不把完整42.25GB HEST当默认下载方案。
+One Phikon v1 safetensors file was 345,579,424 bytes; institutional purpose and license terms still needed checking, and no terms were accepted or weights acquired in this round. A pretraining-coordinate package added 134,874,238 bytes and would be listed separately only if an overlap audit required it. SEAL also entails a base-encoder cost and access terms. See manifests/resources_b05.json. The full 42.25 GB HEST collection was not the default download.
 
-## N1：先证实可修改的局部关系失败
+## N1: establish a modifiable local-relation failure
 
-**估计对象**：固定测量/变换下同片局部spot表达差异及其预测误差。主比较为同一患者、同一测试片、同一基因/pair面板上的两种训练信息条件：A完全不见该患者；B可见其另一切片。B是明确声明的同患者信息诊断，绝不写成独立泛化。当前method_contract严格拒绝跨角色同患者，故B尚无可执行接口；实施前需独立显式诊断模式和测试，不能通过改患者ID绕过。
+The estimand was the within-section local spot-expression difference, under a fixed measurement and transform, and its prediction error. The primary comparison used the same patient, held-out section, genes, and pairs under two training-information regimes: A never sees that patient; B sees another section from that patient. B is explicitly a same-patient information diagnostic, never independent generalization. The then-current method_contract rejects one patient across roles, so B lacked an executable interface. Implementing B would require a separate explicit diagnostic mode and tests; changing patient IDs to bypass the rule is prohibited.
 
-**配平**：A/B训练患者数量、切片数量、每患者spot采样预算及超参数搜索机会匹配；B加入同患者其他片时，按性能不可见的预定轮换移除一位训练患者，报告全部轮换而不挑最好一个。必要的其他来源患者差异作为设计限制报告。诊断的统计单位仍为测试源患者，不能用pair数增加n。
+Match A and B on the number of training patients and sections, the spot sampling budget per patient, and hyperparameter search opportunity. When B adds another section from the target patient, remove a different training patient using a predeclared rotation blind to performance; report every rotation rather than selecting the best. Report remaining differences among source patients as design limitations. The inferential unit is still the source test patient; more pairs do not increase n.
 
-面板必须两侧相同，并明确选定面板的信息对两侧都合法：优先考察外部预定面板，或独立且信息预算相同的选择资料。不能各自按RNA筛选后在不同面板上算A−B，也不能用A侧多出的训练患者替B侧选面板而隐去该监督成本。具体方案冻结前保持未运行。
+Use the same gene panel on both sides, selected from information legal for both. Prefer an externally prespecified panel or independent selection data with equal information budgets. Do not choose separate RNA-ranked panels and compare A−B across different targets, or conceal the supervision cost of A's extra training patient when selecting B's panel. The experiment remains unrun until this rule is frozen.
 
-**直接基线**：训练均值；等患者ridge；within（水平单独报告）；患者均值anchor；加入同一H&E context及简单交互的ridge。B05的条件矩惩罚只作为广义二次目标对照，其本身已不具新目标主张。PCC、DRO和适配最强任务竞品在后续公平实现核查后加入；未实现不可宣称胜过。
+Direct baselines are the training mean; patient-balanced ridge; within-patient fitting, with level evaluated separately; patient-mean anchor; and ridge with the same H&E context and simple interactions. The B05 conditional-moment penalty is only a generalized quadratic comparator and no longer carries a novel-objective claim. Add PCC, DRO, and appropriate strong task competitors only after fair implementation review; unimplemented baselines cannot be claimed defeated.
 
-**主要读数草案**：每患者局部差分MAE的A−B配对差（越大表示新患者局部关系更差），全部患者点图；同时报告表达水平MAE、片内PCC与差分方向错误。先患者内汇总基因/pair、再患者间比较。方向错误须有噪声/效应门槛，不在近零差分上硬判生物失败。共同支持外单列数量/面积/结果；零共同支持判设计不可测，不能删除该患者后称普遍改善。
+The proposed main readout was each patient's paired A−B difference in local-difference MAE, with a positive value indicating worse local prediction for a new patient. Display every patient. Also report expression-level MAE, within-section PCC, and differential-direction errors. Aggregate genes and pairs within each patient before comparing patients. Direction errors need noise and effect thresholds; near-zero differences cannot be declared biological failures by sign alone. Show count, area, and outcomes outside common support separately. Zero common support means the design cannot measure the question, not a patient to drop while claiming general improvement.
 
-**反证**：若强表示+context交互足以消除剩余问题，停止当前复杂约束；若只有水平偏移而局部关系稳定，不支持局部关系主张；若配准/图像质量/预算差异解释了A−B，先修数据或收缩为测量问题。若非观察到的context改变可预测性，承认信息限制，不能堆模型保证恢复。
+Falsify or narrow the mechanism if a strong representation with a context interaction explains the residual, if only level shifts while local relations remain stable, or if registration, image quality, or budget differences explain A−B. Diagnose data or narrow to measurement before claiming a method failure. If unobserved context changes predictability, accept the information limit; added model complexity cannot guarantee recovery.
 
-**继续依据**：多个源患者出现同方向、不能由预定简单处理解释的关系错误，且可明确与哪种可观察context/支持缺口对应。开发差异和不确定性作为下一轮机制选择依据；不预先许诺显著性/总体效应，不按显著与否追加患者。
+Continue only if multiple source patients show concordant relation errors unexplained by prespecified simple fixes, with a specified observable context or support gap. Development differences and uncertainty would guide the next mechanism test. This draft promised neither significance nor a population effect and would not add patients according to the resulting p value.
 
-## N3：固定预测器下的报告风险—用途
+## N3: report risk and utility under a fixed predictor
 
-**对象**：先选一个有明确测量尺度的标量基因或固定program。报告为区域相对预定参照的Delta>tau或Delta<−tau；同号但未达到tau也是假效应主张。RNA只进评估/合法校准，H&E区域构建不读取目标RNA。多个program须先重新定义整患者联合报告，不能增加“校准患者数”。
+Start with one scalar gene or frozen program at a defined measurement scale. A report states that a region differs from a prespecified reference by Delta>tau or Delta<−tau. A same-sign difference below tau is also a false effect claim. RNA enters only evaluation or permitted calibration; H&E region construction must not read target RNA. Multiple programs require a newly defined whole-patient joint report, not a larger "number of calibration patients."
 
-**直接对照**：固定细区域、预定粗区域、简单阈值拒绝、解析全拒绝；B05预定顺序贪心只是实现基线。每个尺度分别重新定义/计算区域均值与参考，比较同粗尺度策略；不将父区正确传播到子区。面积并集与区域最大面积同时报告，物理直径需另实现且有坐标依据。
+Compare fixed fine regions, prespecified coarse regions, simple threshold rejection, and analytic reject-all. B05's fixed-order greedy method is only an implementation baseline. Recalculate region means and reference separately at each scale and compare with a baseline that starts at that same coarse scale. A true parent-region statement cannot be copied to its children. Report union area and maximum region area; physical diameter requires a separate implementation grounded in coordinates.
 
-**读数**：完整患者FDP、非空报告比例、独特目标面积及支持并集、区域尺度；逐患者呈现。风险目标为新同分布患者的期望FDP，校准概率另由delta表示，不能称每患者FDP≤alpha或生物真实发现率。模型对实测表达的错误也受计数噪声影响。
+Report each full patient's FDP, nonempty-report frequency, unique target area, target-plus-reference support union, and regional scale. The target was expected FDP for a new identically distributed patient, with calibration confidence represented separately by delta. This is not a per-patient FDP≤alpha statement or a biological true-discovery rate. Measured expression error itself contains counting noise.
 
-**拆分与有限K**：预测器及策略先固定，校准患者完全独立于拟合/选择。用交叉拟合得到的不同预测器患者损失可用于开发诊断，不能直接当成当前split-LTT固定预测器的iid校准矩阵。HER2ST共8患者、ST-Net共23患者都不是可用校准K。先按真实split算各直接方法的可行性，再决定是否只做经验风险—用途诊断。
+Fix predictor and strategies before using calibration patients, who must be disjoint from fitting and selection. Cross-fitted patient losses produced by different predictors can diagnose development behavior but do not form an iid split-LTT matrix for one fixed predictor. Neither HER2ST's total of eight patients nor ST-Net's total of 23 directly equals the available calibration K. Compute feasibility for each direct method under the actual split before choosing between calibration and empirical risk–utility diagnostics.
 
-**否证**：若收益完全来自全拒绝或扩大区域，不能主张实质改进；若相同风险/尺度/信息/搜索预算下简单粗区域或更锐利直接风险控制已达到相同用途，则停止该合并机制；若患者shift破坏假设，报告失败与适用界。普通Hoeffding基线空泛不能证明所有校准方法不可能。
+If gain comes entirely from reject-all or enlarging regions, withdraw a substantive-improvement claim. If a simple coarse strategy or sharper direct risk control provides equal utility at matched risk, scale, information, and search budget, stop the proposed merging mechanism. If patient shift defeats the assumption, report failure and applicability. An uninformative Hoeffding baseline cannot prove that all calibration methods are impossible.
 
-## 执行预算与冻结前剩余项
+## Historical execution ceiling and missing freeze fields
 
-下一批B06先用30分钟、最多2查询+8原站元数据读取、新缓存≤10MiB闭合ST-Net清单、几何及许可/小资源清单；不下载原始数据/权重、不安装、不科学训练。若访问失败，保留准确阻塞，交付成本明确替代而不扩大检索。
+The original next-B06 proposal allowed 30 minutes, at most two searches and eight source metadata reads, and at most 10 MiB new cache to close the ST-Net inventory, geometry, license, and small-resource list. It explicitly excluded raw data and weight downloads, installs, and scientific training. Access failure would be logged as a precise blocker and converted into a costed alternative without silently expanding retrieval. D020 later withdrew that execution order; it did not run.
 
-真实pilot仅预设资源上限框架：最多一个源队列、一个固定表示、五个直接线性族；每族至多三个预先写明超参数配置、一个确定性训练种子，禁止网格扩展。具体总fit数取决于审计后的外/内层患者与A/B轮换，必须在运行前展开清单并计算，不能以此框架代替实际预算。提取前先在已授权小数据上做计时估算，随后明确总墙时/存储/中止阈值；目前没有总计算授权或可执行run manifest。
+The real pilot had only a budget framework: at most one source cohort, one fixed representation, and five direct linear families, each with at most three prespecified hyperparameter settings and one deterministic training seed. Total fit count depended on audited outer and inner patients and A/B rotations and had to be enumerated before execution. A small authorized-data timing measurement would precede a total wall-time, storage, and abort limit. The framework was neither a total compute authorization nor an executable manifest.
 
-冻结表待填：来源/切片纳排及角色；目标与变换；编码器/patch物理视野；训练spot预算；pair/context规则；tau/区域参考；指标汇总；全部配置及搜索次数；独立校准设计；下载/许可与计算上限。未填项不由代码猜测。普通元数据核查和方法审查继续，无需重复方向批准。
+Unfilled freeze fields were source and section inclusion and roles; target and transform; encoder and patch physical field of view; training-spot budget; pair and context rules; tau and regional reference; metric aggregation; all configurations and search counts; independent calibration design; and acquisition, license, and compute limits. Code must not guess these fields. Routine metadata and method review could continue without repeating the direction choice.

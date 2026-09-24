@@ -1,35 +1,25 @@
-# 先深入哪一条：当前推荐N3
+# Which route to deepen first: the historical N3 recommendation
 
-2026-09-19；依据B08文献/方法方案、当日两项定向查询和HistoGPA正文回核。用户问两条只选一个，哪条潜力更大、故事更有吸引力。本文件是研究优先建议，尚不把问题本身记为用户已确认N3最终论文主线；没有启动B09、真实训练或服务器。
+> Historical English reconstruction of the 2026-09-19 pre-D028 priority note. The user later selected N3 for deeper work and kept N1 in reserve. The original note made a recommendation, not an already confirmed final paper mainline; no B09, real training, or server was started by that note or this rewrite.
 
-**推荐先深入N3，N1保留为备用。** 上轮偏N1的理由是它最直接服务表达预测；本次按实质方法差异与改变研究实践的上限重新权衡，N3更值得优先。没有新的真实效果证据支持换序，这是研究取舍的明确修订，不是两个方向的胜负结论。
+The recommendation followed B08 literature and method proposals, two directed searches that day, and a direct HistoGPA text check. The user had asked which one of two routes had more potential and a more compelling story. N3 was recommended for first depth, N1 as backup. The prior N1 preference reflected its close relation to expression prediction; this reassessment emphasized a potentially distinct method and change in research practice. No new real-effect evidence had changed the order, and neither route was declared the scientific winner.
 
-|判断维度|N1|N3|
+| Consideration | N1 | N3 |
 |---|---|---|
-|成功时的核心能力|新患者完整表达图更准确、可迁移|多种强预测器能可靠支持区域比较、异质性发现和有预算的分子验证|
-|当前机制最强机会|区分共享关系与真实情境依赖，改进完整场学习|共同场错误成本、操作族校准及可扩展求解共同改善风险—信息—测量成本|
-|最强简化解释|OOF stacking、随机斜率/收缩、强context可吸收拟议收益|收缩协方差+同操作CRC+通用solver可吸收拟议收益|
-|当前创新差异风险|选择投影在公共正交坐标可退化普通坐标融合；尚无额外机制实证|排序定理/风险控制已有；必须在具体空间结构求解与实际用途上突破，不能仅包一层置信度|
-|关键实施负担|少患者下学习迁移分工，完整图收益与机制解释|足够独立校准患者，加上全片求解的有效紧度和速度；风险更高|
+| Ability if successful | More accurate, transferable complete expression maps for new patients. | Several strong predictors could support reliable region comparisons, heterogeneity discovery, and budgeted molecular confirmation. |
+| Best mechanism opportunity then | Divide stable shared relations from genuine context dependence in whole-field learning. | Joint-field error cost, operation-family calibration, and scalable solving improve risk–information–measurement-cost tradeoff together. |
+| Strong simple explanation | OOF stacking, random-slope/shrinkage, or strong context could absorb gain. | Shrunk covariance plus operation-matched CRC and a generic solver could absorb gain. |
+| Originality risk | A projection in common orthogonal coordinates may reduce to ordinary coordinate fusion without extra empirical mechanism. | Ranking and risk-control theorems exist; novelty must appear in specific spatial structure computation and real use, not another confidence wrapper. |
+| Major implementation burden | Learning transferable division from few patients and showing full-map value and mechanism. | Independent calibration patients plus useful, tight, fast whole-slide solving; greater risk. |
 
-## 推荐的研究故事
+The proposed research story was to make virtual spatial transcriptomics a tool for testable spatial molecular hypotheses: report regional differences and heterogeneity supported by measured follow-up under declared error risk and measurement budget. An algorithm claim would need learned shared error structure across regions, queries on one complete field, and tight computable reports under real spatial-operation constraints. Both risk control and more useful conclusions were required. Reject-all, whole-slide-average coarsening, or easy-region-only selection would not meet the goal.
 
-**让虚拟空间转录组成为可以检验空间分子假说的工具：在明确错误风险与测量预算下，输出经真实测量支持的区域差异与异质性信息。**
+The first use was prespecified between-region molecular-program differences and heterogeneity localization. Budgeted follow-up region choice was a later evaluation extension. Adaptive measurement loops, clinical decisions, arbitrary shift guarantees, and every nonlinear query were deferred so the first problem stayed testable; the overall spatial research goal was not abandoned.
 
-算法主张要具体：学习跨区域共享的预测误差结构，在同一完整表达场上评价分子查询，并在实际空间操作约束下获得紧而可计算的可靠报告。证明价值需要同时有风险控制和更多有用结论；全部拒绝、粗化到全片平均、只挑容易区域都不完成目标。
+[HistoGPA v1](https://arxiv.org/html/2607.24364v1) Methods lines 95–170 already modulated local features and gene priors with whole-slide context. That did not prove N1 solved, but adding context/gates alone was insufficient differentiation; patient-benefit learning had to beat a same-information strong model and ordinary fusion. [STimage](https://www.nature.com/articles/s41467-026-68487-0), [TISSUE](https://doi.org/10.1038/s41592-024-02184-y), UTOPIA, and decision theory already made uncertainty and downstream analysis active areas. N3 therefore needed better complex spatial conclusion use, not a "first reliable prediction" claim. STimage's page was located in this round but a directed reading failed with IDP; the method assessment reused B08's published XML, not a new complete reading. TISSUE full-text limitations likewise remained from B08.
 
-第一用途聚焦区域间预定分子程序差异和异质性定位；有限成本的选区作为后续评价扩展。不要立即加入主动测量闭环、诊疗决策、任意分布漂移保证或所有非线性查询，避免把一个清楚主问题写成多个尚不成立的贡献。这是执行顺序，完整空间研究目标保持。
+The first decisive comparison would freeze one strong expression predictor and match patient roles, query family, information, error risk, and measurement budget against shrunk covariance + direct CRC + generic solver. Ask whether N3 yielded more regional molecular differences supported by measured truth and fewer false follow-ups. Then test transfer on a second strong predictor.
 
-## 为什么已有文献没有自动否定任何一条
+Calibration count and solver tightness were early gates. With the standard upper split quantile at α=.05, at least 19 independent calibration patients are necessary just for finite q, not proof of adequate sample size, validity, or utility. ST-Net's 23 source-patient labels could not be relabeled as 23 calibration patients or prove a complete four-role design. B07_RESOURCES.md and v0.3 gave the constraints. If useful certificates could not be constructed or a simple comparator explained gain, reconstruct or return to N1. Do not add spots, tune threshold after outcomes, or exclude hard regions to preserve the story.
 
-[HistoGPA v1](https://arxiv.org/html/2607.24364v1) Methods已经用全片上下文调制局部特征和基因先验；本次读L95–170。其存在不证明N1已解决，但说明“增加context/gate”不足以构成差异，需证明新学习机制超出同信息强模型和普通融合。
-
-[STimage](https://www.nature.com/articles/s41467-026-68487-0)、[TISSUE](https://doi.org/10.1038/s41592-024-02184-y)以及既有UTOPIA/决策理论表明不确定性与下游分析已有重要进展。N3需要改进复杂空间结论的可用性，而不是声称首次可靠性。STimage本次页面定位成功、定向窗口因IDP失败；方法判断沿用B08所读正式XML，不能把本轮失败写成全文复审。TISSUE正文读取版本限制继续沿用B08。
-
-## 第一项决定性检验
-
-固定一个强表达预测器，在相同患者角色、查询族、信息、错误风险和测量预算下，比较N3与**收缩协方差+直接CRC+通用求解器**。主问题是：是否获得更多真实测量支持的区域分子差异，同时减少错误追踪？随后在另一个强预测器上检查是否可迁移。
-
-校准人数和求解紧度是两项早期门槛。当前标准上侧split分位数在alpha=0.05时，至少19个独立校准患者才可能有限q；这只是该构造的必要条件，远非有效性/效用或样本量充分性证明。源ST-Net的23患者不能直接冒充23名校准患者，也不能证明完整四角色设计充分。详见B07_RESOURCES及v0.3。若无法构造有用证书、优势被上述简单方法解释，重构或回到N1；不靠增加spots、改变阈值或缩小困难区域维持故事。
-
-N1仍有发展成优秀完整预测方法的可能。当前暂缓的理由是具体机制的可区分性与研究优先级，不是该方向已有研究或缺乏生物意义。最终由用户据此选择深入主线。
+N1 could still become a strong complete-prediction method. Its pause was about distinguishable mechanism and current priority, not prior publication or lack of biological value. D028 later recorded the user's choice for N3 depth; the final paper claim remained evidence-dependent.

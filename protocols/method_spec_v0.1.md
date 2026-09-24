@@ -1,89 +1,84 @@
-# N1/N3最小方法规范 v0.1
+# N1/N3 minimal method specification v0.1
 
-2026-09-19；B05/D018；对应 `src/n1_relations.py`、`src/n3_reporting.py`、`src/method_contract.py`。这是原生基线及计算行为原型的规范，尚非最终方法锁定。N1/N3分别服务用户已选问题，不自动融合成一个算法。**真实缺陷大小、跨患者性能、机制收益、真实数据校准与原创性均未验证。**
+> Historical English reconstruction of the 2026-09-19 B05/D018 snapshot. It describes direct baselines and computational behavior prototypes, not a frozen final method or a new run.
 
-## 1. 共用对象与信息契约
+Associated code: src/n1_relations.py, src/n3_reporting.py, and src/method_contract.py. N1 and N3 served separately selected problems and were not automatically fused. The magnitude of any real defect, cross-patient performance, mechanism gain, real-data calibration, and originality remained unverified.
 
-- 观测单位为来源可追溯的spot/原子测量支持；外层统计单位为源患者。Y表示指定assay、匹配尺度和预处理下的实测表达/程序值，不等同无误差的生物状态。
-- H&E-only部署输入为图像特征、允许的图像上下文及物理坐标；目标RNA、其均值、其导出的组成/区室标签均不能进入预测。是否允许整张目标图像须由实验协议声明。
-- 基因/程序、表达变换、特征拟合、参考、pair、条件分组、支持判定、区域层级与阈值的学习边界各自登记；每个内层fold重新构造相应契约。数值API不会自动执行这些流程。
-- 当前代码默认参数只是调用默认值；人工夹具阈值只是行为检查，均不是已冻结科学终点或调参机会。科学配置须另行登记后才可用于真实数据。
+## Shared estimand and information contract
 
-`audit_contract(contract)`要求非空`records`与`artifacts`及`prediction_artifact`。每条record有`record_id/source_accession/source_patient/source_group/section_id/identity_evidence/role`。`source_group`必须是已审计、跨accession归并的患者键，不能用切片ID补未知患者。同一源患者、切片映射不能冲突；同一group不能跨`train/selection/calibration/development_test/sealed_confirmation`角色。
+The observational support is a provenance-traceable spot or atom; the source patient is the outer statistical unit. Y is measured expression or a program value under a specified assay, matched physical scale, and processing rule. It is not error-free biological state. H&E-only deployment receives image features, allowed image context, and physical coordinates, with any whole-target-image access declared by the experiment. Target RNA, its mean, and its derived composition or compartment labels cannot enter the predictor. Register separate fitting boundaries for gene or program choice, expression transform, feature fit, reference, pairs, conditional groups, support decision, region hierarchy, and thresholds; rebuild each applicable contract inside an inner fold. Numerical APIs do not perform those workflows for the caller. Code defaults and artificial-fixture thresholds are neither frozen science endpoints nor tuning opportunities.
 
-每个artifact声明`artifact_id/kind/fit_record_ids/dependencies/inference_inputs`。`train_fit/selection_fit/calibration_fit`只能列对应角色的拟合记录；`fixed_rule/external`不能隐瞒本地拟合。外部模型登记版本及预训练重叠三态：确认无重叠、确认重叠、未知。依赖不存在、形成环、预测器隐含依赖校准资料均拒绝；校准根必须明确依赖实际预测器。
+audit_contract(contract) requires nonempty records, artifacts, and prediction_artifact. Each record has record_id, source_accession, source_patient, source_group, section_id, identity_evidence, and role. source_group is an audited patient key merged across accessions, never a section-ID substitute for unknown identity. One source patient or section cannot have conflicting mappings. A group cannot span train, selection, calibration, development_test, or sealed_confirmation roles.
 
-`fit_row_groups(contract, artifact_id, row_record_ids)`在fit前核对实际行的声明记录集合与artifact拟合记录一致，并返回逐行`source_group`；重复record可表示同片多个spots。调用者仍须证明ID与实际数组对齐，不能给来源不明的数组贴上合规ID。
+Each artifact declares artifact_id, kind, fit_record_ids, dependencies, and inference_inputs. train_fit, selection_fit, and calibration_fit may list only records in the respective role; fixed_rule and external cannot conceal local fitting. Record external-model version and pretraining overlap as verified absent, verified present, or unknown. Reject missing or cyclic dependencies and a predictor that implicitly depends on calibration records. A calibration root must explicitly depend on the actual predictor.
 
-B05独立审查后，契约显式拒绝NA/N/A/UNK/?等常见未知身份标记，以及同accession+section用不同record_id重复登记；不同spot行引用同一已登记record仍允许。跨accession别名需要原始来源映射，不能单靠此字符串检查识别。
+Before fitting, fit_row_groups(contract, artifact_id, row_record_ids) checks that declared fit records match those referenced by actual rows, then returns each row's source_group. Multiple rows may reference one registered section record. The caller still must verify that IDs align with real arrays; assigning compliant IDs to untraceable rows does not establish provenance. Independent B05 review added explicit rejection of common unknown-identity tokens such as NA, N/A, UNK, and ?, and duplicate records for the same accession and section under different record_id values. Several spots may still use one registered record. Cross-accession aliases require primary-source mapping; a string check cannot discover them.
 
-`validate_inference_payload(payload)`要求`image_features`，只允许另有`coordinates_um/image_context/record_ids/section_ids`，额外字段直接报错；这是键契约，数值形状由各API验证。**上述检查只验证所提交声明的一致性，不证明患者真实独立、图像特征未藏RNA、物理配准正确或预训练干净；声明不能替代原始来源审计。** 未知患者保留在来源manifest，但不能进入当前可运行fold接口。
+validate_inference_payload(payload) requires image_features and permits only coordinates_um, image_context, record_ids, and section_ids in addition. Unknown keys fail; individual numerical APIs validate shapes. These checks confirm consistency of submitted declarations only. They cannot prove actual patient independence, absence of hidden RNA in image features, physical registration, or clean pretraining. Unknown patient identity remains unknown in the source manifest but cannot enter the current executable fold interface.
 
-信息流：来源证据→患者角色/fold→训练独占变换与固定设计矩阵→N1预测器→仅图像的预测；N3固定报告规则接收预测，完整患者RNA仅在独立评估/校准接口计算损失。最终确认资料不进入以上开发步骤。
+The intended flow is source evidence → patient role and fold → training-only transforms and fixed design matrix → N1 predictor → image-only prediction. N3's frozen reporting rule takes predictions; complete patient RNA enters only independent calibration or evaluation loss calculation. Final confirmation stays outside development.
 
-## 2. N1：点预测、局部差异与条件关系诊断
+## N1: point prediction and conditional local-relation diagnosis
 
-**估计对象。** 给定固定局部/上下文设计矩阵X，学习共享点预测`f(X)`；同片pair的差异为`f(X_i)-f(X_j)`。点水平与局部差异分别评估。pair增多不增加独立患者；本原型不输出独立的自由pair预测，因此差异与点预测一致。
+Given a fixed local and context design matrix X, learn shared point prediction f(X). A within-section pair receives the consistent difference f(X_i)−f(X_j). Evaluate point level and local difference separately. More pairs do not produce more independent patients. This prototype has no separate freely predicted pair output.
 
-**接口。** `fit_patient_ridge(X, y, patient_ids, *, alpha=1, gamma=1, relation=None, moment_strength=0)`返回`LinearModel`。X为N×D有限数值矩阵，y为N或N×G；患者ID不能为空/未知。`model.predict(X)`只收同维度特征，不收y、患者RNA均值或患者标签。训练输入复制使用，不原地修改。
+fit_patient_ridge(X, y, patient_ids, *, alpha=1, gamma=1, relation=None, moment_strength=0) returns a LinearModel. X is a finite N×D matrix; y is N or N×G; patient IDs cannot be empty or unknown. model.predict(X) takes features of the same dimension only, never y, patient RNA means, or patient labels. Training inputs are copied rather than modified in place.
 
-令`r_pi=y_pi-a-X_pi beta`，`rbar_p`为患者内平均残差。逐输出的目标为：
+Set r_pi=y_pi−a−X_pi β and let rbar_p be the within-patient mean residual. For each output, minimize:
 
-`mean_p mean_i[(r_pi-rbar_p)^2] + gamma mean_p[rbar_p^2] + alpha ||beta||² + eta mean_(p,b,q)[m_pbq²]`。
+mean_p mean_i[(r_pi−rbar_p)^2] + gamma mean_p[rbar_p^2] + alpha ||β||² + eta mean_(p,b,q)[m_pbq²].
 
-前两项各等权患者，患者内等权spots。`gamma=1`是等患者ridge；`gamma=0`是within；其余非负gamma是患者均值anchor目标。它们是已知直接基线，未验证原anchor的外生线性SEM/shift条件，不能套用其稳健保证。整个患者经验分布等比例复制不改变目标；选择性重复部分spots会改变经验分布，不享有此性质。
+Patients have equal weight, as do spots within each patient. gamma=1 recovers patient-balanced ridge; gamma=0 gives within fitting; other nonnegative gamma values are patient-mean anchor objectives. These are known direct baselines. The external linear SEM and shift conditions of anchor methods have not been verified here, so their robustness results cannot be imported. Duplicating the entire empirical distribution of a patient proportionally leaves the objective unchanged; selectively duplicating spots changes it.
 
-截距一律用等患者训练均值恢复`a=mean_p(ybar_p)-mean_p(Xbar_p) beta`。within目标本身不识别水平，`within_level_unidentified=True`明确此状态，恢复只是训练全局约定。该标志为False也不证明未来患者截距可识别；秩不足时数值求解给最小范数解，不补充生物信息。
+Restore the intercept by the training-patient equally weighted convention a=mean_p(ybar_p)−mean_p(Xbar_p)β. The within objective alone does not identify level, so within_level_unidentified=True records that fact; restoration is a global training convention. A False flag does not prove the intercept for a future patient is identified. If rank is deficient, numerical solving yields a minimum-norm solution without adding biological information.
 
-`RelationSpec(pairs, section_ids, condition_ids, psi, support_mask, pair_weights=None)`由调用者预先固定。pairs为M×2整数索引，只能同患者同片；自pair、越界、重复及反向重复拒绝。psi为M×Q，支持mask须显式布尔，权重须正且有限。每个保留条件须在全部输入患者有支持，且至少两患者；零/不共同支持拒绝。物理局部性及真正共同形态支持仍需独立证据。
+The caller fixes RelationSpec(pairs, section_ids, condition_ids, psi, support_mask, pair_weights=None) in advance. pairs is an M×2 integer index array restricted to the same patient and section. Reject self-pairs, out-of-range pairs, duplicates, and reversed duplicates. psi is M×Q, support_mask must be explicitly Boolean, and weights must be positive and finite. Every retained condition needs support in every input patient and at least two patients overall. Reject zero or noncommon support. Physical locality and truly shared morphological support still need independent evidence.
 
-`conditional_relation_moments(residual, patient_ids, relation)`给出患者×条件的键、pair计数及`m_pbq=weighted_mean[psi_q(i,j)(r_i-r_j)]`；权重在各患者条件内归一化。输出是诊断矩，不是置信区间或真实细胞状态。pair方向在协议中固定：反转pair并反转反对称psi（如`X_i-X_j`）保持矩不变；psi=1依赖取向，不能解释为方向无关的物理关系。
+conditional_relation_moments(residual, patient_ids, relation) returns patient-by-condition keys, pair counts, and m_pbq=weighted_mean[psi_q(i,j)(r_i−r_j)], with weights normalized within each patient-condition group. These diagnostic moments are neither intervals nor true cell state. Pair orientation must be fixed in the protocol. Reversing a pair and an antisymmetric psi such as X_i−X_j preserves the moment; psi=1 depends on orientation and is not a direction-free physical relation.
 
-**本轮否定的具体创新主张。** 固定X、pair、psi和支持后，存在固定矩阵A使`m=A(y-X beta)`。将`sqrt(eta/n_m) AX`和`sqrt(eta/n_m) Ay`堆入最小二乘恰得上述罚项。因此它只是广义二次直接基线，停止把这个固定矩罚项本身称为新算法；N1的局部关系问题仍保留。全pair可分离平方损失也等价中心化MSE，已有[PADRE分析](https://wenhao-gao.github.io/assets/publications/2021_PADRE_JCIM/paper.pdf)。
+The specific claimed innovation of a fixed conditional-moment penalty was rejected in this round. With fixed X, pairs, psi, and support, a fixed matrix A exists such that m=A(y−Xβ). Appending sqrt(eta/n_m)AX and sqrt(eta/n_m)Ay to least squares yields exactly the penalty above. It is a generalized quadratic direct baseline, not a new objective. N1's local-relation problem remains open. All-pair separable squared loss likewise reduces to centered MSE, as analyzed in [PADRE](https://wenhao-gao.github.io/assets/publications/2021_PADRE_JCIM/paper.pdf).
 
-均值anchor看不到均衡正负X中的患者斜率异质性；人工构造例中简单可观察`X×C`交互即可恢复关系。两点只是反证路径：新机制必须超出相同信息/容量的within、context及直接稳健学习，不能靠该构造例声称必要性。[N1原文迁移表](../literature/theory_n1_b04.md)
+A patient-mean anchor cannot detect a patient-varying slope when positive and negative X are balanced. A simple observed X×C interaction solves one artificial slope example. These are counterexample routes, not evidence of clinical necessity. A new mechanism would need to beat within, context, and direct robust learning at matched information and capacity. See the [N1 source transfer table](../literature/theory_n1_b04.md).
 
-## 3. N3：完整患者的区域效应报告
+## N3: regional effect reports for complete patients
 
-**估计对象。** 一次调用处理一位患者、一个预先固定标量表达/程序。原子支持a须互不重叠且具正有限面积`w_a`。区域`R`的测量量为`mu(R)=sum_a(w_a Y_a)/sum_a(w_a)`；比较`c=(A,B)`的效应为`Delta_c=mu(A)-mu(B)`，A与B不重叠。支持和尺度改变会改变估计对象。
+One call handles one patient and one prespecified scalar expression or program. Atomic supports must not overlap and have positive finite area w_a. For region R, measured μ(R)=Σ_a(w_aY_a)/Σ_a w_a. A comparison c=(A,B) has effect Δ_c=μ(A)−μ(B), with A and B disjoint. Changing support or scale changes the estimand.
 
-**结构与生成接口。** `Region(region_id, atom_ids, parent_id=None)`、`Comparison(comparison_id,target_id,reference_id)`描述显式支持/参照。层级须为显式嵌套：子支持严格包含于父支持；无父子关系的节点不能重叠。重命名或反转同一比较也按重复拒绝。
+Region(region_id, atom_ids, parent_id=None) and Comparison(comparison_id,target_id,reference_id) describe explicit support and reference. The region hierarchy must be truly nested: a child's support is strictly contained in its parent's, and unrelated nodes cannot overlap. Duplicate comparisons, including renamed or reversed copies, are rejected.
 
-`ReportPolicy(policy_id, ordered_comparison_ids, min_abs_predicted_effect=0, reject_all=False, max_region_area=None)`固定比较访问顺序、效应分数阈值与可选面积上限。`None`明确表示无面积上限。**当前只有面积约束，无坐标、物理直径、形状、连通性、配准或稀有区域约束；不能把面积换算成直径或宣称完整分辨率控制。**
+ReportPolicy(policy_id, ordered_comparison_ids, min_abs_predicted_effect=0, reject_all=False, max_region_area=None) freezes comparison order, effect-score threshold, and optional area ceiling; None explicitly means no ceiling. Only area is constrained. This implementation has no coordinate, physical diameter, shape, connectivity, registration, or rare-region constraint, so area cannot be equated to diameter or called complete resolution control.
 
-`generate_report(predicted_values, atom_areas, regions, comparisons, policy, *, tau, area_unit)`不接收实测表达。区域预测值按面积加权；仅当`abs(predicted_delta)>max(tau,threshold)`才候选报告，等号拒绝。预测幅度只是简单选择分数，未被解释为概率或校准置信度。
+generate_report(predicted_values, atom_areas, regions, comparisons, policy, *, tau, area_unit) does not receive measured expression. It uses area-weighted regional predictions. A comparison is eligible only when abs(predicted_delta)>max(tau, threshold), with equality rejected. Predicted magnitude is a simple selection score, not a calibrated probability.
 
-固定贪心顺序保留相互不重叠的不同节点；完全共享同一节点/参照可以重复引用，但父子节点不能共存。面积上限作用于目标与参照两侧。合并区域须按其自身支持和明确参照重新计算差异，不复制子区真值。该实现是固定比较/拒绝/粗化基线，不是学习到的最优区域合并算法。
+The fixed greedy order keeps compatible, nonoverlapping distinct nodes. Exactly shared target or reference nodes may be reused, but parent and child nodes cannot coexist. The area limit applies to both target and reference. A merged region recomputes its own effect from its own support and explicit reference; a child's true value is not copied upward. This is a fixed-comparison, rejection, and coarsening baseline, not an optimally learned region merger.
 
-**评价接口与错误。** `evaluate_report(report, true_values)`才读取完整且相同原子支持上的实测值。报告方向d∈{−1,+1}主张`d*Delta>tau`，tau≥0；错误为`d*measured_delta<=tau`，包括同方向但未达到效应门槛及等号。当前不估计测量噪声造成的真值不确定性，也不把这种参照错误称为真实生物错误。
+evaluate_report(report, true_values) alone reads the complete measured field at the same atomic support. A direction d∈{−1,+1} asserts dΔ>tau for tau≥0. Error is d measured_delta≤tau, including a same-direction effect below threshold or a tie. The code does not model measurement noise in that reference or equate reference error with biological error.
 
-每患者`FDP=false_claims/max(1,n_claims)`，空报告定义为0。效用另列目标面积并集、目标与参照支持面积并集、目标面积/完整支持面积、最大目标区域面积和按目标面积加权的平均区域面积。共享参照不重复累加；空报告效用0。这些面积摘要不等于生物有用性或完整空间分辨率。
+For each patient, FDP=false_claims/max(1,n_claims); empty-report FDP is 0. Report target-area union, union of target plus reference support, target area divided by complete support, maximum target-region area, and target-area-weighted mean region area. Count a shared reference once. Zero area utility for an empty report does not show biological usefulness; these summaries also do not establish full spatial resolution.
 
-多基因/程序必须预先合成一个完整患者报告及损失，或者明确不同风险家族和多重性；不能把每程序、每片或每spot当独立校准患者。当前API一次单标量，尚未实现跨程序合并。
+Multiple genes or programs need a prespecified joint whole-patient report and loss, or separate risk families with explicit multiplicity. Each program, section, or spot cannot become an independent calibration patient. The API at this version accepts one scalar and does not merge programs.
 
-## 4. N3原生LTT与保证边界
+## Direct N3 LTT and scope of its guarantee
 
-`calibrate_ltt(losses, *, patient_ids, strategy_ids, preregistered_strategy_ids, strategy_rank, alpha, delta, patients_iid, policies_fixed_before_calibration, calibration_disjoint_from_training)`接收完整K×M矩阵。每行一个独立源患者，每列一个校准前固定策略，每值为[0,1]患者损失。矩阵不得缺失，不得删去失败策略；策略家族及排序需完整匹配预登记。
+calibrate_ltt(losses, *, patient_ids, strategy_ids, preregistered_strategy_ids, strategy_rank, alpha, delta, patients_iid, policies_fixed_before_calibration, calibration_disjoint_from_training) takes a complete K×M matrix. Each row is one independent source patient; each column is a strategy frozen before calibration; all values are patient losses in [0,1]. Missing entries or removed failing strategies are forbidden. Strategy IDs and ranking must exactly match preregistration.
 
-对`H_j: R_j>alpha`，其中`R_j=E_new_patient[FDP_j]`，采用保守Hoeffding p值：
+For H_j:R_j>alpha, where R_j=E_new_patient[FDP_j], use the conservative Hoeffding p-value p_j=exp(-2K max(alpha−mean_patient_loss_j,0)^2). Test every M column against the Bonferroni threshold delta/M, comparing log values in code. Return every passing strategy and the first in the fixed rank, or selected_strategy_id=None if none passes.
 
-`p_j=exp(-2 K max(alpha-mean_patient_loss_j,0)^2)`；所有M列以Bonferroni阈值`delta/M`检验（实现比较log值）。返回全部通过策略及预定排序中的首个通过者；无通过者时`selected_strategy_id=None`。
+Conditional on independent training and fixed strategies, if calibration and future patients are iid, losses are bounded, and the estimand is fixed, then with probability at least 1−delta over calibration sampling, every returned strategy has future-patient expected FDP≤alpha. A prespecified ranking may choose among them. This is not an FDP cap for every patient, a spotwise interval, or a guarantee under arbitrary source shift or conditional distributions. Within-patient spots may depend on one another because the full patient loss is the calibration unit. See [LTT](https://arxiv.org/html/2110.01052v5).
 
-条件于独立训练及固定策略家族，若校准与新患者iid、损失有界且对象固定，则校准抽样以至少`1-delta`的概率使**全部返回策略的新患者期望FDP≤alpha**。允许在这个集合中按预定顺序选择；它不是每位患者FDP上界、spot区间覆盖或任意来源/条件分布迁移保证。患者内spots可相关，因为整患者损失才是独立校准单位。[LTT原文](https://arxiv.org/html/2110.01052v5)
+The three Boolean inputs assert assumptions but cannot establish iid sampling or independent fitting. Source, role, and data-use audits must support them. Changing the target distribution or reconstructing strategies adaptively with calibration labels invalidates a direct appeal to this guarantee.
 
-三个布尔声明仅表达所需假设，不能证明iid或独立拟合；须由来源、角色和实际数据使用审计支持。若目标患者分布改变或策略利用校准标签自适应重构，本保证不能直接引用。
+If no strategy passes, analytical reject-all has FDP 0 and utility 0; it is not a calibrated discovery. Even a fixed reject-all column with all observed losses zero remains subject to the complete family test. In the artificial K=8, alpha=.1, delta=.05, M=1, all-zero case, p≈.852 and the conservative test cannot certify. That is a limitation of this implementation, not a universal patient-count lower bound.
 
-无通过策略时可分析性全拒绝，FDP及效用均为0，不称为校准发现。即使固定全拒绝列的经验损失全0，代码也按完整家族测试，不把有限样本零损失自动当保证。人工K=8、alpha=.1、delta=.05、M=1及全0损失给p≈.852，不能认证；这是当前保守构造的界限，不是其他方法都需要更多患者的证明。
+This is a transparent project implementation of the Hoeffding–Bonferroni direct baseline, not a reproduction of a tighter LTT HB implementation or its published results. HCP, SCIP, and 2026 nonmonotone CRC were not implemented. A weak outcome from this conservative baseline cannot establish that a novel N3 mechanism is needed. See the [N3 transfer and assumptions table](../literature/theory_n3_b04.md).
 
-此代码为自行透明实现的Hoeffding–Bonferroni直接基线，未复现LTT更紧的HB实现/论文结果；HCP、SCIP及2026非单调CRC尚未实现。不能以该保守基线缺乏非空输出证明N3新机制必要性。[N3迁移与条件表](../literature/theory_n3_b04.md)
+## Comparator and failure ledger
 
-## 5. 比较、失败标准及未完成边界
-
-|对象|本轮可执行直接基线|还须公平比较/当前未实现|停止或收缩条件|
+| Object | Executable direct baselines at B05 | Fair comparators still needed | Stop or narrow when |
 |---|---|---|---|
-|N1局部关系|等患者ridge、within、均值anchor、显式context设计、固定条件矩二次目标|within-between、正则匹配DRO、PCC及HistoGPA/CPNN/SEAL，按合法资源及信息预算分层|强表示/简单context已解释收益，或仅水平变好而局部对象未改善；停止相应新机制主张|
-|N3空间报告|固定比较/粗化/阈值拒绝、面积上限、Hoeffding–Bonferroni LTT|相同支持尺度的固定粗区、较紧原生风险控制、适用HCP/SCIP及后续任务机制|同风险/信息/搜索机会/尺度下简单法足够，或只能全拒绝且无用途；停止复杂报告层扩展|
+| N1 local relations | Patient-balanced ridge, within, mean anchor, explicit context design, fixed conditional-moment quadratic objective. | Within-between, appropriately matched DRO, PCC, and HistoGPA/CPNN/SEAL where resources and information permit. | Strong representation or simple context explains the gain, or only level improves; withdraw the corresponding new-mechanism claim. |
+| N3 spatial reporting | Fixed comparisons, coarsening, threshold rejection, area ceiling, Hoeffding–Bonferroni LTT. | Same-scale fixed coarse regions, sharper native risk control, suitable HCP/SCIP, and later task-specific mechanisms. | Simpler reporting suffices at matched risk, information, search, and scale, or only reject-all has utility zero; stop expanding the complex reporting layer. |
 
-粗化改变目标区域及其真值，须与从起点就用同粗尺度的基线配平；不能把父区域结论填充为子区域正确，不能仅凭相同最大面积宣称分辨率已配平。逐尺度保留风险、效用及稀有区域失败，不合成任意总分。
+Coarsening changes both the target region and its measured truth and must be matched to a baseline that starts at the same coarse scale. Parent success cannot be filled into children, and matching maximum area alone does not match resolution. Keep risk, utility, and rare-region failure by scale instead of inventing one overall score.
 
-计算验收仅支持输入边界、既有代数与实现一致：N1 pair恒等式/anchor盲点/增广目标/方向检查；N3严格效应门槛/并集面积/层级非重复/非单调FDP/策略多重性；共用声明来源与角色约束。真实患者的缺陷、方法收益、稳定性、可用报告、预训练污染敏感性及独立确认仍未运行。后续真实实验由预注册协议规定队列、拟合预算、参数机会、否证和停止标准。
+Computational acceptance established input boundaries, known algebra, and implementation consistency only: N1 pair identities, anchor blind spot, augmented objective, and orientation; N3 strict effect threshold, union area, nested nonduplication, nonmonotone FDP, and strategy multiplicity; and shared declaration/role checks. Real-patient defects, gains, stability, useful reports, pretraining contamination sensitivity, and independent confirmation had not been run. A later real protocol must prespecify cohort, fitting budget, opportunities, falsification, and stop criteria.

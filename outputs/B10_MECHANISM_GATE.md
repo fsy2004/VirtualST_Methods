@@ -1,51 +1,49 @@
-# B10 一维共同成本前沿：独立机制审查
+# B10 scalar joint-cost frontier: independent mechanism review
 
-2026-09-23，D032。复用本上下文已完整读取的原始研究要求，恢复当前AGENTS/PLAN/STATE。仅写本文件；无实验、网络、源码修改或服务器操作。以下证明针对冻结有限有理输入，不证明真实误差几何、患者交换性或研究效用。
+> Historical English reconstruction of the 2026-09-23 D032 review. It reused the original mandate read in context and recovered AGENTS/PLAN/STATE. The reviewer wrote this assessment only: no experiment, network, source edit, or server operation. Proofs apply to frozen finite rational input, not a verified real error geometry, exchangeable patients, or useful science.
 
-**结论：限定结构中的精确J/T路线成立；定位为现有分区优化思想的任务特化。** 本批结果可支持修复B09两个计算紧度缺口，尚不足以晋级实质方法主张。N3及原研究目标保持，不以扩大这一计算特例代替真实缺陷和竞争优势证据。
+Verdict: exact J/T computation works in a sharply restricted structure. The route was a task-specific use of known partition optimization ideas. It could repair two B09 computational tightness gaps but did not yet justify a substantive new-method claim. N3 and the original research goal stayed; the special case could not replace real defect or strong-competitor evidence.
 
-## 1. 消元与完整覆盖
+## 1. Exact elimination and full coverage
 
-须有正交代价坐标`xi=(h,v_1,…,v_M)`、`||xi||²=h²+Σv_i²`，原失败约束恰为`g_i h+ell_i v_i≥m_i`，h为标量、ell_i为非零有理数。对非空报告S，n=|S|、正等权、0≤eta<1，令`k=floor(eta*n)+1`。
+Require orthogonal cost coordinates ξ=(h,v_1,…,v_M) with ||ξ||²=h²+Σv_i². Each original error constraint must be exactly g_i h+ell_i v_i≥m_i, with scalar h and nonzero rational ell_i. For a nonempty report S of n equal positive weights and 0≤η<1, let k=floor(ηn)+1.
 
-固定h时，使i错误的最小局部代价为`c_i(h)=(m_i−g_i h)_+²/ell_i²`；相应扰动为`v_i=(m_i−g_i h)_+/ell_i`。ell的符号只能在代价中平方消去，恢复witness时必须保留。未选局部块置零。各代价非负，因此允许至少k错与选择恰k条具有相同最小代价：
+At fixed h, the least local cost to make i wrong is c_i(h)=(m_i−g_i h)_+²/ell_i², achieved by v_i=(m_i−g_i h)_+/ell_i. ell_i's sign vanishes in cost but must be restored in the witness. Set unused local blocks to zero. Costs are nonnegative, so minimizing over at least k wrong constraints is equivalent to choosing exactly the k cheapest:
+J_η(S)=min_h[h²+Σ_{j=1}^k c_(j)(h)].
+Finite minimization over error subsets commutes with minimization over h. The resulting perturbation may make extra queries wrong; the estimand requires at least k, so this is permitted.
 
-`J_eta(S)=min_h [h² + Σ_{j=1}^k c_(j)(h)]`。
+Let r_i=(m_i−g_i h)/|ell_i|. Partition the entire real line by every hinge root m_i−g_i h=0 and pair crossing r_i=±r_j, deduplicate roots, and retain both unbounded tails. A crossing of two positive costs only needs r_i=r_j; the negative crossing is a safe redundant partition. Two zero costs or identical curves use fixed index tie-breaking. Parallel nonintersecting equations have no root; identical equations do not create infinitely many boundaries. Every isolated boundary is rational.
 
-这里先对有限错误子集取min，再对h取min可以交换。构造出的扰动可能让额外query也错，不破坏“至少k错”语义。
+Within an open interval, the k cheapest costs and their positive active set A are fixed. The objective is Q(h)=a h²−2b h+c, with a=1+Σ_A g_i²/ell_i²>0, b=Σ_A m_i g_i/ell_i², c=Σ_A m_i²/ell_i². Clamp rational vertex b/a to the interval closure and evaluate. Squared hinges vanish continuously at hinge roots, and tied sorted costs agree at crossings; adjacent interval closures cover every boundary optimum. The h² term ensures a global minimizer. Float roots, tolerances, and epsilons are unnecessary.
 
-定义`r_i=(m_i−g_i h)/|ell_i|`。把全部hinge `m_i−g_i h=0`及pair交点`r_i=±r_j`纳入分界，去重后覆盖整条实轴，包括两个无界尾区间。双正cost交叉仅需r_i=r_j，负号交点是安全冗余；双零和恒同曲线按固定索引解tie即可。平行不相交方程没有根，恒等方程不能产生无限个分界。所有孤立根均为有理数。
+At the best h, reselect the k cheapest on original costs, reconstruct the signed witness, and check original B/m constraints and norm exactly. A feasible witness alone proves an upper bound. Complete partition coverage plus minimization in every interval gives the lower bound. Timeout or an omitted interval forbids using the current best attack as exact J to publish.
 
-每个开区间中，k条最低cost及其正活动集A固定，目标为`Q(h)=a h²−2b h+c`，其中`a=1+Σ_A g_i²/ell_i²>0`、`b=Σ_A m_i g_i/ell_i²`、`c=Σ_A m_i²/ell_i²`。将有理顶点b/a夹到该区间的闭包，计算最小值。hinge处平方项连续归零、排序交点处并列值相等，因此相邻区间的闭包包含全部边界最优解；h²保证全局最小值存在。无需浮点根、容差或epsilon。
+## 2. Edge cases and calibration target
 
-最后在候选最优h重新按原cost选择k条，恢复带符号witness，并对原B/m逐约束与范数作精确核验。witness仅证明上界；全分区覆盖及区间最小化才共同证明下界。超时或漏区间不能把当前最好攻击当作精确J用于发布。
+Negative or zero margins, g_i=0, negative ell_i, identically zero costs, and an optimum exactly at a hinge or ordering crossing are allowed. If at least k margins are nonpositive, J may be 0. Release still requires J>q strictly; equality refuses. Handle empty report outside the bad-report max, and q=∞ forbids nonempty release. ell_i=0, unequal weights, and cross-local terms cannot enter this interface through epsilon or dropping terms. Every error subset is reachable because each query has its own nonzero ell_i, so B09's purely antipodal unattainable geometry is outside the special case.
 
-## 2. 边界与校准
+The exact calibration object remains T_F=max{J_η(S):S∈F and measured error proportion>η}, taking 0 for no bad report. An observed error mask only selects reports to include in the max. Each J minimizes across all queries of its report, not merely those actually observed wrong. Family, η, geometry generator, and patient boundaries stay frozen. Exact T creates no independent patients and changes no split-calibration assumptions.
 
-负/零margin、g_i=0、负ell、恒零cost及最优点恰在hinge/排序交点均允许。至少k个margin非正时J可为0。发布仍须严格J>q，等号拒绝；空报告单独处理，不参与坏报告max；q=∞不发布非空报告。ell=0、非等权、交叉局部项不能通过加epsilon或删项进入此接口。非零独占ell使所有失败子集可达，B09纯antipodal的不可达几何不在本特例内。
+Preserve two B09 counterexamples: diag(2,1,1,1,1,1) at η=1/3 has J=9/4 while V1/V2 abstain; one I_6 report with all six measured wrong has T=3 while the old union-leaf upper bound is 6. The first probes directional unequal cost; the second probes whether calibration computes J rather than measured-wrong-union I.
 
-校准精确对象仍为`T_F=max{J_eta(S):S∈F且实测错误比例>eta}`，无坏报告取0。error mask只选择哪些报告进入max；每个J必须对该报告的**全部query**取k个最低攻击代价，不能限制为实测错误子集。报告族、eta、几何生成规则及患者边界保持冻结。求出精确T不增加独立患者数，也不改变split校准的统计条件。
+## 3. Correlated-local-residual counterexample that must be rejected
 
-B09固定反证保留：diag(2,1,1,1,1,1)在eta=1/3时J=9/4，旧V1/V2仍弃权；I6全部六条实测错的单报告T=3，旧union叶上界6。前者检验不同方向成本，后者检验校准究竟求J还是实际错误并集cost。
+Take B=[[0,1,0],[0,3/5,4/5]], m=(1,1), η=1/2. True simultaneous attack cost J=5/4: witness (h,v_1,v_2)=(0,1,1/2) satisfies constraints, while weak-dual λ=(5/8,5/8) reaches the same lower bound. Replacing the rows by independent unit local blocks solely because each row has local norm 1 would yield false J=2. At q=3/2 this would falsely publish.
 
-## 3. 必须拒绝的相关局部残差
+The original matrix test is therefore a mathematical requirement. Disjoint tissue regions do not entail separable error cost. A different orthogonal coordinate system is allowed only if it verifies the same Gram geometry; fitting an approximate decomposition does not certify the original system. This was an analytic construction, not a run by this reviewer.
 
-取`B=[[0,1,0],[0,3/5,4/5]]`、m=(1,1)、eta=1/2。真实两条共同攻击J=5/4：witness `(h,v1,v2)=(0,1,1/2)`可行；弱对偶乘子 `(5/8,5/8)`给同值下界。若仅保留每行局部范数1而强行替换为独立单位局部块，会误得J=2。q=3/2时该替换产生虚假发布。
+## 4. Complexity and novelty limits
 
-因此原矩阵结构检查是数学条件。区域不重叠不推出误差代价可分。允许另一正交坐标表示时也须核同一个Gram几何，不能只拟合一个近似分解便宣称原几何证书。上述反例先为解析构造；本代理未运行实验。
+One report has O(n²) boundaries. Naively sorting again in each interval takes O(n³ log n) rational arithmetic operations, plus denominator and bit-length growth. It is neither linear nor free. Boundaries from all M queries might be reused, but each report remains to solve and explicit F enumeration for T remains. Nothing here solves an implicit whole-slide operation family.
 
-## 4. 复杂度与贡献边界
+For shared dimension r>1, the partition uses hyperplanes and a constrained convex quadratic within cells; one cannot independently clamp each coordinate. Naive cells may scale O(M^(2r)) for fixed r, losing tractability as r grows. For unequal weights, selecting errors at fixed h becomes an integer cover/knapsack at a strict weight threshold; choosing k smallest or cost/weight order is insufficient. If queries share local blocks, per-query costs cannot simply be summed. None of these extensions was implemented.
 
-单报告有O(n²)分界；每区间重新排序的直接实现需要O(n³ log n)次有理算术操作，另计分母/位长增长，不能称线性或免费。全局M-query分界可共享，但仍需处理各报告；显式F的T枚举成本未消失，更不等于解决隐式全片操作族。
+Conditional elimination, k-smallest squared loss, and partition solving are standard. The lead compared Meng et al. [arXiv:2604.11584v1 §§1/2.2](https://arxiv.org/html/2604.11584v1) on LTS and low-dimensional hyperplane arrangements, reading partial v1 text and v2 abstract; full v2 differences were not audited. This reviewer used the local literature/n3_b10_transfer.md record and did not reopen the web. Withdrawn 2203.10387 was not an algorithm or theorem authority. Combining one-sided cost, ridge, and patient-risk use does not automatically establish originality.
 
-共享维数r>1时是超平面分区内的受约束凸二次问题，不能逐坐标夹顶点；朴素分区数量对固定r可达O(M^(2r))，r增长即失去可扩展性。不等权时固定h的选择是严格权重门槛下的整数cover/knapsack，单纯取k小或cost/weight排序均不足。多个query共享局部块时，逐query代价相加不成立。本批不将这些扩展列为已实现能力。
+## 5. Verdict and next single gate
 
-条件消元、k小平方损失与分区求解均属标准思想。主代理核查的近邻为Meng等[arXiv:2604.11584v1 §1/2.2](https://arxiv.org/html/2604.11584v1)：LTS与低维hyperplane arrangement。实际阅读为v1局部正文及v2摘要，v2正文差异未核；本代理依据本地`literature/n3_b10_transfer.md`复核其证据边界，未重读网页。已撤稿2203.10387不作为算法/定理依据。单侧代价、ridge和患者风险用途的组合不能自动构成原创性。
+The reviewer read experiments/B10_scalar_frontier/run01.json. Four fixed examples agreed with independent exact-oracle J values 9/4, 3, 3/4, and 2/3; a calibration leaf recovered T=3. Both methods released 52/99 reports, and candidate query time was about 0.355 s against 0.148 s; the candidate was slower on that fixture. One artificial timing says little generally. No matched mature-baseline comparison at 16 or 24 queries existed; interface caps were not advantage evidence.
 
-## 5. 本批裁定与唯一下一门槛
+A direct comparator under the same geometry must receive the same cache, factorization, warm start, exact certificates, and input structure. Separate geometry, score, and solver axes. This batch supported an exact computational repair under strict conditions, no patient reliability or biological benefit.
 
-已读`experiments/B10_scalar_frontier/run01.json`：四个固定例与精确oracle的J分别为9/4、3、3/4、2/3，校准叶T恢复3；99报告双方同52/99，查询时间约0.355秒对0.148秒，本候选在该例更慢。单次人工计时不说明一般性能；n=16/24未做同规模成熟基线，接口上限不构成候选优势证据。
-
-同几何比较须继续允许直接方法相同的缓存、factorization、warm start、精确证书与输入结构；再区分geometry、score、solver三条贡献轴。当前仅支持严格特例的精确计算修复，无患者可靠性或生物收益证据。
-
-下一步先闭合一个真实开发输入包的合法强预测器、患者/物理支持及冻结区域程序查询，检查少共享耦合结构是否真实存在、保留交叉残差后是否仍有可用紧度；同时记录直接操作校准是否已足够。没有这一证据，不继续增加共享维度、更多前沿版本或为特例租GPU。若已有合法表示，可先做本机经验缺陷诊断；若提取全片表示确需服务器，先提交具体输入/计算/预算再请求用户开机。后续真实患者效用与公平竞争证据才决定其是否满足原始研究目标。
+The next gate was a real development input package with lawful strong predictor, patient and physical-support identity, and frozen regional-program queries. Check whether a few shared couplings occur after compiling the complete error geometry and retaining cross-residuals; assess whether useful tightness remains. Record whether direct operation calibration suffices. Without that, do not increase shared dimension, add frontier versions, or rent GPU for a special case. A lawful existing representation could support local empirical diagnosis; a true whole-slide feature job would need concrete inputs, compute, and budget before a user server-start request. Only later real utility and fair comparison could decide whether the original method objective was met.

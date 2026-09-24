@@ -1,48 +1,46 @@
-# B05：N1/N3最小原型与真实否证入口
+# B05: minimal N1/N3 prototypes and the real-data falsification gate
 
-2026-09-19，D018/D019。**本轮完成了阶段4的直接基线与计算行为层；没有真实模型训练、科学性能或创新成立结论。** 用户选定的N1/N3继续，旧A1–A3实现冻结，未增加第三路线。
+> Historical English reconstruction of the 2026-09-19 D018/D019 result. The rewrite did not rerun tests or models.
 
-## 改变研究判断的结果
+Stage 4 gained direct baselines and computational behavior checks, not real-model training, scientific performance, or proof of novelty. User-selected N1/N3 continued, A1–A3 stayed frozen, and no third route was added.
 
-N1固定条件残差矩惩罚可精确写成增广二次最小二乘，代码与矩阵计算一致。因此停止“该固定矩罚项就是新算法”的具体主张，保留患者迁移下局部关系失真的问题。人工平衡斜率例中，within/均值anchor不能恢复两种相反关系，简单可观察context交互已经足够；这个例子不能支持复杂机制必要性。下一步必须在真实数据和强表示下找出简单context仍解释不了的、可修改的错误。
+## Findings that changed the method choice
 
-N3落实为整患者区域效应报告：方向正确但未超过tau也算错误；父子区域不得同时计数；共享参照按面积并集计；粗化后重新计算目标和真值。固定贪心、阈值拒绝及Hoeffding–Bonferroni LTT都是直接基线。该LTT控制固定策略的新iid患者期望损失，不能写成每患者保证或任意shift保证。
+With pairs, conditions, and support fixed, N1's conditional residual-moment penalty is exactly augmented quadratic least squares, and code matched matrix calculation. The concrete claim that this fixed penalty alone was a new algorithm was stopped, while the patient-transfer local-relation question remained. In an artificial balanced-slope example, within and mean anchor could not recover opposing relations, but a simple observable context interaction did; that example cannot establish the need for a complex mechanism. Real data and strong representations would need to reveal a repairable error left by simple context.
 
-人工例显示，阈值从0升至0.8时FDP可从0.5升至1；粗化可以使FDP下降，但对象和空间尺度同时变了。这些是计算反例，不是患者实证。K=8全零损失仍不能被当前保守Hoeffding构造认证，也不证明所有方法在8患者都无效。较紧LTT/HCP/SCIP/2026非单调方法仍需适用性和直接对照，不以弱界制造新颖性。
+N3 became a whole-patient regional effect report: a directionally correct claim below tau is wrong; parent and child regions cannot count simultaneously; a shared reference is counted once in union area; and coarsening recomputes both estimand and measured truth. Fixed greedy reporting, threshold rejection, and Hoeffding–Bonferroni LTT were direct controls. This LTT concerns expected loss for a new iid patient under fixed strategies, not every-patient or arbitrary-shift protection.
 
-## 交付与复核
+Artificial examples showed FDP rising from 0.5 to 1 as a rejection threshold rose from 0 to 0.8. Coarsening reduced FDP in another artificial example while changing target and scale. These were counterexamples, not patient results. Eight artificial all-zero-loss calibration groups were insufficient for this conservative Hoeffding construction, not evidence that all methods fail with eight patients. Sharper LTT/HCP/SCIP and 2026 nonmonotone methods required applicability review and direct comparison; a loose baseline could not manufacture novelty.
 
-- `protocols/method_spec_v0.1.md`：精确数学对象、API、信息流和假设。
-- `src/method_contract.py`：声明来源/角色/依赖图、实际行来源绑定、推理字段检查。
-- `src/n1_relations.py`：等患者ridge、within、均值anchor、条件关系矩及二次基线。
-- `src/n3_reporting.py`：区域效应报告、并集效用、患者LTT。
-- `experiments/B05_behavior/`：固定人工配置、两次行为输出、测试日志/核验；第二次因独立审查后的契约修复而重跑，未按结果调参。首轮contract源码小快照与首轮hash同时保留。
-- `protocols/n1_n3_pilot.md`：真实否证草案与尚未通过的进入条件。
-- `manifests/resources_b05.json`及`literature/resources_b05.md`：数据、编码器来源/版本/大小/许可及缺项。
+## Delivered artifacts and verification
 
-完整67项测试通过：既有19项、新来源契约18项、N1 13项、N3 17项。独立只读审查实际构造出两项契约错误：NA/N/A/UNK/?患者占位符可进入；同一源切片能改record_id重复拟合。新增回归先出现5个子测试失败，修复后全套通过。重复输出被拒绝且既有结果hash不变。测试支持实现和声明一致性，不能证明声明本身真实或完成科学验证。
+- protocols/method_spec_v0.1.md gave estimands, APIs, information flow, and assumptions.
+- src/method_contract.py checked declared source/roles/dependency graph, fitted-row binding, and inference fields.
+- src/n1_relations.py implemented patient-balanced ridge, within, mean anchor, conditional relation moments, and quadratic control.
+- src/n3_reporting.py implemented regional effects, union utility, and patient LTT.
+- experiments/B05_behavior/ retained fixed artificial configuration, two behavior results, test log, and verification. The second run was needed for contract repairs after independent review, not chosen by outcome; first-run contract source snapshot and hash remained.
+- protocols/n1_n3_pilot.md documented the real-data draft and unmet entry conditions.
+- manifests/resources_b05.json and literature/resources_b05.md documented resource source, version, size, license, and missing fields.
 
-重放（现有Python+NumPy；未安装依赖）：
+All 67 tests passed: 19 existing, 18 new provenance-contract, 13 N1, and 17 N3. Independent read-only review constructed two actual contract failures: common NA/N/A/UNK/? patient placeholders could pass, and one source section could be duplicated under a new record_id. Five regression subtests first failed, repairs followed, and the suite passed. Duplicate outputs were rejected with earlier hashes unchanged. Tests establish code/declaration consistency, not whether declarations describe true sources or scientific validation.
 
-```powershell
-Set-Location 'C:\Users\fsy\Desktop\VirtualST_Methods'
-python -m unittest discover -s tests -v
-python src/run_b05_behavior.py --config experiments/B05_behavior/config.json --output work/b05_behavior_replay.json
-python src/verify_project.py
-```
+Recorded replay with existing Python and NumPy, without installation:
 
-输出路径已有文件时拒绝覆盖，另用新路径；时间戳和执行时间可不同，固定数学结果应相同。行为运行代码/配置有SHA256，当前字节由Git属性保留。数据和文献缓存不随Git分发。
+    Set-Location 'C:\Users\fsy\Desktop\VirtualST_Methods'
+    python -m unittest discover -s tests -v
+    python src/run_b05_behavior.py --config experiments/B05_behavior/config.json --output work/b05_behavior_replay.json
+    python src/verify_project.py
 
-## 真实实验目前卡在哪里
+Use a new output path when one exists; the runner refuses overwrite. Timestamps and duration may vary, while fixed mathematical results should agree. Code/config SHA-256 values accompany behavior runs, and Git attributes preserve current bytes. Data and paper caches were not distributed through Git.
 
-[ST-Net Mendeley v5](https://data.mendeley.com/datasets/29ntw7sh4r/5)原站23患者重复切片与HEST68片映射一致到标签层面；缺原始metadata.csv逐项对应、文件大小和原始标尺。HER2ST八人两片的成本场景新增162,467,399 bytes，尚未选定/授权取得。
+## Why real testing could not start then
 
-[Phikon固定版本](https://huggingface.co/owkin/phikon/tree/057cc0295895c2df3dd7681a89680da6015cbefe)的一种权重格式为345,579,424 bytes；模型卡与链接许可为Owkin非商业/非营利机构条款，不能继承第三方库的Apache许可。没有下载或接受条款；预训练患者交集未知。SEAL另有基础编码器成本，不能将vision头大小当完整成本。
+[ST-Net Mendeley v5](https://data.mendeley.com/datasets/29ntw7sh4r/5) described 23 patients with repeated sections, mapping at a label level to HEST's 68 sections; original metadata.csv, per-file sizes, and physical scale still needed verification. HER2ST two sections for each of eight patients represented 162,467,399 additional bytes as a cost scenario, not selected or authorized acquisition.
 
-N1同患者其他片可见的B条件明确是诊断信息预算；当前严格独立角色契约不支持它，后续需显式诊断接口，不能伪造新患者ID。N3可用校准患者数不能等于总队列患者数，交叉拟合不同预测器的损失也不能直接塞入本版固定预测器LTT。
+A [fixed Phikon version](https://huggingface.co/owkin/phikon/tree/057cc0295895c2df3dd7681a89680da6015cbefe) offered one 345,579,424-byte weight format. The model card and linked license specified Owkin noncommercial/nonprofit institutional terms, which could not be replaced by a third-party library's Apache license. No weights were fetched and no terms accepted. Patient overlap in pretraining was unknown. SEAL additionally depended on a base encoder; its vision-head size was not total cost.
 
-## 下一批
+N1 regime B, with another section of the same test patient visible, is a declared diagnostic information budget. The strict independent-role contract did not implement it; a separate explicit diagnostic interface was needed, never a fake new patient ID. N3's usable K is not total cohort size; cross-fitted losses from different predictors cannot be fed directly into this version's LTT for one fixed predictor.
 
-B06先闭合ST-Net原始清单、几何和可用表示的具体资源清单，再冻结真实否证的面板/pair/区域/tau/逐fold预算；若首选不可达，比较成本明确的HER2ST备选。元数据工作30分钟、2查询/8读取的上限见PLAN。需要下载/条款/安装时集中提交具体清单，不在授权未明时实施。最终主线仍由用户决定，当前两问题已获深入授权，无需重复选择。
+The next B06 proposal was to close ST-Net original inventory, geometry, and legal representation, then freeze real panel, pairs, regions, tau, and per-fold budget. A costed HER2ST alternative would be examined if preferred source failed. PLAN then set a 30-minute metadata limit with two searches and eight reads. Acquisition, terms, and installation required one concrete list before action. The final paper mainline remained the user's choice, while the two selected questions could continue without another direction decision.
 
-本轮资源检索3关键词+11直接读取=14操作；累计97关键词/363操作，含历史失败访问、元数据与原始组件读取，不是363篇论文或独立检索。研究族仍77个；无新增全文饱和/独立复现声明。官方期刊要求沿用9月18日核验及B04访问限制，本轮未重新宣称实时全量核对。
+Resource search used three keywords and 11 direct reads, 14 operations. Cumulative totals were 97 keyword queries and 363 operations, including failed accesses, metadata, and raw component reads; they were not 363 papers or independent searches. The registry still held 77 families. No literature saturation or independent reproduction was claimed. Official journal guidance was the September 18 check subject to B04 access limits, without a fresh complete audit.

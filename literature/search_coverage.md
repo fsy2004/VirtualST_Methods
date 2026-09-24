@@ -1,101 +1,86 @@
-# 检索覆盖、计数和缺漏
+# Search coverage, counts, and omissions
 
-## B07实施资源增量：2026-09-19
+## B07 implementation-resource increment, 2026-09-19
 
-0关键词+8次官方资源/API读取，累计121关键词/447操作。仅闭合已登记ST-Net原metadata/file-list及Phikon固定许可，不新增论文族；89来源族/93抽取观察和文献未饱和状态保持。6内容成功、1 HTTP404、1 HTTP200内应用400保留；缓存887,040 bytes，逐条实际hash已核并补公共response_sha256字段，不更改查询原文。ST-Net68片/23患者标签与273文件映射完整，不代表患者/组织块独立性已证明；详情见search_b07_resources.jsonl和resources_b07.json。
+Zero keyword queries and eight official-resource/API reads brought the running total to **121 keywords / 447 operations**. They closed the already registered ST-Net original metadata/file list and pinned Phikon license; no paper family was added. The 89 source families / 93 extraction observations and unsaturated-literature status remained. Six reads succeeded with content, one was HTTP 404, and one had HTTP 200 carrying application error 400. Cache totaled 887,040 bytes. Actual per-response hashes were checked and public `response_sha256` fields added without rewriting original queries. The ST-Net mapping of 68 slides and 23 patient labels across 273 files is complete as metadata, not proof of patient/tissue-block independence. See `search_b07_resources.jsonl` and `resources_b07.json`.
 
-## B06_METHOD增量：2026-09-19
+## B06_METHOD increment, 2026-09-19
 
-服务N1/N3机制与2026最邻近竞品，本批24关键词+52直接读取=76操作（预算24/56，未耗尽直接读取额度），累计121关键词/439操作。四份search_b06日志含失败、技术定义和repo元数据，不能当76篇全文。root的4查询仅定位，无新增研究抽取；官方Content Types/Reporting standards成功，aims/submission的3次失败保留。各缓存状态见日志；没有数据库全量命中数。
+Targeted N1/N3 mechanism and 2026-neighbor work used **24 keywords + 52 direct reads = 76 operations** against a 24/56 budget, bringing the running total to 121/439 before B07. Four `search_b06` logs include failures, technical definitions, and repository metadata, not 76 full-text papers. The lead agent's four queries were locating queries and added no study extraction. Official Content Types and Reporting standards succeeded; three aims/submission reads failed and remain logged. Cache states are in the logs; total database hit counts were unavailable.
 
-更新后89登记族/93抽取观察，较B05净增12来源族、13观察，其中11论文族及1 Biased Urn技术vignette来源族，不是12个新虚拟ST算法。STFlow为已有族方法阅读升级；2024层级CP的2026v4与2024 CCLE的2025v2均保留原族年份，GenAR的2025预印本与2026发表按同族处理。50条year=2026只是字段数，不是2026首次公开数；genst时间矛盾保持。994元数据/532组/475题名初筛不变，41组关联到当前登记。
+The updated registry had **89 families / 93 extraction observations**, a net B05 increase of 12 families and 13 observations: 11 paper families plus one Biased Urn technical-vignette family, not 12 new virtual-ST algorithms. STFlow deepened within its old family. A 2024 hierarchical-CP paper's 2026 v4 and a 2024 CCLE paper's 2025 v2 retained family years; GenAR's 2025 preprint/2026 publication were one family. Fifty `year=2026` records were field values, not 50 first-publication-in-2026 studies. GenST date conflict remained. The older 994 observations / 532 metadata groups / 475 title screens were unchanged, with 41 groups linked to current registration.
 
-重点阅读了计数条件模型/PCGrad、joint生成、excursions、2026层级复杂度和functional predict-then-optimize等。未读完gnm完整竞争实现，GenAR2026正式正文访问失败，Morpho-FM/STAG等新文献部分仅定位；主张“无人做过”没有依据。文献库仍未饱和，当前进入具体机制否证，避免以继续搜全领域代替方法工作。
+Read topics included conditional-count models/PCGrad, joint generation, excursions, 2026 hierarchical complexity, and functional predict-then-optimize. The complete `gnm` competitor implementation was unread; GenAR 2026 formal body failed; Morpho-FM/STAG and other recent work were partly discovery only. No “nobody has done this” claim follows. Search remained unsaturated; mechanism falsification became the immediate task rather than searching indefinitely.
 
-累计检索截止：2026-09-19（各批实际日期分别保留）；状态 **initial/open，未达到饱和**。全部计数区分查询记录、元数据观察、标识去重组、研究登记和经全文确认的证据。
+**Cumulative search cutoff:** actual batches through 2026-09-19 retain their own dates. State is **initial/open, unsaturated**. Query records, metadata observations, identifier groups, registered families, and full-text-confirmed evidence are distinct counts.
 
-## 本轮执行范围
+## Initial source coverage
 
-| 来源 | 实际执行与返回 | 不能由此宣称 |
+| Source | Action/response | Unsupported inference |
 |---|---|---|
-| PubMed | 宽查询192 PMID；2026日期查询93 PMID（属于前者）；efetch取得192条元数据。均保留查询、翻译、URL与响应hash | 192项全部相关或均已读全文 |
-| Europe PMC | 宽查询186；对2025基准MED/39934114前向引用接口51条；另取得2篇公开XML供局部审计 | 是PubMed独立的新研究，或前向引用已逐篇核实相关性及版本 |
-| Crossref | 2026相关性排序前100；另一次请求429，后来改query.title取前50。接口total-results分别109765与781475 | 这些大数是命中领域论文数。该接口相关性检索宽泛，未完整翻页 |
-| OpenAlex | 2026检索前100/接口total9451；DOI seed查询429 | 完成全库检索/引文追踪 |
-| arXiv | API返回406；定向网页定位后局部读2026正文及既有方法 | API成功或2026预印本已穷尽 |
-| bioRxiv/medRxiv | 日期端点可用性探测30条/3702（跨学科）；定向网页、DOI、PubMed/Europe PMC进行相关定位；多处全文403 | 30条是主题检索纳入；日期探测等于全文/全年度主题检索 |
-| 期刊原站 | Nature Methods官方要求；Nature Communications等部分正文；部分页需非凭据cookie提示URL重试；多处访问限制 | 目标期刊要求已满足，或所有补充资料已读 |
-| 官方会议库 | NeurIPS、PMLR、CVF、OpenReview部分特定论文定位；ICLR PDF/个别CVF访问受阻 | 已完整检索全部2026 MICCAI/NeurIPS/ICML/ICLR/CVPR会议库 |
-| 官方代码库 | 相关README/许可局部核查 | 软件已安装、代码完整审查或论文结果已复现 |
-| Scopus/Web of Science | 本轮未查询；没有声称订阅/接口可用 | 数据库不可用或已经检索 |
+| PubMed | Broad query 192 PMIDs; 2026-date query 93 PMIDs within the broad set; efetch returned 192 metadata records with queries, translations, URLs, response hashes. | All 192 relevant or full texts read. |
+| Europe PMC | Broad query 186; forward-citation interface for 2025 benchmark `MED/39934114` returned 51; two public XMLs obtained for partial audit. | New studies independent from PubMed or all forward citations verified for relevance/version. |
+| Crossref | Top 100 ranked for 2026 relevance; a second request returned 429, then `query.title` top 50; API `total-results` 109765 and 781475. | Those very broad totals are domain-paper counts or complete pagination. |
+| OpenAlex | Top 100 in 2026 query with API total 9451; DOI-seed query 429. | Complete database search or citation tracing. |
+| arXiv | API returned 406; targeted web locating allowed local 2026 full-text/older-method reading. | Successful API or exhausted 2026 preprints. |
+| bioRxiv/medRxiv | Date-endpoint availability probe: 30 / 3702 cross-disciplinary items; topical leads via web/DOI/PubMed/Europe PMC; multiple full-text 403s. | The 30 are topical included studies, or date probe is year-long topic/full-text screening. |
+| Journal originals | Nature Methods guidance; some Nature Communications and other bodies; some pages needed a noncredential cookie-error URL retry; access barriers remained. | Target-journal requirements met or all supplements read. |
+| Official conference libraries | Selected NeurIPS, PMLR, CVF, OpenReview leads; ICLR PDF and some CVF reads blocked. | Full 2026 MICCAI/NeurIPS/ICML/ICLR/CVPR catalog search. |
+| Official code repositories | Selected README/license reads. | Installed software, complete source review, or reproduced results. |
+| Scopus/Web of Science | Not queried. | Either database unavailable or searched. |
 
-首版55条定向查询（2026组18、奠基组18、期刊组12、主代理7），B02新增11条（会议8、数据3），累计66条。合并工具结果只记录可见数，数据库总数未知；open/find和API读取不计为额外关键词查询。所有日志在 `search_*.jsonl`，B02结束共205条操作记录；B02的operation_id保留，并映射到公共query_id字段供验证。
+The initial round made **55 targeted queries** (2026 group 18, foundation group 18, journal group 12, lead agent 7). B02 added 11 (conference 8, data 3), total 66. Merged tool results record visible results, not unknown per-query/database totals; `open/find` and API reads are not extra keyword queries. Logs are `search_*.jsonl`. B02 ended at 205 operation records. B02 `operation_id` values were retained and mapped to common `query_id` fields for checking.
 
-过滤器审计：期刊组实际使用了缺冒号的 `site.nature.com` 查询，未传工具domains过滤；原日志的filters仅是意图，已补filter_audit，原始查询不重写。主代理ROOT-Q06/07已用正确查询及显式nature.com过滤补查。原文证据回到官方页面核验；此修正不证明期刊覆盖完整。
+**Filter audit:** the journal group actually used `site.nature.com` without a colon and did not pass a tool `domains` filter; old `filters` recorded intent only. `filter_audit` was added without rewriting original queries. Lead-agent ROOT-Q06/07 followed with correct syntax and explicit `nature.com` filtering. Original-source checks support specific claims, not complete journal coverage.
 
-## 计数解释与去重
+## Counts and deduplication
 
-当前机器可核验计数见 `../manifests/literature_build.json`。截至首版：994条接口观察经完全相同标识连接为532个元数据组；去除了462条重复观察，但尚未完成所有预印本/正式版研究族合并。30组仅为bioRxiv可用性探测，不作为主题检索纳入。
+Machine-checkable current build counts at the initial stage are in `../manifests/literature_build.json`. The first 994 API observations were grouped by exactly identical identifiers into 532 metadata groups, removing 462 repeat observations; preprint/formal study-family merging was incomplete. Thirty groups were bioRxiv availability probes, not topical inclusions.
 
-`studies.jsonl` 经B02更新为53个登记条目（首版48+5条会议发现线索），包含原始方法、基准、资源、相邻软件及浅层线索，绝不是53篇全部深读或53个独立算法。18条有正文局部审计，4条有静态实现局部审计，两者重叠。35条year为2026，GenST仍有未来正式日期冲突；Hallinan另属2025首版/2026更新。每条reading_depth/evidence/unknowns决定可支持范围。
+After B02, `studies.jsonl` held 53 registered entries (48 initial plus five conference leads), covering methods, benchmarks, resources, neighboring software, and shallow leads. They were not 53 deeply read independent algorithms. Eighteen had partial body review and four partial static-code review, with overlap. Thirty-five `year=2026` records still included GenST's future-date conflict and Hallinan's 2025 first version/2026 update. Item `reading_depth`, `evidence`, and `unknowns` determine claim scope. Metadata queue and registry link by identifier and cannot be added together. Similar title/name alone did not merge records; `possible_publication_doi` and other uncertain links remained open. Raw extractions preserved every observation and conflicting field.
 
-元数据队列与研究登记通过标识关联，不能相加。相同标题/近似方法名不自动合并；possible_publication_doi等不确定关系不用于去重。原始抽取保存在extractions/，统一注册表保留全部抽取观察和字段分歧，以免覆盖不一致记录。
+One-person title triage covered 475 records with disjoint assignments, saved as `title_screening.jsonl` and `screening_build` manifest. Among 532 groups, 30 were probes and 29 had already linked to targeted registration; the other 473 were screened. Two of the 475 also linked to registration. Thus no unlinked topical discovery record lacked title triage, but formal inclusion was unfinished. The `screening_build` manifest governs category counts: `include_for_fulltext` is not final inclusion; `context_review` is adjacent context/resource; `exclude_out_of_scope` is a reasoned provisional title judgment; `uncertain` remains. Independent review checked identity and obvious consistency of all provisional exclusions, not a complete dual independent screen. Original judgments and review history remain. Eleven no-ID records were bound by title only, without thereby establishing family identity.
 
-已对475个记录完成单人题名初筛（分工无重叠），另存 `title_screening.jsonl` 和screening_build manifest。532组中30为探测、29已关联针对性登记，其余473均初筛；475条中2条同时已关联登记。故当前未关联的主题发现队列没有遗留题名初筛，但正式纳排仍未完成。
+## Open work and sequence at that stage
 
-分类计数以screening_build manifest为准；include_for_fulltext≠正式纳入，context_review为邻近背景/资源，exclude_out_of_scope仅是有理由的暂定题名判断，uncertain保留。独立审查只检查身份及全部暂定排除项的明显一致性，不是双人独立完整纳排。复核后的分类保留原判断历史。所有标识和原题名绑定校验，11条无标识记录只以题名绑定，不因此认定研究族关系。
+1. Move title-triaged leads into abstract/full-text review, first checking UTOPIA conditions, strong comparators, and new benchmarks' split/panel/selection code. Preserve access limits and public API alternatives; 475 title decisions are not inclusion results.
+2. Fill official conference-source queries and September 2026 gaps; forward/backward-trace relevant seeds and verify actual citation/version links for the 51-record snapshot.
+3. Reconcile preprint/formal differences, especially GenST, SpaRED/title change, STimage, and resource versions; DOI-encoded date is not release date.
+4. Map source accession→patient→block→slide, data/weight licenses, and pretraining overlap, starting with small metadata rather than large downloads.
+5. Run dated incremental rounds and record new families, versions, and task categories. New items were still appearing; no consecutive low-increment rounds supported a freeze or priority-absence claim.
 
-## 尚未完成及下一轮顺序
+Previously observed split/preprocessing issues do not automatically establish a mainline. Quantify harm and residual limitation after strongest existing solutions. `candidates.md` retains comparisons; A1–A3 remain frozen.
 
-1. 从已完成的题名初筛转入摘要/全文审查；先核验UTOPIA条件、强对照与新基准的切分/面板/选择代码。保留访问限制和替代公开API层级，不把475条题名判断当作纳入结果。
-2. 补会议库来源查询与2026九月缺漏；完成高相关seed前后向追踪，对51条引文检查真实引用关系与可用版本。
-3. 明确预印本—正式版关系和差异，尤其GenST、SpaRED/正式题名变化、STimage和资源版本。DOI日期不是公开日期。
-4. 核对源accession—患者—组织块—切片映射、数据/权重许可及预训练污染说明；先小元数据，不大下载。
-5. 开展有日期的后续增量轮，记录新研究族/版本/任务类别。当前持续发现新增，没有连续两轮低增量证据，不冻结，不宣称“无人做过”。
+## B02 increment and remaining coverage
 
-此前发现的切分/预处理问题并不自动建立新的研究主线；先量化其后果和最强已有解法的剩余限制。候选比较仍见 candidates.md，A1–A3冻结。
+B02 was a second, discriminatory batch on the same day, not another complete search round. Of five registry suggestions, four CVPR titles were absent from current registration/exact-title queue and one CVPRW title was already `META0357/0360`, with lineage pending. No new task category or conference-method full-text audit was confirmed; entries were metadata/`discovery_only`. A small visible increment cannot imply saturation. CVF direct reads gave 403; ICML was a JavaScript shell; MICCAI limited; OpenReview verification/API 403; NeurIPS dates timed out. Europe PMC provided UTOPIA body, correcting an initial original-site access limit, though supplements/theory references remained unread. GenST was visible before cutoff but listed a future 27 Sep publication date. The 51 forward-citation links had not yet been itemized and verified in B02.
 
-## B02的差量与剩余覆盖缺口
+## B03 increment (2026-09-18 snapshot)
 
-B02为同日第二执行批，针对已有未知做判别性审计；不是独立完整检索轮。新增5个登记建议中，4个CVPR题名未在现有登记/精确题名队列中发现，1个CVPRW题名已在META0357/0360出现，版本关系待核。没有确认新增任务类别，也没有新增全文审计的会议方法；各条均标metadata/discovery_only。故不能以“新增少”支持饱和。
+Eight keyword queries and 53 direct reads, including three registered B1-component acquisitions by the lead agent, totaled 61 operations and brought cumulative totals to **74 keywords / 266 operations**. Logs preserve original fields and unified cache/hash aliases. Failures or restricted responses are not counted as text read. Eight manual registrations came from existing queues; five conference records advanced to partial author full text. Registry: 61 entries, 29 partial bodies and five partial static-code reviews (overlap); 41 `year=2026` records with date/version limits. The 994 observations/532 groups/475 title triages were unchanged; 39 groups then linked to registration (plus 30 probes), with all 463 unlinked discovery groups title-routed. Twelve title-screened records overlapped registration and cannot be added.
 
-CVF直读403，ICML页面JS壳、MICCAI页面受限、OpenReview验证页/API403、NeurIPS日期页超时，均记录了实际访问结果。UTOPIA正文经Europe PMC取得，纠正了首版原站失败造成的读取限制；仍未取得全部补充/理论引用。GenST页面截止日前可读，但列出的9月27日出版日期仍在未来。51条前向引用的逐篇关系/版本核验本批未推进，不得标作完成。
+The 51 saved forward records were screened item by item: one seed itself; 50 nonseed; three verified version pairs yielded 47 provisional groups; seven original-version citation relations and one separate later-version relation confirmed; 43 nonseed original-version links still open. Seven matches to the older registry used the `f0619d5` snapshot, not the later unified count. Zero new titles from rereading an old list is not incremental search saturation. CVF restrictions were not bypassed; five conference leads advanced through author arXiv. SpatialEx remained abstract/reference preview, EPS body blocked, and proceedings differences, code, complete citation tracing, and September gaps remained. One exact HER2ST–HEST crosswalk did not establish all resources independent. Continue bounded deep reading and real development preparation, not infer journal fit or mainline success from counts.
 
+## Earlier 2026-09-19 direction-decision increment (historical)
 
-## B03差量（2026-09-18快照）
+Two keywords and four original-site reads raised totals to **76/272**; `search_direction_20260919.jsonl` and `direction_refresh_20260919.md` give read/unread details. Two merged queries showed 27 URLs without database total or full per-query rank, not 27 new papers. Body responses were not cached separately, so no cache hash exists. HistoGPA was an existing record recheck; SEAL returned only metadata, no body. Dey et al. ISBI 2026 was one new abstract-level registration: 62 records, 42 `year=2026`; partial bodies 29/static code five unchanged. Version lineages incomplete; older 994/532/475 counts unchanged. Registration-build cutoff advanced to 2026-09-19 while title-triage history stayed 2026-09-18. At that snapshot, user selection of a defect was next; D016 later completed it. Search should target gaps that could change that choice, not postpone decision material until all literature is collected.
 
-本批8关键词查询、53直接读取（其中3次为注册B1数据组件获取），共61操作；累计74关键词、266操作。日志均保留原字段并补统一cache/hash别名，失败和访问受限不算读到原文。8个人工登记来自既有队列、5个既有会议条目升局部全文；统一登记61，29局部全文/5局部静态实现（重叠），41条year=2026仍含日期/版本限制。原994观察/532组/475题名初筛不变，关联登记增至39组（另30探测，463未关联发现组都有题名分流）；12条初筛已与登记重叠，不能相加。
+## B04 theory-transfer increment, 2026-09-19
 
-51条原前向快照现已逐项筛查；seed自身1、非seed50、仅3组已核版本后47暂定族；7个原版本引用确认+1个后续版本另确认，仍有43个非seed原版关系待核。筛查当时7条匹配旧登记是f0619d5快照，不是更新后统一表计数。零新题名来自旧列表重读，不是增量检索饱和。
+After user selection of N1/N3, **18 keywords + 59 original-site/source/API reads = 77 operations**, cumulative **94/349**. Reads included HEAD/GET, failures, and partial windows, not 59 full texts. Search provided no total hits. Four `search_b04` logs specify type, URL/query, cache status. The lead agent again used literal `site.nature.com` without a colon for an official query; it had no effective domain filter and was not rewritten, and direct official aims access failed.
 
-CVF未绕过访问限制，5条会议借作者arXiv推进；SPATIALEX仅摘要/参考预览、EPS正文受阻，会议终版、代码、完整前后向与9月缺漏仍在。来源去重完成HER2ST–HEST一个具体crosswalk，不能推广全部资源无重叠。继续有界深入与真实开发准备，不从新增数量推期刊匹配或主线胜出。
+Fifteen families entered registration: 14 theory sources and one earlier SEAL title upgraded, not 15 virtual-ST algorithms. Registry became **77 families / 80 observations**, with 46 `year=2026`, 44 partial bodies and five partial code reads (overlap); 994/532/475 stayed fixed, 40 groups linked. CPNN, ISBI, and HistoGPA updates stayed within exact-identifier families. Conflicting fields remain in extraction observations. Rendered date differences did not create new papers. Stage-1 search remained unsaturated; theory counts are about selected questions, not field saturation. Conference, September, version, supplement, and citation gaps persisted; mechanism-specific work should proceed rather than endless generic search.
 
-## 2026-09-19早前方向决策增量（历史快照）
+## B08 innovation-mainline deep-review increment, 2026-09-19
 
-实际2关键词查询+4主站读取，累计76关键词、272操作；结构日志search_direction_20260919.jsonl，完整阅读范围/未读项见direction_refresh_20260919.md。两查询合并返回27展示URL，没有数据库总命中数或每查询完整排名；不将其计作新增论文数。本次正文响应未另存缓存，不能声称缓存hash可复验。
+B06/B07 complete operations are in their search/audit logs; B07 ended at **121/447**. B08 added **20 keywords + 59 direct reads** (including failures, HEAD, small metadata) = 79, cumulative **141/526**. Database total hits unavailable, and a direct read is not a full-text paper. Four `search_b08` logs and `innovation_*_b08` record versions, failures, and reading depth separately.
 
-HistoGPA是既有条目回核；SEAL主站只见元信息未完成正文阅读。新增Dey等ISBI2026一个摘要级登记，当前62条、42条year=2026，局部正文29/静态实现5计数未增加。版本谱系仍可能不全；994原接口观察/532组/475题名初筛未改变。新跨样本线索仍有未读，不能宣称饱和或无人解决。登记构建的cutoff显式推进到2026-09-19，历史题名筛查日期保留2026-09-18。
+Registry advanced from 89 families/93 observations to **103 families/111 observations**: 18 new extraction observations, net 14 families, including theory/technical documents and adjacent tasks rather than 14 new virtual-ST methods. Program-space Diffusion, STimage, and STFlow deepened within existing families; S2 formal/preprint observations merged as one DOI lineage. S2 formal year was 2025 and TISSUE formal year 2024, not first 2026 discoveries. Fifty-eight `year=2026` values are not 58 first-public-in-2026 papers, and GenST timing conflict remained. Old 994/532/475 counts unchanged; 42 metadata groups linked to manual registration.
 
-该快照当时的下一步是用户确定缺陷深入方向（已在D016完成）；检索围绕会改变该取舍的具体缺口继续，不以补齐全部文献延后提交方向材料。
+Gaps partly addressed were TISSUE, S2-omics, SpatialFinder, and 2025/2026 decision theory, gradient protection, and program-space prediction neighbors. TISSUE formal-body differences, S2 2026 change record, GenAR conference/journal final, STevs body, and some new methods' source/patient maps remained open. Local analytic concerns about theory papers do not constitute independent whole-paper re-review. Search was still unsaturated. Further reading should answer gaps that materially affect N1/N3 mechanisms or evidence requirements, rather than delay algorithms and real falsification for a claim of completeness.
 
-## B04理论迁移增量（2026-09-19当前）
+The priority-question increment on 2026-09-19 used **2 keywords + 3 direct page/window requests = 5**, cumulative **143/531**. HistoGPA Method/evaluation was reread; STimage page locating succeeded but a targeted window failed through IDP, leaving the B08 formal-XML depth unchanged. No families or observations were added: 103/111. Snippets supplied no new mechanism conclusion or saturation. See `search_priority_20260919.jsonl` and `outputs/N1_N3_PRIORITY.md`.
 
-用户已选N1/N3，不再等待方向决定。实际18关键词+59原站/源码/API读取=77操作，累计94关键词/349操作；读取包括HEAD/GET、失败与局部窗口，不是59篇全文。全量命中数未由搜索工具提供。四份search_b04日志保留操作类型、URL/查询及缓存状态；主代理官方查询再次出现原样site.nature.com缺冒号，已明确无有效domain过滤，未重写原查询；官方aims直读失败。
+## B09/B10 targeted mechanism increment, 2026-09-23
 
-新增15个登记研究族（14理论来源、1个既有SEAL题名升级），不是15个新虚拟ST算法。当前77族、80抽取观察，46条year=2026、44局部正文/5静态实现重叠；994元数据/532组/475题名初筛不变，40组已关联。CPNN、ISBI、HistoGPA增量按精确标识保留为同族，不重复计独立证据；字段分歧可由全部观察追溯。理论版本/显示日期差异见各抽取，不按渲染时间增加论文。
-
-阶段1检索仍未饱和；本批为已选问题服务，不能拿理论新增计数评价全领域饱和。剩余会议/2026九月、版本、补充和引用缺口仍在；后续按能否改变具体机制与证据要求增量处理，避免检索代替最小方法规范。
-
-## B08创新主线深审差量（2026-09-19）
-
-B06/B07完整操作见各search日志和audit；截至B07为121关键词/447总操作。B08再用20关键词、59直接读取（含失败/HEAD/小型元数据），共79，累计141关键词/526操作。没有数据库完整命中总数；直接读取次数不等于全文论文数。版本、失败与实际阅读深度分别在四份search_b08日志及innovation_*_b08文档。
-
-登记从89来源族/93观察变为103来源族/111观察：18新增提取观察，净14来源族；包括理论/技术文档与邻近任务，不是14个新虚拟ST方法。Program-space Diffusion、STimage、STFlow阅读升级同族，S2正式版与预印本两个观察按DOI谱系合为一族。S2正式2025年，TISSUE正式2024年；不能将本轮新发现等同2026首次发表。58条year=2026仍不是58篇2026首次公开论文，genst_wood日期冲突保留。994元数据观察、532组与475题名初筛不变；42组现关联人工登记。
-
-主要补漏包括TISSUE、S2-omics、SpatialFinder以及2025/2026决策理论、梯度保护与程序空间预测近邻。TISSUE正式正文版本差异、S2的2026修改记录、GenAR会议/期刊终版、STevs正文、部分最新方法的源码/患者映射仍待核；新理论局部解析疑点不等同完整论文已独立复审。仍未饱和。下一增量只解决会实质改变N1/N3机制设计或证据要求的缺口，不为宣称查全延后算法与真实否证。
-
-优先选择问答增量（2026-09-19）：2关键词+3直接页面/窗口请求，共5，累计143关键词/531操作；HistoGPA方法/评价局部回读，STimage页面定位成功但定向窗口IDP失败，保留B08正式XML阅读边界。未新增提取观察/来源族，103族/111观察不变；不以搜索片段新增机制结论或宣称饱和。日志search_priority_20260919.jsonl，取舍见outputs/N1_N3_PRIORITY.md。
-
-## B09/B10定向机制增量（2026-09-23）
-
-B09为0关键词/6直接读取；B10为2关键词/6直接读取，共8操作，累计145关键词/545操作。B10登记1个可靠计算理论来源族，104族/112观察；另一个撤回候选仅作排除记录。最新来源版本与阅读深度见n3_b10_transfer及search_b10_root；没有全领域重检或饱和声明。无新全文缓存、数据、模型权重或独立科学复现。
+B09 used zero keywords/six direct reads; B10 two/six: eight operations total, cumulative **145 keywords / 545 operations**. B10 added one reliable computational-theory family, reaching **104 families / 112 observations**; a separate withdrawn lead remained an exclusion record. `n3_b10_transfer.md` and `search_b10_root` give version and depth. This was neither a field-wide new search nor evidence of saturation, and added no full-text cache, data, model weights, or independent scientific reproduction.

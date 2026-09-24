@@ -1,203 +1,128 @@
-# 当前研究总方案
+# N3 Research Plan
 
-版本：1.9；日期：2026-09-23；状态：N3可靠空间分子查询主目标不变。B10受限标量前沿及6项行为检查完成，4例精确等价，但未获强对照优势。当前门槛转为真实开发输入与完整查询几何，不把一维特例升级为最终科学目标；真实数据与资源条件未闭合。
+Version 2.3, 2026-09-24. This is an English editorial reconstruction of the plan after D034, updated after the B11 comparison and D037 continuity instruction. It preserves historical decisions and outcomes while placing algorithm redesign and public-source preparation on parallel tracks. The pre-English source snapshots and hashes are in archive/20260924_pre_english/. USER_RESEARCH_PROMPT.md remains the substantive scope; DECISIONS.md records subsequent decisions and changes.
 
-## L0：问题与最终证据目标
+Recovery is a required first action after every context compaction: read the complete active mandate and this complete plan, then reconcile STATE.md, latest decisions, evidence and live Git. Segmented reads must recover truncated output. D037 authorizes a follow-on task when needed after a verified file checkpoint; preserve the sole repository, N3 objective, exact pending work, agent ownership and remaining budgets. Record recovery in manifests/context_recovery.json. Do not assume a reliable numeric context-capacity threshold.
 
-开放问题：H&E 在明确部署信息预算下能可靠支持哪些 spot 表达估计和科学用途？从可重复、有后果的失败识别一个主问题，形成可检验机制及实质方法贡献。D028已确定N3为当前深入方向，N1暂缓备用；共同场查询/空间操作风险及其可扩展推断为候选机制，见innovation_program_v0.3。已有代码对应method_spec_v0.2；数据组合、最终具体方法和论文主张尚未锁定。
+## L0: research objective and evidence boundary
 
-最终证据目标：来源与患者独立；公平竞争方法；机制可反驳；多情境开发证据；冻结后独立确认；主张—假设—数据—实验—分析—图表—限制可追溯。不能取得独立证据时收缩主张。
+The research target is a usable, falsifiable method for histology-to-spatial-expression inference. The selected N3 route must make those predictions support reliable regional molecular comparisons and heterogeneity analysis under an explicit information, error-risk and measurement-cost budget, with value demonstrated against strong fair alternatives on independent patients. Whole-slide and multi-region use remain the intended setting. This is a research objective, not a current achievement.
 
-## L1：阶段、依赖与退出/回退
+A scientific claim requires a clear estimand, a plausible mechanism beyond a renamed standard computation, patient-level uncertainty, relevant independent confirmation, and a reproducible frozen comparison. Mathematical safety or agreement with a small oracle is a computational result. Artificial examples, source screening, syntax checks, and limited panels cannot establish spatial biology, clinical utility, speed at scale, or superiority.
 
-| 阶段 | 进入与工作 | 退出证据 | 失败/回退 |
-|---|---|---|---|
-| 0 建立项目 | 核对现状和授权；登记旧冻结候选 | 方案、状态、来源校验、检索协议、私有远程核验 | 归属不明先本地；不覆盖旧材料 |
-| 1 统一证据 | 数据库与原站检索，2026 优先；版本去重；任务谱系；引文追踪 | 完成预定来源及追踪并报告增量/缺漏后，形成有截止日首轮冻结 | 覆盖不足保持开放，不宣称穷尽或强选主线 |
-| 2 候选决策 | 失败—机制—冲突—修改—假设—否证—用途链条；旧候选同标准；区分已观察失败与待证机制 | 用户收到支持/反对证据、未知项和最小否证设计后确定深入方向 | 可推荐先研究哪个可反驳问题，不能把推荐当已证实赢家；必要时先小型缺陷核查，不能让通用准备无限代替决策 |
-| 3 理论迁移 | 以选定缺陷检索理论；条件账本；直接迁移对照 | 可用定理、启发、猜想分开；反例和机制差异 | 假设不相容返回缺陷层 |
-| 4 最小实现 | 先估计对象与训练/部署契约，后代码 | 固定配置、信息流、行为与防泄漏检查 | 实现可运行不等于科学有效 |
-| 5 真实小实验 | 身份审计的小型开发队列；预先预算 | 缺陷、机制、廉价替代解释三问的逐患者结果 | 收益消失/完全由简单因素解释则停止或重构 |
-| 6 公平开发比较 | 多来源独立患者，强基线及压力测试 | 效应与失败图谱、敏感性、资源、边界 | 数据不足缩小适用范围；不拼同源队列 |
-| 7 独立确认 | 用户选主线，冻结所有规则后开确认数据 | 执行全体预定分析、负结果和偏离 | 使用结果改法即降级开发，需新确认数据 |
-| 8 稿件复现审查 | 补真实缺口，独立审查，派生文档渲染 | 主张覆盖、环境/许可/步骤、未解决问题 | 无证据不写成结果；公开/投稿另授权 |
+The active N3 score is a minimum energy for an attack subset. For a report S, define I(E) as the least squared perturbation norm satisfying B_E xi >= m_E, with infinity if infeasible. Define J(S) = min over E subset S with w(E) > eta w(S) of I(E). For an explicit family F of reports, T_F is the maximum J(S) over reports that are actually bad under the observed patient error mask, with zero when none are bad. The strict weighted threshold, source geometry, exact query identities, and patient role are part of the estimand. Decisions at deployment compare exact or certified bounds on J against the declared q. Direct exact scoring remains a strong comparator.
 
-## 既往执行记录
+## L1: original stage program and stopping rules
 
-首版、B02/B03和方向选择材料已完成，历史预算及输出见Git提交e8d0478/f0619d5/66bfc8b/95e1b88、DECISIONS D001–D015及manifests。下列B03为已执行历史；当前执行依据是D016/D017及本文件当前L2/L3，不续跑旧队列，不沿用已用额度。历史内容保留在Git，不另造重复方案副本。
+The original prompt's Stage 0-8 sequence remains unchanged:
 
-## B03：闭合关键文献与开发数据入口（已执行；保留原预算与边界）
+| Stage | Work and required exit evidence | Failure or rollback |
+|---|---|---|
+| 0: establish the project | Live layered plan, status, source verification, search protocol, registered frozen A1-A3 and verified private destination | Resolve ownership without overwriting inherited materials; do not freeze an unsupported architecture or scientific claim |
+| 1: unified evidence search | Auditable source searches, 2026/version audit, task lineage and citation tracing; dated first evidence freeze only after the planned coverage and gaps are reported | Incomplete coverage remains open; never claim exhaustive retrieval |
+| 2: choose defect-based candidates | Failure-to-mechanism-to-falsification chain, strongest alternatives, supportive and contrary evidence, unknowns and a decisive minimal study; user selects deeper direction | A recommendation is not an observed winner; small defect audits can precede choice, but generic preparation cannot replace it indefinitely |
+| 3: theory transfer | Source estimand and conditions, applicability ledger, direct-transfer controls, modification and counterexamples | Separate theorems, inspiration and conjecture; incompatible assumptions return work to the defect |
+| 4: minimal implementation | Estimand and deployment contract before architecture; fixed configuration, information-flow and crucial behavior/leakage checks | Executable code alone does not establish scientific validity |
+| 5: small real-data falsification | Audited development patients, finite budget, patient-level defect, mechanism and cheap-alternative comparisons | Stop or reconstruct when benefit disappears or is explained by simpler factors |
+| 6: fair development comparison | Multiple genuinely independent sources/patients, strong controls, effects, failures, sensitivity, cost and applicability | Limit claims if independence or data support is inadequate; rehosted samples do not supply replication |
+| 7: frozen independent confirmation | Freeze all rules before opening confirmation outcomes; execute all planned analyses and preserve deviations/negative results | Outcomes used to revise a method become development evidence and require new confirmation |
+| 8: manuscript and reproduction review | Trace each claim to assumptions, real data, analysis and figures; independent review, reproducibility and verified formal derivatives | Fill only demonstrated gaps; no unsupported result, public release or submission |
 
-起点：f0619d5已核验私有同步；工作区干净。用户要求下一步。开始2026-09-18T15:06:37Z；执行窗50分钟（研究上限，不等于检索饱和），到上限保留未知。
+The original prompt supplies the full requirements and anti-leakage constraints. The current algorithm comparison remains Stage 3/4 computational development; public-source preparation opens the path to Stage 5.
 
-- H-B03-1：新会议原文可能改变候选的信息预算/剩余缺口；取得5项原文/版本可用性与条件，不以题名判机制。
-- H-B03-2：已有51条前向引用可明确相关性、版本谱系与追踪缺漏；使用已有响应筛查全部，重点核实高相关条目，未阅读全文不写成引用正文已确认。
-- H-B03-3：HER2ST固定源版本和聚合再发布映射可支持来源优先的开发数据契约；小单片摄取只验证内容/坐标/ID，不能验证跨患者泛化或候选缺陷。
-- 主代理拟定不依赖主线选择的开发缺陷检查：预先规定患者分组、训练独占基因面板、简单基线、效应解释和停止条件。若数据条件就绪，可在本批进行B1三组件单片摄取审计，最多8MiB，作为development且无科学训练；否则保留具体阻塞。
-- 资源上限：3子代理+主代理；最多18关键词查询、54次直接原站/API/文本读取（会议6/18，引文4/14，数据4/12，主代理4/10）；新增文献缓存≤40MiB，work累计≤250MiB。B1三组件若取得，额外原始输入≤8MiB，预先登记精确URL/大小/许可/保存位置并检查本机重复；不下载权重，不安装、不使用服务器、不大下载、不运行第三方代码。
-- 分工文件：会议 literature/b03_conferences.md、search_b03_conferences.jsonl、work/b03_conference_updates.json；引文 literature/b03_citations.md、citation_screen_b03.jsonl、search_b03_citations.jsonl；数据 literature/b03_data_provenance.md、search_b03_data.jsonl、manifests/data_candidates_b03.json；其余主代理维护。所有响应缓存work下各自b03目录。
-- 验收：主代理原文锚点回核、逐项引用状态与去重关联、源commit/tree/blob区分、8患者关系保守处理；协议独立审查、关键数据行为测试（若编写摄取器）、原材料哈希/记录/敏感内容核验、私有同步。
-- 不通过/回退：没有固定来源/许可/患者映射则不把数据升为可运行队列；单片契约不通过先定位，不能修改生物筛选掩盖问题；正文不可访问保留未知。无真实缺陷证据则不推荐主线赢家。该批不启用A1–A3、不对外发布或建立自动任务。
+Stop or redesign a proposed mechanism when its lower bound is invalid, its claimed geometry is only obtained by discarding residual covariance, its benefit is absorbed by a capable direct solver, it breaks strict threshold or calibration semantics, or total runtime and validation cost exceed any gain. Keep negative results. Escalate a material change to the research objective to the user; ordinary scoped implementation choices remain authorized.
 
-B03入口澄清（D012）：作者公开提供分析文件且无新条款；对GitHub组件仅本地小型读取，单独再分发许可仍未知并禁止原文件入Git。该解释不转移Zenodo许可、不扩大8MiB或训练预算。G0精确获取清单已登记manifests/her2st_b1_acquisition.json。
+## L2: two parallel current work tracks after D034 and B11
 
+### Track A: next method hypothesis after the negative B11 gate
 
-### B03验收
+D036 selects one next design hypothesis, still unimplemented: learn a full-rank error metric for separation between useful correct-report J scores and each field's worst bad-report T score. Keep the strong point predictor and best verified direct solver fixed. This changes the geometry axis openly; it is not a same-geometry speed claim. Compare the proposed contrastive objective with reconstruction-selected geometry and generic direct CRC selected by inner calibrated utility over the identical small metric family and nine candidates. Each arm recalibrates q independently after fitting/selection; final calibration labels never choose the metric. Scale-only changes, generic equivalence, information advantages and unsupported shifted-distribution guarantees cannot count as gains.
 
-实际8关键词+53直接读取=61请求，含3次原始组件读取；原始输入5,518,772 bytes，未扩大8MiB。5会议线索读到原文、8队列条目新登记、51前向记录逐项审计；B1单片结构检查及独立复核通过。19项行为测试、来源/旧材料/hash核验通过；没有科学模型运行、主线赢家或检索冻结。G1协议v0.2仍缺描述符/物理尺度与预算，明确标未运行。
+The complete proposed identity gate, six finite rational regimes, retained B11 controls, four artificial roles, two shape parameters, two frozen cost caps, 120-CPU-second ceiling and stop rules are in outputs/B12_DESIGN_ENTRY.md. These are proposed limits, not executed results or a frozen concrete input manifest. Register all actual draws, parameters and budgets before running. Stop before implementation if the structured objective is absorbed by an equivalent generic formulation. Public-source preparation continues independently.
 
-## B04执行记录：围绕N1/N3的理论迁移（D016，已完成本批）
+#### Completed B11 comparison specification and result
 
-用户已明确选择两条方向，并允许有依据的额外候选进入下一阶段。不再等待二选一；本批不提前承诺把两条融合成最终论文。
+The completed B11 hypothesis was that a node-conditioned residual-energy completion bound can prune the exact J search for general correlated B and positive unequal weights. This is one bounded algorithm modification, not a new general method claim. At a branch-and-bound node with forced attack set A and eligible set R, take a verified dual lambda >= 0 on A, v = B_A^T lambda, and d = 2 lambda^T m_A - ||v||^2. Every feasible completion obeys ||xi||^2 >= d + ||xi-v||^2. For row i, residual r_i = m_i-b_i^T v, and a nonzero row requires at least c_i = (r_i)_+^2/||b_i||^2 when selected. Let H_R = sum over eligible rows of b_i b_i^T/||b_i||^2, and rho be a verified upper bound for its largest eigenvalue. If C is a valid lower bound on the sum of required c_i values to meet the remaining strictly bad weight, the node lower bound is max(0, d + C/rho). Equal-weight completion uses the necessary smallest costs; positive unequal weights use a safe fractional relaxation at the exact required weight. Zero rows and impossible remaining weights receive exact treatment, and verified Farkas infeasibility stays available. If rho or completion handling cannot be made rigorous, do not release the bound.
 
-- H-B04-N1：患者背景变化下，局部表达差异的可迁移估计能否通过任务特有的目标/约束改进，而不删除真实生物上下文？比较分组/层级回归、组内对比目标、稳健/不变学习的条件与直接迁移；新算法机会必须超出正确切分/编码器修复。
-- H-B04-N3：少患者、多相关spots及患者迁移下，什么可靠性对象可被合法校准？比较患者层级conformal、选择/风险控制、shift鲁棒性与简单拒绝；区间覆盖、期望风险、错误区域发现率分开。
-- H-B04-ALT：从A2/N2等既有候选最多提出一个额外研究机制，只有证据和可反驳性支持才进入理论审查；不能凭主题新潮或理论名词称创新强。A1–A3旧实现冻结。
-- 原文迁移表：原估计对象→理论条件→目标任务是否满足→直接迁移预测行为→必须改变之处→拟议修改→可验证后果；直接可用定理/启发/猜想分别标注。
-- 资源：本批55分钟，20关键词查询+60次原站/源码读取；N1 6/18、N3 6/18、其他4/12、主代理4/12。缓存分配N1/N3各12MiB、其他/主代理各8MiB；合计≤40MiB。无原始数据/权重下载、训练、安装或服务器计算。预算耗尽标未完成，不静默追加。
-- 输出：literature/theory_n1_b04.md、theory_n3_b04.md、alternatives_b04.md及各自search_b04_*.jsonl/extractions；主代理维护protocols/assumption_ledger.md和outputs/B04_THEORY_TO_METHOD.md。数学反例仅是条件检查，不称真实数据失败。
-- 退出：两方向各有明确对象、最强竞品/直接迁移/简单基线、关键不满足条件、可反驳修改与下一步最小设计。若理论根本不适用则回到问题，不强推架构；不需要例行阶段批准。
+Compare the modified solver to the same direct exact QP/CRC baseline with identical B, report family F, weights, eta, q, branch ordering, incumbents, resource limits, exact witness checks, verified Farkas certificates, and available warm starts, factorization, and cache. A strong baseline should also receive standard normalized energy inequalities. Evaluate the baseline with and without the node bound; isolate solver, score, and geometry changes. Use a fixed finite artificial panel: diagonal heterogeneous costs, the calibration leaf counterexample, correlated rational matrices outside the B10 scalar structure, mixed signs and margins, unequal weights, nearly collinear rows, a correlated-local example with true J = 5/4 versus an invalid independent approximation of 2, and antipodal infeasibility. Record exact oracle agreement for J and T, decisions, certified UB gaps and unresolved rates, QP calls, nodes, memory, and total wall time including verification. At most three paired timing repetitions. The bounded implementation and comparison use no more than 120 CPU seconds. A diagnosed failure may justify a safe alternative within the same mechanism budget; it does not authorize adding a second unbounded mechanism or claiming an empirical win.
 
-## B04验收与影响（D017）
+The algebraic sanity case is B = diag(2,1,1,1,1,1), m = w = 1 and eta = 1/3. At the root v = 0, rho = 1 and the three required cheapest attack costs sum to 1/4 + 1 + 1 = 9/4, matching J = 9/4. Agreement on that case checks the formula; it is not evidence of general speed.
 
-实际18关键词+59直接读取=77操作，未耗尽总额度；停止新增检索并交付两套七列迁移表、假设账本、方法范式和反例。登记由62增至77个研究族，新增15中14为理论来源、1为SEAL（原题名队列升级），不是15个新虚拟ST算法。ISBI正文升级、CPNN任务纠错、HistoGPA机制深化按同族登记。44条局部正文/5条静态实现计数重叠；没有真实模型实验。完整预算、缓存及算术核查见manifests/b04_audit.json。
+B11 is now a completed negative computational gate. Run01 and its documented ancestor-dual-before-child-QP revision, run02, used the same eight artificial systems, 37 reports and three rotated timing repetitions. After a shared exact antipodal Farkas refinement, all five targeted behavior tests passed; the initial failure and sources remain preserved. Both comparisons contained the independent exact oracle value in every returned interval. Run01 reduced QP calls but remained slower on correlated6. Run02 reduced those calls from 35 to 24 and took about 0.0313 s, versus 0.0331 s for the strengthened search and 0.0166 s for direct enumeration. Its median time was above the faster comparator in every case. Thus neither version establishes net gain over the strongest control. A separate post-comparison check confirmed 96 calibration-family T intervals using four registered error masks and all three arms; it is a mathematical check, not patient calibration. See outputs/B11_RESULTS.md and the complete run receipts.
 
-N1必须超出centered/context/DRO直接组合；N3必须超出普通患者校准/拒绝，并正视分辨率改变估计对象。A2未满足独立组成/状态信息前提，不新增第三路线。原文要求、D016用户选择及旧冻结材料仍有效。理论适用性和新机制均未由实证确认。
+The B11 failure makes certificate-construction cost and complete report-family decisions constraints on later work. D036 now identifies the concrete next task: test the B12 geometry-learning identity/absorption gate while holding the strong predictor and best direct solver fixed. Before implementation, state the difference from generic direct CRC with the same metric family, information, search budget and cross-report reuse. Keep B11 cases as negative controls. Do not gate this design work on real-data availability, and do not claim a useful new method until a matched comparison actually supports it.
 
-## B05执行记录：最小规范和否证入口（已完成本批，D018/D019）
+### Track B: public-source preparation
 
-启动：2026-09-19T05:12:58Z；45分钟上限。分工与本机已核运行时见D018；两个实现代理无网络，资源2查询/8读取、主代理2查询/4读取。人工数学夹具只作行为验证，当前不进行真实模型拟合。
+In parallel, prepare the smallest lawful, traceable public development input. Reconcile paper, dataset and accession identities; distinguish multiple presentations of the same patient. Record image and expression modality, physical support, registration, spot/cell scale, measured versus inferred quantities, assay and preprocessing versions, patient/slide/block structure, license, access and byte requirements, and exclusions. Identify a defensible strong predictor or feature source and its pretraining/fitting lineage; prevent mean, geometry, calibration and evaluation roles from sharing learned information. Freeze candidate query procedures and their observed measurement cost. Public-source preparation is a real feasibility test, not a reason to defer Track A.
 
-- 目的：把N1条件局部关系、N3患者空间报告分别写成估计对象、fit/inference接口、原生直接迁移基线及决定性实验配置，防止停留在抽象方向。先处理能否公平比较和能否非平凡报告，不先堆架构。
-- H-B05-N1：在相同表示/信息预算下，条件关系约束是否有区别于within、anchor、context交互、PCC和DRO的计算行为及可反驳预测；若等价或缺信息则停止该修改，保留N1问题。
-- H-B05-N3：固定区域/粗尺度/拒绝的直接LTT等策略，能否在患者数预算下产生非空且有用途的报告；风险对象、效应门槛、区域比较图及面积并集必须明确。未运行时不声称保证可实现。
-- 执行上限：下一批启动时登记起止时间，最多45分钟；最多2个机制草案及其必要原生对照；无科学模型拟合、无原始数据/权重下载、无安装/服务器。仅必要源码/许可/数据目录元数据4查询+12次直接读取，缓存≤15MiB、work累计≤250MiB。若需要更大计算/下载，先形成资源清单按原授权核对，不静默追加。
-- 数据选择以问题为准：审已有元数据能否提供患者多片、物理尺度、强表示及足够独立校准患者；不把HER2ST–HEST同源资料当两个队列。最终确认集仍封存未选择。
-- 产出：一个合并但分支明确的方法规范、必要的小型计算行为原型/防泄漏契约，以及真实小实验的预注册草案。尚无数据与预算时标不可运行，普通规范和实现继续，不重复请求方向批准。
-- 停止：只得到重命名的直接迁移、真实缺陷不能测、信息不可获得、N3仅能全拒绝且无改进余地时，记录并返回对应假设；不为维持两条都成功而添加模块。
+B11 allowed at most four targeted official-source reads and 2 MiB of new metadata. Three reads were used: Mendeley v5 landing, official file API and metadata.csv; 203,086 metadata bytes were cached. All 273 declared file identities/sizes/hashes and metadata bytes match B07. The prepared manifest maps 68 sections and 23 source patient labels to each core file, version, bytes, hash, URL and destination. No raw counts, images, spot-coordinate payloads or weights were acquired. See manifests/public_data_b11.json. Next resolve original-image physical support and canonical source independence and prepare a scientific development selection, legal strong representation and concrete resource request. No new global literature sweep, install, large download, real fitting or server run occurred. A future server request must specify input, dependencies, machine, time/disk estimate and stop conditions. H800/RTX PRO 6000 availability remains a historical option until verified and authorized.
 
-## B05顺序及验证（历史）
+### Shared decision gate
 
-1. 全文恢复原prompt，读D016/D017、B04方法范式和假设账本、Git状态。
-2. 定义两个分支的数据与部署契约；同一配置下分开统计单位、表达目标、差异目标、风险与效用；未知字段显式拒绝执行。
-3. 核查直接基线最小合法实现/代码许可及现有资源，必要时补有界理论差异检索；不重做全领域综述。
-4. 若接口/数学目标已足够明确，做最小计算行为实现及必要反例/防泄漏测试；仅称实现验证。先预注册真实否证设计，再按数据与计算授权执行科学实验。
-5. 更新唯一PLAN/STATE、假设和自由度记录；核验原prompt/旧材料及实际私有同步。已有D016无需再次批准，重大科学主线改变才提交具体选项。
+Track A can support only a computational claim unless a real independent-patient comparison is done. Track B can identify a candidate source without making its geometry valid or ensuring adequate K. If the proposed bound is invalid, stop it immediately. If rigorous but adds no total cost benefit under the fixed fair panel, keep a negative result and revisit the mechanism before real deployment. If promising, document a finite R0/R1 study with strong predictor, exact direct QP/CRC comparison, explicit patient/report contracts and resource costs. V1/V2 remain conservative screening components and negative controls; the B10 scalar frontier remains a restricted exact computational tool. None is an established real-data main method.
 
+## L3: completed B11 ledger and unexecuted B12 entry
 
-## B05验收及下一步影响
+1. Completed: registered the artificial panel, estimands, equal comparator rights, resource ceiling and release criterion after independent mathematical design review.
+2. Completed: implemented and compared the completion bound and its documented transport revision; retained failed checks, both negative outcomes and unchanged B09/B10 sources. Five final targeted tests and 96 mathematical calibration-bound checks passed within the registered CPU ceiling. No additional timing search is planned for B11.
+3. Completed: prepared the public-source provenance and cost manifest using three of four allowed reads and 203,086 of the allowed 2 MiB metadata bytes. Original physical support, representation lineage and true patient independence remain open.
+4. Current decision: no promotion of the B11 candidate. Preserve full evidence, finish editorial/source verification and private synchronization, then enter a new explicitly budgeted method-design batch. The separate English reconstruction has no invented 30-minute completion window.
 
-3查询+11直接读取=14操作；无新研究族、原始数据/权重或科学训练。N1/N3及声明契约共48项新测试，连同19项既有共67通过，固定人工夹具完成；两项独立审查错误先复现后修复并保留前后记录。N1固定矩罚项等价二次基线，停止该具体创新主张；N3只完成固定报告及保守直接LTT，不称新方法。详见outputs/B05_MINIMAL_METHODS.md、method_spec_v0.1和B05_behavior运行索引。
+At the next substantive start, reread the full mandate, D035/D036 and B12_DESIGN_ENTRY before evaluating the single proposed geometry-learning change against its generic direct-CRC control. State its information, risk and measurement target, the strongest direct-transfer version and the exact distinction that a minimal test could falsify. If the proposal is equivalent to an existing generic strategy with equal reuse, reject that contribution claim before coding and revise the method idea. Any new implementation or benchmark requires a finite case set, comparison and CPU/time budget; B11's unused budget is not a renewed allowance. In parallel, resolve the smallest concrete source/physical-support or representation gap and prepare the resource-specific acquisition plan. Request server startup only when the resulting runnable task genuinely requires it.
 
-## 已撤下默认的B06数据入口计划（未执行；D020调整顺序）
+An R0 descriptive defect study may be designed without a finite coverage claim when patient count is inadequate. A 95% patient-level conformal target needs at least 19 independent calibration patients for even one nontrivial order-statistic threshold; the 23 labels observed in the earlier resource snapshot do not by themselves establish a sufficient design. Never change alpha, switch units, or count correlated slides as independent patients to make the arithmetic convenient. R1 would compare a candidate that first passes the mechanism gate with direct QP/CRC and a fair strong predictor on real inputs. It must fix patient roles, source lineage, query/report family, geometry, loss, q and deployment-cost accounting before evaluation.
 
-- 目的/假设：ST-Net源清单、多片患者与可核几何是否支持N1的配平诊断；合法固定表示能否在可接受预算下使该诊断有解释力；N3可用校准K与目标是否实际可行。不是重新做通用数据准备或更换用户方向。
-- 下轮启动登记时间，最多30分钟，2关键词查询+8直接原站小型元数据读取；缓存≤10MiB、work≤250MiB。无原始数据/权重取得、条款接受、安装、服务器或真实拟合。本轮不静默使用此未来预算。
-- 顺序：读原prompt/当前状态及D019；取ST-Net原始metadata/file-list与标尺来源；核Phikon机构/用途及小型替代表示；以资源版本/字节/来源/许可/保存位置/重复检查形成一次清单。未取到清单则以HER2ST已知成本场景形成具体备选，保留失败记录。
-- 确切数据、测量、表示和资源授权闭合后，冻结protocols/n1_n3_pilot.md的剩余表，展开真实fit清单/总时限。同一A/B估计面板不从两侧各自筛选，需外部预定面板或独立、两侧同信息的选择资料；不能不记录地给某侧额外RNA监督。B同患者信息诊断需显式接口，严格独立预测/校准路径不放宽。
-- 退出：可执行的最小真实缺陷核查协议及资源清单，或明确可检验的失败/缺口；不要求两个候选都成功。N1需证明强表示/context后仍有可修改问题，N3需较紧直接基线与有用报告，不能靠本版保守界失败制造机会。重大主线改变仍交用户，已选N1/N3无需再批准。
+## Historical batch ledger: scopes, results and deviations
 
+### B03: first bounded evidence pass
 
-## B06_METHOD，原创机制—架构—理论—实施（本批完成）
+B03 began 2026-09-18T15:06:37Z with a 50-minute window, up to 18 keyword searches and 54 direct reads, three independent agents plus the lead, at most 40 MiB new cache and 250 MiB work, and an optional B1 artifact capped at 8 MiB. The planned evidence targets were five conference full texts, 51 forward citations, fixed HER2ST provenance, and a draft G1. Actual work used 8 queries and 53 direct reads, 61 requests total, with a 5,518,772-byte B1 and 19 behavior tests. This was source and infrastructure work, not a real-model comparison or frozen systematic search.
 
-启动2026-09-19T06:25:00Z，上限90分钟；全部预算和授权边界见D020。目标是将N1/N3从原生基线推进为可反驳的任务机制，不能以数据准备代替创新设计，也不能为了声称创新拼接现成模块。
+### B04: N1/N3 transfer and theory reading
 
-1. 分别从N1局部关系迁移/N3可靠空间报告的核心数学障碍出发，查最邻近计算机理论及2026竞争方法；每分支最多两个草案，最终最多一个进入本批代码。
-2. 形成估计对象、观测/部署信息、关键可修改机制、直接迁移与廉价替代、适用条件、不可识别反例；对同构/等价明确承认，保留真正任务修改。
-3. 主代理整合与独立反例审查后，对仍可检验机制写可微模型/推断代码；必要理论命题逐步推导、需证明部分标猜想，不能用测试代替证明。
-4. 图示信息流，写训练目标/推理/成本/模块移除预期；准备低成本真实否证→多来源头对头→冻结确认的实验/图表/主张映射。资源规格未定时提供硬件无关配置与实际启动前核查，不编造H800/RTX速度。
-5. 行为/梯度与泄漏边界检验、独立方法审查、原prompt/历史证据/Git核验后同步。真实数据适配/许可为实施前门槛，当前规范与代码不等于方法有效或期刊达标。
+Under D016, B04 had a 55-minute window and up to 20 searches/60 direct reads, partitioned as N1 6/18, N3 6/18, other perspectives 4/12 and lead integration 4/12. New cache was limited to 40 MiB. Actual use was 18/59, or 77 operations. The theory registry grew from 62 to 77 families: 14 added theory families plus one SEAL item. The seven-column transfer and source records are historical evidence triage, with no real fitting or efficacy claim.
 
-### B06验收（D021）
+### B05: narrow falsification before larger data
 
-24关键词+52直接读取=76操作；文献登记89族/93观察（净增11论文族及1技术vignette，STFlow同族升级），检索仍开放。N1条件交互场/保护水平恢复与N3共享参照语义预算进入可运行原型，最强廉价对照product moment、marginal_max/sum、full residual保留。完整范式、七列迁移、假设、架构图及R0–R4证据链见method_spec_v0.2与B06_METHOD_BLUEPRINT。
+B05 began 2026-09-19T05:12:58Z with a 45-minute window, 4 searches/12 direct reads, 15 MiB new cache and 250 MiB work. Actual use was 3/11, or 14 operations. Forty-eight new and 19 prior tests yielded 67 behavior tests. The fixed N1 quadratic penalty was equivalent to its baseline; N3 had only a fixed-report/LTT baseline at this stage. Neither result justified an algorithmic or biological superiority claim.
 
-110项测试通过；9步人工优化/序列化/精确选择run01与必要修订后的run02保留。N1数值递推、断连gauge、N3患者ID及训练入口包导入/容器/参数溢出均完成实际修复。独立审查还纠正NB下条件NLL与均值关系的端点混淆。原prompt和旧冻结材料不变，权重/原数据/论文缓存不入Git。CPU已测，CUDA/真实完整WSI管线未测；这只是阶段3/4的候选实现证据。
+### Withdrawn default B06 resource/data route
 
-## B07_METHOD：强直接对照与真实特征实施连接（本批完成）
+A former default B06 proposal allowed 30 minutes, 2 searches/8 direct reads and 10 MiB cache for a physical and license audit of ST-Net and Phikon and R0 feasibility. D020 withdrew that route before execution in favor of method-first B06_METHOD. This proposal is retained as history, not counted as a completed dataset audit. It anticipated checking patient independence, image/expression alignment, lawful representation and resource needs before any real pilot.
 
-启动2026-09-19T07:38:33Z，截止08:38:33Z；用户要求“补齐”，按D022执行，不重选方向。N1/N3实现代理各负责新文件，资源代理仅小型元数据，主代理负责文件adapter、统一冻结配置与集成。现有B06源/hash不覆盖；必要修订另记录。
+### B06_METHOD: method contract and exact artificial checks
 
-启动时登记时间，最多60分钟；最多N1/N3两主机制，不新增候选或参数搜索。方法实现与适配继续，不以租卡或通用文献搜集阻塞。至多2关键词/8小型原站读取服务实际缺口；新增缓存≤10MiB、work总≤250MiB；人工CPU验证≤5分钟。真实训练、大下载/条款/安装/服务器未在本批预算内。
+B06_METHOD began around 2026-09-19T06:25Z with a 90-minute cap, 24 searches/56 direct reads, 40 MiB cache, 250 MiB work and 10 minutes of CPU. Actual reading was 24/52, or 76 operations. The registry held 89 families and 93 observations after 11 papers and one vignette were added. There were 110 behavior tests. A nine-step artificial optimization was run twice as run01/run02. N1 context/protection and the N3 shared method contract were written in method_spec_v0.2. No real training, CUDA run, WSI processing or patient-level scientific outcome occurred.
 
-1. 按当前规范明确N1均值关系与条件分布两个对象，完成same-network direct conditional/Poisson/NB/product-moment训练配置及受保护/联合必要对照；N3复用固定mean/geometry配平max/sum/full-residual/shared-reference，不以弱LTT作唯一对手。原生强竞品按任务/代码/许可审计后进入后续规模比较。
-2. 绑定真实feature manifest与source/role/panel/physical support及模型接口，补N3 geometry/calibration的患者fit链和score_family冻结；不得让calibration回流训练。现有support hash只核声明，需要真实accession/配准和表示来源证据。
-3. 对确需取得资源一次形成名称/版本/大小/许可/位置/重复检查/替代清单。当前ST-Net元数据和标尺、Phikon授权/重叠等缺口只在其服务已定对象时处理；可继续实现的部分不等资源审批。
-4. R0按用途与测量确定真实估计对象，R1前填全部冻结字段、患者层split和fit运行清单；H800/RTX PRO 6000型号/价格/显存/授权未定时不编吞吐，不启动租赁。实际机器只读preflight、授权后小批计时再定总预算。
-5. 进入真实否证的条件：数据身份/测量/许可、合法表示、严格角色与适当终点、有限运行预算全部闭合。若只能得到等价算法、全拒绝或无法测量的目标，停止该具体机制并保留N1/N3问题；重大主线变化形成具体证据交用户，普通实现不重复审批。
+### B07: executable interfaces and physical-source audit
 
-### B07验收
+B07 began 2026-09-19T07:38:33Z with a deadline of 08:38:33Z, at most 2 searches/8 direct reads, 10 MiB new cache, 250 MiB work and five minutes CPU. Six N1 objectives and four N3 score-family functions received identity/hash adapters. After a monotonic-clock test failure was corrected, 142 tests passed, 32 more than the prior 110. Two 14-update artificial runs exercised the interfaces. Reading used 0/8; cumulative reading stood at 121/447, with 89 families/93 observations.
 
-N1默认六个配平目标/可选准矩保护读出；N3四路患者角色及四score族、空episode保留、完整JSON+tensor状态恢复；特征和RNA独立文件，声明/bytes/hash/ID/角色/标签语义及来源snapshot绑定。142测试通过，新32项；全套首次时钟分辨率失败保留并以受控时钟修测试，B06源/hash不变。固定人工run01、总墙时向fit传递后的必要run02均完成14更新及恢复验证；不按loss挑赢家。最终源码上的runner定向回归另通过1项。无WSI/真实编码器/CUDA/真实性能或optimizer中断续训完成声明。
+The resource audit found a Mendeley package of 273 files totaling 758,214,615 bytes, including 68 slides and 23 patient labels. The cost scenario selecting the first two sections per patient comprised 46 sections' core counts/images/spot coordinates plus metadata, totaling 510,205,571 bytes; it was not a scientific selection. Only small metadata were inspected; raw RNA, images and model weights were not processed. Twenty-three labels were not interpreted as 23 independent usable calibration patients or as proof of 95% patient-level coverage.
 
-0关键词+8资源直接读取，累计121/447操作；文献89族/93观察不变、未饱和。ST-Net原metadata/273文件列表闭合68片/23患者，明确坐标与annotation角色；两片/人核心成本510,205,571 bytes含metadata。取得的是小型来源metadata，不是原RNA/图像/权重。Phikon授权和物理尺度仍未知，资源材料见B07_RESOURCES。审查实际关闭字符串标签开关/可变manifest两漏洞；全部记录见B07_IMPLEMENTATION和b07_audit。
+### Historical R0 preparation contract after B07
 
-## R0真实否证的准备与进入条件（D024前置创新主线后再执行）
+The user selected N1 and N3 for the original comparison and later made N3 the active line. The historical R0 proposal required source and measurement licensing, legal feature representation, canonical patient roles, panel and outcome, nested development, frozen runs and finite q. It called for explicit information and physical-cost accounting, with no assumption that 24 prototype atoms represented whole-slide operations. If unresolved, a further bounded design audit of roughly 30 minutes was proposed, with at most three configurations and one seed for a pilot. A server preflight was not a server launch. D034 now places public-source preparation beside the minimal algorithm test rather than as a precondition that blocks all method work.
 
-- 继续用户已选N1/N3；不新增论文主线、不启用A1–A3。以protocols/method_spec_v0.2的R0–R4为准，旧通用G1不恢复。代码层可运行之后，工作必须服务真实可测缺陷，不继续无目的堆模块或测试。
-- 原始数据/合法强表示获取前先用现有B07资源表一次核授权。ST-Net两片/人只是成本场景，不能当既定纳排；患者/块独立性、坐标物理支持、图像配准、encoder许可/版本/重叠核查后再导出特征。没有授权不下载或接受条款。可使用用户已有合法等价表示，但也须核来源。
-- R0先固定目标：N1的mean relation或working conditional law及可得参照，非Poisson噪声不以条件NLL裁决均值；N3的程序、参照、原子语义、tau与风险/效用对象。真实测量不支持的目标缩小或停止，不拿预测残差补真值。
-- 在experiments/R0_R1_draft中填真实canonical角色、训练独占预处理DAG、共同panel、先验主score/终点、嵌套开发配置和全部fit清单；未知仍为null/draft，preflight只报缺口，不能解锁训练。N3四路split的患者成本及有限q必要条件先审，不因“23患者”直接承诺覆盖或效用。
-- 下批先登记启动/预算：真实资源授权未闭合时仅必要设计/代码审查≤30分钟，不另开全域文献搜索；授权后另按数据字节、目标机器小批实测和患者split冻结R0/R1总fit/时间/存储。沿用每目标最多3预定配置、1seed pilot上限，但不在缺总清单时运行。H800/RTX PRO 6000先只读preflight，租赁/安装/服务器执行需明确授权。
-- R0失败或简单模型完全解释收益时停止该具体机制；R1通过只支持扩展开发，R2–R4和独立确认继续保留。最终主线/重大范围变化按有证据选项交用户，普通已授权工作持续推进。
+### B08: global N3 blueprint, not a fitted model
 
-## B08_INNOVATION执行记录（本批完成，D024–D026）
+B08 began 2026-09-19T08:31:25Z with a 90-minute budget, 20 searches/60 direct reads, 40 MiB new cache, 250 MiB work and up to three minutes analytic CPU. Actual reading was 20/59, or 79 operations; cumulative reading was 141/526. Eighteen observations, net 14 families, brought the registry to 103 families/111 observations. D024/D025 frame the v0.3 global joint-query blueprint. It was a proposed estimand and implementation route, not a trained model, complete slide compiler or saturated evidence review.
 
-启动08:31:25Z，90分钟上限；总20关键词/60原文/官方实现读取，新增缓存≤40MiB、work≤250MiB；只有必要数学反例≤3分钟CPU，不运行真实性能、下载原数据/权重或启动服务器。
+### B09: conservative joint-field candidates and fair direct baseline
 
-1. 从既有89来源族及其版本/缓存出发，为N1/N3明确最近方法、输入/监督/对象/目标/机制/保证/用途和真正剩余差异；优先正文/补充/实现，未核处明示，既有方向不自动淘汰。
-2. 主代理和独立审查先按生物研究/转化用途重述问题，从任务约束推导可区别机制并保存记录；随后用定向新文献查重/找反证，不把不知文献等同原创。最多每方向两项机制草案，避免模块堆叠。
-3. 理论迁移围绕具体障碍覆盖2025/2026新进展，列原问题/条件/直接迁移/本任务必须修改/推导或猜想/可验证后果；不把现成conformal/条件似然直接冠名新理论。
-4. 现有四格/24原子/单参照等仅是初版实现条件；区分可放宽计算限制与无法无代价消除的信息限制。主线应有清晰科学用途和可实现扩展路径，不能为证明简单而把用途裁空。
-5. 产出：逐方法差异表、两方向的明确创新命题与替代解释、独立构思/查重记录、推荐及备用主线材料、围绕主张的理论/架构/实验方案。最终主线由用户决定；任何数学或实证缺口保留，不承诺创新或Nature Methods等级已确认。
+B09 began 2026-09-19T10:06:43Z with a deadline of 11:06:43Z, at most two mechanisms, 4 searches/12 direct reads, 15 MiB cache, 250 MiB work and 300 CPU seconds. D030 later authorized a separate 2026-09-23T12:33:23Z to 13:03:23Z closeout with 120 additional CPU seconds. That closeout exceeded its time window; after the 13:11:05Z recovery, only saving, verification and synchronization were completed, with no added research or tests. The deviation, original run01 source and the first syntax/import-entry failures remain recorded in manifests/b09_audit.json and b09_file_audit.json.
 
-D025补充验收：N1蓝图解释怎样同时改善新患者完整表达图及分子异质性，而非只改善四格损失；N3解释怎样使空间预测可靠支持区域比较、异质性发现和后续测量，而非只提高有限小集合可行率。相同目标/理论工具已存在时，仍比较机制、效果上限与用途；实质改进可以建立在已有范式上，是否有价值由方法差异和真实证据共同支持。预算与D024截止不变。
+V1 is a reusable higher-order conflict cover and V2 a spectral energy-capacity screen. The code also implements a rational small-case oracle, union-branch calibration, explicit fixed report-family/patient contracts, and an OSQP direct-QP comparison. The corrected baseline has warm start, factorization/cache access and strictly rational-verified Farkas infeasibility. Forty-six targeted behavior tests passed. On 99 fixed artificial reports, both methods released 99/99; one run cannot support a speed advantage. In a heterogeneous six-dimensional case, true J = 9/4 > q = 2 is certified by direct QP while the candidate UB = 4 still abstains. In a calibration single-leaf six-error case, true T = 3 but the old union UB is 6. The bounds are safe but not decisive; V1/V2 are retained as screening components and negative controls, not advanced as a superior main method. Antipodal apparent advantage vanished after the baseline Farkas correction. Reading used 0 searches/6 direct reads with no new paper family. There was no scientific training, data/weight download or server run.
 
+### B10: restricted exact shared-scalar frontier
 
-### B08验收与方案影响（D026）
+B10 began 2026-09-23T13:41:55Z, with a 14:21:55Z deadline, 40-minute total window, one mechanism, 120 CPU seconds, up to 2 searches/6 direct reads, 5 MiB new cache and 250 MiB work. The hypothesis was that a small shared coupling in a real spatial operation might compress the attack-cost frontier while preserving signs and heterogeneous local costs, and tighten both J and calibration T. Conditional elimination is a standard device; the task-specific implementation could not be claimed as a new general algorithm.
 
-20关键词+59直接读取=79操作，累计141/526；18新观察、净14来源族，登记103族/111观察。近邻/理论/用途详细比较、两项完整任务机制命题、独立构思与查重、v0.3架构/数学/实验蓝图完成；新机制尚未编码或真实验证。两次精确反例核算和两位独立只读审查关闭具体规范错误：N1按实际整体投影OOF风险选P、冻结共享参数防绕行、共同坐标对齐；N3验证可行UB、区分半径阈值证书与全局LB、精确strict权重、以共同错误成本解释机制。既有20源码/测试hash保持，142测试为B07历史通过而非B08重跑。完整实际缓存/时间/原文深度/验证见b08_audit及四份文献表，未宣称文献饱和、原创成立或科学有效。
+The implemented exact tool accepts only the raw rational structure B = [g | diag(ell)] with nonzero local ell and equal query weights. It preserves the original matrix, produces primal witnesses, and rejects correlated local residuals or unsupported unequal weights/multifactor cases. It closes the B09 heterogeneous J = 9/4 and single-report six-error T = 3 examples in this restricted structure. Six targeted tests passed; four fixed fixtures agreed with an independent oracle. On 99 reports, the candidate and direct comparator both released 52/99, while the candidate was slower in the single recorded comparison. Reading used 2 searches/6 direct reads and added one theory family. No data, model, weights, training or server were used. The total closeout overran: at 14:29:57Z the deadline had passed, and only evidence saving/synchronization followed. The exact audit and hashes are in manifests/b10_audit.json. The tool remains a restricted computation/negative result, not a demonstrated scalable or biologically useful N3 method.
 
-## B09_N3单线机制深化与最小实现（本批收尾，D028–D031）
+## Persistent contracts for later real-data work
 
-实际恢复开始2026-09-19T10:06:43Z；本批保守计入恢复时间，截止11:06:43Z。启动HEAD 7e879db、main、工作区干净；gh已核指定远程私有。原prompt全文及SHA-256核验一致。候选机制限定为共同query空间的可复用攻击证书/冲突约束及安全加权报告认证；先以同几何直接QP/CRC排除统计收益混淆。独立理论审查与竞争/资源门槛审查分文件并行。所有人工运行累计CPU上限300秒；不开展真实拟合。详细运行配置在experiments/B09_joint_field登记。
+A future real run must represent a genuine H&E-to-molecular use with independently identifiable patients and physically coherent image/expression support. The query generator and report family must be generated without using evaluation outcomes; patient roles, learned preprocessing, strong predictor, mean field and geometry fit must be frozen. An old 24-atom manifest is a prototype and cannot stand in for whole-slide coverage. Source record deduplication and patient grouping must precede split assignment. Confidence and risk must be stated at the patient level where the claim is patient-level.
 
-D030恢复收尾：实际日期2026-09-23，12:33:23Z至13:03:23Z上限30分钟，新增人工CPU≤120秒。只补已有两个机制版本的规范/必要修复/验收和私有同步，不借恢复重置机制额度或添加性能搜索。Astra ultra深度审查、Sol ultra规范/代码工作、Luna max轻量审计按用户授权分派；尚未完成的科学/全片工作明确保留。
-
-依赖：D028已明确N3，原prompt及D020/D024/D025的实质创新、理论迁移、自主推导、架构/代码与实施要求不变。N1暂停实施和调参，保留备用；不恢复G1/A1–A3，不强制融合两个故事。HANDOFF_N3.md是新对话执行入口。
-
-1. 完整恢复要求/状态并核Git。启动时登记60分钟研究/实现窗；最多两项N3机制版本，人工CPU≤5分钟，必要定向补查≤4查询/12直接读取、缓存≤15MiB、work≤250MiB。未执行就不记为完成；预算不足记录扩展理由，不静默追加。不进行未授权真实训练、原数据/权重取得、安装、条款或服务器操作。
-2. 对当前机制先确认一个实质可反驳差异：同强预测器、同查询族/患者信息/风险与成本，如何超越“低秩或收缩协方差＋直接CRC＋通用求解器”？以已有竞争/理论表为起点，必要最新计算机成果和独立推导服务此差异，不因已有相同工具排除方向，不把数学重命名当创新。
-3. 完成共同场query、实际操作族表示、几何fit边界及风险/效用契约。首用途为预定程序的区域差异/异质性；保留全片、多区域目标，24原子只是旧原型。选区和新增测量更新按证据后续扩展，不提前承诺完整RNA/任意shift保证。
-4. 实现精确小例oracle及候选可扩展路径：校准可行扰动UB、部署半径不可行证书或全局有效LB；保留max/sum、完整场/收缩几何和原生决策校准。低秩不可达、strict eta、平局/空集/无限q、未知/超时与数值证书均明示。独立理论/实现审查按文件归属并行，主代理核实；不重跑无关测试。
-5. 独立患者与全片计算紧度为早期可行性门槛；来源去重、mean/geometry/calibration/evaluation及全部学习预处理边界不能混用。仅必要数据/许可/资源核查，不能让通用准备替代机制推进；没有授权时完成其余独立工作并形成具体一次性清单。
-6. 退出为明确创新命题、推导/反例、最小代码及适用行为证据、强对照、R0/R1决定性实验与运行预算草案。真实缺陷/效用尚需独立患者数据；若只是简单方法等价、证书空泛或成本失控，保存负结果并重构，重大回退由用户决定。
-7. 后续依原prompt开展真实小型否证、多来源公平比较、冻结独立确认和论文复现。H800/RTX PRO 6000资源授权单独核实，普通已授权工作持续推进，不再询问是否选择N3。新对话接手后本对话不同时修改研究项目。
-
-### B09验收与影响
-
-V1可复用高阶冲突cover、V2谱能量容量、精确有理oracle、union分支校准、固定显式F/患者契约及OSQP强直接对照落地；46项定向行为测试通过。基线有warm start/factorization/cache及精确Farkas后，原antipodal表面优势消失。固定99个人工报告两法同99/99，单次运行无速度优势结论。异方差六维例中真实J=9/4>q=2，直接QP可认证而候选上界4仍拒；校准单叶I6六错的T=3但union上界6。故两个版本保留为安全计算部件/负对照，不晋级已获实质优势的主算法；不继续无目的添加局部cut。
-
-两次真实执行日期分开：9月19日run01及原测试；9月23日必要公平性修复、同配置run02、最终46测试、三模型分工审查和记录收尾。D030的30分钟总收尾窗口超时，13:11:05Z恢复读时后仅完成保存核验及同步，不追加研究或测试；该偏离据实保留。首次语法/导入入口失败与修前源码保留，不重写run01。实际预算/哈希见manifests/b09_audit.json及b09_file_audit.json。研究增量0关键词/6直接读取、无新文献族/论文缓存；无科学训练、数据/权重获取或服务器。
-
-## B10_N3机制门槛（D032/D033，本批完成）
-
-实际开始2026-09-23T13:41:55Z，截止14:21:55Z，40分钟包含实现/研究和收尾，不借用B09额度；人工CPU≤120秒。用户要求能本机做就继续，确需服务器先形成具体任务/预算请用户开机，主线与原目标保持。
-
-唯一主假设：真实空间操作中可用的少量共享耦合，能否在保留查询符号和异方差成本的条件下压缩共同错误成本前沿，并同时收紧校准T与部署J？条件消元是标准工具，任务结构和跨报告复用能否产生实质进步需要另证，不能把新符号当贡献。详见B09_DESIGN_GATE。
-
-1. Astra ultra先给分解适用条件、完整前沿覆盖/安全界及最小否证；Sol ultra据此实现需要的部分，Luna max负责确定性审计与资料整理。任何模型的同意都不替代证明或实验。
-2. 先用已有异方差、符号冲突与校准叶反例核等价性；不丢交叉残差来强造块分解。一般前沿可指数增长，若结构消失或通用solver吸收收益，停止该机制解释，N3问题仍保留。
-3. 科学比较必须固定强predictor、同L/F/患者信息/风险/成本；把新geometry、score与solver三个轴分开。真正全片比较计入编译、验证、冷启动/摊销、校准UB与部署未决率。V1/V2仅保留为已有筛选/负对照。
-4. R0真实输入仍依赖具体来源/患者去重、物理支持与ST测量误差、合法强表示及训练lineage；当前23患者标签不能证明95%设计充分。资源不足时可先设计无覆盖声明的经验缺陷诊断，不能擅自降低alpha、改单位或用同源样本补K。资源清单沿B07_RESOURCES，不重新无界搜集。
-5. 本批按D032登记40分钟窗口；最多一个新机制版本，CPU人工核查≤120秒；仅实质原文缺口≤2查询/6直接读取、新缓存≤5MiB、work≤250MiB。不自动执行真实训练/大型下载/安装/服务器；运行字段/授权缺失时完成独立可做项并报告具体依赖。到期停止新增研究/实验，保留未完成项。
-
-### B10验收与偏离
-
-受限精确J/T、严格结构拒绝、原矩阵witness及定向6项行为检查完成。run01四例与独立oracle一致；99报告52/52且候选更慢，仅保留精确计算工具。2查询/6读取新增1理论来源族；无下载/训练/服务器。14:29:57Z发现总收尾窗口已超时，此后只保存核验和同步，完整偏离/哈希见manifests/b10_audit.json。
-
-## 当前L2/L3：真实开发输入与查询结构门槛（未运行）
-
-目标仍是具有真实分子研究用途、超过公平强对照的N3方法改进。下一批先审一个来源明确的开发输入包：合法强表示、患者/组织块独立性、物理支持与测量噪声、冻结程序/参照查询、mean/geometry/calibration/evaluation角色。用完整编译矩阵审少共享耦合是否成立，不删除交叉残差或调参制造结构；直接操作校准必须保留为强替代。
-
-本机先做身份/资源与数学契约闭合；未满足条件不启动真实训练。若获授权多患者WSI提特征或拟合需要服务器，提交具体任务/输入/依赖/机器、时间与磁盘预算、停止条件后请用户开机。下批实际启动前另登记有限本机预算；不自动扩大到更多前沿版本、服务器或数据下载。
+The eventual field method needs a valid calibration upper bound from feasible perturbations and a deployment lower bound or verified infeasibility certificate for its radius decision, with unknown/timeout outcomes kept explicit. It must retain max versus sum cost semantics, complete-field versus contracted geometry, native calibration decisions, strict eta, ties, empty attack sets, infinite q, low-rank unreachability and numerical-certificate treatment. An exact small-case oracle is necessary but insufficient; independent theory/implementation review and a fair strong direct alternative remain required. The eventual exit is a distinct hypothesis, derivation and counterexamples, minimal code, evidence appropriate to each claim, and a decisive R0/R1 protocol with budget. If only simple-method equivalence, vacuous certificates or prohibitive cost remain, preserve that negative evidence and redesign.

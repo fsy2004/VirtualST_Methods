@@ -1,13 +1,13 @@
-# B10 计算迁移与近邻边界
+# B10: computational transfer and nearest-neighbor boundary
 
-2026-09-23；本批2关键词、6直接读取，无额外全文缓存；不是全领域更新或饱和检索。结构日志见search_b10_root.jsonl。
+**Search scope (2026-09-23).** This batch used two keyword queries and six direct reads, with no additional full-text cache. It is neither a field-wide update nor a saturated search. The structured record is `search_b10_root.jsonl`.
 
-|原来源与对象|原条件/做法|本任务对应与差异|可支持的判断|
+| Source and original problem | Conditions and method | Correspondence to our problem | Supported conclusion |
 |---|---|---|---|
-|Meng、Gómez、Mazumder，arXiv:2604.11584|带惩罚LTS回归；低维超平面分区与优化结合|本批固定错误数、单侧平方代价和共享扰动正则；校准/发布复用同一攻击对象|分区枚举是已有计算思路；任务特化不自动构成原创方法|
+| Meng, Gómez, and Mazumder, arXiv:2604.11584 | Penalized least-trimmed-squares regression; low-dimensional hyperplane partitioning combined with optimization | Our restricted problem fixes an error count, uses one-sided squared costs and regularized shared perturbations, and reuses the same attack object for calibration and release | Partition enumeration is an existing computational idea. Adapting it to this task does not, by itself, establish a novel method. |
 
-依据为[官方v1正文§1、§2.2](https://arxiv.org/html/2604.11584v1)；[当前元信息](https://arxiv.org/abs/2604.11584)显示v2于2026-04-14更新。本批读了v1局部正文和v2摘要，未核v2正文差异、源码或其性能。
+The evidence is the [official v1 text, §§1 and 2.2](https://arxiv.org/html/2604.11584v1). [Current metadata](https://arxiv.org/abs/2604.11584) show that v2 was updated on 2026-04-14. This batch read local portions of the v1 full text and the v2 abstract. Changes in the v2 full text, source code, and performance were not checked.
 
-另一搜索候选[Zuo, arXiv:2203.10387](https://arxiv.org/abs/2203.10387)已由作者撤回，官方备注为重大技术缺陷；仅保留排除记录，不用其定理/算法支撑本项目。
+Another search candidate, [Zuo, arXiv:2203.10387](https://arxiv.org/abs/2203.10387), was withdrawn by its author; the official notice cites substantial technical flaws. It remains in the exclusion record only. We do not use its theorem or algorithm as support.
 
-本项目独立推导的待验项是：在原矩阵恰具一个共享列与独占局部列、等权查询时，错误数的严格门槛转为取k个最小单侧代价；按激活/排序交点覆盖实轴，在每个区间精确求二次最小值。核查原矩阵是必要条件，不能通过丢交叉残差制造这一结构。异方差与校准叶反例用于验算；真实结构频率、患者用途、全片规模和相对成熟求解器的收益仍未建立。条件消元、排序和分区均不能单独作为新颖性主张。
+**Project-specific derivation requiring further examination.** If the original matrix truly has one shared column, mutually exclusive local columns, and equally weighted queries, the strict threshold on the number of errors reduces to selecting the `k` smallest one-sided costs. Activation and ordering intersections partition the real line, and the quadratic minimum can be computed exactly within each interval. This structure must be checked on the original matrix; deleting cross residuals cannot be used to manufacture it. The heteroscedastic and calibration-leaf counterexamples serve as arithmetic checks. We have not established how often the structure occurs in real data, whether it supports patient-level use, whether it scales to whole slides, or whether it improves on a mature solver. Conditional elimination, sorting, and partitioning are not standalone novelty claims.

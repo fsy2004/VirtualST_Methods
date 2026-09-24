@@ -1,0 +1,281 @@
+{
+  "schema": "virtualst.english_core_editorial_receipt.v1",
+  "created_at_utc": "2026-09-24T12:04:23.269659+00:00",
+  "scope": "English editorial reconstruction from the complete Chinese snapshots; not a line-by-line translation or a new scientific validation.",
+  "provenance_manifest": "archive/20260924_pre_english/manifest.json",
+  "source_manifest_sha256": "d9d0567dbf837db30bfc8491b40ca5a70eadcb9c3e3f61f7601319bd2bd1ac03",
+  "files": {
+    "USER_RESEARCH_PROMPT.md": {
+      "original_archive_path": "archive/20260924_pre_english/USER_RESEARCH_PROMPT.md",
+      "original_sha256": "3074d6b77664cf10b2d55a0989930cc0b752619c30e211f3f79abb2c8f48f350",
+      "matches_archive_manifest": true,
+      "rewritten_sha256_at_receipt": "6ffec05f0d58b21f19536ced5c9ddd11f9817ddbda644da2406cbe9e3a9eeb2f",
+      "original_lines": 350,
+      "rewritten_lines": 156,
+      "original_paragraphs": 147,
+      "rewritten_paragraphs": 72,
+      "original_headings": 25,
+      "rewritten_headings": 18,
+      "remaining_cjk_characters": "",
+      "coverage": {
+        "original_sections_1_to_8": [
+          "1 scope/inherited work",
+          "2 scientific principles",
+          "3 project/Git/provenance",
+          "4 Stage 0-8 research sequence",
+          "5 eight anti-leakage/assumption guardrails",
+          "6 budgets and course correction",
+          "7 files/resources/authorization",
+          "8 original first-entry and continuity instructions"
+        ],
+        "stage_ids": [
+          "Stage 0",
+          "Stage 1",
+          "Stage 2",
+          "Stage 3",
+          "Stage 4",
+          "Stage 5",
+          "Stage 6",
+          "Stage 7",
+          "Stage 8"
+        ],
+        "guardrail_ids": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "review_note": "All original substantive requirements were read and restated in English; section order and paragraphs were edited for clarity, not translated sentence by sentence."
+      }
+    },
+    "AGENTS.md": {
+      "original_archive_path": "archive/20260924_pre_english/AGENTS.md",
+      "original_sha256": "7915bffa25b3f37892ca35e3780e685ff725d72ebde5b80786fa520d231e3d03",
+      "matches_archive_manifest": true,
+      "rewritten_sha256_at_receipt": "47f7ede2ef4a8ed9df626f726a8bac16c2ae0be3c8fd860346a01a7177d62ffb",
+      "original_lines": 32,
+      "rewritten_lines": 29,
+      "original_paragraphs": 7,
+      "rewritten_paragraphs": 9,
+      "original_headings": 3,
+      "rewritten_headings": 4,
+      "remaining_cjk_characters": "",
+      "coverage": {
+        "review_note": "Restored project-specific operating rules, complete prompt reread, active English files and Chinese chat."
+      }
+    },
+    "README.md": {
+      "original_archive_path": "archive/20260924_pre_english/README.md",
+      "original_sha256": "b27636bce637426c9638486f65a1f680729b4ac523a9c411b543a3e7fe19cebb",
+      "matches_archive_manifest": true,
+      "rewritten_sha256_at_receipt": "8e94782636edf133bf4e44ae7bbe14c1610320c5bb765eaa108f8bb582099197",
+      "original_lines": 43,
+      "rewritten_lines": 50,
+      "original_paragraphs": 18,
+      "rewritten_paragraphs": 22,
+      "original_headings": 2,
+      "rewritten_headings": 4,
+      "remaining_cjk_characters": "",
+      "coverage": {
+        "review_note": "Current entry and historical reproducible route; B10 negative finding and D034 next tasks."
+      }
+    },
+    "STATE.md": {
+      "original_archive_path": "archive/20260924_pre_english/STATE.md",
+      "original_sha256": "f94dee0d28e7289e2fb34f92d20e51618fc0bd303554be377de0292e4d7b7560",
+      "matches_archive_manifest": true,
+      "rewritten_sha256_at_receipt": "2311e2eb1d9d2d16e5675948ac1cd4265eaae4a35911ca94e578eb33cd6dc239",
+      "original_lines": 48,
+      "rewritten_lines": 47,
+      "original_paragraphs": 19,
+      "rewritten_paragraphs": 24,
+      "original_headings": 6,
+      "rewritten_headings": 7,
+      "remaining_cjk_characters": "",
+      "coverage": {
+        "review_note": "Current B10/B09/evidence limits and provisional B11 run01, with D034 next tasks."
+      }
+    },
+    "HANDOFF_N3.md": {
+      "original_archive_path": "archive/20260924_pre_english/HANDOFF_N3.md",
+      "original_sha256": "a74903de3fdce4616796e416ea1914dec1d6b8d89ee42885f4705a10e1e102f8",
+      "matches_archive_manifest": true,
+      "rewritten_sha256_at_receipt": "c05724eb75bf59f633d035be3a4d5fa6172296e5966d5b13449d706ce88fe13a",
+      "original_lines": 64,
+      "rewritten_lines": 49,
+      "original_paragraphs": 25,
+      "rewritten_paragraphs": 25,
+      "original_headings": 7,
+      "rewritten_headings": 6,
+      "remaining_cjk_characters": "",
+      "coverage": {
+        "review_note": "Current N3 handoff, historical method findings, limits, and immediate two-track work."
+      }
+    },
+    "DECISIONS.md": {
+      "original_archive_path": "archive/20260924_pre_english/DECISIONS.md",
+      "original_sha256": "2fd31da2c97d9cad5a553c534b6242ee0532f706b4a925323c84da8d361f72c3",
+      "matches_archive_manifest": true,
+      "rewritten_sha256_at_receipt": "3eae75fc7b166f655b2e93837b9caa3c92c1bf0b39c656e099a1a1bdf9542993",
+      "original_lines": 283,
+      "rewritten_lines": 221,
+      "original_paragraphs": 123,
+      "rewritten_paragraphs": 111,
+      "original_headings": 34,
+      "rewritten_headings": 36,
+      "remaining_cjk_characters": "",
+      "coverage": {
+        "original_decision_ids": [
+          "D001",
+          "D002",
+          "D003",
+          "D004",
+          "D005",
+          "D006",
+          "D007",
+          "D008",
+          "D009",
+          "D010",
+          "D011",
+          "D012",
+          "D013",
+          "D014",
+          "D015",
+          "D016",
+          "D017",
+          "D018",
+          "D019",
+          "D020",
+          "D021",
+          "D022",
+          "D023",
+          "D024",
+          "D025",
+          "D026",
+          "D027",
+          "D028",
+          "D029",
+          "D030",
+          "D031",
+          "D032",
+          "D033"
+        ],
+        "added_decision_ids": [
+          "D034"
+        ],
+        "review_note": "Every historical D001-D033 entry retains its ID, date, factual outcome, limit and status; D034 records the new instruction."
+      },
+      "historical_ids_present": true,
+      "added_D034_present": true
+    },
+    "PLAN.md": {
+      "original_archive_path": "archive/20260924_pre_english/PLAN.md",
+      "original_sha256": "0a275d223a4599fcd354ad84447b8f9fb370c7f9c232fccc5f087edf06e60512",
+      "matches_archive_manifest": true,
+      "rewritten_sha256_at_receipt": "b7d0ff1efa6860511c7bcaa27774117216af5f0d68a189539f0c7c6dbe4d1a65",
+      "original_lines": 203,
+      "rewritten_lines": 118,
+      "original_paragraphs": 68,
+      "rewritten_paragraphs": 53,
+      "original_headings": 24,
+      "rewritten_headings": 20,
+      "remaining_cjk_characters": "",
+      "coverage": {
+        "historical_batches": [
+          "B03",
+          "B04",
+          "B05",
+          "withdrawn default B06",
+          "B06_METHOD",
+          "B07",
+          "historical R0",
+          "B08",
+          "B09",
+          "B10"
+        ],
+        "current_levels": [
+          "L0",
+          "L1",
+          "L2",
+          "L3"
+        ],
+        "review_note": "Historical scopes, budgets, outcomes and deviations retained; root corrected the exact original Stage 0-8 meanings and updated active B11 from provisional run01 to the final negative computational comparison with public-source preparation in parallel."
+      }
+    }
+  },
+  "requirement_coverage_map": {
+    "original_sections_1_to_8": [
+      "1 scope/inherited work",
+      "2 scientific principles",
+      "3 project/Git/provenance",
+      "4 Stage 0-8 research sequence",
+      "5 eight anti-leakage/assumption guardrails",
+      "6 budgets and course correction",
+      "7 files/resources/authorization",
+      "8 original first-entry and continuity instructions"
+    ],
+    "stage_ids": [
+      "Stage 0",
+      "Stage 1",
+      "Stage 2",
+      "Stage 3",
+      "Stage 4",
+      "Stage 5",
+      "Stage 6",
+      "Stage 7",
+      "Stage 8"
+    ],
+    "guardrail_ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "review_note": "All original substantive requirements were read and restated in English; section order and paragraphs were edited for clarity, not translated sentence by sentence."
+  },
+  "claims_or_actions_changed_from_historical_source": [
+    {
+      "id": "D034",
+      "change": "The user's 2026-09-24 instruction makes active research/evidence files English and conversation Chinese; read the entire original, then write coherent English rather than sentence-level translation.",
+      "authority": "current user instruction passed by lead"
+    },
+    {
+      "id": "current_L2_L3",
+      "change": "The B11 method-gain test and limited public-source preparation run in parallel, per outputs/B11_RESEARCH_REALIGNMENT.md and lead's current assignment.",
+      "authority": "D034 and B11 realignment"
+    },
+    {
+      "id": "B11_final_current_state",
+      "change": "Root integrated run01/run02 artificial comparisons and limited public-source preparation; no net gain over the strongest comparator, no patient-level scientific claim.",
+      "authority": "outputs/B11_RESULTS.md and root integration"
+    }
+  ],
+  "remaining_cjk_identifiers_only": [],
+  "checks": {
+    "all_original_archive_hashes_match_manifest": true,
+    "all_rewritten_files_no_cjk": true,
+    "decisions_D001_D034_present": true
+  },
+  "limitations": "Section and paragraph counts measure editorial restructuring, not claim-level identity. The coverage map documents source review and explicit root QA corrections; hashes are an administrative snapshot and must be refreshed if core files change again.",
+  "editorial_qa_corrections": [
+    {
+      "issue": "Initial PLAN L1 reconstruction reassigned original Stage 0-8 meanings.",
+      "correction": "Root restored the original stage sequence and descriptions, including Stage 1 unified literature audit and Stage 7 frozen independent confirmation.",
+      "status": "corrected in PLAN.md by root; checked by current heading/section receipt"
+    },
+    {
+      "issue": "Initial PLAN diagonal sanity prose said two required attack costs even though strict eta=1/3 for six equal-weight rows requires three.",
+      "correction": "Root corrected the count and explicit sum to 1/4 + 1 + 1 = 9/4.",
+      "status": "corrected in PLAN.md by root"
+    }
+  ],
+  "updated_at_utc": "2026-09-24T12:18:55.238066+00:00"
+}

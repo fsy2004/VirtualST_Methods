@@ -1,0 +1,12 @@
+{
+  "scope": "Post-comparison mathematical calibration-score check, not patient calibration or new timing search",
+  "registered_masks": [
+    "all_false",
+    "all_true",
+    "alternating_even",
+    "last_ceiling_half"
+  ],
+  "input": "run02/result.json repetition=0 complete report intervals",
+  "target": "T_F is max J over observed bad FULL reports; labels do not restrict the attack universe",
+  "oracle": "Independent exact_family_score on original B and full reports"
+}

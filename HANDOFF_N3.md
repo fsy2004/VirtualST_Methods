@@ -1,8 +1,14 @@
 # N3 continuation handoff
 
-Current update, 2026-09-25, D038-D043: B12 is closed without comparative gain. All 204 raw core files are publisher-verified. RNA-blind review froze 67 eligible sections in 23 author-reported patient groups, 30,187 spots; BC23903_C2 is quarantined. The local Kaiko frozen-encoder job is RUNNING, not complete. No real readout is fitted. Current STATE.md and live receipts govern; no server need is established.
+Current update, 2026-09-25, D038-D044: B12 is closed without comparative gain. All 204 raw core files are publisher-verified. RNA-blind review froze 67 eligible sections in 23 author-reported patient groups, 30,187 spots; BC23903_C2 is quarantined. The inherited encoder completed and independent feature verification passed. The single real R0 readout is RUNNING; inspect its receipt before acting. No completed predictive result or server need is established.
 
 ## Exact active handoff checkpoint
+
+The active computation is now the one `src.run_r0_stnet --run` process, PID 29108, creation time 1790269617.8612175, original tool session 7993. Sole repository remains `C:\Users\fsy\Desktop\VirtualST_Methods`; continuation entry HEAD is `2301c1317317e27c762000e4d2c99e56a5de91ec`. The exact invocation and process snapshot are in `experiments/R0_STNET/readout_run01_live_identity.json`. Status is `data/derived/R0_STNET/run01/receipt.json`; stdout is `experiments/R0_STNET/readout_run01_stdout.txt`; the original launcher will write `readout_run01_execution_receipt.json` on completion or failure. Do not duplicate it, rewrite its receipt, or change code/configuration while it runs. The original 1800-process-CPU-second ceiling is not renewed by recovery. Preserve failed outputs before diagnosing any failure.
+
+`feature_verification.json` passed all 67 files. `preflight_run01_receipt.json` has exit 0 and its full stdout freezes 11,790 common headers plus patient roles. `manifests/r0_run_config.json` is the active config. After successful completion, independently audit actual patient/fold results and apply the unchanged descriptive gate. The scoped Sol reporting agent owns only `experiments/R0_STNET/summarize_readout.py`, `outputs/R0_DESCRIPTIVE_RESULTS.md` and `experiments/R0_STNET/descriptive_results_audit.json`; root owns integration. Independent Astra source review is complete/read-only and awaits results. No old agent may write. Latest recovery is `manifests/context_recovery_r0_execution_20260925_01.json`; current STATE.md records D044. The original encoder/launch details below are retained as historical execution provenance, not an active job.
+
+## Previous encoder transfer checkpoint (completed under D044)
 
 Sole repository: `C:\Users\fsy\Desktop\VirtualST_Methods`, branch `main`, entry base `b7c5e5df9abcc9415e3cbb0742b30f73bb57c141`. Inspect live Git for the new checkpoint commit and task-owned live run files. Do not clone or open another source checkout. A projectless launcher task may have a different cwd; always set the sole repository explicitly.
 

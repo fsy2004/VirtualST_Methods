@@ -1,0 +1,131 @@
+{
+  "schema": "virtualst.context_recovery.v2",
+  "utc": "2026-09-24T17:04:04.210202+00:00",
+  "repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "git_head": "2301c1317317e27c762000e4d2c99e56a5de91ec",
+  "git_status": "?? experiments/R0_STNET/encoder_run01.json\n?? experiments/R0_STNET/encoder_run01_stdout.txt\n",
+  "full_read": [
+    "AGENTS.md",
+    "USER_RESEARCH_PROMPT.md",
+    "PLAN.md",
+    "STATE.md",
+    "HANDOFF_N3.md",
+    "protocols/R0_STNET_DESCRIPTIVE.md",
+    "manifests/r0_continuation_checkpoint.json"
+  ],
+  "decision_ranges": [
+    "D034",
+    "D038-D043"
+  ],
+  "checkpoint_checks": {
+    "AGENTS.md": {
+      "expected": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f",
+      "actual": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f",
+      "matches": true
+    },
+    "USER_RESEARCH_PROMPT.md": {
+      "expected": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "actual": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "matches": true
+    },
+    "PLAN.md": {
+      "expected": "06b81d764368f3475c2bdd1bd4889a3db682527e8390d4910c1d56ffbdfc973c",
+      "actual": "06b81d764368f3475c2bdd1bd4889a3db682527e8390d4910c1d56ffbdfc973c",
+      "matches": true
+    },
+    "STATE.md": {
+      "expected": "1aef2cf489da8ebb866339cacdd596e0e0566875ce122faca7add45c3c2e25b3",
+      "actual": "1aef2cf489da8ebb866339cacdd596e0e0566875ce122faca7add45c3c2e25b3",
+      "matches": true
+    },
+    "HANDOFF_N3.md": {
+      "expected": "1b8f6e45d95e6d1f9abc50738bfdb70d9768b9ff2e094666fe9774f813971886",
+      "actual": "1b8f6e45d95e6d1f9abc50738bfdb70d9768b9ff2e094666fe9774f813971886",
+      "matches": true
+    },
+    "DECISIONS.md": {
+      "expected": "da9a4398602e88d420d1a5eef5490dd3900d69526a5195af5bf3034bfa94b958",
+      "actual": "da9a4398602e88d420d1a5eef5490dd3900d69526a5195af5bf3034bfa94b958",
+      "matches": true
+    },
+    "protocols/R0_STNET_DESCRIPTIVE.md": {
+      "expected": "fa0e23e407029d88f61e7d169931edc12ff64bff37bc0d923afd6e6f1e9e489a",
+      "actual": "fa0e23e407029d88f61e7d169931edc12ff64bff37bc0d923afd6e6f1e9e489a",
+      "matches": true
+    },
+    "manifests/r0_cohort_qc.json": {
+      "expected": "e76403abffc05bab4f408bb82c0effaa6b280240fcfac91f3834c3104e3f5085",
+      "actual": "e76403abffc05bab4f408bb82c0effaa6b280240fcfac91f3834c3104e3f5085",
+      "matches": true
+    },
+    "manifests/r0_encoder_resources.json": {
+      "expected": "33948a8d90d8ff15f444cdf63f06f0fc5ea4a5a84939a0a8e5786428ed0dfab1",
+      "actual": "33948a8d90d8ff15f444cdf63f06f0fc5ea4a5a84939a0a8e5786428ed0dfab1",
+      "matches": true
+    },
+    "src/stnet_input.py": {
+      "expected": "7c33fd17301a3ade29d36cb44133d60a891bc8486cff7ba664b2413b421b2154",
+      "actual": "7c33fd17301a3ade29d36cb44133d60a891bc8486cff7ba664b2413b421b2154",
+      "matches": true
+    },
+    "src/frozen_kaiko_encoder.py": {
+      "expected": "98a5a90890104905bc514b99b5b8e26e1a55ee8ee8c0e506f1aae1a3bc477a94",
+      "actual": "98a5a90890104905bc514b99b5b8e26e1a55ee8ee8c0e506f1aae1a3bc477a94",
+      "matches": true
+    },
+    "src/r0_readout.py": {
+      "expected": "0b688c76f91d72230dd1d70c2e97323a14cbf0711f6339d05a2e3badbb336712",
+      "actual": "0b688c76f91d72230dd1d70c2e97323a14cbf0711f6339d05a2e3badbb336712",
+      "matches": true
+    },
+    "src/r0_geometry.py": {
+      "expected": "0fc9047051dfcd0faabced7b6c7d71e5676d2f5f66b099d04b082e22089a16f8",
+      "actual": "0fc9047051dfcd0faabced7b6c7d71e5676d2f5f66b099d04b082e22089a16f8",
+      "matches": true
+    },
+    "src/run_r0_stnet.py": {
+      "expected": "06da5d7b79ee7a1f7d3fe60d2afafc8f2d12b6df5f317f8a701ba1dbb2c75c16",
+      "actual": "06da5d7b79ee7a1f7d3fe60d2afafc8f2d12b6df5f317f8a701ba1dbb2c75c16",
+      "matches": true
+    },
+    "experiments/R0_STNET/verify_frozen_features.py": {
+      "expected": "4426fb0b68ec0ba8b47629d8dc104d769579422b162bb4c91b13e8aea2ce8f3c",
+      "actual": "4426fb0b68ec0ba8b47629d8dc104d769579422b162bb4c91b13e8aea2ce8f3c",
+      "matches": true
+    },
+    "experiments/R0_STNET/register_readout.py": {
+      "expected": "a661e11e18339c313117770ba424aac65b204c76cd9ab94156851e774c68fc02",
+      "actual": "a661e11e18339c313117770ba424aac65b204c76cd9ab94156851e774c68fc02",
+      "matches": true
+    },
+    "experiments/R0_STNET/driver_repair/repair_receipt.json": {
+      "expected": "09162617ed33f1f3d1feb2efded3567d9490f25859d2ab5e28d1f67e32a4869f",
+      "actual": "09162617ed33f1f3d1feb2efded3567d9490f25859d2ab5e28d1f67e32a4869f",
+      "matches": true
+    },
+    "experiments/R0_STNET/driver_repair_review.json": {
+      "expected": "b51b1397b028a3e6238212926bd825141d24e534c5f885917ea2c241f32ff8cb",
+      "actual": "b51b1397b028a3e6238212926bd825141d24e534c5f885917ea2c241f32ff8cb",
+      "matches": true
+    },
+    "outputs/verification.json": {
+      "expected": "7d8bb08d7534e5d43448a506160998cc74b5e5797ee5a75172a1eacfcc6e0f5e",
+      "actual": "7d8bb08d7534e5d43448a506160998cc74b5e5797ee5a75172a1eacfcc6e0f5e",
+      "matches": true
+    }
+  },
+  "encoder_reconciliation": {
+    "status": "complete",
+    "sections": 67,
+    "started_at_utc": "2026-09-24T16:38:00.992476+00:00",
+    "wall_seconds": 1473.7810000000027,
+    "receipt_sha256": "449674b5df6af070bd7171e78d7cb98a46f2fbd1b2eaeeb2e861f6aa203bb8ea",
+    "inherited_pids_alive": {
+      "19368": false,
+      "2652": false
+    }
+  },
+  "ownership": "This task owns all new work; prior agents frozen. Encoder completed. New Astra ultra audit is read-only.",
+  "next": "Independent frozen feature verification, register config, save preflight, then bounded run; no completed scientific readout yet.",
+  "reconciliation": "N3 unchanged; B12 closed without gain. All checkpoint stable hashes match. Historical pilot adapter recovery is reconstructed from FileChange events, not original retention. No duplicate repository, extraction, install, download, or server."
+}

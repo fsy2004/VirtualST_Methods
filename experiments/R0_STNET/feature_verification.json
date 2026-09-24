@@ -1,0 +1,581 @@
+{
+  "schema": "virtualst.r0_feature_verification.v1",
+  "verified_at_utc": "2026-09-24T17:04:07.847692+00:00",
+  "verification_status": "passed",
+  "scope": "Independent metadata and embedding verification; no RNA values or model fitting read",
+  "receipt_path": "experiments/R0_STNET/encoder_run01.json",
+  "receipt_sha256": "449674b5df6af070bd7171e78d7cb98a46f2fbd1b2eaeeb2e861f6aa203bb8ea",
+  "receipt_status": "complete",
+  "cohort_qc_path": "manifests/r0_cohort_qc.json",
+  "cohort_qc_sha256": "e76403abffc05bab4f408bb82c0effaa6b280240fcfac91f3834c3104e3f5085",
+  "resource_path": "manifests/r0_encoder_resources.json",
+  "resource_sha256": "33948a8d90d8ff15f444cdf63f06f0fc5ea4a5a84939a0a8e5786428ed0dfab1",
+  "catalog_sha256": "e495009f14825259f519ca8ed41b0b54e1086051e8a85594905159a68888a7f1",
+  "source_code_sha256": {
+    "encoder_code_sha256": "98a5a90890104905bc514b99b5b8e26e1a55ee8ee8c0e506f1aae1a3bc477a94",
+    "adapter_code_sha256": "7c33fd17301a3ade29d36cb44133d60a891bc8486cff7ba664b2413b421b2154",
+    "resource_manifest_sha256": "33948a8d90d8ff15f444cdf63f06f0fc5ea4a5a84939a0a8e5786428ed0dfab1",
+    "input_manifest_sha256": "e495009f14825259f519ca8ed41b0b54e1086051e8a85594905159a68888a7f1",
+    "catalog_manifest_sha256": "e495009f14825259f519ca8ed41b0b54e1086051e8a85594905159a68888a7f1"
+  },
+  "model_weight_local_sha256": "a7fce9a8bd97f4ab005facde9059489461ae085f91f2ece102f71a6d602a3c78",
+  "section_count_expected": 67,
+  "section_count_verified": 67,
+  "patient_count_verified": 23,
+  "spot_count_verified": 30187,
+  "derived_embedding_bytes_verified": 87108943,
+  "derived_embedding_byte_cap": 167772160,
+  "checks": [
+    "NPZ SHA256 vs completed receipt",
+    "exact QC spot IDs and order",
+    "patient and section identity",
+    "finite float32 N x 768 embeddings",
+    "original XY and grid IDs vs hashed coordinate source CSV",
+    "NPZ/QC/receipt uniform source, model, preprocessing and code provenance",
+    "source file presence and declared sizes",
+    "aggregate derived byte cap"
+  ],
+  "limitations": [
+    "Raw image/count SHA256 values inherited from previously verified acquisition and QC; not rehashed here",
+    "Feature integrity and provenance do not establish registration accuracy, pretraining nonoverlap, prediction quality or scientific validity"
+  ],
+  "sections": [
+    {
+      "section": "BC23287_C1",
+      "patient_id": "BC23287",
+      "spot_count": 256,
+      "output_bytes": 740139,
+      "output_sha256": "528b32fba06a1d6287dab2124a0c7a0ddfa1fc5c2f28faf1221cd44c75fdba5a",
+      "source_coordinate_sha256": "740b996843ae5d38dab7da6d8ffd2d01453e411f36166b7e7e129132b1ea6b3c"
+    },
+    {
+      "section": "BC23287_C2",
+      "patient_id": "BC23287",
+      "spot_count": 334,
+      "output_bytes": 964540,
+      "output_sha256": "d2d032fd1da1d1119a5bf8c3231a95f2a4e119fae840db5119cfc6af77432c6f",
+      "source_coordinate_sha256": "ed020be1dc991d630ae6de7da89ca7e84843518754ffa07731480a60a43834f3"
+    },
+    {
+      "section": "BC23287_D1",
+      "patient_id": "BC23287",
+      "spot_count": 357,
+      "output_bytes": 1030982,
+      "output_sha256": "c1298881c8e5bc1435a73ebc2aef7d895c536512b044a5dafa0e5dec9b62c2e3",
+      "source_coordinate_sha256": "bb4661524cfafcd7ec57cc396e7094bee1d54e38a3f1c94f6ec493cc45de9853"
+    },
+    {
+      "section": "BC23450_D2",
+      "patient_id": "BC23450",
+      "spot_count": 316,
+      "output_bytes": 912765,
+      "output_sha256": "bd7bc275e516ef12b2c568ef8a5e5cc0e456adc62e53d289978c8d3a00b957d9",
+      "source_coordinate_sha256": "253e3364cf59006a0a12d663286f9364b52f0b2648d51fe8669e7f549031fba6"
+    },
+    {
+      "section": "BC23450_E1",
+      "patient_id": "BC23450",
+      "spot_count": 301,
+      "output_bytes": 869642,
+      "output_sha256": "f4c1af907947fbbf847417734caf9d5d7d6ebec0b353afbbff346c7979479fad",
+      "source_coordinate_sha256": "b7b4c7ec04f95f91ca95e8f6008cdd353738277b38f81b6a267ad11b2bd10ba6"
+    },
+    {
+      "section": "BC23450_E2",
+      "patient_id": "BC23450",
+      "spot_count": 318,
+      "output_bytes": 918452,
+      "output_sha256": "ea096e3bd2a6cbe9c58e420574d4c875806f29941915196dccd27f1da6704f21",
+      "source_coordinate_sha256": "794502e0ef33170447303601629f891173a74ccec692d20ad3cc72f72bf41ee6"
+    },
+    {
+      "section": "BC23901_C2",
+      "patient_id": "BC23901",
+      "spot_count": 292,
+      "output_bytes": 843695,
+      "output_sha256": "34f61d6bd38dad95d2cc360e21ef4e092f314d2f4d12ec715bce0420359df4be",
+      "source_coordinate_sha256": "49dc093ca5a8167b5a8693c7fe509f4574aedb12a9dda4c7fbba67565512aba2"
+    },
+    {
+      "section": "BC23901_D1",
+      "patient_id": "BC23901",
+      "spot_count": 297,
+      "output_bytes": 858055,
+      "output_sha256": "c7a8facdc2f48c5f062b5771be35f864fcc6d820f9861864775b346b752558bd",
+      "source_coordinate_sha256": "7e111d10168fd030082ed235a0b2bb3df82b9cfcfdc031b81c7cb3856ea76cf9"
+    },
+    {
+      "section": "BC23944_D2",
+      "patient_id": "BC23944",
+      "spot_count": 414,
+      "output_bytes": 1195226,
+      "output_sha256": "e9762ab5d08539e40bc1ae678d12647ed9a04b893965ab2412f6387d9b2e1f00",
+      "source_coordinate_sha256": "0445d47d75b04954f4f4827f60f72b37e7ef4bf108969db89e54de012c98c00b"
+    },
+    {
+      "section": "BC23944_E1",
+      "patient_id": "BC23944",
+      "spot_count": 423,
+      "output_bytes": 1220996,
+      "output_sha256": "2d05540a2858072de576246050602b8eb905b794bfb8adc704fc46137abf87f8",
+      "source_coordinate_sha256": "4c2c13b491a3776f27efecea925198d901c458a92cee6afc61b9e1dd0d91878d"
+    },
+    {
+      "section": "BC23944_E2",
+      "patient_id": "BC23944",
+      "spot_count": 403,
+      "output_bytes": 1163466,
+      "output_sha256": "5240694a65a19b9c89295dc4f7f26f44212342e2d355b2f01c11868b3a46c30a",
+      "source_coordinate_sha256": "04027ef5697d4abf8259ef40290bef7da021ca967c28ef95c5d18718379e5b8c"
+    },
+    {
+      "section": "BC24220_D2",
+      "patient_id": "BC24220",
+      "spot_count": 432,
+      "output_bytes": 1245710,
+      "output_sha256": "91ae496fb5636fb0b585d7d8978c6541bb2a06636809f3495b01df4539af9bab",
+      "source_coordinate_sha256": "83b66a2fef5118b08b19f7e34ea98faaf7881ac746b1867eb2b3f1f180d90c7f"
+    },
+    {
+      "section": "BC24220_E1",
+      "patient_id": "BC24220",
+      "spot_count": 428,
+      "output_bytes": 1234636,
+      "output_sha256": "96135526f0c37d38dd1364ffd5a8cc51535b08bce40b58e68944afaec888e0dc",
+      "source_coordinate_sha256": "48ab1c0e43310ab599d7202841bac36dcfb76e44f32caa7a73d603152f3cb14a"
+    },
+    {
+      "section": "BC24220_E2",
+      "patient_id": "BC24220",
+      "spot_count": 437,
+      "output_bytes": 1260672,
+      "output_sha256": "8412c13b53514f2a60cc66ac075b466f29eda274c2dd6619ff27c49f4015d4c4",
+      "source_coordinate_sha256": "cdc84c608b47c28debbcdcef524cfd6d21de8b31b8aa0fe6271ef4531ef0b59f"
+    },
+    {
+      "section": "BC23567_D2",
+      "patient_id": "BC23567",
+      "spot_count": 587,
+      "output_bytes": 1692503,
+      "output_sha256": "1ca3473c69ecefb59afd2a82b90317baa7327e2396c3d8cae42322acf89d30b4",
+      "source_coordinate_sha256": "2b8270493e05250fea702d591174ac35751f44b30f8720b29051842cecc3d979"
+    },
+    {
+      "section": "BC23567_E1",
+      "patient_id": "BC23567",
+      "spot_count": 572,
+      "output_bytes": 1649562,
+      "output_sha256": "f91366a96f28dc8c75b19a43a8fe3d31db7c320b5288170edc4a3f63674d9106",
+      "source_coordinate_sha256": "ef8afd4269cc237652e2f7ae4efae80239cd5e396e96da40ecacb7c5ed92718b"
+    },
+    {
+      "section": "BC23567_E2",
+      "patient_id": "BC23567",
+      "spot_count": 570,
+      "output_bytes": 1643601,
+      "output_sha256": "812496a1b559431edb032717da1176777079b0997a6cdc4fc4199dfc67f553d3",
+      "source_coordinate_sha256": "6fe893ad4ef05984594b692ca912793958e8b04a21160079a62ddfe5345a4a97"
+    },
+    {
+      "section": "BC23810_D2",
+      "patient_id": "BC23810",
+      "spot_count": 691,
+      "output_bytes": 1995211,
+      "output_sha256": "5b132de1d05a6a05a30d9d5bfa17bca1d9522b18e92e5736488c60071bed3fe0",
+      "source_coordinate_sha256": "46907f2e92e89e89cf7bfb0a5fc6d3c81b36fe193a8bbeeddd9413b2327c6c67"
+    },
+    {
+      "section": "BC23810_E1",
+      "patient_id": "BC23810",
+      "spot_count": 695,
+      "output_bytes": 2003273,
+      "output_sha256": "d1fd2473ddabb7ea7cc859263767cc511da14e0c1c917816ac7dacbbd54b5d91",
+      "source_coordinate_sha256": "4a348e929df524e2fb5de2909ddc85b3600cf93d01dffa78389413b106f8e45c"
+    },
+    {
+      "section": "BC23810_E2",
+      "patient_id": "BC23810",
+      "spot_count": 713,
+      "output_bytes": 2054766,
+      "output_sha256": "b316a499509f6bb071f2bb7314493f53fdae4294d17886af9c380a1a25242878",
+      "source_coordinate_sha256": "2e94c12a6e4ca2d00e1363e94afc7e9cd8c1c1a9a0a7d64156a31fd31db71dc9"
+    },
+    {
+      "section": "BC23903_C1",
+      "patient_id": "BC23903",
+      "spot_count": 441,
+      "output_bytes": 1272604,
+      "output_sha256": "562f08dedf66fb852c97fffbfedb79c107997670d927ec31e65c38032193d6af",
+      "source_coordinate_sha256": "27b5c38bbc2fba2939c6dde84ba97b903d8183f0563b5bd08f476ee9cf005319"
+    },
+    {
+      "section": "BC23903_D1",
+      "patient_id": "BC23903",
+      "spot_count": 464,
+      "output_bytes": 1338907,
+      "output_sha256": "47ee3762e54770b7b2e656d1e834e954a816fb82d0d69ecb20e30afb9f7b3532",
+      "source_coordinate_sha256": "2dcbb43f0cb4f042eac148d9bfc54b6fa51c3114cfd1e365c3ac21cb8628dbbc"
+    },
+    {
+      "section": "BC24044_D2",
+      "patient_id": "BC24044",
+      "spot_count": 614,
+      "output_bytes": 1769939,
+      "output_sha256": "8788f9affc52b59ef0dc586453f817b41578fed557b11f5dbf9f6f509ec3760c",
+      "source_coordinate_sha256": "20f491d31dc0584028a60159240e28ab5c3a5982b56dbaa22bb4fafa26c07946"
+    },
+    {
+      "section": "BC24044_E1",
+      "patient_id": "BC24044",
+      "spot_count": 603,
+      "output_bytes": 1738533,
+      "output_sha256": "bc100ccd2d535b32a3c3cfd4d55507aecc3e26f4c31c98a434faad791b5c2116",
+      "source_coordinate_sha256": "36b676f09782ecfe7e4dfbcc068b48f88c71c91020ff9215e5f2a3b3fb1fd94b"
+    },
+    {
+      "section": "BC24044_E2",
+      "patient_id": "BC24044",
+      "spot_count": 511,
+      "output_bytes": 1474104,
+      "output_sha256": "93246ce1ff101d673124fdc7329473b2db2f8d301536acee8ee5358080633c93",
+      "source_coordinate_sha256": "5ed983ea4f053f6a8db9dc0a9fbe8fa3ad673ec85548514df9fc90451244621c"
+    },
+    {
+      "section": "BC24105_C1",
+      "patient_id": "BC24105",
+      "spot_count": 325,
+      "output_bytes": 938998,
+      "output_sha256": "66df54a6056bcb30f007269408dcc30dfb80946c056935e9e00980c13ee3d73c",
+      "source_coordinate_sha256": "e5a7b29dd975038fa99c3bc8c50d48ada2261f178406753bd27ab13b2297e766"
+    },
+    {
+      "section": "BC24105_C2",
+      "patient_id": "BC24105",
+      "spot_count": 297,
+      "output_bytes": 859545,
+      "output_sha256": "d4c36098ba063bc09851743a1271097f695f526577a71e74d84c2d3d568bbee7",
+      "source_coordinate_sha256": "1e6fe712ed1e58b0e9c124838540dc6bfc567b3da19d66854f28c2173d2ad1fb"
+    },
+    {
+      "section": "BC24105_D1",
+      "patient_id": "BC24105",
+      "spot_count": 338,
+      "output_bytes": 976039,
+      "output_sha256": "5065836011ce608c2d7d801cf5e874ef9554c6ac3c7f2d2e77eae747a368ecd3",
+      "source_coordinate_sha256": "ee0e9691bd2f563b7dff780e834d1d760d9d7d0b0ccd323f8e5e41c282783a3a"
+    },
+    {
+      "section": "BC23268_C1",
+      "patient_id": "BC23268",
+      "spot_count": 435,
+      "output_bytes": 1255191,
+      "output_sha256": "57c6d8dd0ad73e8ef024cf4ca55acb0432aeb38180d95764c2e1d4edd29a3217",
+      "source_coordinate_sha256": "fff953bed186e909a95360b5de57fe987a62e6c7655c79a5eb0f5aac2cd5c1be"
+    },
+    {
+      "section": "BC23268_C2",
+      "patient_id": "BC23268",
+      "spot_count": 498,
+      "output_bytes": 1436412,
+      "output_sha256": "498d9e304a2dab143096a086f3687ba64505d8709ac172c63914dfba93be46f7",
+      "source_coordinate_sha256": "f0dbc1145cef93d4e564cd534f34b024607cbeb7566d8eb52a82191b776ca648"
+    },
+    {
+      "section": "BC23268_D1",
+      "patient_id": "BC23268",
+      "spot_count": 492,
+      "output_bytes": 1418971,
+      "output_sha256": "1afe648d81a0b63d2a69e21f3103ea4c22f44b222450c2ecf12152c6677ee678",
+      "source_coordinate_sha256": "2cb8d2ebe6e6788e9691f8755ae6e4f3bdebbc6f0b24e8380baf9d5c89164072"
+    },
+    {
+      "section": "BC23269_C1",
+      "patient_id": "BC23269",
+      "spot_count": 434,
+      "output_bytes": 1251912,
+      "output_sha256": "60a5c83d3992a1487120164c59f7100d47c9bd5ee9467220401e16d555367b80",
+      "source_coordinate_sha256": "7157c9a1e6d228be914a0ca14b816700c1e50df78a5b218ec4fced387839a72d"
+    },
+    {
+      "section": "BC23269_C2",
+      "patient_id": "BC23269",
+      "spot_count": 435,
+      "output_bytes": 1254927,
+      "output_sha256": "078c939f58a37c6bbfab0349726ccfdc2887b05f065f1ff3dfd3dd13de547877",
+      "source_coordinate_sha256": "51d15c829150c55c1bcb6377ae5ac69b7780457a3300446f2eb9773c62222149"
+    },
+    {
+      "section": "BC23269_D1",
+      "patient_id": "BC23269",
+      "spot_count": 433,
+      "output_bytes": 1249088,
+      "output_sha256": "f8da80c95bd51160e96daef8af8ab36141dc59da1df7a411eee3c1fbf587716a",
+      "source_coordinate_sha256": "746e46209919f3b719a7863579521fc4ffc7b86ae2a794399830227f8b1c05c4"
+    },
+    {
+      "section": "BC23272_D2",
+      "patient_id": "BC23272",
+      "spot_count": 565,
+      "output_bytes": 1628730,
+      "output_sha256": "83a66ae40a79929ed6b05109320727c5d6a236a2e3222877b026b4539b3db12e",
+      "source_coordinate_sha256": "1b026fe60730e257f7f0e43fc6175d35426782f786345fc701bfca8b376cf08d"
+    },
+    {
+      "section": "BC23272_E1",
+      "patient_id": "BC23272",
+      "spot_count": 578,
+      "output_bytes": 1666235,
+      "output_sha256": "c121318f46c2ed201f8556aeb778b1649f8c7e2cf81d999349e967a45cf15c22",
+      "source_coordinate_sha256": "87efd118f21aa6f847b1d143b657bc480a91a8328daba4713d531343202f9cd6"
+    },
+    {
+      "section": "BC23272_E2",
+      "patient_id": "BC23272",
+      "spot_count": 548,
+      "output_bytes": 1579970,
+      "output_sha256": "71e6ad4399fa2f9921a55d817006481f928e38504d2a9ac0cac01002b1afcbb5",
+      "source_coordinate_sha256": "0621d31bb4446863ce6d16c46c302f534ef6c50408520fb2f949f528ebc23110"
+    },
+    {
+      "section": "BC24223_D2",
+      "patient_id": "BC24223",
+      "spot_count": 368,
+      "output_bytes": 1062361,
+      "output_sha256": "ebbf85acc4800469695d0e9e43deb9cb7617a05e0ecbc83c7de4c93540465d00",
+      "source_coordinate_sha256": "f6dff5cbdad722deb7e28b8dc4979d291ca4eba256ac0dd5cba56322c88d63b5"
+    },
+    {
+      "section": "BC24223_E1",
+      "patient_id": "BC24223",
+      "spot_count": 362,
+      "output_bytes": 1044859,
+      "output_sha256": "002669ca08587d1c76ffcffcfd73050bcaa9f69bf8408d25ca60c94ff9254fef",
+      "source_coordinate_sha256": "7b68565306232d4646798c72073314f007553ea1d4873ac1d90145926295522d"
+    },
+    {
+      "section": "BC24223_E2",
+      "patient_id": "BC24223",
+      "spot_count": 363,
+      "output_bytes": 1047961,
+      "output_sha256": "eec29a249aa38192f988aa1d4ba3e524648bd1cd7f45bf89416d57d716d48730",
+      "source_coordinate_sha256": "68bb60f8ceafee1c9281a9441cd9ad1a077dd8570909fddb04bc8c36dd0ff600"
+    },
+    {
+      "section": "BC23270_D2",
+      "patient_id": "BC23270",
+      "spot_count": 284,
+      "output_bytes": 821964,
+      "output_sha256": "06e694d4a39195e6409b128eeea6ab313eeaca0d95ab435bf748f2cf7c8f3bcc",
+      "source_coordinate_sha256": "89651f3e1c9b3fc0786812344a23ff336e54ef5630535a7b3638395fa148425b"
+    },
+    {
+      "section": "BC23270_E1",
+      "patient_id": "BC23270",
+      "spot_count": 283,
+      "output_bytes": 819083,
+      "output_sha256": "566532b654aa6c49ca078eaf569401f5b335183ec55dc87e13d3b7bd522178b0",
+      "source_coordinate_sha256": "348b02e48230a2b78ee785df194c9967a89c053fe02b6c465fdb1ab77251ad88"
+    },
+    {
+      "section": "BC23270_E2",
+      "patient_id": "BC23270",
+      "spot_count": 284,
+      "output_bytes": 821875,
+      "output_sha256": "f838d4b0fb738b2e4a5760726c1c0590d803a15724e7f32ff01bcc44dae7728e",
+      "source_coordinate_sha256": "59a7fa9c3da105b26a310951edfa0d01bb7b0e3bf48400d70e1bffcae36d9c13"
+    },
+    {
+      "section": "BC23277_D2",
+      "patient_id": "BC23277",
+      "spot_count": 506,
+      "output_bytes": 1459379,
+      "output_sha256": "7055294bcd6ad0b47b46f38f2eb3cd577af9ec56373873063cfbce8671b1b093",
+      "source_coordinate_sha256": "79e8fb7e37bf2d792c58d411605b0caa32fbabe841e311858d7ec7087810537d"
+    },
+    {
+      "section": "BC23277_E1",
+      "patient_id": "BC23277",
+      "spot_count": 513,
+      "output_bytes": 1479905,
+      "output_sha256": "51953f89f1556eecd91f0fb9adfef8bccbaee9490c8c2eecd2282f21d8fd7e35",
+      "source_coordinate_sha256": "c2ef9a15a87c524ea7fb8370154afad199e51500f991d04341cc3fbdd9c37de0"
+    },
+    {
+      "section": "BC23277_E2",
+      "patient_id": "BC23277",
+      "spot_count": 566,
+      "output_bytes": 1632413,
+      "output_sha256": "3aa096346bbe12709871e8cb305a7040baaeb03eceed24134549016fc06fab52",
+      "source_coordinate_sha256": "9adee47b9c658b28b444647181df8af0c8493934a54bbbc7897b482ae1cf35aa"
+    },
+    {
+      "section": "BC23506_C1",
+      "patient_id": "BC23506",
+      "spot_count": 489,
+      "output_bytes": 1410477,
+      "output_sha256": "8364389532835e878c767657b30d034741181dc5dc37f7837350df748cb61989",
+      "source_coordinate_sha256": "438a14373924c8069440680b0c85f28ab1ee3cfd52943faf6d5fc9704904fe4e"
+    },
+    {
+      "section": "BC23506_C2",
+      "patient_id": "BC23506",
+      "spot_count": 502,
+      "output_bytes": 1447780,
+      "output_sha256": "96a9c7cda463da7361e7f70be555353058a7398cb45e17e4a0c723ab05c92bdc",
+      "source_coordinate_sha256": "ead0d01f42aaaad02e18477fc89f144723a56635b40ab50135bade926ca4d63f"
+    },
+    {
+      "section": "BC23506_D1",
+      "patient_id": "BC23506",
+      "spot_count": 482,
+      "output_bytes": 1392510,
+      "output_sha256": "89422bd6b9c220df127a10f6079aca590717d85f8fdc31115aaf5c343589b6f4",
+      "source_coordinate_sha256": "8853d9f78d71161f09c28b21cab1ba67012b057123bc1b4fb5ba438f63ca2ac7"
+    },
+    {
+      "section": "BC23508_D2",
+      "patient_id": "BC23508",
+      "spot_count": 478,
+      "output_bytes": 1378712,
+      "output_sha256": "f50a216b2d8951a6c36f5fab6fd6832db4d551c2ec9b6b71ec6955370463326a",
+      "source_coordinate_sha256": "33ed886943a52f6626c111d755ebf8bf2a68996339d287815a6a63149ca799af"
+    },
+    {
+      "section": "BC23508_E1",
+      "patient_id": "BC23508",
+      "spot_count": 473,
+      "output_bytes": 1364613,
+      "output_sha256": "abf403e208c98ecdd0bfba30c8342a06adcc3aac2550bd75c391fc70016bcab9",
+      "source_coordinate_sha256": "5f091b45f943ae5bb2a8064b0bb18533e7c7ac03f7772874956a548589897d5d"
+    },
+    {
+      "section": "BC23508_E2",
+      "patient_id": "BC23508",
+      "spot_count": 504,
+      "output_bytes": 1453620,
+      "output_sha256": "de982f32bd1b6900cc3a2d6c621c0c8db0ceac52d1f6c7be3c69fea344c7f725",
+      "source_coordinate_sha256": "b80f3dce8ff1742979112266c219c539834e53e6e37688a8e7333c4dace05683"
+    },
+    {
+      "section": "BC23895_C1",
+      "patient_id": "BC23895",
+      "spot_count": 498,
+      "output_bytes": 1436635,
+      "output_sha256": "64fecc8e527ba5bce11eb19306dbba3ddf59f65d1ae0bf95219589c1fd0afe1f",
+      "source_coordinate_sha256": "222b9c49324c9977ccbcda497b7f9d09315c06dbe6de516cf6817e3b45a24069"
+    },
+    {
+      "section": "BC23895_C2",
+      "patient_id": "BC23895",
+      "spot_count": 454,
+      "output_bytes": 1309794,
+      "output_sha256": "0b106a2bd99754784f63a6d9b86a5347c38de36e1e6335ea98ab158952b59930",
+      "source_coordinate_sha256": "7d356d95599aac534543e6f07590cea74a9f57775d4bfb24ac47142c52dc072e"
+    },
+    {
+      "section": "BC23895_D1",
+      "patient_id": "BC23895",
+      "spot_count": 518,
+      "output_bytes": 1493896,
+      "output_sha256": "8690c58c2c26bcac6a092e33339cbcdeeda6327e1c7205f9480c8dea8a792793",
+      "source_coordinate_sha256": "141631f6b19af503c43326e6baa0578a83046847cae07d234905cb869a84f6d0"
+    },
+    {
+      "section": "BC23209_C1",
+      "patient_id": "BC23209",
+      "spot_count": 294,
+      "output_bytes": 849488,
+      "output_sha256": "84cb786f21fd340835fe5c14ab2e6aee4a8ee458e21b819d9d310ac7c27ced58",
+      "source_coordinate_sha256": "37df3edfd6ab9c785f158772ad7c32e48df2d4bd3dc3791c9d70e4224aabbefa"
+    },
+    {
+      "section": "BC23209_C2",
+      "patient_id": "BC23209",
+      "spot_count": 318,
+      "output_bytes": 918636,
+      "output_sha256": "e1e3926b3b11a67587b516d5b338767e829b44f2f650124e31b004c0c2190788",
+      "source_coordinate_sha256": "91eb6d4617a97b3ea8cc7bed373b6b552b642c995e0c6a899299945ea36d4e8c"
+    },
+    {
+      "section": "BC23209_D1",
+      "patient_id": "BC23209",
+      "spot_count": 331,
+      "output_bytes": 956086,
+      "output_sha256": "4c5e259d6586cd9c8250689e1da0a734beb218c0a358b15b1af182375aa09ae5",
+      "source_coordinate_sha256": "da9857b24ca9f9bbda883d19a614d0f5af66d994529bd76669fd57967a18b988"
+    },
+    {
+      "section": "BC23288_D2",
+      "patient_id": "BC23288",
+      "spot_count": 464,
+      "output_bytes": 1338382,
+      "output_sha256": "73eb09946fc95f153df1ff76292284145277e1cfb59914be329afe4f1639bd21",
+      "source_coordinate_sha256": "d1c803c61fc764c619bbdfdec4bc55c7463870cf0235906ef6d26dc43b047fb5"
+    },
+    {
+      "section": "BC23288_E1",
+      "patient_id": "BC23288",
+      "spot_count": 480,
+      "output_bytes": 1384877,
+      "output_sha256": "c23c41a271eda1b178b5ebbd343617c49cd17dd66703467f10309e7f31af1e38",
+      "source_coordinate_sha256": "0ab991e8ac1cb4cd803e62e508f3c98e08e7aa23d45af75dee606e79a6ca1a63"
+    },
+    {
+      "section": "BC23288_E2",
+      "patient_id": "BC23288",
+      "spot_count": 478,
+      "output_bytes": 1378981,
+      "output_sha256": "e94697cd3d12fb161c31c20ee87638dee5a1e871b4a53a97c55a1dce02ba8329",
+      "source_coordinate_sha256": "d29e8a14cd6b99403155a1863b454256a857355f6650c4237b55a417da45c53b"
+    },
+    {
+      "section": "BC23377_C1",
+      "patient_id": "BC23377",
+      "spot_count": 597,
+      "output_bytes": 1721702,
+      "output_sha256": "2a40dc1f7aee72245eee6d17c1694e1c363e2cf95e8e4dcfd479d9618849b4aa",
+      "source_coordinate_sha256": "37d0da6d59b936c9164e0fad4e92f5cb6d9c699772b6de7d9a99e593e8f1d154"
+    },
+    {
+      "section": "BC23377_C2",
+      "patient_id": "BC23377",
+      "spot_count": 687,
+      "output_bytes": 1980056,
+      "output_sha256": "da2483540347f811d13ef7dac5236f7438935aeba28f004423b8bdadac167a8d",
+      "source_coordinate_sha256": "ebd480e6531069263f73c9f24dfb5f1bf398dc381b8319d9e469be3ae1b2b82f"
+    },
+    {
+      "section": "BC23377_D1",
+      "patient_id": "BC23377",
+      "spot_count": 601,
+      "output_bytes": 1733043,
+      "output_sha256": "b840173af80ffbd507831fc5c1606a8b562e85d2f08e04af711f8abf82b7b90c",
+      "source_coordinate_sha256": "1f8414379496974c90939c3db46c1df258be8364da8e76e9de69a0d61522f388"
+    },
+    {
+      "section": "BC23803_D2",
+      "patient_id": "BC23803",
+      "spot_count": 402,
+      "output_bytes": 1161955,
+      "output_sha256": "6cb3656286822d2a564e08abf4b65062a90f27a804ca3f378f77c5d80872a8f5",
+      "source_coordinate_sha256": "f03be80620ba7733d4eebff49a293fb7943154d69da7bd6fb976d0e4bad0d69e"
+    },
+    {
+      "section": "BC23803_E1",
+      "patient_id": "BC23803",
+      "spot_count": 340,
+      "output_bytes": 983164,
+      "output_sha256": "698c66bcaf23f57b6209972c0d3347825d8bb51a0cc01f9744a992f4089b4211",
+      "source_coordinate_sha256": "cb973df7a14c5547eabae8f2e2b8947b7f1a21e976475dddb8cff54412cadbad"
+    },
+    {
+      "section": "BC23803_E2",
+      "patient_id": "BC23803",
+      "spot_count": 421,
+      "output_bytes": 1216739,
+      "output_sha256": "9b5245ffef8f3fcee83af386eeabde51cd981114413a137dcfe1f9e6e0025a8e",
+      "source_coordinate_sha256": "a6a578ce9ea0a92fc782c3ddfe925265f5c6b85dbd3e65d8c3d43d621145e523"
+    }
+  ],
+  "failures": []
+}

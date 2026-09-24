@@ -1,6 +1,6 @@
 # N3 Research Plan
 
-Version 2.7, 2026-09-25. This is an English editorial reconstruction of the plan after D034, updated after the B11 comparison and D037 continuity instruction. It preserves historical decisions and outcomes while placing algorithm redesign and public-source preparation on parallel tracks. The pre-English source snapshots and hashes are in archive/20260924_pre_english/. USER_RESEARCH_PROMPT.md remains the substantive scope; DECISIONS.md records subsequent decisions and changes.
+Version 2.8, 2026-09-25. This is an English editorial reconstruction of the plan after D034, updated through D044's verified features and real readout launch. It preserves historical decisions and outcomes while placing algorithm redesign and public-source preparation on parallel tracks. The pre-English source snapshots and hashes are in archive/20260924_pre_english/. USER_RESEARCH_PROMPT.md remains the substantive scope; DECISIONS.md records subsequent decisions and changes.
 
 Recovery is a required first action after every context compaction: read the complete active mandate and this complete plan, then reconcile STATE.md, latest decisions, evidence and live Git. Segmented reads must recover truncated output. D037 authorizes a follow-on task when needed after a verified file checkpoint; preserve the sole repository, N3 objective, exact pending work, agent ownership and remaining budgets. Record recovery in a versioned manifests/context_recovery_*.json receipt; preserve prior hash-bound snapshots. Do not assume a reliable numeric context-capacity threshold.
 
@@ -34,7 +34,7 @@ Stop or redesign a proposed mechanism when its lower bound is invalid, its claim
 
 ## Current autonomous continuation (D038)
 
-Continue locally until a concrete runnable server dependency is reached. D039 closed B12: an exact counterexample falsified the original hinge and its sole correction matched direct utility. The active next task is protocols/R0_STNET_DESCRIPTIVE.md, a patient-held-out descriptive real-defect study with a frozen pathology encoder, ridge readout and propagated/shrunk covariance controls. D040's frozen-encoder pilot passed in 27.812 seconds with 486,539,264 peak reserved CUDA bytes. D041 acquired all 204 core files for 68 sections/23 source-patient groups, with publisher sizes and hashes verified. All 68 structural reviews are complete: 67 pass and BC23903_C2 is quarantined; 67-section uniform feature extraction is running under D043. Integration repair verification and feature integrity checks precede readout. A model name or GPU size alone is not a server trigger.
+Continue locally until a concrete runnable server dependency is reached. D039 closed B12: an exact counterexample falsified the original hinge and its sole correction matched direct utility. The active task is protocols/R0_STNET_DESCRIPTIVE.md, a patient-held-out descriptive real-defect study with a frozen pathology encoder, ridge readout and propagated/shrunk covariance controls. All 204 core files are publisher-size/hash verified; 67 sections pass structural review and BC23903_C2 is quarantined. D044 independently verified all completed uniform features and saved passing preflight. The single frozen readout is running under its original limits; current receipt is authoritative. Preserve failure or assess its completed patient/fold evidence before a new mechanism. A model name or GPU size alone is not a server trigger.
 
 ## L2: two parallel current work tracks after D034 and B11
 
@@ -71,8 +71,8 @@ Track A can support only a computational claim unless a real independent-patient
 ## L3: current executable sequence
 
 1. Completed: all 68 image reviews and source-ID ledgers, yielding 67 eligible sections/23 source-patient groups/30,187 paired spots. The resource pilot and full core acquisition are complete.
-2. Finish the registered running uniform frozen extraction and independently verify its features, without mixing older pilot artifacts. Finish independent integration review and freeze header universe/patient roles before readout. Count-cache storage has a separate 6 GiB ceiling; the readout keeps its 1 GiB output ceiling.
-3. Run the finite R0 protocol: five patient folds, training-only panel/scaling, two ridge arms, simple mean/smoothing and three error-shape controls, one joint capture-support budget. At most 40 ridge fits, one seed and 30 CPU minutes for readout; extraction has its separate entry.
+2. Completed under D044: uniform extraction, independent integrity verification, integration review and saved preflight. The header universe is 11,790 exact common IDs; patient roles are frozen. Count-cache storage has a separate 6 GiB ceiling; readout outputs retain the 1 GiB ceiling.
+3. Finish the existing single finite R0 run: five patient folds, training-only panel/scaling, two ridge arms, simple mean/smoothing and three error-shape controls, one joint capture-support budget. At most 40 ridge fits, one seed and 30 process CPU minutes for readout. Do not restart or renew the budget at recovery; preserve any failure before diagnosis. Independently recompute the frozen gate from saved results.
 4. A new N3 hypothesis needs recurrent real failure beyond these controls. Fixed-q descriptive curves are not calibrated releases. Preserve negative outcomes; do not revive B12's nine-metric campaign.
 5. Continue locally and privately synchronize scoped records. Request server startup only for a ready task with measured resource limits, exact inputs/dependencies, hardware, time/storage estimate and stop rule.
 

@@ -1,0 +1,2941 @@
+{
+  "schema": "virtualst.frozen_kaiko_extraction_receipt.v1",
+  "status": "complete",
+  "started_at_utc": "2026-09-24T16:38:00.992476+00:00",
+  "sections_requested": [
+    "BC23287_C1",
+    "BC23287_C2",
+    "BC23287_D1",
+    "BC23450_D2",
+    "BC23450_E1",
+    "BC23450_E2",
+    "BC23901_C2",
+    "BC23901_D1",
+    "BC23944_D2",
+    "BC23944_E1",
+    "BC23944_E2",
+    "BC24220_D2",
+    "BC24220_E1",
+    "BC24220_E2",
+    "BC23567_D2",
+    "BC23567_E1",
+    "BC23567_E2",
+    "BC23810_D2",
+    "BC23810_E1",
+    "BC23810_E2",
+    "BC23903_C1",
+    "BC23903_D1",
+    "BC24044_D2",
+    "BC24044_E1",
+    "BC24044_E2",
+    "BC24105_C1",
+    "BC24105_C2",
+    "BC24105_D1",
+    "BC23268_C1",
+    "BC23268_C2",
+    "BC23268_D1",
+    "BC23269_C1",
+    "BC23269_C2",
+    "BC23269_D1",
+    "BC23272_D2",
+    "BC23272_E1",
+    "BC23272_E2",
+    "BC24223_D2",
+    "BC24223_E1",
+    "BC24223_E2",
+    "BC23270_D2",
+    "BC23270_E1",
+    "BC23270_E2",
+    "BC23277_D2",
+    "BC23277_E1",
+    "BC23277_E2",
+    "BC23506_C1",
+    "BC23506_C2",
+    "BC23506_D1",
+    "BC23508_D2",
+    "BC23508_E1",
+    "BC23508_E2",
+    "BC23895_C1",
+    "BC23895_C2",
+    "BC23895_D1",
+    "BC23209_C1",
+    "BC23209_C2",
+    "BC23209_D1",
+    "BC23288_D2",
+    "BC23288_E1",
+    "BC23288_E2",
+    "BC23377_C1",
+    "BC23377_C2",
+    "BC23377_D1",
+    "BC23803_D2",
+    "BC23803_E1",
+    "BC23803_E2"
+  ],
+  "model": {
+    "name": "vit_base_patch16_224",
+    "release_tag": "0.0.1",
+    "source_repository_revision": "bfcde171e2003e862f9f821226788da9ee571a13",
+    "weight_path": "data\\encoders\\kaiko-vitb16\\0.0.1\\vitb16.pth",
+    "weight_local_sha256": "a7fce9a8bd97f4ab005facde9059489461ae085f91f2ece102f71a6d602a3c78",
+    "weight_publisher_sha256": null,
+    "license_sha256": "58d29a8cbffdf401be211864482425bcb5023eeeecf20e0218d883fdd9bd83d2",
+    "timm_version": "1.0.30",
+    "pretraining_overlap": "TCGA training versus Lund source cohort is dataset-distinct; exact patient/slide nonoverlap is not independently verified"
+  },
+  "preprocessing": {
+    "image": "raw-orientation RGB; 224x224 pixels centered at round-half-even source X,Y",
+    "border": "reject",
+    "resize": null,
+    "pixel_range": "uint8 [0,255] -> float32 [0,1]",
+    "channel_order": "RGB",
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "source_scale": "nominal ST-Net estimate only; no scanner calibration or resampling"
+  },
+  "source_bindings": {
+    "encoder_code_sha256": "98a5a90890104905bc514b99b5b8e26e1a55ee8ee8c0e506f1aae1a3bc477a94",
+    "adapter_code_sha256": "7c33fd17301a3ade29d36cb44133d60a891bc8486cff7ba664b2413b421b2154",
+    "resource_manifest_sha256": "33948a8d90d8ff15f444cdf63f06f0fc5ea4a5a84939a0a8e5786428ed0dfab1",
+    "input_manifest_sha256": "e495009f14825259f519ca8ed41b0b54e1086051e8a85594905159a68888a7f1",
+    "catalog_manifest_sha256": "e495009f14825259f519ca8ed41b0b54e1086051e8a85594905159a68888a7f1"
+  },
+  "runtime": {
+    "device_requested": "cuda",
+    "batch_size": 8,
+    "torch_threads": 4,
+    "wall_ceiling_seconds": 3600,
+    "image_pixel_ceiling": 100000000,
+    "selected_count_byte_ceiling": 134217728
+  },
+  "sections": [
+    {
+      "section": "BC23287_C1",
+      "patient_id": "BC23287",
+      "status": "complete",
+      "spot_count": 256,
+      "excluded_count_id_count": 743,
+      "excluded_coordinate_id_count": 0,
+      "gene_count": 16744,
+      "gene_id_sha256": "7caf88059b3cb3aee0e93ba0e5e9a4b648e5b09dc8643a664757e941e523b2b6",
+      "selected_count_bytes": 34291712,
+      "image_dimensions_wh": [
+        9311,
+        9856
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "623ed59048052295cff3e6f64934dc3390598163e3d2a9d4b26f2e3146b0afa4",
+          "bytes": 1190431,
+          "destination": "data/STNet/mendeley_v5/BC23287_C1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "4736611b96becbeee4e426f701c47355f7612651393d45f4fa5572e9bb624e5e",
+          "bytes": 4243483,
+          "destination": "data/STNet/mendeley_v5/HE_BT23287_C1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "740b996843ae5d38dab7da6d8ffd2d01453e411f36166b7e7e129132b1ea6b3c",
+          "bytes": 2984,
+          "destination": "data/STNet/mendeley_v5/spots_BT23287_C1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23287_C1.npz",
+      "output_sha256": "528b32fba06a1d6287dab2124a0c7a0ddfa1fc5c2f28faf1221cd44c75fdba5a",
+      "data_load_wall_seconds": 16.406000000002678,
+      "section_wall_seconds": 19.468000000000757,
+      "batch_count": 32,
+      "crop_wall_seconds": 0.8629999999975553,
+      "inference_wall_seconds": 2.1370000000024447
+    },
+    {
+      "section": "BC23287_C2",
+      "patient_id": "BC23287",
+      "status": "complete",
+      "spot_count": 334,
+      "excluded_count_id_count": 665,
+      "excluded_coordinate_id_count": 0,
+      "gene_count": 16773,
+      "gene_id_sha256": "0f3395daf42e8b6d2edec3c07803303221d32b88e26884dd4bc9be6293d9cc36",
+      "selected_count_bytes": 44817456,
+      "image_dimensions_wh": [
+        9315,
+        9875
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "7722a6e40f6b00fef11430946ff1b51484257ed7f8e129d3865b3d5d8951b893",
+          "bytes": 1168138,
+          "destination": "data/STNet/mendeley_v5/BC23287_C2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "7dd37a72edab69a5d39327fd39926a3d9067951a0e0cd6a60beb17033e738a6b",
+          "bytes": 4768432,
+          "destination": "data/STNet/mendeley_v5/HE_BT23287_C2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "ed020be1dc991d630ae6de7da89ca7e84843518754ffa07731480a60a43834f3",
+          "bytes": 3860,
+          "destination": "data/STNet/mendeley_v5/spots_BT23287_C2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23287_C2.npz",
+      "output_sha256": "d2d032fd1da1d1119a5bf8c3231a95f2a4e119fae840db5119cfc6af77432c6f",
+      "data_load_wall_seconds": 15.171999999998661,
+      "section_wall_seconds": 18.610000000000582,
+      "batch_count": 42,
+      "crop_wall_seconds": 0.7790000000022701,
+      "inference_wall_seconds": 2.5199999999967986
+    },
+    {
+      "section": "BC23287_D1",
+      "patient_id": "BC23287",
+      "status": "complete",
+      "spot_count": 357,
+      "excluded_count_id_count": 643,
+      "excluded_coordinate_id_count": 0,
+      "gene_count": 16826,
+      "gene_id_sha256": "e6271c2fc4faf0713b48a384c174f3b236a32b16ecd9b11914babe481f7bd430",
+      "selected_count_bytes": 48055056,
+      "image_dimensions_wh": [
+        9297,
+        9855
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "8ce7385214139220efe5efc4a3e902e1103ddb69ece34add21003a9ae8000df4",
+          "bytes": 1327758,
+          "destination": "data/STNet/mendeley_v5/BC23287_D1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "41c0d4ce611620c73b5d55aee75f382910c2965dfabf3a549ec08545b630409a",
+          "bytes": 5374085,
+          "destination": "data/STNet/mendeley_v5/HE_BT23287_D1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "bb4661524cfafcd7ec57cc396e7094bee1d54e38a3f1c94f6ec493cc45de9853",
+          "bytes": 4114,
+          "destination": "data/STNet/mendeley_v5/spots_BT23287_D1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23287_D1.npz",
+      "output_sha256": "c1298881c8e5bc1435a73ebc2aef7d895c536512b044a5dafa0e5dec9b62c2e3",
+      "data_load_wall_seconds": 15.139999999999418,
+      "section_wall_seconds": 18.9059999999954,
+      "batch_count": 45,
+      "crop_wall_seconds": 0.9519999999974971,
+      "inference_wall_seconds": 2.6889999999984866
+    },
+    {
+      "section": "BC23450_D2",
+      "patient_id": "BC23450",
+      "status": "complete",
+      "spot_count": 316,
+      "excluded_count_id_count": 684,
+      "excluded_coordinate_id_count": 2,
+      "gene_count": 19391,
+      "gene_id_sha256": "0e63743cc341d094d5de3ce1ba8265a33b077079dd457075a8d7cb36f5ce9568",
+      "selected_count_bytes": 49020448,
+      "image_dimensions_wh": [
+        9318,
+        9863
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "e4ec515020c352a8cb11c14729b1d025a7cb19e045ae8b4c697003b19ec97354",
+          "bytes": 2969908,
+          "destination": "data/STNet/mendeley_v5/BC23450_D2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "974c4aee22bc3f0897f415e0be1c85b8d3445f7714cee1965f71455bc85bb916",
+          "bytes": 5462355,
+          "destination": "data/STNet/mendeley_v5/HE_BT23450_D2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "253e3364cf59006a0a12d663286f9364b52f0b2648d51fe8669e7f549031fba6",
+          "bytes": 3612,
+          "destination": "data/STNet/mendeley_v5/spots_BT23450_D2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23450_D2.npz",
+      "output_sha256": "bd7bc275e516ef12b2c568ef8a5e5cc0e456adc62e53d289978c8d3a00b957d9",
+      "data_load_wall_seconds": 18.172000000005937,
+      "section_wall_seconds": 21.359000000004016,
+      "batch_count": 40,
+      "crop_wall_seconds": 0.7790000000022701,
+      "inference_wall_seconds": 2.3299999999944703
+    },
+    {
+      "section": "BC23450_E1",
+      "patient_id": "BC23450",
+      "status": "complete",
+      "spot_count": 301,
+      "excluded_count_id_count": 698,
+      "excluded_coordinate_id_count": 3,
+      "gene_count": 18702,
+      "gene_id_sha256": "53203439ce67234ccf5c663cf1d9d7a8d0d59f075554cfa46da78207f937caf5",
+      "selected_count_bytes": 45034416,
+      "image_dimensions_wh": [
+        9283,
+        9856
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "cbf198197c46a950da8ae5a915717dc78c4a71a7061830d426314b4496a2ccd8",
+          "bytes": 2458317,
+          "destination": "data/STNet/mendeley_v5/BC23450_E1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "b34e06bf7d930213c42146be43d3dd37b4cb078ee215b23a4550d54a303f5917",
+          "bytes": 5909479,
+          "destination": "data/STNet/mendeley_v5/HE_BT23450_E1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "b7b4c7ec04f95f91ca95e8f6008cdd353738277b38f81b6a267ad11b2bd10ba6",
+          "bytes": 3536,
+          "destination": "data/STNet/mendeley_v5/spots_BT23450_E1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23450_E1.npz",
+      "output_sha256": "f4c1af907947fbbf847417734caf9d5d7d6ebec0b353afbbff346c7979479fad",
+      "data_load_wall_seconds": 17.51600000000326,
+      "section_wall_seconds": 20.672000000005937,
+      "batch_count": 38,
+      "crop_wall_seconds": 0.8130000000019209,
+      "inference_wall_seconds": 2.2479999999923166
+    },
+    {
+      "section": "BC23450_E2",
+      "patient_id": "BC23450",
+      "status": "complete",
+      "spot_count": 318,
+      "excluded_count_id_count": 683,
+      "excluded_coordinate_id_count": 2,
+      "gene_count": 18843,
+      "gene_id_sha256": "c09752102670b6354ecbbbb3b80817c568366a3c82ae71a951804f217bdab893",
+      "selected_count_bytes": 47936592,
+      "image_dimensions_wh": [
+        9313,
+        9857
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "d39fbba504d1d0dffe7a059a2182492bf3c7aeb182e93f7ab522c9c65b232cd8",
+          "bytes": 2458071,
+          "destination": "data/STNet/mendeley_v5/BC23450_E2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "d11000847a5fb9d55d498f5132060aee532ee5a6c9b804443f530954929c61e8",
+          "bytes": 5581808,
+          "destination": "data/STNet/mendeley_v5/HE_BT23450_E2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "794502e0ef33170447303601629f891173a74ccec692d20ad3cc72f72bf41ee6",
+          "bytes": 3614,
+          "destination": "data/STNet/mendeley_v5/spots_BT23450_E2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23450_E2.npz",
+      "output_sha256": "ea096e3bd2a6cbe9c58e420574d4c875806f29941915196dccd27f1da6704f21",
+      "data_load_wall_seconds": 21.014999999999418,
+      "section_wall_seconds": 24.31199999999808,
+      "batch_count": 40,
+      "crop_wall_seconds": 0.845999999975902,
+      "inference_wall_seconds": 2.3100000000194996
+    },
+    {
+      "section": "BC23901_C2",
+      "patient_id": "BC23901",
+      "status": "complete",
+      "spot_count": 292,
+      "excluded_count_id_count": 711,
+      "excluded_coordinate_id_count": 0,
+      "gene_count": 18082,
+      "gene_id_sha256": "a7c13e80281ffaa430891910b54e1d8f00ef5ad1a31fda108fdaba8ef35ce75f",
+      "selected_count_bytes": 42239552,
+      "image_dimensions_wh": [
+        9332,
+        9878
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "81d8ab206f1192c0c5ea778c7f8d6f4472445866985f94e1e032b988758e4f1a",
+          "bytes": 1677765,
+          "destination": "data/STNet/mendeley_v5/BC23901_C2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "3826a53ccc15a376459e532587e8728dd27224277aa541575f11e5180cf0c709",
+          "bytes": 4667975,
+          "destination": "data/STNet/mendeley_v5/HE_BT23901_C2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "49dc093ca5a8167b5a8693c7fe509f4574aedb12a9dda4c7fbba67565512aba2",
+          "bytes": 3365,
+          "destination": "data/STNet/mendeley_v5/spots_BT23901_C2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23901_C2.npz",
+      "output_sha256": "34f61d6bd38dad95d2cc360e21ef4e092f314d2f4d12ec715bce0420359df4be",
+      "data_load_wall_seconds": 16.20300000000134,
+      "section_wall_seconds": 19.20300000000134,
+      "batch_count": 37,
+      "crop_wall_seconds": 0.8439999999900465,
+      "inference_wall_seconds": 2.0780000000013388
+    },
+    {
+      "section": "BC23901_D1",
+      "patient_id": "BC23901",
+      "status": "complete",
+      "spot_count": 297,
+      "excluded_count_id_count": 703,
+      "excluded_coordinate_id_count": 2,
+      "gene_count": 17636,
+      "gene_id_sha256": "8142c51ef50b2359915d877c4bd4b2e3b7e33f893d8eee5f719fde38c0db0b58",
+      "selected_count_bytes": 41903136,
+      "image_dimensions_wh": [
+        9308,
+        9860
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "12ec1478b4ee30992eea30a4d21caf8427e9de309a83e6c55fb10142bdbaee7d",
+          "bytes": 1491389,
+          "destination": "data/STNet/mendeley_v5/BC23901_D1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "bebcb716886199301c7f5fa06b3e667b3e0193a00567961c9c2a9f271deeedcd",
+          "bytes": 4940925,
+          "destination": "data/STNet/mendeley_v5/HE_BT23901_D1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "7e111d10168fd030082ed235a0b2bb3df82b9cfcfdc031b81c7cb3856ea76cf9",
+          "bytes": 3425,
+          "destination": "data/STNet/mendeley_v5/spots_BT23901_D1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23901_D1.npz",
+      "output_sha256": "c7a8facdc2f48c5f062b5771be35f864fcc6d820f9861864775b346b752558bd",
+      "data_load_wall_seconds": 16.95300000000134,
+      "section_wall_seconds": 19.984000000004016,
+      "batch_count": 38,
+      "crop_wall_seconds": 0.7680000000036671,
+      "inference_wall_seconds": 2.216999999996915
+    },
+    {
+      "section": "BC23944_D2",
+      "patient_id": "BC23944",
+      "status": "complete",
+      "spot_count": 414,
+      "excluded_count_id_count": 588,
+      "excluded_coordinate_id_count": 3,
+      "gene_count": 18201,
+      "gene_id_sha256": "14ead777fc379f00017aec48395603ece63a9b33acf2614765b8527c8c1f1f4b",
+      "selected_count_bytes": 60281712,
+      "image_dimensions_wh": [
+        9316,
+        9874
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "57b99d5ef5c8ee2aeb5126d33e93fa9052ee4b0a46086e6e04114b412519cafe",
+          "bytes": 2870345,
+          "destination": "data/STNet/mendeley_v5/BC23944_D2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "407ba08b6762b3f4829270dffdd3fdf04dfdaa28d10abfa8292abc6e5f36ea68",
+          "bytes": 5718357,
+          "destination": "data/STNet/mendeley_v5/HE_BT23944_D2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "0445d47d75b04954f4f4827f60f72b37e7ef4bf108969db89e54de012c98c00b",
+          "bytes": 4713,
+          "destination": "data/STNet/mendeley_v5/spots_BT23944_D2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23944_D2.npz",
+      "output_sha256": "e9762ab5d08539e40bc1ae678d12647ed9a04b893965ab2412f6387d9b2e1f00",
+      "data_load_wall_seconds": 18.406000000002678,
+      "section_wall_seconds": 22.76600000000326,
+      "batch_count": 52,
+      "crop_wall_seconds": 1.1279999999969732,
+      "inference_wall_seconds": 3.0760000000009313
+    },
+    {
+      "section": "BC23944_E1",
+      "patient_id": "BC23944",
+      "status": "complete",
+      "spot_count": 423,
+      "excluded_count_id_count": 582,
+      "excluded_coordinate_id_count": 0,
+      "gene_count": 18384,
+      "gene_id_sha256": "65d1ae4da274ee185b1492656561f2252a20da0455f07dceeba4d1fd9f4d933b",
+      "selected_count_bytes": 62211456,
+      "image_dimensions_wh": [
+        9277,
+        9849
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "821b24e614054105b83c73e6bc02a328d511a0552273160ae2287b1f84cf3de0",
+          "bytes": 2845689,
+          "destination": "data/STNet/mendeley_v5/BC23944_E1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "0898a6ff122ec3021ca4b89259ad09ca3347523c7b6072df3715c527d5947c82",
+          "bytes": 5957430,
+          "destination": "data/STNet/mendeley_v5/HE_BT23944_E1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "4c2c13b491a3776f27efecea925198d901c458a92cee6afc61b9e1dd0d91878d",
+          "bytes": 4851,
+          "destination": "data/STNet/mendeley_v5/spots_BT23944_E1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23944_E1.npz",
+      "output_sha256": "2d05540a2858072de576246050602b8eb905b794bfb8adc704fc46137abf87f8",
+      "data_load_wall_seconds": 19.32800000000134,
+      "section_wall_seconds": 23.43699999999808,
+      "batch_count": 53,
+      "crop_wall_seconds": 0.8800000000046566,
+      "inference_wall_seconds": 3.1049999999959255
+    },
+    {
+      "section": "BC23944_E2",
+      "patient_id": "BC23944",
+      "status": "complete",
+      "spot_count": 403,
+      "excluded_count_id_count": 597,
+      "excluded_coordinate_id_count": 3,
+      "gene_count": 18578,
+      "gene_id_sha256": "6197ea5d3d8268c0d19d8c80baf7aaeb7bd363b6e49737637356d3f9dc895a51",
+      "selected_count_bytes": 59895472,
+      "image_dimensions_wh": [
+        9314,
+        9867
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "959e191ff521897b0ccc3cf5fd0b35fd9abbfee05e4dc26ca579bf2ca930a870",
+          "bytes": 3093276,
+          "destination": "data/STNet/mendeley_v5/BC23944_E2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "71a2a55d64e848c325d1bf169f02a082cfd0fce1299f15c7520e0c42e0dd3fda",
+          "bytes": 5135498,
+          "destination": "data/STNet/mendeley_v5/HE_BT23944_E2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "04027ef5697d4abf8259ef40290bef7da021ca967c28ef95c5d18718379e5b8c",
+          "bytes": 4607,
+          "destination": "data/STNet/mendeley_v5/spots_BT23944_E2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23944_E2.npz",
+      "output_sha256": "5240694a65a19b9c89295dc4f7f26f44212342e2d355b2f01c11868b3a46c30a",
+      "data_load_wall_seconds": 17.485000000000582,
+      "section_wall_seconds": 21.531000000002678,
+      "batch_count": 51,
+      "crop_wall_seconds": 0.9690000000045984,
+      "inference_wall_seconds": 2.9679999999934807
+    },
+    {
+      "section": "BC24220_D2",
+      "patient_id": "BC24220",
+      "status": "complete",
+      "spot_count": 432,
+      "excluded_count_id_count": 568,
+      "excluded_coordinate_id_count": 2,
+      "gene_count": 16908,
+      "gene_id_sha256": "42cd98b550399f76c2c902e2baa9a36a860c836f35d3cadc52a213e9e8457c99",
+      "selected_count_bytes": 58434048,
+      "image_dimensions_wh": [
+        9322,
+        9849
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "eadf593adc54f3adccd2f7c41c1874c434821995ac4159fbb70b44c7765190cc",
+          "bytes": 1543632,
+          "destination": "data/STNet/mendeley_v5/BC24220_D2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "0f279cc49fff4cfa414eb8d323e01cda895a53e1b7c8348525612529dbbea14c",
+          "bytes": 9050907,
+          "destination": "data/STNet/mendeley_v5/HE_BC24220_D2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "83b66a2fef5118b08b19f7e34ea98faaf7881ac746b1867eb2b3f1f180d90c7f",
+          "bytes": 4977,
+          "destination": "data/STNet/mendeley_v5/spots_BC24220_D2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC24220_D2.npz",
+      "output_sha256": "91ae496fb5636fb0b585d7d8978c6541bb2a06636809f3495b01df4539af9bab",
+      "data_load_wall_seconds": 17.29699999999866,
+      "section_wall_seconds": 21.890999999995984,
+      "batch_count": 54,
+      "crop_wall_seconds": 1.349000000009255,
+      "inference_wall_seconds": 3.0719999999782885
+    },
+    {
+      "section": "BC24220_E1",
+      "patient_id": "BC24220",
+      "status": "complete",
+      "spot_count": 428,
+      "excluded_count_id_count": 572,
+      "excluded_coordinate_id_count": 2,
+      "gene_count": 17273,
+      "gene_id_sha256": "e508a373a6818f03b2724e6cbd52acf8cbfd63ac629205f2365b11fc17f69b6f",
+      "selected_count_bytes": 59142752,
+      "image_dimensions_wh": [
+        9281,
+        9857
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "7d94d245abe8776f0737319db6f9d33a9a8c477e11ba282f841432aa3b05acac",
+          "bytes": 1811581,
+          "destination": "data/STNet/mendeley_v5/BC24220_E1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "a181fdb672dd7758ba0ac8a6e7c971fd247e928b70a572441bd6a248e54a7a24",
+          "bytes": 6348124,
+          "destination": "data/STNet/mendeley_v5/HE_BC24220_E1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "48ab1c0e43310ab599d7202841bac36dcfb76e44f32caa7a73d603152f3cb14a",
+          "bytes": 4909,
+          "destination": "data/STNet/mendeley_v5/spots_BC24220_E1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC24220_E1.npz",
+      "output_sha256": "96135526f0c37d38dd1364ffd5a8cc51535b08bce40b58e68944afaec888e0dc",
+      "data_load_wall_seconds": 16.375,
+      "section_wall_seconds": 20.64100000000326,
+      "batch_count": 54,
+      "crop_wall_seconds": 1.1539999999949941,
+      "inference_wall_seconds": 2.955999999998312
+    },
+    {
+      "section": "BC24220_E2",
+      "patient_id": "BC24220",
+      "status": "complete",
+      "spot_count": 437,
+      "excluded_count_id_count": 564,
+      "excluded_coordinate_id_count": 1,
+      "gene_count": 17246,
+      "gene_id_sha256": "a0ff018889e946ceee728e30e95877a0ff8ea45e1be76ab844a970c6286d1cb7",
+      "selected_count_bytes": 60292016,
+      "image_dimensions_wh": [
+        9307,
+        9858
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "3a61bc4b359db7f8a4de095fbc5669409be732f4695a25c8afef936becfe5c9a",
+          "bytes": 1811237,
+          "destination": "data/STNet/mendeley_v5/BC24220_E2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "c17424363399ea9c50042ac2c2594ab7292c82893280a6accfef29013b264660",
+          "bytes": 6477806,
+          "destination": "data/STNet/mendeley_v5/HE_BC24220_E2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "cdc84c608b47c28debbcdcef524cfd6d21de8b31b8aa0fe6271ef4531ef0b59f",
+          "bytes": 4954,
+          "destination": "data/STNet/mendeley_v5/spots_BC24220_E2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC24220_E2.npz",
+      "output_sha256": "8412c13b53514f2a60cc66ac075b466f29eda274c2dd6619ff27c49f4015d4c4",
+      "data_load_wall_seconds": 15.828000000001339,
+      "section_wall_seconds": 20.18699999999808,
+      "batch_count": 55,
+      "crop_wall_seconds": 1.0300000000133878,
+      "inference_wall_seconds": 3.142999999981839
+    },
+    {
+      "section": "BC23567_D2",
+      "patient_id": "BC23567",
+      "status": "complete",
+      "spot_count": 587,
+      "excluded_count_id_count": 413,
+      "excluded_coordinate_id_count": 5,
+      "gene_count": 17368,
+      "gene_id_sha256": "a316271a6b6722407fc23c7fca5e85ffba7803cdbcc95428c6de434e25af7428",
+      "selected_count_bytes": 81560128,
+      "image_dimensions_wh": [
+        9322,
+        9922
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "9c5933564bdf85610d698b7a4e0a32383616f04074ecb7eaa64092d2fb798da3",
+          "bytes": 1735994,
+          "destination": "data/STNet/mendeley_v5/BC23567_D2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "310c4994da1b9d824c7a3121a877ecbbae8e3689d99389b324faa63cb879f43d",
+          "bytes": 9502957,
+          "destination": "data/STNet/mendeley_v5/HE_BT23567_D2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "2b8270493e05250fea702d591174ac35751f44b30f8720b29051842cecc3d979",
+          "bytes": 6611,
+          "destination": "data/STNet/mendeley_v5/spots_BT23567_D2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23567_D2.npz",
+      "output_sha256": "1ca3473c69ecefb59afd2a82b90317baa7327e2396c3d8cae42322acf89d30b4",
+      "data_load_wall_seconds": 15.593999999997322,
+      "section_wall_seconds": 21.20300000000134,
+      "batch_count": 74,
+      "crop_wall_seconds": 1.1239999999961583,
+      "inference_wall_seconds": 4.3290000000051805
+    },
+    {
+      "section": "BC23567_E1",
+      "patient_id": "BC23567",
+      "status": "complete",
+      "spot_count": 572,
+      "excluded_count_id_count": 428,
+      "excluded_coordinate_id_count": 5,
+      "gene_count": 18013,
+      "gene_id_sha256": "80bac268dc96537e8666f391efb3f2d2634a92fad902ca161f05745def124b46",
+      "selected_count_bytes": 82427488,
+      "image_dimensions_wh": [
+        9308,
+        9862
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "3b7fb73cee5b25b40c9f7b46c30dbc0e36fd23e721476a25b4c54e4ece7e9446",
+          "bytes": 2243704,
+          "destination": "data/STNet/mendeley_v5/BC23567_E1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "decba3a9cbff9b93cbb0a08c000a446b9a4fa96b1fbf9f53f138441af077e5a2",
+          "bytes": 9808505,
+          "destination": "data/STNet/mendeley_v5/HE_BT23567_E1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "ef8afd4269cc237652e2f7ae4efae80239cd5e396e96da40ecacb7c5ed92718b",
+          "bytes": 6514,
+          "destination": "data/STNet/mendeley_v5/spots_BT23567_E1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23567_E1.npz",
+      "output_sha256": "f91366a96f28dc8c75b19a43a8fe3d31db7c320b5288170edc4a3f63674d9106",
+      "data_load_wall_seconds": 16.718999999997322,
+      "section_wall_seconds": 22.640999999995984,
+      "batch_count": 72,
+      "crop_wall_seconds": 1.499999999992724,
+      "inference_wall_seconds": 4.218000000000757
+    },
+    {
+      "section": "BC23567_E2",
+      "patient_id": "BC23567",
+      "status": "complete",
+      "spot_count": 570,
+      "excluded_count_id_count": 430,
+      "excluded_coordinate_id_count": 5,
+      "gene_count": 17960,
+      "gene_id_sha256": "88bd77adf54cd06c208892a5bb11a804b2ed5f6e04c357d8c96010f0b1d6ee3e",
+      "selected_count_bytes": 81897600,
+      "image_dimensions_wh": [
+        9344,
+        9907
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "418e5becb84be6ab92f97214ce9052ad1b0952eb0a6657a218f8956ccb26a96d",
+          "bytes": 2152147,
+          "destination": "data/STNet/mendeley_v5/BC23567_E2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "e629d6f1fc517ee4e7ba1332c0ce3e0f56887b31ce152168129a86227eb2096e",
+          "bytes": 9849103,
+          "destination": "data/STNet/mendeley_v5/HE_BT23567_E2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "6fe893ad4ef05984594b692ca912793958e8b04a21160079a62ddfe5345a4a97",
+          "bytes": 6437,
+          "destination": "data/STNet/mendeley_v5/spots_BT23567_E2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23567_E2.npz",
+      "output_sha256": "812496a1b559431edb032717da1176777079b0997a6cdc4fc4199dfc67f553d3",
+      "data_load_wall_seconds": 16.343000000000757,
+      "section_wall_seconds": 22.139999999999418,
+      "batch_count": 72,
+      "crop_wall_seconds": 1.2650000000212458,
+      "inference_wall_seconds": 4.406999999984691
+    },
+    {
+      "section": "BC23810_D2",
+      "patient_id": "BC23810",
+      "status": "complete",
+      "spot_count": 691,
+      "excluded_count_id_count": 309,
+      "excluded_coordinate_id_count": 5,
+      "gene_count": 17923,
+      "gene_id_sha256": "ee4f38e88261243a38e83e99570235a5afa9793f88e777393778f2cf5c099600",
+      "selected_count_bytes": 99078344,
+      "image_dimensions_wh": [
+        9307,
+        9855
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "118cae2b0e3f002a1d85cf886c0835d7076b01482222ddaef981bacb3418285d",
+          "bytes": 3010493,
+          "destination": "data/STNet/mendeley_v5/BC23810_D2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "da8d070c7c389a0a56393482674f32f87bf752c950cda2a8d7421970bc60fbb1",
+          "bytes": 10224131,
+          "destination": "data/STNet/mendeley_v5/HE_BT23810_D2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "46907f2e92e89e89cf7bfb0a5fc6d3c81b36fe193a8bbeeddd9413b2327c6c67",
+          "bytes": 12719,
+          "destination": "data/STNet/mendeley_v5/spots_BT23810_D2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23810_D2.npz",
+      "output_sha256": "5b132de1d05a6a05a30d9d5bfa17bca1d9522b18e92e5736488c60071bed3fe0",
+      "data_load_wall_seconds": 16.610000000000582,
+      "section_wall_seconds": 23.32800000000134,
+      "batch_count": 87,
+      "crop_wall_seconds": 1.294000000001688,
+      "inference_wall_seconds": 5.157999999995809
+    },
+    {
+      "section": "BC23810_E1",
+      "patient_id": "BC23810",
+      "status": "complete",
+      "spot_count": 695,
+      "excluded_count_id_count": 304,
+      "excluded_coordinate_id_count": 5,
+      "gene_count": 18126,
+      "gene_id_sha256": "7f5698cad04504a0a139c9ad5d6cd889367962b611ad924924becdf61608fc6e",
+      "selected_count_bytes": 100780560,
+      "image_dimensions_wh": [
+        9322,
+        9906
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "0f4563877414566f4c62cd2ac0fb6b61717755d8d396745705cd2b6936ab0be4",
+          "bytes": 3113172,
+          "destination": "data/STNet/mendeley_v5/BC23810_E1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "25020160d1f2c9f799ab19476126a16c9c6e5f880eb8f5e2b4eb79d2a3691994",
+          "bytes": 10362128,
+          "destination": "data/STNet/mendeley_v5/HE_BT23810_E1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "4a348e929df524e2fb5de2909ddc85b3600cf93d01dffa78389413b106f8e45c",
+          "bytes": 7946,
+          "destination": "data/STNet/mendeley_v5/spots_BT23810_E1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23810_E1.npz",
+      "output_sha256": "d1fd2473ddabb7ea7cc859263767cc511da14e0c1c917816ac7dacbbd54b5d91",
+      "data_load_wall_seconds": 15.968999999997322,
+      "section_wall_seconds": 22.735000000000582,
+      "batch_count": 87,
+      "crop_wall_seconds": 1.2040000000124564,
+      "inference_wall_seconds": 5.248999999996158
+    },
+    {
+      "section": "BC23810_E2",
+      "patient_id": "BC23810",
+      "status": "complete",
+      "spot_count": 713,
+      "excluded_count_id_count": 288,
+      "excluded_coordinate_id_count": 4,
+      "gene_count": 18295,
+      "gene_id_sha256": "2c2884c70a139b93a00e54866452975ef951758402313011b41350e9e2625705",
+      "selected_count_bytes": 104354680,
+      "image_dimensions_wh": [
+        9328,
+        9900
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "fd8ec4a712ea50086c0ac51dc229369d9a94e5e56e3703a97c4641d2e54bd6f8",
+          "bytes": 3323510,
+          "destination": "data/STNet/mendeley_v5/BC23810_E2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "13aac457723f2bcd4b648e598930411dc976a44ae678b00e658bd9626b9317e0",
+          "bytes": 10207409,
+          "destination": "data/STNet/mendeley_v5/HE_BT23810_E2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "2e94c12a6e4ca2d00e1363e94afc7e9cd8c1c1a9a0a7d64156a31fd31db71dc9",
+          "bytes": 8073,
+          "destination": "data/STNet/mendeley_v5/spots_BT23810_E2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23810_E2.npz",
+      "output_sha256": "b316a499509f6bb071f2bb7314493f53fdae4294d17886af9c380a1a25242878",
+      "data_load_wall_seconds": 18.0309999999954,
+      "section_wall_seconds": 25.1559999999954,
+      "batch_count": 90,
+      "crop_wall_seconds": 1.6220000000175787,
+      "inference_wall_seconds": 5.2519999999858555
+    },
+    {
+      "section": "BC23903_C1",
+      "patient_id": "BC23903",
+      "status": "complete",
+      "spot_count": 441,
+      "excluded_count_id_count": 558,
+      "excluded_coordinate_id_count": 4,
+      "gene_count": 17824,
+      "gene_id_sha256": "63427bc733fdefd09e77749982a28ff85b57c15148a8e23f896b039aa83d49c5",
+      "selected_count_bytes": 62883072,
+      "image_dimensions_wh": [
+        9310,
+        9910
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "2fe1a354b3e9de2ea44bd1ed8f5277b26f9f651fdd43fff38cc8b1df5f79b9cd",
+          "bytes": 1489560,
+          "destination": "data/STNet/mendeley_v5/BC23903_C1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "0c28824442c1cc92274e86f7b38e7f18a61e19bdd9ccfefec3128d34ef29eabc",
+          "bytes": 5828713,
+          "destination": "data/STNet/mendeley_v5/HE_BT23903_C1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "27b5c38bbc2fba2939c6dde84ba97b903d8183f0563b5bd08f476ee9cf005319",
+          "bytes": 5017,
+          "destination": "data/STNet/mendeley_v5/spots_BT23903_C1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23903_C1.npz",
+      "output_sha256": "562f08dedf66fb852c97fffbfedb79c107997670d927ec31e65c38032193d6af",
+      "data_load_wall_seconds": 16.375,
+      "section_wall_seconds": 21.0,
+      "batch_count": 56,
+      "crop_wall_seconds": 1.1700000000128057,
+      "inference_wall_seconds": 3.3299999999871943
+    },
+    {
+      "section": "BC23903_D1",
+      "patient_id": "BC23903",
+      "status": "complete",
+      "spot_count": 464,
+      "excluded_count_id_count": 537,
+      "excluded_coordinate_id_count": 4,
+      "gene_count": 17973,
+      "gene_id_sha256": "41d974076f630367cd7e06f0fa1b5a40c3450fbd7bf54b01d6cf11ff8a279eef",
+      "selected_count_bytes": 66715776,
+      "image_dimensions_wh": [
+        9309,
+        9861
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "b9249cbbd96d61facea8a76181ea0cafc658d6e49e6ccc0938f6003cf5485c0f",
+          "bytes": 1618650,
+          "destination": "data/STNet/mendeley_v5/BC23903_D1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "41b5243d79f85c65b241b89af1e09070ee0c573de5b2baea334998b8fcd6b158",
+          "bytes": 5417039,
+          "destination": "data/STNet/mendeley_v5/HE_BT23903_D1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "2dcbb43f0cb4f042eac148d9bfc54b6fa51c3114cfd1e365c3ac21cb8628dbbc",
+          "bytes": 5311,
+          "destination": "data/STNet/mendeley_v5/spots_BT23903_D1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23903_D1.npz",
+      "output_sha256": "47ee3762e54770b7b2e656d1e834e954a816fb82d0d69ecb20e30afb9f7b3532",
+      "data_load_wall_seconds": 18.70300000000134,
+      "section_wall_seconds": 23.281000000002678,
+      "batch_count": 58,
+      "crop_wall_seconds": 0.9070000000065193,
+      "inference_wall_seconds": 3.5469999999986612
+    },
+    {
+      "section": "BC24044_D2",
+      "patient_id": "BC24044",
+      "status": "complete",
+      "spot_count": 614,
+      "excluded_count_id_count": 386,
+      "excluded_coordinate_id_count": 3,
+      "gene_count": 17653,
+      "gene_id_sha256": "83c710cbf20ea8210052300c874373392b9f0c96696227d7a1d26f35a2c85238",
+      "selected_count_bytes": 86711536,
+      "image_dimensions_wh": [
+        9301,
+        9869
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "33e13b34341a23d073a29510a2c15bde910cb7bccfd23e24c8badfef772b6838",
+          "bytes": 1755126,
+          "destination": "data/STNet/mendeley_v5/BC24044_D2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "7ad6ea7a5c9bb63b7b10a0cf49cd0ec6efb3c0a0481483844b4e428f13bc0d4b",
+          "bytes": 7154315,
+          "destination": "data/STNet/mendeley_v5/HE_BT24044_D2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "20f491d31dc0584028a60159240e28ab5c3a5982b56dbaa22bb4fafa26c07946",
+          "bytes": 6939,
+          "destination": "data/STNet/mendeley_v5/spots_BT24044_D2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC24044_D2.npz",
+      "output_sha256": "8788f9affc52b59ef0dc586453f817b41578fed557b11f5dbf9f6f509ec3760c",
+      "data_load_wall_seconds": 15.280999999995402,
+      "section_wall_seconds": 21.17199999999866,
+      "batch_count": 77,
+      "crop_wall_seconds": 1.0760000000154832,
+      "inference_wall_seconds": 4.60999999998603
+    },
+    {
+      "section": "BC24044_E1",
+      "patient_id": "BC24044",
+      "status": "complete",
+      "spot_count": 603,
+      "excluded_count_id_count": 397,
+      "excluded_coordinate_id_count": 4,
+      "gene_count": 17509,
+      "gene_id_sha256": "f84028877a1ad98720bfcbededbe039d1bb7031d32379475fc3fc12f5c144760",
+      "selected_count_bytes": 84463416,
+      "image_dimensions_wh": [
+        9314,
+        9873
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "d6767c7e9c3e3f2bc34bacf99b657c9f3bcf4f243f157fb2852fe335ff1b526f",
+          "bytes": 1689789,
+          "destination": "data/STNet/mendeley_v5/BC24044_E1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "5cca134c05515d5e7d9ec180956fea67c735387b20ffa833ae692a0cd3663852",
+          "bytes": 6681141,
+          "destination": "data/STNet/mendeley_v5/HE_BT24044_E1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "36b676f09782ecfe7e4dfbcc068b48f88c71c91020ff9215e5f2a3b3fb1fd94b",
+          "bytes": 6831,
+          "destination": "data/STNet/mendeley_v5/spots_BT24044_E1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC24044_E1.npz",
+      "output_sha256": "bc100ccd2d535b32a3c3cfd4d55507aecc3e26f4c31c98a434faad791b5c2116",
+      "data_load_wall_seconds": 16.06199999999808,
+      "section_wall_seconds": 21.875,
+      "batch_count": 76,
+      "crop_wall_seconds": 1.2970000000132131,
+      "inference_wall_seconds": 4.3439999999900465
+    },
+    {
+      "section": "BC24044_E2",
+      "patient_id": "BC24044",
+      "status": "complete",
+      "spot_count": 511,
+      "excluded_count_id_count": 489,
+      "excluded_coordinate_id_count": 3,
+      "gene_count": 17570,
+      "gene_id_sha256": "9ba178bd84cba0e32f1b2e6fdb497784e6f4e0de6dcb32d90b156ed1b832628f",
+      "selected_count_bytes": 71826160,
+      "image_dimensions_wh": [
+        9319,
+        9889
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "80d43151e671717482be540f3aa8e5558c92107a97cabd0093d50d2747236ae6",
+          "bytes": 1489903,
+          "destination": "data/STNet/mendeley_v5/BC24044_E2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "51abcf3d59b2ac279103dd62eef32fa2bc2ab9776a84551d28bed8c295cc46a1",
+          "bytes": 6505100,
+          "destination": "data/STNet/mendeley_v5/HE_BT24044_E2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "5ed983ea4f053f6a8db9dc0a9fbe8fa3ad673ec85548514df9fc90451244621c",
+          "bytes": 5851,
+          "destination": "data/STNet/mendeley_v5/spots_BT24044_E2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC24044_E2.npz",
+      "output_sha256": "93246ce1ff101d673124fdc7329473b2db2f8d301536acee8ee5358080633c93",
+      "data_load_wall_seconds": 15.625,
+      "section_wall_seconds": 20.73399999999674,
+      "batch_count": 64,
+      "crop_wall_seconds": 1.201999999997497,
+      "inference_wall_seconds": 3.720000000001164
+    },
+    {
+      "section": "BC24105_C1",
+      "patient_id": "BC24105",
+      "status": "complete",
+      "spot_count": 325,
+      "excluded_count_id_count": 675,
+      "excluded_coordinate_id_count": 3,
+      "gene_count": 18015,
+      "gene_id_sha256": "3e4ceb49a1baa5885d29ad652be4f6b4c8fc6e402a12775eae982978092682d5",
+      "selected_count_bytes": 46839000,
+      "image_dimensions_wh": [
+        9303,
+        9854
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "dca5462146d601e4d67ce3a1fbf527d88d68e75ccae562ae807896c5b8f48195",
+          "bytes": 2007403,
+          "destination": "data/STNet/mendeley_v5/BC24105_C1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "730ff9b43a7379a58ba35da20fe67c6d35a6b1363061ae24e0a9f9b19f5ddaf7",
+          "bytes": 7906373,
+          "destination": "data/STNet/mendeley_v5/HE_BC24105_C1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "e5a7b29dd975038fa99c3bc8c50d48ada2261f178406753bd27ab13b2297e766",
+          "bytes": 3817,
+          "destination": "data/STNet/mendeley_v5/spots_BC24105_C1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC24105_C1.npz",
+      "output_sha256": "66df54a6056bcb30f007269408dcc30dfb80946c056935e9e00980c13ee3d73c",
+      "data_load_wall_seconds": 17.25,
+      "section_wall_seconds": 20.625,
+      "batch_count": 41,
+      "crop_wall_seconds": 0.860000000007858,
+      "inference_wall_seconds": 2.3909999999959837
+    },
+    {
+      "section": "BC24105_C2",
+      "patient_id": "BC24105",
+      "status": "complete",
+      "spot_count": 297,
+      "excluded_count_id_count": 702,
+      "excluded_coordinate_id_count": 2,
+      "gene_count": 18036,
+      "gene_id_sha256": "c58897eeaa5444af73621fcf192e8d260c0770e1204caa70303203a626c93644",
+      "selected_count_bytes": 42853536,
+      "image_dimensions_wh": [
+        9323,
+        9846
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "6a97396de30cf80985150988aa37e08e903e4dc5861a1da729ff29c8e1560e2a",
+          "bytes": 2128767,
+          "destination": "data/STNet/mendeley_v5/BC24105_C2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "76bff71e1ec36805229cba51cc40f6c9702764e8957f15618eeb46d6ddeddd80",
+          "bytes": 8053147,
+          "destination": "data/STNet/mendeley_v5/HE_BC24105_C2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "1e6fe712ed1e58b0e9c124838540dc6bfc567b3da19d66854f28c2173d2ad1fb",
+          "bytes": 5539,
+          "destination": "data/STNet/mendeley_v5/spots_BC24105_C2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC24105_C2.npz",
+      "output_sha256": "d4c36098ba063bc09851743a1271097f695f526577a71e74d84c2d3d568bbee7",
+      "data_load_wall_seconds": 16.32800000000134,
+      "section_wall_seconds": 19.51600000000326,
+      "batch_count": 38,
+      "crop_wall_seconds": 0.9840000000112923,
+      "inference_wall_seconds": 2.10999999998603
+    },
+    {
+      "section": "BC24105_D1",
+      "patient_id": "BC24105",
+      "status": "complete",
+      "spot_count": 338,
+      "excluded_count_id_count": 663,
+      "excluded_coordinate_id_count": 2,
+      "gene_count": 17864,
+      "gene_id_sha256": "86e1e56a373a3d6926d3ff95c8835a15098e15175cf699fdc5767a2cd6cc6267",
+      "selected_count_bytes": 48304256,
+      "image_dimensions_wh": [
+        9325,
+        9888
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "5ed0d6b00e4eb412266838a0f86dfb5b1a71b5923a8db6755505d0dc0a491196",
+          "bytes": 1997314,
+          "destination": "data/STNet/mendeley_v5/BC24105_D1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "8e66d5f0cae4a9e905e585fda41d49e6120ff8d8c25ac138e99823d44305c667",
+          "bytes": 7541731,
+          "destination": "data/STNet/mendeley_v5/HE_BC24105_D1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "ee0e9691bd2f563b7dff780e834d1d760d9d7d0b0ccd323f8e5e41c282783a3a",
+          "bytes": 3986,
+          "destination": "data/STNet/mendeley_v5/spots_BC24105_D1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC24105_D1.npz",
+      "output_sha256": "5065836011ce608c2d7d801cf5e874ef9554c6ac3c7f2d2e77eae747a368ecd3",
+      "data_load_wall_seconds": 15.75,
+      "section_wall_seconds": 19.18800000000192,
+      "batch_count": 43,
+      "crop_wall_seconds": 0.856000000021595,
+      "inference_wall_seconds": 2.440999999977066
+    },
+    {
+      "section": "BC23268_C1",
+      "patient_id": "BC23268",
+      "status": "complete",
+      "spot_count": 435,
+      "excluded_count_id_count": 565,
+      "excluded_coordinate_id_count": 4,
+      "gene_count": 17546,
+      "gene_id_sha256": "132e1bbd8de9f876759bf21c9a088033c39bbea76b763911f8e3327d76018826",
+      "selected_count_bytes": 61060080,
+      "image_dimensions_wh": [
+        9344,
+        9892
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "84b1b95eed518d48a0dc9c18b8550fb7fa243643dc401a46e988c295c0631847",
+          "bytes": 1480806,
+          "destination": "data/STNet/mendeley_v5/BC23268_C1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "f62bdc57fac4c8780c667a782b41947970f53efdeb031aebfcd85bb35e4b32a5",
+          "bytes": 5622993,
+          "destination": "data/STNet/mendeley_v5/HE_BT23268_C1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "fff953bed186e909a95360b5de57fe987a62e6c7655c79a5eb0f5aac2cd5c1be",
+          "bytes": 5003,
+          "destination": "data/STNet/mendeley_v5/spots_BT23268_C1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23268_C1.npz",
+      "output_sha256": "57c6d8dd0ad73e8ef024cf4ca55acb0432aeb38180d95764c2e1d4edd29a3217",
+      "data_load_wall_seconds": 15.875,
+      "section_wall_seconds": 20.31199999999808,
+      "batch_count": 55,
+      "crop_wall_seconds": 0.9370000000053551,
+      "inference_wall_seconds": 3.3139999999912106
+    },
+    {
+      "section": "BC23268_C2",
+      "patient_id": "BC23268",
+      "status": "complete",
+      "spot_count": 498,
+      "excluded_count_id_count": 501,
+      "excluded_coordinate_id_count": 5,
+      "gene_count": 17467,
+      "gene_id_sha256": "8f4a1e52b774b0b2e49c0444eb925cf237bfb9219f18a2ece29dd67503d0f9f9",
+      "selected_count_bytes": 69588528,
+      "image_dimensions_wh": [
+        9291,
+        9908
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "1d8bd1808687e5c1194a20c907a2655a0806ea4e77f02947141c55c1365302d4",
+          "bytes": 1642859,
+          "destination": "data/STNet/mendeley_v5/BC23268_C2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "0f96b82fa15313139bc95e05e7013bd4e6c5d687ab313b3c65c50204bd500f3e",
+          "bytes": 6262563,
+          "destination": "data/STNet/mendeley_v5/HE_BT23268_C2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "f0dbc1145cef93d4e564cd534f34b024607cbeb7566d8eb52a82191b776ca648",
+          "bytes": 5686,
+          "destination": "data/STNet/mendeley_v5/spots_BT23268_C2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23268_C2.npz",
+      "output_sha256": "498d9e304a2dab143096a086f3687ba64505d8709ac172c63914dfba93be46f7",
+      "data_load_wall_seconds": 15.625,
+      "section_wall_seconds": 20.531000000002678,
+      "batch_count": 63,
+      "crop_wall_seconds": 1.2030000000231666,
+      "inference_wall_seconds": 3.5169999999779975
+    },
+    {
+      "section": "BC23268_D1",
+      "patient_id": "BC23268",
+      "status": "complete",
+      "spot_count": 492,
+      "excluded_count_id_count": 508,
+      "excluded_coordinate_id_count": 4,
+      "gene_count": 17417,
+      "gene_id_sha256": "ca46fe4328036ea1ceadb98aa5fa89c3bda8f5cea8ff78ad69ed7f143433c5ed",
+      "selected_count_bytes": 68553312,
+      "image_dimensions_wh": [
+        9290,
+        9892
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "39ea3f01a6633172003254fed1b62a4facaa1c3f8d2eb1375f10740507b0f01e",
+          "bytes": 1553075,
+          "destination": "data/STNet/mendeley_v5/BC23268_D1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "fce62330da1159b3e57f89937eb377a42a257be469e628ea0fab616a2bd04842",
+          "bytes": 6175879,
+          "destination": "data/STNet/mendeley_v5/HE_BT23268_D1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "2cb8d2ebe6e6788e9691f8755ae6e4f3bdebbc6f0b24e8380baf9d5c89164072",
+          "bytes": 5638,
+          "destination": "data/STNet/mendeley_v5/spots_BT23268_D1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23268_D1.npz",
+      "output_sha256": "1afe648d81a0b63d2a69e21f3103ea4c22f44b222450c2ecf12152c6677ee678",
+      "data_load_wall_seconds": 15.953000000001339,
+      "section_wall_seconds": 20.89100000000326,
+      "batch_count": 62,
+      "crop_wall_seconds": 1.15499999999156,
+      "inference_wall_seconds": 3.6570000000065193
+    },
+    {
+      "section": "BC23269_C1",
+      "patient_id": "BC23269",
+      "status": "complete",
+      "spot_count": 434,
+      "excluded_count_id_count": 566,
+      "excluded_coordinate_id_count": 3,
+      "gene_count": 17779,
+      "gene_id_sha256": "7a65aca397a711f6e6b4433bd95ae69ab7e24f984d01f6cf16ced91fc0fc9e11",
+      "selected_count_bytes": 61728688,
+      "image_dimensions_wh": [
+        9317,
+        9920
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "91adc6db1d88a75d977f1d4c126aaba5c65825c0d2c036aeb7f59f6708937822",
+          "bytes": 2135470,
+          "destination": "data/STNet/mendeley_v5/BC23269_C1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "759f1b29c5b214e8bc02dd74978f60dedfa485786137fa6d4e51b5008dbee0a8",
+          "bytes": 6337626,
+          "destination": "data/STNet/mendeley_v5/HE_BT23269_C1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "7157c9a1e6d228be914a0ca14b816700c1e50df78a5b218ec4fced387839a72d",
+          "bytes": 5039,
+          "destination": "data/STNet/mendeley_v5/spots_BT23269_C1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23269_C1.npz",
+      "output_sha256": "60a5c83d3992a1487120164c59f7100d47c9bd5ee9467220401e16d555367b80",
+      "data_load_wall_seconds": 16.68699999999808,
+      "section_wall_seconds": 20.952999999994063,
+      "batch_count": 55,
+      "crop_wall_seconds": 0.940999999998894,
+      "inference_wall_seconds": 3.135999999998603
+    },
+    {
+      "section": "BC23269_C2",
+      "patient_id": "BC23269",
+      "status": "complete",
+      "spot_count": 435,
+      "excluded_count_id_count": 563,
+      "excluded_coordinate_id_count": 3,
+      "gene_count": 18371,
+      "gene_id_sha256": "cf707619e5ef32a4faf4e66a132948144ddbc81c6693a00f8ec491ab4b282a15",
+      "selected_count_bytes": 63931080,
+      "image_dimensions_wh": [
+        9293,
+        9947
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "944091a0cffd22c343f76772afe0dc3b184ea26199e76afd5927d8fff52760c2",
+          "bytes": 2678946,
+          "destination": "data/STNet/mendeley_v5/BC23269_C2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "7c69fadc9391399d78e34bfe52b8900eeba220c07bda398ce8c9ae552a7cd603",
+          "bytes": 6584685,
+          "destination": "data/STNet/mendeley_v5/HE_BT23269_C2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "51d15c829150c55c1bcb6377ae5ac69b7780457a3300446f2eb9773c62222149",
+          "bytes": 5007,
+          "destination": "data/STNet/mendeley_v5/spots_BT23269_C2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23269_C2.npz",
+      "output_sha256": "078c939f58a37c6bbfab0349726ccfdc2887b05f065f1ff3dfd3dd13de547877",
+      "data_load_wall_seconds": 17.547000000005937,
+      "section_wall_seconds": 21.89100000000326,
+      "batch_count": 55,
+      "crop_wall_seconds": 0.8269999999974971,
+      "inference_wall_seconds": 3.3919999999998254
+    },
+    {
+      "section": "BC23269_D1",
+      "patient_id": "BC23269",
+      "status": "complete",
+      "spot_count": 433,
+      "excluded_count_id_count": 566,
+      "excluded_coordinate_id_count": 3,
+      "gene_count": 17576,
+      "gene_id_sha256": "6908360033d8808aeba676c1ca42843b642030918e7c0e95c5798681cfef5299",
+      "selected_count_bytes": 60883264,
+      "image_dimensions_wh": [
+        9320,
+        9874
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "bdacd525e60104ef3d87814a5bb2937da90392c55ab2b740771b9da153f076f2",
+          "bytes": 1852097,
+          "destination": "data/STNet/mendeley_v5/BC23269_D1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "36702cefff9b418d466a0fcb6907e79e8a91cd8126b6172f7943b97fecea533a",
+          "bytes": 6794967,
+          "destination": "data/STNet/mendeley_v5/HE_BT23269_D1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "746e46209919f3b719a7863579521fc4ffc7b86ae2a794399830227f8b1c05c4",
+          "bytes": 4950,
+          "destination": "data/STNet/mendeley_v5/spots_BT23269_D1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23269_D1.npz",
+      "output_sha256": "f8da80c95bd51160e96daef8af8ab36141dc59da1df7a411eee3c1fbf587716a",
+      "data_load_wall_seconds": 17.296000000002095,
+      "section_wall_seconds": 21.639999999999418,
+      "batch_count": 55,
+      "crop_wall_seconds": 0.9719999999870197,
+      "inference_wall_seconds": 3.2620000000097207
+    },
+    {
+      "section": "BC23272_D2",
+      "patient_id": "BC23272",
+      "status": "complete",
+      "spot_count": 565,
+      "excluded_count_id_count": 434,
+      "excluded_coordinate_id_count": 4,
+      "gene_count": 17724,
+      "gene_id_sha256": "7a30fe57f291fcb73dd8233dc0073245ddd957571c71642397bc277c6fd7bdfb",
+      "selected_count_bytes": 80112480,
+      "image_dimensions_wh": [
+        9343,
+        9900
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "eabbea46e156f90379966563c1ca8451a767f61ff8721388b04cc3684b8b4475",
+          "bytes": 1824798,
+          "destination": "data/STNet/mendeley_v5/BC23272_D2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "165bbc788548d365f64c075a52a30883340fd72a43130e8a345578fcb7f0e1bf",
+          "bytes": 7540486,
+          "destination": "data/STNet/mendeley_v5/HE_BT23272_D2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "1b026fe60730e257f7f0e43fc6175d35426782f786345fc701bfca8b376cf08d",
+          "bytes": 6448,
+          "destination": "data/STNet/mendeley_v5/spots_BT23272_D2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23272_D2.npz",
+      "output_sha256": "83a66ae40a79929ed6b05109320727c5d6a236a2e3222877b026b4539b3db12e",
+      "data_load_wall_seconds": 16.48399999999674,
+      "section_wall_seconds": 22.0,
+      "batch_count": 71,
+      "crop_wall_seconds": 1.3279999999867869,
+      "inference_wall_seconds": 4.017000000014377
+    },
+    {
+      "section": "BC23272_E1",
+      "patient_id": "BC23272",
+      "status": "complete",
+      "spot_count": 578,
+      "excluded_count_id_count": 422,
+      "excluded_coordinate_id_count": 5,
+      "gene_count": 17593,
+      "gene_id_sha256": "9e3821b2ed2c29b127b9fd6cf366f64871695afe999b82f4aaac193b9b10fa23",
+      "selected_count_bytes": 81350032,
+      "image_dimensions_wh": [
+        9278,
+        9915
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "0bf7c95aef953896e6705dff9eb7ad7b14d7c43f00bfcbb76de0b2255a9e1f51",
+          "bytes": 1750877,
+          "destination": "data/STNet/mendeley_v5/BC23272_E1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "09a461426c7004f411bd0d83390858613af017e96e7e0bfc15cab01b2c7e8437",
+          "bytes": 7745047,
+          "destination": "data/STNet/mendeley_v5/HE_BT23272_E1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "87efd118f21aa6f847b1d143b657bc480a91a8328daba4713d531343202f9cd6",
+          "bytes": 6615,
+          "destination": "data/STNet/mendeley_v5/spots_BT23272_E1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23272_E1.npz",
+      "output_sha256": "c121318f46c2ed201f8556aeb778b1649f8c7e2cf81d999349e967a45cf15c22",
+      "data_load_wall_seconds": 16.514999999999418,
+      "section_wall_seconds": 22.218999999997322,
+      "batch_count": 73,
+      "crop_wall_seconds": 1.2459999999919091,
+      "inference_wall_seconds": 4.333000000005995
+    },
+    {
+      "section": "BC23272_E2",
+      "patient_id": "BC23272",
+      "status": "complete",
+      "spot_count": 548,
+      "excluded_count_id_count": 452,
+      "excluded_coordinate_id_count": 3,
+      "gene_count": 17627,
+      "gene_id_sha256": "74c2d8404fd39fb5b368c9eb882777ce71e7433020e6c7544be33f0ab48ae3e0",
+      "selected_count_bytes": 77276768,
+      "image_dimensions_wh": [
+        9331,
+        9914
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "0294fe03d5168792eaf35c98580fd53023b06578a835102f45eca05bf95d8053",
+          "bytes": 1825075,
+          "destination": "data/STNet/mendeley_v5/BC23272_E2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "678119910461cfb1ed96d10faaf8f95c8728c0785329fd95c616d336079ae6f5",
+          "bytes": 7876839,
+          "destination": "data/STNet/mendeley_v5/HE_BT23272_E2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "0621d31bb4446863ce6d16c46c302f534ef6c50408520fb2f949f528ebc23110",
+          "bytes": 6134,
+          "destination": "data/STNet/mendeley_v5/spots_BT23272_E2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23272_E2.npz",
+      "output_sha256": "71e6ad4399fa2f9921a55d817006481f928e38504d2a9ac0cac01002b1afcbb5",
+      "data_load_wall_seconds": 15.828000000001339,
+      "section_wall_seconds": 21.07800000000134,
+      "batch_count": 69,
+      "crop_wall_seconds": 0.9349999999976717,
+      "inference_wall_seconds": 4.095000000001164
+    },
+    {
+      "section": "BC24223_D2",
+      "patient_id": "BC24223",
+      "status": "complete",
+      "spot_count": 368,
+      "excluded_count_id_count": 632,
+      "excluded_coordinate_id_count": 1,
+      "gene_count": 17428,
+      "gene_id_sha256": "34cd358c1be57441930eecc14ebc801e81ad8d141df432c93e7ca3b97c386b7c",
+      "selected_count_bytes": 51308032,
+      "image_dimensions_wh": [
+        9351,
+        9896
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "92d00ebe603f9d9c1473ff3c045ba16a61255c1360d9d4c86d3e8a56528a2ee7",
+          "bytes": 1629062,
+          "destination": "data/STNet/mendeley_v5/BC24223_D2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "10908bfe4fcdcf63f34111ba7861076afaec5ecaa299474d9f5ff99077febc82",
+          "bytes": 5025981,
+          "destination": "data/STNet/mendeley_v5/HE_BT24223_D2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "f6dff5cbdad722deb7e28b8dc4979d291ca4eba256ac0dd5cba56322c88d63b5",
+          "bytes": 4255,
+          "destination": "data/STNet/mendeley_v5/spots_BT24223_D2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC24223_D2.npz",
+      "output_sha256": "ebbf85acc4800469695d0e9e43deb9cb7617a05e0ecbc83c7de4c93540465d00",
+      "data_load_wall_seconds": 17.656999999999243,
+      "section_wall_seconds": 21.485000000000582,
+      "batch_count": 46,
+      "crop_wall_seconds": 0.8550000000032014,
+      "inference_wall_seconds": 2.7999999999956344
+    },
+    {
+      "section": "BC24223_E1",
+      "patient_id": "BC24223",
+      "status": "complete",
+      "spot_count": 362,
+      "excluded_count_id_count": 638,
+      "excluded_coordinate_id_count": 3,
+      "gene_count": 17668,
+      "gene_id_sha256": "b30b8cde3f1f8111940b5e6ae66cf82963d2ec18f58fd8b7ebf132f23042b48e",
+      "selected_count_bytes": 51166528,
+      "image_dimensions_wh": [
+        9323,
+        9861
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "2b766ac170dad63e9ad930c26d11d43e7e5929fa0710d09dd1b97ba8f2763634",
+          "bytes": 1789826,
+          "destination": "data/STNet/mendeley_v5/BC24223_E1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "a06b613d011e0cf6b594f3630a35cccef563c1581721fb4fbd63a76351de3c50",
+          "bytes": 5766571,
+          "destination": "data/STNet/mendeley_v5/HE_BT24223_E1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "7b68565306232d4646798c72073314f007553ea1d4873ac1d90145926295522d",
+          "bytes": 4165,
+          "destination": "data/STNet/mendeley_v5/spots_BT24223_E1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC24223_E1.npz",
+      "output_sha256": "002669ca08587d1c76ffcffcfd73050bcaa9f69bf8408d25ca60c94ff9254fef",
+      "data_load_wall_seconds": 15.953000000001339,
+      "section_wall_seconds": 19.5,
+      "batch_count": 46,
+      "crop_wall_seconds": 0.7980000000097789,
+      "inference_wall_seconds": 2.6709999999875436
+    },
+    {
+      "section": "BC24223_E2",
+      "patient_id": "BC24223",
+      "status": "complete",
+      "spot_count": 363,
+      "excluded_count_id_count": 637,
+      "excluded_coordinate_id_count": 2,
+      "gene_count": 17751,
+      "gene_id_sha256": "c896774858923a1e3b2fccd92e5174eb5027368839eebc52466dbfb5488bd07f",
+      "selected_count_bytes": 51548904,
+      "image_dimensions_wh": [
+        9346,
+        9889
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "c489336e843f0918ea380cd6397760a7efb89796e41982d451ffa13d68886a8b",
+          "bytes": 1867491,
+          "destination": "data/STNet/mendeley_v5/BC24223_E2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "03bbd5eba1f2e4016112304d871eac41507156efe347d6985a053e12067cd0de",
+          "bytes": 5083538,
+          "destination": "data/STNet/mendeley_v5/HE_BT24223_E2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "68bb60f8ceafee1c9281a9441cd9ad1a077dd8570909fddb04bc8c36dd0ff600",
+          "bytes": 4180,
+          "destination": "data/STNet/mendeley_v5/spots_BT24223_E2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC24223_E2.npz",
+      "output_sha256": "eec29a249aa38192f988aa1d4ba3e524648bd1cd7f45bf89416d57d716d48730",
+      "data_load_wall_seconds": 15.718999999997322,
+      "section_wall_seconds": 19.31300000000192,
+      "batch_count": 46,
+      "crop_wall_seconds": 0.8120000000053551,
+      "inference_wall_seconds": 2.639999999992142
+    },
+    {
+      "section": "BC23270_D2",
+      "patient_id": "BC23270",
+      "status": "complete",
+      "spot_count": 284,
+      "excluded_count_id_count": 720,
+      "excluded_coordinate_id_count": 1,
+      "gene_count": 17940,
+      "gene_id_sha256": "21bf810efce7bfbfbb7154e86dd24ffd2ddbfd3808dca783bf5874d0310d3700",
+      "selected_count_bytes": 40759680,
+      "image_dimensions_wh": [
+        9293,
+        9894
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "cdf5fd5c5f8f735ba5f73c87fdff8e40be24727fb176ecde541c6c15d2765829",
+          "bytes": 1830287,
+          "destination": "data/STNet/mendeley_v5/BC23270_D2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "39add8c2f98084732d5276cee37a2088d06cc1a8af49cb8b86e9f3c1e47a3d52",
+          "bytes": 6125562,
+          "destination": "data/STNet/mendeley_v5/HE_BC23270_D2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "89651f3e1c9b3fc0786812344a23ff336e54ef5630535a7b3638395fa148425b",
+          "bytes": 5248,
+          "destination": "data/STNet/mendeley_v5/spots_BC23270_D2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23270_D2.npz",
+      "output_sha256": "06e694d4a39195e6409b128eeea6ab313eeaca0d95ab435bf748f2cf7c8f3bcc",
+      "data_load_wall_seconds": 16.7809999999954,
+      "section_wall_seconds": 19.75,
+      "batch_count": 36,
+      "crop_wall_seconds": 0.8250000000116415,
+      "inference_wall_seconds": 2.065999999991618
+    },
+    {
+      "section": "BC23270_E1",
+      "patient_id": "BC23270",
+      "status": "complete",
+      "spot_count": 283,
+      "excluded_count_id_count": 722,
+      "excluded_coordinate_id_count": 1,
+      "gene_count": 18081,
+      "gene_id_sha256": "355cb3d7e25d26a64d228a06f20c6e1682a8a23f94818504481b1a4c14f4aa10",
+      "selected_count_bytes": 40935384,
+      "image_dimensions_wh": [
+        9278,
+        9865
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "37e45bdd33b4fa2af1d033766fe45eef517621e2bc88157a4c0c6a9fa7886085",
+          "bytes": 1936340,
+          "destination": "data/STNet/mendeley_v5/BC23270_E1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "334106578914dbf4c5f2fcbe4d455941337b4a3fa57b80466c681f26008e2a69",
+          "bytes": 5745365,
+          "destination": "data/STNet/mendeley_v5/HE_BC23270_E1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "348b02e48230a2b78ee785df194c9967a89c053fe02b6c465fdb1ab77251ad88",
+          "bytes": 5202,
+          "destination": "data/STNet/mendeley_v5/spots_BC23270_E1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23270_E1.npz",
+      "output_sha256": "566532b654aa6c49ca078eaf569401f5b335183ec55dc87e13d3b7bd522178b0",
+      "data_load_wall_seconds": 17.375,
+      "section_wall_seconds": 20.29699999999866,
+      "batch_count": 36,
+      "crop_wall_seconds": 0.7180000000007567,
+      "inference_wall_seconds": 2.1259999999965657
+    },
+    {
+      "section": "BC23270_E2",
+      "patient_id": "BC23270",
+      "status": "complete",
+      "spot_count": 284,
+      "excluded_count_id_count": 719,
+      "excluded_coordinate_id_count": 0,
+      "gene_count": 18373,
+      "gene_id_sha256": "30689590cef784dfef2e9424e98e448d9ea54e1d3b2d0894be4e6d38ccd50e70",
+      "selected_count_bytes": 41743456,
+      "image_dimensions_wh": [
+        9301,
+        9866
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "22821182311995fcf80323a721ac2bd6b4dde53ffd6a93b0f666b4c8df6edac9",
+          "bytes": 1932623,
+          "destination": "data/STNet/mendeley_v5/BC23270_E2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "38ff3a566944bd8beeff4793fc6e4180c924001ec5c4da40da8d06beab6d4493",
+          "bytes": 5865863,
+          "destination": "data/STNet/mendeley_v5/HE_BC23270_E2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "59a7fa9c3da105b26a310951edfa0d01bb7b0e3bf48400d70e1bffcae36d9c13",
+          "bytes": 5292,
+          "destination": "data/STNet/mendeley_v5/spots_BC23270_E2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23270_E2.npz",
+      "output_sha256": "f838d4b0fb738b2e4a5760726c1c0590d803a15724e7f32ff01bcc44dae7728e",
+      "data_load_wall_seconds": 18.015999999995984,
+      "section_wall_seconds": 20.843999999997322,
+      "batch_count": 36,
+      "crop_wall_seconds": 0.7500000000145519,
+      "inference_wall_seconds": 1.9839999999894644
+    },
+    {
+      "section": "BC23277_D2",
+      "patient_id": "BC23277",
+      "status": "complete",
+      "spot_count": 506,
+      "excluded_count_id_count": 494,
+      "excluded_coordinate_id_count": 3,
+      "gene_count": 18191,
+      "gene_id_sha256": "e90017b73814043879a74d34071a38d3c7b6c7c58cdad2e95b440277a5ddbb46",
+      "selected_count_bytes": 73637168,
+      "image_dimensions_wh": [
+        9334,
+        9891
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "bd6988cfd0feef6d02eb06fe7c3c299c37ea833ba55c862a5c0c493569167b86",
+          "bytes": 2704808,
+          "destination": "data/STNet/mendeley_v5/BC23277_D2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "0d4d938d76238ca56134b8640bf4ad7e5634d800191003eb2ebd0433cbc7149a",
+          "bytes": 8185072,
+          "destination": "data/STNet/mendeley_v5/HE_BT23277_D2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "79e8fb7e37bf2d792c58d411605b0caa32fbabe841e311858d7ec7087810537d",
+          "bytes": 5771,
+          "destination": "data/STNet/mendeley_v5/spots_BT23277_D2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23277_D2.npz",
+      "output_sha256": "7055294bcd6ad0b47b46f38f2eb3cd577af9ec56373873063cfbce8671b1b093",
+      "data_load_wall_seconds": 16.9059999999954,
+      "section_wall_seconds": 22.18699999999808,
+      "batch_count": 64,
+      "crop_wall_seconds": 1.4830000000001746,
+      "inference_wall_seconds": 3.6420000000143773
+    },
+    {
+      "section": "BC23277_E1",
+      "patient_id": "BC23277",
+      "status": "complete",
+      "spot_count": 513,
+      "excluded_count_id_count": 488,
+      "excluded_coordinate_id_count": 2,
+      "gene_count": 18426,
+      "gene_id_sha256": "9204d34957b4f337bacd464017b40b5b832530de399eb6d7aa98a3ec02e30ad0",
+      "selected_count_bytes": 75620304,
+      "image_dimensions_wh": [
+        9310,
+        9906
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "8c54281cbfd41d2b5a22152d92b0ba2ab128b6836a17d5df7b8b74bc5eb3af4b",
+          "bytes": 2831960,
+          "destination": "data/STNet/mendeley_v5/BC23277_E1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "5711714def82a8fd07c377e04ec64b168c8e7e5b023781840a73167227a8d90b",
+          "bytes": 7724584,
+          "destination": "data/STNet/mendeley_v5/HE_BT23277_E1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "c2ef9a15a87c524ea7fb8370154afad199e51500f991d04341cc3fbdd9c37de0",
+          "bytes": 5838,
+          "destination": "data/STNet/mendeley_v5/spots_BT23277_E1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23277_E1.npz",
+      "output_sha256": "51953f89f1556eecd91f0fb9adfef8bccbaee9490c8c2eecd2282f21d8fd7e35",
+      "data_load_wall_seconds": 19.264999999999418,
+      "section_wall_seconds": 24.452999999994063,
+      "batch_count": 65,
+      "crop_wall_seconds": 1.1559999999954016,
+      "inference_wall_seconds": 3.9069999999992433
+    },
+    {
+      "section": "BC23277_E2",
+      "patient_id": "BC23277",
+      "status": "complete",
+      "spot_count": 566,
+      "excluded_count_id_count": 437,
+      "excluded_coordinate_id_count": 1,
+      "gene_count": 18853,
+      "gene_id_sha256": "7db729bdab07b36c0bbdf81567c7d42cdd31ea6d61d8a7138c944d26d9a190d6",
+      "selected_count_bytes": 85366384,
+      "image_dimensions_wh": [
+        9341,
+        9930
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "3162da321386c42bbfc18d3fd9cbca06fdfddda864d5117ddeb9b9f46365990f",
+          "bytes": 2965087,
+          "destination": "data/STNet/mendeley_v5/BC23277_E2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "182b861afbc6011554c9723d9776dfba466e3166d84eee28bb178cf78c07fd18",
+          "bytes": 7843323,
+          "destination": "data/STNet/mendeley_v5/HE_BT23277_E2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "9adee47b9c658b28b444647181df8af0c8493934a54bbbc7897b482ae1cf35aa",
+          "bytes": 6370,
+          "destination": "data/STNet/mendeley_v5/spots_BT23277_E2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23277_E2.npz",
+      "output_sha256": "3aa096346bbe12709871e8cb305a7040baaeb03eceed24134549016fc06fab52",
+      "data_load_wall_seconds": 17.20300000000134,
+      "section_wall_seconds": 22.734000000004016,
+      "batch_count": 71,
+      "crop_wall_seconds": 1.3110000000306172,
+      "inference_wall_seconds": 4.0319999999628635
+    },
+    {
+      "section": "BC23506_C1",
+      "patient_id": "BC23506",
+      "status": "complete",
+      "spot_count": 489,
+      "excluded_count_id_count": 510,
+      "excluded_coordinate_id_count": 6,
+      "gene_count": 19017,
+      "gene_id_sha256": "3e6094f014052f50aabb81a0a0e85d07ba5d236a402938f4fe66ffeeea35fee1",
+      "selected_count_bytes": 74394504,
+      "image_dimensions_wh": [
+        9309,
+        9905
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "5106c54e39d407baa55781aa38f5961d6f51dcfacfbb2fb0eaa90adcf35f19d9",
+          "bytes": 3493008,
+          "destination": "data/STNet/mendeley_v5/BC23506_C1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "6b078fd044ff5f6abc454913301483d0f8ac56415b18441660a0537765a4ad3e",
+          "bytes": 8345256,
+          "destination": "data/STNet/mendeley_v5/HE_BT23506_C1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "438a14373924c8069440680b0c85f28ab1ee3cfd52943faf6d5fc9704904fe4e",
+          "bytes": 5589,
+          "destination": "data/STNet/mendeley_v5/spots_BT23506_C1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23506_C1.npz",
+      "output_sha256": "8364389532835e878c767657b30d034741181dc5dc37f7837350df748cb61989",
+      "data_load_wall_seconds": 16.95300000000134,
+      "section_wall_seconds": 21.781999999999243,
+      "batch_count": 62,
+      "crop_wall_seconds": 1.1410000000032596,
+      "inference_wall_seconds": 3.5460000000020955
+    },
+    {
+      "section": "BC23506_C2",
+      "patient_id": "BC23506",
+      "status": "complete",
+      "spot_count": 502,
+      "excluded_count_id_count": 499,
+      "excluded_coordinate_id_count": 3,
+      "gene_count": 19088,
+      "gene_id_sha256": "7530a92257259d1cda0e4691087ca9e9d696dc050e6661640a3fc868597a930e",
+      "selected_count_bytes": 76657408,
+      "image_dimensions_wh": [
+        9309,
+        9907
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "8b73c1e4c947232e89fcb859e8a190882cfab46180b5c5a0015737207c348eab",
+          "bytes": 3638861,
+          "destination": "data/STNet/mendeley_v5/BC23506_C2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "fa8bba81e733436fcaca59060ffe4da77d5ad9e121bbe2a42b0984fdf6951d22",
+          "bytes": 9636280,
+          "destination": "data/STNet/mendeley_v5/HE_BT23506_C2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "ead0d01f42aaaad02e18477fc89f144723a56635b40ab50135bade926ca4d63f",
+          "bytes": 5707,
+          "destination": "data/STNet/mendeley_v5/spots_BT23506_C2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23506_C2.npz",
+      "output_sha256": "96a9c7cda463da7361e7f70be555353058a7398cb45e17e4a0c723ab05c92bdc",
+      "data_load_wall_seconds": 17.75,
+      "section_wall_seconds": 22.843000000000757,
+      "batch_count": 63,
+      "crop_wall_seconds": 1.2770000000164146,
+      "inference_wall_seconds": 3.7069999999876018
+    },
+    {
+      "section": "BC23506_D1",
+      "patient_id": "BC23506",
+      "status": "complete",
+      "spot_count": 482,
+      "excluded_count_id_count": 518,
+      "excluded_coordinate_id_count": 5,
+      "gene_count": 18606,
+      "gene_id_sha256": "d8f2be380698031e3f114add807dc491e615644854b1d3deb6f9a82baa6c9e40",
+      "selected_count_bytes": 71744736,
+      "image_dimensions_wh": [
+        9307,
+        9925
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "a3ff0b0c9a5ba3f63af34cab69237846d575a051059c8a10bf5d9b3826b0f966",
+          "bytes": 3471964,
+          "destination": "data/STNet/mendeley_v5/BC23506_D1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "12d94a6cfbddd7578045258bea8b111b52500ba2203649e307c473976d49ae3a",
+          "bytes": 8438305,
+          "destination": "data/STNet/mendeley_v5/HE_BT23506_D1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "8853d9f78d71161f09c28b21cab1ba67012b057123bc1b4fb5ba438f63ca2ac7",
+          "bytes": 8909,
+          "destination": "data/STNet/mendeley_v5/spots_BT23506_D1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23506_D1.npz",
+      "output_sha256": "89422bd6b9c220df127a10f6079aca590717d85f8fdc31115aaf5c343589b6f4",
+      "data_load_wall_seconds": 24.0,
+      "section_wall_seconds": 29.156000000002678,
+      "batch_count": 61,
+      "crop_wall_seconds": 1.2630000000062864,
+      "inference_wall_seconds": 3.7520000000004075
+    },
+    {
+      "section": "BC23508_D2",
+      "patient_id": "BC23508",
+      "status": "complete",
+      "spot_count": 478,
+      "excluded_count_id_count": 522,
+      "excluded_coordinate_id_count": 4,
+      "gene_count": 18787,
+      "gene_id_sha256": "4846c04db221681b4a845476ba80c4d070070b50ab338b862652737e9bb22ca9",
+      "selected_count_bytes": 71841488,
+      "image_dimensions_wh": [
+        9319,
+        9925
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "c334b15f17182d30c99777badaedb2af3f3361e2cca53c5f79d9f90a24c3ee59",
+          "bytes": 2618396,
+          "destination": "data/STNet/mendeley_v5/BC23508_D2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "6da49302dc9ca53bc8c8a9d4b1a129792f8ffe70cbfa6c99b168c8c8ec468f66",
+          "bytes": 7862104,
+          "destination": "data/STNet/mendeley_v5/HE_BT23508_D2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "33ed886943a52f6626c111d755ebf8bf2a68996339d287815a6a63149ca799af",
+          "bytes": 5461,
+          "destination": "data/STNet/mendeley_v5/spots_BT23508_D2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23508_D2.npz",
+      "output_sha256": "f50a216b2d8951a6c36f5fab6fd6832db4d551c2ec9b6b71ec6955370463326a",
+      "data_load_wall_seconds": 17.45300000000134,
+      "section_wall_seconds": 22.218999999997322,
+      "batch_count": 60,
+      "crop_wall_seconds": 1.0610000000233413,
+      "inference_wall_seconds": 3.5949999999793363
+    },
+    {
+      "section": "BC23508_E1",
+      "patient_id": "BC23508",
+      "status": "complete",
+      "spot_count": 473,
+      "excluded_count_id_count": 529,
+      "excluded_coordinate_id_count": 3,
+      "gene_count": 18663,
+      "gene_id_sha256": "c4f01ac2d40d1b5c3b61f84be50eb962c413364a4d00037bfa1527e2a76dfaa1",
+      "selected_count_bytes": 70620792,
+      "image_dimensions_wh": [
+        9302,
+        9895
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "534875853fe5c38f97043da4823f2098c43359234f8f34c85292b3ecc7ab4f97",
+          "bytes": 2638569,
+          "destination": "data/STNet/mendeley_v5/BC23508_E1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "17878fc408784222a8c9c666901aefbbf6ad7770261a5ef6b472bf7b06a07179",
+          "bytes": 6729283,
+          "destination": "data/STNet/mendeley_v5/HE_BT23508_E1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "5f091b45f943ae5bb2a8064b0bb18533e7c7ac03f7772874956a548589897d5d",
+          "bytes": 5446,
+          "destination": "data/STNet/mendeley_v5/spots_BT23508_E1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23508_E1.npz",
+      "output_sha256": "abf403e208c98ecdd0bfba30c8342a06adcc3aac2550bd75c391fc70016bcab9",
+      "data_load_wall_seconds": 19.922000000005937,
+      "section_wall_seconds": 24.57800000000134,
+      "batch_count": 60,
+      "crop_wall_seconds": 0.9519999999829452,
+      "inference_wall_seconds": 3.5790000000124564
+    },
+    {
+      "section": "BC23508_E2",
+      "patient_id": "BC23508",
+      "status": "complete",
+      "spot_count": 504,
+      "excluded_count_id_count": 496,
+      "excluded_coordinate_id_count": 5,
+      "gene_count": 18535,
+      "gene_id_sha256": "2755db473c9f586f1378df47bf2a510f3f944e350a109cb342e3e988141ac6d4",
+      "selected_count_bytes": 74733120,
+      "image_dimensions_wh": [
+        9346,
+        9897
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "3061e9c310b495cd6ce084cb8d75f53afd4ca5f9caffc6d011b6058d0c9dffd1",
+          "bytes": 2587767,
+          "destination": "data/STNet/mendeley_v5/BC23508_E2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "08afd8007d256ea30de31946a97c61c11ba51c9fec319467c642c1155d60e050",
+          "bytes": 7321623,
+          "destination": "data/STNet/mendeley_v5/HE_BT23508_E2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "b80f3dce8ff1742979112266c219c539834e53e6e37688a8e7333c4dace05683",
+          "bytes": 5726,
+          "destination": "data/STNet/mendeley_v5/spots_BT23508_E2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23508_E2.npz",
+      "output_sha256": "de982f32bd1b6900cc3a2d6c621c0c8db0ceac52d1f6c7be3c69fea344c7f725",
+      "data_load_wall_seconds": 16.843000000000757,
+      "section_wall_seconds": 21.95300000000134,
+      "batch_count": 63,
+      "crop_wall_seconds": 1.2340000000112923,
+      "inference_wall_seconds": 3.720999999990454
+    },
+    {
+      "section": "BC23895_C1",
+      "patient_id": "BC23895",
+      "status": "complete",
+      "spot_count": 498,
+      "excluded_count_id_count": 502,
+      "excluded_coordinate_id_count": 3,
+      "gene_count": 17686,
+      "gene_id_sha256": "9f322ff031e3a9130e26018944cb42736d5a7eae2c544010860a96388530634d",
+      "selected_count_bytes": 70461024,
+      "image_dimensions_wh": [
+        9315,
+        9923
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "94894365d9b313e7ebc38947161451cb6cd12446d2a61914acfc60d17d711964",
+          "bytes": 2734691,
+          "destination": "data/STNet/mendeley_v5/BC23895_C1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "e81e68d2634b23f18fb2c5ce4b3015eb3a2b66c6128c5d95ac87ef0251cadcda",
+          "bytes": 8221489,
+          "destination": "data/STNet/mendeley_v5/HE_BT23895_C1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "222b9c49324c9977ccbcda497b7f9d09315c06dbe6de516cf6817e3b45a24069",
+          "bytes": 5695,
+          "destination": "data/STNet/mendeley_v5/spots_BT23895_C1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23895_C1.npz",
+      "output_sha256": "64fecc8e527ba5bce11eb19306dbba3ddf59f65d1ae0bf95219589c1fd0afe1f",
+      "data_load_wall_seconds": 16.54699999999866,
+      "section_wall_seconds": 21.485000000000582,
+      "batch_count": 63,
+      "crop_wall_seconds": 1.2489999999961583,
+      "inference_wall_seconds": 3.518000000003667
+    },
+    {
+      "section": "BC23895_C2",
+      "patient_id": "BC23895",
+      "status": "complete",
+      "spot_count": 454,
+      "excluded_count_id_count": 548,
+      "excluded_coordinate_id_count": 2,
+      "gene_count": 17630,
+      "gene_id_sha256": "393cdbd22be47ecb32c3f84b46afe7d07144d005df4e8f8c3f51fa8260513595",
+      "selected_count_bytes": 64032160,
+      "image_dimensions_wh": [
+        9337,
+        9885
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "531dc9d1cb0edbb2aaedb28a7924ebbb7cb988d5a1c1baa6460c9409444ff02d",
+          "bytes": 2761254,
+          "destination": "data/STNet/mendeley_v5/BC23895_C2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "e40555b0c11ced5453c9e2cc3f18f41c7449f70651eddc7e8c13a52d6dd97852",
+          "bytes": 7959211,
+          "destination": "data/STNet/mendeley_v5/HE_BT23895_C2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "7d356d95599aac534543e6f07590cea74a9f57775d4bfb24ac47142c52dc072e",
+          "bytes": 5131,
+          "destination": "data/STNet/mendeley_v5/spots_BT23895_C2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23895_C2.npz",
+      "output_sha256": "0b106a2bd99754784f63a6d9b86a5347c38de36e1e6335ea98ab158952b59930",
+      "data_load_wall_seconds": 16.764999999999418,
+      "section_wall_seconds": 21.5309999999954,
+      "batch_count": 57,
+      "crop_wall_seconds": 1.0939999999827705,
+      "inference_wall_seconds": 3.5010000000183936
+    },
+    {
+      "section": "BC23895_D1",
+      "patient_id": "BC23895",
+      "status": "complete",
+      "spot_count": 518,
+      "excluded_count_id_count": 482,
+      "excluded_coordinate_id_count": 4,
+      "gene_count": 17402,
+      "gene_id_sha256": "ef1f3b2cebf6df54dceeeb4337524cc75a86451bf5744d6fcbcc2206b5f3fa1f",
+      "selected_count_bytes": 72113888,
+      "image_dimensions_wh": [
+        9326,
+        9916
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "64d03826c24a932c8149bda9e26cc2be8f47651b5567329783365834784a3ce2",
+          "bytes": 2550776,
+          "destination": "data/STNet/mendeley_v5/BC23895_D1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "c2fe956f3b28376181147015bcbb59b8eedcf46495de4a53d1d48d1ec280c663",
+          "bytes": 8634120,
+          "destination": "data/STNet/mendeley_v5/HE_BT23895_D1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "141631f6b19af503c43326e6baa0578a83046847cae07d234905cb869a84f6d0",
+          "bytes": 5919,
+          "destination": "data/STNet/mendeley_v5/spots_BT23895_D1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23895_D1.npz",
+      "output_sha256": "8690c58c2c26bcac6a092e33339cbcdeeda6327e1c7205f9480c8dea8a792793",
+      "data_load_wall_seconds": 16.10899999999674,
+      "section_wall_seconds": 21.468000000000757,
+      "batch_count": 65,
+      "crop_wall_seconds": 1.2819999999992433,
+      "inference_wall_seconds": 3.8740000000034343
+    },
+    {
+      "section": "BC23209_C1",
+      "patient_id": "BC23209",
+      "status": "complete",
+      "spot_count": 294,
+      "excluded_count_id_count": 708,
+      "excluded_coordinate_id_count": 3,
+      "gene_count": 16859,
+      "gene_id_sha256": "3b51fa8f2b7e89287aebf9912e094e1371d3d7988b737de66cfdb82fecc50bcd",
+      "selected_count_bytes": 39652368,
+      "image_dimensions_wh": [
+        9299,
+        9871
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "4f32cb3784f31f38e4c9677b423fea6341a3c23d429dd3bf4f1cc33d6d225170",
+          "bytes": 1351341,
+          "destination": "data/STNet/mendeley_v5/BC23209_C1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "0f4c39d053aa4a26e418207b2d282f00cdbf90435e40ce79d56e0dd02c65bb4e",
+          "bytes": 6185688,
+          "destination": "data/STNet/mendeley_v5/HE_BC23209_C1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "37df3edfd6ab9c785f158772ad7c32e48df2d4bd3dc3791c9d70e4224aabbefa",
+          "bytes": 3360,
+          "destination": "data/STNet/mendeley_v5/spots_BC23209_C1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23209_C1.npz",
+      "output_sha256": "84cb786f21fd340835fe5c14ab2e6aee4a8ee458e21b819d9d310ac7c27ced58",
+      "data_load_wall_seconds": 18.812999999994645,
+      "section_wall_seconds": 21.875,
+      "batch_count": 37,
+      "crop_wall_seconds": 0.9730000000199652,
+      "inference_wall_seconds": 2.010999999984051
+    },
+    {
+      "section": "BC23209_C2",
+      "patient_id": "BC23209",
+      "status": "complete",
+      "spot_count": 318,
+      "excluded_count_id_count": 684,
+      "excluded_coordinate_id_count": 1,
+      "gene_count": 18356,
+      "gene_id_sha256": "83782810a33c61852655c5487a67c6422a940bc5e0d8601ae80b62d64c1f3114",
+      "selected_count_bytes": 46697664,
+      "image_dimensions_wh": [
+        9286,
+        9852
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "b08a114d273747bfd68b9605f946f7bcf0a781fe898c52ae25384e931e83031b",
+          "bytes": 2380977,
+          "destination": "data/STNet/mendeley_v5/BC23209_C2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "a9be458d1fcc792ab8a1ae97d70856f56bf8b8891e83d30e6c3599033e43b9ca",
+          "bytes": 6348629,
+          "destination": "data/STNet/mendeley_v5/HE_BC23209_C2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "91eb6d4617a97b3ea8cc7bed373b6b552b642c995e0c6a899299945ea36d4e8c",
+          "bytes": 3636,
+          "destination": "data/STNet/mendeley_v5/spots_BC23209_C2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23209_C2.npz",
+      "output_sha256": "e1e3926b3b11a67587b516d5b338767e829b44f2f650124e31b004c0c2190788",
+      "data_load_wall_seconds": 20.375,
+      "section_wall_seconds": 23.64100000000326,
+      "batch_count": 40,
+      "crop_wall_seconds": 0.9060000000026776,
+      "inference_wall_seconds": 2.2509999999965657
+    },
+    {
+      "section": "BC23209_D1",
+      "patient_id": "BC23209",
+      "status": "complete",
+      "spot_count": 331,
+      "excluded_count_id_count": 672,
+      "excluded_coordinate_id_count": 2,
+      "gene_count": 18298,
+      "gene_id_sha256": "5d9f117c28e97f5f5646b2c32f2845edfde078c9afb8c3746a552c177a7fe630",
+      "selected_count_bytes": 48453104,
+      "image_dimensions_wh": [
+        9286,
+        9866
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "f1170190aeae9f89728637072cda4343cc87abb6d0a0a91c3458ac351cd99740",
+          "bytes": 2594249,
+          "destination": "data/STNet/mendeley_v5/BC23209_D1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "88fb4c63cb2e5d63ee55500919bd624267f9dd20cf8d4ec7d922123950484341",
+          "bytes": 6703631,
+          "destination": "data/STNet/mendeley_v5/HE_BC23209_D1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "da9857b24ca9f9bbda883d19a614d0f5af66d994529bd76669fd57967a18b988",
+          "bytes": 3812,
+          "destination": "data/STNet/mendeley_v5/spots_BC23209_D1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23209_D1.npz",
+      "output_sha256": "4c5e259d6586cd9c8250689e1da0a734beb218c0a358b15b1af182375aa09ae5",
+      "data_load_wall_seconds": 18.17199999999866,
+      "section_wall_seconds": 21.56300000000192,
+      "batch_count": 42,
+      "crop_wall_seconds": 0.8599999999933061,
+      "inference_wall_seconds": 2.405000000006112
+    },
+    {
+      "section": "BC23288_D2",
+      "patient_id": "BC23288",
+      "status": "complete",
+      "spot_count": 464,
+      "excluded_count_id_count": 540,
+      "excluded_coordinate_id_count": 1,
+      "gene_count": 17387,
+      "gene_id_sha256": "45cc832cca60a42241825b37f65f0f7d8d27d737fcd3f08dd04b145055075b17",
+      "selected_count_bytes": 64540544,
+      "image_dimensions_wh": [
+        9322,
+        9922
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "d3357cd043eb7dbfae731a557e6e58dfb3c20656b2b33b54d4cb5fadee02c550",
+          "bytes": 1912061,
+          "destination": "data/STNet/mendeley_v5/BC23288_D2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "07d96c8e2e8e8ef1af0643bf37c47670d88ab7b49843320e23f0b942579c1d7a",
+          "bytes": 8485473,
+          "destination": "data/STNet/mendeley_v5/HE_BT23288_D2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "d1c803c61fc764c619bbdfdec4bc55c7463870cf0235906ef6d26dc43b047fb5",
+          "bytes": 5304,
+          "destination": "data/STNet/mendeley_v5/spots_BT23288_D2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23288_D2.npz",
+      "output_sha256": "73eb09946fc95f153df1ff76292284145277e1cfb59914be329afe4f1639bd21",
+      "data_load_wall_seconds": 17.139999999999418,
+      "section_wall_seconds": 21.73399999999674,
+      "batch_count": 58,
+      "crop_wall_seconds": 1.0420000000012806,
+      "inference_wall_seconds": 3.44199999999546
+    },
+    {
+      "section": "BC23288_E1",
+      "patient_id": "BC23288",
+      "status": "complete",
+      "spot_count": 480,
+      "excluded_count_id_count": 521,
+      "excluded_coordinate_id_count": 3,
+      "gene_count": 17641,
+      "gene_id_sha256": "2678b1ffdedd0530e9683a69c13fd59c913336b7655355da5820b5a09697f04b",
+      "selected_count_bytes": 67741440,
+      "image_dimensions_wh": [
+        9335,
+        9914
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "e43c335e0bb67554bc7335b7c80aa726922704aab7bed01e163a0d4689066cf7",
+          "bytes": 1893163,
+          "destination": "data/STNet/mendeley_v5/BC23288_E1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "0a027a437e049a681d4b54cdf35406da056758bb3527bf0256af1d80746c9803",
+          "bytes": 8037936,
+          "destination": "data/STNet/mendeley_v5/HE_BT23288_E1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "0ab991e8ac1cb4cd803e62e508f3c98e08e7aa23d45af75dee606e79a6ca1a63",
+          "bytes": 5470,
+          "destination": "data/STNet/mendeley_v5/spots_BT23288_E1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23288_E1.npz",
+      "output_sha256": "c23c41a271eda1b178b5ebbd343617c49cd17dd66703467f10309e7f31af1e38",
+      "data_load_wall_seconds": 19.327999999994063,
+      "section_wall_seconds": 24.2809999999954,
+      "batch_count": 60,
+      "crop_wall_seconds": 1.345999999968626,
+      "inference_wall_seconds": 3.466000000029453
+    },
+    {
+      "section": "BC23288_E2",
+      "patient_id": "BC23288",
+      "status": "complete",
+      "spot_count": 478,
+      "excluded_count_id_count": 524,
+      "excluded_coordinate_id_count": 3,
+      "gene_count": 17405,
+      "gene_id_sha256": "52058d2863dbaf4476c0b4c3364b6fa03c027114b86557af47807e56d2bebb79",
+      "selected_count_bytes": 66556720,
+      "image_dimensions_wh": [
+        9364,
+        9909
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "b4ed683af215f09da5d0b07a86ad982e41992e3d01f5df883671cdbc0f51f0fb",
+          "bytes": 1934826,
+          "destination": "data/STNet/mendeley_v5/BC23288_E2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "3877b6b8b6aaa0ce347ad8afbd58492f9ff108869b793d737da7ed94ae0907a1",
+          "bytes": 8493376,
+          "destination": "data/STNet/mendeley_v5/HE_BT23288_E2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "d29e8a14cd6b99403155a1863b454256a857355f6650c4237b55a417da45c53b",
+          "bytes": 5414,
+          "destination": "data/STNet/mendeley_v5/spots_BT23288_E2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23288_E2.npz",
+      "output_sha256": "e94697cd3d12fb161c31c20ee87638dee5a1e871b4a53a97c55a1dce02ba8329",
+      "data_load_wall_seconds": 19.70300000000134,
+      "section_wall_seconds": 24.75,
+      "batch_count": 60,
+      "crop_wall_seconds": 1.3729999999632128,
+      "inference_wall_seconds": 3.5640000000348664
+    },
+    {
+      "section": "BC23377_C1",
+      "patient_id": "BC23377",
+      "status": "complete",
+      "spot_count": 597,
+      "excluded_count_id_count": 403,
+      "excluded_coordinate_id_count": 3,
+      "gene_count": 17933,
+      "gene_id_sha256": "f95cb8c2d2c8b9d8ae5e520943c19cf77bbfd9abf74403665d164a89e2464b78",
+      "selected_count_bytes": 85648008,
+      "image_dimensions_wh": [
+        9297,
+        9912
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "3314fa461e99cd88d6823a749f9cb50222d899581506fc77311173a9734956d0",
+          "bytes": 2097520,
+          "destination": "data/STNet/mendeley_v5/BC23377_C1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "1852899c2e83b0f982147c0a489c47a9ab1097fe4550e2dc9d9c1665dfb4898e",
+          "bytes": 9239903,
+          "destination": "data/STNet/mendeley_v5/HE_BT23377_C1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "37d0da6d59b936c9164e0fad4e92f5cb6d9c699772b6de7d9a99e593e8f1d154",
+          "bytes": 6784,
+          "destination": "data/STNet/mendeley_v5/spots_BT23377_C1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23377_C1.npz",
+      "output_sha256": "2a40dc1f7aee72245eee6d17c1694e1c363e2cf95e8e4dcfd479d9618849b4aa",
+      "data_load_wall_seconds": 18.875,
+      "section_wall_seconds": 25.06199999999808,
+      "batch_count": 75,
+      "crop_wall_seconds": 1.3090000000156579,
+      "inference_wall_seconds": 4.595999999975902
+    },
+    {
+      "section": "BC23377_C2",
+      "patient_id": "BC23377",
+      "status": "complete",
+      "spot_count": 687,
+      "excluded_count_id_count": 314,
+      "excluded_coordinate_id_count": 4,
+      "gene_count": 18306,
+      "gene_id_sha256": "cc8374f4df20a4285e7bfe7906430a58c4e23b95d333e3d23c6f869d012e9e62",
+      "selected_count_bytes": 100609776,
+      "image_dimensions_wh": [
+        9300,
+        9926
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "0c03ad76f61db37bdecf533cbe97bd7698c9113c1377586a417b26b5c87f6d37",
+          "bytes": 2540681,
+          "destination": "data/STNet/mendeley_v5/BC23377_C2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "e0efa630e5af89deaec9f0ea652f54b818fcc4470db6f0715e2018890a592752",
+          "bytes": 11068119,
+          "destination": "data/STNet/mendeley_v5/HE_BT23377_C2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "ebd480e6531069263f73c9f24dfb5f1bf398dc381b8319d9e469be3ae1b2b82f",
+          "bytes": 7745,
+          "destination": "data/STNet/mendeley_v5/spots_BT23377_C2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23377_C2.npz",
+      "output_sha256": "da2483540347f811d13ef7dac5236f7438935aeba28f004423b8bdadac167a8d",
+      "data_load_wall_seconds": 17.875,
+      "section_wall_seconds": 25.0,
+      "batch_count": 86,
+      "crop_wall_seconds": 1.5129999999917345,
+      "inference_wall_seconds": 5.392000000014377
+    },
+    {
+      "section": "BC23377_D1",
+      "patient_id": "BC23377",
+      "status": "complete",
+      "spot_count": 601,
+      "excluded_count_id_count": 399,
+      "excluded_coordinate_id_count": 4,
+      "gene_count": 17939,
+      "gene_id_sha256": "30428adafdf5a28610f95c6a2779572ee6ea742cb1fe078900ebd5fae6bac2a1",
+      "selected_count_bytes": 86250712,
+      "image_dimensions_wh": [
+        9308,
+        9917
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "834eeef407074972a62bae1f3391e191d6cf00dce9f4dc641d38704fcf5cea10",
+          "bytes": 2349373,
+          "destination": "data/STNet/mendeley_v5/BC23377_D1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "3e3fc6920469c29132f51c925e5bc3e32a8acfdb2ed618ce0324004b8a922b1f",
+          "bytes": 9938227,
+          "destination": "data/STNet/mendeley_v5/HE_BT23377_D1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "1f8414379496974c90939c3db46c1df258be8364da8e76e9de69a0d61522f388",
+          "bytes": 6860,
+          "destination": "data/STNet/mendeley_v5/spots_BT23377_D1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23377_D1.npz",
+      "output_sha256": "b840173af80ffbd507831fc5c1606a8b562e85d2f08e04af711f8abf82b7b90c",
+      "data_load_wall_seconds": 16.875,
+      "section_wall_seconds": 23.0,
+      "batch_count": 76,
+      "crop_wall_seconds": 1.2029999999867869,
+      "inference_wall_seconds": 4.766000000010536
+    },
+    {
+      "section": "BC23803_D2",
+      "patient_id": "BC23803",
+      "status": "complete",
+      "spot_count": 402,
+      "excluded_count_id_count": 605,
+      "excluded_coordinate_id_count": 0,
+      "gene_count": 19729,
+      "gene_id_sha256": "0ba94667a2a765334fbee42edf4181233adb275263f99e48de636314882c2d35",
+      "selected_count_bytes": 63448464,
+      "image_dimensions_wh": [
+        9296,
+        9888
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "6702767c32e078ceb7b2ddf9a0b611653299744447a071f0004df852586310b0",
+          "bytes": 3604970,
+          "destination": "data/STNet/mendeley_v5/BC23803_D2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "8c1bc533cc63e5b48781db8909fa3ea0576e3e94dbf413d153ee16ceb7c5b6e4",
+          "bytes": 48998387,
+          "destination": "data/STNet/mendeley_v5/HE_BC23803_D2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "f03be80620ba7733d4eebff49a293fb7943154d69da7bd6fb976d0e4bad0d69e",
+          "bytes": 7346,
+          "destination": "data/STNet/mendeley_v5/spots_BC23803_D2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23803_D2.npz",
+      "output_sha256": "6cb3656286822d2a564e08abf4b65062a90f27a804ca3f378f77c5d80872a8f5",
+      "data_load_wall_seconds": 18.843999999997322,
+      "section_wall_seconds": 23.6559999999954,
+      "batch_count": 51,
+      "crop_wall_seconds": 1.8159999999770662,
+      "inference_wall_seconds": 2.8870000000242726
+    },
+    {
+      "section": "BC23803_E1",
+      "patient_id": "BC23803",
+      "status": "complete",
+      "spot_count": 340,
+      "excluded_count_id_count": 662,
+      "excluded_coordinate_id_count": 2,
+      "gene_count": 18871,
+      "gene_id_sha256": "6dcee61a8ed3662f03a066b1f62af3a6f6b07da6dffe8889ecaad86f525b4c36",
+      "selected_count_bytes": 51329120,
+      "image_dimensions_wh": [
+        9310,
+        9891
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "68f8528a0551180e8cb8ae0cde2e0aa902cd6ba12989abbc8677828d6dcc850b",
+          "bytes": 2408084,
+          "destination": "data/STNet/mendeley_v5/BC23803_E1_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "fc3b890cb9bb8364f30adba1c892308571ea56ebf17fce994cfff6acf4a97258",
+          "bytes": 44179090,
+          "destination": "data/STNet/mendeley_v5/HE_BC23803_E1.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "cb973df7a14c5547eabae8f2e2b8947b7f1a21e976475dddb8cff54412cadbad",
+          "bytes": 6286,
+          "destination": "data/STNet/mendeley_v5/spots_BC23803_E1.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23803_E1.npz",
+      "output_sha256": "698c66bcaf23f57b6209972c0d3347825d8bb51a0cc01f9744a992f4089b4211",
+      "data_load_wall_seconds": 17.92199999999866,
+      "section_wall_seconds": 22.14100000000326,
+      "batch_count": 43,
+      "crop_wall_seconds": 1.6240000000252621,
+      "inference_wall_seconds": 2.48599999997532
+    },
+    {
+      "section": "BC23803_E2",
+      "patient_id": "BC23803",
+      "status": "complete",
+      "spot_count": 421,
+      "excluded_count_id_count": 580,
+      "excluded_coordinate_id_count": 3,
+      "gene_count": 19119,
+      "gene_id_sha256": "d62752de6aed7ca737da6d198cb226a9578dc348a7e436ff5cb18a2120b85f53",
+      "selected_count_bytes": 64392792,
+      "image_dimensions_wh": [
+        9313,
+        9898
+      ],
+      "source_files": [
+        {
+          "role": "count_matrix",
+          "sha256": "d4cf9419cbff43e9b4e354c53b3ff96539a23372ae00e6defb6e0f562f213f73",
+          "bytes": 2698726,
+          "destination": "data/STNet/mendeley_v5/BC23803_E2_stdata.tsv.gz"
+        },
+        {
+          "role": "histology_image",
+          "sha256": "ed2f412d0de016f5db8013d334825c2dfec34429b4d25b5b21a062fb7019700b",
+          "bytes": 46958121,
+          "destination": "data/STNet/mendeley_v5/HE_BC23803_E2.jpg"
+        },
+        {
+          "role": "spot_coordinates",
+          "sha256": "a6a578ce9ea0a92fc782c3ddfe925265f5c6b85dbd3e65d8c3d43d621145e523",
+          "bytes": 7782,
+          "destination": "data/STNet/mendeley_v5/spots_BC23803_E2.csv.gz"
+        }
+      ],
+      "output": "data\\derived\\R0_frozen_kaiko_v1\\BC23803_E2.npz",
+      "output_sha256": "9b5245ffef8f3fcee83af386eeabde51cd981114413a137dcfe1f9e6e0025a8e",
+      "data_load_wall_seconds": 18.0309999999954,
+      "section_wall_seconds": 23.20300000000134,
+      "batch_count": 53,
+      "crop_wall_seconds": 1.5790000000270084,
+      "inference_wall_seconds": 3.4689999999754946
+    }
+  ],
+  "model_load_wall_seconds": 6.5,
+  "finished_at_utc": "2026-09-24T17:02:34.778851+00:00",
+  "wall_seconds": 1473.7810000000027,
+  "process_cpu_seconds": 468.3125,
+  "cuda_peak_allocated_bytes": 414628864,
+  "cuda_peak_reserved_bytes": 490733568,
+  "cuda_device_name": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}

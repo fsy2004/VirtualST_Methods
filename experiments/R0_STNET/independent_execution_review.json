@@ -1,0 +1,25 @@
+{
+  "schema": "virtualst.r0_independent_execution_review.v1",
+  "recorded_at_utc": "2026-09-24T17:12:34.267302+00:00",
+  "reviewer": "/root/r0_gate_audit",
+  "model_requested_and_tool_accepted": "gpt-6-astra",
+  "reasoning_requested_and_tool_accepted": "ultra",
+  "mode": "read_only_full_recovery_and_source_review",
+  "decision": "no_new_execution_blocker_found",
+  "source_sha256": {
+    "src/run_r0_stnet.py": "06da5d7b79ee7a1f7d3fe60d2afafc8f2d12b6df5f317f8a701ba1dbb2c75c16",
+    "src/r0_readout.py": "0b688c76f91d72230dd1d70c2e97323a14cbf0711f6339d05a2e3badbb336712",
+    "src/r0_geometry.py": "0fc9047051dfcd0faabced7b6c7d71e5676d2f5f66b099d04b082e22089a16f8",
+    "protocols/R0_STNET_DESCRIPTIVE.md": "fa0e23e407029d88f61e7d169931edc12ff64bff37bc0d923afd6e6f1e9e489a"
+  },
+  "findings": {
+    "patient_mean_gate": "src/run_r0_stnet.py:861-880",
+    "same_pair_both_shapes_each_variant": "src/run_r0_stnet.py:812-857; src/r0_geometry.py:437-468",
+    "he_threshold_aggregation": "src/run_r0_stnet.py:644-761",
+    "role_isolation": "src/r0_readout.py:293-339,510-562; src/r0_geometry.py:173-210"
+  },
+  "files_modified": false,
+  "tests_or_fits_launched": false,
+  "result_audit": "pending completed readout",
+  "scientific_claim": "none"
+}

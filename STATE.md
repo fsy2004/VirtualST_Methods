@@ -1,6 +1,12 @@
 # Current research state
 
-Updated 2026-09-25; D028–D053. N3 remains selected, N1 a backup and A1–A3 frozen. R0/R0A/D048/D050/D051/D052 are closed. Next is a registered ZIP central-directory metadata check; no new method superiority, calibrated-risk, confirmation or journal-level result is established. Research files are English; conversation is Chinese.
+Updated 2026-09-25; D028–D054. N3 remains selected, N1 a backup and A1–A3 frozen. R0/R0A/D048/D050/D051/D052 are closed. D053 is closed; next is the registered D054 counts-only half-depth stability check; no new method superiority, calibrated-risk, confirmation or journal-level result is established. Research files are English; conversation is Chinese.
+
+## Current D054 entry
+
+D053 completed with six HTTP attempts, 48,303 directory bytes, N1 145 and N2 144 outer entries. Independent stdlib parsing matched; N1 locator total_disks=0 and the initial partial result remain preserved. Cross-person derivatives remain unidentifiable, opaque nested containers unopened, and exact reproduction unready. Do not expand that source audit. See outputs/N3_UTOPIA_ARCHIVE_DIRECTORY.md.
+
+D054 is registered_unstarted: one counts-only half-depth label-stability falsification, 32 complementary allocations/seed 20260925, original regions/panels/scales/tau, patient as aggregation unit. Primary opposing above-threshold direction and paired discrepancy; ordinary binomial controls and unknown denominators required. No predictions or old gates. Source implementation/review precedes a single invocation under the 300 CPU/600 wall seconds and storage/memory caps. No new mechanism or server need is established. Astra's review is complete/frozen; Sol's D053 implementation is complete/frozen. Root owns integration.
 
 ## Current guarantee/comparator audit after D049
 
@@ -12,7 +18,7 @@ D051 is complete: one original current-function call yielded three all-null reje
 
 D052 is complete: N1/N2 public releases total 45,226,719,718 bytes with record-level CC BY 4.0. Exact cross-person reproduction is unresolved because the paper uses unpublished batch-corrected features; archive contents and donor crosswalk are unknown, including the N2 cancer-title versus healthy-source discrepancy. Eight metadata/source reads / 53,781 cache/notice bytes / 604.49 active seconds. No raw/model body, outcomes or fitting. Root read the complete independent release audit. Source and resource evidence are under `experiments/N3_UTOPIA_FEASIBILITY/`; no ready server task.
 
-D053 is registered but unstarted: inspect only central-directory metadata of the two listed ZIPs, maximum six HTTP attempts/two MiB response bodies/15 active minutes, valid 206/Content-Range required. No entries/outcomes, full archives or extraction. Start its timer only after mandatory recovery, before the first new network action; no request/byte budget has yet been consumed. Current agents are complete/frozen. The continuation becomes sole writer after verified handoff; all previous scientific budgets stay closed.
+Historical D053 registration, now closed above: inspect only central-directory metadata of the two listed ZIPs, maximum six HTTP attempts/two MiB response bodies/15 active minutes, valid 206/Content-Range required. No entries/outcomes, full archives or extraction. Start its timer only after mandatory recovery, before the first new network action; no request/byte budget has yet been consumed. Current agents are complete/frozen. The continuation becomes sole writer after verified handoff; all previous scientific budgets stay closed.
 
 ## Completed ordinary amplitude diagnostic (D046-D047)
 

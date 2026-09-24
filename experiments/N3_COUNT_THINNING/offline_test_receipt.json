@@ -1,0 +1,21 @@
+{
+  "decision": "D054",
+  "status": "offline_implementation_review_complete",
+  "reviewed_at_utc": "2026-09-24T19:52:41Z",
+  "runner": "experiments/N3_COUNT_THINNING/run_thinning.py",
+  "runner_sha256": "835a003d47393400f2f93e2a734fdeb1f2ecdfdc855468db0381725686b3fded",
+  "offline_test": "experiments/N3_COUNT_THINNING/offline_test.py",
+  "offline_test_sha256": "a4472b26fe8ce48c100a9905f0574ab4a07fa07610755e69f1a6f2d1acb78188",
+  "execution_contract_sha256": "e8230b9822c38ec9e747052522d0da13dfa82de203dcb80b8886f635b936b501",
+  "checks": [
+    "Python syntax compilation passed",
+    "Metadata-only preflight verified 23 source bindings and 67 count sidecar bindings, 67 eligible sections, five frozen folds and 23 evaluation patient groups",
+    "Artificial fixture passed exact threshold ties, complementary nine-category rejoin and proportional-half invariance",
+    "Artificial zero-library fixture preserved unknowns only for affected reference/target regions",
+    "Artificial 67-section/23-patient aggregate matched independent saved-contrast verifier for all and frozen full-above-threshold subsets, binary bounds, continuous means and patient any-conflict"
+  ],
+  "scientific_invocations": 0,
+  "count_arrays_read": 0,
+  "prediction_arrays_read": 0,
+  "claim_limit": "Offline checks establish implementation behavior only; no D054 scientific result exists."
+}

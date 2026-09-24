@@ -1,0 +1,157 @@
+{
+  "decision": "D055",
+  "closed_at_utc": "2026-09-24T20:04:38.159970+00:00",
+  "status": "D054_complete_closed_no_new_scientific_entry",
+  "single_invocation": true,
+  "scientific_reruns": 0,
+  "process_exit_code": 0,
+  "source_review_complete": true,
+  "independent_numeric_verification": "passed",
+  "independent_result_review": "complete",
+  "original_registration_unchanged": true,
+  "scientific_resource_use": {
+    "cpu_seconds": 7.359375,
+    "wall_seconds": 41.79699999999866,
+    "peak_observed_rss_bytes": 108826624,
+    "sections_bytes": 3323630
+  },
+  "evidence_bindings": [
+    {
+      "path": "experiments/N3_COUNT_THINNING/astra_result_review.json",
+      "bytes": 7059,
+      "sha256": "53e9834c5d3abaf4715ae781e59f4829555be7a280e9186844c3eac52eccc164"
+    },
+    {
+      "path": "experiments/N3_COUNT_THINNING/astra_result_review.md",
+      "bytes": 8068,
+      "sha256": "9403bd4d2a93e264ddf428d679339fec5c2b82de97fe19dd3930075b4032e900"
+    },
+    {
+      "path": "experiments/N3_COUNT_THINNING/compare_saved_results.py",
+      "bytes": 8349,
+      "sha256": "29266014772e76decd1d1e09d4ca22bf09c9b9d74f47f83ef3cfa8f9c4f6597d"
+    },
+    {
+      "path": "experiments/N3_COUNT_THINNING/execution_contract.json",
+      "bytes": 1844,
+      "sha256": "e8230b9822c38ec9e747052522d0da13dfa82de203dcb80b8886f635b936b501"
+    },
+    {
+      "path": "experiments/N3_COUNT_THINNING/execution_receipt.json",
+      "bytes": 562,
+      "sha256": "3255f0e585d2939f75d023700fd1a38101335109fca2d659a739483481257044"
+    },
+    {
+      "path": "experiments/N3_COUNT_THINNING/independent_recomputation.json",
+      "bytes": 345220,
+      "sha256": "424a35735716716f0725404291521d059217970420b7b55194246dcc0b981ae2"
+    },
+    {
+      "path": "experiments/N3_COUNT_THINNING/independent_verifier_offline_receipt.json",
+      "bytes": 495,
+      "sha256": "1a870bb13495110677273b1f75c648df17fbaee96c081a84d9e52f0e31fa71e8"
+    },
+    {
+      "path": "experiments/N3_COUNT_THINNING/missingness_verification.json",
+      "bytes": 910,
+      "sha256": "d60291a3724365b6d70b25b568d808ca98a2adc4737ff954494746f3cc484164"
+    },
+    {
+      "path": "experiments/N3_COUNT_THINNING/numeric_validation.json",
+      "bytes": 764329,
+      "sha256": "b35e31f0050f3e0913704f9ed307f8d8bdbc68ef40ee984e3358b36c81ffdaf0"
+    },
+    {
+      "path": "experiments/N3_COUNT_THINNING/offline_test.py",
+      "bytes": 3555,
+      "sha256": "a4472b26fe8ce48c100a9905f0574ab4a07fa07610755e69f1a6f2d1acb78188"
+    },
+    {
+      "path": "experiments/N3_COUNT_THINNING/offline_test_receipt.json",
+      "bytes": 1373,
+      "sha256": "0446a9a1a4e33fd3c911d876117c105fd9b2303225f1a563ac6a44345acded2d"
+    },
+    {
+      "path": "experiments/N3_COUNT_THINNING/registration.json",
+      "bytes": 28794,
+      "sha256": "0ec070c9a867530e2f8fe7e9ea0c6a04ffdf8273a4989eda3830f7839b87e8fd"
+    },
+    {
+      "path": "experiments/N3_COUNT_THINNING/run01_result.json",
+      "bytes": 359602,
+      "sha256": "ae13a5cdf0c93fdc03c4231f0d7e457837ee8f6c3e9de1eb6ae4e33460955379"
+    },
+    {
+      "path": "experiments/N3_COUNT_THINNING/run01_sections.jsonl",
+      "bytes": 3323630,
+      "sha256": "6185d44f11b72a26bc1649cf4425e006d96c55e6e75f605688d22f0769336a83"
+    },
+    {
+      "path": "experiments/N3_COUNT_THINNING/run01_start.json",
+      "bytes": 1189,
+      "sha256": "b7b406cd151b71a0e53693b900820cacf55c38a15655d2883dfbb17b5d0bbb9f"
+    },
+    {
+      "path": "experiments/N3_COUNT_THINNING/run_thinning.py",
+      "bytes": 35427,
+      "sha256": "835a003d47393400f2f93e2a734fdeb1f2ecdfdc855468db0381725686b3fded"
+    },
+    {
+      "path": "experiments/N3_COUNT_THINNING/source_review_receipt.json",
+      "bytes": 908,
+      "sha256": "1122885255af11a628a60f816a13b2645a8e516aeb0c3e290338ae3045562eed"
+    },
+    {
+      "path": "experiments/N3_COUNT_THINNING/verify_missingness.py",
+      "bytes": 1293,
+      "sha256": "059e5e932fe2cc0417431e90467d7dac933ea1f545f241f6d79f895d1cd42c55"
+    },
+    {
+      "path": "experiments/N3_COUNT_THINNING/verify_saved_results.py",
+      "bytes": 6848,
+      "sha256": "5a77c305e88a38f5914a6a0e7e55f5e5a81458248868bd8a007005a017ab25d8"
+    },
+    {
+      "path": "outputs/N3_COUNT_THINNING_RESULTS.md",
+      "bytes": 7309,
+      "sha256": "c095bab8e0619a88eb14439bb45c48971a87ea56a893e69ab47fdefbd07a5b0e"
+    }
+  ],
+  "pre_receipt_evidence_bytes": 4906764,
+  "evidence_limit_bytes": 16777216,
+  "codevelopment_upper_bound_seconds": 1224,
+  "codevelopment_time_limit_seconds": 1800,
+  "development_timing_note": "Conservative registration-to-agent-freeze interval; no independent monotonic implementation start measured",
+  "scientific_limitations": [
+    "Available-only zero opposing witnesses does not establish complete requested-family stability",
+    "Binary unknown-completion bounds are not confidence intervals",
+    "No original full-depth uncertainty, recapture, latent truth, calibration, predictor comparison or new method conclusion"
+  ],
+  "next_scientific_entry": null,
+  "N3_selected": true,
+  "server_task_ready": false,
+  "agents_frozen": true,
+  "scientific_jobs_active": false,
+  "documentation_bindings": [
+    {
+      "path": "PLAN.md",
+      "sha256": "e07e1565ca9b9dc238f7114391f238c2e3be21f9f3a15fa2f4c0111c647e83a7"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "0a6b2b543c3dc44b1b56e29da7e13e6d3ebb5d408f654dcb7c51aa1ee903355d"
+    },
+    {
+      "path": "DECISIONS.md",
+      "sha256": "a2789081df00e97644e1f54fdc2aa95fabde7604b750ed8674a3716e9858cb38"
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "sha256": "7cf7bfd0559ae9bf618b4adfb71afea1170dbae509b4d49e9b0646bb260e903f"
+    },
+    {
+      "path": "README.md",
+      "sha256": "a689aba7ad48a376311a65c64e8a1e11ee73ac8c90c469234e077cee28c692fa"
+    }
+  ]
+}

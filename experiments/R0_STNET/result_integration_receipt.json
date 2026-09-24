@@ -1,0 +1,23 @@
+{
+  "integrated_at_utc": "2026-09-24T17:46:13.648356+00:00",
+  "sha256": {
+    "experiments/R0_STNET/summarize_readout.py": "8090aca54406c1a1da55447651e1d17425869b7b4ece1f48da0491a984c99b34",
+    "experiments/R0_STNET/descriptive_results_audit.json": "95e643169400b2397afd28b0c808c510a33b1c93dba5491fded862d30d77d793",
+    "outputs/R0_DESCRIPTIVE_RESULTS.md": "756e0e9da969ed4aa6305a2dbf1ee5d381c33ec5ce9b0d6a072ad94aed282ef0",
+    "experiments/R0_STNET/astra_results_review.json": "d43b11c722fd8c2a9d13f82a0d065da9bf7111c04fd1dba23bb0a0bb5514607f",
+    "outputs/R0_ASTRA_RESULTS_REVIEW.md": "a8f7339bd6956cbbe7bb603459b26f16e9955cd60613b13cd31afec6e3657090"
+  },
+  "root_review": "Read reporting code, complete two reports, and actual source summary. Verified actual driver exit0 and reviewed full frozen gate values. No scientific rerun.",
+  "independent_review_scope": "Sol reconstructed source/report pairs and aggregate gate; Astra independently rebuilt regional contrasts, feature H&E distances, residual moments, J and inversion arithmetic. Full details remain in their receipts.",
+  "models_tool_accepted": {
+    "result_reporting": {
+      "model": "gpt-6-sol",
+      "effort": "ultra"
+    },
+    "deep_review": {
+      "model": "gpt-6-astra",
+      "effort": "ultra"
+    }
+  },
+  "decision": "R0 entry gate not met, sparse opportunity and non-identifying off-diagonal covariance gate; proceed only to prospectively registered ordinary scalar diagnostic."
+}

@@ -1,0 +1,23 @@
+{
+  "recorded_at_utc": "2026-09-24T17:32:52.075435+00:00",
+  "source_sha256": {
+    "experiments/R0_STNET/run01.json": "48b61dcaabd2377f723babbda14f32a683612dc51151e4243c72288b322210ee",
+    "data/derived/R0_STNET/run01/receipt.json": "b480b0ad790c1fd071052425664817492f0ffddffabf0fb362ffd324bba17776",
+    "experiments/R0_STNET/readout_run01_execution_receipt.json": "ceb13f2b0b535b5d715fb7c32ea6ef5e86f126ae225b26a85b8e6230f3a21be8",
+    "experiments/R0_STNET/descriptive_results_audit.json": "95e643169400b2397afd28b0c808c510a33b1c93dba5491fded862d30d77d793"
+  },
+  "total_cpu_seconds_summary": 385.953125,
+  "total_cpu_seconds_final_receipt": 385.96875,
+  "execution_wall_seconds_excluding_preflight": 1205.3813031999962,
+  "invocation_wall_seconds_including_preflight": 1272.2985880999986,
+  "readout_fit_cpu_seconds": 60.828125,
+  "readout_fit_wall_seconds": 106.87679149999894,
+  "maximum_observed_windows_peak_working_set_bytes": 4144906240,
+  "peak_measurement_scope": "OS cumulative process peak observed after all40 fits while geometry was still running. Final process peak not captured; a later snapshot attempt found PID already exited. This is a measured lower bound on final peak, not a continuous RAM trace.",
+  "post_exit_snapshot_failure": {
+    "type": "psutil.NoSuchProcess",
+    "pid": 29108,
+    "effect": "No artifact was written and no computation restarted."
+  },
+  "no_restart": true
+}

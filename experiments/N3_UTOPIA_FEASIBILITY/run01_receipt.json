@@ -1,0 +1,32 @@
+{
+  "status": "complete",
+  "decision": "exact_crossperson_reproduction_not_ready_server_not_demonstrated",
+  "completed_at_utc": "2026-09-24T19:00:26.465867+00:00",
+  "active_seconds": 604.485678,
+  "active_limit_seconds": 1200,
+  "primary_attempts": {
+    "root": 5,
+    "release_agent": 3,
+    "total": 8
+  },
+  "new_source_metadata_cache_bytes": 53781,
+  "cache_breakdown": {
+    "root": 31484,
+    "release_including_request_log": 18517,
+    "retained_license_copy": 3780
+  },
+  "raw_or_model_bytes": 0,
+  "original_outputs_inspected": false,
+  "fits": 0,
+  "server_used": false,
+  "sha256": {
+    "local_resources.json": "a0c3b1c23260356a86aa560770c3689bdff2ec693dd48ea3a782851098c819c8",
+    "registration.json": "3a474da502646c7c5198c7b0197c9745b0328cf1fabafebd92d6c7e6ae3b2e8e",
+    "release_audit.json": "2e4d2ac9977c0cf9cfda628e2281106964cbafab6dc220ee642a6dd3a18d181b",
+    "release_audit.md": "e66bfd14ab8d2fc3ed2274168aa45710185e31d9f70ce182c3a783af5b7ba9f3",
+    "root_input_audit.json": "350367213677451cb3537a899ebc953fe1154f475236a1a816209ea971afe8ce",
+    "root_requests.jsonl": "09e50b95c3e1cafad153847034b280aee16a0965a1b2d1963e2a56336416332e"
+  },
+  "report_sha256": "8230fdec8b4865e1b432aaf76209d4026c164f326c68db031d8ffd19db58f0c9",
+  "root_review": "Complete release_audit.md read and source/resource inputs reviewed; all source-derived claims bounded."
+}

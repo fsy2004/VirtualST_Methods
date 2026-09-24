@@ -1,0 +1,146 @@
+{
+  "schema": "virtualst.utopia_theorem_correspondence_review.v1",
+  "status": "completed_with_theorem_correspondence_unknown",
+  "completed_at_utc": "2026-09-24T18:48:34.5824997Z",
+  "decision": "D051",
+  "reviewer": {
+    "model": "gpt-6-astra",
+    "reasoning_effort": "ultra",
+    "provenance": "Continued parent-confirmed accepted independent agent."
+  },
+  "scope": {
+    "full_current_mandate_and_PLAN_v3_3_read": true,
+    "local_only": true,
+    "new_network_requests": 0,
+    "new_experiments_by_reviewer": 0,
+    "real_outcomes_read": 0,
+    "model_fits": 0,
+    "review_files_only": true,
+    "previous_files_frozen": true
+  },
+  "current_source": {
+    "commit": "1649fbd3f480ef7c5a09eb09ab10e247be104a0c",
+    "tree": "4dd1eb23462b51db0dc5032e2acba49257677a91",
+    "tree_truncated": false,
+    "conformal_git_blob_sha1": "e80921b73ff32553f140efd611ce0659db383f4c",
+    "conformal_bytes": 5314,
+    "note": "Current commit/tree and parent original-function receipt inspected; not an assertion of paper-experiment version."
+  },
+  "paper_read": {
+    "sections": [
+      "S14",
+      "S15",
+      "S16",
+      "S17",
+      "S18"
+    ],
+    "source": "work/b02_benchmarks/UTOPIA_PMC12991153.xml",
+    "author_target": "Per-gene test-spot threshold exceedance; expected FDP after BH within each H&E cluster.",
+    "author_condition": "Exchangeability assumed within H&E cluster.",
+    "stated_null": "Y_jg <= t_g",
+    "display": "Clipped/scaled negative log10 BH-adjusted p-value, not posterior probability.",
+    "crossfit": "Spatial rectangular surrogate folds for calibration; full predictor used for test; theorem correspondence not established.",
+    "ref_count": 0,
+    "ref_list_count": 0,
+    "S16_bibliography_xref_count": 0,
+    "current_XML_byte_identical": true,
+    "original_equation_correspondence": "FD1 quantity/index inconsistency, FD3 prediction-ranking direction mismatch, and strict label inequality in FD2 remain unresolved from MathML alone."
+  },
+  "theorem": {
+    "identity": "unknown",
+    "primary_proof_read": false,
+    "reason": "Cached and current XML contain no reference list; parent original bioRxiv full-HTML request inaccessible; shared six-request budget closed.",
+    "prohibited_inference": "No attribution or theorem-specific assumptions invented; this does not show the publication has no references.",
+    "distinctions": [
+      "Random prediction-selection nulls can involve joint-null validity, which is not conditional-null superuniformity.",
+      "Individual p-value validity alone does not justify unmodified BH under arbitrary joint dependence.",
+      "A specialized conformal-selection result may provide its own sufficient dependence condition; it has not been verified here.",
+      "Within-cluster expected FDP control does not automatically transfer to pooled cluster/target/scale families or patient-level simultaneous report-tail control."
+    ]
+  },
+  "caller": {
+    "files": [
+      "work/n3_utopia_correspondence/confidence.py",
+      "work/n3_utopia_correspondence/run.py"
+    ],
+    "read_only": true,
+    "observation": "Separate gene/metagene and cell-group loops; separate scale calls to get_adj_pvals without overriding its defaults; BH is inside cluster-specific conformal_pvals.",
+    "not_observed": "Joint correction across clusters, targets or scales in the inspected caller path."
+  },
+  "retained_counterexample": {
+    "source": "experiments/N3_UTOPIA_CORRESPONDENCE/fixture_result.json",
+    "parent_original_function_calls": 1,
+    "reviewer_additional_calls": 0,
+    "n_calibration": 1000,
+    "n_test": 3,
+    "predictions": "0.5",
+    "labels": "0",
+    "null": "0.05",
+    "default_tolerance_on_this_case": "0",
+    "original_adjusted_pvalues": "1/1001 each",
+    "true_null_rejections": 3,
+    "FDP": "1",
+    "meaning": "Exchangeable degenerate all-null construction falsifies unrestricted validity of this deterministic strict-tie function under either marginal-joint-null or conditional-null interpretation.",
+    "limits": [
+      "No incidence estimate for real ties",
+      "No real-patient harm result",
+      "No full-pipeline execution",
+      "No refutation of an uninspected theorem that may exclude/randomize ties"
+    ]
+  },
+  "repair": {
+    "description": "At zero tolerance include equality in ascending-score rank (side=right), or use a separately justified randomized tie convention.",
+    "same_fixture_analytic_result": "p=1, no rejection",
+    "repaired_execution": false,
+    "novelty": false,
+    "global_BH_or_pipeline_validity_established": false,
+    "remaining": [
+      "cited theorem identity and exact conditions",
+      "original rendered equation correspondence",
+      "spatial/full-model versus surrogate score symmetry",
+      "cluster and target-dependent tolerance conditions",
+      "pooled testing family",
+      "real patient implications"
+    ]
+  },
+  "conclusions": [
+    {
+      "status": "supported",
+      "claim": "Current verified strict-tie original function reproduces registered all-null defect."
+    },
+    {
+      "status": "unknown",
+      "claim": "The cited theorem applies to the complete implemented pipeline."
+    },
+    {
+      "status": "not_established",
+      "claim": "Routine tie correction establishes whole-pipeline FDR or patient-level report-tail guarantees."
+    },
+    {
+      "status": "not_supported",
+      "claim": "This baseline bug creates an original N3 contribution or patient-level superiority."
+    }
+  ],
+  "local_read_issue": {
+    "error": "UnicodeEncodeError on GBK stdout while printing S14 mathematical characters.",
+    "resolution": "Re-read same cached XML with UTF-8 stdout; complete S14-S18 text and S16 MathML recovered.",
+    "scientific_experiment": false
+  },
+  "source_sha256": {
+    "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "PLAN.md": "e167e6db3f977a2d282add54982f8b6dc7e50b243ce02d20cbffa3fabc974890",
+    "STATE.md": "542cd0b217506ae94a6c7e47cc217e08202954c94fd225154f25ae57603ce15c",
+    "DECISIONS.md": "2b4f136d1a22557abdd554769d6ddf822f651eb8bd9720c320cdbc37b8229f90",
+    "experiments/N3_UTOPIA_CORRESPONDENCE/registration.json": "c7b8e645dd33af5c1b396df7a0e45b86e1a70548f15ed30faa4346df9bb28702",
+    "work/b02_benchmarks/UTOPIA_PMC12991153.xml": "3a9d6e975d3821297dcb677fd59ad0340e0644a1f4fea3fb17af40848caf8397",
+    "work/b02_benchmarks/UTOPIA_conformal_1649fbd.py": "be2dce58f98b71acc1c79932b8d6545974625d9f479fc66a5e6d4908b96d46d5",
+    "literature/b02_uncertainty.md": "a45f0493ba8e8966cb0fab5290f2b969c8e38049c3de555802800af35d328c54",
+    "work/n3_utopia_correspondence/head.json": "607c67d643ce8a0ddddf17e4769a4cabca444b2fac464cdb7f4c9afad072c2e7",
+    "work/n3_utopia_correspondence/tree.json": "de023df84dea2ae5857878f362cab0516fd74afd1cdf10b9bd8511ea5fcd9cde",
+    "work/n3_utopia_correspondence/confidence.py": "d2c811c6a3f7a30a21486217a312d8d573c336c54290e9c2afe9b16a560fafdf",
+    "work/n3_utopia_correspondence/run.py": "4b3cb3751616b646a0f9691be47effc064f3e8c19ec056cc9dd60f821b09e8cb",
+    "work/n3_utopia_correspondence/UTOPIA_current.xml": "3a9d6e975d3821297dcb677fd59ad0340e0644a1f4fea3fb17af40848caf8397",
+    "experiments/N3_UTOPIA_CORRESPONDENCE/fixture_result.json": "e38ed596e94a94ad7193feaed1fa6c3986eca69279fddc60a04938b8745e0e75"
+  },
+  "report_sha256": "a3869ee31eb8a7df10eded9a075291a816d39d9e964cd66983481bd95ba2d61a"
+}

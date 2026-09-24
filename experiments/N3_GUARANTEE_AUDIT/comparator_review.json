@@ -1,0 +1,168 @@
+{
+  "schema": "virtualst.n3_guarantee_comparator_review.v1",
+  "status": "completed",
+  "completed_at_utc": "2026-09-24T18:38:21.0844992Z",
+  "decision": "D050",
+  "repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "entry_head": "285563c852e98c3204068a3c246059aac3be982a",
+  "reviewer": {
+    "accepted_model": "gpt-6-astra",
+    "accepted_reasoning_effort": "ultra",
+    "evidence": "Continued existing independent agent under parent-confirmed D030 spawn-tool acceptance."
+  },
+  "ownership": [
+    "experiments/N3_GUARANTEE_AUDIT/comparator_review.md",
+    "experiments/N3_GUARANTEE_AUDIT/comparator_review.json"
+  ],
+  "recovery": {
+    "full_mandate_reread": true,
+    "full_plan_v3_2_reread": true,
+    "current_state_and_D049_D050_read": true,
+    "prior_D048_files_frozen": true
+  },
+  "activity": {
+    "local_only": true,
+    "network_calls": 0,
+    "new_model_fits": 0,
+    "new_real_outcomes": 0,
+    "outcome_replays": 0,
+    "new_algebra_experiments": 0,
+    "new_mechanisms": 0,
+    "server_runs": 0,
+    "historical_artifacts_read_only": true
+  },
+  "conclusions": [
+    {
+      "status": "supported",
+      "claim": "Complete exact control identity fixes I, J, T, q and releases; identical deployable selection and cost utility fix the feasible optimum.",
+      "conditions": [
+        "predictor and margins",
+        "signed operators and full geometry",
+        "report family and strict weights/eta",
+        "calibration patients/outcomes and rule",
+        "infinities/ties",
+        "deployment utility/selection/cost",
+        "exact rather than merely bounded computation"
+      ],
+      "evidence": [
+        "protocols/n3_joint_field_v0.4.md",
+        "outputs/B12_IDENTITY_GATE.md",
+        "outputs/N3_OPERATION_IDENTIFICATION.md"
+      ]
+    },
+    {
+      "status": "contradicted",
+      "claim": "Tested B09-B12/D048 mechanisms have demonstrated comparative gain.",
+      "evidence": [
+        "outputs/B09_N3_IMPLEMENTATION.md",
+        "outputs/B10_RESULTS.md",
+        "outputs/B11_RESULTS.md",
+        "experiments/B12_geometry_gate/repair_result.json",
+        "outputs/N3_OPERATION_IDENTIFICATION.md"
+      ]
+    },
+    {
+      "status": "contradicted",
+      "claim": "Lower original B12 within-field hinge universally implies higher calibrated utility.",
+      "evidence": [
+        "outputs/B12_IDENTITY_GATE.md",
+        "experiments/B12_geometry_gate/result.json"
+      ],
+      "retained_values": {
+        "original_hinge_selected_correct_releases": "1/20",
+        "direct_utility_selected_correct_releases": "20/20",
+        "both_bad_releases": 0,
+        "scope": "Exact artificial counterexample, not real-patient harm."
+      }
+    },
+    {
+      "status": "unsupported_overgeneralization",
+      "claim": "Same score/solver identity proves every different learner or calibration method lacks value.",
+      "correction": "Identity of a fixed fitted pipeline is not equality of learning rules or a held-out dominance theorem.",
+      "evidence": [
+        "outputs/B12_IDENTITY_GATE.md"
+      ]
+    },
+    {
+      "status": "unknown",
+      "claim": "A distinct justified learning/calibration procedure can improve patient-held-out utility beyond the capable direct pipeline under a valid matched regional contract.",
+      "evidence": "No successful candidate or corresponding calibrated real-patient comparison is established by the reviewed records."
+    }
+  ],
+  "preserved_gates": [
+    {
+      "id": "B09",
+      "finding": "Heteroscedastic direct release missed by screens; calibration leaf upper bound6 versus exactT3; initial antipodal advantage removed by Farkas fairness.",
+      "retained": "closed without established advantage"
+    },
+    {
+      "id": "B10",
+      "finding": "Exact restricted computation;52/99 released by both; candidate slower in recorded comparison.",
+      "retained": "no comparative or real-utility gain"
+    },
+    {
+      "id": "B11",
+      "finding": "Both completion-bound versions failed net-gain gate; run02 slower than faster comparator in all eight cases by median.",
+      "retained": "negative computational evidence"
+    },
+    {
+      "id": "B12",
+      "finding": "Original surrogate counterexample retained; six repair controls matched generic same-objective computation and direct achieved utility.",
+      "retained": "closed; nine-metric campaign unexecuted"
+    },
+    {
+      "id": "R0",
+      "finding": "Point MAE improved;26 claims; all-variant inversion gate unmet and H&E-strata effect unavailable; pair gate marginal-only for query off-diagonals.",
+      "retained": "unmet descriptive gate; no calibrated failure of direct pipeline"
+    },
+    {
+      "id": "R0A",
+      "finding": "MAE improved0.001319; correct claims18 to32; wrong claims8 to14.",
+      "retained": "ordinary adaptive-development point gain, no reliability gain; counts alone do not establish worsened calibrated probability"
+    },
+    {
+      "id": "D048/D049",
+      "finding": "Dependence discriminator2 versus4/3; singletonnull1 versus1; exact direct absorption.",
+      "retained": "closed registered mechanism; biological specification incomplete"
+    }
+  ],
+  "guarantee_boundary": {
+    "object": "Patient-marginal probability that every released report in the fixed family has weighted query-error proportion at most eta.",
+    "requirement": "Frozen score/family/information, actual calibration error masks, appropriate independent exchangeable patient roles, valid full-family T or safe upper bounds, strict release J>q.",
+    "not_established": [
+      "expected-risk control by relabeling",
+      "conditional validity per patient/subgroup",
+      "zero wrong claims at eta>0",
+      "whole-field latent-expression coverage",
+      "arbitrary shift robustness",
+      "clinical utility",
+      "real calibrated advantage"
+    ],
+    "current_evidence": "R0/R0A lack an independent final-calibration role; no finite95% patient-level coverage experiment exists here.",
+    "source": "protocols/n3_joint_field_v0.4.md"
+  },
+  "primary_study_audit": "Owned by root; no TISSUE/STimage/Coladan primary-source claims adjudicated by this local review.",
+  "source_sha256": {
+    "AGENTS.md": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f",
+    "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "PLAN.md": "1e245f0a35fd24b11f2e0c4eed5e620c50335d3f779dddb7214e74b68d8ddc63",
+    "STATE.md": "9c7379abc8aeed886eb00dee5a562cca91478ec8731a0dc5e65d2da9ec82ac78",
+    "DECISIONS.md": "dc89f3f9ee6cac80e951409f0f34e6b3a2580a8a0b9c913f54322f0265b29d8d",
+    "experiments/N3_GUARANTEE_AUDIT/registration.json": "ba88577e0c61540eb19d960f21c7151b883bb01d33a7fbb03cd70b960385c167",
+    "protocols/n3_joint_field_v0.4.md": "765b527820e9557cf6b38f478545cc3bd613c493b4553753840a0899f1680147",
+    "outputs/B09_N3_IMPLEMENTATION.md": "6c4aab478c109f90560e48425551fbf4e84c2de49ae026c17d470769e6ac8c07",
+    "outputs/B09_DESIGN_GATE.md": "9e074d6fe69f0bec43688d00c7faf8f0c84d9cd461aeab616df910c9de571025",
+    "outputs/B09_THEORY_REVIEW.md": "fe9d411a1377d8cc4f12ae6565f1149611a6fff56423ba59596754cfc021bf6a",
+    "outputs/B10_RESULTS.md": "30563ec3fd9ffa154d90f3921a0671bf396f1e7f4a5ef3adadece22696873972",
+    "outputs/B11_RESULTS.md": "da8c4ea1ff19f8b868fccdf1c6df50378b14372c444c4fdc941a5592f881db92",
+    "outputs/B12_IDENTITY_GATE.md": "97d5f5cf42b848cee2d36ae785637ca92404b6fb9a450eb434ddd2b5febb438d",
+    "experiments/B12_geometry_gate/result.json": "7dea84a463a27b224d92fec024382ebffab8b41fd0557d8c885245ca748bd2af",
+    "experiments/B12_geometry_gate/repair_result.json": "672f0a7cde5450e98541f0f4ab15fc52fbc7af0150a1f63107a61ea7417a6eff",
+    "outputs/R0_DESCRIPTIVE_RESULTS.md": "756e0e9da969ed4aa6305a2dbf1ee5d381c33ec5ce9b0d6a072ad94aed282ef0",
+    "outputs/R0_ASTRA_RESULTS_REVIEW.md": "a8f7339bd6956cbbe7bb603459b26f16e9955cd60613b13cd31afec6e3657090",
+    "outputs/R0_AMPLITUDE_RESULTS.md": "942e18756114eb5d298c13e9526051bf6224d69093bd55781034f5cbee1955e4",
+    "outputs/R0_AMPLITUDE_ASTRA_REVIEW.md": "cd84d52831e1fa2fb99d742cd1df114e8cfc62137bb8f8e72fa34e6d35d9220e",
+    "outputs/N3_OPERATION_IDENTIFICATION.md": "76d3ace92dcfffc51e781263a76be52e53e348d88a28f850b0d1e93798b53023"
+  },
+  "report_sha256": "5bddb067db2008800684147fcebccae731a28610b246e724171aee2b4b31b289"
+}

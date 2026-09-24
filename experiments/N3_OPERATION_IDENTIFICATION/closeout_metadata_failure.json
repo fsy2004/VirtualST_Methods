@@ -1,0 +1,7 @@
+{
+  "at_utc": "2026-09-24T18:25:55.538051+00:00",
+  "stage": "closeout metadata, before writing receipt",
+  "failure": "AttributeError: list object has no attribute get",
+  "cause": "Root metadata assembler treated review limits list as a resource dictionary. Actual timing belongs to review.scope.",
+  "repair": "Read scope.measured_arithmetic_process_cpu_seconds; no scientific calculation repeated or result changed."
+}

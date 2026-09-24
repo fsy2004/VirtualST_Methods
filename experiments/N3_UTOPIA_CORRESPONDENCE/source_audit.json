@@ -1,0 +1,47 @@
+{
+  "primary_attempts": 6,
+  "new_network_cache_bytes": 186276,
+  "current_official_head": "1649fbd3f480ef7c5a09eb09ab10e247be104a0c",
+  "current_tree": "4dd1eb23462b51db0dc5032e2acba49257677a91",
+  "tree_truncated": false,
+  "cached_conformal_matches_current_git_blob": true,
+  "git_blob": "e80921b73ff32553f140efd611ce0659db383f4c",
+  "current_pmc_xml_identical_to_cache": true,
+  "pmc_version": "PMC12991153.1",
+  "paper_status": "2026-03-01 preprint DOI10.64898/2026.03.01.708850",
+  "cited_theorem_identity": "unknown: no ref/ref-list in current PMC XML; original HTML inaccessible",
+  "caller_path": [
+    "inference/run.py",
+    "confidence.py target groups",
+    "get_confidence_scores per scale",
+    "get_adj_pvals per cluster",
+    "conformal_pvals",
+    "compute_pvals",
+    "bh_adjust"
+  ],
+  "caller_read_scope": "run.py complete; confidence.py get_confidence_scores complete and group call sites inspected; read_data/full training path not audited",
+  "runtime_scope": "One fixed artificial original-function call; no fullpipeline or realdata",
+  "cpu_clock_note": "Recorded 0.0 CPU seconds is below timer resolution, not zero work or speed evidence",
+  "sources": {
+    "work\\n3_utopia_correspondence\\confidence.py": {
+      "bytes": 15058,
+      "sha256": "d2c811c6a3f7a30a21486217a312d8d573c336c54290e9c2afe9b16a560fafdf"
+    },
+    "work\\n3_utopia_correspondence\\head.json": {
+      "bytes": 6369,
+      "sha256": "607c67d643ce8a0ddddf17e4769a4cabca444b2fac464cdb7f4c9afad072c2e7"
+    },
+    "work\\n3_utopia_correspondence\\run.py": {
+      "bytes": 5082,
+      "sha256": "4b3cb3751616b646a0f9691be47effc064f3e8c19ec056cc9dd60f821b09e8cb"
+    },
+    "work\\n3_utopia_correspondence\\tree.json": {
+      "bytes": 14302,
+      "sha256": "de023df84dea2ae5857878f362cab0516fd74afd1cdf10b9bd8511ea5fcd9cde"
+    },
+    "work\\n3_utopia_correspondence\\UTOPIA_current.xml": {
+      "bytes": 145465,
+      "sha256": "3a9d6e975d3821297dcb677fd59ad0340e0644a1f4fea3fb17af40848caf8397"
+    }
+  }
+}

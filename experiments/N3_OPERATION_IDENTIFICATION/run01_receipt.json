@@ -1,0 +1,45 @@
+{
+  "status": "complete",
+  "started_at_utc": "2026-09-24T18:12:27.779860+00:00",
+  "registration_sha256": "bd744ce3d66fad520ce904da4b562fb5090a52f219e398922490c9776d1526e6",
+  "source_searches": 2,
+  "primary_reads": 6,
+  "arithmetic_cpu_seconds": {
+    "root": 0.0,
+    "independent": 0.0,
+    "caveat": "Clock deltas round to zero; not zero-work or timing superiority."
+  },
+  "completed_at_utc": "2026-09-24T18:25:55.538051+00:00",
+  "elapsed_wall_seconds": 807.758191,
+  "active_time_limit_seconds": 1800,
+  "context_recovery_during_entry": false,
+  "sha256": {
+    "registration.json": "bd744ce3d66fad520ce904da4b562fb5090a52f219e398922490c9776d1526e6",
+    "source_audit.json": "734f0983d60542a99edbdb09da5d36c8b3775f63b3d771a7c4d15a9983d9fde8",
+    "verify_exact.py": "6ff35c92907087624becf592c253f41b3133a53c1fd29e44405e15f63d2bfd74",
+    "root_exact.json": "c06be4ef57dd410f5db0b2f5e0a9a113a0328fdcba821110fdc06d024b8634f0",
+    "algebra_review.json": "d78f47d706726a68e010026d91a5b29adb2f16462f098e93327b6f2bcd3b3856",
+    "algebra_review.md": "47577f4aa0f1523ccce479141dbaa0c4c67877dd9bf7256614efde1a0a03fc0d",
+    "closeout_metadata_failure.json": "ba2a1b4c18cf8a93caa9b1adf29b88dab5b4d87fd7360aa5086cc462348bf247"
+  },
+  "report_sha256": "76d3ace92dcfffc51e781263a76be52e53e348d88a28f850b0d1e93798b53023",
+  "decision": "stop_direct_control_absorption",
+  "mathematical_identification": true,
+  "unmet_method_component": false,
+  "biology_contract": "general motivation supported; specific operation remains unvalidated",
+  "review_wording_fixes": [
+    "uncorrelated is not independence",
+    "signed attack coordinate and directions explicit",
+    "tumor-versus-reference does not imply differences among sectors",
+    "singleton supportcost2 versus joint4"
+  ],
+  "failures_preserved": [
+    "Independent initial stdin SyntaxError before arithmetic in algebra_review.json",
+    "primary-source access failures in source_audit.json",
+    "root metadata closeout failure in closeout_metadata_failure.json"
+  ],
+  "no_new_real_outcomes": true,
+  "no_models_fitted": true,
+  "no_server": true,
+  "new_output_bytes_at_closeout": 54530
+}

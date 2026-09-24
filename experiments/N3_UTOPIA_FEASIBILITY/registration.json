@@ -1,0 +1,32 @@
+{
+  "status": "registered",
+  "decision": "D052",
+  "started_at_utc": "2026-09-24T18:50:21.980189+00:00",
+  "sources": [
+    {
+      "role": "N1 calibration/training source",
+      "zenodo": "15164978"
+    },
+    {
+      "role": "N2 cross-person test",
+      "zenodo": "15164947"
+    }
+  ],
+  "limits": {
+    "active_seconds": 1200,
+    "primary_attempts_total": 8,
+    "source_cache_bytes": 8388608
+  },
+  "allocation": {
+    "release_agent_primary_attempts": 3,
+    "root_primary_attempts": 5
+  },
+  "no_raw_models_downloads_installs_fits_or_outcome_inspection": true,
+  "output": "Lawful input, code, scale, patient identity and measured resource dependency contract; not a method result.",
+  "source_sha256": {
+    "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "PLAN.md": "e167e6db3f977a2d282add54982f8b6dc7e50b243ce02d20cbffa3fabc974890",
+    "DECISIONS.md": "a829a7ad8420c54725377917390a1cd70035704eddea801ab2c83087505d56ab",
+    "outputs/N3_UTOPIA_CORRESPONDENCE.md": "4dcfb5c70807be6ca16b22df8d50a1a56fa052baf69a2da7d62d586084ec415e"
+  }
+}

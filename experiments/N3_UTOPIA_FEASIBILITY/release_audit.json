@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "decision": "D052",
+  "audited_at_utc": "2026-09-24T18:58:23.453705+00:00",
+  "scope": "Public release metadata only; no SVS, ZIP, model, arrays, outcomes, terms acceptance, fitting, or installation.",
+  "registration": "experiments/N3_UTOPIA_FEASIBILITY/registration.json",
+  "primary_metadata_attempts_used": 3,
+  "primary_metadata_attempts_limit": 3,
+  "new_json_text_cache_bytes": 18517,
+  "new_json_text_cache_limit_bytes": 2097152,
+  "attempts_cache": "work/n3_utopia_release/attempts.jsonl",
+  "version_query": {
+    "url": "https://zenodo.org/api/records?q=conceptrecid%3A15164977%20OR%20conceptrecid%3A15164946&size=20",
+    "cache": "work/n3_utopia_release/zenodo_versions_query.json",
+    "cache_bytes": 9231,
+    "cache_sha256": "4a7c1c4b191495a7c713e44bbc1b43a24772605b90d1de0d8132654fc8b26184",
+    "total_hits": 2,
+    "hit_ids": [
+      15164947,
+      15164978
+    ],
+    "interpretation": "At audit time the conceptrecid OR query indexed only these two record IDs; no later version was seen. This is a current index observation, not a permanent version guarantee."
+  },
+  "paper": {
+    "local_cache": "work/b02_benchmarks/UTOPIA_PMC12991153.xml",
+    "local_cache_sha256": "3a9d6e975d3821297dcb677fd59ad0340e0644a1f4fea3fb17af40848caf8397",
+    "doi": "10.64898/2026.03.01.708850",
+    "anchors": {
+      "P39": "Authors state N1 and N2 are normal gastric samples from different individuals, each profiled with a 377-gene Xenium assay; N1 provided training and calibration; N2 was masked for training and calibration; H&E from both sections was jointly clustered.",
+      "P79/S22": "Unpublished in-house feature extraction produced batch-corrected image embeddings used for joint K-means and model training.",
+      "P91/S26": "Authors link N1 to a cancer-patient normal sample and N2 to a healthy-patient normal sample; records 15164978 and 15164947.",
+      "P99": "Figure 5 refers to two subjects and 32-micrometer spatial output."
+    }
+  },
+  "records": [
+    {
+      "role": "N1",
+      "paper_record_doi": "10.5281/zenodo.15164978",
+      "record_id": 15164978,
+      "record_url": "https://zenodo.org/records/15164978",
+      "record_doi": "10.5281/zenodo.15164978",
+      "concept_record_id": "15164977",
+      "concept_doi": "10.5281/zenodo.15164977",
+      "title": "Gastric cancer Xenium sample - BS06-9313-1_Normal",
+      "creator_names": [
+        "Hwang Lab"
+      ],
+      "description_html": "<p>This data is used as a benchmark dataset in the paper titled \"Scaling up spatial transcriptomics for large-sized tissues: uncovering cellular-level tissue architecture beyond conventional platforms with iSCALE\", accepted in Nature Method.</p>",
+      "publication_date": "2025-04-09",
+      "created": "2025-04-07T21:24:43.609153+00:00",
+      "updated": "2025-04-07T21:24:43.831973+00:00",
+      "revision": 3,
+      "access_right": "open",
+      "license_id": "cc-by-4.0",
+      "resource_type": "dataset",
+      "files": [
+        {
+          "name": "BS06-9313-1_Normal__2.svs",
+          "bytes": 1076128437,
+          "checksum": "md5:ad2f78fd943aed73f699c9608089cd27",
+          "content_url": "https://zenodo.org/api/records/15164978/files/BS06-9313-1_Normal__2.svs/content"
+        },
+        {
+          "name": "BS06-9313-1_Normal.zip",
+          "bytes": 21525875474,
+          "checksum": "md5:04a7801bc7b2f891e72f0b6147591ffb",
+          "content_url": "https://zenodo.org/api/records/15164978/files/BS06-9313-1_Normal.zip/content"
+        }
+      ],
+      "total_bytes": 22602003911,
+      "metadata_cache": "work/n3_utopia_release/zenodo_15164978.json",
+      "metadata_cache_bytes": 4205,
+      "metadata_cache_sha256": "6bf07fccb8d329488b32569ed93eb94c5c86b2fbcfa326e96582515d796c7dae"
+    },
+    {
+      "role": "N2",
+      "paper_record_doi": "10.5281/zenodo.15164947",
+      "record_id": 15164947,
+      "record_url": "https://zenodo.org/records/15164947",
+      "record_doi": "10.5281/zenodo.15164947",
+      "concept_record_id": "15164946",
+      "concept_doi": "10.5281/zenodo.15164946",
+      "title": "Gastric cancer Xenium sample - AMS-47004",
+      "creator_names": [
+        "Hwang Lab"
+      ],
+      "description_html": "<p>This data is used as a benchmark dataset in the paper titled \"Scaling up spatial transcriptomics for large-sized tissues: uncovering cellular-level tissue architecture beyond conventional platforms with iSCALE\", accepted in Nature Method.</p>",
+      "publication_date": "2025-04-09",
+      "created": "2025-04-07T21:24:30.281305+00:00",
+      "updated": "2025-04-07T21:24:30.488140+00:00",
+      "revision": 3,
+      "access_right": "open",
+      "license_id": "cc-by-4.0",
+      "resource_type": "dataset",
+      "files": [
+        {
+          "name": "AMS-47004-0_normal__3.svs",
+          "bytes": 937951161,
+          "checksum": "md5:9cad5975019953e54204c99ab2c35b26",
+          "content_url": "https://zenodo.org/api/records/15164947/files/AMS-47004-0_normal__3.svs/content"
+        },
+        {
+          "name": "AMS-47004.zip",
+          "bytes": 21686764646,
+          "checksum": "md5:d3ca626bda135da527b9b4567813cfc0",
+          "content_url": "https://zenodo.org/api/records/15164947/files/AMS-47004.zip/content"
+        }
+      ],
+      "total_bytes": 22624715807,
+      "metadata_cache": "work/n3_utopia_release/zenodo_15164947.json",
+      "metadata_cache_bytes": 4168,
+      "metadata_cache_sha256": "cf7e334ff07c3d0a0e6c531b374f3aa6e41ecccec4fe0cc1176b1c6d5822673c"
+    }
+  ],
+  "combined_top_level_bytes": 45226719718,
+  "release_file_list_observation": "Each record exposes exactly one SVS and one ZIP at top level. No separately listed processed embeddings, clustering assignments, calibration artifacts, model weights, or predictions. The ZIP contents were not listed or read, so absence inside either archive is unknown.",
+  "patient_identity_assessment": "The paper reports different individuals with N1 a cancer-patient normal sample and N2 a healthy-patient normal sample. The two Zenodo metadata records give distinct sample titles but do not independently prove donor identity, subject independence, tissue-block identity, or lack of source duplication. The N2 release title says Gastric cancer Xenium sample despite the paper healthy-patient label, requiring source reconciliation.",
+  "rights_assessment": "Both Zenodo records declare open access and cc-by-4.0 at record level. Attribution is required; no download or acceptance of further terms occurred. Archive-internal contents and their detailed reuse constraints were not inspected.",
+  "readiness": "Metadata identifies public top-level inputs and exact download bytes/checksums, but does not establish exact original N1-to-N2 reproduction. The unpublished batch-corrected embedding method or matching saved embeddings, archive contents, patient provenance, and full input mapping remain unresolved.",
+  "missing_dependencies": [
+    "Author-equivalent batch-corrected embedding method or matching saved embeddings, with version and license.",
+    "File-level manifest for ZIP contents to locate Xenium output, aligned image/count grids, processed features, cluster assignments, model weights or predictions without presuming their presence.",
+    "Subject and specimen crosswalk confirming N1/N2 distinct donors and resolving the N2 title versus paper patient-description discrepancy.",
+    "Exact author preprocessing/model/calibration configuration and learned-resource provenance needed for a faithful original-vs-corrected comparison."
+  ],
+  "server_decision": "No server requirement can be inferred from released byte totals. Native computation has not been profiled and exact required resources remain unverified.",
+  "metadata_payload_bytes": 17604,
+  "attempts_log_bytes": 913
+}

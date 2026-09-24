@@ -1,0 +1,41 @@
+{
+  "status": "registered",
+  "decision": "D051",
+  "started_at_utc": "2026-09-24T18:41:54.182173+00:00",
+  "hypothesis": "The previously pinned strict-tie p-value function may violate superuniformity on an all-tied null; current source/caller/theorem correspondence needs verification. This is a baseline validity issue, not a new N3 method.",
+  "limits": {
+    "active_seconds": 1200,
+    "primary_attempts": 6,
+    "source_cache_bytes": 6291456,
+    "artificial_fixture_count": 1,
+    "artificial_cpu_seconds": 10
+  },
+  "fixture": {
+    "n_calibration": 1000,
+    "n_test": 3,
+    "all_predictions": 0.5,
+    "all_labels": 0.0,
+    "null_threshold": 0.05,
+    "tolerance": 0.0,
+    "bh_level": 0.05
+  },
+  "no_real_outcomes_or_fits": true,
+  "ownership": {
+    "root": [
+      "source audit",
+      "isolated reviewed function fixture",
+      "integration"
+    ],
+    "operation_algebra": [
+      "theorem_review.md",
+      "theorem_review.json"
+    ]
+  },
+  "source_sha256": {
+    "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "PLAN.md": "e167e6db3f977a2d282add54982f8b6dc7e50b243ce02d20cbffa3fabc974890",
+    "DECISIONS.md": "2b4f136d1a22557abdd554769d6ddf822f651eb8bd9720c320cdbc37b8229f90",
+    "outputs/N3_GUARANTEE_AUDIT.md": "9a64144e7a262d1167fa193d748e9448875f658301857cf909d732a822f3b817",
+    "literature/b02_uncertainty.md": "a45f0493ba8e8966cb0fab5290f2b969c8e38049c3de555802800af35d328c54"
+  }
+}

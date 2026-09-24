@@ -1,0 +1,62 @@
+{
+  "schema": "virtualst.adapter_pilot_source_reconstruction.v1",
+  "created_at_utc": "2026-09-24T16:57:42.351912+00:00",
+  "status": "reconstructed_exact_hash_match",
+  "historical_copy_retained_at_pilot": false,
+  "discovery": "No preserved pre-inner-join adapter source was found in project snapshot paths or Git objects; this file was recovered from recorded FileChange events, not from an original retained file.",
+  "pilot_receipt": "experiments/B13_encoder_probe/pilot.json",
+  "pilot_receipt_sha256": "85719f17fc253e484f1a9e731ca8b22c5ca92b01f6a97c15c0b5c3c16ef43d77",
+  "pilot_binding_field": "source_bindings.adapter_code_sha256",
+  "expected_and_reconstructed_sha256": "d3f994d6f936fe631012c537405c398a379a4260566f718be1859623b99bcd49",
+  "output_path": "experiments/R0_STNET/adapter_pilot_source.py",
+  "output_bytes": 20452,
+  "source_session_log": "C:\\Users\\fsy\\.codex\\sessions\\2026\\09\\24\\rollout-2026-09-24T22-53-37-01a0d3e8-647f-7f70-bdc8-130bc15e331a.jsonl",
+  "method": "Start with the logged add-file content, apply its five subsequent logged unified diffs in chronological order, UTF-8 encode with LF line endings, and require SHA-256 equality to the independent pilot receipt before writing.",
+  "replayed_events": [
+    {
+      "session_log_line": 163,
+      "event_timestamp_utc": "2026-09-24T15:02:00.780Z",
+      "change_type": "add",
+      "result_bytes": 18521,
+      "result_sha256": "ff59332f69dac53852425a38f27d6f602917eea65efaa9dd02f3509e87f2baca"
+    },
+    {
+      "session_log_line": 179,
+      "event_timestamp_utc": "2026-09-24T15:02:52.601Z",
+      "change_type": "update",
+      "result_bytes": 19118,
+      "result_sha256": "b4df962b11f529eb28ad337fee6986ee27f8c16dee4ab1d4fd24d2ddf3ccf8ca"
+    },
+    {
+      "session_log_line": 206,
+      "event_timestamp_utc": "2026-09-24T15:05:12.595Z",
+      "change_type": "update",
+      "result_bytes": 19676,
+      "result_sha256": "8972f13d4632ae7e74089837e8277fef3c811142c0a710a99541720fc228c19c"
+    },
+    {
+      "session_log_line": 220,
+      "event_timestamp_utc": "2026-09-24T15:05:41.037Z",
+      "change_type": "update",
+      "result_bytes": 19754,
+      "result_sha256": "e86e704fefdcff36edab1a341fb8cf3756c8e92cb91c07d2f1ce7d4d0d5212cf"
+    },
+    {
+      "session_log_line": 236,
+      "event_timestamp_utc": "2026-09-24T15:06:25.794Z",
+      "change_type": "update",
+      "result_bytes": 19946,
+      "result_sha256": "fbd5bb42f549d89dff46befdbd7d611632c52bae825eb59c25d52305ebdc00d4"
+    },
+    {
+      "session_log_line": 429,
+      "event_timestamp_utc": "2026-09-24T15:16:50.111Z",
+      "change_type": "update",
+      "result_bytes": 20452,
+      "result_sha256": "d3f994d6f936fe631012c537405c398a379a4260566f718be1859623b99bcd49"
+    }
+  ],
+  "current_adapter_path": "src/stnet_input.py",
+  "current_adapter_sha256_unchanged": "7c33fd17301a3ade29d36cb44133d60a891bc8486cff7ba664b2413b421b2154",
+  "scientific_scope": "Provenance recovery only; no model fit, RNA outcome inspection, current encoder or current adapter edit."
+}

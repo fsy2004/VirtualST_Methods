@@ -1,0 +1,98 @@
+{
+  "checked_at_utc": "2026-09-24T14:43:14.316398+00:00",
+  "source_sha256": "6b819d783bd703c03071993eb1a144022a1bbf4f29fe8b5b68729086f9ae783a",
+  "scope": "Deterministic exact-rational counterexample, not efficacy or coverage validation",
+  "design": {
+    "dimensions": 2,
+    "metrics": 2,
+    "roles": [
+      "fit",
+      "selection",
+      "final_calibration",
+      "evaluation"
+    ],
+    "fields_per_role": 20,
+    "common_per_role": 19,
+    "rare_per_role": 1,
+    "reports_per_field": 2,
+    "report_size": 1,
+    "report_cost": 1,
+    "alpha": "1/20",
+    "kappa": "1/4",
+    "s": "1"
+  },
+  "metrics": {
+    "A": {
+      "metric_diagonal": [
+        "2",
+        "1/2"
+      ],
+      "determinant": "1",
+      "condition_number": "4",
+      "rows": [
+        {
+          "type": "common",
+          "coordinate": 0,
+          "count": 19,
+          "bad_J_and_T": "2",
+          "good_J": "8",
+          "within_hinge": "1/36"
+        },
+        {
+          "type": "rare",
+          "coordinate": 1,
+          "count": 1,
+          "bad_J_and_T": "9/2",
+          "good_J": "8",
+          "within_hinge": "71/396"
+        }
+      ],
+      "within_patient_hinge": "7/198",
+      "fit_role_quantile": "9/2",
+      "selection_cross_patient_hinge": "71/396",
+      "independent_final_role_quantile": "9/2",
+      "correct_releases_of_20": 20,
+      "bad_releases": 0
+    },
+    "B": {
+      "metric_diagonal": [
+        "1/2",
+        "2"
+      ],
+      "determinant": "1",
+      "condition_number": "4",
+      "rows": [
+        {
+          "type": "common",
+          "coordinate": 0,
+          "count": 19,
+          "bad_J_and_T": "1/2",
+          "good_J": "2",
+          "within_hinge": "0"
+        },
+        {
+          "type": "rare",
+          "coordinate": 1,
+          "count": 1,
+          "bad_J_and_T": "18",
+          "good_J": "32",
+          "within_hinge": "571/2508"
+        }
+      ],
+      "within_patient_hinge": "571/50160",
+      "fit_role_quantile": "18",
+      "selection_cross_patient_hinge": "431/836",
+      "independent_final_role_quantile": "18",
+      "correct_releases_of_20": 1,
+      "bad_releases": 0
+    }
+  },
+  "original_hinge_selects": "B",
+  "cross_patient_hinge_selects": "A",
+  "direct_utility_selects": "A",
+  "original_surrogate_gain_implication": "falsified on this fixture",
+  "correction_gain_over_direct": "none; equal decisions and utility",
+  "calibration_labels_used_for_selection": false,
+  "cpu_seconds": 0.0,
+  "passed_arithmetic_checks": true
+}

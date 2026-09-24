@@ -1,0 +1,802 @@
+{
+  "schema": "virtualst.r0_visual_review.v1",
+  "source_inventory": "experiments/R0_STNET/structural_inventory_v3.json",
+  "source_inventory_sha256": "7da722c9897259c436e8058a8bc048c68f237087c4ce104d559cf5807b968943",
+  "index_start_inclusive": 44,
+  "index_end_inclusive": 67,
+  "review_method": "Direct view_image inspection of each 24-panel montage containing a whole-image coordinate overlay and five deterministic crops; no expression values or outcomes inspected",
+  "sections": [
+    {
+      "section": "BC23277_D2",
+      "patient": "BC23277",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23277_D2.png",
+      "panel_sha256": "8d714cce3899edee9729c8f3e4a38e7f59bb8461efea438efcc0a556eae8b3cb",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23277_D2.crop0.png",
+          "sha256": "6bd8895880255cda3ee2ae9ae516331857b9e7df32cb96ba7cc32b9bf261b52b"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23277_D2.crop1.png",
+          "sha256": "d2d7564f48bf6ab3e415da3e769b6ffd79ec4c7d4f858198d31f32cdd6845bdd"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23277_D2.crop2.png",
+          "sha256": "260c8d7fb330ec319991ba732f75b2011d26b68a52c5ea63664e0d690a47ee80"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23277_D2.crop3.png",
+          "sha256": "2490de6684165512693543acc3960d65ab8e87e8cefecfb9372a0e1c8105ea57"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23277_D2.crop4.png",
+          "sha256": "6b4f36ad202f5f11eae0a66c2ce7ee5df27538de77819431253bd7d1e5121bc1"
+        }
+      ],
+      "reason": "The coordinate grid tracks the visible tissue footprint and the five deterministic crops show local histologic material; no gross flip, scale or displacement inconsistency is visible.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23277_E1",
+      "patient": "BC23277",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23277_E1.png",
+      "panel_sha256": "780006412bdb9ef8ca109ce295356046dd8251424bdee2181d3ca2d8a4aa2ab8",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23277_E1.crop0.png",
+          "sha256": "3456030f27bec6c43c0c5ee9791c5b5a7c73a48676975def5c64404ca702fc12"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23277_E1.crop1.png",
+          "sha256": "3da789d688a722c607048687fd53c4bf182c8a975d92c13e21c632a3acac872b"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23277_E1.crop2.png",
+          "sha256": "37a7ba2aa1aa417d1ad1b46f64d6985040943591a630675b06c3278fcb5af0ff"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23277_E1.crop3.png",
+          "sha256": "d795e532960fd921c7e2d51da69e02e7d32869078d34fa3ed64639af3b145587"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23277_E1.crop4.png",
+          "sha256": "5cb8d68335518752c4c03bafb55f982c679a2ed9e3e6b2594c03f8e0d3fa5c55"
+        }
+      ],
+      "reason": "The coordinate grid tracks the visible tissue footprint and the five deterministic crops show local histologic material; no gross flip, scale or displacement inconsistency is visible.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23277_E2",
+      "patient": "BC23277",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23277_E2.png",
+      "panel_sha256": "e2fa1d3f9f5963028f4e85b49e47cd073b633fa115ddcea2748e58b63f60566b",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23277_E2.crop0.png",
+          "sha256": "8365bcb1f226ca963811b4616b34b45926faf1fbd549a6442f0258379916d199"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23277_E2.crop1.png",
+          "sha256": "34681743dd44567479feecc06b8f68f0091434642bfb85f9804000617f284210"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23277_E2.crop2.png",
+          "sha256": "cfa4cd0436334e873e04895e65f1163f3e29601b6af2bd06e5a631b3a1f6b7bb"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23277_E2.crop3.png",
+          "sha256": "32dfa72dba38d90a7a5d77871ad7d2711a52240e8985be78dee7629c8541c820"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23277_E2.crop4.png",
+          "sha256": "c953ff809915c04694b7804d9137ede945e61cdc7baa44df5dda17f54e793ead"
+        }
+      ],
+      "reason": "The coordinate grid tracks the visible tissue footprint and the five deterministic crops show local histologic material; no gross flip, scale or displacement inconsistency is visible.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23506_C1",
+      "patient": "BC23506",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23506_C1.png",
+      "panel_sha256": "0614c8183ec5711ae4576c8da6271dc0e8b0c3fb0a526150ed3233643d779689",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23506_C1.crop0.png",
+          "sha256": "4d366ef3bdcbeb3eda9cc979066cc0bc1710b44d638918ce8cea3418a413c344"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23506_C1.crop1.png",
+          "sha256": "98948afab3865a690abab3776bd2525c6a179691fdf1bd89546895ce63aedd7d"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23506_C1.crop2.png",
+          "sha256": "32f72c8143803c6744ece898c9ed13eef8d110ac61d1fd0492f5d80fd3759ae0"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23506_C1.crop3.png",
+          "sha256": "d04e74580feb502ad7374f81e5c74b9db6d519806156514e24c17bf96ea74dc8"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23506_C1.crop4.png",
+          "sha256": "824de4cc060120037f331d8168c2ca1ec885074848e2026c02a40a3e78391844"
+        }
+      ],
+      "reason": "The coordinate grid tracks the visible tissue footprint and the five deterministic crops show local histologic material; no gross flip, scale or displacement inconsistency is visible.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23506_C2",
+      "patient": "BC23506",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23506_C2.png",
+      "panel_sha256": "797e4fce44d6dcf795bfd97d82a410a9a06cd5b13dcf7c90ee12d928d97fded7",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23506_C2.crop0.png",
+          "sha256": "31051843368e42fcbdc21869a87fbecf9be1f70ece2c4902fd13db6bf3880a14"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23506_C2.crop1.png",
+          "sha256": "d5b3b12c445853e8a158da95f16ed95a2a0ac7076e84de601aaf6ad5ec277c4f"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23506_C2.crop2.png",
+          "sha256": "bf030d42ebdc9da614c2f440771bea16c768590be15186d8013bd65d120a78b1"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23506_C2.crop3.png",
+          "sha256": "8574c36aa189602044d0c927bf6d0ed19fd440a2f605c4fc87a09ddd79f8e010"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23506_C2.crop4.png",
+          "sha256": "ba5e29e9d5e4179d5915536d8798f6634e63313d251571d614e5d37374e57a42"
+        }
+      ],
+      "reason": "The coordinate grid tracks the visible tissue footprint and the five deterministic crops show local histologic material; no gross flip, scale or displacement inconsistency is visible.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23506_D1",
+      "patient": "BC23506",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23506_D1.png",
+      "panel_sha256": "3b5a36e0678d08cda2478ab41020a96785c5a2454297a303b413f6f85cf698a5",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23506_D1.crop0.png",
+          "sha256": "23698d9f1d9cced217902c093b4e21def14796e4eaeb8dd9bc606a55685bafb4"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23506_D1.crop1.png",
+          "sha256": "671f4fee85f8349ba161879e21064573de740836d5be6218cd9f523b1d740281"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23506_D1.crop2.png",
+          "sha256": "8bf7c210516b42a63d12d7ac4c6918d5e7c307bf838e31f3b0f33fffd083b6c6"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23506_D1.crop3.png",
+          "sha256": "b4103324061c3d228294a527836a1fb6b0a358317830998cb4e0288d34e16d2c"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23506_D1.crop4.png",
+          "sha256": "4e890ad821dd211fdedcb848c1aa6194b6949a3fc30386366a0926c29186187a"
+        }
+      ],
+      "reason": "The coordinate grid tracks the visible tissue footprint and the five deterministic crops show local histologic material; no gross flip, scale or displacement inconsistency is visible.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23508_D2",
+      "patient": "BC23508",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23508_D2.png",
+      "panel_sha256": "0785a522e2857130e0767fd02534f84de0925e87d9637ccdee69191fd25658ed",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23508_D2.crop0.png",
+          "sha256": "2179e4a3c167bcbd5e888f59af466f699779fd0617c9f676a5eb076f1d94a160"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23508_D2.crop1.png",
+          "sha256": "4af6974f3827e4233243091fb5d6cf33f16089bfe68e5c7d42e96c20ba86052c"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23508_D2.crop2.png",
+          "sha256": "ec30550e893242142098b5cd35bebb50ab078e808d4ad917ad96bdcaf00fd2aa"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23508_D2.crop3.png",
+          "sha256": "45b88e38ec07ce4117ad1d60bb3e4860197192fae3cbd43c7f019190c5993f30"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23508_D2.crop4.png",
+          "sha256": "0d56f123053ca665cbd1a61dcb8b03aed4a87522d5ae5efec034e591ad8071ef"
+        }
+      ],
+      "reason": "The grid follows the fibrous and adipose tissue footprint; a pale peripheral crop shows adipose/edge tissue rather than an empty, displaced field.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23508_E1",
+      "patient": "BC23508",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23508_E1.png",
+      "panel_sha256": "195fe53386a07695ea6282c7434de1f6f029c582349d9b0515abc8fea773daa3",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23508_E1.crop0.png",
+          "sha256": "3fd5df06961cb7e90b9311806fbc47dc8cf3893476d82f57b1d680db44792d71"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23508_E1.crop1.png",
+          "sha256": "8259230938ff41e9cbd2c019261737d2b82f128d845b88c791368f751405cbe8"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23508_E1.crop2.png",
+          "sha256": "539e5845edef35e18416709cfee8ab896d6886d3eb19bb2e8dc0a2effc2a6551"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23508_E1.crop3.png",
+          "sha256": "d9794b242e77033696ff66c1885d28b746e200b4e1378e9f0e291a85eb91fb73"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23508_E1.crop4.png",
+          "sha256": "362cda28443a980eabe4001deb439e787b1309dbc69d2e6961269cae99db3038"
+        }
+      ],
+      "reason": "The coordinate grid tracks the visible tissue footprint and the five deterministic crops show local histologic material; no gross flip, scale or displacement inconsistency is visible.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23508_E2",
+      "patient": "BC23508",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23508_E2.png",
+      "panel_sha256": "6c0b95a68c1fe6c4fcefa431028b55277a06b6128728bc818abc203fbcdb9a8e",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23508_E2.crop0.png",
+          "sha256": "32d1fd4ba980fdea7b7e0768e83ca83b28841f7ead753df08d52bc8fe0893fbe"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23508_E2.crop1.png",
+          "sha256": "6907b595ae16b1f342b31771bfd4747db5f1a0d1bdb79dddcb74f8bd313c1564"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23508_E2.crop2.png",
+          "sha256": "2cc8fe6001c643710fc21fcf5ec623e118b313a2663eb2f68a96a13134b47246"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23508_E2.crop3.png",
+          "sha256": "3cb4b15e287828d23325a791b71a1a16d563d65d61a8f9a48793d2fb1291d6ba"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23508_E2.crop4.png",
+          "sha256": "02575b15701c1f3e4f479e3052c947d34f76ce805183e0fdd9af95ebd07e7639"
+        }
+      ],
+      "reason": "The grid follows the wedge-shaped tissue footprint; one pale adipose crop remains compatible with the local tissue edge.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23895_C1",
+      "patient": "BC23895",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23895_C1.png",
+      "panel_sha256": "86d45ee2b81c1f4397625e584379158d7d49469de4675e3486b1644fc521b992",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23895_C1.crop0.png",
+          "sha256": "07e1da525914b56e44bc477dae448d872f2dadfd6c0b7db37aa041d12241ba65"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23895_C1.crop1.png",
+          "sha256": "6a6c49aff24ba36788fa2c03289e95e5a367be208794b665a245b0dc7b3e0966"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23895_C1.crop2.png",
+          "sha256": "4fd2d8028b00475ca3e0251a8951723bc1e970699676d56e0cacd831733ee148"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23895_C1.crop3.png",
+          "sha256": "37583f5638dc7f2fa758d15a5b40f894d2b9fa6010fc103e65f3ff625f074298"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23895_C1.crop4.png",
+          "sha256": "c58c9248ce26dd8d65b0eb2dd8a191188ecd19dc356373fefc137726a6bdfd2d"
+        }
+      ],
+      "reason": "The coordinate grid tracks the visible tissue footprint and the five deterministic crops show local histologic material; no gross flip, scale or displacement inconsistency is visible.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23895_C2",
+      "patient": "BC23895",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23895_C2.png",
+      "panel_sha256": "9a1f0df79d69e0a7f7137e8ee540b1852eb2446352fef5c4d9a15f82a7939390",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23895_C2.crop0.png",
+          "sha256": "f0473f0a6eee3bc8ba7a3989193d6535cd63f96bda5a3ebaa1513c528c7629e3"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23895_C2.crop1.png",
+          "sha256": "619dbc5bdaf23faab2b27688c4c7cf52f6020db26ea8c258e3d404ae7b196755"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23895_C2.crop2.png",
+          "sha256": "4cfb6234589e5baa3ff178a8c93412e311ba2a99e356e7f07c390fe8adf7eac6"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23895_C2.crop3.png",
+          "sha256": "539545e0d581a9234970808da9a5fb09a923388de950183b22edfcd9d00c2099"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23895_C2.crop4.png",
+          "sha256": "aaf94a3e39adae152b9cf1cca96001fe012ad20c4c60ab72e306557fc8d2cdf7"
+        }
+      ],
+      "reason": "The coordinate grid tracks the visible tissue footprint and the five deterministic crops show local histologic material; no gross flip, scale or displacement inconsistency is visible.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23895_D1",
+      "patient": "BC23895",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23895_D1.png",
+      "panel_sha256": "ea47b2cdd840e32635c5c13c131fafaac4d59447096c266909328ae50a4e8c40",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23895_D1.crop0.png",
+          "sha256": "382405199b8ba4204e6927d73c20ed0e247e588f20d40e978882aee5a869c3a8"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23895_D1.crop1.png",
+          "sha256": "5b28fa787556f28cec51c0bf54f57c8cc11e0199acdea5f86cc23e0e803b7db6"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23895_D1.crop2.png",
+          "sha256": "8ae5b8e42c92f83149d366575efb64aa552008a54e76e48d0a8acfd116eba7ab"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23895_D1.crop3.png",
+          "sha256": "6e203f6a04c8c2d3facfe81cb89acd36b36d1f0d30d67f995c2c5bb491b59acc"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23895_D1.crop4.png",
+          "sha256": "2ab335f0e4dddadf974e794c9fff12e8cda9df1966653c48b092dcd5bb805802"
+        }
+      ],
+      "reason": "The coordinate grid tracks the visible tissue footprint and the five deterministic crops show local histologic material; no gross flip, scale or displacement inconsistency is visible.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23209_C1",
+      "patient": "BC23209",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23209_C1.png",
+      "panel_sha256": "f1181a29f7ef1efd4417f65ab7b8a04da14404bb1310665493286dd577d97bef",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23209_C1.crop0.png",
+          "sha256": "ba7790df811e655664b73825806fa7e2d6c9b5806575c1ace4391b86f6843964"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23209_C1.crop1.png",
+          "sha256": "5f45b0770b06d70463c094d8a9125e3d9506eee26bdc0b6a5c0b990e2961fdb0"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23209_C1.crop2.png",
+          "sha256": "be553ed63748366e0a226d39af316aee48be0da1b728eaf9213e21d650264b1a"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23209_C1.crop3.png",
+          "sha256": "a9eaa4c554e38713307af9c1c7062be3f8d11e9a680630c578614635d39012d0"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23209_C1.crop4.png",
+          "sha256": "667d49ec3e503b5259f7c46280136b4b9867a2c62ff4c5c6e31d6907a8c9b393"
+        }
+      ],
+      "reason": "The grid follows the smaller blue-stained tissue fragment; all five crops show corresponding histologic material.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23209_C2",
+      "patient": "BC23209",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23209_C2.png",
+      "panel_sha256": "04adb68f113bdedd123d41ad720afb3cfb63c27fb7aecdcdd7cf1e2d0b348016",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23209_C2.crop0.png",
+          "sha256": "144b4b3869afde3abc4777e8022a2c796601c937fe396cec318607f440a63c48"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23209_C2.crop1.png",
+          "sha256": "faafb274d6b5a626e9f6961afa0a58662c3b910d4b9fceba234bfa15a8a66a46"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23209_C2.crop2.png",
+          "sha256": "b0508fac5be7ee249a5c8e28065d75aeb27d212f00740a1ca87dbf6e5c2864c7"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23209_C2.crop3.png",
+          "sha256": "9150ad5ee66a3c5cf7f8d099102745a504e01c4690cefefd53c65da3973d2b34"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23209_C2.crop4.png",
+          "sha256": "90baae09f172a5d78a4c9d2bfda1a3415532b2f06229d01ce546284a006568db"
+        }
+      ],
+      "reason": "The coordinate grid tracks the visible tissue footprint and the five deterministic crops show local histologic material; no gross flip, scale or displacement inconsistency is visible.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23209_D1",
+      "patient": "BC23209",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23209_D1.png",
+      "panel_sha256": "f4f0524a20543881982d9bf3340a192def845b8476b375b00c5808b0374ba08b",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23209_D1.crop0.png",
+          "sha256": "f705b159b7f6f0e3eb75fd7feca73e3d32e2863d34a202a1def354eb90e206d8"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23209_D1.crop1.png",
+          "sha256": "66fe11abc9587ba4ea2e1ba76d08800b34230e2a4edfb9e228845e9db17e2126"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23209_D1.crop2.png",
+          "sha256": "38f6aaee267e39e74974613e72481511d8d6e83a0a3061b0275c6c0b14fbbe09"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23209_D1.crop3.png",
+          "sha256": "fc4dd01d187aa0044126946cfee9b9fe7240e8e0b98e2b15924485d0bc904183"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23209_D1.crop4.png",
+          "sha256": "56d49e42aadb4ca7a7bd5b2ed13f2c93070b794b7ee4afc8cce6f19bb5cc634f"
+        }
+      ],
+      "reason": "The coordinate grid tracks the visible tissue footprint and the five deterministic crops show local histologic material; no gross flip, scale or displacement inconsistency is visible.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23288_D2",
+      "patient": "BC23288",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23288_D2.png",
+      "panel_sha256": "e56808ce56505699d5c6a2078d66940e12b7e2b881840089b9010f1ac42abd02",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23288_D2.crop0.png",
+          "sha256": "362a1c932d44aeba2f72714b35c565c8abce673da424c2943088928341431913"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23288_D2.crop1.png",
+          "sha256": "27d8c90253689879e5643b29782e4e618b7119077153b5750ffe74df00f68637"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23288_D2.crop2.png",
+          "sha256": "6a1357add61c23f1daefaedbe29fdebde5cf98e0604be32e2416aceb1250b0e4"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23288_D2.crop3.png",
+          "sha256": "796284ce6a3faa302aa8ba6f019d3627d0cafe24c7054a2dc18d3c1dd56bf5b6"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23288_D2.crop4.png",
+          "sha256": "f2387014bd8c44995cc04ee7c139533e1991553fdb0d0fe7e0c081b6645da55a"
+        }
+      ],
+      "reason": "The grid follows the irregular tissue footprint, including its sparse periphery; the five crops show stained tissue or local tissue edge.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23288_E1",
+      "patient": "BC23288",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23288_E1.png",
+      "panel_sha256": "1986b2b41c4b4d897ba7c2ac1f1c967015caf9f624960b5807cadf136fe11d34",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23288_E1.crop0.png",
+          "sha256": "5e2e9c5ce5687159b89899fdcc8c7323f979d8acfe982eb8bfd31d61b743fa92"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23288_E1.crop1.png",
+          "sha256": "fad3d74898fb65d36173aa9008bf502c376c0768d825d828dca8c595c5873f95"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23288_E1.crop2.png",
+          "sha256": "a53669253c1f389626ed434ca8d136843cd8d0935452b4f4737ec8f740850ffc"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23288_E1.crop3.png",
+          "sha256": "27df20626e1341eee6ad55cb94db9686a3fd4bd34472ab246649e193858b777f"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23288_E1.crop4.png",
+          "sha256": "a73e14c062efaff33f4a99eb890db2c46e33303986991d556e94a2e60295568d"
+        }
+      ],
+      "reason": "The coordinate grid tracks the visible tissue footprint and the five deterministic crops show local histologic material; no gross flip, scale or displacement inconsistency is visible.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23288_E2",
+      "patient": "BC23288",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23288_E2.png",
+      "panel_sha256": "9d0738f05f409d02c00a1a6af929358fefc64e3d06245a24062aa3f64424dc64",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23288_E2.crop0.png",
+          "sha256": "a20665191766fb1767c63907070913af81e151d0fd5f0cb913d758efb9d24998"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23288_E2.crop1.png",
+          "sha256": "283f142543900d99ea8e9075e32c06e5b5411bf71c2e5e2bbe9a2554dab61c6c"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23288_E2.crop2.png",
+          "sha256": "c14f8c495e1964ed72f03dd07678c634873ac101aa471bcd09cff61f3a0b511a"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23288_E2.crop3.png",
+          "sha256": "710246dc9f871c3c910e17fab6e2faeb72077e4e6b45dd6cfde23b360566e132"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23288_E2.crop4.png",
+          "sha256": "56ba09c6c93fcc6037866a2b31fa40bdf886031c7a5a999c71609656832c9882"
+        }
+      ],
+      "reason": "The coordinate grid tracks the visible tissue footprint and the five deterministic crops show local histologic material; no gross flip, scale or displacement inconsistency is visible.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23377_C1",
+      "patient": "BC23377",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23377_C1.png",
+      "panel_sha256": "d92a1d2e86d8038bc009438ca8b5b28503d5280cf729d2f4c19f2869e7f1018d",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23377_C1.crop0.png",
+          "sha256": "a1ff4433ddb3b52e9cf835ec33b9bf6208e47e2025bd836bf3eff8e5946f4993"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23377_C1.crop1.png",
+          "sha256": "2a03625bf0d0ad7080920f0ad28beddedb88c9373bb6480b0068cfdadccd4348"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23377_C1.crop2.png",
+          "sha256": "5012a55dcf6a8e6722af372aa6fdd2a7dd3e6fc36c0b41ade85fe4e38d583278"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23377_C1.crop3.png",
+          "sha256": "1864f1b281297ab3b91350b487b5e1a0695de8eb0ff397c73e718f233d0f2d26"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23377_C1.crop4.png",
+          "sha256": "47cddde6398133b01be9be83fd73a2f74c9dabdc05f5726057a827e65b68be21"
+        }
+      ],
+      "reason": "The coordinate grid tracks the visible tissue footprint and the five deterministic crops show local histologic material; no gross flip, scale or displacement inconsistency is visible.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23377_C2",
+      "patient": "BC23377",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23377_C2.png",
+      "panel_sha256": "1fa0a41d5708f17e4929a426d3694184c50ad585bdae7aac35950e0fd23f81c7",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23377_C2.crop0.png",
+          "sha256": "eb8e62c8a901a2e2bc512b6ac3474fc209b75f9fc463a05e10786a65c43f05f0"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23377_C2.crop1.png",
+          "sha256": "2148314ea9143833f597d9d33776f51bbb311ec9b7f3cf26c29e071cda97a138"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23377_C2.crop2.png",
+          "sha256": "9bb1a8c2352f25629ccbb3c1ada1581709e005bfce8b690cb629025d8a955313"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23377_C2.crop3.png",
+          "sha256": "3925d45364d4aceb620d7361b90d9487efe254d722700dc342669414b90d47bd"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23377_C2.crop4.png",
+          "sha256": "9d87bc69b3e70a261fd032584995abdd4522298d7df33fb19ed91887384e42a1"
+        }
+      ],
+      "reason": "The coordinate grid tracks the visible tissue footprint and the five deterministic crops show local histologic material; no gross flip, scale or displacement inconsistency is visible.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23377_D1",
+      "patient": "BC23377",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23377_D1.png",
+      "panel_sha256": "c9ea6d89c4c2ea6b3fff8466504668fb697389557d26d7a32ee8b42309fa8f56",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23377_D1.crop0.png",
+          "sha256": "ba3a3f8f5c3ff1fa72f9a35e4fa6d1777c594de477629e18cb314b83b3a4b7d9"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23377_D1.crop1.png",
+          "sha256": "2d0c9c3c51c1361bd2ccd1e03663f565a00b05d487b34d29e79c6cead6149616"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23377_D1.crop2.png",
+          "sha256": "3a3035d1dd8e44647c9d27b340f9b168beda618226639662ee89db7b4352cbb1"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23377_D1.crop3.png",
+          "sha256": "71d96acf0cec14e0b3795d38e12765a888c27b0b99477be6a5d599d004f5ceab"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23377_D1.crop4.png",
+          "sha256": "7179117d3af46704d6f76d4320b0e87cf203faaf47f027c9a303f31acf158139"
+        }
+      ],
+      "reason": "The grid follows the irregular tissue footprint; one crop intersects a genuine tissue edge, while the other crops show local histology.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23803_D2",
+      "patient": "BC23803",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23803_D2.png",
+      "panel_sha256": "e1b09b5bd66928c6a0dec164784213d7aa1b5c8e0b3c66f11635bb5551686fbc",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23803_D2.crop0.png",
+          "sha256": "1aaf07feec20953354abc37bf5e054c2ddcf9774be00bac3b5a707e237730c8f"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23803_D2.crop1.png",
+          "sha256": "cbd50ebec745b7978e89736462cf63c5731d5ce263d9eab4b0cb8161719c9b61"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23803_D2.crop2.png",
+          "sha256": "53bb66a491072c4c38ac96601838a7dffa7828975c1a3cf2461ec18cbed94fc0"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23803_D2.crop3.png",
+          "sha256": "fbabf536dbc2b8d312a3e1c4db9d2a6a395a0aac387012ea0434f9b0481f207a"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23803_D2.crop4.png",
+          "sha256": "a23e2cf1bb127b0c4b05ff222891972e418f380ed89912bacf01aa21da0206d3"
+        }
+      ],
+      "reason": "The coordinate grid tracks the visible tissue footprint and the five deterministic crops show local histologic material; no gross flip, scale or displacement inconsistency is visible.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23803_E1",
+      "patient": "BC23803",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23803_E1.png",
+      "panel_sha256": "edd5c4bca101ae657b1015f2e291ee7588d89b0ba66ac4a10b1643579c75e24b",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23803_E1.crop0.png",
+          "sha256": "3f40654e00a5586a2dcecd17694c9f7a5204418e280d683121c0f40fd31ab1ba"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23803_E1.crop1.png",
+          "sha256": "0b672151db02ca2bc92b9bf98117adb0ac57e948a9f3ba1208a3bbd41e3702eb"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23803_E1.crop2.png",
+          "sha256": "254378d802ecb64fe2c78368b1c972a511b80431f6b9ab7e1cad4616d2324006"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23803_E1.crop3.png",
+          "sha256": "712c45e2f2203e8b93aa21382eed423c8873608948f45e20b7dea4c9d3bc4042"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23803_E1.crop4.png",
+          "sha256": "58b2eb98d04fa0ae6237cdbac4463b7f0194b6a1d07e9829cf238c133e93c23e"
+        }
+      ],
+      "reason": "The grid occupies the imaged rectangular tissue area near the right side of the field; five crops show local histology despite nearby blank slide.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    },
+    {
+      "section": "BC23803_E2",
+      "patient": "BC23803",
+      "reviewer": "sol_stnet_adapter, direct view_image inspection",
+      "reviewed_at_utc": "2026-09-24T16:20:56.344288+00:00",
+      "review_status": "pass_coarse_structural_plausibility",
+      "panel": "data/derived/R0_structural_qc_v2/BC23803_E2.png",
+      "panel_sha256": "2169545d1ba68439daba01ca1e3cfb7de116f355f0aa7d06b85b7d1e09cb6e63",
+      "review_crops": [
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23803_E2.crop0.png",
+          "sha256": "63f77f93b91d8f8e31ff6bf47de92b4e70b30bd35201a98b9d06f95b6d55e0c4"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23803_E2.crop1.png",
+          "sha256": "12dc492c2b4fa67aea20c60c07d1caa0d973605bdb354c3d68c2dd30f39f23bb"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23803_E2.crop2.png",
+          "sha256": "7b6a7523f9eb9de32fbfe77573f9f71486ab09e1e0e9e52f52c80b685598ca85"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23803_E2.crop3.png",
+          "sha256": "9b807f3bd60eba37b993505ed7d795894c2bcc2ef6e5bc65d678551630081516"
+        },
+        {
+          "path": "data/derived/R0_structural_qc_v2/BC23803_E2.crop4.png",
+          "sha256": "302c1086601db29299d9c16a9e87af4046fe4d013500c792baf39817d5d91164"
+        }
+      ],
+      "reason": "The grid occupies the rectangular tissue fragment; five crops show local histology despite the broad blank-slide margin.",
+      "limits": "RNA-blind coarse plausibility only; not independent original registration proof or scanner calibration"
+    }
+  ]
+}

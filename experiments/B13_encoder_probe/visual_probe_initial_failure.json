@@ -1,0 +1,11 @@
+{
+  "date_utc": "2026-09-24T15:16:41.414265+00:00",
+  "command": "python -X utf8 experiments/B13_encoder_probe/visual_probe.py",
+  "status": "failed_before_input_loading",
+  "error": "ValueError: probe section differs from manifest selection",
+  "cause": "Adapter treated historical human-readable selection rationale as an exact machine section ID",
+  "manifest_sha256": "f3de9e7d81b124ddc0724d0230ab3ddb94158af4018f2db1c5a36cdd0dd00e26",
+  "adapter_sha256": "fbd5bb42f549d89dff46befdbd7d611632c52bae825eb59c25d52305ebdc00d4",
+  "repair": "Use unique section IDs in authoritative file descriptors; preserve original manifest and add regression test",
+  "scientific_outcomes_inspected": false
+}

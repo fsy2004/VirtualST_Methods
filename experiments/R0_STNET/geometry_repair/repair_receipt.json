@@ -1,0 +1,20 @@
+{
+  "verification": {
+    "status": "passed",
+    "tests": 9,
+    "command": "python -m unittest discover -s tests -p test_r0_geometry.py -v",
+    "real_outcomes": false
+  },
+  "completed_at_utc": "2026-09-24T15:43:29.3567344Z",
+  "after": {
+    "diag_1e12_margins_2_1_energy": 4.000000000001,
+    "test_sha256": "4176b57645caf339e94322d7980b52974516cb5d467bffcd9c45e12baf057ccf",
+    "source_sha256": "0fc9047051dfcd0faabced7b6c7d71e5676d2f5f66b099d04b082e22089a16f8"
+  },
+  "before": {
+    "test_sha256": "aa93e33c8cb16f70392e538e7d2f61ddf5ed4e7a7ea257db4d5a45e820f9f375",
+    "source_sha256": "7105fd0f62ebcc32b5a1e209519c816633f23516455694d6f142c659677d3fef",
+    "counterexample": "work/r0_geometry/counterexample_before.json"
+  },
+  "issue": "Covariance-scaled feasibility tolerance admitted an infeasible singleton and falsely lowered J; partial truth could be labeled good/bad"
+}

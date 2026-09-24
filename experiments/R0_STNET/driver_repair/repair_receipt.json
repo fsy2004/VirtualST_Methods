@@ -1,0 +1,26 @@
+{
+  "schema": "virtualst.r0_driver_repair_receipt.v1",
+  "created_at_utc": "2026-09-24T16:49:09.397711+00:00",
+  "scope": "Synthetic-tested driver repair only; no real count-value fit or geometry evaluation",
+  "source_snapshot": {
+    "before_driver_sha256": "a458821b0850476eca6413c6c37598a831fa36e11004e6ac61ff3b42eebf332b",
+    "after_driver_sha256": "06da5d7b79ee7a1f7d3fe60d2afafc8f2d12b6df5f317f8a701ba1dbb2c75c16",
+    "before_test_sha256": "d276a8415e0006c83c3f7370625e32dfea0d849381e5fcd0dc7b1987923af9c5",
+    "after_test_sha256": "d554c66b65322c059d91ee486b3359ee3061b5f66eb799778ace99be81778a88"
+  },
+  "tests": {
+    "command": "python -m unittest discover -s tests -p test_run_r0_stnet.py -v",
+    "passed": 11,
+    "failed": 0,
+    "output": "experiments/R0_STNET/driver_repair/targeted_tests.txt",
+    "output_sha256": "0d9390206d082a3d2a065d8abe8c738e21ef146ffa1e6ef54c5eb44588c3aa56"
+  },
+  "changes": [
+    "Missing complete residual truth for a patient marks only that fold/variant geometry unavailable; point outputs and other folds remain serializable.",
+    "Malformed residual role/fold/gene shape or infinity remains a hard error.",
+    "Count cache has independent explicit at-most-6-GiB cap; preflight lower/upper estimates and runtime accounting include reused and partial files.",
+    "Readout scientific output remains at most 1 GiB, with an 8 MiB summary reserve.",
+    "Fixed descriptive gate uses patient mean MAE improvement, same-pair inversions in all three variants across at least six patients and three folds, and positive H&E effect in three folds."
+  ],
+  "interpretation": "Implementation checks only; no clinical efficacy or coverage claim"
+}

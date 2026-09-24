@@ -1,0 +1,22 @@
+{
+  "created_at_utc": "2026-09-24T16:22:02.745756+00:00",
+  "core_bytes": 757994033,
+  "publisher_verified_files": 204,
+  "recorded_response_body_bytes_across_attempts": 784984279,
+  "byte_accounting_limit": "Logged downloaded response bodies, including retained curl partials. Excludes uncounted tiny diagnostic responses/headers and transport overhead; not a wire-traffic measurement. The initial 5,436,898-byte probe preceded these attempts.",
+  "logged_active_nonoverlapping_seconds": 1693.4049999999952,
+  "calendar_elapsed_first_to_last_seconds": 2245.242906,
+  "original_acquisition_wall_ceiling_seconds": 1800,
+  "calendar_ceiling_compliant": false,
+  "deviation": "Calendar acquisition exceeded1800 seconds including repair/diagnostic gaps. The overlapping curl recovery lies within recovery03. Do not reinterpret the original wall cap as active-time compliance after the fact. No further raw acquisition is pending.",
+  "retained_failure_receipts": [
+    "acquisition.json",
+    "acquisition_retry.json",
+    "acquisition_recovery03.json",
+    "acquisition_transport04.json",
+    "acquisition_ranges05.json",
+    "acquisition_ranges06.json"
+  ],
+  "work_bytes_at_closeout": 131191574,
+  "server": false
+}

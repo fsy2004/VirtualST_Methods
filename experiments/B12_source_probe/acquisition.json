@@ -1,0 +1,55 @@
+{
+  "started_at_utc": "2026-09-24T14:37:32.173504+00:00",
+  "manifest_sha256": "f3de9e7d81b124ddc0724d0230ab3ddb94158af4018f2db1c5a36cdd0dd00e26",
+  "source_sha256": "661a08cc507b560fdf9044e3ca275c051bde2a7a215c063a35559a45a68edf2e",
+  "files": [
+    {
+      "section": "BC23287_C1",
+      "role": "count_matrix",
+      "filename": "BC23287_C1_stdata.tsv.gz",
+      "url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/96122c60-595f-41c4-80b8-a58e27282ae1/file_downloaded",
+      "destination": "data/STNet/mendeley_v5/BC23287_C1_stdata.tsv.gz",
+      "bytes": 1190431,
+      "sha256": "623ed59048052295cff3e6f64934dc3390598163e3d2a9d4b26f2e3146b0afa4",
+      "http_status": 200,
+      "final_host": "prod-dcd-datasets-public-files-eu-west-1.s3.eu-west-1.amazonaws.com",
+      "status": "downloaded_and_verified",
+      "actual_bytes": 1190431,
+      "actual_sha256": "623ed59048052295cff3e6f64934dc3390598163e3d2a9d4b26f2e3146b0afa4"
+    },
+    {
+      "section": "BC23287_C1",
+      "role": "histology_image",
+      "filename": "HE_BT23287_C1.jpg",
+      "url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/64b31f12-880d-4138-94e8-6d311560c054/file_downloaded",
+      "destination": "data/STNet/mendeley_v5/HE_BT23287_C1.jpg",
+      "bytes": 4243483,
+      "sha256": "4736611b96becbeee4e426f701c47355f7612651393d45f4fa5572e9bb624e5e",
+      "http_status": 200,
+      "final_host": "prod-dcd-datasets-public-files-eu-west-1.s3.eu-west-1.amazonaws.com",
+      "status": "downloaded_and_verified",
+      "actual_bytes": 4243483,
+      "actual_sha256": "4736611b96becbeee4e426f701c47355f7612651393d45f4fa5572e9bb624e5e"
+    },
+    {
+      "section": "BC23287_C1",
+      "role": "spot_coordinates",
+      "filename": "spots_BT23287_C1.csv.gz",
+      "url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/592f1581-0e85-4229-a808-d35a8efeb67e/file_downloaded",
+      "destination": "data/STNet/mendeley_v5/spots_BT23287_C1.csv.gz",
+      "bytes": 2984,
+      "sha256": "740b996843ae5d38dab7da6d8ffd2d01453e411f36166b7e7e129132b1ea6b3c",
+      "http_status": 200,
+      "final_host": "prod-dcd-datasets-public-files-eu-west-1.s3.eu-west-1.amazonaws.com",
+      "status": "downloaded_and_verified",
+      "actual_bytes": 2984,
+      "actual_sha256": "740b996843ae5d38dab7da6d8ffd2d01453e411f36166b7e7e129132b1ea6b3c"
+    }
+  ],
+  "network_bytes": 5436898,
+  "scientific_fitting": false,
+  "scope": "One-section format, image-coordinate and count-table contract check only; no model fitting or scientific evaluation",
+  "status": "passed_acquisition_only",
+  "finished_at_utc": "2026-09-24T14:38:18.349860+00:00",
+  "wall_seconds": 46.1720000000023
+}

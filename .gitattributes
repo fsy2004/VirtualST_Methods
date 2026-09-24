@@ -69,3 +69,21 @@ tests/test_n3_completion_search.py -text
 src/evidence_provenance.py -text
 tests/test_evidence_provenance.py -text
 experiments/B11_completion_search/*.txt whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve real-input and frozen-feature execution sources.
+src/stnet_input.py -text
+tests/test_stnet_input.py -text
+src/frozen_kaiko_encoder.py -text
+tests/test_frozen_kaiko_encoder.py -text
+src/r0_readout.py -text
+tests/test_r0_readout.py -text
+src/r0_geometry.py -text
+src/run_r0_stnet.py -text
+tests/test_r0_geometry.py -text
+tests/test_run_r0_stnet.py -text
+
+# CRLF is retained in executed R0 acquisition scripts and raw test logs.
+experiments/B12_geometry_gate/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+experiments/B12_source_probe/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+experiments/B13_encoder_probe/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+experiments/R0_STNET/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

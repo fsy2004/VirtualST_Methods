@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "reviewed_date": "2026-09-24",
+  "purpose": "Source and frozen-feature preparation for a real R0 descriptive N3 defect study; no fitting or efficacy claim",
+  "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "basis_manifest": "manifests/public_data_b11.json",
+  "literature_log": "literature/search_b12_sources.jsonl",
+  "report": "outputs/B12_SOURCE_AUDIT.md",
+  "read_budget": {
+    "initial_keyword_queries": 2,
+    "initial_primary_successes": 10,
+    "initial_primary_failed_attempts": 3,
+    "initial_read_attempts": 13,
+    "initial_attempt_deviation": "Initial cap of 10 successful primary reads was exceeded by 3 failed fetch attempts when attempts are counted; preserved, not erased",
+    "D039_extension_keyword_queries": 2,
+    "D039_extension_primary_attempts": 8,
+    "D039_extension_primary_attempt_limit": 8,
+    "new_local_source_cache_bytes_including_extracted_license_text": 252573,
+    "source_cache_limit_bytes": 5242880
+  },
+  "stnet": {
+    "doi": "10.17632/29ntw7sh4r.5",
+    "landing_url": "https://data.mendeley.com/datasets/29ntw7sh4r/5",
+    "data_license_reported_on_official_landing": "CC BY 4.0",
+    "source_paper_doi": "10.1038/s41551-020-0578-x",
+    "source_paper_author_pdf": "https://ai.stanford.edu/~bryanhe/publications/stnet.pdf",
+    "original_author_code_commit": "43022c1cb7de1540d5a74ea2338a12c82491c5ad",
+    "original_preparer": "https://github.com/bryanhe/ST-Net/blob/43022c1cb7de1540d5a74ea2338a12c82491c5ad/stnet/cmd/prepare/spatial.py#L89",
+    "original_loader_expects": "patient_section.spots.txt with pixel_x/pixel_y",
+    "v5_coordinates_file_format": "spots_*.csv.gz with X/Y and index spot ID",
+    "hest_adapter_commit": "3ddb5eaf5bd2a8133e0c0e8015816489a3d99dc3",
+    "hest_adapter_url": "https://github.com/mahmoodlab/HEST/blob/3ddb5eaf5bd2a8133e0c0e8015816489a3d99dc3/src/hest/readers.py#L716",
+    "hest_adapter_semantics": "Exact inner join of coordinate index and count IDs; X/Y mapped to spatial and pxl_col/row_in_fullres; retained rows marked in_tissue; pixel scale estimated from assumed spot pitch",
+    "sections": 68,
+    "source_patient_labels": 23,
+    "sections_per_label": "22 labels with 3 sections, BC23901 with 2",
+    "declared_core_bytes": 757994033,
+    "nominal_field_um_per_224_px": 150,
+    "nominal_um_per_px_from_author_paper": 0.6696428571428571,
+    "spot_support_um_approx": 100,
+    "physical_scale_status": "nominal from paper; HEST estimate from 200 um pitch; not per-JPEG scanner calibrated",
+    "registration_status": "HEST adapter interpretation and pixel bounds checked on one section; image overlay/affine residual and per-section scale pending",
+    "patient_role_rule": "All sections from one source patient label remain one outer unit. Block identity and serial spacing remain unknown.",
+    "cross_source_overlap": {
+      "hest_stnet": "same 68 source ST-Net sections rehosted; never independent cohort",
+      "her2st_hest": "same 36 HER2ST sections from 8 source patients rehosted as SPA119-SPA154",
+      "stnet_versus_her2st": "exact patient/block overlap unverifiable; do not sum source patient labels as independent without crosswalk"
+    },
+    "local_registered_probe": {
+      "section": "BC23287_C1",
+      "audit": "experiments/B12_source_probe/structural_audit.json",
+      "jpeg_width": 9311,
+      "jpeg_height": 9856,
+      "count_spot_ids": 999,
+      "coordinate_spot_ids": 256,
+      "exact_id_intersection": 256,
+      "count_ids_without_selected_coordinates": 743,
+      "coordinate_ids_without_counts": 0,
+      "registration_conclusion": "exact source ID join and in-image coordinates only; visual biological registration unverified"
+    }
+  },
+  "representation_candidates": [
+    {
+      "id": "kaiko_tcga_vits16_release_0.0.1",
+      "status": "conditional_local_noncommercial_research_candidate_no_weight_acquired",
+      "repo_code_commit": "bfcde171e2003e862f9f821226788da9ee571a13",
+      "release_tag": "0.0.1",
+      "tag_commit": "abc4012060e43c956126bbc6ca28877f926b3d56",
+      "weight_url": "https://github.com/kaiko-ai/towards_large_pathology_fms/releases/download/0.0.1/vits16.pth",
+      "publisher_declared_weight_bytes": 86708934,
+      "publisher_weight_sha256": null,
+      "loader_url": "https://github.com/kaiko-ai/towards_large_pathology_fms/blob/bfcde171e2003e862f9f821226788da9ee571a13/hubconf.py",
+      "architecture": "timm vit_small_patch16_224, no classification head",
+      "expected_embedding_dim": 384,
+      "training_source_author_report": "TCGA 29k pathology WSIs with ImageNet initialization; arXiv:2404.15217v1",
+      "pretraining_overlap_with_stnet": "unverifiable_at_patient_slide_level; direct dataset names distinct",
+      "license_name": "Kaiko Non-Commercial Public License, Version 1, May 2024",
+      "license_url": "https://github.com/kaiko-ai/towards_large_pathology_fms/blob/bfcde171e2003e862f9f821226788da9ee571a13/LICENSE",
+      "license_conditions": ["noncommercial use", "no patent-related use", "attribution on sharing", "ShareAlike for shared adapted material", "indemnification", "terms may change without notice and continued use accepts changes"],
+      "required_local_dependency_missing": "timm",
+      "weight_downloaded": false
+    },
+    {
+      "id": "kaiko_tcga_vitb16_release_0.0.1",
+      "status": "conditional_stronger_architecture_same_license_no_weight_acquired",
+      "weight_url": "https://github.com/kaiko-ai/towards_large_pathology_fms/releases/download/0.0.1/vitb16.pth",
+      "publisher_declared_weight_bytes": 343240902,
+      "publisher_weight_sha256": null,
+      "architecture": "timm vit_base_patch16_224, no classification head",
+      "expected_embedding_dim": 768,
+      "actual_local_shape_and_gpu_memory": "not tested",
+      "weight_downloaded": false
+    },
+    {
+      "id": "owkin_phikon_v2",
+      "status": "not_default_until_nonprofit_entity_authority_and_result_terms_resolved",
+      "huggingface_revision": "2ae989a9c40cffaa27f0a6cb29cc94d1d6f9a5fd",
+      "publisher_declared_safetensors_bytes": 1213455560,
+      "license_url": "https://huggingface.co/owkin/phikon-v2/resolve/2ae989a9c40cffaa27f0a6cb29cc94d1d6f9a5fd/LICENSE.pdf",
+      "pretraining_overlap": "unverifiable",
+      "weight_downloaded": false
+    },
+    {
+      "id": "histai_hibou_b_or_prov_gigapath",
+      "status": "discovery_only; HF access requires interactive contact/terms, no gate accepted or weight obtained"
+    },
+    {
+      "id": "vinid_plip",
+      "status": "ungated_metadata_found_but_license_not_verified_not_selected"
+    }
+  ],
+  "smallest_feature_input_contract": {
+    "section": "BC23287_C1",
+    "outer_patient_id": "BC23287",
+    "spot_selection": "256 coordinate IDs with exact count-ID match; do not map or impute remaining 743 count IDs",
+    "image_crop": "RGB 224x224 around original X/Y float center with frozen rounding and bounds rule; retain float center and crop box",
+    "image_normalization": "Kaiko README: resize 224, center crop 224, float 0-1, normalize three channels with mean 0.5 and std 0.5",
+    "model": "Frozen Kaiko ViT-S/16 or ViT-B/16 after registered weight acquisition and dependency validation",
+    "expected_output": "256x384 or 256x768 float32 features plus ID/section/patient/provenance table",
+    "scientific_scope": "structural feature pipeline only until registration overlay and multi-patient grouped design pass; no N3 defect or coverage claim"
+  },
+  "remaining_gates": [
+    "Inspect visual image/spot overlay and quantitative grid residuals for each selected section; distinguish HEST pitch estimate from measured scanner metadata",
+    "Verify current Kaiko license applicability for actual research use and sharing obligations; no commercial advantage or patent intent may be assumed without project check",
+    "Register and verify any model weight bytes and SHA-256, local timm dependency, loader code hash and one-section GPU memory/feature-shape behavior",
+    "Deduplicate accession to source patient and block across ST-Net/HER2ST/HEST before defining scientific development roles",
+    "Freeze training-only predictor/panel/normalization, geometry fit, patient-held-out evaluation, query family and measurement cost before R0 outcomes"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "virtualst.context_recovery.v1",
+  "checked_at_utc": "2026-09-24T15:06:31.408429+00:00",
+  "trigger": "Post-compaction complete source recovery",
+  "base_commit": "b7c5e5df9abcc9415e3cbb0742b30f73bb57c141",
+  "working_tree_clean_at_entry": false,
+  "full_read_files": [
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "bytes": 32877,
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 27875,
+      "sha256": "28bd5be87a9672ec106563c54935ecb7b2393f24be87ebc792f6bba373aaa210"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 16677,
+      "sha256": "e6da7ce17b17a0ca29fceb07cfb9ee68c77fcc56a34c21fe2523bf00304eaad8"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 8443,
+      "sha256": "77bd5c3686c25fcd61fc7db180366a89ebb817453c01135c01b56230654091c6"
+    }
+  ],
+  "reconciliation": "Complete prompt and PLAN reread in bounded segments, STATE and D038-D040 reviewed. B12 closed with no comparative gain; R0 descriptive defect protocol is being designed. One publisher-verified STNet probe is local. Kaiko local encoder pilot is registered, not executed. Historical lower PLAN/STATE next-B12 paragraphs will be relabeled during integration.",
+  "next_action": "Acquire registered local timm wheel and Kaiko weights, then run measured frozen feature pilot; no server need established."
+}

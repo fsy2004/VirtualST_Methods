@@ -1,0 +1,878 @@
+{
+  "started_at_utc": "2026-09-24T15:24:56.752710+00:00",
+  "config_sha256": "71bc385cb1fdccc2cf9d63a25f330ba02a1a1ab953ebb85b69c84852f5794374",
+  "script_sha256": "0bef78cdc56cfd6eb6a57dec950635ce2808fc4346dedc0be54b73ad9241364a",
+  "catalog_sha256": "e495009f14825259f519ca8ed41b0b54e1086051e8a85594905159a68888a7f1",
+  "status": "failed_preserved",
+  "files": [
+    {
+      "section": "BC23287_C1",
+      "source_patient_label": "BC23287",
+      "filename": "BC23287_C1_stdata.tsv.gz",
+      "destination": "data/STNet/mendeley_v5/BC23287_C1_stdata.tsv.gz",
+      "bytes": 1190431,
+      "sha256": "623ed59048052295cff3e6f64934dc3390598163e3d2a9d4b26f2e3146b0afa4",
+      "reused": true,
+      "status": "publisher_verified"
+    },
+    {
+      "section": "BC23287_D1",
+      "source_patient_label": "BC23287",
+      "filename": "BC23287_D1_stdata.tsv.gz",
+      "destination": "data/STNet/mendeley_v5/BC23287_D1_stdata.tsv.gz",
+      "bytes": 1327758,
+      "sha256": "8ce7385214139220efe5efc4a3e902e1103ddb69ece34add21003a9ae8000df4",
+      "reused": false,
+      "status": "publisher_verified"
+    },
+    {
+      "section": "BC23450_D2",
+      "source_patient_label": "BC23450",
+      "filename": "BC23450_D2_stdata.tsv.gz",
+      "destination": "data/STNet/mendeley_v5/BC23450_D2_stdata.tsv.gz",
+      "bytes": 2969908,
+      "sha256": "e4ec515020c352a8cb11c14729b1d025a7cb19e045ae8b4c697003b19ec97354",
+      "reused": false,
+      "status": "publisher_verified"
+    },
+    {
+      "section": "BC23287_C1",
+      "source_patient_label": "BC23287",
+      "filename": "HE_BT23287_C1.jpg",
+      "destination": "data/STNet/mendeley_v5/HE_BT23287_C1.jpg",
+      "bytes": 4243483,
+      "sha256": "4736611b96becbeee4e426f701c47355f7612651393d45f4fa5572e9bb624e5e",
+      "reused": true,
+      "status": "publisher_verified"
+    },
+    {
+      "section": "BC23287_C2",
+      "source_patient_label": "BC23287",
+      "filename": "HE_BT23287_C2.jpg",
+      "destination": "data/STNet/mendeley_v5/HE_BT23287_C2.jpg",
+      "bytes": 4768432,
+      "sha256": "7dd37a72edab69a5d39327fd39926a3d9067951a0e0cd6a60beb17033e738a6b",
+      "reused": false,
+      "status": "publisher_verified"
+    },
+    {
+      "section": "BC23287_C1",
+      "source_patient_label": "BC23287",
+      "filename": "spots_BT23287_C1.csv.gz",
+      "destination": "data/STNet/mendeley_v5/spots_BT23287_C1.csv.gz",
+      "bytes": 2984,
+      "sha256": "740b996843ae5d38dab7da6d8ffd2d01453e411f36166b7e7e129132b1ea6b3c",
+      "reused": true,
+      "status": "publisher_verified"
+    },
+    {
+      "section": "BC23287_C2",
+      "source_patient_label": "BC23287",
+      "filename": "spots_BT23287_C2.csv.gz",
+      "destination": "data/STNet/mendeley_v5/spots_BT23287_C2.csv.gz",
+      "bytes": 3860,
+      "sha256": "ed020be1dc991d630ae6de7da89ca7e84843518754ffa07731480a60a43834f3",
+      "reused": false,
+      "status": "publisher_verified"
+    },
+    {
+      "section": "BC23287_D1",
+      "source_patient_label": "BC23287",
+      "filename": "spots_BT23287_D1.csv.gz",
+      "destination": "data/STNet/mendeley_v5/spots_BT23287_D1.csv.gz",
+      "bytes": 4114,
+      "sha256": "bb4661524cfafcd7ec57cc396e7094bee1d54e38a3f1c94f6ec493cc45de9853",
+      "reused": false,
+      "status": "publisher_verified"
+    }
+  ],
+  "failures": [
+    {
+      "filename": "BC23287_C2_stdata.tsv.gz",
+      "error": "RemoteDisconnected: Remote end closed connection without response"
+    },
+    {
+      "filename": "HE_BT23287_D1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23450_E1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23450_E1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23450_E2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23450_E2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23450_E2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23901_C2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23901_C2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23901_C2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23901_D1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23901_D1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23901_D1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23944_D2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23944_D2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23944_D2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23944_E1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23944_E1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23944_E1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23944_E2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23944_E2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23944_E2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC24220_D2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BC24220_D2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BC24220_D2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC24220_E1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BC24220_E1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BC24220_E1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC24220_E2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BC24220_E2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BC24220_E2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23567_D2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23567_D2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23567_D2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23567_E1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23567_E1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23567_E1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23567_E2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23567_E2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23567_E2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23810_D2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23810_D2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23810_D2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23810_E1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23810_E1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23810_E1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23810_E2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23810_E2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23810_E2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23903_C1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23903_C1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23903_C1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23903_C2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23903_C2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23903_C2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23903_D1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23903_D1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23903_D1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC24044_D2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT24044_D2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT24044_D2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC24044_E1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT24044_E1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT24044_E1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC24044_E2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT24044_E2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT24044_E2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC24105_C1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BC24105_C1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BC24105_C1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC24105_C2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BC24105_C2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BC24105_C2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC24105_D1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BC24105_D1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BC24105_D1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23268_C1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23268_C1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23268_C1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23268_C2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23268_C2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23268_C2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23268_D1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23268_D1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23268_D1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23269_C1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23269_C1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23269_C1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23269_C2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23269_C2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23269_C2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23269_D1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23269_D1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23269_D1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23272_D2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23272_D2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23272_D2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23272_E1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23272_E1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23272_E1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23272_E2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23272_E2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23272_E2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC24223_D2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT24223_D2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT24223_D2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC24223_E1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT24223_E1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT24223_E1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC24223_E2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT24223_E2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT24223_E2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23270_D2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BC23270_D2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BC23270_D2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23270_E1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BC23270_E1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BC23270_E1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23270_E2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BC23270_E2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BC23270_E2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23277_D2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23277_D2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23277_D2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23277_E1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23277_E1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23277_E1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23277_E2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23277_E2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23277_E2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23506_C1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23506_C1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23506_C1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23506_C2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23506_C2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23506_C2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23506_D1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23506_D1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23506_D1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23508_D2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23508_D2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23508_D2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23508_E1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23508_E1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23508_E1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23508_E2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23508_E2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23508_E2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23895_C1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23895_C1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23895_C1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23895_C2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23895_C2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23895_C2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23895_D1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23895_D1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23895_D1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23209_C1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BC23209_C1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BC23209_C1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23209_C2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BC23209_C2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BC23209_C2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23209_D1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BC23209_D1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BC23209_D1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23288_D2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23288_D2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23288_D2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23288_E1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23288_E1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23288_E1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23288_E2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23288_E2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23288_E2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23377_C1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23377_C1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23377_C1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23377_C2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23377_C2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23377_C2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23377_D1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23377_D1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23377_D1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23803_D2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BC23803_D2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BC23803_D2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23803_E1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BC23803_E1.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BC23803_E1.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23803_E2_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BC23803_E2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BC23803_E2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "spots_BT23450_D2.csv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "BC23450_E1_stdata.tsv.gz",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    },
+    {
+      "filename": "HE_BT23450_D2.jpg",
+      "error": "TimeoutError: Acquisition stopped or wall ceiling reached"
+    }
+  ],
+  "network_bytes": 11171224,
+  "wall_seconds": 37.85900000000038,
+  "finished_at_utc": "2026-09-24T15:25:34.619334+00:00"
+}

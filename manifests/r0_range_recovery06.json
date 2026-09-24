@@ -1,0 +1,24 @@
+{
+  "date_utc": "2026-09-24T16:01:14.048543+00:00",
+  "files": [
+    {
+      "source_patient_label": "BC23803",
+      "section": "BC23803_E2",
+      "role": "histology_image",
+      "filename": "HE_BC23803_E2.jpg",
+      "bytes": 46958121,
+      "sha256": "ed2f412d0de016f5db8013d334825c2dfec34429b4d25b5b21a062fb7019700b",
+      "url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/fb94b8d4-1fd9-4e9a-a574-81092449fdd3/file_downloaded",
+      "destination": "data/STNet/mendeley_v5/HE_BC23803_E2.jpg"
+    }
+  ],
+  "chunk_bytes": 1048576,
+  "maximum_parallel_chunks": 2,
+  "maximum_attempts_per_chunk": 2,
+  "maximum_wall_seconds": 150,
+  "maximum_response_body_bytes": 41943040,
+  "source_evidence": "FreshRangeprobe returned206with exactContent-RangeandAccept-Rangesbytes forregisteredsource",
+  "scope": "Within original1GiBcohort network ceiling and remaining~243s acquisitionwall allowance (parallelcurl overlapsrecovery03); wholefilehashstillrequired; noserver",
+  "reason": "Reuse hash-bound completedbyte ranges; recover only19missingranges after transient endpoint returned200JSON rather than206. Fresh repeated range subsequentlyreturnedbinary; no stableaccessbarrier established. No hash/size conditionrelaxed.",
+  "previous_verified_chunks": "experiments/R0_STNET/acquisition_ranges05.json"
+}

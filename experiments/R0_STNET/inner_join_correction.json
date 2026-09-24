@@ -1,0 +1,17 @@
+{
+  "date_utc": "2026-09-24T15:53:10.797796+00:00",
+  "finding": "The sourcecoordinate andcountIDsets partially differ; the canonical HEST reader uses their exactintersection. Initial adapter/QC erroneouslyrequiredallcoordinates havecountrows.",
+  "example": {
+    "section": "BC23450_D2",
+    "coord_rows": 318,
+    "count_rows": 1000,
+    "genes": 19391,
+    "unmatched_coordinate_ids": [
+      "18x18",
+      "24x22"
+    ]
+  },
+  "action": "Preserve initialsource/failedinventory; implement exactinnerjoin with bothdirectionsofexclusion andnoimputation. No RNAoutcomeswerefittedorcompared.",
+  "remaining_structural_wall_seconds": 585,
+  "new_output": "experiments/R0_STNET/structural_inventory_v2.json"
+}

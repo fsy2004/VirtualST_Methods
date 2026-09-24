@@ -1,0 +1,13 @@
+{
+  "registered_at_utc": "2026-09-24T15:35:08.597681+00:00",
+  "purpose": "RNA-blind input availability and coarse image-coordinate review for R0 before fitting",
+  "catalog": "manifests/public_data_b11.json",
+  "maximum_decode_pixels_per_image": 100000000,
+  "maximum_wall_seconds": 600,
+  "maximum_panel_and_header_output_bytes": 268435456,
+  "selected_inputs": "All68registeredsections; missingfilesexplicitlyunavailable",
+  "outputs": "data/derived/R0_structural_qc and experiments/R0_STNET/structural_inventory.json",
+  "large_image_handling": "ParseJPEGframeheader withoutdecode; recordresourcegate if >100Mpixels. Do notdisablePILprotection or silentlyrescaleinput.",
+  "scientific_boundary": "Headerintersection/IDequality and imagecrops only; no RNAoutcomeanalysis or modelfits",
+  "server": false
+}

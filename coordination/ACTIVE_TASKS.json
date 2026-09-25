@@ -14,7 +14,24 @@
       "review integration"
     ]
   },
-  "active": [],
+  "active": [
+    {
+      "agent": "/root/c15_input_interface",
+      "model": "gpt-6-sol",
+      "effort": "ultra",
+      "scope_card": "coordination/hub/C15_REAL_EXECUTION_CARD_v001.md",
+      "status": "adapter_relation_source_construction_no_invocations",
+      "dispatch_accepted": true
+    },
+    {
+      "agent": "/root/c15_headroom_review",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "scope": "C15_REAL_CONTRACT_REVIEW and own recovery",
+      "status": "contract_precision_accepted_final_source_pending",
+      "dispatch_accepted": true
+    }
+  ],
   "frozen": [
     {
       "id": "01a0d6d3-336f-73f0-a5ac-e74e7b11c480",
@@ -181,11 +198,26 @@
       "phase": "no_further_edits_or_runs",
       "dispatch_accepted": true,
       "status": "complete_frozen_CLOSED_NO_ADVANCEMENT"
+    },
+    {
+      "agent": "/root/c15_headroom_review",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "status": "complete_frozen",
+      "scope": "C15_HEADROOM_MATH md/json and recovery"
+    },
+    {
+      "agent": "/root/c15_creative_design",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "scope": "C15_RECONSTRUCTION md/json and recovery",
+      "status": "complete_frozen_section9_selected",
+      "sha256": "943b86db074fe2a6572bc611026203897fe40742a0b791ba4edf5175e4dca8dc"
     }
   ],
   "sidebar_section": "24e5a793-f3cd-4b58-813a-5197171c5776",
   "previous_hub": {
-    "id": "01a0da41-220a-7573-ba50-bd6538049068",
+    "id": "01a0d6d2-d079-7a30-8388-e521aca6e7c4",
     "model": "gpt-6-astra",
     "effort": "ultra",
     "owns": [

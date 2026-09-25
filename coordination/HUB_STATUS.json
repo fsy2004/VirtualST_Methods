@@ -1,17 +1,17 @@
 {
   "schema": "virtualst.hub_status.v2",
-  "updated_utc": "2026-09-26T04:24:17.8545879+08:00",
+  "updated_utc": "2026-09-25T21:01:57.5216508+00:00",
   "hub_task": "01a0da41-220a-7573-ba50-bd6538049068",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
   "phase": "fresh_principal_N3_method_reconstruction",
-  "plan_version": "4.20",
-  "plan_sha256": "37b81e0f063deddb143d9cd8fd891850230c0537481850b6388478f2f6ca50df",
+  "plan_version": "4.22",
+  "plan_sha256": "d7016aa43445dd22faddc7215d5b99a6205bcfb3443cf635a9e05782b8ef657e",
   "historical_status_snapshot": {
     "git_commit": "3c6f8adec61122e569994939390a27bf9e940b34",
     "path": "coordination/HUB_STATUS.json"
   },
   "authoritative_owners": "coordination/ACTIVE_TASKS.json",
-  "latest_recovery": "manifests/context_recovery_hub_v015.json",
+  "latest_recovery": "manifests/context_recovery_hub_v017.json",
   "innovation_priority": "D061: N3 target optimization effect beyond strong actual methods at matched information/risk/cost; borrowed methods/theory allowed, no component-novelty veto",
   "latest_user_amendment": "coordination/hub/USER_BOLDER_DISCOVERY_20260925.json",
   "last_verified_sync": {
@@ -101,8 +101,11 @@
     "final_report": "workstreams/validation_design/C12_IMPLEMENTATION_RESULT_v001.md",
     "implementation_scope": "complete_frozen"
   },
-  "pending_agents_or_runs": [],
-  "next_action": "Finish frozen closeout then fresh bold N3 method reconstruction",
+  "pending_agents_or_runs": [
+    "/root/c15_input_interface",
+    "/root/c15_headroom_review"
+  ],
+  "next_action": "Accept exact C15R1 adapter/method/config/wrapper, execute charged literals then one realfold0 descriptive comparison.",
   "c13": {
     "agent": "/root/c13_operational_revision",
     "model": "gpt-6-astra",
@@ -185,5 +188,17 @@
     "closeout": "coordination/hub/C14_C7_HUB_CLOSEOUT_v001.md"
   },
   "previous_hub_task": "01a0d6d2-d079-7a30-8388-e521aca6e7c4",
-  "principal_transfer": "coordination/hub/N3_PRINCIPAL_TRANSFER_v001.json"
+  "principal_transfer": "coordination/hub/N3_PRINCIPAL_TRANSFER_v001.json",
+  "c15": {
+    "status": "R1_source_construction_contractaccepted_noinvocation",
+    "headroom_card": "coordination/hub/C15_HEADROOM_CARD_v001.md",
+    "headroom_run_released": false,
+    "learned_run_released": false,
+    "science_cpu_before": 45.227795,
+    "science_wall_before": 159.8796805,
+    "headroom_result": "coordination/hub/C15_H1_HUB_RESULT_v001.json",
+    "global_recorded_cpu": 45.36842,
+    "global_recorded_wall": 161.4858857,
+    "real_card": "coordination/hub/C15_REAL_EXECUTION_CARD_v001.md"
+  }
 }

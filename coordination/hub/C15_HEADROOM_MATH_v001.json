@@ -1,0 +1,63 @@
+{
+  "schema": "virtualst.c15.headroom-math.v001",
+  "owner": "/root/c15_headroom_review",
+  "status": "ACCEPTED_PROSPECTIVE_NUMERICAL_DIAGNOSTIC",
+  "reviewed_source_sha256_initial": "be8bb166132039999b73531b2ba5c991aec8b1d448a481b4d915e92cc168f1ad",
+  "reviewed_wrapper_sha256": "0baf107c5f5c76e906f02761984445f293b8c25bcbf1dd07a7331a55b35f1558",
+  "mathematical_blocker": false,
+  "pre_release_clarifications": [
+    "Nominal numerical LP plus assumption-conditional envelope; no rigorous exact-law optimality claim",
+    "Population risk and utility average over calibration randomness, not every observed calibration set",
+    "Uupper-1 is maximum reference population utility for a possible +1 gain",
+    "Save promised structural slack or remove promise"
+  ],
+  "static_checks": {
+    "objective_and_risk_scaling": "correct",
+    "dual_sign": "correct: -ineqlin.marginals[0]",
+    "dual_construction": "correct: max_a(u-lambda*r)",
+    "gamma_keys": "correct: minus8, center0, plus8",
+    "mixture": "matches fixed_fields",
+    "library": "same lexical 28 plus EMPTY; excludes support3; Q6 no bonus",
+    "utility": "sum of distinct singleton probabilities",
+    "optimistic_envelope": "correct conditional directions and cardinality allowance"
+  },
+  "primal": {
+    "variables": 116,
+    "context_count": 4,
+    "action_count": 29,
+    "context_weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "alpha": 0.05,
+    "objective": "sum_c,a pi_ca*u_ca/4",
+    "constraints": [
+      "pi_ca>=0",
+      "sum_a pi_ca=1 for each context",
+      "sum_c,a pi_ca*r_ca/4<=.05",
+      "actions have support union cost<=2"
+    ]
+  },
+  "dual": {
+    "lambda": "nonnegative",
+    "intercepts": "t_c=max_a(u_ca-lambda*r_ca)",
+    "upper": "alpha*lambda+sum_c t_c/4",
+    "validation": "independently reconstruct coefficients, primal residuals and all dual inequalities; outward arithmetic required for rigorous bound"
+  },
+  "marginal_calibration_included": true,
+  "conditional_calibration_cap_claim": false,
+  "finite_64_patient_gate_impossible_claim": false,
+  "fitted_control_oracle_substitution_allowed": false,
+  "rigorous_probability_enclosures_available": false,
+  "numeric_analysis_performed": false,
+  "science_reopened": false,
+  "report": "coordination/hub/C15_HEADROOM_MATH_v001.md",
+  "report_sha256": "a40856c4072a0bfb7839a10e62a6941e89c205726be5d81356ea852dfcd89169",
+  "recovery": "manifests/context_recovery_c15_headroom_v001.json",
+  "next": "Root may hash-freeze the reviewed final source and invoke its prospective one-run diagnostic. No fitted efficacy or N3 pass follows.",
+  "reviewed_source_sha256_final": "e665b7309e51449a85565264e42e899ad6986068dbac69f12255bc8a703db218",
+  "reviewed_card_sha256_final": "1184885ec3a8187a9b9d1dbd204f976d8c36d62b921d17dd0079c1daa65c4c06",
+  "pre_release_clarifications_resolved": true
+}

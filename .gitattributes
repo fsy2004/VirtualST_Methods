@@ -139,3 +139,12 @@ experiments/C14_ERROR_LAW_TILT/** whitespace=blank-at-eol,blank-at-eof,space-bef
 src/c14_c7_learned_comparison.py -text
 tests/test_c14_c7_adapter.py -text
 experiments/C14_C7_LEARNED/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# C15 exact executed sources, native-field adapters and immutable run logs.
+src/c15_population_headroom.py -text
+src/c15_nativefield_adapter.py -text
+src/c15_nativefield_relation.py -text
+tests/test_c15_nativefield_adapter.py -text
+tests/test_c15_nativefield_relation.py -text
+experiments/C15_HEADROOM/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+experiments/C15_REAL_NATIVE/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

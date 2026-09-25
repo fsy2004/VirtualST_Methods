@@ -2,14 +2,14 @@
 
 Research toward a substantive histology-to-spatial-expression improvement. N3 seeks useful regional molecular contrasts, gradients and heterogeneity reports on new patients under explicit information, patient-risk and physical-cost constraints. Nature Methods is a design standard, not an achieved rating.
 
-PLAN4.18 is active. C13's completed-report search entered a valid small-scale five-arm comparison but produced no gain; its mandatory larger-scale entry exhausted shared preparation before comparison. Both attempts and independent native replays are preserved. C14 now implements a report-targeted common-field learner with explicit native and direct-report controls. Its deterministic source and six fixture groups are accepted; a source-bound nine-estimator learned-action comparison is being implemented under a fixed card, and real-patient inputs remain unresolved. No initial effect, learned-model superiority or real-patient S5 result exists. Borrowed mathematics is welcome; a paradigm name or program test does not establish benefit.
+PLAN4.22 is active. C14-C7 completed all nine learned arms and independent replay, failed useful-effect/applicability gates, and is closed. C15 has frozen one32-coefficient native-field relation screen on realR0fold0, with molecular magnitudes, gradients, within-regionheterogeneity, fullnative ridge and directfunctional controls; sourceimplementation is underway. A separate prospective saved-probability LP checks remaining population utility headroom in the unchanged narrow C7 task; it supplies no efficacy result. Existing R0 native fields support limited within-fold real comparisons, but independent common-predictor calibration/evaluation roles remain unresolved. No initial effect or real-patient S5 pass exists. Borrowed mathematics is welcome; a paradigm name or program test does not establish benefit.
 
 ## Current entry points
 
 - USER_RESEARCH_PROMPT.md: full mandate; AGENTS.md: recovery and evidence rules.
 - PLAN.md / STATE.md / HANDOFF_N3.md: current route, exact work and ownership.
-- DECISIONS.md: D061 effect criterion, D064-D067 basic-gate priority/persistence/bolder discovery, D068-D077 negative results and current reconstruction.
-- coordination/hub/C14_A1_HUB_ACCEPTANCE_v001.md: accepted deterministic source; C14_C7_IMPLEMENTATION_PROMPT.md: current source and staged execution. Frozen method in workstreams/method_innovation/.
+- DECISIONS.md: D061 effect criterion, D064-D067 basic-gate priority/persistence/bolder discovery, D068-D082 negative results, exclusive transfer and current reconstruction.
+- coordination/hub/C14_C7_HUB_CLOSEOUT_v001.md/json: closed nine-arm failure; C15_HEADROOM_CARD_v001.md: new finite diagnostic. C15 method and input-interface work is in workstreams/.
 - workstreams/validation_design/C13_IMPLEMENTATION_RESULT_v001.md and experiments/C13_REPORT_PLANNING/: closed implementation, exact attempts and limitations.
 - coordination/HUB_STATUS.json: actual task progress and sync status.
 - archive/20260925_plan_history/INDEX.json: superseded plan/core snapshots, preserved with hashes.

@@ -115,3 +115,9 @@ archive/20260925_plan_history/** -text whitespace=blank-at-eol,blank-at-eof,spac
 src/c11_report_paths.py -text
 
 tests/test_c11_report_paths.py -text
+
+# Preserve frozen C12 computational sources byte for byte.
+src/c12_report_planner.py -text
+src/run_c12_report_planner.py -text
+tests/test_c12_report_planner.py -text
+experiments/C12_REPORT_PLANNING/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

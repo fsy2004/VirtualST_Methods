@@ -1,0 +1,73 @@
+{
+  "byte_snapshots": {
+    "coordination/hub/C12_PREFLIGHT_CLARIFICATION_v001.md": {
+      "bytes": 5001,
+      "path": "experiments/C12_REPORT_PLANNING/source_snapshot_v001/coordination__hub__C12_PREFLIGHT_CLARIFICATION_v001.md",
+      "sha256": "2993093f3407533b73fe4eb7490982b05f2ea715e089060fe486ecbe9e09609d"
+    },
+    "experiments/C12_REPORT_PLANNING/config_v001.json": {
+      "bytes": 5374,
+      "path": "experiments/C12_REPORT_PLANNING/source_snapshot_v001/experiments__C12_REPORT_PLANNING__config_v001.json",
+      "sha256": "53c42e43914e48e83a42b4913d8f3f2d2018bc245d95c1637b4fb391575e79f1"
+    },
+    "src/c12_report_planner.py": {
+      "bytes": 46783,
+      "path": "experiments/C12_REPORT_PLANNING/source_snapshot_v001/src__c12_report_planner.py",
+      "sha256": "a99d20b1603c1a9eed0d40d2695e2d58ea198c21ffb0b961ab59c179b34d0c73"
+    },
+    "src/run_c12_report_planner.py": {
+      "bytes": 32553,
+      "path": "experiments/C12_REPORT_PLANNING/source_snapshot_v001/src__run_c12_report_planner.py",
+      "sha256": "4ea7adf69daa82186c68eaadf3b57c50feda85f3d74ae294293c8edac07ec269"
+    },
+    "tests/test_c12_report_planner.py": {
+      "bytes": 10369,
+      "path": "experiments/C12_REPORT_PLANNING/source_snapshot_v001/tests__test_c12_report_planner.py",
+      "sha256": "fa4b39ab3222d67d29211a10b0bb05a4cb704c7a238363a977e46c71888bd152"
+    },
+    "workstreams/method_innovation/C12_REPORT_PLANNING_ALTERNATIVE_v001.md": {
+      "bytes": 36032,
+      "path": "experiments/C12_REPORT_PLANNING/source_snapshot_v001/workstreams__method_innovation__C12_REPORT_PLANNING_ALTERNATIVE_v001.md",
+      "sha256": "57bc7a4bac1b9ae2b519021c33c52109b526b8b8620e3eafff0e90e5567737cf"
+    }
+  },
+  "clarification": {
+    "bytes": 5001,
+    "path": "coordination/hub/C12_PREFLIGHT_CLARIFICATION_v001.md",
+    "sha256": "2993093f3407533b73fe4eb7490982b05f2ea715e089060fe486ecbe9e09609d"
+  },
+  "method": {
+    "bytes": 36032,
+    "path": "workstreams/method_innovation/C12_REPORT_PLANNING_ALTERNATIVE_v001.md",
+    "sha256": "57bc7a4bac1b9ae2b519021c33c52109b526b8b8620e3eafff0e90e5567737cf"
+  },
+  "preflight": {
+    "bytes": 95221,
+    "path": "experiments/C12_REPORT_PLANNING/preflight_v001.json",
+    "sha256": "843236dd1fbba720ce30ff2850ce0a96d1a552e909ced8c5bb29fdb2206794b3"
+  },
+  "schema": "C12-P1/source-freeze-v001",
+  "science_status_at_freeze": "unopened",
+  "sources": {
+    "experiments/C12_REPORT_PLANNING/config_v001.json": {
+      "bytes": 5374,
+      "path": "experiments/C12_REPORT_PLANNING/config_v001.json",
+      "sha256": "53c42e43914e48e83a42b4913d8f3f2d2018bc245d95c1637b4fb391575e79f1"
+    },
+    "src/c12_report_planner.py": {
+      "bytes": 46783,
+      "path": "src/c12_report_planner.py",
+      "sha256": "a99d20b1603c1a9eed0d40d2695e2d58ea198c21ffb0b961ab59c179b34d0c73"
+    },
+    "src/run_c12_report_planner.py": {
+      "bytes": 32553,
+      "path": "src/run_c12_report_planner.py",
+      "sha256": "4ea7adf69daa82186c68eaadf3b57c50feda85f3d74ae294293c8edac07ec269"
+    },
+    "tests/test_c12_report_planner.py": {
+      "bytes": 10369,
+      "path": "tests/test_c12_report_planner.py",
+      "sha256": "fa4b39ab3222d67d29211a10b0bb05a4cb704c7a238363a977e46c71888bd152"
+    }
+  }
+}

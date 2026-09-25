@@ -102,3 +102,51 @@ def exact_signflip(differences):
     return dict(numerator=exceed,denominator=256,
                 pass_bonferroni_3=(exceed*60<=256),
                 mean=str(observed/8),minimum=str(min(values)),maximum=str(max(values)))
+
+def replay_context(result_path, root):
+    """Audit saved C12 outputs only; no generator or tested solver is imported."""
+    import hashlib
+    import json
+    from pathlib import Path
+    root=Path(root)
+    result_path=Path(result_path)
+    record=json.loads(result_path.read_text(encoding='utf-8'))
+    native_path=root/record['native_file']['path']
+    assert hashlib.sha256(native_path.read_bytes()).hexdigest()==record['native_file']['sha256']
+    with np.load(native_path,allow_pickle=False) as native:
+        y=native['y'].copy()
+        masses=native['mass_num'].copy()
+        denominator=int(native['denominator'])
+        assert np.all(native['areas']==1)
+    assert hashlib.sha256(y.tobytes(order='C')).hexdigest()==record['native_y_sha256_c_order']
+    assert list(map(int,masses))==record['mass_num']
+    assert denominator==record['mass_denominator']
+    checks=[]
+    def check(label,proposal):
+        selected=[{'bounds':item['bounds_half_open'],'kind':item['kind']}
+                  for item in proposal['selected']]
+        eps=Fraction(*proposal['epsilon_num_den'])
+        audit=replay_report(y,masses,denominator,record['m'],selected,eps)
+        pairs={'utility_num':'expected_correct_questions_num',
+               'risk_num':'joint_failure_mass_num','cost':'cost_native_supports',
+               'fail_mask':'joint_failure_mask','question_count':'distinct_question_count',
+               'nonleaf_utility_num':'expected_nonleaf_num',
+               'expected_false_num':'expected_false_questions_num'}
+        for ours,theirs in pairs.items():
+            assert audit[ours]==proposal[theirs], (label,ours,audit[ours],proposal[theirs])
+        assert audit['utility_num_by_kind']=={'C':proposal['expected_C_num'],'H':proposal['expected_H_num']}
+        supplied=sorted({int(slot) for item in proposal['selected'] for slot in item['native_supports']})
+        assert supplied==audit['support_ids']
+        checks.append({'report':label,'utility_num':audit['utility_num'],
+                       'risk_num':audit['risk_num'],'cost':audit['cost'],
+                       'denominator':denominator,'passed':True})
+    for arm,result in record['arms'].items():
+        for epsilon,proposal in result['proposals'].items():
+            check(arm+'/'+epsilon,proposal)
+    reference=record.get('reference')
+    if reference and reference.get('available'):
+        check('reference/1/20',reference['incumbent'])
+    return {'context_key':record['context_key'],'result_sha256':hashlib.sha256(result_path.read_bytes()).hexdigest(),
+            'native_sha256':record['native_file']['sha256'],'native_integrity_passed':True,
+            'common_exhausted':record['common']['common_exhausted'],
+            'reports':checks,'claim':'Saved native truth/cost/risk replay only; no performance or optimality inference.'}

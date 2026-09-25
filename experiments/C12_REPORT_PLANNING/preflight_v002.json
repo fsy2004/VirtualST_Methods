@@ -1,0 +1,3172 @@
+{
+  "files": {
+    "experiments/C12_REPORT_PLANNING/config_v002.json": {
+      "bytes": 6338,
+      "path": "experiments/C12_REPORT_PLANNING/config_v002.json",
+      "sha256": "97fda52184ebbd3f93e013cfff2d19c226d4c4426c67ac607c24bc3a747c5b9f"
+    },
+    "src/c12_report_planner.py": {
+      "bytes": 47231,
+      "path": "src/c12_report_planner.py",
+      "sha256": "b7a68f6ffa61d14776b5944273ecbe9ac98bf2386328b4021a03971072e41bd4"
+    },
+    "src/run_c12_report_planner.py": {
+      "bytes": 36691,
+      "path": "src/run_c12_report_planner.py",
+      "sha256": "ec9073755d5ef1364b40e4996d1f812167008266c269f34f7a9aa65f8486a9c5"
+    },
+    "tests/test_c12_report_planner.py": {
+      "bytes": 10624,
+      "path": "tests/test_c12_report_planner.py",
+      "sha256": "2cd65ae67b022d76502f738992d468a8b6bd78e0f62cd419fc24231e82b2b347"
+    }
+  },
+  "preflight_loop_cpu_s": 0.015625,
+  "preflight_loop_wall_s": 0.04195389999949839,
+  "process_cpu_s": 0.078125,
+  "process_peak_resident_bytes": 77766656,
+  "process_wall_s": 1.8033671000011964,
+  "runtime": {
+    "numpy": "2.4.6",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+    "scipy": "1.16.3"
+  },
+  "schema": "C12-P1/preflight-v002",
+  "science_contexts_constructed": 0,
+  "scope": "literal-four-pair-only",
+  "timing_repetitions": [
+    {
+      "arms": {
+        "greedy": {
+          "cache_hits": 0,
+          "complete": true,
+          "diagnostics": {},
+          "mass_cache": {
+            "after_solve_entries": 4,
+            "after_solve_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+            "common_baseline_entries": 4,
+            "reset_wall_s": 0.0,
+            "source": "shared-common"
+          },
+          "peak_process_resident_bytes": 77766656,
+          "proposals": {
+            "1/10": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                10
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/20": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                20
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/5": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                5
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/50": {
+              "completely_correct_mass_num": 100,
+              "cost_native_supports": 0,
+              "distinct_question_count": 0,
+              "epsilon_num_den": [
+                1,
+                50
+              ],
+              "expected_C_num": 0,
+              "expected_H_num": 0,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 0,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 0,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 0,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 0,
+              "report_code": 0,
+              "selected": []
+            }
+          },
+          "states": 0,
+          "status": "complete-heuristic",
+          "timing": {
+            "common_charged_wall_s": 0.0052060000016354024,
+            "overrun_s": 0.0,
+            "post_return_guard_wall_s": 0.0001441999920643866,
+            "solver_specific_wall_s": 0.0,
+            "total_report_layer_charged_wall_s": 0.0052060000016354024
+          },
+          "transitions": 693,
+          "upper_bounds_num": {}
+        },
+        "mask_dp": {
+          "cache_hits": 2,
+          "complete": true,
+          "diagnostics": {},
+          "mass_cache": {
+            "after_reset_entries": 4,
+            "after_reset_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+            "after_solve_entries": 4,
+            "after_solve_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+            "before_reset_entries": 4,
+            "common_baseline_entries": 4,
+            "reset_wall_s": 1.7999991541728377e-06,
+            "source": "common-baseline"
+          },
+          "peak_process_resident_bytes": 77766656,
+          "proposals": {
+            "1/10": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                10
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/20": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                20
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/5": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                5
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/50": {
+              "completely_correct_mass_num": 100,
+              "cost_native_supports": 0,
+              "distinct_question_count": 0,
+              "epsilon_num_den": [
+                1,
+                50
+              ],
+              "expected_C_num": 0,
+              "expected_H_num": 0,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 0,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 0,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 0,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 0,
+              "report_code": 0,
+              "selected": []
+            }
+          },
+          "states": 15,
+          "status": "optimal",
+          "timing": {
+            "common_charged_wall_s": 0.0052060000016354024,
+            "overrun_s": 0.0,
+            "post_return_guard_wall_s": 0.00019559999054763466,
+            "solver_specific_wall_s": 0.0007108999998308718,
+            "total_report_layer_charged_wall_s": 0.005916900001466274
+          },
+          "transitions": 17,
+          "upper_bounds_num": {
+            "1/10": 388,
+            "1/20": 388,
+            "1/5": 388,
+            "1/50": 0
+          }
+        },
+        "milp": {
+          "cache_hits": 0,
+          "complete": true,
+          "diagnostics": {
+            "model_build_s": 0.0008264999923994765,
+            "model_columns": 20,
+            "model_nonzeros": 80,
+            "model_rows": 24,
+            "solves": [
+              {
+                "epsilon": "1/50",
+                "highs_run_s": 0.0007491111755371094,
+                "mip_dual_bound": 0.0,
+                "mip_dual_bound_nonfinite": null,
+                "mip_gap": 0.0,
+                "mip_gap_nonfinite": null,
+                "mip_node_count": 0,
+                "model_status": "HighsModelStatus.kOptimal",
+                "primal_feasible": true,
+                "run_status": "HighsStatus.kOk",
+                "wall_s": 0.000832799996715039
+              },
+              {
+                "epsilon": "1/20",
+                "highs_run_s": 0.0012664794921875,
+                "mip_dual_bound": -388.0,
+                "mip_dual_bound_nonfinite": null,
+                "mip_gap": 0.0,
+                "mip_gap_nonfinite": null,
+                "mip_node_count": 0,
+                "model_status": "HighsModelStatus.kOptimal",
+                "primal_feasible": true,
+                "run_status": "HighsStatus.kOk",
+                "wall_s": 0.0012826000020140782
+              },
+              {
+                "epsilon": "1/10",
+                "highs_run_s": 0.0009419918060302734,
+                "mip_dual_bound": -388.0,
+                "mip_dual_bound_nonfinite": null,
+                "mip_gap": 0.0,
+                "mip_gap_nonfinite": null,
+                "mip_node_count": 1,
+                "model_status": "HighsModelStatus.kOptimal",
+                "primal_feasible": true,
+                "run_status": "HighsStatus.kOk",
+                "wall_s": 0.0009572999988449737
+              },
+              {
+                "epsilon": "1/5",
+                "highs_run_s": 0.0006093978881835938,
+                "mip_dual_bound": -388.0,
+                "mip_dual_bound_nonfinite": null,
+                "mip_gap": 0.0,
+                "mip_gap_nonfinite": null,
+                "mip_node_count": 1,
+                "model_status": "HighsModelStatus.kOptimal",
+                "primal_feasible": true,
+                "run_status": "HighsStatus.kOk",
+                "wall_s": 0.0006222000083653256
+              }
+            ],
+            "starts": [
+              {
+                "accepted": true,
+                "epsilon": "1/50",
+                "selected": [],
+                "value_num": 0
+              },
+              {
+                "accepted": true,
+                "epsilon": "1/20",
+                "selected": [
+                  [
+                    "00",
+                    "CH"
+                  ],
+                  [
+                    "01",
+                    "CH"
+                  ]
+                ],
+                "value_num": 388
+              },
+              {
+                "accepted": true,
+                "epsilon": "1/10",
+                "selected": [
+                  [
+                    "00",
+                    "CH"
+                  ],
+                  [
+                    "01",
+                    "CH"
+                  ]
+                ],
+                "value_num": 388
+              },
+              {
+                "accepted": true,
+                "epsilon": "1/5",
+                "selected": [
+                  [
+                    "00",
+                    "CH"
+                  ],
+                  [
+                    "01",
+                    "CH"
+                  ]
+                ],
+                "value_num": 388
+              }
+            ]
+          },
+          "mass_cache": {
+            "after_reset_entries": 4,
+            "after_reset_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+            "after_solve_entries": 4,
+            "after_solve_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+            "before_reset_entries": 4,
+            "common_baseline_entries": 4,
+            "reset_wall_s": 1.7999991541728377e-06,
+            "source": "common-baseline"
+          },
+          "peak_process_resident_bytes": 77766656,
+          "proposals": {
+            "1/10": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                10
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/20": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                20
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/5": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                5
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/50": {
+              "completely_correct_mass_num": 100,
+              "cost_native_supports": 0,
+              "distinct_question_count": 0,
+              "epsilon_num_den": [
+                1,
+                50
+              ],
+              "expected_C_num": 0,
+              "expected_H_num": 0,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 0,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 0,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 0,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 0,
+              "report_code": 0,
+              "selected": []
+            }
+          },
+          "states": 0,
+          "status": "optimal",
+          "timing": {
+            "common_charged_wall_s": 0.0052060000016354024,
+            "overrun_s": 0.0,
+            "post_return_guard_wall_s": 0.00018289999570697546,
+            "solver_specific_wall_s": 0.006117900004028343,
+            "total_report_layer_charged_wall_s": 0.011323900005663745
+          },
+          "transitions": 80,
+          "upper_bounds_num": {
+            "1/10": 388,
+            "1/20": 388,
+            "1/5": 388,
+            "1/50": 0
+          }
+        },
+        "set_dp": {
+          "cache_hits": 40,
+          "complete": true,
+          "diagnostics": {},
+          "mass_cache": {
+            "after_reset_entries": 4,
+            "after_reset_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+            "after_solve_entries": 4,
+            "after_solve_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+            "before_reset_entries": 4,
+            "common_baseline_entries": 4,
+            "reset_wall_s": 1.300009898841381e-06,
+            "source": "common-baseline"
+          },
+          "peak_process_resident_bytes": 77766656,
+          "proposals": {
+            "1/10": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                10
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/20": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                20
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/5": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                5
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/50": {
+              "completely_correct_mass_num": 100,
+              "cost_native_supports": 0,
+              "distinct_question_count": 0,
+              "epsilon_num_den": [
+                1,
+                50
+              ],
+              "expected_C_num": 0,
+              "expected_H_num": 0,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 0,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 0,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 0,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 0,
+              "report_code": 0,
+              "selected": []
+            }
+          },
+          "states": 20,
+          "status": "optimal",
+          "timing": {
+            "common_charged_wall_s": 0.0052060000016354024,
+            "overrun_s": 0.0,
+            "post_return_guard_wall_s": 0.00016789999790489674,
+            "solver_specific_wall_s": 0.001472099989769049,
+            "total_report_layer_charged_wall_s": 0.006678099991404451
+          },
+          "transitions": 26,
+          "upper_bounds_num": {
+            "1/10": 388,
+            "1/20": 388,
+            "1/5": 388,
+            "1/50": 0
+          }
+        }
+      },
+      "context": {
+        "arm_order": [
+          "mask_dp",
+          "milp",
+          "set_dp",
+          "greedy"
+        ],
+        "common_exhausted": false,
+        "common_stop_reason": null,
+        "common_wall_s": 0.0052060000016354024,
+        "mass_cache_common_entries": 4,
+        "mass_cache_common_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+        "mass_cache_policy": "common-baseline-reset-per-nongreedy-arm-v002",
+        "native": {
+          "kind": "literal-four-pair",
+          "rng": null
+        },
+        "rotation": 0
+      },
+      "rotation": 0
+    },
+    {
+      "arms": {
+        "greedy": {
+          "cache_hits": 0,
+          "complete": true,
+          "diagnostics": {},
+          "mass_cache": {
+            "after_solve_entries": 4,
+            "after_solve_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+            "common_baseline_entries": 4,
+            "reset_wall_s": 0.0,
+            "source": "shared-common"
+          },
+          "peak_process_resident_bytes": 77766656,
+          "proposals": {
+            "1/10": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                10
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/20": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                20
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/5": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                5
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/50": {
+              "completely_correct_mass_num": 100,
+              "cost_native_supports": 0,
+              "distinct_question_count": 0,
+              "epsilon_num_den": [
+                1,
+                50
+              ],
+              "expected_C_num": 0,
+              "expected_H_num": 0,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 0,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 0,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 0,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 0,
+              "report_code": 0,
+              "selected": []
+            }
+          },
+          "states": 0,
+          "status": "complete-heuristic",
+          "timing": {
+            "common_charged_wall_s": 0.005051799991633743,
+            "overrun_s": 0.0,
+            "post_return_guard_wall_s": 0.00014689999807160348,
+            "solver_specific_wall_s": 0.0,
+            "total_report_layer_charged_wall_s": 0.005051799991633743
+          },
+          "transitions": 693,
+          "upper_bounds_num": {}
+        },
+        "mask_dp": {
+          "cache_hits": 2,
+          "complete": true,
+          "diagnostics": {},
+          "mass_cache": {
+            "after_reset_entries": 4,
+            "after_reset_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+            "after_solve_entries": 4,
+            "after_solve_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+            "before_reset_entries": 4,
+            "common_baseline_entries": 4,
+            "reset_wall_s": 1.200009137392044e-06,
+            "source": "common-baseline"
+          },
+          "peak_process_resident_bytes": 77766656,
+          "proposals": {
+            "1/10": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                10
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/20": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                20
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/5": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                5
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/50": {
+              "completely_correct_mass_num": 100,
+              "cost_native_supports": 0,
+              "distinct_question_count": 0,
+              "epsilon_num_den": [
+                1,
+                50
+              ],
+              "expected_C_num": 0,
+              "expected_H_num": 0,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 0,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 0,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 0,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 0,
+              "report_code": 0,
+              "selected": []
+            }
+          },
+          "states": 15,
+          "status": "optimal",
+          "timing": {
+            "common_charged_wall_s": 0.005051799991633743,
+            "overrun_s": 0.0,
+            "post_return_guard_wall_s": 0.0002967999898828566,
+            "solver_specific_wall_s": 0.0006285999988904223,
+            "total_report_layer_charged_wall_s": 0.005680399990524165
+          },
+          "transitions": 17,
+          "upper_bounds_num": {
+            "1/10": 388,
+            "1/20": 388,
+            "1/5": 388,
+            "1/50": 0
+          }
+        },
+        "milp": {
+          "cache_hits": 0,
+          "complete": true,
+          "diagnostics": {
+            "model_build_s": 0.0006582000060006976,
+            "model_columns": 20,
+            "model_nonzeros": 80,
+            "model_rows": 24,
+            "solves": [
+              {
+                "epsilon": "1/50",
+                "highs_run_s": 0.0006198883056640625,
+                "mip_dual_bound": 0.0,
+                "mip_dual_bound_nonfinite": null,
+                "mip_gap": 0.0,
+                "mip_gap_nonfinite": null,
+                "mip_node_count": 0,
+                "model_status": "HighsModelStatus.kOptimal",
+                "primal_feasible": true,
+                "run_status": "HighsStatus.kOk",
+                "wall_s": 0.0006723999977111816
+              },
+              {
+                "epsilon": "1/20",
+                "highs_run_s": 0.0011458396911621094,
+                "mip_dual_bound": -388.0,
+                "mip_dual_bound_nonfinite": null,
+                "mip_gap": 0.0,
+                "mip_gap_nonfinite": null,
+                "mip_node_count": 0,
+                "model_status": "HighsModelStatus.kOptimal",
+                "primal_feasible": true,
+                "run_status": "HighsStatus.kOk",
+                "wall_s": 0.0011664000048767775
+              },
+              {
+                "epsilon": "1/10",
+                "highs_run_s": 0.0007083415985107422,
+                "mip_dual_bound": -388.0,
+                "mip_dual_bound_nonfinite": null,
+                "mip_gap": 0.0,
+                "mip_gap_nonfinite": null,
+                "mip_node_count": 1,
+                "model_status": "HighsModelStatus.kOptimal",
+                "primal_feasible": true,
+                "run_status": "HighsStatus.kOk",
+                "wall_s": 0.0007233999931486323
+              },
+              {
+                "epsilon": "1/5",
+                "highs_run_s": 0.0005838871002197266,
+                "mip_dual_bound": -388.0,
+                "mip_dual_bound_nonfinite": null,
+                "mip_gap": 0.0,
+                "mip_gap_nonfinite": null,
+                "mip_node_count": 1,
+                "model_status": "HighsModelStatus.kOptimal",
+                "primal_feasible": true,
+                "run_status": "HighsStatus.kOk",
+                "wall_s": 0.0005964999872958288
+              }
+            ],
+            "starts": [
+              {
+                "accepted": true,
+                "epsilon": "1/50",
+                "selected": [],
+                "value_num": 0
+              },
+              {
+                "accepted": true,
+                "epsilon": "1/20",
+                "selected": [
+                  [
+                    "00",
+                    "CH"
+                  ],
+                  [
+                    "01",
+                    "CH"
+                  ]
+                ],
+                "value_num": 388
+              },
+              {
+                "accepted": true,
+                "epsilon": "1/10",
+                "selected": [
+                  [
+                    "00",
+                    "CH"
+                  ],
+                  [
+                    "01",
+                    "CH"
+                  ]
+                ],
+                "value_num": 388
+              },
+              {
+                "accepted": true,
+                "epsilon": "1/5",
+                "selected": [
+                  [
+                    "00",
+                    "CH"
+                  ],
+                  [
+                    "01",
+                    "CH"
+                  ]
+                ],
+                "value_num": 388
+              }
+            ]
+          },
+          "mass_cache": {
+            "after_reset_entries": 4,
+            "after_reset_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+            "after_solve_entries": 4,
+            "after_solve_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+            "before_reset_entries": 4,
+            "common_baseline_entries": 4,
+            "reset_wall_s": 1.5999976312741637e-06,
+            "source": "common-baseline"
+          },
+          "peak_process_resident_bytes": 77766656,
+          "proposals": {
+            "1/10": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                10
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/20": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                20
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/5": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                5
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/50": {
+              "completely_correct_mass_num": 100,
+              "cost_native_supports": 0,
+              "distinct_question_count": 0,
+              "epsilon_num_den": [
+                1,
+                50
+              ],
+              "expected_C_num": 0,
+              "expected_H_num": 0,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 0,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 0,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 0,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 0,
+              "report_code": 0,
+              "selected": []
+            }
+          },
+          "states": 0,
+          "status": "optimal",
+          "timing": {
+            "common_charged_wall_s": 0.005051799991633743,
+            "overrun_s": 0.0,
+            "post_return_guard_wall_s": 0.00019540000357665122,
+            "solver_specific_wall_s": 0.005678799992892891,
+            "total_report_layer_charged_wall_s": 0.010730599984526634
+          },
+          "transitions": 80,
+          "upper_bounds_num": {
+            "1/10": 388,
+            "1/20": 388,
+            "1/5": 388,
+            "1/50": 0
+          }
+        },
+        "set_dp": {
+          "cache_hits": 40,
+          "complete": true,
+          "diagnostics": {},
+          "mass_cache": {
+            "after_reset_entries": 4,
+            "after_reset_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+            "after_solve_entries": 4,
+            "after_solve_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+            "before_reset_entries": 4,
+            "common_baseline_entries": 4,
+            "reset_wall_s": 1.6999983927235007e-06,
+            "source": "common-baseline"
+          },
+          "peak_process_resident_bytes": 77766656,
+          "proposals": {
+            "1/10": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                10
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/20": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                20
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/5": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                5
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/50": {
+              "completely_correct_mass_num": 100,
+              "cost_native_supports": 0,
+              "distinct_question_count": 0,
+              "epsilon_num_den": [
+                1,
+                50
+              ],
+              "expected_C_num": 0,
+              "expected_H_num": 0,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 0,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 0,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 0,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 0,
+              "report_code": 0,
+              "selected": []
+            }
+          },
+          "states": 20,
+          "status": "optimal",
+          "timing": {
+            "common_charged_wall_s": 0.005051799991633743,
+            "overrun_s": 0.0,
+            "post_return_guard_wall_s": 0.0001728000061120838,
+            "solver_specific_wall_s": 0.0011174999963259324,
+            "total_report_layer_charged_wall_s": 0.0061692999879596755
+          },
+          "transitions": 26,
+          "upper_bounds_num": {
+            "1/10": 388,
+            "1/20": 388,
+            "1/5": 388,
+            "1/50": 0
+          }
+        }
+      },
+      "context": {
+        "arm_order": [
+          "milp",
+          "set_dp",
+          "greedy",
+          "mask_dp"
+        ],
+        "common_exhausted": false,
+        "common_stop_reason": null,
+        "common_wall_s": 0.005051799991633743,
+        "mass_cache_common_entries": 4,
+        "mass_cache_common_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+        "mass_cache_policy": "common-baseline-reset-per-nongreedy-arm-v002",
+        "native": {
+          "kind": "literal-four-pair",
+          "rng": null
+        },
+        "rotation": 1
+      },
+      "rotation": 1
+    },
+    {
+      "arms": {
+        "greedy": {
+          "cache_hits": 0,
+          "complete": true,
+          "diagnostics": {},
+          "mass_cache": {
+            "after_solve_entries": 4,
+            "after_solve_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+            "common_baseline_entries": 4,
+            "reset_wall_s": 0.0,
+            "source": "shared-common"
+          },
+          "peak_process_resident_bytes": 77766656,
+          "proposals": {
+            "1/10": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                10
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/20": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                20
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/5": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                5
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/50": {
+              "completely_correct_mass_num": 100,
+              "cost_native_supports": 0,
+              "distinct_question_count": 0,
+              "epsilon_num_den": [
+                1,
+                50
+              ],
+              "expected_C_num": 0,
+              "expected_H_num": 0,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 0,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 0,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 0,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 0,
+              "report_code": 0,
+              "selected": []
+            }
+          },
+          "states": 0,
+          "status": "complete-heuristic",
+          "timing": {
+            "common_charged_wall_s": 0.005053000000771135,
+            "overrun_s": 0.0,
+            "post_return_guard_wall_s": 0.00039570000080857426,
+            "solver_specific_wall_s": 0.0,
+            "total_report_layer_charged_wall_s": 0.005053000000771135
+          },
+          "transitions": 693,
+          "upper_bounds_num": {}
+        },
+        "mask_dp": {
+          "cache_hits": 2,
+          "complete": true,
+          "diagnostics": {},
+          "mass_cache": {
+            "after_reset_entries": 4,
+            "after_reset_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+            "after_solve_entries": 4,
+            "after_solve_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+            "before_reset_entries": 4,
+            "common_baseline_entries": 4,
+            "reset_wall_s": 1.5999976312741637e-06,
+            "source": "common-baseline"
+          },
+          "peak_process_resident_bytes": 77766656,
+          "proposals": {
+            "1/10": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                10
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/20": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                20
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/5": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                5
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/50": {
+              "completely_correct_mass_num": 100,
+              "cost_native_supports": 0,
+              "distinct_question_count": 0,
+              "epsilon_num_den": [
+                1,
+                50
+              ],
+              "expected_C_num": 0,
+              "expected_H_num": 0,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 0,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 0,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 0,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 0,
+              "report_code": 0,
+              "selected": []
+            }
+          },
+          "states": 15,
+          "status": "optimal",
+          "timing": {
+            "common_charged_wall_s": 0.005053000000771135,
+            "overrun_s": 0.0,
+            "post_return_guard_wall_s": 0.00025769999774638563,
+            "solver_specific_wall_s": 0.0009205999958794564,
+            "total_report_layer_charged_wall_s": 0.0059735999966505915
+          },
+          "transitions": 17,
+          "upper_bounds_num": {
+            "1/10": 388,
+            "1/20": 388,
+            "1/5": 388,
+            "1/50": 0
+          }
+        },
+        "milp": {
+          "cache_hits": 0,
+          "complete": true,
+          "diagnostics": {
+            "model_build_s": 0.0006525999924633652,
+            "model_columns": 20,
+            "model_nonzeros": 80,
+            "model_rows": 24,
+            "solves": [
+              {
+                "epsilon": "1/50",
+                "highs_run_s": 0.0003299713134765625,
+                "mip_dual_bound": 0.0,
+                "mip_dual_bound_nonfinite": null,
+                "mip_gap": 0.0,
+                "mip_gap_nonfinite": null,
+                "mip_node_count": 0,
+                "model_status": "HighsModelStatus.kOptimal",
+                "primal_feasible": true,
+                "run_status": "HighsStatus.kOk",
+                "wall_s": 0.0003471999953035265
+              },
+              {
+                "epsilon": "1/20",
+                "highs_run_s": 0.0012042522430419922,
+                "mip_dual_bound": -388.0,
+                "mip_dual_bound_nonfinite": null,
+                "mip_gap": 0.0,
+                "mip_gap_nonfinite": null,
+                "mip_node_count": 0,
+                "model_status": "HighsModelStatus.kOptimal",
+                "primal_feasible": true,
+                "run_status": "HighsStatus.kOk",
+                "wall_s": 0.0012271000014152378
+              },
+              {
+                "epsilon": "1/10",
+                "highs_run_s": 0.0006310939788818359,
+                "mip_dual_bound": -388.0,
+                "mip_dual_bound_nonfinite": null,
+                "mip_gap": 0.0,
+                "mip_gap_nonfinite": null,
+                "mip_node_count": 1,
+                "model_status": "HighsModelStatus.kOptimal",
+                "primal_feasible": true,
+                "run_status": "HighsStatus.kOk",
+                "wall_s": 0.0006435000104829669
+              },
+              {
+                "epsilon": "1/5",
+                "highs_run_s": 0.00074005126953125,
+                "mip_dual_bound": -388.0,
+                "mip_dual_bound_nonfinite": null,
+                "mip_gap": 0.0,
+                "mip_gap_nonfinite": null,
+                "mip_node_count": 1,
+                "model_status": "HighsModelStatus.kOptimal",
+                "primal_feasible": true,
+                "run_status": "HighsStatus.kOk",
+                "wall_s": 0.000756499997805804
+              }
+            ],
+            "starts": [
+              {
+                "accepted": true,
+                "epsilon": "1/50",
+                "selected": [],
+                "value_num": 0
+              },
+              {
+                "accepted": true,
+                "epsilon": "1/20",
+                "selected": [
+                  [
+                    "00",
+                    "CH"
+                  ],
+                  [
+                    "01",
+                    "CH"
+                  ]
+                ],
+                "value_num": 388
+              },
+              {
+                "accepted": true,
+                "epsilon": "1/10",
+                "selected": [
+                  [
+                    "00",
+                    "CH"
+                  ],
+                  [
+                    "01",
+                    "CH"
+                  ]
+                ],
+                "value_num": 388
+              },
+              {
+                "accepted": true,
+                "epsilon": "1/5",
+                "selected": [
+                  [
+                    "00",
+                    "CH"
+                  ],
+                  [
+                    "01",
+                    "CH"
+                  ]
+                ],
+                "value_num": 388
+              }
+            ]
+          },
+          "mass_cache": {
+            "after_reset_entries": 4,
+            "after_reset_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+            "after_solve_entries": 4,
+            "after_solve_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+            "before_reset_entries": 4,
+            "common_baseline_entries": 4,
+            "reset_wall_s": 1.5999976312741637e-06,
+            "source": "common-baseline"
+          },
+          "peak_process_resident_bytes": 77766656,
+          "proposals": {
+            "1/10": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                10
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/20": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                20
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/5": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                5
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/50": {
+              "completely_correct_mass_num": 100,
+              "cost_native_supports": 0,
+              "distinct_question_count": 0,
+              "epsilon_num_den": [
+                1,
+                50
+              ],
+              "expected_C_num": 0,
+              "expected_H_num": 0,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 0,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 0,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 0,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 0,
+              "report_code": 0,
+              "selected": []
+            }
+          },
+          "states": 0,
+          "status": "optimal",
+          "timing": {
+            "common_charged_wall_s": 0.005053000000771135,
+            "overrun_s": 0.0,
+            "post_return_guard_wall_s": 0.00048129999777302146,
+            "solver_specific_wall_s": 0.005160999993677251,
+            "total_report_layer_charged_wall_s": 0.010213999994448386
+          },
+          "transitions": 80,
+          "upper_bounds_num": {
+            "1/10": 388,
+            "1/20": 388,
+            "1/5": 388,
+            "1/50": 0
+          }
+        },
+        "set_dp": {
+          "cache_hits": 40,
+          "complete": true,
+          "diagnostics": {},
+          "mass_cache": {
+            "after_reset_entries": 4,
+            "after_reset_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+            "after_solve_entries": 4,
+            "after_solve_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+            "before_reset_entries": 4,
+            "common_baseline_entries": 4,
+            "reset_wall_s": 1.500011421740055e-06,
+            "source": "common-baseline"
+          },
+          "peak_process_resident_bytes": 77766656,
+          "proposals": {
+            "1/10": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                10
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/20": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                20
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/5": {
+              "completely_correct_mass_num": 97,
+              "cost_native_supports": 4,
+              "distinct_question_count": 4,
+              "epsilon_num_den": [
+                1,
+                5
+              ],
+              "expected_C_num": 194,
+              "expected_H_num": 194,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 388,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 12,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 2,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 3,
+              "report_code": 260,
+              "selected": [
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    0,
+                    1
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    0,
+                    1
+                  ],
+                  "path": "00",
+                  "question_ids": [
+                    "C:00",
+                    "H:00"
+                  ]
+                },
+                {
+                  "bounds_half_open": [
+                    0,
+                    1,
+                    1,
+                    2
+                  ],
+                  "kind": "CH",
+                  "native_supports": [
+                    2,
+                    3
+                  ],
+                  "path": "01",
+                  "question_ids": [
+                    "C:01",
+                    "H:01"
+                  ]
+                }
+              ]
+            },
+            "1/50": {
+              "completely_correct_mass_num": 100,
+              "cost_native_supports": 0,
+              "distinct_question_count": 0,
+              "epsilon_num_den": [
+                1,
+                50
+              ],
+              "expected_C_num": 0,
+              "expected_H_num": 0,
+              "expected_correct_questions_den": 100,
+              "expected_correct_questions_num": 0,
+              "expected_false_questions_den": 100,
+              "expected_false_questions_num": 0,
+              "expected_nonleaf_num": 0,
+              "joint_failure_mask": 0,
+              "joint_failure_mass_den": 100,
+              "joint_failure_mass_num": 0,
+              "report_code": 0,
+              "selected": []
+            }
+          },
+          "states": 20,
+          "status": "optimal",
+          "timing": {
+            "common_charged_wall_s": 0.005053000000771135,
+            "overrun_s": 0.0,
+            "post_return_guard_wall_s": 0.00034500000765547156,
+            "solver_specific_wall_s": 0.0014604999887524173,
+            "total_report_layer_charged_wall_s": 0.006513499989523552
+          },
+          "transitions": 26,
+          "upper_bounds_num": {
+            "1/10": 388,
+            "1/20": 388,
+            "1/5": 388,
+            "1/50": 0
+          }
+        }
+      },
+      "context": {
+        "arm_order": [
+          "set_dp",
+          "greedy",
+          "mask_dp",
+          "milp"
+        ],
+        "common_exhausted": false,
+        "common_stop_reason": null,
+        "common_wall_s": 0.005053000000771135,
+        "mass_cache_common_entries": 4,
+        "mass_cache_common_sha256": "71c8eff8359aee69d981afbc2a6ec7506a8002b4eca780705d47d1871e931405",
+        "mass_cache_policy": "common-baseline-reset-per-nongreedy-arm-v002",
+        "native": {
+          "kind": "literal-four-pair",
+          "rng": null
+        },
+        "rotation": 2
+      },
+      "rotation": 2
+    }
+  ]
+}

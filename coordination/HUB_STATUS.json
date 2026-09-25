@@ -1,25 +1,25 @@
 {
   "schema": "virtualst.hub_status.v2",
-  "updated_utc": "2026-09-25T16:22:20.547676+00:00",
+  "updated_utc": "2026-09-25T17:13:36.249788+00:00",
   "hub_task": "01a0d6d2-d079-7a30-8388-e521aca6e7c4",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "phase": "C12_frozen_method_deterministic_implementation_active",
-  "plan_version": "4.12",
-  "plan_sha256": "1b00ce8356787a414dbd09df945284a45d7420fdd981e5617ff2a9d81ccbdb02",
+  "phase": "C12_first_context_infeasible_C13_design_and_diagnosis",
+  "plan_version": "4.13",
+  "plan_sha256": "9aeaac0f34b0637de8e5e679781a33c60d02243af07df0199e49b9e9a1233381",
   "historical_status_snapshot": {
     "git_commit": "3c6f8adec61122e569994939390a27bf9e940b34",
     "path": "coordination/HUB_STATUS.json"
   },
   "authoritative_owners": "coordination/ACTIVE_TASKS.json",
-  "latest_recovery": "manifests/context_recovery_hub_v010.json",
+  "latest_recovery": "manifests/context_recovery_hub_v011.json",
   "innovation_priority": "D061: N3 target optimization effect beyond strong actual methods at matched information/risk/cost; borrowed methods/theory allowed, no component-novelty veto",
   "latest_user_amendment": "coordination/hub/USER_BOLDER_DISCOVERY_20260925.json",
   "last_verified_sync": {
-    "commit": "01684fdb46c88ba100d1528c7a621d896cdd4c07",
+    "commit": "a95efeaccb7a0d2fe9def0642223dbbbb7c76b5e",
     "private": true,
-    "receipt": "work/hub_sync_v4_11.json"
+    "receipt": "work/hub_sync_v4_12.json"
   },
-  "sync_status": "C11/D069 synced; C12/D070 pending",
+  "sync_status": "C12 source/results/D071-D072 integration prepared",
   "server_needed": false,
   "c9": {
     "status": "complete_frozen_development_gate_failed",
@@ -79,21 +79,45 @@
     "effect_pass": false
   },
   "c12": {
-    "status": "method_frozen_implementation_preparation",
+    "status": "frozen_first_context_infeasible",
     "agent": "/root/c12_report_planning",
     "model": "gpt-6-astra",
     "effort": "ultra",
     "prompt": "coordination/hub/C12_REPORT_PLANNING_ALTERNATIVE_PROMPT.md",
-    "scientific_runs": 0,
+    "scientific_runs": 1,
     "implementation_card": "coordination/hub/C12_IMPLEMENTATION_PROMPT.md",
-    "science_released": false,
+    "science_released": "first context only, remainder held",
     "method_sha256": "57bc7a4bac1b9ae2b519021c33c52109b526b8b8620e3eafff0e90e5567737cf",
     "clarification": "coordination/hub/C12_PREFLIGHT_CLARIFICATION_v001.md",
     "independent_design_review": "coordination/hub/C12_INDEPENDENT_METHOD_CHECK_v001.md",
-    "design_review_status": "no_remaining_design_blocker_after_clarification; finalsource/runtime pending"
+    "design_review_status": "design clarification accepted; v002 source/runtime accepted before firstcontext",
+    "code_review": "coordination/hub/C12_CODE_CHECK_v001.md",
+    "code_review_status": "v002 accepted and verified",
+    "first_context_replay": "coordination/hub/C12_FIRST_CONTEXT_REPLAY_v001.json",
+    "gate": "UNCERTAIN_common_preparation_exhausted_no_timed_comparison",
+    "diagnosis": "experiments/C12_REPORT_PLANNING/first_context_diagnosis_v001.json",
+    "science_cpu_conservative_upper_charge_s": 4.27467,
+    "science_wall_external_charge_s": 15.4200943,
+    "final_report": "workstreams/validation_design/C12_IMPLEMENTATION_RESULT_v001.md",
+    "implementation_scope": "complete_frozen"
   },
   "pending_agents_or_runs": [
-    "C12 Sol deterministic implementation"
+    "AstraC13design",
+    "SolC13Aexactshared initializer, literalfixtures only"
   ],
-  "next_action": "Review exact C12 mechanism/strong controls; freeze a finite implement-and-test card if viable, then actual outcomes and honest revision. No old budget reopened."
+  "next_action": "Integrate freshAstraC13design and exactshared SolC13Ainitializer; freeze concrete scientificcard only afterward. C12 remains frozen, one context+one diagnosis.",
+  "c13": {
+    "agent": "/root/c13_operational_revision",
+    "model": "gpt-6-astra",
+    "effort": "ultra",
+    "status": "design_only_active",
+    "card": "coordination/hub/C13_OPERATIONAL_REVISION_PROMPT.md"
+  },
+  "c13a": {
+    "agent": "/root/c13_common_acceleration",
+    "model": "gpt-6-sol",
+    "effort": "ultra",
+    "status": "deterministic_only_active",
+    "card": "coordination/hub/C13A_COMMON_ACCELERATION_PROMPT.md"
+  }
 }

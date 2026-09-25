@@ -1,0 +1,35 @@
+{
+  "attempts": [
+    {
+      "attempt_id": 1,
+      "caps_exhausted": false,
+      "checkpoint_due": true,
+      "context_key": "SUPPORTIVE_62001_m16_c00",
+      "native": {
+        "bytes": 2888,
+        "path": "experiments/C12_REPORT_PLANNING/SUPPORTIVE_62001_m16_c00_a1_native.npz",
+        "sha256": "bfdf53eb349ea6fdcf77a111cab9749e95d07823cd29d30ce44f5912634e449b"
+      },
+      "peak_process_resident_bytes": 156672000,
+      "process_cpu_s": 3.09375,
+      "process_wall_s": 12.256443800011766,
+      "release_sha256": "bd11b5e3cf8cb563e1af530a036b61a56317609fe0b37fa4b9a1fa66e724f55f",
+      "result": {
+        "bytes": 31624,
+        "path": "experiments/C12_REPORT_PLANNING/SUPPORTIVE_62001_m16_c00_a1_result.json",
+        "sha256": "8189b63eb6128f36a47aac81261f9b9121220cb83fad44ae387449422d8c728a"
+      },
+      "status": "complete"
+    }
+  ],
+  "output_bytes": 542263,
+  "peak_process_resident_bytes": 156672000,
+  "release": {
+    "bytes": 812,
+    "path": "coordination/hub/C12_SCIENCE_RELEASE_v001.json",
+    "sha256": "bd11b5e3cf8cb563e1af530a036b61a56317609fe0b37fa4b9a1fa66e724f55f"
+  },
+  "schema": "C12-P1/execution-v002",
+  "science_cpu_s": 3.09375,
+  "science_wall_s": 12.256443800011766
+}

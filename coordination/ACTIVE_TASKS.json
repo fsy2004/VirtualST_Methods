@@ -16,11 +16,18 @@
   },
   "active": [
     {
-      "id": "01a0d931-7860-75b3-84ba-c15df534418c",
+      "agent": "/root/c13_operational_revision",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "scope_card": "coordination/hub/C13_OPERATIONAL_REVISION_PROMPT.md",
+      "phase": "design-only, no scientific run/source/core/Git"
+    },
+    {
+      "agent": "/root/c13_common_acceleration",
       "model": "gpt-6-sol",
       "effort": "ultra",
-      "scope_card": "coordination/hub/C12_IMPLEMENTATION_PROMPT.md",
-      "phase": "deterministic preparation only; science held"
+      "scope_card": "coordination/hub/C13A_COMMON_ACCELERATION_PROMPT.md",
+      "phase": "deterministic exactshared acceleration only, no scientificcontext"
     }
   ],
   "frozen": [
@@ -67,6 +74,11 @@
       "agent": "/root/c12_method_check",
       "scope": "C12 independent methodcheck MD/JSON",
       "status": "complete_frozen_design_no_blocker_finalsource_pending"
+    },
+    {
+      "id": "01a0d931-7860-75b3-84ba-c15df534418c",
+      "scope": "C12 source/config/receipts/result and one saved-array diagnosis",
+      "status": "complete_frozen_UNCERTAIN_first_context"
     }
   ],
   "sidebar_section": "24e5a793-f3cd-4b58-813a-5197171c5776"

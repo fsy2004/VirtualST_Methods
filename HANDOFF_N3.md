@@ -1,6 +1,6 @@
 # N3 guidance hub handoff
 
-2026-09-26 Asia/Shanghai. PLAN4.20; D079. Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. N3 M1 selected; N1 backup; A1-A3 frozen. Hub01a0d6d2-d079-7a30-8388-e521aca6e7c4 currently owns core/Git until an explicit successor transfer. English research artifacts, Chinese conversation.
+2026-09-26 Asia/Shanghai. PLAN4.20; D079. Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. N3 M1 selected; N1 backup; A1-A3 frozen. Successor hub01a0da41-220a-7573-ba50-bd6538049068 owns core/Git after the released transfer and final predecessor commit notification. English research artifacts, Chinese conversation.
 
 ## Actual result and next action
 
@@ -12,8 +12,12 @@ Next action: fresh bold method reconstruction under original N3 target, using th
 
 ## Coordination, cleanup and Git
 
-Sol is finishing its owned final result receipt; no further science or ledger edit is permitted. Independent Astra reviews are complete/frozen. Root owns final closeout/Git. Do not transfer principal ownership until worker freeze and no process remain; transfer must identify successor thread and be acknowledged. Full mandated recovery after compaction/handoff stays required; rootv015 read4.18 and authored subsequent evidence-driven updates.
+Sol completed and froze its owned final result receipt; no further science or ledger edit is permitted. Independent Astra reviews are complete/frozen. Root owns final closeout/Git. Do not transfer principal ownership until worker freeze and no process remain; transfer must identify successor thread and be acknowledged. Full mandated recovery after compaction/handoff stays required; rootv015 read4.18 and authored subsequent evidence-driven updates.
 
-Local main last checkpointd82a70cdb32d819a430e5705455cc23e2737ddd1; current closeout awaits scoped commit. Five pushes failed, last API-verified private remote20dae8e8557c8aa4dc2eba7af31e6c2c0d9142a7. Latest live Git supersedes these checkpoint references. Important failed files are isolated and hash-verified, not deleted. No server/install/download/public/contact/automation authorization added. Current owners/jobs are in ACTIVE_TASKS/HUB_STATUS.
+Local main scientific closeout checkpoint86ac8253815f71b65baf70634333ebabc8ed6a70 contains83scoped files; working tree was clean before the ownership transfer. Five pushes failed, last API-verified private remote20dae8e8557c8aa4dc2eba7af31e6c2c0d9142a7. Latest live Git supersedes these checkpoint references. Important failed files are isolated and hash-verified, not deleted. No server/install/download/public/contact/automation authorization added. Current owners/jobs are in ACTIVE_TASKS/HUB_STATUS.
 
 Mandatory recovery: read AGENTS, entire USER_RESEARCH_PROMPT.md and entire PLAN.md, then STATE, D034/D037/D079, C14_C7_HUB_CLOSEOUT_v001.md/json and referenced source/evidence before substantive work. Use only the sole desktop repo. Root native replay has now executed and passed, with its charge in mainledger; do not repeat it. Prompt template for a fresh principal exists in work/N3_CONTINUATION_PROMPT_TEMPLATE.md; exact live transfer is not yet released.
+
+Concrete principal checkpoint: main86ac8253815f71b65baf70634333ebabc8ed6a70, clean before this transfer record. All workers frozen and no scientific process remains. Ownership transfer receipt coordination/hub/N3_PRINCIPAL_TRANSFER_v001.json (handoff key N3-C15-20260926-POST-C14) is prepared; successor must wait for RELEASED before editing core. Next work is new N3 method reconstruction, not a C14 rerun. Global remaining is unallocated854.772205CPU/1640.1203195wall; no new experiment is released by the remainder.
+
+Principal transfer is RELEASED to 01a0da41-220a-7573-ba50-bd6538049068 (gpt-6-astra/ultra). Predecessor 01a0d6d2-d079-7a30-8388-e521aca6e7c4 performs no further scientific/core/Git writes after this transfer commit. Successor also waits for the explicit final-commit follow-up, then acknowledges receipt and continues C15 reconstruction. All previous workers/jobs are frozen. Current scientific checkpoint: 86ac8253815f71b65baf70634333ebabc8ed6a70; source, budgets, failures and sole repo remain unchanged.

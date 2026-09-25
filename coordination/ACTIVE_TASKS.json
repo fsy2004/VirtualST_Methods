@@ -4,7 +4,7 @@
   "note": "The frozen task_registry.json records bootstrap provenance. This file and HUB_STATUS describe current ownership. Launcher paths are not research repositories.",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
   "hub": {
-    "id": "01a0d6d2-d079-7a30-8388-e521aca6e7c4",
+    "id": "01a0da41-220a-7573-ba50-bd6538049068",
     "model": "gpt-6-astra",
     "effort": "ultra",
     "owns": [
@@ -183,5 +183,17 @@
       "status": "complete_frozen_CLOSED_NO_ADVANCEMENT"
     }
   ],
-  "sidebar_section": "24e5a793-f3cd-4b58-813a-5197171c5776"
+  "sidebar_section": "24e5a793-f3cd-4b58-813a-5197171c5776",
+  "previous_hub": {
+    "id": "01a0da41-220a-7573-ba50-bd6538049068",
+    "model": "gpt-6-astra",
+    "effort": "ultra",
+    "owns": [
+      "core",
+      "coordination integration",
+      "Git",
+      "review integration"
+    ]
+  },
+  "principal_transfer": "coordination/hub/N3_PRINCIPAL_TRANSFER_v001.json"
 }

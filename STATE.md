@@ -1,6 +1,6 @@
 # Current research state
 
-2026-09-26 Asia/Shanghai. PLAN4.20; D079. Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. N3 M1 selected; N1 backup; A1-A3 frozen. Hub01a0d6d2-d079-7a30-8388-e521aca6e7c4 currently owns core/Git until an explicit successor transfer. English research artifacts, Chinese conversation.
+2026-09-26 Asia/Shanghai. PLAN4.20; D079. Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. N3 M1 selected; N1 backup; A1-A3 frozen. Successor hub01a0da41-220a-7573-ba50-bd6538049068 owns core/Git after the released transfer and final predecessor commit notification. English research artifacts, Chinese conversation.
 
 ## Actual result and next action
 
@@ -12,6 +12,6 @@ Next action: fresh bold method reconstruction under original N3 target, using th
 
 ## Coordination, cleanup and Git
 
-Sol is finishing its owned final result receipt; no further science or ledger edit is permitted. Independent Astra reviews are complete/frozen. Root owns final closeout/Git. Do not transfer principal ownership until worker freeze and no process remain; transfer must identify successor thread and be acknowledged. Full mandated recovery after compaction/handoff stays required; rootv015 read4.18 and authored subsequent evidence-driven updates.
+Sol completed and froze its owned final result receipt; no further science or ledger edit is permitted. Independent Astra reviews are complete/frozen. Root owns final closeout/Git. Do not transfer principal ownership until worker freeze and no process remain; transfer must identify successor thread and be acknowledged. Full mandated recovery after compaction/handoff stays required; rootv015 read4.18 and authored subsequent evidence-driven updates.
 
-Local main last checkpointd82a70cdb32d819a430e5705455cc23e2737ddd1; current closeout awaits scoped commit. Five pushes failed, last API-verified private remote20dae8e8557c8aa4dc2eba7af31e6c2c0d9142a7. Latest live Git supersedes these checkpoint references. Important failed files are isolated and hash-verified, not deleted. No server/install/download/public/contact/automation authorization added. Current owners/jobs are in ACTIVE_TASKS/HUB_STATUS.
+Local main scientific closeout checkpoint86ac8253815f71b65baf70634333ebabc8ed6a70 contains83scoped files; working tree was clean before the ownership transfer. Five pushes failed, last API-verified private remote20dae8e8557c8aa4dc2eba7af31e6c2c0d9142a7. Latest live Git supersedes these checkpoint references. Important failed files are isolated and hash-verified, not deleted. No server/install/download/public/contact/automation authorization added. Current owners/jobs are in ACTIVE_TASKS/HUB_STATUS.

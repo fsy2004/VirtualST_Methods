@@ -1,11 +1,11 @@
 {
   "schema": "virtualst.hub_status.v2",
-  "updated_utc": "2026-09-25T20:24:17.8545879+00:00",
-  "hub_task": "01a0d6d2-d079-7a30-8388-e521aca6e7c4",
+  "updated_utc": "2026-09-26T04:24:17.8545879+08:00",
+  "hub_task": "01a0da41-220a-7573-ba50-bd6538049068",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "phase": "C14_C7_closed_return_to_N3_method",
+  "phase": "fresh_principal_N3_method_reconstruction",
   "plan_version": "4.20",
-  "plan_sha256": "2af494b56114692a606261bb3784bc09690681863c2f45ff9915c1d9054a1cba",
+  "plan_sha256": "37b81e0f063deddb143d9cd8fd891850230c0537481850b6388478f2f6ca50df",
   "historical_status_snapshot": {
     "git_commit": "3c6f8adec61122e569994939390a27bf9e940b34",
     "path": "coordination/HUB_STATUS.json"
@@ -19,7 +19,7 @@
     "private": true,
     "receipt": "work/hub_sync_v4_14.json"
   },
-  "sync_status": "Local d82a70c contains acceptedA1/PLAN4.18/card; five network-failed ordinary pushes; last API-verified remote20dae8e at2026-09-25T19:21:34Z",
+  "sync_status": "Local scientific closeout86ac8253815f71b65baf70634333ebabc8ed6a70 committed; five prior network-failed pushes; private remote lastverified20dae8e",
   "server_needed": false,
   "c9": {
     "status": "complete_frozen_development_gate_failed",
@@ -183,5 +183,7 @@
     "external_wall_seconds": 129.0129628,
     "boundary_roles_opened": false,
     "closeout": "coordination/hub/C14_C7_HUB_CLOSEOUT_v001.md"
-  }
+  },
+  "previous_hub_task": "01a0d6d2-d079-7a30-8388-e521aca6e7c4",
+  "principal_transfer": "coordination/hub/N3_PRINCIPAL_TRANSFER_v001.json"
 }

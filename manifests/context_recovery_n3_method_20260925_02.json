@@ -1,0 +1,118 @@
+{
+  "recovered_at_utc": "2026-09-25T03:40:36.522149+00:00",
+  "reason": "post_compaction_mandatory_full_source_recovery",
+  "full_reads": [
+    "USER_RESEARCH_PROMPT.md:1-end",
+    "PLAN.md:1-end",
+    "STATE.md:1-end",
+    "AGENTS.md:1-end"
+  ],
+  "decisions_read": [
+    "D034",
+    "D056"
+  ],
+  "active_configuration": "experiments/N3_METHOD_REVISION/registration.json",
+  "fixture_read": "all role/type/error multiplicities, IDs uniqueness and all non-case keys inspected from complete parsed JSON",
+  "head": "ad6e9cd7b7dabda356968a8cf94376fc9e784cc6",
+  "status": " M DECISIONS.md\n M PLAN.md\n M STATE.md\n?? experiments/N3_METHOD_REVISION/\n?? manifests/context_recovery_n3_method_20260925_01.json\n",
+  "bindings": [
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "bytes": 32877,
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 29729,
+      "sha256": "1c535848daee04815d79bd7dfcef62ceb701e1108510c3b45f3b95bf697bdde0"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 26877,
+      "sha256": "3576492cb0acc2a0c1e7ca4b2e966a58f0ccef02604ad9a94f7a749b23ac0bb8"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 8536,
+      "sha256": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f"
+    },
+    {
+      "path": "DECISIONS.md",
+      "bytes": 100299,
+      "sha256": "43b8af91df449841fd8ac67ac5a6776d0125e7a0c4711e8af933287450a28166"
+    },
+    {
+      "path": "experiments/N3_METHOD_REVISION/competition_check.md",
+      "bytes": 1898,
+      "sha256": "7dea00efb097aa34ae94a30cd623f029c13839fb70d302c29de5d12f5854bce2"
+    },
+    {
+      "path": "experiments/N3_METHOD_REVISION/design_review.json",
+      "bytes": 9493,
+      "sha256": "83f686235d8c189fcb12dbee3358d8e1e56cae3cd43cd037870a10632f48b321"
+    },
+    {
+      "path": "experiments/N3_METHOD_REVISION/design_review.md",
+      "bytes": 14018,
+      "sha256": "9490216a040f2acb8da4277fc98426c1fe923efa05f892f46a115562ef84b8e2"
+    },
+    {
+      "path": "experiments/N3_METHOD_REVISION/failure_attribution.md",
+      "bytes": 3647,
+      "sha256": "ad3e835a68a861069cea2ff5cac9a58cac2c8275266cf4855c6475c1c7e86dca"
+    },
+    {
+      "path": "experiments/N3_METHOD_REVISION/fixture.json",
+      "bytes": 66899,
+      "sha256": "798c84ba84ac52b830c02631f08e1e9700b4af3d36c4df9804eee6d304bebe8d"
+    },
+    {
+      "path": "experiments/N3_METHOD_REVISION/kernel_test_receipt.json",
+      "bytes": 1271,
+      "sha256": "17abcdf718a651239a6ccac919a5461f6b5b1bcd2bdac6529a721d1a1c3c915d"
+    },
+    {
+      "path": "experiments/N3_METHOD_REVISION/mathematical_contract.md",
+      "bytes": 3660,
+      "sha256": "5a5255e25988bc7d195472f0c52c88122fff5febeedbeb369141819c987a90fd"
+    },
+    {
+      "path": "experiments/N3_METHOD_REVISION/mode_kernel.py",
+      "bytes": 8452,
+      "sha256": "1562dd654ee209bbcd947793161cf245e36aede6ea2f63c54ae8ef6e2e978bad"
+    },
+    {
+      "path": "experiments/N3_METHOD_REVISION/registration.json",
+      "bytes": 4302,
+      "sha256": "676e3083750a4587218b0f97fbf56c7693a06d318b25676184eed2cd8a2f64fc"
+    },
+    {
+      "path": "experiments/N3_METHOD_REVISION/source_task_review_receipt.json",
+      "bytes": 1189,
+      "sha256": "8cf6bbfb271d1b5323d9b5dc305fa86201626d40a9007a5298252e4860821a8b"
+    },
+    {
+      "path": "experiments/N3_METHOD_REVISION/targeted_reading_receipt.json",
+      "bytes": 1259,
+      "sha256": "9b68be532e683a2b2d596bc65c301ceb96897af5a0bb314a0ea73c30494ca7fc"
+    },
+    {
+      "path": "experiments/N3_METHOD_REVISION/targeted_reading_registration.json",
+      "bytes": 554,
+      "sha256": "8d9542fdc959b1bfd5b5ab6374a466fb175edcfb7a116aa05579b369b68fc707"
+    },
+    {
+      "path": "experiments/N3_METHOD_REVISION/test_mode_kernel.py",
+      "bytes": 8359,
+      "sha256": "9a973147414973621edef2dfe9b5ad2c5da95d525fe32b834934aed99708b469"
+    }
+  ],
+  "reconciliation": {
+    "plan_version": "3.8",
+    "scientific_panel_started": false,
+    "active_writer": "root integration; Sol scoped run_revision.py and runner_offline_receipt.json",
+    "one_repair": "query_contract_conditioned_compilation; no exact-hull repair",
+    "old_experiments": "closed and never rerun",
+    "design_timing": "timezone arithmetic in final span sent for separate erratum; initial903.54sec retained"
+  }
+}

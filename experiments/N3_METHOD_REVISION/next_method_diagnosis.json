@@ -1,0 +1,110 @@
+{
+  "schema": "virtualst.n3_method_revision.next_method_diagnosis.v1",
+  "status": "bounded_diagnosis_complete_not_registered_for_execution",
+  "started_at_utc": "2026-09-25T03:51:33+00:00",
+  "completed_at_utc": "2026-09-25T03:59:04.079463+00:00",
+  "elapsed_wall_seconds": 451.079463,
+  "budget_seconds": 600,
+  "accepted_model": "gpt-6-astra",
+  "accepted_effort": "ultra",
+  "identity_evidence": "Parent-confirmed accepted spawn; no separate runtime identity returned",
+  "source_bindings": [
+    {
+      "path": "protocols/R0_STNET_DESCRIPTIVE.md",
+      "bytes": 11314,
+      "sha256": "fa0e23e407029d88f61e7d169931edc12ff64bff37bc0d923afd6e6f1e9e489a"
+    },
+    {
+      "path": "manifests/r0_run_config.json",
+      "bytes": 38621,
+      "sha256": "d8e33a97c115c5dba87f3302fcfc41f2a694e85066017325366163bd1571d512"
+    },
+    {
+      "path": "src/r0_readout.py",
+      "bytes": 30647,
+      "sha256": "0b688c76f91d72230dd1d70c2e97323a14cbf0711f6339d05a2e3badbb336712"
+    },
+    {
+      "path": "src/run_r0_stnet.py",
+      "bytes": 64765,
+      "sha256": "06da5d7b79ee7a1f7d3fe60d2afafc8f2d12b6df5f317f8a701ba1dbb2c75c16"
+    },
+    {
+      "path": "experiments/N3_METHOD_REVISION/source_task_review_receipt.json",
+      "bytes": 1189,
+      "sha256": "8cf6bbfb271d1b5323d9b5dc305fa86201626d40a9007a5298252e4860821a8b"
+    },
+    {
+      "path": "experiments/N3_METHOD_REVISION/independent_verification_initial.json",
+      "bytes": 6385,
+      "sha256": "3e5a1d1a3de88916afd733e0c2d0a5d319ce607c9a4b4f55a6101e4877cc5039"
+    },
+    {
+      "path": "experiments/N3_METHOD_REVISION/independent_verification_query_conditional.json",
+      "bytes": 6409,
+      "sha256": "1b5b5ae5be4c7957d6516030919e2d1a08931509ef38c39bd1c1e8eb4bdce386"
+    },
+    {
+      "path": "experiments/N3_METHOD_REVISION/next_method_diagnosis.md",
+      "bytes": 12341,
+      "sha256": "65588ca170011485d77d921b85d3422d5a47806070e90f1a238cb7a2f2be431d"
+    }
+  ],
+  "D056_ceiling": {
+    "value": "1/2",
+    "scope": "Frozen nonnull finite panel, visible type/query inputs and max-T calibration; not population or Bayes ceiling",
+    "reason": "B calibration error(5,5,5) makes all reports bad; q=maxT dominates every B score and strict release abstains on B"
+  },
+  "single_candidate": {
+    "name": "Shared conditional joint-error probability mass fitted by patient-balanced complete-report Brier loss",
+    "changed_object": "Probability mass of joint residual events, replacing distance to any residual mode",
+    "fixed": "Common point predictor; full residual dictionary and identical query/operator/cost information supplied to every comparator",
+    "finite_family": "Patient-balanced conditional kernel weights over complete residual-patient/section fields; predeclared image-summary and support-size distances; coefficient count/range frozen before data access",
+    "proposed_loss": "Equal-patient then uniform full query-bank Brier risk",
+    "ordinary_same_family_control": "Full-field energy-score fitting",
+    "decisive_same_family_control": "Direct actual calibrated-utility optimization when a valid calibration/selection design exists",
+    "additional_strong_control": "Matched flexible query-risk learner with complete descriptors and same feasible-event probability-polytope consistency constraints"
+  },
+  "derived_operational_stability": {
+    "uniform_score_error": "delta",
+    "T_error_bound": "delta",
+    "finite_q_error_bound": "delta",
+    "release_ambiguity": "oracle absolute score minus q gap <=2delta",
+    "expected_utility_difference_bound": "Umax * min(1, P(G<=2delta)+(n+1)*M*epsilon/delta^2)",
+    "epsilon": "Population excess Brier risk under equal-patient/uniform-report weighting",
+    "reference": "Oracle conditional-good-probability policy, not claimed utility-optimal",
+    "limits": [
+      "Potentially vacuous with large report bank or small patient count",
+      "Needs complete report truth and matching evaluation law",
+      "No superiority over direct risk learner or new theorem claim"
+    ]
+  },
+  "real_role_contract": {
+    "residual_patients_per_fold": 4,
+    "tuning_patients_per_fold": 3,
+    "outer_evaluation_patients_per_fold": "4 or 5",
+    "tuning_in_mean_refit": true,
+    "pool_crossfold_residuals_as_common_calibration": false,
+    "minimum_calibration_patients_alpha_05": 19,
+    "independent_final_calibration_available": false,
+    "cached_spot_predictions_and_regional_fields": "Source schema confirms saved artifacts; values not read in this task"
+  },
+  "falsification": "No advantage if a same-budget complete-input risk learner or probability-polytope control matches held-out patient/query risk and properly calibrated utility; improved Brier alone does not establish operational gain. No additional favorable toy on D056.",
+  "immediate_solvable_dependency": "Confront the shared probability estimator with the same feasible-risk polytope and determine a testable finite-sample inductive restriction/nonvacuous gap condition; freeze a role/input contract before any new real development values are accessed.",
+  "not_established": [
+    "Substantive novelty",
+    "Empirical real defect requiring this estimator",
+    "Patient utility",
+    "Finite calibrated releases from current R0 roles",
+    "Server need"
+  ],
+  "boundary": {
+    "new_scientific_runs": 0,
+    "real_outcome_or_array_reads": 0,
+    "network_reads": 0,
+    "new_toy_cases": 0,
+    "old_experiments_reopened": false,
+    "design_or_verifier_files_changed": false
+  },
+  "interpretation": "One explicit learning hypothesis with a standard stability derivation, not a ready scientific experiment. Existing caches could support a separately registered post hoc learning check without rerunning ridge, but cannot demonstrate nontrivial alpha=.05 operational calibration under the existing roles."
+}

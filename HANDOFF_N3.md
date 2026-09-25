@@ -1,8 +1,18 @@
 # N3 continuation handoff
 
-Current update, 2026-09-25, through D055. N3 remains selected; N1 is backup and A1-A3 stay frozen. B09-B12, R0/R0A and D048-D054 are closed. No method gain, calibrated guarantee or ready server task is established.
+## Current D057 checkpoint, 2026-09-25
 
-## Exact active checkpoint
+Sole repository: `C:\Users\fsy\Desktop\VirtualST_Methods`, main. Set this explicit workdir; no competing clone/worktree. Fully reread USER_RESEARCH_PROMPT.md and current PLAN3.9 after every compaction, then STATE, D034/D056/D057, live Git and actual evidence; save a new versioned recovery receipt. Last input recovery: manifests/context_recovery_n3_method_20260925_02.json. Root is sole integration writer; source task01a0d499-4a82-7943-82a2-3f2a05de8257 reviews read-only.
+
+D056 completed both once-only versions in experiments/N3_METHOD_REVISION. Initial result0b3606d1e5aded7d31129e5acf2b001c961e238dfc968b53722150096613f2f4; corrected resultd6f9accf3b5dd3d8687f68e4d6f39499d2b0cc53320d3f4691d70fac477f0fa8; runner621f98ba33cebff77503f671c4f8025d9101ab9285c2760972dbc26705c48483. Nine arms/four cases. Coherent utility changes from(1,.5,.5,0) to(1,.5,.5,.5), matching risk lookup/K4. Direct ERM also repairs changed margins. The type-omission improvement over direct ERM is designed inductive-bias evidence. The nonnull panel has a deterministic.5 ceiling under its frozen visible inputs/max-T rule, not a population ceiling. All27,412 independent exact verification fields match. Two-run budget closed; no added correction, toy expansion or old replay.
+
+Read outputs/N3_METHOD_REVISION_RESULTS.md for diagnosis, wrong-claim distinction, source/tie/timing receipts and measured resources(2.3125 CPU/12.507882 internal wall seconds). All D056 science and verification files are frozen. The completed next_method_diagnosis.md/json specifies one conditional joint-error probability-mass learner trained by full-report Brier loss. Root checked its standard T/q stability derivation, source hashes and original four-residual-patient/no-finalcal role limits. All agents are now frozen. Next derive a testable estimator/generalization difference from an equally informed probability-polytope-constrained risk learner, then freeze any new role/input/experiment contract. No new run is registered. User-directed method development continues; source audits are not the next action. No server task is ready. Existing local/private-sync authorization persists.
+
+Live Git and work/git_sync_d057_closeout.json determine exact new commit and remote identity. Pre-closeout localad6e9cd and remote0cbae77 differ because Git transport failed; API confirmed owned privatefsy2004/VirtualST_Methods. Preserve failures and verify final remote equality, using the historical exact Git Data API route if needed. No scientific or server process remains. Do not resume any historical launch instruction below.
+
+Historical update, 2026-09-25, through D055 (superseded by the checkpoint above). N3 remains selected; N1 is backup and A1-A3 stay frozen. B09-B12, R0/R0A and D048-D054 are closed. No method gain, calibrated guarantee or ready server task is established.
+
+## Historical D055 checkpoint
 
 Sole repository: `C:\Users\fsy\Desktop\VirtualST_Methods`, main. Always set this workdir; no clone, worktree or competing project. This task entered at `99ce1ca8fd25cbf90a32ab707e6f6b017c6b5291`; registration checkpoint `0cbae773a3f0e452ff1cfa84c2dfa45902f5f92b` was privately synchronized. Final closeout identity is in live Git and work/git_sync_d055_closeout.json. Read the complete USER_RESEARCH_PROMPT.md and PLAN 3.7, current STATE, D034/D038/D054-D055 and original evidence after every compaction. Latest recovery receipt manifests/context_recovery_n3_thinning_20260925_01.json verifies 90 registered bindings. Historical receipts and closed budgets remain immutable.
 

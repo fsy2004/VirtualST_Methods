@@ -1,0 +1,9 @@
+# Targeted method competition check for D056
+
+Only two searches and six primary-source reads were used; this is a bounded design check, not a systematic review or novelty finding.
+
+- [Tumu et al., L4DC 2024](https://proceedings.mlr.press/v242/tumu24a/tumu24a.pdf), section 3, equations 5 and 11-14: residual density estimation and clustering precede fitting convex templates within modes; a minimum across normalized component scores yields their union after separate conformal calibration. Thus multimodal residual templates, minimum component scores and split calibration are direct precedents. A proposed N3 method needs a distinct task-specific learning behavior and a fair multimodal baseline.
+- [Yeh et al., arXiv:2409.20534v2](https://arxiv.org/html/2409.20534v2), sections 3.1/3.3/4 and discussion: decision-loss training with conformal calibration and learned convex uncertainty sets is already developed. The inspected tractability result assumes an affine uncertainty dependence and convex decision structure. N3's discrete weighted error-report event requires its own formulation; that theorem is not inherited unchanged. Their discussion names nonconvex representations as future work, without proving absence of other work.
+- [Chen et al., arXiv:2605.08506v1](https://arxiv.org/html/2605.08506v1), abstract and section 4: task-aware polyhedral set learning, independent recalibration and oracle-decision comparisons are further competition. The full proof and implementation were not reproduced here.
+
+The proposed difference must therefore concern how N3 learns mutually compatible error modes for complete reports under cross-patient calibration, not merely using multiple ellipsoids or a downstream loss. Same-input exact-solver agreement remains a correctness check. Matched density-based, query-projected/whitened and direct empirical-utility learners remain mandatory controls.

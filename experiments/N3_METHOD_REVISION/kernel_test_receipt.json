@@ -1,0 +1,30 @@
+{
+  "decision": "D056",
+  "kind": "offline_artificial_kernel_behavior_only",
+  "utc_test_completed": "2026-09-25T03:28:25Z",
+  "command": "python experiments/N3_METHOD_REVISION/test_mode_kernel.py -v",
+  "exit_code": 0,
+  "tests_run": 10,
+  "tests_passed": 10,
+  "tests_failed": 0,
+  "observed_test_wall_seconds": 0.086,
+  "source_sha256": {
+    "mode_kernel.py": "1562dd654ee209bbcd947793161cf245e36aede6ea2f63c54ae8ef6e2e978bad",
+    "test_mode_kernel.py": "9a973147414973621edef2dfe9b5ad2c5da95d525fe32b834934aed99708b469"
+  },
+  "checked_boundaries": [
+    "complete_seven_report_family_and_strict_eta",
+    "nonconvex_mode_union_vs_single_center",
+    "one_mode_per_complete_attack",
+    "T_max_of_per_report_min_not_min_of_per_mode_max",
+    "attack_subset_not_restricted_to_observed_failures",
+    "mode_duplicate_and_permutation_invariance",
+    "independent_exact_score_and_T_oracle",
+    "finite_sample_quantile_infinity_and_strict_release_ties",
+    "shared_physical_support_union_cost_and_fixed_ties",
+    "deployment_has_no_observed_error_argument"
+  ],
+  "scientific_panel_executed": false,
+  "real_data_or_outcomes_read": false,
+  "interpretation": "Artificial implementation checks only; no method efficacy, coverage, or computational advantage claim."
+}

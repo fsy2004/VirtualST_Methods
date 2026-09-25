@@ -1,0 +1,249 @@
+{
+  "schema": "virtualst.n3_method_revision.design.v1",
+  "status": "design_frozen_for_root_registration_not_executed",
+  "started_at_utc": "2026-09-25T03:13:47Z",
+  "completed_at_utc": "2026-09-25T03:28:50.5414829Z",
+  "elapsed_seconds": 903.5414829,
+  "budget_seconds": 900,
+  "model": "gpt-6-astra",
+  "reasoning_effort": "ultra",
+  "model_evidence": "Inherited prior parent-confirmed accepted spawn",
+  "latest_user_instruction": "Continue substantive N3 method improvement; diagnose algorithm/objective/experimental failure and revise, rather than stopping at no justified next entry",
+  "prior_D055_no_next_entry": "Historical negative checkpoint; no longer a stopping rationale after latest user instruction",
+  "prior_experiments_frozen": true,
+  "source_bindings": [
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "bytes": 32877,
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 29729,
+      "sha256": "1c535848daee04815d79bd7dfcef62ceb701e1108510c3b45f3b95bf697bdde0"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 26877,
+      "sha256": "3576492cb0acc2a0c1e7ca4b2e966a58f0ccef02604ad9a94f7a749b23ac0bb8"
+    },
+    {
+      "path": "DECISIONS.md",
+      "bytes": 100299,
+      "sha256": "43b8af91df449841fd8ac67ac5a6776d0125e7a0c4711e8af933287450a28166"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 8536,
+      "sha256": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f"
+    },
+    {
+      "path": "outputs/B12_IDENTITY_GATE.md",
+      "bytes": 10042,
+      "sha256": "97d5f5cf42b848cee2d36ae785637ca92404b6fb9a450eb434ddd2b5febb438d"
+    },
+    {
+      "path": "outputs/R0_ASTRA_RESULTS_REVIEW.md",
+      "bytes": 7417,
+      "sha256": "a8f7339bd6956cbbe7bb603459b26f16e9955cd60613b13cd31afec6e3657090"
+    },
+    {
+      "path": "outputs/N3_GUARANTEE_AUDIT.md",
+      "bytes": 6181,
+      "sha256": "9a64144e7a262d1167fa193d748e9448875f658301857cf909d732a822f3b817"
+    },
+    {
+      "path": "experiments/N3_GUARANTEE_AUDIT/comparator_review.md",
+      "bytes": 9843,
+      "sha256": "5bddb067db2008800684147fcebccae731a28610b246e724171aee2b4b31b289"
+    }
+  ],
+  "report_sha256": "9490216a040f2acb8da4277fc98426c1fe923efa05f892f46a115562ef84b8e2",
+  "mechanism": "Report-coherent mode compression",
+  "inherited_component": "Union-of-mode/minimum residual score and independent conformal calibration; parent-verified Tumu precedent, not claimed novel",
+  "changed_learning_component": "Fit-role joint-report coherence constraints restrict same finite model family before exact independent-inner-calibrated utility selection",
+  "candidate_family": {
+    "conditional_visible_types": [
+      "A",
+      "B"
+    ],
+    "max_centers_per_type": 3,
+    "nonnull_fit_atoms_per_type": 4,
+    "partitions_per_type": 6,
+    "conditional_models": 36,
+    "centers": "weighted fitting means",
+    "local_shape": "identity",
+    "point_predictor": "same frozen predictor all arms",
+    "operator": "three target minus fixed reference contrasts"
+  },
+  "learner": {
+    "objective": "maximize inner-calibrated correct-report utility on independent selection role",
+    "constraint_good": "If every cluster member good on S, error-mask union must remain good",
+    "constraint_bad": "If every cluster member bad on S, error-mask intersection must remain bad",
+    "mixed": "no unanimity constraint",
+    "tie": [
+      "minimum fitting SSE",
+      "canonical partition ID"
+    ],
+    "unconstrained_control": "same 36 models and objective/ties, without coherence restriction",
+    "no_lambda": true
+  },
+  "scoring": {
+    "margins": [
+      1,
+      1,
+      1
+    ],
+    "eta": "1/3",
+    "weights": "unit",
+    "full_family": "all seven nonempty reports",
+    "I": "sum over attacked coordinates of positive-part(m_j-mu_kj)^2",
+    "J": "min over centers of sum smallest floor(cardinality(S)/3)+1 attack costs",
+    "T": "max J over every actually bad report; zero if none",
+    "release": "strict J>q",
+    "alpha": 0.05,
+    "final_calibration_count": 24,
+    "quantile_index": 24,
+    "support_cost": "same toy support budget for every arm, not physical assay-cost evidence"
+  },
+  "base_atoms_A": [
+    [
+      7,
+      -1,
+      -1
+    ],
+    [
+      -1,
+      7,
+      -1
+    ],
+    [
+      -1,
+      -1,
+      7
+    ],
+    [
+      -5,
+      -5,
+      -5
+    ]
+  ],
+  "base_atoms_B": "negate A",
+  "exact_motivating_values": {
+    "mean": "zero both types",
+    "covariance": "identical full covariance",
+    "positive_pair_squared_distance": 128,
+    "axis_negative_squared_distance": 176,
+    "coherent_T_A": 0,
+    "coherent_T_B": 0,
+    "coherent_J_A_full": 4,
+    "coherent_J_B_full": 0,
+    "q_on_complete_fixture": 0
+  },
+  "controls": [
+    "same-family unrestricted inner-calibrated ERM",
+    "raw residual Kmeans",
+    "query-projected Kmeans",
+    "whitened query Kmeans with tied-optimum upper comparator",
+    "same-budget Kmedoids",
+    "fit-role empirical report-risk table/classifier with full-family recalibration",
+    "same-objective implementation identity only",
+    "optional full-support larger-center reference"
+  ],
+  "panel": [
+    {
+      "name": "homogeneous_null",
+      "data": "all zero residuals",
+      "expected": "no new advantage"
+    },
+    {
+      "name": "balanced_topology",
+      "fit": "one copy per eight atoms",
+      "inner_calibration": "three copies per eight atoms",
+      "selection": "one copy per eight atoms",
+      "final_calibration": "three separate copies per eight atoms",
+      "evaluation": "one separate copy per eight atoms"
+    },
+    {
+      "name": "finite_selection_omission",
+      "fit": "same balanced full fit",
+      "inner_calibration": "six copies per B atom only",
+      "selection": "two copies per B atom only",
+      "final_calibration": "same balanced24",
+      "evaluation": "same balanced8",
+      "limitation": "designed learning-composition stress, not iid patient-benefit evidence"
+    },
+    {
+      "name": "changed_margin_contract",
+      "fit_selection_margin": [
+        1,
+        1,
+        1
+      ],
+      "final_calibration_evaluation_margin": [
+        4,
+        1,
+        1
+      ],
+      "atoms": "same balanced source atoms",
+      "limitation": "Version0 freezes original training margins; one separately registered version1 may recompile all learners from original fit/inner roles under known deployment margins before final calibration; no held-out outcome selection"
+    }
+  ],
+  "one_revision": {
+    "max_count": 1,
+    "predefined_failure": "Training/deployment query-contract mismatch raises complete-family calibration q",
+    "replacement": "Query-contract-aware recompilation from the same fitting, inner-calibration and selection residuals before final calibration",
+    "version0_preserved": true,
+    "failure_witness": {
+      "changed_margin": [
+        4,
+        1,
+        1
+      ],
+      "canonical_A_center": [
+        1,
+        -3,
+        -3
+      ],
+      "bad_first_singleton_J": 9,
+      "A_full_report_J": 4,
+      "complete_family_q_lower_bound": 9
+    },
+    "fairness": "All controls receive the same deployment query contract and recompilation rights",
+    "forbidden_selection_inputs": [
+      "final-calibration outcomes",
+      "evaluation outcomes",
+      "target-patient RNA"
+    ],
+    "fixed": [
+      "K",
+      "center means",
+      "inner utility objective",
+      "role identities",
+      "final calibration and evaluation observations",
+      "controls",
+      "four cases"
+    ],
+    "withdrawn_repair": "Exact-hull unanimity is not the registered repair; original two-point example fails the complete pair-report unanimity requirement",
+    "no_second_revision": true
+  },
+  "experiment_status": "not_run",
+  "proposed_scientific_cpu_cap_seconds": 120,
+  "no_new_network": true,
+  "no_real_outcomes_read": true,
+  "no_old_experiments_rerun": true,
+  "claims_not_established": [
+    "novelty",
+    "patient benefit",
+    "superiority over unrestricted ERM or report-risk classifier",
+    "physical assay savings",
+    "scalable speed",
+    "new calibration theorem"
+  ],
+  "next_action": "Root freezes registration and implements the unchanged four-case initial study plus at most one query-contract-aware recompilation correction; this design pass is closed",
+  "final_freeze_at_utc": "2026-09-25T11:33:14.4110662+08:00",
+  "elapsed_through_final_freeze_seconds": 29967.4110662,
+  "budget_deviation": "Initial design saving took 903.5414829 seconds versus 900 seconds. Subsequent explicit parent review corrections and mandatory context restoration added closeout time; no new research candidate, case, scientific run or network read was added.",
+  "closeout_recovery": "After compaction, fully reread active mandate and PLAN3.8 in bounded untruncated reads, then current STATE/D056/Git. Original source bindings retained as the initial design input snapshot.",
+  "elapsed_clock_interpretation": "Initial elapsed_seconds is the recorded bounded-pass duration. elapsed_through_final_freeze_seconds is UTC wall-clock span, including the interruption/compaction gap; it must not be reported as active design time. Closeout active time was not separately measured."
+}

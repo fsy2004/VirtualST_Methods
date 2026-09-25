@@ -1,0 +1,32 @@
+{
+  "schema": "virtualst.n3_method_revision.timing_erratum.v1",
+  "created_at_utc": "2026-09-25T03:40:59.1430652+00:00",
+  "scope": "Receipt-only timezone correction; no design, panel, implementation or scientific execution change",
+  "frozen_source": {
+    "path": "experiments/N3_METHOD_REVISION/design_review.json",
+    "sha256": "83f686235d8c189fcb12dbee3358d8e1e56cae3cd43cd037870a10632f48b321",
+    "unchanged": true
+  },
+  "raw_timestamps": {
+    "started_at_utc": "2026-09-25T03:13:47Z",
+    "completed_at_utc": "2026-09-25T03:28:50.5414829Z",
+    "final_freeze_at_utc": "2026-09-25T11:33:14.4110662+08:00"
+  },
+  "normalized_final_freeze_utc": "2026-09-25T03:33:14.4110662+00:00",
+  "calculation": "Parse original JSON timestamp strings explicitly as DateTimeOffset with invariant culture and normalize both endpoints to UTC before subtraction",
+  "incorrect_elapsed_through_final_freeze_seconds": 29967.4110662,
+  "correct_elapsed_through_final_freeze_seconds": 1167.4110662,
+  "overstatement_seconds": 28800,
+  "initial_elapsed_seconds": 903.5414829,
+  "initial_budget_seconds": 900,
+  "initial_overrun_seconds": 3.5414829000000054,
+  "post_initial_closeout_wall_seconds": 263.86958330000004,
+  "full_span_over_900_seconds": 267.41106620000005,
+  "interpretation": "The recorded eight-hour excess was a timezone-handling error, not evidence of an eight-hour interruption. The final wall-clock span is 1167.4110662 seconds (19 min 27.4110662 sec). Initial design saving was 903.5414829 seconds; subsequent closeout span was 263.8695833 seconds. Active closeout time was not separately measured.",
+  "superseded_frozen_fields": [
+    "elapsed_through_final_freeze_seconds",
+    "elapsed_clock_interpretation: eight-hour interruption explanation"
+  ],
+  "frozen_design_markdown_unchanged": true,
+  "scientific_panel_run_by_this_agent": false
+}

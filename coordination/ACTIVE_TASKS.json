@@ -16,18 +16,12 @@
   },
   "active": [
     {
-      "agent": "/root/c13_operational_revision",
-      "model": "gpt-6-astra",
-      "effort": "ultra",
-      "scope_card": "coordination/hub/C13_OPERATIONAL_REVISION_PROMPT.md",
-      "phase": "design-only, no scientific run/source/core/Git"
-    },
-    {
-      "agent": "/root/c13_common_acceleration",
+      "agent": "/root/c13_report_implementation",
       "model": "gpt-6-sol",
       "effort": "ultra",
-      "scope_card": "coordination/hub/C13A_COMMON_ACCELERATION_PROMPT.md",
-      "phase": "deterministic exactshared acceleration only, no scientificcontext"
+      "scope_card": "coordination/hub/C13B_IMPLEMENTATION_PROMPT.md",
+      "phase": "deterministic_only_before_source_review_and_science_release",
+      "dispatch_accepted": true
     }
   ],
   "frozen": [
@@ -79,6 +73,22 @@
       "id": "01a0d931-7860-75b3-84ba-c15df534418c",
       "scope": "C12 source/config/receipts/result and one saved-array diagnosis",
       "status": "complete_frozen_UNCERTAIN_first_context"
+    },
+    {
+      "agent": "/root/c13_operational_revision",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "scope_card": "coordination/hub/C13_OPERATIONAL_REVISION_PROMPT.md",
+      "phase": "design-only, no scientific run/source/core/Git",
+      "status": "complete_frozen"
+    },
+    {
+      "agent": "/root/c13_common_acceleration",
+      "model": "gpt-6-sol",
+      "effort": "ultra",
+      "scope_card": "coordination/hub/C13A_COMMON_ACCELERATION_PROMPT.md",
+      "phase": "deterministic exactshared acceleration only, no scientificcontext",
+      "status": "complete_frozen"
     }
   ],
   "sidebar_section": "24e5a793-f3cd-4b58-813a-5197171c5776"

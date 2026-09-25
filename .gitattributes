@@ -121,3 +121,12 @@ src/c12_report_planner.py -text
 src/run_c12_report_planner.py -text
 tests/test_c12_report_planner.py -text
 experiments/C12_REPORT_PLANNING/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve C13 exact shared initialization and report-planning source bytes.
+src/c13_common_preparation.py -text
+tests/test_c13_common_preparation.py -text
+src/c13_report_planner.py -text
+src/run_c13_report_planner.py -text
+tests/test_c13_report_planner.py -text
+experiments/C13_COMMON_PREPARATION/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+experiments/C13_REPORT_PLANNING/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

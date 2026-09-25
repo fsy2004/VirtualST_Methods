@@ -1,0 +1,73 @@
+{
+  "card": "D072 C13A exact shared preparation",
+  "status": "frozen deterministic checkpoint",
+  "scope": {
+    "owned_source": "src/c13_common_preparation.py",
+    "owned_test": "tests/test_c13_common_preparation.py",
+    "owned_evidence": "experiments/C13_COMMON_PREPARATION/",
+    "scientific_contexts_or_seeds_used": 0,
+    "saved_C12_native_input_used": false,
+    "C12_source_or_result_edited": false,
+    "future_comparison_released": false
+  },
+  "recovery": {
+    "entire_USER_RESEARCH_PROMPT_read": true,
+    "entire_PLAN_v4_13_read": true,
+    "other_read": [
+      "AGENTS.md",
+      "STATE.md",
+      "DECISIONS.md D034/D070/D071/D072",
+      "coordination/hub/C13A_COMMON_ACCELERATION_PROMPT.md",
+      "workstreams/method_innovation/C12_REPORT_PLANNING_ALTERNATIVE_v001.md relevant exact method sections",
+      "coordination/hub/C12_PREFLIGHT_CLARIFICATION_v001.md",
+      "src/c12_report_planner.py compiler/state/greedy/clock/validation",
+      "tests/test_c12_report_planner.py literal fixtures",
+      "experiments/C12_REPORT_PLANNING/first_context_diagnosis_v001.md"
+    ],
+    "active_files_sha256_at_checkpoint": {
+      "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "PLAN.md": "9aeaac0f34b0637de8e5e679781a33c60d02243af07df0199e49b9e9a1233381",
+      "STATE.md": "19ee9f2926d2055a5b54ca97c01e1c40318d3d8707cf2581627e86b7e219701f",
+      "DECISIONS.md": "2d0d47868399447a8cc9489ef65ab6214efd48044109c4728261bd1fc62082f8",
+      "coordination/hub/C13A_COMMON_ACCELERATION_PROMPT.md": "ac5f82cdb7a21e7890e0fa4fe6c8326a1951e830e2cfffaf00244294de138052"
+    }
+  },
+  "frozen_artifact_sha256": {
+    "src/c13_common_preparation.py": "a7f2288d917ec6478405a702f386f5d706be726aa4b265130e59bd39656a01ac",
+    "tests/test_c13_common_preparation.py": "5b91294abe867b796f60cfa3725e9252b93dbe1edc98616291f99cea3bd40dd2",
+    "src/c12_report_planner.py": "b7a68f6ffa61d14776b5944273ecbe9ac98bf2386328b4021a03971072e41bd4",
+    "experiments/C12_REPORT_PLANNING/source_snapshot_v002/src__c12_report_planner.py": "b7a68f6ffa61d14776b5944273ecbe9ac98bf2386328b4021a03971072e41bd4"
+  },
+  "interface": "src.c13_common_preparation.joint_greedy_fast(problem, clock, epsilons=c12.EPSILONS) -> c12.SolveResult",
+  "behavior": "Native compile_problem is unchanged. Charged table construction stores original option order, DFS ancestry, integer costs/values and up-to-64-world bit masks. Batched integer mass lookup, exact cross-products and retained-option OR replace Python per-option scans. The original independent _best_update/validate_state commits only predeadline feasible incumbents. Unsafe integer bounds or more than 64 worlds use the original exact joint_greedy.",
+  "tests": {
+    "framework": "stdlib unittest",
+    "final_command": "python -m unittest discover -s tests -p test_c13_common_preparation.py -v",
+    "final_tests": 4,
+    "final_status": "pass",
+    "coverage": [
+      "full proposals and transitions equal frozen joint_greedy on literal four-pair, mixed C/H, unequal-area and NULL fixtures across all four epsilons",
+      "stable option identity, ancestry conflict and exact world-mass lookup",
+      "deadline before table completion and crossing after incumbent validation do not commit late output",
+      "fixed-width overflow falls back to original exact algorithm"
+    ],
+    "attempts": [
+      {"id": 1, "exit_code": 1, "whole_process_cpu_s": 0.05, "external_wall_s": 0.27, "stderr": "test_attempt_001.stderr.txt", "reason": "unittest module-style invocation did not resolve the tests directory"},
+      {"id": 2, "exit_code": 0, "whole_process_cpu_s": 0.06, "external_wall_s": 0.67, "stderr": "test_attempt_002.stderr.txt"},
+      {"id": 3, "exit_code": 0, "whole_process_cpu_s": 0.22, "external_wall_s": 0.84, "stderr": "test_attempt_003.stderr.txt"},
+      {"id": 4, "exit_code": 0, "whole_process_cpu_s": 0.08, "external_wall_s": 0.73, "stderr": "test_attempt_004.stderr.txt", "one_numerical_thread_env": true},
+      {"id": 5, "exit_code": 0, "whole_process_cpu_s": 0.05, "external_wall_s": 0.72, "observed_peak_working_set_bytes": 33091584, "stderr": "test_attempt_005.stderr.txt", "one_numerical_thread_env": true}
+    ],
+    "all_attempts_child_process_cpu_s": 0.46,
+    "all_attempts_external_wall_s": 3.23,
+    "accounting": "Windows Process.TotalProcessorTime includes Python interpreter startup; external wall uses Stopwatch around launch and exit. No after-stdlib subtraction. Peak working set is a 10-ms observational sample, not a certified maximum. NumPy arithmetic in these tests invokes no BLAS solve."
+  },
+  "limits": {
+    "cpu_s": 30,
+    "external_wall_s": 90,
+    "peak_memory_bytes": 536870912,
+    "outputs_bytes": 8388608,
+    "numerical_threads": 1
+  },
+  "interpretation": "Deterministic equivalence only. No measured m16/m32 deadline result, scientific comparison, candidate advantage or N3 efficacy claim. Root owns any later science release."
+}

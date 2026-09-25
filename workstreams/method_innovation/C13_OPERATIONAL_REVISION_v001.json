@@ -1,0 +1,307 @@
+{
+  "schema": "C13-operational-revision-design-v001",
+  "repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "owner": "/root/c13_operational_revision",
+  "model_evidence": {
+    "assigned_model": "gpt-6-astra",
+    "assigned_effort": "ultra",
+    "evidence": [
+      "parent task dispatch",
+      "coordination/ACTIVE_TASKS.json",
+      "coordination/hub/C13_OPERATIONAL_REVISION_PROMPT.md"
+    ],
+    "independent_runtime_telemetry_available": false,
+    "claim": "Assigned/inherited Astra6 ultra; no independent accepted-model/effort telemetry is exposed to this child."
+  },
+  "status": "frozen_design_only_no_execution_authority",
+  "initial_read_started_utc": "2026-09-25T17:09:05Z",
+  "required_recovery_completed_utc": "2026-09-25T17:12:15+00:00",
+  "design_deadline_utc": "2026-09-25T17:27:15Z",
+  "freeze_recorded_utc": "2026-09-25T17:23:03.071168+00:00",
+  "post_recovery_elapsed_wall_upper_bound_for_active_seconds": 648.071168,
+  "within_15_active_minutes": true,
+  "plan_reconciliation": "PLAN4.13 and STATE were reread in full after D072 and the separate C13A deterministic allocation appeared. D071 C12 science hold persists. No C12/C13A budget or authority was reset.",
+  "read_receipts": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f",
+      "bytes": 8536,
+      "read_depth": "entire file, 30 lines"
+    },
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "bytes": 32877,
+      "read_depth": "entire file, bounded lines 1-40, 41-80, 81-120, 121-160; initial truncation resolved"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "9aeaac0f34b0637de8e5e679781a33c60d02243af07df0199e49b9e9a1233381",
+      "bytes": 29776,
+      "read_depth": "entire PLAN4.13 initially; entire current D072-inclusive 137 lines reread in 1-70 and 71-end segments"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "19ee9f2926d2055a5b54ca97c01e1c40318d3d8707cf2581627e86b7e219701f",
+      "bytes": 5036,
+      "read_depth": "entire file initially and entire D072-inclusive 27-line update"
+    },
+    {
+      "path": "DECISIONS.md",
+      "sha256": "2d0d47868399447a8cc9489ef65ab6214efd48044109c4728261bd1fc62082f8",
+      "bytes": 147838,
+      "read_depth": "D034 lines203-210; D067 lines503-510; D070 lines533-542; D071-D072 lines543-end only"
+    },
+    {
+      "path": "coordination/hub/C13_OPERATIONAL_REVISION_PROMPT.md",
+      "sha256": "41dbce63983e5a87dd5b60e02ef476c8027412247b7cd85af101a068964df0d9",
+      "bytes": 2997,
+      "read_depth": "entire file"
+    },
+    {
+      "path": "coordination/hub/C13A_COMMON_ACCELERATION_PROMPT.md",
+      "sha256": "ac5f82cdb7a21e7890e0fa4fe6c8326a1951e830e2cfffaf00244294de138052",
+      "bytes": 3796,
+      "read_depth": "entire file; separate active scope not executed here"
+    },
+    {
+      "path": "coordination/ACTIVE_TASKS.json",
+      "sha256": "5ac006b0fc71a46714e7045657d6e118939b0e323e81a35388c84ad047aeb214",
+      "bytes": 2819,
+      "read_depth": "initial entire file and updated active-owner block through line70"
+    },
+    {
+      "path": "workstreams/method_innovation/C12_REPORT_PLANNING_ALTERNATIVE_v001.md",
+      "sha256": "57bc7a4bac1b9ae2b519021c33c52109b526b8b8620e3eafff0e90e5567737cf",
+      "bytes": 36032,
+      "read_depth": "entire file in bounded lines1-50,51-100,101-142,143-186"
+    },
+    {
+      "path": "coordination/hub/C12_PREFLIGHT_CLARIFICATION_v001.md",
+      "sha256": "2993093f3407533b73fe4eb7490982b05f2ea715e089060fe486ecbe9e09609d",
+      "bytes": 5001,
+      "read_depth": "entire file"
+    },
+    {
+      "path": "coordination/hub/C12_FINAL_SOURCE_ACCEPTANCE_v001.json",
+      "sha256": "c7b35cceb961283ffde2d3c6fd4037aec1da2341faf60e9ddc0fbb2d37dc8341",
+      "bytes": 1983,
+      "read_depth": "entire file"
+    },
+    {
+      "path": "experiments/C12_REPORT_PLANNING/config_v002.json",
+      "sha256": "97fda52184ebbd3f93e013cfff2d19c226d4c4426c67ac607c24bc3a747c5b9f",
+      "bytes": 6338,
+      "read_depth": "entire file"
+    },
+    {
+      "path": "experiments/C12_REPORT_PLANNING/SUPPORTIVE_62001_m16_c00_a1_result.json",
+      "sha256": "8189b63eb6128f36a47aac81261f9b9121220cb83fad44ae387449422d8c728a",
+      "bytes": 31624,
+      "read_depth": "lines1-135 and1461-end plus Python JSON parse of all nonreference metadata, reference incumbent summary and start summary; selected ID arrays counted, not independently audited"
+    },
+    {
+      "path": "coordination/hub/C12_FIRST_CONTEXT_REPLAY_v001.json",
+      "sha256": "a4115993c3865431da942e20181cc8441c512a68861ea7cc45c8ee9760602e95",
+      "bytes": 660,
+      "read_depth": "entire file"
+    },
+    {
+      "path": "experiments/C12_REPORT_PLANNING/first_context_diagnosis_v001.md",
+      "sha256": "091dc58f9cd115f53b9b14ad4c879cdf23eaa6988a27c7dfb6974ef2635d30eb",
+      "bytes": 1725,
+      "read_depth": "entire file"
+    },
+    {
+      "path": "experiments/C12_REPORT_PLANNING/first_context_diagnosis_v001.json",
+      "sha256": "420354b6e44cf4d134cdfbd7f0df5f124f201e88ff64a8d1561bf92c88f2cb9b",
+      "bytes": 11210,
+      "read_depth": "entire file in lines1-150 and151-end"
+    },
+    {
+      "path": "src/c12_report_planner.py",
+      "sha256": "b7a68f6ffa61d14776b5944273ecbe9ac98bf2386328b4021a03971072e41bd4",
+      "bytes": 47231,
+      "read_depth": "definition index and direct relevant sections lines118-268,316-770; no import or execution; solver adapter body not read"
+    },
+    {
+      "path": "src/run_c12_report_planner.py",
+      "sha256": "ec9073755d5ef1364b40e4996d1f812167008266c269f34f7a9aa65f8486a9c5",
+      "bytes": 36691,
+      "read_depth": "development_context definition index and lines171-290 including complete generator and report serializer; no import or execution"
+    }
+  ],
+  "skill_used": {
+    "name": "env-resume",
+    "path": "C:/Users/fsy/.agents/skills/env-resume/SKILL.md",
+    "read": "entire file",
+    "scope_override": "Parent/card restricts edits to two design files; no Git operation performed."
+  },
+  "memory_lookup": {
+    "query": "VirtualST|C13|C12|PLAN4.13",
+    "registry": "C:/Users/fsy/.codex/memories/MEMORY.md",
+    "relevant_hits": 0,
+    "memory_facts_used": false
+  },
+  "actual_operations": {
+    "network_queries": 0,
+    "primary_paper_reads": 0,
+    "science_contexts_generated": 0,
+    "native_arrays_loaded_or_generated": 0,
+    "solver_calls": 0,
+    "efficacy_timing_runs": 0,
+    "source_edits": 0,
+    "core_edits": 0,
+    "git_operations": 0,
+    "installs_downloads_server_actions": 0,
+    "writes": [
+      "workstreams/method_innovation/C13_OPERATIONAL_REVISION_v001.md",
+      "workstreams/method_innovation/C13_OPERATIONAL_REVISION_v001.json"
+    ],
+    "local_tools": "Read-only PowerShell text/metadata/hash queries, Python JSON parsing, apply_patch for owned MD, JSON receipt serialization only. No research module imported."
+  },
+  "resource_limits_and_actuals": {
+    "design_active_minutes_cap": 15,
+    "design_elapsed_wall_upper_bound_s": 648.071168,
+    "scientific_cpu_s": 0,
+    "design_tool_cpu_s": null,
+    "design_tool_cpu_note": "Read/write shell command CPU was not instrumented; do not label zero science CPU as zero total CPU. No scientific/native/solver computation occurred.",
+    "output_md_bytes": 20366,
+    "output_json_bytes": "reported by final external hash verification to avoid self-reference"
+  },
+  "formulations_considered": [
+    "retained root-only sparse mask DP after exact shared acceleration",
+    "selected incumbent-completed whole-report mask DP",
+    "scenario-envelope conditional planning, identified as existing SET-DP and strengthened as control"
+  ],
+  "selected_recommendation": {
+    "card_proposed": "C13-B1",
+    "candidate": "incumbent-completed mask DP",
+    "shared_dependency": "D072 C13A exact full common initializer, charged to every arm",
+    "actual_controls": [
+      "warm/cached bundled HiGHS MILP",
+      "SET-DP with same local completion and early feasible optimistic complete-root updates",
+      "full joint-risk greedy/exchanges"
+    ],
+    "attribution_ablation": "frozen root-only mask-DP semantics with same accelerated common stage",
+    "no_benefit_claim": true
+  },
+  "completion_contract": {
+    "remove": "Every selected region comparable with node v, including entire selected ancestor",
+    "external": "Unchanged nonconflicting incumbent regions only",
+    "union_risk": "world multiplicity or direct OR; never subtract or XOR union masks",
+    "ties": [
+      "max utility numerator",
+      "min full physical cost",
+      "min exact failure mass",
+      "min canonical incidence code"
+    ],
+    "epsilon_schedule": [
+      [
+        1,
+        50
+      ],
+      [
+        1,
+        20
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "local_pruning": "incumbent-independent exact C12 clarified Pareto rules only",
+    "cache_completion_key": [
+      "epsilon",
+      "incumbent version",
+      "spatial node",
+      "local state"
+    ],
+    "deadline": "complete independent validation and postvalidation clock check before atomic incumbent commit",
+    "set_dp_distinction": "Scalar per-cost winners can fail external-union risk; rejecting them does not alter envelope objective exactness."
+  },
+  "prospective_first_checkpoint": {
+    "run_id": "C13B1_SUPPORTIVE_62001_m16_c00_a1",
+    "classification": "already observed adaptive development; not a new or untouched sample",
+    "builder_inside_common_clock": "original frozen development_context('SUPPORTIVE', 62001, 16, 0)",
+    "retained_native_file_sha256": "bfdf53eb349ea6fdcf77a111cab9749e95d07823cd29d30ce44f5912634e449b",
+    "generated_native_c_order_array_sha256": "66bdf8d47e9c51e75c0f6132e5d23dee2979cf8b25a2d9042daffab0ba14687d",
+    "candidate_and_controls_timed_attempts": 1,
+    "arm_order": [
+      "completed_mask_dp",
+      "milp",
+      "completed_set_dp",
+      "greedy",
+      "root_only_mask_dp"
+    ],
+    "rotation": "(seed_index+context_index+scale_index) mod5",
+    "reference": "reuse existing numerical certificate at identical native hash; its previous cost and non-independent optimality caveat remain visible",
+    "new_context_or_seed_authorized_here": false,
+    "first_checkpoint_is_effect_gate": false
+  },
+  "preserved_scientific_requirements": {
+    "field_law_and_generator": "frozen C12 config_v002 unchanged",
+    "original_N3": "regional magnitude and nonlinear heterogeneity on one common native field",
+    "time_seconds_per_context_per_arm": 1,
+    "primary_epsilon": 0.05,
+    "physical_budget": "m*m/2 native supports",
+    "required_mean_gain_questions": 1,
+    "required_relative_gain": 0.05,
+    "required_primary_cells": "both supportive m32 seeds, eight contexts each",
+    "sign_flip": "all256 patterns; p<=.05/3 versus each of three genuine controls; original symmetry assumption",
+    "C_H_nonleaf_utility_fraction_min_each": 0.1,
+    "null": "exact abstention all4epsilon",
+    "reserved_seed_72001": "unopened; no authority added",
+    "fitted_calibrated_real_S5": "future dependencies, not passed"
+  },
+  "prospective_resources_not_activated_here": {
+    "C13B_correctness_proposed_cpu_s": 30,
+    "C13B_correctness_proposed_external_wall_s": 90,
+    "requires_hub_finite_card": true,
+    "old_C12_deterministic_conservative_charge_s": 56.5786607,
+    "old_C12_science_conservative_cpu_charge_s": 4.274669999988234,
+    "old_C12_science_external_wall_charge_s": 15.4200943,
+    "science_cumulative_caps_cpu_wall_s": [
+      900,
+      1800
+    ],
+    "no_budget_reset": true
+  },
+  "negative_evidence_preserved": [
+    "C9 benefit/null gate failure",
+    "C11 uncensored identity and STOP-REVISE",
+    "C12 common-stage infeasibility and zero timed-arm comparisons"
+  ],
+  "known_limitations": [
+    "No independent runtime model telemetry",
+    "No new primary literature review",
+    "No full reread of HiGHS adapter body",
+    "Result selected IDs not independently native-audited by this child",
+    "No actual C13 implementation, timing, scientific comparison or initial effect"
+  ],
+  "verification": {
+    "md_read_back_in_full": true,
+    "parent_review_incorporated": [
+      "complete ancestor removal",
+      "cache callbacks use current outside incumbent",
+      "SET decomposition remains different",
+      "original generator/native construction inside charged common clock"
+    ],
+    "json_parse": "validated after write by same Python json library; independent external parse/hash check follows"
+  },
+  "artifacts": [
+    {
+      "path": "workstreams/method_innovation/C13_OPERATIONAL_REVISION_v001.md",
+      "bytes": 20366,
+      "sha256": "bc406984ef41303c3dce4d1796fe103d486379eb418d8172cd498f3ee7dd5007"
+    },
+    {
+      "path": "workstreams/method_innovation/C13_OPERATIONAL_REVISION_v001.json",
+      "hash_policy": "external SHA256 reported after freeze; no recursive self-hash"
+    }
+  ]
+}

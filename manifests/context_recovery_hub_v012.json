@@ -1,0 +1,32 @@
+{
+  "schema": "virtualst.hub_context_recovery.v12",
+  "recorded_utc": "2026-09-25T17:32:49.4975168Z",
+  "full_mandate_read": true,
+  "full_plan_read": true,
+  "plan_version_read": "4.14",
+  "decision_sections": [
+    "D034",
+    "D071",
+    "D072",
+    "D073"
+  ],
+  "read_depth": "Full mandate and plan in two bounded segments each; complete C13 design/card/common source/tests/receipt; live C12 config/diagnosis/replay. C12 immutable solver full read retained in v011 and current hash binding checked in C13A receipt, not reread in full here.",
+  "hashes": {
+    "AGENTS.md": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f",
+    "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "PLAN.md": "ed9d63b8339e78cccef42c14b849c25d6c25baf019eb899dce4f43d3a491876d",
+    "STATE.md": "19ee9f2926d2055a5b54ca97c01e1c40318d3d8707cf2581627e86b7e219701f",
+    "HANDOFF_N3.md": "021de68b4a4d04af36dd380eb1befbe46025a7a3629c597805a6957016d918ea",
+    "DECISIONS.md": "46c0308eec2a97de921bdebb667a5e6e215ad51cddf0ad344078a1d8fbb1d2b6",
+    "coordination/hub/C13B_IMPLEMENTATION_PROMPT.md": "fbe8fc8b787d3f949a466a1ae885f5600ac34400dcfacb7538f8f8891051ae97",
+    "workstreams/method_innovation/C13_OPERATIONAL_REVISION_v001.md": "bc406984ef41303c3dce4d1796fe103d486379eb418d8172cd498f3ee7dd5007",
+    "src/c13_common_preparation.py": "a7f2288d917ec6478405a702f386f5d706be726aa4b265130e59bd39656a01ac",
+    "tests/test_c13_common_preparation.py": "5b91294abe867b796f60cfa3725e9252b93dbe1edc98616291f99cea3bd40dd2",
+    "experiments/C13_COMMON_PREPARATION/receipt_v001.json": "c16c536f7eb4f9ac1348ec8289a23f7c499ee1b268021c246a6b2bc5f7808895",
+    "experiments/C12_REPORT_PLANNING/config_v002.json": "97fda52184ebbd3f93e013cfff2d19c226d4c4426c67ac607c24bc3a747c5b9f",
+    "experiments/C12_REPORT_PLANNING/first_context_diagnosis_v001.md": "091dc58f9cd115f53b9b14ad4c879cdf23eaa6988a27c7dfb6974ef2635d30eb",
+    "coordination/hub/C12_FIRST_CONTEXT_REPLAY_v001.json": "a4115993c3865431da942e20181cc8441c512a68861ea7cc45c8ee9760602e95"
+  },
+  "git_head": "ddf3f542726dc005ed313b4df4c5ae4320581664",
+  "reconciliation": "C12 frozen infeasible; C13 design and exact common tool now frozen. PLAN4.14/D073 grants deterministic C13B only. Core state lags at4.13 and will be reconciled with fresh worker dispatch. No scientific release or target-effect pass."
+}

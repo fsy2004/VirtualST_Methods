@@ -16,11 +16,11 @@
   },
   "active": [
     {
-      "agent": "/root/c12_report_planning",
-      "model": "gpt-6-astra",
+      "id": "01a0d931-7860-75b3-84ba-c15df534418c",
+      "model": "gpt-6-sol",
       "effort": "ultra",
-      "scope_card": "coordination/hub/C12_REPORT_PLANNING_ALTERNATIVE_PROMPT.md",
-      "phase": "independent alternative design; no scientific runs"
+      "scope_card": "coordination/hub/C12_IMPLEMENTATION_PROMPT.md",
+      "phase": "deterministic preparation only; science held"
     }
   ],
   "frozen": [
@@ -57,6 +57,16 @@
       "id": "01a0d917-6631-7f70-82f1-92ff84f997a7",
       "scope": "coordination/hub/C11B_EXACT_METHOD_TEST_PROMPT.md",
       "status": "complete_frozen_no_scientific_run"
+    },
+    {
+      "agent": "/root/c12_report_planning",
+      "scope": "C12 method MD/JSON",
+      "status": "complete_frozen_no_runs"
+    },
+    {
+      "agent": "/root/c12_method_check",
+      "scope": "C12 independent methodcheck MD/JSON",
+      "status": "complete_frozen_design_no_blocker_finalsource_pending"
     }
   ],
   "sidebar_section": "24e5a793-f3cd-4b58-813a-5197171c5776"

@@ -2,14 +2,14 @@
 
 Research toward a substantive histology-to-spatial-expression improvement. N3 seeks useful regional molecular contrasts, gradients and heterogeneity reports on new patients under explicit information, patient-risk and physical-cost constraints. Nature Methods is a design standard, not an achieved rating.
 
-PLAN4.11 is the active plan. C9 completed six repaired artificial development blocks and failed the unchanged target-benefit gate against strong controls; the reserved check remains unopened. C10 reconstructed documented AI-assisted discovery workflows and proposed a broader native-report path learner. C11 generic tools pass ten deterministic checks; its corrected learner collapses to a strong native control, so the learned experiment stops for revision. C12 now investigates a different spatial report-planning algorithm; no efficacy claim exists. Borrowed mathematics is welcome; neither a paradigm name nor a computational test establishes scientific benefit.
+PLAN4.12 is the active plan. C9 completed six repaired artificial development blocks and failed the unchanged target-benefit gate against strong controls; the reserved check remains unopened. C10 reconstructed documented AI-assisted discovery workflows and proposed a broader native-report path learner. C11 generic tools pass ten deterministic checks; its corrected learner collapses to a strong native control, so the learned experiment stops for revision. C12 has frozen a joint-failure spatial report planner and is implementing a finite known-law comparison against strong solvers; no efficacy claim exists. Borrowed mathematics is welcome; neither a paradigm name nor a computational test establishes scientific benefit.
 
 ## Current entry points
 
 - USER_RESEARCH_PROMPT.md: full mandate; AGENTS.md: recovery and evidence rules.
 - PLAN.md / STATE.md / HANDOFF_N3.md: current route, exact work and ownership.
-- DECISIONS.md: D061 effect criterion, D064 basic-gate priority, D065 persistence, D066 C9 execution, D067 bolder discovery/context cleanup, D068 C9 failure, D069 C11 tool/identity outcome.
-- coordination/hub/C12_REPORT_PLANNING_ALTERNATIVE_PROMPT.md: active exact design scope and budget; C11A/B cards and frozen results preserve prior work.
+- DECISIONS.md: D061 effect criterion, D064 basic-gate priority, D065 persistence, D066 C9 execution, D067 bolder discovery/context cleanup, D068 C9 failure, D069 C11 tool/identity outcome, D070 C12 planning discriminator.
+- coordination/hub/C12_IMPLEMENTATION_PROMPT.md and C12_PREFLIGHT_CLARIFICATION_v001.md: active exact implementation scope, prospective conventions and budget; frozen C12 method Section7 controls the comparison.
 - coordination/HUB_STATUS.json: actual task progress and sync status.
 - archive/20260925_plan_history/INDEX.json: superseded plan/core snapshots, preserved with hashes.
 

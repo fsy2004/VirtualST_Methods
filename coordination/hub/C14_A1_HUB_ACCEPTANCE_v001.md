@@ -1,0 +1,9 @@
+# C14-A1 source acceptance
+
+2026-09-26 Asia/Shanghai. Root hub reviewed the full final source and tests, exact card and independent mathematical review. Six literal fixture groups passed on the final test source. Source, test and config match their three frozen snapshots. Accepted source SHA256 `71097252bc44b987fd18460e76fa8d93ac2b4aa8f193955afdaabaee2273fdf5`; test `bec6e96b313f1415ca1f38b995ded161987818b59dbb2d3dc45f64e5326d423a`; config `d4b96f840fc6a5b79d9e0dcd31d51b3ffda5d9c8dec9e7a437920b8fefc0948d`.
+
+Root checked analytic gradient composition, equal-patient weighting, fit-only scales, direct-head correction, exact report utility/cost ordering, rank cases, timeout invalidation and model/role binding. Pre-first-run source fixes included positive-normalized refinement thresholds, strict probability-weight tolerances, duplicate variance metadata rejection, calibration binding and exact constant-column handling. Final tests add required alias/refinement and all-infeasible-bank assertions without changing the source.
+
+Three charged attempts: 1.859375 whole-process CPU seconds and11.5565679 external wall seconds; observed peak73355264 bytes. Attempt1 post-exit peak unavailable; repeat2 measured live peak; attempt3 verified necessary fixture coverage. These are implementation checks, not three scientific replications. No bug-repair revision or scientific fit occurred. No additional suite run is required for this acceptance.
+
+Verdict: ACCEPT-DETERMINISTIC-C14-A1. No benefit, real S5, novelty or full N3 pass follows. Source-level packet identities are necessary but a later scientific bank/role manifest remains required. The narrow C7 route needs its explicit one-interval-one-question adapter, genuine continuous competitors and separately frozen execution. A1 source and snapshots remain unchanged.

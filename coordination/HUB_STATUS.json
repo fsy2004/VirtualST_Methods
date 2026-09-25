@@ -1,17 +1,17 @@
 {
   "schema": "virtualst.hub_status.v2",
-  "updated_utc": "2026-09-26T02:45:40.382429+08:00",
+  "updated_utc": "2026-09-26T03:18:25.744178+08:00",
   "hub_task": "01a0d6d2-d079-7a30-8388-e521aca6e7c4",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "phase": "C14_A1_deterministic_implementation_and_narrow_learned_card",
-  "plan_version": "4.17",
-  "plan_sha256": "72f09be49c4dc4ed659c1f4d5e9c4831da8fc7c17c48cd8d7be9744482d8d219",
+  "phase": "C14_C7_source_implementation_and_independent_contract_review",
+  "plan_version": "4.18",
+  "plan_sha256": "88db47d9eb1486e553092f7c96d7c4bd743c5091d6913c00f22a5fefe0e9eb25",
   "historical_status_snapshot": {
     "git_commit": "3c6f8adec61122e569994939390a27bf9e940b34",
     "path": "coordination/HUB_STATUS.json"
   },
   "authoritative_owners": "coordination/ACTIVE_TASKS.json",
-  "latest_recovery": "manifests/context_recovery_hub_v013.json",
+  "latest_recovery": "manifests/context_recovery_hub_v014.json",
   "innovation_priority": "D061: N3 target optimization effect beyond strong actual methods at matched information/risk/cost; borrowed methods/theory allowed, no component-novelty veto",
   "latest_user_amendment": "coordination/hub/USER_BOLDER_DISCOVERY_20260925.json",
   "last_verified_sync": {
@@ -19,7 +19,7 @@
     "private": true,
     "receipt": "work/hub_sync_v4_14.json"
   },
-  "sync_status": "Local C13 commitfe353c2; three network-failed pushes; remote20dae8e verified. C14 active files excluded",
+  "sync_status": "Local2488ddbd contains C13closeout/C14design; four network-failed pushes; remote20dae8e lastverified",
   "server_needed": false,
   "c9": {
     "status": "complete_frozen_development_gate_failed",
@@ -102,10 +102,10 @@
     "implementation_scope": "complete_frozen"
   },
   "pending_agents_or_runs": [
-    "Sol C14-A1 deterministic implementation active",
-    "Astra exact narrow C7 learned-effect card design active"
+    "Sol C14-C7 source-only implementation",
+    "Astra independent C14-C7 contract review"
   ],
-  "next_action": "Complete C14-A1 and independent review; prospectively freeze narrow unchanged-law learned discriminator before outcomes",
+  "next_action": "Accept source/config before literal/integration invocation, table before any patient draws, nine SUP fit/tune before cal/eval",
   "c13": {
     "agent": "/root/c13_operational_revision",
     "model": "gpt-6-astra",
@@ -142,7 +142,7 @@
     "model": "gpt-6-astra",
     "effort": "ultra",
     "card": "coordination/hub/C14_BOLD_RECONSTRUCTION_PROMPT.md",
-    "status": "design_frozen_A1_released_no_science",
+    "status": "A1_source_accepted_no_scientific_effect",
     "science_runs": 0,
     "method_sha256": "4ac6478ceb4d6ba2a43b7426443fba24300b23564d30fdbc284f4c4dc42778e5",
     "implementation_card": "coordination/hub/C14A_IMPLEMENTATION_PROMPT.md",
@@ -151,8 +151,23 @@
     "implementation_dispatch_accepted": true,
     "independent_review_status": "complete_frozen_PROCEED_A1_under_clarified_card",
     "independent_review_md_sha256": "71502aa6999ed809970291bfb9302612440bc793847054f4cc3935dca59a43eb",
-    "precision_card_sha256": "706b639e4beb0316d29877d4aaf210f4056e894bb9fdb30f3166c344e56969c1"
+    "precision_card_sha256": "706b639e4beb0316d29877d4aaf210f4056e894bb9fdb30f3166c344e56969c1",
+    "implementation_status": "accepted_frozen",
+    "source_sha256": "71097252bc44b987fd18460e76fa8d93ac2b4aa8f193955afdaabaee2273fdf5",
+    "deterministic_cpu": 1.859375,
+    "deterministic_external_wall": 11.5565679,
+    "acceptance": "coordination/hub/C14_A1_HUB_ACCEPTANCE_v001.md"
   },
   "creative_prompt": "coordination/prompts/N3_CREATIVE_METHOD_PROMPT_v003.md",
-  "worker_capacity_note": "Fresh narrow-card spawn and completed-designer followup both rejected thread limit; active reviewer continued sequentially in separate new paths after freezing review"
+  "worker_capacity_note": "Fresh short Sol and Astra agents accepted after preceding workers froze and completed.",
+  "c14_c7": {
+    "status": "source_only",
+    "card": "coordination/hub/C14_C7_LEARNED_EFFECT_CARD_v001.md",
+    "implementation_card": "coordination/hub/C14_C7_IMPLEMENTATION_PROMPT.md",
+    "science_invocations": 0,
+    "new_roles_generated": 0,
+    "cpu_cap": 120,
+    "external_wall_cap": 300,
+    "effect_pass": false
+  }
 }

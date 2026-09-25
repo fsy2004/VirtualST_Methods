@@ -16,26 +16,22 @@
   },
   "active": [
     {
-      "agent": "/root/c14_method_review",
-      "model": "gpt-6-astra",
-      "effort": "ultra",
-      "phase": "same_turn_narrow_learned_card_design_no_runs",
-      "scope": [
-        "coordination/hub/C14_C7_LEARNED_EFFECT_CARD_v001.md",
-        "coordination/hub/C14_C7_LEARNED_EFFECT_CARD_v001.json"
-      ],
-      "dispatch_accepted": true,
-      "completed_scope": [
-        "coordination/hub/C14_INDEPENDENT_METHOD_REVIEW_v001.md",
-        "coordination/hub/C14_INDEPENDENT_METHOD_REVIEW_v001.json"
-      ]
-    },
-    {
-      "agent": "/root/c14_implementation",
+      "agent": "/root/c14_c7_implementation",
       "model": "gpt-6-sol",
       "effort": "ultra",
-      "phase": "deterministic_C14_A1_only",
-      "scope_card": "coordination/hub/C14A_IMPLEMENTATION_PROMPT.md",
+      "scope_card": "coordination/hub/C14_C7_IMPLEMENTATION_PROMPT.md",
+      "phase": "source_only_before_root_release",
+      "dispatch_accepted": true
+    },
+    {
+      "agent": "/root/c14_c7_contract_review",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "scope": [
+        "coordination/hub/C14_C7_CONTRACT_REVIEW_v001.md",
+        "coordination/hub/C14_C7_CONTRACT_REVIEW_v001.json"
+      ],
+      "phase": "independent_contract_review_no_runs",
       "dispatch_accepted": true
     }
   ],
@@ -145,6 +141,31 @@
         "coordination/hub/C13_CLOSEOUT_INVENTORY_v001.md",
         "coordination/hub/C13_CLOSEOUT_INVENTORY_v001.json"
       ],
+      "dispatch_accepted": true,
+      "status": "complete_frozen"
+    },
+    {
+      "agent": "/root/c14_method_review",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "phase": "same_turn_narrow_learned_card_design_no_runs",
+      "scope": [
+        "coordination/hub/C14_C7_LEARNED_EFFECT_CARD_v001.md",
+        "coordination/hub/C14_C7_LEARNED_EFFECT_CARD_v001.json"
+      ],
+      "dispatch_accepted": true,
+      "completed_scope": [
+        "coordination/hub/C14_INDEPENDENT_METHOD_REVIEW_v001.md",
+        "coordination/hub/C14_INDEPENDENT_METHOD_REVIEW_v001.json"
+      ],
+      "status": "complete_frozen"
+    },
+    {
+      "agent": "/root/c14_implementation",
+      "model": "gpt-6-sol",
+      "effort": "ultra",
+      "phase": "deterministic_C14_A1_only",
+      "scope_card": "coordination/hub/C14A_IMPLEMENTATION_PROMPT.md",
       "dispatch_accepted": true,
       "status": "complete_frozen"
     }

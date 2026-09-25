@@ -1,0 +1,304 @@
+{
+  "schema": "C14-C7-learned-effect-card-v001",
+  "owner": "/root/c14_method_review",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "assigned_model": "gpt-6-astra",
+  "assigned_effort": "ultra",
+  "independent_runtime_telemetry": "unavailable",
+  "status": "PROPOSED_EXACT_CARD_AWAITING_ROOT_SOURCE_RELEASE",
+  "science_released": false,
+  "card_md_sha256": "3111b520dc038761570662d9cd1a66233132b9effd0d666c8e9cdf288a5f7f49",
+  "recovery": {
+    "completed_utc": "2026-09-25 18:55:55 UTC",
+    "checkpoint_due_utc": "2026-09-25 19:07:55 UTC",
+    "full_read": [
+      "USER_RESEARCH_PROMPT.md",
+      "PLAN.md4.17",
+      "STATE.md",
+      "src/c7b_native_query_comparison.py lines1-680",
+      "experiments/C7_NATIVE_QUERY/config.json lines1-316",
+      "workstreams/validation_design/C7B_COMPARISON_v001.md"
+    ],
+    "prior_current_batch_full_read": [
+      "AGENTS.md",
+      "workstreams/method_innovation/C14_BOLD_RECONSTRUCTION_v001.md/json",
+      "coordination/hub/C14A_IMPLEMENTATION_PROMPT.md including final clause8"
+    ],
+    "decisions": [
+      "D034",
+      "D075",
+      "D076"
+    ],
+    "memory_used": false
+  },
+  "sources": [
+    {
+      "path": "src/c7b_native_query_comparison.py",
+      "sha256": "5e1ae7e87cea8e98f9ac91b40bdadc7be604d80c7f5998ba9c6939a968f1c4ac"
+    },
+    {
+      "path": "src/c7_lift_mixture.py",
+      "sha256": "0b78bcb5b5b873e5eace72a8a1a43f069d641b45391018d8689d836fdeecc00d",
+      "read_depth": "hash only; helper not reread"
+    },
+    {
+      "path": "experiments/C7_NATIVE_QUERY/config.json",
+      "sha256": "35af166e90365f450005f157e34add027b9e49e29ae3d335ea853ad0bd060aad"
+    },
+    {
+      "path": "workstreams/validation_design/C7B_COMPARISON_v001.md",
+      "sha256": "69e6aa522f89c14580e70684bd076473dfe4bac38feb66780dac57a0b6ca062d"
+    },
+    {
+      "path": "workstreams/method_innovation/C14_BOLD_RECONSTRUCTION_v001.md",
+      "sha256": "4ac6478ceb4d6ba2a43b7426443fba24300b23564d30fdbc284f4c4dc42778e5"
+    },
+    {
+      "path": "coordination/hub/C14A_IMPLEMENTATION_PROMPT.md",
+      "sha256": "706b639e4beb0316d29877d4aaf210f4056e894bb9fdb30f3166c344e56969c1"
+    },
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "72f09be49c4dc4ed659c1f4d5e9c4831da8fc7c17c48cd8d7be9744482d8d219"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "6721f7cdaba71cf0cc089551ab5c69d25db2c7d9383ebe3718eb60fe4d686145"
+    },
+    {
+      "path": "DECISIONS.md",
+      "sha256": "d163b9145ecae644b259d4e3d36f04c273aa5908c443f0d3a2c1b82707913c4b"
+    }
+  ],
+  "scientific_object": "Narrow artificial residual-tolerance learned-action effect; no full N3/heterogeneity/real S5 pass",
+  "unchanged_processes": {
+    "SUPPORTIVE": [
+      0.8,
+      0.8
+    ],
+    "NULL": [
+      0,
+      0
+    ],
+    "HOSTILE-TYING": [
+      0.15,
+      1.2
+    ]
+  },
+  "questions": {
+    "unique": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q7"
+    ],
+    "Q6_alias": [
+      "Q1",
+      "Q3"
+    ],
+    "truth": "One interval question abs(a*(Y-mu))<=tau",
+    "margin": "tau-abs(a*(Y-mu))",
+    "thresholds": {
+      "Q1": 0.5,
+      "Q2": 0.5,
+      "Q3": 0.5,
+      "Q4": 0.4,
+      "Q5": 0.6,
+      "Q7": 0.5
+    },
+    "cost_cap": 2,
+    "library_including_empty": 29,
+    "training_complete_reports": 28,
+    "utility_ceiling": 4,
+    "C": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4",
+      "Q7"
+    ],
+    "G": [
+      "Q5"
+    ],
+    "H": [],
+    "nonleaf": [
+      "Q4",
+      "Q5"
+    ],
+    "adapter_required": true
+  },
+  "roles": [
+    [
+      "dictionary_fit",
+      0,
+      48
+    ],
+    [
+      "dictionary_tune",
+      1,
+      48
+    ],
+    [
+      "weight_fit",
+      2,
+      16
+    ],
+    [
+      "weight_tune",
+      3,
+      8
+    ],
+    [
+      "calibration",
+      4,
+      39
+    ],
+    [
+      "evaluation",
+      5,
+      64
+    ]
+  ],
+  "rng": {
+    "root_seed": 86401,
+    "spawn_key": "(14,1,process_index,role_index)",
+    "process_index": {
+      "SUPPORTIVE": 0,
+      "NULL": 1,
+      "HOSTILE-TYING": 2
+    },
+    "api": "default_rng(SeedSequence(...)); PCG64",
+    "draw_order": "all contexts; all component uniforms; n-by6 normals",
+    "bootstrap_seed": 86402,
+    "old_seeds_closed": [
+      1729,
+      1730,
+      1731
+    ],
+    "freshness_check": "No exact86401/86402 hit in existing experiment config/manifest/execution JSON search; root checks live before release"
+  },
+  "particle_packet": {
+    "count": 39,
+    "per_component_center_weight": "1/7",
+    "axis_weights": "1/14 each for 12 signed axes",
+    "axis_offset": "sqrt(7)*Cholesky[:,axis]",
+    "outer_weights": "original context mixture pi",
+    "dictionary_fit_rule": "original UNTIED-NATIVE21x21 grid and four penalties/native tune rule",
+    "constant_phi": "nonintercept nominal-margin and total-area columns become zero"
+  },
+  "estimators": [
+    "C14-CANDIDATE",
+    "PARTICLE-BASE",
+    "NATIVE-SHARED-TILT",
+    "FLEX-NATIVE-TILT",
+    "FLEX-EVENT-NATIVE-TILT",
+    "DIRECT-TWO-HEAD",
+    "CONT-NATIVE",
+    "CONT-MOMENT",
+    "CONT-EVENT-NATIVE"
+  ],
+  "continuous_controls": {
+    "native_fit_n": 64,
+    "native_tune_n": 56,
+    "gamma_grid": "0,.1,...,2",
+    "penalties": [
+      0,
+      1,
+      10,
+      "exact_tie"
+    ],
+    "event_objective": "mean28report deltaBCE+.01 nativeNLL/6+penalty*(gm-gp)^2",
+    "event_tune": "unsmoothed joint report BCE",
+    "moment": "original native NLL grid fit; selected-gamma event scoring only"
+  },
+  "integration": {
+    "method": "component-wise at most two nested conditional Gaussian one-dimensional quad; no marginal products",
+    "grid_component_objects": 4816,
+    "moment_additional_max": 336,
+    "true_hostile_minus_audit": 112,
+    "total_object_max": 5264,
+    "tolerances": [
+      1e-8,
+      1e-10
+    ],
+    "quad_limit": 100,
+    "agreement_max": 0.000001,
+    "error_estimate_max": 0.000001,
+    "error_accumulation": "outer probability error plus outer integral of inner error weighted by marginal density plus that integral error",
+    "rigorous_enclosure": false,
+    "table_common_preparation_charged": true
+  },
+  "policy": {
+    "epsilon": [
+      0.02,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "proposal_selector": "highest expected distinct-correct-question sum; lower cost; lower rho; canonical ID",
+    "calibration_n": 39,
+    "calibration_rank": 38,
+    "alpha": 0.05,
+    "strict_release": true,
+    "calibration_timeout": "invalidate entire calibration/no quantile/no release",
+    "evaluation_timeout": "suppress all output utility0 latency failure",
+    "per_report_call_wall_seconds": 1
+  },
+  "gates": {
+    "primary_process": "SUPPORTIVE",
+    "comparisons": 8,
+    "absolute_gain_min": 1,
+    "relative_gain_min": 0.05,
+    "bootstrap_replicates": 5000,
+    "bootstrap_order_rank": 32,
+    "bootstrap_tail_alpha": 0.00625,
+    "candidate_one_sided_CP_upper_max": 0.05,
+    "min_C_fraction": 0.1,
+    "min_G_fraction": 0.1,
+    "min_nonleaf_fraction": 0.1,
+    "H_absent": "Full C14-L1 applicability remains unpassed regardless of narrow result",
+    "boundary_processes": "NULL then HOSTILE only if supportive passes",
+    "no_old_null_abstention_rule": true,
+    "positive_label": "PASS-NARROW-C7-LEARNED-DEVELOPMENT"
+  },
+  "resource_caps": {
+    "process_cpu_seconds": 120,
+    "external_wall_seconds": 300,
+    "memory_mib": 512,
+    "new_outputs_mib": 32,
+    "threads": 1,
+    "repairs_before_cal_eval": 1,
+    "budget": "proposed suballocation of live science remainder, not reset",
+    "timing_feasibility": "unmeasured"
+  },
+  "checkpoints": [
+    "source/adapter/law hashes and29library check before draws",
+    "charged integration table before patient draws if needed",
+    "supportive all9fit/tune plus approximation audit before cal/eval generation",
+    "NULL/HOSTILE each fit/tune before cal/eval only after supportive pass"
+  ],
+  "operations_this_design": {
+    "source_reads": true,
+    "source_imports": 0,
+    "scientific_runs": 0,
+    "new_draws": 0,
+    "native_outcome_arrays_read": 0,
+    "network": 0,
+    "git": 0,
+    "install": 0,
+    "source_or_core_edits": 0
+  },
+  "retained_limits": [
+    "Old C7 and C13 records/seeds/budgets unchanged",
+    "Old Q6 report-count utility not reused as deduplicated result",
+    "No source-only proof of insufficient supportive headroom",
+    "No measured numerical feasibility",
+    "Source adapter and root acceptance still required"
+  ]
+}

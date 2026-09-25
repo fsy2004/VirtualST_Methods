@@ -1,0 +1,15 @@
+{
+  "schema": "c14-a1-deterministic-config-v001",
+  "scope": "implementation behavior only; no scientific data generation or efficacy evaluation",
+  "method": "workstreams/method_innovation/C14_BOLD_RECONSTRUCTION_v001.md",
+  "controlling_card": "coordination/hub/C14A_IMPLEMENTATION_PROMPT.md",
+  "fixture_groups": 6,
+  "main_estimators": ["base", "shared_native", "flex_native", "flex_event_native", "direct", "candidate"],
+  "event_only": "literal identity fixture only",
+  "python": "C:/Users/fsy/AppData/Local/Programs/Python/Python312/python.exe -B -X utf8",
+  "test": "tests/test_c14_error_law_tilt.py",
+  "threads": 1,
+  "limits": {"whole_process_cpu_seconds": 30, "external_wall_seconds": 90, "peak_bytes": 536870912, "outputs_bytes": 8388608},
+  "allowed_repairs": 1,
+  "scientific_runs": 0
+}

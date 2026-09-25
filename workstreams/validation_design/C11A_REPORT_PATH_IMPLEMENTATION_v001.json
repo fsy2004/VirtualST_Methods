@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "task": "C11A generic native report-path implementation",
+  "task_id": "01a0d931-7860-75b3-84ba-c15df534418c",
+  "timestamp_utc": "2026-09-25T16:00:01Z",
+  "repo": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "git_branch_at_receipt": "main",
+  "git_head_at_receipt": "3c6f8adec61122e569994939390a27bf9e940b34",
+  "ownership": [
+    "src/c11_report_paths.py",
+    "tests/test_c11_report_paths.py",
+    "workstreams/validation_design/C11A_REPORT_PATH_IMPLEMENTATION_v001.md",
+    "workstreams/validation_design/C11A_REPORT_PATH_IMPLEMENTATION_v001.json"
+  ],
+  "recovery": {
+    "full_read": [
+      "AGENTS.md",
+      "USER_RESEARCH_PROMPT.md",
+      "PLAN.md version 4.10",
+      "STATE.md",
+      "DECISIONS.md D034/D061/D065-D068",
+      "workstreams/method_innovation/C10_AI_DISCOVERY_AND_DESIGN_v001.md Sections 4-6",
+      "coordination/hub/C11A_REPORT_PATH_IMPLEMENTATION_PROMPT.md"
+    ],
+    "checked_hashes_sha256_at_receipt": {
+      "AGENTS.md": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f",
+      "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "PLAN.md": "73543af9ddb1360bccaee5ba34d91309217cdcfdbf2c5637bf71ea07019e33a8",
+      "STATE.md": "825870532dfc3f8212b500cb01869a0faf147efeb9a820045c3337cf82211702",
+      "DECISIONS.md": "0ecef9f41779ea9ac88ff427008fb057a45989c4522c08921c05a4ddbbff6e0a",
+      "coordination/hub/C11A_REPORT_PATH_IMPLEMENTATION_PROMPT.md": "473c6babecb7941b922cfc327160cc9260bc11da9610968c97b7b8deec00e0c3",
+      "workstreams/method_innovation/C10_AI_DISCOVERY_AND_DESIGN_v001.md": "02eb257873e5772a6767bfa8af4ee5c43aeeaf5e204953f31ec982f62c5133c9"
+    },
+    "reconciliation": "The hub added a C12 alternative to the live PLAN/STATE during C11A work; C11A's exact four-file scope and no-science budget remained unchanged. This receipt is within C11A ownership; a central manifests/context_recovery receipt remains hub-owned."
+  },
+  "artifacts": {
+    "src/c11_report_paths.py": {
+      "bytes": 33449,
+      "sha256": "3e3738bbe7e1b82628ab9e9e32cb787293edcbaec05cd32f2964a50f7c0ee057"
+    },
+    "tests/test_c11_report_paths.py": {
+      "bytes": 20721,
+      "sha256": "484a6f8cd1616e516e3b1831dc85c02a869104c5de7b73993f3febf1351960ad"
+    },
+    "workstreams/validation_design/C11A_REPORT_PATH_IMPLEMENTATION_v001.md": {
+      "bytes": 6608,
+      "sha256": "ba36d28c7e4c52016d3a3b370732d6ea7927c71decbc0b31843d606e46bf9cfc"
+    }
+  },
+  "runtime": {
+    "python": "3.12.5",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "numerical_threads": 1,
+    "thread_environment": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    }
+  },
+  "verification": {
+    "command": "py -3.12 -B -m unittest discover -s tests -p test_c11_report_paths.py -v",
+    "final_instrumented_runner": "py -3.12 -B -c with unittest.defaultTestLoader.discover('tests',pattern='test_c11_report_paths.py'), time.process_time, time.perf_counter and tracemalloc",
+    "final_tests_run": 10,
+    "final_failures": 0,
+    "final_errors": 0,
+    "final_exit_code": 0,
+    "final_process_cpu_seconds": 1.0,
+    "final_in_process_wall_seconds": 3.880301,
+    "final_python_traced_peak_bytes": 30533115,
+    "all_seven_test_command_wall_seconds_upper_bound": 24,
+    "three_instrumented_process_cpu_seconds_sum": 2.046875,
+    "initial_failed_assertions": [
+      {
+        "test": "test_finite_signature_cannot_identify_new_union",
+        "reason": "The desk witness was accidentally embedded in unequal physical areas, changing the numerical union contrast.",
+        "correction": "Give the quotient witness its declared equal-area grid; retain the separate unequal-area main fixture."
+      },
+      {
+        "test": "test_invalid_path_alias_refinement_and_budget",
+        "reason": "A repeated claim ID was rejected before the test's expected duplicate-question message.",
+        "correction": "Use a distinct claim ID and threshold on the same canonical question to check duplicate-question rejection."
+      }
+    ]
+  },
+  "supported_behavior": [
+    "native area-weighted directional contrast, mean/contrast interval, weighted variance",
+    "caller-supplied path additions and strict interval replacements with one mean-field witness",
+    "unique current-question value and physical union cost including references",
+    "native-truth-derived first failure and equal-patient/equal-path logistic likelihood",
+    "stable log survival and logit-to-categorical failure identity",
+    "pre-q routing, independent-role tuning/calibration, strict rank release and empty-family convention"
+  ],
+  "known_boundary": [
+    "No scientific field law, image encoder, feature serialization, exact query bank, fitted rival, or generated outcome was supplied or created.",
+    "General algebraic implication among different overlapping region descriptors is not solved; C11B's exact bank needs an alias preflight.",
+    "This implementation result is not a target-effect gate pass and does not close real-patient S5.",
+    "Final evaluation-role enforcement belongs to the next frozen learned-comparison orchestration."
+  ],
+  "prohibited_actions_used": {
+    "scientific_generation_or_learned_outcomes": false,
+    "c9_seed_41001": false,
+    "network": false,
+    "install_or_download": false,
+    "server": false,
+    "git_edit_or_sync": false,
+    "core_file_edit": false
+  }
+}

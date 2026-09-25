@@ -111,3 +111,7 @@ src/c9_order_reporting.py -text
 src/run_c9_order_reporting.py -text
 tests/test_c9_order_reporting.py -text
 archive/20260925_plan_history/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+src/c11_report_paths.py -text
+
+tests/test_c11_report_paths.py -text

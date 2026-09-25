@@ -1,6 +1,6 @@
 {
   "schema": "virtualst.active_tasks.v1",
-  "updated_date": "2026-09-25",
+  "updated_date": "2026-09-26 Asia/Shanghai",
   "note": "The frozen task_registry.json records bootstrap provenance. This file and HUB_STATUS describe current ownership. Launcher paths are not research repositories.",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
   "hub": {
@@ -15,20 +15,6 @@
     ]
   },
   "active": [
-    {
-      "id": "01a0d931-7860-75b3-84ba-c15df534418c",
-      "model": "gpt-6-sol",
-      "effort": "ultra",
-      "scope_card": "coordination/hub/C11A_REPORT_PATH_IMPLEMENTATION_PROMPT.md",
-      "phase": "generic deterministic implementation; no scientific outcomes"
-    },
-    {
-      "id": "01a0d917-6631-7f70-82f1-92ff84f997a7",
-      "model": "gpt-6-astra",
-      "effort": "ultra",
-      "scope_card": "coordination/hub/C11B_EXACT_METHOD_TEST_PROMPT.md",
-      "phase": "exact physical method/comparison design; no runs"
-    },
     {
       "agent": "/root/c12_report_planning",
       "model": "gpt-6-astra",
@@ -61,6 +47,16 @@
     {
       "id": "01a0d6d3-3784-79b2-9f45-e92fd5e0ec1f",
       "scope": "C9C allsource/config/results/tests/reports; no further runs"
+    },
+    {
+      "id": "01a0d931-7860-75b3-84ba-c15df534418c",
+      "scope": "coordination/hub/C11A_REPORT_PATH_IMPLEMENTATION_PROMPT.md",
+      "status": "complete_frozen_no_scientific_run"
+    },
+    {
+      "id": "01a0d917-6631-7f70-82f1-92ff84f997a7",
+      "scope": "coordination/hub/C11B_EXACT_METHOD_TEST_PROMPT.md",
+      "status": "complete_frozen_no_scientific_run"
     }
   ],
   "sidebar_section": "24e5a793-f3cd-4b58-813a-5197171c5776"

@@ -1,0 +1,67 @@
+{
+  "schema": "virtualst.active_tasks.v1",
+  "updated_date": "2026-09-25",
+  "note": "The frozen task_registry.json records bootstrap provenance. This file and HUB_STATUS describe current ownership. Launcher paths are not research repositories.",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "hub": {
+    "id": "01a0d6d2-d079-7a30-8388-e521aca6e7c4",
+    "model": "gpt-6-astra",
+    "effort": "ultra",
+    "owns": [
+      "core",
+      "coordination integration",
+      "Git",
+      "review integration"
+    ]
+  },
+  "active": [
+    {
+      "id": "01a0d931-7860-75b3-84ba-c15df534418c",
+      "model": "gpt-6-sol",
+      "effort": "ultra",
+      "scope_card": "coordination/hub/C11A_REPORT_PATH_IMPLEMENTATION_PROMPT.md",
+      "phase": "generic deterministic implementation; no scientific outcomes"
+    },
+    {
+      "id": "01a0d917-6631-7f70-82f1-92ff84f997a7",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "scope_card": "coordination/hub/C11B_EXACT_METHOD_TEST_PROMPT.md",
+      "phase": "exact physical method/comparison design; no runs"
+    },
+    {
+      "agent": "/root/c12_report_planning",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "scope_card": "coordination/hub/C12_REPORT_PLANNING_ALTERNATIVE_PROMPT.md",
+      "phase": "independent alternative design; no scientific runs"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "01a0d6d3-336f-73f0-a5ac-e74e7b11c480",
+      "scope": "C0-C9A historical method artifacts; no pending write task"
+    },
+    {
+      "id": "01a0d4d3-eeae-7600-a68f-9add1686e148",
+      "scope": "bootstrap read-only"
+    },
+    {
+      "agent": "/root/c9_code_review",
+      "scope": "C9_IMPLEMENTATION_REVIEW_v001.md/json"
+    },
+    {
+      "agent": "/root/cleanup_inventory_c10",
+      "scope": "C10_CLEANUP_INVENTORY_v001.md/json"
+    },
+    {
+      "id": "01a0d917-6631-7f70-82f1-92ff84f997a7",
+      "scope": "C10 reports/prompt, despite active new C11B scope"
+    },
+    {
+      "id": "01a0d6d3-3784-79b2-9f45-e92fd5e0ec1f",
+      "scope": "C9C allsource/config/results/tests/reports; no further runs"
+    }
+  ],
+  "sidebar_section": "24e5a793-f3cd-4b58-813a-5197171c5776"
+}

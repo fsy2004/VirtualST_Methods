@@ -1,26 +1,20 @@
 # VirtualST Methods
 
-Research toward a substantive histology-to-spatial-expression improvement. The selected N3 direction seeks reliable molecular reports across patients and physical query supports under explicit information, error-risk and measurement-cost constraints. Nature Methods is a design standard, not an achieved rating.
+Research toward a substantive histology-to-spatial-expression improvement. N3 seeks useful regional molecular contrasts, gradients and heterogeneity reports on new patients under explicit information, patient-risk and physical-cost constraints. Nature Methods is a design standard, not an achieved rating.
 
-PLAN v4.5 returns to method design after the basic comparison failed to establish the intended advantage. C7A's ten implementation checks pass; C7B's nine artificial blocks show no stable tying benefit over the strong native control, with moment-Gaussian matching operational metrics in eight blocks. C8 reviews where five analogous papers first show useful advantages. Full unknown-nuisance expansion is deferred until a changed method predicts a discriminating report-level effect.
+PLAN4.10 is the active plan. C9 completed six repaired artificial development blocks and failed the unchanged target-benefit gate against strong controls; the reserved check remains unopened. C10 reconstructed documented AI-assisted discovery workflows and proposed a broader native-report path learner. Fresh Sol implementation and Astra exact experiment-design tasks now advance C11; no efficacy claim follows from its design. Borrowed mathematics is welcome; neither a paradigm name nor a computational test establishes scientific benefit.
 
-The user's D061 criterion controls the work: innovation is a useful mainline effect beyond strong actual methods in a fair comparison. Methods and mathematics may be borrowed; unprecedented components are not a gate. No current prototype has demonstrated the intended superiority.
+## Current entry points
 
-## Start here
+- USER_RESEARCH_PROMPT.md: full mandate; AGENTS.md: recovery and evidence rules.
+- PLAN.md / STATE.md / HANDOFF_N3.md: current route, exact work and ownership.
+- DECISIONS.md: D061 effect criterion, D064 basic-gate priority, D065 persistence, D066 C9 execution, D067 bolder discovery/context cleanup.
+- coordination/hub/C11A_REPORT_PATH_IMPLEMENTATION_PROMPT.md and C11B_EXACT_METHOD_TEST_PROMPT.md: exact active scopes and budgets.
+- coordination/HUB_STATUS.json: actual task progress and sync status.
+- archive/20260925_plan_history/INDEX.json: superseded plan/core snapshots, preserved with hashes.
 
-- USER_RESEARCH_PROMPT.md: complete mandate.
-- PLAN.md: single L0-L3 route through original stages 0-8, closed cards and next dependency.
-- STATE.md / HANDOFF_N3.md: current facts, ownership and recovery.
-- DECISIONS.md: D061 criterion, D062-D063 frozen comparison and D064 return-to-method decision.
-- outputs/PROJECT_MASTER_PLAN_SUMMARY.md: concise current result, limits and next step.
-- outputs/C8_EVIDENCE_CHAIN_AND_METHOD_RETURN.md: primary-paper comparison, basic-gate diagnosis and revised next dependency.
-- experiments/C7_NATIVE_QUERY/: frozen config, all results, failures and execution provenance.
-- workstreams/validation_design/C7B_COMPARISON_v001.md: full per-seed results.
-- workstreams/method_innovation/C7B_RESULT_REVIEW_v001.md: independent interpretation.
-- coordination/HUB_STATUS.json and task_registry.json: actual task owners and phase.
+## Evidence limits
 
-## Evidence and continuity
+No method has yet demonstrated the intended mainline superiority. C7's nine artificial blocks show no stable tying gain over strong native/covariance controls; C8's primary evidence-chain review motivates earlier decisive benefit testing. See outputs/C8_EVIDENCE_CHAIN_AND_METHOD_RETURN.md and experiments/C7_NATIVE_QUERY/ for frozen results. C9 was a computational directional subproblem, not a replacement of broader N3 or real-patient S5. R0's fold-specific pipelines provide no final calibration and cannot be repooled to manufacture it.
 
-C7B gave every arm true nuisance parameters and fitted only one/two scales. It establishes artificial computational behavior, not real patient or published-method superiority. Utilities must be read alongside observed risk and actual cost. Earlier D056 matched risk lookup/K4; its utility ceiling is panel-specific. R0 contains 23 source-patient groups with fold-specific pipelines and no final calibration; cross-fold pooling cannot manufacture it. All prior B09-B12, R0/R0A, D048-D056 and C0-C8 budgets are closed.
-
-The sole repository is C:/Users/fsy/Desktop/VirtualST_Methods. Hub alone integrates core/private Git; branch scopes are frozen. Historical source and negative results are preserved. Raw data, weights and caches stay out of Git. Artifacts are English; conversation is Chinese. AGENTS.md requires full mandate/plan recovery after compaction and before key decisions. A future reproduction must write to separate output paths and retain the frozen execution lineage.
+All closed experiments, unsuccessful hypotheses and source/config/attempt lineage remain preserved. Old full plan history is separated from active instructions to reduce context clutter. Raw inputs, weights and caches stay out of Git. Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; English artifacts and Chinese conversation. Hub alone integrates core/private Git, with actual remote verification; source/state claims are grounded in live files and outputs.

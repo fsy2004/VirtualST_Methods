@@ -1,0 +1,606 @@
+{
+  "blocks": {
+    "HOSTILE_31001": {
+      "arms": {
+        "GAUSS-PROBIT": {
+          "mean_abs_pgood_error_vs_oracle": 0.037593833704125924,
+          "mean_footprint": 1.015869140625,
+          "nonempty": 0.338623046875,
+          "risk": 0.05322265625,
+          "risk_99_lower": 0.04537622095984347,
+          "utility": 0.6240234375
+        },
+        "GAUSS-SHRINK": {
+          "mean_abs_pgood_error_vs_oracle": 0.03212853836549127,
+          "mean_footprint": 0.732421875,
+          "nonempty": 0.244140625,
+          "risk": 0.05029296875,
+          "risk_99_lower": 0.04266478356890233,
+          "utility": 0.43798828125
+        },
+        "KERNEL-NATIVE": {
+          "mean_abs_pgood_error_vs_oracle": 0.02861684407478139,
+          "mean_footprint": 1.07080078125,
+          "nonempty": 0.35693359375,
+          "risk": 0.0576171875,
+          "risk_99_lower": 0.04945615637836526,
+          "utility": 0.65625
+        },
+        "NATIVE-SOFTMAX": {
+          "mean_abs_pgood_error_vs_oracle": 0.035301445865382156,
+          "mean_footprint": 0.69873046875,
+          "nonempty": 0.23291015625,
+          "risk": 0.04833984375,
+          "risk_99_lower": 0.040861274434910194,
+          "utility": 0.41748046875
+        },
+        "ORACLE": {
+          "mean_abs_pgood_error_vs_oracle": 0.0,
+          "mean_footprint": 1.102294921875,
+          "nonempty": 0.367431640625,
+          "risk": 0.060546875,
+          "risk_99_lower": 0.05218392076768937,
+          "utility": 0.67431640625
+        },
+        "ORDER-PL": {
+          "mean_abs_pgood_error_vs_oracle": 0.04147933870327115,
+          "mean_footprint": 0.976318359375,
+          "nonempty": 0.325439453125,
+          "risk": 0.051025390625,
+          "risk_99_lower": 0.043341965742627185,
+          "utility": 0.599853515625
+        },
+        "PAIR-PL": {
+          "mean_abs_pgood_error_vs_oracle": 0.04129536659403839,
+          "mean_footprint": 1.015869140625,
+          "nonempty": 0.338623046875,
+          "risk": 0.05322265625,
+          "risk_99_lower": 0.04537622095984347,
+          "utility": 0.6240234375
+        },
+        "QUERY-SOFTMAX": {
+          "mean_abs_pgood_error_vs_oracle": 0.06066023607892828,
+          "mean_footprint": 0.733154296875,
+          "nonempty": 0.244384765625,
+          "risk": 0.051513671875,
+          "risk_99_lower": 0.043793675266214145,
+          "utility": 0.437255859375
+        }
+      },
+      "process": "HOSTILE",
+      "seed": 31001,
+      "supportive_comparisons": {}
+    },
+    "HOSTILE_31002": {
+      "arms": {
+        "GAUSS-PROBIT": {
+          "mean_abs_pgood_error_vs_oracle": 0.03469406651542539,
+          "mean_footprint": 0.90234375,
+          "nonempty": 0.30078125,
+          "risk": 0.04541015625,
+          "risk_99_lower": 0.038162666758284926,
+          "utility": 0.55615234375
+        },
+        "GAUSS-SHRINK": {
+          "mean_abs_pgood_error_vs_oracle": 0.029998935134508863,
+          "mean_footprint": 0.980712890625,
+          "nonempty": 0.326904296875,
+          "risk": 0.051513671875,
+          "risk_99_lower": 0.043793675266214145,
+          "utility": 0.602294921875
+        },
+        "KERNEL-NATIVE": {
+          "mean_abs_pgood_error_vs_oracle": 0.024123463317101527,
+          "mean_footprint": 0.90234375,
+          "nonempty": 0.30078125,
+          "risk": 0.04541015625,
+          "risk_99_lower": 0.038162666758284926,
+          "utility": 0.55615234375
+        },
+        "NATIVE-SOFTMAX": {
+          "mean_abs_pgood_error_vs_oracle": 0.037526910222566774,
+          "mean_footprint": 0.857666015625,
+          "nonempty": 0.285888671875,
+          "risk": 0.04345703125,
+          "risk_99_lower": 0.036368351399550754,
+          "utility": 0.5283203125
+        },
+        "ORACLE": {
+          "mean_abs_pgood_error_vs_oracle": 0.0,
+          "mean_footprint": 0.90673828125,
+          "nonempty": 0.30224609375,
+          "risk": 0.04736328125,
+          "risk_99_lower": 0.03996082512765822,
+          "utility": 0.55712890625
+        },
+        "ORDER-PL": {
+          "mean_abs_pgood_error_vs_oracle": 0.037883870876041344,
+          "mean_footprint": 0.867919921875,
+          "nonempty": 0.289306640625,
+          "risk": 0.04296875,
+          "risk_99_lower": 0.03592040167825888,
+          "utility": 0.53564453125
+        },
+        "PAIR-PL": {
+          "mean_abs_pgood_error_vs_oracle": 0.03813799218832371,
+          "mean_footprint": 0.90234375,
+          "nonempty": 0.30078125,
+          "risk": 0.04541015625,
+          "risk_99_lower": 0.038162666758284926,
+          "utility": 0.55615234375
+        },
+        "QUERY-SOFTMAX": {
+          "mean_abs_pgood_error_vs_oracle": 0.06369209772419901,
+          "mean_footprint": 0.523681640625,
+          "nonempty": 0.174560546875,
+          "risk": 0.046630859375,
+          "risk_99_lower": 0.03928608013855702,
+          "utility": 0.302490234375
+        }
+      },
+      "process": "HOSTILE",
+      "seed": 31002,
+      "supportive_comparisons": {}
+    },
+    "NULL_31001": {
+      "arms": {
+        "GAUSS-PROBIT": {
+          "mean_abs_pgood_error_vs_oracle": 0.0061166483997744285,
+          "mean_footprint": 0.113525390625,
+          "nonempty": 0.037841796875,
+          "risk": 0.0322265625,
+          "risk_99_lower": 0.026140149445359133,
+          "utility": 0.036865234375
+        },
+        "GAUSS-SHRINK": {
+          "mean_abs_pgood_error_vs_oracle": 0.021772041578698463,
+          "mean_footprint": 0.161865234375,
+          "nonempty": 0.053955078125,
+          "risk": 0.04345703125,
+          "risk_99_lower": 0.036368351399550754,
+          "utility": 0.054931640625
+        },
+        "KERNEL-NATIVE": {
+          "mean_abs_pgood_error_vs_oracle": 0.02326388888888888,
+          "mean_footprint": 0.0,
+          "nonempty": 0.0,
+          "risk": 0.0,
+          "risk_99_lower": 0.0,
+          "utility": 0.0
+        },
+        "NATIVE-SOFTMAX": {
+          "mean_abs_pgood_error_vs_oracle": 0.00040323794150967315,
+          "mean_footprint": 0.10400390625,
+          "nonempty": 0.03466796875,
+          "risk": 0.028076171875,
+          "risk_99_lower": 0.02240844606567186,
+          "utility": 0.037841796875
+        },
+        "ORACLE": {
+          "mean_abs_pgood_error_vs_oracle": 0.0,
+          "mean_footprint": 0.0,
+          "nonempty": 0.0,
+          "risk": 0.0,
+          "risk_99_lower": 0.0,
+          "utility": 0.0
+        },
+        "ORDER-PL": {
+          "mean_abs_pgood_error_vs_oracle": 0.008454066412363312,
+          "mean_footprint": 0.15234375,
+          "nonempty": 0.05078125,
+          "risk": 0.043212890625,
+          "risk_99_lower": 0.03614434432456294,
+          "utility": 0.049072265625
+        },
+        "PAIR-PL": {
+          "mean_abs_pgood_error_vs_oracle": 0.005478703736920935,
+          "mean_footprint": 0.113525390625,
+          "nonempty": 0.037841796875,
+          "risk": 0.0322265625,
+          "risk_99_lower": 0.026140149445359133,
+          "utility": 0.036865234375
+        },
+        "QUERY-SOFTMAX": {
+          "mean_abs_pgood_error_vs_oracle": 0.00020230454478071394,
+          "mean_footprint": 0.19921875,
+          "nonempty": 0.06640625,
+          "risk": 0.056884765625,
+          "risk_99_lower": 0.0487751617235271,
+          "utility": 0.0634765625
+        }
+      },
+      "process": "NULL",
+      "seed": 31001,
+      "supportive_comparisons": {}
+    },
+    "NULL_31002": {
+      "arms": {
+        "GAUSS-PROBIT": {
+          "mean_abs_pgood_error_vs_oracle": 0.0038879879412888774,
+          "mean_footprint": 0.15087890625,
+          "nonempty": 0.05029296875,
+          "risk": 0.040771484375,
+          "risk_99_lower": 0.03390790634224708,
+          "utility": 0.052978515625
+        },
+        "GAUSS-SHRINK": {
+          "mean_abs_pgood_error_vs_oracle": 0.013105679989218473,
+          "mean_footprint": 0.202880859375,
+          "nonempty": 0.067626953125,
+          "risk": 0.052734375,
+          "risk_99_lower": 0.04492382087570456,
+          "utility": 0.07373046875
+        },
+        "KERNEL-NATIVE": {
+          "mean_abs_pgood_error_vs_oracle": 0.013888888888888886,
+          "mean_footprint": 0.0,
+          "nonempty": 0.0,
+          "risk": 0.0,
+          "risk_99_lower": 0.0,
+          "utility": 0.0
+        },
+        "NATIVE-SOFTMAX": {
+          "mean_abs_pgood_error_vs_oracle": 0.002256351267066855,
+          "mean_footprint": 0.20654296875,
+          "nonempty": 0.06884765625,
+          "risk": 0.052734375,
+          "risk_99_lower": 0.04492382087570456,
+          "utility": 0.0771484375
+        },
+        "ORACLE": {
+          "mean_abs_pgood_error_vs_oracle": 0.0,
+          "mean_footprint": 0.0,
+          "nonempty": 0.0,
+          "risk": 0.0,
+          "risk_99_lower": 0.0,
+          "utility": 0.0
+        },
+        "ORDER-PL": {
+          "mean_abs_pgood_error_vs_oracle": 0.006831537153795136,
+          "mean_footprint": 0.15087890625,
+          "nonempty": 0.05029296875,
+          "risk": 0.040771484375,
+          "risk_99_lower": 0.03390790634224708,
+          "utility": 0.052978515625
+        },
+        "PAIR-PL": {
+          "mean_abs_pgood_error_vs_oracle": 0.00859241067302269,
+          "mean_footprint": 0.15087890625,
+          "nonempty": 0.05029296875,
+          "risk": 0.040771484375,
+          "risk_99_lower": 0.03390790634224708,
+          "utility": 0.052978515625
+        },
+        "QUERY-SOFTMAX": {
+          "mean_abs_pgood_error_vs_oracle": 0.00010829591470685832,
+          "mean_footprint": 0.198486328125,
+          "nonempty": 0.066162109375,
+          "risk": 0.05322265625,
+          "risk_99_lower": 0.04537622095984347,
+          "utility": 0.07177734375
+        }
+      },
+      "process": "NULL",
+      "seed": 31002,
+      "supportive_comparisons": {}
+    },
+    "SUPPORTIVE_31001": {
+      "arms": {
+        "GAUSS-PROBIT": {
+          "mean_abs_pgood_error_vs_oracle": 0.006184026201891972,
+          "mean_footprint": 3.0,
+          "nonempty": 1.0,
+          "risk": 0.040283203125,
+          "risk_99_lower": 0.03346144060130646,
+          "utility": 1.959716796875
+        },
+        "GAUSS-SHRINK": {
+          "mean_abs_pgood_error_vs_oracle": 0.013594854717228405,
+          "mean_footprint": 3.0,
+          "nonempty": 1.0,
+          "risk": 0.040283203125,
+          "risk_99_lower": 0.03346144060130646,
+          "utility": 1.959716796875
+        },
+        "KERNEL-NATIVE": {
+          "mean_abs_pgood_error_vs_oracle": 0.011747694132083007,
+          "mean_footprint": 3.0,
+          "nonempty": 1.0,
+          "risk": 0.040283203125,
+          "risk_99_lower": 0.03346144060130646,
+          "utility": 1.959716796875
+        },
+        "NATIVE-SOFTMAX": {
+          "mean_abs_pgood_error_vs_oracle": 0.021348783061610813,
+          "mean_footprint": 3.0,
+          "nonempty": 1.0,
+          "risk": 0.040283203125,
+          "risk_99_lower": 0.03346144060130646,
+          "utility": 1.959716796875
+        },
+        "ORACLE": {
+          "mean_abs_pgood_error_vs_oracle": 0.0,
+          "mean_footprint": 3.0,
+          "nonempty": 1.0,
+          "risk": 0.040283203125,
+          "risk_99_lower": 0.03346144060130646,
+          "utility": 1.959716796875
+        },
+        "ORDER-PL": {
+          "mean_abs_pgood_error_vs_oracle": 0.004021517730525602,
+          "mean_footprint": 3.0,
+          "nonempty": 1.0,
+          "risk": 0.040283203125,
+          "risk_99_lower": 0.03346144060130646,
+          "utility": 1.959716796875
+        },
+        "PAIR-PL": {
+          "mean_abs_pgood_error_vs_oracle": 0.003308410543404621,
+          "mean_footprint": 3.0,
+          "nonempty": 1.0,
+          "risk": 0.040283203125,
+          "risk_99_lower": 0.03346144060130646,
+          "utility": 1.959716796875
+        },
+        "QUERY-SOFTMAX": {
+          "mean_abs_pgood_error_vs_oracle": 0.14853583036044948,
+          "mean_footprint": 1.376953125,
+          "nonempty": 0.458984375,
+          "risk": 0.04443359375,
+          "risk_99_lower": 0.03726501373548626,
+          "utility": 0.87353515625
+        }
+      },
+      "process": "SUPPORTIVE",
+      "seed": 31001,
+      "supportive_comparisons": {
+        "GAUSS-PROBIT": {
+          "analysis_seed": 731003,
+          "counts_minus2_to_plus2": [
+            0,
+            0,
+            4096,
+            0,
+            0
+          ],
+          "draws": 10000,
+          "lower_bonferroni": 0.0,
+          "mean": 0.0
+        },
+        "GAUSS-SHRINK": {
+          "analysis_seed": 731004,
+          "counts_minus2_to_plus2": [
+            0,
+            0,
+            4096,
+            0,
+            0
+          ],
+          "draws": 10000,
+          "lower_bonferroni": 0.0,
+          "mean": 0.0
+        },
+        "KERNEL-NATIVE": {
+          "analysis_seed": 731007,
+          "counts_minus2_to_plus2": [
+            0,
+            0,
+            4096,
+            0,
+            0
+          ],
+          "draws": 10000,
+          "lower_bonferroni": 0.0,
+          "mean": 0.0
+        },
+        "NATIVE-SOFTMAX": {
+          "analysis_seed": 731005,
+          "counts_minus2_to_plus2": [
+            0,
+            0,
+            4096,
+            0,
+            0
+          ],
+          "draws": 10000,
+          "lower_bonferroni": 0.0,
+          "mean": 0.0
+        },
+        "PAIR-PL": {
+          "analysis_seed": 731002,
+          "counts_minus2_to_plus2": [
+            0,
+            0,
+            4096,
+            0,
+            0
+          ],
+          "draws": 10000,
+          "lower_bonferroni": 0.0,
+          "mean": 0.0
+        },
+        "QUERY-SOFTMAX": {
+          "analysis_seed": 731006,
+          "counts_minus2_to_plus2": [
+            0,
+            0,
+            1831,
+            81,
+            2184
+          ],
+          "draws": 10000,
+          "lower_bonferroni": 1.048907470703125,
+          "mean": 1.086181640625
+        }
+      }
+    },
+    "SUPPORTIVE_31002": {
+      "arms": {
+        "GAUSS-PROBIT": {
+          "mean_abs_pgood_error_vs_oracle": 0.009645726828023693,
+          "mean_footprint": 3.0,
+          "nonempty": 1.0,
+          "risk": 0.041259765625,
+          "risk_99_lower": 0.03435465223278142,
+          "utility": 1.958740234375
+        },
+        "GAUSS-SHRINK": {
+          "mean_abs_pgood_error_vs_oracle": 0.019296340355874537,
+          "mean_footprint": 3.0,
+          "nonempty": 1.0,
+          "risk": 0.041259765625,
+          "risk_99_lower": 0.03435465223278142,
+          "utility": 1.958740234375
+        },
+        "KERNEL-NATIVE": {
+          "mean_abs_pgood_error_vs_oracle": 0.013074538199426902,
+          "mean_footprint": 3.0,
+          "nonempty": 1.0,
+          "risk": 0.041259765625,
+          "risk_99_lower": 0.03435465223278142,
+          "utility": 1.958740234375
+        },
+        "NATIVE-SOFTMAX": {
+          "mean_abs_pgood_error_vs_oracle": 0.016771791715147696,
+          "mean_footprint": 3.0,
+          "nonempty": 1.0,
+          "risk": 0.041748046875,
+          "risk_99_lower": 0.03480167352307309,
+          "utility": 1.9580078125
+        },
+        "ORACLE": {
+          "mean_abs_pgood_error_vs_oracle": 0.0,
+          "mean_footprint": 3.0,
+          "nonempty": 1.0,
+          "risk": 0.041259765625,
+          "risk_99_lower": 0.03435465223278142,
+          "utility": 1.958740234375
+        },
+        "ORDER-PL": {
+          "mean_abs_pgood_error_vs_oracle": 0.009567526686238847,
+          "mean_footprint": 3.0,
+          "nonempty": 1.0,
+          "risk": 0.041259765625,
+          "risk_99_lower": 0.03435465223278142,
+          "utility": 1.958740234375
+        },
+        "PAIR-PL": {
+          "mean_abs_pgood_error_vs_oracle": 0.010180982799147292,
+          "mean_footprint": 3.0,
+          "nonempty": 1.0,
+          "risk": 0.041259765625,
+          "risk_99_lower": 0.03435465223278142,
+          "utility": 1.958740234375
+        },
+        "QUERY-SOFTMAX": {
+          "mean_abs_pgood_error_vs_oracle": 0.149317855279869,
+          "mean_footprint": 0.689208984375,
+          "nonempty": 0.229736328125,
+          "risk": 0.0390625,
+          "risk_99_lower": 0.032346534384857045,
+          "utility": 0.42041015625
+        }
+      },
+      "process": "SUPPORTIVE",
+      "seed": 31002,
+      "supportive_comparisons": {
+        "GAUSS-PROBIT": {
+          "analysis_seed": 731004,
+          "counts_minus2_to_plus2": [
+            0,
+            0,
+            4096,
+            0,
+            0
+          ],
+          "draws": 10000,
+          "lower_bonferroni": 0.0,
+          "mean": 0.0
+        },
+        "GAUSS-SHRINK": {
+          "analysis_seed": 731005,
+          "counts_minus2_to_plus2": [
+            0,
+            0,
+            4096,
+            0,
+            0
+          ],
+          "draws": 10000,
+          "lower_bonferroni": 0.0,
+          "mean": 0.0
+        },
+        "KERNEL-NATIVE": {
+          "analysis_seed": 731008,
+          "counts_minus2_to_plus2": [
+            0,
+            0,
+            4096,
+            0,
+            0
+          ],
+          "draws": 10000,
+          "lower_bonferroni": 0.0,
+          "mean": 0.0
+        },
+        "NATIVE-SOFTMAX": {
+          "analysis_seed": 731006,
+          "counts_minus2_to_plus2": [
+            0,
+            1,
+            4091,
+            4,
+            0
+          ],
+          "draws": 10000,
+          "lower_bonferroni": -0.00048828125,
+          "mean": 0.000732421875
+        },
+        "PAIR-PL": {
+          "analysis_seed": 731003,
+          "counts_minus2_to_plus2": [
+            0,
+            0,
+            4096,
+            0,
+            0
+          ],
+          "draws": 10000,
+          "lower_bonferroni": 0.0,
+          "mean": 0.0
+        },
+        "QUERY-SOFTMAX": {
+          "analysis_seed": 731007,
+          "counts_minus2_to_plus2": [
+            0,
+            1,
+            841,
+            206,
+            3048
+          ],
+          "draws": 10000,
+          "lower_bonferroni": 1.507891845703125,
+          "mean": 1.538330078125
+        }
+      }
+    }
+  },
+  "config_sha256": "e49e2d31e4552f87ac8b2ea49f34564ab479cf9d88e93c751be6634e6bea4579",
+  "gate": {
+    "development_pass": false,
+    "evaluation_footprint_le_3": true,
+    "null_nonempty_at_most_0_01_each_seed": false,
+    "risk_99_lower_diagnostic_any_arm_above_0_05": true,
+    "supportive_min_utility_gap_each_control_each_seed": false,
+    "supportive_oracle_at_least_0_10_correct_nonempty_each_seed": true,
+    "supportive_positive_bonferroni_lower_each_control_each_seed": false
+  },
+  "resource": {
+    "output_bytes": 4942234,
+    "peak_working_set_bytes": 98078720,
+    "scientific_cpu_seconds_all_attempts": 13.328125,
+    "scientific_external_wall_seconds_with_v1_conservative_charge": 124.7269694
+  },
+  "schema": "C9C/postrun-audit/1",
+  "verification": "all six saved blocks independently replayed from native Y/context and per-arm frozen context tables; file/source hashes verified"
+}

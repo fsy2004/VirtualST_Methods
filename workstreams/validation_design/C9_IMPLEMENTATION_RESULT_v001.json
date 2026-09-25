@@ -1,0 +1,111 @@
+{
+  "schema": "C9C/implementation-result/1",
+  "date": "2026-09-25",
+  "task": "01a0d6d3-3784-79b2-9f45-e92fd5e0ec1f",
+  "status": "DEVELOPMENT_FAIL",
+  "scope": "artificial one-program four-native-ROI conditional-order reporting; six development blocks only",
+  "sealed_seed_41001_opened": false,
+  "scientific_choices_or_gate_changed_after_outcomes": false,
+  "active_config_sha256": "e49e2d31e4552f87ac8b2ea49f34564ab479cf9d88e93c751be6634e6bea4579",
+  "active_source_sha256": {
+    "src/c9_order_reporting.py": "cb78d75af14cdb089bbf81baaae349238f93aa69c43d5298ac44f280fc8140b1",
+    "src/run_c9_order_reporting.py": "915488260a1cba7a6151a6f1482e8a02ab66c07cbb3ec9c596449709bcd6cf4d",
+    "tests/test_c9_order_reporting.py": "5dc8b33dc314c0eed70324dc0b5ea79c0c8ddbd781c2d7927bb285ec09c34af4"
+  },
+  "preflight": {
+    "v1_deterministic_tests": 7,
+    "v1_conservative_cpu_upper_seconds": 2.15639169998758,
+    "v2_deterministic_tests": 7,
+    "v2_conservative_cpu_upper_seconds": 2.1172259000013582,
+    "hub_extreme_quadrature_check_conservative_seconds": 5.0,
+    "total_charged_deterministic_seconds": 9.273617599988938,
+    "limit_seconds": 120,
+    "v2_result": "PASS"
+  },
+  "attempts": {
+    "v1_completed_but_scientifically_invalidated": 3,
+    "v2_completed_and_audited": 6,
+    "v1_preserved_folder": "experiments/C9_ORDER_REPORTS/lineage_v1/",
+    "v1_defects": [
+      "action IDs grouped by support triple instead of global lexicographic order",
+      "Uniform(0,1) clipped rather than Uniform(1e-12,1-1e-12)",
+      "Gaussian infinite-bound quadrature could miss central mass at extreme positive means"
+    ],
+    "implementation_repair_only": true
+  },
+  "development_gate": {
+    "min_supportive_gap_0_05_each_control_each_seed": false,
+    "positive_bonferroni_bootstrap_lower_each_control_each_seed": false,
+    "null_nonempty_at_most_0_01_each_seed": false,
+    "supportive_oracle_at_least_0_10_fully_correct_nonempty_each_seed": true,
+    "all_emitted_footprints_at_most_3": true,
+    "one_sided_99_risk_lower_diagnostic_any_arm_above_0_05": true,
+    "overall_development_pass": false
+  },
+  "comparative_headroom_diagnostic": {
+    "maximum_possible_claims_per_patient": 2.0,
+    "supportive_31001_max_gain_over_best_learned_control_even_with_perfect_candidate": 0.040283203125,
+    "supportive_31002_max_gain_over_best_learned_control_even_with_perfect_candidate": 0.041259765625,
+    "registered_required_gain": 0.05,
+    "interpretation": "The oracle passes the preregistered activity check, but the fixture is saturated relative to the required utility gap. The gate fails, and the absence of a gap cannot resolve less-saturated regimes."
+  },
+  "supportive": {
+    "31001": {
+      "order_pl_utility": 1.959716796875,
+      "order_pl_any_wrong_risk": 0.040283203125,
+      "order_pl_nonempty_fraction": 1.0,
+      "oracle_fully_correct_nonempty_fraction": 0.959716796875,
+      "paired_gap_vs_pair_pl": 0.0,
+      "paired_gap_vs_gauss_probit": 0.0,
+      "paired_gap_vs_gauss_shrink": 0.0,
+      "paired_gap_vs_native_softmax": 0.0,
+      "paired_gap_vs_query_softmax": 1.086181640625,
+      "paired_gap_vs_kernel_native": 0.0
+    },
+    "31002": {
+      "order_pl_utility": 1.958740234375,
+      "order_pl_any_wrong_risk": 0.041259765625,
+      "order_pl_nonempty_fraction": 1.0,
+      "oracle_fully_correct_nonempty_fraction": 0.958740234375,
+      "paired_gap_vs_pair_pl": 0.0,
+      "paired_gap_vs_gauss_probit": 0.0,
+      "paired_gap_vs_gauss_shrink": 0.0,
+      "paired_gap_vs_native_softmax": 0.000732421875,
+      "paired_gap_vs_query_softmax": 1.538330078125,
+      "paired_gap_vs_kernel_native": 0.0,
+      "native_softmax_bootstrap_lower": -0.00048828125
+    }
+  },
+  "null": {
+    "31001": {"order_pl_nonempty_fraction": 0.05078125, "order_pl_utility": 0.049072265625, "order_pl_any_wrong_risk": 0.043212890625},
+    "31002": {"order_pl_nonempty_fraction": 0.05029296875, "order_pl_utility": 0.052978515625, "order_pl_any_wrong_risk": 0.040771484375}
+  },
+  "hostile": {
+    "31001": {"order_pl_utility": 0.599853515625, "order_pl_any_wrong_risk": 0.051025390625, "best_learned_control": "KERNEL-NATIVE", "best_control_utility": 0.65625, "best_control_any_wrong_risk": 0.0576171875, "control_minus_order_pl_utility": 0.056396484375, "order_pl_mean_abs_joint_score_error_vs_oracle": 0.04147933870327115},
+    "31002": {"order_pl_utility": 0.53564453125, "order_pl_any_wrong_risk": 0.04296875, "best_learned_control": "GAUSS-SHRINK", "best_control_utility": 0.602294921875, "best_control_any_wrong_risk": 0.051513671875, "control_minus_order_pl_utility": 0.066650390625, "order_pl_mean_abs_joint_score_error_vs_oracle": 0.037883870876041344}
+  },
+  "risk_diagnostic": {
+    "flagged_arm_block": "ORACLE/HOSTILE_31001",
+    "observed_any_wrong_risk": 0.060546875,
+    "one_sided_99_exact_binomial_lower": 0.05218392076768937,
+    "known_law_conditional_event_risk_given_observed_q": 0.05638107963423231,
+    "interpretation": "Pause positive interpretation; this realized calibration set can exceed nominal conditional risk. The inherited rank guarantee is marginal over calibration and a new patient."
+  },
+  "resources": {
+    "scientific_process_cpu_seconds_all_9_attempts": 13.328125,
+    "scientific_wall_seconds_v2_external_plus_conservative_v1": 124.7269694,
+    "peak_working_set_bytes": 98078720,
+    "output_bytes_at_last_scientific_attempt": 4942234,
+    "scientific_caps": {"cpu_seconds": 900, "wall_seconds": 1800, "peak_working_set_bytes": 536870912, "output_bytes": 67108864}
+  },
+  "evidence_files": {
+    "config": "experiments/C9_ORDER_REPORTS/config.json",
+    "execution": "experiments/C9_ORDER_REPORTS/execution.json",
+    "preflight": "experiments/C9_ORDER_REPORTS/preflight.json",
+    "per_block_results_and_npz": "experiments/C9_ORDER_REPORTS/{PROCESS}_{SEED}_{result.json,roles.npz,artifacts.npz}",
+    "independent_replay": "experiments/C9_ORDER_REPORTS/postrun_audit.json",
+    "independent_replay_sha256": "6230d50ef44af9cdb61533cc991fa4d52001db906a8cafe3632f5e67aa73c534",
+    "v1_lineage": "experiments/C9_ORDER_REPORTS/lineage_v1/"
+  },
+  "conclusion": "The frozen C9C computational advancement gate failed in both supportive seeds against multiple equally informed strong learned controls, and the null abstention condition failed. The supportive fixture is saturated: even a perfect candidate could not gain the registered 0.05 against its strongest control in these evaluation sets. This is a limited artificial-result failure, not a decisive estimate for less-saturated regimes or a real-patient/literature-wide conclusion. A new prospectively frozen method revision is required before any further scientific run; seed 41001 remains sealed."
+}

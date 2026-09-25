@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-09-25T15:20:00Z",
+  "stage": "C9 implementation fidelity repair before scientific disposition",
+  "pre_repair_config_sha256": "0854d76d3a02b9de1136084db1543c883ec3995cdc13b136e9b40bf75105b947",
+  "pre_repair_completed_blocks": ["SUPPORTIVE_31001", "NULL_31001", "HOSTILE_31001"],
+  "race_reconciliation": "Initial executor interruption message was stale; live execution and executor recheck confirm all three blocks complete before archival. They are scientifically invalidated pending repair, not recorded as interrupted.",
+  "lineage_path": "experiments/C9_ORDER_REPORTS/lineage_v1/",
+  "findings": [
+    "ACTIONS grouped by support triple rather than globally lexicographic; exact tie rule can choose wrong canonical triple.",
+    "Generator clips Uniform(0,1) instead of drawing the frozen bounded Uniform(1e-12,1-1e-12).",
+    "Conditional-normal quadrature from a very negative lower bound can miss central mass: mean[72,72], covariance[[2,-1],[-1,2]] returned7.28508147519875e-108 with estimatederror0; union bound gives probability essentially1.",
+    "Inner wall plus min(CPU,2) is not a verified startup-wall upper bound; external elapsed accounting needs reconciliation. Partial diagnostics and pre-next-run cap checks need preservation."
+  ],
+  "authorized_repair": "Preserve original source/config/test/attempt/arrays, repair exact lex and bounded-uniform fidelity plus stable deterministic quadrature with explicit error control; strengthen affected checks, refreeze, rerun only affected fixed development blocks and complete remaining fixed blocks. Preserve all attempts/resources. No method, gate, seed or control changes.",
+  "hub_deterministic_check": {
+    "data": "Artificial numerical fixture only, no study role generation",
+    "tested_means": [0,10,40,72],
+    "covariance": [[2,-1],[-1,2]],
+    "reported_values": [0.1666666666666667,0.9999999999984626,1.0,7.28508147519875e-108],
+    "inner_cpu_resolution_seconds": 0.0,
+    "conservative_charge_seconds": 5,
+    "charge_note": "Whole combined tool result elapsed3.5s includes message delivery and command; charge5s rather than the preliminary3s message. Count separately in deterministic120s budget."
+  },
+  "no_initial_pass": true,
+  "sealed_seed_41001_opened": false,
+  "scientific_gate_changed": false
+}

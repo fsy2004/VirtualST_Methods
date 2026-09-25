@@ -1,0 +1,417 @@
+{
+  "kind": "read-only independent saved-array replay; no generation/fit/new evaluation cohort",
+  "config_sha256": "e49e2d31e4552f87ac8b2ea49f34564ab479cf9d88e93c751be6634e6bea4579",
+  "source_hashes": {
+    "src/c9_order_reporting.py": "cb78d75af14cdb089bbf81baaae349238f93aa69c43d5298ac44f280fc8140b1",
+    "src/run_c9_order_reporting.py": "915488260a1cba7a6151a6f1482e8a02ab66c07cbb3ec9c596449709bcd6cf4d",
+    "tests/test_c9_order_reporting.py": "5dc8b33dc314c0eed70324dc0b5ea79c0c8ddbd781c2d7927bb285ec09c34af4"
+  },
+  "all_checks_passed": true,
+  "blocks": [
+    {
+      "block": "HOSTILE_31001",
+      "arms": {
+        "ORDER-PL": {
+          "utility": 0.599853515625,
+          "risk": 0.051025390625,
+          "nonempty": 0.325439453125,
+          "mean_footprint": 0.976318359375
+        },
+        "PAIR-PL": {
+          "utility": 0.6240234375,
+          "risk": 0.05322265625,
+          "nonempty": 0.338623046875,
+          "mean_footprint": 1.015869140625
+        },
+        "GAUSS-PROBIT": {
+          "utility": 0.6240234375,
+          "risk": 0.05322265625,
+          "nonempty": 0.338623046875,
+          "mean_footprint": 1.015869140625
+        },
+        "GAUSS-SHRINK": {
+          "utility": 0.43798828125,
+          "risk": 0.05029296875,
+          "nonempty": 0.244140625,
+          "mean_footprint": 0.732421875
+        },
+        "NATIVE-SOFTMAX": {
+          "utility": 0.41748046875,
+          "risk": 0.04833984375,
+          "nonempty": 0.23291015625,
+          "mean_footprint": 0.69873046875
+        },
+        "QUERY-SOFTMAX": {
+          "utility": 0.437255859375,
+          "risk": 0.051513671875,
+          "nonempty": 0.244384765625,
+          "mean_footprint": 0.733154296875
+        },
+        "KERNEL-NATIVE": {
+          "utility": 0.65625,
+          "risk": 0.0576171875,
+          "nonempty": 0.35693359375,
+          "mean_footprint": 1.07080078125
+        },
+        "ORACLE": {
+          "utility": 0.67431640625,
+          "risk": 0.060546875,
+          "nonempty": 0.367431640625,
+          "mean_footprint": 1.102294921875
+        }
+      },
+      "comparisons": {},
+      "sha256": "ac5fb2f7aa4ab4c0530dd2042af93e45d22cfa3e0807071535eb57926d3cca1b"
+    },
+    {
+      "block": "HOSTILE_31002",
+      "arms": {
+        "ORDER-PL": {
+          "utility": 0.53564453125,
+          "risk": 0.04296875,
+          "nonempty": 0.289306640625,
+          "mean_footprint": 0.867919921875
+        },
+        "PAIR-PL": {
+          "utility": 0.55615234375,
+          "risk": 0.04541015625,
+          "nonempty": 0.30078125,
+          "mean_footprint": 0.90234375
+        },
+        "GAUSS-PROBIT": {
+          "utility": 0.55615234375,
+          "risk": 0.04541015625,
+          "nonempty": 0.30078125,
+          "mean_footprint": 0.90234375
+        },
+        "GAUSS-SHRINK": {
+          "utility": 0.602294921875,
+          "risk": 0.051513671875,
+          "nonempty": 0.326904296875,
+          "mean_footprint": 0.980712890625
+        },
+        "NATIVE-SOFTMAX": {
+          "utility": 0.5283203125,
+          "risk": 0.04345703125,
+          "nonempty": 0.285888671875,
+          "mean_footprint": 0.857666015625
+        },
+        "QUERY-SOFTMAX": {
+          "utility": 0.302490234375,
+          "risk": 0.046630859375,
+          "nonempty": 0.174560546875,
+          "mean_footprint": 0.523681640625
+        },
+        "KERNEL-NATIVE": {
+          "utility": 0.55615234375,
+          "risk": 0.04541015625,
+          "nonempty": 0.30078125,
+          "mean_footprint": 0.90234375
+        },
+        "ORACLE": {
+          "utility": 0.55712890625,
+          "risk": 0.04736328125,
+          "nonempty": 0.30224609375,
+          "mean_footprint": 0.90673828125
+        }
+      },
+      "comparisons": {},
+      "sha256": "35c2c437254550364cb5e232086fe431a4b1965defb27252b97cea4be8326801"
+    },
+    {
+      "block": "NULL_31001",
+      "arms": {
+        "ORDER-PL": {
+          "utility": 0.049072265625,
+          "risk": 0.043212890625,
+          "nonempty": 0.05078125,
+          "mean_footprint": 0.15234375
+        },
+        "PAIR-PL": {
+          "utility": 0.036865234375,
+          "risk": 0.0322265625,
+          "nonempty": 0.037841796875,
+          "mean_footprint": 0.113525390625
+        },
+        "GAUSS-PROBIT": {
+          "utility": 0.036865234375,
+          "risk": 0.0322265625,
+          "nonempty": 0.037841796875,
+          "mean_footprint": 0.113525390625
+        },
+        "GAUSS-SHRINK": {
+          "utility": 0.054931640625,
+          "risk": 0.04345703125,
+          "nonempty": 0.053955078125,
+          "mean_footprint": 0.161865234375
+        },
+        "NATIVE-SOFTMAX": {
+          "utility": 0.037841796875,
+          "risk": 0.028076171875,
+          "nonempty": 0.03466796875,
+          "mean_footprint": 0.10400390625
+        },
+        "QUERY-SOFTMAX": {
+          "utility": 0.0634765625,
+          "risk": 0.056884765625,
+          "nonempty": 0.06640625,
+          "mean_footprint": 0.19921875
+        },
+        "KERNEL-NATIVE": {
+          "utility": 0.0,
+          "risk": 0.0,
+          "nonempty": 0.0,
+          "mean_footprint": 0.0
+        },
+        "ORACLE": {
+          "utility": 0.0,
+          "risk": 0.0,
+          "nonempty": 0.0,
+          "mean_footprint": 0.0
+        }
+      },
+      "comparisons": {},
+      "sha256": "6ee8abc9f3c227e3c255aca71c6b1ef8b38c4970ba14e32485f889dd896a9672"
+    },
+    {
+      "block": "NULL_31002",
+      "arms": {
+        "ORDER-PL": {
+          "utility": 0.052978515625,
+          "risk": 0.040771484375,
+          "nonempty": 0.05029296875,
+          "mean_footprint": 0.15087890625
+        },
+        "PAIR-PL": {
+          "utility": 0.052978515625,
+          "risk": 0.040771484375,
+          "nonempty": 0.05029296875,
+          "mean_footprint": 0.15087890625
+        },
+        "GAUSS-PROBIT": {
+          "utility": 0.052978515625,
+          "risk": 0.040771484375,
+          "nonempty": 0.05029296875,
+          "mean_footprint": 0.15087890625
+        },
+        "GAUSS-SHRINK": {
+          "utility": 0.07373046875,
+          "risk": 0.052734375,
+          "nonempty": 0.067626953125,
+          "mean_footprint": 0.202880859375
+        },
+        "NATIVE-SOFTMAX": {
+          "utility": 0.0771484375,
+          "risk": 0.052734375,
+          "nonempty": 0.06884765625,
+          "mean_footprint": 0.20654296875
+        },
+        "QUERY-SOFTMAX": {
+          "utility": 0.07177734375,
+          "risk": 0.05322265625,
+          "nonempty": 0.066162109375,
+          "mean_footprint": 0.198486328125
+        },
+        "KERNEL-NATIVE": {
+          "utility": 0.0,
+          "risk": 0.0,
+          "nonempty": 0.0,
+          "mean_footprint": 0.0
+        },
+        "ORACLE": {
+          "utility": 0.0,
+          "risk": 0.0,
+          "nonempty": 0.0,
+          "mean_footprint": 0.0
+        }
+      },
+      "comparisons": {},
+      "sha256": "946301e4c00de627e140fb3a32d7d6c39233d5b7d194632ca71587687d6ded1c"
+    },
+    {
+      "block": "SUPPORTIVE_31001",
+      "arms": {
+        "ORDER-PL": {
+          "utility": 1.959716796875,
+          "risk": 0.040283203125,
+          "nonempty": 1.0,
+          "mean_footprint": 3.0
+        },
+        "PAIR-PL": {
+          "utility": 1.959716796875,
+          "risk": 0.040283203125,
+          "nonempty": 1.0,
+          "mean_footprint": 3.0
+        },
+        "GAUSS-PROBIT": {
+          "utility": 1.959716796875,
+          "risk": 0.040283203125,
+          "nonempty": 1.0,
+          "mean_footprint": 3.0
+        },
+        "GAUSS-SHRINK": {
+          "utility": 1.959716796875,
+          "risk": 0.040283203125,
+          "nonempty": 1.0,
+          "mean_footprint": 3.0
+        },
+        "NATIVE-SOFTMAX": {
+          "utility": 1.959716796875,
+          "risk": 0.040283203125,
+          "nonempty": 1.0,
+          "mean_footprint": 3.0
+        },
+        "QUERY-SOFTMAX": {
+          "utility": 0.87353515625,
+          "risk": 0.04443359375,
+          "nonempty": 0.458984375,
+          "mean_footprint": 1.376953125
+        },
+        "KERNEL-NATIVE": {
+          "utility": 1.959716796875,
+          "risk": 0.040283203125,
+          "nonempty": 1.0,
+          "mean_footprint": 3.0
+        },
+        "ORACLE": {
+          "utility": 1.959716796875,
+          "risk": 0.040283203125,
+          "nonempty": 1.0,
+          "mean_footprint": 3.0
+        }
+      },
+      "comparisons": {
+        "PAIR-PL": {
+          "gap": 0.0,
+          "lower": 0.0,
+          "minimum_effect_met": false,
+          "lower_positive": false
+        },
+        "GAUSS-PROBIT": {
+          "gap": 0.0,
+          "lower": 0.0,
+          "minimum_effect_met": false,
+          "lower_positive": false
+        },
+        "GAUSS-SHRINK": {
+          "gap": 0.0,
+          "lower": 0.0,
+          "minimum_effect_met": false,
+          "lower_positive": false
+        },
+        "NATIVE-SOFTMAX": {
+          "gap": 0.0,
+          "lower": 0.0,
+          "minimum_effect_met": false,
+          "lower_positive": false
+        },
+        "QUERY-SOFTMAX": {
+          "gap": 1.086181640625,
+          "lower": 1.048907470703125,
+          "minimum_effect_met": true,
+          "lower_positive": true
+        },
+        "KERNEL-NATIVE": {
+          "gap": 0.0,
+          "lower": 0.0,
+          "minimum_effect_met": false,
+          "lower_positive": false
+        }
+      },
+      "sha256": "5d6434566c223da37a0f249af75d0bded6051fd6d927f857ef9f3417096e8f76"
+    },
+    {
+      "block": "SUPPORTIVE_31002",
+      "arms": {
+        "ORDER-PL": {
+          "utility": 1.958740234375,
+          "risk": 0.041259765625,
+          "nonempty": 1.0,
+          "mean_footprint": 3.0
+        },
+        "PAIR-PL": {
+          "utility": 1.958740234375,
+          "risk": 0.041259765625,
+          "nonempty": 1.0,
+          "mean_footprint": 3.0
+        },
+        "GAUSS-PROBIT": {
+          "utility": 1.958740234375,
+          "risk": 0.041259765625,
+          "nonempty": 1.0,
+          "mean_footprint": 3.0
+        },
+        "GAUSS-SHRINK": {
+          "utility": 1.958740234375,
+          "risk": 0.041259765625,
+          "nonempty": 1.0,
+          "mean_footprint": 3.0
+        },
+        "NATIVE-SOFTMAX": {
+          "utility": 1.9580078125,
+          "risk": 0.041748046875,
+          "nonempty": 1.0,
+          "mean_footprint": 3.0
+        },
+        "QUERY-SOFTMAX": {
+          "utility": 0.42041015625,
+          "risk": 0.0390625,
+          "nonempty": 0.229736328125,
+          "mean_footprint": 0.689208984375
+        },
+        "KERNEL-NATIVE": {
+          "utility": 1.958740234375,
+          "risk": 0.041259765625,
+          "nonempty": 1.0,
+          "mean_footprint": 3.0
+        },
+        "ORACLE": {
+          "utility": 1.958740234375,
+          "risk": 0.041259765625,
+          "nonempty": 1.0,
+          "mean_footprint": 3.0
+        }
+      },
+      "comparisons": {
+        "PAIR-PL": {
+          "gap": 0.0,
+          "lower": 0.0,
+          "minimum_effect_met": false,
+          "lower_positive": false
+        },
+        "GAUSS-PROBIT": {
+          "gap": 0.0,
+          "lower": 0.0,
+          "minimum_effect_met": false,
+          "lower_positive": false
+        },
+        "GAUSS-SHRINK": {
+          "gap": 0.0,
+          "lower": 0.0,
+          "minimum_effect_met": false,
+          "lower_positive": false
+        },
+        "NATIVE-SOFTMAX": {
+          "gap": 0.000732421875,
+          "lower": -0.00048828125,
+          "minimum_effect_met": false,
+          "lower_positive": false
+        },
+        "QUERY-SOFTMAX": {
+          "gap": 1.538330078125,
+          "lower": 1.507891845703125,
+          "minimum_effect_met": true,
+          "lower_positive": true
+        },
+        "KERNEL-NATIVE": {
+          "gap": 0.0,
+          "lower": 0.0,
+          "minimum_effect_met": false,
+          "lower_positive": false
+        }
+      },
+      "sha256": "41dbde8c568653c864a2a1db2016927e7000c93d5f75c927efa03414fde301b0"
+    }
+  ],
+  "elapsed_seconds": 0.5893757000012556
+}

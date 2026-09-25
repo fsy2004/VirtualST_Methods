@@ -1,0 +1,175 @@
+{
+  "schema": "C9_IMPLEMENTATION_REVIEW/1",
+  "owner": "/root/c9_code_review",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "date": "2026-09-25",
+  "dispatch": {
+    "requested_and_tool_accepted_model": "gpt-6-astra",
+    "requested_and_tool_accepted_effort": "ultra",
+    "fork_turns": "none",
+    "evidence": "Hub message confirms spawn_agent acceptance without mismatch or error; no independent runtime introspection field was available."
+  },
+  "recovery_completed_local": "2026-09-25T23:14:24+08:00",
+  "first_review_window_end_local": "2026-09-25T23:26:24+08:00",
+  "required_read_sha256": {
+    "AGENTS.md": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f",
+    "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "PLAN.md": "5355f06f04f3218f75caebd4abb5eae7b89d03e1587d7ebf97cd1c5a51696fff",
+    "STATE.md": "a11456a087bc9ec5efd9071167c6cd8f63530cc2406835c29c588e1722e4436c",
+    "DECISIONS.md": "75fc67ebec7057b144b0f5c4ae45ddb513fb3e17952309fce7446addee9152f6",
+    "coordination/hub/C9_EXECUTION_PROMPT.md": "7eb2babbecb36bf624665e316b02074f9684ab2b5b7fbce5c4f02a5a39cd2463",
+    "coordination/hub/C9_ORDER_MATH_CHECK.md": "4180c3024ff3f56c0d168d8ea7268860de1a92c90653e3b4ee3cb1ddc4b6bd9f",
+    "workstreams/method_innovation/C9_METHOD_REVISION_v001.md": "e366d188e0c2dc6795aa6ada27bf58064de4d744b7aceee9e8ab4f71beee9fd9",
+    "workstreams/validation_design/C9_INITIAL_GATE_CONTRACT_v001.md": "a5bbe7a2009871fb28c1ae4e02b07791ff275eaacfc844164ac2df5f54e577a5"
+  },
+  "read_scope": {
+    "entire_files": [
+      "AGENTS.md",
+      "USER_RESEARCH_PROMPT.md",
+      "PLAN.md",
+      "STATE.md",
+      "coordination/hub/C9_EXECUTION_PROMPT.md",
+      "coordination/hub/C9_ORDER_MATH_CHECK.md",
+      "workstreams/method_innovation/C9_METHOD_REVISION_v001.md",
+      "workstreams/validation_design/C9_INITIAL_GATE_CONTRACT_v001.md"
+    ],
+    "decisions": [
+      "D034",
+      "D061",
+      "D062",
+      "D063",
+      "D064",
+      "D065",
+      "D066",
+      "D067"
+    ],
+    "truncation_resolved": "C9A prospective-decision and resource passages reread in bounded lines 115 onward.",
+    "plan_version": "4.9"
+  },
+  "initial_source_sha256": {
+    "src/c9_order_reporting.py": "24b8b3ab90cdf8441ad68127d57ed91e773c5fbd7504c141c2b90e1b600bc6cd",
+    "src/run_c9_order_reporting.py": "56ab37a14e598487ce5167ebb9333ce297d6eb87cb65dff069cbea128a2c462d",
+    "tests/test_c9_order_reporting.py": "35e1d53c10036bece02f29ac93ec923cf0cffef4fa05a55ad69df30bf0232f9b"
+  },
+  "findings": [
+    {
+      "id": "C9R1",
+      "type": "protocol_and_tie_correctness",
+      "initial_location": "src/c9_order_reporting.py:22,374-380",
+      "finding": "Actions grouped by support triples violate global lexicographic IDs and final exact-tie selection.",
+      "status": "resolved_in_reviewed_source_and_executor_reported_checks"
+    },
+    {
+      "id": "C9R2",
+      "type": "numerical_correctness",
+      "initial_location": "src/c9_order_reporting.py:234-248",
+      "finding": "Very negative quadrature lower bounds can miss central Gaussian mass with a spuriously tiny error estimate.",
+      "witness_source": "Hub deterministic execution communicated to reviewer",
+      "witness": {
+        "mean": [
+          72,
+          72
+        ],
+        "covariance": [
+          [
+            2,
+            -1
+          ],
+          [
+            -1,
+            2
+          ]
+        ],
+        "reported_probability": 7.28508147519875E-108,
+        "reported_error": 0.0,
+        "analytic_bound": "P >= 1 - 2*Phi(-72/sqrt(2))"
+      },
+      "registered_block_impact": "unknown_to_reviewer",
+      "status": "resolved_in_reviewed_source_and_executor_reported_checks"
+    },
+    {
+      "id": "C9R3",
+      "type": "generator_protocol_fidelity",
+      "initial_location": "src/c9_order_reporting.py:93",
+      "finding": "Clipped U(0,1) differs from frozen bounded-uniform nuisance draw.",
+      "status": "resolved_in_reviewed_source_and_executor_reported_checks"
+    },
+    {
+      "id": "C9R4",
+      "type": "resource_and_failure_provenance",
+      "initial_location": "src/run_c9_order_reporting.py:259-264,308-320",
+      "finding": "Startup wall proxy is not a proved upper bound; checks and partial persistence were too coarse.",
+      "status": "partially_addressed_final_resource_audit_reserved_for_hub"
+    }
+  ],
+  "mathematical_assessment": {
+    "analytic_gradients": "agree_with_frozen_objectives_by_symbolic_review",
+    "registered_controls_grids_and_penalties": "agree_except_findings_listed",
+    "common_field_joint_events": "algebra_correct_numerical_integration_defect_separately_flagged",
+    "selected_action_rank_calibration": "valid_marginal_exchangeability_argument_strict_release_no_post_q_switch",
+    "information_roles": "no_source_level_fit_tune_calibration_evaluation_leakage_found",
+    "utility_alias_and_proxy_cost": "two_unique_atomic_claims_cost3_or_abstention_cost0",
+    "oracle_role": "diagnostic_only_no_superiority_requirement",
+    "pair_pl_role": "genuine_estimator_control_retained_in_gate"
+  },
+  "initial_test_evidence": {
+    "path": "experiments/C9_ORDER_REPORTS/preflight.json",
+    "sha256_at_initial_read": "82270a02fca5d1b4c7182a3b2b97129e44066c94ddbb092450f70952b3959f0e",
+    "reported_exit_code": 0,
+    "reported_tests": 7,
+    "independent_reviewer_execution": false,
+    "limitation": "Passing tests omitted the extreme Gaussian bound and cross-bank action tie."
+  },
+  "prerepair_attempts": {
+    "directly_read_completed_blocks": [
+      "SUPPORTIVE_31001",
+      "NULL_31001",
+      "HOSTILE_31001"
+    ],
+    "initial_config_sha256": "0854d76d3a02b9de1136084db1543c883ec3995cdc13b136e9b40bf75105b947",
+    "archive_confirmation": "Hub reports all three source/output attempts preserved under lineage_v1; archive not independently audited here."
+  },
+  "reviewer_actions": {
+    "science_runs": 0,
+    "deterministic_test_runs": 0,
+    "network_calls": 0,
+    "git_commands": 0,
+    "source_or_core_edits": 0,
+    "owned_outputs": [
+      "coordination/hub/C9_IMPLEMENTATION_REVIEW_v001.md",
+      "coordination/hub/C9_IMPLEMENTATION_REVIEW_v001.json"
+    ]
+  },
+  "scientific_gate_changed": false,
+  "scientific_pass_fail_assigned": false,
+  "final_repair_review": {
+    "status": "no_remaining_concrete_model_math_blocker_in_exact_reviewed_snapshot",
+    "reviewed_source_sha256": {
+      "src/c9_order_reporting.py": "cb78d75af14cdb089bbf81baaae349238f93aa69c43d5298ac44f280fc8140b1",
+      "src/run_c9_order_reporting.py": "915488260a1cba7a6151a6f1482e8a02ab66c07cbb3ec9c596449709bcd6cf4d",
+      "tests/test_c9_order_reporting.py": "5dc8b33dc314c0eed70324dc0b5ea79c0c8ddbd781c2d7927bb285ec09c34af4"
+    },
+    "config_sha256": "e49e2d31e4552f87ac8b2ea49f34564ab479cf9d88e93c751be6634e6bea4579",
+    "config_source_hashes_match": true,
+    "preflight_sha256": "ea15bec15a859e72b50a24d1cb6e13a9c05a88febc21e57f9370c8c3cddd47ef",
+    "executor_reported_tests": 7,
+    "executor_reported_exit_code": 0,
+    "reviewer_test_executions": 0,
+    "gaussian_truncation_absolute_bound": "2*Phi(-10), approximately 1.524e-23, added to quadrature error",
+    "numerical_unknowns": [
+      "Actual scientific effect of original quadrature and tie defects",
+      "Repaired scientific outcomes and convergence across all registered blocks",
+      "Final cumulative resource reconciliation and external wall evidence"
+    ],
+    "resource_limitations": [
+      "Initial 50-second wall charge is an estimate absent timing evidence",
+      "Guards remain between full arm fits; final execution supervision belongs to hub"
+    ]
+  },
+  "frozen": true,
+  "continuation_reads": {
+    "STATE.md": "de4ae128b1f08dc4e0917c8119d935cdf8d9e2c46e31a07109e0ee56206d1c69",
+    "coordination/hub/C9_REPAIR_DIRECTIVE_v001.json": "0f946a692d8227d21db88d684dbe524560c7205b0f2341f9708bf60648b22180"
+  },
+  "frozen_local": "2026-09-25T23:25:14.1252328+08:00"
+}

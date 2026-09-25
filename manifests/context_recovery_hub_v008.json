@@ -1,0 +1,26 @@
+{
+  "schema": "virtualst.hub_context_recovery.v8",
+  "recorded_utc": "2026-09-25T14:30:28.412602+00:00",
+  "full_mandate_read": true,
+  "full_plan_read": true,
+  "plan_version_read": "4.5",
+  "decision_sections": [
+    "D028",
+    "D034",
+    "D061",
+    "D064"
+  ],
+  "source_reconciliation": "Original B08 N3 recommendation/M1/M2 read; C8 method/basic-gate reports and existing source/config evidence inspected. Latest user requests continued construction through an initial test, with no mainline drift.",
+  "hashes": {
+    "AGENTS.md": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f",
+    "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "PLAN.md": "492d7ff4955a2ebb350978ff56a6a94e69eee786aab129bd07196a2eb4040674",
+    "STATE.md": "94dcae9293f0686ac7725ba8a091610484e87cee5274e59c7d06382d9a339b27",
+    "DECISIONS.md": "7411b0b7a8a3731b2c4495aece41d5adaf4d311108f870bb11182c22c3051dff",
+    "literature/innovation_n3_b08.md": "95f64f27b8e0572553a54ecbd5e7057adfb60ee01b74cbf8e277fa7148512b22",
+    "src/c7b_native_query_comparison.py": "5e1ae7e87cea8e98f9ac91b40bdadc7be604d80c7f5998ba9c6939a968f1c4ac",
+    "experiments/C7_NATIVE_QUERY/results.json": "70a6f3ef3ea4e988ee38c139c2a38942a0c491e19925fb6250417f384d377843"
+  },
+  "git_head": "492d06e64296d90148675611313ec574f9db2bcd",
+  "entry_git_state": "clean before new C9 prompt/recovery; private sync of492d06e pending network from last turn"
+}

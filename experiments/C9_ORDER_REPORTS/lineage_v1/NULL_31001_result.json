@@ -1,0 +1,876 @@
+{
+  "arms": {
+    "GAUSS-PROBIT": {
+      "diagnostics": [
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 6,
+          "nit": 5,
+          "objective": 0.6910786235719604,
+          "quad_max_error": 8.615381276056091e-10,
+          "setting": [
+            0.0
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.7915981141028992
+        },
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 6,
+          "nit": 5,
+          "objective": 0.6910821871236745,
+          "quad_max_error": 8.613438499182827e-10,
+          "setting": [
+            0.001
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.7915918702925677
+        },
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 6,
+          "nit": 5,
+          "objective": 0.6911135133395612,
+          "quad_max_error": 8.596223173410271e-10,
+          "setting": [
+            0.01
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.7915385965324786
+        },
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 7,
+          "nit": 6,
+          "objective": 0.6913691579514921,
+          "quad_max_error": 8.44876465928054e-10,
+          "setting": [
+            0.1
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.7912005018756803
+        },
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 6,
+          "nit": 4,
+          "objective": 0.6922807916514846,
+          "quad_max_error": 8.043468882725954e-10,
+          "setting": [
+            1.0
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.7909045839559883
+        }
+      ],
+      "selected_setting": [
+        1.0
+      ],
+      "summary": {
+        "abstain": 3941,
+        "any_wrong_count": 132,
+        "any_wrong_exact_binomial": {
+          "one_sided_99_lower": 0.026140149445359133,
+          "two_sided_95": [
+            0.02703204294842525,
+            0.038101452104716035
+          ]
+        },
+        "any_wrong_fraction": 0.0322265625,
+        "fully_correct_emitted": 23,
+        "max_footprint": 3,
+        "mean_correct_atomic_claims": 0.036865234375,
+        "mean_footprint": 0.113525390625,
+        "n_evaluation_patients": 4096,
+        "nonempty": 155,
+        "nonempty_fraction": 0.037841796875,
+        "q": 0.18322188264261524,
+        "total_correct_atomic_claims": 151,
+        "total_wrong_atomic_claims": 159
+      }
+    },
+    "GAUSS-SHRINK": {
+      "diagnostics": [
+        {
+          "min_eigenvalue": 0.16268310282216242,
+          "quad_max_error": 9.976957591213817e-10,
+          "setting": [
+            0.001,
+            0.25
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8499039375646982
+        },
+        {
+          "min_eigenvalue": 0.4772623531920337,
+          "quad_max_error": 9.99564133356843e-10,
+          "setting": [
+            0.001,
+            0.75
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8582732442445202
+        },
+        {
+          "min_eigenvalue": 0.5589685414275387,
+          "quad_max_error": 9.985660288721323e-10,
+          "setting": [
+            0.001,
+            1.0
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8636231198659738
+        },
+        {
+          "min_eigenvalue": 0.16844385004786597,
+          "quad_max_error": 9.988774897776625e-10,
+          "setting": [
+            0.01,
+            0.25
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8358901746398313
+        },
+        {
+          "min_eigenvalue": 0.49503734123639287,
+          "quad_max_error": 9.998628455491553e-10,
+          "setting": [
+            0.01,
+            0.75
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.841937804275374
+        },
+        {
+          "min_eigenvalue": 0.58342818265272,
+          "quad_max_error": 9.994612629005237e-10,
+          "setting": [
+            0.01,
+            1.0
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8458383991108296
+        },
+        {
+          "min_eigenvalue": 0.1702666797322955,
+          "quad_max_error": 9.99586695152478e-10,
+          "setting": [
+            0.1,
+            0.25
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8205185391561407
+        },
+        {
+          "min_eigenvalue": 0.5008770141505775,
+          "quad_max_error": 9.993215111437734e-10,
+          "setting": [
+            0.1,
+            0.75
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8243540211268945
+        },
+        {
+          "min_eigenvalue": 0.5919145010847924,
+          "quad_max_error": 9.995774110779237e-10,
+          "setting": [
+            0.1,
+            1.0
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8268871695447184
+        },
+        {
+          "min_eigenvalue": 0.17345892351479372,
+          "quad_max_error": 9.996617337173132e-10,
+          "setting": [
+            1.0,
+            0.25
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8094298736454113
+        },
+        {
+          "min_eigenvalue": 0.5122436873537022,
+          "quad_max_error": 9.99422014580286e-10,
+          "setting": [
+            1.0,
+            0.75
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8114086583584066
+        },
+        {
+          "min_eigenvalue": 0.6118911674755995,
+          "quad_max_error": 9.9997787673002e-10,
+          "setting": [
+            1.0,
+            1.0
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.812777951324691
+        }
+      ],
+      "selected_setting": [
+        1.0,
+        0.25
+      ],
+      "summary": {
+        "abstain": 3875,
+        "any_wrong_count": 178,
+        "any_wrong_exact_binomial": {
+          "one_sided_99_lower": 0.036368351399550754,
+          "two_sided_95": [
+            0.03741887596103993,
+            0.050156704628523015
+          ]
+        },
+        "any_wrong_fraction": 0.04345703125,
+        "fully_correct_emitted": 43,
+        "max_footprint": 3,
+        "mean_correct_atomic_claims": 0.054931640625,
+        "mean_footprint": 0.161865234375,
+        "n_evaluation_patients": 4096,
+        "nonempty": 221,
+        "nonempty_fraction": 0.053955078125,
+        "q": 0.20574916615183034,
+        "total_correct_atomic_claims": 225,
+        "total_wrong_atomic_claims": 217
+      }
+    },
+    "KERNEL-NATIVE": {
+      "diagnostics": [
+        {
+          "setting": [
+            0.25,
+            0.0
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 2.069614926478075
+        },
+        {
+          "setting": [
+            0.25,
+            0.01
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 2.0464884230397393
+        },
+        {
+          "setting": [
+            0.25,
+            0.05
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 2.0048043122343726
+        },
+        {
+          "setting": [
+            0.25,
+            0.2
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.9210927692974997
+        },
+        {
+          "setting": [
+            0.5,
+            0.0
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8625472472747933
+        },
+        {
+          "setting": [
+            0.5,
+            0.01
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8610122693703963
+        },
+        {
+          "setting": [
+            0.5,
+            0.05
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8551069170187977
+        },
+        {
+          "setting": [
+            0.5,
+            0.2
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8359450720099921
+        },
+        {
+          "setting": [
+            1.0,
+            0.0
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.833142944112205
+        },
+        {
+          "setting": [
+            1.0,
+            0.01
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.832318007038503
+        },
+        {
+          "setting": [
+            1.0,
+            0.05
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8291146051860263
+        },
+        {
+          "setting": [
+            1.0,
+            0.2
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.818415282737479
+        },
+        {
+          "setting": [
+            2.0,
+            0.0
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8278208834156362
+        },
+        {
+          "setting": [
+            2.0,
+            0.01
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8271006953212714
+        },
+        {
+          "setting": [
+            2.0,
+            0.05
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.824302990862722
+        },
+        {
+          "setting": [
+            2.0,
+            0.2
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8149496475060662
+        },
+        {
+          "setting": [
+            null,
+            0.0
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8265297052026488
+        },
+        {
+          "setting": [
+            null,
+            0.01
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8258349675893752
+        },
+        {
+          "setting": [
+            null,
+            0.05
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8231359750742409
+        },
+        {
+          "setting": [
+            null,
+            0.2
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8141114615398908
+        }
+      ],
+      "selected_setting": [
+        null,
+        0.2
+      ],
+      "summary": {
+        "abstain": 4096,
+        "any_wrong_count": 0,
+        "any_wrong_exact_binomial": {
+          "one_sided_99_lower": 0.0,
+          "two_sided_95": [
+            0.0,
+            0.0009001999122098097
+          ]
+        },
+        "any_wrong_fraction": 0.0,
+        "fully_correct_emitted": 0,
+        "max_footprint": 0,
+        "mean_correct_atomic_claims": 0.0,
+        "mean_footprint": 0.0,
+        "n_evaluation_patients": 4096,
+        "nonempty": 0,
+        "nonempty_fraction": 0.0,
+        "q": 0.19583333333333333,
+        "total_correct_atomic_claims": 0,
+        "total_wrong_atomic_claims": 0
+      }
+    },
+    "NATIVE-SOFTMAX": {
+      "diagnostics": [
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 101,
+          "nit": 95,
+          "objective": 2.706054638985368,
+          "setting": [
+            0.001
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.93220199073005
+        },
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 38,
+          "nit": 33,
+          "objective": 2.917769863352256,
+          "setting": [
+            0.01
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8505025278332754
+        },
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 12,
+          "nit": 11,
+          "objective": 3.0888827696352967,
+          "setting": [
+            0.1
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.8063302998321054
+        },
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 7,
+          "nit": 5,
+          "objective": 3.1628241630720817,
+          "setting": [
+            1.0
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.792603599808554
+        },
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 5,
+          "nit": 3,
+          "objective": 3.176392585419804,
+          "setting": [
+            10.0
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.7918034106244836
+        }
+      ],
+      "selected_setting": [
+        10.0
+      ],
+      "summary": {
+        "abstain": 3954,
+        "any_wrong_count": 115,
+        "any_wrong_exact_binomial": {
+          "one_sided_99_lower": 0.02240844606567186,
+          "two_sided_95": [
+            0.023234157370229963,
+            0.03360593195820603
+          ]
+        },
+        "any_wrong_fraction": 0.028076171875,
+        "fully_correct_emitted": 27,
+        "max_footprint": 3,
+        "mean_correct_atomic_claims": 0.037841796875,
+        "mean_footprint": 0.10400390625,
+        "n_evaluation_patients": 4096,
+        "nonempty": 142,
+        "nonempty_fraction": 0.03466796875,
+        "q": 0.1672609877621718,
+        "total_correct_atomic_claims": 155,
+        "total_wrong_atomic_claims": 129
+      }
+    },
+    "ORACLE": {
+      "diagnostics": [],
+      "selected_setting": [],
+      "summary": {
+        "abstain": 4096,
+        "any_wrong_count": 0,
+        "any_wrong_exact_binomial": {
+          "one_sided_99_lower": 0.0,
+          "two_sided_95": [
+            0.0,
+            0.0009001999122098097
+          ]
+        },
+        "any_wrong_fraction": 0.0,
+        "fully_correct_emitted": 0,
+        "max_footprint": 0,
+        "mean_correct_atomic_claims": 0.0,
+        "mean_footprint": 0.0,
+        "n_evaluation_patients": 4096,
+        "nonempty": 0,
+        "nonempty_fraction": 0.0,
+        "q": 0.16666666666666666,
+        "total_correct_atomic_claims": 0,
+        "total_wrong_atomic_claims": 0
+      }
+    },
+    "ORDER-PL": {
+      "diagnostics": [
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 7,
+          "nit": 5,
+          "objective": 3.171568683462578,
+          "setting": [
+            0.0
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.7909838943744718
+        },
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 7,
+          "nit": 5,
+          "objective": 3.1715732163396413,
+          "setting": [
+            0.001
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.7909813705599094
+        },
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 7,
+          "nit": 5,
+          "objective": 3.1716136523116814,
+          "setting": [
+            0.01
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.7909591141168426
+        },
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 7,
+          "nit": 5,
+          "objective": 3.1719856026176543,
+          "setting": [
+            0.1
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.790775631262214
+        },
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 7,
+          "nit": 5,
+          "objective": 3.174051391072319,
+          "setting": [
+            1.0
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.790358636647729
+        }
+      ],
+      "selected_setting": [
+        1.0
+      ],
+      "summary": {
+        "abstain": 3888,
+        "any_wrong_count": 177,
+        "any_wrong_exact_binomial": {
+          "one_sided_99_lower": 0.03614434432456294,
+          "two_sided_95": [
+            0.037191679623401024,
+            0.04989601746806922
+          ]
+        },
+        "any_wrong_fraction": 0.043212890625,
+        "fully_correct_emitted": 31,
+        "max_footprint": 3,
+        "mean_correct_atomic_claims": 0.049072265625,
+        "mean_footprint": 0.15234375,
+        "n_evaluation_patients": 4096,
+        "nonempty": 208,
+        "nonempty_fraction": 0.05078125,
+        "q": 0.19138256272067655,
+        "total_correct_atomic_claims": 201,
+        "total_wrong_atomic_claims": 215
+      }
+    },
+    "PAIR-PL": {
+      "diagnostics": [
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 9,
+          "nit": 8,
+          "objective": 0.6910779870932187,
+          "setting": [
+            0.0
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.7911539109508285
+        },
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 9,
+          "nit": 8,
+          "objective": 0.6910825329093467,
+          "setting": [
+            0.001
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.79114560161394
+        },
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 9,
+          "nit": 8,
+          "objective": 0.6911222380032122,
+          "setting": [
+            0.01
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.7910759487390941
+        },
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 8,
+          "nit": 7,
+          "objective": 0.6914313059046173,
+          "setting": [
+            0.1
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.7906913451973767
+        },
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 6,
+          "nit": 5,
+          "objective": 0.6923915975148498,
+          "setting": [
+            1.0
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.7906675631533064
+        }
+      ],
+      "selected_setting": [
+        1.0
+      ],
+      "summary": {
+        "abstain": 3941,
+        "any_wrong_count": 132,
+        "any_wrong_exact_binomial": {
+          "one_sided_99_lower": 0.026140149445359133,
+          "two_sided_95": [
+            0.02703204294842525,
+            0.038101452104716035
+          ]
+        },
+        "any_wrong_fraction": 0.0322265625,
+        "fully_correct_emitted": 23,
+        "max_footprint": 3,
+        "mean_correct_atomic_claims": 0.036865234375,
+        "mean_footprint": 0.113525390625,
+        "n_evaluation_patients": 4096,
+        "nonempty": 155,
+        "nonempty_fraction": 0.037841796875,
+        "q": 0.18093460516587404,
+        "total_correct_atomic_claims": 151,
+        "total_wrong_atomic_claims": 159
+      }
+    },
+    "QUERY-SOFTMAX": {
+      "diagnostics": [
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 164,
+          "nit": 154,
+          "objective": 1.652423766487409,
+          "setting": [
+            0.001
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.9655402355887461
+        },
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 41,
+          "nit": 37,
+          "objective": 1.7428355584046398,
+          "setting": [
+            0.01
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.833290995810687
+        },
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 10,
+          "nit": 8,
+          "objective": 1.7793127697652746,
+          "setting": [
+            0.1
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.7985677551020363
+        },
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 6,
+          "nit": 4,
+          "objective": 1.7900053723754397,
+          "setting": [
+            1.0
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.7922423238172152
+        },
+        {
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nfev": 5,
+          "nit": 3,
+          "objective": 1.791575309783082,
+          "setting": [
+            10.0
+          ],
+          "status": 0,
+          "success": true,
+          "tune_loss": 1.7918000523660367
+        }
+      ],
+      "selected_setting": [
+        10.0
+      ],
+      "summary": {
+        "abstain": 3824,
+        "any_wrong_count": 233,
+        "any_wrong_exact_binomial": {
+          "one_sided_99_lower": 0.0487751617235271,
+          "two_sided_95": [
+            0.049987545524894594,
+            0.06442214609012072
+          ]
+        },
+        "any_wrong_fraction": 0.056884765625,
+        "fully_correct_emitted": 39,
+        "max_footprint": 3,
+        "mean_correct_atomic_claims": 0.0634765625,
+        "mean_footprint": 0.19921875,
+        "n_evaluation_patients": 4096,
+        "nonempty": 272,
+        "nonempty_fraction": 0.06640625,
+        "q": 0.16701523990806824,
+        "total_correct_atomic_claims": 260,
+        "total_wrong_atomic_claims": 284
+      }
+    }
+  },
+  "block": "NULL_31001",
+  "comparisons": {},
+  "files": {
+    "artifacts": {
+      "bytes": 279250,
+      "path": "experiments/C9_ORDER_REPORTS/NULL_31001_artifacts.npz",
+      "sha256": "efe8525dc302cd0953117694156655b4d3e2a2e6a0854f09d314d936c3ddae52"
+    },
+    "roles": {
+      "bytes": 214495,
+      "path": "experiments/C9_ORDER_REPORTS/NULL_31001_roles.npz",
+      "sha256": "2a7098921159b6f3000b1d6730990f87ee56af1334f3c995c38ec1bd0db370d5"
+    }
+  },
+  "process": "NULL",
+  "role_sizes": {
+    "calibration": 999,
+    "evaluation": 4096,
+    "fit": 128,
+    "tune": 512
+  },
+  "schema": "C9C/block/1",
+  "seed": 31001,
+  "supportive_oracle_informativeness": null
+}

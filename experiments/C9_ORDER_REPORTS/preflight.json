@@ -1,0 +1,25 @@
+{
+  "command": [
+    "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\tests",
+    "-p",
+    "test_c9_order_reporting.py",
+    "-v"
+  ],
+  "deterministic_cpu_upper_seconds": 2.1172259000013582,
+  "deterministic_wall_seconds": 2.1172259000013582,
+  "exit_code": 0,
+  "parent_peak_working_set_bytes": 93003776,
+  "runtime": {
+    "numpy": "2.4.6",
+    "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+    "scipy": "1.16.3"
+  },
+  "stderr": "test_beta_gradients (test_c9_order_reporting.C9DeterministicChecks.test_beta_gradients) ... ok\ntest_desk_action_witness (test_c9_order_reporting.C9DeterministicChecks.test_desk_action_witness) ... ok\ntest_gaussian_joint_correlation_and_degenerate (test_c9_order_reporting.C9DeterministicChecks.test_gaussian_joint_correlation_and_degenerate) ... ok\ntest_native_operator_truth_alias_and_footprint (test_c9_order_reporting.C9DeterministicChecks.test_native_operator_truth_alias_and_footprint) ... ok\ntest_pl_normalization_and_restricted_identity (test_c9_order_reporting.C9DeterministicChecks.test_pl_normalization_and_restricted_identity) ... ok\ntest_rank_roles_ties_and_no_post_threshold_switch (test_c9_order_reporting.C9DeterministicChecks.test_rank_roles_ties_and_no_post_threshold_switch) ... ok\ntest_softmax_and_augmented_query_gradients (test_c9_order_reporting.C9DeterministicChecks.test_softmax_and_augmented_query_gradients) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.066s\n\nOK\n",
+  "stdout": ""
+}

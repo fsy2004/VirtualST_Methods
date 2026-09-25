@@ -1,0 +1,26 @@
+{
+  "schema": "virtualst.hub_context_recovery.v9",
+  "recorded_utc": "2026-09-25T15:00:29.839367+00:00",
+  "full_mandate_read": true,
+  "full_plan_read": true,
+  "plan_version_read": "4.6",
+  "bounded_rereads": "Truncated mandate Stage2 and C9A initial text recovered in separate reads; PLAN fully read in three bounded segments.",
+  "decision_sections": [
+    "D034",
+    "D064",
+    "D065"
+  ],
+  "hashes": {
+    "AGENTS.md": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f",
+    "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "PLAN.md": "32082ca9bfdda8ffc5d050d1dc37c6651410a50c5b08b231e1923b15ca098340",
+    "STATE.md": "1249a8eb7a1922653177ce64bf7f854a4c80068d905c32a859d30e6decf14b67",
+    "DECISIONS.md": "73b128ccc786c9fbd84bf708a7b29852849c1fbe1bfc417a8c39468a3f38e7a2",
+    "workstreams/method_innovation/C9_METHOD_REVISION_v001.md": "e366d188e0c2dc6795aa6ada27bf58064de4d744b7aceee9e8ab4f71beee9fd9",
+    "workstreams/validation_design/C9_INITIAL_GATE_CONTRACT_v001.md": "a5bbe7a2009871fb28c1ae4e02b07791ff275eaacfc844164ac2df5f54e577a5",
+    "coordination/hub/C9_ORDER_MATH_CHECK.md": "4180c3024ff3f56c0d168d8ea7268860de1a92c90653e3b4ee3cb1ddc4b6bd9f",
+    "coordination/hub/C9_EXECUTION_PROMPT.md": "7eb2babbecb36bf624665e316b02074f9684ab2b5b7fbce5c4f02a5a39cd2463"
+  },
+  "git_head": "492d06e64296d90148675611313ec574f9db2bcd",
+  "reconciliation": "C9A/B frozen and read, no C9 outcomes. Selected-action proof verified; C9B binary-loss clarification retained. Proceed to six development blocks only, fixed-check seed unopened; no broader N3 or real S5 completion."
+}

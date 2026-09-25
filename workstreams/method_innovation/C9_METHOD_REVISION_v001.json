@@ -1,0 +1,207 @@
+{
+  "schema": "virtualst.c9_method_revision.v1",
+  "task": "01a0d6d3-336f-73f0-a5ac-e74e7b11c480",
+  "model": "gpt-6-astra",
+  "effort": "ultra",
+  "accepted": "existing task accepted Astra ultra, no substitution",
+  "status": "completed_frozen_design_only",
+  "recovery": {
+    "full_mandate_plan_read": true,
+    "plan_version": "4.6",
+    "completed_before_active_start": true,
+    "git_head": "492d06e64296d90148675611313ec574f9db2bcd",
+    "dirty_ownership": "hub core/C9 card/directive/recovery; no pre-existing C9 method files",
+    "sha256": {
+      "AGENTS.md": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f",
+      "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "PLAN.md": "32082ca9bfdda8ffc5d050d1dc37c6651410a50c5b08b231e1923b15ca098340",
+      "STATE.md": "1249a8eb7a1922653177ce64bf7f854a4c80068d905c32a859d30e6decf14b67",
+      "DECISIONS.md": "73b128ccc786c9fbd84bf708a7b29852849c1fbe1bfc417a8c39468a3f38e7a2",
+      "literature/innovation_n3_b08.md": "95f64f27b8e0572553a54ecbd5e7057adfb60ee01b74cbf8e277fa7148512b22",
+      "coordination/hub/C9_METHOD_TO_INITIAL_GATE_PROMPT.md": "73ef0cae50c6aab8abb69fffdbc89d8503f9ced3ee2ae5e80bc8c898a6e9d5c5",
+      "coordination/hub/USER_CONTINUE_TO_INITIAL_GATE_20260925.json": "0267b1a7aa58bfb30989547e995fe3cf6d4032a35a8dcc5ba0e503d21c5dec73",
+      "workstreams/validation_design/C8_BASIC_GATE_v001.md": "629b18888d9cb4d4457b281bab061b2e142351d976290849a3137a067f9c778d",
+      "experiments/N3_METHOD_REVISION/next_method_diagnosis.md": "65588ca170011485d77d921b85d3422d5a47806070e90f1a238cb7a2f2be431d"
+    }
+  },
+  "times": {
+    "active_start_utc": "2026-09-25T14:33:00Z",
+    "deadline_utc": "2026-09-25T14:51:00Z",
+    "completed_utc": "2026-09-25T14:50:39.026804+00:00",
+    "elapsed_seconds": 1059.026804
+  },
+  "limits": {
+    "active_seconds": 1080,
+    "search_queries": 2,
+    "primary_open_operations": 4
+  },
+  "resources": {
+    "search_queries": 1,
+    "primary_open_operations": 1,
+    "scientific_runs": 0,
+    "generated_outcomes": 0,
+    "scientific_code": 0,
+    "subagents": 0,
+    "git_mutations": 0,
+    "downloads": 0,
+    "new_source_cache_bytes": 0
+  },
+  "source_operations": [
+    {
+      "id": "Q1",
+      "query": "site.jstatsoft.org PlackettLuce package modelling rankings 2020 Plackett Luce likelihood"
+    },
+    {
+      "id": "R1",
+      "url": "https://link.springer.com/article/10.1007/s00180-020-00959-3",
+      "read": "Introduction Eq1; sections2.1.1-2.1.3 including conditional rank-ordered logit/extreme-value model and generic optimizers; partial ranks and ties distinctions; exact reading depth in MD"
+    }
+  ],
+  "frozen_prior_hashes": {
+    "workstreams/method_innovation/C5_ESTIMATOR_DERIVATION_v001.json": "811b05f1ffb4a3786b65470685b99f4a177c16f8198d2fc8facb11a1462193a8",
+    "workstreams/method_innovation/C5_ESTIMATOR_DERIVATION_v001.md": "147499181f3ef9b5db89b3bf002adc090e6da9cb15550701fcc04e0603461624",
+    "workstreams/method_innovation/C6_COUPLED_GEOMETRY_v001.json": "24b8f9ef87daa7ec289c866d6e0bbb369062cfb26eeb3d51a06f5fca653d3833",
+    "workstreams/method_innovation/C6_COUPLED_GEOMETRY_v001.md": "fd9463d4500fb3a655305a789245b77756d63a8fe5b7250eb93b75c72556e4f4",
+    "workstreams/method_innovation/C7B_DESIGN_CHECK_v001.json": "c7b2c0dfa97f21dfd8eefac1dca3f48358316c72e980513efc9eb7ce381c5373",
+    "workstreams/method_innovation/C7B_DESIGN_CHECK_v001.md": "ee036128d2ec8b9ff780c33321ef3d65c965e78f294135db787f406169fa7650",
+    "workstreams/method_innovation/C7B_RESULT_REVIEW_v001.json": "cd10f8b59da2cecf75cc7ecb55e8907528bee244268dca48a3c090d7abb9b3d1",
+    "workstreams/method_innovation/C7B_RESULT_REVIEW_v001.md": "abcbf9dcd9a7d176f28cf3348dd0f17ed6a76c19932c4c726ea77302cd909f53",
+    "workstreams/method_innovation/C8_EVIDENCE_CHAIN_v001.json": "469159970556d0c92ba7cf4335bb28a2f47138d1a5fa21564fc1e11ed1f1e04f",
+    "workstreams/method_innovation/C8_EVIDENCE_CHAIN_v001.md": "2311c52c1931dc204c9849f652691f1ac406bbd0195e683dee99548afac0d691",
+    "workstreams/method_innovation/CLOSEOUT_20260925_01.json": "5acd6c0193b1ca2d261303b3ad5dde87f3347629c8b3bd2c2621a7c4c722f0fe",
+    "workstreams/method_innovation/INNOVATION_BRIEF.md": "bf078c662c287fe1b18977c624ee44ea37d924109f88a966c20b58db9aad3933",
+    "workstreams/method_innovation/PRIMARY_SOURCE_NOTES.md": "6f1d53016c7d3ee2a5e5c82430501ef364a029e7fc562459d5920ee3ebad4b6f",
+    "workstreams/method_innovation/RECOVERY_20260925_01.json": "2dabf7cdd34193a85f8227798d52a013ed9684a39a510a698318ca086cf7e43f",
+    "workstreams/method_innovation/RECOVERY_20260925_02.json": "2f1508c7eeec1737763acad73f9360db2cdcd743590e79a808e0f8fc735a985c",
+    "workstreams/method_innovation/SEARCH_LOG.json": "af65d4f804d7b07fe90db7dbb807d1ce77137f6769b8eb91fb724cc2dfefe19b",
+    "workstreams/method_innovation/challenge/C5_FINITE_FREQUENCY_CHALLENGE_v001.json": "dedafa14b1a60ac307dc7a12fa802a7045b62599ded8459823f4f12a1233c184",
+    "workstreams/method_innovation/challenge/C5_FINITE_FREQUENCY_CHALLENGE_v001.md": "bea9f90e4b3548935cc7e8fccdf620ccaf14d198f57f555927b1dc1f02265a33",
+    "workstreams/method_innovation/challenge/C6_NONLINEAR_COMPATIBILITY_v001.json": "c04618c244ade89591cfead14e7b85e1ef09c8b2a64a2e7f141563af6df70e22",
+    "workstreams/method_innovation/challenge/C6_NONLINEAR_COMPATIBILITY_v001.md": "d5df810caf656391173eab7838bfcf4a9cf239770b4a04e5bcb96c0cd8a96cd7",
+    "workstreams/method_innovation/challenge/closeout_20260925_01.json": "66bbf6a4b4b14531fedf0a082b918bb1354905ad922981dc3e8db786b0ad7827",
+    "workstreams/method_innovation/challenge/context_recovery_20260925_01.json": "d3fa67a715847bdc9c28a7607ad1b50834dc79e432e7022f5ddf7f861e162c32",
+    "workstreams/method_innovation/challenge/operator_process_challenge_v1.md": "b90ba3fe464cd9374c4cd2f644b0744d3810fa22d4c4aac3d861f4c3ce1a8a28"
+  },
+  "specification": {
+    "candidate": "ORDER-PL: common native directional order likelihood with frozen-action rank calibration",
+    "scope": "Initial M1 one-program native direction/gradient slice, tau=0; no union means/nonzero margins/arbitrary programs or numerical expression mean claim",
+    "controls": [
+      "PAIR-PL",
+      "GAUSS-PROBIT",
+      "GAUSS-SHRINK",
+      "NATIVE-SOFTMAX",
+      "QUERY-SOFTMAX",
+      "KERNEL-NATIVE"
+    ],
+    "risk": {
+      "target": "Probability of any false selected atomic direction, marginal over independent calibration and new patient",
+      "alpha": 0.05,
+      "calibration_n": 999,
+      "rank": 950,
+      "T": "selected-action score if bad; negative infinity otherwise",
+      "release": "strict c>q; no alternative post-q action"
+    },
+    "geometry": {
+      "native_regions": 4,
+      "native_region_area": 1,
+      "footprint_budget": 3,
+      "reported_edges": 2,
+      "cost_status": "hypothetical verification footprint; no actual assay saving"
+    },
+    "roles": {
+      "fit": 128,
+      "tune": 512,
+      "calibration": 999,
+      "evaluation": 4096
+    },
+    "processes": [
+      "SUPPORTIVE independent Gumbel random utilities",
+      "NULL image-uninformative uniform order",
+      "HOSTILE correlated Gaussian utilities"
+    ],
+    "development_seeds": [
+      31001,
+      31002
+    ],
+    "frozen_check_seed": 41001,
+    "query_banks": {
+      "optimization": "all12 directed native pairs; native field likelihood allowed",
+      "tuning_support_triples": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "evaluation_support_triples": [
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "direct_query_control": "all4 fitting triples augmented, no strictly unseen-bank claim"
+    },
+    "advancement_bar": {
+      "delta_utility": 0.05,
+      "meaning": "one additional correct claim per20 artificial patients, computational bar not biological minimum",
+      "against": "each of6 genuinely different learned controls in each development and frozen-check seed",
+      "uncertainty": "10000 multinomial paired patient bootstraps, one-sided Bonferroni .05/6; approximate conditional interval",
+      "claim": "limited supportive conditional-order mechanism gate only; hostile boundary retained"
+    },
+    "implementation_status": "not implemented or run by this design-only card"
+  },
+  "proposed_execution_limits_not_authorization": {
+    "blocks": 9,
+    "scientific_cpu_seconds": 900,
+    "scientific_wall_seconds": 1800,
+    "memory_bytes": 536870912,
+    "new_output_bytes": 67108864,
+    "first_block_cpu_checkpoint_seconds": 90,
+    "threads": 1,
+    "runtime_estimate_status": "unmeasured design ceilings; hub must freeze separate execution card"
+  },
+  "resolved_desk_checks": [
+    "selected-action rank proof explicit and shared by every control",
+    "full-order versus pairwise estimator distinguished from exact copy",
+    "softmax all free coefficients including intercepts penalized",
+    "covariance controls receive rank preprocessing and joint contrast probabilities",
+    "direct query-risk control feasible over common24-order simplex and receives augmented labels",
+    "known-law action witness explicitly below .05 utility bar",
+    "no exact observed-FWER matching requirement",
+    "no outcome or source version changed"
+  ],
+  "limitations": [
+    "No initial pass or outcome generated",
+    "Model-correct supportive process is deliberately tailored and cannot establish real scientific usefulness",
+    "No cross-process robustness claim; hostile losses remain visible",
+    "Tie-enabled measurement treatment and broader M1 estimands remain open",
+    "No prediction of guaranteed positive result",
+    "Full expression/encoder/published-method/real-patient S5 not tested"
+  ],
+  "frozen_verification": {
+    "count": 23,
+    "mismatches": []
+  },
+  "additional_local_inputs": {
+    "coordination/hub/C9_ORDER_MATH_CHECK.md": "4180c3024ff3f56c0d168d8ea7268860de1a92c90653e3b4ee3cb1ddc4b6bd9f",
+    "coordination/hub/C9_HUB_OBJECTIVE_CHECK.md": "323544924c04396d49773e6645d320c4478dd630c8797ee300a64214ba7a9bf5",
+    "workstreams/validation_design/C9_INITIAL_GATE_CONTRACT_v001.md": "a5bbe7a2009871fb28c1ae4e02b07791ff275eaacfc844164ac2df5f54e577a5",
+    "src/n3_reporting.py": "cb7e07b3abcb4a329b75842b9dd1df41994c788809df02eaaf85583a45b45c4c"
+  },
+  "deliverable": {
+    "path": "workstreams/method_innovation/C9_METHOD_REVISION_v001.md",
+    "sha256": "e366d188e0c2dc6795aa6ada27bf58064de4d744b7aceee9e8ab4f71beee9fd9",
+    "bytes": 25504
+  }
+}

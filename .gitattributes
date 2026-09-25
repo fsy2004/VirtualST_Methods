@@ -87,3 +87,15 @@ experiments/B12_geometry_gate/** whitespace=blank-at-eol,blank-at-eof,space-befo
 experiments/B12_source_probe/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 experiments/B13_encoder_probe/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 experiments/R0_STNET/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve exact pre-hub and hub-entry recovery snapshots.
+archive/20260925_pre_hub/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archive/20260925_hub_entry/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve prompt, review, and workstream hashes across fresh checkouts.
+coordination/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+workstreams/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Frozen hash-bound reviews retain their original terminal blank lines.
+coordination/hub/PLAN_PROMPT_CHALLENGE.json whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+workstreams/method_innovation/challenge/operator_process_challenge_v1.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof

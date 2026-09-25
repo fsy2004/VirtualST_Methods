@@ -21,3 +21,7 @@ Detailed task prompts live in coordination/prompts. IDs and actual accepted mode
 7. Independent instruction/plan coverage check, actual task acknowledgments, private sync and concise user-facing links.
 
 A completed organization/plan does not itself establish novelty or scientific advantage. Continue through the plan's method-design step; retain honest hypotheses and failed results.
+
+## Independent review amendments
+
+The completed BOOTSTRAP_CONTRACT_REVIEW identified three clarifications, implemented in the active prompts before registry freeze: initial timing is a checkpoint rather than a forced innovation conclusion; branches provide constraints before the coherent hub plan and deepen design afterward; each subagent receives exact exclusive output paths and a report-back obligation. Already assigned workers retain their paths and are not duplicated. The reviewer artifacts preserve the original reviewed prompt state; updated hashes are in task_registry.json.

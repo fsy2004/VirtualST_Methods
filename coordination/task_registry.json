@@ -1,0 +1,112 @@
+{
+  "schema": "virtualst.guidance_task_registry.v1",
+  "created_utc": "2026-09-25T12:30:52.872093+08:00",
+  "authority": "Hub exclusively owns core and Git; bootstrap registry/prompts/reviews frozen and transferred for integration",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "bootstrap_task": {
+    "id": "01a0d4d3-eeae-7600-a68f-9add1686e148",
+    "host": "local",
+    "role": "creation, coverage audit and handoff; no core-file writes after hub creation"
+  },
+  "hub": {
+    "id": "01a0d6d2-d079-7a30-8388-e521aca6e7c4",
+    "host": "local",
+    "requested_title": "VirtualST 总指导中枢",
+    "model": "gpt-6-astra",
+    "effort": "ultra",
+    "create_tool_accepted": true,
+    "prompt": "coordination/prompts/HUB_PROMPT.md",
+    "owns": [
+      "PLAN.md",
+      "STATE.md",
+      "DECISIONS.md",
+      "HANDOFF_N3.md",
+      "README.md",
+      "coordination/HUB_STATUS.json",
+      "outputs/PROJECT_MASTER_PLAN_SUMMARY.md"
+    ],
+    "research_project_path": "C:/Users/fsy/Desktop/VirtualST_Methods",
+    "launcher_is_not_research_repository": true
+  },
+  "branches": [
+    {
+      "id": "01a0d6d3-336f-73f0-a5ac-e74e7b11c480",
+      "host": "local",
+      "requested_title": "VirtualST 方法创新与理论设计",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "create_tool_accepted": true,
+      "prompt": "coordination/prompts/METHOD_BRANCH_PROMPT.md",
+      "owns": [
+        "workstreams/method_innovation/"
+      ],
+      "parent": "01a0d6d2-d079-7a30-8388-e521aca6e7c4"
+    },
+    {
+      "id": "01a0d6d3-3784-79b2-9f45-e92fd5e0ec1f",
+      "host": "local",
+      "requested_title": "VirtualST 方法验证与实现规划",
+      "model": "gpt-6-sol",
+      "effort": "ultra",
+      "create_tool_accepted": true,
+      "prompt": "coordination/prompts/VALIDATION_BRANCH_PROMPT.md",
+      "owns": [
+        "workstreams/validation_design/"
+      ],
+      "parent": "01a0d6d2-d079-7a30-8388-e521aca6e7c4"
+    }
+  ],
+  "subagent_assignment": {
+    "agent": "/root/archive_reader",
+    "accepted_model_provenance": "previous accepted Sol ultra spawn, reused by followup_task",
+    "task": "independent instruction/prompt/ownership coverage audit",
+    "owns": [
+      "coordination/reviews/BOOTSTRAP_CONTRACT_REVIEW.md",
+      "coordination/reviews/BOOTSTRAP_CONTRACT_REVIEW.json"
+    ],
+    "phase": "complete and frozen"
+  },
+  "prompt_hashes": {
+    "HUB_PROMPT.md": "a0aaee8a06982d34b8783807d3b54e0966bcdb8b59a983434f8935594704ee4a",
+    "METHOD_BRANCH_PROMPT.md": "8c96f7caa5ccf0725b0f0b92edd16025760c7a8d8fbb04828e50d853cade2697",
+    "VALIDATION_BRANCH_PROMPT.md": "b82b9fe7caa8bc0001e87e9735925fb38bbe7d9538ec90d5e9b07f9da3b5f3b3"
+  },
+  "core_ownership_transfer_effective": true,
+  "no_new_scientific_run_authorized": true,
+  "registry_frozen": true,
+  "frozen_utc": "2026-09-25T04:41:50.2490950Z",
+  "sidebar_section": {
+    "id": "24e5a793-f3cd-4b58-813a-5197171c5776",
+    "name": "VirtualST 方法研究",
+    "ordered_tasks": [
+      "01a0d6d2-d079-7a30-8388-e521aca6e7c4",
+      "01a0d6d3-336f-73f0-a5ac-e74e7b11c480",
+      "01a0d6d3-3784-79b2-9f45-e92fd5e0ec1f",
+      "01a0d4d3-eeae-7600-a68f-9add1686e148"
+    ],
+    "operations_accepted": true
+  },
+  "acknowledgments": {
+    "hub": "Exclusive core ownership acknowledged; mandatory recovery and PLAN4 drafting active",
+    "method": "Own scope and no-run acknowledged; initial constraints and primary-source learning active",
+    "validation": "Own scope and metadata-only/no-run acknowledged; role map active",
+    "source": "Former reviewer notified of read-only status",
+    "verification": "Acknowledgment messages received; wait_threads snapshots confirm three tasks active"
+  },
+  "prompt_amendments": [
+    "Checkpoint duration cannot force an innovation conclusion",
+    "Constraints before coherent hub plan; deeper synthesis follows its L2/L3 question",
+    "Exact exclusive subagent output paths and report-back; no duplicate worker"
+  ],
+  "bootstrap_frozen_artifacts": [
+    "coordination/BOOTSTRAP.md",
+    "coordination/prompts/HUB_PROMPT.md",
+    "coordination/prompts/METHOD_BRANCH_PROMPT.md",
+    "coordination/prompts/VALIDATION_BRANCH_PROMPT.md",
+    "coordination/reviews/BOOTSTRAP_CONTRACT_REVIEW.md",
+    "coordination/reviews/BOOTSTRAP_CONTRACT_REVIEW.json",
+    "coordination/reviews/PARENT_INNOVATION_REVIEW.md",
+    "coordination/reviews/PARENT_PRIMARY_READ_RECEIPT.json",
+    "coordination/reviews/PARENT_RECOVERY_20260925_02.json"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "virtualst.hub_context_recovery.v1",
+  "recorded_utc": "2026-09-25T04:33:59.0820319Z",
+  "task_id": "01a0d6d2-d079-7a30-8388-e521aca6e7c4",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "head": "dc575b8b4e0ec0d3e6d400cd63b1bcddb0043f94",
+  "branch": "main",
+  "full_reads": [
+    "AGENTS.md",
+    "USER_RESEARCH_PROMPT.md",
+    "PLAN.md",
+    "STATE.md",
+    "D034",
+    "D056",
+    "D057",
+    "D058",
+    "coordination/USER_DIRECTIVE_20260925.json"
+  ],
+  "evidence_reads": "D056 report and D057 diagnosis; R0 protocol/source role definitions; configuration metadata only, no outcome arrays",
+  "reconciliation": "D058 overrides evidence-first priority; no new audit prerequisite for conceptual invention. D057 probability-mass/Brier is a revisable proposal. Hub is sole core integration owner; registry remains bootstrap-owned until freeze.",
+  "live_dirty_at_entry": [
+    "coordination/task_registry.json: bootstrap owner"
+  ],
+  "protected_backup": "archive/20260925_hub_entry",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f"
+    },
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "291a38c5fc674e45b5a106b8619debcf6c48640ee461a5dd57364f7dd8999255"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "25de8134d22ec9cfd6a9452c16428d4b856f6fb98a668bb281c9e2bd257b6104"
+    },
+    {
+      "path": "DECISIONS.md",
+      "sha256": "45edb1854c22f6865cef2bdf868bb5e99f6bf94bdf85c3a2f78f6c13ccfbb738"
+    },
+    {
+      "path": "experiments/N3_METHOD_REVISION/next_method_diagnosis.md",
+      "sha256": "65588ca170011485d77d921b85d3422d5a47806070e90f1a238cb7a2f2be431d"
+    },
+    {
+      "path": "outputs/N3_METHOD_REVISION_RESULTS.md",
+      "sha256": "4da97599ed04fb732576075b1df0cdb8552c0a932d7456cb58c68930990ddce1"
+    },
+    {
+      "path": "coordination/USER_DIRECTIVE_20260925.json",
+      "sha256": "ac365408cdbd1b676fbd1d11f69a7cacbc1dbee29b7d5075d50352bc11cfa881"
+    },
+    {
+      "path": "coordination/task_registry.json",
+      "sha256": "34a5c5936f16e90755f7a2c2c8e2b5022bc85ff7d49e0048ff249cbf16970f57"
+    },
+    {
+      "path": "protocols/R0_STNET_DESCRIPTIVE.md",
+      "sha256": "fa0e23e407029d88f61e7d169931edc12ff64bff37bc0d923afd6e6f1e9e489a"
+    },
+    {
+      "path": "src/r0_readout.py",
+      "sha256": "0b688c76f91d72230dd1d70c2e97323a14cbf0711f6339d05a2e3badbb336712"
+    }
+  ],
+  "experiments_started": 0,
+  "server_needed": false
+}

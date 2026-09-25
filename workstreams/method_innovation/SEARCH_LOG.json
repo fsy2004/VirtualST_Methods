@@ -1,0 +1,70 @@
+{
+  "schema": "virtualst.method_innovation.search.v1",
+  "date_utc": "2026-09-25",
+  "task_id": "01a0d6d3-336f-73f0-a5ac-e74e7b11c480",
+  "parent_question": "PLAN v4.0 L0 / WP1-WP2 / C1: same-information learning or inference improvement for image-conditioned molecular reports on new physical support compositions",
+  "provider": "web.run through functions.exec",
+  "search_scope": "Targeted mechanism and competing-model learning; primary papers or official author/publisher sites. No exhaustive or novelty-priority claim.",
+  "local_records_first": [
+    "experiments/N3_METHOD_REVISION/next_method_diagnosis.md",
+    "experiments/N3_METHOD_REVISION/competition_check.md",
+    "experiments/N3_METHOD_REVISION/failure_attribution.md",
+    "outputs/N3_METHOD_REVISION_RESULTS.md",
+    "literature/innovation_n3_b08.md",
+    "literature/extractions/mechanism_n3_b06.json",
+    "literature/extractions/b08_n3.json"
+  ],
+  "limits": {"search_queries": 8, "primary_read_operations": 16, "new_local_cached_text_bytes": 4194304},
+  "actual": {"search_queries": 8, "primary_read_operations": 23, "distinct_primary_document_urls": 8, "distinct_primary_paper_families": 7, "new_local_cached_text_bytes": 0, "scientific_runs": 0, "new_patient_outcome_reads": 0},
+  "deviation": {
+    "primary_read_operations_over_limit": 7,
+    "cause": "Lead counted distinct documents rather than repeated open/find operations. Existing project receipt convention was then checked and the overrun corrected explicitly.",
+    "action": "All network work stopped; reported to guidance hub and bootstrap parent. No silent extension, new cache or scientific execution.",
+    "disclosure": "INNOVATION_BRIEF.md, closeout receipt and hub messages",
+    "byte_limit_interpretation": "Zero new local source-cache bytes. Remote tool-managed parsing/cache and response byte counts are not exposed and are not asserted as zero. No source body was downloaded to disk."
+  },
+  "queries": [
+    {"id": "Q01", "query": "spatial transcriptomics change of support Gaussian process misalignment registration uncertainty histology prediction", "purpose": "Identify observation/support-aware spatial competitors"},
+    {"id": "Q02", "query": "Gaussian process uncertain inputs integral observations change of support distribution neural process spatial", "purpose": "Challenge integral support process novelty"},
+    {"id": "Q03", "query": "neural processes projective consistency aggregate observations random measures stochastic process integration", "purpose": "Find process-consistency prior art"},
+    {"id": "Q04", "query": "conditional distribution learning aggregate observations change of support characteristic functional identifiability", "purpose": "Find support-generalization and identification mechanisms"},
+    {"id": "Q05", "query": "histology spatial transcriptomics prediction uncertainty random deformation transport shared gene registration error probabilistic", "purpose": "Challenge image-linked random geometry as an original mechanism"},
+    {"id": "Q06", "query": "distribution regression random measures support aggregation projective consistency characteristic functional learning", "purpose": "Challenge generic distributional sharing; not a dedicated D057 Brier/kernel derivation"},
+    {"id": "Q07", "query": "Lévy moving average random fields ambit sets characteristic functional inference spatial integrated observations", "purpose": "Find original local-innovation/overlap-tail constructions"},
+    {"id": "Q08", "query": "learning infinitely divisible random measures conditional neural stochastic process Levy spatial field", "purpose": "Check whether non-Gaussian innovation composition is established machinery"}
+  ],
+  "primary_operations": [
+    {"id": "R01", "operation": "open", "url": "https://proceedings.mlr.press/v124/longi20a/longi20a.pdf", "depth": "Document metadata initially; methods sections inspected in R04/R11"},
+    {"id": "R02", "operation": "open", "url": "https://arxiv.org/html/2506.05361v1", "depth": "Document metadata initially; methods inspected in R14"},
+    {"id": "R03", "operation": "open", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10482692/", "depth": "Document metadata initially; methods inspected in R17"},
+    {"id": "R04", "operation": "find", "url": "https://proceedings.mlr.press/v124/longi20a/longi20a.pdf", "pattern": "2.", "depth": "Section 2.1 equations 1-3, section 2.2 sensor-placement discussion returned and read"},
+    {"id": "R05", "operation": "find", "url": "https://arxiv.org/html/2506.05361v1", "pattern": "3.2", "depth": "Method heading and statement of joint field target; not full text"},
+    {"id": "R06", "operation": "find", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10482692/", "pattern": "Methods", "depth": "Heading locator only"},
+    {"id": "R07", "operation": "open", "url": "https://arxiv.org/pdf/1807.01622", "depth": "Document metadata initially; section 2.1 inspected in R18; returned PDF v1"},
+    {"id": "R08", "operation": "open", "url": "https://arxiv.org/html/2506.05361v1", "lineno": 118, "depth": "Heading-only return"},
+    {"id": "R09", "operation": "open", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10482692/", "lineno": 247, "depth": "Heading-only return"},
+    {"id": "R10", "operation": "open", "url": "https://arxiv.org/pdf/1807.01622", "lineno": 109, "depth": "Equation 2 consistency excerpt"},
+    {"id": "R11", "operation": "open", "url": "https://proceedings.mlr.press/v124/longi20a/longi20a.pdf", "lineno": 127, "depth": "Linear GP operator closure and covariance excerpt"},
+    {"id": "R12", "operation": "open", "url": "https://www.vmsta.org/journal/VMSTA/article/165/text", "depth": "Document metadata initially; selected sections inspected in R16/R21/R22"},
+    {"id": "R13", "operation": "open", "url": "https://proceedings.mlr.press/v139/holderrieth21a.html", "depth": "Official abstract/search-return statement; body not read"},
+    {"id": "R14", "operation": "open", "url": "https://arxiv.org/html/2506.05361v1", "lineno": 120, "depth": "Sections 2-3.4, equations 2-9, Algorithms 1-2; performance tables returned but not extracted for claims"},
+    {"id": "R15", "operation": "open", "url": "https://arxiv.org/html/1710.06826", "depth": "Document metadata; exact version suffix not reconciled"},
+    {"id": "R16", "operation": "open", "url": "https://www.vmsta.org/journal/VMSTA/article/165/text", "lineno": 70, "depth": "Section 2.3 independently scattered measure and equation 2.1; surrounding notation"},
+    {"id": "R17", "operation": "open", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10482692/", "lineno": 253, "depth": "Methods problem definition and notation, Gaussian processes, beginning of deep Gaussian processes"},
+    {"id": "R18", "operation": "open", "url": "https://arxiv.org/pdf/1807.01622", "lineno": 89, "depth": "Section 2.1 equations 1-6 and start of section 2.2/ELBO 7"},
+    {"id": "R19", "operation": "find", "url": "https://arxiv.org/html/1710.06826", "pattern": "2.1", "depth": "Returned covariance/tail passages including equations 11, 13-15 and selected discussion around 23; not full proof reading"},
+    {"id": "R20", "operation": "find", "url": "https://arxiv.org/html/1710.06826", "pattern": "2.2", "depth": "Section 2.2 heading and covariance examples equations 8/11; partial locator read"},
+    {"id": "R21", "operation": "find", "url": "https://www.vmsta.org/journal/VMSTA/article/165/text", "pattern": "2.4", "depth": "Selected section 2.4 operator relations and Lemma 2.4 statement; other theorem snippets not used as proven support"},
+    {"id": "R22", "operation": "find", "url": "https://www.vmsta.org/journal/VMSTA/article/165/text", "pattern": "(2.2)", "depth": "Lemma 2.4 and short compact-support independence proof; no audit of later theorems"},
+    {"id": "R23", "operation": "open", "url": "https://proceedings.mlr.press/v139/holderrieth21a/holderrieth21a.pdf", "depth": "PDF metadata only; no body claims extracted"}
+  ],
+  "delegated_reading_not_charged_as_branch_network": {
+    "path": "coordination/reviews/PARENT_INNOVATION_REVIEW.md",
+    "branch_depth": "Full local note read",
+    "key_new_lead": "https://arxiv.org/html/2608.08247v1",
+    "lead_depth": "Parent metadata/abstract/introduction only; full theory/method/code remains unread",
+    "no_duplicate_lookup": true
+  },
+  "deduplication": "Primary URL/version used; SteerCNP landing page and PDF counted as two documents but one paper family. Repeated open/find counted individually. No claim to a database hit count or systematic coverage.",
+  "next_reading": "None authorized in this closed network pass; a future card should target the exact surviving estimator or structural distinction."
+}

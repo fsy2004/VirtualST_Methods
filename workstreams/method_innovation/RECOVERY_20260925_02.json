@@ -1,0 +1,63 @@
+{
+  "schema": "virtualst.method_innovation.recovery.v2",
+  "recorded_utc": "2026-09-25T04:54:50.896438+00:00",
+  "task_id": "01a0d6d3-336f-73f0-a5ac-e74e7b11c480",
+  "repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "head": "dc575b8b4e0ec0d3e6d400cd63b1bcddb0043f94",
+  "plan_version_read": "4.0",
+  "mandate_read": "full lines 1-160 repeated in two bounded segments",
+  "plan_read": "full lines 1-152 in two bounded segments",
+  "state_read": "full new hub state; prior historical state fully read at entry",
+  "decisions_read": "D034 and D056-D058 fully read; D059 is referenced by hub plan but not yet appended at last source read",
+  "source_bindings": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f",
+      "bytes": 8536
+    },
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "bytes": 32877
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "3eaa2df989476601131475e97b5b7d9d479c265a0f528d4856908462e09835da",
+      "bytes": 29780
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "d1acbdc87caf8cbbbf7d2196dedbbca5c491940bbd4bf95eade38ae827ce330b",
+      "bytes": 4215
+    },
+    {
+      "path": "DECISIONS.md",
+      "sha256": "45edb1854c22f6865cef2bdf868bb5e99f6bf94bdf85c3a2f78f6c13ccfbb738",
+      "bytes": 105474
+    },
+    {
+      "path": "coordination/USER_DIRECTIVE_20260925.json",
+      "sha256": "ac365408cdbd1b676fbd1d11f69a7cacbc1dbee29b7d5075d50352bc11cfa881",
+      "bytes": 1680
+    },
+    {
+      "path": "coordination/reviews/PARENT_INNOVATION_REVIEW.md",
+      "sha256": "e54cd4964f63d7054c2e2c923ec859f49874bcda7ac536635d6c361cd7ce11ca",
+      "bytes": 5457
+    },
+    {
+      "path": "src/r0_readout.py",
+      "sha256": "0b688c76f91d72230dd1d70c2e97323a14cbf0711f6339d05a2e3badbb336712",
+      "bytes": 30647
+    }
+  ],
+  "reconciliation": [
+    "PLAN4.0 C1 and WP1-WP2 govern this checkpoint.",
+    "Hub instructed closeout/freeze before separate versioned C5. No C5 work or code starts.",
+    "No new defect audit prerequisite. No claim that candidate is accepted innovative architecture.",
+    "Method branch owns only workstreams/method_innovation; shared dirty files belong to hub/bootstrap/validation.",
+    "Parent kernel/nullspace derivation and delegated abstract-only 2026 functional-forest lead included.",
+    "Independent child challenge and final no-edit mixed-cumulant check integrated."
+  ],
+  "network_closed": true
+}

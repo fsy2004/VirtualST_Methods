@@ -1,0 +1,24 @@
+{
+  "schema": "virtualst.hub_context_recovery.v7",
+  "recorded_utc": "2026-09-25T13:18:34.263691+00:00",
+  "reason": "Post-compaction full recovery before D064 integration",
+  "full_mandate_read": true,
+  "full_plan_read": true,
+  "plan_version_read": "4.4",
+  "read_segments": "Mandate 0:17000 and 17000:end after truncated combined read; PLAN 0:20000,20000:39000,39000:end; full STATE; D034/D061-D063",
+  "evidence_read": "Full C8 reports and metadata; full C7B configuration; score/truth/selection/calibration source; frozen results read-only summary and release-mask arithmetic",
+  "hashes": {
+    "AGENTS.md": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f",
+    "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "PLAN.md": "5cb77ad15ef80038197ae870556d3c51cc4b0efd5abe00d358f203196daa2ab4",
+    "STATE.md": "9e9d0f0109115280d3d9f93b4b3ecaf3a90ec91ef093e21d6b8838b792d09d15",
+    "DECISIONS.md": "3e05020f3921e079a64ae8b63e73fb92cd099f9877df989dc21a285e5db2e093",
+    "experiments/C7_NATIVE_QUERY/config.json": "35af166e90365f450005f157e34add027b9e49e29ae3d335ea853ad0bd060aad",
+    "src/c7b_native_query_comparison.py": "5e1ae7e87cea8e98f9ac91b40bdadc7be604d80c7f5998ba9c6939a968f1c4ac",
+    "experiments/C7_NATIVE_QUERY/results.json": "70a6f3ef3ea4e988ee38c139c2a38942a0c491e19925fb6250417f384d377843",
+    "workstreams/method_innovation/C8_EVIDENCE_CHAIN_v001.md": "2311c52c1931dc204c9849f652691f1ac406bbd0195e683dee99548afac0d691",
+    "workstreams/validation_design/C8_BASIC_GATE_v001.md": "629b18888d9cb4d4457b281bab061b2e142351d976290849a3137a067f9c778d"
+  },
+  "live_git_head": "07fc0ed2fcb1c05dd7bdd9ef5f91bbe88754dc27",
+  "reconciliation": "C7 implementation passes; comparative N3 target effect not established. Latest user instruction supersedes automatic full-learner escalation. Same valid risk bound is the comparison contract, not exact realized-FWER equality."
+}

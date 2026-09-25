@@ -1,6 +1,6 @@
 # N3 research progress and current decision
 
-2026-09-25; PLAN v4.4, D061-D063. Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods. The project now has an implemented native-query prototype and one completed fixed artificial comparison. Its target innovation remains unproved.
+2026-09-25; PLAN v4.5, D061-D064. Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods. The project now has an implemented native-query prototype and one completed fixed artificial comparison. Its target innovation remains unproved. D064 returns to method revision after C8 primary-source/basic-gate review and defers full unknown-nuisance expansion.
 
 ## What counts as innovation
 
@@ -46,8 +46,10 @@ The pre-outcome Q7 literal error and first-block Windows memory-instrumentation 
 
 The independent result review is workstreams/method_innovation/C7B_RESULT_REVIEW_v001.md/json. Historical C5 tools, C6 support correction and all closed candidate results remain available. C1's previously recorded excess primary-read operations are retained in its search log; they are not erased by this later successful run.
 
-## Next concrete dependency
+## D064: changed dependency after the basic gate
 
-Prepare one new finite unknown-nuisance/full-learner card. Learn image-conditioned mixture probabilities and non-geometric noise within fitting roles, allow shrinkage toward equal appearance scales and compare against both strong flexible native and moment-Gaussian references. Before outcomes, fix identification assumptions, objective, optimization and tuning opportunity, patient/query roles, calibration separation, full utility-risk-cost assessment and resource/stop rules. That card has not yet been frozen or dispatched; C7B receives no extra seeds or changed panel.
+Return to S3 method revision before any unknown-nuisance/full-learner expansion. Identify a specific joint inadequacy event for which the current score/selector loses useful report decisions beyond strong covariance and shrinkage-native controls. Specify the changed learning or inference step, its predicted decision/utility consequence, and a null or hostile case. A known-law separation is only potential headroom, not a learned or real-data gain. If no decision-relevant separation is available, revise the responsible assumption/objective within N3; do not add parameters to an unproved mechanism. A subsequent small comparison needs a new finite card and prospectively declared query-pattern/patient roles, controls, endpoints and stop rules. No new experiment is registered by C8.
 
-A subsequent small lawful real-patient comparison is still required. The closed R0 assets have 23 source-patient groups, four residual patients per fold, tuning in mean refit, fold-specific pipelines and no final calibration. They cannot be pooled as if produced by one frozen predictor. No server or download need is currently established. No real outcomes, installations, server computation or new data download were used in this round.
+C8 compares five analogous evidence chains in outputs/C8_EVIDENCE_CHAIN_AND_METHOD_RETURN.md, with primary links and explicit reading gaps. Implementation correctness and an early gain over a restricted control do not replace the central target comparison. The current fixed-family experiment also has no registered held-out query-pattern bank. Exact equality of observed risk or consumed cost is not a new gate: compare at the same prespecified valid risk bound/cost regime, reporting actual risk uncertainty and cost. A constrained utility improvement and Pareto dominance are distinct claims.
+
+Original small real-patient S5 remains required. Closed R0 assets have 23 source-patient groups, four residual patients/fold, tuning in mean refit, fold-specific pipelines and no final calibration; pooling them does not solve it. No server/download need is established. C8 used no simulations, policy optimization, new patient outcomes or new source-cache bytes. All branch scopes and old budgets are frozen.

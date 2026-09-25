@@ -1,5 +1,9 @@
 # N3 continuation handoff
 
+## Latest D058 priority and ownership transfer
+
+The user requires a complete layered project plan, then sustained methodology innovation as the central objective; validation supports method advantages. A dedicated guiding hub and two scoped branches are being established. See coordination/BOOTSTRAP.md, USER_DIRECTIVE_20260925.json and targeted prompts. Once the hub task is created, it exclusively owns core plans/decisions/integration; this bootstrap task writes only its coordination scope. No old experiment is reopened. The historical checkpoint below is superseded on work priority and ownership, with all evidence preserved.
+
 ## Current D057 checkpoint, 2026-09-25
 
 Sole repository: `C:\Users\fsy\Desktop\VirtualST_Methods`, main. Set this explicit workdir; no competing clone/worktree. Fully reread USER_RESEARCH_PROMPT.md and current PLAN3.9 after every compaction, then STATE, D034/D056/D057, live Git and actual evidence; save a new versioned recovery receipt. Last input recovery: manifests/context_recovery_n3_method_20260925_02.json. Root is sole integration writer; source task01a0d499-4a82-7943-82a2-3f2a05de8257 reviews read-only.

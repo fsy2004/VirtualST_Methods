@@ -1,5 +1,9 @@
 # Current research state
 
+## Latest D058 priority and ownership transfer
+
+The user requires a complete layered project plan, then sustained methodology innovation as the central objective; validation supports method advantages. A dedicated guiding hub and two scoped branches are being established. See coordination/BOOTSTRAP.md, USER_DIRECTIVE_20260925.json and targeted prompts. Once the hub task is created, it exclusively owns core plans/decisions/integration; this bootstrap task writes only its coordination scope. No old experiment is reopened. The historical checkpoint below is superseded on work priority and ownership, with all evidence preserved.
+
 Updated 2026-09-25; D028–D057. N3 remains selected, N1 a backup and A1–A3 frozen. R0/R0A/D048/D050/D051/D052 are closed. D053 and D054 are closed; D056 is complete and D057 continues core-method diagnosis; no new method superiority, calibrated-risk, confirmation or journal-level result is established. Research files are English; conversation is Chinese.
 
 ## D056 complete; D057 core-method continuation

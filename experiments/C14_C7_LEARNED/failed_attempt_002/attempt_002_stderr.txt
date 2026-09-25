@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\src\c14_c7_learned_comparison.py", line 1712, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\src\c14_c7_learned_comparison.py", line 1677, in main
+    output = build_integration_table(EXPERIMENT, config, geo, fixed, atoms, reports, guard)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\src\c14_c7_learned_comparison.py", line 1027, in build_integration_table
+    save_json(checkpoint, {"status": "in_progress", "object_count": len(objects),
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\src\c14_c7_learned_comparison.py", line 97, in save_json
+    os.replace(temporary, path)
+PermissionError: [WinError 5] 拒绝访问。: 'C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\experiments\\C14_C7_LEARNED\\table_checkpoint_v001.json.tmp' -> 'C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\experiments\\C14_C7_LEARNED\\table_checkpoint_v001.json'

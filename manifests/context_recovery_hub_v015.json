@@ -1,0 +1,32 @@
+{
+  "schema": "virtualst.hub_context_recovery.v15",
+  "recorded_utc": "2026-09-25T19:48:43.4767637+00:00",
+  "full_mandate_read": true,
+  "full_plan_read": true,
+  "plan_version_read": "4.18",
+  "decision_sections": [
+    "D034",
+    "D037",
+    "D075",
+    "D076",
+    "D077"
+  ],
+  "read_depth": "Entire mandate and PLAN in bounded segments; full STATE, controlling C7 card MD/implementation prompt, contract review MD, active source lines1-end, test/config/wrapper. Original immutable C7/A1 full source reviewed before compaction; retained frozen acceptance. C7 source still in construction and not invoked.",
+  "hashes": {
+    "AGENTS.md": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f",
+    "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "PLAN.md": "88db47d9eb1486e553092f7c96d7c4bd743c5091d6913c00f22a5fefe0e9eb25",
+    "STATE.md": "18c36d8990b598ee0e6b1aac953135d442dcadd3471186cb4b8a3f01892c70da",
+    "DECISIONS.md": "18721156f8a29c1652c4e93182cbbfbee6671d8f07ffed1f7eb9093372db17b6",
+    "coordination/hub/C14_C7_IMPLEMENTATION_PROMPT.md": "2f0633a113e54112636214501daf6838cb09720ebf5d6ed5af9ce12f3a9d84f1",
+    "coordination/hub/C14_C7_LEARNED_EFFECT_CARD_v001.md": "3111b520dc038761570662d9cd1a66233132b9effd0d666c8e9cdf288a5f7f49",
+    "coordination/hub/C14_C7_LEARNED_EFFECT_CARD_v001.json": "f400a5950442517bacbdc9a2c688aed695b29c4c77395abce9ff47d093583f64",
+    "coordination/hub/C14_C7_CONTRACT_REVIEW_v001.md": "34d8806daa71b7b3e04efb6d4b8c5a3068bc20f11b8019b12d0871d6361f6828",
+    "src/c14_c7_learned_comparison.py": "c78e51f40c1287bfdcf258c02a3d27002434efc3b787d3f2b0b5075feda08646",
+    "tests/test_c14_c7_adapter.py": "edaf2df7541408ecd0ec1d386b9b0df0212ff00df6ca8076089866a51b75f921",
+    "experiments/C14_C7_LEARNED/config_v001.json": "44ad35ab3d083bfca1b05e70fbd4f2f490f73c38f4ace2d4a151babeb73d1cec",
+    "experiments/C14_C7_LEARNED/run_phase_v001.ps1": "6c2fea5ad897123c5b0e6b03e3666f0b06f279afbc14c86627c0d09556110100"
+  },
+  "git_head": "d82a70cdb32d819a430e5705455cc23e2737ddd1",
+  "reconciliation": "C14-A1 accepted only computationally. C14-C7 not invoked; source fixes underway, independent source audit active. Root identified multiline-condition syntax and external cap enforcement gaps before source freeze. Five ordinary pushes failed; last verified remote20dae8e. Source construction does not establish feasibility/effect."
+}

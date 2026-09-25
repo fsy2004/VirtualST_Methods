@@ -1,0 +1,63 @@
+{
+  "last_updated_utc": "2026-09-25T19:56:39.5169363+00:00",
+  "attempts": [
+    {
+      "test_sha256": "edaf2df7541408ecd0ec1d386b9b0df0212ff00df6ca8076089866a51b75f921",
+      "python_executable": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "stdout_file": "attempt_001_stdout.txt",
+      "started_utc": "2026-09-26T03:54:57.2531591+08:00",
+      "live_sampled_peak_working_set_bytes": 90066944,
+      "stderr_file": "attempt_001_stderr.txt",
+      "phase": "literal",
+      "config_sha256": "44cdadc9dc3de8423e4fe9d97d245a124e161fc485d79880a19dcc3c80b5cc7d",
+      "whole_cpu_seconds": 0.171875,
+      "source_sha256": "001c7d45c2952aefe2cf4f29ba1cef94a5f143c119b78a8b19af5bcbed8d4748",
+      "runtime_reported": {
+        "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+        "numpy": "2.4.6",
+        "scipy": "1.16.3",
+        "platform": "Windows-11-10.0.22631-SP0"
+      },
+      "numerical_thread_env": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1"
+      },
+      "exit_code": 0,
+      "attempt_index": 1,
+      "ended_utc": "2026-09-26T03:55:03.6507932+08:00",
+      "external_wall_seconds": 6.3493509,
+      "forced_stop_reason": null,
+      "stdout_sha256": "ed4cc748acf07bc7b4b5f254f8fcaba94ca246af11277c09ef96549f457ee36e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wrapper_sha256": "6c2fea5ad897123c5b0e6b03e3666f0b06f279afbc14c86627c0d09556110100"
+    },
+    {
+      "source_sha256": "001c7d45c2952aefe2cf4f29ba1cef94a5f143c119b78a8b19af5bcbed8d4748",
+      "stderr_file": "attempt_002_stderr.txt",
+      "whole_cpu_seconds": 3.953125,
+      "stderr_sha256": "95a23c97b2292e8e20bd78f19ec14ab81bd95e071807175ca3757e5d42b34607",
+      "started_utc": "2026-09-25T19:56:27.6839819+00:00",
+      "numerical_thread_env": {
+        "MKL_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "python_executable": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "phase": "prepare-table",
+      "attempt_index": 2,
+      "ended_utc": "2026-09-25T19:56:39.4969842+00:00",
+      "runtime_reported": null,
+      "wrapper_sha256": "6c2fea5ad897123c5b0e6b03e3666f0b06f279afbc14c86627c0d09556110100",
+      "test_sha256": "edaf2df7541408ecd0ec1d386b9b0df0212ff00df6ca8076089866a51b75f921",
+      "live_sampled_peak_working_set_bytes": 84451328,
+      "exit_code": 1,
+      "config_sha256": "44cdadc9dc3de8423e4fe9d97d245a124e161fc485d79880a19dcc3c80b5cc7d",
+      "forced_stop_reason": null,
+      "stdout_file": "attempt_002_stdout.txt",
+      "external_wall_seconds": 11.775152
+    }
+  ],
+  "schema": "virtualst.c14-c7.external-ledger.v001"
+}

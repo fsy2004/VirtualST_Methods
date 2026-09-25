@@ -14,27 +14,7 @@
       "review integration"
     ]
   },
-  "active": [
-    {
-      "agent": "/root/c14_c7_implementation",
-      "model": "gpt-6-sol",
-      "effort": "ultra",
-      "scope_card": "coordination/hub/C14_C7_IMPLEMENTATION_PROMPT.md",
-      "phase": "source_only_before_root_release",
-      "dispatch_accepted": true
-    },
-    {
-      "agent": "/root/c14_c7_contract_review",
-      "model": "gpt-6-astra",
-      "effort": "ultra",
-      "scope": [
-        "coordination/hub/C14_C7_CONTRACT_REVIEW_v001.md",
-        "coordination/hub/C14_C7_CONTRACT_REVIEW_v001.json"
-      ],
-      "phase": "independent_contract_review_no_runs",
-      "dispatch_accepted": true
-    }
-  ],
+  "active": [],
   "frozen": [
     {
       "id": "01a0d6d3-336f-73f0-a5ac-e74e7b11c480",
@@ -168,6 +148,39 @@
       "scope_card": "coordination/hub/C14A_IMPLEMENTATION_PROMPT.md",
       "dispatch_accepted": true,
       "status": "complete_frozen"
+    },
+    {
+      "agent": "/root/c14_c7_contract_review",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "scope": [
+        "coordination/hub/C14_C7_CONTRACT_REVIEW_v001.md",
+        "coordination/hub/C14_C7_CONTRACT_REVIEW_v001.json"
+      ],
+      "phase": "independent_contract_review_no_runs",
+      "dispatch_accepted": true,
+      "status": "complete_frozen_NO_CONTRACT_BLOCKER_FOUND"
+    },
+    {
+      "scope": [
+        "coordination/hub/C14_C7_SOURCE_AUDIT_v001.md",
+        "coordination/hub/C14_C7_SOURCE_AUDIT_v001.json"
+      ],
+      "model": "gpt-6-astra",
+      "phase": "source_only_high_risk_audit_no_invocation",
+      "dispatch_accepted": true,
+      "agent": "/root/c14_c7_source_audit",
+      "effort": "ultra",
+      "status": "complete_frozen_NO_HIGH_RISK_SOURCE_BLOCKER"
+    },
+    {
+      "agent": "/root/c14_c7_implementation",
+      "model": "gpt-6-sol",
+      "effort": "ultra",
+      "scope_card": "coordination/hub/C14_C7_IMPLEMENTATION_PROMPT.md",
+      "phase": "no_further_edits_or_runs",
+      "dispatch_accepted": true,
+      "status": "complete_frozen_CLOSED_NO_ADVANCEMENT"
     }
   ],
   "sidebar_section": "24e5a793-f3cd-4b58-813a-5197171c5776"

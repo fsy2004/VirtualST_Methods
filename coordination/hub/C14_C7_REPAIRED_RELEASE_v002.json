@@ -1,0 +1,30 @@
+{
+  "schema": "virtualst.c14-c7.repaired-release.v002",
+  "recorded_utc": "2026-09-25T20:07:45.5770219+00:00",
+  "status": "ROOT_ACCEPTED_IO_REPAIR_CONDITIONAL_LITERAL_AND_TABLE",
+  "source_sha256": "9ebaf8d1455ad30d9aba1b13a8835b7d124c2a18e0bf5b37bc0158d10532325e",
+  "test_sha256": "6c0493a90509d60dc6fda21129a689a0926b01e88fe338a7bf1480b2068bf07b",
+  "config_sha256": "6cc84b5bf852966cdec88a4dc4940c73041655256f238b7a351ded5e2703ea51",
+  "wrapper_sha256": "6c2fea5ad897123c5b0e6b03e3666f0b06f279afbc14c86627c0d09556110100",
+  "root_diff_review": "Only PermissionError retry, fifth deterministic I/O regression, and honest all-attempt common-cost attribution changed; scientific formulas/configuration unchanged",
+  "failure_manifest_sha256": "6d048f9b2e7eadd825181565bbc5ad8ad575b53111d0d3caad3d59be2c630a24",
+  "preserved_failure_files_independently_hash_checked": 10,
+  "charged_cpu": 4.125,
+  "charged_external_wall": 18.1245029,
+  "released_sequence": [
+    "one literal attempt",
+    "one full prepare-table attempt only if all five literal checks complete at these exact hashes, exit0 and measured cumulative caps remain"
+  ],
+  "table_restart_from_objects": 0,
+  "new_roles_permitted": 0,
+  "further_repairs_allowed": 0,
+  "unchanged_caps": {
+    "cpu": 120,
+    "threads": 1,
+    "wall": 300,
+    "peak_bytes": 536870912,
+    "output_bytes": 33554432
+  },
+  "root_checkpoint_after": "complete or failed table before any patient draws",
+  "no_concurrent_read_of_live_replace_targets": true
+}

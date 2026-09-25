@@ -1,0 +1,70 @@
+{
+  "status": "PASS_SAVED_NATIVE_REPLAY",
+  "process": "SUPPORTIVE",
+  "arms": {
+    "C14-CANDIDATE": {
+      "patients_replayed": 64,
+      "correct_total": 89,
+      "any_wrong_count": 0,
+      "physical_cost_total": 89
+    },
+    "PARTICLE-BASE": {
+      "patients_replayed": 64,
+      "correct_total": 98,
+      "any_wrong_count": 1,
+      "physical_cost_total": 99
+    },
+    "NATIVE-SHARED-TILT": {
+      "patients_replayed": 64,
+      "correct_total": 88,
+      "any_wrong_count": 3,
+      "physical_cost_total": 70
+    },
+    "FLEX-NATIVE-TILT": {
+      "patients_replayed": 64,
+      "correct_total": 113,
+      "any_wrong_count": 3,
+      "physical_cost_total": 108
+    },
+    "FLEX-EVENT-NATIVE-TILT": {
+      "patients_replayed": 64,
+      "correct_total": 99,
+      "any_wrong_count": 0,
+      "physical_cost_total": 99
+    },
+    "DIRECT-TWO-HEAD": {
+      "patients_replayed": 64,
+      "correct_total": 52,
+      "any_wrong_count": 2,
+      "physical_cost_total": 67
+    },
+    "CONT-NATIVE": {
+      "patients_replayed": 64,
+      "correct_total": 98,
+      "any_wrong_count": 1,
+      "physical_cost_total": 99
+    },
+    "CONT-MOMENT": {
+      "patients_replayed": 64,
+      "correct_total": 98,
+      "any_wrong_count": 1,
+      "physical_cost_total": 99
+    },
+    "CONT-EVENT-NATIVE": {
+      "patients_replayed": 64,
+      "correct_total": 98,
+      "any_wrong_count": 1,
+      "physical_cost_total": 99
+    }
+  },
+  "fit_checkpoint_sha256": "4064aab61433ae48fa453bc4fc63fb552e19056f57df4ff3d368d6c01495a064",
+  "calibration_eval_sha256": "da35a96b1dfa6b4f1bb55bf5c479dd0b48f763fe094969e37242851da7f4c0cc",
+  "source_imports_from_tested_modules": 0,
+  "random_draws": 0,
+  "refits": 0,
+  "audit_source_sha256": "baf299c45d8c3dcd147eadc11a19e2a93d0bcbfbe4785f4cdd63ea3f64572e87",
+  "runtime": {
+    "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+    "numpy": "2.4.6"
+  }
+}

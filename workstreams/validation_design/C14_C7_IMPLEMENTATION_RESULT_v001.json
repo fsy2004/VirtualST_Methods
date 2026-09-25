@@ -1,0 +1,295 @@
+{
+  "schema": "virtualst.c14-c7.implementation-result.v001",
+  "status": "CLOSED_SUPPORTIVE_UNCERTAIN_APPLICABILITY_BENEFIT_FAILED_REPLAY_PASS",
+  "scientific_result": {
+    "scope": "narrow artificial residual-tolerance development only",
+    "status": "UNCERTAIN-APPLICABILITY",
+    "stop_classification": "UNCERTAIN-APPLICABILITY; raw all-control benefit failed",
+    "candidate_mean_utility": 1.390625,
+    "candidate_any_wrong_count": 0,
+    "candidate_any_wrong_cp_upper_one_sided95": 0.04572970233076245,
+    "candidate_mean_cost": 1.390625,
+    "candidate_latency_failures": 0,
+    "candidate_C_correct_fraction": 1.0,
+    "candidate_G_correct_fraction": 0.0,
+    "candidate_nonleaf_correct_fraction": 0.14606741573033707,
+    "raw_pass": false,
+    "overall_bootstrap_pass": false,
+    "risk_pass": true,
+    "informative_C_G_nonleaf": false,
+    "computation_failure": false,
+    "candidate_selected_report_counts": {
+      "Q7": 19,
+      "Q3,Q7": 22,
+      "EMPTY": 10,
+      "Q4,Q7": 13
+    },
+    "comparisons": {
+      "PARTICLE-BASE": {
+        "control_mean": 1.53125,
+        "candidate_mean": 1.390625,
+        "mean_difference": -0.140625,
+        "one_sided_lower_rank32": -0.265625,
+        "raw_absolute_pass": false,
+        "raw_relative_pass": false,
+        "bootstrap_pass": false
+      },
+      "NATIVE-SHARED-TILT": {
+        "control_mean": 1.375,
+        "candidate_mean": 1.390625,
+        "mean_difference": 0.015625,
+        "one_sided_lower_rank32": -0.21875,
+        "raw_absolute_pass": false,
+        "raw_relative_pass": false,
+        "bootstrap_pass": false
+      },
+      "FLEX-NATIVE-TILT": {
+        "control_mean": 1.765625,
+        "candidate_mean": 1.390625,
+        "mean_difference": -0.375,
+        "one_sided_lower_rank32": -0.609375,
+        "raw_absolute_pass": false,
+        "raw_relative_pass": false,
+        "bootstrap_pass": false
+      },
+      "FLEX-EVENT-NATIVE-TILT": {
+        "control_mean": 1.546875,
+        "candidate_mean": 1.390625,
+        "mean_difference": -0.15625,
+        "one_sided_lower_rank32": -0.28125,
+        "raw_absolute_pass": false,
+        "raw_relative_pass": false,
+        "bootstrap_pass": false
+      },
+      "DIRECT-TWO-HEAD": {
+        "control_mean": 0.8125,
+        "candidate_mean": 1.390625,
+        "mean_difference": 0.578125,
+        "one_sided_lower_rank32": 0.421875,
+        "raw_absolute_pass": false,
+        "raw_relative_pass": true,
+        "bootstrap_pass": true
+      },
+      "CONT-NATIVE": {
+        "control_mean": 1.53125,
+        "candidate_mean": 1.390625,
+        "mean_difference": -0.140625,
+        "one_sided_lower_rank32": -0.265625,
+        "raw_absolute_pass": false,
+        "raw_relative_pass": false,
+        "bootstrap_pass": false
+      },
+      "CONT-MOMENT": {
+        "control_mean": 1.53125,
+        "candidate_mean": 1.390625,
+        "mean_difference": -0.140625,
+        "one_sided_lower_rank32": -0.265625,
+        "raw_absolute_pass": false,
+        "raw_relative_pass": false,
+        "bootstrap_pass": false
+      },
+      "CONT-EVENT-NATIVE": {
+        "control_mean": 1.53125,
+        "candidate_mean": 1.390625,
+        "mean_difference": -0.140625,
+        "one_sided_lower_rank32": -0.265625,
+        "raw_absolute_pass": false,
+        "raw_relative_pass": false,
+        "bootstrap_pass": false
+      }
+    }
+  },
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "source_sha256": "9ebaf8d1455ad30d9aba1b13a8835b7d124c2a18e0bf5b37bc0158d10532325e",
+  "test_sha256": "6c0493a90509d60dc6fda21129a689a0926b01e88fe338a7bf1480b2068bf07b",
+  "wrapper_sha256": "6c2fea5ad897123c5b0e6b03e3666f0b06f279afbc14c86627c0d09556110100",
+  "config_sha256": "6cc84b5bf852966cdec88a4dc4940c73041655256f238b7a351ded5e2703ea51",
+  "snapshots": {
+    "source_snapshot_v001.py": "001c7d45c2952aefe2cf4f29ba1cef94a5f143c119b78a8b19af5bcbed8d4748",
+    "test_snapshot_v001.py": "edaf2df7541408ecd0ec1d386b9b0df0212ff00df6ca8076089866a51b75f921",
+    "wrapper_snapshot_v001.ps1": "6c2fea5ad897123c5b0e6b03e3666f0b06f279afbc14c86627c0d09556110100",
+    "config_snapshot_v001.json": "44cdadc9dc3de8423e4fe9d97d245a124e161fc485d79880a19dcc3c80b5cc7d",
+    "source_snapshot_v002.py": "9ebaf8d1455ad30d9aba1b13a8835b7d124c2a18e0bf5b37bc0158d10532325e",
+    "test_snapshot_v002.py": "6c0493a90509d60dc6fda21129a689a0926b01e88fe338a7bf1480b2068bf07b",
+    "config_snapshot_v002.json": "6cc84b5bf852966cdec88a4dc4940c73041655256f238b7a351ded5e2703ea51"
+  },
+  "source_imports": 6,
+  "source_invocations": 6,
+  "scientific_patient_draws": 223,
+  "integrated_component_objects": 4928,
+  "optimizer_fits": 9,
+  "calibration_patients": 39,
+  "evaluation_patients": 64,
+  "next_released_phase": "none; SUPPORTIVE stop closes C14-C7; NULL/HOSTILE unopened",
+  "phase_checkpoints": [
+    "experiments/C14_C7_LEARNED/literal_checkpoint_v001.json",
+    "experiments/C14_C7_LEARNED/table_checkpoint_v001.json",
+    "experiments/C14_C7_LEARNED/SUPPORTIVE/fit_checkpoint_v001.json",
+    "experiments/C14_C7_LEARNED/SUPPORTIVE/calibration_eval_v001.json"
+  ],
+  "limits": [
+    "No G-type correct released claim in SUPPORTIVE",
+    "Absolute and overall paired benefit over all eight controls failed",
+    "NULL/HOSTILE unopened by frozen stop rule",
+    "No full N3 or real-patient S5 conclusion"
+  ],
+  "integrated_component_objects_complete": 4928,
+  "literal_v1": {
+    "status": "complete",
+    "checkpoint_sha256": "58bd6e2110186780dd2dc7fee45ac9ca07735b2386796da2c5973f868c86501c",
+    "named_tests_passed": 4,
+    "attempt_index": 1
+  },
+  "table_attempt_v1": {
+    "status": "failed_io",
+    "attempt_index": 2,
+    "journal_objects": 560,
+    "last_replaced_checkpoint_objects": 532,
+    "failure_type": "PermissionError WinError5",
+    "failure_manifest_sha256": "6d048f9b2e7eadd825181565bbc5ad8ad575b53111d0d3caad3d59be2c630a24",
+    "no_patient_draws": true
+  },
+  "resources": {
+    "cumulative_whole_cpu_seconds": 39.640625,
+    "cumulative_external_wall_seconds": 129.0129628,
+    "observed_peak_working_set_bytes": 123301888,
+    "ledger_sha256": "10a1f53511c078e42c930b82d7388cb4b193fa75e03bc35c95dccdef8c070750",
+    "attempts": [
+      {
+        "phase": "literal",
+        "cpu_seconds": 0.171875,
+        "index": 1,
+        "exit_code": 0,
+        "external_wall_seconds": 6.3493509,
+        "peak_bytes": 90066944
+      },
+      {
+        "phase": "prepare-table",
+        "cpu_seconds": 3.953125,
+        "index": 2,
+        "exit_code": 1,
+        "external_wall_seconds": 11.775152,
+        "peak_bytes": 84451328
+      },
+      {
+        "phase": "literal",
+        "cpu_seconds": 0.203125,
+        "index": 3,
+        "exit_code": 0,
+        "external_wall_seconds": 2.02178,
+        "peak_bytes": 89858048
+      },
+      {
+        "phase": "prepare-table",
+        "cpu_seconds": 26.203125,
+        "index": 4,
+        "exit_code": 0,
+        "external_wall_seconds": 69.6110238,
+        "peak_bytes": 95264768
+      },
+      {
+        "external_wall_seconds": 30.211704,
+        "peak_bytes": 123301888,
+        "index": 5,
+        "exit_code": 0,
+        "phase": "supportive-fit",
+        "cpu_seconds": 7.8125
+      },
+      {
+        "external_wall_seconds": 8.2149951,
+        "cpu_seconds": 1.234375,
+        "index": 6,
+        "phase": "supportive-cal-eval",
+        "exit_code": 0,
+        "peak_bytes": 106602496
+      },
+      {
+        "external_wall_seconds": 0.828957,
+        "cpu_seconds": 0.0625,
+        "index": 7,
+        "phase": "root-native-replay",
+        "exit_code": 0,
+        "peak_bytes": 34418688
+      }
+    ]
+  },
+  "repair": {
+    "count": 1,
+    "status": "root_released_literal_and_table_completed",
+    "directive_sha256": "a1c5f02e093c4c0458942914bffbfbf33e205dffe8c1230dde271bf06f92ed28",
+    "config_status": "FROZEN_SOURCE_REVIEWED",
+    "scientific_code_changed": false,
+    "new_literal_test_pending": false,
+    "test_revision_review": "one safety assertion for TemporaryDirectory path"
+  },
+  "literal_v2": {
+    "status": "complete",
+    "attempt_index": 3,
+    "named_tests_passed": 5,
+    "checkpoint_sha256": "93a35f254ba1c5156f50a9a78de0e223734dc6589786beb83a970df791aa7df0"
+  },
+  "table_v2": {
+    "status": "complete",
+    "attempt_index": 4,
+    "object_count": 4928,
+    "unique_keys": 4928,
+    "invalid_numeric_diagnostics": 0,
+    "checkpoint_sha256": "945d9ad20d925f9218f9565036137116b2672f0aa9d78e33f56f1b2f404e6d31",
+    "journal_sha256": "06866c9a515e64043c864ebdc7a3848e403c3a4f7e917d06c1fae01ab05391c6",
+    "max_agreement": 7.771561172376096E-16,
+    "max_accumulated_error": 1.2857319412130872E-08,
+    "no_patient_draws": true
+  },
+  "supportive_fit": {
+    "status": "complete",
+    "attempt_index": 5,
+    "checkpoint_sha256": "4064aab61433ae48fa453bc4fc63fb552e19056f57df4ff3d368d6c01495a064",
+    "fit_tune_patients": 120,
+    "arms": 9,
+    "compiled_arms": 9,
+    "moment_objects": 112,
+    "approx_joint_mean": 0.02612319482495731,
+    "approx_joint_max": 0.09881438172188584,
+    "approx_atom_mean": 0.0186963601959184,
+    "approx_atom_max": 0.058466641461030866,
+    "calibration_patients": 0,
+    "evaluation_patients": 0
+  },
+  "root_saved_native_replay_invocations": 1,
+  "role_npz_sha256": {
+    "dictionary_fit": "547202ef7ae6baf00735b4012db521a2871cfd7e80849223524e86b37958aa95",
+    "dictionary_tune": "4cc97ebc8787c8cc686fcce8428095741fc9f936e4c929e779b4332a0e68eb4b",
+    "weight_fit": "06b83c60aa88bd922e48dbdf383fdfd3b623d8a67209903263d5c6cf16da46e0",
+    "weight_tune": "d597f724015f4b88a6085e4f6e58aac92a53d2bc982c8a8e587ce89bbbd3563d",
+    "calibration": "9077ebe6dcf47e54b61a4a198b826b3c09dc6d8cbb788e6252aba3b852b9e1bd",
+    "evaluation": "d71d947ce37be0e353581d07e9b6c3c1baaf63fe761937b8a27140b5cae0f9f4"
+  },
+  "calibration_quantiles": {
+    "C14-CANDIDATE": 0.9591808069751968,
+    "PARTICLE-BASE": 0.952439899480453,
+    "NATIVE-SHARED-TILT": 0.9868253637352142,
+    "FLEX-NATIVE-TILT": 0.9818406500862984,
+    "FLEX-EVENT-NATIVE-TILT": 0.9470461214715361,
+    "DIRECT-TWO-HEAD": 0.9535904224139936,
+    "CONT-NATIVE": 0.9648636384770276,
+    "CONT-MOMENT": 0.9666919530268878,
+    "CONT-EVENT-NATIVE": 0.9632690192076137
+  },
+  "supportive_calibration_evaluation": {
+    "status": "complete",
+    "attempt_index": 6,
+    "checkpoint_sha256": "da35a96b1dfa6b4f1bb55bf5c479dd0b48f763fe094969e37242851da7f4c0cc",
+    "gate_sha256": "ae649105670f37d0faaaecc2fa9cc64ff1c9e2c78b89356ea09b13e7d1be8d0f",
+    "calibration_n": 39,
+    "evaluation_n": 64,
+    "rank": 38
+  },
+  "root_native_replay": {
+    "status": "PASS_SAVED_NATIVE_REPLAY",
+    "artifact": "coordination/hub/C14_C7_SUPPORTIVE_NATIVE_REPLAY_v001.json",
+    "artifact_sha256": "15c69ca30443e09990d9312d29ee001e2e2466ea9274ec9cfc85f922ded5e079",
+    "arms": 9,
+    "evaluation_selections": 576,
+    "source": "saved native arrays"
+  }
+}

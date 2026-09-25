@@ -1,0 +1,348 @@
+{
+  "status": "complete",
+  "source_sha256": "001c7d45c2952aefe2cf4f29ba1cef94a5f143c119b78a8b19af5bcbed8d4748",
+  "config_sha256": "44cdadc9dc3de8423e4fe9d97d245a124e161fc485d79880a19dcc3c80b5cc7d",
+  "library_sha256": "7b40590b7214adedff7240b7edb2c95c054c01f935d62b3ae2874c13337b1752",
+  "question_ids": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q5",
+    "Q7"
+  ],
+  "atoms": [
+    {
+      "id": "Q1",
+      "template_id": "Q1",
+      "kind": "C",
+      "row": [
+        0.7071067811865475,
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tau": 0.5,
+      "supports": [
+        "1"
+      ],
+      "nonleaf": false
+    },
+    {
+      "id": "Q2",
+      "template_id": "Q2",
+      "kind": "C",
+      "row": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865475,
+        0.0,
+        0.0
+      ],
+      "tau": 0.5,
+      "supports": [
+        "2"
+      ],
+      "nonleaf": false
+    },
+    {
+      "id": "Q3",
+      "template_id": "Q3",
+      "kind": "C",
+      "row": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865475
+      ],
+      "tau": 0.5,
+      "supports": [
+        "3"
+      ],
+      "nonleaf": false
+    },
+    {
+      "id": "Q4",
+      "template_id": "Q4",
+      "kind": "C",
+      "row": [
+        0.35355339059327373,
+        0.35355339059327373,
+        0.35355339059327373,
+        0.35355339059327373,
+        0.0,
+        0.0
+      ],
+      "tau": 0.4,
+      "supports": [
+        "1",
+        "2"
+      ],
+      "nonleaf": true
+    },
+    {
+      "id": "Q5",
+      "template_id": "Q5",
+      "kind": "G",
+      "row": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        0.7071067811865475,
+        -0.7071067811865475,
+        -0.7071067811865475
+      ],
+      "tau": 0.6,
+      "supports": [
+        "2",
+        "3"
+      ],
+      "nonleaf": true
+    },
+    {
+      "id": "Q7",
+      "template_id": "Q7",
+      "kind": "C",
+      "row": [
+        0.0,
+        0.0,
+        0.7071067811865475,
+        -0.7071067811865475,
+        0.0,
+        0.0
+      ],
+      "tau": 0.5,
+      "supports": [
+        "2"
+      ],
+      "nonleaf": false
+    }
+  ],
+  "reports": [
+    {
+      "id": "Q1",
+      "atom_ids": [
+        "Q1"
+      ]
+    },
+    {
+      "id": "Q1,Q2",
+      "atom_ids": [
+        "Q1",
+        "Q2"
+      ]
+    },
+    {
+      "id": "Q1,Q2,Q4",
+      "atom_ids": [
+        "Q1",
+        "Q2",
+        "Q4"
+      ]
+    },
+    {
+      "id": "Q1,Q2,Q4,Q7",
+      "atom_ids": [
+        "Q1",
+        "Q2",
+        "Q4",
+        "Q7"
+      ]
+    },
+    {
+      "id": "Q1,Q2,Q7",
+      "atom_ids": [
+        "Q1",
+        "Q2",
+        "Q7"
+      ]
+    },
+    {
+      "id": "Q1,Q3",
+      "atom_ids": [
+        "Q1",
+        "Q3"
+      ]
+    },
+    {
+      "id": "Q1,Q4",
+      "atom_ids": [
+        "Q1",
+        "Q4"
+      ]
+    },
+    {
+      "id": "Q1,Q4,Q7",
+      "atom_ids": [
+        "Q1",
+        "Q4",
+        "Q7"
+      ]
+    },
+    {
+      "id": "Q1,Q7",
+      "atom_ids": [
+        "Q1",
+        "Q7"
+      ]
+    },
+    {
+      "id": "Q2",
+      "atom_ids": [
+        "Q2"
+      ]
+    },
+    {
+      "id": "Q2,Q3",
+      "atom_ids": [
+        "Q2",
+        "Q3"
+      ]
+    },
+    {
+      "id": "Q2,Q3,Q5",
+      "atom_ids": [
+        "Q2",
+        "Q3",
+        "Q5"
+      ]
+    },
+    {
+      "id": "Q2,Q3,Q5,Q7",
+      "atom_ids": [
+        "Q2",
+        "Q3",
+        "Q5",
+        "Q7"
+      ]
+    },
+    {
+      "id": "Q2,Q3,Q7",
+      "atom_ids": [
+        "Q2",
+        "Q3",
+        "Q7"
+      ]
+    },
+    {
+      "id": "Q2,Q4",
+      "atom_ids": [
+        "Q2",
+        "Q4"
+      ]
+    },
+    {
+      "id": "Q2,Q4,Q7",
+      "atom_ids": [
+        "Q2",
+        "Q4",
+        "Q7"
+      ]
+    },
+    {
+      "id": "Q2,Q5",
+      "atom_ids": [
+        "Q2",
+        "Q5"
+      ]
+    },
+    {
+      "id": "Q2,Q5,Q7",
+      "atom_ids": [
+        "Q2",
+        "Q5",
+        "Q7"
+      ]
+    },
+    {
+      "id": "Q2,Q7",
+      "atom_ids": [
+        "Q2",
+        "Q7"
+      ]
+    },
+    {
+      "id": "Q3",
+      "atom_ids": [
+        "Q3"
+      ]
+    },
+    {
+      "id": "Q3,Q5",
+      "atom_ids": [
+        "Q3",
+        "Q5"
+      ]
+    },
+    {
+      "id": "Q3,Q5,Q7",
+      "atom_ids": [
+        "Q3",
+        "Q5",
+        "Q7"
+      ]
+    },
+    {
+      "id": "Q3,Q7",
+      "atom_ids": [
+        "Q3",
+        "Q7"
+      ]
+    },
+    {
+      "id": "Q4",
+      "atom_ids": [
+        "Q4"
+      ]
+    },
+    {
+      "id": "Q4,Q7",
+      "atom_ids": [
+        "Q4",
+        "Q7"
+      ]
+    },
+    {
+      "id": "Q5",
+      "atom_ids": [
+        "Q5"
+      ]
+    },
+    {
+      "id": "Q5,Q7",
+      "atom_ids": [
+        "Q5",
+        "Q7"
+      ]
+    },
+    {
+      "id": "Q7",
+      "atom_ids": [
+        "Q7"
+      ]
+    }
+  ],
+  "empty_id": "EMPTY",
+  "total_library_count": 29,
+  "training_report_count": 28,
+  "utility_ceiling": 4,
+  "Q6_alias": [
+    "Q1",
+    "Q3"
+  ],
+  "equality_true": true,
+  "support_cost_cap": 2,
+  "no_patient_draws": true,
+  "literal_test_source_sha256": "edaf2df7541408ecd0ec1d386b9b0df0212ff00df6ca8076089866a51b75f921",
+  "literal_test_functions_passed": [
+    "test_canonical_six_intervals_and_twenty_nine_actions",
+    "test_closed_interval_is_one_atomic_question",
+    "test_q7_is_joint_with_q2_in_original_noise",
+    "test_proposals_include_empty_and_exact_union_cost"
+  ]
+}

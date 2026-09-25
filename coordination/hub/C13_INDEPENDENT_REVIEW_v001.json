@@ -1,0 +1,83 @@
+{
+  "schema": "virtualst.c13_independent_review.v1",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "owner": "/root/c13_independent_review",
+  "assigned_model": "gpt-6-astra",
+  "assigned_effort": "ultra",
+  "model_evidence": "Accepted dispatch and coordination/ACTIVE_TASKS.json; independent model telemetry unavailable",
+  "recovery_completed_utc": "2026-09-25T17:43:06Z",
+  "recorded_utc": "2026-09-25T17:56:03Z",
+  "report_sha256": "163364bb66ea667ea5d8c4ff9c373297515cc21faddb939a375aa316119fb467",
+  "status": "NO_UNRESOLVED_PLANNER_BLOCKER",
+  "science_release": false,
+  "effect_claim": false,
+  "planner": {
+    "path": "src/c13_report_planner.py",
+    "sha256": "1e1541d346bccff46dd43911d74eb17865b65ccb7d186515f1cd4b42392a13aa",
+    "read_scope": "Entire final file; bounded segments 1-244 and 241-453 had matching SHA256",
+    "owner_confirmation": "Sol confirmed final timestamp-only change and held planner bytes at the reviewed hash"
+  },
+  "findings": {
+    "ancestor_removal": "Correct: remove full conflicting ancestor/descendant/equal-node option",
+    "shared_failure_union": "Correct: direct OR over retained external options; no bit subtraction",
+    "canonical_ties": "Candidate uses frozen integer incidence code and merge-stable C12 dominance",
+    "independent_local_frontiers": "No pruning against current external incumbent",
+    "cache_semantics": "Incumbent versions and remapped subtree callbacks preserve current location/report semantics",
+    "set_strengthening": "Same completion plus early actual-feasible optimistic roots; objective-exact completed envelope search remains a genuine control",
+    "deadline": "Pre/postvalidation and final timestamp checks precede accepted updates; initial-timeout fallback preserves caller-verified common proposals",
+    "unresolved_blockers": []
+  },
+  "resolved_during_preparation": [
+    "Root-identified initial validation timeout now caught in both completed solvers",
+    "SET records generated transitions immediately, including interrupted scalar work",
+    "First strict improvement records transition and completion proposal indices",
+    "First improvement timestamp is captured and checked at verified acceptance"
+  ],
+  "result_scope": {
+    "context": "SUPPORTIVE_62001_m16_c00",
+    "timed_arms": "empty object",
+    "reference_utility_num": 28428,
+    "denominator": 400,
+    "reference_risk_num": 18,
+    "reference_cost": 128,
+    "reference_selected_regions": 64,
+    "reference_nonleaf_utility_num": 0,
+    "independent_native_replay_performed_here": false,
+    "independent_optimality_certificate": false,
+    "implication": "All-leaf reference is an applicability warning only; no untested candidate-screen failure inferred"
+  },
+  "scope_calibration": [
+    "Shared initializer is implementation enablement, not candidate innovation",
+    "Unlimited same optimum is expected and is not a finite-budget-effect veto",
+    "Advancement requires comparison with all three genuine controls and unchanged query/nonleaf screens",
+    "Root-only improvement alone is attribution evidence",
+    "No new single-context gate or scientific claim is added"
+  ],
+  "read_receipt": [
+    {"path": "AGENTS.md", "sha256": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f", "scope": "entire"},
+    {"path": "USER_RESEARCH_PROMPT.md", "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69", "scope": "entire"},
+    {"path": "PLAN.md", "sha256": "8c825796c34d55ebec766f55cce81351434f3b6e0549f312f143abc87ef119fe", "scope": "entire v4.14"},
+    {"path": "STATE.md", "sha256": "2839981fc1bdbfbf6f4a6db609b62c3e6681e467c55d60b0be63d4b4baaf1913", "scope": "entire"},
+    {"path": "DECISIONS.md", "sha256": "fa0c7bc3f8591f3514316c4f0235499b4cb4d5f7bbf0701b3d7ce9c194377349", "scope": "D034, D070-D073 only"},
+    {"path": "workstreams/method_innovation/C13_OPERATIONAL_REVISION_v001.md", "sha256": "bc406984ef41303c3dce4d1796fe103d486379eb418d8172cd498f3ee7dd5007", "scope": "entire"},
+    {"path": "coordination/hub/C13B_IMPLEMENTATION_PROMPT.md", "sha256": "fbe8fc8b787d3f949a466a1ae885f5600ac34400dcfacb7538f8f8891051ae97", "scope": "entire"},
+    {"path": "workstreams/method_innovation/C12_REPORT_PLANNING_ALTERNATIVE_v001.md", "sha256": "57bc7a4bac1b9ae2b519021c33c52109b526b8b8620e3eafff0e90e5567737cf", "scope": "Sections3-7; truncated 7.2/7.3 repaired by bounded reread"},
+    {"path": "coordination/hub/C12_PREFLIGHT_CLARIFICATION_v001.md", "sha256": "2993093f3407533b73fe4eb7490982b05f2ea715e089060fe486ecbe9e09609d", "scope": "entire"},
+    {"path": "coordination/hub/C13A_SOURCE_ACCEPTANCE_v001.json", "sha256": "554d1bc80ba15e057c64e884e20701642628edfc9192c77956e695cf22ba3d59", "scope": "entire receipt; source/tests not reread"},
+    {"path": "coordination/hub/C12_FIRST_CONTEXT_REPLAY_v001.json", "sha256": "a4115993c3865431da942e20181cc8441c512a68861ea7cc45c8ee9760602e95", "scope": "entire existing replay receipt"},
+    {"path": "experiments/C12_REPORT_PLANNING/SUPPORTIVE_62001_m16_c00_a1_result.json", "sha256": "8189b63eb6128f36a47aac81261f9b9121220cb83fad44ae387449422d8c728a", "scope": "Parsed metadata, empty arms, reference summary and selected count; arrays not independently replayed"},
+    {"path": "experiments/C12_REPORT_PLANNING/first_context_diagnosis_v001.md", "sha256": "091dc58f9cd115f53b9b14ad4c879cdf23eaa6988a27c7dfb6974ef2635d30eb", "scope": "entire"},
+    {"path": "src/c12_report_planner.py", "sha256": "b7a68f6ffa61d14776b5944273ecbe9ac98bf2386328b4021a03971072e41bd4", "scope": "Lines131-159,221-290,370-434,598-774 plus function-name search; no HiGHS adapter review"}
+  ],
+  "reconciliation": "Initial combined-output truncation repaired by bounded rereads. Planner changed during early reads; entire final hash was subsequently read in matching bounded segments. Initial PowerShell JSON parse could not handle large report_code integer; read-only parsing then treated that field as a string without changing the source file.",
+  "reviewer_actions": {
+    "tests_executed": 0,
+    "scientific_runs": 0,
+    "source_imports": 0,
+    "network_calls": 0,
+    "git_calls": 0,
+    "core_or_source_edits": 0,
+    "authored_files": ["coordination/hub/C13_INDEPENDENT_REVIEW_v001.md", "coordination/hub/C13_INDEPENDENT_REVIEW_v001.json"]
+  },
+  "remaining_authority": "Root verifies actual source-bound deterministic evidence, runner/configuration/resource accounting and any finite science release; this review creates no extra test or outcome gate."
+}

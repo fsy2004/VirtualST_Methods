@@ -1,6 +1,6 @@
 # VirtualST methodology research plan
 
-Version 4.14, 2026-09-26 Asia/Shanghai. Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Owner: guidance hub01a0d6d2-d079-7a30-8388-e521aca6e7c4. This is the single active plan. USER_RESEARCH_PROMPT.md retains the full mandate. D028 selected N3; N1 remains backup; A1-A3 remain frozen. D061/D064-D073 govern current work. The complete pre-consolidation PLAN4.8 and core snapshots are preserved with hashes in archive/20260925_plan_history/INDEX.json. No closed card or experiment is reopened by shortening the active document.
+Version 4.16, 2026-09-26 Asia/Shanghai. Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Owner: guidance hub01a0d6d2-d079-7a30-8388-e521aca6e7c4. This is the single active plan. USER_RESEARCH_PROMPT.md retains the full mandate. D028 selected N3; N1 remains backup; A1-A3 remain frozen. D061/D064-D075 govern current work. The complete pre-consolidation PLAN4.8 and core snapshots are preserved with hashes in archive/20260925_plan_history/INDEX.json. No closed card or experiment is reopened by shortening the active document.
 
 ## L0: effect-centered innovation and original scientific target
 
@@ -141,3 +141,15 @@ C13A (D072) independently prepares exact shared greedy acceleration in newsrc/c1
 C13_OPERATIONAL_REVISION_v001.md SHA bc406984ef41303c3dce4d1796fe103d486379eb418d8172cd498f3ee7dd5007 selects incumbent-completed maskDP, shared completion/earlyfeasibleupdate forSET, warmMILP/fullgreedy, plusroot-only attributionablation. Fullcontractandunchangedgates arein thefrozendesignand coordination/hub/C13B_IMPLEMENTATION_PROMPT. FreshSol6ultra ownsnewC13planner/runner/tests/experiment/resultfiles, deterministic30wholeprocessCPU/90externalwall/512MiB/8MiB/1thread onlyinitially. C13A remainsindependentexactcommoninitializerdependency. No C12sourceedits orscience untilbothsource/config/checksaccepted.
 
 Firstnewattempt reconstructsseenc00 withoriginalbuilderinsidecommonclock andmatchesoldnativehash; reusespreviousnumericalreference. Rootreviews onecontext/replay beforefixedfivearmdevelopment gridcontinuation. AllC12+C13science/diagnostic/reference costsremaincumulative900CPU/1800wall/512MiB/64MiB. Keep1second/risk/cost/absolute+relativebars andqueryscreens, reserve72001closed. No initialeffect pass; subsequentlearned/realS5 unchanged.
+
+### C13B actual first comparison and primary-scale entry (D074)
+
+Frozen source1f68aa2028b0e71e0a6d5cacb86df9bf6bcd6769bfae1a40a4942d8cdfecc4c3 produced a valid five-arm comparison on the already-seen m16c00. Common.5183607s; every primary report U63.31,risk.0375,cost120,nonleaf0. Completion accepted no update. Independent native replay passed20 arm proposals+reference. No effect pass or full primary cell; allleaf is a warning. Preserve current source and result.
+
+Next exact release is SUPPORTIVE62001,m32,c00 only, scheduled before remaining secondarym16 contexts within the same fixed grid. Use original builder, Latinrotation1, unchanged fivearms and10s reference. Stop again after this mandatory-primary-scale entry; common exhaustion/invalidity/missing comparison stops expansion. No extra seeds, generator/bar/control changes, source revision, or automatic72001. C12+C13 science4.68092CPU/20.5931543wall plus separate hubreplay.0625CPU/1.2394527wall remains against original cumulative caps. Executor ledgers preserve direct invocation measurements; root tracks extra audit charges explicitly.
+
+### C13 closed at primary entry; C14 bold reconstruction (D075)
+
+The mandatory m32c00 common stage exhausted1.0077895s; no timedarms. ReferenceU354.855,risk.045,cost512,nonleaf0 independently replayed; numerical optimality remains solver evidence. Both C13 attempts and source freeze are closed, remaining grid/72001 held. Direct cumulative C12+C13 invocationCPU5.49342/wall28.4387561 plus two hub auditsCPU.09375/wall2.4279616; no reset. No initial effect pass.
+
+Fresh Astra6ultra C14 owns only C14_BOLD_RECONSTRUCTION_v001.md/json under exact hub card.18active-minute checkpoint after recovery; design/source-result reading only. Generate materially different representations before selecting one concrete learner/inference/report-decision method. Do not inherit all12common greedy sweeps as a scientific necessity or add another local patch without a causal operational reason. Separate original N3 utility/risk/physicalcost from current method and work-allocation artifacts. Any different protocol must be justified independently, equip all strong controls fairly and be root-frozen before outcomes; retain old cap/gates/negative results, no easier generator for headroom. Root closes/synchronizes C13, reviews one exact next card and implements. Fitted/calibrated and real S5 stay open.

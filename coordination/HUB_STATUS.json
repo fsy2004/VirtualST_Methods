@@ -1,11 +1,11 @@
 {
   "schema": "virtualst.hub_status.v2",
-  "updated_utc": "2026-09-25T17:35:07.160315+00:00",
+  "updated_utc": "2026-09-25T18:14:09.080547+00:00",
   "hub_task": "01a0d6d2-d079-7a30-8388-e521aca6e7c4",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "phase": "C13B_deterministic_implementation_C12_frozen_infeasible",
-  "plan_version": "4.14",
-  "plan_sha256": "8c825796c34d55ebec766f55cce81351434f3b6e0549f312f143abc87ef119fe",
+  "phase": "C13_closed_no_effect_primary_infeasible_C14_reconstruction",
+  "plan_version": "4.16",
+  "plan_sha256": "d5807ad3e8aad91c4c25f78fb270bfd71c475c11d7d8761fcc747a09f8dcb2a7",
   "historical_status_snapshot": {
     "git_commit": "3c6f8adec61122e569994939390a27bf9e940b34",
     "path": "coordination/HUB_STATUS.json"
@@ -15,11 +15,11 @@
   "innovation_priority": "D061: N3 target optimization effect beyond strong actual methods at matched information/risk/cost; borrowed methods/theory allowed, no component-novelty veto",
   "latest_user_amendment": "coordination/hub/USER_BOLDER_DISCOVERY_20260925.json",
   "last_verified_sync": {
-    "commit": "ddf3f542726dc005ed313b4df4c5ae4320581664",
+    "commit": "20dae8e8557c8aa4dc2eba7af31e6c2c0d9142a7",
     "private": true,
-    "receipt": "work/hub_sync_v4_13.json"
+    "receipt": "work/hub_sync_v4_14.json"
   },
-  "sync_status": "C13 frozen design/common/D073 awaiting integration",
+  "sync_status": "C13B/D074-D075 pending; active C14 excluded",
   "server_needed": false,
   "c9": {
     "status": "complete_frozen_development_gate_failed",
@@ -102,9 +102,10 @@
     "implementation_scope": "complete_frozen"
   },
   "pending_agents_or_runs": [
-    "Sol6ultra /root/c13_report_implementation, deterministic only"
+    "Sol C13 final report update only",
+    "Astra C14 design only"
   ],
-  "next_action": "Review C13B source/config and required checks, freeze then release seen c00 only; independent native replay before any fixed-grid continuation.",
+  "next_action": "Freeze final C13 result, privately sync; integrate one concrete C14 method/card then execute within authorization.",
   "c13": {
     "agent": "/root/c13_operational_revision",
     "model": "gpt-6-astra",
@@ -124,11 +125,24 @@
     "external_wall_s": 3.23
   },
   "c13b": {
-    "deterministic_only": true,
+    "deterministic_only": false,
     "agent": "/root/c13_report_implementation",
     "model": "gpt-6-sol",
     "effort": "ultra",
     "card": "coordination/hub/C13B_IMPLEMENTATION_PROMPT.md",
-    "scientific_runs": 0
+    "scientific_runs": 2,
+    "status": "closed_UNCERTAIN_primary_common_exhausted",
+    "first_context_replay": "coordination/hub/C13_FIRST_CONTEXT_REPLAY_v001.json",
+    "primary_release": "coordination/hub/C13_PRIMARY_ENTRY_RELEASE_v001.json",
+    "primary_replay": "coordination/hub/C13_PRIMARY_ENTRY_REPLAY_v001.json",
+    "effect_pass": false
+  },
+  "c14": {
+    "agent": "/root/c14_bold_reconstruction",
+    "model": "gpt-6-astra",
+    "effort": "ultra",
+    "card": "coordination/hub/C14_BOLD_RECONSTRUCTION_PROMPT.md",
+    "status": "design_only_active",
+    "science_runs": 0
   }
 }

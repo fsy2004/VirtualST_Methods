@@ -16,11 +16,22 @@
   },
   "active": [
     {
-      "agent": "/root/c13_report_implementation",
-      "model": "gpt-6-sol",
+      "agent": "/root/c14_bold_reconstruction",
+      "model": "gpt-6-astra",
       "effort": "ultra",
-      "scope_card": "coordination/hub/C13B_IMPLEMENTATION_PROMPT.md",
-      "phase": "deterministic_only_before_source_review_and_science_release",
+      "phase": "design_only_no_science_source_core_Git",
+      "scope_card": "coordination/hub/C14_BOLD_RECONSTRUCTION_PROMPT.md",
+      "dispatch_accepted": true
+    },
+    {
+      "agent": "/root/c13_closeout_inventory",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "phase": "read_only_closed_C13_artifact_and_cleanup_inventory",
+      "scope": [
+        "coordination/hub/C13_CLOSEOUT_INVENTORY_v001.md",
+        "coordination/hub/C13_CLOSEOUT_INVENTORY_v001.json"
+      ],
       "dispatch_accepted": true
     }
   ],
@@ -89,6 +100,28 @@
       "scope_card": "coordination/hub/C13A_COMMON_ACCELERATION_PROMPT.md",
       "phase": "deterministic exactshared acceleration only, no scientificcontext",
       "status": "complete_frozen"
+    },
+    {
+      "agent": "/root/c13_independent_review",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "scope": [
+        "coordination/hub/C13_INDEPENDENT_REVIEW_v001.md",
+        "coordination/hub/C13_INDEPENDENT_REVIEW_v001.json"
+      ],
+      "phase": "independent completion mathematics and final planner-source review only",
+      "scientific_runs": 0,
+      "checkpoint": "10 active minutes after mandatory recovery; source check waits for Sol readiness",
+      "dispatch_accepted": true,
+      "status": "complete_frozen_no_unresolved_planner_blocker"
+    },
+    {
+      "agent": "/root/c13_report_implementation",
+      "model": "gpt-6-sol",
+      "effort": "ultra",
+      "phase": "complete_frozen_no_further_source_or_science",
+      "scope_card": "coordination/hub/C13B_IMPLEMENTATION_PROMPT.md",
+      "status": "UNCERTAIN_primary_common_exhausted"
     }
   ],
   "sidebar_section": "24e5a793-f3cd-4b58-813a-5197171c5776"

@@ -1,0 +1,18 @@
+{
+  "approved": true,
+  "scope": "C13-B1-first-context",
+  "recorded_utc": "2026-09-25T18:00:34.022669+00:00",
+  "freeze_sha256": "1f68aa2028b0e71e0a6d5cacb86df9bf6bcd6769bfae1a40a4942d8cdfecc4c3",
+  "released_context_keys": [
+    "SUPPORTIVE_62001_m16_c00"
+  ],
+  "first_context_accepted": false,
+  "readme": "Only original builder inside commonclock. Reuse native/reference after exact hashes. Stop after this attempt; no rerun/new source/context/72001. Root independent replay and cumulative resource review next.",
+  "prior_c12_execution_sha256": "2430fbf3a6026280377de660eabdadf218403024a9b3ecf96e6b9d84990b0f92",
+  "cumulative_cpu_cap_s": 900,
+  "cumulative_external_wall_cap_s": 1800,
+  "peak_cap_bytes": 536870912,
+  "cumulative_output_cap_bytes": 67108864,
+  "whole_post_exit_executor_cpu_and_wall_required": true,
+  "scientific_status": "seen adaptive development; no superiority claim from this release"
+}

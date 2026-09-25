@@ -1,0 +1,101 @@
+{
+  "schema": "C13-B1/deterministic-attempts-v001",
+  "scope": "literal fixtures and source-bound five-arm preflight only; zero scientific contexts",
+  "allocation": {
+    "whole_process_cpu_s": 30,
+    "external_wall_s": 90,
+    "threads": 1,
+    "peak_resident_bytes": 536870912,
+    "output_bytes": 8388608
+  },
+  "attempts": [
+    {
+      "id": 1,
+      "kind": "seven-literal-tests",
+      "command": "python tests/test_c13_report_planner.py",
+      "exit_code": 1,
+      "external_wall_s": 1.2569676,
+      "whole_process_cpu_s": null,
+      "cpu_accounting": "not instrumented in this failed invocation; conservatively charge its full external wall as CPU upper bound",
+      "outcome": "import path error before tests",
+      "science_contexts": 0
+    },
+    {
+      "id": 2,
+      "kind": "seven-literal-tests",
+      "command": "python -m unittest discover -s tests -p test_c13_report_planner.py -v",
+      "exit_code": 1,
+      "external_wall_s": 1.2638567,
+      "whole_process_cpu_s": null,
+      "cpu_accounting": "not instrumented; conservatively charge its full external wall as CPU upper bound",
+      "outcome": "five checks passed; two assertions overconstrained lawful early improvement and were corrected",
+      "science_contexts": 0
+    },
+    {
+      "id": 3,
+      "kind": "seven-literal-tests",
+      "command": "python -m unittest discover -s tests -p test_c13_report_planner.py -v",
+      "exit_code": 0,
+      "external_wall_s": 1.3079563,
+      "whole_process_cpu_s": null,
+      "cpu_accounting": "not instrumented; conservatively charge its full external wall as CPU upper bound",
+      "outcome": "all seven passed before final timestamp instrumentation change",
+      "science_contexts": 0
+    },
+    {
+      "id": 4,
+      "kind": "five-arm-literal-preflight",
+      "command": "python -m src.run_c13_report_planner --preflight",
+      "exit_code": 0,
+      "external_wall_s": 2.8396055,
+      "whole_process_cpu_s": 0.34375,
+      "outcome": "passed before final runner resource guards; exact receipt preserved",
+      "receipt": "experiments/C13_REPORT_PLANNING/preflight_attempt_001_before_runner_resource_guard.json",
+      "science_contexts": 0
+    },
+    {
+      "id": 5,
+      "kind": "seven-literal-tests",
+      "command": "python -c [unittest discovery with whole-process CPU print]",
+      "exit_code": 0,
+      "external_wall_s": 1.1746331,
+      "whole_process_cpu_s": 0.140625,
+      "outcome": "all seven passed after final planner timestamp change",
+      "science_contexts": 0
+    },
+    {
+      "id": 6,
+      "kind": "five-arm-literal-preflight",
+      "command": "python -m src.run_c13_report_planner --preflight",
+      "exit_code": 0,
+      "external_wall_s": 2.496245,
+      "whole_process_cpu_s": 0.09375,
+      "outcome": "all five arms reached exact tiny objective; current source-bound preflight",
+      "receipt": "experiments/C13_REPORT_PLANNING/preflight_v001.json",
+      "science_contexts": 0
+    },
+    {
+      "id": 7,
+      "kind": "source-byte-freeze",
+      "command": "python -m src.run_c13_report_planner --freeze",
+      "exit_code": 0,
+      "external_wall_s": 2.4641629,
+      "whole_process_cpu_s": null,
+      "cpu_accounting": "freeze command did not print process CPU; conservatively charge its full external wall as CPU upper bound",
+      "outcome": "source and dependency snapshots frozen without constructing a scientific context",
+      "receipt": "experiments/C13_REPORT_PLANNING/source_freeze_v001.json",
+      "science_contexts": 0
+    }
+  ],
+  "whole_process_cpu_exact_known_s": 0.578125,
+  "whole_process_cpu_conservative_charge_s": 6.8710685,
+  "external_wall_total_s": 12.8034271,
+  "maximum_observed_peak_resident_bytes": 73158656,
+  "peak_measurement_limit": "Peak memory was retained for both preflights; the three earlier test invocations were not instrumented for peak RSS. Their CPU is charged conservatively by external wall.",
+  "c13_experiment_output_bytes_after_freeze_before_ledger_update": 273408,
+  "measured_or_conservatively_charged_cpu_wall_and_output_within_allocation": true,
+  "historical_c12_deterministic_conservative_charge_s": 56.5786607,
+  "separate_c13a_whole_process_cpu_s": 0.46,
+  "separate_c13a_external_wall_s": 3.23,
+  "status": "deterministic_only_no_science"
+}

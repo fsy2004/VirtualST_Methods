@@ -1,24 +1,25 @@
 # VirtualST Methods
 
-Research toward a substantive histology-to-spatial-expression methodology improvement. The selected N3 direction targets reliable molecular reports across patients and changing physical query supports under explicit information, risk and measurement-cost constraints. Nature Methods is a design standard, not an achieved rating.
+Research toward a substantive histology-to-spatial-expression improvement. The selected N3 direction seeks reliable molecular reports across patients and physical query supports under explicit information, error-risk and measurement-cost constraints. Nature Methods is a design standard, not an achieved rating.
 
-The current task is constructive method design under a full layered plan. No novel superiority, patient-level operational guarantee or independent confirmation is established. D057 conditional-mass/Brier is a revisable proposal; prior closed results remain evidence and controls.
+PLAN v4.4 integrates the first native-query computational prototype. Ten deterministic implementation checks and nine prespecified artificial comparison blocks are complete. Geometry-aware covariance remains worth investigating; hard tying has no stable advantage over the strong flexible native control, and moment-Gaussian matches the candidate's operational metrics in eight of nine blocks. Full unknown-nuisance learning and real-patient S5 remain open.
+
+The user's D061 criterion controls the work: innovation is a useful mainline effect beyond strong actual methods in a fair comparison. Methods and mathematics may be borrowed; unprecedented components are not a gate. No current prototype has demonstrated the intended superiority.
 
 ## Start here
 
-- USER_RESEARCH_PROMPT.md — complete research mandate.
-- PLAN.md — single active L0–L3 route through original stages0–8, work packages, detailed task prompts and failure paths.
-- STATE.md / HANDOFF_N3.md — current facts, next dependency and recovery.
-- DECISIONS.md — consequential decisions, including D058/D059 innovation-first hub.
-- coordination/HUB_STATUS.json and task_registry.json — real owners, phase and task IDs.
-- outputs/PROJECT_MASTER_PLAN_SUMMARY.md — integrated plan/research summary when complete.
-- workstreams/method_innovation/ — constructive mechanism brief and primary reading.
-- workstreams/validation_design/ — tests and assets serving that mechanism.
+- USER_RESEARCH_PROMPT.md: complete mandate.
+- PLAN.md: single L0-L3 route through original stages 0-8, closed cards and next dependency.
+- STATE.md / HANDOFF_N3.md: current facts, ownership and recovery.
+- DECISIONS.md: D061 criterion, D062 comparison and D063 result/disposition.
+- outputs/PROJECT_MASTER_PLAN_SUMMARY.md: concise current result, limits and next step.
+- experiments/C7_NATIVE_QUERY/: frozen config, all results, failures and execution provenance.
+- workstreams/validation_design/C7B_COMPARISON_v001.md: full per-seed results.
+- workstreams/method_innovation/C7B_RESULT_REVIEW_v001.md: independent interpretation.
+- coordination/HUB_STATUS.json and task_registry.json: actual task owners and phase.
 
-## Evidence boundaries
+## Evidence and continuity
 
-D056 compared nine arms/four artificial cases with one correction; the corrected candidate matches risk lookup/K4. The finite-panel utility1/2 ceiling does not generalize to all learners or real patients. See outputs/N3_METHOD_REVISION_RESULTS.md.
+C7B gave every arm true nuisance parameters and fitted only one/two scales. It establishes artificial computational behavior, not real patient or published-method superiority. Utilities must be read alongside observed risk and actual cost. Earlier D056 matched risk lookup/K4; its utility ceiling is panel-specific. R0 contains 23 source-patient groups with fold-specific pipelines and no final calibration; cross-fold pooling cannot manufacture it. All prior B09-B12, R0/R0A, D048-D056 and C0-C7 budgets are closed.
 
-R0 is closed development evidence with 23 source-patient groups, fold-specific predictors/panels and no final calibration. Cross-fold residual pooling is invalid as common-model calibration. All old B09–B12, R0/R0A and D048–D056 execution scopes remain closed.
-
-The sole repository is C:/Users/fsy/Desktop/VirtualST_Methods. The hub alone integrates core files/private Git; branch directories have disjoint owners. Raw data, weights and caches stay out of Git. Research artifacts are English; user conversation is Chinese. See AGENTS.md for mandatory full recovery and authorization boundaries. Historical evidence is retained in original experiment paths and protected archives.
+The sole repository is C:/Users/fsy/Desktop/VirtualST_Methods. Hub alone integrates core/private Git; branch scopes are frozen. Historical source and negative results are preserved. Raw data, weights and caches stay out of Git. Artifacts are English; conversation is Chinese. AGENTS.md requires full mandate/plan recovery after compaction and before key decisions. A future reproduction must write to separate output paths and retain the frozen execution lineage.

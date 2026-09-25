@@ -1,0 +1,13 @@
+{
+  "schema": "virtualst.c7b_pre_outcome_clarification.v1",
+  "recorded_utc": "2026-09-25T07:28:33.2047549Z",
+  "review": "workstreams/method_innovation/C7B_DESIGN_CHECK_v001.md",
+  "status": "Intended covariance amplitude and finite-arithmetic conventions; no changed arm or scientific choice",
+  "ordinary_appearance": "V_k = Omega + gamma_phys^2 * c_full * B_k; B_k = (H_full W_full,k)(H_full W_full,k)^T",
+  "native_isotropic": "V_k = Omega + gamma_phys^2 * c_iso * I_6",
+  "normalization": "c_full=(sum_k trace K_k)/(sum_k trace B_k); c_iso=(sum_k trace K_k)/(3*6); positive constants fixed by geometry before outcomes",
+  "q6": "Compute each component joint rectangle, then pi-weighted mixture; never product of mixture marginals",
+  "infinite_penalty": "Exact tied branch, never infinity times zero; serialize with named tie value rather than nonstandard JSON infinity",
+  "q7": "Null to g-loaded appearance; not asserted null to all component mean variation",
+  "original_card_sha256": "a04b923116feef76c19b7f75d98fe54f5be40d2b870766f916e82920c1e63b54"
+}

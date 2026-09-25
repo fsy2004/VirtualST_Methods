@@ -99,3 +99,9 @@ workstreams/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at
 # Frozen hash-bound reviews retain their original terminal blank lines.
 coordination/hub/PLAN_PROMPT_CHALLENGE.json whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
 workstreams/method_innovation/challenge/operator_process_challenge_v1.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+workstreams/method_innovation/challenge/C6_NONLINEAR_COMPATIBILITY_v001.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# Preserve C7 implementation and executed comparison source hashes.
+src/c7_lift_mixture.py -text
+tests/test_c7_lift_mixture.py -text
+src/c7b_native_query_comparison.py -text

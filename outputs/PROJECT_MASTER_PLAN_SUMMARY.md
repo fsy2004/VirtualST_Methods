@@ -1,57 +1,53 @@
-# Project master plan and first innovation synthesis
+# N3 research progress and current decision
 
-2026-09-25. Guidance hub: 01a0d6d2-d079-7a30-8388-e521aca6e7c4. Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods. PLAN v4.1 is complete, including independent challenge and integrated research. This summary distinguishes organizational completion from unproved methodological advantage.
+2026-09-25; PLAN v4.4, D061-D063. Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods. The project now has an implemented native-query prototype and one completed fixed artificial comparison. Its target innovation remains unproved.
 
-## Complete project route
+## What counts as innovation
 
-L0 is one N3 objective: improve histology-based molecular reporting across new patients and spatial query/support combinations under declared information, risk and cost. L1 maps every original stage0–8 from mechanism learning and original design through implementation, discriminating tests, real multi-patient development, independent confirmation and manuscript/reproduction, each with entry/exit/rollback. L2 has eight work packages; WP1–2 constructive method reasoning leads, and measurement/validation serves a named dependency. L3 gives ordered C0–C5 task prompts with mathematical question, permitted inputs, strongest control, exclusive files, finite scope and acceptance.
+The user defines the core as an N3 optimization effect that strong actual methods do not achieve in a fair comparison. Borrowed methods and mathematical tools are allowed; original adaptations may supply the improvement. The research target is useful molecular reporting across patients and legitimate spatial query combinations at stated information, risk and cost. Component novelty, more modules or new equations are not substitutes for this effect. Claims about what others cannot do are bounded by actual tested methods and settings.
 
-A new real-defect audit is not required before invention. N3 stays selected; N1 backup/A1–A3 frozen. Old B09–B12, R0/R0A and D048–D056 budgets stay closed. No experiment, new outcome-array read, install, data/model download or server was started in this round.
+The single plan covers the original stages 0-8: mechanism learning, design, implementation, small real-patient falsification, fair multi-source development, independent confirmation and manuscript/reproduction. N3 remains selected, N1 a backup and A1-A3 frozen. Astra ultra handles substantive design and review; Sol ultra handles implementation and technical execution; Luna is available for light bounded work. The hub alone integrates core files and private Git.
 
-## Research progress beyond the plan
+## Completed implementation and comparison
 
-The method branch completed primary-source learning, explicit derivations and an independent equivalence challenge. The first result is a constructive narrowing of the hypothesis, not a discovery of a proven new algorithm.
+C6 specifies a native-support residual law using shared deformation and geometry-dependent covariance plus non-geometric noise. Borrowed shape/appearance and likelihood machinery is attributed in its source notes. Exact support overlap and mean centering are used; smooth tangent formulas are not assumed for nondifferentiable overlap maps.
 
-1. A finite-report Brier objective on residual masses is event-feature mean regression: r=Zw, with loss ||D^(1/2)(Zw-z(E))||^2. If Zv=0 and 1^T v=0, valid mass perturbations can preserve all fitted event probabilities while changing a new event. This limits that objective, not all full-field learners or finite dictionaries. See the exact derivation in coordination/reviews/PARENT_INNOVATION_REVIEW.md.
-2. Ordinary support-indexed coherent fields are already supplied by integral Gaussian processes, latent neural processes and whole-slide joint generators. Integral covariance is explicit in [Longi et al., section 2.1](https://proceedings.mlr.press/v124/longi20a/longi20a.pdf); [Neural Processes, section 2](https://arxiv.org/pdf/1807.01622) and [STFlow v1, sections 2–3.4](https://arxiv.org/html/2506.05361v1) are direct competitors. The parent also identified [Kundu and Linero v1](https://arxiv.org/html/2608.08247v1), which describes conditional functional distributions and operator kernels; only metadata/abstract/introduction were inspected, so its full estimator/theory remains to be compared.
-3. The branch's deeper candidate is an image-conditioned, shared-program boundary-exchange residual component:
-   r_v = B_v Z + sum_e C_ve g_e xi_e + eta_v.
-   C is fixed oriented graph incidence, g_e is a frozen program loading from permitted image/mean information, Z is patient-wide error, and eta is nonconservative local error. Shared independent edge innovations xi_e are a hypothesized restriction, not identified biological transport.
-4. A query (a,c) has edge coefficient d_e=(a_v-a_u)c^T g_e. Internal edges cancel on valid unions, with area weighting for means. Shared edges yield signed cross-region/program covariance. If cumulants exist, the edge contribution to a joint kth query cumulant is sum_e kappa_k(xi_e) product_j d_e(a_j,c_j). A Gaussian control with the same covariance absorbs all second-order gains. These are explicit standard algebraic consequences, not a new theorem or a patient result.
-5. On a fixed regular two-dimensional graph under homogeneous bounded edge variance, compact-region mean exchange variance has order m^(-3/2), versus m^(-1) for independent interior noise and order 1 for an intercept-like patient component. This is a model prediction with restrictive geometry/independence/scale assumptions; it is not an observed tissue law.
+C7A implements the native Gaussian-mixture law, likelihood and query probabilities. Ten deterministic behavior checks passed, including a repaired complex-input rejection case. C7B then completed the prescribed three processes by three seeds. Every block used artificial fit 48 / tune 48 / calibration 99 / evaluation 256 roles. Every arm knew the true common mean, context-dependent mixture probabilities, geometry and noise; only one/two appearance scales were fitted. Seven reports used nominal alpha=.05 and a union support-cost ceiling of two. This is a mechanism experiment with favorable nuisance knowledge, not a complete H&E learner or real tissue study.
 
-The complete method brief is workstreams/method_innovation/INNOVATION_BRIEF.md; primary URLs, versions and read depth are in PRIMARY_SOURCE_NOTES.md and SEARCH_LOG.json. The independent derivation is challenge/operator_process_challenge_v1.md. The branch records eight search queries/eight distinct primary documents but 23 primary open/find operations, exceeding the 16-operation cap by seven; it stopped network work and saved zero new cache bytes. Preserve this deviation, not a silently enlarged budget.
+The table shows descriptive means over the three fixed seeds. Utility is the number of adequate selected reports per artificial patient. Observed FWER is the proportion of evaluation patients with any selected inadequate report. Union cost counts the native supports used by the selected set.
 
+| Process | Model | Utility | Observed FWER | Mean union cost |
+|---|---|---:|---:|---:|
+| Supportive | Tied geometry model | 1.717 | 3.13% | 1.749 |
+| Supportive | Fixed lift | 1.102 | 5.99% | 1.161 |
+| Supportive | Flexible native model with shrinkage | 1.711 | 3.65% | 1.747 |
+| Supportive | Moment-Gaussian | 1.635 | 2.99% | 1.665 |
+| Hostile tying | Tied geometry model | 1.888 | 2.73% | 1.917 |
+| Hostile tying | Flexible native model with shrinkage | 2.484 | 4.95% | 1.844 |
+| Hostile tying | Moment-Gaussian | 1.888 | 2.73% | 1.917 |
+| Null appearance | All arms | 3.943 | 4.69% | 2.000 |
 
-## Integrated scientific judgment
+Full seven-arm, per-seed outcomes and fitted scales are in workstreams/validation_design/C7B_COMPARISON_v001.md/json and experiments/C7_NATIVE_QUERY/results.json. These means are not confidence intervals; some individual seed-level observed FWER values exceed .05. Equal nominal constraints do not imply equal realized risk or cost.
 
-Retain the boundary-exchange hypothesis for one deeper local mathematical pass. **Do not accept it as an innovative architecture or start science yet.** It may still be a standard structured latent model with renamed coordinates. The unresolved contribution is a specific estimator or complete-cost improvement beyond the same boundary family fitted by ordinary likelihood/characteristic or energy scores, a structured risk learner and a flexible conditional field model.
+## What the result changes
 
-The hub adds two consequential distinctions to the next question. With complete native supervision H=I, every within-support query Ar is computable by every comparator; withholding virtual queries or descriptors would be unfair. A held-out combination assesses generalization under an estimator's inductive restriction, not access to information unavailable to the baseline. Also, if two latent decompositions induce the same full observable field law, they induce the same law for every legitimate A; identifying each latent edge innovation is unnecessary when only report laws are claimed. Conversely, query support outside the identified measurement span remains assumption-driven. C5 must target an identifiable report law and a changed estimator, not an open-ended component-identification audit.
+1. Geometry-aware covariance gives a prototype signal against fixed lift and simple restrictions in this fixture. The supportive gain over fixed lift also uses greater actual support cost, so it is not a demonstrated matched-cost frontier improvement.
+2. Hard tying has no stable exclusive benefit. Against the strong flexible native model, supportive paired utility differences are 0, +0.25 and -0.23046875. In the hostile process, the flexible model improves utility and report-probability accuracy, with higher observed risk. It becomes a working reference, not an established final winner.
+3. Mixture complexity has no established extra operational benefit. Moment-Gaussian and TIED match utility/FWER/cost in eight of nine blocks. In the remaining block the TIED gain increases both risk and cost; the Gaussian also has lower supportive mean probability error.
+4. Original S5 real-patient falsification remains open. The experiment did not learn unknown nuisance, train an H&E encoder, test full parameter learning, compare current published models or validate biology. The mainline innovation target remains open.
 
-The strongest same-family comparator receives C, g, B, native fields, joint contrasts, anchors, sparse compiler, feasible events and comparable fitting/tuning rights. A shared compiler or Gaussian covariance cannot constitute a win over a deliberately weaker implementation. Patient-wide/interior errors, correlated edge displacement, inaccurate loadings, graph scale, normalization and measurement noise are explicit failure regimes.
+D063 therefore retains the geometry covariance idea, permits adaptive/shrinkage scales and keeps a strong simple Gaussian comparator. Method complexity must earn its place through the N3 target effect.
 
-## Validation that serves this candidate
+## Verification and retained failures
 
-workstreams/validation_design/VALIDATION_MAP.md separates mathematical correctness, learned patient/operator generalization, calibrated utility and molecular research use. RESOURCE_ROLE_LEDGER.json binds actual assets, roles and limitations. New scores are allowed; old energy J/T equality is required only for the old energy arm. Each new score must specify its own complete family, bad event, patient statistic, quantile, strict release and approximation treatment.
+TIED and its direct IDENTITY parameterization match all six stored operational metrics in all nine blocks. Maximum logpdf and query-probability differences are 6.22e-15 and 2.22e-16. The maximum Q6 quadrature error estimate is 8.01e-9. Source/config/dependency hashes, nine unique process/seed blocks, 36 distinct role hashes and role sizes were checked. Original role arrays and individual selected IDs were not saved, so reviewers did not independently recompute those role hashes or assert bitwise selected-ID equality.
 
-Potential compiler checks (only after an accepted implementation card) include orientation invariance, area-weighted union/cancellation, common latent draws across queries, exact Gaussian equivalence and unknown handling. The first scientific comparison must include supportive, null and hostile regimes and the strongest structure-matched learner, then patient-level development; it cannot extend D056's closed panel.
+The pre-outcome Q7 literal error and first-block Windows memory-instrumentation failure are preserved. The latter's exact prior source is recoverable from execution.json; the deterministic pointer-signature repair left scientific choices unchanged. Nine blocks completed after the affected same-seed retry, for ten scientific block attempts. Final conservative all-command CPU charge and observed wall total 10.6968619 seconds; repaired-run measured peak memory is 78.1 MiB, first-attempt peak unknown. These records do not establish a per-model speed advantage. The frozen Astra review includes an earlier CPU subtotal; final execution/hub accounting governs the total. Final file-size accounting is in coordination/hub/C7B_INTEGRATION_RECEIPT.json.
 
-R0 has 23 source-patient groups, four residual patients/fold, tuning patients reused in mean refit, fold-specific panels/scales/predictors and no final calibration. It may support separately registered exploratory learning at limited power; it cannot supply common-predictor calibration by cross-fold pooling. A later operational alpha=.05 split comparison needs at least 19 eligible independent calibration patients for even a finite threshold, plus separate fitting/tuning/evaluation and untouched confirmation. This necessity is not an adequate sample-size calculation.
+The independent result review is workstreams/method_innovation/C7B_RESULT_REVIEW_v001.md/json. Historical C5 tools, C6 support correction and all closed candidate results remain available. C1's previously recorded excess primary-read operations are retained in its search log; they are not erased by this later successful run.
 
-## Five user instructions and actual fulfillment
+## Next concrete dependency
 
-| Instruction | Concrete implementation |
-|---|---|
-| Complete full plan first; layered steps; improve methods and learn online | Prospective PLAN L0–L3/stages0–8; actual targeted primary reading and constructive derivation above. Initial constraint/competition work overlapped drafting; no architecture or scientific run was frozen before v4.0. Final synthesis explicitly follows WP1–2/C1. |
-| Dedicated hub, branches and subagents | Hub plus actual Astra ultra method and Sol ultra validation task IDs in task_registry; method equivalence worker, bootstrap contract reviewer and hub plan challenger have disjoint outputs. |
-| Detailed targeted prompts on innovation | coordination/prompts plus C0–C5, each linked to a specific scientific dependency and strongest fair control. |
-| Methodology is core; experiments serve advantage | Constructive WP1–2 drive critical path; validation/data work requires a named method need; no fresh defect-audit prerequisite. |
-| Complete all requests without omissions | Independent plan/prompt challenge, recorded disposition, first research brief and test map, two parent receipts and actual scoped private-sync verification. Final sync/dispatch receipt records completion state. |
+Prepare one new finite unknown-nuisance/full-learner card. Learn image-conditioned mixture probabilities and non-geometric noise within fitting roles, allow shrinkage toward equal appearance scales and compare against both strong flexible native and moment-Gaussian references. Before outcomes, fix identification assumptions, objective, optimization and tuning opportunity, patient/query roles, calibration separation, full utility-risk-cost assessment and resource/stop rules. That card has not yet been frozen or dispatched; C7B receives no extra seeds or changed panel.
 
-## Next card
-
-C5 will be a finite, purely local Astra ultra estimator derivation after the current artifacts are frozen and privately synchronized. It must fix a small observable model class, identify the target report laws/equivalence class, and derive one precise fitting/inference difference with a supportive consequence and a null/adverse counterexample against same-family full/projected likelihood and informed risk/field controls. No new network, outcome read, numerical experiment or code run. It may conclude absorption and propose a concrete changed mechanism; it must not force novelty. Exact owned filenames, limits, dispatch and acknowledgment are recorded in coordination/hub/C5_ESTIMATOR_PROMPT.md and HUB_STATUS.
-
-
-The final C1 refinement derives cum(r_ug,r_ug,r_vh,r_vh|X)=g_e,g^2*g_e,h^2*kappa4(xi_e|X) for a simple edge under conditional Gaussian joint nuisance and independent node/edge terms. Known-size symmetric compound-Poisson marks identify intensity at the population level; unknown marks, heterogeneous pooling, heavy tails and small patient counts limit inference. This is a classical moment identity, not a demonstrated method advantage. C5 now compares it and a hub-proposed finite-frequency cancellation baseline to ordinary same-family estimators.
+A subsequent small lawful real-patient comparison is still required. The closed R0 assets have 23 source-patient groups, four residual patients per fold, tuning in mean refit, fold-specific pipelines and no final calibration. They cannot be pooled as if produced by one frozen predictor. No server or download need is currently established. No real outcomes, installations, server computation or new data download were used in this round.

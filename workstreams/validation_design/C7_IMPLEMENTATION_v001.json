@@ -1,0 +1,162 @@
+{
+  "schema": "virtualst.c7_lift_mixture.stage_a.v1",
+  "recorded_at_utc": "2026-09-25T07:21:35.5032272Z",
+  "task_id": "01a0d6d3-3784-79b2-9f45-e92fd5e0ec1f",
+  "accepted_model": "gpt-6-sol",
+  "accepted_effort": "ultra",
+  "model_evidence": "coordination/task_registry.json create_tool_accepted=true; no independent in-turn model introspection exposed",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "git_head": "8ba66d283ff5b2117ab0d20b20cd06c1d42933ad",
+  "plan_version": "4.3",
+  "recovery": "Full AGENTS, USER_RESEARCH_PROMPT, PLAN v4.3, STATE, D034/D059-D061, C7 card and C6 MD/JSON read in bounded complete parts; live Git/installed runtime inspected",
+  "source_bindings": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8536,
+      "sha256": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f"
+    },
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "bytes": 32877,
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 42274,
+      "sha256": "18801f512f07384d1376a05f1dda24bab67540d5f4462625cb695546af8ba245"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 6352,
+      "sha256": "51ff077a6e004cceec74fdd19594781a37e2e2a9f7cce44a9c6a7f3cddc56663"
+    },
+    {
+      "path": "DECISIONS.md",
+      "bytes": 118328,
+      "sha256": "d8e5cc981f0ca71d23fea57a4e4e5264185f7b2f0e74ea6b163c434f51c112e9"
+    },
+    {
+      "path": "coordination/hub/C7_IMPLEMENTATION_PROMPT.md",
+      "bytes": 4981,
+      "sha256": "9c6d4c750923e2dabccb65bc94a6cc3dfacbb11f5bddf22c1672236b8f64bf52"
+    },
+    {
+      "path": "workstreams/method_innovation/C6_COUPLED_GEOMETRY_v001.md",
+      "bytes": 27132,
+      "sha256": "fd9463d4500fb3a655305a789245b77756d63a8fe5b7250eb93b75c72556e4f4"
+    }
+  ],
+  "owned_files": [
+    {
+      "path": "src/c7_lift_mixture.py",
+      "bytes": 9517,
+      "sha256": "0b78bcb5b5b873e5eace72a8a1a43f069d641b45391018d8689d836fdeecc00d"
+    },
+    {
+      "path": "tests/test_c7_lift_mixture.py",
+      "bytes": 9514,
+      "sha256": "3b3a0e00b97dd1bbbb25e06197d73af973e6becc42ccc765b7814c6fb76f030d"
+    },
+    {
+      "path": "workstreams/validation_design/C7_IMPLEMENTATION_v001.md",
+      "bytes": 5018,
+      "sha256": "9ac68735c26406612a108a8a3ca67bfbcdcf3dcc35a6bb5b0f95086811ab9ee3"
+    }
+  ],
+  "interface": {
+    "native_law": "sum_k pi_k Normal(mu+H W_k L0 mu-sum_j pi_j H W_j L0 mu, Omega+gamma^2(H W_k N)(H W_k N)^T)",
+    "required_identities": [
+      "H L0=I",
+      "H N=0",
+      "N.T N=I Euclidean"
+    ],
+    "physical_scale_conversion": "For C6 M=I/2 half-cell fixture, N_E=N_phys/sqrt(2), gamma_E=sqrt(2)*gamma_phys",
+    "supported": [
+      "q=0",
+      "gamma=0",
+      "native logpdf",
+      "linear query pushforward",
+      "one-row absolute-margin tail"
+    ],
+    "not_implemented": [
+      "warp overlap construction",
+      "parameter fitting",
+      "multivariate complete-report probability",
+      "patient calibration or report selector"
+    ]
+  },
+  "runtime": {
+    "interpreter": "C:/Users/fsy/AppData/Local/Programs/Python/Python312/python.exe",
+    "python": "3.12.5",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3"
+  },
+  "tests": [
+    {
+      "command": "python -m unittest discover -s tests -p test_c7_lift_mixture.py -v",
+      "phase": "initial before physical-scale addition",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "shell_wall_seconds": 7.0800554,
+      "process_cpu_seconds": null
+    },
+    {
+      "command": "python -m unittest discover -s tests -p test_c7_lift_mixture.py -v",
+      "phase": "after physical-scale addition, before hub input review",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "shell_wall_seconds": 2.973424,
+      "unittest_body_seconds": 0.016,
+      "process_cpu_seconds": null
+    },
+    {
+      "command": "python -c unittest discover tests/test_c7_lift_mixture.py with process_time wrapper",
+      "phase": "measured before hub input review",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "shell_wall_seconds": 2.9147867,
+      "internal_wall_seconds": 2.059021,
+      "process_cpu_seconds": 0.3125
+    },
+    {
+      "command": "python -c unittest discover tests/test_c7_lift_mixture.py with process_time wrapper",
+      "phase": "final after hub review and complex-input rejection",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "shell_wall_seconds": 2.8285688,
+      "internal_wall_seconds": 1.984275,
+      "process_cpu_seconds": 0.109375
+    }
+  ],
+  "limits": {
+    "fixture_process_cpu_seconds": 60,
+    "new_output_bytes": 10485760,
+    "observed_shell_wall_total_seconds": 15.7968349,
+    "exact_total_process_cpu_measured": false,
+    "final_process_cpu_seconds": 0.109375,
+    "scientific_fits": 0,
+    "outcome_array_reads": 0,
+    "network_reads": 0,
+    "installs": 0,
+    "servers": 0,
+    "git_mutations": 0
+  },
+  "status": "stage_A_complete",
+  "claim_limit": "Numerical mathematical-contract evidence only; no N3 performance, patient utility or calibrated-risk result",
+  "next_dependency": "Hub-frozen Stage B finite fit/evaluation card from C6 with strong controls and resource budget",
+  "review_and_repair": {
+    "review_source": "hub direct code review",
+    "finding": "np.asarray(value,dtype=float64) could discard imaginary parts of complex arrays",
+    "action": "Reject np.iscomplexobj raw array before float conversion; add one complex-input rejection fixture to existing test",
+    "failed_test_invocations": 0,
+    "post_review_tests_passed": 10
+  }
+}

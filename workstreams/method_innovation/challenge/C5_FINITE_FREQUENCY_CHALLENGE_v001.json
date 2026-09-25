@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "card": "PLAN4.1/L0/WP2/C5 independent finite-frequency estimator challenge",
+  "agent": "/root/mechanism_challenge",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "status": "complete_bounded_analytical_challenge",
+  "recovery_complete_utc": "2026-09-25T06:37:36.3681144+00:00",
+  "active_scope_seconds": 600,
+  "deadline_utc": "2026-09-25T06:47:36.3681144+00:00",
+  "model": {
+    "requested": "gpt-6-astra",
+    "effort": "ultra",
+    "acceptance": "Original spawn_agent accepted per parent confirmation; existing agent reused as instructed, no new model substitution",
+    "independent_runtime_inspection": false
+  },
+  "owned": [
+    "workstreams/method_innovation/challenge/C5_FINITE_FREQUENCY_CHALLENGE_v001.md",
+    "workstreams/method_innovation/challenge/C5_FINITE_FREQUENCY_CHALLENGE_v001.json"
+  ],
+  "recovery": "Full AGENTS, entire USER_RESEARCH_PROMPT, entire PLAN4.1 in bounded untruncated parts; full STATE; D034/D056-D059; full C5 prompt and full frozen INNOVATION_BRIEF",
+  "source_bindings": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8536,
+      "sha256": "CFBF1D37AAB623777F40A966FAA0D899F4B2F5EA52131BE72CCEB8DFC3B5AF6F"
+    },
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "bytes": 32877,
+      "sha256": "4EAD2D888BBF4A3841FFA52D923FC80A74CCAF8C22D5DC940F5CA65B4E983A69"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 34948,
+      "sha256": "7BB35A3BAF9A8B96B6C9314E0493531AF066EB479B3D2FD87FF5A464BB81466F"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 5274,
+      "sha256": "080A8E8BCD7EF04AC0A6BF5FF28EE09E47037546AB3401983540F92164BFADAD"
+    },
+    {
+      "path": "DECISIONS.md",
+      "bytes": 111662,
+      "sha256": "FD5096AE268AE8F4D820C91CFA72EE5D1FE4B47041023E2B8FDF5E9B9996D4EE"
+    },
+    {
+      "path": "coordination/hub/C5_ESTIMATOR_PROMPT.md",
+      "bytes": 6862,
+      "sha256": "4F6217A9522D7D3FDB9F9BA6AD987CAD95F7B5D8709B20E7AE1D02F81C2F6929"
+    },
+    {
+      "path": "workstreams/method_innovation/INNOVATION_BRIEF.md",
+      "bytes": 25921,
+      "sha256": "BF078C662C287FE1B18977C624EE44EA37D924109F88A966C20B58DB9AAD3933"
+    }
+  ],
+  "git_head": "8ba66d283ff5b2117ab0d20b20cd06c1d42933ad",
+  "unrelated_dirty_preserved": [
+    "HANDOFF_N3.md",
+    "STATE.md",
+    "coordination/HUB_STATUS.json",
+    "outputs/PROJECT_MASTER_PLAN_SUMMARY.md",
+    "coordination/hub/C5_DISPATCH_RECEIPT.json",
+    "workstreams/method_innovation/C5_ESTIMATOR_DERIVATION_v001.json"
+  ],
+  "resources": {
+    "network": 0,
+    "outcome_reads": 0,
+    "scientific_runs": 0,
+    "simulations": 0,
+    "installs": 0,
+    "servers": 0,
+    "git_mutations": 0,
+    "scientific_code_execution": 0
+  },
+  "exclusion": "Do not duplicate hub Sol worker elementary D/K identity or log-domain derivation",
+  "end_utc": "2026-09-25T06:44:49.1461452+00:00",
+  "elapsed_seconds_after_recovery": 432.7780308,
+  "deadline_met": true,
+  "deliverable": {
+    "path": "workstreams/method_innovation/challenge/C5_FINITE_FREQUENCY_CHALLENGE_v001.md",
+    "sha256": "BEA9F90E4B3548935CC7E8FCCDF620CCAF14D198F57F555927B1DC1F02265A33",
+    "bytes": 13586,
+    "word_count": 1846
+  },
+  "source_end_check": [
+    {
+      "path": "AGENTS.md",
+      "unchanged": true,
+      "end_sha256": "CFBF1D37AAB623777F40A966FAA0D899F4B2F5EA52131BE72CCEB8DFC3B5AF6F"
+    },
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "unchanged": true,
+      "end_sha256": "4EAD2D888BBF4A3841FFA52D923FC80A74CCAF8C22D5DC940F5CA65B4E983A69"
+    },
+    {
+      "path": "PLAN.md",
+      "unchanged": true,
+      "end_sha256": "7BB35A3BAF9A8B96B6C9314E0493531AF066EB479B3D2FD87FF5A464BB81466F"
+    },
+    {
+      "path": "STATE.md",
+      "unchanged": true,
+      "end_sha256": "080A8E8BCD7EF04AC0A6BF5FF28EE09E47037546AB3401983540F92164BFADAD"
+    },
+    {
+      "path": "DECISIONS.md",
+      "unchanged": true,
+      "end_sha256": "FD5096AE268AE8F4D820C91CFA72EE5D1FE4B47041023E2B8FDF5E9B9996D4EE"
+    },
+    {
+      "path": "coordination/hub/C5_ESTIMATOR_PROMPT.md",
+      "unchanged": true,
+      "end_sha256": "4F6217A9522D7D3FDB9F9BA6AD987CAD95F7B5D8709B20E7AE1D02F81C2F6929"
+    },
+    {
+      "path": "workstreams/method_innovation/INNOVATION_BRIEF.md",
+      "unchanged": true,
+      "end_sha256": "BF078C662C287FE1B18977C624EE44EA37D924109F88A966C20B58DB9AAD3933"
+    }
+  ],
+  "conclusions": [
+    "One-step log-CF correction has second-order nuisance bias and bounded conditional variance on explicit rho and estimation-error event",
+    "Ordinary corrected characteristic-function/optimal GMM absorbs the estimator; scalar differentiable target weighting does not change optimal local variance weights",
+    "Covariance-preserving Gaussian replacement is a valid single law only under shared global parameters and Gaussian PSD constraint",
+    "Independent derivation confirms conservative 1/sqrt(24) all-Borel Gaussian-smoothing approximation bound",
+    "Pure CP lattice and Gaussian replacement have TV one without smoothing; sparse-jump threshold event exposes risk underestimation"
+  ],
+  "unresolved": [
+    "Concrete complete-report subset selection and total approximation-error policy",
+    "Actual total-cost gain against strong marked-Poisson and generic approximate samplers",
+    "Genuine independent Gaussian smoothing and conditional nuisance estimation from finite patients",
+    "Model fitting and Monte Carlo errors separate from fitted-law approximation",
+    "Prior-art novelty unverified; no experimental advantage"
+  ],
+  "administrative_operations": "Read-only shell inspection and writes to the two owned text artifacts only; no scientific code or calculations were executed",
+  "timing_erratum": "First closeout printed 29195.8601323 seconds and deadline=false because JSON date deserialization followed by DateTime string reparsing introduced an eight-hour timezone offset. Corrected immediately using explicit UTC DateTimeOffset literals and subtraction. Original erroneous diagnostic retained here; no research extension occurred."
+}

@@ -1,12 +1,12 @@
 {
   "schema": "virtualst.hub_status.v1",
-  "updated_utc": "2026-09-25T06:28:02.0971798Z",
+  "updated_utc": "2026-09-25T07:58:36.8482187Z",
   "hub_task": "01a0d6d2-d079-7a30-8388-e521aca6e7c4",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "phase": "initial_plan_and_research_integrated_pre_sync",
-  "plan_version": "4.1",
+  "phase": "c7b_complete_frozen_integrated_D063",
+  "plan_version": "4.4",
   "plan_path": "PLAN.md",
-  "plan_sha256": "7bb35a3baf9a8b96b6c9314e0493531af066eb479b3d2fd87ff5a464bb81466f",
+  "plan_sha256": "5cb77ad15ef80038197ae870556d3c51cc4b0efd5abe00d358f203196daa2ab4",
   "completed": [
     "full mandatory recovery and protected snapshots",
     "coherent L0-L3 plan mapping original stages0-8",
@@ -14,23 +14,154 @@
     "C1 first primary-source innovation brief and independent mechanism challenge frozen",
     "C2 method-serving validation map and role ledger frozen",
     "C3 four independent plan/prompt findings resolved",
-    "C4 scientific synthesis and D059 integrated"
+    "C4 scientific synthesis and D059 integrated",
+    "C5 conditional estimator absorption and complete-report Gaussian approximation bound integrated; four method artifacts frozen",
+    "C6 ten-parameter native-query mixture specification frozen under D061",
+    "C7 stage A native-mixture implementation complete; ten deterministic checks pass",
+    "C7B nine fixed artificial blocks complete, failures/source lineage retained",
+    "Independent Astra interpretation and Sol provenance review integrated under D063"
   ],
-  "innovation_priority": "Change learning/inference for transfer across image-conditioned physical query supports; no Brier commitment and no prerequisite fresh defect audit",
+  "innovation_priority": "D061: N3 target optimization effect beyond strong actual methods at matched information/risk/cost; borrowed methods/theory allowed, no component-novelty veto",
   "branches": [
     {
-      "phase": "C1 frozen awaiting C5 dispatch after sync",
+      "phase": "complete_frozen_no_pending_jobs",
       "owns": "workstreams/method_innovation/",
       "task": "01a0d6d3-336f-73f0-a5ac-e74e7b11c480"
     },
     {
-      "phase": "C2 complete frozen awaiting specific implementation dependency",
+      "phase": "complete_frozen_no_pending_jobs",
       "owns": "workstreams/validation_design/",
       "task": "01a0d6d3-3784-79b2-9f45-e92fd5e0ec1f"
     }
   ],
-  "next_task": "Review/stage/sync initial scoped artifacts, then actually dispatch coordination/hub/C5_ESTIMATOR_PROMPT.md to existing Astra ultra method branch and confirm acknowledgment",
-  "scientific_runs_this_round": 0,
+  "next_task": "New finite unknown-nuisance/full-learner card with shrinkage-native and moment-Gaussian strong references; not dispatched",
+  "scientific_runs_this_round": 2,
   "server_needed": false,
-  "bootstrap_freeze_received": true
+  "bootstrap_freeze_received": true,
+  "last_verified_sync": {
+    "commit": "8ba66d283ff5b2117ab0d20b20cd06c1d42933ad",
+    "remote": "8ba66d283ff5b2117ab0d20b20cd06c1d42933ad",
+    "receipt": "work/hub_sync_v4_1.json"
+  },
+  "c5": {
+    "dispatch_accepted": true,
+    "thread": "01a0d6d3-336f-73f0-a5ac-e74e7b11c480",
+    "first_checkpoint_active_minutes": 25,
+    "technical_checker": {
+      "model": "gpt-6-sol",
+      "task": "/root/c5_identity_check",
+      "scope": "hub characteristic identity/domain only; no estimator design",
+      "effort": "ultra"
+    },
+    "acknowledged": true,
+    "effort": "ultra",
+    "prompt": "coordination/hub/C5_ESTIMATOR_PROMPT.md",
+    "owned_outputs": [
+      "workstreams/method_innovation/C5_ESTIMATOR_DERIVATION_v001.md",
+      "workstreams/method_innovation/C5_ESTIMATOR_DERIVATION_v001.json"
+    ],
+    "model": "gpt-6-astra",
+    "status": "complete_frozen_integrated_D060"
+  },
+  "c6": {
+    "dispatch_accepted": true,
+    "acknowledged": true,
+    "thread": "01a0d6d3-336f-73f0-a5ac-e74e7b11c480",
+    "model": "gpt-6-astra",
+    "effort": "ultra",
+    "prompt": "coordination/hub/C6_COUPLED_GEOMETRY_PROMPT.md",
+    "first_checkpoint_active_minutes": 20,
+    "max_search_queries": 4,
+    "max_primary_open_find_operations": 6,
+    "max_saved_text_bytes": 2097152,
+    "scientific_runs": 0,
+    "outcome_reads": 0,
+    "owned_outputs": [
+      "workstreams/method_innovation/C6_COUPLED_GEOMETRY_v001.md",
+      "workstreams/method_innovation/C6_COUPLED_GEOMETRY_v001.json"
+    ],
+    "recovery_complete_utc": "2026-09-25T06:57:55Z",
+    "first_checkpoint_due_utc": "2026-09-25T07:17:55Z",
+    "independent_support_checker": {
+      "task": "/root/c5_identity_check",
+      "model": "gpt-6-sol",
+      "effort": "ultra",
+      "files": [
+        "coordination/hub/C6_SUPPORT_CHECK_v001.md",
+        "coordination/hub/C6_SUPPORT_CHECK_v001.json"
+      ]
+    },
+    "status": "complete_frozen"
+  },
+  "latest_user_amendment": "coordination/hub/USER_INNOVATION_CRITERION_20260925.json",
+  "c7_stage_a": {
+    "dispatch_accepted": true,
+    "acknowledged": true,
+    "thread": "01a0d6d3-3784-79b2-9f45-e92fd5e0ec1f",
+    "model": "gpt-6-sol",
+    "effort": "ultra",
+    "prompt": "coordination/hub/C7_IMPLEMENTATION_PROMPT.md",
+    "first_checkpoint_active_minutes": 12,
+    "fixture_test_cpu_seconds_cap": 60,
+    "fitted_scientific_comparisons": 0,
+    "real_outcome_reads": 0,
+    "status": "complete_frozen_10_checks_pass"
+  },
+  "c7b": {
+    "dispatch_accepted": true,
+    "acknowledged": true,
+    "thread": "01a0d6d3-3784-79b2-9f45-e92fd5e0ec1f",
+    "model": "gpt-6-sol",
+    "effort": "ultra",
+    "prompt": "coordination/hub/C7B_FINITE_COMPARISON_PROMPT.md",
+    "first_checkpoint_active_minutes": 20,
+    "scientific_cpu_seconds_cap": 360,
+    "scientific_wall_seconds_cap": 900,
+    "peak_working_set_mib_cap": 512,
+    "output_mib_cap": 20,
+    "real_outcome_reads": 0,
+    "known_common_nuisance": true,
+    "learned_objects": "appearance scale(s) only",
+    "status": "complete_frozen_integrated_D063",
+    "completed_blocks": 9,
+    "scientific_block_attempts": 10,
+    "integration_receipt": "coordination/hub/C7B_INTEGRATION_RECEIPT.json",
+    "final_resource_accounting": {
+      "scientific_block_attempts": 10,
+      "pre_outcome_failures": 1,
+      "failed_scientific_attempts": 1,
+      "repaired_inner_process_cpu_seconds": 0.546875,
+      "all_command_wall_and_conservative_cpu_charge_seconds": 10.6968619,
+      "repaired_peak_working_set_bytes": 81846272,
+      "first_attempt_peak_measured": false,
+      "final_six_file_bytes": 394889,
+      "file_bytes": {
+        "src/c7b_native_query_comparison.py": 32878,
+        "experiments/C7_NATIVE_QUERY/config.json": 8543,
+        "experiments/C7_NATIVE_QUERY/results.json": 240857,
+        "experiments/C7_NATIVE_QUERY/execution.json": 19851,
+        "workstreams/validation_design/C7B_COMPARISON_v001.md": 8390,
+        "workstreams/validation_design/C7B_COMPARISON_v001.json": 84370
+      },
+      "snapshot_note": "execution.new_file_bytes is the runner's pre-save snapshot of source/config/results/execution, not final six-deliverable size; no frozen metadata altered",
+      "review_subtotal_note": "Frozen Astra review 5.622350-second subtotal combines inner repaired process CPU and prior charges; final execution charge 10.6968619 includes repaired-command startup."
+    }
+  },
+  "c7b_preflight": {
+    "status": "complete_no_blocker",
+    "review": "workstreams/method_innovation/C7B_DESIGN_CHECK_v001.md",
+    "clarification": "coordination/hub/C7B_PREFLIGHT_CLARIFICATION.json",
+    "math_revision": "none; explicit amplitude-squared/Gram/Q6/tie conventions before outcomes",
+    "sent_to_executor": true
+  },
+  "scientific_run_count_definition": "One failed scientific process invocation and one repaired complete invocation; nine completed blocks, ten block attempts. C7A deterministic checks excluded.",
+  "c7b_result_review": {
+    "status": "complete_frozen",
+    "model": "gpt-6-astra",
+    "effort": "ultra",
+    "report": "workstreams/method_innovation/C7B_RESULT_REVIEW_v001.md"
+  },
+  "latest_recovery": "manifests/context_recovery_hub_v005.json",
+  "pending_agents_or_runs": [],
+  "sync_status": "D063 local integration pending reviewed private sync; consult work/hub_sync_v4_4.json and live git for final state"
 }

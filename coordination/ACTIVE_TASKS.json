@@ -16,22 +16,26 @@
   },
   "active": [
     {
-      "agent": "/root/c14_bold_reconstruction",
+      "agent": "/root/c14_method_review",
       "model": "gpt-6-astra",
       "effort": "ultra",
-      "phase": "design_only_no_science_source_core_Git",
-      "scope_card": "coordination/hub/C14_BOLD_RECONSTRUCTION_PROMPT.md",
-      "dispatch_accepted": true
+      "phase": "same_turn_narrow_learned_card_design_no_runs",
+      "scope": [
+        "coordination/hub/C14_C7_LEARNED_EFFECT_CARD_v001.md",
+        "coordination/hub/C14_C7_LEARNED_EFFECT_CARD_v001.json"
+      ],
+      "dispatch_accepted": true,
+      "completed_scope": [
+        "coordination/hub/C14_INDEPENDENT_METHOD_REVIEW_v001.md",
+        "coordination/hub/C14_INDEPENDENT_METHOD_REVIEW_v001.json"
+      ]
     },
     {
-      "agent": "/root/c13_closeout_inventory",
-      "model": "gpt-6-luna",
-      "effort": "max",
-      "phase": "read_only_closed_C13_artifact_and_cleanup_inventory",
-      "scope": [
-        "coordination/hub/C13_CLOSEOUT_INVENTORY_v001.md",
-        "coordination/hub/C13_CLOSEOUT_INVENTORY_v001.json"
-      ],
+      "agent": "/root/c14_implementation",
+      "model": "gpt-6-sol",
+      "effort": "ultra",
+      "phase": "deterministic_C14_A1_only",
+      "scope_card": "coordination/hub/C14A_IMPLEMENTATION_PROMPT.md",
       "dispatch_accepted": true
     }
   ],
@@ -122,6 +126,27 @@
       "phase": "complete_frozen_no_further_source_or_science",
       "scope_card": "coordination/hub/C13B_IMPLEMENTATION_PROMPT.md",
       "status": "UNCERTAIN_primary_common_exhausted"
+    },
+    {
+      "agent": "/root/c14_bold_reconstruction",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "phase": "design_only_no_science_source_core_Git",
+      "scope_card": "coordination/hub/C14_BOLD_RECONSTRUCTION_PROMPT.md",
+      "dispatch_accepted": true,
+      "status": "complete_frozen"
+    },
+    {
+      "agent": "/root/c13_closeout_inventory",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "phase": "read_only_closed_C13_artifact_and_cleanup_inventory",
+      "scope": [
+        "coordination/hub/C13_CLOSEOUT_INVENTORY_v001.md",
+        "coordination/hub/C13_CLOSEOUT_INVENTORY_v001.json"
+      ],
+      "dispatch_accepted": true,
+      "status": "complete_frozen"
     }
   ],
   "sidebar_section": "24e5a793-f3cd-4b58-813a-5197171c5776"

@@ -130,3 +130,9 @@ src/run_c13_report_planner.py -text
 tests/test_c13_report_planner.py -text
 experiments/C13_COMMON_PREPARATION/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 experiments/C13_REPORT_PLANNING/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# C14 deterministic implementation and consolidated plan history.
+archive/20260926_plan_history/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+src/c14_error_law_tilt.py -text
+tests/test_c14_error_law_tilt.py -text
+experiments/C14_ERROR_LAW_TILT/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

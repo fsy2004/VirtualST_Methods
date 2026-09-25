@@ -1,0 +1,274 @@
+{
+  "schema": "C14-bold-reconstruction-v001",
+  "owner": "/root/c14_bold_reconstruction",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "assigned_model": "gpt-6-astra",
+  "assigned_effort": "ultra",
+  "independent_runtime_telemetry": "unavailable",
+  "status": "DESIGN_READY_IMPLEMENTATION_CARD_SCIENTIFIC_INPUT_DEPENDENCY",
+  "recovery_completed_utc": "2026-09-25 18:14:42 UTC",
+  "checkpoint_due_utc": "2026-09-25 18:32:42 UTC",
+  "checkpoint_written_utc": "2026-09-25 18:30:40 UTC",
+  "recovery": {
+    "entire_required": [
+      "AGENTS.md",
+      "USER_RESEARCH_PROMPT.md",
+      "PLAN.md version4.16",
+      "STATE.md",
+      "coordination/hub/C14_BOLD_RECONSTRUCTION_PROMPT.md",
+      "coordination/prompts/N3_CREATIVE_METHOD_PROMPT_v002.md"
+    ],
+    "decisions": [
+      "D034",
+      "D061",
+      "D065",
+      "D067",
+      "D073",
+      "D074",
+      "D075"
+    ],
+    "truncation_repaired": true,
+    "reconciliation": "PLAN4.16 and currentSTATE/D075 agree C13closed; all mandatory fullreads repaired with separate bounded calls; no Git call under design-only scope",
+    "memory_search": "No VirtualST hit in MEMORY.md; no relevant memory used"
+  },
+  "source_hashes": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f"
+    },
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "d5807ad3e8aad91c4c25f78fb270bfd71c475c11d7d8761fcc747a09f8dcb2a7"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "fac7dc4cef4146679f9b356d9cdd190cb1cf0821f69abe727634184270761815"
+    },
+    {
+      "path": "DECISIONS.md",
+      "sha256": "ff2b41a27f8a29353f6f0e36d45b5f9406983dbe04092552a64fbdc5faed8fe8"
+    },
+    {
+      "path": "coordination/hub/C14_BOLD_RECONSTRUCTION_PROMPT.md",
+      "sha256": "24cc108b795dca6c08f13bbc420a7295e251c73fb7a5b04db92a6df94d8d1f55"
+    },
+    {
+      "path": "coordination/prompts/N3_CREATIVE_METHOD_PROMPT_v002.md",
+      "sha256": "ceeb595a27455868e5128271c992e155e4a7ba2421d552df9959724bbd2ce021"
+    },
+    {
+      "path": "experiments/C13_REPORT_PLANNING/source_freeze_v001.json",
+      "sha256": "1f68aa2028b0e71e0a6d5cacb86df9bf6bcd6769bfae1a40a4942d8cdfecc4c3"
+    },
+    {
+      "path": "coordination/hub/C13_FIRST_CONTEXT_REPLAY_v001.json",
+      "sha256": "5c2059758aa93c548b2991d0dcbbc4d1a514be150742d853e0161c35d33be11e"
+    },
+    {
+      "path": "coordination/hub/C13_PRIMARY_ENTRY_REPLAY_v001.json",
+      "sha256": "9a9f60ea1809a0802d9d2c52cd1100076ef7afca17ff96e972bd4e9911ddcb9e"
+    },
+    {
+      "path": "coordination/hub/C13_INDEPENDENT_REVIEW_v001.md",
+      "sha256": "163364bb66ea667ea5d8c4ff9c373297515cc21faddb939a375aa316119fb467"
+    },
+    {
+      "path": "workstreams/validation_design/C13_IMPLEMENTATION_RESULT_v001.md",
+      "sha256": "551d485ccfd75cfdaaf6bc39b3130f7dae9ac0db09ac1d908164bad8cf9d2382"
+    },
+    {
+      "path": "experiments/C13_REPORT_PLANNING/execution_v001.json",
+      "sha256": "56fb112faf89849c747546f704ba047355c3f820a5f1d5ed7e7df3447cc4c36f"
+    },
+    {
+      "path": "workstreams/method_innovation/C12_REPORT_PLANNING_ALTERNATIVE_v001.md",
+      "sha256": "57bc7a4bac1b9ae2b519021c33c52109b526b8b8620e3eafff0e90e5567737cf"
+    },
+    {
+      "path": "workstreams/method_innovation/C13_OPERATIONAL_REVISION_v001.md",
+      "sha256": "bc406984ef41303c3dce4d1796fe103d486379eb418d8172cd498f3ee7dd5007"
+    },
+    {
+      "path": "literature/innovation_n3_b08.md",
+      "sha256": "95f64f27b8e0572553a54ecbd5e7057adfb60ee01b74cbf8e277fa7148512b22"
+    },
+    {
+      "path": "workstreams/method_innovation/C10_AI_DISCOVERY_AND_DESIGN_v001.md",
+      "sha256": "02eb257873e5772a6767bfa8af4ee5c43aeeaf5e204953f31ec982f62c5133c9"
+    },
+    {
+      "path": "src/c12_report_planner.py",
+      "sha256": "b7a68f6ffa61d14776b5944273ecbe9ac98bf2386328b4021a03971072e41bd4"
+    }
+  ],
+  "read_limits": {
+    "C12_source": "lines1-191 only: native inputs and truth compiler",
+    "C12_method": "complete method contract read across bounded segments",
+    "C13_design": "mechanism and prospectivecard sections; not a full source rereview",
+    "C13_native_arrays": "not opened or replayed; original hub replay records and execution/result report read",
+    "C10": "Sections1-3 source attribution/read-limit and mathematical identity; no fresh literature",
+    "B08": "M1/M2 and relevant source/control/search passages",
+    "Git": "No read or mutation"
+  },
+  "alternatives": [
+    "Conditional full native density",
+    "Decision-relevant anchored shared-error weighting SELECTED",
+    "Global report/measurement action"
+  ],
+  "candidate": {
+    "name": "report-targeted native error-law tilting",
+    "theta_parameters": 18,
+    "objective": "patient-mean report BCE +0.01 smoothed native log-score anchor +ridge",
+    "base_model": "positive-weight common native particles, K<=64; prospective39point C7cubature supported",
+    "phi_dim": 3,
+    "psi_dim": 6,
+    "ridge_grid": [
+      0.0001,
+      0.01,
+      1
+    ],
+    "epsilon_grid": [
+      0.02,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "alpha": 0.05,
+    "fitted_effect_claim": false,
+    "native_anchoring_is_identification_theorem": false,
+    "novelty_claim": false,
+    "direct_report_limit": 64,
+    "atom_limit": 64
+  },
+  "critical_findings": [
+    "C13m16 completion30312 proposals zeroaccepted; fivearmsU63.31",
+    "C13m32 common1.0077895s noarms",
+    "nativeparticletruth computable doesnot imply event-weightidentification",
+    "unrestricted constantweight nativeML/eventBCE empiricalfit identity",
+    "tiedS/N desk rankwitness absorbedbyflexiblenative",
+    "suppliedtrueC12law providesno learnedweightheadroom"
+  ],
+  "independent_challenge": {
+    "source": "root message, read-only mathematical reasoning",
+    "incorporated": [
+      "ncal>=19 foralpha.05 strict actionwitness",
+      "eventnullspace/span failure",
+      "nativeanchor boundary",
+      "flexiblenative absorbs witness",
+      "samefamily eventaug identity not weakergrid"
+    ]
+  },
+  "next_cards": {
+    "C14_A1": {
+      "scope": "new learner/test/experiment paths only after hubassignment",
+      "fixture_groups": 6,
+      "cpu_seconds": 30,
+      "wall_seconds": 90,
+      "memory_mib": 512,
+      "outputs_mib": 8,
+      "threads": 1,
+      "repairs": 1,
+      "science": false
+    },
+    "C14_L1": {
+      "released": false,
+      "required_new_source_manifest": true,
+      "role_counts": {
+        "fit": 16,
+        "tune": 8,
+        "cal": 39,
+        "eval": 64
+      },
+      "cal_rank": 38,
+      "min_absolute_correct_question_gain": 1,
+      "min_relative_gain": 0.05,
+      "genuine_controls": 5,
+      "bootstrap_replicates": 5000,
+      "bootstrap_seed": 84001,
+      "cpu_seconds": 120,
+      "wall_seconds": 300,
+      "memory_mib": 512,
+      "outputs_mib": 32,
+      "threads": 1,
+      "allocation": "proposed suballocation of live existing cumulative remainder, not budgetreset",
+      "unavailable_input_fields": [
+        "lawfulsourcepatientidentities",
+        "independent commonpredictor andnativeparticles",
+        "native measuredtransform/programscale",
+        "fit/tune/cal/evalroleIDs",
+        "frozen molecularoperator/reportbank",
+        "physical supportcost andcap",
+        "sourcehashes"
+      ]
+    }
+  },
+  "operations": {
+    "network": 0,
+    "imports": 0,
+    "scientific_runs": 0,
+    "solvers": 0,
+    "native_contexts": 0,
+    "data_downloads": 0,
+    "installs": 0,
+    "server": 0,
+    "git": 0,
+    "source_or_core_edits": 0,
+    "child_spawn_attempts": 1,
+    "child_spawn_result": "tool rejected agentthreadlimit; no childstarted"
+  },
+  "resources": "Shell read/hash/write work only, no measured scientific resource claim",
+  "authored": [
+    "workstreams/method_innovation/C14_BOLD_RECONSTRUCTION_v001.md",
+    "workstreams/method_innovation/C14_BOLD_RECONSTRUCTION_v001.json"
+  ],
+  "method_md_sha256": "4ac6478ceb4d6ba2a43b7426443fba24300b23564d30fdbc284f4c4dc42778e5",
+  "status_limits": [
+    "No initial learned or computationalpass",
+    "No realS5completion",
+    "C13source/results/budgets/heldseedsunchanged",
+    "C14L1 source manifest missing; implementation can proceed"
+  ],
+  "completed_utc": "2026-09-25 18:36:38 UTC",
+  "c7_source_assessment": {
+    "source": "src/c7b_native_query_comparison.py",
+    "sha256": "5e1ae7e87cea8e98f9ac91b40bdadc7be604d80c7f5998ba9c6939a968f1c4ac",
+    "config": "experiments/C7_NATIVE_QUERY/config.json",
+    "config_sha256": "35af166e90365f450005f157e34add027b9e49e29ae3d335ea853ad0bd060aad",
+    "scope": "geometry/fixedfields/reports/law/generatedrole/fit_arms/truth/selection; fullconfig andC7Bcomparison",
+    "finding": "unchangedconditionalcontinuouslaw isfeasible narrowlearnedaction input; current7queries allresidualtolerance, nononlinearheterogeneity",
+    "particle_construction": "39positivepoints, percomponent center1/7 and12signed Cholesky axes1/14 atsqrt7",
+    "mandatory_extra_controls": [
+      "exactcontinuous UNTIED-NATIVE",
+      "continuous MOMENT-GAUSSIAN"
+    ],
+    "science_released": false,
+    "remaining_protocol_dependencies": [
+      "independentdictionaryfitrole",
+      "freshseedrolesandcounts",
+      "tailapproximationaudit",
+      "selectorchoice",
+      "eventaugmentedcontinuousintegration",
+      "fullcontrols/gates/resources"
+    ]
+  },
+  "final_freeze_corrections": [
+    "30dimordered directfeatures; twoheads andstabletemplateintercepts",
+    "onlyconvergedfinite bounded optimizerstarts eligible",
+    "interiorcentraldifferencecheck; projectedboundcheck",
+    "exactlysixmainestimators; eventonlyliteralfixture",
+    "programrows/supportcolumnswitness",
+    "C7truth correction andsourceboundroute"
+  ],
+  "inherited_primary_update": {
+    "source": "Raeth/Ludwig, Decision-Aware Training for Sample-Based Generative Models",
+    "url": "https://arxiv.org/html/2607.01171v1",
+    "version": "2026-07-01 v1",
+    "root_read_scope": "HTMLlines57-181",
+    "child_opened": false,
+    "attribution": "energy-score anchor + downstreamdecision loss; C14 compositeBCE hybrid hasnoinheritedproperness/superiority"
+  }
+}

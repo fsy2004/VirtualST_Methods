@@ -1,0 +1,147 @@
+{
+  "schema": "C14-independent-method-review-v001",
+  "owner": "/root/c14_method_review",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "status": "PROCEED_A1_UNDER_PROSPECTIVELY_CLARIFIED_CARD_SOURCE_ACCEPTANCE_SEPARATE",
+  "assigned_model": "gpt-6-astra",
+  "independent_runtime_telemetry": "unavailable",
+  "recovery_completed_utc": "2026-09-25 18:40:42 UTC",
+  "checkpoint_due_utc": "2026-09-25 18:52:42 UTC",
+  "checkpoint_reported_utc": "2026-09-25 18:52:41 UTC",
+  "review_scope": "Mathematical design and implementation contract only; no source/efficacy acceptance",
+  "full_read": [
+    "AGENTS.md",
+    "USER_RESEARCH_PROMPT.md",
+    "PLAN.md 4.16 then 4.17",
+    "STATE.md initial then current",
+    "workstreams/method_innovation/C14_BOLD_RECONSTRUCTION_v001.md",
+    "workstreams/method_innovation/C14_BOLD_RECONSTRUCTION_v001.json",
+    "coordination/hub/C14A_IMPLEMENTATION_PROMPT.md initial then amended"
+  ],
+  "decisions_read": [
+    "D034",
+    "D075",
+    "D076"
+  ],
+  "frozen_design": {
+    "md_sha256": "4ac6478ceb4d6ba2a43b7426443fba24300b23564d30fdbc284f4c4dc42778e5",
+    "json_sha256": "8d4d0d058fe1e04ff119bbe1961f65c9a64e029e272635abd4f8a6ea949ec071"
+  },
+  "source_hashes": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f"
+    },
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69"
+    },
+    {
+      "path": "PLAN.md",
+      "version": "4.16",
+      "sha256": "d5807ad3e8aad91c4c25f78fb270bfd71c475c11d7d8761fcc747a09f8dcb2a7"
+    },
+    {
+      "path": "PLAN.md",
+      "version": "4.17",
+      "sha256": "72f09be49c4dc4ed659c1f4d5e9c4831da8fc7c17c48cd8d7be9744482d8d219"
+    },
+    {
+      "path": "STATE.md",
+      "version": "initial",
+      "sha256": "fac7dc4cef4146679f9b356d9cdd190cb1cf0821f69abe727634184270761815"
+    },
+    {
+      "path": "STATE.md",
+      "version": "current",
+      "sha256": "6721f7cdaba71cf0cc089551ab5c69d25db2c7d9383ebe3718eb60fe4d686145"
+    },
+    {
+      "path": "DECISIONS.md",
+      "version": "current",
+      "sha256": "d163b9145ecae644b259d4e3d36f04c273aa5908c443f0d3a2c1b82707913c4b"
+    },
+    {
+      "path": "coordination/hub/C14A_IMPLEMENTATION_PROMPT.md",
+      "version": "initial",
+      "sha256": "635dfa9c8a88e01c2b6232c17f0e3b8fada56586b4df36d01a6c79e0ddd62d76"
+    },
+    {
+      "path": "coordination/hub/C14A_IMPLEMENTATION_PROMPT.md",
+      "version": "reviewed_precision_contract",
+      "sha256": "0126da7ee3b9b41120dce01f2407b7f185d0df2d09a81a671508b1bda099e82f"
+    },
+    {
+      "path": "coordination/hub/C14A_IMPLEMENTATION_PROMPT.md",
+      "version": "final_clause8",
+      "sha256": "706b639e4beb0316d29877d4aaf210f4056e894bb9fdb30f3166c344e56969c1"
+    }
+  ],
+  "findings": [
+    {
+      "id": "R1",
+      "type": "calibration_validity_blocker",
+      "status": "prospectively_resolved_by_root_card",
+      "issue": "Wall-time censoring calibration T to negative infinity lacks exchangeability",
+      "fix": "Any calibration timeout invalidates whole calibration/no release; test timeout only suppresses"
+    },
+    {
+      "id": "R2",
+      "type": "outcome_changing_contract",
+      "status": "prospectively_resolved_root_card_and_message",
+      "fix": "Explicit fit-only weighted MAD/population SD/column scaling; uniform programs; whole-packet phi area"
+    },
+    {
+      "id": "R3",
+      "type": "outcome_changing_contract",
+      "status": "prospectively_resolved_by_root_card",
+      "fix": "Canonical beta reference/vector order; all event heads smoothed fit BCE; endpoint-safe unsmoothed tuning; all-infinite selection invalid"
+    },
+    {
+      "id": "R4",
+      "type": "outcome_changing_contract",
+      "status": "prospectively_resolved_root_card_and_message",
+      "fix": "Alias/refinement canonicalization before learning; explicit question/support cost identities; empty fit rejects"
+    },
+    {
+      "id": "R5",
+      "type": "analytical_witness_error",
+      "status": "prospectively_resolved_by_root_card",
+      "fix": "n19 one bad score yields its quantile; n18 infinity; n39 one bad yields negative infinity"
+    },
+    {
+      "id": "L1_roles",
+      "type": "scientific_release_condition",
+      "status": "held_until_manifest",
+      "fix": "Exchangeable target sampling and conditionally iid errors for exact CP or new justified prospective design"
+    }
+  ],
+  "accepted_mathematics": [
+    "strict max-bad rank argument for four complete proposals",
+    "event row-span/nullspace identification boundary",
+    "hybrid native-kernel/event objective legitimate finite hypothesis without common-law properness claim",
+    "six actual same-information estimators; containment not estimator identity"
+  ],
+  "known_empirical_limits": [
+    "No learned benefit",
+    "No superiority or novelty theorem",
+    "Native anchor and point events mismatch",
+    "Particle support/tail and out-of-span generalization",
+    "Real source packet missing",
+    "C7 narrow route not independently source-audited here"
+  ],
+  "C13_status": "Frozen negative/uncertain summary read from STATE/D075, no independent replay or rerun; no initial pass; remaining grid and72001 closed",
+  "operations": {
+    "git": 0,
+    "network": 0,
+    "imports": 0,
+    "scientific_runs": 0,
+    "native_data_reads": 0,
+    "installs": 0,
+    "source_or_core_edits": 0
+  },
+  "memory": "No relevant VirtualST hit; no memory-derived project fact used",
+  "report_md_sha256": "71502aa6999ed809970291bfb9302612440bc793847054f4cc3935dca59a43eb",
+  "next_dependency": "Root source/fixture acceptance under clarified A1; any learned card separately frozen",
+  "assigned_effort": "ultra"
+}

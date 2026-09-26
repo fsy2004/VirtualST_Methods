@@ -1,0 +1,316 @@
+{
+  "schema": "c17_common_field_design_v001",
+  "date": "2026-09-27",
+  "status": "DESIGN_ONLY_NO_IMPLEMENTATION_OR_NUMERICAL_RELEASE",
+  "owner": "/root/c17_design",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "candidate": "C17_SPLIT_ENERGY",
+  "alternatives_selected": 0,
+  "document": "workstreams/method_innovation/C17_COMMON_FIELD_DESIGN_v001.md",
+  "document_sha256": "c8a72a72d81a71e52710e08cad9c20abb205d92599de8ee2cd975214ba8569ca",
+  "recovery": {
+    "full_mandate_read": true,
+    "full_plan_versions_read": [
+      "4.30",
+      "4.31"
+    ],
+    "state_version_at_design": "4.31",
+    "decisions": [
+      "D034",
+      "D084",
+      "D085",
+      "D086",
+      "D087",
+      "D088",
+      "D089",
+      "D090",
+      "D091",
+      "D092",
+      "D093"
+    ],
+    "truncated_output_repaired": true,
+    "source_review_scope": "Relevant basis, moment readout, actual upper-triangle penalty and fit selection; no repeated full source audit",
+    "git": "Root-owned; no Git operations by designer",
+    "memory_search": "No relevant VirtualST entry found; no memory fact used",
+    "bound_sources": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f"
+      },
+      {
+        "path": "USER_RESEARCH_PROMPT.md",
+        "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69"
+      },
+      {
+        "path": "PLAN.md",
+        "sha256": "b1a9d18f70ffed36e28e3f9a3ac83709568a1a389f8a2a1ac2568cda1885e85c"
+      },
+      {
+        "path": "STATE.md",
+        "sha256": "405f64e4cc7dbf11a4318d70e27f96db5a4896c435bc7b04e8560c5f9c3d8bdf"
+      },
+      {
+        "path": "DECISIONS.md",
+        "sha256": "020e4b753a9711352995b208de78232444b245ac51839bc10d40b16168e90b7b"
+      },
+      {
+        "path": "coordination/hub/C17_METHOD_RECONSTRUCTION_PROMPT_v001.md",
+        "sha256": "7f79e2c587f15b3e709b1a9b8ef7f1aa1bd16c765e44f8743dc7472392c1f0b5"
+      },
+      {
+        "path": "workstreams/method_innovation/C16_COMMON_OBJECT_DESIGN_v001.md",
+        "sha256": "3ad744c50d38b7554d23062639dceaacb30b52aa4b2d794027a2dd1a23e8e465"
+      },
+      {
+        "path": "coordination/hub/C16_EXECUTION_CARD_v001.md",
+        "sha256": "6c654093cdbd5657e1661aef195481d79aae3f92868941b502118033946f052f"
+      },
+      {
+        "path": "coordination/hub/C16_R4_APPROXIMATE_POLICY_v001.md",
+        "sha256": "949b5703f94f3879970fbfee00bb4b6822cec8e3bb9374c7c70e3ea97b42774d"
+      },
+      {
+        "path": "src/c16_common_moments_r4.py",
+        "sha256": "cef684f60b9b88d7042332f8d3506c09a20407c3230d74b9db81219d2bacd6a7"
+      },
+      {
+        "path": "experiments/C16_COMMON_MOMENTS_R4/run01/descriptive_summary.json",
+        "sha256": "5d00575bd0ee1617184e4e0cebaffffe512a71c40a322c7846c0407245d8ae45"
+      },
+      {
+        "path": "experiments/C16_COMMON_MOMENTS_R4/run01/fit_checkpoint.json",
+        "sha256": "ef6954da2dc685d7351afd576f575cfa8cc2eb6e79f2424d92c19ebcbea64c61"
+      },
+      {
+        "path": "experiments/C15_REAL_NATIVE_R2/run01/fit_checkpoint.json",
+        "sha256": "a9ab868fe4275c83f767b8fe5bef1433bb17300d943f0e5550a1ae55255b7f89"
+      },
+      {
+        "path": "workstreams/validation_design/C16_R4_IMPLEMENTATION_RESULT_v001.md",
+        "sha256": "079cc518c6283b72ce9a30baf58cf78550b9eb3cda857569c2561dd0782397b0"
+      }
+    ]
+  },
+  "retained_evidence": {
+    "c16_r4_decision": "FAIL_DESCRIPTIVE",
+    "completed_scientific_gene_solves": 520,
+    "shared_nuisances": 5,
+    "literals_passed": 10,
+    "tiny_solves": 1,
+    "candidate_loss": {
+      "C": 0.4202763276887165,
+      "G": 0.15523365821040142,
+      "H": 0.31317869426155814
+    },
+    "strongest_saved_reference": {
+      "C": {
+        "arm": "FULL_NATIVE",
+        "value": 0.39240549788845613
+      },
+      "G": {
+        "arm": "C16_COMMON_MOMENT",
+        "value": 0.15523365821040142
+      },
+      "H": {
+        "arm": "MOMENT_NO_CONDUCTANCE",
+        "value": 0.24346320156517381
+      }
+    },
+    "c16_selected_lambdas": {
+      "C16_COMMON_MOMENT": 1,
+      "DIRECT_EXPANDED_MAE": 1,
+      "COMMON_MEAN_PLUS_NUGGET": 1,
+      "MOMENT_NO_CONDUCTANCE": 0.1
+    },
+    "c15_full_native_selected_lambda": 1,
+    "approximate_science_calls": 5,
+    "cause_identified": false
+  },
+  "information": {
+    "fit_patients": [
+      "BC24223",
+      "BC24044",
+      "BC23508",
+      "BC23450"
+    ],
+    "adaptive_evaluation_patients": [
+      "BC23270",
+      "BC23944",
+      "BC23895",
+      "BC23377",
+      "BC23903"
+    ],
+    "sections": 26,
+    "genes": 8,
+    "questions_per_section_gene": 13,
+    "family_questions": {
+      "H": 4,
+      "C": 7,
+      "G": 2
+    },
+    "nuisance": "Nested fixed-lambda1 FULL_NATIVE, four inner-three-patient fits and one final-four-patient fit",
+    "nuisance_in_sample_training_predictions": true,
+    "new_data": false,
+    "native_spot_truncation": false,
+    "retained_original_scales_support_normalization_cost": true
+  },
+  "basis": {
+    "raw": "D=[mu/s,(P_sp mu-mu)/s,(P_he mu-P_sp mu)/s,(nu-mu)/s]",
+    "scaler": "Fit-role global equal-patient/section/spot population mean and SD per gene/column",
+    "constant_rule": "SD<=1e-12: scale1; retain centered deployment deviations",
+    "constant_sd_threshold": 1E-12,
+    "standardized": "Z",
+    "level": "L=[1,mean_spots(Z)]",
+    "shape": "V=Z-1 mean_spots(Z)",
+    "level_dim": 5,
+    "shape_dim": 4,
+    "role_grams": "R=sum_j w_j L_j^T L_j; Q=sum_j w_j V_j^T V_j/n_j",
+    "epsilon": 1E-06,
+    "metric": "R_e=R+epsilon I5; Q_e=Q+epsilon I4",
+    "rank_drop": false,
+    "whitening": false,
+    "deployment_refit": false,
+    "exact_coordinate_invariance_claim": false
+  },
+  "object": {
+    "variables": "alpha5,b4,M symmetric4x4,tau>=0 per gene",
+    "psd": "K=[[1,b^T],[b,M]]>=0",
+    "covariance_coefficients": "Omega=M-bb^T>=0",
+    "mean": "m=nu+s[1(L alpha)+Vb]",
+    "covariance": "Sigma=s^2[V Omega V^T+tau I]",
+    "scalar_coefficients_per_gene": 20,
+    "total_coefficients": 160,
+    "gene_blocks": "Independent",
+    "support": "Real-valued surrogate; no count-validity or biological-state claim",
+    "c_g": "a^T m",
+    "h": "nu^T A nu+2s(V^T A nu)^T b+s^2 tr(V^T A V M)+s^2 tau tr(A)",
+    "h_operator": "A=diag(w)-w w^T, normalized w",
+    "h_lower_bound": "h>=m^T A m",
+    "constant_annihilation": "A1=0; contrasts/gradients a^T1=0; magnitude a^T1=1",
+    "no_dense_native_covariance": true,
+    "tied_span": "alpha[1:]=b yields nu+s[alpha0+Zb]"
+  },
+  "objective": {
+    "loss": "Unchanged equal-patient/section/family/gene/question normalized C/G/H MAE",
+    "normalizations": {
+      "H": "s^2",
+      "C": "s",
+      "G": "s/d_q"
+    },
+    "penalty": "lambda/8 sum_g [alpha^T R_e alpha+tr(Q_e M)+tau]",
+    "field_energy_identity": "alpha^T R alpha+tr(Q M)+tau=E_T,E* ||Y*-nu||^2/(n s^2)",
+    "shrinkage_identity": "tr(Q_e M)=b^T Q_e b+tr(Q_e Omega)",
+    "c16_quartic_identity": "||M||_F^2=||b||^4+2 b^T Omega b+||Omega||_F^2",
+    "convex": true,
+    "unique_covariance_claim": false,
+    "optimum_selection": "Frozen deterministic backend returned solution; no extra optimization or evaluation-based choice",
+    "tuning_lambdas": [
+      0.01,
+      0.1,
+      1
+    ],
+    "tuning": "Four-patient LOPO; shared lambda; equal-C/G/H MAE",
+    "tie_tolerance": 1E-10,
+    "tie_rule": "Larger lambda",
+    "extra_penalty_ratio_grid": false,
+    "epsilon_grid": false
+  },
+  "new_controls": [
+    {
+      "arm": "SPLIT_FIELD_BLEND_NUGGET",
+      "mean_class": "Exact candidate mean class; unrestricted signed affine field blend",
+      "stage1": "Equal-C/G MAE+lambda(alpha^T R_e alpha+b^T Q_e b)",
+      "stage2": "Fixed training-role mean; H MAE+lambda tau, tau>=0",
+      "stages": 2,
+      "scientific_gene_solves": 208
+    },
+    {
+      "arm": "TIED_LEVEL_SHAPE_TRACE",
+      "difference": "Exact candidate with alpha[1:]=b",
+      "stages": 1,
+      "scientific_gene_solves": 104
+    },
+    {
+      "arm": "SPLIT_ENERGY_FROBENIUS",
+      "difference": "Same joint loss/object; penalty alpha^T R_e alpha+b^T Q_e b+tr(Q_e M Q_e M)+tau^2",
+      "stages": 1,
+      "scientific_gene_solves": 104
+    },
+    {
+      "arm": "DIRECT_SPLIT_MAE",
+      "linear_feature_count": 11,
+      "h_feature_count": 17,
+      "linear_features": "[1,a^T nu/a_qg,s(a^T1)L/a_qg,s a^T V/a_qg]",
+      "h_features": "[1,H(nu)/s^2,2V^T A nu/s,c_kl(V^T A V)_kl upper,tr(A)]",
+      "off_diagonal_factor": 2,
+      "loss": "Per-family/gene weighted MAE+lambda||beta||^2; combined L_T+lambda/24 sum_F,g||beta||^2",
+      "scaler": "Fit-only family/gene; constant SD ->scale1 retaining deviations",
+      "negative_h_preserved": true,
+      "stages": 1,
+      "scientific_gene_solves": 104
+    }
+  ],
+  "finite_proposal": {
+    "selected_or_released": false,
+    "new_fitted_arms": 5,
+    "saved_scientific_arms": 14,
+    "all_scored_arms": 19,
+    "genuine_controls": 18,
+    "maximum_scientific_gene_solves": 624,
+    "candidate_solves": 104,
+    "nuisance_fits": 5,
+    "tiny_backend_solves": 1,
+    "literal_categories": 10,
+    "compound_invocations": 1,
+    "retries": 0,
+    "proposed_cpu_seconds": 250,
+    "proposed_wall_seconds": 450,
+    "proposed_peak_bytes": 1073741824,
+    "proposed_output_bytes": 50331648,
+    "numerical_threads": 1,
+    "backend_policy": "Uniform unchanged C16-R4 finite-accuracy checks and settings, new exact objective mapping",
+    "fits_before_evaluation": true,
+    "saved_reference_identity_check": true,
+    "old_refits": 0,
+    "no_alternative_auto_unlock": true
+  },
+  "gate": {
+    "unchanged_type": "Strict lower patient-mean normalized MAE below every genuine control separately in C,G,H",
+    "pass": "DESCRIPTIVE_SIGNAL_ONLY",
+    "family_tie_or_failure": "FAIL_DESCRIPTIVE",
+    "invalid": "STOP_INVALID",
+    "missing_truth": "UNCERTAIN_APPLICABILITY",
+    "computation": "UNCERTAIN_COMPUTATION",
+    "identity_exemptions_for_genuine_controls": false,
+    "c16_rescued": false,
+    "mean_first_not_selected": "An exactly shared-mean covariance-vs-nugget comparison has identical C/G and cannot meet the strict gate",
+    "final_calibration_n": 0,
+    "q": "positive_infinity",
+    "calibrated_claims": 0,
+    "original_N3_or_real_S5_completed": false
+  },
+  "abandonment": [
+    "Any primary family fails or ties a genuine control: close finite estimator before more data/features/grid",
+    "Affine blend matches: no demonstrated structured-object advantage",
+    "Tied trace matches: independent level/shape coefficients unnecessary",
+    "Energy Frobenius matches: trace/quartic explanation unsupported",
+    "Direct split wins: coherence has no demonstrated predictive advantage",
+    "H mean lower bound conflicts with truth: PSD covariance cannot subtract it"
+  ],
+  "performed": {
+    "read_only_recovery": true,
+    "source_implementation": false,
+    "native_array_access": false,
+    "evaluation_function_row_access": false,
+    "numerical_imports": false,
+    "optimizer_calls": 0,
+    "scientific_experiments": 0,
+    "new_data_access": false,
+    "core_edits": false,
+    "git_operations": false,
+    "only_written_paths": [
+      "workstreams/method_innovation/C17_COMMON_FIELD_DESIGN_v001.md",
+      "workstreams/method_innovation/C17_COMMON_FIELD_DESIGN_v001.json"
+    ]
+  }
+}

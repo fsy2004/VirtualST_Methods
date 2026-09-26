@@ -1,0 +1,129 @@
+{
+  "schema": "virtualst.c16_source_review.v1",
+  "created_date": "2026-09-27",
+  "reviewer": "/root/c15_source_review",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "status": "ACCEPT_SOURCE_FOR_ONE_COMPOUND_INVOCATION",
+  "remaining_blockers": [],
+  "root_release_required": true,
+  "source_lock": {
+    "path": "experiments/C16_COMMON_MOMENTS/source_lock.json",
+    "sha256": "a8be99ddb6ba7737cf498c482d9a9f49fd39cf779774e40de52ee183c6f74521",
+    "verified_entries": 33,
+    "matching_entries": 33,
+    "all_live_hashes_match": true
+  },
+  "reviewed_component_sha256": {
+    "coordination/hub/C15_INPUT_INTERFACE_ERRATA_v001.md": "df041ccf1260134ce1aae644be3e08dfd529a4e1723d37bd7f004796fab36aad",
+    "coordination/hub/C15_R2_IMPLEMENTATION_CONTINUATION_v001.md": "a123ef33b60eb5c60a85e607f8eb7d0aa9fd3f875254128a479fa2d8f166369a",
+    "coordination/hub/C15_REAL_EXECUTION_CARD_v001.md": "a6dd1dc7b44635efc72dac4f8fc85ec632a425908efca30dbcc6ee6283c0f804",
+    "coordination/hub/C15_REAL_PRECISION_v001.md": "0077bb98ba3dc4f2d918db41578b45d9acb0f832b98e63d8762ac3ca2ba97da4",
+    "coordination/hub/C16_EXECUTION_CARD_v001.md": "6c654093cdbd5657e1661aef195481d79aae3f92868941b502118033946f052f",
+    "experiments/C15_REAL_NATIVE_R2/execution_config.json": "3f29e9d083878ed8e8c71314ceb4b16769a1f76b189b0a122fd537dd86fb7d12",
+    "experiments/C15_REAL_NATIVE_R2/input_manifest.json": "e2c34238b78aad38b8bdca520ff04ae65899547fc8abd4a82204f2d0aaa638f2",
+    "experiments/C15_REAL_NATIVE_R2/invoke_c15_native.ps1": "e6ea51a3aa04f766ec32abc27fb5618d7b3b57950702f6baae7c0f9f62c99f96",
+    "experiments/C15_REAL_NATIVE_R2/run_c15_native.py": "dcaaaba4aa44ce3b782fc84075c1c4af8b25aba7ab9de784c510ab7521399c8f",
+    "experiments/C15_REAL_NATIVE_R2/run01/descriptive_summary.json": "e9536a7c8fc9dc5e45460698e9153437ea8a50e51d1cb67fde0a67bce1e1f035",
+    "experiments/C15_REAL_NATIVE_R2/run01/function_rows.json": "78baa31fdf9822120a4464d92679b22550f87afd183dd27c9fce331825e1297d",
+    "experiments/C15_REAL_NATIVE_R2/run01/support_ledger.json": "073906300a1db04ac35efac562a3e0ec09dd44383dc8dc50601896f4bdaeea21",
+    "experiments/C15_REAL_NATIVE_R2/source_lock.json": "c76470c87638341ac7c10b53a06cc462884eb068b8a0a4fa98311f6dddb81a52",
+    "experiments/C16_COMMON_MOMENTS/execution_config.json": "2df8653372de9edccef3df4009cf48bda361354f9763dd1e5b73b62fe5479650",
+    "experiments/C16_COMMON_MOMENTS/input_manifest.json": "e2c34238b78aad38b8bdca520ff04ae65899547fc8abd4a82204f2d0aaa638f2",
+    "experiments/C16_COMMON_MOMENTS/invoke_c16.ps1": "199230a914b68ffac81b5a915f2ec5f2ec8fd7ba8d1f665fd83883d2a8f614a7",
+    "experiments/C16_COMMON_MOMENTS/run_c16.py": "ac6727404505dfac95fa514c0c42a6e63cdf0b1712719f27ceff2f0bec869543",
+    "src/c15_nativefield_adapter_r2.py": "61db8690d94d408d60a82533c0a221a0cfee5099018731f84e0d819abf38a019",
+    "src/c15_nativefield_adapter.py": "52d017c3e8ca88f0ccbea7f9326692736c56ea874a2606ba58c38cb38f5e4ad1",
+    "src/c15_nativefield_relation.py": "c91e503a18aee88267b2ff920dfd40efe37c9e75924d5d2ffd9bee2288f7f8dc",
+    "src/c16_common_moments.py": "308a68dd11be9ac85184169f4cd25eed7f40d2edf9ca40e7d378038ad4ad9b71",
+    "src/r0_readout.py": "0b688c76f91d72230dd1d70c2e97323a14cbf0711f6339d05a2e3badbb336712",
+    "src/run_r0_stnet.py": "06da5d7b79ee7a1f7d3fe60d2afafc8f2d12b6df5f317f8a701ba1dbb2c75c16",
+    "tests/test_c15_nativefield_adapter.py": "be0c41107d47c1843481a157ef72e18f323ffb88d880035f940b0bb245e9c147",
+    "tests/test_c15_nativefield_lineage_r2.py": "2c9bb543caf8fa59a4054870e7f4364ec0f96ee091ebec0d2e4ab2a04e628904",
+    "tests/test_c15_nativefield_relation.py": "2c9773b1aa26ddc94d46b9499e909f4ce3a428cc4e62f9d85be6057bc14e4db4",
+    "tests/test_c16_common_moments.py": "9c35bb990b4bab86e927377da241f6c4305092fccbf8d4691498c3432d4dba01",
+    "workstreams/method_innovation/C15_RECONSTRUCTION_v001.md": "943b86db074fe2a6572bc611026203897fe40742a0b791ba4edf5175e4dca8dc",
+    "workstreams/method_innovation/C16_COMMON_OBJECT_DESIGN_v001.json": "4e1b383d8ae619291a32171d0254aeea3cd2bfda6529e9d310efebe3672298b2",
+    "workstreams/method_innovation/C16_COMMON_OBJECT_DESIGN_v001.md": "3ad744c50d38b7554d23062639dceaacb30b52aa4b2d794027a2dd1a23e8e465",
+    "workstreams/validation_design/C15_INPUT_INTERFACE_v001.md": "65519ec6231abea95ef7f523427f1df4b43197b9bcbc832989d448d366b0c95e",
+    "workstreams/validation_design/C16_RUNTIME_v001.json": "c23a05db14b52e558a94590eb4ff23531f3d96422ab1a6583623f006f7cd4ce9",
+    "workstreams/validation_design/C16_RUNTIME_v001.md": "98a7b3767e423c20d73f9904e48bf40b3c0aacf22bcb666faf33bd69b8a1827d"
+  },
+  "static_findings": {
+    "mathematics": "Moment/MAE equations, symmetric factors, role preprocessing and all3newcontrols match accepted design.",
+    "roles": "Four inner3 plus final4;5 independent role nuisance/bandwidth/scaler fits.65 scientific multigene solves, one fixture solve.",
+    "direct_span": "Direct unit-scale constant training columns retain centered deployment variation; native shared zero-column rule retained.",
+    "backend": "Installed CVXPY1.7.5 raw Clarabel interface inspected.Optimal/Solved, raw residual/gap, original objective/epigraph/PSD/tau checks; no projection/fallback/warm-start selection.",
+    "persistence": "Immutable completed role/grid/final artifacts; fit checkpoint binds coefficients/scalers/choices/certificates. Certified backend failures retain raw diagnostics.",
+    "evaluation": "Complete fit checkpoint then durable marker then evaluation RNA and saved C15 rows. X-only eval basis cache.",
+    "references": "Exact identities/availability/counts; truth/scale/cost relative1e-12; readout error1e-8; saved C15 candidate identity normalized difference1e-8; source-bound old losses matched.",
+    "gate": "14 scientific arms,13genuinecontrols; identity excluded; strict best-control improvement separatelyC/G/H. No missing/incomplete pass; ncal0/qInfinity/releases0.",
+    "fixtures": "Exact9named FunctionTestCase entries;9run/no skips and exactly1 tiny backend call required before real.",
+    "controller": "One run01/no retry; root exact-lock release; CPU/controller+child, startup wall, conservative peak sum and outputs checked during and afterexit;256KiBreceipt reserve."
+  },
+  "invocation": {
+    "compound_invocations": 1,
+    "retries": 0,
+    "literal_checks": 9,
+    "tiny_backend_solves": 1,
+    "scientific_multigene_solves": 65,
+    "shared_native_nuisance_fits": 5,
+    "whole_CPU_seconds": 250,
+    "external_wall_seconds": 450,
+    "combined_peak_bytes": 1073741824,
+    "new_output_bytes": 33554432,
+    "numerical_threads": 1,
+    "prior_global_CPU_seconds": 53.602795,
+    "prior_global_wall_seconds": 205.6051445
+  },
+  "validation": {
+    "static_source": "PASS",
+    "live_hashes": "33/33PASS",
+    "numerical_execution": "NOT_YET_EXECUTED_AT_ACCEPTANCE",
+    "reviewer_imports": 0,
+    "reviewer_test_runs": 0,
+    "reviewer_scientific_runs": 0,
+    "reviewer_array_decodes": 0,
+    "reviewer_source_edits": 0,
+    "reviewer_git_operations": 0,
+    "start_marker_exists": false,
+    "fixture_receipt_exists": false,
+    "run_directory_exists": false
+  },
+  "evidence_limits": [
+    "Source acceptance is not efficacy",
+    "Coherent MAE decision surrogate does not identify conditional moments",
+    "Five previously observed evaluation patients are adaptive development",
+    "ncal0/qInfinity/zero calibrated releases",
+    "Original+1AND5percent and full realS5 unestablished",
+    "Near-precision ordering needs limited interpretation"
+  ],
+  "recovery": {
+    "record_location": "Embedded in assigned versioned review JSON",
+    "plan_version": "4.26",
+    "decision": "D088",
+    "anchors": "N3C/G/H; C16 common moment learner; C15 completed negative; one frozen minimal comparison",
+    "files": [
+      {
+        "path": "USER_RESEARCH_PROMPT.md",
+        "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+        "read_scope": "Full current text with bounded recovery reads"
+      },
+      {
+        "path": "PLAN.md",
+        "sha256": "009fbc04aafd571b637656d37e55cd83a44aa9b21d0bb809ac8bfd3386b06027",
+        "read_scope": "Full current text with bounded recovery reads"
+      },
+      {
+        "path": "STATE.md",
+        "sha256": "29d8ccccc4d902d8d3ffb78f4d35421b7a356ec900f1198f060328d8a1901220",
+        "read_scope": "Full current text with bounded recovery reads"
+      },
+      {
+        "path": "DECISIONS.md",
+        "sha256": "08ccf1bbad8b361adfe4a39e83a5d2f94e13fa06302cf58740e592ac168b452b",
+        "read_scope": "D034,D084-D088; historical science not re-audited"
+      }
+    ]
+  },
+  "review_markdown_sha256": "3e30eb4e8fd0ed04e867b418ca7aec5a9b858f4ac085b1f9dc06504e689d0fd9"
+}

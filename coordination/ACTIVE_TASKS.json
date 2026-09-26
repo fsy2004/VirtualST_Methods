@@ -16,12 +16,28 @@
   },
   "active": [
     {
-      "model": "gpt-6-astra",
+      "model": "gpt-6-sol",
+      "scope": "C16-R2 module/test/runner/lock/results only",
+      "agent": "/root/c15_complete",
+      "status": "source_construction_no_invocation",
       "effort": "ultra",
-      "scope": "workstreams/method_innovation/C16_COMMON_OBJECT_DESIGN_v001.md/json and own recovery",
-      "agent": "/root/c16_method",
-      "status": "design_only_no_runs",
       "dispatch_accepted": true
+    },
+    {
+      "model": "gpt-6-astra",
+      "scope": "C16_RESULT_REVIEW_v001 then C16_R2_SOURCE_REVIEW_v001",
+      "agent": "/root/c15_source_review",
+      "status": "result_closeout_and_narrow_source_review",
+      "effort": "ultra",
+      "dispatch_accepted": true
+    },
+    {
+      "status": "source_construction_no_invocation",
+      "dispatch_accepted": true,
+      "agent": "/root/c16_envelope",
+      "model": "gpt-6-sol",
+      "scope": "C16-R2 wrapper/config/manifest and C16_RESOURCE_DIAGNOSIS_v001",
+      "effort": "ultra"
     }
   ],
   "frozen": [
@@ -220,6 +236,14 @@
       "scope": "C15_R2_RESULT_REVIEW_v001",
       "agent": "/root/c15_source_review",
       "status": "complete_frozen_no_more_runs",
+      "dispatch_accepted": true
+    },
+    {
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "scope": "workstreams/method_innovation/C16_COMMON_OBJECT_DESIGN_v001.md/json and own recovery",
+      "agent": "/root/c16_method",
+      "status": "complete_frozen",
       "dispatch_accepted": true
     }
   ],

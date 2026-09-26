@@ -1,0 +1,25 @@
+{
+  "schema": "virtualst.c16_root_release.v1",
+  "status": "RELEASED",
+  "phase": "real",
+  "attempt": "run01",
+  "issued_utc": "2026-09-26T19:32:50.9482310+00:00",
+  "owner": "01a0debe-7566-76b3-98ef-2e96844bb637",
+  "source_lock_sha256": "a8be99ddb6ba7737cf498c482d9a9f49fd39cf779774e40de52ee183c6f74521",
+  "source_review_json_sha256": "5dce4ab93e5d0e1ca3b683de3f62dea9e13e90aa702d30650795178c02925bc8",
+  "source_review_md_sha256": "3e30eb4e8fd0ed04e867b418ca7aec5a9b858f4ac085b1f9dc06504e689d0fd9",
+  "card": "coordination/hub/C16_EXECUTION_CARD_v001.md",
+  "authorization": "D034 D065 D084 D085 D088; one compound nine-literal then real invocation, zero retries",
+  "limits": {
+    "cpu_seconds": 250,
+    "external_wall_seconds": 450,
+    "combined_peak_bytes": 1073741824,
+    "new_output_bytes": 33554432,
+    "numerical_threads": 1
+  },
+  "prior_global_science": {
+    "cpu_seconds": 53.602795,
+    "wall_seconds": 205.6051445
+  },
+  "root_verification": "33/33 source hashes matched; exact independent source acceptance; no previous C16 attempt; source/controls/truth/cost/role/resource boundaries unchanged."
+}

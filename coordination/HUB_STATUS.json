@@ -1,25 +1,25 @@
 {
   "schema": "virtualst.hub_status.v2",
-  "updated_utc": "2026-09-27T02:41:23.9324729+08:00",
+  "updated_utc": "2026-09-26T19:47:05.4911775+00:00",
   "hub_task": "01a0debe-7566-76b3-98ef-2e96844bb637",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "phase": "C15-R2 completed FAIL_DESCRIPTIVE; C16 changed-object design in progress",
-  "plan_version": "4.25",
-  "plan_sha256": "48131c9ca0917ccc9bf4e1341e37ed939d49eb80fecad6f2adbc70713b67e2a8",
+  "phase": "C16-R1 closed computational uncertainty; C16-R2 exact numerical continuation source construction",
+  "plan_version": "4.27",
+  "plan_sha256": "24ed7147ee20ececf17adece32ef6fbb5544ab1b91434a2029da09aa2365dba1",
   "historical_status_snapshot": {
     "git_commit": "3c6f8adec61122e569994939390a27bf9e940b34",
     "path": "coordination/HUB_STATUS.json"
   },
   "authoritative_owners": "coordination/ACTIVE_TASKS.json",
-  "latest_recovery": "manifests/context_recovery_hub_v020.json",
+  "latest_recovery": "manifests/context_recovery_hub_v022.json",
   "innovation_priority": "D061: N3 target optimization effect beyond strong actual methods at matched information/risk/cost; borrowed methods/theory allowed, no component-novelty veto",
   "latest_user_amendment": "coordination/hub/USER_BOLDER_DISCOVERY_20260925.json",
   "last_verified_sync": {
-    "commit": "c23dcc958a8a8a115a5ba63ff5c1917a701c4e1a",
+    "commit": "06e2f661026c759cbe892aea90d88cfc3c274dd2",
     "private": true,
-    "receipt": "coordination/hub/N3_RESUME_AUDIT_20260927_v001.json"
+    "receipt": "coordination/hub/C15_PRIVATE_SYNC_v002.json"
   },
-  "sync_status": "Remote main and local HEAD both verified c23dcc9 on 2026-09-27; untracked C15 work and this administrative handoff are not yet committed/synced.",
+  "sync_status": "C15 result commit06e2f66 pushed and API-verified private; C16 new work not yet committed.",
   "server_needed": false,
   "c9": {
     "status": "complete_frozen_development_gate_failed",
@@ -102,9 +102,11 @@
     "implementation_scope": "complete_frozen"
   },
   "pending_agents_or_runs": [
-    "/root/c16_method: changed-object design only, no run"
+    "/root/c15_complete: C16 core/tests/runner",
+    "/root/c16_envelope: C16 wrapper/config only",
+    "/root/c15_source_review: C16 source review"
   ],
-  "next_action": "Close the tested32-coefficient C15 instance; construct one changed common C/G/H estimator and freeze a minimal fair next comparison before any C16 run.",
+  "next_action": "Finish and freeze C16 source/config/runtime; release sole9-check-then-real screen after acceptance.",
   "c13": {
     "agent": "/root/c13_operational_revision",
     "model": "gpt-6-astra",
@@ -214,5 +216,42 @@
     "result_review": "coordination/hub/C15_R2_RESULT_REVIEW_v001.json"
   },
   "pending_reassignment": [],
-  "latest_user_priority": "D084: prioritize method improvement and a minimal discriminating benefit check; defer full evidence-chain expansion, avoid proof/audit loops, recover original mainline after compaction."
+  "latest_user_priority": "D084: prioritize method improvement and a minimal discriminating benefit check; defer full evidence-chain expansion, avoid proof/audit loops, recover original mainline after compaction.",
+  "c16": {
+    "design": "workstreams/method_innovation/C16_COMMON_OBJECT_DESIGN_v001.md",
+    "wall_cap": 450,
+    "cpu_cap": 250,
+    "science_invocations": 1,
+    "peak_bytes": 1073741824,
+    "root_release": "experiments/C16_COMMON_MOMENTS/release_real_run01.json",
+    "design_sha256": "3ad744c50d38b7554d23062639dceaacb30b52aa4b2d794027a2dd1a23e8e465",
+    "output_bytes": 33554432,
+    "runtime": "workstreams/validation_design/C16_RUNTIME_v001.json",
+    "status": "CLOSED_UNCERTAIN_COMPUTATION_PRE_EVALUATION",
+    "card": "coordination/hub/C16_EXECUTION_CARD_v001.md",
+    "method_review": "coordination/hub/C16_METHOD_REVIEW_v001.json",
+    "method_review_status": "ACCEPT_DESIGN_FOR_ROOT_CARD",
+    "helper_agent": "/root/c16_envelope",
+    "result": "workstreams/validation_design/C16_IMPLEMENTATION_RESULT_v001.json",
+    "scientific_attempted_call_bounds": [
+      1,
+      3
+    ],
+    "complete_grids": 0,
+    "evaluation_opened": false,
+    "actual_tree_cpu_unknown": true,
+    "actual_tree_peak_unknown": true,
+    "root_conservative_cpu_reservation": 320,
+    "outer_wall_seconds": 9.5915475
+  },
+  "c16_r2": {
+    "status": "SOURCE_CONSTRUCTION_NO_INVOCATION",
+    "card": "coordination/hub/C16_R2_NUMERICAL_CONTINUATION_v001.md",
+    "global_prior_reserved_cpu": 373.602795,
+    "global_prior_wall": 215.196692,
+    "gene_solve_cap": 520,
+    "cpu_cap": 250,
+    "wall_cap": 450,
+    "root_release": false
+  }
 }

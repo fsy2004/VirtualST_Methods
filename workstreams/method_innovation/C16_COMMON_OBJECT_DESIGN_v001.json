@@ -1,0 +1,170 @@
+{
+  "schema": "virtualst.c16_common_object_design.v1",
+  "created_date": "2026-09-27",
+  "status": "DESIGN_ONLY_NOT_RELEASED",
+  "owner": "/root/c16_method",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "authority": "Root selects and freezes a separate finite execution card; this design authorizes no invocation.",
+  "stage": "Adaptive within-N3 mechanism reconstruction after C15-R2 FAIL_DESCRIPTIVE",
+  "design_document": "workstreams/method_innovation/C16_COMMON_OBJECT_DESIGN_v001.md",
+  "recovery_receipt": "manifests/context_recovery_c16_method_v001.json",
+  "prior_result": {
+    "path": "experiments/C15_REAL_NATIVE_R2/run01/descriptive_summary.json",
+    "sha256": "e9536a7c8fc9dc5e45460698e9153437ea8a50e51d1cb67fde0a67bce1e1f035",
+    "decision": "FAIL_DESCRIPTIVE",
+    "candidate_normalized_MAE": {"C": 0.4242185410861559, "G": 0.16002744525484264, "H": 0.6838322030105118},
+    "best_genuine": {
+      "C": {"arm": "FULL_NATIVE", "loss": 0.39240549788845613},
+      "G": {"arm": "IMAGE_CONDUCTANCE", "loss": 0.15951182347045773},
+      "H": {"arm": "DIRECT_FUNCTIONAL", "loss": 0.2985582184425259}
+    },
+    "missing_primary_truth": 0,
+    "final_calibration_n": 0
+  },
+  "roles": {
+    "fold": 0,
+    "fit_tune_patients": ["BC24223", "BC24044", "BC23508", "BC23450"],
+    "adaptive_evaluation_patients": ["BC23270", "BC23944", "BC23895", "BC23377", "BC23903"],
+    "gene_count": 8,
+    "section_count": 26,
+    "native_support": "All original retained aligned spots; exact original C15/R0 normalization, genes, scales, masks and physical costs",
+    "primary_questions_per_gene_section": {"C": 7, "G": 2, "H": 4},
+    "outer_inference_unit": "patient",
+    "eval_use_history": "Already observed and used for design; not confirmation"
+  },
+  "nuisance": {
+    "model": "Original FULL_NATIVE 777-feature residual ridge",
+    "lambda": 1.0,
+    "lambda_origin": "Adaptive fixed design choice after C15; not newly tuned",
+    "role_fits": "Four inner-three-patient fits and one final-four-patient fit",
+    "standardization": "Refit original full-native standardizer only on each fitting role",
+    "training_prediction_mode": "In-sample supervised stacked features; shared by all new controls",
+    "prohibited": "No full-four-patient nuisance inside an inner-three-patient fold; no evaluation RNA",
+    "interpretation_limit": "Possible in-sample residual optimism; not out-of-fold conditional-moment estimation"
+  },
+  "basis": {
+    "d": 5,
+    "raw_dimensionless_columns": ["1", "mu_g/s_g", "(P_sp mu_g-mu_g)/s_g", "(P_he mu_g-P_sp mu_g)/s_g", "(nu_T,g-mu_g)/s_g"],
+    "native_standardization": "Per-gene global fitting-role mean and population SD with equal patient/section/native-spot weights; intercept unchanged; SD<=1e-12 becomes zero",
+    "section_centering": false,
+    "graph_and_bandwidth": "Unchanged C15 symmetric union 4NN plus self and fit-role weighted-positive-edge median h0",
+    "retained_native_basis_symbol": "B_g"
+  },
+  "object": {
+    "name": "Query-trained common first/second-moment decision surrogate",
+    "free_parameters_per_gene": 21,
+    "free_parameters_total": 168,
+    "variables": {"b": "R^5", "M": "symmetric 5x5", "tau": "nonnegative scalar"},
+    "constraint": "K=[[1,b'];[b,M]] PSD; tau>=0",
+    "mean": "m=mu+s B b",
+    "second_moment": "S=mu mu'+s mu b' B'+s B b mu'+s^2 B M B'+s^2 tau I",
+    "covariance": "Sigma=s^2[B(M-bb')B'+tau I]",
+    "linear_readout": "a_q' m",
+    "quadratic_readout": "mu' A_q mu+2s(B' A_q mu)'b+s^2 tr(B' A_q B M)+s^2 tau tr(A_q)",
+    "H_operator": "A_q=diag(w_q)-w_q w_q'; tr(A_q)=1-1/n_q for equal spot weights",
+    "tau_units": "Dimensionless; native covariance is s_g^2 tau_g I",
+    "cross_gene_covariance": "Unmodelled; independent gene blocks define one real-valued joint field",
+    "dense_native_matrix_materialization": false,
+    "claims_excluded": ["Identified conditional moments", "Calibrated predictive law", "Nonnegative/count-valid native support", "Latent biological heterogeneity", "Innovation by mathematical naming"]
+  },
+  "fitting": {
+    "loss": "Absolute error divided by original per-query scales",
+    "scales": {"C": "s_g", "G": "s_g/d_q", "H": "s_g^2"},
+    "weights": "Equal patients, equal sections within patient, equal C/G/H families, equal8genes, equal questions within family",
+    "penalty": "(lambda/8) sum_g[||b_g||_2^2+||M_g||_F^2+tau_g^2]",
+    "M_penalty_expansion": "sum_j M_jj^2+2sum_(j<k) M_jk^2",
+    "M_penalty_limit": "Because M>=bb', M regularization also shrinks mean b; not covariance-only prior",
+    "intercept_penalized": true,
+    "fixed_K00_penalized": false,
+    "lambdas": [0.01, 0.1, 1.0],
+    "selection": "One shared lambda across genes;4patientLOPO normalized equal-family MAE",
+    "tie_tolerance": 1e-10,
+    "tie_rule": "Larger lambda",
+    "final_fit_boundary": "Serialize all nuisance/standardizer/bandwidth/coefficients/choices before fresh evaluation-label access"
+  },
+  "solver_proposal": {
+    "canonicalizer": "CVXPY",
+    "solver": "CLARABEL",
+    "dtype": "float64",
+    "version_status": "Not locally installed as reported by parent metadata; freeze exact versions before release",
+    "settings": {"max_iter": 200, "tol_gap_abs": 1e-8, "tol_gap_rel": 1e-8, "tol_feas": 1e-8, "max_threads": 1},
+    "warm_start": false,
+    "fallback": false,
+    "status_acceptance": "Solved/optimal only; reject optimal_inaccurate",
+    "backend_primal_dual_residual_max": 1e-7,
+    "gap_acceptance": "abs(primal-dual)<=1e-7*max(1,abs(primal),abs(dual))",
+    "original_primal_feasibility_max": 1e-7,
+    "PSD_acceptance": "lambda_min(K)>=-1e-7*max(1,||K||_2)",
+    "raw_solution_retained": true,
+    "postfit_PSD_projection_or_H_clipping": false,
+    "implementation_note": "Use solve-via-data raw backend solution if high-level solver stats omit residuals or objective gap"
+  },
+  "new_genuine_controls": [
+    {
+      "arm": "DIRECT_EXPANDED_MAE",
+      "linear_feature_count": 7,
+      "H_feature_count": 23,
+      "linear_features": "[1,F(mu)/scale,s F(B_j)/scale]",
+      "H_features": "[1,H(mu)/s^2,2 B_j'A mu/s,c_jk B_j'A B_k,tr(A)]",
+      "target": "(F(Y)-F(mu))/scale",
+      "penalty": "Each family/gene model: weightedMAE+lambda||beta||^2, all coefficients penalized",
+      "selection": "Shared lambda via equal-family LOPO MAE",
+      "standardization": "Per-family/gene training-only mean/population SD, intercept fixed; SD<=1e-12 uses scale1 and retains centered deployment values, preserving raw feature span; no forced-zero direct-feature mask",
+      "claim": "Flexible genuine query comparator, contains candidate readouts; no coherent-field claim and no H clipping"
+    },
+    {
+      "arm": "COMMON_MEAN_PLUS_NUGGET",
+      "fit": "Same B; first b minimizes equal-C/G MAE+lambda mean-coefficient penalty; then fixed b and nonnegative scalar tau fit H MAE+lambda tau^2",
+      "H_prediction": "H(m)+s^2 tau tr(A)",
+      "selection": "Shared lambda via equal-C/G/H LOPO MAE",
+      "purpose": "Simple variance-completion control and expose C/G harm from joint moment coupling"
+    },
+    {
+      "arm": "MOMENT_NO_CONDUCTANCE",
+      "basis_d": 4,
+      "fit": "Exact candidate with only P_he mu-P_sp mu column removed",
+      "purpose": "Tests conductance addition; still uses image embeddings in FULL_NATIVE and mu"
+    }
+  ],
+  "reused_references": {
+    "count": 10,
+    "source": "All scientific C15-R2 arm outputs, including failed C15_RELATION; identity excluded",
+    "mode": "Immutable saved output/reference reuse only; no old-card rerun/refit",
+    "required_matching": "Source hashes and exact patient/section/gene/question/truth/validity/cost identities"
+  },
+  "literal_check_count": 9,
+  "literal2_backend_fixture": {"solver_calls": 1, "dimension": 2, "objective": "||b||^2+||M-I_2||_F^2+(tau-1)^2 under blockPSD and tau>=0", "known_optimum": "b=0,M=I_2,tau=1,objective0", "optimum_agreement_tolerance": 1e-6, "checks": "Raw residual/gap fields, independent feasibility, Schur identity; rejected diagnostic branches use mocks, no extra solves"},
+  "identity_checks": ["Independent common-object linear/quadratic readout", "Schur covariance identity and solver tolerance acceptance/rejection", "M=bb' and tau=0 limit", "Union/support moment identities", "Scale cancellation", "Quadratic and Frobenius off-diagonal factor2", "Intercept null-H and exact nugget contribution", "Inner-role exclusion, global uncentered-level standardization and direct constant-feature raw-span preservation", "Unchanged truth/cost/availability"],
+  "alternative_not_selected": {
+    "object": "Finite coherent native-field mixture with pushforward medians",
+    "reason": "More direct MAE target but unresolved atom support/transport, nonconvex/order-statistic fitting and insufficient patients; no second candidate/run authorized"
+  },
+  "expected_null": "If Y=mu on all registered queries, b=M=tau=0 has zero objective and cannot strictly beat frozen predictor; scalar-nugget residuals should be absorbed by simple-nugget control",
+  "adverse_cases": ["Incompatible query medians: two-spot fields(0,0),(2,2),(4,0) with probabilities.40,.35,.25 have median field(2,0),H(field)=1 but medianH=0", "Shifted image/support makes native nuisance misleading", "Four-patient regularizer instability", "Joint M penalty harms mean C/G"],
+  "proposed_test": {
+    "invocations": "One compound9literal-check-then-real invocation",
+    "retry_allowance": 0,
+    "new_nuisance_fits": 5,
+    "new_multi_gene_convex_solve_max": 65,
+    "tiny_deterministic_backend_fixture_solves": 1,
+    "solve_counts": {"candidate": 13, "direct": 13, "no_conductance": 13, "mean_plus_nugget": 26},
+    "proposed_caps": {"whole_CPU_seconds": 250, "external_wall_seconds": 450, "peak_GiB": 1, "new_output_MiB": 32, "numerical_threads": 1},
+    "cap_status": "Proposal only; root must allocate within unchanged global ledger and issue exact card",
+    "server_needed": false,
+    "science_rerun_or_expansion": false,
+    "decision_rule": "Strictly lower mean normalized MAE than best genuine control separately in C,G,H => DESCRIPTIVE_SIGNAL_ONLY; otherwise FAIL_DESCRIPTIVE",
+    "invalid_rule": "Source/role/truth/cost contract failure => STOP_INVALID",
+    "missing_rule": "Any missing required primary truth => UNCERTAIN_APPLICABILITY",
+    "incomplete_rule": "Any required arm incomplete, solver acceptance failure or cap => UNCERTAIN_COMPUTATION",
+    "post_outcome_changes": "None; no clipping, family reweighting, threshold relaxation, exclusion, selected retry, extra fold/feature",
+    "calibration": "n=0, q=positive_infinity, zero calibrated releases",
+    "original_gate": "Unchanged +1question AND5percent full-control/risk/applicability and realS5 requirements remain unmet/untestable"
+  },
+  "source_checks": [
+    {"title": "Boyd and Vandenberghe, Convex Optimization, Appendix A.5.5", "url": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf", "use": "Schur-complement PSD identity; live primary text checked"},
+    {"title": "Gneiting, Making and Evaluating Point Forecasts", "url": "https://arxiv.org/pdf/0912.0902", "use": "Absolute-error median target; live primary text checked"},
+    {"title": "Clarabel solver settings", "url": "https://clarabel.org/stable/api_settings/", "use": "Documented solver options; not local capability proof"},
+    {"title": "CVXPY solver documentation", "url": "https://www.cvxpy.org/tutorial/solvers/index.html", "use": "Documented Clarabel SDP support; not local capability proof"}
+  ],
+  "designer_actions": "Read metadata, source text and saved JSON aggregates only; no native arrays, imports, fits, numerical experiments or release"
+}

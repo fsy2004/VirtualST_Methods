@@ -1,0 +1,111 @@
+{
+  "schema": "virtualst.c16_method_review.v1",
+  "created_date": "2026-09-27",
+  "reviewer": "/root/c15_source_review",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "status": "ACCEPT_DESIGN_FOR_ROOT_CARD",
+  "remaining_blockers": [],
+  "scope": "Mathematical correctness, MAE interpretation, nesting and fair minimum falsification; design only",
+  "reviewed_design": [
+    {
+      "path": "workstreams/method_innovation/C16_COMMON_OBJECT_DESIGN_v001.md",
+      "sha256": "3ad744c50d38b7554d23062639dceaacb30b52aa4b2d794027a2dd1a23e8e465"
+    },
+    {
+      "path": "workstreams/method_innovation/C16_COMMON_OBJECT_DESIGN_v001.json",
+      "sha256": "4e1b383d8ae619291a32171d0254aeea3cd2bfda6529e9d310efebe3672298b2"
+    }
+  ],
+  "findings": {
+    "algebra": "Block PSD implies M-bb PSD; stated covariance, affine linear/quadratic readouts, factor2 and nugget units are correct.",
+    "convexity": "Affine MAE readouts plus positive quadratic penalty over PSD/nonnegative constraints are convex with unique coefficients; no true-covariance identification.",
+    "target": "Coherent real-valued moment decision surrogate; MAE Bayes act is median, while true moments yield expected H. The incompatible-median example is valid.",
+    "nesting": "Five FULL_NATIVE nuisance fits: four inner-three and one final-four; role-only bandwidth/native/direct scalers. Shared in-sample stacking is disclosed and predictive only.",
+    "fairness": "Three new genuine controls share legal information and tuning. Ten saved scientific C15 references remain controls. No-conductance is not no-image.",
+    "resolved_direct_span": "Direct-only constant-training features use scale1 and retain centered deployment variation; native B keeps shared zero rule. This preserves raw feature-class containment, not fitted-estimator dominance.",
+    "boundary": "All fitted objects and choices must precede evaluation marker and saved C15 evaluation reference parsing. Previously observed patients remain adaptive development."
+  },
+  "minimum_falsification": {
+    "invocations": 1,
+    "retry_allowance": 0,
+    "literal_checks": 9,
+    "backend_fixture_solves": 1,
+    "scientific_multi_gene_solve_max": 65,
+    "shared_nuisance_fits": 5,
+    "fit_patients": 4,
+    "evaluation_patients": 5,
+    "new_genuine_controls": 3,
+    "saved_genuine_controls": 10,
+    "gate": "Strictly improve mean normalized MAE over best genuine control separately in C,G,H; H-only improvement fails",
+    "decisive_alternatives": "Expanded direct tests common-constraint benefit; mean+nugget tests simple variance completion; no-conductance tests added morphology direction",
+    "extra_tests_requested": 0
+  },
+  "numerical_execution_boundary": {
+    "CPU_seconds": 250,
+    "external_wall_seconds": 450,
+    "peak_GiB": 1,
+    "new_output_MiB": 32,
+    "numerical_threads": 1,
+    "runtime_status": "Exact installed versions, options and source remain root/source-freeze responsibilities",
+    "failure_class": "Invalid or incomplete required solves and resource caps are computational uncertainty",
+    "tiny_ordering_limit": "Solver residual/gap acceptance alone does not establish arbitrary evaluation-order precision"
+  },
+  "evidence_limits": [
+    "No efficacy or innovation established",
+    "No biological or nonnegative-expression law identified",
+    "Only four fit patients and adaptive five-patient evaluation",
+    "M regularization also shrinks mean coefficients",
+    "ncal0, qInfinity, zero calibrated releases",
+    "Original +1 AND5 percent and full real-S5 gate remain unmet/untestable"
+  ],
+  "reference_check": {
+    "url": "https://arxiv.org/pdf/0912.0902",
+    "location": "Section1.3 lines230-232",
+    "claim": "Absolute-error Bayes rule is a median",
+    "other_algebra": "Independently checked directly from design equations; no numerical solver or array used"
+  },
+  "recovery": {
+    "record_location": "Embedded in this owned review JSON per narrow file scope",
+    "anchors": "N3 common-field molecular C/G/H; changed common first/second-moment learner; C15 completed FAIL_DESCRIPTIVE; one finite prospective comparison",
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f",
+        "read_scope": "Full text, truncation repaired by bounded reads"
+      },
+      {
+        "path": "USER_RESEARCH_PROMPT.md",
+        "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+        "read_scope": "Full text, truncation repaired by bounded reads"
+      },
+      {
+        "path": "PLAN.md",
+        "sha256": "48131c9ca0917ccc9bf4e1341e37ed939d49eb80fecad6f2adbc70713b67e2a8",
+        "read_scope": "Full text, truncation repaired by bounded reads"
+      },
+      {
+        "path": "STATE.md",
+        "sha256": "3ea9055ab46bd317cefd25c7ba4cfc12ed24e170b7d81b33da5aa7c5410bdeb7",
+        "read_scope": "Full text, truncation repaired by bounded reads"
+      },
+      {
+        "path": "DECISIONS.md",
+        "sha256": "1f5a9cba8c16d98ffd9e51c2f01c08744ea4e7e20140b668da57dfa79d45ce74",
+        "read_scope": "D034 and D084-D087; other history not re-audited"
+      }
+    ]
+  },
+  "actions": {
+    "imports": 0,
+    "array_reads": 0,
+    "scientific_invocations": 0,
+    "test_executions": 0,
+    "source_edits": 0,
+    "git_operations": 0,
+    "owned_artifacts": [
+      "coordination/hub/C16_METHOD_REVIEW_v001.md",
+      "coordination/hub/C16_METHOD_REVIEW_v001.json"
+    ]
+  },
+  "review_markdown_sha256": "9106c568e263c2537f19f9fe14fcc982fb23d25f01383744c758dd4070e135d2"
+}

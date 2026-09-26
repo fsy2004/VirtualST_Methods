@@ -1,0 +1,180 @@
+{
+  "schema": "virtualst.c16_execution_config.v1",
+  "card": "coordination/hub/C16_EXECUTION_CARD_v001.md",
+  "design_md": "workstreams/method_innovation/C16_COMMON_OBJECT_DESIGN_v001.md",
+  "design_json": "workstreams/method_innovation/C16_COMMON_OBJECT_DESIGN_v001.json",
+  "runtime_receipt": "workstreams/validation_design/C16_RUNTIME_v001.json",
+  "phase": "real",
+  "attempt": "run01",
+  "compound_invocations": 1,
+  "retry_allowance": 0,
+  "fixture_result": {
+    "path": "experiments/C16_COMMON_MOMENTS/fixture_result_run01.json",
+    "schema": "virtualst.c16_fixture_result.v1",
+    "expected_tests": 9,
+    "required_tests_run": 9,
+    "required_failure_count": 0,
+    "required_error_count": 0,
+    "required_skip_count": 0,
+    "tiny_backend_solves": 1
+  },
+  "fit_roles": {
+    "fold": 0,
+    "fit_tune_patients": ["BC24223", "BC24044", "BC23508", "BC23450"],
+    "adaptive_evaluation_patients": ["BC23270", "BC23944", "BC23895", "BC23377", "BC23903"],
+    "section_count": 26,
+    "gene_count": 8,
+    "gene_panel": "original C15-R2 eight genes and scales",
+    "primary_questions_per_gene_section": {"C": 7, "G": 2, "H": 4},
+    "final_calibration_patients": 0,
+    "outer_inference_unit": "patient"
+  },
+  "fitting": {
+    "native_basis_columns": 5,
+    "native_basis_global_fit_standardization": true,
+    "native_constant_column_threshold": 1e-12,
+    "direct_constant_training_feature_scale": 1.0,
+    "direct_constant_training_feature_retains_deployment_deviation": true,
+    "fixed_full_native_nuisance_lambda": 1.0,
+    "nuisance_role_fits": 5,
+    "lambdas": [0.01, 0.1, 1.0],
+    "lambda_selection": "four-fit-patient leave-one-patient-out equal-family normalized MAE",
+    "lambda_tie_tolerance": 1e-10,
+    "lambda_tie_rule": "larger lambda",
+    "new_scientific_multigene_solves_max": 65,
+    "new_scientific_solves_by_arm": {
+      "C16_COMMON_MOMENT": 13,
+      "DIRECT_EXPANDED_MAE": 13,
+      "COMMON_MEAN_PLUS_NUGGET": 26,
+      "MOMENT_NO_CONDUCTANCE": 13
+    },
+    "fit_checkpoint_before_evaluation": true,
+    "evaluation_opened_marker": "experiments/C16_COMMON_MOMENTS/run01/evaluation_opened.json"
+  },
+  "scored_arms": {
+    "candidate": "C16_COMMON_MOMENT",
+    "new_genuine_controls": ["DIRECT_EXPANDED_MAE", "COMMON_MEAN_PLUS_NUGGET", "MOMENT_NO_CONDUCTANCE"],
+    "saved_c15_scientific_references": [
+      "C15_RELATION", "FROZEN_MAIN", "FROZEN_LOCAL", "FROZEN_DIRECTED_SMOOTH",
+      "SYMMETRIC_SPATIAL", "IMAGE_CONDUCTANCE", "AFFINE", "LOCAL_SPATIAL",
+      "FULL_NATIVE", "DIRECT_FUNCTIONAL"
+    ],
+    "total": 14,
+    "genuine_controls": 13,
+    "algebra_identity_scored": false
+  },
+  "saved_reference_artifacts": {
+    "source_lock": {
+      "path": "experiments/C15_REAL_NATIVE_R2/source_lock.json",
+      "sha256": "c76470c87638341ac7c10b53a06cc462884eb068b8a0a4fa98311f6dddb81a52"
+    },
+    "descriptive_summary": {
+      "path": "experiments/C15_REAL_NATIVE_R2/run01/descriptive_summary.json",
+      "sha256": "e9536a7c8fc9dc5e45460698e9153437ea8a50e51d1cb67fde0a67bce1e1f035"
+    },
+    "function_rows": {
+      "path": "experiments/C15_REAL_NATIVE_R2/run01/function_rows.json",
+      "sha256": "78baa31fdf9822120a4464d92679b22550f87afd183dd27c9fce331825e1297d"
+    },
+    "copied_input_manifest_sha256": "e2c34238b78aad38b8bdca520ff04ae65899547fc8abd4a82204f2d0aaa638f2",
+    "mode": "saved references only; no C15 fit or evaluation replay before C16 fit checkpoint"
+  },
+  "runtime_python": "C:/Users/fsy/Desktop/VirtualST_Methods/work/c16-venv/Scripts/python.exe",
+  "runtime_versions": {
+    "python": "3.12.5",
+    "cvxpy": "1.7.5",
+    "clarabel": "0.11.1",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "osqp": "1.1.3",
+    "cffi": "2.0.0",
+    "scs": "3.3.1"
+  },
+  "solver_name": "CLARABEL",
+  "solver_dtype": "float64",
+  "solver_options": {
+    "max_iter": 200,
+    "tol_gap_abs": 1e-8,
+    "tol_gap_rel": 1e-8,
+    "tol_feas": 1e-8,
+    "max_threads": 1
+  },
+  "solver_warm_start": false,
+  "solver_verbose": false,
+  "solver_fallback": false,
+  "backend_default_settings_snapshot": {
+    "package": "clarabel 0.11.1",
+    "provenance": "read-only inspection of installed DefaultSettings; solver_options alone are passed as overrides",
+    "max_iter": 200,
+    "time_limit": "Infinity",
+    "verbose": true,
+    "max_step_fraction": 0.99,
+    "tol_gap_abs": 1e-8,
+    "tol_gap_rel": 1e-8,
+    "tol_feas": 1e-8,
+    "tol_infeas_abs": 1e-8,
+    "tol_infeas_rel": 1e-8,
+    "tol_ktratio": 1e-6,
+    "reduced_tol_gap_abs": 5e-5,
+    "reduced_tol_gap_rel": 5e-5,
+    "reduced_tol_feas": 1e-4,
+    "reduced_tol_infeas_abs": 5e-12,
+    "reduced_tol_infeas_rel": 5e-5,
+    "reduced_tol_ktratio": 1e-4,
+    "equilibrate_enable": true,
+    "equilibrate_max_iter": 10,
+    "equilibrate_min_scaling": 1e-4,
+    "equilibrate_max_scaling": 1e4,
+    "linesearch_backtrack_step": 0.8,
+    "min_switch_step_length": 0.1,
+    "min_terminate_step_length": 1e-4,
+    "max_threads": 0,
+    "direct_kkt_solver": true,
+    "direct_solve_method": "auto",
+    "static_regularization_enable": true,
+    "static_regularization_constant": 1e-8,
+    "static_regularization_proportional": 4.930380657631324e-32,
+    "dynamic_regularization_enable": true,
+    "dynamic_regularization_eps": 1e-13,
+    "dynamic_regularization_delta": 2e-7,
+    "iterative_refinement_enable": true,
+    "iterative_refinement_reltol": 1e-13,
+    "iterative_refinement_abstol": 1e-12,
+    "iterative_refinement_max_iter": 10,
+    "iterative_refinement_stop_ratio": 5,
+    "presolve_enable": true,
+    "input_sparse_dropzeros": false,
+    "chordal_decomposition_enable": true,
+    "chordal_decomposition_merge_method": "clique_graph",
+    "chordal_decomposition_compact": true,
+    "chordal_decomposition_complete_dual": true,
+    "pardiso_iparm": "opaque default 64-entry backend array; Pardiso is not selected",
+    "pardiso_verbose": false
+  },
+  "solver_acceptance": {
+    "cvxpy_status": "optimal",
+    "clarabel_status": "Solved",
+    "raw_primal_dual_residual_max": 1e-7,
+    "relative_objective_gap_max": 1e-7,
+    "original_primal_feasibility_max": 1e-7,
+    "psd_eigenvalue_relative_floor": -1e-7,
+    "post_fit_projection_or_clipping": false
+  },
+  "reference_identity": {
+    "exact_identifiers_counts_flags": true,
+    "truth_scale_cost_relative_tolerance": 1e-12,
+    "numerical_readout_identity_tolerance": 1e-8
+  },
+  "limits": {
+    "whole_cpu_seconds": 250.0,
+    "external_wall_seconds": 450.0,
+    "conservative_combined_peak_working_set_bytes": 1073741824,
+    "new_scientific_output_bytes": 33554432,
+    "receipt_ledger_reserve_bytes": 262144,
+    "numerical_threads": 1,
+    "global_prior_cpu_seconds": 53.602795,
+    "global_prior_wall_seconds": 205.6051445,
+    "global_cpu_ceiling_seconds": 900.0,
+    "global_wall_ceiling_seconds": 1800.0
+  }
+}

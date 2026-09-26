@@ -157,3 +157,12 @@ archive/20260927_c15_r1_source_v001/** -text whitespace=blank-at-eol,blank-at-eo
 archive/20260927_hub_recovery/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 archive/20260927_plan_history/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 archive/20260927_c15_r2_core_before/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# C16 source and solver receipts are frozen by exact hashes.
+src/c16_common_moments.py -text
+tests/test_c16_common_moments.py -text
+experiments/C16_COMMON_MOMENTS/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+src/c16_common_moments_r2.py -text
+tests/test_c16_common_moments_r2.py -text
+experiments/C16_COMMON_MOMENTS_R2/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archive/20260927_c16_r1_core_before/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

@@ -17,34 +17,34 @@
   "active": [
     {
       "model": "gpt-6-sol",
-      "scope": "C17-R4 core/runner/lock/results only",
+      "scope": "C17-R4 implementation/result receipt complete; no further writes",
       "agent": "/root/c15_complete",
-      "status": "R4_source_only_no_invocation",
+      "status": "complete_frozen",
       "effort": "ultra",
       "dispatch_accepted": true
     },
     {
       "model": "gpt-6-astra",
-      "scope": "C17_R4_SOURCE_REVIEW_v001 and assigned result only",
+      "scope": "C17-R4 source/result reviews complete; no further writes",
       "agent": "/root/c15_source_review",
-      "status": "R4_source_only_no_invocation",
+      "status": "complete_frozen",
       "effort": "ultra",
       "dispatch_accepted": true
     },
     {
-      "status": "R4_source_only_no_invocation",
+      "status": "complete_frozen",
       "dispatch_accepted": true,
       "agent": "/root/c16_envelope",
       "model": "gpt-6-sol",
-      "scope": "C17-R4 tests/wrapper/config/manifest only",
+      "scope": "C17-R4 tests/wrapper/config/manifest complete; no further writes",
       "effort": "ultra"
     },
     {
       "agent": "/root/c17_design",
       "model": "gpt-6-astra",
       "effort": "ultra",
-      "scope": "workstreams/method_innovation/C17_COMMON_FIELD_DESIGN_v001.md/json",
-      "status": "complete_frozen_design",
+      "scope": "C17 design and bounded post-result diagnosis complete; no successor released",
+      "status": "complete_frozen",
       "dispatch_accepted": true
     }
   ],

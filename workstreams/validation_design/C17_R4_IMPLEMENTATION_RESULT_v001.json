@@ -1,0 +1,470 @@
+{
+  "schema": "virtualst.c17_r4_implementation_result.v1",
+  "result": "FAIL_DESCRIPTIVE",
+  "execution_status": "COMPLETED",
+  "comparison_scope": "adaptive_real_development_descriptive",
+  "scientific_claim": "No strict improvement over all 18 genuine controls in C, G, or H",
+  "attempt": {
+    "phase": "real",
+    "attempt": "run01",
+    "count": 1,
+    "exit_code": 0,
+    "retry_or_replay": 0,
+    "source_lock_sha256": "07b5f60cd0859d8759b728b2fb0d12af1cb1911fd30eb8f11af08acb75297260",
+    "root_release_sha256": "be4a7ea637db4f9a0f8070b9726b37f0dba9eaa1b17090c0209aec97e20d8bd5",
+    "stop_reason": null
+  },
+  "fixture": {
+    "expected_tests": 10,
+    "tests_run": 10,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "tiny_backend_solves": 1,
+    "success": true
+  },
+  "fitting": {
+    "fit_patients": [
+      "BC24223",
+      "BC24044",
+      "BC23508",
+      "BC23450"
+    ],
+    "selected_lambdas": {
+      "C17_SPLIT_ENERGY": 0.01,
+      "SPLIT_FIELD_BLEND_NUGGET": 0.1,
+      "TIED_LEVEL_SHAPE_TRACE": 0.01,
+      "SPLIT_ENERGY_FROBENIUS": 1.0,
+      "DIRECT_SPLIT_MAE": 1.0
+    },
+    "shared_native_nuisance_fits": 5,
+    "scientific_backend_gene_solves": 520,
+    "backend_accepted": 520,
+    "analytic_nugget_stages": 104,
+    "analytic_accepted": 104,
+    "total_scientific_stages": 624,
+    "backend_status_by_arm": {
+      "C17_SPLIT_ENERGY": {
+        "accepted_calls": 104,
+        "full_status_calls": 103,
+        "approximate_status_calls": 1,
+        "max_primal_residual": 9.624133626805394E-09,
+        "max_dual_residual": 9.9025460909762E-09,
+        "max_residual": 9.9025460909762E-09,
+        "max_scaled_primal_dual_gap": 2.3179878627654915E-08
+      },
+      "SPLIT_FIELD_BLEND_NUGGET": {
+        "accepted_calls": 104,
+        "full_status_calls": 104,
+        "approximate_status_calls": 0,
+        "max_primal_residual": 9.1784449438292E-09,
+        "max_dual_residual": 1.1181991109768131E-09,
+        "max_residual": 9.1784449438292E-09,
+        "max_scaled_primal_dual_gap": 9.920411603303592E-09
+      },
+      "TIED_LEVEL_SHAPE_TRACE": {
+        "accepted_calls": 104,
+        "full_status_calls": 103,
+        "approximate_status_calls": 1,
+        "max_primal_residual": 1.0439763741472914E-08,
+        "max_dual_residual": 9.934171433876962E-09,
+        "max_residual": 1.0439763741472914E-08,
+        "max_scaled_primal_dual_gap": 9.808657219778638E-09
+      },
+      "SPLIT_ENERGY_FROBENIUS": {
+        "accepted_calls": 104,
+        "full_status_calls": 104,
+        "approximate_status_calls": 0,
+        "max_primal_residual": 8.05576856596714E-09,
+        "max_dual_residual": 3.4066188796325775E-09,
+        "max_residual": 8.05576856596714E-09,
+        "max_scaled_primal_dual_gap": 9.205050749416799E-09
+      },
+      "DIRECT_SPLIT_MAE": {
+        "accepted_calls": 104,
+        "full_status_calls": 104,
+        "approximate_status_calls": 0,
+        "max_primal_residual": 9.627651031404663E-09,
+        "max_dual_residual": 7.797911265419748E-10,
+        "max_residual": 9.627651031404663E-09,
+        "max_scaled_primal_dual_gap": 9.040183213127051E-09
+      }
+    },
+    "analytic_nugget_status": {
+      "accepted_stages": 104,
+      "status_label": "closed_form",
+      "max_diagnostics": {
+        "absolute_primal_dual_gap": 5.551115123125783E-17,
+        "max_dual_bound_violation": 0.0,
+        "max_epigraph_violation": 0.0,
+        "complementarity": 1.0426025243577723E-17
+      }
+    },
+    "scalar_nugget_tie_rule": "smallest_nonnegative_minimizer",
+    "scalar_tie_disclosure": "This prospective lower-endpoint tie rule can change predictions when the scalar optimum is an interval."
+  },
+  "evaluation_boundary": {
+    "fit_checkpoint_says_evaluation_truth_opened": false,
+    "immutable_evaluation_opened_marker_present": true,
+    "marker_binds_fit_checkpoint_sha256": "2ad0b786136daab1b8e562e056e56dccbbe58133066e6bd922f54bc9b389942a",
+    "evaluation_patients": [
+      "BC23270",
+      "BC23944",
+      "BC23895",
+      "BC23377",
+      "BC23903"
+    ],
+    "scored_arms": 19,
+    "genuine_controls": 18,
+    "fit_plus_evaluation_rows_new_arms": 13520,
+    "evaluation_rows_all_scored_arms": 27664,
+    "missing_required_primary_questions": [],
+    "reference_contract": {
+      "C15": {
+        "verified_rows": 29744,
+        "verified_question_gene_keys": 2704,
+        "verified_arms": [
+          "C15_RELATION",
+          "FROZEN_MAIN",
+          "FROZEN_LOCAL",
+          "FROZEN_DIRECTED_SMOOTH",
+          "SYMMETRIC_SPATIAL",
+          "IMAGE_CONDUCTANCE",
+          "AFFINE",
+          "LOCAL_SPATIAL",
+          "FULL_NATIVE",
+          "DIRECT_FUNCTIONAL",
+          "CANDIDATE_IDENTITY"
+        ],
+        "maximum_saved_candidate_identity_normalized_difference": 3.604065687124645E-15,
+        "max_absolute_truth_scale_cost_difference": 0.0
+      },
+      "C16_R4": {
+        "verified_rows": 10816,
+        "verified_question_gene_keys": 2704,
+        "verified_arms": [
+          "C16_COMMON_MOMENT",
+          "DIRECT_EXPANDED_MAE",
+          "COMMON_MEAN_PLUS_NUGGET",
+          "MOMENT_NO_CONDUCTANCE"
+        ],
+        "maximum_saved_candidate_identity_normalized_difference": 0.0,
+        "max_absolute_truth_scale_cost_difference": 0.0
+      }
+    }
+  },
+  "family_gate": {
+    "direction": "lower_patient_mean_loss_is_better",
+    "all_19_arm_patient_mean_losses": {
+      "C15_RELATION": {
+        "C": 0.4242185410861559,
+        "G": 0.16002744525484264,
+        "H": 0.6838322030105118
+      },
+      "FROZEN_MAIN": {
+        "C": 0.4167778668757478,
+        "G": 0.1596908001380424,
+        "H": 0.6783425849525313
+      },
+      "FROZEN_LOCAL": {
+        "C": 0.4015760278854602,
+        "G": 0.17044831795103135,
+        "H": 0.6570583494057035
+      },
+      "FROZEN_DIRECTED_SMOOTH": {
+        "C": 0.41784250990978966,
+        "G": 0.159718714288064,
+        "H": 0.7017882492135319
+      },
+      "SYMMETRIC_SPATIAL": {
+        "C": 0.4171029674146462,
+        "G": 0.15989387359238214,
+        "H": 0.7018693342738319
+      },
+      "IMAGE_CONDUCTANCE": {
+        "C": 0.4168700361006238,
+        "G": 0.15951182347045773,
+        "H": 0.6941418884260409
+      },
+      "AFFINE": {
+        "C": 0.42407581124402044,
+        "G": 0.16095212066307568,
+        "H": 0.6776889001087882
+      },
+      "LOCAL_SPATIAL": {
+        "C": 0.424163543186643,
+        "G": 0.16012520314403098,
+        "H": 0.6827351549882951
+      },
+      "FULL_NATIVE": {
+        "C": 0.39240549788845613,
+        "G": 0.16560027694750903,
+        "H": 0.6350786016939746
+      },
+      "DIRECT_FUNCTIONAL": {
+        "C": 0.4170496919425649,
+        "G": 0.17790663796984427,
+        "H": 0.2985582184425259
+      },
+      "C16_COMMON_MOMENT": {
+        "C": 0.4202763276887165,
+        "G": 0.15523365821040142,
+        "H": 0.31317869426155814
+      },
+      "DIRECT_EXPANDED_MAE": {
+        "C": 0.4120694666449859,
+        "G": 0.16130075341786787,
+        "H": 0.32689521894413265
+      },
+      "COMMON_MEAN_PLUS_NUGGET": {
+        "C": 0.4131536105597151,
+        "G": 0.1558696248488199,
+        "H": 0.33646414669391456
+      },
+      "MOMENT_NO_CONDUCTANCE": {
+        "C": 0.42649716502036805,
+        "G": 0.15957172920578508,
+        "H": 0.24346320156517381
+      },
+      "C17_SPLIT_ENERGY": {
+        "C": 0.4385450912624581,
+        "G": 0.178386635583819,
+        "H": 0.25762525086786486
+      },
+      "SPLIT_FIELD_BLEND_NUGGET": {
+        "C": 0.43035045355208734,
+        "G": 0.17183464374787355,
+        "H": 0.2493534480335053
+      },
+      "TIED_LEVEL_SHAPE_TRACE": {
+        "C": 0.4212533963887723,
+        "G": 0.17561258651801392,
+        "H": 0.2578825489277084
+      },
+      "SPLIT_ENERGY_FROBENIUS": {
+        "C": 0.4053810411158093,
+        "G": 0.1677826453643166,
+        "H": 0.2821111815023541
+      },
+      "DIRECT_SPLIT_MAE": {
+        "C": 0.4047001612829864,
+        "G": 0.1730524060381138,
+        "H": 0.317541122396109
+      }
+    },
+    "candidate": "C17_SPLIT_ENERGY",
+    "candidate_family_loss": {
+      "C": 0.4385450912624581,
+      "G": 0.178386635583819,
+      "H": 0.25762525086786486
+    },
+    "strongest_genuine_control_by_family": {
+      "C": {
+        "arm": "FULL_NATIVE",
+        "mean_patient_loss": 0.39240549788845613
+      },
+      "G": {
+        "arm": "C16_COMMON_MOMENT",
+        "mean_patient_loss": 0.15523365821040142
+      },
+      "H": {
+        "arm": "MOMENT_NO_CONDUCTANCE",
+        "mean_patient_loss": 0.24346320156517381
+      }
+    },
+    "candidate_minus_best_control_by_family": {
+      "C": 0.046139593374001975,
+      "G": 0.023152977373417594,
+      "H": 0.014162049302691049
+    },
+    "candidate_patient_loss": {
+      "C": {
+        "BC23270": 0.5693046838622091,
+        "BC23944": 0.33009649824517023,
+        "BC23895": 0.36227870447149196,
+        "BC23377": 0.5594900680112301,
+        "BC23903": 0.3715555017221892
+      },
+      "G": {
+        "BC23270": 0.2799408477025516,
+        "BC23944": 0.14934886723815846,
+        "BC23895": 0.11754248087016965,
+        "BC23377": 0.19768630190287703,
+        "BC23903": 0.14741468020533832
+      },
+      "H": {
+        "BC23270": 0.22060868903324557,
+        "BC23944": 0.18389140780935095,
+        "BC23895": 0.19450276492722848,
+        "BC23377": 0.2539835113404516,
+        "BC23903": 0.43513988122904784
+      }
+    },
+    "candidate_minus_best_control_by_patient": {
+      "C": {
+        "BC23270": 0.051543300821523474,
+        "BC23944": 0.05642133856752474,
+        "BC23895": 0.04959217770818858,
+        "BC23377": 0.06083978157582942,
+        "BC23903": 0.012301368196943885
+      },
+      "G": {
+        "BC23270": 0.04412859014915668,
+        "BC23944": 0.03824094315429004,
+        "BC23895": 0.01221843248785412,
+        "BC23377": 0.03728860751286828,
+        "BC23903": -0.016111686437081163
+      },
+      "H": {
+        "BC23270": 0.0012544178243241166,
+        "BC23944": 0.009741205861851093,
+        "BC23895": 0.015098377508495714,
+        "BC23377": 0.07480122705710526,
+        "BC23903": -0.030084981738320915
+      }
+    },
+    "candidate_patient_wins_out_of_5": {
+      "C": 0,
+      "G": 1,
+      "H": 1
+    },
+    "strict_C_pass": false,
+    "strict_G_pass": false,
+    "strict_H_pass": false,
+    "decision": "FAIL_DESCRIPTIVE",
+    "C_magnitude_contrast": {
+      "candidate": {
+        "magnitude": {
+          "patient_loss": {
+            "BC23270": 0.7782258767970099,
+            "BC23944": 0.43567679801741593,
+            "BC23895": 0.5241834521601956,
+            "BC23377": 0.7695359052393352,
+            "BC23903": 0.4842392820015507
+          },
+          "mean_patient_loss": 0.5983722628431015
+        },
+        "contrast": {
+          "patient_loss": {
+            "BC23270": 0.29074309328247466,
+            "BC23944": 0.18932276521550917,
+            "BC23895": 0.14640570755322058,
+            "BC23377": 0.27942895170709,
+            "BC23903": 0.2213104613497071
+          },
+          "mean_patient_loss": 0.22544219582160033
+        }
+      },
+      "best_magnitude_control": {
+        "arm": "FULL_NATIVE",
+        "mean_patient_loss": 0.5293926879676724
+      },
+      "best_contrast_control": {
+        "arm": "COMMON_MEAN_PLUS_NUGGET",
+        "mean_patient_loss": 0.2008951490560876
+      }
+    }
+  },
+  "calibration": {
+    "n_final": 0,
+    "strict_split_quantile": "positive_infinity",
+    "releases_by_arm": {
+      "C15_RELATION": 0,
+      "FROZEN_MAIN": 0,
+      "FROZEN_LOCAL": 0,
+      "FROZEN_DIRECTED_SMOOTH": 0,
+      "SYMMETRIC_SPATIAL": 0,
+      "IMAGE_CONDUCTANCE": 0,
+      "AFFINE": 0,
+      "LOCAL_SPATIAL": 0,
+      "FULL_NATIVE": 0,
+      "DIRECT_FUNCTIONAL": 0,
+      "C16_COMMON_MOMENT": 0,
+      "DIRECT_EXPANDED_MAE": 0,
+      "COMMON_MEAN_PLUS_NUGGET": 0,
+      "MOMENT_NO_CONDUCTANCE": 0,
+      "C17_SPLIT_ENERGY": 0,
+      "SPLIT_FIELD_BLEND_NUGGET": 0,
+      "TIED_LEVEL_SHAPE_TRACE": 0,
+      "SPLIT_ENERGY_FROBENIUS": 0,
+      "DIRECT_SPLIT_MAE": 0
+    },
+    "useful_effect_claims": 0
+  },
+  "original_N3_gate": "untestable_in_this_adaptive_packet",
+  "resources": {
+    "controller_cpu_seconds": 1.90625,
+    "child_cpu_seconds": 9.203125,
+    "whole_cpu_seconds": 11.109375,
+    "wrapper_startup_inclusive_wall_seconds": 54.0716256,
+    "root_outer_observation_wall_upper_bound_seconds": 269.806,
+    "root_outer_bound_is_actual_runtime": false,
+    "conservative_combined_peak_working_set_upper_bytes": 398598144,
+    "new_output_bytes_before_final_receipts": 25890249,
+    "wrapper_global_cpu_seconds": 418.259045,
+    "wrapper_global_wall_seconds": 453.6988022,
+    "root_conservative_global_wall_seconds": 669.4331766,
+    "cpu_ceiling_seconds": 250,
+    "wall_ceiling_seconds": 450,
+    "peak_ceiling_bytes": 1073741824,
+    "output_ceiling_bytes": 50331648,
+    "numerical_threads": 1
+  },
+  "limitations": [
+    "Five adaptive development evaluation patients; no independent confirmation.",
+    "The smallest nonnegative scalar minimizer tie is newly explicit and can change predictions for an optimal interval.",
+    "Two of 520 accepted backend science calls used approximate-status matched-pair policy and passed the unchanged numerical gates; finite diagnostics are not exact global-optimality proof.",
+    "No final calibration patients; strict-split quantile is positive infinity and no calibrated useful-effect claims were released.",
+    "The original N3 gate is untestable in this adaptive packet; the original real-data S5 target remains unmet."
+  ],
+  "evidence_sha256": {
+    "source_lock": {
+      "path": "experiments/C17_SPLIT_ENERGY_R4/source_lock.json",
+      "sha256": "07b5f60cd0859d8759b728b2fb0d12af1cb1911fd30eb8f11af08acb75297260"
+    },
+    "root_release": {
+      "path": "experiments/C17_SPLIT_ENERGY_R4/release_real_run01.json",
+      "sha256": "be4a7ea637db4f9a0f8070b9726b37f0dba9eaa1b17090c0209aec97e20d8bd5"
+    },
+    "attempt": {
+      "path": "experiments/C17_SPLIT_ENERGY_R4/attempt_001.json",
+      "sha256": "af7f649224f39ee56f35a604c9474bde5d99c70c9c5f9b519a27bd0c1aaa0e6e"
+    },
+    "resource_ledger": {
+      "path": "experiments/C17_SPLIT_ENERGY_R4/execution_ledger.json",
+      "sha256": "44971f7861752069990a53778fcc1ab793590f8952d40e502a3320647cc9529e"
+    },
+    "fixture": {
+      "path": "experiments/C17_SPLIT_ENERGY_R4/fixture_result_run01.json",
+      "sha256": "9bb12269fe0cab2fa945a865f45f5dd5f2f51977b4d1f73fbd1e52ba1e4a53c3"
+    },
+    "solve_journal": {
+      "path": "experiments/C17_SPLIT_ENERGY_R4/run01/solve_journal.jsonl",
+      "sha256": "205e7dc37581d2e10fe6db85c4a28b48d2795365fc519f5bd08ce17036c843d8"
+    },
+    "fit_checkpoint": {
+      "path": "experiments/C17_SPLIT_ENERGY_R4/run01/fit_checkpoint.json",
+      "sha256": "2ad0b786136daab1b8e562e056e56dccbbe58133066e6bd922f54bc9b389942a"
+    },
+    "evaluation_opened": {
+      "path": "experiments/C17_SPLIT_ENERGY_R4/run01/evaluation_opened.json",
+      "sha256": "af61d2d5b5f1ac1811a015587793c4044c305dd89334cef8c5287493eaf7bb6d"
+    },
+    "descriptive_summary": {
+      "path": "experiments/C17_SPLIT_ENERGY_R4/run01/descriptive_summary.json",
+      "sha256": "005f5275e53c947f44f031c5de476501ab91d977abc8739ef5e9ed94e25fab67"
+    },
+    "new_arm_function_rows": {
+      "path": "experiments/C17_SPLIT_ENERGY_R4/run01/new_arm_function_rows.json",
+      "sha256": "d8b774162e5dbcaf958dd50af39e5d57ecb409925195a4e58b91832c2d0cb403"
+    },
+    "input_io_ledger": {
+      "path": "experiments/C17_SPLIT_ENERGY_R4/run01/input_io_ledger.json",
+      "sha256": "cabb58799e6e09c84dcba34e900ba99a7f8cf46c34ce4cc5f0aa2ad659e0fb41"
+    },
+    "pre_fit_binding": {
+      "path": "experiments/C17_SPLIT_ENERGY_R4/run01/pre_fit_binding.json",
+      "sha256": "1a6967fab34c6328c6c8f7d2db0e901d1e614b9df079a3463f18fa211078fcb9"
+    }
+  }
+}

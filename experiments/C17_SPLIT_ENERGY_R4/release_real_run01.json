@@ -1,0 +1,31 @@
+{
+  "schema": "virtualst.c17_r4_root_release.v1",
+  "status": "RELEASED",
+  "phase": "real",
+  "attempt": "run01",
+  "issued_utc": "2026-09-26T23:28:18.561043+00:00",
+  "owner": "01a0debe-7566-76b3-98ef-2e96844bb637",
+  "source_lock_sha256": "07b5f60cd0859d8759b728b2fb0d12af1cb1911fd30eb8f11af08acb75297260",
+  "source_review_json_sha256": "78137e42c67e5d16ba9678e6a12dcae4767b9e781bb9138ecad8ed7f3ad881bc",
+  "source_review_md_sha256": "b6a9b74ac26d5a7dd61b68e191a2b8800dff2966145415367ca2b4611aefc212",
+  "card": "coordination/hub/C17_R4_SCALAR_CLOSURE_CARD_v001.md",
+  "authorization": "D034 D065 D084 D085 D097; uniform scalar formulation with declared smallest nonnegative minimizer tie; one compound invocation, zero retries",
+  "limits": {
+    "external_wall_seconds": 450,
+    "numerical_threads": 1,
+    "literal_tests": 10,
+    "tiny_backend_fixture_solves": 1,
+    "combined_peak_bytes": 1073741824,
+    "cpu_seconds": 250,
+    "scientific_backend_solves": 520,
+    "closed_form_nugget_stages": 104,
+    "total_scientific_stages": 624,
+    "new_output_bytes": 50331648
+  },
+  "global_prior": {
+    "reserved_cpu_seconds": 407.14967,
+    "wall_seconds": 399.6271766,
+    "r1_cpu_reservation_not_measurement": 320
+  },
+  "root_verification": "135 exact live hashes and118R3 ancestry match. Weighted-median/dual, originalrow/canonical/epigraph/PSD checks and honest520+104 stage accounting reviewed. Separate final source acceptance and exact tests verified. Earlier attempts closed; no partial reuse, threshold relaxation or new efficacy-guided choices. No R4 attempt exists."
+}

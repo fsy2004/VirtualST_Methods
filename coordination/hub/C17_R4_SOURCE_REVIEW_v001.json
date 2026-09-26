@@ -1,0 +1,94 @@
+{
+  "schema": "virtualst.c17_r4_source_review.v1",
+  "date": "2026-09-27",
+  "reviewer": "/root/c15_source_review",
+  "disposition": "ACCEPT_SOURCE_FOR_ROOT_RELEASE",
+  "review_md_sha256": "b6a9b74ac26d5a7dd61b68e191a2b8800dff2966145415367ca2b4611aefc212",
+  "source_lock": {
+    "path": "experiments/C17_SPLIT_ENERGY_R4/source_lock.json",
+    "sha256": "07b5f60cd0859d8759b728b2fb0d12af1cb1911fd30eb8f11af08acb75297260",
+    "members_verified": 135,
+    "member_mismatches": [],
+    "unchanged_inherited_r3_members": 118,
+    "inherited_mismatches": [],
+    "prior_source_lock_file_bound": "5df11726fda1147d9a3fed7fcf8db7868cd438508137c758102b36e6acbf529d",
+    "runner_required_unique": 97,
+    "wrapper_required_unique": 83,
+    "required_missing": []
+  },
+  "active_sha256": {
+    "src/c17_split_energy_r4.py": "091a379baf13b88ed923c699cb0f8e14dd7285a7efbf9cf3db9df2dbdcb8d132",
+    "tests/test_c17_split_energy_r4.py": "7927723c12ec761bd6bad647175306236b2025cfd02f66647f079059f4317970",
+    "experiments/C17_SPLIT_ENERGY_R4/run_c17.py": "98def84a7e8e74de1091472acb63a675100712df9efdac463c20f705c1ade4bb",
+    "experiments/C17_SPLIT_ENERGY_R4/invoke_c17.ps1": "ea9c0bdd4edb2cac2e911ab8363f47d21fefe4cefd0b5be11b6f83eb9cb56716",
+    "experiments/C17_SPLIT_ENERGY_R4/execution_config.json": "86e5cfa01dbb6e40004e491a2aec18fce883d61a636ec3c412afcbd657a37eeb",
+    "experiments/C17_SPLIT_ENERGY_R4/input_manifest.json": "e2c34238b78aad38b8bdca520ff04ae65899547fc8abd4a82204f2d0aaa638f2",
+    "coordination/hub/C17_R4_SCALAR_CLOSURE_CARD_v001.md": "3449633ebc33f9028ed8e280659f94606a38fc231d857832774a06c28cc3b34d"
+  },
+  "changed_source_findings": {
+    "weighted_median_and_original_lp_dual": "accepted",
+    "zero_height_constants_negative_targets_zero_weights": "retained",
+    "tie_rule": "smallest_nonnegative_minimizer; newly explicit and potentially prediction-changing",
+    "canonicalization": "production affine LP, implicit zero P, actual variable mapping and OFFSET; no backend call or solved Problem.value",
+    "resolved_before_freeze": [
+      "Restore independent original-row residual, weighted loss, penalty and epigraph reconstruction outside the shared reduced target.",
+      "Add a deliberately nonoptimal tau with recomputed valid epigraph to exercise primal optimality rejection."
+    ],
+    "original_checks": "original scalar/canonical/expression objectives, absolute epigraph, PSD and failure diagnostics retained",
+    "analytic_acceptance": "after validation, PSD and durable gene certificate; separate typed journal",
+    "checkpoint_boundary": "complete fit checkpoint before evaluation RNA and both saved reference-row decodes",
+    "active_r4_module_test_and_config_routes": true,
+    "remaining_blockers": []
+  },
+  "static_verification": {
+    "ast_parse_files": [
+      "src/c17_split_energy_r4.py",
+      "tests/test_c17_split_energy_r4.py",
+      "experiments/C17_SPLIT_ENERGY_R4/run_c17.py"
+    ],
+    "ast_parse_passed": true,
+    "test_function_count": 10,
+    "runner_test_names_exact_match": true,
+    "test_source_solve_certified_calls": 1,
+    "scientific_modules_imported_by_reviewer": false,
+    "fixtures_or_solver_calls_by_reviewer": 0,
+    "native_or_evaluation_arrays_read_by_reviewer": false,
+    "r4_attempt_release_or_result_present_at_inspection": false
+  },
+  "prospective_counts_and_caps": {
+    "scientific_backend_stages": 520,
+    "analytic_nugget_stages": 104,
+    "total_scientific_stages": 624,
+    "nuisance_role_fits": 5,
+    "fixture_categories": 10,
+    "tiny_backend_fixture": 1,
+    "arms": 19,
+    "genuine_controls": 18,
+    "invocations": 1,
+    "retries": 0,
+    "cpu_seconds": 250,
+    "wall_seconds": 450,
+    "memory_bytes": 1073741824,
+    "output_bytes": 50331648,
+    "threads": 1,
+    "prior_global_reserved_cpu_seconds": 407.14967,
+    "prior_global_conservative_wall_seconds": 399.6271766
+  },
+  "recovery": {
+    "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+    "git_head_observed": "99713f9ec97939491bc2dbc07f2354e686108538",
+    "full_read": ["AGENTS.md", "USER_RESEARCH_PROMPT.md", "PLAN.md", "STATE.md", "coordination/hub/C17_R4_SCALAR_CLOSURE_CARD_v001.md"],
+    "decision_sections_read": ["D034", "D097"],
+    "plan_version": "4.35",
+    "truncated_plan_output_repaired_by_complete_bounded_reread": true,
+    "sha256": {
+      "AGENTS.md": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f",
+      "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "PLAN.md": "89184a9a60cb941b17f4afc7e19c7be85ccb77f7b49b289b71b57c0ea9702d8a",
+      "STATE.md": "b285d87f66312ef16aa8f18fd335da3a596fee802a8b7f58bfdac33b7a892683",
+      "DECISIONS.md": "14dc04db49a98fd4807f75d79b956afc73331a9873737c62c63a894ed712d0cd"
+    },
+    "reconciliation": "R3 closed uncertain before evaluation; R4 is source-only under D097, with a prospectively disclosed scalar tie rule. Earlier reviews and scientific choices remain frozen. Root owns core/Git/release; this reviewer writes only the assigned R4 review pair."
+  },
+  "limits": "Source acceptance does not establish numerical execution, efficacy, calibration or original N3/real S5 completion. A separate root release is required. No automatic further numerical continuation."
+}

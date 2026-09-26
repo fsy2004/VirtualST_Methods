@@ -1,0 +1,26 @@
+{
+  "schema": "virtualst.context_recovery.v1",
+  "recorded_utc": "2026-09-26T23:35:39.951909+00:00",
+  "repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "owner": "01a0debe-7566-76b3-98ef-2e96844bb637",
+  "full_read": [
+    "USER_RESEARCH_PROMPT.md",
+    "PLAN.md"
+  ],
+  "git_head": "99713f9ec97939491bc2dbc07f2354e686108538",
+  "note": "After compaction, first polled already released R4 job (exit0); then fully reread mandate and PLAN4.35 in bounded segments, repaired truncation, STATE/D034/D093-D097/card/source acceptance/config and relevant scalar/checkpoint/decision code. Actual R4 complete FAIL_DESCRIPTIVE in all families; old source-only state is stale. Root observed completion at conservative269.806s including compaction delay; actual wrapper54.0716256s. No rerun. Result receipts/review assigned disjoint paths; core/Git root-only. No immediate numerical continuation. Private main99713f9 verified in existing syncv002.",
+  "hashes": {
+    "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "PLAN.md": "89184a9a60cb941b17f4afc7e19c7be85ccb77f7b49b289b71b57c0ea9702d8a",
+    "STATE.md": "b285d87f66312ef16aa8f18fd335da3a596fee802a8b7f58bfdac33b7a892683",
+    "DECISIONS.md": "14dc04db49a98fd4807f75d79b956afc73331a9873737c62c63a894ed712d0cd",
+    "coordination/hub/C17_R4_SCALAR_CLOSURE_CARD_v001.md": "3449633ebc33f9028ed8e280659f94606a38fc231d857832774a06c28cc3b34d",
+    "src/c17_split_energy_r4.py": "091a379baf13b88ed923c699cb0f8e14dd7285a7efbf9cf3db9df2dbdcb8d132",
+    "experiments/C17_SPLIT_ENERGY_R4/run_c17.py": "98def84a7e8e74de1091472acb63a675100712df9efdac463c20f705c1ade4bb",
+    "experiments/C17_SPLIT_ENERGY_R4/execution_config.json": "86e5cfa01dbb6e40004e491a2aec18fce883d61a636ec3c412afcbd657a37eeb",
+    "experiments/C17_SPLIT_ENERGY_R4/source_lock.json": "07b5f60cd0859d8759b728b2fb0d12af1cb1911fd30eb8f11af08acb75297260",
+    "experiments/C17_SPLIT_ENERGY_R4/attempt_001.json": "af7f649224f39ee56f35a604c9474bde5d99c70c9c5f9b519a27bd0c1aaa0e6e",
+    "experiments/C17_SPLIT_ENERGY_R4/run01/descriptive_summary.json": "005f5275e53c947f44f031c5de476501ab91d977abc8739ef5e9ed94e25fab67",
+    "coordination/hub/C17_R4_SOURCE_REVIEW_v001.md": "b6a9b74ac26d5a7dd61b68e191a2b8800dff2966145415367ca2b4611aefc212"
+  }
+}

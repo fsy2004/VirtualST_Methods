@@ -111,3 +111,12 @@ Thumbs.db
 /experiments/C17_SPLIT_ENERGY/run*/fit_checkpoint.json
 /experiments/C17_SPLIT_ENERGY/run*/new_arm_function_rows.json
 /experiments/C17_SPLIT_ENERGY/run*/failed_solver_certificate.json
+
+# C17-R2 retains fitted objects and raw solver vectors locally.
+/experiments/C17_SPLIT_ENERGY_R2/run*/gene_fits/
+/experiments/C17_SPLIT_ENERGY_R2/run*/*_role.json
+/experiments/C17_SPLIT_ENERGY_R2/run*/*_grid.json
+/experiments/C17_SPLIT_ENERGY_R2/run*/final_*.json
+/experiments/C17_SPLIT_ENERGY_R2/run*/fit_checkpoint.json
+/experiments/C17_SPLIT_ENERGY_R2/run*/new_arm_function_rows.json
+/experiments/C17_SPLIT_ENERGY_R2/run*/failed_solver_certificate.json

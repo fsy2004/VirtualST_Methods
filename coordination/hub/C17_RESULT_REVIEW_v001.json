@@ -1,0 +1,223 @@
+{
+  "schema": "virtualst.c17_result_review.v1",
+  "date": "2026-09-27",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "reviewer": "/root/c15_source_review",
+  "disposition": "ACCEPT_CLOSED_INVALID_IMPLEMENTATION_PRE_EVALUATION",
+  "experiment_status": "CLOSED_INVALID_IMPLEMENTATION_PRE_EVALUATION",
+  "scientific_comparison": "NOT_EVALUATED",
+  "markdown": {
+    "path": "coordination/hub/C17_RESULT_REVIEW_v001.md",
+    "sha256": "b0a059788860faf1658a3c68fdd65e10068d5c22f1d616b952188d23c4ffaaf5"
+  },
+  "evidence": [
+    {
+      "path": "experiments/C17_SPLIT_ENERGY/source_lock.json",
+      "sha256": "d483628828f7a2523c9e781e61df0736c5d643ce95c8fc9c2a21184a8142c319"
+    },
+    {
+      "path": "experiments/C17_SPLIT_ENERGY/release_real_run01.json",
+      "sha256": "900201cdde129433ea695effc76cf828883819c5986065805657a25532fc0aa0"
+    },
+    {
+      "path": "experiments/C17_SPLIT_ENERGY/attempt_001.json",
+      "sha256": "a4a7d80bc1b962bab8ba77aecc6bb884dea6097239cd49d39ba9a5b670514521"
+    },
+    {
+      "path": "experiments/C17_SPLIT_ENERGY/execution_ledger.json",
+      "sha256": "823c7b1a339e1165a95232d4f1f949cc7660e5f7512ddfd17f8e1760c38e2002"
+    },
+    {
+      "path": "experiments/C17_SPLIT_ENERGY/interpreter_identity_run01.json",
+      "sha256": "a837ba308daccec94fdf306b36339e563157d2df560f9a6ab0fbfc9595b560d5"
+    },
+    {
+      "path": "experiments/C17_SPLIT_ENERGY/interpreter_grant_run01.json",
+      "sha256": "935f856a95d75a3f99deded458c92848159c086b7861a3182cbd168960d6d326"
+    },
+    {
+      "path": "experiments/C17_SPLIT_ENERGY/fixture_result_run01.json",
+      "sha256": "6b50af50f1e26d30130c02459ebdfa7b43a737f7b8fb4855a78172a490888147"
+    },
+    {
+      "path": "experiments/C17_SPLIT_ENERGY/run01/fixture_tiny_certificate.json",
+      "sha256": "9154cd92b4092ea55d63fa2f877f28511ea1414ad3a6dd0c32c2c18020e4d917"
+    },
+    {
+      "path": "experiments/C17_SPLIT_ENERGY/run01/solve_journal.jsonl",
+      "sha256": "3358beaea81cdbcdfc17983c2ed7af7983920bce456b641a4577fee36d132af5"
+    },
+    {
+      "path": "experiments/C17_SPLIT_ENERGY/run01/pre_fit_binding.json",
+      "sha256": "4cde7d7dd328da23f6aa5751e37264ed4178587a33c085f8978bd45168cbc330"
+    },
+    {
+      "path": "experiments/C17_SPLIT_ENERGY/run01/inner_01_role.json",
+      "sha256": "06da8d299bab8050ab5efec525c05af0946f70d0da261882af9144594ac0101b"
+    },
+    {
+      "path": "experiments/C17_SPLIT_ENERGY/run01/inner_01_C17_SPLIT_ENERGY_grid.json",
+      "sha256": "85fbcdaece845be62cd57a3f18b4197c98b7e45de073061d678d63180aa867f7"
+    },
+    {
+      "path": "experiments/C17_SPLIT_ENERGY/run01/gene_fits/inner_01_SPLIT_FIELD_BLEND_NUGGET_lambda0p01_g00_mean.json",
+      "sha256": "6e6586d0242987c5690fff493c1228817e54405599fc23da985b7d7e0634d68f"
+    },
+    {
+      "path": "experiments/C17_SPLIT_ENERGY/attempt_001.stderr.txt",
+      "sha256": "1805e41b377486f67363c75d7de2382352d8edbbbfb91a2690c0fd317dfba96b"
+    }
+  ],
+  "implementation_result": {
+    "markdown_path": "workstreams/validation_design/C17_IMPLEMENTATION_RESULT_v001.md",
+    "markdown_sha256": "55fe9a4f7a162e045d7ce73c6464aa87443704c23ed1e3b21d427b4d98540242",
+    "json_path": "workstreams/validation_design/C17_IMPLEMENTATION_RESULT_v001.json",
+    "json_sha256": "ae221f4ac9f1904f05f767f5491812245a2414065520082704a6fcf6fade9146"
+  },
+  "integrity": {
+    "checked_top_receipt_links": 9,
+    "checked_candidate_gene_references": 24,
+    "checked_role_link": 1,
+    "hash_mismatches": [],
+    "source_release_review_chain_matches": true,
+    "ledger_embedded_attempt_matches": true,
+    "fixtures": {
+      "tests_run": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "tiny_backend_calls": 1
+    },
+    "journal": {
+      "before": 26,
+      "backend_accepted": 26,
+      "accepted": 26,
+      "rejected": 0,
+      "unique_indices": 26,
+      "fixture_calls": 1,
+      "scientific_calls": 25
+    },
+    "accepted_science_by_arm": {
+      "C17_SPLIT_ENERGY": 24,
+      "SPLIT_FIELD_BLEND_NUGGET": 1
+    },
+    "accepted_science_status": {
+      "full": 22,
+      "approximate": 3
+    },
+    "persisted_scientific_gene_files": 25,
+    "max_accepted_primal_residual": 3.5612893864746357e-8,
+    "max_accepted_dual_residual": 3.728587868542244e-9,
+    "max_accepted_scaled_gap": 2.0758587848668242e-8,
+    "checked_saved_original_objective_scalars": 25,
+    "all_checked_original_scalars_within_threshold": true,
+    "checked_science_original_scale": 8,
+    "nuisance_roles_completed": 1,
+    "held_patient": "BC24223",
+    "fit_and_nuisance_patients": [
+      "BC23450",
+      "BC23508",
+      "BC24044"
+    ],
+    "candidate_complete_inner_grids": 1,
+    "candidate_grid_lambda_values": [
+      0.01,
+      0.1,
+      1
+    ],
+    "completed_full_inner_roles": 0,
+    "selected_lambda_exists": false,
+    "fit_checkpoint_exists": false,
+    "evaluation_marker_exists": false,
+    "descriptive_summary_exists": false,
+    "failed_solver_certificate_exists": false,
+    "evaluation_truth_opened": false,
+    "saved_reference_rows_decoded": false
+  },
+  "stop": {
+    "category": "Implementation defect in canonical objective extraction before backend entry.",
+    "actual_error": "STOP_INVALID_OBJECTIVE_MAPPING: quadratic P absent",
+    "source_function": "src/c16_common_moments_r4.py:_canonical_objective_data",
+    "caller": "src/c17_split_energy.py:solve_certified",
+    "missing_P_stage_has_affine_epigraph_objective": true,
+    "last_accepted_index": 26,
+    "inferred_next_context": {
+      "role": "inner_01",
+      "arm": "SPLIT_FIELD_BLEND_NUGGET",
+      "lambda": 0.01,
+      "gene_index": 0,
+      "gene_id": "ENSG00000255823",
+      "stage": "nugget"
+    },
+    "next_context_is_inferred_from_frozen_source_and_last_record": true,
+    "next_backend_invoked": false,
+    "next_before_event_written": false,
+    "next_backend_status": null,
+    "preparation_exception_outside_structured_backend_error_capture": true,
+    "missed_test_coverage": "Canonical fixed-point fixture covered joint quadratic builders; blend fixture inspected expression values without the LP extractor.",
+    "source_acceptance_and_attempt_bytes_preserved": true
+  },
+  "LP_evidence": {
+    "path": "work/c16-venv/Lib/site-packages/cvxpy/reductions/solvers/conic_solvers/clarabel_conif.py",
+    "sha256": "32ef8366147eb7565364b9a50e76624f66d78dc610e569486fa7d7d7df1d3388",
+    "lines": "306-310",
+    "behavior": "Pinned CVXPY interface supplies sp.csc_array((nvars,nvars)) when canonical P is absent."
+  },
+  "prospective_advice": {
+    "semantics_preserving_for_confirmed_affine_LP": true,
+    "representation": "0.5*x'0*x+c'x+OFFSET with original c, OFFSET and constraints",
+    "guard": "Do not silently treat an unexpected absent quadratic term as zero; restrict to the declared affine nugget LP.",
+    "necessary_regression": "Actual production nugget builder through corrected canonical extractor, zero solver calls.",
+    "failure_evidence": "Durable preparation context/error before backend entry.",
+    "changes_model": false,
+    "changes_lambdas": false,
+    "changes_numerical_tolerances": false,
+    "changes_controls_or_gate": false,
+    "authorizes_new_run": false,
+    "retroaccepts_old_run": false
+  },
+  "resources": {
+    "attempts": 1,
+    "exit_code": 1,
+    "stop_reason": null,
+    "wrapper_error": null,
+    "actual_interpreter_pid": 23844,
+    "pid_identity_grant_match": true,
+    "controller_CPU_seconds": 1.078125,
+    "child_CPU_seconds": 1.78125,
+    "whole_CPU_seconds": 2.859375,
+    "component_CPU_sum_matches": true,
+    "wrapper_wall_seconds": 11.2581829,
+    "conservative_combined_peak_bytes": 373477376,
+    "output_bytes_before_receipt": 928693,
+    "final_owned_output_bytes": 934517,
+    "cap_hit": false,
+    "root_outer_observation_upper_bound_seconds": 24.9,
+    "outer_bound_is_exact_runtime": false,
+    "global_reserved_CPU_seconds": 393.36842,
+    "global_conservative_wall_seconds": 324.0131766,
+    "wrapper_global_wall_seconds": 310.3713595,
+    "inherited_R1_CPU_reservation_seconds": 320
+  },
+  "scientific_interpretation": "No C17 efficacy or failure of the scientific mechanism can be inferred. The intended 19-arm comparison did not occur.",
+  "reviewer_scope": {
+    "saved_metadata_hashes_and_scalar_arithmetic_only": true,
+    "source_excerpts_read": true,
+    "scientific_imports": 0,
+    "tests": 0,
+    "solver_calls": 0,
+    "native_or_evaluation_array_reads": 0,
+    "replays": 0,
+    "source_or_prior_record_edits": 0,
+    "own_paths": [
+      "coordination/hub/C17_RESULT_REVIEW_v001.md",
+      "coordination/hub/C17_RESULT_REVIEW_v001.json"
+    ]
+  },
+  "continuity": {
+    "same_frozen_C17_card_minor_result_continuation": true,
+    "source_review_recovery_reused": "coordination/hub/C17_SOURCE_REVIEW_v001.json",
+    "live_PLAN_STATE_D094_rechecked": true,
+    "reconciliation": "PLAN4.32 source-construction text predates the completed unique invocation; actual immutable receipts establish this implementation stop. Root owns prospective card/core updates."
+  }
+}

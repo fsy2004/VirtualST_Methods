@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\experiments\C17_SPLIT_ENERGY\run_c17.py", line 983, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\experiments\C17_SPLIT_ENERGY\run_c17.py", line 978, in main
+    run_real(result_dir)
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\experiments\C17_SPLIT_ENERGY\run_c17.py", line 861, in run_real
+    fit_packet, models, role = fit_all(fit_pairs, config["solver_options"], result_dir)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\experiments\C17_SPLIT_ENERGY\run_c17.py", line 567, in fit_all
+    grid = _fit_arm_grid(arm, train, role, options, LAMBDAS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\experiments\C17_SPLIT_ENERGY\run_c17.py", line 528, in _fit_arm_grid
+    return fit_blend_grid(pairs, role, options, lambdas=lambdas,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\src\c17_split_energy.py", line 758, in fit_blend_grid
+    h_cert = solve_certified(h_problem, solver_options, {
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\src\c17_split_energy.py", line 282, in solve_certified
+    canonical, P, c, offset = _canonical_objective_data(data, inverse_data)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\src\c16_common_moments_r4.py", line 320, in _canonical_objective_data
+    raise RuntimeError("STOP_INVALID_OBJECTIVE_MAPPING: quadratic P absent")
+RuntimeError: STOP_INVALID_OBJECTIVE_MAPPING: quadratic P absent

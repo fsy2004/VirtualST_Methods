@@ -195,3 +195,8 @@ experiments/C17_SPLIT_ENERGY/** -text whitespace=blank-at-eol,blank-at-eof,space
 src/c17_split_energy_r2.py -text
 tests/test_c17_split_energy_r2.py -text
 experiments/C17_SPLIT_ENERGY_R2/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve exact reviewed C17-R3 bytes.
+src/c17_split_energy_r3.py -text
+tests/test_c17_split_energy_r3.py -text
+experiments/C17_SPLIT_ENERGY_R3/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

@@ -17,26 +17,26 @@
   "active": [
     {
       "model": "gpt-6-sol",
-      "scope": "C17 result receipt, then C17-R2 core/runner/lock/results; no tests",
+      "scope": "C17-R3 core/runner/lock/results only",
       "agent": "/root/c15_complete",
-      "status": "R2_source_only_no_invocation",
+      "status": "R3_source_only_no_invocation",
       "effort": "ultra",
       "dispatch_accepted": true
     },
     {
       "model": "gpt-6-astra",
-      "scope": "C17_RESULT_REVIEW_v001 then C17_R2_SOURCE_REVIEW_v001 and assigned result",
+      "scope": "C17_R3_SOURCE_REVIEW_v001 and assigned result only",
       "agent": "/root/c15_source_review",
-      "status": "R2_source_only_no_invocation",
+      "status": "R3_source_only_no_invocation",
       "effort": "ultra",
       "dispatch_accepted": true
     },
     {
-      "status": "R2_source_only_no_invocation",
+      "status": "R3_source_only_no_invocation",
       "dispatch_accepted": true,
       "agent": "/root/c16_envelope",
       "model": "gpt-6-sol",
-      "scope": "C17-R2 wrapper/config/manifest and tests/test_c17_split_energy_r2.py only",
+      "scope": "C17-R3 tests/wrapper/config/manifest only",
       "effort": "ultra"
     },
     {

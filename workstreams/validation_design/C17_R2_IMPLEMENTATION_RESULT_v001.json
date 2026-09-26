@@ -1,0 +1,107 @@
+{
+  "schema": "virtualst.c17_r2_implementation_result.v1",
+  "status": "CLOSED_UNCERTAIN_COMPUTATION_PRE_EVALUATION",
+  "scientific_comparison_status": "NOT_EVALUATED",
+  "attempts": 1,
+  "retry_or_replay": 0,
+  "source_lock_sha256": "5979ba161c611903e3fae52722eb8e033f999edfb56c8dc535bf00a17eed3d02",
+  "root_release_sha256": "fccde87f5ea6ae782a13ec5469d78abaff03c5a48aa7d456862cbea16f2c83ed",
+  "actual_exit_code": 1,
+  "fixture": {
+    "tests_run": 10,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "tiny_backend_solves": 1,
+    "accepted": true
+  },
+  "fit_progress": {
+    "scientific_backend_calls": 301,
+    "scientific_accepted_calls": 300,
+    "scientific_rejected_calls": 1,
+    "canonical_preparation_failures": 0,
+    "accepted_by_arm": {
+      "C17_SPLIT_ENERGY": 60,
+      "SPLIT_FIELD_BLEND_NUGGET": 96,
+      "TIED_LEVEL_SHAPE_TRACE": 48,
+      "SPLIT_ENERGY_FROBENIUS": 48,
+      "DIRECT_SPLIT_MAE": 48
+    },
+    "accepted_approximate_status_by_arm": {
+      "C17_SPLIT_ENERGY": 5,
+      "SPLIT_FIELD_BLEND_NUGGET": 0,
+      "TIED_LEVEL_SHAPE_TRACE": 0,
+      "SPLIT_ENERGY_FROBENIUS": 1,
+      "DIRECT_SPLIT_MAE": 0
+    },
+    "blend_mean_accepted": 48,
+    "blend_nugget_accepted": 48,
+    "blend_nugget_implicit_zero_p_certificates": 48,
+    "completed_inner_roles": 2,
+    "completed_inner_grids": 10,
+    "third_inner_role_started": true,
+    "selected_lambdas": null,
+    "final_models": 0,
+    "gene_fit_files": 300,
+    "last_journal_index": 302
+  },
+  "failure": {
+    "reason": "UNCERTAIN_COMPUTATION: backend status/residual/gap",
+    "journal_index": 302,
+    "phase": "science",
+    "role": "inner_03",
+    "arm": "C17_SPLIT_ENERGY",
+    "lambda": 0.01,
+    "gene_index": 4,
+    "gene_id": "ENSG00000100097",
+    "stage": "joint",
+    "backend_status": "AlmostSolved",
+    "cvxpy_status": "optimal_inaccurate",
+    "raw_primal_residual": 1.247183393768764e-07,
+    "raw_dual_residual": 8.133939877332638e-09,
+    "scaled_primal_dual_gap": 2.538587601e-08,
+    "primal_residual_limit": 1e-07,
+    "original_objective_and_psd_validation_reached": false,
+    "no_fallback_or_tolerance_change": true
+  },
+  "boundary": {
+    "opaque_prefit_input_binding_written": true,
+    "fit_checkpoint_written": false,
+    "evaluation_opened_marker_written": false,
+    "evaluation_truth_opened": false,
+    "saved_reference_rows_decoded": false,
+    "new_arm_function_rows_written": false,
+    "descriptive_gate_run": false
+  },
+  "resources": {
+    "controller_cpu_seconds": 1.53125,
+    "child_cpu_seconds": 4.375,
+    "whole_process_cpu_seconds": 5.90625,
+    "wrapper_startup_inclusive_wall_seconds": 27.8867904,
+    "root_outer_completion_observation_wall_upper_seconds": 28.765,
+    "conservative_combined_peak_working_set_upper_bytes": 373207040,
+    "new_output_bytes_before_receipt": 8455112,
+    "resource_stop_reason": null,
+    "wrapper_global_cpu_seconds_after": 399.27467,
+    "wrapper_global_wall_seconds_after": 351.899967,
+    "conservative_global_cpu_seconds_after": 399.27467,
+    "conservative_global_wall_seconds_after": 352.7781766,
+    "new_caps": {
+      "cpu_seconds": 250,
+      "wall_seconds": 450,
+      "combined_peak_bytes": 1073741824,
+      "output_bytes": 50331648
+    }
+  },
+  "evidence_sha256": {
+    "attempt": "b3b0df71220461e42d00a02b53f77619becd0ca8070bb96ef00a5928b7029def",
+    "execution_ledger": "13c74e3af4aa266ab0f361905269bfabf847be3415352ea9035800cb4b7a8007",
+    "fixture_result": "fbeebfbcdee6b6a1d3439a80a48c7aa7b181c8c231efe4962373ab2f27e1cb9a",
+    "pre_fit_binding": "1f3c294318e6d0c9d8f066c97e2d07270bbdb0e724e0a1d40ae88cc6fa90e20c",
+    "solve_journal": "68835456e7b2e009b42f83ec1d9de400ab7af3aafafb5e0e37786e8ccaa35eeb",
+    "failed_solver_certificate": "180d326484f3969ad1763c15fd2de80b6afd8a77e550bc44a8e113090d2edae3",
+    "stdout": "b49b5d77de2a9e5cdcaa6a528c289e7761036cf1afd40142a5643fd6f0dd1159",
+    "stderr": "e2007b844e8d752dcf13927cfc8c587ee96e355cf45ddb337d42272d752792af"
+  },
+  "interpretation": "The exact affine missing-P correction was exercised by 48 accepted nugget solves. The next candidate result exceeded the frozen primal-residual gate and stopped before its original-objective or PSD checks. No evaluation truth or 19-arm comparison was opened, so there is no C17-R2 efficacy result. This frozen attempt has no retry or fallback authorization."
+}

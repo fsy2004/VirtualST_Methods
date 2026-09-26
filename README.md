@@ -2,14 +2,15 @@
 
 Research toward a substantive histology-to-spatial-expression improvement. N3 seeks useful regional molecular contrasts, gradients and heterogeneity reports on new patients under explicit information, patient-risk and physical-cost constraints. Nature Methods is a design standard, not an achieved rating.
 
-PLAN4.27 is active. C16 passed nine implementation checks, then stopped at numerical acceptance before evaluation; it has no C/G/H efficacy result. Its Windows venv launcher also exposed incomplete CPU/memory accounting. C16-R2 now implements an exact gene-block formulation and directly monitored interpreter, preserving all scientific choices and thirteen genuine controls. The last completed scientific comparison remains C15's failure in all three C/G/H families. Independent final calibration remains absent, and no initial mainline or full real-patient S5 pass exists.
+PLAN4.34 is active. C16-R4 completed the real adaptive comparison and failed the all-C/G/H descriptive gate: C/H failed while G improved slightly. C17's first attempt stopped at an affine-objective audit defect; C17-R2 repaired it but stopped at the unchanged numerical threshold before evaluation. C17 has no efficacy result. The active C17-R3 card tests one mathematically equivalent solver-coordinate congruence with all original-coordinate checks and statistical choices preserved. Independent calibration remains absent; no initial mainline or full real-patient S5 pass exists.
 
 ## Current entry points
 
 - USER_RESEARCH_PROMPT.md: full mandate; AGENTS.md: recovery and evidence rules.
 - PLAN.md / STATE.md / HANDOFF_N3.md: current route, exact work and ownership.
-- DECISIONS.md: D061 effect criterion, D064-D067 persistence, D084 method-first priority, D085 installation/download authorization, D087 C15 failure, D088 C16 selection and D089 numerical continuation.
-- coordination/hub/C16_R2_NUMERICAL_CONTINUATION_v001.md: active finite implementation card. C16_IMPLEMENTATION_RESULT_v001 and C16_RESOURCE_DIAGNOSIS_v001 preserve the closed first attempt and accounting limits.
+- DECISIONS.md: D061 effect criterion, D064-D067 persistence, D084 method-first priority, D085 installation/download authorization, D087 C15 failure, D092-D093 C16 numerical resolution, D094 C17 selection and D095-D096 computational corrections.
+- coordination/hub/C17_R3_EXACT_CONGRUENCE_CARD_v001.md: active finite computational card. C17_R2_IMPLEMENTATION_RESULT_v001 and C17_R2_RESULT_REVIEW_v001 preserve the preceding numerical stop.
+- workstreams/validation_design/C16_R4_IMPLEMENTATION_RESULT_v001.md and coordination/hub/C16_R4_RESULT_REVIEW_v001.md: last completed scientific comparison, with retained negative C/H evidence.
 - workstreams/validation_design/C15_R2_RESULT_v001.md/json and coordination/hub/C15_R2_RESULT_REVIEW_v001.md/json: actual real comparison and independent saved-result review. experiments/C15_REAL_NATIVE_R2/ retains exact source/config/attempt/summary records.
 - workstreams/validation_design/C13_IMPLEMENTATION_RESULT_v001.md and experiments/C13_REPORT_PLANNING/: closed implementation, exact attempts and limitations.
 - coordination/HUB_STATUS.json: actual task progress and sync status.

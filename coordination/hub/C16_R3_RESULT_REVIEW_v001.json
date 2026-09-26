@@ -1,0 +1,129 @@
+{
+  "schema": "virtualst.c16_r3_result_review.v1",
+  "date": "2026-09-27",
+  "reviewer": "/root/c15_source_review",
+  "status": "ACCEPT_CLOSED_UNCERTAIN_COMPUTATION_PRE_EVALUATION",
+  "review_markdown": {
+    "path": "coordination/hub/C16_R3_RESULT_REVIEW_v001.md",
+    "sha256": "75ed1168003beb2cafdf672a8f61dfb0505f5cb17608e14602d2407e688317b9"
+  },
+  "artifact_sha256": {
+    "experiments/C16_COMMON_MOMENTS_R3/source_lock.json": "dee8800211546779c0ef89eea74750a13da79b5a55aed7d9c4a471a4cc04db1f",
+    "experiments/C16_COMMON_MOMENTS_R3/release_real_run01.json": "bbbaf8181d14d91856323be4c063cae59ae157592579764ff2bf57de6330f8a5",
+    "experiments/C16_COMMON_MOMENTS_R3/attempt_001.json": "96eb11243afd683b87c28b4a11d6403644fee4d18159ccdbffede68072dc0f74",
+    "experiments/C16_COMMON_MOMENTS_R3/execution_ledger.json": "c232d3f0f9a65adfd73f20ec917b463eb6481965d2464d534a7175c2c4f4293b",
+    "experiments/C16_COMMON_MOMENTS_R3/interpreter_identity_run01.json": "74d31870a7d875c1888e237304aa1eb2632aa34b98de8bf84eaaa5286a5d47a5",
+    "experiments/C16_COMMON_MOMENTS_R3/interpreter_grant_run01.json": "a9a0619b44075f0f2c9882f744ce1aec88b7aa6ba9c4010581417a218ff2af97",
+    "experiments/C16_COMMON_MOMENTS_R3/fixture_result_run01.json": "d74c18062e717e7f971f37328204255c74a830b27211a051fff6b59bfdf382d3",
+    "experiments/C16_COMMON_MOMENTS_R3/run01/fixture_tiny_certificate.json": "55bb9fb535294a9ca75e2704a07a050dbc1bbb1aaa106a419f2163712600ba00",
+    "experiments/C16_COMMON_MOMENTS_R3/run01/solve_journal.jsonl": "cf650b21e61e199988de321f6c97a2f8b80ebf65be5f812218d36bb92ee3295f",
+    "experiments/C16_COMMON_MOMENTS_R3/run01/failed_solver_certificate.json": "3e0412c4d3dc306cfcebf26da6c530e78dc021300ab037d99f274482f3ed2c32",
+    "experiments/C16_COMMON_MOMENTS_R3/run01/gene_fits/inner_01_C16_COMMON_MOMENT_lambda0p01_g00_moment.json": "15641f9de49def9fe1a8041d12a221489bbe1641948c1b0d0733f45427b8524a",
+    "experiments/C16_COMMON_MOMENTS_R3/run01/pre_fit_binding.json": "bf09b9cc224a7b21a0193ac03b54eb0acb50beac66cbd69043cf8e7a22f532a0",
+    "experiments/C16_COMMON_MOMENTS_R3/run01/inner_01_role.json": "d0fd16388e8a69a7179423b170e4fa26ae4b730a1e232b707f011d251f405eae",
+    "workstreams/validation_design/C16_R3_IMPLEMENTATION_RESULT_v001.md": "661b9150b3967ff1863b971ed893c9bb4ceadfc1bf0c7bd78995657bad7a4952",
+    "workstreams/validation_design/C16_R3_IMPLEMENTATION_RESULT_v001.json": "b289639f3a2336e12dd7033c83d6bf90b758c3091c55e319e3eb7dce55c30747"
+  },
+  "integrity": {
+    "source_members_rechecked": 58,
+    "source_mismatches": [],
+    "hash_chain_mismatches": [],
+    "ledger_attempt_matches_receipt": true,
+    "interpreter_pid": 33152,
+    "identity_grant_match": true
+  },
+  "execution": {
+    "invocations": 1,
+    "retry_allowance_remaining": 0,
+    "exit_code": 1,
+    "fixture_tests": 10,
+    "fixture_failures": 0,
+    "fixture_errors": 0,
+    "fixture_skips": 0,
+    "tiny_calls": 1,
+    "tiny_accepted": 1,
+    "scientific_calls": 2,
+    "scientific_accepted": 1,
+    "scientific_rejected": 1,
+    "nuisance_roles_completed": 1,
+    "complete_grids": 0,
+    "final_arms": 0,
+    "selected_lambdas": null,
+    "checkpoint_exists": false,
+    "evaluation_opened": false,
+    "scientific_comparison": "NOT_EVALUATED"
+  },
+  "accepted_science": {
+    "journal_index": 2,
+    "role": "inner_01",
+    "arm": "C16_COMMON_MOMENT",
+    "gene_id": "ENSG00000255823",
+    "lambda": 0.01,
+    "status": "Solved/optimal",
+    "mapped_objective": 0.20720342374618017,
+    "original_recomputed": 0.20720342320441343,
+    "objective_difference": 5.417667425788864E-10,
+    "max_epigraph_violation": 5.527868933583044E-09,
+    "min_psd_eigenvalue": -3.043726475097916E-09,
+    "psd_spectral_scale": 1.8202278406993138
+  },
+  "rejected_science": {
+    "journal_index": 3,
+    "role": "inner_01",
+    "arm": "C16_COMMON_MOMENT",
+    "gene_id": "ENSG00000255823",
+    "lambda": 0.1,
+    "status": "AlmostSolved/optimal_inaccurate",
+    "iterations": 10,
+    "r_prim": 2.4943561504581667E-09,
+    "r_dual": 6.67028165031814E-10,
+    "raw_primal": 0.2891514126833611,
+    "raw_dual": 0.28915136815504083,
+    "canonical_plus_offset": 0.28915141268336114,
+    "mapping_consistent": true,
+    "original_loss_epigraph_validation_reached": false,
+    "psd_validation_reached": false,
+    "numerical_termination_precursor": "unknown"
+  },
+  "resources": {
+    "controller_cpu_seconds": 0.84375,
+    "actual_child_cpu_seconds": 1.859375,
+    "whole_cpu_seconds": 2.703125,
+    "component_sum_consistent": true,
+    "wrapper_wall_seconds": 16.1762457,
+    "outer_completion_observation_upper_bound_seconds": 21.846,
+    "outer_bound_provenance": "Root coordination message and hash-bound implementation result; not an exact runtime measurement by reviewer",
+    "conservative_combined_peak_bytes": 363503616,
+    "final_owned_output_bytes_verified": 267713,
+    "cap_stop": false,
+    "wrapper_error": null,
+    "global_reserved_cpu_seconds": 379.93092,
+    "global_wrapper_wall_seconds": 245.8514223,
+    "global_wall_charge_using_outer_bound": 251.5211766
+  },
+  "interpretation": "The demonstrated objective omission is corrected on tested paths. C16 predictive value is still untested because strict numerical completion stopped before evaluation. R3 is not retroactively accepted under any future policy.",
+  "reviewer_actions": {
+    "saved_metadata_and_hashes_only": true,
+    "imports": 0,
+    "solver_calls": 0,
+    "scientific_replay": 0,
+    "native_or_evaluation_array_reads": 0
+  },
+  "recovery": {
+    "complete_mandate_read": true,
+    "complete_plan_read": true,
+    "plan_version": "4.29",
+    "state_and_decisions_read": [
+      "STATE.md",
+      "D034",
+      "D091"
+    ],
+    "active_card": "coordination/hub/C16_R3_OBJECTIVE_CORRECTION_v001.md",
+    "sha256": {
+      "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "PLAN.md": "a0aae7dfcc1f33514a67185fa86ec0049ab71ce485073d3ec50d999bb498c4c5",
+      "STATE.md": "d2f1123a3b370fe143f69130ed8c333d90d5b0a67d9fc76c4b33759bb13ade83"
+    },
+    "reconciliation": "Read PLAN4.29/STATE source-construction text before root integrates closure; actual released R3 attempt and immutable evidence establish the newer completed stop. Same N3 target and no automatic fourth variant."
+  }
+}

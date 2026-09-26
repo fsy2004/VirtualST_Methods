@@ -1,0 +1,100 @@
+{
+  "schema": "virtualst.c16_r4_source_review.v1",
+  "date": "2026-09-27",
+  "reviewer": "/root/c15_source_review",
+  "status": "ACCEPT_SOURCE_FOR_EXACT_ROOT_RELEASE",
+  "review_markdown": {
+    "path": "coordination/hub/C16_R4_SOURCE_REVIEW_v001.md",
+    "sha256": "ab0642c8320673d98312642cee712caa39653cf74652ec0ffa347da99c6fac54"
+  },
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "source_lock": {
+    "path": "experiments/C16_COMMON_MOMENTS_R4/source_lock.json",
+    "sha256": "ddbf0963ab1188c04180facd54003e873edf8de5173a8fdbf0cf5fd2e2ab2b08",
+    "members_checked": 70,
+    "hash_mismatches": [],
+    "distinct_required_paths": 37,
+    "missing_required_paths": [],
+    "r3_lock_member_sha256": "dee8800211546779c0ef89eea74750a13da79b5a55aed7d9c4a471a4cc04db1f"
+  },
+  "active_source_sha256": {
+    "core": "cef684f60b9b88d7042332f8d3506c09a20407c3230d74b9db81219d2bacd6a7",
+    "tests": "2251252a099f6d949ef188ec62222f6cc0ae4f907741395958a06e0eb21ee6b1",
+    "runner": "fcc44beaaeb3bfb0808e0810bfc97e5a791ee5b556aba341f2d642e3bf888ffc",
+    "wrapper": "ac9aaad8e39dbf8bd3b35735b13f691da92267de652d780b0caffb38c24714a8",
+    "config": "fc3e69b1116c9b353be20a63cab4a476de9276c0c0631d600f652928daf861a3",
+    "manifest": "e2c34238b78aad38b8bdca520ff04ae65899547fc8abd4a82204f2d0aaa638f2"
+  },
+  "allowed_status_pairs": [
+    [
+      "Solved",
+      "optimal",
+      "full-status"
+    ],
+    [
+      "AlmostSolved",
+      "optimal_inaccurate",
+      "approximate-status"
+    ]
+  ],
+  "checks": {
+    "matched_pairs_only": true,
+    "existing_numeric_thresholds_unchanged": true,
+    "internal_solver_options_unchanged": true,
+    "all_new_arms_uniform": true,
+    "original_validation_and_durable_record_before_accepted": true,
+    "accepted_science_only_aggregation": true,
+    "counts_and_max_diagnostics_in_checkpoint_and_summary": true,
+    "active_paths_are_r4": true,
+    "fixture_categories": 10,
+    "tiny_actual_solves_max": 1,
+    "scientific_solves_max": 520,
+    "nuisance_fits": 5,
+    "prior_attempts": 0
+  },
+  "open_blockers": [],
+  "scope": "Finite-accuracy policy, tests, reporting, config/active paths and exact lock; settled representation and scientific-role evidence reused",
+  "limits": {
+    "whole_cpu_seconds": 250,
+    "external_wall_seconds": 450,
+    "peak_bytes": 1073741824,
+    "output_bytes": 33554432,
+    "prior_reserved_cpu_seconds": 379.93092,
+    "prior_conservative_wall_seconds": 251.5211766,
+    "invocations": 1,
+    "retries": 0
+  },
+  "reviewer_actions": {
+    "static_reads_and_hashes_only": true,
+    "imports": 0,
+    "tests": 0,
+    "solver_calls": 0,
+    "native_or_evaluation_array_reads": 0,
+    "source_edits": 0,
+    "git_changes": 0
+  },
+  "recovery": {
+    "complete_read": [
+      "USER_RESEARCH_PROMPT.md",
+      "PLAN.md",
+      "STATE.md",
+      "coordination/hub/C16_R4_APPROXIMATE_POLICY_v001.md"
+    ],
+    "decisions_read": [
+      "D034",
+      "D092"
+    ],
+    "plan_version": "4.30",
+    "git_branch": "main",
+    "git_head": "95d7a79a26ab67e9e3f5fc530e2859f6cb2cc850",
+    "dirty_ownership": "Root core/Git; Sol active core/tests/runner/lock; helper envelope; reviewer only this MD/JSON. Existing dirty state preserved.",
+    "sha256": {
+      "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "PLAN.md": "92307a269cd0150d4ec59b63de0e851cf58ae1bbd6ae7f39731dfceaff443138",
+      "STATE.md": "fbfc3dedaf20620affdb3a3e6934f78cef01a2d62773ffc1cb040167d2f33a9a",
+      "DECISIONS.md": "02fbc8f8ea626bd26fe94bd0f37b78e49e6fe136915d8364eb7db38c88b3f09a",
+      "coordination/hub/C16_R4_APPROXIMATE_POLICY_v001.md": "949b5703f94f3879970fbfee00bb4b6822cec8e3bb9374c7c70e3ea97b42774d"
+    },
+    "reconciliation": "R3 remains closed before evaluation; R4 is a separately prospective computational acceptance policy, preserving N3 and all scientific choices. Exact root release is still required; no automatic R5 or efficacy claim."
+  }
+}

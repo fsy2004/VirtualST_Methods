@@ -166,3 +166,22 @@ src/c16_common_moments_r2.py -text
 tests/test_c16_common_moments_r2.py -text
 experiments/C16_COMMON_MOMENTS_R2/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 archive/20260927_c16_r1_core_before/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Exact C16 objective diagnostic and closed-R2 core recovery.
+experiments/C16_CANONICAL_DIAGNOSTIC/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archive/20260927_c16_r2_core_before/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archive/20260927_c16_diagnostic_core_before/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+src/c16_common_moments_r3.py -text
+tests/test_c16_common_moments_r3.py -text
+experiments/C16_COMMON_MOMENTS_R3/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# R4 source and pre-R4 core snapshot preserve reviewed bytes.
+src/c16_common_moments_r4.py -text
+tests/test_c16_common_moments_r4.py -text
+experiments/C16_COMMON_MOMENTS_R4/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archive/20260927_c16_r4_core_before/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archive/20260927_c17_core_before/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Two immutable historical outputs include a final empty line; retain exact hashes.
+archive/20260927_c16_diagnostic_core_before/PLAN.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+experiments/C16_CANONICAL_DIAGNOSTIC/run01/stdout.txt whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof

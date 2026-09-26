@@ -1,0 +1,15 @@
+# C16-R3 source acceptance
+
+2026-09-27. Independent reviewer: /root/c15_source_review. Disposition: **ACCEPT_SOURCE_FOR_EXACT_ROOT_RELEASE**. This is static source acceptance, not a test result or scientific pass.
+
+The accepted source lock is `experiments/C16_COMMON_MOMENTS_R3/source_lock.json`, SHA-256 `dee8800211546779c0ef89eea74750a13da79b5a55aed7d9c4a471a4cc04db1f`. All 58 member hashes match current bytes. All 31 distinct mandatory paths in the runner and wrapper are covered. No R3 attempt or run output existed at verification. The reviewer performed no imports, tests, optimizer calls, native-array reads, evaluation reads, or Git changes.
+
+The free upper-triangle vector maps bijectively to a symmetric matrix. Diagonal weights 1 and off-diagonal weights 2 reproduce the full Frobenius penalty. Candidate and no-conductance control use the same corrected builder; the PSD constraint, gene separation, loss/penalty scaling and other scientific choices are unchanged. This restores the declared estimator after the demonstrated omission; it does not establish why the earlier solver returned AlmostSolved or predict that R3 will complete.
+
+Every backend call now retains sparse P, c, raw x, OFFSET, raw primal/dual, directly evaluated canonical objective, chain-inverted objective and reconstructed expression. Mapping checks precede strict status acceptance. Independent absolute-loss/epigraph validation and gene aggregation use the mapped backend objective with explicit scale 1 or 8. Rejections preserve available raw and mapping evidence. Full Solved/optimal, solver tolerances, original feasibility/PSD tolerances and no-projection rules remain unchanged.
+
+The ten-function fixture list retains the previous nine categories and one actual tiny solve. Tiny02 uses the production matrix representation. Zero-solver test10 uses the production moment builder at widths 2/5 and two lambda values, with nonzero off-diagonal fixed points; its negative certificate reproduces common raw/canonical/inverted omission while the original expression retains the matrix penalty. No extra solver is introduced.
+
+The active runner imports the R3 core, loads the R3 ten-test module and requires their R3 hashes. The actual-interpreter handshake, durable per-call/per-gene evidence, 520 science-call/five-nuisance bounds, completed checkpoint before evaluation/reference decoding, fourteen scientific arms and best-of-thirteen C/G/H gate remain connected. The wrapper uses one final controller CPU sample in both component and total fields. One attempt, zero retry, 250 CPU seconds / 450 wall seconds / 1 GiB / 32 MiB and prior debt 377.227795 CPU / 229.6751766 wall remain fixed.
+
+Two pre-execution integration defects were corrected before acceptance: copied R2 active import/test paths and the omitted immutable R2 source-lock member. The final lock above supersedes the incomplete 57-member draft. Source bytes and historical results are otherwise preserved. Root may release only this exact lock. Any future computational stop closes R3 under its card; implementation acceptance creates no efficacy, calibration or confirmation claim.

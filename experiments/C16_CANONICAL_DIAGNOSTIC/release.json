@@ -1,0 +1,24 @@
+{
+  "schema": "virtualst.c16_canonical_diagnostic_release.v1",
+  "issued_utc": "2026-09-26T20:26:58.6141130Z",
+  "status": "RELEASED_ONCE_ZERO_SOLVER",
+  "review": "Root entire script+wrapper review and independent Astra message: variable coordinates, equivalent Frobenius weights, fixed points, offset/manual comparison, solver blocks and permitted file scope accepted; t10/runtime identity final refinements checked by root",
+  "files": [
+    {
+      "path": "coordination/hub/C16_CANONICAL_DIAGNOSTIC_CARD_v001.md",
+      "sha256": "22dd183cc9b1a0cc733992559ddf5db08349ab764156f1d0d911f7b02e8ef268"
+    },
+    {
+      "path": "experiments/C16_CANONICAL_DIAGNOSTIC/diagnose.py",
+      "sha256": "78a6f489ff204b6736cc69bea6e6c985442facc875b55b753881ba3b6fb4b422"
+    },
+    {
+      "path": "experiments/C16_CANONICAL_DIAGNOSTIC/invoke_diagnostic.ps1",
+      "sha256": "ea6b1a813b9f228bffd06a44b565cbce3f8d622c3f16b7e38429a38e8b2ad3cc"
+    },
+    {
+      "path": "experiments/C16_COMMON_MOMENTS_R2/run01/gene_fits/inner_01_C16_COMMON_MOMENT_lambda0p01_g00_moment.json",
+      "sha256": "cc21fc9c7d22a6fe0f1e29e8b4cebe21924afad3523012dd966d31c96aa4932f"
+    }
+  ]
+}

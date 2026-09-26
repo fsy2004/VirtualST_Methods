@@ -1,0 +1,158 @@
+{
+  "schema": "virtualst.c16_r4_implementation_result.v1",
+  "status": "FAIL_DESCRIPTIVE",
+  "scientific_interpretation": "The candidate did not strictly beat the best of 13 genuine controls separately in C, G and H. This is a five-adaptive-evaluation-patient descriptive result under a prospective finite-accuracy optimization policy, not calibrated utility, exact-optimizer ranking, or independent confirmation.",
+  "invocations": 1,
+  "retry_allowance_remaining": 0,
+  "source_lock_sha256": "ddbf0963ab1188c04180facd54003e873edf8de5173a8fdbf0cf5fd2e2ab2b08",
+  "root_release_sha256": "438da571d3e3db4d0d1cb0b5afb4b06144ebf57a22090315c000b4335a1bb785",
+  "independent_source_review": {
+    "path": "coordination/hub/C16_R4_SOURCE_REVIEW_v001.json",
+    "sha256": "927cab4d5ce117dda4ad647f7f18bb4bd30063af70072ae1b175eec875ad2359",
+    "locked_files_verified": 70
+  },
+  "attempt": {
+    "path": "experiments/C16_COMMON_MOMENTS_R4/attempt_001.json",
+    "sha256": "572a8c48697a162f1ea6cbfc8d9264717d489dd97d1b70f50ab7b88397bddd87",
+    "exit_code": 0,
+    "stop_reason": null,
+    "wrapper_error": null,
+    "actual_python_pid": 13080,
+    "interpreter_grant_issued": true,
+    "interpreter_identity_sha256": "2373b7918b8b53507f496510f856bd05a8bdf5d749c8e45ea09cc9540d517f1c",
+    "interpreter_grant_sha256": "6278c7275e036b5f2f756e7aa259a692481f1177d14b4658f2de86fded92afb8"
+  },
+  "fixture": {
+    "path": "experiments/C16_COMMON_MOMENTS_R4/fixture_result_run01.json",
+    "sha256": "5a314466495152ecb07923fcd3e1f35b8319b83753df49842f6571ee36a7f046",
+    "tests_run": 10,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "tiny_backend_calls": 1,
+    "tiny_certificate_sha256": "8335c1969cd0f70c171da8667a69be1a4cbd64c596e4931d6337c1b8ff5bf377"
+  },
+  "fit": {
+    "fit_patients": 4,
+    "nuisance_role_fits": 5,
+    "scientific_gene_backend_calls": 520,
+    "scientific_gene_calls_accepted": 520,
+    "scientific_gene_calls_rejected": 0,
+    "selected_lambdas": {
+      "C16_COMMON_MOMENT": 1.0,
+      "DIRECT_EXPANDED_MAE": 1.0,
+      "COMMON_MEAN_PLUS_NUGGET": 1.0,
+      "MOMENT_NO_CONDUCTANCE": 0.1
+    },
+    "optimization_status_by_arm": {
+      "C16_COMMON_MOMENT": {
+        "accepted_calls": 104,
+        "full_status_calls": 101,
+        "approximate_status_calls": 3,
+        "max_primal_residual": 1.816007245225148e-8,
+        "max_dual_residual": 4.451733834815054e-9,
+        "max_scaled_primal_dual_gap": 4.452832025325648e-8
+      },
+      "DIRECT_EXPANDED_MAE": {
+        "accepted_calls": 104,
+        "full_status_calls": 104,
+        "approximate_status_calls": 0,
+        "max_primal_residual": 7.461176072952747e-9,
+        "max_dual_residual": 1.5100591274561193e-9,
+        "max_scaled_primal_dual_gap": 9.020999724995704e-9
+      },
+      "COMMON_MEAN_PLUS_NUGGET": {
+        "accepted_calls": 208,
+        "full_status_calls": 208,
+        "approximate_status_calls": 0,
+        "max_primal_residual": 9.893216860759133e-9,
+        "max_dual_residual": 2.229464149798107e-9,
+        "max_scaled_primal_dual_gap": 9.62982937835477e-9
+      },
+      "MOMENT_NO_CONDUCTANCE": {
+        "accepted_calls": 104,
+        "full_status_calls": 102,
+        "approximate_status_calls": 2,
+        "max_primal_residual": 9.637298104643957e-9,
+        "max_dual_residual": 3.2745771210788467e-9,
+        "max_scaled_primal_dual_gap": 1.4206341714118054e-8
+      }
+    },
+    "full_status_accepted_calls": 515,
+    "approximate_status_accepted_calls": 5,
+    "optimization_limit": "All accepted calls passed the configured raw diagnostics and independent objective, epigraph and applicable PSD/tau gates. Approximate-status certificates are finite-accuracy numerical diagnostics, not rigorous global-optimality or prediction-error certificates.",
+    "solve_journal_sha256": "3816b1d9f43a7431339f354b9a58246f2de4fe2ac3d8ab829e9079959a9107a0",
+    "pre_fit_binding_sha256": "d16c816609d9dc01c910dfe07e1165b8b9c61a16bb96b4aaab8197513c9c66d8",
+    "fit_checkpoint_sha256": "ef6954da2dc685d7351afd576f575cfa8cc2eb6e79f2424d92c19ebcbea64c61",
+    "evaluation_opened_marker_sha256": "6d027075a3622eadc60bd6a69f92c20e0128be0efd25e4b99857022fbd9a36c8",
+    "fit_checkpoint_precedes_evaluation_marker": true
+  },
+  "evaluation": {
+    "adaptive_evaluation_patients": 5,
+    "sections_fit_and_evaluation": 26,
+    "genes": 8,
+    "questions_per_gene_section": 13,
+    "scored_arms": 14,
+    "genuine_controls": 13,
+    "new_arm_fit_plus_evaluation_rows": 10816,
+    "all_scored_arm_evaluation_rows": 20384,
+    "saved_c15_reference_rows_verified_all_roles": 29744,
+    "maximum_saved_candidate_identity_normalized_difference": 3.604065687124645e-15,
+    "max_absolute_truth_scale_cost_difference": 0.0,
+    "missing_required_primary_questions": 0,
+    "candidate_normalized_mae": {
+      "C": 0.4202763276887165,
+      "G": 0.15523365821040142,
+      "H": 0.31317869426155814
+    },
+    "best_genuine_control": {
+      "C": {"arm": "FULL_NATIVE", "normalized_mae": 0.39240549788845613},
+      "G": {"arm": "COMMON_MEAN_PLUS_NUGGET", "normalized_mae": 0.1558696248488199},
+      "H": {"arm": "MOMENT_NO_CONDUCTANCE", "normalized_mae": 0.24346320156517381}
+    },
+    "candidate_minus_best_control": {
+      "C": 0.027870829800260344,
+      "G": -0.0006359666384184726,
+      "H": 0.06971549269638433
+    },
+    "candidate_minus_family_best_by_patient": {
+      "C": {"BC23270": 0.11916585558308634, "BC23944": -0.0025424018057441655, "BC23895": -0.00017359252622539678, "BC23377": 0.0503828294285677, "BC23903": -0.027478541678382873},
+      "G": {"BC23270": 0.0009616144447372743, "BC23944": 0.0009134075016803828, "BC23895": 0.0016356355283639462, "BC23377": -0.0029507850224939625, "BC23903": -0.003739705644379976},
+      "H": {"BC23270": 0.1422574287174573, "BC23944": 0.027791962975610623, "BC23895": 0.014467693110435415, "BC23377": 0.044309946687090984, "BC23903": 0.11975043199132729}
+    },
+    "c_magnitude_contrast_mean_patient_loss": {
+      "candidate": {"magnitude": 0.583917904530088, "contrast": 0.20208755856688776},
+      "full_native": {"magnitude": 0.5293926879676724, "contrast": 0.2097559111161679}
+    },
+    "n_final_calibration_patients": 0,
+    "strict_split_quantile": "positive_infinity",
+    "calibrated_release_claims": 0,
+    "new_arm_function_rows_sha256": "79801370e688bc8fddf83aab76bcd341c234b1ca0ffd4373695d61e45a26b8d1",
+    "input_io_ledger_sha256": "965406d07100a1aad621c454c8debaf00acea8fc377e6b13fa3259b1b811a3d2",
+    "descriptive_summary_sha256": "5d00575bd0ee1617184e4e0cebaffffe512a71c40a322c7846c0407245d8ae45"
+  },
+  "resources": {
+    "external_ledger_path": "experiments/C16_COMMON_MOMENTS_R4/execution_ledger.json",
+    "external_ledger_sha256": "a5f2c2e0b0295d016141fafd4ce2c86c277e14e71554cb238e732a346d94ab42",
+    "controller_cpu_seconds": 1.65625,
+    "actual_child_cpu_seconds": 8.921875,
+    "whole_cpu_seconds": 10.578125,
+    "external_wall_seconds": 46.6134792,
+    "outer_tool_completion_observation_upper_bound_seconds": 47.592,
+    "outer_tool_wall_note": "The first unified exec call yielded a session after 10.0010605 seconds; later polls observed completion. The 47.592-second observation bounds complete outer wall time but is not exact process runtime.",
+    "conservative_sum_of_process_peak_working_sets_bytes": 398635008,
+    "new_output_bytes_before_receipt": 19925744,
+    "new_output_bytes_after_receipt_and_ledger": 19931429,
+    "local_cpu_cap_seconds": 250,
+    "local_wall_cap_seconds": 450,
+    "local_peak_cap_bytes": 1073741824,
+    "local_output_cap_bytes": 33554432,
+    "resource_cap_stop": false,
+    "prior_global_cpu_seconds": 379.93092,
+    "updated_global_cpu_seconds": 390.509045,
+    "prior_global_external_wall_seconds": 251.5211766,
+    "updated_global_wall_seconds_by_wrapper": 298.1346558,
+    "conservative_updated_global_wall_seconds_using_outer_observation_bound": 299.1131766
+  },
+  "frozen_predecessors": "C16-R1/R2/R3 and the zero-solver diagnostic remain closed and unchanged; no fitted object was reused."
+}

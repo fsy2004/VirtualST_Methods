@@ -1,0 +1,180 @@
+{
+  "schema": "virtualst.c16_r2_independent_result_review.v1",
+  "date": "2026-09-27",
+  "reviewer": "/root/c15_source_review",
+  "model_effort": "Astra ultra",
+  "disposition": "ACCEPT_CLOSED_UNCERTAIN_COMPUTATION_PRE_EVALUATION",
+  "additional_limitation": "UNRESOLVED_CANONICAL_TO_ORIGINAL_OBJECTIVE_BINDING",
+  "scientific_status": "NOT_EVALUATED",
+  "source_lock_sha256": "a280b09a940b3fe2bf750334217ccee89ff7ccd2987949155a96888dcc979c39",
+  "root_release_sha256": "3573327e8e19d6678d3f9e565d870ac05f7cc07d2069dbef0d75c0e2a74a18b9",
+  "hash_chain_checks_passed": 14,
+  "invocations": 1,
+  "remaining_invocations": 0,
+  "identity": {
+    "pid": 10504,
+    "pid_matches_monitored_process_and_grant": true,
+    "base_executable_and_venv_prefixes_match": true,
+    "python_version": "3.12.5",
+    "seven_package_versions_and_paths_match": true,
+    "grant_precedes_scientific_work": true
+  },
+  "fixtures": {
+    "tests_run": 9,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "actual_tiny_backend_calls": 1,
+    "tiny_accepted": 1,
+    "tiny_raw_certificate_saved": true
+  },
+  "progress": {
+    "total_backend_calls": 3,
+    "scientific_calls": 2,
+    "implementation_accepted_scientific_calls": 1,
+    "rejected_scientific_calls": 1,
+    "completed_nuisances": 1,
+    "planned_nuisances": 5,
+    "completed_gene_fit_files": 1,
+    "completed_lambda_grids": 0,
+    "completed_full_arms": 0,
+    "checkpoint_exists": false,
+    "evaluation_marker_exists": false,
+    "evaluation_truth_decoded": false,
+    "saved_c15_rows_parsed": false,
+    "held_patient": "BC24223",
+    "fit_and_nuisance_patients": [
+      "BC23450",
+      "BC23508",
+      "BC24044"
+    ]
+  },
+  "accepted_call": {
+    "index": 2,
+    "role": "inner_01",
+    "arm": "C16_COMMON_MOMENT",
+    "gene_index": 0,
+    "gene_id": "ENSG00000255823",
+    "lambda": 0.01,
+    "status": "IMPLEMENTATION_ACCEPTED_WITH_OBJECTIVE_BINDING_UNRESOLVED",
+    "raw_backend_primal": 0.18366846363503028,
+    "raw_backend_dual": 0.18366846375704435,
+    "cvxpy_expression_value": 0.45598183545226245,
+    "recomputed_scaled_original_objective": 0.45598183563773587,
+    "raw_to_cvxpy_offset_saved": false,
+    "original_optimality_independently_established": false,
+    "original_expression_check": {
+      "original_objective": 0.45598183563773587,
+      "cvxpy_objective": 0.45598183545226245,
+      "original_objective_difference": 1.854734144046688E-10,
+      "max_epigraph_violation": 1.8970982562649397E-09
+    },
+    "psd_check": {
+      "minimum_K_eigenvalue": -1.4868898339931709E-09,
+      "K_spectral_scale": 5.250162515568216,
+      "raw_tau": 0.0
+    }
+  },
+  "rejected_call": {
+    "index": 3,
+    "context": {
+      "phase": "science",
+      "role": "inner_01",
+      "arm": "C16_COMMON_MOMENT",
+      "lambda": 0.1,
+      "gene_index": 0,
+      "gene_id": "ENSG00000255823",
+      "stage": "moment"
+    },
+    "backend_status": "AlmostSolved",
+    "cvxpy_status": "optimal_inaccurate",
+    "primal_residual": 1.3757543671521414E-08,
+    "dual_residual": 1.8068223249442583E-09,
+    "primal_objective": 0.24498807139985193,
+    "dual_objective": 0.24498807261683442,
+    "iterations": 12.0,
+    "backend_solve_time_seconds": 0.0033723,
+    "original_validation_reached": false,
+    "exact_precursor_numerical_cause": "UNKNOWN"
+  },
+  "resources": {
+    "exit_code": 1,
+    "resource_stop": false,
+    "wrapper_error": null,
+    "actual_interpreter_cpu_seconds": 1.640625,
+    "later_controller_cpu_snapshot_seconds": 0.984375,
+    "sum_of_reported_component_cpu_seconds": 2.625,
+    "earlier_whole_cpu_field_seconds": 2.609375,
+    "snapshot_difference_seconds": 0.015625,
+    "final_receipt_write_overhead_exact_cpu_measured": false,
+    "combined_os_peak_upper_bytes": 362815488,
+    "wrapper_wall_seconds": 9.3489187,
+    "outer_tool_wall_seconds": 10.0011179,
+    "final_new_output_bytes": 253326,
+    "recorded_values_below_resource_caps": true,
+    "global_using_component_sum_and_outer_wall": {
+      "reserved_cpu_seconds": 376.227795,
+      "wall_seconds": 225.1978099
+    },
+    "r1_cpu320_is_reservation_not_measurement": true,
+    "raw_attempt_ledger_modified": false
+  },
+  "scientific_gate": {
+    "planned_arms": 14,
+    "genuine_opponents": 13,
+    "C": "NOT_EVALUATED",
+    "G": "NOT_EVALUATED",
+    "H": "NOT_EVALUATED",
+    "calibration_n": 0,
+    "q": "Infinity",
+    "calibrated_releases": 0,
+    "efficacy_claim": false,
+    "scientific_failure_claim": false
+  },
+  "next_decision": "Resolve raw/canonical/original objective mapping and certificate gap by bounded source/formulation diagnosis before any separately registered continuation; no automatic third science invocation, tolerance relaxation, data or solver search.",
+  "review_scope": {
+    "saved_metadata_only": true,
+    "installed_cvxpy_inversion_unpack_source_read": true,
+    "scientific_imports": 0,
+    "new_tests": 0,
+    "solver_calls": 0,
+    "native_or_eval_arrays_read": 0,
+    "scientific_replay": false,
+    "source_core_git_writes": 0
+  },
+  "recovery": {
+    "reuse_full_mandate_and_plan_read_from_immediate_source_acceptance": true,
+    "plan_version": "4.27",
+    "unchanged_live_hashes_rechecked": {
+      "PLAN.md": "24ed7147ee20ececf17adece32ef6fbb5544ab1b91434a2029da09aa2365dba1",
+      "STATE.md": "bfdb3619f1f5ac67eca9a3b6597ef90fef38721f5cfe7131c196bc85a47adfb7",
+      "DECISIONS.md": "6a5a8c2e3dd0ce29b045e73328a61f232d2dc49fbd268929f7634073f1112d7d"
+    },
+    "reconciliation": "Actual completed run supersedes pre-execution core text; root owns integration."
+  },
+  "primary_sources": [
+    "https://raw.githubusercontent.com/cvxpy/cvxpy/v1.7.5/cvxpy/reductions/solvers/conic_solvers/clarabel_conif.py",
+    "https://raw.githubusercontent.com/cvxpy/cvxpy/v1.7.5/cvxpy/problems/problem.py"
+  ],
+  "evidence_sha256": {
+    "experiments/C16_COMMON_MOMENTS_R2/source_lock.json": "a280b09a940b3fe2bf750334217ccee89ff7ccd2987949155a96888dcc979c39",
+    "experiments/C16_COMMON_MOMENTS_R2/release_real_run01.json": "3573327e8e19d6678d3f9e565d870ac05f7cc07d2069dbef0d75c0e2a74a18b9",
+    "experiments/C16_COMMON_MOMENTS_R2/attempt_001_started.json": "eeccbcf26e1c203ab8f5568e3ac0d8d3e124c3fe173a140bcf5b7c09ab89cc5c",
+    "experiments/C16_COMMON_MOMENTS_R2/attempt_001.json": "1322ca9c7541351feb54d4a4e554e46379123b2880d1f659b717931dde78bd1b",
+    "experiments/C16_COMMON_MOMENTS_R2/execution_ledger.json": "3049988359c351dc0f9861d4cac9afc9fb1bc40f5ba003c6a6d07d1e028c0987",
+    "experiments/C16_COMMON_MOMENTS_R2/interpreter_identity_run01.json": "d1e0417120a1f66f1e811ef27c2873d37b70eb01ef603c9537d402e43556d967",
+    "experiments/C16_COMMON_MOMENTS_R2/interpreter_grant_run01.json": "cb1226270edf51a715e99eb73c983d835dac2bc5d0fa5c6cbd822f96e88bc171",
+    "experiments/C16_COMMON_MOMENTS_R2/fixture_result_run01.json": "981d3c8d3d7b5f19f26be247d4b8e879f5475a132174b1d50580652b41f32ee5",
+    "experiments/C16_COMMON_MOMENTS_R2/attempt_001.stdout.txt": "f401e80c34f41a264429c259e829e274df7a55b9fa070b35501641fe3664fdc6",
+    "experiments/C16_COMMON_MOMENTS_R2/attempt_001.stderr.txt": "a62e0c4c7b1edb0ea6b946fc54ee529fe4ae5ef21167b8de5f48067041e474f5",
+    "experiments/C16_COMMON_MOMENTS_R2/run01/pre_fit_binding.json": "78de20f8d500c42ecde7cfe9a344da8e7f311a5165a2f293fd5776fa57f93179",
+    "experiments/C16_COMMON_MOMENTS_R2/run01/inner_01_role.json": "d0fd16388e8a69a7179423b170e4fa26ae4b730a1e232b707f011d251f405eae",
+    "experiments/C16_COMMON_MOMENTS_R2/run01/solve_journal.jsonl": "8b73d8d81b37b6e5f10ca6a7d0d233d0649454efe24c01e6ae5e70ff56353c44",
+    "experiments/C16_COMMON_MOMENTS_R2/run01/failed_solver_certificate.json": "28022d4f218628aaf09920cd743f407ba6d1c55d33bdeb9a9dfe3e8016963002",
+    "experiments/C16_COMMON_MOMENTS_R2/run01/fixture_tiny_certificate.json": "f7067e658d5859cfe0f96e8705d8084bd04d37536b8507f2fc68bb11bf0fd3e5",
+    "experiments/C16_COMMON_MOMENTS_R2/run01/gene_fits/inner_01_C16_COMMON_MOMENT_lambda0p01_g00_moment.json": "cc21fc9c7d22a6fe0f1e29e8b4cebe21924afad3523012dd966d31c96aa4932f",
+    "workstreams/validation_design/C16_R2_IMPLEMENTATION_RESULT_v001.json": "5efaa0da79c145cb1a33fc51850bbae3b0883f45b05e6f1e49c7d6375fc91955",
+    "workstreams/validation_design/C16_R2_IMPLEMENTATION_RESULT_v001.md": "71f2cc2571438a428f22959c0f91e28ed19596054172908c0b2fa11d8ce933db"
+  },
+  "review_md_sha256": "746ee1ecd6235e0dbeecfd3284f50524d51f4eaf119c76dab261b98f86295c06"
+}

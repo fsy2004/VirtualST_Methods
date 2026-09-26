@@ -1,0 +1,28 @@
+{
+  "schema": "virtualst.c16_r2_root_release.v1",
+  "status": "RELEASED",
+  "phase": "real",
+  "attempt": "run01",
+  "issued_utc": "2026-09-26T20:08:07.8488976+00:00",
+  "owner": "01a0debe-7566-76b3-98ef-2e96844bb637",
+  "source_lock_sha256": "a280b09a940b3fe2bf750334217ccee89ff7ccd2987949155a96888dcc979c39",
+  "source_review_json_sha256": "dc40e519053a2e7603d0034e100b173452a126efdb69ea91bc8f0f5e1dc3ffd9",
+  "source_review_md_sha256": "c0201eaade80180085dfcc08100c14d43bb43d74ebdc262b73edab647b24932a",
+  "card": "coordination/hub/C16_R2_NUMERICAL_CONTINUATION_v001.md",
+  "authorization": "D034 D065 D084 D085 D089; exact gene-block continuation, one compound invocation, zero retries",
+  "limits": {
+    "cpu_seconds": 250,
+    "external_wall_seconds": 450,
+    "combined_peak_bytes": 1073741824,
+    "new_output_bytes": 33554432,
+    "numerical_threads": 1,
+    "scientific_gene_solves": 520,
+    "tiny_backend_fixture_solves": 1
+  },
+  "global_prior": {
+    "reserved_cpu_seconds": 373.602795,
+    "wall_seconds": 215.196692,
+    "r1_cpu_reservation_not_measurement": 320
+  },
+  "root_verification": "45/45 hashes matched exact independent acceptance, atomic PID/runtime handshake, original solver/scientific gates unchanged, no previous R2 attempt."
+}

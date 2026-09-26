@@ -1,25 +1,25 @@
 {
   "schema": "virtualst.hub_status.v2",
-  "updated_utc": "2026-09-26T19:47:05.4911775+00:00",
+  "updated_utc": "2026-09-26T21:25:02.640194+00:00",
   "hub_task": "01a0debe-7566-76b3-98ef-2e96844bb637",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "phase": "C16-R1 closed computational uncertainty; C16-R2 exact numerical continuation source construction",
-  "plan_version": "4.27",
-  "plan_sha256": "24ed7147ee20ececf17adece32ef6fbb5544ab1b91434a2029da09aa2365dba1",
+  "phase": "C16 closed negative; C17 common-field reconstruction design only",
+  "plan_version": "4.31",
+  "plan_sha256": "b1a9d18f70ffed36e28e3f9a3ac83709568a1a389f8a2a1ac2568cda1885e85c",
   "historical_status_snapshot": {
     "git_commit": "3c6f8adec61122e569994939390a27bf9e940b34",
     "path": "coordination/HUB_STATUS.json"
   },
   "authoritative_owners": "coordination/ACTIVE_TASKS.json",
-  "latest_recovery": "manifests/context_recovery_hub_v022.json",
+  "latest_recovery": "manifests/context_recovery_hub_v026.json",
   "innovation_priority": "D061: N3 target optimization effect beyond strong actual methods at matched information/risk/cost; borrowed methods/theory allowed, no component-novelty veto",
   "latest_user_amendment": "coordination/hub/USER_BOLDER_DISCOVERY_20260925.json",
   "last_verified_sync": {
-    "commit": "06e2f661026c759cbe892aea90d88cfc3c274dd2",
+    "commit": "95d7a79a26ab67e9e3f5fc530e2859f6cb2cc850",
     "private": true,
-    "receipt": "coordination/hub/C15_PRIVATE_SYNC_v002.json"
+    "receipt": "coordination/hub/C16_PRIVATE_SYNC_v001.json"
   },
-  "sync_status": "C15 result commit06e2f66 pushed and API-verified private; C16 new work not yet committed.",
+  "sync_status": "R2/diagnostic/R3/R4/core pending inspected private synchronization.",
   "server_needed": false,
   "c9": {
     "status": "complete_frozen_development_gate_failed",
@@ -102,11 +102,9 @@
     "implementation_scope": "complete_frozen"
   },
   "pending_agents_or_runs": [
-    "/root/c15_complete: C16 core/tests/runner",
-    "/root/c16_envelope: C16 wrapper/config only",
-    "/root/c15_source_review: C16 source review"
+    "/root/c17_design: changed common-field design only"
   ],
-  "next_action": "Finish and freeze C16 source/config/runtime; release sole9-check-then-real screen after acceptance.",
+  "next_action": "Assess C17 design when complete; no new numerical invocation released.",
   "c13": {
     "agent": "/root/c13_operational_revision",
     "model": "gpt-6-astra",
@@ -245,13 +243,54 @@
     "outer_wall_seconds": 9.5915475
   },
   "c16_r2": {
-    "status": "SOURCE_CONSTRUCTION_NO_INVOCATION",
+    "status": "CLOSED_UNCERTAIN_COMPUTATION_PRE_EVALUATION",
     "card": "coordination/hub/C16_R2_NUMERICAL_CONTINUATION_v001.md",
     "global_prior_reserved_cpu": 373.602795,
     "global_prior_wall": 215.196692,
     "gene_solve_cap": 520,
     "cpu_cap": 250,
     "wall_cap": 450,
-    "root_release": false
+    "root_release": "experiments/C16_COMMON_MOMENTS_R2/release_real_run01.json",
+    "result_review": "coordination/hub/C16_R2_RESULT_REVIEW_v001.json",
+    "global_reserved_cpu_after": 376.227795,
+    "global_wall_after": 225.1978099
+  },
+  "c16_canonical_diagnostic": {
+    "status": "CLOSED_ZERO_SOLVER_DIAGNOSTIC_CONFIRMED_PENALTY_OMISSION",
+    "optimization_calls": 0,
+    "card": "coordination/hub/C16_CANONICAL_DIAGNOSTIC_CARD_v001.md",
+    "result": "coordination/hub/C16_CANONICAL_DIAGNOSTIC_RESULT_v001.md"
+  },
+  "c16_r3": {
+    "global_prior_wall": 229.6751766,
+    "scientific_invocations": 1,
+    "global_prior_reserved_cpu": 377.227795,
+    "status": "CLOSED_UNCERTAIN_COMPUTATION_PRE_EVALUATION",
+    "card": "coordination/hub/C16_R3_OBJECTIVE_CORRECTION_v001.md",
+    "root_release": "experiments/C16_COMMON_MOMENTS_R3/release_real_run01.json",
+    "result_review": "coordination/hub/C16_R3_RESULT_REVIEW_v001.json",
+    "global_reserved_cpu_after": 379.93092,
+    "global_wall_after": 251.5211766
+  },
+  "c16_r4": {
+    "status": "CLOSED_FAIL_DESCRIPTIVE",
+    "card": "coordination/hub/C16_R4_APPROXIMATE_POLICY_v001.md",
+    "global_prior_reserved_cpu": 379.93092,
+    "global_prior_wall": 251.5211766,
+    "scientific_invocations": 1,
+    "root_release": "experiments/C16_COMMON_MOMENTS_R4/release_real_run01.json",
+    "result": "experiments/C16_COMMON_MOMENTS_R4/run01/descriptive_summary.json",
+    "result_receipt": "workstreams/validation_design/C16_R4_IMPLEMENTATION_RESULT_v001.json",
+    "global_reserved_cpu_after": 390.509045,
+    "global_conservative_wall_after": 299.1131766,
+    "result_review": "coordination/hub/C16_R4_RESULT_REVIEW_v001.json",
+    "result_review_status": "ACCEPT_COMPLETED_FAIL_DESCRIPTIVE"
+  },
+  "c17": {
+    "status": "DESIGN_ONLY_NO_NUMERICAL_RELEASE",
+    "agent": "/root/c17_design",
+    "model": "gpt-6-astra",
+    "effort": "ultra",
+    "prompt": "coordination/hub/C17_METHOD_RECONSTRUCTION_PROMPT_v001.md"
   }
 }

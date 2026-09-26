@@ -1,0 +1,8 @@
+{"schema":"virtualst.c16_r2_solve_event.v1","event":"before","index":1,"phase":"fixture","role":"literal","arm":"TINY_PSD","lambda":null,"gene_index":null,"gene_id":null,"stage":"backend"}
+{"schema":"virtualst.c16_r2_solve_event.v1","event":"backend_accepted","index":1,"backend_status":"Solved","cvxpy_status":"optimal","r_prim":1.9692785836610782e-13,"r_dual":2.6076175064965367e-12,"obj_val":1.1678353179997438e-20,"obj_val_dual":-5.347565413323817e-10}
+{"schema":"virtualst.c16_r2_solve_event.v1","event":"accepted","index":1,"validation":"original objective/epigraph and applicable PSD/tau checks passed; gene certificate persisted"}
+{"schema":"virtualst.c16_r2_solve_event.v1","event":"before","index":2,"phase":"science","role":"inner_01","arm":"C16_COMMON_MOMENT","lambda":0.01,"gene_index":0,"gene_id":"ENSG00000255823","stage":"moment"}
+{"schema":"virtualst.c16_r2_solve_event.v1","event":"backend_accepted","index":2,"backend_status":"Solved","cvxpy_status":"optimal","r_prim":1.8448520200783894e-09,"r_dual":2.0279277381869673e-10,"obj_val":0.18366846363503028,"obj_val_dual":0.18366846375704435}
+{"schema":"virtualst.c16_r2_solve_event.v1","event":"accepted","index":2,"validation":"original objective/epigraph and applicable PSD/tau checks passed; gene certificate persisted"}
+{"schema":"virtualst.c16_r2_solve_event.v1","event":"before","index":3,"phase":"science","role":"inner_01","arm":"C16_COMMON_MOMENT","lambda":0.1,"gene_index":0,"gene_id":"ENSG00000255823","stage":"moment"}
+{"schema":"virtualst.c16_r2_solve_event.v1","event":"rejected","index":3,"backend_status":"AlmostSolved","cvxpy_status":"optimal_inaccurate","r_prim":1.3757543671521414e-08,"r_dual":1.8068223249442583e-09,"obj_val":0.24498807139985193,"obj_val_dual":0.24498807261683442}

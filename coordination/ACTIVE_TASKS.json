@@ -17,27 +17,35 @@
   "active": [
     {
       "model": "gpt-6-sol",
-      "scope": "C16-R2 module/test/runner/lock/results only",
+      "scope": "C16_R4_IMPLEMENTATION_RESULT_v001.md/json only",
       "agent": "/root/c15_complete",
-      "status": "source_construction_no_invocation",
+      "status": "complete_frozen_no_execution",
       "effort": "ultra",
       "dispatch_accepted": true
     },
     {
       "model": "gpt-6-astra",
-      "scope": "C16_RESULT_REVIEW_v001 then C16_R2_SOURCE_REVIEW_v001",
+      "scope": "C16_R4_RESULT_REVIEW_v001.md/json only",
       "agent": "/root/c15_source_review",
-      "status": "result_closeout_and_narrow_source_review",
+      "status": "complete_frozen_no_execution",
       "effort": "ultra",
       "dispatch_accepted": true
     },
     {
-      "status": "source_construction_no_invocation",
+      "status": "complete_frozen_no_execution",
       "dispatch_accepted": true,
       "agent": "/root/c16_envelope",
       "model": "gpt-6-sol",
-      "scope": "C16-R2 wrapper/config/manifest and C16_RESOURCE_DIAGNOSIS_v001",
+      "scope": "R4 wrapper/config/manifest only",
       "effort": "ultra"
+    },
+    {
+      "agent": "/root/c17_design",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "scope": "workstreams/method_innovation/C17_COMMON_FIELD_DESIGN_v001.md/json",
+      "status": "design_only_no_execution",
+      "dispatch_accepted": true
     }
   ],
   "frozen": [

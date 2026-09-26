@@ -1,0 +1,94 @@
+{
+  "schema": "virtualst.c16_r3_source_review.v1",
+  "date": "2026-09-27",
+  "reviewer": "/root/c15_source_review",
+  "status": "ACCEPT_SOURCE_FOR_EXACT_ROOT_RELEASE",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "review_markdown": {
+    "path": "coordination/hub/C16_R3_SOURCE_REVIEW_v001.md",
+    "sha256": "3f86d17e67afbfb80111afeb38ca70a938e14de2707ae7816e4e28525240b41b"
+  },
+  "source_lock": {
+    "path": "experiments/C16_COMMON_MOMENTS_R3/source_lock.json",
+    "sha256": "dee8800211546779c0ef89eea74750a13da79b5a55aed7d9c4a471a4cc04db1f",
+    "members_checked": 58,
+    "hash_mismatches": [],
+    "distinct_required_paths": 31,
+    "missing_required_paths": []
+  },
+  "active_source_sha256": {
+    "core": "39ccf2818140204e2e37553b5e48e24b8f10d9b86532aea741004abb17bce861",
+    "tests": "2a261eda535b1b01a7916fe09e16373479b62dbf74c00fd86df5b71b6b9c10cc",
+    "runner": "4c7baa49776be5056f3fa41ded39244786ca2c9ee5931fe8290d4ad5ab2d39f8",
+    "wrapper": "fc6ed2b7bd012ea4ef2758866817681804909f6c31c49da87ff88ee93e065e3c",
+    "config": "13464ae8fd69d62cd25beed8aa6395537cf7f3510bb36bd648fba1e4fc3949f4",
+    "input_manifest": "e2c34238b78aad38b8bdca520ff04ae65899547fc8abd4a82204f2d0aaa638f2"
+  },
+  "scope": "Changed representation, objective certificate, production regression, active routing and accounting only; settled scientific-role review reused",
+  "checks": {
+    "exact_frobenius_and_psd_model": true,
+    "backend_canonical_offset_chain_original_binding": true,
+    "rejection_evidence": true,
+    "aggregate_uses_mapped_backend": true,
+    "production_builder_regression": true,
+    "active_r3_core_and_fixture_paths": true,
+    "fixture_functions": 10,
+    "tiny_solver_calls_max": 1,
+    "science_solver_calls_max": 520,
+    "nuisance_fits": 5,
+    "scientific_arms": 14,
+    "genuine_controls": 13,
+    "checkpoint_before_evaluation_unchanged": true,
+    "common_final_controller_cpu_snapshot": true,
+    "prior_attempt_count": 0
+  },
+  "resolved_blockers": [
+    "Copied runner R2 active core/test paths corrected before release",
+    "Required frozen R2 source_lock.json added; 57-member draft superseded"
+  ],
+  "open_blockers": [],
+  "limits": {
+    "whole_cpu_seconds": 250,
+    "external_wall_seconds": 450,
+    "peak_bytes": 1073741824,
+    "output_bytes": 33554432,
+    "prior_reserved_cpu_seconds": 377.227795,
+    "prior_wall_seconds": 229.6751766,
+    "invocations": 1,
+    "retries": 0
+  },
+  "reviewer_actions": {
+    "source_reads_and_hashing_only": true,
+    "scientific_imports": 0,
+    "tests": 0,
+    "solver_calls": 0,
+    "native_or_evaluation_arrays_read": 0,
+    "source_edits": 0,
+    "git_changes": 0
+  },
+  "recovery": {
+    "complete_read": [
+      "USER_RESEARCH_PROMPT.md",
+      "PLAN.md",
+      "STATE.md",
+      "coordination/hub/C16_R3_OBJECTIVE_CORRECTION_v001.md"
+    ],
+    "decisions_read": [
+      "D034",
+      "D090",
+      "D091"
+    ],
+    "plan_version": "4.29",
+    "git_branch": "main",
+    "git_head": "95d7a79a26ab67e9e3f5fc530e2859f6cb2cc850",
+    "dirty_ownership": "Root core/Git; Sol R3 source/runner/lock; helper R3 envelope; reviewer only this MD/JSON; unrelated dirty state preserved",
+    "sha256": {
+      "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "PLAN.md": "a0aae7dfcc1f33514a67185fa86ec0049ab71ce485073d3ec50d999bb498c4c5",
+      "STATE.md": "d2f1123a3b370fe143f69130ed8c333d90d5b0a67d9fc76c4b33759bb13ade83",
+      "DECISIONS.md": "a559a44fa8b4356b1a8a998174544a21fcd3edd83acebcd543cf4407c2b5213a",
+      "coordination/hub/C16_R3_OBJECTIVE_CORRECTION_v001.md": "c94909f86bd1501be9ed142c1fa240d0ce08ad075d6c3c01dd2cdd96fe09d618"
+    },
+    "reconciliation": "D091 restores the same declared objective after a demonstrated implementation defect. R1/R2/diagnostic remain closed; last efficacy outcome remains C15-R2 negative. This acceptance authorizes no numerical invocation itself."
+  }
+}

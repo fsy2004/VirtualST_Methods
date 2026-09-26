@@ -1,0 +1,15 @@
+# N3 continuation handoff
+
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; launcher directories are not research repositories. Root hub01a0debe-7566-76b3-98ef-2e96844bb637 owns core/Git; predecessors frozen. After compaction fully read USER_RESEARCH_PROMPT.md and current PLAN.md, then STATE, D034/latest decisions, active card/source and evidence; save a new versioned recovery. English artifacts; Chinese conversation.
+
+L0 remains substantive common-field molecular C/G/H improvement at matched lawful information, patient risk and measurement cost. D065/D084 require actual method improvement and the smallest fair comparison, without repetitive audits or invented successes. N1 backup, A1-A3 frozen.
+
+PLAN4.28/D090: C16-R1 and R2 are closed before evaluation. R2's9 literals and tiny1 pass; exact two science calls for inner_01 candidate gene0 at lambda0.01 implementation-accepted and lambda0.1 AlmostSolved/rejected. One nuisance; zero complete grid/arm/fit checkpoint/evaluation/C/G/H outcome. R2 source/results/reviews are immutable. Accepted gene objective mapping is unresolved: raw0.18366846363503028 vs reconstructed0.45598183545226245, missing canonical offset; expression-versus-problem.value is not independent. Do not assert an M bug or causal explanation before evidence.
+
+Immediate authorized work: C16_CANONICAL_DIAGNOSTIC_CARD_v001, one zero-solver fixed-point conversion diagnostic. Sol /root/c15_complete owns experiments/C16_CANONICAL_DIAGNOSTIC/diagnose.py, root wrapper/release/core/Git, Astra /root/c15_source_review narrow source check. No invocation before root hash release; no scientific optimization or native/evaluation read. At most10CPU/30wall/512MiB/2MiB, one process, no retry. Exact next dependency: read completed script, freeze source/wrapper, run once, distinguish constant offset from variable-dependent missing penalty. Only a demonstrated defect can motivate a separately prospective correction; no automatic R3/tolerance relaxation.
+
+Global before diagnostic376.227795 reservedCPU/225.1978099wall under900/1800. Retain R1's320CPU reservation (real interpreter unmonitored), R2 component-sum2.625 and full outerwall10.0011179; raw receipt2.609375 remains unchanged. R2 actual interpreter PID10504 verified, peak362815488B, outputs253326B. No server needed.
+
+C15-R2 remains last scientific result FAIL_DESCRIPTIVE allC/G/H. The C16 model, same patients/genes/query endpoints/sharedlambda and13 genuine controls remain; calibrationn0/qInfinity/zero calibrated claims, adaptive development and unmet original initial-effect/realS5 requirements persist.
+
+Last verified local/private main95d7a79a26ab67e9e3f5fc530e2859f6cb2cc850; R2 source/results and subsequent core dirty. Root performs scoped secret/diff/byte checks then ordinary private sync. Keep native data, fitted coefficients and raw solver vectors local. Core4.27 snapshot archive/20260927_c16_r2_core_before/INDEX.json; root recoveryv023 is historical pre-D090. D085 permits necessary local installs/downloads/subagents; no other remote/public/server scope implied.

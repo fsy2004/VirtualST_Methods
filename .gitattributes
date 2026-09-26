@@ -148,3 +148,12 @@ tests/test_c15_nativefield_adapter.py -text
 tests/test_c15_nativefield_relation.py -text
 experiments/C15_HEADROOM/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 experiments/C15_REAL_NATIVE/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve reviewed C15-R2 and original failure snapshots byte for byte.
+src/c15_nativefield_adapter_r2.py -text
+tests/test_c15_nativefield_lineage_r2.py -text
+experiments/C15_REAL_NATIVE_R2/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archive/20260927_c15_r1_source_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archive/20260927_hub_recovery/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archive/20260927_plan_history/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archive/20260927_c15_r2_core_before/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

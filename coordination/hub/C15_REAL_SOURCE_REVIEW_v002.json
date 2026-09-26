@@ -1,0 +1,62 @@
+{
+  "schema": "virtualst.c15_r1_final_source_review.v2",
+  "owner": "/root/c15_source_review",
+  "date": "2026-09-27",
+  "repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "decision": "ACCEPTED",
+  "source_lock_path": "experiments/C15_REAL_NATIVE/source_lock.json",
+  "source_lock_sha256": "7e67fe6d0f0386afecda9326a90b1cf5dc3ed4c56bc14c8c45ab9cd457536c7f",
+  "bound_sha256": {
+    "src/c15_nativefield_adapter.py": "52d017c3e8ca88f0ccbea7f9326692736c56ea874a2606ba58c38cb38f5e4ad1",
+    "src/c15_nativefield_relation.py": "c91e503a18aee88267b2ff920dfd40efe37c9e75924d5d2ffd9bee2288f7f8dc",
+    "tests/test_c15_nativefield_adapter.py": "5a6786ff19680cdbf09d0a5c0b16bd4ce18a48053c31e7cfdef5511d598c9ecf",
+    "tests/test_c15_nativefield_relation.py": "a70ded4d950e7c659f89892e73167acfc6438a1f9e9152e572e219df645c951a",
+    "experiments/C15_REAL_NATIVE/run_c15_native.py": "732c3d5bc155078d74f63b326a2452cea9f4f24ceab815bfe55dd7ee400dbcb2",
+    "experiments/C15_REAL_NATIVE/invoke_c15_native.ps1": "fc547fe28e7cc7b74054d5e14d7ebe8c8d045aa442d569b89a48d77b2b08bf84",
+    "experiments/C15_REAL_NATIVE/execution_config.json": "3f29e9d083878ed8e8c71314ceb4b16769a1f76b189b0a122fd537dd86fb7d12",
+    "experiments/C15_REAL_NATIVE/input_manifest.json": "e2c34238b78aad38b8bdca520ff04ae65899547fc8abd4a82204f2d0aaa638f2",
+    "coordination/hub/C15_REAL_EXECUTION_CARD_v001.md": "a6dd1dc7b44635efc72dac4f8fc85ec632a425908efca30dbcc6ee6283c0f804",
+    "coordination/hub/C15_REAL_PRECISION_v001.md": "0077bb98ba3dc4f2d918db41578b45d9acb0f832b98e63d8762ac3ca2ba97da4",
+    "workstreams/method_innovation/C15_RECONSTRUCTION_v001.md": "943b86db074fe2a6572bc611026203897fe40742a0b791ba4edf5175e4dca8dc",
+    "workstreams/validation_design/C15_INPUT_INTERFACE_v001.md": "65519ec6231abea95ef7f523427f1df4b43197b9bcbc832989d448d366b0c95e",
+    "coordination/hub/C15_INPUT_INTERFACE_ERRATA_v001.md": "df041ccf1260134ce1aae644be3e08dfd529a4e1723d37bd7f004796fab36aad",
+    "src/r0_readout.py": "0b688c76f91d72230dd1d70c2e97323a14cbf0711f6339d05a2e3badbb336712"
+  },
+  "live_hash_mismatches": [],
+  "remaining_source_blockers": [],
+  "contract": "Accepted C15_REAL_CONTRACT_REVIEW_v001 plus frozen execution/precision/section9",
+  "validated_scope": [
+    "deployment/truth and exact support roles",
+    "LOPO-only learned preprocessing",
+    "all required controls and penalized ridge",
+    "native C/G/H truth and cost",
+    "fit checkpoint before evaluation",
+    "durable evaluation marker and repair boundary",
+    "cumulative external resource and invocation controls",
+    "unchanged descriptive gate and ncal0"
+  ],
+  "resolved_findings": [
+    "durable evaluation-access marker",
+    "run02 marker hashes its own path",
+    "post-exit CPU/wall/peak/output checks",
+    "resource stop closes card",
+    "receipt/ledger output reserve"
+  ],
+  "numerical_invocations_by_reviewer": 0,
+  "imports_tests_fits_or_evaluation_rna_by_reviewer": false,
+  "release_scope": "Root may release charged fixtures; real phase follows accepted fixtures and root release under identical bound sources and cumulative original cap.",
+  "resource_limits": {
+    "numerical_threads": 1,
+    "external_wall_seconds": 300,
+    "planned_invocations": 2,
+    "memory_mib": 512,
+    "cpu_seconds": 200,
+    "pre_evaluation_repair_max": 1,
+    "output_mib": 32
+  },
+  "runtime_limit": "External 100ms polling with final OS-peak checks; conservative sum-of-peaks memory. Feasibility unmeasured. Root preserves source bytes and accepts actual receipts.",
+  "h_interpretation": "For true conditional moments E[Y' M Y|X]=m' M m+tr(M Sigma); MAE targets a conditional median. Fitted mean fields do not establish these moments. Frozen measured within-quadrant H stays unchanged.",
+  "research_claim": "Adaptive descriptive only; independent ncal0, qInfinity, zero calibrated useful claims; no original effect/risk/realS5 pass.",
+  "recovery": "manifests/context_recovery_c15_source_review_v002.json",
+  "markdown_sha256": "066b10b2cb8365f4b4361c74a8fee0889e8f10f51456abe08ce26181057afb6f"
+}

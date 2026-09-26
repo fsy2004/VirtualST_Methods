@@ -2,14 +2,14 @@
 
 Research toward a substantive histology-to-spatial-expression improvement. N3 seeks useful regional molecular contrasts, gradients and heterogeneity reports on new patients under explicit information, patient-risk and physical-cost constraints. Nature Methods is a design standard, not an achieved rating.
 
-PLAN4.22 is active. C14-C7 completed all nine learned arms and independent replay, failed useful-effect/applicability gates, and is closed. C15 has frozen one32-coefficient native-field relation screen on realR0fold0, with molecular magnitudes, gradients, within-regionheterogeneity, fullnative ridge and directfunctional controls; sourceimplementation is underway. A separate prospective saved-probability LP checks remaining population utility headroom in the unchanged narrow C7 task; it supplies no efficacy result. Existing R0 native fields support limited within-fold real comparisons, but independent common-predictor calibration/evaluation roles remain unresolved. No initial effect or real-patient S5 pass exists. Borrowed mathematics is welcome; a paradigm name or program test does not establish benefit.
+PLAN4.25 is active. C15 completed18/18 checks and its eleven-arm real fold0 comparison, then failed the prespecified C/G/H descriptive improvement rule. Candidate normalized errors were0.424219/0.160027/0.683832, versus best-control0.392405/0.159512/0.298558. This32-coefficient native correction is closed. A changed common-object C16 design is in progress; no C16 run is released. C14-C7 and C15-H1 are also closed with their negative/limited evidence preserved. Independent final calibration remains absent, and no initial mainline or full real-patient S5 pass exists.
 
 ## Current entry points
 
 - USER_RESEARCH_PROMPT.md: full mandate; AGENTS.md: recovery and evidence rules.
 - PLAN.md / STATE.md / HANDOFF_N3.md: current route, exact work and ownership.
-- DECISIONS.md: D061 effect criterion, D064-D067 basic-gate priority/persistence/bolder discovery, D068-D082 negative results, exclusive transfer and current reconstruction.
-- coordination/hub/C14_C7_HUB_CLOSEOUT_v001.md/json: closed nine-arm failure; C15_HEADROOM_CARD_v001.md: new finite diagnostic. C15 method and input-interface work is in workstreams/.
+- DECISIONS.md: D061 effect criterion, D064-D067 persistence, D084 method-first priority, D085 installation/download authorization, D087 completed C15 failure and reconstruction.
+- workstreams/validation_design/C15_R2_RESULT_v001.md/json and coordination/hub/C15_R2_RESULT_REVIEW_v001.md/json: actual real comparison and independent saved-result review. experiments/C15_REAL_NATIVE_R2/ retains exact source/config/attempt/summary records.
 - workstreams/validation_design/C13_IMPLEMENTATION_RESULT_v001.md and experiments/C13_REPORT_PLANNING/: closed implementation, exact attempts and limitations.
 - coordination/HUB_STATUS.json: actual task progress and sync status.
 - archive/20260925_plan_history/INDEX.json: superseded plan/core snapshots, preserved with hashes.

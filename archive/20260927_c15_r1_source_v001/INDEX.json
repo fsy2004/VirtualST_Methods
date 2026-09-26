@@ -1,0 +1,64 @@
+{
+  "schema": "virtualst.c15_r1_source_snapshot.v1",
+  "recorded_utc": "2026-09-26T17:47:58.0443941Z",
+  "purpose": "Exact pre-invocation source bytes retained for any demonstrated implementation failure; no raw data copied",
+  "files": [
+    {
+      "path": "src/c15_nativefield_adapter.py",
+      "sha256": "52d017c3e8ca88f0ccbea7f9326692736c56ea874a2606ba58c38cb38f5e4ad1"
+    },
+    {
+      "path": "src/c15_nativefield_relation.py",
+      "sha256": "c91e503a18aee88267b2ff920dfd40efe37c9e75924d5d2ffd9bee2288f7f8dc"
+    },
+    {
+      "path": "tests/test_c15_nativefield_adapter.py",
+      "sha256": "5a6786ff19680cdbf09d0a5c0b16bd4ce18a48053c31e7cfdef5511d598c9ecf"
+    },
+    {
+      "path": "tests/test_c15_nativefield_relation.py",
+      "sha256": "a70ded4d950e7c659f89892e73167acfc6438a1f9e9152e572e219df645c951a"
+    },
+    {
+      "path": "experiments/C15_REAL_NATIVE/run_c15_native.py",
+      "sha256": "732c3d5bc155078d74f63b326a2452cea9f4f24ceab815bfe55dd7ee400dbcb2"
+    },
+    {
+      "path": "experiments/C15_REAL_NATIVE/invoke_c15_native.ps1",
+      "sha256": "fc547fe28e7cc7b74054d5e14d7ebe8c8d045aa442d569b89a48d77b2b08bf84"
+    },
+    {
+      "path": "experiments/C15_REAL_NATIVE/execution_config.json",
+      "sha256": "3f29e9d083878ed8e8c71314ceb4b16769a1f76b189b0a122fd537dd86fb7d12"
+    },
+    {
+      "path": "experiments/C15_REAL_NATIVE/input_manifest.json",
+      "sha256": "e2c34238b78aad38b8bdca520ff04ae65899547fc8abd4a82204f2d0aaa638f2"
+    },
+    {
+      "path": "coordination/hub/C15_REAL_EXECUTION_CARD_v001.md",
+      "sha256": "a6dd1dc7b44635efc72dac4f8fc85ec632a425908efca30dbcc6ee6283c0f804"
+    },
+    {
+      "path": "coordination/hub/C15_REAL_PRECISION_v001.md",
+      "sha256": "0077bb98ba3dc4f2d918db41578b45d9acb0f832b98e63d8762ac3ca2ba97da4"
+    },
+    {
+      "path": "workstreams/method_innovation/C15_RECONSTRUCTION_v001.md",
+      "sha256": "943b86db074fe2a6572bc611026203897fe40742a0b791ba4edf5175e4dca8dc"
+    },
+    {
+      "path": "workstreams/validation_design/C15_INPUT_INTERFACE_v001.md",
+      "sha256": "65519ec6231abea95ef7f523427f1df4b43197b9bcbc832989d448d366b0c95e"
+    },
+    {
+      "path": "coordination/hub/C15_INPUT_INTERFACE_ERRATA_v001.md",
+      "sha256": "df041ccf1260134ce1aae644be3e08dfd529a4e1723d37bd7f004796fab36aad"
+    },
+    {
+      "path": "src/r0_readout.py",
+      "sha256": "0b688c76f91d72230dd1d70c2e97323a14cbf0711f6339d05a2e3badbb336712"
+    }
+  ],
+  "source_lock_sha256": "7e67fe6d0f0386afecda9326a90b1cf5dc3ed4c56bc14c8c45ab9cd457536c7f"
+}

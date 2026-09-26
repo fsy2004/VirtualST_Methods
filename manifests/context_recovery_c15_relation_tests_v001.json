@@ -1,0 +1,75 @@
+{
+  "schema": "virtualst.c15-r1.relation-test-recovery.v001",
+  "repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "purpose": "source-only literal C15-R1 relation fixture authorship",
+  "required_context_read": [
+    "entire active USER_RESEARCH_PROMPT.md",
+    "entire active PLAN.md",
+    "STATE.md",
+    "D034",
+    "D037",
+    "D079-D082",
+    "C15 section 9",
+    "C15 real card and precision"
+  ],
+  "files": [
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "bytes": 32877,
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 21437,
+      "sha256": "d7016aa43445dd22faddc7215d5b99a6205bcfb3443cf635a9e05782b8ef657e"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 3863,
+      "sha256": "a9c6ec3240e7823805133bdf906099b53e23cd10a2814e0e18c9bffbbe535de5"
+    },
+    {
+      "path": "DECISIONS.md",
+      "bytes": 166060,
+      "sha256": "84575fd335e8b3429d0cb7f047ee332368799c4dbcde534d9e882a09a71b7f3f"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 8536,
+      "sha256": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f"
+    },
+    {
+      "path": "coordination/hub/C15_REAL_EXECUTION_CARD_v001.md",
+      "bytes": 8504,
+      "sha256": "a6dd1dc7b44635efc72dac4f8fc85ec632a425908efca30dbcc6ee6283c0f804"
+    },
+    {
+      "path": "coordination/hub/C15_REAL_PRECISION_v001.md",
+      "bytes": 4723,
+      "sha256": "0077bb98ba3dc4f2d918db41578b45d9acb0f832b98e63d8762ac3ca2ba97da4"
+    },
+    {
+      "path": "workstreams/method_innovation/C15_RECONSTRUCTION_v001.md",
+      "bytes": 49459,
+      "sha256": "943b86db074fe2a6572bc611026203897fe40742a0b791ba4edf5175e4dca8dc"
+    },
+    {
+      "path": "workstreams/validation_design/C15_INPUT_INTERFACE_v001.md",
+      "bytes": 11212,
+      "sha256": "65519ec6231abea95ef7f523427f1df4b43197b9bcbc832989d448d366b0c95e"
+    },
+    {
+      "path": "src/c15_nativefield_adapter.py",
+      "bytes": 27435,
+      "sha256": "fe808eb6adee38fa7f1dd0f896503e85205c1cf6e7933920cb9cada515fde692"
+    },
+    {
+      "path": "tests/test_c15_nativefield_relation.py",
+      "bytes": 10884,
+      "sha256": "36cf98457575b954f3a398dd1fd6bedd349e4a45e6a7de65ca48d05deec3357e"
+    }
+  ],
+  "imports_or_tests_executed": false,
+  "scientific_outcomes_read": false,
+  "note": "No source or core files edited by relation-test subagent; parent retains numerical execution and acceptance."
+}

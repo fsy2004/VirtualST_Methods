@@ -1,0 +1,26 @@
+{
+  "schema": "virtualst.c15_r1_execution_config.v1",
+  "card": "coordination/hub/C15_REAL_EXECUTION_CARD_v001.md",
+  "precision": "coordination/hub/C15_REAL_PRECISION_v001.md",
+  "fold": 0,
+  "point_arm": "local_plus_section_mean",
+  "fit_patients": ["BC24223", "BC24044", "BC23508", "BC23450"],
+  "evaluation_patients": ["BC23270", "BC23944", "BC23895", "BC23377", "BC23903"],
+  "lambdas": [0.01, 0.1, 1.0],
+  "lambda_tie_tolerance": 1e-10,
+  "alpha": 0.05,
+  "final_calibration_patients": 0,
+  "primary_family_sizes": {"C": 7, "G": 2, "H": 4},
+  "native_arms": [
+    "C15_RELATION", "FROZEN_MAIN", "FROZEN_LOCAL", "FROZEN_DIRECTED_SMOOTH",
+    "SYMMETRIC_SPATIAL", "IMAGE_CONDUCTANCE", "AFFINE", "LOCAL_SPATIAL", "FULL_NATIVE"
+  ],
+  "direct_arm": "DIRECT_FUNCTIONAL",
+  "identity_arm": "CANDIDATE_IDENTITY",
+  "native_h_semantics": "population spot variance within each original quadrant",
+  "native_spot_weight_assumption": "equal nominal capture support",
+  "coordinate_unit": "saved source pixels; estimated mpp is not scanner-calibrated",
+  "limits": {"cpu_seconds_all_attempts": 200, "wall_seconds_all_attempts": 300,
+             "peak_working_set_mib": 512, "new_output_mib": 32, "numerical_threads": 1},
+  "allowed_invocations": {"fixture": 1, "real": 1, "pre_evaluation_repair_max": 1}
+}

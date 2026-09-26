@@ -47,3 +47,8 @@
 !experiments/C13_REPORT_PLANNING/C13B1_*_stderr.log
 Thumbs.db
 .DS_Store
+
+# C15 fitted objects and data-rich native/function outputs stay local.
+/experiments/C15_REAL_NATIVE*/run*/fit_checkpoint.json
+/experiments/C15_REAL_NATIVE*/run*/function_rows.json
+/experiments/C15_REAL_NATIVE*/run*/support_ledger.json

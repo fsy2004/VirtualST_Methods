@@ -1,0 +1,60 @@
+{
+  "schema": "virtualst.c15_r1_pre_evaluation_repair_review.v1",
+  "owner": "/root/c15_source_review",
+  "decision": "ACCEPTED",
+  "date": "2026-09-27",
+  "source_lock_sha256": "d329f571f07d31812d89f808f9478411ee445d53fcc28c45ac2d7a34ea0b4b15",
+  "prior_lock_sha256": "7e67fe6d0f0386afecda9326a90b1cf5dc3ed4c56bc14c8c45ab9cd457536c7f",
+  "failed_attempt_receipt_sha256": "e7661b4c9c409d01cf0ebc9f9c7b46278762d538a1e968988ed9f7f097c5d7be",
+  "charged_failed_attempt": {
+    "assertions_executed": 0,
+    "evaluation_opened": false,
+    "resource_stop": false,
+    "exit_code": 1,
+    "external_wall_seconds": 3.4188663,
+    "cpu_seconds": 0.484375
+  },
+  "changed_files": [
+    "tests/test_c15_nativefield_adapter.py",
+    "tests/test_c15_nativefield_relation.py",
+    "experiments/C15_REAL_NATIVE/run_c15_native.py"
+  ],
+  "live_hash_mismatches": [],
+  "all_bound_hashes": {
+    "src/c15_nativefield_adapter.py": "52d017c3e8ca88f0ccbea7f9326692736c56ea874a2606ba58c38cb38f5e4ad1",
+    "src/c15_nativefield_relation.py": "c91e503a18aee88267b2ff920dfd40efe37c9e75924d5d2ffd9bee2288f7f8dc",
+    "tests/test_c15_nativefield_adapter.py": "be0c41107d47c1843481a157ef72e18f323ffb88d880035f940b0bb245e9c147",
+    "tests/test_c15_nativefield_relation.py": "2c9773b1aa26ddc94d46b9499e909f4ce3a428cc4e62f9d85be6057bc14e4db4",
+    "experiments/C15_REAL_NATIVE/run_c15_native.py": "241774fd4aed4422cddddae5ef61fd9b5ea11e3b30ed1882c36bf3aedc682d60",
+    "experiments/C15_REAL_NATIVE/invoke_c15_native.ps1": "fc547fe28e7cc7b74054d5e14d7ebe8c8d045aa442d569b89a48d77b2b08bf84",
+    "experiments/C15_REAL_NATIVE/execution_config.json": "3f29e9d083878ed8e8c71314ceb4b16769a1f76b189b0a122fd537dd86fb7d12",
+    "experiments/C15_REAL_NATIVE/input_manifest.json": "e2c34238b78aad38b8bdca520ff04ae65899547fc8abd4a82204f2d0aaa638f2",
+    "coordination/hub/C15_REAL_EXECUTION_CARD_v001.md": "a6dd1dc7b44635efc72dac4f8fc85ec632a425908efca30dbcc6ee6283c0f804",
+    "coordination/hub/C15_REAL_PRECISION_v001.md": "0077bb98ba3dc4f2d918db41578b45d9acb0f832b98e63d8762ac3ca2ba97da4",
+    "workstreams/method_innovation/C15_RECONSTRUCTION_v001.md": "943b86db074fe2a6572bc611026203897fe40742a0b791ba4edf5175e4dca8dc",
+    "workstreams/validation_design/C15_INPUT_INTERFACE_v001.md": "65519ec6231abea95ef7f523427f1df4b43197b9bcbc832989d448d366b0c95e",
+    "coordination/hub/C15_INPUT_INTERFACE_ERRATA_v001.md": "df041ccf1260134ce1aae644be3e08dfd529a4e1723d37bd7f004796fab36aad",
+    "src/r0_readout.py": "0b688c76f91d72230dd1d70c2e97323a14cbf0711f6339d05a2e3badbb336712"
+  },
+  "original_test_counts": {
+    "total": 17,
+    "adapter": 7,
+    "relation": 10
+  },
+  "new_test_counts": {
+    "total": 17,
+    "adapter": 7,
+    "relation": 10
+  },
+  "exact_test_names_and_order_preserved": true,
+  "assertions_inputs_expected_values_tolerances_preserved": true,
+  "exception_types_and_match_patterns_preserved": true,
+  "runtime_success_requires": "all 17 functions, wasSuccessful, zero skipped",
+  "scientific_sources_configuration_wrapper_changed": false,
+  "reviewer_invocations": 0,
+  "release_scope": "Only fixture run02 (invocation2, unique repair); after accepted fixtures only real run01 invocation3 remains.",
+  "blockers": [],
+  "failed_source_snapshot": "archive/20260927_c15_r1_source_v001",
+  "inherited_source_acceptance": "coordination/hub/C15_REAL_SOURCE_REVIEW_v002.json",
+  "markdown_sha256": "df9573239cfcd997a444f81298722b5faeef5fd46458b9b03d7c96f1417bd7c7"
+}

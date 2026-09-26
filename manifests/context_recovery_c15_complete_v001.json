@@ -1,0 +1,35 @@
+{
+  "schema": "virtualst.context_recovery.c15_complete.v001",
+  "created_utc": "2026-09-26T17:36:41.7791813+00:00",
+  "repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "branch": "main",
+  "head": "c23dcc958a8a8a115a5ba63ff5c1917a701c4e1a",
+  "parent_hub": "01a0debe-7566-76b3-98ef-2e96844bb637",
+  "scope": "C15-R1 source and external resource wrapper only",
+  "full_read_sha256": {
+    "AGENTS.md": "cfbf1d37aab623777f40a966faa0d899f4b2f5ea52131be72cceb8dfc3b5af6f",
+    "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "PLAN.md": "72092e6e7d3e6a4ebc6ca3202b1ebc239cce1b7af29d0cbc126822df670354f3",
+    "STATE.md": "0c7b5fbd6e459e74bb5e450fdf5baa4e431bf83ece1ca3e2db84feae5a2efd2b",
+    "HANDOFF_N3.md": "17a54d19b50d9da5158c3eb7ecfb5380814268aebe3d009017969e0442fa7710",
+    "DECISIONS.md": "8f4b16a42ad874abd3f018a4559a1cabad0ac4f88d855c4c24192dbfbeaac50a",
+    "coordination/hub/C15_REAL_EXECUTION_CARD_v001.md": "a6dd1dc7b44635efc72dac4f8fc85ec632a425908efca30dbcc6ee6283c0f804",
+    "coordination/hub/C15_REAL_PRECISION_v001.md": "0077bb98ba3dc4f2d918db41578b45d9acb0f832b98e63d8762ac3ca2ba97da4",
+    "workstreams/method_innovation/C15_RECONSTRUCTION_v001.md": "943b86db074fe2a6572bc611026203897fe40742a0b791ba4edf5175e4dca8dc",
+    "workstreams/validation_design/C15_INPUT_INTERFACE_v001.md": "65519ec6231abea95ef7f523427f1df4b43197b9bcbc832989d448d366b0c95e",
+    "src/c15_nativefield_adapter.py": "fe808eb6adee38fa7f1dd0f896503e85205c1cf6e7933920cb9cada515fde692",
+    "src/c15_nativefield_relation.py": "c91e503a18aee88267b2ff920dfd40efe37c9e75924d5d2ffd9bee2288f7f8dc",
+    "experiments/C15_REAL_NATIVE/run_c15_native.py": "cc3ee5fa88515df5bb0d2f047f6f256f3ddf4d01a9db482f7a9bfc9e1363c259",
+    "experiments/C15_REAL_NATIVE/execution_config.json": "3f29e9d083878ed8e8c71314ceb4b16769a1f76b189b0a122fd537dd86fb7d12",
+    "experiments/C15_REAL_NATIVE/input_manifest.json": "e2c34238b78aad38b8bdca520ff04ae65899547fc8abd4a82204f2d0aaa638f2"
+  },
+  "reconciliation": "C14 closed after no initial benefit. C15-H1 closed. Current C15-R1 is a 32-coefficient augmented ridge native-field probe on R0 fold0 with four fit/tune and five evaluation patients, eleven arms, C/G/H descriptive gate, zero final calibration. No C15-R1 invocation/result exists at recovery. Continue static implementation and wrapper; no scientific Python/R/fixture/real until root release.",
+  "resource_cap": {
+    "whole_cpu_seconds": 200,
+    "external_wall_seconds": 300,
+    "peak_working_set_mib": 512,
+    "new_output_mib": 32,
+    "numerical_threads": 1
+  },
+  "dirty_ownership": "Preserve all existing tracked/untracked work; only assigned C15 files and this new receipt."
+}

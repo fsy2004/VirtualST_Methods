@@ -1,0 +1,29 @@
+{
+  "schema": "virtualst.c17_r3_root_release.v1",
+  "status": "RELEASED",
+  "phase": "real",
+  "attempt": "run01",
+  "issued_utc": "2026-09-26T23:00:39.606078+00:00",
+  "owner": "01a0debe-7566-76b3-98ef-2e96844bb637",
+  "source_lock_sha256": "5df11726fda1147d9a3fed7fcf8db7868cd438508137c758102b36e6acbf529d",
+  "source_review_json_sha256": "8f5958bd83c353d62620c25101343edea28642ed4e54fc2ed8cd0958895f39e2",
+  "source_review_md_sha256": "026d3000be49edc749b802193806017b940800c2e74b5c553709ed8b14811f3b",
+  "card": "coordination/hub/C17_R3_EXACT_CONGRUENCE_CARD_v001.md",
+  "authorization": "D034 D065 D084 D085 D096; exact solver congruence, one compound invocation, zero retries",
+  "limits": {
+    "external_wall_seconds": 450,
+    "numerical_threads": 1,
+    "literal_tests": 10,
+    "tiny_backend_fixture_solves": 1,
+    "combined_peak_bytes": 1073741824,
+    "cpu_seconds": 250,
+    "scientific_gene_solves": 624,
+    "new_output_bytes": 50331648
+  },
+  "global_prior": {
+    "reserved_cpu_seconds": 399.27467,
+    "wall_seconds": 352.7781766,
+    "r1_cpu_reservation_not_measurement": 320
+  },
+  "root_verification": "118/118 final locked hashes and102 inherited members match. Exact gamma/beta/W maps preserve original estimator; original-coordinate loss/penalty/epigraph/PSD/tied checks remain compulsory. Final independent source acceptance and corrected test import verified. No R3 attempt exists. All prior failed attempts retained; no threshold/model/outcome change."
+}

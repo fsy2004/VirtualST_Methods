@@ -133,9 +133,19 @@ def main():
     if duplicate_queries:
         errors.append("Duplicate query IDs: " + str(duplicate_queries))
     checks["search_log_records_checked"] = len(query_ids)
-    checks["work_bytes"] = sum(p.stat().st_size for p in (ROOT / "work").rglob("*") if p.is_file())
-    if checks["work_bytes"] > 250 * 1024 * 1024:
-        errors.append("Current work cache exceeded 250 MiB cap")
+    # Historical finite-card cache ceiling applies to its original work area.
+    # D085 separately authorizes the source-documented 2026 paper downloads.
+    research_cache = ROOT / "work/research_20260929"
+    checks["work_research_20260929_bytes"] = sum(
+        p.stat().st_size for p in research_cache.rglob("*") if p.is_file()
+    )
+    checks["work_other_bytes"] = sum(
+        p.stat().st_size for p in (ROOT / "work").rglob("*")
+        if p.is_file() and research_cache not in p.parents
+    )
+    checks["work_bytes"] = checks["work_other_bytes"] + checks["work_research_20260929_bytes"]
+    if checks["work_other_bytes"] > 250 * 1024 * 1024:
+        errors.append("Historical work cache exceeded 250 MiB cap")
     # Check authored/tracked-candidate content, not raw third-party responses.
     secret_pattern = re.compile(r"(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}|-----BEGIN (?:RSA |OPENSSH )?PRIVATE KEY-----)")
     for folder in ("literature", "protocols", "manifests", "src", "tests", "outputs", "experiments"):

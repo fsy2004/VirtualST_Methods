@@ -1,6 +1,16 @@
 # N3 continuation handoff
 
-# Current research state
+## Active handoff, 2026-09-29 Asia/Shanghai
+
+Sole repository `C:/Users/fsy/Desktop/VirtualST_Methods`, branch `main`. At the 2026 review batch start the local and private remote committed baseline was `34cdfd2c8c9e62d42567a684fd9421e0de94f38b`; root `hub01a0debe-7566-76b3-98ef-2e96844bb637` alone owns the present core/Git edits and final inspected private sync. Recheck live Git and the latest sync receipt for the commit after this handoff. Review, literature, master-ledger and endpoint subagents own only their disjoint new files and have all completed. No numerical or server process is active. PDF/XML source copies and small author metadata downloads remain ignored in `work/research_20260929/`; raw/fitted arrays and frozen C17 source/results remain untouched.
+
+Read the full `USER_RESEARCH_PROMPT.md` and current `PLAN.md` after any compaction or task handoff, then `STATE.md`, D034/D084/D085/D098/D099 in `DECISIONS.md`, `AGENTS.md`, the relevant original evidence, and live Git. Recoveryv035 binds the full mandate and PLAN4.37 **after** this review batch; save a successor receipt for a new substantive batch. D028 selected N3; N1 backup and A1-A3 frozen. Current plan is 4.37; D099 integrates the full Xu et al. review, 2026 methods/source ledgers, independent Astra-ultra assessment and local endpoint feasibility in `literature/refresh_20260929/` and `workstreams/method_innovation/`. The 107-family master candidate inventory is version-aware but not exhaustive, and only four candidate papers were read in their entirety this pass. The anchor review's own search ended 2026-07-04.
+
+C17-R4 is computationally complete and FAIL_DESCRIPTIVE on five adaptive patients: candidate C/G/H losses .438545/.178387/.257625 versus best genuine controls .392405/.155234/.243463, wins0/5,1/5,1/5. Keep ncal0/qInfinity/zero calibrated claims, all old failures and the 418.259045 reservedCPU/669.4331766 conservativewall ledger. C17's genes/quadrants are numerical proxies, not proven biological use; its capture-area cost is not assay savings. No C18 or M2 method/run is selected or released.
+
+**Next dependency:** Under existing M1 authorization, fix one morphology-plausible molecular report and independently verify panel, patient/block/slide mapping, H&E-only tumour/stroma regions and measured support before a prospective patient-held-out headroom comparison against composition, same-encoder ridge/CGL, direct report and task-aligned strong controls. HER2ST B1's 295 author labels now match its local RNA spots, but only one patient is local; ST-Net lacks local tumour annotations and NCCHE's panel/patient crosswalk is unresolved. The proposed one-batch, report-loss-value M2 acquisition policy is a **material option reserved for the user**, contingent on actual selectable FOV/ROI geometry, complete-enough truth and matched VOI/random/CAMMST/S2Omics comparators. No assay cost, patient effect threshold or independent confirmation is established. D032 requires a concrete task/resource/stop rule when a server is genuinely necessary; none is currently needed.
+
+## Previous C17 closeout snapshot, 2026-09-27
 
 2026-09-27 Asia/Shanghai. PLAN4.36 / D098. Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Root hub01a0debe-7566-76b3-98ef-2e96844bb637 owns core/Git; predecessors frozen. N3 selected, N1 backup, A1-A3 frozen. English artifacts; Chinese conversation.
 

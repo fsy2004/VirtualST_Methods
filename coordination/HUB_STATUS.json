@@ -1,25 +1,26 @@
 {
   "schema": "virtualst.hub_status.v2",
-  "updated_utc": "2026-09-30T16:04:09.423911+00:00",
+  "updated_utc": "2026-09-30T17:20:09.313385+00:00",
   "hub_task": "01a0f310-db0c-7612-9c55-491e8ed6403a",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "phase": "D107 successor preparation: broader divergent reading and distinct M1 mechanisms; no active numerical work",
-  "plan_version": "4.44",
-  "plan_sha256": "8a46ea4987614d45ce4ab16a72af2712e9578e5b64bc54a31bb6aa47d8153c25",
+  "phase": "D108 bounded reading/construction complete; real measurement STOP and fixedbasis S4 absorbed; coefficient-law unselected; precise NCCHE panel/support dependency",
+  "plan_version": "4.45",
+  "plan_sha256": "f2b159e211f1a2f6985c63756c6ba98dea2e3c82437c27b5a1aa7567eb26a36b",
   "historical_status_snapshot": {
     "git_commit": "3c6f8adec61122e569994939390a27bf9e940b34",
     "path": "coordination/HUB_STATUS.json"
   },
   "authoritative_owners": "coordination/ACTIVE_TASKS.json",
-  "latest_recovery": "manifests/context_recovery_hub_v047.json",
+  "latest_recovery": "manifests/context_recovery_hub_v050.json",
   "innovation_priority": "D061/D084/D101: attain attributable useful patient-report improvement beyond strong equal-information controls; prior treatment is a rival, not a veto",
   "latest_user_amendment": "D107: actual sidebar clarified; renewed divergent fulltext/theory/AI-discovery research; gpt-6.1-sol ultra only",
   "last_verified_sync": {
-    "commit": "cdb42d860a90204ff086d2a6c105eb42950d1140",
+    "commit": "07c4ee6d19de909e9e56a121e0e70f3bd7624530",
     "private": true,
-    "receipt": "coordination/hub/M1A_PRIVATE_SYNC_v001.json"
+    "receipt": "coordination/hub/N3_PRINCIPAL_ACCEPTANCE_v003.json",
+    "scope": "clean entry/private main rechecked before new sync"
   },
-  "sync_status": "M1-A code/source freeze and completed bounded result/core/reviews synchronized; exact API ref/tree match verified. Receipt-only follow-up is separately live-checked.",
+  "sync_status": "New D108 scoped work pending inspected private sync; predecessor entry remains verified.",
   "server_needed": false,
   "c9": {
     "status": "complete_frozen_development_gate_failed",
@@ -397,7 +398,27 @@
     "moved": true,
     "model": "gpt-6.1-sol",
     "effort": "ultra",
-    "activation": "Only on explicit transfer-complete followup"
+    "activation": "ACTIVE explicit release accepted; predecessor frozen"
   },
-  "d107_prompt_source_scout": "literature/innovation_20261001/AI_DISCOVERY_SOURCE_SCOUT_v001.md"
+  "d107_prompt_source_scout": "literature/innovation_20261001/AI_DISCOVERY_SOURCE_SCOUT_v001.md",
+  "current_decision": "D108",
+  "innovation_20261001": {
+    "status": "COMPLETE_BOUNDED_NO_REAL_EFFICACY",
+    "report": "outputs/INNOVATION_ROUND_20261001_v001.md",
+    "measurement_summary": "experiments/M1_COUNT_MEASUREMENT_V1/run01/summary.json",
+    "measurement_decision": "STOP_MEASUREMENT_ENTRY",
+    "operator_summary": "experiments/M1_OPERATOR_KNOWNLAW_V1/run01/summary.json",
+    "operator_decision": "REJECT_FIXED_BASIS_FOR_SCALING_S4_ONLY",
+    "implementation_packages": 2,
+    "real_candidate_fits": 0,
+    "artificial_fits": 54,
+    "new_behavior_checks": 10,
+    "independent_review": "literature/innovation_20261001/theory_prototype_review_v001.md",
+    "alternative": "T1 coefficient-law interface unselected; measured nonquadratic report/reference dependency",
+    "next": "Original NCCHE9GT3BT panel/header plus source-patient/H&E/support/denominator contract before prospective measurement/basis retention screen",
+    "active_agents": [],
+    "ncal": 0,
+    "calibrated_claims": 0,
+    "untouched_confirmation": false
+  }
 }

@@ -1,0 +1,46 @@
+{
+  "schema": "virtualst.operator_knownlaw_card.v1",
+  "status": "FROZEN_BEFORE_ARTIFICIAL_FIT",
+  "recorded_utc": "2026-09-30T16:55:04.4603387Z",
+  "seed": 61001,
+  "patient_counts": [
+    16,
+    8,
+    32
+  ],
+  "native_sites": 96,
+  "regimes": [
+    "supportive_constructed",
+    "null_local_linear",
+    "adverse_high_frequency"
+  ],
+  "families": [
+    "coupled",
+    "uncoupled",
+    "kernel_modes",
+    "anchor",
+    "flexible_context",
+    "coupled_native_ablation"
+  ],
+  "ridges": [
+    0.001,
+    0.01,
+    0.1
+  ],
+  "report_weight": 1,
+  "invocation_limit": 1,
+  "retries": 0,
+  "wall_cap_seconds": 120,
+  "cpu_cap_seconds": 60,
+  "memory_cap_bytes": 536870912,
+  "output_cap_bytes": 1048576,
+  "encoder_receipt": "work/m1_encoder_full_v001/receipt.json",
+  "source_locks": {
+    "src/m1_operator_field.py": "2f78731657560f3f2a16dbd4338ba094a7809351c9d86a560d02b68535934184",
+    "src/run_m1_operator_knownlaw.py": "b891ecf7f22d8e3acb6aa4b3be68755303af8c5747a110407296de0745948ff5",
+    "tests/test_m1_operator_field.py": "0fb3b59dc8e485a2ed5d0862ff98722513c7ba7f10ead77416cf85facd2a1cc8",
+    "protocols/M1_OPERATOR_KNOWNLAW_v001.md": "07ddde57ed4a673324d0cd5341bedb752dfc6e846545668fee9fff3e4ac637cb",
+    "work/m1_encoder_full_v001/receipt.json": "5a9d3ae9a36157d6382d471d3086b614f5b5576af5c7e0503e1cbb0bdb547e4c"
+  },
+  "limits": "Computational latent-field witness, null and adverse. No real RNA, count-likelihood fit, real efficacy or mainline. Old measurement STOP unchanged."
+}

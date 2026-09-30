@@ -1,0 +1,260 @@
+{
+  "schema": "virtualst.theory_prototype_review.v1",
+  "reviewed_at_utc": "2026-09-30T17:04:41.654500+00:00",
+  "conversation_date": "2026-10-01 Asia/Shanghai",
+  "reviewer": "independent theory_transfer stream",
+  "requested_accepted_model": "gpt-6.1-sol / ultra; no fallback",
+  "decision": "ACCEPT_BOUNDED_S4_RECORD_REJECT_FIXED_BASIS_FOR_SCALING",
+  "parent_run_decision": "COMPUTATIONAL_ONLY_REAL_ENTRY_CLOSED",
+  "reviewer_model_fits": 0,
+  "reviewer_replays": 0,
+  "reviewer_new_RNA_reads": 0,
+  "reviewed_files": [
+    {
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\src\\m1_operator_field.py",
+      "bytes": 4151,
+      "sha256": "2f78731657560f3f2a16dbd4338ba094a7809351c9d86a560d02b68535934184",
+      "reading": "complete_text",
+      "card_lock_matches": true
+    },
+    {
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\src\\run_m1_operator_knownlaw.py",
+      "bytes": 7488,
+      "sha256": "b891ecf7f22d8e3acb6aa4b3be68755303af8c5747a110407296de0745948ff5",
+      "reading": "complete_text",
+      "card_lock_matches": true
+    },
+    {
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\tests\\test_m1_operator_field.py",
+      "bytes": 3075,
+      "sha256": "0fb3b59dc8e485a2ed5d0862ff98722513c7ba7f10ead77416cf85facd2a1cc8",
+      "reading": "complete_text",
+      "card_lock_matches": true
+    },
+    {
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\protocols\\M1_OPERATOR_KNOWNLAW_v001.md",
+      "bytes": 3633,
+      "sha256": "07ddde57ed4a673324d0cd5341bedb752dfc6e846545668fee9fff3e4ac637cb",
+      "reading": "complete_text",
+      "card_lock_matches": true
+    },
+    {
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\m1_encoder_full_v001\\receipt.json",
+      "bytes": 4714,
+      "sha256": "5a9d3ae9a36157d6382d471d3086b614f5b5576af5c7e0503e1cbb0bdb547e4c",
+      "reading": "complete_text",
+      "card_lock_matches": true
+    },
+    {
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\src\\m1_coefficient_law.py",
+      "bytes": 2518,
+      "sha256": "a6e55c0149539a7cbe33988ed93eab6764a4113a8853774d873bb38756c291ce",
+      "reading": "complete_text"
+    },
+    {
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\tests\\test_m1_coefficient_law.py",
+      "bytes": 2182,
+      "sha256": "80078cc4a961560b5dd3962cd99661af760b02662a799ca83cc604021e82eb24",
+      "reading": "complete_text"
+    },
+    {
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\experiments\\M1_OPERATOR_KNOWNLAW_V1\\card_v001.json",
+      "bytes": 1546,
+      "sha256": "207360a91f6c3562c5f24d7962bd70b9a3ce7262e0adc458c6044ff8badb9759",
+      "reading": "complete_text"
+    },
+    {
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\experiments\\M1_OPERATOR_KNOWNLAW_V1\\run01\\summary.json",
+      "bytes": 321622,
+      "sha256": "085001997ab6073bdca715aacdd116651c1c5de24f0598391ae18f03ae7d3ad8",
+      "reading": "complete_text"
+    },
+    {
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\experiments\\M1_OPERATOR_KNOWNLAW_V1\\run01\\invocation.json",
+      "bytes": 299,
+      "sha256": "f403d75b094ac2fb762ed6cb125a36dc5be0a526f3984b35367527044a07983f",
+      "reading": "complete_text"
+    },
+    {
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\experiments\\M1_OPERATOR_KNOWNLAW_V1\\run01\\wrapper_receipt.json",
+      "bytes": 146,
+      "sha256": "9e58e933b4fb243dc054f78670576505feeb85f4977e72b623086d8eb5e92492",
+      "reading": "complete_text"
+    }
+  ],
+  "encoder_array_hash_checks": [
+    {
+      "section": "A1",
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\m1_encoder_full_v001\\A1.npz",
+      "bytes": 1000317,
+      "sha256": "4db2a72f791f2c7c82f8de414263ba990867a70dfd2974c077e75ce41eb2a92b",
+      "matches_frozen_receipt": true,
+      "inspection": "binary hash only; no RNA parsing or scientific value evaluation"
+    },
+    {
+      "section": "B1",
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\m1_encoder_full_v001\\B1.npz",
+      "bytes": 848085,
+      "sha256": "5f0c508cfae96a3edd756c76798aea350f4216a0a9540e43f05d72ffa448309e",
+      "matches_frozen_receipt": true,
+      "inspection": "binary hash only; no RNA parsing or scientific value evaluation"
+    },
+    {
+      "section": "C1",
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\m1_encoder_full_v001\\C1.npz",
+      "bytes": 509249,
+      "sha256": "b31e662849211ac5de7b73fbb50c92aa61173c6d3000b99e67835752b5dc072e",
+      "matches_frozen_receipt": true,
+      "inspection": "binary hash only; no RNA parsing or scientific value evaluation"
+    },
+    {
+      "section": "D1",
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\m1_encoder_full_v001\\D1.npz",
+      "bytes": 888064,
+      "sha256": "68208afacf1b0546e615576a65006058bbd0741f02be19332d9271646d54ce28",
+      "matches_frozen_receipt": true,
+      "inspection": "binary hash only; no RNA parsing or scientific value evaluation"
+    },
+    {
+      "section": "E1",
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\m1_encoder_full_v001\\E1.npz",
+      "bytes": 1686029,
+      "sha256": "aca4c3b088bf0d4087c632bb4874f503a174061146e9d8f8aae2be833a160e02",
+      "matches_frozen_receipt": true,
+      "inspection": "binary hash only; no RNA parsing or scientific value evaluation"
+    },
+    {
+      "section": "F1",
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\m1_encoder_full_v001\\F1.npz",
+      "bytes": 1984806,
+      "sha256": "b8c5efeeda900bddb09e98a31be171329543cfe35151a3b86b2a29263b31a993",
+      "matches_frozen_receipt": true,
+      "inspection": "binary hash only; no RNA parsing or scientific value evaluation"
+    },
+    {
+      "section": "G2",
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\m1_encoder_full_v001\\G2.npz",
+      "bytes": 1341863,
+      "sha256": "5af089da2a57575924587ee5081f5ffce520c477994899d820464422a4bd52e5",
+      "matches_frozen_receipt": true,
+      "inspection": "binary hash only; no RNA parsing or scientific value evaluation"
+    },
+    {
+      "section": "H1",
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\m1_encoder_full_v001\\H1.npz",
+      "bytes": 1761156,
+      "sha256": "10496625a10ec4229acb7dcf29fe95d123465ac369d1d178bf5e2091586b6f89",
+      "matches_frozen_receipt": true,
+      "inspection": "binary hash only; no RNA parsing or scientific value evaluation"
+    }
+  ],
+  "saved_output_arithmetic": {
+    "row_count": 576,
+    "regime_family_groups": 18,
+    "rows_per_group": [
+      32
+    ],
+    "test_indices_24_through_55_all_present_once": true,
+    "selected_ridges_match_saved_tune_argmin": true,
+    "max_squared_error_arithmetic_difference": 2.220446049250313e-16,
+    "max_mean_arithmetic_difference": 1.1102230246251565e-16,
+    "max_same_patient_truth_difference": 0.0,
+    "prescribed_artificial_fits": 54,
+    "fit_execution_not_replayed": true
+  },
+  "endpoint_order": [
+    "contrast",
+    "descriptor_gradient_readout",
+    "equal_site_quadratic_variance_of_noiseless_field"
+  ],
+  "paired_inspection": {
+    "supportive_constructed": {
+      "control": "flexible_context",
+      "candidate_minus_control_mean_squared_errors": [
+        0.000305112054415849,
+        0.00039320041933207136,
+        1.672554906598202e-05
+      ],
+      "candidate_patient_wins": [
+        10,
+        12,
+        20
+      ],
+      "test_patients": 32
+    },
+    "null_local_linear": {
+      "control": "anchor",
+      "candidate_minus_control_mean_squared_errors": [
+        0.000464003185860766,
+        0.00020770327167873571,
+        2.38673110865975e-05
+      ],
+      "candidate_patient_wins": [
+        2,
+        1,
+        17
+      ],
+      "test_patients": 32
+    },
+    "adverse_high_frequency": {
+      "control": "flexible_context",
+      "candidate_minus_control_mean_squared_errors": [
+        0.08791908693641036,
+        0.021373929972087546,
+        0.7659206568213233
+      ],
+      "candidate_patient_wins": [
+        1,
+        1,
+        0
+      ],
+      "test_patients": 32
+    }
+  },
+  "resources": {
+    "internal_wall_seconds": 1.310667599998851,
+    "internal_cpu_seconds": 0.4375,
+    "startup_wrapper": {
+      "wall_seconds": 1.798821,
+      "exit_code": 0,
+      "scope": "startup-inclusive foreground invocation; internal runtime reported separately"
+    },
+    "sampled_process_rss_bytes": 39043072,
+    "sampled_rss_is_not_continuous_peak": true,
+    "RNA_blind_shape_sections": 8,
+    "RNA_blind_shape_sites": 3487
+  },
+  "behavior_tests": {
+    "operator_tests": 4,
+    "coefficient_law_tests": 3,
+    "status": "Root reports passes; reviewer inspected complete source and did not execute tests independently"
+  },
+  "T2_limits": [
+    "Fixed modes plus linear coefficient fitting is ordinary ridge, not a new optimization algorithm",
+    "Softmax/intercept/global-summary redundancy changes functional regularization; equal lambda does not isolate coupling causally",
+    "Flexible context includes exact candidate support/mode features",
+    "Supportive law generated from candidate span; hostile oscillations available to flexible control",
+    "Direct endpoint arm absent from frozen card; S4 representation screen only",
+    "Artificial latent-field truth, not measured RNA or calibrated biological reports",
+    "H&E resource fixture uses tanh first two encoder axes and equal-site masses, not physical capture geometry",
+    "LOCA common compact-coordinate/continuity/injective feature assumptions not transferred; operator theory main text only, pp29-82 unreviewed",
+    "No real efficacy, count-likelihood fit, calibration, original N3/S5 pass or mainline choice"
+  ],
+  "T1_status": "UNSELECTED_CONSTRUCTED_BEHAVIOR_INTERFACE_ONLY",
+  "T1_limits": [
+    "Coefficient projection has shrinkage, measurement/noise error and discarded modes",
+    "Current bank directly projects targets; no separately fitted mean-anchor/residual implementation",
+    "Finite reference atoms and kernel bandwidth/descriptor-overlap assumptions limit new-patient conditional law",
+    "Empirical covariance describes weighted atoms and is not calibrated biological/predictive uncertainty",
+    "Effective reference count describes weight concentration, not coverage",
+    "Basis reconstruction does not inherently preserve count nonnegativity",
+    "Linear-law report equals mean-field report; quadratic expectation absorbed by same mean/covariance",
+    "Equal moments with different tails is an algebraic possibility, not H&E predictability or justified molecular threshold",
+    "Requires independently justified nonquadratic measurement and independent patient/reference headroom; no panel/metric rescue"
+  ],
+  "frozen_negative_status": "Old M1A/C17 and new measurement STOP retained; no reopening",
+  "owned_review_paths": [
+    "literature/innovation_20261001/theory_prototype_review_v001.md",
+    "literature/innovation_20261001/theory_prototype_review_v001.json"
+  ]
+}

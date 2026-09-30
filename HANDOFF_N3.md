@@ -1,5 +1,19 @@
 # N3 continuation handoff
 
+## Active D108 / PLAN4.45 checkpoint, 2026-10-01
+
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; main entry07c4ee6d19de909e9e56a121e0e70f3bd7624530. Root01a0f310 is active sole core/Git owner after explicit release/acceptancev003; predecessor01a0f269 frozen. Consult live Git and latest sync receipt for final HEAD. No duplicate checkout. All child streams requested/accepted gpt-6.1-sol/ultra and completed/stopped writes; no model fallback. Full active mandate/current PLAN plus STATE/AGENTS/relevant decisions/actual source/card/evidence/liveGit recovery remains mandatory after compaction; recoveriesv048-v050 preserve this batch.
+
+Original N3/M1 remains: one H&E-derived common native field for useful regional contrasts, gradients and heterogeneity with explicit risk/physical cost. Actual last evidence is two separate negatives: new real A-D unlogged whole-compartment fraction measurement STOP (3available,1abovefixed2SD,0models,E-Hnew-target closed), and fixedbasis operator S4 absorption/adverse failure (54artificialfits,576rows). Ten behavior checks and8RNA-blind realH&E shapes establish computation only. All older M1A/C17 negatives/card/result hashes/budgets remain frozen; no real efficacy, confirmation/calibration/fullN3 pass. Resource reports distinguish startup/internal time and sampled RSS.
+
+Current unselected alternate object is a finite H&E-aligned coefficient law rebuilt on new support, not an fDRF reproduction or calibrated biological law. Linear expectation equals mean; quadratic equals mean+covariance. Three exact fixtures do not supply a biological report or finite-patient benefit. Reject current fixed21-column coupled estimator for automatic scaling; no favourable seed/bandwidth/lambda extension.
+
+Next exact action: obtain original NCCHE design9GT3BT S1/per-run panel through a lawful route and verify one source-patient/H&E/support/denominator contract.17listedcase rows are repeated acrossassays, not17newpatients; current standard/inspected5Kpanel absences do not settle customdesign. HEST/STP contents gated401, no termsaccepted/bulkmatriximageacquired. Same-marker whole-transcriptome Visium is a new assay contract if selected prospectively. Only after a justified measurable nonquadratic report and fitting-only noise/basis-retention check can T1 proceed against Gaussian/mean/mixture/kernel/direct/morph/context controls under a new frozen finite card. No automatic data hunt, oldcard rescue, mainline/B/M2/server/publication choice. No current server task/resource need.
+
+Entry points: outputs/INNOVATION_ROUND_20261001_v001.md; literature/innovation_20261001/theory_transfer_report_v001.md,virtualst_method_synthesis_v001.md,virtualst_resource_metadata_v001.md,ai_primary_full_read_v001.md and exact ledgers; workstreams/method_innovation/AI_DISCOVERY_WORKFLOW_20261001_v001.md/json; experiments/M1_COUNT_MEASUREMENT_V1 and M1_OPERATOR_KNOWNLAW_V1; independent theory_prototype_review_v001.md/json and root INNOVATION_ROOT_CHECKS_20261001_v001.json. The reusable workflow's full8+4 generation cycle was not executed. Cache/downloadedpapers/arrays remain ignored. Root syncs only small code/protocol/metadata/results after diff/private identity/source checks. No pending agent/job; final material choices remain user-owned.
+
+## Preserved D107 transfer-preparation snapshot
+
 **Actual successor dispatch:** 01a0f310-db0c-7612-9c55-491e8ed6403a (local), title VirtualST 创新探索：理论迁移与 AI 算法发现, created and moved to the requested section by successful app tools. Requested/accepted gpt-6.1-sol / ultra; separate runtime identity unavailable. Both threads are in the section. The successor has explicitly been instructed to remain read-only until the transfer-complete message. v003 defines the activation boundary; the predecessor performs only final transfer integration/private sync, then stops writes.
 
 ## D107 successor dispatch checkpoint, 2026-10-01 Asia/Shanghai

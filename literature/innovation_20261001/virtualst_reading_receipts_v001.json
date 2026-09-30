@@ -1,0 +1,563 @@
+{
+  "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+  "owner": "virtualst_methods",
+  "model_requested_accepted": "gpt-6.1-sol/ultra per parent; independent runtime identity unavailable",
+  "scope": "Source/method/resource metadata; no fitting, no raw-data bulk, no core/Git mutation",
+  "recovery": {
+    "full_separate_untruncated_rereads": [
+      "USER_RESEARCH_PROMPT.md",
+      "PLAN.md"
+    ],
+    "plan_version": "4.44",
+    "reconciled": "STATE top/current and parent transfer/measurement-stop messages; D100-D107 previously read fully",
+    "core_hashes": [
+      {
+        "path": "USER_RESEARCH_PROMPT.md",
+        "bytes": 32877,
+        "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69"
+      },
+      {
+        "path": "PLAN.md",
+        "bytes": 25547,
+        "sha256": "8a46ea4987614d45ce4ab16a72af2712e9578e5b64bc54a31bb6aa47d8153c25"
+      }
+    ],
+    "observed_head": "07c4ee6d19de909e9e56a121e0e70f3bd7624530"
+  },
+  "scientific_reading": [
+    {
+      "record_type": "reading",
+      "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+      "inspection_date_local": "2026-10-01",
+      "family": "TRIPLEX",
+      "url": "https://arxiv.org/abs/2403.07592v2",
+      "version": "arXiv v2 2024-04-25, CVPR2024",
+      "license": "arXiv nonexclusive distribution; ignored private cache",
+      "reading_depth": "All 25 PDF pages scientific text and captions sequentially read; selected opening/method pages 1-3 visually inspected; not every image plate visually audited",
+      "path": "work/research_20261001/virtualst/triplex_arxiv_v2.pdf",
+      "bytes": 31182943,
+      "sha256": "ed9ce435b6140a5d1ee4ab3dcd2125d703d48ad1379c06ec0438d51842d608c1"
+    },
+    {
+      "record_type": "reading",
+      "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+      "inspection_date_local": "2026-10-01",
+      "family": "DeepSpot",
+      "url": "https://www.research-collection.ethz.ch/items/f1c74181-ffdb-49b2-aeec-48fb8254615a",
+      "version": "medRxiv v3 2025-07-09; ETH publication cover verified",
+      "license": "CC BY4.0",
+      "reading_depth": "All 23 PDF pages text read, including author cover and references; main Figure1 on PDF4 visually inspected; not every result figure visually audited",
+      "path": "work/research_20261001/virtualst/deepspot_eth.pdf",
+      "bytes": 6165163,
+      "sha256": "6be64db1a78d8a4f11cac9057036c96b0cf48541afddfada4429a0514ca35436"
+    },
+    {
+      "record_type": "reading",
+      "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+      "inspection_date_local": "2026-10-01",
+      "family": "DeepSpot supplement",
+      "url": "https://www.medrxiv.org/content/medrxiv/early/2025/07/09/2025.02.09.25321567/DC1/embed/media-1.pdf?download=true",
+      "version": "v3 2025-07-09 supplement",
+      "license": "CC BY4.0 associated primary",
+      "reading_depth": "All 10 pages scientific text/tables/captions read; FigS1/S2 page2 visually inspected; no claim of all plots numerically digitized",
+      "path": "work/research_20261001/virtualst/deepspot_supp_v3.pdf",
+      "bytes": 7106180,
+      "sha256": "d469a0a37d3e9147abc056c6e93b7d01a2570eb2a48901d1de7ea436ae4976f6"
+    },
+    {
+      "record_type": "reading",
+      "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+      "inspection_date_local": "2026-10-01",
+      "family": "SPARC",
+      "url": "https://doi.org/10.64898/2026.05.04.26352410",
+      "version": "cached primary posted2026-05-06",
+      "license": "CC BY-NC4.0",
+      "reading_depth": "Selected main introduction/results overview and program/model Methods pp11-13, supplementalFig6 caption; NOT full main text or full supplement in this stream",
+      "path": "work/research_20260929/prior_full/sparc.pdf",
+      "bytes": 21308625,
+      "sha256": "5b9a8f1a6c849872f0b0f0abbd3a061d2e7e07d31e59c49ae0790160426116c0"
+    },
+    {
+      "record_type": "reading",
+      "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+      "inspection_date_local": "2026-10-01",
+      "family": "sCellST",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12858858/",
+      "version": "primary XML publication2026-01-09, DOI10.1038/s41467-025-67965-1",
+      "license": "CC BY4.0, exceptions as stated by article",
+      "reading_depth": "Selected complete Methods sections: ST preprocessing; Cell segmentation from whole slide images; Image embedding; Multiple instance learning (MIL) for spatial transcriptomics; Model loss function; Model training and implementation; Model evaluation. Article identity/pubdate/license read. NOT full main/supplement read",
+      "path": "work/research_20260929/biomed/sCellST_fullText.xml",
+      "bytes": 151275,
+      "sha256": "cfed161bbb8f0abee8c2f3da63da0727d7ef5c89e6d278d7ffc618d778b8fb23"
+    },
+    {
+      "record_type": "reading",
+      "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+      "inspection_date_local": "2026-10-01",
+      "family": "SpaFactor",
+      "url": "https://arxiv.org/abs/2609.28563",
+      "version": "v1 first-public2026-09-23; AAAI2027 heading does not date first public release",
+      "license": "Existing source ledger governs reuse; no new redistribution",
+      "reading_depth": "Selected main Methods and matched-feature/decoder/context ablation results; NOT full primary in this stream; prior master audit remains separate reading authority",
+      "path": "work/research_20260929/root_incremental/SpaFactor_2609.28563.txt",
+      "bytes": 73141,
+      "sha256": "82e19e021704b8623208349fb83bb4c1fe791c4a48b92a468ef06f939ea2ddf2"
+    },
+    {
+      "record_type": "reading",
+      "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+      "inspection_date_local": "2026-10-01",
+      "family": "STP-Bench",
+      "url": "https://arxiv.org/abs/2609.05956",
+      "version": "cached primary first public2026-09-05",
+      "license": "Existing source metadata; ignored PDF",
+      "reading_depth": "Existing STP_BENCH_FULL_READ_v001 report read completely; own original primary reads pp22-27,30,33,35. Not upgrading report reuse into own 52-page full-text read",
+      "path": "work/research_20260929/cs/stpbench_2609.05956.pdf",
+      "bytes": 14954112,
+      "sha256": "d9b436fd19f2026bf2cda93ff97034e91be996d3472a147ad06400f5015e726c"
+    },
+    {
+      "record_type": "reading",
+      "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+      "inspection_date_local": "2026-10-01",
+      "family": "NCCHE",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11621540/",
+      "version": "NatureCommunications2024 DOI10.1038/s41467-024-54671-7",
+      "license": "CC BY4.0 article",
+      "reading_depth": "Selected abstract/introduction, case/assay summary, Xenium/processing Methods and data/code availability; NOT full article or supplement",
+      "path": "work/research_20261001/virtualst/ncche_primary.html",
+      "bytes": 262222,
+      "sha256": "e732e56b35826c25ba53c70de20440fc4cf5a3b31d6737d9740b333b58de86ed"
+    },
+    {
+      "record_type": "reading",
+      "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+      "inspection_date_local": "2026-10-01",
+      "family": "NCCHE resource",
+      "url": "https://kero.hgc.jp/Ad-SpatialAnalysis_2024.html",
+      "version": "live original public processed-data page2026-10-01",
+      "license": "File-level processed-data rights unspecified; raw JGA controlled",
+      "reading_depth": "Entire displayed text/case-assay table and selected direct-link structure inspected; 17 Xenium cases, cross-assay repeated cases retained",
+      "path": "work/research_20261001/virtualst/ncche_resource.html",
+      "bytes": 46279,
+      "sha256": "3827b842cd76c8f3710bcccd091bbc7300659a9ad3d943478b02e6f4fac259e0"
+    },
+    {
+      "record_type": "reading",
+      "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+      "inspection_date_local": "2026-10-01",
+      "family": "HEST public metadata",
+      "url": "https://github.com/mahmoodlab/HEST/blob/main/assets/HEST_v1_1_0.csv",
+      "version": "official intentionally public v1.1.0 asset; not gated currentv1.3.0 file",
+      "license": "Public metadata; source licenses differ by row",
+      "reading_depth": "All column names and selected Xenium IDC/LUAD/PAAD rows read; not molecular outcomes; supplied identifiers not independent cross-source patient proof",
+      "path": "work/research_20261001/virtualst/hest_public_v1_1_0.csv",
+      "bytes": 532046,
+      "sha256": "61367f7991591550672cd214aa9d70263a65aff751a722ccb513dcab439110c5"
+    }
+  ],
+  "code_reading": [
+    {
+      "record_type": "reading",
+      "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+      "inspection_date_local": "2026-10-01",
+      "family": "triplex code",
+      "version": "4750051b9a8ba1122c9d4a30a40943edc418a1c5",
+      "license": "Root reuse license unresolved; public visibility not permission",
+      "reading_depth": "Full README, current changes vs 2024 source",
+      "path": "work/research_20261001/virtualst/triplex_README.md",
+      "bytes": 7253,
+      "sha256": "3d577c35ea74da3e080077863a4caa6bee39e4a370201182d0f0030d762eeef8"
+    },
+    {
+      "record_type": "reading",
+      "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+      "inspection_date_local": "2026-10-01",
+      "family": "triplex code",
+      "version": "4750051b9a8ba1122c9d4a30a40943edc418a1c5",
+      "license": "Root reuse license unresolved; public visibility not permission",
+      "reading_depth": "Full current primary model file",
+      "path": "work/research_20261001/virtualst/triplex_src_model_TRIPLEX_TRIPLEX.py",
+      "bytes": 10857,
+      "sha256": "95b07ce9ee76f2fa240f654549dd806739f47bd80f04897a011a070fb65b8f32"
+    },
+    {
+      "record_type": "reading",
+      "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+      "inspection_date_local": "2026-10-01",
+      "family": "triplex code",
+      "version": "4750051b9a8ba1122c9d4a30a40943edc418a1c5",
+      "license": "Root reuse license unresolved; public visibility not permission",
+      "reading_depth": "Full current label/training utils",
+      "path": "work/research_20261001/virtualst/triplex_src_utils_train_utils.py",
+      "bytes": 7094,
+      "sha256": "87ebd3b9c2c2d54987844e20af27f9e53ff48829b7c68b768fb0409590bb88a7"
+    },
+    {
+      "record_type": "reading",
+      "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+      "inspection_date_local": "2026-10-01",
+      "family": "triplex code",
+      "version": "4750051b9a8ba1122c9d4a30a40943edc418a1c5",
+      "license": "Root reuse license unresolved; public visibility not permission",
+      "reading_depth": "Full current gene selection file, not executed",
+      "path": "work/research_20261001/virtualst/triplex_src_preprocess_get_geneset.py",
+      "bytes": 7133,
+      "sha256": "5f1b294b898f2e782e587a465af71c69516f3a7c6cd660388c0bd9dcdf2c0981"
+    },
+    {
+      "record_type": "reading",
+      "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+      "inspection_date_local": "2026-10-01",
+      "family": "deepspot code",
+      "version": "6a5030b92c18ed041cfb4931cd67a04a73e4b44c",
+      "license": "MIT",
+      "reading_depth": "Full native model file",
+      "path": "work/research_20261001/virtualst/deepspot_deepspot_spot_model.py",
+      "bytes": 7687,
+      "sha256": "6ecc31e43f0ce14541e6f4336d8cc3af2ac3a52f1afaa7e6f1eb67c43cfa2630"
+    },
+    {
+      "record_type": "reading",
+      "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+      "inspection_date_local": "2026-10-01",
+      "family": "deepspot code",
+      "version": "6a5030b92c18ed041cfb4931cd67a04a73e4b44c",
+      "license": "MIT",
+      "reading_depth": "Full optional loss file; not an audited count implementation",
+      "path": "work/research_20261001/virtualst/deepspot_deepspot_spot_loss.py",
+      "bytes": 1225,
+      "sha256": "e5801f8449c118b4af494d9f3f7d91f3b75b6c1f66380134a8c33b6b82aa9234"
+    },
+    {
+      "record_type": "reading",
+      "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+      "inspection_date_local": "2026-10-01",
+      "family": "deepspot code",
+      "version": "6a5030b92c18ed041cfb4931cd67a04a73e4b44c",
+      "license": "MIT",
+      "reading_depth": "Full current loader; no historical numerical reproduction",
+      "path": "work/research_20261001/virtualst/deepspot_deepspot_spot_dataloader.py",
+      "bytes": 7757,
+      "sha256": "5663f4d82c802843d2a11bb522e11de725a180510db9c39b5978754c134c95e7"
+    },
+    {
+      "record_type": "reading",
+      "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+      "inspection_date_local": "2026-10-01",
+      "family": "deepspot code",
+      "version": "6a5030b92c18ed041cfb4931cd67a04a73e4b44c",
+      "license": "MIT",
+      "reading_depth": "Full loader/resampling/normalization helper",
+      "path": "work/research_20261001/virtualst/deepspot_deepspot_utils_utils_dataloader.py",
+      "bytes": 5949,
+      "sha256": "fd41944649592c1533a5dc507a60ccc560d80eed2a9c1b635b3c679360bb7d45"
+    },
+    {
+      "record_type": "reading",
+      "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+      "inspection_date_local": "2026-10-01",
+      "family": "deepspot code",
+      "version": "6a5030b92c18ed041cfb4931cd67a04a73e4b44c",
+      "license": "MIT",
+      "reading_depth": "Full MIT license",
+      "path": "work/research_20261001/virtualst/deepspot_LICENSE",
+      "bytes": 1070,
+      "sha256": "6f623e2c0cfa80c1bd047809e448f865a51566548f7afd7a6ed30cacaa678d93"
+    },
+    {
+      "record_type": "reading",
+      "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+      "inspection_date_local": "2026-10-01",
+      "family": "he2st code",
+      "version": "17087753ce410a9fbd928255679c8c42c088bc58",
+      "license": "MIT",
+      "reading_depth": "Full historical workflow file; outer/inner sample labels read, global tuning pipeline not fully audited",
+      "path": "work/research_20261001/virtualst/he2st_workflows_models_DeepSpot.py",
+      "bytes": 6711,
+      "sha256": "fb9b028a05fe9f4c0373ce4dbb30099b2dacbe233d6f2148424fe6f647a574e6"
+    },
+    {
+      "record_type": "reading",
+      "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+      "inspection_date_local": "2026-10-01",
+      "family": "he2st code",
+      "version": "17087753ce410a9fbd928255679c8c42c088bc58",
+      "license": "MIT",
+      "reading_depth": "Full historical preprocessing source",
+      "path": "work/research_20261001/virtualst/he2st_workflows_preprocess_preprocessH5AD_LUNG_CANCER.py",
+      "bytes": 2666,
+      "sha256": "fcf87267ee3af48a011a585754d045aa821a70bbe8f2d4787fb3eaa8f0ce5519"
+    },
+    {
+      "record_type": "reading",
+      "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+      "inspection_date_local": "2026-10-01",
+      "family": "he2st code",
+      "version": "17087753ce410a9fbd928255679c8c42c088bc58",
+      "license": "MIT",
+      "reading_depth": "Full MIT license",
+      "path": "work/research_20261001/virtualst/he2st_LICENSE",
+      "bytes": 1070,
+      "sha256": "6f623e2c0cfa80c1bd047809e448f865a51566548f7afd7a6ed30cacaa678d93"
+    }
+  ],
+  "panels": [
+    {
+      "path": "work/research_20261001/virtualst/tenx_breast_current_panel.json",
+      "bytes": 170690,
+      "sha256": "df805478494104d07051e95ec2a5999ed070c605592390a9e9f50f5a25448393",
+      "identity": {
+        "description": "Xenium Human Breast Gene Expression Panel",
+        "identity": {
+          "design_id": "hBreast_v1.1",
+          "name": "Xenium Human Breast Gene Expression",
+          "version": "1.1.0"
+        },
+        "num_gene_targets": 280,
+        "species": "Human",
+        "tissue": "Breast",
+        "type": {
+          "descriptor": "predesigned"
+        }
+      },
+      "descriptor_counts": {
+        "gene": 280,
+        "negative_control": 20,
+        "deprecated_codeword": 33
+      },
+      "marker_audit": {
+        "CD3D": {
+          "ensembl": "ENSG00000167286",
+          "matches": [],
+          "exact_symbol_anywhere_in_json": false,
+          "exact_ensembl_anywhere_in_json": false
+        },
+        "TRAC": {
+          "ensembl": "ENSG00000277734",
+          "matches": [
+            {
+              "codewords": [
+                341
+              ],
+              "info": {
+                "gene_coverage": 8
+              },
+              "source": {
+                "category": "current",
+                "identity": {
+                  "design_id": "hBreast_v1.1",
+                  "name": "Xenium Human Breast Gene Expression",
+                  "version": "1.1.0"
+                }
+              },
+              "type": {
+                "data": {
+                  "id": "ENSG00000277734",
+                  "name": "TRAC"
+                },
+                "descriptor": "gene"
+              }
+            }
+          ],
+          "exact_symbol_anywhere_in_json": true,
+          "exact_ensembl_anywhere_in_json": true
+        }
+      },
+      "boundary": "Inspected JSON collection only; exact experimental panel/custom add-on and unmapped aliases unverified"
+    },
+    {
+      "path": "work/research_20261001/virtualst/tenx_io_current_panel.json",
+      "bytes": 205363,
+      "sha256": "b9fc1c5ff0e61f47323d8c50de8dd5a23f643e14c18a795ac3e50072e43b2367",
+      "identity": {
+        "description": "Xenium Human Immuno-Oncology Profiling Panel",
+        "identity": {
+          "design_id": "hImmune_v1",
+          "name": "Xenium Human Immuno-Oncology Profiling",
+          "version": "1.0.0"
+        },
+        "num_gene_targets": 380,
+        "species": "Human",
+        "tissue": "Immune",
+        "type": {
+          "descriptor": "predesigned"
+        }
+      },
+      "descriptor_counts": {
+        "gene": 380,
+        "negative_control": 20
+      },
+      "marker_audit": {
+        "CD3D": {
+          "ensembl": "ENSG00000167286",
+          "matches": [
+            {
+              "codewords": [
+                182
+              ],
+              "info": {
+                "gene_coverage": 5
+              },
+              "source": {
+                "category": "current",
+                "identity": {
+                  "design_id": "hImmune_v1",
+                  "name": "Xenium Human Immuno-Oncology Profiling",
+                  "version": "1.0.0"
+                }
+              },
+              "type": {
+                "data": {
+                  "id": "ENSG00000167286",
+                  "name": "CD3D"
+                },
+                "descriptor": "gene"
+              }
+            }
+          ],
+          "exact_symbol_anywhere_in_json": true,
+          "exact_ensembl_anywhere_in_json": true
+        },
+        "TRAC": {
+          "ensembl": "ENSG00000277734",
+          "matches": [],
+          "exact_symbol_anywhere_in_json": false,
+          "exact_ensembl_anywhere_in_json": false
+        }
+      },
+      "boundary": "Inspected JSON collection only; exact experimental panel/custom add-on and unmapped aliases unverified"
+    },
+    {
+      "path": "work/research_20261001/virtualst/tenx_lung_current_panel.json",
+      "bytes": 158827,
+      "sha256": "77a8964e4c4be31473b984bf3a078553a1dc56f626c1b824b2e4ba96ebb05209",
+      "identity": {
+        "description": "Xenium Human Lung Gene Expression Panel",
+        "identity": {
+          "design_id": "hLung_v1.1",
+          "name": "Xenium Human Lung Gene Expression",
+          "version": "1.1.0"
+        },
+        "num_gene_targets": 289,
+        "species": "Human",
+        "tissue": "Lung",
+        "type": {
+          "descriptor": "predesigned"
+        }
+      },
+      "descriptor_counts": {
+        "gene": 289,
+        "negative_control": 20,
+        "deprecated_codeword": 3
+      },
+      "marker_audit": {
+        "CD3D": {
+          "ensembl": "ENSG00000167286",
+          "matches": [
+            {
+              "codewords": [
+                43
+              ],
+              "info": {
+                "gene_coverage": 5
+              },
+              "source": {
+                "category": "current",
+                "identity": {
+                  "design_id": "hLung_v1.1",
+                  "name": "Xenium Human Lung Gene Expression",
+                  "version": "1.1.0"
+                }
+              },
+              "type": {
+                "data": {
+                  "id": "ENSG00000167286",
+                  "name": "CD3D"
+                },
+                "descriptor": "gene"
+              }
+            }
+          ],
+          "exact_symbol_anywhere_in_json": true,
+          "exact_ensembl_anywhere_in_json": true
+        },
+        "TRAC": {
+          "ensembl": "ENSG00000277734",
+          "matches": [],
+          "exact_symbol_anywhere_in_json": false,
+          "exact_ensembl_anywhere_in_json": false
+        }
+      },
+      "boundary": "Inspected JSON collection only; exact experimental panel/custom add-on and unmapped aliases unverified"
+    },
+    {
+      "path": "work/research_20261001/virtualst/tenx_human_5k_panel.json",
+      "bytes": 4478940,
+      "sha256": "a507dedd8ae03e6ef8f858c58b6149dbf43b80b0fcc841d32c85878e80167a5d",
+      "identity": {
+        "description": "Xenium Human 5K Pan Tissue & Pathways Panel",
+        "identity": {
+          "design_id": "hAtlas_v1.1",
+          "name": "Xenium Human 5K Pan Tissue & Pathways Panel",
+          "version": "1.1.0"
+        },
+        "num_gene_targets": 5001,
+        "species": "Human",
+        "tissue": "Multi",
+        "type": {
+          "descriptor": "predesigned"
+        }
+      },
+      "descriptor_counts": {
+        "gene": 5001,
+        "negative_control": 40,
+        "deprecated_codeword": 3291,
+        "genomic_control": 21
+      },
+      "marker_audit": {
+        "CD3D": {
+          "ensembl": "ENSG00000167286",
+          "matches": [],
+          "exact_symbol_anywhere_in_json": false,
+          "exact_ensembl_anywhere_in_json": false
+        },
+        "TRAC": {
+          "ensembl": "ENSG00000277734",
+          "matches": [],
+          "exact_symbol_anywhere_in_json": false,
+          "exact_ensembl_anywhere_in_json": false
+        }
+      },
+      "boundary": "Inspected JSON collection only; exact experimental panel/custom add-on and unmapped aliases unverified"
+    }
+  ],
+  "search_receipt": {
+    "record_type": "search_receipt",
+    "recorded_utc": "2026-09-30T17:12:14.576287+00:00",
+    "search_date_local": "2026-10-01",
+    "tool": "web search",
+    "complete_queries": [
+      "TRIPLEX histopathology spatial transcriptomics multi-scale 2024 official paper github",
+      "DeepSpot Leveraging Spatial Context Enhanced Spatial Transcriptomics Prediction H E official paper github",
+      "NCCHE LUAD Xenium Visium GSE spatial transcriptomics STP Bench access",
+      "\"DeepSpot\" \"25321567\" full pdf",
+      "\"DeepSpot\" \"Nonchev\" spatial transcriptomics 2026 journal",
+      "\"DeepSpot\" \"Leveraging Spatial\" pdf github ratschlab",
+      "\"2025.02.09.25321567\" supplementary pdf",
+      "\"DeepSpot\" \"Supplementary\" \"S1\" 2025 pdf",
+      "\"ethz-c-000792943\" DeepSpot supplementary",
+      "site:github.com/mahmoodlab/HEST HEST_v1_3_0.csv xenium metadata",
+      "site:huggingface.co/datasets/MahmoodLab/hest TENX95 metadata xenium patient CD3D TRAC",
+      "site:kero.hgc.jp Ad-SpatialAnalysis_2024 gene panel CD3D TRAC Xenium",
+      "site:huggingface.co/datasets/nexgem/STP-Bench license gated",
+      "site:10xgenomics.com/datasets Xenium Prime 5K human breast cancer donor count",
+      "\"9GT3BT\" TRAC",
+      "\"Xenium\" \"CD3D\" \"TRAC\" \"gene_panel.json\""
+    ],
+    "date_span": "No explicit engine time restriction; title/DOI/version targeted current sources through search date",
+    "inclusion": "Primary scientific paper/supplement, official author code, institutional deposit and original dataset/panel metadata",
+    "exclusion": "Unverified secondary summaries, cross-paper rank inference, unauthorized gated content, raw matrix/image bulk",
+    "boundary": "Targeted method/resource refresh, not exhaustive review or saturation claim; web outputs inspected in conversation"
+  }
+}

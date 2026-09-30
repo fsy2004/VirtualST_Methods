@@ -1,0 +1,71 @@
+{
+  "schema": "virtualst.count_measurement.v1",
+  "decision": "STOP_MEASUREMENT_ENTRY",
+  "card_sha256": "0ec3f211cfd840de815a6824ea7b691cad3098d2d31530bfd485bf9ff2d0acab",
+  "sections_opened": [
+    "A1",
+    "B1",
+    "C1",
+    "D1"
+  ],
+  "new_target_development_opened": [],
+  "available_fit_reports": 3,
+  "above_prespecified_operational_margin": 1,
+  "mean_noise_corrected_zero_error": 0.10782226603378504,
+  "fit_reports": [
+    {
+      "available": true,
+      "contrast": 0.15378814732172957,
+      "conditional_independent_sampling_variance_estimate": 0.01632908575466823,
+      "noise_corrected_zero_squared_error": 0.007321708501981768,
+      "operational_margin": 0.2555706223701639,
+      "above_operational_margin": false,
+      "positive_support": 24,
+      "negative_support": 282,
+      "section": "A1",
+      "operator_sha256": "5e5130fdc4ea901c5a66907b2d5ceeab3bc0fd3139681a53fc50b0b45fcc5a9b",
+      "unmeasured_source_slots": 2,
+      "unknown_annotation_slots": 5
+    },
+    {
+      "available": true,
+      "contrast": 0.48987199344567517,
+      "conditional_independent_sampling_variance_estimate": 0.2047295714887157,
+      "noise_corrected_zero_squared_error": 0.03524499847372392,
+      "operational_margin": 0.9049410400434179,
+      "above_operational_margin": false,
+      "positive_support": 95,
+      "negative_support": 63,
+      "section": "B1",
+      "operator_sha256": "e590cb37d922bf4c8a9ef4e2ad23c00b7a7d76edde5bb4e21f5bdf3e5793dc71",
+      "unmeasured_source_slots": 0,
+      "unknown_annotation_slots": 26
+    },
+    {
+      "available": false,
+      "reason": "required_library_or_marker_unavailable",
+      "section": "C1",
+      "operator_sha256": "4f39b1930ef7031a8110fd3356d16a0583bb02673e88938b54dbbfae9388bc9a",
+      "unmeasured_source_slots": 1,
+      "unknown_annotation_slots": 9
+    },
+    {
+      "available": true,
+      "contrast": 0.5455834655311127,
+      "conditional_independent_sampling_variance_estimate": 0.016761226735289417,
+      "noise_corrected_zero_squared_error": 0.28090009112564945,
+      "operational_margin": 0.2589303129051476,
+      "above_operational_margin": true,
+      "positive_support": 109,
+      "negative_support": 139,
+      "section": "D1",
+      "operator_sha256": "26b98e7be2bac0a837c165b415a697d1355fb9a18f75ea4bc3f06dc95e8b16ab",
+      "unmeasured_source_slots": 3,
+      "unknown_annotation_slots": 51
+    }
+  ],
+  "wall_seconds": 7.162979799999448,
+  "cpu_seconds": 1.25,
+  "peak_process_bytes": 416268288,
+  "limits": "Working conditional binomial/capture-independence sampling model; new adaptive-development estimand; no candidate fit, efficacy, biological/patient risk/calibration or independent confirmation."
+}

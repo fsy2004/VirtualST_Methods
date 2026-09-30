@@ -220,3 +220,20 @@ src/run_m1a_her2st.py -text
 tests/test_m1_her2st_geometry.py -text
 tests/test_m1_relational_field.py -text
 tests/test_m1_truth_interface.py -text
+
+# Preserve D108 executed/prototype source and source-report byte identities.
+src/m1_count_measurement.py -text
+src/run_m1_count_measurement.py -text
+src/m1_operator_field.py -text
+src/run_m1_operator_knownlaw.py -text
+src/m1_coefficient_law.py -text
+tests/test_m1_count_measurement.py -text
+tests/test_m1_operator_field.py -text
+tests/test_m1_coefficient_law.py -text
+literature/innovation_20261001/ai_primary_full_read_v001.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+literature/innovation_20261001/root_count_risk_v001.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+literature/innovation_20261001/theory_transfer_report_v001.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+literature/innovation_20261001/theory_prototype_review_v001.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+literature/innovation_20261001/virtualst_method_synthesis_v001.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+literature/innovation_20261001/virtualst_resource_metadata_v001.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+workstreams/method_innovation/AI_DISCOVERY_WORKFLOW_20261001_v001.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

@@ -1,19 +1,21 @@
 {
   "schema": "virtualst.active_tasks.v1",
-  "updated_date": "2026-09-30 Asia/Shanghai",
-  "note": "Current hub ownership/model supersedes historical prior owner/list records; do not route to an earlier Astra setting. Preserve every prior agent record; no scientific run is active. Project placement clarification pending.",
+  "updated_date": "2026-10-01 Asia/Shanghai",
+  "note": "D107 successor created in requested sidebar,6.1solultra only. Explicit release-message boundary prevents concurrent core/Git writers. Historical records retained.",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
   "hub": {
-    "id": "01a0f269-08fe-7ed2-a7c4-d46e471627f7",
+    "id": "01a0f310-db0c-7612-9c55-491e8ed6403a",
     "model": "gpt-6.1-sol",
     "effort": "ultra",
-    "model_identity_basis": "User-requested6.1solultra; root runtime not separately exposed; child settings accepted",
+    "model_identity_basis": "Explicit create_thread model/thinking accepted; runtime not independently exposed",
     "owns": [
       "core",
       "coordination integration",
       "Git",
       "review integration"
-    ]
+    ],
+    "activation": "On explicit transfer-complete message; initial read-only gate",
+    "transfer": "coordination/hub/N3_PRINCIPAL_TRANSFER_v003.json"
   },
   "active": [],
   "frozen": [
@@ -221,6 +223,10 @@
       "agent": "/root/c16_method",
       "status": "complete_frozen",
       "dispatch_accepted": true
+    },
+    {
+      "id": "01a0f269-08fe-7ed2-a7c4-d46e471627f7",
+      "scope": "M1-A completed and D107 successor handoff; all writes freeze at transfer-complete release message"
     }
   ],
   "sidebar_section": "24e5a793-f3cd-4b58-813a-5197171c5776",
@@ -235,7 +241,7 @@
       "review integration"
     ]
   },
-  "principal_transfer": "coordination/hub/N3_PRINCIPAL_TRANSFER_v002.json",
+  "principal_transfer": "coordination/hub/N3_PRINCIPAL_TRANSFER_v003.json",
   "interrupted_20260927": [
     {
       "agent": "/root/c15_input_interface",
@@ -326,5 +332,26 @@
       ],
       "result": "coordination/hub/M1A_RESULT_REVIEW_v001.json"
     }
-  ]
+  ],
+  "previous_hub_at_d107_transfer": {
+    "id": "01a0f269-08fe-7ed2-a7c4-d46e471627f7",
+    "model": "gpt-6.1-sol",
+    "effort": "ultra",
+    "model_identity_basis": "User-requested6.1solultra; root runtime not separately exposed; child settings accepted",
+    "owns": [
+      "core",
+      "coordination integration",
+      "Git",
+      "review integration"
+    ]
+  },
+  "d107_completed_scout": {
+    "agent": "/root/d107_prompt_sources",
+    "model": "gpt-6.1-sol",
+    "effort": "ultra",
+    "status": "complete_read_only_selected_sections_not_fulltext_completion",
+    "sources": 4,
+    "record": "literature/innovation_20261001/AI_DISCOVERY_SOURCE_SCOUT_v001.md",
+    "files_owned": []
+  }
 }

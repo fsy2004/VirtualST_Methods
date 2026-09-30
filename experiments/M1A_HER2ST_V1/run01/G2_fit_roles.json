@@ -1,0 +1,255 @@
+{
+  "fit": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "E1",
+    "F1",
+    "H1"
+  ],
+  "evaluation": "G2",
+  "selected": {
+    "ZERO_REPORT": {
+      "selected": 0,
+      "scores": [
+        0.04582769860510001
+      ],
+      "config": {}
+    },
+    "MORPH_COMPOSITION": {
+      "selected": 0,
+      "scores": [
+        0.018675305247237615,
+        0.01948673405318512,
+        0.03363645357142099
+      ],
+      "config": {
+        "ridge": 0.1
+      }
+    },
+    "RIDGE": {
+      "selected": 1,
+      "scores": [
+        0.03367450219714459,
+        0.028937703208848285,
+        0.035808868375748225
+      ],
+      "config": {
+        "ridge": 1.0
+      }
+    },
+    "CGL": {
+      "selected": 2,
+      "scores": [
+        0.03408701507832744,
+        0.0367679669258669,
+        0.028873963440037245,
+        0.02889851389019081,
+        0.03582795954388141,
+        0.03568582660273549
+      ],
+      "config": {
+        "ridge": 1.0,
+        "centered_weight": 0.1
+      }
+    },
+    "REPORT_WEIGHTED_NODE": {
+      "selected": 4,
+      "scores": [
+        0.1052549443237996,
+        0.05476799828198781,
+        0.056706805116529806,
+        0.044188580855323505,
+        0.02569642506077457,
+        0.029707912694377055
+      ],
+      "config": {
+        "ridge": 1.0,
+        "native_weight": 0.1,
+        "centered_weight": 1.0
+      }
+    },
+    "REPORT_WEIGHTED_CONTEXTUAL_NODE": {
+      "selected": 5,
+      "scores": [
+        0.13706728821048725,
+        0.06802187442110047,
+        0.09474520114003845,
+        0.057677508358066606,
+        0.04345873496838016,
+        0.04049820380458771
+      ],
+      "config": {
+        "ridge": 1.0,
+        "native_weight": 1.0,
+        "centered_weight": 1.0
+      }
+    },
+    "A_REPORT_RELATIONAL": {
+      "selected": 5,
+      "scores": [
+        0.15400686372890526,
+        0.12280456278487022,
+        0.06434594933932121,
+        0.14366625033183733,
+        0.0921007803618079,
+        0.046192662376686136
+      ],
+      "config": {
+        "rho": 1.0,
+        "ridge": 1.0
+      }
+    },
+    "SAME_H_NATIVE": {
+      "selected": 2,
+      "scores": [
+        0.03291064293898631,
+        0.03200749169119907,
+        0.030524691384135556,
+        0.03851146015262299,
+        0.03662962192466948,
+        0.0316752445454079
+      ],
+      "config": {
+        "rho": 0.1,
+        "ridge": 1.0
+      }
+    },
+    "SAME_H_CENTERED": {
+      "selected": 2,
+      "scores": [
+        0.033386723237735734,
+        0.03213989432390509,
+        0.031064863348950242,
+        0.03865517222595432,
+        0.03759627401317312,
+        0.03308092094605086
+      ],
+      "config": {
+        "rho": 0.1,
+        "ridge": 1.0
+      }
+    },
+    "B_RAW_REPORT": {
+      "selected": 2,
+      "scores": [
+        0.15736890221023897,
+        0.12604094064866067,
+        0.06573494270120848
+      ],
+      "config": {
+        "ridge": 1.0
+      }
+    },
+    "CONTEXTUAL_PROGRAM_NODE": {
+      "selected": 4,
+      "scores": [
+        0.042267120234198936,
+        0.04245234761393565,
+        0.033263723324816266,
+        0.04185786918209858,
+        0.027478132598160884,
+        0.03759219411451598
+      ],
+      "config": {
+        "ridge": 1.0,
+        "capacity": "small"
+      }
+    },
+    "CONTEXTUAL_DIRECT_REPORT": {
+      "selected": 4,
+      "scores": [
+        0.32450694443172334,
+        0.3227842489788315,
+        0.14630178699029767,
+        0.1749776278324622,
+        0.058440330218483924,
+        0.07347291767857281
+      ],
+      "config": {
+        "ridge": 1.0,
+        "capacity": "small"
+      }
+    },
+    "COAST_RAW_EDGE_NATIVE": {
+      "selected": 5,
+      "scores": [
+        0.043706345001871864,
+        0.03857837320906111,
+        0.045008270610168495,
+        0.04199898226288112,
+        0.03847248940214144,
+        0.03785356202419939
+      ],
+      "config": {
+        "ridge": 1.0,
+        "edge_weight": 1.0
+      }
+    }
+  },
+  "tolerance": {
+    "delta": 0.3828682322764741,
+    "multiplier_sensitivity": [
+      1,
+      2
+    ],
+    "squared_noise_reference": 0.07258367299489141,
+    "group_95th_discrepancy": [
+      0.23677483411128147,
+      0.7368853879723606,
+      0.5640247118882454,
+      0.43149684423592327,
+      0.3342396203170249,
+      0.22057885740704078
+    ],
+    "repeats": 64,
+    "seed": 20260930,
+    "group_allocation_audit": [
+      {
+        "group": "A1",
+        "requested": 64,
+        "valid": 64,
+        "zero_half_unavailable": 0,
+        "quantile_95_abs_discrepancy": 0.23677483411128147
+      },
+      {
+        "group": "B1",
+        "requested": 64,
+        "valid": 64,
+        "zero_half_unavailable": 0,
+        "quantile_95_abs_discrepancy": 0.7368853879723606
+      },
+      {
+        "group": "C1",
+        "requested": 64,
+        "valid": 64,
+        "zero_half_unavailable": 0,
+        "quantile_95_abs_discrepancy": 0.5640247118882454
+      },
+      {
+        "group": "D1",
+        "requested": 64,
+        "valid": 64,
+        "zero_half_unavailable": 0,
+        "quantile_95_abs_discrepancy": 0.43149684423592327
+      },
+      {
+        "group": "E1",
+        "requested": 64,
+        "valid": 64,
+        "zero_half_unavailable": 0,
+        "quantile_95_abs_discrepancy": 0.3342396203170249
+      },
+      {
+        "group": "F1",
+        "requested": 64,
+        "valid": 64,
+        "zero_half_unavailable": 0,
+        "quantile_95_abs_discrepancy": 0.22057885740704078
+      }
+    ],
+    "quantile_method": "NumPy linear interpolation; median across available groups",
+    "claim": "Operational half-coverage sampling tolerance; no biological threshold or calibration"
+  }
+}

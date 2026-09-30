@@ -1,12 +1,13 @@
 {
   "schema": "virtualst.active_tasks.v1",
-  "updated_date": "2026-09-27 Asia/Shanghai",
-  "note": "The frozen task_registry.json records bootstrap provenance. This file and HUB_STATUS describe current ownership. Launcher paths are not research repositories.",
+  "updated_date": "2026-09-30 Asia/Shanghai",
+  "note": "Current hub ownership/model supersedes historical prior owner/list records; do not route to an earlier Astra setting. Preserve every prior agent record; no scientific run is active. Project placement clarification pending.",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
   "hub": {
-    "id": "01a0debe-7566-76b3-98ef-2e96844bb637",
-    "model": "gpt-6-astra",
+    "id": "01a0f269-08fe-7ed2-a7c4-d46e471627f7",
+    "model": "gpt-6.1-sol",
     "effort": "ultra",
+    "model_identity_basis": "User-requested6.1solultra; root runtime not separately exposed; child settings accepted",
     "owns": [
       "core",
       "coordination integration",
@@ -14,40 +15,7 @@
       "review integration"
     ]
   },
-  "active": [
-    {
-      "model": "gpt-6-sol",
-      "scope": "C17-R4 implementation/result receipt complete; no further writes",
-      "agent": "/root/c15_complete",
-      "status": "complete_frozen",
-      "effort": "ultra",
-      "dispatch_accepted": true
-    },
-    {
-      "model": "gpt-6-astra",
-      "scope": "C17-R4 source/result reviews complete; no further writes",
-      "agent": "/root/c15_source_review",
-      "status": "complete_frozen",
-      "effort": "ultra",
-      "dispatch_accepted": true
-    },
-    {
-      "status": "complete_frozen",
-      "dispatch_accepted": true,
-      "agent": "/root/c16_envelope",
-      "model": "gpt-6-sol",
-      "scope": "C17-R4 tests/wrapper/config/manifest complete; no further writes",
-      "effort": "ultra"
-    },
-    {
-      "agent": "/root/c17_design",
-      "model": "gpt-6-astra",
-      "effort": "ultra",
-      "scope": "C17 design and bounded post-result diagnosis complete; no successor released",
-      "status": "complete_frozen",
-      "dispatch_accepted": true
-    }
-  ],
+  "active": [],
   "frozen": [
     {
       "id": "01a0d6d3-336f-73f0-a5ac-e74e7b11c480",
@@ -286,5 +254,77 @@
       "dispatch_accepted": true
     }
   ],
-  "pending_reassignment": []
+  "pending_reassignment": [],
+  "historical_owner_snapshot": {
+    "commit": "b4399d101da3037f9ada8fb8da697e3033119c64",
+    "path": "coordination/ACTIVE_TASKS.json",
+    "note": "Exact prior owner/model/worker lists remain recoverable from this commit; prior agent records are retained verbatim below."
+  },
+  "previous_hub_at_m1a_transfer": {
+    "id": "01a0debe-7566-76b3-98ef-2e96844bb637",
+    "model": "gpt-6-astra",
+    "effort": "ultra",
+    "owns": [
+      "core",
+      "coordination integration",
+      "Git",
+      "review integration"
+    ]
+  },
+  "historical_active_before_m1a": [
+    {
+      "model": "gpt-6-sol",
+      "scope": "C17-R4 implementation/result receipt complete; no further writes",
+      "agent": "/root/c15_complete",
+      "status": "complete_frozen",
+      "effort": "ultra",
+      "dispatch_accepted": true
+    },
+    {
+      "model": "gpt-6-astra",
+      "scope": "C17-R4 source/result reviews complete; no further writes",
+      "agent": "/root/c15_source_review",
+      "status": "complete_frozen",
+      "effort": "ultra",
+      "dispatch_accepted": true
+    },
+    {
+      "status": "complete_frozen",
+      "dispatch_accepted": true,
+      "agent": "/root/c16_envelope",
+      "model": "gpt-6-sol",
+      "scope": "C17-R4 tests/wrapper/config/manifest complete; no further writes",
+      "effort": "ultra"
+    },
+    {
+      "agent": "/root/c17_design",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "scope": "C17 design and bounded post-result diagnosis complete; no successor released",
+      "status": "complete_frozen",
+      "dispatch_accepted": true
+    }
+  ],
+  "current_completed_reviews": [
+    {
+      "id": "/root/m1_independent_review",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "result": "coordination/hub/M1A_INDEPENDENT_METHOD_REVIEW_v001.json"
+    }
+  ],
+  "current_transfer_decision": "DECISIONS.md D103/D105/D106",
+  "completed_m1a_library_review": [
+    {
+      "id": "/root/m1_algorithm",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "status": "Saved-result review completed after same-model capacity retry; no fallback",
+      "owns": [
+        "coordination/hub/M1A_RESULT_REVIEW_v001.json",
+        "coordination/hub/M1A_RESULT_REVIEW_v001.md"
+      ],
+      "result": "coordination/hub/M1A_RESULT_REVIEW_v001.json"
+    }
+  ]
 }

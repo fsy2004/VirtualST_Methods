@@ -1,0 +1,1822 @@
+{
+  "schema": "virtualst.m1.her2st_panel_roles.v1",
+  "created_utc": "2026-09-30T14:02:01.233865+00:00",
+  "date": "2026-09-30",
+  "timezone": "Asia/Shanghai",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "core_owner": "hub01a0f269-08fe-7ed2-a7c4-d46e471627f7",
+  "worker": "m1_source_panel",
+  "model_setting": {
+    "requested": "gpt-6.1-sol",
+    "reasoning_effort": "ultra",
+    "root_dispatch_accepted": true,
+    "independent_runtime_identity": "not exposed"
+  },
+  "status": "SOURCE_PANEL_CONTRACT_READY_FOR_ROOT_CARD",
+  "scope": {
+    "numeric_expression_fields_parsed": false,
+    "scientific_fits": 0,
+    "scientific_outcomes_calculated": 0,
+    "new_partitions_executed": 0,
+    "server_jobs": 0,
+    "Git_mutations": 0,
+    "broad_search": false
+  },
+  "context_recovery": {
+    "path": "manifests/context_recovery_m1_panel_v001.json",
+    "bytes": 4486,
+    "sha256": "abc0143512db78b64ed6fe82b818d615332a34fc1fa9e0c601c20ba90783a109"
+  },
+  "protocol": {
+    "path": "protocols/M1_HER2ST_PANEL_ROLES_v001.md",
+    "bytes": 17364,
+    "sha256": "add06ec5c7cd9f747694610180dfd062a43dc374add2ba28fe6340f4c1a5afa9"
+  },
+  "evidence_report": {
+    "path": "workstreams/method_innovation/M1_PANEL_SOURCE_20260930_v001.md",
+    "bytes": 7348,
+    "sha256": "c494ae5926dea228c04bf21754d8e010630f6f351dcf48cac1038bab1f44b680"
+  },
+  "inputs_manifest": {
+    "path": "manifests/her2st_cohort_inputs_20260930_v001.json",
+    "bytes": 46750,
+    "sha256": "dbf8744e6dcef58c1293865ad8da4ce6ea7a74c9b338a7427eaecf4878d92951"
+  },
+  "access_manifest": {
+    "path": "manifests/her2st_cohort_access_20260930_v001.json",
+    "bytes": 43794,
+    "sha256": "87ecb4f66448765a1add20b697f11941d8b79c3e27e56d6890f893032ff1b463"
+  },
+  "source_groups": [
+    {
+      "author_group": "A",
+      "author_individual_status": "primary_article_reported",
+      "source_filename_identifier": "9769",
+      "block_id": null,
+      "block_mapping_status": "unknown; suffixes remain source section/replicate labels",
+      "sections": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "selected_morphology_section": "A1",
+      "isolation_key": "HER2ST_2021_A",
+      "STNet_source_patient": null,
+      "STNet_overlap_status": "filename_identifier_absent_from_bounded_STNet_primary_metadata; global_overlap_unknown",
+      "STNet_sections": [],
+      "HEST_HER2_aliases": [
+        {
+          "id": "SPA154",
+          "patient": "Patient A",
+          "section": "A1"
+        },
+        {
+          "id": "SPA153",
+          "patient": "Patient A",
+          "section": "A2"
+        },
+        {
+          "id": "SPA152",
+          "patient": "Patient A",
+          "section": "A3"
+        },
+        {
+          "id": "SPA151",
+          "patient": "Patient A",
+          "section": "A4"
+        },
+        {
+          "id": "SPA150",
+          "patient": "Patient A",
+          "section": "A5"
+        },
+        {
+          "id": "SPA149",
+          "patient": "Patient A",
+          "section": "A6"
+        }
+      ],
+      "HEST_STNet_aliases": [],
+      "HEST_alias_status": "historical_source_metadata_only; raw_file_identity_not_checked",
+      "future_role": "adaptive_development_only; no partition_executed",
+      "encoder_pretraining_overlap": "unverifiable",
+      "independent_confirmation": false
+    },
+    {
+      "author_group": "B",
+      "author_individual_status": "primary_article_reported",
+      "source_filename_identifier": "BT10737",
+      "block_id": null,
+      "block_mapping_status": "unknown; suffixes remain source section/replicate labels",
+      "sections": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6"
+      ],
+      "selected_morphology_section": "B1",
+      "isolation_key": "HER2ST_2021_B",
+      "STNet_source_patient": null,
+      "STNet_overlap_status": "filename_identifier_absent_from_bounded_STNet_primary_metadata; global_overlap_unknown",
+      "STNet_sections": [],
+      "HEST_HER2_aliases": [
+        {
+          "id": "SPA148",
+          "patient": "Patient B",
+          "section": "B1"
+        },
+        {
+          "id": "SPA147",
+          "patient": "Patient B",
+          "section": "B2"
+        },
+        {
+          "id": "SPA146",
+          "patient": "Patient B",
+          "section": "B3"
+        },
+        {
+          "id": "SPA145",
+          "patient": "Patient B",
+          "section": "B4"
+        },
+        {
+          "id": "SPA144",
+          "patient": "Patient B",
+          "section": "B5"
+        },
+        {
+          "id": "SPA143",
+          "patient": "Patient B",
+          "section": "B6"
+        }
+      ],
+      "HEST_STNet_aliases": [],
+      "HEST_alias_status": "historical_source_metadata_only; raw_file_identity_not_checked",
+      "future_role": "adaptive_development_only; no partition_executed",
+      "encoder_pretraining_overlap": "unverifiable",
+      "independent_confirmation": false
+    },
+    {
+      "author_group": "C",
+      "author_individual_status": "primary_article_reported",
+      "source_filename_identifier": "5714",
+      "block_id": null,
+      "block_mapping_status": "unknown; suffixes remain source section/replicate labels",
+      "sections": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ],
+      "selected_morphology_section": "C1",
+      "isolation_key": "HER2ST_2021_C",
+      "STNet_source_patient": null,
+      "STNet_overlap_status": "filename_identifier_absent_from_bounded_STNet_primary_metadata; global_overlap_unknown",
+      "STNet_sections": [],
+      "HEST_HER2_aliases": [
+        {
+          "id": "SPA142",
+          "patient": "Patient C",
+          "section": "C1"
+        },
+        {
+          "id": "SPA141",
+          "patient": "Patient C",
+          "section": "C2"
+        },
+        {
+          "id": "SPA140",
+          "patient": "Patient C",
+          "section": "C3"
+        },
+        {
+          "id": "SPA139",
+          "patient": "Patient C",
+          "section": "C4"
+        },
+        {
+          "id": "SPA138",
+          "patient": "Patient C",
+          "section": "C5"
+        },
+        {
+          "id": "SPA137",
+          "patient": "Patient C",
+          "section": "C6"
+        }
+      ],
+      "HEST_STNet_aliases": [],
+      "HEST_alias_status": "historical_source_metadata_only; raw_file_identity_not_checked",
+      "future_role": "adaptive_development_only; no partition_executed",
+      "encoder_pretraining_overlap": "unverifiable",
+      "independent_confirmation": false
+    },
+    {
+      "author_group": "D",
+      "author_individual_status": "primary_article_reported",
+      "source_filename_identifier": "10426",
+      "block_id": null,
+      "block_mapping_status": "unknown; suffixes remain source section/replicate labels",
+      "sections": [
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6"
+      ],
+      "selected_morphology_section": "D1",
+      "isolation_key": "HER2ST_2021_D",
+      "STNet_source_patient": null,
+      "STNet_overlap_status": "filename_identifier_absent_from_bounded_STNet_primary_metadata; global_overlap_unknown",
+      "STNet_sections": [],
+      "HEST_HER2_aliases": [
+        {
+          "id": "SPA136",
+          "patient": "Patient D",
+          "section": "D1"
+        },
+        {
+          "id": "SPA135",
+          "patient": "Patient D",
+          "section": "D2"
+        },
+        {
+          "id": "SPA134",
+          "patient": "Patient D",
+          "section": "D3"
+        },
+        {
+          "id": "SPA133",
+          "patient": "Patient D",
+          "section": "D4"
+        },
+        {
+          "id": "SPA132",
+          "patient": "Patient D",
+          "section": "D5"
+        },
+        {
+          "id": "SPA131",
+          "patient": "Patient D",
+          "section": "D6"
+        }
+      ],
+      "HEST_STNet_aliases": [],
+      "HEST_alias_status": "historical_source_metadata_only; raw_file_identity_not_checked",
+      "future_role": "adaptive_development_only; no partition_executed",
+      "encoder_pretraining_overlap": "unverifiable",
+      "independent_confirmation": false
+    },
+    {
+      "author_group": "E",
+      "author_individual_status": "primary_article_reported",
+      "source_filename_identifier": "BT23567",
+      "block_id": null,
+      "block_mapping_status": "unknown; suffixes remain source section/replicate labels",
+      "sections": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "selected_morphology_section": "E1",
+      "isolation_key": "STNET_HER2ST_BC23567",
+      "STNet_source_patient": "BC23567",
+      "STNet_overlap_status": "all_three_author_image_objects_identical",
+      "STNet_sections": [
+        "BC23567_D2",
+        "BC23567_E1",
+        "BC23567_E2"
+      ],
+      "HEST_HER2_aliases": [
+        {
+          "id": "SPA130",
+          "patient": "Patient E",
+          "section": "E1"
+        },
+        {
+          "id": "SPA129",
+          "patient": "Patient E",
+          "section": "E2"
+        },
+        {
+          "id": "SPA128",
+          "patient": "Patient E",
+          "section": "E3"
+        }
+      ],
+      "HEST_STNet_aliases": [
+        {
+          "id": "SPA104",
+          "patient": "BC23567",
+          "section": "BC23567_D2"
+        },
+        {
+          "id": "SPA103",
+          "patient": "BC23567",
+          "section": "BC23567_E1"
+        },
+        {
+          "id": "SPA102",
+          "patient": "BC23567",
+          "section": "BC23567_E2"
+        }
+      ],
+      "HEST_alias_status": "historical_source_metadata_only; raw_file_identity_not_checked",
+      "future_role": "adaptive_development_only; no partition_executed",
+      "encoder_pretraining_overlap": "unverifiable",
+      "independent_confirmation": false
+    },
+    {
+      "author_group": "F",
+      "author_individual_status": "primary_article_reported",
+      "source_filename_identifier": "BT23810",
+      "block_id": null,
+      "block_mapping_status": "unknown; suffixes remain source section/replicate labels",
+      "sections": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "selected_morphology_section": "F1",
+      "isolation_key": "STNET_HER2ST_BC23810",
+      "STNet_source_patient": "BC23810",
+      "STNet_overlap_status": "all_three_author_image_objects_identical",
+      "STNet_sections": [
+        "BC23810_D2",
+        "BC23810_E1",
+        "BC23810_E2"
+      ],
+      "HEST_HER2_aliases": [
+        {
+          "id": "SPA127",
+          "patient": "Patient F",
+          "section": "F1"
+        },
+        {
+          "id": "SPA126",
+          "patient": "Patient F",
+          "section": "F2"
+        },
+        {
+          "id": "SPA125",
+          "patient": "Patient F",
+          "section": "F3"
+        }
+      ],
+      "HEST_STNet_aliases": [
+        {
+          "id": "SPA101",
+          "patient": "BC23810",
+          "section": "BC23810_D2"
+        },
+        {
+          "id": "SPA100",
+          "patient": "BC23810",
+          "section": "BC23810_E1"
+        },
+        {
+          "id": "SPA99",
+          "patient": "BC23810",
+          "section": "BC23810_E2"
+        }
+      ],
+      "HEST_alias_status": "historical_source_metadata_only; raw_file_identity_not_checked",
+      "future_role": "adaptive_development_only; no partition_executed",
+      "encoder_pretraining_overlap": "unverifiable",
+      "independent_confirmation": false
+    },
+    {
+      "author_group": "G",
+      "author_individual_status": "primary_article_reported",
+      "source_filename_identifier": "BT23903",
+      "block_id": null,
+      "block_mapping_status": "unknown; suffixes remain source section/replicate labels",
+      "sections": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "selected_morphology_section": "G2",
+      "isolation_key": "STNET_HER2ST_BC23903",
+      "STNet_source_patient": "BC23903",
+      "STNet_overlap_status": "all_three_author_image_objects_identical",
+      "STNet_sections": [
+        "BC23903_C1",
+        "BC23903_C2",
+        "BC23903_D1"
+      ],
+      "HEST_HER2_aliases": [
+        {
+          "id": "SPA124",
+          "patient": "Patient G",
+          "section": "G1"
+        },
+        {
+          "id": "SPA123",
+          "patient": "Patient G",
+          "section": "G2"
+        },
+        {
+          "id": "SPA122",
+          "patient": "Patient G",
+          "section": "G3"
+        }
+      ],
+      "HEST_STNet_aliases": [
+        {
+          "id": "SPA98",
+          "patient": "BC23903",
+          "section": "BC23903_C1"
+        },
+        {
+          "id": "SPA97",
+          "patient": "BC23903",
+          "section": "BC23903_C2"
+        },
+        {
+          "id": "SPA96",
+          "patient": "BC23903",
+          "section": "BC23903_D1"
+        }
+      ],
+      "HEST_alias_status": "historical_source_metadata_only; raw_file_identity_not_checked",
+      "future_role": "adaptive_development_only; no partition_executed",
+      "encoder_pretraining_overlap": "unverifiable",
+      "independent_confirmation": false
+    },
+    {
+      "author_group": "H",
+      "author_individual_status": "primary_article_reported",
+      "source_filename_identifier": "BT24044",
+      "block_id": null,
+      "block_mapping_status": "unknown; suffixes remain source section/replicate labels",
+      "sections": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "selected_morphology_section": "H1",
+      "isolation_key": "STNET_HER2ST_BC24044",
+      "STNet_source_patient": "BC24044",
+      "STNet_overlap_status": "all_three_author_image_objects_identical",
+      "STNet_sections": [
+        "BC24044_D2",
+        "BC24044_E1",
+        "BC24044_E2"
+      ],
+      "HEST_HER2_aliases": [
+        {
+          "id": "SPA121",
+          "patient": "Patient H",
+          "section": "H1"
+        },
+        {
+          "id": "SPA120",
+          "patient": "Patient H",
+          "section": "H2"
+        },
+        {
+          "id": "SPA119",
+          "patient": "Patient H",
+          "section": "H3"
+        }
+      ],
+      "HEST_STNet_aliases": [
+        {
+          "id": "SPA95",
+          "patient": "BC24044",
+          "section": "BC24044_D2"
+        },
+        {
+          "id": "SPA94",
+          "patient": "BC24044",
+          "section": "BC24044_E1"
+        },
+        {
+          "id": "SPA93",
+          "patient": "BC24044",
+          "section": "BC24044_E2"
+        }
+      ],
+      "HEST_alias_status": "historical_source_metadata_only; raw_file_identity_not_checked",
+      "future_role": "adaptive_development_only; no partition_executed",
+      "encoder_pretraining_overlap": "unverifiable",
+      "independent_confirmation": false
+    }
+  ],
+  "patient_grouping_rule": "All known and potential aliases/sections/rehosts share one isolation key before fitting/tuning/development allocation. Unknown additional matches remain conservatively quarantined. No new confirmation.",
+  "R0_frozen_roles": [
+    {
+      "fold": 0,
+      "artifact": {
+        "path": "data/derived/R0_STNET/run01/fold_0.json",
+        "bytes": 8573828,
+        "sha256": "7d2cc7797300525549e4e1e323d8d975d8c4460464a25cc10e8868e5fe2ba137"
+      },
+      "bound_sha256_pass": true,
+      "roles": {
+        "BC23567": "mean_fit",
+        "BC23810": "mean_fit",
+        "BC23903": "evaluation",
+        "BC24044": "residual"
+      }
+    },
+    {
+      "fold": 1,
+      "artifact": {
+        "path": "data/derived/R0_STNET/run01/fold_1.json",
+        "bytes": 8497185,
+        "sha256": "aad452718cf9ea6e51b6547d1bc86ca248e80db8d0df8ccc1c1f8fa87ae81a42"
+      },
+      "bound_sha256_pass": true,
+      "roles": {
+        "BC23567": "mean_fit",
+        "BC23810": "mean_fit",
+        "BC23903": "mean_fit",
+        "BC24044": "evaluation"
+      }
+    },
+    {
+      "fold": 2,
+      "artifact": {
+        "path": "data/derived/R0_STNET/run01/fold_2.json",
+        "bytes": 8566377,
+        "sha256": "7c6b7c6925d16d20b8551b5cdf75366c0437ff1c6c1e7f9655b6dd9c74fff90a"
+      },
+      "bound_sha256_pass": true,
+      "roles": {
+        "BC23567": "mean_fit",
+        "BC23810": "mean_fit",
+        "BC23903": "mean_fit",
+        "BC24044": "residual"
+      }
+    },
+    {
+      "fold": 3,
+      "artifact": {
+        "path": "data/derived/R0_STNET/run01/fold_3.json",
+        "bytes": 8284828,
+        "sha256": "ac21dda9b30448fc6c19596abe0047c0aae8f7942aa8e22cede3727ebd0ad77c"
+      },
+      "bound_sha256_pass": true,
+      "roles": {
+        "BC23567": "evaluation",
+        "BC23810": "mean_fit",
+        "BC23903": "mean_fit",
+        "BC24044": "residual"
+      }
+    },
+    {
+      "fold": 4,
+      "artifact": {
+        "path": "data/derived/R0_STNET/run01/fold_4.json",
+        "bytes": 8295016,
+        "sha256": "62091d8e04cb34b234a72e60ff0623955c196daacf06badf859b0f5136bf0481"
+      },
+      "bound_sha256_pass": true,
+      "roles": {
+        "BC23567": "mean_fit",
+        "BC23810": "evaluation",
+        "BC23903": "mean_fit",
+        "BC24044": "residual"
+      }
+    }
+  ],
+  "later_registered_input_roles": [
+    {
+      "input_manifest": {
+        "path": "experiments/C15_REAL_NATIVE/input_manifest.json",
+        "bytes": 18944,
+        "sha256": "e2c34238b78aad38b8bdca520ff04ae65899547fc8abd4a82204f2d0aaa638f2"
+      },
+      "fit_patients": [
+        "BC24223",
+        "BC24044",
+        "BC23508",
+        "BC23450"
+      ],
+      "evaluation_patients": [
+        "BC23270",
+        "BC23944",
+        "BC23895",
+        "BC23377",
+        "BC23903"
+      ],
+      "target_roles": {
+        "BC23567": [],
+        "BC23810": [],
+        "BC23903": [
+          "evaluation"
+        ],
+        "BC24044": [
+          "residual"
+        ]
+      }
+    },
+    {
+      "input_manifest": {
+        "path": "experiments/C15_REAL_NATIVE_R2/input_manifest.json",
+        "bytes": 18944,
+        "sha256": "e2c34238b78aad38b8bdca520ff04ae65899547fc8abd4a82204f2d0aaa638f2"
+      },
+      "fit_patients": [
+        "BC24223",
+        "BC24044",
+        "BC23508",
+        "BC23450"
+      ],
+      "evaluation_patients": [
+        "BC23270",
+        "BC23944",
+        "BC23895",
+        "BC23377",
+        "BC23903"
+      ],
+      "target_roles": {
+        "BC23567": [],
+        "BC23810": [],
+        "BC23903": [
+          "evaluation"
+        ],
+        "BC24044": [
+          "residual"
+        ]
+      }
+    },
+    {
+      "input_manifest": {
+        "path": "experiments/C16_COMMON_MOMENTS/input_manifest.json",
+        "bytes": 18944,
+        "sha256": "e2c34238b78aad38b8bdca520ff04ae65899547fc8abd4a82204f2d0aaa638f2"
+      },
+      "fit_patients": [
+        "BC24223",
+        "BC24044",
+        "BC23508",
+        "BC23450"
+      ],
+      "evaluation_patients": [
+        "BC23270",
+        "BC23944",
+        "BC23895",
+        "BC23377",
+        "BC23903"
+      ],
+      "target_roles": {
+        "BC23567": [],
+        "BC23810": [],
+        "BC23903": [
+          "evaluation"
+        ],
+        "BC24044": [
+          "residual"
+        ]
+      }
+    },
+    {
+      "input_manifest": {
+        "path": "experiments/C16_COMMON_MOMENTS_R2/input_manifest.json",
+        "bytes": 18944,
+        "sha256": "e2c34238b78aad38b8bdca520ff04ae65899547fc8abd4a82204f2d0aaa638f2"
+      },
+      "fit_patients": [
+        "BC24223",
+        "BC24044",
+        "BC23508",
+        "BC23450"
+      ],
+      "evaluation_patients": [
+        "BC23270",
+        "BC23944",
+        "BC23895",
+        "BC23377",
+        "BC23903"
+      ],
+      "target_roles": {
+        "BC23567": [],
+        "BC23810": [],
+        "BC23903": [
+          "evaluation"
+        ],
+        "BC24044": [
+          "residual"
+        ]
+      }
+    },
+    {
+      "input_manifest": {
+        "path": "experiments/C16_COMMON_MOMENTS_R3/input_manifest.json",
+        "bytes": 18944,
+        "sha256": "e2c34238b78aad38b8bdca520ff04ae65899547fc8abd4a82204f2d0aaa638f2"
+      },
+      "fit_patients": [
+        "BC24223",
+        "BC24044",
+        "BC23508",
+        "BC23450"
+      ],
+      "evaluation_patients": [
+        "BC23270",
+        "BC23944",
+        "BC23895",
+        "BC23377",
+        "BC23903"
+      ],
+      "target_roles": {
+        "BC23567": [],
+        "BC23810": [],
+        "BC23903": [
+          "evaluation"
+        ],
+        "BC24044": [
+          "residual"
+        ]
+      }
+    },
+    {
+      "input_manifest": {
+        "path": "experiments/C16_COMMON_MOMENTS_R4/input_manifest.json",
+        "bytes": 18944,
+        "sha256": "e2c34238b78aad38b8bdca520ff04ae65899547fc8abd4a82204f2d0aaa638f2"
+      },
+      "fit_patients": [
+        "BC24223",
+        "BC24044",
+        "BC23508",
+        "BC23450"
+      ],
+      "evaluation_patients": [
+        "BC23270",
+        "BC23944",
+        "BC23895",
+        "BC23377",
+        "BC23903"
+      ],
+      "target_roles": {
+        "BC23567": [],
+        "BC23810": [],
+        "BC23903": [
+          "evaluation"
+        ],
+        "BC24044": [
+          "residual"
+        ]
+      }
+    },
+    {
+      "input_manifest": {
+        "path": "experiments/C17_SPLIT_ENERGY/input_manifest.json",
+        "bytes": 18944,
+        "sha256": "e2c34238b78aad38b8bdca520ff04ae65899547fc8abd4a82204f2d0aaa638f2"
+      },
+      "fit_patients": [
+        "BC24223",
+        "BC24044",
+        "BC23508",
+        "BC23450"
+      ],
+      "evaluation_patients": [
+        "BC23270",
+        "BC23944",
+        "BC23895",
+        "BC23377",
+        "BC23903"
+      ],
+      "target_roles": {
+        "BC23567": [],
+        "BC23810": [],
+        "BC23903": [
+          "evaluation"
+        ],
+        "BC24044": [
+          "residual"
+        ]
+      }
+    },
+    {
+      "input_manifest": {
+        "path": "experiments/C17_SPLIT_ENERGY_R2/input_manifest.json",
+        "bytes": 18944,
+        "sha256": "e2c34238b78aad38b8bdca520ff04ae65899547fc8abd4a82204f2d0aaa638f2"
+      },
+      "fit_patients": [
+        "BC24223",
+        "BC24044",
+        "BC23508",
+        "BC23450"
+      ],
+      "evaluation_patients": [
+        "BC23270",
+        "BC23944",
+        "BC23895",
+        "BC23377",
+        "BC23903"
+      ],
+      "target_roles": {
+        "BC23567": [],
+        "BC23810": [],
+        "BC23903": [
+          "evaluation"
+        ],
+        "BC24044": [
+          "residual"
+        ]
+      }
+    },
+    {
+      "input_manifest": {
+        "path": "experiments/C17_SPLIT_ENERGY_R3/input_manifest.json",
+        "bytes": 18944,
+        "sha256": "e2c34238b78aad38b8bdca520ff04ae65899547fc8abd4a82204f2d0aaa638f2"
+      },
+      "fit_patients": [
+        "BC24223",
+        "BC24044",
+        "BC23508",
+        "BC23450"
+      ],
+      "evaluation_patients": [
+        "BC23270",
+        "BC23944",
+        "BC23895",
+        "BC23377",
+        "BC23903"
+      ],
+      "target_roles": {
+        "BC23567": [],
+        "BC23810": [],
+        "BC23903": [
+          "evaluation"
+        ],
+        "BC24044": [
+          "residual"
+        ]
+      }
+    },
+    {
+      "input_manifest": {
+        "path": "experiments/C17_SPLIT_ENERGY_R4/input_manifest.json",
+        "bytes": 18944,
+        "sha256": "e2c34238b78aad38b8bdca520ff04ae65899547fc8abd4a82204f2d0aaa638f2"
+      },
+      "fit_patients": [
+        "BC24223",
+        "BC24044",
+        "BC23508",
+        "BC23450"
+      ],
+      "evaluation_patients": [
+        "BC23270",
+        "BC23944",
+        "BC23895",
+        "BC23377",
+        "BC23903"
+      ],
+      "target_roles": {
+        "BC23567": [],
+        "BC23810": [],
+        "BC23903": [
+          "evaluation"
+        ],
+        "BC24044": [
+          "residual"
+        ]
+      }
+    }
+  ],
+  "historical_use_notes": [
+    "R0/R0A closed completed adaptive development; fold-specific pipelines are not one calibration predictor.",
+    "C15-R2, C16-R4 and C17-R4 completed comparisons retain source H fitting/residual and G evaluation; earlier failed computations do not imply completed efficacy.",
+    "B1 B03 G0 numeric integrity/structural statistics already viewed, zero model runs.",
+    "Eight current HER2ST annotated-source groups designated adaptive development; seven geometry-defined primary reports and unavailable H1 remain separately determined."
+  ],
+  "all_EFGH_image_identity_checks": [
+    {
+      "author_group": "E",
+      "her2st_section": "E1",
+      "author_path": "data/ST-imgs/E/E1/HE_BT23567_D2.jpg",
+      "pinned_author_git_blob_sha1": "002df3eb261e101533c481d2f8c29ec3a558f94a",
+      "pinned_author_bytes": 9502957,
+      "stnet_image": {
+        "path": "data/STNet/mendeley_v5/HE_BT23567_D2.jpg",
+        "bytes": 9502957,
+        "sha256": "310c4994da1b9d824c7a3121a877ecbbae8e3689d99389b324faa63cb879f43d"
+      },
+      "stnet_computed_git_blob_sha1": "002df3eb261e101533c481d2f8c29ec3a558f94a",
+      "bytes_and_git_blob_equal": true
+    },
+    {
+      "author_group": "E",
+      "her2st_section": "E2",
+      "author_path": "data/ST-imgs/E/E2/HE_BT23567_E1.jpg",
+      "pinned_author_git_blob_sha1": "9ff4b135b74955e4f42e7712e2ffcc8cadc24dad",
+      "pinned_author_bytes": 9808505,
+      "stnet_image": {
+        "path": "data/STNet/mendeley_v5/HE_BT23567_E1.jpg",
+        "bytes": 9808505,
+        "sha256": "decba3a9cbff9b93cbb0a08c000a446b9a4fa96b1fbf9f53f138441af077e5a2"
+      },
+      "stnet_computed_git_blob_sha1": "9ff4b135b74955e4f42e7712e2ffcc8cadc24dad",
+      "bytes_and_git_blob_equal": true
+    },
+    {
+      "author_group": "E",
+      "her2st_section": "E3",
+      "author_path": "data/ST-imgs/E/E3/HE_BT23567_E2.jpg",
+      "pinned_author_git_blob_sha1": "ca100ef000f50efcd6625c51c38983d0c6529f9f",
+      "pinned_author_bytes": 9849103,
+      "stnet_image": {
+        "path": "data/STNet/mendeley_v5/HE_BT23567_E2.jpg",
+        "bytes": 9849103,
+        "sha256": "e629d6f1fc517ee4e7ba1332c0ce3e0f56887b31ce152168129a86227eb2096e"
+      },
+      "stnet_computed_git_blob_sha1": "ca100ef000f50efcd6625c51c38983d0c6529f9f",
+      "bytes_and_git_blob_equal": true
+    },
+    {
+      "author_group": "F",
+      "her2st_section": "F1",
+      "author_path": "data/ST-imgs/F/F1/HE_BT23810_D2.jpg",
+      "pinned_author_git_blob_sha1": "d0863987f72d96517b28c7515854700cfbb4556d",
+      "pinned_author_bytes": 10224131,
+      "stnet_image": {
+        "path": "data/STNet/mendeley_v5/HE_BT23810_D2.jpg",
+        "bytes": 10224131,
+        "sha256": "da8d070c7c389a0a56393482674f32f87bf752c950cda2a8d7421970bc60fbb1"
+      },
+      "stnet_computed_git_blob_sha1": "d0863987f72d96517b28c7515854700cfbb4556d",
+      "bytes_and_git_blob_equal": true
+    },
+    {
+      "author_group": "F",
+      "her2st_section": "F2",
+      "author_path": "data/ST-imgs/F/F2/HE_BT23810_E1.jpg",
+      "pinned_author_git_blob_sha1": "a9ce69a96e8f9ac6048f652320181e0465ef7cc6",
+      "pinned_author_bytes": 10362128,
+      "stnet_image": {
+        "path": "data/STNet/mendeley_v5/HE_BT23810_E1.jpg",
+        "bytes": 10362128,
+        "sha256": "25020160d1f2c9f799ab19476126a16c9c6e5f880eb8f5e2b4eb79d2a3691994"
+      },
+      "stnet_computed_git_blob_sha1": "a9ce69a96e8f9ac6048f652320181e0465ef7cc6",
+      "bytes_and_git_blob_equal": true
+    },
+    {
+      "author_group": "F",
+      "her2st_section": "F3",
+      "author_path": "data/ST-imgs/F/F3/HE_BT23810_E2.jpg",
+      "pinned_author_git_blob_sha1": "636f267974dac208c34bac44488614a87528d1b9",
+      "pinned_author_bytes": 10207409,
+      "stnet_image": {
+        "path": "data/STNet/mendeley_v5/HE_BT23810_E2.jpg",
+        "bytes": 10207409,
+        "sha256": "13aac457723f2bcd4b648e598930411dc976a44ae678b00e658bd9626b9317e0"
+      },
+      "stnet_computed_git_blob_sha1": "636f267974dac208c34bac44488614a87528d1b9",
+      "bytes_and_git_blob_equal": true
+    },
+    {
+      "author_group": "G",
+      "her2st_section": "G1",
+      "author_path": "data/ST-imgs/G/G1/HE_BT23903_C1a.jpg",
+      "pinned_author_git_blob_sha1": "a27a666047d394035ea369123a02485583256ba5",
+      "pinned_author_bytes": 5828713,
+      "stnet_image": {
+        "path": "data/STNet/mendeley_v5/HE_BT23903_C1.jpg",
+        "bytes": 5828713,
+        "sha256": "0c28824442c1cc92274e86f7b38e7f18a61e19bdd9ccfefec3128d34ef29eabc"
+      },
+      "stnet_computed_git_blob_sha1": "a27a666047d394035ea369123a02485583256ba5",
+      "bytes_and_git_blob_equal": true
+    },
+    {
+      "author_group": "G",
+      "her2st_section": "G2",
+      "author_path": "data/ST-imgs/G/G2/HE_BT23903_C2a.jpg",
+      "pinned_author_git_blob_sha1": "19914bbc8169a2e33799c6e295a5b5afb6e496a0",
+      "pinned_author_bytes": 6150751,
+      "stnet_image": {
+        "path": "data/STNet/mendeley_v5/HE_BT23903_C2.jpg",
+        "bytes": 6150751,
+        "sha256": "9e893177b2e38defdf5b9c49dce82385344e6542665aa57960a62e1ef111f7fb"
+      },
+      "stnet_computed_git_blob_sha1": "19914bbc8169a2e33799c6e295a5b5afb6e496a0",
+      "bytes_and_git_blob_equal": true
+    },
+    {
+      "author_group": "G",
+      "her2st_section": "G3",
+      "author_path": "data/ST-imgs/G/G3/HE_BT23903_D1a.jpg",
+      "pinned_author_git_blob_sha1": "4e3178f618b990a4a5548f791794bb2d4aac9279",
+      "pinned_author_bytes": 5417039,
+      "stnet_image": {
+        "path": "data/STNet/mendeley_v5/HE_BT23903_D1.jpg",
+        "bytes": 5417039,
+        "sha256": "41b5243d79f85c65b241b89af1e09070ee0c573de5b2baea334998b8fcd6b158"
+      },
+      "stnet_computed_git_blob_sha1": "4e3178f618b990a4a5548f791794bb2d4aac9279",
+      "bytes_and_git_blob_equal": true
+    },
+    {
+      "author_group": "H",
+      "her2st_section": "H1",
+      "author_path": "data/ST-imgs/H/H1/HE_BT24044_D2.jpg",
+      "pinned_author_git_blob_sha1": "9a9b455fa697252cd9faa63b1b0b91c18e600566",
+      "pinned_author_bytes": 7154315,
+      "stnet_image": {
+        "path": "data/STNet/mendeley_v5/HE_BT24044_D2.jpg",
+        "bytes": 7154315,
+        "sha256": "7ad6ea7a5c9bb63b7b10a0cf49cd0ec6efb3c0a0481483844b4e428f13bc0d4b"
+      },
+      "stnet_computed_git_blob_sha1": "9a9b455fa697252cd9faa63b1b0b91c18e600566",
+      "bytes_and_git_blob_equal": true
+    },
+    {
+      "author_group": "H",
+      "her2st_section": "H2",
+      "author_path": "data/ST-imgs/H/H2/HE_BT24044_E1.jpg",
+      "pinned_author_git_blob_sha1": "a8dde449dfd8ee9c988b0c49451eae9e894071d2",
+      "pinned_author_bytes": 6681141,
+      "stnet_image": {
+        "path": "data/STNet/mendeley_v5/HE_BT24044_E1.jpg",
+        "bytes": 6681141,
+        "sha256": "5cca134c05515d5e7d9ec180956fea67c735387b20ffa833ae692a0cd3663852"
+      },
+      "stnet_computed_git_blob_sha1": "a8dde449dfd8ee9c988b0c49451eae9e894071d2",
+      "bytes_and_git_blob_equal": true
+    },
+    {
+      "author_group": "H",
+      "her2st_section": "H3",
+      "author_path": "data/ST-imgs/H/H3/HE_BT24044_E2.jpg",
+      "pinned_author_git_blob_sha1": "e1f23756d6926a4b41d95669f6e16141cdda943f",
+      "pinned_author_bytes": 6505100,
+      "stnet_image": {
+        "path": "data/STNet/mendeley_v5/HE_BT24044_E2.jpg",
+        "bytes": 6505100,
+        "sha256": "51abcf3d59b2ac279103dd62eef32fa2bc2ab9776a84551d28bed8c295cc46a1"
+      },
+      "stnet_computed_git_blob_sha1": "e1f23756d6926a4b41d95669f6e16141cdda943f",
+      "bytes_and_git_blob_equal": true
+    }
+  ],
+  "matched_count_interface_checks": [
+    {
+      "her2st_section": "E1",
+      "stnet_section": "BC23567_D2",
+      "her2st_file": {
+        "path": "work/research_20260929/her2st_cohort_inputs/E1/E1.tsv.gz",
+        "bytes": 1017499,
+        "sha256": "b2f572ea0a95d256cb172a9284e96b6d2ff236398d4934a992df85c96d11c4cc"
+      },
+      "stnet_file": {
+        "path": "data/STNet/mendeley_v5/BC23567_D2_stdata.tsv.gz",
+        "bytes": 1735994,
+        "sha256": "9c5933564bdf85610d698b7a4e0a32383616f04074ecb7eaa64092d2fb798da3"
+      },
+      "image_her2st": {
+        "path": "work/research_20260929/her2st_cohort_inputs/E1/HE_BT23567_D2.jpg",
+        "bytes": 9502957,
+        "sha256": "310c4994da1b9d824c7a3121a877ecbbae8e3689d99389b324faa63cb879f43d"
+      },
+      "image_stnet": {
+        "path": "data/STNet/mendeley_v5/HE_BT23567_D2.jpg",
+        "bytes": 9502957,
+        "sha256": "310c4994da1b9d824c7a3121a877ecbbae8e3689d99389b324faa63cb879f43d"
+      },
+      "image_bytes_equal": true,
+      "uncompressed_byte_identity": false,
+      "line_ending_normalized_identity": false,
+      "her2st_uncompressed_sha256": "b40fb6a272762f3acad7fddec1198a60e86c9655097a0dc6c17bdd697a722a19",
+      "stnet_uncompressed_sha256": "45ce0688e2247509b508cd07753dd6e03c637425a38e3168a2714ad7c2104a7b",
+      "gene_header_order_equal": false,
+      "gene_header_set_equal": false,
+      "her2st_gene_count": 15701,
+      "stnet_gene_count": 17368,
+      "gene_header_intersection": 0,
+      "her2st_only_header_count": 15701,
+      "stnet_only_header_count": 17368,
+      "spot_id_order_equal": false,
+      "spot_id_set_equal": false,
+      "her2st_spot_count": 587,
+      "stnet_spot_count": 1000,
+      "spot_id_intersection": 587,
+      "her2st_only_ids": [],
+      "stnet_only_id_count": 413,
+      "numeric_count_fields_parsed": false
+    },
+    {
+      "her2st_section": "F1",
+      "stnet_section": "BC23810_D2",
+      "her2st_file": {
+        "path": "work/research_20260929/her2st_cohort_inputs/F1/F1.tsv.gz",
+        "bytes": 1778749,
+        "sha256": "187aa13f204d514851d3674dfa09b4a8d7f2676f1d40d2ef63e9e368c7cf672a"
+      },
+      "stnet_file": {
+        "path": "data/STNet/mendeley_v5/BC23810_D2_stdata.tsv.gz",
+        "bytes": 3010493,
+        "sha256": "118cae2b0e3f002a1d85cf886c0835d7076b01482222ddaef981bacb3418285d"
+      },
+      "image_her2st": {
+        "path": "work/research_20260929/her2st_cohort_inputs/F1/HE_BT23810_D2.jpg",
+        "bytes": 10224131,
+        "sha256": "da8d070c7c389a0a56393482674f32f87bf752c950cda2a8d7421970bc60fbb1"
+      },
+      "image_stnet": {
+        "path": "data/STNet/mendeley_v5/HE_BT23810_D2.jpg",
+        "bytes": 10224131,
+        "sha256": "da8d070c7c389a0a56393482674f32f87bf752c950cda2a8d7421970bc60fbb1"
+      },
+      "image_bytes_equal": true,
+      "uncompressed_byte_identity": false,
+      "line_ending_normalized_identity": false,
+      "her2st_uncompressed_sha256": "70cf25b3632546a458a5496087720d24239aaa651388a0fb8ffee79f8c9e44ed",
+      "stnet_uncompressed_sha256": "1b1094b50dca0760f0deabe2c74979ab1d7062747c5535ee5bf9c26fd324f74b",
+      "gene_header_order_equal": false,
+      "gene_header_set_equal": false,
+      "her2st_gene_count": 14861,
+      "stnet_gene_count": 17923,
+      "gene_header_intersection": 0,
+      "her2st_only_header_count": 14861,
+      "stnet_only_header_count": 17923,
+      "spot_id_order_equal": false,
+      "spot_id_set_equal": false,
+      "her2st_spot_count": 691,
+      "stnet_spot_count": 1000,
+      "spot_id_intersection": 691,
+      "her2st_only_ids": [],
+      "stnet_only_id_count": 309,
+      "numeric_count_fields_parsed": false
+    },
+    {
+      "her2st_section": "G2",
+      "stnet_section": "BC23903_C2",
+      "her2st_file": {
+        "path": "work/research_20260929/her2st_cohort_inputs/G2/G2.tsv.gz",
+        "bytes": 954118,
+        "sha256": "9d51a5ed85bdf60069dcf51beeffba4e90e35e8630ec3b707a2453ffdd608e3b"
+      },
+      "stnet_file": {
+        "path": "data/STNet/mendeley_v5/BC23903_C2_stdata.tsv.gz",
+        "bytes": 1733196,
+        "sha256": "b970c4b49678106436f24e162263779dc63b3beacd34b49d347b5038ed162fb3"
+      },
+      "image_her2st": {
+        "path": "work/research_20260929/her2st_cohort_inputs/G2/HE_BT23903_C2a.jpg",
+        "bytes": 6150751,
+        "sha256": "9e893177b2e38defdf5b9c49dce82385344e6542665aa57960a62e1ef111f7fb"
+      },
+      "image_stnet": {
+        "path": "data/STNet/mendeley_v5/HE_BT23903_C2.jpg",
+        "bytes": 6150751,
+        "sha256": "9e893177b2e38defdf5b9c49dce82385344e6542665aa57960a62e1ef111f7fb"
+      },
+      "image_bytes_equal": true,
+      "uncompressed_byte_identity": false,
+      "line_ending_normalized_identity": false,
+      "her2st_uncompressed_sha256": "f228f0315f564a26cec96db29852949c6598b845a4ffbfee80cb8137d9c6975f",
+      "stnet_uncompressed_sha256": "0c6576d69db543de62c654556ea2b69eb9ab2b870c4dea91615e69d506313c62",
+      "gene_header_order_equal": false,
+      "gene_header_set_equal": false,
+      "her2st_gene_count": 15258,
+      "stnet_gene_count": 18263,
+      "gene_header_intersection": 0,
+      "her2st_only_header_count": 15258,
+      "stnet_only_header_count": 18263,
+      "spot_id_order_equal": false,
+      "spot_id_set_equal": false,
+      "her2st_spot_count": 467,
+      "stnet_spot_count": 1001,
+      "spot_id_intersection": 467,
+      "her2st_only_ids": [],
+      "stnet_only_id_count": 534,
+      "numeric_count_fields_parsed": false
+    },
+    {
+      "her2st_section": "H1",
+      "stnet_section": "BC24044_D2",
+      "her2st_file": {
+        "path": "work/research_20260929/her2st_cohort_inputs/H1/H1.tsv.gz",
+        "bytes": 972770,
+        "sha256": "90b391782535f38c9ab20fe8b38f44ebbfdad2201075a677a198cbef12c29b07"
+      },
+      "stnet_file": {
+        "path": "data/STNet/mendeley_v5/BC24044_D2_stdata.tsv.gz",
+        "bytes": 1755126,
+        "sha256": "33e13b34341a23d073a29510a2c15bde910cb7bccfd23e24c8badfef772b6838"
+      },
+      "image_her2st": {
+        "path": "work/research_20260929/her2st_cohort_inputs/H1/HE_BT24044_D2.jpg",
+        "bytes": 7154315,
+        "sha256": "7ad6ea7a5c9bb63b7b10a0cf49cd0ec6efb3c0a0481483844b4e428f13bc0d4b"
+      },
+      "image_stnet": {
+        "path": "data/STNet/mendeley_v5/HE_BT24044_D2.jpg",
+        "bytes": 7154315,
+        "sha256": "7ad6ea7a5c9bb63b7b10a0cf49cd0ec6efb3c0a0481483844b4e428f13bc0d4b"
+      },
+      "image_bytes_equal": true,
+      "uncompressed_byte_identity": false,
+      "line_ending_normalized_identity": false,
+      "her2st_uncompressed_sha256": "6e48ea47459570e7b4e3edba02ae8011f1e56a6e30d959d08b4e677a4dbd88ec",
+      "stnet_uncompressed_sha256": "b1b07393c8d30e904cbbb5b57fa4b5e071206af4444e6037fe80dad82a35a06a",
+      "gene_header_order_equal": false,
+      "gene_header_set_equal": false,
+      "her2st_gene_count": 15029,
+      "stnet_gene_count": 17653,
+      "gene_header_intersection": 0,
+      "her2st_only_header_count": 15029,
+      "stnet_only_header_count": 17653,
+      "spot_id_order_equal": false,
+      "spot_id_set_equal": false,
+      "her2st_spot_count": 613,
+      "stnet_spot_count": 1000,
+      "spot_id_intersection": 613,
+      "her2st_only_ids": [],
+      "stnet_only_id_count": 387,
+      "numeric_count_fields_parsed": false
+    }
+  ],
+  "raw_gene_namespace": {
+    "HER2ST": "gene_symbols",
+    "STNet": "Ensembl_gene_IDs",
+    "literal_header_intersection_zero_is_namespace_difference": true,
+    "gene_mapping_performed": false,
+    "numeric_RNA_measurement_identity": "unknown; raw/uncompressed/newline-normalized files differ"
+  },
+  "STNet_primary_metadata": {
+    "url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/bfe17226-ebd1-4a45-a6d3-95ba58f16b22/file_downloaded",
+    "expected_bytes": 7857,
+    "expected_sha256": "997ba1b948fdff8529442a0c28f1f0a02cdb74c92b5bb3d21c4910244bb63e56",
+    "accessed_utc": "2026-09-30T13:33:31.810702+00:00",
+    "cap_bytes": 32768,
+    "current_access_failure": "HTTPError: HTTP Error 403: Forbidden",
+    "acquisition": "hash_verified_existing_primary_cache",
+    "original_acquisition_utc": "2026-09-24T11:51:01.677714+00:00",
+    "original_cache": {
+      "path": "work/b11_sources/metadata.csv",
+      "bytes": 7857,
+      "sha256": "997ba1b948fdff8529442a0c28f1f0a02cdb74c92b5bb3d21c4910244bb63e56"
+    },
+    "bytes": 7857,
+    "sha256": "997ba1b948fdff8529442a0c28f1f0a02cdb74c92b5bb3d21c4910244bb63e56",
+    "cache": {
+      "path": "work/m1_panel/raw/STNet_metadata_v5.csv",
+      "bytes": 7857,
+      "sha256": "997ba1b948fdff8529442a0c28f1f0a02cdb74c92b5bb3d21c4910244bb63e56"
+    },
+    "hash_pass": true,
+    "header": [
+      "type",
+      "patient",
+      "replicate",
+      "count_matrix",
+      "histology_image",
+      "spot_coordinates",
+      "tumor_annotation"
+    ]
+  },
+  "B1_STNet10737_absence": {
+    "present_in_STNet_primary_metadata": false,
+    "claim_scope": "only bounded source table; other rehosts/source/pretraining unknown"
+  },
+  "HEST_source_metadata_artifacts": [
+    {
+      "path": "work/b03_data/HEST_HER2_source_metadata.json",
+      "bytes": 41432,
+      "sha256": "cfd162af73e8404d62f1cd7ddbb2a0501f213597afbb2c0015cc66d8409b07dd"
+    },
+    {
+      "path": "work/b05_resources/stnet_hest_metadata.json",
+      "bytes": 74185,
+      "sha256": "949c800e88d491dcd7d26107119a11d5337bc02b6e391c84fc51f8b9daa93375"
+    }
+  ],
+  "marker_catalog": {
+    "intended_order": [
+      "CD3D",
+      "CD3E",
+      "TRAC",
+      "CD8A"
+    ],
+    "primary": {
+      "id": "TCORE2",
+      "genes": [
+        "CD3D",
+        "TRAC"
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "selection_basis": "fixed external lineage semantics plus exact measured headers, before RNA values/outcomes",
+      "claim": "measured mixed-spot T-cell-associated RNA localization; not exhaustive lineage/cell-state/cell-count diagnosis"
+    },
+    "extended": {
+      "id": "TCORE3",
+      "genes": [
+        "CD3D",
+        "CD3E",
+        "TRAC"
+      ],
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "A1": "unavailable; no renormalization"
+    },
+    "CD8A": "separate descriptive RNA channel with NK/T ambiguity; no primary endpoint rescue",
+    "availability": [
+      {
+        "section": "A1",
+        "marker_headers": {
+          "CD3D": true,
+          "CD3E": false,
+          "TRAC": true,
+          "CD8A": true
+        },
+        "primary_core_header_complete": true,
+        "full_TCORE3_header_complete": false,
+        "CD8A_header_present": true,
+        "numeric_values_examined": false,
+        "count_rows": 346,
+        "selection_rows": 348,
+        "selected_without_count": [
+          [
+            17,
+            14
+          ],
+          [
+            18,
+            20
+          ]
+        ],
+        "nonfinite_label_rows": 0,
+        "header_artifact": {
+          "path": "work/research_20260929/her2st_cohort_inputs/A1/A1_gene_header.json",
+          "bytes": 126803,
+          "sha256": "946f9fa2722b553fa817c5c7342d8e2c3594de6ea899b49f3c4e4c79776df5a3"
+        },
+        "ID_artifact": {
+          "path": "work/research_20260929/her2st_cohort_inputs/A1/A1_spot_ids.json",
+          "bytes": 2683,
+          "sha256": "6d2eccc295c0c04a7b15a6944e2b9cd45a21c21785aa5400a8b03c47fca111c2"
+        }
+      },
+      {
+        "section": "B1",
+        "marker_headers": {
+          "CD3D": true,
+          "CD3E": true,
+          "TRAC": true,
+          "CD8A": true
+        },
+        "primary_core_header_complete": true,
+        "full_TCORE3_header_complete": true,
+        "CD8A_header_present": true,
+        "numeric_values_examined_by_this_worker": false,
+        "count_rows": 295,
+        "selection_rows": 295,
+        "selected_without_count": [],
+        "nonfinite_label_rows": 0,
+        "header_check": "first_header_line_only",
+        "count_file": {
+          "path": "data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1.tsv.gz",
+          "bytes": 657516,
+          "sha256": "97b3abf2676c596ac7dd53829780005724cab62a6f676697516006481a443f74"
+        },
+        "historic_numeric_structural_use": "B03 G0 structural validation only; no model runs"
+      },
+      {
+        "section": "C1",
+        "marker_headers": {
+          "CD3D": true,
+          "CD3E": true,
+          "TRAC": true,
+          "CD8A": true
+        },
+        "primary_core_header_complete": true,
+        "full_TCORE3_header_complete": true,
+        "CD8A_header_present": true,
+        "numeric_values_examined": false,
+        "count_rows": 176,
+        "selection_rows": 177,
+        "selected_without_count": [
+          [
+            18,
+            20
+          ]
+        ],
+        "nonfinite_label_rows": 0,
+        "header_artifact": {
+          "path": "work/research_20260929/her2st_cohort_inputs/C1/C1_gene_header.json",
+          "bytes": 131284,
+          "sha256": "146e53138f79f1bc3755259339fa6f225996fd9b8b662f34570f3be47e8e9f48"
+        },
+        "ID_artifact": {
+          "path": "work/research_20260929/her2st_cohort_inputs/C1/C1_spot_ids.json",
+          "bytes": 1392,
+          "sha256": "066083a46c23686869218c826d911e2a252f13148b096a864d5cab06b3ba27d3"
+        }
+      },
+      {
+        "section": "D1",
+        "marker_headers": {
+          "CD3D": true,
+          "CD3E": true,
+          "TRAC": true,
+          "CD8A": true
+        },
+        "primary_core_header_complete": true,
+        "full_TCORE3_header_complete": true,
+        "CD8A_header_present": true,
+        "numeric_values_examined": false,
+        "count_rows": 306,
+        "selection_rows": 309,
+        "selected_without_count": [
+          [
+            11,
+            17
+          ],
+          [
+            17,
+            14
+          ],
+          [
+            18,
+            20
+          ]
+        ],
+        "nonfinite_label_rows": 0,
+        "header_artifact": {
+          "path": "work/research_20260929/her2st_cohort_inputs/D1/D1_gene_header.json",
+          "bytes": 132137,
+          "sha256": "7b4bcc11439a1b5bbfc66fa3929b1098e97aeafb3823aeb52063d587d8b513e5"
+        },
+        "ID_artifact": {
+          "path": "work/research_20260929/her2st_cohort_inputs/D1/D1_spot_ids.json",
+          "bytes": 2358,
+          "sha256": "7895723605c07dc45cfc191aa04a3bb43f04796008e308c0c01d196997b13ebb"
+        }
+      },
+      {
+        "section": "E1",
+        "marker_headers": {
+          "CD3D": true,
+          "CD3E": true,
+          "TRAC": true,
+          "CD8A": true
+        },
+        "primary_core_header_complete": true,
+        "full_TCORE3_header_complete": true,
+        "CD8A_header_present": true,
+        "numeric_values_examined": false,
+        "count_rows": 587,
+        "selection_rows": 587,
+        "selected_without_count": [],
+        "nonfinite_label_rows": 0,
+        "header_artifact": {
+          "path": "work/research_20260929/her2st_cohort_inputs/E1/E1_gene_header.json",
+          "bytes": 132548,
+          "sha256": "7dd0946740060b9cb72def1f44384e7f17d34285193dc6772dead2ba4cffe1c8"
+        },
+        "ID_artifact": {
+          "path": "work/research_20260929/her2st_cohort_inputs/E1/E1_spot_ids.json",
+          "bytes": 4528,
+          "sha256": "081ca21ac0fad35e49c4be83f60c0d64b0c94b5e6b3b8b8503cfda74a0ec9b1a"
+        }
+      },
+      {
+        "section": "F1",
+        "marker_headers": {
+          "CD3D": true,
+          "CD3E": true,
+          "TRAC": true,
+          "CD8A": true
+        },
+        "primary_core_header_complete": true,
+        "full_TCORE3_header_complete": true,
+        "CD8A_header_present": true,
+        "numeric_values_examined": false,
+        "count_rows": 691,
+        "selection_rows": 691,
+        "selected_without_count": [],
+        "nonfinite_label_rows": 1,
+        "header_artifact": {
+          "path": "work/research_20260929/her2st_cohort_inputs/F1/F1_gene_header.json",
+          "bytes": 125447,
+          "sha256": "3354becaa5ee70a80bf91d1245189a20b2feed5f2f796aa2e9cfb7d3b26d558c"
+        },
+        "ID_artifact": {
+          "path": "work/research_20260929/her2st_cohort_inputs/F1/F1_spot_ids.json",
+          "bytes": 5261,
+          "sha256": "6ddf3658d804ce90265f8acc5dddbb704d6892c00b16074356accbeb1a8a106c"
+        }
+      },
+      {
+        "section": "G2",
+        "marker_headers": {
+          "CD3D": true,
+          "CD3E": true,
+          "TRAC": true,
+          "CD8A": true
+        },
+        "primary_core_header_complete": true,
+        "full_TCORE3_header_complete": true,
+        "CD8A_header_present": true,
+        "numeric_values_examined": false,
+        "count_rows": 467,
+        "selection_rows": 467,
+        "selected_without_count": [],
+        "nonfinite_label_rows": 8,
+        "header_artifact": {
+          "path": "work/research_20260929/her2st_cohort_inputs/G2/G2_gene_header.json",
+          "bytes": 128486,
+          "sha256": "338c3c85d477bb4c59cd761de63fe6c763fc3a916b8132cfcb4ed7d524fd608b"
+        },
+        "ID_artifact": {
+          "path": "work/research_20260929/her2st_cohort_inputs/G2/G2_spot_ids.json",
+          "bytes": 3564,
+          "sha256": "f5e6db48a7096fec7fac7ec033b69df4b43df9384078d7d12c70faa0ec466028"
+        }
+      },
+      {
+        "section": "H1",
+        "marker_headers": {
+          "CD3D": true,
+          "CD3E": true,
+          "TRAC": true,
+          "CD8A": true
+        },
+        "primary_core_header_complete": true,
+        "full_TCORE3_header_complete": true,
+        "CD8A_header_present": true,
+        "numeric_values_examined": false,
+        "count_rows": 613,
+        "selection_rows": 613,
+        "selected_without_count": [],
+        "nonfinite_label_rows": 0,
+        "header_artifact": {
+          "path": "work/research_20260929/her2st_cohort_inputs/H1/H1_gene_header.json",
+          "bytes": 126612,
+          "sha256": "771572c96dbee68926092e82cb2264c91e85a50c0a9a58528bd47e5d80f937ef"
+        },
+        "ID_artifact": {
+          "path": "work/research_20260929/her2st_cohort_inputs/H1/H1_spot_ids.json",
+          "bytes": 4757,
+          "sha256": "548c2dc9b09e8aaf228888a6abc5e3c0473e061d35631df7551517f8b8f72d04"
+        }
+      }
+    ],
+    "missing_rule": "absent header or missing/invalid count-row/library outcome is unavailable, not zero; intended slots retained; no per-patient gene-weight changes"
+  },
+  "transform": {
+    "order": [
+      "sum all published stored-gene counts at each site",
+      "CP10k for each marker",
+      "per-site/gene log1p",
+      "equal marker average",
+      "fixed stroma-minus-invasive-tumor induced regional contrast"
+    ],
+    "library_denominator": "available published-feature total; different source feature catalogs; complete biological library not established",
+    "scale_factor": 10000,
+    "target_scaling": "fit-only optimization scaling if used; inverse transform before frozen marker weighting",
+    "target_RNA_or_library_is_deployment_input": false,
+    "RNA_derived_compartments_or_smoothing": false
+  },
+  "operational_tolerance": {
+    "clinical_or_biological_assay_specific_threshold": null,
+    "basis": "bounded sources supply no calibration to this processed RNA-score contrast; histological TIL percentages have a different denominator/assay",
+    "root_prospective_card": {
+      "path": "protocols/M1A_REAL_COMPARISON_v001.md",
+      "bytes": 9678,
+      "sha256": "7d480ae4af1e764f55bdf4ebf840374d75668746cab621212b53ad1e134172d0"
+    },
+    "allocations": 64,
+    "seed": 20260930,
+    "roles": "each outer fitting pool only",
+    "rule": "median across fitting groups of within-group 95th absolute complementary-half primary contrast difference",
+    "squared_sampling_reference": "equal-group mean squared complementary-half contrast difference",
+    "multipliers": [
+      1,
+      2
+    ],
+    "truth_for_correct_report": "same above-tolerance direction and amplitude error <= tolerance; otherwise emitted claim wrong",
+    "computed_by_this_worker": false,
+    "evidence_limit": "conditional lower-depth stability sensitivity; not independent assay replicate, original-depth noise estimate, biological efficacy or calibrated risk"
+  },
+  "external_sources": [
+    {
+      "name": "HPA_CD3D.html",
+      "url": "https://www.proteinatlas.org/ENSG00000167286-CD3D/single%2Bcell",
+      "accessed_utc": "2026-09-30T13:27:03.731057+00:00",
+      "cap_bytes": 2097152,
+      "status": 200,
+      "final_url": "https://www.proteinatlas.org/ENSG00000167286-CD3D/single%2Bcell",
+      "declared_content_length": null,
+      "bytes": 1277915,
+      "sha256": "990167bdbf57ff450a99fb7f58f70d97c00fe5ceabac27abe0aded86ee9c3ba6",
+      "cache": {
+        "path": "work/m1_panel/raw/HPA_CD3D.html",
+        "bytes": 1277915,
+        "sha256": "990167bdbf57ff450a99fb7f58f70d97c00fe5ceabac27abe0aded86ee9c3ba6"
+      },
+      "outcome": "FETCHED"
+    },
+    {
+      "name": "HPA_CD3E.html",
+      "url": "https://www.proteinatlas.org/ENSG00000198851-CD3E/single%2Bcell",
+      "accessed_utc": "2026-09-30T13:27:07.945639+00:00",
+      "cap_bytes": 2097152,
+      "status": 200,
+      "final_url": "https://www.proteinatlas.org/ENSG00000198851-CD3E/single%2Bcell",
+      "declared_content_length": null,
+      "bytes": 1278168,
+      "sha256": "bdcf53743666890087af16bbbe31c0d66efdb896293e5876930ca35114beeb94",
+      "cache": {
+        "path": "work/m1_panel/raw/HPA_CD3E.html",
+        "bytes": 1278168,
+        "sha256": "bdcf53743666890087af16bbbe31c0d66efdb896293e5876930ca35114beeb94"
+      },
+      "outcome": "FETCHED"
+    },
+    {
+      "name": "HPA_TRAC.html",
+      "url": "https://www.proteinatlas.org/ENSG00000277734-TRAC/single%2Bcell",
+      "accessed_utc": "2026-09-30T13:27:12.041730+00:00",
+      "cap_bytes": 2097152,
+      "status": 200,
+      "final_url": "https://www.proteinatlas.org/ENSG00000277734-TRAC/single%2Bcell",
+      "declared_content_length": null,
+      "bytes": 1278165,
+      "sha256": "9d2553734c651ad911e5364969c74fedeef6084248d295666e8bf9863121584f",
+      "cache": {
+        "path": "work/m1_panel/raw/HPA_TRAC.html",
+        "bytes": 1278165,
+        "sha256": "9d2553734c651ad911e5364969c74fedeef6084248d295666e8bf9863121584f"
+      },
+      "outcome": "FETCHED"
+    },
+    {
+      "name": "HPA_CD8A.html",
+      "url": "https://www.proteinatlas.org/ENSG00000153563-CD8A/single%2Bcell",
+      "accessed_utc": "2026-09-30T13:27:16.038062+00:00",
+      "cap_bytes": 2097152,
+      "status": 200,
+      "final_url": "https://www.proteinatlas.org/ENSG00000153563-CD8A/single%2Bcell",
+      "declared_content_length": null,
+      "bytes": 1281836,
+      "sha256": "3db2db53699c170938b12bfd07ef561ddbd1ed5ffa5e855e76284b6abf37e2ad",
+      "cache": {
+        "path": "work/m1_panel/raw/HPA_CD8A.html",
+        "bytes": 1281836,
+        "sha256": "3db2db53699c170938b12bfd07ef561ddbd1ed5ffa5e855e76284b6abf37e2ad"
+      },
+      "outcome": "FETCHED"
+    },
+    {
+      "name": "mendeley_v5.html",
+      "url": "https://data.mendeley.com/datasets/29ntw7sh4r/5",
+      "accessed_utc": "2026-09-30T13:27:20.027624+00:00",
+      "cap_bytes": 2097152,
+      "status": 200,
+      "final_url": "https://data.mendeley.com/datasets/29ntw7sh4r/5",
+      "declared_content_length": null,
+      "bytes": 121633,
+      "sha256": "0d5b20a26a3abb9d6fb910bf8f347f9b3ad58047cef699b6a9f86f12fb33a81d",
+      "cache": {
+        "path": "work/m1_panel/raw/mendeley_v5.html",
+        "bytes": 121633,
+        "sha256": "0d5b20a26a3abb9d6fb910bf8f347f9b3ad58047cef699b6a9f86f12fb33a81d"
+      },
+      "outcome": "FETCHED"
+    },
+    {
+      "name": "zenodo_record.json",
+      "url": "https://zenodo.org/api/records/4751624",
+      "accessed_utc": "2026-09-30T13:27:22.363318+00:00",
+      "cap_bytes": 2097152,
+      "status": 200,
+      "final_url": "https://zenodo.org/api/records/4751624",
+      "declared_content_length": "6456",
+      "bytes": 6456,
+      "sha256": "a2bd7841886f1b3a05b162927dd4dcfc19ec3a00f85742cefb387555185f8f01",
+      "cache_redacted": true,
+      "cache": {
+        "path": "work/m1_panel/raw/zenodo_record.json",
+        "bytes": 7028,
+        "sha256": "1a266676a5db2db9714003fa17eed223d826c0ade1ccc625a4275806610cdaad"
+      },
+      "outcome": "FETCHED"
+    },
+    {
+      "name": "HER2ST_Supplementary_Information.pdf",
+      "url": "https://static-content.springer-cdn.com/esm/art%3A10.1038%2Fs41467-021-26271-2/MediaObjects/41467_2021_26271_MOESM1_ESM.pdf",
+      "accessed_utc": "2026-09-30T13:27:23.727666+00:00",
+      "cap_bytes": 8388608,
+      "outcome": "ACCESS_FAILED",
+      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>"
+    },
+    {
+      "source_url": "https://tilsinbreastcancer.org/wp-content/uploads/2017/11/Salgado-et-al.-Annals-of-Oncology-2015.pdf",
+      "doi": "10.1093/annonc/mdu450",
+      "accessed_utc": "2026-09-30T13:36:45.900784+00:00",
+      "status": 200,
+      "path": "work/m1_panel/raw/TIL_working_group_2015.pdf",
+      "bytes": 972436,
+      "sha256": "de9e5a95561bdc6c02e6efafa7b8c2fcc984c5c350473a02bb43c327154da372",
+      "earlier_access_failures": [
+        "PMC website CAPTCHA",
+        "EuropePMC fullTextXML HTTP500"
+      ],
+      "read_scope": "Selected recommendation pages only",
+      "read_pdf_pages_1based": [
+        6
+      ]
+    }
+  ],
+  "reused_primary_XML": {
+    "path": "work/research_20260929/endpoint/HER2ST_original_PMC8516894.xml",
+    "bytes": 203285,
+    "sha256": "0cb0892535b4f426c8622a3e8c7a2b8813351765ec8ca75ff15c5b8f56d14110"
+  },
+  "successful_new_network_payload_bytes": 6216609,
+  "source_access_failures": [
+    "HER2ST supplement TLS EOF",
+    "STNet metadata current403; hash-verified prior primary cache reused",
+    "TIL PMC webpage CAPTCHA; EuropePMC XML500; official working-group PDF200"
+  ],
+  "search_log": {
+    "scope": "only HER2ST patient/replicate provenance, exact source/rehost identity, fixed marker semantics and assay-specific margin transfer",
+    "web_query": "Salgado 2015 \"mdu450\" \"threshold\" stromal TILs",
+    "date": "2026-09-30",
+    "primary_pages_read": [
+      "HER2ST selected Results/Methods/IHC",
+      "HPA CD3D/CD3E/TRAC/CD8A gene descriptions and lineage classifications",
+      "Mendeley primary landing/metadata identity",
+      "Zenodo deposited dataset metadata/license",
+      "Original TIL Working Group Table2/PDFp6"
+    ],
+    "coverage_claim": "bounded dependency check, not systematic clinical-threshold review"
+  },
+  "rights": {
+    "HER2ST_deposit": "Zenodo current metadata cc-by-4.0",
+    "STNet": "Mendeley current landing CC BY4.0",
+    "pinned_GitHub_per_file": "unknown; no license file in tree; equivalence to Zenodo archive members not checked",
+    "raw_sources": "ignored local only; no redistribution",
+    "controlled_EGA_access": false,
+    "new_terms_accepted": false
+  },
+  "unresolved": [
+    "exact tissue-block/physical piece mapping",
+    "raw count measurement equivalence across rehosts",
+    "other potential source-patient matches and encoder pretraining exposure",
+    "precise author GitHub per-file training/redistribution rights",
+    "separately owned geometry/support/resource and frozen executable card checks"
+  ],
+  "raw_source_receipts": [
+    {
+      "path": "work/m1_panel/audit_receipt.json",
+      "bytes": 57453,
+      "sha256": "3a2a4f4ab1ca868fdd2bbdc93c77f4f6ac2ac0c8d2518179db4bd40f12e40a6c"
+    },
+    {
+      "path": "work/m1_panel/crosswalk_enrichment_receipt.json",
+      "bytes": 9965,
+      "sha256": "29085272bee96efa0dc587087ceafef185cab4e7fc45fe4b12c578e45a353bb5"
+    },
+    {
+      "path": "work/m1_panel/til_margin_source_receipt.json",
+      "bytes": 595,
+      "sha256": "8e34c1157a5d25e8862ad35a61cff5c17fad9805e64b08f83f5f3e95d7cc9a0c"
+    }
+  ],
+  "audit_scripts": [
+    {
+      "path": "work/m1_panel/audit_sources.py",
+      "bytes": 9377,
+      "sha256": "0b6fe9a1bd83853757111c6f0810acce3e8aca2e157e7edb00e603f4a0970683"
+    },
+    {
+      "path": "work/m1_panel/complete_crosswalk.py",
+      "bytes": 3741,
+      "sha256": "57f4cf48bff4f676aeec881666525ec7273fa9fa1ed5f0c5107ec31a16599444"
+    },
+    {
+      "path": "work/m1_panel/write_contract_manifest.py",
+      "bytes": 10605,
+      "sha256": "2655331ecf9157aa654932784640e83887d53f6f5b4de22a10714ef4be31d336"
+    }
+  ]
+}

@@ -209,3 +209,14 @@ experiments/C17_SPLIT_ENERGY_R4/** -text whitespace=blank-at-eol,blank-at-eof,sp
 # September 2026 primary-source reading receipts bind exact report/generator bytes.
 src/reconcile_literature_refresh_v002.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 literature/refresh_20260929/*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve exact M1-A executed sources and tests bound by the prospective card.
+src/m1_her2st_data.py -text
+src/m1_her2st_encoder.py -text
+src/m1_her2st_geometry.py -text
+src/m1_relational_field.py -text
+src/m1_resource_probe.py -text
+src/run_m1a_her2st.py -text
+tests/test_m1_her2st_geometry.py -text
+tests/test_m1_relational_field.py -text
+tests/test_m1_truth_interface.py -text

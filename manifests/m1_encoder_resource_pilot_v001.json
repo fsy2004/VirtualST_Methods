@@ -1,0 +1,19 @@
+{
+  "schema": "virtualst.m1_encoder_resource_card.v1",
+  "mode": "pilot",
+  "recorded_utc": "2026-09-30T13:17:57.6136711Z",
+  "purpose": "RNA-blind throughput/resource measurement, eight first B1 selection sites, no fit or efficacy",
+  "sections": [
+    "B1"
+  ],
+  "pilot_sites": 8,
+  "device": "cuda",
+  "torch_threads": 4,
+  "batch_size": 8,
+  "wall_ceiling_seconds": 120,
+  "output_dir": "work/m1_encoder_pilot_v001",
+  "weight_sha256": "a7fce9a8bd97f4ab005facde9059489461ae085f91f2ece102f71a6d602a3c78",
+  "preprocessing": "one median nearest lattice-pitch square crop resized224 bicubic, RGB .5/.5; no physical capture area",
+  "authorizations": "D085; noncommercial academic Kaiko use with preserved original license; no weights/install/download",
+  "geometry_verified": false
+}

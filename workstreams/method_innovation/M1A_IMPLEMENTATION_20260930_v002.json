@@ -1,0 +1,44 @@
+{
+  "schema_version": 2,
+  "recorded_at": "2026-09-30T21:50:12+0800",
+  "status": "PASS_COMPUTATIONAL_ONLY",
+  "change": "Exact content-addressed weighted-design thin-SVD LRU reuse; estimator/roles/grid unchanged",
+  "scientific_fits": 0,
+  "real_data_loaded": false,
+  "tests_run": 19,
+  "failures": 0,
+  "errors": 0,
+  "measurements": {
+    "cpu_seconds": 0.0,
+    "wall_seconds": 0.06233590000010736,
+    "definition": "in-process fixture discovery/execution after dependency/library imports; excludes interpreter startup and parent actual-shape resource pilot"
+  },
+  "cache_contract": {
+    "default_entries": 2,
+    "retained_array_max_bytes": 268435456,
+    "key": "SHA256 designshape+contiguous float64 design+rowweights",
+    "retained": "U/s/Vt only, no target/program/output metric/coefficient",
+    "role_transition": "parent calls clear_ridge_cache",
+    "oversize": "exact solve without retention",
+    "cache_equivalence": "same solution cache on/off; changed targets/metrics reused, changed weights misses; alternating2designs gives2miss4hit; byte ceiling and eviction/clear verified",
+    "process_peak": "not inferred from retained-array ceiling; parent reruns actualshape synthetic-target resource pilot"
+  },
+  "runtime": {
+    "executable": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "python": "3.12.5",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3"
+  },
+  "hashes": {
+    "src/m1_relational_field.py": "f18cb7923c0c8da57bd45942ea49049aa46d9a8d34676695b827120f74ad234a",
+    "tests/test_m1_relational_field.py": "7440c83ad7f7f4217af9b091b22ac0f0f2fded4eeb0ae47df063741329eb3297",
+    "protocols/M1A_IMPLEMENTATION_CONTRACT_v001.md": "0c0a0f8bb0b9acf050e4afd813a2ec0925cd553aad3351db126b64e133043c43",
+    "manifests/context_recovery_m1_algorithm_v001.json": "0ba490703d3a33dfc069769d31a6d9254179b0a57f22d963aed4befcad8bc3c6",
+    "workstreams/method_innovation/M1A_IMPLEMENTATION_20260930_v001.json": "927964adcb3f89d3d6f3002dd31da71f9cce53df618be62740dec746c63c9ec1",
+    "workstreams/method_innovation/M1A_IMPLEMENTATION_20260930_v001.md": "6fce019d38d9bae899dd804f1c54e8dd3c5e1cec591fcef138e64d8d56fe584a"
+  },
+  "tests": "test_cache_byte_ceiling_skips_oversize_decomposition_exactly (test_m1_relational_field.TestRelationalField.test_cache_byte_ceiling_skips_oversize_decomposition_exactly) ... ok\ntest_complete_graph_cgl_and_constant_context_identity (test_m1_relational_field.TestRelationalField.test_complete_graph_cgl_and_constant_context_identity) ... ok\ntest_contextual_program_capacity_and_coast_joint_normal_equations (test_m1_relational_field.TestRelationalField.test_contextual_program_capacity_and_coast_joint_normal_equations) ... ok\ntest_empty_reports_and_missing_coast_edge_supervision (test_m1_relational_field.TestRelationalField.test_empty_reports_and_missing_coast_edge_supervision) ... ok\ntest_exact_decomposition_cache_targets_metrics_and_role_clear (test_m1_relational_field.TestRelationalField.test_exact_decomposition_cache_targets_metrics_and_role_clear) ... ok\ntest_fit_only_preprocessing_and_role_validation (test_m1_relational_field.TestRelationalField.test_fit_only_preprocessing_and_role_validation) ... ok\ntest_gamma_induced_marginals (test_m1_relational_field.TestRelationalField.test_gamma_induced_marginals) ... ok\ntest_graph_query_independence_and_readonly_inputs (test_m1_relational_field.TestRelationalField.test_graph_query_independence_and_readonly_inputs) ... ok\ntest_missing_native_sites_preserve_graph_and_do_not_impute_truth (test_m1_relational_field.TestRelationalField.test_missing_native_sites_preserve_graph_and_do_not_impute_truth) ... ok\ntest_multioutput_program_ordinary_ridge_equivalence (test_m1_relational_field.TestRelationalField.test_multioutput_program_ordinary_ridge_equivalence) ... ok\ntest_native_cgl_and_report_controls_match_declared_objectives (test_m1_relational_field.TestRelationalField.test_native_cgl_and_report_controls_match_declared_objectives) ... ok\ntest_no_target_rna_feature_api_and_supervision_role_refusal (test_m1_relational_field.TestRelationalField.test_no_target_rna_feature_api_and_supervision_role_refusal) ... ok\ntest_orientation_antisymmetry_and_field_invariance (test_m1_relational_field.TestRelationalField.test_orientation_antisymmetry_and_field_invariance) ... ok\ntest_panel_program_normal_equations_and_kronecker (test_m1_relational_field.TestRelationalField.test_panel_program_normal_equations_and_kronecker) ... ok\ntest_patient_equal_weights_with_unequal_report_counts (test_m1_relational_field.TestRelationalField.test_patient_equal_weights_with_unequal_report_counts) ... ok\ntest_projection_reduces_edges_but_hurts_triangle_query (test_m1_relational_field.TestRelationalField.test_projection_reduces_edges_but_hurts_triangle_query) ... ok\ntest_prospective_grids_are_distinct_and_bounded (test_m1_relational_field.TestRelationalField.test_prospective_grids_are_distinct_and_bounded) ... ok\ntest_raw_report_coupling_inconsistency_equal_marginals (test_m1_relational_field.TestRelationalField.test_raw_report_coupling_inconsistency_equal_marginals) ... ok\ntest_zero_correction_preserves_baseline_and_isolated_node (test_m1_relational_field.TestRelationalField.test_zero_correction_preserves_baseline_and_isolated_node) ... ok\n\n----------------------------------------------------------------------\nRan 19 tests in 0.060s\n\nOK\n",
+  "preserves": "v001 17-test computational result/receipts and parent preliminary numerical resource pilot unchanged",
+  "parent_annotation_amendment": "H&E compartment/cardinal composition and interactions are parent-owned matching input additions; this cache supports the augmented design without estimator change",
+  "claim_limit": "No speedup estimate from small literals, efficacy, innovation, biological or calibrated release. Actual-shape performance is parent pilot evidence only."
+}

@@ -1,0 +1,80 @@
+{
+  "schema": "virtualst.m1_numerical_resource_pilot.v1",
+  "RNA_read": false,
+  "efficacy": false,
+  "source": "Real frozen H&E/geometry shapes plus independent seeded artificial targets",
+  "card_sha256": "0e476a390185de0bdd349d1de1f10be199535a23596e6134248b4e0b08e43fab",
+  "code_sha256": "0a93f829ec1ed329db967df636cfe59fc36425bab76de0834c383e46977f61d3",
+  "families": [
+    {
+      "family": "ZERO_REPORT",
+      "configs": 1,
+      "wall_seconds": 0.00011380000069038942
+    },
+    {
+      "family": "MORPH_COMPOSITION",
+      "configs": 3,
+      "wall_seconds": 0.04588309999962803
+    },
+    {
+      "family": "RIDGE",
+      "configs": 3,
+      "wall_seconds": 0.07033939999928407
+    },
+    {
+      "family": "CGL",
+      "configs": 6,
+      "wall_seconds": 0.13758449999841105
+    },
+    {
+      "family": "REPORT_WEIGHTED_NODE",
+      "configs": 6,
+      "wall_seconds": 0.2262566000008519
+    },
+    {
+      "family": "REPORT_WEIGHTED_CONTEXTUAL_NODE",
+      "configs": 6,
+      "wall_seconds": 17.23492720000104
+    },
+    {
+      "family": "A_REPORT_RELATIONAL",
+      "configs": 6,
+      "wall_seconds": 0.13956449999932374
+    },
+    {
+      "family": "SAME_H_NATIVE",
+      "configs": 6,
+      "wall_seconds": 0.7943734999989829
+    },
+    {
+      "family": "SAME_H_CENTERED",
+      "configs": 6,
+      "wall_seconds": 1.8322817999996914
+    },
+    {
+      "family": "B_RAW_REPORT",
+      "configs": 3,
+      "wall_seconds": 0.046525499999916065
+    },
+    {
+      "family": "CONTEXTUAL_PROGRAM_NODE",
+      "configs": 6,
+      "wall_seconds": 4.846328599998742
+    },
+    {
+      "family": "CONTEXTUAL_DIRECT_REPORT",
+      "configs": 6,
+      "wall_seconds": 0.3056013000004896
+    },
+    {
+      "family": "COAST_RAW_EDGE_NATIVE",
+      "configs": 6,
+      "wall_seconds": 34.96033720000014
+    }
+  ],
+  "prepare_seconds": 2.2455041999983223,
+  "cpu_seconds": 13.09375,
+  "wall_seconds": 63.45793149999918,
+  "peak_process_bytes": 1110118400,
+  "all_configs": 64
+}

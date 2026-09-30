@@ -1,0 +1,18 @@
+{
+  "schema": "virtualst.m1a_science_release.v1",
+  "recorded_utc": "2026-09-30T14:13:12.991302+00:00",
+  "owner": "01a0f269-08fe-7ed2-a7c4-d46e471627f7",
+  "card": "experiments/M1A_HER2ST_V1/card_v001.json",
+  "card_sha256": "960c23090ba09f7b0192fc35b552268b3318e264ac09d184155b9bbe99527ccd",
+  "root_tool_session_id": 69055,
+  "process_ids": [
+    36808
+  ],
+  "invocation": "python -m src.run_m1a_her2st --card experiments/M1A_HER2ST_V1/card_v001.json",
+  "status": "RUNNING",
+  "science_RNA_now_opened_under_card": true,
+  "scope": "One prospective adaptive-development invocation; code/config locked,13families; no server/M2/calibration/C17 retry",
+  "recovery": "manifests/context_recovery_hub_v043.json",
+  "pending_review": "Algorithm agent read-only result audit; panel child capacity failure after complete source deliveries and pre-RNA fixes",
+  "memory_monitor": "Root inspects peak process against2GiB at bounded progress checks"
+}

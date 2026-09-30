@@ -1,0 +1,161 @@
+{
+  "schema": "virtualst.countfield_knownlaw.card.v1",
+  "card_id": "M1_COUNT_FIELD_KNOWNLAW_V1",
+  "status": "FROZEN_BEFORE_GENERATED_OUTCOMES",
+  "prepared_utc": "2026-09-30T18:57:49.691084+00:00",
+  "seed": 61002,
+  "regimes": [
+    "piecewise_morphology",
+    "null_native_logit",
+    "adverse_high_frequency"
+  ],
+  "patient_counts": [
+    12,
+    6,
+    24
+  ],
+  "native_sites": 32,
+  "families": {
+    "conservative": [
+      {
+        "max_depth": 2,
+        "penalty": 0.001
+      },
+      {
+        "max_depth": 2,
+        "penalty": 0.01
+      },
+      {
+        "max_depth": 4,
+        "penalty": 0.001
+      },
+      {
+        "max_depth": 4,
+        "penalty": 0.01
+      }
+    ],
+    "conservative_native": [
+      {
+        "max_depth": 2,
+        "penalty": 0.001
+      },
+      {
+        "max_depth": 2,
+        "penalty": 0.01
+      },
+      {
+        "max_depth": 4,
+        "penalty": 0.001
+      },
+      {
+        "max_depth": 4,
+        "penalty": 0.01
+      }
+    ],
+    "tree_logit": [
+      {
+        "max_depth": 2,
+        "penalty": 0.001
+      },
+      {
+        "max_depth": 2,
+        "penalty": 0.01
+      },
+      {
+        "max_depth": 4,
+        "penalty": 0.001
+      },
+      {
+        "max_depth": 4,
+        "penalty": 0.01
+      }
+    ],
+    "gaussian_tree": [
+      {
+        "max_depth": 2,
+        "penalty": 0.001
+      },
+      {
+        "max_depth": 2,
+        "penalty": 0.01
+      },
+      {
+        "max_depth": 4,
+        "penalty": 0.001
+      },
+      {
+        "max_depth": 4,
+        "penalty": 0.01
+      }
+    ],
+    "flexible_context": [
+      {
+        "max_depth": 2,
+        "penalty": 0.001
+      },
+      {
+        "max_depth": 2,
+        "penalty": 0.01
+      },
+      {
+        "max_depth": 4,
+        "penalty": 0.001
+      },
+      {
+        "max_depth": 4,
+        "penalty": 0.01
+      }
+    ],
+    "morphology": [
+      {
+        "penalty": 0.0001
+      },
+      {
+        "penalty": 0.001
+      },
+      {
+        "penalty": 0.01
+      },
+      {
+        "penalty": 0.1
+      }
+    ],
+    "direct_reports": [
+      {
+        "penalty": 1e-06
+      },
+      {
+        "penalty": 1e-05
+      },
+      {
+        "penalty": 0.0001
+      },
+      {
+        "penalty": 0.001
+      }
+    ]
+  },
+  "optimizer_maxiter": 400,
+  "wall_cap_seconds": 1800,
+  "cpu_cap_seconds": 1200,
+  "memory_cap_bytes": 2147483648,
+  "tracked_output_cap_bytes": 2097152,
+  "ignored_array_cap_bytes": 8388608,
+  "invocations": 1,
+  "retries": 0,
+  "scientific_fits": 84,
+  "no_tune_refit": true,
+  "source_locks": {
+    "src/m1_count_field.py": "077df92ace5532ab0a1da972a1879fe9d6e78249e5e4282040031a3317b17007",
+    "src/m1_count_controls.py": "31e400df27b7591c31573da7d94041fa95edff33355522ba44272687f86247c0",
+    "src/run_m1_count_field_knownlaw.py": "6d25be6a3f7f92cefc32663ee76040ff82989fecd6ec604e6040816b43267e56",
+    "tests/test_m1_count_field.py": "3fe5a1f37d5c2b1ef29a8dc85bded474813d41d5f9af53458c6f61b98ee18f99",
+    "tests/test_m1_count_controls.py": "f0937a8f47795cd627041d59a260c7e010db9cc5c49cf164cfc7dbf8ca181707",
+    "protocols/M1_COUNT_FIELD_KNOWNLAW_v001.md": "4e34152bc782552f92adf52f1a7a8cdacda0767d6cfff0036a839a0b3a41a8c8",
+    "src/run_bounded_local.py": "53864c71fd5595890528f2eba1d065fca7e8c9a1a660f9bfab727b85fd25461a"
+  },
+  "primary_gate": "Supportive conservative primary2linear strictly less than five distinct controls, native-only candidate ablation descriptive/excluded gate; any failure STOP scaling",
+  "evidence_scope": "S4 artificial-only; no realRNA, independentbiologicalpatient/calibration/confirmation",
+  "frozen_utc": "2026-09-30T19:03:51.752026+00:00",
+  "prefreeze_review": "Independent acquisition agent reviewed exact draftv002/all7sources, accepted boundedS4; no scientific fits performed. Final report pending durable write; no sourcebug. Fivecontrolgate explicitly excludes native-only ablation, outputaggregate and endCPU/wall checks root final responsibility."
+}

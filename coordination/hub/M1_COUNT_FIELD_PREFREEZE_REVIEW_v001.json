@@ -1,0 +1,134 @@
+{
+  "review_status": "ACCEPT_BOUNDED_S4_PREFREEZE",
+  "date_utc": "2026-09-30T19:06:54.183161+00:00",
+  "reviewer": "Independent /root/virtualst_methods, did not implement candidate/runner/controls",
+  "model_setting": "gpt-6.1-sol / ultra requested/inherited; no capacity fallback; separate runtime identity not exposed",
+  "root": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "reviewed_card": {
+    "path": "work\\research_20261001\\root\\countfield_card_draft_v002.json",
+    "sha256": "72120034760be44c74a6539522ef5b2a11d5ad6fef7c53bbea6a306001919170",
+    "status": "DRAFT_PREFREEZE_NO_OUTCOMES",
+    "scientific_payload_required_for_freeze": "Exact seed/regimes/roles/sites/families/menus/iteration/resource/one invocation/zero retries/gate/evidence scope and seven source locks; root may change status/freeze metadata only prospectively before generation"
+  },
+  "source_locks": [
+    {
+      "path": "src/m1_count_field.py",
+      "bytes": 11451,
+      "sha256": "077df92ace5532ab0a1da972a1879fe9d6e78249e5e4282040031a3317b17007",
+      "matches_card": true,
+      "read_depth": "Full text; AST syntax parsed for Python files without import/execution"
+    },
+    {
+      "path": "src/m1_count_controls.py",
+      "bytes": 13130,
+      "sha256": "31e400df27b7591c31573da7d94041fa95edff33355522ba44272687f86247c0",
+      "matches_card": true,
+      "read_depth": "Full text; AST syntax parsed for Python files without import/execution"
+    },
+    {
+      "path": "src/run_m1_count_field_knownlaw.py",
+      "bytes": 11744,
+      "sha256": "6d25be6a3f7f92cefc32663ee76040ff82989fecd6ec604e6040816b43267e56",
+      "matches_card": true,
+      "read_depth": "Full text; AST syntax parsed for Python files without import/execution"
+    },
+    {
+      "path": "tests/test_m1_count_field.py",
+      "bytes": 4861,
+      "sha256": "3fe5a1f37d5c2b1ef29a8dc85bded474813d41d5f9af53458c6f61b98ee18f99",
+      "matches_card": true,
+      "read_depth": "Full text; AST syntax parsed for Python files without import/execution"
+    },
+    {
+      "path": "tests/test_m1_count_controls.py",
+      "bytes": 5439,
+      "sha256": "f0937a8f47795cd627041d59a260c7e010db9cc5c49cf164cfc7dbf8ca181707",
+      "matches_card": true,
+      "read_depth": "Full text; AST syntax parsed for Python files without import/execution"
+    },
+    {
+      "path": "protocols/M1_COUNT_FIELD_KNOWNLAW_v001.md",
+      "bytes": 5235,
+      "sha256": "4e34152bc782552f92adf52f1a7a8cdacda0767d6cfff0036a839a0b3a41a8c8",
+      "matches_card": true,
+      "read_depth": "Full text; AST syntax parsed for Python files without import/execution"
+    },
+    {
+      "path": "src/run_bounded_local.py",
+      "bytes": 2626,
+      "sha256": "53864c71fd5595890528f2eba1d065fca7e8c9a1a660f9bfab727b85fd25461a",
+      "matches_card": true,
+      "read_depth": "Full text; AST syntax parsed for Python files without import/execution"
+    }
+  ],
+  "static_counts": {
+    "fit_patients_per_regime": 12,
+    "tune_patients_per_regime": 6,
+    "test_patients_per_regime": 24,
+    "native_sites_per_patient": 32,
+    "regimes": 3,
+    "families": 7,
+    "configs_per_family": 4,
+    "fits": 84,
+    "test_patient_family_rows": 504,
+    "report_slots": 1512,
+    "unavailable_direct_variance_slots": 72,
+    "five_gate_controls": [
+      "tree_logit",
+      "gaussian_tree",
+      "flexible_context",
+      "morphology",
+      "direct_reports"
+    ],
+    "descriptive_excluded_ablation": "conservative_native"
+  },
+  "blocking_source_bugs": [],
+  "resolved_prefreeze_findings": [
+    "Five distinct-control gate/native-only descriptive ablation now explicit in protocol, summary and draft; no claim of beating every arm or isolated report-loss causation",
+    "All fit/tune/test artificial input arrays and selected parameter/scaler arrays retained; all menu scalar fit metadata retained; partial arrays on computational stop",
+    "Uniform maxiter400 applied proactively before outcomes to all iterative families; finite no-retry budget",
+    "Final runner output file byte guards and source-locked external one-child50ms resource monitor provided"
+  ],
+  "nonblocking_audit_limits": [
+    "Selected models allow prediction/arithmetic verification. Unselected configurations have scalar fit metadata/tuning losses, not saved parameters or per-tune prediction vectors; full selection replay needs fresh fits and is not authorized by this review.",
+    "L-BFGS success with ftol/gtol does not prove a global optimum or cross-regime convergence. Constant fixture does not guarantee84 fits will complete.",
+    "Runner caps NPZ and report_rows individually; summary/partial files and aggregate tracked output size require root final check.",
+    "External poll breaks on detected process completion before checking caps for that final iteration; sampled last50ms CPU/RSS may miss final crossing. Root must check startup-inclusive finalwall and internal finalCPU against frozen budgets; no continuous peak proof.",
+    "Native report-loss and working Gaussian scales/functional penalties differ; equal four-config opportunity is fair for this bounded screen but not an equal-capacity universal comparison.",
+    "Direct query control has two report targets per fitting patient; native controls consume all native labels. It is an augmented descriptor head, not unlimited query augmentation or a published-method reproduction."
+  ],
+  "scientific_limits": [
+    "Artificial teacher contains no genotype/real patient RNA and does not call candidate hierarchy/decoder; construction independence does not prove biological relevance.",
+    "Primary gate is strict equal-patient average of the two supportive linear squared errors versus each of five controls, not individual-report dominance, confidence/significance or a meaningful effect-size theorem.",
+    "Null/adverse retained descriptively, no hidden pass aggregation; spatial variance of latent mean fraction is secondary and differs from measured-count variance.",
+    "No actual count signal, real patient efficacy, calibration, assay-cost saving, original N3 completion, final mainline or T1 promotion follows from acceptance."
+  ],
+  "review_actions": {
+    "fitting_invocations": 0,
+    "project_test_invocations": 0,
+    "real_numeric_RNA_read": false,
+    "source_edits": false,
+    "Git_mutations": false,
+    "AST_parse_only": true
+  },
+  "recovery": {
+    "mandate_full_read": {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69"
+    },
+    "plan_full_read": {
+      "path": "PLAN.md",
+      "sha256": "2ab3f2a834a16a9341e48b5afb074ce9a5dda8140c64c7746c5539a382bfd301",
+      "version_observed_fulltext": "4.46; protocol declares prospectiveD110/PLAN4.47 transition"
+    },
+    "state_latest_read": true,
+    "decisions_D109_read": true,
+    "git_head_read_only": "32062069c18bd2af527876bd19e5e78ec3cead87"
+  },
+  "next_action": "Root freezes exact reviewed payload/source locks and one artificialS4 invocation; check scientific summary plus external resource/aggregate-output caps. No real RNA opened under this review.",
+  "report": {
+    "path": "coordination/hub/M1_COUNT_FIELD_PREFREEZE_REVIEW_v001.md",
+    "bytes": 9377,
+    "sha256": "41e220d7b98677a0224ccb0bed92ed0f2320d715e247632ff9ab86da5ebe4403"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schema": "virtualst.visium_no2a_measurement.v1",
+  "decision": "MEASUREMENT_CONTRACT_HEADROOM_ONLY",
+  "measurement": {
+    "available": true,
+    "available_count": 2,
+    "configured_report_count": 2,
+    "site_count": 2575,
+    "retained_site_count": 2575,
+    "scale": 5000.0,
+    "working_noise_model": "conditional_independent_binomial",
+    "scope": "one_patient_technical_measurement_only",
+    "projection_supplied": true,
+    "reports": [
+      0.1688071398089467,
+      0.08862901525399408
+    ],
+    "report_variance": [
+      8.641621553615252e-05,
+      2.2358629226591646e-05
+    ],
+    "report_covariance": [
+      [
+        8.641621553615253e-05,
+        3.6973327619199415e-05
+      ],
+      [
+        3.6973327619199415e-05,
+        2.2358629226591646e-05
+      ]
+    ],
+    "report_sd": [
+      0.009296032246940224,
+      0.004728491220948988
+    ],
+    "margin_2sd": [
+      0.01859206449388045,
+      0.009456982441897976
+    ],
+    "above_2sd": [
+      true,
+      true
+    ],
+    "above_2sd_count": 2,
+    "corrected_zero_energy": 0.018121088975303627,
+    "spatial_mean": 0.3033378818687653,
+    "spatial_mean_variance": 2.1621252096947882e-05,
+    "native_heterogeneity": 0.2125240689183685,
+    "native_heterogeneity_noise": 0.05565310289754385,
+    "corrected_native_heterogeneity": 0.15687096602082465,
+    "projection": {
+      "reports": [
+        0.16880713980894677,
+        0.08722586307995603
+      ],
+      "report_variance": [
+        8.641621553615255e-05,
+        2.084784219073278e-05
+      ],
+      "report_covariance": [
+        [
+          8.641621553615255e-05,
+          3.8793307751017696e-05
+        ],
+        [
+          3.8793307751017696e-05,
+          2.0847842190732774e-05
+        ]
+      ],
+      "report_difference_from_native": [
+        5.499586085365333e-17,
+        -0.0014031521740380205
+      ],
+      "difference_variance": [
+        3.120275359013367e-36,
+        3.110026953582733e-06
+      ],
+      "corrected_squared_bias": [
+        3.0214244356753853e-33,
+        -1.1411909300751095e-06
+      ],
+      "operator_provenance_verified_by_function": false
+    },
+    "technical_entry_eligible": true,
+    "invalid_site_count": 0,
+    "unavailable_reason_counts": {}
+  },
+  "card_sha256": "a1ea2586f2423d079bf199920a44057506cc8457b0da460c4bca330814d3ff05",
+  "patient_count": 1,
+  "native_sites": 2575,
+  "projection_leaves": 16,
+  "models_fit": 0,
+  "other_patient_outcomes_opened": false,
+  "numeric_real_RNA_read": true,
+  "source_join_exact": true,
+  "interpretation": "Onepatient technical geometry-defined targeted-probe measured localization and conditional-count noise only; no biology/independentpatient efficacy/calibration",
+  "array_sha256": "f057037fed042bf8ee157f4c1b49ca2cea27e777f38594bbfa24a945b22d5c22",
+  "finished_utc": "2026-09-30T19:24:06.061882+00:00",
+  "internal_wall_seconds": 1.7180000000007567,
+  "cpu_seconds": 0.203125,
+  "sampled_rss_max_bytes": 102178816,
+  "continuous_peak_verified": false
+}

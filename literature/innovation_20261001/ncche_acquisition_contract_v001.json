@@ -1,0 +1,738 @@
+{
+  "date_utc": "2026-09-30T18:42:42.590638+00:00",
+  "source_article": "https://www.nature.com/articles/s41467-024-54671-7",
+  "source_resource": "https://kero.hgc.jp/Ad-SpatialAnalysis_2024.html",
+  "original_archive_url": "https://kero.hgc.jp/cgi-bin/download/Ad-SpatialAnalysis_2024/Visium/Visium_FFPE_LUAD_No_2A.tar.gz",
+  "patient": "Author LUAD No.2",
+  "section": "FFPE LUAD No2 A",
+  "role": "Prospectively chosen fitting/development-contract only before marker outcomes; one source patient. Other No2 serial sections/assays are the same patient; not calibration or independent confirmation.",
+  "assay": "Visium FFPE; new prospective assay dependency for unchanged CD3D/TRAC, separate from failed HER2ST cards and stopped declared Xenium302 panel dependency",
+  "archive": {
+    "path": "work\\research_20261001\\ncche_acquisition\\Visium_FFPE_LUAD_No_2A.tar.gz",
+    "bytes": 1323209847,
+    "sha256": "3cc5f9f1db851de7a584c5f211464337fb09ae843712fa3462146c572fae4e1a",
+    "integrity": "Whole gzip CRC/end verified; closed HTTP Range64KiB binary overlap verified; actual member inventory complete",
+    "version": "Author directory modified2024-06-26 18:30:08; acquired2026-10-01 Asia/Shanghai; no immutable source version or ETag exposed, actual bytes/hash bind this copy"
+  },
+  "raw_matrix": {
+    "path": "work\\research_20261001\\ncche_acquisition\\prefix_visium_no2a_raw_feature_bc_matrix.h5",
+    "bytes": 37514664,
+    "sha256": "842d52fc633bdceb9589187a644d62fcb9d0bb556381703fe8e10dd0798068f2",
+    "shape": [
+      36945,
+      4992
+    ],
+    "numeric_values_unread": [
+      "data",
+      "indices",
+      "indptr"
+    ],
+    "read_fields": [
+      "shape",
+      "features/id",
+      "features/name",
+      "features/feature_type",
+      "features/genome",
+      "features/target_sets annotation indices",
+      "barcodes identifiers only",
+      "file attrs; numeric dataset shape/dtype only"
+    ],
+    "file_attrs_verbatim": {
+      "chemistry_description": "Spatial 3' v1",
+      "filetype": "matrix",
+      "library_ids": "[b'LUAD_No2_A_Seqadd']",
+      "original_gem_groups": "[1]",
+      "software_version": "4.0",
+      "version": "2"
+    }
+  },
+  "saved_contract_members": [
+    {
+      "member": "FFPE_LUAD_No2_A/filtered_feature_bc_matrix.h5",
+      "path": "work\\research_20261001\\ncche_acquisition\\visium_no2a_filtered_feature_bc_matrix.h5",
+      "bytes": 24457302,
+      "sha256": "5e20ef6fb590c3db3a05556969784fe20e6f420d545fc693cf7e3c906fb6e714",
+      "matrix_shape": [
+        17943,
+        2575
+      ],
+      "feature_count": 17943,
+      "numeric_values_closed": true,
+      "fixed_marker_header": {
+        "CD3D": [
+          {
+            "row": 10258,
+            "symbol": "CD3D",
+            "id": "ENSG00000167286",
+            "in_target_sets": {
+              "Visium Human Transcriptome Probe Set": true
+            }
+          }
+        ],
+        "TRAC": [
+          {
+            "row": 11804,
+            "symbol": "TRAC",
+            "id": "ENSG00000277734",
+            "in_target_sets": {
+              "Visium Human Transcriptome Probe Set": true
+            }
+          }
+        ]
+      },
+      "target_set_annotation_dtype": {
+        "Visium Human Transcriptome Probe Set": "|S5"
+      },
+      "annotation_dtype_fix": "Decode numeric string annotations before index membership; same included gene universe."
+    },
+    {
+      "member": "FFPE_LUAD_No2_A/spatial/scalefactors_json.json",
+      "path": "work\\research_20261001\\ncche_acquisition\\visium_no2a_scalefactors_json.json",
+      "bytes": 164,
+      "sha256": "352571fea30410e17fd52928d6f8cd18e361f0e4e68542183812a74c59282d2f",
+      "geometry_json": {
+        "tissue_hires_scalef": 0.13126805,
+        "tissue_lowres_scalef": 0.039380416,
+        "fiducial_diameter_fullres": 137.8937345008774,
+        "spot_diameter_fullres": 85.36278802435268
+      }
+    },
+    {
+      "member": "FFPE_LUAD_No2_A/spatial/tissue_positions_list.csv",
+      "path": "work\\research_20261001\\ncche_acquisition\\visium_no2a_tissue_positions_list.csv",
+      "bytes": 186209,
+      "sha256": "2c0c4d9c9de105c9d778392f4caff93e6b683ece2b40686de19a7d537d11cd2e",
+      "geometry_rows": 4992,
+      "first3_geometry_rows": [
+        [
+          "ACGCCTGACACGCGCT-1",
+          "1",
+          "0",
+          "0",
+          "4067",
+          "9883"
+        ],
+        [
+          "TACCGATCCAACACTT-1",
+          "1",
+          "1",
+          "1",
+          "4132",
+          "9769"
+        ],
+        [
+          "ATTAAAGCGGACGAGC-1",
+          "1",
+          "0",
+          "2",
+          "4198",
+          "9883"
+        ]
+      ]
+    },
+    {
+      "member": "FFPE_LUAD_No2_A/spatial/aligned_fiducials.jpg",
+      "path": "work\\research_20261001\\ncche_acquisition\\visium_no2a_aligned_fiducials.jpg",
+      "bytes": 1622602,
+      "sha256": "76d70711e13aa8124acb91913087e63ee708a5fee45bc568ca31361a93407bf3",
+      "image_metadata": {
+        "format": "JPEG",
+        "size": [
+          2000,
+          1762
+        ],
+        "mode": "RGB",
+        "info_keys": [
+          "jfif",
+          "jfif_version",
+          "jfif_unit",
+          "jfif_density"
+        ]
+      }
+    },
+    {
+      "member": "FFPE_LUAD_No2_A/spatial/detected_tissue_image.jpg",
+      "path": "work\\research_20261001\\ncche_acquisition\\visium_no2a_detected_tissue_image.jpg",
+      "bytes": 1791490,
+      "sha256": "c4bba83267f8a4c98dafa784d5c13725e79f2859af39080e5d1131506914b468",
+      "image_metadata": {
+        "format": "JPEG",
+        "size": [
+          2000,
+          1762
+        ],
+        "mode": "RGB",
+        "info_keys": [
+          "jfif",
+          "jfif_version",
+          "dpi",
+          "jfif_unit",
+          "jfif_density"
+        ]
+      }
+    },
+    {
+      "member": "FFPE_LUAD_No2_A/spatial/tissue_hires_image.png",
+      "path": "work\\research_20261001\\ncche_acquisition\\visium_no2a_tissue_hires_image.png",
+      "bytes": 5442744,
+      "sha256": "95bc419253c9568a788a1deffa568d06e4797b4dedc2f242d72af72d942f7d36",
+      "image_metadata": {
+        "format": "PNG",
+        "size": [
+          2000,
+          1762
+        ],
+        "mode": "RGB",
+        "info_keys": [
+          "srgb",
+          "gamma",
+          "dpi"
+        ]
+      }
+    },
+    {
+      "member": "FFPE_LUAD_No2_A/spatial/tissue_lowres_image.png",
+      "path": "work\\research_20261001\\ncche_acquisition\\visium_no2a_tissue_lowres_image.png",
+      "bytes": 477683,
+      "sha256": "c9b71d696bad541c13daf7f5fee555eb4d1c10854c2675713ed39e205f1b3afb",
+      "image_metadata": {
+        "format": "PNG",
+        "size": [
+          600,
+          529
+        ],
+        "mode": "RGB",
+        "info_keys": []
+      }
+    }
+  ],
+  "actual_probe_metadata": {
+    "member": "FFPE_LUAD_No2_A/probe_set.csv",
+    "bytes": 2084982,
+    "sha256": "91d5de8fa47052ae231639b4d24fdf1902e7dd0c92fd1c6a2cb01b3c823f33f5",
+    "comments": [
+      "#probe_set_file_format=1.0",
+      "#panel_name=Visium Human Transcriptome Probe Set",
+      "#panel_type=predesigned",
+      "#reference_genome=GRCh38",
+      "#reference_version=2020-A"
+    ],
+    "column_names": [
+      "gene_id",
+      "probe_seq",
+      "probe_id",
+      "included"
+    ],
+    "probe_annotation_rows": 20259,
+    "fixed_marker_probe_annotations": {
+      "CD3D": [
+        {
+          "gene_id": "ENSG00000167286",
+          "probe_id": "ENSG00000167286|CD3D|2a524b0",
+          "included": "TRUE"
+        }
+      ],
+      "TRAC": [
+        {
+          "gene_id": "ENSG00000277734",
+          "probe_id": "ENSG00000277734|TRAC|2a73402",
+          "included": "TRUE"
+        }
+      ]
+    },
+    "target_set_schema_audit": {
+      "Visium Human Transcriptome Probe Set": {
+        "raw_index_count": 17943,
+        "raw_max_index": 36516,
+        "filtered_feature_count": 17943,
+        "filtered_target_indices_identical_to_raw": false,
+        "explanation": "Raw usesuint32 indices into36945-feature catalogue. Filtered uses numeric ASCII-string indices0..17942 into17943-feature catalogue. Decode annotation dtype; both fixed markers included. EarlierFalse membership was a type-comparison bug, not lack of measurement.",
+        "filtered_index_count": 17943,
+        "filtered_min_index": 0,
+        "filtered_max_index": 17942,
+        "filtered_dtype": "|S5",
+        "filtered_catalogue_all_targeted": true
+      }
+    },
+    "fixed_marker_stable_id_support": {
+      "CD3D": {
+        "raw_rows": [
+          20706
+        ],
+        "filtered_rows": [
+          10258
+        ],
+        "in_raw_target_sets": {
+          "Visium Human Transcriptome Probe Set": true
+        },
+        "in_filtered_target_sets": {
+          "Visium Human Transcriptome Probe Set": true
+        }
+      },
+      "TRAC": {
+        "raw_rows": [
+          23918
+        ],
+        "filtered_rows": [
+          11804
+        ],
+        "in_raw_target_sets": {
+          "Visium Human Transcriptome Probe Set": true
+        },
+        "in_filtered_target_sets": {
+          "Visium Human Transcriptome Probe Set": true
+        }
+      }
+    },
+    "numeric_matrix_fields_read": false
+  },
+  "probe_metadata_path": "work\\research_20261001\\ncche_acquisition\\visium_no2a_probe_set.csv",
+  "barcode_geometry_join": {
+    "geometry_rows": 4992,
+    "geometry_columns": 6,
+    "in_tissue_one": 2575,
+    "raw_barcodes": 4992,
+    "filtered_barcodes": 2575,
+    "geometry_unique": 4992,
+    "raw_geometry_set_equal": true,
+    "filtered_in_tissue_set_equal": true,
+    "numeric_matrix_values_unread": [
+      "data",
+      "indices",
+      "indptr"
+    ],
+    "barcode_read_purpose": "Assay native support ID join only; no marker values or RNA-derived masks read",
+    "csv_has_header": false,
+    "coordinate_column_order": "10x-format candidate: barcode,in_tissue,array_row,array_col,pxl_row_in_fullres,pxl_col_in_fullres; source filenames and geometry only, pipeline-version provenance still not read"
+  },
+  "all_archive_members": [
+    {
+      "name": "FFPE_LUAD_No2_A",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/raw_feature_bc_matrix.h5",
+      "size": 37514664,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/molecule_info.h5",
+      "size": 582529192,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/probe_set.csv",
+      "size": 2084982,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/raw_feature_bc_matrix",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/raw_feature_bc_matrix/matrix.mtx.gz",
+      "size": 102979670,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/raw_feature_bc_matrix/barcodes.tsv.gz",
+      "size": 25674,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/raw_feature_bc_matrix/features.tsv.gz",
+      "size": 297011,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/metrics_summary.csv",
+      "size": 908,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/filtered_feature_bc_matrix",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/filtered_feature_bc_matrix/matrix.mtx.gz",
+      "size": 80264877,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/filtered_feature_bc_matrix/barcodes.tsv.gz",
+      "size": 14876,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/filtered_feature_bc_matrix/features.tsv.gz",
+      "size": 155265,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/umap",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/umap/2_components",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/umap/2_components/projection.csv",
+      "size": 101433,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/pca",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/pca/10_components",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/pca/10_components/components.csv",
+      "size": 3930625,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/pca/10_components/projection.csv",
+      "size": 537921,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/pca/10_components/variance.csv",
+      "size": 266,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/pca/10_components/dispersion.csv",
+      "size": 601835,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/pca/10_components/features_selected.csv",
+      "size": 352738,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/clustering",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/clustering/kmeans_8_clusters",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/clustering/kmeans_8_clusters/clusters.csv",
+      "size": 54091,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/clustering/kmeans_10_clusters",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/clustering/kmeans_10_clusters/clusters.csv",
+      "size": 54148,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/clustering/kmeans_3_clusters",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/clustering/kmeans_3_clusters/clusters.csv",
+      "size": 54091,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/clustering/kmeans_9_clusters",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/clustering/kmeans_9_clusters/clusters.csv",
+      "size": 54091,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/clustering/graphclust",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/clustering/graphclust/clusters.csv",
+      "size": 54091,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/clustering/kmeans_5_clusters",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/clustering/kmeans_5_clusters/clusters.csv",
+      "size": 54091,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/clustering/kmeans_2_clusters",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/clustering/kmeans_2_clusters/clusters.csv",
+      "size": 54091,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/clustering/kmeans_7_clusters",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/clustering/kmeans_7_clusters/clusters.csv",
+      "size": 54091,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/clustering/kmeans_4_clusters",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/clustering/kmeans_4_clusters/clusters.csv",
+      "size": 54091,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/clustering/kmeans_6_clusters",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/clustering/kmeans_6_clusters/clusters.csv",
+      "size": 54091,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/diffexp",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/diffexp/kmeans_8_clusters",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/diffexp/kmeans_8_clusters/differential_expression.csv",
+      "size": 7269012,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/diffexp/kmeans_10_clusters",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/diffexp/kmeans_10_clusters/differential_expression.csv",
+      "size": 8711981,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/diffexp/kmeans_3_clusters",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/diffexp/kmeans_3_clusters/differential_expression.csv",
+      "size": 3289918,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/diffexp/kmeans_9_clusters",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/diffexp/kmeans_9_clusters/differential_expression.csv",
+      "size": 7988988,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/diffexp/graphclust",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/diffexp/graphclust/differential_expression.csv",
+      "size": 5822939,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/diffexp/kmeans_5_clusters",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/diffexp/kmeans_5_clusters/differential_expression.csv",
+      "size": 5087323,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/diffexp/kmeans_2_clusters",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/diffexp/kmeans_2_clusters/differential_expression.csv",
+      "size": 2374438,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/diffexp/kmeans_7_clusters",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/diffexp/kmeans_7_clusters/differential_expression.csv",
+      "size": 6568322,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/diffexp/kmeans_4_clusters",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/diffexp/kmeans_4_clusters/differential_expression.csv",
+      "size": 4190381,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/diffexp/kmeans_6_clusters",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/diffexp/kmeans_6_clusters/differential_expression.csv",
+      "size": 5824930,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/tsne",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/tsne/2_components",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/analysis/tsne/2_components/projection.csv",
+      "size": 146806,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/spatial_enrichment.csv",
+      "size": 1665769,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/filtered_feature_bc_matrix.h5",
+      "size": 24457302,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/web_summary.html",
+      "size": 7593137,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/cloupe.cloupe",
+      "size": 495318394,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/spatial",
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/spatial/scalefactors_json.json",
+      "size": 164,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/spatial/tissue_positions_list.csv",
+      "size": 186209,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/spatial/aligned_fiducials.jpg",
+      "size": 1622602,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/spatial/detected_tissue_image.jpg",
+      "size": 1791490,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/spatial/tissue_hires_image.png",
+      "size": 5442744,
+      "type": "0"
+    },
+    {
+      "name": "FFPE_LUAD_No2_A/spatial/tissue_lowres_image.png",
+      "size": 477683,
+      "type": "0"
+    }
+  ],
+  "closed_content": [
+    "matrix numerical values",
+    "molecule_info data",
+    "author analysis/UMAP/PCA/clustering/differential_expression/spatial_enrichment",
+    "web_summary andmetrics expression/QC outcomes",
+    "Source Data XLSX in supplementZIP",
+    "all other source-patient numerical data"
+  ],
+  "s1_decision": "Declared302gene S1 has neitherfixed CD3D/TRAC symbol norstableEnsembl ID; no marker substitution. Actual unknown per-run add-ons not audited.",
+  "rights": {
+    "article": "CC-BY4.0",
+    "public_processed_data": "Article explicitly links original-author public DBKERO processed files; ordinary public GET/closedRange acquired without account/gate workaround. File-specific computational-use/redistribution license not explicit in inspected source. Keep binary input ignored/local; raw JGA controlled-access differs and was not acquired.",
+    "author_code": "GPL code license does not license these data; no author code reused by this acquisition."
+  },
+  "remaining_before_science": [
+    "Root prospective marker/noise/basis-retention card",
+    "H&E-only semantic regions/support and pixel mapping verified on this No2A image; peer owns that contract",
+    "Define denominator overactual measured probe-feature catalogue, normalization/order/native support; no calibration/biological variance assumption inferred",
+    "Independent source-patient references beyond one No2 patient, pretraining overlap and fair matched controls",
+    "Immutable source/fitting/operator role freeze before marker outcome read"
+  ],
+  "scientific_actions": {
+    "marker_values_read": false,
+    "fit": false,
+    "other_patients_outcomes_opened": false,
+    "old_results_edited": false,
+    "server": false
+  }
+}

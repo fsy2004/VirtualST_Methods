@@ -1,0 +1,1542 @@
+{
+  "date_utc": "2026-09-30T18:28:34.398798+00:00",
+  "article_doi": "10.1038/s41467-024-54671-7",
+  "pmcid": "PMC11621540",
+  "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11621540/supplementaryFiles",
+  "original_supplement_url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11621540/bin/41467_2024_54671_MOESM4_ESM.xlsx",
+  "source_archive_sha256": "291d841dddf7027e6c9b36a353d5c4782b92158262ee0569a5e48d8e016fd769",
+  "source_member": "41467_2024_54671_MOESM4_ESM.xlsx",
+  "source_file": "work\\research_20261001\\ncche_acquisition\\41467_2024_54671_MOESM4_ESM.xlsx",
+  "bytes": 22139,
+  "sha256": "4f1ebe37d552c65f3a1453896d1ca2626076b8a41c0f9d5269718d8a2e2b55b3",
+  "panel_identity": "302 target custom human lung cancer panel; primary Methods design ID9GT3BT,202 pre-designed +100 custom",
+  "actual_sheet_title": "Supplementary Data S1 The list of 302 target genes in the custom human lung cancer panel for Xenium",
+  "footnote": "*This list was reported in the previous study (Haga Y et al. 2023 Nat Commun).",
+  "read_depth": "All307 worksheet rows, including302 numbered Gene/Ensembl pairs, header/blanks/footnote; no marker expression values exist in this S1 panel file",
+  "license": "Article CC-BY4.0; supplement follows article notice unless third-party material indicates otherwise; no separate S1 notice observed",
+  "marker_support": {
+    "CD3D": {
+      "symbol_matches": [],
+      "ensembl_matches": []
+    },
+    "TRAC": {
+      "symbol_matches": [],
+      "ensembl_matches": []
+    }
+  },
+  "absence_bound": "The full declared302-gene S1, including exact symbols and stable Ensembl IDs. No claim about undeclared per-run add-on feature headers or other panels. No marker substitution.",
+  "decision": "STOP_FIXEDPAIR_XENIUM_DEPENDENCY: declared S1 lacks both unchanged fixed CD3D/TRAC; prospective No2A Visium is separate assay dependency",
+  "targets": [
+    {
+      "panel_number": 1,
+      "symbol": "PCOLCE2",
+      "ensembl_id": "ENSG00000163710"
+    },
+    {
+      "panel_number": 2,
+      "symbol": "PI16",
+      "ensembl_id": "ENSG00000164530"
+    },
+    {
+      "panel_number": 3,
+      "symbol": "FRZB",
+      "ensembl_id": "ENSG00000162998"
+    },
+    {
+      "panel_number": 4,
+      "symbol": "LMOD1",
+      "ensembl_id": "ENSG00000163431"
+    },
+    {
+      "panel_number": 5,
+      "symbol": "PLN",
+      "ensembl_id": "ENSG00000198523"
+    },
+    {
+      "panel_number": 6,
+      "symbol": "RERGL",
+      "ensembl_id": "ENSG00000111404"
+    },
+    {
+      "panel_number": 7,
+      "symbol": "TNNT2",
+      "ensembl_id": "ENSG00000118194"
+    },
+    {
+      "panel_number": 8,
+      "symbol": "JUND",
+      "ensembl_id": "ENSG00000130522"
+    },
+    {
+      "panel_number": 9,
+      "symbol": "SDC4",
+      "ensembl_id": "ENSG00000124145"
+    },
+    {
+      "panel_number": 10,
+      "symbol": "TMPRSS2",
+      "ensembl_id": "ENSG00000184012"
+    },
+    {
+      "panel_number": 11,
+      "symbol": "WSB1",
+      "ensembl_id": "ENSG00000109046"
+    },
+    {
+      "panel_number": 12,
+      "symbol": "RND1",
+      "ensembl_id": "ENSG00000172602"
+    },
+    {
+      "panel_number": 13,
+      "symbol": "ELN",
+      "ensembl_id": "ENSG00000049540"
+    },
+    {
+      "panel_number": 14,
+      "symbol": "FGFR4",
+      "ensembl_id": "ENSG00000160867"
+    },
+    {
+      "panel_number": 15,
+      "symbol": "GDF10",
+      "ensembl_id": "ENSG00000266524"
+    },
+    {
+      "panel_number": 16,
+      "symbol": "PDGFRA",
+      "ensembl_id": "ENSG00000134853"
+    },
+    {
+      "panel_number": 17,
+      "symbol": "WNT2",
+      "ensembl_id": "ENSG00000105989"
+    },
+    {
+      "panel_number": 18,
+      "symbol": "BMX",
+      "ensembl_id": "ENSG00000102010"
+    },
+    {
+      "panel_number": 19,
+      "symbol": "GIMAP7",
+      "ensembl_id": "ENSG00000179144"
+    },
+    {
+      "panel_number": 20,
+      "symbol": "GJA5",
+      "ensembl_id": "ENSG00000265107"
+    },
+    {
+      "panel_number": 21,
+      "symbol": "IGFBP3",
+      "ensembl_id": "ENSG00000146674"
+    },
+    {
+      "panel_number": 22,
+      "symbol": "SOX17",
+      "ensembl_id": "ENSG00000164736"
+    },
+    {
+      "panel_number": 23,
+      "symbol": "BANK1",
+      "ensembl_id": "ENSG00000153064"
+    },
+    {
+      "panel_number": 24,
+      "symbol": "CD19",
+      "ensembl_id": "ENSG00000177455"
+    },
+    {
+      "panel_number": 25,
+      "symbol": "FCMR",
+      "ensembl_id": "ENSG00000162894"
+    },
+    {
+      "panel_number": 26,
+      "symbol": "SELL",
+      "ensembl_id": "ENSG00000188404"
+    },
+    {
+      "panel_number": 27,
+      "symbol": "VPREB3",
+      "ensembl_id": "ENSG00000128218"
+    },
+    {
+      "panel_number": 28,
+      "symbol": "F3",
+      "ensembl_id": "ENSG00000117525"
+    },
+    {
+      "panel_number": 29,
+      "symbol": "GATA2",
+      "ensembl_id": "ENSG00000179348"
+    },
+    {
+      "panel_number": 30,
+      "symbol": "KIT",
+      "ensembl_id": "ENSG00000157404"
+    },
+    {
+      "panel_number": 31,
+      "symbol": "SLC18A2",
+      "ensembl_id": "ENSG00000165646"
+    },
+    {
+      "panel_number": 32,
+      "symbol": "BIRC3",
+      "ensembl_id": "ENSG00000023445"
+    },
+    {
+      "panel_number": 33,
+      "symbol": "RGS13",
+      "ensembl_id": "ENSG00000127074"
+    },
+    {
+      "panel_number": 34,
+      "symbol": "ADGRL4",
+      "ensembl_id": "ENSG00000162618"
+    },
+    {
+      "panel_number": 35,
+      "symbol": "PLVAP",
+      "ensembl_id": "ENSG00000130300"
+    },
+    {
+      "panel_number": 36,
+      "symbol": "APOLD1",
+      "ensembl_id": "ENSG00000178878"
+    },
+    {
+      "panel_number": 37,
+      "symbol": "TM4SF18",
+      "ensembl_id": "ENSG00000163762"
+    },
+    {
+      "panel_number": 38,
+      "symbol": "CD3E",
+      "ensembl_id": "ENSG00000198851"
+    },
+    {
+      "panel_number": 39,
+      "symbol": "CD40LG",
+      "ensembl_id": "ENSG00000102245"
+    },
+    {
+      "panel_number": 40,
+      "symbol": "CXCR6",
+      "ensembl_id": "ENSG00000172215"
+    },
+    {
+      "panel_number": 41,
+      "symbol": "GPR171",
+      "ensembl_id": "ENSG00000174946"
+    },
+    {
+      "panel_number": 42,
+      "symbol": "IL2RG",
+      "ensembl_id": "ENSG00000147168"
+    },
+    {
+      "panel_number": 43,
+      "symbol": "LAT",
+      "ensembl_id": "ENSG00000213658"
+    },
+    {
+      "panel_number": 44,
+      "symbol": "TRAT1",
+      "ensembl_id": "ENSG00000163519"
+    },
+    {
+      "panel_number": 45,
+      "symbol": "PIK3IP1",
+      "ensembl_id": "ENSG00000100100"
+    },
+    {
+      "panel_number": 46,
+      "symbol": "CD8A",
+      "ensembl_id": "ENSG00000153563"
+    },
+    {
+      "panel_number": 47,
+      "symbol": "CLEC2D",
+      "ensembl_id": "ENSG00000069493"
+    },
+    {
+      "panel_number": 48,
+      "symbol": "NTRK2",
+      "ensembl_id": "ENSG00000148053"
+    },
+    {
+      "panel_number": 49,
+      "symbol": "SMAD6",
+      "ensembl_id": "ENSG00000137834"
+    },
+    {
+      "panel_number": 50,
+      "symbol": "ACE",
+      "ensembl_id": "ENSG00000159640"
+    },
+    {
+      "panel_number": 51,
+      "symbol": "CYP3A5",
+      "ensembl_id": "ENSG00000106258"
+    },
+    {
+      "panel_number": 52,
+      "symbol": "FRY",
+      "ensembl_id": "ENSG00000073910"
+    },
+    {
+      "panel_number": 53,
+      "symbol": "PRX",
+      "ensembl_id": "ENSG00000105227"
+    },
+    {
+      "panel_number": 54,
+      "symbol": "SLC14A1",
+      "ensembl_id": "ENSG00000141469"
+    },
+    {
+      "panel_number": 55,
+      "symbol": "F2RL3",
+      "ensembl_id": "ENSG00000127533"
+    },
+    {
+      "panel_number": 56,
+      "symbol": "CCND1",
+      "ensembl_id": "ENSG00000110092"
+    },
+    {
+      "panel_number": 57,
+      "symbol": "ACE2",
+      "ensembl_id": "ENSG00000130234"
+    },
+    {
+      "panel_number": 58,
+      "symbol": "FOXJ1",
+      "ensembl_id": "ENSG00000129654"
+    },
+    {
+      "panel_number": 59,
+      "symbol": "TSTD1",
+      "ensembl_id": "ENSG00000215845"
+    },
+    {
+      "panel_number": 60,
+      "symbol": "C16orf89",
+      "ensembl_id": "ENSG00000153446"
+    },
+    {
+      "panel_number": 61,
+      "symbol": "HSD17B11",
+      "ensembl_id": "ENSG00000198189"
+    },
+    {
+      "panel_number": 62,
+      "symbol": "PTP4A1",
+      "ensembl_id": "ENSG00000112245"
+    },
+    {
+      "panel_number": 63,
+      "symbol": "EREG",
+      "ensembl_id": "ENSG00000124882"
+    },
+    {
+      "panel_number": 64,
+      "symbol": "FGF18",
+      "ensembl_id": "ENSG00000156427"
+    },
+    {
+      "panel_number": 65,
+      "symbol": "GREM2",
+      "ensembl_id": "ENSG00000180875"
+    },
+    {
+      "panel_number": 66,
+      "symbol": "LGR6",
+      "ensembl_id": "ENSG00000133067"
+    },
+    {
+      "panel_number": 67,
+      "symbol": "PAMR1",
+      "ensembl_id": "ENSG00000149090"
+    },
+    {
+      "panel_number": 68,
+      "symbol": "SCARA3",
+      "ensembl_id": "ENSG00000168077"
+    },
+    {
+      "panel_number": 69,
+      "symbol": "SYNPO2",
+      "ensembl_id": "ENSG00000172403"
+    },
+    {
+      "panel_number": 70,
+      "symbol": "CCNO",
+      "ensembl_id": "ENSG00000152669"
+    },
+    {
+      "panel_number": 71,
+      "symbol": "CYP2F1",
+      "ensembl_id": "ENSG00000197446"
+    },
+    {
+      "panel_number": 72,
+      "symbol": "MUC5AC",
+      "ensembl_id": "ENSG00000215182"
+    },
+    {
+      "panel_number": 73,
+      "symbol": "SPDEF",
+      "ensembl_id": "ENSG00000124664"
+    },
+    {
+      "panel_number": 74,
+      "symbol": "UPK1B",
+      "ensembl_id": "ENSG00000114638"
+    },
+    {
+      "panel_number": 75,
+      "symbol": "VMO1",
+      "ensembl_id": "ENSG00000182853"
+    },
+    {
+      "panel_number": 76,
+      "symbol": "CCL13",
+      "ensembl_id": "ENSG00000181374"
+    },
+    {
+      "panel_number": 77,
+      "symbol": "GPR34",
+      "ensembl_id": "ENSG00000171659"
+    },
+    {
+      "panel_number": 78,
+      "symbol": "MS4A4A",
+      "ensembl_id": "ENSG00000110079"
+    },
+    {
+      "panel_number": 79,
+      "symbol": "ATP6V1G3",
+      "ensembl_id": "ENSG00000151418"
+    },
+    {
+      "panel_number": 80,
+      "symbol": "CFTR",
+      "ensembl_id": "ENSG00000001626"
+    },
+    {
+      "panel_number": 81,
+      "symbol": "CLDN25",
+      "ensembl_id": "ENSG00000228607"
+    },
+    {
+      "panel_number": 82,
+      "symbol": "FOXI1",
+      "ensembl_id": "ENSG00000168269"
+    },
+    {
+      "panel_number": 83,
+      "symbol": "HEPACAM2",
+      "ensembl_id": "ENSG00000188175"
+    },
+    {
+      "panel_number": 84,
+      "symbol": "SOX4",
+      "ensembl_id": "ENSG00000124766"
+    },
+    {
+      "panel_number": 85,
+      "symbol": "MEDAG",
+      "ensembl_id": "ENSG00000102802"
+    },
+    {
+      "panel_number": 86,
+      "symbol": "MLLT11",
+      "ensembl_id": "ENSG00000213190"
+    },
+    {
+      "panel_number": 87,
+      "symbol": "WT1",
+      "ensembl_id": "ENSG00000184937"
+    },
+    {
+      "panel_number": 88,
+      "symbol": "FSCN1",
+      "ensembl_id": "ENSG00000075618"
+    },
+    {
+      "panel_number": 89,
+      "symbol": "LRRC70",
+      "ensembl_id": "ENSG00000186105"
+    },
+    {
+      "panel_number": 90,
+      "symbol": "LYVE1",
+      "ensembl_id": "ENSG00000133800"
+    },
+    {
+      "panel_number": 91,
+      "symbol": "MMRN1",
+      "ensembl_id": "ENSG00000138722"
+    },
+    {
+      "panel_number": 92,
+      "symbol": "NTS",
+      "ensembl_id": "ENSG00000133636"
+    },
+    {
+      "panel_number": 93,
+      "symbol": "PDPN",
+      "ensembl_id": "ENSG00000162493"
+    },
+    {
+      "panel_number": 94,
+      "symbol": "PROX1",
+      "ensembl_id": "ENSG00000117707"
+    },
+    {
+      "panel_number": 95,
+      "symbol": "CXCL5",
+      "ensembl_id": "ENSG00000163735"
+    },
+    {
+      "panel_number": 96,
+      "symbol": "MSR1",
+      "ensembl_id": "ENSG00000038945"
+    },
+    {
+      "panel_number": 97,
+      "symbol": "RETN",
+      "ensembl_id": "ENSG00000104918"
+    },
+    {
+      "panel_number": 98,
+      "symbol": "TREM1",
+      "ensembl_id": "ENSG00000124731"
+    },
+    {
+      "panel_number": 99,
+      "symbol": "ALDH1A3",
+      "ensembl_id": "ENSG00000184254"
+    },
+    {
+      "panel_number": 100,
+      "symbol": "CALB2",
+      "ensembl_id": "ENSG00000172137"
+    },
+    {
+      "panel_number": 101,
+      "symbol": "PRG4",
+      "ensembl_id": "ENSG00000116690"
+    },
+    {
+      "panel_number": 102,
+      "symbol": "RGS4",
+      "ensembl_id": "ENSG00000117152"
+    },
+    {
+      "panel_number": 103,
+      "symbol": "RPS4Y1",
+      "ensembl_id": "ENSG00000129824"
+    },
+    {
+      "panel_number": 104,
+      "symbol": "MMP7",
+      "ensembl_id": "ENSG00000137673"
+    },
+    {
+      "panel_number": 105,
+      "symbol": "MUC5B",
+      "ensembl_id": "ENSG00000117983"
+    },
+    {
+      "panel_number": 106,
+      "symbol": "PI3",
+      "ensembl_id": "ENSG00000124102"
+    },
+    {
+      "panel_number": 107,
+      "symbol": "TMEM45A",
+      "ensembl_id": "ENSG00000181458"
+    },
+    {
+      "panel_number": 108,
+      "symbol": "CCL22",
+      "ensembl_id": "ENSG00000102962"
+    },
+    {
+      "panel_number": 109,
+      "symbol": "LGALS2",
+      "ensembl_id": "ENSG00000100079"
+    },
+    {
+      "panel_number": 110,
+      "symbol": "CD1C",
+      "ensembl_id": "ENSG00000158481"
+    },
+    {
+      "panel_number": 111,
+      "symbol": "CD1E",
+      "ensembl_id": "ENSG00000158488"
+    },
+    {
+      "panel_number": 112,
+      "symbol": "CLEC10A",
+      "ensembl_id": "ENSG00000132514"
+    },
+    {
+      "panel_number": 113,
+      "symbol": "FCGR2B",
+      "ensembl_id": "ENSG00000072694"
+    },
+    {
+      "panel_number": 114,
+      "symbol": "HLA-DQB2",
+      "ensembl_id": "ENSG00000232629"
+    },
+    {
+      "panel_number": 115,
+      "symbol": "ITGBL1",
+      "ensembl_id": "ENSG00000198542"
+    },
+    {
+      "panel_number": 116,
+      "symbol": "LTBP2",
+      "ensembl_id": "ENSG00000119681"
+    },
+    {
+      "panel_number": 117,
+      "symbol": "POSTN",
+      "ensembl_id": "ENSG00000133110"
+    },
+    {
+      "panel_number": 118,
+      "symbol": "SPP1",
+      "ensembl_id": "ENSG00000118785"
+    },
+    {
+      "panel_number": 119,
+      "symbol": "ASCL2",
+      "ensembl_id": "ENSG00000183734"
+    },
+    {
+      "panel_number": 120,
+      "symbol": "CCKAR",
+      "ensembl_id": "ENSG00000163394"
+    },
+    {
+      "panel_number": 121,
+      "symbol": "ISG20",
+      "ensembl_id": "ENSG00000172183"
+    },
+    {
+      "panel_number": 122,
+      "symbol": "LIMD2",
+      "ensembl_id": "ENSG00000136490"
+    },
+    {
+      "panel_number": 123,
+      "symbol": "MYOM2",
+      "ensembl_id": "ENSG00000036448"
+    },
+    {
+      "panel_number": 124,
+      "symbol": "KRT81",
+      "ensembl_id": "ENSG00000205426"
+    },
+    {
+      "panel_number": 125,
+      "symbol": "KRT86",
+      "ensembl_id": "ENSG00000170442"
+    },
+    {
+      "panel_number": 126,
+      "symbol": "LCK",
+      "ensembl_id": "ENSG00000182866"
+    },
+    {
+      "panel_number": 127,
+      "symbol": "ASCL1",
+      "ensembl_id": "ENSG00000139352"
+    },
+    {
+      "panel_number": 128,
+      "symbol": "CALCA",
+      "ensembl_id": "ENSG00000110680"
+    },
+    {
+      "panel_number": 129,
+      "symbol": "CHGA",
+      "ensembl_id": "ENSG00000100604"
+    },
+    {
+      "panel_number": 130,
+      "symbol": "CHGB",
+      "ensembl_id": "ENSG00000089199"
+    },
+    {
+      "panel_number": 131,
+      "symbol": "FURIN",
+      "ensembl_id": "ENSG00000140564"
+    },
+    {
+      "panel_number": 132,
+      "symbol": "TRH",
+      "ensembl_id": "ENSG00000170893"
+    },
+    {
+      "panel_number": 133,
+      "symbol": "CD48",
+      "ensembl_id": "ENSG00000117091"
+    },
+    {
+      "panel_number": 134,
+      "symbol": "CFP",
+      "ensembl_id": "ENSG00000126759"
+    },
+    {
+      "panel_number": 135,
+      "symbol": "CLEC12A",
+      "ensembl_id": "ENSG00000172322"
+    },
+    {
+      "panel_number": 136,
+      "symbol": "CYTIP",
+      "ensembl_id": "ENSG00000115165"
+    },
+    {
+      "panel_number": 137,
+      "symbol": "LILRA1",
+      "ensembl_id": "ENSG00000104974"
+    },
+    {
+      "panel_number": 138,
+      "symbol": "LILRA5",
+      "ensembl_id": "ENSG00000187116"
+    },
+    {
+      "panel_number": 139,
+      "symbol": "LILRB2",
+      "ensembl_id": "ENSG00000131042"
+    },
+    {
+      "panel_number": 140,
+      "symbol": "AQP9",
+      "ensembl_id": "ENSG00000103569"
+    },
+    {
+      "panel_number": 141,
+      "symbol": "CD163",
+      "ensembl_id": "ENSG00000177575"
+    },
+    {
+      "panel_number": 142,
+      "symbol": "CD300E",
+      "ensembl_id": "ENSG00000186407"
+    },
+    {
+      "panel_number": 143,
+      "symbol": "CLEC4E",
+      "ensembl_id": "ENSG00000166523"
+    },
+    {
+      "panel_number": 144,
+      "symbol": "OLR1",
+      "ensembl_id": "ENSG00000173391"
+    },
+    {
+      "panel_number": 145,
+      "symbol": "CSPG4",
+      "ensembl_id": "ENSG00000173546"
+    },
+    {
+      "panel_number": 146,
+      "symbol": "KCNK3",
+      "ensembl_id": "ENSG00000171303"
+    },
+    {
+      "panel_number": 147,
+      "symbol": "LAMC3",
+      "ensembl_id": "ENSG00000050555"
+    },
+    {
+      "panel_number": 148,
+      "symbol": "LGALS3BP",
+      "ensembl_id": "ENSG00000108679"
+    },
+    {
+      "panel_number": 149,
+      "symbol": "LGI4",
+      "ensembl_id": "ENSG00000153902"
+    },
+    {
+      "panel_number": 150,
+      "symbol": "CRELD2",
+      "ensembl_id": "ENSG00000184164"
+    },
+    {
+      "panel_number": 151,
+      "symbol": "DNAJB9",
+      "ensembl_id": "ENSG00000128590"
+    },
+    {
+      "panel_number": 152,
+      "symbol": "PIM2",
+      "ensembl_id": "ENSG00000102096"
+    },
+    {
+      "panel_number": 153,
+      "symbol": "PLA2G2D",
+      "ensembl_id": "ENSG00000117215"
+    },
+    {
+      "panel_number": 154,
+      "symbol": "POU2AF1",
+      "ensembl_id": "ENSG00000110777"
+    },
+    {
+      "panel_number": 155,
+      "symbol": "PRDX4",
+      "ensembl_id": "ENSG00000123131"
+    },
+    {
+      "panel_number": 156,
+      "symbol": "TNFRSF13B",
+      "ensembl_id": "ENSG00000240505"
+    },
+    {
+      "panel_number": 157,
+      "symbol": "TNFRSF17",
+      "ensembl_id": "ENSG00000048462"
+    },
+    {
+      "panel_number": 158,
+      "symbol": "CLEC4C",
+      "ensembl_id": "ENSG00000198178"
+    },
+    {
+      "panel_number": 159,
+      "symbol": "LILRB4",
+      "ensembl_id": "ENSG00000186818"
+    },
+    {
+      "panel_number": 160,
+      "symbol": "MPEG1",
+      "ensembl_id": "ENSG00000197629"
+    },
+    {
+      "panel_number": 161,
+      "symbol": "PTCRA",
+      "ensembl_id": "ENSG00000171611"
+    },
+    {
+      "panel_number": 162,
+      "symbol": "SPIB",
+      "ensembl_id": "ENSG00000269404"
+    },
+    {
+      "panel_number": 163,
+      "symbol": "TCL1A",
+      "ensembl_id": "ENSG00000100721"
+    },
+    {
+      "panel_number": 164,
+      "symbol": "VAMP8",
+      "ensembl_id": "ENSG00000118640"
+    },
+    {
+      "panel_number": 165,
+      "symbol": "PF4",
+      "ensembl_id": "ENSG00000163737"
+    },
+    {
+      "panel_number": 166,
+      "symbol": "TUBB1",
+      "ensembl_id": "ENSG00000101162"
+    },
+    {
+      "panel_number": 167,
+      "symbol": "KRT14",
+      "ensembl_id": "ENSG00000186847"
+    },
+    {
+      "panel_number": 168,
+      "symbol": "KRT5",
+      "ensembl_id": "ENSG00000186081"
+    },
+    {
+      "panel_number": 169,
+      "symbol": "ASPM",
+      "ensembl_id": "ENSG00000066279"
+    },
+    {
+      "panel_number": 170,
+      "symbol": "MKI67",
+      "ensembl_id": "ENSG00000148773"
+    },
+    {
+      "panel_number": 171,
+      "symbol": "UBE2C",
+      "ensembl_id": "ENSG00000175063"
+    },
+    {
+      "panel_number": 172,
+      "symbol": "DAPL1",
+      "ensembl_id": "ENSG00000163331"
+    },
+    {
+      "panel_number": 173,
+      "symbol": "KLF5",
+      "ensembl_id": "ENSG00000102554"
+    },
+    {
+      "panel_number": 174,
+      "symbol": "KLK11",
+      "ensembl_id": "ENSG00000167757"
+    },
+    {
+      "panel_number": 175,
+      "symbol": "TP63",
+      "ensembl_id": "ENSG00000073282"
+    },
+    {
+      "panel_number": 176,
+      "symbol": "CCDC78",
+      "ensembl_id": "ENSG00000162004"
+    },
+    {
+      "panel_number": 177,
+      "symbol": "TP73",
+      "ensembl_id": "ENSG00000078900"
+    },
+    {
+      "panel_number": 178,
+      "symbol": "FDCSP",
+      "ensembl_id": "ENSG00000181617"
+    },
+    {
+      "panel_number": 179,
+      "symbol": "LPO",
+      "ensembl_id": "ENSG00000167419"
+    },
+    {
+      "panel_number": 180,
+      "symbol": "NDRG2",
+      "ensembl_id": "ENSG00000165795"
+    },
+    {
+      "panel_number": 181,
+      "symbol": "ODAM",
+      "ensembl_id": "ENSG00000109205"
+    },
+    {
+      "panel_number": 182,
+      "symbol": "PRB1",
+      "ensembl_id": "ENSG00000251655"
+    },
+    {
+      "panel_number": 183,
+      "symbol": "S100A1",
+      "ensembl_id": "ENSG00000160678"
+    },
+    {
+      "panel_number": 184,
+      "symbol": "SLC12A2",
+      "ensembl_id": "ENSG00000064651"
+    },
+    {
+      "panel_number": 185,
+      "symbol": "AK1",
+      "ensembl_id": "ENSG00000106992"
+    },
+    {
+      "panel_number": 186,
+      "symbol": "ETV5",
+      "ensembl_id": "ENSG00000244405"
+    },
+    {
+      "panel_number": 187,
+      "symbol": "LAMP3",
+      "ensembl_id": "ENSG00000078081"
+    },
+    {
+      "panel_number": 188,
+      "symbol": "MALL",
+      "ensembl_id": "ENSG00000144063"
+    },
+    {
+      "panel_number": 189,
+      "symbol": "SELENBP1",
+      "ensembl_id": "ENSG00000143416"
+    },
+    {
+      "panel_number": 190,
+      "symbol": "CTSK",
+      "ensembl_id": "ENSG00000143387"
+    },
+    {
+      "panel_number": 191,
+      "symbol": "MMP9",
+      "ensembl_id": "ENSG00000100985"
+    },
+    {
+      "panel_number": 192,
+      "symbol": "PLA2G7",
+      "ensembl_id": "ENSG00000146070"
+    },
+    {
+      "panel_number": 193,
+      "symbol": "TREM2",
+      "ensembl_id": "ENSG00000095970"
+    },
+    {
+      "panel_number": 194,
+      "symbol": "AGT",
+      "ensembl_id": "ENSG00000135744"
+    },
+    {
+      "panel_number": 195,
+      "symbol": "COL21A1",
+      "ensembl_id": "ENSG00000124749"
+    },
+    {
+      "panel_number": 196,
+      "symbol": "FOXS1",
+      "ensembl_id": "ENSG00000179772"
+    },
+    {
+      "panel_number": 197,
+      "symbol": "NTN4",
+      "ensembl_id": "ENSG00000074527"
+    },
+    {
+      "panel_number": 198,
+      "symbol": "THY1",
+      "ensembl_id": "ENSG00000154096"
+    },
+    {
+      "panel_number": 199,
+      "symbol": "CCL23",
+      "ensembl_id": "ENSG00000274736"
+    },
+    {
+      "panel_number": 200,
+      "symbol": "PLA1A",
+      "ensembl_id": "ENSG00000144837"
+    },
+    {
+      "panel_number": 201,
+      "symbol": "RGS5",
+      "ensembl_id": "ENSG00000143248"
+    },
+    {
+      "panel_number": 202,
+      "symbol": "SELP",
+      "ensembl_id": "ENSG00000174175"
+    },
+    {
+      "panel_number": 203,
+      "symbol": "CDH1",
+      "ensembl_id": "ENSG00000039068"
+    },
+    {
+      "panel_number": 204,
+      "symbol": "COL1A1",
+      "ensembl_id": "ENSG00000108821"
+    },
+    {
+      "panel_number": 205,
+      "symbol": "PECAM1",
+      "ensembl_id": "ENSG00000261371"
+    },
+    {
+      "panel_number": 206,
+      "symbol": "PTPRC",
+      "ensembl_id": "ENSG00000081237"
+    },
+    {
+      "panel_number": 207,
+      "symbol": "CD74",
+      "ensembl_id": "ENSG00000019582"
+    },
+    {
+      "panel_number": 208,
+      "symbol": "CD4",
+      "ensembl_id": "ENSG00000010610"
+    },
+    {
+      "panel_number": 209,
+      "symbol": "GATA3",
+      "ensembl_id": "ENSG00000107485"
+    },
+    {
+      "panel_number": 210,
+      "symbol": "TBX21",
+      "ensembl_id": "ENSG00000073861"
+    },
+    {
+      "panel_number": 211,
+      "symbol": "RORC",
+      "ensembl_id": "ENSG00000143365"
+    },
+    {
+      "panel_number": 212,
+      "symbol": "CCR7",
+      "ensembl_id": "ENSG00000126353"
+    },
+    {
+      "panel_number": 213,
+      "symbol": "CCL21",
+      "ensembl_id": "ENSG00000137077"
+    },
+    {
+      "panel_number": 214,
+      "symbol": "NCAM1",
+      "ensembl_id": "ENSG00000149294"
+    },
+    {
+      "panel_number": 215,
+      "symbol": "GZMB",
+      "ensembl_id": "ENSG00000100453"
+    },
+    {
+      "panel_number": 216,
+      "symbol": "PRF1",
+      "ensembl_id": "ENSG00000180644"
+    },
+    {
+      "panel_number": 217,
+      "symbol": "ITGAE",
+      "ensembl_id": "ENSG00000083457"
+    },
+    {
+      "panel_number": 218,
+      "symbol": "CD68",
+      "ensembl_id": "ENSG00000129226"
+    },
+    {
+      "panel_number": 219,
+      "symbol": "ITGAM",
+      "ensembl_id": "ENSG00000169896"
+    },
+    {
+      "panel_number": 220,
+      "symbol": "ITGAX",
+      "ensembl_id": "ENSG00000140678"
+    },
+    {
+      "panel_number": 221,
+      "symbol": "CD33",
+      "ensembl_id": "ENSG00000105383"
+    },
+    {
+      "panel_number": 222,
+      "symbol": "FOXP3",
+      "ensembl_id": "ENSG00000049768"
+    },
+    {
+      "panel_number": 223,
+      "symbol": "IL2RA",
+      "ensembl_id": "ENSG00000134460"
+    },
+    {
+      "panel_number": 224,
+      "symbol": "CTLA4",
+      "ensembl_id": "ENSG00000163599"
+    },
+    {
+      "panel_number": 225,
+      "symbol": "TIGIT",
+      "ensembl_id": "ENSG00000181847"
+    },
+    {
+      "panel_number": 226,
+      "symbol": "LAG3",
+      "ensembl_id": "ENSG00000089692"
+    },
+    {
+      "panel_number": 227,
+      "symbol": "PDCD1",
+      "ensembl_id": "ENSG00000188389"
+    },
+    {
+      "panel_number": 228,
+      "symbol": "ICOS",
+      "ensembl_id": "ENSG00000163600"
+    },
+    {
+      "panel_number": 229,
+      "symbol": "CD274",
+      "ensembl_id": "ENSG00000120217"
+    },
+    {
+      "panel_number": 230,
+      "symbol": "IDO1",
+      "ensembl_id": "ENSG00000131203"
+    },
+    {
+      "panel_number": 231,
+      "symbol": "HLA-A",
+      "ensembl_id": "ENSG00000206503"
+    },
+    {
+      "panel_number": 232,
+      "symbol": "HLA-DPB1",
+      "ensembl_id": "ENSG00000223865"
+    },
+    {
+      "panel_number": 233,
+      "symbol": "MARCO",
+      "ensembl_id": "ENSG00000019169"
+    },
+    {
+      "panel_number": 234,
+      "symbol": "FABP4",
+      "ensembl_id": "ENSG00000170323"
+    },
+    {
+      "panel_number": 235,
+      "symbol": "NKX2-1",
+      "ensembl_id": "ENSG00000136352"
+    },
+    {
+      "panel_number": 236,
+      "symbol": "FOXA1",
+      "ensembl_id": "ENSG00000129514"
+    },
+    {
+      "panel_number": 237,
+      "symbol": "HOPX",
+      "ensembl_id": "ENSG00000171476"
+    },
+    {
+      "panel_number": 238,
+      "symbol": "CAV1",
+      "ensembl_id": "ENSG00000105974"
+    },
+    {
+      "panel_number": 239,
+      "symbol": "NAPSA",
+      "ensembl_id": "ENSG00000131400"
+    },
+    {
+      "panel_number": 240,
+      "symbol": "SFTPC",
+      "ensembl_id": "ENSG00000168484"
+    },
+    {
+      "panel_number": 241,
+      "symbol": "SFTPB",
+      "ensembl_id": "ENSG00000168878"
+    },
+    {
+      "panel_number": 242,
+      "symbol": "SFTPD",
+      "ensembl_id": "ENSG00000133661"
+    },
+    {
+      "panel_number": 243,
+      "symbol": "SCGB3A1",
+      "ensembl_id": "ENSG00000161055"
+    },
+    {
+      "panel_number": 244,
+      "symbol": "SCGB1A1",
+      "ensembl_id": "ENSG00000149021"
+    },
+    {
+      "panel_number": 245,
+      "symbol": "FOXA2",
+      "ensembl_id": "ENSG00000125798"
+    },
+    {
+      "panel_number": 246,
+      "symbol": "YAP1",
+      "ensembl_id": "ENSG00000137693"
+    },
+    {
+      "panel_number": 247,
+      "symbol": "REST",
+      "ensembl_id": "ENSG00000084093"
+    },
+    {
+      "panel_number": 248,
+      "symbol": "SOX2",
+      "ensembl_id": "ENSG00000181449"
+    },
+    {
+      "panel_number": 249,
+      "symbol": "SOX9",
+      "ensembl_id": "ENSG00000125398"
+    },
+    {
+      "panel_number": 250,
+      "symbol": "SPARC",
+      "ensembl_id": "ENSG00000113140"
+    },
+    {
+      "panel_number": 251,
+      "symbol": "FAP",
+      "ensembl_id": "ENSG00000078098"
+    },
+    {
+      "panel_number": 252,
+      "symbol": "COL11A1",
+      "ensembl_id": "ENSG00000060718"
+    },
+    {
+      "panel_number": 253,
+      "symbol": "IL6",
+      "ensembl_id": "ENSG00000136244"
+    },
+    {
+      "panel_number": 254,
+      "symbol": "ACTA2",
+      "ensembl_id": "ENSG00000107796"
+    },
+    {
+      "panel_number": 255,
+      "symbol": "MMP11",
+      "ensembl_id": "ENSG00000099953"
+    },
+    {
+      "panel_number": 256,
+      "symbol": "CXCL13",
+      "ensembl_id": "ENSG00000156234"
+    },
+    {
+      "panel_number": 257,
+      "symbol": "CXCR5",
+      "ensembl_id": "ENSG00000160683"
+    },
+    {
+      "panel_number": 258,
+      "symbol": "CXCL9",
+      "ensembl_id": "ENSG00000138755"
+    },
+    {
+      "panel_number": 259,
+      "symbol": "CXCL14",
+      "ensembl_id": "ENSG00000145824"
+    },
+    {
+      "panel_number": 260,
+      "symbol": "APOE",
+      "ensembl_id": "ENSG00000130203"
+    },
+    {
+      "panel_number": 261,
+      "symbol": "C1QC",
+      "ensembl_id": "ENSG00000159189"
+    },
+    {
+      "panel_number": 262,
+      "symbol": "CD44",
+      "ensembl_id": "ENSG00000026508"
+    },
+    {
+      "panel_number": 263,
+      "symbol": "LGR5",
+      "ensembl_id": "ENSG00000139292"
+    },
+    {
+      "panel_number": 264,
+      "symbol": "TGFB1",
+      "ensembl_id": "ENSG00000105329"
+    },
+    {
+      "panel_number": 265,
+      "symbol": "CTNNB1",
+      "ensembl_id": "ENSG00000168036"
+    },
+    {
+      "panel_number": 266,
+      "symbol": "ZEB1",
+      "ensembl_id": "ENSG00000148516"
+    },
+    {
+      "panel_number": 267,
+      "symbol": "VIM",
+      "ensembl_id": "ENSG00000026025"
+    },
+    {
+      "panel_number": 268,
+      "symbol": "VEGFA",
+      "ensembl_id": "ENSG00000112715"
+    },
+    {
+      "panel_number": 269,
+      "symbol": "ICAM1",
+      "ensembl_id": "ENSG00000090339"
+    },
+    {
+      "panel_number": 270,
+      "symbol": "FOS",
+      "ensembl_id": "ENSG00000170345"
+    },
+    {
+      "panel_number": 271,
+      "symbol": "TNC",
+      "ensembl_id": "ENSG00000041982"
+    },
+    {
+      "panel_number": 272,
+      "symbol": "WEE1",
+      "ensembl_id": "ENSG00000166483"
+    },
+    {
+      "panel_number": 273,
+      "symbol": "TP53",
+      "ensembl_id": "ENSG00000141510"
+    },
+    {
+      "panel_number": 274,
+      "symbol": "EGFR",
+      "ensembl_id": "ENSG00000146648"
+    },
+    {
+      "panel_number": 275,
+      "symbol": "MET",
+      "ensembl_id": "ENSG00000105976"
+    },
+    {
+      "panel_number": 276,
+      "symbol": "ERBB2",
+      "ensembl_id": "ENSG00000141736"
+    },
+    {
+      "panel_number": 277,
+      "symbol": "AKR1C1",
+      "ensembl_id": "ENSG00000187134"
+    },
+    {
+      "panel_number": 278,
+      "symbol": "GSR",
+      "ensembl_id": "ENSG00000104687"
+    },
+    {
+      "panel_number": 279,
+      "symbol": "ATF4",
+      "ensembl_id": "ENSG00000128272"
+    },
+    {
+      "panel_number": 280,
+      "symbol": "ATF6",
+      "ensembl_id": "ENSG00000118217"
+    },
+    {
+      "panel_number": 281,
+      "symbol": "HYOU1",
+      "ensembl_id": "ENSG00000149428"
+    },
+    {
+      "panel_number": 282,
+      "symbol": "XBP1",
+      "ensembl_id": "ENSG00000100219"
+    },
+    {
+      "panel_number": 283,
+      "symbol": "OAS2",
+      "ensembl_id": "ENSG00000111335"
+    },
+    {
+      "panel_number": 284,
+      "symbol": "HMGA1",
+      "ensembl_id": "ENSG00000137309"
+    },
+    {
+      "panel_number": 285,
+      "symbol": "KDR",
+      "ensembl_id": "ENSG00000128052"
+    },
+    {
+      "panel_number": 286,
+      "symbol": "SLC2A1",
+      "ensembl_id": "ENSG00000117394"
+    },
+    {
+      "panel_number": 287,
+      "symbol": "DUOX1",
+      "ensembl_id": "ENSG00000137857"
+    },
+    {
+      "panel_number": 288,
+      "symbol": "AXL",
+      "ensembl_id": "ENSG00000167601"
+    },
+    {
+      "panel_number": 289,
+      "symbol": "KRT8",
+      "ensembl_id": "ENSG00000170421"
+    },
+    {
+      "panel_number": 290,
+      "symbol": "SMAD4",
+      "ensembl_id": "ENSG00000141646"
+    },
+    {
+      "panel_number": 291,
+      "symbol": "NFKB1",
+      "ensembl_id": "ENSG00000109320"
+    },
+    {
+      "panel_number": 292,
+      "symbol": "RHOA",
+      "ensembl_id": "ENSG00000067560"
+    },
+    {
+      "panel_number": 293,
+      "symbol": "HNF4A",
+      "ensembl_id": "ENSG00000101076"
+    },
+    {
+      "panel_number": 294,
+      "symbol": "IL1B",
+      "ensembl_id": "ENSG00000125538"
+    },
+    {
+      "panel_number": 295,
+      "symbol": "TNF",
+      "ensembl_id": "ENSG00000232810"
+    },
+    {
+      "panel_number": 296,
+      "symbol": "CD80",
+      "ensembl_id": "ENSG00000121594"
+    },
+    {
+      "panel_number": 297,
+      "symbol": "CD86",
+      "ensembl_id": "ENSG00000114013"
+    },
+    {
+      "panel_number": 298,
+      "symbol": "PVR",
+      "ensembl_id": "ENSG00000073008"
+    },
+    {
+      "panel_number": 299,
+      "symbol": "NECTIN2",
+      "ensembl_id": "ENSG00000130202"
+    },
+    {
+      "panel_number": 300,
+      "symbol": "MZB1",
+      "ensembl_id": "ENSG00000170476"
+    },
+    {
+      "panel_number": 301,
+      "symbol": "SCGB3A2",
+      "ensembl_id": "ENSG00000164265"
+    },
+    {
+      "panel_number": 302,
+      "symbol": "GZMA",
+      "ensembl_id": "ENSG00000145649"
+    }
+  ],
+  "marker_values_read": false
+}

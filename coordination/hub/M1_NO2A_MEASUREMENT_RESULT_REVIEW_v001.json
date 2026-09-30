@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "review_id": "M1_NO2A_MEASUREMENT_RESULT_REVIEW_v001",
+  "generated_at_utc": "2026-09-30T19:49:46.564776+00:00",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "reviewer": "/root/theory_transfer",
+  "model": {
+    "requested": "gpt-6.1-sol",
+    "reasoning_effort": "ultra",
+    "accepted_by_parent": true,
+    "fallback": false,
+    "separate_runtime_identity_verified": false
+  },
+  "decision": "ACCEPT_BOUNDED_SAVED_MEASUREMENT_RESULT",
+  "blocking_findings": [],
+  "recovery": {
+    "entire_mandate_read": true,
+    "entire_current_plan_read": "4.47",
+    "D034_D110_STATE_reconciled": true,
+    "live_git_HEAD": "32062069c18bd2af527876bd19e5e78ec3cead87",
+    "dirty_root_and_peer_files_preserved": true,
+    "actual_completed_experiment_after_older_closed_STATE_snapshot": true
+  },
+  "reviewer_actions": {
+    "actual_H5_opened": false,
+    "saved_count_arrays_read": true,
+    "driver_or_API_imported": false,
+    "new_RNA_read": false,
+    "model_fit": false,
+    "scientific_or_fixture_execution": false
+  },
+  "card_sha256": "a1ea2586f2423d079bf199920a44057506cc8457b0da460c4bca330814d3ff05",
+  "draft_sha256": "9af1482c23acd44fb1c8585b143ae649a6b3a03f950859ae4b8a478c61ba9dec",
+  "draft_to_frozen": {
+    "only_changed_existing_key": [
+      "status"
+    ],
+    "added_keys": [
+      "frozen_utc",
+      "prefreeze_review"
+    ],
+    "scientific_payload_and_all_locks_equal": true
+  },
+  "chronology": {
+    "ordered_prepared_frozen_invocation_finished_guard": true,
+    "prefreeze_receipt_generated_utc": "2026-09-30T19:30:15.856260+00:00",
+    "prefreeze_receipt_generated_after_invocation": true,
+    "acceptance_before_invocation": "Prior team exchange/root card attestation; final prefreeze document timestamp alone does not prove this"
+  },
+  "source_input_locks": [
+    {
+      "path": "src/m1_visium_measurement.py",
+      "bytes": 7499,
+      "sha256": "74d66ecdaa0ef68da148cbcf6dc48fec94266af92f9b45dbf6018a5c1e53ce0a",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "src/m1_visium_reader.py",
+      "bytes": 2052,
+      "sha256": "f480564c7e0b86c868ade754c035e4ea2256ee3be79030f8ed9dded03597f574",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "src/run_m1_visium_measurement.py",
+      "bytes": 5108,
+      "sha256": "b01f8dc1508c1c387c95e6204f6547f27f03450936f401dce68eeac573824722",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "src/run_bounded_local.py",
+      "bytes": 2626,
+      "sha256": "53864c71fd5595890528f2eba1d065fca7e8c9a1a660f9bfab727b85fd25461a",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "src/m1_count_field.py",
+      "bytes": 11451,
+      "sha256": "077df92ace5532ab0a1da972a1879fe9d6e78249e5e4282040031a3317b17007",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "tests/test_m1_visium_measurement.py",
+      "bytes": 6847,
+      "sha256": "c8cacdeddc2684857b2a8a5c5159411e0b4b365d5f8283c5195b50bec43e9d4f",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "tests/test_m1_visium_reader.py",
+      "bytes": 1492,
+      "sha256": "75bb21e079cc1334c27d4f5b711a08a5fec1df8bfdbc46932051d76a6481285b",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "protocols/M1_VISIUM_NO2A_MEASUREMENT_v001.md",
+      "bytes": 4335,
+      "sha256": "a9f657a33c53f02a54274d141afa78cd07ffeb114a81a9dbad0a4d77219dbf4a",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "literature/innovation_20261001/ncche_acquisition_contract_v001.json",
+      "bytes": 22143,
+      "sha256": "87b3ccf5ea5e5303c9079f0908f635112cf7f6d3dd98fdd81a93f9683839d145",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "literature/innovation_20261001/ncche_no2a_geometry_audit_v001.json",
+      "bytes": 13580,
+      "sha256": "0c8730e2f9ba2226efd476c794a1a8da9866c642ff89c42ab3a81c94c34fd401",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "work/research_20261001/no2a_geometry_audit/no2a_geometry_reports_v001.npz",
+      "bytes": 397165,
+      "sha256": "6011bccfc023d2e47fe70d8d7c66fa9d2332a6485b1cba2b988d961d454442f8",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "work/research_20261001/ncche_acquisition/visium_no2a_filtered_feature_bc_matrix.h5",
+      "bytes": 24457302,
+      "sha256": "5e20ef6fb590c3db3a05556969784fe20e6f420d545fc693cf7e3c906fb6e714",
+      "check": "Upstream SHA plus current stat length only; H5 bytes NOT independently rehashed/read"
+    },
+    {
+      "path": "work/research_20261001/ncche_acquisition/visium_no2a_scalefactors_json.json",
+      "bytes": 164,
+      "sha256": "352571fea30410e17fd52928d6f8cd18e361f0e4e68542183812a74c59282d2f",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "work/research_20261001/ncche_acquisition/visium_no2a_tissue_positions_list.csv",
+      "bytes": 186209,
+      "sha256": "2c0c4d9c9de105c9d778392f4caff93e6b683ece2b40686de19a7d537d11cd2e",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "work/research_20261001/ncche_acquisition/visium_no2a_tissue_hires_image.png",
+      "bytes": 5442744,
+      "sha256": "95bc419253c9568a788a1deffa568d06e4797b4dedc2f242d72af72d942f7d36",
+      "check": "Fresh independent byte hash"
+    }
+  ],
+  "checked_files": [
+    {
+      "path": "experiments/M1_VISIUM_NO2A_MEASUREMENT_V1/card_v001.json",
+      "bytes": 3635,
+      "sha256": "a1ea2586f2423d079bf199920a44057506cc8457b0da460c4bca330814d3ff05"
+    },
+    {
+      "path": "work/research_20261001/root/no2a_card_draft_v001.json",
+      "bytes": 3284,
+      "sha256": "9af1482c23acd44fb1c8585b143ae649a6b3a03f950859ae4b8a478c61ba9dec"
+    },
+    {
+      "path": "experiments/M1_VISIUM_NO2A_MEASUREMENT_V1/run01/summary.json",
+      "bytes": 3100,
+      "sha256": "11866831617c470999874fa3f1007a43641bd8c08ef77bed88720c90a25b90ed"
+    },
+    {
+      "path": "experiments/M1_VISIUM_NO2A_MEASUREMENT_V1/run01/invocation.json",
+      "bytes": 208,
+      "sha256": "0b1f082da0883b7ef294bd07d584f88ebc2eca0d07358b9812b513c04bb94308"
+    },
+    {
+      "path": "experiments/M1_VISIUM_NO2A_MEASUREMENT_V1/run01/resource_guard.json",
+      "bytes": 708,
+      "sha256": "00ae4ceaad367b4b76df73e7791e02e7947ff51f8bf3110fbf4863a5586c5ca3"
+    },
+    {
+      "path": "experiments/M1_VISIUM_NO2A_MEASUREMENT_V1/run01/measurement_arrays.npz",
+      "bytes": 87436,
+      "sha256": "f057037fed042bf8ee157f4c1b49ca2cea27e777f38594bbfa24a945b22d5c22"
+    },
+    {
+      "path": "coordination/hub/M1_NO2A_MEASUREMENT_PREFREEZE_REVIEW_v001.json",
+      "bytes": 11115,
+      "sha256": "2c56dfdbcfdf1ff6519ab8e8a3243c31feb0df01a5ceec0b241835bc52555bda"
+    },
+    {
+      "path": "coordination/hub/M1_NO2A_MEASUREMENT_PREFREEZE_REVIEW_v001.md",
+      "bytes": 9212,
+      "sha256": "0bf2f01f6e16d90eea3224a1e39830d1fe136970e88671ac5c2e084e910a490f"
+    },
+    {
+      "path": "work/research_20261001/no2a_geometry_audit/no2a_geometry_reports_v001.npz",
+      "bytes": 397165,
+      "sha256": "6011bccfc023d2e47fe70d8d7c66fa9d2332a6485b1cba2b988d961d454442f8"
+    }
+  ],
+  "lock_depth": {
+    "non_H5_fresh_hashes": 14,
+    "H5_upstream_SHA_and_current_length_only": 1,
+    "original_H5_bytes_independently_read": false,
+    "original_CSC_sums_independently_replayed": false
+  },
+  "native_contract": {
+    "sites": 2575,
+    "retained_sites": 2575,
+    "canonical_bank_arrays_equal": true,
+    "count_dtype": "int64",
+    "library_dtype": "int64",
+    "min_library": 1727,
+    "max_library": 141253,
+    "count_sum": 6141,
+    "library_sum": 126846818,
+    "invalid_sites": 0,
+    "masses_positive": true,
+    "spatial_mass_sum": 1.0000000000000002,
+    "leaf_sizes": [
+      160,
+      161,
+      161,
+      161,
+      162,
+      160,
+      159,
+      162,
+      160,
+      162,
+      162,
+      160,
+      160,
+      162,
+      162,
+      161
+    ]
+  },
+  "formulas": {
+    "working_law": "C_i|L_i,pi_i independent Binomial; fixed L,A,m,P",
+    "z": "s*C/L,s=5000",
+    "unbiased_working_variance": "s^2*C*(L-C)/(L^2*(L-1))",
+    "report_covariance": "A diag(v) A transpose",
+    "zero_energy": "mean((A z)^2 - (A^2)v)",
+    "heterogeneity": "sum m*(z-mtranspose z)^2 - sum m*(1-m)*v",
+    "leaf_row_reconstruction": "AP[q,i]=sum_{j in leaf(i)}A[q,j] * m[i]/sum_{j in leaf(i)}m[j]",
+    "projected_covariance": "AP diag(v) (AP)transpose",
+    "difference_variance": "(AP-A)^2 v; errors are correlated",
+    "corrected_squared_bias": "((AP-A)z)^2 - ((AP-A)^2)v; unclipped"
+  },
+  "independent_values": {
+    "reports": [
+      0.1688071398089467,
+      0.08862901525399408
+    ],
+    "report_variance": [
+      8.641621553615252e-05,
+      2.2358629226591646e-05
+    ],
+    "report_covariance": [
+      [
+        8.641621553615253e-05,
+        3.6973327619199415e-05
+      ],
+      [
+        3.6973327619199415e-05,
+        2.2358629226591646e-05
+      ]
+    ],
+    "report_sd": [
+      0.009296032246940224,
+      0.004728491220948988
+    ],
+    "margin_2sd": [
+      0.01859206449388045,
+      0.009456982441897976
+    ],
+    "corrected_zero_energy": 0.018121088975303627,
+    "spatial_mean": 0.3033378818687653,
+    "spatial_mean_variance": 2.1621252096947882e-05,
+    "native_heterogeneity": 0.2125240689183685,
+    "native_heterogeneity_noise": 0.05565310289754385,
+    "corrected_native_heterogeneity": 0.15687096602082465
+  },
+  "independent_projection": {
+    "reports": [
+      0.16880713980894504,
+      0.08722586307995606
+    ],
+    "report_variance": [
+      8.641621553615244e-05,
+      2.084784219073277e-05
+    ],
+    "report_covariance": [
+      [
+        8.641621553615236e-05,
+        3.8793307751017655e-05
+      ],
+      [
+        3.8793307751017655e-05,
+        2.0847842190732767e-05
+      ]
+    ],
+    "report_difference_from_native": [
+      -1.611211253379913e-15,
+      -0.0014031521740380133
+    ],
+    "difference_variance": [
+      6.054207124309086e-34,
+      3.1100269535827325e-06
+    ],
+    "corrected_squared_bias": [
+      2.595396282305639e-30,
+      -1.1411909300751294e-06
+    ]
+  },
+  "statistic_errors": {
+    "reports": 0.0,
+    "report_variance": 0.0,
+    "report_covariance": 0.0,
+    "report_sd": 0.0,
+    "margin_2sd": 0.0,
+    "corrected_zero_energy": 0.0,
+    "spatial_mean": 0.0,
+    "spatial_mean_variance": 0.0,
+    "native_heterogeneity": 0.0,
+    "native_heterogeneity_noise": 0.0,
+    "corrected_native_heterogeneity": 0.0,
+    "projection.reports": 1.7208456881689926e-15,
+    "projection.report_variance": 1.0842021724855044e-19,
+    "projection.report_covariance": 1.8973538018496328e-19,
+    "projection.report_difference_from_native": 1.6662071142335663e-15,
+    "projection.difference_variance": 4.235164736271502e-22,
+    "projection.corrected_squared_bias": 1.9905274260476058e-20
+  },
+  "maximum_absolute_error": 1.7208456881689926e-15,
+  "exact_contrast_identity": {
+    "each_leaf_contrast_range_max": 0.0,
+    "AP_minus_A_max_abs": 2.3852447794681098e-18,
+    "interpretation": "Algebraic consequence of the frozen partition; no empirical retention or estimator gain"
+  },
+  "correlation": {
+    "native_report_correlation": 0.8411400858386928,
+    "projected_native_cross_covariance": [
+      [
+        8.641621553615246e-05,
+        3.697332761919937e-05
+      ],
+      [
+        3.8793307751017696e-05,
+        2.0048222231870837e-05
+      ]
+    ],
+    "wrong_independent_difference_variance": [
+      0.00017283243107230496,
+      4.320647141732441e-05
+    ],
+    "correct_difference_variance": [
+      6.054207124309086e-34,
+      3.1100269535827325e-06
+    ]
+  },
+  "technical_entry": {
+    "both_reports_strict_abs_greater_2SD": true,
+    "corrected_ZERO_positive": true,
+    "saved_decision": "MEASUREMENT_CONTRACT_HEADROOM_ONLY",
+    "patient_count": 1,
+    "models_fit": 0,
+    "invocations": 1,
+    "retries": 0,
+    "other_patient_outcomes_opened": false
+  },
+  "resources": {
+    "startup_inclusive_wall_seconds": 2.4060000000026776,
+    "internal_wall_seconds": 1.7180000000007567,
+    "internal_cpu_seconds": 0.203125,
+    "sampled_cpu_max_seconds": 0.25,
+    "wrapper_sampled_RSS_bytes": 399020032,
+    "internal_sampled_RSS_bytes": 102178816,
+    "sample_count": 47,
+    "sample_interval_seconds": 0.05,
+    "continuous_peak_verified": false,
+    "aggregate_non_array_bytes_including_card": 7826,
+    "array_bytes": 87436,
+    "observed_caps_satisfied": true
+  },
+  "evidence_limitations": [
+    "Conditional binomial independence, capture/probe law and RNA-independence of source in_tissue filter unverified.",
+    "2SD entry screen is neither simultaneous confidence nor a calibrated patient-level guarantee.",
+    "Projection contrast is an algebraic identity, not empirical retained-signal or smoothing efficacy.",
+    "Negative corrected gradient squared bias is an unbiased noisy estimate and remains unclipped; it certifies no absence of true error.",
+    "Quadratic heterogeneity correction is conditional technical measurement, not biological or between-patient variance.",
+    "Original H5 extraction is bounded by upstream acquisition and immutable source, without independent fresh H5 read.",
+    "Wrapper/internal RSS is sampled; continuous peak and last sampling interval unverified.",
+    "One source patient supports no predictive efficacy, generalization, calibration, semantic pathology regions or physical mpp.",
+    "All old measurement and estimator negatives retained; ncal0/qInfinity/zero calibrated claims unchanged."
+  ],
+  "read_depth": "Complete source driver,reader,pureAPI,wrapper,frozen card/summary/invocation/guard and saved count NPZ; whole mandate/current PLAN. No source H5 or new scientific execution.",
+  "independent_arithmetic_execution": {
+    "count": 1,
+    "scientific_invocations": 0,
+    "fixture_runs": 0,
+    "wall_seconds": 0.06085990000428865,
+    "scope": "Saved arrays only"
+  },
+  "next_owner": "Root integrates bounded review; further source/data/scientific cards prospective. Reviewer stops writes.",
+  "supporting_records": [
+    {
+      "path": "coordination/hub/M1_NO2A_MEASUREMENT_RESULT_REVIEW_v001.md",
+      "bytes": 9472,
+      "sha256": "4255021243a6206274a0c95350451a303ab733d975132e44c9458988fe2295ff",
+      "read_depth": "Complete English result review"
+    },
+    {
+      "path": "work/research_20261001/no2a_measurement_review/result_arithmetic_v001.py",
+      "bytes": 12361,
+      "sha256": "5be3c3b5d715950732ed3fd2b5a3f7c51f8d7649b395c899d7287b925a7682e2",
+      "read_depth": "Complete independent saved-output script, executed once"
+    },
+    {
+      "path": "work/research_20261001/no2a_measurement_review/result_arithmetic_receipt_v001.json",
+      "bytes": 11298,
+      "sha256": "908e7439deb21ed1e1c761e34b5c52523529470443ac25379d95f57bbc52d453",
+      "read_depth": "Complete independent arithmetic receipt"
+    },
+    {
+      "path": "work/research_20261001/no2a_measurement_review/write_result_review_metadata_v001.py",
+      "bytes": 5292,
+      "sha256": "66366284ddff6b573ae01ef4f7663f277e83e48a99692c0e686f66cc75984b86",
+      "read_depth": "Metadata composition only"
+    }
+  ]
+}

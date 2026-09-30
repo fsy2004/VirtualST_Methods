@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "review_id": "M1_NO2A_MEASUREMENT_PREFREEZE_REVIEW_v001",
+  "generated_at_utc": "2026-09-30T19:30:15.856260+00:00",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "reviewer": "/root/theory_transfer",
+  "root_owns": "source/protocol/card/core/Git",
+  "model": {
+    "requested": "gpt-6.1-sol",
+    "reasoning_effort": "ultra",
+    "accepted_by_parent": true,
+    "fallback": false,
+    "separate_runtime_identity_verified": false
+  },
+  "decision": "ACCEPT_BOUNDED_MEASUREMENT_PREFREEZE",
+  "accepted_draft_sha256": "9af1482c23acd44fb1c8585b143ae649a6b3a03f950859ae4b8a478c61ba9dec",
+  "acceptance_reported_before_root_invocation": true,
+  "acceptance_scope": "Exact reviewed draft and15locks; computational/prospective coherence for1measurement-only invocation, not headroom, assay-law proof, efficacy or calibrated risk. Final byte/card identity belongs in separate result review.",
+  "recovery": {
+    "entire_mandate_read": true,
+    "entire_current_plan_read": "4.47",
+    "STATE_D110_reconciled": true,
+    "live_git_checked": true
+  },
+  "read_depth": "Complete driver,reader,pureAPI,bothtestfiles,resourcewrapper,protocol,interface metadata and exactdraft. No H5 opened or driver/API imported.",
+  "source_input_locks": [
+    {
+      "path": "src/m1_visium_measurement.py",
+      "bytes": 7499,
+      "sha256": "74d66ecdaa0ef68da148cbcf6dc48fec94266af92f9b45dbf6018a5c1e53ce0a",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "src/m1_visium_reader.py",
+      "bytes": 2052,
+      "sha256": "f480564c7e0b86c868ade754c035e4ea2256ee3be79030f8ed9dded03597f574",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "src/run_m1_visium_measurement.py",
+      "bytes": 5108,
+      "sha256": "b01f8dc1508c1c387c95e6204f6547f27f03450936f401dce68eeac573824722",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "src/run_bounded_local.py",
+      "bytes": 2626,
+      "sha256": "53864c71fd5595890528f2eba1d065fca7e8c9a1a660f9bfab727b85fd25461a",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "src/m1_count_field.py",
+      "bytes": 11451,
+      "sha256": "077df92ace5532ab0a1da972a1879fe9d6e78249e5e4282040031a3317b17007",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "tests/test_m1_visium_measurement.py",
+      "bytes": 6847,
+      "sha256": "c8cacdeddc2684857b2a8a5c5159411e0b4b365d5f8283c5195b50bec43e9d4f",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "tests/test_m1_visium_reader.py",
+      "bytes": 1492,
+      "sha256": "75bb21e079cc1334c27d4f5b711a08a5fec1df8bfdbc46932051d76a6481285b",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "protocols/M1_VISIUM_NO2A_MEASUREMENT_v001.md",
+      "bytes": 4335,
+      "sha256": "a9f657a33c53f02a54274d141afa78cd07ffeb114a81a9dbad0a4d77219dbf4a",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "literature/innovation_20261001/ncche_acquisition_contract_v001.json",
+      "bytes": 22143,
+      "sha256": "87b3ccf5ea5e5303c9079f0908f635112cf7f6d3dd98fdd81a93f9683839d145",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "literature/innovation_20261001/ncche_no2a_geometry_audit_v001.json",
+      "bytes": 13580,
+      "sha256": "0c8730e2f9ba2226efd476c794a1a8da9866c642ff89c42ab3a81c94c34fd401",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "work/research_20261001/no2a_geometry_audit/no2a_geometry_reports_v001.npz",
+      "bytes": 397165,
+      "sha256": "6011bccfc023d2e47fe70d8d7c66fa9d2332a6485b1cba2b988d961d454442f8",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "work/research_20261001/ncche_acquisition/visium_no2a_filtered_feature_bc_matrix.h5",
+      "bytes": 24457302,
+      "sha256": "5e20ef6fb590c3db3a05556969784fe20e6f420d545fc693cf7e3c906fb6e714",
+      "check": "Upstream acquisition SHA and current file length only; actual H5 bytes NOT independently rehashed/read"
+    },
+    {
+      "path": "work/research_20261001/ncche_acquisition/visium_no2a_scalefactors_json.json",
+      "bytes": 164,
+      "sha256": "352571fea30410e17fd52928d6f8cd18e361f0e4e68542183812a74c59282d2f",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "work/research_20261001/ncche_acquisition/visium_no2a_tissue_positions_list.csv",
+      "bytes": 186209,
+      "sha256": "2c0c4d9c9de105c9d778392f4caff93e6b683ece2b40686de19a7d537d11cd2e",
+      "check": "Fresh independent byte hash"
+    },
+    {
+      "path": "work/research_20261001/ncche_acquisition/visium_no2a_tissue_hires_image.png",
+      "bytes": 5442744,
+      "sha256": "95bc419253c9568a788a1deffa568d06e4797b4dedc2f242d72af72d942f7d36",
+      "check": "Fresh independent byte hash"
+    }
+  ],
+  "independent_lock_checks": {
+    "fresh_non_H5_hashes": 14,
+    "H5_upstream_SHA_plus_current_length_only": 1,
+    "H5_fresh_bytehash_by_reviewer": false,
+    "driver_checks_actual_input_hash_before_count_interpretation": true
+  },
+  "repaired_prefreeze_findings": [
+    {
+      "issue": "Unavailable None vectors became object-dtype NPZ arrays",
+      "before_digest": null,
+      "before_observation": "Initial full driver text in tool output",
+      "final_resolution": "Empty float field/native_variance vectors without padding; source b01f8dc1508c1c387c95e6204f6547f27f03450936f401dce68eeac573824722",
+      "review_status": "REREAD_FIXED_BEFORE_FREEZE"
+    },
+    {
+      "issue": "Detailed invalid-site/reason indices remained in tracked summary",
+      "before_digest": null,
+      "final_resolution": "Counts-only summary; site/reason indices retained ignoredNPZ",
+      "review_status": "REREAD_FIXED_BEFORE_FREEZE"
+    }
+  ],
+  "blocking_findings_remaining": [],
+  "contracts_checked": {
+    "canonical_npz_keys": [
+      "barcodes",
+      "geometry_fullres_xy",
+      "equal_site_mass",
+      "operators"
+    ],
+    "native_sites": 2575,
+    "reports": 2,
+    "all_support_retained": true,
+    "source_matrix_shape": [
+      17943,
+      2575
+    ],
+    "gene_rows": "Two distinct stable Ensembl IDs, combined C; sum every CSCentry in each whole filtered17943-catalog column for L",
+    "markers": [
+      "ENSG00000167286",
+      "ENSG00000277734"
+    ],
+    "barcode_join": "Exact set/unique check then lookup reordered to canonical bank IDs; no index-order assumption",
+    "unavailable_rule": "Any native L<2/count validity/precision failure makes whole packet unavailable, including query-unused sites",
+    "projection": "Uniform fixedgeometry depth4, <=16leaves; built before count reader, zero-placeholder H&E features; descriptive only",
+    "no_fit_calls_in_driver": true,
+    "scale": 5000,
+    "gate": "both strict absreport>2estimatedSD and correctedZERO>0",
+    "persistence": "Exclusive invocation and summary files; ignored allsite numericNPZ; tracked aggregate summary only",
+    "card_limits": {
+      "invocations": 1,
+      "retries": 0,
+      "models": 0,
+      "wall_seconds": 120,
+      "cpu_seconds": 60,
+      "memory_bytes": 1073741824,
+      "ignored_array_bytes": 8388608,
+      "tracked_aggregate_bytes": 131072
+    }
+  },
+  "math": {
+    "working_assumption": "Conditional independent native Binomial(C|L,pi), fixedL,A,m,P; not an empirically established joint assay law",
+    "z": "s*C/L,s5000",
+    "expected_v": "s^2*pi*(1-pi)/L",
+    "unbiased_v": "s^2*C*(L-C)/(L^2*(L-1))",
+    "report_covariance": "A diag(v) A transpose",
+    "corrected_zero": "mean((A z)^2-(A^2)v)",
+    "heterogeneity": "sum m*(z-mtranspose z)^2 - sum m*(1-m)*v",
+    "projected_covariance": "AP diag(v) (AP)transpose; preserves induced cross-site covariance",
+    "corrected_projection_squared_difference": "(A(P-I)z)^2 - (A(P-I))^2 v; may be negative and staysunclipped",
+    "review": "All formulas match first/factorial-moment identities; no coverage/projection-efficacy inference"
+  },
+  "fixture_evidence": {
+    "reviewer_executed": false,
+    "pure_api": "Interface ledger reports1execution,6testsPASS,0realinput/optimizer/science; final source/test hashes freshly checked",
+    "reader": "Root reports1constructed3gene4siteH5fixturePASS0.184s; fixture source read completely, no replay/realH5",
+    "distinction": "Exact computational fixtures are separate from actual assay measurements/headroom"
+  },
+  "nonblocking_limits": [
+    "Generic reader lacks exhaustive feature-array-length and CSCindex/pointer integerdtype checks; immutable actual audited header/dtype bounds this specific card only.",
+    "Pure API cannot establish A/P provenance or idempotence; external frozen geometry/driver supplies this contract.",
+    "Driver enforces ignored-array8MiB; root must check aggregate128KiB at final output. Fixedaggregate is small; not an internal size guard.",
+    "Wrapper sampleschildCPU/RSS50ms plusinternalfinalCPU/wall; continuous peakunverified and actual resourcesnot known beforeexecution.",
+    "Boundary plug-invariance mayzero; unbiasedworkingnoise is not observedpacket confidence or a simultaneous2SD guarantee.",
+    "Source in_tissue RNAindependence/assayprobecapture/dependence/biologicalvariance unverified; onepatient/no calibration or realefficacy.",
+    "If computationalstop occurs afterpossibleRNAaccess, exposure/attempthistory mustremain, without unread/retry relabelling."
+  ],
+  "reviewer_actions": {
+    "H5_opened": false,
+    "RNA_read": false,
+    "driver_or_API_imported": false,
+    "tests_or_fits_executed": false,
+    "outcomes_reviewed_in_this_prefreeze_artifact": false,
+    "source_or_core_edited": false
+  },
+  "supporting_records": [
+    {
+      "path": "work/research_20261001/no2a_measurement_review/prefreeze_static_checks_v001.py",
+      "bytes": 2955,
+      "sha256": "43101423226c1f22e856ab874a7648d0313e89769d6e67205fe06963632fb334",
+      "read_depth": "Complete independent static-lock/AST script only"
+    },
+    {
+      "path": "work/research_20261001/no2a_measurement_review/static_check_result_v001.json",
+      "bytes": 4323,
+      "sha256": "a26c83b7a8193af3425ca404700eb6d05946873eab99601603f32a187f477690",
+      "read_depth": "Complete14fresh+1upstreamlock/AST receipt"
+    },
+    {
+      "path": "workstreams/method_innovation/M1_VISIUM_MEASUREMENT_INTERFACE_20261001_v001.json",
+      "bytes": 5394,
+      "sha256": "93568d8a03225ba1ba1f114be073d508014092b1863630cd1ca1d8bae58c4e4e",
+      "read_depth": "Complete pureAPI fixture execution metadata"
+    },
+    {
+      "path": "coordination/hub/M1_NO2A_MEASUREMENT_PREFREEZE_REVIEW_v001.md",
+      "bytes": 9212,
+      "sha256": "0bf2f01f6e16d90eea3224a1e39830d1fe136970e88671ac5c2e084e910a490f",
+      "read_depth": "Complete durable English review"
+    }
+  ],
+  "next_owner": "Root freezes/executesacceptedpayloadonce0models; actualresult review separate; oldnegative/cards/ncal0/qInfinity unchanged"
+}

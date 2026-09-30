@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "document_id": "ncche_no2a_geometry_audit_v001",
+  "generated_at_utc": "2026-09-30T19:03:59.462399+00:00",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "owner": "/root/theory_transfer",
+  "root_owns": "core/Git/roles/scientific cards",
+  "status": "PASS_BOUNDED_IMAGE_COORDINATE_AUDIT_TWO_GEOMETRY_REPORTS_READY_NO_MOLECULAR_CLAIM",
+  "model": {
+    "requested": "gpt-6.1-sol",
+    "reasoning_effort": "ultra",
+    "accepted_by_parent": true,
+    "fallback": false,
+    "separate_runtime_identity_verified": false
+  },
+  "recovery": {
+    "entire_mandate_read": true,
+    "entire_plan_read": "4.46",
+    "current_state_and_D109_reconciled": true,
+    "live_git_checked": true,
+    "core_mutation": false
+  },
+  "upstream_sources": [
+    {
+      "path": "literature/innovation_20261001/ncche_acquisition_contract_v001.json",
+      "bytes": 22143,
+      "sha256": "87b3ccf5ea5e5303c9079f0908f635112cf7f6d3dd98fdd81a93f9683839d145",
+      "read_depth": "Complete JSON; source/patient/section/spatial objects and closed-content boundary"
+    },
+    {
+      "path": "literature/innovation_20261001/ncche_acquisition_report_v001.md",
+      "bytes": 11076,
+      "sha256": "42f873d766c4e04d5c8dd2ea661346052e1c57a590c872a673f1b2d1c3a43fc5",
+      "read_depth": "Complete report"
+    },
+    {
+      "path": "literature/innovation_20261001/ncche_support_contract_v001.md",
+      "bytes": 10437,
+      "sha256": "e99606b67851e729ae14db9557e5e1f7e496c8e6e48eb4c514f5f833171271ac",
+      "read_depth": "Complete prior distinct Xenium patient/support report; no Xenium pixels reused here"
+    }
+  ],
+  "source_patient": {
+    "patient": "author LUAD No.2",
+    "section": "FFPE LUAD No2 A",
+    "assay": "Visium FFPE source/probe contract upstream",
+    "independent_patients": 1,
+    "role": "prospectively chosen source/fitting-development contract only",
+    "serial_sections_assays_same_patient": true
+  },
+  "input_files_verified": {
+    "tissue_positions_list.csv": {
+      "path": "work/research_20261001/ncche_acquisition/visium_no2a_tissue_positions_list.csv",
+      "bytes": 186209,
+      "sha256": "2c0c4d9c9de105c9d778392f4caff93e6b683ece2b40686de19a7d537d11cd2e"
+    },
+    "scalefactors_json.json": {
+      "path": "work/research_20261001/ncche_acquisition/visium_no2a_scalefactors_json.json",
+      "bytes": 164,
+      "sha256": "352571fea30410e17fd52928d6f8cd18e361f0e4e68542183812a74c59282d2f"
+    },
+    "tissue_hires_image.png": {
+      "path": "work/research_20261001/ncche_acquisition/visium_no2a_tissue_hires_image.png",
+      "bytes": 5442744,
+      "sha256": "95bc419253c9568a788a1deffa568d06e4797b4dedc2f242d72af72d942f7d36"
+    },
+    "aligned_fiducials.jpg": {
+      "path": "work/research_20261001/ncche_acquisition/visium_no2a_aligned_fiducials.jpg",
+      "bytes": 1622602,
+      "sha256": "76d70711e13aa8124acb91913087e63ee708a5fee45bc568ca31361a93407bf3"
+    },
+    "detected_tissue_image.jpg": {
+      "path": "work/research_20261001/ncche_acquisition/visium_no2a_detected_tissue_image.jpg",
+      "bytes": 1791490,
+      "sha256": "c4bba83267f8a4c98dafa784d5c13725e79f2859af39080e5d1131506914b468"
+    }
+  },
+  "coordinate_source": {
+    "query_date": "2026-10-01 Asia/Shanghai",
+    "complete_query": "site.10xgenomics.com tissue_positions_list.csv pxl_row_in_fullres pxl_col_in_fullres tissue_hires_scalef",
+    "url": "https://www.10xgenomics.com/support/software/space-ranger/3.1/analysis/outputs/spatial-outputs",
+    "source_version": "Official support Space Ranger3.1 page; not claimed original sample software version",
+    "read_depth": "Selected tissue images, aligned fiducials, detected tissue, scale factor and tissue position sections, lines98-183 of rendered text; no full scientific article/theorem claim",
+    "access": "Public web search and ordinary page open; no account terms or downloads",
+    "license": "Page All Rights Reserved footer; no implementation/text copied",
+    "local_path": null,
+    "bytes": null,
+    "sha256": null
+  },
+  "geometry_statistics": {
+    "generated_at_utc": "2026-09-30T18:56:34.641229+00:00",
+    "contract_sha256": "87b3ccf5ea5e5303c9079f0908f635112cf7f6d3dd98fdd81a93f9683839d145",
+    "positions_rows": 4992,
+    "unique_barcodes": 4992,
+    "native_in_tissue": 2575,
+    "source_out_of_tissue": 2417,
+    "image_width_height": [
+      2000,
+      1762
+    ],
+    "hires_scale": 0.13126805,
+    "all_spot_centers_in_frame": 4992,
+    "native_spot_centers_in_frame": 2575,
+    "native_fullres_xy_min": [
+      1419.0,
+      4055.0
+    ],
+    "native_fullres_xy_max": [
+      9883.0,
+      12203.0
+    ],
+    "native_hires_xy_min": [
+      186.26936295,
+      532.29194275
+    ],
+    "native_hires_xy_max": [
+      1297.32213815,
+      1601.86401415
+    ],
+    "spot_diameter_hires_visualization_only": 11.20540672652013,
+    "median_fullres_x": 7356.0,
+    "median_hires_x": 965.6077758,
+    "right_sites": 1289,
+    "left_sites": 1286,
+    "median_ties": 3,
+    "mean_fullres_x": 7343.803883495146,
+    "gradient_centered_absolute_sum": 3189905.4330097088,
+    "operator_row_sums": [
+      6.938893903907228e-18,
+      -1.231653667943533e-16
+    ],
+    "operator_absolute_row_sums": [
+      2.0,
+      0.9999999999999999
+    ],
+    "operator_rank": 2,
+    "native_order": "Lexicographic barcode; preserve csv_row_index; later molecular data requires exact explicit barcode join",
+    "rna_opened": false,
+    "scientific_fit": false,
+    "mask_reestimated": false,
+    "numpy_version": "2.4.6",
+    "matplotlib_version": "3.11.0"
+  },
+  "visual_inspection": {
+    "actually_displayed": [
+      "original paired hires PNG",
+      "original aligned fiducials JPEG",
+      "original detected-tissue JPEG",
+      "generated all2575 in-tissue overlay",
+      "generated all4992 spot overlay"
+    ],
+    "depth": "Whole images at original tool detail; no full-resolution original TIFF available in this paired bundle",
+    "observation": "Source rings broadly center visible frame; retained points broadly cover stained foreground within capture, with author detected-tissue QC displaying same overall support. Upper/right tissue outside capture has no bank spots. Local gaps/cavities/edges remain.",
+    "no_registration_fit": true,
+    "quantified_registration_residual": null,
+    "scanner_mpp": null,
+    "semantic_annotation": false,
+    "point_in_frame_only": "All4992 centers inside2000x1762 image rectangle; frame membership does not prove every center belongs to tissue or error-free capture registration",
+    "foreground_limit": "Qualitative whole-image correspondence only, no per-point segmentation accuracy or pathological validation",
+    "color_semantics": "Green/yellow only image-x median groups; no connective/invasive/immune regions",
+    "plotting": "Source image unchanged; marker sizes are display choices, not native assay support circles"
+  },
+  "report_bank": {
+    "native_sites": 2575,
+    "native_order": "lexicographic barcode, original CSV rows retained; RNA must later join by barcode explicitly",
+    "spatial_mass": "equal-site1/2575, positive and L-free",
+    "coordinate": "image fullres column x; scaled hires x equivalent",
+    "reports": [
+      {
+        "name": "x_median_right_minus_left",
+        "threshold_fullres_x": 7356.0,
+        "threshold_hires_x": 965.6077758,
+        "right_comparison": ">=",
+        "right_sites": 1289,
+        "left_sites": 1286,
+        "median_ties_in_right": 3,
+        "equation": "a_j=I(x_j>=median)/1289-I(x_j<median)/1286",
+        "absolute_weight_sum": 2,
+        "meaning": "Equal-site right-minus-left image-axis localization contrast, no pathology class"
+      },
+      {
+        "name": "x_centered_absolute_normalized_gradient",
+        "center_fullres_x": 7343.803883495146,
+        "absolute_centered_x_sum": 3189905.4330097088,
+        "equation": "a_j=(x_j-mean(x))/sum_k abs(x_k-mean(x))",
+        "absolute_weight_sum": 1,
+        "meaning": "Centered x association/gradient score in output-field units, not physical derivative/per-micrometre slope"
+      }
+    ],
+    "rank": 2,
+    "constant_field_reports": "zero to numerical tolerance",
+    "threshold_and_weights_selected_before_marker_outcomes": true,
+    "npz": {
+      "path": "work/research_20261001/no2a_geometry_audit/no2a_geometry_reports_v001.npz",
+      "bytes": 397165,
+      "sha256": "6011bccfc023d2e47fe70d8d7c66fa9d2332a6485b1cba2b988d961d454442f8",
+      "read_depth": "All saved H-only arrays/IDs inspected; no RNA"
+    },
+    "array_hashes": {
+      "geometry_fullres_xy": {
+        "shape": [
+          2575,
+          2
+        ],
+        "dtype": "<f8",
+        "sha256_C_order_bytes": "bf9e0f7d3f1e2d86de67e1044b57b81b63fadca9ea40eb401e7ffc10ab62a5dc"
+      },
+      "geometry_hires_xy": {
+        "shape": [
+          2575,
+          2
+        ],
+        "dtype": "<f8",
+        "sha256_C_order_bytes": "1fd6d43eedc19305b42276020c8e088eba40893795f59860ab6e0827c06bc729"
+      },
+      "equal_site_mass": {
+        "shape": [
+          2575
+        ],
+        "dtype": "<f8",
+        "sha256_C_order_bytes": "55f77c0f1011ff7399a7b03c03b16bf8b3441be7ae5ab8d91046c9480161576f"
+      },
+      "operators": {
+        "shape": [
+          2,
+          2575
+        ],
+        "dtype": "<f8",
+        "sha256_C_order_bytes": "97725d6880c05a23094828061cb642d423694c92ef85bbb0ee6f4f9fab95812e"
+      },
+      "csv_row_index": {
+        "shape": [
+          2575
+        ],
+        "dtype": "<i8",
+        "sha256_C_order_bytes": "ad7afb0aa2c4ed80dd45fdc9ad7dd288b3a169500c7b2e978d4051043face455"
+      },
+      "array_row_col": {
+        "shape": [
+          2575,
+          2
+        ],
+        "dtype": "<i8",
+        "sha256_C_order_bytes": "df65873ee4e6b969946bfba58b523efcae28a54630f20794edffec42cae0d9da"
+      }
+    },
+    "barcode_hash": {
+      "serialization": "Sorted UTF-8 barcode lines terminated by newline",
+      "sha256": "ce552ea1924dac98acb3595902e25283e7548c1aebb1e815c98bf4b95857bf6b"
+    }
+  },
+  "generated_artifacts": [
+    {
+      "path": "work/research_20261001/no2a_geometry_audit/no2a_geometry_reports_v001.npz",
+      "bytes": 397165,
+      "sha256": "6011bccfc023d2e47fe70d8d7c66fa9d2332a6485b1cba2b988d961d454442f8"
+    },
+    {
+      "path": "work/research_20261001/no2a_geometry_audit/no2a_in_tissue_geometry_overlay_v001.png",
+      "bytes": 4543381,
+      "sha256": "75912cdd4000ed14e75bb5cb089b0f9ebb2c0e8d6cbdc435f975765d9cc60403"
+    },
+    {
+      "path": "work/research_20261001/no2a_geometry_audit/no2a_all_spots_geometry_overlay_v001.png",
+      "bytes": 4614120,
+      "sha256": "0caacdf8c147070cf8dc6d60895ee234bc30d3004965abe92a322d6a4e9c68ef"
+    },
+    {
+      "path": "work/research_20261001/no2a_geometry_audit/build_geometry_audit.py",
+      "bytes": 6448,
+      "sha256": "43a9f7469c09f93a49a621423a18a0e12d9ff2770a854343e6ca037adf5924e3"
+    },
+    {
+      "path": "work/research_20261001/no2a_geometry_audit/geometry_statistics_v001.json",
+      "bytes": 3601,
+      "sha256": "676a16dde054f04185f1e72224c44fa478197fbb91d3a8eb907b5aca3c4e1562",
+      "read_depth": "Complete geometry/arithmetic receipt"
+    },
+    {
+      "path": "literature/innovation_20261001/ncche_no2a_geometry_audit_v001.md",
+      "bytes": 9091,
+      "sha256": "6c2dd08b597b2200f9ae6808650d56cb8e2a0810b3d8e015d3050d5c80cead43",
+      "read_depth": "Complete owned English report"
+    }
+  ],
+  "closed_content": {
+    "any_HDF5_opened": false,
+    "matrix_data_indices_indptr_read": false,
+    "marker_counts_or_library_read": false,
+    "author_expression_analysis_read": false,
+    "model_fit": false,
+    "measurement_or_scientific_card": false,
+    "other_patient_outcomes": false
+  },
+  "limits": [
+    "Actual marker/count denominator, normalization/order/noise/headroom remain root prospective card; source gene inclusion is not measured signal.",
+    "Native point geometry lacks independently calibrated mpp/capture area and quantitative registration error; no physical-cost claim.",
+    "Source in_tissue flags reused without new segmentation; full automatic/manual lineage not independently reconstructed here.",
+    "Two linear reports define technical localization only; no nonlinear heterogeneity reference/correction or tail endpoint.",
+    "Binomial marginal/count variance, cross-site dependence/overdispersion and FFPE probe capture require observation contract; no unbiased risk/coverage inherited.",
+    "One patient/section and2575 spots cannot establish independent performance, calibration, external confirmation or biological variability.",
+    "No semantic connective/invasive mapping; old M1A/count-measurement/operator/C17 negatives and ncal0/qInfinity remain closed.",
+    "Source/rehosting and foundation-pretraining overlap unknowns remain upstream; no clean overlap claim."
+  ],
+  "rights": "Original public processed-file access/articleCC-BY4.0 is upstream evidence; file-specific redistribution license not independently established. Binaries/overlays/NPZ remain ignored/local. No external code copied.",
+  "completion": {
+    "owned_writes_stopped_after_metadata": true,
+    "core_git_changed": false,
+    "next_owner": "Root freezes molecular measurement/support/card and joins RNA by barcode before any permitted outcomes"
+  }
+}

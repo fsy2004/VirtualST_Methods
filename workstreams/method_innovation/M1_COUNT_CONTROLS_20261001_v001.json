@@ -1,0 +1,180 @@
+{
+  "record_id": "M1_COUNT_CONTROLS_20261001",
+  "version": "v001",
+  "recorded_at_utc": "2026-09-30T18:44:46.808222+00:00",
+  "status": "S4_COMPUTATIONAL_CONTROLS_READY_NO_SCIENTIFIC_CARD_EXECUTED",
+  "model_requested_accepted": "gpt-6.1-sol",
+  "reasoning_requested_accepted": "ultra",
+  "runtime_identity": "unavailable",
+  "fallback": false,
+  "repo": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "owner": "disjoint count-controls writer",
+  "core_git_scientific_card_owner": "root",
+  "source_hashes": {
+    "src/m1_count_controls.py": "31e400df27b7591c31573da7d94041fa95edff33355522ba44272687f86247c0",
+    "tests/test_m1_count_controls.py": "f0937a8f47795cd627041d59a260c7e010db9cc5c49cf164cfc7dbf8ca181707",
+    "src/m1_count_field.py": "077df92ace5532ab0a1da972a1879fe9d6e78249e5e4282040031a3317b17007"
+  },
+  "scope": {
+    "expression_input": false,
+    "scientific_comparison": false,
+    "optimizer_check_invocations_actual": 1,
+    "calibration_count": 0,
+    "calibrated_risk_claim": false,
+    "untouched_confirmation": false,
+    "old_card_reopened": false
+  },
+  "apis": {
+    "native_fit": "fit_control(examples,*,family,max_depth,penalty,maxiter,card_id)",
+    "native_predict": "predict_control(model,features,geometry,mass)",
+    "direct_fit": "fit_direct(examples,*,penalty,card_id)",
+    "direct_predict": "predict_direct(model,features,geometry,mass,operators)",
+    "count_library_in_predict": false,
+    "card_id_boundary": "required string audit hook; root verifies actual freeze/roles/hashes, not authenticated by string"
+  },
+  "mathematics": {
+    "feature_scaler": "patient-equal average of lawful normalized spatial-mass moments, fitting patients only",
+    "shared_hierarchy": "src.m1_count_field.build_hierarchy",
+    "root_context": "[1,mean_mass x,mean_mass x^2]",
+    "node_context": "[1,mean_parent x,mean_left-minus-right x,abs_difference,r,node_mass,depth]",
+    "logit_path": "root_score + sum_internal_j context_j dot beta_depth_j * ((1-r_j)left_indicator-r_j right_indicator)",
+    "probability": "1e-8+(1-2e-8)*sigmoid(logit_path)",
+    "binomial_native": "-sum(C log p+(L-C)log(1-p))/sum L",
+    "gaussian_native": ".5*sum(L*(p-C/L)^2)/sum L; fixed working loss without variance/coverage",
+    "report": "mean_q [A_q(p-C/L)]^2, weight1",
+    "averaging": "equal patient contribution; report rows equal within patient",
+    "root_ridge": 1e-06,
+    "depth_ridge": "lambda*(depth+1) for each per-depth coefficient block",
+    "flex_extra_ridge": "lambda each additional coefficient",
+    "morphology_nonroot_ridge": "lambda",
+    "direct_objective": "patient/operator-equal MSE of A(C/L), root1e-6 and remaining coefficients lambda",
+    "direct_solution": "lstsq(Xweighted.T Xweighted+diag(ridge), Xweighted.T yweighted) with explicit minimum-norm numerical choice",
+    "innovation_claim": false,
+    "external_code_copied": false,
+    "attribution": "ordinary logistic regression, signed weighted Haar contrasts, binomial likelihood and ridge; candidate hierarchy imported unchanged"
+  },
+  "families": {
+    "tree_logit": {
+      "capacity": "1+2d+D*(3d+4)",
+      "same_candidate_count_contexts": true,
+      "native_loss": "binomial"
+    },
+    "gaussian_tree": {
+      "capacity": "1+2d+D*(3d+4)",
+      "same_tree_design_decode_scaler_penalty": true,
+      "native_loss": "working weighted fraction Gaussian"
+    },
+    "flexible_context": {
+      "capacity": "tree+(2d+2)*(1+2d)",
+      "larger_capacity": true,
+      "extra": "local x/x^2/sin7x1/cos7x2 and global first/second moment interactions",
+      "native_loss": "binomial"
+    },
+    "morphology": {
+      "capacity": "1+2d+d+d*(d+1)/2+d^2",
+      "extra": "local/global quadratic image context",
+      "native_loss": "binomial"
+    },
+    "direct_report": {
+      "capacity": "(1+2d)+(3+d+d*(d+1)/2)*(1+2d)",
+      "legal_inputs": "image/global moments/operator means/within-patient centered support coordinates",
+      "coherent_native_field": false,
+      "prediction_requires_target_L": false,
+      "loss": "report MSE"
+    }
+  },
+  "scientific_menu": {
+    "owner": "root future prospective card",
+    "fit_tune_refit": false,
+    "executed_by_this_agent": false,
+    "tree_gaussian_flexible_depths_proposed_by_root": [
+      2,
+      4
+    ],
+    "tree_gaussian_flexible_penalties_proposed_by_root": [
+      0.001,
+      0.01
+    ],
+    "morphology_penalties_proposed_by_root": [
+      0.0001,
+      0.001,
+      0.01,
+      0.1
+    ],
+    "direct_penalties_proposed_by_root": [
+      1e-06,
+      1e-05,
+      0.0001,
+      0.001
+    ],
+    "status": "root must bind final menus and information/resources; these are dispatch plans, not a performed search"
+  },
+  "computational_registration": {
+    "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20261001/count_controls/check_prereg_v002.json",
+    "sha256": "d4cd824c14579e57cec667a553330be681b55f5fd06ddd59f2c47bae10e227e9",
+    "source_hashes_before_optimizer": {
+      "src/m1_count_controls.py": "31e400df27b7591c31573da7d94041fa95edff33355522ba44272687f86247c0",
+      "tests/test_m1_count_controls.py": "f0937a8f47795cd627041d59a260c7e010db9cc5c49cf164cfc7dbf8ca181707",
+      "src/m1_count_field.py": "077df92ace5532ab0a1da972a1879fe9d6e78249e5e4282040031a3317b17007"
+    },
+    "fixed_constant_fixture": {
+      "sites": 8,
+      "features": "zeros8x2",
+      "geometry": "arange8,zero",
+      "counts": 2,
+      "library": 40,
+      "mass": "ones",
+      "operator": "uniformmean",
+      "family": "tree_logit",
+      "max_depth": 2,
+      "penalty": 0.01,
+      "maxiter": 80,
+      "criterion": "max absolute deviation from.05 <.001"
+    },
+    "wall_limit_seconds": 60,
+    "cpu_limit_seconds": 30,
+    "no_random_seed": "all fixtures deterministic; no random sampling or outcome selection"
+  },
+  "checks": {
+    "check_id": "COMPUTATIONAL_COUNT_CONTROLS_V002",
+    "prereg_path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20261001/count_controls/check_prereg_v002.json",
+    "prereg_sha256": "d4cd824c14579e57cec667a553330be681b55f5fd06ddd59f2c47bae10e227e9",
+    "tests_run": 5,
+    "success": true,
+    "failures": 0,
+    "errors": 0,
+    "wall_seconds": 1.5051468999954523,
+    "cpu_seconds": 0.15625,
+    "peak_bytes": null,
+    "peak_reason": "not measured; no continuous peak claim",
+    "optimizer_invocations": 1,
+    "scientific_fit": false,
+    "source_hashes": {
+      "src/m1_count_controls.py": "31e400df27b7591c31573da7d94041fa95edff33355522ba44272687f86247c0",
+      "tests/test_m1_count_controls.py": "f0937a8f47795cd627041d59a260c7e010db9cc5c49cf164cfc7dbf8ca181707",
+      "src/m1_count_field.py": "077df92ace5532ab0a1da972a1879fe9d6e78249e5e4282040031a3317b17007"
+    },
+    "output_sha256": "76a5540d60d14be959917d6cee63c780d06ba4c20208c9e7716a7c3544b04943"
+  },
+  "retained_initial_failure": {
+    "receipt": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20261001/count_controls/check_receipt_v001.json",
+    "receipt_sha256": "c4265e37d7a3e1f5db90c06098cf7f0cee6a75342b0e2cd923588110e5e945de",
+    "correction": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20261001/count_controls/check_runtime_correction_v001.json",
+    "correction_sha256": "9ef30f62d40f181017a14f06ccc5643552018d0589baac6ad163e2ac784f71cd",
+    "cause": "bundled runtime had no scipy, failed import before fixture execution",
+    "actual_optimizer_invocations": 0,
+    "incorrect_prior_driver_field": 1,
+    "software_installed": false,
+    "repair": "existing Python312 and canonical src imports; new registration also root-requested gaussian control"
+  },
+  "limits": [
+    "computational evidence only",
+    "one constant optimizer does not establish general convergence",
+    "no working-Gaussian variance/coverage claim",
+    "larger flexible capacity visible",
+    "logit detail mass-zero does not imply probability mass conservation",
+    "direct head may lack shared-field coherence",
+    "kernel/reference and published-method controls outside this implementation",
+    "actual candidate efficacy/relevance requires root card and later real data"
+  ]
+}

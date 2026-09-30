@@ -237,3 +237,23 @@ literature/innovation_20261001/theory_prototype_review_v001.md -text whitespace=
 literature/innovation_20261001/virtualst_method_synthesis_v001.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 literature/innovation_20261001/virtualst_resource_metadata_v001.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 workstreams/method_innovation/AI_DISCOVERY_WORKFLOW_20261001_v001.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# D110 exact count-field and prospective No2A sources/reports.
+src/m1_count_field.py -text
+src/m1_count_controls.py -text
+src/run_m1_count_field_knownlaw.py -text
+tests/test_m1_count_field.py -text
+tests/test_m1_count_controls.py -text
+literature/innovation_20261001/ncche*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+literature/innovation_20261001/root_count_field_competition_v001.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+protocols/M1_COUNT_FIELD_KNOWNLAW_v001.md -text
+
+src/run_bounded_local.py -text
+src/m1_visium_measurement.py -text
+src/m1_visium_reader.py -text
+src/run_m1_visium_measurement.py -text
+tests/test_m1_visium_measurement.py -text
+tests/test_m1_visium_reader.py -text
+protocols/M1_VISIUM_NO2A_MEASUREMENT_v001.md -text
+
+outputs/AUTONOMOUS_ROUND_20261001_v001.md -text

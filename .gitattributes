@@ -205,3 +205,7 @@ experiments/C17_SPLIT_ENERGY_R3/** -text whitespace=blank-at-eol,blank-at-eof,sp
 src/c17_split_energy_r4.py -text
 tests/test_c17_split_energy_r4.py -text
 experiments/C17_SPLIT_ENERGY_R4/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# September 2026 primary-source reading receipts bind exact report/generator bytes.
+src/reconcile_literature_refresh_v002.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+literature/refresh_20260929/*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

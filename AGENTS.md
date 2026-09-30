@@ -2,7 +2,7 @@
 
 D028 selected N3 for deeper work. N1 remains a backup and A1–A3 remain frozen. The full research mandate is in USER_RESEARCH_PROMPT.md; current execution is governed by PLAN.md, STATE.md, and the latest DECISIONS.md entries, including D034. HANDOFF_N3.md is a continuity route, not a substitute for live state. Do not ask the user to choose N3 again. A material retreat from the selected direction still belongs to the user.
 
-D030 records the user's model division: Astra ultra for high-level design and deep mechanism review; Sol ultra for appropriate implementation and token-intensive work; Luna max for lighter audit and organization, with the user's explicit exception where ultra is unavailable. Record the model and effort actually accepted by the tools. Allocate independent files to agents and let the main agent integrate and verify; agreement among agents is not scientific validation. This division changes no resource, evidence, or remote authorization.
+D100 supersedes D030's historical model division: the user's 2026-09-30 instruction is **gpt-6.1-sol / ultra for all current work and agents**. Do not select Astra or Luna under the earlier division. Preserve historical model identities on completed reports; record the setting actually accepted by dispatch tools and disclose unavailable runtime identity. Allocate independent files to agents and let the main agent integrate and verify; agreement among agents is not scientific validation. This amendment changes no resource, evidence, or remote authorization.
 
 ## Required recovery and language convention
 

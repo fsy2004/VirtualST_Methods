@@ -1,0 +1,437 @@
+{
+  "candidate_families": 123,
+  "review_families": 1,
+  "source_generator": {
+    "path": "src/reconcile_literature_refresh_v002.py",
+    "sha256": "56daa0ae4bdf116dcc172f19290f9b2c4b719a488f4f6e32f36dba8703bea5c2"
+  },
+  "first_public": {
+    "before_2026": 19,
+    "unresolved": 44,
+    "2026": 60
+  },
+  "reading": {
+    "abstract_only": 32,
+    "methods_results_or_key_sections": 31,
+    "full_article": 47,
+    "title_metadata_only": 2,
+    "abstract_methods_results_scan": 9,
+    "prior_registry_not_re_read": 2
+  },
+  "new_ids": [
+    "CORRFLOW_2026",
+    "HIERARCHICALDAEW_2026",
+    "JASPR_2026",
+    "C2L_ST_2026",
+    "SPAHGC_2026",
+    "MOLF_2026",
+    "SPAFACTOR_2026",
+    "BIOKERN_2026",
+    "TABPFN_PFM_AUDIT_2026",
+    "CELLO_2026",
+    "ADAFUSION_2026",
+    "SNR_ST_MIX_2026",
+    "ADPF_2026",
+    "MINT_LATENT_2026",
+    "STAMP_2026",
+    "CONCEPT_VST_2026"
+  ],
+  "merged_input_rows": 63,
+  "verified_receipt_paths": 155,
+  "unique_pdf_sha256": 77,
+  "unique_pdf_bytes": 780625849,
+  "inherited_2026_dates": 9,
+  "input_sha256": {
+    "full_read_biomed_2026_sources.jsonl": "105b9a70a55b4b603efa6b5feb6b688161872e11e94afb2c164af2864a5002ea",
+    "full_read_prior_2026_sources.jsonl": "6f375a74f9358e1cee38d01cead99e0d330343abe45d43800384dcf3296c8bb3",
+    "full_read_cs_2026_sources.jsonl": "cd752a7b3fca4e58b118a29f93ae0fc411479724542ea710f161eacba510291a",
+    "incremental_methods_full_read_sources.jsonl": "d76edeb0de73027298d4bd38b40c641a242dfcb23f51ed4e2e9044358665c617",
+    "root_supplemental_full_read_sources.jsonl": "6c3cd0da316e368d0abe2c0b843985e76cdf3f8ee96e0426be4176251f5bbdc7",
+    "stp_bench_full_read_sources.jsonl": "1a7c90390925076ca83af9e85de981b742283c0bdcd3f58c806a56986477e583",
+    "stamp_full_read_sources.jsonl": "3eea363a400f5ae826f1ba05d8b6f4a4024c8036cdbf590ff495ff124111d2e7",
+    "concept_vst_full_read_sources.jsonl": "1c08180882386c9abb16202994820199898be14b6029e18024e6bc71850a9cf8",
+    "master_2026_sources.jsonl": "8edcd252b333f691be45eb7705dc36968b75b7fcb2679ba309bfd0354e945a59",
+    "arxiv_incremental_search_20260930.jsonl": "2790ca0353e1a576f904a5b411bd16de1b8ab3a69a709488d89490ea0d8d2e0a"
+  },
+  "output_sha256": "fbbd5e6b5bb5659f5a8e54595e0e951206a76d8664354d82e5b7e5dd3f19085c",
+  "merges": [
+    {
+      "ledger": "full_read_biomed_2026_sources.jsonl",
+      "line": 1,
+      "canonical_family_id": "STIMAGE_TAN_2026",
+      "depth": "methods_results_or_key_sections"
+    },
+    {
+      "ledger": "full_read_biomed_2026_sources.jsonl",
+      "line": 2,
+      "canonical_family_id": "BISCALE_ZHENG_2026",
+      "depth": "methods_results_or_key_sections"
+    },
+    {
+      "ledger": "full_read_biomed_2026_sources.jsonl",
+      "line": 3,
+      "canonical_family_id": "SPATIALFINDER_2026",
+      "depth": "methods_results_or_key_sections"
+    },
+    {
+      "ledger": "full_read_biomed_2026_sources.jsonl",
+      "line": 4,
+      "canonical_family_id": "pixel2gene_2026",
+      "depth": "methods_results_or_key_sections"
+    },
+    {
+      "ledger": "full_read_biomed_2026_sources.jsonl",
+      "line": 5,
+      "canonical_family_id": "privatest_2026",
+      "depth": "methods_results_or_key_sections"
+    },
+    {
+      "ledger": "full_read_biomed_2026_sources.jsonl",
+      "line": 6,
+      "canonical_family_id": "HEIST_HNSC_2026",
+      "depth": "abstract_only"
+    },
+    {
+      "ledger": "full_read_biomed_2026_sources.jsonl",
+      "line": 7,
+      "canonical_family_id": "DFCE_KANT_2026",
+      "depth": "methods_results_or_key_sections"
+    },
+    {
+      "ledger": "full_read_biomed_2026_sources.jsonl",
+      "line": 8,
+      "canonical_family_id": "stag_2026",
+      "depth": "abstract_only"
+    },
+    {
+      "ledger": "full_read_biomed_2026_sources.jsonl",
+      "line": 9,
+      "canonical_family_id": "tissueformer_2026",
+      "depth": "abstract_only"
+    },
+    {
+      "ledger": "full_read_biomed_2026_sources.jsonl",
+      "line": 10,
+      "canonical_family_id": "SKIN_BENCH_2026",
+      "depth": "abstract_only"
+    },
+    {
+      "ledger": "full_read_biomed_2026_sources.jsonl",
+      "line": 11,
+      "canonical_family_id": "PHOENIX_2026",
+      "depth": "abstract_only"
+    },
+    {
+      "ledger": "full_read_biomed_2026_sources.jsonl",
+      "line": 12,
+      "canonical_family_id": "VISTA_2026",
+      "depth": "abstract_only"
+    },
+    {
+      "ledger": "full_read_biomed_2026_sources.jsonl",
+      "line": 13,
+      "canonical_family_id": "SINGLE_PATCH_BASELINE_2026",
+      "depth": "methods_results_or_key_sections"
+    },
+    {
+      "ledger": "full_read_biomed_2026_sources.jsonl",
+      "line": 14,
+      "canonical_family_id": "DEEPHIS2EXP_ASSESSMENT_2026",
+      "depth": "methods_results_or_key_sections"
+    },
+    {
+      "ledger": "full_read_biomed_2026_sources.jsonl",
+      "line": 15,
+      "canonical_family_id": "PMID_42709893",
+      "depth": "methods_results_or_key_sections"
+    },
+    {
+      "ledger": "full_read_biomed_2026_sources.jsonl",
+      "line": 16,
+      "canonical_family_id": "PMID_42141326",
+      "depth": "methods_results_or_key_sections"
+    },
+    {
+      "ledger": "full_read_prior_2026_sources.jsonl",
+      "line": 1,
+      "canonical_family_id": "ghist_plus_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_prior_2026_sources.jsonl",
+      "line": 2,
+      "canonical_family_id": "h2o_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_prior_2026_sources.jsonl",
+      "line": 3,
+      "canonical_family_id": "histoprism_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_prior_2026_sources.jsonl",
+      "line": 4,
+      "canonical_family_id": "morphofm_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_prior_2026_sources.jsonl",
+      "line": 5,
+      "canonical_family_id": "spaceland_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_prior_2026_sources.jsonl",
+      "line": 6,
+      "canonical_family_id": "storm_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_prior_2026_sources.jsonl",
+      "line": 7,
+      "canonical_family_id": "sparc_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_prior_2026_sources.jsonl",
+      "line": 8,
+      "canonical_family_id": "CPS_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_prior_2026_sources.jsonl",
+      "line": 9,
+      "canonical_family_id": "HIST_LI_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_prior_2026_sources.jsonl",
+      "line": 10,
+      "canonical_family_id": "SCFM_ADAPTATION_CVPR_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_prior_2026_sources.jsonl",
+      "line": 11,
+      "canonical_family_id": "CROSS_MODAL_DISTILLATION_CVPRW_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_prior_2026_sources.jsonl",
+      "line": 12,
+      "canonical_family_id": "UQ_MULTIMODAL_CANCER_ISBI_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_prior_2026_sources.jsonl",
+      "line": 13,
+      "canonical_family_id": "SEAL_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_prior_2026_sources.jsonl",
+      "line": 14,
+      "canonical_family_id": "squall_2026",
+      "depth": "abstract_only"
+    },
+    {
+      "ledger": "full_read_prior_2026_sources.jsonl",
+      "line": 15,
+      "canonical_family_id": "bridge_2026",
+      "depth": "abstract_only"
+    },
+    {
+      "ledger": "full_read_prior_2026_sources.jsonl",
+      "line": 16,
+      "canonical_family_id": "scicore_omics_2026",
+      "depth": "abstract_only"
+    },
+    {
+      "ledger": "full_read_cs_2026_sources.jsonl",
+      "line": 2,
+      "canonical_family_id": "CPNN_CVPR_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_cs_2026_sources.jsonl",
+      "line": 3,
+      "canonical_family_id": "FEAST_CVPR_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_cs_2026_sources.jsonl",
+      "line": 4,
+      "canonical_family_id": "DRIFTST_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_cs_2026_sources.jsonl",
+      "line": 5,
+      "canonical_family_id": "PROGRAM_DIFFUSION_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_cs_2026_sources.jsonl",
+      "line": 6,
+      "canonical_family_id": "MINT_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_cs_2026_sources.jsonl",
+      "line": 7,
+      "canonical_family_id": "PASTEL_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_cs_2026_sources.jsonl",
+      "line": 8,
+      "canonical_family_id": "CHREP_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_cs_2026_sources.jsonl",
+      "line": 9,
+      "canonical_family_id": "HISTOGPA_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_cs_2026_sources.jsonl",
+      "line": 10,
+      "canonical_family_id": "GC_MOE_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_cs_2026_sources.jsonl",
+      "line": 11,
+      "canonical_family_id": "ACTIVE_SPOT_BENCH_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_cs_2026_sources.jsonl",
+      "line": 12,
+      "canonical_family_id": "COAST_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_cs_2026_sources.jsonl",
+      "line": 13,
+      "canonical_family_id": "CGL_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_cs_2026_sources.jsonl",
+      "line": 14,
+      "canonical_family_id": "HEXST_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "full_read_cs_2026_sources.jsonl",
+      "line": 15,
+      "canonical_family_id": "HIST_WU_ICML_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "incremental_methods_full_read_sources.jsonl",
+      "line": 1,
+      "canonical_family_id": "CORRFLOW_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "incremental_methods_full_read_sources.jsonl",
+      "line": 2,
+      "canonical_family_id": "HIERARCHICALDAEW_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "incremental_methods_full_read_sources.jsonl",
+      "line": 3,
+      "canonical_family_id": "JASPR_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "incremental_methods_full_read_sources.jsonl",
+      "line": 4,
+      "canonical_family_id": "C2L_ST_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "incremental_methods_full_read_sources.jsonl",
+      "line": 5,
+      "canonical_family_id": "SPAHGC_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "incremental_methods_full_read_sources.jsonl",
+      "line": 6,
+      "canonical_family_id": "MOLF_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "root_supplemental_full_read_sources.jsonl",
+      "line": 1,
+      "canonical_family_id": "SPAFACTOR_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "root_supplemental_full_read_sources.jsonl",
+      "line": 2,
+      "canonical_family_id": "BIOKERN_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "root_supplemental_full_read_sources.jsonl",
+      "line": 3,
+      "canonical_family_id": "TABPFN_PFM_AUDIT_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "root_supplemental_full_read_sources.jsonl",
+      "line": 4,
+      "canonical_family_id": "CELLO_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "root_supplemental_full_read_sources.jsonl",
+      "line": 5,
+      "canonical_family_id": "ADAFUSION_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "root_supplemental_full_read_sources.jsonl",
+      "line": 6,
+      "canonical_family_id": "SNR_ST_MIX_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "root_supplemental_full_read_sources.jsonl",
+      "line": 7,
+      "canonical_family_id": "ADPF_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "root_supplemental_full_read_sources.jsonl",
+      "line": 8,
+      "canonical_family_id": "MINT_LATENT_2026",
+      "depth": "abstract_only"
+    },
+    {
+      "ledger": "stp_bench_full_read_sources.jsonl",
+      "line": 1,
+      "canonical_family_id": "STP_BENCH_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "stamp_full_read_sources.jsonl",
+      "line": 1,
+      "canonical_family_id": "STAMP_2026",
+      "depth": "full_article"
+    },
+    {
+      "ledger": "concept_vst_full_read_sources.jsonl",
+      "line": 1,
+      "canonical_family_id": "CONCEPT_VST_2026",
+      "depth": "full_article"
+    }
+  ]
+}

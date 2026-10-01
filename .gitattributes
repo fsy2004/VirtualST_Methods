@@ -281,3 +281,16 @@ literature/innovation_20261001/ai_coherent_gradient_primary_read_v001.md -text
 literature/innovation_20261001/cs_coherent_gradient_primary_read_v001.md -text
 # Frozen author repair MD has one historical whitespace-only line; retain its hash.
 workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_ROUNDOFF_REPAIR_v002.md whitespace=-blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# D127 exact new affine source/test bytes; preserve post-review source identities.
+src/m1_query_risk_affine.py -text
+src/m1_query_risk_affine_data.py -text
+src/run_m1_query_risk_affine_real.py -text
+src/measure_m1_query_risk_affine_resources.py -text
+tests/test_m1_query_risk_affine.py -text
+tests/test_m1_query_risk_affine_runner.py -text
+
+# Frozen CS originals retain historical terminal blank lines and exact pins.
+literature/innovation_20261001/cs_coherent_gradient_primary_read_v001.md whitespace=-blank-at-eof
+workstreams/method_innovation/reconstruction_20261001/CS_COHERENT_GRADIENT_RECONSTRUCTION_v001.md whitespace=-blank-at-eof
+workstreams/method_innovation/reconstruction_20261001/CS_COHERENT_GRADIENT_RECONSTRUCTION_v001.json whitespace=-blank-at-eof

@@ -1,0 +1,34 @@
+{
+  "schema": "virtualst.query_risk_affine_root_pipeline.v1",
+  "root": "01a0f525-5355-7d61-a950-b38cc6fddf7f",
+  "decision": "D127",
+  "sources": {
+    "src/m1_query_risk_affine_data.py": "8686b17c534eeb8c734f2de32c9d28fcd748a553c8169d4c926457007f4f999f",
+    "src/run_m1_query_risk_affine_real.py": "e64bc6eda55dc604ddfbe66051b7f81f3ef3d32814b6052e0afe11c6743dfe3a",
+    "tests/test_m1_query_risk_affine_runner.py": "cb4db7ea76d9073dd77a994cf5880600debcd65e703604813c13beafba714213",
+    "src/measure_m1_query_risk_affine_resources.py": "b1b52d335c779a9ec351b7f8483c552bb0028e8f1de515dc91e992f29fa9c953",
+    "protocols/M1_QUERY_RISK_AFFINE_REAL_v001.md": "62db01079e97cd89c7c9e22c596826049bc6e8be0d5be43c68f37dd7e1b57e38"
+  },
+  "tests": {
+    "entry_attempt1": "-m unittest tests.test_m1_query_risk_affine_runner failed module import;0callbacks/sourcechange",
+    "entry_attempt2": "unittest discover -s tests -p test_m1_query_risk_affine_runner.py -v",
+    "checks": 10,
+    "status": "PASS",
+    "reported_seconds": 4.824,
+    "closed_exec_session": 81412,
+    "charged_callbacks": 9,
+    "breakdown": {
+      "score_validation_callbacks": 6,
+      "mock_fit_callbacks": 2,
+      "mock_predict_callbacks": 1
+    },
+    "actual_numeric_fit_solver_PCA": 0,
+    "mock_preparations": 31,
+    "repairs_consumed": 0
+  },
+  "metadata_update_failure": "Initial registry mutation expected intake dict, actual intake was a string path; ACTIVE_TASKS already written, HUB unchanged; corrected with new separate critic-status key.0callbacks or scientific changes.",
+  "resource_fixture": "SCRIPT_PREPARED_UNINVOKED_ONE_MAX8FITS",
+  "scientific_card": null,
+  "real_arrays": 0,
+  "limitations": "Computational contracts only; independent finalsource review and fixture/caps/sourcefreeze needed."
+}

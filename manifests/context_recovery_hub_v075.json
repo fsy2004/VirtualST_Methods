@@ -1,0 +1,31 @@
+{
+  "schema": "virtualst.context_recovery.v1",
+  "recorded_utc": "2026-10-01T11:20:36.598597+00:00",
+  "root": "01a0f525-5355-7d61-a950-b38cc6fddf7f",
+  "head": "f8f7eca6f131c2f9b8b19877811ad5214c4fcf86",
+  "full_reads": {
+    "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "PLAN.md": "13924c61ec6e7c1eb72665aa0b8f0eb42066e86e952005cf4f4b96d3ea47096e",
+    "AGENTS.md": "dec48765891ca6931ddfd1c168ac35ee8734c0383913f30093b4e4e626f46044"
+  },
+  "plan_version": "4.63",
+  "other_reads": [
+    "STATE/HANDOFF latest two checkpoints untruncated",
+    "D127 entire tail",
+    "protocols/M1_QUERY_RISK_AFFINE_REAL_v001.md full",
+    "src/m1_query_risk_affine_data.py full",
+    "src/run_m1_query_risk_affine_real.py full",
+    "guard repairv002 fullMD/alloperativeJSON; duplicate exactdirective already read"
+  ],
+  "truncated_aggregate_recovered": true,
+  "pending": "Final independent source pair fullread/adoption then one prospective card/privatefreeze/one real invocation; no numeric real reads yet",
+  "numeric_operations": 0,
+  "active_agent": "theory reviewer freeze pair; saved auditor text-only prep",
+  "closed_sessions_never_poll": [
+    47558,
+    62273,
+    85019,
+    59348,
+    81412
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "virtualst.context_recovery.v1",
+  "recorded_utc": "2026-10-01T07:52:50.241406+00:00",
+  "owner": "01a0f525-5355-7d61-a950-b38cc6fddf7f",
+  "full_read": [
+    "USER_RESEARCH_PROMPT.md",
+    "PLAN.md"
+  ],
+  "plan_version": "4.59",
+  "git_head": "9c235b5970ceb0e2542737c729f96674839e7e39",
+  "hashes": {
+    "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "PLAN.md": "a6d2742da17825e002195bccd755635b6001fb0d8c4d1bf4c26551faf9d2d964",
+    "STATE.md": "4597ed7936b20e6f95c028b5903524396bd4a9e21d53a641c01c2f2917130c82",
+    "HANDOFF_N3.md": "70fbec6eaf2ecfa7e6cfa14951ad44c2cf83bccb345bfecbebfa2b2e91b703ed",
+    "DECISIONS.md": "dfde4e04776920f8a8e7bb6a3b6da7fcb6a35578637f4fec15d5c40e7e000978",
+    "src/m1_bounded_partition_learner.py": "6ba38813a413536c064056bbb33dc5a4bc08fb33834b812e984f73d6bcbd6dfa",
+    "tests/test_m1_bounded_partition_learner.py": "dd86aab6c2cd9b941bc37d736344040a0fab10a51346815ae7a0ebe4ae459366",
+    "src/m1_bounded_partition_data.py": "723d07178b8098d3dd540491f087d8d14b5d4de3002d5653255cac7096353512",
+    "src/run_m1_bounded_partition_real.py": "9794cb18d86bf506abab2761cf61cca1d47c7517118c853a46253e11ae3685f0",
+    "tests/test_m1_bounded_partition_runner.py": "087ac55004a8af1fe119052a55b3d2a6c5eb0f23e1897003f83d755dfb417ae2",
+    "protocols/M1_BOUNDED_PARTITION_REAL_v001.md": "953825dea143149f07706ed0a14ee362bf91667c625e56a304dfd70390cc7f29",
+    "workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_FIELD_DESIGN_v001.md": "85e32bb99c6e9e239b1c916f12b8749a637239f7375f178af07af5d525cf5895",
+    "workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_FIELD_DESIGN_v001.json": "b06e92bdc072fa16d07fdf297f0b4addce24ea8e9f755b4103f145c81d83208f",
+    "workstreams/method_innovation/reconstruction_20261001/BND_LINK_FIELD_DESIGN_v001.md": "2894adf204cf15cff96abb6dfbc719fef7c8bc9ce0d856371a1fa1f0b50695a4",
+    "workstreams/method_innovation/reconstruction_20261001/BND_LINK_FIELD_DESIGN_v001.json": "9504fedbe586a355cb2e5e16827f2d2e780822f7f50c4d6585a652fdf119a9ce",
+    "workstreams/method_innovation/reconstruction_20261001/BOUNDED_FIELD_COMPARISON_CRITIC_v001.md": "dd889d3a6b7aefc0870dce8ef02d0aacca77494ad67b504cb3a79b1131be888e",
+    "workstreams/method_innovation/reconstruction_20261001/BOUNDED_FIELD_COMPARISON_CRITIC_v001.json": "91c673181e6499a8bfe51c64ce7b17fc15d4a912bb61ee7a7fbb32dab06c2469",
+    "workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_ADOPTION_v001.json": "5670218a4d033863081f1a73283a3cd3b92315177fb29142bdb6570c8fa9f856",
+    "workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_IMPLEMENTATION_v001.md": "4b1067db65f4e7cd294944afd2461982dadc1f52afdd291d6a5e5894dc5dae0c",
+    "workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_IMPLEMENTATION_v001.json": "eaeb11c546821d2d60878fd5c1223f0caa86b7ae9bc48a7d43072d1b2992f63c",
+    "workstreams/method_innovation/reconstruction_20261001/BND_ROOT_CONSTRUCTION_v002.json": "9b928dd11fdc5fa287cb2a11063e7dd0e0812adcb844c5282ed5d1388992287d",
+    "workstreams/method_innovation/reconstruction_20261001/BND_FINAL_RESOURCE_BUDGET_v001.json": "5d1ecadc006b6d73a3f3048c3454e29444b7bd5ba07cd6527cfd8336ed839fa1",
+    "workstreams/method_innovation/reconstruction_20261001/BND_RESOURCE_FIXTURE_v001.json": "51697a01ce7077086a13ddd00ac1bf0f63dd63fc7bff052eb818dac710eafb8b",
+    "workstreams/method_innovation/reconstruction_20261001/BND_CACHED_METADATA_ENTRY_v001.json": "580eff172895c611696a186e1de7f216104f55e73b6451a7d7fa1f08a4bc265d",
+    "workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_CODE_REVIEW_v001.md": "63e83238444cef4598136519b3f7faf0308f508f2cd6fb31a42deb70764fa3f2",
+    "workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_CODE_REVIEW_v001.json": "063795573cc06b43efd0ab3f9237f398112a5c95b8e4e1649805f37948ddebb0"
+  },
+  "reconciliation": "After compaction entire mandate/current PLAN4.59 separately read untruncated; latest D123, STATE/HANDOFF checkpoint and actual Git reconciled. Final review MD previously fully read and operative JSON fully read now, all evidence/source hashes verified. Source correctness accepted,43 registered correctness invocations/128 and14 separate resource fits; repair1/2. No new real card/input/fit/invocation yet. Root sole core/card/Git; all source authors stopped. New saved-output audit agent text-only preparation, no numerical access until actual completion release. Next final adoption/card/scope/private sync then at most one new real invocation; old negative/cards unchanged."
+}

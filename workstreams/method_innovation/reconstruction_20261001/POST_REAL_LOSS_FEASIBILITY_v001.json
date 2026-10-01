@@ -1,0 +1,192 @@
+{
+  "schema": "virtualst.post_real_loss_mathematical_feasibility.v1",
+  "recorded_date": "2026-10-01",
+  "reviewer": "/root/bounded_loss_feasibility",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "status": "FROZEN_MATHEMATICAL_REVIEW_ONLY",
+  "binary_recommendation": "YES",
+  "recommendation_object": "Fixed-design unscaled native fraction cross-entropy with sigmoid is feasible as an established mean GLM/control and eliminates this estimator's post-hoc native-field clipping mismatch. No learner is proposed or selected; empirical report benefit remains unknown.",
+  "identity": {
+    "inherited_requested_model": "gpt-6.1-sol",
+    "inherited_requested_reasoning": "ultra",
+    "fallback": false,
+    "separate_runtime_identity": "unavailable"
+  },
+  "ownership": {
+    "root_core_card_Git_owner": "01a0f525-5355-7d61-a950-b38cc6fddf7f",
+    "owned_only_new_files": [
+      "workstreams/method_innovation/reconstruction_20261001/POST_REAL_LOSS_FEASIBILITY_v001.md",
+      "workstreams/method_innovation/reconstruction_20261001/POST_REAL_LOSS_FEASIBILITY_v001.json"
+    ],
+    "source_core_card_Git_or_existing_file_changes": 0,
+    "AI_CS_proposals_read": false,
+    "POST_SOFT_ROOT_INTEGRATION_read": false,
+    "user_owned_chat_messages": 0
+  },
+  "recovery": {
+    "USER_RESEARCH_PROMPT_entire_untruncated_read": true,
+    "PLAN_4_56_entire_untruncated_read": true,
+    "PLAN_4_57_entire_untruncated_read_after_root_update": true,
+    "STATE_top_reconciled": "D121 supersedes preserved D120 and historical D119 RUNNING checkpoint; completed closed real invocation is authoritative",
+    "decisions_read": ["D034", "D120", "D121"],
+    "live_branch": "main",
+    "live_HEAD_during_review": "630a9bd8bfdff7163a49160f6b14144be0a93e97",
+    "live_dirty_state": "Root-owned existing integration was first unstaged and subsequently staged; preserved without modifying or staging",
+    "new_round_budget": "One independent <=1000-word mathematical review, <=2 subsequent equation/closure records, one comparison critique and <=1 selected learner; no scientific invocation/code package released",
+    "pins_sha256": {
+      "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "PLAN.md_at_4_57": "bda133be6691d6dc336bc1987fdc33b152c9adcf27bf13b63501c708aca06706",
+      "STATE.md_at_D121": "f889b34d08fdc0694f7fd6e95f7a6559fd7482c7499bb51ba54f2012a0cee126",
+      "DECISIONS.md_at_D121": "243a72ec2241db7be64124152448794efb198b36688a2cc2cc3f93d0ac2470a1"
+    }
+  },
+  "evidence_read_depth": [
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/ROOT_SOFT_RESULT_DIAGNOSTICS_v001.md",
+      "depth": "entire text",
+      "sha256": "06fa476a097b364fa0aa109e761504ec62b3600a5c3f717c79dc4043780e97b3"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/ROOT_SOFT_RESULT_DIAGNOSTICS_v001.json",
+      "depth": "entire JSON text, all eight saved diagnostic records; no NPZ opened",
+      "sha256": "9888e17394c16ca83728191b98054df652238c929341acca432b8480ac60f0dd"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_REAL_AUDIT_v001.md",
+      "depth": "entire text; audit findings read as audit evidence, not independently recomputed here",
+      "sha256": "591dd10928b5255a98b21e36402ff80c1d45d2c2c6f112561527001c6a912574"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_REAL_AUDIT_v001.json",
+      "depth": "Audit JSON deserialized for top-level key inventory and selected schema/status/issues/scope/identity/recovery/arithmetic recipe/config matrix/saved forwards/evidence limits/interpretation/terminal fields; artifact inventory and arithmetic-array contents not inspected; no raw scientific files parsed",
+      "sha256": "38521263a3b6d7b25aea1d9f032fcecd48070e4ee3dd54ea585c699e2f10fa43"
+    },
+    {
+      "path": "outputs/SOFT_REFERENCE_REAL_RESULT_v001.md",
+      "depth": "entire text",
+      "sha256": "318ea9d0d5e96495ac856495897e73bd978f51e63d9cc25c302b053ea91b14e6"
+    },
+    {
+      "path": "literature/innovation_20261001/root_post_real_loss_read_v001.md",
+      "depth": "entire targeted reading record",
+      "sha256": "58bd7b3d6922ceff36e1ab3833ea1452d7efccc44fd4d6f29f9d5697930a5634"
+    },
+    {
+      "path": "src/m1_soft_reference_learner.py",
+      "depth": "read-only source excerpts lines350-426,426-595,604-646; regression_system379-397/solve_ridge399-412 and deployed preclip/clip639-644 checked; no import or execution",
+      "sha256": "ff60c969b81085ace314f91aa60217f73e517377ce4d9372495ed2c76c05a549"
+    }
+  ],
+  "primary_reading": [
+    {
+      "citation": "Koh, Kim and Boyd (2007), An Interior-Point Method for Large-Scale l1-Regularized Logistic Regression, JMLR8:1519-1555",
+      "url": "https://web.stanford.edu/~boyd/papers/pdf/l1_logistic_reg.pdf",
+      "access": "Official author PDF opened by lawful web tool; no download saved",
+      "selected_depth": "Sections1.1-1.2, PDF pages1-3/web lines26-190; Section2.1, PDF pages7-8/web lines360-539; opening2.2 through web line624 was additionally visible",
+      "full_paper_read": false,
+      "source_role": "Established binary logistic convexity, regularization and intercept score conditions; no transfer of binary independent-sample law, l1 dual, algorithm performance or calibration to spatial fractions"
+    },
+    {
+      "citation": "Gneiting and Raftery (2007), Strictly Proper Scoring Rules, Prediction, and Estimation, JASA102:359-378, DOI10.1198/016214506000001437",
+      "url": "https://sites.stat.washington.edu/people/raftery/Research/PDF/Gneiting2007jasa.pdf",
+      "access": "Official author PDF opened by lawful web tool; no download saved",
+      "selected_depth": "Section3.1, Theorem2 and Examples1-3, PDF pages4-5/web lines308-430; initial title/abstract definition lines0-6 also seen",
+      "full_paper_read": false,
+      "source_role": "Categorical logarithmic and quadratic proper scores are familiar; this is not a theorem for the fraction sampling law, finite patient transfer, calibration or biological validity"
+    }
+  ],
+  "authored_derivations": {
+    "conditioning": "X is identical full legal patient information for the conditional-mean statement; conditioning on an insufficient local feature map weakens the target accordingly",
+    "fixed_model_object_reviewed": "eta_pi=o_pi+phi_pi' theta, f_pi=sigmoid(eta_pi); phi,offsets and weights fixed with respect to theta",
+    "mean_loss": "ell(y,eta)=softplus(eta)-y eta, y=C/L in[0,1] without report scaling",
+    "gradient": "dell/deta=f-y",
+    "curvature": "d2ell/deta2=f(1-f)>=0",
+    "convexity": "For nonnegative weights and convex penalty, sum is convex; where penalty is twice differentiable, Hessian sum w f(1-f) phi phi' +lambda H_penalty is PSD; does not cover jointly learned design/coupling or arbitrary report terms",
+    "mean_target": "E[ell(Y,eta)|X]=softplus(eta)-E[Y|X]eta, with unique interior optimum f=E[Y|X]; endpoints0/1 reached only as limiting logits",
+    "informative_weight_target": "E[wY|X]/E[w|X] if w depends on Y or informative depth rather than being fixed given X",
+    "bounded_inference": "Finite sigmoid logits return f in(0,1), with no post-fit projection; machine arithmetic/stability still requires behavior verification",
+    "common_field": "One query-independent f_p is used for every unchanged native operator a_p; no query-specific field refitting or target RNA inference",
+    "unchanged_report": "beta_p=5000 a_p' f_p",
+    "signed_report_range": "5000 sum_i:min(a_i,0) <= beta_p <=5000 sum_i:max(a_i,0)",
+    "oracle_linear_mean": "E[5000 a'Y|X]=5000 a'E[Y|X] for fixed legal a(X); unrestricted conditional mean is also the squared-report Bayes mean",
+    "conditional_report_risk": "5000^2[(a'(f-mu))^2+a'Cov(Y|X)a]; no finite-family or empirical superiority follows from population mean elicitation",
+    "projection_native_error": "For y in[0,1], (clip(q,0,1)-y)^2 <=(q-y)^2 pointwise; signed report error need not decrease because aggregation combines errors",
+    "sigmoid_report_square_nonconvexity": "One-site y=0, q(theta)=sigmoid(theta)^2 has q''=2f^2(1-f)(2-3f), negative at f>2/3; scaling by5000^2 does not change its sign",
+    "intercept_effect_on_report": "d(a'f)/db=a'[f*(1-f)], generally nonzero even if a'1=0"
+  },
+  "frozen_old_objective_check": {
+    "fixed_design_mean_field_before_clip": "q_pi=t_pi+sigma psi_pi' theta",
+    "native_residual": "r_pi=(q_pi-y_pi)/sigma",
+    "objective": "(1/P)sum_p(1/n_p)sum_valid r_pi^2 +(1/M)sum_available_p(a_p'r_p)^2/(a_p'a_p)+lambda||theta||^2",
+    "deployment": "f_pi=clip(q_pi,0,1)",
+    "native_only_CE_change": "Changes both link and omission/reweighting of the old preclip report term; not an isolated loss intervention",
+    "claim_boundary": "Old square fit plus clip is a valid finite estimator; native projection is beneficial pointwise and report effects can have either sign"
+  },
+  "analytic_adverse_witness": {
+    "kind": "Author-derived deterministic algebra only, not a simulation or scientific experiment",
+    "native_features": [0,1,3],
+    "native_fraction_targets": [0.1,0.2,0.4],
+    "measured_depth": [0,1,2],
+    "centered_slope_operator": [-0.5,0,0.5],
+    "comparison_condition": "Both two-parameter/native-only/unpenalized; not claimed to reproduce frozen nonzero ridge/report augmentation",
+    "affine_square_solution": "f=.1+.1x equals y; clipping inactive; beta=750 with zero squared report error",
+    "fractional_logistic_optimum": "Exists and is unique because all y strictly interior and intercept/x design full rank; native score equations sum e=0 and sum x e=0",
+    "error_form": "e=(2delta,-3delta,delta)",
+    "nonzero_error_proof": "delta=0 would require exp(logit(.4))=exp(3logit(.2)-2logit(.1)), but2/3 !=81/64",
+    "report_error": "beta_logistic=750-2500delta; squared error=(2500delta)^2>0",
+    "purpose": "Refutes universal report superiority from native properness even at equal information and equal parameter count; different link classes remain explicitly disclosed",
+    "numerical_delta_solve_or_simulation": false
+  },
+  "same_information_simple_control": {
+    "exact_object": "Ordinary fractional-logistic regression on identical fixed design/offsets, legal context and donor summaries, native labels, patient/native weights, convex penalty and intercept convention",
+    "identity_boundary": "A fixed linear sigmoid head with identical objective, preprocessing and data is this GLM; a renamed implementation is not a new estimator family",
+    "fairness": "Identical fit-only representation/scaling/reference boundary, excluded recipient patients, known/unverifiable pretraining status, tuning and computation rights; retain all frozen strong rivals",
+    "role_checks": [
+      "Complete section-specific catalog denominator and marker-pair numerator, valid native fitting rows, y range and eligible L",
+      "Unchanged measured S, depth-derived a, all six valid patients and C1/H1 unavailability",
+      "Fit-only preprocessing/representation/bank; exclude deployment recipients from fitting and reference lineage",
+      "Deployment sees H&E/declared metadata and fitting-only state, no held-out RNA",
+      "Native field reused across reports; fixed report scale5000, no outcome-dependent support/threshold/patient deletion"
+    ],
+    "review_used_prior_audit_instead_of_new_count_checks": true
+  },
+  "caveats": [
+    "CE operates on raw y=C/L; substituting5000y leaves the bounded-response conditional-mean domain and can make the objective unbounded below",
+    "Old sigma-standardized square/report-normalized ridge values .01/1 cannot silently transfer into CE curvature or penalty units",
+    "Rare fractions have small curvature, weak information in flat directions, strong relative shrinkage and saturation risk",
+    "An unpenalized intercept can diverge for all-zero/all-one responses; finite optimum/uniqueness requires explicit conditions or declared regularization convention",
+    "Unpenalized intercept moment matching concerns weighted fitting mean only; penalization and misspecification alter it, and nonlinear intercept changes can alter signed gradients",
+    "Depth weighting, class balancing, label smoothing or clipping alters weights/targets and must be declared; no actual Binomial count likelihood is inferred from fractional CE",
+    "Native-risk and report-risk changes remain confounded with link and penalty scaling; report squared loss through sigmoid is generally nonlinear and nonconvex",
+    "CE conditional-mean elicitation does not identify biological state, a field law, capture calibration, report uncertainty, finite patient transfer or E1 causal mechanism",
+    "Six adaptive data-valid patients and all signed effects remain; C1/H1 unavailable retained, E-H now seen, ncal0/no untouched confirmation/no physical assay savings"
+  ],
+  "real_negative_preserved": {
+    "candidate_MSE_from_audited_record": 0.30954233682877674,
+    "ROW_MSE_from_audited_record": 0.230062252933,
+    "candidate_minus_ROW_E1_from_audited_record": 0.5433797785209469,
+    "available_patients": ["A1","B1","D1","E1","F1","G2"],
+    "unavailable_patients": ["C1","H1"],
+    "E1_causal_mechanism_identified": false,
+    "clipping_E1_saved_effect": "Reduces the saved positive distortion, while overall mechanism remains confounded by selected configuration/training differences",
+    "old_card_retry": false
+  },
+  "zero_scientific_compute": {
+    "model_or_PCA_fits": 0,
+    "numerical_learner_imports": 0,
+    "transport_or_optimizer_calls": 0,
+    "runner_invocations": 0,
+    "count_or_embedding_or_NPZ_parses": 0,
+    "simulation_or_bootstrap_calls": 0,
+    "scientific_experiments_extended": 0,
+    "new_learner_proposals": 0,
+    "metadata_only_operations": "Read text/selected audit JSON, hash files, inspect Git, write/validate only this pair"
+  },
+  "terminal": {
+    "one_review_only": true,
+    "no_implementation_or_scientific_release": true,
+    "no_dataset_endpoint_capacity_menu_rescue": true,
+    "originals_and_negative_evidence_preserved": true,
+    "freeze_and_stop_writing_after_pair_hashes": true
+  }
+}

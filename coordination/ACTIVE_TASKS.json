@@ -1,7 +1,7 @@
 {
   "schema": "virtualst.active_tasks.v1",
-  "updated_date": "2026-10-01 Asia/Shanghai",
-  "note": "First12-record round closed after accepted real negative/audit/two feedback closures. NEW bounded-loss feasibility review only, no scientific process or code. Rootsolecore/Git.",
+  "updated_date": "2026-10-01",
+  "note": "D124 accepted BND finalsource/resources; newcard frozen, root sole invocation pending verified private source sync. Authors stopped, saved auditor text-only readiness. No new real outcome.",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
   "hub": {
     "id": "01a0f525-5355-7d61-a950-b38cc6fddf7f",
@@ -21,7 +21,7 @@
   "active": [
     {
       "thread_id": "01a0f52c-1654-7880-b8bd-2b45824d77e0",
-      "title": "VirtualST \u5e76\u884c\u91cd\u6784\uff1aAI \u521b\u65b0 Prompt \u4e0e\u53d1\u73b0\u5faa\u73af",
+      "title": "VirtualST 并行重构：AI 创新 Prompt 与发现循环",
       "model": "gpt-6.1-sol",
       "effort": "ultra",
       "status": "COMPLETE_FROZEN_REASONED_CLOSURE_NO_IMPLEMENTATION",
@@ -51,7 +51,7 @@
     },
     {
       "thread_id": "01a0f52d-26f0-7f52-af1a-cae17eef822b",
-      "title": "VirtualST \u5e76\u884c\u91cd\u6784\uff1a\u8ba1\u7b97\u673a\u7406\u8bba\u4e0e\u65b9\u6cd5\u65b9\u6848",
+      "title": "VirtualST 并行重构：计算机理论与方法方案",
       "model": "gpt-6.1-sol",
       "effort": "ultra",
       "status": "COMPLETE_FROZEN_REASONED_CLOSURE_NO_IMPLEMENTATION",
@@ -121,10 +121,10 @@
       "agent": "/root/theory_readonly",
       "model": "gpt-6.1-sol",
       "effort": "ultra",
-      "status": "COMPLETE_FROZEN_AUDIT_ACCEPTED_STOP_ABSORBED_ADAPTIVE",
+      "status": "READY_SAVED_AUDIT_TEXT_ONLY_WAIT_ACTUAL_COMPLETION",
       "scope": [
-        "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_REAL_AUDIT_v001.md",
-        "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_REAL_AUDIT_v001.json"
+        "workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_REAL_AUDIT_v001.md",
+        "workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_REAL_AUDIT_v001.json"
       ],
       "historical_scopes": [
         {
@@ -162,8 +162,23 @@
             "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_CODE_REVIEW_v001.json"
           ],
           "status": "COMPLETE_FROZEN"
+        },
+        {
+          "scope": [
+            "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_REAL_AUDIT_v001.md",
+            "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_REAL_AUDIT_v001.json"
+          ],
+          "status": "COMPLETE_FROZEN_PRIOR_SCOPE"
+        },
+        {
+          "scope": [
+            "workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_CODE_REVIEW_v001.md",
+            "workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_CODE_REVIEW_v001.json"
+          ],
+          "status": "COMPLETE_FROZEN_FINAL_SOURCE_ACCEPTED"
         }
-      ]
+      ],
+      "budget": "0fit/PCA/solver/optimizer/tests/replay; saved-only after actual exit release"
     },
     {
       "agent": "/root/virtualst_readonly",
@@ -205,11 +220,55 @@
       "agent": "/root/bounded_loss_feasibility",
       "model": "gpt-6.1-sol",
       "effort": "ultra",
-      "status": "ACTIVE_READONLY_MATHEMATICAL_FEASIBILITY_ZERO_SCIENCE",
+      "status": "COMPLETE_FROZEN_COMPARISON_ROOT_ADOPTED_BND_PARTITION",
       "scope": [
-        "workstreams/method_innovation/reconstruction_20261001/POST_REAL_LOSS_FEASIBILITY_v001.md",
-        "workstreams/method_innovation/reconstruction_20261001/POST_REAL_LOSS_FEASIBILITY_v001.json"
-      ]
+        "workstreams/method_innovation/reconstruction_20261001/BOUNDED_FIELD_COMPARISON_CRITIC_v001.md",
+        "workstreams/method_innovation/reconstruction_20261001/BOUNDED_FIELD_COMPARISON_CRITIC_v001.json"
+      ],
+      "historical_scopes": [
+        {
+          "status": "COMPLETE_FROZEN_FEASIBLE_KNOWN_CONTROL_NO_EFFICACY",
+          "scope": [
+            "workstreams/method_innovation/reconstruction_20261001/POST_REAL_LOSS_FEASIBILITY_v001.md",
+            "workstreams/method_innovation/reconstruction_20261001/POST_REAL_LOSS_FEASIBILITY_v001.json"
+          ]
+        }
+      ],
+      "proposal_access": "Wait explicit root BOTH_FROZEN release; no reads before that boundary"
+    },
+    {
+      "agent": "/root/bounded_partition_constructor",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "status": "COMPLETE_FROZEN_NEW_BND_IMPLEMENTATION_AUTHOR0REPAIRS",
+      "scope": [
+        "src/m1_bounded_partition_learner.py",
+        "tests/test_m1_bounded_partition_learner.py",
+        "workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_IMPLEMENTATION_v001.md",
+        "workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_IMPLEMENTATION_v001.json"
+      ],
+      "dispatch_basis": "spawn_agent accepted explicit gpt-6.1-sol/ultra with fork_turns none; runtime identity unavailable",
+      "historical_scopes": [
+        {
+          "scope": [
+            "workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_FIELD_DESIGN_v001.md",
+            "workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_FIELD_DESIGN_v001.json"
+          ],
+          "status": "COMPLETE_FROZEN_SELECTED_KNOWN_TREATMENT"
+        }
+      ],
+      "budget": "D123 adoption:author<=72toyfits,totalpackage2repairs;root14fitresourcefixturelater;real0"
+    },
+    {
+      "agent": "/root/bounded_link_constructor",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "status": "COMPLETE_FROZEN_DISTINCT_LEARNER_CLOSED_KNOWN_CONTROL",
+      "scope": [
+        "workstreams/method_innovation/reconstruction_20261001/BND_LINK_FIELD_DESIGN_v001.md",
+        "workstreams/method_innovation/reconstruction_20261001/BND_LINK_FIELD_DESIGN_v001.json"
+      ],
+      "dispatch_basis": "spawn_agent accepted explicit gpt-6.1-sol/ultra with fork_turns none; runtime identity unavailable"
     }
   ],
   "frozen": [

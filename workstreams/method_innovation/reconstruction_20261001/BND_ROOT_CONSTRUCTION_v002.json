@@ -1,0 +1,38 @@
+{
+  "schema": "virtualst.bounded_root_construction.v2",
+  "status": "ROOT_SOURCE_FROZEN_PENDING_INDEPENDENT_REVIEW_RESOURCE_CARD",
+  "recorded_utc": "2026-10-01T07:18:07.614164+00:00",
+  "owner": "01a0f525-5355-7d61-a950-b38cc6fddf7f",
+  "source_locks": {
+    "src/m1_bounded_partition_data.py": "723d07178b8098d3dd540491f087d8d14b5d4de3002d5653255cac7096353512",
+    "src/run_m1_bounded_partition_real.py": "9794cb18d86bf506abab2761cf61cca1d47c7517118c853a46253e11ae3685f0",
+    "tests/test_m1_bounded_partition_runner.py": "087ac55004a8af1fe119052a55b3d2a6c5eb0f23e1897003f83d755dfb417ae2",
+    "protocols/M1_BOUNDED_PARTITION_REAL_v001.md": "953825dea143149f07706ed0a14ee362bf91667c625e56a304dfd70390cc7f29"
+  },
+  "prior": "BND_ROOT_CONSTRUCTION_v001.json",
+  "initial_sources_archived": [
+    "archive/20261001_method_reconstruction/run_m1_bounded_partition_real_before_repair1.py",
+    "archive/20261001_method_reconstruction/m1_bounded_partition_data_before_repair1.py"
+  ],
+  "repair1": {
+    "shared_package_repairs_consumed": 1,
+    "remaining": 1,
+    "problem": "Failedpreparation returned partial costs were only in exceptiondiagnostics, not aggregated; prepjournal lacked laterpartition/cache counters; cache lacked terminalfailure precedence/fullsignatures.",
+    "change": "FAILEDprep storesandchargesreturnedexceptioncosts, liveprep updatespersistafterfits;fullold model signature/menu/F/recipient validation and failurepriority; new truncated-keycollision fails."
+  },
+  "verification": {
+    "initial_root_checks": 8,
+    "before_repair_root_checks": 9,
+    "after_repair_root_checks": 11,
+    "actual_numeric_model_fits": 0,
+    "actual_RNA_embedding_NPZ_input_reads": 0,
+    "mocked_fit_calls_across_three_suites": 6,
+    "root128budget_conservative_charge": 6,
+    "actual_scientific_fits": 0,
+    "remaining_root_toy_fit_allowance": 22,
+    "not_scientific_efficacy": true
+  },
+  "protocol_clarification": "DIRECT22 original operativeJSON SD<1e-12 uses1; rootdraftfloorwording clarified, no learner/objective change.",
+  "source_review": "Await new independent reviewer, no blind/external claim",
+  "resource_fixture": "One14fittoy script ready not run; no scientific card or finalcaps."
+}

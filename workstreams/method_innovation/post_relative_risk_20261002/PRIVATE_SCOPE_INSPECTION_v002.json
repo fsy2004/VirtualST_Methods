@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-10-01T22:19:47.620484+00:00",
+  "status": "FINAL_STAGED_EXACT_SOURCE_SCOPE_AND_DIFF_CHECK_ACCEPTED",
+  "parent": "f1a251c87163ecbad9031326fb31c54c1a93a524",
+  "scope_inventory": "workstreams/method_innovation/post_relative_risk_20261002/PRIVATE_SCOPE_INSPECTION_v001.json",
+  "inventory_sha256": "af7af0794510bf09ef62e3832a827f101c2f5e9fb0f81eb33e4d175ac248dd25",
+  "staged_files_before_this_receipt": 288,
+  "native_bytes_before_this_receipt": 2743336,
+  "exact_disk_native_source_byte_matches": 287,
+  "attribute_normalized_text_matches": 1,
+  "secret_pattern_hits": 0,
+  "raw_array_PDF_weights_cache_sourcecard_mutations": 0,
+  "final_diff_check_exit": 0,
+  "immutable_original_EOF_handling": "Specific .gitattributes rules preserve exact C original bytes while allowing their frozen terminal blank lines. All other whitespace checks remain; no original rewrite. Added exact byte preservation for new original/primary-read MDs.",
+  "metadata_preparation_attempts": [
+    {
+      "attempt": 1,
+      "result": "No write/numeric action: command-local whitespace option did not override per-path attributes."
+    },
+    {
+      "attempt": 2,
+      "result": "No write/numeric action: assumed all native text LF; core -text attributes preserve bytes."
+    },
+    {
+      "attempt": 3,
+      "result": "No write/numeric action: new primary MD lacked -text; its CRLF converted to LF. Added scoped byte-preservation rules and renormalized only these newly staged files."
+    }
+  ],
+  "line_ending_correction": "v001 general core.autocrlf normalization phrase was overbroad; final .gitattributes and exact staged blob/disk checks govern. Only .gitattributes compared with normalized newline.",
+  "git_unstaged_untracked_before_receipt": 0,
+  "remote_preflight": "Actual private fsy2004/VirtualST_Methods/main f1a251c87163ecbad9031326fb31c54c1a93a524/tree2212bda4922b8f4b865e64437fa97cdcea27495d; helper immediately rechecks exact parent/private.",
+  "transport": "Exact native GitData API,forcefalse; no HTTPS push attempt",
+  "critic": "Independent text-only critic holding file writes briefly to avoid sync race; no numeric release."
+}

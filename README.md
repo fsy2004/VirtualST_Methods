@@ -2,7 +2,7 @@
 
 Research toward a clear histology-to-native-spatial-expression increment with meaningful explainable utility. D028 N3 remains selected for deeper research; Nature Methods is a design standard, not an achieved outcome. Sole repository C:/Users/fsy/Desktop/VirtualST_Methods, active root01a0f8b4-ad43-7ec2-b3fc-a6fc11a64087 after actual transferv005. All current agents gpt-6.1-sol/ultra only; runtime identity unavailable.
 
-Current D135 / PLAN4.71: relative-risk V1 stopped with computational uncertainty after10 attempted fits and zero outer selections; no held-patient efficacy was computed. Its saved audit is accepted with coverage limits. The final shared repair2/2 uses one native-feasibility radial restoration plus unchanged fresh certification. Versioned source/caps review accepts70 checks with cumulative63/64 correctness callbacks; no extra resource fixture. Separate V2card is frozen (143locks/34caps); independent metadata review and exact private source/card freeze precede its one invocation with173fit maximum and no retry. Utility remains unknown.
+Current D136 / PLAN4.72: relative-risk V2 completes93 accepted fits and lowers mean report MSE40.96% versus auditedROW, but only2/6 patients improve, so its fixed gate fails. The tested menu/unused80 slots are closed and three fresh controls remain unknown. Independent saved audit accepts8 selected field reconstructions and8 fixed certificates with explicit coverage limits. Two new disjoint equation-or-closure originals examine changed learned field/local operator organization; no new learner or numeric budget is selected. Final method advantage remains unresolved.
 
 ## Active entry points
 

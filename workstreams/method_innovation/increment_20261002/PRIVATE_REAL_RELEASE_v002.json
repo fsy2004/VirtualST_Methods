@@ -1,0 +1,43 @@
+{
+  "release_preflight_attempts": [
+    {
+      "attempt": 1,
+      "exit_code": 1,
+      "error": "ModuleNotFoundError: src; helper path before source import",
+      "scientific_array_reads": 0,
+      "fits": 0,
+      "fix": "Working helper sys.path includes repository root; no scientific source/card edit or invocation"
+    },
+    {
+      "attempt": 2,
+      "status": "PASSED"
+    }
+  ],
+  "schema": 1,
+  "recorded_utc": "2026-10-01T21:31:37.302154+00:00",
+  "status": "PRIVATE_EXACT_SOURCE_CARD_ENTRY_VERIFIED_ONE_V2_INVOCATION_RELEASED",
+  "source_commit": "f1a251c87163ecbad9031326fb31c54c1a93a524",
+  "source_tree": "2212bda4922b8f4b865e64437fa97cdcea27495d",
+  "card_sha256": "0ba54e4c168a68a6b33122d3c4a90d25c4fdc4fa83ca71c68f8170bb82e899bc",
+  "card_locks_verified": 143,
+  "native_text_correspondence_verified": [
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/card_v001.json",
+    "src/m1_relative_risk_learner_v2.py",
+    "src/run_m1_relative_risk_real_v2.py",
+    "src/m1_relative_risk_data.py",
+    "workstreams/method_innovation/increment_20261002/REPAIR2_SOURCE_REVIEW_v001.json",
+    "workstreams/method_innovation/increment_20261002/REPAIR2_CARD_METADATA_REVIEW_v001.json"
+  ],
+  "source_review_sha256": "8fb1adb71fef62e25b78bbd6e4a316a789a598e0021c743a5c467df10e8f4da8",
+  "card_metadata_review_sha256": "bcd06127cca9eb883ee428b8f7b2d6b3663808b7773b99f7e2a9333cc5987abb",
+  "scientific_array_reads": 0,
+  "scientific_fits": 0,
+  "one_process_one_thread": true,
+  "no_retry": true,
+  "shared_repairs": "2/2 final no thirdrepair",
+  "separate_new_fit_max": 173,
+  "V1_actualfits": 10,
+  "V1_unused163": "CLOSED",
+  "next": "Root one python -m src.run_m1_relative_risk_real_v2 invocation then separate saved-only independent audit",
+  "disk_Git_note": "All143 disk locks exact; normalized native source/card/review text correspondence and actual remote commit/tree verified. Raw disk hashes differ from Git LF-normalized blob identities where applicable."
+}

@@ -1,0 +1,104 @@
+{
+  "gate": {
+    "decision": "STOP_NECESSARY_GATE_FUTILITY_ADAPTIVE",
+    "passed": false,
+    "patients": [
+      "A1",
+      "B1",
+      "D1",
+      "E1",
+      "F1",
+      "G2"
+    ],
+    "comparisons": {
+      "AUDITED_TUNED_ROW": {
+        "candidate_mse": 0.13582492695503426,
+        "rival_mse": 0.23006225293258906,
+        "candidate_minus_rival_patient_losses": [
+          0.02118573548070275,
+          -0.5840582410702344,
+          0.1221097865560791,
+          -0.1968403814001904,
+          0.0022090107749282856,
+          0.06997013379338624
+        ],
+        "mean_difference": -0.0942373259775548,
+        "relative_mse_gain": 0.40961663539462706,
+        "strict_wins": 2,
+        "required_wins": 4,
+        "passed": false
+      }
+    },
+    "inference": "Pragmatic finite adaptive development gate; no calibration, confirmation or biological MID."
+  },
+  "full_four_control_comparison": false,
+  "uncomputed_controls": [
+    "MEAN_TRUST_CORRECTION",
+    "CONTINUOUS_SHRUNK_MEAN",
+    "ABSOLUTE_REPORT_DRO"
+  ],
+  "status": "CLOSED",
+  "card_sha256": "0ba54e4c168a68a6b33122d3c4a90d25c4fdc4fa83ca71c68f8170bb82e899bc",
+  "counts": {
+    "PCA_fits": 57,
+    "reference_preparation_attempts": 386,
+    "lloyd_updates": 7720,
+    "image_bank_preparations": 386,
+    "supervised_fits": 57,
+    "coupling_requests": 329,
+    "row_closed_form_calls": 435,
+    "cholesky_calls": 57,
+    "ridge_linear_solves": 57,
+    "deployment_coupling_requests": 106,
+    "model_requests": 106,
+    "baseline_preparation_attempts": 57,
+    "baseline_preparation_calls": 57,
+    "baseline_preparations_returned": 57,
+    "baseline_fit_attempts": 57,
+    "baseline_fit_calls": 57,
+    "baseline_fits_accepted": 57,
+    "baseline_predictions_requested": 114,
+    "baseline_prediction_calls": 106,
+    "baseline_predictions_returned_unique": 106,
+    "baseline_prediction_cache_hits": 8,
+    "baseline_training_recipient_packets": 329,
+    "baseline_ROW_coupling_requests": 435,
+    "preparation_counters": {
+      "PCA_fits": 57,
+      "reference_preparation_attempts": 386,
+      "lloyd_updates": 7720,
+      "image_bank_preparations": 386,
+      "supervised_fits": 57,
+      "coupling_requests": 329,
+      "row_closed_form_calls": 329,
+      "cholesky_calls": 57,
+      "ridge_linear_solves": 57
+    },
+    "prediction_counters": {
+      "deployment_coupling_requests": 106,
+      "row_closed_form_calls": 106
+    },
+    "failed_model_slots": 0,
+    "failed_prediction_slots": 0,
+    "callback_events": 440,
+    "correction_preparations": 15,
+    "correction_fits": 36,
+    "correction_predictions": 40,
+    "outer_selections": 8,
+    "scalar_optimizations": 0,
+    "scalar_evaluations": 0,
+    "scalar_intervals": 0,
+    "correction_fit_calls": 36,
+    "correction_optimizer_iterations": 719,
+    "correction_joint_evaluations": 1349,
+    "correction_fresh_certificates": 36,
+    "correction_native_restoration_checks": 36,
+    "correction_native_restoration_applications": 13,
+    "correction_native_restoration_matvecs": 36,
+    "total_supervised_fit_attempts": 93
+  },
+  "wall_seconds": 132.6869999999908,
+  "cpu_seconds": 34.484375,
+  "peak_memory_bytes": 890699776,
+  "inference": "Repeated adaptive HER2ST development source; no confirmation/calibration/cost/full N3 claim."
+}

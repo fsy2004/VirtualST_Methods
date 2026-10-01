@@ -1,0 +1,4016 @@
+{
+  "preparations": [
+    {
+      "fitting": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "status": "ACCEPTED"
+    },
+    {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "status": "ACCEPTED"
+    },
+    {
+      "fitting": [
+        "A1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "status": "ACCEPTED"
+    },
+    {
+      "fitting": [
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "status": "ACCEPTED"
+    },
+    {
+      "fitting": [
+        "A1",
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "status": "ACCEPTED"
+    },
+    {
+      "fitting": [
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "status": "ACCEPTED"
+    },
+    {
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "status": "ACCEPTED"
+    },
+    {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "status": "ACCEPTED"
+    },
+    {
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "status": "ACCEPTED"
+    },
+    {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "status": "ACCEPTED"
+    },
+    {
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "status": "ACCEPTED"
+    },
+    {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "status": "ACCEPTED"
+    },
+    {
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "status": "ACCEPTED"
+    },
+    {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "status": "ACCEPTED"
+    },
+    {
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "status": "ACCEPTED"
+    }
+  ],
+  "fits": [
+    {
+      "key": "36a544dac3bc20b88b3dc1dd",
+      "fitting": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 0.01,
+      "tau": 0.1,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 15,
+          "joint_evaluations": 24,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 1,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "APPLIED_BEFORE_FRESH_CERTIFICATE",
+          "pre_s": 0.0023176095673048715,
+          "pre_a": 0.0023176094700133676,
+          "pre_q": 9.729150384635288e-11,
+          "theta": 0.9999999580207531,
+          "coefficient_norm_motion": 6.887080426819329e-10,
+          "post_q": -8.673617379884035e-19
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.08397519691901618,
+          "dual_lower_bound": -0.08397519692112913,
+          "dual_unrounded": -0.08397519691901632,
+          "gap": 2.1129487048909823e-12,
+          "gap_tolerance": 2.3974530768769116e-07,
+          "roundoff_allowance": 2.112816186045207e-12,
+          "native_q": -8.673617379884035e-19,
+          "N0": 1.3134778799578952,
+          "native_feasibility_tolerance": 2.3134778799578955e-09,
+          "native_multiplier": 7.6182209813331185e-06,
+          "linear_residual": 3.529748465768675e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 5.023706037521446e-07,
+          "complementarity": -6.607753390748815e-24,
+          "patient_weights": [
+            0.11535432174762345,
+            0.46834294224517214,
+            0.30731583369789045,
+            0.10898690230931397
+          ],
+          "report_losses": [
+            -0.16132313521577468,
+            -0.021203899232290917,
+            -0.06333638094397966,
+            -0.16700120897524434
+          ],
+          "coefficient_norm": 0.016405916383821384
+        }
+      }
+    },
+    {
+      "key": "774866ea5e7ef600015f98c0",
+      "fitting": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 0.01,
+      "tau": 1.0,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 11,
+          "joint_evaluations": 18,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.0023177052394769,
+          "pre_a": 0.0023180965070428456,
+          "pre_q": -3.9126756594572154e-07,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -3.912675659461552e-07
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.10123781519381624,
+          "dual_lower_bound": -0.10123781519890808,
+          "dual_unrounded": -0.10123781519679728,
+          "gap": 5.091843613413971e-12,
+          "gap_tolerance": 2.4147156951517113e-07,
+          "roundoff_allowance": 2.1108025073387364e-12,
+          "native_q": -3.912675659461552e-07,
+          "N0": 1.3134778799578952,
+          "native_feasibility_tolerance": 2.3134778799578955e-09,
+          "native_multiplier": 7.6186926227569765e-06,
+          "linear_residual": 3.737380493639382e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 3.018244982556127e-10,
+          "complementarity": -2.9809473181980516e-12,
+          "patient_weights": [
+            0.2354216799748283,
+            0.2708316812517648,
+            0.25965791256275444,
+            0.23408872621065235
+          ],
+          "report_losses": [
+            -0.1613231356884083,
+            -0.021203899198807066,
+            -0.06333638094019033,
+            -0.16700120939188118
+          ],
+          "coefficient_norm": 0.016406298907465203
+        }
+      }
+    },
+    {
+      "key": "60e95d1f0d8b4484a1dffa3d",
+      "fitting": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 1.0,
+      "tau": 0.1,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 12,
+          "joint_evaluations": 14,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 1,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "APPLIED_BEFORE_FRESH_CERTIFICATE",
+          "pre_s": 0.0022945636627387327,
+          "pre_a": 0.002294490417159156,
+          "pre_q": 7.324557957681319e-08,
+          "theta": 0.9999680786457283,
+          "coefficient_norm_motion": 5.210110013121332e-07,
+          "post_q": -1.3010426069826053e-18
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.08371010216701906,
+          "dual_lower_bound": -0.08371010223632229,
+          "dual_unrounded": -0.08371010223421435,
+          "gap": 6.930322982157122e-11,
+          "gap_tolerance": 2.397187982124914e-07,
+          "roundoff_allowance": 2.107941115635158e-12,
+          "native_q": -1.3010426069826053e-18,
+          "N0": 1.3134778799578952,
+          "native_feasibility_tolerance": 2.3134778799578955e-09,
+          "native_multiplier": 0.0007575143673457912,
+          "linear_residual": 2.8736379242914383e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 0.0003817231835286249,
+          "complementarity": -9.85558467318347e-22,
+          "patient_weights": [
+            0.11535985489472282,
+            0.46833716030110456,
+            0.3073118247655038,
+            0.10899116003866886
+          ],
+          "report_losses": [
+            -0.16131693350655676,
+            -0.021203728622622237,
+            -0.06333628028085732,
+            -0.16699589723763617
+          ],
+          "coefficient_norm": 0.016321186297474956
+        }
+      }
+    },
+    {
+      "key": "476720b18d48e90f60221bbf",
+      "fitting": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 1.0,
+      "tau": 1.0,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 9,
+          "joint_evaluations": 27,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.002304537894612962,
+          "pre_a": 0.0023047506362640266,
+          "pre_q": -2.1274165106464904e-07,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -2.1274165106464904e-07
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.10097211403518375,
+          "dual_lower_bound": -0.10097211419885257,
+          "dual_unrounded": -0.10097211419674434,
+          "gap": 1.6366882849006004e-10,
+          "gap_tolerance": 2.414449993993079e-07,
+          "roundoff_allowance": 2.1082294504571137e-12,
+          "native_q": -2.1274165106464904e-07,
+          "N0": 1.3134778799578952,
+          "native_feasibility_tolerance": 2.3134778799578955e-09,
+          "native_multiplier": 0.0007594202679392738,
+          "linear_residual": 3.008982320224518e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 1.5618471335995455e-09,
+          "complementarity": -1.6156032165335926e-10,
+          "patient_weights": [
+            0.2354218434049119,
+            0.27083160360221875,
+            0.2596577430669343,
+            0.23408880992593506
+          ],
+          "report_losses": [
+            -0.1613216545313491,
+            -0.02120339895081435,
+            -0.06333624675046279,
+            -0.16700006481412777
+          ],
+          "coefficient_norm": 0.016358663431702194
+        }
+      }
+    },
+    {
+      "key": "67412ecfcfaab0c6e22a4176",
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 0.01,
+      "tau": 1.0,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 15,
+          "joint_evaluations": 44,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 1,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "APPLIED_BEFORE_FRESH_CERTIFICATE",
+          "pre_s": 0.029708979180752514,
+          "pre_a": 0.029708898039816013,
+          "pre_q": 8.11409365010507e-08,
+          "theta": 0.9999972688076554,
+          "coefficient_norm_motion": 1.554963885884988e-07,
+          "post_q": 6.938893903907228e-18
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.7091324258021758,
+          "dual_lower_bound": -0.709132425814427,
+          "dual_unrounded": -0.7091324258062572,
+          "gap": 1.225120005443614e-11,
+          "gap_tolerance": 2.8239523931205035e-07,
+          "roundoff_allowance": 8.169828372405205e-12,
+          "native_q": 6.938893903907228e-18,
+          "N0": 1.1148199673183274,
+          "native_feasibility_tolerance": 2.1148199673183276e-09,
+          "native_multiplier": 2.1445713170914582e-05,
+          "linear_residual": 3.7366843190453007e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 8.453971789510239e-05,
+          "complementarity": 1.4880952838660215e-22,
+          "patient_weights": [
+            0.12122588972093719,
+            0.07423573487495641,
+            0.1446064460805316,
+            0.3944175054881555,
+            0.2655144238354193
+          ],
+          "report_losses": [
+            -1.2098265440455023,
+            -1.7002365700992723,
+            -1.033466318993302,
+            -0.03007219957245689,
+            -0.4258130401578452
+          ],
+          "coefficient_norm": 0.056933362531046514
+        }
+      }
+    },
+    {
+      "key": "bb9f18f21475c8923e4a3cd1",
+      "fitting": [
+        "A1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 0.01,
+      "tau": 1.0,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 43,
+          "joint_evaluations": 72,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.039515634771930985,
+          "pre_a": 0.03951564735322035,
+          "pre_q": -1.2581289364488324e-08,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -1.2581289364488324e-08
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.8442841351785749,
+          "dual_lower_bound": -0.8442841351930791,
+          "dual_unrounded": -0.8442841351804702,
+          "gap": 1.450417563830797e-11,
+          "gap_tolerance": 2.930054677812143e-07,
+          "roundoff_allowance": 1.26089550429789e-11,
+          "native_q": -1.2581289364488324e-08,
+          "N0": 1.085770542633568,
+          "native_feasibility_tolerance": 2.085770542633568e-09,
+          "native_multiplier": 0.00015066065801573367,
+          "linear_residual": 5.200006223651425e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 5.900419067674487e-10,
+          "complementarity": -1.8955053343401624e-12,
+          "patient_weights": [
+            0.38817315510218287,
+            0.13059939523188027,
+            0.019286684679956603,
+            0.4390654012280768,
+            0.022875363757903444
+          ],
+          "report_losses": [
+            -0.1812039920045361,
+            -1.270520921971265,
+            -3.183240563257068,
+            -0.05800712839324645,
+            -3.0125949950928304
+          ],
+          "coefficient_norm": 0.07348903742631376
+        }
+      }
+    },
+    {
+      "key": "024da73074f9b7ef1028371c",
+      "fitting": [
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 0.01,
+      "tau": 0.1,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 30,
+          "joint_evaluations": 78,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.009659221159106612,
+          "pre_a": 0.02322755949645633,
+          "pre_q": -0.013568338337349717,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -0.013568338337349715
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.1292257275352532,
+          "dual_lower_bound": -0.12922572753901315,
+          "dual_unrounded": -0.12922572753525785,
+          "gap": 3.759964561922402e-12,
+          "gap_tolerance": 2.2632175002630561e-07,
+          "roundoff_allowance": 3.7553094111237e-12,
+          "native_q": -0.013568338337349715,
+          "N0": 1.133991772727803,
+          "native_feasibility_tolerance": 2.1339917727278032e-09,
+          "native_multiplier": 2.7095309604251544e-23,
+          "linear_residual": 5.146486051063269e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 2.3720405290453497e-08,
+          "complementarity": -3.6763832806572617e-25,
+          "patient_weights": [
+            1.3285352024583595e-06,
+            2.3460375433584146e-05,
+            0.4252286294324167,
+            0.5725789806568533,
+            0.0021676010000938784
+          ],
+          "report_losses": [
+            -1.3214362639928465,
+            -1.0343126777459926,
+            -0.05380573688256388,
+            -0.02405336613192926,
+            -0.5817063318618894
+          ],
+          "coefficient_norm": 0.03312141468604434
+        }
+      }
+    },
+    {
+      "key": "871be9bb2ca4b49e5ab2b658",
+      "fitting": [
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 0.01,
+      "tau": 1.0,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 12,
+          "joint_evaluations": 16,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.02097139388413515,
+          "pre_a": 0.04123973046556185,
+          "pre_q": -0.0202683365814267,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -0.0202683365814267
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.5281461034050391,
+          "dual_lower_bound": -0.5281461034103534,
+          "dual_unrounded": -0.5281461034050391,
+          "gap": 5.314304551973237e-12,
+          "gap_tolerance": 2.662137876132842e-07,
+          "roundoff_allowance": 5.314279708476869e-12,
+          "native_q": -0.0202683365814267,
+          "N0": 1.133991772727803,
+          "native_feasibility_tolerance": 2.1339917727278032e-09,
+          "native_multiplier": 0.0,
+          "linear_residual": 4.390569549853372e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 2.194411187134422e-10,
+          "complementarity": -0.0,
+          "patient_weights": [
+            0.04681266590669009,
+            0.11111577043615428,
+            0.3213967300993794,
+            0.3311027168261845,
+            0.18957211673159186
+          ],
+          "report_losses": [
+            -1.9803282107677276,
+            -1.115909381414928,
+            -0.053805736783876464,
+            -0.02405336613239299,
+            -0.581712500752971
+          ],
+          "coefficient_norm": 0.04306524579727865
+        }
+      }
+    },
+    {
+      "key": "c55c7937d4f2914e42c6c572",
+      "fitting": [
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 1.0,
+      "tau": 0.1,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 21,
+          "joint_evaluations": 42,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.004934550193261829,
+          "pre_a": 0.013355070186254123,
+          "pre_q": -0.008420519992992294,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -0.008420519992992294
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.12857677317689825,
+          "dual_lower_bound": -0.12857677317968866,
+          "dual_unrounded": -0.12857677317689917,
+          "gap": 2.790406794517253e-12,
+          "gap_tolerance": 2.2625685459047012e-07,
+          "roundoff_allowance": 2.7895047337527447e-12,
+          "native_q": -0.008420519992992294,
+          "N0": 1.133991772727803,
+          "native_feasibility_tolerance": 2.1339917727278032e-09,
+          "native_multiplier": 1.749008885155598e-18,
+          "linear_residual": 3.6864491565751725e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 1.0425095451139075e-07,
+          "complementarity": -1.4727564285373876e-20,
+          "patient_weights": [
+            5.696233442865731e-05,
+            0.0006203776096527626,
+            0.4246930294103731,
+            0.5718550705369833,
+            0.0027745601085621212
+          ],
+          "report_losses": [
+            -0.9454784094026562,
+            -0.7066846003467837,
+            -0.05380524407459717,
+            -0.024053347886922073,
+            -0.5568926849761727
+          ],
+          "coefficient_norm": 0.023095381877116232
+        }
+      }
+    },
+    {
+      "key": "e04afbd817f7f017bb6ffe50",
+      "fitting": [
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 1.0,
+      "tau": 1.0,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 12,
+          "joint_evaluations": 16,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.02073908484049638,
+          "pre_a": 0.04102469160341877,
+          "pre_q": -0.02028560676292239,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -0.02028560676292239
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.5263209171522601,
+          "dual_lower_bound": -0.5263209171575459,
+          "dual_unrounded": -0.5263209171522603,
+          "gap": 5.28577182024037e-12,
+          "gap_tolerance": 2.660312689880063e-07,
+          "roundoff_allowance": 5.285669753949311e-12,
+          "native_q": -0.02028560676292239,
+          "N0": 1.133991772727803,
+          "native_feasibility_tolerance": 2.1339917727278032e-09,
+          "native_multiplier": 0.0,
+          "linear_residual": 3.9354763840111545e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 1.6077812360749955e-09,
+          "complementarity": -0.0,
+          "patient_weights": [
+            0.046813614644207364,
+            0.11112203686599607,
+            0.32139378325672924,
+            0.3310990700448095,
+            0.18957149518825783
+          ],
+          "report_losses": [
+            -1.9802969124064307,
+            -1.1158419556189567,
+            -0.05380387380666105,
+            -0.024053348359081763,
+            -0.5817047475402134
+          ],
+          "coefficient_norm": 0.04281005167350608
+        }
+      }
+    },
+    {
+      "key": "40830b146937274c75c2c930",
+      "fitting": [
+        "A1",
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 1.0,
+      "tau": 0.1,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 25,
+          "joint_evaluations": 50,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 1,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "APPLIED_BEFORE_FRESH_CERTIFICATE",
+          "pre_s": 0.006063263618634086,
+          "pre_a": 0.006063262340902918,
+          "pre_q": 1.2777311682657388e-09,
+          "theta": 0.999999789266763,
+          "coefficient_norm_motion": 4.500342562321445e-09,
+          "post_q": 0.0
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.07813826811295396,
+          "dual_lower_bound": -0.07813826811506931,
+          "dual_unrounded": -0.07813826811295728,
+          "gap": 2.115349562181734e-12,
+          "gap_tolerance": 2.099051614234039e-07,
+          "roundoff_allowance": 2.112034650169233e-12,
+          "native_q": 0.0,
+          "N0": 1.020913346121085,
+          "native_feasibility_tolerance": 2.020913346121085e-09,
+          "native_multiplier": 0.0036640823937367723,
+          "linear_residual": 3.1034707146533505e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 1.3821237796216623e-06,
+          "complementarity": 0.0,
+          "patient_weights": [
+            0.36546812410283225,
+            2.02003086116157e-05,
+            0.3540512095205045,
+            0.009937355869681615,
+            0.2645046435486951,
+            0.006018466649674801
+          ],
+          "report_losses": [
+            -7.600577492473097e-05,
+            -0.9803996518267882,
+            -0.003249755904494066,
+            -0.3605638145183524,
+            -0.03240803142850091,
+            -0.41071066038585113
+          ],
+          "coefficient_norm": 0.021355632735500386
+        }
+      }
+    },
+    {
+      "key": "9b94386c2d94ee5097a0abad",
+      "fitting": [
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 0.01,
+      "tau": 0.1,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 20,
+          "joint_evaluations": 32,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 1,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "APPLIED_BEFORE_FRESH_CERTIFICATE",
+          "pre_s": 0.005866739650076605,
+          "pre_a": 0.005866703795813725,
+          "pre_q": 3.585426287984472e-08,
+          "theta": 0.9999938885539467,
+          "coefficient_norm_motion": 1.2202959691915183e-07,
+          "post_q": -2.6020852139652106e-18
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.11638888776311045,
+          "dual_lower_bound": -0.11638888776796386,
+          "dual_unrounded": -0.11638888776546732,
+          "gap": 4.853409341087911e-12,
+          "gap_tolerance": 2.2060187461418152e-07,
+          "roundoff_allowance": 2.4965248047374398e-12,
+          "native_q": -2.6020852139652106e-18,
+          "N0": 1.0896298583787047,
+          "native_feasibility_tolerance": 2.0896298583787046e-09,
+          "native_multiplier": 5.6211182643147e-06,
+          "linear_residual": 3.666612546389558e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 0.00010228065858444873,
+          "complementarity": -1.462662872152307e-23,
+          "patient_weights": [
+            0.049420069227629454,
+            0.3008015895553435,
+            0.6368796287788956,
+            0.012898712438131519
+          ],
+          "report_losses": [
+            -0.2785033063291465,
+            -0.09789387881651074,
+            -0.022880899274717446,
+            -0.41282621692642185
+          ],
+          "coefficient_norm": 0.019967263079266887
+        }
+      }
+    },
+    {
+      "key": "5d4c7b5e127c7ebbb35d025c",
+      "fitting": [
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 0.01,
+      "tau": 1.0,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 13,
+          "joint_evaluations": 19,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 1,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "APPLIED_BEFORE_FRESH_CERTIFICATE",
+          "pre_s": 0.0058705871207055576,
+          "pre_a": 0.00587025153280413,
+          "pre_q": 3.355879014278057e-07,
+          "theta": 0.9999428357173604,
+          "coefficient_norm_motion": 1.1419006239281286e-06,
+          "post_q": 0.0
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.19151464250967612,
+          "dual_lower_bound": -0.1915146431013115,
+          "dual_unrounded": -0.19151464309847638,
+          "gap": 5.916353795765161e-10,
+          "gap_tolerance": 2.2811445008883808e-07,
+          "roundoff_allowance": 2.8351132433940616e-12,
+          "native_q": 0.0,
+          "N0": 1.0896298583787047,
+          "native_feasibility_tolerance": 2.0896298583787046e-09,
+          "native_multiplier": 5.627436769477228e-06,
+          "linear_residual": 3.3493868605544295e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 0.001479377280992385,
+          "complementarity": 0.0,
+          "patient_weights": [
+            0.22917278639242314,
+            0.2745368983029596,
+            0.29592281229823053,
+            0.2003675030063868
+          ],
+          "report_losses": [
+            -0.27850330545612023,
+            -0.09789387826679914,
+            -0.022880899174921386,
+            -0.41282635481555296
+          ],
+          "coefficient_norm": 0.019974629178808153
+        }
+      }
+    },
+    {
+      "key": "808346d430c6b5e15ea9b5b2",
+      "fitting": [
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 1.0,
+      "tau": 0.1,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 19,
+          "joint_evaluations": 26,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.005486621290920926,
+          "pre_a": 0.005486628991638087,
+          "pre_q": -7.700717161163162e-09,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -7.700717161163162e-09
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.11601086522973511,
+          "dual_lower_bound": -0.11601086523597907,
+          "dual_unrounded": -0.11601086523354122,
+          "gap": 6.2439636794309195e-12,
+          "gap_tolerance": 2.2056407236084396e-07,
+          "roundoff_allowance": 2.437852956846269e-12,
+          "native_q": -7.700717161163162e-09,
+          "N0": 1.0896298583787047,
+          "native_feasibility_tolerance": 2.0896298583787046e-09,
+          "native_multiplier": 0.0004942618460012785,
+          "linear_residual": 2.9864923786172953e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 6.650501703814809e-09,
+          "complementarity": -3.8061706796102295e-12,
+          "patient_weights": [
+            0.04941265324810208,
+            0.3007546405072985,
+            0.6367778151751489,
+            0.013054891069450538
+          ],
+          "report_losses": [
+            -0.278502321435888,
+            -0.09789349598614534,
+            -0.022880894843581433,
+            -0.41160668862357436
+          ],
+          "coefficient_norm": 0.019131581797671698
+        }
+      }
+    },
+    {
+      "key": "12a11bd2e66534f3964eb1f3",
+      "fitting": [
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 1.0,
+      "tau": 1.0,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 11,
+          "joint_evaluations": 16,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.005836221458338887,
+          "pre_a": 0.005836300823098519,
+          "pre_q": -7.936475963227219e-08,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -7.936475963227219e-08
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.1911208738043624,
+          "dual_lower_bound": -0.19112087385129034,
+          "dual_unrounded": -0.19112087384846052,
+          "gap": 4.6927933761153895e-11,
+          "gap_tolerance": 2.280750732183067e-07,
+          "roundoff_allowance": 2.8298219410361774e-12,
+          "native_q": -7.936475963227219e-08,
+          "N0": 1.0896298583787047,
+          "native_feasibility_tolerance": 2.0896298583787046e-09,
+          "native_multiplier": 0.0005556373356299301,
+          "linear_residual": 3.3401646767997916e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 6.522954554446028e-11,
+          "complementarity": -4.4098023584985545e-11,
+          "patient_weights": [
+            0.2291725002133603,
+            0.27453667622334216,
+            0.2959224362960762,
+            0.20036838726722145
+          ],
+          "report_losses": [
+            -0.27850326215830234,
+            -0.09789339514498946,
+            -0.022880877737997234,
+            -0.4128206495838139
+          ],
+          "coefficient_norm": 0.019911466967713138
+        }
+      }
+    },
+    {
+      "key": "0cb9aad0b376692c5bfd7f07",
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 0.01,
+      "tau": 1.0,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 25,
+          "joint_evaluations": 40,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.020942621595832735,
+          "pre_a": 0.020942784131248476,
+          "pre_q": -1.6253541574098862e-07,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -1.6253541574445807e-07
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.34339195073303724,
+          "dual_lower_bound": -0.34339195075369155,
+          "dual_unrounded": -0.3433919507490669,
+          "gap": 2.0654311594370256e-11,
+          "gap_tolerance": 2.3871032885331303e-07,
+          "roundoff_allowance": 4.624619800117588e-12,
+          "native_q": -1.6253541574445807e-07,
+          "N0": 1.0437113378000933,
+          "native_feasibility_tolerance": 2.0437113378000932e-09,
+          "native_multiplier": 9.862081878083429e-05,
+          "linear_residual": 3.2162394796378934e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 1.4553634769784137e-10,
+          "complementarity": -1.602937578160176e-11,
+          "patient_weights": [
+            0.2817379259987556,
+            0.19705653661867656,
+            0.02743360943583145,
+            0.27850771636827987,
+            0.2152642115784566
+          ],
+          "report_losses": [
+            -0.0007459803029069226,
+            -0.3582326032296241,
+            -2.329954395252652,
+            -0.012277512835113783,
+            -0.26985711398484974
+          ],
+          "coefficient_norm": 0.037364990898630365
+        }
+      }
+    },
+    {
+      "key": "6dfa5def78a72b7a79bfa93c",
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 0.01,
+      "tau": 0.1,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 23,
+          "joint_evaluations": 43,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.007632759728096724,
+          "pre_a": 0.027337251183159928,
+          "pre_q": -0.019704491455063203,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -0.019704491455063203
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.12858663018058936,
+          "dual_lower_bound": -0.12858663018309766,
+          "dual_unrounded": -0.12858663018058938,
+          "gap": 2.5082991239600005e-12,
+          "gap_tolerance": 2.2275007550341597e-07,
+          "roundoff_allowance": 2.5082834034932926e-12,
+          "native_q": -0.019704491455063203,
+          "N0": 1.0989141248535705,
+          "native_feasibility_tolerance": 2.098914124853571e-09,
+          "native_multiplier": 2.097683845737025e-18,
+          "linear_residual": 3.5483460241188833e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 2.282702159686947e-09,
+          "complementarity": -4.133379341374932e-20,
+          "patient_weights": [
+            2.7884661384662805e-06,
+            4.4438988176360635e-06,
+            0.6914737571892602,
+            0.3085190104457838
+          ],
+          "report_losses": [
+            -1.268962664514097,
+            -1.2223586215426163,
+            -0.026853783982664962,
+            -0.1075579576016071
+          ],
+          "coefficient_norm": 0.0189261684847434
+        }
+      }
+    },
+    {
+      "key": "358dc2c683e6a0c356987de3",
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 0.01,
+      "tau": 1.0,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 20,
+          "joint_evaluations": 29,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.03356477785727571,
+          "pre_a": 0.0539055184267683,
+          "pre_q": -0.020340740569492588,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -0.020340740569492574
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.5743460804760917,
+          "dual_lower_bound": -0.574346080481563,
+          "dual_unrounded": -0.5743460804760917,
+          "gap": 5.471290087655234e-12,
+          "gap_tolerance": 2.673260205329662e-07,
+          "roundoff_allowance": 5.471255325950595e-12,
+          "native_q": -0.020340740569492574,
+          "N0": 1.0989141248535705,
+          "native_feasibility_tolerance": 2.098914124853571e-09,
+          "native_multiplier": 0.0,
+          "linear_residual": 3.4184114850700485e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 7.720059068392426e-10,
+          "complementarity": -0.0,
+          "patient_weights": [
+            0.09781760532471122,
+            0.07122647503297676,
+            0.4322342687990358,
+            0.39872165084327615
+          ],
+          "report_losses": [
+            -1.5127169397425848,
+            -1.82995692447473,
+            -0.02685378398268117,
+            -0.10755795762017058
+          ],
+          "coefficient_norm": 0.03809959268633658
+        }
+      }
+    },
+    {
+      "key": "d0671006d1fa07d4317230e0",
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 1.0,
+      "tau": 0.1,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 17,
+          "joint_evaluations": 43,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.003051532486147423,
+          "pre_a": 0.01720822008528572,
+          "pre_q": -0.014156687599138296,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -0.014156687599138296
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.12838436533920305,
+          "dual_lower_bound": -0.1283843653415427,
+          "dual_unrounded": -0.12838436533938646,
+          "gap": 2.3396562465194393e-12,
+          "gap_tolerance": 2.2272984901927735e-07,
+          "roundoff_allowance": 2.156260417307705e-12,
+          "native_q": -0.014156687599138296,
+          "N0": 1.0989141248535705,
+          "native_feasibility_tolerance": 2.098914124853571e-09,
+          "native_multiplier": 1.5390008055359897e-27,
+          "linear_residual": 3.281049584636023e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 1.1106651850675649e-06,
+          "complementarity": -2.1787153618795193e-29,
+          "patient_weights": [
+            0.00010391838013853217,
+            0.00021048163271932316,
+            0.6912606809199063,
+            0.30842491906723574
+          ],
+          "report_losses": [
+            -0.9071204304239444,
+            -0.8365411695073514,
+            -0.026853780559747534,
+            -0.10755763703658139
+          ],
+          "coefficient_norm": 0.01322965858366219
+        }
+      }
+    },
+    {
+      "key": "d9109948c2a1b8be50a2fb58",
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 1.0,
+      "tau": 1.0,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 20,
+          "joint_evaluations": 29,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.03313307223758122,
+          "pre_a": 0.05360975412460273,
+          "pre_q": -0.020476681887021515,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -0.020476681887021522
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.5729185549040552,
+          "dual_lower_bound": -0.5729185549094955,
+          "dual_unrounded": -0.5729185549040555,
+          "gap": 5.440314865268192e-12,
+          "gap_tolerance": 2.6718326797576256e-07,
+          "roundoff_allowance": 5.4399308573465754e-12,
+          "native_q": -0.020476681887021522,
+          "N0": 1.0989141248535705,
+          "native_feasibility_tolerance": 2.098914124853571e-09,
+          "native_multiplier": 3.1865611086278294e-18,
+          "linear_residual": 3.1616630397439813e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 1.3150174163341893e-10,
+          "complementarity": -6.525019813492669e-20,
+          "patient_weights": [
+            0.09781735346597595,
+            0.07123471350910564,
+            0.43223009513841393,
+            0.3987178378865046
+          ],
+          "report_losses": [
+            -1.5127098568812525,
+            -1.8298316075945373,
+            -0.026853782400546884,
+            -0.10755786297596631
+          ],
+          "coefficient_norm": 0.037846845546508814
+        }
+      }
+    },
+    {
+      "key": "c45289e2117b2256a62059d3",
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 1.0,
+      "tau": 0.1,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 29,
+          "joint_evaluations": 52,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.006194877652042558,
+          "pre_a": 0.01894193622544407,
+          "pre_q": -0.012747058573401512,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -0.012747058573401512
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.09933487426067732,
+          "dual_lower_bound": -0.0993348742628773,
+          "dual_unrounded": -0.09933487426067775,
+          "gap": 2.1999901900215946e-12,
+          "gap_tolerance": 2.1528847939782025e-07,
+          "roundoff_allowance": 2.1995546685880014e-12,
+          "native_q": -0.012747058573401512,
+          "N0": 1.0535499197175255,
+          "native_feasibility_tolerance": 2.0535499197175255e-09,
+          "native_multiplier": 2.787361496141087e-18,
+          "linear_residual": 3.1106764552385805e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 5.15871528884669e-08,
+          "complementarity": -3.553066025655451e-20,
+          "patient_weights": [
+            0.541369510285179,
+            5.2296645766679844e-05,
+            0.00425467037011339,
+            0.38540668367238795,
+            0.06891683902655289
+          ],
+          "report_losses": [
+            -9.790394431218274e-05,
+            -0.924590414305647,
+            -0.484706380841724,
+            -0.0340782000608123,
+            -0.20621805523857484
+          ],
+          "coefficient_norm": 0.01847969007691151
+        }
+      }
+    },
+    {
+      "key": "82d44418c51aa3c5f063ec94",
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 0.01,
+      "tau": 0.1,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 23,
+          "joint_evaluations": 45,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 1,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "APPLIED_BEFORE_FRESH_CERTIFICATE",
+          "pre_s": 0.018138618929442983,
+          "pre_a": 0.018138198581516517,
+          "pre_q": 4.203479264663912e-07,
+          "theta": 0.9999768258031053,
+          "coefficient_norm_motion": 9.37130690622191e-07,
+          "post_q": 3.469446951953614e-18
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.39953015117751867,
+          "dual_lower_bound": -0.3995301513502444,
+          "dual_unrounded": -0.3995301513446753,
+          "gap": 1.727257226136203e-10,
+          "gap_tolerance": 2.5548207279737856e-07,
+          "roundoff_allowance": 5.5690977730859575e-12,
+          "native_q": 3.469446951953614e-18,
+          "N0": 1.155290576796267,
+          "native_feasibility_tolerance": 2.1552905767962666e-09,
+          "native_multiplier": 3.1079413827513855e-06,
+          "linear_residual": 3.084173629591843e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 0.0009040427296042307,
+          "complementarity": 1.0782837757237295e-23,
+          "patient_weights": [
+            4.608641859581339e-05,
+            1.880196066157372e-05,
+            0.8000975864045113,
+            0.19983752521623127
+          ],
+          "report_losses": [
+            -1.2594162929461823,
+            -1.349072007368577,
+            -0.28321922463766525,
+            -0.42194212871362147
+          ],
+          "coefficient_norm": 0.040437602978430284
+        }
+      }
+    },
+    {
+      "key": "def0d7fe2effadf3e7fdca24",
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 0.01,
+      "tau": 1.0,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 13,
+          "joint_evaluations": 26,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 1,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "APPLIED_BEFORE_FRESH_CERTIFICATE",
+          "pre_s": 0.02831547294102925,
+          "pre_a": 0.028315307572460976,
+          "pre_q": 1.6536856827301105e-07,
+          "theta": 0.999994159780816,
+          "coefficient_norm_motion": 3.059755715224053e-07,
+          "post_q": -1.3877787807814457e-17
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.7455513255663315,
+          "dual_lower_bound": -0.7455513255946341,
+          "dual_unrounded": -0.7455513255874039,
+          "gap": 2.8302582499861728e-11,
+          "gap_tolerance": 2.9008419023625985e-07,
+          "roundoff_allowance": 7.23016741033774e-12,
+          "native_q": -1.3877787807814457e-17,
+          "N0": 1.155290576796267,
+          "native_feasibility_tolerance": 2.1552905767962666e-09,
+          "native_multiplier": 1.858959145255878e-05,
+          "linear_residual": 3.3244825419343225e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 0.00020190290263994882,
+          "complementarity": -2.579824056125721e-22,
+          "patient_weights": [
+            0.14921270662524025,
+            0.10829701774794692,
+            0.39695402457112794,
+            0.345536251055685
+          ],
+          "report_losses": [
+            -1.2616668422012363,
+            -1.5821620747186897,
+            -0.28321922453768184,
+            -0.4219421302287057
+          ],
+          "coefficient_norm": 0.05239080502226587
+        }
+      }
+    },
+    {
+      "key": "8d898f9bf8f601c073e4f163",
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 1.0,
+      "tau": 0.1,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 18,
+          "joint_evaluations": 30,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.01184432127195579,
+          "pre_a": 0.011844326898110541,
+          "pre_q": -5.626154752150225e-09,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -5.626154752150225e-09
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.3983979748039271,
+          "dual_lower_bound": -0.398397974808877,
+          "dual_unrounded": -0.3983979748042096,
+          "gap": 4.9499293552912604e-12,
+          "gap_tolerance": 2.553688551600194e-07,
+          "roundoff_allowance": 4.667440811913842e-12,
+          "native_q": -5.626154752150225e-09,
+          "N0": 1.155290576796267,
+          "native_feasibility_tolerance": 2.1552905767962666e-09,
+          "native_multiplier": 5.01802180728457e-05,
+          "linear_residual": 2.940567205455465e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 3.419110941425476e-08,
+          "complementarity": -2.823216723744755e-13,
+          "patient_weights": [
+            0.00029254242426024273,
+            0.0007994664170710257,
+            0.7992629453787633,
+            0.19964504577990547
+          ],
+          "report_losses": [
+            -1.0745023372656402,
+            -0.9739688542539469,
+            -0.2832187805317983,
+            -0.4219336771359369
+          ],
+          "coefficient_norm": 0.032306538244299965
+        }
+      }
+    },
+    {
+      "key": "0622f3bba23cd5f209c2ac28",
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 1.0,
+      "tau": 1.0,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 13,
+          "joint_evaluations": 17,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 1,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "APPLIED_BEFORE_FRESH_CERTIFICATE",
+          "pre_s": 0.02795846378157531,
+          "pre_a": 0.027958461252971398,
+          "pre_q": 2.52860391306009e-09,
+          "theta": 0.9999999095585531,
+          "coefficient_norm_motion": 4.705000367582836e-09,
+          "post_q": -6.938893903907228e-18
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.7428530729128381,
+          "dual_lower_bound": -0.7428530729200264,
+          "dual_unrounded": -0.7428530729128431,
+          "gap": 7.188361017540501e-12,
+          "gap_tolerance": 2.8981436497091054e-07,
+          "roundoff_allowance": 7.183333256132128e-12,
+          "native_q": -6.938893903907228e-18,
+          "N0": 1.155290576796267,
+          "native_feasibility_tolerance": 2.1552905767962666e-09,
+          "native_multiplier": 0.0017994645762091108,
+          "linear_residual": 3.206137074794541e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 3.128713111190631e-06,
+          "complementarity": -1.2486293778154403e-20,
+          "patient_weights": [
+            0.14921026857239822,
+            0.10831140842321368,
+            0.39694778398100083,
+            0.34553053902338726
+          ],
+          "report_losses": [
+            -1.2616638329089453,
+            -1.582009853128567,
+            -0.28321559698151,
+            -0.42193931241487337
+          ],
+          "coefficient_norm": 0.05202260803754638
+        }
+      }
+    },
+    {
+      "key": "1e80bf193ed45fbc828a5627",
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 1.0,
+      "tau": 0.1,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 16,
+          "joint_evaluations": 26,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.004310340750119126,
+          "pre_a": 0.007696400340325536,
+          "pre_q": -0.00338605959020641,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -0.00338605959020641
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.08289344116947643,
+          "dual_lower_bound": -0.08289344117134811,
+          "dual_unrounded": -0.08289344116947647,
+          "gap": 1.871683363852128e-12,
+          "gap_tolerance": 2.1720999750547508e-07,
+          "roundoff_allowance": 1.871636759520103e-12,
+          "native_q": -0.00338605959020641,
+          "N0": 1.0892065338852746,
+          "native_feasibility_tolerance": 2.0892065338852745e-09,
+          "native_multiplier": 0.0,
+          "linear_residual": 2.7031431655111773e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 1.4151266874830071e-08,
+          "complementarity": -0.0,
+          "patient_weights": [
+            0.45639245807628487,
+            0.00015428590785257007,
+            0.12592080902544056,
+            0.3410123001081229,
+            0.07652014688229913
+          ],
+          "report_losses": [
+            -0.0006355075030253379,
+            -0.7998656021390674,
+            -0.12940549585060981,
+            -0.02977896207394008,
+            -0.1792154103972267
+          ],
+          "coefficient_norm": 0.015672874107489347
+        }
+      }
+    },
+    {
+      "key": "3ca64b106b11484c87776b2f",
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 0.01,
+      "tau": 0.1,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 28,
+          "joint_evaluations": 61,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.0133279561055509,
+          "pre_a": 0.013331976915424235,
+          "pre_q": -4.0208098733354736e-06,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -4.020809873337208e-06
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.23155847880757272,
+          "dual_lower_bound": -0.2315584788593935,
+          "dual_unrounded": -0.23155847885500386,
+          "gap": 5.182079765297942e-11,
+          "gap_tolerance": 2.329256612013516e-07,
+          "roundoff_allowance": 4.389642940461237e-12,
+          "native_q": -4.020809873337208e-06,
+          "N0": 1.097698133205944,
+          "native_feasibility_tolerance": 2.097698133205944e-09,
+          "native_multiplier": 1.1796405582213768e-05,
+          "linear_residual": 3.7703437831182167e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 1.095626028758531e-08,
+          "complementarity": -4.7431104034855273e-11,
+          "patient_weights": [
+            0.005478817544973783,
+            0.0011006908063779359,
+            0.9441617476669483,
+            0.049258743981700076
+          ],
+          "report_losses": [
+            -0.6136270462556292,
+            -0.774122177527916,
+            -0.09868622694329693,
+            -0.3940072869133607
+          ],
+          "coefficient_norm": 0.03377244890645931
+        }
+      }
+    },
+    {
+      "key": "546627f57d322cb8d09e4050",
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 0.01,
+      "tau": 1.0,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 11,
+          "joint_evaluations": 18,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.013448880844772419,
+          "pre_a": 0.013449057437192099,
+          "pre_q": -1.7659241968032147e-07,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -1.7659241967685202e-07
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.43739206428820904,
+          "dual_lower_bound": -0.437392064295046,
+          "dual_unrounded": -0.43739206429030686,
+          "gap": 6.836975430246639e-12,
+          "gap_tolerance": 2.535090197494153e-07,
+          "roundoff_allowance": 4.739167430459708e-12,
+          "native_q": -1.7659241967685202e-07,
+          "N0": 1.097698133205944,
+          "native_feasibility_tolerance": 2.097698133205944e-09,
+          "native_multiplier": 1.188010279940021e-05,
+          "linear_residual": 3.4434950775747947e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 1.0535252313159292e-09,
+          "complementarity": -2.0979360993558262e-12,
+          "patient_weights": [
+            0.2096076184423537,
+            0.17851778148985828,
+            0.3507866773153975,
+            0.26108792275239057
+          ],
+          "report_losses": [
+            -0.6136272092989777,
+            -0.77417629616761,
+            -0.09868622684505604,
+            -0.3940072892373727
+          ],
+          "coefficient_norm": 0.03395064825196789
+        }
+      }
+    },
+    {
+      "key": "7e25b05aae25c55b08e1e55d",
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 1.0,
+      "tau": 0.1,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 36,
+          "joint_evaluations": 83,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 1,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "APPLIED_BEFORE_FRESH_CERTIFICATE",
+          "pre_s": 0.00945863213998207,
+          "pre_a": 0.009458631716956992,
+          "pre_q": 4.2302507677338674e-10,
+          "theta": 0.9999999552762946,
+          "coefficient_norm_motion": 1.2318365911294918e-09,
+          "post_q": -3.469446951953614e-18
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.23068900512740062,
+          "dual_lower_bound": -0.230689005131085,
+          "dual_unrounded": -0.23068900512740093,
+          "gap": 3.6843861295210445e-12,
+          "gap_tolerance": 2.3283871383333444e-07,
+          "roundoff_allowance": 3.684073376404568e-12,
+          "native_q": -3.469446951953614e-18,
+          "N0": 1.097698133205944,
+          "native_feasibility_tolerance": 2.097698133205944e-09,
+          "native_multiplier": 0.0009636566602635902,
+          "linear_residual": 3.3749910572501506e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 1.296700911765164e-06,
+          "complementarity": -3.3433556626813127e-21,
+          "patient_weights": [
+            0.005544280755931183,
+            0.002235566417967748,
+            0.9430091793324695,
+            0.04921097349363152
+          ],
+          "report_losses": [
+            -0.6123170377489402,
+            -0.703144265268109,
+            -0.09868612627296454,
+            -0.39398206423791776
+          ],
+          "coefficient_norm": 0.02754325754199584
+        }
+      }
+    },
+    {
+      "key": "f3e5ff17db2629ad51879b9b",
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 1.0,
+      "tau": 1.0,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 8,
+          "joint_evaluations": 14,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 1,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "APPLIED_BEFORE_FRESH_CERTIFICATE",
+          "pre_s": 0.013359608648386274,
+          "pre_a": 0.013359600093858195,
+          "pre_q": 8.554528078963397e-09,
+          "theta": 0.999999359672255,
+          "coefficient_norm_motion": 2.1654353839682167e-08,
+          "post_q": -5.204170427930421e-18
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.43625541745737906,
+          "dual_lower_bound": -0.436255417462268,
+          "dual_unrounded": -0.4362554174575444,
+          "gap": 4.888922600088108e-12,
+          "gap_tolerance": 2.533953550663323e-07,
+          "roundoff_allowance": 4.7235279083599915e-12,
+          "native_q": -5.204170427930421e-18,
+          "N0": 1.097698133205944,
+          "native_feasibility_tolerance": 2.097698133205944e-09,
+          "native_multiplier": 0.0011778001793280824,
+          "linear_residual": 3.0650572748347056e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 1.917700677779797e-05,
+          "complementarity": -6.129472863270354e-21,
+          "patient_weights": [
+            0.20960689981814468,
+            0.1785206619296525,
+            0.3507854786384946,
+            0.2610869596137082
+          ],
+          "report_losses": [
+            -0.6136260937042955,
+            -0.7741556169609463,
+            -0.09868509993501857,
+            -0.39400643416144954
+          ],
+          "coefficient_norm": 0.033817588167065316
+        }
+      }
+    },
+    {
+      "key": "760e421438fa1362327fd2d0",
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 1.0,
+      "tau": 0.1,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 23,
+          "joint_evaluations": 41,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 1,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "APPLIED_BEFORE_FRESH_CERTIFICATE",
+          "pre_s": 0.003975435734253996,
+          "pre_a": 0.00397543470787133,
+          "pre_q": 1.0263826663581277e-09,
+          "theta": 0.9999997418188256,
+          "coefficient_norm_motion": 4.910727747431113e-09,
+          "post_q": 8.673617379884035e-19
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.07401232331941267,
+          "dual_lower_bound": -0.0740123233216476,
+          "dual_unrounded": -0.07401232331941424,
+          "gap": 2.2349344597216714e-12,
+          "gap_tolerance": 2.0400273661370835e-07,
+          "roundoff_allowance": 2.2333714507113643e-12,
+          "native_q": 8.673617379884035e-19,
+          "N0": 0.9660150428176706,
+          "native_feasibility_tolerance": 1.966015042817671e-09,
+          "native_multiplier": 0.0025736464821174265,
+          "linear_residual": 2.979565205825627e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 2.3408823853507304e-06,
+          "complementarity": 2.2322824856971118e-21,
+          "patient_weights": [
+            0.4004808914205563,
+            0.17694028033485254,
+            0.001452119300416323,
+            0.00044300227169874397,
+            0.4206837066724762
+          ],
+          "report_losses": [
+            -0.004939232778730934,
+            -0.08662461049448518,
+            -0.5669034305500047,
+            -0.6856238762310645,
+            -1.77120590626442e-05
+          ],
+          "coefficient_norm": 0.019020466888242056
+        }
+      }
+    },
+    {
+      "key": "114742c1dc7c307f0c07dc4d",
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 0.01,
+      "tau": 0.1,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 29,
+          "joint_evaluations": 70,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.004548547110814666,
+          "pre_a": 0.017775334984996824,
+          "pre_q": -0.013226787874182157,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -0.013226787874182157
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.1353838932294122,
+          "dual_lower_bound": -0.13538389323827985,
+          "dual_unrounded": -0.13538389323556144,
+          "gap": 8.867656609012897e-12,
+          "gap_tolerance": 2.2893479777037936e-07,
+          "roundoff_allowance": 2.718413897656531e-12,
+          "native_q": -0.013226787874182157,
+          "N0": 1.1539640844743813,
+          "native_feasibility_tolerance": 2.1539640844743815e-09,
+          "native_multiplier": 0.0,
+          "linear_residual": 3.360413213679516e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 7.023740901183242e-07,
+          "complementarity": -0.0,
+          "patient_weights": [
+            2.72897128987342e-07,
+            4.041878695576582e-06,
+            0.5698290493731235,
+            0.39589853193449986,
+            0.034268103916552196
+          ],
+          "report_losses": [
+            -1.4858624099166686,
+            -1.2163254119919364,
+            -0.030687204601276368,
+            -0.06710505025451713,
+            -0.31179934419144495
+          ],
+          "coefficient_norm": 0.02283629473091961
+        }
+      }
+    },
+    {
+      "key": "cdad349af0cc46e666765b11",
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 0.01,
+      "tau": 1.0,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 27,
+          "joint_evaluations": 60,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.04975017632835514,
+          "pre_a": 0.0655985417939373,
+          "pre_q": -0.01584836546558216,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -0.01584836546558216
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.6012937604182375,
+          "dual_lower_bound": -0.6012937604251548,
+          "dual_unrounded": -0.6012937604182373,
+          "gap": 6.9173555772295e-12,
+          "gap_tolerance": 2.7552578448926183e-07,
+          "roundoff_allowance": 6.917412626549349e-12,
+          "native_q": -0.01584836546558216,
+          "N0": 1.1539640844743813,
+          "native_feasibility_tolerance": 2.1539640844743815e-09,
+          "native_multiplier": 1.0008032091370923e-17,
+          "linear_residual": 4.353567011546227e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 1.6613788273241562e-09,
+          "complementarity": -1.5861095017532092e-19,
+          "patient_weights": [
+            0.0027226132723584887,
+            0.03501529293023708,
+            0.3538793868956851,
+            0.3412237069446997,
+            0.2671589999570196
+          ],
+          "report_losses": [
+            -4.898051163577481,
+            -2.3438584376231124,
+            -0.030687204452284518,
+            -0.06710505026115823,
+            -0.31179935793134117
+          ],
+          "coefficient_norm": 0.0567605314518118
+        }
+      }
+    },
+    {
+      "key": "d55e970e51a642823ba399f6",
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 1.0,
+      "tau": 0.1,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 27,
+          "joint_evaluations": 49,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.0033239021755830716,
+          "pre_a": 0.01308202611660712,
+          "pre_q": -0.009758123941024047,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -0.009758123941024047
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.13498334969525372,
+          "dual_lower_bound": -0.13498334969773293,
+          "dual_unrounded": -0.1349833496952549,
+          "gap": 2.4792112807148214e-12,
+          "gap_tolerance": 2.2889474341696346e-07,
+          "roundoff_allowance": 2.478016674796489e-12,
+          "native_q": -0.009758123941024047,
+          "N0": 1.1539640844743813,
+          "native_feasibility_tolerance": 2.1539640844743815e-09,
+          "native_multiplier": 0.0,
+          "linear_residual": 3.0048578546494687e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 8.881471595645003e-08,
+          "complementarity": -0.0,
+          "patient_weights": [
+            1.2890921472902258e-05,
+            0.00023653191117823053,
+            0.5696635371798744,
+            0.39578319093251113,
+            0.03430384905496342
+          ],
+          "report_losses": [
+            -1.1003148315766442,
+            -0.8093588487771173,
+            -0.03068704377127418,
+            -0.06710497749270876,
+            -0.31166587733829604
+          ],
+          "coefficient_norm": 0.01940483214113707
+        }
+      }
+    },
+    {
+      "key": "8d667c87ce8d9406fab42e05",
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 1.0,
+      "tau": 1.0,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 26,
+          "joint_evaluations": 45,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.04528645720492252,
+          "pre_a": 0.06276425508903284,
+          "pre_q": -0.017477797884110323,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -0.017477797884110323
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.5982093539674924,
+          "dual_lower_bound": -0.5982093539741793,
+          "dual_unrounded": -0.5982093539674922,
+          "gap": 6.686873277317318e-12,
+          "gap_tolerance": 2.752173438441874e-07,
+          "roundoff_allowance": 6.687083573789105e-12,
+          "native_q": -0.017477797884110323,
+          "N0": 1.1539640844743813,
+          "native_feasibility_tolerance": 2.1539640844743815e-09,
+          "native_multiplier": 1.3893428966017222e-18,
+          "linear_residual": 4.1342499583287077e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 2.1511033886419444e-08,
+          "complementarity": -2.4282654338529287e-20,
+          "patient_weights": [
+            0.002776516979503734,
+            0.03505780367059198,
+            0.3538440961315861,
+            0.3411891056243329,
+            0.2671324775939851
+          ],
+          "report_losses": [
+            -4.878344667099482,
+            -2.342543691561517,
+            -0.030685514496310465,
+            -0.06710503869569524,
+            -0.3117972181025245
+          ],
+          "coefficient_norm": 0.0549108705014073
+        }
+      }
+    },
+    {
+      "key": "bc3d88c5b0ab8229c7ba6a5e",
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 0.01,
+      "tau": 1.0,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 19,
+          "joint_evaluations": 34,
+          "fresh_certificates": 1,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 1,
+          "native_restoration_matvecs": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "native_restoration": {
+          "status": "APPLIED_BEFORE_FRESH_CERTIFICATE",
+          "pre_s": 0.028818829475646252,
+          "pre_a": 0.028818727627103427,
+          "pre_q": 1.0184854282516143e-07,
+          "theta": 0.99999646590286,
+          "coefficient_norm_motion": 1.2030054966949412e-07,
+          "post_q": -2.0816681711721685e-17
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.32855984221417783,
+          "dual_lower_bound": -0.3285598422196175,
+          "dual_unrounded": -0.32855984221604034,
+          "gap": 5.439648731453417e-12,
+          "gap_tolerance": 2.3981669153648685e-07,
+          "roundoff_allowance": 3.577165160175978e-12,
+          "native_q": -2.0816681711721685e-17,
+          "N0": 1.0696070731506908,
+          "native_feasibility_tolerance": 2.069607073150691e-09,
+          "native_multiplier": 8.260875658600416e-06,
+          "linear_residual": 3.198755989364589e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 5.626344000621642e-05,
+          "complementarity": -1.719640192451941e-22,
+          "patient_weights": [
+            0.2070101478437705,
+            0.0011038969339833462,
+            0.17667427474773226,
+            0.22273474889225367,
+            0.21104966480963464,
+            0.18142726677262566
+          ],
+          "report_losses": [
+            -0.11179942361620626,
+            -5.3457206524820915,
+            -0.27025945751921593,
+            -0.03858564244774751,
+            -0.09247375505615785,
+            -0.24371239972538103
+          ],
+          "coefficient_norm": 0.034039846599683836
+        }
+      }
+    }
+  ],
+  "predictions": [
+    {
+      "model": "36a544dac3bc20b88b3dc1dd",
+      "recipient": "B1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "774866ea5e7ef600015f98c0",
+      "recipient": "B1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "60e95d1f0d8b4484a1dffa3d",
+      "recipient": "B1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "476720b18d48e90f60221bbf",
+      "recipient": "B1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "67412ecfcfaab0c6e22a4176",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "36a544dac3bc20b88b3dc1dd",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "774866ea5e7ef600015f98c0",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "60e95d1f0d8b4484a1dffa3d",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "476720b18d48e90f60221bbf",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "bb9f18f21475c8923e4a3cd1",
+      "recipient": "B1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "024da73074f9b7ef1028371c",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "871be9bb2ca4b49e5ab2b658",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "c55c7937d4f2914e42c6c572",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "e04afbd817f7f017bb6ffe50",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "40830b146937274c75c2c930",
+      "recipient": "C1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "9b94386c2d94ee5097a0abad",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "5d4c7b5e127c7ebbb35d025c",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "808346d430c6b5e15ea9b5b2",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "12a11bd2e66534f3964eb1f3",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "0cb9aad0b376692c5bfd7f07",
+      "recipient": "D1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "6dfa5def78a72b7a79bfa93c",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "358dc2c683e6a0c356987de3",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "d0671006d1fa07d4317230e0",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "d9109948c2a1b8be50a2fb58",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "c45289e2117b2256a62059d3",
+      "recipient": "E1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "82d44418c51aa3c5f063ec94",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "def0d7fe2effadf3e7fdca24",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "8d898f9bf8f601c073e4f163",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "0622f3bba23cd5f209c2ac28",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "1e80bf193ed45fbc828a5627",
+      "recipient": "F1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "3ca64b106b11484c87776b2f",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "546627f57d322cb8d09e4050",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "7e25b05aae25c55b08e1e55d",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "f3e5ff17db2629ad51879b9b",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "760e421438fa1362327fd2d0",
+      "recipient": "G2",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "114742c1dc7c307f0c07dc4d",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "cdad349af0cc46e666765b11",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "d55e970e51a642823ba399f6",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "8d667c87ce8d9406fab42e05",
+      "recipient": "A1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "bc3d88c5b0ab8229c7ba6a5e",
+      "recipient": "H1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    }
+  ],
+  "selections": [
+    {
+      "held": "A1",
+      "tuner": "B1",
+      "arm": "RELATIVE_REPORT_DRO",
+      "inner": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "selected_index": 1,
+      "options": [
+        {
+          "lambda": 0.01,
+          "tau": 0.1,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": -1.3219305630106624,
+            "observed_gradient": -2.1781030520313127,
+            "squared_error": 0.7330313309558156,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": -1.3219305630106624,
+              "squared_error": 0.7330313309558156,
+              "outside_fraction_rows": 0
+            }
+          }
+        },
+        {
+          "lambda": 0.01,
+          "tau": 1.0,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": -1.3219306155502308,
+            "observed_gradient": -2.1781030520313127,
+            "squared_error": 0.7330312409899522,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": -1.3219306155502308,
+              "squared_error": 0.7330312409899522,
+              "outside_fraction_rows": 0
+            }
+          }
+        },
+        {
+          "lambda": 1.0,
+          "tau": 0.1,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": -1.3218514091717215,
+            "observed_gradient": -2.1781030520313127,
+            "squared_error": 0.7331668758997489,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": -1.3218514091717215,
+              "squared_error": 0.7331668758997489,
+              "outside_fraction_rows": 0
+            }
+          }
+        },
+        {
+          "lambda": 1.0,
+          "tau": 1.0,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": -1.3217613048019083,
+            "observed_gradient": -2.1781030520313127,
+            "squared_error": 0.7333211880479091,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": -1.3217613048019083,
+              "squared_error": 0.7333211880479091,
+              "outside_fraction_rows": 0
+            }
+          }
+        }
+      ],
+      "selected": {
+        "lambda": 0.01,
+        "tau": 1.0,
+        "alpha": 1.0,
+        "score": {
+          "available": true,
+          "prediction_available": true,
+          "native_field_available": true,
+          "predicted_gradient": -1.3219306155502308,
+          "observed_gradient": -2.1781030520313127,
+          "squared_error": 0.7330312409899522,
+          "raw_fitting_field_diagnostic": {
+            "predicted_gradient": -1.3219306155502308,
+            "squared_error": 0.7330312409899522,
+            "outside_fraction_rows": 0
+          }
+        }
+      }
+    },
+    {
+      "held": "B1",
+      "tuner": "A1",
+      "arm": "RELATIVE_REPORT_DRO",
+      "inner": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer": [
+        "A1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "selected_index": 1,
+      "options": [
+        {
+          "lambda": 0.01,
+          "tau": 0.1,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": -0.22062056247893966,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.03957934598307018,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": -0.2186663448365847,
+              "squared_error": 0.03880559900362587,
+              "outside_fraction_rows": 30
+            }
+          }
+        },
+        {
+          "lambda": 0.01,
+          "tau": 1.0,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": -0.22061912930941827,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.0395787757396251,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": -0.21866478922264762,
+              "squared_error": 0.0388049861210112,
+              "outside_fraction_rows": 30
+            }
+          }
+        },
+        {
+          "lambda": 1.0,
+          "tau": 0.1,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": -0.22084487162182587,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.03966864692518302,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": -0.21891401671761382,
+              "squared_error": 0.03890323879022557,
+              "outside_fraction_rows": 30
+            }
+          }
+        },
+        {
+          "lambda": 1.0,
+          "tau": 1.0,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": -0.22070999038464115,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.03961493655453706,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": -0.21876715758353213,
+              "squared_error": 0.03884532764866965,
+              "outside_fraction_rows": 30
+            }
+          }
+        }
+      ],
+      "selected": {
+        "lambda": 0.01,
+        "tau": 1.0,
+        "alpha": 1.0,
+        "score": {
+          "available": true,
+          "prediction_available": true,
+          "native_field_available": true,
+          "predicted_gradient": -0.22061912930941827,
+          "observed_gradient": -0.021674976996199715,
+          "squared_error": 0.0395787757396251,
+          "raw_fitting_field_diagnostic": {
+            "predicted_gradient": -0.21866478922264762,
+            "squared_error": 0.0388049861210112,
+            "outside_fraction_rows": 30
+          }
+        }
+      }
+    },
+    {
+      "held": "C1",
+      "tuner": "A1",
+      "arm": "RELATIVE_REPORT_DRO",
+      "inner": [
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer": [
+        "A1",
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "selected_index": 2,
+      "options": [
+        {
+          "lambda": 0.01,
+          "tau": 0.1,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": 0.06664024982605675,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.007799579288666608,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": 0.1304452384420729,
+              "squared_error": 0.023140559944986476,
+              "outside_fraction_rows": 93
+            }
+          }
+        },
+        {
+          "lambda": 0.01,
+          "tau": 1.0,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": 0.06697882728332408,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.007859497013232112,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": 0.21216984760878782,
+              "squared_error": 0.05468340199453738,
+              "outside_fraction_rows": 199
+            }
+          }
+        },
+        {
+          "lambda": 1.0,
+          "tau": 0.1,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": 0.022260752536428702,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.001930348329564277,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": 0.05871841080384084,
+              "squared_error": 0.00646309680196771,
+              "outside_fraction_rows": 106
+            }
+          }
+        },
+        {
+          "lambda": 1.0,
+          "tau": 1.0,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": 0.06613450379940322,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.0077105049175933615,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": 0.2105353918739211,
+              "squared_error": 0.05392165541079757,
+              "outside_fraction_rows": 199
+            }
+          }
+        }
+      ],
+      "selected": {
+        "lambda": 1.0,
+        "tau": 0.1,
+        "alpha": 1.0,
+        "score": {
+          "available": true,
+          "prediction_available": true,
+          "native_field_available": true,
+          "predicted_gradient": 0.022260752536428702,
+          "observed_gradient": -0.021674976996199715,
+          "squared_error": 0.001930348329564277,
+          "raw_fitting_field_diagnostic": {
+            "predicted_gradient": 0.05871841080384084,
+            "squared_error": 0.00646309680196771,
+            "outside_fraction_rows": 106
+          }
+        }
+      }
+    },
+    {
+      "held": "D1",
+      "tuner": "A1",
+      "arm": "RELATIVE_REPORT_DRO",
+      "inner": [
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer": [
+        "A1",
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "selected_index": 1,
+      "options": [
+        {
+          "lambda": 0.01,
+          "tau": 0.1,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": -0.011399468029474051,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.00010558608452525953,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": -0.00759161410323933,
+              "squared_error": 0.0001983411103748135,
+              "outside_fraction_rows": 258
+            }
+          }
+        },
+        {
+          "lambda": 0.01,
+          "tau": 1.0,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": -0.011401704819478985,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.00010554012121698428,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": -0.007574094557892077,
+              "squared_error": 0.00019883488553897277,
+              "outside_fraction_rows": 258
+            }
+          }
+        },
+        {
+          "lambda": 1.0,
+          "tau": 0.1,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": -0.011138899304957236,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.00011100893311589746,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": -0.009308214857828696,
+              "squared_error": 0.00015293680578704695,
+              "outside_fraction_rows": 259
+            }
+          }
+        },
+        {
+          "lambda": 1.0,
+          "tau": 1.0,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": -0.011377829611383448,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.00010603124426462849,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": -0.007668579130861838,
+              "squared_error": 0.00019617918116214146,
+              "outside_fraction_rows": 258
+            }
+          }
+        }
+      ],
+      "selected": {
+        "lambda": 0.01,
+        "tau": 1.0,
+        "alpha": 1.0,
+        "score": {
+          "available": true,
+          "prediction_available": true,
+          "native_field_available": true,
+          "predicted_gradient": -0.011401704819478985,
+          "observed_gradient": -0.021674976996199715,
+          "squared_error": 0.00010554012121698428,
+          "raw_fitting_field_diagnostic": {
+            "predicted_gradient": -0.007574094557892077,
+            "squared_error": 0.00019883488553897277,
+            "outside_fraction_rows": 258
+          }
+        }
+      }
+    },
+    {
+      "held": "E1",
+      "tuner": "A1",
+      "arm": "RELATIVE_REPORT_DRO",
+      "inner": [
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "selected_index": 2,
+      "options": [
+        {
+          "lambda": 0.01,
+          "tau": 0.1,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": 0.011957464709005803,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.0011311411350540474,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": 0.05592357180948672,
+              "squared_error": 0.0060215347767485,
+              "outside_fraction_rows": 185
+            }
+          }
+        },
+        {
+          "lambda": 0.01,
+          "tau": 1.0,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": 0.0808097396428847,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.010503117144593425,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": 0.18789132195128647,
+              "squared_error": 0.04391803365454715,
+              "outside_fraction_rows": 149
+            }
+          }
+        },
+        {
+          "lambda": 1.0,
+          "tau": 0.1,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": -0.008232157020659433,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.00018070940889478482,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": 0.013092654529357482,
+              "squared_error": 0.0012087882018969186,
+              "outside_fraction_rows": 152
+            }
+          }
+        },
+        {
+          "lambda": 1.0,
+          "tau": 1.0,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": 0.079647776272611,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.010266300329972295,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": 0.18619838932339838,
+              "squared_error": 0.043211336425041824,
+              "outside_fraction_rows": 149
+            }
+          }
+        }
+      ],
+      "selected": {
+        "lambda": 1.0,
+        "tau": 0.1,
+        "alpha": 1.0,
+        "score": {
+          "available": true,
+          "prediction_available": true,
+          "native_field_available": true,
+          "predicted_gradient": -0.008232157020659433,
+          "observed_gradient": -0.021674976996199715,
+          "squared_error": 0.00018070940889478482,
+          "raw_fitting_field_diagnostic": {
+            "predicted_gradient": 0.013092654529357482,
+            "squared_error": 0.0012087882018969186,
+            "outside_fraction_rows": 152
+          }
+        }
+      }
+    },
+    {
+      "held": "F1",
+      "tuner": "A1",
+      "arm": "RELATIVE_REPORT_DRO",
+      "inner": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "outer": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "selected_index": 2,
+      "options": [
+        {
+          "lambda": 0.01,
+          "tau": 0.1,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": 0.0954983072318217,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.013729578536780694,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": 0.20842471994162204,
+              "squared_error": 0.05294587053087742,
+              "outside_fraction_rows": 175
+            }
+          }
+        },
+        {
+          "lambda": 0.01,
+          "tau": 1.0,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": 0.16976951697826737,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.03665099427313977,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": 0.30064898000510204,
+              "squared_error": 0.10389273325697701,
+              "outside_fraction_rows": 125
+            }
+          }
+        },
+        {
+          "lambda": 1.0,
+          "tau": 0.1,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": 0.07060584118455983,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.008515749404110401,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": 0.14944850118327666,
+              "squared_error": 0.029283244784241727,
+              "outside_fraction_rows": 155
+            }
+          }
+        },
+        {
+          "lambda": 1.0,
+          "tau": 1.0,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": 0.16779228931943796,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.03589784500512077,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": 0.29822607456076283,
+              "squared_error": 0.10233668278725039,
+              "outside_fraction_rows": 125
+            }
+          }
+        }
+      ],
+      "selected": {
+        "lambda": 1.0,
+        "tau": 0.1,
+        "alpha": 1.0,
+        "score": {
+          "available": true,
+          "prediction_available": true,
+          "native_field_available": true,
+          "predicted_gradient": 0.07060584118455983,
+          "observed_gradient": -0.021674976996199715,
+          "squared_error": 0.008515749404110401,
+          "raw_fitting_field_diagnostic": {
+            "predicted_gradient": 0.14944850118327666,
+            "squared_error": 0.029283244784241727,
+            "outside_fraction_rows": 155
+          }
+        }
+      }
+    },
+    {
+      "held": "G2",
+      "tuner": "A1",
+      "arm": "RELATIVE_REPORT_DRO",
+      "inner": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "outer": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "selected_index": 2,
+      "options": [
+        {
+          "lambda": 0.01,
+          "tau": 0.1,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": 0.151855438835493,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.030112805218720187,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": 0.24778566617541553,
+              "squared_error": 0.07260903821846054,
+              "outside_fraction_rows": 150
+            }
+          }
+        },
+        {
+          "lambda": 0.01,
+          "tau": 1.0,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": 0.15341076699719564,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.030655017749720778,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": 0.2490469370445287,
+              "squared_error": 0.07329035474187555,
+              "outside_fraction_rows": 149
+            }
+          }
+        },
+        {
+          "lambda": 1.0,
+          "tau": 0.1,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": 0.0997540987931524,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.014745020447056221,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": 0.2020151676469176,
+              "squared_error": 0.050037280810458745,
+              "outside_fraction_rows": 178
+            }
+          }
+        },
+        {
+          "lambda": 1.0,
+          "tau": 1.0,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": 0.152376111986838,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.030293781576181317,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": 0.24798447267788307,
+              "squared_error": 0.07271621879852919,
+              "outside_fraction_rows": 150
+            }
+          }
+        }
+      ],
+      "selected": {
+        "lambda": 1.0,
+        "tau": 0.1,
+        "alpha": 1.0,
+        "score": {
+          "available": true,
+          "prediction_available": true,
+          "native_field_available": true,
+          "predicted_gradient": 0.0997540987931524,
+          "observed_gradient": -0.021674976996199715,
+          "squared_error": 0.014745020447056221,
+          "raw_fitting_field_diagnostic": {
+            "predicted_gradient": 0.2020151676469176,
+            "squared_error": 0.050037280810458745,
+            "outside_fraction_rows": 178
+          }
+        }
+      }
+    },
+    {
+      "held": "H1",
+      "tuner": "A1",
+      "arm": "RELATIVE_REPORT_DRO",
+      "inner": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "outer": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "selected_index": 1,
+      "options": [
+        {
+          "lambda": 0.01,
+          "tau": 0.1,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": -0.22162562720429,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.03998026251863807,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": -0.22315567075297313,
+              "squared_error": 0.04059446995671071,
+              "outside_fraction_rows": 82
+            }
+          }
+        },
+        {
+          "lambda": 0.01,
+          "tau": 1.0,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": -0.027766473262121172,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 3.710632675773505e-05,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": 0.002663301391912261,
+              "squared_error": 0.0005923517948972386,
+              "outside_fraction_rows": 177
+            }
+          }
+        },
+        {
+          "lambda": 1.0,
+          "tau": 0.1,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": -0.24467633604029113,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.04972960613551177,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": -0.2531505488128392,
+              "squared_error": 0.05358094034784023,
+              "outside_fraction_rows": 88
+            }
+          }
+        },
+        {
+          "lambda": 1.0,
+          "tau": 1.0,
+          "alpha": 1.0,
+          "score": {
+            "available": true,
+            "prediction_available": true,
+            "native_field_available": true,
+            "predicted_gradient": -0.034869962766484075,
+            "observed_gradient": -0.021674976996199715,
+            "squared_error": 0.00017410764947800675,
+            "raw_fitting_field_diagnostic": {
+              "predicted_gradient": -0.007892437375479091,
+              "squared_error": 0.00018995839839673382,
+              "outside_fraction_rows": 173
+            }
+          }
+        }
+      ],
+      "selected": {
+        "lambda": 0.01,
+        "tau": 1.0,
+        "alpha": 1.0,
+        "score": {
+          "available": true,
+          "prediction_available": true,
+          "native_field_available": true,
+          "predicted_gradient": -0.027766473262121172,
+          "observed_gradient": -0.021674976996199715,
+          "squared_error": 3.710632675773505e-05,
+          "raw_fitting_field_diagnostic": {
+            "predicted_gradient": 0.002663301391912261,
+            "squared_error": 0.0005923517948972386,
+            "outside_fraction_rows": 177
+          }
+        }
+      }
+    }
+  ],
+  "shrink": []
+}

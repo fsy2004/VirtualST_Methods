@@ -294,3 +294,9 @@ tests/test_m1_query_risk_affine_runner.py -text
 literature/innovation_20261001/cs_coherent_gradient_primary_read_v001.md whitespace=-blank-at-eof
 workstreams/method_innovation/reconstruction_20261001/CS_COHERENT_GRADIENT_RECONSTRUCTION_v001.md whitespace=-blank-at-eof
 workstreams/method_innovation/reconstruction_20261001/CS_COHERENT_GRADIENT_RECONSTRUCTION_v001.json whitespace=-blank-at-eof
+
+# D136 preserve exact primary-reading/original MD byte pins; immutable EOF blanks.
+literature/innovation_20261002/root_post_relative_competition_v001.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+workstreams/method_innovation/post_relative_risk_20261002/*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+workstreams/method_innovation/post_relative_risk_20261002/C_ORIGINAL_v001.json whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+workstreams/method_innovation/post_relative_risk_20261002/C_ORIGINAL_v001.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof

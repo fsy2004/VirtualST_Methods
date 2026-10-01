@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-10-01T22:11:52.294147+00:00",
+  "status": "BOTH_ORIGINALS_FROZEN_ROOT_FULL_OPERATIVE_INTAKE_TEXT_ONLY_CRITIC_RELEASE",
+  "original_pair_hashes": {
+    "B_ORIGINAL_v001.json": "f33ae59e3d0999c4ce5f71d3fff192502ae3ed89e7a962dedaf23f5dfae3e44d",
+    "B_ORIGINAL_v001.md": "9f02af2e99013dd5c33d959582e7d3e97018115b54b36ac8d6c10696d1e5d947",
+    "C_ORIGINAL_v001.json": "99ece723b45fcbfcfbb35f84e9282cbe0967e6bcb7c0b3ceb4488985b4ddb796",
+    "C_ORIGINAL_v001.md": "b727fc84d8feb9e5852a20d1b192b96ab50adbc2b7971afc2ffc01d6b5bd088d"
+  },
+  "root_read_depth": "Entire two MDs; all B candidate/provenance and C original/provenance/count/prompt/refresh/source-exposure text read in bounded fields. Initial combined JSON displays truncated; missing operative sections recovered before intake. No paper-full/source-execution claim.",
+  "source_reference_checks": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "98e2da2bc834f30ebfa9b0a95f233845b629821660f7015bd21f0621931e9875",
+      "bytes": 11109,
+      "resolution": "CURRENT_EXACT_BYTES"
+    },
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "bytes": 32877,
+      "resolution": "CURRENT_EXACT_BYTES"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "0ca9d94d845cba71ce725bc6faa16c0eb8cb35d4cd1adc08769d19aa80682177",
+      "bytes": 21690,
+      "resolution": "EXACT_PLAN4.71_ARCHIVE"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "1f971e383841ee008b63463002185ecba7b156dfd8423694d5f55d6b7fcb995d",
+      "bytes": 52436,
+      "resolution": "EXACT_HISTORICAL_BYTES_AFTER_REMOVING_D136_PREPEND"
+    },
+    {
+      "path": "DECISIONS.md",
+      "sha256": "46f6d449436051510f3eaccc004e3a5d00f612271f5afa9a0ee83fa343acb3f3",
+      "bytes": 281831,
+      "resolution": "EXACT_HISTORICAL_BYTES_BEFORE_D136_APPEND"
+    },
+    {
+      "path": "workstreams/method_innovation/post_relative_risk_20261002/ROUND_ENTRY_v001.json",
+      "sha256": "39b6121f72feca1a5c62d086ce83f25eb434ef9d33024d8fe96afe0e7df35711",
+      "bytes": 2962,
+      "resolution": "CURRENT_EXACT_BYTES"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/RELATIVE_RISK_REAL_RESULT_v002.json",
+      "sha256": "d740410d9d61125ff9f20584b086777b60a6c278b351c174d921b6a1ea3cc6d8",
+      "bytes": 14577,
+      "resolution": "CURRENT_EXACT_BYTES"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/INTEGRATED_CRITIC_EVALUATOR_v001.json",
+      "sha256": "1ea59f87dbabfc4f75e0508dca1c41c2b4890c8676f012bbe674a08636dab850",
+      "bytes": 48428,
+      "resolution": "CURRENT_EXACT_BYTES"
+    },
+    {
+      "path": "src/m1_relative_risk_learner_v2.py",
+      "sha256": "85472ec7c8035e69117e52a7057f9117a932205b15eecb4e7f4b2ed512966ce6",
+      "bytes": 26691,
+      "resolution": "CURRENT_EXACT_BYTES"
+    },
+    {
+      "path": "literature/innovation_20261002/root_post_relative_competition_v001.md",
+      "sha256": "ee35b3fcdd3d37abf5901e32992772db9384080d13cd25d9f0d336247bae6f43",
+      "bytes": 2990,
+      "resolution": "CURRENT_EXACT_BYTES"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/LANE_B_ORIGINAL_v001.json",
+      "sha256": "c77693f3afd7e4e6e9525604bc352bc73c8440b8d0cc9de097314c2884f93df5",
+      "bytes": 34933,
+      "resolution": "CURRENT_EXACT_BYTES"
+    },
+    {
+      "path": "archive/20261001_method_reconstruction/PLAN4.71_before_relative_gate_stop.md",
+      "sha256": "0ca9d94d845cba71ce725bc6faa16c0eb8cb35d4cd1adc08769d19aa80682177",
+      "bytes": 21690,
+      "resolution": "CURRENT_EXACT_BYTES"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/LANE_A_ORIGINAL_v001.json",
+      "sha256": "62d58ed2f58aedcd136932465344fb3641d38d5f4ca1d4c1c661a59916c553fc",
+      "bytes": 48141,
+      "resolution": "CURRENT_EXACT_BYTES"
+    },
+    {
+      "path": "src/m1_soft_reference_data.py",
+      "sha256": "d3ea8a6eee437d7b66270ce054394f525627567e9e50058a974831d5e7f6a946",
+      "bytes": 4812,
+      "resolution": "CURRENT_EXACT_BYTES"
+    },
+    {
+      "path": "src/m1_soft_reference_learner.py",
+      "sha256": "ff60c969b81085ace314f91aa60217f73e517377ce4d9372495ed2c76c05a549",
+      "bytes": 34595,
+      "resolution": "CURRENT_EXACT_BYTES"
+    },
+    {
+      "path": "manifests/context_recovery_hub_v091.json",
+      "sha256": "0f4fdab88bd66fe746fd726e458e97951b952e439d8c357ee33f5053befad47e",
+      "bytes": 2358,
+      "resolution": "CURRENT_EXACT_BYTES"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "a1153b9c8c4a62d97a0c1b3161e9d3e790c127561f6b67b420a778c1dd5db59b",
+      "bytes": 18749,
+      "resolution": "CURRENT_EXACT_BYTES"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "2131376aa2efff1f058f220c120134bb61e813f3a0cc7ccc64e08a8e8ec6e318",
+      "bytes": 53341,
+      "resolution": "CURRENT_EXACT_BYTES"
+    },
+    {
+      "path": "DECISIONS.md",
+      "sha256": "0528dccd1229d232d5b27fee81e9c8e1c7cbea147e82e34db4adb0c04fdeb751",
+      "bytes": 283783,
+      "resolution": "CURRENT_EXACT_BYTES"
+    },
+    {
+      "path": "manifests/context_recovery_hub_v092.json",
+      "sha256": "908a5a7ab15df2abd1d89290ff20795ee432d6908f858d81b1f2b1efeadc0310",
+      "bytes": 3778,
+      "resolution": "CURRENT_EXACT_BYTES"
+    }
+  ],
+  "unique_source_reference_pins_verified": 20,
+  "mismatches": 0,
+  "historical_mutable_pin_scope": "Historical STATE/DECISIONS bytes reconstructed ONLY by removing recorded D136 prepend/append; exact SHA verified. They are observations, not current status/source release locks. Current PLAN4.72 remains operative; B historical4.71 entry resolved exact archive.",
+  "generation_budget": {
+    "originals_used": 2,
+    "originals_max": 2,
+    "conceptual_revisions_used": 0,
+    "conceptual_revisions_max": 1,
+    "independent_critic_dispatched": 1,
+    "independent_critic_max": 1,
+    "working_selections_used": 0,
+    "working_selections_max": 1,
+    "new_numeric_or_code_release": 0
+  },
+  "independence": "Both authors report zero current sibling-original reads before freeze. Root preliminary feedback common bounded source exposure and lane-specific adverse cases retained verbatim. Critic preparation confirmed ZERO current-original opens before this release.",
+  "root_preliminary_adjudication": {
+    "B": "Conventional interval-constrained mean QCQP, changed objective and feasible organization. Guard-only cause refuted by already-negative training excesses; ordinary mean/shrink/hard-max can absorb. Raw no-harm is not held or clipped guarantee.",
+    "C": "Known component-gauge Hodge transfer; direct same-edge decoder exact alias, coherent attenuation example conditional/no real defect. Strong same-capacity native-loss and edgeKRR opponents essential; missing offsets/noise amplification remain."
+  },
+  "critic_release": "May now fully read exact BOTH originals and source pins. ONE independent integrated critic/evaluator recommends at most one provisional working method or closure, not mandatory winner; no numeric/source/card/core/Git release.",
+  "coverage_limits": "Original equations/witnesses are text hypotheses, zero new empirical advantage. Existing V2 gatefail/three UNKNOWN controls/adaptive source/identity/pretraining/ncal0/no confirmation/cost/fullN3 unchanged.",
+  "recovery": "manifests/context_recovery_hub_v092.json",
+  "C_record_writer_failure": "Windows error206 before process creation; no scientific action/file write; successful pair frozen."
+}

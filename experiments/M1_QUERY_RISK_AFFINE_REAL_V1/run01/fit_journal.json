@@ -1,0 +1,1939 @@
+[
+  {
+    "key": "ca15e20eea100ec542a4",
+    "signature": {
+      "fitting": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 0.01,
+      "configuration": {
+        "alpha": 0.01,
+        "component_weight": 1.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "image_transformations": 6,
+      "sufficient_statistic_requests": 1,
+      "ROW_packet_attempts": 6,
+      "row_closed_form_calls": 6,
+      "sufficient_response_preparations": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 6.537237080218008e-16,
+      "objective": 0.8934050416734689,
+      "feature_trace": 75.98831085427524,
+      "rho": 0.0099984619545099,
+      "c_F": 0.106014386966271,
+      "lambda_effective": 9.432682003039409,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/ca15e20eea100ec542a4__model.npz",
+      "sha256": "c47c739c6f93e8eb0c107b6ceb0ad72c37a078726816d0dbb047c4c55d5af0ef",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 0.01,
+        "component_weight_present": true,
+        "component_weight": 1.0,
+        "tau": 0.5,
+        "sigma": 0.0003450403362635295,
+        "mean_y_F": 0.00017088320493641716,
+        "feature_trace": 75.98831085427524,
+        "rho": 0.0099984619545099,
+        "c_F": 0.106014386966271,
+        "rbar": 0.00771664027501547,
+        "intercept": 0.007403476213625042,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "74f382b4d63d665013a0",
+    "signature": {
+      "fitting": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 0.01,
+      "configuration": {
+        "alpha": 0.01,
+        "component_weight": 10.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "sufficient_statistic_requests": 1,
+      "sufficient_statistic_cache_hits": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 6.541345217422487e-16,
+      "objective": 0.8934050927491053,
+      "feature_trace": 75.98831085427524,
+      "rho": 0.0099984619545099,
+      "c_F": 0.106014386966271,
+      "lambda_effective": 94.32682003039407,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/74f382b4d63d665013a0__model.npz",
+      "sha256": "be7fb7b27ae8908c42ca841734248fdde9ac81cdd120b058f059b8ee62839527",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 0.01,
+        "component_weight_present": true,
+        "component_weight": 10.0,
+        "tau": 0.5,
+        "sigma": 0.0003450403362635295,
+        "mean_y_F": 0.00017088320493641716,
+        "feature_trace": 75.98831085427524,
+        "rho": 0.0099984619545099,
+        "c_F": 0.106014386966271,
+        "rbar": 0.00771664027501547,
+        "intercept": 0.007403466686652239,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "adbd2e03762f534c2d8d",
+    "signature": {
+      "fitting": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 1.0,
+      "configuration": {
+        "alpha": 1.0,
+        "component_weight": 1.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "sufficient_statistic_requests": 1,
+      "sufficient_statistic_cache_hits": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 3.268618540109004e-16,
+      "objective": 0.9506880373083926,
+      "feature_trace": 75.98831085427524,
+      "rho": 0.99984619545099,
+      "c_F": 0.106014386966271,
+      "lambda_effective": 9.432682003039409,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/adbd2e03762f534c2d8d__model.npz",
+      "sha256": "c7db9e242c16d19341020c53e83437de0cfb7d455f5ab39c5469fa0b7e820cf0",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 1.0,
+        "component_weight_present": true,
+        "component_weight": 1.0,
+        "tau": 0.5,
+        "sigma": 0.0003450403362635295,
+        "mean_y_F": 0.00017088320493641716,
+        "feature_trace": 75.98831085427524,
+        "rho": 0.99984619545099,
+        "c_F": 0.106014386966271,
+        "rbar": 0.00771664027501547,
+        "intercept": 0.007504295626870558,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "a8db9dc049cd64831ca2",
+    "signature": {
+      "fitting": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 1.0,
+      "configuration": {
+        "alpha": 1.0,
+        "component_weight": 10.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "sufficient_statistic_requests": 1,
+      "sufficient_statistic_cache_hits": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 3.171561317538175e-16,
+      "objective": 0.9506998785486709,
+      "feature_trace": 75.98831085427524,
+      "rho": 0.99984619545099,
+      "c_F": 0.106014386966271,
+      "lambda_effective": 94.32682003039407,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/a8db9dc049cd64831ca2__model.npz",
+      "sha256": "0679f6f8b03426ca3f85ebf9893f3f03ee6b79adf14308c4311eeabb68ca5508",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 1.0,
+        "component_weight_present": true,
+        "component_weight": 10.0,
+        "tau": 0.5,
+        "sigma": 0.0003450403362635295,
+        "mean_y_F": 0.00017088320493641716,
+        "feature_trace": 75.98831085427524,
+        "rho": 0.99984619545099,
+        "c_F": 0.106014386966271,
+        "rbar": 0.00771664027501547,
+        "intercept": 0.00750421831022236,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "092a44ba34450d93edfe",
+    "signature": {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 0.01,
+      "configuration": {
+        "alpha": 0.01,
+        "component_weight": 1.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "image_transformations": 7,
+      "sufficient_statistic_requests": 1,
+      "ROW_packet_attempts": 7,
+      "row_closed_form_calls": 7,
+      "sufficient_response_preparations": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 3.2645171044328485e-16,
+      "objective": 0.9188669330591073,
+      "feature_trace": 75.97864213984509,
+      "rho": 0.009997189755242776,
+      "c_F": 0.13123638003933807,
+      "lambda_effective": 7.619838338273658,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/092a44ba34450d93edfe__model.npz",
+      "sha256": "6fad578a94d528a52c742e73aff48246a289585d29df62ad3989724de55aa375",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 0.01,
+        "component_weight_present": true,
+        "component_weight": 1.0,
+        "tau": 0.5,
+        "sigma": 0.00046506816255183214,
+        "mean_y_F": 0.000200570343693909,
+        "feature_trace": 75.97864213984509,
+        "rho": 0.009997189755242776,
+        "c_F": 0.13123638003933807,
+        "rbar": -0.024259378782982507,
+        "intercept": -0.024456887634423885,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "95f83bd6a9208c5eb9fa",
+    "signature": {
+      "fitting": [
+        "A1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 0.01,
+      "configuration": {
+        "alpha": 0.01,
+        "component_weight": 1.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "image_transformations": 7,
+      "sufficient_statistic_requests": 1,
+      "ROW_packet_attempts": 7,
+      "row_closed_form_calls": 7,
+      "sufficient_response_preparations": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 7.555346326006515e-16,
+      "objective": 0.8764135857647724,
+      "feature_trace": 75.99936565754489,
+      "rho": 0.009999916533887484,
+      "c_F": 0.09580562357656708,
+      "lambda_effective": 10.437800649570514,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/95f83bd6a9208c5eb9fa__model.npz",
+      "sha256": "62b521738561f4db750a0328009230d40a5dcc7cb6333aaf1ba15975bf5eec33",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 0.01,
+        "component_weight_present": true,
+        "component_weight": 1.0,
+        "tau": 0.5,
+        "sigma": 0.0003259517647666984,
+        "mean_y_F": 0.00015003534944762014,
+        "feature_trace": 75.99936565754489,
+        "rho": 0.009999916533887484,
+        "c_F": 0.09580562357656708,
+        "rbar": -0.04518901967431683,
+        "intercept": -0.04570850320333638,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "9354110cc70c484c6b0a",
+    "signature": {
+      "fitting": [
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 0.01,
+      "configuration": {
+        "alpha": 0.01,
+        "component_weight": 1.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "image_transformations": 6,
+      "sufficient_statistic_requests": 1,
+      "ROW_packet_attempts": 6,
+      "row_closed_form_calls": 6,
+      "sufficient_response_preparations": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 9.070379079023994e-16,
+      "objective": 0.9283373426294765,
+      "feature_trace": 75.98728066630538,
+      "rho": 0.009998326403461233,
+      "c_F": 0.13123638003933807,
+      "lambda_effective": 7.619838338273658,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/9354110cc70c484c6b0a__model.npz",
+      "sha256": "a71448a3bedb131fc9d67ab05e17644bceb462c4cfe9b81348cc6c4935f00025",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 0.01,
+        "component_weight_present": true,
+        "component_weight": 1.0,
+        "tau": 0.5,
+        "sigma": 0.00048556985669282,
+        "mean_y_F": 0.00020440683544953659,
+        "feature_trace": 75.98728066630538,
+        "rho": 0.009998326403461233,
+        "c_F": 0.13123638003933807,
+        "rbar": -0.014378116100770782,
+        "intercept": -0.014513975977815655,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "d2b0cac6728874b4348b",
+    "signature": {
+      "fitting": [
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 0.01,
+      "configuration": {
+        "alpha": 0.01,
+        "component_weight": 10.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "sufficient_statistic_requests": 1,
+      "sufficient_statistic_cache_hits": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 5.053184745385858e-16,
+      "objective": 0.9283488984291015,
+      "feature_trace": 75.98728066630538,
+      "rho": 0.009998326403461233,
+      "c_F": 0.13123638003933807,
+      "lambda_effective": 76.19838338273658,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/d2b0cac6728874b4348b__model.npz",
+      "sha256": "162a4487e5490191d70506b32c1f87f386599892c896da99f31b7ad1a983c3db",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 0.01,
+        "component_weight_present": true,
+        "component_weight": 10.0,
+        "tau": 0.5,
+        "sigma": 0.00048556985669282,
+        "mean_y_F": 0.00020440683544953659,
+        "feature_trace": 75.98728066630538,
+        "rho": 0.009998326403461233,
+        "c_F": 0.13123638003933807,
+        "rbar": -0.014378116100770782,
+        "intercept": -0.014513725540751704,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "e2f8ba6ac17fbd9e08fd",
+    "signature": {
+      "fitting": [
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 1.0,
+      "configuration": {
+        "alpha": 1.0,
+        "component_weight": 1.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "sufficient_statistic_requests": 1,
+      "sufficient_statistic_cache_hits": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 2.4737397488247253e-16,
+      "objective": 0.9788522425592237,
+      "feature_trace": 75.98728066630538,
+      "rho": 0.9998326403461234,
+      "c_F": 0.13123638003933807,
+      "lambda_effective": 7.619838338273658,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/e2f8ba6ac17fbd9e08fd__model.npz",
+      "sha256": "ac1a490afc0d4da923d4c9ae74112753b42e22504c4b535c7bbc80dc327f4080",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 1.0,
+        "component_weight_present": true,
+        "component_weight": 1.0,
+        "tau": 0.5,
+        "sigma": 0.00048556985669282,
+        "mean_y_F": 0.00020440683544953659,
+        "feature_trace": 75.98728066630538,
+        "rho": 0.9998326403461234,
+        "c_F": 0.13123638003933807,
+        "rbar": -0.014378116100770782,
+        "intercept": -0.014364776878236903,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "f6bef6b4a82bf65abacd",
+    "signature": {
+      "fitting": [
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 1.0,
+      "configuration": {
+        "alpha": 1.0,
+        "component_weight": 10.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "sufficient_statistic_requests": 1,
+      "sufficient_statistic_cache_hits": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 4.331301210330735e-16,
+      "objective": 0.9802211556576701,
+      "feature_trace": 75.98728066630538,
+      "rho": 0.9998326403461234,
+      "c_F": 0.13123638003933807,
+      "lambda_effective": 76.19838338273658,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/f6bef6b4a82bf65abacd__model.npz",
+      "sha256": "856c3039139723af264a839840b41723c0d5f5874a93be66a0e494eae8a493c0",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 1.0,
+        "component_weight_present": true,
+        "component_weight": 10.0,
+        "tau": 0.5,
+        "sigma": 0.00048556985669282,
+        "mean_y_F": 0.00020440683544953659,
+        "feature_trace": 75.98728066630538,
+        "rho": 0.9998326403461234,
+        "c_F": 0.13123638003933807,
+        "rbar": -0.014378116100770782,
+        "intercept": -0.01436281721074747,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "b85932eebc93d23354b0",
+    "signature": {
+      "fitting": [
+        "A1",
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 0.01,
+      "configuration": {
+        "alpha": 0.01,
+        "component_weight": 1.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "image_transformations": 7,
+      "sufficient_statistic_requests": 1,
+      "ROW_packet_attempts": 7,
+      "row_closed_form_calls": 7,
+      "sufficient_response_preparations": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 8.653893668565942e-16,
+      "objective": 0.9142988194466557,
+      "feature_trace": 76.00657449106099,
+      "rho": 0.010000865064613288,
+      "c_F": 0.11852541170240698,
+      "lambda_effective": 8.437009293085563,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/b85932eebc93d23354b0__model.npz",
+      "sha256": "4f12256189f89c8ecb8ee236a8f3254efafab14e765ee31bc4bbfc834a4dcd04",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 0.01,
+        "component_weight_present": true,
+        "component_weight": 1.0,
+        "tau": 0.5,
+        "sigma": 0.00045566488609348645,
+        "mean_y_F": 0.00017876988988743683,
+        "feature_trace": 76.00657449106099,
+        "rho": 0.010000865064613288,
+        "c_F": 0.11852541170240698,
+        "rbar": -0.049420683643638,
+        "intercept": -0.04941942590844825,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "f6c7daae32ed4596f401",
+    "signature": {
+      "fitting": [
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 0.01,
+      "configuration": {
+        "alpha": 0.01,
+        "component_weight": 1.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "image_transformations": 6,
+      "sufficient_statistic_requests": 1,
+      "ROW_packet_attempts": 6,
+      "row_closed_form_calls": 6,
+      "sufficient_response_preparations": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 3.053703094704582e-16,
+      "objective": 0.9181370360781806,
+      "feature_trace": 76.0156246451653,
+      "rho": 0.010002055874363855,
+      "c_F": 0.1354297517364541,
+      "lambda_effective": 7.383901891410073,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/f6c7daae32ed4596f401__model.npz",
+      "sha256": "2050ccce09163b9eaa26d690c29da5a838f685645ff3870d3d6353237b684321",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 0.01,
+        "component_weight_present": true,
+        "component_weight": 1.0,
+        "tau": 0.5,
+        "sigma": 0.0004900870028373661,
+        "mean_y_F": 0.00019706132416258618,
+        "feature_trace": 76.0156246451653,
+        "rho": 0.010002055874363855,
+        "c_F": 0.1354297517364541,
+        "rbar": 0.0014319092802775972,
+        "intercept": 0.0012597478994681513,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "54b76fac65a7ceac1cef",
+    "signature": {
+      "fitting": [
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 0.01,
+      "configuration": {
+        "alpha": 0.01,
+        "component_weight": 10.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "sufficient_statistic_requests": 1,
+      "sufficient_statistic_cache_hits": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 2.653819217765092e-16,
+      "objective": 0.9181416173348111,
+      "feature_trace": 76.0156246451653,
+      "rho": 0.010002055874363855,
+      "c_F": 0.1354297517364541,
+      "lambda_effective": 73.83901891410072,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/54b76fac65a7ceac1cef__model.npz",
+      "sha256": "ab2220b6cb8f2ed2843921c827c45beaf5a00a36d9bfb5313b69ec6a4bff0001",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 0.01,
+        "component_weight_present": true,
+        "component_weight": 10.0,
+        "tau": 0.5,
+        "sigma": 0.0004900870028373661,
+        "mean_y_F": 0.00019706132416258618,
+        "feature_trace": 76.0156246451653,
+        "rho": 0.010002055874363855,
+        "c_F": 0.1354297517364541,
+        "rbar": 0.0014319092802775972,
+        "intercept": 0.0012599088982998686,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "28b23526b7610ce34d0c",
+    "signature": {
+      "fitting": [
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 1.0,
+      "configuration": {
+        "alpha": 1.0,
+        "component_weight": 1.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "sufficient_statistic_requests": 1,
+      "sufficient_statistic_cache_hits": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 3.053703094704582e-16,
+      "objective": 0.9719903893279525,
+      "feature_trace": 76.0156246451653,
+      "rho": 1.0002055874363855,
+      "c_F": 0.1354297517364541,
+      "lambda_effective": 7.383901891410073,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/28b23526b7610ce34d0c__model.npz",
+      "sha256": "a048f41986f702335ec2ea73851dcc9988edcca2c78c2c0ae24a263216041594",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 1.0,
+        "component_weight_present": true,
+        "component_weight": 1.0,
+        "tau": 0.5,
+        "sigma": 0.0004900870028373661,
+        "mean_y_F": 0.00019706132416258618,
+        "feature_trace": 76.0156246451653,
+        "rho": 1.0002055874363855,
+        "c_F": 0.1354297517364541,
+        "rbar": 0.0014319092802775972,
+        "intercept": 0.0012859195153945519,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "966f883c117224c00f70",
+    "signature": {
+      "fitting": [
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 1.0,
+      "configuration": {
+        "alpha": 1.0,
+        "component_weight": 10.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "sufficient_statistic_requests": 1,
+      "sufficient_statistic_cache_hits": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 1.990364413323819e-16,
+      "objective": 0.9734565246583848,
+      "feature_trace": 76.0156246451653,
+      "rho": 1.0002055874363855,
+      "c_F": 0.1354297517364541,
+      "lambda_effective": 73.83901891410072,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/966f883c117224c00f70__model.npz",
+      "sha256": "0da2b8448073e2953da7927b2f4c2aafe4635de6eba7110426446bc3b4b95584",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 1.0,
+        "component_weight_present": true,
+        "component_weight": 10.0,
+        "tau": 0.5,
+        "sigma": 0.0004900870028373661,
+        "mean_y_F": 0.00019706132416258618,
+        "feature_trace": 76.0156246451653,
+        "rho": 1.0002055874363855,
+        "c_F": 0.1354297517364541,
+        "rbar": 0.0014319092802775972,
+        "intercept": 0.0012847551672926821,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "cc44fc0872dd2002349a",
+    "signature": {
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 0.01,
+      "configuration": {
+        "alpha": 0.01,
+        "component_weight": 1.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "image_transformations": 7,
+      "sufficient_statistic_requests": 1,
+      "ROW_packet_attempts": 7,
+      "row_closed_form_calls": 7,
+      "sufficient_response_preparations": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 4.340323583255915e-16,
+      "objective": 0.9092765502755682,
+      "feature_trace": 75.99954312718332,
+      "rho": 0.0099999398851557,
+      "c_F": 0.11933791539271359,
+      "lambda_effective": 8.379566516720443,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/cc44fc0872dd2002349a__model.npz",
+      "sha256": "3e3f094f06085def18cf05f5e62fc4791ba412d84dcd5b212e9a90f55da8fd92",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 0.01,
+        "component_weight_present": true,
+        "component_weight": 1.0,
+        "tau": 0.5,
+        "sigma": 0.0004594473353065934,
+        "mean_y_F": 0.00017247373735576504,
+        "feature_trace": 75.99954312718332,
+        "rho": 0.0099999398851557,
+        "c_F": 0.11933791539271359,
+        "rbar": -0.04425074504355878,
+        "intercept": -0.044505749910346365,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "6fbad0a2686cde8d756b",
+    "signature": {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 0.01,
+      "configuration": {
+        "alpha": 0.01,
+        "component_weight": 1.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "image_transformations": 6,
+      "sufficient_statistic_requests": 1,
+      "ROW_packet_attempts": 6,
+      "row_closed_form_calls": 6,
+      "sufficient_response_preparations": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 2.790346760381901e-16,
+      "objective": 0.9188114223547095,
+      "feature_trace": 75.98857771307294,
+      "rho": 0.009998497067509599,
+      "c_F": 0.11809465293772256,
+      "lambda_effective": 8.467783893038341,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/6fbad0a2686cde8d756b__model.npz",
+      "sha256": "124f17323d16c4de2c192e3043a9884bb8749a50802016eaf09a388789db4643",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 0.01,
+        "component_weight_present": true,
+        "component_weight": 1.0,
+        "tau": 0.5,
+        "sigma": 0.00048444994211639924,
+        "mean_y_F": 0.000212768695191522,
+        "feature_trace": 75.98857771307294,
+        "rho": 0.009998497067509599,
+        "c_F": 0.11809465293772256,
+        "rbar": -0.031138351065184172,
+        "intercept": -0.03147786171633408,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "3aff9b1eabba4a18a15b",
+    "signature": {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 0.01,
+      "configuration": {
+        "alpha": 0.01,
+        "component_weight": 10.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "sufficient_statistic_requests": 1,
+      "sufficient_statistic_cache_hits": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 1.2051060883637857e-16,
+      "objective": 0.9188203685079745,
+      "feature_trace": 75.98857771307294,
+      "rho": 0.009998497067509599,
+      "c_F": 0.11809465293772256,
+      "lambda_effective": 84.6778389303834,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/3aff9b1eabba4a18a15b__model.npz",
+      "sha256": "016590569d8a53194e48902e23c81a5e006476c0e9338764100d36ba6f5ef6f0",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 0.01,
+        "component_weight_present": true,
+        "component_weight": 10.0,
+        "tau": 0.5,
+        "sigma": 0.00048444994211639924,
+        "mean_y_F": 0.000212768695191522,
+        "feature_trace": 75.98857771307294,
+        "rho": 0.009998497067509599,
+        "c_F": 0.11809465293772256,
+        "rbar": -0.031138351065184172,
+        "intercept": -0.03147755386841363,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "523bcc5894b6f518fdb3",
+    "signature": {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 1.0,
+      "configuration": {
+        "alpha": 1.0,
+        "component_weight": 1.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "sufficient_statistic_requests": 1,
+      "sufficient_statistic_cache_hits": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 1.3951733801909506e-16,
+      "objective": 0.9708210852874668,
+      "feature_trace": 75.98857771307294,
+      "rho": 0.9998497067509597,
+      "c_F": 0.11809465293772256,
+      "lambda_effective": 8.467783893038341,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/523bcc5894b6f518fdb3__model.npz",
+      "sha256": "94059f7193256e903a675b0e658848f752e2fa07abb7038e162cb6bb8e6a6d05",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 1.0,
+        "component_weight_present": true,
+        "component_weight": 1.0,
+        "tau": 0.5,
+        "sigma": 0.00048444994211639924,
+        "mean_y_F": 0.000212768695191522,
+        "feature_trace": 75.98857771307294,
+        "rho": 0.9998497067509597,
+        "c_F": 0.11809465293772256,
+        "rbar": -0.031138351065184172,
+        "intercept": -0.03136685895960787,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "ba88db5279a23a91e094",
+    "signature": {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 1.0,
+      "configuration": {
+        "alpha": 1.0,
+        "component_weight": 10.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "sufficient_statistic_requests": 1,
+      "sufficient_statistic_cache_hits": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 3.615318265091357e-16,
+      "objective": 0.9722940874739692,
+      "feature_trace": 75.98857771307294,
+      "rho": 0.9998497067509597,
+      "c_F": 0.11809465293772256,
+      "lambda_effective": 84.6778389303834,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/ba88db5279a23a91e094__model.npz",
+      "sha256": "e7a997e5d55bd1487629dbb028971ef81d13145afb767c9d81e5a5f7a7dc588e",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 1.0,
+        "component_weight_present": true,
+        "component_weight": 10.0,
+        "tau": 0.5,
+        "sigma": 0.00048444994211639924,
+        "mean_y_F": 0.000212768695191522,
+        "feature_trace": 75.98857771307294,
+        "rho": 0.9998497067509597,
+        "c_F": 0.11809465293772256,
+        "rbar": -0.031138351065184172,
+        "intercept": -0.03136758853856156,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "27766c4c7291faae13ab",
+    "signature": {
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 0.01,
+      "configuration": {
+        "alpha": 0.01,
+        "component_weight": 1.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "image_transformations": 7,
+      "sufficient_statistic_requests": 1,
+      "ROW_packet_attempts": 7,
+      "row_closed_form_calls": 7,
+      "sufficient_response_preparations": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 3.7763340510766025e-16,
+      "objective": 0.908250134711478,
+      "feature_trace": 75.99341018735626,
+      "rho": 0.00999913291938898,
+      "c_F": 0.10546983635372834,
+      "lambda_effective": 9.481383820926448,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/27766c4c7291faae13ab__model.npz",
+      "sha256": "953d2a0be25568548c4032c2c7c35080a9e4718f5b6681fba0217981e8e8846e",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 0.01,
+        "component_weight_present": true,
+        "component_weight": 1.0,
+        "tau": 0.5,
+        "sigma": 0.0004550553789847533,
+        "mean_y_F": 0.00018593719823771003,
+        "feature_trace": 75.99341018735626,
+        "rho": 0.00999913291938898,
+        "c_F": 0.10546983635372834,
+        "rbar": -0.03493963551885638,
+        "intercept": -0.03533418699105294,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "b3d9dfaea4da429adc88",
+    "signature": {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 0.01,
+      "configuration": {
+        "alpha": 0.01,
+        "component_weight": 1.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "image_transformations": 6,
+      "sufficient_statistic_requests": 1,
+      "ROW_packet_attempts": 6,
+      "row_closed_form_calls": 6,
+      "sufficient_response_preparations": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 4.1317530245701516e-16,
+      "objective": 0.9213502973664875,
+      "feature_trace": 75.99268787820618,
+      "rho": 0.00999903787871134,
+      "c_F": 0.155613539141857,
+      "lambda_effective": 6.426176060994294,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/b3d9dfaea4da429adc88__model.npz",
+      "sha256": "580006764c116bdfbc978c92361459dd3196c3ae600d31fe7951537204a5742b",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 0.01,
+        "component_weight_present": true,
+        "component_weight": 1.0,
+        "tau": 0.5,
+        "sigma": 0.0004908121999249117,
+        "mean_y_F": 0.00020931774163790475,
+        "feature_trace": 75.99268787820618,
+        "rho": 0.00999903787871134,
+        "c_F": 0.155613539141857,
+        "rbar": -0.008063110417762013,
+        "intercept": -0.008189738227060971,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "7f28372377cccc8ab09f",
+    "signature": {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 0.01,
+      "configuration": {
+        "alpha": 0.01,
+        "component_weight": 10.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "sufficient_statistic_requests": 1,
+      "sufficient_statistic_cache_hits": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 4.345281266622784e-16,
+      "objective": 0.9213787388954984,
+      "feature_trace": 75.99268787820618,
+      "rho": 0.00999903787871134,
+      "c_F": 0.155613539141857,
+      "lambda_effective": 64.26176060994294,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/7f28372377cccc8ab09f__model.npz",
+      "sha256": "2cd905a109a829ab5d79e4de661e9477b890c9c1d1a946a02d154e2667a9d5cc",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 0.01,
+        "component_weight_present": true,
+        "component_weight": 10.0,
+        "tau": 0.5,
+        "sigma": 0.0004908121999249117,
+        "mean_y_F": 0.00020931774163790475,
+        "feature_trace": 75.99268787820618,
+        "rho": 0.00999903787871134,
+        "c_F": 0.155613539141857,
+        "rbar": -0.008063110417762013,
+        "intercept": -0.008189450988088754,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "82cf2a7034c25858e601",
+    "signature": {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 1.0,
+      "configuration": {
+        "alpha": 1.0,
+        "component_weight": 1.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "sufficient_statistic_requests": 1,
+      "sufficient_statistic_cache_hits": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 1.6527012098280606e-16,
+      "objective": 0.9883797718203355,
+      "feature_trace": 75.99268787820618,
+      "rho": 0.999903787871134,
+      "c_F": 0.155613539141857,
+      "lambda_effective": 6.426176060994294,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/82cf2a7034c25858e601__model.npz",
+      "sha256": "f158addb5985139fa1de77ea10bf07015816c156418379490ba7de22fecead99",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 1.0,
+        "component_weight_present": true,
+        "component_weight": 1.0,
+        "tau": 0.5,
+        "sigma": 0.0004908121999249117,
+        "mean_y_F": 0.00020931774163790475,
+        "feature_trace": 75.99268787820618,
+        "rho": 0.999903787871134,
+        "c_F": 0.155613539141857,
+        "rbar": -0.008063110417762013,
+        "intercept": -0.008259105541201971,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "854bad6352c9da1a565f",
+    "signature": {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 1.0,
+      "configuration": {
+        "alpha": 1.0,
+        "component_weight": 10.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "sufficient_statistic_requests": 1,
+      "sufficient_statistic_cache_hits": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 2.8968541777485227e-16,
+      "objective": 0.9922468250908274,
+      "feature_trace": 75.99268787820618,
+      "rho": 0.999903787871134,
+      "c_F": 0.155613539141857,
+      "lambda_effective": 64.26176060994294,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/854bad6352c9da1a565f__model.npz",
+      "sha256": "142b964c1f7fac5a71028ae2fc215a7938552d2ab93d93db6d739367102be610",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 1.0,
+        "component_weight_present": true,
+        "component_weight": 10.0,
+        "tau": 0.5,
+        "sigma": 0.0004908121999249117,
+        "mean_y_F": 0.00020931774163790475,
+        "feature_trace": 75.99268787820618,
+        "rho": 0.999903787871134,
+        "c_F": 0.155613539141857,
+        "rbar": -0.008063110417762013,
+        "intercept": -0.008258461592110479,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "47cfe415a0da60331d99",
+    "signature": {
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 0.01,
+      "configuration": {
+        "alpha": 0.01,
+        "component_weight": 1.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "image_transformations": 7,
+      "sufficient_statistic_requests": 1,
+      "ROW_packet_attempts": 7,
+      "row_closed_form_calls": 7,
+      "sufficient_response_preparations": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 3.456287473718879e-16,
+      "objective": 0.9206255593373802,
+      "feature_trace": 75.97813059327052,
+      "rho": 0.009997122446482964,
+      "c_F": 0.13548494531703587,
+      "lambda_effective": 7.380893852523554,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/47cfe415a0da60331d99__model.npz",
+      "sha256": "4b81ae80f83890bbb0e31d612627d8b9e8eb4b63c812b9ceb017b16f4c371386",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 0.01,
+        "component_weight_present": true,
+        "component_weight": 1.0,
+        "tau": 0.5,
+        "sigma": 0.0004606914178645088,
+        "mean_y_F": 0.00018297923804889524,
+        "feature_trace": 75.97813059327052,
+        "rho": 0.009997122446482964,
+        "c_F": 0.13548494531703587,
+        "rbar": -0.02796008764450214,
+        "intercept": -0.0280375720361732,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "8ec2509b2cc4561cd0c3",
+    "signature": {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 0.01,
+      "configuration": {
+        "alpha": 0.01,
+        "component_weight": 1.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "image_transformations": 6,
+      "sufficient_statistic_requests": 1,
+      "ROW_packet_attempts": 6,
+      "row_closed_form_calls": 6,
+      "sufficient_response_preparations": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 2.3758579002577583e-16,
+      "objective": 0.9168520868064804,
+      "feature_trace": 75.9948511879594,
+      "rho": 0.0099993225247315,
+      "c_F": 0.14102956941438569,
+      "lambda_effective": 7.090711573129112,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/8ec2509b2cc4561cd0c3__model.npz",
+      "sha256": "046ea04ccccbc0e61e5dcd87c48ff72c8ac7c0e8e53b54920e3ee3700f4895fe",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 0.01,
+        "component_weight_present": true,
+        "component_weight": 1.0,
+        "tau": 0.5,
+        "sigma": 0.0004844941759797828,
+        "mean_y_F": 0.00022140598457664988,
+        "feature_trace": 75.9948511879594,
+        "rho": 0.0099993225247315,
+        "c_F": 0.14102956941438569,
+        "rbar": -0.0004659849405190865,
+        "intercept": -0.0008792675479564161,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "9b6d77a93eb0435bede8",
+    "signature": {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 0.01,
+      "configuration": {
+        "alpha": 0.01,
+        "component_weight": 10.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "sufficient_statistic_requests": 1,
+      "sufficient_statistic_cache_hits": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 5.524376691191437e-16,
+      "objective": 0.9168522065958413,
+      "feature_trace": 75.9948511879594,
+      "rho": 0.0099993225247315,
+      "c_F": 0.14102956941438569,
+      "lambda_effective": 70.90711573129111,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/9b6d77a93eb0435bede8__model.npz",
+      "sha256": "c278601f32e430eaf7a3af29a2dddeeb0403b2c86a2e48d09fc9a80e593aaa2f",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 0.01,
+        "component_weight_present": true,
+        "component_weight": 10.0,
+        "tau": 0.5,
+        "sigma": 0.0004844941759797828,
+        "mean_y_F": 0.00022140598457664988,
+        "feature_trace": 75.9948511879594,
+        "rho": 0.0099993225247315,
+        "c_F": 0.14102956941438569,
+        "rbar": -0.0004659849405190865,
+        "intercept": -0.0008792788652296579,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "fc0867d8571ce49b8be9",
+    "signature": {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 1.0,
+      "configuration": {
+        "alpha": 1.0,
+        "component_weight": 1.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "sufficient_statistic_requests": 1,
+      "sufficient_statistic_cache_hits": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 2.3758579002577583e-16,
+      "objective": 0.9538291462005604,
+      "feature_trace": 75.9948511879594,
+      "rho": 0.99993225247315,
+      "c_F": 0.14102956941438569,
+      "lambda_effective": 7.090711573129112,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/fc0867d8571ce49b8be9__model.npz",
+      "sha256": "883098fea973fb73e41cb135e2411f0eed72319493e164fdfab3f37774a3cd97",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 1.0,
+        "component_weight_present": true,
+        "component_weight": 1.0,
+        "tau": 0.5,
+        "sigma": 0.0004844941759797828,
+        "mean_y_F": 0.00022140598457664988,
+        "feature_trace": 75.9948511879594,
+        "rho": 0.99993225247315,
+        "c_F": 0.14102956941438569,
+        "rbar": -0.0004659849405190865,
+        "intercept": -0.0006655217090247583,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "324e46d8df2ea196fe69",
+    "signature": {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 1.0,
+      "configuration": {
+        "alpha": 1.0,
+        "component_weight": 10.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "sufficient_statistic_requests": 1,
+      "sufficient_statistic_cache_hits": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 2.7621883455957185e-16,
+      "objective": 0.9539623344813091,
+      "feature_trace": 75.9948511879594,
+      "rho": 0.99993225247315,
+      "c_F": 0.14102956941438569,
+      "lambda_effective": 70.90711573129111,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/324e46d8df2ea196fe69__model.npz",
+      "sha256": "d14dc226dda77734ef44728fe436cbb4b15a58f66d27094c1aea133ae77deff8",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 1.0,
+        "component_weight_present": true,
+        "component_weight": 10.0,
+        "tau": 0.5,
+        "sigma": 0.0004844941759797828,
+        "mean_y_F": 0.00022140598457664988,
+        "feature_trace": 75.9948511879594,
+        "rho": 0.99993225247315,
+        "c_F": 0.14102956941438569,
+        "rbar": -0.0004659849405190865,
+        "intercept": -0.0006657423549466642,
+        "reference_bank_available": true
+      }
+    }
+  },
+  {
+    "key": "c4e07a9520665278ec0b",
+    "signature": {
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "arm": "QUERY_RISK_AFFINE_OFFSET",
+      "alpha": 0.01,
+      "configuration": {
+        "alpha": 0.01,
+        "component_weight": 1.0
+      }
+    },
+    "family": "query",
+    "status": "CONVERGED",
+    "counters": {
+      "model_fit_invocations": 1,
+      "affine_cholesky_attempts": 1,
+      "affine_linear_solves": 1,
+      "affine_fresh_validations": 1,
+      "model_fit_accepted": 1,
+      "image_transformations": 7,
+      "sufficient_statistic_requests": 1,
+      "ROW_packet_attempts": 7,
+      "row_closed_form_calls": 7,
+      "sufficient_response_preparations": 1
+    },
+    "diagnostics": {
+      "relative_normal_residual": 2.6979861049650197e-16,
+      "objective": 0.9012243579216697,
+      "feature_trace": 75.98215611805232,
+      "rho": 0.009997652120796357,
+      "c_F": 0.12381776953505882,
+      "lambda_effective": 8.076385188935676,
+      "zero_trace": false,
+      "status": "CONVERGED"
+    },
+    "snapshot": {
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/c4e07a9520665278ec0b__model.npz",
+      "sha256": "69cfa486fbfe2f1ee148a6a29b0d3a4ff80aaf78463193f276b61bec88c7f5dc",
+      "metadata": {
+        "arm": "QUERY_RISK_AFFINE_OFFSET",
+        "status": "CONVERGED",
+        "accepted": true,
+        "alpha": 0.01,
+        "component_weight_present": true,
+        "component_weight": 1.0,
+        "tau": 0.5,
+        "sigma": 0.00045554204894934016,
+        "mean_y_F": 0.0001933405891392482,
+        "feature_trace": 75.98215611805232,
+        "rho": 0.009997652120796357,
+        "c_F": 0.12381776953505882,
+        "rbar": -0.023700528379948325,
+        "intercept": -0.02425304913691802,
+        "reference_bank_available": true
+      }
+    }
+  }
+]

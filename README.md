@@ -1,42 +1,18 @@
 # VirtualST Methods
 
-Research toward a substantive histology-to-spatial-expression improvement. N3 seeks useful regional molecular contrasts, gradients and heterogeneity reports on new patients under explicit information, patient-risk and physical-cost constraints. Nature Methods is a design standard, not an achieved rating.
+Research toward a clear histology-to-native-spatial-expression increment with meaningful explainable utility. D028 N3 remains selected for deeper research; Nature Methods is a design standard, not an achieved outcome. Sole repository C:/Users/fsy/Desktop/VirtualST_Methods, active root01a0f8b4-ad43-7ec2-b3fc-a6fc11a64087 after actual transferv005. All current agents gpt-6.1-sol/ultra only; runtime identity unavailable.
 
-Current phase: D128 / PLAN4.64. Computational source/resource entry accepted; one query-risk affine real card frozen (169locks/416cached bytehashes), pending exact private source sync before its one invocation. Candidate-first alias/futility preserves uncomputed slots UNKNOWN. Real benefit remains unknown; latest complete scientific comparison is audited SOFT negative. All current work gpt-6.1-sol / ultra; root sole core/card/Git.
+Current D134 / PLAN4.70: one provisional patient-relative report correction is implemented and independently accepted computationally. Four frozen originals/three lanes/one integrated critic precede selection. Current source has60/64 toy callbacks and one8fit RESOURCE fixture; no scientific utility established. Next freeze the new card, verify its metadata and private exact source commit, invoke once on the eight adaptive HER2ST roles, then audit saved results without refitting.
 
-## Current entry points
+## Active entry points
 
-- experiments/M1_QUERY_RISK_AFFINE_REAL_V1/card_v001.json and QUERY_RISK_AFFINE_FINAL_ADOPTION_v002.json / SOURCE_REVIEW_v001.md/json / RESOURCE_BUDGET_v001.json / METADATA_ENTRY_v001.json in the reconstruction workstream: exact prospective card, computational acceptance and finite resource/cache entry; no scientific result yet.
+- USER_RESEARCH_PROMPT.md, AGENTS.md, PLAN.md, STATE.md, HANDOFF_N3.md and latest DECISIONS.md govern scope/recovery/current work.
+- protocols/M1_RELATIVE_RISK_CORRECTION_IMPLEMENTATION_v001.md and M1_RELATIVE_RISK_CORRECTION_REAL_v001.md; workstreams/method_innovation/increment_20261002/ contains frozen originals, evaluator/selection, source/behavior review, resource/budget and metadata/adoption records.
+- src/m1_relative_risk_learner.py, m1_relative_risk_data.py, run_m1_relative_risk_real.py and run_m1_relative_risk_resource.py; matching tests retain numerical failures and essential boundaries.
+- experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V1/card_v001.json and run01/ are the new prospective identity/result entry; no older card is replayed.
 
-- protocols/M1_QUERY_RISK_AFFINE_IMPLEMENTATION_v001.md and M1_QUERY_RISK_AFFINE_REAL_v001.md: selected finite entry, common unit conversion, nineteen rivals, roles/futility and one frozen card/one invocation after verified private source sync.
-- workstreams/method_innovation/reconstruction_20261001/QUERY_RISK_AFFINE_ROOT_ADOPTION_v001.json and COHERENT_GRADIENT_COMPARISON_CRITIC_v001.md/json: preserved selection provenance and limits.
-- workstreams/method_innovation/reconstruction_20261001/BND_PARTIAL_STOP_ROOT_ADOPTION_v001.json and BND_PARTIAL_ADVANCE_FEASIBILITY_v001.md/json: conditional necessary-gate stop, accepted-state premise and numerical-path limits; V1 uncertainty retained.
-- experiments/M1_SOFT_REFERENCE_REAL_V1/run01/summary.json and SOFT_REFERENCE_REAL_AUDIT_v001.md/json in that workstream: last complete real comparison and independently checked saved arithmetic/forwards.
-- coordination/hub/COHERENT_GRADIENT_DISPATCH_v001.json and AI_/CS_COHERENT_GRADIENT_PROMPT_v001.md: new2-original/1critic/<=1selection finite reconstruction, no scientific release.
-- coordination/hub/METHOD_RECONSTRUCTION_HANDOFF_20261001_v001.md: D112 method priority, actual negative evidence, prompt/theory reconstruction and persistent continuation; N3_PRINCIPAL_TRANSFER_v004.json controls sole ownership.
-- outputs/AUTONOMOUS_ROUND_20261001_v001.md: actual acquisition,84fitstop,new1patientmeasurement andnextR1 construction; frozen experiments/M1_COUNT_FIELD_KNOWNLAW_V1 and M1_VISIUM_NO2A_MEASUREMENT_V1, independent reviews and root checks retain source/output lineage.
-- USER_RESEARCH_PROMPT.md: full mandate; AGENTS.md: recovery and evidence rules.
-- PLAN.md / STATE.md / HANDOFF_N3.md: current route, exact work and ownership.
-- outputs/INNOVATION_ROUND_20261001_v001.md: actual new source synthesis, measurements, two implementations, computational failures and next dependency; literature/innovation_20261001 preserves all source ledgers/reports and independent prototype review.
-- experiments/M1_COUNT_MEASUREMENT_V1/ and M1_OPERATOR_KNOWNLAW_V1/: frozen distinct measurement STOP and artificial-only comparison; src/m1_operator_field.py and m1_coefficient_law.py are bounded reusable interfaces.
-- workstreams/method_innovation/AI_DISCOVERY_WORKFLOW_20261001_v001.md/json: six exact prompts/five record schemas/finite budgets, prospective rather than a completed full generation campaign.
-- outputs/M1A_HER2ST_RESULT_v001.md: complete13-family result, operational headroom limitation, source/resource checks and next method dependency; experiments/M1A_HER2ST_V1/run01/summary.json is the immutable numerical source.
-- DECISIONS.md: D061 effect criterion, D064-D067 persistence, D084 method-first priority, D085 installation/download authorization, D087 C15 failure, D092-D093 C16 numerical resolution, D094 C17 selection, D095-D097 computational corrections, D098 completed C17 failure, D099 literature-based reset, D100 model setting, D101 innovation priority and D102 selected prospective construction.
-- literature/refresh_20260929/INTEGRATED_DIRECTION_v002.md: Xu et al. full-review reading, 2026 method comparison, baseline contracts and conditional next route; companion anchor, biomedical, CS and master source ledgers retain exact reading depth and access limits.
-- workstreams/method_innovation/M1_CANDIDATE_CONSTRUCTION_20260930_v001.md: selected A/B construction, equations, exact nulls/adverse cases and decisive matched controls.
-- literature/refresh_20260929/MASTER_2026_AUDIT_v002.md: reconciled reading/source coverage and access limits; frozen earlier Astra reassessment remains historical.
-- workstreams/method_innovation/HER2ST_INPUT_PREPARATION_20260930_v001.md: 14 verified source inputs, missing marker/rows, exact ST-Net overlap and physical-support limits.
-- workstreams/method_innovation/ENDPOINT_FEASIBILITY_20260929_v001.md: live ST-Net/HER2ST/NCCHE/CosMx patient, panel, H&E-region and assay-action availability check, including matched HER2ST B1 author labels.
-- workstreams/validation_design/C17_R4_IMPLEMENTATION_RESULT_v001.md and coordination/hub/C17_R4_RESULT_REVIEW_v001.md: historical completed comparison and independent acceptance. C17_R4_SCALAR_CLOSURE_CARD_v001 is closed.
-- workstreams/method_innovation/C17_POST_RESULT_METHOD_DIAGNOSIS_v001.md: supported interpretation and next method-construction dependency.
-- workstreams/validation_design/C16_R4_IMPLEMENTATION_RESULT_v001.md and coordination/hub/C16_R4_RESULT_REVIEW_v001.md: preceding completed scientific comparison, with retained negative C/H evidence.
-- workstreams/validation_design/C15_R2_RESULT_v001.md/json and coordination/hub/C15_R2_RESULT_REVIEW_v001.md/json: actual real comparison and independent saved-result review. experiments/C15_REAL_NATIVE_R2/ retains exact source/config/attempt/summary records.
-- workstreams/validation_design/C13_IMPLEMENTATION_RESULT_v001.md and experiments/C13_REPORT_PLANNING/: closed implementation, exact attempts and limitations.
-- coordination/HUB_STATUS.json: actual task progress and sync status.
-- archive/20260925_plan_history/INDEX.json: superseded plan/core snapshots, preserved with hashes.
+## Frozen evidence and limits
 
-## Evidence limits
+SOFT's complete310fit comparison is negative (.309542 candidate versus .230062 tunedROW); query-risk's31fit necessary-gate stop is negative (.244041 versus .230062) with12fresh rivals unknown. BND V1 remains17fit computational uncertainty and its uninvoked252fit expansion closed by unchanged partial evidence. D131's two joint-metric drafts are untested/priority-superseded, not scientific failures; do not invoke. Original A1-A3 remain untouched. The integrated18-family ledger and exact archived plans preserve identities, negatives and untested routes. Historical entry pointers are recoverable in archive/20261001_method_reconstruction/README_before_D134_entry_refresh.md.
 
-No method has yet demonstrated the intended mainline superiority. C7's nine artificial blocks show no stable tying gain over strong native/covariance controls; C8's primary evidence-chain review motivates earlier decisive benefit testing. See outputs/C8_EVIDENCE_CHAIN_AND_METHOD_RETURN.md and experiments/C7_NATIVE_QUERY/ for frozen results. C9 was a computational directional subproblem, not a replacement of broader N3 or real-patient S5. R0's fold-specific pipelines provide no final calibration and cannot be repooled to manufacture it.
-
-All closed experiments, unsuccessful hypotheses and source/config/attempt lineage remain preserved. Old full plan history is separated from active instructions to reduce context clutter. Raw inputs, weights and caches stay out of Git. Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; English artifacts and Chinese conversation. Hub alone integrates core/private Git, with actual remote verification; source/state claims are grounded in live files and outputs.
+All eight author individuals come from one repeatedly adaptive source; independent patient mapping and encoder pretraining overlap remain unresolved. Fixed V6/C-H unavailability and CD3D+TRAC/whole-catalog5000-scaled target never change. No calibration, untouched confirmation, physical assay-cost result or fullN3 completion. The user retains final mainline/material scope/public/server decisions. Inspected routine private sync is authorized; raw inputs, native/model arrays and weights stay local/ignored. The explicitly deleted automation stays deleted.

@@ -1,0 +1,237 @@
+{
+  "status": "PASS_RESOURCE_FIXTURE_NOT_SCIENCE",
+  "seed": 42,
+  "real_numeric_input_reads": 0,
+  "benefit_established": false,
+  "fit_calls": 8,
+  "baseline_counts": {
+    "PCA_fits": 5,
+    "reference_preparation_attempts": 21,
+    "lloyd_updates": 420,
+    "image_bank_preparations": 21,
+    "supervised_fits": 5,
+    "coupling_requests": 16,
+    "row_closed_form_calls": 22,
+    "cholesky_calls": 5,
+    "ridge_linear_solves": 5,
+    "deployment_coupling_requests": 6,
+    "model_requests": 6,
+    "baseline_preparation_attempts": 5,
+    "baseline_preparation_calls": 5,
+    "baseline_preparations_returned": 5,
+    "baseline_fit_attempts": 5,
+    "baseline_fit_calls": 5,
+    "baseline_fits_accepted": 5,
+    "baseline_predictions_requested": 6,
+    "baseline_prediction_calls": 6,
+    "baseline_predictions_returned_unique": 6,
+    "baseline_prediction_cache_hits": 0,
+    "baseline_training_recipient_packets": 16,
+    "baseline_ROW_coupling_requests": 22,
+    "preparation_counters": {
+      "PCA_fits": 5,
+      "reference_preparation_attempts": 21,
+      "lloyd_updates": 420,
+      "image_bank_preparations": 21,
+      "supervised_fits": 5,
+      "coupling_requests": 16,
+      "row_closed_form_calls": 16,
+      "cholesky_calls": 5,
+      "ridge_linear_solves": 5
+    },
+    "prediction_counters": {
+      "deployment_coupling_requests": 6,
+      "row_closed_form_calls": 6
+    },
+    "failed_model_slots": 0,
+    "failed_prediction_slots": 0,
+    "callback_events": 32
+  },
+  "correction_fit_calls": 3,
+  "correction_diagnostics": [
+    {
+      "arm": "RELATIVE_REPORT_DRO",
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 30,
+          "joint_evaluations": 73,
+          "fresh_certificates": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.46456600299199935,
+          "dual_lower_bound": -0.4645660029961497,
+          "dual_unrounded": -0.46456600299204853,
+          "gap": 4.150346732956223e-12,
+          "gap_tolerance": 2.491025639889971e-07,
+          "roundoff_allowance": 4.101136982969764e-12,
+          "native_q": -0.0005172054604290828,
+          "N0": 1.026459636897972,
+          "native_feasibility_tolerance": 2.026459636897972e-09,
+          "native_multiplier": 5.355185262926726e-22,
+          "linear_residual": 3.701900429684468e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 6.847535992375984e-08,
+          "complementarity": -2.7697310595950565e-25,
+          "patient_weights": [
+            0.9999896028737105,
+            3.603738753393034e-08,
+            2.0343521035443766e-06,
+            8.32673679815807e-06
+          ],
+          "report_losses": [
+            -0.32594744004946086,
+            -2.039817289810768,
+            -1.6364797169713259,
+            -1.495550292276771
+          ],
+          "coefficient_norm": 0.03135833448476541
+        }
+      }
+    },
+    {
+      "arm": "ABSOLUTE_REPORT_DRO",
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 5,
+          "joint_evaluations": 8,
+          "fresh_certificates": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": 0.0005484209884595767,
+          "dual_lower_bound": 0.0005484208936990121,
+          "dual_unrounded": 0.0005484209779258481,
+          "gap": 9.476056452104725e-11,
+          "gap_tolerance": 2.0270080578864315e-07,
+          "roundoff_allowance": 8.422683598742891e-11,
+          "native_q": -2.1738295330475665e-08,
+          "N0": 1.026459636897972,
+          "native_feasibility_tolerance": 2.026459636897972e-09,
+          "native_multiplier": 0.00048450028749411495,
+          "linear_residual": 2.829772573246523e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 3.1550062891961356e-09,
+          "complementarity": -1.0532210337247437e-11,
+          "patient_weights": [
+            0.2499999378340602,
+            0.2500001437437607,
+            0.24999992674959623,
+            0.24999999167258286
+          ],
+          "report_losses": [
+            5.440006853381854e-09,
+            8.780387362818887e-08,
+            1.0062200666669687e-09,
+            2.6975418958342525e-08
+          ],
+          "coefficient_norm": 0.23417742890246424
+        }
+      }
+    },
+    {
+      "arm": "MEAN_TRUST_CORRECTION",
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 10,
+          "joint_evaluations": 14,
+          "fresh_certificates": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "BRACKET_BRENT_MEAN_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "converged",
+        "optimizer_status": 0,
+        "mean_bracket_upper": 1.0,
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -13.015331575379292,
+          "dual_lower_bound": -13.015331575463517,
+          "dual_unrounded": -13.01533157537929,
+          "gap": 8.422418318332348e-11,
+          "gap_tolerance": 1.5041791212277264e-06,
+          "roundoff_allowance": 8.422530202271373e-11,
+          "native_q": -6.891709425360659e-14,
+          "N0": 1.026459636897972,
+          "native_feasibility_tolerance": 2.026459636897972e-09,
+          "native_multiplier": 0.0004844999129562878,
+          "linear_residual": 3.894613567779087e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 2.1487291174499388e-09,
+          "complementarity": -3.3390326167072675e-17,
+          "patient_weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ],
+          "report_losses": [
+            -0.325947434646134,
+            -44.184522428051366,
+            -5.0469708730340095,
+            -2.5060791284718533
+          ],
+          "coefficient_norm": 0.23417742665485497
+        }
+      },
+      "resource_scalar_shrink": [
+        {
+          "alpha": 0.0,
+          "fraction_squared_error": 9.903676091530768e-11,
+          "analytic_fraction_squared_error": 9.903676091530768e-11,
+          "breakpoints": 2,
+          "intervals": 1,
+          "scalar_evaluations": 2,
+          "tie_rule": "smallest_alpha_among_mathematical_minimizers"
+        },
+        {
+          "alpha": 0.0,
+          "fraction_squared_error": 8.60740505294438e-12,
+          "analytic_fraction_squared_error": 8.60740505294438e-12,
+          "breakpoints": 2,
+          "intervals": 1,
+          "scalar_evaluations": 2,
+          "tie_rule": "smallest_alpha_among_mathematical_minimizers"
+        }
+      ]
+    }
+  ],
+  "wall_seconds": 15.047000000005937,
+  "cpu_seconds": 2.21875,
+  "max_sampled_rss_bytes": 500649984,
+  "windows_peak_working_set_bytes": 602562560,
+  "output_bytes_before_record": 5077466,
+  "source_locks": {
+    "src/m1_relative_risk_learner.py": "aaf68ef71bc9ac5d3087366139cdb1140b8b6d4b85ce9fe8237525df58148494",
+    "src/m1_relative_risk_data.py": "4a8dfa915df74889d521faffbf1f29084e9e4fca29dbc95c616cc3d9eb9c4858",
+    "src/run_m1_relative_risk_real.py": "823d3189a900711639c3c8a212794c30cb8b5f784b67732352f88814e3cdaf58",
+    "src/run_m1_relative_risk_resource.py": "0cab7a67fcc1bf4a7344e0dd1bd5955d1c194ce1c2ef86c323eb059f563b3f01"
+  },
+  "threads": 1,
+  "processes": 1
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "virtualst.full_feature_prior_loader_provenance.v1",
+  "recorded_utc": "2026-10-01T12:33:43.678239+00:00",
+  "scope": "Root source-only provenance inference, no fresh numerical check/third candidate/extra critic",
+  "evidence_pins": {
+    "src/run_m1_query_risk_affine_real.py": "51d7d75edbc87f489b3172446862f1d28d217ff0a24da7b47cc5e9576a136cb6",
+    "src/m1_query_risk_affine_data.py": "ba9f5832d0ce6eec49c10f5640b4ad158b82223a094ac675e4a2a649d551151d",
+    "src/m1_bounded_partition_data.py": "723d07178b8098d3dd540491f087d8d14b5d4de3002d5653255cac7096353512",
+    "src/m1_soft_reference_data.py": "d3ea8a6eee437d7b66270ce054394f525627567e9e50058a974831d5e7f6a946",
+    "src/m1_soft_reference_learner.py": "ff60c969b81085ace314f91aa60217f73e517377ce4d9372495ed2c76c05a549",
+    "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/card_v001.json": "11fb4198c9573a6093632b6c542ed1721ad2fc1d79df86dc6548f628e89b62ac",
+    "workstreams/method_innovation/reconstruction_20261001/QUERY_RISK_AFFINE_SAVED_AUDIT_v001.json": "59ab0e58d3b1735d4554159a1fd40d02f3b3278d0a68e3f0d387fc3a8ffb4c45"
+  },
+  "text_passages": {
+    "runner": "159-161: loader completes before truth and all15entry preps; original accepted terminal follows",
+    "query_adapter": "6-8 imports bounded loader",
+    "bounded_adapter": "31-39 wraps complete soft loader and checks fixed S/audit",
+    "soft_loader": "34-62 loops all cardsections, exact NPZ bytehash/ID/grid/pixel joins, finite x shape(N,768), immutable ImagePatient",
+    "existing_context": "soft_learner145-156 includes phi/g/phi tensor g, not context-free"
+  },
+  "prior_actual_validation": "Original frozen card completed all15query preparations and31fits after all8 images loaded. The source guards therefore checked complete768 native arrays/joins at that original invocation. This uses accepted run plus unchanged source identity; it is not fresh root independent array verification.",
+  "native_sites": {
+    "A1": 348,
+    "B1": 295,
+    "C1": 177,
+    "D1": 309,
+    "E1": 587,
+    "F1": 691,
+    "G2": 467,
+    "H1": 613
+  },
+  "total_native_sites": 3487,
+  "encoder_columns": 768,
+  "analytic_float64_encoder_payload_bytes": 21424128,
+  "unknown": [
+    "New complete-feature extractor and retained zero-RMS mask/scales",
+    "Full-information control exact basis and penalty units",
+    "New solver/runtime/resource and generalization benefit"
+  ],
+  "next_dependency": "Rebind exact existing inputs to own prospective selected package/card; new numerical access remains unauthorized until that boundary",
+  "new_root_arrays_PCA_RNA_solver_fits_forwards": 0,
+  "new_acquisition_required_by_this_record": false
+}

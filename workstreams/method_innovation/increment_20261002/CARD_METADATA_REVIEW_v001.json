@@ -1,0 +1,2889 @@
+{
+  "schema": 1,
+  "reviewer": "/root/lane_a_native_operator",
+  "model": {
+    "requested": "gpt-6.1-sol/ultra",
+    "independent_runtime_identity": "UNAVAILABLE"
+  },
+  "status": "PASS_CARD_SOURCE_INPUT_METADATA_PRIVATE_FREEZE_PENDING",
+  "card_path": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V1/card_v001.json",
+  "card_sha256": "4bac6559a7ca1f1fa4d6c04e502ed59a0c7219a8350905b5fd1376f420f2341c",
+  "source_review_sha256": "a7d56f8c07bf947960609a879f1dce110a4b926133727a800a04dae54997c5f7",
+  "write_scope": "workstreams/method_innovation/increment_20261002/CARD_METADATA_REVIEW_v001.json",
+  "tests_or_callbacks": 0,
+  "scientific_array_reads_or_refits": 0,
+  "scientific_source_imports": 0,
+  "old_card_replays": 0,
+  "resource_fixture_replays": 0,
+  "source_review_modified": false,
+  "Git_actions": 0,
+  "source_input_lock_count": 122,
+  "source_input_locks": [
+    {
+      "path": "src/m1_soft_reference_learner.py",
+      "bytes": 34595,
+      "expected_sha256": "ff60c969b81085ace314f91aa60217f73e517377ce4d9372495ed2c76c05a549",
+      "actual_sha256": "ff60c969b81085ace314f91aa60217f73e517377ce4d9372495ed2c76c05a549"
+    },
+    {
+      "path": "tests/test_m1_soft_reference_learner.py",
+      "bytes": 17124,
+      "expected_sha256": "a1900b821782f40a9e60916797edac59982c7c2bebf6f6ee6c99c237305aadaf",
+      "actual_sha256": "a1900b821782f40a9e60916797edac59982c7c2bebf6f6ee6c99c237305aadaf"
+    },
+    {
+      "path": "src/m1_soft_reference_data.py",
+      "bytes": 4812,
+      "expected_sha256": "d3ea8a6eee437d7b66270ce054394f525627567e9e50058a974831d5e7f6a946",
+      "actual_sha256": "d3ea8a6eee437d7b66270ce054394f525627567e9e50058a974831d5e7f6a946"
+    },
+    {
+      "path": "src/run_m1_soft_reference_real.py",
+      "bytes": 17246,
+      "expected_sha256": "c9d9554cb72f5cd90c586b4dbcae8d213e4306ad1743e50b80e72c1010fe8485",
+      "actual_sha256": "c9d9554cb72f5cd90c586b4dbcae8d213e4306ad1743e50b80e72c1010fe8485"
+    },
+    {
+      "path": "tests/test_m1_soft_reference_runner.py",
+      "bytes": 10484,
+      "expected_sha256": "683fd132cbc972624ed44bc1447ced56eff11145e5b844dac51072c6f5f4a6f3",
+      "actual_sha256": "683fd132cbc972624ed44bc1447ced56eff11145e5b844dac51072c6f5f4a6f3"
+    },
+    {
+      "path": "src/m1_soft_transport.py",
+      "bytes": 14439,
+      "expected_sha256": "68e12aba49fb29e360d369c6f9ee7fdb254e3cb46f42b609e286ea6252ecfab9",
+      "actual_sha256": "68e12aba49fb29e360d369c6f9ee7fdb254e3cb46f42b609e286ea6252ecfab9"
+    },
+    {
+      "path": "protocols/M1_SOFT_REFERENCE_REAL_v001.md",
+      "bytes": 11738,
+      "expected_sha256": "4eb0c9ae8d0b6911283bc4fab9dfed25a3c9145853ee0fe32178da1a421e53fb",
+      "actual_sha256": "4eb0c9ae8d0b6911283bc4fab9dfed25a3c9145853ee0fe32178da1a421e53fb"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_ADOPTION_v002.json",
+      "bytes": 3617,
+      "expected_sha256": "ab1e6e393de726780113dc4822efc54f72d14b1ffc9be2920352d142191e95e7",
+      "actual_sha256": "ab1e6e393de726780113dc4822efc54f72d14b1ffc9be2920352d142191e95e7"
+    },
+    {
+      "path": "manifests/context_recovery_hub_v063.json",
+      "bytes": 2406,
+      "expected_sha256": "29a13413f7cd07164d0d505150d976f63e8104a7e8be69b368e890cbd2b2c440",
+      "actual_sha256": "29a13413f7cd07164d0d505150d976f63e8104a7e8be69b368e890cbd2b2c440"
+    },
+    {
+      "path": "archive/20261001_method_reconstruction/PLAN4.54_before_real_card.md",
+      "bytes": 24382,
+      "expected_sha256": "2d23870f01f09a5925401648a219e80059647c3985fd5eee5b23a6efedb084a5",
+      "actual_sha256": "2d23870f01f09a5925401648a219e80059647c3985fd5eee5b23a6efedb084a5"
+    },
+    {
+      "path": "manifests/her2st_cohort_access_20260930_v001.json",
+      "bytes": 43794,
+      "expected_sha256": "87ecb4f66448765a1add20b697f11941d8b79c3e27e56d6890f893032ff1b463",
+      "actual_sha256": "87ecb4f66448765a1add20b697f11941d8b79c3e27e56d6890f893032ff1b463"
+    },
+    {
+      "path": "manifests/her2st_cohort_inputs_20260930_v001.json",
+      "bytes": 46750,
+      "expected_sha256": "dbf8744e6dcef58c1293865ad8da4ce6ea7a74c9b338a7427eaecf4878d92951",
+      "actual_sha256": "dbf8744e6dcef58c1293865ad8da4ce6ea7a74c9b338a7427eaecf4878d92951"
+    },
+    {
+      "path": "manifests/m1_her2st_geometry_v001.json",
+      "bytes": 295124,
+      "expected_sha256": "e392ab82351c14744384e434d9c8a3d84220ac299a2b3ffadf85da8dd43bc01f",
+      "actual_sha256": "e392ab82351c14744384e434d9c8a3d84220ac299a2b3ffadf85da8dd43bc01f"
+    },
+    {
+      "path": "manifests/m1_her2st_panel_roles_v001.json",
+      "bytes": 61245,
+      "expected_sha256": "5eb02a85929e256326cc66605e8b564afdbd28822b8b75cffb85305fccc65f37",
+      "actual_sha256": "5eb02a85929e256326cc66605e8b564afdbd28822b8b75cffb85305fccc65f37"
+    },
+    {
+      "path": "src/m1_her2st_geometry.py",
+      "bytes": 13792,
+      "expected_sha256": "810e38e6ca1ecb5f3a8987e71ceda7715e3cffa03549227956dacbf2a0c83d20",
+      "actual_sha256": "810e38e6ca1ecb5f3a8987e71ceda7715e3cffa03549227956dacbf2a0c83d20"
+    },
+    {
+      "path": "src/m1_her2st_encoder.py",
+      "bytes": 7588,
+      "expected_sha256": "34b919ac30ab7bfa5817799d33c29c314416a66b2f3878a1d5e7e341f31c146e",
+      "actual_sha256": "34b919ac30ab7bfa5817799d33c29c314416a66b2f3878a1d5e7e341f31c146e"
+    },
+    {
+      "path": "src/m1_her2st_data.py",
+      "bytes": 6816,
+      "expected_sha256": "ee0d1062887e5d8c0844fb9f5c616b03be1e152974852ef0a1a5c1ef3e65d85a",
+      "actual_sha256": "ee0d1062887e5d8c0844fb9f5c616b03be1e152974852ef0a1a5c1ef3e65d85a"
+    },
+    {
+      "path": "src/m1_count_measurement.py",
+      "bytes": 2562,
+      "expected_sha256": "8cdf3f2f6c9b297080bce98e8e5102352649ed93407646f346e306048c604245",
+      "actual_sha256": "8cdf3f2f6c9b297080bce98e8e5102352649ed93407646f346e306048c604245"
+    },
+    {
+      "path": "work/m1_encoder_full_v001/receipt.json",
+      "bytes": 4714,
+      "expected_sha256": "5a9d3ae9a36157d6382d471d3086b614f5b5576af5c7e0503e1cbb0bdb547e4c",
+      "actual_sha256": "5a9d3ae9a36157d6382d471d3086b614f5b5576af5c7e0503e1cbb0bdb547e4c"
+    },
+    {
+      "path": "src/m1_tumor_distance.py",
+      "bytes": 2989,
+      "expected_sha256": "32b7ad392dc28b486e1c248ec5338c35e77b1e73fe5a2bc5c560820e6af551f5",
+      "actual_sha256": "32b7ad392dc28b486e1c248ec5338c35e77b1e73fe5a2bc5c560820e6af551f5"
+    },
+    {
+      "path": "tests/test_m1_tumor_distance.py",
+      "bytes": 2066,
+      "expected_sha256": "6f5d6f5f2acc961fd900cae85e1546843f78735382522cfb7124b6235a5b4f03",
+      "actual_sha256": "6f5d6f5f2acc961fd900cae85e1546843f78735382522cfb7124b6235a5b4f03"
+    },
+    {
+      "path": "tests/test_m1_soft_transport.py",
+      "bytes": 14602,
+      "expected_sha256": "6d0fac38edbcdcf188af989bc83b21c5d36e3aec71c7188cf689202d57c8ded1",
+      "actual_sha256": "6d0fac38edbcdcf188af989bc83b21c5d36e3aec71c7188cf689202d57c8ded1"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_DESIGN_v001.md",
+      "bytes": 11307,
+      "expected_sha256": "6d2ac0d2b3aa61980ad807bf4a6470886cd7e3e1d78213813e9fa2fa5832073c",
+      "actual_sha256": "6d2ac0d2b3aa61980ad807bf4a6470886cd7e3e1d78213813e9fa2fa5832073c"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_DESIGN_v001.json",
+      "bytes": 25497,
+      "expected_sha256": "636d6f0a597764c5cf1281cf6109ab1dd45de7f3db2ddaa83a97c003772a243b",
+      "actual_sha256": "636d6f0a597764c5cf1281cf6109ab1dd45de7f3db2ddaa83a97c003772a243b"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_CRITIC_v001.md",
+      "bytes": 9182,
+      "expected_sha256": "1aa42c8588b41600d0f03ace27226a9b73a44f68110663aeec3e3b284aeaaef4",
+      "actual_sha256": "1aa42c8588b41600d0f03ace27226a9b73a44f68110663aeec3e3b284aeaaef4"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_CRITIC_v001.json",
+      "bytes": 21505,
+      "expected_sha256": "5d1c19265269d3b0a8233ae70373b23806a4b41c095cc166ca582f11ded33461",
+      "actual_sha256": "5d1c19265269d3b0a8233ae70373b23806a4b41c095cc166ca582f11ded33461"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_IMPLEMENTATION_v001.md",
+      "bytes": 10621,
+      "expected_sha256": "5f12a69db419794621d4337811fbef3b3db576ff905883caea731525b4eec672",
+      "actual_sha256": "5f12a69db419794621d4337811fbef3b3db576ff905883caea731525b4eec672"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_IMPLEMENTATION_v001.json",
+      "bytes": 21564,
+      "expected_sha256": "c4d5e7377fb5ffca42f3ceb4a20b7e6525b523ccbb1d1fca0938a1c32114e596",
+      "actual_sha256": "c4d5e7377fb5ffca42f3ceb4a20b7e6525b523ccbb1d1fca0938a1c32114e596"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_CODE_REVIEW_v001.md",
+      "bytes": 11657,
+      "expected_sha256": "31e16b9ad45daa05499f7113484ac2d2470e88ba191fcf697d8ae77f99f4ddeb",
+      "actual_sha256": "31e16b9ad45daa05499f7113484ac2d2470e88ba191fcf697d8ae77f99f4ddeb"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_CODE_REVIEW_v001.json",
+      "bytes": 22192,
+      "expected_sha256": "96da2d918fea189f981088f9c1ac6ea51b377970716ac43a9f60470d639c1da3",
+      "actual_sha256": "96da2d918fea189f981088f9c1ac6ea51b377970716ac43a9f60470d639c1da3"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/ROOT_SOFT_RUNNER_REPAIR_v001.md",
+      "bytes": 1627,
+      "expected_sha256": "e2151487e7be28a47cce2b2fcc8e1bd2d4f7abde64b5b296b15ad2f9502be155",
+      "actual_sha256": "e2151487e7be28a47cce2b2fcc8e1bd2d4f7abde64b5b296b15ad2f9502be155"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/ROOT_SOFT_RUNNER_REPAIR_v001.json",
+      "bytes": 3036,
+      "expected_sha256": "1f32fec180bf2aff696c08a70ad9dc8c4d78d65edd56a330d73075a1f9208622",
+      "actual_sha256": "1f32fec180bf2aff696c08a70ad9dc8c4d78d65edd56a330d73075a1f9208622"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_REPAIR_v002.md",
+      "bytes": 9879,
+      "expected_sha256": "528d8a0d5f3e2d0adaac510a279d30e2195f1b30636a43fd15c55dd66a7116de",
+      "actual_sha256": "528d8a0d5f3e2d0adaac510a279d30e2195f1b30636a43fd15c55dd66a7116de"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_REPAIR_v002.json",
+      "bytes": 16763,
+      "expected_sha256": "a6104e995920f6fe3d77165d24efda9df6713bbfbac15ddcb13b8194523b4253",
+      "actual_sha256": "a6104e995920f6fe3d77165d24efda9df6713bbfbac15ddcb13b8194523b4253"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_CODE_REVIEW_v001.md",
+      "bytes": 8351,
+      "expected_sha256": "bf6079986d09422c8d4a1fb7f8b85e00022db9cfa2589381ea0b0bc20add6735",
+      "actual_sha256": "bf6079986d09422c8d4a1fb7f8b85e00022db9cfa2589381ea0b0bc20add6735"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_CODE_REVIEW_v001.json",
+      "bytes": 34550,
+      "expected_sha256": "947b4bbe4b68d3eb3b15f07fa9d96ab50dbf97c3495de1c17c9baed653579933",
+      "actual_sha256": "947b4bbe4b68d3eb3b15f07fa9d96ab50dbf97c3495de1c17c9baed653579933"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/TUMOR_GRADIENT_MEASUREMENT_AUDIT_v001.md",
+      "bytes": 8286,
+      "expected_sha256": "5168c963a7e931c9c855cdfbf1c319eb6d99d1836c8c39ea9362de780d873832",
+      "actual_sha256": "5168c963a7e931c9c855cdfbf1c319eb6d99d1836c8c39ea9362de780d873832"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/TUMOR_GRADIENT_MEASUREMENT_AUDIT_v001.json",
+      "bytes": 43808,
+      "expected_sha256": "928b4eea426825a8a0392117d30cc616b7af2ade680e60aa6c08c7340bee659e",
+      "actual_sha256": "928b4eea426825a8a0392117d30cc616b7af2ade680e60aa6c08c7340bee659e"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/A1/9769_C1_HE_small.jpg",
+      "bytes": 28071304,
+      "expected_sha256": "c68f5b572845eb18f818979479a6afe53f7a223836c2021b9b6092636e138001",
+      "actual_sha256": "c68f5b572845eb18f818979479a6afe53f7a223836c2021b9b6092636e138001"
+    },
+    {
+      "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/A1_selection.tsv",
+      "bytes": 12879,
+      "expected_sha256": "e5f79223be2ea2aebb082c4759059ab7079b0132052d0944209048ac57788c5d",
+      "actual_sha256": "e5f79223be2ea2aebb082c4759059ab7079b0132052d0944209048ac57788c5d"
+    },
+    {
+      "path": "work/research_20260930/her2st_metadata/data/ST-pat/lbl/A1_labeled_coordinates.tsv",
+      "bytes": 22117,
+      "expected_sha256": "23a0a68dccd54a8397ea4066994edb7110e88373d5b3bc6e35254dda9253fa5f",
+      "actual_sha256": "23a0a68dccd54a8397ea4066994edb7110e88373d5b3bc6e35254dda9253fa5f"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/A1/A1_spot_ids.json",
+      "bytes": 2683,
+      "expected_sha256": "6d2eccc295c0c04a7b15a6944e2b9cd45a21c21785aa5400a8b03c47fca111c2",
+      "actual_sha256": "6d2eccc295c0c04a7b15a6944e2b9cd45a21c21785aa5400a8b03c47fca111c2"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/A1/A1.tsv.gz",
+      "bytes": 1033376,
+      "expected_sha256": "d91035e5d8a9c4ce7865e4c61446deec1a7318602d41b3220e9fcb3ce7e41fe3",
+      "actual_sha256": "d91035e5d8a9c4ce7865e4c61446deec1a7318602d41b3220e9fcb3ce7e41fe3"
+    },
+    {
+      "path": "work/m1_encoder_full_v001/A1.npz",
+      "bytes": 1000317,
+      "expected_sha256": "4db2a72f791f2c7c82f8de414263ba990867a70dfd2974c077e75ce41eb2a92b",
+      "actual_sha256": "4db2a72f791f2c7c82f8de414263ba990867a70dfd2974c077e75ce41eb2a92b"
+    },
+    {
+      "path": "data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/BT10737_C1_HE.jpg",
+      "bytes": 4850462,
+      "expected_sha256": "be789a0788020cc199872dc860263becd415f24d1d020c621f99130581f9247e",
+      "actual_sha256": "be789a0788020cc199872dc860263becd415f24d1d020c621f99130581f9247e"
+    },
+    {
+      "path": "data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1_selection.tsv",
+      "bytes": 10794,
+      "expected_sha256": "7ea9963677db80199db928d763b0b34ea1015fb7452e85ac7b21d42ee15c3875",
+      "actual_sha256": "7ea9963677db80199db928d763b0b34ea1015fb7452e85ac7b21d42ee15c3875"
+    },
+    {
+      "path": "work/research_20260929/endpoint/her2st_B1_labeled_coordinates.tsv",
+      "bytes": 18510,
+      "expected_sha256": "f7050caa71c47a4c95fcca2a7f29560d387310877b1c9e4a54f841059db837ee",
+      "actual_sha256": "f7050caa71c47a4c95fcca2a7f29560d387310877b1c9e4a54f841059db837ee"
+    },
+    {
+      "path": "data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1.tsv.gz",
+      "bytes": 657516,
+      "expected_sha256": "97b3abf2676c596ac7dd53829780005724cab62a6f676697516006481a443f74",
+      "actual_sha256": "97b3abf2676c596ac7dd53829780005724cab62a6f676697516006481a443f74"
+    },
+    {
+      "path": "work/m1_encoder_full_v001/B1.npz",
+      "bytes": 848085,
+      "expected_sha256": "5f0c508cfae96a3edd756c76798aea350f4216a0a9540e43f05d72ffa448309e",
+      "actual_sha256": "5f0c508cfae96a3edd756c76798aea350f4216a0a9540e43f05d72ffa448309e"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/C1/5714_HE_BT_C1.jpg",
+      "bytes": 4888799,
+      "expected_sha256": "9136e4b16272168d66ffc5e1e9790f55fd7a836e145f69ea2e49f5a466203942",
+      "actual_sha256": "9136e4b16272168d66ffc5e1e9790f55fd7a836e145f69ea2e49f5a466203942"
+    },
+    {
+      "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/C1_selection.tsv",
+      "bytes": 6631,
+      "expected_sha256": "9a5187c98d2c312064057d3bad192d4a19105b5135ff2b68f5e4547cade0954d",
+      "actual_sha256": "9a5187c98d2c312064057d3bad192d4a19105b5135ff2b68f5e4547cade0954d"
+    },
+    {
+      "path": "work/research_20260930/her2st_metadata/data/ST-pat/lbl/C1_labeled_coordinates.tsv",
+      "bytes": 11396,
+      "expected_sha256": "41b6e1bbb1031480d969e725e739971cb39dbdb6e2b6d662d585bebacf093040",
+      "actual_sha256": "41b6e1bbb1031480d969e725e739971cb39dbdb6e2b6d662d585bebacf093040"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/C1/C1_spot_ids.json",
+      "bytes": 1392,
+      "expected_sha256": "066083a46c23686869218c826d911e2a252f13148b096a864d5cab06b3ba27d3",
+      "actual_sha256": "066083a46c23686869218c826d911e2a252f13148b096a864d5cab06b3ba27d3"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/C1/C1.tsv.gz",
+      "bytes": 752999,
+      "expected_sha256": "8383130eebf0f9f8186f006ed6b704149ba62303605a312a9080fa9901be9c20",
+      "actual_sha256": "8383130eebf0f9f8186f006ed6b704149ba62303605a312a9080fa9901be9c20"
+    },
+    {
+      "path": "work/m1_encoder_full_v001/C1.npz",
+      "bytes": 509249,
+      "expected_sha256": "b31e662849211ac5de7b73fbb50c92aa61173c6d3000b99e67835752b5dc072e",
+      "actual_sha256": "b31e662849211ac5de7b73fbb50c92aa61173c6d3000b99e67835752b5dc072e"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/D1/10426_HE_BT_C1.jpg",
+      "bytes": 6944209,
+      "expected_sha256": "1d2eafcfce046921fe112d02b1fcbb1e076f087d681ef8025318c79af57e8123",
+      "actual_sha256": "1d2eafcfce046921fe112d02b1fcbb1e076f087d681ef8025318c79af57e8123"
+    },
+    {
+      "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/D1_selection.tsv",
+      "bytes": 11444,
+      "expected_sha256": "7ba7843b52ddc2b147ee968fe9466a5d1fa0d884b51def292ce340d88da034eb",
+      "actual_sha256": "7ba7843b52ddc2b147ee968fe9466a5d1fa0d884b51def292ce340d88da034eb"
+    },
+    {
+      "path": "work/research_20260930/her2st_metadata/data/ST-pat/lbl/D1_labeled_coordinates.tsv",
+      "bytes": 19707,
+      "expected_sha256": "c8bf26103d1aac42611d9c85ba3db9c596b9a80ec045ca9b246b8d14d8b3c20f",
+      "actual_sha256": "c8bf26103d1aac42611d9c85ba3db9c596b9a80ec045ca9b246b8d14d8b3c20f"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/D1/D1_spot_ids.json",
+      "bytes": 2358,
+      "expected_sha256": "7895723605c07dc45cfc191aa04a3bb43f04796008e308c0c01d196997b13ebb",
+      "actual_sha256": "7895723605c07dc45cfc191aa04a3bb43f04796008e308c0c01d196997b13ebb"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/D1/D1.tsv.gz",
+      "bytes": 1251370,
+      "expected_sha256": "8fe13d29763b3f6a9e85322dae97e05c4ca42b57cef4b1077c88b9b7b6a980ac",
+      "actual_sha256": "8fe13d29763b3f6a9e85322dae97e05c4ca42b57cef4b1077c88b9b7b6a980ac"
+    },
+    {
+      "path": "work/m1_encoder_full_v001/D1.npz",
+      "bytes": 888064,
+      "expected_sha256": "68208afacf1b0546e615576a65006058bbd0741f02be19332d9271646d54ce28",
+      "actual_sha256": "68208afacf1b0546e615576a65006058bbd0741f02be19332d9271646d54ce28"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/E1/HE_BT23567_D2.jpg",
+      "bytes": 9502957,
+      "expected_sha256": "310c4994da1b9d824c7a3121a877ecbbae8e3689d99389b324faa63cb879f43d",
+      "actual_sha256": "310c4994da1b9d824c7a3121a877ecbbae8e3689d99389b324faa63cb879f43d"
+    },
+    {
+      "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/E1_selection.tsv",
+      "bytes": 21672,
+      "expected_sha256": "a979c36f6310fff965c96f05ad290ca322d88e400b5aed2a1139fdd6f0e2da92",
+      "actual_sha256": "a979c36f6310fff965c96f05ad290ca322d88e400b5aed2a1139fdd6f0e2da92"
+    },
+    {
+      "path": "work/research_20260930/her2st_metadata/data/ST-pat/lbl/E1_labeled_coordinates.tsv",
+      "bytes": 37579,
+      "expected_sha256": "29db60fe5b306bb982fbd2bbdd1f9c60eedf90c6ac1d56bedd3c18ed5a369829",
+      "actual_sha256": "29db60fe5b306bb982fbd2bbdd1f9c60eedf90c6ac1d56bedd3c18ed5a369829"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/E1/E1_spot_ids.json",
+      "bytes": 4528,
+      "expected_sha256": "081ca21ac0fad35e49c4be83f60c0d64b0c94b5e6b3b8b8503cfda74a0ec9b1a",
+      "actual_sha256": "081ca21ac0fad35e49c4be83f60c0d64b0c94b5e6b3b8b8503cfda74a0ec9b1a"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/E1/E1.tsv.gz",
+      "bytes": 1017499,
+      "expected_sha256": "b2f572ea0a95d256cb172a9284e96b6d2ff236398d4934a992df85c96d11c4cc",
+      "actual_sha256": "b2f572ea0a95d256cb172a9284e96b6d2ff236398d4934a992df85c96d11c4cc"
+    },
+    {
+      "path": "work/m1_encoder_full_v001/E1.npz",
+      "bytes": 1686029,
+      "expected_sha256": "aca4c3b088bf0d4087c632bb4874f503a174061146e9d8f8aae2be833a160e02",
+      "actual_sha256": "aca4c3b088bf0d4087c632bb4874f503a174061146e9d8f8aae2be833a160e02"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/F1/HE_BT23810_D2.jpg",
+      "bytes": 10224131,
+      "expected_sha256": "da8d070c7c389a0a56393482674f32f87bf752c950cda2a8d7421970bc60fbb1",
+      "actual_sha256": "da8d070c7c389a0a56393482674f32f87bf752c950cda2a8d7421970bc60fbb1"
+    },
+    {
+      "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/F1_selection.tsv",
+      "bytes": 25344,
+      "expected_sha256": "cf479a5812c317541c7f7d6a4ebf1bfd93b0a1ab3eef35a8da15b9e76164f2f4",
+      "actual_sha256": "cf479a5812c317541c7f7d6a4ebf1bfd93b0a1ab3eef35a8da15b9e76164f2f4"
+    },
+    {
+      "path": "work/research_20260930/her2st_metadata/data/ST-pat/lbl/F1_labeled_coordinates.tsv",
+      "bytes": 43854,
+      "expected_sha256": "3b59970f0c6ba09d8e0fc9286ace2a295bf06d36c59684162b7a8aca0e021ec5",
+      "actual_sha256": "3b59970f0c6ba09d8e0fc9286ace2a295bf06d36c59684162b7a8aca0e021ec5"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/F1/F1_spot_ids.json",
+      "bytes": 5261,
+      "expected_sha256": "6ddf3658d804ce90265f8acc5dddbb704d6892c00b16074356accbeb1a8a106c",
+      "actual_sha256": "6ddf3658d804ce90265f8acc5dddbb704d6892c00b16074356accbeb1a8a106c"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/F1/F1.tsv.gz",
+      "bytes": 1778749,
+      "expected_sha256": "187aa13f204d514851d3674dfa09b4a8d7f2676f1d40d2ef63e9e368c7cf672a",
+      "actual_sha256": "187aa13f204d514851d3674dfa09b4a8d7f2676f1d40d2ef63e9e368c7cf672a"
+    },
+    {
+      "path": "work/m1_encoder_full_v001/F1.npz",
+      "bytes": 1984806,
+      "expected_sha256": "b8c5efeeda900bddb09e98a31be171329543cfe35151a3b86b2a29263b31a993",
+      "actual_sha256": "b8c5efeeda900bddb09e98a31be171329543cfe35151a3b86b2a29263b31a993"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/G2/HE_BT23903_C2a.jpg",
+      "bytes": 6150751,
+      "expected_sha256": "9e893177b2e38defdf5b9c49dce82385344e6542665aa57960a62e1ef111f7fb",
+      "actual_sha256": "9e893177b2e38defdf5b9c49dce82385344e6542665aa57960a62e1ef111f7fb"
+    },
+    {
+      "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/G2_selection.tsv",
+      "bytes": 17128,
+      "expected_sha256": "abae30bb6f434cb2aae34b8ef56da6b613c840d48c49279d55f4600ad496245c",
+      "actual_sha256": "abae30bb6f434cb2aae34b8ef56da6b613c840d48c49279d55f4600ad496245c"
+    },
+    {
+      "path": "work/research_20260930/her2st_metadata/data/ST-pat/lbl/G2_labeled_coordinates.tsv",
+      "bytes": 29799,
+      "expected_sha256": "8466275647ad125569ee94d099cc7b78c15028968ba1dd267a85a81c001a16ff",
+      "actual_sha256": "8466275647ad125569ee94d099cc7b78c15028968ba1dd267a85a81c001a16ff"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/G2/G2_spot_ids.json",
+      "bytes": 3564,
+      "expected_sha256": "f5e6db48a7096fec7fac7ec033b69df4b43df9384078d7d12c70faa0ec466028",
+      "actual_sha256": "f5e6db48a7096fec7fac7ec033b69df4b43df9384078d7d12c70faa0ec466028"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/G2/G2.tsv.gz",
+      "bytes": 954118,
+      "expected_sha256": "9d51a5ed85bdf60069dcf51beeffba4e90e35e8630ec3b707a2453ffdd608e3b",
+      "actual_sha256": "9d51a5ed85bdf60069dcf51beeffba4e90e35e8630ec3b707a2453ffdd608e3b"
+    },
+    {
+      "path": "work/m1_encoder_full_v001/G2.npz",
+      "bytes": 1341863,
+      "expected_sha256": "5af089da2a57575924587ee5081f5ffce520c477994899d820464422a4bd52e5",
+      "actual_sha256": "5af089da2a57575924587ee5081f5ffce520c477994899d820464422a4bd52e5"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/H1/HE_BT24044_D2.jpg",
+      "bytes": 7154315,
+      "expected_sha256": "7ad6ea7a5c9bb63b7b10a0cf49cd0ec6efb3c0a0481483844b4e428f13bc0d4b",
+      "actual_sha256": "7ad6ea7a5c9bb63b7b10a0cf49cd0ec6efb3c0a0481483844b4e428f13bc0d4b"
+    },
+    {
+      "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/H1_selection.tsv",
+      "bytes": 22695,
+      "expected_sha256": "fc9cc5bad3a1e26e48f435696259df38b500042a9565486c15fd37ab7d8f9ed6",
+      "actual_sha256": "fc9cc5bad3a1e26e48f435696259df38b500042a9565486c15fd37ab7d8f9ed6"
+    },
+    {
+      "path": "work/research_20260930/her2st_metadata/data/ST-pat/lbl/H1_labeled_coordinates.tsv",
+      "bytes": 38594,
+      "expected_sha256": "b65cbc99ed7a01281bc2eb87be87b902312e47ca91bc1f00ff351489b78434c3",
+      "actual_sha256": "b65cbc99ed7a01281bc2eb87be87b902312e47ca91bc1f00ff351489b78434c3"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/H1/H1_spot_ids.json",
+      "bytes": 4757,
+      "expected_sha256": "548c2dc9b09e8aaf228888a6abc5e3c0473e061d35631df7551517f8b8f72d04",
+      "actual_sha256": "548c2dc9b09e8aaf228888a6abc5e3c0473e061d35631df7551517f8b8f72d04"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/H1/H1.tsv.gz",
+      "bytes": 972770,
+      "expected_sha256": "90b391782535f38c9ab20fe8b38f44ebbfdad2201075a677a198cbef12c29b07",
+      "actual_sha256": "90b391782535f38c9ab20fe8b38f44ebbfdad2201075a677a198cbef12c29b07"
+    },
+    {
+      "path": "work/m1_encoder_full_v001/H1.npz",
+      "bytes": 1761156,
+      "expected_sha256": "10496625a10ec4229acb7dcf29fe95d123465ac369d1d178bf5e2091586b6f89",
+      "actual_sha256": "10496625a10ec4229acb7dcf29fe95d123465ac369d1d178bf5e2091586b6f89"
+    },
+    {
+      "path": "experiments/M1_REGISTRATION_KNOWNLAW_V1/card_v001.json",
+      "bytes": 4726,
+      "expected_sha256": "ebecb4542b988e230b8da69d9196f8647fa75a79bd27fde1dd68fa5cc24ca93b",
+      "actual_sha256": "ebecb4542b988e230b8da69d9196f8647fa75a79bd27fde1dd68fa5cc24ca93b"
+    },
+    {
+      "path": "experiments/M1_REGISTRATION_KNOWNLAW_V1/run01/summary.json",
+      "bytes": 49388,
+      "expected_sha256": "5beee60fe1b3f8234ecb08851190b7a0cea56e8bbb583dd6730dee67740f7704",
+      "actual_sha256": "5beee60fe1b3f8234ecb08851190b7a0cea56e8bbb583dd6730dee67740f7704"
+    },
+    {
+      "path": "experiments/M1_TUMOR_GRADIENT_MEASUREMENT_V1/card_v001.json",
+      "bytes": 7731,
+      "expected_sha256": "b2e45587206ec0fb3edbb16b999365ca501d826b6bacbe0e6b7f6facb79023f6",
+      "actual_sha256": "b2e45587206ec0fb3edbb16b999365ca501d826b6bacbe0e6b7f6facb79023f6"
+    },
+    {
+      "path": "experiments/M1_TUMOR_GRADIENT_MEASUREMENT_V1/run01/summary.json",
+      "bytes": 6084,
+      "expected_sha256": "8014971852c90787873611442e29fe2064780e7b35a5531e0fe23845626c0749",
+      "actual_sha256": "8014971852c90787873611442e29fe2064780e7b35a5531e0fe23845626c0749"
+    },
+    {
+      "path": "src/m1_relative_risk_learner.py",
+      "bytes": 23636,
+      "expected_sha256": "aaf68ef71bc9ac5d3087366139cdb1140b8b6d4b85ce9fe8237525df58148494",
+      "actual_sha256": "aaf68ef71bc9ac5d3087366139cdb1140b8b6d4b85ce9fe8237525df58148494"
+    },
+    {
+      "path": "src/m1_relative_risk_data.py",
+      "bytes": 16278,
+      "expected_sha256": "4a8dfa915df74889d521faffbf1f29084e9e4fca29dbc95c616cc3d9eb9c4858",
+      "actual_sha256": "4a8dfa915df74889d521faffbf1f29084e9e4fca29dbc95c616cc3d9eb9c4858"
+    },
+    {
+      "path": "src/run_m1_relative_risk_real.py",
+      "bytes": 22040,
+      "expected_sha256": "823d3189a900711639c3c8a212794c30cb8b5f784b67732352f88814e3cdaf58",
+      "actual_sha256": "823d3189a900711639c3c8a212794c30cb8b5f784b67732352f88814e3cdaf58"
+    },
+    {
+      "path": "src/run_m1_relative_risk_resource.py",
+      "bytes": 7525,
+      "expected_sha256": "0cab7a67fcc1bf4a7344e0dd1bd5955d1c194ce1c2ef86c323eb059f563b3f01",
+      "actual_sha256": "0cab7a67fcc1bf4a7344e0dd1bd5955d1c194ce1c2ef86c323eb059f563b3f01"
+    },
+    {
+      "path": "tests/test_m1_relative_risk_learner.py",
+      "bytes": 13648,
+      "expected_sha256": "6aed6c126bcc0b03211484f4dca7ab3eeeab4f54c3f7b662d24fdef2aafd00c7",
+      "actual_sha256": "6aed6c126bcc0b03211484f4dca7ab3eeeab4f54c3f7b662d24fdef2aafd00c7"
+    },
+    {
+      "path": "tests/test_m1_relative_risk_data.py",
+      "bytes": 11653,
+      "expected_sha256": "ab2826ea6768583a8263116910205f511aab286a3369532bf193937988617c52",
+      "actual_sha256": "ab2826ea6768583a8263116910205f511aab286a3369532bf193937988617c52"
+    },
+    {
+      "path": "tests/test_m1_relative_risk_runner.py",
+      "bytes": 6451,
+      "expected_sha256": "d2e863cb5476f74a72119b975b8fe8730ae2997d31ccc05b7ccff74cbc997b87",
+      "actual_sha256": "d2e863cb5476f74a72119b975b8fe8730ae2997d31ccc05b7ccff74cbc997b87"
+    },
+    {
+      "path": "tests/test_m1_relative_risk_independent.py",
+      "bytes": 26495,
+      "expected_sha256": "36e82c3f68734f84441f4db9f5f54e4f135af1f3574d456c0ccb7c72fcea1533",
+      "actual_sha256": "36e82c3f68734f84441f4db9f5f54e4f135af1f3574d456c0ccb7c72fcea1533"
+    },
+    {
+      "path": "protocols/M1_RELATIVE_RISK_CORRECTION_IMPLEMENTATION_v001.md",
+      "bytes": 10070,
+      "expected_sha256": "98a9f6bd821c656185786713e4082a87451398e2147118682ed5977e3a469cf4",
+      "actual_sha256": "98a9f6bd821c656185786713e4082a87451398e2147118682ed5977e3a469cf4"
+    },
+    {
+      "path": "protocols/M1_RELATIVE_RISK_CORRECTION_REAL_v001.md",
+      "bytes": 4907,
+      "expected_sha256": "df14bdf2e7c086cfb04358de00c319b5c06cb14b526f3bb965c323dd133c5c7f",
+      "actual_sha256": "df14bdf2e7c086cfb04358de00c319b5c06cb14b526f3bb965c323dd133c5c7f"
+    },
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "bytes": 32877,
+      "expected_sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "actual_sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 11109,
+      "expected_sha256": "98e2da2bc834f30ebfa9b0a95f233845b629821660f7015bd21f0621931e9875",
+      "actual_sha256": "98e2da2bc834f30ebfa9b0a95f233845b629821660f7015bd21f0621931e9875"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 19655,
+      "expected_sha256": "0c494ad5fcb318d0762206dd692527b9e1623c6519ed849f8691f418f9b2260e",
+      "actual_sha256": "0c494ad5fcb318d0762206dd692527b9e1623c6519ed849f8691f418f9b2260e"
+    },
+    {
+      "path": "experiments/M1_SOFT_REFERENCE_REAL_V1/card_v001.json",
+      "bytes": 27813,
+      "expected_sha256": "ecb148f4c98f9dbdf1cea371c61ce77e6cfd8514a24d57b6008a00e374decc90",
+      "actual_sha256": "ecb148f4c98f9dbdf1cea371c61ce77e6cfd8514a24d57b6008a00e374decc90"
+    },
+    {
+      "path": "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/summary.json",
+      "bytes": 22723,
+      "expected_sha256": "c4d6f1b19c41dafb9e4f7233351cea93ff81ba9106ecc3c56c55d46065e82a67",
+      "actual_sha256": "c4d6f1b19c41dafb9e4f7233351cea93ff81ba9106ecc3c56c55d46065e82a67"
+    },
+    {
+      "path": "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/patient_losses.json",
+      "bytes": 19817,
+      "expected_sha256": "f9c7508f2b40d4c3daea396fdea81a4b1d2f9962c4a5575d3468c1531777404c",
+      "actual_sha256": "f9c7508f2b40d4c3daea396fdea81a4b1d2f9962c4a5575d3468c1531777404c"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_REAL_AUDIT_v001.json",
+      "bytes": 88316,
+      "expected_sha256": "38521263a3b6d7b25aea1d9f032fcecd48070e4ee3dd54ea585c699e2f10fa43",
+      "actual_sha256": "38521263a3b6d7b25aea1d9f032fcecd48070e4ee3dd54ea585c699e2f10fa43"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/D132_ROUND_ENTRY_v001.json",
+      "bytes": 3016,
+      "expected_sha256": "7068871e0669a5a3faa4649dadb563c87c8793eb5c1b2991d258fe59c409adfe",
+      "actual_sha256": "7068871e0669a5a3faa4649dadb563c87c8793eb5c1b2991d258fe59c409adfe"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/ORIGINAL_INTAKE_v001.json",
+      "bytes": 5589,
+      "expected_sha256": "94f6a5b66439b4c1ba3745ae6b32cdae1727dd2c192d082d633b9f4569d181f6",
+      "actual_sha256": "94f6a5b66439b4c1ba3745ae6b32cdae1727dd2c192d082d633b9f4569d181f6"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/LANE_A_ORIGINAL_v001.json",
+      "bytes": 48141,
+      "expected_sha256": "62d58ed2f58aedcd136932465344fb3641d38d5f4ca1d4c1c661a59916c553fc",
+      "actual_sha256": "62d58ed2f58aedcd136932465344fb3641d38d5f4ca1d4c1c661a59916c553fc"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/LANE_B_ORIGINAL_v001.json",
+      "bytes": 34933,
+      "expected_sha256": "c77693f3afd7e4e6e9525604bc352bc73c8440b8d0cc9de097314c2884f93df5",
+      "actual_sha256": "c77693f3afd7e4e6e9525604bc352bc73c8440b8d0cc9de097314c2884f93df5"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/LANE_C_ORIGINAL_v001.json",
+      "bytes": 30775,
+      "expected_sha256": "54ac080d7608fb1170ecfe41141dab731f416ab4e9ac3f4dd1eb8b5c24e39d39",
+      "actual_sha256": "54ac080d7608fb1170ecfe41141dab731f416ab4e9ac3f4dd1eb8b5c24e39d39"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/INTEGRATED_CRITIC_EVALUATOR_v001.json",
+      "bytes": 48428,
+      "expected_sha256": "1ea59f87dbabfc4f75e0508dca1c41c2b4890c8676f012bbe674a08636dab850",
+      "actual_sha256": "1ea59f87dbabfc4f75e0508dca1c41c2b4890c8676f012bbe674a08636dab850"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/WORKING_SELECTION_v001.json",
+      "bytes": 4728,
+      "expected_sha256": "deefe0140e703a15a66b4052b00248815699130c80cf6fff4a1c0016c07a4ef8",
+      "actual_sha256": "deefe0140e703a15a66b4052b00248815699130c80cf6fff4a1c0016c07a4ef8"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/BASELINE_OPERATIONAL_AUDIT_v001.json",
+      "bytes": 3338,
+      "expected_sha256": "f646b9f272d0fc9dea84cf082c07b462e63f1d84e64152aa6b0df2d2dbf1e11d",
+      "actual_sha256": "f646b9f272d0fc9dea84cf082c07b462e63f1d84e64152aa6b0df2d2dbf1e11d"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/LEARNER_IMPLEMENTATION_v001.json",
+      "bytes": 80481,
+      "expected_sha256": "73dddcf4ec8406de8f2163283ecc801e0eb5c51d023bb8667cfb6ebaf3e433ee",
+      "actual_sha256": "73dddcf4ec8406de8f2163283ecc801e0eb5c51d023bb8667cfb6ebaf3e433ee"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/DATA_IMPLEMENTATION_v001.json",
+      "bytes": 36941,
+      "expected_sha256": "39aa1b2437bdddd0d460dec62901ecee1c5d1559d1019717af658ffccbec6775",
+      "actual_sha256": "39aa1b2437bdddd0d460dec62901ecee1c5d1559d1019717af658ffccbec6775"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/ROOT_IMPLEMENTATION_v001.json",
+      "bytes": 2035,
+      "expected_sha256": "6dbb973fb4ae23798799db8033a8f228712ec161248db495bd222bc60f0df05b",
+      "actual_sha256": "6dbb973fb4ae23798799db8033a8f228712ec161248db495bd222bc60f0df05b"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/SOURCE_REVIEW_v001.json",
+      "bytes": 61401,
+      "expected_sha256": "a7d56f8c07bf947960609a879f1dce110a4b926133727a800a04dae54997c5f7",
+      "actual_sha256": "a7d56f8c07bf947960609a879f1dce110a4b926133727a800a04dae54997c5f7"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/RESOURCE_FIXTURE_v001.json",
+      "bytes": 8504,
+      "expected_sha256": "6529a50c4e343739f87c186e443bc91bdb21a7cbcab96811f9179452be86e227",
+      "actual_sha256": "6529a50c4e343739f87c186e443bc91bdb21a7cbcab96811f9179452be86e227"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/RESOURCE_BUDGET_v001.json",
+      "bytes": 3095,
+      "expected_sha256": "a101f3114e6799dedb95f9ef7aaa93fd28d4424fa2d8dbb1911aada28812695a",
+      "actual_sha256": "a101f3114e6799dedb95f9ef7aaa93fd28d4424fa2d8dbb1911aada28812695a"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/METADATA_PREFLIGHT_v001.json",
+      "bytes": 59529,
+      "expected_sha256": "90fd4602872c74ca6fa4a276d5e9d5898d67918950a51d245eb73882c22d4dc7",
+      "actual_sha256": "90fd4602872c74ca6fa4a276d5e9d5898d67918950a51d245eb73882c22d4dc7"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/FINAL_COMPUTATIONAL_ADOPTION_v001.json",
+      "bytes": 1589,
+      "expected_sha256": "1230d17c2f40e13cf65b90ef506f629066b6fdcb58ecd13e4405df4769fe1644",
+      "actual_sha256": "1230d17c2f40e13cf65b90ef506f629066b6fdcb58ecd13e4405df4769fe1644"
+    }
+  ],
+  "checks": [
+    {
+      "check": "root_containment:src/m1_soft_reference_learner.py",
+      "passed": true
+    },
+    {
+      "check": "sha_format:src/m1_soft_reference_learner.py",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:src/m1_soft_reference_learner.py",
+      "passed": true
+    },
+    {
+      "check": "root_containment:tests/test_m1_soft_reference_learner.py",
+      "passed": true
+    },
+    {
+      "check": "sha_format:tests/test_m1_soft_reference_learner.py",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:tests/test_m1_soft_reference_learner.py",
+      "passed": true
+    },
+    {
+      "check": "root_containment:src/m1_soft_reference_data.py",
+      "passed": true
+    },
+    {
+      "check": "sha_format:src/m1_soft_reference_data.py",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:src/m1_soft_reference_data.py",
+      "passed": true
+    },
+    {
+      "check": "root_containment:src/run_m1_soft_reference_real.py",
+      "passed": true
+    },
+    {
+      "check": "sha_format:src/run_m1_soft_reference_real.py",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:src/run_m1_soft_reference_real.py",
+      "passed": true
+    },
+    {
+      "check": "root_containment:tests/test_m1_soft_reference_runner.py",
+      "passed": true
+    },
+    {
+      "check": "sha_format:tests/test_m1_soft_reference_runner.py",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:tests/test_m1_soft_reference_runner.py",
+      "passed": true
+    },
+    {
+      "check": "root_containment:src/m1_soft_transport.py",
+      "passed": true
+    },
+    {
+      "check": "sha_format:src/m1_soft_transport.py",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:src/m1_soft_transport.py",
+      "passed": true
+    },
+    {
+      "check": "root_containment:protocols/M1_SOFT_REFERENCE_REAL_v001.md",
+      "passed": true
+    },
+    {
+      "check": "sha_format:protocols/M1_SOFT_REFERENCE_REAL_v001.md",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:protocols/M1_SOFT_REFERENCE_REAL_v001.md",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_ADOPTION_v002.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_ADOPTION_v002.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_ADOPTION_v002.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:manifests/context_recovery_hub_v063.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:manifests/context_recovery_hub_v063.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:manifests/context_recovery_hub_v063.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:archive/20261001_method_reconstruction/PLAN4.54_before_real_card.md",
+      "passed": true
+    },
+    {
+      "check": "sha_format:archive/20261001_method_reconstruction/PLAN4.54_before_real_card.md",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:archive/20261001_method_reconstruction/PLAN4.54_before_real_card.md",
+      "passed": true
+    },
+    {
+      "check": "root_containment:manifests/her2st_cohort_access_20260930_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:manifests/her2st_cohort_access_20260930_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:manifests/her2st_cohort_access_20260930_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:manifests/her2st_cohort_inputs_20260930_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:manifests/her2st_cohort_inputs_20260930_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:manifests/her2st_cohort_inputs_20260930_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:manifests/m1_her2st_geometry_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:manifests/m1_her2st_geometry_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:manifests/m1_her2st_geometry_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:manifests/m1_her2st_panel_roles_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:manifests/m1_her2st_panel_roles_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:manifests/m1_her2st_panel_roles_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:src/m1_her2st_geometry.py",
+      "passed": true
+    },
+    {
+      "check": "sha_format:src/m1_her2st_geometry.py",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:src/m1_her2st_geometry.py",
+      "passed": true
+    },
+    {
+      "check": "root_containment:src/m1_her2st_encoder.py",
+      "passed": true
+    },
+    {
+      "check": "sha_format:src/m1_her2st_encoder.py",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:src/m1_her2st_encoder.py",
+      "passed": true
+    },
+    {
+      "check": "root_containment:src/m1_her2st_data.py",
+      "passed": true
+    },
+    {
+      "check": "sha_format:src/m1_her2st_data.py",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:src/m1_her2st_data.py",
+      "passed": true
+    },
+    {
+      "check": "root_containment:src/m1_count_measurement.py",
+      "passed": true
+    },
+    {
+      "check": "sha_format:src/m1_count_measurement.py",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:src/m1_count_measurement.py",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/m1_encoder_full_v001/receipt.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/m1_encoder_full_v001/receipt.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/m1_encoder_full_v001/receipt.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:src/m1_tumor_distance.py",
+      "passed": true
+    },
+    {
+      "check": "sha_format:src/m1_tumor_distance.py",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:src/m1_tumor_distance.py",
+      "passed": true
+    },
+    {
+      "check": "root_containment:tests/test_m1_tumor_distance.py",
+      "passed": true
+    },
+    {
+      "check": "sha_format:tests/test_m1_tumor_distance.py",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:tests/test_m1_tumor_distance.py",
+      "passed": true
+    },
+    {
+      "check": "root_containment:tests/test_m1_soft_transport.py",
+      "passed": true
+    },
+    {
+      "check": "sha_format:tests/test_m1_soft_transport.py",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:tests/test_m1_soft_transport.py",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_DESIGN_v001.md",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_DESIGN_v001.md",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_DESIGN_v001.md",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_DESIGN_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_DESIGN_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_DESIGN_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_CRITIC_v001.md",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_CRITIC_v001.md",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_CRITIC_v001.md",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_CRITIC_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_CRITIC_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_CRITIC_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_IMPLEMENTATION_v001.md",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_IMPLEMENTATION_v001.md",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_IMPLEMENTATION_v001.md",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_IMPLEMENTATION_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_IMPLEMENTATION_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_IMPLEMENTATION_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_CODE_REVIEW_v001.md",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_CODE_REVIEW_v001.md",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_CODE_REVIEW_v001.md",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_CODE_REVIEW_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_CODE_REVIEW_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_CODE_REVIEW_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/reconstruction_20261001/ROOT_SOFT_RUNNER_REPAIR_v001.md",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/reconstruction_20261001/ROOT_SOFT_RUNNER_REPAIR_v001.md",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/reconstruction_20261001/ROOT_SOFT_RUNNER_REPAIR_v001.md",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/reconstruction_20261001/ROOT_SOFT_RUNNER_REPAIR_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/reconstruction_20261001/ROOT_SOFT_RUNNER_REPAIR_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/reconstruction_20261001/ROOT_SOFT_RUNNER_REPAIR_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_REPAIR_v002.md",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_REPAIR_v002.md",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_REPAIR_v002.md",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_REPAIR_v002.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_REPAIR_v002.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_REPAIR_v002.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_CODE_REVIEW_v001.md",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_CODE_REVIEW_v001.md",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_CODE_REVIEW_v001.md",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_CODE_REVIEW_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_CODE_REVIEW_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_CODE_REVIEW_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/reconstruction_20261001/TUMOR_GRADIENT_MEASUREMENT_AUDIT_v001.md",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/reconstruction_20261001/TUMOR_GRADIENT_MEASUREMENT_AUDIT_v001.md",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/reconstruction_20261001/TUMOR_GRADIENT_MEASUREMENT_AUDIT_v001.md",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/reconstruction_20261001/TUMOR_GRADIENT_MEASUREMENT_AUDIT_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/reconstruction_20261001/TUMOR_GRADIENT_MEASUREMENT_AUDIT_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/reconstruction_20261001/TUMOR_GRADIENT_MEASUREMENT_AUDIT_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260929/her2st_cohort_inputs/A1/9769_C1_HE_small.jpg",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260929/her2st_cohort_inputs/A1/9769_C1_HE_small.jpg",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260929/her2st_cohort_inputs/A1/9769_C1_HE_small.jpg",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260930/her2st_metadata/data/ST-spotfiles/A1_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260930/her2st_metadata/data/ST-spotfiles/A1_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260930/her2st_metadata/data/ST-spotfiles/A1_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260930/her2st_metadata/data/ST-pat/lbl/A1_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260930/her2st_metadata/data/ST-pat/lbl/A1_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260930/her2st_metadata/data/ST-pat/lbl/A1_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260929/her2st_cohort_inputs/A1/A1_spot_ids.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260929/her2st_cohort_inputs/A1/A1_spot_ids.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260929/her2st_cohort_inputs/A1/A1_spot_ids.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260929/her2st_cohort_inputs/A1/A1.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260929/her2st_cohort_inputs/A1/A1.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260929/her2st_cohort_inputs/A1/A1.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/m1_encoder_full_v001/A1.npz",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/m1_encoder_full_v001/A1.npz",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/m1_encoder_full_v001/A1.npz",
+      "passed": true
+    },
+    {
+      "check": "root_containment:data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/BT10737_C1_HE.jpg",
+      "passed": true
+    },
+    {
+      "check": "sha_format:data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/BT10737_C1_HE.jpg",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/BT10737_C1_HE.jpg",
+      "passed": true
+    },
+    {
+      "check": "root_containment:data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "sha_format:data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260929/endpoint/her2st_B1_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260929/endpoint/her2st_B1_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260929/endpoint/her2st_B1_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "root_containment:data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "sha_format:data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/m1_encoder_full_v001/B1.npz",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/m1_encoder_full_v001/B1.npz",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/m1_encoder_full_v001/B1.npz",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260929/her2st_cohort_inputs/C1/5714_HE_BT_C1.jpg",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260929/her2st_cohort_inputs/C1/5714_HE_BT_C1.jpg",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260929/her2st_cohort_inputs/C1/5714_HE_BT_C1.jpg",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260930/her2st_metadata/data/ST-spotfiles/C1_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260930/her2st_metadata/data/ST-spotfiles/C1_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260930/her2st_metadata/data/ST-spotfiles/C1_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260930/her2st_metadata/data/ST-pat/lbl/C1_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260930/her2st_metadata/data/ST-pat/lbl/C1_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260930/her2st_metadata/data/ST-pat/lbl/C1_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260929/her2st_cohort_inputs/C1/C1_spot_ids.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260929/her2st_cohort_inputs/C1/C1_spot_ids.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260929/her2st_cohort_inputs/C1/C1_spot_ids.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260929/her2st_cohort_inputs/C1/C1.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260929/her2st_cohort_inputs/C1/C1.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260929/her2st_cohort_inputs/C1/C1.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/m1_encoder_full_v001/C1.npz",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/m1_encoder_full_v001/C1.npz",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/m1_encoder_full_v001/C1.npz",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260929/her2st_cohort_inputs/D1/10426_HE_BT_C1.jpg",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260929/her2st_cohort_inputs/D1/10426_HE_BT_C1.jpg",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260929/her2st_cohort_inputs/D1/10426_HE_BT_C1.jpg",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260930/her2st_metadata/data/ST-spotfiles/D1_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260930/her2st_metadata/data/ST-spotfiles/D1_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260930/her2st_metadata/data/ST-spotfiles/D1_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260930/her2st_metadata/data/ST-pat/lbl/D1_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260930/her2st_metadata/data/ST-pat/lbl/D1_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260930/her2st_metadata/data/ST-pat/lbl/D1_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260929/her2st_cohort_inputs/D1/D1_spot_ids.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260929/her2st_cohort_inputs/D1/D1_spot_ids.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260929/her2st_cohort_inputs/D1/D1_spot_ids.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260929/her2st_cohort_inputs/D1/D1.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260929/her2st_cohort_inputs/D1/D1.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260929/her2st_cohort_inputs/D1/D1.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/m1_encoder_full_v001/D1.npz",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/m1_encoder_full_v001/D1.npz",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/m1_encoder_full_v001/D1.npz",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260929/her2st_cohort_inputs/E1/HE_BT23567_D2.jpg",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260929/her2st_cohort_inputs/E1/HE_BT23567_D2.jpg",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260929/her2st_cohort_inputs/E1/HE_BT23567_D2.jpg",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260930/her2st_metadata/data/ST-spotfiles/E1_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260930/her2st_metadata/data/ST-spotfiles/E1_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260930/her2st_metadata/data/ST-spotfiles/E1_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260930/her2st_metadata/data/ST-pat/lbl/E1_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260930/her2st_metadata/data/ST-pat/lbl/E1_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260930/her2st_metadata/data/ST-pat/lbl/E1_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260929/her2st_cohort_inputs/E1/E1_spot_ids.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260929/her2st_cohort_inputs/E1/E1_spot_ids.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260929/her2st_cohort_inputs/E1/E1_spot_ids.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260929/her2st_cohort_inputs/E1/E1.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260929/her2st_cohort_inputs/E1/E1.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260929/her2st_cohort_inputs/E1/E1.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/m1_encoder_full_v001/E1.npz",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/m1_encoder_full_v001/E1.npz",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/m1_encoder_full_v001/E1.npz",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260929/her2st_cohort_inputs/F1/HE_BT23810_D2.jpg",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260929/her2st_cohort_inputs/F1/HE_BT23810_D2.jpg",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260929/her2st_cohort_inputs/F1/HE_BT23810_D2.jpg",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260930/her2st_metadata/data/ST-spotfiles/F1_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260930/her2st_metadata/data/ST-spotfiles/F1_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260930/her2st_metadata/data/ST-spotfiles/F1_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260930/her2st_metadata/data/ST-pat/lbl/F1_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260930/her2st_metadata/data/ST-pat/lbl/F1_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260930/her2st_metadata/data/ST-pat/lbl/F1_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260929/her2st_cohort_inputs/F1/F1_spot_ids.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260929/her2st_cohort_inputs/F1/F1_spot_ids.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260929/her2st_cohort_inputs/F1/F1_spot_ids.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260929/her2st_cohort_inputs/F1/F1.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260929/her2st_cohort_inputs/F1/F1.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260929/her2st_cohort_inputs/F1/F1.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/m1_encoder_full_v001/F1.npz",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/m1_encoder_full_v001/F1.npz",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/m1_encoder_full_v001/F1.npz",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260929/her2st_cohort_inputs/G2/HE_BT23903_C2a.jpg",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260929/her2st_cohort_inputs/G2/HE_BT23903_C2a.jpg",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260929/her2st_cohort_inputs/G2/HE_BT23903_C2a.jpg",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260930/her2st_metadata/data/ST-spotfiles/G2_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260930/her2st_metadata/data/ST-spotfiles/G2_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260930/her2st_metadata/data/ST-spotfiles/G2_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260930/her2st_metadata/data/ST-pat/lbl/G2_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260930/her2st_metadata/data/ST-pat/lbl/G2_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260930/her2st_metadata/data/ST-pat/lbl/G2_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260929/her2st_cohort_inputs/G2/G2_spot_ids.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260929/her2st_cohort_inputs/G2/G2_spot_ids.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260929/her2st_cohort_inputs/G2/G2_spot_ids.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260929/her2st_cohort_inputs/G2/G2.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260929/her2st_cohort_inputs/G2/G2.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260929/her2st_cohort_inputs/G2/G2.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/m1_encoder_full_v001/G2.npz",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/m1_encoder_full_v001/G2.npz",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/m1_encoder_full_v001/G2.npz",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260929/her2st_cohort_inputs/H1/HE_BT24044_D2.jpg",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260929/her2st_cohort_inputs/H1/HE_BT24044_D2.jpg",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260929/her2st_cohort_inputs/H1/HE_BT24044_D2.jpg",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260930/her2st_metadata/data/ST-spotfiles/H1_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260930/her2st_metadata/data/ST-spotfiles/H1_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260930/her2st_metadata/data/ST-spotfiles/H1_selection.tsv",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260930/her2st_metadata/data/ST-pat/lbl/H1_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260930/her2st_metadata/data/ST-pat/lbl/H1_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260930/her2st_metadata/data/ST-pat/lbl/H1_labeled_coordinates.tsv",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260929/her2st_cohort_inputs/H1/H1_spot_ids.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260929/her2st_cohort_inputs/H1/H1_spot_ids.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260929/her2st_cohort_inputs/H1/H1_spot_ids.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/research_20260929/her2st_cohort_inputs/H1/H1.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/research_20260929/her2st_cohort_inputs/H1/H1.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/research_20260929/her2st_cohort_inputs/H1/H1.tsv.gz",
+      "passed": true
+    },
+    {
+      "check": "root_containment:work/m1_encoder_full_v001/H1.npz",
+      "passed": true
+    },
+    {
+      "check": "sha_format:work/m1_encoder_full_v001/H1.npz",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:work/m1_encoder_full_v001/H1.npz",
+      "passed": true
+    },
+    {
+      "check": "root_containment:experiments/M1_REGISTRATION_KNOWNLAW_V1/card_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:experiments/M1_REGISTRATION_KNOWNLAW_V1/card_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:experiments/M1_REGISTRATION_KNOWNLAW_V1/card_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:experiments/M1_REGISTRATION_KNOWNLAW_V1/run01/summary.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:experiments/M1_REGISTRATION_KNOWNLAW_V1/run01/summary.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:experiments/M1_REGISTRATION_KNOWNLAW_V1/run01/summary.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:experiments/M1_TUMOR_GRADIENT_MEASUREMENT_V1/card_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:experiments/M1_TUMOR_GRADIENT_MEASUREMENT_V1/card_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:experiments/M1_TUMOR_GRADIENT_MEASUREMENT_V1/card_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:experiments/M1_TUMOR_GRADIENT_MEASUREMENT_V1/run01/summary.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:experiments/M1_TUMOR_GRADIENT_MEASUREMENT_V1/run01/summary.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:experiments/M1_TUMOR_GRADIENT_MEASUREMENT_V1/run01/summary.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:src/m1_relative_risk_learner.py",
+      "passed": true
+    },
+    {
+      "check": "sha_format:src/m1_relative_risk_learner.py",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:src/m1_relative_risk_learner.py",
+      "passed": true
+    },
+    {
+      "check": "root_containment:src/m1_relative_risk_data.py",
+      "passed": true
+    },
+    {
+      "check": "sha_format:src/m1_relative_risk_data.py",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:src/m1_relative_risk_data.py",
+      "passed": true
+    },
+    {
+      "check": "root_containment:src/run_m1_relative_risk_real.py",
+      "passed": true
+    },
+    {
+      "check": "sha_format:src/run_m1_relative_risk_real.py",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:src/run_m1_relative_risk_real.py",
+      "passed": true
+    },
+    {
+      "check": "root_containment:src/run_m1_relative_risk_resource.py",
+      "passed": true
+    },
+    {
+      "check": "sha_format:src/run_m1_relative_risk_resource.py",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:src/run_m1_relative_risk_resource.py",
+      "passed": true
+    },
+    {
+      "check": "root_containment:tests/test_m1_relative_risk_learner.py",
+      "passed": true
+    },
+    {
+      "check": "sha_format:tests/test_m1_relative_risk_learner.py",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:tests/test_m1_relative_risk_learner.py",
+      "passed": true
+    },
+    {
+      "check": "root_containment:tests/test_m1_relative_risk_data.py",
+      "passed": true
+    },
+    {
+      "check": "sha_format:tests/test_m1_relative_risk_data.py",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:tests/test_m1_relative_risk_data.py",
+      "passed": true
+    },
+    {
+      "check": "root_containment:tests/test_m1_relative_risk_runner.py",
+      "passed": true
+    },
+    {
+      "check": "sha_format:tests/test_m1_relative_risk_runner.py",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:tests/test_m1_relative_risk_runner.py",
+      "passed": true
+    },
+    {
+      "check": "root_containment:tests/test_m1_relative_risk_independent.py",
+      "passed": true
+    },
+    {
+      "check": "sha_format:tests/test_m1_relative_risk_independent.py",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:tests/test_m1_relative_risk_independent.py",
+      "passed": true
+    },
+    {
+      "check": "root_containment:protocols/M1_RELATIVE_RISK_CORRECTION_IMPLEMENTATION_v001.md",
+      "passed": true
+    },
+    {
+      "check": "sha_format:protocols/M1_RELATIVE_RISK_CORRECTION_IMPLEMENTATION_v001.md",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:protocols/M1_RELATIVE_RISK_CORRECTION_IMPLEMENTATION_v001.md",
+      "passed": true
+    },
+    {
+      "check": "root_containment:protocols/M1_RELATIVE_RISK_CORRECTION_REAL_v001.md",
+      "passed": true
+    },
+    {
+      "check": "sha_format:protocols/M1_RELATIVE_RISK_CORRECTION_REAL_v001.md",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:protocols/M1_RELATIVE_RISK_CORRECTION_REAL_v001.md",
+      "passed": true
+    },
+    {
+      "check": "root_containment:USER_RESEARCH_PROMPT.md",
+      "passed": true
+    },
+    {
+      "check": "sha_format:USER_RESEARCH_PROMPT.md",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:USER_RESEARCH_PROMPT.md",
+      "passed": true
+    },
+    {
+      "check": "root_containment:AGENTS.md",
+      "passed": true
+    },
+    {
+      "check": "sha_format:AGENTS.md",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:AGENTS.md",
+      "passed": true
+    },
+    {
+      "check": "root_containment:PLAN.md",
+      "passed": true
+    },
+    {
+      "check": "sha_format:PLAN.md",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:PLAN.md",
+      "passed": true
+    },
+    {
+      "check": "root_containment:experiments/M1_SOFT_REFERENCE_REAL_V1/card_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:experiments/M1_SOFT_REFERENCE_REAL_V1/card_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:experiments/M1_SOFT_REFERENCE_REAL_V1/card_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:experiments/M1_SOFT_REFERENCE_REAL_V1/run01/summary.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:experiments/M1_SOFT_REFERENCE_REAL_V1/run01/summary.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:experiments/M1_SOFT_REFERENCE_REAL_V1/run01/summary.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:experiments/M1_SOFT_REFERENCE_REAL_V1/run01/patient_losses.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:experiments/M1_SOFT_REFERENCE_REAL_V1/run01/patient_losses.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:experiments/M1_SOFT_REFERENCE_REAL_V1/run01/patient_losses.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_REAL_AUDIT_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_REAL_AUDIT_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_REAL_AUDIT_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/increment_20261002/D132_ROUND_ENTRY_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/increment_20261002/D132_ROUND_ENTRY_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/increment_20261002/D132_ROUND_ENTRY_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/increment_20261002/ORIGINAL_INTAKE_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/increment_20261002/ORIGINAL_INTAKE_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/increment_20261002/ORIGINAL_INTAKE_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/increment_20261002/LANE_A_ORIGINAL_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/increment_20261002/LANE_A_ORIGINAL_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/increment_20261002/LANE_A_ORIGINAL_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/increment_20261002/LANE_B_ORIGINAL_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/increment_20261002/LANE_B_ORIGINAL_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/increment_20261002/LANE_B_ORIGINAL_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/increment_20261002/LANE_C_ORIGINAL_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/increment_20261002/LANE_C_ORIGINAL_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/increment_20261002/LANE_C_ORIGINAL_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/increment_20261002/INTEGRATED_CRITIC_EVALUATOR_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/increment_20261002/INTEGRATED_CRITIC_EVALUATOR_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/increment_20261002/INTEGRATED_CRITIC_EVALUATOR_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/increment_20261002/WORKING_SELECTION_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/increment_20261002/WORKING_SELECTION_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/increment_20261002/WORKING_SELECTION_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/increment_20261002/BASELINE_OPERATIONAL_AUDIT_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/increment_20261002/BASELINE_OPERATIONAL_AUDIT_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/increment_20261002/BASELINE_OPERATIONAL_AUDIT_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/increment_20261002/LEARNER_IMPLEMENTATION_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/increment_20261002/LEARNER_IMPLEMENTATION_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/increment_20261002/LEARNER_IMPLEMENTATION_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/increment_20261002/DATA_IMPLEMENTATION_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/increment_20261002/DATA_IMPLEMENTATION_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/increment_20261002/DATA_IMPLEMENTATION_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/increment_20261002/ROOT_IMPLEMENTATION_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/increment_20261002/ROOT_IMPLEMENTATION_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/increment_20261002/ROOT_IMPLEMENTATION_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/increment_20261002/SOURCE_REVIEW_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/increment_20261002/SOURCE_REVIEW_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/increment_20261002/SOURCE_REVIEW_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/increment_20261002/RESOURCE_FIXTURE_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/increment_20261002/RESOURCE_FIXTURE_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/increment_20261002/RESOURCE_FIXTURE_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/increment_20261002/RESOURCE_BUDGET_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/increment_20261002/RESOURCE_BUDGET_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/increment_20261002/RESOURCE_BUDGET_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/increment_20261002/METADATA_PREFLIGHT_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/increment_20261002/METADATA_PREFLIGHT_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/increment_20261002/METADATA_PREFLIGHT_v001.json",
+      "passed": true
+    },
+    {
+      "check": "root_containment:workstreams/method_innovation/increment_20261002/FINAL_COMPUTATIONAL_ADOPTION_v001.json",
+      "passed": true
+    },
+    {
+      "check": "sha_format:workstreams/method_innovation/increment_20261002/FINAL_COMPUTATIONAL_ADOPTION_v001.json",
+      "passed": true
+    },
+    {
+      "check": "disk_lock:workstreams/method_innovation/increment_20261002/FINAL_COMPUTATIONAL_ADOPTION_v001.json",
+      "passed": true
+    },
+    {
+      "check": "old89lock_exact_superset",
+      "passed": true
+    },
+    {
+      "check": "old_input_metadata_identity:sections",
+      "passed": true
+    },
+    {
+      "check": "old_input_metadata_identity:markers",
+      "passed": true
+    },
+    {
+      "check": "old_input_metadata_identity:scale",
+      "passed": true
+    },
+    {
+      "check": "old_input_metadata_identity:count_sha256",
+      "passed": true
+    },
+    {
+      "check": "old_input_metadata_identity:embedding_sha256",
+      "passed": true
+    },
+    {
+      "check": "old_input_metadata_identity:encoder_receipt",
+      "passed": true
+    },
+    {
+      "check": "old_input_metadata_identity:operator_sha256",
+      "passed": true
+    },
+    {
+      "check": "old_input_metadata_identity:geometry_audit",
+      "passed": true
+    },
+    {
+      "check": "current_source_review_frozen",
+      "passed": true
+    },
+    {
+      "check": "accepted_source_review_status",
+      "passed": true
+    },
+    {
+      "check": "root_adoption_review_binding",
+      "passed": true
+    },
+    {
+      "check": "source_identity_exactly_reviewed",
+      "passed": true
+    },
+    {
+      "check": "adoption_source:src/m1_relative_risk_learner.py",
+      "passed": true
+    },
+    {
+      "check": "adoption_source:src/m1_relative_risk_data.py",
+      "passed": true
+    },
+    {
+      "check": "adoption_source:src/run_m1_relative_risk_real.py",
+      "passed": true
+    },
+    {
+      "check": "adoption_source:src/run_m1_relative_risk_resource.py",
+      "passed": true
+    },
+    {
+      "check": "same_budget_resources",
+      "passed": true
+    },
+    {
+      "check": "all31_caps_equal",
+      "passed": true
+    },
+    {
+      "check": "budget_fit173",
+      "passed": true
+    },
+    {
+      "check": "card_scope_and_kind",
+      "passed": true
+    },
+    {
+      "check": "one_invocation_no_retry_single_thread_process",
+      "passed": true
+    },
+    {
+      "check": "sections_fixed",
+      "passed": true
+    },
+    {
+      "check": "V6_fixed",
+      "passed": true
+    },
+    {
+      "check": "tuners_fixed",
+      "passed": true
+    },
+    {
+      "check": "roles_exclude_held_and_tuner:A1",
+      "passed": true
+    },
+    {
+      "check": "roles_exclude_held_and_tuner:B1",
+      "passed": true
+    },
+    {
+      "check": "roles_exclude_held_and_tuner:C1",
+      "passed": true
+    },
+    {
+      "check": "roles_exclude_held_and_tuner:D1",
+      "passed": true
+    },
+    {
+      "check": "roles_exclude_held_and_tuner:E1",
+      "passed": true
+    },
+    {
+      "check": "roles_exclude_held_and_tuner:F1",
+      "passed": true
+    },
+    {
+      "check": "roles_exclude_held_and_tuner:G2",
+      "passed": true
+    },
+    {
+      "check": "roles_exclude_held_and_tuner:H1",
+      "passed": true
+    },
+    {
+      "check": "distinct_F_sets",
+      "passed": true
+    },
+    {
+      "check": "exact_robust_menu",
+      "passed": true
+    },
+    {
+      "check": "exact_mean_menu",
+      "passed": true
+    },
+    {
+      "check": "required_four_primary_opponents",
+      "passed": true
+    },
+    {
+      "check": "exact_fresh_arms",
+      "passed": true
+    },
+    {
+      "check": "strong_old_ROW_floor_exact",
+      "passed": true
+    },
+    {
+      "check": "old_ROW_path_and_pins",
+      "passed": true
+    },
+    {
+      "check": "meaningful_gate",
+      "passed": true
+    },
+    {
+      "check": "candidate_first_unknowns",
+      "passed": true
+    },
+    {
+      "check": "complete_baseline",
+      "passed": true
+    },
+    {
+      "check": "feature773",
+      "passed": true
+    },
+    {
+      "check": "canonical_runner_robust_menu",
+      "passed": true
+    },
+    {
+      "check": "canonical_runner_mean_menu",
+      "passed": true
+    },
+    {
+      "check": "canonical_learner_robust_menu",
+      "passed": true
+    },
+    {
+      "check": "canonical_learner_mean_menu",
+      "passed": true
+    },
+    {
+      "check": "canonical_runner_valid",
+      "passed": true
+    },
+    {
+      "check": "canonical_learner_dimensions_limits",
+      "passed": true
+    },
+    {
+      "check": "new_validator_kind_registered",
+      "passed": true
+    },
+    {
+      "check": "new_wrapper_revalidates_before_numeric_load",
+      "passed": true
+    },
+    {
+      "check": "no_old_kind_revalidation_in_old_truth_delegate",
+      "passed": true
+    },
+    {
+      "check": "truth_reader_accepts_frozen_new_card",
+      "passed": true
+    },
+    {
+      "check": "image_join_before_numeric_truth",
+      "passed": true
+    },
+    {
+      "check": "candidate_first_gate_source",
+      "passed": true
+    },
+    {
+      "check": "source_failure_propagation_and_retained_alpha",
+      "passed": true
+    },
+    {
+      "check": "exclusive_science_invocation_marker",
+      "passed": true
+    },
+    {
+      "check": "output_dir_root_contained",
+      "passed": true
+    },
+    {
+      "check": "correct_new_run01",
+      "passed": true
+    },
+    {
+      "check": "no_invocation_yet",
+      "passed": true
+    },
+    {
+      "check": "no_preexisting_science_outputs",
+      "passed": true
+    },
+    {
+      "check": "encoder8receipt_sections",
+      "passed": true
+    },
+    {
+      "check": "encoder_signature:A1",
+      "passed": true
+    },
+    {
+      "check": "complete_native_N:A1",
+      "passed": true
+    },
+    {
+      "check": "encoder_signature:B1",
+      "passed": true
+    },
+    {
+      "check": "complete_native_N:B1",
+      "passed": true
+    },
+    {
+      "check": "encoder_signature:C1",
+      "passed": true
+    },
+    {
+      "check": "complete_native_N:C1",
+      "passed": true
+    },
+    {
+      "check": "encoder_signature:D1",
+      "passed": true
+    },
+    {
+      "check": "complete_native_N:D1",
+      "passed": true
+    },
+    {
+      "check": "encoder_signature:E1",
+      "passed": true
+    },
+    {
+      "check": "complete_native_N:E1",
+      "passed": true
+    },
+    {
+      "check": "encoder_signature:F1",
+      "passed": true
+    },
+    {
+      "check": "complete_native_N:F1",
+      "passed": true
+    },
+    {
+      "check": "encoder_signature:G2",
+      "passed": true
+    },
+    {
+      "check": "complete_native_N:G2",
+      "passed": true
+    },
+    {
+      "check": "encoder_signature:H1",
+      "passed": true
+    },
+    {
+      "check": "complete_native_N:H1",
+      "passed": true
+    },
+    {
+      "check": "source_input_copy_feasibility_scoped",
+      "passed": true
+    },
+    {
+      "check": "no_CARD_REVIEW_self_hash_cycle",
+      "passed": true
+    },
+    {
+      "check": "card_unchanged_after_review",
+      "passed": true
+    },
+    {
+      "check": "source_review_unchanged_after_review",
+      "passed": true
+    }
+  ],
+  "canonical_roles": [
+    {
+      "held": "A1",
+      "tuner": "B1",
+      "inner": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ]
+    },
+    {
+      "held": "B1",
+      "tuner": "A1",
+      "inner": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer": [
+        "A1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ]
+    },
+    {
+      "held": "C1",
+      "tuner": "A1",
+      "inner": [
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer": [
+        "A1",
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ]
+    },
+    {
+      "held": "D1",
+      "tuner": "A1",
+      "inner": [
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer": [
+        "A1",
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ]
+    },
+    {
+      "held": "E1",
+      "tuner": "A1",
+      "inner": [
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ]
+    },
+    {
+      "held": "F1",
+      "tuner": "A1",
+      "inner": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "outer": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ]
+    },
+    {
+      "held": "G2",
+      "tuner": "A1",
+      "inner": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "outer": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ]
+    },
+    {
+      "held": "H1",
+      "tuner": "A1",
+      "inner": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "outer": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ]
+    }
+  ],
+  "resources": {
+    "wall_cap_seconds": 1200,
+    "cpu_cap_seconds": 300,
+    "memory_cap_bytes": 2147483648,
+    "output_cap_bytes": 268435456
+  },
+  "numerical_call_caps": {
+    "PCA_fits": 57,
+    "reference_preparation_attempts": 386,
+    "image_bank_preparations": 386,
+    "lloyd_updates": 7720,
+    "supervised_fits": 57,
+    "coupling_requests": 329,
+    "row_closed_form_calls": 443,
+    "cholesky_calls": 57,
+    "ridge_linear_solves": 57,
+    "deployment_coupling_requests": 106,
+    "baseline_preparation_attempts": 57,
+    "baseline_preparation_calls": 57,
+    "baseline_fit_attempts": 57,
+    "baseline_fit_calls": 57,
+    "baseline_predictions_requested": 114,
+    "baseline_prediction_calls": 106,
+    "baseline_predictions_returned_unique": 106,
+    "baseline_training_recipient_packets": 329,
+    "baseline_ROW_coupling_requests": 443,
+    "correction_preparations": 15,
+    "correction_fits": 116,
+    "correction_fit_calls": 116,
+    "correction_predictions": 160,
+    "correction_optimizer_iterations": 34800,
+    "correction_joint_evaluations": 92800,
+    "correction_fresh_certificates": 116,
+    "outer_selections": 32,
+    "scalar_optimizations": 32,
+    "scalar_intervals": 21880,
+    "scalar_evaluations": 43792,
+    "total_supervised_fit_attempts": 173
+  },
+  "native_rows_by_patient": {
+    "A1": 348,
+    "B1": 295,
+    "C1": 177,
+    "D1": 309,
+    "E1": 587,
+    "F1": 691,
+    "G2": 467,
+    "H1": 613
+  },
+  "old_ROW_floor": 0.23006225293258906,
+  "old_ROW_floor_limit": "Frozen NumPy reduction remains0.23006225293258906; saved Python/fsum alternative differs2ULP; identity tolerances do not alter strict efficacy comparisons. No new NumPy array built in this metadata round.",
+  "disk_vs_native_Git_identity": {
+    "card_disk_SHA256": "4bac6559a7ca1f1fa4d6c04e502ed59a0c7219a8350905b5fd1376f420f2341c",
+    "historical_git_head_at_card_creation": "3b26d62332c1d29a34f5b46d114e1a9b15ef8d8f",
+    "native_private_exactcommit_status": "PENDING_ROOT_VERIFICATION",
+    "meaning": "Disk byte hashes checked here. No nativeGit commit/tree or remote query performed. Root must verify private exact source/card commit and live disk locks before one invocation; line-ending Git normalization is not a disk hash substitution."
+  },
+  "source_card_hash_cycle": "Source review remains frozen; this separate new record refers to card SHA but is not self-bound in card source_locks. Root can include both in source freeze.",
+  "remaining_root_dependencies": [
+    "Inspect and verify exact private source/card commit and branch/tree/disk correspondence",
+    "Root exclusively invokes new card once, with no retry; runtime image/ID/operator/truth joins remain required"
+  ],
+  "scientific_release_by_reviewer": false,
+  "efficacy": "UNKNOWN; metadata entry only",
+  "preserved_limits": [
+    "Repeated adaptive HER2ST one-source",
+    "six fixed report-valid patients with C1/H1 primary unavailable retained",
+    "ncal0",
+    "pretraining overlap unverifiable",
+    "no untouched confirmation",
+    "no physical assay-cost evidence",
+    "fullN3 unmet",
+    "old negative/closed budget/card/source evidence immutable"
+  ],
+  "exposure_receipt": [
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "read_depth": "FULL160lines bounded85+75 before release decision"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "0c494ad5fcb318d0762206dd692527b9e1623c6519ed849f8691f418f9b2260e",
+      "read_depth": "FULLcurrent4.70"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "2cbfec9ca21c884976330114b24963032609cbc25179ca51ffe12f4bd2e04164",
+      "read_depth": "operative top3lines"
+    },
+    {
+      "path": "DECISIONS.md",
+      "sha256": "325557231b067eed7d20148c752de20849868f06a8893bac4b8845326e45a922",
+      "read_depth": "D134 currentpassage; D034 earlier complete"
+    },
+    {
+      "path": "protocols/M1_RELATIVE_RISK_CORRECTION_REAL_v001.md",
+      "sha256": "df14bdf2e7c086cfb04358de00c319b5c06cb14b526f3bb965c323dd133c5c7f",
+      "read_depth": "FULL"
+    },
+    {
+      "path": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V1/card_v001.json",
+      "sha256": "4bac6559a7ca1f1fa4d6c04e502ed59a0c7219a8350905b5fd1376f420f2341c",
+      "read_depth": "FULL JSON; initial display includes fixed geometry node-ID metadata lists, no expression/count/embedding/statistical arrays parsed"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/FINAL_COMPUTATIONAL_ADOPTION_v001.json",
+      "sha256": "1230d17c2f40e13cf65b90ef506f629066b6fdcb58ecd13e4405df4769fe1644",
+      "read_depth": "FULL"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/SOURCE_REVIEW_v001.json",
+      "sha256": "a7d56f8c07bf947960609a879f1dce110a4b926133727a800a04dae54997c5f7",
+      "read_depth": "prior entire authored finalreview unchanged; metadata/budget fields used only, no rerun"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/RESOURCE_BUDGET_v001.json",
+      "sha256": "a101f3114e6799dedb95f9ef7aaa93fd28d4424fa2d8dbb1911aada28812695a",
+      "read_depth": "FULL reviewed earlier; card cap equality programmatically rechecked"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/INTEGRATED_CRITIC_EVALUATOR_v001.json",
+      "sha256": "1ea59f87dbabfc4f75e0508dca1c41c2b4890c8676f012bbe674a08636dab850",
+      "read_depth": "operative evaluator recovered earlier; roles/menus/opponents compared"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/METADATA_PREFLIGHT_v001.json",
+      "sha256": "90fd4602872c74ca6fa4a276d5e9d5898d67918950a51d245eb73882c22d4dc7",
+      "read_depth": "operative input/cap/N/signature metadata reused; no array loading"
+    },
+    {
+      "path": "src/run_m1_relative_risk_real.py",
+      "sha256": "823d3189a900711639c3c8a212794c30cb8b5f784b67732352f88814e3cdaf58",
+      "read_depth": "previous FULL source reviewed; current select/run/guard/finish sections reread and ASTliteralconstant checks"
+    },
+    {
+      "path": "src/m1_relative_risk_learner.py",
+      "sha256": "aaf68ef71bc9ac5d3087366139cdb1140b8b6d4b85ce9fe8237525df58148494",
+      "read_depth": "previous FULL source reviewed; current ASTliteralconstant checks/hash only"
+    },
+    {
+      "path": "src/m1_relative_risk_data.py",
+      "sha256": "4a8dfa915df74889d521faffbf1f29084e9e4fca29dbc95c616cc3d9eb9c4858",
+      "read_depth": "current lines1-87, previous FULL reviewed"
+    },
+    {
+      "path": "src/m1_soft_reference_data.py",
+      "sha256": "d3ea8a6eee437d7b66270ce054394f525627567e9e50058a974831d5e7f6a946",
+      "read_depth": "FULL frozen loader static read"
+    },
+    {
+      "path": "src/m1_her2st_data.py",
+      "sha256": "ee0d1062887e5d8c0844fb9f5c616b03be1e152974852ef0a1a5c1ef3e65d85a",
+      "read_depth": "lines1-51 plus later displayed irrelevant frozen helpers; no execution"
+    },
+    {
+      "path": "src/m1_her2st_geometry.py",
+      "sha256": "810e38e6ca1ecb5f3a8987e71ceda7715e3cffa03549227956dacbf2a0c83d20",
+      "read_depth": "source_paths/SECTIONS constants lines1-65 only"
+    },
+    {
+      "path": "work/m1_encoder_full_v001/receipt.json",
+      "sha256": "5a9d3ae9a36157d6382d471d3086b614f5b5576af5c7e0503e1cbb0bdb547e4c",
+      "read_depth": "section scalar paths/signatures/site counts, no NPZ opened"
+    }
+  ]
+}

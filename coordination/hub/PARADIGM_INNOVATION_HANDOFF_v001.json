@@ -1,0 +1,415 @@
+{
+  "schema": 1,
+  "created_utc": "2026-10-01T18:20:23.621195+00:00",
+  "predecessor": "01a0f525-5355-7d61-a950-b38cc6fddf7f",
+  "successor": null,
+  "status": "PREPARED_NOT_TRANSFERRED",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "branch": "main",
+  "head": "3b26d62332c1d29a34f5b46d114e1a9b15ef8d8f",
+  "last_actual_remote_main": "3b26d62332c1d29a34f5b46d114e1a9b15ef8d8f",
+  "private_repository": "fsy2004/VirtualST_Methods",
+  "no_sync_this_batch": true,
+  "core_hashes": {
+    "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "AGENTS.md": "98e2da2bc834f30ebfa9b0a95f233845b629821660f7015bd21f0621931e9875",
+    "PLAN.md": "78f6a07261e68f8a457d04a3736e2e53e8f8da31c78854c1634336463552375e",
+    "STATE.md": "884c657e2e3fd37a46bf6825d22450b4a1a962ef30838b80294c7a5bb356e802",
+    "HANDOFF_N3.md": "14b619d11acf9ec7856648c28968480479fef7df1d71baede6ff95364e20a2e5",
+    "DECISIONS.md": "a27ec2d3d79c307328083c110df5b2f32eab4f3b2d09df3c2dd1dac4e517d580",
+    "README.md": "c34799618db34d297e073912a520fb0bc56a586527a3a01bc9ad6c2ecc4d4b45",
+    "coordination/HUB_STATUS.json": "2b1041767425f681a392b18dcb4b487d4e180325e7718c7d0069fbdd5180f27a",
+    "coordination/ACTIVE_TASKS.json": "fa97fc36269caa6b2175ba2102077111e4b729f8f022a37edd06fd015d434455"
+  },
+  "archive": {
+    "path": "archive/20261001_method_reconstruction/PLAN4.67_before_innovation_priority_20261002.md",
+    "sha256": "83a80351ee5dc6443596bf8265c6e4945727ff539b43dce1592008bf755c43c7"
+  },
+  "source_records": {
+    "workstreams/method_innovation/reconstruction_20261001/INTEGRATED_METHOD_FAMILY_LEDGER_v001.md": "c618f32d941079aa14a5ae88cf5d1056afcbb0daa6fce05fb291eae80806f1a9",
+    "workstreams/method_innovation/reconstruction_20261001/INTEGRATED_METHOD_FAMILY_LEDGER_v001.json": "097f3dfa13370b137c344436213cda980ae6fc2b8175340920d0e0a3d5cf73e1",
+    "coordination/hub/PARADIGM_INNOVATION_SUCCESSOR_PROMPT_v001.md": "066b1ccfaa0b2dafe8afd69454c7bc9950e0462ef055c38a4c4c5405aece3d2d",
+    "coordination/hub/PARADIGM_INNOVATION_HANDOFF_v001.md": "9190a28e9ca01955b338275dd63a19a321cd0bd9d6363c9bde985a5df598f864"
+  },
+  "drafts": [
+    {
+      "path": "src/m1_joint_metric_field_data.py",
+      "sha256": "cdbeda6044a9dc5b0790ce37139fd34155f04be62f02896b01e635b91df456cd",
+      "status": "UNTESTED_UNVERIFIED_ROOT_DRAFT_DO_NOT_EXECUTE"
+    },
+    {
+      "path": "src/run_m1_joint_metric_field_real.py",
+      "sha256": "ef4f81a7e915a6fbf5a4d14b41b4d0709630bccb8c28e70dabfd99a70156ff13",
+      "status": "UNTESTED_UNVERIFIED_ROOT_DRAFT_DO_NOT_EXECUTE"
+    }
+  ],
+  "absent_files": {
+    "src/m1_joint_metric_field.py": false,
+    "src/m1_joint_metric_controls.py": false,
+    "tests/test_m1_joint_metric_field.py": false,
+    "tests/test_m1_joint_metric_controls.py": false,
+    "src/run_m1_joint_metric_resource_fixture.py": false,
+    "experiments/M1_JOINT_METRIC_FIELD_REAL_V1/card_v001.json": false
+  },
+  "dirty_snapshot": [
+    {
+      "git_status": " M",
+      "path": "AGENTS.md",
+      "size_bytes": 11109,
+      "sha256": "98e2da2bc834f30ebfa9b0a95f233845b629821660f7015bd21f0621931e9875"
+    },
+    {
+      "git_status": " M",
+      "path": "DECISIONS.md",
+      "size_bytes": 276698,
+      "sha256": "a27ec2d3d79c307328083c110df5b2f32eab4f3b2d09df3c2dd1dac4e517d580"
+    },
+    {
+      "git_status": " M",
+      "path": "HANDOFF_N3.md",
+      "size_bytes": 46108,
+      "sha256": "14b619d11acf9ec7856648c28968480479fef7df1d71baede6ff95364e20a2e5"
+    },
+    {
+      "git_status": " M",
+      "path": "PLAN.md",
+      "size_bytes": 41794,
+      "sha256": "78f6a07261e68f8a457d04a3736e2e53e8f8da31c78854c1634336463552375e"
+    },
+    {
+      "git_status": " M",
+      "path": "README.md",
+      "size_bytes": 9503,
+      "sha256": "c34799618db34d297e073912a520fb0bc56a586527a3a01bc9ad6c2ecc4d4b45"
+    },
+    {
+      "git_status": " M",
+      "path": "STATE.md",
+      "size_bytes": 45202,
+      "sha256": "884c657e2e3fd37a46bf6825d22450b4a1a962ef30838b80294c7a5bb356e802"
+    },
+    {
+      "git_status": " M",
+      "path": "coordination/ACTIVE_TASKS.json",
+      "size_bytes": 33760,
+      "sha256": "fa97fc36269caa6b2175ba2102077111e4b729f8f022a37edd06fd015d434455"
+    },
+    {
+      "git_status": " M",
+      "path": "coordination/HUB_STATUS.json",
+      "size_bytes": 33078,
+      "sha256": "2b1041767425f681a392b18dcb4b487d4e180325e7718c7d0069fbdd5180f27a"
+    },
+    {
+      "git_status": "??",
+      "path": "archive/20261001_method_reconstruction/PLAN4.64_before_query_risk_outcome.md",
+      "size_bytes": 38512,
+      "sha256": "1caeed7b0cda461471dd631ea56a3806152ac3b72b9d5d3d63bbc304b05e8bcc"
+    },
+    {
+      "git_status": "??",
+      "path": "archive/20261001_method_reconstruction/PLAN4.65_before_post_query_risk_critic.md",
+      "size_bytes": 38836,
+      "sha256": "2a00b0298359baf3488a91377456d6911e8f7cb106cdabbee8d2cf60fccd6bbe"
+    },
+    {
+      "git_status": "??",
+      "path": "archive/20261001_method_reconstruction/PLAN4.66_before_joint_metric_entry.md",
+      "size_bytes": 39806,
+      "sha256": "29ea4962a2165e22c514aa1c27986d263b110a80c5fb34c636677b855c81f92a"
+    },
+    {
+      "git_status": "??",
+      "path": "archive/20261001_method_reconstruction/PLAN4.67_before_control_unit_clarification.md",
+      "size_bytes": 39935,
+      "sha256": "e2f1782876cc484aff5c34f7b84fb7ca2ac0cd5797d3e86b1aba0113a65210ef"
+    },
+    {
+      "git_status": "??",
+      "path": "archive/20261001_method_reconstruction/PLAN4.67_before_innovation_priority_20261002.md",
+      "size_bytes": 39935,
+      "sha256": "83a80351ee5dc6443596bf8265c6e4945727ff539b43dce1592008bf755c43c7"
+    },
+    {
+      "git_status": "??",
+      "path": "coordination/hub/METHOD_RECONSTRUCTION_PRIVATE_SYNC_v005.json",
+      "size_bytes": 1145,
+      "sha256": "eb946e2ba09210a9b79805d035612852d6da26b09fc05d93153ee494bfbd068d"
+    },
+    {
+      "git_status": "??",
+      "path": "coordination/hub/PARADIGM_INNOVATION_HANDOFF_v001.md",
+      "size_bytes": 5034,
+      "sha256": "9190a28e9ca01955b338275dd63a19a321cd0bd9d6363c9bde985a5df598f864"
+    },
+    {
+      "git_status": "??",
+      "path": "coordination/hub/PARADIGM_INNOVATION_SUCCESSOR_PROMPT_v001.md",
+      "size_bytes": 10836,
+      "sha256": "066b1ccfaa0b2dafe8afd69454c7bc9950e0462ef055c38a4c4c5405aece3d2d"
+    },
+    {
+      "git_status": "??",
+      "path": "coordination/hub/POST_QUERY_RISK_CRITIC_PREPARATION_v001.json",
+      "size_bytes": 1679,
+      "sha256": "5b2469265aa22542f590467b3ffb07c3a3a5c63ff8d2b143d59a65b5ec1da172"
+    },
+    {
+      "git_status": "??",
+      "path": "coordination/hub/POST_QUERY_RISK_CRITIC_RELEASE_v001.json",
+      "size_bytes": 1691,
+      "sha256": "e5fc8821afcd0dd985b2b7b4bc88f3dca580278143493c947ae030e537f710bc"
+    },
+    {
+      "git_status": "??",
+      "path": "coordination/hub/POST_QUERY_RISK_DISPATCH_v001.json",
+      "size_bytes": 1079,
+      "sha256": "7bd9d990a88ba3d2ac34a570a509fdf13f744ae4e7cf53fefdd9bc54ac7ac3ad"
+    },
+    {
+      "git_status": "??",
+      "path": "coordination/hub/POST_QUERY_RISK_ORIGINAL_INTAKE_v001.json",
+      "size_bytes": 9619,
+      "sha256": "341f46d3c084befce4610019841d70e4bb8d7bf6638731ed0c7713d68cdbdd46"
+    },
+    {
+      "git_status": "??",
+      "path": "coordination/hub/VIRTUALST_AUTOMATION_DELETION_20261002_v001.json",
+      "size_bytes": 445,
+      "sha256": "f24bac091aa3085c396a4be3f294a64e4079d2222323deabae89e1ce41b149d2"
+    },
+    {
+      "git_status": "??",
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/alias_entry.json",
+      "size_bytes": 14117,
+      "sha256": "443eb0c8b9bf36d4f4b34ac7f15d3d12373d738ff9100a756f1bc1698cb339b6"
+    },
+    {
+      "git_status": "??",
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/fit_journal.json",
+      "size_bytes": 58129,
+      "sha256": "d5ed92d1eac8ef9fffb0bdd09af4cf374a46d758a48720c13dba519b96c303e6"
+    },
+    {
+      "git_status": "??",
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/futility_journal.json",
+      "size_bytes": 637,
+      "sha256": "583821e4c1b5e721a87d2b46babc40c657ff6afe9e9c353cbd6831d8ea4a4a9a"
+    },
+    {
+      "git_status": "??",
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/invocation.json",
+      "size_bytes": 134,
+      "sha256": "bb03ad8f77057132d646dbec2bb35bddfa4fc48d568f2a9d4bb928e9ff74c7bc"
+    },
+    {
+      "git_status": "??",
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/measurement.json",
+      "size_bytes": 15550,
+      "sha256": "98b2abedb7332290d45f225667125fd987f42ac8f099eb9b90ef95fac461146c"
+    },
+    {
+      "git_status": "??",
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/patient_losses.json",
+      "size_bytes": 20765,
+      "sha256": "0348fd55b1af71fa84fd49bc663b84ed226eba0e8ce72ca23748831b4a659ee6"
+    },
+    {
+      "git_status": "??",
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/prediction_journal.json",
+      "size_bytes": 37002,
+      "sha256": "388ba903f793c56017c14652a84347ee62104bbd619e3777438e1fe9759809e4"
+    },
+    {
+      "git_status": "??",
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/preparation_journal.json",
+      "size_bytes": 21767,
+      "sha256": "2865a1581b358e76508d9735b97bd342516db097ea116ddff6f5b6a6d3bd1191"
+    },
+    {
+      "git_status": "??",
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/reuse.json",
+      "size_bytes": 1148,
+      "sha256": "2ec28f057cdf31367be44e23490388320c58724d48b940b6c4f5bb5c89d7e218"
+    },
+    {
+      "git_status": "??",
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/selection_journal.json",
+      "size_bytes": 56224,
+      "sha256": "227e511aef4a6c2f81f0350e9c3ef216a9eaf4a0931146e43fbfcbf0a20cd5af"
+    },
+    {
+      "git_status": "??",
+      "path": "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/summary.json",
+      "size_bytes": 3292,
+      "sha256": "e608ecc8b9b6f6bfc183136e61554a9bb7239d43f2a984030f15b60d3dc10620"
+    },
+    {
+      "git_status": "??",
+      "path": "literature/innovation_20261001/root_post_query_risk_transfer_read_v001.md",
+      "size_bytes": 3244,
+      "sha256": "df49197a08b55cf32af8a9b33fd5adeccde4f5496ec9ab2e6dbe82526cd84c05"
+    },
+    {
+      "git_status": "??",
+      "path": "manifests/context_recovery_hub_v076.json",
+      "size_bytes": 1344,
+      "sha256": "be25074414b2da330dd589d65207c05170511f05b09939a3c7d35ccf709baf7a"
+    },
+    {
+      "git_status": "??",
+      "path": "manifests/context_recovery_hub_v077.json",
+      "size_bytes": 1003,
+      "sha256": "e8492893d84732b4ce5761a32f9f8d4b563feffb796032f2928e48e0c0f9a58e"
+    },
+    {
+      "git_status": "??",
+      "path": "manifests/context_recovery_hub_v078.json",
+      "size_bytes": 1946,
+      "sha256": "f2b4b546b54c79cc14e70b63ee141394ea0a8c3bc447a0e01542640fccde1f3f"
+    },
+    {
+      "git_status": "??",
+      "path": "manifests/context_recovery_hub_v079.json",
+      "size_bytes": 1715,
+      "sha256": "af610a2fc7a51b16b3159806aa0260dcf0e63bf83310202ef8e1b151aac9337c"
+    },
+    {
+      "git_status": "??",
+      "path": "manifests/context_recovery_hub_v080.json",
+      "size_bytes": 2321,
+      "sha256": "ea0e4f8a87593e860de1bd8791dbdb0b9151d2009f170da1f6a94fb8ebe7e172"
+    },
+    {
+      "git_status": "??",
+      "path": "manifests/context_recovery_hub_v081.json",
+      "size_bytes": 12770,
+      "sha256": "408e0841b556094a457ab4d25a1d01e7c29994b1cf7d65d83db3a80a656bfb76"
+    },
+    {
+      "git_status": "??",
+      "path": "protocols/M1_JOINT_METRIC_FIELD_IMPLEMENTATION_v001.md",
+      "size_bytes": 11635,
+      "sha256": "47f0e5c55fbc84a59ba97086253dc3416e50e265187f657ff322f6e8642c6197"
+    },
+    {
+      "git_status": "??",
+      "path": "protocols/M1_JOINT_METRIC_FIELD_IMPLEMENTATION_v002.md",
+      "size_bytes": 12605,
+      "sha256": "a0f585e82a70d86ddb96645b419899417809463dc786f49ad254f8770c688053"
+    },
+    {
+      "git_status": "??",
+      "path": "src/m1_joint_metric_field_data.py",
+      "size_bytes": 6633,
+      "sha256": "cdbeda6044a9dc5b0790ce37139fd34155f04be62f02896b01e635b91df456cd"
+    },
+    {
+      "git_status": "??",
+      "path": "src/run_m1_joint_metric_field_real.py",
+      "size_bytes": 22818,
+      "sha256": "ef4f81a7e915a6fbf5a4d14b41b4d0709630bccb8c28e70dabfd99a70156ff13"
+    },
+    {
+      "git_status": "??",
+      "path": "workstreams/method_innovation/reconstruction_20261001/AI_POST_QUERY_RISK_RECONSTRUCTION_v001.json",
+      "size_bytes": 32092,
+      "sha256": "4bb4d8c8ac179134a282fca64d9d2362091bb1ba2316127dacba6fb0f73fb4c4"
+    },
+    {
+      "git_status": "??",
+      "path": "workstreams/method_innovation/reconstruction_20261001/AI_POST_QUERY_RISK_RECONSTRUCTION_v001.md",
+      "size_bytes": 9655,
+      "sha256": "bcd797b222f54a7d8001f6751bb23760a5ab9035b09014a6fd6fb3b6aec012b5"
+    },
+    {
+      "git_status": "??",
+      "path": "workstreams/method_innovation/reconstruction_20261001/CS_POST_QUERY_RISK_RECONSTRUCTION_v001.json",
+      "size_bytes": 37500,
+      "sha256": "3e9287a5eb80fcff3969ec9be1eb25a78d6858932fc0e64212f058c58bdfd785"
+    },
+    {
+      "git_status": "??",
+      "path": "workstreams/method_innovation/reconstruction_20261001/CS_POST_QUERY_RISK_RECONSTRUCTION_v001.md",
+      "size_bytes": 9068,
+      "sha256": "b6b7682f2d97457ffbccd0735ac7344533a947b06c3d5b9a5c14e44df3ea490b"
+    },
+    {
+      "git_status": "??",
+      "path": "workstreams/method_innovation/reconstruction_20261001/FULL_FEATURE_PRIOR_LOADER_PROVENANCE_v001.json",
+      "size_bytes": 2701,
+      "sha256": "a9105aabad24f14ee651555af2ff0be6eeace786cfb767367edbac721843724f"
+    },
+    {
+      "git_status": "??",
+      "path": "workstreams/method_innovation/reconstruction_20261001/INTEGRATED_METHOD_FAMILY_LEDGER_v001.json",
+      "size_bytes": 113984,
+      "sha256": "097f3dfa13370b137c344436213cda980ae6fc2b8175340920d0e0a3d5cf73e1"
+    },
+    {
+      "git_status": "??",
+      "path": "workstreams/method_innovation/reconstruction_20261001/INTEGRATED_METHOD_FAMILY_LEDGER_v001.md",
+      "size_bytes": 13508,
+      "sha256": "c618f32d941079aa14a5ae88cf5d1056afcbb0daa6fce05fb291eae80806f1a9"
+    },
+    {
+      "git_status": "??",
+      "path": "workstreams/method_innovation/reconstruction_20261001/JOINT_METRIC_PRECONSTRUCTION_CLARIFICATION_v001.json",
+      "size_bytes": 1445,
+      "sha256": "5fc329e47fa85452d3c4a58b233feada5a19554387ebd7be07b857235646d792"
+    },
+    {
+      "git_status": "??",
+      "path": "workstreams/method_innovation/reconstruction_20261001/POST_QUERY_RISK_COMPARISON_CRITIC_v001.json",
+      "size_bytes": 24353,
+      "sha256": "705f7315526d69e841b4aac68ed9cafe19b430c96e5cd84894943affb73f9751"
+    },
+    {
+      "git_status": "??",
+      "path": "workstreams/method_innovation/reconstruction_20261001/POST_QUERY_RISK_COMPARISON_CRITIC_v001.md",
+      "size_bytes": 11279,
+      "sha256": "0ba86f8a9ab3e4f926d2967995379417034ee97db0cfe6ecbe4eefa5043f5fbd"
+    },
+    {
+      "git_status": "??",
+      "path": "workstreams/method_innovation/reconstruction_20261001/POST_QUERY_RISK_RECONSTRUCTION_CONTRACT_v001.json",
+      "size_bytes": 4101,
+      "sha256": "b8137f5d8db5d400acc37ec20229041d50323b3c547a5a7f2284e855fbd70b99"
+    },
+    {
+      "git_status": "??",
+      "path": "workstreams/method_innovation/reconstruction_20261001/POST_QUERY_RISK_SELECTION_v001.json",
+      "size_bytes": 2397,
+      "sha256": "c453a6f37768ae36623131e1029786210a949c816c594478d7e4eb94ffc96b6a"
+    },
+    {
+      "git_status": "??",
+      "path": "workstreams/method_innovation/reconstruction_20261001/QUERY_RISK_AFFINE_REAL_RESULT_v001.json",
+      "size_bytes": 20035,
+      "sha256": "d6d5aeab943515e8c9ac16f9fc6a613956bc7110e5844dbb8d96ac68ddc2553a"
+    },
+    {
+      "git_status": "??",
+      "path": "workstreams/method_innovation/reconstruction_20261001/QUERY_RISK_AFFINE_SAVED_AUDIT_ADOPTION_v001.json",
+      "size_bytes": 2998,
+      "sha256": "019ff5dca9dc6902565bdc7d3c34fee63d8466a04a9610af884d70984a05a101"
+    },
+    {
+      "git_status": "??",
+      "path": "workstreams/method_innovation/reconstruction_20261001/QUERY_RISK_AFFINE_SAVED_AUDIT_v001.json",
+      "size_bytes": 163558,
+      "sha256": "59ab0e58d3b1735d4554159a1fd40d02f3b3278d0a68e3f0d387fc3a8ffb4c45"
+    },
+    {
+      "git_status": "??",
+      "path": "workstreams/method_innovation/reconstruction_20261001/QUERY_RISK_AFFINE_SAVED_AUDIT_v001.md",
+      "size_bytes": 6676,
+      "sha256": "6aae96922ec1a6dffbcb18091ade7a2d04d939303344f7aa6de1e97dec40de3d"
+    }
+  ],
+  "dirty_snapshot_excludes_self": true,
+  "heartbeat_status": "DELETED_TOOL_CONFIRMED",
+  "scientific_release": false,
+  "source_import_or_numerical_work_this_batch": 0,
+  "next": "Create successor read-only, actual READY, then release v005 and predecessor freezes"
+}

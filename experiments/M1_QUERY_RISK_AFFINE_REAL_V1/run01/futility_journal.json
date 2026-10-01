@@ -1,0 +1,24 @@
+{
+  "stop": true,
+  "reasons": [
+    "Nonnegative remaining losses cannot reach fixed ROW MSE gate"
+  ],
+  "observed_valid_patients": [
+    "A1",
+    "B1",
+    "D1",
+    "E1",
+    "F1",
+    "G2"
+  ],
+  "unprocessed_valid_patients": [],
+  "nonnegative_full_mse_lowerbound": 0.2440413104758248,
+  "fixed_ROW_mse": 0.230062252932589,
+  "threshold": 0.2070560276393301,
+  "conservative_buffer": 1e-12,
+  "strict_wins_so_far": 4,
+  "maximum_strict_wins": 4,
+  "required_wins": 4,
+  "uncomputed_rivals": "UNKNOWN; this is one mandatory-floor necessary gate, not full comparison",
+  "numerical_failure_priority": true
+}

@@ -1,0 +1,1514 @@
+{
+  "schema": 1,
+  "reviewer": "/root/lane_a_native_operator",
+  "role": "Independent computational source review; no B authorship or second integrated method criticism",
+  "status": "ACCEPTED_COMPUTATIONAL_SOURCE_RESOURCE_AND_CAPS",
+  "model": {
+    "requested": "gpt-6.1-sol/ultra",
+    "independent_runtime_identity": "UNAVAILABLE"
+  },
+  "scope": {
+    "scientific_inputs_or_NPZ_reads": 0,
+    "scientific_fits": 0,
+    "resource_fixture_replays": 0,
+    "core_source_writes": 0,
+    "Git_actions": 0,
+    "external_actions": 0
+  },
+  "source_hashes": {
+    "src/m1_relative_risk_learner.py": "aaf68ef71bc9ac5d3087366139cdb1140b8b6d4b85ce9fe8237525df58148494",
+    "src/m1_relative_risk_data.py": "4a8dfa915df74889d521faffbf1f29084e9e4fca29dbc95c616cc3d9eb9c4858",
+    "src/run_m1_relative_risk_real.py": "823d3189a900711639c3c8a212794c30cb8b5f784b67732352f88814e3cdaf58",
+    "src/run_m1_relative_risk_resource.py": "0cab7a67fcc1bf4a7344e0dd1bd5955d1c194ce1c2ef86c323eb059f563b3f01",
+    "tests/test_m1_relative_risk_runner.py": "d2e863cb5476f74a72119b975b8fe8730ae2997d31ccc05b7ccff74cbc997b87"
+  },
+  "review_test_sha256": "36e82c3f68734f84441f4db9f5f54e4f135af1f3574d456c0ccb7c72fcea1533",
+  "source_read_depths": {
+    "learner": "FULL468lines",
+    "data": "FULL323lines",
+    "runner": "FULL392lines",
+    "resource": "FULL128lines static only",
+    "root_runner_tests": "FULL9checks, not replayed"
+  },
+  "mandate_plan_receipt": {
+    "mandate": "FULL160lines bounded85+75 before this attempt",
+    "plan": "FULL current4.69",
+    "operative_state": "top3lines",
+    "D034_and_D133": "full operative passages previously read",
+    "protocol": "FULL42lines",
+    "critic": "entire operative evaluator",
+    "B_original": "entire JSON, candidate+allotherproperties"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "tests_run": 9,
+      "passed": true,
+      "failures": [],
+      "errors": [],
+      "wall_seconds": 2.0780000000086147,
+      "callbacks": [
+        {
+          "index": 1,
+          "label": "inactive_RELATIVE_REPORT_DRO",
+          "status": "RETURNED",
+          "diagnostics": {
+            "status": "CONVERGED",
+            "counters": {
+              "fit_calls": 1,
+              "optimizer_iterations": 1,
+              "joint_evaluations": 2,
+              "fresh_certificates": 1
+            },
+            "initial_primal": "zero",
+            "initial_dual": "uniform_pi,mu0",
+            "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+            "optimizer_success": true,
+            "optimizer_message": "Optimization terminated successfully",
+            "optimizer_status": 0,
+            "certificate": {
+              "accepted": true,
+              "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+              "primal": -0.5,
+              "dual_lower_bound": -0.5000000000041194,
+              "dual_unrounded": -0.5,
+              "gap": 4.119371510569181e-12,
+              "gap_tolerance": 2.5e-07,
+              "roundoff_allowance": 4.119371510574837e-12,
+              "native_q": -0.75,
+              "N0": 1.0,
+              "native_feasibility_tolerance": 2e-09,
+              "native_multiplier": 0.0,
+              "linear_residual": 1.1102230246251565e-16,
+              "linear_residual_tolerance": 1e-09,
+              "stationarity_norm": 0.0,
+              "complementarity": -0.0,
+              "patient_weights": [
+                0.3333333333333333,
+                0.3333333333333333,
+                0.3333333333333333
+              ],
+              "report_losses": [
+                -0.75,
+                -0.75,
+                -0.75
+              ],
+              "coefficient_norm": 0.5
+            }
+          }
+        },
+        {
+          "index": 2,
+          "label": "inactive_MEAN_TRUST_CORRECTION",
+          "status": "RETURNED",
+          "diagnostics": {
+            "status": "CONVERGED",
+            "counters": {
+              "fit_calls": 1,
+              "optimizer_iterations": 0,
+              "joint_evaluations": 2,
+              "fresh_certificates": 1
+            },
+            "initial_primal": "zero",
+            "initial_dual": "uniform_pi,mu0",
+            "solver": "BRACKET_BRENT_MEAN_DUAL_NO_RESTART",
+            "optimizer_success": true,
+            "optimizer_message": "inactive native trust atmu0",
+            "optimizer_status": 0,
+            "certificate": {
+              "accepted": true,
+              "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+              "primal": -0.5,
+              "dual_lower_bound": -0.5000000000041194,
+              "dual_unrounded": -0.5,
+              "gap": 4.119371510569181e-12,
+              "gap_tolerance": 2.5e-07,
+              "roundoff_allowance": 4.119371510574837e-12,
+              "native_q": -0.75,
+              "N0": 1.0,
+              "native_feasibility_tolerance": 2e-09,
+              "native_multiplier": 0.0,
+              "linear_residual": 1.1102230246251565e-16,
+              "linear_residual_tolerance": 1e-09,
+              "stationarity_norm": 0.0,
+              "complementarity": -0.0,
+              "patient_weights": [
+                0.3333333333333333,
+                0.3333333333333333,
+                0.3333333333333333
+              ],
+              "report_losses": [
+                -0.75,
+                -0.75,
+                -0.75
+              ],
+              "coefficient_norm": 0.5
+            }
+          }
+        },
+        {
+          "index": 3,
+          "label": "inactive_ABSOLUTE_REPORT_DRO",
+          "status": "RETURNED",
+          "diagnostics": {
+            "status": "CONVERGED",
+            "counters": {
+              "fit_calls": 1,
+              "optimizer_iterations": 1,
+              "joint_evaluations": 2,
+              "fresh_certificates": 1
+            },
+            "initial_primal": "zero",
+            "initial_dual": "uniform_pi,mu0",
+            "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+            "optimizer_success": true,
+            "optimizer_message": "Optimization terminated successfully",
+            "optimizer_status": 0,
+            "certificate": {
+              "accepted": true,
+              "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+              "primal": 0.5,
+              "dual_lower_bound": 0.4999999999945075,
+              "dual_unrounded": 0.5,
+              "gap": 5.4924953474255744e-12,
+              "gap_tolerance": 2.5e-07,
+              "roundoff_allowance": 5.492495347433116e-12,
+              "native_q": -0.75,
+              "N0": 1.0,
+              "native_feasibility_tolerance": 2e-09,
+              "native_multiplier": 0.0,
+              "linear_residual": 1.1102230246251565e-16,
+              "linear_residual_tolerance": 1e-09,
+              "stationarity_norm": 0.0,
+              "complementarity": -0.0,
+              "patient_weights": [
+                0.3333333333333333,
+                0.3333333333333333,
+                0.3333333333333333
+              ],
+              "report_losses": [
+                0.25,
+                0.25,
+                0.25
+              ],
+              "coefficient_norm": 0.5
+            }
+          }
+        },
+        {
+          "index": 4,
+          "label": "active_RELATIVE_REPORT_DRO",
+          "status": "RETURNED",
+          "diagnostics": {
+            "status": "CONVERGED",
+            "counters": {
+              "fit_calls": 1,
+              "optimizer_iterations": 15,
+              "joint_evaluations": 18,
+              "fresh_certificates": 1
+            },
+            "initial_primal": "zero",
+            "initial_dual": "uniform_pi,mu0",
+            "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+            "optimizer_success": true,
+            "optimizer_message": "Optimization terminated successfully",
+            "optimizer_status": 0,
+            "certificate": {
+              "accepted": true,
+              "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+              "primal": -0.7199999900386906,
+              "dual_lower_bound": -0.7200000000053279,
+              "dual_unrounded": -0.7200000000000002,
+              "gap": 9.966637293246094e-09,
+              "gap_tolerance": 5.71999999003869e-07,
+              "roundoff_allowance": 5.327720473332012e-12,
+              "native_q": -6.225818263705385e-10,
+              "N0": 4.0,
+              "native_feasibility_tolerance": 5e-09,
+              "native_multiplier": 16.000000560323677,
+              "linear_residual": 0.0,
+              "linear_residual_tolerance": 1e-09,
+              "stationarity_norm": 4.440892098500626e-16,
+              "complementarity": -9.961309570775954e-09,
+              "patient_weights": [
+                0.3333333333333333,
+                0.3333333333333333,
+                0.3333333333333333
+              ],
+              "report_losses": [
+                -0.7599999887935269,
+                -0.7599999887935269,
+                -0.7599999887935269
+              ],
+              "coefficient_norm": 0.1999999968870908
+            }
+          }
+        },
+        {
+          "index": 5,
+          "label": "active_MEAN_TRUST_CORRECTION",
+          "status": "RETURNED",
+          "diagnostics": {
+            "status": "CONVERGED",
+            "counters": {
+              "fit_calls": 1,
+              "optimizer_iterations": 4,
+              "joint_evaluations": 9,
+              "fresh_certificates": 1
+            },
+            "initial_primal": "zero",
+            "initial_dual": "uniform_pi,mu0",
+            "solver": "BRACKET_BRENT_MEAN_DUAL_NO_RESTART",
+            "optimizer_success": true,
+            "optimizer_message": "converged",
+            "optimizer_status": 0,
+            "mean_bracket_upper": 16.0,
+            "certificate": {
+              "accepted": true,
+              "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+              "primal": -0.7200000000000001,
+              "dual_lower_bound": -0.7200000000053279,
+              "dual_unrounded": -0.7200000000000002,
+              "gap": 5.327849272873664e-12,
+              "gap_tolerance": 5.72e-07,
+              "roundoff_allowance": 5.327720487010124e-12,
+              "native_q": 0.0,
+              "N0": 4.0,
+              "native_feasibility_tolerance": 5e-09,
+              "native_multiplier": 16.0,
+              "linear_residual": 9.654113257610058e-17,
+              "linear_residual_tolerance": 1e-09,
+              "stationarity_norm": 4.440892098500626e-16,
+              "complementarity": 0.0,
+              "patient_weights": [
+                0.3333333333333333,
+                0.3333333333333333,
+                0.3333333333333333
+              ],
+              "report_losses": [
+                -0.76,
+                -0.76,
+                -0.76
+              ],
+              "coefficient_norm": 0.2
+            }
+          }
+        },
+        {
+          "index": 6,
+          "label": "active_ABSOLUTE_REPORT_DRO",
+          "status": "RETURNED",
+          "diagnostics": {
+            "status": "CONVERGED",
+            "counters": {
+              "fit_calls": 1,
+              "optimizer_iterations": 15,
+              "joint_evaluations": 16,
+              "fresh_certificates": 1
+            },
+            "initial_primal": "zero",
+            "initial_dual": "uniform_pi,mu0",
+            "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+            "optimizer_success": true,
+            "optimizer_message": "Optimization terminated successfully",
+            "optimizer_status": 0,
+            "certificate": {
+              "accepted": true,
+              "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+              "primal": 3.2799999999979814,
+              "dual_lower_bound": 3.2799999999856646,
+              "dual_unrounded": 3.28,
+              "gap": 1.2316814235191487e-11,
+              "gap_tolerance": 8.279999999997981e-07,
+              "roundoff_allowance": 1.4335412856797661e-11,
+              "native_q": 1.261490911730334e-13,
+              "N0": 4.0,
+              "native_feasibility_tolerance": 5e-09,
+              "native_multiplier": 15.99999999988646,
+              "linear_residual": 9.654113257633885e-17,
+              "linear_residual_tolerance": 1e-09,
+              "stationarity_norm": 8.881784197001252e-16,
+              "complementarity": 2.0183854587542116e-12,
+              "patient_weights": [
+                0.3333333333333333,
+                0.3333333333333333,
+                0.3333333333333333
+              ],
+              "report_losses": [
+                3.239999999997729,
+                3.239999999997729,
+                3.239999999997729
+              ],
+              "coefficient_norm": 0.20000000000063076
+            }
+          }
+        },
+        {
+          "index": 7,
+          "label": "exact_h0_valid_rowspace",
+          "status": "RETURNED",
+          "diagnostics": {
+            "status": "ZERO_CORRECTION",
+            "counters": {
+              "fit_calls": 1,
+              "optimizer_iterations": 0,
+              "joint_evaluations": 0,
+              "fresh_certificates": 1
+            },
+            "initial_primal": "zero",
+            "initial_dual": "uniform_pi,mu0",
+            "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+            "certificate": {
+              "accepted": true,
+              "certificate_type": "EXACT_ZERO_H_NULLSPACE",
+              "h_exactly_zero": true,
+              "native_eigenvalue_tolerance": 2.1969981389702298e-11,
+              "minimum_native_eigenvalue": 0.0,
+              "null_dimension": 772,
+              "native_null_error": 0.0,
+              "report_null_error": 0.0,
+              "report_null_tolerance": 2.732050807568877e-10,
+              "unique_zero_reason": "T annihilates native nullspace; positive ridge penalizes every coefficient",
+              "primal": 0.0,
+              "native_q": 0.0,
+              "N0": 1.0,
+              "patient_weights": [
+                0.3333333333333333,
+                0.3333333333333333,
+                0.3333333333333333
+              ],
+              "report_losses": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "coefficient_norm": 0.0,
+              "native_multiplier": null,
+              "dual_lower_bound": null,
+              "gap": null,
+              "linear_residual": null
+            }
+          }
+        },
+        {
+          "index": 8,
+          "label": "exact_h0_invalid_rowspace",
+          "status": "RAISED",
+          "error": "NumericalFailure('NON_SLATER_NULLSPACE_CERTIFICATE_REJECTED')",
+          "diagnostics": {
+            "status": "UNCERTAIN_COMPUTATION_NOT_EFFICACY",
+            "counters": {
+              "fit_calls": 1,
+              "optimizer_iterations": 0,
+              "joint_evaluations": 0,
+              "fresh_certificates": 1
+            },
+            "initial_primal": "zero",
+            "initial_dual": "uniform_pi,mu0",
+            "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+            "failure": "NON_SLATER_NULLSPACE_CERTIFICATE_REJECTED"
+          }
+        },
+        {
+          "index": 9,
+          "label": "nonzero_small_h_ordinary_mean",
+          "status": "RETURNED",
+          "diagnostics": {
+            "status": "CONVERGED",
+            "counters": {
+              "fit_calls": 1,
+              "optimizer_iterations": 27,
+              "joint_evaluations": 31,
+              "fresh_certificates": 1
+            },
+            "initial_primal": "zero",
+            "initial_dual": "uniform_pi,mu0",
+            "solver": "BRACKET_BRENT_MEAN_DUAL_NO_RESTART",
+            "optimizer_success": true,
+            "optimizer_message": "converged",
+            "optimizer_status": 0,
+            "mean_bracket_upper": 1048576.0,
+            "certificate": {
+              "accepted": true,
+              "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+              "primal": -3.999992e-06,
+              "dual_lower_bound": -3.999993373145807e-06,
+              "dual_unrounded": -3.999992e-06,
+              "gap": 1.3731458071969795e-12,
+              "gap_tolerance": 2.0000039999919996e-07,
+              "roundoff_allowance": 1.3731458067957288e-12,
+              "native_q": 0.0,
+              "N0": 1.0,
+              "native_feasibility_tolerance": 2e-09,
+              "native_multiplier": 999996.0,
+              "linear_residual": 0.0,
+              "linear_residual_tolerance": 1e-09,
+              "stationarity_norm": 0.0,
+              "complementarity": 0.0,
+              "patient_weights": [
+                0.3333333333333333,
+                0.3333333333333333,
+                0.3333333333333333
+              ],
+              "report_losses": [
+                -3.999996e-06,
+                -3.999996e-06,
+                -3.999996e-06
+              ],
+              "coefficient_norm": 2e-06
+            }
+          }
+        },
+        {
+          "index": 10,
+          "label": "baseline_prepare_fit:P1,P2,P3",
+          "status": "RETURNED"
+        },
+        {
+          "index": 11,
+          "label": "baseline_prepare_fit:P0,P2,P3",
+          "status": "RETURNED"
+        },
+        {
+          "index": 12,
+          "label": "baseline_prepare_fit:P0,P1,P3",
+          "status": "RETURNED"
+        },
+        {
+          "index": 13,
+          "label": "baseline_prepare_fit:P0,P1,P2",
+          "status": "RETURNED"
+        },
+        {
+          "index": 14,
+          "label": "baseline_prepare_fit:P0,P1,P2,P3",
+          "status": "RETURNED"
+        },
+        {
+          "index": 15,
+          "label": "guard_rejection_before_baseline_work",
+          "status": "RETURNED"
+        },
+        {
+          "index": 16,
+          "label": "all_config:(0.01, 0.1)",
+          "status": "RETURNED"
+        },
+        {
+          "index": 17,
+          "label": "all_config:(0.01, 1.0)",
+          "status": "RAISED",
+          "error": "RuntimeError('unselected numerical slot failed')"
+        },
+        {
+          "index": 18,
+          "label": "retained_inner_alpha:(0.001, 1.0):6",
+          "status": "RETURNED"
+        },
+        {
+          "index": 19,
+          "label": "retained_inner_alpha:(0.01, 1.0):6",
+          "status": "RETURNED"
+        },
+        {
+          "index": 20,
+          "label": "retained_inner_alpha:(0.1, 1.0):6",
+          "status": "RETURNED"
+        },
+        {
+          "index": 21,
+          "label": "retained_inner_alpha:(1.0, 1.0):6",
+          "status": "RETURNED"
+        },
+        {
+          "index": 22,
+          "label": "retained_inner_alpha:(0.001, 1.0):7",
+          "status": "RETURNED"
+        }
+      ],
+      "pure_checks": [
+        {
+          "type": "manual_scalar_primal_dual",
+          "arm": "RELATIVE_REPORT_DRO",
+          "active": false,
+          "expected_w": 0.5,
+          "expected_mu": 0.0,
+          "expected_primal": -0.5
+        },
+        {
+          "type": "manual_scalar_primal_dual",
+          "arm": "MEAN_TRUST_CORRECTION",
+          "active": false,
+          "expected_w": 0.5,
+          "expected_mu": 0.0,
+          "expected_primal": -0.5
+        },
+        {
+          "type": "manual_scalar_primal_dual",
+          "arm": "ABSOLUTE_REPORT_DRO",
+          "active": false,
+          "expected_w": 0.5,
+          "expected_mu": 0.0,
+          "expected_primal": 0.5
+        },
+        {
+          "type": "manual_scalar_primal_dual",
+          "arm": "RELATIVE_REPORT_DRO",
+          "active": true,
+          "expected_w": 0.2,
+          "expected_mu": 16.0,
+          "expected_primal": -0.72
+        },
+        {
+          "type": "manual_scalar_primal_dual",
+          "arm": "MEAN_TRUST_CORRECTION",
+          "active": true,
+          "expected_w": 0.2,
+          "expected_mu": 16.0,
+          "expected_primal": -0.72
+        },
+        {
+          "type": "manual_scalar_primal_dual",
+          "arm": "ABSOLUTE_REPORT_DRO",
+          "active": true,
+          "expected_w": 0.2,
+          "expected_mu": 16.0,
+          "expected_primal": 3.2800000000000002
+        },
+        {
+          "type": "h0_separate_nonSlater",
+          "null_dimension": 772,
+          "near_h": 1e-06,
+          "no_rounding_to_exact_zero": true
+        },
+        {
+          "type": "independent_direct_patient_equal_statistics",
+          "rows": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "full_basis": 773,
+          "native_and_5000_report_units": true,
+          "invalid_support_rejected": true
+        },
+        {
+          "type": "gradient_and_independent_2x2_dual",
+          "arm": "RELATIVE_REPORT_DRO",
+          "central_difference_coordinates": 2,
+          "fit_callbacks": 0
+        },
+        {
+          "type": "gradient_and_independent_2x2_dual",
+          "arm": "MEAN_TRUST_CORRECTION",
+          "central_difference_coordinates": 2,
+          "fit_callbacks": 0
+        },
+        {
+          "type": "gradient_and_independent_2x2_dual",
+          "arm": "ABSOLUTE_REPORT_DRO",
+          "central_difference_coordinates": 2,
+          "fit_callbacks": 0
+        },
+        {
+          "type": "deployment_no_truth_or_query",
+          "full_baseline_offset_distinction": true,
+          "alpha": 0.5,
+          "sigma_applied_only_to_correction": true
+        },
+        {
+          "type": "strict_baseline_exactF_mock",
+          "unique_fit_callbacks": 6,
+          "all_nuisance_inputs_exclude_recipient": true,
+          "target_truth_ignored": true,
+          "failed_no_retry": true
+        },
+        {
+          "type": "manual_clipped_line_global_minimum",
+          "nonmonotone_earliest_root": 0.2,
+          "plateau_smallest_alpha": 0.8,
+          "fit_callbacks": 0
+        },
+        {
+          "type": "runner_all_config_failure_and_inner_alpha_retention",
+          "failure_callbacks": 2,
+          "alpha_callbacks": 5,
+          "outer_alpha": 0.5,
+          "tie_first_menu": true
+        },
+        {
+          "type": "static_final_source_roles_menus_counts_gate",
+          "scientific_fits_max": 173,
+          "baseline_fits": 57,
+          "correction_fits": 116,
+          "old_ROW_exact_mse": 0.23006225293258906,
+          "fixture_executed": false,
+          "pending_card_specific_oldROW_lock_and_resource_cap_verification": true
+        }
+      ],
+      "command": "python -B -c \"import runpy; runpy.run_path('tests/test_m1_relative_risk_independent.py',run_name='__main__')\"",
+      "exit_code": 0,
+      "unittest_seconds": 1.858,
+      "unittest_result": "9tests PASS; all callbacks charged before calls; initial frozen attempt not replayed"
+    }
+  ],
+  "callback_accounting": {
+    "independent_cumulative": 22,
+    "independent_cap": 24,
+    "learner_author_cumulative": 15,
+    "adapter_author_cumulative": 8,
+    "root_cumulative": 15,
+    "shared_cumulative": 60,
+    "shared_cap": 64,
+    "shared_repairs_used_before_review": 1,
+    "gradient_only_reported_separately": true
+  },
+  "mathematical_limits": [
+    "Non-Slater rowspace check is floating point with frozen eigenvalue/report tolerances; this is computational certification, not a new exact symbolic theorem.",
+    "Raw fitting/native constraints do not guarantee clipped or held-patient benefit.",
+    "Deterministic solver may reject ill-conditioned feasible inputs; uncertainty is preserved, no fallback/restart/tolerance relaxation.",
+    "SLSQP success is not the acceptance criterion; fresh full-coordinate feasibility/linear-residual/gap is.",
+    "Numerical acceptance permits small positive native q and signed gap within registered tolerances; it certifies that tolerance contract, not exact primal feasibility in symbolic arithmetic."
+  ],
+  "pending_final_acceptance": [],
+  "efficacy": "UNKNOWN; only in-memory manual/mock computational entry assessed",
+  "exposure_receipt": [
+    {
+      "path": "AGENTS.md",
+      "read_depth": "FULL38lines",
+      "sha256": "98e2da2bc834f30ebfa9b0a95f233845b629821660f7015bd21f0621931e9875"
+    },
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "read_depth": "FULL160lines, bounded85+75 after SOURCE_READY",
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69"
+    },
+    {
+      "path": "PLAN.md",
+      "read_depth": "FULL current4.69 after SOURCE_READY",
+      "sha256": "ee4dee14e92944bf2a25c87423b6ed97d8c1d95045393115599b4170a2464c5f"
+    },
+    {
+      "path": "STATE.md",
+      "read_depth": "operative top3lines only",
+      "sha256": "8bd6f9fadc4f99e109a1e4a558fa4e5c15724561868382a5a990faa03ea65013"
+    },
+    {
+      "path": "DECISIONS.md",
+      "read_depth": "D034 and D133 complete operative passages; remaining history not newly read",
+      "sha256": "fbb077d657a3bc543219570c7a85ce281be134d4becb25a3110b24d80452c32f"
+    },
+    {
+      "path": "protocols/M1_RELATIVE_RISK_CORRECTION_IMPLEMENTATION_v001.md",
+      "read_depth": "FULL42lines",
+      "sha256": "98a9f6bd821c656185786713e4082a87451398e2147118682ed5977e3a469cf4"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/INTEGRATED_CRITIC_EVALUATOR_v001.json",
+      "read_depth": "FULL operative evaluator and selection only",
+      "sha256": "1ea59f87dbabfc4f75e0508dca1c41c2b4890c8676f012bbe674a08636dab850"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/LANE_B_ORIGINAL_v001.json",
+      "read_depth": "FULL frozen JSON: candidate then every other property",
+      "sha256": "c77693f3afd7e4e6e9525604bc352bc73c8440b8d0cc9de097314c2884f93df5"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/LEARNER_IMPLEMENTATION_v001.json",
+      "read_depth": "operative equations,numerics,repair1,correctness,limits,cumulative journal; initially truncated combined output, selected fields recovered; embedded initial source/test not claimed full",
+      "sha256": "73dddcf4ec8406de8f2163283ecc801e0eb5c51d023bb8667cfb6ebaf3e433ee"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/DATA_IMPLEMENTATION_v001.json",
+      "read_depth": "operative API,callback,maxima,scope,accounting,currenthashes and first attempt; embedded initial versions not claimed full",
+      "sha256": "39aa1b2437bdddd0d460dec62901ecee1c5d1559d1019717af658ffccbec6775"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/ROOT_IMPLEMENTATION_v001.json",
+      "read_depth": "FULL",
+      "sha256": "6dbb973fb4ae23798799db8033a8f228712ec161248db495bd222bc60f0df05b"
+    },
+    {
+      "path": "src/m1_relative_risk_learner.py",
+      "read_depth": "FULL468lines after source hash match",
+      "sha256": "aaf68ef71bc9ac5d3087366139cdb1140b8b6d4b85ce9fe8237525df58148494"
+    },
+    {
+      "path": "src/m1_relative_risk_data.py",
+      "read_depth": "FULL323lines after source hash match",
+      "sha256": "4a8dfa915df74889d521faffbf1f29084e9e4fca29dbc95c616cc3d9eb9c4858"
+    },
+    {
+      "path": "src/run_m1_relative_risk_real.py",
+      "read_depth": "FULL392lines after source hash match",
+      "sha256": "823d3189a900711639c3c8a212794c30cb8b5f784b67732352f88814e3cdaf58"
+    },
+    {
+      "path": "src/run_m1_relative_risk_resource.py",
+      "read_depth": "FULL128lines static, not imported or invoked",
+      "sha256": "0cab7a67fcc1bf4a7344e0dd1bd5955d1c194ce1c2ef86c323eb059f563b3f01"
+    },
+    {
+      "path": "tests/test_m1_relative_risk_runner.py",
+      "read_depth": "FULL9 checks static, not replayed",
+      "sha256": "d2e863cb5476f74a72119b975b8fe8730ae2997d31ccc05b7ccff74cbc997b87"
+    },
+    {
+      "path": "src/m1_soft_reference_learner.py",
+      "read_depth": "ImagePatient/FitTruth and preceding guards lines41-140; module imported solely for immutable interface reuse, no old source writes or fits",
+      "sha256": "ff60c969b81085ace314f91aa60217f73e517377ce4d9372495ed2c76c05a549"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_REAL_AUDIT_v001.md",
+      "read_depth": "first45lines only, historical scope receipt; not new independent scientific reproduction",
+      "sha256": "591dd10928b5255a98b21e36402ff80c1d45d2c2c6f112561527001c6a912574"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_REAL_AUDIT_v001.json",
+      "read_depth": "top-level keys and byte hash only",
+      "sha256": "38521263a3b6d7b25aea1d9f032fcecd48070e4ee3dd54ea585c699e2f10fa43"
+    },
+    {
+      "path": "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/summary.json",
+      "read_depth": "byte hash only; no new outcome parsing",
+      "sha256": "c4d6f1b19c41dafb9e4f7233351cea93ff81ba9106ecc3c56c55d46065e82a67"
+    },
+    {
+      "path": "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/patient_losses.json",
+      "read_depth": "byte hash only; no new outcome parsing",
+      "sha256": "f9c7508f2b40d4c3daea396fdea81a4b1d2f9962c4a5575d3468c1531777404c"
+    },
+    {
+      "path": "experiments/M1_SOFT_REFERENCE_REAL_V1/card_v001.json",
+      "read_depth": "byte hash only; no replay",
+      "sha256": "ecb148f4c98f9dbdf1cea371c61ce77e6cfd8514a24d57b6008a00e374decc90"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/RESOURCE_FIXTURE_v001.json",
+      "sha256": "6529a50c4e343739f87c186e443bc91bdb21a7cbcab96811f9179452be86e227",
+      "read_depth": "FULL saved JSON; no array loading"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/RESOURCE_BUDGET_v001.json",
+      "sha256": "a101f3114e6799dedb95f9ef7aaa93fd28d4424fa2d8dbb1911aada28812695a",
+      "read_depth": "FULL saved JSON; no array loading"
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/METADATA_PREFLIGHT_v001.json",
+      "sha256": "90fd4602872c74ca6fa4a276d5e9d5898d67918950a51d245eb73882c22d4dc7",
+      "read_depth": "FULL fixture/budget JSON; metadata operative scalar/input/role/pin and reduction fields recovered after truncated combined output; old89hash inventory reverified programmatically"
+    }
+  ],
+  "primary_searches_in_computational_review": [],
+  "historical_primary_receipts_not_claimed_as_new_read": true,
+  "old_ROW_locks_independently_verified": {
+    "summary": "c4d6f1b19c41dafb9e4f7233351cea93ff81ba9106ecc3c56c55d46065e82a67",
+    "patient_losses": "f9c7508f2b40d4c3daea396fdea81a4b1d2f9962c4a5575d3468c1531777404c",
+    "audit": "38521263a3b6d7b25aea1d9f032fcecd48070e4ee3dd54ea585c699e2f10fa43",
+    "old_card": "ecb148f4c98f9dbdf1cea371c61ce77e6cfd8514a24d57b6008a00e374decc90"
+  },
+  "resource_entry_conclusion": "No blocker found for sole root-owned synthetic resource fixture under frozen source and prospective180wall/120CPU/1GiB/8MiB/8fit caps. This is not final science release.",
+  "prior_record_versions": [
+    {
+      "stage": "initial9test_attempt",
+      "sha256": "e2f88e42c861d2b43aa1904500190f2eba181aef53d13e3ee49bc4384d4f7be5"
+    },
+    {
+      "stage": "exposure_augmented_entry_before_fixture",
+      "sha256": "9f3c969027d17c14f03f30036068f1a28bc8b9e09db165d9961e147c44bd5bd6"
+    }
+  ],
+  "final_acceptance": {
+    "source_unchanged": true,
+    "final_behavior_evidence": "Frozen9checks22callbacks PASS, no replay or extra callbacks",
+    "resource_fixture_count": 1,
+    "reviewer_resource_fixture_invocations": 0,
+    "resource_saved_certs": [
+      {
+        "arm": "RELATIVE_REPORT_DRO",
+        "gap": 4.150346732956223e-12,
+        "gap_tolerance": 2.491025639889971e-07,
+        "native_q": -0.0005172054604290828,
+        "softmax_weight_error": 2.220446049250313e-16,
+        "accepted": true
+      },
+      {
+        "arm": "ABSOLUTE_REPORT_DRO",
+        "gap": 9.476056452104725e-11,
+        "gap_tolerance": 2.0270080578864315e-07,
+        "native_q": -2.1738295330475665e-08,
+        "softmax_weight_error": 0.0,
+        "accepted": true
+      },
+      {
+        "arm": "MEAN_TRUST_CORRECTION",
+        "gap": 8.422418318332348e-11,
+        "gap_tolerance": 1.5041791212277264e-06,
+        "native_q": -6.891709425360659e-14,
+        "softmax_weight_error": 0.0,
+        "accepted": true
+      }
+    ],
+    "fixture_record_sha256": "6529a50c4e343739f87c186e443bc91bdb21a7cbcab96811f9179452be86e227",
+    "fixture_copy_identity": true,
+    "fixture_files": [
+      {
+        "path": "work/m1_relative_risk_resource_v001/ABSOLUTE_REPORT_DRO__model.json",
+        "bytes": 308,
+        "sha256": "ef3c408c9d81f47180e4e7d6bee25062b5216e31d3113f45c0b887f389275049"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/ABSOLUTE_REPORT_DRO__model.npz",
+        "bytes": 17943,
+        "sha256": "0c2d1a79024ac99f162efec0686d12f6778371a163c0387b02c927a63b63e22f"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/ABSOLUTE_REPORT_DRO__RESOURCE_4.json",
+        "bytes": 22,
+        "sha256": "549eceabd9343da461837b64344e543e116fc74e53640edcbfd046582ee9805b"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/ABSOLUTE_REPORT_DRO__RESOURCE_4.npz",
+        "bytes": 53259,
+        "sha256": "a64254e7bfc599b1be4128b671b87e6e308aad2ce61f82cffc8d6329e287161d"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/ABSOLUTE_REPORT_DRO__RESOURCE_5.json",
+        "bytes": 22,
+        "sha256": "549eceabd9343da461837b64344e543e116fc74e53640edcbfd046582ee9805b"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/ABSOLUTE_REPORT_DRO__RESOURCE_5.npz",
+        "bytes": 53302,
+        "sha256": "92bf10b830ebb41a44429135b62423674f417389acf2ca9af967a4b2a57b710f"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/baseline_events.json",
+        "bytes": 67543,
+        "sha256": "2b139cdd5e2cd8e00a3d9cb2d3eec2667c3ff8b9dc43c7691009d9aedb7425ec"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/baseline_journal.json",
+        "bytes": 13677,
+        "sha256": "dca8c347019b3a381ecd5e7060000c3f4005559985e4ac22bfc8b103d02e3a57"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/baseline_model.json",
+        "bytes": 217,
+        "sha256": "a9dac485ae57a300a0ccdc925cc4bb3f88ad5e4d9c92a1b2975a6128869aa14c"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/baseline_model.npz",
+        "bytes": 45082,
+        "sha256": "185ed9c14bf0c611c71ff551dd64fc5324eeb7a7b67438acb7e00f2e8fdeca11"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/correction_journal.json",
+        "bytes": 5869,
+        "sha256": "f51c3029802b6fe890f9d12db9a81df1e04ae44f21fafca7aad4479ce4deef82"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/fixture.json",
+        "bytes": 8504,
+        "sha256": "6529a50c4e343739f87c186e443bc91bdb21a7cbcab96811f9179452be86e227"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/invocation.json",
+        "bytes": 178,
+        "sha256": "e6c343ac409f9e0e2736176dc10409044e357d58b4b231d5ea926f24f86d050b"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/MEAN_TRUST_CORRECTION__model.json",
+        "bytes": 311,
+        "sha256": "7f9808b1c763ccbd34ffe3193508cd8c1b5d319fc5f2d2eeb597f44d5d30d8e7"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/MEAN_TRUST_CORRECTION__model.npz",
+        "bytes": 17940,
+        "sha256": "6c699fcf5b7dfa2e86b00907ea873946708c58dc19633512b106e1c08c285089"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/MEAN_TRUST_CORRECTION__RESOURCE_4.json",
+        "bytes": 22,
+        "sha256": "549eceabd9343da461837b64344e543e116fc74e53640edcbfd046582ee9805b"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/MEAN_TRUST_CORRECTION__RESOURCE_4.npz",
+        "bytes": 53278,
+        "sha256": "147d2bf0b96d7f179c70bd1ed052373976784d41743380279dafd7394050ed41"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/MEAN_TRUST_CORRECTION__RESOURCE_5.json",
+        "bytes": 22,
+        "sha256": "549eceabd9343da461837b64344e543e116fc74e53640edcbfd046582ee9805b"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/MEAN_TRUST_CORRECTION__RESOURCE_5.npz",
+        "bytes": 53359,
+        "sha256": "0a2b06e20b33f54353ebeaa4d6a203613d9377dd44a03251bca4142d61cfbf23"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/RELATIVE_REPORT_DRO__model.json",
+        "bytes": 308,
+        "sha256": "7fe905b3eb757d56f6a649d6532fb302c4bcf0af501e346620181c71571d66ee"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/RELATIVE_REPORT_DRO__model.npz",
+        "bytes": 17945,
+        "sha256": "1da7c952a8611a179ba5c99bebe8b972864979bf12994ad8f4a10cfd256f04bd"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/RELATIVE_REPORT_DRO__RESOURCE_4.json",
+        "bytes": 22,
+        "sha256": "549eceabd9343da461837b64344e543e116fc74e53640edcbfd046582ee9805b"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/RELATIVE_REPORT_DRO__RESOURCE_4.npz",
+        "bytes": 52857,
+        "sha256": "2e250e31b177479ee7144a028762db828ec6346237cf0ba34dec30c917701eef"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/RELATIVE_REPORT_DRO__RESOURCE_5.json",
+        "bytes": 22,
+        "sha256": "549eceabd9343da461837b64344e543e116fc74e53640edcbfd046582ee9805b"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/RELATIVE_REPORT_DRO__RESOURCE_5.npz",
+        "bytes": 53132,
+        "sha256": "46b15f8889347e57e7e208dd07a6e9bdbd9af788a819b8c3432c9ed9546d4102"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/sufficient_statistics.json",
+        "bytes": 303,
+        "sha256": "96811374dd523f961b3134182d02301b673c4ea8857384f03d1fd95a471b20d2"
+      },
+      {
+        "path": "work/m1_relative_risk_resource_v001/sufficient_statistics.npz",
+        "bytes": 4570523,
+        "sha256": "9cd680540297ca6e14bc7e4b3efe5ddc9bd3962f81969487ae75c2ada006d0d2"
+      }
+    ],
+    "fixture_actual_output_bytes": 5085970,
+    "fixture_wall_seconds": 15.047000000005937,
+    "fixture_cpu_seconds": 2.21875,
+    "fixture_OS_peak_bytes": 602562560,
+    "budget_sha256": "a101f3114e6799dedb95f9ef7aaa93fd28d4424fa2d8dbb1911aada28812695a",
+    "resources": {
+      "wall_cap_seconds": 1200,
+      "cpu_cap_seconds": 300,
+      "memory_cap_bytes": 2147483648,
+      "output_cap_bytes": 268435456
+    },
+    "numerical_call_caps": {
+      "PCA_fits": 57,
+      "reference_preparation_attempts": 386,
+      "image_bank_preparations": 386,
+      "lloyd_updates": 7720,
+      "supervised_fits": 57,
+      "coupling_requests": 329,
+      "row_closed_form_calls": 443,
+      "cholesky_calls": 57,
+      "ridge_linear_solves": 57,
+      "deployment_coupling_requests": 106,
+      "baseline_preparation_attempts": 57,
+      "baseline_preparation_calls": 57,
+      "baseline_fit_attempts": 57,
+      "baseline_fit_calls": 57,
+      "baseline_predictions_requested": 114,
+      "baseline_prediction_calls": 106,
+      "baseline_predictions_returned_unique": 106,
+      "baseline_training_recipient_packets": 329,
+      "baseline_ROW_coupling_requests": 443,
+      "correction_preparations": 15,
+      "correction_fits": 116,
+      "correction_fit_calls": 116,
+      "correction_predictions": 160,
+      "correction_optimizer_iterations": 34800,
+      "correction_joint_evaluations": 92800,
+      "correction_fresh_certificates": 116,
+      "outer_selections": 32,
+      "scalar_optimizations": 32,
+      "scalar_intervals": 21880,
+      "scalar_evaluations": 43792,
+      "total_supervised_fit_attempts": 173
+    },
+    "manual_scalar_cap_derivation": {
+      "tuner_rows_total": 10924,
+      "intervals_bound": "2*Nslots+32=21880",
+      "evaluations_bound": "4*Nslots+3*32=43792",
+      "events_comment": "Conservative bound allows two events per row, while clipped baseline often permits one; no extra tuning or fitting."
+    },
+    "resource_margin_meaning": "Engineering ceilings with explicit measured projections/margins, not a proof all scientific fits will finish or succeed. Caps remain hard and exhaustion remains computation uncertainty.",
+    "metadata_preflight_sha256": "90fd4602872c74ca6fa4a276d5e9d5898d67918950a51d245eb73882c22d4dc7",
+    "old89pins_reverified_byte_only": [
+      {
+        "path": "src/m1_soft_reference_learner.py",
+        "sha256": "ff60c969b81085ace314f91aa60217f73e517377ce4d9372495ed2c76c05a549",
+        "bytes": 34595
+      },
+      {
+        "path": "tests/test_m1_soft_reference_learner.py",
+        "sha256": "a1900b821782f40a9e60916797edac59982c7c2bebf6f6ee6c99c237305aadaf",
+        "bytes": 17124
+      },
+      {
+        "path": "src/m1_soft_reference_data.py",
+        "sha256": "d3ea8a6eee437d7b66270ce054394f525627567e9e50058a974831d5e7f6a946",
+        "bytes": 4812
+      },
+      {
+        "path": "src/run_m1_soft_reference_real.py",
+        "sha256": "c9d9554cb72f5cd90c586b4dbcae8d213e4306ad1743e50b80e72c1010fe8485",
+        "bytes": 17246
+      },
+      {
+        "path": "tests/test_m1_soft_reference_runner.py",
+        "sha256": "683fd132cbc972624ed44bc1447ced56eff11145e5b844dac51072c6f5f4a6f3",
+        "bytes": 10484
+      },
+      {
+        "path": "src/m1_soft_transport.py",
+        "sha256": "68e12aba49fb29e360d369c6f9ee7fdb254e3cb46f42b609e286ea6252ecfab9",
+        "bytes": 14439
+      },
+      {
+        "path": "protocols/M1_SOFT_REFERENCE_REAL_v001.md",
+        "sha256": "4eb0c9ae8d0b6911283bc4fab9dfed25a3c9145853ee0fe32178da1a421e53fb",
+        "bytes": 11738
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_ADOPTION_v002.json",
+        "sha256": "ab1e6e393de726780113dc4822efc54f72d14b1ffc9be2920352d142191e95e7",
+        "bytes": 3617
+      },
+      {
+        "path": "manifests/context_recovery_hub_v063.json",
+        "sha256": "29a13413f7cd07164d0d505150d976f63e8104a7e8be69b368e890cbd2b2c440",
+        "bytes": 2406
+      },
+      {
+        "path": "archive/20261001_method_reconstruction/PLAN4.54_before_real_card.md",
+        "sha256": "2d23870f01f09a5925401648a219e80059647c3985fd5eee5b23a6efedb084a5",
+        "bytes": 24382
+      },
+      {
+        "path": "manifests/her2st_cohort_access_20260930_v001.json",
+        "sha256": "87ecb4f66448765a1add20b697f11941d8b79c3e27e56d6890f893032ff1b463",
+        "bytes": 43794
+      },
+      {
+        "path": "manifests/her2st_cohort_inputs_20260930_v001.json",
+        "sha256": "dbf8744e6dcef58c1293865ad8da4ce6ea7a74c9b338a7427eaecf4878d92951",
+        "bytes": 46750
+      },
+      {
+        "path": "manifests/m1_her2st_geometry_v001.json",
+        "sha256": "e392ab82351c14744384e434d9c8a3d84220ac299a2b3ffadf85da8dd43bc01f",
+        "bytes": 295124
+      },
+      {
+        "path": "manifests/m1_her2st_panel_roles_v001.json",
+        "sha256": "5eb02a85929e256326cc66605e8b564afdbd28822b8b75cffb85305fccc65f37",
+        "bytes": 61245
+      },
+      {
+        "path": "src/m1_her2st_geometry.py",
+        "sha256": "810e38e6ca1ecb5f3a8987e71ceda7715e3cffa03549227956dacbf2a0c83d20",
+        "bytes": 13792
+      },
+      {
+        "path": "src/m1_her2st_encoder.py",
+        "sha256": "34b919ac30ab7bfa5817799d33c29c314416a66b2f3878a1d5e7e341f31c146e",
+        "bytes": 7588
+      },
+      {
+        "path": "src/m1_her2st_data.py",
+        "sha256": "ee0d1062887e5d8c0844fb9f5c616b03be1e152974852ef0a1a5c1ef3e65d85a",
+        "bytes": 6816
+      },
+      {
+        "path": "src/m1_count_measurement.py",
+        "sha256": "8cdf3f2f6c9b297080bce98e8e5102352649ed93407646f346e306048c604245",
+        "bytes": 2562
+      },
+      {
+        "path": "work/m1_encoder_full_v001/receipt.json",
+        "sha256": "5a9d3ae9a36157d6382d471d3086b614f5b5576af5c7e0503e1cbb0bdb547e4c",
+        "bytes": 4714
+      },
+      {
+        "path": "src/m1_tumor_distance.py",
+        "sha256": "32b7ad392dc28b486e1c248ec5338c35e77b1e73fe5a2bc5c560820e6af551f5",
+        "bytes": 2989
+      },
+      {
+        "path": "tests/test_m1_tumor_distance.py",
+        "sha256": "6f5d6f5f2acc961fd900cae85e1546843f78735382522cfb7124b6235a5b4f03",
+        "bytes": 2066
+      },
+      {
+        "path": "tests/test_m1_soft_transport.py",
+        "sha256": "6d0fac38edbcdcf188af989bc83b21c5d36e3aec71c7188cf689202d57c8ded1",
+        "bytes": 14602
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_DESIGN_v001.md",
+        "sha256": "6d2ac0d2b3aa61980ad807bf4a6470886cd7e3e1d78213813e9fa2fa5832073c",
+        "bytes": 11307
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_DESIGN_v001.json",
+        "sha256": "636d6f0a597764c5cf1281cf6109ab1dd45de7f3db2ddaa83a97c003772a243b",
+        "bytes": 25497
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_CRITIC_v001.md",
+        "sha256": "1aa42c8588b41600d0f03ace27226a9b73a44f68110663aeec3e3b284aeaaef4",
+        "bytes": 9182
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_CRITIC_v001.json",
+        "sha256": "5d1c19265269d3b0a8233ae70373b23806a4b41c095cc166ca582f11ded33461",
+        "bytes": 21505
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_IMPLEMENTATION_v001.md",
+        "sha256": "5f12a69db419794621d4337811fbef3b3db576ff905883caea731525b4eec672",
+        "bytes": 10621
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_IMPLEMENTATION_v001.json",
+        "sha256": "c4d5e7377fb5ffca42f3ceb4a20b7e6525b523ccbb1d1fca0938a1c32114e596",
+        "bytes": 21564
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_CODE_REVIEW_v001.md",
+        "sha256": "31e16b9ad45daa05499f7113484ac2d2470e88ba191fcf697d8ae77f99f4ddeb",
+        "bytes": 11657
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_CODE_REVIEW_v001.json",
+        "sha256": "96da2d918fea189f981088f9c1ac6ea51b377970716ac43a9f60470d639c1da3",
+        "bytes": 22192
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/ROOT_SOFT_RUNNER_REPAIR_v001.md",
+        "sha256": "e2151487e7be28a47cce2b2fcc8e1bd2d4f7abde64b5b296b15ad2f9502be155",
+        "bytes": 1627
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/ROOT_SOFT_RUNNER_REPAIR_v001.json",
+        "sha256": "1f32fec180bf2aff696c08a70ad9dc8c4d78d65edd56a330d73075a1f9208622",
+        "bytes": 3036
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_REPAIR_v002.md",
+        "sha256": "528d8a0d5f3e2d0adaac510a279d30e2195f1b30636a43fd15c55dd66a7116de",
+        "bytes": 9879
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_REPAIR_v002.json",
+        "sha256": "a6104e995920f6fe3d77165d24efda9df6713bbfbac15ddcb13b8194523b4253",
+        "bytes": 16763
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_CODE_REVIEW_v001.md",
+        "sha256": "bf6079986d09422c8d4a1fb7f8b85e00022db9cfa2589381ea0b0bc20add6735",
+        "bytes": 8351
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_CODE_REVIEW_v001.json",
+        "sha256": "947b4bbe4b68d3eb3b15f07fa9d96ab50dbf97c3495de1c17c9baed653579933",
+        "bytes": 34550
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/TUMOR_GRADIENT_MEASUREMENT_AUDIT_v001.md",
+        "sha256": "5168c963a7e931c9c855cdfbf1c319eb6d99d1836c8c39ea9362de780d873832",
+        "bytes": 8286
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/TUMOR_GRADIENT_MEASUREMENT_AUDIT_v001.json",
+        "sha256": "928b4eea426825a8a0392117d30cc616b7af2ade680e60aa6c08c7340bee659e",
+        "bytes": 43808
+      },
+      {
+        "path": "work/research_20260929/her2st_cohort_inputs/A1/9769_C1_HE_small.jpg",
+        "sha256": "c68f5b572845eb18f818979479a6afe53f7a223836c2021b9b6092636e138001",
+        "bytes": 28071304
+      },
+      {
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/A1_selection.tsv",
+        "sha256": "e5f79223be2ea2aebb082c4759059ab7079b0132052d0944209048ac57788c5d",
+        "bytes": 12879
+      },
+      {
+        "path": "work/research_20260930/her2st_metadata/data/ST-pat/lbl/A1_labeled_coordinates.tsv",
+        "sha256": "23a0a68dccd54a8397ea4066994edb7110e88373d5b3bc6e35254dda9253fa5f",
+        "bytes": 22117
+      },
+      {
+        "path": "work/research_20260929/her2st_cohort_inputs/A1/A1_spot_ids.json",
+        "sha256": "6d2eccc295c0c04a7b15a6944e2b9cd45a21c21785aa5400a8b03c47fca111c2",
+        "bytes": 2683
+      },
+      {
+        "path": "work/research_20260929/her2st_cohort_inputs/A1/A1.tsv.gz",
+        "sha256": "d91035e5d8a9c4ce7865e4c61446deec1a7318602d41b3220e9fcb3ce7e41fe3",
+        "bytes": 1033376
+      },
+      {
+        "path": "work/m1_encoder_full_v001/A1.npz",
+        "sha256": "4db2a72f791f2c7c82f8de414263ba990867a70dfd2974c077e75ce41eb2a92b",
+        "bytes": 1000317
+      },
+      {
+        "path": "data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/BT10737_C1_HE.jpg",
+        "sha256": "be789a0788020cc199872dc860263becd415f24d1d020c621f99130581f9247e",
+        "bytes": 4850462
+      },
+      {
+        "path": "data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1_selection.tsv",
+        "sha256": "7ea9963677db80199db928d763b0b34ea1015fb7452e85ac7b21d42ee15c3875",
+        "bytes": 10794
+      },
+      {
+        "path": "work/research_20260929/endpoint/her2st_B1_labeled_coordinates.tsv",
+        "sha256": "f7050caa71c47a4c95fcca2a7f29560d387310877b1c9e4a54f841059db837ee",
+        "bytes": 18510
+      },
+      {
+        "path": "data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1.tsv.gz",
+        "sha256": "97b3abf2676c596ac7dd53829780005724cab62a6f676697516006481a443f74",
+        "bytes": 657516
+      },
+      {
+        "path": "work/m1_encoder_full_v001/B1.npz",
+        "sha256": "5f0c508cfae96a3edd756c76798aea350f4216a0a9540e43f05d72ffa448309e",
+        "bytes": 848085
+      },
+      {
+        "path": "work/research_20260929/her2st_cohort_inputs/C1/5714_HE_BT_C1.jpg",
+        "sha256": "9136e4b16272168d66ffc5e1e9790f55fd7a836e145f69ea2e49f5a466203942",
+        "bytes": 4888799
+      },
+      {
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/C1_selection.tsv",
+        "sha256": "9a5187c98d2c312064057d3bad192d4a19105b5135ff2b68f5e4547cade0954d",
+        "bytes": 6631
+      },
+      {
+        "path": "work/research_20260930/her2st_metadata/data/ST-pat/lbl/C1_labeled_coordinates.tsv",
+        "sha256": "41b6e1bbb1031480d969e725e739971cb39dbdb6e2b6d662d585bebacf093040",
+        "bytes": 11396
+      },
+      {
+        "path": "work/research_20260929/her2st_cohort_inputs/C1/C1_spot_ids.json",
+        "sha256": "066083a46c23686869218c826d911e2a252f13148b096a864d5cab06b3ba27d3",
+        "bytes": 1392
+      },
+      {
+        "path": "work/research_20260929/her2st_cohort_inputs/C1/C1.tsv.gz",
+        "sha256": "8383130eebf0f9f8186f006ed6b704149ba62303605a312a9080fa9901be9c20",
+        "bytes": 752999
+      },
+      {
+        "path": "work/m1_encoder_full_v001/C1.npz",
+        "sha256": "b31e662849211ac5de7b73fbb50c92aa61173c6d3000b99e67835752b5dc072e",
+        "bytes": 509249
+      },
+      {
+        "path": "work/research_20260929/her2st_cohort_inputs/D1/10426_HE_BT_C1.jpg",
+        "sha256": "1d2eafcfce046921fe112d02b1fcbb1e076f087d681ef8025318c79af57e8123",
+        "bytes": 6944209
+      },
+      {
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/D1_selection.tsv",
+        "sha256": "7ba7843b52ddc2b147ee968fe9466a5d1fa0d884b51def292ce340d88da034eb",
+        "bytes": 11444
+      },
+      {
+        "path": "work/research_20260930/her2st_metadata/data/ST-pat/lbl/D1_labeled_coordinates.tsv",
+        "sha256": "c8bf26103d1aac42611d9c85ba3db9c596b9a80ec045ca9b246b8d14d8b3c20f",
+        "bytes": 19707
+      },
+      {
+        "path": "work/research_20260929/her2st_cohort_inputs/D1/D1_spot_ids.json",
+        "sha256": "7895723605c07dc45cfc191aa04a3bb43f04796008e308c0c01d196997b13ebb",
+        "bytes": 2358
+      },
+      {
+        "path": "work/research_20260929/her2st_cohort_inputs/D1/D1.tsv.gz",
+        "sha256": "8fe13d29763b3f6a9e85322dae97e05c4ca42b57cef4b1077c88b9b7b6a980ac",
+        "bytes": 1251370
+      },
+      {
+        "path": "work/m1_encoder_full_v001/D1.npz",
+        "sha256": "68208afacf1b0546e615576a65006058bbd0741f02be19332d9271646d54ce28",
+        "bytes": 888064
+      },
+      {
+        "path": "work/research_20260929/her2st_cohort_inputs/E1/HE_BT23567_D2.jpg",
+        "sha256": "310c4994da1b9d824c7a3121a877ecbbae8e3689d99389b324faa63cb879f43d",
+        "bytes": 9502957
+      },
+      {
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/E1_selection.tsv",
+        "sha256": "a979c36f6310fff965c96f05ad290ca322d88e400b5aed2a1139fdd6f0e2da92",
+        "bytes": 21672
+      },
+      {
+        "path": "work/research_20260930/her2st_metadata/data/ST-pat/lbl/E1_labeled_coordinates.tsv",
+        "sha256": "29db60fe5b306bb982fbd2bbdd1f9c60eedf90c6ac1d56bedd3c18ed5a369829",
+        "bytes": 37579
+      },
+      {
+        "path": "work/research_20260929/her2st_cohort_inputs/E1/E1_spot_ids.json",
+        "sha256": "081ca21ac0fad35e49c4be83f60c0d64b0c94b5e6b3b8b8503cfda74a0ec9b1a",
+        "bytes": 4528
+      },
+      {
+        "path": "work/research_20260929/her2st_cohort_inputs/E1/E1.tsv.gz",
+        "sha256": "b2f572ea0a95d256cb172a9284e96b6d2ff236398d4934a992df85c96d11c4cc",
+        "bytes": 1017499
+      },
+      {
+        "path": "work/m1_encoder_full_v001/E1.npz",
+        "sha256": "aca4c3b088bf0d4087c632bb4874f503a174061146e9d8f8aae2be833a160e02",
+        "bytes": 1686029
+      },
+      {
+        "path": "work/research_20260929/her2st_cohort_inputs/F1/HE_BT23810_D2.jpg",
+        "sha256": "da8d070c7c389a0a56393482674f32f87bf752c950cda2a8d7421970bc60fbb1",
+        "bytes": 10224131
+      },
+      {
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/F1_selection.tsv",
+        "sha256": "cf479a5812c317541c7f7d6a4ebf1bfd93b0a1ab3eef35a8da15b9e76164f2f4",
+        "bytes": 25344
+      },
+      {
+        "path": "work/research_20260930/her2st_metadata/data/ST-pat/lbl/F1_labeled_coordinates.tsv",
+        "sha256": "3b59970f0c6ba09d8e0fc9286ace2a295bf06d36c59684162b7a8aca0e021ec5",
+        "bytes": 43854
+      },
+      {
+        "path": "work/research_20260929/her2st_cohort_inputs/F1/F1_spot_ids.json",
+        "sha256": "6ddf3658d804ce90265f8acc5dddbb704d6892c00b16074356accbeb1a8a106c",
+        "bytes": 5261
+      },
+      {
+        "path": "work/research_20260929/her2st_cohort_inputs/F1/F1.tsv.gz",
+        "sha256": "187aa13f204d514851d3674dfa09b4a8d7f2676f1d40d2ef63e9e368c7cf672a",
+        "bytes": 1778749
+      },
+      {
+        "path": "work/m1_encoder_full_v001/F1.npz",
+        "sha256": "b8c5efeeda900bddb09e98a31be171329543cfe35151a3b86b2a29263b31a993",
+        "bytes": 1984806
+      },
+      {
+        "path": "work/research_20260929/her2st_cohort_inputs/G2/HE_BT23903_C2a.jpg",
+        "sha256": "9e893177b2e38defdf5b9c49dce82385344e6542665aa57960a62e1ef111f7fb",
+        "bytes": 6150751
+      },
+      {
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/G2_selection.tsv",
+        "sha256": "abae30bb6f434cb2aae34b8ef56da6b613c840d48c49279d55f4600ad496245c",
+        "bytes": 17128
+      },
+      {
+        "path": "work/research_20260930/her2st_metadata/data/ST-pat/lbl/G2_labeled_coordinates.tsv",
+        "sha256": "8466275647ad125569ee94d099cc7b78c15028968ba1dd267a85a81c001a16ff",
+        "bytes": 29799
+      },
+      {
+        "path": "work/research_20260929/her2st_cohort_inputs/G2/G2_spot_ids.json",
+        "sha256": "f5e6db48a7096fec7fac7ec033b69df4b43df9384078d7d12c70faa0ec466028",
+        "bytes": 3564
+      },
+      {
+        "path": "work/research_20260929/her2st_cohort_inputs/G2/G2.tsv.gz",
+        "sha256": "9d51a5ed85bdf60069dcf51beeffba4e90e35e8630ec3b707a2453ffdd608e3b",
+        "bytes": 954118
+      },
+      {
+        "path": "work/m1_encoder_full_v001/G2.npz",
+        "sha256": "5af089da2a57575924587ee5081f5ffce520c477994899d820464422a4bd52e5",
+        "bytes": 1341863
+      },
+      {
+        "path": "work/research_20260929/her2st_cohort_inputs/H1/HE_BT24044_D2.jpg",
+        "sha256": "7ad6ea7a5c9bb63b7b10a0cf49cd0ec6efb3c0a0481483844b4e428f13bc0d4b",
+        "bytes": 7154315
+      },
+      {
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/H1_selection.tsv",
+        "sha256": "fc9cc5bad3a1e26e48f435696259df38b500042a9565486c15fd37ab7d8f9ed6",
+        "bytes": 22695
+      },
+      {
+        "path": "work/research_20260930/her2st_metadata/data/ST-pat/lbl/H1_labeled_coordinates.tsv",
+        "sha256": "b65cbc99ed7a01281bc2eb87be87b902312e47ca91bc1f00ff351489b78434c3",
+        "bytes": 38594
+      },
+      {
+        "path": "work/research_20260929/her2st_cohort_inputs/H1/H1_spot_ids.json",
+        "sha256": "548c2dc9b09e8aaf228888a6abc5e3c0473e061d35631df7551517f8b8f72d04",
+        "bytes": 4757
+      },
+      {
+        "path": "work/research_20260929/her2st_cohort_inputs/H1/H1.tsv.gz",
+        "sha256": "90b391782535f38c9ab20fe8b38f44ebbfdad2201075a677a198cbef12c29b07",
+        "bytes": 972770
+      },
+      {
+        "path": "work/m1_encoder_full_v001/H1.npz",
+        "sha256": "10496625a10ec4229acb7dcf29fe95d123465ac369d1d178bf5e2091586b6f89",
+        "bytes": 1761156
+      },
+      {
+        "path": "experiments/M1_REGISTRATION_KNOWNLAW_V1/card_v001.json",
+        "sha256": "ebecb4542b988e230b8da69d9196f8647fa75a79bd27fde1dd68fa5cc24ca93b",
+        "bytes": 4726
+      },
+      {
+        "path": "experiments/M1_REGISTRATION_KNOWNLAW_V1/run01/summary.json",
+        "sha256": "5beee60fe1b3f8234ecb08851190b7a0cea56e8bbb583dd6730dee67740f7704",
+        "bytes": 49388
+      },
+      {
+        "path": "experiments/M1_TUMOR_GRADIENT_MEASUREMENT_V1/card_v001.json",
+        "sha256": "b2e45587206ec0fb3edbb16b999365ca501d826b6bacbe0e6b7f6facb79023f6",
+        "bytes": 7731
+      },
+      {
+        "path": "experiments/M1_TUMOR_GRADIENT_MEASUREMENT_V1/run01/summary.json",
+        "sha256": "8014971852c90787873611442e29fe2064780e7b35a5531e0fe23845626c0749",
+        "bytes": 6084
+      }
+    ],
+    "native_total_from_saved_metadata": 3487,
+    "ROW_float_reduction_limit": "Saved metadata preserves Python/fsum mean0.230062252932589 versus frozen NumPy0.23006225293258906 (2ULP); reviewed runner uses frozen floor identity tolerance1e-14 and exact strict efficacy comparisons. No floor substitution.",
+    "numeric_array_reads_or_refits_in_final_step": 0
+  },
+  "pending_scientific_release": [
+    "NEW card exact source/input/operator/oldROW/caps/menus/roles lock and separate metadata review; card does not yet exist",
+    "Root private exact source freeze as applicable",
+    "Root one new scientific invocation; no retries or oldcard replay"
+  ],
+  "source_card_hash_cycle_policy": "Source review freezes before new card; a separately authorized CARD_METADATA_REVIEW_v001.json will assess its locks without updating this source-review hash.",
+  "preserved_scientific_limits": [
+    "efficacy UNKNOWN",
+    "one repeatedly adaptive HER2ST source",
+    "six fixed valid patients including low workingSNR",
+    "C1/H1 unavailable retained with valid native fitting roles",
+    "ncal0",
+    "pretraining overlap unverifiable",
+    "no untouched confirmation",
+    "no physical measurement-cost evidence",
+    "fullN3 unmet",
+    "A originals frozen/deferred unchanged",
+    "old negative/source/card/budgets unchanged"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "schema": "virtualst.post_query_risk_original_intake.v1",
+  "recorded_utc": "2026-10-01T12:15:33.112892+00:00",
+  "status": "BOTH_COMPLETE_FROZEN_ROOT_FULL_ORIGINAL_READS_NO_SELECTION",
+  "root": "01a0f525-5355-7d61-a950-b38cc6fddf7f",
+  "root_read_chunks": [
+    "4dd6d3",
+    "b02e69",
+    "9702ec"
+  ],
+  "pins": {
+    "workstreams/method_innovation/reconstruction_20261001/AI_POST_QUERY_RISK_RECONSTRUCTION_v001.md": "bcd797b222f54a7d8001f6751bb23760a5ab9035b09014a6fd6fb3b6aec012b5",
+    "workstreams/method_innovation/reconstruction_20261001/AI_POST_QUERY_RISK_RECONSTRUCTION_v001.json": "4bb4d8c8ac179134a282fca64d9d2362091bb1ba2316127dacba6fb0f73fb4c4",
+    "workstreams/method_innovation/reconstruction_20261001/CS_POST_QUERY_RISK_RECONSTRUCTION_v001.md": "b6b7682f2d97457ffbccd0735ac7344533a947b06c3d5b9a5c14e44df3ea490b",
+    "workstreams/method_innovation/reconstruction_20261001/CS_POST_QUERY_RISK_RECONSTRUCTION_v001.json": "3e9287a5eb80fcff3969ec9be1eb25a78d6858932fc0e64212f058c58bdfd785"
+  },
+  "input_pin_tables": {
+    "AI_sources": 13,
+    "AI_old_protected": 13,
+    "CS_input_pins": 22,
+    "CS_old_protected": 12,
+    "CS_dispatch": 1
+  },
+  "input_unique_pins_verified": 43,
+  "input_pins": {
+    "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "PLAN.md": "2a00b0298359baf3488a91377456d6911e8f7cb106cdabbee8d2cf60fccd6bbe",
+    "AGENTS.md": "dec48765891ca6931ddfd1c168ac35ee8734c0383913f30093b4e4e626f46044",
+    "STATE.md": "52e006278666c32dea78e94e6d2a09fd65dad9a6a219b864940940e7eeb99b52",
+    "DECISIONS.md": "ea60be69433d33cb4dd18b438e1db456cb6515b28806495341b83f597e0f24f0",
+    "workstreams/method_innovation/reconstruction_20261001/POST_QUERY_RISK_RECONSTRUCTION_CONTRACT_v001.json": "b8137f5d8db5d400acc37ec20229041d50323b3c547a5a7f2284e855fbd70b99",
+    "workstreams/method_innovation/reconstruction_20261001/AI_COHERENT_GRADIENT_RECONSTRUCTION_v001.md": "a88ff364be088fff8493f8e4106278efb518b513d64485cc821682bf39f9c670",
+    "workstreams/method_innovation/reconstruction_20261001/AI_COHERENT_GRADIENT_RECONSTRUCTION_v001.json": "442c5546ad8e8401a3868e88d9cf4237643dfe20ede21342b626eb81d0e350c4",
+    "literature/innovation_20261001/ai_coherent_gradient_primary_read_v001.md": "e106d88985a22632fb75dafa9fa51fe0a9f65b4fee5d43eb787c7edb34fe941c",
+    "workstreams/method_innovation/reconstruction_20261001/CS_COHERENT_GRADIENT_RECONSTRUCTION_v001.md": "b87602eac6a011bdd0daf82d7bed1950ebf30348e5afb87d9bcae185958cece8",
+    "workstreams/method_innovation/reconstruction_20261001/COHERENT_GRADIENT_COMPARISON_CRITIC_v001.md": "966f106f821799dc9201975c9cf92fb867ac1dc8e03653fb2b0b629e4204fd26",
+    "workstreams/method_innovation/reconstruction_20261001/QUERY_RISK_AFFINE_REAL_RESULT_v001.json": "d6d5aeab943515e8c9ac16f9fc6a613956bc7110e5844dbb8d96ac68ddc2553a",
+    "protocols/M1_QUERY_RISK_AFFINE_IMPLEMENTATION_v001.md": "c9f4287c4953228fb934076b3ad01835d4886e43f6c55469d89736cc00d4add7",
+    "workstreams/method_innovation/reconstruction_20261001/AI_DISCOVERY_LOOP_v001.md": "dde6c04f5497aa5f9ab87a46a09f9fcf4db81dd41cea9cd37028d7ecb85aab9c",
+    "workstreams/method_innovation/reconstruction_20261001/AI_DISCOVERY_LOOP_v001.json": "2242ddc4a99782477417d51fafba9626f817d4c96ad25bef7ee4146d0473ade5",
+    "workstreams/method_innovation/reconstruction_20261001/AI_POST_REG_FEEDBACK_v001.md": "774ad89743d79b7c1ef4602a5e2ec066e7658d11d63cb4074b429beb71648634",
+    "workstreams/method_innovation/reconstruction_20261001/AI_POST_REG_FEEDBACK_v001.json": "9c5359b0bc2b6b2ccfd1e5ad37c35fbbe26648e66d164e30d4eac352e328e1f1",
+    "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_CRITIC_v001.md": "1aa42c8588b41600d0f03ace27226a9b73a44f68110663aeec3e3b284aeaaef4",
+    "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_CRITIC_v001.json": "5d1c19265269d3b0a8233ae70373b23806a4b41c095cc166ca582f11ded33461",
+    "workstreams/method_innovation/reconstruction_20261001/AI_SOFT_RESULT_RECONSTRUCTION_v001.md": "c8c0ccb5bd5e59fe389c32598893cf82dedd5b68cc6d736fd3561e6eca428c42",
+    "workstreams/method_innovation/reconstruction_20261001/AI_SOFT_RESULT_RECONSTRUCTION_v001.json": "653c66f2707ccec4b8c121ea824e60a4d53887af0ac60d488ce0c278c2e2a895",
+    "literature/innovation_20261001/ai_reconstruction_read_v001.md": "1fc792dd77ef755164b168206d2ef3137b9965a7c1de69f1f5778defc54bbd72",
+    "literature/innovation_20261001/ai_reconstruction_sources_v001.jsonl": "7a8c1a813ec513ca6f879952a86cfb384e3394f8b99866a7538354a4e3221953",
+    "workstreams/method_innovation/reconstruction_20261001/CS_COHERENT_GRADIENT_RECONSTRUCTION_v001.json": "31921e87b69c15f3b4e427caa0e10beaa532a2f47c99efcaf7a1e44ae5fd7be9",
+    "workstreams/method_innovation/reconstruction_20261001/COHERENT_GRADIENT_COMPARISON_CRITIC_v001.json": "4a9758859d893d10777f006b2a8e1bd4c3bed9236e6db3b54850602de322c394",
+    "workstreams/method_innovation/reconstruction_20261001/CS_TASK_MECHANISMS_v001.md": "cc440f0930913542c8f612ec851a341d2f903ef0eed0753c9358d37fa81400c6",
+    "literature/innovation_20261001/cs_coherent_gradient_primary_read_v001.md": "059de03ffb3e8ad15a97fd30b6b1cfd18868a7987e6b3b66fe8df4deddd7440a",
+    "literature/innovation_20261001/root_cgl_transfer_read_v002.md": "7c79840b48710173cf3121e751794c2ac4160fafdc89a32cbfae40ff2e055151",
+    "literature/innovation_20261001/theory_reconstruction_read_v001.md": "097873c63eeee71bf2b0128efabbc222d5bb20be12a374f85d608e29c8dbe9b9",
+    "literature/innovation_20261001/theory_reconstruction_sources_v001.jsonl": "2c64a7697745d74930a4e7270168386b3def5587db7b4912e54df02dd1c4518c",
+    "work/research_20261001/theory_reconstruction/DEEPSETS_2018V3.pdf": "b72a01cc43b222ea9e5808e10135c55c63444546b4c9f29cbe8e9abed9f7ea70",
+    "work/research_20261001/theory_reconstruction/DEEPSETS_2018V3.txt": "63792e1bf60f70efc57ec47ad8552262e2d152b0e540f210403c0bc9806a856d",
+    "experiments/M1_QUERY_RISK_AFFINE_REAL_V1/run01/patient_losses.json": "0348fd55b1af71fa84fd49bc663b84ed226eba0e8ce72ca23748831b4a659ee6",
+    "workstreams/method_innovation/reconstruction_20261001/CS_TASK_MECHANISMS_v001.json": "62920b1063cc90f2846c0d9c1838c28a42f32b4c40e2ea509191632a08bc7b69",
+    "workstreams/method_innovation/reconstruction_20261001/CS_POST_REG_SELECTION_v001.md": "340ea5bcf2a270b0c7de7f8c350dbdd8bc2e6c9003a6875f62d93386d94ac783",
+    "workstreams/method_innovation/reconstruction_20261001/CS_POST_REG_SELECTION_v001.json": "65e3ad0940bc2c41f922c48e90183b21147e13b3bc48a1de12fdd5f16c2d0a74",
+    "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_CODE_REVIEW_v001.md": "bf6079986d09422c8d4a1fb7f8b85e00022db9cfa2589381ea0b0bc20add6735",
+    "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_CODE_REVIEW_v001.json": "947b4bbe4b68d3eb3b15f07fa9d96ab50dbf97c3495de1c17c9baed653579933",
+    "workstreams/method_innovation/reconstruction_20261001/CS_SOFT_RESULT_RECONSTRUCTION_v001.md": "d3e416719cdfc8413d75763f260d9330ae654a225faad700b877fe6a37989722",
+    "workstreams/method_innovation/reconstruction_20261001/CS_SOFT_RESULT_RECONSTRUCTION_v001.json": "6f7367955aab4acaddf8d1fcc24ac96be940403ade71ab276823d66f5969dfb9",
+    "workstreams/method_innovation/reconstruction_20261001/CS_SOFT_RESULT_RECONSTRUCTION_FOLLOWUP_v001.md": "29dab07824721525c907535aa77196da8e5e84d661a875fe512134804e7849d4",
+    "workstreams/method_innovation/reconstruction_20261001/CS_SOFT_RESULT_RECONSTRUCTION_FOLLOWUP_v001.json": "da096c7165cab0652d792ac52582aa3ff394ee828fae2f5490765774f0e5f374",
+    "coordination/hub/POST_QUERY_RISK_DISPATCH_v001.json": "7bd9d990a88ba3d2ac34a570a509fdf13f744ae4e7cf53fefdd9bc54ac7ac3ad"
+  },
+  "mismatches": [],
+  "exact_AI_prompt_envelope_hashes_verified": true,
+  "CS_prompt_limitation": "Human-readable decoded input retained; raw transport hash unavailable, original toolargs remain root tool history",
+  "completed_status_cursors": {
+    "AI": "4a959355-587a-4c38-8b5f-35b3bc83baeb:32",
+    "CS": "e848de5b-61d2-4e69-a8e1-0a4aa9c8d66c:27"
+  },
+  "independence": "Current sibling originals unread by either constructor until both freeze; prior PLAN/feedback/oldoriginal/critic exposure disclosed. Root saw compact preliminary status summaries only before freeze; no selection or current-original feedback from them.",
+  "records": [
+    {
+      "id": "AI_DIRECTIONAL_METRIC_FIELD_001/R2",
+      "change": "Joint convex conventional metric/field risk, no separate Gram surrogate; reference-free full columns",
+      "primary_lineages": 3,
+      "queries": 0,
+      "unimplemented": true
+    },
+    {
+      "id": "CS_PATIENT_CONDITIONAL_FIELD_001",
+      "change": "Known product-kernel marginal transfer with lawful ROW residual; fullimage mean conditions coefficients",
+      "primary_lineages": 3,
+      "queries": 1,
+      "unimplemented": true
+    }
+  ],
+  "root_computation": {
+    "numeric_arrays": 0,
+    "fits": 0,
+    "PCA": 0,
+    "forwards": 0
+  },
+  "audit_adoption": {
+    "path": "workstreams/method_innovation/reconstruction_20261001/QUERY_RISK_AFFINE_SAVED_AUDIT_ADOPTION_v001.json",
+    "sha256": "019ff5dca9dc6902565bdc7d3c34fee63d8466a04a9610af884d70984a05a101"
+  },
+  "critic": "Exactly1 /root/theory_readonly; preparation active, final original release follows this verified intake",
+  "selection": null,
+  "next": "Independent canonical/supportive-null-adverse/capacity/equalinformation/realfeasibility comparison; root<=1laterselection or reasoned closure, then new finite package if warranted"
+}

@@ -1,0 +1,2966 @@
+[
+  {
+    "event": "before_prepare",
+    "operation": "prepare",
+    "fitting": [
+      "D1",
+      "E1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "54b490e1427e06847c76ce91a476b3fa09323cf7caa93dd8462f0cb4b4df84c9",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "STARTED",
+    "called": false,
+    "maximum_work": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120
+    },
+    "stats": {
+      "model_requests": 1,
+      "baseline_preparation_attempts": 1,
+      "baseline_preparation_calls": 0,
+      "baseline_preparations_returned": 0,
+      "baseline_fit_attempts": 1,
+      "baseline_fit_calls": 0,
+      "baseline_fits_accepted": 0,
+      "baseline_predictions_requested": 1,
+      "baseline_prediction_calls": 0,
+      "baseline_predictions_returned_unique": 0,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 0,
+      "baseline_ROW_coupling_requests": 0,
+      "preparation_counters": {},
+      "prediction_counters": {},
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 1
+    }
+  },
+  {
+    "event": "after_prepare",
+    "operation": "prepare",
+    "fitting": [
+      "D1",
+      "E1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "54b490e1427e06847c76ce91a476b3fa09323cf7caa93dd8462f0cb4b4df84c9",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "RETURNED",
+    "called": true,
+    "maximum_work": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120
+    },
+    "counters": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120,
+      "image_bank_preparations": 6
+    },
+    "stats": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120,
+      "image_bank_preparations": 6,
+      "model_requests": 1,
+      "baseline_preparation_attempts": 1,
+      "baseline_preparation_calls": 1,
+      "baseline_preparations_returned": 1,
+      "baseline_fit_attempts": 1,
+      "baseline_fit_calls": 0,
+      "baseline_fits_accepted": 0,
+      "baseline_predictions_requested": 1,
+      "baseline_prediction_calls": 0,
+      "baseline_predictions_returned_unique": 0,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 0,
+      "baseline_ROW_coupling_requests": 0,
+      "preparation_counters": {
+        "PCA_fits": 1,
+        "reference_preparation_attempts": 6,
+        "lloyd_updates": 120,
+        "image_bank_preparations": 6
+      },
+      "prediction_counters": {},
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 2
+    }
+  },
+  {
+    "event": "before_fit",
+    "operation": "fit",
+    "fitting": [
+      "D1",
+      "E1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "54b490e1427e06847c76ce91a476b3fa09323cf7caa93dd8462f0cb4b4df84c9",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "STARTED",
+    "called": false,
+    "maximum_work": {
+      "supervised_fits": 1,
+      "coupling_requests": 5
+    },
+    "stats": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120,
+      "image_bank_preparations": 6,
+      "model_requests": 1,
+      "baseline_preparation_attempts": 1,
+      "baseline_preparation_calls": 1,
+      "baseline_preparations_returned": 1,
+      "baseline_fit_attempts": 1,
+      "baseline_fit_calls": 0,
+      "baseline_fits_accepted": 0,
+      "baseline_predictions_requested": 1,
+      "baseline_prediction_calls": 0,
+      "baseline_predictions_returned_unique": 0,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 0,
+      "baseline_ROW_coupling_requests": 0,
+      "preparation_counters": {
+        "PCA_fits": 1,
+        "reference_preparation_attempts": 6,
+        "lloyd_updates": 120,
+        "image_bank_preparations": 6
+      },
+      "prediction_counters": {},
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 3
+    }
+  },
+  {
+    "event": "after_fit",
+    "operation": "fit",
+    "fitting": [
+      "D1",
+      "E1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "54b490e1427e06847c76ce91a476b3fa09323cf7caa93dd8462f0cb4b4df84c9",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "RETURNED",
+    "called": true,
+    "maximum_work": {
+      "supervised_fits": 1,
+      "coupling_requests": 5
+    },
+    "model_status": "CONVERGED",
+    "counters": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120,
+      "image_bank_preparations": 6,
+      "supervised_fits": 1,
+      "coupling_requests": 5,
+      "row_closed_form_calls": 5,
+      "cholesky_calls": 1,
+      "ridge_linear_solves": 1
+    },
+    "stats": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120,
+      "image_bank_preparations": 6,
+      "supervised_fits": 1,
+      "coupling_requests": 5,
+      "row_closed_form_calls": 5,
+      "cholesky_calls": 1,
+      "ridge_linear_solves": 1,
+      "model_requests": 1,
+      "baseline_preparation_attempts": 1,
+      "baseline_preparation_calls": 1,
+      "baseline_preparations_returned": 1,
+      "baseline_fit_attempts": 1,
+      "baseline_fit_calls": 1,
+      "baseline_fits_accepted": 0,
+      "baseline_predictions_requested": 1,
+      "baseline_prediction_calls": 0,
+      "baseline_predictions_returned_unique": 0,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 5,
+      "baseline_ROW_coupling_requests": 5,
+      "preparation_counters": {
+        "PCA_fits": 1,
+        "reference_preparation_attempts": 6,
+        "lloyd_updates": 120,
+        "image_bank_preparations": 6,
+        "supervised_fits": 1,
+        "coupling_requests": 5,
+        "row_closed_form_calls": 5,
+        "cholesky_calls": 1,
+        "ridge_linear_solves": 1
+      },
+      "prediction_counters": {},
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 4
+    }
+  },
+  {
+    "event": "before_predict",
+    "operation": "predict",
+    "fitting": [
+      "D1",
+      "E1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "54b490e1427e06847c76ce91a476b3fa09323cf7caa93dd8462f0cb4b4df84c9",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": "C1",
+    "status": "STARTED",
+    "called": false,
+    "maximum_work": {
+      "deployment_coupling_requests": 1
+    },
+    "stats": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120,
+      "image_bank_preparations": 6,
+      "supervised_fits": 1,
+      "coupling_requests": 5,
+      "row_closed_form_calls": 5,
+      "cholesky_calls": 1,
+      "ridge_linear_solves": 1,
+      "model_requests": 1,
+      "baseline_preparation_attempts": 1,
+      "baseline_preparation_calls": 1,
+      "baseline_preparations_returned": 1,
+      "baseline_fit_attempts": 1,
+      "baseline_fit_calls": 1,
+      "baseline_fits_accepted": 1,
+      "baseline_predictions_requested": 1,
+      "baseline_prediction_calls": 0,
+      "baseline_predictions_returned_unique": 0,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 5,
+      "baseline_ROW_coupling_requests": 5,
+      "preparation_counters": {
+        "PCA_fits": 1,
+        "reference_preparation_attempts": 6,
+        "lloyd_updates": 120,
+        "image_bank_preparations": 6,
+        "supervised_fits": 1,
+        "coupling_requests": 5,
+        "row_closed_form_calls": 5,
+        "cholesky_calls": 1,
+        "ridge_linear_solves": 1
+      },
+      "prediction_counters": {},
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 5
+    }
+  },
+  {
+    "event": "after_predict",
+    "operation": "predict",
+    "fitting": [
+      "D1",
+      "E1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "54b490e1427e06847c76ce91a476b3fa09323cf7caa93dd8462f0cb4b4df84c9",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": "C1",
+    "status": "RETURNED",
+    "called": true,
+    "maximum_work": {
+      "deployment_coupling_requests": 1
+    },
+    "counters": {
+      "deployment_coupling_requests": 1,
+      "row_closed_form_calls": 1
+    },
+    "prediction_status": "CONVERGED",
+    "stats": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120,
+      "image_bank_preparations": 6,
+      "supervised_fits": 1,
+      "coupling_requests": 5,
+      "row_closed_form_calls": 6,
+      "cholesky_calls": 1,
+      "ridge_linear_solves": 1,
+      "deployment_coupling_requests": 1,
+      "model_requests": 1,
+      "baseline_preparation_attempts": 1,
+      "baseline_preparation_calls": 1,
+      "baseline_preparations_returned": 1,
+      "baseline_fit_attempts": 1,
+      "baseline_fit_calls": 1,
+      "baseline_fits_accepted": 1,
+      "baseline_predictions_requested": 1,
+      "baseline_prediction_calls": 1,
+      "baseline_predictions_returned_unique": 1,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 5,
+      "baseline_ROW_coupling_requests": 6,
+      "preparation_counters": {
+        "PCA_fits": 1,
+        "reference_preparation_attempts": 6,
+        "lloyd_updates": 120,
+        "image_bank_preparations": 6,
+        "supervised_fits": 1,
+        "coupling_requests": 5,
+        "row_closed_form_calls": 5,
+        "cholesky_calls": 1,
+        "ridge_linear_solves": 1
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 1,
+        "row_closed_form_calls": 1
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 6
+    }
+  },
+  {
+    "event": "before_prepare",
+    "operation": "prepare",
+    "fitting": [
+      "C1",
+      "E1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "3e0783a9aa23fe59207e3a516649bf93c28b5541673a672b84c542416f07d807",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "STARTED",
+    "called": false,
+    "maximum_work": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120
+    },
+    "stats": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120,
+      "image_bank_preparations": 6,
+      "supervised_fits": 1,
+      "coupling_requests": 5,
+      "row_closed_form_calls": 6,
+      "cholesky_calls": 1,
+      "ridge_linear_solves": 1,
+      "deployment_coupling_requests": 1,
+      "model_requests": 2,
+      "baseline_preparation_attempts": 2,
+      "baseline_preparation_calls": 1,
+      "baseline_preparations_returned": 1,
+      "baseline_fit_attempts": 2,
+      "baseline_fit_calls": 1,
+      "baseline_fits_accepted": 1,
+      "baseline_predictions_requested": 2,
+      "baseline_prediction_calls": 1,
+      "baseline_predictions_returned_unique": 1,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 5,
+      "baseline_ROW_coupling_requests": 6,
+      "preparation_counters": {
+        "PCA_fits": 1,
+        "reference_preparation_attempts": 6,
+        "lloyd_updates": 120,
+        "image_bank_preparations": 6,
+        "supervised_fits": 1,
+        "coupling_requests": 5,
+        "row_closed_form_calls": 5,
+        "cholesky_calls": 1,
+        "ridge_linear_solves": 1
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 1,
+        "row_closed_form_calls": 1
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 7
+    }
+  },
+  {
+    "event": "after_prepare",
+    "operation": "prepare",
+    "fitting": [
+      "C1",
+      "E1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "3e0783a9aa23fe59207e3a516649bf93c28b5541673a672b84c542416f07d807",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "RETURNED",
+    "called": true,
+    "maximum_work": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120
+    },
+    "counters": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120,
+      "image_bank_preparations": 6
+    },
+    "stats": {
+      "PCA_fits": 2,
+      "reference_preparation_attempts": 12,
+      "lloyd_updates": 240,
+      "image_bank_preparations": 12,
+      "supervised_fits": 1,
+      "coupling_requests": 5,
+      "row_closed_form_calls": 6,
+      "cholesky_calls": 1,
+      "ridge_linear_solves": 1,
+      "deployment_coupling_requests": 1,
+      "model_requests": 2,
+      "baseline_preparation_attempts": 2,
+      "baseline_preparation_calls": 2,
+      "baseline_preparations_returned": 2,
+      "baseline_fit_attempts": 2,
+      "baseline_fit_calls": 1,
+      "baseline_fits_accepted": 1,
+      "baseline_predictions_requested": 2,
+      "baseline_prediction_calls": 1,
+      "baseline_predictions_returned_unique": 1,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 5,
+      "baseline_ROW_coupling_requests": 6,
+      "preparation_counters": {
+        "PCA_fits": 2,
+        "reference_preparation_attempts": 12,
+        "lloyd_updates": 240,
+        "image_bank_preparations": 12,
+        "supervised_fits": 1,
+        "coupling_requests": 5,
+        "row_closed_form_calls": 5,
+        "cholesky_calls": 1,
+        "ridge_linear_solves": 1
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 1,
+        "row_closed_form_calls": 1
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 8
+    }
+  },
+  {
+    "event": "before_fit",
+    "operation": "fit",
+    "fitting": [
+      "C1",
+      "E1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "3e0783a9aa23fe59207e3a516649bf93c28b5541673a672b84c542416f07d807",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "STARTED",
+    "called": false,
+    "maximum_work": {
+      "supervised_fits": 1,
+      "coupling_requests": 5
+    },
+    "stats": {
+      "PCA_fits": 2,
+      "reference_preparation_attempts": 12,
+      "lloyd_updates": 240,
+      "image_bank_preparations": 12,
+      "supervised_fits": 1,
+      "coupling_requests": 5,
+      "row_closed_form_calls": 6,
+      "cholesky_calls": 1,
+      "ridge_linear_solves": 1,
+      "deployment_coupling_requests": 1,
+      "model_requests": 2,
+      "baseline_preparation_attempts": 2,
+      "baseline_preparation_calls": 2,
+      "baseline_preparations_returned": 2,
+      "baseline_fit_attempts": 2,
+      "baseline_fit_calls": 1,
+      "baseline_fits_accepted": 1,
+      "baseline_predictions_requested": 2,
+      "baseline_prediction_calls": 1,
+      "baseline_predictions_returned_unique": 1,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 5,
+      "baseline_ROW_coupling_requests": 6,
+      "preparation_counters": {
+        "PCA_fits": 2,
+        "reference_preparation_attempts": 12,
+        "lloyd_updates": 240,
+        "image_bank_preparations": 12,
+        "supervised_fits": 1,
+        "coupling_requests": 5,
+        "row_closed_form_calls": 5,
+        "cholesky_calls": 1,
+        "ridge_linear_solves": 1
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 1,
+        "row_closed_form_calls": 1
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 9
+    }
+  },
+  {
+    "event": "after_fit",
+    "operation": "fit",
+    "fitting": [
+      "C1",
+      "E1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "3e0783a9aa23fe59207e3a516649bf93c28b5541673a672b84c542416f07d807",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "RETURNED",
+    "called": true,
+    "maximum_work": {
+      "supervised_fits": 1,
+      "coupling_requests": 5
+    },
+    "model_status": "CONVERGED",
+    "counters": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120,
+      "image_bank_preparations": 6,
+      "supervised_fits": 1,
+      "coupling_requests": 5,
+      "row_closed_form_calls": 5,
+      "cholesky_calls": 1,
+      "ridge_linear_solves": 1
+    },
+    "stats": {
+      "PCA_fits": 2,
+      "reference_preparation_attempts": 12,
+      "lloyd_updates": 240,
+      "image_bank_preparations": 12,
+      "supervised_fits": 2,
+      "coupling_requests": 10,
+      "row_closed_form_calls": 11,
+      "cholesky_calls": 2,
+      "ridge_linear_solves": 2,
+      "deployment_coupling_requests": 1,
+      "model_requests": 2,
+      "baseline_preparation_attempts": 2,
+      "baseline_preparation_calls": 2,
+      "baseline_preparations_returned": 2,
+      "baseline_fit_attempts": 2,
+      "baseline_fit_calls": 2,
+      "baseline_fits_accepted": 1,
+      "baseline_predictions_requested": 2,
+      "baseline_prediction_calls": 1,
+      "baseline_predictions_returned_unique": 1,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 10,
+      "baseline_ROW_coupling_requests": 11,
+      "preparation_counters": {
+        "PCA_fits": 2,
+        "reference_preparation_attempts": 12,
+        "lloyd_updates": 240,
+        "image_bank_preparations": 12,
+        "supervised_fits": 2,
+        "coupling_requests": 10,
+        "row_closed_form_calls": 10,
+        "cholesky_calls": 2,
+        "ridge_linear_solves": 2
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 1,
+        "row_closed_form_calls": 1
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 10
+    }
+  },
+  {
+    "event": "before_predict",
+    "operation": "predict",
+    "fitting": [
+      "C1",
+      "E1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "3e0783a9aa23fe59207e3a516649bf93c28b5541673a672b84c542416f07d807",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": "D1",
+    "status": "STARTED",
+    "called": false,
+    "maximum_work": {
+      "deployment_coupling_requests": 1
+    },
+    "stats": {
+      "PCA_fits": 2,
+      "reference_preparation_attempts": 12,
+      "lloyd_updates": 240,
+      "image_bank_preparations": 12,
+      "supervised_fits": 2,
+      "coupling_requests": 10,
+      "row_closed_form_calls": 11,
+      "cholesky_calls": 2,
+      "ridge_linear_solves": 2,
+      "deployment_coupling_requests": 1,
+      "model_requests": 2,
+      "baseline_preparation_attempts": 2,
+      "baseline_preparation_calls": 2,
+      "baseline_preparations_returned": 2,
+      "baseline_fit_attempts": 2,
+      "baseline_fit_calls": 2,
+      "baseline_fits_accepted": 2,
+      "baseline_predictions_requested": 2,
+      "baseline_prediction_calls": 1,
+      "baseline_predictions_returned_unique": 1,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 10,
+      "baseline_ROW_coupling_requests": 11,
+      "preparation_counters": {
+        "PCA_fits": 2,
+        "reference_preparation_attempts": 12,
+        "lloyd_updates": 240,
+        "image_bank_preparations": 12,
+        "supervised_fits": 2,
+        "coupling_requests": 10,
+        "row_closed_form_calls": 10,
+        "cholesky_calls": 2,
+        "ridge_linear_solves": 2
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 1,
+        "row_closed_form_calls": 1
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 11
+    }
+  },
+  {
+    "event": "after_predict",
+    "operation": "predict",
+    "fitting": [
+      "C1",
+      "E1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "3e0783a9aa23fe59207e3a516649bf93c28b5541673a672b84c542416f07d807",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": "D1",
+    "status": "RETURNED",
+    "called": true,
+    "maximum_work": {
+      "deployment_coupling_requests": 1
+    },
+    "counters": {
+      "deployment_coupling_requests": 1,
+      "row_closed_form_calls": 1
+    },
+    "prediction_status": "CONVERGED",
+    "stats": {
+      "PCA_fits": 2,
+      "reference_preparation_attempts": 12,
+      "lloyd_updates": 240,
+      "image_bank_preparations": 12,
+      "supervised_fits": 2,
+      "coupling_requests": 10,
+      "row_closed_form_calls": 12,
+      "cholesky_calls": 2,
+      "ridge_linear_solves": 2,
+      "deployment_coupling_requests": 2,
+      "model_requests": 2,
+      "baseline_preparation_attempts": 2,
+      "baseline_preparation_calls": 2,
+      "baseline_preparations_returned": 2,
+      "baseline_fit_attempts": 2,
+      "baseline_fit_calls": 2,
+      "baseline_fits_accepted": 2,
+      "baseline_predictions_requested": 2,
+      "baseline_prediction_calls": 2,
+      "baseline_predictions_returned_unique": 2,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 10,
+      "baseline_ROW_coupling_requests": 12,
+      "preparation_counters": {
+        "PCA_fits": 2,
+        "reference_preparation_attempts": 12,
+        "lloyd_updates": 240,
+        "image_bank_preparations": 12,
+        "supervised_fits": 2,
+        "coupling_requests": 10,
+        "row_closed_form_calls": 10,
+        "cholesky_calls": 2,
+        "ridge_linear_solves": 2
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 2,
+        "row_closed_form_calls": 2
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 12
+    }
+  },
+  {
+    "event": "before_prepare",
+    "operation": "prepare",
+    "fitting": [
+      "C1",
+      "D1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "02b157a06e91343ddbc02813388e813da0ea63f3134db70cc3055c6ce3ed7adb",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "STARTED",
+    "called": false,
+    "maximum_work": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120
+    },
+    "stats": {
+      "PCA_fits": 2,
+      "reference_preparation_attempts": 12,
+      "lloyd_updates": 240,
+      "image_bank_preparations": 12,
+      "supervised_fits": 2,
+      "coupling_requests": 10,
+      "row_closed_form_calls": 12,
+      "cholesky_calls": 2,
+      "ridge_linear_solves": 2,
+      "deployment_coupling_requests": 2,
+      "model_requests": 3,
+      "baseline_preparation_attempts": 3,
+      "baseline_preparation_calls": 2,
+      "baseline_preparations_returned": 2,
+      "baseline_fit_attempts": 3,
+      "baseline_fit_calls": 2,
+      "baseline_fits_accepted": 2,
+      "baseline_predictions_requested": 3,
+      "baseline_prediction_calls": 2,
+      "baseline_predictions_returned_unique": 2,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 10,
+      "baseline_ROW_coupling_requests": 12,
+      "preparation_counters": {
+        "PCA_fits": 2,
+        "reference_preparation_attempts": 12,
+        "lloyd_updates": 240,
+        "image_bank_preparations": 12,
+        "supervised_fits": 2,
+        "coupling_requests": 10,
+        "row_closed_form_calls": 10,
+        "cholesky_calls": 2,
+        "ridge_linear_solves": 2
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 2,
+        "row_closed_form_calls": 2
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 13
+    }
+  },
+  {
+    "event": "after_prepare",
+    "operation": "prepare",
+    "fitting": [
+      "C1",
+      "D1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "02b157a06e91343ddbc02813388e813da0ea63f3134db70cc3055c6ce3ed7adb",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "RETURNED",
+    "called": true,
+    "maximum_work": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120
+    },
+    "counters": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120,
+      "image_bank_preparations": 6
+    },
+    "stats": {
+      "PCA_fits": 3,
+      "reference_preparation_attempts": 18,
+      "lloyd_updates": 360,
+      "image_bank_preparations": 18,
+      "supervised_fits": 2,
+      "coupling_requests": 10,
+      "row_closed_form_calls": 12,
+      "cholesky_calls": 2,
+      "ridge_linear_solves": 2,
+      "deployment_coupling_requests": 2,
+      "model_requests": 3,
+      "baseline_preparation_attempts": 3,
+      "baseline_preparation_calls": 3,
+      "baseline_preparations_returned": 3,
+      "baseline_fit_attempts": 3,
+      "baseline_fit_calls": 2,
+      "baseline_fits_accepted": 2,
+      "baseline_predictions_requested": 3,
+      "baseline_prediction_calls": 2,
+      "baseline_predictions_returned_unique": 2,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 10,
+      "baseline_ROW_coupling_requests": 12,
+      "preparation_counters": {
+        "PCA_fits": 3,
+        "reference_preparation_attempts": 18,
+        "lloyd_updates": 360,
+        "image_bank_preparations": 18,
+        "supervised_fits": 2,
+        "coupling_requests": 10,
+        "row_closed_form_calls": 10,
+        "cholesky_calls": 2,
+        "ridge_linear_solves": 2
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 2,
+        "row_closed_form_calls": 2
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 14
+    }
+  },
+  {
+    "event": "before_fit",
+    "operation": "fit",
+    "fitting": [
+      "C1",
+      "D1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "02b157a06e91343ddbc02813388e813da0ea63f3134db70cc3055c6ce3ed7adb",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "STARTED",
+    "called": false,
+    "maximum_work": {
+      "supervised_fits": 1,
+      "coupling_requests": 5
+    },
+    "stats": {
+      "PCA_fits": 3,
+      "reference_preparation_attempts": 18,
+      "lloyd_updates": 360,
+      "image_bank_preparations": 18,
+      "supervised_fits": 2,
+      "coupling_requests": 10,
+      "row_closed_form_calls": 12,
+      "cholesky_calls": 2,
+      "ridge_linear_solves": 2,
+      "deployment_coupling_requests": 2,
+      "model_requests": 3,
+      "baseline_preparation_attempts": 3,
+      "baseline_preparation_calls": 3,
+      "baseline_preparations_returned": 3,
+      "baseline_fit_attempts": 3,
+      "baseline_fit_calls": 2,
+      "baseline_fits_accepted": 2,
+      "baseline_predictions_requested": 3,
+      "baseline_prediction_calls": 2,
+      "baseline_predictions_returned_unique": 2,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 10,
+      "baseline_ROW_coupling_requests": 12,
+      "preparation_counters": {
+        "PCA_fits": 3,
+        "reference_preparation_attempts": 18,
+        "lloyd_updates": 360,
+        "image_bank_preparations": 18,
+        "supervised_fits": 2,
+        "coupling_requests": 10,
+        "row_closed_form_calls": 10,
+        "cholesky_calls": 2,
+        "ridge_linear_solves": 2
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 2,
+        "row_closed_form_calls": 2
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 15
+    }
+  },
+  {
+    "event": "after_fit",
+    "operation": "fit",
+    "fitting": [
+      "C1",
+      "D1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "02b157a06e91343ddbc02813388e813da0ea63f3134db70cc3055c6ce3ed7adb",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "RETURNED",
+    "called": true,
+    "maximum_work": {
+      "supervised_fits": 1,
+      "coupling_requests": 5
+    },
+    "model_status": "CONVERGED",
+    "counters": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120,
+      "image_bank_preparations": 6,
+      "supervised_fits": 1,
+      "coupling_requests": 5,
+      "row_closed_form_calls": 5,
+      "cholesky_calls": 1,
+      "ridge_linear_solves": 1
+    },
+    "stats": {
+      "PCA_fits": 3,
+      "reference_preparation_attempts": 18,
+      "lloyd_updates": 360,
+      "image_bank_preparations": 18,
+      "supervised_fits": 3,
+      "coupling_requests": 15,
+      "row_closed_form_calls": 17,
+      "cholesky_calls": 3,
+      "ridge_linear_solves": 3,
+      "deployment_coupling_requests": 2,
+      "model_requests": 3,
+      "baseline_preparation_attempts": 3,
+      "baseline_preparation_calls": 3,
+      "baseline_preparations_returned": 3,
+      "baseline_fit_attempts": 3,
+      "baseline_fit_calls": 3,
+      "baseline_fits_accepted": 2,
+      "baseline_predictions_requested": 3,
+      "baseline_prediction_calls": 2,
+      "baseline_predictions_returned_unique": 2,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 15,
+      "baseline_ROW_coupling_requests": 17,
+      "preparation_counters": {
+        "PCA_fits": 3,
+        "reference_preparation_attempts": 18,
+        "lloyd_updates": 360,
+        "image_bank_preparations": 18,
+        "supervised_fits": 3,
+        "coupling_requests": 15,
+        "row_closed_form_calls": 15,
+        "cholesky_calls": 3,
+        "ridge_linear_solves": 3
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 2,
+        "row_closed_form_calls": 2
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 16
+    }
+  },
+  {
+    "event": "before_predict",
+    "operation": "predict",
+    "fitting": [
+      "C1",
+      "D1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "02b157a06e91343ddbc02813388e813da0ea63f3134db70cc3055c6ce3ed7adb",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": "E1",
+    "status": "STARTED",
+    "called": false,
+    "maximum_work": {
+      "deployment_coupling_requests": 1
+    },
+    "stats": {
+      "PCA_fits": 3,
+      "reference_preparation_attempts": 18,
+      "lloyd_updates": 360,
+      "image_bank_preparations": 18,
+      "supervised_fits": 3,
+      "coupling_requests": 15,
+      "row_closed_form_calls": 17,
+      "cholesky_calls": 3,
+      "ridge_linear_solves": 3,
+      "deployment_coupling_requests": 2,
+      "model_requests": 3,
+      "baseline_preparation_attempts": 3,
+      "baseline_preparation_calls": 3,
+      "baseline_preparations_returned": 3,
+      "baseline_fit_attempts": 3,
+      "baseline_fit_calls": 3,
+      "baseline_fits_accepted": 3,
+      "baseline_predictions_requested": 3,
+      "baseline_prediction_calls": 2,
+      "baseline_predictions_returned_unique": 2,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 15,
+      "baseline_ROW_coupling_requests": 17,
+      "preparation_counters": {
+        "PCA_fits": 3,
+        "reference_preparation_attempts": 18,
+        "lloyd_updates": 360,
+        "image_bank_preparations": 18,
+        "supervised_fits": 3,
+        "coupling_requests": 15,
+        "row_closed_form_calls": 15,
+        "cholesky_calls": 3,
+        "ridge_linear_solves": 3
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 2,
+        "row_closed_form_calls": 2
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 17
+    }
+  },
+  {
+    "event": "after_predict",
+    "operation": "predict",
+    "fitting": [
+      "C1",
+      "D1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "02b157a06e91343ddbc02813388e813da0ea63f3134db70cc3055c6ce3ed7adb",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": "E1",
+    "status": "RETURNED",
+    "called": true,
+    "maximum_work": {
+      "deployment_coupling_requests": 1
+    },
+    "counters": {
+      "deployment_coupling_requests": 1,
+      "row_closed_form_calls": 1
+    },
+    "prediction_status": "CONVERGED",
+    "stats": {
+      "PCA_fits": 3,
+      "reference_preparation_attempts": 18,
+      "lloyd_updates": 360,
+      "image_bank_preparations": 18,
+      "supervised_fits": 3,
+      "coupling_requests": 15,
+      "row_closed_form_calls": 18,
+      "cholesky_calls": 3,
+      "ridge_linear_solves": 3,
+      "deployment_coupling_requests": 3,
+      "model_requests": 3,
+      "baseline_preparation_attempts": 3,
+      "baseline_preparation_calls": 3,
+      "baseline_preparations_returned": 3,
+      "baseline_fit_attempts": 3,
+      "baseline_fit_calls": 3,
+      "baseline_fits_accepted": 3,
+      "baseline_predictions_requested": 3,
+      "baseline_prediction_calls": 3,
+      "baseline_predictions_returned_unique": 3,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 15,
+      "baseline_ROW_coupling_requests": 18,
+      "preparation_counters": {
+        "PCA_fits": 3,
+        "reference_preparation_attempts": 18,
+        "lloyd_updates": 360,
+        "image_bank_preparations": 18,
+        "supervised_fits": 3,
+        "coupling_requests": 15,
+        "row_closed_form_calls": 15,
+        "cholesky_calls": 3,
+        "ridge_linear_solves": 3
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 3,
+        "row_closed_form_calls": 3
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 18
+    }
+  },
+  {
+    "event": "before_prepare",
+    "operation": "prepare",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "b8f29b1cb4e4ff484d55d8640a4f49d967554bd0616651eee03e59b727a82703",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "STARTED",
+    "called": false,
+    "maximum_work": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120
+    },
+    "stats": {
+      "PCA_fits": 3,
+      "reference_preparation_attempts": 18,
+      "lloyd_updates": 360,
+      "image_bank_preparations": 18,
+      "supervised_fits": 3,
+      "coupling_requests": 15,
+      "row_closed_form_calls": 18,
+      "cholesky_calls": 3,
+      "ridge_linear_solves": 3,
+      "deployment_coupling_requests": 3,
+      "model_requests": 4,
+      "baseline_preparation_attempts": 4,
+      "baseline_preparation_calls": 3,
+      "baseline_preparations_returned": 3,
+      "baseline_fit_attempts": 4,
+      "baseline_fit_calls": 3,
+      "baseline_fits_accepted": 3,
+      "baseline_predictions_requested": 4,
+      "baseline_prediction_calls": 3,
+      "baseline_predictions_returned_unique": 3,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 15,
+      "baseline_ROW_coupling_requests": 18,
+      "preparation_counters": {
+        "PCA_fits": 3,
+        "reference_preparation_attempts": 18,
+        "lloyd_updates": 360,
+        "image_bank_preparations": 18,
+        "supervised_fits": 3,
+        "coupling_requests": 15,
+        "row_closed_form_calls": 15,
+        "cholesky_calls": 3,
+        "ridge_linear_solves": 3
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 3,
+        "row_closed_form_calls": 3
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 19
+    }
+  },
+  {
+    "event": "after_prepare",
+    "operation": "prepare",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "b8f29b1cb4e4ff484d55d8640a4f49d967554bd0616651eee03e59b727a82703",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "RETURNED",
+    "called": true,
+    "maximum_work": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120
+    },
+    "counters": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120,
+      "image_bank_preparations": 6
+    },
+    "stats": {
+      "PCA_fits": 4,
+      "reference_preparation_attempts": 24,
+      "lloyd_updates": 480,
+      "image_bank_preparations": 24,
+      "supervised_fits": 3,
+      "coupling_requests": 15,
+      "row_closed_form_calls": 18,
+      "cholesky_calls": 3,
+      "ridge_linear_solves": 3,
+      "deployment_coupling_requests": 3,
+      "model_requests": 4,
+      "baseline_preparation_attempts": 4,
+      "baseline_preparation_calls": 4,
+      "baseline_preparations_returned": 4,
+      "baseline_fit_attempts": 4,
+      "baseline_fit_calls": 3,
+      "baseline_fits_accepted": 3,
+      "baseline_predictions_requested": 4,
+      "baseline_prediction_calls": 3,
+      "baseline_predictions_returned_unique": 3,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 15,
+      "baseline_ROW_coupling_requests": 18,
+      "preparation_counters": {
+        "PCA_fits": 4,
+        "reference_preparation_attempts": 24,
+        "lloyd_updates": 480,
+        "image_bank_preparations": 24,
+        "supervised_fits": 3,
+        "coupling_requests": 15,
+        "row_closed_form_calls": 15,
+        "cholesky_calls": 3,
+        "ridge_linear_solves": 3
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 3,
+        "row_closed_form_calls": 3
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 20
+    }
+  },
+  {
+    "event": "before_fit",
+    "operation": "fit",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "b8f29b1cb4e4ff484d55d8640a4f49d967554bd0616651eee03e59b727a82703",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "STARTED",
+    "called": false,
+    "maximum_work": {
+      "supervised_fits": 1,
+      "coupling_requests": 5
+    },
+    "stats": {
+      "PCA_fits": 4,
+      "reference_preparation_attempts": 24,
+      "lloyd_updates": 480,
+      "image_bank_preparations": 24,
+      "supervised_fits": 3,
+      "coupling_requests": 15,
+      "row_closed_form_calls": 18,
+      "cholesky_calls": 3,
+      "ridge_linear_solves": 3,
+      "deployment_coupling_requests": 3,
+      "model_requests": 4,
+      "baseline_preparation_attempts": 4,
+      "baseline_preparation_calls": 4,
+      "baseline_preparations_returned": 4,
+      "baseline_fit_attempts": 4,
+      "baseline_fit_calls": 3,
+      "baseline_fits_accepted": 3,
+      "baseline_predictions_requested": 4,
+      "baseline_prediction_calls": 3,
+      "baseline_predictions_returned_unique": 3,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 15,
+      "baseline_ROW_coupling_requests": 18,
+      "preparation_counters": {
+        "PCA_fits": 4,
+        "reference_preparation_attempts": 24,
+        "lloyd_updates": 480,
+        "image_bank_preparations": 24,
+        "supervised_fits": 3,
+        "coupling_requests": 15,
+        "row_closed_form_calls": 15,
+        "cholesky_calls": 3,
+        "ridge_linear_solves": 3
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 3,
+        "row_closed_form_calls": 3
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 21
+    }
+  },
+  {
+    "event": "after_fit",
+    "operation": "fit",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "b8f29b1cb4e4ff484d55d8640a4f49d967554bd0616651eee03e59b727a82703",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "RETURNED",
+    "called": true,
+    "maximum_work": {
+      "supervised_fits": 1,
+      "coupling_requests": 5
+    },
+    "model_status": "CONVERGED",
+    "counters": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120,
+      "image_bank_preparations": 6,
+      "supervised_fits": 1,
+      "coupling_requests": 5,
+      "row_closed_form_calls": 5,
+      "cholesky_calls": 1,
+      "ridge_linear_solves": 1
+    },
+    "stats": {
+      "PCA_fits": 4,
+      "reference_preparation_attempts": 24,
+      "lloyd_updates": 480,
+      "image_bank_preparations": 24,
+      "supervised_fits": 4,
+      "coupling_requests": 20,
+      "row_closed_form_calls": 23,
+      "cholesky_calls": 4,
+      "ridge_linear_solves": 4,
+      "deployment_coupling_requests": 3,
+      "model_requests": 4,
+      "baseline_preparation_attempts": 4,
+      "baseline_preparation_calls": 4,
+      "baseline_preparations_returned": 4,
+      "baseline_fit_attempts": 4,
+      "baseline_fit_calls": 4,
+      "baseline_fits_accepted": 3,
+      "baseline_predictions_requested": 4,
+      "baseline_prediction_calls": 3,
+      "baseline_predictions_returned_unique": 3,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 20,
+      "baseline_ROW_coupling_requests": 23,
+      "preparation_counters": {
+        "PCA_fits": 4,
+        "reference_preparation_attempts": 24,
+        "lloyd_updates": 480,
+        "image_bank_preparations": 24,
+        "supervised_fits": 4,
+        "coupling_requests": 20,
+        "row_closed_form_calls": 20,
+        "cholesky_calls": 4,
+        "ridge_linear_solves": 4
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 3,
+        "row_closed_form_calls": 3
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 22
+    }
+  },
+  {
+    "event": "before_predict",
+    "operation": "predict",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "b8f29b1cb4e4ff484d55d8640a4f49d967554bd0616651eee03e59b727a82703",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": "F1",
+    "status": "STARTED",
+    "called": false,
+    "maximum_work": {
+      "deployment_coupling_requests": 1
+    },
+    "stats": {
+      "PCA_fits": 4,
+      "reference_preparation_attempts": 24,
+      "lloyd_updates": 480,
+      "image_bank_preparations": 24,
+      "supervised_fits": 4,
+      "coupling_requests": 20,
+      "row_closed_form_calls": 23,
+      "cholesky_calls": 4,
+      "ridge_linear_solves": 4,
+      "deployment_coupling_requests": 3,
+      "model_requests": 4,
+      "baseline_preparation_attempts": 4,
+      "baseline_preparation_calls": 4,
+      "baseline_preparations_returned": 4,
+      "baseline_fit_attempts": 4,
+      "baseline_fit_calls": 4,
+      "baseline_fits_accepted": 4,
+      "baseline_predictions_requested": 4,
+      "baseline_prediction_calls": 3,
+      "baseline_predictions_returned_unique": 3,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 20,
+      "baseline_ROW_coupling_requests": 23,
+      "preparation_counters": {
+        "PCA_fits": 4,
+        "reference_preparation_attempts": 24,
+        "lloyd_updates": 480,
+        "image_bank_preparations": 24,
+        "supervised_fits": 4,
+        "coupling_requests": 20,
+        "row_closed_form_calls": 20,
+        "cholesky_calls": 4,
+        "ridge_linear_solves": 4
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 3,
+        "row_closed_form_calls": 3
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 23
+    }
+  },
+  {
+    "event": "after_predict",
+    "operation": "predict",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "b8f29b1cb4e4ff484d55d8640a4f49d967554bd0616651eee03e59b727a82703",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": "F1",
+    "status": "RETURNED",
+    "called": true,
+    "maximum_work": {
+      "deployment_coupling_requests": 1
+    },
+    "counters": {
+      "deployment_coupling_requests": 1,
+      "row_closed_form_calls": 1
+    },
+    "prediction_status": "CONVERGED",
+    "stats": {
+      "PCA_fits": 4,
+      "reference_preparation_attempts": 24,
+      "lloyd_updates": 480,
+      "image_bank_preparations": 24,
+      "supervised_fits": 4,
+      "coupling_requests": 20,
+      "row_closed_form_calls": 24,
+      "cholesky_calls": 4,
+      "ridge_linear_solves": 4,
+      "deployment_coupling_requests": 4,
+      "model_requests": 4,
+      "baseline_preparation_attempts": 4,
+      "baseline_preparation_calls": 4,
+      "baseline_preparations_returned": 4,
+      "baseline_fit_attempts": 4,
+      "baseline_fit_calls": 4,
+      "baseline_fits_accepted": 4,
+      "baseline_predictions_requested": 4,
+      "baseline_prediction_calls": 4,
+      "baseline_predictions_returned_unique": 4,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 20,
+      "baseline_ROW_coupling_requests": 24,
+      "preparation_counters": {
+        "PCA_fits": 4,
+        "reference_preparation_attempts": 24,
+        "lloyd_updates": 480,
+        "image_bank_preparations": 24,
+        "supervised_fits": 4,
+        "coupling_requests": 20,
+        "row_closed_form_calls": 20,
+        "cholesky_calls": 4,
+        "ridge_linear_solves": 4
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 4,
+        "row_closed_form_calls": 4
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 24
+    }
+  },
+  {
+    "event": "before_prepare",
+    "operation": "prepare",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "H1"
+    ],
+    "fitting_sha256": "630036a02bbedf8902c1565ce4098bb82eec4932ac9bfb3d9a5fda50dc45cd39",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "STARTED",
+    "called": false,
+    "maximum_work": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120
+    },
+    "stats": {
+      "PCA_fits": 4,
+      "reference_preparation_attempts": 24,
+      "lloyd_updates": 480,
+      "image_bank_preparations": 24,
+      "supervised_fits": 4,
+      "coupling_requests": 20,
+      "row_closed_form_calls": 24,
+      "cholesky_calls": 4,
+      "ridge_linear_solves": 4,
+      "deployment_coupling_requests": 4,
+      "model_requests": 5,
+      "baseline_preparation_attempts": 5,
+      "baseline_preparation_calls": 4,
+      "baseline_preparations_returned": 4,
+      "baseline_fit_attempts": 5,
+      "baseline_fit_calls": 4,
+      "baseline_fits_accepted": 4,
+      "baseline_predictions_requested": 5,
+      "baseline_prediction_calls": 4,
+      "baseline_predictions_returned_unique": 4,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 20,
+      "baseline_ROW_coupling_requests": 24,
+      "preparation_counters": {
+        "PCA_fits": 4,
+        "reference_preparation_attempts": 24,
+        "lloyd_updates": 480,
+        "image_bank_preparations": 24,
+        "supervised_fits": 4,
+        "coupling_requests": 20,
+        "row_closed_form_calls": 20,
+        "cholesky_calls": 4,
+        "ridge_linear_solves": 4
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 4,
+        "row_closed_form_calls": 4
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 25
+    }
+  },
+  {
+    "event": "after_prepare",
+    "operation": "prepare",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "H1"
+    ],
+    "fitting_sha256": "630036a02bbedf8902c1565ce4098bb82eec4932ac9bfb3d9a5fda50dc45cd39",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "RETURNED",
+    "called": true,
+    "maximum_work": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120
+    },
+    "counters": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120,
+      "image_bank_preparations": 6
+    },
+    "stats": {
+      "PCA_fits": 5,
+      "reference_preparation_attempts": 30,
+      "lloyd_updates": 600,
+      "image_bank_preparations": 30,
+      "supervised_fits": 4,
+      "coupling_requests": 20,
+      "row_closed_form_calls": 24,
+      "cholesky_calls": 4,
+      "ridge_linear_solves": 4,
+      "deployment_coupling_requests": 4,
+      "model_requests": 5,
+      "baseline_preparation_attempts": 5,
+      "baseline_preparation_calls": 5,
+      "baseline_preparations_returned": 5,
+      "baseline_fit_attempts": 5,
+      "baseline_fit_calls": 4,
+      "baseline_fits_accepted": 4,
+      "baseline_predictions_requested": 5,
+      "baseline_prediction_calls": 4,
+      "baseline_predictions_returned_unique": 4,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 20,
+      "baseline_ROW_coupling_requests": 24,
+      "preparation_counters": {
+        "PCA_fits": 5,
+        "reference_preparation_attempts": 30,
+        "lloyd_updates": 600,
+        "image_bank_preparations": 30,
+        "supervised_fits": 4,
+        "coupling_requests": 20,
+        "row_closed_form_calls": 20,
+        "cholesky_calls": 4,
+        "ridge_linear_solves": 4
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 4,
+        "row_closed_form_calls": 4
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 26
+    }
+  },
+  {
+    "event": "before_fit",
+    "operation": "fit",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "H1"
+    ],
+    "fitting_sha256": "630036a02bbedf8902c1565ce4098bb82eec4932ac9bfb3d9a5fda50dc45cd39",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "STARTED",
+    "called": false,
+    "maximum_work": {
+      "supervised_fits": 1,
+      "coupling_requests": 5
+    },
+    "stats": {
+      "PCA_fits": 5,
+      "reference_preparation_attempts": 30,
+      "lloyd_updates": 600,
+      "image_bank_preparations": 30,
+      "supervised_fits": 4,
+      "coupling_requests": 20,
+      "row_closed_form_calls": 24,
+      "cholesky_calls": 4,
+      "ridge_linear_solves": 4,
+      "deployment_coupling_requests": 4,
+      "model_requests": 5,
+      "baseline_preparation_attempts": 5,
+      "baseline_preparation_calls": 5,
+      "baseline_preparations_returned": 5,
+      "baseline_fit_attempts": 5,
+      "baseline_fit_calls": 4,
+      "baseline_fits_accepted": 4,
+      "baseline_predictions_requested": 5,
+      "baseline_prediction_calls": 4,
+      "baseline_predictions_returned_unique": 4,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 20,
+      "baseline_ROW_coupling_requests": 24,
+      "preparation_counters": {
+        "PCA_fits": 5,
+        "reference_preparation_attempts": 30,
+        "lloyd_updates": 600,
+        "image_bank_preparations": 30,
+        "supervised_fits": 4,
+        "coupling_requests": 20,
+        "row_closed_form_calls": 20,
+        "cholesky_calls": 4,
+        "ridge_linear_solves": 4
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 4,
+        "row_closed_form_calls": 4
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 27
+    }
+  },
+  {
+    "event": "after_fit",
+    "operation": "fit",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "H1"
+    ],
+    "fitting_sha256": "630036a02bbedf8902c1565ce4098bb82eec4932ac9bfb3d9a5fda50dc45cd39",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "RETURNED",
+    "called": true,
+    "maximum_work": {
+      "supervised_fits": 1,
+      "coupling_requests": 5
+    },
+    "model_status": "CONVERGED",
+    "counters": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120,
+      "image_bank_preparations": 6,
+      "supervised_fits": 1,
+      "coupling_requests": 5,
+      "row_closed_form_calls": 5,
+      "cholesky_calls": 1,
+      "ridge_linear_solves": 1
+    },
+    "stats": {
+      "PCA_fits": 5,
+      "reference_preparation_attempts": 30,
+      "lloyd_updates": 600,
+      "image_bank_preparations": 30,
+      "supervised_fits": 5,
+      "coupling_requests": 25,
+      "row_closed_form_calls": 29,
+      "cholesky_calls": 5,
+      "ridge_linear_solves": 5,
+      "deployment_coupling_requests": 4,
+      "model_requests": 5,
+      "baseline_preparation_attempts": 5,
+      "baseline_preparation_calls": 5,
+      "baseline_preparations_returned": 5,
+      "baseline_fit_attempts": 5,
+      "baseline_fit_calls": 5,
+      "baseline_fits_accepted": 4,
+      "baseline_predictions_requested": 5,
+      "baseline_prediction_calls": 4,
+      "baseline_predictions_returned_unique": 4,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 25,
+      "baseline_ROW_coupling_requests": 29,
+      "preparation_counters": {
+        "PCA_fits": 5,
+        "reference_preparation_attempts": 30,
+        "lloyd_updates": 600,
+        "image_bank_preparations": 30,
+        "supervised_fits": 5,
+        "coupling_requests": 25,
+        "row_closed_form_calls": 25,
+        "cholesky_calls": 5,
+        "ridge_linear_solves": 5
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 4,
+        "row_closed_form_calls": 4
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 28
+    }
+  },
+  {
+    "event": "before_predict",
+    "operation": "predict",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "H1"
+    ],
+    "fitting_sha256": "630036a02bbedf8902c1565ce4098bb82eec4932ac9bfb3d9a5fda50dc45cd39",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": "G2",
+    "status": "STARTED",
+    "called": false,
+    "maximum_work": {
+      "deployment_coupling_requests": 1
+    },
+    "stats": {
+      "PCA_fits": 5,
+      "reference_preparation_attempts": 30,
+      "lloyd_updates": 600,
+      "image_bank_preparations": 30,
+      "supervised_fits": 5,
+      "coupling_requests": 25,
+      "row_closed_form_calls": 29,
+      "cholesky_calls": 5,
+      "ridge_linear_solves": 5,
+      "deployment_coupling_requests": 4,
+      "model_requests": 5,
+      "baseline_preparation_attempts": 5,
+      "baseline_preparation_calls": 5,
+      "baseline_preparations_returned": 5,
+      "baseline_fit_attempts": 5,
+      "baseline_fit_calls": 5,
+      "baseline_fits_accepted": 5,
+      "baseline_predictions_requested": 5,
+      "baseline_prediction_calls": 4,
+      "baseline_predictions_returned_unique": 4,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 25,
+      "baseline_ROW_coupling_requests": 29,
+      "preparation_counters": {
+        "PCA_fits": 5,
+        "reference_preparation_attempts": 30,
+        "lloyd_updates": 600,
+        "image_bank_preparations": 30,
+        "supervised_fits": 5,
+        "coupling_requests": 25,
+        "row_closed_form_calls": 25,
+        "cholesky_calls": 5,
+        "ridge_linear_solves": 5
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 4,
+        "row_closed_form_calls": 4
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 29
+    }
+  },
+  {
+    "event": "after_predict",
+    "operation": "predict",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "H1"
+    ],
+    "fitting_sha256": "630036a02bbedf8902c1565ce4098bb82eec4932ac9bfb3d9a5fda50dc45cd39",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": "G2",
+    "status": "RETURNED",
+    "called": true,
+    "maximum_work": {
+      "deployment_coupling_requests": 1
+    },
+    "counters": {
+      "deployment_coupling_requests": 1,
+      "row_closed_form_calls": 1
+    },
+    "prediction_status": "CONVERGED",
+    "stats": {
+      "PCA_fits": 5,
+      "reference_preparation_attempts": 30,
+      "lloyd_updates": 600,
+      "image_bank_preparations": 30,
+      "supervised_fits": 5,
+      "coupling_requests": 25,
+      "row_closed_form_calls": 30,
+      "cholesky_calls": 5,
+      "ridge_linear_solves": 5,
+      "deployment_coupling_requests": 5,
+      "model_requests": 5,
+      "baseline_preparation_attempts": 5,
+      "baseline_preparation_calls": 5,
+      "baseline_preparations_returned": 5,
+      "baseline_fit_attempts": 5,
+      "baseline_fit_calls": 5,
+      "baseline_fits_accepted": 5,
+      "baseline_predictions_requested": 5,
+      "baseline_prediction_calls": 5,
+      "baseline_predictions_returned_unique": 5,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 25,
+      "baseline_ROW_coupling_requests": 30,
+      "preparation_counters": {
+        "PCA_fits": 5,
+        "reference_preparation_attempts": 30,
+        "lloyd_updates": 600,
+        "image_bank_preparations": 30,
+        "supervised_fits": 5,
+        "coupling_requests": 25,
+        "row_closed_form_calls": 25,
+        "cholesky_calls": 5,
+        "ridge_linear_solves": 5
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 5,
+        "row_closed_form_calls": 5
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 30
+    }
+  },
+  {
+    "event": "before_prepare",
+    "operation": "prepare",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "G2"
+    ],
+    "fitting_sha256": "dbb6ad94512cd6a10c5d3f24250dd321e00b22064b308d02dfe28096a087642e",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "STARTED",
+    "called": false,
+    "maximum_work": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120
+    },
+    "stats": {
+      "PCA_fits": 5,
+      "reference_preparation_attempts": 30,
+      "lloyd_updates": 600,
+      "image_bank_preparations": 30,
+      "supervised_fits": 5,
+      "coupling_requests": 25,
+      "row_closed_form_calls": 30,
+      "cholesky_calls": 5,
+      "ridge_linear_solves": 5,
+      "deployment_coupling_requests": 5,
+      "model_requests": 6,
+      "baseline_preparation_attempts": 6,
+      "baseline_preparation_calls": 5,
+      "baseline_preparations_returned": 5,
+      "baseline_fit_attempts": 6,
+      "baseline_fit_calls": 5,
+      "baseline_fits_accepted": 5,
+      "baseline_predictions_requested": 6,
+      "baseline_prediction_calls": 5,
+      "baseline_predictions_returned_unique": 5,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 25,
+      "baseline_ROW_coupling_requests": 30,
+      "preparation_counters": {
+        "PCA_fits": 5,
+        "reference_preparation_attempts": 30,
+        "lloyd_updates": 600,
+        "image_bank_preparations": 30,
+        "supervised_fits": 5,
+        "coupling_requests": 25,
+        "row_closed_form_calls": 25,
+        "cholesky_calls": 5,
+        "ridge_linear_solves": 5
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 5,
+        "row_closed_form_calls": 5
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 31
+    }
+  },
+  {
+    "event": "after_prepare",
+    "operation": "prepare",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "G2"
+    ],
+    "fitting_sha256": "dbb6ad94512cd6a10c5d3f24250dd321e00b22064b308d02dfe28096a087642e",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "RETURNED",
+    "called": true,
+    "maximum_work": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120
+    },
+    "counters": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120,
+      "image_bank_preparations": 6
+    },
+    "stats": {
+      "PCA_fits": 6,
+      "reference_preparation_attempts": 36,
+      "lloyd_updates": 720,
+      "image_bank_preparations": 36,
+      "supervised_fits": 5,
+      "coupling_requests": 25,
+      "row_closed_form_calls": 30,
+      "cholesky_calls": 5,
+      "ridge_linear_solves": 5,
+      "deployment_coupling_requests": 5,
+      "model_requests": 6,
+      "baseline_preparation_attempts": 6,
+      "baseline_preparation_calls": 6,
+      "baseline_preparations_returned": 6,
+      "baseline_fit_attempts": 6,
+      "baseline_fit_calls": 5,
+      "baseline_fits_accepted": 5,
+      "baseline_predictions_requested": 6,
+      "baseline_prediction_calls": 5,
+      "baseline_predictions_returned_unique": 5,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 25,
+      "baseline_ROW_coupling_requests": 30,
+      "preparation_counters": {
+        "PCA_fits": 6,
+        "reference_preparation_attempts": 36,
+        "lloyd_updates": 720,
+        "image_bank_preparations": 36,
+        "supervised_fits": 5,
+        "coupling_requests": 25,
+        "row_closed_form_calls": 25,
+        "cholesky_calls": 5,
+        "ridge_linear_solves": 5
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 5,
+        "row_closed_form_calls": 5
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 32
+    }
+  },
+  {
+    "event": "before_fit",
+    "operation": "fit",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "G2"
+    ],
+    "fitting_sha256": "dbb6ad94512cd6a10c5d3f24250dd321e00b22064b308d02dfe28096a087642e",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "STARTED",
+    "called": false,
+    "maximum_work": {
+      "supervised_fits": 1,
+      "coupling_requests": 5
+    },
+    "stats": {
+      "PCA_fits": 6,
+      "reference_preparation_attempts": 36,
+      "lloyd_updates": 720,
+      "image_bank_preparations": 36,
+      "supervised_fits": 5,
+      "coupling_requests": 25,
+      "row_closed_form_calls": 30,
+      "cholesky_calls": 5,
+      "ridge_linear_solves": 5,
+      "deployment_coupling_requests": 5,
+      "model_requests": 6,
+      "baseline_preparation_attempts": 6,
+      "baseline_preparation_calls": 6,
+      "baseline_preparations_returned": 6,
+      "baseline_fit_attempts": 6,
+      "baseline_fit_calls": 5,
+      "baseline_fits_accepted": 5,
+      "baseline_predictions_requested": 6,
+      "baseline_prediction_calls": 5,
+      "baseline_predictions_returned_unique": 5,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 25,
+      "baseline_ROW_coupling_requests": 30,
+      "preparation_counters": {
+        "PCA_fits": 6,
+        "reference_preparation_attempts": 36,
+        "lloyd_updates": 720,
+        "image_bank_preparations": 36,
+        "supervised_fits": 5,
+        "coupling_requests": 25,
+        "row_closed_form_calls": 25,
+        "cholesky_calls": 5,
+        "ridge_linear_solves": 5
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 5,
+        "row_closed_form_calls": 5
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 33
+    }
+  },
+  {
+    "event": "after_fit",
+    "operation": "fit",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "G2"
+    ],
+    "fitting_sha256": "dbb6ad94512cd6a10c5d3f24250dd321e00b22064b308d02dfe28096a087642e",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "RETURNED",
+    "called": true,
+    "maximum_work": {
+      "supervised_fits": 1,
+      "coupling_requests": 5
+    },
+    "model_status": "CONVERGED",
+    "counters": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 6,
+      "lloyd_updates": 120,
+      "image_bank_preparations": 6,
+      "supervised_fits": 1,
+      "coupling_requests": 5,
+      "row_closed_form_calls": 5,
+      "cholesky_calls": 1,
+      "ridge_linear_solves": 1
+    },
+    "stats": {
+      "PCA_fits": 6,
+      "reference_preparation_attempts": 36,
+      "lloyd_updates": 720,
+      "image_bank_preparations": 36,
+      "supervised_fits": 6,
+      "coupling_requests": 30,
+      "row_closed_form_calls": 35,
+      "cholesky_calls": 6,
+      "ridge_linear_solves": 6,
+      "deployment_coupling_requests": 5,
+      "model_requests": 6,
+      "baseline_preparation_attempts": 6,
+      "baseline_preparation_calls": 6,
+      "baseline_preparations_returned": 6,
+      "baseline_fit_attempts": 6,
+      "baseline_fit_calls": 6,
+      "baseline_fits_accepted": 5,
+      "baseline_predictions_requested": 6,
+      "baseline_prediction_calls": 5,
+      "baseline_predictions_returned_unique": 5,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 30,
+      "baseline_ROW_coupling_requests": 35,
+      "preparation_counters": {
+        "PCA_fits": 6,
+        "reference_preparation_attempts": 36,
+        "lloyd_updates": 720,
+        "image_bank_preparations": 36,
+        "supervised_fits": 6,
+        "coupling_requests": 30,
+        "row_closed_form_calls": 30,
+        "cholesky_calls": 6,
+        "ridge_linear_solves": 6
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 5,
+        "row_closed_form_calls": 5
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 34
+    }
+  },
+  {
+    "event": "before_predict",
+    "operation": "predict",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "G2"
+    ],
+    "fitting_sha256": "dbb6ad94512cd6a10c5d3f24250dd321e00b22064b308d02dfe28096a087642e",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": "H1",
+    "status": "STARTED",
+    "called": false,
+    "maximum_work": {
+      "deployment_coupling_requests": 1
+    },
+    "stats": {
+      "PCA_fits": 6,
+      "reference_preparation_attempts": 36,
+      "lloyd_updates": 720,
+      "image_bank_preparations": 36,
+      "supervised_fits": 6,
+      "coupling_requests": 30,
+      "row_closed_form_calls": 35,
+      "cholesky_calls": 6,
+      "ridge_linear_solves": 6,
+      "deployment_coupling_requests": 5,
+      "model_requests": 6,
+      "baseline_preparation_attempts": 6,
+      "baseline_preparation_calls": 6,
+      "baseline_preparations_returned": 6,
+      "baseline_fit_attempts": 6,
+      "baseline_fit_calls": 6,
+      "baseline_fits_accepted": 6,
+      "baseline_predictions_requested": 6,
+      "baseline_prediction_calls": 5,
+      "baseline_predictions_returned_unique": 5,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 30,
+      "baseline_ROW_coupling_requests": 35,
+      "preparation_counters": {
+        "PCA_fits": 6,
+        "reference_preparation_attempts": 36,
+        "lloyd_updates": 720,
+        "image_bank_preparations": 36,
+        "supervised_fits": 6,
+        "coupling_requests": 30,
+        "row_closed_form_calls": 30,
+        "cholesky_calls": 6,
+        "ridge_linear_solves": 6
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 5,
+        "row_closed_form_calls": 5
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 35
+    }
+  },
+  {
+    "event": "after_predict",
+    "operation": "predict",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "G2"
+    ],
+    "fitting_sha256": "dbb6ad94512cd6a10c5d3f24250dd321e00b22064b308d02dfe28096a087642e",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": "H1",
+    "status": "RETURNED",
+    "called": true,
+    "maximum_work": {
+      "deployment_coupling_requests": 1
+    },
+    "counters": {
+      "deployment_coupling_requests": 1,
+      "row_closed_form_calls": 1
+    },
+    "prediction_status": "CONVERGED",
+    "stats": {
+      "PCA_fits": 6,
+      "reference_preparation_attempts": 36,
+      "lloyd_updates": 720,
+      "image_bank_preparations": 36,
+      "supervised_fits": 6,
+      "coupling_requests": 30,
+      "row_closed_form_calls": 36,
+      "cholesky_calls": 6,
+      "ridge_linear_solves": 6,
+      "deployment_coupling_requests": 6,
+      "model_requests": 6,
+      "baseline_preparation_attempts": 6,
+      "baseline_preparation_calls": 6,
+      "baseline_preparations_returned": 6,
+      "baseline_fit_attempts": 6,
+      "baseline_fit_calls": 6,
+      "baseline_fits_accepted": 6,
+      "baseline_predictions_requested": 6,
+      "baseline_prediction_calls": 6,
+      "baseline_predictions_returned_unique": 6,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 30,
+      "baseline_ROW_coupling_requests": 36,
+      "preparation_counters": {
+        "PCA_fits": 6,
+        "reference_preparation_attempts": 36,
+        "lloyd_updates": 720,
+        "image_bank_preparations": 36,
+        "supervised_fits": 6,
+        "coupling_requests": 30,
+        "row_closed_form_calls": 30,
+        "cholesky_calls": 6,
+        "ridge_linear_solves": 6
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 6,
+        "row_closed_form_calls": 6
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 36
+    }
+  },
+  {
+    "event": "before_prepare",
+    "operation": "prepare",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "f89720526bc5a93068a493cd08383df194eac34f19a1a1d7e30d1d1ba0fa97ad",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "STARTED",
+    "called": false,
+    "maximum_work": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 7,
+      "lloyd_updates": 140
+    },
+    "stats": {
+      "PCA_fits": 6,
+      "reference_preparation_attempts": 36,
+      "lloyd_updates": 720,
+      "image_bank_preparations": 36,
+      "supervised_fits": 6,
+      "coupling_requests": 30,
+      "row_closed_form_calls": 36,
+      "cholesky_calls": 6,
+      "ridge_linear_solves": 6,
+      "deployment_coupling_requests": 6,
+      "model_requests": 7,
+      "baseline_preparation_attempts": 7,
+      "baseline_preparation_calls": 6,
+      "baseline_preparations_returned": 6,
+      "baseline_fit_attempts": 7,
+      "baseline_fit_calls": 6,
+      "baseline_fits_accepted": 6,
+      "baseline_predictions_requested": 7,
+      "baseline_prediction_calls": 6,
+      "baseline_predictions_returned_unique": 6,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 30,
+      "baseline_ROW_coupling_requests": 36,
+      "preparation_counters": {
+        "PCA_fits": 6,
+        "reference_preparation_attempts": 36,
+        "lloyd_updates": 720,
+        "image_bank_preparations": 36,
+        "supervised_fits": 6,
+        "coupling_requests": 30,
+        "row_closed_form_calls": 30,
+        "cholesky_calls": 6,
+        "ridge_linear_solves": 6
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 6,
+        "row_closed_form_calls": 6
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 37
+    }
+  },
+  {
+    "event": "after_prepare",
+    "operation": "prepare",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "f89720526bc5a93068a493cd08383df194eac34f19a1a1d7e30d1d1ba0fa97ad",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "RETURNED",
+    "called": true,
+    "maximum_work": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 7,
+      "lloyd_updates": 140
+    },
+    "counters": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 7,
+      "lloyd_updates": 140,
+      "image_bank_preparations": 7
+    },
+    "stats": {
+      "PCA_fits": 7,
+      "reference_preparation_attempts": 43,
+      "lloyd_updates": 860,
+      "image_bank_preparations": 43,
+      "supervised_fits": 6,
+      "coupling_requests": 30,
+      "row_closed_form_calls": 36,
+      "cholesky_calls": 6,
+      "ridge_linear_solves": 6,
+      "deployment_coupling_requests": 6,
+      "model_requests": 7,
+      "baseline_preparation_attempts": 7,
+      "baseline_preparation_calls": 7,
+      "baseline_preparations_returned": 7,
+      "baseline_fit_attempts": 7,
+      "baseline_fit_calls": 6,
+      "baseline_fits_accepted": 6,
+      "baseline_predictions_requested": 7,
+      "baseline_prediction_calls": 6,
+      "baseline_predictions_returned_unique": 6,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 30,
+      "baseline_ROW_coupling_requests": 36,
+      "preparation_counters": {
+        "PCA_fits": 7,
+        "reference_preparation_attempts": 43,
+        "lloyd_updates": 860,
+        "image_bank_preparations": 43,
+        "supervised_fits": 6,
+        "coupling_requests": 30,
+        "row_closed_form_calls": 30,
+        "cholesky_calls": 6,
+        "ridge_linear_solves": 6
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 6,
+        "row_closed_form_calls": 6
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 38
+    }
+  },
+  {
+    "event": "before_fit",
+    "operation": "fit",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "f89720526bc5a93068a493cd08383df194eac34f19a1a1d7e30d1d1ba0fa97ad",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "STARTED",
+    "called": false,
+    "maximum_work": {
+      "supervised_fits": 1,
+      "coupling_requests": 6
+    },
+    "stats": {
+      "PCA_fits": 7,
+      "reference_preparation_attempts": 43,
+      "lloyd_updates": 860,
+      "image_bank_preparations": 43,
+      "supervised_fits": 6,
+      "coupling_requests": 30,
+      "row_closed_form_calls": 36,
+      "cholesky_calls": 6,
+      "ridge_linear_solves": 6,
+      "deployment_coupling_requests": 6,
+      "model_requests": 7,
+      "baseline_preparation_attempts": 7,
+      "baseline_preparation_calls": 7,
+      "baseline_preparations_returned": 7,
+      "baseline_fit_attempts": 7,
+      "baseline_fit_calls": 6,
+      "baseline_fits_accepted": 6,
+      "baseline_predictions_requested": 7,
+      "baseline_prediction_calls": 6,
+      "baseline_predictions_returned_unique": 6,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 30,
+      "baseline_ROW_coupling_requests": 36,
+      "preparation_counters": {
+        "PCA_fits": 7,
+        "reference_preparation_attempts": 43,
+        "lloyd_updates": 860,
+        "image_bank_preparations": 43,
+        "supervised_fits": 6,
+        "coupling_requests": 30,
+        "row_closed_form_calls": 30,
+        "cholesky_calls": 6,
+        "ridge_linear_solves": 6
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 6,
+        "row_closed_form_calls": 6
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 39
+    }
+  },
+  {
+    "event": "after_fit",
+    "operation": "fit",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "f89720526bc5a93068a493cd08383df194eac34f19a1a1d7e30d1d1ba0fa97ad",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": null,
+    "status": "RETURNED",
+    "called": true,
+    "maximum_work": {
+      "supervised_fits": 1,
+      "coupling_requests": 6
+    },
+    "model_status": "CONVERGED",
+    "counters": {
+      "PCA_fits": 1,
+      "reference_preparation_attempts": 7,
+      "lloyd_updates": 140,
+      "image_bank_preparations": 7,
+      "supervised_fits": 1,
+      "coupling_requests": 6,
+      "row_closed_form_calls": 6,
+      "cholesky_calls": 1,
+      "ridge_linear_solves": 1
+    },
+    "stats": {
+      "PCA_fits": 7,
+      "reference_preparation_attempts": 43,
+      "lloyd_updates": 860,
+      "image_bank_preparations": 43,
+      "supervised_fits": 7,
+      "coupling_requests": 36,
+      "row_closed_form_calls": 42,
+      "cholesky_calls": 7,
+      "ridge_linear_solves": 7,
+      "deployment_coupling_requests": 6,
+      "model_requests": 7,
+      "baseline_preparation_attempts": 7,
+      "baseline_preparation_calls": 7,
+      "baseline_preparations_returned": 7,
+      "baseline_fit_attempts": 7,
+      "baseline_fit_calls": 7,
+      "baseline_fits_accepted": 6,
+      "baseline_predictions_requested": 7,
+      "baseline_prediction_calls": 6,
+      "baseline_predictions_returned_unique": 6,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 36,
+      "baseline_ROW_coupling_requests": 42,
+      "preparation_counters": {
+        "PCA_fits": 7,
+        "reference_preparation_attempts": 43,
+        "lloyd_updates": 860,
+        "image_bank_preparations": 43,
+        "supervised_fits": 7,
+        "coupling_requests": 36,
+        "row_closed_form_calls": 36,
+        "cholesky_calls": 7,
+        "ridge_linear_solves": 7
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 6,
+        "row_closed_form_calls": 6
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 40
+    }
+  },
+  {
+    "event": "before_predict",
+    "operation": "predict",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "f89720526bc5a93068a493cd08383df194eac34f19a1a1d7e30d1d1ba0fa97ad",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": "B1",
+    "status": "STARTED",
+    "called": false,
+    "maximum_work": {
+      "deployment_coupling_requests": 1
+    },
+    "stats": {
+      "PCA_fits": 7,
+      "reference_preparation_attempts": 43,
+      "lloyd_updates": 860,
+      "image_bank_preparations": 43,
+      "supervised_fits": 7,
+      "coupling_requests": 36,
+      "row_closed_form_calls": 42,
+      "cholesky_calls": 7,
+      "ridge_linear_solves": 7,
+      "deployment_coupling_requests": 6,
+      "model_requests": 7,
+      "baseline_preparation_attempts": 7,
+      "baseline_preparation_calls": 7,
+      "baseline_preparations_returned": 7,
+      "baseline_fit_attempts": 7,
+      "baseline_fit_calls": 7,
+      "baseline_fits_accepted": 7,
+      "baseline_predictions_requested": 7,
+      "baseline_prediction_calls": 6,
+      "baseline_predictions_returned_unique": 6,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 36,
+      "baseline_ROW_coupling_requests": 42,
+      "preparation_counters": {
+        "PCA_fits": 7,
+        "reference_preparation_attempts": 43,
+        "lloyd_updates": 860,
+        "image_bank_preparations": 43,
+        "supervised_fits": 7,
+        "coupling_requests": 36,
+        "row_closed_form_calls": 36,
+        "cholesky_calls": 7,
+        "ridge_linear_solves": 7
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 6,
+        "row_closed_form_calls": 6
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 41
+    }
+  },
+  {
+    "event": "after_predict",
+    "operation": "predict",
+    "fitting": [
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "fitting_sha256": "f89720526bc5a93068a493cd08383df194eac34f19a1a1d7e30d1d1ba0fa97ad",
+    "source_config_key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "recipient": "B1",
+    "status": "RETURNED",
+    "called": true,
+    "maximum_work": {
+      "deployment_coupling_requests": 1
+    },
+    "counters": {
+      "deployment_coupling_requests": 1,
+      "row_closed_form_calls": 1
+    },
+    "prediction_status": "CONVERGED",
+    "stats": {
+      "PCA_fits": 7,
+      "reference_preparation_attempts": 43,
+      "lloyd_updates": 860,
+      "image_bank_preparations": 43,
+      "supervised_fits": 7,
+      "coupling_requests": 36,
+      "row_closed_form_calls": 43,
+      "cholesky_calls": 7,
+      "ridge_linear_solves": 7,
+      "deployment_coupling_requests": 7,
+      "model_requests": 7,
+      "baseline_preparation_attempts": 7,
+      "baseline_preparation_calls": 7,
+      "baseline_preparations_returned": 7,
+      "baseline_fit_attempts": 7,
+      "baseline_fit_calls": 7,
+      "baseline_fits_accepted": 7,
+      "baseline_predictions_requested": 7,
+      "baseline_prediction_calls": 7,
+      "baseline_predictions_returned_unique": 7,
+      "baseline_prediction_cache_hits": 0,
+      "baseline_training_recipient_packets": 36,
+      "baseline_ROW_coupling_requests": 43,
+      "preparation_counters": {
+        "PCA_fits": 7,
+        "reference_preparation_attempts": 43,
+        "lloyd_updates": 860,
+        "image_bank_preparations": 43,
+        "supervised_fits": 7,
+        "coupling_requests": 36,
+        "row_closed_form_calls": 36,
+        "cholesky_calls": 7,
+        "ridge_linear_solves": 7
+      },
+      "prediction_counters": {
+        "deployment_coupling_requests": 7,
+        "row_closed_form_calls": 7
+      },
+      "failed_model_slots": 0,
+      "failed_prediction_slots": 0,
+      "callback_events": 42
+    }
+  }
+]

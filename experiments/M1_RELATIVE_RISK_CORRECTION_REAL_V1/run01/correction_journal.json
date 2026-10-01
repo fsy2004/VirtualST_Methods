@@ -1,0 +1,218 @@
+{
+  "preparations": [
+    {
+      "fitting": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "status": "ACCEPTED"
+    }
+  ],
+  "fits": [
+    {
+      "key": "36a544dac3bc20b88b3dc1dd",
+      "fitting": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 0.01,
+      "tau": 0.1,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 15,
+          "joint_evaluations": 24,
+          "fresh_certificates": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.08397519691901704,
+          "dual_lower_bound": -0.08397519692112909,
+          "dual_unrounded": -0.08397519691901628,
+          "gap": 2.1120466486834744e-12,
+          "gap_tolerance": 2.397453076876912e-07,
+          "roundoff_allowance": 2.1128161860451473e-12,
+          "native_q": 9.729150384635288e-11,
+          "N0": 1.3134778799578952,
+          "native_feasibility_tolerance": 2.3134778799578955e-09,
+          "native_multiplier": 7.6182209813331185e-06,
+          "linear_residual": 3.4526970749870725e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 5.075035255569311e-10,
+          "complementarity": 7.411881759077373e-16,
+          "patient_weights": [
+            0.11535432174691557,
+            0.46834294224599926,
+            0.3073158336983857,
+            0.10898690230869933
+          ],
+          "report_losses": [
+            -0.16132313521661518,
+            -0.021203899232341134,
+            -0.06333638094404531,
+            -0.16700120897603513
+          ],
+          "coefficient_norm": 0.016405917072529426
+        }
+      }
+    },
+    {
+      "key": "774866ea5e7ef600015f98c0",
+      "fitting": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 0.01,
+      "tau": 1.0,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 11,
+          "joint_evaluations": 18,
+          "fresh_certificates": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.10123781519381624,
+          "dual_lower_bound": -0.10123781519890808,
+          "dual_unrounded": -0.10123781519679728,
+          "gap": 5.091843613413971e-12,
+          "gap_tolerance": 2.4147156951517113e-07,
+          "roundoff_allowance": 2.1108025073387364e-12,
+          "native_q": -3.912675659461552e-07,
+          "N0": 1.3134778799578952,
+          "native_feasibility_tolerance": 2.3134778799578955e-09,
+          "native_multiplier": 7.6186926227569765e-06,
+          "linear_residual": 3.737380493639382e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 3.018244982556127e-10,
+          "complementarity": -2.9809473181980516e-12,
+          "patient_weights": [
+            0.2354216799748283,
+            0.2708316812517648,
+            0.25965791256275444,
+            0.23408872621065235
+          ],
+          "report_losses": [
+            -0.1613231356884083,
+            -0.021203899198807066,
+            -0.06333638094019033,
+            -0.16700120939188118
+          ],
+          "coefficient_norm": 0.016406298907465203
+        }
+      }
+    },
+    {
+      "key": "60e95d1f0d8b4484a1dffa3d",
+      "fitting": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "arm": "RELATIVE_REPORT_DRO",
+      "lambda": 1.0,
+      "tau": 0.1,
+      "status": "FAILED",
+      "error": "NumericalFailure('FRESH_CONVEX_CERTIFICATE_REJECTED')",
+      "diagnostics": {
+        "status": "UNCERTAIN_COMPUTATION_NOT_EFFICACY",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 12,
+          "joint_evaluations": 14,
+          "fresh_certificates": 1
+        },
+        "initial_primal": "zero",
+        "initial_dual": "uniform_pi,mu0",
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully",
+        "optimizer_status": 0,
+        "certificate": {
+          "accepted": false,
+          "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+          "primal": -0.08371010228969608,
+          "dual_lower_bound": -0.08371010223631942,
+          "dual_unrounded": -0.08371010223421148,
+          "gap": -5.3376664199689117e-11,
+          "gap_tolerance": 2.3971879822475915e-07,
+          "roundoff_allowance": 2.1079411686936076e-12,
+          "native_q": 7.324557957724687e-08,
+          "N0": 1.3134778799578952,
+          "native_feasibility_tolerance": 2.3134778799578955e-09,
+          "native_multiplier": 0.0007575143673457912,
+          "linear_residual": 2.995700296726933e-16,
+          "linear_residual_tolerance": 1e-09,
+          "stationarity_norm": 8.255672572020937e-10,
+          "complementarity": 5.5484578874333964e-11,
+          "patient_weights": [
+            0.11535980162742586,
+            0.468337222693642,
+            0.30731186195852256,
+            0.10899111372040951
+          ],
+          "report_losses": [
+            -0.16131699681145056,
+            -0.021203732430465708,
+            -0.06333628530814481,
+            -0.16699595686489138
+          ],
+          "coefficient_norm": 0.016321707308476267
+        },
+        "failure": "FRESH_CONVEX_CERTIFICATE_REJECTED"
+      }
+    }
+  ],
+  "predictions": [
+    {
+      "model": "36a544dac3bc20b88b3dc1dd",
+      "recipient": "B1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    },
+    {
+      "model": "774866ea5e7ef600015f98c0",
+      "recipient": "B1",
+      "alpha": 1.0,
+      "status": "ACCEPTED"
+    }
+  ],
+  "selections": [],
+  "shrink": []
+}

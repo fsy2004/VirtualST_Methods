@@ -1,0 +1,13 @@
+# Independent V2 card metadata entry
+
+Status: PASS_CARD_SOURCE_INPUT_METADATA_PRIVATE_FREEZE_PENDING. Card SHA256 `0ba54e4c168a68a6b33122d3c4a90d25c4fdc4fa83ca71c68f8170bb82e899bc`. 664/664 metadata checks pass. This is an entry review; exact inspected private source/card freeze remains the root dependency. No reviewer scientific invocation is released.
+
+The completed independent SHA256 pass verifies all143 locked files,98726553 opaque bytes, with zero mismatches. All89 historicalSOFTlocks remain exact. V1's122locks are preserved, with its PLAN4.70 identity mapped to the exact archive while currentPLAN4.71 has its own pin. The only changed common operational values are freeze metadata/output route and the three restoration counters; target, all8sections, fixedV6, F/tuner roles, fourrivals, configurations, baseline,773basis, gates and candidate-first futility remain unchanged.
+
+The newlearner85472ec7 and runner98537d68 match finalsource review8fb1adb7 and finalrootadoption. All34caps match review/adoption/budget exactly, including116checks/116applications/232additionalGEMVs. The173 newfit ceiling is separate from actualV1ten and its closed163unused slots. OneV2invocation, zeroV2retries, sharedrepair2/2final. The prior Engine/source/math/correctness evidence is reused under exactpins without import/replay. Finalcorrectness consumption63/64, reviewer24/24; no callback here.
+
+Prior measured fixture/V1resources support accepted conditional engineering ceilings1200wall/300CPU seconds,2GiB/256MiB; actual overrun still vetoes efficacy. No fixture replay or new cost/profile measurement. Existing ROWfloor .23006225293258906 and the twoULP alternative-reduction limit are retained through frozen metadata evidence; no new numerical library import or scalarvector was constructed.
+
+This review uses standard-library bytes/text/JSONmetadata only. Zero scientific module imports, array parses, RNA decompressions/count parses, NPZpayload reads, fitting/mockcallbacks, solves, PCA/refits, deploymentforwards, suites, resource replays or Git actions. Whole card inspection includes its existing fixedgeometryindex metadata, not scientific inputarray interpretation. All prior evidence and source/card bytes stay immutable. V1failure remains uncertainty without outerutility, calibration/confirmation/physicalcost/fullN3 remain unmet. Newprivatecommit/branch/tree and native-versus-disk line-ending checks belong to root; until those pass, science release remains pending.
+
+The operative JSON retains every check, all143hashes, source exposure/readdepth, exact assignment, canonicalroles and finite coverage limits.

@@ -1,0 +1,40 @@
+{
+  "schema": "virtualst.context_recovery.v1",
+  "recorded_utc": "2026-10-01T05:16:46.761718+00:00",
+  "owner": "01a0f525-5355-7d61-a950-b38cc6fddf7f",
+  "full_read": [
+    "USER_RESEARCH_PROMPT.md",
+    "PLAN.md"
+  ],
+  "plan_version": "4.56",
+  "git_head": "630a9bd8bfdff7163a49160f6b14144be0a93e97",
+  "hashes": {
+    "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "PLAN.md": "008c7b5b3dec2a3790cfa9f381b19ac69eb8066df327cffa38db351cc0a2639d",
+    "STATE.md": "ef0923a33d041b04d56425a45de42fd89cfdda1d1039c4c8a9109d8d49de9234",
+    "HANDOFF_N3.md": "897ba5cd87824dc24c4e2d62f28465b1c73c3be48290842de519bf02f56e8139",
+    "DECISIONS.md": "49ed4fd547724e2b67392ac87e02c245f1155c51ef7cd13541d16b7b0da04647",
+    "AGENTS.md": "dec48765891ca6931ddfd1c168ac35ee8734c0383913f30093b4e4e626f46044",
+    "experiments/M1_SOFT_REFERENCE_REAL_V1/card_v001.json": "ecb148f4c98f9dbdf1cea371c61ce77e6cfd8514a24d57b6008a00e374decc90",
+    "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/summary.json": "c4d6f1b19c41dafb9e4f7233351cea93ff81ba9106ecc3c56c55d46065e82a67",
+    "protocols/M1_SOFT_REFERENCE_REAL_v001.md": "4eb0c9ae8d0b6911283bc4fab9dfed25a3c9145853ee0fe32178da1a421e53fb",
+    "workstreams/method_innovation/reconstruction_20261001/ROOT_SOFT_RESULT_DIAGNOSTICS_v001.md": "06fa476a097b364fa0aa109e761504ec62b3600a5c3f717c79dc4043780e97b3",
+    "workstreams/method_innovation/reconstruction_20261001/ROOT_SOFT_RESULT_DIAGNOSTICS_v001.json": "9888e17394c16ca83728191b98054df652238c929341acca432b8480ac60f0dd"
+  },
+  "dirty_snapshot": [
+    " M DECISIONS.md",
+    " M HANDOFF_N3.md",
+    " M PLAN.md",
+    " M STATE.md",
+    " M coordination/ACTIVE_TASKS.json",
+    " M coordination/HUB_STATUS.json",
+    "?? archive/20261001_method_reconstruction/PLAN4.55_before_real_result.md",
+    "?? coordination/hub/METHOD_RECONSTRUCTION_PRIVATE_SYNC_v001.json",
+    "?? experiments/M1_SOFT_REFERENCE_REAL_V1/run01/",
+    "?? workstreams/method_innovation/reconstruction_20261001/ROOT_SOFT_RESULT_DIAGNOSTICS_v001.json",
+    "?? workstreams/method_innovation/reconstruction_20261001/ROOT_SOFT_RESULT_DIAGNOSTICS_v001.md",
+    "?? workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_REAL_AUDIT_v001.json",
+    "?? workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_REAL_AUDIT_v001.md"
+  ],
+  "reconciliation": "After compaction, entire mandate and current PLAN4.56 read in separate untruncated calls. Current STATE/HANDOFF top and full D120 plus D034, operative protocol and full actual summary read; card operative metadata and scoped current owners reconciled. Sources/card/result closed once310fits, session62273 EXIT0/CLOSED; historical RUNNING checkpoint underneath current COMPLETE is not live. Root remains sole core/card/Git owner. Independent saved audit completed/frozen pair just reported, pending root full read; AI/CS actual-feedback pairs active with no sibling exposure. Diagnostic saved-only decomposition changes no source/card/truth or gate. Source630a9bd privately synced; result/core/audit feedback pending inspected private sync. No new fit, count parse, solver or job authorized by recovery itself."
+}

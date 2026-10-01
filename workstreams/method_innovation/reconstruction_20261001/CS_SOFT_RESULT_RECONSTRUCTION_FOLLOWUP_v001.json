@@ -1,0 +1,264 @@
+{
+  "schema": "virtualst.cs_soft_result_factual_followup.v1",
+  "recorded_date": "2026-10-01",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "owner_thread": "01a0f52d-26f0-7f52-af1a-cae17eef822b",
+  "related_decision": "CS_TR_GLOBAL_CLOSE_001",
+  "recommendation_changed": false,
+  "new_learners": 0,
+  "new_revision_hypotheses": 0,
+  "chronology": "Root shared these actual evidence files after CS_SOFT_RESULT_RECONSTRUCTION_v001 pair was written/frozen; original stays byte-identical.",
+  "original_frozen_pins": {
+    "CS_SOFT_RESULT_RECONSTRUCTION_v001.md": {
+      "bytes": 9856,
+      "sha256": "d3e416719cdfc8413d75763f260d9330ae654a225faad700b877fe6a37989722",
+      "words": 1258
+    },
+    "CS_SOFT_RESULT_RECONSTRUCTION_v001.json": {
+      "bytes": 253447,
+      "sha256": "6f7367955aab4acaddf8d1fcc24ac96be940403ade71ab276823d66f5969dfb9"
+    }
+  },
+  "shared_input_pins": {
+    "ROOT_SOFT_RESULT_DIAGNOSTICS_v001.md": {
+      "bytes": 1425,
+      "sha256": "06fa476a097b364fa0aa109e761504ec62b3600a5c3f717c79dc4043780e97b3"
+    },
+    "ROOT_SOFT_RESULT_DIAGNOSTICS_v001.json": {
+      "bytes": 5683,
+      "sha256": "9888e17394c16ca83728191b98054df652238c929341acca432b8480ac60f0dd"
+    },
+    "SOFT_REFERENCE_REAL_AUDIT_v001.md": {
+      "bytes": 9393,
+      "sha256": "591dd10928b5255a98b21e36402ff80c1d45d2c2c6f112561527001c6a912574"
+    },
+    "SOFT_REFERENCE_REAL_AUDIT_v001.json": {
+      "bytes": 88316,
+      "sha256": "38521263a3b6d7b25aea1d9f032fcecd48070e4ee3dd54ea585c699e2f10fa43"
+    }
+  },
+  "read_depth": "Four shared factual MD/JSON files read; JSON parsed, no RNA or NPZ decoding, forward reconstruction, fitting, solver or new scientific computation",
+  "root_saved_decomposition": {
+    "schema": "virtualst.saved_field_exploratory_diagnostic.v1",
+    "recorded_utc": "2026-10-01T05:09:39.306155+00:00",
+    "status": "SAVED_ONLY_EXPLORATORY_NO_NEW_FIT",
+    "card_sha256": "ecb148f4c98f9dbdf1cea371c61ce77e6cfd8514a24d57b6008a00e374decc90",
+    "summary_sha256": "c4d6f1b19c41dafb9e4f7233351cea93ff81ba9106ecc3c56c55d46065e82a67",
+    "source_fields": {
+      "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/eec2f4472dc4e67ed998__A1__fields.npz": "65e3f60d799dcc3ea9ee7d66b211612b567671a42d2ba946e64bc7f66e748a1c",
+      "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/ea9c315a9118eb3c9f6f__B1__fields.npz": "a75ebfdc3628fbe4c480f1e755b8c97b9129f991b888175f7178df313354221c",
+      "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/df526713779a1f4947f9__C1__fields.npz": "9c5d2a6e4a12d03875e7d71686b9a122c85428b3674223dca5cd9a0105143dfe",
+      "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/583099f8c8d71dd7cad6__D1__fields.npz": "79d4fea54ea92528bc120b275671cc3e0b1f2f1dce5e8a7e7489903bd7887cfa",
+      "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/ae8b8015da2c80eda4b7__E1__fields.npz": "ccfcd0ac2da2c077dcd6bab2c854b610474abe8623256df5c55e1ed5d97de9e7",
+      "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/d84b7f60281b817b7d43__F1__fields.npz": "15138959731656a99487c73e251a866032563ac66d4e322548202ef5ba87b4ec",
+      "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/e19e7e2b89bd8233a35c__G2__fields.npz": "ebea5fdc33d0a35583a411e597434b49a4f4140b16c453971e9f33b685b858bd",
+      "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/8a97ff0f37bd9aa8f935__H1__fields.npz": "0feee9ac791de29cae331574866d1db9d2f4d3138ace92e9bed109bcfd0c6ef5"
+    },
+    "records": [
+      {
+        "patient": "A1",
+        "selected_index": 2,
+        "config": {
+          "tau": 2,
+          "ridge": 0.01
+        },
+        "raw_field": -0.016501876092172543,
+        "row_field": -0.016556622018257652,
+        "unclipped_field": -1.4744354085018754,
+        "field": -0.03761507324717385,
+        "residual_head_gradient": -1.457933532409703,
+        "clipping_gradient_change": 1.4368203352547015
+      },
+      {
+        "patient": "B1",
+        "selected_index": 2,
+        "config": {
+          "tau": 2,
+          "ridge": 0.01
+        },
+        "raw_field": -0.0003373691448542854,
+        "row_field": -0.00014637895711094862,
+        "unclipped_field": -1.3719371630434334,
+        "field": -1.3307044006110917,
+        "residual_head_gradient": -1.3715997938985791,
+        "clipping_gradient_change": 0.04123276243234164
+      },
+      {
+        "patient": "C1",
+        "selected_index": 0,
+        "config": {
+          "tau": 0.5,
+          "ridge": 0.01
+        },
+        "raw_field": -0.03259543547857475,
+        "row_field": -0.03252733321035061,
+        "unclipped_field": -0.17549412971844824,
+        "field": -0.17549412971844824,
+        "residual_head_gradient": -0.1428986942398735,
+        "clipping_gradient_change": 0
+      },
+      {
+        "patient": "D1",
+        "selected_index": 0,
+        "config": {
+          "tau": 0.5,
+          "ridge": 0.01
+        },
+        "raw_field": -0.09715868263655325,
+        "row_field": -0.0968408464680629,
+        "unclipped_field": -0.5667077888991926,
+        "field": -0.46656825228205473,
+        "residual_head_gradient": -0.46954910626263935,
+        "clipping_gradient_change": 0.10013953661713787
+      },
+      {
+        "patient": "E1",
+        "selected_index": 2,
+        "config": {
+          "tau": 2,
+          "ridge": 0.01
+        },
+        "raw_field": -0.03528346477354871,
+        "row_field": -0.03584778895766397,
+        "unclipped_field": 1.2789784371934778,
+        "field": 0.7906365278147682,
+        "residual_head_gradient": 1.3142619019670265,
+        "clipping_gradient_change": -0.4883419093787096
+      },
+      {
+        "patient": "F1",
+        "selected_index": 0,
+        "config": {
+          "tau": 0.5,
+          "ridge": 0.01
+        },
+        "raw_field": -0.07733734925651337,
+        "row_field": -0.06747467993031137,
+        "unclipped_field": -0.5725833308483852,
+        "field": -0.36321425174705724,
+        "residual_head_gradient": -0.49524598159187183,
+        "clipping_gradient_change": 0.20936907910132796
+      },
+      {
+        "patient": "G2",
+        "selected_index": 2,
+        "config": {
+          "tau": 2,
+          "ridge": 0.01
+        },
+        "raw_field": -0.012918808258151893,
+        "row_field": -0.012831875503337607,
+        "unclipped_field": -0.42424363270599036,
+        "field": -0.42424363270599036,
+        "residual_head_gradient": -0.41132482444783847,
+        "clipping_gradient_change": 0
+      },
+      {
+        "patient": "H1",
+        "selected_index": 3,
+        "config": {
+          "tau": 2,
+          "ridge": 1
+        },
+        "raw_field": null,
+        "row_field": null,
+        "unclipped_field": null,
+        "field": null,
+        "residual_head_gradient": null,
+        "clipping_gradient_change": null
+      }
+    ],
+    "scope": "Existing selected candidate native pure/row/unclipped/clipped fields under unchanged a and scale5000, all8 requested patients; no new endpoint/patient filter/PCA/model/transport/bisection/count-value parse",
+    "findings": "Pure coupling differences are small at saved selected tau; residual head and clipping dominate several deployed slopes. A1 unclip-1.474435 toclip-.037615; E1 raw-.035283/head+1.314262/unclip1.278978/clip.790637. This undermines assigning E1 failure solely to direct global coupling from one average.",
+    "limits": "Exploratory decomposition, not a matched same-tau/lambda outer trained comparator intervention, not independent confirmation or identified causal failure mechanism. C1 can have a numeric predicted slope while its truth stays unavailable; H1 no query."
+  },
+  "independent_audit": {
+    "status": "AUDIT_ACCEPTED_STOP_ABSORBED_ADAPTIVE",
+    "source_or_arithmetic_or_role_issues": [],
+    "locks": 89,
+    "all_locks_before_after_pass": true,
+    "observed_report_losses": 60,
+    "snapshot_slots": 72,
+    "npz_hashes": 416,
+    "forward": {
+      "all_selected_snapshot_slots": 72,
+      "complete_native_fields": 64,
+      "direct_raw_scalars": 7,
+      "H1_direct_unavailable_slot": 1,
+      "truth_available_nonZERO_scaled_reports": 54,
+      "additional_ZERO_truth_losses": 6,
+      "maximum_raw_preclip_clipped_field_error": 3.2526065174565133e-19,
+      "maximum_scaled_report_error": 4.440892098500626e-16,
+      "direct_preclip_error": 3.7269449679189215e-20,
+      "nu_error": 5.551115123125783e-17,
+      "mean_readout_projection_checks": 40,
+      "maximum_mean_readout_projection_error": 1.6263032587282567e-19,
+      "constant_mean_raw_gradient_null_error": 3.218725199566341e-20,
+      "fit_signature_checks": 310,
+      "selection_role_checks": 72,
+      "inner_score_slots": 288,
+      "recipient_reference_exclusions_checked": 1792,
+      "plain_tau_alias_checks": 16,
+      "A_B_reused_keys": 34,
+      "coef_dimensions": {
+        "56snapshots": 77,
+        "8snapshots": 81,
+        "8direct_snapshots": 90
+      },
+      "source_candidate_imports": 0,
+      "raw_count_reads": 0,
+      "files_written": 0
+    },
+    "limits": [
+      "Full Pi/logPi absent: iterative pure-field/head/readout reconstruction is not independent fresh KKT/FW certification",
+      "Inner/unselected model coefficients absent; tuning audited from saved scores/roles/cache keys rather than new inner coefficient forwards",
+      "DIRECT NPZ intentionally empty; selected scalar reconstructed from saved snapshot/diagnostic",
+      "Training normal equations not rebuilt",
+      "Resource totals are observed saved checkpoints, not independently measured process-exit totals",
+      "OS peak_wset actual saved monitor; sampled RSS kept separately; caps boundary-monitored not preemptive OS enforcement"
+    ],
+    "source": "Separate reviewer reconstruction; not own advisory rerun"
+  },
+  "interpretation": {
+    "closure_preserved": "Tested K4/global-capacity/residual/menu failed the prespecified all-seven gate; no universal field/transport impossibility.",
+    "global_mass_counterexample": "Still a valid pure-coupling structural witness; not identified cause of actual negative.",
+    "direct_raw_coupling": "Saved selected-report SOFT vs same-packet ROW differences are small relative to residual contributions on several patients.",
+    "E1_clipping": "Reduces distortion; cannot label clipping as worsening E1 from these values.",
+    "indirect_effects": "Pure coupling can still change fitting coefficients or configuration selection; no isolated intervention.",
+    "A1_tuning": "Potential nonlinear fit/deploy clipping interaction remains a hypothesis; no alternative learner proposed here.",
+    "audit_dependency": "Original pending-audit statements describe its freeze time; now updated by accepted independent audit.",
+    "all_eight_slots_retained": true,
+    "no_favorable_patient_filter": true
+  },
+  "correction": {
+    "target": "Original JSON assumption_ledger item More sites imply enough independent report-level information, evidence phrase only4/5 available fitting reports in inner/outer roles.",
+    "correct_fact": "InnerF6:4 available for valid held patient/5 for heldC1 orH1. OuterF7:5 available for valid held patient/6 for heldC1 orH1.",
+    "reason": "Six of eight patients have observed primary reports; tuner A/B is always valid.",
+    "roles_or_results_changed": false,
+    "original_immutable": true
+  },
+  "ownership": {
+    "new_pair": [
+      "CS_SOFT_RESULT_RECONSTRUCTION_FOLLOWUP_v001.md",
+      "CS_SOFT_RESULT_RECONSTRUCTION_FOLLOWUP_v001.json"
+    ],
+    "original_pair": "Preserved",
+    "core_card_git": "Root only"
+  },
+  "scope": {
+    "new_fit": 0,
+    "new_PCA": 0,
+    "new_transport_solve": 0,
+    "new_RNA_parse": 0,
+    "new_NPZ_decode": 0,
+    "new_endpoint": 0,
+    "new_card": 0,
+    "source_edits": 0,
+    "core_edits": 0,
+    "git_mutations": 0,
+    "sibling_proposal_read": false,
+    "external_chat_message": 0
+  },
+  "terminal": "Return original and supplement hashes, stop writes; root retains sole selection/counting and prospective scientific work."
+}
+

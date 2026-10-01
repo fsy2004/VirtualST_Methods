@@ -1,0 +1,580 @@
+{
+  "A1": {
+    "data_available": true,
+    "arms": {
+      "ZERO": {
+        "available": true,
+        "prediction_available": true,
+        "predicted_gradient": 0.0,
+        "observed_gradient": -0.021674976996199715,
+        "squared_error": 0.00046980462778578683
+      },
+      "PLAIN_CONTEXT": {
+        "available": true,
+        "predicted_gradient": -0.07698734814573399,
+        "observed_gradient": -0.021674976996199715,
+        "squared_error": 0.0030594584021838315,
+        "prediction_available": true
+      },
+      "SOFT_RESIDUAL": {
+        "available": true,
+        "predicted_gradient": -0.03761507324717386,
+        "observed_gradient": -0.021674976996199715,
+        "squared_error": 0.0002540866684903199,
+        "prediction_available": true
+      },
+      "ROW_RESIDUAL": {
+        "available": true,
+        "predicted_gradient": -0.03570979073795621,
+        "observed_gradient": -0.021674976996199715,
+        "squared_error": 0.00019697599676579689,
+        "prediction_available": true
+      },
+      "HARD_RESIDUAL": {
+        "available": true,
+        "predicted_gradient": -0.04143899716072261,
+        "observed_gradient": -0.021674976996199715,
+        "squared_error": 0.00039061649306366747,
+        "prediction_available": true
+      },
+      "LEARNED_GLOBAL_BIAS": {
+        "available": true,
+        "predicted_gradient": -0.03566466450180506,
+        "observed_gradient": -0.021674976996199715,
+        "squared_error": 0.00019571135650449034,
+        "prediction_available": true
+      },
+      "REFERENCE_CONTEXT": {
+        "available": true,
+        "predicted_gradient": -0.03570978659956758,
+        "observed_gradient": -0.021674976996199715,
+        "squared_error": 0.00019697588060278693,
+        "prediction_available": true
+      },
+      "DIRECT_SEMANTIC_REPORT": {
+        "available": true,
+        "predicted_gradient": -0.07995064755445387,
+        "observed_gradient": -0.021674976996199715,
+        "squared_error": 0.00339605377901417,
+        "prediction_available": true
+      },
+      "NU_BOUNDED_MEAN_DIAGNOSTIC": {
+        "available": true,
+        "predicted_gradient": -0.04164432242356306,
+        "observed_gradient": -0.021674976996199715,
+        "squared_error": 0.0003987747567973572,
+        "prediction_available": true
+      },
+      "Q_BOUNDED_MEAN_ABLATION": {
+        "available": true,
+        "predicted_gradient": -0.03767964090548344,
+        "observed_gradient": -0.021674976996199715,
+        "squared_error": 0.00025614926684912895,
+        "prediction_available": true
+      }
+    }
+  },
+  "B1": {
+    "data_available": true,
+    "arms": {
+      "ZERO": {
+        "available": true,
+        "prediction_available": true,
+        "predicted_gradient": 0.0,
+        "observed_gradient": -2.1781030520313127,
+        "squared_error": 4.74413290526812
+      },
+      "PLAIN_CONTEXT": {
+        "available": true,
+        "predicted_gradient": -0.6045612804465654,
+        "observed_gradient": -2.1781030520313127,
+        "squared_error": 2.476033706922065,
+        "prediction_available": true
+      },
+      "SOFT_RESIDUAL": {
+        "available": true,
+        "predicted_gradient": -1.330704400611092,
+        "observed_gradient": -2.1781030520313127,
+        "squared_error": 0.7180844744288088,
+        "prediction_available": true
+      },
+      "ROW_RESIDUAL": {
+        "available": true,
+        "predicted_gradient": -1.3302455581612165,
+        "observed_gradient": -2.1781030520313127,
+        "squared_error": 0.7188623299116803,
+        "prediction_available": true
+      },
+      "HARD_RESIDUAL": {
+        "available": true,
+        "predicted_gradient": -1.3316760871157662,
+        "observed_gradient": -2.1781030520313127,
+        "squared_error": 0.7164386069361437,
+        "prediction_available": true
+      },
+      "LEARNED_GLOBAL_BIAS": {
+        "available": true,
+        "predicted_gradient": -1.3301093142016873,
+        "observed_gradient": -2.1781030520313127,
+        "squared_error": 0.7190933793982595,
+        "prediction_available": true
+      },
+      "REFERENCE_CONTEXT": {
+        "available": true,
+        "predicted_gradient": -1.3302455547914935,
+        "observed_gradient": -2.1781030520313127,
+        "squared_error": 0.71886233562577,
+        "prediction_available": true
+      },
+      "DIRECT_SEMANTIC_REPORT": {
+        "available": true,
+        "predicted_gradient": -0.10241054763520617,
+        "observed_gradient": -2.1781030520313127,
+        "squared_error": 4.308499372806182,
+        "prediction_available": true
+      },
+      "NU_BOUNDED_MEAN_DIAGNOSTIC": {
+        "available": true,
+        "predicted_gradient": -1.3314126142172498,
+        "observed_gradient": -2.1781030520313127,
+        "squared_error": 0.7168846974857696,
+        "prediction_available": true
+      },
+      "Q_BOUNDED_MEAN_ABLATION": {
+        "available": true,
+        "predicted_gradient": -1.3306575953336588,
+        "observed_gradient": -2.1781030520313127,
+        "squared_error": 0.7181638020774952,
+        "prediction_available": true
+      }
+    }
+  },
+  "C1": {
+    "data_available": false,
+    "arms": {
+      "ZERO": {
+        "available": false,
+        "prediction_available": true,
+        "reason": "data_defined_primary_unavailable"
+      },
+      "PLAIN_CONTEXT": {
+        "available": false,
+        "reason": "data_defined_primary_unavailable",
+        "prediction_available": true,
+        "native_field_available": true
+      },
+      "SOFT_RESIDUAL": {
+        "available": false,
+        "reason": "data_defined_primary_unavailable",
+        "prediction_available": true,
+        "native_field_available": true
+      },
+      "ROW_RESIDUAL": {
+        "available": false,
+        "reason": "data_defined_primary_unavailable",
+        "prediction_available": true,
+        "native_field_available": true
+      },
+      "HARD_RESIDUAL": {
+        "available": false,
+        "reason": "data_defined_primary_unavailable",
+        "prediction_available": true,
+        "native_field_available": true
+      },
+      "LEARNED_GLOBAL_BIAS": {
+        "available": false,
+        "reason": "data_defined_primary_unavailable",
+        "prediction_available": true,
+        "native_field_available": true
+      },
+      "REFERENCE_CONTEXT": {
+        "available": false,
+        "reason": "data_defined_primary_unavailable",
+        "prediction_available": true,
+        "native_field_available": true
+      },
+      "DIRECT_SEMANTIC_REPORT": {
+        "available": false,
+        "reason": "data_defined_primary_unavailable",
+        "prediction_available": true,
+        "native_field_available": false
+      },
+      "NU_BOUNDED_MEAN_DIAGNOSTIC": {
+        "available": false,
+        "reason": "data_defined_primary_unavailable",
+        "prediction_available": true,
+        "native_field_available": true
+      },
+      "Q_BOUNDED_MEAN_ABLATION": {
+        "available": false,
+        "reason": "data_defined_primary_unavailable",
+        "prediction_available": true,
+        "native_field_available": true
+      }
+    }
+  },
+  "D1": {
+    "data_available": true,
+    "arms": {
+      "ZERO": {
+        "available": true,
+        "prediction_available": true,
+        "predicted_gradient": 0.0,
+        "observed_gradient": -0.48408775125689657,
+        "squared_error": 0.23434095091695897
+      },
+      "PLAIN_CONTEXT": {
+        "available": true,
+        "predicted_gradient": -0.279461144693528,
+        "observed_gradient": -0.48408775125689657,
+        "squared_error": 0.04187204811363963,
+        "prediction_available": true
+      },
+      "SOFT_RESIDUAL": {
+        "available": true,
+        "predicted_gradient": -0.46656825228205456,
+        "observed_gradient": -0.48408775125689657,
+        "squared_error": 0.00030693284432949016,
+        "prediction_available": true
+      },
+      "ROW_RESIDUAL": {
+        "available": true,
+        "predicted_gradient": -0.4483779251129323,
+        "observed_gradient": -0.48408775125689657,
+        "squared_error": 0.001275191683232155,
+        "prediction_available": true
+      },
+      "HARD_RESIDUAL": {
+        "available": true,
+        "predicted_gradient": -0.47970875162291604,
+        "observed_gradient": -0.48408775125689657,
+        "squared_error": 1.917563779440161e-05,
+        "prediction_available": true
+      },
+      "LEARNED_GLOBAL_BIAS": {
+        "available": true,
+        "predicted_gradient": -0.4479653992067193,
+        "observed_gradient": -0.48408775125689657,
+        "squared_error": 0.0013048243176369465,
+        "prediction_available": true
+      },
+      "REFERENCE_CONTEXT": {
+        "available": true,
+        "predicted_gradient": -0.4483779241230252,
+        "observed_gradient": -0.48408775125689657,
+        "squared_error": 0.001275191753930977,
+        "prediction_available": true
+      },
+      "DIRECT_SEMANTIC_REPORT": {
+        "available": true,
+        "predicted_gradient": -0.3708585945633347,
+        "observed_gradient": -0.48408775125689657,
+        "squared_error": 0.012820841925535188,
+        "prediction_available": true
+      },
+      "NU_BOUNDED_MEAN_DIAGNOSTIC": {
+        "available": true,
+        "predicted_gradient": -0.4797632151813792,
+        "observed_gradient": -0.48408775125689657,
+        "squared_error": 1.870161226845109e-05,
+        "prediction_available": true
+      },
+      "Q_BOUNDED_MEAN_ABLATION": {
+        "available": true,
+        "predicted_gradient": -0.46688792234649173,
+        "observed_gradient": -0.48408775125689657,
+        "squared_error": 0.000295834114547198,
+        "prediction_available": true
+      }
+    }
+  },
+  "E1": {
+    "data_available": true,
+    "arms": {
+      "ZERO": {
+        "available": true,
+        "prediction_available": true,
+        "predicted_gradient": 0.0,
+        "observed_gradient": -0.14434986768864286,
+        "squared_error": 0.0208368843017287
+      },
+      "PLAIN_CONTEXT": {
+        "available": true,
+        "predicted_gradient": 0.20966311761902606,
+        "observed_gradient": -0.14434986768864286,
+        "squared_error": 0.1253251937664478,
+        "prediction_available": true
+      },
+      "SOFT_RESIDUAL": {
+        "available": true,
+        "predicted_gradient": 0.7906365278147681,
+        "observed_gradient": -0.14434986768864286,
+        "squared_error": 0.8741995597764609,
+        "prediction_available": true
+      },
+      "ROW_RESIDUAL": {
+        "available": true,
+        "predicted_gradient": 0.43081948237750456,
+        "observed_gradient": -0.14434986768864286,
+        "squared_error": 0.3308197812555145,
+        "prediction_available": true
+      },
+      "HARD_RESIDUAL": {
+        "available": true,
+        "predicted_gradient": 0.8102950027842798,
+        "observed_gradient": -0.14434986768864286,
+        "squared_error": 0.9113468287202633,
+        "prediction_available": true
+      },
+      "LEARNED_GLOBAL_BIAS": {
+        "available": true,
+        "predicted_gradient": 0.43066979767690783,
+        "observed_gradient": -0.14434986768864286,
+        "squared_error": 0.3306476155571099,
+        "prediction_available": true
+      },
+      "REFERENCE_CONTEXT": {
+        "available": true,
+        "predicted_gradient": 0.4308195249725608,
+        "observed_gradient": -0.14434986768864286,
+        "squared_error": 0.33081983025425793,
+        "prediction_available": true
+      },
+      "DIRECT_SEMANTIC_REPORT": {
+        "available": true,
+        "predicted_gradient": -0.0265614157749508,
+        "observed_gradient": -0.14434986768864286,
+        "squared_error": 0.013874119404224146,
+        "prediction_available": true
+      },
+      "NU_BOUNDED_MEAN_DIAGNOSTIC": {
+        "available": true,
+        "predicted_gradient": 0.8058956740442255,
+        "observed_gradient": -0.14434986768864286,
+        "squared_error": 0.9029665895831924,
+        "prediction_available": true
+      },
+      "Q_BOUNDED_MEAN_ABLATION": {
+        "available": true,
+        "predicted_gradient": 0.789168829218665,
+        "observed_gradient": -0.14434986768864286,
+        "squared_error": 0.8714571574755182,
+        "prediction_available": true
+      }
+    }
+  },
+  "F1": {
+    "data_available": true,
+    "arms": {
+      "ZERO": {
+        "available": true,
+        "prediction_available": true,
+        "predicted_gradient": 0.0,
+        "observed_gradient": -0.13640703697064185,
+        "squared_error": 0.018606879735110052
+      },
+      "PLAIN_CONTEXT": {
+        "available": true,
+        "predicted_gradient": -0.44403662495701474,
+        "observed_gradient": -0.13640703697064185,
+        "squared_error": 0.09463596340466551,
+        "prediction_available": true
+      },
+      "SOFT_RESIDUAL": {
+        "available": true,
+        "predicted_gradient": -0.3632142517470573,
+        "observed_gradient": -0.13640703697064185,
+        "squared_error": 0.051441512674635044,
+        "prediction_available": true
+      },
+      "ROW_RESIDUAL": {
+        "available": true,
+        "predicted_gradient": -0.3835259792675784,
+        "observed_gradient": -0.13640703697064185,
+        "squared_error": 0.06106777164195666,
+        "prediction_available": true
+      },
+      "HARD_RESIDUAL": {
+        "available": true,
+        "predicted_gradient": -0.34031975140784065,
+        "observed_gradient": -0.13640703697064185,
+        "squared_error": 0.04158039510914659,
+        "prediction_available": true
+      },
+      "LEARNED_GLOBAL_BIAS": {
+        "available": true,
+        "predicted_gradient": -0.38438061336374346,
+        "observed_gradient": -0.13640703697064185,
+        "squared_error": 0.0614908945891854,
+        "prediction_available": true
+      },
+      "REFERENCE_CONTEXT": {
+        "available": true,
+        "predicted_gradient": -0.3835259923356476,
+        "observed_gradient": -0.13640703697064185,
+        "squared_error": 0.0610677781006917,
+        "prediction_available": true
+      },
+      "DIRECT_SEMANTIC_REPORT": {
+        "available": true,
+        "predicted_gradient": -0.3370267019828509,
+        "observed_gradient": -0.13640703697064185,
+        "squared_error": 0.04024824998961097,
+        "prediction_available": true
+      },
+      "NU_BOUNDED_MEAN_DIAGNOSTIC": {
+        "available": true,
+        "predicted_gradient": -0.34732936637089196,
+        "observed_gradient": -0.13640703697064185,
+        "squared_error": 0.04448822903962761,
+        "prediction_available": true
+      },
+      "Q_BOUNDED_MEAN_ABLATION": {
+        "available": true,
+        "predicted_gradient": -0.3670740377721716,
+        "observed_gradient": -0.13640703697064185,
+        "squared_error": 0.05320726525877294,
+        "prediction_available": true
+      }
+    }
+  },
+  "G2": {
+    "data_available": true,
+    "arms": {
+      "ZERO": {
+        "available": true,
+        "prediction_available": true,
+        "predicted_gradient": 0.0,
+        "observed_gradient": 0.037240337308065044,
+        "squared_error": 0.0013868427228184612
+      },
+      "PLAIN_CONTEXT": {
+        "available": true,
+        "predicted_gradient": -0.6070916089353747,
+        "observed_gradient": 0.037240337308065044,
+        "squared_error": 0.415163656949859,
+        "prediction_available": true
+      },
+      "SOFT_RESIDUAL": {
+        "available": true,
+        "predicted_gradient": -0.42424363270599025,
+        "observed_gradient": 0.037240337308065044,
+        "squared_error": 0.21296745457993346,
+        "prediction_available": true
+      },
+      "ROW_RESIDUAL": {
+        "available": true,
+        "predicted_gradient": -0.4805930983702278,
+        "observed_gradient": 0.037240337308065044,
+        "squared_error": 0.2681514671063847,
+        "prediction_available": true
+      },
+      "HARD_RESIDUAL": {
+        "available": true,
+        "predicted_gradient": -0.42410296364678013,
+        "observed_gradient": 0.037240337308065044,
+        "squared_error": 0.21283764133591285,
+        "prediction_available": true
+      },
+      "LEARNED_GLOBAL_BIAS": {
+        "available": true,
+        "predicted_gradient": -0.48067032221237116,
+        "observed_gradient": 0.037240337308065044,
+        "squared_error": 0.2682314512448932,
+        "prediction_available": true
+      },
+      "REFERENCE_CONTEXT": {
+        "available": true,
+        "predicted_gradient": -0.48059309720252247,
+        "observed_gradient": 0.037240337308065044,
+        "squared_error": 0.2681514658970309,
+        "prediction_available": true
+      },
+      "DIRECT_SEMANTIC_REPORT": {
+        "available": true,
+        "predicted_gradient": -0.8818205625378137,
+        "observed_gradient": 0.037240337308065044,
+        "squared_error": 0.8446729376255164,
+        "prediction_available": true
+      },
+      "NU_BOUNDED_MEAN_DIAGNOSTIC": {
+        "available": true,
+        "predicted_gradient": -0.4249446781485016,
+        "observed_gradient": 0.037240337308065044,
+        "squared_error": 0.21361498851258676,
+        "prediction_available": true
+      },
+      "Q_BOUNDED_MEAN_ABLATION": {
+        "available": true,
+        "predicted_gradient": -0.42449631319137143,
+        "observed_gradient": 0.037240337308065044,
+        "squared_error": 0.21320073441443874,
+        "prediction_available": true
+      }
+    }
+  },
+  "H1": {
+    "data_available": false,
+    "arms": {
+      "ZERO": {
+        "available": false,
+        "prediction_available": false,
+        "reason": "data_defined_primary_unavailable"
+      },
+      "PLAIN_CONTEXT": {
+        "available": false,
+        "reason": "data_defined_primary_unavailable",
+        "prediction_available": false,
+        "native_field_available": true
+      },
+      "SOFT_RESIDUAL": {
+        "available": false,
+        "reason": "data_defined_primary_unavailable",
+        "prediction_available": false,
+        "native_field_available": true
+      },
+      "ROW_RESIDUAL": {
+        "available": false,
+        "reason": "data_defined_primary_unavailable",
+        "prediction_available": false,
+        "native_field_available": true
+      },
+      "HARD_RESIDUAL": {
+        "available": false,
+        "reason": "data_defined_primary_unavailable",
+        "prediction_available": false,
+        "native_field_available": true
+      },
+      "LEARNED_GLOBAL_BIAS": {
+        "available": false,
+        "reason": "data_defined_primary_unavailable",
+        "prediction_available": false,
+        "native_field_available": true
+      },
+      "REFERENCE_CONTEXT": {
+        "available": false,
+        "reason": "data_defined_primary_unavailable",
+        "prediction_available": false,
+        "native_field_available": true
+      },
+      "DIRECT_SEMANTIC_REPORT": {
+        "available": false,
+        "reason": "data_defined_primary_unavailable",
+        "prediction_available": false,
+        "native_field_available": false
+      },
+      "NU_BOUNDED_MEAN_DIAGNOSTIC": {
+        "available": false,
+        "reason": "data_defined_primary_unavailable",
+        "prediction_available": false,
+        "native_field_available": true
+      },
+      "Q_BOUNDED_MEAN_ABLATION": {
+        "available": false,
+        "reason": "data_defined_primary_unavailable",
+        "prediction_available": false,
+        "native_field_available": true
+      }
+    }
+  }
+}

@@ -1,0 +1,550 @@
+{
+  "schema": "virtualst.soft_reference_code_review.v1",
+  "recorded_date": "2026-10-01",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "reviewer": "/root/theory_readonly",
+  "status": "SOURCE_CORRECTNESS_ACCEPTED_PENDING_CARD",
+  "unresolved_blockers": [],
+  "science_release": false,
+  "ownership": {
+    "new_files_only": [
+      "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_CODE_REVIEW_v001.md",
+      "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_CODE_REVIEW_v001.json"
+    ],
+    "root_owns": "source/core/card/Git/adoption",
+    "prior_files_byte_frozen": true
+  },
+  "model_setting": {
+    "inherited": "gpt-6.1-sol",
+    "reasoning": "ultra",
+    "fallback": false,
+    "separate_runtime_identity": "unavailable",
+    "equation_subagent": "/root/theory_readonly/soft_equation_check",
+    "subagent_inherited_same_setting": true
+  },
+  "independence": {
+    "reviewer_prior_authorship": [
+      "TH1/TH2/TH3 original theory records",
+      "TH2/transport critique",
+      "REG artificial evaluator",
+      "tumor-distance contract and A-D measurement audits"
+    ],
+    "current_learner_design_implementation_authorship": false,
+    "exposure": "Frozen PLAN/design/critic/current sources fully exposed; same conceptual lineage; independent source authorship, not architecture-blind generation",
+    "scientific_validation_from_agent_agreement": false
+  },
+  "full_recovery": {
+    "read_after_compaction": true,
+    "mandate_sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "mandate_entire_lines": 160,
+    "plan_version": "4.54",
+    "plan_sha256": "2d23870f01f09a5925401648a219e80059647c3985fd5eee5b23a6efedb084a5",
+    "plan_entire_lines": 96,
+    "truncated_outputs_recovered_in_bounded_segments": true,
+    "AGENTS_entire_lines": 36,
+    "STATE_entire_lines": 80,
+    "decisions": "D034 and D112-D118, not entire928-line history",
+    "git_HEAD": "d92d0b034d52062ef316e0b0f8c47254d27edd3b",
+    "dirty_ownership_preserved": true
+  },
+  "file_pins": {
+    "USER_RESEARCH_PROMPT.md": {
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "lines": 160
+    },
+    "PLAN.md": {
+      "sha256": "2d23870f01f09a5925401648a219e80059647c3985fd5eee5b23a6efedb084a5",
+      "lines": 96
+    },
+    "AGENTS.md": {
+      "sha256": "dec48765891ca6931ddfd1c168ac35ee8734c0383913f30093b4e4e626f46044",
+      "lines": 36
+    },
+    "STATE.md": {
+      "sha256": "bd9cba51e80cde9423197c7613a103beb379d57e20bc6109f8cf3b56c7ed0277",
+      "lines": 80
+    },
+    "DECISIONS.md": {
+      "sha256": "e6fa1348428dc479b4c44679fb79213763987291ed1c200435bb82dae82ce315",
+      "lines": 928
+    },
+    "src/m1_soft_reference_learner.py": {
+      "sha256": "ff60c969b81085ace314f91aa60217f73e517377ce4d9372495ed2c76c05a549",
+      "lines": 676
+    },
+    "tests/test_m1_soft_reference_learner.py": {
+      "sha256": "a1900b821782f40a9e60916797edac59982c7c2bebf6f6ee6c99c237305aadaf",
+      "lines": 290
+    },
+    "src/m1_soft_reference_data.py": {
+      "sha256": "d3ea8a6eee437d7b66270ce054394f525627567e9e50058a974831d5e7f6a946",
+      "lines": 95
+    },
+    "src/run_m1_soft_reference_real.py": {
+      "sha256": "c9d9554cb72f5cd90c586b4dbcae8d213e4306ad1743e50b80e72c1010fe8485",
+      "lines": 258
+    },
+    "tests/test_m1_soft_reference_runner.py": {
+      "sha256": "683fd132cbc972624ed44bc1447ced56eff11145e5b844dac51072c6f5f4a6f3",
+      "lines": 152
+    },
+    "src/m1_soft_transport.py": {
+      "sha256": "68e12aba49fb29e360d369c6f9ee7fdb254e3cb46f42b609e286ea6252ecfab9",
+      "lines": 268
+    },
+    "tests/test_m1_soft_transport.py": {
+      "sha256": "6d0fac38edbcdcf188af989bc83b21c5d36e3aec71c7188cf689202d57c8ded1",
+      "lines": 252
+    },
+    "src/m1_count_measurement.py": {
+      "sha256": "8cdf3f2f6c9b297080bce98e8e5102352649ed93407646f346e306048c604245",
+      "lines": 54
+    },
+    "src/m1_her2st_data.py": {
+      "sha256": "ee0d1062887e5d8c0844fb9f5c616b03be1e152974852ef0a1a5c1ef3e65d85a",
+      "lines": 141
+    },
+    "src/m1_her2st_geometry.py": {
+      "sha256": "810e38e6ca1ecb5f3a8987e71ceda7715e3cffa03549227956dacbf2a0c83d20",
+      "lines": 277
+    },
+    "src/m1_her2st_encoder.py": {
+      "sha256": "34b919ac30ab7bfa5817799d33c29c314416a66b2f3878a1d5e7e341f31c146e",
+      "lines": 153
+    },
+    "src/m1_tumor_distance.py": {
+      "sha256": "32b7ad392dc28b486e1c248ec5338c35e77b1e73fe5a2bc5c560820e6af551f5",
+      "lines": 61
+    },
+    "protocols/M1_SOFT_REFERENCE_REAL_v001.md": {
+      "sha256": "4eb0c9ae8d0b6911283bc4fab9dfed25a3c9145853ee0fe32178da1a421e53fb",
+      "lines": 51
+    },
+    "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_ADOPTION_v001.json": {
+      "sha256": "a459396e2e2e2af66c8770cd2bc36c6f8b7967121cc84fe45607ed393a0dbcdd",
+      "lines": 86
+    },
+    "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_DESIGN_v001.md": {
+      "sha256": "6d2ac0d2b3aa61980ad807bf4a6470886cd7e3e1d78213813e9fa2fa5832073c",
+      "lines": 58
+    },
+    "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_DESIGN_v001.json": {
+      "sha256": "636d6f0a597764c5cf1281cf6109ab1dd45de7f3db2ddaa83a97c003772a243b",
+      "lines": 687
+    },
+    "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_CRITIC_v001.md": {
+      "sha256": "1aa42c8588b41600d0f03ace27226a9b73a44f68110663aeec3e3b284aeaaef4",
+      "lines": 44
+    },
+    "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_CRITIC_v001.json": {
+      "sha256": "5d1c19265269d3b0a8233ae70373b23806a4b41c095cc166ca582f11ded33461",
+      "lines": 681
+    },
+    "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_IMPLEMENTATION_v001.md": {
+      "sha256": "5f12a69db419794621d4337811fbef3b3db576ff905883caea731525b4eec672",
+      "lines": 65
+    },
+    "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_IMPLEMENTATION_v001.json": {
+      "sha256": "c4d5e7377fb5ffca42f3ceb4a20b7e6525b523ccbb1d1fca0938a1c32114e596",
+      "lines": 634
+    },
+    "workstreams/method_innovation/reconstruction_20261001/ROOT_SOFT_RUNNER_REPAIR_v001.md": {
+      "sha256": "e2151487e7be28a47cce2b2fcc8e1bd2d4f7abde64b5b296b15ad2f9502be155",
+      "lines": 9
+    },
+    "workstreams/method_innovation/reconstruction_20261001/ROOT_SOFT_RUNNER_REPAIR_v001.json": {
+      "sha256": "1f32fec180bf2aff696c08a70ad9dc8c4d78d65edd56a330d73075a1f9208622",
+      "lines": 53
+    },
+    "workstreams/method_innovation/reconstruction_20261001/TUMOR_GRADIENT_MEASUREMENT_AUDIT_v001.md": {
+      "sha256": "5168c963a7e931c9c855cdfbf1c319eb6d99d1836c8c39ea9362de780d873832",
+      "lines": 53
+    },
+    "workstreams/method_innovation/reconstruction_20261001/TUMOR_GRADIENT_MEASUREMENT_AUDIT_v001.json": {
+      "sha256": "928b4eea426825a8a0392117d30cc616b7af2ade680e60aa6c08c7340bee659e",
+      "lines": 697
+    }
+  },
+  "read_depth": {
+    "full_current": [
+      "src/m1_soft_reference_learner.py",
+      "tests/test_m1_soft_reference_learner.py",
+      "src/m1_soft_reference_data.py",
+      "src/run_m1_soft_reference_real.py",
+      "tests/test_m1_soft_reference_runner.py",
+      "src/m1_soft_transport.py",
+      "src/m1_count_measurement.py",
+      "src/m1_tumor_distance.py",
+      "protocols/M1_SOFT_REFERENCE_REAL_v001.md",
+      "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_ADOPTION_v001.json",
+      "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_DESIGN_v001.md",
+      "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_DESIGN_v001.json",
+      "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_CRITIC_v001.md",
+      "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_CRITIC_v001.json",
+      "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_IMPLEMENTATION_v001.md",
+      "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_IMPLEMENTATION_v001.json",
+      "workstreams/method_innovation/reconstruction_20261001/ROOT_SOFT_RUNNER_REPAIR_v001.md",
+      "workstreams/method_innovation/reconstruction_20261001/ROOT_SOFT_RUNNER_REPAIR_v001.json"
+    ],
+    "original_runner_entire_lines": 229,
+    "original_root_tests_entire_lines": 74,
+    "selected_source": {
+      "src/m1_her2st_data.py": "lines1-89; prospective raw reader and related interface"
+    },
+    "hash_checked_prior_dependencies": [
+      "src/m1_her2st_geometry.py",
+      "src/m1_her2st_encoder.py",
+      "tests/test_m1_soft_transport.py"
+    ],
+    "new_web_queries": 0,
+    "new_primary_fulltext_reading": false
+  },
+  "source_history": {
+    "original_runner_sha256": "2c8d055370ca8f1f4be3bc75f2e112775d4023107cd8a47ec5242e33fdbe0fdb",
+    "original_root_tests_sha256": "531c25e3f9ccee74c03ecf5c1c20fb1eacce1212d7b1dd47f06181663a6569fd",
+    "final_runner_sha256": "c9d9554cb72f5cd90c586b4dbcae8d213e4306ad1743e50b80e72c1010fe8485",
+    "final_root_tests_sha256": "683fd132cbc972624ed44bc1447ced56eff11145e5b844dac51072c6f5f4a6f3",
+    "learner_and_adapter_unchanged": true,
+    "root_provenance_repairs": 1,
+    "primitive_repairs": "2/2 exhausted, unchanged",
+    "learner_author_repairs": "2/2 exhausted, unchanged",
+    "pending_adoption_v001_is_historical_original_source_receipt": true,
+    "separate_adopted_receipt_and_card_root_dependency": true
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "severity": "blocking provenance/cost accounting before card",
+      "original_lines": "runner173-187",
+      "trigger": "returned failed/costly deployment then post-call cap/availability/score exception",
+      "impact": "fresh solver calls/sweeps omitted from counts and failure output",
+      "resolution": "final runner186-209 inserts STARTED/returned prediction record before guards and validation; counts derives retained diagnostic counters",
+      "status": "RESOLVED"
+    },
+    {
+      "id": "R02",
+      "severity": "blocking failed-attempt provenance before card",
+      "original_lines": "runner160-171 and221-225",
+      "trigger": "fit computation exception/post-fit cap/failed strong-bias stationarity",
+      "impact": "STARTED signature or final residual/diagnostic omitted; nonfinite diagnostics risk strict-JSON log failure",
+      "resolution": "final runner175-183 journals STARTED and returned status/counters/diagnostics before computation/post-call guard; failure243-254 includes partial ledgers/resources; jsonable23-31 makes explicit unavailable tags",
+      "status": "RESOLVED",
+      "numerical_failures_remain_rejected": true
+    }
+  ],
+  "contracts": {
+    "measurement": {
+      "fraction": "y=(C_CD3D+C_TRAC)/published_feature_catalog_L",
+      "scale": 5000,
+      "report": "5000*a'f; direct5000*fraction_slope",
+      "working_variance": "5000^2*C*(L-C)/(L^2*(L-1)), L>1",
+      "sampling_assumptions": "Conditional binomial and independent sites; no biological/capture calibration",
+      "fixed_support_all_needed_rows_including_zero_coefficients": true,
+      "no_RNA_renormalization": true,
+      "C1": "Primary unavailable; valid native rows retained",
+      "H1": "Image report unavailable; native rows retained"
+    },
+    "preprocessing": {
+      "patient_equal_F_only": true,
+      "PCA_components": 6,
+      "PC_clip": 6,
+      "phi_dimension": 10,
+      "g_dimension": 6,
+      "basis_dimension": 77,
+      "reference_context_dimension": 81,
+      "direct_dimension": 90,
+      "reference_K": 4,
+      "sigma_floor": 0.000001,
+      "reference_recipients_exclude_whole_patient": true,
+      "strict_all_nuisance_cross_fitting_claim": false,
+      "bank_empty_duplicate_invalid": "Explicit failure, no restart/K/value imputation",
+      "reference_atom_value": "sum_p sum_i_in_atom_valid y_i/n_valid,p divided by sum_p n_atom_valid,p/n_valid,p",
+      "prototype_capacity_no_RNA_mutation": true
+    },
+    "coupling": {
+      "cost": "||phi_i-center_k||^2/10",
+      "mu": "1/N over ALL native sites",
+      "nu": "softmax(logb-mu'c)",
+      "candidate_kappa": 1,
+      "row_kappa": 0,
+      "hard_kappa": "positive infinity; true equality columns",
+      "known_direct_transfer_and_global_column_bias_identity": true,
+      "no_novel_theorem_claim": true,
+      "soft_fresh_checks": "row feasibility, stationarity, finite gap; maximum10000sweeps; conservative normal float64 domain",
+      "hard_objective_role": "BASE_VALUE_OF_HARD_ITERATE, not finite primal certificate"
+    },
+    "loss": {
+      "objective": "patient_equal native preclip fraction squared error/sigma^2 + available_patient_equal report squared error/(sigma^2||a||^2) +lambda||w||^2",
+      "site_matrix_factor": "1/sqrt(P*n_valid,p)",
+      "report_matrix_factor": "1/(sqrt(M)||a||)",
+      "all_coefficients_penalized": true,
+      "normal_residual_max": 1e-9,
+      "deployed_field": "clip(t+sigma*psi*w,0,1)",
+      "preclip_objective_equals_clipped_score": false
+    },
+    "global_bias": {
+      "independent_of_candidate_q": true,
+      "B_shape": [
+        11,
+        7
+      ],
+      "box": [
+        -2,
+        2
+      ],
+      "zero_start": true,
+      "optimizer_calls_cap": 2000,
+      "extra_final_validation": 1,
+      "projected_gradient_max": 0.000001,
+      "optimizer_success_not_sufficient": true,
+      "global_nonconvex_optimum_claim": false,
+      "envelope_native": "2e/(P*n_valid*sigma^2)",
+      "envelope_report": "2a*(a'e)/(M*sigma^2||a||^2)",
+      "row_derivative": "W_ik*(r_k-t_i)",
+      "ridge_penalty_gradient": "2lambdaB"
+    },
+    "diagnostics": {
+      "nu_and_actual_q_means_distinct": true,
+      "constant_mean_shift_gradient_null": true,
+      "bounded_clipping_or_residual_refitting_may_change_gradient": true,
+      "Q_is_dependent_not_primary_rival": true,
+      "raw_pure_unclipped_clipped_separate": true,
+      "residual_can_exceed_bank_range": true
+    },
+    "deployment": {
+      "predict_signature": "model,image only",
+      "target_RNA_not_input": true,
+      "all_native_field_validation_even_missing_truth": true,
+      "direct_H1_without_image_operator_allowed": true,
+      "snapshot_deployment_only": true,
+      "no_raw_training_truth_or_embeddings_in_snapshot": true,
+      "Unicode_allow_pickle_false": true,
+      "HARD_infinity_named_metadata": true,
+      "no_general_restore_helper": true
+    }
+  },
+  "roles": {
+    "sections": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "tuning_recipient": {
+      "A1": "B1",
+      "B1": "A1",
+      "C1": "A1",
+      "D1": "A1",
+      "E1": "A1",
+      "F1": "A1",
+      "G2": "A1",
+      "H1": "A1"
+    },
+    "F_inner_patients": 6,
+    "F_outer_patients": 7,
+    "fit_recipient_reference_patients": [
+      5,
+      6
+    ],
+    "deployment_reference_patients": [
+      6,
+      7
+    ],
+    "main_configs": [
+      {
+        "tau": 0.5,
+        "ridge": 0.01
+      },
+      {
+        "tau": 0.5,
+        "ridge": 1
+      },
+      {
+        "tau": 2,
+        "ridge": 0.01
+      },
+      {
+        "tau": 2,
+        "ridge": 1
+      }
+    ],
+    "selection": "minimum fixed tune squared report error; ties lowest index",
+    "PLAIN_CONTEXT_alias": "critic PURE_CONTEXT;2unique lambdas/4scored tau aliases",
+    "execution_order": "plain context all8 roles first; ZERO initializedall8 before bank arms"
+  },
+  "root_evaluator": {
+    "primary_endpoint": "observed gradient patient-equal MSE",
+    "candidate": "SOFT_RESIDUAL",
+    "primary_rivals": [
+      "ROW_RESIDUAL",
+      "HARD_RESIDUAL",
+      "LEARNED_GLOBAL_BIAS",
+      "REFERENCE_CONTEXT",
+      "DIRECT_SEMANTIC_REPORT",
+      "PLAIN_CONTEXT",
+      "ZERO"
+    ],
+    "common_V": "all unchanged data-defined primary-valid patients",
+    "minimum_patients": 5,
+    "required_for_each_rival": "rival MSE>0;candidate MSE strictly smaller and<=.90rival;strict wins>=ceil(.60|V|)",
+    "missing_rival_or_failed_numeric_slots": "UNCERTAIN_COMPUTATION_NOT_EFFICACY; no common-case shrinking",
+    "nonprimary": [
+      "NU_BOUNDED_MEAN_DIAGNOSTIC",
+      "Q_BOUNDED_MEAN_ABLATION"
+    ],
+    "gate_is_pragmatic_adaptive_pilot_not_MID_or_significance": true
+  },
+  "independent_budget_arithmetic": {
+    "globally_unique_supervised_fits": 310,
+    "unique_formula": "8*36+22",
+    "task_scoped_fits": 344,
+    "task_formula": "8*40+24",
+    "opportunity_slots": 360,
+    "opportunity_formula": "9*40",
+    "shared_inner_A_B_duplicates": 34,
+    "F_groups": 15,
+    "bank_preparation_max": 113,
+    "bank_formula": "7*7+8*8",
+    "bank_cap": 120,
+    "soft_fresh_upper_bound": 228,
+    "soft_formula": "196training+16innerdeploy+atmost16outerdeploy",
+    "hard_fresh_upper_bound": 220,
+    "hard_formula": "196training+16innerdeploy+8outerdeploy",
+    "soft_cap": 240,
+    "hard_cap": 240,
+    "bias_fits": 36,
+    "bias_optimizer_cap": 72000,
+    "bias_final_validation_cap": 36,
+    "nonbias_ridge_max": 274,
+    "ridge_total_cap": 72310,
+    "count_scope": "preparation cumulative totals once +returned deployment packet fresh counters once; model deltas/shared Q attribution not added again",
+    "unreturned_interrupted_prediction_internal_counters": "unavailable, not claimedzero",
+    "unreturned_unexpected_preparation_internal_counters": "not reconstructible from absent preparation object; failure blocksadvance",
+    "no_extra_opportunities_from_saved_resources": true
+  },
+  "actual_checks": {
+    "reviewer_unittest": {
+      "command": "python.exe -B -m unittest discover -s tests -p test_m1_soft_reference*.py -v",
+      "version": "original runner/tests +final unchanged learner",
+      "tests": 20,
+      "internal_seconds": 0.789,
+      "exit_code": 0,
+      "resource_fixture_invoked": false,
+      "science_effect_test": false,
+      "covered": [
+        "scalar weighted ridge",
+        "envelope derivatives",
+        "patient-balanced F-only PCA/bank mutation and ordering",
+        "reference recipient exclusion",
+        "deployment target-RNA exclusion",
+        "all-native output including missing queries",
+        "constant/bounded mean",
+        "actual SOFT/HARD status and shared Q cost",
+        "context tau aliases",
+        "readonly deployment snapshot",
+        "bank failure preserves context/ZERO",
+        "hard2000 bias call wrapper",
+        "false optimizer success rejected",
+        "root5000 field/direct arithmetic",
+        "fixed S zero coefficient invalid library",
+        "sameV all7 gate/ties"
+      ]
+    },
+    "independent_final_runner_memory_driver": {
+      "source_sha256": "c9d9554cb72f5cd90c586b4dbcae8d213e4306ad1743e50b80e72c1010fe8485",
+      "cases": [
+        "returned failed prediction cost",
+        "postprediction numerical cap",
+        "failed fit diagnostics before cap",
+        "interrupted fit STARTED",
+        "rejected NaN/Inf unavailable tags",
+        "interrupted prediction STARTED and unavailable internals",
+        "zero-model stop resources/card and8measurement slots"
+      ],
+      "all_passed": true,
+      "exit_code": 0,
+      "tool_wall_seconds": 7.877522,
+      "filesystem_writes": 0,
+      "real_PCA_or_learner_calls": 0,
+      "real_card_count_reads": 0,
+      "resource_fixture": false
+    },
+    "independent_equation_subagent": {
+      "object": "literal arrays only; no files/fits/rawRNA/resource rerun",
+      "objective_error": 4.44e-16,
+      "coefficient_error": 5.55e-17,
+      "envelope_gradient_components": 77,
+      "max_central_difference_gradient_error": 4.47e-10,
+      "normal_residual": 1.2e-16,
+      "bounded_mean_residual": 1.11e-16,
+      "literal_bounded_clipping_fraction": 0.5,
+      "unbounded_gradient_shift": 0,
+      "bounded_gradient_shift": -0.625,
+      "snapshot_roundtrip_arms": [
+        "ROW_RESIDUAL",
+        "REFERENCE_CONTEXT",
+        "DIRECT_SEMANTIC_REPORT",
+        "LEARNED_GLOBAL_BIAS",
+        "PLAIN_CONTEXT",
+        "ZERO"
+      ],
+      "snapshot_max_prediction_error": 0,
+      "SOFT_HARD_snapshot_check": "symbolic sufficiency only; no new primitive invocation"
+    },
+    "root_final_test_evidence": {
+      "provenance": "frozen ROOT_SOFT_RUNNER_REPAIR receipt, not reviewer rerun",
+      "tests": 9,
+      "internal_seconds": 1.506,
+      "process_tool_wall_seconds": 8.4545437,
+      "exit_code": 0,
+      "real_PCA_learner_RNA": false
+    },
+    "git_ignore_npz_paths_checked": true
+  },
+  "resource_evidence": {
+    "source": "Frozen author implementation receipt; not repeated",
+    "prior_dummy_invocations": 1,
+    "prior_dummy_supervised_fits": 9,
+    "internal_wall_seconds": 0.41777770000044256,
+    "internal_CPU_seconds": 0.015625,
+    "process_wall_seconds": 2.7472462,
+    "OS_peak_wset_bytes": 79773696,
+    "real_timing_convergence_guarantee": false,
+    "Windows_CPU_granularity": true,
+    "prospective_caps": {
+      "wall_seconds": 1800,
+      "CPU_seconds": 1200,
+      "OS_peak_working_set_bytes": 2147483648,
+      "output_bytes": 33554432,
+      "threads": 1,
+      "invocations": 1,
+      "retries": 0
+    },
+    "guard_limits": "boundary monitoring, not preemptive OS enforcement; failure record can grow after output cap; observed checkpoint totals not final process exit"
+  },
+  "limits": [
+    "Source correctness only; no scientific effectiveness",
+    "One adaptively used source/eight author individuals",
+    "External pathology annotations and count-ID support are declared inputs",
+    "Encoder pretraining overlap unverifiable",
+    "Catalog/capture equivalence and independent spatial noise unverified",
+    "Finite bank range and bounded misspecification remain",
+    "Nonconvex bias stationarity only, no global optimum",
+    "No calibration/physical savings/biological exclusion/clinical/untouched confirmation/fullN3 claim",
+    "No new RNA/models/scientific teacher/generation/resource rerun/source-core-card-Git edit"
+  ],
+  "terminal": {
+    "review_pair_frozen_on_write": true,
+    "source_writes_by_reviewer": 0,
+    "scientific_model_fits": 0,
+    "new_RNA_numeric_reads": 0,
+    "E_H_numeric_reads": 0,
+    "resource_fixture_reruns": 0,
+    "root_next": "Separate adopted receipt and prospective frozen final source/card, only then authorized one real execution"
+  }
+}
+

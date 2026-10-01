@@ -1,0 +1,1641 @@
+{
+  "status": "COMPLETE",
+  "decision": "STOP_ARTIFICIAL_STRONG_CONTROL_ABSORPTION",
+  "completed_fits": 144,
+  "main_fits": 144,
+  "fresh_released": false,
+  "regimes": {
+    "aligned_glm": {
+      "arms": {
+        "joint": {
+          "primary_observed_mse_by_query": [
+            0.00017873395326489902,
+            0.0001255428452279589
+          ],
+          "secondary_latent_mse_by_query": [
+            2.232523536369208e-05,
+            1.190054468566842e-05
+          ],
+          "selected_config": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "site_mixture": {
+          "primary_observed_mse_by_query": [
+            0.00017873395326489902,
+            0.0001255428452279589
+          ],
+          "secondary_latent_mse_by_query": [
+            2.232523536369208e-05,
+            1.190054468566842e-05
+          ],
+          "selected_config": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "expected_log": {
+          "primary_observed_mse_by_query": [
+            0.00017873395326489902,
+            0.0001255428452279589
+          ],
+          "secondary_latent_mse_by_query": [
+            2.232523536369208e-05,
+            1.190054468566842e-05
+          ],
+          "selected_config": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "mean_field": {
+          "primary_observed_mse_by_query": [
+            0.00017873395326489902,
+            0.0001255428452279589
+          ],
+          "secondary_latent_mse_by_query": [
+            2.232523536369208e-05,
+            1.190054468566842e-05
+          ],
+          "selected_config": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "pooled_feature": {
+          "primary_observed_mse_by_query": [
+            0.00017873395326489902,
+            0.0001255428452279589
+          ],
+          "secondary_latent_mse_by_query": [
+            2.232523536369208e-05,
+            1.190054468566842e-05
+          ],
+          "selected_config": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "native": {
+          "primary_observed_mse_by_query": [
+            0.00017873395326489902,
+            0.0001255428452279589
+          ],
+          "secondary_latent_mse_by_query": [
+            2.232523536369208e-05,
+            1.190054468566842e-05
+          ],
+          "selected_config": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "MAP": {
+          "primary_observed_mse_by_query": [
+            0.00017873395326489902,
+            0.0001255428452279589
+          ],
+          "secondary_latent_mse_by_query": [
+            2.232523536369208e-05,
+            1.190054468566842e-05
+          ],
+          "selected_config": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "flex_context": {
+          "primary_observed_mse_by_query": [
+            0.00019256305541261328,
+            0.00012783355170666638
+          ],
+          "secondary_latent_mse_by_query": [
+            3.347779200397032e-05,
+            1.1485801569714806e-05
+          ],
+          "selected_config": {
+            "width": 8,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "flex_context"
+          }
+        },
+        "direct_reports": {
+          "primary_observed_mse_by_query": [
+            0.00019193477059602408,
+            0.00014993397877448335
+          ],
+          "secondary_latent_mse_by_query": [
+            2.3253437125433973e-05,
+            2.2226888748231734e-05
+          ],
+          "selected_config": {
+            "ridge": 1.0
+          }
+        }
+      },
+      "secondary_oracle_observed_mse_by_query": [
+        0.00018044939971483836,
+        0.00013134514463797236
+      ],
+      "primary_gate": {
+        "decision": "STOP_ARTIFICIAL_STRONG_CONTROL_ABSORPTION",
+        "contrasts": {
+          "site_mixture": {
+            "candidate_minus_control_mean": [
+              0.0,
+              0.0
+            ],
+            "descriptive_familywise_percentile_lower": [
+              0.0,
+              0.0
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0,
+              0.0
+            ],
+            "patient_wins_by_query": [
+              0,
+              0
+            ]
+          },
+          "expected_log": {
+            "candidate_minus_control_mean": [
+              0.0,
+              0.0
+            ],
+            "descriptive_familywise_percentile_lower": [
+              0.0,
+              0.0
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0,
+              0.0
+            ],
+            "patient_wins_by_query": [
+              0,
+              0
+            ]
+          },
+          "mean_field": {
+            "candidate_minus_control_mean": [
+              0.0,
+              0.0
+            ],
+            "descriptive_familywise_percentile_lower": [
+              0.0,
+              0.0
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0,
+              0.0
+            ],
+            "patient_wins_by_query": [
+              0,
+              0
+            ]
+          },
+          "pooled_feature": {
+            "candidate_minus_control_mean": [
+              0.0,
+              0.0
+            ],
+            "descriptive_familywise_percentile_lower": [
+              0.0,
+              0.0
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0,
+              0.0
+            ],
+            "patient_wins_by_query": [
+              0,
+              0
+            ]
+          },
+          "native": {
+            "candidate_minus_control_mean": [
+              0.0,
+              0.0
+            ],
+            "descriptive_familywise_percentile_lower": [
+              0.0,
+              0.0
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0,
+              0.0
+            ],
+            "patient_wins_by_query": [
+              0,
+              0
+            ]
+          },
+          "MAP": {
+            "candidate_minus_control_mean": [
+              0.0,
+              0.0
+            ],
+            "descriptive_familywise_percentile_lower": [
+              0.0,
+              0.0
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0,
+              0.0
+            ],
+            "patient_wins_by_query": [
+              0,
+              0
+            ]
+          },
+          "flex_context": {
+            "candidate_minus_control_mean": [
+              -1.3829102147714277e-05,
+              -2.29070647870746e-06
+            ],
+            "descriptive_familywise_percentile_lower": [
+              -4.6990195134565884e-05,
+              -3.7791192144928845e-05
+            ],
+            "descriptive_familywise_percentile_upper": [
+              1.529443311356583e-05,
+              2.8614926748649983e-05
+            ],
+            "patient_wins_by_query": [
+              18,
+              14
+            ]
+          },
+          "direct_reports": {
+            "candidate_minus_control_mean": [
+              -1.3200817331124982e-05,
+              -2.4391133546524432e-05
+            ],
+            "descriptive_familywise_percentile_lower": [
+              -6.728188961835948e-05,
+              -0.00010169103912510054
+            ],
+            "descriptive_familywise_percentile_upper": [
+              4.6053095327142035e-05,
+              4.0562448441068346e-05
+            ],
+            "patient_wins_by_query": [
+              15,
+              14
+            ]
+          }
+        },
+        "method": "2000 paired-patient bootstrap, Bonferroni percentile tails over16 differences; descriptive only",
+        "seed": 610151,
+        "all_supportive_means_strictly_better": false
+      },
+      "pseudo_patient_test_count": 24,
+      "selected_configs": {
+        "joint": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "site_mixture": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "expected_log": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "mean_field": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "pooled_feature": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "native": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "MAP": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "flex_context": {
+          "width": 8,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "flex_context"
+        },
+        "direct_reports": {
+          "ridge": 1.0
+        }
+      }
+    },
+    "shared_shift_piecewise": {
+      "arms": {
+        "joint": {
+          "primary_observed_mse_by_query": [
+            0.0009254179110116698,
+            0.00039083354564449523
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0003963628822465771,
+            4.284124461811247e-05
+          ],
+          "selected_config": {
+            "width": 8,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "site_mixture": {
+          "primary_observed_mse_by_query": [
+            0.0009171611939542863,
+            0.0003925657740429509
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0003867268396011248,
+            4.678975789543157e-05
+          ],
+          "selected_config": {
+            "width": 4,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "expected_log": {
+          "primary_observed_mse_by_query": [
+            0.0005528369144931364,
+            0.0002975304956739107
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0001596323136217541,
+            1.9831145573386892e-05
+          ],
+          "selected_config": {
+            "width": 4,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "mean_field": {
+          "primary_observed_mse_by_query": [
+            0.0006872152697794885,
+            0.0003079722687600033
+          ],
+          "secondary_latent_mse_by_query": [
+            0.00022884120031962054,
+            3.950614263956287e-05
+          ],
+          "selected_config": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "pooled_feature": {
+          "primary_observed_mse_by_query": [
+            0.0006234553828532808,
+            0.00031298841191051925
+          ],
+          "secondary_latent_mse_by_query": [
+            0.00018895092289663185,
+            2.0585929414989174e-05
+          ],
+          "selected_config": {
+            "width": 4,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "native": {
+          "primary_observed_mse_by_query": [
+            0.0005558029636240352,
+            0.00035153551881585257
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0001865599723764283,
+            5.7713560538378905e-05
+          ],
+          "selected_config": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "MAP": {
+          "primary_observed_mse_by_query": [
+            0.0008048723012858733,
+            0.00036508222545193644
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0003085372967935101,
+            2.6702003834217665e-05
+          ],
+          "selected_config": {
+            "width": 8,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "flex_context": {
+          "primary_observed_mse_by_query": [
+            0.0006538216008630961,
+            0.00037584446142077216
+          ],
+          "secondary_latent_mse_by_query": [
+            0.00021325371198986276,
+            7.400031760968504e-05
+          ],
+          "selected_config": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "flex_context"
+          }
+        },
+        "direct_reports": {
+          "primary_observed_mse_by_query": [
+            0.0009569270539624255,
+            0.0003917442261920064
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0007838595746523713,
+            0.00020595314374830215
+          ],
+          "selected_config": {
+            "ridge": 1.0
+          }
+        }
+      },
+      "secondary_oracle_observed_mse_by_query": [
+        0.000431884045892203,
+        0.00027658935726542915
+      ],
+      "primary_gate": {
+        "decision": "STOP_ARTIFICIAL_STRONG_CONTROL_ABSORPTION",
+        "contrasts": {
+          "site_mixture": {
+            "candidate_minus_control_mean": [
+              8.256717057383948e-06,
+              -1.732228398455729e-06
+            ],
+            "descriptive_familywise_percentile_lower": [
+              -0.00018778869269131602,
+              -8.010792354136281e-05
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0002136594717579354,
+              0.00010498341282955821
+            ],
+            "patient_wins_by_query": [
+              11,
+              12
+            ]
+          },
+          "expected_log": {
+            "candidate_minus_control_mean": [
+              0.0003725809965185337,
+              9.330304997058444e-05
+            ],
+            "descriptive_familywise_percentile_lower": [
+              0.00014286980300536227,
+              1.7028430618262863e-05
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0006608850878495439,
+              0.0002015378510041773
+            ],
+            "patient_wins_by_query": [
+              2,
+              8
+            ]
+          },
+          "mean_field": {
+            "candidate_minus_control_mean": [
+              0.0002382026412321814,
+              8.286127688449185e-05
+            ],
+            "descriptive_familywise_percentile_lower": [
+              4.6544862554840514e-05,
+              -4.409341437485369e-05
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0004889501783405424,
+              0.00021329240853474013
+            ],
+            "patient_wins_by_query": [
+              6,
+              9
+            ]
+          },
+          "pooled_feature": {
+            "candidate_minus_control_mean": [
+              0.0003019625281583893,
+              7.7845133733976e-05
+            ],
+            "descriptive_familywise_percentile_lower": [
+              8.722195940331608e-05,
+              5.331323628624766e-06
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0005734132741955642,
+              0.00015977237205957732
+            ],
+            "patient_wins_by_query": [
+              6,
+              7
+            ]
+          },
+          "native": {
+            "candidate_minus_control_mean": [
+              0.000369614947387635,
+              3.9298026828642595e-05
+            ],
+            "descriptive_familywise_percentile_lower": [
+              7.2462461509580875e-06,
+              -0.00011168763647037241
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0007959217025737098,
+              0.00020185945267283003
+            ],
+            "patient_wins_by_query": [
+              8,
+              11
+            ]
+          },
+          "MAP": {
+            "candidate_minus_control_mean": [
+              0.0001205456097257966,
+              2.5751320192558714e-05
+            ],
+            "descriptive_familywise_percentile_lower": [
+              1.9804838372471024e-05,
+              -1.2937434047102984e-05
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0002531371079906807,
+              7.323214461878662e-05
+            ],
+            "patient_wins_by_query": [
+              4,
+              9
+            ]
+          },
+          "flex_context": {
+            "candidate_minus_control_mean": [
+              0.0002715963101485739,
+              1.4989084223722941e-05
+            ],
+            "descriptive_familywise_percentile_lower": [
+              3.702612360265176e-05,
+              -0.00014640221034369647
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.000568406781601147,
+              0.00014048732591619931
+            ],
+            "patient_wins_by_query": [
+              5,
+              8
+            ]
+          },
+          "direct_reports": {
+            "candidate_minus_control_mean": [
+              -3.150914295075554e-05,
+              -9.106805475112956e-07
+            ],
+            "descriptive_familywise_percentile_lower": [
+              -0.001186603814665514,
+              -0.00037950441637620035
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0008901630767955596,
+              0.0002825452631237279
+            ],
+            "patient_wins_by_query": [
+              13,
+              11
+            ]
+          }
+        },
+        "method": "2000 paired-patient bootstrap, Bonferroni percentile tails over16 differences; descriptive only",
+        "seed": 610151,
+        "all_supportive_means_strictly_better": false
+      },
+      "pseudo_patient_test_count": 24,
+      "selected_configs": {
+        "joint": {
+          "width": 8,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "site_mixture": {
+          "width": 4,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "expected_log": {
+          "width": 4,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "mean_field": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "pooled_feature": {
+          "width": 4,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "native": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "MAP": {
+          "width": 8,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "flex_context": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "flex_context"
+        },
+        "direct_reports": {
+          "ridge": 1.0
+        }
+      }
+    },
+    "local_warp_smooth": {
+      "arms": {
+        "joint": {
+          "primary_observed_mse_by_query": [
+            0.0007388996173024165,
+            0.00043917740037678166
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0007053461805360734,
+            0.00041419228583321546
+          ],
+          "selected_config": {
+            "width": 4,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "site_mixture": {
+          "primary_observed_mse_by_query": [
+            0.0010397856823958548,
+            0.0005568335711340125
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0009853709068892173,
+            0.0004925082675846993
+          ],
+          "selected_config": {
+            "width": 4,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "expected_log": {
+          "primary_observed_mse_by_query": [
+            0.0008739785650066521,
+            0.0006177351852789561
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0008548080326381942,
+            0.0005342038725742179
+          ],
+          "selected_config": {
+            "width": 8,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "mean_field": {
+          "primary_observed_mse_by_query": [
+            0.0009871779140872463,
+            0.0006939372287952839
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0009478739555536039,
+            0.0005955996030735619
+          ],
+          "selected_config": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "pooled_feature": {
+          "primary_observed_mse_by_query": [
+            0.0009313102421624448,
+            0.000640609453733742
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0008754582125706558,
+            0.0005369133927016264
+          ],
+          "selected_config": {
+            "width": 8,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "native": {
+          "primary_observed_mse_by_query": [
+            0.0008595602098192376,
+            0.0005701878276356825
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0008624639763612963,
+            0.0005024940056327563
+          ],
+          "selected_config": {
+            "width": 4,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "MAP": {
+          "primary_observed_mse_by_query": [
+            0.000762191260509608,
+            0.0003677718990775952
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0007434959225051455,
+            0.0003496737676255035
+          ],
+          "selected_config": {
+            "width": 4,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "flex_context": {
+          "primary_observed_mse_by_query": [
+            0.0011384927153362935,
+            0.0005255010894879288
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0011284056090128563,
+            0.000581029103620908
+          ],
+          "selected_config": {
+            "width": 16,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "flex_context"
+          }
+        },
+        "direct_reports": {
+          "primary_observed_mse_by_query": [
+            0.0010817538794012864,
+            0.0008610217146490833
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0009907932094932424,
+            0.000647565003045776
+          ],
+          "selected_config": {
+            "ridge": 1.0
+          }
+        }
+      },
+      "secondary_oracle_observed_mse_by_query": [
+        0.0003192798935692499,
+        0.00023333490326734628
+      ],
+      "primary_gate": {
+        "decision": "STOP_ARTIFICIAL_STRONG_CONTROL_ABSORPTION",
+        "contrasts": {
+          "site_mixture": {
+            "candidate_minus_control_mean": [
+              -0.0003008860650934383,
+              -0.00011765617075723104
+            ],
+            "descriptive_familywise_percentile_lower": [
+              -0.0007795276468809923,
+              -0.0003225718881199239
+            ],
+            "descriptive_familywise_percentile_upper": [
+              4.7298622991491965e-05,
+              7.518748470874189e-05
+            ],
+            "patient_wins_by_query": [
+              15,
+              12
+            ]
+          },
+          "expected_log": {
+            "candidate_minus_control_mean": [
+              -0.00013507894770423538,
+              -0.0001785577849021746
+            ],
+            "descriptive_familywise_percentile_lower": [
+              -0.0006651954090809703,
+              -0.0005171107413817651
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.00025459123184669,
+              0.00010699633032393567
+            ],
+            "patient_wins_by_query": [
+              12,
+              12
+            ]
+          },
+          "mean_field": {
+            "candidate_minus_control_mean": [
+              -0.00024827829678483016,
+              -0.0002547598284185024
+            ],
+            "descriptive_familywise_percentile_lower": [
+              -0.000989571244374776,
+              -0.0007398892494066916
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.00023549225235616612,
+              8.765453982534976e-05
+            ],
+            "patient_wins_by_query": [
+              13,
+              13
+            ]
+          },
+          "pooled_feature": {
+            "candidate_minus_control_mean": [
+              -0.00019241062486002807,
+              -0.00020143205335696043
+            ],
+            "descriptive_familywise_percentile_lower": [
+              -0.0007385009588514058,
+              -0.0006021422854199544
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0002566746314106168,
+              0.00012922546840136347
+            ],
+            "patient_wins_by_query": [
+              11,
+              12
+            ]
+          },
+          "native": {
+            "candidate_minus_control_mean": [
+              -0.00012066059251682112,
+              -0.00013101042725890106
+            ],
+            "descriptive_familywise_percentile_lower": [
+              -0.0007633447697681566,
+              -0.00045599587137634846
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.00032940751425691796,
+              0.00015270522683707408
+            ],
+            "patient_wins_by_query": [
+              13,
+              13
+            ]
+          },
+          "MAP": {
+            "candidate_minus_control_mean": [
+              -2.3291643207191692e-05,
+              7.140550129918627e-05
+            ],
+            "descriptive_familywise_percentile_lower": [
+              -0.00035074580573177315,
+              -0.00014602286916928515
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0004275644020864563,
+              0.0004442791596508174
+            ],
+            "patient_wins_by_query": [
+              12,
+              15
+            ]
+          },
+          "flex_context": {
+            "candidate_minus_control_mean": [
+              -0.00039959309803387746,
+              -8.632368911114725e-05
+            ],
+            "descriptive_familywise_percentile_lower": [
+              -0.0009877601551824713,
+              -0.00042323893703994736
+            ],
+            "descriptive_familywise_percentile_upper": [
+              4.9275241341542974e-05,
+              0.0002687067604778079
+            ],
+            "patient_wins_by_query": [
+              11,
+              13
+            ]
+          },
+          "direct_reports": {
+            "candidate_minus_control_mean": [
+              -0.00034285426209886986,
+              -0.0004218443142723018
+            ],
+            "descriptive_familywise_percentile_lower": [
+              -0.001033729614764761,
+              -0.0008928635535312798
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0002498803473084059,
+              0.00011493820464189375
+            ],
+            "patient_wins_by_query": [
+              12,
+              14
+            ]
+          }
+        },
+        "method": "2000 paired-patient bootstrap, Bonferroni percentile tails over16 differences; descriptive only",
+        "seed": 610151,
+        "all_supportive_means_strictly_better": false
+      },
+      "pseudo_patient_test_count": 24,
+      "selected_configs": {
+        "joint": {
+          "width": 4,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "site_mixture": {
+          "width": 4,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "expected_log": {
+          "width": 8,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "mean_field": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "pooled_feature": {
+          "width": 8,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "native": {
+          "width": 4,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "MAP": {
+          "width": 4,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "flex_context": {
+          "width": 16,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "flex_context"
+        },
+        "direct_reports": {
+          "ridge": 1.0
+        }
+      }
+    },
+    "nonlinear_depth": {
+      "arms": {
+        "joint": {
+          "primary_observed_mse_by_query": [
+            0.0017030664142042313,
+            0.0007063562555156983
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0015526302046437828,
+            0.0005952442483341864
+          ],
+          "selected_config": {
+            "width": 4,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "site_mixture": {
+          "primary_observed_mse_by_query": [
+            0.0016159109392099799,
+            0.0011595814855706146
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0013620769458173353,
+            0.001015744516126086
+          ],
+          "selected_config": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "expected_log": {
+          "primary_observed_mse_by_query": [
+            0.0013844741400239754,
+            0.0007119263043581969
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0012136194274995503,
+            0.0006061198048395424
+          ],
+          "selected_config": {
+            "width": 4,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "mean_field": {
+          "primary_observed_mse_by_query": [
+            0.002093532868643951,
+            0.0012078688775926133
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0018445170801518875,
+            0.0010693379029015277
+          ],
+          "selected_config": {
+            "width": 8,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "pooled_feature": {
+          "primary_observed_mse_by_query": [
+            0.001588977118489416,
+            0.0005685121488412352
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0013886613198640903,
+            0.0004763114904916244
+          ],
+          "selected_config": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "native": {
+          "primary_observed_mse_by_query": [
+            0.0017779681909817111,
+            0.0010692831216584894
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0014274886581362581,
+            0.0009282445759904952
+          ],
+          "selected_config": {
+            "width": 4,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "MAP": {
+          "primary_observed_mse_by_query": [
+            0.0017693693834625699,
+            0.0009355810621228147
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0017079958054222741,
+            0.0008597300760080596
+          ],
+          "selected_config": {
+            "width": 4,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          }
+        },
+        "flex_context": {
+          "primary_observed_mse_by_query": [
+            0.0014521032515093268,
+            0.0008834767741769067
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0011924960119142664,
+            0.0007649838603438643
+          ],
+          "selected_config": {
+            "width": 16,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "flex_context"
+          }
+        },
+        "direct_reports": {
+          "primary_observed_mse_by_query": [
+            0.0011036429891332974,
+            0.0016491536654477466
+          ],
+          "secondary_latent_mse_by_query": [
+            0.0009904340341023471,
+            0.0015373628929171235
+          ],
+          "selected_config": {
+            "ridge": 0.1
+          }
+        }
+      },
+      "secondary_oracle_observed_mse_by_query": [
+        0.00021697246379208312,
+        0.000128030312119449
+      ],
+      "primary_gate": {
+        "decision": "STOP_ARTIFICIAL_STRONG_CONTROL_ABSORPTION",
+        "contrasts": {
+          "site_mixture": {
+            "candidate_minus_control_mean": [
+              8.715547499425151e-05,
+              -0.0004532252300549166
+            ],
+            "descriptive_familywise_percentile_lower": [
+              -0.0013039166563686483,
+              -0.0009352519774760528
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0011002912949305173,
+              0.00010381014514788298
+            ],
+            "patient_wins_by_query": [
+              9,
+              18
+            ]
+          },
+          "expected_log": {
+            "candidate_minus_control_mean": [
+              0.0003185922741802557,
+              -5.570048842498629e-06
+            ],
+            "descriptive_familywise_percentile_lower": [
+              -0.0005542534524219852,
+              -0.0007056913757479362
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0012656147145855246,
+              0.0005392018235572487
+            ],
+            "patient_wins_by_query": [
+              10,
+              13
+            ]
+          },
+          "mean_field": {
+            "candidate_minus_control_mean": [
+              -0.0003904664544397193,
+              -0.0005015126220769152
+            ],
+            "descriptive_familywise_percentile_lower": [
+              -0.0020622485491928206,
+              -0.0014699158344818088
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0009613498887099119,
+              0.00041838351904058935
+            ],
+            "patient_wins_by_query": [
+              12,
+              14
+            ]
+          },
+          "pooled_feature": {
+            "candidate_minus_control_mean": [
+              0.00011408929571481547,
+              0.00013784410667446302
+            ],
+            "descriptive_familywise_percentile_lower": [
+              -0.0012265422676882086,
+              -0.0005280245908965754
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0012007446331149872,
+              0.0007928668768797194
+            ],
+            "patient_wins_by_query": [
+              10,
+              11
+            ]
+          },
+          "native": {
+            "candidate_minus_control_mean": [
+              -7.490177677747999e-05,
+              -0.0003629268661427913
+            ],
+            "descriptive_familywise_percentile_lower": [
+              -0.0014507610559004861,
+              -0.0012625436932372032
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0012844055475732619,
+              0.00045292641901586934
+            ],
+            "patient_wins_by_query": [
+              9,
+              15
+            ]
+          },
+          "MAP": {
+            "candidate_minus_control_mean": [
+              -6.63029692583381e-05,
+              -0.00022922480660711613
+            ],
+            "descriptive_familywise_percentile_lower": [
+              -0.0011739808088945224,
+              -0.0010296945742991567
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0010434500003220096,
+              0.0005445834075768823
+            ],
+            "patient_wins_by_query": [
+              14,
+              15
+            ]
+          },
+          "flex_context": {
+            "candidate_minus_control_mean": [
+              0.0002509631626949046,
+              -0.0001771205186612087
+            ],
+            "descriptive_familywise_percentile_lower": [
+              -0.0011546982945721536,
+              -0.0010148682130763813
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0014275591684383788,
+              0.0006968624471522058
+            ],
+            "patient_wins_by_query": [
+              9,
+              15
+            ]
+          },
+          "direct_reports": {
+            "candidate_minus_control_mean": [
+              0.000599423425070934,
+              -0.0009427974099320483
+            ],
+            "descriptive_familywise_percentile_lower": [
+              -0.0005701304153007253,
+              -0.002641876036032519
+            ],
+            "descriptive_familywise_percentile_upper": [
+              0.0018179795599713431,
+              0.00030013851960095843
+            ],
+            "patient_wins_by_query": [
+              8,
+              15
+            ]
+          }
+        },
+        "method": "2000 paired-patient bootstrap, Bonferroni percentile tails over16 differences; descriptive only",
+        "seed": 610151,
+        "all_supportive_means_strictly_better": false
+      },
+      "pseudo_patient_test_count": 24,
+      "selected_configs": {
+        "joint": {
+          "width": 4,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "site_mixture": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "expected_log": {
+          "width": 4,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "mean_field": {
+          "width": 8,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "pooled_feature": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "native": {
+          "width": 4,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "MAP": {
+          "width": 4,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "flex_context": {
+          "width": 16,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "flex_context"
+        },
+        "direct_reports": {
+          "ridge": 0.1
+        }
+      }
+    }
+  },
+  "card_sha256": "ebecb4542b988e230b8da69d9196f8647fa75a79bd27fde1dd68fa5cc24ca93b",
+  "artifacts": {
+    "aligned_glm__direct_reports.npz": {
+      "bytes": 5438,
+      "sha256": "22fad80c80e4830306550966eb337df8200d182b1ebeedd2c1581a91af43ac0c"
+    },
+    "aligned_glm__expected_log.pt": {
+      "bytes": 2912,
+      "sha256": "0994217449459203de5c1f6e778c4b95ff14e8015709391ac19b29708ad27ff7"
+    },
+    "aligned_glm__flex_context.pt": {
+      "bytes": 6112,
+      "sha256": "e0b09be62f1635f52197478d72d2b3c2ff320ef657b1ea22dc976ac7d1630d76"
+    },
+    "aligned_glm__joint.pt": {
+      "bytes": 2792,
+      "sha256": "930c45eefee7f28fc389f8de06f3114955cf80792f2d8166d11dabfd335ad883"
+    },
+    "aligned_glm__MAP.pt": {
+      "bytes": 2712,
+      "sha256": "42d605bd2b969e993cd1a9ec3a4b578de5867f90ebf42fb54db11b505042d56b"
+    },
+    "aligned_glm__mean_field.pt": {
+      "bytes": 2896,
+      "sha256": "b33ccc04147b142f77495f13f5a36d76d808d97988f26491c70ce66b8f1ed530"
+    },
+    "aligned_glm__native.pt": {
+      "bytes": 2800,
+      "sha256": "34f3a4c97cdc5a3c4e9c590c45af024e760d6ebea5d0b0f09a9d8adae5cd2076"
+    },
+    "aligned_glm__packet.npz": {
+      "bytes": 98176,
+      "sha256": "b4187508a8f194bd6ecfe0d5be2a0aa782046918b44ba96f8fdf89d11d518e58"
+    },
+    "aligned_glm__pooled_feature.pt": {
+      "bytes": 2928,
+      "sha256": "8d4c535de30355e584e70c2fd0d6e99b3844191592bf5a2bb8d757703b70d938"
+    },
+    "aligned_glm__predictions.npz": {
+      "bytes": 61827,
+      "sha256": "fe3e6579c80c735a39d24f300f8e71e5bd1c301cb0063a4835e8a02a644b0ddc"
+    },
+    "aligned_glm__selection.json": {
+      "bytes": 109179,
+      "sha256": "e06eff8296b3a732d1ffe8c98d90e1054d148bbe750638a598dd2a5c392cbe11"
+    },
+    "aligned_glm__site_mixture.pt": {
+      "bytes": 2912,
+      "sha256": "8df1ce3ca9fef19e72a45a1a96a86460c29f0a4ef0241364b28842a2fb6946b0"
+    },
+    "fit_journal.json": {
+      "bytes": 17469,
+      "sha256": "9f93fcd6916562f358bf10a660a6cf68defc12279e0bc32b5cade39d50d82489"
+    },
+    "invocation.json": {
+      "bytes": 171,
+      "sha256": "538300e43795b6076a692789c9b8bd3556020e6bfcb0ca58abd6e0ce2b900893"
+    },
+    "local_warp_smooth__direct_reports.npz": {
+      "bytes": 5733,
+      "sha256": "8110baca15ad35c57182f5f29c9442744d3b54df9ac639e99501eb26a747f1a2"
+    },
+    "local_warp_smooth__expected_log.pt": {
+      "bytes": 2960,
+      "sha256": "2659755c6da1308c51577c0f393a8406d1e745de5f74129f799a37889f5a600b"
+    },
+    "local_warp_smooth__flex_context.pt": {
+      "bytes": 9808,
+      "sha256": "cff09d1a03d62ed9afe808c1bfbfb5044c9503729f82f7ebe39a567adc7de1e2"
+    },
+    "local_warp_smooth__joint.pt": {
+      "bytes": 2584,
+      "sha256": "4a14629164e342eb74139451912817e182cea6fd77a0abc0bcb0e1d65366c859"
+    },
+    "local_warp_smooth__MAP.pt": {
+      "bytes": 2568,
+      "sha256": "efc499edfb1349953bda591e0b643667b018136cdc00b31fabe37eb6ca8a4d1d"
+    },
+    "local_warp_smooth__mean_field.pt": {
+      "bytes": 2944,
+      "sha256": "204901cb1ad7782b96808193665e76bd72c7be42d645ff9cba3c1b907d851567"
+    },
+    "local_warp_smooth__native.pt": {
+      "bytes": 2592,
+      "sha256": "fbfb96fffe98e42fc369e16521420d535d8b1e19d33afff736ea3b62b14fe0b2"
+    },
+    "local_warp_smooth__packet.npz": {
+      "bytes": 101642,
+      "sha256": "a8e448a427d1a27f2cb5864b978e1cb8a39d063e92f0883b9e767556942e341b"
+    },
+    "local_warp_smooth__pooled_feature.pt": {
+      "bytes": 2976,
+      "sha256": "4aa895aa2e7b774b11b18e05593468102c7224ce564419486122eb3284bfe7b2"
+    },
+    "local_warp_smooth__predictions.npz": {
+      "bytes": 61568,
+      "sha256": "904ce041a4ed35591ef90cdf2e8d203d77bb0a63b0e8a66e5b47533c763765c4"
+    },
+    "local_warp_smooth__selection.json": {
+      "bytes": 109188,
+      "sha256": "ada2c219b6de4497cc4f5ae4b51e211ec23bf09304eeb7764f192cde4f8e1dbc"
+    },
+    "local_warp_smooth__site_mixture.pt": {
+      "bytes": 2640,
+      "sha256": "783d2eb5d6ef4443aba33692d925ef823b1a581e0dfca5c4384c122628492bc1"
+    },
+    "nonlinear_depth__direct_reports.npz": {
+      "bytes": 5804,
+      "sha256": "cc7a26aff8e85a9c575fd2e645f4c9ad1bfc0efc33f234b6ceffc3e69ac6c913"
+    },
+    "nonlinear_depth__expected_log.pt": {
+      "bytes": 2624,
+      "sha256": "ce89ee6a00257ef371fb86743bb27938cd051f8b5377a8b29984f4de1c01d4d2"
+    },
+    "nonlinear_depth__flex_context.pt": {
+      "bytes": 9792,
+      "sha256": "237263111ef2105dd68e0d1a6c9d639d28aa678f0171d665381890de910e1c9b"
+    },
+    "nonlinear_depth__joint.pt": {
+      "bytes": 2568,
+      "sha256": "7fe7e4cd7ba619508177c39e24916e3041410da055d583e5c326627b0422dfd3"
+    },
+    "nonlinear_depth__MAP.pt": {
+      "bytes": 2488,
+      "sha256": "d864e743b51ef093e9b2886769a4c5c1c4ef2fde4e6fe4cf70f0bce148c0e6d2"
+    },
+    "nonlinear_depth__mean_field.pt": {
+      "bytes": 2928,
+      "sha256": "ee367557cab4599e8ea315b929dcb1a6b175c621bab02758dcb8032ec6d04cb7"
+    },
+    "nonlinear_depth__native.pt": {
+      "bytes": 2576,
+      "sha256": "4a77e036d6824c886eb6c019216090b60d68eab8e4cba0be9c617927c43021f6"
+    },
+    "nonlinear_depth__packet.npz": {
+      "bytes": 102207,
+      "sha256": "1c463038ad82d30f371d957841915edd934a2fe8effa3d309b89b950110fdda6"
+    },
+    "nonlinear_depth__pooled_feature.pt": {
+      "bytes": 2960,
+      "sha256": "51617319681543c2c8fc5290fa796c6eecd79c594faa8f9708ed762bfe52ec4b"
+    },
+    "nonlinear_depth__predictions.npz": {
+      "bytes": 61964,
+      "sha256": "983e4ea9fdab2604518aef8904c3fa5d7d04bb65494d3f85d8c4a7b65c866aa4"
+    },
+    "nonlinear_depth__selection.json": {
+      "bytes": 109148,
+      "sha256": "2bf444e35854f859e42e50999ab49de02ddb075cb9ccc931f7df8ec14cb662da"
+    },
+    "nonlinear_depth__site_mixture.pt": {
+      "bytes": 2944,
+      "sha256": "b02166138d8440043abed57c07dd3ad9954ff68a927b5837bd47eccdb85850ed"
+    },
+    "shared_shift_piecewise__direct_reports.npz": {
+      "bytes": 5761,
+      "sha256": "b4275bb4194410417b53c5b6f89677b3c8b967bce614547496993a87d106f6a3"
+    },
+    "shared_shift_piecewise__expected_log.pt": {
+      "bytes": 2680,
+      "sha256": "73158d3f62dc5bd00909f222ccc3cdaa685ebfcc9b9b9181ba37d19025c89cc7"
+    },
+    "shared_shift_piecewise__flex_context.pt": {
+      "bytes": 6200,
+      "sha256": "7dbbc63f411c5f172c360a6e834c00567a19af33e5cf00a26ff80ac8f2fec5f2"
+    },
+    "shared_shift_piecewise__joint.pt": {
+      "bytes": 2944,
+      "sha256": "80bf5f8f2f59a1f5f1221f0e6c93ece40afdaf5d3fc637c4dc380132671c154a"
+    },
+    "shared_shift_piecewise__MAP.pt": {
+      "bytes": 2928,
+      "sha256": "606efdc3a9d8daddf4cbf8fefcab50d5312ad99d7488deacc780b3bf92feb42f"
+    },
+    "shared_shift_piecewise__mean_field.pt": {
+      "bytes": 2984,
+      "sha256": "cb756546a52a10dd502416d06e758eb6f664f8a3eea9bdf9f9d9652c1819d545"
+    },
+    "shared_shift_piecewise__native.pt": {
+      "bytes": 2952,
+      "sha256": "574e825deefa441a339d777eaeacb0baf580180ed5e1bdb5e7c36dcd572e105d"
+    },
+    "shared_shift_piecewise__packet.npz": {
+      "bytes": 85630,
+      "sha256": "6918fd9df7af668d76e08a2f7a29f4840a9cdffde62b2fc673eeffed8c760f3c"
+    },
+    "shared_shift_piecewise__pooled_feature.pt": {
+      "bytes": 2696,
+      "sha256": "4927afa3ac487b81c17b94113af4fb36b7b5198690df6387fdfdbd1c723580ab"
+    },
+    "shared_shift_piecewise__predictions.npz": {
+      "bytes": 61442,
+      "sha256": "298b1b66b919d59c65088956023be06d6e2b2df4c5b7e6f32334fe9a98c02126"
+    },
+    "shared_shift_piecewise__selection.json": {
+      "bytes": 109199,
+      "sha256": "d60e994653f8664472b22571299aa514e6662b93a1214d80e75be1cf64502041"
+    },
+    "shared_shift_piecewise__site_mixture.pt": {
+      "bytes": 2680,
+      "sha256": "abc8f58ef28b801f3ab94db60d99f955df90bcac704731778d614965a5ab9397"
+    }
+  },
+  "startup_inclusive_wall_seconds": 45.46899999999732,
+  "startup_inclusive_cpu_seconds": 4.671875,
+  "max_sampled_rss_bytes": 492175360,
+  "memory_note": "sampled at run/fit boundaries; not continuous peak",
+  "real_patients": 0,
+  "new_real_RNA_reads": 0,
+  "ncal": 0,
+  "calibrated_claims": 0,
+  "real_efficacy": false
+}

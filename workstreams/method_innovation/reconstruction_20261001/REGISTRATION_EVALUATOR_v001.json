@@ -1,0 +1,182 @@
+{
+  "schema": "virtualst.reconstruction.registration_evaluator.v1",
+  "date": "2026-10-01",
+  "author": "/root/theory_readonly",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "stage": "prospective_correctness_only",
+  "independence": {
+    "candidate_original_author": false,
+    "candidate_implementation_read_or_called_for_truth": false,
+    "exposure": ["entire_USER_RESEARCH_PROMPT", "entire_PLAN4.51", "SELECTION_v001", "root_formula_API_messages"],
+    "architecture_blind": false,
+    "teacher": "independent ordinary explicit formulas; no fitted candidate output"
+  },
+  "recovery": {
+    "head": "d92d0b034d52062ef316e0b0f8c47254d27edd3b",
+    "full_prompt_sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "full_plan_version": "4.51",
+    "full_plan_sha256": "04b0125ffbfb69b232a3634d84d1546d63f9a2ee580ad3a4be1bc8201e5365df",
+    "agents_sha256": "dec48765891ca6931ddfd1c168ac35ee8734c0383913f30093b4e4e626f46044",
+    "bounded_truncation_recovery": true,
+    "additional_reads": ["AGENTS.md", "STATE D113 D114", "D034 D112 D113 D114", "complete METHOD_RECONSTRUCTION_HANDOFF_20261001_v001.md", "SELECTION_v001.md", "live Git"],
+    "central_receipt_owner": "root"
+  },
+  "model": {
+    "required_inherited_setting": "gpt-6.1-sol / ultra",
+    "fallback": false,
+    "independent_runtime_identity": null
+  },
+  "owned_files": [
+    "src/m1_registration_evaluator.py",
+    "tests/test_m1_registration_evaluator.py",
+    "workstreams/method_innovation/reconstruction_20261001/REGISTRATION_EVALUATOR_v001.md",
+    "workstreams/method_innovation/reconstruction_20261001/REGISTRATION_EVALUATOR_v001.json"
+  ],
+  "api": {
+    "features": "P,K=5,N,D=5",
+    "prior": "P,K=5",
+    "counts": "P,N",
+    "totals": "P,N",
+    "operators": "P,Q=2,N",
+    "truth_mean": "P,N; realized latent binomial pi; evaluator only",
+    "oracle_priorfield": "optional P,N; E[pi|legal image packet]; evaluator only",
+    "latent_delta": "optional P,N; evaluator only",
+    "metadata": ["unique patient_ids", "disjoint roles", "support_x", "shifts", "image_envelope", "scale=1"],
+    "deployment_whitelist": ["features", "prior", "patient_ids", "support_x", "shifts", "image_envelope", "scale"],
+    "supervision": "fit/tune counts, totals and operators; no oracle/latent truth",
+    "entry_points": ["EvaluatorConfig", "seed_bank", "geometry", "query_operators", "image_features", "image_prior", "field_fraction", "depth_totals", "prior_mean_field", "generate_packet", "validate_packet", "deployment_view", "supervision_view", "score_predictions", "fixed_fixture"]
+  },
+  "geometry": {
+    "main_roles": {"fit": 12, "tune": 6, "test": 24},
+    "fresh_roles": {"fit": 12, "tune": 0, "check": 24},
+    "sites": 32,
+    "x": "linspace(-1,1,N)",
+    "h": "2/(N-1)",
+    "shifts": "(-2,-1,0,1,2)*h",
+    "image_envelope": [-1.5, 1.5],
+    "feature_channels": ["u-landmark", "sin(2*pi*u+phase)", "cos(2*pi*u+phase)", "G", "native_x"],
+    "G": "tanh(.8*cos(phase)+.5*landmark)",
+    "image_parameters": {"landmark": "Uniform(-.25,.25)", "phase": "Uniform(-pi,pi)"},
+    "oracle_image_information": "phase and landmark algebraically determined by bank; no extra hidden H&E variable",
+    "rho": "one-hot center for aligned; otherwise softmax(-((k-2)-.8G)^2/.9)"
+  },
+  "regimes": [
+    {
+      "id": "aligned_glm",
+      "role": "aligned_null",
+      "teacher": "sigmoid(-2.8+1.2*d+.65*t+.35*G)",
+      "nuisance": "delta_i=0",
+      "N": "64",
+      "prediction": "registration unnecessary; one-hot modes exact identities if same numerical details"
+    },
+    {
+      "id": "shared_shift_piecewise",
+      "role": "supportive_hypothesis",
+      "teacher": ".03+.22*1[d>=0]+.07*1[.28<=d<=.55]+.015*(1+G)",
+      "nuisance": "one delta_p drawn from H&E-only rho; shared across all sites",
+      "N": "64",
+      "prediction": "joint fitting may use dependent pairing evidence; finite gain unestablished"
+    },
+    {
+      "id": "local_warp_smooth",
+      "role": "nonrigid_and_per_site_adverse",
+      "teacher": ".02+.30*sigmoid(-.8+1.3*sin(3*pi*d)+.5*t+.4*G)",
+      "nuisance": ".09*a*sin(pi*x)+.045*b2*cos(2*pi*x)+.5*h*j_i; a,b2 independent patient signs, j_i independent site signs, each equiprobable",
+      "N": "64",
+      "oracle": "per-site average over 8 a,b2,j sign combinations; shared a,b2 dependence retained for report variance",
+      "prediction": "shared-shift prior deliberately misspecified"
+    },
+    {
+      "id": "nonlinear_depth",
+      "role": "nonlinear_misspecification_plus_informative_depth_adverse",
+      "teacher": "sigmoid(-3+1.6*sin(3*pi*d)+t^2+.55*G*t-.45*d^2)",
+      "nuisance": "shared delta_p drawn from rho",
+      "N": "12+round(100*sigmoid(2*t_center+1.2*G-.7*d_center))",
+      "prediction": "X-only depth can alter misspecified count-weighted approximation; informative depth alone not universally biased under correct conditional binomial model"
+    }
+  ],
+  "fresh": {
+    "id": "fresh_smooth",
+    "teacher": "sigmoid(-2.7+.8*d+.6*cos(pi*d)+.35*G+.2*t)",
+    "nuisance": "shared delta_p~rho",
+    "N": 64,
+    "condition": "root frozen main-positive rule only",
+    "tuning": "none; same previously selected arm configurations",
+    "confirmation": false,
+    "guards": "fresh requires zero tune and fresh_main_signal=True; main zero-tune rejected before any RNG"
+  },
+  "seed_bank": {
+    "aligned_glm": 610101,
+    "shared_shift_piecewise": 610103,
+    "local_warp_smooth": 610107,
+    "nonlinear_depth": 610109,
+    "fresh_smooth": 610121,
+    "role_streams": "SeedSequence([seed,regime_index,role_index])"
+  },
+  "count_model": {
+    "realized_pi": "teacher(x_i+delta_i;H&E)",
+    "C_given_pi_N": "independent Binomial(N_i,pi_i) conditional on full nuisance and image",
+    "marginal_dependence": "shared patient nuisance induces count dependence",
+    "scale": 1,
+    "observed_fraction": "C/N then apply A; no log or CP10k",
+    "deployment_mean": "E[pi|X]=E[C/N|X] because N fixed or X-determined",
+    "oracle_shared": "sum_k rho_k*pi(x_i+s_k)",
+    "oracle_floor": "Var(A*pi|X)+E[sum_i A_i^2*pi_i*(1-pi_i)/N_i|X]",
+    "no_real_measurement_validity_claim": true
+  },
+  "evaluation": {
+    "operators": ["right-half mean minus left-half mean", "centered-x least-squares slope including intercept"],
+    "primary": "observed per-patient per-query squared report error against A(C/N)",
+    "secondary": "latent per-query squared report error against A*pi; query-average summary separately",
+    "paired_sign": "candidate minus EACH control; negative improves",
+    "retain": ["all full native fields", "all predicted reports", "all per-query losses", "every signed comparator pair", "unavailable slots and failure reasons", "resources"],
+    "future_score_API_currently_invoked": false,
+    "direct_reports": "same full bank/global descriptors/A weights, separate control status",
+    "oracle_fit_input": false
+  },
+  "root_precard_draft": {
+    "arms": 9,
+    "configs_each": 4,
+    "main_regimes": 4,
+    "main_fits": 144,
+    "conditional_fresh_fits": 9,
+    "maximum_fits": 153,
+    "primary_rival_query_pairs": 16,
+    "menu": ["shared marginal", "independent-site marginal", "expected-log jitter", "mean-field likelihood", "nominal native likelihood", "fit-only MAP registration", "larger same-stencil/context field", "augmented direct reports", "pooled-feature field"],
+    "mean_vs_pooled_difference": "mean-field averages predictions before likelihood; pooled-feature averages features before MLP",
+    "card_owner": "root after actual computational resource fixture",
+    "scientific_release_by_this_spec": false
+  },
+  "verification": {
+    "test_runtime": "Python312 unittest; bytecode writes disabled",
+    "initial_failure": "FileNotFoundError: evaluator source absent",
+    "latest_test_count": 10,
+    "latest_internal_seconds": 0.153,
+    "exit_code": 0,
+    "fixture": "3 literal patients (fit/tune/test),16 sites,no RNG or fit",
+    "tests": ["shape and role contract", "fixed query arithmetic", "support/stencil envelope", "count/prior/unique-ID rejection", "known teacher values", "finite-mixture oracle and blur", "image-only depth", "seed/family separation", "target-RNA/truth/query mutation exclusion", "views return copies", "fresh/main invalid-role guards before RNG"],
+    "scientific_generation": false,
+    "scientific_outcome_fit_score": false,
+    "scoring_API_executed": false,
+    "source_RNA_read": false,
+    "new_download_or_install": false,
+    "Git_mutation": false,
+    "generator_outcomes_verified": false
+  },
+  "precard_revision_notes": [
+    "initial checkpoint 12/6/24 all families changed prospectively to fresh12/0/24 by root; no outcomes drawn",
+    "root added distinct pooled-feature arm:8 to9;144main and153conditional maximum",
+    "cosine checkpoint refined to matching2*pi*u+phase so legal packet determines all oracle image parameters"
+  ],
+  "hashes": {
+    "src/m1_registration_evaluator.py": "52cf2909bbf46f0b1a8e9e6e769dccae46bcf11182cec1f8b261890ab8710356",
+    "tests/test_m1_registration_evaluator.py": "6bee8bf802c37d655c8269c49c3efdc3a155cdfbe3bcd0d6dc5608f841a05d54"
+  },
+  "limits_next": [
+    "independent source/teacher review",
+    "actual computational pilot and root immutable scientific card before draw/fit",
+    "one conditional fresh law only after frozen main signal",
+    "separately registered lawful real patient-held-out adaptive pilot",
+    "no real efficacy, physical registration calibration, final mainline, risk calibration, assay savings or publication claim"
+  ]
+}

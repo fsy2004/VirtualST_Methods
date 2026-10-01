@@ -1,0 +1,28 @@
+{
+  "schema": "virtualst.context_recovery.v1",
+  "recorded_utc": "2026-10-01T04:28:41.136235+00:00",
+  "owner": "01a0f525-5355-7d61-a950-b38cc6fddf7f",
+  "full_read": [
+    "USER_RESEARCH_PROMPT.md",
+    "PLAN.md",
+    "AGENTS.md",
+    "src/m1_soft_reference_learner.py",
+    "src/m1_soft_reference_data.py"
+  ],
+  "plan_version": "4.54",
+  "git_head": "d92d0b034d52062ef316e0b0f8c47254d27edd3b",
+  "hashes": {
+    "USER_RESEARCH_PROMPT.md": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "PLAN.md": "2d23870f01f09a5925401648a219e80059647c3985fd5eee5b23a6efedb084a5",
+    "STATE.md": "bd9cba51e80cde9423197c7613a103beb379d57e20bc6109f8cf3b56c7ed0277",
+    "DECISIONS.md": "e6fa1348428dc479b4c44679fb79213763987291ed1c200435bb82dae82ce315",
+    "AGENTS.md": "dec48765891ca6931ddfd1c168ac35ee8734c0383913f30093b4e4e626f46044",
+    "src/m1_soft_reference_learner.py": "ff60c969b81085ace314f91aa60217f73e517377ce4d9372495ed2c76c05a549",
+    "src/m1_soft_reference_data.py": "d3ea8a6eee437d7b66270ce054394f525627567e9e50058a974831d5e7f6a946",
+    "src/run_m1_soft_reference_real.py": "2c8d055370ca8f1f4be3bc75f2e112775d4023107cd8a47ec5242e33fdbe0fdb",
+    "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_IMPLEMENTATION_v001.md": "5f12a69db419794621d4337811fbef3b3db576ff905883caea731525b4eec672",
+    "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_CODE_REVIEW_v001.md": "bf6079986d09422c8d4a1fb7f8b85e00022db9cfa2589381ea0b0bc20add6735",
+    "workstreams/method_innovation/reconstruction_20261001/TUMOR_GRADIENT_MEASUREMENT_AUDIT_v001.md": "5168c963a7e931c9c855cdfbf1c319eb6d99d1836c8c39ea9362de780d873832"
+  },
+  "reconciliation": "Entire mandate/PLAN4.54/AGENTS independently untruncated; learner full in two bounded segments; current data adapter, final implementation/primitive review/accepted A-D measurement audit full read. STATE D118 and latest decisions/live dirty Git/acceptancev004 reconciled. Earlier combined tool truncation was repaired through separate reads; no truncated full-read claim. Sole root core/card/Git; reviewer active, all source authors frozen. E-H new numeric endpoints and real-model card remain closed; root runner deployment failure counters have an independently identified pre-card blocker. No scientific run or data-value action."
+}

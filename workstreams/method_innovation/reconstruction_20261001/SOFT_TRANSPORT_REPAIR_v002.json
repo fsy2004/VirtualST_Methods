@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "record": "SOFT_TRANSPORT_REPAIR_v002",
+  "created_utc": "2026-10-01 03:53:29 UTC",
+  "author": "discovery_readonly",
+  "scope": "D117 TR_SOFT_R1 SECOND CORRECTNESS ONLY; computational repair 2 of 2",
+  "model_requirement": "gpt-6.1-sol / ultra only; runtime identity not independently exposed",
+  "status": "DELIVERED_PENDING_INDEPENDENT_REVIEW",
+  "authorization": {
+    "review": "Independent theory-chat P2 diagnostic-label finding accepted by root",
+    "repair_number": 2,
+    "repair_limit": 2,
+    "additional_resource_fixture_invocations_authorized": 0,
+    "outer_learner_or_science_released": false
+  },
+  "recovery": {
+    "mandate_path": "USER_RESEARCH_PROMPT.md",
+    "mandate": {
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "bytes": 32877
+    },
+    "mandate_read_depth": "Entire 160 lines reread, bounded recovery after truncated initial output",
+    "plan_path": "PLAN.md",
+    "plan": {
+      "sha256": "9ff20051b00907f824c5f835ab9100f28312606526a883797f3d62cd19f3abb7",
+      "bytes": 23013
+    },
+    "plan_version": "4.53",
+    "plan_read_depth": "Entire 94 lines reread; 1-70 and 71-94",
+    "also_read": [
+      "AGENTS.md",
+      "STATE.md latest D117 entries",
+      "DECISIONS.md D117 lines918-922",
+      "live git status --short",
+      "entire active source and tests"
+    ],
+    "skill": "C:/Users/fsy/.agents/skills/receiving-code-review/SKILL.md",
+    "memory_lookup": "MEMORY.md targeted search returned no relevant hits; no memory facts used"
+  },
+  "finding": {
+    "old_role": "BASE_VALUE_OF_NUMERICALLY_FEASIBLE_HARD_PLAN",
+    "defect": "Hard diagnostic computes the base objective at each fresh hard iterate before column feasibility is guaranteed. An exhausted hard iterate must not be labelled feasible.",
+    "new_role": "BASE_VALUE_OF_HARD_ITERATE",
+    "all_materialized_hard_diagnostics_use_new_role": true,
+    "nonmaterializable_diagnostic_role": "UNAVAILABLE_UNDERFLOW",
+    "hard_gap_policy_unchanged": "UNAVAILABLE_HARD_APPROXIMATE_FEASIBILITY; duality_gap null",
+    "constrained_hard_objective": "transport_objective with kappa infinity remains infinity outside absolute marginal tolerance1e-12"
+  },
+  "underflow_clarification": {
+    "changed": "Solver docstring and underflow_policy/failure_reason now explicitly describe the current returned iterate, not the optimum.",
+    "analytic_counterexample_from_review": {
+      "cost": [
+        [
+          0,
+          900
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "mu": [
+        0.5,
+        0.5
+      ],
+      "nu": [
+        0.5,
+        0.5
+      ],
+      "tau": 1,
+      "kappa": "infinity",
+      "optimal_plan": "[[1/2-e,e],[e,1/2-e]], e=1/(2*(1+exp(450)))",
+      "reason": "All optimal entries are normal float64; the first returned fresh iterate can contain exp(-900)-scale mass and trigger the unchanged strict failure policy.",
+      "execution_by_this_repair": "Not executed; analytic reviewer example retained without a rescue/restart/temperature or numerical algorithm change"
+    }
+  },
+  "changed_files": [
+    "src/m1_soft_transport.py",
+    "tests/test_m1_soft_transport.py"
+  ],
+  "old_files": {
+    "source": {
+      "sha256": "1b1b255c49cb96a550512c6b16a1b4b763edb6d82369e6cfde454386abcbdc3d",
+      "bytes": 14288
+    },
+    "tests": {
+      "sha256": "dcdc47141072b3fe13c9f02e47689a1b4949263c7db4e1ae2e75db9396e74a62",
+      "bytes": 13522
+    }
+  },
+  "new_files": {
+    "source": {
+      "sha256": "68e12aba49fb29e360d369c6f9ee7fdb254e3cb46f42b609e286ea6252ecfab9",
+      "bytes": 14439
+    },
+    "tests": {
+      "sha256": "6d0fac38edbcdcf188af989bc83b21c5d36e3aec71c7188cf689202d57c8ded1",
+      "bytes": 14602
+    }
+  },
+  "exact_diff": {
+    "normalization": "Unified text diff after read_text newline normalization; SHA256 binds original/updated exact bytes.",
+    "source": "--- src/m1_soft_transport.py before repair2\n+++ src/m1_soft_transport.py after repair2\n@@ -126,15 +126,15 @@\n     if np.isinf(kappa):\n         separability = float(np.max(np.abs(g0-g0[:, :1]-g0[:1]+g0[0, 0])))\n         stat_residual = separability\n-        # This is the base value of the approximate hard plan. A finite primal\n-        # gap is not certified by tolerance-level marginal feasibility.\n+        # This is the base value of the hard iterate, which may be infeasible.\n+        # A finite primal gap is not certified by tolerance-level feasibility.\n         objective = transport_objective(pi, c, a, b, tau, 0.)\n         potential_b = g0[0]-g0[0, 0]\n         potential_a = g0[:, 0]+c.min(1)\n         dual = float(potential_a@a+potential_b@b-tau*(pi.sum()-a.sum()*b.sum()))\n         gap, raw_gap = None, None\n         gap_status = \"UNAVAILABLE_HARD_APPROXIMATE_FEASIBILITY\"\n-        objective_role = \"BASE_VALUE_OF_NUMERICALLY_FEASIBLE_HARD_PLAN\"\n+        objective_role = \"BASE_VALUE_OF_HARD_ITERATE\"\n     else:\n         g = g0+kappa*(np.log(q)-np.log(b))[None]\n         row_center = (pi*g).sum(1)/a\n@@ -171,8 +171,9 @@\n \n     One sweep updates u then v, and a fresh row projection precedes EVERY\n     diagnostic. No epsilon floors/annealing/restarts/outer optimization.\n-    Strict materialization policy: an active mass below the normal float64\n-    range is reported as NUMERICAL_UNDERFLOW, never a converged zero column.\n+    Strict materialization policy: a current iterate's active mass below the\n+    normal float64 range is reported as NUMERICAL_UNDERFLOW. This does not\n+    establish that the optimum is unmaterializable; no converged zero column.\n     Infinity is a separately labelled balanced entropic control.\n     \"\"\"\n     c, a, b, tau, kappa = _problem(cost, mu, nu, tau, kappa)\n@@ -193,7 +194,7 @@\n               \"mode\": \"hard_column_control\" if hard else \"finite_soft_columns\",\n               \"objective_evaluations\": 0, \"row_projections\": 0,\n               \"line_search_evaluations\": 0, \"dtype\": \"float64\",\n-              \"underflow_policy\": \"Reject unmaterializable or subnormal positive coupling; no epsilon/zeros\",\n+              \"underflow_policy\": \"Reject current iterate's unmaterializable or subnormal positive coupling; no claim about optimum; no epsilon/zeros\",\n               \"numerical_convergence_is_exact_theorem\": False}\n     if not np.isfinite(log_kernel).all():\n         common.update({\"status\": \"NUMERICAL_FAILURE\", \"failure_reason\": \"Cost/tau or row-offset arithmetic exceeded float64 log range\"})\n@@ -218,7 +219,7 @@\n         common[\"iterations\"] = iteration\n         common[\"row_projections\"] = 2*iteration  # update u and final output row projection\n         if diagnostic[\"materialization_failure\"]:\n-            common.update({\"status\": \"NUMERICAL_UNDERFLOW\", \"failure_reason\": \"Active positive mass is below reliable normal float64 range; no field released\"})\n+            common.update({\"status\": \"NUMERICAL_UNDERFLOW\", \"failure_reason\": \"Current iterate's active positive mass is below reliable normal float64 range; no claim about optimum; no field released\"})\n             return common\n         common[\"objective_evaluations\"] += 1\n         if not np.isfinite(diagnostic[\"objective\"]) or not np.isfinite(diagnostic[\"stationarity_residual\"]):\n",
+    "tests": "--- tests/test_m1_soft_transport.py before repair2\n+++ tests/test_m1_soft_transport.py after repair2\n@@ -112,6 +112,7 @@\n         np.testing.assert_allclose(hard[\"coupling\"].sum(1), self.mu, atol=1e-13)\n         np.testing.assert_allclose(hard[\"coupling\"].sum(0), self.nu, atol=1e-12)\n         self.assertLess(hard[\"hard_separability_residual\"], 1e-12)\n+        self.assertEqual(hard[\"objective_role\"], \"BASE_VALUE_OF_HARD_ITERATE\")\n         self.assertEqual(hard[\"gap_status\"], \"UNAVAILABLE_HARD_APPROXIMATE_FEASIBILITY\")\n         self.assertIsNone(hard[\"duality_gap\"])\n         large = solve_soft_transport(self.cost, self.mu, self.nu, .5, 1000., tol=1e-10)\n@@ -164,6 +165,23 @@\n         self.assertEqual(result[\"status\"], \"NUMERICAL_UNDERFLOW\")\n         self.assertIsNone(result[\"coupling\"])\n         self.assertTrue(np.isfinite(result[\"log_coupling\"]).all())\n+\n+    def test_hard_budget_exhaustion_labels_infeasible_iterate_truthfully(self):\n+        packet = predict_transport_field(self.cost, self.mu, self.nu, [.2,.8],\n+                                         .5, np.inf, maxiter=1, tol=1e-12)\n+        result = packet[\"solver\"]\n+        self.assertFalse(result[\"converged\"])\n+        self.assertEqual(result[\"status\"], \"MAXITER_EXHAUSTED\")\n+        self.assertEqual(result[\"iterations\"], 1)\n+        self.assertIsNone(packet[\"field\"])\n+        self.assertGreater(result[\"column_residual\"], .1)\n+        self.assertGreater(result[\"column_relative_residual\"], .5)\n+        self.assertEqual(result[\"objective_role\"], \"BASE_VALUE_OF_HARD_ITERATE\")\n+        self.assertTrue(np.isfinite(result[\"objective\"]))\n+        self.assertEqual(result[\"objective\"], transport_objective(\n+            result[\"coupling\"], self.cost, self.mu, self.nu, .5, 0.))\n+        self.assertEqual(transport_objective(\n+            result[\"coupling\"], self.cost, self.mu, self.nu, .5, np.inf), np.inf)\n \n     def test_log_entropy_base_avoids_product_underflow(self):\n         # mu*nu at(1,1) underflows, yet all optimal Pi entries remain normal.\n"
+  },
+  "invariants": {
+    "numeric_ast_unchanged_ignoring_string_contents": true,
+    "numeric_ast_check_scope": "Same Python AST shape, names, operators and non-string constants after ignoring string contents; exact diff independently shows only source comments/docstring/diagnostic strings changed.",
+    "resource_fixture_function_unchanged": true,
+    "resource_function_sha256_normalized_text": "9a3439186f833e4ddf6d828afc7cd8f6f1dbb19e3491112630120d341a3d7cfd",
+    "resource_fixture_invocations_this_repair": 0,
+    "resource_fixture_total_invocations_package": 1,
+    "objective_math_domain_scaling_and_readout_unchanged": true,
+    "source_numeric_operator_values_unchanged": true,
+    "frozen_files": [
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_IMPLEMENTATION_v001.md",
+        "before": {
+          "sha256": "484c60c5a44ff68ed59b070489f59964e8685a2b1c650b1bc9a1ace14f892ab5",
+          "bytes": 8604
+        },
+        "after": {
+          "sha256": "484c60c5a44ff68ed59b070489f59964e8685a2b1c650b1bc9a1ace14f892ab5",
+          "bytes": 8604
+        },
+        "unchanged": true
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_IMPLEMENTATION_v001.json",
+        "before": {
+          "sha256": "5244e408b42e85c18931fac7f5de30359ee4bbe21aaa29c73bc5615491d59336",
+          "bytes": 13000
+        },
+        "after": {
+          "sha256": "5244e408b42e85c18931fac7f5de30359ee4bbe21aaa29c73bc5615491d59336",
+          "bytes": 13000
+        },
+        "unchanged": true
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_NUMERICAL_SPEC_v001.md",
+        "before": {
+          "sha256": "2ba26b52bebcbb2f2c87bffb854629ebbaf6b20faa1606c9d1f172ae62589229",
+          "bytes": 16749
+        },
+        "after": {
+          "sha256": "2ba26b52bebcbb2f2c87bffb854629ebbaf6b20faa1606c9d1f172ae62589229",
+          "bytes": 16749
+        },
+        "unchanged": true
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_NUMERICAL_SPEC_v001.json",
+        "before": {
+          "sha256": "bffff9ef26afbba1ff6dfddfcfed71a1467aa94202362c85cdb1444ace977c5f",
+          "bytes": 18079
+        },
+        "after": {
+          "sha256": "bffff9ef26afbba1ff6dfddfcfed71a1467aa94202362c85cdb1444ace977c5f",
+          "bytes": 18079
+        },
+        "unchanged": true
+      }
+    ]
+  },
+  "targeted_regression": {
+    "name": "test_hard_budget_exhaustion_labels_infeasible_iterate_truthfully",
+    "fixed_inputs": "Existing literal self.cost=[[0,1],[2,.25]], mu=[.4,.6], nu=[.7,.3], tau=.5, kappa=infinity, maxiter1, tol1e-12, reference_values=[.2,.8]",
+    "assertions": [
+      "converged false",
+      "MAXITER_EXHAUSTED",
+      "iterations1",
+      "field null",
+      "column_residual>.1",
+      "column_relative_residual>.5",
+      "BASE_VALUE_OF_HARD_ITERATE",
+      "finite diagnostic base objective equals original kappa0 base objective",
+      "original constrained hard objective is infinity"
+    ]
+  },
+  "validation": {
+    "invocations_after_fix": 1,
+    "command": "C:/Users/fsy/AppData/Local/Programs/Python/Python312/python.exe -B -m unittest discover -s tests -p test_m1_soft_transport.py -v",
+    "exit_code": 0,
+    "tests": 14,
+    "unittest_seconds": 0.414,
+    "tool_command_wall_seconds": 2.8185174,
+    "full_actual_output": "test_budget_exhaustion_does_not_release_field (test_m1_soft_transport.SoftTransportBehavior.test_budget_exhaustion_does_not_release_field) ... ok\r\ntest_fresh_stationarity_gap_and_global_bias_identity (test_m1_soft_transport.SoftTransportBehavior.test_fresh_stationarity_gap_and_global_bias_identity) ... ok\r\ntest_hard_both_marginals_and_separability (test_m1_soft_transport.SoftTransportBehavior.test_hard_both_marginals_and_separability) ... ok\r\ntest_hard_budget_exhaustion_labels_infeasible_iterate_truthfully (test_m1_soft_transport.SoftTransportBehavior.test_hard_budget_exhaustion_labels_infeasible_iterate_truthfully) ... ok\r\ntest_independent_scalar_objective_and_gradient (test_m1_soft_transport.SoftTransportBehavior.test_independent_scalar_objective_and_gradient) ... ok\r\ntest_log_entropy_base_avoids_product_underflow (test_m1_soft_transport.SoftTransportBehavior.test_log_entropy_base_avoids_product_underflow) ... ok\r\ntest_mass_preserving_row_and_column_duplication (test_m1_soft_transport.SoftTransportBehavior.test_mass_preserving_row_and_column_duplication) ... ok\r\ntest_one_row_analytic_exponent_and_kappa0 (test_m1_soft_transport.SoftTransportBehavior.test_one_row_analytic_exponent_and_kappa0) ... ok\r\ntest_original_objective_two_independent_slsqp_oracles (test_m1_soft_transport.SoftTransportBehavior.test_original_objective_two_independent_slsqp_oracles) ... ok\r\ntest_permutation_and_row_cost_offset (test_m1_soft_transport.SoftTransportBehavior.test_permutation_and_row_cost_offset) ... ok\r\ntest_query_independent_bounded_fraction_readout_and_no_rna_api (test_m1_soft_transport.SoftTransportBehavior.test_query_independent_bounded_fraction_readout_and_no_rna_api) ... ok\r\ntest_small_tau_materialization_failure_is_truthful (test_m1_soft_transport.SoftTransportBehavior.test_small_tau_materialization_failure_is_truthful) ... ok\r\ntest_strict_domain_and_zero_rejection_without_epsilon (test_m1_soft_transport.SoftTransportBehavior.test_strict_domain_and_zero_rejection_without_epsilon) ... ok\r\ntest_zero_cost_base_measure_and_one_atom (test_m1_soft_transport.SoftTransportBehavior.test_zero_cost_base_measure_and_one_atom) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 14 tests in 0.414s\r\n\r\nOK\r\n",
+    "slsqp_correctness_oracle_invocations_this_suite": 2,
+    "slsqp_correctness_oracle_invocations_package_total": 8,
+    "slsqp_are_scientific_model_fits": false,
+    "new_failures_or_repairs": 0,
+    "resource_remeasurement": false
+  },
+  "attempt_ledger_addendum": [
+    {
+      "attempt": "Review accepted, static source inspection",
+      "result": "Unconditional hard objective label defect confirmed; no pre-fix numerical test rerun."
+    },
+    {
+      "attempt": "Authorized computational repair2/2",
+      "result": "Changed label/comments/underflow diagnostic text and added1 regression plus converged hard role assertion; numeric algorithm fixed."
+    },
+    {
+      "attempt": "Exactly one post-fix relevant suite invocation",
+      "result": "14 tests PASS in0.414s;2 direct SLSQP correctness oracles."
+    },
+    {
+      "attempt": "Read-only exact-byte hash/diff/AST/resource-function/frozen-file checks",
+      "result": "Passed; no solver/resource/science invocation."
+    }
+  ],
+  "boundaries": {
+    "resource_fixture_reruns": 0,
+    "scientific_data_generation": 0,
+    "scientific_model_fits": 0,
+    "scientific_report_comparisons": 0,
+    "outer_learner_or_reference_fits": 0,
+    "RNA_operations": 0,
+    "core_or_card_edits": 0,
+    "Git_mutations": 0,
+    "original_implementation_or_spec_edits": 0,
+    "remaining_computational_repairs": 0,
+    "source_and_tests_stopped_after_delivery": true,
+    "next_step": "Root independent reviewer verifies this delivery; no automatic algorithm rescue or science release."
+  }
+}

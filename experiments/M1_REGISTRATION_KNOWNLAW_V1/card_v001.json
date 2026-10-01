@@ -1,0 +1,110 @@
+{
+  "schema": "virtualst.registration_knownlaw_card.v1",
+  "id": "M1_REGISTRATION_KNOWNLAW_V1",
+  "recorded_utc": "2026-10-01T02:48:41.221109+00:00",
+  "status": "FROZEN_BEFORE_GENERATED_OUTCOMES",
+  "owner": "01a0f525-5355-7d61-a950-b38cc6fddf7f",
+  "parents": [
+    "DISC-P1",
+    "V1",
+    "REG_R1"
+  ],
+  "recovery": "manifests/context_recovery_hub_v058.json",
+  "source_locks": {
+    "src/m1_registration.py": "dab633f57d6eeaad9f05f528ea4d618bb8c512140917d4d5f7a1c33310cb9c80",
+    "src/m1_registration_evaluator.py": "52cf2909bbf46f0b1a8e9e6e769dccae46bcf11182cec1f8b261890ab8710356",
+    "src/m1_registration_direct.py": "5d955f39c595e48cd4c47b3681f7915ddec84ba78ac1aa1d91b6869c68dd159e",
+    "src/run_m1_registration_knownlaw.py": "1622f4900d5a143b15d4e62d4479dcbf38e3065589404dd1fb73be89dfaf3014",
+    "tests/test_m1_registration.py": "b75e2efaa63dc3c5112f1a0e6033992ec5090cd008f27711c6e53b101caf1039",
+    "tests/test_m1_registration_evaluator.py": "6bee8bf802c37d655c8269c49c3efdc3a155cdfbe3bcd0d6dc5608f841a05d54",
+    "tests/test_m1_registration_direct.py": "2b1ddab5f0a628f416bdf8584fbf6f3027c75112c57ad31262222ddc4e04b6d6",
+    "tests/test_m1_registration_runner.py": "4b7ba49b8e2f35b24d609c36762193b40dc71b973f3ce76d6ae45a2827543b18",
+    "protocols/M1_REGISTRATION_KNOWNLAW_v001.md": "b3bbfeec96d75362f58880ec82c96410679eccddbbaa9fd9b5fd48cc8c8b025c",
+    "workstreams/method_innovation/reconstruction_20261001/REGISTRATION_IMPLEMENTATION_v001.md": "ace1d75d3789401dc7cdba71c86db2150e6c1b4fa89cbeafe49482782c547ecc",
+    "workstreams/method_innovation/reconstruction_20261001/REGISTRATION_EVALUATOR_v001.md": "6ae7299c77932d1091cb54107b1e856ffe996c2543d3c64c248c215d779fdc43",
+    "workstreams/method_innovation/reconstruction_20261001/REGISTRATION_EVALUATOR_v001.json": "d4a8adf5e7cae47926758e554c3aa5a0d4346b4b6faabd59ae969f8f68e9b343",
+    "workstreams/method_innovation/reconstruction_20261001/SELECTION_v001.json": "972ad8efc89b604fbab4fba20bcd29e6aec24daca25d3e18c20ed737cf206c7d",
+    "workstreams/method_innovation/reconstruction_20261001/REGISTRATION_CODE_REVIEW_v001.md": "5ec4af191b437f2f7ac84c486b56856a02614f399b6758dc871c00300172b53a",
+    "workstreams/method_innovation/reconstruction_20261001/REGISTRATION_CODE_REVIEW_v001.json": "3b7a2b8b244c82bb5c6cf307b2b0fa246ea0ec3d64e5d2249c31976d7ad23c8d"
+  },
+  "regimes": [
+    "aligned_glm",
+    "shared_shift_piecewise",
+    "local_warp_smooth",
+    "nonlinear_depth"
+  ],
+  "seeds": {
+    "aligned_glm": 610101,
+    "shared_shift_piecewise": 610103,
+    "local_warp_smooth": 610107,
+    "nonlinear_depth": 610109,
+    "fresh_smooth": 610121
+  },
+  "arms": [
+    "joint",
+    "site_mixture",
+    "expected_log",
+    "mean_field",
+    "pooled_feature",
+    "native",
+    "MAP",
+    "flex_context",
+    "direct_reports"
+  ],
+  "patient_roles": [
+    12,
+    6,
+    24
+  ],
+  "native_sites": 32,
+  "shift_bank": [
+    -0.12903225806451613,
+    -0.06451612903225806,
+    0,
+    0.06451612903225806,
+    0.12903225806451613
+  ],
+  "feature_count": 5,
+  "scale": 1,
+  "primary": "patient-equal observed C/N right-minus-left and centered-x slope MSE, each query versus every8 rival",
+  "bootstrap_seed": 610151,
+  "fresh_bootstrap_seed": 610157,
+  "bootstrap_resamples": 2000,
+  "main_max_fits": 144,
+  "max_fits": 153,
+  "fresh_only_if": "ARTIFICIAL_SIGNAL using strict2-query mean improvements vs all8 controls and all16 descriptive upper bounds<0",
+  "fresh_roles": [
+    12,
+    0,
+    24
+  ],
+  "fresh_configs": "fixed supportive selected config eacharm; no tuning/refit of oldmodels",
+  "optimizer_max_iter_eval": 80,
+  "initializations_each_config": 1,
+  "line_search_budget": 0,
+  "invocations": 1,
+  "scientific_retries": 0,
+  "redesigns_inside_card": 0,
+  "wall_cap_seconds": 1200,
+  "cpu_cap_seconds": 600,
+  "memory_cap_bytes": 2147483648,
+  "output_cap_bytes": 67108864,
+  "resources_basis": {
+    "dummy_dimensions": [
+      4,
+      3,
+      8,
+      2
+    ],
+    "dummy_width": 4,
+    "dummy_fit_wall_seconds": 3.61549,
+    "dummy_cpu_seconds": 0.375,
+    "dummy_optimizer_wall_seconds": 0.1711,
+    "dummy_max_sampled_rss_bytes": 491921408,
+    "note": "ONE dummy fit, no report score; caps include conservative dimension/fit-count headroom, not a precise scaling prediction; sampledRSS is notcontinuouspeak"
+  },
+  "real_RNA_allowed": false,
+  "real_patients": 0,
+  "claim": "Limited artificial estimator signal orstop only; no biological efficacy/calibrated risk/physical registration correction/confirmation",
+  "failure_policy": "exclusivejournal retains partialfailure; no source/control/seed/endpoint retry in thiscard"
+}

@@ -1,0 +1,436 @@
+{
+  "schema": "virtualst.active_tasks.v1",
+  "updated_date": "2026-10-01 Asia/Shanghai",
+  "note": "D112 main transfer prepared and two user-owned scoped parallel chats created; all remain read-only until explicit release. Old AI advisory complete. No scientific process.",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "hub": {
+    "id": "01a0f525-5355-7d61-a950-b38cc6fddf7f",
+    "model": "gpt-6.1-sol",
+    "effort": "ultra",
+    "model_identity_basis": "Explicit create_thread arguments accepted; runtime identity unavailable",
+    "owns": [
+      "core",
+      "coordination integration",
+      "Git",
+      "review integration"
+    ],
+    "activation": "PREPARED_ONLY: initial read-only until predecessor explicit TRANSFER COMPLETE after sync",
+    "transfer": "coordination/hub/N3_PRINCIPAL_TRANSFER_v004.json",
+    "acceptance": "Successor writes a new versioned acceptance after actual recovery/release"
+  },
+  "active": [
+    {
+      "thread_id": "01a0f52c-1654-7880-b8bd-2b45824d77e0",
+      "title": "VirtualST 并行重构：AI 创新 Prompt 与发现循环",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "status": "READ_ONLY_UNTIL_EXPLICIT_TRANSFER_COMPLETE",
+      "scope": [
+        "workstreams/method_innovation/reconstruction_20261001/AI_DISCOVERY_LOOP_v001.md",
+        "workstreams/method_innovation/reconstruction_20261001/AI_DISCOVERY_LOOP_v001.json",
+        "literature/innovation_20261001/ai_reconstruction_sources_v001.jsonl",
+        "literature/innovation_20261001/ai_reconstruction_read_v001.md"
+      ],
+      "purpose": "Cross-criticism and evaluator-grounded prompt/discovery loop plus integrated plan advice; no duplicate first-generation source reading"
+    },
+    {
+      "thread_id": "01a0f52d-26f0-7f52-af1a-cae17eef822b",
+      "title": "VirtualST 并行重构：计算机理论与方法方案",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "status": "READ_ONLY_UNTIL_EXPLICIT_TRANSFER_COMPLETE",
+      "scope": [
+        "workstreams/method_innovation/reconstruction_20261001/CS_TASK_MECHANISMS_v001.md",
+        "workstreams/method_innovation/reconstruction_20261001/CS_TASK_MECHANISMS_v001.json",
+        "literature/innovation_20261001/theory_reconstruction_sources_v001.jsonl",
+        "literature/innovation_20261001/theory_reconstruction_read_v001.md"
+      ],
+      "purpose": "Independent theory/equivalence/null/adverse critique and complete method-plan reconstruction; no duplicate source acquisition"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "01a0d6d3-336f-73f0-a5ac-e74e7b11c480",
+      "scope": "C0-C9A historical method artifacts; no pending write task"
+    },
+    {
+      "id": "01a0d4d3-eeae-7600-a68f-9add1686e148",
+      "scope": "bootstrap read-only"
+    },
+    {
+      "agent": "/root/c9_code_review",
+      "scope": "C9_IMPLEMENTATION_REVIEW_v001.md/json"
+    },
+    {
+      "agent": "/root/cleanup_inventory_c10",
+      "scope": "C10_CLEANUP_INVENTORY_v001.md/json"
+    },
+    {
+      "id": "01a0d917-6631-7f70-82f1-92ff84f997a7",
+      "scope": "C10 reports/prompt, despite active new C11B scope"
+    },
+    {
+      "id": "01a0d6d3-3784-79b2-9f45-e92fd5e0ec1f",
+      "scope": "C9C allsource/config/results/tests/reports; no further runs"
+    },
+    {
+      "id": "01a0d931-7860-75b3-84ba-c15df534418c",
+      "scope": "coordination/hub/C11A_REPORT_PATH_IMPLEMENTATION_PROMPT.md",
+      "status": "complete_frozen_no_scientific_run"
+    },
+    {
+      "id": "01a0d917-6631-7f70-82f1-92ff84f997a7",
+      "scope": "coordination/hub/C11B_EXACT_METHOD_TEST_PROMPT.md",
+      "status": "complete_frozen_no_scientific_run"
+    },
+    {
+      "agent": "/root/c12_report_planning",
+      "scope": "C12 method MD/JSON",
+      "status": "complete_frozen_no_runs"
+    },
+    {
+      "agent": "/root/c12_method_check",
+      "scope": "C12 independent methodcheck MD/JSON",
+      "status": "complete_frozen_design_no_blocker_finalsource_pending"
+    },
+    {
+      "id": "01a0d931-7860-75b3-84ba-c15df534418c",
+      "scope": "C12 source/config/receipts/result and one saved-array diagnosis",
+      "status": "complete_frozen_UNCERTAIN_first_context"
+    },
+    {
+      "agent": "/root/c13_operational_revision",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "scope_card": "coordination/hub/C13_OPERATIONAL_REVISION_PROMPT.md",
+      "phase": "design-only, no scientific run/source/core/Git",
+      "status": "complete_frozen"
+    },
+    {
+      "agent": "/root/c13_common_acceleration",
+      "model": "gpt-6-sol",
+      "effort": "ultra",
+      "scope_card": "coordination/hub/C13A_COMMON_ACCELERATION_PROMPT.md",
+      "phase": "deterministic exactshared acceleration only, no scientificcontext",
+      "status": "complete_frozen"
+    },
+    {
+      "agent": "/root/c13_independent_review",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "scope": [
+        "coordination/hub/C13_INDEPENDENT_REVIEW_v001.md",
+        "coordination/hub/C13_INDEPENDENT_REVIEW_v001.json"
+      ],
+      "phase": "independent completion mathematics and final planner-source review only",
+      "scientific_runs": 0,
+      "checkpoint": "10 active minutes after mandatory recovery; source check waits for Sol readiness",
+      "dispatch_accepted": true,
+      "status": "complete_frozen_no_unresolved_planner_blocker"
+    },
+    {
+      "agent": "/root/c13_report_implementation",
+      "model": "gpt-6-sol",
+      "effort": "ultra",
+      "phase": "complete_frozen_no_further_source_or_science",
+      "scope_card": "coordination/hub/C13B_IMPLEMENTATION_PROMPT.md",
+      "status": "UNCERTAIN_primary_common_exhausted"
+    },
+    {
+      "agent": "/root/c14_bold_reconstruction",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "phase": "design_only_no_science_source_core_Git",
+      "scope_card": "coordination/hub/C14_BOLD_RECONSTRUCTION_PROMPT.md",
+      "dispatch_accepted": true,
+      "status": "complete_frozen"
+    },
+    {
+      "agent": "/root/c13_closeout_inventory",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "phase": "read_only_closed_C13_artifact_and_cleanup_inventory",
+      "scope": [
+        "coordination/hub/C13_CLOSEOUT_INVENTORY_v001.md",
+        "coordination/hub/C13_CLOSEOUT_INVENTORY_v001.json"
+      ],
+      "dispatch_accepted": true,
+      "status": "complete_frozen"
+    },
+    {
+      "agent": "/root/c14_method_review",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "phase": "same_turn_narrow_learned_card_design_no_runs",
+      "scope": [
+        "coordination/hub/C14_C7_LEARNED_EFFECT_CARD_v001.md",
+        "coordination/hub/C14_C7_LEARNED_EFFECT_CARD_v001.json"
+      ],
+      "dispatch_accepted": true,
+      "completed_scope": [
+        "coordination/hub/C14_INDEPENDENT_METHOD_REVIEW_v001.md",
+        "coordination/hub/C14_INDEPENDENT_METHOD_REVIEW_v001.json"
+      ],
+      "status": "complete_frozen"
+    },
+    {
+      "agent": "/root/c14_implementation",
+      "model": "gpt-6-sol",
+      "effort": "ultra",
+      "phase": "deterministic_C14_A1_only",
+      "scope_card": "coordination/hub/C14A_IMPLEMENTATION_PROMPT.md",
+      "dispatch_accepted": true,
+      "status": "complete_frozen"
+    },
+    {
+      "agent": "/root/c14_c7_contract_review",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "scope": [
+        "coordination/hub/C14_C7_CONTRACT_REVIEW_v001.md",
+        "coordination/hub/C14_C7_CONTRACT_REVIEW_v001.json"
+      ],
+      "phase": "independent_contract_review_no_runs",
+      "dispatch_accepted": true,
+      "status": "complete_frozen_NO_CONTRACT_BLOCKER_FOUND"
+    },
+    {
+      "scope": [
+        "coordination/hub/C14_C7_SOURCE_AUDIT_v001.md",
+        "coordination/hub/C14_C7_SOURCE_AUDIT_v001.json"
+      ],
+      "model": "gpt-6-astra",
+      "phase": "source_only_high_risk_audit_no_invocation",
+      "dispatch_accepted": true,
+      "agent": "/root/c14_c7_source_audit",
+      "effort": "ultra",
+      "status": "complete_frozen_NO_HIGH_RISK_SOURCE_BLOCKER"
+    },
+    {
+      "agent": "/root/c14_c7_implementation",
+      "model": "gpt-6-sol",
+      "effort": "ultra",
+      "scope_card": "coordination/hub/C14_C7_IMPLEMENTATION_PROMPT.md",
+      "phase": "no_further_edits_or_runs",
+      "dispatch_accepted": true,
+      "status": "complete_frozen_CLOSED_NO_ADVANCEMENT"
+    },
+    {
+      "agent": "/root/c15_headroom_review",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "status": "complete_frozen",
+      "scope": "C15_HEADROOM_MATH md/json and recovery"
+    },
+    {
+      "agent": "/root/c15_creative_design",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "scope": "C15_RECONSTRUCTION md/json and recovery",
+      "status": "complete_frozen_section9_selected",
+      "sha256": "943b86db074fe2a6572bc611026203897fe40742a0b791ba4edf5175e4dca8dc"
+    },
+    {
+      "model": "gpt-6-sol",
+      "effort": "ultra",
+      "scope": "C15_R2_IMPLEMENTATION_RESULT_v001",
+      "agent": "/root/c15_complete",
+      "status": "complete_frozen_no_more_runs",
+      "dispatch_accepted": true
+    },
+    {
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "scope": "C15_R2_RESULT_REVIEW_v001",
+      "agent": "/root/c15_source_review",
+      "status": "complete_frozen_no_more_runs",
+      "dispatch_accepted": true
+    },
+    {
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "scope": "workstreams/method_innovation/C16_COMMON_OBJECT_DESIGN_v001.md/json and own recovery",
+      "agent": "/root/c16_method",
+      "status": "complete_frozen",
+      "dispatch_accepted": true
+    },
+    {
+      "id": "01a0f269-08fe-7ed2-a7c4-d46e471627f7",
+      "scope": "M1-A completed and D107 successor handoff; all writes freeze at transfer-complete release message"
+    },
+    {
+      "id": "01a0f310-db0c-7612-9c55-491e8ed6403a",
+      "scope": "All D108-D111 science/core/Git after explicit v004 release; only final handoff/Git permitted before release",
+      "status": "PREPARED_TO_FREEZE_ON_EXPLICIT_RELEASE"
+    }
+  ],
+  "sidebar_section": "24e5a793-f3cd-4b58-813a-5197171c5776",
+  "previous_hub": {
+    "id": "01a0da41-220a-7573-ba50-bd6538049068",
+    "model": "gpt-6-astra",
+    "effort": "ultra",
+    "owns": [
+      "core",
+      "coordination integration",
+      "Git",
+      "review integration"
+    ]
+  },
+  "principal_transfer": "coordination/hub/N3_PRINCIPAL_TRANSFER_v003.json",
+  "interrupted_20260927": [
+    {
+      "agent": "/root/c15_input_interface",
+      "model": "gpt-6-sol",
+      "effort": "ultra",
+      "scope_card": "coordination/hub/C15_REAL_EXECUTION_CARD_v001.md",
+      "status": "adapter_relation_source_construction_no_invocations",
+      "dispatch_accepted": true
+    },
+    {
+      "agent": "/root/c15_headroom_review",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "scope": "C15_REAL_CONTRACT_REVIEW and own recovery",
+      "status": "contract_precision_accepted_final_source_pending",
+      "dispatch_accepted": true
+    }
+  ],
+  "pending_reassignment": [],
+  "historical_owner_snapshot": {
+    "commit": "b4399d101da3037f9ada8fb8da697e3033119c64",
+    "path": "coordination/ACTIVE_TASKS.json",
+    "note": "Exact prior owner/model/worker lists remain recoverable from this commit; prior agent records are retained verbatim below."
+  },
+  "previous_hub_at_m1a_transfer": {
+    "id": "01a0debe-7566-76b3-98ef-2e96844bb637",
+    "model": "gpt-6-astra",
+    "effort": "ultra",
+    "owns": [
+      "core",
+      "coordination integration",
+      "Git",
+      "review integration"
+    ]
+  },
+  "historical_active_before_m1a": [
+    {
+      "model": "gpt-6-sol",
+      "scope": "C17-R4 implementation/result receipt complete; no further writes",
+      "agent": "/root/c15_complete",
+      "status": "complete_frozen",
+      "effort": "ultra",
+      "dispatch_accepted": true
+    },
+    {
+      "model": "gpt-6-astra",
+      "scope": "C17-R4 source/result reviews complete; no further writes",
+      "agent": "/root/c15_source_review",
+      "status": "complete_frozen",
+      "effort": "ultra",
+      "dispatch_accepted": true
+    },
+    {
+      "status": "complete_frozen",
+      "dispatch_accepted": true,
+      "agent": "/root/c16_envelope",
+      "model": "gpt-6-sol",
+      "scope": "C17-R4 tests/wrapper/config/manifest complete; no further writes",
+      "effort": "ultra"
+    },
+    {
+      "agent": "/root/c17_design",
+      "model": "gpt-6-astra",
+      "effort": "ultra",
+      "scope": "C17 design and bounded post-result diagnosis complete; no successor released",
+      "status": "complete_frozen",
+      "dispatch_accepted": true
+    }
+  ],
+  "current_completed_reviews": [
+    {
+      "id": "/root/m1_independent_review",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "result": "coordination/hub/M1A_INDEPENDENT_METHOD_REVIEW_v001.json"
+    }
+  ],
+  "current_transfer_decision": "DECISIONS.md D103/D105/D106",
+  "completed_m1a_library_review": [
+    {
+      "id": "/root/m1_algorithm",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "status": "Saved-result review completed after same-model capacity retry; no fallback",
+      "owns": [
+        "coordination/hub/M1A_RESULT_REVIEW_v001.json",
+        "coordination/hub/M1A_RESULT_REVIEW_v001.md"
+      ],
+      "result": "coordination/hub/M1A_RESULT_REVIEW_v001.json"
+    }
+  ],
+  "previous_hub_at_d107_transfer": {
+    "id": "01a0f269-08fe-7ed2-a7c4-d46e471627f7",
+    "model": "gpt-6.1-sol",
+    "effort": "ultra",
+    "model_identity_basis": "User-requested6.1solultra; root runtime not separately exposed; child settings accepted",
+    "owns": [
+      "core",
+      "coordination integration",
+      "Git",
+      "review integration"
+    ]
+  },
+  "d107_completed_scout": {
+    "agent": "/root/d107_prompt_sources",
+    "model": "gpt-6.1-sol",
+    "effort": "ultra",
+    "status": "complete_read_only_selected_sections_not_fulltext_completion",
+    "sources": 4,
+    "record": "literature/innovation_20261001/AI_DISCOVERY_SOURCE_SCOUT_v001.md",
+    "files_owned": []
+  },
+  "innovation_20261001_completed": [
+    {
+      "agent": "/root/theory_transfer",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "scope": "literature/innovation_20261001/theory_*; source synthesis and independent read-only saved-prototype review",
+      "status": "COMPLETE_STOPPED_WRITES",
+      "scientific_fit": false
+    },
+    {
+      "agent": "/root/virtualst_methods",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "scope": "literature/innovation_20261001/virtualst_*; primary method synthesis and targeted resource metadata",
+      "status": "COMPLETE_STOPPED_WRITES",
+      "scientific_fit": false
+    },
+    {
+      "agent": "/root/ai_discovery",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "scope": "literature/innovation_20261001/ai_* and AI_DISCOVERY_WORKFLOW_20261001_v001.md/json",
+      "status": "COMPLETE_STOPPED_WRITES",
+      "scientific_fit": false
+    }
+  ],
+  "d112_predecessor_hub": {
+    "id": "01a0f310-db0c-7612-9c55-491e8ed6403a",
+    "model": "gpt-6.1-sol",
+    "effort": "ultra",
+    "model_identity_basis": "Explicit create_thread model/thinking accepted; runtime not independently exposed",
+    "owns": [
+      "core",
+      "coordination integration",
+      "Git",
+      "review integration"
+    ],
+    "activation": "ACTIVE after explicit TRANSFER COMPLETE release; acceptancev003",
+    "transfer": "coordination/hub/N3_PRINCIPAL_TRANSFER_v003.json",
+    "acceptance": "coordination/hub/N3_PRINCIPAL_ACCEPTANCE_v003.json"
+  },
+  "core_owner_before_explicit_release": "01a0f310-db0c-7612-9c55-491e8ed6403a",
+  "core_owner_after_explicit_release": "01a0f525-5355-7d61-a950-b38cc6fddf7f",
+  "d112_initial_generator_agents": "New main reports three read-only same-model agents returning 2+3+3 first-generation hypotheses, with no files/download/fits/Git; root alone integrates."
+}

@@ -1,0 +1,9 @@
+# First correctness-package selection
+
+REG-R1 is selected for implementation and mathematical/resource checks only, after independent AI and theory chat family critiques of all eight originals. Parents DISC-P1/V1; first of at most4 revision records. This is not a scientific winner or user final-mainline choice. Exact original hashes, actual exposure and critique authorship are in the JSON.
+
+The shared native-field estimator handles one patient-shared registration nuisance through joint marginal count likelihood. Canonical patient/site normalization is outside logsumexp. Compare it with same-stencil independent-site mixtures, expected-log jitter, mean-field likelihood, native likelihood, fit-only MAP registration, larger local/global context and augmented direct reports. All use the same lawful pixels/prior/context/count supervision and reasonable optimization opportunity. Unknown deployment shift means prior averaging can intrinsically blur boundaries; sharper output cannot substitute for measured report error.
+
+Theory agent authors the independent constructor/evaluator without candidate-code truth. Candidate original author implements only candidate/matched numerical modes. Root integrates and freezes a finite scientific card after correctness and actual resource pilot; no scientific run or new target RNA is released. Transport remains a genuine possible second estimator with structural/fixed-versus-predicted mass constraints, not an automatic second package.
+
+Real-pilot requirements run beside code: HER2ST has max8 already adaptive source individuals, usable H&E/support but no independently measured shift tolerance and heterogeneous stored catalogs/library availability. No2A is one independent source patient and technical count measurement only. A declared image-only tolerance can support sensitivity analysis, not an observed physical misregistration-correction claim. Existing closed cards remain closed.

@@ -1,0 +1,22 @@
+{
+  "schema": "virtualst.selection_source_reconciliation.v1",
+  "recorded_utc": "2026-10-01T03:30:47.895139+00:00",
+  "original_selection_sha256": "76890578852a8f859690800d5da70fbd7cd11694931486d8e167554ebf75503e",
+  "original_source_hashes": {
+    "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_NUMERICAL_SPEC_v001.md": "2ba26b52bebcbb2f2c87bffb854629ebbaf6b20faa1606c9d1f172ae62589229",
+    "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_NUMERICAL_SPEC_v001.json": "bffff9ef26afbba1ff6dfddfcfed71a1467aa94202362c85cdb1444ace977c5f",
+    "workstreams/method_innovation/reconstruction_20261001/CS_POST_REG_SELECTION_v001.md": "ea66dc2ed8fd054497eae27253f547461b4124c20ff8d48a46599c97667ca98b",
+    "workstreams/method_innovation/reconstruction_20261001/REG_FEEDBACK_REAL_CONTRACT_v001.md": "e0f1d908396cab5c492dc02677034f9e7dd3f545f6856c39c5e8afdb19560799",
+    "workstreams/method_innovation/reconstruction_20261001/REG_RESULT_ARITHMETIC_v001.md": "56d17a56b52f5beb92fc8e54b9224a464777bbbed3b6ad4357bd294be6f69c60",
+    "workstreams/method_innovation/reconstruction_20261001/REG_RESULT_ARITHMETIC_v001.json": "a12d798aa429f69128ad51b0e71efc3345325d99d20ceb0328012905c1a2e989"
+  },
+  "final_feedback_hashes": {
+    "workstreams/method_innovation/reconstruction_20261001/CS_POST_REG_SELECTION_v001.md": "340ea5bcf2a270b0c7de7f8c350dbdd8bc2e6c9003a6875f62d93386d94ac783",
+    "workstreams/method_innovation/reconstruction_20261001/CS_POST_REG_SELECTION_v001.json": "65e3ad0940bc2c41f922c48e90183b21147e13b3bc48a1de12fdd5f16c2d0a74",
+    "workstreams/method_innovation/reconstruction_20261001/REG_FEEDBACK_REAL_CONTRACT_v001.md": "e0f1d908396cab5c492dc02677034f9e7dd3f545f6856c39c5e8afdb19560799",
+    "workstreams/method_innovation/reconstruction_20261001/REG_FEEDBACK_REAL_CONTRACT_v001.json": "50a378ff739e7e0b67d3872535d3a07666fdb20560a00baabd2ef247bd3ab6be",
+    "workstreams/method_innovation/reconstruction_20261001/AI_POST_REG_FEEDBACK_v001.md": "774ad89743d79b7c1ef4602a5e2ec066e7658d11d63cb4074b429beb71648634",
+    "workstreams/method_innovation/reconstruction_20261001/AI_POST_REG_FEEDBACK_v001.json": "9c5359b0bc2b6b2ccfd1e5ad37c35fbbe26648e66d164e30d4eac352e328e1f1"
+  },
+  "difference": "CS final MD was completed after original selection (112 additional bytes, final primary-source scope); source contracts/final feedback additions read. Preserve original selection historical hashes; current final sources pinned separately. No estimator/card/outcome change."
+}

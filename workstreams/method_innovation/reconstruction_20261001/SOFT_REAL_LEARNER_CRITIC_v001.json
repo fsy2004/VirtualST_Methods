@@ -1,0 +1,681 @@
+{
+  "schema": "virtualst.soft_real_learner_critic.v1",
+  "record_id": "SOFT_REAL_LEARNER_CRITIC_001",
+  "created_utc": "2026-10-01T03:58:20.051642+00:00",
+  "owner_chat": "01a0f52c-1654-7880-b8bd-2b45824d77e0",
+  "root_core_card_git_owner": "01a0f525-5355-7d61-a950-b38cc6fddf7f",
+  "status": "CONDITIONAL_ACCEPT_PENDING_ROOT_ADOPTION_AND_IMPLEMENTATION",
+  "lineage": "Existing TR_SOFT_R1 revision2; no new proposal/child",
+  "model": {
+    "required": "gpt-6.1-sol",
+    "effort": "ultra",
+    "fallback": false,
+    "runtime_identity_separately_exposed": false
+  },
+  "independence": {
+    "independent_of_finalized_learner_design_code": true,
+    "prior_soft_child_criticism_contribution": true,
+    "hypothesis_blind": false,
+    "scientifically_independent_validation": false
+  },
+  "source_read_depths": [
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_DESIGN_v001.md",
+      "bytes": 11307,
+      "sha256": "6d2ac0d2b3aa61980ad807bf4a6470886cd7e3e1d78213813e9fa2fa5832073c",
+      "read_depth": "Entire finalized design; pinned before current critique"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_DESIGN_v001.json",
+      "bytes": 25497,
+      "sha256": "636d6f0a597764c5cf1281cf6109ab1dd45de7f3db2ddaa83a97c003772a243b",
+      "read_depth": "Entire finalized design; pinned before current critique"
+    },
+    {
+      "path": "experiments/M1_TUMOR_GRADIENT_MEASUREMENT_V1/run01/summary.json",
+      "bytes": 6084,
+      "sha256": "8014971852c90787873611442e29fe2064780e7b35a5531e0fe23845626c0749",
+      "read_depth": "Entire NEW A-D saved measurement summary; no raw count/embedding read"
+    },
+    {
+      "path": "experiments/M1_TUMOR_GRADIENT_MEASUREMENT_V1/card_v001.json",
+      "bytes": 7731,
+      "sha256": "b2e45587206ec0fb3edbb16b999365ca501d826b6bacbe0e6b7f6facb79023f6",
+      "read_depth": "Entire frozen zero-model card; raw locked sources not opened"
+    }
+  ],
+  "recovery_snapshot": {
+    "mandate": {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "read": "Entire160lines"
+    },
+    "plan": {
+      "path": "PLAN.md",
+      "version": "4.53",
+      "sha256": "9ff20051b00907f824c5f835ab9100f28312606526a883797f3d62cd19f3abb7",
+      "read": "Entire94lines; actual entry snapshot, not a current live hash guarantee"
+    },
+    "state": {
+      "path": "STATE.md",
+      "sha256": "c90d049e85bd0944787d7f2eec5b579a1c33811d979bbd43a8cce0bba322ee40",
+      "read": "D117/current top"
+    },
+    "decisions_read": [
+      "D034",
+      "D117"
+    ],
+    "live_git_head_at_entry": "d92d0b034d52062ef316e0b0f8c47254d27edd3b",
+    "git": "Read-only; root dirty/core ownership preserved"
+  },
+  "prior_six_deliverables_frozen_sha256": {
+    "workstreams/method_innovation/reconstruction_20261001/AI_DISCOVERY_LOOP_v001.md": "dde6c04f5497aa5f9ab87a46a09f9fcf4db81dd41cea9cd37028d7ecb85aab9c",
+    "workstreams/method_innovation/reconstruction_20261001/AI_DISCOVERY_LOOP_v001.json": "2242ddc4a99782477417d51fafba9626f817d4c96ad25bef7ee4146d0473ade5",
+    "literature/innovation_20261001/ai_reconstruction_read_v001.md": "1fc792dd77ef755164b168206d2ef3137b9965a7c1de69f1f5778defc54bbd72",
+    "literature/innovation_20261001/ai_reconstruction_sources_v001.jsonl": "7a8c1a813ec513ca6f879952a86cfb384e3394f8b99866a7538354a4e3221953",
+    "workstreams/method_innovation/reconstruction_20261001/AI_POST_REG_FEEDBACK_v001.md": "774ad89743d79b7c1ef4602a5e2ec066e7658d11d63cb4074b429beb71648634",
+    "workstreams/method_innovation/reconstruction_20261001/AI_POST_REG_FEEDBACK_v001.json": "9c5359b0bc2b6b2ccfd1e5ad37c35fbbe26648e66d164e30d4eac352e328e1f1"
+  },
+  "measurement_entry": {
+    "source": "experiments/M1_TUMOR_GRADIENT_MEASUREMENT_V1/run01/summary.json",
+    "decision": "MEASUREMENT_ENTRY_ONLY",
+    "available": 3,
+    "above_margin": 2,
+    "mean_noise_corrected_zero_error": 1.4974552441889621,
+    "models": 0,
+    "E_H_numeric_reads": 0,
+    "C1": {
+      "primary_available": false,
+      "saved_summary_reason": "invalid_required_marker_or_library",
+      "root_task_specific_diagnosis": "One fixed-support17x14 site L=1; not missinggene",
+      "diagnosis_source": "Explicit parent task dispatch; rawdata not independently inspected",
+      "valid_native_reference_sites_retained": true,
+      "operator_shrink_or_reweight_allowed": false
+    },
+    "A1_below_margin_retained": true,
+    "designer_freeze_before_results": "Designer declaration/root task; not independently proved chronology"
+  },
+  "blocking_fixes": [
+    {
+      "id": "ROLE_VALID_TUNER",
+      "severity": "BLOCKING",
+      "fix": "Adopt exact availability-only role map; no C1/E-H outcome-based tuner or fallback"
+    },
+    {
+      "id": "REFERENCE_BOUNDARY",
+      "severity": "BLOCKING",
+      "fix": "Whole-lineage recipient exclusion; F/O fitting-only objects; C1 native-valid bank eligibility and fixed primary unavailable; no support renormalization"
+    },
+    {
+      "id": "SOLVER_RETURN_CONTRACT",
+      "severity": "BLOCKING",
+      "fix": "Fresh returned-state SOFT acceptance; separately checked actual hard equality solver; no implicit gradient"
+    },
+    {
+      "id": "CLIPPED_SELECTION",
+      "severity": "BLOCKING",
+      "fix": "Validation and outer scoring use actual deployed clipped predictions; preclip objective remains fixed"
+    },
+    {
+      "id": "BIAS_GRADIENT_CAP",
+      "severity": "BLOCKING",
+      "fix": "Exact envelope gradient/masks/factors; hard2000 coupled evaluation cap plus1 final; any failed slot blocks positive"
+    },
+    {
+      "id": "PURE_CONTEXT_ZERO",
+      "severity": "BLOCKING",
+      "fix": "Add pure77basis t0 ridge2unique lambdas and ZERO; all7 primary comparisons; mean heads nonprimary"
+    },
+    {
+      "id": "COUNTED_CACHE_BUDGET",
+      "severity": "BLOCKING",
+      "fix": "344 task executions/360 nominal opportunities or310 globally cached unique fits; internal bias/solver work separately counted"
+    },
+    {
+      "id": "COMMON_VALID_GATE",
+      "severity": "BLOCKING",
+      "fix": "Minimum5 data-defined common truths; no model-complete-case pruning; .10 MSE gain and ceil(.60m) wins vs every7 opponent; root prospective adoption required"
+    }
+  ],
+  "exact_amended_roles": [
+    {
+      "outer_held": "A1",
+      "inner_tune": "B1",
+      "inner_fit": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer_refit": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "inner_supervised_bank": "R=inner_fit minus whole recipient",
+      "inner_tune_bank": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer_supervised_bank": "R=outer_refit minus whole recipient",
+      "outer_held_bank": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "report_availability": "Data-defined; C1 already unavailable, H1 geometric unavailable, E1/F1/G2 numeric status closed here"
+    },
+    {
+      "outer_held": "B1",
+      "inner_tune": "A1",
+      "inner_fit": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer_refit": [
+        "A1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "inner_supervised_bank": "R=inner_fit minus whole recipient",
+      "inner_tune_bank": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer_supervised_bank": "R=outer_refit minus whole recipient",
+      "outer_held_bank": [
+        "A1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "report_availability": "Data-defined; C1 already unavailable, H1 geometric unavailable, E1/F1/G2 numeric status closed here"
+    },
+    {
+      "outer_held": "C1",
+      "inner_tune": "A1",
+      "inner_fit": [
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer_refit": [
+        "A1",
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "inner_supervised_bank": "R=inner_fit minus whole recipient",
+      "inner_tune_bank": [
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer_supervised_bank": "R=outer_refit minus whole recipient",
+      "outer_held_bank": [
+        "A1",
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "report_availability": "Data-defined; C1 already unavailable, H1 geometric unavailable, E1/F1/G2 numeric status closed here"
+    },
+    {
+      "outer_held": "D1",
+      "inner_tune": "A1",
+      "inner_fit": [
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer_refit": [
+        "A1",
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "inner_supervised_bank": "R=inner_fit minus whole recipient",
+      "inner_tune_bank": [
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer_supervised_bank": "R=outer_refit minus whole recipient",
+      "outer_held_bank": [
+        "A1",
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "report_availability": "Data-defined; C1 already unavailable, H1 geometric unavailable, E1/F1/G2 numeric status closed here"
+    },
+    {
+      "outer_held": "E1",
+      "inner_tune": "A1",
+      "inner_fit": [
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer_refit": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "inner_supervised_bank": "R=inner_fit minus whole recipient",
+      "inner_tune_bank": [
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer_supervised_bank": "R=outer_refit minus whole recipient",
+      "outer_held_bank": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "report_availability": "Data-defined; C1 already unavailable, H1 geometric unavailable, E1/F1/G2 numeric status closed here"
+    },
+    {
+      "outer_held": "F1",
+      "inner_tune": "A1",
+      "inner_fit": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "outer_refit": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "inner_supervised_bank": "R=inner_fit minus whole recipient",
+      "inner_tune_bank": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "outer_supervised_bank": "R=outer_refit minus whole recipient",
+      "outer_held_bank": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "report_availability": "Data-defined; C1 already unavailable, H1 geometric unavailable, E1/F1/G2 numeric status closed here"
+    },
+    {
+      "outer_held": "G2",
+      "inner_tune": "A1",
+      "inner_fit": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "outer_refit": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "inner_supervised_bank": "R=inner_fit minus whole recipient",
+      "inner_tune_bank": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "outer_supervised_bank": "R=outer_refit minus whole recipient",
+      "outer_held_bank": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "report_availability": "Data-defined; C1 already unavailable, H1 geometric unavailable, E1/F1/G2 numeric status closed here"
+    },
+    {
+      "outer_held": "H1",
+      "inner_tune": "A1",
+      "inner_fit": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "outer_refit": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "inner_supervised_bank": "R=inner_fit minus whole recipient",
+      "inner_tune_bank": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "outer_supervised_bank": "R=outer_refit minus whole recipient",
+      "outer_held_bank": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "report_availability": "Data-defined; C1 already unavailable, H1 geometric unavailable, E1/F1/G2 numeric status closed here"
+    }
+  ],
+  "role_change_provenance": {
+    "rule": "Lexicographically first previously opened A-D available report excluding outer; A->B, all others->A",
+    "based_on": [
+      "A-D measurement availability",
+      "whole-patient exclusion"
+    ],
+    "not_based_on": [
+      "gradient magnitude",
+      "above-margin choice",
+      "new E-H numeric outcomes"
+    ],
+    "stage": "Prospective pre-code/pre-model amendment, adaptive discovery exposure disclosed",
+    "later_unavailable_tuner_fallback": false
+  },
+  "crossfit_contract": {
+    "training_references": "For each supervised recipient j, R=F/O minus whole j lineage",
+    "held_tune": "Absent entirely from fitting and banks",
+    "PCA_and_basis_scaling": "F/O H&E only, may include supervised recipients",
+    "response_mean_sigma": "F/O labels only",
+    "strict_all_nuisance_crossfit_theorem": false,
+    "bank_support": "RNA-blind registered count-ID H&E supports; eligible numeric response sites0<=C<=L,L>1",
+    "missing_count_handling": "Audit and mask native supervision; preserve fixed primary operator; no zero-fill",
+    "invalid_bank_context_zero": "Retain otherwise-defined PURE_CONTEXT/ZERO predictions even if bank arms fail"
+  },
+  "numerical_contract": {
+    "implicit_transport_gradient": false,
+    "soft": "Fresh Pi/logPi/q, row<=1e-12, centered stationarity and convex gap<=1e-9*(1+maxabs(c)+tau+kappa), max10000sweeps",
+    "hard": "Actual equality-column solver, accepted fresh row/column status; no finite hugekappa proxy",
+    "ridge": "Positive lambda; fixed weighted normal equations and normalized residual<=1e-9; preclip fit/clip at deployed validation and scoring",
+    "envelope_derivative_t": "2e_i/(P*n_valid,p*sigma^2) on native-valid + 2a_i*(a^T e)/(M*sigma^2*||a||^2) on available-report patients",
+    "bias_derivative": "dt_i/db_k=W_ik(r_k-t_i); chain v_k^T B[1;g]; add2lambda B; exact ridge w at each B",
+    "bias_stationarity": "Fresh ||B-clip(B-gradJ,-2,2)||inf<=1e-6 and ridge residual; not global nonconvex optimality",
+    "bias_hard_cap": "2000 fresh coupled objective+gradient computations, all cache requests logged, plus1 final validation; wrapper enforces cap",
+    "any_failed_bias_slot": "Blocks all positive advancement, including unselected configuration"
+  },
+  "primary_comparators": [
+    "ROW_RESIDUAL",
+    "HARD_RESIDUAL",
+    "LEARNED_GLOBAL_BIAS",
+    "REFERENCE_CONTEXT",
+    "DIRECT_SEMANTIC_REPORT",
+    "PURE_CONTEXT",
+    "ZERO"
+  ],
+  "added_control": {
+    "PURE_CONTEXT": {
+      "raw_t": 0,
+      "basis_dim": 77,
+      "lambda": [
+        0.01,
+        1.0
+      ],
+      "tau_aliases": [
+        0.5,
+        2.0
+      ],
+      "unique_inner_configurations": 2,
+      "nominal_inner_opportunities": 4,
+      "shared_original_loss_information_and_clipping": true,
+      "actual_tuning_freedom": "Two lambda choices; four nominal aliases are not four independent opportunities; not identical actual search freedom across arms"
+    },
+    "ZERO": {
+      "field": 0,
+      "report": 0,
+      "fits": 0
+    }
+  },
+  "nonprimary_diagnostics": [
+    "NU_BOUNDED_MEAN_DIAGNOSTIC",
+    "Q_BOUNDED_MEAN_ABLATION",
+    "unbounded nu/q constant corrections with a^T1=0",
+    "raw pure SOFT/ROW/HARD fields and clipping/residual readouts"
+  ],
+  "exact_budget": {
+    "original_fitted_arms": 8,
+    "added_fitted_arms": 1,
+    "no_fit_zero": true,
+    "outer_tasks": 8,
+    "task_scoped": {
+      "old_inner": 256,
+      "old_outer_refits": 64,
+      "context_unique_inner": 16,
+      "context_outer_refits": 8,
+      "total_supervised_execution_cap": 344,
+      "nonbias_ridge_fits": 304,
+      "bias_fits": 40,
+      "max_bias_coupled_evaluations_plus_final": 80040,
+      "total_normal_rhs_solve_cap": 80344
+    },
+    "nominal_opportunity_slots": 360,
+    "cross_task_input_hash_cache": {
+      "shared_inner_tasks": [
+        "outerA1/tuneB1",
+        "outerB1/tuneA1"
+      ],
+      "shared_inner_F": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "saved_old_inner_fits": 32,
+      "saved_context_inner_fits": 2,
+      "old_global_unique_fits": 288,
+      "context_global_unique_fits": 22,
+      "total_unique_supervised_cap": 310,
+      "nonbias_ridge_fits": 274,
+      "bias_fits": 36,
+      "max_bias_coupled_evaluations_plus_final": 72036,
+      "separate_validation_scores_retained": true,
+      "total_normal_rhs_solve_cap": 72310
+    },
+    "reference_preparation_cap": 120,
+    "soft_solve_cap": 240,
+    "hard_solve_cap": 240,
+    "lambda_independent_reuse_tagged": true,
+    "saved_resources_do_not_release_extra_fits": true,
+    "resource_proposals": {
+      "wall_seconds": 1800,
+      "cpu_seconds": 1200,
+      "rss_bytes": 2147483648,
+      "output_bytes": 33554432,
+      "invocations": 1,
+      "retries": 0,
+      "status": "Requires actual deterministic fixture and root card; no science release here"
+    }
+  },
+  "proposed_gate": {
+    "status": "PROPOSED_ROOT_MUST_FREEZE_BEFORE_NEW_E_H_OUTCOMES_AND_FITS",
+    "primary": "Observed beta=5000*a^T(C/L), unchanged operator/catalog/markers",
+    "valid_set": "All requested data-truth-valid primary recipients; no sign/margin or model-complete-case selection",
+    "minimum_valid_patients": 5,
+    "potential_truth_valid_max_given_known_C_H": 6,
+    "known_available": [
+      "A1",
+      "B1",
+      "D1"
+    ],
+    "known_primary_unavailable": [
+      "C1",
+      "H1"
+    ],
+    "new_numeric_unknown_here": [
+      "E1",
+      "F1",
+      "G2"
+    ],
+    "all_eight_slots_retained": true,
+    "model_failure_removes_patient_from_V": false,
+    "loss": "(pred_beta-beta)^2; patient-equal mean over same V for all7 competitors",
+    "signed_difference": "d_pr=loss_candidate,p-loss_r,p",
+    "relative_mse_gain_min": 0.1,
+    "win_fraction_min": 0.6,
+    "required_wins": "ceil(.60*m), ties not wins",
+    "pass_formula": "For EVERY7 rival on same V: MSE_r>0 AND MSE_candidate<MSE_r AND MSE_candidate<=.90*MSE_r AND wins>=ceil(.60*m), all required predictions/numerical/resource conditions valid",
+    "numerical_failure": "UNCERTAIN_COMPUTATION/OPTIMIZATION; positive blocked",
+    "insufficient_truth": "NOT_EVALUATED_MEASUREMENT; no endpoint/role fallback",
+    "failed_valid_gate": "STOP_ABSORBED_ADAPTIVE",
+    "passed_gate": "ADAPTIVE_ONE_SOURCE_SIGNAL",
+    "threshold_status": "Pragmatic prospective pilot choice, not validated biological minimal difference/significance/calibration",
+    "bootstrap_or_significance": false,
+    "any_required_prediction_missing": "UNCERTAIN_COMPUTATION/OPTIMIZATION; never remove that truth-valid patient from V"
+  },
+  "claims_and_exposure": {
+    "known_primitive": true,
+    "image_nu_biological_capacity_identified": false,
+    "residual_extrapolation_not_transport": true,
+    "source_count": 1,
+    "author_individual_slots": 8,
+    "adaptive": true,
+    "pretraining_overlap": "Unknown",
+    "confirmatory_or_calibrated": false,
+    "new_RNA_read_here": false,
+    "new_proposal_revision_charge": 0,
+    "old_negatives_and_ncal0_qInfinity_preserved": true,
+    "no_obligatory_extra_artificial_bridge": true,
+    "new_A_D_saved_measurement_outcomes_viewed": true,
+    "raw_RNA_count_reads_here": 0
+  },
+  "scope_operations": {
+    "written_files": [
+      "workstreams\\method_innovation\\reconstruction_20261001\\SOFT_REAL_LEARNER_CRITIC_v001.md",
+      "workstreams\\method_innovation\\reconstruction_20261001\\SOFT_REAL_LEARNER_CRITIC_v001.json"
+    ],
+    "E_H_raw_numeric_reads": 0,
+    "code_model_reads": 0,
+    "fits": 0,
+    "solver_invocations": 0,
+    "data_generation": 0,
+    "card_generation": 0,
+    "downloads": 0,
+    "core_git_changes": 0,
+    "old_result_bootstrap": 0,
+    "prior_six_edits": 0
+  },
+  "companion_markdown_sha256": "1aa42c8588b41600d0f03ace27226a9b73a44f68110663aeec3e3b284aeaaef4",
+  "markdown_words": 1171,
+  "independent_budget_review": {
+    "agent": "/root/workflow_prompt_audit",
+    "status": "COMPLETE_ACCEPT_WITH_FOUR_CLARIFICATIONS_APPLIED",
+    "reviewed": [
+      "Role amendment is adaptive after known A-D availability; C1 native bank retained and specific cause from parent only",
+      "Task344/nominal360/cached310 and purecontext only2choices; RHS80344/72310 separately charged",
+      "Every7 rival strict lower MSE and10percent gain plus ceil(.6m)strict wins; pragmatic adaptive criterion",
+      "Common truth-only V, >=5, required prediction/optimization failure never complete-case-pruned"
+    ],
+    "independent_scientific_validation": false,
+    "files_written_by_agent": 0
+  }
+}

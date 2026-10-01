@@ -1,0 +1,854 @@
+{
+  "schema": "virtualst.reg_feedback_real_contract.v001",
+  "created_utc": "2026-10-01T03:16:16.592926+00:00",
+  "owner": "/root/virtualst_readonly",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "owned_files": [
+    "workstreams/method_innovation/reconstruction_20261001/REG_FEEDBACK_REAL_CONTRACT_v001.md",
+    "workstreams/method_innovation/reconstruction_20261001/REG_FEEDBACK_REAL_CONTRACT_v001.json"
+  ],
+  "status": "SAVED_RESULT_DIAGNOSIS_AND_PROSPECTIVE_MEASUREMENT_CONTRACT_ONLY",
+  "markdown_sha256": "e0f1d908396cab5c492dc02677034f9e7dd3f545f6856c39c5e8afdb19560799",
+  "context_recovery": {
+    "mandate_full_lines": [
+      1,
+      160
+    ],
+    "PLAN_version": "4.52",
+    "PLAN_full_lines": [
+      1,
+      92
+    ],
+    "mandate_sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "PLAN_sha256": "20378d835a4a035d67d28ed0fd5764981b2a9c86896b2072bbe11ef8384548b0",
+    "git_HEAD": "d92d0b034d52062ef316e0b0f8c47254d27edd3b",
+    "STATE_decision": "D116",
+    "unrelated_dirty_state_preserved": true,
+    "runtime_model_identity_independently_exposed": false,
+    "requested_model": "gpt-6.1-sol",
+    "requested_reasoning": "ultra"
+  },
+  "scope_actual": {
+    "scientific_fits": 0,
+    "new_RNA_numeric_reads": 0,
+    "new_predictions": 0,
+    "downloads": 0,
+    "scientific_cards_created": 0,
+    "core_edits": 0,
+    "git_mutations": 0,
+    "geometry_only_BFS": true,
+    "opened_saved_npz_or_model_weights": false,
+    "independent_full_saved_field_reconstruction": false
+  },
+  "independence": {
+    "V1_hypothesis_proposer": true,
+    "prior_numerical_reviewer_independent_of_code_authors": true,
+    "scientific_independence_from_REG_hypothesis": "Incomplete; disclosed original V1 proposer overlap",
+    "original_generation_PLAN_exposure": [
+      "R1",
+      "R2",
+      "T1"
+    ],
+    "sibling_proposals_seen_before_original_freeze": false,
+    "current_feedback_exposure": "Saved shared results/selection/traces, full shared discovery records after original freeze"
+  },
+  "REG": {
+    "decision": "STOP_ARTIFICIAL_STRONG_CONTROL_ABSORPTION",
+    "main_fits": 144,
+    "fresh_released": false,
+    "supportive_regime": "shared_shift_piecewise",
+    "query_order": [
+      "contrast",
+      "slope"
+    ],
+    "supportive_selected_arms": {
+      "joint": {
+        "width": 8,
+        "ridge": 0.01,
+        "observed_mse": [
+          0.0009254179110116698,
+          0.00039083354564449523
+        ],
+        "latent_mse": [
+          0.0003963628822465771,
+          4.284124461811247e-05
+        ]
+      },
+      "expected_log": {
+        "width": 4,
+        "ridge": 0,
+        "observed_mse": [
+          0.0005528369144931364,
+          0.0002975304956739107
+        ],
+        "latent_mse": [
+          0.0001596323136217541,
+          1.9831145573386892e-05
+        ]
+      },
+      "mean_field": {
+        "width": 8,
+        "ridge": 0,
+        "observed_mse": [
+          0.0006872152697794885,
+          0.0003079722687600033
+        ]
+      },
+      "pooled_feature": {
+        "width": 4,
+        "ridge": 0.01,
+        "observed_mse": [
+          0.0006234553828532808,
+          0.00031298841191051925
+        ]
+      },
+      "site_mixture": {
+        "width": 4,
+        "ridge": 0.01,
+        "observed_mse": [
+          0.0009171611939542863,
+          0.0003925657740429509
+        ]
+      }
+    },
+    "identifiable_mechanism": {
+      "joint_objective": "-mean_p[(1/n_p)*logsumexp_k(log rho_pk + sum_i ell_pki)]",
+      "joint_fit_responsibility": "r_pk=softmax_k(log rho_pk+sum_i ell_pki)",
+      "expected_log_objective": "-mean_p[(1/n_p)*sum_k rho_pk sum_i ell_pki]",
+      "deploy_field": "f_pi=sum_k rho_pk sigmoid(z_theta,pki); no target RNA posterior",
+      "mean_field_objective": "ordinary binomial log likelihood at f_pi",
+      "MAP_definition": "hard joint assignment including prior and additive -log(max rho)/n under shift identity",
+      "cause_identified": false
+    },
+    "trace_evidence": {
+      "neural_configs": 128,
+      "all_objective_calls": 80,
+      "all_optimizer_iterations": 79,
+      "line_search_budget": 0,
+      "single_initialization": true,
+      "selected_supportive_first_last_joint": [
+        43.3862458969026,
+        24.731205901665298
+      ],
+      "selected_supportive_first_last_expected_log": [
+        46.06146562563504,
+        24.89341427123395
+      ],
+      "selected_supportive_first_last_mean_field": [
+        44.02263497769045,
+        24.825684364739917
+      ],
+      "selected_upward_evaluated_steps": [
+        3,
+        2,
+        3
+      ],
+      "selected_last_evaluated_change": [
+        -0.0011197230712447492,
+        -0.000182707101874513,
+        -0.004299409054958403
+      ],
+      "convergence_certificate_saved": false,
+      "different_selected_width_ridge": true,
+      "nonconvex_optimization_as_cause": "Plausible, unproved; no budget extension"
+    },
+    "bounded_conclusion": "Reject this fixed estimator/menu; mixed hostile rankings and aligned identity preclude universal mechanism failure. Working count noise alone does not remove the saved latent negative.",
+    "resources": {
+      "startup_wall_seconds": 45.46899999999732,
+      "CPU_seconds": 4.671875,
+      "sampled_boundary_RSS_bytes": 492175360,
+      "continuous_peak_claim": false
+    }
+  },
+  "primary_endpoint": {
+    "name": "Interface-to-interior invasive-tumor relative CD3D/TRAC RNA gradient",
+    "new_prospective_estimand": true,
+    "gene_pair": [
+      "CD3D",
+      "TRAC"
+    ],
+    "scale": 5000,
+    "field": "z_i=5000*(C_CD3D_i+C_TRAC_i)/L_i",
+    "denominator": "All published source-section catalog counts; not verified complete transcriptome",
+    "RNA_blind_geometry": {
+      "graph": "Existing native cardinal_edges; invasive-cancer induced adjacency; no diagonals/gap bridges",
+      "seed": "Invasive-cancer site with connective-tissue cardinal neighbor",
+      "distance": "Multi-source within-tumor shortest path in native graph hops",
+      "anchor": "Finite distance to a seed; unanchored locations retain audit slots, primary weight0",
+      "depth_normalization": "dmax from all anchored H&E tumor nodes; u_i=d_i/dmax",
+      "fixed_support": "Anchored tumor nodes with saved count_row_present metadata; no numeric count-dependent resupport",
+      "nonempty_conditions": [
+        "Seed set nonempty",
+        "At least one count-ID seed",
+        "At least one count-ID site with positive depth",
+        "Finite positive centered depth sum of squares"
+      ],
+      "operator": "a_i=(u_i-mean_S u)/sum_S(u-mean_S u)^2 on fixed S;0 otherwise",
+      "identities": [
+        "sum a=0",
+        "sum a*u=1"
+      ],
+      "units": "Dimensionless relative native graph depth; no micrometer claim"
+    },
+    "patient_truth": "beta_p=a_p transpose z_p",
+    "common_field_prediction": "beta_hat_p=a_p transpose f_p",
+    "invalid_rule": "Any required missing/invalid count, C outside[0,L], noninteger/nonfinite count or L<=1 makes entire report unavailable without reweighting",
+    "zero_marker_counts": "Valid zeros retained",
+    "annotation_deployment": "External H&E/pathologist annotations supplied equally to all arms; no automatic segmentation claim",
+    "unsupported_claims": [
+      "Cell counts",
+      "Activation/cell state",
+      "All T-cell lineages",
+      "Clinical immune exclusion",
+      "Causal biology",
+      "Calibrated risk",
+      "Physical support correction"
+    ]
+  },
+  "geometry_map": [
+    {
+      "section": "A1",
+      "isolation_key": "HER2ST_2021_A",
+      "geometry_path": "work/m1_geometry/A1_geometry.json",
+      "geometry_sha256": "5ec81799a3b2914dbe804bc7e7ca37bc2b2eef1e7a6bfe4f34fd6a8540ada9aa",
+      "native_sites": 348,
+      "tumor_sites": 284,
+      "boundary_seed_sites": 17,
+      "anchored_tumor_sites": 284,
+      "count_id_support_sites": 282,
+      "seed_count_id_sites": 17,
+      "interior_count_id_sites": 265,
+      "unanchored_tumor_sites": 0,
+      "d_max_hops": 13,
+      "all_anchored_distance_histogram": {
+        "0": 17,
+        "1": 21,
+        "2": 23,
+        "3": 25,
+        "4": 27,
+        "5": 30,
+        "6": 30,
+        "7": 30,
+        "8": 23,
+        "9": 19,
+        "10": 16,
+        "11": 12,
+        "12": 7,
+        "13": 4
+      },
+      "count_id_distance_histogram": {
+        "0": 17,
+        "1": 21,
+        "2": 23,
+        "3": 25,
+        "4": 27,
+        "5": 29,
+        "6": 30,
+        "7": 30,
+        "8": 23,
+        "9": 19,
+        "10": 16,
+        "11": 11,
+        "12": 7,
+        "13": 4
+      },
+      "geometry_valid": true,
+      "support_id_sha256": "78ddcd9e305f9b7c153773f41ab84aa6f10930580311ab5f199e4b79ac210d75",
+      "support_id_hash_encoding": "Native geometry index order, UTF-8 spot ID per line, terminal newline; empty support is one newline",
+      "source_paths_metadata": {
+        "he_image": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/her2st_cohort_inputs/A1/9769_C1_HE_small.jpg",
+        "selection": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-spotfiles/A1_selection.tsv",
+        "labels": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-pat/lbl/A1_labeled_coordinates.tsv",
+        "count_ids_metadata": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/her2st_cohort_inputs/A1/A1_spot_ids.json"
+      }
+    },
+    {
+      "section": "B1",
+      "isolation_key": "HER2ST_2021_B",
+      "geometry_path": "work/m1_geometry/B1_geometry.json",
+      "geometry_sha256": "fa1b5762e1a714d6fd9faa4eafb5232ff39773aa9eb6de4868c79dd14cfb3367",
+      "native_sites": 295,
+      "tumor_sites": 63,
+      "boundary_seed_sites": 10,
+      "anchored_tumor_sites": 63,
+      "count_id_support_sites": 63,
+      "seed_count_id_sites": 10,
+      "interior_count_id_sites": 53,
+      "unanchored_tumor_sites": 0,
+      "d_max_hops": 8,
+      "all_anchored_distance_histogram": {
+        "0": 10,
+        "1": 10,
+        "2": 11,
+        "3": 10,
+        "4": 7,
+        "5": 7,
+        "6": 5,
+        "7": 2,
+        "8": 1
+      },
+      "count_id_distance_histogram": {
+        "0": 10,
+        "1": 10,
+        "2": 11,
+        "3": 10,
+        "4": 7,
+        "5": 7,
+        "6": 5,
+        "7": 2,
+        "8": 1
+      },
+      "geometry_valid": true,
+      "support_id_sha256": "5ff44e04d9f0cff657718a787e790d536c4c389bda3321b9b0dd96fc3ae236be",
+      "support_id_hash_encoding": "Native geometry index order, UTF-8 spot ID per line, terminal newline; empty support is one newline",
+      "source_paths_metadata": {
+        "he_image": "C:/Users/fsy/Desktop/VirtualST_Methods/data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/BT10737_C1_HE.jpg",
+        "selection": "C:/Users/fsy/Desktop/VirtualST_Methods/data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1_selection.tsv",
+        "labels": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/endpoint/her2st_B1_labeled_coordinates.tsv",
+        "count_ids_metadata": null
+      }
+    },
+    {
+      "section": "C1",
+      "isolation_key": "HER2ST_2021_C",
+      "geometry_path": "work/m1_geometry/C1_geometry.json",
+      "geometry_sha256": "b7cd8a10e56d539b9a4dbb4f2866cfa0f17b07a832622726a0dd42ba8697b8a1",
+      "native_sites": 177,
+      "tumor_sites": 128,
+      "boundary_seed_sites": 9,
+      "anchored_tumor_sites": 128,
+      "count_id_support_sites": 127,
+      "seed_count_id_sites": 9,
+      "interior_count_id_sites": 118,
+      "unanchored_tumor_sites": 0,
+      "d_max_hops": 12,
+      "all_anchored_distance_histogram": {
+        "0": 9,
+        "1": 12,
+        "2": 14,
+        "3": 14,
+        "4": 16,
+        "5": 12,
+        "6": 10,
+        "7": 7,
+        "8": 8,
+        "9": 7,
+        "10": 7,
+        "11": 7,
+        "12": 5
+      },
+      "count_id_distance_histogram": {
+        "0": 9,
+        "1": 12,
+        "2": 14,
+        "3": 14,
+        "4": 16,
+        "5": 12,
+        "6": 10,
+        "7": 6,
+        "8": 8,
+        "9": 7,
+        "10": 7,
+        "11": 7,
+        "12": 5
+      },
+      "geometry_valid": true,
+      "support_id_sha256": "9b12ce783cecacf0ebbbfb5796e72a9882b702f312f4d434a80ea342a018cc5e",
+      "support_id_hash_encoding": "Native geometry index order, UTF-8 spot ID per line, terminal newline; empty support is one newline",
+      "source_paths_metadata": {
+        "he_image": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/her2st_cohort_inputs/C1/5714_HE_BT_C1.jpg",
+        "selection": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-spotfiles/C1_selection.tsv",
+        "labels": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-pat/lbl/C1_labeled_coordinates.tsv",
+        "count_ids_metadata": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/her2st_cohort_inputs/C1/C1_spot_ids.json"
+      }
+    },
+    {
+      "section": "D1",
+      "isolation_key": "HER2ST_2021_D",
+      "geometry_path": "work/m1_geometry/D1_geometry.json",
+      "geometry_sha256": "7f96511e18ffce36095b061a6d530acac69657a0640b3e6c42722c1c9e75d611",
+      "native_sites": 309,
+      "tumor_sites": 140,
+      "boundary_seed_sites": 27,
+      "anchored_tumor_sites": 140,
+      "count_id_support_sites": 139,
+      "seed_count_id_sites": 27,
+      "interior_count_id_sites": 112,
+      "unanchored_tumor_sites": 0,
+      "d_max_hops": 7,
+      "all_anchored_distance_histogram": {
+        "0": 27,
+        "1": 30,
+        "2": 27,
+        "3": 23,
+        "4": 16,
+        "5": 10,
+        "6": 6,
+        "7": 1
+      },
+      "count_id_distance_histogram": {
+        "0": 27,
+        "1": 29,
+        "2": 27,
+        "3": 23,
+        "4": 16,
+        "5": 10,
+        "6": 6,
+        "7": 1
+      },
+      "geometry_valid": true,
+      "support_id_sha256": "4bd77e46ea1ecda33b7e5867fbff999b742c1609ffb36459a9ede840196239fb",
+      "support_id_hash_encoding": "Native geometry index order, UTF-8 spot ID per line, terminal newline; empty support is one newline",
+      "source_paths_metadata": {
+        "he_image": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/her2st_cohort_inputs/D1/10426_HE_BT_C1.jpg",
+        "selection": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-spotfiles/D1_selection.tsv",
+        "labels": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-pat/lbl/D1_labeled_coordinates.tsv",
+        "count_ids_metadata": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/her2st_cohort_inputs/D1/D1_spot_ids.json"
+      }
+    },
+    {
+      "section": "E1",
+      "isolation_key": "STNET_HER2ST_BC23567",
+      "geometry_path": "work/m1_geometry/E1_geometry.json",
+      "geometry_sha256": "4619d7ae586f67b9a399e25c2e2583a905f2910f6018cef258baa3d6415f627d",
+      "native_sites": 587,
+      "tumor_sites": 340,
+      "boundary_seed_sites": 4,
+      "anchored_tumor_sites": 61,
+      "count_id_support_sites": 61,
+      "seed_count_id_sites": 4,
+      "interior_count_id_sites": 57,
+      "unanchored_tumor_sites": 279,
+      "d_max_hops": 9,
+      "all_anchored_distance_histogram": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 5,
+        "5": 7,
+        "6": 8,
+        "7": 10,
+        "8": 9,
+        "9": 6
+      },
+      "count_id_distance_histogram": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 5,
+        "5": 7,
+        "6": 8,
+        "7": 10,
+        "8": 9,
+        "9": 6
+      },
+      "geometry_valid": true,
+      "support_id_sha256": "bb560ac63aca529a3d65a2262c48c933beb6b615fbadebbf8315e460e75aa705",
+      "support_id_hash_encoding": "Native geometry index order, UTF-8 spot ID per line, terminal newline; empty support is one newline",
+      "source_paths_metadata": {
+        "he_image": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/her2st_cohort_inputs/E1/HE_BT23567_D2.jpg",
+        "selection": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-spotfiles/E1_selection.tsv",
+        "labels": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-pat/lbl/E1_labeled_coordinates.tsv",
+        "count_ids_metadata": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/her2st_cohort_inputs/E1/E1_spot_ids.json"
+      }
+    },
+    {
+      "section": "F1",
+      "isolation_key": "STNET_HER2ST_BC23810",
+      "geometry_path": "work/m1_geometry/F1_geometry.json",
+      "geometry_sha256": "1d2e7acc96d9231691f4e565a19df61555d0e06d20159ba229bba6594393fb43",
+      "native_sites": 691,
+      "tumor_sites": 577,
+      "boundary_seed_sites": 55,
+      "anchored_tumor_sites": 577,
+      "count_id_support_sites": 577,
+      "seed_count_id_sites": 55,
+      "interior_count_id_sites": 522,
+      "unanchored_tumor_sites": 0,
+      "d_max_hops": 17,
+      "all_anchored_distance_histogram": {
+        "0": 55,
+        "1": 65,
+        "2": 72,
+        "3": 66,
+        "4": 56,
+        "5": 56,
+        "6": 48,
+        "7": 36,
+        "8": 28,
+        "9": 24,
+        "10": 16,
+        "11": 13,
+        "12": 10,
+        "13": 8,
+        "14": 8,
+        "15": 7,
+        "16": 6,
+        "17": 3
+      },
+      "count_id_distance_histogram": {
+        "0": 55,
+        "1": 65,
+        "2": 72,
+        "3": 66,
+        "4": 56,
+        "5": 56,
+        "6": 48,
+        "7": 36,
+        "8": 28,
+        "9": 24,
+        "10": 16,
+        "11": 13,
+        "12": 10,
+        "13": 8,
+        "14": 8,
+        "15": 7,
+        "16": 6,
+        "17": 3
+      },
+      "geometry_valid": true,
+      "support_id_sha256": "7f1103b1b8889106940b22bc8c89a872f6448eae8361a0e93f7ab337ca521e21",
+      "support_id_hash_encoding": "Native geometry index order, UTF-8 spot ID per line, terminal newline; empty support is one newline",
+      "source_paths_metadata": {
+        "he_image": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/her2st_cohort_inputs/F1/HE_BT23810_D2.jpg",
+        "selection": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-spotfiles/F1_selection.tsv",
+        "labels": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-pat/lbl/F1_labeled_coordinates.tsv",
+        "count_ids_metadata": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/her2st_cohort_inputs/F1/F1_spot_ids.json"
+      }
+    },
+    {
+      "section": "G2",
+      "isolation_key": "STNET_HER2ST_BC23903",
+      "geometry_path": "work/m1_geometry/G2_geometry.json",
+      "geometry_sha256": "48c12a88b9b95e91b057a502b34fca45dc42404ce71db5832af2136e6fd3f40f",
+      "native_sites": 467,
+      "tumor_sites": 140,
+      "boundary_seed_sites": 38,
+      "anchored_tumor_sites": 140,
+      "count_id_support_sites": 140,
+      "seed_count_id_sites": 38,
+      "interior_count_id_sites": 102,
+      "unanchored_tumor_sites": 0,
+      "d_max_hops": 8,
+      "all_anchored_distance_histogram": {
+        "0": 38,
+        "1": 34,
+        "2": 22,
+        "3": 11,
+        "4": 9,
+        "5": 9,
+        "6": 8,
+        "7": 6,
+        "8": 3
+      },
+      "count_id_distance_histogram": {
+        "0": 38,
+        "1": 34,
+        "2": 22,
+        "3": 11,
+        "4": 9,
+        "5": 9,
+        "6": 8,
+        "7": 6,
+        "8": 3
+      },
+      "geometry_valid": true,
+      "support_id_sha256": "49ad975adaff45d0951f348508effab7d3e7ec144dfe129de6050fedf925932c",
+      "support_id_hash_encoding": "Native geometry index order, UTF-8 spot ID per line, terminal newline; empty support is one newline",
+      "source_paths_metadata": {
+        "he_image": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/her2st_cohort_inputs/G2/HE_BT23903_C2a.jpg",
+        "selection": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-spotfiles/G2_selection.tsv",
+        "labels": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-pat/lbl/G2_labeled_coordinates.tsv",
+        "count_ids_metadata": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/her2st_cohort_inputs/G2/G2_spot_ids.json"
+      }
+    },
+    {
+      "section": "H1",
+      "isolation_key": "STNET_HER2ST_BC24044",
+      "geometry_path": "work/m1_geometry/H1_geometry.json",
+      "geometry_sha256": "8a29db48b8b1668301d1b43f172df9f4f39f16017fbb8f65669b0cdc6a62f0bd",
+      "native_sites": 613,
+      "tumor_sites": 90,
+      "boundary_seed_sites": 0,
+      "anchored_tumor_sites": 0,
+      "count_id_support_sites": 0,
+      "seed_count_id_sites": 0,
+      "interior_count_id_sites": 0,
+      "unanchored_tumor_sites": 90,
+      "d_max_hops": null,
+      "all_anchored_distance_histogram": {},
+      "count_id_distance_histogram": {},
+      "geometry_valid": false,
+      "support_id_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "support_id_hash_encoding": "Native geometry index order, UTF-8 spot ID per line, terminal newline; empty support is one newline",
+      "source_paths_metadata": {
+        "he_image": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/her2st_cohort_inputs/H1/HE_BT24044_D2.jpg",
+        "selection": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-spotfiles/H1_selection.tsv",
+        "labels": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-pat/lbl/H1_labeled_coordinates.tsv",
+        "count_ids_metadata": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/her2st_cohort_inputs/H1/H1_spot_ids.json"
+      }
+    }
+  ],
+  "working_variance": {
+    "model": "C_i|L_i,pi_i ~ Binomial(L_i,pi_i); conditional independent sampling across native sites",
+    "site_variance": "v_i=s^2*C_i*(L_i-C_i)/(L_i^2*(L_i-1))",
+    "derivation": "E[C_i(L_i-C_i)]=L_i(L_i-1)pi_i(1-pi_i)",
+    "report_variance": "V_p=sum_i a_i^2*v_i",
+    "corrected_ZERO": "H_p=beta_p^2-V_p",
+    "corrected_prediction_MSE": "(beta_hat_p-beta_p)^2-V_p, if prediction independent of held RNA conditional on lawful inputs",
+    "paired_model_ranking_changed": false,
+    "omitted": [
+      "Cross-site sampling covariance",
+      "Capture/background/probe bias",
+      "Catalog filtering/composition effects",
+      "Biological variability"
+    ],
+    "not_confidence_or_patient_risk_bound": true
+  },
+  "future_headroom_screen": {
+    "card_released_here": false,
+    "new_root_card_required": true,
+    "requested_fit_sections": [
+      "A1",
+      "B1",
+      "C1",
+      "D1"
+    ],
+    "invocations": 1,
+    "model_fits": 0,
+    "preoutcome_freeze": [
+      "Operator/support/source hashes",
+      "Fixed markers",
+      "Scale5000",
+      "Library/count validity",
+      "Patient-equal aggregation",
+      "Threshold2",
+      "No-rescue rule"
+    ],
+    "entry_rule": "At least2 available reports AND at least2 patients with abs(beta)>2sqrt(V) AND patient-equal mean H>0",
+    "stop_rule": "<=1 patient above2workingSD OR fewer than2 available OR meanH<=0",
+    "retained_requested_denominator": 4,
+    "rescue_prohibited": [
+      "Marker",
+      "Pooling/operator",
+      "Distance/weight",
+      "Threshold",
+      "Patient exclusion"
+    ],
+    "E_H_numeric_status": "Closed until a new prospective root card explicitly releases new estimand; old fraction closure preserved",
+    "C1_new_gradient_numeric_library_validity": "Unknown; earlier broader support failure cannot be silently repaired or assumed applicable"
+  },
+  "patient_roles": {
+    "source_individual_maximum": 8,
+    "source_count": 1,
+    "geometrically_valid_reports": 7,
+    "all_material": "Adaptive development; no confirmation/calibration relabel",
+    "outer_fitting_max_if_one_held_out": 7,
+    "inner_fitting": "Strictly fitting-only; fewer keys as required",
+    "H1": "No primary slope; lawful field supervision only if new card releases it",
+    "No2A": "Separate one-patient working-count measurement, not ninth HER2ST donor"
+  },
+  "fair_controls": {
+    "semantic_endpoint": [
+      "ZERO",
+      "H&E label/composition-only field",
+      "Image plus pathology-depth native GLM/ridge",
+      "Full local/global context field",
+      "Report-weighted common field",
+      "Same-information direct slope predictor",
+      "Matched DeepSpot-style and actual TRIPLEX treatment when task-aligned"
+    ],
+    "transport": [
+      "Same balanced atom bank and H&E descriptors",
+      "Uncoupled row retrieval",
+      "Same-mass/context treatment without column penalty",
+      "Soft column-KL allocation",
+      "Hard fixed capacities",
+      "Whole-donor structural FGW if claimed structure",
+      "Mean-matched native-field treatment"
+    ],
+    "must_match": [
+      "Patient/nested roles",
+      "Reference atoms/RNA provenance",
+      "Image scale/stencil/context",
+      "Pathology/depth labels",
+      "Count numerator/denominator/transform",
+      "Encoders/pretraining exposure",
+      "Learned preprocessing",
+      "Reasonable tuning/compute"
+    ],
+    "hostile_transport": [
+      "Wrong donor mass",
+      "Missing reference state"
+    ],
+    "target_RNA_may_select_coupling_or_mass": false,
+    "capacity_identification_from_geometry": "Absent; declared heuristic requiring controls"
+  },
+  "primary_provenance": {
+    "article_DOI": "10.1038/s41467-021-26271-2",
+    "annotation_source": "XML Results Sec3 H&E/pathologist morphology; separate expression clusters Sec4-6",
+    "source_directory": "res/ST-pat/lbl versus res/ST-cluster/lbl",
+    "label_extraction_source": "Cached ST-pat/lbl/README says extracted using annotated HE images",
+    "G2_resolution": "manifests/m1_her2st_geometry_v001.json:G_annotation_discrepancy; 467/467 finite G2 labels, prior visual scaled-image check; original G1 filename discrepancy retained",
+    "marker_source": "Cached HPA CD3D/TRAC classification contexts; normal-tissue T-cell enrichment only",
+    "author_pin": "85df7411b987a7dec3feff9718b869a7a82091ec",
+    "rights": "Deposited record CC BY4.0; pinned GitHub per-file license/Zenodo membership unresolved; private local provenance use only"
+  },
+  "missing_dependencies": [
+    "New root fitting-only numerical measurement card",
+    "A-D numeric validity/headroom",
+    "Explicit frozen outer/inner roles",
+    "Exact transport solver/mean-matched controls and budget",
+    "Fitting-only atom/encoder/preprocessing definitions",
+    "Empirical image-only registration prior if physical correction claimed",
+    "Independent source/patient material for later confirmation/calibration"
+  ],
+  "sources": [
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "bytes": 32877,
+      "read_depth": "Entire 160 lines after latest compaction; four bounded mandate/PLAN calls"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "20378d835a4a035d67d28ed0fd5764981b2a9c86896b2072bbe11ef8384548b0",
+      "bytes": 21637,
+      "read_depth": "Entire PLAN4.52, 92 lines after latest compaction"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "4bce3a4c76d2a3757a5361b67859100dcccb7d50a8175603112f704f7cda00e3",
+      "bytes": 25826,
+      "read_depth": "Current D116 and first38 lines"
+    },
+    {
+      "path": "DECISIONS.md",
+      "sha256": "90409be16a4559a02b55b02d4ecf2dcf410480693516136232f90065d8c7bd4d",
+      "bytes": 244367,
+      "read_depth": "Latest D112-D116 tail"
+    },
+    {
+      "path": "experiments/M1_REGISTRATION_KNOWNLAW_V1/card_v001.json",
+      "sha256": "ebecb4542b988e230b8da69d9196f8647fa75a79bd27fde1dd68fa5cc24ca93b",
+      "bytes": 4726,
+      "read_depth": "Frozen card fields; first36 numbered lines plus hash; prior complete protocol/source review"
+    },
+    {
+      "path": "experiments/M1_REGISTRATION_KNOWNLAW_V1/run01/summary.json",
+      "sha256": "5beee60fe1b3f8234ecb08851190b7a0cea56e8bbb583dd6730dee67740f7704",
+      "bytes": 49388,
+      "read_depth": "Saved status/resources, all regime/arm selected metrics and supportive paired gate/oracle fields; no field arrays"
+    },
+    {
+      "path": "src/m1_registration.py",
+      "sha256": "dab633f57d6eeaad9f05f528ea4d618bb8c512140917d4d5f7a1c33310cb9c80",
+      "bytes": 12284,
+      "read_depth": "Previously complete independent code review; current lines61-103,158-234"
+    },
+    {
+      "path": "src/m1_registration_evaluator.py",
+      "sha256": "52cf2909bbf46f0b1a8e9e6e769dccae46bcf11182cec1f8b261890ab8710356",
+      "bytes": 20520,
+      "read_depth": "Previously complete371-line independent teacher/role/evaluator review; current targeted law/prior/source lookup"
+    },
+    {
+      "path": "src/run_m1_registration_knownlaw.py",
+      "sha256": "1622f4900d5a143b15d4e62d4479dcbf38e3065589404dd1fb73be89dfaf3014",
+      "bytes": 10359,
+      "read_depth": "Previously complete independent runner review; current selection/objective/report targeted lookup"
+    },
+    {
+      "path": "src/m1_her2st_geometry.py",
+      "sha256": "810e38e6ca1ecb5f3a8987e71ceda7715e3cffa03549227956dacbf2a0c83d20",
+      "bytes": 13792,
+      "read_depth": "Current lines32-170; source-label join and cardinal graph"
+    },
+    {
+      "path": "src/m1_her2st_data.py",
+      "sha256": "ee0d1062887e5d8c0844fb9f5c616b03be1e152974852ef0a1a5c1ef3e65d85a",
+      "bytes": 6816,
+      "read_depth": "Previously inspected denominator contract; current targeted source lookup"
+    },
+    {
+      "path": "work/research_20260930/her2st_metadata/README.md",
+      "sha256": "55f61286f68211a0ea89bfcf67efa9367e7763a4807e4a4adc6e8d234761a476",
+      "bytes": 9223,
+      "read_depth": "Entire cached author README; ST-pat versus ST-cluster source directories"
+    },
+    {
+      "path": "work/research_20260930/her2st_metadata/data/ST-pat/lbl/README",
+      "sha256": "b3aa3b3dde153b91de314794489cbc9a64d9f34bddd09ce3a41884ebd577dd7b",
+      "bytes": 187,
+      "read_depth": "Entire source187-byte label-origin README"
+    },
+    {
+      "path": "work/research_20260929/endpoint/HER2ST_original_PMC8516894.xml",
+      "sha256": "0cb0892535b4f426c8622a3e8c7a2b8813351765ec8ca75ff15c5b8f56d14110",
+      "bytes": 203285,
+      "read_depth": "Current Sec3/4/5/6/33/35 title and text paragraphs; not full XML article in this task"
+    },
+    {
+      "path": "protocols/M1_HER2ST_PANEL_ROLES_v001.md",
+      "sha256": "add06ec5c7cd9f747694610180dfd062a43dc374add2ba28fe6340f4c1a5afa9",
+      "bytes": 17364,
+      "read_depth": "Entire protocol; source/patient/marker/rights/denominator history"
+    },
+    {
+      "path": "protocols/M1_COUNT_MEASUREMENT_v001.md",
+      "sha256": "3cdcd6cffcc48f7227669fbe89ba097427fecd2afeda53aae3e8068820b48d71",
+      "bytes": 3689,
+      "read_depth": "Existing working variance, target and closure contract; current targeted denominator/variance lookup"
+    },
+    {
+      "path": "manifests/m1_her2st_panel_roles_v001.json",
+      "sha256": "5eb02a85929e256326cc66605e8b564afdbd28822b8b75cffb85305fccc65f37",
+      "bytes": 61245,
+      "read_depth": "Selected structure, external-source/cache receipts; other facts from entire protocol"
+    },
+    {
+      "path": "manifests/m1_her2st_geometry_v001.json",
+      "sha256": "e392ab82351c14744384e434d9c8a3d84220ac299a2b3ffadf85da8dd43bc01f",
+      "bytes": 295124,
+      "read_depth": "Selected G2 metadata and G_annotation_discrepancy; no new image analysis"
+    },
+    {
+      "path": "work/m1_panel/raw/HPA_CD3D.html",
+      "sha256": "990167bdbf57ff450a99fb7f58f70d97c00fe5ceabac27abe0aded86ee9c3ba6",
+      "bytes": 1277915,
+      "read_depth": "Cached text classification context only; numeric expression tables not interpreted"
+    },
+    {
+      "path": "work/m1_panel/raw/HPA_TRAC.html",
+      "sha256": "9d2553734c651ad911e5364969c74fedeef6084248d295666e8bf9863121584f",
+      "bytes": 1278165,
+      "read_depth": "Cached text classification context only; numeric expression tables not interpreted"
+    },
+    {
+      "path": "experiments/M1_REGISTRATION_KNOWNLAW_V1/run01/aligned_glm__selection.json",
+      "sha256": "e06eff8296b3a732d1ffe8c98d90e1054d148bbe750638a598dd2a5c392cbe11",
+      "bytes": 109179,
+      "read_depth": "All saved configs/selected configs/fit objective trace records; descriptive trace summary only"
+    },
+    {
+      "path": "experiments/M1_REGISTRATION_KNOWNLAW_V1/run01/local_warp_smooth__selection.json",
+      "sha256": "ada2c219b6de4497cc4f5ae4b51e211ec23bf09304eeb7764f192cde4f8e1dbc",
+      "bytes": 109188,
+      "read_depth": "All saved configs/selected configs/fit objective trace records; descriptive trace summary only"
+    },
+    {
+      "path": "experiments/M1_REGISTRATION_KNOWNLAW_V1/run01/nonlinear_depth__selection.json",
+      "sha256": "2bf444e35854f859e42e50999ab49de02ddb075cb9ccc931f7df8ec14cb662da",
+      "bytes": 109148,
+      "read_depth": "All saved configs/selected configs/fit objective trace records; descriptive trace summary only"
+    },
+    {
+      "path": "experiments/M1_REGISTRATION_KNOWNLAW_V1/run01/shared_shift_piecewise__selection.json",
+      "sha256": "d60e994653f8664472b22571299aa514e6662b93a1214d80e75be1cf64502041",
+      "bytes": 109199,
+      "read_depth": "All saved configs/selected configs/fit objective trace records; descriptive trace summary only"
+    }
+  ]
+}

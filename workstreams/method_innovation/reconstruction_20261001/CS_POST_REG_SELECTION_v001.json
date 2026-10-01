@@ -1,0 +1,3091 @@
+{
+  "schema": "virtualst.cs_post_reg_selection.v1",
+  "created_at_utc": "2026-10-01T03:19:36.461150+00:00",
+  "owner_chat": "01a0f52d-26f0-7f52-af1a-cae17eef822b",
+  "core_git_card_owner": "01a0f525-5355-7d61-a950-b38cc6fddf7f",
+  "model_setting": {
+    "requested_accepted": "gpt-6.1-sol / ultra",
+    "fallback": false,
+    "separate_runtime_identity": "unavailable"
+  },
+  "scope": {
+    "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+    "owned_durable_files": [
+      "workstreams/method_innovation/reconstruction_20261001/CS_POST_REG_SELECTION_v001.md",
+      "workstreams/method_innovation/reconstruction_20261001/CS_POST_REG_SELECTION_v001.json"
+    ],
+    "status": "completed independent equation-level recommendation; not efficacy selection",
+    "prohibited_actions_executed": [],
+    "no_model_fit": true,
+    "no_teacher_generation": true,
+    "no_saved_array_or_tensor_decode": true,
+    "no_RNA_read": true,
+    "no_replay_or_bootstrap": true,
+    "no_transport_optimization": true,
+    "no_original_record_edit": true,
+    "no_core_or_Git_mutation": true
+  },
+  "recovery": {
+    "live_HEAD_read": "d92d0b034d52062ef316e0b0f8c47254d27edd3b",
+    "dirty_state": "root/agent-owned changes observed and preserved",
+    "full_read_after_latest_compaction": [
+      {
+        "path": "USER_RESEARCH_PROMPT.md",
+        "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\USER_RESEARCH_PROMPT.md",
+        "bytes": 32877,
+        "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+        "actual_reading": "entire active mandate, standalone untruncated read"
+      },
+      {
+        "path": "PLAN.md",
+        "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\PLAN.md",
+        "bytes": 23013,
+        "sha256": "9ff20051b00907f824c5f835ab9100f28312606526a883797f3d62cd19f3abb7",
+        "actual_reading": "entire PLAN4.52, standalone untruncated read"
+      },
+      {
+        "path": "AGENTS.md",
+        "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\AGENTS.md",
+        "bytes": 10410,
+        "sha256": "dec48765891ca6931ddfd1c168ac35ee8734c0383913f30093b4e4e626f46044",
+        "actual_reading": "entire project rules"
+      }
+    ],
+    "bounded_live_state_read": [
+      {
+        "path": "STATE.md",
+        "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\STATE.md",
+        "bytes": 26575,
+        "sha256": "c90d049e85bd0944787d7f2eec5b579a1c33811d979bbd43a8cce0bba322ee40",
+        "actual_reading": "latest D114-D116 headers; historical tail not claimed complete"
+      },
+      {
+        "path": "DECISIONS.md",
+        "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\DECISIONS.md",
+        "bytes": 245700,
+        "sha256": "6466649107ed8c518cefd34c007405aeb229f79eb3837e42e08f40f969c7c71d",
+        "actual_reading": "entire latest D112-D116 sections in bounded tail"
+      }
+    ],
+    "core_hashes_are_review_time_snapshots_not_frozen_claims": true
+  },
+  "original_four_files_frozen": [
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/CS_TASK_MECHANISMS_v001.md",
+      "sha256": "cc440f0930913542c8f612ec851a341d2f903ef0eed0753c9358d37fa81400c6",
+      "expected_sha256": "cc440f0930913542c8f612ec851a341d2f903ef0eed0753c9358d37fa81400c6",
+      "unchanged": true
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/CS_TASK_MECHANISMS_v001.json",
+      "sha256": "62920b1063cc90f2846c0d9c1838c28a42f32b4c40e2ea509191632a08bc7b69",
+      "expected_sha256": "62920b1063cc90f2846c0d9c1838c28a42f32b4c40e2ea509191632a08bc7b69",
+      "unchanged": true
+    },
+    {
+      "path": "literature/innovation_20261001/theory_reconstruction_read_v001.md",
+      "sha256": "097873c63eeee71bf2b0128efabbc222d5bb20be12a374f85d608e29c8dbe9b9",
+      "expected_sha256": "097873c63eeee71bf2b0128efabbc222d5bb20be12a374f85d608e29c8dbe9b9",
+      "unchanged": true
+    },
+    {
+      "path": "literature/innovation_20261001/theory_reconstruction_sources_v001.jsonl",
+      "sha256": "2c64a7697745d74930a4e7270168386b3def5587db7b4912e54df02dd1c4518c",
+      "expected_sha256": "2c64a7697745d74930a4e7270168386b3def5587db7b4912e54df02dd1c4518c",
+      "unchanged": true
+    }
+  ],
+  "reviewed_inputs": [
+    {
+      "path": "experiments/M1_REGISTRATION_KNOWNLAW_V1/card_v001.json",
+      "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\experiments\\M1_REGISTRATION_KNOWNLAW_V1\\card_v001.json",
+      "bytes": 4726,
+      "sha256": "ebecb4542b988e230b8da69d9196f8647fa75a79bd27fde1dd68fa5cc24ca93b",
+      "actual_reading": "entire card parsed/read; all source locks independently rehashed"
+    },
+    {
+      "path": "protocols/M1_REGISTRATION_KNOWNLAW_v001.md",
+      "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\protocols\\M1_REGISTRATION_KNOWNLAW_v001.md",
+      "bytes": 7546,
+      "sha256": "b3bbfeec96d75362f58880ec82c96410679eccddbbaa9fd9b5fd48cc8c8b025c",
+      "actual_reading": "entire protocol"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SELECTION_v001.md",
+      "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\workstreams\\method_innovation\\reconstruction_20261001\\SELECTION_v001.md",
+      "bytes": 1949,
+      "sha256": "fad5f882e235f8cebfc7771410585b9a49103b4506d864d4e754599e0b3f3115",
+      "actual_reading": "entire selection Markdown"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SELECTION_v001.json",
+      "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\workstreams\\method_innovation\\reconstruction_20261001\\SELECTION_v001.json",
+      "bytes": 4289,
+      "sha256": "972ad8efc89b604fbab4fba20bcd29e6aec24daca25d3e18c20ed737cf206c7d",
+      "actual_reading": "parsed metadata, card-locked source hash"
+    },
+    {
+      "path": "src/m1_registration.py",
+      "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\src\\m1_registration.py",
+      "bytes": 12284,
+      "sha256": "dab633f57d6eeaad9f05f528ea4d618bb8c512140917d4d5f7a1c33310cb9c80",
+      "actual_reading": "entire numerical source"
+    },
+    {
+      "path": "src/m1_registration_evaluator.py",
+      "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\src\\m1_registration_evaluator.py",
+      "bytes": 20520,
+      "sha256": "52cf2909bbf46f0b1a8e9e6e769dccae46bcf11182cec1f8b261890ab8710356",
+      "actual_reading": "entire independent analytic evaluator; truncation repaired"
+    },
+    {
+      "path": "src/m1_registration_direct.py",
+      "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\src\\m1_registration_direct.py",
+      "bytes": 3340,
+      "sha256": "5d955f39c595e48cd4c47b3681f7915ddec84ba78ac1aa1d91b6869c68dd159e",
+      "actual_reading": "entire direct-report source"
+    },
+    {
+      "path": "src/run_m1_registration_knownlaw.py",
+      "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\src\\run_m1_registration_knownlaw.py",
+      "bytes": 10359,
+      "sha256": "1622f4900d5a143b15d4e62d4479dcbf38e3065589404dd1fb73be89dfaf3014",
+      "actual_reading": "entire runner; truncation repaired"
+    },
+    {
+      "path": "experiments/M1_REGISTRATION_KNOWNLAW_V1/run01/summary.json",
+      "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\experiments\\M1_REGISTRATION_KNOWNLAW_V1\\run01\\summary.json",
+      "bytes": 49388,
+      "sha256": "5beee60fe1b3f8234ecb08851190b7a0cea56e8bbb583dd6730dee67740f7704",
+      "actual_reading": "complete JSON parsed; all scientific summary fields inspected"
+    },
+    {
+      "path": "experiments/M1_REGISTRATION_KNOWNLAW_V1/run01/fit_journal.json",
+      "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\experiments\\M1_REGISTRATION_KNOWNLAW_V1\\run01\\fit_journal.json",
+      "bytes": 17469,
+      "sha256": "9f93fcd6916562f358bf10a660a6cf68defc12279e0bc32b5cade39d50d82489",
+      "actual_reading": "parsed 144 ordered metadata rows"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/AI_DISCOVERY_LOOP_v001.md",
+      "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\workstreams\\method_innovation\\reconstruction_20261001\\AI_DISCOVERY_LOOP_v001.md",
+      "bytes": 22585,
+      "sha256": "dde6c04f5497aa5f9ab87a46a09f9fcf4db81dd41cea9cd37028d7ecb85aab9c",
+      "actual_reading": "only lines86-104 on recorded revision"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/AI_DISCOVERY_LOOP_v001.json",
+      "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\workstreams\\method_innovation\\reconstruction_20261001\\AI_DISCOVERY_LOOP_v001.json",
+      "bytes": 341195,
+      "sha256": "2242ddc4a99782477417d51fafba9626f817d4c96ad25bef7ee4146d0473ade5",
+      "actual_reading": "parsed and inspected full TR_SOFT revision/proposal records; not entire 341kB prose"
+    },
+    {
+      "path": "experiments/M1_REGISTRATION_KNOWNLAW_V1/run01/aligned_glm__selection.json",
+      "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\experiments\\M1_REGISTRATION_KNOWNLAW_V1\\run01\\aligned_glm__selection.json",
+      "bytes": 109179,
+      "sha256": "e06eff8296b3a732d1ffe8c98d90e1054d148bbe750638a598dd2a5c392cbe11",
+      "actual_reading": "parsed all menus/configs and inspected objective traces; no saved model loaded"
+    },
+    {
+      "path": "experiments/M1_REGISTRATION_KNOWNLAW_V1/run01/shared_shift_piecewise__selection.json",
+      "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\experiments\\M1_REGISTRATION_KNOWNLAW_V1\\run01\\shared_shift_piecewise__selection.json",
+      "bytes": 109199,
+      "sha256": "d60e994653f8664472b22571299aa514e6662b93a1214d80e75be1cf64502041",
+      "actual_reading": "parsed all menus/configs and inspected objective traces; no saved model loaded"
+    },
+    {
+      "path": "experiments/M1_REGISTRATION_KNOWNLAW_V1/run01/local_warp_smooth__selection.json",
+      "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\experiments\\M1_REGISTRATION_KNOWNLAW_V1\\run01\\local_warp_smooth__selection.json",
+      "bytes": 109188,
+      "sha256": "ada2c219b6de4497cc4f5ae4b51e211ec23bf09304eeb7764f192cde4f8e1dbc",
+      "actual_reading": "parsed all menus/configs and inspected objective traces; no saved model loaded"
+    },
+    {
+      "path": "experiments/M1_REGISTRATION_KNOWNLAW_V1/run01/nonlinear_depth__selection.json",
+      "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\experiments\\M1_REGISTRATION_KNOWNLAW_V1\\run01\\nonlinear_depth__selection.json",
+      "bytes": 109148,
+      "sha256": "2bf444e35854f859e42e50999ab49de02ddb075cb9ccc931f7df8ec14cb662da",
+      "actual_reading": "parsed all menus/configs and inspected objective traces; no saved model loaded"
+    }
+  ],
+  "REG_saved_evidence": {
+    "saved_summary_status_fields": {
+      "status": "COMPLETE",
+      "decision": "STOP_ARTIFICIAL_STRONG_CONTROL_ABSORPTION",
+      "completed_fits": 144,
+      "main_fits": 144,
+      "fresh_released": false,
+      "card_sha256": "ebecb4542b988e230b8da69d9196f8647fa75a79bd27fde1dd68fa5cc24ca93b",
+      "startup_inclusive_wall_seconds": 45.46899999999732,
+      "startup_inclusive_cpu_seconds": 4.671875,
+      "max_sampled_rss_bytes": 492175360,
+      "memory_note": "sampled at run/fit boundaries; not continuous peak",
+      "real_patients": 0,
+      "new_real_RNA_reads": 0,
+      "ncal": 0,
+      "calibrated_claims": 0,
+      "real_efficacy": false
+    },
+    "source_locks": [
+      {
+        "path": "src/m1_registration.py",
+        "expected_sha256": "dab633f57d6eeaad9f05f528ea4d618bb8c512140917d4d5f7a1c33310cb9c80",
+        "actual_sha256": "dab633f57d6eeaad9f05f528ea4d618bb8c512140917d4d5f7a1c33310cb9c80",
+        "matches": true
+      },
+      {
+        "path": "src/m1_registration_evaluator.py",
+        "expected_sha256": "52cf2909bbf46f0b1a8e9e6e769dccae46bcf11182cec1f8b261890ab8710356",
+        "actual_sha256": "52cf2909bbf46f0b1a8e9e6e769dccae46bcf11182cec1f8b261890ab8710356",
+        "matches": true
+      },
+      {
+        "path": "src/m1_registration_direct.py",
+        "expected_sha256": "5d955f39c595e48cd4c47b3681f7915ddec84ba78ac1aa1d91b6869c68dd159e",
+        "actual_sha256": "5d955f39c595e48cd4c47b3681f7915ddec84ba78ac1aa1d91b6869c68dd159e",
+        "matches": true
+      },
+      {
+        "path": "src/run_m1_registration_knownlaw.py",
+        "expected_sha256": "1622f4900d5a143b15d4e62d4479dcbf38e3065589404dd1fb73be89dfaf3014",
+        "actual_sha256": "1622f4900d5a143b15d4e62d4479dcbf38e3065589404dd1fb73be89dfaf3014",
+        "matches": true
+      },
+      {
+        "path": "tests/test_m1_registration.py",
+        "expected_sha256": "b75e2efaa63dc3c5112f1a0e6033992ec5090cd008f27711c6e53b101caf1039",
+        "actual_sha256": "b75e2efaa63dc3c5112f1a0e6033992ec5090cd008f27711c6e53b101caf1039",
+        "matches": true
+      },
+      {
+        "path": "tests/test_m1_registration_evaluator.py",
+        "expected_sha256": "6bee8bf802c37d655c8269c49c3efdc3a155cdfbe3bcd0d6dc5608f841a05d54",
+        "actual_sha256": "6bee8bf802c37d655c8269c49c3efdc3a155cdfbe3bcd0d6dc5608f841a05d54",
+        "matches": true
+      },
+      {
+        "path": "tests/test_m1_registration_direct.py",
+        "expected_sha256": "2b1ddab5f0a628f416bdf8584fbf6f3027c75112c57ad31262222ddc4e04b6d6",
+        "actual_sha256": "2b1ddab5f0a628f416bdf8584fbf6f3027c75112c57ad31262222ddc4e04b6d6",
+        "matches": true
+      },
+      {
+        "path": "tests/test_m1_registration_runner.py",
+        "expected_sha256": "4b7ba49b8e2f35b24d609c36762193b40dc71b973f3ce76d6ae45a2827543b18",
+        "actual_sha256": "4b7ba49b8e2f35b24d609c36762193b40dc71b973f3ce76d6ae45a2827543b18",
+        "matches": true
+      },
+      {
+        "path": "protocols/M1_REGISTRATION_KNOWNLAW_v001.md",
+        "expected_sha256": "b3bbfeec96d75362f58880ec82c96410679eccddbbaa9fd9b5fd48cc8c8b025c",
+        "actual_sha256": "b3bbfeec96d75362f58880ec82c96410679eccddbbaa9fd9b5fd48cc8c8b025c",
+        "matches": true
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/REGISTRATION_IMPLEMENTATION_v001.md",
+        "expected_sha256": "ace1d75d3789401dc7cdba71c86db2150e6c1b4fa89cbeafe49482782c547ecc",
+        "actual_sha256": "ace1d75d3789401dc7cdba71c86db2150e6c1b4fa89cbeafe49482782c547ecc",
+        "matches": true
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/REGISTRATION_EVALUATOR_v001.md",
+        "expected_sha256": "6ae7299c77932d1091cb54107b1e856ffe996c2543d3c64c248c215d779fdc43",
+        "actual_sha256": "6ae7299c77932d1091cb54107b1e856ffe996c2543d3c64c248c215d779fdc43",
+        "matches": true
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/REGISTRATION_EVALUATOR_v001.json",
+        "expected_sha256": "d4a8adf5e7cae47926758e554c3aa5a0d4346b4b6faabd59ae969f8f68e9b343",
+        "actual_sha256": "d4a8adf5e7cae47926758e554c3aa5a0d4346b4b6faabd59ae969f8f68e9b343",
+        "matches": true
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/SELECTION_v001.json",
+        "expected_sha256": "972ad8efc89b604fbab4fba20bcd29e6aec24daca25d3e18c20ed737cf206c7d",
+        "actual_sha256": "972ad8efc89b604fbab4fba20bcd29e6aec24daca25d3e18c20ed737cf206c7d",
+        "matches": true
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/REGISTRATION_CODE_REVIEW_v001.md",
+        "expected_sha256": "5ec4af191b437f2f7ac84c486b56856a02614f399b6758dc871c00300172b53a",
+        "actual_sha256": "5ec4af191b437f2f7ac84c486b56856a02614f399b6758dc871c00300172b53a",
+        "matches": true
+      },
+      {
+        "path": "workstreams/method_innovation/reconstruction_20261001/REGISTRATION_CODE_REVIEW_v001.json",
+        "expected_sha256": "3b7a2b8b244c82bb5c6cf307b2b0fa246ea0ec3d64e5d2249c31976d7ad23c8d",
+        "actual_sha256": "3b7a2b8b244c82bb5c6cf307b2b0fa246ea0ec3d64e5d2249c31976d7ad23c8d",
+        "matches": true
+      }
+    ],
+    "source_lock_count": 15,
+    "all_saved_regime_scientific_fields_verbatim": {
+      "aligned_glm": {
+        "arms": {
+          "joint": {
+            "primary_observed_mse_by_query": [
+              0.00017873395326489902,
+              0.0001255428452279589
+            ],
+            "secondary_latent_mse_by_query": [
+              2.232523536369208e-05,
+              1.190054468566842e-05
+            ],
+            "selected_config": {
+              "width": 8,
+              "ridge": 0.0,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "site_mixture": {
+            "primary_observed_mse_by_query": [
+              0.00017873395326489902,
+              0.0001255428452279589
+            ],
+            "secondary_latent_mse_by_query": [
+              2.232523536369208e-05,
+              1.190054468566842e-05
+            ],
+            "selected_config": {
+              "width": 8,
+              "ridge": 0.0,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "expected_log": {
+            "primary_observed_mse_by_query": [
+              0.00017873395326489902,
+              0.0001255428452279589
+            ],
+            "secondary_latent_mse_by_query": [
+              2.232523536369208e-05,
+              1.190054468566842e-05
+            ],
+            "selected_config": {
+              "width": 8,
+              "ridge": 0.0,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "mean_field": {
+            "primary_observed_mse_by_query": [
+              0.00017873395326489902,
+              0.0001255428452279589
+            ],
+            "secondary_latent_mse_by_query": [
+              2.232523536369208e-05,
+              1.190054468566842e-05
+            ],
+            "selected_config": {
+              "width": 8,
+              "ridge": 0.0,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "pooled_feature": {
+            "primary_observed_mse_by_query": [
+              0.00017873395326489902,
+              0.0001255428452279589
+            ],
+            "secondary_latent_mse_by_query": [
+              2.232523536369208e-05,
+              1.190054468566842e-05
+            ],
+            "selected_config": {
+              "width": 8,
+              "ridge": 0.0,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "native": {
+            "primary_observed_mse_by_query": [
+              0.00017873395326489902,
+              0.0001255428452279589
+            ],
+            "secondary_latent_mse_by_query": [
+              2.232523536369208e-05,
+              1.190054468566842e-05
+            ],
+            "selected_config": {
+              "width": 8,
+              "ridge": 0.0,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "MAP": {
+            "primary_observed_mse_by_query": [
+              0.00017873395326489902,
+              0.0001255428452279589
+            ],
+            "secondary_latent_mse_by_query": [
+              2.232523536369208e-05,
+              1.190054468566842e-05
+            ],
+            "selected_config": {
+              "width": 8,
+              "ridge": 0.0,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "flex_context": {
+            "primary_observed_mse_by_query": [
+              0.00019256305541261328,
+              0.00012783355170666638
+            ],
+            "secondary_latent_mse_by_query": [
+              3.347779200397032e-05,
+              1.1485801569714806e-05
+            ],
+            "selected_config": {
+              "width": 8,
+              "ridge": 0.01,
+              "seed": 0,
+              "field_type": "flex_context"
+            }
+          },
+          "direct_reports": {
+            "primary_observed_mse_by_query": [
+              0.00019193477059602408,
+              0.00014993397877448335
+            ],
+            "secondary_latent_mse_by_query": [
+              2.3253437125433973e-05,
+              2.2226888748231734e-05
+            ],
+            "selected_config": {
+              "ridge": 1.0
+            }
+          }
+        },
+        "secondary_oracle_observed_mse_by_query": [
+          0.00018044939971483836,
+          0.00013134514463797236
+        ],
+        "primary_gate": {
+          "decision": "STOP_ARTIFICIAL_STRONG_CONTROL_ABSORPTION",
+          "contrasts": {
+            "site_mixture": {
+              "candidate_minus_control_mean": [
+                0.0,
+                0.0
+              ],
+              "descriptive_familywise_percentile_lower": [
+                0.0,
+                0.0
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0,
+                0.0
+              ],
+              "patient_wins_by_query": [
+                0,
+                0
+              ]
+            },
+            "expected_log": {
+              "candidate_minus_control_mean": [
+                0.0,
+                0.0
+              ],
+              "descriptive_familywise_percentile_lower": [
+                0.0,
+                0.0
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0,
+                0.0
+              ],
+              "patient_wins_by_query": [
+                0,
+                0
+              ]
+            },
+            "mean_field": {
+              "candidate_minus_control_mean": [
+                0.0,
+                0.0
+              ],
+              "descriptive_familywise_percentile_lower": [
+                0.0,
+                0.0
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0,
+                0.0
+              ],
+              "patient_wins_by_query": [
+                0,
+                0
+              ]
+            },
+            "pooled_feature": {
+              "candidate_minus_control_mean": [
+                0.0,
+                0.0
+              ],
+              "descriptive_familywise_percentile_lower": [
+                0.0,
+                0.0
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0,
+                0.0
+              ],
+              "patient_wins_by_query": [
+                0,
+                0
+              ]
+            },
+            "native": {
+              "candidate_minus_control_mean": [
+                0.0,
+                0.0
+              ],
+              "descriptive_familywise_percentile_lower": [
+                0.0,
+                0.0
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0,
+                0.0
+              ],
+              "patient_wins_by_query": [
+                0,
+                0
+              ]
+            },
+            "MAP": {
+              "candidate_minus_control_mean": [
+                0.0,
+                0.0
+              ],
+              "descriptive_familywise_percentile_lower": [
+                0.0,
+                0.0
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0,
+                0.0
+              ],
+              "patient_wins_by_query": [
+                0,
+                0
+              ]
+            },
+            "flex_context": {
+              "candidate_minus_control_mean": [
+                -1.3829102147714277e-05,
+                -2.29070647870746e-06
+              ],
+              "descriptive_familywise_percentile_lower": [
+                -4.6990195134565884e-05,
+                -3.7791192144928845e-05
+              ],
+              "descriptive_familywise_percentile_upper": [
+                1.529443311356583e-05,
+                2.8614926748649983e-05
+              ],
+              "patient_wins_by_query": [
+                18,
+                14
+              ]
+            },
+            "direct_reports": {
+              "candidate_minus_control_mean": [
+                -1.3200817331124982e-05,
+                -2.4391133546524432e-05
+              ],
+              "descriptive_familywise_percentile_lower": [
+                -6.728188961835948e-05,
+                -0.00010169103912510054
+              ],
+              "descriptive_familywise_percentile_upper": [
+                4.6053095327142035e-05,
+                4.0562448441068346e-05
+              ],
+              "patient_wins_by_query": [
+                15,
+                14
+              ]
+            }
+          },
+          "method": "2000 paired-patient bootstrap, Bonferroni percentile tails over16 differences; descriptive only",
+          "seed": 610151,
+          "all_supportive_means_strictly_better": false
+        },
+        "pseudo_patient_test_count": 24,
+        "selected_configs": {
+          "joint": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "site_mixture": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "expected_log": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "mean_field": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "pooled_feature": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "native": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "MAP": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "flex_context": {
+            "width": 8,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "flex_context"
+          },
+          "direct_reports": {
+            "ridge": 1.0
+          }
+        }
+      },
+      "shared_shift_piecewise": {
+        "arms": {
+          "joint": {
+            "primary_observed_mse_by_query": [
+              0.0009254179110116698,
+              0.00039083354564449523
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0003963628822465771,
+              4.284124461811247e-05
+            ],
+            "selected_config": {
+              "width": 8,
+              "ridge": 0.01,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "site_mixture": {
+            "primary_observed_mse_by_query": [
+              0.0009171611939542863,
+              0.0003925657740429509
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0003867268396011248,
+              4.678975789543157e-05
+            ],
+            "selected_config": {
+              "width": 4,
+              "ridge": 0.01,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "expected_log": {
+            "primary_observed_mse_by_query": [
+              0.0005528369144931364,
+              0.0002975304956739107
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0001596323136217541,
+              1.9831145573386892e-05
+            ],
+            "selected_config": {
+              "width": 4,
+              "ridge": 0.0,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "mean_field": {
+            "primary_observed_mse_by_query": [
+              0.0006872152697794885,
+              0.0003079722687600033
+            ],
+            "secondary_latent_mse_by_query": [
+              0.00022884120031962054,
+              3.950614263956287e-05
+            ],
+            "selected_config": {
+              "width": 8,
+              "ridge": 0.0,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "pooled_feature": {
+            "primary_observed_mse_by_query": [
+              0.0006234553828532808,
+              0.00031298841191051925
+            ],
+            "secondary_latent_mse_by_query": [
+              0.00018895092289663185,
+              2.0585929414989174e-05
+            ],
+            "selected_config": {
+              "width": 4,
+              "ridge": 0.01,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "native": {
+            "primary_observed_mse_by_query": [
+              0.0005558029636240352,
+              0.00035153551881585257
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0001865599723764283,
+              5.7713560538378905e-05
+            ],
+            "selected_config": {
+              "width": 8,
+              "ridge": 0.0,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "MAP": {
+            "primary_observed_mse_by_query": [
+              0.0008048723012858733,
+              0.00036508222545193644
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0003085372967935101,
+              2.6702003834217665e-05
+            ],
+            "selected_config": {
+              "width": 8,
+              "ridge": 0.01,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "flex_context": {
+            "primary_observed_mse_by_query": [
+              0.0006538216008630961,
+              0.00037584446142077216
+            ],
+            "secondary_latent_mse_by_query": [
+              0.00021325371198986276,
+              7.400031760968504e-05
+            ],
+            "selected_config": {
+              "width": 8,
+              "ridge": 0.0,
+              "seed": 0,
+              "field_type": "flex_context"
+            }
+          },
+          "direct_reports": {
+            "primary_observed_mse_by_query": [
+              0.0009569270539624255,
+              0.0003917442261920064
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0007838595746523713,
+              0.00020595314374830215
+            ],
+            "selected_config": {
+              "ridge": 1.0
+            }
+          }
+        },
+        "secondary_oracle_observed_mse_by_query": [
+          0.000431884045892203,
+          0.00027658935726542915
+        ],
+        "primary_gate": {
+          "decision": "STOP_ARTIFICIAL_STRONG_CONTROL_ABSORPTION",
+          "contrasts": {
+            "site_mixture": {
+              "candidate_minus_control_mean": [
+                8.256717057383948e-06,
+                -1.732228398455729e-06
+              ],
+              "descriptive_familywise_percentile_lower": [
+                -0.00018778869269131602,
+                -8.010792354136281e-05
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0002136594717579354,
+                0.00010498341282955821
+              ],
+              "patient_wins_by_query": [
+                11,
+                12
+              ]
+            },
+            "expected_log": {
+              "candidate_minus_control_mean": [
+                0.0003725809965185337,
+                9.330304997058444e-05
+              ],
+              "descriptive_familywise_percentile_lower": [
+                0.00014286980300536227,
+                1.7028430618262863e-05
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0006608850878495439,
+                0.0002015378510041773
+              ],
+              "patient_wins_by_query": [
+                2,
+                8
+              ]
+            },
+            "mean_field": {
+              "candidate_minus_control_mean": [
+                0.0002382026412321814,
+                8.286127688449185e-05
+              ],
+              "descriptive_familywise_percentile_lower": [
+                4.6544862554840514e-05,
+                -4.409341437485369e-05
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0004889501783405424,
+                0.00021329240853474013
+              ],
+              "patient_wins_by_query": [
+                6,
+                9
+              ]
+            },
+            "pooled_feature": {
+              "candidate_minus_control_mean": [
+                0.0003019625281583893,
+                7.7845133733976e-05
+              ],
+              "descriptive_familywise_percentile_lower": [
+                8.722195940331608e-05,
+                5.331323628624766e-06
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0005734132741955642,
+                0.00015977237205957732
+              ],
+              "patient_wins_by_query": [
+                6,
+                7
+              ]
+            },
+            "native": {
+              "candidate_minus_control_mean": [
+                0.000369614947387635,
+                3.9298026828642595e-05
+              ],
+              "descriptive_familywise_percentile_lower": [
+                7.2462461509580875e-06,
+                -0.00011168763647037241
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0007959217025737098,
+                0.00020185945267283003
+              ],
+              "patient_wins_by_query": [
+                8,
+                11
+              ]
+            },
+            "MAP": {
+              "candidate_minus_control_mean": [
+                0.0001205456097257966,
+                2.5751320192558714e-05
+              ],
+              "descriptive_familywise_percentile_lower": [
+                1.9804838372471024e-05,
+                -1.2937434047102984e-05
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0002531371079906807,
+                7.323214461878662e-05
+              ],
+              "patient_wins_by_query": [
+                4,
+                9
+              ]
+            },
+            "flex_context": {
+              "candidate_minus_control_mean": [
+                0.0002715963101485739,
+                1.4989084223722941e-05
+              ],
+              "descriptive_familywise_percentile_lower": [
+                3.702612360265176e-05,
+                -0.00014640221034369647
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.000568406781601147,
+                0.00014048732591619931
+              ],
+              "patient_wins_by_query": [
+                5,
+                8
+              ]
+            },
+            "direct_reports": {
+              "candidate_minus_control_mean": [
+                -3.150914295075554e-05,
+                -9.106805475112956e-07
+              ],
+              "descriptive_familywise_percentile_lower": [
+                -0.001186603814665514,
+                -0.00037950441637620035
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0008901630767955596,
+                0.0002825452631237279
+              ],
+              "patient_wins_by_query": [
+                13,
+                11
+              ]
+            }
+          },
+          "method": "2000 paired-patient bootstrap, Bonferroni percentile tails over16 differences; descriptive only",
+          "seed": 610151,
+          "all_supportive_means_strictly_better": false
+        },
+        "pseudo_patient_test_count": 24,
+        "selected_configs": {
+          "joint": {
+            "width": 8,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "site_mixture": {
+            "width": 4,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "expected_log": {
+            "width": 4,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "mean_field": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "pooled_feature": {
+            "width": 4,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "native": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "MAP": {
+            "width": 8,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "flex_context": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "flex_context"
+          },
+          "direct_reports": {
+            "ridge": 1.0
+          }
+        }
+      },
+      "local_warp_smooth": {
+        "arms": {
+          "joint": {
+            "primary_observed_mse_by_query": [
+              0.0007388996173024165,
+              0.00043917740037678166
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0007053461805360734,
+              0.00041419228583321546
+            ],
+            "selected_config": {
+              "width": 4,
+              "ridge": 0.01,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "site_mixture": {
+            "primary_observed_mse_by_query": [
+              0.0010397856823958548,
+              0.0005568335711340125
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0009853709068892173,
+              0.0004925082675846993
+            ],
+            "selected_config": {
+              "width": 4,
+              "ridge": 0.01,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "expected_log": {
+            "primary_observed_mse_by_query": [
+              0.0008739785650066521,
+              0.0006177351852789561
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0008548080326381942,
+              0.0005342038725742179
+            ],
+            "selected_config": {
+              "width": 8,
+              "ridge": 0.01,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "mean_field": {
+            "primary_observed_mse_by_query": [
+              0.0009871779140872463,
+              0.0006939372287952839
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0009478739555536039,
+              0.0005955996030735619
+            ],
+            "selected_config": {
+              "width": 8,
+              "ridge": 0.0,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "pooled_feature": {
+            "primary_observed_mse_by_query": [
+              0.0009313102421624448,
+              0.000640609453733742
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0008754582125706558,
+              0.0005369133927016264
+            ],
+            "selected_config": {
+              "width": 8,
+              "ridge": 0.01,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "native": {
+            "primary_observed_mse_by_query": [
+              0.0008595602098192376,
+              0.0005701878276356825
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0008624639763612963,
+              0.0005024940056327563
+            ],
+            "selected_config": {
+              "width": 4,
+              "ridge": 0.0,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "MAP": {
+            "primary_observed_mse_by_query": [
+              0.000762191260509608,
+              0.0003677718990775952
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0007434959225051455,
+              0.0003496737676255035
+            ],
+            "selected_config": {
+              "width": 4,
+              "ridge": 0.0,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "flex_context": {
+            "primary_observed_mse_by_query": [
+              0.0011384927153362935,
+              0.0005255010894879288
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0011284056090128563,
+              0.000581029103620908
+            ],
+            "selected_config": {
+              "width": 16,
+              "ridge": 0.01,
+              "seed": 0,
+              "field_type": "flex_context"
+            }
+          },
+          "direct_reports": {
+            "primary_observed_mse_by_query": [
+              0.0010817538794012864,
+              0.0008610217146490833
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0009907932094932424,
+              0.000647565003045776
+            ],
+            "selected_config": {
+              "ridge": 1.0
+            }
+          }
+        },
+        "secondary_oracle_observed_mse_by_query": [
+          0.0003192798935692499,
+          0.00023333490326734628
+        ],
+        "primary_gate": {
+          "decision": "STOP_ARTIFICIAL_STRONG_CONTROL_ABSORPTION",
+          "contrasts": {
+            "site_mixture": {
+              "candidate_minus_control_mean": [
+                -0.0003008860650934383,
+                -0.00011765617075723104
+              ],
+              "descriptive_familywise_percentile_lower": [
+                -0.0007795276468809923,
+                -0.0003225718881199239
+              ],
+              "descriptive_familywise_percentile_upper": [
+                4.7298622991491965e-05,
+                7.518748470874189e-05
+              ],
+              "patient_wins_by_query": [
+                15,
+                12
+              ]
+            },
+            "expected_log": {
+              "candidate_minus_control_mean": [
+                -0.00013507894770423538,
+                -0.0001785577849021746
+              ],
+              "descriptive_familywise_percentile_lower": [
+                -0.0006651954090809703,
+                -0.0005171107413817651
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.00025459123184669,
+                0.00010699633032393567
+              ],
+              "patient_wins_by_query": [
+                12,
+                12
+              ]
+            },
+            "mean_field": {
+              "candidate_minus_control_mean": [
+                -0.00024827829678483016,
+                -0.0002547598284185024
+              ],
+              "descriptive_familywise_percentile_lower": [
+                -0.000989571244374776,
+                -0.0007398892494066916
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.00023549225235616612,
+                8.765453982534976e-05
+              ],
+              "patient_wins_by_query": [
+                13,
+                13
+              ]
+            },
+            "pooled_feature": {
+              "candidate_minus_control_mean": [
+                -0.00019241062486002807,
+                -0.00020143205335696043
+              ],
+              "descriptive_familywise_percentile_lower": [
+                -0.0007385009588514058,
+                -0.0006021422854199544
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0002566746314106168,
+                0.00012922546840136347
+              ],
+              "patient_wins_by_query": [
+                11,
+                12
+              ]
+            },
+            "native": {
+              "candidate_minus_control_mean": [
+                -0.00012066059251682112,
+                -0.00013101042725890106
+              ],
+              "descriptive_familywise_percentile_lower": [
+                -0.0007633447697681566,
+                -0.00045599587137634846
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.00032940751425691796,
+                0.00015270522683707408
+              ],
+              "patient_wins_by_query": [
+                13,
+                13
+              ]
+            },
+            "MAP": {
+              "candidate_minus_control_mean": [
+                -2.3291643207191692e-05,
+                7.140550129918627e-05
+              ],
+              "descriptive_familywise_percentile_lower": [
+                -0.00035074580573177315,
+                -0.00014602286916928515
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0004275644020864563,
+                0.0004442791596508174
+              ],
+              "patient_wins_by_query": [
+                12,
+                15
+              ]
+            },
+            "flex_context": {
+              "candidate_minus_control_mean": [
+                -0.00039959309803387746,
+                -8.632368911114725e-05
+              ],
+              "descriptive_familywise_percentile_lower": [
+                -0.0009877601551824713,
+                -0.00042323893703994736
+              ],
+              "descriptive_familywise_percentile_upper": [
+                4.9275241341542974e-05,
+                0.0002687067604778079
+              ],
+              "patient_wins_by_query": [
+                11,
+                13
+              ]
+            },
+            "direct_reports": {
+              "candidate_minus_control_mean": [
+                -0.00034285426209886986,
+                -0.0004218443142723018
+              ],
+              "descriptive_familywise_percentile_lower": [
+                -0.001033729614764761,
+                -0.0008928635535312798
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0002498803473084059,
+                0.00011493820464189375
+              ],
+              "patient_wins_by_query": [
+                12,
+                14
+              ]
+            }
+          },
+          "method": "2000 paired-patient bootstrap, Bonferroni percentile tails over16 differences; descriptive only",
+          "seed": 610151,
+          "all_supportive_means_strictly_better": false
+        },
+        "pseudo_patient_test_count": 24,
+        "selected_configs": {
+          "joint": {
+            "width": 4,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "site_mixture": {
+            "width": 4,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "expected_log": {
+            "width": 8,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "mean_field": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "pooled_feature": {
+            "width": 8,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "native": {
+            "width": 4,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "MAP": {
+            "width": 4,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "flex_context": {
+            "width": 16,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "flex_context"
+          },
+          "direct_reports": {
+            "ridge": 1.0
+          }
+        }
+      },
+      "nonlinear_depth": {
+        "arms": {
+          "joint": {
+            "primary_observed_mse_by_query": [
+              0.0017030664142042313,
+              0.0007063562555156983
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0015526302046437828,
+              0.0005952442483341864
+            ],
+            "selected_config": {
+              "width": 4,
+              "ridge": 0.0,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "site_mixture": {
+            "primary_observed_mse_by_query": [
+              0.0016159109392099799,
+              0.0011595814855706146
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0013620769458173353,
+              0.001015744516126086
+            ],
+            "selected_config": {
+              "width": 8,
+              "ridge": 0.0,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "expected_log": {
+            "primary_observed_mse_by_query": [
+              0.0013844741400239754,
+              0.0007119263043581969
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0012136194274995503,
+              0.0006061198048395424
+            ],
+            "selected_config": {
+              "width": 4,
+              "ridge": 0.0,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "mean_field": {
+            "primary_observed_mse_by_query": [
+              0.002093532868643951,
+              0.0012078688775926133
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0018445170801518875,
+              0.0010693379029015277
+            ],
+            "selected_config": {
+              "width": 8,
+              "ridge": 0.01,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "pooled_feature": {
+            "primary_observed_mse_by_query": [
+              0.001588977118489416,
+              0.0005685121488412352
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0013886613198640903,
+              0.0004763114904916244
+            ],
+            "selected_config": {
+              "width": 8,
+              "ridge": 0.0,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "native": {
+            "primary_observed_mse_by_query": [
+              0.0017779681909817111,
+              0.0010692831216584894
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0014274886581362581,
+              0.0009282445759904952
+            ],
+            "selected_config": {
+              "width": 4,
+              "ridge": 0.01,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "MAP": {
+            "primary_observed_mse_by_query": [
+              0.0017693693834625699,
+              0.0009355810621228147
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0017079958054222741,
+              0.0008597300760080596
+            ],
+            "selected_config": {
+              "width": 4,
+              "ridge": 0.01,
+              "seed": 0,
+              "field_type": "shared"
+            }
+          },
+          "flex_context": {
+            "primary_observed_mse_by_query": [
+              0.0014521032515093268,
+              0.0008834767741769067
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0011924960119142664,
+              0.0007649838603438643
+            ],
+            "selected_config": {
+              "width": 16,
+              "ridge": 0.01,
+              "seed": 0,
+              "field_type": "flex_context"
+            }
+          },
+          "direct_reports": {
+            "primary_observed_mse_by_query": [
+              0.0011036429891332974,
+              0.0016491536654477466
+            ],
+            "secondary_latent_mse_by_query": [
+              0.0009904340341023471,
+              0.0015373628929171235
+            ],
+            "selected_config": {
+              "ridge": 0.1
+            }
+          }
+        },
+        "secondary_oracle_observed_mse_by_query": [
+          0.00021697246379208312,
+          0.000128030312119449
+        ],
+        "primary_gate": {
+          "decision": "STOP_ARTIFICIAL_STRONG_CONTROL_ABSORPTION",
+          "contrasts": {
+            "site_mixture": {
+              "candidate_minus_control_mean": [
+                8.715547499425151e-05,
+                -0.0004532252300549166
+              ],
+              "descriptive_familywise_percentile_lower": [
+                -0.0013039166563686483,
+                -0.0009352519774760528
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0011002912949305173,
+                0.00010381014514788298
+              ],
+              "patient_wins_by_query": [
+                9,
+                18
+              ]
+            },
+            "expected_log": {
+              "candidate_minus_control_mean": [
+                0.0003185922741802557,
+                -5.570048842498629e-06
+              ],
+              "descriptive_familywise_percentile_lower": [
+                -0.0005542534524219852,
+                -0.0007056913757479362
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0012656147145855246,
+                0.0005392018235572487
+              ],
+              "patient_wins_by_query": [
+                10,
+                13
+              ]
+            },
+            "mean_field": {
+              "candidate_minus_control_mean": [
+                -0.0003904664544397193,
+                -0.0005015126220769152
+              ],
+              "descriptive_familywise_percentile_lower": [
+                -0.0020622485491928206,
+                -0.0014699158344818088
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0009613498887099119,
+                0.00041838351904058935
+              ],
+              "patient_wins_by_query": [
+                12,
+                14
+              ]
+            },
+            "pooled_feature": {
+              "candidate_minus_control_mean": [
+                0.00011408929571481547,
+                0.00013784410667446302
+              ],
+              "descriptive_familywise_percentile_lower": [
+                -0.0012265422676882086,
+                -0.0005280245908965754
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0012007446331149872,
+                0.0007928668768797194
+              ],
+              "patient_wins_by_query": [
+                10,
+                11
+              ]
+            },
+            "native": {
+              "candidate_minus_control_mean": [
+                -7.490177677747999e-05,
+                -0.0003629268661427913
+              ],
+              "descriptive_familywise_percentile_lower": [
+                -0.0014507610559004861,
+                -0.0012625436932372032
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0012844055475732619,
+                0.00045292641901586934
+              ],
+              "patient_wins_by_query": [
+                9,
+                15
+              ]
+            },
+            "MAP": {
+              "candidate_minus_control_mean": [
+                -6.63029692583381e-05,
+                -0.00022922480660711613
+              ],
+              "descriptive_familywise_percentile_lower": [
+                -0.0011739808088945224,
+                -0.0010296945742991567
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0010434500003220096,
+                0.0005445834075768823
+              ],
+              "patient_wins_by_query": [
+                14,
+                15
+              ]
+            },
+            "flex_context": {
+              "candidate_minus_control_mean": [
+                0.0002509631626949046,
+                -0.0001771205186612087
+              ],
+              "descriptive_familywise_percentile_lower": [
+                -0.0011546982945721536,
+                -0.0010148682130763813
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0014275591684383788,
+                0.0006968624471522058
+              ],
+              "patient_wins_by_query": [
+                9,
+                15
+              ]
+            },
+            "direct_reports": {
+              "candidate_minus_control_mean": [
+                0.000599423425070934,
+                -0.0009427974099320483
+              ],
+              "descriptive_familywise_percentile_lower": [
+                -0.0005701304153007253,
+                -0.002641876036032519
+              ],
+              "descriptive_familywise_percentile_upper": [
+                0.0018179795599713431,
+                0.00030013851960095843
+              ],
+              "patient_wins_by_query": [
+                8,
+                15
+              ]
+            }
+          },
+          "method": "2000 paired-patient bootstrap, Bonferroni percentile tails over16 differences; descriptive only",
+          "seed": 610151,
+          "all_supportive_means_strictly_better": false
+        },
+        "pseudo_patient_test_count": 24,
+        "selected_configs": {
+          "joint": {
+            "width": 4,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "site_mixture": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "expected_log": {
+            "width": 4,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "mean_field": {
+            "width": 8,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "pooled_feature": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "native": {
+            "width": 4,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "MAP": {
+            "width": 4,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "flex_context": {
+            "width": 16,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "flex_context"
+          },
+          "direct_reports": {
+            "ridge": 0.1
+          }
+        }
+      }
+    },
+    "numerical_authority": "frozen saved summary; root independent saved-prediction reconstruction separate and pending at review",
+    "card_limits_verbatim": {
+      "arms": [
+        "joint",
+        "site_mixture",
+        "expected_log",
+        "mean_field",
+        "pooled_feature",
+        "native",
+        "MAP",
+        "flex_context",
+        "direct_reports"
+      ],
+      "regimes": [
+        "aligned_glm",
+        "shared_shift_piecewise",
+        "local_warp_smooth",
+        "nonlinear_depth"
+      ],
+      "seeds": {
+        "aligned_glm": 610101,
+        "shared_shift_piecewise": 610103,
+        "local_warp_smooth": 610107,
+        "nonlinear_depth": 610109,
+        "fresh_smooth": 610121
+      },
+      "patient_roles": [
+        12,
+        6,
+        24
+      ],
+      "native_sites": 32,
+      "shift_bank": [
+        -0.12903225806451613,
+        -0.06451612903225806,
+        0,
+        0.06451612903225806,
+        0.12903225806451613
+      ],
+      "feature_count": 5,
+      "scale": 1,
+      "main_max_fits": 144,
+      "max_fits": 153,
+      "fresh_only_if": "ARTIFICIAL_SIGNAL using strict2-query mean improvements vs all8 controls and all16 descriptive upper bounds<0",
+      "optimizer_max_iter_eval": 80,
+      "initializations_each_config": 1,
+      "line_search_budget": 0,
+      "invocations": 1,
+      "scientific_retries": 0,
+      "wall_cap_seconds": 1200,
+      "cpu_cap_seconds": 600,
+      "memory_cap_bytes": 2147483648,
+      "output_cap_bytes": 67108864,
+      "real_RNA_allowed": false,
+      "real_patients": 0
+    },
+    "menu_audit": [
+      {
+        "regime": "aligned_glm",
+        "arm": "joint",
+        "number_of_options": 4,
+        "selected_index_0based": 2,
+        "selected_config": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0002380402561766593,
+          0.00023402419993661568,
+          0.00022967939490816847,
+          0.00023006248438454314
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "aligned_glm",
+        "arm": "site_mixture",
+        "number_of_options": 4,
+        "selected_index_0based": 2,
+        "selected_config": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0002380402561766593,
+          0.00023402419993661568,
+          0.00022967939490816847,
+          0.00023006248438454314
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "aligned_glm",
+        "arm": "expected_log",
+        "number_of_options": 4,
+        "selected_index_0based": 2,
+        "selected_config": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0002380402561766593,
+          0.00023402419993661568,
+          0.00022967939490816847,
+          0.00023006248438454314
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "aligned_glm",
+        "arm": "mean_field",
+        "number_of_options": 4,
+        "selected_index_0based": 2,
+        "selected_config": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0002380402561766593,
+          0.00023402419993661568,
+          0.00022967939490816847,
+          0.00023006248438454314
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "aligned_glm",
+        "arm": "pooled_feature",
+        "number_of_options": 4,
+        "selected_index_0based": 2,
+        "selected_config": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0002380402561766593,
+          0.00023402419993661568,
+          0.00022967939490816847,
+          0.00023006248438454314
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "aligned_glm",
+        "arm": "native",
+        "number_of_options": 4,
+        "selected_index_0based": 2,
+        "selected_config": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0002380402561766593,
+          0.00023402419993661568,
+          0.00022967939490816847,
+          0.00023006248438454314
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "aligned_glm",
+        "arm": "MAP",
+        "number_of_options": 4,
+        "selected_index_0based": 2,
+        "selected_config": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0002380402561766593,
+          0.00023402419993661568,
+          0.00022967939490816847,
+          0.00023006248438454314
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "aligned_glm",
+        "arm": "flex_context",
+        "number_of_options": 4,
+        "selected_index_0based": 1,
+        "selected_config": {
+          "width": 8,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "flex_context"
+        },
+        "saved_tune_scores": [
+          0.00023460916521449973,
+          0.00023261904184378258,
+          0.0002546414271063251,
+          0.00025252287980160237
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "aligned_glm",
+        "arm": "direct_reports",
+        "number_of_options": 4,
+        "selected_index_0based": 3,
+        "selected_config": {
+          "ridge": 1.0
+        },
+        "saved_tune_scores": [
+          0.0002683518072867336,
+          0.0002475226407512757,
+          0.00021082515589419812,
+          0.00019994840517491242
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "shared_shift_piecewise",
+        "arm": "joint",
+        "number_of_options": 4,
+        "selected_index_0based": 3,
+        "selected_config": {
+          "width": 8,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.00039299892349655313,
+          0.0005811554867273623,
+          0.0004850464765564773,
+          0.0003460381066027324
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "shared_shift_piecewise",
+        "arm": "site_mixture",
+        "number_of_options": 4,
+        "selected_index_0based": 1,
+        "selected_config": {
+          "width": 4,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0006612545683619443,
+          0.0004482350618118345,
+          0.0005313645486104736,
+          0.0004648452233507851
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "shared_shift_piecewise",
+        "arm": "expected_log",
+        "number_of_options": 4,
+        "selected_index_0based": 0,
+        "selected_config": {
+          "width": 4,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0002808352279329164,
+          0.0003255908448193638,
+          0.0003094136569238703,
+          0.00038477727392210705
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "shared_shift_piecewise",
+        "arm": "mean_field",
+        "number_of_options": 4,
+        "selected_index_0based": 2,
+        "selected_config": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.00047709473218119166,
+          0.0005214559874677734,
+          0.0003138586631630567,
+          0.0003181106219523264
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "shared_shift_piecewise",
+        "arm": "pooled_feature",
+        "number_of_options": 4,
+        "selected_index_0based": 1,
+        "selected_config": {
+          "width": 4,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0005043812275424591,
+          0.00029411705742547224,
+          0.00031317134676718013,
+          0.00034653133486206594
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "shared_shift_piecewise",
+        "arm": "native",
+        "number_of_options": 4,
+        "selected_index_0based": 2,
+        "selected_config": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0004894274984993069,
+          0.00042642459947422065,
+          0.000412013260164497,
+          0.0004822461402801595
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "shared_shift_piecewise",
+        "arm": "MAP",
+        "number_of_options": 4,
+        "selected_index_0based": 3,
+        "selected_config": {
+          "width": 8,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.00044730156900707235,
+          0.0004274373375951152,
+          0.0007559369597274616,
+          0.00037671180051397586
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "shared_shift_piecewise",
+        "arm": "flex_context",
+        "number_of_options": 4,
+        "selected_index_0based": 0,
+        "selected_config": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "flex_context"
+        },
+        "saved_tune_scores": [
+          0.0005541090273064444,
+          0.0006038979473868103,
+          0.0006718180868896037,
+          0.0006544075617437628
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "shared_shift_piecewise",
+        "arm": "direct_reports",
+        "number_of_options": 4,
+        "selected_index_0based": 3,
+        "selected_config": {
+          "ridge": 1.0
+        },
+        "saved_tune_scores": [
+          0.002527588786898655,
+          0.0014914544451836485,
+          0.0009600971813089654,
+          0.0004753220912729928
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "local_warp_smooth",
+        "arm": "joint",
+        "number_of_options": 4,
+        "selected_index_0based": 1,
+        "selected_config": {
+          "width": 4,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0010000113082612803,
+          0.000836995870484779,
+          0.0009468258737203951,
+          0.001257660849683774
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "local_warp_smooth",
+        "arm": "site_mixture",
+        "number_of_options": 4,
+        "selected_index_0based": 1,
+        "selected_config": {
+          "width": 4,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0007984016498464162,
+          0.0007294626396667983,
+          0.0009152071418776502,
+          0.0008550463223583431
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "local_warp_smooth",
+        "arm": "expected_log",
+        "number_of_options": 4,
+        "selected_index_0based": 3,
+        "selected_config": {
+          "width": 8,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0011872203436304911,
+          0.001138138909209401,
+          0.0008058966994615142,
+          0.0007465370275285293
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "local_warp_smooth",
+        "arm": "mean_field",
+        "number_of_options": 4,
+        "selected_index_0based": 2,
+        "selected_config": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0009343571603283961,
+          0.0010736509064666305,
+          0.0007939281014017785,
+          0.0007985056460952203
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "local_warp_smooth",
+        "arm": "pooled_feature",
+        "number_of_options": 4,
+        "selected_index_0based": 3,
+        "selected_config": {
+          "width": 8,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0008814876865937769,
+          0.0009514903452062843,
+          0.0008248910601616,
+          0.0006962513070716572
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "local_warp_smooth",
+        "arm": "native",
+        "number_of_options": 4,
+        "selected_index_0based": 0,
+        "selected_config": {
+          "width": 4,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0006868211141744631,
+          0.0010415041068210001,
+          0.0008885621952130811,
+          0.0008865943883832445
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "local_warp_smooth",
+        "arm": "MAP",
+        "number_of_options": 4,
+        "selected_index_0based": 0,
+        "selected_config": {
+          "width": 4,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0011006700262315733,
+          0.0011141158321666383,
+          0.0016011401733988966,
+          0.0014156509341391274
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "local_warp_smooth",
+        "arm": "flex_context",
+        "number_of_options": 4,
+        "selected_index_0based": 3,
+        "selected_config": {
+          "width": 16,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "flex_context"
+        },
+        "saved_tune_scores": [
+          0.0014308449990670267,
+          0.0015009945644491442,
+          0.0005068611156867829,
+          0.00045958730968356895
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "local_warp_smooth",
+        "arm": "direct_reports",
+        "number_of_options": 4,
+        "selected_index_0based": 3,
+        "selected_config": {
+          "ridge": 1.0
+        },
+        "saved_tune_scores": [
+          0.0022041971029930574,
+          0.0013079414278653592,
+          0.0009562283492573141,
+          0.0008868532702653427
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "nonlinear_depth",
+        "arm": "joint",
+        "number_of_options": 4,
+        "selected_index_0based": 0,
+        "selected_config": {
+          "width": 4,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0012229306637787558,
+          0.003061664661162769,
+          0.001589272923106502,
+          0.0014471795321888518
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "nonlinear_depth",
+        "arm": "site_mixture",
+        "number_of_options": 4,
+        "selected_index_0based": 2,
+        "selected_config": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0022624912635257417,
+          0.00244697434357747,
+          0.0014848608807084065,
+          0.0015673250427860677
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "nonlinear_depth",
+        "arm": "expected_log",
+        "number_of_options": 4,
+        "selected_index_0based": 0,
+        "selected_config": {
+          "width": 4,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0014072371384309973,
+          0.0016249030917504829,
+          0.0018342248248923972,
+          0.0019207679937494305
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "nonlinear_depth",
+        "arm": "mean_field",
+        "number_of_options": 4,
+        "selected_index_0based": 3,
+        "selected_config": {
+          "width": 8,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.001963987184958108,
+          0.0019647460752842856,
+          0.0020204242876390526,
+          0.0015050944444993306
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "nonlinear_depth",
+        "arm": "pooled_feature",
+        "number_of_options": 4,
+        "selected_index_0based": 2,
+        "selected_config": {
+          "width": 8,
+          "ridge": 0.0,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0018142925916214893,
+          0.0018612266537956711,
+          0.0017294109395138942,
+          0.00182693897233855
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "nonlinear_depth",
+        "arm": "native",
+        "number_of_options": 4,
+        "selected_index_0based": 1,
+        "selected_config": {
+          "width": 4,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.001983388866580973,
+          0.0019223396201292293,
+          0.0019484116110246874,
+          0.002013868509130183
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "nonlinear_depth",
+        "arm": "MAP",
+        "number_of_options": 4,
+        "selected_index_0based": 1,
+        "selected_config": {
+          "width": 4,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "shared"
+        },
+        "saved_tune_scores": [
+          0.0020272809466706887,
+          0.001335673885558378,
+          0.0014357760678145469,
+          0.0028091492645732578
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "nonlinear_depth",
+        "arm": "flex_context",
+        "number_of_options": 4,
+        "selected_index_0based": 3,
+        "selected_config": {
+          "width": 16,
+          "ridge": 0.01,
+          "seed": 0,
+          "field_type": "flex_context"
+        },
+        "saved_tune_scores": [
+          0.003928737739328103,
+          0.004151977174404435,
+          0.000851134670642976,
+          0.0008148026833841574
+        ],
+        "earliest_saved_minimum_matches": true
+      },
+      {
+        "regime": "nonlinear_depth",
+        "arm": "direct_reports",
+        "number_of_options": 4,
+        "selected_index_0based": 2,
+        "selected_config": {
+          "ridge": 0.1
+        },
+        "saved_tune_scores": [
+          0.00043524496109543045,
+          0.00033844281526317874,
+          0.00031499013523749353,
+          0.0005667037535629026
+        ],
+        "earliest_saved_minimum_matches": true
+      }
+    ],
+    "journal_completed_rows": 144,
+    "finite_optimizer": {
+      "neural_fits": 128,
+      "direct_fits": 16,
+      "all_neural_objective_evaluations": 80,
+      "solver": "torch full-batch LBFGS, lr0.5/history10/no line search; one deterministic initialization",
+      "no_final_updated_objective_gradient_or_convergence_certificate": true,
+      "traces_ending_above_recorded_minimum": [
+        {
+          "regime": "shared_shift_piecewise",
+          "arm": "site_mixture",
+          "menu_index_0based": 1,
+          "config": {
+            "width": 4,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "selected": true,
+          "saved_tune_score": 0.0004482350618118345,
+          "last_recorded_objective": 24.747446165927695,
+          "minimum_recorded_objective": 24.746815746025334,
+          "last_minus_minimum": 0.0006304199023610124
+        },
+        {
+          "regime": "shared_shift_piecewise",
+          "arm": "expected_log",
+          "menu_index_0based": 1,
+          "config": {
+            "width": 4,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "selected": false,
+          "saved_tune_score": 0.0003255908448193638,
+          "last_recorded_objective": 24.90793710748323,
+          "minimum_recorded_objective": 24.907666339694046,
+          "last_minus_minimum": 0.00027076778918555533
+        },
+        {
+          "regime": "local_warp_smooth",
+          "arm": "MAP",
+          "menu_index_0based": 2,
+          "config": {
+            "width": 8,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "selected": false,
+          "saved_tune_score": 0.0016011401733988966,
+          "last_recorded_objective": 23.315850186158002,
+          "minimum_recorded_objective": 23.270476926432327,
+          "last_minus_minimum": 0.0453732597256753
+        },
+        {
+          "regime": "nonlinear_depth",
+          "arm": "MAP",
+          "menu_index_0based": 0,
+          "config": {
+            "width": 4,
+            "ridge": 0.0,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "selected": false,
+          "saved_tune_score": 0.0020272809466706887,
+          "last_recorded_objective": 117133018.8757431,
+          "minimum_recorded_objective": 20.99114969090895,
+          "last_minus_minimum": 117132997.88459341
+        },
+        {
+          "regime": "nonlinear_depth",
+          "arm": "MAP",
+          "menu_index_0based": 3,
+          "config": {
+            "width": 8,
+            "ridge": 0.01,
+            "seed": 0,
+            "field_type": "shared"
+          },
+          "selected": false,
+          "saved_tune_score": 0.0028091492645732578,
+          "last_recorded_objective": 20.82269032669101,
+          "minimum_recorded_objective": 20.305807007396552,
+          "last_minus_minimum": 0.5168833192944575
+        }
+      ],
+      "large_MAP_trace_is_unselected_and_not_joint_failure": true,
+      "joint_recorded_trace_increase_detected": false,
+      "does_not_authorize_best_iterate_replacement_or_reoptimization": true
+    }
+  },
+  "REG_criticism": {
+    "legal_rejection": "closed finite width4/8 ridge0/.01 one-init 80-evaluation joint estimator/menu fails prespecified supportive all-rival two-report artificial gate",
+    "unestablished": [
+      "universal shared-registration failure",
+      "inferiority at population/global optimum",
+      "isolated causal explanation of finite risk",
+      "real physical registration correction",
+      "real efficacy or calibrated risk"
+    ],
+    "fit_responsibilities": "r_pt=softmax_t(log rho_pt + sum_i ell_pit)",
+    "patient_gradient": "-(1/P) sum_p (1/n_p) sum_t r_pt grad_theta ell_pt + ridge gradient",
+    "normalization": "outside 1/n_p changes patient gradient scale, not nuisance posterior temperature",
+    "deployment": "sum_t rho_new,t F_thetahat,new(t), never target-RNA responsibilities",
+    "prior_posterior_interpretation": "different lawful conditioning information; supportive latent T is drawn from the same image prior, so actual supportive prior mismatch not established",
+    "loss_estimand": "correct likelihood targets latent count law; decision endpoint is squared report risk of prior-averaged field",
+    "finite_alternatives_not_isolated": [
+      "decoder approximation",
+      "few fit patients",
+      "count/depth weighting",
+      "regularization",
+      "optimization",
+      "tuning noise",
+      "conditional averaging"
+    ],
+    "reopening_forbidden": [
+      "fresh constructor release on failed gate",
+      "same-card retries",
+      "favorable seeds/menus/thresholds",
+      "drop strong rivals",
+      "best recorded iterate rescue"
+    ]
+  },
+  "TR_existing_lineage": {
+    "revision_record_verbatim": {
+      "kind": "revision",
+      "lineage": {
+        "record_id": "REV_TR_SOFT_001",
+        "created_at_utc": "2026-10-01T02:37:17.031483+00:00",
+        "author_role": "AI reconstruction; parent author and independent algebraic auditor separate",
+        "parent_record_ids": [
+          "V2",
+          "TH2",
+          "CRIT_F_TRANSPORT_001"
+        ],
+        "content_sha256": "114d78f61416e9648ff55e2e0121e2573f090716495255441b21b64cd5c0a977"
+      },
+      "parent_proposal_record_id": "V2",
+      "trigger_record_ids": [
+        "CRIT_F_TRANSPORT_001",
+        "ALGEBRA_RECONSTRUCTION_001"
+      ],
+      "child_proposal_record_id": "TR_SOFT_R1",
+      "child_proposal_sha256": "3895ca777b715b372b63c62cb37878b2d965a9dbf5cf0eb903f5b6d859230a0a",
+      "change_kind": "conceptual_mechanism_revision",
+      "actual_feedback": "Hard predicted mass fixes global mean; wrong nu gives a deterministic Jensen error floor. Parent criticism indicates head information must be matched to rivals. No model outcome.",
+      "changed_components": [
+        "Hard Pi^T1=nu changed to finite kappa KL(columnmass||nu)",
+        "Explicit kappa0 row-softmax identity and hard-limit comparison",
+        "Additional finite kappa opportunity must be matched/charged"
+      ],
+      "unchanged_contract": [
+        "One native query-independent field",
+        "H&E-only deployment",
+        "Same fitting-only reference atoms/response bank",
+        "All previous RNA/outcomes remain closed",
+        "No new target/report"
+      ],
+      "difference_witness": "mu(.5,.5),nu(.75,.25),r(.2,.8),diagcost0/offcost10,tau.1,kappa1: diagonal soft objective<=.227539857904474 versus every hard coupling cost>=2.5; soft optimum cannot have original hard nu. Possible difference only.",
+      "next_opposing_test": "Only if root later selects: fix solver/outerloss/finite menus and independent wrong-mass/local-null/missing-state teacher before tiny computational fixture; compare same-info hard/row/context. Current first package remains REG_R1.",
+      "budget_charge": 1,
+      "reused_data_exposure": [
+        "All8 original records",
+        "Historical adaptive negatives and No2A technical measurement, no new RNA",
+        "Analytical cost/mass witness only"
+      ],
+      "new_scientific_card_required": true,
+      "plan_impact": {
+        "prior_plan_version_and_hash": "4.49 sha256=4d9cad52e25ed97e5551742d3cf2031bb0c4bcc8f5590681e15b6c24646351dd",
+        "preserved_version_path": "archive/20261001_method_reconstruction/PLAN_before_root4_50.md",
+        "former_assumption_and_path": "R1 default successor and hard-capacity reference alternative could enforce useful global coupling",
+        "new_fact_artifacts": [
+          "work/research_20261001/ai_reconstruction/algebraic_receipt_v001.json",
+          "CRIT_F_TRANSPORT_001",
+          "SELECTION_v001.json"
+        ],
+        "affected_dependencies": [
+          "Predicted-mass validity",
+          "Multi-donor measured realpilot",
+          "Same-head control and finite search budget"
+        ],
+        "integrated_plan_change": "Keep soft-capacity child as unselected transport alternative while first REG package proceeds. Bring reference/mass measurement alongside method selection; do not force second implementation or delay root.",
+        "change_rationale": "Mean constraint can impose report bias; relaxing it creates a falsifiable changed estimator with exact opposing endpoint rather than hiding added flexibility.",
+        "next_decisive_test": "Same-nu controls and wrong-mass case under a separate root selection/resource/card; no science here"
+      },
+      "next_round_entry_condition": "Root selects child with resolved independent donor/mass/support/measurement and feasible fixed solver; missing conditions defer it",
+      "fresh_check_plan": "A useful artificial effect would need a prospectively held-out independent teacher and patient-held-out real pilot; no confirmation relabeling",
+      "package_id": null,
+      "attempt_id": null,
+      "estimand_hash_before": null,
+      "estimand_hash_after": null,
+      "evaluator_hash_before": null,
+      "evaluator_hash_after": null,
+      "repair_budget_used": null
+    },
+    "child_proposal_record_verbatim": {
+      "kind": "proposal",
+      "lineage": {
+        "record_id": "TR_SOFT_R1",
+        "created_at_utc": "2026-10-01T02:37:17.031483+00:00",
+        "author_role": "AI reconstruction; parent author and independent algebraic auditor separate",
+        "parent_record_ids": [
+          "V2",
+          "TH2"
+        ],
+        "content_sha256": "3895ca777b715b372b63c62cb37878b2d965a9dbf5cf0eb903f5b6d859230a0a"
+      },
+      "status": "proposed",
+      "original_record_ref": "local_revision:REV_TR_SOFT_001",
+      "original_text_sha256": "d8bc9f589028a7a6d40ab4d5ee5320ece35a8b552d0c916d2ea29b77c123d0bb",
+      "original_text": "TR_SOFT_R1: Fixed row support mass, finite penalized column capacities. Pi*=argmin_{Pi>=0,Pi1=mu} <Pi,c_theta> + tau KL(Pi || mu nu_theta^T) + kappa KL(Pi^T1 || nu_theta), tau>0, kappa finite>=0. Return F=s diag(mu)^-1 Pi*r before receiving any query. Fit metric/nu with original fitting-only count/report information and finite root-defined menu. kappa=0 exactly row-softmax(mu_i nu_k exp(-c_ik/tau)); kappa->infinity recovers original hard-column estimator as a limit. No target RNA or new information. Controls hard-columnV2, exact kappa0 row-softmax, same-nu mass-corrected row and flexible same-bank fields. Hypothesis: soften a wrong predicted mass to prevent its exact global-mean error floor; useful report benefit untested.",
+      "generation_context": {
+        "plan_version": "4.51",
+        "inherited_architectures_seen": [
+          "R1/K8/width8",
+          "R2 first/second moments",
+          "T1 law",
+          "prior failures"
+        ],
+        "sibling_record_ids_seen": [
+          "DISC-P1",
+          "DISC-P2",
+          "TH1",
+          "TH2",
+          "TH3",
+          "V1",
+          "V2",
+          "V3"
+        ],
+        "actual_prompt_refs": [
+          "ROOT_V2_CHILD_AUTH_20261001",
+          "AI_RECONSTRUCTION_REVISION_PROMPT_001"
+        ],
+        "source_records_seen": [
+          "All8 frozen originals and five independent family critiques",
+          "TH2/V2 balanced-mean oracle"
+        ],
+        "patient_law_query_scores_seen": [
+          "Inherited prior negatives only",
+          "Deterministic mathematical oracle not model outcome"
+        ],
+        "independence_status": "post_canonicalization_shared"
+      },
+      "slot": 10,
+      "screen_disposition": "eligible_for_full_critique",
+      "disposition_reason": "CONCEPTUAL_UNSELECTED child#2 only; wrong hard-capacity mean constraint motivates soft column penalty; no correctness package/card/fit released",
+      "canonical": {
+        "learned_object": "One common native field from row-balanced, softly capacity-regularized reference transfer",
+        "conditioning_information": "Fit-only atom descriptors/response r; target H&E/Bag(z), support; no target RNA",
+        "objective": "Pi*=argmin_{Pi>=0,Pi1=mu} <Pi,c_theta>+tau KL(Pi||mu nu_theta^T)+kappa KL(Pi^T1||nu_theta); fitting metric/mass head with original fit-only losses",
+        "regularization": "tau>0,kappa>=0 finite; actual menus/resource caps and outer loss weighting root prospective choice, not released",
+        "estimator": "Strictly convex finite coupling for positive mu,nu and finite costs; fixed reference r and image-only nu; kappa0 row-softmax is exact endpoint",
+        "optimization_and_tie_rule": "Unique mathematical coupling for tau>0; no generalized solver implementation/stop rule released. Metric/head optimization remains nonconvex and must be fixed before finalist",
+        "inference_rule": "H&E-only metric/nu, one row-balanced coupling and F=s diag(mu)^-1 Pi r; column mass may depart predicted nu",
+        "report_action": "A_Q F",
+        "finite_sample_advantage_hypothesis": "Soft column penalty may reduce forced wrong-mean bias while retaining capacity competition when useful; additional finite kappa choice costs an opportunity",
+        "lawful_difference_witness": "mu(.5,.5),nu(.75,.25),r(.2,.8),diagcost0/offcost10,tau.1,kappa1: diagonal soft objective<=.227539857904474 versus every hard coupling cost>=2.5; soft optimum cannot have original hard nu. Possible difference only."
+      },
+      "comparison_analysis": [
+        {
+          "comparator_id": "KAPPA0_ROW",
+          "relation_type": "exact_estimator_identity",
+          "domain_and_assumptions": "kappa=0,positive mu/nu,tau>0,finite costs",
+          "mapping_or_counterexample": "Row conditionals softmax(log nu-c/tau), fixed row masses mu; exact copied soft0 implementation agrees",
+          "evidence_artifacts": [
+            "work/research_20261001/ai_reconstruction/algebraic_receipt_v001.json"
+          ],
+          "evaluation_record_id": null,
+          "supported_scope": "Algebraic endpoint identity; no efficacy"
+        },
+        {
+          "comparator_id": "HARD_V2",
+          "relation_type": "same_family_variant",
+          "domain_and_assumptions": "Finite kappa versus hard column equality under same fit bank/head/info",
+          "mapping_or_counterexample": "Explicit bound in algebraic receipt shows a feasible soft coupling outside hard-capacity set; infinite-kappa limit is hard endpoint",
+          "evidence_artifacts": [
+            "work/research_20261001/ai_reconstruction/algebraic_receipt_v001.json"
+          ],
+          "evaluation_record_id": null,
+          "supported_scope": "Changed estimator, not a general improvement"
+        }
+      ],
+      "controls": [
+        "HARD_V2",
+        "KAPPA0_ROW",
+        "SAME_NU_MASS_CORRECTED_ROW",
+        "FLEX_SAME_REFERENCE_CONTEXT"
+      ],
+      "case_records": [
+        {
+          "case_id": "TR_SUPPORT_RELATIONS",
+          "case_kind": "supportive",
+          "author_role": "AI critic independent of original branches; algebraic oracle independently reviewed",
+          "task_or_source_basis": "Independently proposed critic law; prospectively frozen root teacher still required",
+          "generation_equations": "Repeated local types z with a nonlinear adjacency-derived morphology signal for latent field. Donor fields arise from an independently specified neighborhood/graph process. Vary object prevalences independently of local type.",
+          "candidate_assumptions_built_into_truth": [
+            "A useful structural signal is intentionally supportive, not general real evidence"
+          ],
+          "all_arm_information": "Same patients/counts, H&E/support/context/G/rho or donor bank as applicable; no target RNA; root freezes finite budgets and roles before science",
+          "frozen_artifact_hashes": {},
+          "expected_discriminating_outcomes": [
+            "Check stated mechanism against strongest equal-information rival; preserve negative and uncertain outcomes"
+          ],
+          "evidence_label": "analytical_witness"
+        },
+        {
+          "case_id": "TR_NULL_LOCAL",
+          "case_kind": "null",
+          "author_role": "AI critic independent of original branches; algebraic oracle independently reviewed",
+          "task_or_source_basis": "Independently proposed critic law; prospectively frozen root teacher still required",
+          "generation_equations": "pi_i=sigmoid(a z_i), structural distances irrelevant. Same predicted mass head/bank given to row/kNN/context controls.",
+          "candidate_assumptions_built_into_truth": [],
+          "all_arm_information": "Same patients/counts, H&E/support/context/G/rho or donor bank as applicable; no target RNA; root freezes finite budgets and roles before science",
+          "frozen_artifact_hashes": {},
+          "expected_discriminating_outcomes": [
+            "Check stated mechanism against strongest equal-information rival; preserve negative and uncertain outcomes"
+          ],
+          "evidence_label": "analytical_witness"
+        },
+        {
+          "case_id": "TR_ADVERSE_MEAN",
+          "case_kind": "adverse",
+          "author_role": "AI critic independent of original branches; algebraic oracle independently reviewed",
+          "task_or_source_basis": "Independently proposed critic law; prospectively frozen root teacher still required",
+          "generation_equations": "Target abundance outside convex donor-mean range (TH2), wrong nu or missing reference phenotype (V2), repeated H&E with opposite molecular labels; all arms see same bank and no target RNA.",
+          "candidate_assumptions_built_into_truth": [],
+          "all_arm_information": "Same patients/counts, H&E/support/context/G/rho or donor bank as applicable; no target RNA; root freezes finite budgets and roles before science",
+          "frozen_artifact_hashes": {},
+          "expected_discriminating_outcomes": [
+            "Check stated mechanism against strongest equal-information rival; preserve negative and uncertain outcomes"
+          ],
+          "evidence_label": "analytical_witness"
+        }
+      ],
+      "critique_record_ids": [
+        "CRIT_TR_SOFT_001"
+      ],
+      "unknowns": {
+        "root_card": "not frozen here",
+        "real_pilot": "multi-patient measurement/prior/reference contract pending",
+        "optimizer": "No solver/metric/head fit chosen or run",
+        "measurement": "Independent multi-donor native assay support/roles unavailable as a completed pilot contract",
+        "kappa": "No empirical tuning menu chosen"
+      },
+      "native_contract": {
+        "support": "Declared full patient-native assay support with masses; no cross-patient index alignment",
+        "truth": "Conditional count probability versus measured fraction and latent abundance explicitly distinguished",
+        "operator": "Frozen root linear regional/gradient bank; nonlinear report has separate justification/measurement dependency",
+        "transform_order": "Eligible numerator/denominator first; declared native transform then report; no commuting log/mean assumption",
+        "fit_boundary": "Patient/source grouped fitting only; all learned nuisance/reference/OOF experts inside fitting folds",
+        "deployment_boundary": "H&E/support/image-only prior or fixed fit-donor bank; no target RNA or RNA-derived registration/coupling selection"
+      },
+      "test_rules": {
+        "success": "Only root prospective endpoint/menu/cap definition can declare descriptive entry; useful signed patient-equal report advantage must survive every required same-information strong control and independent non-candidate teacher",
+        "fail": "Exact identity closes architecture; valid completed equal-information absorption or declared adverse failure closes this estimator/card, preserving all results",
+        "uncertain": "Invalid/missing measured target, weak comparator, ambiguous support/prior, incomplete execution or insufficient precision stays uncertain; no favorable seed/threshold/control rescue"
+      },
+      "root_selection_evidence": null
+    },
+    "already_recorded_before_REG_feedback": true,
+    "this_review_consumes_new_revision_slot": false,
+    "this_review_does_not_edit_discovery_loop": true
+  },
+  "TR_exact_inner_estimator": {
+    "objective": "min_{Pi>=0,Pi1=mu} <Pi,c>+tau KL(Pi||mu nu^T)+kappa KL(q||nu); q=Pi^T1",
+    "KL_convention": "generalized sum a log(a/b)-a+b",
+    "inputs": "positive normalized mu,nu; finite cost and responses; tau>0; finite kappa>=0; fixed positive scale",
+    "output": "one query-independent F=s D_mu^-1 Pi r",
+    "inner_property": "strictly convex compact row-domain with unique positive coupling",
+    "outer_fitting_property": "learned metric/cost and mass model not certified convex",
+    "KKT": "Pi_ik/mu_i=softmax_k(-c_ik/tau+log nu_k-(kappa/tau)log(q_k/nu_k))",
+    "identity": "same fixed point/cost/prior/tolerance is exactly self-consistent global-column-bias row retrieval",
+    "kappa_zero": "exact prior-weighted softmax(log nu-c/tau)",
+    "kappa_infinity": "hard positive column-marginal solution under stated conditions",
+    "zero_prior": "tau coupling KL prohibits positive column mass if nu_k=0; freeze strict positivity or shared epsilon rule",
+    "reference_limit": "convex hull of existing response atoms; no missing state recovery",
+    "mean": "mu^T F/s=q^T r; discrepancy from nominal reference mean is (q-nu)^T r",
+    "two_atom_qualification": "fixed cost/tau, distinct scalar responses: mean fixes aggregate q and a scalar assignment-logit bias can reproduce the correction",
+    "three_atom_qualification": "dq=(a,-2a,a) with r=(0,.5,1) preserves total mass and scalar mean without preserving allocation",
+    "dual_kappa_positive": "-tau sum_i mu_i log sum_k nu_k exp(-(c_ik+t_k)/tau)-kappa sum_k nu_k(exp(t_k/kappa)-1)",
+    "dual_gradient": "q(t)-nu*exp(t/kappa)",
+    "dual_optimum": "t=kappa log(q/nu)",
+    "dual_hessian": "-sum_i mu_i Cov(row_prob_i)/tau-diag(nu*exp(t/kappa))/kappa, negative definite",
+    "dual_numerical_obligations": "log-domain sums; kappa0 separate formula; truthful final KKT/gap/status/counters and resource cap",
+    "novelty_scope": "elementary task algebra and established entropy/marginal-penalty treatment; useful report improvement untested"
+  },
+  "independent_same_mean_adversary": {
+    "kind": "literal analytic derivation, not executed teacher/cohort or numerical transport solve",
+    "independent_read_only_auditor": "/root/legacy_absorption_audit",
+    "mu": [
+      0.5,
+      0.5
+    ],
+    "nu": [
+      0.1,
+      0.8,
+      0.1
+    ],
+    "r": [
+      0,
+      0.5,
+      1
+    ],
+    "c": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        4,
+        1,
+        0
+      ]
+    ],
+    "tau": 0.1,
+    "scale": 1,
+    "written_truth": [
+      0.01,
+      0.99
+    ],
+    "written_truth_contrast": 0.98,
+    "column_shape": "q=(u/2,1-u,u/2)",
+    "logit_u": "log(2nu_0/nu_1)+tau/(tau+kappa)*(log cosh(2/tau)-1/tau)",
+    "contrast": "u tanh(2/tau)",
+    "field": "((1-contrast)/2,(1+contrast)/2)",
+    "closed_formula_values": [
+      {
+        "kappa": 0,
+        "u": 0.9996369324278382,
+        "contrast": 0.9996369324278382,
+        "native_field_unit_scale": [
+          0.00018153378608087856,
+          0.9998184662139191
+        ],
+        "actual_global_mean": 0.5
+      },
+      {
+        "kappa": 1,
+        "u": 0.36813714303762884,
+        "contrast": 0.36813714303762884,
+        "native_field_unit_scale": [
+          0.3159314284811856,
+          0.6840685715188144
+        ],
+        "actual_global_mean": 0.5
+      }
+    ],
+    "hard_limit_contrast": 0.2,
+    "all_global_means": 0.5,
+    "meaning": "finite soft columns can damage localization despite exactly correct mean; matching actual mean leaves row retrieval unchanged in this fixture",
+    "future_independent_cases": [
+      "informative capacity",
+      "wrong capacity",
+      "locally identifiable null",
+      "same-mean outer/middle imbalance",
+      "cost/stain shift",
+      "missing reference states"
+    ],
+    "restriction": "future teachers cannot copy candidate outputs or change after outcomes; require separate roles and prospective finite card"
+  },
+  "first_correctness_package_recommendation": {
+    "name": "TR_SOFT_R1 fixed-cost positive-prior soft-column inner-inference package",
+    "selection": "recommendation conditional on sole root selection; not efficacy winner or card release",
+    "no_module_stack": "do not add FGW/gate/end-to-end metric before the fixed inner contract",
+    "API": {
+      "inputs": [
+        "cost",
+        "positive normalized row and column priors",
+        "fit-only response atoms",
+        "fixed scale",
+        "tau",
+        "kappa"
+      ],
+      "outputs": [
+        "Pi",
+        "q",
+        "one native F",
+        "final objective",
+        "KKT or gradient residual",
+        "gap/status",
+        "iteration/evaluation counters"
+      ]
+    },
+    "checks": [
+      "kappa0 exact formula",
+      "literal same-mean three-atom case",
+      "constant cost/response",
+      "hard endpoint",
+      "row sums/nonnegativity/q",
+      "reference range/actual mean",
+      "primal-dual and row-constant KKT residual",
+      "site/atom permutations",
+      "duplicate identical atom with split nu",
+      "support duplication with correct weights",
+      "positive prior and finite-input policy",
+      "small tau log stability",
+      "recipient excluded from reference/preprocessing",
+      "target-RNA mutation invariance",
+      "query-independent field",
+      "measured CPU/wall/memory/output fixture"
+    ],
+    "distinct_scientific_controls": [
+      "same-prior kappa0 retrieval",
+      "hard columns",
+      "same-cost/same-prior learned image-global column bias",
+      "bounded retrieval projection to actual q^T r",
+      "same-reference local/global graph or context field",
+      "fit-query-augmented direct reports"
+    ],
+    "identity_control": "exact KKT fixed-point copy checks correctness; not an efficacy opponent that must be beaten",
+    "mean_match_contract": "fixed weighted native-field projection onto [s min(r),s max(r)] and mu^T f/s=q_soft^T r; shared range and no query-dependent adjustment",
+    "outer_learner_must_be_frozen_before_science": [
+      "fold-local reference construction",
+      "cost/metric learning",
+      "image-only mass predictor",
+      "loss normalization",
+      "menus",
+      "compute/search opportunities"
+    ],
+    "charge_all_work": [
+      "reference construction",
+      "global head fits",
+      "tau/kappa tuning",
+      "iterative solves"
+    ],
+    "stop_rule": "absorption by mean/bias/context closes tested finite menu; changed child and prospective new card required",
+    "no_scientific_run_released_by_this_review": true
+  },
+  "integrated_plan_route": {
+    "live_version_reviewed": "4.52 / D116",
+    "old_version": "4.51 / first registration test",
+    "new_fact": "one144-fit artificial gate fails, fresh not released, optimizer optimum not certified",
+    "change": "close registration menu; assess specific soft-allocation penalty and matched controls; real useful report feasibility beside correctness",
+    "L0": "new-patient useful regional contrast/gradient/declared heterogeneity from one legal native field/law",
+    "L1": "small falsification -> fair patient/source development -> user-selected mature mainline -> independent calibration/risk/physical cost/untouched confirmation -> manuscript",
+    "L2": "specific allocation penalty with unchanged report target, mass and reference-state assumptions; not automatic transport promotion",
+    "L3": "saved REG audit, fixed transport/outer-learner/resource contract and adjacent real pilot; separate prospective finite card if justified",
+    "real_dependency": [
+      "independently useful biological question",
+      "count numerator/eligible denominator/transform order",
+      "H&E-only masks/native support geometry",
+      "source-patient mapping",
+      "fit/tune/check roles",
+      "fitting-only references",
+      "legal image-only mass signal"
+    ],
+    "HER2ST": "one adaptive source,8 author individuals, varying panels/libraries; old E-H new-fraction roles stay closed",
+    "No2A": "one targeted-probe patient, two technical linear headroom reports, zero models; no transfer/reference-mass law",
+    "preserved_limits": [
+      "prior cards/negatives/original eight records unchanged",
+      "ncal0/qInfinity",
+      "no real efficacy",
+      "no untouched confirmation",
+      "no physical assay savings from report suppression",
+      "user final mainline/B/M2/server/public scope retained"
+    ]
+  },
+  "incremental_primary_read": {
+    "date": "2026-10-01",
+    "actual_query": "Chizat Peyre Schmitzer Vialard scaling algorithms unbalanced transport problems semi relaxed KL marginal 2018",
+    "study": "Scaling Algorithms for Unbalanced (Optimal) Transport Problems",
+    "authors": [
+      "Lenaic Chizat",
+      "Gabriel Peyre",
+      "Bernhard Schmitzer",
+      "Francois-Xavier Vialard"
+    ],
+    "arxiv": "1607.05816",
+    "read_version": "v2",
+    "v2_date": "2017-05-22",
+    "initial_date": "2016-07-20",
+    "pages": 47,
+    "DOI": "10.1090/mcom/3303",
+    "publication_year": 2018,
+    "journal": "Mathematics of Computation 87(314),2563-2609",
+    "landing": "https://arxiv.org/abs/1607.05816",
+    "actual_opened_pdf": "https://arxiv.org/pdf/1607.05816",
+    "version_pinned_reference": "https://arxiv.org/pdf/1607.05816v2",
+    "AMS_attempt": {
+      "URL": "https://www.ams.org/mcom/2018-87-314/S0025-5718-2018-03303-8/S0025-5718-2018-03303-8.pdf",
+      "outcome": "403"
+    },
+    "selected_read": [
+      "Section3.1/Eq3.1-3.2/Proposition3.1",
+      "KL definition Eq3.8/Proposition3.9/Theorem4.1 statements",
+      "Section4.2/Eq4.1-4.2/Algorithm1",
+      "opening Section4.3",
+      "Section5.1.1/Proposition5.1"
+    ],
+    "full_paper_proofs_or_code_read": false,
+    "no_new_PDF_download": true,
+    "local_SHA256": null,
+    "support": "established entropic transport with marginal penalties and scaling; no author-rate or efficacy transferred to this unimplemented task solver",
+    "prior_frozen_source_ledger_edited": false
+  },
+  "validation": {
+    "four_original_hashes_unchanged": true,
+    "card_summary_binding_matches": true,
+    "all_source_locks_match": true,
+    "all36_earliest_saved_menu_minima_match": true,
+    "128_neural_and16_direct_options": true,
+    "journal144_rows": true,
+    "literal_closed_formula_values_checked": true,
+    "scope": "metadata integrity, saved-menu arithmetic and analytic scalar formula; no independent array efficacy reconstruction"
+  },
+  "markdown_companion": {
+    "path": "workstreams/method_innovation/reconstruction_20261001/CS_POST_REG_SELECTION_v001.md",
+    "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\workstreams\\method_innovation\\reconstruction_20261001\\CS_POST_REG_SELECTION_v001.md",
+    "bytes": 20940,
+    "sha256": "340ea5bcf2a270b0c7de7f8c350dbdd8bc2e6c9003a6875f62d93386d94ac783",
+    "actual_reading": "complete final Markdown read and equation consistency reviewed"
+  }
+}

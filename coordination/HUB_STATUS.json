@@ -1,17 +1,17 @@
 {
   "schema": "virtualst.hub_status.v2",
-  "updated_utc": "2026-10-01T02:02:28.635710+00:00",
+  "updated_utc": "2026-10-01T04:50:48.388305+00:00",
   "hub_task": "01a0f525-5355-7d61-a950-b38cc6fddf7f",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "phase": "D112 persistent method-first reconstruction successor prepared, initial read-only pending explicit transfer",
-  "plan_version": "4.49",
-  "plan_sha256": "4d9cad52e25ed97e5551742d3cf2031bb0c4bcc8f5590681e15b6c24646351dd",
+  "phase": "New real card hash-frozen, not invoked; private sync before numeric opening",
+  "plan_version": "4.55",
+  "plan_sha256": "a6712f313e0c7ace6575ec30a48215d01f67cbf1248b4aee747b06355bf8d6bb",
   "historical_status_snapshot": {
     "git_commit": "3c6f8adec61122e569994939390a27bf9e940b34",
     "path": "coordination/HUB_STATUS.json"
   },
   "authoritative_owners": "coordination/ACTIVE_TASKS.json",
-  "latest_recovery": "manifests/context_recovery_hub_v056.json",
+  "latest_recovery": "manifests/context_recovery_hub_v063.json",
   "innovation_priority": "D112: actually execute diverse equation-level generation/critique/evaluator/feedback cycles; method construction before source inventory/admin; all prior failures retained",
   "latest_user_amendment": "D112 new chat/parallel work and persistent method reconstruction, AI-discovery prompt engineering and CS/current primary rereading until credible effective outcome",
   "last_verified_sync": {
@@ -102,24 +102,171 @@
     "final_report": "workstreams/validation_design/C12_IMPLEMENTATION_RESULT_v001.md",
     "implementation_scope": "complete_frozen"
   },
-  "pending_agents_or_runs": [
-    {
-      "thread_id": "01a0f525-5355-7d61-a950-b38cc6fddf7f",
-      "status": "READ_ONLY_RECOVERY_OR_GENERATION_BEFORE_EXPLICIT_RELEASE",
-      "scientific_run": false
-    },
-    {
-      "thread_id": "01a0f52c-1654-7880-b8bd-2b45824d77e0",
-      "status": "READ_ONLY_RECOVERY_OR_GENERATION_BEFORE_EXPLICIT_RELEASE",
-      "scientific_run": false
-    },
-    {
-      "thread_id": "01a0f52d-26f0-7f52-af1a-cae17eef822b",
-      "status": "READ_ONLY_RECOVERY_OR_GENERATION_BEFORE_EXPLICIT_RELEASE",
-      "scientific_run": false
-    }
-  ],
-  "next_action": "After explicit sole-owner transfer: integrate three branch hypotheses and two independent cross-criticism/whole-plan reconstruction chats; persist finite method discovery/revision cycles, hourly idle check, no automatic R1 selection",
+  "pending_agents_or_runs": {
+    "agents": [
+      {
+        "thread_id": "01a0f52c-1654-7880-b8bd-2b45824d77e0",
+        "title": "VirtualST \u5e76\u884c\u91cd\u6784\uff1aAI \u521b\u65b0 Prompt \u4e0e\u53d1\u73b0\u5faa\u73af",
+        "model": "gpt-6.1-sol",
+        "effort": "ultra",
+        "status": "COMPLETE_STOPPED_WRITES",
+        "scope": [
+          "workstreams/method_innovation/reconstruction_20261001/AI_POST_REG_FEEDBACK_v001.md",
+          "workstreams/method_innovation/reconstruction_20261001/AI_POST_REG_FEEDBACK_v001.json"
+        ],
+        "purpose": "Cross-criticism and evaluator-grounded prompt/discovery loop plus integrated plan advice; no duplicate first-generation source reading",
+        "historical_scopes": [
+          {
+            "scope": [
+              "workstreams/method_innovation/reconstruction_20261001/AI_DISCOVERY_LOOP_v001.md",
+              "workstreams/method_innovation/reconstruction_20261001/AI_DISCOVERY_LOOP_v001.json",
+              "literature/innovation_20261001/ai_reconstruction_sources_v001.jsonl",
+              "literature/innovation_20261001/ai_reconstruction_read_v001.md"
+            ],
+            "status": "COMPLETE_FROZEN_BEFORE_POST_REG"
+          }
+        ]
+      },
+      {
+        "thread_id": "01a0f52d-26f0-7f52-af1a-cae17eef822b",
+        "title": "VirtualST \u5e76\u884c\u91cd\u6784\uff1a\u8ba1\u7b97\u673a\u7406\u8bba\u4e0e\u65b9\u6cd5\u65b9\u6848",
+        "model": "gpt-6.1-sol",
+        "effort": "ultra",
+        "status": "COMPLETE_STOPPED_WRITES",
+        "scope": [
+          "workstreams/method_innovation/reconstruction_20261001/CS_POST_REG_SELECTION_v001.md",
+          "workstreams/method_innovation/reconstruction_20261001/CS_POST_REG_SELECTION_v001.json"
+        ],
+        "purpose": "Independent theory/equivalence/null/adverse critique and complete method-plan reconstruction; no duplicate source acquisition",
+        "historical_scopes": [
+          {
+            "scope": [
+              "workstreams/method_innovation/reconstruction_20261001/CS_TASK_MECHANISMS_v001.md",
+              "workstreams/method_innovation/reconstruction_20261001/CS_TASK_MECHANISMS_v001.json",
+              "literature/innovation_20261001/theory_reconstruction_sources_v001.jsonl",
+              "literature/innovation_20261001/theory_reconstruction_read_v001.md"
+            ],
+            "status": "COMPLETE_FROZEN_BEFORE_POST_REG"
+          }
+        ]
+      },
+      {
+        "agent": "/root/discovery_readonly",
+        "model": "gpt-6.1-sol",
+        "effort": "ultra",
+        "status": "COMPLETE_FROZEN_NO_MORE_SOURCE_EDITS",
+        "scope": [
+          "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_REPAIR_v002.md",
+          "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_REPAIR_v002.json"
+        ],
+        "historical_scopes": [
+          {
+            "scope": [
+              "workstreams/method_innovation/reconstruction_20261001/INITIAL_AI_v001.md",
+              "workstreams/method_innovation/reconstruction_20261001/INITIAL_AI_v001.json",
+              "workstreams/method_innovation/reconstruction_20261001/INITIAL_AI_CRITIC_v001.md"
+            ],
+            "status": "COMPLETE_FROZEN_BEFORE_POST_REG"
+          },
+          {
+            "scope": [
+              "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_NUMERICAL_SPEC_v001.md",
+              "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_NUMERICAL_SPEC_v001.json"
+            ],
+            "status": "COMPLETE_FROZEN"
+          },
+          {
+            "scope": [
+              "src/m1_soft_transport.py",
+              "tests/test_m1_soft_transport.py",
+              "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_IMPLEMENTATION_v001.md",
+              "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_IMPLEMENTATION_v001.json"
+            ],
+            "status": "COMPLETE_FROZEN"
+          }
+        ]
+      },
+      {
+        "agent": "/root/theory_readonly",
+        "model": "gpt-6.1-sol",
+        "effort": "ultra",
+        "status": "COMPLETE_FROZEN_SOURCE_ACCEPTED_PENDING_CARD",
+        "scope": [
+          "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_CODE_REVIEW_v001.md",
+          "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_CODE_REVIEW_v001.json"
+        ],
+        "historical_scopes": [
+          {
+            "scope": [
+              "workstreams/method_innovation/reconstruction_20261001/INITIAL_THEORY_v001.md",
+              "workstreams/method_innovation/reconstruction_20261001/INITIAL_THEORY_v001.json",
+              "workstreams/method_innovation/reconstruction_20261001/INITIAL_THEORY_CRITIC_v001.md"
+            ],
+            "status": "COMPLETE_FROZEN_BEFORE_POST_REG"
+          },
+          {
+            "scope": [
+              "workstreams/method_innovation/reconstruction_20261001/REG_RESULT_ARITHMETIC_v001.md",
+              "workstreams/method_innovation/reconstruction_20261001/REG_RESULT_ARITHMETIC_v001.json"
+            ],
+            "status": "COMPLETE_FROZEN"
+          },
+          {
+            "scope": [
+              "workstreams/method_innovation/reconstruction_20261001/TUMOR_DISTANCE_CONTRACT_REVIEW_v001.md",
+              "workstreams/method_innovation/reconstruction_20261001/TUMOR_DISTANCE_CONTRACT_REVIEW_v001.json"
+            ],
+            "status": "COMPLETE_FROZEN"
+          },
+          {
+            "scope": [
+              "workstreams/method_innovation/reconstruction_20261001/TUMOR_GRADIENT_MEASUREMENT_AUDIT_v001.md",
+              "workstreams/method_innovation/reconstruction_20261001/TUMOR_GRADIENT_MEASUREMENT_AUDIT_v001.json"
+            ],
+            "status": "COMPLETE_FROZEN"
+          }
+        ]
+      },
+      {
+        "agent": "/root/virtualst_readonly",
+        "model": "gpt-6.1-sol",
+        "effort": "ultra",
+        "status": "COMPLETE_FROZEN_2_REPAIRS_EXHAUSTED",
+        "scope": [
+          "src/m1_soft_reference_learner.py",
+          "tests/test_m1_soft_reference_learner.py",
+          "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_IMPLEMENTATION_v001.md",
+          "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_IMPLEMENTATION_v001.json"
+        ],
+        "historical_scopes": [
+          {
+            "scope": [
+              "workstreams/method_innovation/reconstruction_20261001/INITIAL_VIRTUALST_v001.md",
+              "workstreams/method_innovation/reconstruction_20261001/INITIAL_VIRTUALST_v001.json",
+              "workstreams/method_innovation/reconstruction_20261001/INITIAL_VIRTUALST_CRITIC_v001.md"
+            ],
+            "status": "COMPLETE_FROZEN_BEFORE_POST_REG"
+          },
+          {
+            "scope": [
+              "workstreams/method_innovation/reconstruction_20261001/REG_FEEDBACK_REAL_CONTRACT_v001.md",
+              "workstreams/method_innovation/reconstruction_20261001/REG_FEEDBACK_REAL_CONTRACT_v001.json"
+            ],
+            "status": "COMPLETE_FROZEN"
+          },
+          {
+            "scope": [
+              "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_DESIGN_v001.md",
+              "workstreams/method_innovation/reconstruction_20261001/SOFT_REAL_LEARNER_DESIGN_v001.json"
+            ],
+            "status": "COMPLETE_FROZEN"
+          }
+        ]
+      }
+    ],
+    "scientific_processes": 0
+  },
+  "next_action": "Inspect/stage/private exact sync stable packet; invoke once",
   "c13": {
     "agent": "/root/c13_operational_revision",
     "model": "gpt-6-astra",
@@ -409,7 +556,7 @@
   "successor_dispatch": {
     "thread_id": "01a0f525-5355-7d61-a950-b38cc6fddf7f",
     "host_id": "local",
-    "title": "VirtualST 方法重构：AI 算法发现与理论迁移",
+    "title": "VirtualST \u65b9\u6cd5\u91cd\u6784\uff1aAI \u7b97\u6cd5\u53d1\u73b0\u4e0e\u7406\u8bba\u8fc1\u79fb",
     "model": "gpt-6.1-sol",
     "reasoning_effort": "ultra",
     "setting_basis": "Explicit create_thread arguments accepted; separate runtime identity unavailable",
@@ -418,10 +565,10 @@
     "created": true,
     "moved": true,
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
-    "activation": "Read-only until explicit TRANSFER COMPLETE/v004"
+    "activation": "ACTIVE_EXPLICIT_TRANSFER_COMPLETE_ACCEPTED_V004"
   },
   "d107_prompt_source_scout": "literature/innovation_20261001/AI_DISCOVERY_SOURCE_SCOUT_v001.md",
-  "current_decision": "D112",
+  "current_decision": "D119",
   "innovation_20261001": {
     "status": "COMPLETE_BOUNDED_NO_REAL_EFFICACY",
     "report": "outputs/INNOVATION_ROUND_20261001_v001.md",
@@ -441,9 +588,9 @@
     "calibrated_claims": 0,
     "untouched_confirmation": false
   },
-  "latest_decision": "D112",
-  "active_plan": "4.49",
-  "current_round": "D112 renewed method-focused continuation; D111 scientific evidence unchanged",
+  "latest_decision": "D119",
+  "active_plan": "4.55",
+  "current_round": "One prospective310-unique-fit real comparison",
   "autonomous_20261001": {
     "report": "outputs/AUTONOMOUS_ROUND_20261001_v001.md",
     "artificial_summary": "experiments/M1_COUNT_FIELD_KNOWNLAW_V1/run01/summary.json",
@@ -484,10 +631,10 @@
   "d112_parallel_conversations": [
     {
       "thread_id": "01a0f52c-1654-7880-b8bd-2b45824d77e0",
-      "title": "VirtualST 并行重构：AI 创新 Prompt 与发现循环",
+      "title": "VirtualST \u5e76\u884c\u91cd\u6784\uff1aAI \u521b\u65b0 Prompt \u4e0e\u53d1\u73b0\u5faa\u73af",
       "model": "gpt-6.1-sol",
       "effort": "ultra",
-      "status": "READ_ONLY_UNTIL_EXPLICIT_TRANSFER_COMPLETE",
+      "status": "COMPLETE_STOPPED_WRITES",
       "scope": [
         "workstreams/method_innovation/reconstruction_20261001/AI_DISCOVERY_LOOP_v001.md",
         "workstreams/method_innovation/reconstruction_20261001/AI_DISCOVERY_LOOP_v001.json",
@@ -498,10 +645,10 @@
     },
     {
       "thread_id": "01a0f52d-26f0-7f52-af1a-cae17eef822b",
-      "title": "VirtualST 并行重构：计算机理论与方法方案",
+      "title": "VirtualST \u5e76\u884c\u91cd\u6784\uff1a\u8ba1\u7b97\u673a\u7406\u8bba\u4e0e\u65b9\u6cd5\u65b9\u6848",
       "model": "gpt-6.1-sol",
       "effort": "ultra",
-      "status": "READ_ONLY_UNTIL_EXPLICIT_TRANSFER_COMPLETE",
+      "status": "COMPLETE_STOPPED_WRITES",
       "scope": [
         "workstreams/method_innovation/reconstruction_20261001/CS_TASK_MECHANISMS_v001.md",
         "workstreams/method_innovation/reconstruction_20261001/CS_TASK_MECHANISMS_v001.json",
@@ -510,5 +657,31 @@
       ],
       "purpose": "Independent theory/equivalence/null/adverse critique and complete method-plan reconstruction; no duplicate source acquisition"
     }
-  ]
+  ],
+  "principal_acceptance": "coordination/hub/N3_PRINCIPAL_ACCEPTANCE_v004.json",
+  "registration_card": {
+    "path": "experiments/M1_REGISTRATION_KNOWNLAW_V1/card_v001.json",
+    "sha256": "ebecb4542b988e230b8da69d9196f8647fa75a79bd27fde1dd68fa5cc24ca93b",
+    "status": "CLOSED_COMPLETE_STOP_ARTIFICIAL_STRONG_CONTROL_ABSORPTION",
+    "result_sha256": "5beee60fe1b3f8234ecb08851190b7a0cea56e8bbb583dd6730dee67740f7704"
+  },
+  "tumor_gradient_measurement": {
+    "card": "experiments/M1_TUMOR_GRADIENT_MEASUREMENT_V1/card_v001.json",
+    "card_sha256": "b2e45587206ec0fb3edbb16b999365ca501d826b6bacbe0e6b7f6facb79023f6",
+    "summary": "experiments/M1_TUMOR_GRADIENT_MEASUREMENT_V1/run01/summary.json",
+    "summary_sha256": "8014971852c90787873611442e29fe2064780e7b35a5531e0fe23845626c0749",
+    "status": "CLOSED_COMPLETE_MEASUREMENT_ENTRY_ONLY_INDEPENDENTLY_ACCEPTED",
+    "model_fits": 0,
+    "E_H_numeric_reads": 0,
+    "audit": "workstreams/method_innovation/reconstruction_20261001/TUMOR_GRADIENT_MEASUREMENT_AUDIT_v001.json"
+  },
+  "soft_reference_real": {
+    "card": "experiments/M1_SOFT_REFERENCE_REAL_V1/card_v001.json",
+    "card_sha256": "ecb148f4c98f9dbdf1cea371c61ce77e6cfd8514a24d57b6008a00e374decc90",
+    "status": "FROZEN_NO_INVOCATION",
+    "source_locks": 89,
+    "supervised_fit_cap": 310,
+    "scientific_retries": 0,
+    "new_numeric_values_opened": false
+  }
 }

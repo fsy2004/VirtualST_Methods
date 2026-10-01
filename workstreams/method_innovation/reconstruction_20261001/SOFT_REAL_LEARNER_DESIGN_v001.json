@@ -1,0 +1,687 @@
+{
+  "schema": "virtualst.soft_real_learner_design.v001",
+  "created_utc": "2026-10-01T03:42:14.360381+00:00",
+  "owner": "/root/virtualst_readonly",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "markdown_sha256": "6d2ac0d2b3aa61980ad807bf4a6470886cd7e3e1d78213813e9fa2fa5832073c",
+  "markdown_word_count": 1393,
+  "status": "DESIGN_ONLY_FROZEN_BEFORE_A_D_MEASUREMENT_OUTCOMES",
+  "lineage": "Existing TR_SOFT_R1, second correctness only, not new candidate/revision",
+  "task_scope_actual": {
+    "new_RNA_or_count_numeric_outcomes_viewed": false,
+    "scientific_fits": 0,
+    "solver_invocations": 0,
+    "downloads": 0,
+    "core_edits": 0,
+    "Git_mutations": 0,
+    "scientific_cards_created": 0,
+    "prior_owned_files_changed": false
+  },
+  "received_measurement_state": {
+    "root_card_sha256": "b2e45587206ec0fb3edbb16b999365ca501d826b6bacbe0e6b7f6facb79023f6",
+    "status_when_design_frozen": "Reported active, no result supplied/viewed",
+    "model_card_released": false
+  },
+  "context_recovery": {
+    "mandate_lines": [
+      1,
+      160
+    ],
+    "PLAN_version": "4.53",
+    "PLAN_lines": [
+      1,
+      94
+    ],
+    "PLAN_sha256": "9ff20051b00907f824c5f835ab9100f28312606526a883797f3d62cd19f3abb7",
+    "mandate_sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "git_HEAD": "d92d0b034d52062ef316e0b0f8c47254d27edd3b",
+    "STATE_latest_decision": "D117",
+    "all_unrelated_dirty_state_preserved": true
+  },
+  "independence": {
+    "original_V2_transport_proposer": true,
+    "original_V1_proposer_REG_code_reviewer": true,
+    "scientific_independence_from_family": "Incomplete; disclosed",
+    "independent_learner_design": "No current code-author contribution; exact specification from this owner",
+    "current_shared_exposure": [
+      "SOFT_TRANSPORT_NUMERICAL_SPEC_v001",
+      "PLAN4.53 and all previously shared critiques",
+      "Frozen semantic-gradient contract",
+      "Saved REG negative from prior task"
+    ],
+    "model_setting": "gpt-6.1-sol/ultra requested; runtime identity not independently exposed"
+  },
+  "endpoint": {
+    "operator_source": "REG_FEEDBACK_REAL_CONTRACT_v001",
+    "native_fraction": "y=(C_CD3D+C_TRAC)/source_catalog_L",
+    "scale": 5000,
+    "primary_report": "beta=5000*a transpose*y",
+    "a_sum": 0,
+    "geometry_reports": 7,
+    "requested_patient_slots": 8,
+    "H1": "Unavailable, retained",
+    "E1": "279 unanchored tumor locations retain audit, zero gradient weights",
+    "RNA_blind_support": "Pathologist H&E plus declared native/count-ID metadata",
+    "constant_mean_correction_raw_gradient": "Exact null; a transpose 1=0",
+    "no_operator_marker_threshold_fallback": true
+  },
+  "fold_roles": [
+    {
+      "outer_held": "A1",
+      "inner_tune": "B1",
+      "inner_fit": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer_refit": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "primary_geometry_available": true,
+      "inner_supervised_reference_patient_count": 5,
+      "inner_tune_reference_patient_count": 6,
+      "outer_supervised_reference_patient_count": 6,
+      "outer_held_reference_patient_count": 7
+    },
+    {
+      "outer_held": "B1",
+      "inner_tune": "C1",
+      "inner_fit": [
+        "A1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer_refit": [
+        "A1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "primary_geometry_available": true,
+      "inner_supervised_reference_patient_count": 5,
+      "inner_tune_reference_patient_count": 6,
+      "outer_supervised_reference_patient_count": 6,
+      "outer_held_reference_patient_count": 7
+    },
+    {
+      "outer_held": "C1",
+      "inner_tune": "D1",
+      "inner_fit": [
+        "A1",
+        "B1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer_refit": [
+        "A1",
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "primary_geometry_available": true,
+      "inner_supervised_reference_patient_count": 5,
+      "inner_tune_reference_patient_count": 6,
+      "outer_supervised_reference_patient_count": 6,
+      "outer_held_reference_patient_count": 7
+    },
+    {
+      "outer_held": "D1",
+      "inner_tune": "E1",
+      "inner_fit": [
+        "A1",
+        "B1",
+        "C1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer_refit": [
+        "A1",
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "primary_geometry_available": true,
+      "inner_supervised_reference_patient_count": 5,
+      "inner_tune_reference_patient_count": 6,
+      "outer_supervised_reference_patient_count": 6,
+      "outer_held_reference_patient_count": 7
+    },
+    {
+      "outer_held": "E1",
+      "inner_tune": "F1",
+      "inner_fit": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "G2",
+        "H1"
+      ],
+      "outer_refit": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "primary_geometry_available": true,
+      "inner_supervised_reference_patient_count": 5,
+      "inner_tune_reference_patient_count": 6,
+      "outer_supervised_reference_patient_count": 6,
+      "outer_held_reference_patient_count": 7
+    },
+    {
+      "outer_held": "F1",
+      "inner_tune": "G2",
+      "inner_fit": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "H1"
+      ],
+      "outer_refit": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "primary_geometry_available": true,
+      "inner_supervised_reference_patient_count": 5,
+      "inner_tune_reference_patient_count": 6,
+      "outer_supervised_reference_patient_count": 6,
+      "outer_held_reference_patient_count": 7
+    },
+    {
+      "outer_held": "G2",
+      "inner_tune": "A1",
+      "inner_fit": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "outer_refit": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "primary_geometry_available": true,
+      "inner_supervised_reference_patient_count": 5,
+      "inner_tune_reference_patient_count": 6,
+      "outer_supervised_reference_patient_count": 6,
+      "outer_held_reference_patient_count": 7
+    },
+    {
+      "outer_held": "H1",
+      "inner_tune": "A1",
+      "inner_fit": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "outer_refit": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "primary_geometry_available": false,
+      "inner_supervised_reference_patient_count": 5,
+      "inner_tune_reference_patient_count": 6,
+      "outer_supervised_reference_patient_count": 6,
+      "outer_held_reference_patient_count": 7
+    }
+  ],
+  "role_rule": {
+    "source_isolation": "One author individual including all source aliases/sections",
+    "source_individual_max": 8,
+    "adaptive_source_count": 1,
+    "reference_crossfit": "For each supervised recipient j in F, bank R=F minus j. PCA/scales fit only on F. Held/tune recipient absent from entire F and R. No separate R/L split.",
+    "inner_gradient_patient_count_by_outer": {
+      "A1": 5,
+      "B1": 5,
+      "C1": 5,
+      "D1": 5,
+      "E1": 5,
+      "F1": 5,
+      "G2": 5,
+      "H1": 6
+    },
+    "outer_gradient_fit_patient_count_by_outer": {
+      "A1": 6,
+      "B1": 6,
+      "C1": 6,
+      "D1": 6,
+      "E1": 6,
+      "F1": 6,
+      "G2": 6,
+      "H1": 7
+    },
+    "numeric_availability_may_reduce_gradient_counts": "Retain technical unavailable slots; no role redesign",
+    "selection": "One fixed inner recipient per outer task; observed scaled slope squared error; lexicographic menu-order ties; do not replace unavailable tuning patient",
+    "H1_outer": "Fit native field, retain unavailable primary report",
+    "minimum_numeric_fit_requirements": "At least2 gradient-supervision patients for site+report heads/direct head, every declared reference patient has at least1 valid native count site, each atom positive valid weight; otherwise unavailable",
+    "confirmation_or_calibration": false
+  },
+  "input": {
+    "embeddings": {
+      "receipt": "work/m1_encoder_full_v001/receipt.json",
+      "dimension": 768,
+      "RNA_read_in_extraction": false,
+      "preprocessing": "one native lattice pitch square, bicubic224, RGB .5/.5",
+      "pretraining_overlap": "Unknown/unverifiable",
+      "freeze_no_finetune_or_new_extraction": true,
+      "sections": [
+        {
+          "section": "A1",
+          "sites": 348,
+          "array_path": "work/m1_encoder_full_v001/A1.npz",
+          "array_sha256": "4db2a72f791f2c7c82f8de414263ba990867a70dfd2974c077e75ce41eb2a92b"
+        },
+        {
+          "section": "B1",
+          "sites": 295,
+          "array_path": "work/m1_encoder_full_v001/B1.npz",
+          "array_sha256": "5f0c508cfae96a3edd756c76798aea350f4216a0a9540e43f05d72ffa448309e"
+        },
+        {
+          "section": "C1",
+          "sites": 177,
+          "array_path": "work/m1_encoder_full_v001/C1.npz",
+          "array_sha256": "b31e662849211ac5de7b73fbb50c92aa61173c6d3000b99e67835752b5dc072e"
+        },
+        {
+          "section": "D1",
+          "sites": 309,
+          "array_path": "work/m1_encoder_full_v001/D1.npz",
+          "array_sha256": "68208afacf1b0546e615576a65006058bbd0741f02be19332d9271646d54ce28"
+        },
+        {
+          "section": "E1",
+          "sites": 587,
+          "array_path": "work/m1_encoder_full_v001/E1.npz",
+          "array_sha256": "aca4c3b088bf0d4087c632bb4874f503a174061146e9d8f8aae2be833a160e02"
+        },
+        {
+          "section": "F1",
+          "sites": 691,
+          "array_path": "work/m1_encoder_full_v001/F1.npz",
+          "array_sha256": "b8c5efeeda900bddb09e98a31be171329543cfe35151a3b86b2a29263b31a993"
+        },
+        {
+          "section": "G2",
+          "sites": 467,
+          "array_path": "work/m1_encoder_full_v001/G2.npz",
+          "array_sha256": "5af089da2a57575924587ee5081f5ffce520c477994899d820464422a4bd52e5"
+        },
+        {
+          "section": "H1",
+          "sites": 613,
+          "array_path": "work/m1_encoder_full_v001/H1.npz",
+          "array_sha256": "10496625a10ec4229acb7dcf29fe95d123465ac369d1d178bf5e2091586b6f89"
+        }
+      ]
+    },
+    "geometry": "Existing native cardinal/pathology-depth geometry; same for all arms",
+    "new_assay_or_physical_calibration": false
+  },
+  "image_preprocessing": {
+    "fit_boundary": "F images only; patient-equal site covariance/centering",
+    "PCA_components": 6,
+    "rank_threshold": "Each retained eigenvalue >1e-10*max(1,largest_eigenvalue); no rank fallback",
+    "PCA_sign": "Largest absolute loading positive; smallest loading-index ties",
+    "PCA_scale": "Divide by fitting component SD",
+    "PCA_clip": [
+      -6,
+      6
+    ],
+    "local_phi_order": [
+      "PC1",
+      "PC2",
+      "PC3",
+      "PC4",
+      "PC5",
+      "PC6",
+      "normalized_tumor_depth",
+      "anchored_tumor_flag",
+      "invasive_tumor_flag",
+      "connective_tissue_flag"
+    ],
+    "phi_dim": 10,
+    "undefined_depth": "0 with anchored flag0; primary a still0",
+    "global_g_order": [
+      "native_mean_PC1",
+      "native_mean_PC2",
+      "native_tumor_fraction",
+      "native_connective_fraction",
+      "native_anchored_tumor_fraction",
+      "native_mean_depth"
+    ],
+    "global_g_dim": 6,
+    "global_mass": "mu=1/N on all native sites; no library-depth mass",
+    "residual_basis": "psi=[1,phi,g,vec(phi outer g)]",
+    "residual_basis_dim": 77,
+    "basis_scaling": "F H&E-only patient-equal site means/SD; SD<1e-12 uses1; intercept stays1"
+  },
+  "reference_bank": {
+    "K": 4,
+    "boundary": "R patient image/registered count-ID support, target recipient lineage excluded",
+    "H&E_source_weight": "1/(number_R_patients * registered_count_ID_sites_in_source_patient)",
+    "initialization": "Farthest first; first lexicographically smallest descriptor then source/native ID; equal-distance tie by descriptor/source/native ID",
+    "lloyd_steps": 20,
+    "assignment_ties": "Smallest center index",
+    "centroid_weights": "H&E source weights, no sequencing depth",
+    "final_center_order": "Lexicographic descriptor order",
+    "duplicate_or_empty_atoms": "Reject slot; no K reduction/restart",
+    "cost": "c_ik=sum_d(phi_id-prototype_kd)^2/10",
+    "nu_base": "b_k=sum_R_H&E_site_weights_in_cluster_k; require positive and sums1",
+    "fixed_capacity_head": "nu_pk=softmax_k(log(b_k)-sum_i mu_pi*c_pik)",
+    "learned_cost_parameters": 0,
+    "learned_capacity_parameters": 0,
+    "count_validity": "Exact fixed genes; finite nonnegative integer counts;0<=C<=L;L>1; missing/invalid fitting values audited, never zero-filled or expression-filtered",
+    "reference_value_weights": "w_pi=1/(number_R_patients*n_valid_native_source_sites_p)",
+    "reference_fraction": "r_k=sum_valid_cluster(w_pi*y_pi)/sum_valid_cluster(w_pi); not sum pooled C/sum pooled L",
+    "reference_range": "Pure SOFT/ROW/HARD remain convex combinations; missing states outside range unidentified"
+  },
+  "configuration_menu": [
+    {
+      "config_id": 0,
+      "tau": 0.5,
+      "kappa": 1.0,
+      "ridge_lambda": 0.01,
+      "seed": 0
+    },
+    {
+      "config_id": 1,
+      "tau": 0.5,
+      "kappa": 1.0,
+      "ridge_lambda": 1.0,
+      "seed": 0
+    },
+    {
+      "config_id": 2,
+      "tau": 2.0,
+      "kappa": 1.0,
+      "ridge_lambda": 0.01,
+      "seed": 0
+    },
+    {
+      "config_id": 3,
+      "tau": 2.0,
+      "kappa": 1.0,
+      "ridge_lambda": 1.0,
+      "seed": 0
+    }
+  ],
+  "coupling": {
+    "objective": "<Pi,c>+tau KL(Pi||mu nu transpose)+kappa KL(q||nu), Pi1=mu, q=Pi transpose 1",
+    "dtype": "float64",
+    "primitive": "Independent fixed-input log-domain semi-unbalanced solver; positive masses, finite complete costs",
+    "max_sweeps": 10000,
+    "row_relative_tolerance": 1e-12,
+    "stationarity_tolerance": "1e-9*(1+maxabs(cost)+tau+kappa)",
+    "FW_gap": "sum_i mu_i*(gbar_i-min_k gradJ_ik), computed from fresh returned Pi/logPi/q; same absolute tolerance",
+    "original_objective_and_positive_log_masses": "Required finite, preserved; underflow limitations flagged",
+    "column_residual": "Diagnostic for soft; equality requirement for separate hard solver",
+    "failed_acceptance": "Slot unavailable, no parameter rescue/restart",
+    "readout": "t=diag(mu)^-1 Pi r",
+    "same_nu_ROW": "softmax(lognu-cost/tau)r at kappa0",
+    "HARD": "Separate equality q=nu solver, same inputs; finite huge kappa forbidden as substitute"
+  },
+  "convex_outer_head": {
+    "sigma": "Patient-equal native fraction SD on F; floor1e-6",
+    "mean_y_F": "Patient-equal native valid-fraction mean on F",
+    "raw_final_distinction": "Save pure t and5000*a transpose*t; fitted preclip t+sigma psi w; deployment field clip to[0,1]",
+    "prediction": "f=clip(t+sigma psi w,0,1); output5000*f",
+    "objective": "mean_p mean_valid_i[((t+sigma psi w-y)/sigma)^2]+mean_available_gradient_p[((a transpose(t+sigma psi w-y))/(sigma*norm2(a)))^2]+lambda*norm2(w)^2",
+    "site_vs_report_averaging": "Separate patient-equal means;H1 only site term",
+    "all_coefficients_penalized": true,
+    "solver": "Cholesky weighted normal equations, one solve",
+    "final_normal_gradient_gate": "norminf(Hw-h)/(1+norminf(h))<=1e-9; recompute finite final objective and output",
+    "iterative_candidate_outer_optimizer_calls": 0,
+    "candidate_implicit_transport_gradient": false,
+    "residual_breaks_raw_reference_range": true,
+    "clipping_fraction_saved": true
+  },
+  "arms": [
+    {
+      "id": "SOFT_RESIDUAL",
+      "role": "Candidate",
+      "raw_field": "Soft coupling t",
+      "head": "Shared77-dim ridge residual"
+    },
+    {
+      "id": "ROW_RESIDUAL",
+      "role": "Primary independent rival",
+      "raw_field": "Same-nu kappa0 weighted row",
+      "head": "Shared77-dim ridge residual"
+    },
+    {
+      "id": "HARD_RESIDUAL",
+      "role": "Primary independent rival",
+      "raw_field": "Same-nu hard equality columns",
+      "head": "Shared77-dim ridge residual"
+    },
+    {
+      "id": "NU_BOUNDED_MEAN_DIAGNOSTIC",
+      "role": "Independent attribution diagnostic, not primary efficacy opponent",
+      "raw_field": "clip(t_ROW+d,minr,maxr), mu transpose field=nu transpose r",
+      "head": "Shared77-dim ridge residual"
+    },
+    {
+      "id": "LEARNED_GLOBAL_BIAS",
+      "role": "Primary independent strong rival; never reads candidate Pi/q",
+      "raw_field": "Row-softmax(lognu-c/tau+v_k transpose B[1;g_scaled])r",
+      "head": "Shared77-dim ridge residual, variable projection"
+    },
+    {
+      "id": "REFERENCE_CONTEXT",
+      "role": "Primary independent strong whole-image/context/report-weighted common-field rival",
+      "raw_field": "Weighted ROW offset",
+      "head": "81-dim psi_ref=[psi,W_1*r_1,...,W_4*r_4], same convex site+report loss"
+    },
+    {
+      "id": "DIRECT_SEMANTIC_REPORT",
+      "role": "Primary independent strong fixed-query adaptation; no common-field promise",
+      "raw_field": "a transpose t_ROW offset",
+      "head": "90-dim h=[a transpose psi,a transpose(W diag(r)),g,nu transpose r,minr,maxr]",
+      "objective": "mean_available_p[((a transpose t_ROW+sigma*h transpose theta-a transpose y)/sigma)^2]+lambda*norm2(theta)^2",
+      "prediction": "clip fraction slope to[sum negative a,sum positive a], scale5000",
+      "solver": "Cholesky, same final normal-gradient gate"
+    },
+    {
+      "id": "Q_BOUNDED_MEAN_ABLATION",
+      "role": "Candidate-dependent attribution ablation, not independent rival",
+      "raw_field": "clip(t_ROW+d,minr,maxr), mu transpose field=q_SOFT transpose r",
+      "head": "Shared77-dim ridge residual",
+      "soft_solver_cost": "Required for each input/tau; candidate shared solves tagged and charged; not solver-free"
+    }
+  ],
+  "mean_diagnostics": {
+    "constant_mean_null_fields": [
+      "t_ROW+(nu transpose r-mu transpose t_ROW)",
+      "t_ROW+(q_SOFT transpose r-mu transpose t_ROW)"
+    ],
+    "extra_fits": 0,
+    "raw_gradient_identity": "a transpose 1=0 so both corrections leave raw slope exactly unchanged",
+    "bounded_projection": "Bisection d bracket[minr-max(t_ROW),maxr-min(t_ROW)], max100 iterations, mean residual<=1e-12; if r constant, return constant and verify equality",
+    "bounded_gradient_effect": "Clipping only; record clipped fraction",
+    "post_residual_fit_equivalence": "Not implied; training losses/refitting may differ",
+    "self_consistent_candidate_bias_row": "Fixed-input exact identity diagnostic; not fit/rival"
+  },
+  "global_bias_optimizer": {
+    "B_shape": [
+      11,
+      7
+    ],
+    "B_parameters": 77,
+    "atom_descriptor": "v=[prototype/6,clip((r-mean_y_F)/sigma,-6,6)/6]",
+    "global_descriptor": "[1,meanPC1/6,meanPC2/6,tumor_fraction,connective_fraction,anchored_tumor_fraction,mean_depth]",
+    "B_bounds": [
+      -2,
+      2
+    ],
+    "init": "All zeros, one start",
+    "objective": "Variable-projected exact site+report J plus lambda*norm2(B)^2; analytic envelope gradient, no candidate output",
+    "derivative": "d(t_i)/d(b_k)=W_ik*(r_k-t_i); chain v/g, both loss terms, add2lambda B",
+    "solver": "scipy L-BFGS-B, existing runtime, float64 CPU",
+    "maxiter": 1000,
+    "maxfun": 2000,
+    "maxls": 20,
+    "ftol": 1e-12,
+    "gtol": 1e-06,
+    "every_objective_gradient_call_counted": true,
+    "final_acceptance": "Fresh exact ridge solve, finite objective/output; norminf(B-clip(B-gradient,-2,2))<=1e-6; normal-equation gate also passes",
+    "stationary_not_global_nonconvex_optimum": true,
+    "any_nonconverged_slot": "Whole comparison UNCERTAIN_OPTIMIZATION; retain adverse/unavailable slots; positive efficacy advancement blocked; no omission/restart"
+  },
+  "budget": {
+    "outer_tasks": 8,
+    "configs_per_inner": 4,
+    "outer_refits_per_arm": 8,
+    "inner_fits_per_arm": 32,
+    "fits_per_arm": 40,
+    "candidate_plus_five_primary_rival_fits": 240,
+    "NU_diagnostic_fits": 40,
+    "Q_dependent_ablation_fits": 40,
+    "total_supervised_fit_cap": 320,
+    "reference_preparation_upper_bound": 120,
+    "soft_solve_upper_bound": 240,
+    "hard_solve_upper_bound": 240,
+    "lambda_independent_couplings_reused": true,
+    "shared_solver_cost_tagged_charged": true,
+    "bias_objective_gradient_call_upper_bound": 80000,
+    "candidate_Cholesky_calls": 40,
+    "nonbias_Cholesky_fits": 280,
+    "bias_variable_projection_inner_Cholesky_calls": "Every actual B evaluation plus final reevaluation counted, max80000+40; not treated as free fits",
+    "proposed_resource_caps": {
+      "wall_seconds": 1800,
+      "CPU_seconds": 1200,
+      "RSS_bytes": 2147483648,
+      "output_bytes": 33554432,
+      "invocations": 1,
+      "scientific_retry": 0,
+      "extra_configs": 0
+    },
+    "resource_caps_status": "Proposal requiring deterministic resource fixture before root card; not measured/authorized science runtime",
+    "cap_exhaustion": "Retain requested/unavailable slots; stop, no favorable completion claim"
+  },
+  "implementation_entry_before_science": [
+    "Verified primitive and numerical derivative fixtures for independent global-bias envelope",
+    "Declared feature/reference/patient lineage contracts",
+    "Passed new A-D zero-model headroom gate, outcome not viewed here",
+    "Root freezes separate method card including roles/menus/caps/strong-rival failure rule",
+    "Deterministic resource fixture fits actual caps; no install/server"
+  ],
+  "rights_and_claims": {
+    "source_pin": "85df7411b987a7dec3feff9718b869a7a82091ec",
+    "source": "Eight author individuals, one adaptive HER2ST source; H&E/pathologist external annotations, fixed assay catalog",
+    "license": "Deposited record CC BY4.0; pinned GitHub per-file/Zenodo member identity unresolved; authorized private local work only",
+    "primary_method": "Known Chizat semi-unbalanced scaling; source record reused, no new primary paper reading",
+    "pretraining_overlap": "Unknown/unverifiable",
+    "not_reproduction": [
+      "DeepSpot",
+      "TRIPLEX",
+      "SPARC"
+    ],
+    "not_claimed": [
+      "Novel transport primitive",
+      "Biological capacity identification",
+      "Real efficacy",
+      "Calibration",
+      "Confirmation",
+      "Physical distance/capture correction",
+      "Assay saving"
+    ]
+  },
+  "source_read_depths": [
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "read_depth": "Entire1-160, new-task recovery"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "9ff20051b00907f824c5f835ab9100f28312606526a883797f3d62cd19f3abb7",
+      "read_depth": "Entire PLAN4.53/1-94, new-task recovery"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "c90d049e85bd0944787d7f2eec5b579a1c33811d979bbd43a8cce0bba322ee40",
+      "read_depth": "D117 current top"
+    },
+    {
+      "path": "DECISIONS.md",
+      "sha256": "6466649107ed8c518cefd34c007405aeb229f79eb3837e42e08f40f969c7c71d",
+      "read_depth": "D117 current tail"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_TRANSPORT_NUMERICAL_SPEC_v001.md",
+      "sha256": "2ba26b52bebcbb2f2c87bffb854629ebbaf6b20faa1606c9d1f172ae62589229",
+      "read_depth": "Entire finite primitive/controls/learned-estimator proposal; prior primary attribution reused, no new primary full-paper reading"
+    },
+    {
+      "path": "src/m1_her2st_encoder.py",
+      "sha256": "34b919ac30ab7bfa5817799d33c29c314416a66b2f3878a1d5e7e341f31c146e",
+      "read_depth": "Entire source; existing extraction/identity/schema only, never run"
+    },
+    {
+      "path": "work/m1_encoder_full_v001/receipt.json",
+      "sha256": "5a9d3ae9a36157d6382d471d3086b614f5b5576af5c7e0503e1cbb0bdb547e4c",
+      "read_depth": "Whole metadata receipt; array paths/hashes/site counts only; no embedding array loaded"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/REG_FEEDBACK_REAL_CONTRACT_v001.md",
+      "sha256": "e0f1d908396cab5c492dc02677034f9e7dd3f545f6856c39c5e8afdb19560799",
+      "read_depth": "Immutable prior owned gradient/source contract reused; not changed"
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/REG_FEEDBACK_REAL_CONTRACT_v001.json",
+      "sha256": "50a378ff739e7e0b67d3872535d3a07666fdb20560a00baabd2ef247bd3ab6be",
+      "read_depth": "Immutable prior metadata/hash receipt reused; not changed"
+    }
+  ]
+}

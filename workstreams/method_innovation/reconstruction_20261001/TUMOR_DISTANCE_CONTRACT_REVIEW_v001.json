@@ -1,0 +1,488 @@
+{
+  "schema": "virtualst.tumor_distance_contract_review.v1",
+  "date": "2026-10-01",
+  "author": "/root/theory_readonly",
+  "independent_endpoint_author": false,
+  "independence": "reviewer did not originate this endpoint or implement tumor operator/measurement runner; prior REG evaluator authorship unrelated to new endpoint",
+  "model_setting": "gpt-6.1-sol / ultra inherited; independent runtime identity unavailable; no fallback",
+  "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "full_recovery": {
+    "mandate_sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+    "plan_version": "4.52",
+    "plan_sha256": "9ff20051b00907f824c5f835ab9100f28312606526a883797f3d62cd19f3abb7",
+    "agents_sha256": "dec48765891ca6931ddfd1c168ac35ee8734c0383913f30093b4e4e626f46044"
+  },
+  "source_hashes": {
+    "src/m1_tumor_distance.py": "32b7ad392dc28b486e1c248ec5338c35e77b1e73fe5a2bc5c560820e6af551f5",
+    "tests/test_m1_tumor_distance.py": "6f5d6f5f2acc961fd900cae85e1546843f78735382522cfb7124b6235a5b4f03",
+    "src/run_m1_tumor_gradient_measurement.py": "13a59dc3bbaf6818380372d7423d0c2b998043c4cfbf7e7dada6fb92d1e1071d",
+    "src/m1_her2st_geometry.py": "810e38e6ca1ecb5f3a8987e71ceda7715e3cffa03549227956dacbf2a0c83d20",
+    "src/m1_her2st_data.py": "ee0d1062887e5d8c0844fb9f5c616b03be1e152974852ef0a1a5c1ef3e65d85a",
+    "src/m1_count_measurement.py": "8cdf3f2f6c9b297080bce98e8e5102352649ed93407646f346e306048c604245",
+    "manifests/m1_her2st_geometry_v001.json": "e392ab82351c14744384e434d9c8a3d84220ac299a2b3ffadf85da8dd43bc01f",
+    "manifests/m1_her2st_panel_roles_v001.json": "5eb02a85929e256326cc66605e8b564afdbd28822b8b75cffb85305fccc65f37"
+  },
+  "primary_HE_annotation_source": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260929\\endpoint\\HER2ST_original_PMC8516894.xml",
+    "sha256": "0cb0892535b4f426c8622a3e8c7a2b8813351765ec8ca75ff15c5b8f56d14110",
+    "read_depth": "Sec3 annotation paragraph and cached author README/ST-pat labels README; not full article in this review"
+  },
+  "reconstruction_method": "selection/label joins independently rebuilt from TSV; cardinal graph independently rebuilt from integer grid; SciPy sparse unweighted shortest paths independently compared with source deque BFS; no load_geometry/raw count file call",
+  "records": [
+    {
+      "section": "A1",
+      "native_sites": 348,
+      "tumor_sites": 284,
+      "seed_sites": 17,
+      "anchored_tumor_sites": 284,
+      "measured_support_sites": 282,
+      "unanchored_tumor_sites": 0,
+      "missing_count_anchored_sites": 2,
+      "dmax_hops": 13,
+      "geometry_available": true,
+      "unavailable_reason": null,
+      "measured_anchor_sites": 17,
+      "measured_interior_sites": 265,
+      "Sxx": 18.19155231021025,
+      "zero_coefficient_sites_in_S": 0,
+      "operator_sha256": "b18413a7f3ae8c512607fa31fa73ab46994de6899cf30cc2e8c78d6e94ff0aac",
+      "ordered_geometry_fingerprint": "64038f0ce72224b28f7fdf551d2e12067bdd79526001d1473308e449cfff80bb",
+      "measured_support_ids_sha256": "b235255c71183589d15f13429534e11b9c7cf50ec41ca84fc9098e3452dbc1ae",
+      "count_ids_sha256": "be7695cc4e3d04b28a43961062a9e5eddb8674ea1c53316deaa3c99f29df0dc7",
+      "native_depth_sha256": "6de725409e787fde7ffb012cfa37573bf29dd780fd0a4c9e9f09c5e70382a066",
+      "source_identities": [
+        {
+          "kind": "selection",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260930\\her2st_metadata\\data\\ST-spotfiles\\A1_selection.tsv",
+          "sha256": "e5f79223be2ea2aebb082c4759059ab7079b0132052d0944209048ac57788c5d",
+          "pass": true
+        },
+        {
+          "kind": "labels",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260930\\her2st_metadata\\data\\ST-pat\\lbl\\A1_labeled_coordinates.tsv",
+          "sha256": "23a0a68dccd54a8397ea4066994edb7110e88373d5b3bc6e35254dda9253fa5f",
+          "pass": true
+        },
+        {
+          "kind": "he_image",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260929\\her2st_cohort_inputs\\A1\\9769_C1_HE_small.jpg",
+          "sha256": "c68f5b572845eb18f818979479a6afe53f7a223836c2021b9b6092636e138001",
+          "pass": true
+        },
+        {
+          "kind": "count_ids_metadata",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260929\\her2st_cohort_inputs\\A1\\A1_spot_ids.json",
+          "sha256": "6d2eccc295c0c04a7b15a6944e2b9cd45a21c21785aa5400a8b03c47fca111c2",
+          "pass": true
+        }
+      ],
+      "old_geometry_output_sha256": "5ec81799a3b2914dbe804bc7e7ca37bc2b2eef1e7a6bfe4f34fd6a8540ada9aa",
+      "old_geometry_contract_sha256": "6393d9e373b6dd2ba102cfcaa727205f386ea57cc02034cd01faa8b131eba275",
+      "count_ID_basis": "author-derived ID-only JSON; no numeric payload"
+    },
+    {
+      "section": "B1",
+      "native_sites": 295,
+      "tumor_sites": 63,
+      "seed_sites": 10,
+      "anchored_tumor_sites": 63,
+      "measured_support_sites": 63,
+      "unanchored_tumor_sites": 0,
+      "missing_count_anchored_sites": 0,
+      "dmax_hops": 8,
+      "geometry_available": true,
+      "unavailable_reason": null,
+      "measured_anchor_sites": 10,
+      "measured_interior_sites": 53,
+      "Sxx": 4.308035714285713,
+      "zero_coefficient_sites_in_S": 0,
+      "operator_sha256": "47db3a85288a0552bd396fdd5607cdd3f9c7ae5d3067ee0077975223c47d646f",
+      "ordered_geometry_fingerprint": "e9cd88eab58a77e76ec0695c05f7c6a22c0bfb92fcd7cdabe05a8e18cd6e4de2",
+      "measured_support_ids_sha256": "3412c952b6f910ee50253f7a34eaa94453de7f4c22e4d976b296628f43a0ebe8",
+      "count_ids_sha256": "8121c2b6a9b187ec3b2f949685eb88c3353baf015a694bb488d71da30e2d8483",
+      "native_depth_sha256": "bbc107e183d4b7f0b2657779ffd0fb9bf898aab23722f9de1285850f89631ab8",
+      "source_identities": [
+        {
+          "kind": "selection",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\data\\HER2ST\\85df7411b987a7dec3feff9718b869a7a82091ec\\B1\\B1_selection.tsv",
+          "sha256": "7ea9963677db80199db928d763b0b34ea1015fb7452e85ac7b21d42ee15c3875",
+          "pass": true
+        },
+        {
+          "kind": "labels",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260929\\endpoint\\her2st_B1_labeled_coordinates.tsv",
+          "sha256": "f7050caa71c47a4c95fcca2a7f29560d387310877b1c9e4a54f841059db837ee",
+          "pass": true
+        },
+        {
+          "kind": "he_image",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\data\\HER2ST\\85df7411b987a7dec3feff9718b869a7a82091ec\\B1\\BT10737_C1_HE.jpg",
+          "sha256": "be789a0788020cc199872dc860263becd415f24d1d020c621f99130581f9247e",
+          "pass": true
+        }
+      ],
+      "old_geometry_output_sha256": "fa1b5762e1a714d6fd9faa4eafb5232ff39773aa9eb6de4868c79dd14cfb3367",
+      "old_geometry_contract_sha256": "8c983b3d74084bd42d5ecc53dcaebdeaaceb38be680227a8837aee54bc50bc34",
+      "count_ID_basis": "hash-bound previously cached B1_geometry.json ID/presence metadata; raw RNA file not opened/refreshed"
+    },
+    {
+      "section": "C1",
+      "native_sites": 177,
+      "tumor_sites": 128,
+      "seed_sites": 9,
+      "anchored_tumor_sites": 128,
+      "measured_support_sites": 127,
+      "unanchored_tumor_sites": 0,
+      "missing_count_anchored_sites": 1,
+      "dmax_hops": 12,
+      "geometry_available": true,
+      "unavailable_reason": null,
+      "measured_anchor_sites": 9,
+      "measured_interior_sites": 118,
+      "Sxx": 10.448709536307963,
+      "zero_coefficient_sites_in_S": 0,
+      "operator_sha256": "f92175bb206761543446a51acfba417b37a1d10bfdff7f9ef638b0df976088c3",
+      "ordered_geometry_fingerprint": "67f734eb978a04ab2a051d2c5b80e9cf2c78c8537677841918012887ea26b759",
+      "measured_support_ids_sha256": "0d4a3912f0f921f792126276300b784f0117beae64f6bf6e4b33cbc55f69ef14",
+      "count_ids_sha256": "f2ab6e840ac322c34b20f4659679edf4b0da6a4d33c8223035f7274b5e64a335",
+      "native_depth_sha256": "8e0ae766b4daaef85814764283d1b61a52df52f616f99033a2c7cfa4977e9846",
+      "source_identities": [
+        {
+          "kind": "selection",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260930\\her2st_metadata\\data\\ST-spotfiles\\C1_selection.tsv",
+          "sha256": "9a5187c98d2c312064057d3bad192d4a19105b5135ff2b68f5e4547cade0954d",
+          "pass": true
+        },
+        {
+          "kind": "labels",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260930\\her2st_metadata\\data\\ST-pat\\lbl\\C1_labeled_coordinates.tsv",
+          "sha256": "41b6e1bbb1031480d969e725e739971cb39dbdb6e2b6d662d585bebacf093040",
+          "pass": true
+        },
+        {
+          "kind": "he_image",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260929\\her2st_cohort_inputs\\C1\\5714_HE_BT_C1.jpg",
+          "sha256": "9136e4b16272168d66ffc5e1e9790f55fd7a836e145f69ea2e49f5a466203942",
+          "pass": true
+        },
+        {
+          "kind": "count_ids_metadata",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260929\\her2st_cohort_inputs\\C1\\C1_spot_ids.json",
+          "sha256": "066083a46c23686869218c826d911e2a252f13148b096a864d5cab06b3ba27d3",
+          "pass": true
+        }
+      ],
+      "old_geometry_output_sha256": "b7cd8a10e56d539b9a4dbb4f2866cfa0f17b07a832622726a0dd42ba8697b8a1",
+      "old_geometry_contract_sha256": "712929239aa3dc29b9df3893fd795a934ef73cd84bad08b48f7e127cd868e7b9",
+      "count_ID_basis": "author-derived ID-only JSON; no numeric payload"
+    },
+    {
+      "section": "D1",
+      "native_sites": 309,
+      "tumor_sites": 140,
+      "seed_sites": 27,
+      "anchored_tumor_sites": 140,
+      "measured_support_sites": 139,
+      "unanchored_tumor_sites": 0,
+      "missing_count_anchored_sites": 1,
+      "dmax_hops": 7,
+      "geometry_available": true,
+      "unavailable_reason": null,
+      "measured_anchor_sites": 27,
+      "measured_interior_sites": 112,
+      "Sxx": 8.736455733372486,
+      "zero_coefficient_sites_in_S": 0,
+      "operator_sha256": "8ee93a11c45050e2b14dc465d6f18414c78084f01065075087f326d1c71db325",
+      "ordered_geometry_fingerprint": "f70a2ab73a29ced091c254a6fb3792a2728e9cbcc86d536966417fb6e9a7fe02",
+      "measured_support_ids_sha256": "6cf8413c64b1a6602c26ef2d8c7d3db90812d5a79b9e9e2c460278c2eaa451a1",
+      "count_ids_sha256": "c83236a7b4a1dad3cf48a7c1cffc062f47c09d672f7fb05917ba80e3466a8ba1",
+      "native_depth_sha256": "af9e11f232a3d2d53ac2233f76c25d2ed205fde37ec60f24a8faab2425bf7cd2",
+      "source_identities": [
+        {
+          "kind": "selection",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260930\\her2st_metadata\\data\\ST-spotfiles\\D1_selection.tsv",
+          "sha256": "7ba7843b52ddc2b147ee968fe9466a5d1fa0d884b51def292ce340d88da034eb",
+          "pass": true
+        },
+        {
+          "kind": "labels",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260930\\her2st_metadata\\data\\ST-pat\\lbl\\D1_labeled_coordinates.tsv",
+          "sha256": "c8bf26103d1aac42611d9c85ba3db9c596b9a80ec045ca9b246b8d14d8b3c20f",
+          "pass": true
+        },
+        {
+          "kind": "he_image",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260929\\her2st_cohort_inputs\\D1\\10426_HE_BT_C1.jpg",
+          "sha256": "1d2eafcfce046921fe112d02b1fcbb1e076f087d681ef8025318c79af57e8123",
+          "pass": true
+        },
+        {
+          "kind": "count_ids_metadata",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260929\\her2st_cohort_inputs\\D1\\D1_spot_ids.json",
+          "sha256": "7895723605c07dc45cfc191aa04a3bb43f04796008e308c0c01d196997b13ebb",
+          "pass": true
+        }
+      ],
+      "old_geometry_output_sha256": "7f96511e18ffce36095b061a6d530acac69657a0640b3e6c42722c1c9e75d611",
+      "old_geometry_contract_sha256": "3081ab61e64586953b56ddea735e590553aca8c89b8d7a9e2a8bf03ae590bce0",
+      "count_ID_basis": "author-derived ID-only JSON; no numeric payload"
+    },
+    {
+      "section": "E1",
+      "native_sites": 587,
+      "tumor_sites": 340,
+      "seed_sites": 4,
+      "anchored_tumor_sites": 61,
+      "measured_support_sites": 61,
+      "unanchored_tumor_sites": 279,
+      "missing_count_anchored_sites": 0,
+      "dmax_hops": 9,
+      "geometry_available": true,
+      "unavailable_reason": null,
+      "measured_anchor_sites": 4,
+      "measured_interior_sites": 57,
+      "Sxx": 5.440599069014371,
+      "zero_coefficient_sites_in_S": 0,
+      "operator_sha256": "4209dbc7f8243564f1815457535667a9139da2393478a3d4f7bb0695fc60bc9a",
+      "ordered_geometry_fingerprint": "7b042be8767005ef594e870605230d154a55cf086f52e6968f72d71a17cc0f87",
+      "measured_support_ids_sha256": "7d9dc5e76df192f81918f5c728d7e09be13ee5590c60b5dcff4a755ecd597ee5",
+      "count_ids_sha256": "647a873329a183dec112bc35d34687eaf4df0e4072c7290a34b5e3cb15a07845",
+      "native_depth_sha256": "cb1b1866ec2f78fa109c9ff371cc030149a5789e73c3a4bc5ab345f63f2c01f9",
+      "source_identities": [
+        {
+          "kind": "selection",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260930\\her2st_metadata\\data\\ST-spotfiles\\E1_selection.tsv",
+          "sha256": "a979c36f6310fff965c96f05ad290ca322d88e400b5aed2a1139fdd6f0e2da92",
+          "pass": true
+        },
+        {
+          "kind": "labels",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260930\\her2st_metadata\\data\\ST-pat\\lbl\\E1_labeled_coordinates.tsv",
+          "sha256": "29db60fe5b306bb982fbd2bbdd1f9c60eedf90c6ac1d56bedd3c18ed5a369829",
+          "pass": true
+        },
+        {
+          "kind": "he_image",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260929\\her2st_cohort_inputs\\E1\\HE_BT23567_D2.jpg",
+          "sha256": "310c4994da1b9d824c7a3121a877ecbbae8e3689d99389b324faa63cb879f43d",
+          "pass": true
+        },
+        {
+          "kind": "count_ids_metadata",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260929\\her2st_cohort_inputs\\E1\\E1_spot_ids.json",
+          "sha256": "081ca21ac0fad35e49c4be83f60c0d64b0c94b5e6b3b8b8503cfda74a0ec9b1a",
+          "pass": true
+        }
+      ],
+      "old_geometry_output_sha256": "4619d7ae586f67b9a399e25c2e2583a905f2910f6018cef258baa3d6415f627d",
+      "old_geometry_contract_sha256": "bd02fd9fefa44d5e27e68cf9db210c77aa1eeebcfa756a6f9f414bcab60a3762",
+      "count_ID_basis": "author-derived ID-only JSON; no numeric payload"
+    },
+    {
+      "section": "F1",
+      "native_sites": 691,
+      "tumor_sites": 577,
+      "seed_sites": 55,
+      "anchored_tumor_sites": 577,
+      "measured_support_sites": 577,
+      "unanchored_tumor_sites": 0,
+      "missing_count_anchored_sites": 0,
+      "dmax_hops": 17,
+      "geometry_available": true,
+      "unavailable_reason": null,
+      "measured_anchor_sites": 55,
+      "measured_interior_sites": 522,
+      "Sxx": 29.649181723867038,
+      "zero_coefficient_sites_in_S": 0,
+      "operator_sha256": "776e20f1504e97d37c59388bcff79ef562a0f5777d9013f205d287d9175742da",
+      "ordered_geometry_fingerprint": "de71d5acc33b063c6f8c69d6c352957a198c45410fb1d20b3f545c7d3c0a0043",
+      "measured_support_ids_sha256": "d70f3695c943db33d0ca0c98f85a1a66460762f7b477ff802fcb9a44af2bf4fd",
+      "count_ids_sha256": "0509b59fba97fde222866a877393657e1bdee63bb479a49c509d2b4adb2b92f2",
+      "native_depth_sha256": "7bd700ac3c3deb2ddeca1f47ddbcb6777bfdcb049257a7e29577a75662352374",
+      "source_identities": [
+        {
+          "kind": "selection",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260930\\her2st_metadata\\data\\ST-spotfiles\\F1_selection.tsv",
+          "sha256": "cf479a5812c317541c7f7d6a4ebf1bfd93b0a1ab3eef35a8da15b9e76164f2f4",
+          "pass": true
+        },
+        {
+          "kind": "labels",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260930\\her2st_metadata\\data\\ST-pat\\lbl\\F1_labeled_coordinates.tsv",
+          "sha256": "3b59970f0c6ba09d8e0fc9286ace2a295bf06d36c59684162b7a8aca0e021ec5",
+          "pass": true
+        },
+        {
+          "kind": "he_image",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260929\\her2st_cohort_inputs\\F1\\HE_BT23810_D2.jpg",
+          "sha256": "da8d070c7c389a0a56393482674f32f87bf752c950cda2a8d7421970bc60fbb1",
+          "pass": true
+        },
+        {
+          "kind": "count_ids_metadata",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260929\\her2st_cohort_inputs\\F1\\F1_spot_ids.json",
+          "sha256": "6ddf3658d804ce90265f8acc5dddbb704d6892c00b16074356accbeb1a8a106c",
+          "pass": true
+        }
+      ],
+      "old_geometry_output_sha256": "1d2e7acc96d9231691f4e565a19df61555d0e06d20159ba229bba6594393fb43",
+      "old_geometry_contract_sha256": "6ebf2ead2b82dbe917ba184bfb794572524f325bf3c851d883da0fee60a2a3b8",
+      "count_ID_basis": "author-derived ID-only JSON; no numeric payload"
+    },
+    {
+      "section": "G2",
+      "native_sites": 467,
+      "tumor_sites": 140,
+      "seed_sites": 38,
+      "anchored_tumor_sites": 140,
+      "measured_support_sites": 140,
+      "unanchored_tumor_sites": 0,
+      "missing_count_anchored_sites": 0,
+      "dmax_hops": 8,
+      "geometry_available": true,
+      "unavailable_reason": null,
+      "measured_anchor_sites": 38,
+      "measured_interior_sites": 102,
+      "Sxx": 10.862053571428568,
+      "zero_coefficient_sites_in_S": 0,
+      "operator_sha256": "ba4f162405f4908c72d8046a0bebe57b1b962a209659eb49cdabcaa09a882105",
+      "ordered_geometry_fingerprint": "e376d4ba08f1a0075466f13a38f02ece4f26c3388f9a4ff791b015badef11932",
+      "measured_support_ids_sha256": "acdb8e9d1276850f1909743c198c1c1a0d4e5f208d48fe4e6e9233edd445151a",
+      "count_ids_sha256": "763b48f282bda322cf511a3348a8c95015f358cdc595bf14eb37c6078d235f0e",
+      "native_depth_sha256": "b10c09f55da16fbb6cbbb5fcf7fe51d5f0461d073f1d0f62588280f4c0e4ac5c",
+      "source_identities": [
+        {
+          "kind": "selection",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260930\\her2st_metadata\\data\\ST-spotfiles\\G2_selection.tsv",
+          "sha256": "abae30bb6f434cb2aae34b8ef56da6b613c840d48c49279d55f4600ad496245c",
+          "pass": true
+        },
+        {
+          "kind": "labels",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260930\\her2st_metadata\\data\\ST-pat\\lbl\\G2_labeled_coordinates.tsv",
+          "sha256": "8466275647ad125569ee94d099cc7b78c15028968ba1dd267a85a81c001a16ff",
+          "pass": true
+        },
+        {
+          "kind": "he_image",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260929\\her2st_cohort_inputs\\G2\\HE_BT23903_C2a.jpg",
+          "sha256": "9e893177b2e38defdf5b9c49dce82385344e6542665aa57960a62e1ef111f7fb",
+          "pass": true
+        },
+        {
+          "kind": "count_ids_metadata",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260929\\her2st_cohort_inputs\\G2\\G2_spot_ids.json",
+          "sha256": "f5e6db48a7096fec7fac7ec033b69df4b43df9384078d7d12c70faa0ec466028",
+          "pass": true
+        }
+      ],
+      "old_geometry_output_sha256": "48c12a88b9b95e91b057a502b34fca45dc42404ce71db5832af2136e6fd3f40f",
+      "old_geometry_contract_sha256": "333ab7a8434b1dc053101aacb868f50f74900af3b58a593b5adb90fff961b037",
+      "count_ID_basis": "author-derived ID-only JSON; no numeric payload"
+    },
+    {
+      "section": "H1",
+      "native_sites": 613,
+      "tumor_sites": 90,
+      "seed_sites": 0,
+      "anchored_tumor_sites": 0,
+      "measured_support_sites": 0,
+      "unanchored_tumor_sites": 90,
+      "missing_count_anchored_sites": 0,
+      "dmax_hops": 0,
+      "geometry_available": false,
+      "unavailable_reason": "no_tumor_connective_anchor",
+      "measured_anchor_sites": 0,
+      "measured_interior_sites": 0,
+      "Sxx": null,
+      "zero_coefficient_sites_in_S": null,
+      "operator_sha256": null,
+      "ordered_geometry_fingerprint": "aca77ffaab9d0f463b03a20139c42d7c1c10c7cd54198a9c8f2a17f85d7f83e1",
+      "measured_support_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "count_ids_sha256": "a59d4d207d37ce1d9827fce4e5fee5792bb9d583262ce4800ba78ddde42beebc",
+      "native_depth_sha256": "7ef8919506a824be1ea102fcba5ab2eb05901959f262ae9f8c18b1447da58d8c",
+      "source_identities": [
+        {
+          "kind": "selection",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260930\\her2st_metadata\\data\\ST-spotfiles\\H1_selection.tsv",
+          "sha256": "fc9cc5bad3a1e26e48f435696259df38b500042a9565486c15fd37ab7d8f9ed6",
+          "pass": true
+        },
+        {
+          "kind": "labels",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260930\\her2st_metadata\\data\\ST-pat\\lbl\\H1_labeled_coordinates.tsv",
+          "sha256": "b65cbc99ed7a01281bc2eb87be87b902312e47ca91bc1f00ff351489b78434c3",
+          "pass": true
+        },
+        {
+          "kind": "he_image",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260929\\her2st_cohort_inputs\\H1\\HE_BT24044_D2.jpg",
+          "sha256": "7ad6ea7a5c9bb63b7b10a0cf49cd0ec6efb3c0a0481483844b4e428f13bc0d4b",
+          "pass": true
+        },
+        {
+          "kind": "count_ids_metadata",
+          "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_20260929\\her2st_cohort_inputs\\H1\\H1_spot_ids.json",
+          "sha256": "548c2dc9b09e8aaf228888a6abc5e3c0473e061d35631df7551517f8b8f72d04",
+          "pass": true
+        }
+      ],
+      "old_geometry_output_sha256": "8a29db48b8b1668301d1b43f172df9f4f39f16017fbb8f65669b0cdc6a62f0bd",
+      "old_geometry_contract_sha256": "0280acab7f833b90bc4eb35823c8cde168b51450e3c080ca9c0a850fb0b6239e",
+      "count_ID_basis": "author-derived ID-only JSON; no numeric payload"
+    }
+  ],
+  "all_checks_pass": true,
+  "check_count": 3658,
+  "failed_checks": [],
+  "working_measurement": {
+    "numerator": "C_CD3D+C_TRAC",
+    "eligible_L": "sum over entire published catalog; section-specific catalog",
+    "z": "5000*C/L",
+    "site_variance_unbiased": "5000^2*C*(L-C)/(L^2*(L-1))",
+    "report": "tau=sum_S a_i*z_i",
+    "report_variance": "v=sum_S a_i^2*site_variance",
+    "zero_corrected_signal": "tau^2-v",
+    "assumptions": [
+      "conditional C_i|L_i,pi_i Binomial",
+      "conditional independence across sites",
+      "operator and S fixed before values",
+      "both numerator genes distinct members of denominator catalog"
+    ],
+    "validity": "all needed S rows, including exactly-zero coefficients, require finite nonnegative integer counts with 0<=C<=L and L>1; any needed invalid row makes entire report unavailable, without refreezing/renormalization"
+  },
+  "prospective_fit_only_screen": {
+    "sections": [
+      "A1",
+      "B1",
+      "C1",
+      "D1"
+    ],
+    "invocations": 1,
+    "models": 0,
+    "conditions": [
+      "at least2 available",
+      "patient-equal mean(tau^2-v)>0",
+      "at least2 abs(tau)>2sqrt(v)"
+    ],
+    "E_H_values_opened": false,
+    "release_by_this_review": false
+  },
+  "source_review_findings": {
+    "operator_blocker": false,
+    "runner_blocker": false,
+    "support_validity": "new runner checks all measured_support before report_observation uses a!=0",
+    "privacy_boundary": "read_truth source inspected only, never invoked; incidental old4marker outputs/log-expression are unused by new runner beyond first2 marker_counts and library_totals",
+    "B1_ID_limitation": "cached hash-bound count-presence metadata reused; no independent raw RNA first-field refresh",
+    "resource_plan": "runner guards source hashes/exclusive journal/failure; actual new card/pilot are root-owned dependencies; no performance evidence from review"
+  },
+  "scientific_limits": [
+    "external H&E pathology annotations are additional shared deployment information",
+    "relative depth hop-normalized across anchored tumor, not measured physical distance",
+    "RNA localization gradient is not T-cell count, clinical immune exclusion or causal invasion",
+    "unanchored E1/H1 tumor retained without defined depth; H1 primary unavailable",
+    "all HER2ST already adaptive one-source individuals; no confirmation upgrade",
+    "working variance omits biological, capture, background, catalog and cross-site covariance error",
+    "no RNA values, fit, download, code/core/Git mutation or card release"
+  ]
+}

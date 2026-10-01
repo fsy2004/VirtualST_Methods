@@ -1,0 +1,72 @@
+{
+  "schema": "virtualst.bounded_repaired_resource_budget.v2",
+  "recorded_utc": "2026-10-01T08:11:09.154120+00:00",
+  "owner": "01a0f525-5355-7d61-a950-b38cc6fddf7f",
+  "status": "NEW_PROSPECTIVE_REPAIR_EVALUATION_CAPS_PENDING_FINAL_SOURCE_REVIEW_CARD",
+  "inputs": {
+    "workstreams/method_innovation/reconstruction_20261001/BND_RESOURCE_FIXTURE_v001.json": "51697a01ce7077086a13ddd00ac1bf0f63dd63fc7bff052eb818dac710eafb8b",
+    "workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_REAL_FAILURE_v001.json": "2b2ae8fde00012d28427bcf5087547a712a09761fd430be10d274225a6e46341"
+  },
+  "actual_measures": {
+    "toy_models": 14,
+    "toy_wall": 8.25,
+    "toy_CPU": 0.84375,
+    "toy_OS_peak": 460079104,
+    "real_V1_fit_attempts": 17,
+    "real_V1_wall": 43.671999999991385,
+    "real_V1_CPU": 6.34375,
+    "real_V1_OS_peak": 632631296,
+    "real_V1_output_bytes": 1059866
+  },
+  "wall_cap_seconds": 1800,
+  "cpu_cap_seconds": 1200,
+  "memory_cap_bytes": 2147483648,
+  "output_cap_bytes": 33554432,
+  "unique_supervised_fit_cap": 252,
+  "task_scoped_fit_cap": 280,
+  "opportunity_slot_cap": 280,
+  "numerical_call_caps": {
+    "preparation_attempts": 15,
+    "PCA_fits": 15,
+    "center_preparations": 15,
+    "lloyd_updates": 300,
+    "model_fit_invocations": 252,
+    "prediction_invocations": 280,
+    "image_transformations": 378,
+    "partition_evaluations": 476,
+    "partition_cache_hits": 252,
+    "box_solver_calls": 108,
+    "box_iterations": 108000,
+    "box_fresh_validations": 108,
+    "unrestricted_direct_linear_solves": 108,
+    "linear_fresh_validations": 108,
+    "CE_fit_calls": 36,
+    "CE_Newton_iterations": 3600,
+    "CE_linear_solves": 3600,
+    "CE_gradient_evaluations": 3636,
+    "CE_Hessian_evaluations": 3600,
+    "CE_objective_evaluations": 75600,
+    "CE_backtracking_trials": 72000,
+    "CE_fresh_gradient_validations": 36
+  },
+  "invocations": 1,
+  "scientific_retries": 0,
+  "re_adoption_basis": "NEW finite repaired evaluation, same numerical values prospectively re-adopted from actual14toy+17realpartial and explicit full252fit/15prep/280pred inventory. Every preserved17fit charged separately; total269real fitattempts if repaired card completes. One additional disclosed computation-repair evaluation invocation, zero further retries. No result/threshold/menu/source/PCA/solver change beyond removing contradictory exact-bound guard; v2 code diff and unitcost invariance require independent acceptance. Original V1 CLOSED, never resumed.",
+  "inventory_derivation": "7uniqueinnerF*6+8outerF*7=98 Fimage transforms;2alpha*98=196 Fpartitionevaluations;plus<=280pred gives378transforms/476partitions.15*20Lloyd.3boxed/3linear/1CE arm*36fits. CE100Newton/20trials;2100objperfit cap. Cachehitsupper252. Historical310fits/counters/resources separate.",
+  "storage_basis": "Actual16savedmodel NPZ around53k each plus20fields1-3k each; full252model +280field +JSON journals comfortably within32MiB by conservative inventory. Different fields/model shapes and boundary serialization observed during actual audit; no absolute size guarantee.",
+  "source_condition": "learner_v2 only removes redundant strict coefficient bound predicates; unchanged fit/prep/prediction loops, solver calls and all numericalcap categories. Rootrunner_v2 import-only change. Independent final review must confirm exact diffs before prospective card. No fresh resource fixture or diagnostic real refit.",
+  "guard_limits": "Same call/file boundary guards, not hard OS preemption; startup/sourcehashverification counts. Failure serialization overhead and terminal exit/failure priority independently audited.",
+  "shared_repairs": {
+    "used_after_this_repair": 2,
+    "cap": 2,
+    "no_further_package_repairs": true
+  },
+  "root_v2_locks": {
+    "src/run_m1_bounded_partition_real_v2.py": "afaf608d9ccd7b9791efa15f7de4e8f0fa0b5fdf42c0738eeadadee3a8011c15",
+    "protocols/M1_BOUNDED_PARTITION_REAL_v002.md": "3992ca8451d9e2512cd26d7a1ac9abf599f07bb18c7e4f35ade1070571c713cd"
+  },
+  "new_real_v2_fits_so_far": 0,
+  "new_real_v2_numeric_input_reads_so_far": 0,
+  "extra_fixture_runs": 0,
+  "independent_efficacy_claim": false
+}

@@ -271,3 +271,13 @@ tests/test_m1_bounded_partition_runner.py -text
 literature/innovation_20261001/root_bounded_partition_read_v001.md -text
 workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_FIELD_DESIGN_v001.json whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
 workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_FIELD_DESIGN_v001.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# D126 final guard repair and current primary-read byte preservation.
+src/m1_bounded_partition_learner_v2.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+src/run_m1_bounded_partition_real_v2.py -text
+tests/test_m1_bounded_partition_roundoff_v2.py -text
+literature/innovation_20261001/root_cgl_transfer_read_v002.md -text
+literature/innovation_20261001/ai_coherent_gradient_primary_read_v001.md -text
+literature/innovation_20261001/cs_coherent_gradient_primary_read_v001.md -text
+# Frozen author repair MD has one historical whitespace-only line; retain its hash.
+workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_ROUNDOFF_REPAIR_v002.md whitespace=-blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

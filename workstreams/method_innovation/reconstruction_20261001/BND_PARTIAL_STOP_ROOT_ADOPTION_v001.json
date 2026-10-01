@@ -1,0 +1,60 @@
+{
+  "schema": "virtualst.bnd_partial_stop_adoption.v1",
+  "recorded_utc": "2026-10-01T08:50:59.671055+00:00",
+  "owner": "01a0f525-5355-7d61-a950-b38cc6fddf7f",
+  "decision": "D126",
+  "adoption": "STOP_UNCHANGED_ESTIMATOR_EXPANSION_CONDITIONAL_NECESSARY_GATE_FAILURE",
+  "original_run_status": "CLOSED_UNCERTAIN_COMPUTATION_NOT_EFFICACY",
+  "partial_history": {
+    "fits": 17,
+    "converged": 16,
+    "failed": 1,
+    "selections": 4,
+    "predictions": 20,
+    "preparations": 8
+  },
+  "certificate": {
+    "md": "workstreams/method_innovation/reconstruction_20261001/BND_PARTIAL_ADVANCE_FEASIBILITY_v001.md",
+    "md_sha256": "9b88c920e37232217986ffe64fe0e1fe0b1f3d72ceb0f2b305e915c0be5a2197",
+    "json": "workstreams/method_innovation/reconstruction_20261001/BND_PARTIAL_ADVANCE_FEASIBILITY_v001.json",
+    "json_sha256": "9243b78878f8790862876d8f71992bfd1b5d332ce16f0c7c2ce2c380987aece8"
+  },
+  "root_verification": "Full certificate MD and operative JSON read, both exact source diff bytes already checked, all29 pins verified current before core changes, exact scalar nonnegative lower bound checked; no arrays/forward/fits/tests. Internal review overlaps and conditional numeric-path premise retained.",
+  "necessary_gate": {
+    "fixed_V": 6,
+    "known_patient_losses": 3,
+    "candidate_MSE_lower_bound": "0.817205115547007030833333",
+    "ROW_MSE": "0.23006225293258906",
+    "ROW_90pct_threshold": "0.207056027639330154",
+    "strict_wins_maximum": 3,
+    "strict_wins_required": 4
+  },
+  "computational_repair": {
+    "accepted": true,
+    "source_learner_sha256": "a8bcde2748a7ca7d53b65a0f738b7ea208d22ac78ad80e291ad93586d3d61983",
+    "source_runner_sha256": "afaf608d9ccd7b9791efa15f7de4e8f0fa0b5fdf42c0738eeadadee3a8011c15",
+    "shared_toy_calls": 50,
+    "shared_call_cap": 128,
+    "repairs_used": 2,
+    "repair_cap": 2,
+    "extra_repair_permission": false
+  },
+  "unreleased_v2_evaluation": {
+    "card_created": false,
+    "invocations": 0,
+    "fits": 0,
+    "duplicate252_fit_expansion_closed": true,
+    "conditional_protocol_resource_draft_retained": true,
+    "prospective_budget": "workstreams/method_innovation/reconstruction_20261001/BND_REPAIRED_RESOURCE_BUDGET_v002.json",
+    "budget_sha256": "f33d142b95f48be5ab1738cb62cc4868a29c3c485535d9872c18343468698606",
+    "budget_status_at_creation_preserved_as_history": "PENDING_FINAL_SOURCE_REVIEW_CARD",
+    "budget_now_closed_uninvoked_by_D126": true
+  },
+  "limits": [
+    "No complete candidate MSE or all13 empirical gate.",
+    "Other six fresh arms unexecuted.",
+    "Accepted-path identity conditional on matching input/preparation/solver return; no universal bitwise fresh execution guarantee.",
+    "Seen adaptive one-source outcomes; no cause, calibration, biological confirmation or general H&E/partition impossibility."
+  ],
+  "next": "NEW_COHERENT_GRADIENT_RECONSTRUCTION:2 disjoint equation-or-closure records,1 critic,<=1 later learner selection; zero numerical release now."
+}

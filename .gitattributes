@@ -257,3 +257,7 @@ tests/test_m1_visium_reader.py -text
 protocols/M1_VISIUM_NO2A_MEASUREMENT_v001.md -text
 
 outputs/AUTONOMOUS_ROUND_20261001_v001.md -text
+
+# Exact prior whole-plan bytes retained for D112 reconstruction.
+archive/20261001_method_reconstruction/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archive/20261001_method_reconstruction/PLAN4.48_before_D112.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof

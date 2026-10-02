@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-10-01T23:25:53.713850+00:00",
+  "parent_entry": "COMPUTATIONAL_REPAIR_ENTRY_v002.json",
+  "parent_sha256": "b26f1576bc98438af60c8ad103d099463cf4e6089cc417ea595acf3ba1aaef86",
+  "status": "PRE_IMPLEMENTATION_CAP_CLARIFICATION_SUPERSEDES_ONLY_SEPARATE_STAGE_TOTAL_DERIVATION",
+  "reason": "Bothindependentcriticandauthor propose preservingcombined300iterations/800joint acrossfixeddual+primal stages. Rootadopts conservativecombinedcap beforeauthorrelease/source/numeric. Earlier600/1600 possibleaggregation inparent was neverexecuted/allocatedforreal andis superseded.",
+  "caps": {
+    "aggregate_optimizer_iterations_per_fit": 300,
+    "aggregate_joint_kernel_evaluations_per_fit": 800,
+    "final_dual_reconstruction_charged": true,
+    "primal_unique_kernel_evaluations": "Share remaining800 minusexecuteddual evaluations; objective/constraint/Jacobian requests/cachehits trackedseparately",
+    "primal_iterations": "Share remaining300 minusexecuteddual callbacks; zero allowance meanscomputationuncertainty withoutanotheroptimizer",
+    "ordinary_hardmax_optimizer_invocations": 2,
+    "native_radial_checks": 1,
+    "fresh_certificates": 1
+  },
+  "unchanged": "OnefinalNEWrepair2, sameobjective/no adaptivefail-triggeredrestart/no menu/gate/tolerance/featurenewbudget/RESOURCEreplay; B<=2targetedcallbacks/0oracles; finalsourceacceptNULL/noREAL."
+}

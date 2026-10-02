@@ -1,0 +1,26 @@
+{
+  "error": "RuntimeError('REVIEW_MOCK_LOAD_FAILURE')",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\src\\run_m1_guarded_mean_real_v1.py\", line 539, in run\n    provider.load()\n  File \"C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\workstreams\\method_innovation\\post_relative_risk_20261002\\GUARDED_MEAN_FINAL_SOURCE_REVIEW_v001.py\", line 285, in load\n    raise RuntimeError('REVIEW_MOCK_LOAD_FAILURE')\nRuntimeError: REVIEW_MOCK_LOAD_FAILURE\n",
+  "gate": {
+    "passed": false,
+    "decision": "UNCERTAIN_COMPUTATION_NOT_EFFICACY"
+  },
+  "status": "FAILED_COMPUTATION_UNCERTAIN",
+  "card_sha256": "84ed080870698c5d37796a2cb36419894ce735e0c8ba777d1151fa5fc1ab74e2",
+  "counts": {
+    "cache_loaded": false,
+    "cache_measurement_attempts": 0,
+    "total_supervised_fit_attempts": 0,
+    "baseline_fit_attempts": 0,
+    "RNA_reads": 0
+  },
+  "wall_seconds": 0.0159999999741558,
+  "cpu_seconds": 0.03125,
+  "peak_memory_bytes": 173780992,
+  "inference": "Repeated adaptive one-source HER2ST development; no confirmation/calibration/cost/fullN3.",
+  "counter_coverage_limits": [
+    "Internal SLSQP QP/BFGS and dual fun/jac cache requests are uninstrumented.",
+    "Nullspace SVD/products are source-derived work, not zero-cost counters.",
+    "An exception inside immutable mean retains its original partial helper counters; no complete operation count is inferred."
+  ]
+}

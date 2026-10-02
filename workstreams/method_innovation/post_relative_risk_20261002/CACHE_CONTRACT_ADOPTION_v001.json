@@ -1,0 +1,1592 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-10-01T22:55:20.898554+00:00",
+  "status": "CONDITIONAL_CACHE_CONTRACT_ACCEPTED_NEW_ADAPTER_ONLY_NO_REAL_NUMERIC_RELEASE",
+  "report_pins": {
+    "CACHE_REUSE_FEASIBILITY_v001.json": {
+      "sha256": "dde66751a0a8b14b4183535766e0798568896ac17bc2f73d11f672f3ac17e863",
+      "bytes": 174579
+    },
+    "CACHE_REUSE_FEASIBILITY_v001.md": {
+      "sha256": "bacaf34d041b3656e9e05d080814c7407071c82d769120b862b16bbef5fb456a",
+      "bytes": 5717
+    }
+  },
+  "root_read_depth": "Entire MD; operative JSON authority,answer,actions,source-depth,roles,statistics/baseline/field/target/interface/joins/limits/historical exposures; all286 exposure byte predicates checked. Bulk catalogs and expected byte locks reconciled by full-role and full-source-key predicates, not a full prose read claim.",
+  "exposure_files_verified": 286,
+  "input_files_verified_opaque_only": 84,
+  "input_bytes_verified": 81790854,
+  "input_locks": {
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_03ee4cc8825d4477.json": {
+      "sha256": "ff51dd0c82b26ce59c5944c815ac0f6c5c738246eec83e7962aa446e9dd6f08c",
+      "bytes": 347
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_03ee4cc8825d4477.npz": {
+      "sha256": "bf1a0549e369564368ee941e0fe344f68c7ef70c7843b03eafb57087dffee2b6",
+      "bytes": 4604252
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_1a856ec0908ee147.json": {
+      "sha256": "e855fa6c126191e15338d84e85e6fcb2d20b74bbc73bf256080b0f4d8008eb27",
+      "bytes": 348
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_1a856ec0908ee147.npz": {
+      "sha256": "d7fad51877f32f24be77f09149ffd9764a903213152bc67802ccd35cdf055150",
+      "bytes": 4604481
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_1fc16e1679d2ae1f.json": {
+      "sha256": "4863a524f99e1b6f4fc8a2d1c189892d8daf1ae53a81ee35f8c06765d3181398",
+      "bytes": 381
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_1fc16e1679d2ae1f.npz": {
+      "sha256": "e793b6c6018e5c305fafc0028965017e0015ae328337ffbda660c8f1770e04b4",
+      "bytes": 4610531
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_235bb8a387e1ac5d.json": {
+      "sha256": "bdbb06d6286bcd283dd71c0d532e7770107ead1f4c825805a6802855a7129583",
+      "bytes": 348
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_235bb8a387e1ac5d.npz": {
+      "sha256": "f6457dd780d29ad8085df4e997244508c95e9d72aa6c1a47270b29469bf23578",
+      "bytes": 4604376
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_4429e875b89acfe5.json": {
+      "sha256": "cd8418c82e948b60c3a0188f532a83250d3208a8e10d217d2e3d0ad8ba8a90b8",
+      "bytes": 391
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_4429e875b89acfe5.npz": {
+      "sha256": "d6ff9bfbb1ab5645b8653953f963353c79f4d8e4eeac65bcc8c5b6d5eff54430",
+      "bytes": 4616682
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_4d768b0a3ba78a82.json": {
+      "sha256": "2941dcaa58be34928b5073083efbbd0c7c8427eaee4ded38c51979ebc8fd4e4e",
+      "bytes": 379
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_4d768b0a3ba78a82.npz": {
+      "sha256": "e9c8e3d929a01b9bd0083cbc4ad81d3dea24031890ae6282a950b39a85f44af9",
+      "bytes": 4610547
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_7a882554b1e09375.json": {
+      "sha256": "340f30788536b7f9308094db23227dc76d33f2a0ef36fa62a32a1c3fa984aa11",
+      "bytes": 381
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_7a882554b1e09375.npz": {
+      "sha256": "04ee968ff05a673b4603d893ce233ba4827ae84bf4cd67fe91eed4b603bd4576",
+      "bytes": 4610551
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_7c3fe94e7476f45b.json": {
+      "sha256": "0cc04f319fb0bc10c5ef306d229c9cfc125874e57e3431572f4ab1d5214112e8",
+      "bytes": 390
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_7c3fe94e7476f45b.npz": {
+      "sha256": "edd56d46c45f7f1834638c353eb47bed6e7dd2a18eb273a5c7ce948f261f7af2",
+      "bytes": 4616660
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_82b7831ccfb7949d.json": {
+      "sha256": "2c457060e31d508182eb0db5dfc7d95fa5c0e677787fa8268065bb4276e8bed6",
+      "bytes": 381
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_82b7831ccfb7949d.npz": {
+      "sha256": "35aed170813250de2c5675f8aef61dba5c427b15715b0e42e4b46147e1783bb4",
+      "bytes": 4610305
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_b46a8bd7d9339476.json": {
+      "sha256": "9b26a55f91cda06b88b8ba86891930cd1458ba9e393526f5376de796d908f448",
+      "bytes": 348
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_b46a8bd7d9339476.npz": {
+      "sha256": "71d40b8eda90c8a63c262efc6102e3508df31535b0c3f6c1889cf3350746df74",
+      "bytes": 4604268
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_b77cdcb677203054.json": {
+      "sha256": "b7f3d2fdadad3aaf9822f0af36879df1d18e8d5505c3cdaca10efea5e23488f1",
+      "bytes": 380
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_b77cdcb677203054.npz": {
+      "sha256": "454fd2746bab8f6900f08d73855818e5abe8dece546110957e6246d023fa3a79",
+      "bytes": 4610502
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_be905dec0d016766.json": {
+      "sha256": "6366e11a957a993135bcedb828c2f64dacc81d97a9ec60dba2210b4b5f7467dc",
+      "bytes": 380
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_be905dec0d016766.npz": {
+      "sha256": "3bacdfe1b422bf63aca53f8905276184e0bb59d856d3ee2605793d2e0cd7242f",
+      "bytes": 4610632
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_cf135e2dc175f8a5.json": {
+      "sha256": "61e3aad6aa4a82c12e4f9481ba45a492c57aa19ca0af801548603c1c364ebf66",
+      "bytes": 355
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_cf135e2dc175f8a5.npz": {
+      "sha256": "dc6befb666d022223bb121ffe0743e1adcae972e7afdb9e29a9b93638431cd05",
+      "bytes": 4610549
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_d0fab36d1a61ce29.json": {
+      "sha256": "1037ade12b32b0be94e9b61bf60be9748ede320e4ceca4048fb5080fac8281ab",
+      "bytes": 359
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_d0fab36d1a61ce29.npz": {
+      "sha256": "bf655f855353ecde2c03498a97965366f615f9538c701a190216edf788fcaee9",
+      "bytes": 4610223
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_d1260715d3725864.json": {
+      "sha256": "e6f4bca78f3de6dbc54e7775fd7804eefef98908c31bafd0d38dc5fb1cfe8da4",
+      "bytes": 347
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_d1260715d3725864.npz": {
+      "sha256": "24b0614515e430bea211f3fd3ae7465055e65fdaabd3244d22498acc8bbdfb15",
+      "bytes": 4604437
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_0748d91705438d457d30.json": {
+      "sha256": "669d077599ecc0dda2904c4a57858671fc4ae63590153f292a5823948bf8180c",
+      "bytes": 503
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_0748d91705438d457d30.npz": {
+      "sha256": "d45ee4dc56fdb28076793c0a38a7b4c43a474b8a6b08ae5898af54a22cd04418",
+      "bytes": 23256
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_93421773937b26301c10.json": {
+      "sha256": "f36b7a2be94b1984bfbca43c1d02302e228cfcd9ea06a8b1145ca2567f760eb1",
+      "bytes": 486
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_93421773937b26301c10.npz": {
+      "sha256": "caf1820fbdcf9487d18bfabb296986c5f134b68571674e564e2565c0ef4b5177",
+      "bytes": 18644
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_2667a0c4f12f66ebe42e.json": {
+      "sha256": "96dc37557d1ff4711e6941318774ab87dc73b91697e15dcaf932d59023c458dd",
+      "bytes": 502
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_2667a0c4f12f66ebe42e.npz": {
+      "sha256": "70b9ee1afa89585cf632edd6c1d4f0fe79f7ac667ffd421a370998f6aae835e3",
+      "bytes": 26162
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_6011d578ab702f2e21a7.json": {
+      "sha256": "cbc23e8fa7c5520c1f80b9eb7773b715562d048fdd6fade7be2f28b89ada8368",
+      "bytes": 494
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_6011d578ab702f2e21a7.npz": {
+      "sha256": "5d18ff178cb89639e8fe998313cd5af4ba16820ae2ec532e9fa524ab577da0a9",
+      "bytes": 22994
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_c00be9fb5c0baee30acf.json": {
+      "sha256": "afa5e6b756d38c821ae4acae2fb3ee242d615b8d59da937e46db0d7207986aa6",
+      "bytes": 502
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_c00be9fb5c0baee30acf.npz": {
+      "sha256": "a68e3772400cad15d94b6c36d96601f70de90c057669fd1fab1bb811e972cfe2",
+      "bytes": 12493
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_1d52e5ceda97b3e035ba.json": {
+      "sha256": "5029a25fe4de3765dbe27549751cff283ceb2e75c00f48206a06d57cdd0155c3",
+      "bytes": 487
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_1d52e5ceda97b3e035ba.npz": {
+      "sha256": "edf80eeeb461b3ba44c9427539f00a61421b0af047a4c77bf533120d67e1977b",
+      "bytes": 7870
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_4af8852f6b38ff2c8c97.json": {
+      "sha256": "332e37b1e51a0a7e2fffd7da991820ef6857bb71ae3d6d92dbb30c9de6b94872",
+      "bytes": 503
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_4af8852f6b38ff2c8c97.npz": {
+      "sha256": "5c2eef6ec4832c78b95528298d96e04b20ee75e8388192cf7192f9ef4b50c57e",
+      "bytes": 12077
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_d7ed41e07983696f8b4e.json": {
+      "sha256": "09323127b74b6773a971ea6ecd33437b42d418e4b292aaa687fc89e574e06335",
+      "bytes": 502
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_d7ed41e07983696f8b4e.npz": {
+      "sha256": "d6fec55bad195ab7af6901239ffa062b67949635c8874e746ee720720caf3205",
+      "bytes": 12417
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_aa7687c5b1b4bbaf983d.json": {
+      "sha256": "40b2a9f70db23402cf5c2905399a2e14b5b23d4e29933bb38e8b8d6758a52f41",
+      "bytes": 502
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_aa7687c5b1b4bbaf983d.npz": {
+      "sha256": "87ea7906c280dc33acf5b618b765ffa192fbabd542ca48c426fed9794221cc97",
+      "bytes": 11964
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_15c0b5670910c72d4c17.json": {
+      "sha256": "53f3cbd8dcb6139c95904313c735b30c92f22d1464fa74ef14b7092edc3f3acb",
+      "bytes": 501
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_15c0b5670910c72d4c17.npz": {
+      "sha256": "ee9bcc7b063a537e5c0ffd807a17d98e16f0c7f0324ca34a6dbddbca875bf162",
+      "bytes": 12323
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_4b2ff5ea44ba641ea710.json": {
+      "sha256": "bfdb2af9cf3915fe00ceabc279619ce1c9590c5692313f0c0b08fc4572d4eddf",
+      "bytes": 502
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_4b2ff5ea44ba641ea710.npz": {
+      "sha256": "04a9d9d1cbb0fd2b5400140cefe999a12bf65b36293b24f63c3425257b2cf684",
+      "bytes": 11669
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_60aafdf14e9175a6fc60.json": {
+      "sha256": "c4b738b93fcb0a223a04d23973f4764bc5e1215b090496457be95896d7efd87e",
+      "bytes": 501
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_60aafdf14e9175a6fc60.npz": {
+      "sha256": "9aa24207a06284b95d366eb30dc3031e893eb72b444fb5ff2ae458495bfaae5b",
+      "bytes": 11917
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_d4ffdfff2ec7c8e1aa9d.json": {
+      "sha256": "abbc409d063cedb74d0ad9a7729bf50eb3becd62a29da9347aceebe32f01a51e",
+      "bytes": 502
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_d4ffdfff2ec7c8e1aa9d.npz": {
+      "sha256": "7901e73116f2da35a707296e0c99af80c75ef3be5f890cec973a7d31dbbea144",
+      "bytes": 11493
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_2d6b36ca940005cb8cab.json": {
+      "sha256": "61f30326285ce2a9e130ee526f1dd8928706db65ab6366ba6f4324dc50b3a98e",
+      "bytes": 502
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_2d6b36ca940005cb8cab.npz": {
+      "sha256": "4313d79b5bdf4c17e24467aec0c788b319ecf1f31649cc9d0e3bc75f6c0f3f21",
+      "bytes": 12133
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_a1d7dfd42eb364832299.json": {
+      "sha256": "7ede295ec12262e08e57d1659460297abcaf69d360f62a31eb8445cc632789c1",
+      "bytes": 501
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_a1d7dfd42eb364832299.npz": {
+      "sha256": "4a4f7bf557db116f8603b999dba2d082bb100b65b43a044735893f192e7b0c3a",
+      "bytes": 12338
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_1e8c589005efb12ada05.json": {
+      "sha256": "c59034393625dd4c9145153cc181137d5aa988babb3417c21ec181eccf067500",
+      "bytes": 504
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_1e8c589005efb12ada05.npz": {
+      "sha256": "cd26976e1b49ff69f6209ef2c55ba39e9a017e1e95a6fb5e6617e46ba499e72b",
+      "bytes": 12156
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_journal.json": {
+      "sha256": "913fd1c336c210e95768002af84c106dc7664cbf6e274d4183a225aae6ecdb58",
+      "bytes": 189725
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/correction_journal.json": {
+      "sha256": "fdfa53d608522d29b703d7b97fc52060b874fba98b99faf8018ed987e3a11c1d",
+      "bytes": 128129
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/patient_losses.json": {
+      "sha256": "870271cd29ad53d50923ec6baa451460707c456a4dcc22f6e723232860d6dea6",
+      "bytes": 8638
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/measurement.json": {
+      "sha256": "98b2abedb7332290d45f225667125fd987f42ac8f099eb9b90ef95fac461146c",
+      "bytes": 15550
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/summary.json": {
+      "sha256": "bd0b672a209b8158e4d29cf1c8e2714ffe384faca711dcc3e826e52b7bb90133",
+      "bytes": 3394
+    },
+    "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/invocation.json": {
+      "sha256": "06f4222246ec4925820fbad6c01e6562f3824ec8171e19ca4abdb99e3c983423",
+      "bytes": 134
+    },
+    "work/m1_encoder_full_v001/A1.npz": {
+      "sha256": "4db2a72f791f2c7c82f8de414263ba990867a70dfd2974c077e75ce41eb2a92b",
+      "bytes": 1000317
+    },
+    "work/m1_geometry/A1_geometry.json": {
+      "sha256": "5ec81799a3b2914dbe804bc7e7ca37bc2b2eef1e7a6bfe4f34fd6a8540ada9aa",
+      "bytes": 217081
+    },
+    "work/m1_encoder_full_v001/B1.npz": {
+      "sha256": "5f0c508cfae96a3edd756c76798aea350f4216a0a9540e43f05d72ffa448309e",
+      "bytes": 848085
+    },
+    "work/m1_geometry/B1_geometry.json": {
+      "sha256": "fa1b5762e1a714d6fd9faa4eafb5232ff39773aa9eb6de4868c79dd14cfb3367",
+      "bytes": 157708
+    },
+    "work/m1_encoder_full_v001/C1.npz": {
+      "sha256": "b31e662849211ac5de7b73fbb50c92aa61173c6d3000b99e67835752b5dc072e",
+      "bytes": 509249
+    },
+    "work/m1_geometry/C1_geometry.json": {
+      "sha256": "b7cd8a10e56d539b9a4dbb4f2866cfa0f17b07a832622726a0dd42ba8697b8a1",
+      "bytes": 111878
+    },
+    "work/m1_encoder_full_v001/D1.npz": {
+      "sha256": "68208afacf1b0546e615576a65006058bbd0741f02be19332d9271646d54ce28",
+      "bytes": 888064
+    },
+    "work/m1_geometry/D1_geometry.json": {
+      "sha256": "7f96511e18ffce36095b061a6d530acac69657a0640b3e6c42722c1c9e75d611",
+      "bytes": 204570
+    },
+    "work/m1_encoder_full_v001/E1.npz": {
+      "sha256": "aca4c3b088bf0d4087c632bb4874f503a174061146e9d8f8aae2be833a160e02",
+      "bytes": 1686029
+    },
+    "work/m1_geometry/E1_geometry.json": {
+      "sha256": "4619d7ae586f67b9a399e25c2e2583a905f2910f6018cef258baa3d6415f627d",
+      "bytes": 305474
+    },
+    "work/m1_encoder_full_v001/F1.npz": {
+      "sha256": "b8c5efeeda900bddb09e98a31be171329543cfe35151a3b86b2a29263b31a993",
+      "bytes": 1984806
+    },
+    "work/m1_geometry/F1_geometry.json": {
+      "sha256": "1d2e7acc96d9231691f4e565a19df61555d0e06d20159ba229bba6594393fb43",
+      "bytes": 462057
+    },
+    "work/m1_encoder_full_v001/G2.npz": {
+      "sha256": "5af089da2a57575924587ee5081f5ffce520c477994899d820464422a4bd52e5",
+      "bytes": 1341863
+    },
+    "work/m1_geometry/G2_geometry.json": {
+      "sha256": "48c12a88b9b95e91b057a502b34fca45dc42404ce71db5832af2136e6fd3f40f",
+      "bytes": 279957
+    },
+    "work/m1_encoder_full_v001/H1.npz": {
+      "sha256": "10496625a10ec4229acb7dcf29fe95d123465ac369d1d178bf5e2091586b6f89",
+      "bytes": 1761156
+    },
+    "work/m1_geometry/H1_geometry.json": {
+      "sha256": "8a29db48b8b1668301d1b43f172df9f4f39f16017fbb8f65669b0cdc6a62f0bd",
+      "bytes": 302579
+    }
+  },
+  "roles": [
+    {
+      "held": "A1",
+      "tuner": "B1",
+      "inner": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ]
+    },
+    {
+      "held": "B1",
+      "tuner": "A1",
+      "inner": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer": [
+        "A1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ]
+    },
+    {
+      "held": "C1",
+      "tuner": "A1",
+      "inner": [
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer": [
+        "A1",
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ]
+    },
+    {
+      "held": "D1",
+      "tuner": "A1",
+      "inner": [
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer": [
+        "A1",
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ]
+    },
+    {
+      "held": "E1",
+      "tuner": "A1",
+      "inner": [
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "outer": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ]
+    },
+    {
+      "held": "F1",
+      "tuner": "A1",
+      "inner": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "outer": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ]
+    },
+    {
+      "held": "G2",
+      "tuner": "A1",
+      "inner": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "outer": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ]
+    },
+    {
+      "held": "H1",
+      "tuner": "A1",
+      "inner": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "outer": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ]
+    }
+  ],
+  "statistics_catalog": [
+    {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "report_patients": [
+        "B1",
+        "D1",
+        "E1",
+        "F1"
+      ],
+      "native_counts": [
+        294,
+        174,
+        306,
+        587,
+        691,
+        613
+      ],
+      "sigma": 0.00048449417597978275,
+      "c_F": 0.1410295694143857,
+      "N0": 1.097698133205944,
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_03ee4cc8825d4477.json",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_03ee4cc8825d4477.npz"
+    },
+    {
+      "fitting": [
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "report_patients": [
+        "B1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "native_counts": [
+        294,
+        174,
+        587,
+        691,
+        467,
+        613
+      ],
+      "sigma": 0.0004900870028373661,
+      "c_F": 0.13542975173645413,
+      "N0": 1.0896298583787047,
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_1a856ec0908ee147.json",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_1a856ec0908ee147.npz"
+    },
+    {
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "report_patients": [
+        "A1",
+        "B1",
+        "D1",
+        "F1",
+        "G2"
+      ],
+      "native_counts": [
+        346,
+        294,
+        174,
+        306,
+        691,
+        467,
+        613
+      ],
+      "sigma": 0.00045505537898475325,
+      "c_F": 0.10546983635372834,
+      "N0": 1.0535499197175255,
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_1fc16e1679d2ae1f.json",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_1fc16e1679d2ae1f.npz"
+    },
+    {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "report_patients": [
+        "B1",
+        "D1",
+        "F1",
+        "G2"
+      ],
+      "native_counts": [
+        294,
+        174,
+        306,
+        691,
+        467,
+        613
+      ],
+      "sigma": 0.0004844499421163993,
+      "c_F": 0.11809465293772257,
+      "N0": 1.0989141248535705,
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_235bb8a387e1ac5d.json",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_235bb8a387e1ac5d.npz"
+    },
+    {
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "report_patients": [
+        "A1",
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "native_counts": [
+        346,
+        294,
+        174,
+        306,
+        587,
+        691,
+        467
+      ],
+      "sigma": 0.0004269015991604764,
+      "c_F": 0.11852541170240698,
+      "N0": 1.0696070731506908,
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_4429e875b89acfe5.json",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_4429e875b89acfe5.npz"
+    },
+    {
+      "fitting": [
+        "A1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "report_patients": [
+        "A1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "native_counts": [
+        346,
+        174,
+        306,
+        587,
+        691,
+        467,
+        613
+      ],
+      "sigma": 0.0003259517647666984,
+      "c_F": 0.09580562357656708,
+      "N0": 1.085770542633568,
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_4d768b0a3ba78a82.json",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_4d768b0a3ba78a82.npz"
+    },
+    {
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "report_patients": [
+        "A1",
+        "B1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "native_counts": [
+        346,
+        294,
+        174,
+        587,
+        691,
+        467,
+        613
+      ],
+      "sigma": 0.00045944733530659334,
+      "c_F": 0.11933791539271359,
+      "N0": 1.0437113378000933,
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_7a882554b1e09375.json",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_7a882554b1e09375.npz"
+    },
+    {
+      "fitting": [
+        "A1",
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "report_patients": [
+        "A1",
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "native_counts": [
+        346,
+        294,
+        306,
+        587,
+        691,
+        467,
+        613
+      ],
+      "sigma": 0.0004556648860934865,
+      "c_F": 0.11852541170240698,
+      "N0": 1.020913346121085,
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_7c3fe94e7476f45b.json",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_7c3fe94e7476f45b.npz"
+    },
+    {
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "report_patients": [
+        "A1",
+        "B1",
+        "D1",
+        "E1",
+        "F1"
+      ],
+      "native_counts": [
+        346,
+        294,
+        174,
+        306,
+        587,
+        691,
+        613
+      ],
+      "sigma": 0.00045554204894934016,
+      "c_F": 0.12381776953505882,
+      "N0": 0.9660150428176706,
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_82b7831ccfb7949d.json",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_82b7831ccfb7949d.npz"
+    },
+    {
+      "fitting": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "report_patients": [
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "native_counts": [
+        174,
+        306,
+        587,
+        691,
+        467,
+        613
+      ],
+      "sigma": 0.0003450403362635295,
+      "c_F": 0.10601438696627101,
+      "N0": 1.3134778799578952,
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_b46a8bd7d9339476.json",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_b46a8bd7d9339476.npz"
+    },
+    {
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "report_patients": [
+        "A1",
+        "B1",
+        "D1",
+        "E1",
+        "G2"
+      ],
+      "native_counts": [
+        346,
+        294,
+        174,
+        306,
+        587,
+        467,
+        613
+      ],
+      "sigma": 0.0004606914178645088,
+      "c_F": 0.13548494531703587,
+      "N0": 1.0892065338852746,
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_b77cdcb677203054.json",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_b77cdcb677203054.npz"
+    },
+    {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "report_patients": [
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "native_counts": [
+        294,
+        174,
+        306,
+        587,
+        691,
+        467,
+        613
+      ],
+      "sigma": 0.00046506816255183214,
+      "c_F": 0.1312363800393381,
+      "N0": 1.1148199673183274,
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_be905dec0d016766.json",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_be905dec0d016766.npz"
+    },
+    {
+      "fitting": [
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "report_patients": [
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "native_counts": [
+        294,
+        306,
+        587,
+        691,
+        467,
+        613
+      ],
+      "sigma": 0.00048556985669282,
+      "c_F": 0.1312363800393381,
+      "N0": 1.133991772727803,
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_cf135e2dc175f8a5.json",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_cf135e2dc175f8a5.npz"
+    },
+    {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "report_patients": [
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "native_counts": [
+        294,
+        174,
+        306,
+        587,
+        691,
+        467
+      ],
+      "sigma": 0.00045492583399936025,
+      "c_F": 0.1312363800393381,
+      "N0": 1.1539640844743813,
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_d0fab36d1a61ce29.json",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_d0fab36d1a61ce29.npz"
+    },
+    {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "report_patients": [
+        "B1",
+        "D1",
+        "E1",
+        "G2"
+      ],
+      "native_counts": [
+        294,
+        174,
+        306,
+        587,
+        467,
+        613
+      ],
+      "sigma": 0.0004908121999249117,
+      "c_F": 0.15561353914185702,
+      "N0": 1.155290576796267,
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_d1260715d3725864.json",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/statistics_d1260715d3725864.npz"
+    }
+  ],
+  "required_baseline_catalog": [
+    {
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "recipient": "H1",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_0748d91705438d457d30.npz",
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_0748d91705438d457d30.json",
+      "strict_crossfit": false,
+      "tuner": false,
+      "held": true
+    },
+    {
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "recipient": "G2",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_93421773937b26301c10.npz",
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_93421773937b26301c10.json",
+      "strict_crossfit": false,
+      "tuner": false,
+      "held": true
+    },
+    {
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "recipient": "F1",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_2667a0c4f12f66ebe42e.npz",
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_2667a0c4f12f66ebe42e.json",
+      "strict_crossfit": false,
+      "tuner": false,
+      "held": true
+    },
+    {
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "recipient": "E1",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_6011d578ab702f2e21a7.npz",
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_6011d578ab702f2e21a7.json",
+      "strict_crossfit": false,
+      "tuner": false,
+      "held": true
+    },
+    {
+      "fitting": [
+        "A1",
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "recipient": "D1",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_c00be9fb5c0baee30acf.npz",
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_c00be9fb5c0baee30acf.json",
+      "strict_crossfit": false,
+      "tuner": false,
+      "held": true
+    },
+    {
+      "fitting": [
+        "A1",
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "recipient": "C1",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_1d52e5ceda97b3e035ba.npz",
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_1d52e5ceda97b3e035ba.json",
+      "strict_crossfit": false,
+      "tuner": false,
+      "held": true
+    },
+    {
+      "fitting": [
+        "A1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "recipient": "B1",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_4af8852f6b38ff2c8c97.npz",
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_4af8852f6b38ff2c8c97.json",
+      "strict_crossfit": false,
+      "tuner": false,
+      "held": true
+    },
+    {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "recipient": "A1",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_d7ed41e07983696f8b4e.npz",
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_d7ed41e07983696f8b4e.json",
+      "strict_crossfit": true,
+      "tuner": true,
+      "held": false
+    },
+    {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "recipient": "A1",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_aa7687c5b1b4bbaf983d.npz",
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_aa7687c5b1b4bbaf983d.json",
+      "strict_crossfit": false,
+      "tuner": false,
+      "held": true
+    },
+    {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "H1"
+      ],
+      "recipient": "A1",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_15c0b5670910c72d4c17.npz",
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_15c0b5670910c72d4c17.json",
+      "strict_crossfit": true,
+      "tuner": true,
+      "held": false
+    },
+    {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "G2",
+        "H1"
+      ],
+      "recipient": "A1",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_4b2ff5ea44ba641ea710.npz",
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_4b2ff5ea44ba641ea710.json",
+      "strict_crossfit": true,
+      "tuner": true,
+      "held": false
+    },
+    {
+      "fitting": [
+        "B1",
+        "C1",
+        "D1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "recipient": "A1",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_60aafdf14e9175a6fc60.npz",
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_60aafdf14e9175a6fc60.json",
+      "strict_crossfit": true,
+      "tuner": true,
+      "held": false
+    },
+    {
+      "fitting": [
+        "B1",
+        "C1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "recipient": "A1",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_d4ffdfff2ec7c8e1aa9d.npz",
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_d4ffdfff2ec7c8e1aa9d.json",
+      "strict_crossfit": true,
+      "tuner": true,
+      "held": false
+    },
+    {
+      "fitting": [
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "recipient": "A1",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_2d6b36ca940005cb8cab.npz",
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_2d6b36ca940005cb8cab.json",
+      "strict_crossfit": true,
+      "tuner": true,
+      "held": false
+    },
+    {
+      "fitting": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "recipient": "A1",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_a1d7dfd42eb364832299.npz",
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_a1d7dfd42eb364832299.json",
+      "strict_crossfit": true,
+      "tuner": true,
+      "held": false
+    },
+    {
+      "fitting": [
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "G2",
+        "H1"
+      ],
+      "recipient": "B1",
+      "npz": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_1e8c589005efb12ada05.npz",
+      "json": "experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/baseline_prediction_1e8c589005efb12ada05.json",
+      "strict_crossfit": true,
+      "tuner": true,
+      "held": false
+    }
+  ],
+  "baseline_source_config": {
+    "policy": {
+      "arm": "ROW_RESIDUAL",
+      "tau": 0.5,
+      "ridge": 0.01
+    },
+    "key": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "independent_standard_library_recompute": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "recipe": "SHA256 of sorted compact JSON {policy:[ROW_RESIDUAL,.5,.01],sources:{m1_relative_risk_data.py, m1_soft_reference_data.py, m1_soft_reference_learner.py exact SHA}}. Fitting SHA is sorted patient list compact JSON; deployment key exactly(sorted F tuple,recipient)."
+  },
+  "image_only_sources": [
+    {
+      "patient": "A1",
+      "complete_native_N": 348,
+      "encoder": {
+        "path": "work/m1_encoder_full_v001/A1.npz",
+        "sha256": "4db2a72f791f2c7c82f8de414263ba990867a70dfd2974c077e75ce41eb2a92b",
+        "status": "receipt/card expectation; NPZ not opened or rehashed now"
+      },
+      "geometry_ID_JSON": {
+        "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/m1_geometry/A1_geometry.json",
+        "bytes": 217081,
+        "sha256": "5ec81799a3b2914dbe804bc7e7ca37bc2b2eef1e7a6bfe4f34fd6a8540ada9aa",
+        "status": "current geometry bytes hashed only; no JSON coordinate/array parse"
+      },
+      "historical_image_ID_provenance": {
+        "selection": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-spotfiles/A1_selection.tsv",
+          "bytes": 12879,
+          "sha256": "e5f79223be2ea2aebb082c4759059ab7079b0132052d0944209048ac57788c5d",
+          "status": "manifest expectation only; not read now"
+        },
+        "labels": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-pat/lbl/A1_labeled_coordinates.tsv",
+          "bytes": 22117,
+          "sha256": "23a0a68dccd54a8397ea4066994edb7110e88373d5b3bc6e35254dda9253fa5f",
+          "status": "manifest expectation only; not read now"
+        },
+        "count_ids_metadata": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/her2st_cohort_inputs/A1/A1_spot_ids.json",
+          "bytes": 2683,
+          "sha256": "6d2eccc295c0c04a7b15a6944e2b9cd45a21c21785aa5400a8b03c47fca111c2",
+          "status": "manifest expectation only; not read now"
+        }
+      }
+    },
+    {
+      "patient": "B1",
+      "complete_native_N": 295,
+      "encoder": {
+        "path": "work/m1_encoder_full_v001/B1.npz",
+        "sha256": "5f0c508cfae96a3edd756c76798aea350f4216a0a9540e43f05d72ffa448309e",
+        "status": "receipt/card expectation; NPZ not opened or rehashed now"
+      },
+      "geometry_ID_JSON": {
+        "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/m1_geometry/B1_geometry.json",
+        "bytes": 157708,
+        "sha256": "fa1b5762e1a714d6fd9faa4eafb5232ff39773aa9eb6de4868c79dd14cfb3367",
+        "status": "current geometry bytes hashed only; no JSON coordinate/array parse"
+      },
+      "historical_image_ID_provenance": {
+        "selection": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1_selection.tsv",
+          "bytes": 10794,
+          "sha256": "7ea9963677db80199db928d763b0b34ea1015fb7452e85ac7b21d42ee15c3875",
+          "status": "manifest expectation only; not read now"
+        },
+        "labels": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/endpoint/her2st_B1_labeled_coordinates.tsv",
+          "bytes": 18510,
+          "sha256": "f7050caa71c47a4c95fcca2a7f29560d387310877b1c9e4a54f841059db837ee",
+          "status": "manifest expectation only; not read now"
+        }
+      }
+    },
+    {
+      "patient": "C1",
+      "complete_native_N": 177,
+      "encoder": {
+        "path": "work/m1_encoder_full_v001/C1.npz",
+        "sha256": "b31e662849211ac5de7b73fbb50c92aa61173c6d3000b99e67835752b5dc072e",
+        "status": "receipt/card expectation; NPZ not opened or rehashed now"
+      },
+      "geometry_ID_JSON": {
+        "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/m1_geometry/C1_geometry.json",
+        "bytes": 111878,
+        "sha256": "b7cd8a10e56d539b9a4dbb4f2866cfa0f17b07a832622726a0dd42ba8697b8a1",
+        "status": "current geometry bytes hashed only; no JSON coordinate/array parse"
+      },
+      "historical_image_ID_provenance": {
+        "selection": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-spotfiles/C1_selection.tsv",
+          "bytes": 6631,
+          "sha256": "9a5187c98d2c312064057d3bad192d4a19105b5135ff2b68f5e4547cade0954d",
+          "status": "manifest expectation only; not read now"
+        },
+        "labels": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-pat/lbl/C1_labeled_coordinates.tsv",
+          "bytes": 11396,
+          "sha256": "41b6e1bbb1031480d969e725e739971cb39dbdb6e2b6d662d585bebacf093040",
+          "status": "manifest expectation only; not read now"
+        },
+        "count_ids_metadata": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/her2st_cohort_inputs/C1/C1_spot_ids.json",
+          "bytes": 1392,
+          "sha256": "066083a46c23686869218c826d911e2a252f13148b096a864d5cab06b3ba27d3",
+          "status": "manifest expectation only; not read now"
+        }
+      }
+    },
+    {
+      "patient": "D1",
+      "complete_native_N": 309,
+      "encoder": {
+        "path": "work/m1_encoder_full_v001/D1.npz",
+        "sha256": "68208afacf1b0546e615576a65006058bbd0741f02be19332d9271646d54ce28",
+        "status": "receipt/card expectation; NPZ not opened or rehashed now"
+      },
+      "geometry_ID_JSON": {
+        "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/m1_geometry/D1_geometry.json",
+        "bytes": 204570,
+        "sha256": "7f96511e18ffce36095b061a6d530acac69657a0640b3e6c42722c1c9e75d611",
+        "status": "current geometry bytes hashed only; no JSON coordinate/array parse"
+      },
+      "historical_image_ID_provenance": {
+        "selection": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-spotfiles/D1_selection.tsv",
+          "bytes": 11444,
+          "sha256": "7ba7843b52ddc2b147ee968fe9466a5d1fa0d884b51def292ce340d88da034eb",
+          "status": "manifest expectation only; not read now"
+        },
+        "labels": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-pat/lbl/D1_labeled_coordinates.tsv",
+          "bytes": 19707,
+          "sha256": "c8bf26103d1aac42611d9c85ba3db9c596b9a80ec045ca9b246b8d14d8b3c20f",
+          "status": "manifest expectation only; not read now"
+        },
+        "count_ids_metadata": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/her2st_cohort_inputs/D1/D1_spot_ids.json",
+          "bytes": 2358,
+          "sha256": "7895723605c07dc45cfc191aa04a3bb43f04796008e308c0c01d196997b13ebb",
+          "status": "manifest expectation only; not read now"
+        }
+      }
+    },
+    {
+      "patient": "E1",
+      "complete_native_N": 587,
+      "encoder": {
+        "path": "work/m1_encoder_full_v001/E1.npz",
+        "sha256": "aca4c3b088bf0d4087c632bb4874f503a174061146e9d8f8aae2be833a160e02",
+        "status": "receipt/card expectation; NPZ not opened or rehashed now"
+      },
+      "geometry_ID_JSON": {
+        "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/m1_geometry/E1_geometry.json",
+        "bytes": 305474,
+        "sha256": "4619d7ae586f67b9a399e25c2e2583a905f2910f6018cef258baa3d6415f627d",
+        "status": "current geometry bytes hashed only; no JSON coordinate/array parse"
+      },
+      "historical_image_ID_provenance": {
+        "selection": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-spotfiles/E1_selection.tsv",
+          "bytes": 21672,
+          "sha256": "a979c36f6310fff965c96f05ad290ca322d88e400b5aed2a1139fdd6f0e2da92",
+          "status": "manifest expectation only; not read now"
+        },
+        "labels": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-pat/lbl/E1_labeled_coordinates.tsv",
+          "bytes": 37579,
+          "sha256": "29db60fe5b306bb982fbd2bbdd1f9c60eedf90c6ac1d56bedd3c18ed5a369829",
+          "status": "manifest expectation only; not read now"
+        },
+        "count_ids_metadata": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/her2st_cohort_inputs/E1/E1_spot_ids.json",
+          "bytes": 4528,
+          "sha256": "081ca21ac0fad35e49c4be83f60c0d64b0c94b5e6b3b8b8503cfda74a0ec9b1a",
+          "status": "manifest expectation only; not read now"
+        }
+      }
+    },
+    {
+      "patient": "F1",
+      "complete_native_N": 691,
+      "encoder": {
+        "path": "work/m1_encoder_full_v001/F1.npz",
+        "sha256": "b8c5efeeda900bddb09e98a31be171329543cfe35151a3b86b2a29263b31a993",
+        "status": "receipt/card expectation; NPZ not opened or rehashed now"
+      },
+      "geometry_ID_JSON": {
+        "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/m1_geometry/F1_geometry.json",
+        "bytes": 462057,
+        "sha256": "1d2e7acc96d9231691f4e565a19df61555d0e06d20159ba229bba6594393fb43",
+        "status": "current geometry bytes hashed only; no JSON coordinate/array parse"
+      },
+      "historical_image_ID_provenance": {
+        "selection": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-spotfiles/F1_selection.tsv",
+          "bytes": 25344,
+          "sha256": "cf479a5812c317541c7f7d6a4ebf1bfd93b0a1ab3eef35a8da15b9e76164f2f4",
+          "status": "manifest expectation only; not read now"
+        },
+        "labels": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-pat/lbl/F1_labeled_coordinates.tsv",
+          "bytes": 43854,
+          "sha256": "3b59970f0c6ba09d8e0fc9286ace2a295bf06d36c59684162b7a8aca0e021ec5",
+          "status": "manifest expectation only; not read now"
+        },
+        "count_ids_metadata": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/her2st_cohort_inputs/F1/F1_spot_ids.json",
+          "bytes": 5261,
+          "sha256": "6ddf3658d804ce90265f8acc5dddbb704d6892c00b16074356accbeb1a8a106c",
+          "status": "manifest expectation only; not read now"
+        }
+      }
+    },
+    {
+      "patient": "G2",
+      "complete_native_N": 467,
+      "encoder": {
+        "path": "work/m1_encoder_full_v001/G2.npz",
+        "sha256": "5af089da2a57575924587ee5081f5ffce520c477994899d820464422a4bd52e5",
+        "status": "receipt/card expectation; NPZ not opened or rehashed now"
+      },
+      "geometry_ID_JSON": {
+        "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/m1_geometry/G2_geometry.json",
+        "bytes": 279957,
+        "sha256": "48c12a88b9b95e91b057a502b34fca45dc42404ce71db5832af2136e6fd3f40f",
+        "status": "current geometry bytes hashed only; no JSON coordinate/array parse"
+      },
+      "historical_image_ID_provenance": {
+        "selection": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-spotfiles/G2_selection.tsv",
+          "bytes": 17128,
+          "sha256": "abae30bb6f434cb2aae34b8ef56da6b613c840d48c49279d55f4600ad496245c",
+          "status": "manifest expectation only; not read now"
+        },
+        "labels": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-pat/lbl/G2_labeled_coordinates.tsv",
+          "bytes": 29799,
+          "sha256": "8466275647ad125569ee94d099cc7b78c15028968ba1dd267a85a81c001a16ff",
+          "status": "manifest expectation only; not read now"
+        },
+        "count_ids_metadata": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/her2st_cohort_inputs/G2/G2_spot_ids.json",
+          "bytes": 3564,
+          "sha256": "f5e6db48a7096fec7fac7ec033b69df4b43df9384078d7d12c70faa0ec466028",
+          "status": "manifest expectation only; not read now"
+        }
+      }
+    },
+    {
+      "patient": "H1",
+      "complete_native_N": 613,
+      "encoder": {
+        "path": "work/m1_encoder_full_v001/H1.npz",
+        "sha256": "10496625a10ec4229acb7dcf29fe95d123465ac369d1d178bf5e2091586b6f89",
+        "status": "receipt/card expectation; NPZ not opened or rehashed now"
+      },
+      "geometry_ID_JSON": {
+        "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/m1_geometry/H1_geometry.json",
+        "bytes": 302579,
+        "sha256": "8a29db48b8b1668301d1b43f172df9f4f39f16017fbb8f65669b0cdc6a62f0bd",
+        "status": "current geometry bytes hashed only; no JSON coordinate/array parse"
+      },
+      "historical_image_ID_provenance": {
+        "selection": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-spotfiles/H1_selection.tsv",
+          "bytes": 22695,
+          "sha256": "fc9cc5bad3a1e26e48f435696259df38b500042a9565486c15fd37ab7d8f9ed6",
+          "status": "manifest expectation only; not read now"
+        },
+        "labels": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260930/her2st_metadata/data/ST-pat/lbl/H1_labeled_coordinates.tsv",
+          "bytes": 38594,
+          "sha256": "b65cbc99ed7a01281bc2eb87be87b902312e47ca91bc1f00ff351489b78434c3",
+          "status": "manifest expectation only; not read now"
+        },
+        "count_ids_metadata": {
+          "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/research_20260929/her2st_cohort_inputs/H1/H1_spot_ids.json",
+          "bytes": 4757,
+          "sha256": "548c2dc9b09e8aaf228888a6abc5e3c0473e061d35631df7551517f8b8f72d04",
+          "status": "manifest expectation only; not read now"
+        }
+      }
+    }
+  ],
+  "observations": {
+    "A1": -0.021674976996199715,
+    "B1": -2.1781030520313127,
+    "C1": null,
+    "D1": -0.48408775125689657,
+    "E1": -0.14434986768864286,
+    "F1": -0.13640703697064185,
+    "G2": 0.037240337308065044,
+    "H1": null
+  },
+  "native_N": {
+    "A1": 348,
+    "B1": 295,
+    "C1": 177,
+    "D1": 309,
+    "E1": 587,
+    "F1": 691,
+    "G2": 467,
+    "H1": 613
+  },
+  "prospective_numeric_opens": {
+    "statistics_NPZ": 15,
+    "baseline_NPZ": 16,
+    "encoder_NPZ": 8,
+    "unique_total_NPZ": 39,
+    "geometry_JSON": 8
+  },
+  "count_derivation_correction": "Sixteen unique deployment baseline pairs, not fifteen: eight tuner plus eight outer pairs. Earlier compact preliminary root summary fifteen/38opens was a derivation error; full C final report and exact-role join establish16/39. No numerical run or budget changed.",
+  "target_contract": {
+    "scale": 5000,
+    "canonical_target": "Exact saved scored observed_gradient beta per available patient, copied identically for every new arm and ROW. C/H stay unavailable.",
+    "prediction": "beta=5000*(a @ field); identical full support/reduction expression for every arm; one clip after baseline+alpha*newdelta.",
+    "continuous_shrink": "Exact clipped piecewise-affine sweep minimizes the saved-beta squared error over alpha in[0,1], including endpoints and all clipping events; smallest alpha on exact ties. It uses beta-target directly in the eventwise affine root, and does not claim bit-identical recreation of the old unscaled fractional target or old unrun shrink.",
+    "roundoff": "No target tolerance or near-zero rounding. Float64 event reduction, root and beta score have ordinary floating error, explicitly recorded; old fractional-target bits are unavailable. This convention is prospective and shared, not a changed patient endpoint or RNA replay.",
+    "inference": "No target a or beta enters a fitted field; a/beta only tune/evaluate within assigned recipient roles. Fitting only consumes old saved H/h/T/r/scales and moments."
+  },
+  "adapter_release": "Only NEW cached adapter/tests/implementation record, synthetic schema/role/ID/order/hash/error checks <=12 synthetic NPZ opens and <=96 synthetic array keys. Zero public fit/mock callbacks, zero real NPZ/geometry array parse/RNA/card replay/scientific fits/Git/core/oldsource writes. Numeric production input validation occurs only in a separate later prospective card invocation.",
+  "solver_dependencies": "Construct all773 dimensions, retained signed eigensystem and null support from stored H, plus native bound errors. Count these decompositions and certificate work. No learned feature or nuisance refit, PSD projection, truncation, baseline forward or fake FitTruth.",
+  "historical_limits": "Old143-lock/card evidence stays historic; exact4.71 archive/source commit resolves old PLAN pin, never old validate_card/reinvoke. New card uses current PLAN/source pins. Native truth/valid masks and confirmation/physical cost not supplied.",
+  "actual_actions": {
+    "NPZ_or_numeric_array_parses": 0,
+    "scientific_imports": 0,
+    "RNA_reads": 0,
+    "fits": 0,
+    "solvers": 0,
+    "forwards": 0,
+    "old_card_validate_or_invoke": 0
+  }
+}

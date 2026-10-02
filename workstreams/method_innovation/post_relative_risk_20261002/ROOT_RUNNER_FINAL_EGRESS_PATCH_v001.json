@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-10-01T23:50:34.342541+00:00",
+  "status": "ROOT_EGRESS_PATCH_FROZEN_FINAL_REVIEW_PENDING",
+  "previous_runner": {
+    "sha256": "a4350c32eee00dfb3ccd391dd88d3760b0a0f4b0802a7878c883989fa58426ca",
+    "bytes": 23093
+  },
+  "current_runner": {
+    "sha256": "f4fa57da2f122277bbaceaacb1c4c7bb293fbbd83f868cae8df5a06d10734d06",
+    "bytes": 24034
+  },
+  "preserved_archive": "before_runner_egress_v001/",
+  "reason": "Source audit found first lazy measurement read missing from cache snapshot, and failed load finalization re-entered loaded-only property.",
+  "change": "Read measurement only after successful load; record failure as uncertainty; snapshot after attempted read. Add explicit uninstrumented/legacy-failed counter coverage limits. No estimator, optimizer, tolerances, field, menu, gate or fitting roles changed. Ordinary result/telemetry repair within unreleased final package; no third shared numerical solver repair.",
+  "tests": "Prior14checks/4rootmockcallbacks preserved and not rerun. Independent \u22648callback scope will cover two essential mock egress paths; no new root callbacks.",
+  "numerical_actions": 0,
+  "source_acceptance": null,
+  "real_release": 0
+}

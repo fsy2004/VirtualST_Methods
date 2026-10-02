@@ -1,0 +1,18 @@
+# Guarded-mean cached adapter author implementation
+
+Frozen author source 2026-10-01T23:20:17.194Z; current PLAN4.73 and adopted cache contract d92450987a4f654aa3c385b9d21de031e3dee4bb54b970a0817824f2039adbdb. This delivers only the new adapter/tests and records.
+
+Source: src/m1_guarded_mean_cached_data.py SHA72ab3e472eb0c3b5e3d16d24049dd1d79f0e4712bd6f5f6af142cdf2193c2524.
+Tests: tests/test_m1_guarded_mean_cached_data.py SHA629cf260123f8e7598b66906fbe6a0045acd35867100edc745d453c383435e60.
+
+CachedProvider(root,contract) initializes metadata only. Explicit load()->self supplies immutable images for8 complete native patients. prepare(sortedF) lazily returns the immutable old full773 FittingPreparation from one of15 frozen statistic roles; its retained signed eigendecomposition is counted separately. baseline(sortedF,recipient) returns the complete clipped read-only field for one of16 tuner/outer pairs, with recipient outsideF. observations is exact saved beta/None; measurement_metadata is detached scalar metadata; stats()/snapshot() retain counters, failures and source-role joins. Failed payload roles are preserved with no automatic retry.
+
+Initialization joins the frozen feasibility report, historical card operator/encoder/source metadata, fixed ROW(.5,.01) source/config key, and all57 strict nuisance/98crossfit/106prediction journal roles. Input parsing uses exact byte-verified buffers, allow_pickle=False, declared full773 shapes and complete ID/grid/pixel order. Image raw773 follows the original auditor's geometry/BFS/reduction order. Frozen count-ID presence supplies the report support and ImagePatient validation only; no validity/library/fraction feature is created. No old loader/validator, FeatureMap.fit, baseline model or RNA access is used.
+
+One actual behavior run passed12 unittest cases in2.106s. Exact charged totals:12 synthetic NPZ opens,49 array-key reads,9 synthetic geometry JSON reads,1 full773 synthetic eigendecomposition,0 fit/mock callbacks and0 oracles. All12 NPZ openings are exhausted;47 unused key slots cannot authorize another opening. Required lazy/ID/order/role/source/hash/schema/clipping/cache/failure predicates passed. No real NPZ/geometry numeric parse/RNA/fit/card replay occurred.
+
+Initial source/test copies are preserved. Two metadata-only preflights failed because default python lacked numpy and Python312 lacked pytest; no arrays were opened. The draft test harness was converted to built-in unittest before the first actual behavior run, with no install or adapter-source change. One invalid replacement patch was rejected without writing. There were0 functional repairs and0 source changes after the passing run. Actual command/stdout and quota journal are pinned in the JSON; intermediates total63 files/348059B.
+
+This is computational behavior evidence only. Real39-NPZ schemas/equivalence, resources and efficacy require root's independent review and a separately frozen NEW card. The target evaluator and continuous clipped shrink remain root-owned and use the adopted exact saved-beta contract; old unscaled target bits are not asserted.
+
+Contemporary sole-root checkpoint: RESOURCE761895f4 closed after2 root fit attempts (1 accepted,1 hardmax computation-gap failure), unused third closed; no real/card/sourceacceptance/caps release. C reads the current STATE checkpoint as text only. PLAN4.73/cachecontract and C source/test/API remain unchanged; no C repair or replay. The prior mutable STATE exposure is preserved separately in JSON, with current STATE pin a20364f7b3938ff1af8df12c50593b5066aafe6ee376ee673be049303337b4bb.

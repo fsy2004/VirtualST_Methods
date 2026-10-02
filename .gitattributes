@@ -300,3 +300,16 @@ literature/innovation_20261002/root_post_relative_competition_v001.md -text whit
 workstreams/method_innovation/post_relative_risk_20261002/*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 workstreams/method_innovation/post_relative_risk_20261002/C_ORIGINAL_v001.json whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
 workstreams/method_innovation/post_relative_risk_20261002/C_ORIGINAL_v001.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# D138 preserve reviewed new-source/test bytes under Windows core.autocrlf.
+src/m1_guarded_mean_learner.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+src/m1_guarded_mean_cached_data.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+src/run_m1_guarded_mean_real_v1.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+src/run_m1_guarded_mean_resource.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+tests/test_m1_guarded_mean_learner.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+tests/test_m1_guarded_mean_cached_data.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+tests/test_m1_guarded_mean_runner.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# D139 exact attribute and final frozen review bytes.
+.gitattributes -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+workstreams/method_innovation/post_relative_risk_20261002/GUARDED_MEAN_FINAL_SOURCE_REVIEW_v001.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof

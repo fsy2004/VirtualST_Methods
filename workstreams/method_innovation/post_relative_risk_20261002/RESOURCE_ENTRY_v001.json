@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-10-01T23:11:01.282451+00:00",
+  "status": "ONE_ENGINEERING_RESOURCE_INVOCATION_RELEASED_ZERO_REAL_INPUT",
+  "source_locks": {
+    "src/m1_guarded_mean_learner.py": "d4293a84907931932d982ab389eaae3b9f11341f905d29c21338ed0342d954e7",
+    "src/m1_relative_risk_learner_v2.py": "85472ec7c8035e69117e52a7057f9117a932205b15eecb4e7f4b2ed512966ce6",
+    "src/run_m1_guarded_mean_real_v1.py": "a4350c32eee00dfb3ccd391dd88d3760b0a0f4b0802a7878c883989fa58426ca",
+    "src/run_m1_guarded_mean_resource.py": "19a64e1103521a655d3a79ed808370256d3f0a97f2f5f8ec305ef4d0b1c4074f"
+  },
+  "seed": 42,
+  "native_fitting_rows": 3500,
+  "feature_columns": 773,
+  "fit_calls_max": 3,
+  "arms": [
+    "GUARDED_MEAN_REPORT_CORRECTION",
+    "DIRECT_HARD_MAX_RELATIVE_CORRECTION",
+    "MEAN_TRUST_CORRECTION"
+  ],
+  "lambda": 0.01,
+  "tau": null,
+  "synthetic_baseline": "fixedconstant.001/no fitting",
+  "wall_seconds_cap": 180,
+  "cpu_seconds_cap": 120,
+  "memory_bytes_cap": 1073741824,
+  "output_bytes_cap": 8388608,
+  "threads": 1,
+  "processes": 1,
+  "invocations_max": 1,
+  "retries": 0,
+  "old_source_execution": "Immutable old feature/preparation/mean/predict as explicitsynthetichelper only; no oldRESOURCE/card/BaselineProvider/loadRNA or realcache input",
+  "correctness_callbacks": "B8/root4/review0=12of24;B2oracles/sharednewrepair1of2. RESOURCE3fits separate, not efficacy.",
+  "real_run_caps": null,
+  "source_review": "Pending exact resource+allsourcefreeze, no independentnumeric review releasedyet",
+  "output_dir": "work/m1_guarded_mean_resource_v001"
+}

@@ -1,0 +1,1127 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-10-01",
+  "status": "AUTHOR_ESSENTIAL_CHECKS_PASS_FROZEN_PENDING_INDEPENDENT_SOURCE_ACCEPTANCE",
+  "decision": "D137",
+  "selection_sha256": "12260ff4ea992964df30b5b78151c5e184335e43029374711168b254cceaf1e8",
+  "PLAN_sha256": "fcf6770ca618e811317b44d7c4088d19c133e4ea4c91b0d3259dd21242f7a0d8",
+  "critic_sha256": "1f6af81535c0ed1adfa9089efc3cabaacbb76dd0855ff6bc1fed779cc73742a9",
+  "immutable_dependency_sha256": "85472ec7c8035e69117e52a7057f9117a932205b15eecb4e7f4b2ed512966ce6",
+  "scope": "Only src/m1_guarded_mean_learner.py, tests/test_m1_guarded_mean_learner.py and this author record pair. No real inputs/NPZ/RNA/image payloads, no resource fixture, scientific card, old source/tests/original edits, core or Git.",
+  "recovery": {
+    "mandate": "Entire current mandate read first80/rest in this batch.",
+    "PLAN": "Entire current4.73 read first36/rest.",
+    "STATE": "Operative first5 lines.",
+    "DECISIONS": "Entire current D137 entry.",
+    "selection": "Entire current JSON.",
+    "critic": "Entire prospective_B_evaluator, recommendation and B_evaluation objects; not a fresh full C-evaluation or whole critic read.",
+    "old_source": "Entire immutable V2 source read bounded first250/next180/rest.",
+    "interfaces": "m1_soft_reference_learner.py first130lines ImagePatient/FitTruth.",
+    "skill": "Entire executing-plans SKILL.md read; no approval/pause instruction."
+  },
+  "source_preparation_before_any_test": {
+    "draft_before_bound_review": "\"\"\"D137 guarded mean and exact hard-max correction on immutable full773 stats.\n\nOne SLSQP concave-dual algorithm, no entropy, rank truncation or restart.\nThe mean control delegates to the immutable accepted D135 implementation.\nEvery new-arm fit gets one original-coordinate native radial construction and\none fresh native/band/weak-dual-gap certificate; infeasibility stays explicit.\n\"\"\"\nfrom __future__ import annotations\n\nimport math\nfrom collections.abc import Mapping\nimport numpy as np\nfrom scipy.linalg import cho_factor, cho_solve, eigh\nfrom scipy.optimize import minimize\n\nfrom src import m1_relative_risk_learner_v2 as old\n\nFeatureMap = old.FeatureMap\nFittingPreparation = old.FittingPreparation\nCorrectionModel = old.CorrectionModel\nNumericalFailure = old.NumericalFailure\nImagePatient = old.ImagePatient\nFitTruth = old.FitTruth\nDIMENSION = old.DIMENSION\nprepare_fitting = old.prepare_fitting\n\nGUARD = \"GUARDED_MEAN_REPORT_CORRECTION\"\nHARD_MAX = \"DIRECT_HARD_MAX_RELATIVE_CORRECTION\"\nMEAN = \"MEAN_TRUST_CORRECTION\"\nARMS = (GUARD, HARD_MAX, MEAN)\nLAMBDA_MENU = (.001, .01, .1, 1.)\nMAX_ITERATIONS = 300\nMAX_JOINT_EVALUATIONS = 800\nDUAL_FTOL = 1e-15\nFEASIBILITY_REL = 1e-9\nBAND_REL = 1e-9\nGAP_REL = 1e-7\nLINEAR_REL = 1e-9\nSIMPLEX_SUM_TOL = 1e-12\nEIG_ERROR_FACTOR = 128.\n\n\ndef _bump(counters, key):\n    counters[key] = counters.get(key, 0)+1\n\n\ndef _layout(prep):\n    nonzero = np.flatnonzero(prep.r != 0)\n    equal = np.flatnonzero(prep.r == 0)\n    return nonzero, equal, np.minimum(0., 2*prep.r), np.maximum(0., 2*prep.r)\n\n\ndef _multipliers(prep, arm, x):\n    m = len(prep.r)\n    if arm == HARD_MAX:\n        return x[:-1], float(x[-1]), np.zeros(m), np.zeros(m), np.zeros(m)\n    nz, eq, _, _ = _layout(prep)\n    k = len(nz)\n    alpha, beta, eta = np.zeros(m), np.zeros(m), np.zeros(m)\n    alpha[nz], beta[nz] = x[:k], x[k:2*k]\n    eta[nz] = alpha[nz]-beta[nz]\n    eta[eq] = x[2*k:2*k+len(eq)]\n    return np.full(m, 1/m), float(x[-1]), alpha, beta, eta\n\n\ndef _dual(prep, arm, lambda_, x, counters):\n    \"\"\"Analytic dual and envelope gradient in an exact orthogonal basis.\"\"\"\n    pi, mu, alpha, beta, eta = _multipliers(prep, arm, x)\n    diagonal = lambda_+mu*prep.eigenvalues\n    if (np.any(diagonal <= 0) or not np.isfinite(diagonal).all()\n            or np.any(pi < 0) or mu < 0):\n        raise NumericalFailure(\"INVALID_SPECTRAL_DUAL_DOMAIN\")\n    b = prep.rotated_T.T @ (pi*prep.r-.5*eta)+mu*prep.rotated_h\n    inv_b = b/diagonal\n    U = prep.rotated_T.T*np.sqrt(pi)\n    inv_U = U/diagonal[:, None]\n    _bump(counters, \"dual_cholesky_calls\")\n    factor = cho_factor(np.eye(len(pi))+U.T @ inv_U, lower=True, check_finite=True)\n    _bump(counters, \"dual_linear_solves\")\n    w = inv_b-inv_U @ cho_solve(factor, U.T @ inv_b, check_finite=True)\n    z = prep.rotated_T @ w\n    losses = z*z-2*prep.r*z\n    q = float(np.sum(prep.eigenvalues*w*w)-2*prep.rotated_h @ w)\n    if arm == HARD_MAX:\n        value = -float(b @ w)\n        gradient = np.r_[losses, q]\n    else:\n        nz, eq, lower, upper = _layout(prep)\n        value = -float(b @ w)-float(alpha @ upper)+float(beta @ lower)\n        gradient = np.r_[z[nz]-upper[nz], lower[nz]-z[nz], z[eq], q]\n    return value, gradient, w\n\n\ndef _normalize_pi(x, diagnostics):\n    \"\"\"Deterministic finite-simplex representation, not a fit/restart.\"\"\"\n    pi = np.array(x[:-1], dtype=float, copy=True)\n    total = math.fsum(float(v) for v in pi)\n    if (not np.isfinite(pi).all() or np.any(pi < 0)\n            or not np.isfinite(total) or total <= 0\n            or abs(total-1.) > SIMPLEX_SUM_TOL):\n        raise NumericalFailure(\"INVALID_HARD_MAX_SIMPLEX\")\n    before = pi.copy()\n    pi /= total\n    j = int(np.argmax(pi))\n    pi[j] += 1.-math.fsum(float(v) for v in pi)\n    if np.any(pi < 0):\n        raise NumericalFailure(\"INVALID_NORMALIZED_HARD_MAX_SIMPLEX\")\n    diagnostics[\"simplex_normalization\"] = {\n        \"pre_sum\": total, \"post_sum\": math.fsum(float(v) for v in pi),\n        \"norm_motion\": float(np.linalg.norm(pi-before))}\n    return np.r_[pi, x[-1]]\n\n\ndef _fresh_certificate(prep, w, arm, lambda_, x, counters):\n    \"\"\"Original-coordinate weak-dual bound with residual and roundoff allowance.\n\n    No finite-multiplier attainment assumption is needed for a valid lower bound.\n    A conservative fresh spectral floor is used in the residual quadratic bound.\n    \"\"\"\n    _bump(counters, \"fresh_certificates\")\n    pi, mu, alpha, beta, eta = _multipliers(prep, arm, x)\n    lower, upper = np.minimum(0., 2*prep.r), np.maximum(0., 2*prep.r)\n    z = prep.T @ w\n    losses = z*z-2*prep.r*z\n    primal = float((np.mean(losses) if arm == GUARD else np.max(losses))\n                   +lambda_*float(w @ w))\n    Hw = prep.H @ w\n    q = float(w @ Hw-2*prep.h @ w)\n    upper_error = float(max(0., np.max(z-upper)))\n    lower_error = float(max(0., np.max(lower-z)))\n    band_tol = BAND_REL*(1+float(max(np.max(np.abs(lower)), np.max(np.abs(upper)))))\n    K = lambda_*np.eye(DIMENSION)+(prep.T.T*pi) @ prep.T+mu*prep.H\n    b = prep.T.T @ (pi*prep.r-.5*eta)+mu*prep.h\n    _bump(counters, \"certificate_cholesky_calls\")\n    factor = cho_factor(K, lower=True, check_finite=True)\n    _bump(counters, \"certificate_linear_solves\")\n    solved = cho_solve(factor, b, check_finite=True)\n    residual = K @ solved-b\n    linear_residual = float(np.linalg.norm(residual)/(1+np.linalg.norm(b)))\n    _bump(counters, \"certificate_eigenvalue_calls\")\n    eigen_min = float(eigh(K, eigvals_only=True, subset_by_index=(0, 0),\n                           check_finite=True, driver=\"evr\")[0])\n    eps = np.finfo(float).eps\n    matrix_scale = max(1., float(np.linalg.norm(K, ord=np.inf)))\n    spectral_error = EIG_ERROR_FACTOR*eps*DIMENSION*matrix_scale\n    spectral_floor = eigen_min-spectral_error\n    if not np.isfinite(spectral_floor) or spectral_floor <= 0:\n        raise NumericalFailure(\"FRESH_POSITIVE_SPECTRAL_FLOOR_REJECTED\")\n    gamma = (8*DIMENSION*eps)/(1-8*DIMENSION*eps)\n    absolute_Kx = np.abs(K) @ np.abs(solved)\n    residual_error = gamma*float(np.linalg.norm(absolute_Kx+np.abs(b)))\n    residual_bound = float(np.linalg.norm(residual))+residual_error\n    quadratic_upper = float(2*b @ solved-solved @ K @ solved\n                            +residual_bound**2/spectral_floor)\n    offset = -float(alpha @ upper)+float(beta @ lower) if arm == GUARD else 0.\n    absolute_quadratic = float(np.abs(solved) @ absolute_Kx)\n    allowance = gamma*(1+abs(primal)+abs(offset)\n                       +2*float(np.abs(b) @ np.abs(solved))+absolute_quadratic\n                       +residual_bound**2/spectral_floor)\n    dual_unrounded = offset-quadratic_upper\n    bound = dual_unrounded-allowance\n    gap = primal-bound\n    gap_tol = GAP_REL*(1+abs(primal)+prep.N0)\n    native_tol = FEASIBILITY_REL*(1+prep.N0)\n    dual_ok = bool(mu >= 0 and np.all(alpha >= 0) and np.all(beta >= 0)\n                   and np.isfinite(x).all())\n    if arm == HARD_MAX:\n        dual_ok = dual_ok and bool(np.all(pi >= 0)\n                                  and abs(math.fsum(float(v) for v in pi)-1.) <= SIMPLEX_SUM_TOL)\n    stationarity = 2*(lambda_*w+prep.T.T @ (pi*(z-prep.r))\n                      +mu*(Hw-prep.h))+(prep.T.T @ eta if arm == GUARD else 0.)\n    finite = bool(np.isfinite([primal, q, gap, bound, allowance, linear_residual]).all()\n                  and np.isfinite(w).all())\n    accepted = bool(finite and dual_ok and q <= native_tol\n                    and (arm != GUARD or max(upper_error, lower_error) <= band_tol)\n                    and linear_residual <= LINEAR_REL and -gap_tol <= gap <= gap_tol)\n    return {\n        \"accepted\": accepted, \"certificate_type\": \"FRESH_ORIGINAL_WEAK_DUAL\",\n        \"primal\": primal, \"dual_lower_bound\": bound, \"dual_unrounded\": dual_unrounded,\n        \"gap\": gap, \"gap_tolerance\": gap_tol, \"roundoff_allowance\": allowance,\n        \"native_q\": q, \"N0\": prep.N0, \"native_multiplier\": mu,\n        \"native_feasibility_tolerance\": native_tol,\n        \"band_checked\": arm == GUARD, \"band_lower\": lower.tolist(),\n        \"band_upper\": upper.tolist(), \"band_predictions\": z.tolist(),\n        \"band_upper_violation\": upper_error, \"band_lower_violation\": lower_error,\n        \"band_feasibility_tolerance\": band_tol,\n        \"upper_multipliers\": alpha.tolist(), \"lower_multipliers\": beta.tolist(),\n        \"equality_indices\": np.flatnonzero(prep.r == 0).tolist(),\n        \"free_equality_multipliers\": eta[prep.r == 0].tolist() if arm == GUARD else [],\n        \"dual_feasible\": dual_ok, \"patient_weights\": pi.tolist(),\n        \"report_losses\": losses.tolist(), \"stationarity_norm\": float(np.linalg.norm(stationarity)),\n        \"linear_residual\": linear_residual, \"linear_residual_tolerance\": LINEAR_REL,\n        \"fresh_minimum_K_eigenvalue\": eigen_min, \"spectral_error_allowance\": spectral_error,\n        \"spectral_lower_floor\": spectral_floor, \"residual_norm_bound\": residual_bound,\n        \"coefficient_norm\": float(np.linalg.norm(w)),\n        \"hard_max_duality_slack\": float(np.max(losses)-pi @ losses) if arm == HARD_MAX else None}\n\n\ndef _zero_certificate(prep, arm, lambda_, counters):\n    _bump(counters, \"fresh_certificates\")\n    # The immutable null-space checker validates native/report support; this is\n    # not an arbitrary zero fallback. Its objective at zero is also zero here.\n    cert = old._non_slater_certificate(prep, old.ARMS[1], lambda_, None)\n    cert.update(arm=arm, band_checked=arm == GUARD,\n                band_upper_violation=0., band_lower_violation=0.,\n                band_feasibility_tolerance=BAND_REL*(1+2*float(np.max(np.abs(prep.r)))))\n    _bump(counters, \"nullspace_certificates\")\n    return cert\n\n\ndef fit_correction(prep, arm, lambda_, tau=None):\n    \"\"\"Registered finite estimator; all failures retain diagnostics.\"\"\"\n    counters = {\"fit_calls\": 1, \"optimizer_iterations\": 0, \"joint_evaluations\": 0,\n                \"fresh_certificates\": 0, \"dual_cholesky_calls\": 0,\n                \"dual_linear_solves\": 0, \"certificate_cholesky_calls\": 0,\n                \"certificate_linear_solves\": 0, \"certificate_eigenvalue_calls\": 0,\n                \"native_restoration_checks\": 0, \"native_restoration_applications\": 0,\n                \"native_restoration_matvecs\": 0, \"nullspace_certificates\": 0}\n    diag = {\"status\": \"STARTED\", \"counters\": counters,\n            \"solver\": \"SLSQP_CONCAVE_DUAL_NO_RESTART\",\n            \"initial_primal\": \"zero\", \"initial_dual\": \"zero_band_multipliers,uniform_pi,mu0\"}\n    try:\n        if not isinstance(prep, FittingPreparation) or arm not in ARMS:\n            raise ValueError(\"registered immutable preparation and exact arm required\")\n        lambda_ = float(lambda_)\n        if lambda_ not in LAMBDA_MENU or tau is not None:\n            raise ValueError(\"frozen fourlambda menu and tauNone required\")\n        if arm == MEAN:\n            model = old.fit_correction(prep, MEAN, lambda_, None)\n            model.diagnostics[\"delegated_mean_control\"] = {\n                \"implementation\": \"immutable85472ec7_D135_mean\",\n                \"public_fit_count\": 1, \"nested_call_double_counted\": False}\n            return model\n        if np.all(prep.h == 0):\n            cert = _zero_certificate(prep, arm, lambda_, counters)\n            diag[\"certificate\"] = cert\n            if not cert[\"accepted\"]:\n                raise NumericalFailure(\"NON_SLATER_NULLSPACE_CERTIFICATE_REJECTED\")\n            w = np.zeros(DIMENSION)\n            diag[\"status\"] = \"ZERO_CORRECTION\"\n        else:\n            m = len(prep.r)\n            if arm == GUARD:\n                nz, eq, _, _ = _layout(prep)\n                start = np.zeros(2*len(nz)+len(eq)+1)\n                bounds = [(0., None)]*(2*len(nz))+[(None, None)]*len(eq)+[(0., None)]\n                constraints = ()\n            else:\n                start = np.r_[np.full(m, 1/m), 0.]\n                bounds = [(0., 1.)]*m+[(0., None)]\n                constraints = ({\"type\": \"eq\", \"fun\": lambda x: float(np.sum(x[:-1])-1.),\n                                \"jac\": lambda x: np.r_[np.ones(m), 0.]},)\n\n            def joint(x):\n                if counters[\"joint_evaluations\"] >= MAX_JOINT_EVALUATIONS:\n                    raise NumericalFailure(\"JOINT_EVALUATION_CAP\")\n                _bump(counters, \"joint_evaluations\")\n                value, gradient, _ = _dual(prep, arm, lambda_, x, counters)\n                if not np.isfinite(value) or not np.isfinite(gradient).all():\n                    raise NumericalFailure(\"NONFINITE_DUAL_EVALUATION\")\n                return -value, -gradient\n\n            def callback(_):\n                _bump(counters, \"optimizer_iterations\")\n                if counters[\"optimizer_iterations\"] > MAX_ITERATIONS:\n                    raise NumericalFailure(\"OPTIMIZER_ITERATION_CAP\")\n\n            result = minimize(joint, start, method=\"SLSQP\", jac=True, bounds=bounds,\n                              constraints=constraints, callback=callback,\n                              options={\"maxiter\": MAX_ITERATIONS, \"ftol\": DUAL_FTOL, \"disp\": False})\n            diag.update(optimizer_success=bool(result.success), optimizer_status=int(result.status),\n                        optimizer_message=str(result.message))\n            x = np.array(result.x, dtype=float, copy=True)\n            if arm == HARD_MAX:\n                x = _normalize_pi(x, diag)\n            if counters[\"joint_evaluations\"] >= MAX_JOINT_EVALUATIONS:\n                raise NumericalFailure(\"JOINT_EVALUATION_CAP_BEFORE_FINAL\")\n            _bump(counters, \"joint_evaluations\")\n            _, _, rotated = _dual(prep, arm, lambda_, x, counters)\n            w = prep.eigenvectors @ rotated\n            diag[\"native_restoration\"] = {}\n            w, restoration = old._restore_native_feasibility(prep, w, counters,\n                                                             diag[\"native_restoration\"])\n            cert = _fresh_certificate(prep, w, arm, lambda_, x, counters)\n            diag[\"certificate\"] = cert\n            restoration[\"post_q\"] = cert[\"native_q\"]\n            if not cert[\"accepted\"]:\n                raise NumericalFailure(\"FRESH_GUARD_OR_HARD_MAX_CERTIFICATE_REJECTED\")\n            diag[\"status\"] = \"CONVERGED\"\n        return CorrectionModel(prep.feature_map, prep.sigma, w, prep.patients,\n                               arm, lambda_, None, prep.c_F, diag)\n    except Exception as exc:\n        diag[\"status\"] = \"UNCERTAIN_COMPUTATION_NOT_EFFICACY\"\n        diag[\"failure\"] = getattr(exc, \"code\", type(exc).__name__)\n        if isinstance(exc, NumericalFailure):\n            if arm == MEAN and exc.diagnostics:\n                raise\n            exc.diagnostics = diag\n            raise\n        raise NumericalFailure(type(exc).__name__+\": \"+str(exc), diag) from exc\n\n\ndef predict_correction(model, image, baseline_packet, alpha=1.):\n    if isinstance(model, CorrectionModel) and model.arm in (GUARD, HARD_MAX) and float(alpha) != 1.:\n        raise ValueError(\"guarded mean and hardmax deployment alpha fixed1\")\n    return old.predict_correction(model, image, baseline_packet, alpha=alpha)\n\n\ndef model_snapshot(model):\n    return old.model_snapshot(model)\n",
+    "change": "Before any tests/source freeze, root source-review preparation required a justified positive spectral floor. Draft fresh-eigh error-factor floor replaced with full H-eigensystem reconstruction/orthogonality bound and explicit K/b assembly errors. This is initial source preparation, not a shared computational repair; exact draft retained.",
+    "fit_callbacks": 0,
+    "oracle_optimizations": 0
+  },
+  "algorithm": {
+    "arms": [
+      "GUARDED_MEAN_REPORT_CORRECTION",
+      "DIRECT_HARD_MAX_RELATIVE_CORRECTION",
+      "MEAN_TRUST_CORRECTION"
+    ],
+    "menu": [
+      0.001,
+      0.01,
+      0.1,
+      1
+    ],
+    "tau": null,
+    "candidate_alpha": 1,
+    "new_arm_algorithm": "One deterministic SLSQP concave-dual optimization, analytic gradient, ftol1e-15, initial zero band/equality/native multipliers or uniform simplex and native0. No entropy/hardmax substitution, restart, fallback, rank truncation or whitening. Full773 existing orthogonal eigensystem and Woodbury for joint evaluations.",
+    "guard_dual": "pi=uniform; eta=alpha-beta on exactly nonzero-r rows, eta=free nu on exactly r0 rows. K=lambdaI+T'diag(pi)T+muH; b=T'(pi*r-.5eta)+mu h; D=-b'K^-1b-alpha'u+beta'l. Gradients upper z-u, lower l-z, free equality z, native q.",
+    "hard_max_dual": "pi>=0,sum pi=1; mu>=0. Same K and b=T'(pi*r)+mu h, lower D=-b'K^-1b. Pi gradient is E, native gradient q. Fresh primal uses max(E), not entropy. Deterministic finite-simplex normalization once; invalid raw simplex rejected.",
+    "caps": {
+      "iterations_per_fit": 300,
+      "joint_evaluations_per_fit": 800,
+      "final_dual_eval_charged": true,
+      "fresh_certificates_per_ordinary_fit": 1,
+      "native_radial_checks_per_ordinary_fit": 1,
+      "native_radial_applications_max": 1,
+      "native_radial_extra_GEMVs_max": 2
+    },
+    "restoration": "Immutable D135 helper checks original native q once and radially scales only a valid positive-headroom ray. This is not band restoration. Exactly feasible bands containing0 are preserved by scaling; arbitrary pre-band violation is not rescued. Fresh complete original certificate accepts or rejects. Exacth0 branch unchanged and separately null-certified.",
+    "certificate": {
+      "native_tolerance": "1e-9*(1+N0)",
+      "band_tolerance": "1e-9*(1+max(abs(l),abs(u)))",
+      "gap_tolerance": "1e-7*(1+abs(primal)+N0)",
+      "linear_tolerance": "norm(K*x-b)/(1+norm(b)) <=1e-9",
+      "spectral_floor": "For full stored H eigensystem V,d compute R=H\u2212Vdiag(d)V' and O=VV'\u2212I, with gamma=(8D eps)/(1\u22128D eps) absolute GEMM/subtraction/row-sum allowances rounded outward. h_floor=min(0,min(d))*(1+O_bound)\u2212R_bound. This bounds H from below without assuming exact eigenvectors or projecting/truncating negative eigenvalues.",
+      "assembly": "Original K is symmetrized after exact-form assembly. Bound report-Gram/native/diagonal assembly by gamma absolute row-sum norm; b assembly by gamma norm of absolute report/native products. ell=lambda+mu*h_floor\u2212K_assembly_bound rounded down, reject ell<=0.",
+      "lower_bound": "Fresh full original-coordinate Cholesky solve x. Bound exact residual using stored residual, floating GEMV error, b assembly error and K assembly error*norm(x). For ell<=lambda_min(K_exact), b'K^-1b <=2b'x\u2212x'Kx+residual_bound\u00b2/ell. Add quadratic/b assembly and gamma evaluation error; subtract from constraint constants. Weak duality supplies a global lower bound without finite-dual attainment.",
+      "cost": "Each ordinary certificate has one full Cholesky/linear solve; full native spectral bound uses4 dense D\u00d7D matrix products, original report Gram and absolute report Gram two products, three full matrix matvecs. Counters separate from optimizer/joint limits; no resource ceiling promised before actual fixture.",
+      "numerical_assumptions": "Conservative standard IEEE binary64 gamma bounds with finite arithmetic and no overflow; full statistics validated by immutable preparation. Spectral reconstruction checks actual stored matrices. Acceptance is a finite numerical approximation at fixed tolerances, not exact minimizer or universal feasibility.",
+      "nonSlater": "Exactly h0 uses immutable support/nullspace certificate and unique zero reason. Nearzero h/r not rounded. Other lacking finite certificate cases are UNCERTAIN_COMPUTATION_NOT_EFFICACY, no zero fallback."
+    },
+    "mean_control": "Public new fit call delegates once to immutable85472ec7 mean; its numerical-approximation/certificate semantics stay unchanged. One public callback counted, no double counting nested function.",
+    "API": "Reexports FeatureMap/FittingPreparation/prepare_fitting/CorrectionModel, fit_correction(prep,arm,lambda_,tau=None), predict_correction(model,image,baseline_packet,alpha=1), model_snapshot. Model.status/diagnostics/counters and NumericalFailure.diagnostics available. Deployment snapshot has no truth/native/report stats; old complete baseline/correction/raw/clipped field keys retained."
+  },
+  "pretest_plan": {
+    "author_fit_callbacks_max": 12,
+    "planned_first_attempt": 7,
+    "author_generic_oracles_max": 2,
+    "planned_oracles": 2,
+    "shared_repairs_max": 2,
+    "used_repairs": 0,
+    "essential": "Inactive guard/immutable mean identity; active directional/native/band; independent2D GUARD QCQP and hardmax epigraph oracles; analytic dual gradients separate; exactr0 free equality; exacth0 valid zero and deliberate unsupported null rejection; hardmax zero direct weak certificate; direct bad-primal rejection; full field and deployment/query/truth/recipient/alpha isolation.",
+    "not_efficacy": "All inputs are small explicit in-memory engineering objects/manual convex statistics. No favorable teacher or scientific performance comparison.",
+    "all_attempts": "Before any repair request preserve exact first source/test bytes and stdout/exception/counters here. Do not replay a full suite; retain remaining author margin and root allocation."
+  },
+  "actual_counts_and_limits": {
+    "actual_fit_callbacks": 7,
+    "accepted_fit_callbacks": 6,
+    "intentional_rejected_fit_callbacks": 1,
+    "generic_oracle_optimizations": 2,
+    "generic_oracle_iterations": 8,
+    "generic_oracle_objective_evaluations": 9,
+    "generic_oracle_gradient_evaluations": 8,
+    "fit_counters_aggregate": {
+      "fit_calls": 7,
+      "optimizer_iterations": 37,
+      "joint_evaluations": 43,
+      "fresh_certificates": 7,
+      "dual_cholesky_calls": 41,
+      "dual_linear_solves": 41,
+      "certificate_cholesky_calls": 4,
+      "certificate_linear_solves": 4,
+      "native_spectral_checks": 4,
+      "native_spectral_dense_matmuls": 16,
+      "certificate_report_gram_products": 8,
+      "certificate_full_matrix_matvecs": 12,
+      "native_restoration_checks": 5,
+      "native_restoration_applications": 0,
+      "native_restoration_matvecs": 5,
+      "nullspace_certificates": 2
+    },
+    "gradient_only_dual_evaluations": 22,
+    "gradient_only_cholesky_and_linear_solves": 22,
+    "direct_certificate_arithmetic_calls": 2,
+    "direct_certificate_cholesky_and_linear_solves": 2,
+    "preparation_eigendecompositions": 8,
+    "feature_map_fits": 1,
+    "in_memory_native_rows": 12,
+    "full_feature_dimension": 773,
+    "actual_predictions": 5,
+    "accepted_predictions": 1,
+    "intentional_rejected_predictions": 4,
+    "actual_snapshot_calls": 6,
+    "checks": 26,
+    "all_checks_passed": true,
+    "shared_repairs_consumed": 0,
+    "author_fit_callback_margin": 5,
+    "author_generic_oracle_margin": 0,
+    "root_reviewer_oracle_reservation_remaining": 2,
+    "metadata_only_posttest_delta": "Test-journal snapshots count changed1->6, because any(generator) called model_snapshot once per six queried keys. No behavior/math changes or fit/test replay. Exact initial source/test/output retained.",
+    "source_derived_delegated_operation_counts": {
+      "mean": {
+        "dual_evaluations": 2,
+        "small_cholesky_calls": 2,
+        "small_linear_solves": 2,
+        "full_certificate_cholesky_calls": 1,
+        "full_certificate_linear_solves": 1,
+        "original_certificate_full_matrix_matvecs": 5,
+        "native_restoration_GEMVs": 1,
+        "meaning": "Executed immutable ordinary-mu0 branch; derived from exact source, not newly instrumented internal callbacks."
+      },
+      "two_null_certificates": {
+        "native_H_null_products": 2,
+        "report_T_null_products": 2,
+        "spectral_norm_SVD_calls": 6,
+        "native_objective_GEMVs": 2,
+        "meaning": "Executed immutable nonempty-null branches; exact source-derived helper calls, not additional fits/optimizers."
+      }
+    },
+    "limits": "Engineering correctness only; real utility/RESOURCE/caps/card/cache validation and independent source acceptance remain pending. Priormean numerical approximation semantics preserved; new source global lower-bound conventions need independent review. No real arrays/input/source reads or scientific fits.",
+    "first_source_freeze": "No source math changes after first passing test; only declared snapshot telemetry corrected in test. Frozen essential checks completed; no optional suite replay."
+  },
+  "attempts": [
+    {
+      "index": 1,
+      "exit_code": 0,
+      "wall_time_seconds": 5.300994,
+      "exact_stdout": "D137_AUTHOR_JOURNAL={\"status\": \"PASS\", \"failure\": null, \"fit_callbacks\": [{\"index\": 1, \"label\": \"inactive guards\", \"state\": \"RETURNED\", \"status\": \"CONVERGED\", \"diagnostics\": {\"status\": \"CONVERGED\", \"counters\": {\"fit_calls\": 1, \"optimizer_iterations\": 1, \"joint_evaluations\": 2, \"fresh_certificates\": 1, \"dual_cholesky_calls\": 2, \"dual_linear_solves\": 2, \"certificate_cholesky_calls\": 1, \"certificate_linear_solves\": 1, \"native_spectral_checks\": 1, \"native_spectral_dense_matmuls\": 4, \"certificate_report_gram_products\": 2, \"certificate_full_matrix_matvecs\": 3, \"native_restoration_checks\": 1, \"native_restoration_applications\": 0, \"native_restoration_matvecs\": 1, \"nullspace_certificates\": 0}, \"solver\": \"SLSQP_CONCAVE_DUAL_NO_RESTART\", \"initial_primal\": \"zero\", \"initial_dual\": \"zero_band_multipliers,uniform_pi,mu0\", \"optimizer_success\": true, \"optimizer_status\": 0, \"optimizer_message\": \"Optimization terminated successfully\", \"native_restoration\": {\"status\": \"IDENTITY\", \"pre_s\": 0.22910655777788666, \"pre_a\": 1.2727272727272734, \"pre_q\": -1.0436207149493868, \"theta\": 1.0, \"coefficient_norm_motion\": 0.0, \"post_q\": -1.0436207149493868}, \"certificate\": {\"accepted\": true, \"certificate_type\": \"FRESH_ORIGINAL_WEAK_DUAL\", \"primal\": -0.23426573426573427, \"dual_lower_bound\": -0.2342657342693974, \"dual_unrounded\": -0.23426573426573427, \"gap\": 3.663125358599473e-12, \"gap_tolerance\": 1.5342657342657342e-07, \"roundoff_allowance\": 3.663124914782119e-12, \"native_q\": -1.0436207149493868, \"N0\": 0.3, \"native_multiplier\": 0.0, \"native_feasibility_tolerance\": 1.3e-09, \"band_checked\": true, \"band_lower\": [0.0, 0.0, 0.0], \"band_upper\": [1.0, 0.4, 1.4], \"band_predictions\": [0.43356643356643376, 0.20279720279720292, 0.6363636363636367], \"band_upper_violation\": 0.0, \"band_lower_violation\": 0.0, \"band_feasibility_tolerance\": 2.4e-09, \"upper_multipliers\": [0.0, 0.0, 0.0], \"lower_multipliers\": [0.0, 0.0, 0.0], \"equality_indices\": [], \"free_equality_multipliers\": [], \"dual_feasible\": true, \"patient_weights\": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333], \"report_losses\": [-0.24558658125091695, -0.03999217565651132, -0.4859504132231405], \"stationarity_norm\": 5.570596577471692e-16, \"linear_residual\": 0.0, \"linear_residual_tolerance\": 1e-09, \"native_spectral_lower_floor\": -2.7462476737203296e-12, \"native_eigen_reconstruction_error_bound\": 2.746247673720329e-12, \"native_eigen_orthogonality_error_bound\": 2.746247673720329e-12, \"K_assembly_error_bound\": 1.5104362205461813e-12, \"b_assembly_error_bound\": 6.865619184300821e-13, \"spectral_lower_floor\": 0.09999999999848956, \"residual_norm_bound\": 2.782657212379669e-12, \"coefficient_norm\": 0.47865076807405904, \"hard_max_duality_slack\": null}}}, {\"index\": 2, \"label\": \"same immutable mean control\", \"state\": \"RETURNED\", \"status\": \"CONVERGED\", \"diagnostics\": {\"status\": \"CONVERGED\", \"counters\": {\"fit_calls\": 1, \"optimizer_iterations\": 0, \"joint_evaluations\": 2, \"fresh_certificates\": 1, \"native_restoration_checks\": 1, \"native_restoration_applications\": 0, \"native_restoration_matvecs\": 1}, \"initial_primal\": \"zero\", \"initial_dual\": \"uniform_pi,mu0\", \"solver\": \"BRACKET_BRENT_MEAN_DUAL_NO_RESTART\", \"optimizer_success\": true, \"optimizer_message\": \"inactive native trust atmu0\", \"optimizer_status\": 0, \"native_restoration\": {\"status\": \"IDENTITY\", \"pre_s\": 0.22910655777788666, \"pre_a\": 1.2727272727272734, \"pre_q\": -1.0436207149493868, \"theta\": 1.0, \"coefficient_norm_motion\": 0.0, \"post_q\": -1.0436207149493868}, \"certificate\": {\"accepted\": true, \"certificate_type\": \"FRESH_FULL_CHOLESKY_PRIMAL_DUAL\", \"primal\": -0.23426573426573427, \"dual_lower_bound\": -0.2342657342683941, \"dual_unrounded\": -0.23426573426573427, \"gap\": 2.6598168112457188e-12, \"gap_tolerance\": 1.5342657342657342e-07, \"roundoff_allowance\": 2.659827292375827e-12, \"native_q\": -1.0436207149493868, \"N0\": 0.3, \"native_feasibility_tolerance\": 1.3e-09, \"native_multiplier\": 0.0, \"linear_residual\": 0.0, \"linear_residual_tolerance\": 1e-09, \"stationarity_norm\": 5.570596577471692e-16, \"complementarity\": -0.0, \"patient_weights\": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333], \"report_losses\": [-0.24558658125091695, -0.03999217565651132, -0.4859504132231405], \"coefficient_norm\": 0.47865076807405904}, \"delegated_mean_control\": {\"implementation\": \"immutable85472ec7_D135_mean\", \"public_fit_count\": 1, \"nested_call_double_counted\": false}}}, {\"index\": 3, \"label\": \"active directional native/bands\", \"state\": \"RETURNED\", \"status\": \"CONVERGED\", \"diagnostics\": {\"status\": \"CONVERGED\", \"counters\": {\"fit_calls\": 1, \"optimizer_iterations\": 9, \"joint_evaluations\": 10, \"fresh_certificates\": 1, \"dual_cholesky_calls\": 10, \"dual_linear_solves\": 10, \"certificate_cholesky_calls\": 1, \"certificate_linear_solves\": 1, \"native_spectral_checks\": 1, \"native_spectral_dense_matmuls\": 4, \"certificate_report_gram_products\": 2, \"certificate_full_matrix_matvecs\": 3, \"native_restoration_checks\": 1, \"native_restoration_applications\": 0, \"native_restoration_matvecs\": 1, \"nullspace_certificates\": 0}, \"solver\": \"SLSQP_CONCAVE_DUAL_NO_RESTART\", \"initial_primal\": \"zero\", \"initial_dual\": \"zero_band_multipliers,uniform_pi,mu0\", \"optimizer_success\": true, \"optimizer_status\": 0, \"optimizer_message\": \"Optimization terminated successfully\", \"native_restoration\": {\"status\": \"IDENTITY\", \"pre_s\": 0.019999996119669045, \"pre_a\": 0.019999998059834427, \"pre_q\": -1.9401653825190657e-09, \"theta\": 1.0, \"coefficient_norm_motion\": 0.0, \"post_q\": -1.9401653825190657e-09}, \"certificate\": {\"accepted\": true, \"certificate_type\": \"FRESH_ORIGINAL_WEAK_DUAL\", \"primal\": -0.06133332748329171, \"dual_lower_bound\": -0.0613333333353001, \"dual_unrounded\": -0.061333333333333566, \"gap\": 5.85200838482125e-09, \"gap_tolerance\": 1.3613333274832916e-07, \"roundoff_allowance\": 1.9665285381941e-12, \"native_q\": -1.9401653825190657e-09, \"N0\": 0.3, \"native_multiplier\": 0.4336279391245516, \"native_feasibility_tolerance\": 1.3e-09, \"band_checked\": true, \"band_lower\": [0.0, -0.1, -0.1], \"band_upper\": [2.0, 0.0, 0.0], \"band_predictions\": [0.09999998899163295, -2.615078362189216e-09, -0.09999999160671132], \"band_upper_violation\": 0.0, \"band_lower_violation\": 0.0, \"band_feasibility_tolerance\": 3.0000000000000004e-09, \"upper_multipliers\": [0.0, 0.5033038935852534, 6.612918729619598e-18], \"lower_multipliers\": [2.261334750252226e-16, 3.576905605909296e-16, 0.4399411124827248], \"equality_indices\": [], \"free_equality_multipliers\": [], \"dual_feasible\": true, \"patient_weights\": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333], \"report_losses\": [-0.1899999801849392, -2.6150782938028674e-10, -8.393287974362007e-10], \"stationarity_norm\": 1.3877787807814457e-17, \"linear_residual\": 0.0, \"linear_residual_tolerance\": 1e-09, \"native_spectral_lower_floor\": -2.7462476737203296e-12, \"native_eigen_reconstruction_error_bound\": 2.746247673720329e-12, \"native_eigen_orthogonality_error_bound\": 2.746247673720329e-12, \"K_assembly_error_bound\": 2.1058610800866513e-12, \"b_assembly_error_bound\": 1.1204986946070667e-12, \"spectral_lower_floor\": 0.09999999999670328, \"residual_norm_bound\": 1.8844804536131616e-12, \"coefficient_norm\": 0.14142134251826718, \"hard_max_duality_slack\": null}}}, {\"index\": 4, \"label\": \"hardmax analytic simplex dual\", \"state\": \"RETURNED\", \"status\": \"CONVERGED\", \"diagnostics\": {\"status\": \"CONVERGED\", \"counters\": {\"fit_calls\": 1, \"optimizer_iterations\": 24, \"joint_evaluations\": 25, \"fresh_certificates\": 1, \"dual_cholesky_calls\": 25, \"dual_linear_solves\": 25, \"certificate_cholesky_calls\": 1, \"certificate_linear_solves\": 1, \"native_spectral_checks\": 1, \"native_spectral_dense_matmuls\": 4, \"certificate_report_gram_products\": 2, \"certificate_full_matrix_matvecs\": 3, \"native_restoration_checks\": 1, \"native_restoration_applications\": 0, \"native_restoration_matvecs\": 1, \"nullspace_certificates\": 0}, \"solver\": \"SLSQP_CONCAVE_DUAL_NO_RESTART\", \"initial_primal\": \"zero\", \"initial_dual\": \"zero_band_multipliers,uniform_pi,mu0\", \"optimizer_success\": true, \"optimizer_status\": 0, \"optimizer_message\": \"Optimization terminated successfully\", \"simplex_normalization\": {\"pre_sum\": 1.0000000000000002, \"post_sum\": 1.0, \"norm_motion\": 2.220462989844635e-16}, \"native_restoration\": {\"status\": \"IDENTITY\", \"pre_s\": 0.002169492087301522, \"pre_a\": 0.004780112758220312, \"pre_q\": -0.0026106206709187894, \"theta\": 1.0, \"coefficient_norm_motion\": 0.0, \"post_q\": -0.0026106206709187894}, \"certificate\": {\"accepted\": true, \"certificate_type\": \"FRESH_ORIGINAL_WEAK_DUAL\", \"primal\": -0.0022611622240292415, \"dual_lower_bound\": -0.0022611622296989146, \"dual_unrounded\": -0.0022611622282970633, \"gap\": 5.669673064367942e-12, \"gap_tolerance\": 1.3022611622240291e-07, \"roundoff_allowance\": 1.4018511102063412e-12, \"native_q\": -0.0026106206709187894, \"N0\": 0.3, \"native_multiplier\": 1.2331559602848273e-16, \"native_feasibility_tolerance\": 1.3e-09, \"band_checked\": false, \"band_lower\": [0.0, -0.1, -0.1], \"band_upper\": [2.0, 0.0, 0.0], \"band_predictions\": [0.001239824744939666, -0.045321478092323786, -0.04656130283726345], \"band_upper_violation\": 0.0, \"band_lower_violation\": 0.0, \"band_feasibility_tolerance\": 3.0000000000000004e-09, \"upper_multipliers\": [0.0, 0.0, 0.0], \"lower_multipliers\": [0.0, 0.0, 0.0], \"equality_indices\": [], \"free_equality_multipliers\": [], \"dual_feasible\": true, \"patient_weights\": [0.0047860466172467975, 0.9952139533827532, 0.0], \"report_losses\": [-0.0024781123244811674, -0.0024781114327593937, -0.0024881753618229874], \"stationarity_norm\": 2.104098574518066e-16, \"linear_residual\": 6.502733221401656e-18, \"linear_residual_tolerance\": 1e-09, \"native_spectral_lower_floor\": -2.7462476737203296e-12, \"native_eigen_reconstruction_error_bound\": 2.746247673720329e-12, \"native_eigen_orthogonality_error_bound\": 2.746247673720329e-12, \"K_assembly_error_bound\": 2.8769882227118807e-12, \"b_assembly_error_bound\": 1.0138336288725668e-13, \"spectral_lower_floor\": 0.099999999997123, \"residual_norm_bound\": 4.2462034868597307e-13, \"coefficient_norm\": 0.04657780681077118, \"hard_max_duality_slack\": 4.267822206749372e-12}}}, {\"index\": 5, \"label\": \"exact zero residual free equality\", \"state\": \"RETURNED\", \"status\": \"CONVERGED\", \"diagnostics\": {\"status\": \"CONVERGED\", \"counters\": {\"fit_calls\": 1, \"optimizer_iterations\": 3, \"joint_evaluations\": 4, \"fresh_certificates\": 1, \"dual_cholesky_calls\": 4, \"dual_linear_solves\": 4, \"certificate_cholesky_calls\": 1, \"certificate_linear_solves\": 1, \"native_spectral_checks\": 1, \"native_spectral_dense_matmuls\": 4, \"certificate_report_gram_products\": 2, \"certificate_full_matrix_matvecs\": 3, \"native_restoration_checks\": 1, \"native_restoration_applications\": 0, \"native_restoration_matvecs\": 1, \"nullspace_certificates\": 0}, \"solver\": \"SLSQP_CONCAVE_DUAL_NO_RESTART\", \"initial_primal\": \"zero\", \"initial_dual\": \"zero_band_multipliers,uniform_pi,mu0\", \"optimizer_success\": true, \"optimizer_status\": 0, \"optimizer_message\": \"Optimization terminated successfully\", \"native_restoration\": {\"status\": \"IDENTITY\", \"pre_s\": 0.2722117202268432, \"pre_a\": 1.0434782608695667, \"pre_q\": -0.7712665406427235, \"theta\": 1.0, \"coefficient_norm_motion\": 0.0, \"post_q\": -0.7712665406427235}, \"certificate\": {\"accepted\": true, \"certificate_type\": \"FRESH_ORIGINAL_WEAK_DUAL\", \"primal\": -0.20869565217391303, \"dual_lower_bound\": -0.208695652177502, \"dual_unrounded\": -0.20869565217391312, \"gap\": 3.5889624605545123e-12, \"gap_tolerance\": 1.5086956521739128e-07, \"roundoff_allowance\": 3.5888863241467543e-12, \"native_q\": -0.7712665406427235, \"N0\": 0.3, \"native_multiplier\": 0.0, \"native_feasibility_tolerance\": 1.3e-09, \"band_checked\": true, \"band_lower\": [0.0, 0.0, 0.0], \"band_upper\": [1.2, 0.0, 1.2], \"band_predictions\": [0.5217391304347827, 6.661338147750939e-16, 0.5217391304347834], \"band_upper_violation\": 6.661338147750939e-16, \"band_lower_violation\": 0.0, \"band_feasibility_tolerance\": 2.2000000000000003e-09, \"upper_multipliers\": [0.0, 0.0, 1.0558799166853443e-16], \"lower_multipliers\": [0.0, 0.0, 0.0], \"equality_indices\": [1], \"free_equality_multipliers\": [0.05217391304347793], \"dual_feasible\": true, \"patient_weights\": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333], \"report_losses\": [-0.353875236294896, 4.437342591868191e-31, -0.35387523629489614], \"stationarity_norm\": 1.1390481682347468e-15, \"linear_residual\": 7.968348800985464e-17, \"linear_residual_tolerance\": 1e-09, \"native_spectral_lower_floor\": -2.7462476737203296e-12, \"native_eigen_reconstruction_error_bound\": 2.746247673720329e-12, \"native_eigen_orthogonality_error_bound\": 2.746247673720329e-12, \"K_assembly_error_bound\": 1.5104362205461813e-12, \"b_assembly_error_bound\": 6.309131406890166e-13, \"spectral_lower_floor\": 0.09999999999848956, \"residual_norm_bound\": 2.6169167602742515e-12, \"coefficient_norm\": 0.5217391304347827, \"hard_max_duality_slack\": null}}}, {\"index\": 6, \"label\": \"legitimate exact h0 null certificate\", \"state\": \"RETURNED\", \"status\": \"ZERO_CORRECTION\", \"diagnostics\": {\"status\": \"ZERO_CORRECTION\", \"counters\": {\"fit_calls\": 1, \"optimizer_iterations\": 0, \"joint_evaluations\": 0, \"fresh_certificates\": 1, \"dual_cholesky_calls\": 0, \"dual_linear_solves\": 0, \"certificate_cholesky_calls\": 0, \"certificate_linear_solves\": 0, \"native_spectral_checks\": 0, \"native_spectral_dense_matmuls\": 0, \"certificate_report_gram_products\": 0, \"certificate_full_matrix_matvecs\": 0, \"native_restoration_checks\": 0, \"native_restoration_applications\": 0, \"native_restoration_matvecs\": 0, \"nullspace_certificates\": 1}, \"solver\": \"SLSQP_CONCAVE_DUAL_NO_RESTART\", \"initial_primal\": \"zero\", \"initial_dual\": \"zero_band_multipliers,uniform_pi,mu0\", \"certificate\": {\"accepted\": true, \"certificate_type\": \"EXACT_ZERO_H_NULLSPACE\", \"h_exactly_zero\": true, \"native_eigenvalue_tolerance\": 2.1969981389702298e-11, \"minimum_native_eigenvalue\": 0.0, \"null_dimension\": 771, \"native_null_error\": 0.0, \"report_null_error\": 0.0, \"report_null_tolerance\": 2.732050807568877e-10, \"unique_zero_reason\": \"T annihilates native nullspace; positive ridge penalizes every coefficient\", \"primal\": 0.0, \"native_q\": 0.0, \"N0\": 0.3, \"patient_weights\": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333], \"report_losses\": [0.0, 0.0, 0.0], \"coefficient_norm\": 0.0, \"native_multiplier\": null, \"dual_lower_bound\": null, \"gap\": null, \"linear_residual\": null, \"arm\": \"GUARDED_MEAN_REPORT_CORRECTION\", \"band_checked\": true, \"band_upper_violation\": 0.0, \"band_lower_violation\": 0.0, \"band_feasibility_tolerance\": 2.4e-09}}}, {\"index\": 7, \"label\": \"deliberate unsupported nonSlater rejection\", \"state\": \"RAISED\", \"exception\": \"NumericalFailure\", \"message\": \"NON_SLATER_NULLSPACE_CERTIFICATE_REJECTED\", \"diagnostics\": {\"status\": \"UNCERTAIN_COMPUTATION_NOT_EFFICACY\", \"counters\": {\"fit_calls\": 1, \"optimizer_iterations\": 0, \"joint_evaluations\": 0, \"fresh_certificates\": 1, \"dual_cholesky_calls\": 0, \"dual_linear_solves\": 0, \"certificate_cholesky_calls\": 0, \"certificate_linear_solves\": 0, \"native_spectral_checks\": 0, \"native_spectral_dense_matmuls\": 0, \"certificate_report_gram_products\": 0, \"certificate_full_matrix_matvecs\": 0, \"native_restoration_checks\": 0, \"native_restoration_applications\": 0, \"native_restoration_matvecs\": 0, \"nullspace_certificates\": 1}, \"solver\": \"SLSQP_CONCAVE_DUAL_NO_RESTART\", \"initial_primal\": \"zero\", \"initial_dual\": \"zero_band_multipliers,uniform_pi,mu0\", \"certificate\": {\"accepted\": false, \"certificate_type\": \"EXACT_ZERO_H_NULLSPACE\", \"h_exactly_zero\": true, \"native_eigenvalue_tolerance\": 2.1969981389702298e-11, \"minimum_native_eigenvalue\": 0.0, \"null_dimension\": 772, \"native_null_error\": 0.0, \"report_null_error\": 1.4142135623730951, \"report_null_tolerance\": 2.732050807568877e-10, \"unique_zero_reason\": \"T annihilates native nullspace; positive ridge penalizes every coefficient\", \"primal\": 0.0, \"native_q\": 0.0, \"N0\": 0.3, \"patient_weights\": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333], \"report_losses\": [0.0, 0.0, 0.0], \"coefficient_norm\": 0.0, \"native_multiplier\": null, \"dual_lower_bound\": null, \"gap\": null, \"linear_residual\": null, \"arm\": \"GUARDED_MEAN_REPORT_CORRECTION\", \"band_checked\": true, \"band_upper_violation\": 0.0, \"band_lower_violation\": 0.0, \"band_feasibility_tolerance\": 2.4e-09}, \"failure\": \"NON_SLATER_NULLSPACE_CERTIFICATE_REJECTED\"}}], \"generic_oracle_optimizations\": [{\"index\": 1, \"label\": \"independent constrained mean\", \"state\": \"RETURNED\", \"success\": true, \"message\": \"Optimization terminated successfully\", \"iterations\": 2, \"objective_evaluations\": 2, \"gradient_evaluations\": 2, \"x\": [0.1000000000000002, -0.09999999999999994], \"objective\": -0.06133333333333345}, {\"index\": 2, \"label\": \"independent convex epigraph\", \"state\": \"RETURNED\", \"success\": true, \"message\": \"Optimization terminated successfully\", \"iterations\": 6, \"objective_evaluations\": 7, \"gradient_evaluations\": 6, \"x\": [0.001239824298719907, -0.046561302432425726, -0.002478111433148384], \"objective\": -0.002261162228298833}], \"helpers_and_gradients\": [{\"kind\": \"in_memory_prepare_fitting\", \"patients\": 4, \"native_rows\": 12, \"preparation_eigendecompositions\": 1, \"fits\": 0}, {\"kind\": \"manual2coordinate_statistics\", \"eigendecompositions\": 1, \"full_dimension\": 773, \"fits\": 0}, {\"kind\": \"manual2coordinate_statistics\", \"eigendecompositions\": 1, \"full_dimension\": 773, \"fits\": 0}, {\"kind\": \"manual2coordinate_statistics\", \"eigendecompositions\": 1, \"full_dimension\": 773, \"fits\": 0}, {\"kind\": \"gradient_only\", \"arm\": \"GUARDED_MEAN_REPORT_CORRECTION\", \"dual_evaluations\": 13, \"counters\": {\"dual_cholesky_calls\": 13, \"dual_linear_solves\": 13}, \"max_error\": 1.0949485762523636e-10, \"fits\": 0}, {\"kind\": \"gradient_only\", \"arm\": \"DIRECT_HARD_MAX_RELATIVE_CORRECTION\", \"dual_evaluations\": 9, \"counters\": {\"dual_cholesky_calls\": 9, \"dual_linear_solves\": 9}, \"max_error\": 8.302836196349972e-11, \"fits\": 0}, {\"kind\": \"nearzero_layout\", \"eigendecompositions\": 1, \"fits\": 0}, {\"kind\": \"manual2coordinate_statistics\", \"eigendecompositions\": 1, \"full_dimension\": 773, \"fits\": 0}, {\"kind\": \"manual2coordinate_statistics\", \"eigendecompositions\": 1, \"full_dimension\": 773, \"fits\": 0}, {\"kind\": \"manual2coordinate_statistics\", \"eigendecompositions\": 1, \"full_dimension\": 773, \"fits\": 0}, {\"kind\": \"direct_hardmax_zero_certificate\", \"counters\": {\"fresh_certificates\": 1, \"certificate_cholesky_calls\": 1, \"certificate_linear_solves\": 1, \"native_spectral_checks\": 1, \"native_spectral_dense_matmuls\": 4, \"certificate_report_gram_products\": 2, \"certificate_full_matrix_matvecs\": 3}, \"accepted\": true, \"gap\": 1.373123836858279e-12, \"fits\": 0}, {\"kind\": \"direct_bad_primal_certificate\", \"counters\": {\"fresh_certificates\": 1, \"certificate_cholesky_calls\": 1, \"certificate_linear_solves\": 1, \"native_spectral_checks\": 1, \"native_spectral_dense_matmuls\": 4, \"certificate_report_gram_products\": 2, \"certificate_full_matrix_matvecs\": 3}, \"accepted\": false, \"native_q\": 0.0, \"fits\": 0}, {\"kind\": \"deployment_interface\", \"accepted_predictions\": 1, \"deliberate_rejected_predictions\": 4, \"snapshots\": 1, \"fits\": 0}], \"checks\": [{\"label\": \"full773 immutable feature/statistic types\", \"passed\": true}, {\"label\": \"inactive guard exactmean numerical identity\", \"passed\": true}, {\"label\": \"guard all band feasibility\", \"passed\": true}, {\"label\": \"independent constrained mean oracle converged\", \"passed\": true}, {\"label\": \"guard vs independent2D oracle\", \"passed\": true}, {\"label\": \"active native and band reported\", \"passed\": true}, {\"label\": \"active direction protects wrong-sign report\", \"passed\": true}, {\"label\": \"independent convex epigraph oracle converged\", \"passed\": true}, {\"label\": \"hardmax vs independent oracle objective\", \"passed\": true}, {\"label\": \"hardmax true max not entropy\", \"passed\": true}, {\"label\": \"GUARDED_MEAN_REPORT_CORRECTION analytic dual gradient\", \"passed\": true}, {\"label\": \"DIRECT_HARD_MAX_RELATIVE_CORRECTION analytic dual gradient\", \"passed\": true}, {\"label\": \"equality enforced\", \"passed\": true}, {\"label\": \"free equality certificate\", \"passed\": true}, {\"label\": \"no nearzero equality rounding\", \"passed\": true}, {\"label\": \"certified unique zero\", \"passed\": true}, {\"label\": \"failure diagnostics retained\", \"passed\": true}, {\"label\": \"hardmax zero valid weakdual\", \"passed\": true}, {\"label\": \"infeasible or largegap rejected\", \"passed\": true}, {\"label\": \"one complete lawful field\", \"passed\": true}, {\"label\": \"snapshot deployment state only\", \"passed\": true}, {\"label\": \"no query or truth API\", \"passed\": true}, {\"label\": \"query rejected\", \"passed\": true}, {\"label\": \"truth rejected\", \"passed\": true}, {\"label\": \"training recipient rejected\", \"passed\": true}, {\"label\": \"guard alpha fixed\", \"passed\": true}]}\r\n",
+      "journal": {
+        "status": "PASS",
+        "failure": null,
+        "fit_callbacks": [
+          {
+            "index": 1,
+            "label": "inactive guards",
+            "state": "RETURNED",
+            "status": "CONVERGED",
+            "diagnostics": {
+              "status": "CONVERGED",
+              "counters": {
+                "fit_calls": 1,
+                "optimizer_iterations": 1,
+                "joint_evaluations": 2,
+                "fresh_certificates": 1,
+                "dual_cholesky_calls": 2,
+                "dual_linear_solves": 2,
+                "certificate_cholesky_calls": 1,
+                "certificate_linear_solves": 1,
+                "native_spectral_checks": 1,
+                "native_spectral_dense_matmuls": 4,
+                "certificate_report_gram_products": 2,
+                "certificate_full_matrix_matvecs": 3,
+                "native_restoration_checks": 1,
+                "native_restoration_applications": 0,
+                "native_restoration_matvecs": 1,
+                "nullspace_certificates": 0
+              },
+              "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+              "initial_primal": "zero",
+              "initial_dual": "zero_band_multipliers,uniform_pi,mu0",
+              "optimizer_success": true,
+              "optimizer_status": 0,
+              "optimizer_message": "Optimization terminated successfully",
+              "native_restoration": {
+                "status": "IDENTITY",
+                "pre_s": 0.22910655777788666,
+                "pre_a": 1.2727272727272734,
+                "pre_q": -1.0436207149493868,
+                "theta": 1,
+                "coefficient_norm_motion": 0,
+                "post_q": -1.0436207149493868
+              },
+              "certificate": {
+                "accepted": true,
+                "certificate_type": "FRESH_ORIGINAL_WEAK_DUAL",
+                "primal": -0.23426573426573427,
+                "dual_lower_bound": -0.2342657342693974,
+                "dual_unrounded": -0.23426573426573427,
+                "gap": 3.663125358599473e-12,
+                "gap_tolerance": 1.5342657342657342e-07,
+                "roundoff_allowance": 3.663124914782119e-12,
+                "native_q": -1.0436207149493868,
+                "N0": 0.3,
+                "native_multiplier": 0,
+                "native_feasibility_tolerance": 1.3e-09,
+                "band_checked": true,
+                "band_lower": [
+                  0,
+                  0,
+                  0
+                ],
+                "band_upper": [
+                  1,
+                  0.4,
+                  1.4
+                ],
+                "band_predictions": [
+                  0.43356643356643376,
+                  0.20279720279720292,
+                  0.6363636363636367
+                ],
+                "band_upper_violation": 0,
+                "band_lower_violation": 0,
+                "band_feasibility_tolerance": 2.4e-09,
+                "upper_multipliers": [
+                  0,
+                  0,
+                  0
+                ],
+                "lower_multipliers": [
+                  0,
+                  0,
+                  0
+                ],
+                "equality_indices": [],
+                "free_equality_multipliers": [],
+                "dual_feasible": true,
+                "patient_weights": [
+                  0.3333333333333333,
+                  0.3333333333333333,
+                  0.3333333333333333
+                ],
+                "report_losses": [
+                  -0.24558658125091695,
+                  -0.03999217565651132,
+                  -0.4859504132231405
+                ],
+                "stationarity_norm": 5.570596577471692e-16,
+                "linear_residual": 0,
+                "linear_residual_tolerance": 1e-09,
+                "native_spectral_lower_floor": -2.7462476737203296e-12,
+                "native_eigen_reconstruction_error_bound": 2.746247673720329e-12,
+                "native_eigen_orthogonality_error_bound": 2.746247673720329e-12,
+                "K_assembly_error_bound": 1.5104362205461813e-12,
+                "b_assembly_error_bound": 6.865619184300821e-13,
+                "spectral_lower_floor": 0.09999999999848956,
+                "residual_norm_bound": 2.782657212379669e-12,
+                "coefficient_norm": 0.47865076807405904,
+                "hard_max_duality_slack": null
+              }
+            }
+          },
+          {
+            "index": 2,
+            "label": "same immutable mean control",
+            "state": "RETURNED",
+            "status": "CONVERGED",
+            "diagnostics": {
+              "status": "CONVERGED",
+              "counters": {
+                "fit_calls": 1,
+                "optimizer_iterations": 0,
+                "joint_evaluations": 2,
+                "fresh_certificates": 1,
+                "native_restoration_checks": 1,
+                "native_restoration_applications": 0,
+                "native_restoration_matvecs": 1
+              },
+              "initial_primal": "zero",
+              "initial_dual": "uniform_pi,mu0",
+              "solver": "BRACKET_BRENT_MEAN_DUAL_NO_RESTART",
+              "optimizer_success": true,
+              "optimizer_message": "inactive native trust atmu0",
+              "optimizer_status": 0,
+              "native_restoration": {
+                "status": "IDENTITY",
+                "pre_s": 0.22910655777788666,
+                "pre_a": 1.2727272727272734,
+                "pre_q": -1.0436207149493868,
+                "theta": 1,
+                "coefficient_norm_motion": 0,
+                "post_q": -1.0436207149493868
+              },
+              "certificate": {
+                "accepted": true,
+                "certificate_type": "FRESH_FULL_CHOLESKY_PRIMAL_DUAL",
+                "primal": -0.23426573426573427,
+                "dual_lower_bound": -0.2342657342683941,
+                "dual_unrounded": -0.23426573426573427,
+                "gap": 2.6598168112457188e-12,
+                "gap_tolerance": 1.5342657342657342e-07,
+                "roundoff_allowance": 2.659827292375827e-12,
+                "native_q": -1.0436207149493868,
+                "N0": 0.3,
+                "native_feasibility_tolerance": 1.3e-09,
+                "native_multiplier": 0,
+                "linear_residual": 0,
+                "linear_residual_tolerance": 1e-09,
+                "stationarity_norm": 5.570596577471692e-16,
+                "complementarity": 0,
+                "patient_weights": [
+                  0.3333333333333333,
+                  0.3333333333333333,
+                  0.3333333333333333
+                ],
+                "report_losses": [
+                  -0.24558658125091695,
+                  -0.03999217565651132,
+                  -0.4859504132231405
+                ],
+                "coefficient_norm": 0.47865076807405904
+              },
+              "delegated_mean_control": {
+                "implementation": "immutable85472ec7_D135_mean",
+                "public_fit_count": 1,
+                "nested_call_double_counted": false
+              }
+            }
+          },
+          {
+            "index": 3,
+            "label": "active directional native/bands",
+            "state": "RETURNED",
+            "status": "CONVERGED",
+            "diagnostics": {
+              "status": "CONVERGED",
+              "counters": {
+                "fit_calls": 1,
+                "optimizer_iterations": 9,
+                "joint_evaluations": 10,
+                "fresh_certificates": 1,
+                "dual_cholesky_calls": 10,
+                "dual_linear_solves": 10,
+                "certificate_cholesky_calls": 1,
+                "certificate_linear_solves": 1,
+                "native_spectral_checks": 1,
+                "native_spectral_dense_matmuls": 4,
+                "certificate_report_gram_products": 2,
+                "certificate_full_matrix_matvecs": 3,
+                "native_restoration_checks": 1,
+                "native_restoration_applications": 0,
+                "native_restoration_matvecs": 1,
+                "nullspace_certificates": 0
+              },
+              "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+              "initial_primal": "zero",
+              "initial_dual": "zero_band_multipliers,uniform_pi,mu0",
+              "optimizer_success": true,
+              "optimizer_status": 0,
+              "optimizer_message": "Optimization terminated successfully",
+              "native_restoration": {
+                "status": "IDENTITY",
+                "pre_s": 0.019999996119669045,
+                "pre_a": 0.019999998059834427,
+                "pre_q": -1.9401653825190657e-09,
+                "theta": 1,
+                "coefficient_norm_motion": 0,
+                "post_q": -1.9401653825190657e-09
+              },
+              "certificate": {
+                "accepted": true,
+                "certificate_type": "FRESH_ORIGINAL_WEAK_DUAL",
+                "primal": -0.06133332748329171,
+                "dual_lower_bound": -0.0613333333353001,
+                "dual_unrounded": -0.061333333333333566,
+                "gap": 5.85200838482125e-09,
+                "gap_tolerance": 1.3613333274832916e-07,
+                "roundoff_allowance": 1.9665285381941e-12,
+                "native_q": -1.9401653825190657e-09,
+                "N0": 0.3,
+                "native_multiplier": 0.4336279391245516,
+                "native_feasibility_tolerance": 1.3e-09,
+                "band_checked": true,
+                "band_lower": [
+                  0,
+                  -0.1,
+                  -0.1
+                ],
+                "band_upper": [
+                  2,
+                  0,
+                  0
+                ],
+                "band_predictions": [
+                  0.09999998899163295,
+                  -2.615078362189216e-09,
+                  -0.09999999160671132
+                ],
+                "band_upper_violation": 0,
+                "band_lower_violation": 0,
+                "band_feasibility_tolerance": 3.0000000000000004e-09,
+                "upper_multipliers": [
+                  0,
+                  0.5033038935852534,
+                  6.612918729619598e-18
+                ],
+                "lower_multipliers": [
+                  2.261334750252226e-16,
+                  3.576905605909296e-16,
+                  0.4399411124827248
+                ],
+                "equality_indices": [],
+                "free_equality_multipliers": [],
+                "dual_feasible": true,
+                "patient_weights": [
+                  0.3333333333333333,
+                  0.3333333333333333,
+                  0.3333333333333333
+                ],
+                "report_losses": [
+                  -0.1899999801849392,
+                  -2.6150782938028674e-10,
+                  -8.393287974362007e-10
+                ],
+                "stationarity_norm": 1.3877787807814457e-17,
+                "linear_residual": 0,
+                "linear_residual_tolerance": 1e-09,
+                "native_spectral_lower_floor": -2.7462476737203296e-12,
+                "native_eigen_reconstruction_error_bound": 2.746247673720329e-12,
+                "native_eigen_orthogonality_error_bound": 2.746247673720329e-12,
+                "K_assembly_error_bound": 2.1058610800866513e-12,
+                "b_assembly_error_bound": 1.1204986946070667e-12,
+                "spectral_lower_floor": 0.09999999999670328,
+                "residual_norm_bound": 1.8844804536131616e-12,
+                "coefficient_norm": 0.14142134251826718,
+                "hard_max_duality_slack": null
+              }
+            }
+          },
+          {
+            "index": 4,
+            "label": "hardmax analytic simplex dual",
+            "state": "RETURNED",
+            "status": "CONVERGED",
+            "diagnostics": {
+              "status": "CONVERGED",
+              "counters": {
+                "fit_calls": 1,
+                "optimizer_iterations": 24,
+                "joint_evaluations": 25,
+                "fresh_certificates": 1,
+                "dual_cholesky_calls": 25,
+                "dual_linear_solves": 25,
+                "certificate_cholesky_calls": 1,
+                "certificate_linear_solves": 1,
+                "native_spectral_checks": 1,
+                "native_spectral_dense_matmuls": 4,
+                "certificate_report_gram_products": 2,
+                "certificate_full_matrix_matvecs": 3,
+                "native_restoration_checks": 1,
+                "native_restoration_applications": 0,
+                "native_restoration_matvecs": 1,
+                "nullspace_certificates": 0
+              },
+              "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+              "initial_primal": "zero",
+              "initial_dual": "zero_band_multipliers,uniform_pi,mu0",
+              "optimizer_success": true,
+              "optimizer_status": 0,
+              "optimizer_message": "Optimization terminated successfully",
+              "simplex_normalization": {
+                "pre_sum": 1.0000000000000002,
+                "post_sum": 1,
+                "norm_motion": 2.220462989844635e-16
+              },
+              "native_restoration": {
+                "status": "IDENTITY",
+                "pre_s": 0.002169492087301522,
+                "pre_a": 0.004780112758220312,
+                "pre_q": -0.0026106206709187894,
+                "theta": 1,
+                "coefficient_norm_motion": 0,
+                "post_q": -0.0026106206709187894
+              },
+              "certificate": {
+                "accepted": true,
+                "certificate_type": "FRESH_ORIGINAL_WEAK_DUAL",
+                "primal": -0.0022611622240292415,
+                "dual_lower_bound": -0.0022611622296989146,
+                "dual_unrounded": -0.0022611622282970633,
+                "gap": 5.669673064367942e-12,
+                "gap_tolerance": 1.3022611622240291e-07,
+                "roundoff_allowance": 1.4018511102063412e-12,
+                "native_q": -0.0026106206709187894,
+                "N0": 0.3,
+                "native_multiplier": 1.2331559602848273e-16,
+                "native_feasibility_tolerance": 1.3e-09,
+                "band_checked": false,
+                "band_lower": [
+                  0,
+                  -0.1,
+                  -0.1
+                ],
+                "band_upper": [
+                  2,
+                  0,
+                  0
+                ],
+                "band_predictions": [
+                  0.001239824744939666,
+                  -0.045321478092323786,
+                  -0.04656130283726345
+                ],
+                "band_upper_violation": 0,
+                "band_lower_violation": 0,
+                "band_feasibility_tolerance": 3.0000000000000004e-09,
+                "upper_multipliers": [
+                  0,
+                  0,
+                  0
+                ],
+                "lower_multipliers": [
+                  0,
+                  0,
+                  0
+                ],
+                "equality_indices": [],
+                "free_equality_multipliers": [],
+                "dual_feasible": true,
+                "patient_weights": [
+                  0.0047860466172467975,
+                  0.9952139533827532,
+                  0
+                ],
+                "report_losses": [
+                  -0.0024781123244811674,
+                  -0.0024781114327593937,
+                  -0.0024881753618229874
+                ],
+                "stationarity_norm": 2.104098574518066e-16,
+                "linear_residual": 6.502733221401656e-18,
+                "linear_residual_tolerance": 1e-09,
+                "native_spectral_lower_floor": -2.7462476737203296e-12,
+                "native_eigen_reconstruction_error_bound": 2.746247673720329e-12,
+                "native_eigen_orthogonality_error_bound": 2.746247673720329e-12,
+                "K_assembly_error_bound": 2.8769882227118807e-12,
+                "b_assembly_error_bound": 1.0138336288725668e-13,
+                "spectral_lower_floor": 0.099999999997123,
+                "residual_norm_bound": 4.2462034868597307e-13,
+                "coefficient_norm": 0.04657780681077118,
+                "hard_max_duality_slack": 4.267822206749372e-12
+              }
+            }
+          },
+          {
+            "index": 5,
+            "label": "exact zero residual free equality",
+            "state": "RETURNED",
+            "status": "CONVERGED",
+            "diagnostics": {
+              "status": "CONVERGED",
+              "counters": {
+                "fit_calls": 1,
+                "optimizer_iterations": 3,
+                "joint_evaluations": 4,
+                "fresh_certificates": 1,
+                "dual_cholesky_calls": 4,
+                "dual_linear_solves": 4,
+                "certificate_cholesky_calls": 1,
+                "certificate_linear_solves": 1,
+                "native_spectral_checks": 1,
+                "native_spectral_dense_matmuls": 4,
+                "certificate_report_gram_products": 2,
+                "certificate_full_matrix_matvecs": 3,
+                "native_restoration_checks": 1,
+                "native_restoration_applications": 0,
+                "native_restoration_matvecs": 1,
+                "nullspace_certificates": 0
+              },
+              "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+              "initial_primal": "zero",
+              "initial_dual": "zero_band_multipliers,uniform_pi,mu0",
+              "optimizer_success": true,
+              "optimizer_status": 0,
+              "optimizer_message": "Optimization terminated successfully",
+              "native_restoration": {
+                "status": "IDENTITY",
+                "pre_s": 0.2722117202268432,
+                "pre_a": 1.0434782608695667,
+                "pre_q": -0.7712665406427235,
+                "theta": 1,
+                "coefficient_norm_motion": 0,
+                "post_q": -0.7712665406427235
+              },
+              "certificate": {
+                "accepted": true,
+                "certificate_type": "FRESH_ORIGINAL_WEAK_DUAL",
+                "primal": -0.20869565217391303,
+                "dual_lower_bound": -0.208695652177502,
+                "dual_unrounded": -0.20869565217391312,
+                "gap": 3.5889624605545123e-12,
+                "gap_tolerance": 1.5086956521739128e-07,
+                "roundoff_allowance": 3.5888863241467543e-12,
+                "native_q": -0.7712665406427235,
+                "N0": 0.3,
+                "native_multiplier": 0,
+                "native_feasibility_tolerance": 1.3e-09,
+                "band_checked": true,
+                "band_lower": [
+                  0,
+                  0,
+                  0
+                ],
+                "band_upper": [
+                  1.2,
+                  0,
+                  1.2
+                ],
+                "band_predictions": [
+                  0.5217391304347827,
+                  6.661338147750939e-16,
+                  0.5217391304347834
+                ],
+                "band_upper_violation": 6.661338147750939e-16,
+                "band_lower_violation": 0,
+                "band_feasibility_tolerance": 2.2000000000000003e-09,
+                "upper_multipliers": [
+                  0,
+                  0,
+                  1.0558799166853443e-16
+                ],
+                "lower_multipliers": [
+                  0,
+                  0,
+                  0
+                ],
+                "equality_indices": [
+                  1
+                ],
+                "free_equality_multipliers": [
+                  0.05217391304347793
+                ],
+                "dual_feasible": true,
+                "patient_weights": [
+                  0.3333333333333333,
+                  0.3333333333333333,
+                  0.3333333333333333
+                ],
+                "report_losses": [
+                  -0.353875236294896,
+                  4.437342591868191e-31,
+                  -0.35387523629489614
+                ],
+                "stationarity_norm": 1.1390481682347468e-15,
+                "linear_residual": 7.968348800985464e-17,
+                "linear_residual_tolerance": 1e-09,
+                "native_spectral_lower_floor": -2.7462476737203296e-12,
+                "native_eigen_reconstruction_error_bound": 2.746247673720329e-12,
+                "native_eigen_orthogonality_error_bound": 2.746247673720329e-12,
+                "K_assembly_error_bound": 1.5104362205461813e-12,
+                "b_assembly_error_bound": 6.309131406890166e-13,
+                "spectral_lower_floor": 0.09999999999848956,
+                "residual_norm_bound": 2.6169167602742515e-12,
+                "coefficient_norm": 0.5217391304347827,
+                "hard_max_duality_slack": null
+              }
+            }
+          },
+          {
+            "index": 6,
+            "label": "legitimate exact h0 null certificate",
+            "state": "RETURNED",
+            "status": "ZERO_CORRECTION",
+            "diagnostics": {
+              "status": "ZERO_CORRECTION",
+              "counters": {
+                "fit_calls": 1,
+                "optimizer_iterations": 0,
+                "joint_evaluations": 0,
+                "fresh_certificates": 1,
+                "dual_cholesky_calls": 0,
+                "dual_linear_solves": 0,
+                "certificate_cholesky_calls": 0,
+                "certificate_linear_solves": 0,
+                "native_spectral_checks": 0,
+                "native_spectral_dense_matmuls": 0,
+                "certificate_report_gram_products": 0,
+                "certificate_full_matrix_matvecs": 0,
+                "native_restoration_checks": 0,
+                "native_restoration_applications": 0,
+                "native_restoration_matvecs": 0,
+                "nullspace_certificates": 1
+              },
+              "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+              "initial_primal": "zero",
+              "initial_dual": "zero_band_multipliers,uniform_pi,mu0",
+              "certificate": {
+                "accepted": true,
+                "certificate_type": "EXACT_ZERO_H_NULLSPACE",
+                "h_exactly_zero": true,
+                "native_eigenvalue_tolerance": 2.1969981389702298e-11,
+                "minimum_native_eigenvalue": 0,
+                "null_dimension": 771,
+                "native_null_error": 0,
+                "report_null_error": 0,
+                "report_null_tolerance": 2.732050807568877e-10,
+                "unique_zero_reason": "T annihilates native nullspace; positive ridge penalizes every coefficient",
+                "primal": 0,
+                "native_q": 0,
+                "N0": 0.3,
+                "patient_weights": [
+                  0.3333333333333333,
+                  0.3333333333333333,
+                  0.3333333333333333
+                ],
+                "report_losses": [
+                  0,
+                  0,
+                  0
+                ],
+                "coefficient_norm": 0,
+                "native_multiplier": null,
+                "dual_lower_bound": null,
+                "gap": null,
+                "linear_residual": null,
+                "arm": "GUARDED_MEAN_REPORT_CORRECTION",
+                "band_checked": true,
+                "band_upper_violation": 0,
+                "band_lower_violation": 0,
+                "band_feasibility_tolerance": 2.4e-09
+              }
+            }
+          },
+          {
+            "index": 7,
+            "label": "deliberate unsupported nonSlater rejection",
+            "state": "RAISED",
+            "exception": "NumericalFailure",
+            "message": "NON_SLATER_NULLSPACE_CERTIFICATE_REJECTED",
+            "diagnostics": {
+              "status": "UNCERTAIN_COMPUTATION_NOT_EFFICACY",
+              "counters": {
+                "fit_calls": 1,
+                "optimizer_iterations": 0,
+                "joint_evaluations": 0,
+                "fresh_certificates": 1,
+                "dual_cholesky_calls": 0,
+                "dual_linear_solves": 0,
+                "certificate_cholesky_calls": 0,
+                "certificate_linear_solves": 0,
+                "native_spectral_checks": 0,
+                "native_spectral_dense_matmuls": 0,
+                "certificate_report_gram_products": 0,
+                "certificate_full_matrix_matvecs": 0,
+                "native_restoration_checks": 0,
+                "native_restoration_applications": 0,
+                "native_restoration_matvecs": 0,
+                "nullspace_certificates": 1
+              },
+              "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+              "initial_primal": "zero",
+              "initial_dual": "zero_band_multipliers,uniform_pi,mu0",
+              "certificate": {
+                "accepted": false,
+                "certificate_type": "EXACT_ZERO_H_NULLSPACE",
+                "h_exactly_zero": true,
+                "native_eigenvalue_tolerance": 2.1969981389702298e-11,
+                "minimum_native_eigenvalue": 0,
+                "null_dimension": 772,
+                "native_null_error": 0,
+                "report_null_error": 1.4142135623730951,
+                "report_null_tolerance": 2.732050807568877e-10,
+                "unique_zero_reason": "T annihilates native nullspace; positive ridge penalizes every coefficient",
+                "primal": 0,
+                "native_q": 0,
+                "N0": 0.3,
+                "patient_weights": [
+                  0.3333333333333333,
+                  0.3333333333333333,
+                  0.3333333333333333
+                ],
+                "report_losses": [
+                  0,
+                  0,
+                  0
+                ],
+                "coefficient_norm": 0,
+                "native_multiplier": null,
+                "dual_lower_bound": null,
+                "gap": null,
+                "linear_residual": null,
+                "arm": "GUARDED_MEAN_REPORT_CORRECTION",
+                "band_checked": true,
+                "band_upper_violation": 0,
+                "band_lower_violation": 0,
+                "band_feasibility_tolerance": 2.4e-09
+              },
+              "failure": "NON_SLATER_NULLSPACE_CERTIFICATE_REJECTED"
+            }
+          }
+        ],
+        "generic_oracle_optimizations": [
+          {
+            "index": 1,
+            "label": "independent constrained mean",
+            "state": "RETURNED",
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "iterations": 2,
+            "objective_evaluations": 2,
+            "gradient_evaluations": 2,
+            "x": [
+              0.1000000000000002,
+              -0.09999999999999994
+            ],
+            "objective": -0.06133333333333345
+          },
+          {
+            "index": 2,
+            "label": "independent convex epigraph",
+            "state": "RETURNED",
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "iterations": 6,
+            "objective_evaluations": 7,
+            "gradient_evaluations": 6,
+            "x": [
+              0.001239824298719907,
+              -0.046561302432425726,
+              -0.002478111433148384
+            ],
+            "objective": -0.002261162228298833
+          }
+        ],
+        "helpers_and_gradients": [
+          {
+            "kind": "in_memory_prepare_fitting",
+            "patients": 4,
+            "native_rows": 12,
+            "preparation_eigendecompositions": 1,
+            "fits": 0
+          },
+          {
+            "kind": "manual2coordinate_statistics",
+            "eigendecompositions": 1,
+            "full_dimension": 773,
+            "fits": 0
+          },
+          {
+            "kind": "manual2coordinate_statistics",
+            "eigendecompositions": 1,
+            "full_dimension": 773,
+            "fits": 0
+          },
+          {
+            "kind": "manual2coordinate_statistics",
+            "eigendecompositions": 1,
+            "full_dimension": 773,
+            "fits": 0
+          },
+          {
+            "kind": "gradient_only",
+            "arm": "GUARDED_MEAN_REPORT_CORRECTION",
+            "dual_evaluations": 13,
+            "counters": {
+              "dual_cholesky_calls": 13,
+              "dual_linear_solves": 13
+            },
+            "max_error": 1.0949485762523636e-10,
+            "fits": 0
+          },
+          {
+            "kind": "gradient_only",
+            "arm": "DIRECT_HARD_MAX_RELATIVE_CORRECTION",
+            "dual_evaluations": 9,
+            "counters": {
+              "dual_cholesky_calls": 9,
+              "dual_linear_solves": 9
+            },
+            "max_error": 8.302836196349972e-11,
+            "fits": 0
+          },
+          {
+            "kind": "nearzero_layout",
+            "eigendecompositions": 1,
+            "fits": 0
+          },
+          {
+            "kind": "manual2coordinate_statistics",
+            "eigendecompositions": 1,
+            "full_dimension": 773,
+            "fits": 0
+          },
+          {
+            "kind": "manual2coordinate_statistics",
+            "eigendecompositions": 1,
+            "full_dimension": 773,
+            "fits": 0
+          },
+          {
+            "kind": "manual2coordinate_statistics",
+            "eigendecompositions": 1,
+            "full_dimension": 773,
+            "fits": 0
+          },
+          {
+            "kind": "direct_hardmax_zero_certificate",
+            "counters": {
+              "fresh_certificates": 1,
+              "certificate_cholesky_calls": 1,
+              "certificate_linear_solves": 1,
+              "native_spectral_checks": 1,
+              "native_spectral_dense_matmuls": 4,
+              "certificate_report_gram_products": 2,
+              "certificate_full_matrix_matvecs": 3
+            },
+            "accepted": true,
+            "gap": 1.373123836858279e-12,
+            "fits": 0
+          },
+          {
+            "kind": "direct_bad_primal_certificate",
+            "counters": {
+              "fresh_certificates": 1,
+              "certificate_cholesky_calls": 1,
+              "certificate_linear_solves": 1,
+              "native_spectral_checks": 1,
+              "native_spectral_dense_matmuls": 4,
+              "certificate_report_gram_products": 2,
+              "certificate_full_matrix_matvecs": 3
+            },
+            "accepted": false,
+            "native_q": 0,
+            "fits": 0
+          },
+          {
+            "kind": "deployment_interface",
+            "accepted_predictions": 1,
+            "deliberate_rejected_predictions": 4,
+            "snapshots": 1,
+            "fits": 0
+          }
+        ],
+        "checks": [
+          {
+            "label": "full773 immutable feature/statistic types",
+            "passed": true
+          },
+          {
+            "label": "inactive guard exactmean numerical identity",
+            "passed": true
+          },
+          {
+            "label": "guard all band feasibility",
+            "passed": true
+          },
+          {
+            "label": "independent constrained mean oracle converged",
+            "passed": true
+          },
+          {
+            "label": "guard vs independent2D oracle",
+            "passed": true
+          },
+          {
+            "label": "active native and band reported",
+            "passed": true
+          },
+          {
+            "label": "active direction protects wrong-sign report",
+            "passed": true
+          },
+          {
+            "label": "independent convex epigraph oracle converged",
+            "passed": true
+          },
+          {
+            "label": "hardmax vs independent oracle objective",
+            "passed": true
+          },
+          {
+            "label": "hardmax true max not entropy",
+            "passed": true
+          },
+          {
+            "label": "GUARDED_MEAN_REPORT_CORRECTION analytic dual gradient",
+            "passed": true
+          },
+          {
+            "label": "DIRECT_HARD_MAX_RELATIVE_CORRECTION analytic dual gradient",
+            "passed": true
+          },
+          {
+            "label": "equality enforced",
+            "passed": true
+          },
+          {
+            "label": "free equality certificate",
+            "passed": true
+          },
+          {
+            "label": "no nearzero equality rounding",
+            "passed": true
+          },
+          {
+            "label": "certified unique zero",
+            "passed": true
+          },
+          {
+            "label": "failure diagnostics retained",
+            "passed": true
+          },
+          {
+            "label": "hardmax zero valid weakdual",
+            "passed": true
+          },
+          {
+            "label": "infeasible or largegap rejected",
+            "passed": true
+          },
+          {
+            "label": "one complete lawful field",
+            "passed": true
+          },
+          {
+            "label": "snapshot deployment state only",
+            "passed": true
+          },
+          {
+            "label": "no query or truth API",
+            "passed": true
+          },
+          {
+            "label": "query rejected",
+            "passed": true
+          },
+          {
+            "label": "truth rejected",
+            "passed": true
+          },
+          {
+            "label": "training recipient rejected",
+            "passed": true
+          },
+          {
+            "label": "guard alpha fixed",
+            "passed": true
+          }
+        ]
+      },
+      "source_sha256": "dfd0a225d401b20bcdd8284142878269dba21b02bee1e2c557b405efb6536813",
+      "test_sha256": "b1cf0c24540bc9bd34064d3459ebb988778c5fa2c2d0c49dfd5fe43673d0b818",
+      "unexpected_failures": 0,
+      "intentional_rejections": 1,
+      "fit_aggregate": {
+        "fit_calls": 7,
+        "optimizer_iterations": 37,
+        "joint_evaluations": 43,
+        "fresh_certificates": 7,
+        "dual_cholesky_calls": 41,
+        "dual_linear_solves": 41,
+        "certificate_cholesky_calls": 4,
+        "certificate_linear_solves": 4,
+        "native_spectral_checks": 4,
+        "native_spectral_dense_matmuls": 16,
+        "certificate_report_gram_products": 8,
+        "certificate_full_matrix_matvecs": 12,
+        "native_restoration_checks": 5,
+        "native_restoration_applications": 0,
+        "native_restoration_matvecs": 5,
+        "nullspace_certificates": 2
+      },
+      "scope": "One targeted small in-memory correctness attempt; not a resource fixture or scientific efficacy run."
+    }
+  ],
+  "source_freeze": {
+    "recorded_utc": "2026-10-01T22:55:46.288190+00:00",
+    "files": {
+      "src/m1_guarded_mean_learner.py": {
+        "sha256": "dfd0a225d401b20bcdd8284142878269dba21b02bee1e2c557b405efb6536813",
+        "bytes": 17708
+      },
+      "tests/test_m1_guarded_mean_learner.py": {
+        "sha256": "f185aba4bdba3440e28e499fb23ec2b9210fbe8f72bf1f50b1ef7f1252079729",
+        "bytes": 12072
+      }
+    },
+    "immutable_dependency_verified_sha256": "85472ec7c8035e69117e52a7057f9117a932205b15eecb4e7f4b2ed512966ce6",
+    "test_metadata_only_delta_verified": true,
+    "source_math_unchanged_since_first_PASS": true,
+    "final_test_exact_text": "\"\"\"D137 targeted engineering checks; no real data or efficacy experiment.\n\nSeven public fit callbacks and two small independent QCQP oracle optimizations\nare planned. Every attempted callback is journaled before invocation. No replay.\nRun as a script with python -B; stdout retains all diagnostic evidence.\n\"\"\"\nfrom dataclasses import replace\nimport inspect\nimport json\nimport sys\nimport traceback\nimport numpy as np\nfrom scipy.optimize import minimize\n\nfrom src import m1_guarded_mean_learner as learner\nfrom src.m1_soft_reference_learner import ImagePatient, FitTruth\n\nFIT_JOURNAL = []\nORACLE_JOURNAL = []\nHELPER_JOURNAL = []\nCHECKS = []\n\n\ndef check(label, condition):\n    CHECKS.append({\"label\": label, \"passed\": bool(condition)})\n    if not condition:\n        raise AssertionError(label)\n\n\ndef fit(label, prep, arm, lam=.1):\n    if len(FIT_JOURNAL) >= 12:\n        raise AssertionError(\"author callback cap\")\n    event = {\"index\": len(FIT_JOURNAL)+1, \"label\": label, \"state\": \"STARTED\"}\n    FIT_JOURNAL.append(event)\n    try:\n        model = learner.fit_correction(prep, arm, lam)\n        event.update(state=\"RETURNED\", status=model.status, diagnostics=model.diagnostics)\n        return model\n    except Exception as exc:\n        event.update(state=\"RAISED\", exception=type(exc).__name__, message=str(exc),\n                     diagnostics=getattr(exc, \"diagnostics\", None))\n        raise\n\n\ndef image(patient):\n    depth = np.array([0., .5, 1.])\n    embedding = np.zeros((3, 768))\n    embedding[:, 0] = depth\n    embedding[:, 1] = np.array([0., 1., 0.])\n    mask = np.ones(3, dtype=bool)\n    return ImagePatient(patient, embedding, depth, mask, mask, ~mask, mask,\n                        np.array([-1., 0., 1.]))\n\n\ndef base_preparation():\n    images = {p: image(p) for p in (\"P1\", \"P2\", \"P3\", \"P4\")}\n    truths = {p: FitTruth(p, np.array([.45, .5, .55]), np.ones(3, dtype=bool),\n                          z.operator, True) for p, z in images.items()}\n    fields = {p: np.full(3, .5) for p in images}\n    answer = learner.prepare_fitting(images, truths, fields)\n    HELPER_JOURNAL.append({\"kind\": \"in_memory_prepare_fitting\", \"patients\": 4, \"native_rows\": 12,\n                           \"preparation_eigendecompositions\": 1, \"fits\": 0})\n    return answer\n\n\ndef manual(prep, T, r, h=(1., 1.), native=(1., 1.)):\n    H = np.zeros((learner.DIMENSION, learner.DIMENSION))\n    H[1, 1], H[2, 2] = native\n    hv = np.zeros(learner.DIMENSION)\n    hv[1:3] = h\n    report = np.zeros((3, learner.DIMENSION))\n    report[:, 1:3] = T\n    answer = replace(prep, H=H, h=hv, N0=.3, T=report, r=np.array(r),\n                     report_patients=prep.patients[:3])\n    HELPER_JOURNAL.append({\"kind\": \"manual2coordinate_statistics\", \"eigendecompositions\": 1,\n                           \"full_dimension\": learner.DIMENSION, \"fits\": 0})\n    return answer\n\n\ndef oracle(label, prep, arm, lam=.1):\n    if len(ORACLE_JOURNAL) >= 2:\n        raise AssertionError(\"author generic oracle cap\")\n    event = {\"index\": len(ORACLE_JOURNAL)+1, \"label\": label, \"state\": \"STARTED\"}\n    ORACLE_JOURNAL.append(event)\n    T, H, h, r = prep.T[:, 1:3], prep.H[1:3, 1:3], prep.h[1:3], prep.r\n    native = {\"type\": \"ineq\", \"fun\": lambda x: float(2*h @ x[:2]-x[:2] @ H @ x[:2]),\n              \"jac\": lambda x: np.r_[2*h-2*H @ x[:2], 0.] if arm == learner.HARD_MAX else 2*h-2*H @ x}\n    if arm == learner.GUARD:\n        lower, upper = np.minimum(0., 2*r), np.maximum(0., 2*r)\n        def objective(x):\n            z = T @ x\n            return float(np.mean(z*z-2*r*z)+lam*x @ x), 2*T.T @ ((z-r)/3)+2*lam*x\n        constraints = (native,\n                       {\"type\": \"ineq\", \"fun\": lambda x: T @ x-lower, \"jac\": lambda x: T},\n                       {\"type\": \"ineq\", \"fun\": lambda x: upper-T @ x, \"jac\": lambda x: -T})\n        start = np.zeros(2)\n    else:\n        def objective(x):\n            return float(x[-1]+lam*x[:2] @ x[:2]), np.r_[2*lam*x[:2], 1.]\n        def epigraph(x):\n            z = T @ x[:2]\n            return x[-1]-(z*z-2*r*z)\n        def epi_jac(x):\n            z = T @ x[:2]\n            return np.column_stack((-2*(z-r)[:, None]*T, np.ones(3)))\n        constraints = (native, {\"type\": \"ineq\", \"fun\": epigraph, \"jac\": epi_jac})\n        start = np.zeros(3)\n    result = minimize(objective, start, jac=True, method=\"SLSQP\", constraints=constraints,\n                      options={\"maxiter\": 150, \"ftol\": 1e-13, \"disp\": False})\n    event.update(state=\"RETURNED\", success=bool(result.success), message=str(result.message),\n                 iterations=int(result.nit), objective_evaluations=int(result.nfev),\n                 gradient_evaluations=int(result.njev), x=result.x.tolist(), objective=float(result.fun))\n    check(label+\" oracle converged\", bool(result.success))\n    return result\n\n\ndef gradients(prep, arm):\n    m = len(prep.r)\n    nz, eq, _, _ = learner._layout(prep)\n    x = (np.r_[np.full(m, 1/m), .1] if arm == learner.HARD_MAX\n         else np.full(2*len(nz)+len(eq)+1, .1))\n    counters = {}\n    value, gradient, _ = learner._dual(prep, arm, .1, x, counters)\n    errors = []\n    for i in range(len(x)):\n        plus, minus = x.copy(), x.copy()\n        plus[i] += 1e-6\n        minus[i] -= 1e-6\n        vp = learner._dual(prep, arm, .1, plus, counters)[0]\n        vm = learner._dual(prep, arm, .1, minus, counters)[0]\n        errors.append(abs((vp-vm)/2e-6-gradient[i]))\n    HELPER_JOURNAL.append({\"kind\": \"gradient_only\", \"arm\": arm,\n                           \"dual_evaluations\": 1+2*len(x), \"counters\": counters,\n                           \"max_error\": float(max(errors)), \"fits\": 0})\n    check(arm+\" analytic dual gradient\", max(errors) < 1e-7)\n\n\ndef run():\n    prep = base_preparation()\n    check(\"full773 immutable feature/statistic types\", prep.T.shape[1] == 773 and not prep.H.flags.writeable)\n    inactive = manual(prep, [[1., 0.], [0., 1.], [1., 1.]], [.5, .2, .7])\n    guarded = fit(\"inactive guards\", inactive, learner.GUARD)\n    mean = fit(\"same immutable mean control\", inactive, learner.MEAN)\n    check(\"inactive guard exactmean numerical identity\", np.linalg.norm(guarded.coef-mean.coef) < 1e-7)\n    check(\"guard all band feasibility\", guarded.diagnostics[\"certificate\"][\"band_checked\"])\n\n    active = manual(prep, [[1., 0.], [1., 1.], [0., 1.]], [1., -.05, -.05],\n                    h=(.05, -.05))\n    guarded_active = fit(\"active directional native/bands\", active, learner.GUARD)\n    guard_oracle = oracle(\"independent constrained mean\", active, learner.GUARD)\n    check(\"guard vs independent2D oracle\", np.linalg.norm(guarded_active.coef[1:3]-guard_oracle.x) < 1e-5)\n    c = guarded_active.diagnostics[\"certificate\"]\n    check(\"active native and band reported\", abs(c[\"native_q\"]) < 1e-7\n          and min(np.min(np.abs(active.T @ guarded_active.coef-np.minimum(0, 2*active.r))),\n                  np.min(np.abs(active.T @ guarded_active.coef-np.maximum(0, 2*active.r)))) < 1e-7)\n    check(\"active direction protects wrong-sign report\", abs((active.T @ guarded_active.coef)[1]) < 1e-7)\n    hard = fit(\"hardmax analytic simplex dual\", active, learner.HARD_MAX)\n    hard_oracle = oracle(\"independent convex epigraph\", active, learner.HARD_MAX)\n    check(\"hardmax vs independent oracle objective\", abs(hard.diagnostics[\"certificate\"][\"primal\"]-hard_oracle.fun) < 1e-7)\n    check(\"hardmax true max not entropy\", abs(hard.diagnostics[\"certificate\"][\"primal\"]\n          -(np.max(hard.diagnostics[\"certificate\"][\"report_losses\"])+.1*hard.coef @ hard.coef)) < 1e-12)\n\n    equality = manual(prep, [[1., 0.], [0., 1.], [1., 1.]], [.6, 0., .6])\n    gradients(equality, learner.GUARD)\n    gradients(active, learner.HARD_MAX)\n    eq_model = fit(\"exact zero residual free equality\", equality, learner.GUARD)\n    check(\"equality enforced\", abs((equality.T @ eq_model.coef)[1]) < 1e-9)\n    check(\"free equality certificate\", eq_model.diagnostics[\"certificate\"][\"equality_indices\"] == [1])\n    near = replace(equality, r=np.array([.6, np.nextafter(0., 1.), .6]))\n    HELPER_JOURNAL.append({\"kind\": \"nearzero_layout\", \"eigendecompositions\": 1, \"fits\": 0})\n    check(\"no nearzero equality rounding\", learner._layout(near)[1].size == 0)\n\n    zero = manual(prep, [[1., 0.], [0., 1.], [1., 1.]], [.5, .2, .7], h=(0., 0.))\n    null_model = fit(\"legitimate exact h0 null certificate\", zero, learner.GUARD)\n    check(\"certified unique zero\", null_model.status == \"ZERO_CORRECTION\" and np.all(null_model.coef == 0))\n    bad_null = manual(prep, [[1., 0.], [0., 1.], [1., 1.]], [.5, .2, .7],\n                      h=(0., 0.), native=(1., 0.))\n    try:\n        fit(\"deliberate unsupported nonSlater rejection\", bad_null, learner.GUARD)\n    except learner.NumericalFailure as exc:\n        check(\"failure diagnostics retained\", exc.diagnostics[\"status\"] == \"UNCERTAIN_COMPUTATION_NOT_EFFICACY\"\n              and exc.code == \"NON_SLATER_NULLSPACE_CERTIFICATE_REJECTED\"\n              and exc.diagnostics[\"counters\"][\"fit_calls\"] == 1)\n    else:\n        raise AssertionError(\"invalid null certificate accepted\")\n\n    hard_zero = manual(prep, [[1., 0.], [0., 1.], [1., 0.]], [.5, 0., .5], h=(.5, 0.))\n    direct_counts = {}\n    cz = learner._fresh_certificate(hard_zero, np.zeros(773), learner.HARD_MAX, .1,\n                                    np.array([0., 1., 0., 0.]), direct_counts)\n    HELPER_JOURNAL.append({\"kind\": \"direct_hardmax_zero_certificate\", \"counters\": direct_counts,\n                           \"accepted\": cz[\"accepted\"], \"gap\": cz[\"gap\"], \"fits\": 0})\n    check(\"hardmax zero valid weakdual\", cz[\"accepted\"])\n    invalid_w = np.zeros(773)\n    invalid_w[1:3] = [2., 2.]\n    direct_counts = {}\n    cb = learner._fresh_certificate(inactive, invalid_w, learner.GUARD, .1,\n                                    np.zeros(7), direct_counts)\n    HELPER_JOURNAL.append({\"kind\": \"direct_bad_primal_certificate\", \"counters\": direct_counts,\n                           \"accepted\": cb[\"accepted\"], \"native_q\": cb[\"native_q\"], \"fits\": 0})\n    check(\"infeasible or largegap rejected\", not cb[\"accepted\"])\n\n    recipient = image(\"OUT\")\n    packet = {\"field\": np.array([.9, .2, .1])}\n    out = learner.predict_correction(eq_model, recipient, packet)\n    check(\"one complete lawful field\", out[\"field\"].shape == (3,)\n          and np.array_equal(out[\"field\"], np.clip(out[\"baseline\"]+out[\"correction\"], 0, 1))\n          and np.array_equal(out[\"raw\"], out[\"baseline\"]+out[\"correction\"]))\n    check(\"snapshot deployment state only\", not any(k in learner.model_snapshot(eq_model) for k in (\"H\", \"h\", \"T\", \"r\", \"truth\", \"diagnostics\")))\n    check(\"no query or truth API\", tuple(inspect.signature(learner.predict_correction).parameters)\n          == (\"model\", \"image\", \"baseline_packet\", \"alpha\"))\n    for label, call in (\n        (\"query rejected\", lambda: learner.predict_correction(eq_model, recipient, packet, query=np.ones(3))),\n        (\"truth rejected\", lambda: learner.predict_correction(eq_model, FitTruth(\"OUT\", np.ones(3)*.5,\n                np.ones(3, dtype=bool), recipient.operator, True), packet)),\n        (\"training recipient rejected\", lambda: learner.predict_correction(eq_model, image(\"P1\"), packet)),\n        (\"guard alpha fixed\", lambda: learner.predict_correction(eq_model, recipient, packet, alpha=.5))):\n        try:\n            call()\n        except (TypeError, ValueError):\n            check(label, True)\n        else:\n            raise AssertionError(label)\n    HELPER_JOURNAL.append({\"kind\": \"deployment_interface\", \"accepted_predictions\": 1,\n                           \"deliberate_rejected_predictions\": 4, \"snapshots\": 6, \"fits\": 0})\n\n\nif __name__ == \"__main__\":\n    failure = None\n    try:\n        run()\n    except Exception as exc:\n        failure = {\"type\": type(exc).__name__, \"message\": str(exc)}\n        traceback.print_exc()\n    print(\"D137_AUTHOR_JOURNAL=\"+json.dumps({\n        \"status\": \"PASS\" if failure is None else \"FAILED\",\n        \"failure\": failure, \"fit_callbacks\": FIT_JOURNAL,\n        \"generic_oracle_optimizations\": ORACLE_JOURNAL,\n        \"helpers_and_gradients\": HELPER_JOURNAL, \"checks\": CHECKS}, allow_nan=False))\n    sys.exit(0 if failure is None else 1)\n",
+    "additional_fit_or_optimizer_calls": 0,
+    "independent_acceptance": "PENDING_ROOT_REVIEW"
+  },
+  "real_or_RESOURCE_release": false,
+  "record_verification_attempts": [
+    {
+      "attempt": 1,
+      "status": "FAILED_BEFORE_WRITE_OR_TEST",
+      "error": "UnicodeDecodeError default gbk decoding author JSON; zero fits/oracles",
+      "correction": "Explicit UTF8 byte JSON parsing"
+    },
+    {
+      "attempt": 2,
+      "status": "FAILED_BEFORE_PYTHON_EXECUTION_WRITE_OR_TEST",
+      "error": "Nested quote caused SyntaxError in metadata-only freeze command; zero fits/oracles",
+      "correction": "chr34 removes nested quoting"
+    }
+  ],
+  "pre_test_exact_files": {
+    "src/m1_guarded_mean_learner.py": {
+      "sha256": "dfd0a225d401b20bcdd8284142878269dba21b02bee1e2c557b405efb6536813",
+      "bytes": 17708,
+      "exact_text": "\"\"\"D137 guarded mean and exact hard-max correction on immutable full773 stats.\n\nOne SLSQP concave-dual algorithm, no entropy, rank truncation or restart.\nThe mean control delegates to the immutable accepted D135 implementation.\nEvery new-arm fit gets one original-coordinate native radial construction and\none fresh native/band/weak-dual-gap certificate; infeasibility stays explicit.\n\"\"\"\nfrom __future__ import annotations\n\nimport math\nfrom collections.abc import Mapping\nimport numpy as np\nfrom scipy.linalg import cho_factor, cho_solve\nfrom scipy.optimize import minimize\n\nfrom src import m1_relative_risk_learner_v2 as old\n\nFeatureMap = old.FeatureMap\nFittingPreparation = old.FittingPreparation\nCorrectionModel = old.CorrectionModel\nNumericalFailure = old.NumericalFailure\nImagePatient = old.ImagePatient\nFitTruth = old.FitTruth\nDIMENSION = old.DIMENSION\nprepare_fitting = old.prepare_fitting\n\nGUARD = \"GUARDED_MEAN_REPORT_CORRECTION\"\nHARD_MAX = \"DIRECT_HARD_MAX_RELATIVE_CORRECTION\"\nMEAN = \"MEAN_TRUST_CORRECTION\"\nARMS = (GUARD, HARD_MAX, MEAN)\nLAMBDA_MENU = (.001, .01, .1, 1.)\nMAX_ITERATIONS = 300\nMAX_JOINT_EVALUATIONS = 800\nDUAL_FTOL = 1e-15\nFEASIBILITY_REL = 1e-9\nBAND_REL = 1e-9\nGAP_REL = 1e-7\nLINEAR_REL = 1e-9\nSIMPLEX_SUM_TOL = 1e-12\nEIG_ERROR_FACTOR = 128.\n\n\ndef _bump(counters, key):\n    counters[key] = counters.get(key, 0)+1\n\n\ndef _layout(prep):\n    nonzero = np.flatnonzero(prep.r != 0)\n    equal = np.flatnonzero(prep.r == 0)\n    return nonzero, equal, np.minimum(0., 2*prep.r), np.maximum(0., 2*prep.r)\n\n\ndef _multipliers(prep, arm, x):\n    m = len(prep.r)\n    if arm == HARD_MAX:\n        return x[:-1], float(x[-1]), np.zeros(m), np.zeros(m), np.zeros(m)\n    nz, eq, _, _ = _layout(prep)\n    k = len(nz)\n    alpha, beta, eta = np.zeros(m), np.zeros(m), np.zeros(m)\n    alpha[nz], beta[nz] = x[:k], x[k:2*k]\n    eta[nz] = alpha[nz]-beta[nz]\n    eta[eq] = x[2*k:2*k+len(eq)]\n    return np.full(m, 1/m), float(x[-1]), alpha, beta, eta\n\n\ndef _dual(prep, arm, lambda_, x, counters):\n    \"\"\"Analytic dual and envelope gradient in an exact orthogonal basis.\"\"\"\n    pi, mu, alpha, beta, eta = _multipliers(prep, arm, x)\n    diagonal = lambda_+mu*prep.eigenvalues\n    if (np.any(diagonal <= 0) or not np.isfinite(diagonal).all()\n            or np.any(pi < 0) or mu < 0):\n        raise NumericalFailure(\"INVALID_SPECTRAL_DUAL_DOMAIN\")\n    b = prep.rotated_T.T @ (pi*prep.r-.5*eta)+mu*prep.rotated_h\n    inv_b = b/diagonal\n    U = prep.rotated_T.T*np.sqrt(pi)\n    inv_U = U/diagonal[:, None]\n    _bump(counters, \"dual_cholesky_calls\")\n    factor = cho_factor(np.eye(len(pi))+U.T @ inv_U, lower=True, check_finite=True)\n    _bump(counters, \"dual_linear_solves\")\n    w = inv_b-inv_U @ cho_solve(factor, U.T @ inv_b, check_finite=True)\n    z = prep.rotated_T @ w\n    losses = z*z-2*prep.r*z\n    q = float(np.sum(prep.eigenvalues*w*w)-2*prep.rotated_h @ w)\n    if arm == HARD_MAX:\n        value = -float(b @ w)\n        gradient = np.r_[losses, q]\n    else:\n        nz, eq, lower, upper = _layout(prep)\n        value = -float(b @ w)-float(alpha @ upper)+float(beta @ lower)\n        gradient = np.r_[z[nz]-upper[nz], lower[nz]-z[nz], z[eq], q]\n    return value, gradient, w\n\n\ndef _normalize_pi(x, diagnostics):\n    \"\"\"Deterministic finite-simplex representation, not a fit/restart.\"\"\"\n    pi = np.array(x[:-1], dtype=float, copy=True)\n    total = math.fsum(float(v) for v in pi)\n    if (not np.isfinite(pi).all() or np.any(pi < 0)\n            or not np.isfinite(total) or total <= 0\n            or abs(total-1.) > SIMPLEX_SUM_TOL):\n        raise NumericalFailure(\"INVALID_HARD_MAX_SIMPLEX\")\n    before = pi.copy()\n    pi /= total\n    j = int(np.argmax(pi))\n    pi[j] += 1.-math.fsum(float(v) for v in pi)\n    if np.any(pi < 0):\n        raise NumericalFailure(\"INVALID_NORMALIZED_HARD_MAX_SIMPLEX\")\n    diagnostics[\"simplex_normalization\"] = {\n        \"pre_sum\": total, \"post_sum\": math.fsum(float(v) for v in pi),\n        \"norm_motion\": float(np.linalg.norm(pi-before))}\n    return np.r_[pi, x[-1]]\n\n\ndef _native_spectral_floor(prep, counters):\n    \"\"\"Full reconstruction/orthogonality bound; no eigenvalue projection.\n\n    H=V diag(d) V' + R.  The negative part is bounded below by\n    min(0,min(d))*(1+||VV'-I||), then subtract ||R||.  Symmetric\n    operator norms are bounded by row-sum norms with floating allowances.\n    \"\"\"\n    _bump(counters, \"native_spectral_checks\")\n    eps = np.finfo(float).eps\n    gamma = (8*DIMENSION*eps)/(1-8*DIMENSION*eps)\n    V, d = prep.eigenvectors, prep.eigenvalues\n    reconstruction = (V*d) @ V.T\n    orthogonal_product = V @ V.T\n    absolute_reconstruction = (np.abs(V)*np.abs(d)) @ np.abs(V).T\n    absolute_orthogonal_product = np.abs(V) @ np.abs(V).T\n    counters[\"native_spectral_dense_matmuls\"] = counters.get(\"native_spectral_dense_matmuls\", 0)+4\n    reconstruction_error = float(np.max(np.sum(\n        np.abs(prep.H-reconstruction)+gamma*(np.abs(prep.H)+absolute_reconstruction), axis=1)))\n    orthogonality_error = float(np.max(np.sum(\n        np.abs(orthogonal_product-np.eye(DIMENSION))\n        +gamma*(np.eye(DIMENSION)+absolute_orthogonal_product), axis=1)))\n    reconstruction_error = float(np.nextafter(reconstruction_error*(1+gamma), np.inf))\n    orthogonality_error = float(np.nextafter(orthogonality_error*(1+gamma), np.inf))\n    floor = min(0., float(np.min(d)))*(1+orthogonality_error)-reconstruction_error\n    floor = float(np.nextafter(floor, -np.inf))\n    if not np.isfinite([floor, reconstruction_error, orthogonality_error]).all():\n        raise NumericalFailure(\"NONFINITE_NATIVE_SPECTRAL_BOUND\")\n    return floor, reconstruction_error, orthogonality_error\n\n\ndef _fresh_certificate(prep, w, arm, lambda_, x, counters):\n    \"\"\"Original-coordinate weak-dual bound with residual and roundoff allowance.\n\n    No finite-multiplier attainment assumption is needed for a valid lower bound.\n    A conservative fresh spectral floor is used in the residual quadratic bound.\n    \"\"\"\n    _bump(counters, \"fresh_certificates\")\n    pi, mu, alpha, beta, eta = _multipliers(prep, arm, x)\n    lower, upper = np.minimum(0., 2*prep.r), np.maximum(0., 2*prep.r)\n    z = prep.T @ w\n    losses = z*z-2*prep.r*z\n    primal = float((np.mean(losses) if arm == GUARD else np.max(losses))\n                   +lambda_*float(w @ w))\n    Hw = prep.H @ w\n    q = float(w @ Hw-2*prep.h @ w)\n    upper_error = float(max(0., np.max(z-upper)))\n    lower_error = float(max(0., np.max(lower-z)))\n    band_tol = BAND_REL*(1+float(max(np.max(np.abs(lower)), np.max(np.abs(upper)))))\n    K = lambda_*np.eye(DIMENSION)+(prep.T.T*pi) @ prep.T+mu*prep.H\n    K = (K+K.T)/2\n    b = prep.T.T @ (pi*prep.r-.5*eta)+mu*prep.h\n    _bump(counters, \"certificate_cholesky_calls\")\n    factor = cho_factor(K, lower=True, check_finite=True)\n    _bump(counters, \"certificate_linear_solves\")\n    solved = cho_solve(factor, b, check_finite=True)\n    Ksolved = K @ solved\n    residual = Ksolved-b\n    linear_residual = float(np.linalg.norm(residual)/(1+np.linalg.norm(b)))\n    eps = np.finfo(float).eps\n    gamma = (8*DIMENSION*eps)/(1-8*DIMENSION*eps)\n    h_floor, reconstruction_error, orthogonality_error = _native_spectral_floor(prep, counters)\n    absolute_report_gram = (np.abs(prep.T.T)*np.abs(pi)) @ np.abs(prep.T)\n    counters[\"certificate_report_gram_products\"] = counters.get(\"certificate_report_gram_products\", 0)+2\n    assembly_error = gamma*(lambda_+float(np.linalg.norm(absolute_report_gram, ord=np.inf))\n                            +abs(mu)*float(np.linalg.norm(prep.H, ord=np.inf)))\n    assembly_error = float(np.nextafter(assembly_error*(1+gamma), np.inf))\n    spectral_floor = float(np.nextafter(lambda_+mu*h_floor-assembly_error, -np.inf))\n    if not np.isfinite(spectral_floor) or spectral_floor <= 0:\n        raise NumericalFailure(\"FRESH_POSITIVE_SPECTRAL_FLOOR_REJECTED\")\n    absolute_Kx = np.abs(K) @ np.abs(solved)\n    absolute_b = np.abs(prep.T.T) @ (np.abs(pi*prep.r)+.5*np.abs(eta))+abs(mu)*np.abs(prep.h)\n    b_assembly_error = gamma*float(np.linalg.norm(absolute_b))*(1+gamma)\n    solved_norm = float(np.linalg.norm(solved))\n    residual_error = (gamma*float(np.linalg.norm(absolute_Kx+np.abs(b)))\n                      +b_assembly_error+assembly_error*solved_norm)\n    residual_bound = float(np.linalg.norm(residual))+residual_error\n    quadratic_upper = float(2*b @ solved-solved @ Ksolved\n                            +residual_bound**2/spectral_floor)\n    offset = -float(alpha @ upper)+float(beta @ lower) if arm == GUARD else 0.\n    absolute_quadratic = float(np.abs(solved) @ absolute_Kx)\n    allowance = gamma*(1+abs(primal)+abs(offset)\n                       +2*float(np.abs(b) @ np.abs(solved))+absolute_quadratic\n                       +residual_bound**2/spectral_floor)\n    allowance += 2*b_assembly_error*solved_norm+assembly_error*solved_norm**2\n    counters[\"certificate_full_matrix_matvecs\"] = counters.get(\"certificate_full_matrix_matvecs\", 0)+3\n    dual_unrounded = offset-quadratic_upper\n    bound = dual_unrounded-allowance\n    gap = primal-bound\n    gap_tol = GAP_REL*(1+abs(primal)+prep.N0)\n    native_tol = FEASIBILITY_REL*(1+prep.N0)\n    dual_ok = bool(mu >= 0 and np.all(alpha >= 0) and np.all(beta >= 0)\n                   and np.isfinite(x).all())\n    if arm == HARD_MAX:\n        dual_ok = dual_ok and bool(np.all(pi >= 0)\n                                  and abs(math.fsum(float(v) for v in pi)-1.) <= SIMPLEX_SUM_TOL)\n    stationarity = 2*(lambda_*w+prep.T.T @ (pi*(z-prep.r))\n                      +mu*(Hw-prep.h))+(prep.T.T @ eta if arm == GUARD else 0.)\n    finite = bool(np.isfinite([primal, q, gap, bound, allowance, linear_residual]).all()\n                  and np.isfinite(w).all())\n    accepted = bool(finite and dual_ok and q <= native_tol\n                    and (arm != GUARD or max(upper_error, lower_error) <= band_tol)\n                    and linear_residual <= LINEAR_REL and -gap_tol <= gap <= gap_tol)\n    return {\n        \"accepted\": accepted, \"certificate_type\": \"FRESH_ORIGINAL_WEAK_DUAL\",\n        \"primal\": primal, \"dual_lower_bound\": bound, \"dual_unrounded\": dual_unrounded,\n        \"gap\": gap, \"gap_tolerance\": gap_tol, \"roundoff_allowance\": allowance,\n        \"native_q\": q, \"N0\": prep.N0, \"native_multiplier\": mu,\n        \"native_feasibility_tolerance\": native_tol,\n        \"band_checked\": arm == GUARD, \"band_lower\": lower.tolist(),\n        \"band_upper\": upper.tolist(), \"band_predictions\": z.tolist(),\n        \"band_upper_violation\": upper_error, \"band_lower_violation\": lower_error,\n        \"band_feasibility_tolerance\": band_tol,\n        \"upper_multipliers\": alpha.tolist(), \"lower_multipliers\": beta.tolist(),\n        \"equality_indices\": np.flatnonzero(prep.r == 0).tolist(),\n        \"free_equality_multipliers\": eta[prep.r == 0].tolist() if arm == GUARD else [],\n        \"dual_feasible\": dual_ok, \"patient_weights\": pi.tolist(),\n        \"report_losses\": losses.tolist(), \"stationarity_norm\": float(np.linalg.norm(stationarity)),\n        \"linear_residual\": linear_residual, \"linear_residual_tolerance\": LINEAR_REL,\n        \"native_spectral_lower_floor\": h_floor,\n        \"native_eigen_reconstruction_error_bound\": reconstruction_error,\n        \"native_eigen_orthogonality_error_bound\": orthogonality_error,\n        \"K_assembly_error_bound\": assembly_error, \"b_assembly_error_bound\": b_assembly_error,\n        \"spectral_lower_floor\": spectral_floor, \"residual_norm_bound\": residual_bound,\n        \"coefficient_norm\": float(np.linalg.norm(w)),\n        \"hard_max_duality_slack\": float(np.max(losses)-pi @ losses) if arm == HARD_MAX else None}\n\n\ndef _zero_certificate(prep, arm, lambda_, counters):\n    _bump(counters, \"fresh_certificates\")\n    # The immutable null-space checker validates native/report support; this is\n    # not an arbitrary zero fallback. Its objective at zero is also zero here.\n    cert = old._non_slater_certificate(prep, old.ARMS[1], lambda_, None)\n    cert.update(arm=arm, band_checked=arm == GUARD,\n                band_upper_violation=0., band_lower_violation=0.,\n                band_feasibility_tolerance=BAND_REL*(1+2*float(np.max(np.abs(prep.r)))))\n    _bump(counters, \"nullspace_certificates\")\n    return cert\n\n\ndef fit_correction(prep, arm, lambda_, tau=None):\n    \"\"\"Registered finite estimator; all failures retain diagnostics.\"\"\"\n    counters = {\"fit_calls\": 1, \"optimizer_iterations\": 0, \"joint_evaluations\": 0,\n                \"fresh_certificates\": 0, \"dual_cholesky_calls\": 0,\n                \"dual_linear_solves\": 0, \"certificate_cholesky_calls\": 0,\n                \"certificate_linear_solves\": 0, \"native_spectral_checks\": 0,\n                \"native_spectral_dense_matmuls\": 0, \"certificate_report_gram_products\": 0,\n                \"certificate_full_matrix_matvecs\": 0,\n                \"native_restoration_checks\": 0, \"native_restoration_applications\": 0,\n                \"native_restoration_matvecs\": 0, \"nullspace_certificates\": 0}\n    diag = {\"status\": \"STARTED\", \"counters\": counters,\n            \"solver\": \"SLSQP_CONCAVE_DUAL_NO_RESTART\",\n            \"initial_primal\": \"zero\", \"initial_dual\": \"zero_band_multipliers,uniform_pi,mu0\"}\n    try:\n        if not isinstance(prep, FittingPreparation) or arm not in ARMS:\n            raise ValueError(\"registered immutable preparation and exact arm required\")\n        lambda_ = float(lambda_)\n        if lambda_ not in LAMBDA_MENU or tau is not None:\n            raise ValueError(\"frozen fourlambda menu and tauNone required\")\n        if arm == MEAN:\n            model = old.fit_correction(prep, MEAN, lambda_, None)\n            model.diagnostics[\"delegated_mean_control\"] = {\n                \"implementation\": \"immutable85472ec7_D135_mean\",\n                \"public_fit_count\": 1, \"nested_call_double_counted\": False}\n            return model\n        if np.all(prep.h == 0):\n            cert = _zero_certificate(prep, arm, lambda_, counters)\n            diag[\"certificate\"] = cert\n            if not cert[\"accepted\"]:\n                raise NumericalFailure(\"NON_SLATER_NULLSPACE_CERTIFICATE_REJECTED\")\n            w = np.zeros(DIMENSION)\n            diag[\"status\"] = \"ZERO_CORRECTION\"\n        else:\n            m = len(prep.r)\n            if arm == GUARD:\n                nz, eq, _, _ = _layout(prep)\n                start = np.zeros(2*len(nz)+len(eq)+1)\n                bounds = [(0., None)]*(2*len(nz))+[(None, None)]*len(eq)+[(0., None)]\n                constraints = ()\n            else:\n                start = np.r_[np.full(m, 1/m), 0.]\n                bounds = [(0., 1.)]*m+[(0., None)]\n                constraints = ({\"type\": \"eq\", \"fun\": lambda x: float(np.sum(x[:-1])-1.),\n                                \"jac\": lambda x: np.r_[np.ones(m), 0.]},)\n\n            def joint(x):\n                if counters[\"joint_evaluations\"] >= MAX_JOINT_EVALUATIONS:\n                    raise NumericalFailure(\"JOINT_EVALUATION_CAP\")\n                _bump(counters, \"joint_evaluations\")\n                value, gradient, _ = _dual(prep, arm, lambda_, x, counters)\n                if not np.isfinite(value) or not np.isfinite(gradient).all():\n                    raise NumericalFailure(\"NONFINITE_DUAL_EVALUATION\")\n                return -value, -gradient\n\n            def callback(_):\n                _bump(counters, \"optimizer_iterations\")\n                if counters[\"optimizer_iterations\"] > MAX_ITERATIONS:\n                    raise NumericalFailure(\"OPTIMIZER_ITERATION_CAP\")\n\n            result = minimize(joint, start, method=\"SLSQP\", jac=True, bounds=bounds,\n                              constraints=constraints, callback=callback,\n                              options={\"maxiter\": MAX_ITERATIONS, \"ftol\": DUAL_FTOL, \"disp\": False})\n            diag.update(optimizer_success=bool(result.success), optimizer_status=int(result.status),\n                        optimizer_message=str(result.message))\n            x = np.array(result.x, dtype=float, copy=True)\n            if arm == HARD_MAX:\n                x = _normalize_pi(x, diag)\n            if counters[\"joint_evaluations\"] >= MAX_JOINT_EVALUATIONS:\n                raise NumericalFailure(\"JOINT_EVALUATION_CAP_BEFORE_FINAL\")\n            _bump(counters, \"joint_evaluations\")\n            _, _, rotated = _dual(prep, arm, lambda_, x, counters)\n            w = prep.eigenvectors @ rotated\n            diag[\"native_restoration\"] = {}\n            w, restoration = old._restore_native_feasibility(prep, w, counters,\n                                                             diag[\"native_restoration\"])\n            cert = _fresh_certificate(prep, w, arm, lambda_, x, counters)\n            diag[\"certificate\"] = cert\n            restoration[\"post_q\"] = cert[\"native_q\"]\n            if not cert[\"accepted\"]:\n                raise NumericalFailure(\"FRESH_GUARD_OR_HARD_MAX_CERTIFICATE_REJECTED\")\n            diag[\"status\"] = \"CONVERGED\"\n        return CorrectionModel(prep.feature_map, prep.sigma, w, prep.patients,\n                               arm, lambda_, None, prep.c_F, diag)\n    except Exception as exc:\n        diag[\"status\"] = \"UNCERTAIN_COMPUTATION_NOT_EFFICACY\"\n        diag[\"failure\"] = getattr(exc, \"code\", type(exc).__name__)\n        if isinstance(exc, NumericalFailure):\n            if arm == MEAN and exc.diagnostics:\n                raise\n            exc.diagnostics = diag\n            raise\n        raise NumericalFailure(type(exc).__name__+\": \"+str(exc), diag) from exc\n\n\ndef predict_correction(model, image, baseline_packet, alpha=1.):\n    if isinstance(model, CorrectionModel) and model.arm in (GUARD, HARD_MAX) and float(alpha) != 1.:\n        raise ValueError(\"guarded mean and hardmax deployment alpha fixed1\")\n    return old.predict_correction(model, image, baseline_packet, alpha=alpha)\n\n\ndef model_snapshot(model):\n    return old.model_snapshot(model)\n"
+    },
+    "tests/test_m1_guarded_mean_learner.py": {
+      "sha256": "b1cf0c24540bc9bd34064d3459ebb988778c5fa2c2d0c49dfd5fe43673d0b818",
+      "bytes": 12072,
+      "exact_text": "\"\"\"D137 targeted engineering checks; no real data or efficacy experiment.\n\nSeven public fit callbacks and two small independent QCQP oracle optimizations\nare planned. Every attempted callback is journaled before invocation. No replay.\nRun as a script with python -B; stdout retains all diagnostic evidence.\n\"\"\"\nfrom dataclasses import replace\nimport inspect\nimport json\nimport sys\nimport traceback\nimport numpy as np\nfrom scipy.optimize import minimize\n\nfrom src import m1_guarded_mean_learner as learner\nfrom src.m1_soft_reference_learner import ImagePatient, FitTruth\n\nFIT_JOURNAL = []\nORACLE_JOURNAL = []\nHELPER_JOURNAL = []\nCHECKS = []\n\n\ndef check(label, condition):\n    CHECKS.append({\"label\": label, \"passed\": bool(condition)})\n    if not condition:\n        raise AssertionError(label)\n\n\ndef fit(label, prep, arm, lam=.1):\n    if len(FIT_JOURNAL) >= 12:\n        raise AssertionError(\"author callback cap\")\n    event = {\"index\": len(FIT_JOURNAL)+1, \"label\": label, \"state\": \"STARTED\"}\n    FIT_JOURNAL.append(event)\n    try:\n        model = learner.fit_correction(prep, arm, lam)\n        event.update(state=\"RETURNED\", status=model.status, diagnostics=model.diagnostics)\n        return model\n    except Exception as exc:\n        event.update(state=\"RAISED\", exception=type(exc).__name__, message=str(exc),\n                     diagnostics=getattr(exc, \"diagnostics\", None))\n        raise\n\n\ndef image(patient):\n    depth = np.array([0., .5, 1.])\n    embedding = np.zeros((3, 768))\n    embedding[:, 0] = depth\n    embedding[:, 1] = np.array([0., 1., 0.])\n    mask = np.ones(3, dtype=bool)\n    return ImagePatient(patient, embedding, depth, mask, mask, ~mask, mask,\n                        np.array([-1., 0., 1.]))\n\n\ndef base_preparation():\n    images = {p: image(p) for p in (\"P1\", \"P2\", \"P3\", \"P4\")}\n    truths = {p: FitTruth(p, np.array([.45, .5, .55]), np.ones(3, dtype=bool),\n                          z.operator, True) for p, z in images.items()}\n    fields = {p: np.full(3, .5) for p in images}\n    answer = learner.prepare_fitting(images, truths, fields)\n    HELPER_JOURNAL.append({\"kind\": \"in_memory_prepare_fitting\", \"patients\": 4, \"native_rows\": 12,\n                           \"preparation_eigendecompositions\": 1, \"fits\": 0})\n    return answer\n\n\ndef manual(prep, T, r, h=(1., 1.), native=(1., 1.)):\n    H = np.zeros((learner.DIMENSION, learner.DIMENSION))\n    H[1, 1], H[2, 2] = native\n    hv = np.zeros(learner.DIMENSION)\n    hv[1:3] = h\n    report = np.zeros((3, learner.DIMENSION))\n    report[:, 1:3] = T\n    answer = replace(prep, H=H, h=hv, N0=.3, T=report, r=np.array(r),\n                     report_patients=prep.patients[:3])\n    HELPER_JOURNAL.append({\"kind\": \"manual2coordinate_statistics\", \"eigendecompositions\": 1,\n                           \"full_dimension\": learner.DIMENSION, \"fits\": 0})\n    return answer\n\n\ndef oracle(label, prep, arm, lam=.1):\n    if len(ORACLE_JOURNAL) >= 2:\n        raise AssertionError(\"author generic oracle cap\")\n    event = {\"index\": len(ORACLE_JOURNAL)+1, \"label\": label, \"state\": \"STARTED\"}\n    ORACLE_JOURNAL.append(event)\n    T, H, h, r = prep.T[:, 1:3], prep.H[1:3, 1:3], prep.h[1:3], prep.r\n    native = {\"type\": \"ineq\", \"fun\": lambda x: float(2*h @ x[:2]-x[:2] @ H @ x[:2]),\n              \"jac\": lambda x: np.r_[2*h-2*H @ x[:2], 0.] if arm == learner.HARD_MAX else 2*h-2*H @ x}\n    if arm == learner.GUARD:\n        lower, upper = np.minimum(0., 2*r), np.maximum(0., 2*r)\n        def objective(x):\n            z = T @ x\n            return float(np.mean(z*z-2*r*z)+lam*x @ x), 2*T.T @ ((z-r)/3)+2*lam*x\n        constraints = (native,\n                       {\"type\": \"ineq\", \"fun\": lambda x: T @ x-lower, \"jac\": lambda x: T},\n                       {\"type\": \"ineq\", \"fun\": lambda x: upper-T @ x, \"jac\": lambda x: -T})\n        start = np.zeros(2)\n    else:\n        def objective(x):\n            return float(x[-1]+lam*x[:2] @ x[:2]), np.r_[2*lam*x[:2], 1.]\n        def epigraph(x):\n            z = T @ x[:2]\n            return x[-1]-(z*z-2*r*z)\n        def epi_jac(x):\n            z = T @ x[:2]\n            return np.column_stack((-2*(z-r)[:, None]*T, np.ones(3)))\n        constraints = (native, {\"type\": \"ineq\", \"fun\": epigraph, \"jac\": epi_jac})\n        start = np.zeros(3)\n    result = minimize(objective, start, jac=True, method=\"SLSQP\", constraints=constraints,\n                      options={\"maxiter\": 150, \"ftol\": 1e-13, \"disp\": False})\n    event.update(state=\"RETURNED\", success=bool(result.success), message=str(result.message),\n                 iterations=int(result.nit), objective_evaluations=int(result.nfev),\n                 gradient_evaluations=int(result.njev), x=result.x.tolist(), objective=float(result.fun))\n    check(label+\" oracle converged\", bool(result.success))\n    return result\n\n\ndef gradients(prep, arm):\n    m = len(prep.r)\n    nz, eq, _, _ = learner._layout(prep)\n    x = (np.r_[np.full(m, 1/m), .1] if arm == learner.HARD_MAX\n         else np.full(2*len(nz)+len(eq)+1, .1))\n    counters = {}\n    value, gradient, _ = learner._dual(prep, arm, .1, x, counters)\n    errors = []\n    for i in range(len(x)):\n        plus, minus = x.copy(), x.copy()\n        plus[i] += 1e-6\n        minus[i] -= 1e-6\n        vp = learner._dual(prep, arm, .1, plus, counters)[0]\n        vm = learner._dual(prep, arm, .1, minus, counters)[0]\n        errors.append(abs((vp-vm)/2e-6-gradient[i]))\n    HELPER_JOURNAL.append({\"kind\": \"gradient_only\", \"arm\": arm,\n                           \"dual_evaluations\": 1+2*len(x), \"counters\": counters,\n                           \"max_error\": float(max(errors)), \"fits\": 0})\n    check(arm+\" analytic dual gradient\", max(errors) < 1e-7)\n\n\ndef run():\n    prep = base_preparation()\n    check(\"full773 immutable feature/statistic types\", prep.T.shape[1] == 773 and not prep.H.flags.writeable)\n    inactive = manual(prep, [[1., 0.], [0., 1.], [1., 1.]], [.5, .2, .7])\n    guarded = fit(\"inactive guards\", inactive, learner.GUARD)\n    mean = fit(\"same immutable mean control\", inactive, learner.MEAN)\n    check(\"inactive guard exactmean numerical identity\", np.linalg.norm(guarded.coef-mean.coef) < 1e-7)\n    check(\"guard all band feasibility\", guarded.diagnostics[\"certificate\"][\"band_checked\"])\n\n    active = manual(prep, [[1., 0.], [1., 1.], [0., 1.]], [1., -.05, -.05],\n                    h=(.05, -.05))\n    guarded_active = fit(\"active directional native/bands\", active, learner.GUARD)\n    guard_oracle = oracle(\"independent constrained mean\", active, learner.GUARD)\n    check(\"guard vs independent2D oracle\", np.linalg.norm(guarded_active.coef[1:3]-guard_oracle.x) < 1e-5)\n    c = guarded_active.diagnostics[\"certificate\"]\n    check(\"active native and band reported\", abs(c[\"native_q\"]) < 1e-7\n          and min(np.min(np.abs(active.T @ guarded_active.coef-np.minimum(0, 2*active.r))),\n                  np.min(np.abs(active.T @ guarded_active.coef-np.maximum(0, 2*active.r)))) < 1e-7)\n    check(\"active direction protects wrong-sign report\", abs((active.T @ guarded_active.coef)[1]) < 1e-7)\n    hard = fit(\"hardmax analytic simplex dual\", active, learner.HARD_MAX)\n    hard_oracle = oracle(\"independent convex epigraph\", active, learner.HARD_MAX)\n    check(\"hardmax vs independent oracle objective\", abs(hard.diagnostics[\"certificate\"][\"primal\"]-hard_oracle.fun) < 1e-7)\n    check(\"hardmax true max not entropy\", abs(hard.diagnostics[\"certificate\"][\"primal\"]\n          -(np.max(hard.diagnostics[\"certificate\"][\"report_losses\"])+.1*hard.coef @ hard.coef)) < 1e-12)\n\n    equality = manual(prep, [[1., 0.], [0., 1.], [1., 1.]], [.6, 0., .6])\n    gradients(equality, learner.GUARD)\n    gradients(active, learner.HARD_MAX)\n    eq_model = fit(\"exact zero residual free equality\", equality, learner.GUARD)\n    check(\"equality enforced\", abs((equality.T @ eq_model.coef)[1]) < 1e-9)\n    check(\"free equality certificate\", eq_model.diagnostics[\"certificate\"][\"equality_indices\"] == [1])\n    near = replace(equality, r=np.array([.6, np.nextafter(0., 1.), .6]))\n    HELPER_JOURNAL.append({\"kind\": \"nearzero_layout\", \"eigendecompositions\": 1, \"fits\": 0})\n    check(\"no nearzero equality rounding\", learner._layout(near)[1].size == 0)\n\n    zero = manual(prep, [[1., 0.], [0., 1.], [1., 1.]], [.5, .2, .7], h=(0., 0.))\n    null_model = fit(\"legitimate exact h0 null certificate\", zero, learner.GUARD)\n    check(\"certified unique zero\", null_model.status == \"ZERO_CORRECTION\" and np.all(null_model.coef == 0))\n    bad_null = manual(prep, [[1., 0.], [0., 1.], [1., 1.]], [.5, .2, .7],\n                      h=(0., 0.), native=(1., 0.))\n    try:\n        fit(\"deliberate unsupported nonSlater rejection\", bad_null, learner.GUARD)\n    except learner.NumericalFailure as exc:\n        check(\"failure diagnostics retained\", exc.diagnostics[\"status\"] == \"UNCERTAIN_COMPUTATION_NOT_EFFICACY\"\n              and exc.code == \"NON_SLATER_NULLSPACE_CERTIFICATE_REJECTED\"\n              and exc.diagnostics[\"counters\"][\"fit_calls\"] == 1)\n    else:\n        raise AssertionError(\"invalid null certificate accepted\")\n\n    hard_zero = manual(prep, [[1., 0.], [0., 1.], [1., 0.]], [.5, 0., .5], h=(.5, 0.))\n    direct_counts = {}\n    cz = learner._fresh_certificate(hard_zero, np.zeros(773), learner.HARD_MAX, .1,\n                                    np.array([0., 1., 0., 0.]), direct_counts)\n    HELPER_JOURNAL.append({\"kind\": \"direct_hardmax_zero_certificate\", \"counters\": direct_counts,\n                           \"accepted\": cz[\"accepted\"], \"gap\": cz[\"gap\"], \"fits\": 0})\n    check(\"hardmax zero valid weakdual\", cz[\"accepted\"])\n    invalid_w = np.zeros(773)\n    invalid_w[1:3] = [2., 2.]\n    direct_counts = {}\n    cb = learner._fresh_certificate(inactive, invalid_w, learner.GUARD, .1,\n                                    np.zeros(7), direct_counts)\n    HELPER_JOURNAL.append({\"kind\": \"direct_bad_primal_certificate\", \"counters\": direct_counts,\n                           \"accepted\": cb[\"accepted\"], \"native_q\": cb[\"native_q\"], \"fits\": 0})\n    check(\"infeasible or largegap rejected\", not cb[\"accepted\"])\n\n    recipient = image(\"OUT\")\n    packet = {\"field\": np.array([.9, .2, .1])}\n    out = learner.predict_correction(eq_model, recipient, packet)\n    check(\"one complete lawful field\", out[\"field\"].shape == (3,)\n          and np.array_equal(out[\"field\"], np.clip(out[\"baseline\"]+out[\"correction\"], 0, 1))\n          and np.array_equal(out[\"raw\"], out[\"baseline\"]+out[\"correction\"]))\n    check(\"snapshot deployment state only\", not any(k in learner.model_snapshot(eq_model) for k in (\"H\", \"h\", \"T\", \"r\", \"truth\", \"diagnostics\")))\n    check(\"no query or truth API\", tuple(inspect.signature(learner.predict_correction).parameters)\n          == (\"model\", \"image\", \"baseline_packet\", \"alpha\"))\n    for label, call in (\n        (\"query rejected\", lambda: learner.predict_correction(eq_model, recipient, packet, query=np.ones(3))),\n        (\"truth rejected\", lambda: learner.predict_correction(eq_model, FitTruth(\"OUT\", np.ones(3)*.5,\n                np.ones(3, dtype=bool), recipient.operator, True), packet)),\n        (\"training recipient rejected\", lambda: learner.predict_correction(eq_model, image(\"P1\"), packet)),\n        (\"guard alpha fixed\", lambda: learner.predict_correction(eq_model, recipient, packet, alpha=.5))):\n        try:\n            call()\n        except (TypeError, ValueError):\n            check(label, True)\n        else:\n            raise AssertionError(label)\n    HELPER_JOURNAL.append({\"kind\": \"deployment_interface\", \"accepted_predictions\": 1,\n                           \"deliberate_rejected_predictions\": 4, \"snapshots\": 1, \"fits\": 0})\n\n\nif __name__ == \"__main__\":\n    failure = None\n    try:\n        run()\n    except Exception as exc:\n        failure = {\"type\": type(exc).__name__, \"message\": str(exc)}\n        traceback.print_exc()\n    print(\"D137_AUTHOR_JOURNAL=\"+json.dumps({\n        \"status\": \"PASS\" if failure is None else \"FAILED\",\n        \"failure\": failure, \"fit_callbacks\": FIT_JOURNAL,\n        \"generic_oracle_optimizations\": ORACLE_JOURNAL,\n        \"helpers_and_gradients\": HELPER_JOURNAL, \"checks\": CHECKS}, allow_nan=False))\n    sys.exit(0 if failure is None else 1)\n"
+    }
+  }
+}

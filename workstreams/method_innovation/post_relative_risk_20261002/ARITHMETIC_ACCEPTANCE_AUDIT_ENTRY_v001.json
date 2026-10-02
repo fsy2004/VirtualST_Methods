@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-10-01T23:56:35.776445+00:00",
+  "status": "PROSPECTIVE_ROOT_ARITHMETIC_REVIEW_INTEGRATION_NO_NUMERICAL_EXECUTION",
+  "basis": "Independent exact-source reviewer resolves weaklowerbound independentw but original per-w rawreductions need numericalerroraudit. This is a mandatory acceptance audit, no optimizer/method/solver repair, restart, coefficient change or tolerance increase. Shared solverrepair2of2 remains closed.",
+  "source_before": "f4fa57da2f122277bbaceaacb1c4c7bb293fbbd83f868cae8df5a06d10734d06",
+  "formulas": "Conservativebinary64 gamma, positive absolute sums outwardinflated/nextafter. dz<=gamma_D |T||w|; dq<=gamma_(2D+4)(|w|'|H||w|+2|h|'|w|). dE<=2(|zhat|+|r|)dz+dz\u00b2+gamma3(zhat\u00b2+2|r||zhat|). Outwardridge andaggregation provide dP. qhat+dq/bandworstviolation/P_hat+dP-L must pass ORIGINAL respective tolerances; else uncertainty. Legitimatezero/null branch retainsdistinctcertificate/support limits.",
+  "budget": "<=116root arithmeticchecks;oneextraabsoluteH GEMV/oneextraabsoluteT GEMV perfit, boundedpositivedots/reductions. Nofit/certsolve/oracle; originalreviewer\u22648callbacks/\u22642oracles unchanged.",
+  "preservation": "before_runner_egress_v001 captures original; exact f4fa egresssource preserved as before_arithmetic_runner_v001.py",
+  "real_release": 0,
+  "final_source_acceptance": null
+}

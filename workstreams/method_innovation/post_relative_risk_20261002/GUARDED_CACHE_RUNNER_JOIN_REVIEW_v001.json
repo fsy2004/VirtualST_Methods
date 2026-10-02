@@ -1,0 +1,294 @@
+{
+  "schema": 1,
+  "record_id": "GUARDED_CACHE_RUNNER_JOIN_REVIEW_v001",
+  "recorded_utc": "2026-10-01T23:55:43.925Z",
+  "status": "TEXT_ONLY_INTEGRATION_REVIEW_COMPLETE_NO_NUMERIC_OR_FINAL_SOURCE_ACCEPTANCE",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "owner": "/root/lane_c_object_contract",
+  "reviewer_role": "Adapter author conducting separately scoped runner/cache integration inspection; not the independent final source reviewer.",
+  "assignment_prompt": "Final source/pair freeze received. Read-only new runner+cache integration audit only. Own new POST/GUARDED_CACHE_RUNNER_JOIN_REVIEW_v001.json. Inspect final CachedProvider and root run_m1_guarded_mean_real_v1.py: exact cfg roles/prep reuse, baseline16pairs vs114requesthistory, final snapshot/load counters, measurement lazyread and finish ordering, target beta and correction reuse/field clipping, source/card metadata read accounting. No code edits/NPZ/arraykeys/numeric/fit/mock/oracle or rerun tests. Source pins and concrete findings, final acceptance remains root/reviewer. Original budget exhausted12NPZ unchanged.",
+  "requested_model": "gpt-6.1-sol / ultra",
+  "independent_runtime_identity": null,
+  "scope": {
+    "source_edits": 0,
+    "real_NPZ_opens": 0,
+    "synthetic_NPZ_opens": 0,
+    "array_keys": 0,
+    "numerical_module_imports": 0,
+    "geometry_numeric_parses": 0,
+    "RNA_reads": 0,
+    "fits": 0,
+    "mock_callbacks": 0,
+    "oracles": 0,
+    "forward_calls": 0,
+    "card_validation_or_invocation": 0,
+    "test_reruns": 0,
+    "Git_actions": 0,
+    "artifact_writes": "This one new JSON report only."
+  },
+  "quota": {
+    "historical_author_synthetic_NPZ_opens": 12,
+    "historical_author_array_keys": 49,
+    "remaining_NPZ_allowance": 0,
+    "additional_opens": 0,
+    "shared_repair_scope": "Historical coordinated finalrepair2 only; this review performs no repair or computational release."
+  },
+  "exposure": {
+    "src/m1_guarded_mean_cached_data.py": {
+      "sha256": "e08b12fa630487dcf6c53e9d9070de9264ba5d9bbac59791425b3e463bc5146a",
+      "bytes": 30254,
+      "readdepth": "Entire584lines, bounded1-205/206-424/425-584; stable final byte pin."
+    },
+    "src/run_m1_guarded_mean_real_v1.py": {
+      "sha256": "f4fa57da2f122277bbaceaacb1c4c7bb293fbbd83f868cae8df5a06d10734d06",
+      "bytes": 24034,
+      "readdepth": "Entire current479lines, bounded1-167/168-345/346-479 after root's in-audit source update; stable final byte pin."
+    },
+    "src/m1_guarded_mean_learner.py": {
+      "sha256": "6152d6751793e221d368024f03a8798b098b4036afe555a8d8953096d3b68c4c",
+      "bytes": 26108,
+      "readdepth": "Relevant forward/model_snapshot excerpt495-end plus rg locations only; byte pin is not a whole-source reading claim."
+    },
+    "src/m1_relative_risk_learner_v2.py": {
+      "sha256": "85472ec7c8035e69117e52a7057f9117a932205b15eecb4e7f4b2ed512966ce6",
+      "bytes": 26691,
+      "readdepth": "Immutable predict_correction495-518 only; byte pin is not a new whole-source reading claim."
+    },
+    "USER_RESEARCH_PROMPT.md": {
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "bytes": 32877,
+      "readdepth": "Entire160lines, bounded0-79/80-end, untruncated at new batch."
+    },
+    "PLAN.md": {
+      "sha256": "fcf6770ca618e811317b44d7c4088d19c133e4ea4c91b0d3259dd21242f7a0d8",
+      "bytes": 22027,
+      "version": "4.73",
+      "readdepth": "Entire93lines, untruncated at new batch."
+    },
+    "STATE.md": {
+      "sha256": "a20364f7b3938ff1af8df12c50593b5066aafe6ee376ee673be049303337b4bb",
+      "bytes": 55674,
+      "readdepth": "Operative first3lines only; top checkpoint predates finalrepair2 allocation."
+    },
+    "workstreams/method_innovation/post_relative_risk_20261002/CACHE_CONTRACT_ADOPTION_v001.json": {
+      "sha256": "d92450987a4f654aa3c385b9d21de031e3dee4bb54b970a0817824f2039adbdb",
+      "bytes": 56338,
+      "readdepth": "Standard JSON metadata parse; current targeted roles/target_contract/input-lock-path inspection; historical full contract read remains historical."
+    },
+    "workstreams/method_innovation/post_relative_risk_20261002/GUARDED_MEAN_CACHED_DATA_IMPLEMENTATION_v001.json": {
+      "sha256": "89685b65dc2a5dca14817bbfe6c262ddb6aa97ed3575a81833347c090f811e90",
+      "bytes": 40428,
+      "readdepth": "Byte hash only in this review; prior author receipt is preserved evidence, not newly rerun."
+    },
+    "workstreams/method_innovation/post_relative_risk_20261002/COMPUTATIONAL_REPAIR2_CACHE_JOIN_ADDENDUM_v001.json": {
+      "sha256": "b3b55b7579f995a6dc83705072ab71307fdbc21c26a40acd6e58519a712b8123",
+      "bytes": 3666,
+      "readdepth": "Byte hash only in this review; full prior repair authorization receipt remains historical."
+    }
+  },
+  "historical_runner_exposure": {
+    "path": "src/run_m1_guarded_mean_real_v1.py",
+    "sha256": "a4350c32eee00dfb3ccd391dd88d3760b0a0f4b0802a7878c883989fa58426ca",
+    "bytes": 23093,
+    "readdepth": "Entire466lines, bounded1-155/156-299/300-466 before root's source update.",
+    "status": "Source changed during inspection by sole-root owner; historical findings retained below, not applied to current version."
+  },
+  "joins": [
+    {
+      "id": "ROLE_F",
+      "status": "CONSISTENT_SOURCE_ONLY",
+      "sources": [
+        "src/m1_guarded_mean_cached_data.py:51",
+        "src/m1_guarded_mean_cached_data.py:247",
+        "src/run_m1_guarded_mean_real_v1.py:313"
+      ],
+      "claim": "The same patient order A1/B1/C1/D1/E1/F1/G2/H1, fixedV6, four lambdas .001/.01/.1/1 and tuner B1 only for heldA1, otherwiseA1 produce7 uniqueF6 +8F7=15 exact preparations. Engine caches by sorted fullF before all arm/lambda fits. Provider independently requires the same15 catalog keys, full saved report row order and recipient exclusion; no refitting/learned preprocessing is called."
+    },
+    {
+      "id": "BASELINE_ROLES",
+      "status": "CONSISTENT_SOURCE_ONLY",
+      "sources": [
+        "src/m1_guarded_mean_cached_data.py:259",
+        "src/m1_guarded_mean_cached_data.py:355",
+        "src/m1_guarded_mean_cached_data.py:523",
+        "src/run_m1_guarded_mean_real_v1.py:295",
+        "src/run_m1_guarded_mean_real_v1.py:323"
+      ],
+      "claim": "Exactly16 lazy baseline payload pairs are needed:8 distinct innerF/tuner pairs plus8 outerF/held pairs. A1/B1 share one innerF but have different recipients. This16-pair numeric subset is distinct from historical98 crossfit +8held=106 unique packets and114 requested predictions with8 cache hits. All57 preparation/fit sets and all114 historical requests are validated at metadata initialization; no historical baseline fit or106-payload replay is performed."
+    },
+    {
+      "id": "HISTORY_COUNTERS",
+      "status": "CONSISTENT_SOURCE_ONLY",
+      "sources": [
+        "src/m1_guarded_mean_cached_data.py:355",
+        "src/m1_guarded_mean_cached_data.py:565",
+        "src/run_m1_guarded_mean_real_v1.py:359"
+      ],
+      "claim": "Adapter snapshot preserves228 preparation/fit/prediction request receipts, including all114 prediction requests in original order, and records8 historical hits separately. Future cache_hits/NPZ/array-key counters remain current reader activity. Runner prefixes provider integers withcache_, counts NEW correction journal attempts once, and assigns currentbaseline_fit_attempts=RNA_reads=0. Historical114 is not a current forward/load count."
+    },
+    {
+      "id": "TARGET_UNITS",
+      "status": "CONSISTENT_SOURCE_ONLY",
+      "sources": [
+        "src/m1_guarded_mean_cached_data.py:235",
+        "src/m1_guarded_mean_cached_data.py:202",
+        "src/run_m1_guarded_mean_real_v1.py:162",
+        "src/run_m1_guarded_mean_real_v1.py:443"
+      ],
+      "claim": "Provider supplies exact saved scored beta/None; available targets are exactlyfixedV6, C/H remainNone. Runner checks copied audited ROW observed_gradient by exact scalar equality and evaluates every available field as5000*float(a @ clipped_field), then squared error against that samebeta. The1e-14 audited floor check is metadata identity tolerance, not a changed gate. No fractional target bits or new RNA are reconstructed."
+    },
+    {
+      "id": "SHRINK_PACKET_REUSE",
+      "status": "CONSISTENT_SOURCE_ONLY",
+      "sources": [
+        "src/run_m1_guarded_mean_real_v1.py:313",
+        "src/run_m1_guarded_mean_real_v1.py:105",
+        "src/m1_guarded_mean_learner.py:500",
+        "src/m1_relative_risk_learner_v2.py:495"
+      ],
+      "claim": "SHRUNK uses the same MEAN arm/F/lambda model and inner packet caches. It reads packet['correction']=sigma*(Phi@w), not unclipped_field-baseline or an already-clipped delta. Tuner sweep uses raw=B+alpha*delta and one clip; chosenalpha is retained for outer refit/forward. Guarded mean andhardmax forward enforcealpha1. All forwards receive storedImagePatient and clipped baseline only; operator/target are used by tuning/scoring, not to form a new field."
+    },
+    {
+      "id": "SHRINK_ROUNDOFF",
+      "status": "DECLARED_SOURCE_CONVENTION_NOT_NUMERICALLY_RECHECKED",
+      "sources": [
+        "src/run_m1_guarded_mean_real_v1.py:105",
+        "src/run_m1_guarded_mean_real_v1.py:149",
+        "src/run_m1_guarded_mean_real_v1.py:335"
+      ],
+      "claim": "Event sweep uses exact mathematical roots/ties with float64 arithmetic; smallestalpha wins analytic exact ties. It records analytic_to_actual_loss_difference and recomputes finalbeta with the common evaluator, which also decideslambda. This follows the adopted prospective saved-beta convention; no bit-exact globalfloat minimizer or old unscaled-target recovery is asserted here."
+    },
+    {
+      "id": "FIELD_CLIPPING",
+      "status": "CONSISTENT_SOURCE_ONLY",
+      "sources": [
+        "src/m1_guarded_mean_cached_data.py:73",
+        "src/m1_relative_risk_learner_v2.py:507",
+        "src/run_m1_guarded_mean_real_v1.py:162"
+      ],
+      "claim": "Baseline fields are complete finite float64native[N] in[0,1]; immutable old forward computescorrection, applied=alpha*correction, raw=B+applied, then clips once. score_prediction validatescomplete raw/field shapes and exact equality field==clip(raw). C/H still receive native whole fields while their primary report availability remainsfalse."
+    },
+    {
+      "id": "LOAD_LAZINESS",
+      "status": "CONSISTENT_SOURCE_ONLY",
+      "sources": [
+        "src/m1_guarded_mean_cached_data.py:142",
+        "src/m1_guarded_mean_cached_data.py:425",
+        "src/m1_guarded_mean_cached_data.py:476",
+        "src/m1_guarded_mean_cached_data.py:523",
+        "src/run_m1_guarded_mean_real_v1.py:438"
+      ],
+      "claim": "Constructor parses only provenance/card-metadata/journal JSON and hashes source bytes. Runner then explicitlycallsload once for8 full image encoders/geometry. prepare andbaseline are lazy exact-role reads; Engineprep memoization prevents repeated provider preparations acrossarms/lambdas. Provider failures are journaled and do not allow automaticnumeric retry."
+    }
+  ],
+  "prospective_source_derived_counts": {
+    "status": "Derived from successful source paths, not performed numerical work.",
+    "unique_statistics_NPZ": 15,
+    "unique_baseline_NPZ": 16,
+    "encoder_NPZ": 8,
+    "total_unique_NPZ": 39,
+    "geometry_JSON": 8,
+    "full_success_array_keys": 138,
+    "array_key_derivation": "15*6statistic +16*1baseline +8*4encoder",
+    "provider_JSON_reads_after_successful_finish": 43,
+    "provider_JSON_derivation": "3constructor +8geometry +15statistics metadata +16baseline metadata +1lazymeasurement",
+    "provider_bytes_requests_after_successful_finish": 86,
+    "provider_bytes_derivation": "4frozen source bytes +43JSON payloads +39NPZ payloads; excludes the direct read categories in accounting_limits.",
+    "preparation_decompositions": 15,
+    "baseline_refits": 0,
+    "complete_candidate_only": {
+      "correction_fits": 36,
+      "correction_predictions": 40,
+      "unique_baselines": 16,
+      "provider_baseline_requests": 40,
+      "current_numeric_cache_hits": 24
+    },
+    "full_controls_upper_bounds": {
+      "correction_fits": 116,
+      "correction_predictions": 128,
+      "provider_baseline_requests": 160,
+      "provider_numeric_cache_hits": 144,
+      "scalar_shrink_sweeps": 32,
+      "score_calls": 160
+    },
+    "bound_notes": "Mean andshrunk share28 innermean fits; their outerselected lambda may differ, giving<=16 outermean fits/<=44total mean-family fits. Reused mean innerprediction packets do not add forwards; shrunk can add<=8outerpredictions. Its32 extra baseline requests hit existing innerpairs. Existing model/prediction coincidences can lower these maxima. No actual execution/cap acceptance is claimed."
+  },
+  "findings": [
+    {
+      "id": "F1_INITIAL_SNAPSHOT_ORDER",
+      "severity": "historical",
+      "status": "CORRECTED_IN_CURRENT_ROOT_SOURCE_TEXT",
+      "historical_source": "src/run_m1_guarded_mean_real_v1.py:391-401@a4350c32",
+      "current_source": "src/run_m1_guarded_mean_real_v1.py:391-407@f4fa57da",
+      "observation": "Initially cache_journal snapshot preceded firstlazymeasurement read, omitting that read fromsaved snapshot while summary counted it.",
+      "current_resolution": "Current loaded branch reads/savesmeasurement beforeprovider.snapshot and beforecounts, so lazyread journal/counters are included. No new runtime test performed."
+    },
+    {
+      "id": "F2_INITIAL_FAILED_LOAD_FINISH",
+      "severity": "historical",
+      "status": "CORRECTED_IN_CURRENT_ROOT_SOURCE_TEXT",
+      "historical_source": "src/run_m1_guarded_mean_real_v1.py:393-395@a4350c32",
+      "current_source": "src/run_m1_guarded_mean_real_v1.py:393-404@f4fa57da",
+      "observation": "Initially failedload ledfinish to invoke loaded-onlymeasurement_metadata, which could interrupt uncertainty summary/manifest finalization.",
+      "current_resolution": "Currentfinish checksprovider.stats()['loaded']; failedload skipsmeasurement but snapshotsits failure journals. A measurementread failure onloadedprovider becomesFAILED_COMPUTATION_UNCERTAIN and itsfailed JSON/bytejournal is then snapshotted. No numerical or mocked failure test performed."
+    },
+    {
+      "id": "F3_READ_COUNTER_COVERAGE",
+      "severity": "accounting_limit",
+      "status": "REQUIRES_EXPLICIT_INTERPRETATION_AT_ROOT_REVIEW",
+      "sources": [
+        "src/m1_guarded_mean_cached_data.py:160",
+        "src/m1_guarded_mean_cached_data.py:191",
+        "src/m1_guarded_mean_cached_data.py:291",
+        "src/run_m1_guarded_mean_real_v1.py:66",
+        "src/run_m1_guarded_mean_real_v1.py:443"
+      ],
+      "observation": "Provider byte/JSON counters describe its _bytes/_json calls. They omit rawcontract read/parse whenconstructed frompath, Mappingcontract canonicalparse, two direct imported-class sourcebyte rereads, and allrootvalidate_card/contract/ROW JSON reads andopaque source/input hashscans. Runner startswall/CPUclock aftervalidate_card and exclusiveinvocation, so prerelease validationcost is outside measuredrunclock.",
+      "implication": "Reportedcache_bytes/JSON totals are partial instrumentation, not wholeprocess I/O or number of scientific arrays. The provider receipt485185B/7reads was a partial counter by design. Root must retain this coverage limit whendeclaring resources; no extra counter sourceedit authorized here."
+    },
+    {
+      "id": "F4_MAPPING_CONTRACT_ID",
+      "severity": "dependency",
+      "status": "SOURCE_CONSISTENT_WITH_SEPARATE_RAW_CARD_LOCK",
+      "sources": [
+        "src/m1_guarded_mean_cached_data.py:160",
+        "src/m1_guarded_mean_cached_data.py:574",
+        "src/run_m1_guarded_mean_real_v1.py:84",
+        "src/run_m1_guarded_mean_real_v1.py:438"
+      ],
+      "observation": "Runner passes the alreadyparsedcontractMapping, so snapshot.contract_sha256 isNULL while contract_canonical_sha256 ispopulated. validate_card independentlychecks rawcontract fileSHAagainstnewcard.cache_contract_sha256.",
+      "implication": "Future saved audit must join snapshotcanonicalidentity to the newcard's rawcontract lock; do not interpretNULLrawproviderhash as missingrootvalidation or invent a rawhash inadapter."
+    },
+    {
+      "id": "F5_ROW_POINTER_LOCK_JOIN",
+      "severity": "prospective_dependency",
+      "status": "CARD_NOT_READ_OR_CREATED_IN_THIS_REVIEW",
+      "sources": [
+        "src/run_m1_guarded_mean_real_v1.py:79",
+        "src/run_m1_guarded_mean_real_v1.py:443"
+      ],
+      "observation": "Validator checksall suppliedinput/source locks and requiresinput_locks==adopted84lock map. The subsequent audited_row_patient_losses pointer is contained but not explicitlyasserted to be a member of thatlockedmap. The adoptedinputlockmap includesexperiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/run01/patient_losses.json.",
+      "implication": "Prospective rootcard must point to its exactbyte-locked auditedROW-containing JSON. No concretecard or pointer was inspected, so this is a cardfreeze join requirement, not a finding thatactualROW data were changed."
+    }
+  ],
+  "finish_order_current": {
+    "source": "src/run_m1_guarded_mean_real_v1.py:391",
+    "sequence": [
+      "savepatient_losses",
+      "ifloaded, lazyread/savemeasurement; retainreaderror asuncertainty",
+      "savefinalprovider snapshot",
+      "saveenginecorrection journal",
+      "collectcounts/status/resources",
+      "savesummary/outputmanifest andcheckguard; finalwrites retaincapfailureasuncertainty"
+    ],
+    "acceptance": "Textpath inspection only; filesystemfailures/numericpayload/finalcaps remain unreleased."
+  },
+  "disposition": {
+    "current_blocking_integration_mismatch_identified": false,
+    "meaning": "Within this scoped source interface inspection, the two observedfinish mismatches are corrected; accounting/cardfreeze dependencies remain explicit. This doesnot certify code execution, new numerical correctness, caps, realinput equality, scientificutility or the finalsourcepackage.",
+    "final_source_acceptance": null,
+    "root_reviewer_decision_pending": true,
+    "new_numeric_release": 0
+  },
+  "retained_scientific_limits": "FixedV6/C-Hunavailability, oldV2negativegate, threefreshcontrolsUNKNOWN, adaptive one-source status, zero confirmation/calibration/physicalcost/fullN3 unchanged."
+}

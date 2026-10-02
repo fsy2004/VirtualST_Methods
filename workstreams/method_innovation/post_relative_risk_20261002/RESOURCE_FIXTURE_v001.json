@@ -1,0 +1,308 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-10-01T23:16:03.845832+00:00",
+  "status": "RESOURCE_ONE_INVOCATION_CLOSED_COMPUTATION_UNCERTAINTY_NO_REPLAY",
+  "exec_exit": 1,
+  "entry": "RESOURCE_ENTRY_v001.json",
+  "entry_sha256": "349f54d5d6199c1b3a05ce7ddb144d9019f4b923b57d9cbb9905be7d73cc3163",
+  "actual_fit_attempts": 2,
+  "accepted_fits": 1,
+  "failed_fits": 1,
+  "unused_third_slot": "CLOSED_NO_REALLOCATION_OR_RESOURCE_REPLAY",
+  "actual_prediction_attempts": 2,
+  "actual_scalar_shrink": 0,
+  "real_input_reads": 0,
+  "RNA_reads": 0,
+  "baseline_fits": 0,
+  "actual_wall_seconds": 3.0160000000032596,
+  "actual_cpu_seconds": 0.640625,
+  "actual_peak_memory_bytes": null,
+  "memory_limit_note": "Resource failure handler did not retain sampled/OSpeak memory. Earlierguardcheck passes cannot supply a precise peak. Do not invent actualpeak or completecost evidence.",
+  "output_files": {
+    "work/m1_guarded_mean_resource_v001/correction_journal.json": {
+      "sha256": "8ceceb1fb037de241229682ad121f8f1f41bc48ae54b482c81a9450cfd5016b4",
+      "bytes": 8268
+    },
+    "work/m1_guarded_mean_resource_v001/failure.json": {
+      "sha256": "58341c45e82d888198c0f6c9604379b6a60c3885b859b734a21db48df4260ff4",
+      "bytes": 9571
+    },
+    "work/m1_guarded_mean_resource_v001/GUARDED_MEAN_REPORT_CORRECTION__model.json": {
+      "sha256": "2a17472c3a9342a286eba0df7b0cd098e2a581a640e5ce649fca4abd2713379b",
+      "bytes": 320
+    },
+    "work/m1_guarded_mean_resource_v001/GUARDED_MEAN_REPORT_CORRECTION__model.npz": {
+      "sha256": "08be6d494398fbf120ead320e341aa4e1b6e9ad41fb9ac9e22a26dbd5dacdca8",
+      "bytes": 17944
+    },
+    "work/m1_guarded_mean_resource_v001/GUARDED_MEAN_REPORT_CORRECTION__RESOURCE_4.json": {
+      "sha256": "549eceabd9343da461837b64344e543e116fc74e53640edcbfd046582ee9805b",
+      "bytes": 22
+    },
+    "work/m1_guarded_mean_resource_v001/GUARDED_MEAN_REPORT_CORRECTION__RESOURCE_4.npz": {
+      "sha256": "710a6f3b4c191321cd932b7ab0213af7ad8e05fa1ae6f7c138a2e7115284c9d7",
+      "bytes": 45736
+    },
+    "work/m1_guarded_mean_resource_v001/GUARDED_MEAN_REPORT_CORRECTION__RESOURCE_5.json": {
+      "sha256": "549eceabd9343da461837b64344e543e116fc74e53640edcbfd046582ee9805b",
+      "bytes": 22
+    },
+    "work/m1_guarded_mean_resource_v001/GUARDED_MEAN_REPORT_CORRECTION__RESOURCE_5.npz": {
+      "sha256": "2ae2724e1a28756357c6ba2802c58639dfd0cefc055e3adb934e1276be3cefe1",
+      "bytes": 45679
+    },
+    "work/m1_guarded_mean_resource_v001/invocation.json": {
+      "sha256": "ac91d58335501df9b8fb93b49fc077cffad828748406ccb9fa7d80dcb9ac154b",
+      "bytes": 173
+    }
+  },
+  "actual_output_bytes": 127735,
+  "attempts": [
+    {
+      "arm": "GUARDED_MEAN_REPORT_CORRECTION",
+      "lambda": 0.01,
+      "tau": null,
+      "status": "CONVERGED",
+      "diagnostics": {
+        "status": "CONVERGED",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 3,
+          "joint_evaluations": 17,
+          "fresh_certificates": 1,
+          "dual_cholesky_calls": 17,
+          "dual_linear_solves": 17,
+          "certificate_cholesky_calls": 1,
+          "certificate_linear_solves": 1,
+          "native_spectral_checks": 1,
+          "native_spectral_dense_matmuls": 4,
+          "certificate_report_gram_products": 2,
+          "certificate_full_matrix_matvecs": 3,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1,
+          "nullspace_certificates": 0
+        },
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "initial_primal": "zero",
+        "initial_dual": "zero_band_multipliers,uniform_pi,mu0",
+        "optimizer_success": true,
+        "optimizer_status": 0,
+        "optimizer_message": "Optimization terminated successfully",
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 0.004716315845749508,
+          "pre_a": 0.004717483845304054,
+          "pre_q": -1.1679995545457386e-06,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -1.1679995545457386e-06
+        },
+        "certificate": {
+          "accepted": true,
+          "certificate_type": "FRESH_ORIGINAL_WEAK_DUAL",
+          "primal": -0.8451345866202072,
+          "dual_lower_bound": -0.8451345867803136,
+          "dual_unrounded": -0.8451345866824775,
+          "gap": 1.6010637260421845e-10,
+          "gap_tolerance": 2.845134859696065e-07,
+          "roundoff_allowance": 9.783605082335132e-11,
+          "native_q": -1.1679995545457386e-06,
+          "N0": 1.0000002730758581,
+          "native_multiplier": 5.3311985355823206e-05,
+          "native_feasibility_tolerance": 2.000000273075858e-09,
+          "band_checked": true,
+          "band_lower": [
+            0.0,
+            -0.4906370941189693,
+            0.0,
+            -0.9607070550881222
+          ],
+          "band_upper": [
+            2.0921836861834877,
+            0.0,
+            2.8252159652994155,
+            0.0
+          ],
+          "band_predictions": [
+            1.0460543555659036,
+            -0.2452817428080869,
+            1.4125478859988503,
+            -0.48031360511864973
+          ],
+          "band_upper_violation": 0.0,
+          "band_lower_violation": 0.0,
+          "band_feasibility_tolerance": 3.825215965299416e-09,
+          "upper_multipliers": [
+            0.0,
+            0.0,
+            8.29667405954549e-26,
+            1.1000256984185944e-15
+          ],
+          "lower_multipliers": [
+            0.0,
+            4.3627360184035014e-26,
+            1.0762175932355392e-15,
+            0.0
+          ],
+          "equality_indices": [],
+          "free_equality_multipliers": [],
+          "dual_feasible": true,
+          "patient_weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ],
+          "report_losses": [
+            -1.094308142777767,
+            -0.06018118817682366,
+            -1.9954613090340696,
+            -0.230739509830223
+          ],
+          "stationarity_norm": 3.344199268151899e-10,
+          "linear_residual": 2.5850527500499077e-16,
+          "linear_residual_tolerance": 1e-09,
+          "native_spectral_lower_floor": -7.141076220316982e-10,
+          "native_eigen_reconstruction_error_bound": 7.141076220316981e-10,
+          "native_eigen_orthogonality_error_bound": 6.963440873741101e-10,
+          "K_assembly_error_bound": 2.2753151785303463e-08,
+          "b_assembly_error_bound": 3.8514378186449714e-11,
+          "spectral_lower_floor": 0.009999977246810144,
+          "residual_norm_bound": 1.5042190393384595e-09,
+          "coefficient_norm": 0.06160424864701836,
+          "hard_max_duality_slack": null
+        }
+      }
+    },
+    {
+      "arm": "DIRECT_HARD_MAX_RELATIVE_CORRECTION",
+      "lambda": 0.01,
+      "tau": null,
+      "status": "FAILED",
+      "error": "NumericalFailure('FRESH_GUARD_OR_HARD_MAX_CERTIFICATE_REJECTED')",
+      "diagnostics": {
+        "status": "UNCERTAIN_COMPUTATION_NOT_EFFICACY",
+        "counters": {
+          "fit_calls": 1,
+          "optimizer_iterations": 18,
+          "joint_evaluations": 55,
+          "fresh_certificates": 1,
+          "dual_cholesky_calls": 55,
+          "dual_linear_solves": 55,
+          "certificate_cholesky_calls": 1,
+          "certificate_linear_solves": 1,
+          "native_spectral_checks": 1,
+          "native_spectral_dense_matmuls": 4,
+          "certificate_report_gram_products": 2,
+          "certificate_full_matrix_matvecs": 3,
+          "native_restoration_checks": 1,
+          "native_restoration_applications": 0,
+          "native_restoration_matvecs": 1,
+          "nullspace_certificates": 0
+        },
+        "solver": "SLSQP_CONCAVE_DUAL_NO_RESTART",
+        "initial_primal": "zero",
+        "initial_dual": "zero_band_multipliers,uniform_pi,mu0",
+        "optimizer_success": true,
+        "optimizer_status": 0,
+        "optimizer_message": "Optimization terminated successfully",
+        "simplex_normalization": {
+          "pre_sum": 1.0,
+          "post_sum": 1.0,
+          "norm_motion": 0.0
+        },
+        "native_restoration": {
+          "status": "IDENTITY",
+          "pre_s": 9.296730463534856e-05,
+          "pre_a": 9.345237449885274e-05,
+          "pre_q": -4.85069863504189e-07,
+          "theta": 1.0,
+          "coefficient_norm_motion": 0.0,
+          "post_q": -4.85069863504189e-07
+        },
+        "certificate": {
+          "accepted": false,
+          "certificate_type": "FRESH_ORIGINAL_WEAK_DUAL",
+          "primal": -0.05983425105040337,
+          "dual_lower_bound": -0.06018043796338161,
+          "dual_unrounded": -0.06018043795977034,
+          "gap": 0.00034618691297823995,
+          "gap_tolerance": 2.0598345241262614e-07,
+          "roundoff_allowance": 3.6112670014311126e-12,
+          "native_q": -4.85069863504189e-07,
+          "N0": 1.0000002730758581,
+          "native_multiplier": 3.0630835807566584e-06,
+          "native_feasibility_tolerance": 2.000000273075858e-09,
+          "band_checked": false,
+          "band_lower": [
+            0.0,
+            -0.4906370941189693,
+            0.0,
+            -0.9607070550881222
+          ],
+          "band_upper": [
+            2.0921836861834877,
+            0.0,
+            2.8252159652994155,
+            0.0
+          ],
+          "band_predictions": [
+            0.029001315179888392,
+            -0.2453157644211681,
+            0.021423674521141422,
+            -0.06760589847906807
+          ],
+          "band_upper_violation": 0.0,
+          "band_lower_violation": 0.0,
+          "band_feasibility_tolerance": 3.825215965299416e-09,
+          "upper_multipliers": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "lower_multipliers": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "equality_indices": [],
+          "free_equality_multipliers": [],
+          "dual_feasible": true,
+          "patient_weights": [
+            1.1486159382526143e-06,
+            0.9999976564221487,
+            7.685809286226156e-07,
+            4.2638098451233545e-07
+          ],
+          "report_losses": [
+            -0.059835002215064804,
+            -0.060181189523633494,
+            -0.06006753346251925,
+            -0.06037890612524999
+          ],
+          "stationarity_norm": 8.076774190843318e-10,
+          "linear_residual": 2.252482572960012e-16,
+          "linear_residual_tolerance": 1e-09,
+          "native_spectral_lower_floor": -7.141076220316982e-10,
+          "native_eigen_reconstruction_error_bound": 7.141076220316981e-10,
+          "native_eigen_orthogonality_error_bound": 6.963440873741101e-10,
+          "K_assembly_error_bound": 2.2386900079714534e-08,
+          "b_assembly_error_bound": 1.2658637891808957e-11,
+          "spectral_lower_floor": 0.00999997761309773,
+          "residual_norm_bound": 2.32272377480133e-10,
+          "coefficient_norm": 0.008666975605353677,
+          "hard_max_duality_slack": 0.00034618690788115053
+        },
+        "failure": "FRESH_GUARD_OR_HARD_MAX_CERTIFICATE_REJECTED"
+      }
+    }
+  ],
+  "observed_failure": "Hardmax nativeq and solve residual pass; primal-minus-weaklowerbound .00034618691297823995 exceeds2.0598345241262614e-7. Truehardmaxdualityslack .00034618690788115053, near-simplexvertex pi. Optimizersuccess isnot certificateacceptance. Guardpreviousfit acceptedgap1.601e-10.",
+  "interpretation": "Computational stopping/certification failure in syntheticfull773workload, no real utility result and no establishedtheory/method efficacy failure. Near-vertex scaling/stopping is an inference toinvestigate, not observedcausal diagnosis. Failedhardcoef notsaved; no hiddenreconstruction/refit.",
+  "budgets": "B8/root4/reviewer0=12of24 correctness;B2of4globaloracles; sharedcomputrepair1of2; oneRESOURCEinvocation2of3 attempts1unusedclosed. Remainingrepair2/syntheticreviewonly needconcrete rootallocation, no automaticREAL release or resource replay.",
+  "pending": "Independent TEXTONLY source/failure critique, bounded changedalgorithm computation ifjustified; cacheadapterindependent tests mayfinish. Source/resource finalacceptance andrealcapsNULL; nocard.",
+  "limits": "Onepartiallycompleted engineeringfixture; no full3-armcost/candidate efficacy/fullN3/calibration/confirmation/cost."
+}

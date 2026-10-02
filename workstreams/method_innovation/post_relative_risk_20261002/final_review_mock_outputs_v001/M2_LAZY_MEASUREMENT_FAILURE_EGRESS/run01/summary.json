@@ -1,0 +1,44 @@
+{
+  "gate": {
+    "passed": false,
+    "decision": "UNCERTAIN_COMPUTATION_NOT_EFFICACY"
+  },
+  "full_four_control_comparison": false,
+  "uncomputed_controls": [
+    "MEAN_TRUST_CORRECTION",
+    "CONTINUOUS_SHRUNK_MEAN",
+    "DIRECT_HARD_MAX_RELATIVE_CORRECTION"
+  ],
+  "final_measurement_error": "RuntimeError('REVIEW_MOCK_LAZY_MEASUREMENT_FAILURE')",
+  "status": "FAILED_COMPUTATION_UNCERTAIN",
+  "card_sha256": "84ed080870698c5d37796a2cb36419894ce735e0c8ba777d1151fa5fc1ab74e2",
+  "counts": {
+    "cache_loaded": true,
+    "cache_measurement_attempts": 1,
+    "correction_preparations": 0,
+    "correction_fits": 0,
+    "correction_predictions": 0,
+    "outer_selections": 8,
+    "scalar_optimizations": 0,
+    "scalar_evaluations": 0,
+    "scalar_intervals": 0,
+    "scalar_final_beta_evaluations": 0,
+    "score_calls": 8,
+    "arithmetic_audits": 0,
+    "arithmetic_absolute_H_matvecs": 0,
+    "arithmetic_absolute_T_matvecs": 0,
+    "arithmetic_positive_dot_evaluations": 0,
+    "total_supervised_fit_attempts": 0,
+    "baseline_fit_attempts": 0,
+    "RNA_reads": 0
+  },
+  "wall_seconds": 0.01600000000325963,
+  "cpu_seconds": 0.0,
+  "peak_memory_bytes": 173780992,
+  "inference": "Repeated adaptive one-source HER2ST development; no confirmation/calibration/cost/fullN3.",
+  "counter_coverage_limits": [
+    "Internal SLSQP QP/BFGS and dual fun/jac cache requests are uninstrumented.",
+    "Nullspace SVD/products are source-derived work, not zero-cost counters.",
+    "An exception inside immutable mean retains its original partial helper counters; no complete operation count is inferred."
+  ]
+}

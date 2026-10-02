@@ -1,15 +1,19 @@
+**D139 / PLAN4.75: final guarded source/caps ACCEPTED with disclosed computational limits; NEW card/private freeze pending, realrelease0.** Independent final4328ec5a/d6dfdbc2 and sole runf46d89ad pass27checks with6callbacks/2oracles/4arithmetic,3accepted fits/1expected spectral uncertainty; package20/24callbacks4/4oracles2/2repairs, unusedreviewer2closed. Root FINAL_SOURCE_ADOPTION_v001 verifies exact source/protocol/caps/historical snapshots and preserves equality residual/status8/R4missingfailedvector/SLSQP-null-legacy-I/O limits. ExactPLAN4.74 archived; unchanged candidatefirst all8/fixedV6/4lambda/10%mean+4of6 gate,116cachedNEWfitmax/2400bodywall1200CPU2GiB64MiB/77caps/oneinvocation0retry. NEWsaved-auditor preparation only, prospective<=8selectedforwards/8fixedcerts/8arith/8saved-H eigens;0RNA-fit-refit-PCA-optimizer. No real card/invocation yet, efficacyUNKNOWN; old negative/unknown/closed allowances and finaluser boundaries unchanged. Automationdeleted.
+
 # VirtualST Methods
 
 Research toward a clear histology-to-native-spatial-expression increment with meaningful explainable utility. D028 N3 remains selected for deeper research; Nature Methods is a design standard, not an achieved outcome. Sole repository C:/Users/fsy/Desktop/VirtualST_Methods, active root01a0f8b4-ad43-7ec2-b3fc-a6fc11a64087 after actual transferv005. All current agents gpt-6.1-sol/ultra only; runtime identity unavailable.
 
-Current D136 / PLAN4.72: relative-risk V2 completes93 accepted fits and lowers mean report MSE40.96% versus auditedROW, but only2/6 patients improve, so its fixed gate fails. The tested menu/unused80 slots are closed and three fresh controls remain unknown. Independent saved audit accepts8 selected field reconstructions and8 fixed certificates with explicit coverage limits. Two new disjoint equation-or-closure originals examine changed learned field/local operator organization; no new learner or numeric budget is selected. Final method advantage remains unresolved.
+Current D139 / PLAN4.75: independent final source/caps review accepts the frozen guarded-mean learner, cache adapter and root arithmetic/egress checks with27essential checks. Package20callbacks/4smalloracles/2sharedrepairs; unusedreviewer2closed. One engineering RESOURCE remains failed after2fits, with unusedthirdCLOSED/peakNULL/no replay. New scientificcard/privatefreeze and metadatareview precede the sole adaptive real invocation. Conservative2400bodywall/1200CPU/2GiB/64MiB/116NEWfit stopping ceilings do not guarantee completion. Method advantage remains unresolved.
+
+Frozen relative-riskV2:93acceptedfits/40.96%meanMSEgain but2/6wins fail the fixed gate; testedmenu/unused80 closed,threefreshcontrolsUNKNOWN. Independent saved audit accepts8 selected field reconstructions/8 fixed certificates with explicit limits. No old source/card/menu replay.
 
 ## Active entry points
 
 - USER_RESEARCH_PROMPT.md, AGENTS.md, PLAN.md, STATE.md, HANDOFF_N3.md and latest DECISIONS.md govern scope/recovery/current work.
-- protocols/M1_RELATIVE_RISK_CORRECTION_IMPLEMENTATION_v001.md and M1_RELATIVE_RISK_CORRECTION_REAL_v002.md; workstreams/method_innovation/increment_20261002/ contains frozen originals, evaluator/selection, source/behavior review, resource/budget and metadata/adoption records.
-- src/m1_relative_risk_learner_v2.py, m1_relative_risk_data.py and run_m1_relative_risk_real_v2.py; V1 learner/runner and run_m1_relative_risk_resource.py remain frozen; matching tests retain numerical failures and essential boundaries.
-- experiments/M1_RELATIVE_RISK_CORRECTION_REAL_V2/card_v001.json is the new prospective entry; V1/card_v001.json and run01/ preserve the failed invocation. No older card is replayed.
+- protocols/M1_GUARDED_MEAN_CORRECTION_v002.md fixes the new object, cache, scorer, four rivals, numerical acceptance and unchanged10%mean+4/6wins gate. workstreams/method_innovation/post_relative_risk_20261002/ retains originals/critic/selection, all initial sources/attempts/repairs, cache adoption, partial resource, authors/cost/caps and independent review.
+- src/m1_guarded_mean_learner.py, m1_guarded_mean_cached_data.py and run_m1_guarded_mean_real_v1.py; matching targeted tests distinguish original executed evidence and later unexecuted mock-fixture maintenance. One run_m1_guarded_mean_resource.py invocation is closed; no engineering replay.
+- New scientific card is pending exact private freeze and metadata review after computational source/caps acceptance. Candidate-first ROW failure leaves mean/continuousshrink/hardmaxUNKNOWN. Old relative-riskV2/card_v001 and run01 remain frozen historical evidence, never validated against the live later PLAN or reinvoked.
 
 ## Frozen evidence and limits
 

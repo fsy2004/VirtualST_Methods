@@ -1,11 +1,11 @@
 {
   "schema": "virtualst.hub_status.v2",
-  "updated_utc": "2026-10-01T22:13:18.828909+00:00",
+  "updated_utc": "2026-10-02T00:37:39.914067+00:00",
   "hub_task": "01a0f8b4-ad43-7ec2-b3fc-a6fc11a64087",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "phase": "D136_BOTH_ORIGINALS_FROZEN_INDEPENDENT_CRITIC_ACTIVE",
-  "plan_version": "4.72",
-  "plan_sha256": "a1153b9c8c4a62d97a0c1b3161e9d3e790c127561f6b67b420a778c1dd5db59b",
+  "phase": "D139_GUARDED_SOURCE_ACCEPTED_NEW_CARD_PRIVATE_FREEZE_PENDING_REAL_RELEASE_ZERO",
+  "plan_version": "4.75",
+  "plan_sha256": "0badb016c174e6c5c648c962421bd2af9b551c0bc85820f8b0d225fa755f0bae",
   "historical_status_snapshot": {
     "git_commit": "3c6f8adec61122e569994939390a27bf9e940b34",
     "path": "coordination/HUB_STATUS.json"
@@ -17,16 +17,16 @@
     "scope": "sole repository",
     "activation": "ACTUAL_TRANSFER_COMPLETE_MESSAGE_ONLY"
   },
-  "latest_recovery": "manifests/context_recovery_hub_v092.json",
+  "latest_recovery": "manifests/context_recovery_hub_v097.json",
   "innovation_priority": "Clear methodological increment and meaningful advantage; disruptive novelty optional; minimal discriminating utility test",
   "latest_user_amendment": "D112 new chat/parallel work and persistent method reconstruction, AI-discovery prompt engineering and CS/current primary rereading until credible effective outcome",
   "last_verified_sync": {
-    "commit": "f1a251c87163ecbad9031326fb31c54c1a93a524",
-    "tree": "2212bda4922b8f4b865e64437fa97cdcea27495d",
+    "commit": "f3c383a0072459795277cfb3a529212f61c744ad",
+    "tree": "d7ee8f23d68f0f8c47f97156541ee48252df1501",
     "private": true,
-    "receipt": "coordination/hub/METHOD_RECONSTRUCTION_PRIVATE_SYNC_v007.json"
+    "receipt": "coordination/hub/METHOD_RECONSTRUCTION_PRIVATE_SYNC_v008.json"
   },
-  "sync_status": "Exact private f1a251c8/tree2212bda4 freshly reverified; actual V2 results/audit/current plan/new originals ownedroot pending inspected synchronization",
+  "sync_status": "D139 source acceptance recorded; exactprivate source freeze pending",
   "server_needed": false,
   "c9": {
     "status": "complete_frozen_development_gate_failed",
@@ -109,9 +109,10 @@
     "implementation_scope": "complete_frozen"
   },
   "pending_agents_or_runs": [
-    "post_relative_critic text-only review"
+    "NEW saved-auditor preparation only",
+    "C final NEWcard metadata once actual card exists"
   ],
-  "next_action": "Bothoriginalsfreeze/intake -> oneindependentcritic -> atmostoneworkingselection and ownminimalprospectiveimplementation/card ifwarranted",
+  "next_action": "Inspectedprivateexactsourcefreeze -> actual NEWcard metadata -> sole candidatefirst realrun -> independent bounded saved audit",
   "c13": {
     "agent": "/root/c13_operational_revision",
     "model": "gpt-6-astra",
@@ -409,7 +410,7 @@
     "prompt": "coordination/hub/PARADIGM_INNOVATION_SUCCESSOR_PROMPT_v001.md"
   },
   "d107_prompt_source_scout": "literature/innovation_20261001/AI_DISCOVERY_SOURCE_SCOUT_v001.md",
-  "current_decision": "D136",
+  "current_decision": "D139",
   "innovation_20261001": {
     "status": "COMPLETE_BOUNDED_NO_REAL_EFFICACY",
     "report": "outputs/INNOVATION_ROUND_20261001_v001.md",
@@ -429,9 +430,9 @@
     "calibrated_claims": 0,
     "untouched_confirmation": false
   },
-  "latest_decision": "D136",
+  "latest_decision": "D139",
   "active_plan": "PLAN.md",
-  "current_round": "D136_POST_RELATIVE_CHANGED_MECHANISM_TEXT_ONLY",
+  "current_round": "GUARDED_MEAN_CHANGED_FINITE_ESTIMATOR",
   "autonomous_20261001": {
     "report": "outputs/AUTONOMOUS_ROUND_20261001_v001.md",
     "artificial_summary": "experiments/M1_COUNT_FIELD_KNOWNLAW_V1/run01/summary.json",
@@ -707,13 +708,58 @@
   },
   "d136": {
     "entry": "workstreams/method_innovation/post_relative_risk_20261002/ROUND_ENTRY_v001.json",
-    "status": "BOTH_FROZEN_CRITIC_ACTIVE",
+    "status": "COMPLETE_TWO_ORIGINALS_ONE_CRITIC_ONE_PROVISIONAL_SELECTION",
     "numeric_release": false,
     "intake": "workstreams/method_innovation/post_relative_risk_20261002/ORIGINAL_INTAKE_v001.json",
     "intake_sha256": "aa6f2ed8851fd524ba2b069789f76873ce3fb07b39bf4eb2c6dc267a0c40a6db",
     "originals_used": 2,
     "conceptual_revisions_used": 0,
     "critic_dispatched": 1,
-    "working_selections_used": 0
+    "working_selections_used": 1
+  },
+  "d137": {
+    "status": "FINAL_SOURCE_ACCEPTED_NEW_CARD_PENDING_REAL_RELEASE_ZERO",
+    "selection": "workstreams/method_innovation/post_relative_risk_20261002/WORKING_SELECTION_v001.json",
+    "selection_sha256": "12260ff4ea992964df30b5b78151c5e184335e43029374711168b254cceaf1e8",
+    "correctness_callbacks_max": 24,
+    "small_QCQP_oracles_max": 4,
+    "new_shared_computational_repairs_max": 2,
+    "resource_fixture_max": 1,
+    "resource_fits_max": 3,
+    "real_caps": null,
+    "real_release": 0,
+    "cache_contract": "workstreams/method_innovation/post_relative_risk_20261002/CACHE_CONTRACT_ADOPTION_v001.json",
+    "cache_contract_sha256": "d92450987a4f654aa3c385b9d21de031e3dee4bb54b970a0817824f2039adbdb",
+    "actual_correctness_callbacks": 20,
+    "actual_small_oracles": 4,
+    "actual_shared_repairs": 2,
+    "resource_status": "ONE_INVOCATION_CLOSED_COMPUTATION_UNCERTAINTY_NO_REPLAY",
+    "resource_actual_fits": 2,
+    "resource_accepted_fits": 1,
+    "resource_failed_fits": 1,
+    "resource_unused_third": "CLOSED",
+    "resource_record": "workstreams/method_innovation/post_relative_risk_20261002/RESOURCE_FIXTURE_v001.json",
+    "resource_sha256": "761895f43081658a3c74a6e8936351e1a861e572b60aee3195d53081ad642d8e",
+    "resource_actual_peak": null,
+    "next": "Inspectedprivateexactsourcefreeze -> actual NEWcard metadata -> sole candidatefirst realrun -> independent bounded saved audit",
+    "prospective_caps": "workstreams/method_innovation/post_relative_risk_20261002/PROSPECTIVE_REAL_CAPS_v002.json",
+    "caps_sha256": "a1a656439bbce8d13fd974231fe0f8f58c723b0151027638b71e7bdd06f025fa",
+    "source_acceptance": "workstreams/method_innovation/post_relative_risk_20261002/FINAL_SOURCE_ADOPTION_v001.json",
+    "source_pins": {
+      "learner": "6152d6751793e221d368024f03a8798b098b4036afe555a8d8953096d3b68c4c",
+      "cache": "e08b12fa630487dcf6c53e9d9070de9264ba5d9bbac59791425b3e463bc5146a",
+      "runner": "4baa8e18b97ad05a0b0d78ec2e7bcd54f25eb28a2165cca15f4fca42a9d16f91"
+    }
+  },
+  "d139": {
+    "adoption_sha256": "13eae39f83ff4925a5e93ae797aaabdc60033ee174f95a04f613841df99dae32",
+    "prospective_saved_audit_budget": {
+      "selected_candidate_forwards_max": 8,
+      "fixed_selected_certificates_max": 8,
+      "selected_arithmetic_rechecks_max": 8,
+      "selected_saved_H_eigendecompositions_max": 8,
+      "NPZ_scope": "Only genuine saved selected models/statistics and frozen image-only inputs/baselines; failed missing vectors remain absent. All outputs opaque-byte/hash and scalar audit; no RNA/fit/PCA/nuisance/optimizer/replay."
+    },
+    "real_release": 0
   }
 }

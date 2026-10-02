@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "kind": "ZERO_SELECTED_AUDIT_NEW_METADATA_ONLY_REVIEW_RELEASE_V1",
+  "recorded_utc": "2026-10-02T05:42:39.791241+00:00",
+  "owner": "01a0f8b4-ad43-7ec2-b3fc-a6fc11a64087",
+  "root_metadata_only_release": true,
+  "audit_card": {
+    "path": "experiments/M1_ALIGNED_RELATION_REAL_V1/zero_selected_saved_audit_card_v001.json",
+    "sha256": "6a866295d1f674aec937477fd7c1a13a2231ff573d104e2b051ab3cbf2a3ecbe",
+    "bytes": 20801
+  },
+  "audit_script": {
+    "path": "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_ZERO_SELECTED_SAVED_AUDIT_v001.py",
+    "sha256": "8f79ca4a658a0e0bca1f39dddd49cbed915bebc3c837cda22a2d86923e7ab8bf",
+    "bytes": 24838
+  },
+  "reviewer": "/root/aligned_card_metadata_review",
+  "distinct_from_closed_117_sciencecard_review": true,
+  "allowed_scope": [
+    "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_ZERO_AUDIT_METADATA_REVIEW_v001.md",
+    "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_ZERO_AUDIT_METADATA_REVIEW_v001.json"
+  ],
+  "caps": {
+    "grouped_predicates": 60,
+    "distinct_source_metadata_files": 12,
+    "read_bytes": 2097152,
+    "wall_seconds": 300,
+    "CPU_seconds": 60,
+    "OS_peak_bytes": 268435456,
+    "output_bytes": 2097152
+  },
+  "recovery_files_excluded_from12": [
+    "AGENTS.md",
+    "USER_RESEARCH_PROMPT.md",
+    "PLAN.md",
+    "STATE.md",
+    "HANDOFF_N3.md",
+    "DECISIONS.md"
+  ],
+  "forbidden": [
+    "audit execution/import/compile/test",
+    "scientific imports/numerical arrays/fit/forward/solve/decomposition",
+    "original RNA/NPZ/geometry payload opens or parsing",
+    "source/card/core/Git mutation",
+    "old review invocation/replay"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "status": "ACTUAL_COMMAND_CLOSED",
+  "command": [
+    "python",
+    "src/run_m1_aligned_relation_real_v2.py",
+    "experiments/M1_ALIGNED_RELATION_REAL_V1/ROOT_SCIENTIFIC_RELEASE_v001.json"
+  ],
+  "exit": 1,
+  "started_utc": "2026-10-02T05:18:02.642977+00:00",
+  "finished_utc": "2026-10-02T05:18:17.020294+00:00",
+  "command_wall_seconds": 14.377738399984082,
+  "release": {
+    "path": "experiments/M1_ALIGNED_RELATION_REAL_V1/ROOT_SCIENTIFIC_RELEASE_v001.json",
+    "sha256": "aa5ce3cb8c47cd12ae44fc68384a835817b1cc745df5db017cfbf17c1a0b2984",
+    "bytes": 1417
+  },
+  "card": {
+    "path": "experiments/M1_ALIGNED_RELATION_REAL_V1/card_v001.json",
+    "sha256": "e03ba4562232a94852ba9c5d368b62e33a8d1f66688deaf628a80e27248daadf",
+    "bytes": 33703
+  },
+  "command_log": {
+    "path": "work/research_20261002/aligned_real_command_v001.log",
+    "sha256": "b659bb19dc3d5c88fe963b4ad468d4b7d61db6cb1d90b50bc903d0212fd57f64",
+    "bytes": 2276
+  },
+  "summary": {
+    "path": "experiments/M1_ALIGNED_RELATION_REAL_V1/run01/summary.json",
+    "sha256": "e9abbe7d7636e45fa284591bb592689ab472164778ee547b0b2194bf07d65ab9",
+    "bytes": 2527
+  },
+  "retry": 0,
+  "scientific_invocations": 1,
+  "no_parent_numerical_payload_decode": true
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-10-02T05:17:37.677209+00:00",
+  "status": "READONLY_LAUNCHER_PRIVATE_REPO_PREFLIGHT_FAILURE_BEFORE_ANY_SCIENTIFIC_RELEASE",
+  "actual_tool": "3f33e6",
+  "exit": 1,
+  "tool_wall_seconds": 2.0221243,
+  "fault": "gh repo endpoint ended in slash; HTTP404 before creation of root release, log or run01 and before scientificCLI invocation.",
+  "original_ignored_launcher": {
+    "path": "work/research_20261002/root_guarded/run_aligned_once_v001.py",
+    "sha256": "28b4141c89e6e298f42bb0dae231fdab0f522627c15d3de5e28b141a0966dd47",
+    "bytes": 4793
+  },
+  "new_ignored_launcher": {
+    "path": "work/research_20261002/root_guarded/run_aligned_once_v002.py",
+    "sha256": "40f2d457aa52813584488e4a7b02d0a3ccb447887b6fcbe5162740f317ed496f",
+    "bytes": 4871
+  },
+  "only_change": "Omit trailing slash for empty repo API endpoint; no source/card/PLAN/estimator/budget/math/IO reader change.",
+  "actual_scientific_invocations": 0,
+  "actual_fit_or_payload_or_array_calls": 0,
+  "root_release_exists": false,
+  "scientific_run_dir_exists": false,
+  "scientific_retry": 0,
+  "package_repair_used": 0,
+  "interpretation": "Operational root read-only launcher path correction outside frozen learner/runner/source engineering package; not a scientific retry or third numerical repair. Original failed launcher retained.",
+  "next": "Invoke corrected outerlauncher_v002 once to issue existingpreregistered science release after actualprivate/software/source checks."
+}

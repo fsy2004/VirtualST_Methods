@@ -1,7 +1,7 @@
 {
   "schema": "virtualst.active_tasks.v1",
   "updated_date": "2026-10-02",
-  "note": "Actual aligned science ONE EXIT1/0fits/103unusedclosed; ONE saved audit EXIT0/435PASS/24ZERO adopted. All prior outputs frozen. D143 text-only prerequisite, future assessment not released.",
+  "note": "D143 one text prerequisite accepted/frozen;D144 chooses original historicalselectedROW reuse with strongerfloor. Newprotocol engineering only; all old source/card/budgets closed. No scientificjob or fitrelease.",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
   "hub": {
     "id": "01a0f8b4-ad43-7ec2-b3fc-a6fc11a64087",
@@ -297,6 +297,21 @@
       "status": "NEW_ZERO_AUDIT_METADATA_FINAL_PENDING_WRITES_ZERO",
       "scope": "ALIGNED_RELATION_ZERO_AUDIT_METADATA_REVIEW_v001.md/json",
       "actual": "ONEhelperEXIT0/50PASS/12files238984B/0auditinvocation;unused10closed"
+    },
+    {
+      "agent": "/root/aligned_failure_route",
+      "scope": [
+        "manifests/m1_historical_row_treatment_v001.json",
+        "src/m1_historical_row_comparator_v1.py",
+        "tests/test_m1_historical_row_protocol_v1.py",
+        "workstreams/method_innovation/post_guarded_entry_20261002/HISTORICAL_ROW_PROTOCOL_ADAPTER_v001.json"
+      ],
+      "status": "D144_FINAL_FROZEN_PENDING0_2PROTOCOL_CALLBACKS_PASS_0REPAIR_0SCIENCE"
+    },
+    {
+      "agent": "/root/aligned_card_metadata_review",
+      "scope": "D144 final MD/JSON source review",
+      "status": "FINAL_FROZEN_PENDING0_ACCEPTED_SOURCE_ONLY"
     }
   ],
   "sidebar_section": "24e5a793-f3cd-4b58-813a-5197171c5776",
@@ -518,7 +533,7 @@
       "pending_writes": 0
     }
   ],
-  "updated_utc": "2026-10-02T06:50:18.295227+00:00",
+  "updated_utc": "2026-10-02T08:38:39.926413+00:00",
   "historical_active_before_d140": {
     "path": "archive/20261001_method_reconstruction/ACTIVE_TASKS_before_D140.json",
     "sha256": "b92033452399a289f61ef7c7d4896726c8ef9cfbf251ae4f5fa93c4fb7ecfbf5",
@@ -533,10 +548,10 @@
     "root_metadata_writer_incident": "work/research_20261002/root_guarded/intake_status_writer_incident_v001.json"
   },
   "post_guarded_sole_revision_release": "workstreams/method_innovation/post_guarded_entry_20261002/CRITIC_ADOPTION_REVISION_RELEASE_v001.json",
-  "phase": "D143_ALIGNED_SCIENCE_AND_ZERO_SELECTED_AUDIT_CLOSED_SEMANTIC_PREREQUISITE_ONLY",
-  "plan_version": "4.79",
-  "plan_sha256": "1794e8b62a9f046927d95a83ad4874d3b46d068cd4a4b228e13d25fa0eec279e",
-  "latest_recovery": "manifests/context_recovery_hub_v111.json",
+  "phase": "D144_SOURCE_ACCEPTED_CLOSED_FUTURE_SCIENCE_UNRELEASED",
+  "plan_version": "4.80",
+  "plan_sha256": "1087ddc60daa5c03077845500d2bbdb9d866fa9867bae7f15aa968dfddf96bd5",
+  "latest_recovery": "manifests/context_recovery_hub_v114.json",
   "post_guarded_sole_revision_intake": {
     "path": "workstreams/method_innovation/post_guarded_entry_20261002/REVISION_INTAKE_v001.json",
     "sha256": "fbabdd09839590b901a66b2ab91e8d1ce827a77c3d99ad18a2ce040456cceef8",
@@ -550,7 +565,7 @@
   "current_round": "ALIGNED_RELATION_NEW_FINITE_ESTIMATOR_ENGINEERING",
   "working_selection": "ONE_PROVISIONAL_ALIGNED_RELATION_UTILITY_UNKNOWN",
   "scientific_jobs": [],
-  "pending_actor": "ROOT_PRIVATE_CLOSURE_THEN_EXPLICIT_PROSPECTIVE_DECISION",
+  "pending_actor": "ROOT_INSPECTED_SOURCE_PRIVATE_FREEZE_THEN_FRESH_PROSPECTIVE_DECISION",
   "new_engineering_budget": {
     "packages": 1,
     "small_fit_mock_callbacks_max": 32,
@@ -610,10 +625,10 @@
     "working_selections": 1,
     "max_working_selections": 1
   },
-  "sync_status": "POST_AUDIT_CORE_CLOSURE_PENDING_INSPECTED_V015",
-  "current_decision": "D143",
-  "latest_decision": "D143",
-  "next_action": "Private v015 closure of actual science/audit and accepted ONE semantic prerequisite; any future assessment requires separate prospective decision and new finite budget.",
+  "sync_status": "ACTUAL_V015_EXACT_PRIVATE_D144_LOCAL_ROOT_EDITS_PENDING",
+  "current_decision": "D144",
+  "latest_decision": "D144",
+  "next_action": "Inspect exact D144 adoption/core/source diff and privatev016; then register fresh D145 wholeplan/caps/card/review/private/root before ONE real assessment.",
   "historical_text_round_completed_before_D141": [
     {
       "agent": "/root/post_guarded_native_relation",
@@ -645,9 +660,7 @@
     }
   ],
   "pending_agents_or_runs": [],
-  "pending_actors": [
-    "root_post_audit_private_sync_then_separate_prospective_decision"
-  ],
+  "pending_actors": [],
   "d141": {
     "status": "COMPLETE_SOURCE_ENGINEERING_ALL_ALLOWANCES_EXHAUSTED",
     "selection_release": "workstreams/method_innovation/post_guarded_entry_20261002/WORKING_SELECTION_IMPLEMENTATION_RELEASE_v001.json",
@@ -664,11 +677,7 @@
     "sha256": "64154224de4ef512fe7879439315f492ab2a7f9e1108fdd33add8d98c5802eca",
     "bytes": 2613
   },
-  "last_verified_sync": {
-    "path": "coordination/hub/METHOD_RECONSTRUCTION_PRIVATE_SYNC_v014.json",
-    "sha256": "b9479275601b13299f1df2b7cd8c5805d63ec155dbec8fe3babb638d885610df",
-    "bytes": 1101
-  },
+  "last_verified_sync": "coordination/hub/METHOD_RECONSTRUCTION_PRIVATE_SYNC_v015.json",
   "d142": {
     "source_adoption": {
       "path": "workstreams/method_innovation/post_guarded_entry_20261002/FINAL_SOURCE_ADOPTION_v001.json",
@@ -825,5 +834,25 @@
     ],
     "prerequisite_remaining_specs": 0,
     "prerequisite_remaining_reviews": 0
+  },
+  "d144": {
+    "interpretation": "HISTORICAL_REUSE",
+    "learner_changes": 0,
+    "old_source_patches": 0,
+    "planned_protocol_mock_callbacks": 6,
+    "planned_independent_static_reviews": 1,
+    "model_fits_allowed": 0,
+    "original_payload_access_allowed": 0,
+    "new_scientific_cards_allowed": 0,
+    "actual_callbacks": 0,
+    "actual_protocol_repairs": 0,
+    "source_intake_release": null,
+    "scientific_goal_met": false,
+    "static_review": "COMPLETE_FROZEN_ACCEPTED24_18PASS_6LIMIT",
+    "source_adoption": "workstreams/method_innovation/post_guarded_entry_20261002/HISTORICAL_ROW_PROTOCOL_SOURCE_ADOPTION_v001.json",
+    "root_source_read_upper_accounting_bytes": 2226786,
+    "source_phase_total_conservative_read_bytes": 6246049,
+    "source_phase_closed": true,
+    "future_entry_ready": false
   }
 }

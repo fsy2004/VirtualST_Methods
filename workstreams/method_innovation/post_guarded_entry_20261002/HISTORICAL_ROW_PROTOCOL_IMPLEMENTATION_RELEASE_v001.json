@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "status": "D144_NEW_PROTOCOL_ENGINEERING_ONLY_NO_SCIENTIFIC_RELEASE",
+  "recorded_utc": "2026-10-02T07:16:09.914952+00:00",
+  "decision": "D144",
+  "plan_version": "4.80",
+  "plan_sha256": "b2a65ffd2d102213b8431bbe7cab79d562af925a1ff46cb511c6e489d6821919",
+  "owner": "01a0f8b4-ad43-7ec2-b3fc-a6fc11a64087",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "ultra",
+  "runtime_attestation": null,
+  "interpretation": "HISTORICAL_REUSE_ORIGINAL_SELECTED_SOFT_ROW",
+  "input_pins": [
+    {
+      "path": "src/m1_aligned_relation_v2.py",
+      "sha256": "67a150f487ff5e55724cb6ce81216ff51b23e2cf7c18c99d03968750af96edc0",
+      "bytes": 36380
+    },
+    {
+      "path": "src/m1_aligned_relation_data_v1.py",
+      "sha256": "baa03e13d17d39f1c7bb53b2ec819a4e2120b99bbb0f22c8da58045e761641b4",
+      "bytes": 27430
+    },
+    {
+      "path": "src/run_m1_aligned_relation_real_v2.py",
+      "sha256": "c79e15a563e8ebbec8f598becd8889b0e18ed694258d2c6cb3a77eb1d5e1c0d5",
+      "bytes": 27142
+    },
+    {
+      "path": "src/run_m1_aligned_relation_resource_v1.py",
+      "sha256": "9a282419e64554955fb26671b76e1c3617be1c405dce7adad3c5bbce5d6a4991",
+      "bytes": 13979
+    },
+    {
+      "path": "protocols/M1_ALIGNED_RELATION_REAL_CAPS_v002.json",
+      "sha256": "b76d7ea7be24b3d207f21fc9833457b5e1c6a2e3498f13e15ad0210154dadafa",
+      "bytes": 7139
+    },
+    {
+      "path": "manifests/m1_aligned_relation_data_contract_v001.json",
+      "sha256": "091de1fe9581902d858ea35d6dbc8d5eef4ac61c839c8c3231ffe40812312d33",
+      "bytes": 19649
+    },
+    {
+      "path": "src/m1_soft_reference_data.py",
+      "sha256": "d3ea8a6eee437d7b66270ce054394f525627567e9e50058a974831d5e7f6a946",
+      "bytes": 4812
+    },
+    {
+      "path": "src/m1_soft_reference_learner.py",
+      "sha256": "ff60c969b81085ace314f91aa60217f73e517377ce4d9372495ed2c76c05a549",
+      "bytes": 34595
+    },
+    {
+      "path": "src/run_m1_soft_reference_real.py",
+      "sha256": "c9d9554cb72f5cd90c586b4dbcae8d213e4306ad1743e50b80e72c1010fe8485",
+      "bytes": 17246
+    },
+    {
+      "path": "experiments/M1_SOFT_REFERENCE_REAL_V1/card_v001.json",
+      "sha256": "ecb148f4c98f9dbdf1cea371c61ce77e6cfd8514a24d57b6008a00e374decc90",
+      "bytes": 27813
+    },
+    {
+      "path": "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/selection_journal.json",
+      "sha256": "c07377e1229dfea553d6048b04fce8a15c743a5337a7cd85c83fb612d094c4e6",
+      "bytes": 728210
+    },
+    {
+      "path": "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/patient_losses.json",
+      "sha256": "f9c7508f2b40d4c3daea396fdea81a4b1d2f9962c4a5575d3468c1531777404c",
+      "bytes": 19817
+    },
+    {
+      "path": "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_REAL_AUDIT_v001.json",
+      "sha256": "38521263a3b6d7b25aea1d9f032fcecd48070e4ee3dd54ea585c699e2f10fa43",
+      "bytes": 88316
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_ENTRY_LINEAGE_REVIEW_v001.json",
+      "sha256": "27f0f16dccbff2ee8fcd546942c0af58d5bc0b94df798d91fbcb543fb0ef5353",
+      "bytes": 24804
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/COMPARATOR_SEMANTIC_SPEC_v001.md",
+      "sha256": "8fcaf20d04857df19bbec6b448ea5fa8cc89912059c6dbbfdaa3421b0576c25c",
+      "bytes": 18243
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/COMPARATOR_SEMANTIC_PROTOCOL_REVIEW_v001.json",
+      "sha256": "99497329f231bf1187af6bdcb823ada90de4c7a396ba6cd396f6aa9d48aa6a23",
+      "bytes": 17277
+    }
+  ],
+  "allowed_source_scalar_subject_paths": [
+    "src/m1_aligned_relation_v2.py",
+    "src/m1_aligned_relation_data_v1.py",
+    "src/run_m1_aligned_relation_real_v2.py",
+    "src/run_m1_aligned_relation_resource_v1.py",
+    "protocols/M1_ALIGNED_RELATION_REAL_CAPS_v002.json",
+    "manifests/m1_aligned_relation_data_contract_v001.json",
+    "src/m1_soft_reference_data.py",
+    "src/m1_soft_reference_learner.py",
+    "src/run_m1_soft_reference_real.py",
+    "experiments/M1_SOFT_REFERENCE_REAL_V1/card_v001.json",
+    "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/selection_journal.json",
+    "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/patient_losses.json",
+    "workstreams/method_innovation/reconstruction_20261001/SOFT_REFERENCE_REAL_AUDIT_v001.json",
+    "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_ENTRY_LINEAGE_REVIEW_v001.json",
+    "workstreams/method_innovation/post_guarded_entry_20261002/COMPARATOR_SEMANTIC_SPEC_v001.md",
+    "workstreams/method_innovation/post_guarded_entry_20261002/COMPARATOR_SEMANTIC_PROTOCOL_REVIEW_v001.json",
+    "workstreams/method_innovation/post_guarded_entry_20261002/HISTORICAL_ROW_PROTOCOL_IMPLEMENTATION_RELEASE_v001.json",
+    "manifests/m1_historical_row_treatment_v001.json",
+    "src/m1_historical_row_comparator_v1.py",
+    "tests/test_m1_historical_row_protocol_v1.py",
+    "workstreams/method_innovation/post_guarded_entry_20261002/HISTORICAL_ROW_PROTOCOL_ADAPTER_v001.json",
+    "src/run_m1_aligned_relation_historical_v1.py",
+    "tests/test_m1_aligned_historical_entry_v1.py",
+    "workstreams/method_innovation/post_guarded_entry_20261002/HISTORICAL_ROW_PROTOCOL_ROOT_CALLBACKS_v001.json"
+  ],
+  "subject_path_limit": 24,
+  "initial_root_subject_read_bytes": 1228608,
+  "mandatory_recovery_excluded": [
+    "AGENTS.md",
+    "USER_RESEARCH_PROMPT.md",
+    "PLAN.md",
+    "STATE.md",
+    "HANDOFF_N3.md",
+    "DECISIONS.md"
+  ],
+  "ownership": {
+    "adapter_author": [
+      "manifests/m1_historical_row_treatment_v001.json",
+      "src/m1_historical_row_comparator_v1.py",
+      "tests/test_m1_historical_row_protocol_v1.py",
+      "workstreams/method_innovation/post_guarded_entry_20261002/HISTORICAL_ROW_PROTOCOL_ADAPTER_v001.json"
+    ],
+    "root": [
+      "src/run_m1_aligned_relation_historical_v1.py",
+      "tests/test_m1_aligned_historical_entry_v1.py",
+      "workstreams/method_innovation/post_guarded_entry_20261002/HISTORICAL_ROW_PROTOCOL_ROOT_CALLBACKS_v001.json"
+    ],
+    "independent_static_reviewer": [
+      "workstreams/method_innovation/post_guarded_entry_20261002/HISTORICAL_ROW_PROTOCOL_SOURCE_REVIEW_v001.md",
+      "workstreams/method_innovation/post_guarded_entry_20261002/HISTORICAL_ROW_PROTOCOL_SOURCE_REVIEW_v001.json"
+    ]
+  },
+  "budget": {
+    "protocol_callbacks_total": 6,
+    "adapter_callbacks": 2,
+    "root_callbacks": 4,
+    "independent_static_reviews": 1,
+    "max_static_grouped_predicates": 24,
+    "reviewer_executable_callbacks": 0,
+    "protocol_local_serialization_join_repairs": 1,
+    "read_bytes": 6291456,
+    "output_bytes": 4194304,
+    "mock_fixture_bytes": 4194304,
+    "local_processing_wall_seconds_per_invocation": 600,
+    "CPU_seconds_per_invocation": 120,
+    "OS_peak_memory_bytes_per_invocation": 536870912,
+    "processes_per_invocation": 1,
+    "native_threads_per_invocation": 1
+  },
+  "forbidden": [
+    "old_source_or_card_edits",
+    "learner_or_objective_or_solver_change",
+    "model_fit",
+    "model_forward",
+    "solve",
+    "decomposition",
+    "new_oracle",
+    "old_test_or_validator",
+    "RESOURCE",
+    "original_RNA_NPZ_geometry_payload_open_hash_decode",
+    "scientific_card_or_run",
+    "outcome_driven_target_support_menu_gate_floor_change",
+    "closed_budget_transfer",
+    "solver_repair3",
+    "web_install_server_download_automation"
+  ],
+  "immutable_learner_sha256": "67a150f487ff5e55724cb6ce81216ff51b23e2cf7c18c99d03968750af96edc0",
+  "immutable_historical_floor": 0.23006225293258906,
+  "semantic_obligations": "Bind original producer software/source, selected four-slot policy/inner tuner/F6 and selected F7, original target/native order/support/once-clipped representation/raw absence, exact8 selected payload declarations and original scalar/report provenance. Evaluator-only historical field/truth never enters fresh baseline, fit, predict or global choices. Existing saved audit scope reusable only for actual same-version coverage. Actual payload/order/score bridge NOT_ESTABLISHED here; future registered science prefit must verify it and stop uncertainty on failure.",
+  "runner_interface": "Author expose metadata validator and evaluator-only load/evaluate function/class composing frozen reader, with explicit ledger and exact manifest binding. Agree callable signature with root before integration. Strong historical opponent separate from fixed nuisance diagnostics. Do not fabricate historical raw fields or silently clip a cached producer-clipped field again.",
+  "future_actual_assessment_released": false,
+  "scientific_goal_met": false,
+  "root_readonly_locator_incident": "Initial guessed resource module name absent after3source reads90952B; no release/implementation/callback at incident. Actual filename run_m1_aligned_relation_resource_v1.py located via7ab49c; all reads charged."
+}

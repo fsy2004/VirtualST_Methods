@@ -1,0 +1,114 @@
+{
+  "schema": "virtualst.historical_protocol.source_adoption.v1",
+  "recorded_utc": "2026-10-02T08:38:39.926413+00:00",
+  "status": "ACCEPTED_SOURCE_ONLY_D144_PHASE_CLOSED",
+  "accepted": true,
+  "scientific_goal_met": false,
+  "decision": "D144",
+  "root": "01a0f8b4-ad43-7ec2-b3fc-a6fc11a64087",
+  "exact_pins": [
+    {
+      "path": "manifests/m1_historical_row_treatment_v001.json",
+      "sha256": "5959ee4b9437f6c45c3e4ae8e804471e5addbdc9de142350c10d7423faee4249",
+      "bytes": 69888
+    },
+    {
+      "path": "src/m1_historical_row_comparator_v1.py",
+      "sha256": "e354bf463caaffd8962597b9477dc3cb3fdd70cb1e3d2fcb2c3d8cb109152406",
+      "bytes": 21204
+    },
+    {
+      "path": "src/run_m1_aligned_relation_historical_v1.py",
+      "sha256": "8bb76f004fdb4babd7f5d3ccfb32654711195771641eb115149bdbcb4c52fa37",
+      "bytes": 23634
+    },
+    {
+      "path": "tests/test_m1_historical_row_protocol_v1.py",
+      "sha256": "b06900bad2c386e95e1a579605827c8fc60cff8e04c25c6986c86f5f731986d9",
+      "bytes": 7275
+    },
+    {
+      "path": "tests/test_m1_aligned_historical_entry_v1.py",
+      "sha256": "0ee94b070318cd15721f4dce46e9ea86b2fdbbd20a37babd187d11d06599b6b9",
+      "bytes": 8966
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/HISTORICAL_ROW_PROTOCOL_ADAPTER_v001.json",
+      "sha256": "74eabb3a4ec374e6152c52bdc95d7ef34e1801a0b93bed85d76f4bcd5011bf77",
+      "bytes": 19098
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/HISTORICAL_ROW_PROTOCOL_ROOT_CALLBACKS_v001.json",
+      "sha256": "39d30a043a0a5eb95cb088ced82362b6bf0bca5a69e577a276373701e9cb424e",
+      "bytes": 3971
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/HISTORICAL_ROW_PROTOCOL_SOURCE_REVIEW_v001.md",
+      "sha256": "a31094f83aaaa043f043faa7750f35ac9bbcaaf8bcd4c966b7664fb631a313a6",
+      "bytes": 13048
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/HISTORICAL_ROW_PROTOCOL_SOURCE_REVIEW_v001.json",
+      "sha256": "0790bf804132e346d9f8d01c6db7f4d098e1285456c5d8e617540e15e9f023f4",
+      "bytes": 33941
+    }
+  ],
+  "actual_evidence": {
+    "adapter_callbacks": 2,
+    "root_callbacks": 4,
+    "all_pass": true,
+    "protocol_repairs": 0,
+    "static_reviews": 1,
+    "manual_predicates": 24,
+    "PASS": 18,
+    "PASS_WITH_LIMIT": 6,
+    "implementation_blockers": [],
+    "models_fitted": 0,
+    "forwards": 0,
+    "solves": 0,
+    "decompositions": 0,
+    "original_payload_opens_hashes_decodes": 0
+  },
+  "acceptance_reads": {
+    "MD": "8ec2d0 ENTIRE same-buffer hash/read 13048B",
+    "JSON": "43746a ENTIRE same-buffer hash/read33941B"
+  },
+  "publication_deviation": "Reviewer publication wrapper166859 exited1 on administrative OrderedDictionary aggregate assertion AFTER one read/hash each of final files. It did not emit its proposed pin receipt. Root full reads supplied actual pins. Frozen review JSON output_SHA_receipt label is not a successful wrapper receipt. No source/scientific failure or rerun.",
+  "documentary_delta": {
+    "tested_runner_sha256": "bdc23c241f6ef80cb3dfc8553e23149e0820d8fc815ea76cf7010b5bb57cafe0",
+    "tested_bytes": 23569,
+    "final_runner_sha256": "8bb76f004fdb4babd7f5d3ccfb32654711195771641eb115149bdbcb4c52fa37",
+    "final_bytes": 23634,
+    "change": "One coverage literal raw-absence to non-exposure/actualkeysUNKNOWN; all other AST identical; no behavioral edit/additionalcallback; rootcee41c/b563ed evidence reused"
+  },
+  "recovery_label_deviation": "Author receipt named HANDOFF.md; actual canonical HANDOFF_N3.md e8c1d9fb/8368B verified by root4dbf81. Frozen receipt unchanged.",
+  "source_read_accounting": {
+    "subject_paths": 24,
+    "root_conservative_bytes": 2226786,
+    "author_bytes": 1897541,
+    "reviewer_subject_bytes": 2027744,
+    "reviewer_own_verification_bytes": 46989,
+    "root_final_acceptance_bytes": 46989,
+    "total_conservative_bytes": 6246049,
+    "cap_bytes": 6291456,
+    "unused_bytes_closed": 45407,
+    "caveat": "Root count includes524288B import-loader reserve and conservative first-manifest maximum. Complete editing-tool IO/shared outputs/orchestration wall CPU memory not attested. Mandatory recovery and subsequent Git/source-freeze administrative safety reads are separate; no grand aggregate compliance claimed."
+  },
+  "closed_allowances": "6callbacks/1review consumed; 0repair used but remainder CLOSED. No extra source review/mock/numerical oracle/RESOURCE/old tests.",
+  "frozen_old_science": "Original aligned ONE EXIT1 BEFORE_ENGINE/0fits/0fields/103unused CLOSED_NO_RETRY; all old solver/source/card/negative evidence untouched",
+  "future_assessment_released": false,
+  "future_entry_ready": false,
+  "future_dependencies": [
+    "fresh prospective decision and wholeplan",
+    "producer/native-order adjudication recorded before payload",
+    "fresh finite fit/input/counter/cost/software caps",
+    "exact source privatefreeze",
+    "new outer historical card plus new subordinate native API card",
+    "independent metadata-only review",
+    "exact private cards",
+    "ONE external root release/exclusiveoutput",
+    "actual all8 SHA/bounds/nativeorder/full6triples+mean before Engine"
+  ],
+  "scientific_limits": "One adaptive HER2ST source, unconfirmed independentpatient mapping, unverifiable pretraining, ncal0/no untouchedconfirmation/real physicalcost/fullN3. User finalmainline/material scope reserved.",
+  "pending_writes": 0
+}

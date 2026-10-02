@@ -1,0 +1,467 @@
+{
+  "schema": "virtualst.historical_assessment.counter_derivation.v1",
+  "kind": "HISTORICAL_ASSESSMENT_COUNTER_DERIVATION_V1",
+  "decision": "D145",
+  "plan_version": "4.81",
+  "status": "FROZEN_METADATA_ONLY_COUNTER_DERIVATION_FUTURE_ROOT_RELEASE_REQUIRED",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "author": "/root/historical_caps_author",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning": "ultra",
+  "independent_runtime_attestation": "UNAVAILABLE",
+  "scientific_assessment_released": false,
+  "scientific_goal_met": false,
+  "scope": "Independent prospective cost/counter derivation only. No D144 source re-review or actual payload/numerical execution; old caps/card/103 allowance remain consumed and closed.",
+  "source_pins": [
+    {
+      "path": "src/run_m1_aligned_relation_historical_v1.py",
+      "sha256": "8bb76f004fdb4babd7f5d3ccfb32654711195771641eb115149bdbcb4c52fa37",
+      "bytes": 23634
+    },
+    {
+      "path": "src/m1_historical_row_comparator_v1.py",
+      "sha256": "e354bf463caaffd8962597b9477dc3cb3fdd70cb1e3d2fcb2c3d8cb109152406",
+      "bytes": 21204
+    },
+    {
+      "path": "protocols/M1_ALIGNED_RELATION_REAL_CAPS_v002.json",
+      "sha256": "b76d7ea7be24b3d207f21fc9833457b5e1c6a2e3498f13e15ad0210154dadafa",
+      "bytes": 7139
+    },
+    {
+      "path": "src/m1_aligned_relation_data_v1.py",
+      "sha256": "baa03e13d17d39f1c7bb53b2ec819a4e2120b99bbb0f22c8da58045e761641b4",
+      "bytes": 27430
+    },
+    {
+      "path": "src/run_m1_aligned_relation_real_v2.py",
+      "sha256": "c79e15a563e8ebbec8f598becd8889b0e18ed694258d2c6cb3a77eb1d5e1c0d5",
+      "bytes": 27142
+    },
+    {
+      "path": "manifests/m1_aligned_relation_data_contract_v001.json",
+      "sha256": "091de1fe9581902d858ea35d6dbc8d5eef4ac61c839c8c3231ffe40812312d33",
+      "bytes": 19649
+    },
+    {
+      "path": "manifests/m1_historical_row_treatment_v001.json",
+      "sha256": "5959ee4b9437f6c45c3e4ae8e804471e5addbdc9de142350c10d7423faee4249",
+      "bytes": 69888
+    },
+    {
+      "path": "src/m1_aligned_relation_v2.py",
+      "sha256": "67a150f487ff5e55724cb6ce81216ff51b23e2cf7c18c99d03968750af96edc0",
+      "bytes": 36380
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/HISTORICAL_ROW_PROTOCOL_SOURCE_REVIEW_v001.json",
+      "sha256": "0790bf804132e346d9f8d01c6db7f4d098e1285456c5d8e617540e15e9f023f4",
+      "bytes": 33941
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/HISTORICAL_ROW_PROTOCOL_SOURCE_ADOPTION_v001.json",
+      "sha256": "a22b13aa3d01bc9794104ccef9f57c4d62a7980e45df2732f7c9b0edd6c642ea",
+      "bytes": 5616
+    }
+  ],
+  "numerical_call_caps": {
+    "callbacks_started": 103,
+    "baseline_fit_callbacks": 15,
+    "projection_draws": 395264,
+    "image_transform_calls": 704,
+    "image_transform_rows": 257152,
+    "image_transform_elements": 397042688,
+    "dense_matmul_calls": 18048,
+    "dense_matmul_multiply_adds": 627309416448,
+    "tanh_elements": 2057216,
+    "dense_matvec_calls": 3200,
+    "dense_matvec_multiply_adds": 1033530880,
+    "cholesky_calls": 448,
+    "cholesky_dimension_cubes": 236328206336,
+    "spd_solve_calls": 320,
+    "triangular_solve_calls": 768,
+    "triangular_solve_dimension_squares": 311574528,
+    "baseline_context_dot_multiply_adds": 543488,
+    "accepted_baseline_fits": 15,
+    "correction_fit_callbacks": 88,
+    "arm_callback_ALIGNED28": 22,
+    "candidate_basis_contractions": 3670016,
+    "candidate_cycle_contractions": 896,
+    "candidate_cycle_nominal_multiplications": 2877292544,
+    "patient_correction_moment_calls": 1792,
+    "arm_statistics_constructions": 60,
+    "accepted_correction_fits": 88,
+    "prediction_calls": 256,
+    "field_clip_elements": 45312,
+    "prediction_rows": 45312,
+    "accepted_predictions": 256,
+    "arm_callback_NATIVE28": 22,
+    "arm_callback_EDGE_GAUSSIAN_FINITE": 22,
+    "landmark_distance_elements": 89219903744,
+    "point_landmark_candidates": 211840,
+    "kernel_distance_elements": 117538709504,
+    "kernel_exp_elements": 240123904,
+    "landmark_cholesky_calls": 128,
+    "triangular_solve_dimension_cubes": 268435456,
+    "edge_factored_gram_calls": 896,
+    "arm_callback_NEIGHBOR_GLOBAL_NATIVE_FINITE": 22,
+    "neighbor_tree_builds": 512,
+    "neighbor_tree_queries": 223168,
+    "neighbor_radius_queries": 223168,
+    "neighbor_exact_distance_elements": 1865216,
+    "neighbor_mean_elements": 728632320,
+    "failed_baseline_fits": 1,
+    "failed_correction_fits": 1,
+    "preparations": 15,
+    "correction_attempts": 88,
+    "prediction_attempts": 96,
+    "outer_selections": 32,
+    "arm_statistics_reuses": 28,
+    "data_reader_open_attempts": 26,
+    "data_reader_files": 26,
+    "data_reader_bytes": 20765331,
+    "data_reader_failures": 1,
+    "data_source_lock_files": 4,
+    "data_source_lock_bytes": 83115,
+    "data_json_parses": 10,
+    "data_json_keys_parsed": 1000000,
+    "data_npz_containers": 8,
+    "data_npz_keys_discovered": 256,
+    "data_npz_arrays_read": 32,
+    "data_npz_array_bytes": 22428384,
+    "data_npz_array_rows": 13948,
+    "data_npz_array_columns": 6184,
+    "data_image_patients_loaded": 8,
+    "data_image_native_rows": 3487,
+    "data_image_cache_hits": 512,
+    "data_truth_requests": 170,
+    "data_truth_cache_hits": 162,
+    "data_truth_patients_decoded": 8,
+    "data_truth_native_rows": 3487,
+    "data_csv_decoded_bytes": 268435456,
+    "data_csv_header_columns": 122221,
+    "data_csv_rows": 3487,
+    "data_csv_cells_parsed": 53109354,
+    "data_csv_denominator_cells_summed": 53109354,
+    "data_row_outer_fields_loaded": 0,
+    "data_row_cache_hits": 0,
+    "historical_metadata_validations": 1,
+    "historical_payload_opens": 8,
+    "historical_payload_bytes": 135552,
+    "historical_payload_hash_checks": 8,
+    "historical_npz_decodes": 8,
+    "historical_npz_keys_seen": 256,
+    "historical_arrays_decoded": 8,
+    "historical_array_values_decoded": 3487,
+    "historical_fields_loaded": 8,
+    "historical_native_order_checks": 8,
+    "historical_truth_requests": 8,
+    "historical_report_requests": 8,
+    "historical_patients_evaluated": 8,
+    "historical_score_checks": 19,
+    "historical_cache_hits": 0
+  },
+  "counter_count": 95,
+  "existing_counter_names": 80,
+  "new_historical_counter_names": 15,
+  "changed_native_caps": [
+    {
+      "counter": "data_reader_open_attempts",
+      "old": 42,
+      "new": 26,
+      "why": "One new native card + eight encoder + eight geometry + eight RNA + one measurement. No fixed-ROW reader call."
+    },
+    {
+      "counter": "data_reader_files",
+      "old": 42,
+      "new": 26,
+      "why": "Same26 legal successful native-reader opens; first source failure terminates and has no retry."
+    },
+    {
+      "counter": "data_json_parses",
+      "old": 18,
+      "new": 10,
+      "why": "New native card + eight geometry JSON + one measurement JSON; eight fixed-ROW JSON remain opaque preflight inputs only."
+    },
+    {
+      "counter": "data_npz_containers",
+      "old": 16,
+      "new": 8,
+      "why": "Eight exact four-key encoder archives; historical eight use an independent flat ledger, fixed-ROW eight are not decoded."
+    },
+    {
+      "counter": "data_npz_arrays_read",
+      "old": 40,
+      "new": 32,
+      "why": "Eight encoder archives times embeddings,spot_ids,grid_xy,pixel_xy; no native-reader ROW field."
+    },
+    {
+      "counter": "data_npz_array_bytes",
+      "old": 22456280,
+      "new": 22428384,
+      "why": "Old declared envelope minus3487*8 ROW float64 bytes; retains the old bounded native-ID/float64 envelope, not new dtype/payload verification."
+    },
+    {
+      "counter": "data_npz_array_rows",
+      "old": 17435,
+      "new": 13948,
+      "why": "Four encoder arrays per each3487 native sites, removing the3487 ROW-field rows."
+    },
+    {
+      "counter": "data_npz_array_columns",
+      "old": 6192,
+      "new": 6184,
+      "why": "Eight encoders*(768 embedding +1 IDs +2 grid +2 pixel columns), removing eight ROW-field columns."
+    },
+    {
+      "counter": "data_row_outer_fields_loaded",
+      "old": 8,
+      "new": 0,
+      "why": "New historical runner calls comparator and never provider.row_field."
+    },
+    {
+      "counter": "data_row_cache_hits",
+      "old": 8,
+      "new": 0,
+      "why": "No provider.row_field call, including cached fixed-policy ROW."
+    }
+  ],
+  "unmodified_caps_policy": "All unlisted old80 numerical/native caps retain exact v002 values. New subset-reader caps are tightened prospectively; no fit/solver/menu/gate change. Native reader bytes remain conservative20765331, provided root enforces new subordinate card bytes<=131072; this is a stopping envelope, not a full-run byte measurement.",
+  "counter_derivations": {
+    "schedule": {
+      "fit_attempts": "Seven unique innerF6 roles (A1/B1 share one) +eight unique outerF7 =15 preparations/shared baseline fits. Per arm7inner*2lambda+8selectedouter=22 corrections;4arms*22=88;15+88=103 maximum, candidate-first15+22=37.",
+      "hard_counter_names": [
+        "callbacks_started",
+        "baseline_fit_callbacks",
+        "accepted_baseline_fits",
+        "correction_fit_callbacks",
+        "accepted_correction_fits",
+        "arm_callback_ALIGNED28",
+        "arm_callback_NATIVE28",
+        "arm_callback_EDGE_GAUSSIAN_FINITE",
+        "arm_callback_NEIGHBOR_GLOBAL_NATIVE_FINITE",
+        "preparations",
+        "correction_attempts"
+      ],
+      "statistics": "Per arm15 unique F statistic constructions and7 second-lambda inner reuses; fourarms gives60 constructions/28 reuses.",
+      "statistics_counter_names": [
+        "arm_statistics_constructions",
+        "arm_statistics_reuses"
+      ],
+      "predictions": "Eightheld*(two tuner predictions+one held prediction)*fourarms=96 Engine prediction attempts;32 outer selections. Existing learner prediction_calls/accepted_predictions256 and rows45312 remain original conservative full-dimensional envelopes.",
+      "prediction_counter_names": [
+        "prediction_attempts",
+        "outer_selections"
+      ],
+      "failure_counter_names": [
+        "failed_baseline_fits",
+        "failed_correction_fits"
+      ],
+      "failures": "First failed baseline or correction closes the invocation, so at mostone of either failure kind; remaining slots closed, no numerical repair/retry."
+    },
+    "unchanged_model_envelope": {
+      "counter_names": [
+        "projection_draws",
+        "image_transform_calls",
+        "image_transform_rows",
+        "image_transform_elements",
+        "dense_matmul_calls",
+        "dense_matmul_multiply_adds",
+        "tanh_elements",
+        "dense_matvec_calls",
+        "dense_matvec_multiply_adds",
+        "cholesky_calls",
+        "cholesky_dimension_cubes",
+        "spd_solve_calls",
+        "triangular_solve_calls",
+        "triangular_solve_dimension_squares",
+        "baseline_context_dot_multiply_adds",
+        "candidate_basis_contractions",
+        "candidate_cycle_contractions",
+        "candidate_cycle_nominal_multiplications",
+        "patient_correction_moment_calls",
+        "prediction_calls",
+        "field_clip_elements",
+        "prediction_rows",
+        "accepted_predictions",
+        "landmark_distance_elements",
+        "point_landmark_candidates",
+        "kernel_distance_elements",
+        "kernel_exp_elements",
+        "landmark_cholesky_calls",
+        "triangular_solve_dimension_cubes",
+        "edge_factored_gram_calls",
+        "neighbor_tree_builds",
+        "neighbor_tree_queries",
+        "neighbor_radius_queries",
+        "neighbor_exact_distance_elements",
+        "neighbor_mean_elements"
+      ],
+      "derivation": "Exact v002 bounds retained for immutable learner2/Engine and identical maximum model schedule. v002 declares64 times source-observable fullN F7 fixture counters, with tighter hard fit/statistic/prediction journal caps overriding. This derivation does not rerun a fixture, oracle, test or fit, and does not certify exhaustive BLAS/LAPACK work. Historical evaluator arithmetic is separate."
+    },
+    "native": {
+      "io_counter_names": [
+        "data_reader_open_attempts",
+        "data_reader_files",
+        "data_reader_bytes",
+        "data_reader_failures",
+        "data_source_lock_files",
+        "data_source_lock_bytes",
+        "data_json_parses",
+        "data_json_keys_parsed",
+        "data_npz_containers",
+        "data_npz_keys_discovered",
+        "data_npz_arrays_read",
+        "data_npz_array_bytes",
+        "data_npz_array_rows",
+        "data_npz_array_columns"
+      ],
+      "io": "One native subordinate card +25 native payload readers. Payload subset is8encoder+8geometry+8RNA+measurement; fixedROW16 remain source-pinned opaque preflight inputs but no reader decode. Newcard<=128KiB enforced by root;20765331 oldreaderbytes conservatively contains native subset+card. Reader source-lock IO remains own reader +three baseline-lineage sources=4files/83115B. JSONkeys1M and native NPZkeys256 remain unchanged stopping envelopes; legal encoder archive schema is exactly4keys*8=32.",
+      "image_counter_names": [
+        "data_image_patients_loaded",
+        "data_image_native_rows",
+        "data_image_cache_hits"
+      ],
+      "image": "Eight images/3487native rows decode once. Successful whole maximum image cache hits476=24historical evaluation hits+196unique-F image/truth preparation hits+192prediction image/report hits+64tuner/held truth hits; old512 remains conservative. No fixedROW call.",
+      "truth_counter_names": [
+        "data_truth_requests",
+        "data_truth_cache_hits",
+        "data_truth_patients_decoded",
+        "data_truth_native_rows"
+      ],
+      "truth": "Historical8 initial evaluation requests +unique-F42inner+56outer=98 +32tuner+32held=170. Eight decodes and162cached truth returns. Historical eight replaces old initial eight, adds no requests. report/_score use already returned truth; neither requests truth. Candidate-first alone permits122truthrequests/114cache, but full170/162 is the new finite maximum.",
+      "csv_counter_names": [
+        "data_csv_decoded_bytes",
+        "data_csv_header_columns",
+        "data_csv_rows",
+        "data_csv_cells_parsed",
+        "data_csv_denominator_cells_summed"
+      ],
+      "csv": "Eight whole source catalogs parse once; unchanged decoded-byte256MiB/header122221/native-row3487/cell53109354 stopping envelopes. Source-order entire catalog denominator precedes marker extraction and two-stage5000 arithmetic. Invalid count rows are not deleted from native field.",
+      "row_counter_names": [
+        "data_row_outer_fields_loaded",
+        "data_row_cache_hits"
+      ],
+      "row": "Both0 because new comparator replaces all fixedROW evaluation calls. These input files remain opaque preflight pins, not fitting/evaluation payloads."
+    },
+    "historical": {
+      "historical_metadata_validations": "One comparator constructor validate_manifest with its flat ledger. Preflight validate_manifest has no ledger and is separate metadata IO.",
+      "historical_payload_opens": "One default loader read_bytes for each of eight originally selected fields; certify_all is called once.",
+      "historical_payload_bytes": "Manifest declared bytes11877+11988+7870+12493+22994+26162+18644+23524=135552. Future actual byte/SHA verification required, no present payload read.",
+      "historical_payload_hash_checks": "Eight default loader SHA checks, independent from49 opaque preflight hashes.",
+      "historical_npz_decodes": "Eight np.load(BytesIO(raw),allow_pickle=False) containers; only field is materialized.",
+      "historical_npz_keys_seen": "Prospective256 total-key stopping envelope (32 per patient allowance on average); actual original archive key counts UNKNOWN. No further allowance if exceeded; this is not a claim of32 keys in each archive.",
+      "historical_arrays_decoded": "Exactly one selected field per archive, at most8.",
+      "historical_array_values_decoded": "Native lengths348+295+177+309+587+691+467+613=3487. Shape mismatch stops; a synchronous malformed decode may overshoot before cap check.",
+      "historical_fields_loaded": "At most8 fields after byte/key/native length/bounds checks.",
+      "historical_native_order_checks": "At most8 original producer-lineage/native length checks joined to exact image/truth native IDs; no independent payload-native-ID certificate is claimed.",
+      "historical_truth_requests": "Eight explicit evaluation_truth requests before Engine; they replace old runner's eight initial requests.",
+      "historical_report_requests": "Eight explicit report requests, including C1 and H1; report does not call truth.",
+      "historical_patients_evaluated": "One evaluation per each of eight held patients, not only primary V6.",
+      "historical_score_checks": "Six available patients*three saved prediction/observation/loss comparisons plus one mean comparison =19 literal increments. Six current-observation arithmetic bridges are additional validations but not increments of this counter.",
+      "historical_cache_hits": "Zero: one certify_all pass evaluates eight distinct patients and downstream rows use copied scalar receipts."
+    }
+  },
+  "input_and_source_mapping": {
+    "outer_input_table": "Exactly disjoint native contract41 +original historical selected8 =49. Each SHA+bytes table must agree with its SHA-only table.",
+    "native41_projection": "Contract inputs[patient].encoder,geometry,rna (24), row[patient].npz,json (16), measurement (1); source1 native_inputs projects these pointers without reading payload.",
+    "selected8_projection": "Manifest rows in fixed patient order; entry.selected_payload[path,sha256,bytes] copied exactly. All8 must also join original native input identity/selected model/policy/source lineage.",
+    "opaque_preflight": {
+      "input_files": 49,
+      "input_bytes": 20769811,
+      "native41_bytes": 20634259,
+      "historical8_bytes": 135552,
+      "JSON_metadata_parses": 6,
+      "note": "Separate from guard model/data_/historical counters;49opaque hashes include16 unused fixedROW pins. Source preflight count/bytes derive exact future outer source table; do not replace with reader source-lock4/83115."
+    },
+    "subordinate_native_card": "NEW experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/native_reader_card_v001.json, existing native API kind, NEW experiment_kind,parent_experiment_kind,fit_releaseFalse,payload_releaseTrue. Exact41 native input SHA table; source_locks equal outer source_locks excluding subordinate own pin. Maximum131072B. Never consumed old card.",
+    "source_mapping": "Outer source table locks immutable learner2,data1,Base runner2 and accepted historical comparator/runner, current mandate/PLAN/D145,caps,contract,manifest,new nativecard and necessary protocol/adoption/spec sources. Native data authorization additionally requires exact source_locks for src/m1_relative_risk_data.py,src/m1_soft_reference_data.py,src/m1_soft_reference_learner.py. Both new cards must bind current runtime before private freeze and external root release.",
+    "runtime_root_metadata_receipt": {
+      "tool": "14bd4f",
+      "python": "3.12.5",
+      "numpy": "2.4.6",
+      "scipy": "1.16.3",
+      "psutil": "7.2.2",
+      "threadpoolctl": "3.6.0",
+      "method": "Root metadata-only runtime refresh; no scientific package imported by this author."
+    },
+    "future_cost_caps": {
+      "body_wall_seconds": 2400,
+      "cpu_seconds": 1200,
+      "OS_peak_memory_bytes": 2147483648,
+      "output_bytes": 268435456,
+      "processes_max": 1,
+      "native_threads_max": 1,
+      "scientific_invocations_max": 1,
+      "scientific_retries": 0
+    },
+    "release_dependencies": "Source/caps private freeze ->NEWouter/nativecards ->ONEindependent metadata review ->exactprivatecards ->ONEexternalrootrelease/exclusiveoutput ->actualSHA/bounds/nativeorder/fullscorevector certification BEFORE Engine."
+  },
+  "branches_and_coverage": {
+    "primary_patients": [
+      "A1",
+      "B1",
+      "D1",
+      "E1",
+      "F1",
+      "G2"
+    ],
+    "C1": "Native field and evaluation truth still loaded; report unavailable from invalid_required_marker_or_library, operator present/prediction_availableTrue. No measured_target_join event in low-library unavailable branch; no score triplet check.",
+    "H1": "Native field and evaluation truth still loaded; no image operator/prediction_availableFalse, reason no_tumor_connective_anchor. One unavailable measured_target_join event; no score triplet check.",
+    "historical_score_checks": "V6 savedtriples18+mean1. Current observed-gradient bridge6 and all3487 finite/bounded elements/native order checks are required; no extra counter names are invented.",
+    "arithmetic_limit": "Historical six predictions and six observations use NumPy @ outside learner dense_matvec ledger, with at most2*2697=5394 vector multiply-add terms from available native lengths. Whole pipeline/native report geometry/CSV/BLAS work is not exhausted by model counters.",
+    "order_and_raw_limit": "Original native-ID keys/rawfield availability and original producer runtime remain UNKNOWN. Default loader exposes only once-clippedfield; source-lineage+identicalnativeinputs+full length/order+all18triples+mean is the prospective accepted bridge, not an independent payload-ID certificate.",
+    "stopping": "Missing byte/key/shape/bounds/order/report bridge, failedfit or any cap exhaustion =>computation uncertainty and all remaining slots closed. Gate failure=>estimator/menu closure. No retry, numerical repair, tolerance/floor/menu/seed/support change or renamed restart. Historical key count cap is never increased after inspection."
+  },
+  "own_execution": {
+    "mandatory_recovery_tools": [
+      "4aba7e",
+      "a11061",
+      "e9a0a8",
+      "be692b",
+      "598c64"
+    ],
+    "recovery": "Fullmandate/currentPLAN4.81/currentSTATE+D145/D034/AGENTS/HANDOFF/liveGit. Ignored own recovery receipt precedes source derivation; root retains sole core/card/Git ownership.",
+    "source_subjects": 10,
+    "source_read_bytes": 272023,
+    "source_passes_per_subject": 1,
+    "read_tools": [
+      "0e3bd4",
+      "a5d853",
+      "c0033d",
+      "56d7aa",
+      "31e15b",
+      "807a76"
+    ],
+    "display_limits": "First runner/comparator combined display and contract/manifest projection were truncated; no original-source reread. Root same-version ENTIRE runner receipt a76c93 and comparator receipt a83c23 supplied missing branch confirmation via direct messages. No claim of author seeing every source line; learner/review were targeted static projections.",
+    "source_helper_body_wall_seconds": 1.4653069,
+    "source_helper_cpu_seconds": 0.140625,
+    "source_helper_max_OS_peak_bytes": 105533440,
+    "source_helper_tool_wall_seconds": 5.2751111,
+    "charged_own_ledger_and_final_output_verification_read_reserve_bytes": 40960,
+    "conservative_derivation_read_total_with_reserve": 312983,
+    "read_cap_bytes": 524288,
+    "report_output_cap_bytes": 24576,
+    "cost_limit": "Six source helper measurements are partial. Subsequent report assembly/egress measured separately; whole LLM/orchestration wall/CPU/peak and complete tool-edit IO UNKNOWN. No full aggregate resource-compliance claim.",
+    "prohibited_action_counters": {
+      "payload_open_hash_decode": 0,
+      "original_csv_npz_geometry_parse": 0,
+      "project_or_scientific_import": 0,
+      "compile": 0,
+      "test": 0,
+      "protocol_callback": 0,
+      "fit": 0,
+      "forward": 0,
+      "solve": 0,
+      "decomposition": 0,
+      "oracle": 0,
+      "RESOURCE": 0,
+      "scientific_invocation": 0,
+      "source_core_caps_card_Git_edit": 0,
+      "web_server_install_automation": 0
+    },
+    "outputs": "Only this newly owned report plus ignored own recovery/source telemetry helpers. No frozen review/source/card/result file changed.",
+    "pending_writes_after_publication": 0,
+    "freeze": "Exact final report immutable after write and one metadata-only read/hash. Root integrates and verifies; this report releases no computation."
+  }
+}

@@ -1,11 +1,11 @@
 {
   "schema": "virtualst.hub_status.v2",
-  "updated_utc": "2026-10-02T04:20:30.493971+00:00",
+  "updated_utc": "2026-10-02T06:50:18.326055+00:00",
   "hub_task": "01a0f8b4-ad43-7ec2-b3fc-a6fc11a64087",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "phase": "D142_ACTUAL_ONE_CARD_SCIENCE_ACTIVE",
-  "plan_version": "4.78",
-  "plan_sha256": "3857034cc0bfe39c0ea034a1d7b38fa016d57a744605c800e9194a4a6c7bb6d1",
+  "phase": "D143_ALIGNED_SCIENCE_AND_ZERO_SELECTED_AUDIT_CLOSED_SEMANTIC_PREREQUISITE_ONLY",
+  "plan_version": "4.79",
+  "plan_sha256": "1794e8b62a9f046927d95a83ad4874d3b46d068cd4a4b228e13d25fa0eec279e",
   "historical_status_snapshot": {
     "git_commit": "3c6f8adec61122e569994939390a27bf9e940b34",
     "path": "coordination/HUB_STATUS.json"
@@ -17,20 +17,15 @@
     "scope": "sole repository",
     "activation": "ACTUAL_TRANSFER_COMPLETE_MESSAGE_ONLY"
   },
-  "latest_recovery": {
-    "path": "manifests/context_recovery_hub_v106.json",
-    "sha256": "ca900bb9183291f6fe410f117eaca18d441a7d7ee18e3f15f8dc30a6b1034ebb",
-    "bytes": 4669
-  },
+  "latest_recovery": "manifests/context_recovery_hub_v111.json",
   "innovation_priority": "Clear methodological increment and meaningful advantage; disruptive novelty optional; minimal discriminating utility test",
   "latest_user_amendment": "D112 new chat/parallel work and persistent method reconstruction, AI-discovery prompt engineering and CS/current primary rereading until credible effective outcome",
   "last_verified_sync": {
-    "commit": "8a39a6b372f3327c50d9786a0cb10c7f8a056c5d",
-    "tree": "2e2ec98250c6cbcd3a23fd48d743176dbdfafb66",
-    "private": true,
-    "receipt": "coordination/hub/METHOD_RECONSTRUCTION_PRIVATE_SYNC_v012.json"
+    "path": "coordination/hub/METHOD_RECONSTRUCTION_PRIVATE_SYNC_v014.json",
+    "sha256": "b9479275601b13299f1df2b7cd8c5805d63ec155dbec8fe3babb638d885610df",
+    "bytes": 1101
   },
-  "sync_status": "D141wholeplan/closedrun/text/exactprivatev011_verified; currentNEWengineeringwritesnotyetfrozen",
+  "sync_status": "POST_AUDIT_CORE_CLOSURE_PENDING_INSPECTED_V015",
   "server_needed": false,
   "c9": {
     "status": "complete_frozen_development_gate_failed",
@@ -113,7 +108,7 @@
     "implementation_scope": "complete_frozen"
   },
   "pending_agents_or_runs": [],
-  "next_action": "Wait actualone scienceEXIT, then separatelyboundedgenuineoutputs-onlyaudit/resultclosure; no retry/sourcechange.",
+  "next_action": "Private v015 closure of actual science/audit and accepted ONE semantic prerequisite; any future assessment requires separate prospective decision and new finite budget.",
   "c13": {
     "agent": "/root/c13_operational_revision",
     "model": "gpt-6-astra",
@@ -403,7 +398,7 @@
   "successor_dispatch": {
     "thread_id": "01a0f8b4-ad43-7ec2-b3fc-a6fc11a64087",
     "host_id": "local",
-    "title": "VirtualST \u521b\u65b0\u4e3b\u7ebf\uff1a\u65b9\u6cd5\u589e\u91cf\u4e0e\u6700\u5c0f\u6548\u7528\u9a8c\u8bc1",
+    "title": "VirtualST 创新主线：方法增量与最小效用验证",
     "model": "gpt-6.1-sol",
     "thinking": "ultra",
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
@@ -411,7 +406,7 @@
     "prompt": "coordination/hub/PARADIGM_INNOVATION_SUCCESSOR_PROMPT_v001.md"
   },
   "d107_prompt_source_scout": "literature/innovation_20261001/AI_DISCOVERY_SOURCE_SCOUT_v001.md",
-  "current_decision": "D142",
+  "current_decision": "D143",
   "innovation_20261001": {
     "status": "COMPLETE_BOUNDED_NO_REAL_EFFICACY",
     "report": "outputs/INNOVATION_ROUND_20261001_v001.md",
@@ -431,7 +426,7 @@
     "calibrated_claims": 0,
     "untouched_confirmation": false
   },
-  "latest_decision": "D142",
+  "latest_decision": "D143",
   "active_plan": "PLAN.md",
   "current_round": "ALIGNED_RELATION_NEW_FINITE_ESTIMATOR_ENGINEERING",
   "autonomous_20261001": {
@@ -474,7 +469,7 @@
   "d112_parallel_conversations": [
     {
       "thread_id": "01a0f52c-1654-7880-b8bd-2b45824d77e0",
-      "title": "VirtualST \u5e76\u884c\u91cd\u6784\uff1aAI \u521b\u65b0 Prompt \u4e0e\u53d1\u73b0\u5faa\u73af",
+      "title": "VirtualST 并行重构：AI 创新 Prompt 与发现循环",
       "model": "gpt-6.1-sol",
       "effort": "ultra",
       "status": "COMPLETE_STOPPED_WRITES",
@@ -488,7 +483,7 @@
     },
     {
       "thread_id": "01a0f52d-26f0-7f52-af1a-cae17eef822b",
-      "title": "VirtualST \u5e76\u884c\u91cd\u6784\uff1a\u8ba1\u7b97\u673a\u7406\u8bba\u4e0e\u65b9\u6cd5\u65b9\u6848",
+      "title": "VirtualST 并行重构：计算机理论与方法方案",
       "model": "gpt-6.1-sol",
       "effort": "ultra",
       "status": "COMPLETE_STOPPED_WRITES",
@@ -537,8 +532,7 @@
   "science_processes": [],
   "bounded_partition_adoption": "workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_ADOPTION_v002.json",
   "pending_actors": [
-    "root_source_private_sync",
-    "independent_card_metadata_when_card_exists"
+    "root_post_audit_private_sync_then_separate_prospective_decision"
   ],
   "bounded_resource_fixture": "workstreams/method_innovation/reconstruction_20261001/BND_RESOURCE_FIXTURE_v001.json",
   "bounded_partition_real": {
@@ -813,7 +807,7 @@
   },
   "working_selection": "ONE_PROVISIONAL_ALIGNED_RELATION_UTILITY_UNKNOWN",
   "scientific_jobs": [],
-  "pending_actor": "ROOT_ZERO_SELECTED_SAVED_AUDIT_FREEZE_RELEASE_AND_INDEPENDENT_LINEAGE_REVIEW",
+  "pending_actor": "ROOT_PRIVATE_CLOSURE_THEN_EXPLICIT_PROSPECTIVE_DECISION",
   "new_engineering_budget": {
     "packages": 1,
     "small_fit_mock_callbacks_max": 32,
@@ -901,8 +895,8 @@
     "review_remaining_oracles": 2
   },
   "scientific_caps_proposal": "protocols/M1_ALIGNED_RELATION_REAL_CAPS_v002.json",
-  "active_real_runner": "src/run_m1_aligned_relation_real_v2.py",
-  "note": "ActualONEscience closedEXIT1 beforefits at ROWlineage assertion;103unusedclosed/0retry. Saved-auditNULL/newzero-selecteddraft only. Allengineering32/4/2+ONE5fitRESOURCE exhausted; source/card/PLAN frozen.",
+  "active_real_runner": null,
+  "note": "Actual aligned science ONE EXIT1/0fits/103unusedclosed; ONE saved audit EXIT0/435PASS/24ZERO adopted. All prior outputs frozen. D143 text-only prerequisite, future assessment not released.",
   "d142": {
     "source_adoption": {
       "path": "workstreams/method_innovation/post_guarded_entry_20261002/FINAL_SOURCE_ADOPTION_v001.json",
@@ -928,13 +922,15 @@
     "saved_audit_budget": {
       "card": "experiments/M1_ALIGNED_RELATION_REAL_V1/zero_selected_saved_audit_card_v001.json",
       "sha256": "6a866295d1f674aec937477fd7c1a13a2231ff573d104e2b051ab3cbf2a3ecbe",
-      "status": "PROSPECTIVE_ZERO_SELECTED_NOT_RELEASED",
+      "status": "CLOSED_ACTUAL_EXIT0_435PASS_ZERO_SELECTED_SCALAR_OPAQUE",
       "selected": 0,
       "numerical_actions": 0,
-      "audit_invocations": 0,
-      "max_future_audit_invocations": 1,
+      "audit_invocations": 1,
+      "max_future_audit_invocations": 0,
       "metadata_status": "ACCEPTED_SOURCE_METADATA50CHECKS_NO_AUDIT_EXECUTION",
-      "metadata_sha256": "eb8e3572899e48c3b28e8f9ae4a27083963387ebb52f81d5d94536eff5cfe974"
+      "metadata_sha256": "eb8e3572899e48c3b28e8f9ae4a27083963387ebb52f81d5d94536eff5cfe974",
+      "rootrelease_sha256": "4775f9e6afe75255ea7e4336f94d7b4bad957f258450249a54b48ab0985bd739",
+      "unused_predicates_closed": 65
     },
     "card": {
       "path": "experiments/M1_ALIGNED_RELATION_REAL_V1/card_v001.json",
@@ -992,14 +988,100 @@
       "actual": "ONEhelperEXIT0/50PASS/12files238984B/0auditinvocation;unused10closed"
     }
   ],
-  "active": [
-    {
-      "agent": "/root/aligned_saved_audit",
-      "model": "gpt-6.1-sol",
-      "effort": "ultra",
-      "status": "FROZEN_AUDIT_SOURCE_CARD_METADATA_ACCEPTED_PENDING_PRIVATE_ROOT_RELEASE",
-      "scope": "finalfrozenPY+ignoredwork; MD/JSON onlyafterONEactualaudit"
-    }
-  ],
-  "ordinary_metadata_reconciliation_incident": "Earlier writer encountered HUB_STATUS without frozen key after saving ACTIVE_TASKS; idempotent setdefault reconciliation completed; zero numerical/scientific action."
+  "active": [],
+  "ordinary_metadata_reconciliation_incident": "Earlier writer encountered HUB_STATUS without frozen key after saving ACTIVE_TASKS; idempotent setdefault reconciliation completed; zero numerical/scientific action.",
+  "d143": {
+    "scientific_goal_met": false,
+    "actual_science": "ONE_EXIT1_BEFORE_ENGINE_0FITS_103CLOSED",
+    "audit_status": "ONE_EXIT0_435PASS_24ZERO_SCALAR_OPAQUE_ONLY",
+    "adoption": {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_ZERO_SELECTED_AUDIT_ADOPTION_v001.json",
+      "sha256": "8d073f64c3cf0cc12e32d42fa095aeaf4573c5e5e37f662cc109d8b76072a8da",
+      "bytes": 14272
+    },
+    "lineage": {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_ENTRY_LINEAGE_REVIEW_v001.json",
+      "sha256": "27f0f16dccbff2ee8fcd546942c0af58d5bc0b94df798d91fbcb543fb0ef5353",
+      "bytes": 24804
+    },
+    "next": "ONE_SOURCE_ONLY_SPEC_AND_ONE_INDEPENDENT_PROTOCOL_REVIEW",
+    "limits": {
+      "distinct_small_source_scalar_files": 12,
+      "mandatory_recovery_excluded": true,
+      "read_bytes": 2097152,
+      "output_bytes": 2097152,
+      "wall_seconds": 300,
+      "CPU_seconds": 60,
+      "memory_bytes": 268435456,
+      "scientific_or_numerical_actions": 0,
+      "codepatches": 0,
+      "new_scientific_cards": 0
+    },
+    "future_assessment_released": false,
+    "prerequisite_release": "workstreams/method_innovation/post_guarded_entry_20261002/COMPARATOR_SEMANTIC_PREREQUISITE_RELEASE_v001.json",
+    "specification": {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/COMPARATOR_SEMANTIC_SPEC_v001.md",
+      "sha256": "8fcaf20d04857df19bbec6b448ea5fa8cc89912059c6dbbfdaa3421b0576c25c",
+      "bytes": 18243,
+      "status": "FINAL_FROZEN_ROOT_ENTIRE_TEXT_READ"
+    },
+    "prerequisite_status": "COMPLETE_FROZEN_ONE_SPEC_ONE_REVIEW_SOURCE_SEMANTICS_ONLY",
+    "review": {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/COMPARATOR_SEMANTIC_PROTOCOL_REVIEW_v001.json",
+      "sha256": "99497329f231bf1187af6bdcb823ada90de4c7a396ba6cd396f6aa9d48aa6a23",
+      "bytes": 17277,
+      "accepted": true,
+      "assessments": 17,
+      "resource_compliance": "NOT_ATTESTED_AGGREGATE_ORCHESTRATION_ALL_PROCESS_CPU_MEMORY"
+    },
+    "future_obligations": [
+      {
+        "id": "F01",
+        "obligation": "Choose historical reuse or fresh comparator interpretation before any newly authorized outcomes; keep the historical selected vector and stronger floor unchanged, and keep any fresh comparator record separate.",
+        "currently_satisfied_for_execution": false
+      },
+      {
+        "id": "F02",
+        "obligation": "Bind the full per-treatment/per-held manifest: exact F, tuner, preprocessing/reference/response-scale fitting rules and saved F objects, source/software, menu/trials/selected slot/tie/refit identity, target/support/native order, representation/clipping/report and scalar provenance.",
+        "currently_satisfied_for_execution": false
+      },
+      {
+        "id": "F03",
+        "obligation": "For historical reuse, establish the original selected SOFT policy/model/field/report bridge for all8; actual selected payload/order/support certification is still UNKNOWN. Byte declarations or a copied scalar do not certify a substitute cache.",
+        "currently_satisfied_for_execution": false
+      },
+      {
+        "id": "F04",
+        "obligation": "Enforce held-truth exclusion from nuisance fitting/global choices and inner tuning; preserve selected-only F7 refit. Cached evaluation labels cannot become predictor/tuning input.",
+        "currently_satisfied_for_execution": false
+      },
+      {
+        "id": "F05",
+        "obligation": "Retain all8 complete fields, fixedV6, C1/H1 unavailability, original denominator/arithmetic and once-clipping. Preserve missing historical raw diagnostics as absent; certify historical producer representation without relabeling clipped data as original raw.",
+        "currently_satisfied_for_execution": false
+      },
+      {
+        "id": "F06",
+        "obligation": "Retain identical fresh F nuisance and two-slot tuner rights, exact NATIVE28 and both full finite Gaussian control definitions/span/norm/structural-null rules; disclose historical four-slot tuning and extra control capacity/priors/cost.",
+        "currently_satisfied_for_execution": false
+      },
+      {
+        "id": "F07",
+        "obligation": "Require the unchanged conjunction against the stronger historical score vector and each indispensable rival. A fresh comparator discrepancy must be adjudicated before advancement; incomplete/uncertified evidence closes as uncertainty.",
+        "currently_satisfied_for_execution": false
+      },
+      {
+        "id": "F08",
+        "obligation": "Obtain a separately explicit prospective finite decision, exact versioned package/private/card/review/root sequence, exclusive output, complete stop/cost accounting and no retry. Do not transfer103/37 closed derivations or any exhausted allowance.",
+        "currently_satisfied_for_execution": false
+      },
+      {
+        "id": "F09",
+        "obligation": "Bound any result to adaptive one-source development; patient independence, pretraining overlap, calibration, confirmation, physical cost/fullN3 and user final mainline/material scope remain unresolved.",
+        "currently_satisfied_for_execution": false
+      }
+    ],
+    "prerequisite_remaining_specs": 0,
+    "prerequisite_remaining_reviews": 0
+  }
 }

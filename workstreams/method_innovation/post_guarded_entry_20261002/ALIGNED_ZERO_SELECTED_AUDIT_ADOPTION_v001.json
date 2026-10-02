@@ -1,0 +1,320 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-10-02T06:11:15.635170+00:00",
+  "owner": "01a0f8b4-ad43-7ec2-b3fc-a6fc11a64087",
+  "status": "ACCEPTED_GENUINE_ZERO_SELECTED_SCALAR_OPAQUE_EVIDENCE_ONLY",
+  "scientific_goal_met": false,
+  "audit_report": {
+    "path": "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_ZERO_SELECTED_SAVED_AUDIT_v001.json",
+    "sha256": "2d056b64cda15161af342cdb77196f74cdd95853b7a5e15e63afa5f755d9f833",
+    "bytes": 42697
+  },
+  "audit_MD": {
+    "path": "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_ZERO_SELECTED_SAVED_AUDIT_v001.md",
+    "sha256": "2c87fe7a424e44f23286175d72451e7490e4dbb2e304d27b5dee9c2eaf922816",
+    "bytes": 9613
+  },
+  "audit_raw": {
+    "path": "work/research_20261002/aligned_saved_audit/zero_selected_run01/audit.json",
+    "sha256": "346e627a4e74593fdf3ddf4dca5a903c68d2d9c80bb71b9dd3c516a32c8f116d",
+    "bytes": 70033
+  },
+  "audit_script": {
+    "path": "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_ZERO_SELECTED_SAVED_AUDIT_v001.py",
+    "sha256": "8f79ca4a658a0e0bca1f39dddd49cbed915bebc3c837cda22a2d86923e7ab8bf",
+    "bytes": 24838
+  },
+  "audit_card": {
+    "path": "experiments/M1_ALIGNED_RELATION_REAL_V1/zero_selected_saved_audit_card_v001.json",
+    "sha256": "6a866295d1f674aec937477fd7c1a13a2231ff573d104e2b051ab3cbf2a3ecbe",
+    "bytes": 20801
+  },
+  "external_audit_release": {
+    "path": "experiments/M1_ALIGNED_RELATION_REAL_V1/ROOT_ZERO_SELECTED_AUDIT_RELEASE_v001.json",
+    "sha256": "4775f9e6afe75255ea7e4336f94d7b4bad957f258450249a54b48ab0985bd739",
+    "bytes": 1630
+  },
+  "independent_metadata": {
+    "path": "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_ZERO_AUDIT_METADATA_REVIEW_v001.json",
+    "sha256": "eb8e3572899e48c3b28e8f9ae4a27083963387ebb52f81d5d94536eff5cfe974",
+    "bytes": 10852
+  },
+  "private_entry": {
+    "path": "coordination/hub/METHOD_RECONSTRUCTION_PRIVATE_SYNC_v014.json",
+    "sha256": "b9479275601b13299f1df2b7cd8c5805d63ec155dbec8fe3babb638d885610df",
+    "bytes": 1101
+  },
+  "actual_checks": 435,
+  "all_passed": true,
+  "selected_fields_and_models": 0,
+  "actual_command": {
+    "schema": 1,
+    "status": "ACTUAL_ZERO_SELECTED_AUDIT_COMMAND_CLOSED",
+    "command": [
+      "python",
+      "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_ZERO_SELECTED_SAVED_AUDIT_v001.py",
+      "experiments/M1_ALIGNED_RELATION_REAL_V1/ROOT_ZERO_SELECTED_AUDIT_RELEASE_v001.json"
+    ],
+    "exit": 0,
+    "audit_invocations": 1,
+    "retry": 0,
+    "started_utc": "2026-10-02T06:02:57.8243243+00:00",
+    "finished_utc": "2026-10-02T06:02:58.2118066+00:00",
+    "command_wall_seconds": 0.382585,
+    "command_wall_method": "Native PowerShell Diagnostics.Stopwatch around sole python child with stdout/stderr capture",
+    "stdout_stderr_log": "work/research_20261002/aligned_saved_audit/zero_selected_command_v001.log",
+    "scope": "Zero-selected stdlib scalar/opaque audit only; no broader scientific or numerical allowance",
+    "audit_output_dir": "work/research_20261002/aligned_saved_audit/zero_selected_run01"
+  },
+  "actual_command_receipt_pin": {
+    "path": "work/research_20261002/aligned_saved_audit/ZERO_SELECTED_COMMAND_RECEIPT_v001.json",
+    "sha256": "3fa15d5e14b3bfb5a1482fda89ca3aba9caf313b6f2aae1dd117673d45b93727",
+    "bytes": 945
+  },
+  "actual_cost": {
+    "wall_seconds": 0.20300000000861473,
+    "CPU_seconds": 0.0625,
+    "OS_peak_memory_bytes": 41021440
+  },
+  "actual_counts": {
+    "NumPy_imports": 0,
+    "SciPy_imports": 0,
+    "project_scientific_imports": 0,
+    "NPZ_container_decodes": 0,
+    "array_reads": 0,
+    "geometry_numerical_parses": 0,
+    "RNA_parses": 0,
+    "CSV_parses": 0,
+    "field_reconstructions": 0,
+    "matrix_arithmetic": 0,
+    "GEMM_calls": 0,
+    "GEMV_calls": 0,
+    "solve_calls": 0,
+    "eigen_calls": 0,
+    "SVD_calls": 0,
+    "Cholesky_calls": 0,
+    "optimizer_calls": 0,
+    "fit_calls": 0,
+    "predict_calls": 0,
+    "nuisance_or_target_regenerations": 0,
+    "synthetic_or_smoke_tests": 0,
+    "scientific_replays": 0,
+    "audit_retries": 0,
+    "subprocesses_started": 0,
+    "reader_open_attempts": 83,
+    "reader_files": 83,
+    "reader_bytes": 21657603,
+    "reader_cache_hits": 5,
+    "json_parses": 11,
+    "json_keys": 2035,
+    "checks": 435,
+    "scalar_subtractions": 13,
+    "scalar_multiplications": 6,
+    "scalar_sum_additions": 6,
+    "scalar_divisions": 1,
+    "scalar_abs_calls": 7,
+    "opaque_source_pins": 30,
+    "opaque_input_pins": 41,
+    "opaque_output_pins": 5,
+    "opaque_RNA_source_files": 8,
+    "opaque_RNA_source_bytes": 8418397,
+    "opaque_NPZ_source_files": 16,
+    "opaque_NPZ_source_bytes": 10155029,
+    "opaque_geometry_source_files": 8,
+    "opaque_geometry_source_bytes": 2041304,
+    "metadata_byte_sum_additions": 5
+  },
+  "all24_selected_numerical_forbidden_ZERO": true,
+  "unused65_audit_predicate_headroom": "CLOSED_NO_RETRY_OR_EXTRA_CHECKS",
+  "source_locks_matched_before_core_replan": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "98e2da2bc834f30ebfa9b0a95f233845b629821660f7015bd21f0621931e9875",
+      "bytes": 11109
+    },
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "bytes": 32877
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "3857034cc0bfe39c0ea034a1d7b38fa016d57a744605c800e9194a4a6c7bb6d1",
+      "bytes": 28504
+    },
+    {
+      "path": "DECISIONS.md",
+      "sha256": "8b9aa1957cb0062ae7f3c7bf7c586b5897101276c35053af3b03e2680c43b96e",
+      "bytes": 296695
+    },
+    {
+      "path": "src/m1_aligned_relation_v2.py",
+      "sha256": "67a150f487ff5e55724cb6ce81216ff51b23e2cf7c18c99d03968750af96edc0",
+      "bytes": 36380
+    },
+    {
+      "path": "src/m1_aligned_relation_data_v1.py",
+      "sha256": "baa03e13d17d39f1c7bb53b2ec819a4e2120b99bbb0f22c8da58045e761641b4",
+      "bytes": 27430
+    },
+    {
+      "path": "src/run_m1_aligned_relation_real_v2.py",
+      "sha256": "c79e15a563e8ebbec8f598becd8889b0e18ed694258d2c6cb3a77eb1d5e1c0d5",
+      "bytes": 27142
+    },
+    {
+      "path": "protocols/M1_ALIGNED_RELATION_DEVELOPMENT_v001.md",
+      "sha256": "a77af87405047bd5cae55491b15e0f9ccb32b5dd329561926015854e7da68e89",
+      "bytes": 12365
+    },
+    {
+      "path": "protocols/M1_ALIGNED_RELATION_REAL_CAPS_v002.json",
+      "sha256": "b76d7ea7be24b3d207f21fc9833457b5e1c6a2e3498f13e15ad0210154dadafa",
+      "bytes": 7139
+    },
+    {
+      "path": "manifests/m1_aligned_relation_data_contract_v001.json",
+      "sha256": "091de1fe9581902d858ea35d6dbc8d5eef4ac61c839c8c3231ffe40812312d33",
+      "bytes": 19649
+    },
+    {
+      "path": "coordination/hub/METHOD_RECONSTRUCTION_PRIVATE_SYNC_v012.json",
+      "sha256": "01638a1b2bee54bd9492985511b113a0dca0f3308a2d7f58ed4becfdcd60d4f5",
+      "bytes": 986
+    },
+    {
+      "path": "manifests/context_recovery_hub_v107.json",
+      "sha256": "1103c69443cc46a5db38790115a2dfa90ed52288106f7a70a66af9030b4fb57c",
+      "bytes": 2695
+    },
+    {
+      "path": "archive/20261001_method_reconstruction/PLAN4.77_before_aligned_real_entry.md",
+      "sha256": "b4ae5f72f0033f7e69ae9fb8e873fe78250c36861c51dc80b8dc9560b5744ee1",
+      "bytes": 25986
+    },
+    {
+      "path": "archive/20261001_method_reconstruction/gitattributes_before_D142.txt",
+      "sha256": "82a178ab6f156225678a381cd4d2b50b66919d03a4d95fe7fbf6f5e165ce3835",
+      "bytes": 19206
+    },
+    {
+      "path": "src/m1_relative_risk_data.py",
+      "sha256": "4a8dfa915df74889d521faffbf1f29084e9e4fca29dbc95c616cc3d9eb9c4858",
+      "bytes": 16278
+    },
+    {
+      "path": "src/m1_soft_reference_data.py",
+      "sha256": "d3ea8a6eee437d7b66270ce054394f525627567e9e50058a974831d5e7f6a946",
+      "bytes": 4812
+    },
+    {
+      "path": "src/m1_soft_reference_learner.py",
+      "sha256": "ff60c969b81085ace314f91aa60217f73e517377ce4d9372495ed2c76c05a549",
+      "bytes": 34595
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/FINAL_SOURCE_ADOPTION_v001.json",
+      "sha256": "8857258374171aa490d48b7b0f32334c46a2bddfb9968af7fd7851b9e040f7c8",
+      "bytes": 21754
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/SOURCE_FREEZE_v002.json",
+      "sha256": "85b8d29041d82b58352eccce35d635c539995b9332e72830b16b8c0a2c8b82ef",
+      "bytes": 5262
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_FINAL_SOURCE_REVIEW_v001.md",
+      "sha256": "48e3f9fffd5a75a9470fac22a37e68d6ba60e99420671b4e8ec1a860e7bfe86c",
+      "bytes": 17795
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_FINAL_SOURCE_REVIEW_v001.json",
+      "sha256": "54f8e26e4ca630b7e6b3cbe11b04c77db341461dfe97ad2595e351785eaa226e",
+      "bytes": 61442
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/RESOURCE_FIXTURE_v001.json",
+      "sha256": "533f31cc9115f9ae4528d0a210d7d2a9bca353f53fd09850042823d3cde4ae4f",
+      "bytes": 9087
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/OPAQUE_INPUT_IDENTITIES_v001.json",
+      "sha256": "15594c557b21144534d20a71e5709d65ed6da08350b13d92c202969da6a20433",
+      "bytes": 19777
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/WORKING_SELECTION_IMPLEMENTATION_RELEASE_v001.json",
+      "sha256": "e0070c18e75fec13b99c0d4dee992e54ccc795d59fcb5577c0ca19736b0ff237",
+      "bytes": 7063
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/LANE_A_REVISION_v001.md",
+      "sha256": "c19bd649b724fe63ccafd3e35a27596e6ccf8cd6e9b06343b845e9455a9ad432",
+      "bytes": 18098
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/LANE_A_REVISION_v001.json",
+      "sha256": "56de9c5241ec3a8b178f655bb1245640eddf63a51eab95235650ad96b3828b7e",
+      "bytes": 39560
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/INDEPENDENT_CRITIC_EVALUATOR_v001.md",
+      "sha256": "bec04df4153719b9e817157954b029954f287d8ed4d7aa583467ac66a74624c6",
+      "bytes": 23233
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/INDEPENDENT_CRITIC_EVALUATOR_v001.json",
+      "sha256": "2b1b66c1646924f230bec53eba7a29af2cf1c0a1fc3e5690874009a6b87ed1df",
+      "bytes": 45706
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_REPAIR1_v001.json",
+      "sha256": "a8609c14ebefbd3f1a88347e9e0fb9afe5311b949fbb262ac7ea3263a43b827e",
+      "bytes": 7252
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_REPAIR2_v001.json",
+      "sha256": "2f456fe1ee9f352a25a1f9aa20e509c3db1e3324530cd7dc640f5ddd312cade8",
+      "bytes": 4329
+    }
+  ],
+  "historical_science_source_pin_resolution_after_replan": {
+    "PLAN.md": {
+      "path": "archive/20261001_method_reconstruction/PLAN4.78_before_aligned_entry_closure.md",
+      "sha256": "3857034cc0bfe39c0ea034a1d7b38fa016d57a744605c800e9194a4a6c7bb6d1",
+      "bytes": 28504
+    },
+    "DECISIONS.md": {
+      "path": "archive/20261001_method_reconstruction/DECISIONS_before_D143.md",
+      "sha256": "8b9aa1957cb0062ae7f3c7bf7c586b5897101276c35053af3b03e2680c43b96e",
+      "bytes": 296695
+    }
+  },
+  "independent_lineage_MD": {
+    "path": "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_ENTRY_LINEAGE_REVIEW_v001.md",
+    "sha256": "69d264bf5e5a35b4362181fddb3e812bbb5d771213689c08f3071eae95ef3be9",
+    "bytes": 10847
+  },
+  "independent_lineage_JSON": {
+    "path": "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_ENTRY_LINEAGE_REVIEW_v001.json",
+    "sha256": "27f0f16dccbff2ee8fcd546942c0af58d5bc0b94df798d91fbcb543fb0ef5353",
+    "bytes": 24804
+  },
+  "lineage_scope": "15source/scalar/currententry files (12additional+3currententry),6mandatoryrecovery;21distinct total; no array/payload decode.",
+  "interpretation": "FixedROW(.5,.01) cached fields were falsely assigned the historical tunedROW scalar floor; A1/B1 selectedtau2 in the historical treatment. Candidate/threefresh utility remainsUNKNOWN, no statistical mechanism failure or unique tau-only field causal claim.",
+  "engineering_science_closure": "32callbacks4oracles2repairs/ONE5fitRESOURCE exhausted;ONEscienceEXIT1/0fits/103unusedclosed;no repair3/sourcecardrescue/oldvalidator/RESOURCE/scientificretry.",
+  "review_limits": [
+    "No NPZ/array/RNA/CSV/numerical-geometry decode, field reconstruction, matrix certificate or original target/statistic audit.",
+    "Opaque RNA source hashing is charged separately; raw bytes are never decompressed or interpreted.",
+    "No candidate or fresh-control fit/prediction/selection/score exists; efficacy and mechanism remain UNKNOWN.",
+    "Saved ROW scalar mismatch is checked; its source cause is not diagnosed or repaired here.",
+    "Existing performed reader cost/events are reconciled; original RNA arithmetic is not independently regenerated.",
+    "Full numerical preparation draft stays UNUSED_SOURCE_ONLY; no old budget is reopened."
+  ],
+  "next_allowed_scope": "ONEsource-only comparator semantic prerequisite specification and ONEindependent protocol review;0codepatch/0arrays/0fit/0oracle/0RESOURCE/0scientificcard. Any later realentry requires an explicit fresh prospective decision, not old allowance transfer.",
+  "root_operational_incidents": [
+    "Readonly guessed47 actionnames; actual46 corrected beforeaudit, no source/card/audit change.",
+    "ReadonlyAPI TLS handshake failure f9580d beforeauditrelease; readonlyrecheckcd5eb5 succeeded,0audit at incident.",
+    "Private676 genericphase retained staleACTIVE while operative d142closed; correctedoutsidefrozenrouting499573."
+  ]
+}

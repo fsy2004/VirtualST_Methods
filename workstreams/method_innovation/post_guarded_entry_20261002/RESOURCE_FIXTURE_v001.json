@@ -1,0 +1,240 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-10-02T04:07:53.737421+00:00",
+  "status": "SOLE_RESOURCE_EXIT0_FIVE_FITS_ACCEPTED",
+  "source_freeze": {
+    "path": "workstreams/method_innovation/post_guarded_entry_20261002/SOURCE_FREEZE_v001.json",
+    "sha256": "a4220d5fc50e84fa93200b97880fe3b4eb6572ee9fc52b7e1225c8be3e353108",
+    "bytes": 4636
+  },
+  "release": {
+    "path": "workstreams/method_innovation/post_guarded_entry_20261002/RESOURCE_RELEASE_v001.json",
+    "sha256": "affb2f988033a6e0a68c70cd0d2ce8add21ef33d57a36f85cef3aaae89350296",
+    "bytes": 2980
+  },
+  "command": "python src/run_m1_aligned_relation_resource_v1.py workstreams/method_innovation/post_guarded_entry_20261002/RESOURCE_RELEASE_v001.json",
+  "actual_execution": {
+    "start_tool_chunk": "1af955",
+    "session": 37142,
+    "completion_tool_chunk": "08fe53",
+    "exit": 0,
+    "command_wall_seconds": null,
+    "command_wall_note": "Tool initial10.0115s was yield wait, not complete command duration; no wrapper stopwatch was recorded. Body/CPU exact summary below."
+  },
+  "actual_summary": {
+    "status": "CLOSED_RESOURCE_ACCEPTED",
+    "kind": "M1_ALIGNED_RELATION_RESOURCE_V1",
+    "release_sha256": "affb2f988033a6e0a68c70cd0d2ce8add21ef33d57a36f85cef3aaae89350296",
+    "actual_invocations": 1,
+    "retries": 0,
+    "fit_callbacks": 5,
+    "unused_fit_allowance": 0,
+    "unused_status": "CLOSED_NO_RESOURCE_REPLAY",
+    "wall_seconds": 48.65700000000652,
+    "cpu_seconds": 8.71875,
+    "OS_peak_memory_bytes": 483110912,
+    "sampled_RSS_bytes": 189050880,
+    "stopping_caps": {
+      "body_wall_seconds": 600,
+      "CPU_seconds": 300,
+      "OS_peak_memory_bytes": 2147483648,
+      "output_bytes": 16777216,
+      "processes": 1,
+      "native_threads": 1,
+      "retries": 0
+    },
+    "counters": {
+      "callbacks_started": 5,
+      "baseline_fit_callbacks": 1,
+      "projection_draws": 6176,
+      "image_transform_calls": 11,
+      "image_transform_rows": 4018,
+      "image_transform_elements": 6203792,
+      "dense_matmul_calls": 282,
+      "dense_matmul_multiply_adds": 9801709632,
+      "tanh_elements": 32144,
+      "dense_matvec_calls": 50,
+      "dense_matvec_multiply_adds": 16148920,
+      "cholesky_calls": 7,
+      "cholesky_dimension_cubes": 3692628224,
+      "spd_solve_calls": 5,
+      "triangular_solve_calls": 12,
+      "triangular_solve_dimension_squares": 4868352,
+      "baseline_context_dot_multiply_adds": 8492,
+      "accepted_baseline_fits": 1,
+      "correction_fit_callbacks": 4,
+      "arm_callback_ALIGNED28": 1,
+      "candidate_basis_contractions": 57344,
+      "candidate_cycle_contractions": 14,
+      "candidate_cycle_nominal_multiplications": 44957696,
+      "patient_correction_moment_calls": 28,
+      "arm_statistics_constructions": 4,
+      "accepted_correction_fits": 4,
+      "prediction_calls": 4,
+      "field_clip_elements": 708,
+      "prediction_rows": 708,
+      "accepted_predictions": 4,
+      "arm_callback_NATIVE28": 1,
+      "arm_callback_EDGE_GAUSSIAN_FINITE": 1,
+      "landmark_distance_elements": 1394060996,
+      "point_landmark_candidates": 3310,
+      "kernel_distance_elements": 1836542336,
+      "kernel_exp_elements": 3751936,
+      "landmark_cholesky_calls": 2,
+      "triangular_solve_dimension_cubes": 4194304,
+      "edge_factored_gram_calls": 14,
+      "arm_callback_NEIGHBOR_GLOBAL_NATIVE_FINITE": 1,
+      "neighbor_tree_builds": 8,
+      "neighbor_tree_queries": 3487,
+      "neighbor_radius_queries": 3487,
+      "neighbor_exact_distance_elements": 29144,
+      "neighbor_mean_elements": 11384880
+    },
+    "fits": [
+      {
+        "arm": "SHARED_BASELINE",
+        "status": "RETURNED_ACCEPTED"
+      },
+      {
+        "arm": "ALIGNED28",
+        "lambda": 0.01,
+        "status": "RETURNED_ACCEPTED",
+        "native_field_rows": 177
+      },
+      {
+        "arm": "NATIVE28",
+        "lambda": 0.01,
+        "status": "RETURNED_ACCEPTED",
+        "native_field_rows": 177
+      },
+      {
+        "arm": "EDGE_GAUSSIAN_FINITE",
+        "lambda": 0.01,
+        "status": "RETURNED_ACCEPTED",
+        "native_field_rows": 177
+      },
+      {
+        "arm": "NEIGHBOR_GLOBAL_NATIVE_FINITE",
+        "lambda": 0.01,
+        "status": "RETURNED_ACCEPTED",
+        "native_field_rows": 177
+      }
+    ],
+    "observed_threadpools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "version": "0.3.31.188.0"
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "version": "0.3.29.dev"
+      }
+    ],
+    "error": null,
+    "real_input_payloads": 0,
+    "scientific_utility": "NOT_TESTED_GENERIC_ENGINEERING_ONLY",
+    "coverage_limits": [
+      "Generic full-dimensional model path, not real RNA CSV parsing, image/geometry payload or source-card acquisition.",
+      "Internal BLAS/LAPACK work is represented by source-level calls/dimensions, not exhaustive floating operations.",
+      "Caps checked before/after synchronous model steps; a single native operation may overshoot before the next check.",
+      "OS peak remains NULL if process platform does not supply peak_wset; sampled RSS is reported separately."
+    ]
+  },
+  "output_files": [
+    {
+      "path": "work/research_20261002/aligned_resource/run01/ALIGNED28_field.npz",
+      "sha256": "cb615aee2bb4f44cdb880837430929d9bb5e7854d8e6a54ab4f2aa971ef019ba",
+      "bytes": 3790
+    },
+    {
+      "path": "work/research_20261002/aligned_resource/run01/ALIGNED28_model.json",
+      "sha256": "38eaa5867fa92023ec1878042023478070074a6fc196191805ab987093734138",
+      "bytes": 2717
+    },
+    {
+      "path": "work/research_20261002/aligned_resource/run01/ALIGNED28_model.npz",
+      "sha256": "5899eac2681e7a2c98bed38ec6020486cbf1a436a01eaf690403d60d2690aa13",
+      "bytes": 81512
+    },
+    {
+      "path": "work/research_20261002/aligned_resource/run01/EDGE_GAUSSIAN_FINITE_field.npz",
+      "sha256": "6b7f2352a79b90763ef56f43bca2bc2dd7bc9b5d39faf390bafd98bb6e363ce1",
+      "bytes": 3788
+    },
+    {
+      "path": "work/research_20261002/aligned_resource/run01/EDGE_GAUSSIAN_FINITE_model.json",
+      "sha256": "4386bb952bf9f89023a1b392dabd4d41f66b198dbdc3776890718462a7bd7a81",
+      "bytes": 23703
+    },
+    {
+      "path": "work/research_20261002/aligned_resource/run01/EDGE_GAUSSIAN_FINITE_model.npz",
+      "sha256": "9ba7e3ff46c0e9da56e7e525ad926f1ceb6f5a9af80cde6ccbf0002ca23de768",
+      "bytes": 2510229
+    },
+    {
+      "path": "work/research_20261002/aligned_resource/run01/fit_journal.json",
+      "sha256": "aaca1c37ae9298ff8323208b2452d06fd837de9850b62c30ce612bd38445348f",
+      "bytes": 604
+    },
+    {
+      "path": "work/research_20261002/aligned_resource/run01/fixture.json",
+      "sha256": "e0551e634be3e383f7425adbb631532cd66bfbf0acd4d9bd9da4af9b2d6619f6",
+      "bytes": 508
+    },
+    {
+      "path": "work/research_20261002/aligned_resource/run01/invocation.json",
+      "sha256": "eaad648882696839fce6654645df94ab77b676a2f10efa319517c89f761a5725",
+      "bytes": 169
+    },
+    {
+      "path": "work/research_20261002/aligned_resource/run01/NATIVE28_field.npz",
+      "sha256": "ca0d8993d353ec06fe41f0121dff93ed441faf7c007d86f025b4140ad974c491",
+      "bytes": 3786
+    },
+    {
+      "path": "work/research_20261002/aligned_resource/run01/NATIVE28_model.json",
+      "sha256": "33e2c8424a1bf2bdc734a264f232c16b6672e68429b9984d1821f7e2d0b5116b",
+      "bytes": 2716
+    },
+    {
+      "path": "work/research_20261002/aligned_resource/run01/NATIVE28_model.npz",
+      "sha256": "8a05b7771ade7d1e61291fa3c0ee3cd64ef0aa24ac6aeeae84615f3fb0027fc9",
+      "bytes": 81589
+    },
+    {
+      "path": "work/research_20261002/aligned_resource/run01/NEIGHBOR_GLOBAL_NATIVE_FINITE_field.npz",
+      "sha256": "7be127ce8cef065c58604c7d82fcac4bdc91eb0a597c02bd08525860b470164e",
+      "bytes": 3786
+    },
+    {
+      "path": "work/research_20261002/aligned_resource/run01/NEIGHBOR_GLOBAL_NATIVE_FINITE_model.json",
+      "sha256": "513d0c6e74c7bd573ced8d1a0daf9d74f6d3463826cc01378247350ac838440a",
+      "bytes": 21268
+    },
+    {
+      "path": "work/research_20261002/aligned_resource/run01/NEIGHBOR_GLOBAL_NATIVE_FINITE_model.npz",
+      "sha256": "94cd95a9b9b73b595d8da49b448d39de62729338e1c5698e71737931910cbe2a",
+      "bytes": 2943679
+    },
+    {
+      "path": "work/research_20261002/aligned_resource/run01/output_manifest.json",
+      "sha256": "85b976e5b025c5943fb92e818abd32d970e8f0476de4adf2534e37b88597b3dd",
+      "bytes": 3182
+    },
+    {
+      "path": "work/research_20261002/aligned_resource/run01/summary.json",
+      "sha256": "cdec053f9288b99406b7d265a5198a6c467a34137a908b663ec8cb86e3cf9f63",
+      "bytes": 4029
+    }
+  ],
+  "files": 17,
+  "aggregate_bytes": 5691055,
+  "opaque_manifest_checks": 16,
+  "source_pins_still_match": true,
+  "real_payloads_science": 0,
+  "inference": "Generic engineering model/path resource only; no real RNA CSV parsing, real image/source validation, scientific utility or efficient full103-fit comparison. ONEresource complete/0remaining/0replay."
+}

@@ -1,11 +1,11 @@
 {
   "schema": "virtualst.hub_status.v2",
-  "updated_utc": "2026-10-02T03:15:50.368661+00:00",
+  "updated_utc": "2026-10-02T04:20:30.493971+00:00",
   "hub_task": "01a0f8b4-ad43-7ec2-b3fc-a6fc11a64087",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "phase": "D141_ALIGNED_RELATION_WORKING_NEW_ENGINEERING_SOURCE_PENDING_DISPATCH",
-  "plan_version": "4.77",
-  "plan_sha256": "b4ae5f72f0033f7e69ae9fb8e873fe78250c36861c51dc80b8dc9560b5744ee1",
+  "phase": "D142_SOURCE_ACCEPTED_NEW_CARD_PENDING",
+  "plan_version": "4.78",
+  "plan_sha256": "3857034cc0bfe39c0ea034a1d7b38fa016d57a744605c800e9194a4a6c7bb6d1",
   "historical_status_snapshot": {
     "git_commit": "3c6f8adec61122e569994939390a27bf9e940b34",
     "path": "coordination/HUB_STATUS.json"
@@ -18,19 +18,19 @@
     "activation": "ACTUAL_TRANSFER_COMPLETE_MESSAGE_ONLY"
   },
   "latest_recovery": {
-    "path": "manifests/context_recovery_hub_v104.json",
-    "sha256": "a7f175ecb12e9af9ab5ab12fcc9e00e4b11012ca7c42547421ee986857ea8bea",
-    "bytes": 3375
+    "path": "manifests/context_recovery_hub_v106.json",
+    "sha256": "ca900bb9183291f6fe410f117eaca18d441a7d7ee18e3f15f8dc30a6b1034ebb",
+    "bytes": 4669
   },
   "innovation_priority": "Clear methodological increment and meaningful advantage; disruptive novelty optional; minimal discriminating utility test",
   "latest_user_amendment": "D112 new chat/parallel work and persistent method reconstruction, AI-discovery prompt engineering and CS/current primary rereading until credible effective outcome",
   "last_verified_sync": {
-    "commit": "ca2ac89a15571474b44341863f6575a3a594a546",
-    "tree": "6ce918deca3498a25e9bca3d9f97548cfc2320d8",
+    "commit": "ef220f28ef9fd024d4c3762b41a12df5004c8092",
+    "tree": "70a86f07448c2af585462c7ea8231139d7eec375",
     "private": true,
-    "receipt": "coordination/hub/METHOD_RECONSTRUCTION_PRIVATE_SYNC_v010.json"
+    "receipt": "coordination/hub/METHOD_RECONSTRUCTION_PRIVATE_SYNC_v011.json"
   },
-  "sync_status": "SOURCE_CARD_PRIVATE_CA2_VERIFIED_POSTRUN_TEXT_D141_METADATA_PENDING_INSPECTED_SYNC",
+  "sync_status": "D141wholeplan/closedrun/text/exactprivatev011_verified; currentNEWengineeringwritesnotyetfrozen",
   "server_needed": false,
   "c9": {
     "status": "complete_frozen_development_gate_failed",
@@ -113,7 +113,7 @@
     "implementation_scope": "complete_frozen"
   },
   "pending_agents_or_runs": [],
-  "next_action": "Rootinspectedclosure/text private sync whileallwritersfrozen -> disjointNEWlearner/data author dispatch androotrunner withinNEWengineeringbudget; realcaps/cardNULL",
+  "next_action": "Actual exactprivateSOURCEv012 -> NEWcard then independentmetadataONLY -> exactprivateCARDv013 -> explicit ONEscience release",
   "c13": {
     "agent": "/root/c13_operational_revision",
     "model": "gpt-6-astra",
@@ -411,7 +411,7 @@
     "prompt": "coordination/hub/PARADIGM_INNOVATION_SUCCESSOR_PROMPT_v001.md"
   },
   "d107_prompt_source_scout": "literature/innovation_20261001/AI_DISCOVERY_SOURCE_SCOUT_v001.md",
-  "current_decision": "D141",
+  "current_decision": "D142",
   "innovation_20261001": {
     "status": "COMPLETE_BOUNDED_NO_REAL_EFFICACY",
     "report": "outputs/INNOVATION_ROUND_20261001_v001.md",
@@ -431,7 +431,7 @@
     "calibrated_claims": 0,
     "untouched_confirmation": false
   },
-  "latest_decision": "D141",
+  "latest_decision": "D142",
   "active_plan": "PLAN.md",
   "current_round": "ALIGNED_RELATION_NEW_FINITE_ESTIMATOR_ENGINEERING",
   "autonomous_20261001": {
@@ -536,7 +536,10 @@
   },
   "science_processes": [],
   "bounded_partition_adoption": "workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_ADOPTION_v002.json",
-  "pending_actors": [],
+  "pending_actors": [
+    "root_source_private_sync",
+    "independent_card_metadata_when_card_exists"
+  ],
   "bounded_resource_fixture": "workstreams/method_innovation/reconstruction_20261001/BND_RESOURCE_FIXTURE_v001.json",
   "bounded_partition_real": {
     "card": "experiments/M1_BOUNDED_PARTITION_REAL_V1/card_v001.json",
@@ -810,7 +813,7 @@
   },
   "working_selection": "ONE_PROVISIONAL_ALIGNED_RELATION_UTILITY_UNKNOWN",
   "scientific_jobs": [],
-  "pending_actor": "ROOT_PRIVATE_SCOPE_SYNC_THEN_DISJOINT_AUTHOR_DISPATCH",
+  "pending_actor": "ROOT_PRIVATE_SOURCE_AND_NEW_CARD",
   "new_engineering_budget": {
     "packages": 1,
     "small_fit_mock_callbacks_max": 32,
@@ -847,12 +850,20 @@
     "RESOURCE_release": "Requires exactsourcefreeze/root explicit fixture invocation; noauthorfixture/implicitfullNtest",
     "real_input_payloads_RNA_encoder_geometry": 0,
     "new_web_queries": 0,
-    "future_real_fit_max_derivation": 135,
-    "candidatefirst_derivation": 45,
-    "real_caps": null,
+    "future_real_fit_max_derivation": 103,
+    "candidatefirst_derivation": 37,
+    "real_caps": "protocols/M1_ALIGNED_RELATION_REAL_CAPS_v002.json",
     "real_card": null,
     "scientific_invocations_released": 0,
-    "saved_audit_budget": null
+    "saved_audit_budget": null,
+    "actual_final_counts": {
+      "callbacks": 32,
+      "oracles": 4,
+      "repairs": 2,
+      "RESOURCE_invocations": 1,
+      "RESOURCE_fit_callbacks": 5,
+      "remaining_all": 0
+    }
   },
   "text_round_actual_counts": {
     "originals": 2,
@@ -863,14 +874,69 @@
     "max_working_selections": 1
   },
   "d141": {
-    "status": "ONE_PROVISIONAL_ALIGNED_RELATION_NEW_ENGINEERING_PENDING_DISPATCH",
+    "status": "COMPLETE_SOURCE_ENGINEERING_ALL_ALLOWANCES_EXHAUSTED",
     "selection_release": "workstreams/method_innovation/post_guarded_entry_20261002/WORKING_SELECTION_IMPLEMENTATION_RELEASE_v001.json",
-    "actual_callbacks": 0,
-    "actual_oracles": 0,
-    "actual_repairs": 0,
-    "RESOURCE_actual_invocations": 0,
+    "actual_callbacks": 32,
+    "actual_oracles": 4,
+    "actual_repairs": 2,
+    "RESOURCE_actual_invocations": 1,
     "real_caps": null,
     "real_card": null,
     "scientific_invocations": 0
-  }
+  },
+  "implementation_dispatch": {
+    "path": "workstreams/method_innovation/post_guarded_entry_20261002/IMPLEMENTATION_DISPATCH_v001.json",
+    "sha256": "64154224de4ef512fe7879439315f492ab2a7f9e1108fdd33add8d98c5802eca",
+    "bytes": 2613
+  },
+  "actual_new_engineering": {
+    "smallcallbacks": 25,
+    "oracles": 2,
+    "sharedrepairs": 2,
+    "RESOURCE_invocations": 1,
+    "RESOURCE_fits": 5,
+    "RESOURCE_status": "ACCEPTED",
+    "real_payload_card_science": 0,
+    "review_remaining_callbacks": 7,
+    "review_remaining_oracles": 2
+  },
+  "scientific_caps_proposal": "protocols/M1_ALIGNED_RELATION_REAL_CAPS_v002.json",
+  "active_real_runner": "src/run_m1_aligned_relation_real_v2.py",
+  "note": "Exact source/caps accepted;32callbacks4oracles2repairs/ONE5fitRESOURCE exhausted; actualcard/science0, saved-auditNULL.",
+  "d142": {
+    "source_adoption": {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/FINAL_SOURCE_ADOPTION_v001.json",
+      "sha256": "8857258374171aa490d48b7b0f32334c46a2bddfb9968af7fd7851b9e040f7c8",
+      "bytes": 21754
+    },
+    "actual_callbacks": 32,
+    "actual_oracles": 4,
+    "actual_repairs": 2,
+    "RESOURCE_actual_invocations": 1,
+    "RESOURCE_fits": 5,
+    "real_caps": {
+      "path": "protocols/M1_ALIGNED_RELATION_REAL_CAPS_v002.json",
+      "sha256": "b76d7ea7be24b3d207f21fc9833457b5e1c6a2e3498f13e15ad0210154dadafa",
+      "bytes": 7139
+    },
+    "real_card": null,
+    "scientific_invocations": 0,
+    "saved_audit_budget": null
+  },
+  "frozen": [],
+  "active": [
+    {
+      "agent": "/root/aligned_card_metadata_review",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "status": "READONLY_READY_WAITING_NEW_CARD_SOURCE_PRIVATE_PROOF",
+      "scope": [
+        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_CARD_METADATA_REVIEW_v001.md",
+        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_CARD_METADATA_REVIEW_v001.json",
+        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_CARD_METADATA_REVIEW_v001.py"
+      ],
+      "numerical_allowance": 0
+    }
+  ],
+  "ordinary_metadata_reconciliation_incident": "Earlier writer encountered HUB_STATUS without frozen key after saving ACTIVE_TASKS; idempotent setdefault reconciliation completed; zero numerical/scientific action."
 }

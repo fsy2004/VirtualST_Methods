@@ -1,0 +1,481 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-10-02T04:51:33.839372+00:00",
+  "status": "ACCEPTED_BOUNDED_COMPUTATIONAL_SOURCE_AND_CAPS_NO_SCIENTIFIC_RELEASE",
+  "owner": "01a0f8b4-ad43-7ec2-b3fc-a6fc11a64087",
+  "recovery": {
+    "path": "manifests/context_recovery_hub_v106.json",
+    "sha256": "ca900bb9183291f6fe410f117eaca18d441a7d7ee18e3f15f8dc30a6b1034ebb",
+    "bytes": 4669
+  },
+  "entire_review_read": "8249d0,4450tokens untruncated; operative JSON/source13/caps actual root metadata a40b8b",
+  "independent_review": [
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_FINAL_SOURCE_REVIEW_v001.md",
+      "sha256": "48e3f9fffd5a75a9470fac22a37e68d6ba60e99420671b4e8ec1a860e7bfe86c",
+      "bytes": 17795
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_FINAL_SOURCE_REVIEW_v001.json",
+      "sha256": "54f8e26e4ca630b7e6b3cbe11b04c77db341461dfe97ad2595e351785eaa226e",
+      "bytes": 61442
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_FINAL_SOURCE_REVIEW_v001.py",
+      "sha256": "c7ebf02e0094f72c662af9a2f9f756f3ed36dbe1d4642b46d2ab1ea134bfc578",
+      "bytes": 25614
+    }
+  ],
+  "source_freeze": {
+    "path": "workstreams/method_innovation/post_guarded_entry_20261002/SOURCE_FREEZE_v002.json",
+    "sha256": "85b8d29041d82b58352eccce35d635c539995b9332e72830b16b8c0a2c8b82ef",
+    "bytes": 5262
+  },
+  "source_pin_checks": [
+    {
+      "expected": {
+        "path": "src/m1_aligned_relation_v1.py",
+        "sha256": "8659471cdb0e64db94ac60f0e3504d0e3aa28b3085070b5ef58b6c5a81d35594",
+        "bytes": 36082
+      },
+      "actual": {
+        "path": "src/m1_aligned_relation_v1.py",
+        "sha256": "8659471cdb0e64db94ac60f0e3504d0e3aa28b3085070b5ef58b6c5a81d35594",
+        "bytes": 36082
+      },
+      "match": true
+    },
+    {
+      "expected": {
+        "path": "src/m1_aligned_relation_v2.py",
+        "sha256": "67a150f487ff5e55724cb6ce81216ff51b23e2cf7c18c99d03968750af96edc0",
+        "bytes": 36380
+      },
+      "actual": {
+        "path": "src/m1_aligned_relation_v2.py",
+        "sha256": "67a150f487ff5e55724cb6ce81216ff51b23e2cf7c18c99d03968750af96edc0",
+        "bytes": 36380
+      },
+      "match": true
+    },
+    {
+      "expected": {
+        "path": "src/m1_aligned_relation_data_v1.py",
+        "sha256": "baa03e13d17d39f1c7bb53b2ec819a4e2120b99bbb0f22c8da58045e761641b4",
+        "bytes": 27430
+      },
+      "actual": {
+        "path": "src/m1_aligned_relation_data_v1.py",
+        "sha256": "baa03e13d17d39f1c7bb53b2ec819a4e2120b99bbb0f22c8da58045e761641b4",
+        "bytes": 27430
+      },
+      "match": true
+    },
+    {
+      "expected": {
+        "path": "src/run_m1_aligned_relation_real_v1.py",
+        "sha256": "dbb974a618f1d5e13a0e894528c5fd1452e03c6fd13ea16eb1b367e48e8aa7b8",
+        "bytes": 26480
+      },
+      "actual": {
+        "path": "src/run_m1_aligned_relation_real_v1.py",
+        "sha256": "dbb974a618f1d5e13a0e894528c5fd1452e03c6fd13ea16eb1b367e48e8aa7b8",
+        "bytes": 26480
+      },
+      "match": true
+    },
+    {
+      "expected": {
+        "path": "src/run_m1_aligned_relation_resource_v1.py",
+        "sha256": "9a282419e64554955fb26671b76e1c3617be1c405dce7adad3c5bbce5d6a4991",
+        "bytes": 13979
+      },
+      "actual": {
+        "path": "src/run_m1_aligned_relation_resource_v1.py",
+        "sha256": "9a282419e64554955fb26671b76e1c3617be1c405dce7adad3c5bbce5d6a4991",
+        "bytes": 13979
+      },
+      "match": true
+    },
+    {
+      "expected": {
+        "path": "tests/test_m1_aligned_relation_v1.py",
+        "sha256": "32707a75ffa719854523da0c0dcd8f5652728e5360a3918131018d0b300246ef",
+        "bytes": 11734
+      },
+      "actual": {
+        "path": "tests/test_m1_aligned_relation_v1.py",
+        "sha256": "32707a75ffa719854523da0c0dcd8f5652728e5360a3918131018d0b300246ef",
+        "bytes": 11734
+      },
+      "match": true
+    },
+    {
+      "expected": {
+        "path": "tests/test_m1_aligned_relation_data_v1.py",
+        "sha256": "571c4142f880e8f803b6e44a76d77fc5c904acdbacbbf4bb4f0c47d979caa01f",
+        "bytes": 10641
+      },
+      "actual": {
+        "path": "tests/test_m1_aligned_relation_data_v1.py",
+        "sha256": "571c4142f880e8f803b6e44a76d77fc5c904acdbacbbf4bb4f0c47d979caa01f",
+        "bytes": 10641
+      },
+      "match": true
+    },
+    {
+      "expected": {
+        "path": "tests/test_m1_aligned_relation_runner_v1.py",
+        "sha256": "333d5ac5731e256da7ee770d34df1598a36b604df6c057324a1d99bd10988d80",
+        "bytes": 8188
+      },
+      "actual": {
+        "path": "tests/test_m1_aligned_relation_runner_v1.py",
+        "sha256": "333d5ac5731e256da7ee770d34df1598a36b604df6c057324a1d99bd10988d80",
+        "bytes": 8188
+      },
+      "match": true
+    },
+    {
+      "expected": {
+        "path": "protocols/M1_ALIGNED_RELATION_DEVELOPMENT_v001.md",
+        "sha256": "a77af87405047bd5cae55491b15e0f9ccb32b5dd329561926015854e7da68e89",
+        "bytes": 12365
+      },
+      "actual": {
+        "path": "protocols/M1_ALIGNED_RELATION_DEVELOPMENT_v001.md",
+        "sha256": "a77af87405047bd5cae55491b15e0f9ccb32b5dd329561926015854e7da68e89",
+        "bytes": 12365
+      },
+      "match": true
+    },
+    {
+      "expected": {
+        "path": "PLAN.md",
+        "sha256": "b4ae5f72f0033f7e69ae9fb8e873fe78250c36861c51dc80b8dc9560b5744ee1",
+        "bytes": 25986
+      },
+      "actual": {
+        "path": "PLAN.md",
+        "sha256": "b4ae5f72f0033f7e69ae9fb8e873fe78250c36861c51dc80b8dc9560b5744ee1",
+        "bytes": 25986
+      },
+      "match": true
+    },
+    {
+      "expected": {
+        "path": "USER_RESEARCH_PROMPT.md",
+        "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+        "bytes": 32877
+      },
+      "actual": {
+        "path": "USER_RESEARCH_PROMPT.md",
+        "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+        "bytes": 32877
+      },
+      "match": true
+    },
+    {
+      "expected": {
+        "path": ".gitattributes",
+        "sha256": "82a178ab6f156225678a381cd4d2b50b66919d03a4d95fe7fbf6f5e165ce3835",
+        "bytes": 19206
+      },
+      "actual": {
+        "path": ".gitattributes",
+        "sha256": "82a178ab6f156225678a381cd4d2b50b66919d03a4d95fe7fbf6f5e165ce3835",
+        "bytes": 19206
+      },
+      "match": true
+    },
+    {
+      "expected": {
+        "path": "src/run_m1_aligned_relation_real_v2.py",
+        "sha256": "c79e15a563e8ebbec8f598becd8889b0e18ed694258d2c6cb3a77eb1d5e1c0d5",
+        "bytes": 27142
+      },
+      "actual": {
+        "path": "src/run_m1_aligned_relation_real_v2.py",
+        "sha256": "c79e15a563e8ebbec8f598becd8889b0e18ed694258d2c6cb3a77eb1d5e1c0d5",
+        "bytes": 27142
+      },
+      "match": true
+    }
+  ],
+  "accepted_caps": {
+    "path": "protocols/M1_ALIGNED_RELATION_REAL_CAPS_v002.json",
+    "sha256": "b76d7ea7be24b3d207f21fc9833457b5e1c6a2e3498f13e15ad0210154dadafa",
+    "bytes": 7139
+  },
+  "independent_counts": {
+    "correctness_callbacks": 8,
+    "additional_linear_solve_oracles": 2,
+    "actual_learner_fit_callbacks": 5,
+    "accepted_baseline_fits": 2,
+    "accepted_correction_fits": 3,
+    "root_mocked_fit_callbacks": 2,
+    "data_adversary_mock_callbacks": 1,
+    "new_independent_NATIVE28_fit_calls": 0,
+    "accepted_predictions": 6,
+    "rejected_predictions": 1,
+    "negative_stage_score_packet_arithmetic_checks": 2,
+    "remaining_stage_grouped_checks": 42,
+    "maximum_recorded_normalized_difference": 2.886579864025407e-15,
+    "resource_invocations": 0,
+    "scientific_fits": 0,
+    "real_numerical_payload_reads": 0,
+    "real_opaque_input_reads": 0,
+    "old_suite_validator_calls": 0,
+    "compile_smoke_calls": 0,
+    "independent_cpu_peak_measurements": null
+  },
+  "package_counts": {
+    "correctness_callbacks": 32,
+    "correctness_callback_cap": 32,
+    "additional_small_oracles": 4,
+    "small_oracle_cap": 4,
+    "shared_computational_repairs": 2,
+    "shared_repair_cap": 2,
+    "separate_RESOURCE_invocations": 1,
+    "separate_RESOURCE_fit_callbacks": 5,
+    "remaining_correctness_oracle_repair_RESOURCE_allowances": 0,
+    "old_budget_reopened": false
+  },
+  "sole_RESOURCE": {
+    "receipt": {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/RESOURCE_FIXTURE_v001.json",
+      "sha256": "533f31cc9115f9ae4528d0a210d7d2a9bca353f53fd09850042823d3cde4ae4f",
+      "bytes": 9087
+    },
+    "actual_execution": {
+      "start_tool_chunk": "1af955",
+      "session": 37142,
+      "completion_tool_chunk": "08fe53",
+      "exit": 0,
+      "command_wall_seconds": null,
+      "command_wall_note": "Tool initial10.0115s was yield wait, not complete command duration; no wrapper stopwatch was recorded. Body/CPU exact summary below."
+    },
+    "summary": {
+      "status": "CLOSED_RESOURCE_ACCEPTED",
+      "kind": "M1_ALIGNED_RELATION_RESOURCE_V1",
+      "release_sha256": "affb2f988033a6e0a68c70cd0d2ce8add21ef33d57a36f85cef3aaae89350296",
+      "actual_invocations": 1,
+      "retries": 0,
+      "fit_callbacks": 5,
+      "unused_fit_allowance": 0,
+      "unused_status": "CLOSED_NO_RESOURCE_REPLAY",
+      "wall_seconds": 48.65700000000652,
+      "cpu_seconds": 8.71875,
+      "OS_peak_memory_bytes": 483110912,
+      "sampled_RSS_bytes": 189050880,
+      "stopping_caps": {
+        "body_wall_seconds": 600,
+        "CPU_seconds": 300,
+        "OS_peak_memory_bytes": 2147483648,
+        "output_bytes": 16777216,
+        "processes": 1,
+        "native_threads": 1,
+        "retries": 0
+      },
+      "counters": {
+        "callbacks_started": 5,
+        "baseline_fit_callbacks": 1,
+        "projection_draws": 6176,
+        "image_transform_calls": 11,
+        "image_transform_rows": 4018,
+        "image_transform_elements": 6203792,
+        "dense_matmul_calls": 282,
+        "dense_matmul_multiply_adds": 9801709632,
+        "tanh_elements": 32144,
+        "dense_matvec_calls": 50,
+        "dense_matvec_multiply_adds": 16148920,
+        "cholesky_calls": 7,
+        "cholesky_dimension_cubes": 3692628224,
+        "spd_solve_calls": 5,
+        "triangular_solve_calls": 12,
+        "triangular_solve_dimension_squares": 4868352,
+        "baseline_context_dot_multiply_adds": 8492,
+        "accepted_baseline_fits": 1,
+        "correction_fit_callbacks": 4,
+        "arm_callback_ALIGNED28": 1,
+        "candidate_basis_contractions": 57344,
+        "candidate_cycle_contractions": 14,
+        "candidate_cycle_nominal_multiplications": 44957696,
+        "patient_correction_moment_calls": 28,
+        "arm_statistics_constructions": 4,
+        "accepted_correction_fits": 4,
+        "prediction_calls": 4,
+        "field_clip_elements": 708,
+        "prediction_rows": 708,
+        "accepted_predictions": 4,
+        "arm_callback_NATIVE28": 1,
+        "arm_callback_EDGE_GAUSSIAN_FINITE": 1,
+        "landmark_distance_elements": 1394060996,
+        "point_landmark_candidates": 3310,
+        "kernel_distance_elements": 1836542336,
+        "kernel_exp_elements": 3751936,
+        "landmark_cholesky_calls": 2,
+        "triangular_solve_dimension_cubes": 4194304,
+        "edge_factored_gram_calls": 14,
+        "arm_callback_NEIGHBOR_GLOBAL_NATIVE_FINITE": 1,
+        "neighbor_tree_builds": 8,
+        "neighbor_tree_queries": 3487,
+        "neighbor_radius_queries": 3487,
+        "neighbor_exact_distance_elements": 29144,
+        "neighbor_mean_elements": 11384880
+      },
+      "fits": [
+        {
+          "arm": "SHARED_BASELINE",
+          "status": "RETURNED_ACCEPTED"
+        },
+        {
+          "arm": "ALIGNED28",
+          "lambda": 0.01,
+          "status": "RETURNED_ACCEPTED",
+          "native_field_rows": 177
+        },
+        {
+          "arm": "NATIVE28",
+          "lambda": 0.01,
+          "status": "RETURNED_ACCEPTED",
+          "native_field_rows": 177
+        },
+        {
+          "arm": "EDGE_GAUSSIAN_FINITE",
+          "lambda": 0.01,
+          "status": "RETURNED_ACCEPTED",
+          "native_field_rows": 177
+        },
+        {
+          "arm": "NEIGHBOR_GLOBAL_NATIVE_FINITE",
+          "lambda": 0.01,
+          "status": "RETURNED_ACCEPTED",
+          "native_field_rows": 177
+        }
+      ],
+      "observed_threadpools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "version": "0.3.31.188.0"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "version": "0.3.29.dev"
+        }
+      ],
+      "error": null,
+      "real_input_payloads": 0,
+      "scientific_utility": "NOT_TESTED_GENERIC_ENGINEERING_ONLY",
+      "coverage_limits": [
+        "Generic full-dimensional model path, not real RNA CSV parsing, image/geometry payload or source-card acquisition.",
+        "Internal BLAS/LAPACK work is represented by source-level calls/dimensions, not exhaustive floating operations.",
+        "Caps checked before/after synchronous model steps; a single native operation may overshoot before the next check.",
+        "OS peak remains NULL if process platform does not supply peak_wset; sampled RSS is reported separately."
+      ]
+    },
+    "files": 17,
+    "aggregate_bytes": 5691055,
+    "reviewer_invocations_or_array_decodes": 0,
+    "scope": "Actual generic whole-model resource; not real reader cost or full103-run measurement."
+  },
+  "preserved_negative": {
+    "status": "EXPECTED_EGRESS_FAULT_REPRODUCED",
+    "runner_pin": {
+      "path": "src/run_m1_aligned_relation_real_v1.py",
+      "bytes": 26480,
+      "sha256": "dbb974a618f1d5e13a0e894528c5fd1452e03c6fd13ea16eb1b367e48e8aa7b8"
+    },
+    "independent_callbacks": 1,
+    "actual_learner_fit_calls": 0,
+    "linear_solve_oracles": 0,
+    "prediction_calls": 0,
+    "score_packet_arithmetic_checks": 2,
+    "mock_fit_calls": 1,
+    "observed_exception": {
+      "type": "ValueError",
+      "message": "Out of range float values are not JSON compliant: nan",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\src\\run_m1_aligned_relation_real_v1.py\", line 289, in model\n    model = self.learner.fit(prep, arm, ridge_lambda, self.counters)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\workstreams\\method_innovation\\post_guarded_entry_20261002\\ALIGNED_RELATION_FINAL_SOURCE_REVIEW_v001.py\", line 51, in fit\n    raise SentinelFailure()\nnegative.<locals>.SentinelFailure: independent nonfinite certificate sentinel\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\workstreams\\method_innovation\\post_guarded_entry_20261002\\ALIGNED_RELATION_FINAL_SOURCE_REVIEW_v001.py\", line 60, in negative\n    engine.model(fitting, \"ALIGNED28\", .01)\n  File \"C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\src\\run_m1_aligned_relation_real_v1.py\", line 312, in model\n    self.checkpoint()\n  File \"C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\src\\run_m1_aligned_relation_real_v1.py\", line 224, in checkpoint\n    save(self.out/'engine_journal.json', {'preparations': self.prep_journal,\n  File \"C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\src\\run_m1_aligned_relation_real_v1.py\", line 58, in save\n    pathlib.Path(path).write_text(json.dumps(jsonable(value), indent=2,\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\json\\__init__.py\", line 238, in dumps\n    **kw).encode(obj)\n          ^^^^^^^^^^^\n  File \"C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\json\\encoder.py\", line 202, in encode\n    chunks = list(chunks)\n             ^^^^^^^^^^^^\n  File \"C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\json\\encoder.py\", line 432, in _iterencode\n    yield from _iterencode_dict(o, _current_indent_level)\n  File \"C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\json\\encoder.py\", line 406, in _iterencode_dict\n    yield from chunks\n  File \"C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\json\\encoder.py\", line 326, in _iterencode_list\n    yield from chunks\n  File \"C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\json\\encoder.py\", line 406, in _iterencode_dict\n    yield from chunks\n  File \"C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\json\\encoder.py\", line 406, in _iterencode_dict\n    yield from chunks\n  File \"C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\json\\encoder.py\", line 398, in _iterencode_dict\n    yield _floatstr(value)\n          ^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\json\\encoder.py\", line 240, in floatstr\n    raise ValueError(\nValueError: Out of range float values are not JSON compliant: nan\n"
+    },
+    "saved_fit_status": "ATTEMPTED",
+    "in_memory_fit_status": "FAILED_UNCERTAIN",
+    "failed_vector_label": "NOT_AVAILABLE_FROM_EXCEPTION",
+    "diagnostic_arrays": [
+      {
+        "path": "work/research_20261002/aligned_independent_review/egress_negative/models/d706af08d908e10d66601982_diagnostic_arrays.npz",
+        "bytes": 252,
+        "sha256": "e5cfccfa0ef244c0c478a6504f128a07ea129fbdc81203b05f38db4b160b36dd"
+      }
+    ],
+    "strict_prediction_status_rejected": true,
+    "certified_prediction_status_accepted": true,
+    "failure": "Nonfinite scalar diagnostic prevents FAILED_UNCERTAIN journal serialization; run.finish repeats checkpoint before summary.",
+    "real_payloads": 0,
+    "RESOURCE_invocations": 0,
+    "old_tests_invoked": 0
+  },
+  "unexecuted_static_only_branches": [
+    "v2 baseline diagnostic failure and failed_state metadata branches; correction failure directed mock is tested",
+    "other numerical singular/uncertified full Gram branches and exact structural-null correction branches at corrected d>=4",
+    "full realcard/adapter dual-lock handshake and no-retry invocation, opaque preflight/resource-egress full-run behavior",
+    "all8 real label/order/numerical geometry joins, CSV workload and full103 fitting/selection/comparison",
+    "independent tiny new NATIVE28 coefficient solve intentionally omitted; actual exactv2 RESOURCE evidence and non-fit original native arithmetic used"
+  ],
+  "scientific_limits": {
+    "utility": "UNKNOWN",
+    "controls": "Finite practical spans with extra capacity/priorunits; not dense/infinite/official reproduction/capacity-matched",
+    "development_source": "All8 HER2ST repeatedly adaptive; independent patient mapping unconfirmed",
+    "pretraining": "UNVERIFIABLE",
+    "ncal": 0,
+    "untouched_confirmation": false,
+    "calibrated_risk": false,
+    "realized_physical_measurement_cost": false,
+    "full_N3": false,
+    "cycle_biology_causality_external_transfer_journal_grade": "UNESTABLISHED",
+    "all_previous_negatives_unknowns_closed_allowances": "PRESERVED"
+  },
+  "blocking_findings": [],
+  "archives": [
+    {
+      "path": "archive/20261001_method_reconstruction/PLAN4.77_before_aligned_real_entry.md",
+      "sha256": "b4ae5f72f0033f7e69ae9fb8e873fe78250c36861c51dc80b8dc9560b5744ee1",
+      "bytes": 25986
+    },
+    {
+      "path": "archive/20261001_method_reconstruction/STATE4.77_before_D142.md",
+      "sha256": "85c971c0c1301945fbc1829026b253100193c6b9cf467752b23bfff57cd2ddb7",
+      "bytes": 63943
+    },
+    {
+      "path": "archive/20261001_method_reconstruction/HANDOFF_N34.77_before_D142.md",
+      "sha256": "01df32cd1af9876a6a9c228cbda8c44b6fc0780385da52b0f5ceab68ced660c9",
+      "bytes": 64833
+    },
+    {
+      "path": "archive/20261001_method_reconstruction/gitattributes_before_D142.txt",
+      "sha256": "82a178ab6f156225678a381cd4d2b50b66919d03a4d95fe7fbf6f5e165ce3835",
+      "bytes": 19206
+    }
+  ],
+  "historical_pin_resolution": {
+    "PLAN.md": {
+      "path": "archive/20261001_method_reconstruction/PLAN4.77_before_aligned_real_entry.md",
+      "sha256": "b4ae5f72f0033f7e69ae9fb8e873fe78250c36861c51dc80b8dc9560b5744ee1",
+      "bytes": 25986
+    },
+    ".gitattributes": {
+      "path": "archive/20261001_method_reconstruction/gitattributes_before_D142.txt",
+      "sha256": "82a178ab6f156225678a381cd4d2b50b66919d03a4d95fe7fbf6f5e165ce3835",
+      "bytes": 19206
+    }
+  },
+  "temporal_core_pins": "Review entry STATE/HANDOFF were superseded by root progress banners during review; final reviewer explicitly acknowledged. Their old bytes were not reconstructed. Current exact bytes protected above. Frozen code/PLAN pins match at adoption. After whole-plan and attribute update, historical SOURCE_FREEZE PLAN/attribute pins resolve to exact archives; all active algorithm bytes unchanged.",
+  "real_card": null,
+  "scientific_invocations_released": 0,
+  "saved_audit_budget": null,
+  "next": "WholePLAN4.78/core update -> inspected exact private source -> NEW card/independent metadata -> exact private card -> explicit ONE103max37candidatefirst scientific invocation0retry; saved-only audit separately released after actual outputs."
+}

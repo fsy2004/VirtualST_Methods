@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-10-02T03:46:06.939037+00:00",
+  "status": "ONE_ROOT_SMALL_MOCK_RECEIPT_EXIT0_NOT_FINAL_SOURCE_ACCEPTANCE",
+  "release": {
+    "path": "workstreams/method_innovation/post_guarded_entry_20261002/WORKING_SELECTION_IMPLEMENTATION_RELEASE_v001.json",
+    "sha256": "e0070c18e75fec13b99c0d4dee992e54ccc795d59fcb5577c0ca19736b0ff237",
+    "bytes": 7063
+  },
+  "actual_command": "python -m unittest discover -s tests -p test_m1_aligned_relation_runner_v1.py -v",
+  "tool": "9594b1",
+  "exit_code": 0,
+  "unittest_body_wall_seconds": 0.04,
+  "tool_command_wall_seconds": 1.0864178,
+  "root_small_callbacks": 6,
+  "mock_fit_callbacks": 5,
+  "failure_JSON_egress_mocks": 1,
+  "pure_gate_arithmetic_calls": 4,
+  "actual_scientific_fits": 0,
+  "linear_solve_oracles": 0,
+  "shared_computational_repairs": 0,
+  "RESOURCE_invocations": 0,
+  "executed_source": {
+    "path": "src/run_m1_aligned_relation_real_v1.py",
+    "sha256": "3e428e72a16e16e03d001cbb55cebafc64487a0fa590c23478f17955e6071b12",
+    "bytes": 24533,
+    "exact_snapshot": "work/research_20261002/root_guarded/runner_preexecution_v001/run_m1_aligned_relation_real_v1.py"
+  },
+  "executed_test": {
+    "path": "tests/test_m1_aligned_relation_runner_v1.py",
+    "sha256": "c5635ccc851628b12dfb5dc58a58de24bae8f8914f5f2095f77d80623e68bab2",
+    "bytes": 8174,
+    "exact_snapshot": "work/research_20261002/root_guarded/runner_preexecution_v001/test_m1_aligned_relation_runner_v1.py"
+  },
+  "actual_receipt": {
+    "path": "work/research_20261002/root_guarded/aligned_runner_small_receipt_v001.json",
+    "sha256": "2bdf46e6d5e5ebf7be7f76be21b216ba6f7ca94de98c1fa7b0e423b6b5a7d1c7",
+    "bytes": 664
+  },
+  "coverage": "ExactF dictionaries/tuner-excludedF6/held-excludedF7/twoinner\u03bb+onlyselectedouter\u03bb/firstexacttie/cache adds0fit/sixpatientconjunction/missingcontroluncertainty/nonfiniteJSONegressreject. No realprovider/payload/scientific/card/resourcepath run.",
+  "later_unexecuted_source_integration": "After passingmockreceipt, learnedactualpredictstatusCERTIFIED_FINITE_FIELD, addedstrictscore/resourcepacket status andmockliteral; splitavailablefaileddiagnosticarrays intoNPZlocal (metadatajournalonly), preserving originalexecutedbytes. These newbranches have NOT been verified by replayedrootcallbacks (root6exhausted); final independentreviewer can sourcecheck and use its boundedcallbacks. No observed numericfailure/repair/tolerance change. ProtocolarmnamingALIGNED28 alignedtoauthorAPI, initialprotocolsnapshotretained.",
+  "final_current_sources_pending_review": [
+    {
+      "path": "src/run_m1_aligned_relation_real_v1.py",
+      "sha256": "334bf22cec33af342484f9952490bbef2046f6a7e542388ab1c7935f2d593c6f",
+      "bytes": 25843
+    },
+    {
+      "path": "tests/test_m1_aligned_relation_runner_v1.py",
+      "sha256": "333d5ac5731e256da7ee770d34df1598a36b604df6c057324a1d99bd10988d80",
+      "bytes": 8188
+    },
+    {
+      "path": "src/run_m1_aligned_relation_resource_v1.py",
+      "sha256": "f27bb42f1bf7134f648204d94d377b13dc11b95825c2839ccd97abad77e5100d",
+      "bytes": 12343
+    },
+    {
+      "path": "protocols/M1_ALIGNED_RELATION_DEVELOPMENT_v001.md",
+      "sha256": "e367be89c1cdc2db024be3a1f831905a98f1ff90fcd8464481d01e5d57234935",
+      "bytes": 11551
+    }
+  ],
+  "limits": "Computationalmock evidence only, no scientificutility/completeegress/caps/privatecard/sourceacceptance. Root6remaining0; alloriginalnegativeclosedbudgetsunchanged."
+}

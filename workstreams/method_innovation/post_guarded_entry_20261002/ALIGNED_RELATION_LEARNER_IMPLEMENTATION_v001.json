@@ -1,0 +1,367 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-10-02T03:45:41.448544+00:00",
+  "record_id": "D141_ALIGNED_RELATION_LEARNER_IMPLEMENTATION_v001",
+  "status": "AUTHOR_COMPLETE_FROZEN_SOURCE_ACCEPTANCE_PENDING_ROOT_AND_INDEPENDENT_REVIEW",
+  "repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "root_owner": "01a0f8b4-ad43-7ec2-b3fc-a6fc11a64087",
+  "author": "/root/aligned_relation_learner",
+  "requested_setting": "inherited gpt-6.1-sol / ultra; independent runtime model identity unavailable",
+  "entry_git": {
+    "commit": "ef220f28ef9fd024d4c3762b41a12df5004c8092",
+    "tree": "70a86f07448c2af585462c7ea8231139d7eec375",
+    "core_and_dispatch_dirty_files": "root-owned, preserved, no author Git mutations"
+  },
+  "owned_files": [
+    "src/m1_aligned_relation_v1.py",
+    "tests/test_m1_aligned_relation_v1.py",
+    "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_LEARNER_IMPLEMENTATION_v001.md",
+    "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_LEARNER_IMPLEMENTATION_v001.json"
+  ],
+  "authority_read_depth": {
+    "entire_separately_untruncated": [
+      "AGENTS.md",
+      "USER_RESEARCH_PROMPT.md",
+      "PLAN.md4.77",
+      "private_sync_v011.json",
+      "working_selection_implementation_release_v001.json",
+      "LANE_A_REVISION_v001.md",
+      "INDEPENDENT_CRITIC_EVALUATOR_v001.md",
+      "INPUT_METADATA_AVAILABILITY_v001.md"
+    ],
+    "operative": [
+      "STATE top D141 checkpoint; historical aggregate truncated, no entire historical STATE claim",
+      "D034 and complete D141",
+      "revision JSON mathematical/information/roles/controls/falsifier fields",
+      "critic JSON recommendation/analytical/revision/controls/input/falsifier/wholeplan/limits",
+      "input JSON roles/target/schema/cache/unknowns/limits/dependencies/verification/answer",
+      "original JSON candidates[1].equations.graph"
+    ],
+    "memory": "quick registry keyword search had no relevant hit; no memory-derived fact"
+  },
+  "authority_pins": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "98e2da2bc834f30ebfa9b0a95f233845b629821660f7015bd21f0621931e9875",
+      "bytes": 11109
+    },
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "bytes": 32877
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "b4ae5f72f0033f7e69ae9fb8e873fe78250c36861c51dc80b8dc9560b5744ee1",
+      "bytes": 25986
+    },
+    {
+      "path": "coordination/hub/METHOD_RECONSTRUCTION_PRIVATE_SYNC_v011.json",
+      "sha256": "5e938e05c223b0273409490cace9d11b05f0bed2cf927884650bd21ff114b092",
+      "bytes": 1635
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/WORKING_SELECTION_IMPLEMENTATION_RELEASE_v001.json",
+      "sha256": "e0070c18e75fec13b99c0d4dee992e54ccc795d59fcb5577c0ca19736b0ff237",
+      "bytes": 7063
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/LANE_A_REVISION_v001.md",
+      "sha256": "c19bd649b724fe63ccafd3e35a27596e6ccf8cd6e9b06343b845e9455a9ad432",
+      "bytes": 18098
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/LANE_A_REVISION_v001.json",
+      "sha256": "56de9c5241ec3a8b178f655bb1245640eddf63a51eab95235650ad96b3828b7e",
+      "bytes": 39560
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/INDEPENDENT_CRITIC_EVALUATOR_v001.md",
+      "sha256": "bec04df4153719b9e817157954b029954f287d8ed4d7aa583467ac66a74624c6",
+      "bytes": 23233
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/INDEPENDENT_CRITIC_EVALUATOR_v001.json",
+      "sha256": "2b1b66c1646924f230bec53eba7a29af2cf1c0a1fc3e5690874009a6b87ed1df",
+      "bytes": 45706
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/INPUT_METADATA_AVAILABILITY_v001.md",
+      "sha256": "40b3a0dd7727dbdce95401ce18b8ccbc4371cd79ba1b66169bcaeeba01bd317c",
+      "bytes": 12192
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/INPUT_METADATA_AVAILABILITY_v001.json",
+      "sha256": "924541b844956b6ec46d6ef680ff8de85d3fa10278c449a051afb8c9f0ea458c",
+      "bytes": 493954
+    },
+    {
+      "path": "workstreams/method_innovation/increment_20261002/LANE_A_ORIGINAL_v001.json",
+      "sha256": "62d58ed2f58aedcd136932465344fb3641d38d5f4ca1d4c1c661a59916c553fc",
+      "bytes": 48141
+    }
+  ],
+  "source_versions": [
+    {
+      "path": "src/m1_aligned_relation_v1.py",
+      "sha256": "8659471cdb0e64db94ac60f0e3504d0e3aa28b3085070b5ef58b6c5a81d35594",
+      "bytes": 36082
+    },
+    {
+      "path": "tests/test_m1_aligned_relation_v1.py",
+      "sha256": "32707a75ffa719854523da0c0dcd8f5652728e5360a3918131018d0b300246ef",
+      "bytes": 11734
+    }
+  ],
+  "api": {
+    "prepare": "prepare(F_images,F_truth,fit_ids,counters)->Preparation; one baseline callback counted on entry including failures",
+    "fit": "fit(preparation,arm,ridge_lambda,counters)->Model; one correction callback counted on entry including failures",
+    "predict": "predict(model,target_image,counters)->patient/native_ids/raw_field/clipped_field/correction_field/status",
+    "accepted_predict_status_literal": "CERTIFIED_FINITE_FIELD",
+    "serialization": "model_state(model)->flat arrays plus metadata; model_from_state(state)->Model; neither performs IO/fit/solve",
+    "image_fields": [
+      "patient",
+      "native_ids tuple[str]",
+      "embeddings[N,768]",
+      "he_metadata[N,4 depth/anchor/tumor/stroma]",
+      "grid_coordinates[N,2]",
+      "optional source_pins mapping"
+    ],
+    "truth_fields": [
+      "patient",
+      "native_ids",
+      "y_fraction[N]",
+      "valid[N] bool"
+    ],
+    "role_rule": "Exact sorted unique nonempty tuple F; both mapping key sets exactly F; exact patient/nativeID/order joins; required valid n>=2; invalid NaN",
+    "deployment_exclusions": "Image contract rejects unknown truth/validity/library/count/query fields; no dataadapter/project-old-source import"
+  },
+  "frozen_configuration": {
+    "arms": [
+      "ALIGNED28",
+      "NATIVE28",
+      "EDGE_GAUSSIAN_FINITE",
+      "NEIGHBOR_GLOBAL_NATIVE_FINITE"
+    ],
+    "ordered_lambdas": [
+      0.01,
+      0.1
+    ],
+    "tuner": "root only; inner two slots, exact first-slot ties; outer selected lambda once",
+    "projection": "PCG64 seed42 C-row-major standard_normal(8,d)/sqrt(d), tanh; refit same definition inside each F; d0 z0",
+    "scaler": "ALL F patient-equal two-pass mean/variance full768+4; drop computed variance exactly0 only",
+    "response_scale": "F valid patient-equal SD floored1e-6",
+    "baseline": "xi=[x,meanALLx], free intercept, .01 full-slope ridge on y/sigma, in-sample residuals",
+    "landmark_max": 128,
+    "edge_per_patient_endpoint_max": 16,
+    "bandwidth": "Gaussian exp(-d2/(2h2)); h2=2 patient-equal ALL-F variance trace; context mean d2 over distinct contexts; zero block kernel1",
+    "energy": "Gaussian-only image-only ALL-F energy normalization, edge unordered pairs/native ALL-centered; exact28 block unchanged",
+    "native_graph": "Native-coordinate fourNN, undirected union, exact squared-distance native-ID ties, degree/max(1,N-1)",
+    "native_landmarks": "Sorted-patient round-robin global min-distance farthest, first lowest-ID firstpatient, exact (patient,ID) ties, skip exhausted",
+    "edge_landmarks": "Perpatient16x farthest exact ID; then canonical pair farthest modulo reversal, exact(patient,endpointIDs) ties",
+    "clip": "one final [0,1] clip; whole target image; report query never enters learner"
+  },
+  "equations": {
+    "aligned_pair": "htilde_ij=zi'A zj+(muALL-muV)'A(zj-zi); A=sum28 alpha_k E_k",
+    "decomposition": "mean_p[(n/m)||CV(TALL-r)||^2+cycle_energy/m]+lambda||alpha||2",
+    "candidate_moments": "S=sum(w w'),v=sum((r-rbar)w),qk=Ek'muALL;Hkl=n qk'S ql+.5tr(Ek'S El S);gk=n qk'v;patientdivide m then mean",
+    "native28": "Remove ONLY cycle Gram; identical28 TALL/nuisances/coefficient ridge",
+    "edge_kernel": "km/2*(k_iu*k_jv-k_iv*k_ju), equivalent /4 antisymmetric tensor projection",
+    "edge_factored": "column a_i b_j-b_i a_j; pairGram=(a_l'a_k)(b_l'b_k)-(a_l'b_k)(b_l'a_k); ALLpotential=meanALL(a)b-meanALL(b)a; validcentered cycle moments",
+    "edge_mixed_cycle": "(acprime*w)_a*(bcprime*w)_b-(acprime*w)_b*(bcprime*w)_a",
+    "native_control": "ALLcentered normalized projected Gaussian + exact28 TALL; validcentered n/m native loss",
+    "ridge": "(G+lambda I)coefficient=g",
+    "field": "b+sigma*TALL; clip once"
+  },
+  "structural_null_and_minimum_norm": {
+    "prospective_exact_function_quotient": "Exact zero endpoints and sign-equivalent unordered edge/context signatures; exact identical native product-Gaussian functions; all native rows/labels retained",
+    "full_span": "Complete unique-function Gram Cholesky L; W=L^-T; Wprime K W=I; raw landmark coefficients Wtheta; equal full RKHS inverse/Moore-Penrose span",
+    "zero_native_block": "Exact repeated projected rows center to0; exact0 ALL energy Gaussian contributes0; exact28 retained",
+    "forbidden": [
+      "jitter",
+      "eigenvalue cutoff",
+      "adaptive rank deletion",
+      "numerical null truncation",
+      "silent zero fallback",
+      "retry",
+      "tolerance change"
+    ],
+    "uncertified": "Nonstructural singular or residual-failing Gram raises NumericalUncertainty, UNKNOWN without capacity reduction"
+  },
+  "fresh_certificates": {
+    "tolerance": 1e-10,
+    "ridge": "finite matrix/RHS/coefficient; symmetry norm(M-MT)/max(1,normM)<=1e-10; fresh Cholesky SPD; norm(Mw-g)/(normM_F*normw+normg)<=1e-10",
+    "kernel": "finite/symmetry/freshCholesky; original triangular equation normalized residual; norm(WprimeKW-I)/max(1,sqrtL)<=1e-10",
+    "coefficient_and_failure": "NumericalUncertainty.diagnostics saves failed coefficient if available or explicit unavailable flag; whitening saved if residual fails after construction",
+    "intentional_failures": {
+      "count": 4,
+      "kind": [
+        "extraFtruth",
+        "forbiddenlambda",
+        "nativeIDorder",
+        "excludedcountfeature"
+      ],
+      "solve_or_coefficient_reached": false,
+      "failed_vectors": "NOT_CREATED_NO_REGENERATION"
+    },
+    "author_numerical_rejections": 0
+  },
+  "serialization_saved_objects": [
+    "F mean/scale/exactkeep/R/sigma/baseline intercept/slopes/certificate/software/source/image pins",
+    "landmark IDs/coordinates/context or descriptor blocks/Gram/fullwhitening/normalizedwhitening/bandwidths/energy/structural counts",
+    "correction coefficient/G/g/c0/certificate/fitroles/arm/lambda"
+  ],
+  "serialization_not_saved": [
+    "large baseline Gram",
+    "F native truth/validity",
+    "complete F image matrices",
+    "report vectors"
+  ],
+  "complexity": {
+    "kernel": "O(NL^2+L^3) moments/solve; O(NLd) featureconstruction; O(NL+L^2) extra storage",
+    "other_charged_work": "baseline/fullfeature/geometry/farthest-landmark construction separate source counters",
+    "no_production_dense_native_pair_gram_or_labels": true,
+    "resource_feasibility": "UNKNOWN; root only one later synthetic5fit fixture"
+  },
+  "counter_coverage": {
+    "observed": "callback/arm/construction-reuse/matmul-matvec dimensions/transform-projection-tanh/kernel-dist-exp/landmark-dist/neighbor-query-distance-mean/cholesky-triangular/forward-clip",
+    "opaque": "BLAS/LAPACK/cKDTree internals, NumPy reductions/broadcast temporaries, einsum optimizer instruction paths; fixed cycle multiplication count nominal",
+    "OS_peak": "not measured in author tinycheck; root resource dependency"
+  },
+  "test_invocation": {
+    "count": 1,
+    "command": "python tests/test_m1_aligned_relation_v1.py",
+    "exit": 0,
+    "tool_chunk_id": "0e5eaa",
+    "command_wall_seconds": 2.3804576,
+    "unittest_method_count": 1,
+    "unittest_reported_seconds": 0.08,
+    "log": {
+      "path": "work/d141_aligned_learner_v001/author_test_attempt001.log",
+      "sha256": "ce002864bf71fbfdff8ca6d33e2e39289685d027ceca132d2ec204409b69ea84",
+      "bytes": 2684
+    },
+    "preserved_executed_sources": [
+      {
+        "path": "work/d141_aligned_learner_v001/learner_attempt001.py",
+        "sha256": "8659471cdb0e64db94ac60f0e3504d0e3aa28b3085070b5ef58b6c5a81d35594",
+        "bytes": 36082
+      },
+      {
+        "path": "work/d141_aligned_learner_v001/test_attempt001.py",
+        "sha256": "32707a75ffa719854523da0c0dcd8f5652728e5360a3918131018d0b300246ef",
+        "bytes": 11734
+      }
+    ],
+    "actual_receipt": {
+      "callbacks": 12,
+      "checks": [
+        "full768+4 exact-zero drop, F-only PCG64/scales/shared baseline",
+        "aligned28 and Gaussian+exact28 pair-free statistics equal independent explicit-pair objectives/solves",
+        "full RKHS landmark norm and unaltered exact28 inclusion in both controls",
+        "whole image-only fields, raw cancellation, final one clip, saved-state exact reconstruction, truth rejection",
+        "native four-nearest-neighbor exact ties and undirected union",
+        "two-cluster exact native tie, three-code extra shrinkage, zero-mean null",
+        "d=0, zero edge function and constant native RKHS block retain rows and exact28",
+        "exact role join, ID-order join, frozen lambda and excluded count feature fail closed and count attempts"
+      ],
+      "counters": {
+        "accepted_baseline_fits": 2,
+        "accepted_correction_fits": 6,
+        "accepted_predictions": 10,
+        "arm_callback_ALIGNED28": 2,
+        "arm_callback_EDGE_GAUSSIAN_FINITE": 2,
+        "arm_callback_NATIVE28": 1,
+        "arm_callback_NEIGHBOR_GLOBAL_NATIVE_FINITE": 2,
+        "arm_statistics_constructions": 6,
+        "baseline_context_dot_multiply_adds": 50,
+        "baseline_fit_callbacks": 5,
+        "callbacks_started": 12,
+        "candidate_basis_contractions": 43008,
+        "candidate_cycle_contractions": 8,
+        "candidate_cycle_nominal_multiplications": 25690112,
+        "cholesky_calls": 10,
+        "cholesky_dimension_cubes": 324429,
+        "correction_fit_callbacks": 7,
+        "dense_matmul_calls": 157,
+        "dense_matmul_multiply_adds": 473031,
+        "dense_matvec_calls": 46,
+        "dense_matvec_multiply_adds": 13391,
+        "edge_factored_gram_calls": 4,
+        "failed_baseline_fits": 3,
+        "failed_correction_fits": 1,
+        "field_clip_elements": 74,
+        "image_transform_calls": 14,
+        "image_transform_elements": 75269,
+        "image_transform_rows": 97,
+        "kernel_distance_elements": 54915,
+        "kernel_exp_elements": 8651,
+        "landmark_cholesky_calls": 3,
+        "landmark_distance_elements": 13100,
+        "neighbor_exact_distance_elements": 388,
+        "neighbor_mean_elements": 2088,
+        "neighbor_radius_queries": 45,
+        "neighbor_tree_builds": 7,
+        "neighbor_tree_queries": 45,
+        "patient_correction_moment_calls": 12,
+        "point_landmark_candidates": 13,
+        "prediction_calls": 11,
+        "prediction_rows": 74,
+        "projection_draws": 40,
+        "spd_solve_calls": 7,
+        "tanh_elements": 776,
+        "triangular_solve_calls": 17,
+        "triangular_solve_dimension_cubes": 17823,
+        "triangular_solve_dimension_squares": 15452
+      },
+      "independent_linear_solve_oracles": 2,
+      "scientific_utility": "NOT_TESTED",
+      "software": {
+        "numpy": "2.4.6",
+        "python": "3.12.5",
+        "random": "PCG64/standard_normal/C-row-major/seed42",
+        "scipy": "1.16.3"
+      },
+      "unittest_success": true
+    },
+    "oracle_coverage": "Two independent tiny explicit-pair normal solves (candidate/edge). Native Gaussian entire Gram not solved by a third oracle; norm/exact28/residual/forward checked."
+  },
+  "actual_budget": {
+    "callbacks": 12,
+    "callback_allocation": 12,
+    "baseline_attempts": 5,
+    "baseline_accepted": 2,
+    "baseline_intentional_contract_rejected": 3,
+    "correction_attempts": 7,
+    "correction_accepted": 6,
+    "correction_intentional_contract_rejected": 1,
+    "independent_linear_solve_oracles": 2,
+    "oracle_allocation": 2,
+    "shared_computational_repairs": 0,
+    "author_fit_oracle_remaining": 0,
+    "accepted_small_forwards": 10,
+    "intentionally_rejected_small_prediction": 1,
+    "resource_invocations": 0,
+    "real_payloads": 0,
+    "old_source_test_validator_invocations": 0,
+    "web_queries_downloads_installs_scientific_invocations": 0
+  },
+  "limitations": [
+    "Artificial computational behavior only; real utility UNKNOWN",
+    "Finite nonlinear control capacity and normalized prior differ from exact28; no infinite/dense/official reproduction or matched effective capacity claim",
+    "Root source acceptance/one RESOURCE/final independent review/privatefreeze/new sciencecard remain dependencies",
+    "Adaptive one-source patient independence/pretraining unverified; ncal0/no confirmation/physical assay cost/fullN3/journal grade",
+    "All original failures/closed budgets/ROW provenance/C-H unavailability/finalmainline/materialscope/automation boundaries preserved"
+  ],
+  "artifact_md": {
+    "path": "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_LEARNER_IMPLEMENTATION_v001.md",
+    "sha256": "d8b86b5efe60f605d7448f64aa996f6033996f826d6c4b3ef1f5ccd361f8f596",
+    "bytes": 14491
+  },
+  "freeze": {
+    "source_and_test_modified_after_execution": false,
+    "pending_author_writes_after_pair": 0,
+    "root_plus_independent_source_acceptance": "PENDING",
+    "scientific_utility": "UNKNOWN"
+  }
+}

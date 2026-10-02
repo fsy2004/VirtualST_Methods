@@ -1,0 +1,477 @@
+{
+  "schema": 1,
+  "record_id": "ALIGNED_RELATION_DATA_IMPLEMENTATION_001",
+  "recorded_utc": "2026-10-02T03:42:56.5334290Z",
+  "status": "FROZEN_SOURCE_5_MOCK_PASS_1_PRESERVED_FIXTURE_EXPECTATION_ERROR_ACCEPTANCE_PENDING",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "root_owner": "01a0f8b4-ad43-7ec2-b3fc-a6fc11a64087",
+  "author": "/root/aligned_relation_data",
+  "model": {
+    "fallback": false,
+    "runtime_identity": "UNAVAILABLE",
+    "requested": "gpt-6.1-sol / ultra"
+  },
+  "software": {
+    "numpy": "2.4.6",
+    "python": "3.12.5",
+    "scipy_installed_not_imported": "1.16.3",
+    "pandas_installed_not_imported": "2.3.3"
+  },
+  "entry_private_identity_parent_reported": {
+    "author_independent_Git_verification": false,
+    "commit": "ef220f28ef9fd024d4c3762b41a12df5004c8092",
+    "api_v011_prefix": "5e938e05",
+    "tree": "70a86f07448c2af585462c7ea8231139d7eec375"
+  },
+  "read_depth": {
+    "input_JSON": "Operative fields untruncated, complete metadata file parsed; bulk270 pins and baseline/stat catalogs consumed as opaque metadata, not all visually displayed",
+    "DECISIONS": "D034 and complete latestD141",
+    "PLAN": "Entire current4.77 separate untruncated display before edits",
+    "input_MD": "Entire40b3a0dd",
+    "aligned_revision_MD": "Entirec19bd649",
+    "AGENTS": "Entire text read untruncated; final standalone reread",
+    "USER_RESEARCH_PROMPT": "Entire separate untruncated display before edits",
+    "aligned_revision_JSON": "Operative fields untruncated; source_exposure/assignment bulk omitted from display but whole metadata parsed",
+    "old_sources": "Entire m1_her2st_data, m1_soft_reference_data, m1_tumor_distance texts; selected schema/reader/BFS/measurement/writer excerpts from remaining source; no invocation",
+    "working_release": "Entire JSON e0070c18 untruncated",
+    "STATE": "Operative checkpoint and historical partial display; no full-state claim"
+  },
+  "API": {
+    "image": "patient,native_ids tuple[str],embeddings[N,768],he_metadata[N,4] depth/anchor/tumor/stroma,grid_coordinates[N,2]",
+    "row_field": "np.ndarray completefloat64 savedouterclip[N]",
+    "constructor": "AlignedRelationData(root,contract,release=None,ledger=None)",
+    "build_contract": "Pure metadata assembly; no payload read",
+    "evaluation_truth": "Explicitouter_evaluationpurpose held",
+    "fit_truth": "Exactcanonical F6/F7 only -> exactF keyed pure truth mappings",
+    "stats": "Detachedcounters/events/failedsources/contractidentity",
+    "report": "Separatepatient/operator/availability/fullsavedobservation",
+    "validate_contract": "Opaque roles/source/catalog/order/target/software validation only",
+    "tuner_truth": "Explicittunerpurpose B1whenheldA1 otherwiseA1",
+    "truth_keys": [
+      "patient",
+      "native_ids",
+      "y_fraction",
+      "valid"
+    ]
+  },
+  "source_contract": {
+    "truth_cache": "One decodeperpatient;everyreturnexplicitpurpose/exactF/recipientprovenance",
+    "schema": 1,
+    "card": null,
+    "sections": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "E1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "image_boundary": "NoRNA/validity/countpresence/library/operator/querya",
+    "synthetic_release_kind": "ALIGNED_RELATION_SYNTHETIC_IO_RELEASE_V1",
+    "kind": "ALIGNED_RELATION_DATA_CONTRACT_V1",
+    "native_N": {
+      "A1": 348,
+      "B1": 295,
+      "C1": 177,
+      "D1": 309,
+      "E1": 587,
+      "F1": 691,
+      "G2": 467,
+      "H1": 613
+    },
+    "real_card_fields": [
+      "kind",
+      "payload_release",
+      "data_contract_sha256",
+      "software_versions",
+      "input_locks",
+      "source_locks"
+    ],
+    "roles": [
+      {
+        "held": "A1",
+        "tuner": "B1",
+        "inner": [
+          "C1",
+          "D1",
+          "E1",
+          "F1",
+          "G2",
+          "H1"
+        ],
+        "outer": [
+          "B1",
+          "C1",
+          "D1",
+          "E1",
+          "F1",
+          "G2",
+          "H1"
+        ]
+      },
+      {
+        "held": "B1",
+        "tuner": "A1",
+        "inner": [
+          "C1",
+          "D1",
+          "E1",
+          "F1",
+          "G2",
+          "H1"
+        ],
+        "outer": [
+          "A1",
+          "C1",
+          "D1",
+          "E1",
+          "F1",
+          "G2",
+          "H1"
+        ]
+      },
+      {
+        "held": "C1",
+        "tuner": "A1",
+        "inner": [
+          "B1",
+          "D1",
+          "E1",
+          "F1",
+          "G2",
+          "H1"
+        ],
+        "outer": [
+          "A1",
+          "B1",
+          "D1",
+          "E1",
+          "F1",
+          "G2",
+          "H1"
+        ]
+      },
+      {
+        "held": "D1",
+        "tuner": "A1",
+        "inner": [
+          "B1",
+          "C1",
+          "E1",
+          "F1",
+          "G2",
+          "H1"
+        ],
+        "outer": [
+          "A1",
+          "B1",
+          "C1",
+          "E1",
+          "F1",
+          "G2",
+          "H1"
+        ]
+      },
+      {
+        "held": "E1",
+        "tuner": "A1",
+        "inner": [
+          "B1",
+          "C1",
+          "D1",
+          "F1",
+          "G2",
+          "H1"
+        ],
+        "outer": [
+          "A1",
+          "B1",
+          "C1",
+          "D1",
+          "F1",
+          "G2",
+          "H1"
+        ]
+      },
+      {
+        "held": "F1",
+        "tuner": "A1",
+        "inner": [
+          "B1",
+          "C1",
+          "D1",
+          "E1",
+          "G2",
+          "H1"
+        ],
+        "outer": [
+          "A1",
+          "B1",
+          "C1",
+          "D1",
+          "E1",
+          "G2",
+          "H1"
+        ]
+      },
+      {
+        "held": "G2",
+        "tuner": "A1",
+        "inner": [
+          "B1",
+          "C1",
+          "D1",
+          "E1",
+          "F1",
+          "H1"
+        ],
+        "outer": [
+          "A1",
+          "B1",
+          "C1",
+          "D1",
+          "E1",
+          "F1",
+          "H1"
+        ]
+      },
+      {
+        "held": "H1",
+        "tuner": "A1",
+        "inner": [
+          "B1",
+          "C1",
+          "D1",
+          "E1",
+          "F1",
+          "G2"
+        ],
+        "outer": [
+          "A1",
+          "B1",
+          "C1",
+          "D1",
+          "E1",
+          "F1",
+          "G2"
+        ]
+      }
+    ],
+    "actual_numerical_availability": "UNKNOWN",
+    "real_release_kind": "ALIGNED_RELATION_NEW_CARD_RELEASE_V1",
+    "synthetic_directory": "work/aligned_relation_data_v1",
+    "baseline_source_config": "f79d1d9ee24a6a930b56527cc422a537c6f3f2ee4b3b9296078a4e5103df94c9",
+    "ROW_order_coverage": "Frozenoriginalsource/encoder/geometrylineage;packetdoesnotindependentlysaveIDs",
+    "ROW_policy": [
+      "ROW_RESIDUAL",
+      0.5,
+      0.01
+    ],
+    "target_report_join": "Originala[need]@reportunits[need]andoriginalvariance exact; no5000*(a@(z/5000))identityclaim",
+    "target": "5000*(CD3D+TRAC)/wholecatalog THEN /5000, native source-order denominator values.sum, finite2markers+finite total>1, invalidNaN"
+  },
+  "mock_commands": [
+    {
+      "scientific_fits": 0,
+      "version": 1,
+      "log": "work/aligned_relation_data_v1_mock_command_v001.txt",
+      "mock_callbacks": 0,
+      "command": "python -m unittest tests.test_m1_aligned_relation_data_v1 -v",
+      "outcome": "ENTRY_MODULE_NOT_FOUND_BEFORE_SOURCE_IMPORT"
+    },
+    {
+      "unittest_body_seconds": 0.519,
+      "version": 2,
+      "log": "work/aligned_relation_data_v1_mock_command_v002.txt",
+      "outcome": "5PASS_1ERROR",
+      "native_thread_env": 1,
+      "OS_peak_memory_bytes": null,
+      "wrapper_wall_seconds": 1.6574235,
+      "command": "python -m unittest discover -s tests -p test_m1_aligned_relation_data_v1.py -v",
+      "CPU_seconds": null,
+      "actual_callbacks": 6
+    }
+  ],
+  "callback_results": [
+    {
+      "scope": "absentrelease/exactF/roles/software/outerROWrole",
+      "status": "PASS",
+      "id": 1
+    },
+    {
+      "scope": "nativeorder/full768/HEmetadata/readonly/imageonly",
+      "status": "PASS",
+      "id": 2
+    },
+    {
+      "scope": "wholecatalog/twostagefloatingtarget/lowmissingvalidity/cost/originaltargetjoin",
+      "status": "PASS",
+      "id": 3
+    },
+    {
+      "scope": "all8/F6/F7/tuner/evaluator/distinctpurpose/cache",
+      "status": "PASS",
+      "id": 4
+    },
+    {
+      "scope": "order/catalog/NPZkey/duplicateRNAIDfailure/noimplicitretry",
+      "status": "PASS",
+      "id": 5
+    },
+    {
+      "not_reached": "IntendedpayloadSHAmismatch/reader_failurecounterandtrailingfixturecapassertions",
+      "reached": "ROWcompleteclippedfieldreuseaccepted;conflictingduplicatepathidentityrejectedpre-reader",
+      "id": 6,
+      "status": "ERROR_PRESERVED",
+      "classification": "Testexpectation/fixtureboundarydefect;noobservedreaderfault",
+      "root_disposition": "Preservenegative/nosourcerepairorauthorreplay;independentreviewmayallocateessentialadversary"
+    }
+  ],
+  "actual_counts": {
+    "actual_HER2ST_RNA_payload": 0,
+    "old_validator_calls": 0,
+    "core_or_old_source_edits": 0,
+    "callbacks_error": 1,
+    "replays": 0,
+    "callbacks_passed": 5,
+    "web_queries": 0,
+    "real_encoder_NPZ": 0,
+    "scientific_or_learner_fits": 0,
+    "real_geometry_JSON": 0,
+    "Git_calls_or_mutations": 0,
+    "downloads": 0,
+    "RESOURCE_invocations": 0,
+    "old_scientific_imports_or_invocations": 0,
+    "shared_computational_repairs": 0,
+    "postfailure_executed_source_or_test_edits": 0,
+    "author_mock_callbacks": 6,
+    "author_max": 6,
+    "installs": 0,
+    "linear_oracles": 0
+  },
+  "fixtures": {
+    "files": [
+      {
+        "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/aligned_relation_data_v1/card.json",
+        "bytes": 1129,
+        "sha256": "9d22a7dbc78ab94cb480306e6474166a21efb1b191180f9f767836b504458d63"
+      },
+      {
+        "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/aligned_relation_data_v1/counts_duplicate.tsv",
+        "bytes": 49,
+        "sha256": "44b4d4fa2382c4d85215435067d7c0e51e9dfdb8ec3d6c5958c2e43de4f8c97d"
+      },
+      {
+        "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/aligned_relation_data_v1/counts.tsv",
+        "bytes": 61,
+        "sha256": "799f26a6d585630fbdb926a80175bb2e49492c2b8e3525c16bbcb9d3d45e3f78"
+      },
+      {
+        "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/aligned_relation_data_v1/encoder_missing_key.npz",
+        "bytes": 718,
+        "sha256": "02f8da74bf6567af6a6bed0d91d30f6cb89606ef2ab243514105e58435b28af5"
+      },
+      {
+        "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/aligned_relation_data_v1/encoder.npz",
+        "bytes": 922,
+        "sha256": "54fc447cd93b31bafb43d0a0cc3d88b7b8f532f769309004d9100367ce1fe585"
+      },
+      {
+        "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/aligned_relation_data_v1/geometry_bad_order.json",
+        "bytes": 670,
+        "sha256": "d015c2f054517d9c8ffcee966bc978fd3d3cc14d038e96a92e7a6d41f11e960c"
+      },
+      {
+        "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/aligned_relation_data_v1/geometry.json",
+        "bytes": 670,
+        "sha256": "06ef81add5815aa8def023079cebabc61f2a2382cb89d48e93dc8a14f7b641b2"
+      },
+      {
+        "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/aligned_relation_data_v1/measurement.json",
+        "bytes": 3379,
+        "sha256": "66ebbb0fb816decfa4c56a8fa61a73b277d658ce8801428fa0106d1e28c7bfb9"
+      },
+      {
+        "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/aligned_relation_data_v1/row.json",
+        "bytes": 56,
+        "sha256": "32509e9d156085865b7996b16399063c604742ab5575d99d7ccec9cee97e1cb1"
+      },
+      {
+        "path": "C:/Users/fsy/Desktop/VirtualST_Methods/work/aligned_relation_data_v1/row.npz",
+        "bytes": 440,
+        "sha256": "115416aaa70d47f05c905a72c634dceedc1573abadedae57fc3506789a31e84f"
+      }
+    ],
+    "caps": {
+      "bytes": 1048576,
+      "files": 12
+    },
+    "distinct_container_files": 10,
+    "fullNresource": false,
+    "aggregate_bytes": 8094.0,
+    "all8shared_generic_files": true,
+    "N": 4
+  },
+  "reader_instrumentation": {
+    "passing_target_mock": {
+      "npz_arrays_read": 4,
+      "csv_header_columns": 4,
+      "csv_cells_parsed": 12,
+      "reader_files": 5,
+      "npz_containers": 1,
+      "csv_rows": 3,
+      "csv_denominator_cells_summed": 12,
+      "reader_bytes": 6161
+    },
+    "NPZ": "keysdiscovered/keysread/dtype/shape/arraybytes/rows/columns",
+    "cache": "distinctpurpose/F/recipienttruthrequests/cachehits/nativeandcountorderhash",
+    "real_cost_coverage": "NONE;smallsyntheticIOisnotfullNortheONElearnerRESOURCE",
+    "actual_source": "openattempts/files/bytes/SHA/purpose;source-lockbytesseparate",
+    "CSV": "decodedbytes/catalogcolumns/rows/cellsparsed/denominatorcellssummed",
+    "JSON": "parses/recursivekeycounts",
+    "known_storage_metadata": "DeclaredrealRNA8,418,397B/encoder10,019,569B/geometry2,041,304B;notreadormeasuredbythisauthor"
+  },
+  "artifact_pins": [
+    {
+      "path": "src/m1_aligned_relation_data_v1.py",
+      "bytes": 27430,
+      "sha256": "baa03e13d17d39f1c7bb53b2ec819a4e2120b99bbb0f22c8da58045e761641b4"
+    },
+    {
+      "path": "tests/test_m1_aligned_relation_data_v1.py",
+      "bytes": 10641,
+      "sha256": "571c4142f880e8f803b6e44a76d77fc5c904acdbacbbf4bb4f0c47d979caa01f"
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_DATA_IMPLEMENTATION_v001.md",
+      "bytes": 11222,
+      "sha256": "9135e5f4d30787e045af69369e6079899a8882886525069a0340f63d9d50ecdd"
+    },
+    {
+      "path": "work/aligned_relation_data_v1_mock_command_v001.txt",
+      "bytes": 862,
+      "sha256": "9cad02ae6f40754e0a7544177b218b1d25ef5f566c871537a2e22e067978ca17"
+    },
+    {
+      "path": "work/aligned_relation_data_v1_mock_command_v002.txt",
+      "bytes": 2150,
+      "sha256": "8960b79854295e8fc6cbeb789ec79bd5c868f62fa05e4bd887660113c2853518"
+    }
+  ],
+  "dependencies": [
+    "Rootintegrationandexactsourceintake",
+    "Finalindependentsourcereview/correctlytargetedadversaryifessential",
+    "ONErootengineeringRESOURCE/capsacceptance",
+    "ExactprivatesourceandNEWcardlocks",
+    "ExplicitONErealreleasebeforeactualpayloadvalidation"
+  ],
+  "scope_retained": "All8/fixedV6/CD3D+TRACwholecatalog/finalclip/C1H1unavailable/oldnegativesandclosedallowances;no newproposal/menu/target/tolerance/gatechange;ncal0/no confirmation/physicalcost/fullN3",
+  "freeze": {
+    "pending_writes": 0,
+    "source_test_frozen_after_negative": true,
+    "json_self_pin": "Notselfembedded;rootfinalbytepin",
+    "source_acceptance": "PENDING"
+  }
+}

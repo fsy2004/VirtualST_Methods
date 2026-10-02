@@ -320,3 +320,13 @@ workstreams/method_innovation/post_guarded_entry_20261002/*.md -text whitespace=
 
 # Frozen D140 competition receipt retains its historical terminal blank line.
 workstreams/method_innovation/post_guarded_entry_20261002/ROOT_COMPETITION_REFRESH_v001.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# D141 native aligned source/test bytes remain exact across private sync.
+src/m1_aligned_relation*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+src/run_m1_aligned_relation*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+tests/test_m1_aligned_relation*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# D142 exact frozen independent review source; retain historical terminal blanks.
+workstreams/method_innovation/post_guarded_entry_20261002/*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_FINAL_SOURCE_REVIEW_v001.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+archive/20261001_method_reconstruction/gitattributes_before_D142.txt -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof

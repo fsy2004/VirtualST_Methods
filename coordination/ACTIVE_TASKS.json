@@ -1,7 +1,7 @@
 {
   "schema": "virtualst.active_tasks.v1",
   "updated_date": "2026-10-02",
-  "note": "D141ONEprovisionalalignedrelation/NEWengineeringrelease/realutilityUNKNOWN; alloldsourcecardsbudgetsclosed andhistoricalagentsretained.",
+  "note": "Exact source/caps accepted;32callbacks4oracles2repairs/ONE5fitRESOURCE exhausted; actualcard/science0, saved-auditNULL.",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
   "hub": {
     "id": "01a0f8b4-ad43-7ec2-b3fc-a6fc11a64087",
@@ -17,7 +17,20 @@
     "activation": "ACTUAL_TRANSFER_COMPLETE_MESSAGE_ONLY",
     "transfer": "coordination/hub/N3_PRINCIPAL_TRANSFER_v005.json"
   },
-  "active": [],
+  "active": [
+    {
+      "agent": "/root/aligned_card_metadata_review",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "status": "READONLY_READY_WAITING_NEW_CARD_SOURCE_PRIVATE_PROOF",
+      "scope": [
+        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_CARD_METADATA_REVIEW_v001.md",
+        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_CARD_METADATA_REVIEW_v001.json",
+        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_CARD_METADATA_REVIEW_v001.py"
+      ],
+      "numerical_allowance": 0
+    }
+  ],
   "frozen": [
     {
       "id": "01a0d6d3-336f-73f0-a5ac-e74e7b11c480",
@@ -232,6 +245,43 @@
       "id": "01a0f310-db0c-7612-9c55-491e8ed6403a",
       "scope": "All D108-D111 science/core/Git after explicit v004 release; only final handoff/Git permitted before release",
       "status": "FROZEN_EXPLICIT_TRANSFER_COMPLETE_NO_FURTHER_WRITES"
+    },
+    {
+      "agent": "/root/aligned_relation_learner",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "status": "FINAL_FROZEN_PENDING_WRITES_ZERO",
+      "scope": [
+        "src/m1_aligned_relation_v1.py",
+        "tests/test_m1_aligned_relation_v1.py",
+        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_LEARNER_IMPLEMENTATION_v001.md",
+        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_LEARNER_IMPLEMENTATION_v001.json"
+      ]
+    },
+    {
+      "agent": "/root/aligned_relation_data",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "status": "FINAL_FROZEN_PENDING_WRITES_ZERO",
+      "scope": [
+        "src/m1_aligned_relation_data_v1.py",
+        "tests/test_m1_aligned_relation_data_v1.py",
+        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_DATA_IMPLEMENTATION_v001.md",
+        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_DATA_IMPLEMENTATION_v001.json"
+      ]
+    },
+    {
+      "agent": "/root/aligned_final_source_review",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "status": "FINAL_FROZEN_PENDING_WRITES_ZERO",
+      "scope": [
+        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_FINAL_SOURCE_REVIEW_v001.md",
+        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_FINAL_SOURCE_REVIEW_v001.json",
+        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_FINAL_SOURCE_REVIEW_v001.py"
+      ],
+      "dispatch_tool_accepted": true,
+      "runtime_identity": "UNAVAILABLE"
     }
   ],
   "sidebar_section": "24e5a793-f3cd-4b58-813a-5197171c5776",
@@ -427,35 +477,31 @@
   },
   "current_scoped_agents": [
     {
-      "agent": "/root/post_guarded_native_relation",
+      "agent": "/root/aligned_relation_learner",
       "model": "gpt-6.1-sol",
       "effort": "ultra",
-      "status": "FINAL_FROZEN_PENDING_WRITES_ZERO",
-      "scope": "post_guarded_entry_20261002/LANE_A_REVISION_v001 pair only; originalsimmutable"
+      "status": "ACTIVE_NEW_ENGINEERING_DISJOINT_SOURCE",
+      "scope": [
+        "src/m1_aligned_relation_v1.py",
+        "tests/test_m1_aligned_relation_v1.py",
+        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_LEARNER_IMPLEMENTATION_v001.md",
+        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_LEARNER_IMPLEMENTATION_v001.json"
+      ]
     },
     {
-      "agent": "/root/post_guarded_field_estimator",
+      "agent": "/root/aligned_relation_data",
       "model": "gpt-6.1-sol",
       "effort": "ultra",
-      "status": "FINAL_FROZEN_PENDING_WRITES_ZERO",
-      "scope": "post_guarded_entry_20261002/LANE_B_ORIGINAL_v001 pair"
-    },
-    {
-      "agent": "/root/post_guarded_input_metadata",
-      "model": "gpt-6.1-sol",
-      "effort": "ultra",
-      "status": "FINAL_FROZEN_PENDING_WRITES_ZERO",
-      "scope": "post_guarded_entry_20261002/INPUT_METADATA_AVAILABILITY_v001 pair"
-    },
-    {
-      "agent": "/root/post_guarded_critic_evaluator",
-      "model": "gpt-6.1-sol",
-      "effort": "ultra",
-      "status": "FINAL_FROZEN_PENDING_WRITES_ZERO",
-      "scope": "post_guarded_entry_20261002/INDEPENDENT_CRITIC_EVALUATOR_v001 pair"
+      "status": "ACTIVE_NEW_ENGINEERING_DISJOINT_SOURCE",
+      "scope": [
+        "src/m1_aligned_relation_data_v1.py",
+        "tests/test_m1_aligned_relation_data_v1.py",
+        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_DATA_IMPLEMENTATION_v001.md",
+        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_DATA_IMPLEMENTATION_v001.json"
+      ]
     }
   ],
-  "updated_utc": "2026-10-02T03:15:50.367661+00:00",
+  "updated_utc": "2026-10-02T03:23:49.298535+00:00",
   "historical_active_before_d140": {
     "path": "archive/20261001_method_reconstruction/ACTIVE_TASKS_before_D140.json",
     "sha256": "b92033452399a289f61ef7c7d4896726c8ef9cfbf251ae4f5fa93c4fb7ecfbf5",
@@ -470,13 +516,13 @@
     "root_metadata_writer_incident": "work/research_20261002/root_guarded/intake_status_writer_incident_v001.json"
   },
   "post_guarded_sole_revision_release": "workstreams/method_innovation/post_guarded_entry_20261002/CRITIC_ADOPTION_REVISION_RELEASE_v001.json",
-  "phase": "D141_ALIGNED_RELATION_WORKING_NEW_ENGINEERING_SOURCE_PENDING_DISPATCH",
-  "plan_version": "4.77",
-  "plan_sha256": "b4ae5f72f0033f7e69ae9fb8e873fe78250c36861c51dc80b8dc9560b5744ee1",
+  "phase": "D142_SOURCE_ACCEPTED_NEW_CARD_PENDING",
+  "plan_version": "4.78",
+  "plan_sha256": "3857034cc0bfe39c0ea034a1d7b38fa016d57a744605c800e9194a4a6c7bb6d1",
   "latest_recovery": {
-    "path": "manifests/context_recovery_hub_v104.json",
-    "sha256": "a7f175ecb12e9af9ab5ab12fcc9e00e4b11012ca7c42547421ee986857ea8bea",
-    "bytes": 3375
+    "path": "manifests/context_recovery_hub_v106.json",
+    "sha256": "ca900bb9183291f6fe410f117eaca18d441a7d7ee18e3f15f8dc30a6b1034ebb",
+    "bytes": 4669
   },
   "post_guarded_sole_revision_intake": {
     "path": "workstreams/method_innovation/post_guarded_entry_20261002/REVISION_INTAKE_v001.json",
@@ -491,7 +537,7 @@
   "current_round": "ALIGNED_RELATION_NEW_FINITE_ESTIMATOR_ENGINEERING",
   "working_selection": "ONE_PROVISIONAL_ALIGNED_RELATION_UTILITY_UNKNOWN",
   "scientific_jobs": [],
-  "pending_actor": "ROOT_PRIVATE_SCOPE_SYNC_THEN_DISJOINT_AUTHOR_DISPATCH",
+  "pending_actor": "ROOT_PRIVATE_SOURCE_AND_NEW_CARD",
   "new_engineering_budget": {
     "packages": 1,
     "small_fit_mock_callbacks_max": 32,
@@ -528,12 +574,20 @@
     "RESOURCE_release": "Requires exactsourcefreeze/root explicit fixture invocation; noauthorfixture/implicitfullNtest",
     "real_input_payloads_RNA_encoder_geometry": 0,
     "new_web_queries": 0,
-    "future_real_fit_max_derivation": 135,
-    "candidatefirst_derivation": 45,
-    "real_caps": null,
+    "future_real_fit_max_derivation": 103,
+    "candidatefirst_derivation": 37,
+    "real_caps": "protocols/M1_ALIGNED_RELATION_REAL_CAPS_v002.json",
     "real_card": null,
     "scientific_invocations_released": 0,
-    "saved_audit_budget": null
+    "saved_audit_budget": null,
+    "actual_final_counts": {
+      "callbacks": 32,
+      "oracles": 4,
+      "repairs": 2,
+      "RESOURCE_invocations": 1,
+      "RESOURCE_fit_callbacks": 5,
+      "remaining_all": 0
+    }
   },
   "text_round_actual_counts": {
     "originals": 2,
@@ -543,10 +597,10 @@
     "working_selections": 1,
     "max_working_selections": 1
   },
-  "sync_status": "SOURCE_CARD_PRIVATE_CA2_VERIFIED_POSTRUN_TEXT_D141_METADATA_PENDING_INSPECTED_SYNC",
-  "current_decision": "D141",
-  "latest_decision": "D141",
-  "next_action": "Rootinspectedclosure/text private sync whileallwritersfrozen -> disjointNEWlearner/data author dispatch androotrunner withinNEWengineeringbudget; realcaps/cardNULL",
+  "sync_status": "D141wholeplan/closedrun/text/exactprivatev011_verified; currentNEWengineeringwritesnotyetfrozen",
+  "current_decision": "D142",
+  "latest_decision": "D142",
+  "next_action": "Actual exactprivateSOURCEv012 -> NEWcard then independentmetadataONLY -> exactprivateCARDv013 -> explicit ONEscience release",
   "historical_text_round_completed_before_D141": [
     {
       "agent": "/root/post_guarded_native_relation",
@@ -578,16 +632,51 @@
     }
   ],
   "pending_agents_or_runs": [],
-  "pending_actors": [],
+  "pending_actors": [
+    "root_source_private_sync",
+    "independent_card_metadata_when_card_exists"
+  ],
   "d141": {
-    "status": "ONE_PROVISIONAL_ALIGNED_RELATION_NEW_ENGINEERING_PENDING_DISPATCH",
+    "status": "COMPLETE_SOURCE_ENGINEERING_ALL_ALLOWANCES_EXHAUSTED",
     "selection_release": "workstreams/method_innovation/post_guarded_entry_20261002/WORKING_SELECTION_IMPLEMENTATION_RELEASE_v001.json",
-    "actual_callbacks": 0,
-    "actual_oracles": 0,
-    "actual_repairs": 0,
-    "RESOURCE_actual_invocations": 0,
+    "actual_callbacks": 32,
+    "actual_oracles": 4,
+    "actual_repairs": 2,
+    "RESOURCE_actual_invocations": 1,
     "real_caps": null,
     "real_card": null,
     "scientific_invocations": 0
-  }
+  },
+  "implementation_dispatch": {
+    "path": "workstreams/method_innovation/post_guarded_entry_20261002/IMPLEMENTATION_DISPATCH_v001.json",
+    "sha256": "64154224de4ef512fe7879439315f492ab2a7f9e1108fdd33add8d98c5802eca",
+    "bytes": 2613
+  },
+  "last_verified_sync": {
+    "commit": "ef220f28ef9fd024d4c3762b41a12df5004c8092",
+    "tree": "70a86f07448c2af585462c7ea8231139d7eec375",
+    "private": true,
+    "receipt": "coordination/hub/METHOD_RECONSTRUCTION_PRIVATE_SYNC_v011.json"
+  },
+  "d142": {
+    "source_adoption": {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/FINAL_SOURCE_ADOPTION_v001.json",
+      "sha256": "8857258374171aa490d48b7b0f32334c46a2bddfb9968af7fd7851b9e040f7c8",
+      "bytes": 21754
+    },
+    "actual_callbacks": 32,
+    "actual_oracles": 4,
+    "actual_repairs": 2,
+    "RESOURCE_actual_invocations": 1,
+    "RESOURCE_fits": 5,
+    "real_caps": {
+      "path": "protocols/M1_ALIGNED_RELATION_REAL_CAPS_v002.json",
+      "sha256": "b76d7ea7be24b3d207f21fc9833457b5e1c6a2e3498f13e15ad0210154dadafa",
+      "bytes": 7139
+    },
+    "real_card": null,
+    "scientific_invocations": 0,
+    "saved_audit_budget": null
+  },
+  "ordinary_metadata_reconciliation_incident": "Earlier writer encountered HUB_STATUS without frozen key after saving ACTIVE_TASKS; idempotent setdefault reconciliation completed; zero numerical/scientific action."
 }

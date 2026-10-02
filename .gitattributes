@@ -313,3 +313,10 @@ tests/test_m1_guarded_mean_runner.py -text whitespace=blank-at-eol,space-before-
 # D139 exact attribute and final frozen review bytes.
 .gitattributes -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 workstreams/method_innovation/post_relative_risk_20261002/GUARDED_MEAN_FINAL_SOURCE_REVIEW_v001.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# D140 closed saved-audit and new independent text records retain exact bytes.
+workstreams/method_innovation/post_relative_risk_20261002/GUARDED_MEAN_SAVED_AUDIT_v002.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+workstreams/method_innovation/post_guarded_entry_20261002/*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Frozen D140 competition receipt retains its historical terminal blank line.
+workstreams/method_innovation/post_guarded_entry_20261002/ROOT_COMPETITION_REFRESH_v001.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof

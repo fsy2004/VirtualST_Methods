@@ -1,0 +1,286 @@
+{
+  "schema": 1,
+  "record_id": "D139_GUARDED_ACTUAL_FAILURE_TEXT_ROUTE_REVIEW_001",
+  "recorded_utc": "2026-10-02T01:11:06.9892261Z",
+  "status": "CLOSE_THIS_COMPUTATIONAL_ENTRY_EFFICACY_UNKNOWN",
+  "role": "Same ONE independent reviewer, finite text-only actualfailure route review; no new method/critic generation",
+  "requested_model": "gpt-6.1-sol / ultra",
+  "independent_runtime_identity": "UNAVAILABLE",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "recovery": {
+    "entire_mandate": true,
+    "entire_current_PLAN4_75": true,
+    "truncation_recovered": true,
+    "operative_STATE_latest_D139_read": true,
+    "Git_status_read": true,
+    "core_plan_edits": 0,
+    "observation": "Current frozen PLAN/STATE pendingoperational text predates actualEXIT1; actualresult supersedes pendingstatus, no coreedit until auditcloses"
+  },
+  "source_exposure_journal": [
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "read_depth": "Entire160line mandate"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "0badb016c174e6c5c648c962421bd2af9b551c0bc85820f8b0d225fa755f0bae",
+      "read_depth": "Entire4.75/102lines, boundedsegments and truncatedL2 explicitly recovered"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "989411bfada14003e83ef03ddfbad015b948dd0dd334e9eefb2b40161a43266b",
+      "read_depth": "Operative first7lines"
+    },
+    {
+      "path": "DECISIONS.md",
+      "sha256": "a3df7771c2b5c7ab3efeda82bdc101af48628b99904d1e25e84e36e08b10bd4c",
+      "read_depth": "LatestD139/precedingD138 bounded text"
+    },
+    {
+      "path": "workstreams/method_innovation/post_relative_risk_20261002/GUARDED_MEAN_REAL_RESULT_v001.json",
+      "sha256": "1f31220b33961e6cf204fe67da14fe35b70d1502fe2c94437ea5956a33126526",
+      "read_depth": "Entire UTF8 JSON text"
+    },
+    {
+      "path": "workstreams/method_innovation/post_relative_risk_20261002/GUARDED_REAL_COMMAND_RECEIPT_v001.json",
+      "sha256": "03d53f4c57585d875cc457a913308c9612a90982dc08f1a98ce683b8dc49b368",
+      "read_depth": "Entire UTF8 JSON text"
+    },
+    {
+      "path": "experiments/M1_GUARDED_MEAN_CORRECTION_REAL_V1/run01/correction_journal.json",
+      "sha256": "d0c5361c0f0fa56f4f7286f0631d49a04106e9cdd4295943dccea516ece4c6ec",
+      "read_depth": "Entire UTF8 JSON text"
+    },
+    {
+      "path": "experiments/M1_GUARDED_MEAN_CORRECTION_REAL_V1/run01/output_manifest.json",
+      "sha256": "0d1c76a59e94983a73fb4296f453c679771a71dec75ade9df86ecb868bd71f14",
+      "read_depth": "Entire UTF8 JSON text"
+    },
+    {
+      "path": "experiments/M1_GUARDED_MEAN_CORRECTION_REAL_V1/run01/patient_losses.json",
+      "sha256": "c5e9fe42bc4465daf40824f7cf2602e8bc8ced5f339dd4ebadc1a583859542a8",
+      "read_depth": "Entire UTF8 JSON text"
+    }
+  ],
+  "direct_summary_file_read": false,
+  "embedded_summary_full_read": true,
+  "actual_command": {
+    "status": "ACTUAL_COMMAND_EXIT1_CLOSED_FULLY_POLLED",
+    "exit_code": 1,
+    "fully_polled_closed": true,
+    "invocations": 1,
+    "scientific_retries": 0,
+    "body_wall_seconds": 1.922000000020489,
+    "CPU_seconds": 0.359375,
+    "OS_peak_memory_bytes": 156110848,
+    "command_wall_seconds": 3.0309999999881256,
+    "interpretation": "Early onefitfailed actualinvocation cost, not complete comparison or reviewercomputation"
+  },
+  "actual_science": {
+    "attempted_fit": 1,
+    "accepted": 0,
+    "failed": 1,
+    "prediction": 0,
+    "outer_selection": 0,
+    "score": 0,
+    "shrink": 0,
+    "root_arithmetic_audit": 0,
+    "unused_fits": 115,
+    "unused_status": "CLOSED_NO_REAL_RETRY_OR_NEW_SOLVER_REPAIR",
+    "candidate_MSE": null,
+    "patient_wins": null,
+    "utility_gate_evaluated": false,
+    "utility_status": "UNKNOWN",
+    "controls": {
+      "MEAN_TRUST_CORRECTION": "NOT_COMPUTED_UNKNOWN",
+      "CONTINUOUS_SHRUNK_MEAN": "NOT_COMPUTED_UNKNOWN",
+      "DIRECT_HARD_MAX_RELATIVE_CORRECTION": "NOT_COMPUTED_UNKNOWN"
+    },
+    "phase": "FirstGUARD/lambda.001/innerC1D1E1F1G2H1",
+    "failed_key": "5ca208f3920dbb559c6e8812"
+  },
+  "saved_failure_facts": {
+    "optimizer_success": true,
+    "optimizer_status": 0,
+    "iterations": 5,
+    "joint_kernels": 26,
+    "native_radial": {
+      "status": "APPLIED_BEFORE_FRESH_CERTIFICATE",
+      "pre_s": 0.002317931701729376,
+      "pre_a": 0.0023106651532768738,
+      "pre_q": 7.266548452502294E-06,
+      "theta": 0.9968650722335429,
+      "coefficient_norm_motion": 5.143337121093475E-05,
+      "post_q": 4.336808689942018E-19
+    },
+    "certificate": {
+      "accepted": false,
+      "certificate_type": "FRESH_ORIGINAL_WEAK_DUAL",
+      "primal": -0.10321487282307697,
+      "dual_lower_bound": -0.10321588721360829,
+      "dual_unrounded": -0.10321588720541423,
+      "gap": 1.0143905313231283E-06,
+      "gap_tolerance": 2.416692752780972E-07,
+      "roundoff_allowance": 8.19405949494003E-12,
+      "native_q": 4.336808689942018E-19,
+      "N0": 1.3134778799578952,
+      "native_multiplier": 7.61341366464956E-07,
+      "native_feasibility_tolerance": 2.3134778799578955E-09,
+      "band_checked": true,
+      "band_lower": [
+        0.0,
+        -0.2912311744933103,
+        -0.5033344055542555,
+        0.0
+      ],
+      "band_upper": [
+        0.8033010290980066,
+        0.0,
+        0.0,
+        0.8173156293794384
+      ],
+      "band_predictions": [
+        0.40039022293506754,
+        -0.14515832630492875,
+        -0.25087786420713815,
+        0.40737570049021926
+      ],
+      "band_upper_violation": 0.0,
+      "band_lower_violation": 0.0,
+      "band_feasibility_tolerance": 1.8173156293794384E-09,
+      "upper_multipliers": [
+        2.5188642982982475E-21,
+        2.281228022998729E-21,
+        4.875050509614091E-16,
+        2.908004474679734E-16
+      ],
+      "lower_multipliers": [
+        1.373294096001449E-21,
+        3.0080916723685526E-21,
+        5.414613116650037E-17,
+        1.156574167632719E-26
+      ],
+      "equality_indices": [],
+      "free_equality_multipliers": [],
+      "dual_feasible": true,
+      "patient_weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "report_losses": [
+        -0.16132154750252695,
+        -0.021203690161619413,
+        -0.06333575789828584,
+        -0.1669995656901563
+      ],
+      "stationarity_norm": 0.04308763603640933,
+      "linear_residual": 3.8206737739373244E-16,
+      "linear_residual_tolerance": 1E-09,
+      "native_spectral_lower_floor": -9.802179719611127E-10,
+      "native_eigen_reconstruction_error_bound": 9.802179719611125E-10,
+      "native_eigen_orthogonality_error_bound": 6.900938642803372E-10,
+      "K_assembly_error_bound": 2.033635596627174E-08,
+      "b_assembly_error_bound": 1.8394551538864685E-11,
+      "spectral_lower_floor": 0.0009999796636432873,
+      "residual_norm_bound": 3.8431176406954686E-10,
+      "coefficient_norm": 0.016355123666963525,
+      "hard_max_duality_slack": null
+    },
+    "failed_predicate": "Upper original globalweakbound gap",
+    "native_band_linear_domain_spectral_checks": "PASS as saved certificate predicates, no independent numerical reproduction",
+    "equality_indices_empty": true,
+    "roundoff_interpretation": "Reported8.194e-12 additiveallowance isfar smallerthan gapexcess; deleting itcannot make currentcertificate pass",
+    "actual_headroom_degeneracy": "Notdemonstrated: actualequalityindicesempty andpositive certifiable spectralfloor differsfrom syntheticR4"
+  },
+  "missing_and_present": {
+    "failed_w_saved": false,
+    "pre_restoration_w_saved": false,
+    "pre_restoration_objective_saved": false,
+    "pre_restoration_freshgap_saved": false,
+    "dual_trajectory_saved": false,
+    "certificate_band_multipliers_mu_uniform_pi_saved": true,
+    "report_scalar_losses_predictions_saved": true,
+    "candidatefield_saved": false,
+    "cannot_attribute": [
+      "Radial as solecause",
+      "Dualstopping or scaling cause",
+      "Eigensystemconditioning or gradientaccuracy cause",
+      "Multiplier selection suboptimality",
+      "Exactoptimum proximity",
+      "Safetyguards fixheldharm",
+      "Complete realresource cost"
+    ]
+  },
+  "explanation_assessment": {
+    "direct_evidence": "Feasibility restored, bands pass, freshuppergap fails despiteoptimizerSUCCESS. Source rejectedbefore rootarithmetic/evaluation, noefficacydata.",
+    "mechanically_possible": "Restoration changesprimal relative to retaineddualtuple, but no before objective/gap/w toquantify solecause. Weaklowerbound independentof restoredw remains valid under its frozen numericalscope.",
+    "cause_status": "UNCONFIRMED_BEYOND_RECORDED_PREDICATES",
+    "scientific_efficacy": "UNKNOWN",
+    "cache_input_fault": "Notestablished; cacheload/onepreparation accepted, no source-role failure recorded",
+    "counter_cap_exhaustion": false,
+    "reported_counter_limits": "SourceSLSQP/dualgradientcache/null/failedlegacymean/I/Opartialcoverage retained",
+    "matrix_cert_independently_reproduced": false
+  },
+  "recommended_route": {
+    "count": 1,
+    "type": "REASONED_CLOSURE",
+    "decision": "Close this computational entry and its estimator/menu allowance; efficacyUNKNOWN",
+    "next_construction_nomination": null,
+    "new_method_selection": null,
+    "new_generation_budget": null,
+    "new_numerical_budget": 0,
+    "third_solver_repair": 0,
+    "real_replay": 0,
+    "resource_replay": 0,
+    "gate_or_tolerance_change": 0,
+    "user_scope_or_mainline_change": 0,
+    "reason": "ONE0retry card, exhausted2sharedsolverrepairs, firstrealconfigurationuncertified, no utility evidence. Unused115 or clockmemoryheadroom not authority for rerun. No forced successor supported.",
+    "future_dependency": "Root integrate genuine savedonlyaudit and this finite textreview, closeaudit thenupdatewholeplan; later distinctconstruction mustbe separatelyjustified andauthorized, not oldmenu repair"
+  },
+  "preserve_prior": {
+    "independent_source_review": "27boundedengineeringchecks remaintrue; no realreadiness/universalcompletion theorem",
+    "failed_resource": "Original2fit/1accepted1hardgapfailed/unusedthirdclosed/peakNULL/noreplay remainsuncuredempirically",
+    "old_V2": "93accepted40.96%meangain/2of6wins4harms3controlsUNKNOWN/all8selectedfittingexcessesnegative/closed80",
+    "claims": "Oneadaptivesource/C-Hunavailable/patientidentityunconfirmed/pretrainingunverifiable/ncal0/no confirmation/physicalcost/fullN3/userfinalmainline"
+  },
+  "reviewer_actions": {
+    "scientific_imports": 0,
+    "scientific_array_generations_reads": 0,
+    "NPZ_RNA_payload_opens": 0,
+    "fits": 0,
+    "optimizer": 0,
+    "oracle": 0,
+    "certificate_solve": 0,
+    "forward": 0,
+    "arithmetic_audit": 0,
+    "SOURCE_RESOURCE_replays": 0,
+    "oldtestreplays": 0,
+    "source_core_card_Git_edits": 0,
+    "literaturequeries": 0,
+    "newmethodconstructed_selected": 0,
+    "userowned_chat_messages_automations": 0,
+    "owned_pair_files_written": 2
+  },
+  "companion_MD": {
+    "path": "workstreams/method_innovation/post_relative_risk_20261002/GUARDED_REAL_FAILURE_ROUTE_REVIEW_v001.md",
+    "sha256": "091a889327a7b38af943e77ac4d1eced98ebb0cdecbb1e0ddbcae396ac2a6971"
+  },
+  "final_opaque_reverification": {
+    "method": "Read-only SHA256 opaque bytes; no scientific contents/imports or payload",
+    "pins": {
+      "PLAN.md": "0badb016c174e6c5c648c962421bd2af9b551c0bc85820f8b0d225fa755f0bae",
+      "src/m1_guarded_mean_learner.py": "6152d6751793e221d368024f03a8798b098b4036afe555a8d8953096d3b68c4c",
+      "src/m1_guarded_mean_cached_data.py": "e08b12fa630487dcf6c53e9d9070de9264ba5d9bbac59791425b3e463bc5146a",
+      "src/run_m1_guarded_mean_real_v1.py": "4baa8e18b97ad05a0b0d78ec2e7bcd54f25eb28a2165cca15f4fca42a9d16f91",
+      "experiments/M1_GUARDED_MEAN_CORRECTION_REAL_V1/card_v001.json": "1a888ded9a56202294074322f6265bcdb39facf2e63a7418a2c1c84b368de285",
+      "workstreams/method_innovation/post_relative_risk_20261002/GUARDED_MEAN_FINAL_SOURCE_REVIEW_v001.md": "4328ec5aa7580ae46a16bbb7cb5c7b4b17e911bfd26b65edda949dc2bfe523ea",
+      "workstreams/method_innovation/post_relative_risk_20261002/GUARDED_MEAN_FINAL_SOURCE_REVIEW_v001.json": "d6dfdbc26c4edac801c2ef9de51d3f3cb60899da26548a5f0811cbf3e9aaa057",
+      "workstreams/method_innovation/post_relative_risk_20261002/GUARDED_MEAN_REAL_RESULT_v001.json": "1f31220b33961e6cf204fe67da14fe35b70d1502fe2c94437ea5956a33126526",
+      "workstreams/method_innovation/post_relative_risk_20261002/GUARDED_REAL_COMMAND_RECEIPT_v001.json": "03d53f4c57585d875cc457a913308c9612a90982dc08f1a98ce683b8dc49b368"
+    },
+    "previous_review_and_root_source_card_plan_unchanged": true
+  }
+}

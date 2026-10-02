@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-10-02T01:36:03.572667+00:00",
+  "owner": "01a0f8b4-ad43-7ec2-b3fc-a6fc11a64087",
+  "status": "ACCEPTED_SAVED_SCALAR_OPAQUE_AUDIT_WITH_EXPLICIT_LIMITS",
+  "audit": {
+    "path": "workstreams/method_innovation/post_relative_risk_20261002/GUARDED_MEAN_SAVED_AUDIT_v002.json",
+    "sha256": "a4e1f803f4420c65eceb26104606b05802e5de0fb32a11a2b00592a2ceeda478",
+    "bytes": 175007
+  },
+  "companion": {
+    "path": "workstreams/method_innovation/post_relative_risk_20261002/GUARDED_MEAN_SAVED_AUDIT_v002.md",
+    "sha256": "8ab0321d26cafad7634d07346716f4ce685cd0a0a77e1019149565b54faefa00",
+    "bytes": 11142
+  },
+  "script": {
+    "path": "workstreams/method_innovation/post_relative_risk_20261002/GUARDED_MEAN_SAVED_AUDIT_v002.py",
+    "sha256": "488273d2e53f1117278a4f4675c261a18e84a6524f2743668187331807a502f2",
+    "bytes": 64745
+  },
+  "release": {
+    "path": "workstreams/method_innovation/post_relative_risk_20261002/SAVED_AUDIT_RELEASE_v001.json",
+    "sha256": "4ca59476a11fa648531d582cd1cdf9d48f2dade48955b16157d5bcc981e8f66a",
+    "bytes": 3664
+  },
+  "actual_audit_command": {
+    "status": "ACTUAL_AUDIT_EXIT0_FULLY_RETURNED_SINGLE_INVOCATION",
+    "root_tool_chunk": "4a97fa",
+    "actual_exec_exit_code": 0,
+    "fully_polled_closed": true,
+    "running_session": null,
+    "invocations": 1,
+    "retries": 0,
+    "command_wall_seconds": 1.5864623,
+    "tool_elapsed_wall_seconds": 2.0422553,
+    "python": "C:/Users/fsy/AppData/Local/Programs/Python/Python312/python.exe",
+    "script": "workstreams/method_innovation/post_relative_risk_20261002/GUARDED_MEAN_SAVED_AUDIT_v002.py",
+    "script_sha256": "488273d2e53f1117278a4f4675c261a18e84a6524f2743668187331807a502f2",
+    "sole_argument": "workstreams/method_innovation/post_relative_risk_20261002/SAVED_AUDIT_RELEASE_v001.json",
+    "release_sha256": "4ca59476a11fa648531d582cd1cdf9d48f2dade48955b16157d5bcc981e8f66a",
+    "selected_numeric_actions": 0,
+    "NPZ_geometry_payload_opens": 0,
+    "NumPy_SciPy_project_scientific_imports_by_audit_code": 0,
+    "coverage": "Opaque identities and saved scalar/metadata only; no selected matrix, certificate solve or field reconstruction occurred",
+    "script_emitted_json_sha256_before_command_receipt": "ee0f5b964693db8915f5c87da1665a8c7d82a3ad58536acccd79aba17facdaab",
+    "script_emitted_md_sha256_before_command_receipt": "2bd897d8a5ddb01321c6251749e473fbbe6350a7499d668b80fbb5f1cf2004cd",
+    "post_exit_changes": "This receipt and concise MD resource/closure text only; no script/source/scientific change or rerun"
+  },
+  "check_summary": {
+    "total": 436,
+    "passed": 436,
+    "failed": []
+  },
+  "actual_action_counts": {
+    "selected_candidate_forwards": 0,
+    "selected_fixed_certificates": 0,
+    "fixed_certificate_linear_solves": 0,
+    "selected_arithmetic_rechecks": 0,
+    "selected_saved_H_eigendecompositions": 0,
+    "selected_saved_NPZ": 0,
+    "image_encoder_NPZ": 0,
+    "geometry_JSON": 0,
+    "spectral_dense_products": 0,
+    "certificate_report_gram_products": 0,
+    "arithmetic_absolute_H_matvecs": 0,
+    "arithmetic_absolute_T_matvecs": 0,
+    "positive_dot_rechecks": 0,
+    "selected_null_support_SVD": 0,
+    "fit_or_mock_callbacks": 0,
+    "optimizer_calls": 0,
+    "RNA_or_count_reads": 0,
+    "PCA_or_nuisance_refits": 0,
+    "coefficient_edits_or_restorations": 0,
+    "original_statistic_or_target_regeneration": 0,
+    "project_scientific_imports": 0,
+    "old_validator_or_resource_or_suite_replays": 0,
+    "Git_mutations": 0
+  },
+  "audit_resources": {
+    "wall_seconds": 1.389999999984866,
+    "cpu_seconds": 0.109375,
+    "peak_memory_bytes": 26365952
+  },
+  "root_read_depth": "Entire final MD including post-exit tail; operative JSON acceptance,436 predicates programmatically checked, all action counters, actual command, missing/coverage/opaque/resource/release/journal fields. Embedded preparation/source history preserved, not claimed fully read.",
+  "root_reverification": {
+    "107_card_byte_pins": 107,
+    "all7_output_pins": 7,
+    "output_bytes": 222756,
+    "scalar_checks": {
+      "gap_identity": true,
+      "gap_rejected": true,
+      "native_pass": true,
+      "bands_pass": true,
+      "linear_pass": true,
+      "actual_equalities_empty": true,
+      "dual_domain_pass": true,
+      "spectral_positive": true
+    }
+  },
+  "coverage": {
+    "all_run_output_and_card_source_input_pins": "OPAQUE_BYTES_ONLY",
+    "all_saved_fit_selection_tuner_controls_patient_gate_cap_journals": "SAVED_SCALAR_ONLY",
+    "selected_candidate_field_patients": [],
+    "selected_fixed_certificate_patients": [],
+    "selected_arithmetic_patients": [],
+    "unselected_and_strong_control_matrices_fields": "UNKNOWN_SCALAR_OPAQUE_ONLY",
+    "failed_unsaved_vectors": "NOT_SAVED_UNCOVERED",
+    "original_H_h_T_r_targets": "FROZEN_INPUTS_NOT_REGENERATED",
+    "pre_restoration_vectors": "NOT_RECONSTRUCTED_IF_ABSENT"
+  },
+  "missing": [
+    {
+      "kind": "failed_coefficient",
+      "model": "5ca208f3920dbb559c6e8812",
+      "status": "NOT_SAVED_UNCOVERED",
+      "reason": "No accepted model snapshot; no vector recovery or replacement"
+    }
+  ],
+  "science_status": "CLOSED_COMPUTATION_UNCERTAINTY_NO_EFFICACY_RESULT",
+  "candidate_MSE": null,
+  "patient_wins": null,
+  "three_fresh_controls": "NOT_COMPUTED_UNKNOWN",
+  "unused115": "CLOSED_NO_REAL_RETRY_OR_NEW_SOLVER_REPAIR",
+  "failure_route_review": {
+    "MD": {
+      "path": "workstreams/method_innovation/post_relative_risk_20261002/GUARDED_REAL_FAILURE_ROUTE_REVIEW_v001.md",
+      "sha256": "091a889327a7b38af943e77ac4d1eced98ebb0cdecbb1e0ddbcae396ac2a6971",
+      "bytes": 9339
+    },
+    "JSON": {
+      "path": "workstreams/method_innovation/post_relative_risk_20261002/GUARDED_REAL_FAILURE_ROUTE_REVIEW_v001.json",
+      "sha256": "a867d7244b2c86831747d1ce21c2ce484cfc22d4d1036a70a057ceca680fc6d5",
+      "bytes": 12927
+    },
+    "root_read_depth": "Entire MD and operative entire JSON excluding no scientific contents; actual saved result separately checked",
+    "decision": "ADOPT_REASONED_CLOSURE_ONLY; no automatic successor nomination/generation budget"
+  },
+  "retained_limits": [
+    "No independent matrix certificate, candidate field or per-w arithmetic reconstruction; failedw/prew/preobjective absent. All saved pi/mu/band multipliers present.",
+    "Only saved predicates established; radial sole cause/conditioning/stopping/transfer not established.",
+    "27 bounded engineering checks remain; failed RESOURCE remains closed and empirically uncured.",
+    "One adaptive HER2ST source/independence unconfirmed/pretraining overlap unverifiable/ncal0/no confirmation/physicalcost/fullN3.",
+    "No science retry/thirdsolverrepair/RESOURCE replay/gate change/mainline/material scope switch/automation."
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "A1": {
+    "data_available": true,
+    "arms": {
+      "HISTORICAL_SELECTED_SOFT_ROW": {
+        "available": true,
+        "predicted_gradient": -0.03570979073795621,
+        "observed_gradient": -0.021674976996199715,
+        "squared_error": 0.00019697599676579689,
+        "prediction_available": true
+      },
+      "ALIGNED28": {
+        "available": true,
+        "native_field_available": true,
+        "predicted_gradient": 0.9284887123839783,
+        "observed_gradient": -0.021674976996199715,
+        "squared_error": 0.9028110366165515,
+        "raw_field_diagnostic": {
+          "predicted_gradient": 1.3820684986672525,
+          "squared_error": 1.9704957454677088,
+          "outside_fraction_rows": 175
+        }
+      },
+      "NATIVE28": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      },
+      "EDGE_GAUSSIAN_FINITE": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      },
+      "NEIGHBOR_GLOBAL_NATIVE_FINITE": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      }
+    }
+  },
+  "B1": {
+    "data_available": true,
+    "arms": {
+      "HISTORICAL_SELECTED_SOFT_ROW": {
+        "available": true,
+        "predicted_gradient": -1.3302455581612165,
+        "observed_gradient": -2.1781030520313127,
+        "squared_error": 0.7188623299116803,
+        "prediction_available": true
+      },
+      "ALIGNED28": {
+        "available": true,
+        "native_field_available": true,
+        "predicted_gradient": -1.143954401642962,
+        "observed_gradient": -2.178103052031314,
+        "squared_error": 1.0694634311000502,
+        "raw_field_diagnostic": {
+          "predicted_gradient": -1.1415612645812323,
+          "squared_error": 1.0744188771302103,
+          "outside_fraction_rows": 6
+        }
+      },
+      "NATIVE28": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      },
+      "EDGE_GAUSSIAN_FINITE": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      },
+      "NEIGHBOR_GLOBAL_NATIVE_FINITE": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      }
+    }
+  },
+  "C1": {
+    "data_available": false,
+    "arms": {
+      "HISTORICAL_SELECTED_SOFT_ROW": {
+        "available": false,
+        "reason": "data_defined_primary_unavailable",
+        "prediction_available": true,
+        "native_field_available": true
+      },
+      "ALIGNED28": {
+        "available": false,
+        "native_field_available": true,
+        "prediction_available": true,
+        "reason": "FROZEN_DATA_DEFINED_PRIMARY_UNAVAILABLE"
+      },
+      "NATIVE28": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      },
+      "EDGE_GAUSSIAN_FINITE": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      },
+      "NEIGHBOR_GLOBAL_NATIVE_FINITE": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      }
+    }
+  },
+  "D1": {
+    "data_available": true,
+    "arms": {
+      "HISTORICAL_SELECTED_SOFT_ROW": {
+        "available": true,
+        "predicted_gradient": -0.4483779251129323,
+        "observed_gradient": -0.48408775125689657,
+        "squared_error": 0.001275191683232155,
+        "prediction_available": true
+      },
+      "ALIGNED28": {
+        "available": true,
+        "native_field_available": true,
+        "predicted_gradient": -0.1574707764005718,
+        "observed_gradient": -0.4840877512568965,
+        "squared_error": 0.10667864826429703,
+        "raw_field_diagnostic": {
+          "predicted_gradient": -0.7408069733091662,
+          "squared_error": 0.06590475897112257,
+          "outside_fraction_rows": 128
+        }
+      },
+      "NATIVE28": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      },
+      "EDGE_GAUSSIAN_FINITE": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      },
+      "NEIGHBOR_GLOBAL_NATIVE_FINITE": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      }
+    }
+  },
+  "E1": {
+    "data_available": true,
+    "arms": {
+      "HISTORICAL_SELECTED_SOFT_ROW": {
+        "available": true,
+        "predicted_gradient": 0.43081948237750456,
+        "observed_gradient": -0.14434986768864286,
+        "squared_error": 0.3308197812555145,
+        "prediction_available": true
+      },
+      "ALIGNED28": {
+        "available": true,
+        "native_field_available": true,
+        "predicted_gradient": -0.3227463307611758,
+        "observed_gradient": -0.14434986768864289,
+        "squared_error": 0.03182529803678961,
+        "raw_field_diagnostic": {
+          "predicted_gradient": -0.3424496933495404,
+          "squared_error": 0.039243540926877984,
+          "outside_fraction_rows": 148
+        }
+      },
+      "NATIVE28": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      },
+      "EDGE_GAUSSIAN_FINITE": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      },
+      "NEIGHBOR_GLOBAL_NATIVE_FINITE": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      }
+    }
+  },
+  "F1": {
+    "data_available": true,
+    "arms": {
+      "HISTORICAL_SELECTED_SOFT_ROW": {
+        "available": true,
+        "predicted_gradient": -0.3835259792675784,
+        "observed_gradient": -0.13640703697064185,
+        "squared_error": 0.06106777164195666,
+        "prediction_available": true
+      },
+      "ALIGNED28": {
+        "available": true,
+        "native_field_available": true,
+        "predicted_gradient": -0.12776846678230555,
+        "observed_gradient": -0.13640703697064183,
+        "squared_error": 7.462489489881224e-05,
+        "raw_field_diagnostic": {
+          "predicted_gradient": -0.17433295893185843,
+          "squared_error": 0.0014383755566082922,
+          "outside_fraction_rows": 461
+        }
+      },
+      "NATIVE28": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      },
+      "EDGE_GAUSSIAN_FINITE": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      },
+      "NEIGHBOR_GLOBAL_NATIVE_FINITE": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      }
+    }
+  },
+  "G2": {
+    "data_available": true,
+    "arms": {
+      "HISTORICAL_SELECTED_SOFT_ROW": {
+        "available": true,
+        "predicted_gradient": -0.4805930983702278,
+        "observed_gradient": 0.037240337308065044,
+        "squared_error": 0.2681514671063847,
+        "prediction_available": true
+      },
+      "ALIGNED28": {
+        "available": true,
+        "native_field_available": true,
+        "predicted_gradient": 0.10265003006652847,
+        "observed_gradient": 0.037240337308065044,
+        "squared_error": 0.004278427906756583,
+        "raw_field_diagnostic": {
+          "predicted_gradient": 0.3896886915695213,
+          "squared_error": 0.12421984242160898,
+          "outside_fraction_rows": 117
+        }
+      },
+      "NATIVE28": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      },
+      "EDGE_GAUSSIAN_FINITE": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      },
+      "NEIGHBOR_GLOBAL_NATIVE_FINITE": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      }
+    }
+  },
+  "H1": {
+    "data_available": false,
+    "arms": {
+      "HISTORICAL_SELECTED_SOFT_ROW": {
+        "available": false,
+        "reason": "data_defined_primary_unavailable",
+        "prediction_available": false,
+        "native_field_available": true
+      },
+      "ALIGNED28": {
+        "available": false,
+        "native_field_available": true,
+        "prediction_available": false,
+        "reason": "FROZEN_DATA_DEFINED_PRIMARY_UNAVAILABLE"
+      },
+      "NATIVE28": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      },
+      "EDGE_GAUSSIAN_FINITE": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      },
+      "NEIGHBOR_GLOBAL_NATIVE_FINITE": {
+        "available": false,
+        "status": "NOT_COMPUTED_UNKNOWN"
+      }
+    }
+  }
+}

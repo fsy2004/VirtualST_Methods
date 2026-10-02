@@ -1,0 +1,25 @@
+{
+  "schema": "virtualst.real_command_receipt.v1",
+  "experiment_kind": "M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1",
+  "decision": "D145",
+  "started_utc": "2026-10-02T09:36:36.4618048Z",
+  "ended_utc": "2026-10-02T09:37:08.4663039Z",
+  "command_exit_code": 0,
+  "scientific_invocations": 1,
+  "scientific_retries": 0,
+  "command_wall_seconds": 31.9926617,
+  "worker_started": true,
+  "launch_or_capture_error": null,
+  "command": [
+    "C:/Users/fsy/AppData/Local/Programs/Python/Python312/python.exe",
+    "src/run_m1_aligned_relation_historical_v1.py",
+    "--release",
+    "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/ROOT_SCIENTIFIC_RELEASE_v001.json"
+  ],
+  "release_sha256": "3d55aa2af2ac0b1a186df1ebec1da48ec722db61014733358def3ba37fd259bf",
+  "stdout_log": "work/research_20261002/root_guarded/historical_science_stdout_v001.txt",
+  "output_summary": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/summary.json",
+  "retries_allowed": 0,
+  "unused_allowance": "CLOSED_NO_RETRY after actual invocation; no extension or repair",
+  "cost_limit": "Command wall includes preflight/start/egress; bodyCPU/OSpeak/counters are separate genuine summary telemetry; complete orchestration/process-tree unmeasured."
+}

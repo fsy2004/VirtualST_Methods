@@ -1,0 +1,1854 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-10-02T09:40:46.407305+00:00",
+  "root": "01a0f8b4-ad43-7ec2-b3fc-a6fc11a64087",
+  "decision": "D145",
+  "status": "CLOSED_ADAPTIVE_FUTILITY",
+  "scientific_goal_met": false,
+  "actual_command": {
+    "schema": "virtualst.real_command_receipt.v1",
+    "experiment_kind": "M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1",
+    "decision": "D145",
+    "started_utc": "2026-10-02T09:36:36.4618048Z",
+    "ended_utc": "2026-10-02T09:37:08.4663039Z",
+    "command_exit_code": 0,
+    "scientific_invocations": 1,
+    "scientific_retries": 0,
+    "command_wall_seconds": 31.9926617,
+    "worker_started": true,
+    "launch_or_capture_error": null,
+    "command": [
+      "C:/Users/fsy/AppData/Local/Programs/Python/Python312/python.exe",
+      "src/run_m1_aligned_relation_historical_v1.py",
+      "--release",
+      "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/ROOT_SCIENTIFIC_RELEASE_v001.json"
+    ],
+    "release_sha256": "3d55aa2af2ac0b1a186df1ebec1da48ec722db61014733358def3ba37fd259bf",
+    "stdout_log": "work/research_20261002/root_guarded/historical_science_stdout_v001.txt",
+    "output_summary": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/summary.json",
+    "retries_allowed": 0,
+    "unused_allowance": "CLOSED_NO_RETRY after actual invocation; no extension or repair",
+    "cost_limit": "Command wall includes preflight/start/egress; bodyCPU/OSpeak/counters are separate genuine summary telemetry; complete orchestration/process-tree unmeasured."
+  },
+  "actual_command_receipt": {
+    "path": "workstreams/method_innovation/post_guarded_entry_20261002/HISTORICAL_ASSESSMENT_REAL_COMMAND_RECEIPT_v001.json",
+    "sha256": "211c9e990b1f44a85c150ce3c87fdcf101c66027bddde86502727a040dd4b753",
+    "bytes": 1271
+  },
+  "summary": {
+    "gate": {
+      "passed": false,
+      "decision": "STOP_NECESSARY_GATE_FUTILITY_ADAPTIVE",
+      "patients": [
+        "A1",
+        "B1",
+        "D1",
+        "E1",
+        "F1",
+        "G2"
+      ],
+      "comparisons": {
+        "HISTORICAL_SELECTED_SOFT_ROW": {
+          "candidate_mse": 0.35252191113655723,
+          "rival_mse": 0.230062252932589,
+          "patient_differences": [
+            0.9026140606197857,
+            0.35060110118836985,
+            0.10540345658106487,
+            -0.29899448321872485,
+            -0.06099314674705785,
+            -0.2638730391996281
+          ],
+          "relative_mse_gain": -0.5322892245163329,
+          "strict_wins": 3,
+          "passed": false
+        }
+      },
+      "inference": "Adaptive finite estimator screen; no calibration/confirmation/cause/physical cost/fullN3."
+    },
+    "fresh_controls": "NOT_COMPUTED_UNKNOWN",
+    "full_comparison": false,
+    "status": "CLOSED_ADAPTIVE_FUTILITY",
+    "experiment_kind": "M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1",
+    "release_sha256": "3d55aa2af2ac0b1a186df1ebec1da48ec722db61014733358def3ba37fd259bf",
+    "card_sha256": "55cb4c5bb3943ad908d428f88f2353cdcddc812e7ae0bc98b1f789d61d79e026",
+    "wall_seconds": 30.53200000000652,
+    "cpu_seconds": 7.203125,
+    "OS_peak_memory_bytes": 825327616,
+    "sampled_RSS_bytes": 644820992,
+    "counts": {
+      "callbacks_started": 37,
+      "baseline_fit_callbacks": 15,
+      "projection_draws": 92640,
+      "image_transform_calls": 122,
+      "image_transform_rows": 52192,
+      "image_transform_elements": 80584448,
+      "dense_matmul_calls": 455,
+      "dense_matmul_multiply_adds": 103208840992,
+      "tanh_elements": 417536,
+      "dense_matvec_calls": 311,
+      "dense_matvec_multiply_adds": 210737092,
+      "cholesky_calls": 37,
+      "cholesky_dimension_cubes": 55212440704,
+      "spd_solve_calls": 37,
+      "triangular_solve_calls": 74,
+      "triangular_solve_dimension_squares": 71552576,
+      "baseline_context_dot_multiply_adds": 94184,
+      "accepted_baseline_fits": 15,
+      "correction_fit_callbacks": 22,
+      "arm_callback_ALIGNED28": 22,
+      "candidate_basis_contractions": 218624,
+      "candidate_cycle_contractions": 98,
+      "candidate_cycle_nominal_multiplications": 314703872,
+      "patient_correction_moment_calls": 98,
+      "arm_statistics_constructions": 15,
+      "accepted_correction_fits": 22,
+      "prediction_calls": 24,
+      "field_clip_elements": 8949,
+      "prediction_rows": 8949,
+      "accepted_predictions": 24,
+      "arm_statistics_reuses": 7,
+      "data_reader_open_attempts": 26,
+      "data_reader_files": 26,
+      "data_reader_bytes": 20515458,
+      "data_json_parses": 10,
+      "data_json_keys_parsed": 3763,
+      "data_source_lock_files": 4,
+      "data_source_lock_bytes": 83115,
+      "data_npz_containers": 8,
+      "data_npz_keys_discovered": 32,
+      "data_npz_arrays_read": 32,
+      "data_npz_array_bytes": 10893388,
+      "data_npz_array_rows": 13948,
+      "data_npz_array_columns": 6184,
+      "data_image_patients_loaded": 8,
+      "data_image_native_rows": 3487,
+      "data_image_cache_hits": 284,
+      "data_truth_requests": 122,
+      "data_csv_decoded_bytes": 106959094,
+      "data_csv_header_columns": 122221,
+      "data_csv_rows": 3481,
+      "data_csv_cells_parsed": 53016724,
+      "data_csv_denominator_cells_summed": 53016724,
+      "data_truth_patients_decoded": 8,
+      "data_truth_native_rows": 3487,
+      "data_truth_cache_hits": 114,
+      "historical_metadata_validations": 1,
+      "historical_payload_opens": 8,
+      "historical_payload_bytes": 135552,
+      "historical_payload_hash_checks": 8,
+      "historical_npz_decodes": 8,
+      "historical_npz_keys_seen": 40,
+      "historical_arrays_decoded": 8,
+      "historical_array_values_decoded": 3487,
+      "historical_fields_loaded": 8,
+      "historical_native_order_checks": 8,
+      "historical_truth_requests": 8,
+      "historical_report_requests": 8,
+      "historical_patients_evaluated": 8,
+      "historical_score_checks": 19,
+      "historical_cache_hits": 0,
+      "preparations": 15,
+      "correction_attempts": 22,
+      "prediction_attempts": 24,
+      "outer_selections": 8
+    },
+    "opaque_preflight": {
+      "opaque_source_files": 22,
+      "opaque_source_bytes": 795005,
+      "opaque_input_files": 49,
+      "opaque_input_bytes": 20769811,
+      "JSON_metadata_parses": 6
+    },
+    "unused_fit_allowance": 66,
+    "unused_status": "CLOSED_NO_RETRY",
+    "inference": "Adaptive one-source development; independence/pretraining unresolved; no calibration/confirmation/physical cost/fullN3.",
+    "coverage_limits": [
+      "Historical raw arrays are not exposed; actual original archive raw-key availability remains UNKNOWN, with no fabricated raw diagnostic or consumer reclip.",
+      "Historical original four-slot selection is disclosed; fresh arms use unchanged two-slot menu.",
+      "Full native reader and selected historical input bytes are charged separately.",
+      "Source algebra counters do not exhaust internal BLAS/LAPACK work.",
+      "Synchronous steps may overshoot before the next stopping check.",
+      "OS peak stays NULL when unavailable; RSS samples are distinct."
+    ]
+  },
+  "patient_losses": {
+    "A1": {
+      "data_available": true,
+      "arms": {
+        "HISTORICAL_SELECTED_SOFT_ROW": {
+          "available": true,
+          "predicted_gradient": -0.03570979073795621,
+          "observed_gradient": -0.021674976996199715,
+          "squared_error": 0.00019697599676579689,
+          "prediction_available": true
+        },
+        "ALIGNED28": {
+          "available": true,
+          "native_field_available": true,
+          "predicted_gradient": 0.9284887123839783,
+          "observed_gradient": -0.021674976996199715,
+          "squared_error": 0.9028110366165515,
+          "raw_field_diagnostic": {
+            "predicted_gradient": 1.3820684986672525,
+            "squared_error": 1.9704957454677088,
+            "outside_fraction_rows": 175
+          }
+        },
+        "NATIVE28": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        },
+        "EDGE_GAUSSIAN_FINITE": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        },
+        "NEIGHBOR_GLOBAL_NATIVE_FINITE": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        }
+      }
+    },
+    "B1": {
+      "data_available": true,
+      "arms": {
+        "HISTORICAL_SELECTED_SOFT_ROW": {
+          "available": true,
+          "predicted_gradient": -1.3302455581612165,
+          "observed_gradient": -2.1781030520313127,
+          "squared_error": 0.7188623299116803,
+          "prediction_available": true
+        },
+        "ALIGNED28": {
+          "available": true,
+          "native_field_available": true,
+          "predicted_gradient": -1.143954401642962,
+          "observed_gradient": -2.178103052031314,
+          "squared_error": 1.0694634311000502,
+          "raw_field_diagnostic": {
+            "predicted_gradient": -1.1415612645812323,
+            "squared_error": 1.0744188771302103,
+            "outside_fraction_rows": 6
+          }
+        },
+        "NATIVE28": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        },
+        "EDGE_GAUSSIAN_FINITE": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        },
+        "NEIGHBOR_GLOBAL_NATIVE_FINITE": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        }
+      }
+    },
+    "C1": {
+      "data_available": false,
+      "arms": {
+        "HISTORICAL_SELECTED_SOFT_ROW": {
+          "available": false,
+          "reason": "data_defined_primary_unavailable",
+          "prediction_available": true,
+          "native_field_available": true
+        },
+        "ALIGNED28": {
+          "available": false,
+          "native_field_available": true,
+          "prediction_available": true,
+          "reason": "FROZEN_DATA_DEFINED_PRIMARY_UNAVAILABLE"
+        },
+        "NATIVE28": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        },
+        "EDGE_GAUSSIAN_FINITE": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        },
+        "NEIGHBOR_GLOBAL_NATIVE_FINITE": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        }
+      }
+    },
+    "D1": {
+      "data_available": true,
+      "arms": {
+        "HISTORICAL_SELECTED_SOFT_ROW": {
+          "available": true,
+          "predicted_gradient": -0.4483779251129323,
+          "observed_gradient": -0.48408775125689657,
+          "squared_error": 0.001275191683232155,
+          "prediction_available": true
+        },
+        "ALIGNED28": {
+          "available": true,
+          "native_field_available": true,
+          "predicted_gradient": -0.1574707764005718,
+          "observed_gradient": -0.4840877512568965,
+          "squared_error": 0.10667864826429703,
+          "raw_field_diagnostic": {
+            "predicted_gradient": -0.7408069733091662,
+            "squared_error": 0.06590475897112257,
+            "outside_fraction_rows": 128
+          }
+        },
+        "NATIVE28": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        },
+        "EDGE_GAUSSIAN_FINITE": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        },
+        "NEIGHBOR_GLOBAL_NATIVE_FINITE": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        }
+      }
+    },
+    "E1": {
+      "data_available": true,
+      "arms": {
+        "HISTORICAL_SELECTED_SOFT_ROW": {
+          "available": true,
+          "predicted_gradient": 0.43081948237750456,
+          "observed_gradient": -0.14434986768864286,
+          "squared_error": 0.3308197812555145,
+          "prediction_available": true
+        },
+        "ALIGNED28": {
+          "available": true,
+          "native_field_available": true,
+          "predicted_gradient": -0.3227463307611758,
+          "observed_gradient": -0.14434986768864289,
+          "squared_error": 0.03182529803678961,
+          "raw_field_diagnostic": {
+            "predicted_gradient": -0.3424496933495404,
+            "squared_error": 0.039243540926877984,
+            "outside_fraction_rows": 148
+          }
+        },
+        "NATIVE28": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        },
+        "EDGE_GAUSSIAN_FINITE": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        },
+        "NEIGHBOR_GLOBAL_NATIVE_FINITE": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        }
+      }
+    },
+    "F1": {
+      "data_available": true,
+      "arms": {
+        "HISTORICAL_SELECTED_SOFT_ROW": {
+          "available": true,
+          "predicted_gradient": -0.3835259792675784,
+          "observed_gradient": -0.13640703697064185,
+          "squared_error": 0.06106777164195666,
+          "prediction_available": true
+        },
+        "ALIGNED28": {
+          "available": true,
+          "native_field_available": true,
+          "predicted_gradient": -0.12776846678230555,
+          "observed_gradient": -0.13640703697064183,
+          "squared_error": 7.462489489881224e-05,
+          "raw_field_diagnostic": {
+            "predicted_gradient": -0.17433295893185843,
+            "squared_error": 0.0014383755566082922,
+            "outside_fraction_rows": 461
+          }
+        },
+        "NATIVE28": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        },
+        "EDGE_GAUSSIAN_FINITE": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        },
+        "NEIGHBOR_GLOBAL_NATIVE_FINITE": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        }
+      }
+    },
+    "G2": {
+      "data_available": true,
+      "arms": {
+        "HISTORICAL_SELECTED_SOFT_ROW": {
+          "available": true,
+          "predicted_gradient": -0.4805930983702278,
+          "observed_gradient": 0.037240337308065044,
+          "squared_error": 0.2681514671063847,
+          "prediction_available": true
+        },
+        "ALIGNED28": {
+          "available": true,
+          "native_field_available": true,
+          "predicted_gradient": 0.10265003006652847,
+          "observed_gradient": 0.037240337308065044,
+          "squared_error": 0.004278427906756583,
+          "raw_field_diagnostic": {
+            "predicted_gradient": 0.3896886915695213,
+            "squared_error": 0.12421984242160898,
+            "outside_fraction_rows": 117
+          }
+        },
+        "NATIVE28": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        },
+        "EDGE_GAUSSIAN_FINITE": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        },
+        "NEIGHBOR_GLOBAL_NATIVE_FINITE": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        }
+      }
+    },
+    "H1": {
+      "data_available": false,
+      "arms": {
+        "HISTORICAL_SELECTED_SOFT_ROW": {
+          "available": false,
+          "reason": "data_defined_primary_unavailable",
+          "prediction_available": false,
+          "native_field_available": true
+        },
+        "ALIGNED28": {
+          "available": false,
+          "native_field_available": true,
+          "prediction_available": false,
+          "reason": "FROZEN_DATA_DEFINED_PRIMARY_UNAVAILABLE"
+        },
+        "NATIVE28": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        },
+        "EDGE_GAUSSIAN_FINITE": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        },
+        "NEIGHBOR_GLOBAL_NATIVE_FINITE": {
+          "available": false,
+          "status": "NOT_COMPUTED_UNKNOWN"
+        }
+      }
+    }
+  },
+  "historical_entry_certificate": {
+    "scores": {
+      "A1": {
+        "available": true,
+        "predicted_gradient": -0.03570979073795621,
+        "observed_gradient": -0.021674976996199715,
+        "squared_error": 0.00019697599676579689,
+        "prediction_available": true
+      },
+      "B1": {
+        "available": true,
+        "predicted_gradient": -1.3302455581612165,
+        "observed_gradient": -2.1781030520313127,
+        "squared_error": 0.7188623299116803,
+        "prediction_available": true
+      },
+      "C1": {
+        "available": false,
+        "reason": "data_defined_primary_unavailable",
+        "prediction_available": true,
+        "native_field_available": true
+      },
+      "D1": {
+        "available": true,
+        "predicted_gradient": -0.4483779251129323,
+        "observed_gradient": -0.48408775125689657,
+        "squared_error": 0.001275191683232155,
+        "prediction_available": true
+      },
+      "E1": {
+        "available": true,
+        "predicted_gradient": 0.43081948237750456,
+        "observed_gradient": -0.14434986768864286,
+        "squared_error": 0.3308197812555145,
+        "prediction_available": true
+      },
+      "F1": {
+        "available": true,
+        "predicted_gradient": -0.3835259792675784,
+        "observed_gradient": -0.13640703697064185,
+        "squared_error": 0.06106777164195666,
+        "prediction_available": true
+      },
+      "G2": {
+        "available": true,
+        "predicted_gradient": -0.4805930983702278,
+        "observed_gradient": 0.037240337308065044,
+        "squared_error": 0.2681514671063847,
+        "prediction_available": true
+      },
+      "H1": {
+        "available": false,
+        "reason": "data_defined_primary_unavailable",
+        "prediction_available": false,
+        "native_field_available": true
+      }
+    },
+    "available_patients": [
+      "A1",
+      "B1",
+      "D1",
+      "E1",
+      "F1",
+      "G2"
+    ],
+    "mean": 0.230062252932589,
+    "metadata": {
+      "status": "ORIGINAL_HISTORICAL_FIELDS_RESCORED_CERTIFIED",
+      "manifest_canonical_sha256": "3e60331b8fa8f62bf4528d3044464ccaedd50f9583a146013267b598d7634a1b",
+      "interpretation": "HISTORICAL_REUSE_ORIGINAL_SELECTED_SOFT_ROW",
+      "patient_receipts": {
+        "A1": {
+          "interpretation": "HISTORICAL_REUSE_ORIGINAL_SELECTED_SOFT_ROW",
+          "selected_index": 2,
+          "selected_config": {
+            "tau": 2.0,
+            "ridge": 0.01
+          },
+          "selected_model_key": "1694f89dee29b6f18236",
+          "selected_payload": {
+            "path": "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/1694f89dee29b6f18236__A1__fields.npz",
+            "sha256": "599becb3d1c1fac7cbe28e99d2748b4df2bfc1808af6c44c9fdafd6d50a3a694",
+            "bytes": 11877,
+            "sha_evidence": "INHERITED_ORIGINAL_SELECTION_JOURNAL_DECLARATION",
+            "byte_evidence": "D144_METADATA_STAT_ONLY_PAYLOAD_UNOPENED",
+            "field_key": "field",
+            "required_id_keys": []
+          },
+          "native_order_check": "DECLARED_PRODUCER_LINEAGE_AND_NATIVE_LENGTH_NO_INDEPENDENT_PAYLOAD_IDS",
+          "producer_once_clipped": true,
+          "consumer_clip_calls": 0,
+          "original_raw_exposed": false,
+          "evaluator_only": true
+        },
+        "B1": {
+          "interpretation": "HISTORICAL_REUSE_ORIGINAL_SELECTED_SOFT_ROW",
+          "selected_index": 2,
+          "selected_config": {
+            "tau": 2.0,
+            "ridge": 0.01
+          },
+          "selected_model_key": "d120c3423c7873429c7f",
+          "selected_payload": {
+            "path": "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/d120c3423c7873429c7f__B1__fields.npz",
+            "sha256": "e5eb7c635467ebe3bc8c422cf7347003914eef0c4104975b70386e56772147f8",
+            "bytes": 11988,
+            "sha_evidence": "INHERITED_ORIGINAL_SELECTION_JOURNAL_DECLARATION",
+            "byte_evidence": "D144_METADATA_STAT_ONLY_PAYLOAD_UNOPENED",
+            "field_key": "field",
+            "required_id_keys": []
+          },
+          "native_order_check": "DECLARED_PRODUCER_LINEAGE_AND_NATIVE_LENGTH_NO_INDEPENDENT_PAYLOAD_IDS",
+          "producer_once_clipped": true,
+          "consumer_clip_calls": 0,
+          "original_raw_exposed": false,
+          "evaluator_only": true
+        },
+        "C1": {
+          "interpretation": "HISTORICAL_REUSE_ORIGINAL_SELECTED_SOFT_ROW",
+          "selected_index": 0,
+          "selected_config": {
+            "tau": 0.5,
+            "ridge": 0.01
+          },
+          "selected_model_key": "19737837ce597fe4cf0a",
+          "selected_payload": {
+            "path": "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/19737837ce597fe4cf0a__C1__fields.npz",
+            "sha256": "edf80eeeb461b3ba44c9427539f00a61421b0af047a4c77bf533120d67e1977b",
+            "bytes": 7870,
+            "sha_evidence": "INHERITED_ORIGINAL_SELECTION_JOURNAL_DECLARATION",
+            "byte_evidence": "D144_METADATA_STAT_ONLY_PAYLOAD_UNOPENED",
+            "field_key": "field",
+            "required_id_keys": []
+          },
+          "native_order_check": "DECLARED_PRODUCER_LINEAGE_AND_NATIVE_LENGTH_NO_INDEPENDENT_PAYLOAD_IDS",
+          "producer_once_clipped": true,
+          "consumer_clip_calls": 0,
+          "original_raw_exposed": false,
+          "evaluator_only": true
+        },
+        "D1": {
+          "interpretation": "HISTORICAL_REUSE_ORIGINAL_SELECTED_SOFT_ROW",
+          "selected_index": 0,
+          "selected_config": {
+            "tau": 0.5,
+            "ridge": 0.01
+          },
+          "selected_model_key": "4c46586d54b618a7934b",
+          "selected_payload": {
+            "path": "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/4c46586d54b618a7934b__D1__fields.npz",
+            "sha256": "a68e3772400cad15d94b6c36d96601f70de90c057669fd1fab1bb811e972cfe2",
+            "bytes": 12493,
+            "sha_evidence": "INHERITED_ORIGINAL_SELECTION_JOURNAL_DECLARATION",
+            "byte_evidence": "D144_METADATA_STAT_ONLY_PAYLOAD_UNOPENED",
+            "field_key": "field",
+            "required_id_keys": []
+          },
+          "native_order_check": "DECLARED_PRODUCER_LINEAGE_AND_NATIVE_LENGTH_NO_INDEPENDENT_PAYLOAD_IDS",
+          "producer_once_clipped": true,
+          "consumer_clip_calls": 0,
+          "original_raw_exposed": false,
+          "evaluator_only": true
+        },
+        "E1": {
+          "interpretation": "HISTORICAL_REUSE_ORIGINAL_SELECTED_SOFT_ROW",
+          "selected_index": 0,
+          "selected_config": {
+            "tau": 0.5,
+            "ridge": 0.01
+          },
+          "selected_model_key": "5fff2ae6a60e9f61c70b",
+          "selected_payload": {
+            "path": "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/5fff2ae6a60e9f61c70b__E1__fields.npz",
+            "sha256": "5d18ff178cb89639e8fe998313cd5af4ba16820ae2ec532e9fa524ab577da0a9",
+            "bytes": 22994,
+            "sha_evidence": "INHERITED_ORIGINAL_SELECTION_JOURNAL_DECLARATION",
+            "byte_evidence": "D144_METADATA_STAT_ONLY_PAYLOAD_UNOPENED",
+            "field_key": "field",
+            "required_id_keys": []
+          },
+          "native_order_check": "DECLARED_PRODUCER_LINEAGE_AND_NATIVE_LENGTH_NO_INDEPENDENT_PAYLOAD_IDS",
+          "producer_once_clipped": true,
+          "consumer_clip_calls": 0,
+          "original_raw_exposed": false,
+          "evaluator_only": true
+        },
+        "F1": {
+          "interpretation": "HISTORICAL_REUSE_ORIGINAL_SELECTED_SOFT_ROW",
+          "selected_index": 0,
+          "selected_config": {
+            "tau": 0.5,
+            "ridge": 0.01
+          },
+          "selected_model_key": "4f5a21ecdfe160316e6a",
+          "selected_payload": {
+            "path": "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/4f5a21ecdfe160316e6a__F1__fields.npz",
+            "sha256": "70b9ee1afa89585cf632edd6c1d4f0fe79f7ac667ffd421a370998f6aae835e3",
+            "bytes": 26162,
+            "sha_evidence": "INHERITED_ORIGINAL_SELECTION_JOURNAL_DECLARATION",
+            "byte_evidence": "D144_METADATA_STAT_ONLY_PAYLOAD_UNOPENED",
+            "field_key": "field",
+            "required_id_keys": []
+          },
+          "native_order_check": "DECLARED_PRODUCER_LINEAGE_AND_NATIVE_LENGTH_NO_INDEPENDENT_PAYLOAD_IDS",
+          "producer_once_clipped": true,
+          "consumer_clip_calls": 0,
+          "original_raw_exposed": false,
+          "evaluator_only": true
+        },
+        "G2": {
+          "interpretation": "HISTORICAL_REUSE_ORIGINAL_SELECTED_SOFT_ROW",
+          "selected_index": 0,
+          "selected_config": {
+            "tau": 0.5,
+            "ridge": 0.01
+          },
+          "selected_model_key": "bed07eb1fed705e89e54",
+          "selected_payload": {
+            "path": "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/bed07eb1fed705e89e54__G2__fields.npz",
+            "sha256": "caf1820fbdcf9487d18bfabb296986c5f134b68571674e564e2565c0ef4b5177",
+            "bytes": 18644,
+            "sha_evidence": "INHERITED_ORIGINAL_SELECTION_JOURNAL_DECLARATION",
+            "byte_evidence": "D144_METADATA_STAT_ONLY_PAYLOAD_UNOPENED",
+            "field_key": "field",
+            "required_id_keys": []
+          },
+          "native_order_check": "DECLARED_PRODUCER_LINEAGE_AND_NATIVE_LENGTH_NO_INDEPENDENT_PAYLOAD_IDS",
+          "producer_once_clipped": true,
+          "consumer_clip_calls": 0,
+          "original_raw_exposed": false,
+          "evaluator_only": true
+        },
+        "H1": {
+          "interpretation": "HISTORICAL_REUSE_ORIGINAL_SELECTED_SOFT_ROW",
+          "selected_index": 3,
+          "selected_config": {
+            "tau": 2.0,
+            "ridge": 1.0
+          },
+          "selected_model_key": "001a40a9c95946c1b458",
+          "selected_payload": {
+            "path": "experiments/M1_SOFT_REFERENCE_REAL_V1/run01/001a40a9c95946c1b458__H1__fields.npz",
+            "sha256": "68b606175179c5e57f2d4f756e03fb18081e5510e2bfeed683a09e1dcfccc165",
+            "bytes": 23524,
+            "sha_evidence": "INHERITED_ORIGINAL_SELECTION_JOURNAL_DECLARATION",
+            "byte_evidence": "D144_METADATA_STAT_ONLY_PAYLOAD_UNOPENED",
+            "field_key": "field",
+            "required_id_keys": []
+          },
+          "native_order_check": "DECLARED_PRODUCER_LINEAGE_AND_NATIVE_LENGTH_NO_INDEPENDENT_PAYLOAD_IDS",
+          "producer_once_clipped": true,
+          "consumer_clip_calls": 0,
+          "original_raw_exposed": false,
+          "evaluator_only": true
+        }
+      },
+      "raw_fields_exposed": false,
+      "evaluator_only": true
+    }
+  },
+  "reported_fit_schedule": {
+    "shared_baselines": 15,
+    "correction_fits": 22,
+    "correction_statuses": {
+      "ACCEPTED": 22
+    },
+    "selections": [
+      {
+        "held": "A1",
+        "arm": "ALIGNED28",
+        "inner": [
+          "C1",
+          "D1",
+          "E1",
+          "F1",
+          "G2",
+          "H1"
+        ],
+        "outer": [
+          "B1",
+          "C1",
+          "D1",
+          "E1",
+          "F1",
+          "G2",
+          "H1"
+        ],
+        "tuner": "B1",
+        "selected_slot": 1,
+        "selected_lambda": 0.1,
+        "status": "HELD_FIELD_ACCEPTED",
+        "outer_key": "68ddc3c96c0deec1dbba0d1f"
+      },
+      {
+        "held": "B1",
+        "arm": "ALIGNED28",
+        "inner": [
+          "C1",
+          "D1",
+          "E1",
+          "F1",
+          "G2",
+          "H1"
+        ],
+        "outer": [
+          "A1",
+          "C1",
+          "D1",
+          "E1",
+          "F1",
+          "G2",
+          "H1"
+        ],
+        "tuner": "A1",
+        "selected_slot": 0,
+        "selected_lambda": 0.01,
+        "status": "HELD_FIELD_ACCEPTED",
+        "outer_key": "b8b17271aa1a1178c7a51759"
+      },
+      {
+        "held": "C1",
+        "arm": "ALIGNED28",
+        "inner": [
+          "B1",
+          "D1",
+          "E1",
+          "F1",
+          "G2",
+          "H1"
+        ],
+        "outer": [
+          "A1",
+          "B1",
+          "D1",
+          "E1",
+          "F1",
+          "G2",
+          "H1"
+        ],
+        "tuner": "A1",
+        "selected_slot": 0,
+        "selected_lambda": 0.01,
+        "status": "HELD_FIELD_ACCEPTED",
+        "outer_key": "775aef17a4a39cbdc4e909b9"
+      },
+      {
+        "held": "D1",
+        "arm": "ALIGNED28",
+        "inner": [
+          "B1",
+          "C1",
+          "E1",
+          "F1",
+          "G2",
+          "H1"
+        ],
+        "outer": [
+          "A1",
+          "B1",
+          "C1",
+          "E1",
+          "F1",
+          "G2",
+          "H1"
+        ],
+        "tuner": "A1",
+        "selected_slot": 1,
+        "selected_lambda": 0.1,
+        "status": "HELD_FIELD_ACCEPTED",
+        "outer_key": "81217e347875d9e9f57f2430"
+      },
+      {
+        "held": "E1",
+        "arm": "ALIGNED28",
+        "inner": [
+          "B1",
+          "C1",
+          "D1",
+          "F1",
+          "G2",
+          "H1"
+        ],
+        "outer": [
+          "A1",
+          "B1",
+          "C1",
+          "D1",
+          "F1",
+          "G2",
+          "H1"
+        ],
+        "tuner": "A1",
+        "selected_slot": 1,
+        "selected_lambda": 0.1,
+        "status": "HELD_FIELD_ACCEPTED",
+        "outer_key": "bf8cc1314c242139bfa7e2cf"
+      },
+      {
+        "held": "F1",
+        "arm": "ALIGNED28",
+        "inner": [
+          "B1",
+          "C1",
+          "D1",
+          "E1",
+          "G2",
+          "H1"
+        ],
+        "outer": [
+          "A1",
+          "B1",
+          "C1",
+          "D1",
+          "E1",
+          "G2",
+          "H1"
+        ],
+        "tuner": "A1",
+        "selected_slot": 1,
+        "selected_lambda": 0.1,
+        "status": "HELD_FIELD_ACCEPTED",
+        "outer_key": "40df2194c66d5c4afdb67fcf"
+      },
+      {
+        "held": "G2",
+        "arm": "ALIGNED28",
+        "inner": [
+          "B1",
+          "C1",
+          "D1",
+          "E1",
+          "F1",
+          "H1"
+        ],
+        "outer": [
+          "A1",
+          "B1",
+          "C1",
+          "D1",
+          "E1",
+          "F1",
+          "H1"
+        ],
+        "tuner": "A1",
+        "selected_slot": 0,
+        "selected_lambda": 0.01,
+        "status": "HELD_FIELD_ACCEPTED",
+        "outer_key": "f1fc14b954ee87254d371d2f"
+      },
+      {
+        "held": "H1",
+        "arm": "ALIGNED28",
+        "inner": [
+          "B1",
+          "C1",
+          "D1",
+          "E1",
+          "F1",
+          "G2"
+        ],
+        "outer": [
+          "A1",
+          "B1",
+          "C1",
+          "D1",
+          "E1",
+          "F1",
+          "G2"
+        ],
+        "tuner": "A1",
+        "selected_slot": 0,
+        "selected_lambda": 0.01,
+        "status": "HELD_FIELD_ACCEPTED",
+        "outer_key": "ec4fd162c438d504de78bd07"
+      }
+    ]
+  },
+  "closure": {
+    "estimator_menu": "CLOSED_ADAPTIVE_FUTILITY",
+    "remaining_fit_slots": 66,
+    "remaining_status": "CLOSED_NO_RETRY",
+    "three_fresh_rivals": "NOT_COMPUTED_UNKNOWN",
+    "no_retry_or_numerical_repair_or_renamed_restart": true
+  },
+  "source_byte_locks_unchanged": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "98e2da2bc834f30ebfa9b0a95f233845b629821660f7015bd21f0621931e9875",
+      "bytes": 11109,
+      "matched": true
+    },
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "bytes": 32877,
+      "matched": true
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "eb6fbd1008ab74928c35cbd5ec2c8b12f63443156ce667dd11d2de6ce7b79ba6",
+      "bytes": 37120,
+      "matched": true
+    },
+    {
+      "path": "DECISIONS.md",
+      "sha256": "69c51b2f2d17f0a7c7e5be5e10f6265112dbfeebf7414b06e876ebf6f3635fcd",
+      "bytes": 307053,
+      "matched": true
+    },
+    {
+      "path": "src/m1_aligned_relation_v2.py",
+      "sha256": "67a150f487ff5e55724cb6ce81216ff51b23e2cf7c18c99d03968750af96edc0",
+      "bytes": 36380,
+      "matched": true
+    },
+    {
+      "path": "src/m1_aligned_relation_data_v1.py",
+      "sha256": "baa03e13d17d39f1c7bb53b2ec819a4e2120b99bbb0f22c8da58045e761641b4",
+      "bytes": 27430,
+      "matched": true
+    },
+    {
+      "path": "src/run_m1_aligned_relation_real_v2.py",
+      "sha256": "c79e15a563e8ebbec8f598becd8889b0e18ed694258d2c6cb3a77eb1d5e1c0d5",
+      "bytes": 27142,
+      "matched": true
+    },
+    {
+      "path": "src/m1_relative_risk_data.py",
+      "sha256": "4a8dfa915df74889d521faffbf1f29084e9e4fca29dbc95c616cc3d9eb9c4858",
+      "bytes": 16278,
+      "matched": true
+    },
+    {
+      "path": "src/m1_soft_reference_data.py",
+      "sha256": "d3ea8a6eee437d7b66270ce054394f525627567e9e50058a974831d5e7f6a946",
+      "bytes": 4812,
+      "matched": true
+    },
+    {
+      "path": "src/m1_soft_reference_learner.py",
+      "sha256": "ff60c969b81085ace314f91aa60217f73e517377ce4d9372495ed2c76c05a549",
+      "bytes": 34595,
+      "matched": true
+    },
+    {
+      "path": "src/run_m1_soft_reference_real.py",
+      "sha256": "c9d9554cb72f5cd90c586b4dbcae8d213e4306ad1743e50b80e72c1010fe8485",
+      "bytes": 17246,
+      "matched": true
+    },
+    {
+      "path": "src/m1_historical_row_comparator_v1.py",
+      "sha256": "e354bf463caaffd8962597b9477dc3cb3fdd70cb1e3d2fcb2c3d8cb109152406",
+      "bytes": 21204,
+      "matched": true
+    },
+    {
+      "path": "src/run_m1_aligned_relation_historical_v1.py",
+      "sha256": "8bb76f004fdb4babd7f5d3ccfb32654711195771641eb115149bdbcb4c52fa37",
+      "bytes": 23634,
+      "matched": true
+    },
+    {
+      "path": "manifests/m1_aligned_relation_data_contract_v001.json",
+      "sha256": "091de1fe9581902d858ea35d6dbc8d5eef4ac61c839c8c3231ffe40812312d33",
+      "bytes": 19649,
+      "matched": true
+    },
+    {
+      "path": "manifests/m1_historical_row_treatment_v001.json",
+      "sha256": "5959ee4b9437f6c45c3e4ae8e804471e5addbdc9de142350c10d7423faee4249",
+      "bytes": 69888,
+      "matched": true
+    },
+    {
+      "path": "protocols/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_CAPS_v001.json",
+      "sha256": "4afba48b2b6e452fed86c8260f1628410363a4096039db33ba301c67a91f4702",
+      "bytes": 6884,
+      "matched": true
+    },
+    {
+      "path": "protocols/M1_ALIGNED_RELATION_DEVELOPMENT_v001.md",
+      "sha256": "a77af87405047bd5cae55491b15e0f9ccb32b5dd329561926015854e7da68e89",
+      "bytes": 12365,
+      "matched": true
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/HISTORICAL_ROW_PROTOCOL_SOURCE_ADOPTION_v001.json",
+      "sha256": "a22b13aa3d01bc9794104ccef9f57c4d62a7980e45df2732f7c9b0edd6c642ea",
+      "bytes": 5616,
+      "matched": true
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/FINAL_SOURCE_ADOPTION_v001.json",
+      "sha256": "8857258374171aa490d48b7b0f32334c46a2bddfb9968af7fd7851b9e040f7c8",
+      "bytes": 21754,
+      "matched": true
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/LANE_A_REVISION_v001.md",
+      "sha256": "c19bd649b724fe63ccafd3e35a27596e6ccf8cd6e9b06343b845e9455a9ad432",
+      "bytes": 18098,
+      "matched": true
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/INDEPENDENT_CRITIC_EVALUATOR_v001.md",
+      "sha256": "bec04df4153719b9e817157954b029954f287d8ed4d7aa583467ac66a74624c6",
+      "bytes": 23233,
+      "matched": true
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/native_reader_card_v001.json",
+      "sha256": "ed8f3f8c48d0891bbcb92e2eb35e42a255a82399a44d9204bbae18c33c65408b",
+      "bytes": 20638,
+      "matched": true
+    }
+  ],
+  "actual_observable_caps": {
+    "callbacks_started": {
+      "actual": 37,
+      "cap": 103,
+      "within": true
+    },
+    "baseline_fit_callbacks": {
+      "actual": 15,
+      "cap": 15,
+      "within": true
+    },
+    "projection_draws": {
+      "actual": 92640,
+      "cap": 395264,
+      "within": true
+    },
+    "image_transform_calls": {
+      "actual": 122,
+      "cap": 704,
+      "within": true
+    },
+    "image_transform_rows": {
+      "actual": 52192,
+      "cap": 257152,
+      "within": true
+    },
+    "image_transform_elements": {
+      "actual": 80584448,
+      "cap": 397042688,
+      "within": true
+    },
+    "dense_matmul_calls": {
+      "actual": 455,
+      "cap": 18048,
+      "within": true
+    },
+    "dense_matmul_multiply_adds": {
+      "actual": 103208840992,
+      "cap": 627309416448,
+      "within": true
+    },
+    "tanh_elements": {
+      "actual": 417536,
+      "cap": 2057216,
+      "within": true
+    },
+    "dense_matvec_calls": {
+      "actual": 311,
+      "cap": 3200,
+      "within": true
+    },
+    "dense_matvec_multiply_adds": {
+      "actual": 210737092,
+      "cap": 1033530880,
+      "within": true
+    },
+    "cholesky_calls": {
+      "actual": 37,
+      "cap": 448,
+      "within": true
+    },
+    "cholesky_dimension_cubes": {
+      "actual": 55212440704,
+      "cap": 236328206336,
+      "within": true
+    },
+    "spd_solve_calls": {
+      "actual": 37,
+      "cap": 320,
+      "within": true
+    },
+    "triangular_solve_calls": {
+      "actual": 74,
+      "cap": 768,
+      "within": true
+    },
+    "triangular_solve_dimension_squares": {
+      "actual": 71552576,
+      "cap": 311574528,
+      "within": true
+    },
+    "baseline_context_dot_multiply_adds": {
+      "actual": 94184,
+      "cap": 543488,
+      "within": true
+    },
+    "accepted_baseline_fits": {
+      "actual": 15,
+      "cap": 15,
+      "within": true
+    },
+    "correction_fit_callbacks": {
+      "actual": 22,
+      "cap": 88,
+      "within": true
+    },
+    "arm_callback_ALIGNED28": {
+      "actual": 22,
+      "cap": 22,
+      "within": true
+    },
+    "candidate_basis_contractions": {
+      "actual": 218624,
+      "cap": 3670016,
+      "within": true
+    },
+    "candidate_cycle_contractions": {
+      "actual": 98,
+      "cap": 896,
+      "within": true
+    },
+    "candidate_cycle_nominal_multiplications": {
+      "actual": 314703872,
+      "cap": 2877292544,
+      "within": true
+    },
+    "patient_correction_moment_calls": {
+      "actual": 98,
+      "cap": 1792,
+      "within": true
+    },
+    "arm_statistics_constructions": {
+      "actual": 15,
+      "cap": 60,
+      "within": true
+    },
+    "accepted_correction_fits": {
+      "actual": 22,
+      "cap": 88,
+      "within": true
+    },
+    "prediction_calls": {
+      "actual": 24,
+      "cap": 256,
+      "within": true
+    },
+    "field_clip_elements": {
+      "actual": 8949,
+      "cap": 45312,
+      "within": true
+    },
+    "prediction_rows": {
+      "actual": 8949,
+      "cap": 45312,
+      "within": true
+    },
+    "accepted_predictions": {
+      "actual": 24,
+      "cap": 256,
+      "within": true
+    },
+    "arm_statistics_reuses": {
+      "actual": 7,
+      "cap": 28,
+      "within": true
+    },
+    "data_reader_open_attempts": {
+      "actual": 26,
+      "cap": 26,
+      "within": true
+    },
+    "data_reader_files": {
+      "actual": 26,
+      "cap": 26,
+      "within": true
+    },
+    "data_reader_bytes": {
+      "actual": 20515458,
+      "cap": 20765331,
+      "within": true
+    },
+    "data_json_parses": {
+      "actual": 10,
+      "cap": 10,
+      "within": true
+    },
+    "data_json_keys_parsed": {
+      "actual": 3763,
+      "cap": 1000000,
+      "within": true
+    },
+    "data_source_lock_files": {
+      "actual": 4,
+      "cap": 4,
+      "within": true
+    },
+    "data_source_lock_bytes": {
+      "actual": 83115,
+      "cap": 83115,
+      "within": true
+    },
+    "data_npz_containers": {
+      "actual": 8,
+      "cap": 8,
+      "within": true
+    },
+    "data_npz_keys_discovered": {
+      "actual": 32,
+      "cap": 256,
+      "within": true
+    },
+    "data_npz_arrays_read": {
+      "actual": 32,
+      "cap": 32,
+      "within": true
+    },
+    "data_npz_array_bytes": {
+      "actual": 10893388,
+      "cap": 22428384,
+      "within": true
+    },
+    "data_npz_array_rows": {
+      "actual": 13948,
+      "cap": 13948,
+      "within": true
+    },
+    "data_npz_array_columns": {
+      "actual": 6184,
+      "cap": 6184,
+      "within": true
+    },
+    "data_image_patients_loaded": {
+      "actual": 8,
+      "cap": 8,
+      "within": true
+    },
+    "data_image_native_rows": {
+      "actual": 3487,
+      "cap": 3487,
+      "within": true
+    },
+    "data_image_cache_hits": {
+      "actual": 284,
+      "cap": 512,
+      "within": true
+    },
+    "data_truth_requests": {
+      "actual": 122,
+      "cap": 170,
+      "within": true
+    },
+    "data_csv_decoded_bytes": {
+      "actual": 106959094,
+      "cap": 268435456,
+      "within": true
+    },
+    "data_csv_header_columns": {
+      "actual": 122221,
+      "cap": 122221,
+      "within": true
+    },
+    "data_csv_rows": {
+      "actual": 3481,
+      "cap": 3487,
+      "within": true
+    },
+    "data_csv_cells_parsed": {
+      "actual": 53016724,
+      "cap": 53109354,
+      "within": true
+    },
+    "data_csv_denominator_cells_summed": {
+      "actual": 53016724,
+      "cap": 53109354,
+      "within": true
+    },
+    "data_truth_patients_decoded": {
+      "actual": 8,
+      "cap": 8,
+      "within": true
+    },
+    "data_truth_native_rows": {
+      "actual": 3487,
+      "cap": 3487,
+      "within": true
+    },
+    "data_truth_cache_hits": {
+      "actual": 114,
+      "cap": 162,
+      "within": true
+    },
+    "historical_metadata_validations": {
+      "actual": 1,
+      "cap": 1,
+      "within": true
+    },
+    "historical_payload_opens": {
+      "actual": 8,
+      "cap": 8,
+      "within": true
+    },
+    "historical_payload_bytes": {
+      "actual": 135552,
+      "cap": 135552,
+      "within": true
+    },
+    "historical_payload_hash_checks": {
+      "actual": 8,
+      "cap": 8,
+      "within": true
+    },
+    "historical_npz_decodes": {
+      "actual": 8,
+      "cap": 8,
+      "within": true
+    },
+    "historical_npz_keys_seen": {
+      "actual": 40,
+      "cap": 256,
+      "within": true
+    },
+    "historical_arrays_decoded": {
+      "actual": 8,
+      "cap": 8,
+      "within": true
+    },
+    "historical_array_values_decoded": {
+      "actual": 3487,
+      "cap": 3487,
+      "within": true
+    },
+    "historical_fields_loaded": {
+      "actual": 8,
+      "cap": 8,
+      "within": true
+    },
+    "historical_native_order_checks": {
+      "actual": 8,
+      "cap": 8,
+      "within": true
+    },
+    "historical_truth_requests": {
+      "actual": 8,
+      "cap": 8,
+      "within": true
+    },
+    "historical_report_requests": {
+      "actual": 8,
+      "cap": 8,
+      "within": true
+    },
+    "historical_patients_evaluated": {
+      "actual": 8,
+      "cap": 8,
+      "within": true
+    },
+    "historical_score_checks": {
+      "actual": 19,
+      "cap": 19,
+      "within": true
+    },
+    "historical_cache_hits": {
+      "actual": 0,
+      "cap": 0,
+      "within": true
+    },
+    "preparations": {
+      "actual": 15,
+      "cap": 15,
+      "within": true
+    },
+    "correction_attempts": {
+      "actual": 22,
+      "cap": 88,
+      "within": true
+    },
+    "prediction_attempts": {
+      "actual": 24,
+      "cap": 96,
+      "within": true
+    },
+    "outer_selections": {
+      "actual": 8,
+      "cap": 32,
+      "within": true
+    }
+  },
+  "observed_counter_count": 75,
+  "registered_counter_count": 95,
+  "unemitted_counter_names": [
+    "arm_callback_EDGE_GAUSSIAN_FINITE",
+    "arm_callback_NATIVE28",
+    "arm_callback_NEIGHBOR_GLOBAL_NATIVE_FINITE",
+    "data_reader_failures",
+    "data_row_cache_hits",
+    "data_row_outer_fields_loaded",
+    "edge_factored_gram_calls",
+    "failed_baseline_fits",
+    "failed_correction_fits",
+    "kernel_distance_elements",
+    "kernel_exp_elements",
+    "landmark_cholesky_calls",
+    "landmark_distance_elements",
+    "neighbor_exact_distance_elements",
+    "neighbor_mean_elements",
+    "neighbor_radius_queries",
+    "neighbor_tree_builds",
+    "neighbor_tree_queries",
+    "point_landmark_candidates",
+    "triangular_solve_dimension_cubes"
+  ],
+  "unemitted_counter_interpretation": "Not claimed independently measured. Completed arm onlyALIGNED28 and no failures in actualjournal; unexecuted control branches remain absent, not falsely independently audited zero.",
+  "cost": {
+    "body_wall_seconds": 30.53200000000652,
+    "body_cpu_seconds": 7.203125,
+    "OS_peak_bytes": 825327616,
+    "sampled_RSS_bytes": 644820992,
+    "command_wall_seconds": 31.9926617,
+    "actual_output_files": 76,
+    "actual_output_bytes": 2150119,
+    "manifest_files_type": "dict",
+    "manifest_files_count": 75,
+    "manifest_bytes_without_manifest": 2133174,
+    "resource_scope": "Actual worker source counters/bodyresources separate from commandwall/preflight/egress/rootintake; incomplete internal BLAS/process-tree/orchestration accounting remains limited."
+  },
+  "output_JSON_pins": [
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/data_journal.json",
+      "sha256": "571b54fbe313bc701f5d93de15a4345f087b1678afb8bc464ac4a41635804397",
+      "bytes": 59220
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/engine_journal.json",
+      "sha256": "0bbf7047b0735f1c7f230d06b990c6f301328fd3fe33e3cb2bd2666007571391",
+      "bytes": 37920
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/historical_entry_certificate.json",
+      "sha256": "1cd9dcbc2d4ee78cea4635f3fa1b2af43cd88d1224ab6e4ad67555f5d19a4240",
+      "bytes": 10277
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/historical_evaluator_journal.json",
+      "sha256": "7ab4d176b25cbae4067276cd6485394904c0168d33b62e85a29daf252a5acf0e",
+      "bytes": 554
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/invocation.json",
+      "sha256": "b3ae37a874149749090197e978b1e1f0ad8d4a5e98759d0003937de974bfeced",
+      "bytes": 330
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/output_manifest.json",
+      "sha256": "a8a16074e66fc50d44df8e03341ad5d757eeef65bb179394d91a383f829d4d57",
+      "bytes": 16945
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/patient_losses.json",
+      "sha256": "ee29346ab079878c7352f88c29121739bd8e5f5a1b6e8b9da5fb6e500ec3fcdf",
+      "bytes": 8341
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/summary.json",
+      "sha256": "d9cf8eeba31287ba2b1cffc8102d3f9891c3b328edfaced9f4642fed12de9cfe",
+      "bytes": 5128
+    }
+  ],
+  "output_inventory": [
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/data_journal.json",
+      "bytes": 59220
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/engine_journal.json",
+      "bytes": 37920
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/06e93566b0f6aa839bf29bd9_A1_TUNER.npz",
+      "bytes": 5417
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/26a831c2efdd467564d539df_A1_TUNER.npz",
+      "bytes": 5878
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/3f7f7b09c5e006b7850168bb_A1_TUNER.npz",
+      "bytes": 5692
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/40df2194c66d5c4afdb67fcf_F1_HELD.npz",
+      "bytes": 9678
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/4bd7bfe76dcf50e264e72e23_A1_TUNER.npz",
+      "bytes": 5889
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/68ddc3c96c0deec1dbba0d1f_A1_HELD.npz",
+      "bytes": 5733
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/70ef0ffbf54889ee9ce6ad65_A1_TUNER.npz",
+      "bytes": 5238
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/775aef17a4a39cbdc4e909b9_C1_HELD.npz",
+      "bytes": 3674
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/81217e347875d9e9f57f2430_D1_HELD.npz",
+      "bytes": 5376
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/8bc0230a81daa47beeff17fb_A1_TUNER.npz",
+      "bytes": 5698
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/8e87229002500c6e42bbf5dd_A1_TUNER.npz",
+      "bytes": 5212
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/a020428ab4e8f2dccb1f5a1e_A1_TUNER.npz",
+      "bytes": 5728
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/b0c01100dbadd7b0587edc26_A1_TUNER.npz",
+      "bytes": 5823
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/b2d71ff4d3acacb26de0a9be_A1_TUNER.npz",
+      "bytes": 6124
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/b2d71ff4d3acacb26de0a9be_B1_TUNER.npz",
+      "bytes": 5873
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/b8b17271aa1a1178c7a51759_B1_HELD.npz",
+      "bytes": 5887
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/b96250d8a26bc8484298645e_A1_TUNER.npz",
+      "bytes": 5808
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/bf8cc1314c242139bfa7e2cf_E1_HELD.npz",
+      "bytes": 10128
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/cf8d6a4e077080d3dd79a7ef_A1_TUNER.npz",
+      "bytes": 5416
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/de9b777cc6c1bf755e8d61bf_A1_TUNER.npz",
+      "bytes": 6135
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/de9b777cc6c1bf755e8d61bf_B1_TUNER.npz",
+      "bytes": 5876
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/ec4fd162c438d504de78bd07_H1_HELD.npz",
+      "bytes": 10703
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/ef886cf150798df8638b9362_A1_TUNER.npz",
+      "bytes": 5747
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/fields/f1fc14b954ee87254d371d2f_G2_HELD.npz",
+      "bytes": 8207
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/historical_entry_certificate.json",
+      "bytes": 10277
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/historical_evaluator_journal.json",
+      "bytes": 554
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/invocation.json",
+      "bytes": 330
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/06e93566b0f6aa839bf29bd9.json",
+      "bytes": 2676
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/06e93566b0f6aa839bf29bd9.npz",
+      "bytes": 81877
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/26a831c2efdd467564d539df.json",
+      "bytes": 2672
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/26a831c2efdd467564d539df.npz",
+      "bytes": 81876
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/3f7f7b09c5e006b7850168bb.json",
+      "bytes": 2674
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/3f7f7b09c5e006b7850168bb.npz",
+      "bytes": 81885
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/40df2194c66d5c4afdb67fcf.json",
+      "bytes": 2721
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/40df2194c66d5c4afdb67fcf.npz",
+      "bytes": 81875
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/4bd7bfe76dcf50e264e72e23.json",
+      "bytes": 2674
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/4bd7bfe76dcf50e264e72e23.npz",
+      "bytes": 81876
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/68ddc3c96c0deec1dbba0d1f.json",
+      "bytes": 2719
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/68ddc3c96c0deec1dbba0d1f.npz",
+      "bytes": 81851
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/70ef0ffbf54889ee9ce6ad65.json",
+      "bytes": 2672
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/70ef0ffbf54889ee9ce6ad65.npz",
+      "bytes": 81891
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/775aef17a4a39cbdc4e909b9.json",
+      "bytes": 2723
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/775aef17a4a39cbdc4e909b9.npz",
+      "bytes": 81890
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/81217e347875d9e9f57f2430.json",
+      "bytes": 2720
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/81217e347875d9e9f57f2430.npz",
+      "bytes": 81875
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/8bc0230a81daa47beeff17fb.json",
+      "bytes": 2678
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/8bc0230a81daa47beeff17fb.npz",
+      "bytes": 81886
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/8e87229002500c6e42bbf5dd.json",
+      "bytes": 2673
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/8e87229002500c6e42bbf5dd.npz",
+      "bytes": 81892
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/a020428ab4e8f2dccb1f5a1e.json",
+      "bytes": 2676
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/a020428ab4e8f2dccb1f5a1e.npz",
+      "bytes": 81865
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/b0c01100dbadd7b0587edc26.json",
+      "bytes": 2677
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/b0c01100dbadd7b0587edc26.npz",
+      "bytes": 81885
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/b2d71ff4d3acacb26de0a9be.json",
+      "bytes": 2674
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/b2d71ff4d3acacb26de0a9be.npz",
+      "bytes": 81858
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/b8b17271aa1a1178c7a51759.json",
+      "bytes": 2721
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/b8b17271aa1a1178c7a51759.npz",
+      "bytes": 81858
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/b96250d8a26bc8484298645e.json",
+      "bytes": 2678
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/b96250d8a26bc8484298645e.npz",
+      "bytes": 81884
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/bf8cc1314c242139bfa7e2cf.json",
+      "bytes": 2720
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/bf8cc1314c242139bfa7e2cf.npz",
+      "bytes": 81886
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/cf8d6a4e077080d3dd79a7ef.json",
+      "bytes": 2677
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/cf8d6a4e077080d3dd79a7ef.npz",
+      "bytes": 81877
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/de9b777cc6c1bf755e8d61bf.json",
+      "bytes": 2676
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/de9b777cc6c1bf755e8d61bf.npz",
+      "bytes": 81857
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/ec4fd162c438d504de78bd07.json",
+      "bytes": 2719
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/ec4fd162c438d504de78bd07.npz",
+      "bytes": 81877
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/ef886cf150798df8638b9362.json",
+      "bytes": 2674
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/ef886cf150798df8638b9362.npz",
+      "bytes": 81865
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/f1fc14b954ee87254d371d2f.json",
+      "bytes": 2721
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/f1fc14b954ee87254d371d2f.npz",
+      "bytes": 81863
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/output_manifest.json",
+      "bytes": 16945
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/patient_losses.json",
+      "bytes": 8341
+    },
+    {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/summary.json",
+      "bytes": 5128
+    }
+  ],
+  "reader_events": {
+    "failed_sources": [],
+    "counts": {
+      "truth_access": 122,
+      "array": 32,
+      "native_order": 8,
+      "measured_target_join": 7,
+      "release": 1,
+      "truth_decode": 8,
+      "read": 26
+    }
+  },
+  "stale_reader_annotations": {
+    "numerical_real_payload_availability": "UNKNOWN_UNTIL_NEW_RELEASE_AND_READ",
+    "scientific_fits": 0,
+    "resolution": "Immutable source literal UNKNOWN and reader-onlyscientific_fits0 do not govern actual completed37fits. Actual read/native/truth events and Engine/modelsummary govern; do not patch frozen journal/source."
+  },
+  "historical_bridge_interpretation": "Actual worker rescored all8 originalselectedfields and all6triples+mean with full49 opaque pins beforeEngine. Nativeorder uses declared producer/frozeninputlength/order bridge, not independent original payloadIDs; originalruntime/rawkeysUNKNOWN retained.",
+  "metadata_intake_deviation": "255c70 EXIT1 only after printed genuinecaps/Engine/data metadata due dictionary outputmanifest indexed as list; corrected intake reads dictionary without changing original files. Not scientific failure/retry.",
+  "saved_numerical_audit": "NONE_ALLOCATED_OR_RUN; rootmetadata/cap/source/JSONhash intake only. No outputNPZ or originalpayload decode/hash, no field/matrix/equation reconstruction/refit/solve/optimizer. Utility reported by genuine soleinvocation, not independently numerically audited.",
+  "scientific_limits": "Adaptive oneHER2ST source; patientindependence unconfirmed/pretrainingUNVERIFIABLE/ncal0/no untouchedconfirmation/physicalcost/fullN3. Negative closes this exactestimator/menu; no cyclecausal attribution or universalfamilyfailure. Original different comparatorsemantic entryfailure remains separate.",
+  "administrative_read_bytes_so_far": 1115272
+}

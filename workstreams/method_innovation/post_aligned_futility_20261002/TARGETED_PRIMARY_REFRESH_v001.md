@@ -1,0 +1,20 @@
+# D146 targeted primary-source refresh
+
+Source-only note, accessed 2026-10-02 UTC. Two registered queries consumed; two distinct primary documents inspected. No model/code/payload execution, downloads, installations or public contacts. This is a limited competition/assumption check, not a comprehensive search or novelty certificate.
+
+Queries (exact):
+
+1. `histology spatial transcriptomics prediction graph total variation graph trend filtering 2026`, domains arxiv.org, nature.com, proceedings.mlr.press.
+2. `network lasso clustering optimization large graphs total variation Hallac Boyd Leskovec`, domains stanford.edu, arxiv.org.
+
+Network Lasso — Hallac, Leskovec and Boyd, KDD 2015, DOI 10.1145/2783258.2783313. [Author-hosted primary PDF](https://web.stanford.edu/~boyd/papers/pdf/network_lasso.pdf). Reading depth: displayed introductory formulation Eq.(2), scalar/vector graph penalties and selected ADMM/stopping discussion, not an independent full-paper replication. The objective combines convex node costs with nonnegative weighted norms of adjacent-node differences. In the scalar case this is weighted graph total variation. Node constraints can enter extended convex costs. This supplies a direct conventional comparison for image-weighted scalar-TV denoising. It establishes neither molecular edge alignment nor a benefit on this project. The displayed paper distinguishes norm from squared-norm Laplacian penalties and warns that high numerical accuracy may converge slowly; its authors' convergence claim does not certify an unimplemented local solver. Code license and redistribution permission were not established; no source/PDF copied into Git.
+
+Root inference: scalar denoising with this objective is a conventional graph-TV case; no task-specific increment is established. A known method could still earn a practical contribution. These are source-level inferences without numerical validation.
+
+MVHybrid — Cho et al., [official PMLR v316/cho26a page](https://proceedings.mlr.press/v316/cho26a.html), 2026 listing. Reading depth this pass: official abstract and citation metadata only; one repeated excerpt of the same cached HTML was necessary because the first multi-document result did not expose its abstract. No new distinct document was opened. The abstract describes an SSM/ViT pathology backbone, matched self-supervised pretraining data and random versus leave-one-study-out assessment. Reported predictive improvements are author claims for their dataset/metric, not this project's regional-gradient result or an independent reproduction. Architecture/representation and source transfer are relevant competing explanations; the page does not identify why D145 failed or validate graph-TV smoothing.
+
+Existing repository search 0a19b6 resolves this family to MVHYBRID_CHO_2025 in literature/refresh_20260929/cs_2026_sources.jsonl and master_2026_sources_v002.jsonl. Its recorded 2025 workshop lineage versus 2026 proceedings listing remains unresolved as a first-public date. Do not count it as a new independent 2026 study, overwrite the dated registry or upgrade this pass to the previous PDF reading depth. No duplicate study record was created.
+
+Other returned results include RNA-assisted spatial-domain analysis and different molecular targets. Search snippets were not promoted to compatible H&E-only baselines or evidence of efficacy. The finite queries do not establish absence of other TV/histology methods. No extra search, PDF, primary page or bibliography sweep is released after this note; unused search allowance is closed.
+
+Accounting: actual web queries2/distinct inspected primary documents2; cached same-HTML excerpt repeat1, no additional query/subject. Network PDF has10pages; only displayed early sections were read. Tool/network byte transfers, engine index reads and complete orchestration wall/CPU/memory are not independently measured. The explicit root file-read and publication scopes are separate; no fabricated global I/O or full resource-compliance claim.

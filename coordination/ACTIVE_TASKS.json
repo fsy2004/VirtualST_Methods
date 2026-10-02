@@ -19,16 +19,11 @@
   },
   "active": [
     {
-      "agent": "/root/aligned_card_metadata_review",
+      "agent": "/root/aligned_saved_audit",
       "model": "gpt-6.1-sol",
       "effort": "ultra",
-      "status": "READONLY_READY_WAITING_NEW_CARD_SOURCE_PRIVATE_PROOF",
-      "scope": [
-        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_CARD_METADATA_REVIEW_v001.md",
-        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_CARD_METADATA_REVIEW_v001.json",
-        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_CARD_METADATA_REVIEW_v001.py"
-      ],
-      "numerical_allowance": 0
+      "status": "SOURCE_ONLY_IGNORED_DRAFT_NO_NUMERICAL_RELEASE",
+      "scope": "work/research_20261002/aligned_saved_audit only; realoutputs absent"
     }
   ],
   "frozen": [
@@ -282,6 +277,18 @@
       ],
       "dispatch_tool_accepted": true,
       "runtime_identity": "UNAVAILABLE"
+    },
+    {
+      "agent": "/root/aligned_card_metadata_review",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "status": "FINAL_FROZEN_PENDING_WRITES_ZERO",
+      "scope": [
+        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_CARD_METADATA_REVIEW_v001.md",
+        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_CARD_METADATA_REVIEW_v001.json",
+        "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_CARD_METADATA_REVIEW_v001.py"
+      ],
+      "numerical_allowance": 0
     }
   ],
   "sidebar_section": "24e5a793-f3cd-4b58-813a-5197171c5776",
@@ -516,7 +523,7 @@
     "root_metadata_writer_incident": "work/research_20261002/root_guarded/intake_status_writer_incident_v001.json"
   },
   "post_guarded_sole_revision_release": "workstreams/method_innovation/post_guarded_entry_20261002/CRITIC_ADOPTION_REVISION_RELEASE_v001.json",
-  "phase": "D142_SOURCE_ACCEPTED_NEW_CARD_PENDING",
+  "phase": "D142_NEW_CARD_METADATA_ACCEPTED_PRIVATE_CARD_PENDING",
   "plan_version": "4.78",
   "plan_sha256": "3857034cc0bfe39c0ea034a1d7b38fa016d57a744605c800e9194a4a6c7bb6d1",
   "latest_recovery": {
@@ -600,7 +607,7 @@
   "sync_status": "D141wholeplan/closedrun/text/exactprivatev011_verified; currentNEWengineeringwritesnotyetfrozen",
   "current_decision": "D142",
   "latest_decision": "D142",
-  "next_action": "Actual exactprivateSOURCEv012 -> NEWcard then independentmetadataONLY -> exactprivateCARDv013 -> explicit ONEscience release",
+  "next_action": "ExactprivateCARDv013 then explicitroot ONEscience invocation; savedauditonlyafteractualEXIT/owncard",
   "historical_text_round_completed_before_D141": [
     {
       "agent": "/root/post_guarded_native_relation",
@@ -653,10 +660,10 @@
     "bytes": 2613
   },
   "last_verified_sync": {
-    "commit": "ef220f28ef9fd024d4c3762b41a12df5004c8092",
-    "tree": "70a86f07448c2af585462c7ea8231139d7eec375",
+    "commit": "8a39a6b372f3327c50d9786a0cb10c7f8a056c5d",
+    "tree": "2e2ec98250c6cbcd3a23fd48d743176dbdfafb66",
     "private": true,
-    "receipt": "coordination/hub/METHOD_RECONSTRUCTION_PRIVATE_SYNC_v011.json"
+    "receipt": "coordination/hub/METHOD_RECONSTRUCTION_PRIVATE_SYNC_v012.json"
   },
   "d142": {
     "source_adoption": {
@@ -676,7 +683,22 @@
     },
     "real_card": null,
     "scientific_invocations": 0,
-    "saved_audit_budget": null
+    "saved_audit_budget": null,
+    "card": {
+      "path": "experiments/M1_ALIGNED_RELATION_REAL_V1/card_v001.json",
+      "sha256": "e03ba4562232a94852ba9c5d368b62e33a8d1f66688deaf628a80e27248daadf",
+      "bytes": 33703
+    },
+    "metadata_adoption": {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/CARD_METADATA_ADOPTION_v001.json",
+      "sha256": "6ec0d9aa3275e726847918a26e5e190e20f0c95b3fe01682bc8ceba73bd8e31f",
+      "bytes": 3912
+    },
+    "private_source": {
+      "path": "coordination/hub/METHOD_RECONSTRUCTION_PRIVATE_SYNC_v012.json",
+      "sha256": "01638a1b2bee54bd9492985511b113a0dca0f3308a2d7f58ed4becfdcd60d4f5",
+      "bytes": 986
+    }
   },
   "ordinary_metadata_reconciliation_incident": "Earlier writer encountered HUB_STATUS without frozen key after saving ACTIVE_TASKS; idempotent setdefault reconciliation completed; zero numerical/scientific action."
 }

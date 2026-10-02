@@ -3,7 +3,7 @@
   "updated_utc": "2026-10-02T04:20:30.493971+00:00",
   "hub_task": "01a0f8b4-ad43-7ec2-b3fc-a6fc11a64087",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "phase": "D142_SOURCE_ACCEPTED_NEW_CARD_PENDING",
+  "phase": "D142_NEW_CARD_METADATA_ACCEPTED_PRIVATE_CARD_PENDING",
   "plan_version": "4.78",
   "plan_sha256": "3857034cc0bfe39c0ea034a1d7b38fa016d57a744605c800e9194a4a6c7bb6d1",
   "historical_status_snapshot": {
@@ -25,10 +25,10 @@
   "innovation_priority": "Clear methodological increment and meaningful advantage; disruptive novelty optional; minimal discriminating utility test",
   "latest_user_amendment": "D112 new chat/parallel work and persistent method reconstruction, AI-discovery prompt engineering and CS/current primary rereading until credible effective outcome",
   "last_verified_sync": {
-    "commit": "ef220f28ef9fd024d4c3762b41a12df5004c8092",
-    "tree": "70a86f07448c2af585462c7ea8231139d7eec375",
+    "commit": "8a39a6b372f3327c50d9786a0cb10c7f8a056c5d",
+    "tree": "2e2ec98250c6cbcd3a23fd48d743176dbdfafb66",
     "private": true,
-    "receipt": "coordination/hub/METHOD_RECONSTRUCTION_PRIVATE_SYNC_v011.json"
+    "receipt": "coordination/hub/METHOD_RECONSTRUCTION_PRIVATE_SYNC_v012.json"
   },
   "sync_status": "D141wholeplan/closedrun/text/exactprivatev011_verified; currentNEWengineeringwritesnotyetfrozen",
   "server_needed": false,
@@ -113,7 +113,7 @@
     "implementation_scope": "complete_frozen"
   },
   "pending_agents_or_runs": [],
-  "next_action": "Actual exactprivateSOURCEv012 -> NEWcard then independentmetadataONLY -> exactprivateCARDv013 -> explicit ONEscience release",
+  "next_action": "ExactprivateCARDv013 then explicitroot ONEscience invocation; savedauditonlyafteractualEXIT/owncard",
   "c13": {
     "agent": "/root/c13_operational_revision",
     "model": "gpt-6-astra",
@@ -921,21 +921,44 @@
     },
     "real_card": null,
     "scientific_invocations": 0,
-    "saved_audit_budget": null
+    "saved_audit_budget": null,
+    "card": {
+      "path": "experiments/M1_ALIGNED_RELATION_REAL_V1/card_v001.json",
+      "sha256": "e03ba4562232a94852ba9c5d368b62e33a8d1f66688deaf628a80e27248daadf",
+      "bytes": 33703
+    },
+    "metadata_adoption": {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/CARD_METADATA_ADOPTION_v001.json",
+      "sha256": "6ec0d9aa3275e726847918a26e5e190e20f0c95b3fe01682bc8ceba73bd8e31f",
+      "bytes": 3912
+    },
+    "private_source": {
+      "path": "coordination/hub/METHOD_RECONSTRUCTION_PRIVATE_SYNC_v012.json",
+      "sha256": "01638a1b2bee54bd9492985511b113a0dca0f3308a2d7f58ed4becfdcd60d4f5",
+      "bytes": 986
+    }
   },
-  "frozen": [],
-  "active": [
+  "frozen": [
     {
       "agent": "/root/aligned_card_metadata_review",
       "model": "gpt-6.1-sol",
       "effort": "ultra",
-      "status": "READONLY_READY_WAITING_NEW_CARD_SOURCE_PRIVATE_PROOF",
+      "status": "FINAL_FROZEN_PENDING_WRITES_ZERO",
       "scope": [
         "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_CARD_METADATA_REVIEW_v001.md",
         "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_CARD_METADATA_REVIEW_v001.json",
         "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_CARD_METADATA_REVIEW_v001.py"
       ],
       "numerical_allowance": 0
+    }
+  ],
+  "active": [
+    {
+      "agent": "/root/aligned_saved_audit",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "status": "SOURCE_ONLY_IGNORED_DRAFT_NO_NUMERICAL_RELEASE",
+      "scope": "work/research_20261002/aligned_saved_audit only; realoutputs absent"
     }
   ],
   "ordinary_metadata_reconciliation_incident": "Earlier writer encountered HUB_STATUS without frozen key after saving ACTIVE_TASKS; idempotent setdefault reconciliation completed; zero numerical/scientific action."

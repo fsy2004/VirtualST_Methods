@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-10-02T05:12:49.552765+00:00",
+  "status": "ACCEPTED_METADATA_EXACT_NEW_CARD_NO_SCIENCE_RELEASE",
+  "owner": "01a0f8b4-ad43-7ec2-b3fc-a6fc11a64087",
+  "card": {
+    "path": "experiments/M1_ALIGNED_RELATION_REAL_V1/card_v001.json",
+    "sha256": "e03ba4562232a94852ba9c5d368b62e33a8d1f66688deaf628a80e27248daadf",
+    "bytes": 33703
+  },
+  "independent_report": [
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_CARD_METADATA_REVIEW_v001.md",
+      "sha256": "c18e8c4242ccbe86b8b8f95b2b61444bd002c7af6d07f403a30a61f6262748bd",
+      "bytes": 9630
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_CARD_METADATA_REVIEW_v001.json",
+      "sha256": "3abe1897c518ea2cb16b65b607ea199a14bacc42f306fa5b2796b3d69ce28a2e",
+      "bytes": 73245
+    },
+    {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_CARD_METADATA_REVIEW_v001.py",
+      "sha256": "22c600c070d3c93c4f1940d3c8a0b62fd5fb8f9dcf0882c57fd5216f8edd62a0",
+      "bytes": 28371
+    }
+  ],
+  "root_read_evidence": "EntirefinalMD4f353a2408tokens untruncated; operativeJSONcounts58f39b and all117PASS booleans checked without replay; schema/budget/limitationsf9d9e1; actualagentfrozenpins c18e/3abe/22c600 pending0.",
+  "actual_tool_execution": {
+    "tool_chunk": "31269c",
+    "shell_exit_code": 0,
+    "tool_command_wall_seconds": 0.893446,
+    "command": "C:/Users/fsy/AppData/Local/Programs/Python/Python312/python.exe workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_CARD_METADATA_REVIEW_v001.py",
+    "post_execution_recording": "This actual tool receipt was appended without rerunning or editing the executed checker."
+  },
+  "check_count": 117,
+  "counters": {
+    "source_read_files": 41,
+    "source_read_bytes": 1383627,
+    "source_JSON_parses": 9,
+    "opaque_input_open_attempts": 41,
+    "opaque_input_files": 41,
+    "opaque_input_bytes": 20634259,
+    "opaque_input_JSON_CSV_NPZ_geometry_parses": 0,
+    "project_or_scientific_imports": 0,
+    "arrays_constructed": 0,
+    "fits_or_oracles_or_forwards_or_decompositions": 0,
+    "old_validator_or_tests_or_resource_calls": 0,
+    "subprocesses_spawned": 0,
+    "web_install_server_Git_mutations": 0
+  },
+  "wall_seconds": 0.42199999999138527,
+  "cpu_seconds": 0.03125,
+  "OS_peak_memory_bytes": 31424512,
+  "limits": [
+    "Opaque input SHA/size equality is actual byte IO; no CSV, NPZ, geometry, ID, assay or numerical join was parsed.",
+    "This does not execute the card/adapter authorization handshake or runner.validate_release.",
+    "Private remote identity relies on root actual API v012 proof; native tree/blob identities independently checked read-only.",
+    "New private receipt/recovery metadata arose after source commit and are intentionally excluded from that earlier tree.",
+    "Historical PLAN/attribute pins resolve exact protected archives; temporal STATE/HANDOFF snapshots retain their original meaning.",
+    "No scientific release or utility finding; exact private card verification and explicit external root release remain required.",
+    "All numerical engineering allowances exhausted; no retry, repair, old validator/suite/RESOURCE or new numerical allowance.",
+    "One repeatedly adaptive HER2ST source, unconfirmed patient mapping, unverifiable pretraining, ncal0/no confirmation/physical cost/fullN3."
+  ],
+  "source_private": {
+    "path": "coordination/hub/METHOD_RECONSTRUCTION_PRIVATE_SYNC_v012.json",
+    "sha256": "01638a1b2bee54bd9492985511b113a0dca0f3308a2d7f58ed4becfdcd60d4f5",
+    "bytes": 986
+  },
+  "scientific_invocations": 0,
+  "next": "Actual inspected exactprivatecardv013 then separateexplicitONEroot scientificrelease; no oldvalidator/test/numericalrepeat."
+}

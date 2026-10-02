@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-10-02T09:35:04.436927+00:00",
+  "status": "ACCEPTED_METADATA_ONLY_D145_REVIEW_FROZEN_PRIVATE_CARDS_ROOT_RELEASE_PENDING",
+  "accepted": true,
+  "root": "01a0f8b4-ad43-7ec2-b3fc-a6fc11a64087",
+  "decision": "D145",
+  "plan_version": "4.81",
+  "scientific_goal_met": false,
+  "scientific_assessment_released": false,
+  "exact_pins": {
+    "review_JSON": {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/HISTORICAL_ASSESSMENT_CARD_METADATA_REVIEW_v001.json",
+      "sha256": "418af99da17360529e1ea4cc36891f002d34285b0413e59eb9f3dff491b4d77d",
+      "bytes": 42148
+    },
+    "review_MD": {
+      "path": "workstreams/method_innovation/post_guarded_entry_20261002/HISTORICAL_ASSESSMENT_CARD_METADATA_REVIEW_v001.md",
+      "sha256": "436e7de20141ce43c627744603d73c34fc0ccf48e1b39c08c593cc537d9e61b5",
+      "bytes": 13158
+    },
+    "outer_card": {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/card_v001.json",
+      "sha256": "55cb4c5bb3943ad908d428f88f2353cdcddc812e7ae0bc98b1f789d61d79e026",
+      "bytes": 34295
+    },
+    "native_subordinate_card": {
+      "path": "experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/native_reader_card_v001.json",
+      "sha256": "ed8f3f8c48d0891bbcb92e2eb35e42a255a82399a44d9204bbae18c33c65408b",
+      "bytes": 20638
+    }
+  },
+  "acceptance_reads": [
+    "9f4add ENTIRE same-buffer MD13158B",
+    "bd054e ENTIRE same-buffer JSON42148B untruncated",
+    "cb5b63 currentJSONmetadata recovery",
+    "current exact acceptance hash checks; no new predicates"
+  ],
+  "review_counts": {
+    "PASS": 43,
+    "PASS_WITH_LIMIT": 12
+  },
+  "review_actual_read_bytes": 1858806,
+  "review_publication": "61d061 EXIT0; frozen pendingwrites0; initial TextEncoder administrative prewrite error occurred before any file/read mutation and was corrected in-memory only",
+  "research_subject_registry": 24,
+  "review_allowance": "ONE55manualpredicates consumed; remaining238346B read headroom and all extra review/metadata repair CLOSED",
+  "runtime_attribution": "Root14bd4f/3ed8d6 metadata versions; independently rechecked by externalrelease helper before science; no scientific module import in preparation",
+  "private_attribution": "Reviewer independently verified21 native Git blobs/private17commit-tree-parent; remote API identity attributed rootdee739. Root03f0fd freshly confirms ownedprivate/main/ref3af70179 before private18.",
+  "source_locked_preregistration": "PLAN eb6fbd10 and DECISIONS69c51b2f remain exact source17 bytes through card/release; no code/caps/card patch",
+  "actual_actions_at_adoption": {
+    "new_scientific_invocations": 0,
+    "original_payload_stat_open_hash_decode": 0,
+    "model_fit_or_forward_or_solve_or_decomposition": 0,
+    "additional_callback_oracle_resource_test": 0
+  },
+  "resource_scope": "Author and reviewer have actual finite per-scope read accounting. Root known explicit metadata reads and native Git/API transfers are recorded in tool/scope receipts; complete shared orchestration/editing/internal Git IO/CPU not comprehensively instrumented, so full aggregate compliance is unattested, not declared passed. Mandatory recovery and publication administration are distinguished from the fixed research-subject registry.",
+  "remaining_dependencies": [
+    "exactprivatecardsv018nativecommit-tree API confirmation",
+    "ONEexternalrootrelease with refreshedruntime metadata",
+    "ONEexclusive scientific invocation; actual49opaque pins plus all8historical fields/full6triples+mean BEFOREEngine"
+  ],
+  "scientific_limits": "Metadata/source identity only; actual array/order/vector certificate and efficacy UNKNOWN. One adaptive source/unconfirmed patient mapping/pretrainingUNVERIFIABLE/ncal0/no untouched confirmation/physical cost/fullN3/journal grade.",
+  "native_order_limit": "Declared producer/native-input/full-vector bridge is not independent original payload-ID certificate; original keys/raw availability/runtimeUNKNOWN retained",
+  "counter_cap_note": "historicalNPZ keys256 is a prospective upper bound, never claimed actual",
+  "saved_audit_budget": null,
+  "old_science": "Original alignedREALV1 EXIT1beforeEngine0fits/103closed; original435check audit scalaropaque only; no retry/repair/renamedrestart",
+  "pending_writes": 0
+}

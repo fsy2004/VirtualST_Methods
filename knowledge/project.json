@@ -13,7 +13,7 @@
     "STATE.md",
     "DECISIONS.md"
   ],
-  "phase": "D149 completed conceptual paradigm reset; user decision pending",
+  "phase": "D150 user-specified problem-led capability screening",
   "protocol": "protocols/PARADIGM_RESET_20261012.md",
   "canonical_indexes": {
     "materials": "knowledge/materials.jsonl",
@@ -27,7 +27,8 @@
     "root_sources": "literature/paradigm_reset_20261012/root_sources.jsonl",
     "critique": "knowledge/independent_critique.json",
     "organization_review": "knowledge/organization_review.json",
-    "validation": "knowledge/validation.json"
+    "validation": "knowledge/validation.json",
+    "goal_contract": "knowledge/problem_led_targets.md"
   },
   "historical_indexes": {
     "studies": "literature/studies.jsonl",
@@ -105,7 +106,9 @@
     "algorithm_selected": false,
     "numerical_release": false,
     "targets": "illustrative, must be justified and frozen prospectively before model outcomes",
-    "calibration": "ncal0; any proposed 5% risk is patient-episode marginal, not per-patient/source-conditional;19 only finite rank"
+    "calibration": "ncal0; any proposed 5% risk is patient-episode marginal, not per-patient/source-conditional;19 only finite rank",
+    "primary_capability_proposed": "Expression accuracy and independent-patient/source transfer; final estimand and mainline unselected",
+    "prior_proposal_scope": "D149 source-bound raw-contrast proposal is preserved; read D150 goal contract first. Historical experimental endpoints unchanged."
   },
   "discovery_contract": {
     "historical_templates": "six original N3/M1/query-independent common-field templates stay closed provenance; do not reuse their scope as reset defaults",
@@ -138,5 +141,28 @@
   },
   "scientific_jobs_pending": 0,
   "agents_pending": 0,
-  "sync_record": "work/paradigm_reset_20261012/private_sync.json; ignored actual execution receipt, reconcile git HEAD/origin-main with actual GitHub main ref"
+  "sync_record": "work/paradigm_reset_20261012/problem_targets_sync.json; actual ignored execution receipt; prior reset receipt remains private_sync.json",
+  "direction_selection_contract": {
+    "user_instruction": "Chosen direction must solve an existing VirtualST problem such as cost, resolution or correctness.",
+    "canonical_text": "knowledge/problem_led_targets.md",
+    "primary_capability_candidates": [
+      "expression accuracy/source-transfer reliability",
+      "measured effective spatial resolution",
+      "total cost at fixed accuracy/support/utility"
+    ],
+    "must_demonstrate": [
+      "important measured deficit of strongest existing matched treatments",
+      "substantive modifiable mechanism",
+      "practically useful matched effect",
+      "claim-specific independent validation"
+    ],
+    "proposed_priority": "accuracy under strict H&E independent-patient/source transfer; not final user selection",
+    "R_H": "accuracy mechanism candidate; raw contrasts possible diagnostic/justified target, not inherited primary endpoint",
+    "R_S": "effective resolution with fine measured truth/identification",
+    "R_M": "conditional total measurement cost; user M2 scope; computational full-pipeline cost separate",
+    "R_L": "conditional mechanism only with concrete useful measured decision/accuracy/workflow gain",
+    "illustrative_previous_thresholds": "not inherited; practical effects/guardrails must be justified and frozen before outcomes",
+    "independent_followup": "attempt failed at requested model capacity; no fallback/new review",
+    "numerical_release": false
+  }
 }

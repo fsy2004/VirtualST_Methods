@@ -125,7 +125,7 @@ def inventory():
         for name in sorted(files):
             file = Path(directory) / name
             relative = file.relative_to(ROOT).as_posix()
-            if relative in GENERATED or relative.startswith('work/paradigm_reset_20261012/'):
+            if relative in GENERATED or relative.startswith(('work/paradigm_reset_20261012/', 'work/direction_discovery_20261012/')):
                 continue
             try:
                 if file.is_symlink():
@@ -210,7 +210,10 @@ def validate():
     problems, counts = [], {}
     for relative in ['knowledge/materials.jsonl', 'knowledge/directions.jsonl', 'knowledge/evidence.jsonl', 'knowledge/data.jsonl',
                      'literature/paradigm_reset_20261012/cs_sources.jsonl', 'literature/paradigm_reset_20261012/vst_sources.jsonl',
-                     'literature/paradigm_reset_20261012/root_sources.jsonl']:
+                     'literature/paradigm_reset_20261012/root_sources.jsonl',
+                     'literature/direction_discovery_20261012/virtualst_sources.jsonl',
+                     'literature/direction_discovery_20261012/adjacent_sources.jsonl',
+                     'literature/direction_discovery_20261012/root_sources.jsonl']:
         file = ROOT / relative
         if not file.exists():
             problems.append('missing:' + relative)
@@ -316,10 +319,49 @@ def validate():
     forbidden_tracked = sorted(path for path in paths() if Path(path).suffix.lower() in FORBIDDEN)
     if forbidden_tracked:
         problems.append('forbidden-tracked-payloads:' + str(forbidden_tracked))
+    discovery = json.loads((KNOWLEDGE / 'direction_discovery_20261012.json').read_text(encoding='utf-8-sig'))
+    if any(discovery.get(key) is not False for key in ['scientific_goal_achieved', 'algorithm_selected', 'numerical_release', 'distinct_new_algorithmic_mechanism_established']):
+        problems.append('unexpected-discovery-scientific-completion-or-release')
+    cleanup = json.loads((ROOT / 'manifests/asset_cleanup_20261012.json').read_text(encoding='utf-8-sig'))
+    if cleanup.get('status') != 'COMPLETE_VERIFIED_ABSENT' or cleanup.get('failures'):
+        problems.append('cleanup-incomplete')
+    if digest(pinned_source(cleanup['audit_path'])) != cleanup['audit_sha256']:
+        problems.append('cleanup-audit-pin-mismatch')
+    removed = {'files': 0, 'bytes': 0}
+    for action in cleanup['actions']:
+        candidate = (ROOT / action['path']).resolve()
+        if ROOT.resolve() not in candidate.parents or action['status'] != 'REMOVED_VERIFIED_ABSENT' or candidate.exists():
+            problems.append('cleanup-target-state:' + action['path'])
+        if action['kind'] == 'exact_duplicate_scratch_file' and not (ROOT / action['recovery']).is_file():
+            problems.append('cleanup-missing-recovery:' + action['path'])
+        removed['files'] += action['files']
+        removed['bytes'] += action['bytes']
+    if removed != {'files': cleanup['removed_files'], 'bytes': cleanup['removed_bytes']}:
+        problems.append('cleanup-total-mismatch')
+    new_critique = json.loads((KNOWLEDGE / 'direction_discovery_critique_20261012.json').read_text(encoding='utf-8-sig'))
+    for pin in new_critique.get('reviewed_artifact_pins', []):
+        relative = pin['path']
+        reviewed_draft = new_critique.get('reviewed_draft', {})
+        # The critic retains its local ignored snapshot. Verify its exact latest
+        # bytes against the registered canonical alias; never hash ignored inputs.
+        if relative == reviewed_draft.get('snapshot'):
+            relative = reviewed_draft.get('canonical_source', '')
+        try:
+            target = pinned_source(relative)
+            if digest(target) != pin['sha256'] or target.stat().st_size != pin['bytes']:
+                problems.append('changed-discovery-reviewed-artifact:' + relative)
+        except ValueError as exc:
+            problems.append(str(exc))
+    preservation = json.loads((ROOT / 'manifests/direction_discovery_prefix_preservation_20261012.json').read_text(encoding='utf-8'))
+    for pin in preservation['pins']:
+        prior = git('show', preservation['base'] + ':' + pin['path'])
+        if len(prior) != pin['prior_bytes'] or hashlib.sha256(prior).hexdigest() != pin['prior_sha256'] or not pinned_source(pin['path']).read_bytes().startswith(prior):
+            problems.append('changed-history-prefix:' + pin['path'])
     result = {'schema': 'virtualst.knowledge_validation.v1', 'created_utc': datetime.now(timezone.utc).isoformat(),
               'counts': counts, 'allowed_core_changes': sorted(set(changes) & allowed), 'unexpected_frozen_changes': unexplained,
               'forbidden_tracked_payloads': forbidden_tracked, 'problems': problems, 'passed': not problems,
-              'scientific_validation': False}
+              'scientific_validation': False, 'discovery_cleanup_verified': removed,
+              'discovery_review_scope': 'Source-bound criticism; no scientific efficacy or novelty validation'}
     save(KNOWLEDGE / 'validation.json', result)
     print(json.dumps(result, ensure_ascii=False))
     return 0 if not problems else 1

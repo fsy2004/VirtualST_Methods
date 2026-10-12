@@ -4,6 +4,7 @@ This is the current English retrieval overlay for the entire VirtualST project. 
 
 ## Read order
 
+0. Current D152 entry: `direction_discovery_20261012.md/.json`, its three primary-source packages, `asset_reuse_20261012.json/.md`, `../manifests/asset_cleanup_20261012.json`, independent critique and root resolutions. D149/D150 source-bound recommendation remains historical, not the current mainline choice.
 1. `../USER_RESEARCH_PROMPT.md` and the entire `../PLAN.md` recover the mandate and current phase.
 2. `project.json` specifies authority, owner, registries, historical scope and release boundaries.
 3. `directions.jsonl` reconciles 59 historical A/N/B/C/M/other navigation records plus four proposed reformulations; `history_audit.md` explains consequential counterexamples and coverage.
@@ -28,4 +29,4 @@ All current explanatory entry points and new records are English. Original Chine
 
 Run `python tools/project_knowledge.py inventory` from the repository root to refresh path/size inventory, tracked-source hashes and dependency metadata. Run `python tools/project_knowledge.py validate` after all records exist to check JSON/IDs/local paths and unexpected changes to frozen tracked bytes. These are organization checks, not scientific evaluation. The inventory snapshot excludes its own generated registry/audit and scratch files to avoid recursive self-hashes; Git binds the final files.
 
-No background automation or old scientific queue is active. Read `../protocols/PARADIGM_RESET_20261012.md` before extending this finite phase.
+No background automation or old scientific queue is active. Read `../protocols/DIRECTION_DISCOVERY_20261012_v001.md` for the completed current discovery; a numerical phase requires a new prospective actual contract and applicable authorization. Both dated20261012 scratch trees are excluded from self-indexing.

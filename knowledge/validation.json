@@ -1,14 +1,17 @@
 {
   "schema": "virtualst.knowledge_validation.v1",
-  "created_utc": "2026-10-12T07:02:00.902318+00:00",
+  "created_utc": "2026-10-12T08:21:04.756447+00:00",
   "counts": {
-    "knowledge/materials.jsonl": 2735,
+    "knowledge/materials.jsonl": 2753,
     "knowledge/directions.jsonl": 63,
     "knowledge/evidence.jsonl": 7,
     "knowledge/data.jsonl": 5,
     "literature/paradigm_reset_20261012/cs_sources.jsonl": 41,
     "literature/paradigm_reset_20261012/vst_sources.jsonl": 20,
-    "literature/paradigm_reset_20261012/root_sources.jsonl": 3
+    "literature/paradigm_reset_20261012/root_sources.jsonl": 3,
+    "literature/direction_discovery_20261012/virtualst_sources.jsonl": 15,
+    "literature/direction_discovery_20261012/adjacent_sources.jsonl": 9,
+    "literature/direction_discovery_20261012/root_sources.jsonl": 9
   },
   "allowed_core_changes": [
     ".gitattributes",
@@ -23,5 +26,10 @@
   "forbidden_tracked_payloads": [],
   "problems": [],
   "passed": true,
-  "scientific_validation": false
+  "scientific_validation": false,
+  "discovery_cleanup_verified": {
+    "files": 1248,
+    "bytes": 17871830
+  },
+  "discovery_review_scope": "Source-bound criticism; no scientific efficacy or novelty validation"
 }

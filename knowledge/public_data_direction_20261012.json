@@ -1,0 +1,260 @@
+{
+  "schema": "virtualst.public_direction_recommendation.v1",
+  "date": "2026-10-12",
+  "decision": "D154",
+  "status": "COMPLETE_PUBLIC_DATA_RESEARCH_PROVISIONAL_METHOD_RECOMMENDATION",
+  "resource_contract": "Existing public data and rented compute; no new physical molecular measurements",
+  "scientific_goal_achieved": false,
+  "algorithm_selected": false,
+  "numerical_release": false,
+  "distinct_new_algorithmic_mechanism_established": false,
+  "final_mainline": "USER_RESERVED",
+  "recommendation_pin": {
+    "path": "knowledge/public_data_direction_20261012.md",
+    "bytes": 17113,
+    "sha256": "6d8356e5029c0bf10a25af04c516f09d554cd937b775d0f1a1a2cd76c8e5e7ef"
+  },
+  "critique_pin": {
+    "path": "knowledge/public_data_direction_critique_20261012.json",
+    "bytes": 20630,
+    "sha256": "e5fea8c51ea925ce57dd5d5c2254f2529a3b3512a883a2360d6c3860ae733e07"
+  },
+  "resolution_pin": {
+    "path": "knowledge/public_data_direction_resolution_20261012.json",
+    "bytes": 4388,
+    "sha256": "d94e597c55e17edda3f877297c7c1121d774062467834ae27da364d19c8c3d6d"
+  },
+  "evidence_scope_pin": {
+    "path": "manifests/public_data_direction_scope_20261012.json",
+    "bytes": 3909,
+    "sha256": "825ce852a4d84538740d5af52757bc8ba23f7a795fdef626e28a3c16716671da"
+  },
+  "acquisition_pin": {
+    "path": "manifests/public_data_paper_acquisition_20261012.json",
+    "bytes": 14532,
+    "sha256": "a955782b2182fb4f698fd588c47d49efb30ef95769ccd427b79759824dcfc3b8"
+  },
+  "evidence_scope": {
+    "schema": "virtualst.public_evidence_scope.v1",
+    "date": "2026-10-12",
+    "packages": {
+      "root": {
+        "rows": 6,
+        "query_attempts": 16,
+        "strict_complete_scientific_core_main": 4,
+        "source_pin": {
+          "path": "literature/public_data_direction_20261012/root_sources.jsonl",
+          "bytes": 9960,
+          "sha256": "1f819d8315b63aa25cced0eab51278d92ab18f08bc069b314ff006b04c757959"
+        },
+        "search_pin": {
+          "path": "literature/public_data_direction_20261012/root_search_log.json",
+          "bytes": 5199,
+          "sha256": "8ec757482d0c5a96cdebb7bb281836079fa917c15bbd11a2a234fe6667e4690c"
+        },
+        "reading_pin": {
+          "path": "literature/public_data_direction_20261012/root_reading.md",
+          "bytes": 4944,
+          "sha256": "5def59fb930161d4ef4b3e5aaa4e23de774f790cfe98c5741c8ca072a0392c65"
+        }
+      },
+      "accuracy": {
+        "rows": 12,
+        "query_attempts": 15,
+        "strict_complete_scientific_core_main": 8,
+        "source_pin": {
+          "path": "literature/public_data_direction_20261012/accuracy_sources.jsonl",
+          "bytes": 28954,
+          "sha256": "82de2b502dd449b575217a204bc98e885272bfc84cf78e5cca1963e2458b3eb1"
+        },
+        "search_pin": {
+          "path": "literature/public_data_direction_20261012/accuracy_search_log.json",
+          "bytes": 9063,
+          "sha256": "6d0e61eeaa11195fc208ee558ace5c9ba433c789e5625091a2e343af22caaa94"
+        },
+        "reading_pin": {
+          "path": "literature/public_data_direction_20261012/accuracy_reading.md",
+          "bytes": 25355,
+          "sha256": "982031218e1a8163cf5bac9132215dc773e46249fd2553ccad5373d6b5467cc8"
+        }
+      },
+      "resolution": {
+        "rows": 9,
+        "query_attempts": 18,
+        "strict_complete_scientific_core_main": 4,
+        "source_pin": {
+          "path": "literature/public_data_direction_20261012/resolution_sources.jsonl",
+          "bytes": 15926,
+          "sha256": "5b46ae02d255d6e4d1202e27a858712271d3a663cfecb690b7e5bff6a49d3017"
+        },
+        "search_pin": {
+          "path": "literature/public_data_direction_20261012/resolution_search_log.json",
+          "bytes": 8198,
+          "sha256": "db4249b17ee9cdee604d78c3f660465be68ab1952313e66f5b91fb20b34dd6e4"
+        },
+        "reading_pin": {
+          "path": "literature/public_data_direction_20261012/resolution_reading.md",
+          "bytes": 18258,
+          "sha256": "2318a5f0d10f0f44e392b14ba84c0327365c25882c668d1569b7250a3b25693a"
+        }
+      },
+      "data": {
+        "rows": 12,
+        "query_attempts": 12,
+        "strict_complete_scientific_core_main": 0,
+        "source_pin": {
+          "path": "literature/public_data_direction_20261012/data_sources.jsonl",
+          "bytes": 12874,
+          "sha256": "f68e37a6c14f21276a80a9a8f9bddd980f1f792d35cebd8f2b0a736cafd63ff7"
+        },
+        "search_pin": {
+          "path": "literature/public_data_direction_20261012/data_search_log.json",
+          "bytes": 5204,
+          "sha256": "d4f11800759a77f0c124903862b488d4483533b4ab4f625db3ecb75d3db0a373"
+        },
+        "reading_pin": {
+          "path": "literature/public_data_direction_20261012/data_feasibility.md",
+          "bytes": 16605,
+          "sha256": "1ce2989cefa5e3b23762dad9490812a7859c2d258b7753586ca8a3f6445e56ee"
+        }
+      }
+    },
+    "source_rows": 39,
+    "query_attempts": 61,
+    "strict_complete_scientific_core_main": 16,
+    "strict_full_counts_are_current_rereads_not_new_independent_papers": true,
+    "supplements_versions_and_data_selected_reads_not_promoted": true,
+    "new_paper_files_by_format": {
+      "PDF": 9,
+      "XML": 4,
+      "HTML": 1
+    },
+    "new_source_payload_bytes": 74950876,
+    "redundant_HINGE_bytes": 10618928,
+    "coverage": "Finite targeted audit; no systematic completeness or independent reproduction",
+    "new_scientific_runs": 0,
+    "new_arrays_decoded": 0,
+    "server_or_install": false
+  },
+  "preferred": {
+    "id": "PD-QUERY-RESPONSE",
+    "primary_capability": "Gene-specific spatial accuracy at actual public measured support",
+    "hypothesis": "Native-count allocation supervision improves shared gene-query learning of tissue-context response across held-out genes and patients/sources",
+    "initial_predictor": "log rho = gene-abundance(query) + context-response(image,query)",
+    "initial_objective": "ordinary absolute loss + alpha * conditional Binomial allocation NLL",
+    "known_transfer": "Independent Poisson pair conditioning is elementary prior statistical theory. The basic proposed objective is the direct transfer, not a new theorem; identical implementations counted once.",
+    "contribution_obligation": "Useful matched task improvement is eligible; any new model/method claim needs final task adaptation and independent real evidence",
+    "deployment": [
+      "H&E",
+      "physical scale/query support",
+      "fixed gene identity/descriptor",
+      "frozen parameters"
+    ],
+    "deployment_excludes": [
+      "target RNA",
+      "target library totals",
+      "RNA-derived target labels",
+      "test RNA selected transformations"
+    ],
+    "working_assumptions": [
+      "compatible measured support",
+      "common nuisance for cancellation",
+      "declared exposure proxy/noise law",
+      "fitting-only pair selection and preprocessing"
+    ],
+    "unidentified": [
+      "biological absolute RNA number",
+      "local capture efficiency",
+      "cell state",
+      "calibrated uncertainty"
+    ],
+    "decisive_controls": [
+      "same strong encoder GeneQuery",
+      "COAST with same query head",
+      "ordinary Poisson/NB query",
+      "centered/direct-pair MSE",
+      "direct conditional-count transfer",
+      "strong frozen linear/MLP",
+      "mean/variance calibration",
+      "constant/random/shuffled gene priors"
+    ],
+    "stop_rules": [
+      "simple or matched strong treatment explains entire gain",
+      "native-target/new-patient gain absent",
+      "random priors preserve claimed semantic benefit",
+      "noise/offset assumptions fail",
+      "absolute or rare-region error worsens",
+      "unexplained negative transfer"
+    ]
+  },
+  "alternative": {
+    "id": "PD-NATIVE-FIELD",
+    "status": "CONDITIONAL_SECOND_PRIORITY",
+    "capability": "Native 8um expression-field prediction; finer-than-measured accuracy not claimed",
+    "known_foundations": "XFuse/Morpho-FM count integration, latent block registration mixture",
+    "feasible_now": "Public CRC fixed-map capability and imposed-perturbation development",
+    "conditional": "Real-registration correction needs existing public native geometry and adequate held-out image landmarks; no new molecular measurements required"
+  },
+  "public_data": [
+    {
+      "accession": "GSE280315",
+      "patients": [
+        "P1",
+        "P2",
+        "P5"
+      ],
+      "support_um": 8,
+      "access_verified": "Anonymous HEAD200 for counts/positions/full H&E",
+      "selected_compressed_bytes": 21898896413,
+      "count_bytes": 659511568,
+      "role": "development only",
+      "binary_downloaded": false
+    },
+    {
+      "accession": "GSE264692",
+      "donors": 10,
+      "H_E_capture_areas": 36,
+      "role": "larger ordinary-support candidate after final image/count/rights/panel audit"
+    },
+    {
+      "accession": "GSE307586",
+      "donors": 10,
+      "areas": 38,
+      "role": "conditional source transfer; Br2720 overlaps hippocampus, final image modality pending"
+    },
+    {
+      "resource": "NCCHE",
+      "source_patients": 30,
+      "Visium_sections": 44,
+      "Xenium_sections": 17,
+      "role": "processed public source candidate; rawJGA controlled; No2A consumed development"
+    }
+  ],
+  "rental_compute": {
+    "GPU_GB_design_class": [
+      24,
+      48
+    ],
+    "RAM_GB_design_class": [
+      32,
+      64
+    ],
+    "measured_sufficiency": false,
+    "price_or_hours": "unknown; later bounded IO/encoder/head microbenchmark"
+  },
+  "asset_reuse": "Reuse source/patient/deployment/leakage/support/resource contracts; frozen spotCLS caches need scale compatibility; no old cards/runners/unused budgets revived",
+  "prior_cleanup": {
+    "removed_files": 1248,
+    "removed_bytes": 17871830,
+    "manifest": "manifests/asset_cleanup_20261012.json",
+    "new_removals": 0
+  },
+  "historical_D152": "Measurement acquisition priority superseded by resource constraint, not empirical failure; source-bound evidence retained",
+  "next": "User mainline decision then prospective precise target/pair/noise/data/finite tuning/effect/resource protocol before implementation or numerical work",
+  "new_scientific_runs": 0,
+  "arrays_decoded": 0,
+  "server_jobs": 0,
+  "installations": 0,
+  "large_data_or_weight_downloads": 0,
+  "coverage": "Targeted bounded primary audit, not systematic completeness or independent reproduction"
+}

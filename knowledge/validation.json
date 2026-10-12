@@ -1,8 +1,8 @@
 {
   "schema": "virtualst.knowledge_validation.v1",
-  "created_utc": "2026-10-12T08:21:04.756447+00:00",
+  "created_utc": "2026-10-12T11:28:56.906512+00:00",
   "counts": {
-    "knowledge/materials.jsonl": 2753,
+    "knowledge/materials.jsonl": 2778,
     "knowledge/directions.jsonl": 63,
     "knowledge/evidence.jsonl": 7,
     "knowledge/data.jsonl": 5,
@@ -11,7 +11,11 @@
     "literature/paradigm_reset_20261012/root_sources.jsonl": 3,
     "literature/direction_discovery_20261012/virtualst_sources.jsonl": 15,
     "literature/direction_discovery_20261012/adjacent_sources.jsonl": 9,
-    "literature/direction_discovery_20261012/root_sources.jsonl": 9
+    "literature/direction_discovery_20261012/root_sources.jsonl": 9,
+    "literature/public_data_direction_20261012/root_sources.jsonl": 6,
+    "literature/public_data_direction_20261012/accuracy_sources.jsonl": 12,
+    "literature/public_data_direction_20261012/resolution_sources.jsonl": 9,
+    "literature/public_data_direction_20261012/data_sources.jsonl": 12
   },
   "allowed_core_changes": [
     ".gitattributes",
@@ -30,6 +34,20 @@
   "discovery_cleanup_verified": {
     "files": 1248,
     "bytes": 17871830
+  },
+  "public_research": {
+    "source_rows": 39,
+    "query_attempts": 61,
+    "reported_complete_core_main_reads": 16,
+    "paper_formats": {
+      "PDF": 9,
+      "HTML": 1,
+      "XML": 4
+    },
+    "paper_payload_bytes": 74950876,
+    "formal_review_pins_checked": 10,
+    "ignored_source_pins": "Verified separately in root final source-pin QA; not opened by this repository-text verifier",
+    "scientific_validation": false
   },
   "discovery_review_scope": "Source-bound criticism; no scientific efficacy or novelty validation"
 }

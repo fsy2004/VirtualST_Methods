@@ -1,3 +1,17 @@
+# Current public-data-only recommendation
+
+2026-10-12. D154 / PLAN5.21. COMPLETE_PUBLIC_DATA_RESEARCH_PROVISIONAL_METHOD_RECOMMENDATION; FINAL_MAINLINE_UNSELECTED. Existing public data+rented compute, no new molecular measurements. Read knowledge/public_data_direction_20261012.md/.json. Preferred native-count gene-query spatial-response learning; field/native8um capability conditional second. Known Poisson/binomial transfer eligible as task improvement, no new theorem/efficacy claim. D152 acquisition priority resource-superseded, original evidence frozen below.
+
+Actual39source rows/61query attempts/16complete scientific-core main reads. New9PDF+4XML+1HTML74950876B (including redundantHINGE10618928B); cache rereads/version updates are not independent new studies. Source packages/manifests retain strict depth/access/license/cap limitations. Eight-finding independent critique and once integrated-v2 review complete, specification responses complete, empirical findings closed0. Exact immutable recommendation/report/source pins checked. No broad-completeness/reproduction claim.
+
+Public CRC3patients8um rawcounts/H&E anonymousHEAD200; selected compressed21898896413B, no binary dataset acquired. All development. HPC36H&E areas10donors candidate; NAcsharedBr2720; NCCHE30originalpatients/No2A consumed; HESTraw401; local capture, molecular visibility, source independence/encoder overlap and exact rental cost remain unresolved. No untouched confirmation or calibrated biological-cellstate claim.
+
+Agents0/scientificjobs0/newscientificinvocations0/arraysdecoded0/newscientificimplementation0. No server/install/bulkdata/weights/public/contact/submission/automation. Prior cleanup complete1248files17871830B; no new cleanup, originals/negative evidence retained. Current private synchronization receipt work/public_data_direction_20261012/private_sync.json; actual native local/origin/remote commit/tree, ownership and clean state must be verified from live tools/receipt.
+
+NEXT: user final mainline decision, then freeze precise native target/denominator/ROI/panel, pair multiplicity, exposure/noise, patient/gene/source roles, finite matched tuning/practical effect, exact lawful encoder/prior/data/cache and resource ceiling. Initial response/absolute-error/cost falsifier before any expansion. Existing current reports release no scientific run or old budget.
+
+## Frozen D152 completion and history
+
 # Current VirtualST state
 
 2026-10-12. D152 / PLAN5.11. COMPLETE_DEEP_DISCOVERY_REUSE_CLEANUP_PROVISIONAL_DIRECTION; FINAL_MAINLINE_UNSELECTED. Sole owner01a12e8d-21af-7d61-982e-fdfa8f4e883a after actual transferv006; predecessors frozen. Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. D151 base main3da73713b7f38798865aa9817e4999247acf4415/treeae02211537e31d158b76993d6b47520b95a217df. Final exact identities live in Git/API/ignored execution receipt, not inferred here.
@@ -14,4 +28,4 @@ HER2ST remains repeatedlyadaptive; patient independence and encoder overlap unkn
 
 Agents0/scientificjobs0/newscienceinvocations0/arraysdecoded0/newscientificimplementation0. No install/server/largeacquisition/public/contact/submission/automation. Metadata/byte cleanup/QA are administrative evidence only. Canonical knowledge/project.json; source/metric/preservation validation knowledge/validation.json. Current private receipt work/direction_discovery_20261012/private_sync.json; verify actual native local/origin/remote main/tree and private ownership. Prior receipts remain unchanged.
 
-NEXT: user's final mainline/information/material choice; then prepare a finite prospective actual action/target/assay/source/patient/method/resource protocol. First gate for hybrid is real selectable actions and real total-cost variation. No numerical run or model implementation starts from this report alone. If molecular measurement input is excluded, retain strictH&E native spatial accuracy as the problem and derive a specific correction beyond ordinary strong controls before fitting.
+Historical D152 NEXT (superseded): user's final mainline/information/material choice; then prepare a finite prospective actual action/target/assay/source/patient/method/resource protocol. First gate for hybrid is real selectable actions and real total-cost variation. No numerical run or model implementation starts from this report alone. If molecular measurement input is excluded, retain strictH&E native spatial accuracy as the problem and derive a specific correction beyond ordinary strong controls before fitting.

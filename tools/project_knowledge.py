@@ -125,7 +125,7 @@ def inventory():
         for name in sorted(files):
             file = Path(directory) / name
             relative = file.relative_to(ROOT).as_posix()
-            if relative in GENERATED or relative.startswith(('work/paradigm_reset_20261012/', 'work/direction_discovery_20261012/')):
+            if relative in GENERATED or relative.startswith(('work/paradigm_reset_20261012/', 'work/direction_discovery_20261012/', 'work/public_data_direction_20261012/')):
                 continue
             try:
                 if file.is_symlink():
@@ -206,6 +206,113 @@ def inventory():
     print(json.dumps({k: audit[k] for k in ('total_files', 'total_bytes', 'groups', 'missing_tracked', 'errors')}, ensure_ascii=False))
 
 
+def validate_public_research(problems):
+    """Verify the new textual record and existing claims; never open paper payloads."""
+    def read(relative):
+        return json.loads(pinned_source(relative).read_text(encoding='utf-8-sig'))
+
+    def check_pin(pin):
+        target = pinned_source(pin['path'])
+        if target.stat().st_size != pin['bytes'] or digest(target) != pin['sha256']:
+            problems.append('public-pin-mismatch:' + pin['path'])
+
+    scope = read('manifests/public_data_direction_scope_20261012.json')
+    acquisition = read('manifests/public_data_paper_acquisition_20261012.json')
+    recommendation = read('knowledge/public_data_direction_20261012.json')
+    critique = read('knowledge/public_data_direction_critique_20261012.json')
+    resolution = read('knowledge/public_data_direction_resolution_20261012.json')
+    project = read('knowledge/project.json')
+    combined = [json.loads(line) for line in pinned_source(
+        'literature/public_data_direction_20261012/combined_sources.jsonl').read_text(encoding='utf-8').splitlines() if line.strip()]
+    expected_combined = []
+    query_counts = {}
+    for owner, package in scope['packages'].items():
+        for key in ['source_pin', 'search_pin', 'reading_pin']:
+            check_pin(package[key])
+        rows = [json.loads(line) for line in pinned_source(package['source_pin']['path']).read_text(
+            encoding='utf-8').splitlines() if line.strip()]
+        if len(rows) != package['rows']:
+            problems.append('public-source-count:' + owner)
+        expected_combined.extend({'owner': owner, **row} for row in rows)
+        log = read(package['search_pin']['path'])
+        query_counts[owner] = (log['query_attempts'] if owner == 'root' else
+                               log['budgets']['queries_executed'] if owner == 'accuracy' else
+                               log['actual']['total_primary_queries'] if owner == 'resolution' else
+                               log['actual_web_queries'])
+        if query_counts[owner] != package['query_attempts']:
+            problems.append('public-query-count:' + owner)
+    if combined != expected_combined or len(combined) != scope['source_rows']:
+        problems.append('public-combined-source-mismatch')
+    if len({(row['owner'], row['id']) for row in combined}) != len(combined):
+        problems.append('public-combined-duplicate')
+    if sum(query_counts.values()) != scope['query_attempts']:
+        problems.append('public-total-query-count')
+    if acquisition['summary'] != scope or recommendation['evidence_scope'] != scope or project['current_public_scope'] != scope:
+        problems.append('public-scope-summary-mismatch')
+    files = acquisition['successful_files']
+    formats = dict(Counter(row['format'] for row in files))
+    if formats != scope['new_paper_files_by_format'] or sum(row['bytes'] for row in files) != scope['new_source_payload_bytes']:
+        problems.append('public-acquisition-totals')
+    if len({row['path'] for row in files}) != len(files):
+        problems.append('public-acquisition-duplicate-path')
+    for row in files:
+        # Successful files were separately checked against bytes/SHA/header by
+        # root and the final metadata QA agent. This portable verifier reads
+        # their metadata, never ignored PDF/XML/HTML or scientific inputs.
+        relative = row['path']
+        if (not relative.startswith('work/public_data_direction_20261012/') or
+                Path(relative).suffix.lower() not in {'.pdf', '.xml', '.html'} or
+                '..' in Path(relative).parts or not 0 < row['bytes'] <= 20 * 1024 * 1024 or
+                row['actual_paper_payload_verified'] is not True or
+                not re.fullmatch('[0-9a-f]{64}', row['sha256'])):
+            problems.append('public-acquisition-contract:' + relative)
+    for owner, cap in [('root', 160), ('accuracy', 80), ('resolution', 80), ('data', 80)]:
+        own = [row for row in files if row['owner'] == owner]
+        if sum(row['bytes'] for row in own) > cap * 1024 * 1024 or len(own) > (20 if owner == 'root' else 12):
+            problems.append('public-acquisition-owner-cap:' + owner)
+    if scope['new_source_payload_bytes'] > 400 * 1024 * 1024:
+        problems.append('public-acquisition-total-cap')
+    for key in ['recommendation_pin', 'critique_pin', 'resolution_pin', 'evidence_scope_pin', 'acquisition_pin']:
+        check_pin(recommendation[key])
+    for key in ['recommendation_pin', 'critique_pin', 'critique_report_pin']:
+        check_pin(resolution[key])
+    check_pin(critique['report'])
+    formal_pins = [pin for pin in critique['source_pins'] if not pin['path'].startswith('work/')]
+    for pin in formal_pins:
+        check_pin(pin)
+    # Reviewer records depth as well as identity; compare the shared pin fields.
+    if any(recommendation['recommendation_pin'][key] != critique['integrated_v2_consistency_addendum']['source_pin'][key]
+           for key in ['path', 'bytes', 'sha256']):
+        problems.append('public-integrated-reviewed-version')
+    ids = {row['id'] for row in critique['findings']}
+    if (len(critique['findings']) != 8 or len(resolution['responses']) != 8 or
+            ids != {f'PD{i:02d}' for i in range(1, 9)} or ids != {row['id'] for row in resolution['responses']}):
+        problems.append('public-critique-resolution-ids')
+    if any(not row['response'] or row['empirically_closed'] for row in resolution['responses']):
+        problems.append('public-response-or-empirical-closure')
+    if any(recommendation.get(key) is not False for key in ['scientific_goal_achieved', 'algorithm_selected', 'numerical_release', 'distinct_new_algorithmic_mechanism_established']):
+        problems.append('public-unexpected-scientific-release')
+    if any(recommendation.get(key) != 0 for key in ['new_scientific_runs', 'arrays_decoded', 'server_jobs', 'installations', 'large_data_or_weight_downloads']):
+        problems.append('public-unexpected-scientific-or-resource-invocation')
+    if any(scope.get(key) != 0 for key in ['new_scientific_runs', 'new_arrays_decoded']) or scope.get('server_or_install') is not False:
+        problems.append('public-unexpected-scope-scientific-invocation')
+    if resolution['empirically_closed_findings'] or any(resolution[key] for key in ['efficacy_approved', 'novelty_approved', 'numerical_release']):
+        problems.append('public-unexpected-empirical-approval')
+    if recommendation['preferred']['id'] != project['current_recommendation']['preferred'] or project['agents_pending'] or project['scientific_jobs_pending']:
+        problems.append('public-current-project-state')
+    preservation = read('manifests/public_data_direction_prefix_preservation_20261012.json')
+    for pin in preservation['pins']:
+        prior = git('show', preservation['base'] + ':' + pin['path'])
+        if len(prior) != pin['prior_bytes'] or hashlib.sha256(prior).hexdigest() != pin['prior_sha256'] or not pinned_source(pin['path']).read_bytes().startswith(prior):
+            problems.append('public-changed-history-prefix:' + pin['path'])
+    return {'source_rows': len(combined), 'query_attempts': sum(query_counts.values()),
+            'reported_complete_core_main_reads': scope['strict_complete_scientific_core_main'],
+            'paper_formats': formats, 'paper_payload_bytes': scope['new_source_payload_bytes'],
+            'formal_review_pins_checked': len(formal_pins),
+            'ignored_source_pins': 'Verified separately in root final source-pin QA; not opened by this repository-text verifier',
+            'scientific_validation': False}
+
+
 def validate():
     problems, counts = [], {}
     for relative in ['knowledge/materials.jsonl', 'knowledge/directions.jsonl', 'knowledge/evidence.jsonl', 'knowledge/data.jsonl',
@@ -213,7 +320,11 @@ def validate():
                      'literature/paradigm_reset_20261012/root_sources.jsonl',
                      'literature/direction_discovery_20261012/virtualst_sources.jsonl',
                      'literature/direction_discovery_20261012/adjacent_sources.jsonl',
-                     'literature/direction_discovery_20261012/root_sources.jsonl']:
+                     'literature/direction_discovery_20261012/root_sources.jsonl',
+                     'literature/public_data_direction_20261012/root_sources.jsonl',
+                     'literature/public_data_direction_20261012/accuracy_sources.jsonl',
+                     'literature/public_data_direction_20261012/resolution_sources.jsonl',
+                     'literature/public_data_direction_20261012/data_sources.jsonl']:
         file = ROOT / relative
         if not file.exists():
             problems.append('missing:' + relative)
@@ -357,10 +468,15 @@ def validate():
         prior = git('show', preservation['base'] + ':' + pin['path'])
         if len(prior) != pin['prior_bytes'] or hashlib.sha256(prior).hexdigest() != pin['prior_sha256'] or not pinned_source(pin['path']).read_bytes().startswith(prior):
             problems.append('changed-history-prefix:' + pin['path'])
+    try:
+        public_scope = validate_public_research(problems)
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        public_scope = {'error': str(exc), 'scientific_validation': False}
+        problems.append('public-validation-error:' + str(exc))
     result = {'schema': 'virtualst.knowledge_validation.v1', 'created_utc': datetime.now(timezone.utc).isoformat(),
               'counts': counts, 'allowed_core_changes': sorted(set(changes) & allowed), 'unexpected_frozen_changes': unexplained,
               'forbidden_tracked_payloads': forbidden_tracked, 'problems': problems, 'passed': not problems,
-              'scientific_validation': False, 'discovery_cleanup_verified': removed,
+              'scientific_validation': False, 'discovery_cleanup_verified': removed, 'public_research': public_scope,
               'discovery_review_scope': 'Source-bound criticism; no scientific efficacy or novelty validation'}
     save(KNOWLEDGE / 'validation.json', result)
     print(json.dumps(result, ensure_ascii=False))

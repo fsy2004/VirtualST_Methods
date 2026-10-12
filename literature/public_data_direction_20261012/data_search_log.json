@@ -1,0 +1,29 @@
+{
+  "version": "D153-data-v001",
+  "search_date": "2026-10-12",
+  "owner": "public_data_feasibility",
+  "requested_dispatch": "gpt-6.1-sol/ultra inherited; no fallback; runtime unattested",
+  "scope": "Primary official dataset/card/metadata/native-support/access/rights/resource audit; no systematic-completeness claim",
+  "budgets": {"web_queries_max": 32, "new_lineages_max": 12, "new_paper_files_max": 12, "paper_payload_bytes_max": 83886080, "per_paper_bytes_max": 20971520},
+  "actual_web_queries": 12,
+  "queries": [
+    {"q": "HEST large 52 Xenium paired H&E CELLO dataset Hugging Face", "source": "web search", "results_used": ["official CELLO author/HF", "HEST official card"], "inclusion": "paired public fine molecular data", "exclusion": "secondary summaries unsupported by primary"},
+    {"q": "GSE280318 MGCL-ST GSE243280 histology paired data", "source": "web search", "results_used": ["MGCL-ST Genome Medicine primary Data availability", "GEO source accessions"]},
+    {"q": "10.1038/s41467-024-54671-7 data availability spatial transcriptomics", "source": "web search", "results_used": ["NCCHE primary paper and DBKERO"]},
+    {"q": "HEST-1k huggingface dataset card patient_id license", "source": "web search", "results_used": ["HEST official HF card/API"]},
+    {"q": "\"s41467-024-54671-7\" data availability", "source": "web search", "results_used": ["PMC11621540", "official code repository"]},
+    {"q": "\"GSE307403\" histology images H&E", "source": "web search", "results_used": ["GEO individual sample protocol: immunofluorescence"]},
+    {"q": "\"GSE264692\" H&E images spatialLIBD", "source": "web search", "results_used": ["official hippocampus project/card"]},
+    {"q": "\"GSE307586\" H&E images", "source": "web search", "results_used": ["GEO sample file listings", "official NAc card"]},
+    {"q": "site:10xgenomics.com/datasets \"colorectal\" \"Patient 1\" Xenium", "source": "web search", "results_used": [], "result": "no usable child-card URL"},
+    {"q": "site:10xgenomics.com/datasets \"colorectal\" \"Patient 2\" \"HD\"", "source": "web search", "results_used": [], "result": "no usable child-card URL"},
+    {"q": "site:research.libd.org/spatial_hpc \"H&E\" \"images\"", "source": "web search", "results_used": ["official36H&E/8SPG design"]},
+    {"q": "site:research.libd.org/spatial_NAc \"H&E\" donors", "source": "web search", "results_used": ["official NAc38areas/10donors"]}
+  ],
+  "lineage_policy": "Dataset/rehost/sample/resource cards are not distinct method lineages. HEST/CELLO/STP/NCCHE are historical rechecks; breast/CRC/HPC/NAc/SCZ/MGCL primary leads <=6 potential new lineages, not confirmed absent from historical registry. No new-lineage completeness claim.",
+  "acquisition": {"receipt_rows": 86, "saved_metadata_GET": 52, "failed": 14, "binary_HEAD_no_payload": 12, "small_registration_GET": 4, "valid_primary_paper_files": 4, "saved_bytes": 8637204, "paper_bytes": 7279787, "paper_files": ["HEST2024.pdf", "NCCHE2024.xml", "CRC2025.xml", "Breast2023.xml"], "parser_validation": "PDFmagic+fitz36pages;3XMLparse+license nodes", "headers": "paperHEAD+GET;metadataGET;binaryHEAD only; no signed final redirects persisted", "receipt_paths": ["work/public_data_direction_20261012/data/metadata_receipts_v1.json", "work/public_data_direction_20261012/data/metadata_receipts_v2.json", "work/public_data_direction_20261012/data/metadata_receipts_v3.json", "work/public_data_direction_20261012/data/metadata_receipts_v4.json", "work/public_data_direction_20261012/data/metadata_receipts_v5.json", "work/public_data_direction_20261012/data/native_access_receipts.json", "work/public_data_direction_20261012/data/crc_remaining_head_receipts.json", "work/public_data_direction_20261012/data/paper_receipts.json"], "unsaved_payload_note": "failed bounded5MiB+1 recursive GitHub metadata response discarded; excluded from saved byte totals; no arrays involved"},
+  "reading_depth": {"full_paper_reads_claimed": 0, "HEST": "main data/library/benchmark/limitations and selected main narrative", "NCCHE": "complete Methods + data/code notes", "CRC": "complete Methods + data availability", "breast": "complete Methods + data/code notes", "CELLO": "cached AppendixB/C/J and live card/config", "STP": "cached dataset table/data/preprocessing and live card", "others": "official dataset cards/GEO sample metadata"},
+  "failure_handling": ["gated raw401 recorded; no approval inferred", "wrong-path404 recorded; used documented correct transcripts folder", "Zenodo504 then one normal successful retry", "10x direct HTML429 stopped, official web cards separately accessible", "no CAPTCHA/rate-limit/gate bypass"],
+  "boundary": {"raw_binary_payload_downloads": 0, "array_or_image_decodes": 0, "weight_downloads": 0, "scientific_fits": 0, "new_scientific_implementation": 0, "installations": 0, "server_jobs": 0, "payments": 0, "account_terms_accepted": 0, "public_or_external_contact": 0},
+  "conclusion": "Native8micron CRC fixedmap count/support pilot is actually public and metadata-accessible; registration-anchored Xenium branch remains conditional on native geometry/terms and image-only assessment; no final confirmation/scientific advantage is asserted."
+}

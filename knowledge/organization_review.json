@@ -1,0 +1,214 @@
+{
+  "schema": "virtualst.organization_review.v1",
+  "id": "ORG-REVIEW-20261012",
+  "created_utc": "2026-10-12T06:08:32Z",
+  "reviewer": "/root/history",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "base_commit": "644ed432613e7009222f4ba8ad12b40a93777166",
+  "scope": {
+    "owned_output": "knowledge/organization_review.json",
+    "read_only_subjects": [
+      "tools/project_knowledge.py",
+      "tools/sync_private_git.py",
+      "knowledge/project.json",
+      "knowledge/materials.jsonl",
+      "knowledge/evidence.jsonl",
+      "knowledge/data.jsonl",
+      "knowledge/repository_audit.json",
+      "work/paradigm_reset_20261012/baseline_tracked_hashes.json",
+      ".gitignore",
+      "AGENTS.md",
+      "PLAN.md",
+      "STATE.md",
+      "HANDOFF_N3.md",
+      "DECISIONS.md"
+    ],
+    "operations": "Source reading, metadata registry parsing, read-only Git status/diff/ignore checks, and in-memory mocked pure functions. No apply, synchronization, Git mutation, scientific import, array decoding, installation, network request or original-source edit.",
+    "other_history_outputs": "knowledge/directions.jsonl and knowledge/history_audit.md are completed and frozen; this review did not change them.",
+    "runtime_model": "gpt-6.1-sol/ultra requested; independent runtime identity unverified"
+  },
+  "reviewed_source_versions": [
+    {
+      "path": "tools/project_knowledge.py",
+      "sha256": "46cc2f9aa7eea431455e1cde95485f0c2d764f52783fec6d685143192140ec50",
+      "reading_depth": "Entire 302-line source after root's first fixes; earlier complete source also read. Findings cite this version unless explicitly historical. Root was actively editing, so later revisions need a narrow recheck."
+    },
+    {
+      "path": "tools/sync_private_git.py",
+      "sha256": "1f91bf464349aacfbf9e60be904ffa711339789b9504196e9e1112db27a18d6c",
+      "reading_depth": "Entire 173-line source after expanded exclusions and exact inspected-scope manifest requirement; earlier complete 157-line source also read."
+    }
+  ],
+  "disposition": "THREE_REPORTED_FIXES_PRESENT_IN_RECHECKED_SOURCE; narrow pure-function/metadata checks pass. One pending-receipt wording correction was sent to root. This is a version-bound code/organization review, not authorization to synchronize and not scientific validation.",
+  "post_fix_recheck": {
+    "source_versions": [
+      {
+        "path": "tools/project_knowledge.py",
+        "sha256": "5c6b0c390a3333e4aedc9ddef7811d84a05ae086d5ead5916a0c68de139c0eda"
+      },
+      {
+        "path": "tools/sync_private_git.py",
+        "sha256": "10b8a52dc6bb1cfe01dcf22640dc2010eb126873d05256a35dfbf6ab782cbda0"
+      }
+    ],
+    "reading_depth": "Narrow recheck of changed type-policy, ignore returncodes and receipt lifecycle; no repeat broad test or science check.",
+    "ORG-001": {
+      "status": "FIX_VERIFIED_BY_PURE_FUNCTION_MOCK",
+      "actual_results": [
+        {"ignore_returncode": 0, "accepted": false},
+        {"ignore_returncode": 1, "accepted": true},
+        {"ignore_returncode": 128, "accepted": false}
+      ]
+    },
+    "ORG-002": {
+      "status": "MAIN_FIX_PRESENT_STATICALLY",
+      "observation": "Receipt and companion pending record are reserved using exclusive creation before uploads/ref effects; finalization uses os.replace of that task-owned pending record. Occupied receipt therefore fails before effect instead of being silently overwritten.",
+      "residual_wording": "Initial status PENDING_NO_REF_UPDATE_YET can remain after an exception that happens after PATCH. Rename it PENDING_OUTCOME_UNVERIFIED or IN_PROGRESS so recovery explicitly rechecks the actual remote tip instead of inferring no effect from a stale status. Root was notified.",
+      "limit": "No remote apply or artificial filesystem failure was run by reviewer. Actual work/ ignore policy is present in the repository; the routine does not independently check that receipt policy."
+    },
+    "ORG-003": {
+      "status": "FIX_VERIFIED_BY_METADATA_ONLY_POLICY_SCAN",
+      "observation": "TEXT now includes .ps1 and .svg, and the helper accepts registered .json.tmp names. All 21 false-rejection paths in the observed 2713-row material registry now pass the suffix policy.",
+      "remaining_hash_type_false_rejections": []
+    },
+    "scientific_validation": false,
+    "remote_apply_performed": false,
+    "subsequent_revision_rule": "A later receipt wording-only correction can close the disclosed residual through a source recheck; nonzero native API synchronization remains root's authorized operational check."
+  },
+  "findings": [
+    {
+      "id": "ORG-001",
+      "priority": "P1",
+      "status_at_review": "OPEN_IN_PINNED_VERSION",
+      "title": "Git ignore-policy errors fail open during upload-scope construction",
+      "path": "tools/sync_private_git.py",
+      "lines": [77, 80],
+      "trigger": "git check-ignore --no-index exits with an error such as 128 rather than its defined nonignored result 1.",
+      "observed_behavior": "changed_entries rejects only returncode 0 and otherwise continues to read and accept the blob. A policy-evaluation error is therefore indistinguishable from a clean nonignored path.",
+      "evidence": {
+        "verification_type": "pure_function_mock_no_files_network_or_Git_mutation",
+        "fixture_path": "knowledge/recommendation.json",
+        "fixture_payload": "Benign UTF-8 JSON held only in memory",
+        "mock_ignore_returncode": 128,
+        "actual_function_accepted": true,
+        "source_sha256": "1f91bf464349aacfbf9e60be904ffa711339789b9504196e9e1112db27a18d6c"
+      },
+      "impact": "The new exclusion check can silently stop enforcing .gitignore if Git cannot evaluate that policy. An explicit reviewed manifest is a separate safeguard, but an errored automatic prerequisite must not count as passing.",
+      "suggested_fix": "Allow only returncodes 0 and 1; reject 0 as ignored and raise on every other returncode before reading blobs or performing remote writes.",
+      "bounded_verification": "Repeat the existing in-memory check for returncodes 0, 1 and 128; expect rejection, acceptance of otherwise allowed metadata, and rejection respectively."
+    },
+    {
+      "id": "ORG-002",
+      "priority": "P2",
+      "status_at_review": "OPEN_IN_PINNED_VERSION",
+      "title": "Receipt validation and creation occur after the remote effect",
+      "path": "tools/sync_private_git.py",
+      "lines": [97, 99, 158, 168],
+      "trigger": "A receipt path resolves inside work/ but has an unwritable parent, is an existing directory, or is an occupied receipt the caller did not intend to overwrite; alternatively the final local write fails.",
+      "observed_behavior": "Only root/work containment is checked before effect. mkdir and write_text happen after remote main PATCH, remote verification, and local origin/main update. write_text can overwrite an existing receipt or fail after successful synchronization.",
+      "impact": "A completed remote change can be reported as a failing command with no durable success receipt, complicating recovery and potentially encouraging an unnecessary retry. The initial message also claims an ignored receipt destination without checking actual ignore policy.",
+      "suggested_fix": "Before any upload/ref effect, verify the receipt is an ignored regular-file destination, reserve or write a pending record without overwriting unknown content, and confirm its parent is usable. Finalize with an atomic replace of that task-owned pending record. Preserve a pending/error record if post-effect verification or local update fails; no local protocol can make network and disk failure fully atomic.",
+      "bounded_verification": "Use an in-memory orchestration mock to ensure an invalid receipt prevents every POST/PATCH and that success finalizes a task-owned pending receipt. Do not perform a remote apply merely to test this branch."
+    },
+    {
+      "id": "ORG-003",
+      "priority": "P2",
+      "status_at_review": "OPEN_IN_PINNED_VERSION",
+      "title": "Text-only hash guard rejects legitimate inventoried historical sources",
+      "path": "tools/project_knowledge.py",
+      "lines": [25, 26, 46, 52, 232, 238],
+      "trigger": "validate hashes existing material rows for PowerShell scripts, the SVG architecture source, and a historical .json.tmp checkpoint.",
+      "observed_behavior": "inventory assigns their byte hashes, but pinned_source accepts none of .ps1, .svg or .json.tmp. Validation will therefore report nontext-pin-path for 21 existing canonical material rows without any corruption of those originals.",
+      "evidence": {
+        "verification_type": "metadata_only_registry_suffix_scan; no target-source or scientific payload read",
+        "material_rows_at_observation": 2713,
+        "affected_rows": 21,
+        "representative_paths": [
+          "archive/20260927_c15_r1_source_v001/experiments/C15_REAL_NATIVE/invoke_c15_native.ps1",
+          "experiments/C14_C7_LEARNED/failed_attempt_002/table_checkpoint_v001.json.tmp",
+          "outputs/B06_METHOD_ARCHITECTURE.svg"
+        ],
+        "source_sha256": "46cc2f9aa7eea431455e1cde95485f0c2d764f52783fec6d685143192140ec50"
+      },
+      "impact": "The guard introduces false validation failures for legitimate retained source files and is inconsistent with the inventory's hashing policy. It must not be repaired by changing immutable originals.",
+      "suggested_fix": "Add legitimate textual source types and an explicit registered .json.tmp rule, or distinguish safe regular-file inventory byte hashing from the narrower text-pin policy. Keep containment, link and ignored-payload protections intact.",
+      "bounded_verification": "Check the existing material rows against the corrected hash policy and perform the normal metadata validator once after fixes. No scientific run is required."
+    }
+  ],
+  "earlier_findings_and_observed_fixes": [
+    {
+      "id": "ORG-H01",
+      "initial_finding": "The earlier validator checked top-level path/canonical_path and three pins but omitted direction parent_ids, canonical_sources, implementation_paths and experiment_evidence.",
+      "fix_observed": "Pinned current source lines259-268 checks direction parent IDs and all three actual path lists.",
+      "status": "FIX_PRESENT_STATICALLY; own 59 historical records had also been separately path/parent validated during their construction.",
+      "limit": "This is path/ID navigation validation, not proof that source contents establish the claimed mechanism or scientific result. Existing deliberate external A1-A3 source references remain locators rather than copied project results."
+    },
+    {
+      "id": "ORG-H02",
+      "initial_finding": "The earlier os.walk filter rejected is_symlink but not Windows junctions; hash pin targets could resolve outside the root or point to ignored scientific payloads.",
+      "fix_observed": "Pinned current inventory lines114-124 rejects directory symlinks, junctions and external resolved directories. pinned_source lines46-67 requires root containment, registered textual paths and nonignored policy.",
+      "status": "DIRECTORY_ESCAPE_AND_HASH_BOUNDARY_FIXES_PRESENT_STATICALLY",
+      "actual_environment_observation": "Read-only reparse-point inventory returned no symlink or junction in the current repository; no current escape was observed.",
+      "limit": "pinned_source still resolves an internal link rather than explicitly rejecting it; no such current link exists. A future strict 'no links followed' policy should use a shared explicit link/regular-file predicate. Baseline digest paths are from root-generated trusted metadata rather than arbitrary user records."
+    },
+    {
+      "id": "ORG-H03",
+      "initial_finding": "The earlier changed_entries ignored .gitignore and missed several binary/raw suffixes. Pure mocked diffs accepted ignored gene_fits/sentinel.json, new_arm_function_rows.json, sentinel.fastq and sentinel.hdf5.",
+      "fix_observed": "Pinned current source has expanded BLOCKED suffixes and checks .gitignore before blob reads; apply requires a reviewed scope containing exact target and ordered commit/path/blob/byte entries.",
+      "status": "PATH_EXCLUSION_AND_EXACT_SCOPE_FIXES_PRESENT; ORG-001 remains for ignore-check errors.",
+      "limit": "Small UTF-8 JSON/CSV can contain raw observations, fitted vectors, personal information or credentials. Exact reviewed scope plus actual content inspection is required; filenames and size alone cannot certify semantic safety. No real raw payload was opened or uploaded by this review."
+    },
+    {
+      "id": "ORG-H04",
+      "initial_finding": "The earlier synchronization summary hardcoded raw_payloads=0 without establishing that fact.",
+      "fix_observed": "Pinned current summary lines122-126 replaces that assertion with a bounded payload_check description that explicitly disclaims automatic semantic raw-data certification.",
+      "status": "FIX_PRESENT_STATICALLY"
+    }
+  ],
+  "positive_checks": [
+    {
+      "topic": "Stable material IDs and self-recursion",
+      "observation": "MAT IDs derive deterministically from repository-relative path hashes. Generated materials.jsonl, repository_audit.json and validation.json and the generated scratch subtree are excluded from self-inventory. No current self-hash recursion was identified.",
+      "limit": "A path rename intentionally creates a different MAT ID; lineage stability is supplied by explicit direction/source IDs. Hash truncation collision is not independently certified; duplicate-ID checks provide the practical detection."
+    },
+    {
+      "topic": "Immutable historical tracked sources",
+      "observation": "Read-only git diff --name-only against base644ed432 returned only AGENTS.md, HANDOFF_N3.md, PLAN.md and STATE.md. No tracked historical scientific/source/card file change was observed. Root maintains source archives and a first-inventory baseline; allowed core changes are explicit.",
+      "limit": "This is the observed working-tree snapshot before root's new commits, not a claim that future staging is safe. The baseline is a local snapshot; archived/commit identities remain the authority for pre-edit bytes. Frozen external A1-A3 originals were preserved by the historical-consolidation task, outside this validator's repository preservation scope."
+    },
+    {
+      "topic": "Metadata-only scientific boundary",
+      "observation": "Source uses standard-library filesystem, JSON/hash and AST operations plus installed-package metadata; it does not import project scientific modules or decode arrays. Source role labels and validation scientific_validation=false correctly limit the claims.",
+      "limit": "Hashing reads bytes and is not content comprehension. A package-version inventory does not prove computational readiness; a passed organization validator does not prove scientific validity or data independence."
+    },
+    {
+      "topic": "Owned private destination and expected tip",
+      "observation": "Sync targets one hardcoded owned repository and main branch, checks private visibility/full_name/authenticated owner before writes, requires a full expected remote SHA, rejects a changed initial tip, verifies a linear one-parent descendant chain, rechecks tip before ref update and uses force=false.",
+      "limit": "This reviewer did not make a fresh remote API request. Root's earlier zero-commit dryrun verified destination/base at that time; current code rechecks it on each invocation. A concurrent remote change after the last precheck is bounded by a nonforce update and final identity verification."
+    },
+    {
+      "topic": "Native object identity, message, dates and tree",
+      "observation": "commit_payload retains the raw UTF-8 commit message, parses author and committer with epoch/offset, and rejects signed/encoded/unsupported headers and non-single-parent commits. Every uploaded blob/tree/commit SHA must match the local native object before ref update. Final remote ref/tree are checked against target/local tree. Symlink/submodule modes and deletion/rename paths are rejected by the scoped upload routine.",
+      "limit": "The prior zero-commit dryrun did not exercise GitHub commit recreation. API normalization of an identity/message/date, unsupported native syntax, or a tree mismatch should fail before ref advancement through the exact SHA checks; it may leave unreferenced uploaded objects. No nonzero live apply was performed or certified by this review."
+    },
+    {
+      "topic": "Current core/registry scope",
+      "observation": "Current English core describes D148, actual successor ownership, preserved D145/RelativeV2 negatives, source-only TV supersession, no new scientific release and user-reserved final mainline/material scope. project.json points to the existing assumption_ledger.md, not an invented assumptions.json.",
+      "limit": "Registry links and selected scalar-source equality checks do not validate every evidence claim, all historical JSON fields, source reading depth or the integrated recommendation. Those require the separately assigned substantive reviews."
+    }
+  ],
+  "finite_completion": {
+    "severe_findings_reported_early": true,
+    "requested_root_actions": [
+      "Close ORG-001, ORG-002 and ORG-003 in the actual current code and run only their narrow relevant checks.",
+      "Refresh inventory after all owned deliverables exist, then validate and inspect actual staged native blobs/content before constructing the exact reviewed sync scope.",
+      "Verify the authorized remote outcome and persist a durable receipt after the root's finite commit/sync procedure."
+    ],
+    "review_not_released_actions": [
+      "No synchronization apply or Git mutation by reviewer",
+      "No new scientific computation or data acquisition",
+      "No edits to root tools/core/registries/history deliverables"
+    ],
+    "post_review_source_change_rule": "Findings are pinned to the code hashes above. If root fixes those lines after this review, record closure against the new source version; do not present these fixed negatives as current unresolved defects."
+  }
+}

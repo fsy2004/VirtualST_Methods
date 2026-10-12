@@ -1,0 +1,142 @@
+{
+  "schema": "virtualst.project.v1",
+  "id": "VirtualST",
+  "date": "2026-10-12",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "owner_thread": "01a12e8d-21af-7d61-982e-fdfa8f4e883a",
+  "predecessor_status": "FROZEN_AFTER_ACTUAL_TRANSFER_COMPLETE_V006",
+  "base_commit": "644ed432613e7009222f4ba8ad12b40a93777166",
+  "authority": [
+    "USER_RESEARCH_PROMPT.md",
+    "AGENTS.md",
+    "PLAN.md",
+    "STATE.md",
+    "DECISIONS.md"
+  ],
+  "phase": "D149 completed conceptual paradigm reset; user decision pending",
+  "protocol": "protocols/PARADIGM_RESET_20261012.md",
+  "canonical_indexes": {
+    "materials": "knowledge/materials.jsonl",
+    "directions": "knowledge/directions.jsonl",
+    "evidence": "knowledge/evidence.jsonl",
+    "data": "knowledge/data.jsonl",
+    "assumptions": "protocols/assumption_ledger.md",
+    "cs": "literature/paradigm_reset_20261012/cs_sources.jsonl",
+    "vst": "literature/paradigm_reset_20261012/vst_sources.jsonl",
+    "recommendation": "knowledge/recommendation.json",
+    "root_sources": "literature/paradigm_reset_20261012/root_sources.jsonl",
+    "critique": "knowledge/independent_critique.json",
+    "organization_review": "knowledge/organization_review.json",
+    "validation": "knowledge/validation.json"
+  },
+  "historical_indexes": {
+    "studies": "literature/studies.jsonl",
+    "refresh": "literature/refresh_20260929/master_2026_sources_v002.jsonl",
+    "families": "workstreams/method_innovation/reconstruction_20261001/INTEGRATED_METHOD_FAMILY_LEDGER_v001.json",
+    "ai_discovery": "workstreams/method_innovation/AI_DISCOVERY_WORKFLOW_20261001_v001.json"
+  },
+  "reading_rule": "IDs and paths locate evidence; consult source reading depth and claim type. Metadata inventory, author claims, computational checks, simulation and scientific results remain distinct.",
+  "status_vocabulary": [
+    "measured_adaptive_utility_failure",
+    "computational_failure",
+    "computational_uncertainty",
+    "exact_alias_or_absorption",
+    "source_only",
+    "untested",
+    "historical_scope",
+    "proposed_reformulation"
+  ],
+  "historical_scope": {
+    "deeper_direction": "N3",
+    "backup": "N1",
+    "frozen_originals": [
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "scientific_goal_achieved": false,
+  "new_scientific_runs": 0,
+  "final_mainline": "USER_RESERVED_AFTER_RECOMMENDATION",
+  "remote": {
+    "name": "fsy2004/VirtualST_Methods",
+    "private_verified": true,
+    "routine_inspected_sync_authorized": true
+  },
+  "model": {
+    "requested": "gpt-6.1-sol",
+    "requested_effort": "ultra",
+    "runtime_identity": "UNATTESTED"
+  },
+  "language": {
+    "active": "English",
+    "conversation": "Chinese",
+    "historical_policy": "preserve exact original non-English bytes and literal identities; consult English overlay"
+  },
+  "automation": "DELETED_DO_NOT_RECREATE",
+  "status": "COMPLETE_ORGANIZATION_EVIDENCE_SYNTHESIS_RECOMMENDATION",
+  "registry_scope": {
+    "historical_direction_records": 59,
+    "new_proposed_reformulations": 4,
+    "directions_are": "navigation/lineage records, not independent ideas or experiments",
+    "cs_records": 41,
+    "cs_new_selected_primary_lineages": 10,
+    "cs_historical_aliases": 30,
+    "cs_abstract_leads": 1,
+    "vst_records": 20,
+    "vst_new_selected_primary_lineages": 2,
+    "vst_inherited_refreshes": 18,
+    "root_records": 3,
+    "root_record_scope": "two official journal requirement records plus selected ASPEST reading",
+    "queries": {
+      "cs": 14,
+      "vst": 18,
+      "root": 4
+    },
+    "coverage": "finite targeted audit; no systematic/full coverage or new independent reproduction"
+  },
+  "current_recommendation": {
+    "immediate_question": "RESET-R-H",
+    "conditional_information_option": "RESET-R-M after real assay action/total-cost/noise/support/truth contract and user M2 choice",
+    "alternatives": [
+      "RESET-R-L",
+      "RESET-R-S"
+    ],
+    "algorithm_selected": false,
+    "numerical_release": false,
+    "targets": "illustrative, must be justified and frozen prospectively before model outcomes",
+    "calibration": "ncal0; any proposed 5% risk is patient-episode marginal, not per-patient/source-conditional;19 only finite rank"
+  },
+  "discovery_contract": {
+    "historical_templates": "six original N3/M1/query-independent common-field templates stay closed provenance; do not reuse their scope as reset defaults",
+    "target_freeze": "user direction/information choice then prospective measured-target contract before evaluator/code",
+    "author_critic_questions": [
+      "What is the measured target, assay support/noise, independent unit and lawful training/deployment information?",
+      "What exact alias/strongest direct transfer absorbs the mechanism, and what counterexample makes it lose?",
+      "What measured outcome and matched controls discriminate it from composition, source, capacity, leakage, assay noise or data scale?",
+      "How are evaluator integrity, complete attempt memory, multiplicity, resource costs and untouched confirmation protected? Return NONE when justified."
+    ],
+    "details": "literature/paradigm_reset_20261012/cs_synthesis.md#9-ai-algorithm-discovery-what-transfers-into-prompting-and-evaluation"
+  },
+  "historical_entry_mappings": {
+    "coordination/task_registry.json": {
+      "status": "historical snapshot, no current permissions",
+      "current": "knowledge/project.json and STATE.md"
+    },
+    "coordination/ACTIVE_TASKS.json": {
+      "status": "historical snapshot, no current permissions",
+      "current": "knowledge/project.json and STATE.md"
+    },
+    "coordination/HUB_STATUS.json": {
+      "status": "historical snapshot, no current permissions",
+      "current": "knowledge/project.json and STATE.md"
+    },
+    "outputs/PROJECT_MASTER_PLAN_SUMMARY.md": {
+      "status": "historical snapshot, no current permissions",
+      "current": "knowledge/project.json and STATE.md"
+    }
+  },
+  "scientific_jobs_pending": 0,
+  "agents_pending": 0,
+  "sync_record": "work/paradigm_reset_20261012/private_sync.json; ignored actual execution receipt, reconcile git HEAD/origin-main with actual GitHub main ref"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "virtualst.knowledge_validation.v1",
+  "created_utc": "2026-10-12T06:31:14.161643+00:00",
+  "counts": {
+    "knowledge/materials.jsonl": 2734,
+    "knowledge/directions.jsonl": 63,
+    "knowledge/evidence.jsonl": 7,
+    "knowledge/data.jsonl": 5,
+    "literature/paradigm_reset_20261012/cs_sources.jsonl": 41,
+    "literature/paradigm_reset_20261012/vst_sources.jsonl": 20,
+    "literature/paradigm_reset_20261012/root_sources.jsonl": 3
+  },
+  "allowed_core_changes": [
+    ".gitattributes",
+    "AGENTS.md",
+    "DECISIONS.md",
+    "HANDOFF_N3.md",
+    "PLAN.md",
+    "README.md",
+    "STATE.md"
+  ],
+  "unexpected_frozen_changes": [],
+  "forbidden_tracked_payloads": [],
+  "problems": [],
+  "passed": true,
+  "scientific_validation": false
+}

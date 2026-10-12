@@ -1,0 +1,333 @@
+# Preserve exact JSON evidence bytes referenced by snapshot manifests.
+# Windows CRLF is part of some saved byte snapshots, not trailing content.
+*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+*.jsonl -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve bytes of executed code and its registered protocol/receipts.
+src/audit_data_contract.py -text
+src/method_contract.py -text
+src/n1_relations.py -text
+src/n3_reporting.py -text
+src/run_b05_behavior.py -text
+src/n1_conditional_field.py -text
+src/n1_product_moment.py -text
+src/n3_semantic_budget.py -text
+src/method_training.py -text
+src/run_method_behavior.py -text
+src/server_preflight.py -text
+src/draw_method_architecture.py -text
+tests/test_n1_conditional_field.py -text
+tests/test_n1_product_moment.py -text
+tests/test_n3_semantic_budget.py -text
+tests/test_method_training.py -text
+outputs/B06_METHOD_ARCHITECTURE.svg -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+experiments/** -text
+experiments/B05_behavior/tests_final.txt whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+experiments/B06_behavior/*.txt whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Raw unittest output contains a trailing space before an interrupted test line.
+experiments/B06_behavior/training_regression_red.txt -whitespace
+
+# B07 executed inputs/code: preserve bytes for source and state receipts.
+src/n1_benchmark.py -text
+src/n3_pipeline.py -text
+src/feature_io.py -text
+src/run_feature_experiment.py -text
+src/run_feature_behavior.py -text
+tests/test_n1_benchmark.py -text
+tests/test_n3_pipeline.py -text
+tests/test_feature_io.py -text
+tests/test_run_feature_experiment.py -text
+experiments/B07_behavior/*.txt whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+experiments/B07_behavior/*_red.txt -whitespace
+
+# Preserve the active mandate byte for byte; the historical original has its own archive rule.
+USER_RESEARCH_PROMPT.md -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+
+# User-authorized English rewrites have separate, byte-preserved historical sources.
+archive/20260924_pre_english/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve reviewed English reconstruction bytes and their migration hashes.
+/*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/literature/*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/protocols/*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/outputs/*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# B09 executed sources: preserve bytes used by run and test receipts.
+src/n3_field_oracle.py -text
+src/n3_generic_qp.py -text
+src/n3_joint_field.py -text
+src/run_b09_joint_field.py -text
+tests/test_n3_field_oracle.py -text
+tests/test_n3_generic_qp.py -text
+tests/test_n3_joint_field.py -text
+src/n3_scalar_frontier.py -text
+src/run_b10_scalar_frontier.py -text
+tests/test_n3_scalar_frontier.py -text
+src/n3_completion_search.py -text
+src/run_b11_completion_search.py -text
+tests/test_n3_completion_search.py -text
+src/evidence_provenance.py -text
+tests/test_evidence_provenance.py -text
+experiments/B11_completion_search/*.txt whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve real-input and frozen-feature execution sources.
+src/stnet_input.py -text
+tests/test_stnet_input.py -text
+src/frozen_kaiko_encoder.py -text
+tests/test_frozen_kaiko_encoder.py -text
+src/r0_readout.py -text
+tests/test_r0_readout.py -text
+src/r0_geometry.py -text
+src/run_r0_stnet.py -text
+tests/test_r0_geometry.py -text
+tests/test_run_r0_stnet.py -text
+
+# CRLF is retained in executed R0 acquisition scripts and raw test logs.
+experiments/B12_geometry_gate/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+experiments/B12_source_probe/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+experiments/B13_encoder_probe/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+experiments/R0_STNET/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve exact pre-hub and hub-entry recovery snapshots.
+archive/20260925_pre_hub/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archive/20260925_hub_entry/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve prompt, review, and workstream hashes across fresh checkouts.
+coordination/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+workstreams/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Frozen hash-bound reviews retain their original terminal blank lines.
+coordination/hub/PLAN_PROMPT_CHALLENGE.json whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+workstreams/method_innovation/challenge/operator_process_challenge_v1.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+workstreams/method_innovation/challenge/C6_NONLINEAR_COMPATIBILITY_v001.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# Preserve C7 implementation and executed comparison source hashes.
+src/c7_lift_mixture.py -text
+tests/test_c7_lift_mixture.py -text
+src/c7b_native_query_comparison.py -text
+
+# C9 executed code and exact archived plan bytes.
+src/c9_order_reporting.py -text
+src/run_c9_order_reporting.py -text
+tests/test_c9_order_reporting.py -text
+archive/20260925_plan_history/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+src/c11_report_paths.py -text
+
+tests/test_c11_report_paths.py -text
+
+# Preserve frozen C12 computational sources byte for byte.
+src/c12_report_planner.py -text
+src/run_c12_report_planner.py -text
+tests/test_c12_report_planner.py -text
+experiments/C12_REPORT_PLANNING/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve C13 exact shared initialization and report-planning source bytes.
+src/c13_common_preparation.py -text
+tests/test_c13_common_preparation.py -text
+src/c13_report_planner.py -text
+src/run_c13_report_planner.py -text
+tests/test_c13_report_planner.py -text
+experiments/C13_COMMON_PREPARATION/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+experiments/C13_REPORT_PLANNING/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# C14 deterministic implementation and consolidated plan history.
+archive/20260926_plan_history/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+src/c14_error_law_tilt.py -text
+tests/test_c14_error_law_tilt.py -text
+experiments/C14_ERROR_LAW_TILT/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+src/c14_c7_learned_comparison.py -text
+tests/test_c14_c7_adapter.py -text
+experiments/C14_C7_LEARNED/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# C15 exact executed sources, native-field adapters and immutable run logs.
+src/c15_population_headroom.py -text
+src/c15_nativefield_adapter.py -text
+src/c15_nativefield_relation.py -text
+tests/test_c15_nativefield_adapter.py -text
+tests/test_c15_nativefield_relation.py -text
+experiments/C15_HEADROOM/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+experiments/C15_REAL_NATIVE/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve reviewed C15-R2 and original failure snapshots byte for byte.
+src/c15_nativefield_adapter_r2.py -text
+tests/test_c15_nativefield_lineage_r2.py -text
+experiments/C15_REAL_NATIVE_R2/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archive/20260927_c15_r1_source_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archive/20260927_hub_recovery/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archive/20260927_plan_history/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archive/20260927_c15_r2_core_before/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# C16 source and solver receipts are frozen by exact hashes.
+src/c16_common_moments.py -text
+tests/test_c16_common_moments.py -text
+experiments/C16_COMMON_MOMENTS/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+src/c16_common_moments_r2.py -text
+tests/test_c16_common_moments_r2.py -text
+experiments/C16_COMMON_MOMENTS_R2/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archive/20260927_c16_r1_core_before/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Exact C16 objective diagnostic and closed-R2 core recovery.
+experiments/C16_CANONICAL_DIAGNOSTIC/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archive/20260927_c16_r2_core_before/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archive/20260927_c16_diagnostic_core_before/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+src/c16_common_moments_r3.py -text
+tests/test_c16_common_moments_r3.py -text
+experiments/C16_COMMON_MOMENTS_R3/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# R4 source and pre-R4 core snapshot preserve reviewed bytes.
+src/c16_common_moments_r4.py -text
+tests/test_c16_common_moments_r4.py -text
+experiments/C16_COMMON_MOMENTS_R4/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archive/20260927_c16_r4_core_before/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archive/20260927_c17_core_before/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Two immutable historical outputs include a final empty line; retain exact hashes.
+archive/20260927_c16_diagnostic_core_before/PLAN.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+experiments/C16_CANONICAL_DIAGNOSTIC/run01/stdout.txt whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# Preserve the exact C17 reviewed sources.
+src/c17_split_energy.py -text
+tests/test_c17_split_energy.py -text
+experiments/C17_SPLIT_ENERGY/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve C17-R2 reviewed bytes.
+src/c17_split_energy_r2.py -text
+tests/test_c17_split_energy_r2.py -text
+experiments/C17_SPLIT_ENERGY_R2/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve exact reviewed C17-R3 bytes.
+src/c17_split_energy_r3.py -text
+tests/test_c17_split_energy_r3.py -text
+experiments/C17_SPLIT_ENERGY_R3/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve exact reviewed C17-R4 bytes.
+src/c17_split_energy_r4.py -text
+tests/test_c17_split_energy_r4.py -text
+experiments/C17_SPLIT_ENERGY_R4/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# September 2026 primary-source reading receipts bind exact report/generator bytes.
+src/reconcile_literature_refresh_v002.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+literature/refresh_20260929/*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve exact M1-A executed sources and tests bound by the prospective card.
+src/m1_her2st_data.py -text
+src/m1_her2st_encoder.py -text
+src/m1_her2st_geometry.py -text
+src/m1_relational_field.py -text
+src/m1_resource_probe.py -text
+src/run_m1a_her2st.py -text
+tests/test_m1_her2st_geometry.py -text
+tests/test_m1_relational_field.py -text
+tests/test_m1_truth_interface.py -text
+
+# Preserve D108 executed/prototype source and source-report byte identities.
+src/m1_count_measurement.py -text
+src/run_m1_count_measurement.py -text
+src/m1_operator_field.py -text
+src/run_m1_operator_knownlaw.py -text
+src/m1_coefficient_law.py -text
+tests/test_m1_count_measurement.py -text
+tests/test_m1_operator_field.py -text
+tests/test_m1_coefficient_law.py -text
+literature/innovation_20261001/ai_primary_full_read_v001.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+literature/innovation_20261001/root_count_risk_v001.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+literature/innovation_20261001/theory_transfer_report_v001.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+literature/innovation_20261001/theory_prototype_review_v001.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+literature/innovation_20261001/virtualst_method_synthesis_v001.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+literature/innovation_20261001/virtualst_resource_metadata_v001.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+workstreams/method_innovation/AI_DISCOVERY_WORKFLOW_20261001_v001.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# D110 exact count-field and prospective No2A sources/reports.
+src/m1_count_field.py -text
+src/m1_count_controls.py -text
+src/run_m1_count_field_knownlaw.py -text
+tests/test_m1_count_field.py -text
+tests/test_m1_count_controls.py -text
+literature/innovation_20261001/ncche*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+literature/innovation_20261001/root_count_field_competition_v001.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+protocols/M1_COUNT_FIELD_KNOWNLAW_v001.md -text
+
+src/run_bounded_local.py -text
+src/m1_visium_measurement.py -text
+src/m1_visium_reader.py -text
+src/run_m1_visium_measurement.py -text
+tests/test_m1_visium_measurement.py -text
+tests/test_m1_visium_reader.py -text
+protocols/M1_VISIUM_NO2A_MEASUREMENT_v001.md -text
+
+outputs/AUTONOMOUS_ROUND_20261001_v001.md -text
+
+# Exact prior whole-plan bytes retained for D112 reconstruction.
+archive/20261001_method_reconstruction/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archive/20261001_method_reconstruction/PLAN4.48_before_D112.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# D124 exact BND source byte preservation; immutable trailing blank lines retained.
+src/m1_bounded_partition_learner.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+src/m1_bounded_partition_data.py -text
+src/run_m1_bounded_partition_real.py -text
+tests/test_m1_bounded_partition_learner.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+tests/test_m1_bounded_partition_runner.py -text
+literature/innovation_20261001/root_bounded_partition_read_v001.md -text
+workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_FIELD_DESIGN_v001.json whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_FIELD_DESIGN_v001.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# D126 final guard repair and current primary-read byte preservation.
+src/m1_bounded_partition_learner_v2.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+src/run_m1_bounded_partition_real_v2.py -text
+tests/test_m1_bounded_partition_roundoff_v2.py -text
+literature/innovation_20261001/root_cgl_transfer_read_v002.md -text
+literature/innovation_20261001/ai_coherent_gradient_primary_read_v001.md -text
+literature/innovation_20261001/cs_coherent_gradient_primary_read_v001.md -text
+# Frozen author repair MD has one historical whitespace-only line; retain its hash.
+workstreams/method_innovation/reconstruction_20261001/BND_PARTITION_ROUNDOFF_REPAIR_v002.md whitespace=-blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# D127 exact new affine source/test bytes; preserve post-review source identities.
+src/m1_query_risk_affine.py -text
+src/m1_query_risk_affine_data.py -text
+src/run_m1_query_risk_affine_real.py -text
+src/measure_m1_query_risk_affine_resources.py -text
+tests/test_m1_query_risk_affine.py -text
+tests/test_m1_query_risk_affine_runner.py -text
+
+# Frozen CS originals retain historical terminal blank lines and exact pins.
+literature/innovation_20261001/cs_coherent_gradient_primary_read_v001.md whitespace=-blank-at-eof
+workstreams/method_innovation/reconstruction_20261001/CS_COHERENT_GRADIENT_RECONSTRUCTION_v001.md whitespace=-blank-at-eof
+workstreams/method_innovation/reconstruction_20261001/CS_COHERENT_GRADIENT_RECONSTRUCTION_v001.json whitespace=-blank-at-eof
+
+# D136 preserve exact primary-reading/original MD byte pins; immutable EOF blanks.
+literature/innovation_20261002/root_post_relative_competition_v001.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+workstreams/method_innovation/post_relative_risk_20261002/*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+workstreams/method_innovation/post_relative_risk_20261002/C_ORIGINAL_v001.json whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+workstreams/method_innovation/post_relative_risk_20261002/C_ORIGINAL_v001.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# D138 preserve reviewed new-source/test bytes under Windows core.autocrlf.
+src/m1_guarded_mean_learner.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+src/m1_guarded_mean_cached_data.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+src/run_m1_guarded_mean_real_v1.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+src/run_m1_guarded_mean_resource.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+tests/test_m1_guarded_mean_learner.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+tests/test_m1_guarded_mean_cached_data.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+tests/test_m1_guarded_mean_runner.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# D139 exact attribute and final frozen review bytes.
+.gitattributes -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+workstreams/method_innovation/post_relative_risk_20261002/GUARDED_MEAN_FINAL_SOURCE_REVIEW_v001.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# D140 closed saved-audit and new independent text records retain exact bytes.
+workstreams/method_innovation/post_relative_risk_20261002/GUARDED_MEAN_SAVED_AUDIT_v002.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+workstreams/method_innovation/post_guarded_entry_20261002/*.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Frozen D140 competition receipt retains its historical terminal blank line.
+workstreams/method_innovation/post_guarded_entry_20261002/ROOT_COMPETITION_REFRESH_v001.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+
+# D141 native aligned source/test bytes remain exact across private sync.
+src/m1_aligned_relation*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+src/run_m1_aligned_relation*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+tests/test_m1_aligned_relation*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# D142 exact frozen independent review source; retain historical terminal blanks.
+workstreams/method_innovation/post_guarded_entry_20261002/*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_FINAL_SOURCE_REVIEW_v001.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+archive/20261001_method_reconstruction/gitattributes_before_D142.txt -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+workstreams/method_innovation/post_guarded_entry_20261002/ALIGNED_RELATION_CARD_METADATA_REVIEW_v001.md whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof

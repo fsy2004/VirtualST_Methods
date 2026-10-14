@@ -22,3 +22,17 @@ The first fixed0.4native-count run is now a measured negative; live0.5is an unfi
 ## D168 method-construction increment
 
 M2ORTadvanced from metadata to selected arXivv2Methods/equations/Appendix and fixed officialpreviewcode; paper/code target/panel/attention differences remain recorded, not reproduced. Newtonboosting,mirror-dualgeometry andPRRRselectedprimaryMethods support the native-score residual-coordinate construction.4queries/5sourceobservations, no fullcoreclaim; PRRRisreread lineage. literature/residual_transfer_20261014 contains exactrows/depth/version/accesslimits.0.6comparisonislimited/mixed,no uniqueimplicitgain;0.7scorecomponentunintegrated/unfit. CurrentcanonicalmethodSection4.4. Continue remainingNSL/IGI-DL/PRTS/TransformerST/ErwaNet/SPiRiT/EGGNbody and supplements/finalversions alongside actualalgorithmwork. M2ORTfullversion/results/previewreproduction remainsopen; selectedread does notcloseeverygap.
+
+
+## D169 substantial operator construction
+
+GenST formalPMLRMethods/officialencoder-dictionary-decoder, HyperSTCVPRMethods/
+officialforwardloss and TransformerSTjournalMethods/officialIDCinputs now have
+selected source-level reads recorded in literature/substantive_model_20261014.
+This advances TransformerSTbody coverage but does not close all results/supplement/
+version gaps. Learned dictionaries alone are already prior art; RNA-assisted graphs
+are a different deployment contract. New primary spectralconvex/kernel/robust/
+curvature reading changes the complete count learning algorithm, not a bibliography
+only. Read exact version/depth/query audit in JSONL/note. No fullcore/completeness
+upgrade. Current construction contract is SOURCE_REGRET_OPERATOR_20261014, not the
+old0.7integration queue. Other unread mechanisms/finalversions remain open.

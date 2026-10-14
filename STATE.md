@@ -1,13 +1,40 @@
 # Current state
 
-2026-10-14,PLAN5.66/D168. NATIVE_SCORE_RESIDUAL_CONSTRUCTION. Requestedgpt-6.1-sol/ultra/no fallback, runtime identity unattested. Useful VirtualST improvement using public existing data/rented compute; substantially improving known routes is innovation.
+2026-10-14 / PLAN5.67 / D169. FULL_IMAGE_COUNT_OPERATOR_CONSTRUCTION.
+Latest user: major effort must improve algorithms/models substantially; repeated
+small residual repairs cannot satisfy the goal. Requestedgpt-6.1-sol/ultra/no
+fallback, runtime identity unattested. Final scientificmainline remains unselected.
 
-0.6common-base real comparison COMPLETE74.205s/599.31MiBRSS:3residualfits×80updates,20orderedfields before heldcounts, no failures/retries. Primary base0.737185/explicit0.734449/localFisher0.734314/implicit0.734671. Best relative gain0.390%, both squared-error means worsen, E1worsens in every residual. Implicit earns no unique useful increment and costs25.843s residualfit versus10.000sFisher. Preserve result; no larger benchmark/alpha or epoch rescue. Aggregate/source pins: experiments/RESIDUAL_DEVELOPMENT_20261014/summary_v001.json and manifests/residual_development_20261014.json.
+Complete new estimator implemented: src/virtualst/count_operator.py,
+operator_features.py, operator_solver.py. Standalone source-balanced training gene
+mean offset; every H&E dimension has local/section/neighbor linear access plus
+fixed Fourier nonlinearity. Exact nativecount excess risk on nuclear ball;
+mean/entropic source-regret switch; exactSVD adaptive image/gene programs;
+true-risk Newton line search; matrix-free coefficient correction. Shared H-only
+infer/query and bounded hash-checked no-pickle save/load are complete. No old8-state
+input or fixed RNA-SVD program restriction, no deployment root/targetRNA.
 
-Same adaptivefit4/eval4,128genes/16anchors/K8/native retained catalogue/support/masks/zeros, no targetRNAinputs. Exact nonlinearbase inherited, frozen values unchanged after fitting/reload; oldbasefield maximum difference0. Source/alias/filtering/crop/encoder/pretraining limits remain. Headcost excludes originalencoder/fullassay; historicalbase6.871s charged separately. Realarrays/weights remain ignored in work/residual_development_20261014/run01.0.4negative/source0.5snapshot preserved.
+14new constructed checks pass2.174s; independent gradient/HVP references, observed
+zeros/missingNaN/source weights, geometry/true-risk decrease, fullHcontext, complete
+fit/query/roundtrip. Initial metadata-roundtrip and import-path failures retained
+with repairs. Checks establish computational behavior only. No real operator fit
+or numeric data intake this slice. No measured useful increment yet.
 
-New0.7source-only component implemented: fit_score_residual_prior, source/section/observedcell weighting, native scoreY-exp(eta0)/curvatureexp(eta0), per-gene statistics, column-major Kronecker U solve/per-geneVsolve, fixedsteps and explicitbase/fitting/gene ancestry. It returns onlyphiUV.T; originalbaseQ/eta0must stay separate.5independent constructed checks pass; no real0.7fit or estimator/persistence integration.62checks passed on executed0.6source before the one real run. This primitive's local quadratic decrease is not actual-count/held-out improvement.
+0.4negative and0.6mixed real evidence preserved;0.6bestprimarygain only0.390%, both
+squared-errors worse/E1worse for all heads/no uniqueimplicitincrement. Do not expand
+or retune these results.0.7isolated ALS stays a reference, no longer the default
+integration queue. Mass-shape candidate stays separate; partial masks couple its
+mass/shape. Main contract: protocols/SOURCE_REGRET_OPERATOR_20261014.md.
 
-Next: separate-offset score-residual estimator, fixed lawful features/ridge/init/rank/steps/damping and no-pickle/query persistence; then one fresh finite prospective configuration before another real fit. Use same image-only residual inputs initially. Image-complement and tangent-matched countgain proposals remain alternatives, not automatic additions. Do not resume implicit-only validation. Theory selectedreads/4queries and M2ORTMethods+officialpreviewcode: knowledge/residual_theory_transfer_20261014.md and residual_vst_increment_20261014.md; coverage remains open.
+Next: one finite prospective fullimage mean-vs-entropic operator comparison,
+sharedPhi/offset/radius/budget and unchanged historical nonlinear baseline. Freeze
+configuration, native target/roles/panel/resource and predict-before-truth barrier
+before numeric intake. Then the smallest useful real discriminator; no broad
+validation or paper production first. Continue primaryMethods/theory where useful.
 
-Cumulative newpath2realinvocations/7armfits/560updates, same8unique cases. This turn1invocation/3fits/240updates, no second post-resultreal fit. All195historicalsource/test hashes preserved. Agents0/jobs0 at checkpoint. No server/install/download/globalmemory/skill/presentation/automation changes. Final scientificmainline/materialresources user-reserved. Actual privateGitcommit/tree from liveGit/API and work/residual_development_20261014/private_sync.json; older receipts unchanged.
+Cumulative realpath unchanged2invocations/7armfits/560updates/same8unique adaptive
+HER2STcases. Nativecatalogue/support/masks/zeros/no targettotals/source/encoder
+limits unchanged. Historical195sources/tests/oldpins/receipts/raw/adverse retained.
+No server/install/newmeasurement/paperpayload/automation/globalmemory/skill changes.
+All delegated tasks complete at checkpoint. Actual private sync identity from live
+Git/API and work/substantive_operator_20261014/private_sync.json.

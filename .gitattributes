@@ -390,3 +390,9 @@ experiments/COUNT_DEVELOPMENT_20261014/*.txt -text
 archive/20261014_count_residual_v05/** -text
 experiments/RESIDUAL_DEVELOPMENT_20261014/*.txt -text
 literature/residual_transfer_20261014/*.md -text
+
+
+# D169 exact substantive-model reading and constructed-check receipts
+literature/substantive_model_20261014/*.md -text
+experiments/SOURCE_REGRET_OPERATOR_20261014/*.txt -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+docs/**/*.md -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol

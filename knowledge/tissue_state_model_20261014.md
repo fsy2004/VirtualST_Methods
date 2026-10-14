@@ -258,3 +258,17 @@ Heterogeneous-panel training is the first planned capability extension: the same
 ## Sources and reading scope
 
 Primary sources: [CellOracle](https://doi.org/10.1038/s41586-022-05688-9), [STAG](https://doi.org/10.1016/j.media.2026.104206), [HistoGPA](https://arxiv.org/abs/2607.24364), [HESpotEx](https://doi.org/10.1038/s43588-026-00992-0), [program-space diffusion](https://arxiv.org/html/2608.14330v1), [MON](https://proceedings.neurips.cc/paper/2020/file/798d1c2813cbdf8bcdb388db0e32d496-Paper.pdf), [MIGNN](https://proceedings.mlr.press/v202/baker23a.html), [DWR author report](https://acdl.mit.edu/ACDLTR-11-1.pdf), [Morpho-FM abstract](https://www.biorxiv.org/content/10.64898/2026.06.15.732498v1.full). Selected source sections/code, access failures and licenses are in literature/skill_model_reset_20261014/. This is targeted research, not a complete novelty search or independent reproduction.
+
+
+## 4.5 D169: complete full-image count learning supersedes the0.7integration queue
+
+Use protocols/SOURCE_REGRET_OPERATOR_20261014.md and count_operator.py as the current
+construction. A standalone source-balanced gene-mean offset plus a complete H-only
+linear/context/Fourier dictionary replaces the compressed residual input restriction.
+Exact masked count risk on a nuclear ball learns supervised image/gene directions
+adaptively with spectral conditional gradients and true-curvature correction.
+Source-relative entropic risk has native Fisher plus source-gradient covariance.
+This complete fit/infer/query/save/load candidate is not merely a0.7initializer;
+the earlier component/derivations stay valid as references.14newconstructedchecks
+pass, no realfit/scientificgain established. Mean-risk same-map control is implemented.
+Mass-shape remains separate, not stacked. Finalmainline remains user-reserved.

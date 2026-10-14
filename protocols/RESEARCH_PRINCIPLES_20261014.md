@@ -14,3 +14,11 @@
 10. Ask material scientific/resource choices in conversation. Complete independent authorized work first. Keep uncertainties explicit without turning every ordinary implementation choice into a decision for the user.
 
 Current question: Which change to image-conditioned molecular inference creates a substantial useful VirtualST gain? Tissue-state inference in knowledge/tissue_state_model_20261014.md is a concrete candidate, not an automatically frozen answer. Coverage gaps and theory-derived alternatives can change it.
+
+
+D169 direct-user clarification: primary reasoning/computation must develop substantial
+algorithm/model improvements; simple repeated modifications cannot meet the goal.
+Construct complete training/deployment mathematical mechanisms, retain useful known
+foundations, and use only necessary small checks before the next real discriminator.
+Current complete candidate is the full-image count spectral/source-regret operator;
+this supersedes the old0.7integration order without selecting a final mainline.

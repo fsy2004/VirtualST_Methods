@@ -1339,3 +1339,39 @@ D167realrun01COMPLETE74.2052s/628420608bytesRSS;all3residualarms80updates,20fiel
 H-onlycurvaturetracepercoordinate/mu.00933–.01973;implicitnonlinearremainder/mu-correction.000430–.000548. Thesecharacterizethisweaklynonlinearconfiguration,notcausalexplanation orfield-widefailure. Localtangentomitsgraphtransport/skew.0.7nextchangesthelearnedresidualcoordinates: native-scoreY-exp(eta0)/curvatureexp(eta0) lowrankquadraticplusfactor ridge, source/section/observedcell weights, per-gene curvature/scorestatistics, column-majorKroneckerUsolve thenKgeneVsolves, fixedsteps/U0/nonzeroV. Source-onlycomponent/testsimplemented;5independentconstructedchecks plus62pre-realchecks. No0.7realfit/completeestimator/persistence, nosecondpost-resultrealinvocation. Positiveconditionalridge/quadblockdescent do notimply globalconvexity/actualcountscoregain. KeepbaseQ/eta0separatefromnewV_res.
 
 Freshselectedreading4queries/5sourceobservations: Newton/mirror/PRRRthreeprimarylineages(onePRRRreread),M2ORTv2Methodsandfixedofficialpreviewcode. No fullcore/all-methodcompletion orpayloadredistribution. Image-complement/tangent-matchedgain areindependentalternatives,notaddedtofinishedfreeze. PLAN5.66/STATE/tasks/memory/indexes updatedto native-scoreestimatorintegrationbeforefreshfiniteconfig. All195historicalsourcespreserved;0.5exactunfittedmodelarchived. No server/install/download/measurement/globalmemory/skill/presentation/automation/publicchanges. Finalscientificmainline/materialresourcesuser-reserved;usefulknown-routeimprovementcriterionpersists. Inspectedowned-private syncauthorized;exactnativecommit/tree inliveGit/API/newignoredreceipt.
+
+
+## D169 / 2026-10-14 / Reconstruct a complete full-image count learning algorithm
+
+Latest user: primary reasoning/computation must go to substantive algorithm/model
+improvement; simple repeated changes are insufficient. This changes the next queue:
+do not merely integrate0.7ALS around the compressed oldbase. Construct a complete
+full-image source-regret count operator. Final scientific mainline remains user-held;
+this is an authorized method candidate, not a publication/novelty promise.
+
+New FullImageDictionary preserves all encoder dimensions via local/section/neighbor
+linear paths and fixed seeded Fourier features, with training-only source-balanced
+scaling. New standalone SourceRegretCountOperator fits a source/section/observedcell-
+balanced finitegene-meanoffset and PhiB, not an oldMLP artifact. Exact masked native
+count excess risk under nuclear ball, mean/entropic aggregation, exactSVD rank-one
+selection, true-risk bracketedNewton line search and bounded approximate matrix-free
+coefficient corrections. Exact Hessian includes source-gradient covariance. Preserve
+atoms/simplex with no SVD threshold; full fit/infer/query/predict/no-pickle persistence.
+Fixed-feature coefficient program is convex; gap is fitting optimization only.
+
+14newconstructedchecks pass2.1738038s,6solver/4dictionary/4completeestimator. Initial
+nestedmetadata roundtrip and importpath failures repaired and retained. No numeric
+realdata/oldcheckpoint intake or newscientificfit. Independent staticreview of the
+three modules found no confirmed blocker; it is not scientificvalidation. New sources
+include GenST/HyperST/TransformerST originalselectedMethods/code and primary convex/
+spectral/robust/curvature theory; exactdepth/querylogs retained. Mass-shape is a separate
+alternative with masked-supportcoupling, not another addedmodule. No fullcore/all-
+method/first-everoptimizer claim. Current protocol supersedes note-only variants.
+
+0.4negative/0.6mixed and0.7isolatedcomponent kept, oldsources/pins untouched. Realpath
+still2invocations/7fits/560updates/same8adaptivecases, nativecatalogue/support/masks/zeros
+and source/encoderlimits unchanged. Nextonefinite prospective same-mapmean/entropic
+comparison before realintake; no larger0.6benchmark/alpha/epochrescue. PLAN5.67/STATE/
+tasks/canonicalmemory reflect this changed frontier. No server/install/downloadedpaper
+payload/newmeasurement/globalmemory/skill/presentation/automation/publicchanges.
+Inspected ownedprivate sync staysauthorized; actual commit/tree in liveGit/API/newreceipt.

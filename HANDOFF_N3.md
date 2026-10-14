@@ -1,13 +1,22 @@
-# Continuation entry
+# Active continuation
 
-2026-10-14,PLAN5.66/D168; soleC:/Users/fsy/Desktop/VirtualST_Methods,owner01a12e8d-21af-7d61-982e-fdfa8f4e883a. Same usefulVirtualSTgoal/publicdata/rentedcompute; requestedgpt-6.1-sol/ultra/no fallback. Improvingknownmethods qualifies. No presentation deliverables.
+Use sole C:/Users/fsy/Desktop/VirtualST_Methods, owner01a12e8d-21af-7d61-982e-fdfa8f4e883a.
+Full mandate/PLAN5.67/principles/STATE/D169/liveGit recover the current work.
+User prioritizes substantial algorithm/model development; improvement of known
+methods is innovation. No new wetlab; requestedgpt-6.1-sol/ultra/no fallback.
 
-Mandatoryrecover entireUSER_RESEARCH_PROMPT/currentPLAN separately; thenprinciples/STATE/latestD168/liveGit/exactsource. Memory/indexes locate history. Oldmarkers/ROW/cards/closedbudgets stay historical.
+Complete new estimator: count_operator.py + operator_features.py/operator_solver.py,
+canonical protocols/SOURCE_REGRET_OPERATOR_20261014.md. AllHlocal/section/neighbor
+linear paths+fixedRFF, independenttrainingmeanoffset, exactnativecountnuclear-ball
+learning, adaptiveSVDgene/imageprograms, mean/entropic sourceexcessrisk, Fisher+
+sourcecovariance, true-risk line/correction, sharedqueries/no-pickle persistence.
+14new tinychecks pass2.174s; failure/repair logs preserved. No realfit/newarrays.
 
-Two actual fixedadaptive comparisons nowexist.0.4countstate no usefulincrement;0.6frozenbase residuals givebase.737185/explicit.734449/localFisher.734314/implicit.734671 primary,secondarybothworse,implicitno uniqueincrement.0.6oneinvoke74.205s/599.31MiB,3×80updates,20fieldsbeforeheldcounts,baseidentical/oldfielddifference0,nofailures/retry. No largerbenchmark/alpha/epochrescue. Newsummary/sourcepins: manifests/residual_development_20261014.json and experiments/RESIDUAL_DEVELOPMENT_20261014/summary_v001.json. Same8uniqueadaptiveHER2STcases/nativecatalogue/support/missing6joins/zeros/no targettotals. Models/arraysignored.0.5exactunfittedsnapshotarchive/20261014_count_residual_v05.
-
-Currentfrontier is0.7unintegratedscore_residual_prior.py: learn native-score/image-predictable lowrank residuals viafixedalternatingridge normals, no giantper-cellHessian. ReturnsphiUV.T only;baseeta0/Qmustremainindependent.5newconstructedchecks+62pre-realchecks, no0.7realfit. Read component/tests and knowledge/residual_theory_transfer_20261014.md. Next implementseparate-offset estimator, concretefitting-onlyfeature/ridge/init/rank/steps/damping andquery/persistence; freezefreshfiniteconfigbefore any further real invocation. Do not casually replacebaseQwithnewV or treatquadraticdescentasactualcountgain.
-
-M2ORTselectedMethods/fixedofficialpreviewcode andnativeNewton/mirror/PRRRreadssupplyconcretealternatives. Imagecomplement andtangentmatchedgain stayseparate; prioritizecoordinatelearningfirst. Coveragegaps remain inCOVERAGE_FRONTIER/readindex, notallpapercomplete. Finalscientificmainlineunselected. Cumulative2realinvocations/7armfits/560updates, same8cases; no secondpost-resultrealfitinD168slice. All195historicalsources/adverse/rawrecords retained.
-
-No server/install/download/skill/globalmemory/presentation/automation changes. Agents0/jobs0atcheckpoint; userstartsanecessaryrentalserver. Routineinspectedowned-private smalltextsyncauthorized;actualcommit/treefromliveGit/API/work/residual_development_20261014/private_sync.json. Continue from this frontier across compression.
+Next implement/freeze one finite prospective samePhi/offset/radius/budget comparison
+for mean/entropic and the unchanged historical nonlinearbase. Preserve native
+assay/support/panel/source limits and fields-before-truth. Do not restart old0.7ALS
+integration or retune0.6. Exact prior0.4negative/0.6mixed evidence remains in manifests.
+Real cumulative2invocations/7fits/560updates/same8cases, unchanged.195historicalsources
+preserved. Finalmainline/resourcesuserreserved; owned-private smalltextsyncauthorized.
+Current nativecommit/tree/result from liveGit/API/work/substantive_operator_20261014/
+private_sync.json. No server/install/payload/globalmemory/skill/automation changes.

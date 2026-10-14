@@ -1,17 +1,17 @@
 {
   "schema": "virtualst.reading_lookup.v1",
   "date": "2026-10-14",
-  "source_files_with_title_rows": 62,
-  "title_observations": 1735,
-  "normalized_title_groups": 738,
+  "source_files_with_title_rows": 64,
+  "title_observations": 1743,
+  "normalized_title_groups": 742,
   "malformed_rows": [],
   "canonical_studies_rows": 104,
   "master_2026_rows": 124,
   "policy": "Retrieval aid across VST, adjacent and theory sources. No automatic depth upgrade, full-read claim, complete coverage or independent-study count.",
   "index": {
     "path": "knowledge/reading_index.jsonl",
-    "bytes": 538831,
-    "sha256": "45107187ecf189f76f6225481934b3423a1007cbbe7ae69fa296b914029c72e9"
+    "bytes": 542646,
+    "sha256": "3a590be2b4e5cd62cba3ea8914e880ab07347e69c11dbbd2c2d8a3bcb763919d"
   },
   "source_pins": [
     {
@@ -385,6 +385,18 @@
       "bytes": 666124,
       "sha256": "bc10dc6046811679ed4d2e14f4740ad2db487709f45e514dd844ee75b5e107da",
       "title_rows": 104
+    },
+    {
+      "path": "literature/substantive_model_20261014/theory_sources.jsonl",
+      "bytes": 8904,
+      "sha256": "d7b1de5bf760666bb67bd5aa2997ffe6d6531ac549e7c77d7e4db0f2a80c4543",
+      "title_rows": 5
+    },
+    {
+      "path": "literature/substantive_model_20261014/vst_sources.jsonl",
+      "bytes": 9260,
+      "sha256": "5c0182cb77b45e54d63fc9c9adbf382a33dc4ea266a870ea164d1e988b09489e",
+      "title_rows": 3
     }
   ]
 }

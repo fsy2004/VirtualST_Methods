@@ -1,7 +1,12 @@
 # T2-state-estimator
 
-Status: 0.6controls checked/evaluated;0.7native-score component implemented
+Status: D169complete full-image source-regret count operator;14newchecks pass
 Category: method
-Blocked by: None for integratedestimator source
+Blocked by: None for next finite development-run integration
+Output: src/virtualst/{count_operator,operator_features,operator_solver}.py
+Done when: complete fit/infer/query/persistence and mathematical/behavior checks
 
-score_residual_prior.py learns count-score lowrankdirections with per-gene statistics/column-major Kroneckernormals;5constructedchecks. Next integrate separateeta0+PhiUV.T, fixedlearning choices and fittedstate. Implicitresponse has no uniqueusefulincrement in0.6; cheap knownroute remains eligible.
+Completed. Allimage dimensions+nonlinear fixedmap, nativecountnuclear-ball spectral
+learning, source-regret mean/entropic switch and complete deployment. Scientific
+usefulness unmeasured. Old0.4negative/0.6mixed and0.7isolatedALS preserved. Next T3
+freezes onefinite real comparison; no broad validation or small oldheadretuning.

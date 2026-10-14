@@ -1,8 +1,8 @@
 {
   "schema": "virtualst.repository_audit.v1",
-  "created_utc": "2026-10-14T13:54:18.043396+00:00",
+  "created_utc": "2026-10-14T14:37:05.735372+00:00",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "head": "2fd5f15d5b838782241063a4e127d0e8a6cc2965",
+  "head": "8fa285ce68908dbffe6ddfb8f9af7e41ed07c26a",
   "scope": "complete regular-file path/size inventory except .git, symlinks and this generated scratch; tracked sources hashed; arrays not decoded",
   "groups": [
     {
@@ -20,14 +20,14 @@
     {
       "git_state": "ignored",
       "root": "src",
-      "files": 9,
-      "bytes": 185332
+      "files": 12,
+      "bytes": 259312
     },
     {
       "git_state": "ignored",
       "root": "tests",
-      "files": 9,
-      "bytes": 148667
+      "files": 12,
+      "bytes": 196020
     },
     {
       "git_state": "ignored",
@@ -38,14 +38,14 @@
     {
       "git_state": "ignored",
       "root": "work",
-      "files": 2841,
-      "bytes": 3652003438
+      "files": 2864,
+      "bytes": 3652542869
     },
     {
       "git_state": "tracked",
       "root": ".gitattributes",
       "files": 1,
-      "bytes": 23626
+      "bytes": 23954
     },
     {
       "git_state": "tracked",
@@ -57,13 +57,13 @@
       "git_state": "tracked",
       "root": "AGENTS.md",
       "files": 1,
-      "bytes": 4420
+      "bytes": 4563
     },
     {
       "git_state": "tracked",
       "root": "DECISIONS.md",
       "files": 1,
-      "bytes": 355102
+      "bytes": 357644
     },
     {
       "git_state": "tracked",
@@ -75,25 +75,25 @@
       "git_state": "tracked",
       "root": "HANDOFF_N3.md",
       "files": 1,
-      "bytes": 2592
+      "bytes": 1551
     },
     {
       "git_state": "tracked",
       "root": "PLAN.md",
       "files": 1,
-      "bytes": 8298
+      "bytes": 8007
     },
     {
       "git_state": "tracked",
       "root": "README.md",
       "files": 1,
-      "bytes": 3187
+      "bytes": 3122
     },
     {
       "git_state": "tracked",
       "root": "STATE.md",
       "files": 1,
-      "bytes": 2998
+      "bytes": 2683
     },
     {
       "git_state": "tracked",
@@ -117,31 +117,31 @@
       "git_state": "tracked",
       "root": "docs",
       "files": 14,
-      "bytes": 14493
+      "bytes": 15380
     },
     {
       "git_state": "tracked",
       "root": "experiments",
-      "files": 1053,
-      "bytes": 31811439
+      "files": 1057,
+      "bytes": 31818680
     },
     {
       "git_state": "tracked",
       "root": "knowledge",
-      "files": 56,
-      "bytes": 3059221
+      "files": 59,
+      "bytes": 3128335
     },
     {
       "git_state": "tracked",
       "root": "literature",
-      "files": 247,
-      "bytes": 6058020
+      "files": 249,
+      "bytes": 6077040
     },
     {
       "git_state": "tracked",
       "root": "manifests",
-      "files": 235,
-      "bytes": 3570424
+      "files": 236,
+      "bytes": 3576535
     },
     {
       "git_state": "tracked",
@@ -152,20 +152,20 @@
     {
       "git_state": "tracked",
       "root": "protocols",
-      "files": 52,
-      "bytes": 437122
+      "files": 53,
+      "bytes": 446059
     },
     {
       "git_state": "tracked",
       "root": "src",
-      "files": 125,
-      "bytes": 2445074
+      "files": 128,
+      "bytes": 2491469
     },
     {
       "git_state": "tracked",
       "root": "tests",
-      "files": 88,
-      "bytes": 884344
+      "files": 91,
+      "bytes": 908684
     },
     {
       "git_state": "tracked",
@@ -180,8 +180,8 @@
       "bytes": 10626049
     }
   ],
-  "total_files": 10161,
-  "total_bytes": 7488630313,
+  "total_files": 10207,
+  "total_bytes": 7489474423,
   "missing_tracked": [],
   "errors": [],
   "cjk_markdown": [
@@ -1457,7 +1457,7 @@
   "dependencies": [
     {
       "module": "numpy",
-      "import_occurrences": 100,
+      "import_occurrences": 101,
       "installed_distribution_version": "2.4.6",
       "interpretation": "metadata availability only; no runtime/scientific readiness test"
     },
@@ -1469,7 +1469,7 @@
     },
     {
       "module": "torch",
-      "import_occurrences": 34,
+      "import_occurrences": 37,
       "installed_distribution_version": "2.6.0+cu124",
       "interpretation": "metadata availability only; no runtime/scientific readiness test"
     },
@@ -1493,7 +1493,7 @@
     },
     {
       "module": "observation",
-      "import_occurrences": 6,
+      "import_occurrences": 7,
       "installed_distribution_version": null,
       "interpretation": "metadata availability only; no runtime/scientific readiness test"
     },
@@ -1510,6 +1510,12 @@
       "interpretation": "metadata availability only; no runtime/scientific readiness test"
     },
     {
+      "module": "model",
+      "import_occurrences": 3,
+      "installed_distribution_version": null,
+      "interpretation": "metadata availability only; no runtime/scientific readiness test"
+    },
+    {
       "module": "cohort",
       "import_occurrences": 2,
       "installed_distribution_version": null,
@@ -1517,12 +1523,6 @@
     },
     {
       "module": "data",
-      "import_occurrences": 2,
-      "installed_distribution_version": null,
-      "interpretation": "metadata availability only; no runtime/scientific readiness test"
-    },
-    {
-      "module": "model",
       "import_occurrences": 2,
       "installed_distribution_version": null,
       "interpretation": "metadata availability only; no runtime/scientific readiness test"
@@ -1543,6 +1543,18 @@
       "module": "h5py",
       "import_occurrences": 1,
       "installed_distribution_version": "3.16.0",
+      "interpretation": "metadata availability only; no runtime/scientific readiness test"
+    },
+    {
+      "module": "operator_features",
+      "import_occurrences": 1,
+      "installed_distribution_version": null,
+      "interpretation": "metadata availability only; no runtime/scientific readiness test"
+    },
+    {
+      "module": "operator_solver",
+      "import_occurrences": 1,
+      "installed_distribution_version": null,
       "interpretation": "metadata availability only; no runtime/scientific readiness test"
     },
     {

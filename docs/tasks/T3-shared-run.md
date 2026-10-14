@@ -1,7 +1,14 @@
 # T3-shared-run
 
-Status: Two fixed adaptive comparisons complete;newscore estimator/run pending
+Status: Ready for new full-image count operator finite-run implementation/config
 Category: method
-Blocked by: T1/T2 separate-offset integration
+Blocked by: None for prospective runner/config work; numeric intake requires freeze
+Output: onefresh finite development config/runner, then smallest informative result
+Done when: same-map mean/entropic/unchanged baseline compared with complete history
 
-Current0.6frozenconfig/runtime/20fieldbarrier/result are in experiments/RESIDUAL_DEVELOPMENT_20261014 andmanifest. Do not rerunoldconfigs on changedsource or overwriteoutputs. Nextfreshprospectiveconfig after0.7integration, onefinite budget and matchedinputs/objective/cost.
+Reuse safe cohort/observation/prediction barriers, not old frozenarm/source menus.
+Freeze assay/support/roles/panel/source ancestry/dictionary/radius/options/budget
+and one finite learning opportunity before numeric intake. SamePhi/offset/radius
+mean/entropic isolates source aggregation; unchanged historical nonlinearbase is
+an explicit useful comparator. LocalcachedCPU suffices prospectively. Do not rerun
+oldconfigs on changedsource or overwriteoutputs; no grid/alpha/epoch rescue.

@@ -37,3 +37,17 @@ Stable implementation lessons from D164: baseline centering deliberately changes
 Stable lesson from D166: a solved count operator may behave almost like its compact direct forcing while costing more. Preserve the real0.4negative, then modify the parameterization rather than enlarging validation. A zero-map anchored residual preserves a supplied nonlinear base and initial base gradient; spatial terms must act on the residual and both baseline/current exponential paths must differentiate. This is a representability/initialization identity, not held-out no-harm. Frozen old source and adaptive provenance stay explicit. Exact methods/result/diagnosis live in their linked sources, not this memory.
 
 Stable D168lesson: common-base0.6residual corrections yield only0.390%bestprimarygain with bothsquared-error meansworse; implicithasno uniqueincrement/costadvantage. Preserve mixedresults and changelearnedcoordinates instead ofexpandingtheirbenchmark. Native-score/curvature lowrankfitting is currentconstruction, notmeasuredgain. NewV_res must stayindependent of originalQ_base; replacing the shared descriptors changeseta0. Localquadratic ALSdescent only certifies itsownobjective. Exactsource/results in manifests/residual_development_20261014.json.
+
+
+D169 supersedes the0.7integration queue: repeated small corrections were inadequate
+for the user's intended goal. Current complete candidate is full-image count spectral
+learning, standalone source-balanced constant offset, fixed fullHlinear+RFFdictionary,
+exact count risk/nuclear constraint, adaptive supervised atoms and source-relative
+entropic weighting. Its convex Hessian includes source-gradient covariance; exact
+SVD gap concerns fitting optimization only. infer/query/persistence are integrated,
+14constructedchecks pass, no scientificfit/gain yet. Canonical contract is
+protocols/SOURCE_REGRET_OPERATOR_20261014.md. Retain0.7aslocalquadraticreference;
+do not inherit its nextqueue. Current nexttask is onefinite shared-map mean/entropic
+realdevelopment configuration, then a small useful discriminator. Preserve all prior
+negative/adaptive evidence. Wholeencoder information cannot be recreated by a richer
+head; fulltranscriptome scaling remains unmeasured.

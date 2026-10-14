@@ -1,0 +1,11 @@
+# Reading frontier
+
+2026-10-14. Broad coverage remains an active objective. Existing canonical studies104 and2026master124 are different overlapping registries, not228independent VirtualST methods. The retrieval index joins original reading observations without upgrading their depth.
+
+Review Table3 contributes43bibliographic leads through July4: 27 match direct registered DOI, 5 additional rows match a primary metadata/arXiv title alias, and 11 need original-body/contract reading or canonical reconciliation. Those remaining locators are now collected in coverage_intake.jsonl, not silently dropped. Crossref arXiv DOI404s were resolved through arXiv primary metadata, not treated as absent papers.
+
+Closest8 Methods/code pass completed in vst_methods.md; no newcompletecore claim. Newprimarymodel improvement in knowledge/tissue_state_model_20261014.md Section4.1. Prioritize reading by whether it changes a method assumption, corrective mechanism or strong comparison. Continue bibliographic gap closure alongside construction; a fullpaper of a weaklyrelatedmethod is not a prerequisite for every model edit.
+
+Next body/contract frontier: NSL*^ [ 114 ], M2ORT* [ 72 ], IGI-DL [ 42 ], PRTS [ 120 ], UMPIRE [ 55 ], EGN*^ [ 121 ], EGGN (EGN v2) [ 122 ], SEPAL*^ [ 65 ], TransformerST [ 123 ], ErwaNet [ 125 ], SPiRiT* [ 76 ]. SPiRiT's current cited locator is an abstract, so seek its fullmethod source before treating it as a fullarticle. Also reconcile2026later versions/fields already in the master and source-specific deferred sections in vst_methods.md. Coverage of a Julycut review cannot establish Octobercompleteness.
+
+Theoryfrontier: same-decoder countmoment geometry and blockpreconditioning now have concrete equations; continue primary convexduality/operator/statistical learning only where it changes this algorithm or a serious alternative. Known foundations and improved knownroutes remain fully eligible under D161. Newtheorems are optional.

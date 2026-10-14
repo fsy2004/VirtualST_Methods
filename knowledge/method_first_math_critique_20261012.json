@@ -1,0 +1,310 @@
+{
+  "schema": "virtualst.method_first_math_critique.v1",
+  "date": "2026-10-12",
+  "reviewer": "math_critic",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning_effort": "ultra",
+  "runtime_identity": "UNATTESTED",
+  "dispatch_evidence": "Parent task specifies the requested settings; independent runtime attestation unavailable.",
+  "review_target": "frozen_integrated_v001",
+  "result": "CORRECTION_REQUIRED_RESPONSE_PROBLEM_PRIORITY_RETAINED",
+  "scientific_status": "SOURCE_BOUND_DESIGN_REVIEW_ONLY",
+  "mainline": "UNSELECTED_USER_RESERVED",
+  "research_pins_manifest": "work/method_first_math_20261012/review_input_pins.json",
+  "input_pins": [
+    {
+      "path": "knowledge/method_first_math_draft_20261012_v001.md",
+      "bytes": 22770,
+      "sha256": "68d587d33a33eb3986f1cac88d77907568f030ed6925478db57c5d1242d19bc2",
+      "reading_scope": "full"
+    },
+    {
+      "path": "literature/method_first_math_20261012/count_method.md",
+      "bytes": 21099,
+      "sha256": "18f5e8099eb870350f67632229d7fd631992440ef6833b5b6fc2183b9fc35c90",
+      "reading_scope": "full"
+    },
+    {
+      "path": "literature/method_first_math_20261012/operator_method.md",
+      "bytes": 22433,
+      "sha256": "5e66e94ef6188ab32b20687e64aa0b2c2d8a351135fc9b124226daddbad75dfd",
+      "reading_scope": "full"
+    },
+    {
+      "path": "literature/method_first_math_20261012/defect_map.md",
+      "bytes": 22462,
+      "sha256": "2cf4f65d0bb8777aa646f6d468e3b39eeab2b35ea653bf45bf8eb531309612e8",
+      "reading_scope": "full"
+    },
+    {
+      "path": "literature/method_first_math_20261012/root_math.md",
+      "bytes": 7930,
+      "sha256": "85d24d13c68b54b39b6dee50b85412244b63153de29cd6ec515e307195d44e3f",
+      "reading_scope": "full"
+    },
+    {
+      "path": "literature/method_first_math_20261012/inverse_method.md",
+      "bytes": 22042,
+      "sha256": "553350630618374f18a4d8728758601db643abc3158d836ff139a7f5615eb67c",
+      "reading_scope": "full"
+    },
+    {
+      "path": "literature/method_first_math_20261012/reference_method.md",
+      "bytes": 19727,
+      "sha256": "f932d832fe5345a0c95ed55e9d46fa80e8d96e54685fa4867bbd1cf110a6cc52",
+      "reading_scope": "full"
+    },
+    {
+      "path": "literature/method_first_math_20261012/efficiency_method.md",
+      "bytes": 23532,
+      "sha256": "955178de9d3a7db889171ed26421196efc37f0e816245b98192d1f1942546200",
+      "reading_scope": "full"
+    },
+    {
+      "path": "literature/method_first_math_20261012/combined_sources.jsonl",
+      "bytes": 109635,
+      "sha256": "45dbdc872c18eec4b2585674d5bf5c69e0a9a46b8998d9cd43aff72064d89e3c",
+      "reading_scope": "full_74_rows"
+    },
+    {
+      "path": "protocols/METHOD_FIRST_MATH_20261012_v001.md",
+      "bytes": 7310,
+      "sha256": "9b1e90599b77f64fa7dcfa2277be0b10c2030e18ea13c4503fcafa8845cdd63f",
+      "reading_scope": "full"
+    },
+    {
+      "path": "literature/direction_discovery_20261012/adjacent_synthesis.md",
+      "bytes": 18657,
+      "sha256": "03ad10b065ca85218a51f0423fc0b87c0a25336be3758d251200a23febfbdaa5",
+      "reading_scope": "full"
+    },
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "bytes": 32877,
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "reading_scope": "full_separate_untruncated"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 10482,
+      "sha256": "cbacf47b97a2a064148622e2d9534d1513c87eb81f7c50da3eaa36c93f9f7f9c",
+      "reading_scope": "full_separate_untruncated_v5.31"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 6218,
+      "sha256": "d80c22442e01b84a91074b501d162d0ece4cdb83c13b648a0956896d3eff1826",
+      "reading_scope": "full_untruncated"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 7757,
+      "sha256": "84c4e203f44aea257980eeb0838a4262170dfc7c90fc8fbcb4429d6732eda25b",
+      "reading_scope": "full_untruncated"
+    },
+    {
+      "path": "DECISIONS.md",
+      "bytes": 335343,
+      "sha256": "e743e34767b435557eebc35b0dc04cf66471d6cfdb887e6bc46fed7a44612242",
+      "reading_scope": "selected_D150_D156_tail_only_untruncated_whole_file_pin"
+    }
+  ],
+  "input_count": 16,
+  "research_input_count": 11,
+  "recovery_input_count": 5,
+  "conservative_whole_file_bytes": 690274,
+  "text_limit_bytes": 2097152,
+  "main_text_limit_bytes": 18432,
+  "reading_scope": {
+    "all_eleven_research_files": "FULL",
+    "combined_source_rows": 74,
+    "mandate": "FULL_SEPARATE_UNTRUNCATED",
+    "plan": "FULL_SEPARATE_UNTRUNCATED",
+    "rules": "FULL",
+    "state": "FULL",
+    "decisions": "D150_D156_SELECTED_TAIL_UNTRUNCATED; full file was not read",
+    "truncation_recovery": "Older decision history was truncated in a combined output; the current selected tail was separately reread",
+    "original_paper_pages": 0,
+    "metadata_only_pin_manifest": true
+  },
+  "findings": [
+    {
+      "id": "MFM-C01",
+      "priority": "high",
+      "kind": "design_observation_contract",
+      "status": "requires_specification_response",
+      "locations": [
+        "draft_sections_3.1_3.2_3.3",
+        "operator_equations_1_3_6_10_11"
+      ],
+      "issue": "Within-patient rectangles remove patient-by-gene constants, a larger nuisance class than global a(x)+b(q); global centering does not identify those components and additive global calibration cannot recover all image-predictable slide-gene abundance.",
+      "counterexample": "log m_pig=a(t_i)+b_g+c_g z_p+s_g t_i; legal slide context z_p is observed but all within-patient rectangles ignore c_g z_p.",
+      "minimal_repair": "Augmented whole-slide context, deterministic image-only whole-domain H0_p, fixed G0, patient-specific C_p projection; frozen response; legal calibration a(x_pi,c_p)+b(c_p,q_g) constant over locations within p.",
+      "repair_algebra": "Fixed linear per-query functionals preserve projected-kernel PSD and L_r C_p=L_r; no target RNA refit.",
+      "remaining_limits": [
+        "Gauge convention is not identification",
+        "Missing-panel connectivity and low-information margins",
+        "Unsupported cold-gene response",
+        "Unknown nonseparable capture"
+      ],
+      "empirical_closure": false
+    },
+    {
+      "id": "MFM-C02",
+      "priority": "medium",
+      "kind": "estimand_claim_precision",
+      "status": "requires_specification_response",
+      "locations": [
+        "draft_section_3.3",
+        "operator_equation_11"
+      ],
+      "issue": "Additive log calibration preserves within-patient log-rate odds rectangles, while native count spatial differences, amplitudes and correlations may change.",
+      "minimal_repair": "Use the exact log-rate odds-interaction name and equality; retain native-count/common-mode/absolute accuracy as distinct capability guards.",
+      "empirical_closure": false
+    },
+    {
+      "id": "MFM-C03",
+      "priority": "high_conditional_dependency",
+      "kind": "objective_adequacy",
+      "status": "requires_specification_response",
+      "locations": [
+        "draft_sections_3.1_6",
+        "count_section_8",
+        "root_section_1"
+      ],
+      "issue": "Under admitted nonseparable heteroscedastic noise, the Fisher conditional score need not target the rectangle of log E[Y|H]. This is a modeling dependence, not an algebraic error in the conditional Poisson law.",
+      "counterexample": "Independent diagonal Gamma(1,rate1)-Poisson mixtures and off-diagonal Poisson(1): all cell means are1; conditional all margins=1 yields diagonal/off-diagonal table probability ratio1/4 and conditional Fisher optimum log(1/4), versus mean log odds0.",
+      "minimal_repair": "Explicitly restrict mean-odds interpretation to the conditional-law observation assumptions, or adopt a conditional-association estimand; include same-geometry full conditional-mean/quasi-score as a direct alternative before attribution.",
+      "not_required": "No immediate data test or broad validation campaign",
+      "empirical_closure": false
+    },
+    {
+      "id": "MFM-C04",
+      "priority": "medium",
+      "kind": "algorithm_fitting_contract",
+      "status": "requires_specification_response",
+      "locations": [
+        "efficiency_equations_E2_E3_E4",
+        "draft_section_4_D_COMPUTE"
+      ],
+      "issue": "E3's gain identity is predictor-specific and needs conditional noise orthogonality. Cross-fitted gain labels do not automatically target a different final-refit branch predictor.",
+      "minimal_repair": "Declare predictor version and fitting groups for E3 generation and deployment; keep the same frozen predictor for the exact claim, or qualify final-refit/ensemble gain targeting as approximate unless justified.",
+      "required_condition": "E[<D_v-theta_v,b_v>_A | F0]=0",
+      "empirical_closure": false
+    }
+  ],
+  "comparative_judgment": {
+    "preferred_problem": "gene-specific spatial response transfer under native observation contract",
+    "preferred_exact_method": "UNSELECTED_NONLINEAR_RESPONSE_META_KERNEL_OPTION",
+    "strongest_distinct_alternative": "budgeted_expression_risk_multiresolution_refinement_E1_E4",
+    "rationale": "Response deficit is more directly documented; the exact proposed cause and geometry benefit remain hypotheses. E1-E4 is more distinct from its direct cost controls but the project binding full-cost deficit is unmeasured.",
+    "conditional_alternatives": [
+      "Predictive rank allocation remains a useful PRRR/PLN/task-driven adaptation",
+      "Inverse spectral anchoring remains eligible versus GLS/anisotropic Tikhonov",
+      "Joint count coherence has a distinct joint-law capability but unknown mean-accuracy value"
+    ],
+    "conventionality_rule": "Established mathematics is not a veto; exact aliases and useful task adaptation are distinguished.",
+    "efficacy": false,
+    "novelty": false,
+    "journal_fit": false
+  },
+  "accepted_symbolic_checks": [
+    "Poisson fixed-margin law/support/score/curvature",
+    "PSD Gaussian composition and fixed functional projection",
+    "Linear tensor bilinear alias; nonlinear covariance-geometry discrepancy",
+    "Positive-ridge finite inner Hessian and implicit derivative boundary",
+    "Gamma-Cox PGF/covariance/projectivity and dependence limits",
+    "Predictive-rank covariance decomposition and frozen-private-branch boundary",
+    "Exact-null aggregate gradient and constrained selective inverse update",
+    "E3 additive-risk identity under fitting assumptions",
+    "Ancestor-closed tree recurrence and cost/output floors",
+    "Independent-prior FM one-Euler mean example under endpoint assumptions"
+  ],
+  "work_counters": {
+    "new_queries": 0,
+    "new_downloads": 0,
+    "new_original_paper_page_reads": 0,
+    "scientific_arrays": 0,
+    "new_scientific_implementation": 0,
+    "numerical_fits": 0,
+    "scientific_tests": 0,
+    "simulations": 0,
+    "server_jobs": 0,
+    "installs": 0,
+    "git_mutations": 0,
+    "empirical_findings_closed": 0
+  },
+  "owned_outputs": [
+    "knowledge/method_first_math_critique_20261012.md",
+    "knowledge/method_first_math_critique_20261012.json"
+  ],
+  "next": "Root may make one bounded integrated source-bound correction and request one consistency pass; no empirical or mainline approval.",
+  "integrated_v2_consistency": {
+    "pass_count": 1,
+    "date": "2026-10-12",
+    "reading": "Complete preclarification integrated text; revised section3.3 paragraph and final byte/hash pin verified within the same pass. Root reports remaining text unchanged.",
+    "pin": {
+      "path": "knowledge/method_first_math_20261012.md",
+      "bytes": 29849,
+      "sha256": "5c1bf71f1f6971ba47946263b32496ef774d27198b1cecd10866c962fdbde288"
+    },
+    "result": "ALL_FOUR_SPECIFICATION_RESPONSES_COMPLETE_SOURCE_CONSISTENCY_ONLY",
+    "statuses": [
+      {
+        "id": "MFM-C01",
+        "specification_status": "COMPLETE",
+        "empirical_closed": false
+      },
+      {
+        "id": "MFM-C02",
+        "specification_status": "COMPLETE",
+        "empirical_closed": false
+      },
+      {
+        "id": "MFM-C03",
+        "specification_status": "COMPLETE",
+        "empirical_closed": false
+      },
+      {
+        "id": "MFM-C04",
+        "specification_status": "COMPLETE",
+        "empirical_closed": false
+      }
+    ],
+    "additional_qualification": {
+      "location": "integrated_section_3.3_line91",
+      "issue": "Independence from query outcomes alone does not make scored support weights/masks outcome-independent.",
+      "required": "Weights/inclusion masks fixed from legal inputs independently of their own scored outcomes, or fitted in an independent patient boundary; alternatively qualify mean-score propriety by this condition.",
+      "new_scientific_work_required": false,
+      "status": "RESOLVED_BY_VERIFIED_TEXTUAL_CLARIFICATION",
+      "verified_final_text": "Weights and measured-panel/inclusion masks are fixed from legal inputs independently of the scored support outcomes, or fitted in an independent patient boundary; outcome-dependent count filtering does not inherit the mean-score claim.",
+      "change_bytes": 175
+    },
+    "accepted_algebra": [
+      "Section-specific linear gauge PSD projection",
+      "Complete mean quasi-score and positive-ridge fixed-feature Hessian",
+      "Disjoint-patient raw mean contrast bias-variance identity",
+      "Same frozen branch predictor A/B gain-label construction"
+    ],
+    "additional_files": 1,
+    "additional_bytes": 29849,
+    "initial_input_accounting_unchanged": true,
+    "empirical_closures": 0,
+    "efficacy": false,
+    "novelty": false,
+    "calibrated_uncertainty": false,
+    "journal_approval": false,
+    "mainline": "UNSELECTED_USER_RESERVED",
+    "new_queries": 0,
+    "new_downloads": 0,
+    "new_original_paper_pages": 0,
+    "new_numerical_science": 0,
+    "git_mutations": 0,
+    "reviewed_before_clarification_pin": {
+      "path": "knowledge/method_first_math_20261012.md",
+      "bytes": 29674,
+      "sha256": "f8adbeb3f71b42d760f503053b4c9e29aeea12bc47a7630063245b9348ddc6e4"
+    },
+    "primary_estimator": "MEAN_COMPATIBLE_FULL_QUASI_SCORE_NONLINEAR_KERNEL_WITH_DISJOINT_PATIENT_RAW_COUNT_RESPONSE_GEOMETRY_EPISODES"
+  }
+}

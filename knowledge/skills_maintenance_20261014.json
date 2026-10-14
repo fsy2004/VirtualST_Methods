@@ -1,0 +1,138 @@
+{
+  "date": "2026-10-14",
+  "destination": "C:/Users/fsy/.agents/skills",
+  "new_skills": 33,
+  "live_entrypoints": 78,
+  "format_validated": 78,
+  "sources": [
+    {
+      "repository": "mattpocock/skills",
+      "commit": "49dd158d1076134a641b33efb035946536778336",
+      "installed": [
+        "ask-matt",
+        "code-review",
+        "codebase-design",
+        "diagnosing-bugs",
+        "domain-modeling",
+        "grill-with-docs",
+        "implement-spec",
+        "implement",
+        "improve-codebase-architecture",
+        "pr",
+        "prototype",
+        "research",
+        "retro",
+        "setup-matt-pocock-skills",
+        "tdd",
+        "to-spec",
+        "to-tickets",
+        "triage",
+        "wayfinder",
+        "wizard",
+        "grill-me",
+        "grilling",
+        "handoff",
+        "teach",
+        "to-questionnaire",
+        "wait-what",
+        "writing-for-agents"
+      ]
+    },
+    {
+      "repository": "sgunin/ReverseEngineerAnything",
+      "commit": "92617f965720aaa74ec20ad67291adc5e83677a1",
+      "installed": [
+        "reverse-engineer-anything"
+      ]
+    },
+    {
+      "repository": "cathrynlavery/diagram-design",
+      "commit": "11b08eade8049c441ed3df1895e3b527c26c0fbe",
+      "installed": [
+        "diagram-design"
+      ]
+    }
+  ],
+  "maintenance": [
+    "Backed up all45previouspersonalentrypoints and directory resources before changes",
+    "Preserved exact29upstreaminstallcopies before localadaptation",
+    "Ported unsupportedClaude frontmatter to metadata; explicitinvocation policy retained in agents/openai.yaml",
+    "Adapted routineapproval/style gates to existing userauthorization",
+    "Updated writing-plans/executing-plans routing",
+    "Rebuilt liveSKILL_INDEX, removed missingmeta-analysis row and stale descriptions"
+  ],
+  "existing_skill_directories_deleted": 0,
+  "system_or_plugin_managed_skills_modified": false,
+  "REA_runtime_or_MCP_installed": false,
+  "backup": "C:\\Users\\fsy\\Documents\\Codex\\2026-10-12\\virtualst-project-paradigm-reset-20261012\\work\\skills_refresh_20261014\\personal_skills_before",
+  "upstream_backup": "C:\\Users\\fsy\\Documents\\Codex\\2026-10-12\\virtualst-project-paradigm-reset-20261012\\work\\skills_refresh_20261014\\installed_upstream_before_adaptation",
+  "validation_scope": "Official quick_validate format/frontmatter check; not a guarantee of every skill behavior",
+  "applied_here": [
+    "codebase-design",
+    "improve-codebase-architecture",
+    "domain-modeling",
+    "setup-matt-pocock-skills",
+    "research",
+    "to-tickets",
+    "writing-for-agents",
+    "diagram-design (completed before user superseded presentation work)",
+    "memory-systems",
+    "context-compression",
+    "filesystem-context",
+    "scientific-brainstorming"
+  ],
+  "availability": "Manual skillreading applied in this work; newly installedskills discovered in subsequentturn sessions.",
+  "first_install_new_skills": 29,
+  "longterm_expansion": {
+    "date": "2026-10-14",
+    "new_skills": 4,
+    "skills": [
+      {
+        "name": "memory-systems",
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "commit": "9ff0c99108b36d3b886defd825d8ac1f47dba374",
+        "upstream_path": "skills/memory-systems/SKILL.md",
+        "upstream_skill_sha256": "9e2b38ffe9474ba19c93b3d75c80e683705d82e8a4b59af16d603d133bab8d2f",
+        "local_skill_sha256": "f6c721d5561ee1ad9060f256746969a55af360c7ea9eaed52bf87a045a0ce3ac",
+        "license": "MIT"
+      },
+      {
+        "name": "context-compression",
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "commit": "9ff0c99108b36d3b886defd825d8ac1f47dba374",
+        "upstream_path": "skills/context-compression/SKILL.md",
+        "upstream_skill_sha256": "ab4fd1e1046db339d83ead5089d4cb9d9c487232945d4ff6be90e08a03f6cfea",
+        "local_skill_sha256": "68420d0bffefc3b0d097a7a801f25aa01ac05a3a5ac97c74aeef8925071ec4d0",
+        "license": "MIT"
+      },
+      {
+        "name": "filesystem-context",
+        "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "commit": "9ff0c99108b36d3b886defd825d8ac1f47dba374",
+        "upstream_path": "skills/filesystem-context/SKILL.md",
+        "upstream_skill_sha256": "91cd7f071e38dbeee15dbebd9dd549c9116affae939702f05409ed1952355f50",
+        "local_skill_sha256": "ddb46ebd1b15a9a0ad74e6617f15618d02d97a757e6044c7a6929c2e62a3319e",
+        "license": "MIT"
+      },
+      {
+        "name": "scientific-brainstorming",
+        "repository": "K-Dense-AI/scientific-agent-skills",
+        "commit": "a1043ef544e3a100c28e70a736b6cf32554d0677",
+        "upstream_path": "skills/scientific-brainstorming/SKILL.md",
+        "upstream_skill_sha256": "06f73b71556356a7f488c369b9445d7943543a3f14d159b2168fd3f621d6f8a9",
+        "local_skill_sha256": "915f36cc2b3532b75f06e34f293279bae195755deaf0e7f3255293a5352acbaf",
+        "license": "MIT"
+      }
+    ],
+    "backup": "C:\\Users\\fsy\\Documents\\Codex\\2026-10-12\\virtualst-project-paradigm-reset-20261012\\work\\longterm_skills_20261014\\personal_skills_before_expansion",
+    "install_route": "Audited pinned GitHub source cache after official sparse-Git helper transport failed",
+    "upstream_entrypoints_preserved": true,
+    "scripts_runtimes_hooks_installed": false,
+    "personal_skill_directories_deleted": 0
+  },
+  "declined_additions": [
+    "raw long-horizon-prompting: repeated proof/audit defaults poorly fit this research task",
+    "whole claude-api: provider-specific broad trigger; use writing-for-agents/project prompt instead",
+    "second planning framework: existing PLAN/STATE/local tasks already cover it"
+  ]
+}

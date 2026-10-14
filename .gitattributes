@@ -358,3 +358,21 @@ protocols/DIRECTION_DISCOVERY_20261012_v001.md -text whitespace=blank-at-eol,-bl
 knowledge/public_data_direction*.md -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
 literature/public_data_direction_20261012/*.md -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
 protocols/PUBLIC_DATA_DIRECTION_20261012_v001.md -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+
+# D155 exact mathematical reading/design source bytes.
+literature/method_first_math_20261012/*.md -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+knowledge/method_first_math*.md -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+protocols/METHOD_FIRST_MATH_20261012_v001.md -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+
+# D159-D161 exact research/architecture and continuation sources
+knowledge/*20261014*.md -text
+literature/skill_model_reset_20261014/*.md -text
+literature/coverage_expansion_20261014/*.md -text
+protocols/*20261014*.md -text
+docs/**/*.md -text
+GLOSSARY.md -text
+
+# Durable context and administrative utilities keep exact pinned bytes
+knowledge/PROJECT_MEMORY.md -text
+tools/build_reading_index.py -text
+tools/project_context.py -text

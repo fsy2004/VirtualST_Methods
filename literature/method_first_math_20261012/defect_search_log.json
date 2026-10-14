@@ -1,0 +1,156 @@
+{
+  "schema": "virtualst.method_first_defect_search.v1",
+  "date": "2026-10-12",
+  "scope": "D155 task_defect; source-bound method limitations and constructive mathematical room; targeted search not systematic complete review",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning_effort": "ultra",
+  "runtime_identity": "unattested; no fallback",
+  "recovery": {
+    "mandate": "full read separately before currentPLAN full read",
+    "plan": "5.30 full read",
+    "rules_state_protocol": "read",
+    "git_head_at_entry": "4de0d576d87f0cc050e5f86b71ff99582735d59f",
+    "dirty_state": "root-owned core/protocol metadata already modified; no competing edit"
+  },
+  "budget": {
+    "max_queries": 24,
+    "max_new_lineages": 12,
+    "max_papers": 8,
+    "max_new_bytes": 62914560,
+    "max_file_bytes": 20971520
+  },
+  "queries": [
+    {
+      "index": 1,
+      "source": "web search",
+      "query": "\"Pretrained gene representations transfer mean expression more broadly than spatial patterns\" ",
+      "actual_result": "Primary selected source or lead; returned nonprimary results excluded",
+      "batch": 1
+    },
+    {
+      "index": 2,
+      "source": "web search",
+      "query": "\"HisCMCL\" \"semantic\" expression cross modal",
+      "actual_result": "Primary selected source or lead; returned nonprimary results excluded",
+      "batch": 1
+    },
+    {
+      "index": 3,
+      "source": "web search",
+      "query": "\"STP-Bench\" \"gene\" \"cell\" composition",
+      "actual_result": "Primary selected source or lead; returned nonprimary results excluded",
+      "batch": 1
+    },
+    {
+      "index": 4,
+      "source": "web search",
+      "query": "site.jmlr.org Fukumizu Bach Jordan 2004 dimensionality reduction supervised learning reproducing kernel Hilbert spaces",
+      "actual_result": "Primary selected source or lead; returned nonprimary results excluded",
+      "batch": 2
+    },
+    {
+      "index": 5,
+      "source": "web search",
+      "query": "site.jmlr.org conditional mean embeddings regression conditional distributions Song Gretton Fukumizu",
+      "actual_result": "Primary selected source or lead; returned nonprimary results excluded",
+      "batch": 2
+    },
+    {
+      "index": 6,
+      "source": "web search",
+      "query": "site.proceedings.mlr.press multimodal contrastive learning shared private information conditional sufficient representations",
+      "actual_result": "Primary selected source or lead; returned nonprimary results excluded",
+      "batch": 2
+    }
+  ],
+  "primary_opens": [
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.09.15.751768v2.full",
+      "status": "403 failure",
+      "depth": "selected indexed primary text from search result retained as partial; no full body"
+    },
+    {
+      "url": "https://academic.oup.com/bioinformatics/article/42/6/btag342/8698030",
+      "status": "500 redirected to inaccessible silverchair minimal; nonretryable",
+      "depth": "no new substantive reading"
+    },
+    {
+      "url": "https://arxiv.org/abs/1109.0455",
+      "status": "200 readable title/version/abstract"
+    },
+    {
+      "url": "https://www.jmlr.org/papers/v5/fukumizu04a.html",
+      "status": "200 official abstract only"
+    },
+    {
+      "url": "https://www.gatsby.ucl.ac.uk/~gretton/papers/GruLevBalPatetal12.pdf",
+      "status": "200 selected actual main equations2-3 read via web; local acquisition followed"
+    }
+  ],
+  "local_search_note": "First Windows rg glob-as-path call failed; corrected directory plus -g glob. No scientific result or data reads. Source cache rereads are not new acquisitions.",
+  "acquisitions": [
+    {
+      "name": "gkdr",
+      "url": "https://arxiv.org/pdf/1109.0455v1",
+      "accessed_utc": "2026-10-12T12:35:54.251207+00:00",
+      "cap_bytes": 20971520,
+      "rights": "Normal public primary access for local scholarly reading; redistribution not authorized or inferred.",
+      "head": {
+        "status": 200,
+        "final_url": "https://arxiv.org/pdf/1109.0455v1",
+        "content_type": "application/pdf",
+        "content_length": "352404"
+      },
+      "get": {
+        "status": 200,
+        "final_url": "https://arxiv.org/pdf/1109.0455v1",
+        "content_type": "application/pdf",
+        "content_length": "352404"
+      },
+      "new_bytes": 352404,
+      "reuse": false,
+      "bytes": 352404,
+      "sha256": "7ec241e242154ea0616b73c82250060845b7db1308d8101420b389eff51d9e7a",
+      "path": "work/method_first_math_20261012/defect/gkdr.pdf",
+      "pages": 21,
+      "parser": "PyMuPDF 1.27.2.3",
+      "status": "PDF_EXTRACTED_NOT_YET_READ"
+    },
+    {
+      "name": "cme_regressor",
+      "url": "https://www.gatsby.ucl.ac.uk/~gretton/papers/GruLevBalPatetal12.pdf",
+      "accessed_utc": "2026-10-12T12:35:57.361700+00:00",
+      "cap_bytes": 20971520,
+      "rights": "Normal public primary access for local scholarly reading; redistribution not authorized or inferred.",
+      "head": {
+        "status": 200,
+        "final_url": "https://www.gatsby.ucl.ac.uk/~gretton/papers/GruLevBalPatetal12.pdf",
+        "content_type": "application/pdf",
+        "content_length": "340907"
+      },
+      "get": {
+        "status": 200,
+        "final_url": "https://www.gatsby.ucl.ac.uk/~gretton/papers/GruLevBalPatetal12.pdf",
+        "content_type": "application/pdf",
+        "content_length": "340907"
+      },
+      "new_bytes": 340907,
+      "reuse": false,
+      "bytes": 340907,
+      "sha256": "16bc34c53689c89e2ed813973364d1d3546c04cb08ee6a246097de7fbd7e607a",
+      "path": "work/method_first_math_20261012/defect/cme_regressor.pdf",
+      "pages": 15,
+      "parser": "PyMuPDF 1.27.2.3",
+      "status": "PDF_EXTRACTED_NOT_YET_READ"
+    }
+  ],
+  "counts": {
+    "actual_search_queries": 6,
+    "selected_new_primary_lineages": 3,
+    "new_paper_files": 2,
+    "new_bytes": 693311,
+    "complete_core_reads_this_package": 0,
+    "source_rows": 13
+  },
+  "limits": "No tests/fits/scientific arrays/simulations/dataset audit/server/install/remote/public/contact/automation; mathematical counterexamples only. No source saturation/novelty/efficacy claim."
+}

@@ -1,8 +1,8 @@
 {
   "schema": "virtualst.knowledge_validation.v1",
-  "created_utc": "2026-10-12T11:28:56.906512+00:00",
+  "created_utc": "2026-10-14T11:38:21.600327+00:00",
   "counts": {
-    "knowledge/materials.jsonl": 2778,
+    "knowledge/materials.jsonl": 2862,
     "knowledge/directions.jsonl": 63,
     "knowledge/evidence.jsonl": 7,
     "knowledge/data.jsonl": 5,
@@ -47,6 +47,13 @@
     "paper_payload_bytes": 74950876,
     "formal_review_pins_checked": 10,
     "ignored_source_pins": "Verified separately in root final source-pin QA; not opened by this repository-text verifier",
+    "scientific_validation": false
+  },
+  "method_research": {
+    "source_rows": 74,
+    "actual_queries": 104,
+    "actual_literature_acquisition_bytes": 42592530,
+    "strict_complete_core_reads": 0,
     "scientific_validation": false
   },
   "discovery_review_scope": "Source-bound criticism; no scientific efficacy or novelty validation"

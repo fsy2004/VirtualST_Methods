@@ -125,7 +125,7 @@ def inventory():
         for name in sorted(files):
             file = Path(directory) / name
             relative = file.relative_to(ROOT).as_posix()
-            if relative in GENERATED or relative.startswith(('work/paradigm_reset_20261012/', 'work/direction_discovery_20261012/', 'work/public_data_direction_20261012/')):
+            if relative in GENERATED or relative.startswith(('work/paradigm_reset_20261012/', 'work/direction_discovery_20261012/', 'work/public_data_direction_20261012/', 'work/method_first_math_20261012/', 'work/skill_model_reset_20261014/', 'work/coverage_expansion_20261014/')):
                 continue
             try:
                 if file.is_symlink():
@@ -298,7 +298,8 @@ def validate_public_research(problems):
         problems.append('public-unexpected-scope-scientific-invocation')
     if resolution['empirically_closed_findings'] or any(resolution[key] for key in ['efficacy_approved', 'novelty_approved', 'numerical_release']):
         problems.append('public-unexpected-empirical-approval')
-    if recommendation['preferred']['id'] != project['current_recommendation']['preferred'] or project['agents_pending'] or project['scientific_jobs_pending']:
+    public_state = project.get('D154_current_recommendation_history', project['current_recommendation'])
+    if recommendation['preferred']['id'] != public_state['preferred'] or project['agents_pending'] or project['scientific_jobs_pending']:
         problems.append('public-current-project-state')
     preservation = read('manifests/public_data_direction_prefix_preservation_20261012.json')
     for pin in preservation['pins']:
@@ -310,6 +311,62 @@ def validate_public_research(problems):
             'paper_formats': formats, 'paper_payload_bytes': scope['new_source_payload_bytes'],
             'formal_review_pins_checked': len(formal_pins),
             'ignored_source_pins': 'Verified separately in root final source-pin QA; not opened by this repository-text verifier',
+            'scientific_validation': False}
+
+
+def validate_method_research(problems):
+    """Check source-design metadata/pins; never read ignored papers or science."""
+    def read(relative):
+        return json.loads(pinned_source(relative).read_text(encoding='utf-8-sig'))
+    def check(pin):
+        path = pinned_source(pin['path'])
+        if path.stat().st_size != pin['bytes'] or digest(path) != pin['sha256']:
+            problems.append('method-pin-mismatch:' + pin['path'])
+    scope = read('manifests/method_first_math_scope_20261012.json')
+    acquisition = read('manifests/method_first_math_acquisition_20261012.json')
+    record = read('knowledge/method_first_math_20261012.json')
+    expected, query_count = [], 0
+    for owner, package in scope['packages'].items():
+        for key in ['source_pin', 'search_pin', 'reading_pin']:
+            check(package[key])
+        rows = [json.loads(line) for line in pinned_source(package['source_pin']['path']).read_text(
+            encoding='utf-8-sig').splitlines() if line.strip()]
+        log = read(package['search_pin']['path'])
+        if len(rows) != package['rows'] or len(log['queries']) != package['actual_queries']:
+            problems.append('method-package-count:' + owner)
+        expected.extend({'owner': owner, **row} for row in rows)
+        query_count += len(log['queries'])
+    check(scope['combined_pin'])
+    combined = [json.loads(line) for line in pinned_source(scope['combined_pin']['path']).read_text(
+        encoding='utf-8').splitlines() if line.strip()]
+    if expected != combined or len(combined) != scope['source_rows'] or query_count != scope['actual_search_queries']:
+        problems.append('method-combined-count-or-content')
+    if acquisition['scope'] != scope or record['evidence_scope'] != scope:
+        problems.append('method-scope-copy-mismatch')
+    files = acquisition['files']
+    if sum(row['bytes'] for row in files) != scope['actual_new_acquisition_bytes']:
+        problems.append('method-acquisition-total')
+    if scope['actual_new_acquisition_bytes'] > 260 * 1024 * 1024:
+        problems.append('method-acquisition-cap')
+    for row in files:
+        if (not row['path'].startswith('work/method_first_math_20261012/') or
+                not row['git_ignored'] or not row['actual_payload_verified'] or
+                not 0 < row['bytes'] <= 20 * 1024 * 1024):
+            problems.append('method-acquisition-contract:' + row['path'])
+    for key, pin in record['formal_pins'].items():
+        check(pin)
+    if any(record.get(key) is not False for key in ['algorithm_selected', 'numerical_release', 'scientific_goal_achieved', 'novelty_established', 'efficacy_established']):
+        problems.append('method-unexpected-completion-release')
+    if any(record.get(key) != 0 for key in ['scientific_runs', 'scientific_arrays_decoded', 'new_scientific_implementation', 'server_jobs', 'installations']):
+        problems.append('method-unexpected-science-resource')
+    preservation = read('manifests/method_first_math_prefix_preservation_20261012.json')
+    for pin in preservation['pins']:
+        prior = git('show', preservation['base'] + ':' + pin['path'])
+        if len(prior) != pin['prior_bytes'] or hashlib.sha256(prior).hexdigest() != pin['prior_sha256'] or not pinned_source(pin['path']).read_bytes().startswith(prior):
+            problems.append('method-changed-prefix:' + pin['path'])
+    return {'source_rows': len(combined), 'actual_queries': query_count,
+            'actual_literature_acquisition_bytes': scope['actual_new_acquisition_bytes'],
+            'strict_complete_core_reads': scope['strict_complete_core_reads'],
             'scientific_validation': False}
 
 
@@ -473,10 +530,16 @@ def validate():
     except (OSError, ValueError, KeyError, TypeError) as exc:
         public_scope = {'error': str(exc), 'scientific_validation': False}
         problems.append('public-validation-error:' + str(exc))
+    try:
+        method_scope = validate_method_research(problems)
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        method_scope = {'error': str(exc), 'scientific_validation': False}
+        problems.append('method-validation-error:' + str(exc))
     result = {'schema': 'virtualst.knowledge_validation.v1', 'created_utc': datetime.now(timezone.utc).isoformat(),
               'counts': counts, 'allowed_core_changes': sorted(set(changes) & allowed), 'unexpected_frozen_changes': unexplained,
               'forbidden_tracked_payloads': forbidden_tracked, 'problems': problems, 'passed': not problems,
               'scientific_validation': False, 'discovery_cleanup_verified': removed, 'public_research': public_scope,
+              'method_research': method_scope,
               'discovery_review_scope': 'Source-bound criticism; no scientific efficacy or novelty validation'}
     save(KNOWLEDGE / 'validation.json', result)
     print(json.dumps(result, ensure_ascii=False))

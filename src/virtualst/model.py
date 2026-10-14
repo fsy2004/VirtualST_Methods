@@ -1,0 +1,234 @@
+"""Compact shared count-query controls and a centered count-moment estimator."""
+from collections import Counter
+from dataclasses import dataclass, asdict
+import math
+import torch
+
+from .observation import ImageCase, CountObservation, FeatureScaler, native_count_score
+from .solver import SolverOptions, solve_count_state
+
+
+@dataclass
+class Prediction:
+    case_id: str
+    support_ids: tuple[str, ...]
+    gene_ids: tuple[str, ...]
+    log_mean: torch.Tensor
+    state: torch.Tensor
+    diagnostics: dict
+    units: str = 'native captured-count mean'
+
+    @property
+    def mean(self):
+        value = self.log_mean.exp()
+        if not torch.isfinite(value).all():
+            raise FloatingPointError('prediction outside representable count range')
+        return value
+
+
+@dataclass(frozen=True)
+class QueryState:
+    case_id: str
+    support_ids: tuple[str, ...]
+    state: torch.Tensor
+    loading: torch.Tensor
+    beta: torch.Tensor
+    diagnostics: dict
+    owner: int
+    versions: tuple[int, ...]
+    solver_options: SolverOptions
+
+
+class CountQueryEstimator(torch.nn.Module):
+    """One fixed gene universe/assay; no RNA field enters predict().
+
+    family='state': compact linear image drive and tied count-moment root.
+    family='direct': same compact drive read out explicitly.
+    family='direct_mlp': nonlinear explicit control on the same image inputs.
+    Direct controls receive graph-aggregated image context too. Parameter counts
+    are reported; a matched tuning/capacity schedule is a later run contract.
+    """
+    def __init__(self, feature_width, gene_ids, descriptors, anchor_genes, *,
+                 assay, support, prior_source, prior_fit_groups=(), family='state',
+                 mu=1., adapter_bound=.1, spatial_bound=.25, skew_bound=.1,
+                 context_bound=1., hidden_width=32, options=None):
+        super().__init__()
+        if family not in ('state', 'direct', 'direct_mlp'):
+            raise ValueError('unknown estimator family')
+        if descriptors.ndim != 2 or descriptors.shape[0] != len(gene_ids) or not torch.isfinite(descriptors).all():
+            raise ValueError('finite gene-by-program descriptors required')
+        if not gene_ids or len(set(gene_ids)) != len(gene_ids) or not prior_source:
+            raise ValueError('gene identities and descriptor ancestry required')
+        if not anchor_genes or len(set(anchor_genes)) != len(anchor_genes) or not set(anchor_genes) <= set(gene_ids):
+            raise ValueError('unique canonical anchor subset required')
+        bounds = (mu, adapter_bound, spatial_bound, skew_bound, context_bound)
+        if any(not math.isfinite(x) for x in bounds) or mu <= 0 or min(bounds[1:]) < 0:
+            raise ValueError('invalid coefficient bounds')
+        if descriptors.dtype not in (torch.float32, torch.float64):
+            raise ValueError('floating descriptors required')
+        self.gene_ids, self.anchor_genes = tuple(gene_ids), tuple(anchor_genes)
+        self.assay, self.support, self.prior_source = assay, support, prior_source
+        self.prior_fit_groups = tuple(prior_fit_groups)
+        self.family, self.options = family, options or SolverOptions()
+        self.adapter_bound, self.spatial_bound = adapter_bound, spatial_bound
+        self.skew_bound, self.context_bound = skew_bound, context_bound
+        self._contract = dict(gene_ids=self.gene_ids, anchor_genes=self.anchor_genes,
+            assay=assay, support=support, prior_source=prior_source,
+            prior_fit_groups=self.prior_fit_groups, family=family, mu=float(mu),
+            adapter_bound=adapter_bound, spatial_bound=spatial_bound,
+            skew_bound=skew_bound, context_bound=context_bound,
+            feature_width=feature_width, hidden_width=hidden_width,
+            solver_options=asdict(self.options))
+        dtype, device = descriptors.dtype, descriptors.device
+        self.register_buffer('descriptors', descriptors.detach().clone())
+        self.register_buffer('anchor_index', torch.tensor([gene_ids.index(g) for g in anchor_genes], device=device))
+        self.register_buffer('alpha', torch.full((len(anchor_genes),), 1/len(anchor_genes), dtype=dtype, device=device))
+        self.register_buffer('mu', torch.tensor(mu, dtype=dtype, device=device))
+        k = descriptors.shape[1]
+        self.scaler = FeatureScaler(feature_width, dtype=dtype).to(device)
+        # Local, section and graph-averaged image context; shared by all families.
+        width = 3 * feature_width
+        self.drive = torch.nn.Linear(width, k, dtype=dtype, device=device)
+        torch.nn.init.zeros_(self.drive.weight)
+        torch.nn.init.zeros_(self.drive.bias)
+        self.gene_adapter = torch.nn.Parameter(torch.zeros(k, k, dtype=dtype, device=device))
+        self.intercept = torch.nn.Parameter(torch.zeros(len(gene_ids), dtype=dtype, device=device))
+        self.context_gene = torch.nn.Parameter(torch.zeros(k, len(gene_ids), dtype=dtype, device=device))
+        self.context_projection = torch.nn.Linear(feature_width, k, bias=False, dtype=dtype, device=device)
+        if family == 'state':
+            self.edge_logit = torch.nn.Parameter(torch.tensor(-2., dtype=dtype, device=device))
+            self.skew_raw = torch.nn.Parameter(torch.zeros(k, k, dtype=dtype, device=device))
+        elif family == 'direct_mlp':
+            self.explicit = torch.nn.Sequential(
+                torch.nn.Linear(width, hidden_width, dtype=dtype, device=device),
+                torch.nn.GELU(),
+                torch.nn.Linear(hidden_width, k, dtype=dtype, device=device))
+            torch.nn.init.zeros_(self.explicit[-1].weight)
+            torch.nn.init.zeros_(self.explicit[-1].bias)
+
+    @torch.no_grad()
+    def fit_preprocessing(self, training_images):
+        training_images = tuple(training_images)
+        if any(x.assay != self.assay or x.support != self.support for x in training_images):
+            raise ValueError('fit assay/support differs')
+        groups = {x.source_group for x in training_images}
+        if not set(self.prior_fit_groups) <= groups:
+            raise ValueError('descriptor fit ancestry outside training groups')
+        self.scaler.fit(training_images)
+
+    def _image_terms(self, image):
+        image.validate()
+        if image.assay != self.assay or image.support != self.support:
+            raise ValueError('deployment assay/support differs')
+        h = self.scaler(image.features)
+        context = h.mean(0, keepdim=True)
+        neighbor = torch.zeros_like(h)
+        degree = h.new_zeros((len(h), 1))
+        if image.edges.numel():
+            i, j = image.edges.unbind(1)
+            ones = h.new_ones((len(i), 1))
+            neighbor = neighbor.index_add(0, i, h[j]).index_add(0, j, h[i])
+            degree = degree.index_add(0, i, ones).index_add(0, j, ones)
+        neighbor = torch.where(degree > 0, neighbor / degree.clamp_min(1), h)
+        drive = self.drive(torch.cat((h, context.expand_as(h), neighbor), 1))
+        loading = self.descriptors + self.adapter_bound * torch.tanh(self.descriptors @ self.gene_adapter)
+        # Bounded low-rank image-only context term, plus gene/assay intercept.
+        beta_context = self.context_bound * torch.tanh(
+            torch.tanh(self.context_projection(context)) @ torch.tanh(self.context_gene))
+        beta = (self.intercept + beta_context).expand(len(h), -1)
+        return h, context, neighbor, drive, loading, beta
+
+    def _versions(self):
+        return tuple(x._version for x in (*self.parameters(), *self.buffers()))
+
+    def infer(self, image: ImageCase):
+        """Solve once; any subsequent gene subset reads this common state."""
+        h, context, neighbor, drive, loading, beta = self._image_terms(image)
+        if self.family == 'state':
+            i, j = image.edges.unbind(1)
+            similarity = torch.exp(-((h[i] - h[j])**2).mean(1, keepdim=True))
+            conductance = (self.spatial_bound * self.edge_logit.sigmoid() * similarity).expand(-1, drive.shape[1])
+            skew = self.skew_bound * (self.skew_raw.tanh() - self.skew_raw.T.tanh()) / 2
+            z, diagnostics = solve_count_state(drive, loading[self.anchor_index],
+                beta[:, self.anchor_index], conductance, skew, self.mu, self.alpha,
+                image.edges, options=self.options, centered=True)
+        else:
+            z = drive / self.mu
+            if self.family == 'direct_mlp':
+                z = z + self.explicit(torch.cat((h, context.expand_as(h), neighbor), 1))
+            diagnostics = dict(converged=True, numerical_root=False)
+        return QueryState(image.case_id, image.support_ids, z, loading, beta,
+                          diagnostics, id(self), self._versions(), self.options)
+
+    def query(self, inferred: QueryState, gene_queries=None):
+        if (inferred.owner != id(self) or inferred.versions != self._versions()
+                or inferred.solver_options != self.options):
+            raise ValueError('cached query state belongs to a different/updated model')
+        queries = self.gene_ids if gene_queries is None else tuple(gene_queries)
+        if not queries or len(set(queries)) != len(queries) or not set(queries) <= set(self.gene_ids):
+            raise ValueError('unique queries from the fixed gene universe required')
+        index = [self.gene_ids.index(g) for g in queries]
+        eta = inferred.state @ inferred.loading[index].T + inferred.beta[:, index]
+        diagnostics = dict(converged=inferred.diagnostics['converged'],
+                           solver=inferred.diagnostics,
+                           solver_options=asdict(inferred.solver_options))
+        if self.family == 'state':
+            diagnostics['max_log_mean_numerical_error_bound'] = (
+                float(inferred.loading[index].detach().norm(dim=1).max()) * inferred.diagnostics['state_error_bound'])
+        return Prediction(inferred.case_id, inferred.support_ids, queries, eta,
+                          inferred.state, diagnostics)
+
+    def forward(self, image: ImageCase, gene_queries=None):
+        return self.query(self.infer(image), gene_queries)
+
+    @torch.no_grad()
+    def predict(self, image: ImageCase, gene_queries=None):
+        return self(image, gene_queries)
+
+    def configuration(self):
+        return dict(**self._current_contract(), fit_groups=self.scaler.fit_groups,
+                    parameters=sum(p.numel() for p in self.parameters()),
+                    centered_count_moments=True)
+
+    def get_extra_state(self):
+        return dict(contract=self._current_contract(), fit_groups=self.scaler.fit_groups)
+
+    def _current_contract(self):
+        return {**self._contract, 'solver_options': asdict(self.options)}
+
+    def set_extra_state(self, state):
+        if state['contract'] != self._current_contract():
+            raise ValueError('saved estimator observation/model contract differs')
+        self.scaler.fit_groups = tuple(state['fit_groups'])
+
+
+def fit_estimator(model, cases, *, steps, learning_rate=1e-3):
+    """Finite full-batch native-mean fitting; no tuning/evaluation side effects.
+
+    This prototype helper is not called on real project data by behavior checks.
+    The future development runner owns budget, persistence and patient metrics.
+    """
+    cases = tuple(cases)
+    if (not isinstance(steps, int) or steps < 1 or not math.isfinite(learning_rate)
+            or learning_rate <= 0 or not cases):
+        raise ValueError('positive finite training schedule required')
+    images = [image for image, _ in cases]
+    model.fit_preprocessing(images)
+    groups = Counter(image.source_group for image in images)
+    for image, observation in cases:
+        observation.validate(image)
+        if observation.gene_ids != model.gene_ids:
+            raise ValueError('fixed training gene order differs')
+    coverage = torch.stack([obs.observed.any(0) for _, obs in cases]).any(0)
+    if not coverage.all():
+        raise ValueError('first fixed-panel prototype requires every gene observed in training')
+    optimizer = torch.optim.Adam(model.parameters(), lr=learning_rate)
+    history = []
+    for step in range(steps):
+        optimizer.zero_grad()
+        loss = sum(native_count_score(model(image).log_mean, obs)
+                   / (len(groups) * groups[image.source_group]) for image, obs in cases)
+        loss.backward()
+        optimizer.step()
+        history.append(dict(step=step, loss=float(loss.detach())))
+    return history

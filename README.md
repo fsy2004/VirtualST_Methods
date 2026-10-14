@@ -1,6 +1,6 @@
 # VirtualST Methods
 
-Active research: improve virtual spatial expression prediction using public paired data and rented computation. Innovation includes making an existing method substantially better. Current proposal improves gene-query/count decoding with an observation-tied tissue-state moment operator; see knowledge/tissue_state_model_20261014.md Section4.1. Its useful accuracy/data-efficiency/compute gain remains to be learned from implementation and a small matched comparison.
+Active research: improve virtual spatial expression prediction using public paired data and rented computation. Innovation includes making an existing method substantially better. Current proposal improves gene-query/count decoding with an observation-tied tissue-state moment operator; see knowledge/tissue_state_model_20261014.md Section4.2. Revision0.3 is implemented and passes26constructed checks; its useful accuracy/data-efficiency/compute gain awaits a small real matched comparison.
 
 ## AI retrieval and continuation
 
@@ -16,3 +16,5 @@ Active research: improve virtual spatial expression prediction using public pair
 After compaction read the entire USER_RESEARCH_PROMPT.md and current PLAN.md separately, then current principles, STATE, latest decisions, live Git and the exact pending source. Conversation is Chinese; active files are English and serve AI management. Presentation artifacts are unnecessary unless requested.
 
 Prior source snapshots, adverse results, exact run endpoints and original code remain in place. Historical source/negative meaning is preserved; old runners, markers, gates and unused budgets are not the next default. Metadata QA does not establish scientific benefit. Routine inspected small-text sync to owned private fsy2004/VirtualST_Methods is authorized; raw data, paper payloads, weights and credentials stay outside Git.
+
+Current implementation: src/virtualst/{solver,model,observation,data}.py. Check with `python -m unittest discover -s tests -p "test_virtualst_*.py" -v`. Exact behavior logs/source pins: experiments/COUNT_OPERATOR_20261014 and manifests/count_operator_implementation_20261014.json. Native cached-data meaning/limitations: knowledge/native_count_contract_20261014.md.

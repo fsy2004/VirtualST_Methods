@@ -1,9 +1,11 @@
 # T0-method-contract
 
-Status: Proposed; concrete model spec exists, final mainline/data choice reserved
+Status: Prototype contract complete; real-run panel/roles/descriptors remain to freeze
 Category: method
 Blocked by: None
 
-Output: Freeze one native assay/support/panel and lawful image/prior contract beside the operator equations.
+Output: Revision0.3 centered count operator, captured-count mean units, fixed-anchor/query invariance, lawful H-only inputs and native adapter contract. See knowledge/tissue_state_model_20261014.md Section4.2 and knowledge/native_count_contract_20261014.md.
 
-Done when: The target units, scored-count-independent weights, input roles and first comparison are explicit; no old marker gate is inherited.
+Actual target for the cached HER2ST adapter is author-retained catalogue/support, not an unfiltered tissue mean. No target totals or new RNA QC. Eight available source groups are not an inherited experiment menu.
+
+Next completion: choose actual fit roles, header-based panel and lawful descriptor/anchor fitting ancestry before numeric intake. Final scientific mainline remains unselected; prototype construction does not impose a choice.

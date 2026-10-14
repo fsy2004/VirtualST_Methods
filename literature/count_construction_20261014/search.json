@@ -1,0 +1,80 @@
+{
+  "schema": "virtualst.method-reading-increment.v1",
+  "date": "2026-10-14",
+  "owner": "coverage_methods",
+  "base_commit_observed": "6ecb754",
+  "scope": "Constructive method reading alongside count-query/state implementation",
+  "write_scope": [
+    "literature/count_construction_20261014/coverage.md",
+    "literature/count_construction_20261014/sources.jsonl",
+    "literature/count_construction_20261014/search.json"
+  ],
+  "recovery": {
+    "mandatory_sources_read": ["AGENTS.md", "USER_RESEARCH_PROMPT.md", "PLAN.md", "protocols/RESEARCH_PRINCIPLES_20261014.md", "STATE.md", "DECISIONS.md latest entries", "knowledge/PROJECT_MEMORY.md", "knowledge/project.json", "literature/coverage_expansion_20261014/COVERAGE_FRONTIER.md", "literature/coverage_expansion_20261014/coverage_intake.jsonl"],
+    "prior_reading_index": "knowledge/reading_index.jsonl",
+    "index_queries": ["EGN|EGGN|SEPAL|TransformerST|UMPIRE", "exemplar|SEPAL|TransformerST|UMPIRE|EGGN"],
+    "findings": "Only metadata observations for exact EGN, EGGN, SEPAL titles; UMPIRE and TransformerST not exact-title hits. Original intake rows retained as locators.",
+    "cache_query": "rg --files work | rg -i egn|sepal|transformer|umpire|exemplar",
+    "cache_result": "No filename match; no broad cache content scan or duplicate paper download.",
+    "system_memory_query": "VirtualST",
+    "system_memory_result": "No relevant MEMORY.md hit; no memory-derived project fact used."
+  },
+  "search_budget": {
+    "maximum_new_search_expressions": 12,
+    "actual_search_expressions": 4,
+    "definition": "A web search query expression; source opening, section navigation and GitHub metadata/source requests are accesses, not additional search expressions.",
+    "selected_primary_method_reads": 3,
+    "qualified_linked_code_extension": "EGGN",
+    "strict_full_core_reads": 0,
+    "new_completeness_claim": false
+  },
+  "queries": [
+    {"id": "Q1", "service": "web search", "query": "\"SEPAL: Spatial Gene Expression Prediction from Local Graphs\"", "date": "2026-10-14", "purpose": "Locate original article and lawful body", "admitted": ["SEPAL original arXiv/CVF"]},
+    {"id": "Q2", "service": "web search", "query": "\"Exemplar Guided Deep Neural Network\" WACV 2023 code", "date": "2026-10-14", "purpose": "Recover original method and author repository", "admitted": ["EGN original arXiv/CVF", "Yan98/EGN official v1/v2 code"]},
+    {"id": "Q3", "service": "web search", "query": "\"Towards unified molecule-enhanced pathology image representation learning\"", "date": "2026-10-14", "purpose": "Resolve UMPIRE preprint/final lineage", "admitted": ["arXiv2412.00651v1", "publisher final metadata/abstract", "Hanminghao/UMPIRE"]},
+    {"id": "Q4", "service": "web search", "query": "\"SEPAL\" \"Mejia\" github", "date": "2026-10-14", "purpose": "Locate official code", "admitted": ["BCV-Uniandes/SEPAL"]}
+  ],
+  "access_log": [
+    {"url": "https://arxiv.org/html/2412.00651v3", "result": "404", "note": "Initial version guess corrected by actual arXiv history; v1 only."},
+    {"url": "https://arxiv.org/html/2412.00651v1", "result": "selected Methods and appendix read", "head_content_length": 417364},
+    {"url": "https://arxiv.org/abs/2412.00651", "result": "v1 history verified;20,708KB advertised PDF not requested"},
+    {"url": "https://www.sciencedirect.com/science/article/pii/S0031320325011215", "result": "indexed publisher metadata/abstract available; direct body open403"},
+    {"url": "https://openaccess.thecvf.com/content/WACV2023/html/Yang_Exemplar_Guided_Deep_Neural_Network_for_Spatial_Transcriptomics_Analysis_of_WACV_2023_paper.html", "result": "official proceedings metadata read"},
+    {"url": "https://openaccess.thecvf.com/content/WACV2023/papers/Yang_Exemplar_Guided_Deep_Neural_Network_for_Spatial_Transcriptomics_Analysis_of_WACV_2023_paper.pdf", "result": "HEAD2003676872B; web parser internal error; no body extracted", "head_content_length": 3676872},
+    {"url": "https://raw.githubusercontent.com/Yan98/EGN/main/doc/egn.pdf", "result": "HEAD only; corrected PDF not body-read", "head_content_length": 3731420},
+    {"url": "https://arxiv.org/abs/2210.16721", "result": "arXivv1 only history verified"},
+    {"url": "https://ar5iv.labs.arxiv.org/html/2210.16721", "result": "selected original Methods/equations read;HEAD200 without length"},
+    {"url": "https://raw.githubusercontent.com/Yan98/EGN/bae8f0574d98124d723af259116c4375ae037b24/doc/eggn.pdf", "result": "HEAD2005931446B at main; pinned same snapshot web parser internal error", "head_content_length": 5931446},
+    {"url": "https://openaccess.thecvf.com/content/ICCV2023W/CVAMD/html/Mejia_SEPAL_Spatial_Gene_Expression_Prediction_from_Local_Graphs_ICCVW_2023_paper.html", "result": "403"},
+    {"url": "https://openaccess.thecvf.com/content/ICCV2023W/CVAMD/papers/Mejia_SEPAL_Spatial_Gene_Expression_Prediction_from_Local_Graphs_ICCVW_2023_paper.pdf", "result": "HEAD2003494664B; web parser internal error", "head_content_length": 3494664},
+    {"url": "https://arxiv.org/html/2309.01036v1", "result": "selected original Methods/benchmark/qualitative-limit read", "head_content_length": 166753},
+    {"url": "https://ar5iv.labs.arxiv.org/html/2309.01036", "result": "fallback opened before arXiv body inspected; no independent method count;HEAD200 without length"},
+    {"url": "https://arxiv.org/abs/2309.01036", "result": "v1/v2/v3 dates verified"},
+    {"url": "https://arxiv.org/html/2309.01036v3", "result": "latest selected Sections3/4 read; visible Table2 differences retained"},
+    {"service": "GitHub REST", "repositories": ["Yan98/EGN", "BCV-Uniandes/SEPAL", "Hanminghao/UMPIRE"], "result": "main commit and recursive tree metadata; exact selected raw text read from pinned SHA; details in sources.jsonl", "repository_scripts_executed": false}
+  ],
+  "acquisition_accounting": {
+    "new_saved_paper_or_source_payload_bytes": 0,
+    "new_saved_paper_files": 0,
+    "maximum_saved_payload_bytes": 25165824,
+    "maximum_individual_file_bytes": 8388608,
+    "source_acquisition_mode": "Web text extraction and in-memory HTTP source reading; no PDF/fulltext/code cache written",
+    "requested_binary_endpoints": "All three parser-attempted PDFs were HEAD-sized below8MiB. Their summed Content-Length is13102982B; corrected EGN PDF was HEAD-only.",
+    "largest_fetched_source_code_bytes": 151384,
+    "largest_head_sized_html_bytes": 417364,
+    "accounting_limit": "Web backend does not expose raw transport bytes or whether repeated section opens refetch a paper; HEAD lengths are resource-size observations, not an exact network-transfer receipt. Failed/partial backend transfers remain unknown and are not counted as completed acquisitions. Saved-payload budget is exactly0B; no exact total-wire-byte claim is made.",
+    "copyright_policy": "Only original paraphrase, source identifiers, short equations/derivations and metadata in Git; no full text, PDFs, third-party code or notebook copied.",
+    "no_install_or_runtime_or_science": true,
+    "arrays_decoded": 0,
+    "server_jobs": 0,
+    "weights_or_data_acquired": 0
+  },
+  "remaining_gaps": [
+    "EGGN paper body/equations and refactored code semantics",
+    "SEPAL supplementary material and complete preprint/final diff",
+    "UMPIRE final journal body, reference-output units and actual released inference aggregation",
+    "UMPIRE pretraining patient/source overlap and data-version reconciliation",
+    "TransformerST remains outside this selected reading slice",
+    "No method has been trained, independently reproduced or scientifically validated in this package"
+  ]
+}

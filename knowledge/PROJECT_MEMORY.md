@@ -24,10 +24,12 @@ The104study registry and124row2026master overlap and include adjacent/theory rec
 
 ## Current method and learning pointers
 
-knowledge/tissue_state_model_20261014.md: concrete candidate improvement of gene-query/count decoding; same decoder intensities construct a count-moment tissue operator and Fisher-form preconditioner. Generic equilibrium/state/panel components remain useful existing foundations. Actual useful gain awaits implementation and a matched comparison; this memory must not promote the proposal to a result.
+knowledge/tissue_state_model_20261014.md: concrete candidate improvement of gene-query/count decoding; same decoder intensities construct a count-moment tissue operator and Fisher-form preconditioner. Generic equilibrium/state/panel components remain useful existing foundations. Revision0.3 centered prototype now exists; actual useful gain awaits a real matched comparison; this memory must not promote the proposal to a result.
 
 literature/coverage_expansion_20261014/:8closestselectedMethods/code reads and constructive fixes, theory transfer and unresolved reading frontier. D157 response geometry/adaptive expression-risk fields remain alternatives in knowledge/method_first_math_20261012.md. Prior negative/source meanings are indexed through knowledge/project.json.
 
 ## Memory maintenance
 
 Update this file only when a durable project fact, direct-user principle, reusable lesson or chosen architecture changes. Put transient progress in STATE, implementation work in tasks and exact events in DECISIONS. Keep claims linked to original evidence; supersede an old belief explicitly rather than silently mixing dates. Do not copy raw tool output, credentials, paper text or full run logs into semantic memory. tools/project_context.py builds a compact pointer packet from current files; authoritative recovery remains in AGENTS.md. Project-local memory does not edit the system memory folder.
+
+Stable implementation lessons from D164: baseline centering deliberately changes a restricted drive family; both baseline/current decoder terms need gradients. Exact fixed-z skew supports residual/mu and -F descent. An empty graph has a legitimate zero edge-coefficient derivative. Shared inferred states avoid repeated gene-panel solves; solver settings belong to persisted/cache identity. Original review/check sources: knowledge/count_solver_construction_20261014.md and count_operator_review_20261014.md.

@@ -1,19 +1,31 @@
 {
   "schema": "virtualst.reading_lookup.v1",
   "date": "2026-10-14",
-  "source_files_with_title_rows": 58,
-  "title_observations": 1720,
-  "normalized_title_groups": 732,
+  "source_files_with_title_rows": 60,
+  "title_observations": 1730,
+  "normalized_title_groups": 735,
   "malformed_rows": [],
   "canonical_studies_rows": 104,
   "master_2026_rows": 124,
   "policy": "Retrieval aid across VST, adjacent and theory sources. No automatic depth upgrade, full-read claim, complete coverage or independent-study count.",
   "index": {
     "path": "knowledge/reading_index.jsonl",
-    "bytes": 533299,
-    "sha256": "2fdfde4e3aa2dcaae7c035fd77d0504323fc19126ddb0b29c5c1956cb0edf040"
+    "bytes": 536660,
+    "sha256": "36dfeead98a95500cc12de037dd3139fe183a62d8e03317ff6744921c578d7bc"
   },
   "source_pins": [
+    {
+      "path": "literature/count_construction_20261014/solver_sources.jsonl",
+      "bytes": 2592,
+      "sha256": "b48d789bef871fc6ddb64f4cbcfb369465d45f8a219e442fa378fd8f7c6d2a4a",
+      "title_rows": 6
+    },
+    {
+      "path": "literature/count_construction_20261014/sources.jsonl",
+      "bytes": 10662,
+      "sha256": "affce93dc5fee5a3ed62818cab5b4f54f0634e0f98182d8d2c15e40b90167fdd",
+      "title_rows": 4
+    },
     {
       "path": "literature/coverage_expansion_20261014/coverage_intake.jsonl",
       "bytes": 6984,

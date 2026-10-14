@@ -1,8 +1,8 @@
 {
   "schema": "virtualst.knowledge_validation.v1",
-  "created_utc": "2026-10-14T11:38:21.600327+00:00",
+  "created_utc": "2026-10-14T12:13:35.742975+00:00",
   "counts": {
-    "knowledge/materials.jsonl": 2862,
+    "knowledge/materials.jsonl": 2884,
     "knowledge/directions.jsonl": 63,
     "knowledge/evidence.jsonl": 7,
     "knowledge/data.jsonl": 5,
@@ -56,5 +56,12 @@
     "strict_complete_core_reads": 0,
     "scientific_validation": false
   },
+  "regenerated_bytecode_after_historical_cleanup": [
+    {
+      "path": "tests/__pycache__",
+      "files": 2,
+      "meaning": "New source-linked bytecode; historical deletion receipt unchanged"
+    }
+  ],
   "discovery_review_scope": "Source-bound criticism; no scientific efficacy or novelty validation"
 }

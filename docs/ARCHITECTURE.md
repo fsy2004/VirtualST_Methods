@@ -1,6 +1,6 @@
 # A short path for the next method
 
-2026-10-14. Proposed architecture; source has not been refactored. Full audit: knowledge/architecture_audit_20261014.md/.json. Fresh identity check: 195/195 historical source/test paths unchanged. Numerical innovation is concentrated in the estimator.
+2026-10-14. Short implementation path now exists in src/virtualst; historical sources remain unchanged. Full audit: knowledge/architecture_audit_20261014.md/.json. Fresh identity check: 195/195 historical source/test paths unchanged. Numerical innovation is concentrated in the estimator.
 
 ## Current coupling
 
@@ -15,7 +15,7 @@ FeatureStore imports private training validators; old data readers contain task 
 | Estimator | fit(training, spec), predict(model, image, queries) | Preprocessing, new operator, solver, objective, decoder and fitted state |
 | Development run | run(spec, cohort, estimator) | Finite schedule, persist-before-evaluate, resource/failure record, paired patient report |
 
-Proposed files are src/virtualst/{data,observation,model,development}.py; add minimal shared data types only when the first slice needs them. No module exists merely because this table names it. Start with one actual adapter and two real estimators (direct and proposed). Ordinary MIGNN is the first meaningful additional control. Avoid a registry over all old models.
+Implemented files are src/virtualst/{data,observation,model,solver}.py plus a narrow package initializer. data owns bounded nativecount intake/prediction persistence; observation owns cases/units/masks/scaler; model owns controls/learned coefficients/common-state queries; solver is the estimator numerical interior. development.py and a real cached-image loader remain pending; no empty module was created. Start with one actual adapter and two real estimators (direct and proposed). Ordinary MIGNN is the first meaningful additional control. Avoid a registry over all old models.
 
 Selective reuse: feature_io bounded byte/header checks; method_contract source/input/fit ancestry; r0_readout patient weights and fit-only scaling; pure state round-trip patterns. Extract behavior without importing old marker/normalization/arm menus. Preserve frozen source, negative results, raw inputs, lawful model/feature caches and original source records.
 

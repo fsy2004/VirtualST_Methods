@@ -1,0 +1,28 @@
+# Focused count-operator static review
+
+2026-10-14. Read-only review of `src/virtualst/solver.py`, `model.py`, `observation.py` and `tests/test_virtualst_operator.py` against `count_solver_construction_20261014.md`. Root was editing concurrently; the status below reflects explicit source rereads after the initial findings. No Python execution, additional tests, scientific arrays, fits or new literature acquisition were performed by this reviewer. Root owns executable verification and final integration.
+
+## Final static finding status
+
+**R1 / medium / repaired in live source: approximate skew validation could invalidate the certificate.** The original `allclose(S,-S.T,atol=1e-12,rtol=1e-6)` admits, for example S=[[0,1e12],[-1e12+1e5,0]], whose symmetric part has minimum eigenvalue -5e4. With mu=.8 and zero anchor/spatial curvature, the claimed strong-monotonicity constant is false. Consequently the residual/mu bound and the residual-direction descent argument fail. Root replaced this with `torch.equal(skew,-skew.T)`, observed directly in the last source read. The estimator already constructs exact antisymmetry, so this aligns the low-level boundary with the actual guarantee.
+
+**R4b / medium / repaired in live source: replacement options must update the persisted snapshot.** A constructor-only option snapshot would be stale after `model.options=new_options`. Root's final `_current_contract()` derives `solver_options=asdict(self.options)` dynamically, and configuration/save/load comparison use that current contract. This targeted repair was read directly after root identified its location. No substantive finding remains open in this focused review; no additional review/test round was started here.
+
+## Findings repaired in live source during this review
+
+| Finding | Concrete failure | Observed source repair | Verification status |
+|---|---|---|---|
+| R2 / high: unused empty-edge coefficient in implicit backward | Empty edges are allowed; conductance still requires gradients, but `spatial_apply` omits it. `autograd.grad(...allow_unused=False)` raises instead of returning the valid zero derivative. | `allow_unused=True`, inactive-output handling, and `None` mapped to `zeros_like(original[i])`. | Source repair and a dedicated constructed no-edge backward test present; reviewer did not execute it. |
+| R3 / high: nonfinite norm accepted as converged | Finite tensor entries can have an overflowing norm; an infinite reference creates an infinite tolerance and `inf<=inf` can accept a false root. | `_norm` now rejects nonfinite results with `SolveFailure`. Constructor coefficient-bound finiteness also checked. | Source repair and dedicated constructed norm-failure test present; reviewer did not execute it. |
+| R4 / medium: solver configuration absent from saved contract/cache identity | Same saved parameters could restore under different tolerance/work options; a cached state could outlive a solver-option change. | Current `asdict(options)` persisted through `_current_contract()`; `QueryState` stores options and `query` compares them. | Source repair observed, including the replacement-option case R4b. |
+| R5 / medium: backward diagnostics lost from ordinary predictions | `query` copied the solver report before backward; later adjoint diagnostics were added only to the original report. | Prediction diagnostics now keep a shared nested `solver` report plus query-specific bounds. Adjoint residual/error diagnostics remain reachable after backward. | Source repair observed; reviewer did not execute a backward. |
+
+## Mathematical paths that match the construction
+
+The centered difference implements the stable exponential-difference identity with a safe denominator and the correct zero-change first derivative. Q/beta participate in both the state equation and the output; baseline beta is not detached. The custom backward re-evaluates F with a detached accepted state, obtains the transposed adjoint under `no_grad`, and applies the negative coefficient VJP. It intentionally supports first derivatives only.
+
+Forward and adjoint use the same local SPD factors with the correct independent operators J and J^T under right preconditioning. GMRES checks actual residuals, not only a preconditioned/Hessenberg residual. Newton uses the actual residual-merit derivative; the fallback is -F, whose descent guarantee holds for exact fixed-z skew. Failed work and nonfinite arithmetic are explicit.
+
+Observed zeros contribute to `native_count_score`, whereas masked placeholders are selected out before arithmetic. Native support/assay/gene-order checks occur before the fit helper's score calls; training-only scaling uses source-group balance. These checks enforce the implemented interfaces; actual source identity and missingness validity remain data-contract evidence, not something a dataclass can infer.
+
+The query cache carries one state, loading and beta and rejects ordinary in-place parameter/buffer updates through version checks. Subset/reordered outputs should compare from this one cached state. Independently repeating a numerical solve requires its residual-derived tolerance, not bitwise equality. Persisted observation/model identity and current solver options are checked through the extra state. Root reports a combined 26-check run passing after its repairs, including no-edge backward, nonfinite norms, preconditioned/unpreconditioned root agreement, the explicit residual fallback and option restoration. That execution is root-supplied evidence, not an independently rerun result here. No efficacy, biological resolution or complete dataset-run claim follows from this static review.

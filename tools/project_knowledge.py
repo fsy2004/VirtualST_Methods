@@ -79,6 +79,8 @@ def role(path):
     if top == 'archive':
         return 'immutable_historical_source'
     if top in {'src', 'tests'}:
+        if path.startswith('src/virtualst/') or path.startswith('tests/test_virtualst_'):
+            return 'current_count_method_prototype_or_constructed_behavior_check_not_efficacy'
         return 'historical_implementation_or_behavior_check_not_scientific_validation'
     if top == 'experiments':
         if any(x in path.lower() for x in ['mock', 'fixture', 'synthetic', 'knownlaw']):
@@ -496,9 +498,27 @@ def validate():
     if digest(pinned_source(cleanup['audit_path'])) != cleanup['audit_sha256']:
         problems.append('cleanup-audit-pin-mismatch')
     removed = {'files': 0, 'bytes': 0}
+    regenerated_bytecode = []
     for action in cleanup['actions']:
         candidate = (ROOT / action['path']).resolve()
-        if ROOT.resolve() not in candidate.parents or action['status'] != 'REMOVED_VERIFIED_ABSENT' or candidate.exists():
+        exists = candidate.exists()
+        # A dated cache removal does not prohibit later authorized code checks
+        # from regenerating bytecode. Preserve the historical receipt; report
+        # only current .pyc files linked to still-existing source, never erase
+        # current work merely to make an old cleanup look permanently absent.
+        if (exists and action['kind'] == 'regenerable_bytecode_directory'
+                and candidate.is_dir() and not candidate.is_symlink()
+                and ROOT.resolve() in candidate.parents):
+            entries = list(candidate.rglob('*'))
+            source_linked = all(not p.is_symlink() and p.is_file()
+                and p.suffix == '.pyc'
+                and (candidate.parent / (p.name.split('.')[0] + '.py')).is_file()
+                for p in entries)
+            if source_linked:
+                regenerated_bytecode.append({'path': action['path'], 'files': len(entries),
+                    'meaning': 'New source-linked bytecode; historical deletion receipt unchanged'})
+                exists = False
+        if ROOT.resolve() not in candidate.parents or action['status'] != 'REMOVED_VERIFIED_ABSENT' or exists:
             problems.append('cleanup-target-state:' + action['path'])
         if action['kind'] == 'exact_duplicate_scratch_file' and not (ROOT / action['recovery']).is_file():
             problems.append('cleanup-missing-recovery:' + action['path'])
@@ -540,6 +560,7 @@ def validate():
               'forbidden_tracked_payloads': forbidden_tracked, 'problems': problems, 'passed': not problems,
               'scientific_validation': False, 'discovery_cleanup_verified': removed, 'public_research': public_scope,
               'method_research': method_scope,
+              'regenerated_bytecode_after_historical_cleanup': regenerated_bytecode,
               'discovery_review_scope': 'Source-bound criticism; no scientific efficacy or novelty validation'}
     save(KNOWLEDGE / 'validation.json', result)
     print(json.dumps(result, ensure_ascii=False))

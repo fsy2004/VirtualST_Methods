@@ -42,7 +42,7 @@ def main():
     packet={'phase':project['phase'],'status':project['status'],'model':project['model'],
         'goal':'Useful VirtualST improvement; improving existing methods is innovation.',
         'current_method':project['current_recommendation'],
-        'next':'Construct observation-tied count operator/direct control; read exact source gaps alongside it.',
+        'next':project.get('immediate_next', 'Read current PLAN/STATE for the next method slice.'),
         'recovery':'Full mandate/current PLAN after compaction; current principles then live STATE/Git/original source.',
         'pins':[pin(p) for p in paths],
         'head':subprocess.check_output(['git','-C',str(ROOT),'rev-parse','HEAD'],text=True).strip(),

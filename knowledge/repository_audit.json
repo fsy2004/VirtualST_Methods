@@ -1,8 +1,8 @@
 {
   "schema": "virtualst.repository_audit.v1",
-  "created_utc": "2026-10-14T11:37:02.362581+00:00",
+  "created_utc": "2026-10-14T12:13:24.192546+00:00",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "head": "4de0d576d87f0cc050e5f86b71ff99582735d59f",
+  "head": "6ecb7545899dfcc041e7c67b139274c0574cc841",
   "scope": "complete regular-file path/size inventory except .git, symlinks and this generated scratch; tracked sources hashed; arrays not decoded",
   "groups": [
     {
@@ -19,6 +19,18 @@
     },
     {
       "git_state": "ignored",
+      "root": "src",
+      "files": 5,
+      "bytes": 68286
+    },
+    {
+      "git_state": "ignored",
+      "root": "tests",
+      "files": 2,
+      "bytes": 43191
+    },
+    {
+      "git_state": "ignored",
       "root": "tools",
       "files": 1,
       "bytes": 16461
@@ -26,14 +38,14 @@
     {
       "git_state": "ignored",
       "root": "work",
-      "files": 2691,
-      "bytes": 3610192404
+      "files": 2709,
+      "bytes": 3610675111
     },
     {
       "git_state": "tracked",
       "root": ".gitattributes",
       "files": 1,
-      "bytes": 23065
+      "bytes": 23245
     },
     {
       "git_state": "tracked",
@@ -51,7 +63,7 @@
       "git_state": "tracked",
       "root": "DECISIONS.md",
       "files": 1,
-      "bytes": 342581
+      "bytes": 345783
     },
     {
       "git_state": "tracked",
@@ -63,25 +75,25 @@
       "git_state": "tracked",
       "root": "HANDOFF_N3.md",
       "files": 1,
-      "bytes": 2256
+      "bytes": 2259
     },
     {
       "git_state": "tracked",
       "root": "PLAN.md",
       "files": 1,
-      "bytes": 8805
+      "bytes": 9640
     },
     {
       "git_state": "tracked",
       "root": "README.md",
       "files": 1,
-      "bytes": 2462
+      "bytes": 2856
     },
     {
       "git_state": "tracked",
       "root": "STATE.md",
       "files": 1,
-      "bytes": 2035
+      "bytes": 2815
     },
     {
       "git_state": "tracked",
@@ -105,7 +117,7 @@
       "git_state": "tracked",
       "root": "docs",
       "files": 14,
-      "bytes": 13821
+      "bytes": 15507
     },
     {
       "git_state": "tracked",
@@ -117,13 +129,13 @@
       "git_state": "tracked",
       "root": "knowledge",
       "files": 40,
-      "bytes": 2803730
+      "bytes": 2814075
     },
     {
       "git_state": "tracked",
       "root": "literature",
       "files": 241,
-      "bytes": 6010851
+      "bytes": 6011699
     },
     {
       "git_state": "tracked",
@@ -159,17 +171,59 @@
       "git_state": "tracked",
       "root": "tools",
       "files": 4,
-      "bytes": 53947
+      "bytes": 55299
     },
     {
       "git_state": "tracked",
       "root": "workstreams",
       "files": 459,
       "bytes": 10626049
+    },
+    {
+      "git_state": "untracked",
+      "root": "experiments",
+      "files": 3,
+      "bytes": 9899
+    },
+    {
+      "git_state": "untracked",
+      "root": "knowledge",
+      "files": 4,
+      "bytes": 62586
+    },
+    {
+      "git_state": "untracked",
+      "root": "literature",
+      "files": 4,
+      "bytes": 32892
+    },
+    {
+      "git_state": "untracked",
+      "root": "manifests",
+      "files": 1,
+      "bytes": 3703
+    },
+    {
+      "git_state": "untracked",
+      "root": "protocols",
+      "files": 1,
+      "bytes": 3023
+    },
+    {
+      "git_state": "untracked",
+      "root": "src",
+      "files": 5,
+      "bytes": 41462
+    },
+    {
+      "git_state": "untracked",
+      "root": "tests",
+      "files": 2,
+      "bytes": 21043
     }
   ],
-  "total_files": 9928,
-  "total_bytes": 7445793276,
+  "total_files": 9973,
+  "total_bytes": 7446581693,
   "missing_tracked": [],
   "errors": [],
   "cjk_markdown": [

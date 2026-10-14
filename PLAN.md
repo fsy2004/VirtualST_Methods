@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version 5.61, 2026-10-14. ACTIVE_METHOD_IMPROVEMENT_WITH_DURABLE_CONTEXT. Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods. Full mandate: USER_RESEARCH_PROMPT.md; latest user principles: protocols/RESEARCH_PRINCIPLES_20261014.md. Conversation Chinese; project records English for AI management. Requested gpt-6.1-sol/ultra, no fallback; runtime identity unavailable.
+Version 5.62, 2026-10-14. ACTIVE_COUNT_OPERATOR_PROTOTYPE. Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods. Full mandate: USER_RESEARCH_PROMPT.md; latest user principles: protocols/RESEARCH_PRINCIPLES_20261014.md. Conversation Chinese; project records English for AI management. Requested gpt-6.1-sol/ultra, no fallback; runtime identity unavailable.
 
 ## L0 — Goal and decision principles
 
@@ -22,30 +22,30 @@ The user retains final material mainline/resource choices. Complete ordinary aut
 
 ## L2 — Current constructive hypothesis
 
-Improve the existing gene-query/count-decoding route by tying its internal state equation to the same decoded gene means. Canonical specification: knowledge/tissue_state_model_20261014.md revision0.2, Section4.1.
+Improve the existing gene-query/count-decoding route by tying its internal state equation to the same decoded gene means. Canonical specification: knowledge/tissue_state_model_20261014.md revision0.3, Section4.2.
 
-For fixed image H and canonical anchor genes A, use an image-only compact program drive b(H), means lambda_g=exp(u_g(H)^T z+beta_g(H)), and solve
+For fixed image H and canonical anchor genes A, use an image-only compact program drive d(H), means lambda_g=exp(u_g(H)^T z+beta_g(H)), and solve
 
-F_H(z)=Q_H^T(alpha * lambda_A)+(mu I+L_H+S_H)z-b(H)=0.
+F_H(z)=Q_H^T(alpha * (lambda_A-exp(beta_A)))+(mu I+L_H+S_H)z-d(H)=0.
 
 mu>0, L is a positive-semidefinite sparse spatial operator and S is skew fixed with respect to z. The local count-curvature Q^T diag(alpha * lambda_A) Q also preconditions the matrix-free forward and transposed adjoint solves. Train end to end through proper observed native-count mean loss; gene queries read a common state. The intended increment is observation-tied molecular correction and computational learning, improving a known route.
 
-First forcing map is compact/shared; direct and ordinary MON/MIGNN controls receive the same encoder/prior/target. The generic softplus state model is an untied control. Target/QC repair and changed inference are separately attributable. The optional query-sensitive numerical stopping algorithm is secondary; numerical tolerance is not biological accuracy.
+Baseline centering gives z=0 at zero drive; it intentionally refines the restricted forcing family. First drive is compact/shared; direct and ordinary MON/MIGNN controls receive the same encoder/prior/target. The generic softplus state model is an untied control. Target/QC repair and changed inference are separately attributable. The optional query-sensitive numerical stopping algorithm is secondary; numerical tolerance is not biological accuracy.
 
 Public existing paired data suffice to construct the first estimator. Begin with one audited native assay/support/panel. Target-RNA-assisted imputation is a separate information mode; a denser grid alone does not establish finer molecular resolution. Dataset/capture/source identity must match the intended output. No new wet-lab measurement is assumed.
 
-Evidence status: equations/algorithm and selected original Methods/code, not a fitted advantage. The closest8lineage pass covers DeepSpot-M, GHIST+, GenST, Pixel2Gene, HyperST, H2O, Morpho-FM and PH2ST at recorded selected depth. Existing masks, priors, continuous states and queries remain useful foundations. Concrete target-selection/exposure distinctions motivate improvements rather than dismissing those methods. Earlier D157 response geometry and adaptive expression-risk fields remain alternatives.
+Evidence status: revision0.3 executable prototype and26constructed behavior checks pass; no real-data fitted advantage. Exact code, numerical failures/repairs and source pins are in manifests/count_operator_implementation_20261014.json. Selected primary Methods/code now additionally cover EGN, SEPAL and UMPIRE; EGGN body remains open. The closest8lineage pass covers DeepSpot-M, GHIST+, GenST, Pixel2Gene, HyperST, H2O, Morpho-FM and PH2ST at recorded selected depth. Existing masks, priors, continuous states and queries remain useful foundations. Concrete target-selection/exposure distinctions motivate improvements rather than dismissing those methods. Earlier D157 response geometry and adaptive expression-risk fields remain alternatives.
 
 Historical N3/N1/A1–A3, D145/RelativeV2 failures, source-only drafts and old budget endpoints retain their meanings. They are indexed in knowledge/project.json and exact historical sources; old markers, ROW gates and consumed cards are not the next default.
 
 ## L3 — Immediate frontier
 
-- Current method: finish the first native observation contract and implement the tied operator with an equal-input explicit count-query control. docs/tasks/T0–T3 specify the short dependencies; T4 query refinement is optional, T5 is the small real discriminator.
+- Current method: centered tied operator, compact direct and nonlinear explicit one-hop-context controls plus bounded native-count adapter are implemented in src/virtualst. Next integrate the pinned cached image cases, freeze real fit roles/panel/descriptors/anchors and build the finite matched runner. The HER2ST contract is author-retained captured counts, not unfiltered all-tissue truth. docs/tasks/T0–T3 retain the short dependencies; T4 query refinement is optional, T5 is the small real discriminator. An ordinary MON/MIGNN transfer remains a needed comparison, not already implemented.
 - Current reading: literature/coverage_expansion_20261014/COVERAGE_FRONTIER.md records43reviewlead reconciliation,11body/merge gaps and later2026 version/source gaps. Canonical104study and124row2026master are overlapping registries, not a summed independent-method count. Continue missing reading alongside construction.
 - Current memory/prompting: knowledge/PROJECT_MEMORY.md and docs/agents/context.md define the hierarchy; docs/agents/innovation.md defines constructive prompting and the user's useful-improvement criterion. Decision details live once in DECISIONS.md with a generated locator index. Installed skills supplement these sources rather than creating competing plans or automatic remote workflows.
 - Current Git/file organization: preserve raw inputs, original scientific code/results, licensed source caches and adverse evidence. Retire historical runners through navigation; selective reuse from the195pathaudit serves the new estimator. Routine inspected small-text sync to owned private fsy2004/VirtualST_Methods is authorized. Actual final commit/tree comes from live Git/API and the current sync receipt.
 
-This completed source/design/management batch ran no scientific arrays, fit or server job. A future run uses a concrete chosen-method/data/resource contract; the user starts a necessary rental server. Do not inherit an exhausted old run allowance. Material remote/public/contact actions remain within their actual authorization. Deleted automation stays deleted.
+This construction slice ran only small constructed CPU math/gradient/optimization/adapter checks. Real numeric arrays, real-data fits and server jobs remain unopened. The existing cached cohort avoids a new download for first integration; real numerical execution uses its own concrete method/data/resource contract. The user starts a concretely necessary rental server. Do not inherit an exhausted old run allowance. Material remote/public/contact actions remain within their actual authorization. Deleted automation stays deleted.
 
 ## Recovery and completion
 

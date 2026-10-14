@@ -13,8 +13,8 @@
     "STATE.md",
     "DECISIONS.md"
   ],
-  "phase": "D160-D163 active method improvement with durable context",
-  "protocol": "protocols/COVERAGE_CONSTRUCTION_20261014.md",
+  "phase": "D164 centered count-operator prototype and native-count contract",
+  "protocol": "protocols/COUNT_OPERATOR_IMPLEMENTATION_20261014.md",
   "canonical_indexes": {
     "materials": "knowledge/materials.jsonl",
     "directions": "knowledge/directions.jsonl",
@@ -66,7 +66,12 @@
     "context_hierarchy": "docs/agents/context.md",
     "innovation_prompt": "docs/agents/innovation.md",
     "decision_index": "knowledge/decision_index.jsonl",
-    "skill_routes": "docs/agents/skill-routing.md"
+    "skill_routes": "docs/agents/skill-routing.md",
+    "native_count_contract": "knowledge/native_count_contract_20261014.json",
+    "count_implementation": "manifests/count_operator_implementation_20261014.json",
+    "count_solver_derivation": "knowledge/count_solver_construction_20261014.md",
+    "count_operator_review": "knowledge/count_operator_review_20261014.md",
+    "count_method_increment": "literature/count_construction_20261014/sources.jsonl"
   },
   "historical_indexes": {
     "studies": "literature/studies.jsonl",
@@ -113,16 +118,17 @@
     "historical_policy": "preserve exact original non-English bytes and literal identities; consult English overlay"
   },
   "automation": "DELETED_DO_NOT_RECREATE",
-  "status": "ACTIVE_METHOD_IMPROVEMENT_WITH_DURABLE_CONTEXT",
+  "status": "ACTIVE_COUNT_OPERATOR_PROTOTYPE",
   "current_recommendation": {
-    "status": "PROPOSED_IMPROVEMENT_OF_GENE_QUERY_COUNT_DECODING",
+    "status": "IMPLEMENTED_CONSTRUCTED_BEHAVIOR_ONLY",
     "path": "knowledge/tissue_state_model_20261014.md",
     "primary_capability": "native-support captured-mean prediction accuracy",
     "algorithm_selected": false,
-    "numerical_release": false,
+    "numerical_release": "LOCAL_CONSTRUCTED_CHECKS_ONLY",
     "user_information_mainline_choice": "UNSELECTED",
-    "design_version": "0.2 observation-tied moment operator",
-    "innovation_criterion": "Substantially improving existing methods is innovation; new paradigm/model/theorem optional"
+    "design_version": "0.3 baseline-centered observation-tied moment operator",
+    "innovation_criterion": "Substantially improving existing methods is innovation; new paradigm/model/theorem optional",
+    "real_data_fit": false
   },
   "discovery_contract": {
     "historical_templates": "six original N3/M1/query-independent common-field templates stay closed provenance; do not reuse their scope as reset defaults",
@@ -155,7 +161,7 @@
   },
   "scientific_jobs_pending": 0,
   "agents_pending": 0,
-  "sync_record": "work/method_first_math_20261012/private_sync.json",
+  "sync_record": "work/count_operator_20261014/private_sync.json",
   "direction_selection_contract": {
     "user_instruction": "Chosen direction must solve an existing VirtualST problem such as cost, resolution or correctness.",
     "canonical_text": "knowledge/problem_led_targets.md",
@@ -539,5 +545,15 @@
     "new_skills_this_work": 33,
     "personal_entrypoints_validated": 78,
     "system_memory_updated": false
+  },
+  "immediate_next": "Integrate pinned cached image cases; freeze fit roles/panel/descriptors/anchors; build the finite matched direct/local-graph/tied/ordinary-monotone runner.",
+  "current_implementation": {
+    "source": "src/virtualst",
+    "behavior_checks": 26,
+    "real_arrays_decoded": 0,
+    "real_fits": 0,
+    "server_jobs": 0,
+    "final_mainline_selected": false,
+    "generic_monotone_control_implemented": false
   }
 }

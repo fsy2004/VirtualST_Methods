@@ -1,0 +1,112 @@
+{
+  "schema": "virtualst.count_operator_implementation.v1",
+  "date": "2026-10-14",
+  "base_commit": "6ecb7545899dfcc041e7c67b139274c0574cc841",
+  "method_version": "0.3",
+  "status": "CONSTRUCTED_BEHAVIOR_VERIFIED_NO_REAL_FIT",
+  "protocol": "protocols/COUNT_OPERATOR_IMPLEMENTATION_20261014.md",
+  "source_pins": [
+    {
+      "path": "src/virtualst/__init__.py",
+      "bytes": 83,
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/data.py",
+      "bytes": 8307,
+      "sha256": "fb95273be3feb02a1f6f150148cd3a22e760f182ad9ff64d7c6bb065ba55bc67"
+    },
+    {
+      "path": "src/virtualst/model.py",
+      "bytes": 12452,
+      "sha256": "599dc868c24c7674eb21727eb4d07d4d90ce6afb64a53e5549b8f8472a7d5baa"
+    },
+    {
+      "path": "src/virtualst/observation.py",
+      "bytes": 5882,
+      "sha256": "119dd3464a6cb2ed4e5bf780cfffe9946f2db0712515bf8cf0c627b0eca2d2e3"
+    },
+    {
+      "path": "src/virtualst/solver.py",
+      "bytes": 14738,
+      "sha256": "fcd484389f2798ea6fe4d3cca56bb1068081180656a214241be4ed341849d184"
+    },
+    {
+      "path": "tests/test_virtualst_operator.py",
+      "bytes": 14291,
+      "sha256": "c9fefccf5a55b5b9e41cfcbe40b5abec5a97503af982b2df220203fb68560223"
+    },
+    {
+      "path": "tests/test_virtualst_data.py",
+      "bytes": 6752,
+      "sha256": "d0cd29d58287cbaaf78a689a79c369e8cb0b4c4d44dd60ad06d187ac5e26b049"
+    }
+  ],
+  "evidence_pins": [
+    {
+      "path": "experiments/COUNT_OPERATOR_20261014/operator_checks.txt",
+      "bytes": 3282,
+      "sha256": "0e6fd3ce36abe009559b87df46e14e1ed007f787a4c399b2dd53f12062832c7c"
+    },
+    {
+      "path": "experiments/COUNT_OPERATOR_20261014/operator_checks_repaired.txt",
+      "bytes": 2306,
+      "sha256": "0b577ca249485aa892c7196f4d74ba7d2f995d69dc3006a6f23384eff7341e9e"
+    },
+    {
+      "path": "experiments/COUNT_OPERATOR_20261014/behavior_checks_final.txt",
+      "bytes": 4311,
+      "sha256": "9f44945cb1c151d387bbb84aa9f70243767f394eb574fa2e70f41d4ed148d5d0"
+    },
+    {
+      "path": "knowledge/count_operator_review_20261014.md",
+      "bytes": 5654,
+      "sha256": "3c20001820d872d6dc92f92ac30b47c691ff99296e35a039cadafca88a8546cd"
+    },
+    {
+      "path": "knowledge/native_count_contract_20261014.json",
+      "bytes": 36507,
+      "sha256": "07108ca418849d6d7d2ceeda847e0b68821ec9a4d0e4b02c99267f08ea410d58"
+    }
+  ],
+  "verification": {
+    "command": "python -m unittest discover -s tests -p test_virtualst_*.py -v",
+    "checks_passed": 26,
+    "operator_model_checks": 18,
+    "adapter_persistence_checks": 8,
+    "final_unittest_body_seconds": 4.277,
+    "earlier_runs": [
+      {
+        "checks": 14,
+        "passed": 13,
+        "failures": 1,
+        "seconds": 6.525
+      },
+      {
+        "checks": 14,
+        "passed": 14,
+        "failures": 0,
+        "seconds": 4.768
+      }
+    ],
+    "initial_module_command_issue": "tests is not a package; discover is required",
+    "environment": {
+      "python": "3.12",
+      "torch": "2.6.0+cu124",
+      "numpy": "2.4.6",
+      "scipy": "1.16.3",
+      "tested_device": "CPU",
+      "tested_dtype": "float64"
+    },
+    "static_review_scope": "Source-only, root test execution reported separately"
+  },
+  "preserved_historical_source_test_paths": 195,
+  "real_numeric_arrays_decoded": 0,
+  "real_fits": 0,
+  "constructed_optimization_updates_per_family": 2,
+  "scientific_efficacy_established": false,
+  "servers": 0,
+  "installs": 0,
+  "new_data_downloads": 0,
+  "next_dependency": "Integrate pinned cached image cases; freeze fit roles/panel/descriptors/anchors; build the finite matched direct/local-graph/tied/ordinary-monotone runner."
+}

@@ -1,6 +1,6 @@
 # Image-conditioned tissue-state inference
 
-2026-10-14, design revision 0.2. The preferred concrete instantiation is the observation-tied count geometry in Section 4.1; the earlier generic softplus operator remains its mathematical/control family. Proposed research model and algorithm, recommended for the next mathematical implementation. This is a concrete direction recommendation; the user retains final mainline selection. No trained model, measured advantage, new theorem or causal regulatory network is claimed. Public paired histology/ST and rented computation suffice for the initial task. No new molecular measurement is required.
+2026-10-14, design revision 0.3. The implemented prototype is the baseline-centered observation-tied count geometry in Section 4.2; Section 4.1 records its uncentered predecessor and Section 4 its generic family. Equations and a locally checked implementation now exist. This is a concrete direction recommendation; the user retains final mainline selection. No trained model, measured advantage, new theorem or causal regulatory network is claimed. Public paired histology/ST and rented computation suffice for the initial task. No new molecular measurement is required.
 
 ## 1. Problem and choice
 
@@ -18,7 +18,7 @@ CellOracle illustrates a valuable change in computational object: network-constr
 | STAG / HistoGPA / HESpotEx | Spatial/higher-order relations, context-dependent priors or graph decoding | A nonlinear joint root problem whose state, observation and solver are learned together |
 | GHIST+ | Heterogeneous-panel mask-aware gene-conditioned imputation and tissue-state prototypes; selected primary/code refinement in the D160 package | Panel masks or state prototypes alone are occupied; compare continuous observation-tied moment inference with its actual imputer |
 | Program-space diffusion, arXiv2608.14330 | Training-fold cNMF activations, fixed linear reconstruction, conditional diffusion | Joint nonlinear count-space estimator; no fixed NNLS teacher coordinates or mandatory sampling chain |
-| Morpho-FM | Transcriptomic prior decoder conditioned by morphology; selected abstract only | A strong prior-decoder comparator; detailed superiority cannot be inferred from its abstract |
+| Morpho-FM | Transcriptomic prior count decoder; selected Methods/code now recorded in coverage_expansion_20261014/vst_methods.md | Compare captured-mean versus relative-rate output under its actual exposure contract |
 | DEQ / MON / MIGNN | Implicit differentiation, unique equilibria, monotone/skew parameterizations and graph splitting | Foundations and mandatory direct-transfer controls; our task-specific operator and query algorithm must earn their benefit |
 | D157 response kernel | Proper mean fitting with transferable spatial-response geometry | Retained simpler candidate/control; the new state model does not inherit its estimator or old gates |
 
@@ -101,6 +101,28 @@ With |A|=M fixed, anchor inference costs depend on NMK and sparse state operatio
 
 Primary derivation ancestry: JMLR2020 Fenchel-Young losses, selected Def1/2 and Sec2.3/3.2; classical exponential-family/Bregman correspondence. Current source evidence and access limits are in literature/coverage_expansion_20261014/root_theory.md. GHIST+ coverage removes masks/state alone from the novelty rationale. The next method read must check whether any closest implementation already realizes this same tied moment operator.
 
+### 4.2 Baseline-centered count response: implemented revision 0.3
+
+Use the same decoder and canonical anchors, but learn a compact drive d(H) for departures from the image-only baseline lambda0=exp(beta):
+
+\[
+F(z)=\mu z+Q^T[\alpha\odot(\exp(\beta+Qz)-\exp(\beta))]+L_Hz+S_Hz-d(H)=0.
+\]
+
+The potential contains the centered exponential remainder sum(alpha*exp(beta)*(exp(Qz)-1-Qz)). Therefore zero drive gives exactly zero state and baseline outputs. The same count Fisher curvature and strong-monotonicity bound apply. Algebraically b_total=d+Q^T(alpha*exp(beta)) recovers Section4.1. Under a restricted affine drive this is an intentional structured refinement, not equality of the restricted model families. Both baseline and current decoder terms participate in the implicit gradient. Derivation and established ancestry: knowledge/count_solver_construction_20261014.md.
+
+Executable slice: src/virtualst/{solver,observation,model,data}.py. The first parameterization uses shared anchored loadings with an element-bounded adapter; a bounded low-rank section-context intercept; a compact affine drive on local, section and one-hop image features; diagonal spatial edge blocks with symmetric nonnegative H-only conductance; and exact local skew blocks. The shared gene-loading choice is a first implementation, not the full image-conditioned loading family. Direct and nonlinear explicit controls receive the same image/context/graph inputs and count decoder. Parameter counts are reported rather than falsely asserted equal; capacity/tuning matching is a finite-run task.
+
+The solver uses matrix-free restarted right-preconditioned GMRES, local SPD Cholesky blocks, damped Newton and an actual residual-merit Armijo derivative. A useful fallback is delta=-F: with J=mu*I+count_curvature+L+S, r^T J r>=mu*||r||^2, so -r is always a descent direction for ||F||^2/2 under this construction. This avoids computing an unusably large global exponential Lipschitz constant. Finite work exhaustion still raises an explicit failure. The transpose solve independently applies J^T P^-1; it is not the transpose of J P^-1. First-order implicit differentiation includes every coefficient appearance. No whole-tissue dense Jacobian or per-output adjoint is formed.
+
+Stable centered differences use exp(max(beta+t,beta))*t*phi(abs(t)), phi(s)=-expm1(-s)/s and phi(0)=1, multiplying t*phi before the exponential. This retains the derivative at zero and avoids 0*infinity in extreme separated baseline/response examples. Nonfinite norms/tolerances, invalid skew and failed adjoints fail visibly. These numerical safeguards do not clip the count model. Prediction diagnostics retain the actual forward and backward residuals, numerical bounds and solver options.
+
+infer(image_case) computes one canonical state; query(inferred, genes) reads arbitrary unique subsets/reorderings of the fixed universe without another solve. Cached states bind the model instance, ordinary parameter/buffer versions and solver options. Changed models invalidate the cache. Independent repeated numerical solves are compared within their residual tolerance, not bitwise. Saved state checks include observation/gene identities, prior/scaler ancestry and current solver configuration.
+
+Local constructed verification: 26 checks pass (18 operator/model +8 adapter/persistence), including independent tiny Jacobians, nonlinear implicit finite differences, linear reduction, no-edge backward, stable centering, nonfinite failure, right-preconditioned transpose, -F fallback, common queries and missing-versus-zero supervision. experiments/COUNT_OPERATOR_20261014/behavior_checks_final.txt is executable evidence; manifests/count_operator_implementation_20261014.json binds sources. These establish numerical behavior, not a fitted gain. Float64 CPU is exercised; production GPU throughput, whole-section memory and full training behavior remain unmeasured.
+
+The first recovered real adapter contract is knowledge/native_count_contract_20261014.md/.json: author-retained HER2ST count catalogue and already cached image embeddings. Exact raw/feature hashes, source groups and six missing count-row joins are recorded without decoding real numeric arrays. Preserve published zeros and mask unavailable rows/genes; no observed-library offset or new RNA QC. The release's filtering limits the target to retained catalogue/support. Actual fit roles, gene descriptors/anchors and resource/run contract remain prospective. This is reusable adaptive development, not independent confirmation.
+
 ## 5. Native-count learning and differentiation
 
 Fit by patient-balanced, observed-panel mean score
@@ -173,7 +195,7 @@ PREDICT(model, image_case, gene_queries, tolerance, work_cap):
     persist predictions + approximation status BEFORE outcome evaluation
 ```
 
-This pseudocode is design, not executable scientific implementation. A future implementation needs only one cohort, one observation adapter, one estimator module and one finite run; no general workflow engine.
+This pseudocode describes the intended interface. Revision0.3 has an executable operator/control/observation slice. A real image-case loader and finite persist-before-evaluate development runner are the remaining integration; no general workflow engine is needed.
 
 ## 8. Resource shape and smallest useful comparison
 
@@ -189,7 +211,7 @@ If a direct head or ordinary MIGNN matches the candidate at lower cost, the extr
 
 Prioritize the count-geometry tissue-state operator in Section 4.1 because it changes the learned object and computation, has exact equations and solver obligations, uses available public paired data, and leaves room for a substantial model-level contribution. D157 response geometry is the simpler fallback/control. Adaptive expression-risk fields remain the alternative if whole-pipeline compute becomes the primary bottleneck. Pure gene-graph addition, fixed program compression and a physical acquisition policy are not the present recommended core.
 
-The immediate work is the operator and its direct control under one data contract, followed by one small discriminator. Broad benchmarks, multi-assay expansion, virtual knockout and cellular-resolution claims come after a useful model exists.
+The operator, direct controls and native observation adapter now pass constructed checks. Immediate work is the cached image-case integration, concrete fit-role/panel/descriptor contract and one finite matched development runner, followed by its small discriminator. Broad benchmarks, multi-assay expansion, virtual knockout and cellular-resolution claims come after a useful model exists.
 
 Heterogeneous-panel training is the first planned capability extension: the same canonical state is supervised through different observed masks, rather than refitting a separate model/state definition for every panel. Begin with one audited panel to construct the estimator; add a declared missing-panel condition in the first small discriminator if the public data support it. Missingness depending on unobserved counts needs an explicit selection model. A gene never measured in any training source has no automatically identified gene-specific scale.
 

@@ -1,6 +1,6 @@
 # VirtualST Methods
 
-Active research: improve virtual spatial expression prediction using public paired data and rented computation. Innovation includes making an existing method substantially better. Current proposal improves gene-query/count decoding with an observation-tied tissue-state moment operator; see knowledge/tissue_state_model_20261014.md Section4.2. Revision0.3 is implemented and passes26constructed checks; its useful accuracy/data-efficiency/compute gain awaits a small real matched comparison.
+Active research: useful virtual spatial expression prediction improvements from public paired data and rented computation. Improving existing methods is innovation. First fixed native-count development comparison found no useful count-tied0.4gain: deviance0.840179 versus nonlinear neighborhoodMLP0.737185, with higher fit cost. A nonlinear-base residual repair0.5is implemented and unfitted; see knowledge/tissue_state_model_20261014.md Section4.3. Exact outcome/provenance: knowledge/count_development_result_20261014.md and manifests/count_development_20261014.json.
 
 ## AI retrieval and continuation
 
@@ -17,4 +17,4 @@ After compaction read the entire USER_RESEARCH_PROMPT.md and current PLAN.md sep
 
 Prior source snapshots, adverse results, exact run endpoints and original code remain in place. Historical source/negative meaning is preserved; old runners, markers, gates and unused budgets are not the next default. Metadata QA does not establish scientific benefit. Routine inspected small-text sync to owned private fsy2004/VirtualST_Methods is authorized; raw data, paper payloads, weights and credentials stay outside Git.
 
-Current implementation: src/virtualst/{solver,model,observation,data}.py. Check with `python -m unittest discover -s tests -p "test_virtualst_*.py" -v`. Exact behavior logs/source pins: experiments/COUNT_OPERATOR_20261014 and manifests/count_operator_implementation_20261014.json. Native cached-data meaning/limitations: knowledge/native_count_contract_20261014.md.
+Current implementation: src/virtualst/{cohort,data,observation,model,solver,development}.py. Check with `python -m unittest discover -s tests -p "test_virtualst_*.py" -v`.52distinct constructed checks plus3affected checks repeated after final query refinement. Real run01 used0.4; archive/20261014_count_development_v04 preserves its exact model. Frozen runner/config rejects the modified live0.5source; do not overwrite run01. Existing native cached-data meaning: knowledge/native_count_contract_20261014.md. Next explicit/tangent residual controls and a new finite configuration, before another real fit.

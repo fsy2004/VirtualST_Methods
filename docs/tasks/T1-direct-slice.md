@@ -1,9 +1,9 @@
 # T1-direct-slice
 
-Status: Adapter/direct controls implemented and constructed checks pass; real image-case integration pending
+Status: Cached image/native adapter and direct controls implemented/exercised
 Category: engineering
-Blocked by: Real-run T0 contract
+Blocked by: None for current cached cohort
 
-Implemented: src/virtualst/data.py load_her2st_counts and persist_prediction; observation.py typed ID/unit/mask/scaler boundary; model.py compact direct and nonlinear one-hop-context count-query controls. Eight constructed adapter checks plus model behavior checks pass. No old transformed marker target is imported.
+Output: Bounded hash/header/no-pickle cohort loader, immutable support IDs/native graph, separate truth intake, direct and nonlinear neighborhood controls, full prediction/model persistence. All first real ordered fields persisted before evaluation; summary/source pins in manifests/count_development_20261014.json. Old transformed marker targets are absent.
 
-Next: bounded no-pickle cached feature loader using native_count_contract pins, image-only graph construction and complete ordered real predictions. Shared source groups and fitted ancestry remain explicit. Real arrays/fit are not opened in D164.
+Next engineering dependency is common nonlinear-base persistence for0.5explicit/tangent/implicit residual controls. Keep source/fitting ancestry and exact scaling/loading/intercept/base weights identical. Reusing a favored run01checkpoint is adaptive, and additional residual-stage fitting must be matched across controls.

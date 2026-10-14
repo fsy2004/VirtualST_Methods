@@ -1,6 +1,6 @@
 # Image-conditioned tissue-state inference
 
-2026-10-14, design revision 0.3. The implemented prototype is the baseline-centered observation-tied count geometry in Section 4.2; Section 4.1 records its uncentered predecessor and Section 4 its generic family. Equations and a locally checked implementation now exist. This is a concrete direction recommendation; the user retains final mainline selection. No trained model, measured advantage, new theorem or causal regulatory network is claimed. Public paired histology/ST and rented computation suffice for the initial task. No new molecular measurement is required.
+2026-10-14, design revision0.5. Current construction is a nonlinear image base plus anchored count/spatial residual (Section4.3); it is implemented and UNFITTED. Revision0.4's first fixed real run was negative versus the nonlinear explicit comparator. Section4.2 retains0.3centering ancestry; Section4.1 its uncentered predecessor and Section4 the generic family. The user retains final scientific mainline selection. Public paired data and rented computation remain the setting; no new molecular measurement or causal regulatory-network claim.
 
 ## 1. Problem and choice
 
@@ -59,7 +59,7 @@ Decode each gene using
 u and beta do not depend on which other genes are requested. The same converged state serves any subset of the fixed universe. Query-dependent early stopping approximates this common state; a cached result keeps its model, tolerance and residual identity. The exponential nonlinear decoder avoids a fixed nonnegative linear expression cone, but the low-dimensional log representation can still be restrictive. A matched direct gene-query head exposes that limitation.
 
 
-### 4.1 Observation-tied count geometry: preferred construction
+### 4.1 Observation-tied count geometry: uncentered construction ancestry
 
 The generic operator above leaves its local geometry arbitrary. Tie that geometry to the **same gene decoder that produces the outputs**, rather than attaching a count loss to an otherwise unrelated latent solver. Fix a small canonical anchor-gene set A from training/prior information, independently of query requests and scored counts. For every node define eta_ig=u_ig(H)^Tz_i+beta_ig(H) and
 \[
@@ -121,7 +121,25 @@ infer(image_case) computes one canonical state; query(inferred, genes) reads arb
 
 Local constructed verification: 26 checks pass (18 operator/model +8 adapter/persistence), including independent tiny Jacobians, nonlinear implicit finite differences, linear reduction, no-edge backward, stable centering, nonfinite failure, right-preconditioned transpose, -F fallback, common queries and missing-versus-zero supervision. experiments/COUNT_OPERATOR_20261014/behavior_checks_final.txt is executable evidence; manifests/count_operator_implementation_20261014.json binds sources. These establish numerical behavior, not a fitted gain. Float64 CPU is exercised; production GPU throughput, whole-section memory and full training behavior remain unmeasured.
 
-The first recovered real adapter contract is knowledge/native_count_contract_20261014.md/.json: author-retained HER2ST count catalogue and already cached image embeddings. Exact raw/feature hashes, source groups and six missing count-row joins are recorded without decoding real numeric arrays. Preserve published zeros and mask unavailable rows/genes; no observed-library offset or new RNA QC. The release's filtering limits the target to retained catalogue/support. Actual fit roles, gene descriptors/anchors and resource/run contract remain prospective. This is reusable adaptive development, not independent confirmation.
+Historical0.3checkpoint: the first recovered real adapter contract was knowledge/native_count_contract_20261014.md/.json: author-retained HER2ST count catalogue and already cached image embeddings. Exact raw/feature hashes, source groups and six missing count-row joins are recorded without decoding real numeric arrays. Preserve published zeros and mask unavailable rows/genes; no observed-library offset or new RNA QC. The release's filtering limits the target to retained catalogue/support. Those quantities were prospective at0.3; D165subsequently froze and executed them. This remains adaptive development, not independent confirmation.
+
+### 4.3 Anchored nonlinear-base residual: implemented, unfitted revision0.5
+
+The completed0.4comparison in experiments/COUNT_DEVELOPMENT_20261014/summary_v001.json reports primary deviance0.840179 for count-tied state versus0.737185 for nonlinear explicit neighborhoodMLP, at4.70xMLPfit time. Constant wins both squared-error secondary outcomes. This result motivates preserving the nonlinear image path while learning a smaller observation-tied correction; it does not prove the cause or exclude improved known routes. Exact executed0.4model is archived; current source is later0.5.
+
+Let a(H)=f_MLP(H) be the image-only predictive base, eta0_ig=beta_ig+q_g^T a_i and lambda0=exp(eta0). Fix fitting-only alpha and canonical anchors. Solve
+
+`F(delta)=mu*delta+Q_A^T[alpha*(exp(eta0_A+Q_A*delta)-exp(eta0_A))]+L_H*delta+S_H*delta-d_psi(H)=0`.
+
+Read `eta_ig=beta_ig+q_g^T(a_i+delta_i)`. The compact residual drive is a zero-initialized linear map from [a_i, section_mean(a), neighbor_mean(a)] to K, followed by the fixed training-prior drive transform; K8requires200additional drive parameters. Spatial/skew terms act on delta. Base predictions can be nonconstant; zero-map residual drive gives delta0 exactly and preserves the initial base-gradient path. Merely d(H)=0 at one input is insufficient for the gradient identity. The first-order implicit adjoint remains necessary to train the zero residual drive. Learned corrections have no held-out no-harm guarantee.
+
+The existing centered kernel receives eta0_A as its offset, with full gradient dependency on base/Q; neither baseline exponential is detached. Its Jacobian retains `mu I+Q_A^T diag(alpha*lambda_A)Q_A+L+S`. This is a parameterization/learning repair within the established monotone route, not a new monotonicity theorem or proof of predictive benefit. Algebraically it supplies the old uncentered map with forcing G_beta(a)+d and solves in residual coordinates. Details/gradient derivation/controls: knowledge/count_residual_repair_20261014.md.
+
+Current source family='residual_state', with anchor_to_direct() for compatible nonlinear base/scaler/decoder inheritance. QueryState stores total a+delta; infer materializes only N-by-anchor base offsets and retains compact state plus an expanded intercept view. Gene requests decode only their requested outputs. No full N-by-G base prediction is needed before queries. Same fixed-assay/mask/prior/query information contract persists.
+
+Three constructed tests verify exact nonconstant-base preservation, initial base-gradient identity/trainable residual head, and nonzero residual-drive finite differences/shared queries.52distinct suite checks passed before the final compact-query refinement; the3affected checks passed afterward. Nonzero base/Q chain correctness is also statically derived; the finite-difference test exercises residual bias, not every parameter. Source pins/logs: manifests/count_development_20261014.json. No0.5real fit.
+
+Next construct cheaper `delta_exp=d/mu` and local Fisher-block `delta_tan=P_i(0)^(-1)d_i` controls using an identical nonlinear base and residual drive. The block tangent omits off-node/skew transport. A future new finite design must match residual training opportunity and include base cost. The current development runner only executes0.4arms; no0.5efficacy comparison exists. Frozen old adverse evidence remains in place.
 
 ## 5. Native-count learning and differentiation
 
@@ -195,7 +213,7 @@ PREDICT(model, image_case, gene_queries, tolerance, work_cap):
     persist predictions + approximation status BEFORE outcome evaluation
 ```
 
-This pseudocode describes the intended interface. Revision0.3 has an executable operator/control/observation slice. A real image-case loader and finite persist-before-evaluate development runner are the remaining integration; no general workflow engine is needed.
+This pseudocode is an interface sketch. Cohort loading and the finite0.4runner now exist and have executed once;0.5residual controls/new run contract remain pending. No general workflow engine is needed.
 
 ## 8. Resource shape and smallest useful comparison
 
@@ -209,9 +227,9 @@ If a direct head or ordinary MIGNN matches the candidate at lower cost, the extr
 
 ## 9. Recommendation versus alternatives
 
-Prioritize the count-geometry tissue-state operator in Section 4.1 because it changes the learned object and computation, has exact equations and solver obligations, uses available public paired data, and leaves room for a substantial model-level contribution. D157 response geometry is the simpler fallback/control. Adaptive expression-risk fields remain the alternative if whole-pipeline compute becomes the primary bottleneck. Pure gene-graph addition, fixed program compression and a physical acquisition policy are not the present recommended core.
+Prioritize the nonlinear-base residual repair in Section4.3 as the next source candidate after the0.4negative result. It changes finite-capacity learning while retaining the useful nonlinear image path and existing count-geometry foundations. D157 response geometry is the simpler fallback/control. Adaptive expression-risk fields remain the alternative if whole-pipeline compute becomes the primary bottleneck. Pure gene-graph addition, fixed program compression and a physical acquisition policy are not the present recommended core.
 
-The operator, direct controls and native observation adapter now pass constructed checks. Immediate work is the cached image-case integration, concrete fit-role/panel/descriptor contract and one finite matched development runner, followed by its small discriminator. Broad benchmarks, multi-assay expansion, virtual knockout and cellular-resolution claims come after a useful model exists.
+The original integration and first fixed discriminator are complete with no useful0.4tied increment. Immediate work is the0.5residual control/new finite-design slice in Section4.3. Broad benchmarks, multi-assay expansion, virtual knockout and cellular-resolution claims come after a useful model exists.
 
 Heterogeneous-panel training is the first planned capability extension: the same canonical state is supervised through different observed masks, rather than refitting a separate model/state definition for every panel. Begin with one audited panel to construct the estimator; add a declared missing-panel condition in the first small discriminator if the public data support it. Missingness depending on unobserved counts needs an explicit selection model. A gene never measured in any training source has no automatically identified gene-specific scale.
 

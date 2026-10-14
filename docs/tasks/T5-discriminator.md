@@ -1,9 +1,9 @@
 # T5-discriminator
 
-Status: Planned; compute scope not released
+Status: First real discriminator complete negative;0.5unfitted
 Category: method
-Blocked by: T3
+Blocked by: T3 new finite residual configuration
 
-Output: Small real development comparison, paired at conservative patient level.
+Actual0.4result: count-tied primary0.840179 versus nonlinearMLP0.737185,4.70xMLPfit time; constant best squared-error secondaries. No useful tied increment. All4arms80updates completed, no failure/retry. Source/per-group/cost records: experiments/COUNT_DEVELOPMENT_20261014/summary_v001.json. Familiar evaluation sources remain adaptive, not independent confirmation.
 
-Done when: Resolve whether state coupling improves native mean/spatial response error over matched direct and MIGNN at measured cost. Expand, reconstruct or retain the simpler method based on that result.
+Next question: Does the anchored count residual improve the identical strong base beyond cheaper explicit/local-tangent corrections at useful total compute? One finite matched development comparison after T3; do not expand or retune0.4. The completed post-run source-only slice includes no second real fit. Broad validation follows a useful method.

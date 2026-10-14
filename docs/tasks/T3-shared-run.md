@@ -1,9 +1,9 @@
 # T3-shared-run
 
-Status: Planned
+Status: First0.4runner complete; residual controls/new prospective config pending
 Category: engineering
-Blocked by: T1, T2
+Blocked by: T2 residual control implementations
 
-Output: One finite matched direct/state comparison and ordinary MIGNN transfer configuration.
+Output achieved: One fixed4arm/constant real invocation, source/fitting freeze, no-pickle models and20fullfields persisted before evaluator truth, actual cost/failure/aggregate records. experiments/COUNT_DEVELOPMENT_20261014/config_v001.json is immutable; executed model0.4archived. Current runner has no residual-arm execution contract.
 
-Done when: One config records equal inputs/tuning opportunity, model/field persistence before evaluator truth, real cost and failed attempts; exact resources are declared.
+Done next when: identical nonlinear base, residual head, optimizer opportunity and lawful prior are bound for explicit/tangent/implicit controls; source-pinned fresh config declares existing adaptive roles, endpoint, resource/run ceilings and an exclusive output directory. Prepare persistence/reload behavior before a new scientific invocation. No unrecorded extra training or broad benchmark.

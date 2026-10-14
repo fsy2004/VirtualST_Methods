@@ -1,8 +1,8 @@
 {
   "schema": "virtualst.repository_audit.v1",
-  "created_utc": "2026-10-14T12:13:24.192546+00:00",
+  "created_utc": "2026-10-14T13:14:44.638752+00:00",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "head": "6ecb7545899dfcc041e7c67b139274c0574cc841",
+  "head": "7aa5a69c9abbb6e5fdfdd471c335a331c616f029",
   "scope": "complete regular-file path/size inventory except .git, symlinks and this generated scratch; tracked sources hashed; arrays not decoded",
   "groups": [
     {
@@ -20,14 +20,14 @@
     {
       "git_state": "ignored",
       "root": "src",
-      "files": 5,
-      "bytes": 68286
+      "files": 7,
+      "bytes": 136243
     },
     {
       "git_state": "ignored",
       "root": "tests",
-      "files": 2,
-      "bytes": 43191
+      "files": 6,
+      "bytes": 100834
     },
     {
       "git_state": "ignored",
@@ -38,14 +38,14 @@
     {
       "git_state": "ignored",
       "root": "work",
-      "files": 2709,
-      "bytes": 3610675111
+      "files": 2780,
+      "bytes": 3631206210
     },
     {
       "git_state": "tracked",
       "root": ".gitattributes",
       "files": 1,
-      "bytes": 23245
+      "bytes": 23407
     },
     {
       "git_state": "tracked",
@@ -57,13 +57,13 @@
       "git_state": "tracked",
       "root": "AGENTS.md",
       "files": 1,
-      "bytes": 4254
+      "bytes": 4361
     },
     {
       "git_state": "tracked",
       "root": "DECISIONS.md",
       "files": 1,
-      "bytes": 345783
+      "bytes": 350690
     },
     {
       "git_state": "tracked",
@@ -75,25 +75,25 @@
       "git_state": "tracked",
       "root": "HANDOFF_N3.md",
       "files": 1,
-      "bytes": 2259
+      "bytes": 2902
     },
     {
       "git_state": "tracked",
       "root": "PLAN.md",
       "files": 1,
-      "bytes": 9640
+      "bytes": 10328
     },
     {
       "git_state": "tracked",
       "root": "README.md",
       "files": 1,
-      "bytes": 2856
+      "bytes": 3175
     },
     {
       "git_state": "tracked",
       "root": "STATE.md",
       "files": 1,
-      "bytes": 2815
+      "bytes": 3088
     },
     {
       "git_state": "tracked",
@@ -104,8 +104,8 @@
     {
       "git_state": "tracked",
       "root": "archive",
-      "files": 237,
-      "bytes": 7357153
+      "files": 239,
+      "bytes": 7375315
     },
     {
       "git_state": "tracked",
@@ -117,31 +117,31 @@
       "git_state": "tracked",
       "root": "docs",
       "files": 14,
-      "bytes": 15507
+      "bytes": 16849
     },
     {
       "git_state": "tracked",
       "root": "experiments",
-      "files": 1040,
-      "bytes": 31732324
+      "files": 1049,
+      "bytes": 31774681
     },
     {
       "git_state": "tracked",
       "root": "knowledge",
-      "files": 40,
-      "bytes": 2814075
+      "files": 51,
+      "bytes": 3006142
     },
     {
       "git_state": "tracked",
       "root": "literature",
-      "files": 241,
-      "bytes": 6011699
+      "files": 245,
+      "bytes": 6045444
     },
     {
       "git_state": "tracked",
       "root": "manifests",
-      "files": 232,
-      "bytes": 3529515
+      "files": 234,
+      "bytes": 3552687
     },
     {
       "git_state": "tracked",
@@ -152,20 +152,20 @@
     {
       "git_state": "tracked",
       "root": "protocols",
-      "files": 47,
-      "bytes": 416259
+      "files": 50,
+      "bytes": 427736
     },
     {
       "git_state": "tracked",
       "root": "src",
-      "files": 116,
-      "bytes": 2327383
+      "files": 123,
+      "bytes": 2412868
     },
     {
       "git_state": "tracked",
       "root": "tests",
-      "files": 79,
-      "bytes": 809105
+      "files": 85,
+      "bytes": 859158
     },
     {
       "git_state": "tracked",
@@ -178,52 +178,10 @@
       "root": "workstreams",
       "files": 459,
       "bytes": 10626049
-    },
-    {
-      "git_state": "untracked",
-      "root": "experiments",
-      "files": 3,
-      "bytes": 9899
-    },
-    {
-      "git_state": "untracked",
-      "root": "knowledge",
-      "files": 4,
-      "bytes": 62586
-    },
-    {
-      "git_state": "untracked",
-      "root": "literature",
-      "files": 4,
-      "bytes": 32892
-    },
-    {
-      "git_state": "untracked",
-      "root": "manifests",
-      "files": 1,
-      "bytes": 3703
-    },
-    {
-      "git_state": "untracked",
-      "root": "protocols",
-      "files": 1,
-      "bytes": 3023
-    },
-    {
-      "git_state": "untracked",
-      "root": "src",
-      "files": 5,
-      "bytes": 41462
-    },
-    {
-      "git_state": "untracked",
-      "root": "tests",
-      "files": 2,
-      "bytes": 21043
     }
   ],
-  "total_files": 9973,
-  "total_bytes": 7446581693,
+  "total_files": 10074,
+  "total_bytes": 7467528743,
   "missing_tracked": [],
   "errors": [],
   "cjk_markdown": [
@@ -1499,7 +1457,7 @@
   "dependencies": [
     {
       "module": "numpy",
-      "import_occurrences": 96,
+      "import_occurrences": 99,
       "installed_distribution_version": "2.4.6",
       "interpretation": "metadata availability only; no runtime/scientific readiness test"
     },
@@ -1511,13 +1469,13 @@
     },
     {
       "module": "torch",
-      "import_occurrences": 25,
+      "import_occurrences": 32,
       "installed_distribution_version": "2.6.0+cu124",
       "interpretation": "metadata availability only; no runtime/scientific readiness test"
     },
     {
       "module": "psutil",
-      "import_occurrences": 25,
+      "import_occurrences": 26,
       "installed_distribution_version": "7.2.2",
       "interpretation": "metadata availability only; no runtime/scientific readiness test"
     },
@@ -1534,6 +1492,12 @@
       "interpretation": "metadata availability only; no runtime/scientific readiness test"
     },
     {
+      "module": "observation",
+      "import_occurrences": 4,
+      "installed_distribution_version": null,
+      "interpretation": "metadata availability only; no runtime/scientific readiness test"
+    },
+    {
       "module": "PIL",
       "import_occurrences": 3,
       "installed_distribution_version": "12.3.0",
@@ -1546,6 +1510,12 @@
       "interpretation": "metadata availability only; no runtime/scientific readiness test"
     },
     {
+      "module": "solver",
+      "import_occurrences": 2,
+      "installed_distribution_version": null,
+      "interpretation": "metadata availability only; no runtime/scientific readiness test"
+    },
+    {
       "module": "timm",
       "import_occurrences": 1,
       "installed_distribution_version": null,
@@ -1555,6 +1525,24 @@
       "module": "h5py",
       "import_occurrences": 1,
       "installed_distribution_version": "3.16.0",
+      "interpretation": "metadata availability only; no runtime/scientific readiness test"
+    },
+    {
+      "module": "cohort",
+      "import_occurrences": 1,
+      "installed_distribution_version": null,
+      "interpretation": "metadata availability only; no runtime/scientific readiness test"
+    },
+    {
+      "module": "data",
+      "import_occurrences": 1,
+      "installed_distribution_version": null,
+      "interpretation": "metadata availability only; no runtime/scientific readiness test"
+    },
+    {
+      "module": "model",
+      "import_occurrences": 1,
+      "installed_distribution_version": null,
       "interpretation": "metadata availability only; no runtime/scientific readiness test"
     }
   ],

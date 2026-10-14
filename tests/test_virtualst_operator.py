@@ -264,7 +264,7 @@ class ObservationModelChecks(unittest.TestCase):
         obs = CountObservation(x.support_ids, ('g0', 'g1', 'g2'),
             torch.tensor([[0., 2., 1.], [1., 3., 0.], [2., 0., 4.]], dtype=DTYPE),
             torch.ones((3, 3), dtype=torch.bool), x.assay, x.support, 'constructed')
-        for family in ('direct', 'direct_mlp', 'state'):
+        for family in ('direct', 'direct_mlp', 'monotone', 'state'):
             torch.manual_seed(7)
             model = estimator(family)
             before = model.intercept.detach().clone()

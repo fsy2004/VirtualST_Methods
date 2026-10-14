@@ -5,7 +5,7 @@
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
   "owner_thread": "01a12e8d-21af-7d61-982e-fdfa8f4e883a",
   "predecessor_status": "FROZEN_AFTER_ACTUAL_TRANSFER_COMPLETE_V006",
-  "base_commit": "644ed432613e7009222f4ba8ad12b40a93777166",
+  "base_commit": "7aa5a69c9abbb6e5fdfdd471c335a331c616f029",
   "authority": [
     "USER_RESEARCH_PROMPT.md",
     "AGENTS.md",
@@ -13,8 +13,8 @@
     "STATE.md",
     "DECISIONS.md"
   ],
-  "phase": "D164 centered count-operator prototype and native-count contract",
-  "protocol": "protocols/COUNT_OPERATOR_IMPLEMENTATION_20261014.md",
+  "phase": "D166 first real negative count-development result and unfitted anchored residual",
+  "protocol": "protocols/COUNT_POSTRUN_REPAIR_20261014.md",
   "canonical_indexes": {
     "materials": "knowledge/materials.jsonl",
     "directions": "knowledge/directions.jsonl",
@@ -71,7 +71,13 @@
     "count_implementation": "manifests/count_operator_implementation_20261014.json",
     "count_solver_derivation": "knowledge/count_solver_construction_20261014.md",
     "count_operator_review": "knowledge/count_operator_review_20261014.md",
-    "count_method_increment": "literature/count_construction_20261014/sources.jsonl"
+    "count_method_increment": "literature/count_construction_20261014/sources.jsonl",
+    "count_development": "manifests/count_development_20261014.json",
+    "count_development_result": "knowledge/count_development_result_20261014.md",
+    "count_development_summary": "experiments/COUNT_DEVELOPMENT_20261014/summary_v001.json",
+    "count_development_diagnostic": "knowledge/count_development_diagnostic_20261014.json",
+    "count_residual_repair": "knowledge/count_residual_repair_20261014.md",
+    "count_development_config": "experiments/COUNT_DEVELOPMENT_20261014/config_v001.json"
   },
   "historical_indexes": {
     "studies": "literature/studies.jsonl",
@@ -100,7 +106,7 @@
     ]
   },
   "scientific_goal_achieved": false,
-  "new_scientific_runs": 0,
+  "new_scientific_runs": 1,
   "final_mainline": "USER_RESERVED_AFTER_RECOMMENDATION",
   "remote": {
     "name": "fsy2004/VirtualST_Methods",
@@ -118,17 +124,18 @@
     "historical_policy": "preserve exact original non-English bytes and literal identities; consult English overlay"
   },
   "automation": "DELETED_DO_NOT_RECREATE",
-  "status": "ACTIVE_COUNT_OPERATOR_PROTOTYPE",
+  "status": "COUNT_DEVELOPMENT_NEGATIVE_RESIDUAL_PROTOTYPE",
   "current_recommendation": {
-    "status": "IMPLEMENTED_CONSTRUCTED_BEHAVIOR_ONLY",
+    "status": "UNFITTED_REPAIR_AFTER_NEGATIVE_FIXED_DEVELOPMENT",
     "path": "knowledge/tissue_state_model_20261014.md",
     "primary_capability": "native-support captured-mean prediction accuracy",
     "algorithm_selected": false,
-    "numerical_release": "LOCAL_CONSTRUCTED_CHECKS_ONLY",
+    "numerical_release": "ONE_0.4_ADAPTIVE_REAL_RUN_COMPLETE;0.5_CONSTRUCTED_CHECKS_ONLY",
     "user_information_mainline_choice": "UNSELECTED",
-    "design_version": "0.3 baseline-centered observation-tied moment operator",
+    "design_version": "0.5 nonlinear-base anchored count residual",
     "innovation_criterion": "Substantially improving existing methods is innovation; new paradigm/model/theorem optional",
-    "real_data_fit": false
+    "real_data_fit": false,
+    "real_data_fit_scope": "0.4four fixed real arm fits complete; no0.5fit"
   },
   "discovery_contract": {
     "historical_templates": "six original N3/M1/query-independent common-field templates stay closed provenance; do not reuse their scope as reset defaults",
@@ -161,7 +168,7 @@
   },
   "scientific_jobs_pending": 0,
   "agents_pending": 0,
-  "sync_record": "work/count_operator_20261014/private_sync.json",
+  "sync_record": "work/count_development_20261014/private_sync.json",
   "direction_selection_contract": {
     "user_instruction": "Chosen direction must solve an existing VirtualST problem such as cost, resolution or correctness.",
     "canonical_text": "knowledge/problem_led_targets.md",
@@ -546,14 +553,24 @@
     "personal_entrypoints_validated": 78,
     "system_memory_updated": false
   },
-  "immediate_next": "Integrate pinned cached image cases; freeze fit roles/panel/descriptors/anchors; build the finite matched direct/local-graph/tied/ordinary-monotone runner.",
+  "immediate_next": "Implement same-base explicit/local-Fisher-tangent residual controls and persistence; freeze one new finite matched configuration before any further real fit.",
   "current_implementation": {
     "source": "src/virtualst",
-    "behavior_checks": 26,
-    "real_arrays_decoded": 0,
-    "real_fits": 0,
+    "behavior_checks": 52,
+    "real_arrays_decoded": {
+      "cached_image_archives": 8,
+      "requested_count_matrices": 8
+    },
+    "real_fits": 4,
     "server_jobs": 0,
     "final_mainline_selected": false,
-    "generic_monotone_control_implemented": false
+    "generic_monotone_control_implemented": true,
+    "behavior_checks_post_compact_query": 3,
+    "real_updates": 320,
+    "real_invocations": 1,
+    "residual_state_implemented": true,
+    "residual_state_real_fits": 0,
+    "explicit_and_tangent_residual_controls_implemented": false,
+    "complete_fields_before_truth": 20
   }
 }

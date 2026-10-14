@@ -1,11 +1,9 @@
 # T0-method-contract
 
-Status: Prototype contract complete; real-run panel/roles/descriptors remain to freeze
+Status: First native-count contract frozen/executed;0.5repair specified
 Category: method
 Blocked by: None
 
-Output: Revision0.3 centered count operator, captured-count mean units, fixed-anchor/query invariance, lawful H-only inputs and native adapter contract. See knowledge/tissue_state_model_20261014.md Section4.2 and knowledge/native_count_contract_20261014.md.
+Output: Captured-count means on author-retained HER2ST support, fit4/evaluation4adaptive sources, fit-header128genes/16anchors/K8, fitting-only descriptor/baseline/alpha/scaler. Frozen0.4config and result: experiments/COUNT_DEVELOPMENT_20261014. Original contract remains knowledge/native_count_contract_20261014.md. Missing joins masked/zeros retained; no target totals/newRNAQC.
 
-Actual target for the cached HER2ST adapter is author-retained catalogue/support, not an unfiltered tissue mean. No target totals or new RNA QC. Eight available source groups are not an inherited experiment menu.
-
-Next completion: choose actual fit roles, header-based panel and lawful descriptor/anchor fitting ancestry before numeric intake. Final scientific mainline remains unselected; prototype construction does not impose a choice.
+Repair0.5uses the same units/information and nonlinear base+residual state. Section4.3 of knowledge/tissue_state_model_20261014.md is current. Final scientific mainline remains unselected. A new prospective run contract must specify common-base/residual training/cost before further real fitting; do not edit the completed0.4freeze.

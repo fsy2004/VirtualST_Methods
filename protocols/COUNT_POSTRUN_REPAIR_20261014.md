@@ -1,0 +1,9 @@
+# Post-run diagnosis and constructive repair
+
+2026-10-14, after fixed run01 COMPLETE104.914s with all four80-update arms and all20planned fields persisted before evaluation. Count-tied deviance0.840179 versus nonlinear explicit0.737185 and generic0.840941; the extra solver has no useful advantage in this slice. Constant baseline remains best on the two squared-error summaries. Preserve all outcomes and source identities; no expansion, new seed/grid or second real fit in this work slice.
+
+Allow one <=30CPU-second/1GiB diagnostic using existing saved predictions, priors, traces and result aggregates only. No raw RNA/feature reopening or model fitting. This diagnostic is post hoc, not a new prespecified endpoint or causal explanation. Source/hash-linked report: knowledge/count_development_diagnostic_20261014.md/.json.
+
+Construct an anchored nonlinear-base count residual as the next prototype: keep a strong explicit base mean; let the state equation learn an increment around that base, with spatial coupling on the increment. Use compact drive on nonlinear K-dimensional base coordinates, not a second full image head. Zero correction must reproduce the base output and its first base-gradient path. Retain an explicit residual/tangent comparison for the next finite design. Existing primary output units, fixed-alpha/mask/query rules remain. This is a repaired candidate, not a fitted gain or a final mainline choice.
+
+Only constructed local checks for the new path (<=120CPU-seconds, no real second run). Exact executed model0.4 is preserved at archive/20261014_count_development_v04/model.py before editing the active module; all other run01 source paths remain bound by the frozen config. Preserve raw arrays/models outside Git. Record actual source diagnosis, equations/code/checks and next task in PLAN/STATE; no presentation or additional approval loop.

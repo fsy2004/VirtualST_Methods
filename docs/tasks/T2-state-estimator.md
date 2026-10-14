@@ -1,9 +1,9 @@
 # T2-state-estimator
 
-Status: Prototype implemented;18operator/model constructed checks pass
+Status: Count/untied controls implemented;0.4negative result;0.5residual prototype checked
 Category: method
-Blocked by: Real-run T0/T1 for efficacy
+Blocked by: None for explicit/tangent source construction
 
-Implemented: baseline-centered same-decoder count moments, local SPD curvature preconditioner, sparse diagonal graph/exact skew, matrix-free Newton-GMRES/-F descent fallback and first-order implicit transpose adjoint. infer/query reuses the canonical state. Solver options/fit ancestry persist; numerical limits fail explicitly.
+Output: Same-decoder centered count moments, independent centered softplus control, sparse diagonal graph/exact skew, localSPD Newton/right-GMRES, -F fallback and implicit transpose gradients.0.4real result has no useful increment over nonlinearMLP; preserve it.0.5anchors the count residual around a nonlinear image base; spatial terms act only on the residual. Zero-map base output/gradient preservation and nonzero-drive finite differences/shared queries pass constructed checks.
 
-Evidence: experiments/COUNT_OPERATOR_20261014/behavior_checks_final.txt; manifests/count_operator_implementation_20261014.json; focused static review knowledge/count_operator_review_20261014.md. Covers nonlinear coefficient finite differences, independent tiny Jacobian/linear reductions, transpose, missing/zero, query and state persistence behavior. No real-data fitted gain or production GPU benchmark. Generic MON/MIGNN control remains to implement at T3.
+Next: implement an explicit residual and a local Fisher-block tangent with the same compact3Kdrive and nonlinear base. The tangent is a block approximation, not the full graph/skew tangent. Count total work. Source/math/review pointers: knowledge/count_residual_repair_20261014.md and manifests/count_development_20261014.json. Ordinary softplus transfer is now implemented, not a published MON/MIGNN reproduction.

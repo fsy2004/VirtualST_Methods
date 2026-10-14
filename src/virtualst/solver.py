@@ -1,4 +1,4 @@
-"""Observation-tied count roots and first-order implicit differentiation.
+"""Count-moment roots, untied monotone controls and implicit differentiation.
 
 No dense NK-by-NK matrix is formed. Numerical failures are explicit; residual
 bounds refer to the model root, not biological prediction error.
@@ -55,6 +55,26 @@ def _rate(log_mean):
     return log_mean.exp()
 
 
+def _probability(logit):
+    if not torch.isfinite(logit).all():
+        raise SolveFailure('nonfinite softplus argument')
+    return logit.sigmoid()
+
+
+def _validate_geometry(geometry):
+    if geometry not in ('count', 'softplus'):
+        raise ValueError('geometry must be count or softplus')
+
+
+def _local_curvature(z, loading, beta, geometry):
+    _validate_geometry(geometry)
+    argument = z @ loading.T + beta
+    if geometry == 'count':
+        return _rate(argument)
+    probability = _probability(argument)
+    return probability * (1 - probability)
+
+
 def spatial_apply(z, edges, conductance):
     """Undirected diagonal-block graph Laplacian; one row per edge."""
     out = torch.zeros_like(z)
@@ -66,9 +86,15 @@ def spatial_apply(z, edges, conductance):
 
 
 def count_residual(z, drive, loading, beta, conductance, skew, mu, alpha, edges,
-                   *, centered=True):
+                   *, centered=True, geometry='count'):
+    """Common root; softplus uses independent directions/offsets as loading/beta."""
+    _validate_geometry(geometry)
     change = z @ loading.T
-    if centered:
+    if geometry == 'softplus':
+        moments = _probability(beta + change)
+        if centered:
+            moments = moments - _probability(beta)
+    elif centered:
         # Stable exp(beta+change)-exp(beta), including change=0 gradients.
         # Multiplying change*phi first avoids large*large intermediate overflow.
         magnitude = change.abs()
@@ -81,23 +107,25 @@ def count_residual(z, drive, loading, beta, conductance, skew, mu, alpha, edges,
     out = mu * z + (moments * alpha) @ loading
     out = out + spatial_apply(z, edges, conductance) + z @ skew.T - drive
     if not torch.isfinite(out).all():
-        raise SolveFailure('nonfinite count residual')
+        raise SolveFailure(f'nonfinite {geometry} residual')
     return out
 
 
 def jacobian_apply(v, z, loading, beta, conductance, skew, mu, alpha, edges,
-                   *, transpose=False):
-    rates = _rate(z @ loading.T + beta)
+                   *, transpose=False, geometry='count'):
+    rates = _local_curvature(z, loading, beta, geometry)
     out = mu * v + ((v @ loading.T) * rates * alpha) @ loading
     out = out + spatial_apply(v, edges, conductance)
     return out + (v @ skew if transpose else v @ skew.T)
 
 
-def _preconditioner(z, loading, beta, conductance, mu, alpha, edges, enabled):
+def _preconditioner(z, loading, beta, conductance, mu, alpha, edges, enabled,
+                    *, geometry='count'):
+    _validate_geometry(geometry)
     if not enabled:
         return lambda v: v
     n, k = z.shape
-    rates = _rate(z @ loading.T + beta) * alpha
+    rates = _local_curvature(z, loading, beta, geometry) * alpha
     blocks = torch.einsum('ng,gk,gl->nkl', rates, loading, loading)
     diagonal = torch.ones_like(z) * mu
     if edges.numel():
@@ -199,10 +227,10 @@ def _validate(drive, loading, beta, conductance, skew, mu, alpha, edges):
 
 
 def _forward_solve(drive, loading, beta, conductance, skew, mu, alpha, edges,
-                   options, centered):
+                   options, centered, geometry):
     z = torch.zeros_like(drive)
     args = (drive, loading, beta, conductance, skew, mu, alpha, edges)
-    residual = count_residual(z, *args, centered=centered)
+    residual = count_residual(z, *args, centered=centered, geometry=geometry)
     initial = _norm(residual)
     tolerance = options.atol + options.rtol * initial
     if not math.isfinite(tolerance):
@@ -214,13 +242,14 @@ def _forward_solve(drive, loading, beta, conductance, skew, mu, alpha, edges,
             return z, dict(converged=True, newton_steps=step, residual=size,
                            tolerance=tolerance, state_error_bound=size/float(mu),
                            initial_residual=initial, history=history,
-                           preconditioned=options.precondition, centered=centered)
+                           preconditioned=options.precondition, centered=centered,
+                           geometry=geometry)
         if step == options.newton_steps:
             break
         pre = _preconditioner(z, loading, beta, conductance, mu, alpha, edges,
-                              options.precondition)
+                              options.precondition, geometry=geometry)
         apply = lambda v: jacobian_apply(v, z, loading, beta, conductance,
-                                         skew, mu, alpha, edges)
+                                         skew, mu, alpha, edges, geometry=geometry)
         direction, linear = gmres(apply, -residual, pre,
                                  rtol=options.linear_rtol, atol=options.linear_atol,
                                  max_steps=options.gmres_steps, restart=options.restart)
@@ -238,7 +267,8 @@ def _forward_solve(drive, loading, beta, conductance, skew, mu, alpha, edges,
             for backtrack in range(options.backtracks):
                 trial = z + damping * direction
                 try:
-                    trial_residual = count_residual(trial, *args, centered=centered)
+                    trial_residual = count_residual(trial, *args, centered=centered,
+                                                    geometry=geometry)
                     trial_size = _norm(trial_residual)
                 except SolveFailure:
                     trial_size = math.inf
@@ -259,12 +289,13 @@ def _forward_solve(drive, loading, beta, conductance, skew, mu, alpha, edges,
 class _ImplicitCountRoot(torch.autograd.Function):
     @staticmethod
     def forward(ctx, drive, loading, beta, conductance, skew, mu, alpha, edges,
-                options, centered, report):
+                options, centered, geometry, report):
         _validate(drive, loading, beta, conductance, skew, mu, alpha, edges)
         z, diagnostics = _forward_solve(drive, loading, beta, conductance, skew,
-                                       mu, alpha, edges, options, centered)
+                                       mu, alpha, edges, options, centered, geometry)
         ctx.save_for_backward(z, drive, loading, beta, conductance, skew, mu, alpha, edges)
         ctx.options, ctx.centered, ctx.report = options, centered, report
+        ctx.geometry = geometry
         report.update(diagnostics)
         return z
 
@@ -275,9 +306,10 @@ class _ImplicitCountRoot(torch.autograd.Function):
         o = ctx.options
         with torch.no_grad():
             pre = _preconditioner(z, loading, beta, conductance, mu, alpha,
-                                  edges, o.precondition)
+                                  edges, o.precondition, geometry=ctx.geometry)
             apply = lambda v: jacobian_apply(v, z, loading, beta, conductance,
-                                             skew, mu, alpha, edges, transpose=True)
+                                             skew, mu, alpha, edges, transpose=True,
+                                             geometry=ctx.geometry)
             adjoint, diag = gmres(apply, grad_z, pre, rtol=o.linear_rtol,
                                   atol=o.linear_atol, max_steps=o.gmres_steps,
                                   restart=o.restart)
@@ -287,13 +319,13 @@ class _ImplicitCountRoot(torch.autograd.Function):
                 raise SolveFailure(f'adjoint work limit: {diag}')
         original = (drive, loading, beta, conductance, skew, mu, alpha)
         active_indices = [i for i in range(7) if ctx.needs_input_grad[i]]
-        gradients = [None] * 11
+        gradients = [None] * 12
         if active_indices:
             with torch.enable_grad():
                 copies = [t.detach().requires_grad_(i in active_indices)
                           for i, t in enumerate(original)]
                 residual = count_residual(z.detach(), *copies, edges,
-                                          centered=ctx.centered)
+                                          centered=ctx.centered, geometry=ctx.geometry)
                 partials = (torch.autograd.grad(residual,
                     [copies[i] for i in active_indices], grad_outputs=-adjoint,
                     allow_unused=True) if residual.requires_grad else [None] * len(active_indices))
@@ -303,14 +335,18 @@ class _ImplicitCountRoot(torch.autograd.Function):
 
 
 def solve_count_state(drive, loading, beta, conductance, skew, mu, alpha, edges,
-                      *, options=None, centered=True):
-    """Return the common anchor-defined state and forward/adjoint diagnostics.
+                      *, options=None, centered=True, geometry='count'):
+    """Return the common state and forward/adjoint diagnostics.
 
     Centered form uses b_total=drive+Q^T(alpha*exp(beta)); the original uncentered
-    equation is available for exact equivalence checks. First-order gradients
-    only. Coefficients are functions of lawful H, fixed with respect to z.
+    equation is available for exact equivalence checks. geometry='softplus' is
+    an untied generic monotone control: loading/beta are independent directions
+    and offsets, with sigmoid moment differences and logistic curvature. Its
+    output count decoder belongs to the caller, not this state geometry.
+    First-order gradients only; coefficients are fixed with respect to z.
     """
     report = {}
     z = _ImplicitCountRoot.apply(drive, loading, beta, conductance, skew, mu,
-                                alpha, edges, options or SolverOptions(), centered, report)
+                                alpha, edges, options or SolverOptions(), centered,
+                                geometry, report)
     return z, report

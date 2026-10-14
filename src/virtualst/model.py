@@ -6,7 +6,12 @@ import json
 import torch
 
 from .observation import ImageCase, CountObservation, FeatureScaler, native_count_score
-from .solver import SolverOptions, solve_count_state
+from .solver import SolverOptions, solve_count_state, _preconditioner
+
+
+_RESIDUAL_FAMILIES = ('residual_explicit', 'residual_tangent', 'residual_state')
+_ROOT_FAMILIES = ('state', 'monotone', 'residual_state')
+_EDGE_FAMILIES = (*_ROOT_FAMILIES, 'residual_tangent')
 
 
 @dataclass
@@ -48,6 +53,8 @@ class CountQueryEstimator(torch.nn.Module):
     family='direct_mlp': nonlinear explicit control on the same image inputs.
     family='monotone': independent softplus potential, same count output decoder.
     family='residual_state': count correction around an inherited nonlinear base.
+    family='residual_explicit': explicit correction around that same base.
+    family='residual_tangent': local Fisher-block correction, not a full-graph tangent.
     Direct controls receive graph-aggregated image context too. Parameter counts
     are reported; a matched tuning/capacity schedule is a later run contract.
     """
@@ -56,7 +63,7 @@ class CountQueryEstimator(torch.nn.Module):
                  mu=1., adapter_bound=.1, spatial_bound=.25, skew_bound=.1,
                  context_bound=1., hidden_width=32, options=None):
         super().__init__()
-        if family not in ('state', 'direct', 'direct_mlp', 'monotone', 'residual_state'):
+        if family not in ('state', 'direct', 'direct_mlp', 'monotone', *_RESIDUAL_FAMILIES):
             raise ValueError('unknown estimator family')
         if descriptors.ndim != 2 or descriptors.shape[0] != len(gene_ids) or not torch.isfinite(descriptors).all():
             raise ValueError('finite gene-by-program descriptors required')
@@ -92,7 +99,7 @@ class CountQueryEstimator(torch.nn.Module):
         self.scaler = FeatureScaler(feature_width, dtype=dtype).to(device)
         # Local, section and graph-averaged image context; shared by all families.
         width = 3 * feature_width
-        self.drive = None if family in ('direct_mlp','residual_state') else torch.nn.Linear(width, k, dtype=dtype, device=device)
+        self.drive = None if family in ('direct_mlp', *_RESIDUAL_FAMILIES) else torch.nn.Linear(width, k, dtype=dtype, device=device)
         if self.drive is not None:
             torch.nn.init.zeros_(self.drive.weight)
             torch.nn.init.zeros_(self.drive.bias)
@@ -100,21 +107,22 @@ class CountQueryEstimator(torch.nn.Module):
         self.intercept = torch.nn.Parameter(torch.zeros(len(gene_ids), dtype=dtype, device=device))
         self.context_gene = torch.nn.Parameter(torch.zeros(k, len(gene_ids), dtype=dtype, device=device))
         self.context_projection = torch.nn.Linear(feature_width, k, bias=False, dtype=dtype, device=device)
-        if family in ('state', 'monotone', 'residual_state'):
+        if family in _EDGE_FAMILIES:
             self.edge_logit = torch.nn.Parameter(torch.tensor(-2., dtype=dtype, device=device))
+        if family in _ROOT_FAMILIES:
             self.skew_raw = torch.nn.Parameter(torch.zeros(k, k, dtype=dtype, device=device))
             if family == 'monotone':
                 self.potential_directions = torch.nn.Parameter(2 * self.descriptors[self.anchor_index].clone())
                 self.potential_offset = torch.nn.Parameter(torch.zeros(len(anchor_genes), dtype=dtype, device=device))
                 self.register_buffer('potential_weights', self.alpha.clone())
-        if family in ('direct_mlp','residual_state'):
+        if family in ('direct_mlp', *_RESIDUAL_FAMILIES):
             self.explicit = torch.nn.Sequential(
                 torch.nn.Linear(width, hidden_width, dtype=dtype, device=device),
                 torch.nn.GELU(),
                 torch.nn.Linear(hidden_width, k, dtype=dtype, device=device))
             torch.nn.init.zeros_(self.explicit[-1].weight)
             torch.nn.init.zeros_(self.explicit[-1].bias)
-        if family == 'residual_state':
+        if family in _RESIDUAL_FAMILIES:
             self.residual_drive = torch.nn.Linear(3*k, k, dtype=dtype, device=device)
             torch.nn.init.zeros_(self.residual_drive.weight)
             torch.nn.init.zeros_(self.residual_drive.bias)
@@ -159,7 +167,7 @@ class CountQueryEstimator(torch.nn.Module):
     def infer(self, image: ImageCase):
         """Solve once; any subsequent gene subset reads this common state."""
         h, context, neighbor, drive, loading, beta = self._image_terms(image)
-        if self.family == 'residual_state':
+        if self.family in _RESIDUAL_FAMILIES:
             base_state = self.explicit(torch.cat((h, context.expand_as(h), neighbor),1))
             base_context = base_state.mean(0,keepdim=True).expand_as(base_state)
             base_neighbor = torch.zeros_like(base_state)
@@ -173,10 +181,11 @@ class CountQueryEstimator(torch.nn.Module):
             drive=self.residual_drive(torch.cat((base_state,base_context,base_neighbor),1)) @ self.drive_transform.T
             # Only anchor base means enter the root; retain compact base_state
             # for later queries instead of materializing an N-by-G base field.
-        if self.family in ('state', 'monotone','residual_state'):
+        if self.family in _EDGE_FAMILIES:
             i, j = image.edges.unbind(1)
             similarity = torch.exp(-((h[i] - h[j])**2).mean(1, keepdim=True))
             conductance = (self.spatial_bound * self.edge_logit.sigmoid() * similarity).expand(-1, drive.shape[1])
+        if self.family in _ROOT_FAMILIES:
             skew = self.skew_bound * (self.skew_raw.tanh() - self.skew_raw.T.tanh()) / 2
             if self.family in ('state','residual_state'):
                 directions, offset, alpha = loading[self.anchor_index], beta[:, self.anchor_index], self.alpha
@@ -190,14 +199,33 @@ class CountQueryEstimator(torch.nn.Module):
                 offset, conductance, skew, self.mu, alpha,
                 image.edges, options=self.options, centered=True,
                 geometry='count' if self.family in ('state','residual_state') else 'softplus')
-            if self.family == 'residual_state':
-                diagnostics['correction_state_norm']=float(z.detach().norm())
-                z=base_state+z
+        elif self.family == 'residual_tangent':
+            directions = loading[self.anchor_index]
+            offset = beta[:, self.anchor_index] + base_state @ directions.T
+            # Local diagonal blocks at delta=0: no off-node transport or skew.
+            local_solve = _preconditioner(torch.zeros_like(drive), directions, offset,
+                conductance, self.mu, self.alpha, image.edges, True)
+            z = local_solve(drive)
+            diagnostics = dict(converged=True, numerical_root=False,
+                local_fisher_tangent=True, full_graph_tangent=False,
+                local_factorizations=len(h), local_block_solves=len(h))
+        elif self.family == 'residual_explicit':
+            z = drive / self.mu
+            diagnostics = dict(converged=True, numerical_root=False,
+                               residual_method='explicit')
         else:
             z = drive / self.mu
             if self.family == 'direct_mlp':
                 z = z + self.explicit(torch.cat((h, context.expand_as(h), neighbor), 1))
             diagnostics = dict(converged=True, numerical_root=False)
+        if self.family in _RESIDUAL_FAMILIES:
+            correction_norm = float(z.detach().norm())
+            if not torch.isfinite(z).all() or not math.isfinite(correction_norm):
+                raise FloatingPointError('nonfinite residual correction')
+            diagnostics['correction_state_norm'] = correction_norm
+            z = base_state + z
+            if not torch.isfinite(z).all():
+                raise FloatingPointError('nonfinite total predictive state')
         return QueryState(image.case_id, image.support_ids, z, loading, beta,
                           diagnostics, id(self), self._versions(), self.options)
 
@@ -210,10 +238,12 @@ class CountQueryEstimator(torch.nn.Module):
             raise ValueError('unique queries from the fixed gene universe required')
         index = [self.gene_ids.index(g) for g in queries]
         eta = inferred.state @ inferred.loading[index].T + inferred.beta[:, index]
+        if not torch.isfinite(eta).all():
+            raise FloatingPointError('nonfinite queried log mean')
         diagnostics = dict(converged=inferred.diagnostics['converged'],
                            solver=inferred.diagnostics,
                            solver_options=asdict(inferred.solver_options))
-        if self.family in ('state', 'monotone','residual_state'):
+        if self.family in _ROOT_FAMILIES:
             diagnostics['max_log_mean_numerical_error_bound'] = (
                 float(inferred.loading[index].detach().norm(dim=1).max()) * inferred.diagnostics['state_error_bound'])
         return Prediction(inferred.case_id, inferred.support_ids, queries, eta,
@@ -230,7 +260,10 @@ class CountQueryEstimator(torch.nn.Module):
         return dict(**self._current_contract(), fit_groups=self.scaler.fit_groups,
                     parameters=sum(p.numel() for p in self.parameters()),
                     trainable_parameters=sum(p.numel() for p in self.parameters() if p.requires_grad),
-                    state_geometry={'state':'count','monotone':'softplus','residual_state':'base-anchored count residual'}.get(self.family, 'explicit'),
+                    state_geometry={'state':'count','monotone':'softplus',
+                        'residual_state':'base-anchored count residual',
+                        'residual_explicit':'base-anchored explicit residual',
+                        'residual_tangent':'base-anchored local Fisher-block tangent'}.get(self.family, 'explicit'),
                     centered_count_moments=self.family in ('state','residual_state'))
 
     @torch.no_grad()
@@ -240,19 +273,46 @@ class CountQueryEstimator(torch.nn.Module):
         This is a representable baseline and gradient-path identity, not a
         guarantee of held-out improvement after learning a correction.
         """
-        if self.family != 'residual_state' or base.family != 'direct_mlp':
-            raise ValueError('residual_state and a direct_mlp base required')
+        if self.family not in _RESIDUAL_FAMILIES or base.family != 'direct_mlp':
+            raise ValueError('a residual family and a direct_mlp base required')
         keys=('gene_ids','anchor_genes','assay','support','prior_source','prior_fit_groups',
               'hidden_width','feature_width','adapter_bound','context_bound','mu')
         if any(self._current_contract()[k] != base._current_contract()[k] for k in keys):
             raise ValueError('base observation/prior/architecture contract differs')
+        if self.descriptors.shape != base.descriptors.shape or not base.scaler.fit_groups:
+            raise ValueError('compatible latent dimensions and fitted base preprocessing required')
         target=self.state_dict()
-        for key,value in base.state_dict().items():
-            if key != '_extra_state' and key in target:
-                target[key].copy_(value)
+        source={key:value for key,value in base.state_dict().items() if key != '_extra_state'}
+        # Validate every copy first, so an incompatible base cannot half-update us.
+        for key,value in source.items():
+            if (key not in target or target[key].shape != value.shape
+                    or target[key].dtype != value.dtype or target[key].device != value.device):
+                raise ValueError('base tensor shape/dtype/device differs: '+key)
+            if value.is_floating_point() and not torch.isfinite(value).all():
+                raise ValueError('nonfinite base tensor: '+key)
+        for key,value in source.items():
+            target[key].copy_(value)
         self.scaler.fit_groups=base.scaler.fit_groups
         self.residual_drive.weight.zero_()
         self.residual_drive.bias.zero_()
+
+    def configure_residual_training(self):
+        """Freeze the inherited base; return the residual trainable-name tuple.
+
+        Call again after loading a model: state_dict persists values, not
+        requires_grad flags or optimizer history. The common inherited drive
+        transform is unchanged. No parameter in the base remains trainable.
+        """
+        if self.family not in _RESIDUAL_FAMILIES:
+            raise ValueError('a residual family is required for residual-only training')
+        names = []
+        for name, parameter in self.named_parameters():
+            active = name.startswith('residual_drive.') or name in ('edge_logit', 'skew_raw')
+            parameter.requires_grad_(active)
+            parameter.grad = None
+            if active:
+                names.append(name)
+        return tuple(names)
 
     def get_extra_state(self):
         return dict(contract=self._current_contract(), fit_groups=self.scaler.fit_groups)

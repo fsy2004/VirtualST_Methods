@@ -1,9 +1,7 @@
 # T2-state-estimator
 
-Status: Count/untied controls implemented;0.4negative result;0.5residual prototype checked
+Status: 0.6controls checked/evaluated;0.7native-score component implemented
 Category: method
-Blocked by: None for explicit/tangent source construction
+Blocked by: None for integratedestimator source
 
-Output: Same-decoder centered count moments, independent centered softplus control, sparse diagonal graph/exact skew, localSPD Newton/right-GMRES, -F fallback and implicit transpose gradients.0.4real result has no useful increment over nonlinearMLP; preserve it.0.5anchors the count residual around a nonlinear image base; spatial terms act only on the residual. Zero-map base output/gradient preservation and nonzero-drive finite differences/shared queries pass constructed checks.
-
-Next: implement an explicit residual and a local Fisher-block tangent with the same compact3Kdrive and nonlinear base. The tangent is a block approximation, not the full graph/skew tangent. Count total work. Source/math/review pointers: knowledge/count_residual_repair_20261014.md and manifests/count_development_20261014.json. Ordinary softplus transfer is now implemented, not a published MON/MIGNN reproduction.
+score_residual_prior.py learns count-score lowrankdirections with per-gene statistics/column-major Kroneckernormals;5constructedchecks. Next integrate separateeta0+PhiUV.T, fixedlearning choices and fittedstate. Implicitresponse has no uniqueusefulincrement in0.6; cheap knownroute remains eligible.

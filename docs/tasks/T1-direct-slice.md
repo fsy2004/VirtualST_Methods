@@ -1,9 +1,7 @@
 # T1-direct-slice
 
-Status: Cached image/native adapter and direct controls implemented/exercised
-Category: engineering
-Blocked by: None for current cached cohort
+Status: Cohort/base/residual persistence complete for0.6;separate0.7decoder pending
+Category: method
+Blocked by: T2sourcecomponent complete
 
-Output: Bounded hash/header/no-pickle cohort loader, immutable support IDs/native graph, separate truth intake, direct and nonlinear neighborhood controls, full prediction/model persistence. All first real ordered fields persisted before evaluation; summary/source pins in manifests/count_development_20261014.json. Old transformed marker targets are absent.
-
-Next engineering dependency is common nonlinear-base persistence for0.5explicit/tangent/implicit residual controls. Keep source/fitting ancestry and exact scaling/loading/intercept/base weights identical. Reusing a favored run01checkpoint is adaptive, and additional residual-stage fitting must be matched across controls.
+0.6base tensors exact afterfit/reload and oldfields differ0;20fieldsbeforetruth. Next add separately persistedbase/readout and learnedU/Vresidual with consistentfixed-universequeries, notreplaceQ_base.

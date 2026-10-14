@@ -1,0 +1,204 @@
+{
+  "schema": "virtualst.residual_development_config.v1",
+  "date": "2026-10-14",
+  "status": "FROZEN_BEFORE_THIS_REAL_INTAKE",
+  "base_commit": "2fd5f15d5b838782241063a4e127d0e8a6cc2965",
+  "protocol": {
+    "path": "protocols/RESIDUAL_DEVELOPMENT_20261014_v001.md",
+    "bytes": 6496,
+    "sha256": "1748ed60db5ceb12aeabbd65738015f63e0a97a2c1b4cae812b78040982c484b"
+  },
+  "contract": {
+    "path": "knowledge/native_count_contract_20261014.json",
+    "bytes": 36507,
+    "sha256": "07108ca418849d6d7d2ceeda847e0b68821ec9a4d0e4b02c99267f08ea410d58"
+  },
+  "parent_config": {
+    "path": "experiments/COUNT_DEVELOPMENT_20261014/config_v001.json",
+    "bytes": 4087,
+    "sha256": "6adf2476a7a8b8689776ef6cfdd23671973b806e55f312779ffb296e6df5a085"
+  },
+  "parent_panel": {
+    "path": "work/count_development_20261014/run01/panel_before_counts.json",
+    "bytes": 2447,
+    "sha256": "8e714c8c6715f3559d2c46d4c16386759017a4f03dbf55b3da8b0dd3d6dfebbc"
+  },
+  "parent_result": {
+    "path": "work/count_development_20261014/run01/result.json",
+    "bytes": 121204,
+    "sha256": "41d834d4ba0442f2d029c736f2a1054c458844e52bbe8de3cc8b200158eefb2f"
+  },
+  "parent_prior": {
+    "path": "work/count_development_20261014/run01/training_prior.npz",
+    "bytes": 11941,
+    "sha256": "c8cec9eb9bb9e75b14a2a2525368e7d4c5e5df600294a46d6596e37031a9d630"
+  },
+  "base_checkpoint": {
+    "path": "work/count_development_20261014/run01/direct_mlp_model.npz",
+    "bytes": 224570,
+    "sha256": "894239d3f1c5a437c725d08ff7aa89c6a99d11ae29cb419a0262dfb2d4beca13"
+  },
+  "historical_base_fit_seconds": 6.871221299999888,
+  "base_fields": [
+    {
+      "case": "E1",
+      "path": "work/count_development_20261014/run01/direct_mlp_E1.npz",
+      "bytes": 1188783,
+      "sha256": "6e354bf005762be8066bbc776f0514e137778c50945935ef43a8775a02f8f94e"
+    },
+    {
+      "case": "F1",
+      "path": "work/count_development_20261014/run01/direct_mlp_F1.npz",
+      "bytes": 1394289,
+      "sha256": "40137499cd622ebe75971fe2cf777c4b40f5a815d8a755bfcec305ff1a26efc2"
+    },
+    {
+      "case": "G2",
+      "path": "work/count_development_20261014/run01/direct_mlp_G2.npz",
+      "bytes": 942358,
+      "sha256": "8146db5c5a20b950d3d4bf50297a36bff832cc0eb20a3c75a7e1033a59c1cf60"
+    },
+    {
+      "case": "H1",
+      "path": "work/count_development_20261014/run01/direct_mlp_H1.npz",
+      "bytes": 1234870,
+      "sha256": "cb3a36e769c46937e4738b5cbb85ef7f5c33771e7b75da5a9958d73bd9c3d81a"
+    }
+  ],
+  "code_pins": [
+    {
+      "path": "src/virtualst/__init__.py",
+      "bytes": 83,
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/cohort.py",
+      "bytes": 15722,
+      "sha256": "2717871936f8a41c587f93a4844030b8bdf5815ab65b1b6158278a38827faa02"
+    },
+    {
+      "path": "src/virtualst/data.py",
+      "bytes": 8307,
+      "sha256": "fb95273be3feb02a1f6f150148cd3a22e760f182ad9ff64d7c6bb065ba55bc67"
+    },
+    {
+      "path": "src/virtualst/development.py",
+      "bytes": 19113,
+      "sha256": "9eac1f0ea13a9b867c1d1ee90b144b80b189e780319fe585a53f58a6d8934b43"
+    },
+    {
+      "path": "src/virtualst/model.py",
+      "bytes": 23486,
+      "sha256": "fec046c8ac952c9e241920e8fe0623b696269c8722369954beac4b78272edaba"
+    },
+    {
+      "path": "src/virtualst/observation.py",
+      "bytes": 5882,
+      "sha256": "119dd3464a6cb2ed4e5bf780cfffe9946f2db0712515bf8cf0c627b0eca2d2e3"
+    },
+    {
+      "path": "src/virtualst/residual_development.py",
+      "bytes": 17946,
+      "sha256": "62a64c765044c026f633ecb2cc17d3375984bf2a0c016c12013d8a3954181da9"
+    },
+    {
+      "path": "src/virtualst/solver.py",
+      "bytes": 16347,
+      "sha256": "9d1ec8f46a09e6fa5257d4460291998a2586ee76802ea08d5ac45ab19f98cf63"
+    }
+  ],
+  "test_pins": [
+    {
+      "path": "tests/test_virtualst_cohort.py",
+      "bytes": 12054,
+      "sha256": "2cba736b843cd20363c8339bcd3984622b15e2890dd16c2f38c0599818593c8c"
+    },
+    {
+      "path": "tests/test_virtualst_data.py",
+      "bytes": 6752,
+      "sha256": "d0cd29d58287cbaaf78a689a79c369e8cb0b4c4d44dd60ad06d187ac5e26b049"
+    },
+    {
+      "path": "tests/test_virtualst_development.py",
+      "bytes": 4720,
+      "sha256": "d552284afbbb89a80d95365828b311353a9adec54bf548359718090db81c2b30"
+    },
+    {
+      "path": "tests/test_virtualst_operator.py",
+      "bytes": 14303,
+      "sha256": "88583efc9e5dbdee65528bc2cbbf25439288427163d333b06b6aa9f7ab634186"
+    },
+    {
+      "path": "tests/test_virtualst_residual.py",
+      "bytes": 3785,
+      "sha256": "44e6cc4174594abcc496b4258e53851684b900ecb62c54e0a85019f7b99e5c90"
+    },
+    {
+      "path": "tests/test_virtualst_residual_controls.py",
+      "bytes": 10360,
+      "sha256": "72acb53964db35e2e86a2eadc00b2088093609c89ccf0d36597984da735b11b5"
+    },
+    {
+      "path": "tests/test_virtualst_residual_development.py",
+      "bytes": 4109,
+      "sha256": "42c323f67d0844efb830e4ad85215dc66c1e1c900de3c8a15b02089ed64dca8c"
+    },
+    {
+      "path": "tests/test_virtualst_softplus.py",
+      "bytes": 8439,
+      "sha256": "3af0845a3ec63ac8acf528a01902db189206e4db3b50af079b666f6ac27ae35f"
+    }
+  ],
+  "constructed_checks": {
+    "path": "work/residual_development_20261014/constructed_checks.txt",
+    "bytes": 10543,
+    "sha256": "fbc5b3e700a883ef592626bad85739a7123b75719b7d3e84fa350b8e8389bfde"
+  },
+  "output": "work/residual_development_20261014/run01",
+  "seed": 20261014,
+  "arms": [
+    "residual_explicit",
+    "residual_tangent",
+    "residual_state"
+  ],
+  "fit_sections": [
+    "A1",
+    "B1",
+    "C1",
+    "D1"
+  ],
+  "eval_sections": [
+    "E1",
+    "F1",
+    "G2",
+    "H1"
+  ],
+  "genes": 128,
+  "anchors": 16,
+  "coordinates": 8,
+  "steps": 80,
+  "learning_rate": 0.0005,
+  "weight_decay": 0.001,
+  "gradient_clip": 10.0,
+  "arm_seconds": 180,
+  "total_seconds": 600,
+  "rss_bytes": 3221225472,
+  "output_bytes": 536870912,
+  "training_scope": "All inherited base tensors frozen;only residual_drive and usededge/skew parameters optimized;common identity drive_transform inherited from samebase.",
+  "scoring": {
+    "primary": "equal-source-group unweighted native Poisson deviance",
+    "secondary": [
+      "native count MSE",
+      "native graph count-difference MSE"
+    ],
+    "source_adaptive": true,
+    "base_selected_after_previous_outcomes": true,
+    "confirmation": false
+  },
+  "resources": "Installed local CPU float64/oneTorchthread;cachedfeatures/checkpoint/prior;no refit of base/prior;no new payload acquisition.",
+  "runtime": {
+    "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.22631-SP0"
+  },
+  "failure_rule": "No outcome-guided retry;one mechanical pre-evaluation repair maximum with originalfailed records preserved;no secondreal invocation after results."
+}

@@ -1,6 +1,8 @@
 # Image-conditioned tissue-state inference
 
-2026-10-14, design revision0.5. Current construction is a nonlinear image base plus anchored count/spatial residual (Section4.3); it is implemented and UNFITTED. Revision0.4's first fixed real run was negative versus the nonlinear explicit comparator. Section4.2 retains0.3centering ancestry; Section4.1 its uncentered predecessor and Section4 the generic family. The user retains final scientific mainline selection. Public paired data and rented computation remain the setting; no new molecular measurement or causal regulatory-network claim.
+2026-10-14, revision0.7source component. Two real adaptive comparisons found no unique useful implicit-solver increment. Current construction learns native-score/image-predictable residual directions around an independently frozen nonlinear image base (Section4.4). The0.6response controls remain implemented comparisons;0.5unfitted source and0.4negative are preserved. The0.7component is not yet integrated or fit on real data. User retains finalscientificmainline; publicpaireddata/rentedcompute/no newmeasurement remain the setting.
+
+Sections1-4.3 retain the count-operator lineage and its original rationale; Section4.4, PLAN and current result manifests govern the active score-residual frontier.
 
 ## 1. Problem and choice
 
@@ -123,7 +125,7 @@ Local constructed verification: 26 checks pass (18 operator/model +8 adapter/per
 
 Historical0.3checkpoint: the first recovered real adapter contract was knowledge/native_count_contract_20261014.md/.json: author-retained HER2ST count catalogue and already cached image embeddings. Exact raw/feature hashes, source groups and six missing count-row joins are recorded without decoding real numeric arrays. Preserve published zeros and mask unavailable rows/genes; no observed-library offset or new RNA QC. The release's filtering limits the target to retained catalogue/support. Those quantities were prospective at0.3; D165subsequently froze and executed them. This remains adaptive development, not independent confirmation.
 
-### 4.3 Anchored nonlinear-base residual: implemented, unfitted revision0.5
+### 4.3 Anchored nonlinear-base residual:0.5prototype and0.6comparison
 
 The completed0.4comparison in experiments/COUNT_DEVELOPMENT_20261014/summary_v001.json reports primary deviance0.840179 for count-tied state versus0.737185 for nonlinear explicit neighborhoodMLP, at4.70xMLPfit time. Constant wins both squared-error secondary outcomes. This result motivates preserving the nonlinear image path while learning a smaller observation-tied correction; it does not prove the cause or exclude improved known routes. Exact executed0.4model is archived; current source is later0.5.
 
@@ -140,6 +142,26 @@ Current source family='residual_state', with anchor_to_direct() for compatible n
 Three constructed tests verify exact nonconstant-base preservation, initial base-gradient identity/trainable residual head, and nonzero residual-drive finite differences/shared queries.52distinct suite checks passed before the final compact-query refinement; the3affected checks passed afterward. Nonzero base/Q chain correctness is also statically derived; the finite-difference test exercises residual bias, not every parameter. Source pins/logs: manifests/count_development_20261014.json. No0.5real fit.
 
 Next construct cheaper `delta_exp=d/mu` and local Fisher-block `delta_tan=P_i(0)^(-1)d_i` controls using an identical nonlinear base and residual drive. The block tangent omits off-node/skew transport. A future new finite design must match residual training opportunity and include base cost. The current development runner only executes0.4arms; no0.5efficacy comparison exists. Frozen old adverse evidence remains in place.
+
+### 4.4 Native-score residual coordinates: source-only0.7component
+
+The completed0.6comparison gives primarybase0.737185/explicit0.734449/localFisherblock0.734314/implicit0.734671. Both squared-error aggregates worsen after every residual; implicit costs more without a uniqueincrement. The base remainedexact;20fields precededtruth. The0.6localcount nonlinearity was weak in its actual operatingregime. Preserve this evidence and stop expanding that benchmark; it does not prove a field-wide failure or the cause of source transfer. Exact result: knowledge/residual_development_result_20261014.md.
+
+Change the learned object: use the native score and baseline curvature to learn image-predictable correction directions, rather than retaining log-count-variance coordinates. Freeze eta0(H), let mu0=exp(eta0) and t_ig=phi_i^T U v_g. Fit the local objective
+
+`J(U,V)=sum w*m*[0.5*mu0*t²-(Y-mu0)*t]+ridge*(||U||²+||V||²)/2`.
+
+Each source has equalmass, each section within source has equalmass, then observed nativecells withinsection haveequalweight. Missingcells remain excluded; storedzeros are active. For fixedV, precompute A_g=Phi.T diag(w*m*mu0_g)Phi and b_g=Phi.T(w*m*(Y_g-mu0_g)). Solve
+
+`[sum_g kron(v_g v_g.T,A_g)+ridgeI]vec_col(U)=sum_g v_g tensor b_g`,
+
+then update eachgene by `(U.T A_g U+ridgeI)v_g=U.T b_g`. Recover U with `solution.reshape(K,P).T`. Ustarts0, Vnonzero; usefixedsteps, explicitpositive ridge, finite/SPD failures. This avoids divisionbytinymeans and N*G*PK*PK tensors. P24/K8means a192normal system and8-by-8gene systems; these are dimensions, not measured realfitcost.
+
+The implemented fit_score_residual_prior accepts only supplied fittingcases/phi/frozenbaseoutputs/initialV, returns U,V, logcorrectionpredict(phi), exactgene/assay/support/base/fittingancestry and blockobjectivehistory. It performs noI/O/featureselection/whitening/tuning/nonlinearroot.5constructed checks include independentdenseobserved-cellQR reference, exactcolumnorder, conditionalobjective descent, observedzero/missingNaN, source/section/cellweighting/replication and failures. Current source/tests are pinned in manifests/residual_development_20261014.json. No0.7realfit.
+
+Keep the output `eta=eta0+phi U V_res.T`. OriginalQ_base/a/intercepts/scaler defineeta0 independently. Replacing the current sharedbase descriptors withV_res generallychangeseta0 and breaksbasepreservation. A future completeestimator must own separatequeryreadouts and purefittedstatepersistence. Initially retain the same lawfulimage-onlyresidualinputs to isolatecoordinatelearning; declarefitting-onlyfeature/ridge/init/rank/steps/damping/native-lossrefinement choices before any numericalprojectfit. Localquadraticblockdescent does not imply actualcountscore/heldoutimprovement; positiveconditionalridge does not make thebilinearfactorproblem globallyconvex.
+
+This is a Newton/reduced-rank improvement of knownroutes, not a newgeneraltheorem. Strong reference is the samebase plus directnative-count lowrankresidual; implicitgeometry stays optional and mustearnitscost. Primaryancestry/selectedreading: knowledge/residual_theory_transfer_20261014.md. M2ORTsuggests a separateimage-informationcomplement; tangentmatchedcountgain changesresponsegeometry. Retainthosealternatives withoutsilentlycombiningthem in thiscompletedresult.
 
 ## 5. Native-count learning and differentiation
 
@@ -227,9 +249,9 @@ If a direct head or ordinary MIGNN matches the candidate at lower cost, the extr
 
 ## 9. Recommendation versus alternatives
 
-Prioritize the nonlinear-base residual repair in Section4.3 as the next source candidate after the0.4negative result. It changes finite-capacity learning while retaining the useful nonlinear image path and existing count-geometry foundations. D157 response geometry is the simpler fallback/control. Adaptive expression-risk fields remain the alternative if whole-pipeline compute becomes the primary bottleneck. Pure gene-graph addition, fixed program compression and a physical acquisition policy are not the present recommended core.
+Prioritize the native-score residual construction in Section4.4 after the0.6mixed comparison. Preserve the useful nonlinear imagebase and learn the correction directions; an implicit solver is optional. D157 response geometry is the simpler fallback/control. Adaptive expression-risk fields remain the alternative if whole-pipeline compute becomes the primary bottleneck. Pure gene-graph addition, fixed program compression and a physical acquisition policy are not the present recommended core.
 
-The original integration and first fixed discriminator are complete with no useful0.4tied increment. Immediate work is the0.5residual control/new finite-design slice in Section4.3. Broad benchmarks, multi-assay expansion, virtual knockout and cellular-resolution claims come after a useful model exists.
+The original integration and first fixed discriminator are complete with no useful0.4tied increment. Immediate work is separate-offset estimator/persistence/finitelearning integration for the0.7component in Section4.4. Broad benchmarks, multi-assay expansion, virtual knockout and cellular-resolution claims come after a useful model exists.
 
 Heterogeneous-panel training is the first planned capability extension: the same canonical state is supervised through different observed masks, rather than refitting a separate model/state definition for every panel. Begin with one audited panel to construct the estimator; add a declared missing-panel condition in the first small discriminator if the public data support it. Missingness depending on unobserved counts needs an explicit selection model. A gene never measured in any training source has no automatically identified gene-specific scale.
 

@@ -1,0 +1,479 @@
+{
+  "schema": "virtualst.residual_development_summary.v1",
+  "date": "2026-10-14",
+  "version": "0.6",
+  "status": "COMPLETE",
+  "frozen_config": {
+    "path": "experiments/RESIDUAL_DEVELOPMENT_20261014/config_v001.json",
+    "bytes": 7054,
+    "sha256": "ecccd8fc3441e01d7c0168fcd0f2604da9437b8711453d923a253633c3877154"
+  },
+  "means": {
+    "residual_explicit": {
+      "poisson_deviance": 0.7344491285840155,
+      "count_mse": 0.9510116057770417,
+      "graph_difference_mse": 0.5354289190199067
+    },
+    "residual_tangent": {
+      "poisson_deviance": 0.7343137597502803,
+      "count_mse": 0.9466319138724086,
+      "graph_difference_mse": 0.5348998173654359
+    },
+    "residual_state": {
+      "poisson_deviance": 0.7346713260164532,
+      "count_mse": 0.9536492526092727,
+      "graph_difference_mse": 0.5354011325743069
+    },
+    "base": {
+      "poisson_deviance": 0.7371853171275927,
+      "count_mse": 0.9072176527842966,
+      "graph_difference_mse": 0.5301538472153837
+    },
+    "constant": {
+      "poisson_deviance": 0.7876552918997308,
+      "count_mse": 0.6610968695896772,
+      "graph_difference_mse": 0.48026152091280105
+    }
+  },
+  "per_case_metrics": [
+    {
+      "arm": "base",
+      "case_id": "E1",
+      "source_group": "STNET_HER2ST_BC23567",
+      "observed_cells": 74549,
+      "native_nodes": 587,
+      "poisson_deviance": 1.0621323023694849,
+      "count_mse": 1.6997718721167066,
+      "graph_difference_mse": 0.5647043113284088,
+      "observed_edge_gene_pairs": 277241
+    },
+    {
+      "arm": "base",
+      "case_id": "F1",
+      "source_group": "STNET_HER2ST_BC23810",
+      "observed_cells": 86375,
+      "native_nodes": 691,
+      "poisson_deviance": 0.7231375941540255,
+      "count_mse": 0.5643578611015042,
+      "graph_difference_mse": 0.5854905727654983,
+      "observed_edge_gene_pairs": 321625
+    },
+    {
+      "arm": "base",
+      "case_id": "G2",
+      "source_group": "STNET_HER2ST_BC23903",
+      "observed_cells": 58842,
+      "native_nodes": 467,
+      "poisson_deviance": 0.6063949929446925,
+      "count_mse": 0.5264800736441414,
+      "graph_difference_mse": 0.5762479315985426,
+      "observed_edge_gene_pairs": 215208
+    },
+    {
+      "arm": "base",
+      "case_id": "H1",
+      "source_group": "STNET_HER2ST_BC24044",
+      "observed_cells": 76625,
+      "native_nodes": 613,
+      "poisson_deviance": 0.557076379042168,
+      "count_mse": 0.8382608042748341,
+      "graph_difference_mse": 0.3941725731690851,
+      "observed_edge_gene_pairs": 285625
+    },
+    {
+      "arm": "constant",
+      "case_id": "E1",
+      "source_group": "STNET_HER2ST_BC23567",
+      "observed_cells": 74549,
+      "native_nodes": 587,
+      "poisson_deviance": 0.7969097420259746,
+      "count_mse": 0.6794507952039077,
+      "graph_difference_mse": 0.47327054800696866,
+      "observed_edge_gene_pairs": 277241
+    },
+    {
+      "arm": "constant",
+      "case_id": "F1",
+      "source_group": "STNET_HER2ST_BC23810",
+      "observed_cells": 86375,
+      "native_nodes": 691,
+      "poisson_deviance": 0.7463695789574214,
+      "count_mse": 0.567531263917326,
+      "graph_difference_mse": 0.572184998056743,
+      "observed_edge_gene_pairs": 321625
+    },
+    {
+      "arm": "constant",
+      "case_id": "G2",
+      "source_group": "STNET_HER2ST_BC23903",
+      "observed_cells": 58842,
+      "native_nodes": 467,
+      "poisson_deviance": 0.8005803166565661,
+      "count_mse": 0.7161082837984831,
+      "graph_difference_mse": 0.5697139511542322,
+      "observed_edge_gene_pairs": 215208
+    },
+    {
+      "arm": "constant",
+      "case_id": "H1",
+      "source_group": "STNET_HER2ST_BC24044",
+      "observed_cells": 76625,
+      "native_nodes": 613,
+      "poisson_deviance": 0.8067615299589612,
+      "count_mse": 0.6812971354389917,
+      "graph_difference_mse": 0.3058765864332604,
+      "observed_edge_gene_pairs": 285625
+    },
+    {
+      "arm": "residual_explicit",
+      "case_id": "E1",
+      "source_group": "STNET_HER2ST_BC23567",
+      "observed_cells": 74549,
+      "native_nodes": 587,
+      "poisson_deviance": 1.067296862868326,
+      "count_mse": 1.857312380479545,
+      "graph_difference_mse": 0.5780627381883626,
+      "observed_edge_gene_pairs": 277241
+    },
+    {
+      "arm": "residual_explicit",
+      "case_id": "F1",
+      "source_group": "STNET_HER2ST_BC23810",
+      "observed_cells": 86375,
+      "native_nodes": 691,
+      "poisson_deviance": 0.7221610204023892,
+      "count_mse": 0.5866060047813773,
+      "graph_difference_mse": 0.5887618054768909,
+      "observed_edge_gene_pairs": 321625
+    },
+    {
+      "arm": "residual_explicit",
+      "case_id": "G2",
+      "source_group": "STNET_HER2ST_BC23903",
+      "observed_cells": 58842,
+      "native_nodes": 467,
+      "poisson_deviance": 0.5999516024037306,
+      "count_mse": 0.5243110904366762,
+      "graph_difference_mse": 0.5800906328839295,
+      "observed_edge_gene_pairs": 215208
+    },
+    {
+      "arm": "residual_explicit",
+      "case_id": "H1",
+      "source_group": "STNET_HER2ST_BC24044",
+      "observed_cells": 76625,
+      "native_nodes": 613,
+      "poisson_deviance": 0.5483870286616161,
+      "count_mse": 0.8358169474105684,
+      "graph_difference_mse": 0.3948004995304439,
+      "observed_edge_gene_pairs": 285625
+    },
+    {
+      "arm": "residual_tangent",
+      "case_id": "E1",
+      "source_group": "STNET_HER2ST_BC23567",
+      "observed_cells": 74549,
+      "native_nodes": 587,
+      "poisson_deviance": 1.0671371680933612,
+      "count_mse": 1.8468959461259586,
+      "graph_difference_mse": 0.5771488404339261,
+      "observed_edge_gene_pairs": 277241
+    },
+    {
+      "arm": "residual_tangent",
+      "case_id": "F1",
+      "source_group": "STNET_HER2ST_BC23810",
+      "observed_cells": 86375,
+      "native_nodes": 691,
+      "poisson_deviance": 0.7219537819060722,
+      "count_mse": 0.5842548170278966,
+      "graph_difference_mse": 0.5885189861424853,
+      "observed_edge_gene_pairs": 321625
+    },
+    {
+      "arm": "residual_tangent",
+      "case_id": "G2",
+      "source_group": "STNET_HER2ST_BC23903",
+      "observed_cells": 58842,
+      "native_nodes": 467,
+      "poisson_deviance": 0.5998276179222493,
+      "count_mse": 0.5231275976412292,
+      "graph_difference_mse": 0.5798546085107221,
+      "observed_edge_gene_pairs": 215208
+    },
+    {
+      "arm": "residual_tangent",
+      "case_id": "H1",
+      "source_group": "STNET_HER2ST_BC24044",
+      "observed_cells": 76625,
+      "native_nodes": 613,
+      "poisson_deviance": 0.5483364710794386,
+      "count_mse": 0.8322492946945502,
+      "graph_difference_mse": 0.3940768343746101,
+      "observed_edge_gene_pairs": 285625
+    },
+    {
+      "arm": "residual_state",
+      "case_id": "E1",
+      "source_group": "STNET_HER2ST_BC23567",
+      "observed_cells": 74549,
+      "native_nodes": 587,
+      "poisson_deviance": 1.0681376269304497,
+      "count_mse": 1.8677648082871512,
+      "graph_difference_mse": 0.5785348588788912,
+      "observed_edge_gene_pairs": 277241
+    },
+    {
+      "arm": "residual_state",
+      "case_id": "F1",
+      "source_group": "STNET_HER2ST_BC23810",
+      "observed_cells": 86375,
+      "native_nodes": 691,
+      "poisson_deviance": 0.7223157675774136,
+      "count_mse": 0.5877457262640977,
+      "graph_difference_mse": 0.5888096548678848,
+      "observed_edge_gene_pairs": 321625
+    },
+    {
+      "arm": "residual_state",
+      "case_id": "G2",
+      "source_group": "STNET_HER2ST_BC23903",
+      "observed_cells": 58842,
+      "native_nodes": 467,
+      "poisson_deviance": 0.599943402241959,
+      "count_mse": 0.524272223622407,
+      "graph_difference_mse": 0.5800606397169047,
+      "observed_edge_gene_pairs": 215208
+    },
+    {
+      "arm": "residual_state",
+      "case_id": "H1",
+      "source_group": "STNET_HER2ST_BC24044",
+      "observed_cells": 76625,
+      "native_nodes": 613,
+      "poisson_deviance": 0.5482885073159908,
+      "count_mse": 0.8348142522634349,
+      "graph_difference_mse": 0.394199376833547,
+      "observed_edge_gene_pairs": 285625
+    }
+  ],
+  "training": [
+    {
+      "arm": "residual_explicit",
+      "status": "COMPLETE",
+      "steps": 80,
+      "trainable_names": [
+        "residual_drive.weight",
+        "residual_drive.bias"
+      ],
+      "fit_seconds": 11.062987399998747,
+      "historical_base_plus_residual_fit_seconds": 17.934208699998635,
+      "model_sha256": "9b270b8063d100f5d7aa8c94fcbd01afe422870df4fa791673b924c02454794b",
+      "prediction_seconds": 0.7418863000002602,
+      "base_unchanged": true,
+      "mechanism_diagnostics": [
+        {
+          "case": "E1",
+          "correction_state_norm": 2.4522686094792165,
+          "base_anchor_curvature_over_mu_min": 8.603312783685785e-05,
+          "base_anchor_curvature_over_mu_max": 0.11995891781145951,
+          "base_anchor_curvature_over_mu_mean_trace": 0.1578064748599295,
+          "base_anchor_curvature_over_mu_mean_trace_per_coordinate": 0.019725809357491186,
+          "max_abs_anchor_log_correction": 0.07205469717024786,
+          "moment_to_mu_correction_norm": 0.036574449391800476,
+          "nonlinear_remainder_to_mu_correction_norm": 0.0006806169604603498,
+          "mean_field_relative_l2_to_base": 0.06384210402429195
+        },
+        {
+          "case": "F1",
+          "correction_state_norm": 1.6995991453656114,
+          "base_anchor_curvature_over_mu_min": 7.570980597057224e-05,
+          "base_anchor_curvature_over_mu_max": 0.08053397535254084,
+          "base_anchor_curvature_over_mu_mean_trace": 0.11092542740332664,
+          "base_anchor_curvature_over_mu_mean_trace_per_coordinate": 0.01386567842541583,
+          "max_abs_anchor_log_correction": 0.058348310923600995,
+          "moment_to_mu_correction_norm": 0.034089115986687554,
+          "nonlinear_remainder_to_mu_correction_norm": 0.0005808099349351121,
+          "mean_field_relative_l2_to_base": 0.044425645317417245
+        },
+        {
+          "case": "G2",
+          "correction_state_norm": 2.9033698831551957,
+          "base_anchor_curvature_over_mu_min": 6.29540785840819e-05,
+          "base_anchor_curvature_over_mu_max": 0.07862115616028291,
+          "base_anchor_curvature_over_mu_mean_trace": 0.08662364153678188,
+          "base_anchor_curvature_over_mu_mean_trace_per_coordinate": 0.010827955192097736,
+          "max_abs_anchor_log_correction": 0.12038757078947426,
+          "moment_to_mu_correction_norm": 0.017681565625664128,
+          "nonlinear_remainder_to_mu_correction_norm": 0.0004315781883497958,
+          "mean_field_relative_l2_to_base": 0.033325992634707875
+        },
+        {
+          "case": "H1",
+          "correction_state_norm": 5.1942849626071315,
+          "base_anchor_curvature_over_mu_min": 5.7400393280852294e-05,
+          "base_anchor_curvature_over_mu_max": 0.09062612563985831,
+          "base_anchor_curvature_over_mu_mean_trace": 0.07465880735970576,
+          "base_anchor_curvature_over_mu_mean_trace_per_coordinate": 0.00933235091996322,
+          "max_abs_anchor_log_correction": 0.16288921541655785,
+          "moment_to_mu_correction_norm": 0.013646432928573649,
+          "nonlinear_remainder_to_mu_correction_norm": 0.00045951353710352554,
+          "mean_field_relative_l2_to_base": 0.03749788154678555
+        }
+      ],
+      "parameters": 26072,
+      "trainable_parameters": 200
+    },
+    {
+      "arm": "residual_tangent",
+      "status": "COMPLETE",
+      "steps": 80,
+      "trainable_names": [
+        "edge_logit",
+        "residual_drive.weight",
+        "residual_drive.bias"
+      ],
+      "fit_seconds": 9.999971499999447,
+      "historical_base_plus_residual_fit_seconds": 16.871192799999335,
+      "model_sha256": "9176131c35519ee9459512a34d7b9b09e83d20be87f8588bb2fc4ce212bc39f6",
+      "prediction_seconds": 0.8114874000002601,
+      "base_unchanged": true,
+      "mechanism_diagnostics": [
+        {
+          "case": "E1",
+          "correction_state_norm": 2.218958106851595,
+          "base_anchor_curvature_over_mu_min": 8.603312783685785e-05,
+          "base_anchor_curvature_over_mu_max": 0.11995891781145951,
+          "base_anchor_curvature_over_mu_mean_trace": 0.1578064748599295,
+          "base_anchor_curvature_over_mu_mean_trace_per_coordinate": 0.019725809357491186,
+          "max_abs_anchor_log_correction": 0.059837572662846325,
+          "moment_to_mu_correction_norm": 0.03338900196597611,
+          "nonlinear_remainder_to_mu_correction_norm": 0.0005034615381653237,
+          "mean_field_relative_l2_to_base": 0.0595499475031987
+        },
+        {
+          "case": "F1",
+          "correction_state_norm": 1.5798624638616106,
+          "base_anchor_curvature_over_mu_min": 7.570980597057224e-05,
+          "base_anchor_curvature_over_mu_max": 0.08053397535254084,
+          "base_anchor_curvature_over_mu_mean_trace": 0.11092542740332664,
+          "base_anchor_curvature_over_mu_mean_trace_per_coordinate": 0.01386567842541583,
+          "max_abs_anchor_log_correction": 0.050525186330069465,
+          "moment_to_mu_correction_norm": 0.033407715991084296,
+          "nonlinear_remainder_to_mu_correction_norm": 0.0005127903804943386,
+          "mean_field_relative_l2_to_base": 0.041254044887141524
+        },
+        {
+          "case": "G2",
+          "correction_state_norm": 2.8382952987557317,
+          "base_anchor_curvature_over_mu_min": 6.29540785840819e-05,
+          "base_anchor_curvature_over_mu_max": 0.07862115616028291,
+          "base_anchor_curvature_over_mu_mean_trace": 0.08662364153678188,
+          "base_anchor_curvature_over_mu_mean_trace_per_coordinate": 0.010827955192097736,
+          "max_abs_anchor_log_correction": 0.11644633382898262,
+          "moment_to_mu_correction_norm": 0.01813295106546157,
+          "nonlinear_remainder_to_mu_correction_norm": 0.0004317080364253296,
+          "mean_field_relative_l2_to_base": 0.033116233835683594
+        },
+        {
+          "case": "H1",
+          "correction_state_norm": 4.993828967750829,
+          "base_anchor_curvature_over_mu_min": 5.7400393280852294e-05,
+          "base_anchor_curvature_over_mu_max": 0.09062612563985831,
+          "base_anchor_curvature_over_mu_mean_trace": 0.07465880735970576,
+          "base_anchor_curvature_over_mu_mean_trace_per_coordinate": 0.00933235091996322,
+          "max_abs_anchor_log_correction": 0.14843112336449515,
+          "moment_to_mu_correction_norm": 0.014289434992046617,
+          "nonlinear_remainder_to_mu_correction_norm": 0.00046492908693178186,
+          "mean_field_relative_l2_to_base": 0.03642590487594099
+        }
+      ],
+      "parameters": 26073,
+      "trainable_parameters": 201
+    },
+    {
+      "arm": "residual_state",
+      "status": "COMPLETE",
+      "steps": 80,
+      "trainable_names": [
+        "edge_logit",
+        "skew_raw",
+        "residual_drive.weight",
+        "residual_drive.bias"
+      ],
+      "fit_seconds": 25.843331500000204,
+      "historical_base_plus_residual_fit_seconds": 32.71455280000009,
+      "model_sha256": "2a7a0760214f6411c9f696d833cb9555ada2490004b531659a3e9aa1e64f55ba",
+      "prediction_seconds": 0.9704431000009208,
+      "base_unchanged": true,
+      "mechanism_diagnostics": [
+        {
+          "case": "E1",
+          "correction_state_norm": 2.4247577947288828,
+          "base_anchor_curvature_over_mu_min": 8.603312783685785e-05,
+          "base_anchor_curvature_over_mu_max": 0.11995891781145951,
+          "base_anchor_curvature_over_mu_mean_trace": 0.1578064748599295,
+          "base_anchor_curvature_over_mu_mean_trace_per_coordinate": 0.019725809357491186,
+          "max_abs_anchor_log_correction": 0.06259358441332862,
+          "moment_to_mu_correction_norm": 0.03341314630484408,
+          "nonlinear_remainder_to_mu_correction_norm": 0.0005478953211227545,
+          "mean_field_relative_l2_to_base": 0.0669093344601416
+        },
+        {
+          "case": "F1",
+          "correction_state_norm": 1.6952781245085011,
+          "base_anchor_curvature_over_mu_min": 7.570980597057224e-05,
+          "base_anchor_curvature_over_mu_max": 0.08053397535254084,
+          "base_anchor_curvature_over_mu_mean_trace": 0.11092542740332664,
+          "base_anchor_curvature_over_mu_mean_trace_per_coordinate": 0.01386567842541583,
+          "max_abs_anchor_log_correction": 0.052306511463433784,
+          "moment_to_mu_correction_norm": 0.03284726467819604,
+          "nonlinear_remainder_to_mu_correction_norm": 0.0005318982164099756,
+          "mean_field_relative_l2_to_base": 0.0457215015591114
+        },
+        {
+          "case": "G2",
+          "correction_state_norm": 2.907113495586562,
+          "base_anchor_curvature_over_mu_min": 6.29540785840819e-05,
+          "base_anchor_curvature_over_mu_max": 0.07862115616028291,
+          "base_anchor_curvature_over_mu_mean_trace": 0.08662364153678188,
+          "base_anchor_curvature_over_mu_mean_trace_per_coordinate": 0.010827955192097736,
+          "max_abs_anchor_log_correction": 0.11908734167691186,
+          "moment_to_mu_correction_norm": 0.017850750721742137,
+          "nonlinear_remainder_to_mu_correction_norm": 0.0004304338470718481,
+          "mean_field_relative_l2_to_base": 0.033874746168810366
+        },
+        {
+          "case": "H1",
+          "correction_state_norm": 5.217313059614265,
+          "base_anchor_curvature_over_mu_min": 5.7400393280852294e-05,
+          "base_anchor_curvature_over_mu_max": 0.09062612563985831,
+          "base_anchor_curvature_over_mu_mean_trace": 0.07465880735970576,
+          "base_anchor_curvature_over_mu_mean_trace_per_coordinate": 0.00933235091996322,
+          "max_abs_anchor_log_correction": 0.1608125553461285,
+          "moment_to_mu_correction_norm": 0.01393334459105501,
+          "nonlinear_remainder_to_mu_correction_norm": 0.00046905601693648144,
+          "mean_field_relative_l2_to_base": 0.037980894876295544
+        }
+      ],
+      "parameters": 26137,
+      "trainable_parameters": 265
+    }
+  ],
+  "elapsed_seconds": 74.20517569999902,
+  "peak_rss_bytes": 628420608,
+  "output_bytes_before_final_record": 20112548,
+  "final_output_bytes": 20233250,
+  "unavailable": {},
+  "complete_fields_before_held_counts": 20,
+  "base_unchanged": true,
+  "base_prediction_max_absolute_difference": {
+    "E1": 0.0,
+    "F1": 0.0,
+    "G2": 0.0,
+    "H1": 0.0
+  },
+  "interpretation": "Small primary improvement;both squared-error outcomes worse;implicit does not beat cheaper controls. Adaptive only;do not expand this benchmark.",
+  "cost_scope": "New residual fit plus separately reported historical base fit;first residual arm includes runtime initialization. Encoder/full acquisition not timed.",
+  "next": "Source-only native-score low-rank residual prior;independent original base decoder;no further real fit in this slice."
+}

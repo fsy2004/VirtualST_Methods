@@ -5,7 +5,7 @@
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
   "owner_thread": "01a12e8d-21af-7d61-982e-fdfa8f4e883a",
   "predecessor_status": "FROZEN_AFTER_ACTUAL_TRANSFER_COMPLETE_V006",
-  "base_commit": "7aa5a69c9abbb6e5fdfdd471c335a331c616f029",
+  "base_commit": "2fd5f15d5b838782241063a4e127d0e8a6cc2965",
   "authority": [
     "USER_RESEARCH_PROMPT.md",
     "AGENTS.md",
@@ -13,8 +13,8 @@
     "STATE.md",
     "DECISIONS.md"
   ],
-  "phase": "D166 first real negative count-development result and unfitted anchored residual",
-  "protocol": "protocols/COUNT_POSTRUN_REPAIR_20261014.md",
+  "phase": "D168 mixed residual comparison and source-only native-score low-rank construction",
+  "protocol": "protocols/SCORE_RESIDUAL_PRIOR_20261014.md",
   "canonical_indexes": {
     "materials": "knowledge/materials.jsonl",
     "directions": "knowledge/directions.jsonl",
@@ -77,7 +77,13 @@
     "count_development_summary": "experiments/COUNT_DEVELOPMENT_20261014/summary_v001.json",
     "count_development_diagnostic": "knowledge/count_development_diagnostic_20261014.json",
     "count_residual_repair": "knowledge/count_residual_repair_20261014.md",
-    "count_development_config": "experiments/COUNT_DEVELOPMENT_20261014/config_v001.json"
+    "count_development_config": "experiments/COUNT_DEVELOPMENT_20261014/config_v001.json",
+    "residual_development": "manifests/residual_development_20261014.json",
+    "residual_result": "knowledge/residual_development_result_20261014.md",
+    "residual_config": "experiments/RESIDUAL_DEVELOPMENT_20261014/config_v001.json",
+    "residual_theory": "knowledge/residual_theory_transfer_20261014.md",
+    "residual_vst_increment": "knowledge/residual_vst_increment_20261014.md",
+    "score_residual_component": "src/virtualst/score_residual_prior.py"
   },
   "historical_indexes": {
     "studies": "literature/studies.jsonl",
@@ -106,7 +112,7 @@
     ]
   },
   "scientific_goal_achieved": false,
-  "new_scientific_runs": 1,
+  "new_scientific_runs": 2,
   "final_mainline": "USER_RESERVED_AFTER_RECOMMENDATION",
   "remote": {
     "name": "fsy2004/VirtualST_Methods",
@@ -124,18 +130,18 @@
     "historical_policy": "preserve exact original non-English bytes and literal identities; consult English overlay"
   },
   "automation": "DELETED_DO_NOT_RECREATE",
-  "status": "COUNT_DEVELOPMENT_NEGATIVE_RESIDUAL_PROTOTYPE",
+  "status": "NATIVE_SCORE_RESIDUAL_CONSTRUCTION",
   "current_recommendation": {
-    "status": "UNFITTED_REPAIR_AFTER_NEGATIVE_FIXED_DEVELOPMENT",
+    "status": "SOURCE_ONLY_NATIVE_SCORE_REPAIR_AFTER_MIXED_COMPARISON",
     "path": "knowledge/tissue_state_model_20261014.md",
     "primary_capability": "native-support captured-mean prediction accuracy",
     "algorithm_selected": false,
-    "numerical_release": "ONE_0.4_ADAPTIVE_REAL_RUN_COMPLETE;0.5_CONSTRUCTED_CHECKS_ONLY",
+    "numerical_release": "TWO_ADAPTIVE_REAL_INVOCATIONS;0.7CONSTRUCTED_COMPONENT_ONLY",
     "user_information_mainline_choice": "UNSELECTED",
-    "design_version": "0.5 nonlinear-base anchored count residual",
+    "design_version": "0.7unintegrated native-score residual prior;0.6response controls evaluated",
     "innovation_criterion": "Substantially improving existing methods is innovation; new paradigm/model/theorem optional",
     "real_data_fit": false,
-    "real_data_fit_scope": "0.4four fixed real arm fits complete; no0.5fit"
+    "real_data_fit_scope": "0.4fourfits+0.6threeresidualfits;no0.7realfit"
   },
   "discovery_contract": {
     "historical_templates": "six original N3/M1/query-independent common-field templates stay closed provenance; do not reuse their scope as reset defaults",
@@ -168,7 +174,7 @@
   },
   "scientific_jobs_pending": 0,
   "agents_pending": 0,
-  "sync_record": "work/count_development_20261014/private_sync.json",
+  "sync_record": "work/residual_development_20261014/private_sync.json",
   "direction_selection_contract": {
     "user_instruction": "Chosen direction must solve an existing VirtualST problem such as cost, resolution or correctness.",
     "canonical_text": "knowledge/problem_led_targets.md",
@@ -553,24 +559,31 @@
     "personal_entrypoints_validated": 78,
     "system_memory_updated": false
   },
-  "immediate_next": "Implement same-base explicit/local-Fisher-tangent residual controls and persistence; freeze one new finite matched configuration before any further real fit.",
+  "immediate_next": "Integrate independent frozen-base and native-score U/V residual decoder, fixed learning choices and no-pickle/query persistence;then a fresh finite prospective comparison.",
   "current_implementation": {
     "source": "src/virtualst",
-    "behavior_checks": 52,
+    "behavior_checks": 67,
     "real_arrays_decoded": {
-      "cached_image_archives": 8,
-      "requested_count_matrices": 8
+      "per_invocation_cached_image_archives": 8,
+      "per_invocation_requested_count_matrices": 8,
+      "invocations": 2,
+      "unique_cases": 8
     },
-    "real_fits": 4,
+    "real_fits": 7,
     "server_jobs": 0,
     "final_mainline_selected": false,
     "generic_monotone_control_implemented": true,
     "behavior_checks_post_compact_query": 3,
-    "real_updates": 320,
-    "real_invocations": 1,
+    "real_updates": 560,
+    "real_invocations": 2,
     "residual_state_implemented": true,
-    "residual_state_real_fits": 0,
-    "explicit_and_tangent_residual_controls_implemented": false,
-    "complete_fields_before_truth": 20
+    "residual_state_real_fits": 1,
+    "explicit_and_tangent_residual_controls_implemented": true,
+    "complete_fields_before_truth": 20,
+    "behavior_checks_scope": "62pre-real suite+5newisolated componentchecks",
+    "unique_real_cases": 8,
+    "score_residual_prior_implemented": true,
+    "score_residual_prior_integrated": false,
+    "score_residual_prior_real_fits": 0
   }
 }

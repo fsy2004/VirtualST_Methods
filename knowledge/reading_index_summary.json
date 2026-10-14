@@ -1,17 +1,17 @@
 {
   "schema": "virtualst.reading_lookup.v1",
   "date": "2026-10-14",
-  "source_files_with_title_rows": 60,
-  "title_observations": 1730,
-  "normalized_title_groups": 735,
+  "source_files_with_title_rows": 62,
+  "title_observations": 1735,
+  "normalized_title_groups": 738,
   "malformed_rows": [],
   "canonical_studies_rows": 104,
   "master_2026_rows": 124,
   "policy": "Retrieval aid across VST, adjacent and theory sources. No automatic depth upgrade, full-read claim, complete coverage or independent-study count.",
   "index": {
     "path": "knowledge/reading_index.jsonl",
-    "bytes": 536660,
-    "sha256": "36dfeead98a95500cc12de037dd3139fe183a62d8e03317ff6744921c578d7bc"
+    "bytes": 538831,
+    "sha256": "45107187ecf189f76f6225481934b3423a1007cbbe7ae69fa296b914029c72e9"
   },
   "source_pins": [
     {
@@ -361,6 +361,18 @@
       "bytes": 28579,
       "sha256": "1a7c90390925076ca83af9e85de981b742283c0bdcd3f58c806a56986477e583",
       "title_rows": 1
+    },
+    {
+      "path": "literature/residual_transfer_20261014/sources.jsonl",
+      "bytes": 7001,
+      "sha256": "da236bb1f1609f0c9520f0400392e7484991bf60cde11943f7cf81a8a21fce35",
+      "title_rows": 3
+    },
+    {
+      "path": "literature/residual_transfer_20261014/vst_increment.jsonl",
+      "bytes": 4724,
+      "sha256": "b49732900015f8222e8cb6080b357bb6573105628bd8513b743b5c1df9736dcd",
+      "title_rows": 2
     },
     {
       "path": "literature/skill_model_reset_20261014/research_sources.jsonl",

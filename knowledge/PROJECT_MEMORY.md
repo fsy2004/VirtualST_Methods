@@ -165,3 +165,13 @@ and symmetricpadding make adaptive final-RB positiveconvex anddesignunbiased.
 Policy q andfinalS probabilities depend on observedRNA; oldfixedlaw conservation
 cannot replace conditionalhistory proof. Exactweights must be replayable fromH
 andS only. Mathematics/toy remain separate from actualusefulness.
+
+
+D199-D200: do not rebuild full geometry/H inside each pilot feature callback.
+Explicit immutable H-only feature/policy preparation belongs before held RNA,
+with raw public validation retained and O1 prepared bindings. Matched invented
+fulltile56.4877623->13.4833057s/checksumexact is a computational repair, not an
+efficacy result. Record source-law stage budgets before the new card; here F
+projection294.435s plus omitted realchecks motivated NEW360s stage/3000s total
+before any actual adaptive config. Previous actual budgets never change.
+Uniform two-round RB equals existing paddedSRS; duplicate controls are disclosed.

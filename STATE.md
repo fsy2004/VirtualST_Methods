@@ -1,39 +1,38 @@
 # Current state
 
-2026-10-17 / PLAN5.95 / D198. JOINT_ACTUAL_COMPLETE_SCREEN_FAIL; ADAPTIVE_SOURCE_ACTIVE.
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Sole hub
-01a146b5-10ea-79d2-9910-eb87c35f02d4 has predecessor explicit STOP ACK; completed
-HUB_V003 receipt unchanged. Same V010/literatureV002 and29-member sidebar topology.
-D186 continuous authority persists; final scientific mainline user-owned.
+2026-10-17 / PLAN5.97 / D200. ADAPTIVE_SOURCE_FROZEN_ACCEPTED; NEWACTUAL_RELEASED_ONCE.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods, sole hub01a146b5-10ea-79d2-9910-eb87c35f02d4.
+HUB_V003 transferred once; same METHODV010/literatureV002/sidebar30. All source
+and checker writers STOPPED. D186 authority persists; finalmainline user-owned.
 
-Ninth invocation config0d2a9dfd completed ONCE, exit0, outer2157.076868s.
-Independent check PASS,37source/25input pins, native targets/predictions/8risks;
-checker adds0fits/calls. FulljointMSE0.07434669979 vs packet0.06794875764,
-9.4158%worse ALL4sources; reference0.07300044021/1.8442%worse. Diagonal gain
-0.6193% is mixed (E/F/Gworse). PREOUTCOME20%/all4vsEACH7 screen FAIL. Stop this
-fixed object's expansion/tuning; preserve every arm/outcome, no rescue/retry.
-Summary experiments/QUERY_JOINT_DESIGN_20261017/result_summary_v001.json;
-manifest manifests/query_joint_design_development_20261017.json. Full independent
-ROI check remains local/pinned, no raw/prediction arrays/weights enter Git.
+NEW config7e986ed778d765e681e7f0a15c4c81087c5fc84ad5c1b13aeca7c203a2da97f5 is RELEASED_ONCE,
+not yet claimed/invoked at this checkpoint. Source96tests PASS43.488s;
+23source/test+38ASTclosure pins frozen, old37executed pins unchanged. Independent
+checker13helpers PASS1.175s after resource-bound update, actualgate neverrun.
+Source completion adaptive_source_completion_v002.json SHA5289e66f... .
 
-7newobjects11components3closedsolves,58sourcePG and121551H-onlydeploymentFW;
-instrumented2153.6984722s,859897856B sampledRSS,120519697B output snapshot.
-Cumulative9realcalls/47objects; historical1540AdamW+100meanArmijo+16trainingFW
-and inheritedPCA2 separate.168/189 evalfull laws TIME_CAP_UNRESOLVED;21census,
-0constructionfallback. No ideal-minimax rejection or cap extension follows.
-All37executedsource pins remain frozen. Old547negative/CLIexit1 and4baE1runtime
-failure unscored, archives and all earlier adverse/mixed results preserved.
+UniformpilotRNA-conditioned secondedge, sameB4, symmetricpadding, positiveunbiased
+final-S RB.260conditionallearner/noRNAcontrol/direct387 raw+range. ExplicitH-only
+preparedpolicy beforeheldRNA, zeroRNAcache. Matched inventedfulltile13.4833057s
+vs56.4877623s/checksumexact; fullrealcap compliance unknown.25operational+5metadata
+pins; original304/67/189/all8adaptive/A1unavailable/unknownpatient/QC/pretraining.
+OneNEWactual_run01,3000stotal/360s namedsource-lawstage/3GiB/256MiB/1CPU/PG60s.
+Stage360 chosen before actualconfig/outcome after Fprojection294.435s omittedguards;
+oldactualcaps unchanged. Prospective20%vsALL12+strictALL4screen; uniformRB duplicates
+oldpaddedmolecular and raw/rangedirect share onefit. No newactualscientificfit yet.
 
-Next complete math is RNA-adaptive two-round sampling at sameB4: uniformpilot,
-conditional squared-difference policy, symmetricpadding, exact final-S positive
-convex RB with designunbiasedness. Mathquery_adaptive_construction_v002.md
-95a8ad3d... COMPLETE_STOPPED/accepted. Known foundations credited; toy is not
-actual gain. NEWquery_adaptive_v002 source-only implementation active: existing
-V010features/learning/direct; temporarycorecontract/inference; rootstagedbroker/CLI/integration plus disjointrunner/release delegates. Exact seamsquery_adaptive_interfaces_v002.md.
-No new realconfig/release/numericintake/fit/run; constructed fixtures only.
-All8HER2ST cases remain adaptive, patientaliases/QC/pretraining unknown; A1 unavailable.
+NEXT invokeNEWonce now. Follow terminalprocess, no retry/reinvoke. Rootchecker ONLY
+exit0+completeactual/scientifictrue/exactSHA. Processreceipt mustbindSHA. All4case
+predictions/q/journals persist beforefullT/cachedoldnumericread. No parameter/data/
+B/gene rescue. Preserve each result and continue substantive method construction.
 
-Ownedprivate sync verified2dedf3030345e55a0f5ff2efcd379b9a719f1451/tree91b2f066870074ea5e26cc3d03da8d42bfc422ba,
-receipt work/research_hub_20261016/private_sync_v009.json, exactAPI/forcefalse.
-D198 outcome/nextsource are localpending sync. No new automation/publicrelease/
-externalcontact/globalmemory/worktree/clone/project. No active scientific process.
+Completed science9calls/47objects; old1540AdamW+100meanArmijo+16trainingFW andPCA2
+separate. NinthjointfullMSE.07434669979 losespacket.06794875764 ALL4, screenFAIL;
+58sourcePG/121551deploymentFW,168/189full laws unresolved bounds idealinference.
+No expansion/retry. Older547negative/CLIexit1after-save and4baruntimeunscored failure
+and all earlier adverse/mixed evidence remain. Actualadaptive config/release manifest
+is query_adaptive_development_20261017_release_v002.json; resource/protocol hashes bound.
+
+Latest exact ownedprivate sync27110632831c40b3531cfcba3daaa69b461d1631/treeee2d4cb546abb3534186b903f1a0fe1bf723a180,
+private_sync_v010.json. Final adaptive source/card/D199-D200 pending scoped sync.
+No rawarrays/weights/PDF/cache/globalmemory/publicrelease/contact/automation/newrepo.

@@ -1,0 +1,37 @@
+{
+  "schema": "virtualst.query_adaptive.actual_release_receipt.v2",
+  "created_utc": "2026-10-16T23:21:04.998618+00:00",
+  "status": "RELEASED_ONCE_UNCLAIMED",
+  "user_authority": "D186 continuous necessary minimum validation/method construction; D200 prospective new object/resource plan",
+  "config": {
+    "path": "experiments/QUERY_ADAPTIVE_20261017/actual_config_v002.json",
+    "bytes": 87633,
+    "sha256": "7e986ed778d765e681e7f0a15c4c81087c5fc84ad5c1b13aeca7c203a2da97f5"
+  },
+  "resource_card": {
+    "path": "protocols/QUERY_ADAPTIVE_RESOURCE_20261017_v002.json",
+    "bytes": 2140,
+    "sha256": "5c684c28fa3161fd19be10f04ea570cacefc52edc85f8fc2b506d53ef8ecf144"
+  },
+  "protocol": {
+    "path": "protocols/QUERY_ADAPTIVE_FALSIFIER_20261017_v002.md",
+    "bytes": 6916,
+    "sha256": "0ae1c8578c8d2af7b60773c2780e89d0689c046de91a66cb481dddda7f356910"
+  },
+  "source_completion": {
+    "path": "knowledge/research_hub_20261016/adaptive_source_completion_v002.json",
+    "bytes": 15526,
+    "sha256": "5289e66fdedb76544a4c7210d2a3a8db834c56e4a254cd57c240053d3ad88f68"
+  },
+  "output_dir": "work/method_construction_20261016/query_adaptive_v002/actual_run01",
+  "no_retry": true,
+  "scientific_invocation_before_release": 9,
+  "fitting_objects_before_release": 47,
+  "prior_actual_configs_immutable": [
+    "547f344c",
+    "4ba3ed32",
+    "0d2a9dfd"
+  ],
+  "actual_invocation_yet": false,
+  "final_scientific_mainline_user_owned": true
+}

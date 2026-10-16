@@ -1,0 +1,59 @@
+{
+  "schema": "virtualst.query_adaptive.resource_card.v2",
+  "prospective": true,
+  "configuration_binding": "d29e7ef04af5bb3312b0b008ae4a043c6a0e23ff4d5e3d3223665b358b2a67ff",
+  "options": {
+    "execution_kind": "actual_scientific",
+    "feature_width": 768,
+    "n_components": 8,
+    "conditional_feature_width": 260,
+    "direct_feature_width": 387,
+    "tile_width": 4,
+    "tile_origin": [
+      0,
+      0
+    ],
+    "endpoint_budget": 4,
+    "moment_lambda": 0.001,
+    "moment_radius": 10.0,
+    "moment_max_steps": 500,
+    "moment_max_seconds": 60.0,
+    "moment_max_halvings": 40,
+    "moment_gap_relative_tolerance": 1e-06,
+    "direct_lambda": 1.0,
+    "seed": 20261017,
+    "primary_output_policy": "positive_convex_RB_unclipped",
+    "max_stage_seconds": 360.0,
+    "max_total_seconds": 3000.0,
+    "max_rss_bytes": 3221225472,
+    "max_output_bytes": 268435456,
+    "cpu_threads": 1
+  },
+  "screen": {
+    "primary_arm": "adaptive_rb",
+    "comparators": [
+      "no_rna_rb",
+      "uniform_rb",
+      "adaptive_direct_raw",
+      "adaptive_direct_range",
+      "reference_molecular",
+      "diagonal_joint_molecular",
+      "full_joint_molecular",
+      "full_joint_direct",
+      "packet_assisted_own",
+      "padded_assisted_own",
+      "packet_molecular",
+      "padded_molecular"
+    ],
+    "minimum_relative_mse_reduction": 0.2,
+    "each_adaptive_source_strictly_lower": true,
+    "source_weighting": "equal_source_then_original_ROI_mass",
+    "scientific_status": "prospective_development_screen"
+  },
+  "constructed_timing": {
+    "evidence_kind": "constructed_only",
+    "receipt_sha256": "d8af01e9bba41ad18ab8970e261e7287a2b03c21c648e334a18b006d240445cd",
+    "seconds": 13.483305700006895,
+    "description": "One wholly invented full4x4 tile:647supportedS/1941freshacquisitions, explicit H-only policy prep plus all3laws/direct/journal. Four nofollow stat guards percheck; fulllease/barrier/privatebank duplicatechecks and realdata loading excluded. No realruntime promise. Geometry-only projection predicts F1adaptive294.435s; NEWstage360s gives finite reserve; total3000s. Old actualcards unchanged."
+  }
+}

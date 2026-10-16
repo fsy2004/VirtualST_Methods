@@ -2319,3 +2319,70 @@ METHOD_V010. Scoped handoff saved/verified, exactlyone6.1-sol/ultra readychild
 releases same6source/test+completion scope. Same sole repo/no worktree/clone,
 existingmethodrole replaced, hub/core/literature roles unchanged. Sidebar30verified.
 This is not a new root compaction; no competing method writer or scientific call.
+
+
+## D199 / 2026-10-17 / Complete adaptive source; remove repeated H-only preparation before the actual discriminator
+
+The adaptive source components completed with explicit STOP receipts: core22,
+stagedbroker5, features15, conditionallearner10, direct10, release10, realadapter10,
+runner4 scoped constructed checks. Root unified namespace ran87checks42.247s:86
+passed; the extra existing-control identity check failed four subcases solely
+because native-coordinate and lex-ID tuples represented the same endpointsets.
+Its representation assertion was repaired; one focused check passes1.168s across
+sixgraphs includingfull4x4. Production code was unchanged for that test repair.
+Uniform two-round RB is exactly the old padded-SRS molecular control; do not count
+it as an independent new baseline method. Sourcechecks remain computational only.
+
+One wholly invented fulltile cost measurement:647supportedsets/1941freshacquisitions,
+56.4877623s; adaptive38.367508/noRNA15.7314768/uniform2.2550556s. Output1102761B,
+journal1041623B, checksum236748.23176948016. Four directnofollow stat checks perguard
+andreal learnedcallbacks/broker/journal were measured; lease/barrier validation and
+full privatebank duplicatecapability checks were stubbed, so no realcap promise.
+No actualadaptiveconfig/release/fit/invocation occurred. Existing science9/47 remains.
+
+Concrete source bottleneck: compile_pair_features reconstructed full PreparedContext
+perpilot, including repeated geometry/H preparation. Preserve exactold7methodfiles
+and4runnerfiles at work/research_hub_20261016/adaptive_cost_v002/pre_prepared_fix,
+andretain full_tile01 evidence. Reopen ONLY method6source/test files for explicit
+immutable PreparedPairFeatures and PreparedMomentPolicy. Build H/scaler/geometry
+cache ONCE/ROI before heldRNA, retain raw public fullvalidation andO1 preparedbinding
+guards; no RNAcache/modelupdate or math/parameter change. Root integrates stopped
+runner paths, charges preassaycache construction, preserves allbudgets/source-law
+stages and same13arms. Necessary equivalence/tamper/callcount tests and a NEW
+complete-version namespace check follow this concrete implementation change, then
+one constructedfulltile cost and a prospectiveactualcard. This efficiency repair
+is not a separate scientific increment. No old77/83/14 rerun or oldscience rescue.
+
+Independent adaptivechecker source COMPLETE_STOPPED after13inventedhelpers. It
+mayrun ONLY after future exactconfig/exit0/ADAPTIVE_ACTUAL_COMPLETE/scientifictrue
+gate. It reconstructs rawnativeT/dynamicq/p/positiveRB/13risks, cachedoldcontrols and
+uniform-padded equivalence; no refit/invocation. Its plannedactualgate was neverrun.
+Final scientificmainline user-owned; continuous D186 authority/bothroutes persist.
+
+
+## D200 / 2026-10-17 / Freeze adaptive source and release ONE new prospective comparison
+
+PreparedH-only repair complete;96finalnamespacechecks PASS0fail/error/skip43.488s,
+23source/test+38ASTexecutionpins, allwritersSTOPPED/old37 unchanged. Sourcecompletion
+5289e66fdedb76544a4c7210d2a3a8db834c56e4a254cd57c240053d3ad88f68. Matched
+inventedfulltile647S/1941freshacq56.4877623->13.4833057s incl.0065886sprep, checksum
+236748.23176948016exact. Lease/barrier/privatebank duplicatechecks/loading excluded;
+no realcap orscientificgain claim. OriginalgeometryE/F/G/H19068/23039/14156/20032
+states; linearprediction1589.97s, Fadaptive294.435s beforeomittedcost. BEFOREany new
+config/outcome chooseNEWstage360s forreserve, total3000s/3GiB/256MiB/1CPU unchanged,
+PG500/60s/λ.001/radius10 unchanged. Prototype300wasunreleased; everyprioractualcard
+547/4ba/0d2a staysimmutable/no capextension/retry. Sourceguard/helper affectedchecks
+passed in final96 and13checkerhelpers1.175s. This is preoutcome planning, not rescue.
+
+NEWconfig7e986ed778d765e681e7f0a15c4c81087c5fc84ad5c1b13aeca7c203a2da97f5
+87633B RELEASED_ONCE underD186: uniformpilotRNAadaptive secondedge/symmetricpadding/
+sameB4/sixgenes/rawnativeT/positiveunbiasedRB.260learner+noRNAcontrol/direct387 raw
+andrange, ALL8frozenoldreadouts. Uniformduplicatesoldpadded, direct2outputsonefit.
+25operational+5metadatapins,same304/67/189/all8adaptive/A1unavailable/unknownaliases.
+Card5c684c28.../protocol0ae1c857... fixes20percentvsEACH12+strictALL4 beforehand,
+not clinical/significance. All4predictions/q/journals persistbeforefullT/oldnumeric
+cache read. Returncosts dynamic/PCA2+old9calls47objects separate. No actualinvocation
+yet at this entry. Next invokeONCEexclusiveactual_run01 now, no ordinaryapproval
+or extragate. Rootchecker ONLY terminalexit0+ADAPTIVE_ACTUAL_COMPLETE/scientifictrue/
+exactSHA, without refit/call. Preservefailure/mixed/negative andcontinue substantial
+methodwork; noB/gene/floor/λ/radius/step/datarescue. Final scientificmainline userowned.

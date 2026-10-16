@@ -1,0 +1,207 @@
+{
+  "schema": "virtualst.query_adaptive.release_boundary_completion.v2",
+  "recorded_utc": "2026-10-16T22:41:00.414927+00:00",
+  "status": "COMPLETE_STOPPED",
+  "role": "temporary disjoint release/data-boundary delegate; existing worker retained",
+  "requested_model": "gpt-6.1-sol/ultra; no substitution or fallback; hidden runtime identity not attested",
+  "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "sole_hub": "01a146b5-10ea-79d2-9910-eb87c35f02d4",
+  "source_only": true,
+  "evidence_kind": "constructed_only",
+  "source_test_pins": [
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/release.py",
+      "bytes": 20209,
+      "sha256": "c5f4263e782e2b1b27abaf95dbd95c1018ced64ec2b8d8bb6318d96caec3e4e9"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/real_adapter.py",
+      "bytes": 18869,
+      "sha256": "72d7e517135cb4ac4b63ab2f07a9e09457bf12502ee35b6c154170719aba2fe6"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_adaptive_v002/test_release.py",
+      "bytes": 14816,
+      "sha256": "581a56b92ba62dfab35543b5cab55d064a7b58d6563a3c6c92ff4b869980daf9"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_adaptive_v002/test_real_adapter.py",
+      "bytes": 22005,
+      "sha256": "de1d701748af56dd73d994b375ef2aa89a4510f43f9dffff97f27a19dada7837"
+    }
+  ],
+  "specification_pins": [
+    {
+      "path": "knowledge/research_hub_20261016/query_adaptive_interfaces_v002.md",
+      "bytes": 6845,
+      "sha256": "f9cf36243cc3f30390880d4afcaaf32f998cb492ee24c314a50492b476eb2062"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/query_adaptive_construction_v002.md",
+      "bytes": 39013,
+      "sha256": "95a8ad3db8c56e6a2c76ad9bf8dea829d40f329be1fec1d5b6f2fa8942636f4b"
+    }
+  ],
+  "verification": {
+    "settled_tests": 20,
+    "test_groups": {
+      "release": 10,
+      "real_adapter": 10
+    },
+    "commands": [
+      {
+        "command": [
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests/method_construction_20261016/query_adaptive_v002",
+          "-p",
+          "test_release.py",
+          "-v"
+        ],
+        "returncode": 0,
+        "outer_seconds": 6.1478892,
+        "unit_seconds": 4.958,
+        "log": {
+          "path": "work/research_hub_20261016/adaptive_release_v002/release_fixture_root_amendment.log",
+          "bytes": 503,
+          "sha256": "41f15f474a4d54dabd00923842b40f8c76e798cf96a8e4c7f64601ad384f787f"
+        },
+        "log_form": "summary transcribed from actual tool result"
+      },
+      {
+        "command": [
+          "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests/method_construction_20261016/query_adaptive_v002/",
+          "-p",
+          "test_real_adapter.py",
+          "-v"
+        ],
+        "returncode": 0,
+        "outer_seconds": 10.540495700006431,
+        "log": {
+          "path": "work/research_hub_20261016/adaptive_release_v002/test_real_adapter.log",
+          "bytes": 1814,
+          "sha256": "1108f658f8926d8b6d9b91acf1e589558ca72fe8de53a744dd3289d27ce08266"
+        }
+      }
+    ],
+    "scoped_record": {
+      "path": "work/research_hub_20261016/adaptive_release_v002/scoped_checks.json",
+      "bytes": 10348,
+      "sha256": "7982a8d5124899a409aac77b78f6f760079999264ad74748513947151a481b55"
+    },
+    "verification_script": {
+      "path": "work/research_hub_20261016/adaptive_release_v002/verify_scoped.py",
+      "bytes": 3135,
+      "sha256": "eae9c1b0fd2235aad30bbdfdd29e46f3124a3d64f8c234d7421f43971d627b2f"
+    },
+    "old37_source_bytes_unchanged": true,
+    "old_source_count": 37,
+    "verification_script_note": "Helper now obtains unittest count dynamically; no scientific behavior changed and no further tests were needed for this reporting-only edit."
+  },
+  "release_contract": {
+    "schema": "virtualst.query_adaptive.actual_release.v2",
+    "resource_card_schema": "virtualst.query_adaptive.resource_card.v2",
+    "numeric_operational_input_pins": 25,
+    "separate_metadata_pins": 5,
+    "metadata_pins": [
+      "baseline.config",
+      "baseline.result",
+      "baseline.independent_check",
+      "baseline.summary",
+      "resource_card"
+    ],
+    "source_closure": "exact static local AST transitive closure with lazy imports and package init files",
+    "resource_card_binding": "canonical SHA256 of entire metadata configuration excluding only resource_card pin",
+    "resource_card_selection": "hub-owned after constructed timing, before any actual numerical intake; only upper ceilings in this source",
+    "new_actual_output": "work/method_construction_20261016/query_adaptive_v002/actual_run01",
+    "builders": [
+      "build_configuration(*,cases,projection,baseline,resource_card,options=None,source_pins=None,output_dir=None)",
+      "build_resource_card(configuration,*,constructed_timing)"
+    ],
+    "baseline_semantics": "Opaque exact byte pins here; runner validates old config/result/check/summary and native ROI mapping only after all new case predictions persisted; no cached numerical result parsed by release",
+    "lease": "exclusive new schema; source/input/metadata/config revalidation; invocation consumed before marker I/O; no retry",
+    "fixture_roots": [
+      "work/research_hub_20261016/adaptive_release_v002",
+      "work/research_hub_20261016/adaptive_runner_v002"
+    ],
+    "fixture_scope": "distinct existing child of exactly one declared root; all25 numerical+5metadata pins confined chosen child"
+  },
+  "adapter_contract": {
+    "inputs": "load_adaptive_inputs(release)->AdaptiveInputs(images,coverage,projection,load_fitting_counts,open_held_case)",
+    "fitting": "B1/C1/D1 only; one decode attempt each",
+    "held": "open_held_case(case,barrier,allowed_prepared_contexts); E1/F1/G2/H1 only; one private full count decode after exact five-model/eight-plan seal",
+    "model_ids": [
+      "projection",
+      "feature_scaler",
+      "moment_adaptive",
+      "moment_no_rna",
+      "adaptive_direct"
+    ],
+    "plan_path": "plans/<case>_case_plan.json",
+    "plan_fields": [
+      "case_id",
+      "source_group",
+      "allowed_prepared_context_identities",
+      "allowed_policy_identities"
+    ],
+    "policy_bank": "exactly three sorted unique identities: adaptive/noRNA/uniform, sealed before held decode",
+    "H_validation": "reproduce frozen compile_h_context and PreparedContext before held decode once per allowed ROI; exact geometry/source/native catalogue/input identity",
+    "bank_acquisition": "new_acquisition(prepared,score_pilot,*,policy_identity,acquisition_identity)->SequentialAcquisition(prepared,score_pilot,private_raw_row_observer,...)",
+    "observer": "only its broker just-issued exact event, fresh active IDs within B, immutable six-column rows in requested order; no public full-array pointer",
+    "sparse_integrity": "exactly four nofollow lstat control guards per read; no repeated full artifact hash/resolve/ancestry walk",
+    "truth": "truth_for_evaluation(prepared,*,predictions_path,expected_sha256); exact case/context/policy receipt + fresh saved archive SHA; native ordered edge t; no isolated-row imputation",
+    "prediction_status": "ALL_ADAPTIVE_PREDICTIONS_PERSISTED_BEFORE_FULL_TRUTH_EVALUATION",
+    "prediction_receipt": "predictions/<case>_predictions.json repeats plan context/policy identities, case/source/status, predictions:{path:predictions/<case>.npz,bytes,sha256}"
+  },
+  "constructed_behaviors_verified": [
+    "exact SHA before source scan",
+    "complete AST closure and source tamper denial",
+    "card binds options/input/source/baseline metadata",
+    "25 operational plus5 separate metadata pins",
+    "immutable release and single-use lease/invocation including I/O failure",
+    "inert release import without numerical libraries",
+    "opaque cached outcomes not parsed",
+    "H-only intake with lazy B-D count decoding",
+    "A1/unknown/held fitting aliases rejected",
+    "sealed models/plans and three policies before held decode",
+    "forged H rejected before held decoder",
+    "held decode once and no public full count provider",
+    "typed two-row pilot and q freeze before second RNA",
+    "only S rows issued exactly B and single-use broker capability",
+    "four lstat guards per read and control tamper denial",
+    "prediction persistence/receipt/archive SHA before same native T",
+    "census known T bypasses score callback",
+    "missing required gene/native row error without repair",
+    "exact runner fixture root accepted; siblings/root-itself/escaped numerical pin denied"
+  ],
+  "prohibitions_observed": {
+    "actual_operational_payload_hashes": 0,
+    "actual_numeric_decoders": 0,
+    "actual_scientific_fits": 0,
+    "actual_invocations": 0,
+    "actual_config_or_lease_created": false,
+    "old_source_edits": 0,
+    "old77_83_14_tests_rerun": false,
+    "installs": 0,
+    "downloads": 0,
+    "git_operations": 0,
+    "canonical_or_index_edits": 0
+  },
+  "limitations": [
+    "Constructed checks establish boundary/computational behavior only, not scientific efficacy.",
+    "Point-in-time local workflow integrity; malicious Python memory access or external filesystem races are outside the boundary.",
+    "No complete RNA-dependent conditional laws can be presealed; the fixed score state/H/geometry/policies/plans are sealed, q is frozen after its pilot and before second RNA.",
+    "Hub owns actual prospective card/config approval, baseline postprediction semantic validation and NEW namespace integration."
+  ],
+  "all_writes_stopped": true,
+  "next_owner": "sole hub for integration; delegate has stopped every source/test/receipt/work write",
+  "amendment": "Sole hub explicitly reopened release.py/test_release.py and this receipt after initial COMPLETE_STOPPED for private CLI fixture integration; final10release checks PASS, unchanged10adapter checks reused."
+}

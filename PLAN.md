@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version5.95,2026-10-17 / D198. JOINT_ACTUAL_COMPLETE_SCREEN_FAIL; ADAPTIVE_CONSTRUCTION_SOURCE_ACTIVE.
+Version5.97,2026-10-17 / D200. ADAPTIVE_SOURCE_FROZEN_ACCEPTED; NEW_ACTUAL_RELEASED_ONCE.
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Mandate
 USER_RESEARCH_PROMPT.md; latest principles in protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English AI retrieval records. Explicit model routing:
@@ -81,54 +81,66 @@ with14prior checks, as a strong mean comparator.0.4negative and0.6mixed real out
 are preserved: best0.6primarygain0.390%, secondaryerrorsworse/E1worse/allheads, no
 uniqueimplicitincrement. Do not resume smallheadtuning or enlarge their benchmark.
 
-## L3 — Current concrete frontier / D198
+## L3 — Current concrete frontier / D200
 
-D186 continuous minimum-test/substantial-method/resource authority persists.
-Sole canonical/index/Git hub01a146b5-10ea-79d2-9910-eb87c35f02d4 has explicit
-predecessor STOP ACK; HUB_V003 handled exactly once. Existing V009 and literature
-V002 roles retained. No new compaction event is inferred from these records.
+D186 authorizes continuous minimum validation, method construction and resources.
+Sole hub01a146b5-10ea-79d2-9910-eb87c35f02d4 has explicit predecessor STOP ACK;
+HUB_V003 handled once. Existing METHODV01001a146d1-7c67-72b0-843b-59585c6d1052
+and literatureV002 retained; all execution/checker/source writers STOPPED.
+Final scientific mainline stays user-owned; both capability routes remain open.
 
-Ninth actual invocation config0d2a9dfd completed ONCE, process exit0/outer2157.076868s.
-Independent raw4gzip/nativeT/q-p-a/8arm risk check PASS; no fits/calls added.
-Manifest manifests/query_joint_design_development_20261017.json and summary
-experiments/QUERY_JOINT_DESIGN_20261017/result_summary_v001.json govern the result.
-Fulljoint primary0.07434669979 vs packet0.06794875764:9.4158%WORSE, ALL4sources.
-Vs reference0.07300044021:1.8442%WORSE; vs diagonal0.07480996616:0.6193%better,
-but E/F/G worse. Other direct/own-helper arms lose badly; their losses do not
-establish a useful fulljoint increment. PREOUTCOME20%/ALL4vsEACH7 screen FAIL.
-STOP expansion/tuning of this fixed object; no cap/rank/eta/lambda/data/B/gene rescue.
+NEW RNA-adaptive object COMPLETE/FROZEN_ACCEPTED. Final complete-version96checks
+PASS0fail/error/skip43.488s, genuine invented verifier/CLI/fullpipeline included;
+23source/test pins and38transitive execution source pins. Source completion
+knowledge/research_hub_20261016/adaptive_source_completion_v002.json SHA5289e66f...
+Independent checker13invented helpers pass1.175s after NEWresource-bound update;
+actual checker gate neverrun. No old77/83/14 rerun or actual fit from sourcechecks.
 
-Actual2153.6984722s instrumented/859897856B sampledRSS/120519697B output snapshot;
-7newobjects11components3solves,58sourcePG,121551H-onlydeploymentFW. New cumulative
-ledger9calls/47objects; historical1540AdamW+100meanArmijo+16trainingFW unchanged,
-inheritedPCA2separate.168/189evaluationfull laws TIME_CAP_UNRESOLVED (88.8889%);
-21census; no construction fallback. This bounds ideal-optimization inference,
-not a reason to extend/retry the tested solver budget. All37executed sources frozen.
+Uniform pilot -> RNA-conditioned second edge -> symmetric padding SAMEBmin4 ->
+positive final-observation RB, exact designunbiasedness for fixed lawful policy.
+260conditional squared-difference learner, train-only H/RNA scalers, lambda.001/
+radius10/PG500/60s; refitted noRNA control. Direct387/ridge1, actual adaptive pS,
+raw+range outputs share one fit. Five new arms plus all8 frozen old readouts.
+UniformRB exactly equals old padded molecular; duplicates are disclosed.
 
-NEXT changed mechanism: uniform pilot edge -> pilotRNA-conditioned second edge
--> symmetric padding to SAMEB4 -> exact final-observation RB. Conditional parent
-is unbiased; uniformpilot/symmetricpadding cancels corrections, giving positive
-observed-edge convex weights and exact designunbiasedness. It changes within-assay
-information flow; no fulltargetRNA/policy update. Conditional moment score260,
-train-onlyH/RNAscalers, convex exp-link loss/PG; sameactual-law direct387 control.
-Complete math knowledge/research_hub_20261016/query_adaptive_construction_v002.md
-SHA95a8ad3db8c56e6a2c76ad9bf8dea829d40f329be1fec1d5b6f2fa8942636f4b; constructor
-COMPLETE_STOPPED, analytic toy and losing case are not real utility evidence.
+Explicit immutable H-only policy bundles now prepare ONCE/ROI before heldRNA;
+raw fullvalidation remains, no RNAcache. Matched invented fulltile647S/1941fresh
+acquisitions56.4877623->13.4833057s, checksum236748.23176948016 identical. Newprep
+.0065886s included; four nofollow stat checks/guard, learned callbacks/broker/IO.
+Fulllease/barrier/privatebank duplicate checks and real loading excluded, so no
+actual cap-compliance claim. Exact pre-repair source and measured evidence kept.
 
-Source-only NEWquery_adaptive_v002 now dispatched with exact shared seams at
-knowledge/research_hub_20261016/query_adaptive_interfaces_v002.md. ExistingV010
-owns features/learning/direct; temporarycore owns contract/inference; root owns stagedadapter/CLI/integration; temporaryrunner and release delegates own
-runner/release/realadapter, respectively. Invented fixtures/necessary behavior checks
-only. No new actualconfig/release/payload/fit/call. Finish complete learner plus
-staged observation boundary, integrate oneNEWnamespace check, measure invented
-cost then freeze oneNEWprospective discriminator underD186. No old77/83/14 rerun.
-Preserve original304/67/189bank, all8adaptive/unknownpatient/QC/pretraining andA1
-unavailable. Both capability routes and final scientificmainline remain user-owned.
+NEW actual config 7e986ed778d765e681e7f0a15c4c81087c5fc84ad5c1b13aeca7c203a2da97f5 RELEASED_ONCE underD186,
+experiments/QUERY_ADAPTIVE_20261017/actual_config_v002.json; source38 frozen,
+25operational+5metadata pins, original304/67/189bank/all8adaptive/A1unavailable.
+One exclusive work/method_construction_20261016/query_adaptive_v002/actual_run01,
+NOT YET CLAIMED at this pre-invocation plan. Resource card fixes3000s TOTAL/
+360s per named source-law stage/3GiB/256MiB/1CPU, PG60s/model unchanged. Geometry
+projects1589.97s heldprediction and Fadaptive294.435s before omittedchecks; NEW360
+stage gives finite reserve BEFORE any actualadaptiveconfig/outcome. Previous
+547/4ba/0d2a actual budgets/results stay immutable; no retry/cap rescue.
 
-Old547pilot numericalCOMPLETE/CLIexit1after-save/all4negative and old4ba sampling
-E1runtimefailure316.6279944s beforepersist/scoring remain immutable. No retry,
-repin, refit or old efficacy/theory conclusion. Earlier molecular/precision/
-allocation/projective failures and mixed findings remain at their manifests.
+Prospective QUERY_ADAPTIVE_FALSIFIER_20261017_v002.md: >=20%sourceequal MSE decrease
+vs EACH12 fixed comparison readouts AND strictly better ALL4sources vs EACH.
+Operational screen, no clinical/statistical/journal threshold. Every outcome and
+cost remains visible. All4case predictions/q audit/journals persist before fullT
+or cached numericoldcontrol reads. B/6B PER hypothetical acquisition; no physical
+assay cost claim. Patient/QC/aliases/pretraining unknown; no untouched confirmation.
+
+NEXT invoke this NEWconfig ONCE now; no further ordinary approval/audit gate.
+Charge actual returned fits/PG/solves dynamically; inheritedPCA2/old9calls47objects
+separate. Follow existing process to terminal status, no restart/reinvoke. Root
+runs tools/research_hub_20261016/verify_adaptive_actual_v002.py ONLY AFTER exit0+
+ADAPTIVE_ACTUAL_COMPLETE/scientifictrue/exactSHA (process receipt includes SHA).
+Then preserve negative/mixed/failure and continue changed substantial method work.
+No B/gene/floor/lambda/radius/step/data rescue, final mainline user-owned.
+
+Previous ninth config0d2a completed exit0 and independently verified: fulljoint
+0.07434669979 loses simplepacket0.06794875764 ALL4sources (9.4158%worse), reference
+0.07300044021 (1.8442%worse); diagonal0.6193%gain mixed. ScreenFAIL/noexpansion.
+168/189full eval laws timeunresolved; no ideal-theory rejection. SourcePG58 and
+H-onlydeploymentFW121551 separate from historical1540AdamW/100meanArmijo/16trainingFW.
+Old547 all4negative/CLIexit1after-save and4ba E1runtimefail unscored preserved.
 
 ## Evidence and recovery
 

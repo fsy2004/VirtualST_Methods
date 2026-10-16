@@ -1,0 +1,133 @@
+{
+  "schema": "virtualst.query_adaptive.independent_verifier_source.v2",
+  "status": "COMPLETE_STOPPED",
+  "date_utc": "2026-10-16T22:58:18.395937+00:00",
+  "owner": "/root/adaptive_result_verifier",
+  "sole_hub": "01a146b5-10ea-79d2-9910-eb87c35f02d4",
+  "requested_model": "gpt-6.1-sol/ultra",
+  "fallback_allowed": false,
+  "runtime_attestation": "Requested routing only; hidden runtime identity is not independently exposed.",
+  "scope": "Post-completion independent arithmetic checker SOURCE ONLY plus invented helper fixtures. No actual check execution.",
+  "pins": [
+    {
+      "path": "work/research_hub_20261016/verify_adaptive_actual_v002.py",
+      "bytes": 65955,
+      "sha256": "c2c006fe87efda90b4383409121c11eac978d6f49452728a6425d9c9f173e826"
+    },
+    {
+      "path": "work/research_hub_20261016/adaptive_result_verifier_v002/test_helpers.py",
+      "bytes": 17234,
+      "sha256": "2220f72b1776cbae2c4569a1efd0ebe0cf13c92ed2e74212925c16ef0f489ee4"
+    },
+    {
+      "path": "work/research_hub_20261016/adaptive_result_verifier_v002/test_helpers.log",
+      "bytes": 1792,
+      "sha256": "d90834962fb4ab0d1b15bc483bf3cb74e4ab79802ff4fe3b0c2cfe5e1f301bd4"
+    }
+  ],
+  "schema_sources": [
+    {
+      "path": "knowledge/research_hub_20261016/query_adaptive_construction_v002.md",
+      "bytes": 39013,
+      "sha256": "95a8ad3db8c56e6a2c76ad9bf8dea829d40f329be1fec1d5b6f2fa8942636f4b"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/query_adaptive_interfaces_v002.md",
+      "bytes": 6845,
+      "sha256": "f9cf36243cc3f30390880d4afcaaf32f998cb492ee24c314a50492b476eb2062"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/runner.py",
+      "bytes": 44430,
+      "sha256": "8e2dd24ea68c1df2330b2f3d556afd99b9f50763fe11b2cbb08de7ef3f5b575d"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/release.py",
+      "bytes": 20209,
+      "sha256": "c5f4263e782e2b1b27abaf95dbd95c1018ced64ec2b8d8bb6318d96caec3e4e9"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/real_adapter.py",
+      "bytes": 18869,
+      "sha256": "72d7e517135cb4ac4b63ab2f07a9e09457bf12502ee35b6c154170719aba2fe6"
+    }
+  ],
+  "tests": {
+    "command": "python work/research_hub_20261016/adaptive_result_verifier_v002/test_helpers.py",
+    "kind": "invented_helper_fixtures_only",
+    "passed": 13,
+    "failed": 0,
+    "seconds": 0.837,
+    "covers": [
+      "inert stdlib imports",
+      "exact SHA terminal process and scientific result gate",
+      "UTF8 BOM process receipt",
+      "no config/raw/archive/NumPy on failed gate",
+      "native full/incomplete/census geometry",
+      ">=2-induced-edge support647 full4x4",
+      "analytic three-edge gain and losing field",
+      "negative parents and positive final convex estimates",
+      "conditional q half-uniform floor and scalar-root score check",
+      "native-row-major versus lex-ID count ordering",
+      "fresh per-policy acquisition journals, all pilots, no surplus/missing records",
+      "six original count columns only and missing rows never zero",
+      "bounded archive headers and no pickle",
+      "operational20percent/ALL4/each12 and zero-comparator null rule"
+    ],
+    "corrected_during_construction": [
+      "NumPy local runtime lacks private _read_array_header; replaced by public read_array_header_1_0/2_0.",
+      "Native final-set archive tuples and broker final count rows have distinct ordering; aligned explicitly from source."
+    ],
+    "not_run": [
+      "actual completion gate",
+      "actual verifier main",
+      "actual data/array/old numeric result reads",
+      "old77/83/14 or whole namespace tests",
+      "scientific fit or invocation"
+    ]
+  },
+  "future_entry": {
+    "command": "python work/research_hub_20261016/verify_adaptive_actual_v002.py --config-sha <future_frozen_64hex>",
+    "config": "experiments/QUERY_ADAPTIVE_20261017/actual_config_v002.json",
+    "process": "work/research_hub_20261016/adaptive_actual01_process.json",
+    "run": "work/method_construction_20261016/query_adaptive_v002/actual_run01",
+    "exclusive_output": "experiments/QUERY_ADAPTIVE_20261017/independent_check_v002.json",
+    "gate_failure": "VERIFICATION_NOT_STARTED; no output, no numerical imports, no configuration payload read"
+  },
+  "independence": [
+    "No VirtualST module imports/calls; no compiler/model replay, fit, refit, optimizer or full260 reconstruction.",
+    "Raw E/F/G/H original four gzip files only after gate; original six columns, native T and original ROI/source weighting.",
+    "Saved adaptive/noRNA q matrices and journal scores reconstructed by independent scalar-root law checks; uniform q derived directly.",
+    "Ordered compatible histories, symmetric padding, p(S), positive convex coefficients, parent moments/variance, exact means and risks rederived.",
+    "Thirteen arms retained; all eight frozen old ROI scalar risks must match exact pinned attestations and189 case/query/N/B/native targets.",
+    "Source-equal20percent against each12 plus strict all4sources; zero comparator relative gain null.",
+    "Dynamic model metadata costs; separate historical9calls47objects/PCA2; cumulative10calls only after successful actual validation.",
+    "Checker adds0 scientific calls and0 fits."
+  ],
+  "uniform_control_identity": "uniform_rb equals frozen padded_molecular under two distinct uniform edges+active uniform padding and final-S RB; actual checker compares each ROI risk/bias/variance. These are duplicate algorithmic controls, not independent methods.",
+  "limits": [
+    "Byte pins/AST closure/source/metadata establish recorded workflow only, not an adversarial guarantee.",
+    "No independent re-fit, policy Bayes-optimality proof or direct387 compiler replay.",
+    "All8cases remain adaptive; source rows are not independent patients, unknown patient/QC/pretraining aliases remain.",
+    "No clinical/statistical/causal/priority/physical-turnaround claims; mixed/failing/unresolved results and full costs retained."
+  ],
+  "actual_numeric_reads": false,
+  "actual_gate_evaluated": false,
+  "actual_output_created": false,
+  "scientific_calls_added": 0,
+  "scientific_fits_added": 0,
+  "source_writer_stopped": true,
+  "root_preoutcome_resource_limit_update": {
+    "reason": "NEWadaptive F1 fulltilelinear stage estimate294.435s leaves insufficient margin atprototype300s; before anyactualconfig/fit/invocation choose360s, total3000unchanged. Oldactualcards unchanged.",
+    "max_stage_seconds": 360,
+    "total_seconds": 3000,
+    "helper_tests": 13,
+    "seconds": 1.175,
+    "exit_code": 0,
+    "evidence": {
+      "path": "work/research_hub_20261016/adaptive_result_verifier_v002/root_resource_limits_helpers.txt",
+      "bytes": 1844,
+      "sha256": "95a30cc413d3bdb6dca1f79e43298f676c89e609eb5601e77cabe360a078a15a"
+    }
+  }
+}

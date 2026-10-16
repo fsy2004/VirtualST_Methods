@@ -1,0 +1,485 @@
+{
+  "schema": "virtualst.query_adaptive.runner_completion.v2",
+  "status": "COMPLETE_STOPPED",
+  "completed_utc": "2026-10-16T22:49:50.384501+00:00",
+  "owner": "/root/adaptive_runner",
+  "requested_model": "gpt-6.1-sol/ultra; no fallback",
+  "runtime_identity_claim": "not independently exposed; no hidden runtime attestation",
+  "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "source_only": true,
+  "scientific_evidence": false,
+  "actual_payload_reads": 0,
+  "scientific_fits": 0,
+  "scientific_invocations": 0,
+  "owned_source_pins": [
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/runner.py",
+      "bytes": 44430,
+      "sha256": "8e2dd24ea68c1df2330b2f3d556afd99b9f50763fe11b2cbb08de7ef3f5b575d"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_adaptive_v002/test_runner.py",
+      "bytes": 10750,
+      "sha256": "d32530225c4887e032b19350e956b4eee70bdc45c79cd24ff1f8011cdac330e4"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_adaptive_v002/runner_fixture.py",
+      "bytes": 10219,
+      "sha256": "9a39aa7faa1a20ea50640052a8dac5f0ca33ca39520a49535197f271c2221a41"
+    }
+  ],
+  "passing_source_closure_pins": [
+    {
+      "path": "src/virtualst/__init__.py",
+      "bytes": 83,
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/cohort.py",
+      "bytes": 15722,
+      "sha256": "2717871936f8a41c587f93a4844030b8bdf5815ab65b1b6158278a38827faa02"
+    },
+    {
+      "path": "src/virtualst/data.py",
+      "bytes": 8307,
+      "sha256": "fb95273be3feb02a1f6f150148cd3a22e760f182ad9ff64d7c6bb065ba55bc67"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/__init__.py",
+      "bytes": 84,
+      "sha256": "968d0e766f1ffb07e8f74cf5598826c1224bbb6baab46b741b1fcf3a12ab14e9"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/direct_query/__init__.py",
+      "bytes": 79,
+      "sha256": "7ca0a1d123f2ab11c7af3ef200080f8342acc24ae25d943883385a4d1814ec22"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/direct_query/query.py",
+      "bytes": 22167,
+      "sha256": "e4af37836fc81d8bc1c7bc45f50922e96b0eeb54bee32a377f73bd76f4fdf326"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/direct_query/ridge.py",
+      "bytes": 19113,
+      "sha256": "3cee86c1de40a2c50c4722b0e602acf3b3ea1fe3c1434db84d851abf94c2aa5d"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/mean_bridge.py",
+      "bytes": 18989,
+      "sha256": "d5b7e78048c388c207825a7c182414f47159e91ed21580fd62956b08c5c717b3"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/__init__.py",
+      "bytes": 78,
+      "sha256": "0a38b538a7a5d5a00d587dbe00485d9af99addb892f9526a5300518cf300335b"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/__main__.py",
+      "bytes": 139,
+      "sha256": "2647cd2799632dbda56c5042f6b73442e38189c33aa7a9af57da27b8c3acb31a"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/adapter.py",
+      "bytes": 8879,
+      "sha256": "71c6b68c95946fcb3862d11ac13e9a1247c7648ab89500cd08b7220a42a0e586"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/cli.py",
+      "bytes": 1491,
+      "sha256": "3699ec2114ebbb5dbafd391fed57ef1aef6c87087c03b871520e251e278eef91"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/contract.py",
+      "bytes": 11240,
+      "sha256": "137b7d967c7ec49d84cb7eef528c27b45468420de0bb421b54edd3671dc2926a"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/direct.py",
+      "bytes": 26995,
+      "sha256": "e85d6f40a547726839f402a07be1382428c32fee6ace3510bd3563eb537eda69"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/features.py",
+      "bytes": 30622,
+      "sha256": "ec3c4941dc6366bb45cfed39e73c2cad2d242d900a0e5955fa0dac3d28e4be02"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/inference.py",
+      "bytes": 13351,
+      "sha256": "d41013ac7739b8a7614c07e11426a24f3be814d2d0901e4d96bbb95b72fd64dc"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/learning.py",
+      "bytes": 24505,
+      "sha256": "810b5cbf954fecfb807ef44592ead0ca19b03c3a019ffa8b41224da9cc921ebe"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/real_adapter.py",
+      "bytes": 18869,
+      "sha256": "72d7e517135cb4ac4b63ab2f07a9e09457bf12502ee35b6c154170719aba2fe6"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/release.py",
+      "bytes": 20209,
+      "sha256": "c5f4263e782e2b1b27abaf95dbd95c1018ced64ec2b8d8bb6318d96caec3e4e9"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/runner.py",
+      "bytes": 44430,
+      "sha256": "8e2dd24ea68c1df2330b2f3d556afd99b9f50763fe11b2cbb08de7ef3f5b575d"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/__init__.py",
+      "bytes": 84,
+      "sha256": "3c4522e91170811b83a0482af52bfb0f4d2556b2647475e068db9d5cefcd2e57"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/barrier.py",
+      "bytes": 14514,
+      "sha256": "d2bd639ffbdf8d154f7529921f485dd13f2a8fa4891c7fe4d3c72cb10996bf43"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/contract.py",
+      "bytes": 22427,
+      "sha256": "cac0c94ff4681f7a12dcd6fa7fadc1b8e7afeb666ab02d29b5bae3350e43bb99"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/learning.py",
+      "bytes": 28356,
+      "sha256": "eaf81fac4df26f5520877b3e4904fa042fa566b24a64ce6bdbfb346c0fe6eae0"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/metrics.py",
+      "bytes": 13111,
+      "sha256": "d781bf6652ac3d935315ac9b99f9e5ef7c484625894bf7a97ccd33e2f785c207"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/real_adapter.py",
+      "bytes": 12852,
+      "sha256": "edf4c555d1f1b5c0cb865ff453be72fe805d48f9cfaafa004a30de9b83b2106f"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/release.py",
+      "bytes": 23106,
+      "sha256": "9ddf1b9afe4a551a7335c3e7cc376268170df8c11895d65ce44e9067a097a016"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/runner.py",
+      "bytes": 36951,
+      "sha256": "db1a953ad8228cb0869f7470e389f09005f0e84e95764efe8993e69a52447f63"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_sampling_v001/__init__.py",
+      "bytes": 88,
+      "sha256": "9dd51076da20a934c1287a46a528ae68d53a13d2cc0b6b6c2d277bfcc8b19601"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_sampling_v001/features.py",
+      "bytes": 27710,
+      "sha256": "3baa151442d110f6ade2d75b19e08069ccb28a0c6a158d2fb326559fd9747be0"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_sampling_v001/geometry.py",
+      "bytes": 27477,
+      "sha256": "c0a5776978708931515a082651674438659a8c12f066adb56f56448d7adb725a"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_sampling_v001/inference.py",
+      "bytes": 20242,
+      "sha256": "c8118de61449ab3be9fb4f3b72af8db84b02487beeb1ff65c1b1dafa391d2642"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_sampling_v001/learning.py",
+      "bytes": 46430,
+      "sha256": "c352f919eab4730e1c9a79a6ab989af698e7b19841f9b6b2f2d1a2c749e13018"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_sampling_v001/packet.py",
+      "bytes": 8553,
+      "sha256": "a1f6492f335fc0edc0a31d14d69d324b85a6134d78442d21ec0c5518b52c4b20"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_sampling_v001/real_adapter.py",
+      "bytes": 20278,
+      "sha256": "4a0649871f3c10b7421f5f406b8b8a2e562734356fe8f2ebf0dd2b8096eec569"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_sampling_v001/release.py",
+      "bytes": 11044,
+      "sha256": "f9f6217befd1edb0ddad7d59f0ffdda40eccc9eb3d04a63c978bbf475f029362"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/training.py",
+      "bytes": 13824,
+      "sha256": "db120b8666775afae54c6ad82c71f9e3e33abcd8e8e39578214548ea34395208"
+    },
+    {
+      "path": "src/virtualst/observation.py",
+      "bytes": 5882,
+      "sha256": "119dd3464a6cb2ed4e5bf780cfffe9946f2db0712515bf8cf0c627b0eca2d2e3"
+    }
+  ],
+  "checks": {
+    "command": "$env:PYTHONPATH='src'; python -m unittest discover -s tests/method_construction_20261016/query_adaptive_v002 -p test_runner.py -v",
+    "count": 4,
+    "exit_code": 0,
+    "seconds": 29.253,
+    "scope": "own NEW runner tests only; no old namespace checks",
+    "evidence": {
+      "path": "work/research_hub_20261016/adaptive_runner_v002/runner_checks_final.txt",
+      "bytes": 609,
+      "sha256": "e85ffc3e0a00bb566cdfc6cd4477f56f16f3b05b5ec8609853a35bfab94944a5"
+    }
+  },
+  "constructed_pipeline": {
+    "fixture_root": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\adaptive_runner_v002\\invented_runner_j92ckj6g",
+    "config_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\adaptive_runner_v002\\invented_runner_j92ckj6g\\invented_adaptive_release.json",
+    "config_sha256": "a9a562887467a96de79ee1b65f61762529da05eb3bd1cae34dc7eeb87eb898d8",
+    "output_dir": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\adaptive_runner_v002\\invented_runner_j92ckj6g\\exclusive_output",
+    "scientific_evidence": false,
+    "total_wall_seconds": 21.251495900003647,
+    "fit_object_count": 4,
+    "status": "ADAPTIVE_ACTUAL_COMPLETE",
+    "source_equal_MSE_is_invented_only": true,
+    "learned_component_count": 8,
+    "closed_solves": 1,
+    "projected_gradient_accepted_steps": 25,
+    "objective_gradient_evaluations": 44,
+    "scientific_calls": 0,
+    "scientific_fit_count": 0,
+    "result_pin": {
+      "path": "work/research_hub_20261016/adaptive_runner_v002/invented_runner_j92ckj6g/exclusive_output/result.json",
+      "bytes": 76700,
+      "sha256": "73c59bf0f21e45b60749398c69850eb943f7036c24e2633987628d692b63c1a3"
+    },
+    "fixture_population": "all8 cases; A1 unavailable; B-D fitting; E/F/G/H held; 2 ROIs per case with noncensus and census; C/E isolated row absent, observed mask retained"
+  },
+  "contracts_verified": [
+    "exact NEW marker/config/card/25input/fourcachedJSON byte pins and one consumed exclusive lease before numeric intake",
+    "PCA8 inherited with fit patched to fail; source/ROI active support immutable; original actual304/67/189 gate",
+    "shared scaler + adaptive/noRNA contrast + direct; returned fitting-object cost charged before persistence or later caps/failure",
+    "complete all8 H geometry/models/policydefinitions/caseplans sealed before any held decode",
+    "each hypotheticalS uses fresh single-use broker and H-only compatible labelled exact history replay",
+    "actual positive final-S p for own adaptive/noRNA/uniform law; direct under adaptive p only",
+    "sameS noRNA direct companion recomputed from frozen noRNA state; no borrowed-law unbiasedness claim",
+    "all4 case archive/receipt/journal bytes persisted before cached baseline numericJSON or fullT access",
+    "cached8 fixed controls exactcase/query/nativeT/N/B/bank/config matched; no old fit or FW work",
+    "parent/RB diagnostics from same histories, no extra fits; rawdirect preserved plus separate observedrange projection",
+    "partial failure preserves completed object/PG counts and all existing artifacts; no retry or overwrite",
+    "fixture cost marked0scientific calls/fits; no efficacy or theoretical claim follows from tests"
+  ],
+  "prediction_schema": {
+    "archive": "predictions/<case>.npz",
+    "prefix": "ROI<original_plan_index>_",
+    "q_audit_keys": [
+      "adaptive_q_by_pilot",
+      "no_rna_q_by_pilot"
+    ],
+    "q_shape": "N_original_edges x N_original_edges; census zeros exempt; every noncensus pilot collected after fresh acquisitions",
+    "support": "final_endpoint_ids[nsets,B], final_counts[nsets,B,6], native_edge_ids[N,2]",
+    "arms": "each of5newarm values[nsets] plus <arm>_actual_p[nsets]",
+    "other": "adaptive_coefficients, parent_mean, parent_second, parent_negative_conditional_mass, q_movement_L1, maximum_identity_residual",
+    "journal": "predictions/<case>_acquisitions.jsonl.gz; full event/conditional scores/q/history/request/countidentity trace",
+    "receipt": "predictions/<case>_predictions.json; exact archive and journal pins plus context/policy IDs/RNG states"
+  },
+  "resource_boundaries": {
+    "cap": "one300s ceiling per named source-law stage, adaptive pairedwithdirect and sameS diagnostic companions; archive persistence separate; total3000s/RSS3GiB/output256MiB/oneCPU from prospective release",
+    "actual_run_authorization": "none created or consumed; source-only until hub NEW prospective configuration/card",
+    "constructed_wall_seconds": 21.251495900003647,
+    "constructed_stage_seconds": [
+      {
+        "stage": "H_and_inherited_PCA8_loading",
+        "seconds": 2.049460900001577,
+        "status": "complete"
+      },
+      {
+        "stage": "all_eight_H_geometry_and_support_before_counts",
+        "seconds": 0.015819699998246506,
+        "status": "complete"
+      },
+      {
+        "stage": "fitting_count_loading:B1",
+        "seconds": 0.5135707000008551,
+        "status": "complete"
+      },
+      {
+        "stage": "fitting_count_loading:C1",
+        "seconds": 0.5674350000044797,
+        "status": "complete"
+      },
+      {
+        "stage": "fitting_count_loading:D1",
+        "seconds": 0.43073010000080103,
+        "status": "complete"
+      },
+      {
+        "stage": "fit:shared_H16_RNA13_scaler",
+        "seconds": 0.003988900003605522,
+        "status": "complete"
+      },
+      {
+        "stage": "fit:moment_adaptive",
+        "seconds": 0.051441200004774146,
+        "status": "complete"
+      },
+      {
+        "stage": "fit:moment_no_rna",
+        "seconds": 0.05632470000273315,
+        "status": "complete"
+      },
+      {
+        "stage": "direct_training_all_supported_S_actual_adaptive_p",
+        "seconds": 0.9281790000022738,
+        "status": "complete"
+      },
+      {
+        "stage": "fit:adaptive_direct",
+        "seconds": 0.018858999996155035,
+        "status": "complete"
+      },
+      {
+        "stage": "persist_all_H_geometry_models_and_policy_definitions",
+        "seconds": 0.13572109999950044,
+        "status": "complete"
+      },
+      {
+        "stage": "all_H_model_policy_barrier",
+        "seconds": 0.05342250000103377,
+        "status": "complete"
+      },
+      {
+        "stage": "held_simulator_decode_once:E1",
+        "seconds": 0.5528110999948694,
+        "status": "complete"
+      },
+      {
+        "stage": "sparse_adaptive_rb_predictions:E1",
+        "seconds": 0.4503136999992421,
+        "status": "complete"
+      },
+      {
+        "stage": "sparse_no_rna_rb_predictions:E1",
+        "seconds": 0.1510467999978573,
+        "status": "complete"
+      },
+      {
+        "stage": "sparse_uniform_rb_predictions:E1",
+        "seconds": 0.08743669999967096,
+        "status": "complete"
+      },
+      {
+        "stage": "persist_all_source_law_predictions:E1",
+        "seconds": 0.017663099999481346,
+        "status": "complete"
+      },
+      {
+        "stage": "held_simulator_decode_once:F1",
+        "seconds": 0.7173299000060069,
+        "status": "complete"
+      },
+      {
+        "stage": "sparse_adaptive_rb_predictions:F1",
+        "seconds": 0.5686499000003096,
+        "status": "complete"
+      },
+      {
+        "stage": "sparse_no_rna_rb_predictions:F1",
+        "seconds": 0.14653180000459542,
+        "status": "complete"
+      },
+      {
+        "stage": "sparse_uniform_rb_predictions:F1",
+        "seconds": 0.08477720000519184,
+        "status": "complete"
+      },
+      {
+        "stage": "persist_all_source_law_predictions:F1",
+        "seconds": 0.012192100002721418,
+        "status": "complete"
+      },
+      {
+        "stage": "held_simulator_decode_once:G2",
+        "seconds": 0.8993789999949513,
+        "status": "complete"
+      },
+      {
+        "stage": "sparse_adaptive_rb_predictions:G2",
+        "seconds": 0.5236154000012903,
+        "status": "complete"
+      },
+      {
+        "stage": "sparse_no_rna_rb_predictions:G2",
+        "seconds": 0.27259800000319956,
+        "status": "complete"
+      },
+      {
+        "stage": "sparse_uniform_rb_predictions:G2",
+        "seconds": 0.14492579999932786,
+        "status": "complete"
+      },
+      {
+        "stage": "persist_all_source_law_predictions:G2",
+        "seconds": 0.015192699996987358,
+        "status": "complete"
+      },
+      {
+        "stage": "held_simulator_decode_once:H1",
+        "seconds": 0.6551660999975866,
+        "status": "complete"
+      },
+      {
+        "stage": "sparse_adaptive_rb_predictions:H1",
+        "seconds": 0.45258010000543436,
+        "status": "complete"
+      },
+      {
+        "stage": "sparse_no_rna_rb_predictions:H1",
+        "seconds": 0.2402105000001029,
+        "status": "complete"
+      },
+      {
+        "stage": "sparse_uniform_rb_predictions:H1",
+        "seconds": 0.044730100002198014,
+        "status": "complete"
+      },
+      {
+        "stage": "persist_all_source_law_predictions:H1",
+        "seconds": 0.01164549999521114,
+        "status": "complete"
+      },
+      {
+        "stage": "postprediction_cached_fixed_control_validation",
+        "seconds": 0.02129609999974491,
+        "status": "complete"
+      },
+      {
+        "stage": "separate_full_truth_scoring:E1",
+        "seconds": 0.24495870000100695,
+        "status": "complete"
+      },
+      {
+        "stage": "separate_full_truth_scoring:F1",
+        "seconds": 0.26054650000151014,
+        "status": "complete"
+      },
+      {
+        "stage": "separate_full_truth_scoring:G2",
+        "seconds": 0.23278600000048755,
+        "status": "complete"
+      },
+      {
+        "stage": "separate_full_truth_scoring:H1",
+        "seconds": 0.23795959999551997,
+        "status": "complete"
+      }
+    ]
+  },
+  "known_limits": [
+    "Invented fixture timing is not actual fullbank performance.",
+    "All8 original cases remain adaptive; no untouched confirmation.",
+    "Exact enumeration is per-acquisition B, cumulatively larger RNA access.",
+    "A solver raising before returning exposes unknown partial internal work; failure explicitly records that limit."
+  ],
+  "writer_state": "ALL_OWNED_SOURCE_TEST_AND_COMPLETION_WRITES_STOPPED_AFTER_THIS_RECEIPT"
+}

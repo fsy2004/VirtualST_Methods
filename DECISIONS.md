@@ -1713,3 +1713,109 @@ Internal dispatch/reporting among registered roles is authorized, external conta
 and background automation are not. Routine6.1-sol/ultra; critical original-math/
 new-direction6-astra/ultra only; no fallback/root runtime unattested. Scope/secrets/
 owned-private/live-tip review precedes meaningful small-text commit/private sync.
+
+
+## D182 / 2026-10-17 / Accept minimum global-query computation and compare spatial query objects
+
+Hub read METHOD/DRAFT/capability and original/post-repair review, verified12new
+v001 file pins plus6original audit pins against actual bytes, and accepted the
+reported29actual constructed tests0.550s without unnecessary same-version repeat.
+The positive mean bridge/global whole-gene shared-parameter design/finite Armijo
+head is a minimum computational implementation, not a scientific fit or useful
+gain. Independent moving-rank and overflow findings were repaired with retained
+regressions/recheck. Reference factorization, H-projection/real orchestration and
+faithful PERSIST are still absent. V001 files froze; a separately named four-file
+completion/comparator extension is dispatched, never a fit or v001 rewrite.
+
+Hub fully read the four domain notes/structured proposal snapshots. Three routine
+domain delegates stopped; literature root was finishing one critical mathematical
+construction and final finite receipt at this checkpoint. It is not misreported
+as all-stop or complete intake before its actual hash receipt. The candidate
+objects remain distinct/unselected: paired-label mean budget, dense image/context,
+expected program coactivity and aggregate-event/local-joint event inference.
+STFlow joint-law/program generation/LLP-MM factorial training are prior art;
+direct same-query regression and the old molecular-field event extension can
+absorb supposed increments. Algorithmic benefit must be measured honestly.
+
+Independent critical mathematics derives proper noisy-query risk, a nonnegative
+program-overlap inconsistency counterexample, a coherent gene/factor lift, bounded
+loading learner and direct residual-ridge rival. First moments do not determine
+second moments; the mean bridge needs stronger pathwise/moment structure before
+offpanel second-moment identification. Disjoint programs on different supports
+have zero factorial correction; correction cannot be the actual increment there.
+Single-scalar query fitting does not establish an operator-sharing advantage.
+Query means, realized tissue states and threshold probabilities remain different.
+
+Header-only metadata audit of the externally proposedCXCL9/CXCL10 versus
+CD3D/CD3E/CD8A/CD8B programs found all6 absent from the old128panel; A1 raw
+header lacksCD3E, other7 have all6. Zero numeric rows opened. This requires a NEW
+explicit query/panel/mask/source contract; no automatic gene substitution/case
+exclusion/zero-fill or reinterpretation of old outcomes. Raw8JPEG and343240902B
+Kaiko weights exist, but no dense token/gradient pass was done. Single-view token
+storage planning is2099564544B before gradients/context. Empirical registration
+exists; scanner_mpp/capture diameter unknown,200um cardinal pitch is nominal.
+Native-lattice exploration does not justify calibrated micrometer/contact claims.
+
+First60file milestone90f89a562afa81038a2516183a824b691bf768c1/tree
+c086a8fab40593ed63bd2ae0d7d6a92397aa5080 exactly private-synced by inspected scope,
+receipt work/research_hub_20261016/private_sync_v001.json. Active worker files
+were excluded; small-text indexes record that finite scope. All6adaptive calls/
+28fits/1540updates+16FW and negative/mixed results remain; no new fit, independent
+confirmation, resource release or final mainline. User material/final decisions
+retained, ordinary authorized construction continues. Historical decision bytes
+remain an exact prefix with explicit UTF-8/new CRLF append and recoverable backup.
+
+
+D182 final literature checkpoint: all v001 writers actually STOPPED and packet
+frozen. Root verified29smalltextpins plus manifest1acfae08bd38ce2d3eb19b30cd0a3128ba6aa3801a5f95d7649f15a783a54ba5,
+read final critical construction, synthesis and proposals.15selected substantive
+primary lineages carry actual source-specific depth; metadata/code/failures are
+not papers and no complete15proof/field coverage is claimed. Worker108hashchecks/
+91uniqueevidencefiles are provenance QA, not scientific reproduction.
+
+Final correction: fixed-query direct estimation is the minimal algorithm;
+mean-preserving nonnegative finite atoms produce compatible means/moments and
+allow the exclusion counterexample that matching lognormal marginals cannot
+fit (crossmoment0 versus lowerbound1/8). Equal-atom/zero-loading initialization
+can be stationary; preserve prespecified distinct init and collapsed baseline.
+Sharing/no-sampling cost must beat same-query residual ridge/MLP and aligned
+joint-generation controls. No new fit or panel is released. Future evidence work
+uses disjoint v002 paths, preserving all frozen v001 hashes.
+
+
+D182 comparator-domain correction: independent v002 review discovered raw-norm
+underflow in its initial support helper/NNLS scale and an analogous extreme-row
+limitation in frozen v001 dictionary_query_support. V001 pins remain exact, no
+scientific result used the fixture, and29checks retain their original scope.
+Future actual support checks must use the v002 scaled reference_support path
+after focused repair recheck; do not call the historical raw-norm helper under
+that extreme domain. Comparator may fail with zero-NNLS/positive-count infinite
+risk and is not a demonstrated strongest PERSIST substitute. Real execution
+still needs a complete viable strongest-comparator/target/resource contract.
+
+Literature v001 remains frozen after acceptance. A new finite v002_comparators
+subdirectory packet was dispatched for STFlow actual inference/code/query/cost
+and only necessary nearest prior art. It cannot change v001 aggregates, choose
+the mainline, download large data/weights, install or fit. Internal reporting
+authority persists among registered roles; no automation/external contact.
+
+
+D182 comparator completion checkpoint: v002 froze its3newcode/test/docpins plus
+completionc69bc8ad95d2c9348f40ba7850a3799300dcee03ebd9aae7ba1f33a83a69e55e.
+Root verified final pins, parentreceipt, independent focused-review/log hashes
+and actual unified42constructed tests0.166s OK(29prior+13new), without repeating
+same-version tests. Scaled-SVD reference_support and common-scalar NNLS repairs
+are accepted; future support uses that new authoritative symbol. Frozen v001
+helper's documented extreme raw-norm limitation remains historical, no scientific
+result affected. PERSIST contract was read; the implemented greedy NNLS control
+is not PERSIST reproduction and may fail on infinite score. No completed strong
+scientific comparison or efficiency/accuracy claim follows.
+
+Only new method direct_query subdirectories are now dispatched for generic
+query/mask/overlap/contraction, mean-product/residual-ridge and analytic-readout
+constructed work. This is independent of choosing the clinical panel/mainline;
+it cannot read real counts/features/pixels, fit science, modify frozen17files,
+install/download resources or erase negative evidence. Literature's separate
+v002_comparators scope continues. All completed v001 literature and v001/v002
+method source receipts remain exact. Final scientific mainline/material choices
+remain with the user. No scientific run added to6calls/28fits/1540updates+16FW.

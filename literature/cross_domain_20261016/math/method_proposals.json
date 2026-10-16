@@ -1,0 +1,56 @@
+[
+  {
+    "id": "MATH-P01",
+    "status": "PROPOSED_NO_REAL_FIT",
+    "target": "E[sum_ij W_ij (w_p^T Lambda_i)(w_q^T Lambda_j)|H] on native supports; captured intensity under declared count measurement law",
+    "mechanism": "Direct unbiased factorial-product targets with complete support-overlap correction; shared positive second-moment field rather than product of conditional means",
+    "train": "Paired H/raw native integer counts on fitting patients/sources; fixed query/program/graph construction; optional unpaired reference is declared and shared in comparators",
+    "deployment": "H/image coordinates only; stored mean and moment field; no target RNA or library total",
+    "assumptions": [
+      "Conditional independent Poisson base captured counts for latent-intensity interpretation, or explicitly changed observation-query target",
+      "Finite product second moment",
+      "Legal fixed support/query selection",
+      "Generalization across held sources remains unproved"
+    ],
+    "fitting": "Patient/source weighted squared loss between query field and corrected raw products; possible PSD lognormal covariance kernel parameterization",
+    "baseline": [
+      "Same gene-mean products",
+      "Direct H-to-query regression of matched capacity",
+      "Same field with covariance zero",
+      "STFlow/aligned joint generation per integrated source contract",
+      "Identical reference completion if extra RNA used"
+    ],
+    "closest_prior_art": [
+      "Poisson factorial moments established",
+      "Root-reported LLP-MM moment matching",
+      "Root-reported STFlow whole-slide joint generation",
+      "Program-space generation already known"
+    ],
+    "smallest_discriminator": "Existing adaptive HER2ST cache only, fixed tiny query list and distance kernels; compare held-source paired noisy query risk; no new scientific run authorized by this packet",
+    "stop": "No advantage beyond direct query regression or product means: no unique field increment; preserve failure and do not widen endpoint set",
+    "evidence": "Own mathematical derivation/counterexamples; algorithmic benefit conjectured"
+  },
+  {
+    "id": "MATH-P02",
+    "status": "PROPOSED_NO_REAL_FIT",
+    "target": "c^T vec(Pi) over H\u2013RNA couplings satisfying all legal global/local observed constraints",
+    "mechanism": "Query extrema and LP dual witnesses; amortize stable functionals without requiring unique latent coupling",
+    "train": "Fitting-only H representation, reference states/margins, paired anchor distributions or shared cross moments, declared discrepancy tolerances",
+    "deployment": "Frozen H bin/readout and query primal/dual certificate; no target RNA",
+    "assumptions": [
+      "Reference-to-target population/assay margin transport or explicit discrepancy set",
+      "Feasible finite coupling set",
+      "Statistical uncertainty requires separate patient-aware estimation"
+    ],
+    "fitting": "Fit observed moments; solve finite query LP/duals; entropy center only a selected prediction and never biological identification",
+    "baseline": [
+      "Direct query regression",
+      "Reference completion composed with H-to-anchor predictor",
+      "Same-information entropic OT/decoder",
+      "Direct finite transport bounds"
+    ],
+    "smallest_discriminator": "Constructed 2x4 LP already checked: identical complete reference plus oracle gene means gives coactivation[0,.5]; one paired query constraint gives[.5,.5]. Real-data utility untested.",
+    "stop": "Wide/uninformative bounds or equivalent direct predictor: no substantial capability established",
+    "evidence": "Exact observation-equivalence derivation and finite LP; not a new LP/transport theorem"
+  }
+]

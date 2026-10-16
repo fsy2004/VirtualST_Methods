@@ -1,0 +1,150 @@
+{
+  "schema": "virtualst.reference_comparator_construction.v002",
+  "status": "COMPLETE_CONSTRUCTED_ONLY_FROZEN_FOR_HUB",
+  "completed_utc": "2026-10-16T16:15:22.660413+00:00",
+  "completed_Asia_Shanghai": "2026-10-17T00:15:22.660413+08:00",
+  "method_worker": "01a1454f-b5ba-70f3-9614-95c1c0d8e0bc",
+  "canonical_hub": "01a14558-b737-71b2-817b-5f56f800b8e6",
+  "parent_receipt": {
+    "path": "knowledge/method_construction_20261016/completion_v001.json",
+    "bytes": 10028,
+    "sha256": "9016bc55f5bffec6fe92c6272130c8acd724776e48f5b055d925135943ae7d96"
+  },
+  "parent_12_listed_pins_unchanged": true,
+  "implemented": [
+    "same-frozen-B per-row nonnegative least-squares completion of predicted anchor means",
+    "safe scaled-SVD dictionary mean-support diagnostic",
+    "fixed observed-Q raw-count mean score",
+    "reference-only Q-targeted greedy statistical panel control with free candidate choice and fixed constant fallback"
+  ],
+  "not_implemented": [
+    "official/adapted PERSIST training and panel reproduction",
+    "unpaired reference dictionary factorization or reference split/constant fitting",
+    "independent anchor-image MLP and full scientific comparator runner",
+    "new clinical query/second-moment algorithm or real experiment"
+  ],
+  "authoritative_future_dictionary_support_symbol": "virtualst.method_construction_20261016.reference_completion.reference_support",
+  "known_v001_limit": {
+    "symbol": "virtualst.method_construction_20261016.global_design.dictionary_query_support",
+    "defect": "raw Frobenius norms can underflow for finite tiny query rows and fabricate support",
+    "action": "Frozen unchanged. Do not use for extreme tiny rows; use v002 safe helper for future actual dictionary support checks. New bridge-to-safe-helper regression covers unsupported and exact supported cases.",
+    "scientific_results_affected": false,
+    "claim_scope": "No real scientific fit used this prototype; original29checks remain their actual finite constructed scope."
+  },
+  "review": {
+    "report": {
+      "path": "work/method_construction_20261016/reference_completion_review_v002.md",
+      "bytes": 7255,
+      "sha256": "98d9e0835c9fdbd5579ae154254e44a1b962e1efdb23d7a7ed656a761cbf2ee3"
+    },
+    "findings": 2,
+    "status": "Both numerical findings resolved and independently rechecked on final source",
+    "details": [
+      "Scale-normalized row basis/query residual prevents false support at1e-200",
+      "Joint scalar A/b normalization preserves NNLS minimizer and tiny exact-anchor coefficient1"
+    ],
+    "original_fixture_and_repaired_source_trace": "Ignored review retains pre-fix examples and final source hash; tests preserve regressions."
+  },
+  "checks": {
+    "command": [
+      "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests/method_construction_20261016",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "PYTHONPATH": "src",
+    "exit_code": 0,
+    "tests": 42,
+    "reported_seconds": 0.166,
+    "passed": true,
+    "scientific_validation": false,
+    "created_utc": "2026-10-16T16:14:17.228596+00:00",
+    "log_path": "work/method_construction_20261016/v002_combined_checks.txt",
+    "log_sha256": "f99c12584b4aca6b8f8ce462b70b823d54e80889eea56417e62662076ff2bc97"
+  },
+  "new_v002_tests": 13,
+  "prior_tests": 29,
+  "scientific_validation": false,
+  "dependencies": {
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "installed_or_updated": false,
+    "NNLS_runtime_contract": "Existing scipy.optimize.nnls(A,b,maxiter=3K); inspected actual signature/doc; no deprecated atol used."
+  },
+  "persist_source_contract": {
+    "official_repo": "iancovert/persist",
+    "commit": "a16a496141f28e495493361a1a127bb340c6517f",
+    "depth": "11 selected original Methods/transfer sections and8 official code/tutorial sources statically read; not a paper reproduction or executed training",
+    "receipt": {
+      "path": "work/method_construction_20261016/persist_contract_v002.json",
+      "bytes": 8474,
+      "sha256": "790dcbfad8fb9468ce4326859be90c8871acbe81ff453794abbef8beb266e25e"
+    },
+    "critical_boundary": "Binary input, log1pCPM/hurdle target; Gamma-only physical input required to survive candidate reset; trials/gate lambda searches/final image fits have distinct budgets."
+  },
+  "limitations": [
+    "Caller must enforce legal reference training/validation/source ancestry, masks and fixed Q; boundary strings cannot certify it",
+    "NNLS zero Q with positive count has infinite mean-score risk; all-infinite greedy stage fails. No epsilon/pseudocount or outcome-driven metric change implemented",
+    "Reference-only individual RNA reconstruction need not target image-predictable variation; statistical control is not demonstrated strongest method",
+    "No target-library offset, query mean-to-second-moment transfer, data efficiency or laboratory cost saving is established"
+  ],
+  "consumed_frozen_cross_domain_packet": {
+    "pins": [
+      {
+        "path": "knowledge/cross_domain_20261016/synthesis.md",
+        "bytes": 14271,
+        "sha256": "53d1e635444d3049789984c2b9e0e80b74e52c48cb05616cda44c0ea6f197f5a"
+      },
+      {
+        "path": "knowledge/cross_domain_20261016/method_proposals.json",
+        "bytes": 18327,
+        "sha256": "8d50df2d27d5df56af323a77b0ec44d8c1983896a3057f5635b8064c928247ea"
+      },
+      {
+        "path": "knowledge/cross_domain_20261016/critical_math.md",
+        "bytes": 22873,
+        "sha256": "42446d480cf11c9360282e779c1380545d9d2f9c3a6476e88c50923291505d1e"
+      },
+      {
+        "path": "literature/cross_domain_20261016/packet_manifest_v001.json",
+        "bytes": 7617,
+        "sha256": "1acfae08bd38ce2d3eb19b30cd0a3128ba6aa3801a5f95d7649f15a783a54ba5"
+      }
+    ],
+    "reading_depth": "Full synthesis and critical_math read; method_proposals first proposal inspected; manifest identity checked. Prior selected domain reads retain their own recorded depth.",
+    "next_inference": "Direct fixed-query mean-product/residual ridge/MLP is the proposed minimum; mean-preserving finite atoms/event-chain are unselected candidates with explicit controls, not a new fit authorization."
+  },
+  "facts": {
+    "new_scientific_fits": 0,
+    "new_scientific_array_decodes": 0,
+    "new_data_weights_installs_server": false,
+    "v001_edits": false,
+    "canonical_index_or_git_edits_by_worker": false,
+    "all_v002_writers_stopped_after_this_receipt": true
+  },
+  "next": "Hub integrates frozen four-domain packet and comparator contract, chooses precise prospective query/panel/mask roles before any new real execution. No further algorithm expansion or scientific fit is queued by this receipt.",
+  "pins": [
+    {
+      "path": "src/virtualst/method_construction_20261016/reference_completion.py",
+      "bytes": 15465,
+      "sha256": "f9467ce43ec1b92688370c0bf8be0a32a3b532863175e783ff2cb8724915a83d"
+    },
+    {
+      "path": "tests/method_construction_20261016/test_reference_completion.py",
+      "bytes": 11682,
+      "sha256": "cf398ab462b5c4d333924120d8f97140e266034937f710d844abae9b21df20bc"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/comparator_contract_v002.md",
+      "bytes": 19897,
+      "sha256": "072f8d39c45e8055ff41459225d9f546ffc17c11c22df0771e452a216c8f5b60"
+    }
+  ]
+}

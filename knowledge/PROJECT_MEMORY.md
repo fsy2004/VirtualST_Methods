@@ -132,3 +132,15 @@ information requires Jacobian pullbacks; per-spot latent curvature is a differen
 object. Frozen-head failures do not demonstrate discarded image information.
 Compare complete mechanisms and equal-information strong controls before claims;
 literature broadening must remain open to new useful routes, not endorse one seed.
+
+
+D182: minimum shared-query source passed29constructed checks and a narrow
+independent numerical repair recheck; this is not utility evidence. Distinguish
+mean, second moment and event query. A mean-only reference cone does not identify
+offpanel second moments. Disjoint-program/different-support pair correction is0,
+so the actual increment must be query risk/sharing/cost against direct regression.
+Arbitrary overlapping-program positive moments may not lift to a gene field.
+Clinical proposed6genes are absent from old128panel; A1 raw header lacksCD3E;
+preserve this finding and declare a new panel/mask target before numerical work.
+Kaiko/raw8images exist; final768D cache is not dense token/gradient readiness.
+Scanner scale unknown; nominal pitch/empirical registration do not prove contacts.

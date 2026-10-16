@@ -1,0 +1,121 @@
+{
+  "schema": "virtualst.cross_domain_method_packet.v1",
+  "date": "2026-10-16",
+  "status": "PROPOSED_UNSELECTED_NO_SCIENTIFIC_FIT",
+  "purpose": "Change the observed supervision/query object and test substantial useful capability under matched information; no novelty guarantee or final mainline selection",
+  "proposals": [
+    {
+      "id": "XD-P01",
+      "title": "Direct conditional neighborhood coactivity on measured supports",
+      "status": "MATHEMATICAL_CONSTRUCTION_COMPLETE_MINIMUM_REAL_FIT_NOT_READY",
+      "clinical_use": {
+        "measurement": "Expected native-support chemokine--T-lineage program coactivity, inspired by Wu2021 Fig7a/g and contextualized by MAYA2026 spatial immune architecture",
+        "program_A": ["CXCL9", "CXCL10"],
+        "program_B": ["CD3D", "CD3E", "CD8A", "CD8B"],
+        "weights": "Initially unit nonnegative gene weights; disjoint measured programs; freeze any fitting-derived scales before outcome assessment",
+        "population": "Existing breast source material for exploratory feasibility; human breast/CRC clinical sources motivate the query but are not interchangeable cohorts",
+        "scale": "Native measured supports and predeclared lattice adjacency initially; calibrated physical distance only when scanner/support metadata exists",
+        "endpoint": "Held-source proper squared risk for a fixed expected count-product/intensity-product query; later independently registered protein/pathology evidence if available",
+        "not_supported": ["Cellular origin of CXCL10", "Physical cell contact or recruitment", "Treatment benefit", "Threshold-event probability", "Metastasis risk", "Single-patient private molecular realization"]
+      },
+      "bottleneck": "Gene conditional means and a full unpaired RNA joint reference do not identify the H-conditioned spatial second moment. Product-of-mean maps can miss conditional coactivity; whether real H supports useful additional prediction is unknown.",
+      "recommended_minimum_algorithm": "First implement the legal query/mask/overlap interface and direct fixed-mean residual ridge/MLP to the SAME query. Do not privilege a structured moment operator for a single scalar query; a structured extension needs a fixed multi-query sharing or total-cost hypothesis.",
+      "target": "F_ab,K(H)=E[sum_ij K_ij (a^T Lambda_i)(b^T Lambda_j) | H] / sum_ij K_ij, for fixed programs and legal native-support kernel with positive fixed denominator",
+      "observation_target": "T_ab(Y)=(a^T Y)(b^T Y)-a^T diag(Y)b over the common base of native support x gene; weighted graph contraction gives the query label",
+      "claim_types": {
+        "source": "Clinical spatial association; STFlow whole-slide joint generation; established factorial-moment training",
+        "own_exact_derivation": "Conditional independent Poisson captured measurement makes T unbiased for the latent captured-intensity product; paired squared-loss differences remove the common label-variance term in expectation",
+        "own_counterexample": "Identical H/anchor law, complete RNA marginal and oracle gene means permit distinct H-conditioned coactivation",
+        "conjecture": "Restricted coherent moment sharing can improve query accuracy or data/compute efficiency beyond direct regression",
+        "measured_method_gain": false
+      },
+      "parameterization": {
+        "mean": "mu_a(H)>0 from the same proper mean learner for all relevant arms",
+        "latent_field": "Optional mean-preserving structured repair: p_r(H)>0,sum_r p_r=1; a_lr(H)>=0,d_l=sum_r p_r a_lr>0; v_lr=a_lr/d_l; drawJ~p and Gamma_l=mu_l v_lJ. Thus E[Gamma_l|H]=mu_l EXACTLY.",
+        "kernel": "Structured spatial sharing is in the H-only atom field and common weights; reference/state atoms and spatial basis must be prospectively specified. No arbitrary PSD query-adjacency claim. Critical_math.md supplies the complete construction.",
+        "query_moments": "M_lm=mu_l mu_m sum_r p_r v_lr v_mr; analytic a^T M b contractions. Use one native gene/support-level law if overlapping programs are claimed; no sampling required.",
+        "initialization": "One prespecified small deterministic nonidentical atom perturbation; all a_lr=1 is a stationary covariance collapse. Keep collapsed mean products as an explicit control. Exact exclusion requires a nonnegative map allowing zeros; keep d_l positive.",
+        "restricted_comparator": "Lognormal M_ab=mu_a mu_b exp(C_ab), C_ab=k(d_ab)<u_a,u_b>, is a comparison only: matching Bernoulli complementary diagonal moments forces M12>=1/8 although truth0. Cannot claim faithful mutual-exclusion capability.",
+        "consistency_boundary": "Use disjoint programs initially or lift a SAME atom law at underlying native gene/support level. Completely positive M alone does not ensure compatibility with an independently supplied mu. No off-panel second moments follow from a mean-only B beta(H) bridge."
+      },
+      "training_contract": {
+        "required": ["Raw native captured counts for the fixed observed program genes", "H&E legal features", "Original selection-pixel/lattice geometry", "Complete observed masks on every nonzero-weight gene/support", "Source/patient role manifest"],
+        "missingness": "Missing is never zero. Any query using an unobserved nonzero-weight base unit is unavailable; never silently shrink/renormalize the program or query.",
+        "fitting_boundary": "Freeze program/kernel/scale/data roles before numeric outcomes; patient/source splits before learned preprocessing; no held query outcomes in selection",
+        "objective": "Fit/freeze the identical proper mean checkpoint for all second-stage arms. Fit mean-preserving normalized atoms by patient/source-weighted fixed ROI/query-product squared loss. Direct residual target is T-Q_mu, not (Z_A-m_A)(Z_B-m_B). Edge-wise loss can have a different finite-family optimum and is not silently substituted.",
+        "finite_model_limit": "Proper risk identifies unrestricted queried means/moments. Atom/rank misspecification, finite donors and optimization can prevent recovery. A single scalar query offers no universal representational advantage over matched direct regression.",
+        "references": "Not necessary for first supervised query. If added, identical reference information and ancestry go to every applicable comparator."
+      },
+      "deployment_contract": ["H&E and legal coordinates only", "Frozen program/kernel/mean/moment parameters", "No target RNA, target total, RNA-defined boundary or target-donor reference cells", "Output expected query/field; no distributional event guarantee"],
+      "algorithm": [
+        "Audit exact raw panel/assay/source/support/mask identities without reading held comparative outcomes",
+        "Build one frozen H-only native adjacency query and disjoint program sums",
+        "Construct corrected query labels only on complete observed units, keeping zeros and support overlap",
+        "Fit shared mean-preserving normalized atoms against fixed query losses only if a predeclared sharing/cost hypothesis warrants them; compare identical information/opportunity and direct conditional residual ridge/MLP",
+        "At deployment evaluate analytic moment contractions without full-transcriptome sampling",
+        "Report every source and information/cost boundary; retain adverse and unavailable results"
+      ],
+      "complexity": "For E queried edges, P small programs and R atoms, local moments O(E P^2 R) plus O(N P R) atom generation and image encoding. Query rank-1 contractions may be cheaper when separable; charge actual generator/representation cost. No dense (NG)^2 or sampling is necessary; no measured speedup.",
+      "assumptions": ["Declared conditional independent Poisson base capture for latent captured-intensity interpretation", "Finite noisy-product second moments (e.g. finite fourth latent moments)", "Mean and second moment arise from the same nonnegative law; finite atoms are a model restriction", "H-measurable fixed query weights", "Transport across evaluation sources remains unproved", "Shared capture/ambient/non-Poisson noise can change the target"],
+      "strongest_matched_controls": ["Product of the exact same fitted gene/program means", "Capacity/opportunity-matched direct H or H-pair-to-query regression including residual ridge/MLP on the same mean-product residual", "Composition/cellularity/compartment-only model and training-source query constant", "Same field with no conditional covariance", "Restricted lognormal moment comparator retaining mutual-exclusion failure", "Existing molecular-field exact moments with the same proper pair-query loss", "Same-information STFlow joint-sample query readout when feasible", "Identical-reference completion/covariance control if a reference is added"],
+      "known_method_distinction": "Neither spatial dependence, mixtures, lognormal moments nor factorial scoring is new. For disjoint programs on different native supports, the diagonal correction is identically ZERO and is not an operative novelty. The proposed change is directly supervised fixed-query risk plus shared coherent conditional moments and analytic readout; multi-query sharing/cost, not a scalar target name, must earn useful benefit.",
+      "minimum_discriminator": {
+        "data": "Existing adaptive HER2ST raw source material only after a NEW prospective query/panel/mask/role contract; no large download needed by the proposal itself",
+        "comparisons": ["Mean product", "Direct query regression", "Restricted moment field", "C=0 reduction", "Composition/constant"],
+        "assessment": "Fixed query-risk paired source/patient differences, source consistency, native mean fidelity, cost and composition-preserving spatial permutation diagnostic",
+        "readiness": "NOT READY under old128-gene contract: all6 clinical genes absent from old panel; full raw headers cover all6 except A1 lacksCD3E. Do not removeCD3E/excludeA1/change roles silently.",
+        "resource_request": "None in this packet; no fit queue or server job released",
+        "stop": "No improvement beyond direct regression/mean product, effect explained by composition/capture, no useful H signal, or unavailable exact query: retain failure and do not widen genes/distances to rescue"
+      },
+      "source_paths": ["knowledge/cross_domain_20261016/st.md", "knowledge/cross_domain_20261016/math.md", "knowledge/cross_domain_20261016/clinical.md", "work/research_hub_20261016/clinical_query_header_receipt.json", "manifests/m1_her2st_geometry_v001.json"]
+    },
+    {
+      "id": "XD-P02",
+      "title": "Spatial molecular event likelihood from aggregate counts plus local joint anchors",
+      "status": "COMPLETE_FINITE_MODEL_DERIVATION_NO_IMPLEMENTATION_OR_FIT",
+      "clinical_use": "Expected occurrence of a prespecified captured-RNA program run along an H-only native adjacency path, such as a declared tumor--stroma border ribbon; operational spatial molecular event, not TLS diagnosis/contact or response",
+      "bottleneck": "Even the full bag event-count law plus all unary probabilities is permutation-invariant and need not identify a spatial run/coactivation event. Additional local joint information is required or dependence remains model-sensitive.",
+      "target": "q_k(H_P)=P(at least k consecutive Z_i=1 along a frozen native adjacency path P | H_P), Z_i=1{fixed native-assay program score(Y_i)>tau}",
+      "parameterization": "p_theta(z|H_P) proportional exp(sum_i u_i(H_P)z_i + sum_i v_i(H_P)z_i z_(i+1)); conventional binary conditional chain, not a new model class",
+      "training_contract": {
+        "required": ["H-only path and images", "One exact total event count C per path", "Small explicitly charged local labels including adjacent joint observations", "Same native support/assay for C and anchors"],
+        "objective": "Patient/source-weighted -log coefficient_t^C of the anchor-clamped chain generating polynomial plus log unclamped partition",
+        "observation_limit": "C derived by withholding existing full RNA is a masked-information experiment, not proven physical assay saving. Unpaired scRNA fractions are not native-support event counts. Overlapping bags cannot be multiplied as independent exact likelihoods.",
+        "missingness": "Event/count requires all nonzero program inputs observed. Missing program genes do not define a negative event.",
+        "fitting_boundary": "Fix program,tau,path,k,anchors and data roles before assessment; no post-treatment sections or RNA-derived ROI at baseline deployment"
+      },
+      "deployment_contract": ["H&E, native path and fitted parameters only", "No target event count C or RNA anchor labels", "Finite-state forward automaton computes event probability without generated samples"],
+      "algorithm": ["Construct fixed observed aggregate event counts/local joint anchors", "Use polynomial forward messages over last state and count index to marginalize missing labels", "Fit exact observed-data likelihood, retaining impossible observations as explicit failures", "Use an absorbing run-length automaton on the fitted chain for H-only event queries"],
+      "complexity": "Binary path training O(mC) arithmetic/forward memoryO(C), reverse storage mayO(mC); event queryO(mk). Multiple count constraints may grow as a product of count ranges; no generic cheap 2D exact solution.",
+      "assumptions": ["Declared chain conditional law and sufficient H/local-joint signal", "Exact or explicitly modeled noisy aggregate observation", "Patient-aware source independence", "Threshold/assay meaning stable across sources", "Exact DP computation does not prove the fitted law is correct or identified"],
+      "strongest_matched_controls": ["LLP-PVC independent conditional labels v=0 with same C likelihood", "Same chain mean-total matching and same anchors", "Existing molecular_circuit/field with event-count/automaton extension and no teaching", "STFlow spatial joint generator with matched event-label access, or explicitly richer supervision", "All-local-label chain as richer-information ceiling", "Same-count singleton versus adjacent-joint anchor placement at equal label count", "Constant event-prevalence baseline"],
+      "known_method_distinction": "Exact latent fields/DP/H conditioning already exist in this repository. The proposed change is aggregate nonlinear event observation plus local joint anchors and a specified native spatial event readout. Existing molecular-tree extension may absorb the entire useful increment and must be compared/adopted if equivalent.",
+      "minimum_discriminator": {
+        "data": "An audited existing native H&E/ST cache with a prespecified event having both outcomes; no new acquisition in this packet",
+        "assessment": "Held-source/path proper Brier/log event score, marginal scores, spatial-order permutation diagnostic, local-label and compute budget; paths nested within independent source/patient",
+        "readiness": "NEW prospective program/threshold/path/count/anchor contract required; old128gene results do not evaluate it; literal clinical6gene query has panel/missingness issues described inXD-P01",
+        "stop": "Independent model or direct old-field extension matches, no added H/spatial-order signal, dependence worsens proper scores, or assay/native count mismatch; do not rescue by retuning event/path/tau"
+      },
+      "claim_types": {"source": "LLP-PVC/GROOVE/IDMVAE/unpaired identification conditions", "own_derivation": "Specified chain count coefficient and event automaton; equal-unary/equal-count different-spatial-event counterexample", "algorithmic_gain": "Conjecture, unmeasured"},
+      "source_paths": ["knowledge/cross_domain_20261016/ai.md", "knowledge/cross_domain_20261016/st.md", "knowledge/cross_domain_20261016/clinical.md"]
+    }
+  ],
+  "supporting_diagnostic_construction": {
+    "id": "XD-D01",
+    "object": "Query functional extrema over legal H--RNA coupling polytope, including global image-anchor moments",
+    "math": "min/max c^T x subject x>=0,Mx=b; LP dual witnesses M^T v<=c or>=c; noisy constraints add delta^T|v| sensitivity",
+    "purpose": "Reveal which useful query is supported without asserting a unique unpaired alignment; can guide extra observations and stable functional readouts",
+    "claim_limit": "Deterministic model/reference sensitivity, not calibrated confidence/coverage. Reference transport, finite reference error, source dependence and out-of-bin H need separate justification. Wide bounds or a renamed abstention wrapper are not a substantial contribution.",
+    "proof_receipt": "Six finite constructed algebra/LP assertions in ignored math derivation_checks.json; not scientific validation",
+    "source_path": "knowledge/cross_domain_20261016/math.md"
+  },
+  "known_route_alternative": {
+    "object": "Improve the actual dense spatial image representation and local context before further frozen-CLS head changes",
+    "source": "CELLO/Grid, HyperST/TRIPLEX image audit; established routes",
+    "contract": "Same raw-pixel supports, encoder weights/adaptation, local context, labels and complete encoder/segmentation cost; H-derived centroids only when needed",
+    "asset_state": "Hub verifies rawJPEG/localKaiko and forward_features interface; no token pass was executed. All3487spotsx196tokensx768float32 about2.10GB per view, so stream/chunk rather than inherit oldCLS head cost. Physical scanner support uncalibrated.",
+    "discriminator": "Token-grid local readout versus same tokens plus local context, crossed with encoder adaptation only if fitting/resource scope is prospectively specified; old head-only comparisons do not test it",
+    "claim_limit": "Known route eligible for substantial improvement, but no isolated adaptation benefit or new methodology demonstrated by this packet"
+  },
+  "global_constraints": ["No final scientific mainline selection", "No new scientific fit/validation/clinical advice", "Do not transfer a mean-cone observability statement to a second moment without a realization-level model or explicit moment relation", "Existing6invocations/28fits/1540AdamWupdates+16FW remain adaptive historical evidence only", "No large data/weights/install/server/publication/contact/automation authorized by this packet"]
+}

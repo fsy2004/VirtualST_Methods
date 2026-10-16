@@ -37,5 +37,19 @@
       "reasoning_effort": "ultra",
       "purpose": "close VirtualST quantitative template reading COMPLETE_STOPPED"
     }
+  ],
+  "D181_hub_completed_dispatch": [
+    {
+      "task": "/root/sync_scope_audit",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "ultra",
+      "scope": "Read-only completed-file/sync and local asset/query feasibility audits; stopped"
+    },
+    {
+      "task": "/root/moment_query_math",
+      "model": "gpt-6-astra",
+      "reasoning_effort": "ultra",
+      "scope": "Independent critical original second-moment derivation; no writes or fits; stopped"
+    }
   ]
 }

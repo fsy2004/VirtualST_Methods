@@ -1,0 +1,87 @@
+{
+  "schema": "virtualst.hub_comparator_intake.v002",
+  "accepted_utc": "2026-10-16T16:18:38.177818+00:00",
+  "completion": {
+    "path": "knowledge/method_construction_20261016/completion_v002.json",
+    "bytes": 7538,
+    "sha256": "c69bc8ad95d2c9348f40ba7850a3799300dcee03ebd9aae7ba1f33a83a69e55e"
+  },
+  "pins": [
+    {
+      "path": "src/virtualst/method_construction_20261016/reference_completion.py",
+      "bytes": 15465,
+      "sha256": "f9467ce43ec1b92688370c0bf8be0a32a3b532863175e783ff2cb8724915a83d"
+    },
+    {
+      "path": "tests/method_construction_20261016/test_reference_completion.py",
+      "bytes": 11682,
+      "sha256": "cf398ab462b5c4d333924120d8f97140e266034937f710d844abae9b21df20bc"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/comparator_contract_v002.md",
+      "bytes": 19897,
+      "sha256": "072f8d39c45e8055ff41459225d9f546ffc17c11c22df0771e452a216c8f5b60"
+    }
+  ],
+  "combined_constructed_checks": {
+    "command": [
+      "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests/method_construction_20261016",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "PYTHONPATH": "src",
+    "exit_code": 0,
+    "tests": 42,
+    "reported_seconds": 0.166,
+    "passed": true,
+    "scientific_validation": false,
+    "created_utc": "2026-10-16T16:14:17.228596+00:00",
+    "log_path": "work/method_construction_20261016/v002_combined_checks.txt",
+    "log_sha256": "f99c12584b4aca6b8f8ce462b70b823d54e80889eea56417e62662076ff2bc97"
+  },
+  "review": {
+    "report": {
+      "path": "work/method_construction_20261016/reference_completion_review_v002.md",
+      "bytes": 7255,
+      "sha256": "98d9e0835c9fdbd5579ae154254e44a1b962e1efdb23d7a7ed656a761cbf2ee3"
+    },
+    "findings": 2,
+    "status": "Both numerical findings resolved and independently rechecked on final source",
+    "details": [
+      "Scale-normalized row basis/query residual prevents false support at1e-200",
+      "Joint scalar A/b normalization preserves NNLS minimizer and tiny exact-anchor coefficient1"
+    ],
+    "original_fixture_and_repaired_source_trace": "Ignored review retains pre-fix examples and final source hash; tests preserve regressions."
+  },
+  "known_v001_limit": {
+    "symbol": "virtualst.method_construction_20261016.global_design.dictionary_query_support",
+    "defect": "raw Frobenius norms can underflow for finite tiny query rows and fabricate support",
+    "action": "Frozen unchanged. Do not use for extreme tiny rows; use v002 safe helper for future actual dictionary support checks. New bridge-to-safe-helper regression covers unsupported and exact supported cases.",
+    "scientific_results_affected": false,
+    "claim_scope": "No real scientific fit used this prototype; original29checks remain their actual finite constructed scope."
+  },
+  "authoritative_support_symbol": "virtualst.method_construction_20261016.reference_completion.reference_support",
+  "root_verification": "3newpins/receipt,parentreceipt,4frozenliteratureentrypins,review/loghash and actual42testoutput checked; PERSIST contract and focused numerical review read. No duplicate suite or scientific fit.",
+  "scientific_fits_added": 0,
+  "not_implemented": [
+    "official/adapted PERSIST training and panel reproduction",
+    "unpaired reference dictionary factorization or reference split/constant fitting",
+    "independent anchor-image MLP and full scientific comparator runner",
+    "new clinical query/second-moment algorithm or real experiment"
+  ],
+  "old_v001_and_v002_state": "FROZEN_EXACT_PINS; all completed writers stopped",
+  "separate_active_next_prefixes": [
+    "src/virtualst/method_construction_20261016/direct_query/",
+    "tests/method_construction_20261016/direct_query/",
+    "knowledge/method_construction_20261016/direct_query/",
+    "work/method_construction_20261016/direct_query/"
+  ]
+}

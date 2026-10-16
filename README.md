@@ -4,7 +4,7 @@ Develop consequential histology-to-spatial-transcriptomics improvements using
 public existing data and rented computation. Substantial improvements to known
 methods are eligible. The final scientific mainline remains user-reserved.
 
-D181 active coordination: dedicated hub01a14558-b737-71b2-817b-5f56f800b8e6
+D181 active coordination / D182 computational intake: dedicated hub01a14558-b737-71b2-817b-5f56f800b8e6
 is identified precisely by coordination/research_hub_20261016/thread_registry.json.
 The registry's central_hub.thread_id is authoritative. The hub integrates the
 dedicated literature and method-construction workers and alone owns canonical
@@ -15,7 +15,9 @@ Current research compares complete useful mathematical mechanisms: reference-
 supported lower-paired-label prediction with global query design; image spatial-
 token/adaptation/context learning; and a new proposed fixed-support second-moment
 query. Generic off-panel reference decoding/program generation/panel selection
-already exist. None of these candidates is selected or scientifically validated.
+already exist. The reference/global-query minimum source plus reference-completion controls passed42combined constructed checks and
+independent numerical repair review; no scientific fit. None of these candidates is selected
+or scientifically validated. Exact intake: knowledge/research_hub_20261016/method_intake_v001.json.
 
 Six real adaptive invocations/28fits/1540AdamWupdates+16FW used the same8HER2STcases.
 Teaching/precision failed, allocation was mixed/mass-dominated, and the coarse

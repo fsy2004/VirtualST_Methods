@@ -1,4 +1,4 @@
-# Active VirtualST project hub handoff / D181
+# Active VirtualST project hub handoff / D182
 
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Current hub and sole
 canonical writer01a14558-b737-71b2-817b-5f56f800b8e6. Read active roles/scopes:
@@ -6,6 +6,44 @@ coordination/research_hub_20261016/thread_registry.json. Registry READY and actu
 V008 canonical-stop acknowledgement were verified before any hub writes.
 Launching predecessor stopped after registration. V007/V008 continuation receipts
 are historical source records. This is one project and the existing PLAN is sole.
+
+
+## Latest D182 intake; read this before the historical D181 recovery body
+
+PLAN5.81 and current STATE are authoritative. V001 method source is accepted at
+knowledge/research_hub_20261016/method_intake_v001.json:29actual constructed checks,
+12new and6original pins verified, independent numerical repair recheck. V001
+source/docs/tests are frozen. V002 completion/comparator is also frozen/accepted:13newchecks, actual
+combined42tests0.166s and reviewed safe support helper. The worker now writes
+only new direct_query subdirectories; no real numeric intake/fit/panel choice
+or old17file edits. See comparator_intake_v002.json.
+
+The hub read ST/math/AI/clinical notes and structured proposals. Their original
+source depth is delegated reading, not root reproduction. Literature v001 is
+FROZEN_ALL_WRITERS_STOPPED; root verified29smalltextpins/final manifest and read
+critical_math. Intake knowledge/research_hub_20261016/literature_intake_v001.json.
+Future literature work uses distinct v002 subdirectories, preserving v001 pins. Root's
+own critical derivation and metadata are in knowledge/research_hub_20261016/.
+The proposed6gene clinical query is outside old128panel and A1 lacksCD3E; keep
+the literal program/missingness, do not silently repair it. No numerical rows
+were read. Native lattice adjacency only; scanner calibration incomplete.
+
+Four candidate objects remain separate and unselected. Mean-bridge rowspace
+does not identify second moments, and disjoint-program offdiagonal correction
+is0. Query-risk/coherent sharing/cost need direct-query and joint-generator
+comparators. Conditional-chain event inference must compare the old molecular
+field's event extension and independent LLP-PVC. No new scientific run/freeze.
+V002 comparator review identified a separate tiny-query raw-norm limitation in
+the frozen v001 dictionary_query_support helper. Use the new robust
+reference_completion.reference_support for future actual support checks after
+its accepted final review receipt and42checks; do not extrapolate29checks to allfloat64 or rewrite
+v001pins. Literature v001 is frozen; only new v002_comparators subdirectories
+are active, not its aggregates.
+
+First60file hub milestone is EXACT_PRIVATE_SYNCED commit90f89a562afa81038a2516183a824b691bf768c1,
+treec086a8fab40593ed63bd2ae0d7d6a92397aa5080, ignored receipt
+work/research_hub_20261016/private_sync_v001.json. Later intake/canonical changes
+need their own reviewed sync; never infer current dirty state from an old hash.
 
 ## Recovery and authorized purpose
 

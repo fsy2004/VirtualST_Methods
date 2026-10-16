@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version5.80,2026-10-16 / D181. RESEARCH_HUB_INTEGRATION; CONSTRUCTIVE_METHOD_DEVELOPMENT.
+Version5.81,2026-10-17 / D182. RESEARCH_HUB_INTEGRATION; CONSTRUCTIVE_METHOD_DEVELOPMENT.
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Mandate
 USER_RESEARCH_PROMPT.md; latest principles in protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English AI retrieval records. Explicit model routing:
@@ -81,7 +81,7 @@ with14prior checks, as a strong mean comparator.0.4negative and0.6mixed real out
 are preserved: best0.6primarygain0.390%, secondaryerrorsworse/E1worse/allheads, no
 uniqueimplicitincrement. Do not resume smallheadtuning or enlarge their benchmark.
 
-## L3 — Current concrete frontier / D181
+## L3 — Current concrete frontier / D182
 
 Central hub 01a14558-b737-71b2-817b-5f56f800b8e6 owns canonical navigation,
 integration and reviewed Git/private sync. Actual roles, acknowledgements and
@@ -125,15 +125,51 @@ the executed lineage and do not queue another old run or continuation transfer.
   scientific mainline and material resource choices. Continue ordinary authorized
   work without adding stage approvals. No CRC21.9GB/data/weights/install/server.
 
+### Accepted computation and present finite work
+
+The reference-mean/global-query minimum implementation is accepted at exact
+completion_v001 pins:29 constructed tests0.550s and independent repair recheck,
+no scientific fit. Read knowledge/research_hub_20261016/method_intake_v001.json
+and knowledge/method_construction_20261016/METHOD.md. Reference factorization,
+fit-only image projection orchestration, faithful PERSIST and a real experiment
+are not supplied by this prototype. V001 is frozen; the worker separately owns
+a completed same-reference completion/comparator extension. V002 adds13checks;
+the actual unified42tests0.166s passed with independent numerical recheck. It
+does not alterv001pins or release a fit. Next only new direct_query subdirectories
+construct the pure same-query interface/direct ridge/analytic toy readouts.
+
+Hub read all four domain notes and structured proposals at their stated version
+snapshots. The final four-domain packet is frozen with all writers stopped; root verified
+29smalltextpins/manifest and read the critical construction.15selected primary
+lineages have source-specific depth; no complete15paper-proof or field coverage claim. The next
+action is compare useful objects and complete strong direct controls. No new scientific mainline is selected by this intake.
+
 ### Candidate comparison after the first cross-domain packet
 
 These are parallel unselected constructions, not three approved mainlines.
 
 | Object / useful target | Changed mechanism and indispensable comparator | Current discriminator / unknown |
 |---|---|---|
-| Reference-covered gene means with fewer paired gene columns | Frozen positive mean bridge plus global whole-gene shared-parameter query design; cross panels and final learners against Q-targeted PERSIST, RedeHist-style reference mixture and imageMLP+NNLS | Small disjoint implementation/checks underway; exact singular new-nuisance counterexample preserved. Reference bias/image signal/actual useful budget effect unknown. |
+| Reference-covered gene means with fewer paired gene columns | Frozen positive mean bridge plus global whole-gene shared-parameter query design; cross panels and final learners against Q-targeted PERSIST, RedeHist-style reference mixture and imageMLP+NNLS | Minimum implementation29constructed checks passed; exact singular new-nuisance counterexample preserved. Reference bias/image signal/actual useful budget effect unknown. |
 | Native-support spatial prediction from more useful H information | Existing Kaiko raw-pixel spatial tokens/adaptation/context, compared factorially with frozen/local and matched context controls | Raw8H&E images/343240902B encoder weights exist; only768D final embeddings are cached. Pixel-to-token/gradient/cost behavior unverified; physical calibration incomplete. |
-| Expected fixed-support spatial program coactivity | Learn corrected count-pair targets and a coherent second-moment operator; compare same-mean product, direct image-to-query regression and composition-matched nulls | First ST/math derivations received; clinical target, closest prior art, count/capture law, overlapping-program coherence and physical support must be fixed. No fit/clinical capability/novelty established. |
+| Expected fixed-support spatial program coactivity | Learn corrected count-pair targets and a coherent second-moment operator; compare same-mean product, direct image-to-query regression and composition-matched nulls | Four-domain mechanisms read; clinical target, closest prior art, count/capture law, overlapping-program coherence and physical support must be fixed. No fit/clinical capability/novelty established. |
+
+The AI packet also derives a conventional conditional-chain event learner:
+aggregate event-count likelihood plus explicitly charged local joint anchors,
+with a run-event automaton at H-only deployment. The old molecular-tree event
+extension and LLP-PVC independent law are strong direct controls. This distinct
+event target remains unimplemented/unselected and requires its own threshold,
+program, path, source and information contract; do not stack it into the moment
+candidate. Root math note: knowledge/research_hub_20261016/moment_query_construction.md.
+
+Clinical candidate programs are {CXCL9,CXCL10} and {CD3D,CD3E,CD8A,CD8B}.
+Header-only checking finds all6 absent from the old128panel and CD3E absent in A1
+raw header; other7 raw headers include all6. No numeric rows read. A new explicit
+panel/query/mask contract is needed, preserving A1 and the original program
+finding. Do not silently replace genes, zero-fill or exclude a case. In the
+disjoint-program/different-native-support query the factorial correction is0;
+its existence cannot be the claimed increment. Conditional means do not identify
+second moments; no off-panel second moment follows from the mean bridge alone.
 
 Existing paired Q counts were used in prior whole-panel adaptive work; Q can be
 hidden from the new candidate's reveal/training interface, never called historically
@@ -233,3 +269,31 @@ total. Coarseprimaryhypothesisfails; standaloneisolatedfinelead isretained with
 Do notturnthat into a5%coarse-screenpass or retrospectiveclinicalthreshold.
 Next compiledlearnedrowbasis targetstrainable/activationcost; equallycachedfull
 control preventscreditinggenericfixedfeaturecaching. Actualcost/accuracyisunknown.
+
+
+### D182 frozen literature integration checkpoint
+
+The final critical construction makes a fixed-query direct estimator the minimum
+target. Mean-preserving nonnegative finite atoms repair the exact lognormal
+exclusion boundary; lognormal remains a restricted comparison. Neither a scalar
+query nor a named operator establishes superiority. First construct strict
+query/mask/overlap/contraction and mean-product/residual-ridge/MLP interfaces on
+constructed laws; clinical six-gene source contract is still NOT execution-ready.
+Root intake: knowledge/research_hub_20261016/literature_intake_v001.json.
+Next literature work uses separate v002 directories, keeping the29v001pins fixed.
+
+
+Current numerical use rule: v001 dictionary_query_support has a subsequently
+found extreme tiny-norm underflow boundary; do not use it for actual future
+support certification. The v002 reference_completion.reference_support replacement
+is the accepted robust path after focused review and actual42unified checks.
+No scientific outcome used the constructed fixture; original v001pins remain.
+Frozen literature v001 is followed only by disjoint v002_comparators work.
+
+
+Next dispatched method slice is generic pure query/mask/overlap/contraction plus
+mean-product/residual-ridge/analytic moment readouts on tiny constructed laws.
+It selects no clinical gene panel, reads no real count/feature/pixel values,
+starts no scientific fit and preserves all17v001/v002 completed files. Literature
+v002_comparators independently examines STFlow actual inference and only necessary
+closest controls, preserving all30v001 packet files. Final mainline remains open.

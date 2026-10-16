@@ -1,0 +1,61 @@
+{
+  "schema": "virtualst.cross_domain_literature_progress.v1",
+  "packet": "v001",
+  "date_tag": "2026-10-16",
+  "completed_utc": "2026-10-16T16:10:14.306434+00:00",
+  "completed_Asia_Shanghai": "2026-10-17T00:10:14.306434+08:00",
+  "status": "FINITE_PACKET_COMPLETE_FROZEN_READY_FOR_HUB_USE",
+  "scientific_mainline": "UNSELECTED",
+  "domain_writer_states": {
+    "math": "COMPLETE_STOPPED_WRITING",
+    "AI_information": "COMPLETE_STOPPED_WRITING",
+    "clinical": "COMPLETE_STOPPED_WRITING",
+    "ST_root": "COMPLETE_FROZEN",
+    "critical_math": "COMPLETE_STOPPED_WRITING"
+  },
+  "source_depth": "15selectedsubstantiveprimarylineageswithper-sourcereaddepth;not15wholepapercompleteproofaudits;failedDonoho/metadataonlyleadsnotcounted",
+  "dispatch": "3routinegpt-6.1-sol/ultra;1keymathgpt-6-astra/ultra;no fallback;rootruntimeunattested",
+  "scientific_fits_added": 0,
+  "large_data_weights_install_server": false,
+  "git_staging_modified_by_literature_worker": false,
+  "canonical_files_modified_by_literature_worker": false,
+  "validation": {
+    "schema": "virtualst.cross_domain_validation.v1",
+    "validated_utc": "2026-10-16T16:03:21.128910+00:00",
+    "domain_rows": {
+      "math": {
+        "source_registry": 4,
+        "search_log": 14,
+        "acquisition_and_extraction": 4
+      },
+      "ai": {
+        "source_registry": 9,
+        "search_log": 10,
+        "acquisition_and_extraction": 4
+      },
+      "clinical": {
+        "source_registry": 4,
+        "search_log": 14,
+        "acquisition_and_extraction": 47
+      },
+      "st": {
+        "source_registry": 5,
+        "search_log": 16,
+        "acquisition_and_extraction": 5
+      }
+    },
+    "verified_file_checks": 108,
+    "verified_unique_files": 91,
+    "all_jsonl_valid": true,
+    "source_ids_unique_within_domains": true,
+    "ignored_work_verified": "work/cross_domain_literature_20261016/st/2610.21262v1.pdf",
+    "scientific_fits": 0,
+    "scope": "Read/provenance validation only; no expression arrays/fits/installs",
+    "notes": [
+      "Source record counts include metadata leads/code and failed extraction; not paper/deep-read counts",
+      "Raw source bodies never copied to aggregate registries",
+      "Hashes verify payload identity, not scientific correctness or complete reading"
+    ]
+  },
+  "next": "Hub consumes frozen packet and dispatches next finite domain scope. Preserve open primary/version/data gaps; no autonomous new fit/download/automation queue."
+}

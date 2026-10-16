@@ -1,0 +1,204 @@
+{
+  "schema": "virtualst.isolated_method_construction.v1",
+  "status": "MINIMUM_IMPLEMENTATION_COMPLETE_CONSTRUCTED_ONLY_DRAFT_REAL_TEST",
+  "created_utc": "2026-10-16T15:56:21.837998+00:00",
+  "method_worker": "01a1454f-b5ba-70f3-9614-95c1c0d8e0bc",
+  "canonical_hub": "01a14558-b737-71b2-817b-5f56f800b8e6",
+  "implemented": [
+    "frozen nonnegative count dictionary interface",
+    "positive shared image mean head and exact anchor gradient",
+    "ordered reference-covered mean query and no-pickle persistence",
+    "shared-parameter whole-gene global trace design with augmented pseudoinverse and explicit support",
+    "finite Armijo anchor fitting and fresh final reference initialization"
+  ],
+  "not_implemented_or_executed": [
+    "unpaired reference dictionary factorization",
+    "fit-only image projection runner",
+    "faithful PERSIST selection/NNLS comparator runner",
+    "scientific acquisition/refit experiment",
+    "second-moment or event-field algorithm"
+  ],
+  "checks": {
+    "command": "$env:PYTHONPATH='src'; python -X utf8 -m unittest discover -s tests/method_construction_20261016 -p 'test_*.py' -v",
+    "observed_result": "Ran 29 tests in 0.550s; OK",
+    "evidence_origin": "Actual unified unittest output captured in V008 tool result; names checked against exact final test source",
+    "test_names": [
+      "test_global_design.test_availability_removes_only_actual_labels_without_reweighting",
+      "test_global_design.test_dictionary_support_is_separate_from_image_parameter_support",
+      "test_global_design.test_geometry_copies_arrays_and_validates_information_contract",
+      "test_global_design.test_global_shared_information_is_not_average_of_per_image_inverses",
+      "test_global_design.test_large_finite_target_cannot_overflow_to_false_support",
+      "test_global_design.test_monotone_whole_gene_acquisition_and_declared_budget",
+      "test_global_design.test_new_nuisance_direction_invalidates_current_range_projection",
+      "test_global_design.test_relative_rank_cutoff_cannot_erase_an_old_high_risk_direction",
+      "test_global_design.test_separable_shared_design_collapses_to_static_design",
+      "test_global_design.test_unsupported_queries_are_reported_without_a_ridge",
+      "test_global_design.test_whole_gene_block_matches_spd_woodbury",
+      "test_mean_bridge.test_anchor_only_interface_rejects_full_gene_labels_and_bad_support",
+      "test_mean_bridge.test_count_score_targets_arithmetic_mean_without_sampling_assumption",
+      "test_mean_bridge.test_frozen_dictionary_copies_provenance_and_validates_shapes",
+      "test_mean_bridge.test_full_rank_completion_and_nullspace_ambiguity",
+      "test_mean_bridge.test_linear_tower_identity_for_constructed_conditional_means",
+      "test_mean_bridge.test_masked_native_zero_count_score_gradient_matches_finite_difference",
+      "test_mean_bridge.test_no_pickle_persistence_round_trip_and_metadata_binding",
+      "test_mean_bridge.test_numerical_contract_and_bounded_constructed_update",
+      "test_mean_bridge.test_program_major_coefficient_and_query_jacobians",
+      "test_mean_bridge.test_query_order_and_regional_additivity_are_on_means_not_features",
+      "test_reference_design_integration.test_shared_jacobians_acquire_one_gene_then_fresh_refit_without_query_labels",
+      "test_training.test_bad_initial_inputs_raise_instead_of_becoming_solver_status",
+      "test_training.test_converges_to_constructed_arithmetic_count_mean",
+      "test_training.test_final_refit_has_explicit_fresh_reference_initialization",
+      "test_training.test_fixed_reference_only_initialization_and_explicit_intercept",
+      "test_training.test_masked_anchor_fit_satisfies_recorded_armijo_and_monotone_loss",
+      "test_training.test_options_are_explicit_finite_and_bounded",
+      "test_training.test_zero_steps_and_exact_exhaustion_budget"
+    ],
+    "scientific_validation": false
+  },
+  "review": {
+    "original_findings": 2,
+    "scoped_recheck": "Both resolved; narrow independent recheck passed; pre-repair evidence retained",
+    "source_pin_at_recheck": {
+      "path": "src/virtualst/method_construction_20261016/global_design.py",
+      "bytes": 15369,
+      "sha256": "b8463c28163a2cb4c1953100605e933e0ef49d55ad07773d536df1dad63de713"
+    },
+    "remaining_limit": "Explicit numerical failure on unusable moving rank cutoffs; no real-data conditioning/performance measured"
+  },
+  "input_feasibility": {
+    "path": "work/method_construction_20261016/input_feasibility.json",
+    "bytes": 53993,
+    "sha256": "7410ede528cb435d6800120358eff66ea34ee9e2a1951bbf735f75b01dfc5730"
+  },
+  "original_audit_pins": [
+    {
+      "path": "knowledge/offpanel_contract_audit_20261016.md",
+      "bytes": 10882,
+      "sha256": "c669a663a4658d0ac3915e7ba5aeb21f581a430996c95878a428b582bbd2b370"
+    },
+    {
+      "path": "literature/method_increment_20261016/offpanel_contract_sources.jsonl",
+      "bytes": 12019,
+      "sha256": "3bb0b98cd25899d403dade17ab40169adea67dae6ba85a57af29527967b75961",
+      "unique_records": 10
+    },
+    {
+      "path": "knowledge/image_information_audit_20261016.md",
+      "bytes": 18174,
+      "sha256": "6e3c94c31ac75104b7e46380ac3cfcbe90876d5c79dcde2e069314ce2efcd307"
+    },
+    {
+      "path": "literature/method_increment_20261016/image_information_sources.jsonl",
+      "bytes": 12576,
+      "sha256": "4c780346752d82cbb02289144e041b1479c1f66b64f741360b491971bcf9a318",
+      "unique_records": 5
+    },
+    {
+      "path": "knowledge/query_design_repair_20261016.md",
+      "bytes": 24936,
+      "sha256": "c8d5854126319983be6b931369f053eb481760134fac842513087dd249a58510"
+    },
+    {
+      "path": "literature/method_increment_20261016/query_math_sources.jsonl",
+      "bytes": 5924,
+      "sha256": "46e8b86985ed35a9a7d44041917632e981216f14fed19334bc1977370cf2fe18",
+      "unique_records": 6
+    }
+  ],
+  "consumed_literature_packets": [
+    {
+      "path": "knowledge/cross_domain_20261016/st.md",
+      "bytes": 18026,
+      "sha256": "3a2bd147629eeef1722519068d86a218c585c9f9ac429a1410e56bf60f0f8bf8",
+      "read_depth": "Initial core plus STFlow and LLP-MM follow-up; selected original-source reading delegated to literature worker"
+    },
+    {
+      "path": "knowledge/cross_domain_20261016/math.md",
+      "bytes": 26824,
+      "sha256": "09af0198445ad7468f64ea37c970711edc7540319813e3eac44059029e0bd6d3",
+      "read_depth": "Consequential construction plus section5 second-moment identity/measurement counterexamples"
+    },
+    {
+      "path": "knowledge/cross_domain_20261016/ai.md",
+      "bytes": 22199,
+      "sha256": "2b77b5026b6115c4a3e64249ef0818b77cf99ddb5dda5e616eb7299ac2a48053",
+      "read_depth": "Section on complete event-chain construction only; not an independent original-paper reread"
+    }
+  ],
+  "facts": {
+    "new_scientific_fits": 0,
+    "new_scientific_array_decodes": 0,
+    "prior_adaptive_real_invocations": 6,
+    "prior_fitting_objects": 28,
+    "prior_AdamW_updates": 1540,
+    "prior_FW_expansions": 16,
+    "projective_execution_pins_unchanged": 20,
+    "compiled_source_pins_unchanged": 2,
+    "canonical_or_git_written_by_method_worker": false,
+    "new_data_weights_installs_server": false,
+    "all_delegates_completed_stopped": true
+  },
+  "next": "Hub integrates four-domain packets; unresolved reference/PERSIST/source/mask/physical-support contracts before any real freeze. Compare separate mean-budget and nonlinear spatial-query estimands; no final mainline selected.",
+  "pins": [
+    {
+      "path": "knowledge/method_construction_20261016/METHOD.md",
+      "bytes": 10660,
+      "sha256": "4bd4d6cc5fedd2c51af62458846d9efbb151ac5a5510c68539f2ec18860b6de1"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/capability_comparison.md",
+      "bytes": 7806,
+      "sha256": "5704f5b53f8dc3c3c19ec252f52305808d6e88efcba197e1a2a1077bab8afb5d"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/global_design_review.md",
+      "bytes": 9028,
+      "sha256": "3fdd6c16b993e8642d41d994cadfb7bd983bbe9d78b4830034e5597ecd6024f4"
+    },
+    {
+      "path": "protocols/method_construction_20261016/minimal_discriminator_DRAFT.md",
+      "bytes": 16885,
+      "sha256": "cd99c2c83027b9fbf6e2ea00bd72ac6cff9a72cbbc552cfdc9a6a7ec526743aa"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/__init__.py",
+      "bytes": 84,
+      "sha256": "968d0e766f1ffb07e8f74cf5598826c1224bbb6baab46b741b1fcf3a12ab14e9"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/global_design.py",
+      "bytes": 15369,
+      "sha256": "b8463c28163a2cb4c1953100605e933e0ef49d55ad07773d536df1dad63de713"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/mean_bridge.py",
+      "bytes": 18989,
+      "sha256": "d5b7e78048c388c207825a7c182414f47159e91ed21580fd62956b08c5c717b3"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/training.py",
+      "bytes": 13824,
+      "sha256": "db120b8666775afae54c6ad82c71f9e3e33abcd8e8e39578214548ea34395208"
+    },
+    {
+      "path": "tests/method_construction_20261016/test_global_design.py",
+      "bytes": 7713,
+      "sha256": "870fac68ac56dfc8f7d24d6a9a999de58d1282059538762eda0ccba540fde228"
+    },
+    {
+      "path": "tests/method_construction_20261016/test_mean_bridge.py",
+      "bytes": 12743,
+      "sha256": "36796ca9536770f1864c3c3948b54f5c59dc96c6052b33f7d5491c63a6b5f7f9"
+    },
+    {
+      "path": "tests/method_construction_20261016/test_reference_design_integration.py",
+      "bytes": 2705,
+      "sha256": "4c0c0280d7f430c9a8d876c6c2890e8be2265fb5e3aa7ab0fcb7a4593bd75902"
+    },
+    {
+      "path": "tests/method_construction_20261016/test_training.py",
+      "bytes": 9582,
+      "sha256": "9159485e8a1dd57ca2cb7a01585ed9f38fd75057c29423199ca76e4e607a7886"
+    }
+  ]
+}

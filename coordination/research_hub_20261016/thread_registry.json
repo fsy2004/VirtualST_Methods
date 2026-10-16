@@ -12,7 +12,7 @@
     "title": "VirtualST \u65b9\u6cd5\u5b66\u589e\u91cf\u6a21\u677f\u4e0e\u5b9e\u8d28\u80fd\u529b\u91cd\u6784",
     "canonical_write_stop": "ACKNOWLEDGED_NO_CANONICAL_WRITE_BY_V008",
     "acknowledgement_utc": "2026-10-16T15:33:23.275081+00:00",
-    "status": "ALL_THREE_ORIGINAL_AUDITS_STOPPED_SCOPED_IMPLEMENTATION_ACTIVE",
+    "status": "V001_V002_FROZEN_ACCEPTED_DIRECT_QUERY_SUBDIRECTORIES_DISPATCHED",
     "disjoint_pending_files": [],
     "scope": [
       "knowledge/method_construction_20261016/**",
@@ -56,6 +56,15 @@
         "sha256": "46e8b86985ed35a9a7d44041917632e981216f14fed19334bc1977370cf2fe18",
         "unique_records": 6
       }
+    ],
+    "frozen_completion": "knowledge/method_construction_20261016/completion_v001.json",
+    "active_exact_files": [],
+    "frozen_comparator_completion": "knowledge/method_construction_20261016/completion_v002.json",
+    "active_exact_prefixes": [
+      "src/virtualst/method_construction_20261016/direct_query/",
+      "tests/method_construction_20261016/direct_query/",
+      "knowledge/method_construction_20261016/direct_query/",
+      "work/method_construction_20261016/direct_query/"
     ]
   },
   "literature_worker": {
@@ -63,12 +72,20 @@
     "host": "local",
     "scope_spec": "coordination/research_hub_20261016/LITERATURE_WORKER.md",
     "title": "VirtualST \u8de8\u9886\u57df\u6587\u732e\u4e0e\u539f\u521b\u65b9\u6cd5\u8fc1\u79fb",
-    "status": "ACTIVE_MATH_AI_CLINICAL_DELEGATES_AND_ST_ROOT",
+    "status": "V001_FROZEN_ACCEPTED_V002_COMPARATOR_SUBDIRECTORIES_DISPATCHED",
     "scope": [
       "literature/cross_domain_20261016/**",
       "knowledge/cross_domain_20261016/**",
       "work/cross_domain_literature_20261016/**"
-    ]
+    ],
+    "frozen_manifest": "literature/cross_domain_20261016/packet_manifest_v001.json",
+    "manifest_sha256": "1acfae08bd38ce2d3eb19b30cd0a3128ba6aa3801a5f95d7649f15a783a54ba5",
+    "active_exact_prefixes": [
+      "literature/cross_domain_20261016/v002_comparators/",
+      "knowledge/cross_domain_20261016/v002_comparators/",
+      "work/cross_domain_literature_20261016/v002_comparators/"
+    ],
+    "v001_root_aggregate_edits_allowed": false
   },
   "central_hub": {
     "thread_id": "01a14558-b737-71b2-817b-5f56f800b8e6",
@@ -78,7 +95,8 @@
     "title": "VirtualST \u9879\u76ee\u4e2d\u67a2\uff1a\u7814\u7a76\u6574\u5408\u4e0e\u65b9\u6cd5\u63a8\u8fdb",
     "status": "OWNERSHIP_ACCEPTED_ACTIVE",
     "accepted_utc": "2026-10-16T15:45:12.716047+00:00",
-    "decision": "D181"
+    "decision": "D181",
+    "latest_decision": "D182"
   },
   "authorized_internal_messages": {
     "source": "direct user instruction2026-10-16",
@@ -136,7 +154,19 @@
       "reported_sha256": "a26d3198d268475e8b6b1eb106eac3bf7cfc8856b3f63bb4235a50c4545d620e",
       "status": "FIRST_FINITE_PACKET_READ; DOMAIN_INTEGRATION_CONTINUES",
       "actual_sha256": "3a2bd147629eeef1722519068d86a218c585c9f9ac429a1410e56bf60f0f8bf8"
+    },
+    {
+      "path": "literature/cross_domain_20261016/packet_manifest_v001.json",
+      "sha256": "1acfae08bd38ce2d3eb19b30cd0a3128ba6aa3801a5f95d7649f15a783a54ba5",
+      "status": "FROZEN_ALL_STOPPED_HUB_29SMALLTEXT_PINS_VERIFIED"
     }
   ],
-  "last_hub_reconciled_utc": "2026-10-16T15:50:56.060444+00:00"
+  "last_hub_reconciled_utc": "2026-10-16T16:18:38.197710+00:00",
+  "latest_private_sync": {
+    "commit": "90f89a562afa81038a2516183a824b691bf768c1",
+    "tree": "c086a8fab40593ed63bd2ae0d7d6a92397aa5080",
+    "receipt": "work/research_hub_20261016/private_sync_v001.json",
+    "files": 60,
+    "exact": true
+  }
 }

@@ -1,20 +1,21 @@
 # T5-discriminator
 
-Status D181 / PLAN5.80: RESEARCH_HUB_INTEGRATION; CONSTRUCTIVE_METHOD_DEVELOPMENT.
-Active roles/scopes: coordination/research_hub_20261016/thread_registry.json.
-Hub integrates complete evidence and useful new mathematical/computational objects.
+Status D182 / PLAN5.81: accepted minimum global-query computation; final cross-
+domain packet intake and strongest comparator construction. No scientific fit.
 
-- Receive final three V008 audit states/hashes and new cross-domain source/QA and
-  complete method packets. All three original audits FINAL/STOPPED; six hashes/10-5-6 rows verified.
-- Method worker derives shared-parameter global query design and positive reference
-  mean bridge with BAIT/PERSIST/RedeHist/imageMLP+NNLS controls; implements minimal
-  disjoint code/constructed checks and drafts a finite real-data discriminator.
-- Compare the image-adaptation/context alternative and literature-transferred
-  mechanisms by useful output, measured bottleneck, information, cost and feasibility.
-- Hub preserves original results, updates one PLAN/STATE/index set, reviews scoped
-  completed text/code and privately syncs after scope/secrets/remote checks.
+V001 accepted/frozen:29constructed checks/12newpins/6oldauditpins and independent
+repair recheck. knowledge/research_hub_20261016/method_intake_v001.json controls
+exact scope. V002 completion is accepted/frozen with13new/42unifiedchecks. Method worker
+now owns only new direct_query subdirectories; all17oldpins unchanged. Literature v001 frozen/all stopped and29pins verified; new v002_comparators
+subdirectories only are dispatched. Future support checks use the reviewed robust
+v002 reference_support helper, preserving the known v001tiny-norm limitation.
 
-All proposals unselected/unmeasured. No scientific fit released by takeover.
-Six adaptive invocations/28fits/1540AdamWupdates+16FW unchanged; old5%screen failed.
-Compiled source remains unfit/no config. No CRC21.9GB/data/weights/install/server.
-User retains final mainline/material-resource choices; ordinary authorized work continues.
+Compare distinct mean-budget/image-interface/coactivity/event objects under one
+PLAN. New6gene clinical query is absent from old128panel; A1 lacksCD3E. New explicit
+panel/mask/query/source contract needed, no gene/case rescue or physical-contact
+claim. Direct-query and old-field event extension are indispensable controls.
+
+Preserve6adaptive calls/28fits/1540updates+16FW, failed/mixed outcomes and source-
+only stopped compilation. No CRC21.9GB/newdata/weights/install/server/automation.
+Hub owns indexes/reviewed private sync. Final scientific mainline remains user-
+reserved after concrete comparison; ordinary authorized construction continues.

@@ -1,20 +1,20 @@
 {
   "schema": "virtualst.reading_lookup.v1",
-  "date": "2026-10-16",
-  "source_files_with_title_rows": 79,
-  "title_observations": 1784,
-  "normalized_title_groups": 762,
+  "date": "2026-10-17",
+  "source_files_with_title_rows": 84,
+  "title_observations": 1820,
+  "normalized_title_groups": 774,
   "malformed_rows": [],
   "canonical_studies_rows": 104,
   "master_2026_rows": 124,
   "policy": "Retrieval aid across VST, adjacent and theory sources. No automatic depth upgrade, full-read claim, complete coverage or independent-study count.",
   "excluded_active_writer_prefixes": [
-    "literature/cross_domain_20261016/"
+    "literature/cross_domain_20261016/v002_comparators/"
   ],
   "index": {
     "path": "knowledge/reading_index.jsonl",
-    "bytes": 560106,
-    "sha256": "190b9665d42f13be1dafa739f7bffa4dd3cc175ee6668f3d11287ce3ef31a9b0"
+    "bytes": 574697,
+    "sha256": "219ff1bc5bd951f41e9a3c8d21e2b8b7d41c289b4a590f662faebdd154f05c3e"
   },
   "source_pins": [
     {
@@ -46,6 +46,36 @@
       "bytes": 38913,
       "sha256": "271210c80f2c261401804e50cbd418687696e42c5d361aa62e7c5c0ac5c4bd1b",
       "title_rows": 8
+    },
+    {
+      "path": "literature/cross_domain_20261016/ai/source_registry.jsonl",
+      "bytes": 12231,
+      "sha256": "a423270d1e57b11c876b0704cf110f916b51d20c64facad54e13ada17df223b4",
+      "title_rows": 5
+    },
+    {
+      "path": "literature/cross_domain_20261016/clinical/source_registry.jsonl",
+      "bytes": 12001,
+      "sha256": "e3416ca45f93cb3c3851747fd736672947d88ce28d8f25e2560153a38620cd15",
+      "title_rows": 4
+    },
+    {
+      "path": "literature/cross_domain_20261016/math/source_registry.jsonl",
+      "bytes": 8536,
+      "sha256": "f9712a2c8100e474d64d2dc3ccc583d6340fd2f6e5481c874cfcddb4070ef4ce",
+      "title_rows": 4
+    },
+    {
+      "path": "literature/cross_domain_20261016/source_registry.jsonl",
+      "bytes": 17441,
+      "sha256": "b040f3146abaa8e7d6b1cff035d5beeae0a7d44e885c55843241808947f26095",
+      "title_rows": 18
+    },
+    {
+      "path": "literature/cross_domain_20261016/st/source_registry.jsonl",
+      "bytes": 8479,
+      "sha256": "b37d1ee009f2316325cf6ddebb18aaa6f87c64d2e6801c3f31017a7e0272ea1d",
+      "title_rows": 5
     },
     {
       "path": "literature/direction_discovery_20261012/adjacent_sources.jsonl",

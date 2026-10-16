@@ -2189,3 +2189,76 @@ not scientific gain/fullreal300scompliance. No actualretry/repin/newfit/ledgerch
 Root intake knowledge/research_hub_20261016/sampling_runtime_fix_intake_v001.json.
 Critical6-astra joint endpointdesign/reconstructionweight newmath remainsACTIVE,
 sole disjointfile. Continue completeobject->coreimplementation, finalmainline userowned.
+
+
+## D193 / 2026-10-17 / Construct and implement joint endpoint law plus reconstruction
+
+Critical6-astra/ultra math34010B SHA571a584c30785ac110fefbf09878cd8b1c0410a466641284039554541d164a03
+andreceiptb27ebf... COMPLETE_STOPPED accepted. Changes actualexperiment+estimator:
+q_Se withuniformedge masses, p=sumq,a=q/p; fitHconditional/sourcePSDmoment shapes,
+robustperspective risk and finite sparseFW originalminimax certificate. Known
+probabilitysampling/convexdesign/PSDfit foundations credited; no theorempriority
+or measuredutility. SamecapturedT/B/sixgene/support limits, finalmainline open.
+NEWquery_joint_design_v001 source owners registereddisjoint. Population16tests
+.756s stopped/receiptb8f767...; huboptimizer10tests.580s complete+pendingintegration.
+V009 moments/inference/direct363 source active; no realpayload/fit/run/oldretry.
+OneNEWnamespace suite aftercompletecomponents, then concreteNEWadapter/runner/card.
+Oldruntimefailure/83historical+14repair checks andscience8/40ledger unchanged.
+Ownedprivate133smalltext2058511B sync now VERIFIED exactcommit9438aa9034653de1d5be203167cb9e95776e7694
+andtreef475ad9d1f5b0e8322290dfb0d99ce83d44a4adf viaGitDatabaseAPI(forcefalse) after2Git
+uploadresets; immutableGitobjects only, noactivecode. Receiptwork/research_hub_20261016/private_sync_v007.json.
+
+
+## D194 / 2026-10-17 / Complete joint components and isolate measured inference cost
+
+Newpurecore chain2constructedchecks4.501s pass; moment/inference18sourcechecks
+andrelease/adapter8+8 are scopedversions, notonewholepipelineor scientificgain.
+Rootrunner/CLI nowwritten/dynamic37ASTclosure. Oneinventedfulltile4245joint+907
+oldcontrolrequests: profiler40.569s, unprofiled25.2049317s/6.6875CPU; repeated_law
+copy/hash/massvalidation72percent profiledtime. V009 newpreparedlaw fix2files,
+7focusedchecks.527s/receipt ee685f48e9a010db188adbbc4e4ac21206dca0af92525fc8e09385cc0b17e901,
+ALLSTOPPED. Explicitpreassay immutablecopiedlaw once, O1nativefieldidentityguards,
+RAWpublicfulltamperpath retained. Rootprovider preparessealedlaw BEFOREhelddecode,
+privatecachednative/geneindices selectonlyS. Newuninstrumentedbatch8.1497228s/
+2.328125CPU, checksum118449.31620753104 EXACTbefore/after. No scientificdata/fit or
+real300scompliance claim. Oldsampling4ba3 failure/output/archives unchanged.
+
+## D195 / 2026-10-17 / New joint-method finite resource plan before any actual outcome
+
+Newjointobject has3laws,2design-owncontrols,3sourcePGmomentfits anddirect363;
+old1800s source-onlydefault isinsufficient fordeclaredworkload caps. Pureoldsealed
+geometry(noRNA/Hvalues) givesperlawstatecounts E40753/F49368/G30053/H42658;
+linearONEinventedtileprojection predicts sparsephases235.6/285.1/174.3/246.6s,
+not measuredactualcompliance. Combinedwithat most512design tasks*2s=1024s and3x60s
+sourcePG, plusboundary/persistence, expectedworstload approaches2400s.
+BEFOREanynewcard/outcome, fix NEWjoint totalcap3000s, retain300s pernamedfit/
+source-design/source-lawpredictstage,3GiBRSS/256MiB/1thread andallsolveraccuracy/
+iteration/data/genes/budget unchanged. ThisdoesNOTextend/retryold4ba3/547cards.
+No newdata/server/install orordinaryapprovalneeded underD186. OneNEWsource
+namespaceintegration/genuinediskfixture(cost7objects11components/PGseparate)
+next, thenNEWactualcard/strictSHA/exclusiveoutput/oneinvocation. No config yet.
+
+
+## D196 / 2026-10-17 / Freeze and release one NEW joint-method actual comparison
+
+SettledNEWnamespace77tests PASS0fail/error/skip69.272s, includinggenuineNEWverifier/
+lease/adapter/fullrunnerinventeddiskfixture7objects11components3closedsolves/PCA
+refitforbidden/Hseal/Sonly/predictpersist-beforetruth andcompletedsourcecostbefore
+laterfailure. No old83/14suite or realpayload/fit occurredinconstruction. Full
+sourcecompletion14890B SHA2716a14d79a8a21b6221439773cb03bd630e3e5714c6c06ae33ab6a2bf7e3615,
+20source/testpins+37localASTclosure. AllsourcewritersSTOPPED/frozen.
+NEWconfig0d2a9dfdd62295b4722822038cba01e7012a4226d91dc5cd187ded4fffee3f04,
+25operationalpins inheritedexactfrom4ba3plusoldPCA2alreadyincluded. Card
+protocols/QUERY_JOINT_DESIGN_FALSIFIER_20261017_v001.md SHA564bbc2fcee48e6096e5d2d420503248a51f49d071fc8502fce3e219714502b5;
+release manifests/query_joint_design_development_20261017_release_v001.json
+SHAc0b4d1d0bd3908e6eaf62ebb63a397c89f7b7571d0c7f6741b595bf9739324ef.
+OneNEWexclusiveactual_run01/no retryunderD186.8fixedarms, rawexactsourceequal
+ROIuniformMSE; NEW20percentvsALL7controls/all4sourcedirections operational
+screenchosenprospectivelyforasubstantialgain, notclinicalutility/significance.
+Original304/67/189bank/all8adaptive/Bmin4all6genes/oldfailurehistories preserved.
+7newobjects11components3closedsolves, PGsourceupdates andHonlydeploymentFW
+separatefromoldAdamW/meanArmijo/trainingFW. D195NEW3000stotal/300s pernamed
+source-lawstage/3GiB/256MiB/1thread, nooldconfigextension orrescue. AllH/model/
+lawsseal beforehelddecodeonce, privatelyprepared immutablelaw,onlytypedS,
+casepredictionspersist beforefulltruthscore. Thisentry ispreinvocation; result
+andactualcostfollowonlyfromactualprocess. No finalmainlineselection.

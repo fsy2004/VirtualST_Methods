@@ -1,0 +1,147 @@
+{
+  "schema": "virtualst.query_joint_design.components.v1",
+  "created_utc": "2026-10-16T20:57:51.969125+00:00",
+  "status": "WORKER_COMPONENT_SOURCE_COMPLETE_ALL_WRITES_STOPPED_PENDING_HUB_INTEGRATION",
+  "owner": "01a145ce-2c57-7ac0-8b9a-6069a1b17b67",
+  "hub": "01a1464b-be4d-7c22-9887-e7928c04f1bf",
+  "scope": "Onlymoments.py/inference.py andtheir2tests; NEWownedknowledge/protocol/work; no__init__/population/optimizer/direct/adapter/CLI/canonical/index/Git edits or extra agents",
+  "original_math": {
+    "path": "knowledge/research_hub_20261016/query_next_construction_v001.md",
+    "bytes": 34010,
+    "sha256": "571a584c30785ac110fefbf09878cd8b1c0410a466641284039554541d164a03"
+  },
+  "method": {
+    "path": "knowledge/method_construction_20261016/query_joint_design_v001/METHOD.md",
+    "bytes": 2651,
+    "sha256": "e882cb401611921d54e119198a6d4c98a397c4070f7343bbaf8566e5cae6a65b"
+  },
+  "protocol": {
+    "path": "protocols/method_construction_20261016/query_joint_design_v001/DRAFT.md",
+    "bytes": 7412,
+    "sha256": "cc825dc4b327d067a2722d8b9dfd45d2c344b54c22ceabaa97105fd159043c56"
+  },
+  "owned_files": [
+    {
+      "path": "src/virtualst/method_construction_20261016/query_joint_design_v001/moments.py",
+      "bytes": 28424,
+      "sha256": "5d2b490a202caffa2696d2216f4f0acd78d44c5f0ab82f3f6dc9e3cb98467233"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_joint_design_v001/inference.py",
+      "bytes": 13579,
+      "sha256": "f6283d11909a8877c963b209d04f1ea873a2eca71b5c06bd784cb2e5bf071afd"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_joint_design_v001/test_moments.py",
+      "bytes": 10713,
+      "sha256": "22a55220626e0ab52e7dbaddcf7a0388af1e4ab5aecbf7d160a40ef596e36110"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_joint_design_v001/test_inference.py",
+      "bytes": 10975,
+      "sha256": "d81c105215eea0b0668d9a1516378bedd900fbaa074b732819b1009bb854b494"
+    }
+  ],
+  "moments": {
+    "API": [
+      "MomentImageROI",
+      "MomentTrainingROI",
+      "MomentFitOptions",
+      "fit_moment_shapes",
+      "moment_objective_and_gradient",
+      "MomentState.save",
+      "load_moment_state",
+      "predict_moment_shapes"
+    ],
+    "model": "Source-specific PSD Gamma52/nonnegative nu,omega; actual-N Frobenius regression, no missing-edge zero padding",
+    "source_scale": "Training-only meanROI ||Pt||\u00b2/max1(N-1); exactlyzero source has zero parameters/sigma1 fallback",
+    "prediction": "OnlydistinctHtype; rawdimensionlessP(unprojected4)P. Diagonalcontrol Pdiag(diagUNPROJECTED4)P, neverdiag(PMP). No trace normalizing/held target scale.",
+    "fit": "deterministiczero init; projectedgradient/quadraticmajorization, safeinitialLbound, adaptive stepdoubling<=.5/40halvings, lambda1",
+    "caps": {
+      "accepted_steps": 2000,
+      "source_seconds": 60,
+      "relative_gap": 1e-06,
+      "backtracking_halvings": 40
+    },
+    "certificate": "normalcone projectedstep v, numerical gap||v||\u00b2/(4lambda); finiteunresolved feasiblepoint persisted, no exactoptimum claim",
+    "cost": "1sourcefittingobject/2learnedcomponents(scale+moment), alltrial/reject/FG/eigen work recorded; sourceelapsednative-boundary/state total validation explicit; noAdamW/FW relabel",
+    "features": "actual52 only; constructed_tiny explicit and scientific fitting rejects it",
+    "persistence": "JSON/NPZ/no pickle, parameter/model/byte/source hashes andfitstatus/ancestry/cost reload verified",
+    "sourcewise_driver": "Hub may fit eachsource separately thencombineMomentState; no extra fitting object for metadata combination"
+  },
+  "inference": {
+    "API": [
+      "JointRequest",
+      "prepare_joint_request",
+      "acquire_joint_endpoints",
+      "estimate_joint_query",
+      "unavailable_joint_estimate",
+      "direct_features"
+    ],
+    "input": "FrozenJointPopulation/JointSolution andoldtypedEndpointCounts exactS/sixgenes only; no fulltruth/provider pointer in estimate",
+    "one_attempt": true,
+    "law_content_fingerprint_rechecked": true,
+    "b0": "raw finite convex combination ofobservableoriginalt, no clipping/rowrenormalization; activecensusknownT",
+    "reference_failure": "LawfulREFERENCE_ON_CONSTRUCTION_FAILURE accepted withunassessable receipt retained",
+    "direct363": "allPCA8/nativeoccupancy/assay masks/perpositionsixRNA/observableedges; candidate+qref_sameSreadouts; sums/squares/product; candidatea24,N,B,pS",
+    "direct_feature_identity": "columns/slots/PCAcompilerfitcontract only, commonacrossROI/laws; law/model fingerprints tracked separately",
+    "reference_readout": "legal atsameS, no new unbiasedness claim undercandidate law",
+    "direct_fit_adapter_CLI": "Not added by worker; hub-owned modules/integration remain separate"
+  },
+  "verification": {
+    "tests": 18,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "unittest_seconds": 0.492,
+    "wrapper_seconds": 1.0229694000008749,
+    "owned_before_after_pins_exact": true,
+    "log": {
+      "path": "knowledge/method_construction_20261016/query_joint_design_v001/verification/component_checks.log",
+      "bytes": 3305,
+      "sha256": "3d3fb2d0db839af027c44094a5e6a2214e0aaae390b32ae20a4332213ccceb8a"
+    },
+    "summary": {
+      "path": "knowledge/method_construction_20261016/query_joint_design_v001/verification/component_checks.json",
+      "bytes": 1499,
+      "sha256": "63e2425e311ccf6fa1302daacfa4e729b208c62e42f4285f641398a8270ea300"
+    },
+    "script": {
+      "path": "work/method_construction_20261016/query_joint_design_v001/check_components_v001.py",
+      "bytes": 1990,
+      "sha256": "15160bf721daed2fa52b4d47c844b43315943ed33e29731fafedf2014264629e"
+    },
+    "command": "PYTHONPATH=src OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python -X utf8 work/method_construction_20261016/query_joint_design_v001/check_components_v001.py",
+    "reason_for_final_component_batch": "Compiler identity source/test changed after initial8inference pass; finalbatch validates changed4file snapshot, not a count-only gate",
+    "scope": "Only two worker testfiles; invented arrays/native counts; no whole namespace integration and no old83/14 rerun"
+  },
+  "observed_hub_dependency_pins": [
+    {
+      "path": "src/virtualst/method_construction_20261016/query_joint_design_v001/population.py",
+      "bytes": 12700,
+      "sha256": "f67aa2383d44bbe9f6c8a029ecd4e5e9db8e8963f1336695c26f0a3d979f913b"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_joint_design_v001/optimizer.py",
+      "bytes": 17755,
+      "sha256": "4530c6b53d6f493b0d14f3fb86ccc63192ad78c162be1de51dd24aded79ac555"
+    }
+  ],
+  "dependency_boundary": "Observedpins are retrieval evidence only; hub owns those changingmodules and their finalintegratedsnapshot",
+  "scientific_state": {
+    "actual_payload_decode": false,
+    "actual_scientific_fit_or_run": false,
+    "old_config_retry_or_repin": false,
+    "new_actual_config_freeze": false,
+    "history": {
+      "real_invocations": 8,
+      "objects": 40,
+      "AdamW_updates": 1540,
+      "Armijo_steps": 100,
+      "Frank_Wolfe_expansions": 16
+    },
+    "claims": "Computational source checks only; noutility/independentpatients/distributionshift/physicalcost/finalmainline established"
+  },
+  "pending": "Hub finalNEWnamespaceintegration anddeploymentdirectwrapper/actualadapter/runner/card; root-owned latestmodule/source tests are not certified by this componentreceipt",
+  "writer_state": "ALL OWNED SOURCE/TEST/PROTOCOL/KNOWLEDGE/WORK WRITES STOPPED after this componentreceipt"
+}

@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version5.90,2026-10-17 / D192. SAMPLING_EXECUTION_INCOMPLETE; RUNTIME_REPAIR_ACCEPTED; FORWARD_CONSTRUCTION.
+Version5.93,2026-10-17 / D196. JOINT_SOURCE_FROZEN_ACCEPTED; NEW_ACTUAL_COMPARISON_RELEASED_ONCE.
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Mandate
 USER_RESEARCH_PROMPT.md; latest principles in protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English AI retrieval records. Explicit model routing:
@@ -81,7 +81,7 @@ with14prior checks, as a strong mean comparator.0.4negative and0.6mixed real out
 are preserved: best0.6primarygain0.390%, secondaryerrorsworse/E1worse/allheads, no
 uniqueimplicitincrement. Do not resume smallheadtuning or enlarge their benchmark.
 
-## L3 — Current concrete frontier / D192
+## L3 — Current concrete frontier / D196
 
 D186 authorizes continuous minimum validation/substantial method work/resources.
 Hub01a1464b-be4d-7c22-9887-e7928c04f1bf is sole canonical/index/Git writer after
@@ -119,12 +119,38 @@ checks, use4exact nofollowlstat controlpath checks perS.14affectedchecks pass
 9.5584428s;900inventedrequests9.1942035->0.9697866s,43200requests39.8668621s.
 Receipt runtime_fix_v002/completion.json SHA50d59d95..., root sampling_runtime_fix_
 intake_v001.json. No real300scompliance validation,83suite/rerun/refit or repin.
-Root critical6-astra/ultra constructor develops ONE substantial changed learning/
-acquisition/inference object at knowledge/research_hub_20261016/
-query_next_construction_v001.md; no scientific rejection inferred from timeout.
-Integrate equations/algorithm, implement meaningful slice, minimum new discriminator
-when technically complete. No broad audit gate, smallhead rescue or finalmainline
-claim. Source repair is engineering; do not rename it scientific innovation.
+D193 critical6-astra math COMPLETE_STOPPED accepted: query_next_construction_v001.md
+34010B/571a584c30785ac110fefbf09878cd8b1c0410a466641284039554541d164a03.
+Changed object jointly optimizes H-conditioned endpoint law AND reconstruction
+weights q_Se with exactuniformedge marginals. Source-specific PSD contrastmoment
+regression, positive cover mixtureeta.05, delta.01/kappa2 robustshaperisk; sparse
+FWcertificate vs originalminimax. SameB/all6genes/rawrealizedT; no utility claim.
+
+NEW query_joint_design_v001 SOURCE_FROZEN_ACCEPTED; ALLwritersSTOPPED.
+Settled77NEWnamespace checksPASS0fail/error/skip69.272s,20source/testpins+37AST
+closure; genuineon-diskverifier/adapter/fullrunnerfixture scientific_evidencefalse.
+No old83/14rerun or scientificfitfromthosechecks. Completion2716a14d... .
+ExplicitpreassayPreparedJointLaw eliminatedrepeatedfull-lawcopy/hash whileRAW
+publictamperpath preserved; native/geneindicesprivatecache/Sonly. Oneinvented
+fulltile25.2049->8.1497s, checksumexact, no realruntime/gain claim.
+
+D196 NEWconfig0d2a9dfdd62295b4722822038cba01e7012a4226d91dc5cd187ded4fffee3f04
+RELEASED underD186; ONEexclusivework/.../query_joint_design_v001/actual_run01,
+25inputpins sameold23+PCA2;9threalinvocationnotyetclaimedbythispre-runplan.
+8fixedarms/fulljointvsreference/diagonal/direct/oldownhelpers/molecular controls;
+rawexactsourceequalROIuniformMSE. CardQUERY_JOINT_DESIGN_FALSIFIER_20261017_v001.md
+fixesNEWoperational20percent+all4source strictscreenvsALL7controls BEFOREoutcomes,
+notclinicalthreshold.7newobjects11components3closedsolves, PGsourceupdates and
+H-onlydeploymentFW separatelycharged; inheritedPCA2costseparate. Same304/67/189,
+Bmin4active/all6genes, censusoriginalweights/unavailableA1/data/QC/aliaslimits.
+
+NEXT invokeONCE now; no furtheraudit/testgate orordinaryapproval. D195NEW3000s
+total/300s pernamedsource-lawstage/3GiB/256MiB/1thread, unchangedsolveraccuracy,
+sourcePG2000/60s anddesignFW2000/2s caps. Noold4ba/547retry/refit/capextension.
+AllH/models/laws seal beforehelddecodeonce; freshonlytypedS observations,
+casepredictionspersist beforescore. Afteractualoutcome applyscreen, preserveall
+negative/mixed/incomplete evidence andcontinue substantialmethodconstruction.
+Finalscientificmainline userowned, no automaticbroadcohort/tuningrescue.
 
 ## Evidence and recovery
 

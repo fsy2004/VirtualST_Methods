@@ -1,0 +1,127 @@
+{
+  "schema": "virtualst.query_joint_design.preparation.v002",
+  "created_utc": "2026-10-16T21:16:19.371924+00:00",
+  "status": "FOCUSED_PREPARATION_FIX_COMPLETE_ALL_OWNED_WRITES_STOPPED",
+  "owner": "01a145ce-2c57-7ac0-8b9a-6069a1b17b67",
+  "hub": "01a1464b-be4d-7c22-9887-e7928c04f1bf",
+  "scope": "Onlyinference.py/test_inference.py plusNEWpreparation_v002knowledge/work; noothermodule/canonical/index/Git/agent changes",
+  "change_note": {
+    "path": "knowledge/method_construction_20261016/query_joint_design_v001/preparation_v002/PREPARATION.md",
+    "bytes": 4458,
+    "sha256": "91e98bc645c21023ad18dd510960f56a41b450eb6105c00cd68bf6d7f9855555"
+  },
+  "original_component_receipt": {
+    "path": "knowledge/method_construction_20261016/query_joint_design_v001/completion_components_v001.json",
+    "bytes": 7599,
+    "sha256": "8db8e890b99e78202b8b82552edc4494b6f8302d6eef68d5ff664cfc65fbab32"
+  },
+  "original_snapshots": [
+    {
+      "path": "knowledge/method_construction_20261016/query_joint_design_v001/preparation_v002/original_component_sources/before_inference.py",
+      "bytes": 13579,
+      "sha256": "f6283d11909a8877c963b209d04f1ea873a2eca71b5c06bd784cb2e5bf071afd"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/query_joint_design_v001/preparation_v002/original_component_sources/before_test_inference.py",
+      "bytes": 10975,
+      "sha256": "d81c105215eea0b0668d9a1516378bedd900fbaa074b732819b1009bb854b494"
+    }
+  ],
+  "changed_files": [
+    {
+      "path": "src/virtualst/method_construction_20261016/query_joint_design_v001/inference.py",
+      "bytes": 18804,
+      "sha256": "dc2a347936e1a95c08056ea6d76e3278558c18929af2af5a73ac7ec1db4b7095"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_joint_design_v001/test_inference.py",
+      "bytes": 20973,
+      "sha256": "4102c7cdb23f520e0085f778383f9119b7ef37741732c547858d6985b66902c0"
+    }
+  ],
+  "API": {
+    "factory": "prepare_joint_law(population, RAWJointSolution)->PreparedJointLaw, explicitpreassay only",
+    "full_raw_helper": "_validated_raw_joint_law; _law dispatch keepsRAWfullcopy/hash/validation",
+    "properties": [
+      "population_fingerprint",
+      "query_id",
+      "source_group",
+      "q",
+      "p",
+      "a",
+      "reference_q",
+      "reference_p",
+      "certificate",
+      "moment_identities",
+      "fingerprint"
+    ],
+    "cold": "ONE checkedprivatecopiedJointSolution +ONE fullvalidation/contenthash; readonlybyteownedarrays/deepfrozencertificate/stringmomentIDs; cachereference_p once",
+    "hot": "Exactoriginaltypedpop/base strongreferences; fixedobjectidentity/scalarchecks,O1 instates/variables; noq/p/a copying/hash/massrescan",
+    "private_boundary": "Publicfieldsreadonly; originalrawheapreplacementsisolated; no protection claimed against arbitraryprivate inprocessmemoryattack; noglobalidcache/lazytrust",
+    "public_operations": [
+      "prepare_joint_request",
+      "acquire_joint_endpoints",
+      "estimate_joint_query",
+      "direct_features"
+    ],
+    "science": "lawfingerprint/q/p/a/referencevalues,b0weights,endpointbudget/363columns unchanged; request/S-rowchecks remain"
+  },
+  "focused_checks": {
+    "count": 7,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 0.527,
+    "command": "PYTHONPATH=src OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python -X utf8 -m unittest discover -s tests/method_construction_20261016/query_joint_design_v001 -p test_inference.py -k PreparedLawChecks -v",
+    "log": {
+      "path": "knowledge/method_construction_20261016/query_joint_design_v001/preparation_v002/verification/focused_checks.log",
+      "bytes": 1360,
+      "sha256": "a7d7f6d3864c0b51aeda2310ca0640acf4f54189402e36d04edf789f68b3a0cc"
+    },
+    "instrumentation": "AfterprepZEROreplaceJointSolution/optimizerfullhash/validate_joint_solution/validate_mass/edge_masses/state_probabilities/allclose/bincount; stillrequestandS-observationvalidation",
+    "equivalence": "alltinygraphstates+THREErepresentativefulltilestates bitwiseequalraw/preparedpredictions/363features/requestfingerprints",
+    "guards": "RAWtamperstillfails, originalrawheapmutationisolated,pop/basefieldreplace/equalcompiledaliasreject; outsideS/genes/missing/oneattempt/census/referencefailure retained",
+    "no_old_suites": "No old8/18/10/83/14 rerun; newPreparedLawChecks only"
+  },
+  "before_profile_evidence": {
+    "unprofiled": {
+      "path": "knowledge/method_construction_20261016/query_joint_design_v001/preparation_v002/verification/hub_before_unprofiled.json",
+      "bytes": 742,
+      "sha256": "c02260c4bd9c3e2ea9db5dd3f42cb2b45c5a963daaef82cf41bb74c54a94db92"
+    },
+    "profiled": {
+      "path": "knowledge/method_construction_20261016/query_joint_design_v001/preparation_v002/verification/hub_before_profiled.json",
+      "bytes": 747,
+      "sha256": "07e87c634ee08efa1aa1e5aee8141f9b87564565e3d81c01e358e84f81657616"
+    },
+    "source": "Hub ONE inventedfulltilebeforemeasurement; workerreadmetadataonly, no duplicatewholebatch",
+    "unprofiled_seconds": 25.20493169999827,
+    "profiled_seconds": 40.56945130000531,
+    "after_fulltile_timing": "PENDING_ROOT_ONE_POSTINTEGRATION_UNINSTRUMENTED_BATCH; no speedup/compliance claim here"
+  },
+  "evidence": [
+    {
+      "path": "knowledge/method_construction_20261016/query_joint_design_v001/preparation_v002/verification/scoped_diff.patch",
+      "bytes": 18121,
+      "sha256": "63f1654b557d404d27a67e6c1cf766ac25183090392ded5ce1cd956dcf090686"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/query_joint_design_v001/preparation_v002/verification/before_snapshot.json",
+      "bytes": 818,
+      "sha256": "4c63306e08591027708050d33391dc7a5d90d2f38da1f275ece05c7ccf9d66f3"
+    }
+  ],
+  "preservation": "Originalcomponentreceipt/moments/test_moments/METHOD/DRAFT unchanged; original2filesexactbytesretainedNEWprefix beforeedit",
+  "scientific_state": {
+    "actual_payload_decode": false,
+    "actual_scientific_fit_or_run": false,
+    "actual_retry_or_newcard": false,
+    "history": {
+      "real_invocations": 8,
+      "objects": 40,
+      "AdamW_updates": 1540,
+      "Armijo_steps": 100,
+      "Frank_Wolfe_expansions": 16
+    }
+  },
+  "next_owner": "Hub modifies ownrunner/NEWadapter toprepareeachsealedbanklawonce, retainsSAMEtypedpopulationinstance, performsoneaftertiming/fullintegration; workerSTOPPED"
+}

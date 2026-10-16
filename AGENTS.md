@@ -160,3 +160,12 @@ exact before source-only measured runtime repair in real_adapter/test_real_adapt
 D18983checks refer to archived source. No actualrun retry/repin/refit/capextension.
 Critical6-astra forwardconstruction is source-only/newmathematicalobject, not a
 scientificfailure diagnosis or speedfix novelty. Read currentSTATE/PLAN/D191.
+
+
+D196 CURRENT: NEWjoint endpointlaw/reconstruction source frozen after77settledNEW
+checks69.272s; no old83/14rerun. Exactnewconfig0d2a9dfd... releasedONE underD186,
+25inputs/37closure/8arms/same304/67/189/all8adaptive. New3000stotal/300s named
+source-lawstage/3GiB/256MiB/1thread chosenBEFOREoutcome forchangedcomputation;
+old547/4ba outputs immutable/noretry. SourcePG anddeploymentFW separatefrom
+oldAdamW/meanArmijo/trainingFW. AllH/models/laws beforehelddecodeonce, onlyS,
+predictionpersist beforescore. Next actualinvocation/result, no moreauditgate.

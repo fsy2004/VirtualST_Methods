@@ -1,0 +1,88 @@
+{
+  "schema": "virtualst.query_joint_design.hub_release.v1",
+  "created_utc": "2026-10-16T21:35:32.398137+00:00",
+  "status": "RELEASED_ONCE_UNDER_DIRECT_D186",
+  "owner": "01a1464b-be4d-7c22-9887-e7928c04f1bf",
+  "config": {
+    "path": "experiments/QUERY_JOINT_DESIGN_20261017/actual_config_v001.json",
+    "bytes": 86274,
+    "sha256": "0d2a9dfdd62295b4722822038cba01e7012a4226d91dc5cd187ded4fffee3f04"
+  },
+  "card": {
+    "path": "protocols/QUERY_JOINT_DESIGN_FALSIFIER_20261017_v001.md",
+    "bytes": 8050,
+    "sha256": "564bbc2fcee48e6096e5d2d420503248a51f49d071fc8502fce3e219714502b5"
+  },
+  "source_completion": {
+    "path": "knowledge/research_hub_20261016/joint_source_completion_v001.json",
+    "bytes": 14890,
+    "sha256": "2716a14d79a8a21b6221439773cb03bd630e3e5714c6c06ae33ab6a2bf7e3615"
+  },
+  "operational_inputs": 25,
+  "source_closure": 37,
+  "source_test_pins": 20,
+  "settled_NEW_tests": 77,
+  "output_dir": "work/method_construction_20261016/query_joint_design_v001/actual_run01",
+  "retry": false,
+  "expected_new_costs": {
+    "objects": 7,
+    "components": 11,
+    "closed_solves_non_census": 3,
+    "new_AdamW_updates": 0,
+    "projected_gradient_steps": "actualacceptedcountpersource",
+    "design_FW": "H-onlydeploymentcountseparate"
+  },
+  "inherited_projection_two_object_cost": "keptseparate; exactoldPCAPINs reused; no meanhead",
+  "primary_candidate": "full_joint_molecular",
+  "decisive_controls": [
+    "reference_molecular",
+    "diagonal_joint_molecular",
+    "full_joint_direct",
+    "packet_assisted_own",
+    "padded_assisted_own",
+    "packet_molecular",
+    "padded_molecular"
+  ],
+  "screen": "NEWprospective>=20%primaryreductionvsALL7controls AND all4sourcesstrictlybettervsALL7; operationalnotclinical",
+  "caps": {
+    "execution_kind": "actual_scientific",
+    "feature_width": 768,
+    "n_components": 8,
+    "edge_feature_width": 52,
+    "direct_feature_width": 363,
+    "tile_width": 4,
+    "tile_origin": [
+      0,
+      0
+    ],
+    "m": 2,
+    "endpoint_budget": 4,
+    "helper_lambda": 1.0,
+    "direct_lambda": 1.0,
+    "solve_relative_tolerance": 1e-08,
+    "moment_lambda": 1.0,
+    "eta": 0.05,
+    "delta": 0.01,
+    "kappa": 2.0,
+    "tau": 1e-05,
+    "moment_max_steps": 2000,
+    "moment_max_seconds": 60.0,
+    "moment_gap_relative_tolerance": 1e-06,
+    "design_max_steps": 2000,
+    "design_max_seconds": 2.0,
+    "design_gap_absolute_tolerance": 0.001,
+    "seed": 20261017,
+    "max_stage_seconds": 300.0,
+    "max_total_seconds": 3000.0,
+    "max_rss_bytes": 3221225472,
+    "max_output_bytes": 268435456,
+    "cpu_threads": 1,
+    "primary_output_policy": "raw_unclipped"
+  },
+  "installed_versions": {
+    "numpy": "2.4.6",
+    "torch": "2.6.0+cu124",
+    "psutil": "7.2.2"
+  },
+  "claim_or_numeric_decode_or_fit_in_preparation": false
+}

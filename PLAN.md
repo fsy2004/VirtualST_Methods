@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version5.93,2026-10-17 / D196. JOINT_SOURCE_FROZEN_ACCEPTED; NEW_ACTUAL_COMPARISON_RELEASED_ONCE.
+Version5.94,2026-10-17 / D197. JOINT_ACTUAL_RUNNING_ONCE; HUB_V003_ACTUAL_COMPACTION_TRANSFER.
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Mandate
 USER_RESEARCH_PROMPT.md; latest principles in protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English AI retrieval records. Explicit model routing:
@@ -84,8 +84,9 @@ uniqueimplicitincrement. Do not resume smallheadtuning or enlarge their benchmar
 ## L3 — Current concrete frontier / D196
 
 D186 authorizes continuous minimum validation/substantial method work/resources.
-Hub01a1464b-be4d-7c22-9887-e7928c04f1bf is sole canonical/index/Git writer after
-predecessor explicit ACK; HUB_V002 event fully handled, no new continuation event.
+Hub01a146b5-10ea-79d2-9910-eb87c35f02d4 is the registered ready sole canonical/index/Git successor;
+predecessor 01a1464b-be4d-7c22-9887-e7928c04f1bf final registration writes are complete. A NEW actual automatic compaction
+was observed; receipt manifests/continuation_20261017_hub_v003.json governs transfer.
 Final mainline remains user-owned; source/data/assay/independence limits persist.
 
 Old config547f344c ran once, numerical COMPLETE/CLIexit1 after save preserved.
@@ -136,7 +137,7 @@ fulltile25.2049->8.1497s, checksumexact, no realruntime/gain claim.
 
 D196 NEWconfig0d2a9dfdd62295b4722822038cba01e7012a4226d91dc5cd187ded4fffee3f04
 RELEASED underD186; ONEexclusivework/.../query_joint_design_v001/actual_run01,
-25inputpins sameold23+PCA2;9threalinvocationnotyetclaimedbythispre-runplan.
+25inputpins sameold23+PCA2;9th real invocation RUNNING_ONCE, exec68301/PID23596.
 8fixedarms/fulljointvsreference/diagonal/direct/oldownhelpers/molecular controls;
 rawexactsourceequalROIuniformMSE. CardQUERY_JOINT_DESIGN_FALSIFIER_20261017_v001.md
 fixesNEWoperational20percent+all4source strictscreenvsALL7controls BEFOREoutcomes,
@@ -144,7 +145,7 @@ notclinicalthreshold.7newobjects11components3closedsolves, PGsourceupdates and
 H-onlydeploymentFW separatelycharged; inheritedPCA2costseparate. Same304/67/189,
 Bmin4active/all6genes, censusoriginalweights/unavailableA1/data/QC/aliaslimits.
 
-NEXT invokeONCE now; no furtheraudit/testgate orordinaryapproval. D195NEW3000s
+NEXT follow EXISTING invocation to terminal status, never invokeagain. D195NEW3000s
 total/300s pernamedsource-lawstage/3GiB/256MiB/1thread, unchangedsolveraccuracy,
 sourcePG2000/60s anddesignFW2000/2s caps. Noold4ba/547retry/refit/capextension.
 AllH/models/laws seal beforehelddecodeonce; freshonlytypedS observations,
@@ -154,7 +155,7 @@ Finalscientificmainline userowned, no automaticbroadcohort/tuningrescue.
 
 ## Evidence and recovery
 
-Cumulative scientific path is8realinvocations/40fittingobjects/1540AdamWupdates
+Completed path BEFORE active9th invocation is8realinvocations/40fittingobjects/1540AdamWupdates
 +100Armijo steps+16Frank-Wolfe expansions on the
 same8adaptiveHER2STcases. Nativecatalogue/support/masks/zeros/sourcealias/encoder
 pretraining limits and195historicalsource/test bytes remain intact. No untouched
@@ -283,3 +284,12 @@ No actualsamplingrun yet; no newordinaryapprovalneeded underD186.
 D189 HUB_V002 identity: actualREADY solehub 01a1464b-be4d-7c22-9887-e7928c04f1bf;
 predecessor 01a145d0-f937-7571-b3d7-f61a4ccacfa7 canonical/index/Git STOPPED.
 Exactlyonechild created6.1-sol/ultra, existingworkerroles preserved; sidebar28items.
+
+D197 actualcompaction HUB_V003: saved/verifiedhandoff then one successor; preserve
+running numericalwriter, frozen37sourcepins, existingworkerroles andindependent
+verifier pending STOP receipt. Final outcomes drive substantive methodconstruction.
+
+D197 HUB_V003 final registration: ready solehub 01a146b5-10ea-79d2-9910-eb87c35f02d4;
+predecessor 01a1464b-be4d-7c22-9887-e7928c04f1bf canonical/index/Git STOPPED.
+Existing workers preserved,29sidebaritems/membership verified. Verifier source
+STOP receipt accepted; existing numerical job preserved,37executionpins unchanged.

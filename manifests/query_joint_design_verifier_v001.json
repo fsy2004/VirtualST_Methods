@@ -1,0 +1,25 @@
+{
+  "schema": "virtualst.independent_verifier.durable_copy.v1",
+  "created_utc": "2026-10-16T22:01:08.560427+00:00",
+  "status": "BYTE_EXACT_SOURCE_PRESERVED_NO_BEHAVIOR_CHANGE",
+  "original_completion_receipt": "knowledge/research_hub_20261016/joint_result_verifier_source_v001.json",
+  "durable_source_pins": [
+    {
+      "path": "tools/research_hub_20261016/verify_joint_actual_v001.py",
+      "bytes": 38083,
+      "sha256": "9eb66d069628418ef7bf3e8d5f2c15e2adcd7c0b5c840a3598a885a3d152b32a",
+      "byte_exact_source": "work/research_hub_20261016/verify_joint_actual_v001.py"
+    },
+    {
+      "path": "tools/research_hub_20261016/joint_result_verifier_v001/test_independent_helpers.py",
+      "bytes": 9479,
+      "sha256": "969ff5482ee38ea7b5fe6405c38c8849d9d33ba770c5bb98b4e408c7a5a0f4d7",
+      "byte_exact_source": "work/research_hub_20261016/joint_result_verifier_v001/test_independent_helpers.py"
+    }
+  ],
+  "reused_test_evidence": "8 invented helper checks passed0.306s; same bytes, no repeat",
+  "actual_verifier_executed": false,
+  "scientific_invocations_added": 0,
+  "fits_added": 0,
+  "gate": "exit0 + JOINT_ACTUAL_COMPLETE + scientific_evidence true + exactconfigSHA; original gate unchanged"
+}

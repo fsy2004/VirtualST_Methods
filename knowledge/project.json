@@ -3,8 +3,8 @@
   "id": "VirtualST",
   "date": "2026-10-17",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "owner_thread": "01a1464b-be4d-7c22-9887-e7928c04f1bf",
-  "predecessor_status": "HUB_V001_FINAL_IDENTITY_REGISTERED_STOPPED_CANONICAL_WRITES",
+  "owner_thread": "01a146b5-10ea-79d2-9910-eb87c35f02d4",
+  "predecessor_status": "HUB_V003_FINAL_IDENTITY_REGISTERED_STOPPED_CANONICAL_INDEX_GIT",
   "base_commit": "2fd5f15d5b838782241063a4e127d0e8a6cc2965",
   "authority": [
     "USER_RESEARCH_PROMPT.md",
@@ -610,7 +610,7 @@
     "actual_compaction_fresh_chat_required": true,
     "transfer_procedure": "docs/agents/continuation.md"
   },
-  "immediate_next": "Follow existing NEWjoint0d2a9dfd actualprocess68301; no retry; sourcefrozen; then minimalindependentresultverification.",
+  "immediate_next": "Sole successor follows EXISTING PID23596/process artifacts; after terminal success run gated independentchecker, then substantive changedmethod construction. No retry.",
   "current_implementation": {
     "source": "src/virtualst",
     "behavior_checks": 92,
@@ -673,7 +673,7 @@
     "query_pilot_actual_execution_released": true,
     "new_mean_Armijo_updates": 100
   },
-  "predecessor_thread": "01a14558-b737-71b2-817b-5f56f800b8e6",
+  "predecessor_thread": "01a1464b-be4d-7c22-9887-e7928c04f1bf",
   "precision_development_result": "manifests/precision_development_20261016.json",
   "large_crc_acquisition": {
     "status": "DEFERRED_USER_MINIMAL_INCREMENT_FIRST",
@@ -690,7 +690,7 @@
     "status": "ALL_FOUR_NOTES_COMPLETE_SELECTED_PRIMARY_READS_ALL_WRITERS_STOPPED",
     "scientific_runs": 0
   },
-  "current_protocol_status": "LATEST_EXECUTED_HISTORICAL; NO_NEW_SCIENTIFIC_FREEZE",
+  "current_protocol_status": "JOINT_NEWCONFIG_EXECUTED_ONCE_RUNNING_NO_RETRY",
   "coordination_registry": "coordination/research_hub_20261016/thread_registry.json",
   "current_scientific_ledger": {
     "real_invocations": 8,
@@ -755,8 +755,8 @@
     "predecessor_shared_writes": "STOPPED",
     "worker_roles_preserved": true
   },
-  "plan_version": "5.93",
-  "latest_decision": "D196",
+  "plan_version": "5.94",
+  "latest_decision": "D197",
   "query_sampling_v001": {
     "config_sha256": "4ba3ed3265a68d712552d1b531e5e303edd7c4561b33dda8668bc05645fa6263",
     "result_manifest": "manifests/query_sampling_development_20261017.json",
@@ -773,13 +773,26 @@
     "population_checks": 16,
     "optimizer_checks": 10,
     "unified_suite": true,
-    "actual_config_or_fit": false,
+    "actual_config_or_fit": true,
     "settled_namespace_tests": 77,
     "unittest_seconds": 69.272,
     "actual_config_sha256": "0d2a9dfdd62295b4722822038cba01e7012a4226d91dc5cd187ded4fffee3f04",
     "actual_released": true,
     "actual_invoked": true,
     "source_completion": "knowledge/research_hub_20261016/joint_source_completion_v001.json",
-    "actual_status": "RUNNING_ONCE"
+    "actual_status": "RUNNING_ONCE",
+    "active_scientific_invocation": 9,
+    "execution_binding": "manifests/query_joint_design_development_20261017_execution_v001.json",
+    "verifier_source_receipt": "knowledge/research_hub_20261016/joint_result_verifier_source_v001.json"
+  },
+  "hub_continuation_v003": {
+    "event": "HUB_V003_20261017_OBSERVED_AUTOMATIC_COMPACTION",
+    "predecessor_thread": "01a1464b-be4d-7c22-9887-e7928c04f1bf",
+    "receipt": "manifests/continuation_20261017_hub_v003.json",
+    "status": "TRANSFERRED_PREDECESSOR_FROZEN",
+    "numeric_job_preserved": true,
+    "ready_child_thread": "01a146b5-10ea-79d2-9910-eb87c35f02d4",
+    "registered_utc": "2026-10-16T21:56:27.433592+00:00",
+    "predecessor_shared_writes": "STOPPED"
   }
 }

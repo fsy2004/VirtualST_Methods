@@ -1,3 +1,81 @@
+# VirtualST CENTRAL HUB / D197 actual compaction HUB_V003
+
+Observed a NEW actual automatic root compaction during the running joint-design
+experiment. This is HUB_V003, distinct from completed HUB_V001/V002. Save/verify
+this handoff, create exactly ONE routine gpt-6.1-sol/ultra successor, register its
+ready identity, send ACK and stop predecessor canonical/index/Git writes.
+Ready successor 01a146b5-10ea-79d2-9910-eb87c35f02d4 is registered.
+Predecessor 01a1464b-be4d-7c22-9887-e7928c04f1bf has completed FINAL shared-file writes
+and now stops canonical/index/Git. Explicit app ACK follows this registration.
+Receipt manifests/continuation_20261017_hub_v003.json is the actual event/identity authority.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; no clone/worktree/project.
+
+## Live scientific job: preserve and follow; never invoke again
+
+NINTH real invocation, config 0d2a9dfdd62295b4722822038cba01e7012a4226d91dc5cd187ded4fffee3f04, is RUNNING_ONCE. PID23596,
+exec68301; snapshot elapsed 896.034s/RSS 677150720B at 2026-10-16T21:53:22.149166+00:00.
+Its numerical writer owns work/method_construction_20261016/query_joint_design_v001/actual_run01.
+Keep it alive during this administrative transfer. The exclusive lease and
+invocation marker are consumed. A successor may lack the old exec session handle;
+follow PID, logs, process.json and output artifacts, never launch a second call.
+Binding: manifests/query_joint_design_development_20261017_execution_v001.json.
+37 transitive execution source pins are frozen and were reverified at preparation.
+
+Three source moment fits converged: B1 21/C1 12/D1 25 projected-gradient steps,
+58 new PG steps; these are not AdamW or old mean Armijo/trainingFW. Six returned
+objects are observed in model metadata; direct fitting and final cost reconciliation
+remain pending. Last inspected plans/predictions empty; no held-source decode observed.
+Completed ledger BEFORE this active invocation is8 calls/40 objects,1540 AdamW+
+100 mean Armijo+16 trainingFW. Final new expected7 objects/11 components/3 solves
+only follow actual result, never this expectation. New designFW is deployment cost.
+
+## Immediate successor work
+
+1. Fully reread mandate/PLAN separately, principles/STATE/latestdecisions/liveGit.
+   Complete this same active method, preserving D186 continuous authority and
+   final user mainline choice. Follow the existing scientific process to terminal
+   status; use actual process.json/result or failure, no restart/refit/repin.
+2. Independent verifier source is COMPLETE_STOPPED (receipt accepted at transfer).
+   Its completed source was owned only by existing collaboration delegate
+   /root/joint_population_core in work/research_hub_20261016/verify_joint_actual_v001.py,
+   optional helper tests joint_result_verifier_v001/ and knowledge/research_hub_20261016/
+   joint_result_verifier_source_v001.json. Await its explicit STOPPED receipt before
+   taking those paths. It may finish while successor recovers; no competing writer.
+   It is forbidden to read active numeric outcomes or run an actual check itself.
+3. Root executes that checker ONLY AFTER terminal process exit_code0 plus complete
+   JOINT_ACTUAL_COMPLETE/scientific_evidence true and exact config SHA gates. It
+   independently reconstructs native six-gene T and q/p/a/old-controls and all8 risk
+   aggregations from raw data and saved predictions, adds zero fits/invocations.
+   On a process failure preserve incomplete evidence; do not bypass the gate.
+4. Apply the PREOUTCOME card: full_joint_molecular must lower source-equal MSE by
+   >=20percent versus EACH7 controls, and strictly lower EACH control in all4
+   sources. This is an operational development screen, not clinical/significance.
+   Preserve mixed/negative/unfinished results; no parameter/data/threshold rescue.
+   Continue substantial changed method mathematics->implementation->minimum real
+   discriminator under D186, not a generic audit or ordinary phase stop.
+5. Private sync code/config was already exact-verified at d8f2ee818a33121d0dd5e13a497a46f5c2f0397d,
+   tree1b3d0f37299aeaefd9f59ed4cc1feb6f56ed3b94; receipt private_sync_v008.json.
+   Only this administrative continuation and verifier receipt remain unsynced.
+   origin/main may be stale after failed fetch; GitHub API exact ref is authoritative.
+   Scoped private sync is authorized, no force or raw arrays/PDF/weights/cache.
+
+## Preserved roles and canonical evidence
+
+Method V00901a145ce-2c57-7ac0-8b9a-6069a1b17b67 STOPPED; literature V002
+01a14621-0df6-7891-be20-e0d12b38d5cd v005 frozen/standby. Existing sidebar section
+24e5a793-f3cd-4b58-813a-5197171c5776 (VirtualST 方法研究), previously28 members;
+list_projects confirms no saved local VirtualST project. Add successor to this
+same section, verify membership. Preserve both worker IDs; no replacement workers.
+Critical math and private-sync delegates are stopped. Source suite77 PASS69.272s
+scientific_evidence false is sufficient computational evidence for this frozen
+version; do not rerun old83/14 or the new77 without a new source issue.
+
+The detailed D196 construction, source receipts and adverse-result history below
+are retained as historical reference. Their pre-freeze/pre-launch phrases are
+superseded by this checkpoint and the current card/config/result.
+
+## Historical D196 handoff snapshot
+
 # VirtualST CENTRAL HUB / D196 frozen joint source and released NEW actual comparison
 
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Sole canonical/index/Git
@@ -245,3 +323,14 @@ Existingcustomsidebarsection24e5a793-f3cd-4b58-813a-5197171c5776 namedVirtualST 
 has28items (previousreadback). No savedlocalVirtualSTproject/create toolknown.
 OnlyactualobservedcompactiontriggersONEregisteredreplacement afterverifiedhandoff/
 ACK; preserveexistingroles, no competingwriters. Thisrecorditselfisnotanevent.
+
+## HUB_V003 actual ready identity / final predecessor registration
+
+Readychild 01a146b5-10ea-79d2-9910-eb87c35f02d4 (local), title VirtualST 项目中枢 V004：联合设计实测接续.
+Requestedgpt-6.1-sol/ultra; same existing section membership verified29items.
+Verifier STOP receipt knowledge/research_hub_20261016/joint_result_verifier_source_v001.json SHA3b7f0cbbc7f23b326780dd07364974180a70f65b795c91e17393e967a0257743.
+Atfinalregistration numericPIDsnapshot {"pid":23596,"alive":true,"elapsed_s":1081.262552022934,"rss_bytes":808939520,"observed_utc":"2026-10-16T21:56:27.433592+00:00","phase_artifacts":{"case_plans":8,"prediction_files":0,"preassay_barrier_saved":true,"direct_model_metadata_saved":true,"result_saved":false,"failure_saved":false}}.
+37executionpinsunchanged. Administrative canonical edits are unsynced, no code
+changes. Predecessor stops canonical/index/Git after this write, sends ACK to
+successor/existingworkers. The sole numerical subprocess remains separately
+owned and alive until its actual completion; this transfer never restarts it.

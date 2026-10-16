@@ -1,9 +1,11 @@
 # Current state
 
-2026-10-17 / PLAN5.93 / D196. ACTUAL_SAMPLING_INCOMPLETE_STAGE_CAP.
+2026-10-17 / PLAN5.94 / D197. JOINT_ACTUAL_RUNNING_ONCE; HUB_V003_READY_SUCCESSOR_REGISTERED.
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Sole canonical/index/Git
-hub01a1464b-be4d-7c22-9887-e7928c04f1bf has explicit predecessor ACK; oldhubSTOPPED.
-HUB_V002 event handled once; same methodV009/literatureV002 preserved. D186continuous
+hub01a146b5-10ea-79d2-9910-eb87c35f02d4 is registered ready successor; predecessor final writes complete.
+HUB_V002 event handled once; NEW observed actualcompaction HUB_V003 transfer
+prepared. Preserve PID23596/exec68301 numericalwriter and37frozen sourcefiles.
+Receipt manifests/continuation_20261017_hub_v003.json; same methodV009/literatureV002. D186continuous
 minimumvalidation/methodwork/resources authority persists; finalmainline userowned.
 
 NEW config4ba3ed3265a68d712552d1b531e5e303edd7c4561b33dda8668bc05645fa6263 invoked
@@ -41,9 +43,19 @@ primary/all4source screenvsALL7controls beforeoutcomes. ActualinvokedONCE(execse
 thenactualresult-basedconstructionunderD186; finalmainline userowned.
 LiteratureV002 v005 frozen/standby; no broadreading/sourceaudit queue.
 
-Private owned fsy2004/VirtualST_Methods verified exactcommit9438aa9034653de1d5be203167cb9e95776e7694,
-treef475ad9d1f5b0e8322290dfb0d99ce83d44a4adf viaGitDatabaseAPI forcefalse after
-2HTTPSuploadresets.133smalltextfiles2058511B; allobjects read immutablecommit,
-remoteAPI exactcommit/tree verified. Newjoint source/canonicalprogress localunsynced;
+Private owned fsy2004/VirtualST_Methods verified exactcommitd8f2ee818a33121d0dd5e13a497a46f5c2f0397d,
+tree1b3d0f37299aeaefd9f59ed4cc1feb6f56ed3b94 viaGitDatabaseAPI forcefalse after
+2HTTPSuploadresets; latest52smalltextfiles1105366B, receipt private_sync_v008.json; allobjects read immutablecommit,
+remoteAPI exactcommit/tree verified. Newjoint source/config canonicalprogress synced; administrativehandoff currentlyunsynced;
 allsourcewritersSTOPPED/sourcefrozen; onlycanonical/Git remainhub-owned. No rawwork/arrays/weights/PDF/cache/
 globalmemory/publicrelease/externalcontact/automation. Sidebar28customgroup unchanged.
+
+D197 checkpoint: source moment fits converged21/12/25PGsteps (58 newPG), direct
+and finalcosts pending;6objects observed in savedmodelmetadata. Noscientific
+MSE yet. Independentchecker source-only delegate awaits STOPPED receipt; root
+checks only after finalprocess exit0+completeactualresult/exactconfig gate.
+
+D197 HUB_V003 final registration: ready solehub 01a146b5-10ea-79d2-9910-eb87c35f02d4;
+predecessor 01a1464b-be4d-7c22-9887-e7928c04f1bf canonical/index/Git STOPPED.
+Existing workers preserved,29sidebaritems/membership verified. Verifier source
+STOP receipt accepted; existing numerical job preserved,37executionpins unchanged.

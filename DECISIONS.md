@@ -2262,3 +2262,22 @@ source-lawstage/3GiB/256MiB/1thread, nooldconfigextension orrescue. AllH/model/
 lawsseal beforehelddecodeonce, privatelyprepared immutablelaw,onlytypedS,
 casepredictionspersist beforefulltruthscore. Thisentry ispreinvocation; result
 andactualcostfollowonlyfromactualprocess. No finalmainlineselection.
+
+
+## D197 / 2026-10-17 / Actual root compaction HUB_V003 while numerical job remains active
+
+A NEW actual automatic compaction was observed, distinct from completed HUB_V002.
+Full mandate/currentPLAN separately reread, principles/STATE/latestdecisions/Git
+recovered. Save/verify HANDOFF before one gpt-6.1-sol/ultra successor, same sole
+repo/plan/workerroles/sidebar. Receipt manifests/continuation_20261017_hub_v003.json. Predecessor
+01a1464b-be4d-7c22-9887-e7928c04f1bf stops canonical/index/Git only afteractualready-ID
+registration/ACK. Preserve active numerical PID23596/exec68301/config0d2a9dfd;
+no termination/restart/refit/repin. All37executionpins reverified.9thinvocation
+running; beforeactiveledger8/40 unchangedpending finalcosts. MomentPG21/12/25
+converged; no held outcomes observed atcheckpoint. Independentchecker source-only
+delegate finishes/STOPreceipt; checker gate exit0+completeactualresult+exactSHA
+before actualnumericreads. Exactprivate sync d8f2ee8/tree1b3d0f3 verified viaAPI,
+no raw/cache/weights/PDF included. Scientificscreen/caps unchanged; afterterminal
+result continue substantive methodconstruction underD186, finalmainlineuserowned.
+
+D197 final identity: ready solehub 01a146b5-10ea-79d2-9910-eb87c35f02d4, predecessor 01a1464b-be4d-7c22-9887-e7928c04f1bf canonical/index/Git STOPPED; same roles/sidebar29 verified. Verifier explicitSTOP received, existingPID23596 preserved.

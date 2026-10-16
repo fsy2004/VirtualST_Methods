@@ -1,6 +1,6 @@
 # VirtualST operating rules
 
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a1464b-be4d-7c22-9887-e7928c04f1bf under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a146b5-10ea-79d2-9910-eb87c35f02d4 under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
 
 ## Recover the mainline
 
@@ -169,3 +169,16 @@ source-lawstage/3GiB/256MiB/1thread chosenBEFOREoutcome forchangedcomputation;
 old547/4ba outputs immutable/noretry. SourcePG anddeploymentFW separatefrom
 oldAdamW/meanArmijo/trainingFW. AllH/models/laws beforehelddecodeonce, onlyS,
 predictionpersist beforescore. Next actualinvocation/result, no moreauditgate.
+
+
+D197 CURRENT actual HUB_V003 compaction: follow manifests/continuation_20261017_hub_v003.json
+for solehub successor/ACK. Preserve running scientific PID23596/exec68301 and
+37frozen executionpins; follow terminalprocess/artifacts, never invokeagain.
+ExistingmethodV009/literatureV002 preserved; independentchecker source-only
+delegate awaits explicit STOP receipt. HANDOFF top is authoritative over dated
+prelaunch paragraphs. No outcome/cap/threshold change fromadministrative transfer.
+
+D197 HUB_V003 final registration: ready solehub 01a146b5-10ea-79d2-9910-eb87c35f02d4;
+predecessor 01a1464b-be4d-7c22-9887-e7928c04f1bf canonical/index/Git STOPPED.
+Existing workers preserved,29sidebaritems/membership verified. Verifier source
+STOP receipt accepted; existing numerical job preserved,37executionpins unchanged.

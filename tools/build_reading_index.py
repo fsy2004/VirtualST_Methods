@@ -74,7 +74,8 @@ def main():
     records = sorted(groups.values(), key=lambda row: row['id'])
     output = ROOT / 'knowledge/reading_index.jsonl'
     output.write_text(''.join(json.dumps(row, ensure_ascii=False, separators=(',', ':'))+'\n' for row in records), encoding='utf-8')
-    summary = {'schema': 'virtualst.reading_lookup.v1', 'date': '2026-10-14',
+    summary = {'schema': 'virtualst.reading_lookup.v1',
+        'date': json.loads((ROOT/'knowledge/project.json').read_text(encoding='utf-8-sig'))['date'],
         'source_files_with_title_rows': len(source_pins), 'title_observations': observations,
         'normalized_title_groups': len(records), 'malformed_rows': errors,
         'canonical_studies_rows': sum(1 for t in (ROOT/'literature/studies.jsonl').read_text(encoding='utf-8-sig').splitlines() if t.strip()),

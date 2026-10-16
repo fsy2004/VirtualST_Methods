@@ -1,7 +1,7 @@
 {
   "schema": "virtualst.project.v1",
   "id": "VirtualST",
-  "date": "2026-10-14",
+  "date": "2026-10-16",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
   "owner_thread": "01a12e8d-21af-7d61-982e-fdfa8f4e883a",
   "predecessor_status": "FROZEN_AFTER_ACTUAL_TRANSFER_COMPLETE_V006",
@@ -13,8 +13,8 @@
     "STATE.md",
     "DECISIONS.md"
   ],
-  "phase": "D169 complete full-image source-regret count spectral learner",
-  "protocol": "protocols/SOURCE_REGRET_OPERATOR_20261014.md",
+  "phase": "D170 complete molecular circuit and cross-source teaching construction",
+  "protocol": "protocols/PARADIGM_LEARNING_20261016.md",
   "canonical_indexes": {
     "materials": "knowledge/materials.jsonl",
     "directions": "knowledge/directions.jsonl",
@@ -88,7 +88,17 @@
     "full_image_operator_contract": "protocols/SOURCE_REGRET_OPERATOR_20261014.md",
     "full_image_operator_manifest": "manifests/source_regret_operator_20261014.json",
     "full_image_operator_theory": "knowledge/substantive_learning_algorithm_20261014.md",
-    "full_image_operator_vst": "knowledge/substantive_vst_model_20261014.md"
+    "full_image_operator_vst": "knowledge/substantive_vst_model_20261014.md",
+    "molecular_field": "src/virtualst/molecular_field.py",
+    "molecular_core": "src/virtualst/molecular_circuit.py",
+    "molecular_teaching_contract": "protocols/PARADIGM_LEARNING_20261016.md",
+    "molecular_teaching_manifest": "manifests/molecular_teaching_20261016.json",
+    "paradigm_design": "knowledge/paradigm_design_20261016.md",
+    "cross_field_foundations": "knowledge/foundational_paradigms_20261016.md",
+    "history_distillation": "knowledge/history_skill_distillation_20261016.md",
+    "current_skill_adaptation": "knowledge/skills_adaptation_20261016.json",
+    "model_policy": "knowledge/model_policy.json",
+    "fresh_chat_continuation": "docs/agents/continuation.md"
   },
   "historical_indexes": {
     "studies": "literature/studies.jsonl",
@@ -127,7 +137,11 @@
   "model": {
     "requested": "gpt-6.1-sol",
     "requested_effort": "ultra",
-    "runtime_identity": "UNATTESTED"
+    "runtime_identity": "UNATTESTED",
+    "critical_innovation_model": "gpt-6-astra",
+    "critical_innovation_effort": "ultra",
+    "policy": "knowledge/model_policy.json",
+    "automatic_fallback": false
   },
   "language": {
     "active": "English",
@@ -135,18 +149,19 @@
     "historical_policy": "preserve exact original non-English bytes and literal identities; consult English overlay"
   },
   "automation": "DELETED_DO_NOT_RECREATE",
-  "status": "FULL_IMAGE_COUNT_OPERATOR_CONSTRUCTION",
+  "status": "MOLECULAR_CIRCUIT_TEACHING_CONSTRUCTION",
   "current_recommendation": {
-    "status": "COMPLETE_FULL_IMAGE_COUNT_OPERATOR_CONSTRUCTED_UNMEASURED",
-    "path": "protocols/SOURCE_REGRET_OPERATOR_20261014.md",
+    "status": "COMPLETE_MOLECULAR_TEACHING_CANDIDATE_UNMEASURED",
+    "path": "protocols/PARADIGM_LEARNING_20261016.md",
     "primary_capability": "native-support captured-mean prediction accuracy",
     "algorithm_selected": false,
-    "numerical_release": "14NEWCONSTRUCTEDCHECKS;NO_NEW_REAL_FIT",
+    "numerical_release": "11NEWCONSTRUCTEDCHECKS;NO_NEW_REAL_FIT",
     "user_information_mainline_choice": "UNSELECTED",
-    "design_version": "0.8 standalone full-image native-count spectral operator",
+    "design_version": "0.9 conditional molecular tree and out-of-source complementary teaching",
     "innovation_criterion": "Substantially improving existing methods is innovation; new paradigm/model/theorem optional",
     "real_data_fit": false,
-    "real_data_fit_scope": "prior0.4fourfits+0.6threeresidualfits;no0.7/0.8realfit"
+    "real_data_fit_scope": "prior0.4fourfits+0.6threeresidualfits;no0.7/0.8/0.9realfit",
+    "user_capability_preference": "OPEN_BOTH_BY_POTENTIAL_AND_PUBLIC_FEASIBILITY"
   },
   "discovery_contract": {
     "historical_templates": "six original N3/M1/query-independent common-field templates stay closed provenance; do not reuse their scope as reset defaults",
@@ -179,7 +194,7 @@
   },
   "scientific_jobs_pending": 0,
   "agents_pending": 0,
-  "sync_record": "work/substantive_operator_20261014/private_sync.json",
+  "sync_record": "work/paradigm_learning_20261016/private_sync.json",
   "direction_selection_contract": {
     "user_instruction": "Chosen direction must solve an existing VirtualST problem such as cost, resolution or correctness.",
     "canonical_text": "knowledge/problem_led_targets.md",
@@ -562,12 +577,14 @@
     "presentation_deliverables_required": false,
     "new_skills_this_work": 33,
     "personal_entrypoints_validated": 78,
-    "system_memory_updated": false
+    "system_memory_updated": false,
+    "actual_compaction_fresh_chat_required": true,
+    "transfer_procedure": "docs/agents/continuation.md"
   },
-  "immediate_next": "Prepare/freeze one finite same-Phi/offset/radius mean-vs-entropic native-count comparison with unchanged historical nonlinear baseline; then smallest useful real discriminator.",
+  "immediate_next": "Construct/freeze one finite same-tree raw/teaching native-count comparison with strong image/mean controls, then smallest useful real discriminator.",
   "current_implementation": {
     "source": "src/virtualst",
-    "behavior_checks": 81,
+    "behavior_checks": 92,
     "real_arrays_decoded": {
       "per_invocation_cached_image_archives": 8,
       "per_invocation_requested_count_matrices": 8,
@@ -585,7 +602,7 @@
     "residual_state_real_fits": 1,
     "explicit_and_tangent_residual_controls_implemented": true,
     "complete_fields_before_truth": 20,
-    "behavior_checks_scope": "67historical checks at their pinned versions +14newoperator checks",
+    "behavior_checks_scope": "81historical atpinnedversions +11finalmolecularchecks, onepre-repairfailure retained",
     "unique_real_cases": 8,
     "score_residual_prior_implemented": true,
     "score_residual_prior_integrated": false,
@@ -593,6 +610,11 @@
     "full_image_count_operator_integrated": true,
     "full_image_count_operator_real_fits": 0,
     "new_operator_constructed_checks": 14,
-    "mean_entropic_same_map_controls": true
+    "mean_entropic_same_map_controls": true,
+    "molecular_field_integrated": true,
+    "molecular_teaching_real_fits": 0,
+    "new_molecular_constructed_checks": 11,
+    "same_capacity_raw_teaching_controls": true,
+    "molecular_final_check_seconds": 4.125731499999802
   }
 }

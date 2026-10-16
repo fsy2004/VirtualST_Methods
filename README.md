@@ -1,6 +1,6 @@
 # VirtualST Methods
 
-Active research: useful VirtualST improvements from public paired data and rented computation; improving existing methods is innovation. Two fixed adaptive comparisons found no unique useful implicit-solver increment. Latest primary: base0.737185/localFisherresidual0.734314/implicit0.734671, with both squared-error outcomes worse after correction. Current complete candidate learns a full-image native-count operator: adaptive supervised image/gene programs, exact count risk, source-regret aggregation and direct shared gene queries. See protocols/SOURCE_REGRET_OPERATOR_20261014.md and src/virtualst/count_operator.py. Its scientific gain remains unmeasured.
+Active research: useful VirtualST improvements from public paired data and rented computation; improving existing methods is innovation. Two fixed adaptive comparisons found no unique useful implicit-solver increment. Latest primary: base0.737185/localFisherresidual0.734314/implicit0.734671, with both squared-error outcomes worse after correction. Current candidate is molecular teaching for data-efficient VirtualST: an H-only conditional count tree plus source-cross-fitted, query-excluded molecular soft supervision. Complete source is src/virtualst/molecular_field.py; protocol PARADIGM_LEARNING_20261016.md. The full-image spectral learner remains a mean comparator. Scientific gain remains unmeasured.
 
 ## AI retrieval and continuation
 
@@ -17,4 +17,16 @@ After compaction read the entire USER_RESEARCH_PROMPT.md and current PLAN.md sep
 
 Prior source snapshots, adverse results, exact run endpoints and original code remain in place. Historical source/negative meaning is preserved; old runners, markers, gates and unused budgets are not the next default. Metadata QA does not establish scientific benefit. Routine inspected small-text sync to owned private fsy2004/VirtualST_Methods is authorized; raw data, paper payloads, weights and credentials stay outside Git.
 
-Current code: src/virtualst/count_operator.py owns the complete new fit/infer/query/save/load estimator; operator_features.py preserves all image dimensions with fixed nonlinear features; operator_solver.py owns exact risk/curvature/adaptive spectral fitting.14new constructed checks pass; no new real fit this slice. The old0.4/0.6runs and0.7isolated score prior remain intact. Next freeze one finite mean/entropic full-image comparison before numeric intake.
+Current code: src/virtualst/molecular_circuit.py owns exact hidden-tree count
+inference; molecular_field.py owns the complete image-conditioned learner,
+cross-source complementary teaching, H-only query and no-pickle persistence.
+11new constructed checks pass4.126s after a retained numerical regression/repair.
+The0.8spectral learner, old0.4/0.6runs and0.7isolated prior remain intact. Next freeze
+one finite same-tree raw/teaching comparison with strong image/mean controls.
+
+D170currentfrontier: molecular_circuit.py/molecular_field.py complete training/
+H-onlyinference/query/no-picklepersistence;11newconstructedchecks. Nextonefinite
+raw-vs-teaching native-count comparison. Modelrouting knowledge/model_policy.json;
+actualcompaction/newchat docs/agents/continuation.md. Originalfourmethod reading,
+clinical/mathtransfer and targetedhistory/skill updates are source-linked in
+literature/paradigm_learning_20261016. No newrealfit/dataweights/server thisslice.

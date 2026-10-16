@@ -1,17 +1,17 @@
 {
   "schema": "virtualst.reading_lookup.v1",
-  "date": "2026-10-14",
-  "source_files_with_title_rows": 64,
-  "title_observations": 1743,
-  "normalized_title_groups": 742,
+  "date": "2026-10-16",
+  "source_files_with_title_rows": 67,
+  "title_observations": 1756,
+  "normalized_title_groups": 753,
   "malformed_rows": [],
   "canonical_studies_rows": 104,
   "master_2026_rows": 124,
   "policy": "Retrieval aid across VST, adjacent and theory sources. No automatic depth upgrade, full-read claim, complete coverage or independent-study count.",
   "index": {
     "path": "knowledge/reading_index.jsonl",
-    "bytes": 542646,
-    "sha256": "3a590be2b4e5cd62cba3ea8914e880ab07347e69c11dbbd2c2d8a3bcb763919d"
+    "bytes": 550769,
+    "sha256": "48e787a94005da9a4d7379d125a66021657445d18b49bda2e8cf97bb2464f9e7"
   },
   "source_pins": [
     {
@@ -247,6 +247,24 @@
       "bytes": 11279,
       "sha256": "7193597f46faae2c2bfdf42bec2024c1ef266daf9e78deae3f00b7beb7dbf6fb",
       "title_rows": 8
+    },
+    {
+      "path": "literature/paradigm_learning_20261016/astra_sources.jsonl",
+      "bytes": 10465,
+      "sha256": "b50a872eb06b9edffe27f70d0420788fd59ccd6b9ee8ed81302b132c3f970e8b",
+      "title_rows": 4
+    },
+    {
+      "path": "literature/paradigm_learning_20261016/clinical_math_sources.jsonl",
+      "bytes": 3514,
+      "sha256": "6e32c9992d7b780b459f7627fb5aa7d8c927b7438a2bbcc0a1561c35829c1290",
+      "title_rows": 4
+    },
+    {
+      "path": "literature/paradigm_learning_20261016/foundations_sources.jsonl",
+      "bytes": 25295,
+      "sha256": "53729db85a3c2091e4da88e3dd3e1536ba0d46d4e89af3c6ccb8c2f5d027a28a",
+      "title_rows": 5
     },
     {
       "path": "literature/paradigm_reset_20261012/cs_sources.jsonl",

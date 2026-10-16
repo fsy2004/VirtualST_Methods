@@ -1,121 +1,124 @@
 # VirtualST research plan
 
-Version5.67,2026-10-14 / D169. FULL_IMAGE_COUNT_OPERATOR_CONSTRUCTION.
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Full mandate
-USER_RESEARCH_PROMPT.md; principles protocols/RESEARCH_PRINCIPLES_20261014.md.
-Chinese conversation; English AI-retrieval records. Requestedgpt-6.1-sol/ultra/no
-fallback; runtime identity unattested.
+Version5.68,2026-10-16 / D170. MOLECULAR_CIRCUIT_TEACHING_CONSTRUCTION.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Mandate
+USER_RESEARCH_PROMPT.md; latest principles in protocols/RESEARCH_PRINCIPLES_20261014.md.
+Chinese conversation; English AI retrieval records. Explicit model routing:
+knowledge/model_policy.json (routine6.1-sol/ultra; key innovation6-astra/ultra only).
+Root runtime identity is not independently exposed; no substitution/fallback.
 
-## L0 — Useful improvement, substantial construction
+## L0 — Consequential method improvement
 
-Develop a useful VirtualST accuracy, supported resolution, total computation/
-cost, transfer or paired-data-efficiency improvement from public existing data
-and rented computation. No new wet-lab measurement. Making an existing method
-substantially better IS innovation; new paradigms/models/theorems are optional.
-Nature Methods remains an ambition. Prior art is foundation and comparison.
+Develop a useful VirtualST accuracy, paired-data-efficiency, supported resolution,
+transfer or total-cost improvement with public existing data and rented compute.
+No new wetlab. Making an existing route substantially better is innovation.
+Aim for the useful methodological capability exemplified by CellOracle/CSOmap/
+scTenifoldKnk/Geneformer, without claiming an equivalent scientific contribution
+before evidence. New formulations are welcome; familiar foundations remain useful.
 
-Latest user steering: concentrate primary reasoning/computation on substantial
-algorithm/model improvements; repeated small changes cannot meet the goal.
-Translate consequential deficiencies into changed mathematical objects and
-complete estimators. Implement the important construction before another broad
-validation. Ordinary reversible source work and inspected owned-private sync
-remain authorized. Final scientific mainline/material resources are user-held.
-No diagrams/PDF or new project-management machinery is required.
+Latest steering prioritizes substantial algorithms/models/paradigms, original
+cross-field reading and our own mathematical construction. Clinical needs define
+what output is useful. Complete the learning computation before broad validation.
+Files/skills/Git serve AI continuity; material questions belong in conversation.
+No diagrams/PDF presentation needed. Ordinary authorized work/private sync proceeds.
 
-## L1 — Workstreams
+## L1 — Persistent workstreams
 
-1. Primary effort: mathematical model and learning algorithm. Complete training,
-   deployment/query and fitted state, then the smallest useful real discriminator.
-   Preserve failures and change the learner when small corrections have weak gain.
-2. Version-aware VirtualST original Methods/code reading alongside construction;
-   reuse the existing registry and finish mechanisms that change the candidate or
-   strongest comparator. Coverage stays open; title groups are not method counts.
-3. Relevant primary AI/statistics/math transfer with assumptions, an actual task
-   modification and executable equations. Familiar convex/kernel/robust learning
-   can support useful innovation; no new-theorem prerequisite.
-4. Lightweight continuity: one PLAN/short STATE/tasks, exact decisions, original
-   evidence and generated retrieval indexes. Do not turn management into research.
+1. Primary: changed mathematical object, fitting and deployment algorithm. Turn
+   source reading or a negative result into an explicit changed construction.
+   Complete a serious estimator, necessary checks and one useful discriminator.
+2. Read original VirtualST and cross-field Methods/code/math with version/actual
+   depth recorded. Reuse caches; lawful relevant paper downloads are authorized.
+   Raw papers/data/weights stay outside Git. No completeness claim from few reads.
+3. Distill recurring user corrections and measured lessons into existing rules/
+   skills. Keep one PLAN/STATE/tasks and original evidence, not competing reports.
+4. On each observed actual automatic compaction, save/verify the handoff and open
+   one authorized fresh continuation chat; explicit workflow in
+   docs/agents/continuation.md. No invented context percentage or background hook.
 
-## L2 — Current complete candidate
+## L2 — Current constructed candidate
 
-The0.4count operator was negative (primary0.840179 vs MLP0.737185;4.70xfit time).
-The0.6common-base correction comparison was mixed: base0.737185, explicit0.734449,
-localFisher0.734314, implicit0.734671; best primary relativegain0.390%, both squared-
-error summaries worse and E1worse in all heads. No unique useful implicit increment.
-Exact evidence/configs remain in manifests/count_development_20261014.json and
-residual_development_20261014.json. Do not retune/expand these closed comparisons.
+**Molecular teaching for data-efficient VirtualST:** an image-conditioned latent
+tree over native supports, exactly marginalized count emissions, and out-of-source
+complementary-gene training targets. Canonical contract:
+protocols/PARADIGM_LEARNING_20261016.md. Derivation:
+knowledge/paradigm_design_20261016.md. Complete code:
+src/virtualst/{molecular_circuit,molecular_field}.py.
 
-**Current candidate: full-image source-regret native-count spectral operator.**
-Canonical construction: protocols/SOURCE_REGRET_OPERATOR_20261014.md; complete
-API src/virtualst/count_operator.py. Standalone train-only source-balanced gene
-mean eta0 plus full-image Phi B. Phi preserves all standardized image coordinates
-through local/section/neighbor linear paths and fixed nonlinear Fourier features.
-It does not pass through the old8-state/RNA-SVD residual bottleneck.
+The H-only computational graph is a balanced binary tree from deterministic native
+graph BFS partitions, not physical cell segmentation. Shared neural gates consume
+full-image features pooled within parent/child regions and support fractions.
+State-dependent Poisson gene profiles couple genes and regions. Log-space tree
+messages give exact masked joint likelihood/prior/posterior; missing counts are
+marginalized, zeros retained. H-only predicted means sum prior state probabilities
+and count rates, without target RNA/root solving/sample averaging.
 
-Fit the exact observed native-count excess risk under ||B||_*<=R. Each source's
-Delta is relative to its own offset risk; use either equal-source mean or
-rho*log(mean exp(Delta/rho)), with optional declared coefficient ridge. Convexity
-holds for this fixed feature/offset coefficient problem. Entropic gradient weights
-emphasize relatively harmed fitting sources; exact curvature is native Fisher plus
-source-gradient covariance and ridge. This is not unseen-domain invariance.
+Teachers fit on other declared source groups with their own fitted scaler/offset.
+For fixed hash gene blocksQ, only complementary genesA enter the teacher posterior.
+Every target gene is excluded at all spots. Soft counts alpha*Y+(1-alpha)*E[Y_Q|H,Y_A]
+are typed separately from native integer observations. Correct-teacher tower/variance
+identities explain a possible gradient-noise reduction; teacher error remains biased.
+Unknown patient aliases remain unknown; source exclusion is not proved donor exclusion.
 
-Learn image/gene programs adaptively by exact-SVD rank-one Frank-Wolfe directions,
-actual-risk bracketed Newton line search and bounded approximate coefficient-
-Newton corrections with matrix-free Hessian products. Retain selected atoms and
-simplex weights without SVD truncation. No dense whole-coefficient Hessian, per-gene
-adjoint or deployment root. Exact oracle gap certifies finite fitting optimization,
-not accuracy/biology. Complete fit/infer/query/predict/no-pickle save/load exists.
+The final H-only student uses the same molecular-tree parameterization with soft
+mean score plus an explicit positive raw joint term. The same-capacity no-teaching
+control is implemented. alpha=1 reproduces its numerical parameters exactly in a
+constructed check. Composite-objective fitting does not inherit the pure mean-score
+population optimum under misspecification. Teachers/student have distinct fitting
+identities; final no-pickle deployment persistence stores student state/ancestry.
+No joint calibration, biological causal network or virtual knockout is claimed.
 
-New14constructed checks pass2.174s (6solver+4dictionary+4complete-estimator). They
-check analytic gradient/HVP versus independent autograd/dense references, masks/
-zeros/weights, true-risk decrease/feasibility, full-image graph context, queries and
-exact fitted roundtrip. Two integration failures (metadata tuple/list identity and
-test import path) were repaired/preserved. No real new operator fit or array intake
-this slice. Core source is new; old models/runner/source pins remain unchanged.
+11new constructed checks passed (5core/6completefield): independent hidden-state
+enumeration and analytic gradients, missing/zero/empty evidence, strict query
+exclusion, source ancestry, image-only ordered queries, alpha1control and exact
+no-pickle persistence. Initial5core/5fieldchecks passed separately. Static integration found a legal
+tiny-state underflow; an actual failing regression was preserved, then log-weight
+rate mixing repaired it. Final11combined checks pass4.1257315s. These are
+computational checks, not a scientific fit or measured accuracy/data-efficiency gain.
 
-Source-only0.7ALS remains an unintegrated local-quadratic reference, not the next
-default queue. Its original V_res/baseQ separation lesson remains valid. The new
-model has standalone eta0; a frozen nonlinear offset is a later extension, not
-silently inherited. Mass-shape count learning remains an independent alternative
-in knowledge/substantive_vst_model_20261014.md. Do not stack it into this candidate.
+Earlier0.8full-image source-regret spectral learner remains preserved and unfitted,
+with14prior checks, as a strong mean comparator.0.4negative and0.6mixed real outcomes
+are preserved: best0.6primarygain0.390%, secondaryerrorsworse/E1worse/allheads, no
+uniqueimplicitincrement. Do not resume smallheadtuning or enlarge their benchmark.
 
 ## L3 — Next concrete frontier
 
-- Prepare one finite prospective comparison using the same full Phi, offset,
-  radius and fitting opportunity for mean/entropic objectives, with the unchanged
-  historical nonlinear image baseline as an explicit comparator. Freeze roles,
-  panel, source identities, target, options/budget and complete prediction barrier
-  before numeric intake. This is the next source task; no real configuration/run
-  is claimed completed in D169. No parameter menu or0.6alpha/epoch rescue.
-- Use the small real discriminator to ask if full-image supervised operator
-  learning has a practically useful increment and whether source aggregation adds
-  anything. If not, change its responsible assumption/object instead of multiplying
-  evaluation. A later same-map full-rank count learner can test rank regularization
-  when relevant; broad validation follows a useful model.
-- Keep original Methods/theory learning targeted to the construction. New GenST,
-  HyperST and TransformerST selected body/code reads clarify learned-dictionary and
-  RNA-assisted task differences. Exact spectral/robust/curvature foundations and
-  read depth are in literature/substantive_model_20261014. No first-ever learner,
-  full-core reading or all-method completeness is claimed.
-- Current small-panel implementation forms P-by-G gradients and exact SVD; full-
-  transcriptome scaling needs block/matrix-free work with certified oracle error.
-  No measured compute advantage yet. Current local installed CPU suffices for the
-  next bounded cached-head discriminator; user starts a concretely needed server.
+- Freeze one finite native-target comparison of the complete circuit learner with
+  and without complementary teaching, the unchanged nonlinear image baseline and
+  the0.8mean learner as warranted by the central distinction. Match input/scaler
+  boundary/panel/source roles, reasonable capacity/opportunity and resources.
+  One prospective config/complete prediction barrier before numeric intake.
+- Assess raw native mean accuracy/paired-data efficiency first. Joint-law fit or
+  extra query capability alone does not meet that primary hypothesis. If a flat
+  conditional mixture/simple denoiser explains gains, retain the useful simpler
+  method and adjust attribution. Change a responsible assumption after weak gain.
+- New original reading covers CellOracle/CSOmap/scTenifoldKnk/Geneformer and their
+  implementation/version limitations, conditional circuits, Noise2Self and clinical
+  spatial programs. Sources/depth/download identity in
+  literature/paradigm_learning_20261016. Known-procedure naming is not novelty.
+  Remaining original-body/supplement/final-version gaps stay open.
+- Two existing personal skills adapted with backup and validation; no duplicate
+  skills/runtime/hooks installed. GitHub prompt transfer uses actual program
+  feedback to propose concrete algorithm changes. knowledge/history_skill_distillation_20261016.md links exact user-history corrections and source/license boundaries.
+- No new real arrays/scientific fits/server/install/dataweights this slice. Public
+  native inputs remain sufficient for this construction. User starts a concretely
+  needed server. Teachers add compute, so present goal is data efficiency/accuracy,
+  not an already established speed/physical-cost gain.
 
-Native assay/support/filtered catalogue/zeros/missing6joins and source/alias/crop/
-encoder/pretraining limits persist. Historical data remain adaptive development,
-not untouched confirmation. Cumulative scientific path is still2invocations/
-7learnedarmfits/560updates on the same8unique cases. No new real fit/measurement,
-server/install/large download/presentation/automation/global-memory/skill change.
-Historical195source/test raw hashes and adverse records remain intact.
+## Evidence and recovery
 
-## Recovery and completion
+Cumulative scientific path remains2realinvocations/7learnedarmfits/560updates on the
+same8adaptiveHER2STcases. Nativecatalogue/support/masks/zeros/sourcealias/encoder
+pretraining limits and195historicalsource/test bytes remain intact. No untouched
+confirmation, absolute-molecule or fine-resolution result follows from this work.
 
-After compaction/handoff read the full mandate and PLAN separately, then
-principles/STATE/latest decisions/liveGit and exact pending source. Recover the
-substantial-method priority, full-image/operator change and prior failures.
-Complete each concrete algorithm slice with necessary behavior evidence; update
-the sole plan and short status, then continue authorized next implementation.
-Final mainline/resource decisions belong in conversation. Routine small-text sync
-to owned privatefsy2004/VirtualST_Methods remains authorized; actual commit/tree
-come from live Git/API and work/substantive_operator_20261014/private_sync.json.
+After actual compaction recover the full mandate/PLAN, principles/STATE/latest
+decisions/liveGit and exact pending source, then perform the authorized verified
+new-chat transfer. Preserve substantial construction, model routing, failures and
+next concrete task. Routine small-text sync to owned privatefsy2004/VirtualST_Methods
+is authorized; actual commit/tree from Git/API/work/paradigm_learning_20261016/
+private_sync.json. Final scientific mainline remains open for conversation.
+
+Useroptionalreply2026-10-16: both capability routes remain open; select by method
+potential and public-data feasibility. Current construction has priority, not an
+irrevocable final scientific commitment.

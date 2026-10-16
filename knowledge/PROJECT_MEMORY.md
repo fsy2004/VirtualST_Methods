@@ -24,7 +24,7 @@ The104study registry and124row2026master overlap and include adjacent/theory rec
 
 ## Current method and learning pointers
 
-knowledge/tissue_state_model_20261014.md: concrete candidate improvement of gene-query/count decoding; same decoder intensities construct a count-moment tissue operator and Fisher-form preconditioner. Generic equilibrium/state/panel components remain useful existing foundations. Revision0.4has a preserved negative result;0.6has a small primary improvement with worse squared-errors and no unique implicit increment. CurrentSection4.4is the0.7source-only native-score residual component, still unintegrated/unfit. See manifests/residual_development_20261014.json. Preserve exact model revisions and independent base/residual decoders when recovering.
+Current method: protocols/PARADIGM_LEARNING_20261016.md and src/virtualst/molecular_field.py define the complete count-circuit/teaching candidate. knowledge/tissue_state_model_20261014.md preserves the route lineage and latest4.6pointer.0.4negative/0.6mixed outcomes,0.7isolated native-score prior and0.8unfitted spectral model keep their exact earlier meanings. Source/result pins in manifests/residual_development_20261014.json and molecular_teaching_20261016.json; preserve independent base/residual decoders when replaying old versions.
 
 literature/coverage_expansion_20261014/:8closestselectedMethods/code reads and constructive fixes, theory transfer and unresolved reading frontier. D157 response geometry/adaptive expression-risk fields remain alternatives in knowledge/method_first_math_20261012.md. Prior negative/source meanings are indexed through knowledge/project.json.
 
@@ -36,7 +36,7 @@ Stable implementation lessons from D164: baseline centering deliberately changes
 
 Stable lesson from D166: a solved count operator may behave almost like its compact direct forcing while costing more. Preserve the real0.4negative, then modify the parameterization rather than enlarging validation. A zero-map anchored residual preserves a supplied nonlinear base and initial base gradient; spatial terms must act on the residual and both baseline/current exponential paths must differentiate. This is a representability/initialization identity, not held-out no-harm. Frozen old source and adaptive provenance stay explicit. Exact methods/result/diagnosis live in their linked sources, not this memory.
 
-Stable D168lesson: common-base0.6residual corrections yield only0.390%bestprimarygain with bothsquared-error meansworse; implicithasno uniqueincrement/costadvantage. Preserve mixedresults and changelearnedcoordinates instead ofexpandingtheirbenchmark. Native-score/curvature lowrankfitting is currentconstruction, notmeasuredgain. NewV_res must stayindependent of originalQ_base; replacing the shared descriptors changeseta0. Localquadratic ALSdescent only certifies itsownobjective. Exactsource/results in manifests/residual_development_20261014.json.
+Stable D168lesson: common-base0.6residual corrections yield only0.390%bestprimarygain with bothsquared-error meansworse; implicithasno uniqueincrement/costadvantage. Preserve mixedresults and changelearnedcoordinates instead ofexpandingtheirbenchmark. Native-score/curvature lowrankfitting was theD168construction, notmeasuredgain. NewV_res must stayindependent of originalQ_base; replacing the shared descriptors changeseta0. Localquadratic ALSdescent only certifies itsownobjective. Exactsource/results in manifests/residual_development_20261014.json.
 
 
 D169 supersedes the0.7integration queue: repeated small corrections were inadequate
@@ -51,3 +51,22 @@ do not inherit its nextqueue. Current nexttask is onefinite shared-map mean/entr
 realdevelopment configuration, then a small useful discriminator. Preserve all prior
 negative/adaptive evidence. Wholeencoder information cannot be recreated by a richer
 head; fulltranscriptome scaling remains unmeasured.
+
+
+D170currentmodelrouting: routine/mainline/delegatedreadingimplementation6.1-sol/ultra;
+keyinnovation/newdirection only6-astra/ultra; no fallback. Rootruntimeunattested.
+Direct user requires one verifiedfreshchat after each observed actualcompaction,
+with sameproject/plan and writingowner transfer; see docs/agents/continuation.md.
+Targetedhistorydistillation captures recurringfailure→changedbehavior; exactsource
+turns/skilllicenses in knowledge/history_skill_distillation_20261016.md.
+
+Currentconstruction supersedes0.8run-firstqueue: conditionalnativecount hidden
+tree and cross-source complementarygeneteaching, with H-only deployment. Joint
+trainingmessages share molecular evidence; target-excludedout-of-source conditional
+means form fractionalsofttargets separate fromnativecounts. Idealprojection
+identities do not guarantee fittedteacher gain; source-held-out is not proof of
+unknownpatient independence. Composite studentmean+rawjoint objective is explicit.
+11tinychecks pass, no realgainyet.0.8complete/unfit remainsmeancomparison; keepall
+0.4negative/0.6mixed and rawhistory. Graphregions arecomputational, no finertruth/
+causalnetwork. ProtocolPARADIGM_LEARNING_20261016.md is current. Clinical/mathAI
+reading must change learning computation. Existingknownmethods remain eligible.

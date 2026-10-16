@@ -13,4 +13,17 @@ Use when exploring or revising a VirtualST method. User criterion: substantially
 
 ## Resume prompt
 
-Continue the same VirtualST improvement goal. Read the current principles, PLAN/STATE and exact pending method/source. Keep gpt-6.1-sol/ultra as requested. Preserve the user's correction that improving known methods is innovation. Advance the mathematical/algorithmic construction and the current implementation frontier; read missing sources that can improve it. Keep records concise for AI retrieval. Ask material decisions in conversation; complete ordinary authorized work directly.
+Continue the same VirtualST improvement goal. Read the current principles, PLAN/STATE and exact pending method/source. Follow knowledge/model_policy.json: routine gpt-6.1-sol/ultra; key innovation/new-direction gpt-6-astra/ultra only. Preserve the user's correction that improving known methods is innovation. Advance the mathematical/algorithmic construction and the current implementation frontier; read missing sources that can improve it. Keep records concise for AI retrieval. Ask material decisions in conversation; complete ordinary authorized work directly.
+
+
+## Learn from implementation and transfer mechanisms
+
+Summarize each actual candidate/computation/result before inferring a common
+limitation. Map an original math/AI/clinical source's object and assumptions into
+our target; derive the changed objective, fitting algorithm, deployment/query and
+persisted state. Finish a viable construction before critique. Then convert each
+material criticism to a repair, a matched comparison or an explicit direction
+change. The next code slice should change that mechanism, not repeat tuning.
+Use knowledge/history_skill_distillation_20261016.md for exact recurring user
+corrections/source prompts. Current example is molecular teaching; prior facts
+remain distinct from proposed effects. No fixed idea count/voting/review loop.

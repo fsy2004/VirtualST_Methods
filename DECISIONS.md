@@ -1375,3 +1375,51 @@ comparison before realintake; no larger0.6benchmark/alpha/epochrescue. PLAN5.67/
 tasks/canonicalmemory reflect this changed frontier. No server/install/downloadedpaper
 payload/newmeasurement/globalmemory/skill/presentation/automation/publicchanges.
 Inspected ownedprivate sync staysauthorized; actual commit/tree in liveGit/API/newreceipt.
+
+
+## D170 / 2026-10-16 / Construct molecular teaching and record user model/continuation rules
+
+User continues substantialmethoddevelopment and asks originalcross-field/clinical/
+mathAIreading, ownideas and CellOracle/CSOmap/scTenifoldKnk/Geneformer-level useful
+capabilities. New explicit model whitelist: routine6.1-sol/ultra; key innovation
+6-astra/ultra only, no substitutions. Dispatched1critical6-astra and2routine6.1-sol
+tasks with explicitultra. Rootruntimeattestation unavailable. Every observed actual
+compaction nowrequires verifiedhandoff then one freshcontinuationchat; workflow
+recorded, no unobservedtrigger/newchatclaim. Targetedownchat latest10turns distilled
+to behavior rules, no broadprivatehistorystore scan. Modelpolicy/AGENTS/principles/
+PLAN/STATE/skills adapt under direct authorization; main goal/publicdata retained.
+
+Independentnewobjectcomparison selected forconstruction a conditional count hidden
+tree plus source-crossfit complementarygeneteaching.0.8spectral learner remains
+unfit/comparator; priorgammaCox/implicitstate/massshapealreadycovered and notrenamed
+as new. Exactlogspace tree likelihood/prior/posterior/edge messages and conditional
+means; H-only graphregions/sharedneuralgates/native count profiles. Teacherfit excludes
+targetsource, evidence excludes allquerygenes at everyspot, blendsofttargets typed
+separately. Final H-onlystudent uses mean score+explicitrawjoint term, with same-
+parameter no-teaching control and separatefittingidentities/persistence. Tower/
+variance identity is idealcorrectteacher only, not learnedteacher or composite-
+objective guarantee. Sourcegroups do not establish unknown donorindependence.
+
+10newconstructedchecks passed:5core0.501s/5completefield3.919s,separateinvocations;
+independentenumeration/gradients, masks/zeros/empty evidence, stricttargetexclusion,
+sourceancestry, alpha1exactrawcontrol, sharedH-onlyqueries/no-pickleroundtrip. No new
+realnumericdata/scientificfits/benchmark. Originalfourmethod reading records paper-
+code differences/versioncorrections and sourceactualdepth; sources/deepdesign in
+literature/paradigm_learning_20261016. Lawful papers retainedignored withhash/size;
+one CRC PDF response is3038BHTML, notsuccessfulpaper. No completeness/priorityclaim.
+
+Adapted scientific-brainstorming/context-compression with reversiblebackup and
+officialformatchecks, fixed their Originalblob provenancefield. Both upstreamheads
+stillmatched; no duplicateskills/runtime/hooks installed. ShinkaEvolve feedback
+prompt mechanism independentlyadapted; custom AI-Scientist license notMIT/copy.
+No causalvirtualKO/clinicalefficacy/resolutiongain asserted. All195historicalsources,
+0.4negative/0.6mixed/raw/version records retained. Cumulative realpath still2runs/
+7armfits/560updates/same8adaptivecases. Next finiteprospective same-tree raw/teaching
+native-count discriminator, no oldhead alpha/epochrescue. Ownedprivate smalltextsync
+authorized; actualcommit/tree fromliveGit/API/work/paradigm_learning_20261016receipt.
+
+D170integration addendum: useroptionalreply leaves both capabilities open, to be
+chosen by methodpotential/publicdatafeasibility. Initial10checks were followed by
+a confirmedtiny-prior underflow regression; its failing output is retained. Root
+now preserves logprior/logposterior weights through rate mixing. Final11combined
+checks pass4.1257315s. No realdata/fit was added; oldestsource/test bytes unchanged.

@@ -22,3 +22,23 @@ Construct complete training/deployment mathematical mechanisms, retain useful kn
 foundations, and use only necessary small checks before the next real discriminator.
 Current complete candidate is the full-image count spectral/source-regret operator;
 this supersedes the old0.7integration order without selecting a final mainline.
+
+
+D170 /2026-10-16 supersedes the older single-model clause: routine/mainline and
+ordinary delegated work use gpt-6.1-sol/ultra. Only key innovation/new-direction
+reasoning may use gpt-6-astra/ultra. No other model or automatic fallback. Exact
+routing/dispatch source is knowledge/model_policy.json; root runtime is unattested.
+
+Direct user now requires a verified fresh continuation after every observed actual
+automatic compaction, preserving the same repository, plan and writer ownership.
+Use docs/agents/continuation.md; runtime percentages/forced compaction are not
+exposed. Relevant lawful paper downloads and targeted past-conversation distillation
+into AGENTS/skills are authorized. Update the active plan with changed constructions.
+Clinical/mathematical/AI learning must produce explicit algorithm changes; aim at
+meaningful capabilities like the cited methods, with substantial known-route
+improvement also eligible. Less defensive reasoning means complete construction
+before critique, followed by repairs and useful comparisons, while preserving facts.
+
+D170userclarification: both accuracy/dataefficiency and cross-scale/programstructure
+capabilities remain open. Choose by methodpotential and lawfulpublicdatafeasibility;
+currentconstruction is an executable candidate, not a lockedfinalmainline.

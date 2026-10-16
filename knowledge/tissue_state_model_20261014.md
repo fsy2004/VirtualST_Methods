@@ -272,3 +272,13 @@ This complete fit/infer/query/save/load candidate is not merely a0.7initializer;
 the earlier component/derivations stay valid as references.14newconstructedchecks
 pass, no realfit/scientificgain established. Mean-risk same-map control is implemented.
 Mass-shape remains separate, not stacked. Finalmainline remains user-reserved.
+
+
+## 4.6 D170: molecular teaching is the current complete construction
+
+The nextobject is a conditionalnativecount hidden tree with exact molecular
+messages and source-cross-fitted complementarygene soft supervision. Source:
+src/virtualst/molecular_{circuit,field}.py; contractPARADIGM_LEARNING_20261016.md.
+This changes both learnedobject and learningtargets; ordinary H-only predictions
+use priormarginals, never targetRNAposterior.11tinychecks, no realgainyet.0.8
+spectrallearner remainsa meancomparison andall earlierfailure/sourceversions kept.

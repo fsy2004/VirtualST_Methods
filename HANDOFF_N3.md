@@ -1,22 +1,25 @@
 # Active continuation
 
-Use sole C:/Users/fsy/Desktop/VirtualST_Methods, owner01a12e8d-21af-7d61-982e-fdfa8f4e883a.
-Full mandate/PLAN5.67/principles/STATE/D169/liveGit recover the current work.
-User prioritizes substantial algorithm/model development; improvement of known
-methods is innovation. No new wetlab; requestedgpt-6.1-sol/ultra/no fallback.
+Sole C:/Users/fsy/Desktop/VirtualST_Methods; owner01a12e8d-21af-7d61-982e-fdfa8f4e883a.
+Read full mandate/PLAN5.68/principles/STATE/D170/liveGit before continuing.
+Usermodel whitelist knowledge/model_policy.json: routine6.1-sol/ultra; keyinnovation
+6-astra/ultra only. After an observed actualcompaction follow verifiednewchat
+transfer in docs/agents/continuation.md; do notcreate duplicates fromthishandoff.
 
-Complete new estimator: count_operator.py + operator_features.py/operator_solver.py,
-canonical protocols/SOURCE_REGRET_OPERATOR_20261014.md. AllHlocal/section/neighbor
-linear paths+fixedRFF, independenttrainingmeanoffset, exactnativecountnuclear-ball
-learning, adaptiveSVDgene/imageprograms, mean/entropic sourceexcessrisk, Fisher+
-sourcecovariance, true-risk line/correction, sharedqueries/no-pickle persistence.
-14new tinychecks pass2.174s; failure/repair logs preserved. No realfit/newarrays.
+Complete newsource: molecular_circuit.py exacttreecountmessages;
+molecular_field.py fullH-onlygraphregionparameterizer, source-held-outteachers,
+complementarygenesoftcounts, H-onlystudentjoint+mean objective, queries/persistence.
+11newconstructedchecks pass(5core0.501s/5wholefield3.919s); no realnewfit/arrays.
+Teachererrorbias/rawanchor and unknownpatientaliases remainexplicit. Studentjoint
+objective has no pure-mean consistency/calibrationpromise.0.8spectrallearner kept.
 
-Next implement/freeze one finite prospective samePhi/offset/radius/budget comparison
-for mean/entropic and the unchanged historical nonlinearbase. Preserve native
-assay/support/panel/source limits and fields-before-truth. Do not restart old0.7ALS
-integration or retune0.6. Exact prior0.4negative/0.6mixed evidence remains in manifests.
-Real cumulative2invocations/7fits/560updates/same8cases, unchanged.195historicalsources
-preserved. Finalmainline/resourcesuserreserved; owned-private smalltextsyncauthorized.
-Current nativecommit/tree/result from liveGit/API/work/substantive_operator_20261014/
-private_sync.json. No server/install/payload/globalmemory/skill/automation changes.
+Nextfreeze onefinite same-tree raw/teaching nativecountrealdiscriminator plusstrong
+image/meancontrols, panel/roles/resource/fieldbarrier before numericintake. Continue
+sourcelearning onlywhere itchangesconstruction. Originalfourmethodandmath/clinical/
+prompt readings in literature/paradigm_learning_20261016; sourcepayloadsignored.
+Twoexistingpersonal skills adapted/backedup/formatchecked, noneinstalled. Root
+globalpreferenceupdate onlythroughauthorizedsmallad-hocnote. No server/dataweights/
+automation/publicaction. Allhistorical195sourcebytes/adverserecords preserved.
+Realcumulative2invocations/7fits/560updates/same8adaptivecases. Exactnativecommit/tree
+from Git/API/work/paradigm_learning_20261016/private_sync.json. Nootherwriterpending
+at completedhandoff; if pending work remains, STATE/liveGit takepriority.

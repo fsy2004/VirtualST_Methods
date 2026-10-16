@@ -20,3 +20,11 @@ Implemented files are src/virtualst/{cohort,data,observation,model,solver,develo
 Selective reuse: feature_io bounded byte/header checks; method_contract source/input/fit ancestry; r0_readout patient weights and fit-only scaling; pure state round-trip patterns. Extract behavior without importing old marker/normalization/arm menus. Preserve frozen source, negative results, raw inputs, lawful model/feature caches and original source records.
 
 Local task graph: docs/tasks/T0-method-contract.md through T5-discriminator.md. PLAN.md is the sole active stage plan. Rationale: docs/adr/0001-native-state-estimator.md.
+
+
+D170complete alternative: molecular_circuit.py owns pure differentiable count-tree
+messages; molecular_field.py owns image-only graphregionparameterization, rawjoint
+fitting, source cross-fit/complementarygene target generation, studentmean+joint
+learning and H-only queries/no-picklepersistence. SoftCountTargets is distinct
+from native integer CountObservation. Shared FeatureScaler/FullImageDictionary
+reuse their train-only contracts. The0.8spectral estimator remains a comparator.

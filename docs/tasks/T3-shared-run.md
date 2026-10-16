@@ -1,14 +1,13 @@
 # T3-shared-run
 
-Status: Ready for new full-image count operator finite-run implementation/config
+Status: Ready to construct/freeze molecular teaching finite discriminator
 Category: method
-Blocked by: None for prospective runner/config work; numeric intake requires freeze
-Output: onefresh finite development config/runner, then smallest informative result
-Done when: same-map mean/entropic/unchanged baseline compared with complete history
+Blocked by: None for runner/config; numeric intake requires prospective freeze
+Output: onefixed nativecount comparison and source-level outcome/cost record
+Done when: actual useful raw-count accuracy/dataefficiency distinction is measured
 
-Reuse safe cohort/observation/prediction barriers, not old frozenarm/source menus.
-Freeze assay/support/roles/panel/source ancestry/dictionary/radius/options/budget
-and one finite learning opportunity before numeric intake. SamePhi/offset/radius
-mean/entropic isolates source aggregation; unchanged historical nonlinearbase is
-an explicit useful comparator. LocalcachedCPU suffices prospectively. Do not rerun
-oldconfigs on changedsource or overwriteoutputs; no grid/alpha/epoch rescue.
+Same-tree/sameparameter raw vs complementaryteaching keeps jointweight/features/
+trainingopportunity controlled. Strong nonlinearimage/0.8mean comparators retained
+as relevant. Freeze target/panel/source roles/options/completefieldbarrier/budget
+before intake. No old0.6alpha/epochrescue, broadbenchmark, changedendpoint or source
+independence claim. Teacherfolds incur real compute; futurecostmustcount them.

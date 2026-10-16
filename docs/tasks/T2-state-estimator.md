@@ -1,12 +1,11 @@
 # T2-state-estimator
 
-Status: D169complete full-image source-regret count operator;14newchecks pass
+Status: D170complete molecular circuit and complementary teaching source
 Category: method
-Blocked by: None for next finite development-run integration
-Output: src/virtualst/{count_operator,operator_features,operator_solver}.py
-Done when: complete fit/infer/query/persistence and mathematical/behavior checks
+Blocked by: None for new finite run/config integration
+Output: src/virtualst/{molecular_circuit,molecular_field}.py
+Done when: exact numerical core and full fit/H-only query/persistence contracts exist
 
-Completed. Allimage dimensions+nonlinear fixedmap, nativecountnuclear-ball spectral
-learning, source-regret mean/entropic switch and complete deployment. Scientific
-usefulness unmeasured. Old0.4negative/0.6mixed and0.7isolatedALS preserved. Next T3
-freezes onefinite real comparison; no broad validation or small oldheadretuning.
+11finalconstructed checks pass4.1257315s after one numerical repair. No realfit/gain.0.8spectral
+learner retained, not erased. Necessary source/teachererror/unknownpatient/meanplus
+joint boundaries in protocols/PARADIGM_LEARNING_20261016.md. Next T3prospectiveconfig.

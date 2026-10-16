@@ -36,3 +36,16 @@ curvature reading changes the complete count learning algorithm, not a bibliogra
 only. Read exact version/depth/query audit in JSONL/note. No fullcore/completeness
 upgrade. Current construction contract is SOURCE_REGRET_OPERATOR_20261014, not the
 old0.7integration queue. Other unread mechanisms/finalversions remain open.
+
+
+## D170 cross-field paradigm learning
+
+Original CellOracle/CSOmap/scTenifoldKnk/Geneformer computational mechanisms and
+selected supplements/code/versioncorrections are recorded in
+literature/paradigm_learning_20261016/foundations_sources.jsonl. Conditional
+circuits/Noise2Self/hiddenMarkovtree sources support a new explicit teaching
+algorithm; source-depth/failedaccess retained. Clinical spatialstructure motivates
+queries; conditional-law improvement does not establish meanaccuracy. No all-
+method/fullcore automaticupgrade. Skill/prompt primarysources and targetedownchat
+distillation change actionable construction/continuation instructions. Current
+contract is PARADIGM_LEARNING_20261016;0.8remainsa directmeancomparison.

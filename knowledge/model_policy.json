@@ -1,0 +1,16 @@
+{
+  "schema": "virtualst.explicit_model_policy.v1",
+  "date": "2026-10-16",
+  "authority": "Direct user instruction in owner conversation on2026-10-16",
+  "routine": {"model": "gpt-6.1-sol", "reasoning_effort": "ultra"},
+  "critical_new_direction": {"model": "gpt-6-astra", "reasoning_effort": "ultra"},
+  "allowed_models": ["gpt-6.1-sol", "gpt-6-astra"],
+  "automatic_fallback_allowed": false,
+  "routing": "Use6-astra only for key innovation/new-direction reasoning; routine implementation, reading, coordination and continuation use6.1-sol. Preserve exact effortultra.",
+  "runtime_attestation": "Root runtime identity is not independently exposed. Tool dispatch records verify requested agent settings, not hidden runtime identity.",
+  "current_dispatch": [
+    {"task": "/root/paradigm_design_20261016", "model": "gpt-6-astra", "reasoning_effort": "ultra", "purpose": "critical new mathematical model/paradigm construction"},
+    {"task": "/root/foundational_methods_20261016", "model": "gpt-6.1-sol", "reasoning_effort": "ultra", "purpose": "original cross-field paper/code reading"},
+    {"task": "/root/history_skills_20261016", "model": "gpt-6.1-sol", "reasoning_effort": "ultra", "purpose": "history/skill distillation then exact circuit core implementation"}
+  ]
+}

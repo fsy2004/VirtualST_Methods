@@ -4,6 +4,7 @@ Exact normalized titles are grouped for lookup, not asserted to be independent
 studies. Original rows remain authoritative for versions, depth and claims.
 """
 from pathlib import Path
+import argparse
 import hashlib
 import json
 import re
@@ -21,8 +22,16 @@ def normalized(title):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--exclude-prefix', action='append', default=[],
+                        help='Repository-relative directory prefix for an active writer; repeatable.')
+    args = parser.parse_args()
+    excluded = tuple(value.replace('\\', '/').rstrip('/') + '/' for value in args.exclude_prefix)
+    if any(value.startswith('/') or '..' in value.split('/') or ':' in value or value == '/' for value in excluded):
+        parser.error('Exclusions must be repository-relative directory prefixes.')
     groups, source_pins, observations, errors = {}, [], 0, []
     inputs = list((ROOT / 'literature').rglob('*.jsonl')) + list((ROOT / 'literature/extractions').glob('*.json'))
+    inputs = [path for path in inputs if not path.relative_to(ROOT).as_posix().startswith(excluded)]
     for path in sorted(inputs):
         if path.is_symlink():
             continue
@@ -81,6 +90,7 @@ def main():
         'canonical_studies_rows': sum(1 for t in (ROOT/'literature/studies.jsonl').read_text(encoding='utf-8-sig').splitlines() if t.strip()),
         'master_2026_rows': sum(1 for t in (ROOT/'literature/refresh_20260929/master_2026_sources_v002.jsonl').read_text(encoding='utf-8-sig').splitlines() if t.strip()),
         'policy': 'Retrieval aid across VST, adjacent and theory sources. No automatic depth upgrade, full-read claim, complete coverage or independent-study count.',
+        'excluded_active_writer_prefixes': list(excluded),
         'index': {'path': output.relative_to(ROOT).as_posix(), 'bytes': output.stat().st_size, 'sha256': sha(output.read_bytes())},
         'source_pins': source_pins}
     (ROOT/'knowledge/reading_index_summary.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

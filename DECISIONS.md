@@ -1559,3 +1559,157 @@ benchmark. Continueconstructive total/sourcelearning orstrongerpublicdatacapabil
 math/code. Criticalagent ownsnewpost_allocationnote/sources only, earlierpinned
 notes/17sourceclosure immutable. Both capabilityroutes/openfinalmainline and
 existingresource/sync/model/continuousprogressauthorization remainunchanged.
+
+## D177 / 2026-10-16 / Follow minimum-first steering with a common-checkpoint discriminator
+
+Direct user replied to proposedlarge CRC acquisition: use the smallest test to
+find a clear increment first. No large-data approval; deferall21.9GB. Complete
+projective isolated/shared field:10groups4.680s plusaffectedroot-only3.606s;
+quadtreegeometry:4groups7.273s. Constructed behavior only, no scientificfit.
+
+Currenttask ONEcachedHER2ST discriminator: fineA1/B1/coarseC1/D1BFSdepth2 unions,
+HpreprocessingA-D only/offsetA-B only. Commonisolatedfine20, algebraicsharedembed,
+4freshAdamW20branches/wd0 =100newupdates/5objects; final40updateancestry.
+Ten COMPUTATIONALdepthbands, no8um/physicalresolution claim; band9untrainedbyA-B.
+Clearcandidate screen >=5%primarygain and>=3of4favorable sources againstboth
+fine-only andsharedcoarsecontrols. Reportalloutcomes/cost/labelbudgets.
+Staged andrunner source/checks inprogress; NEWfreeze before realintake. No new
+config/runyet. Protocol PROJECTIVE_DEVELOPMENT_20261016_v001.md; support
+knowledge/minimal_projective_test_20261016.md. Cumulative5runs23fits1440updates
++16FW/same8adaptivecases unchanged. No publicdata/installation/server action.
+
+HEAD da191aa74fdf99b59470392bced6c3055886691a exactlyprivatesynced; receipt
+work/allocation_development_20261016/private_sync.json. Newprojectivefiles dirty.
+OwnerV007 unchanged, no newcompactionevent. Mainline stillunselected.
+
+## D178 / 2026-10-16 / Freeze one minimum-first common-checkpoint projective run
+
+Directuser minimum-first correction isexecuted onexistingcacheddata, nottakenas
+large-downloadpermission. Allnewsourcewriters completed;20executionfiles pinned.
+Prototype10groups4.680s(+affectedroot-only3.606s), geometry4groups7.273s,
+staging4groups7.060s, runner3groups11.493s passed onconstructedinputs. No real
+arrays/fit beforethisfreeze; priorfields and sourcebytes remainintact.
+
+PROJECTIVE_DEVELOPMENT_20261016/config_v001 SHA
+dd68cfb55431bdc2ae8c1a28a0df3f526f7457e297f587fa0622802cf96961ef.
+ProtocolSHA7cb45533141d431c9be6a7d5ae2e8b2417a70e3c0d40c2ed137e85fe1df8852d.
+HdictionaryA-D, fineoffset/RNAA-B20commonupdates, exactsharedembedding,4fresh20
+branches withwd0=100newupdates/5fittingobjects. Same8adaptivecases/128genes;
+C-Ddepth2aggregateRNAonlycoarsebranches.10computationalBFSbands, no physical8um
+or finertruthclaim. Deepestband9notidentifiedbyfineA-B; unknownaliases retained.
+
+Fournewfinal40updateancestryarms plusunchanged all4-fine oldtreebest fields;
+20field/terminalfailure barrier beforeheldcounts. Allnewmeanreloadexact, shared
+initialfunctionsH-onlyagreement<=1e-12, isolatedfineconditionalsprotected. Fixed
+nativeprimary/2secondaries; clearresourcescreen>=5%gain versusfine-only AND
+sharedcoarse,>=3of4favorableagainstEACH. No population orclinicalthresholdclaim.
+300sperstagearm/1200stotal/3GiBRSS/512MiB/oneCPU; exclusiveoneinvocationrun01,
+no rank/epoch/seed/budgetrescue. Countcommonbaseonce; historicaloldtreecostseparate.
+Thisisprospectiveintent, notanoutcome. No server/install/newdata/weights involved.
+
+
+## D179 / 2026-10-16 / Reject coarse primary gain and construct compiled band training
+
+D178run01 COMPLETE20fieldsbeforetruth,nofailure/retry;20executedsourcepins
+match,exactreload/originaloldfields.100updates5objects,255.9459682s/768417792RSS.
+IC.651032vsIF.621609,worse4.733%ALL4;SC.652740. ICvsSCgain.262%2of4; preset
+5%/3of4screenfails. Keeplowersecondaryerrorswithoutcallingprimarysuccess.
+6runs28fits1540updates+16FW/same8adaptivecases. NoCRCdownload/epochrescue.
+
+DifferentIFleadretained:primary2.131%betterSFALL4,andallsourceMSE/graphbetter;
+sameinitialfunction,1187872vs1196512params, extraFit11.4957svs25.8528. Oldtree
+4.390%primarygainhas10xcapacitydifference; notunique/dataefficiencyconfirmation.
+Nextsmallcostalgorithm fromtheactualduplicatedfirstlayers: fixedFULLthinSVD
+learnedrowbasis fromcommonfine20, independentbandcoefficients, compiledHcache,
+unchangednative risk. Compareequallycachedfullweights,20newupdates each/40total,
+chargebasis/cache/compose/parentcost. No smallerartifact/inference/Adamtrajectory
+guarantee. Threeexplicitmodelsamepolicy delegates ownnewdisjointfiles, noexecuted
+dependencyedits. Newfreezeafterimplementation/checks; no broadbenchmark/resource.
+
+
+## D180 / 2026-10-16 / Learn contribution scale from primary methods papers
+
+Direct user: "A few percent is too little; inspect other methodological articles'
+increments and learn from them as templates." This supersedes the next compiled
+cost-test priority. Its complete source/checks are retained SOURCE_ONLY_UNFITTED;
+no protocol/config/freeze/new fit was created. No threshold or endpoint is changed
+retrospectively; old 5% pilot screen and all failures keep their original meaning.
+
+Selected primary readings quantify TRIPLEX PCC(M) .197->.314, .116->.206 and
+.281->.374 against each cohort's strongest printed baseline (33.10%-77.59% relative),
+including adverse MSE/cost and heterogeneous external results. HyperST's 2.43%-
+16.79% relative PCC@200 gains and GenST's three tiny wins/three losses prevent a
+universal high-percentage publication rule. Geneformer .75->.91 AUROC uses29.9M
+extra pretraining transcriptomes; iSTAR 1969->9min excludes inherited pretraining.
+CellOracle/scTenifoldKnk/Tangram/iSCALE exemplify a new biological operation, lower
+input requirement or changed coverage with their actual input/evidence boundaries.
+Exact source tables, read depth, arithmetic and access failures are in knowledge/
+method_increment_{virtualst,foundations,spatial_capabilities}_20261016.md and
+literature/method_increment_20261016/*_sources.jsonl. No whole-paper/systematic
+completeness or reproduction is claimed.
+
+Construction implication: change consequential information/capability, not repeat
+small adaptive count-head corrections. Critical independent reading of totalVI,
+DestVI, Morpho-FM and PERSIST develops one proposed image-conditional reference-
+query/paired-anchor object, with explicit observability, strongest equal-reference
+comparators and limits. Generic RNA-prior transfer and panel selection already
+exist. Reduced paired supervision/query expansion remain goals; no final mainline
+is selected and no new fit is authorized by the paper numbers themselves.
+
+Current scientific total remains6realinvocations/28objects/1540AdamWupdates+16FW,
+same8adaptivecases. CRC21.9GB remains unapproved/deferred, no data/weights/install/
+server/public/automation. Actual automatic compaction observed after this reading;
+V008 save/verify/one-child transfer follows docs/agents/continuation.md. V007 is a
+completed distinct historical transfer, never repeated.
+
+
+## D181 / 2026-10-16 / Dedicated research hub and constructive worker topology
+
+Direct user asks a new central hub to control this same VirtualST project,
+integrate the dedicated cross-domain literature chat with the method chat,
+receive original-paper/math/AI/clinical/ST transfers and continue substantive
+method innovation. Hub01a14558-b737-71b2-817b-5f56f800b8e6 verified registry
+READY_FOR_HUB_OWNERSHIP and actual V008 canonical/index/Git stop acknowledgement
+before writing. Launching01a144e4-c50e-7713-8be6-eea9fd8787db stopped shared writes.
+V008 remains method worker01a1454f-b5ba-70f3-9614-95c1c0d8e0bc, not another owner.
+Literature worker01a14558-0306-7e50-a99a-bfd752b831a3 owns its registered cross_domain
+trees. The hub alone owns existing canonical files/indexes/Git. Both actual
+internal dispatches were sent and acknowledged. Two V008 audits completed;
+query-math was still finishing at initial dispatch, so all-stop is not claimed.
+
+Full mandate and PLAN were read separately; current principles/rules/state/
+handoff/latest decisions/liveGit and proposed design/template sources were
+reconciled. One existing PLAN now integrates active roles and constructive work.
+DECISIONS historical bytes are preserved with a recoverable ignored-work copy.
+Canonical project pointers now link the active registry, not stale old hub owners.
+Future actual compaction preserves this topology and replaces only the affected
+role after actual stop/registration; reading this bootstrap is not a new event.
+
+Source correction: RedeHist official readout already multiplies image-derived
+abundance by a full reference with target expression zeroed; GeneQuery already
+reports training-unseen genes. Generic H-only/reference-covered offpanel output
+is prior art. Per-spot anchor curvature is not shared image-learner information;
+derive global Jacobian pullbacks and compare BAIT/direct design, PERSIST panels,
+RedeHist-style mixtures and same-reference imageMLP+NNLS. Keep image-adaptation/
+context and new cross-domain routes open. B beta(H) is an unselected seed;32-to128
+is a goal, not measured4x efficiency. Known routes remain eligible for useful
+substantial improvement. No first-ever claim or final mainline is selected.
+
+Literature must produce important clinical/research problem -> actual bottleneck
+-> applicable mathematics -> changed objective/algorithm -> useful capability
+-> smallest fair discriminator, with original-paper equation/table QA, versions,
+assumptions and extra-information/cost ledgers. Lawful relevant paper acquisition
+and complete extraction stay ignored work; Git receives metadata/original synthesis.
+Method worker receives disjoint NEW construction/protocol/code/test/work trees,
+may derive/implement/check mechanisms and draft a finite experiment; this transfer
+does not release a scientific fit. Ordinary authorized work continues; final
+scientific mainline and material resources remain for the user's concrete choice.
+
+Preserve6realcalls/28fits/1540AdamWupdates+16FW/same8adaptivecases and all negative/
+mixed outcomes. Compiled band remains source-only/no config/freeze/fit, old endpoints
+and thresholds unchanged, no independent confirmation/fine truth. CRC21.9GB remains
+unapproved; paper authorization is not data/weights/install/server permission.
+Internal dispatch/reporting among registered roles is authorized, external contact
+and background automation are not. Routine6.1-sol/ultra; critical original-math/
+new-direction6-astra/ultra only; no fallback/root runtime unattested. Scope/secrets/
+owned-private/live-tip review precedes meaningful small-text commit/private sync.

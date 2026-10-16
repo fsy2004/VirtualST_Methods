@@ -1,0 +1,196 @@
+{
+  "schema": "virtualst.projective_development_execution.v1",
+  "date": "2026-10-16",
+  "status": "COMPLETE",
+  "config": {
+    "path": "experiments/PROJECTIVE_DEVELOPMENT_20261016/config_v001.json",
+    "bytes": 13455,
+    "sha256": "dd68cfb55431bdc2ae8c1a28a0df3f526f7457e297f587fa0622802cf96961ef"
+  },
+  "result": {
+    "path": "work/projective_development_20261016/run01/result.json",
+    "bytes": 107786,
+    "sha256": "f67629755f5cb25bd95008540e356443feb9614b884c6a69f44d8d3e33dac957"
+  },
+  "summary": {
+    "path": "experiments/PROJECTIVE_DEVELOPMENT_20261016/summary_v001.json",
+    "bytes": 25249,
+    "sha256": "bfbb3dc11cdb51e94d8ee38290c526441b933cfe119f4dcef0dac190e8186eab"
+  },
+  "protocol": {
+    "path": "protocols/PROJECTIVE_DEVELOPMENT_20261016_v001.md",
+    "bytes": 6990,
+    "sha256": "7cb45533141d431c9be6a7d5ae2e8b2417a70e3c0d40c2ed137e85fe1df8852d"
+  },
+  "code_pins": [
+    {
+      "path": "src/virtualst/__init__.py",
+      "bytes": 83,
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/cohort.py",
+      "bytes": 15722,
+      "sha256": "2717871936f8a41c587f93a4844030b8bdf5815ab65b1b6158278a38827faa02"
+    },
+    {
+      "path": "src/virtualst/data.py",
+      "bytes": 8307,
+      "sha256": "fb95273be3feb02a1f6f150148cd3a22e760f182ad9ff64d7c6bb065ba55bc67"
+    },
+    {
+      "path": "src/virtualst/development.py",
+      "bytes": 19113,
+      "sha256": "9eac1f0ea13a9b867c1d1ee90b144b80b189e780319fe585a53f58a6d8934b43"
+    },
+    {
+      "path": "src/virtualst/model.py",
+      "bytes": 23486,
+      "sha256": "fec046c8ac952c9e241920e8fe0623b696269c8722369954beac4b78272edaba"
+    },
+    {
+      "path": "src/virtualst/solver.py",
+      "bytes": 16347,
+      "sha256": "9d1ec8f46a09e6fa5257d4460291998a2586ee76802ea08d5ac45ab19f98cf63"
+    },
+    {
+      "path": "src/virtualst/observation.py",
+      "bytes": 5882,
+      "sha256": "119dd3464a6cb2ed4e5bf780cfffe9946f2db0712515bf8cf0c627b0eca2d2e3"
+    },
+    {
+      "path": "src/virtualst/operator_features.py",
+      "bytes": 6183,
+      "sha256": "c8d20dec276d81493f04113cf911dc42f4e4b0140dbb18f838d5a1cb9f214666"
+    },
+    {
+      "path": "src/virtualst/operator_solver.py",
+      "bytes": 22673,
+      "sha256": "e9a43df6be594ee4e93b36565f44072b808d14703ef1b17194916ecf15708a85"
+    },
+    {
+      "path": "src/virtualst/count_operator.py",
+      "bytes": 17877,
+      "sha256": "075b5e13be1f0a53ebc73a878cab9b022e72f6748b87b65871faece2ce449389"
+    },
+    {
+      "path": "src/virtualst/molecular_circuit.py",
+      "bytes": 12366,
+      "sha256": "6b25f5909aa35edb6cd14da7a9dde61fe1e74f7aa5947be7377097df459d4a0e"
+    },
+    {
+      "path": "src/virtualst/molecular_field.py",
+      "bytes": 26079,
+      "sha256": "9794fc982abbcf7d84922b7b76e346cb43de8ddfaf18d7f2ac085e16cd503444"
+    },
+    {
+      "path": "src/virtualst/compiled_circuit.py",
+      "bytes": 12229,
+      "sha256": "447ab34a7ece706679735a0579aea6ce2585b9f0cc61cf388c8a2d7c14283680"
+    },
+    {
+      "path": "src/virtualst/feature_identity.py",
+      "bytes": 1955,
+      "sha256": "e2c8c047433de144d1ef1ce7f8edb3b540ca63c3f89a24b3dac4ec8d29544cc5"
+    },
+    {
+      "path": "src/virtualst/molecular_development.py",
+      "bytes": 30555,
+      "sha256": "743608bf6f35697ff0baa7dcd1831ba9055ddd164c57b83ffc612ee6a33c7a08"
+    },
+    {
+      "path": "src/virtualst/allocation_field.py",
+      "bytes": 24613,
+      "sha256": "27cf27bf4f56307f34474a887f31b00dc745cd97ceece0ef9e39317c920f92df"
+    },
+    {
+      "path": "src/virtualst/allocation_development.py",
+      "bytes": 24415,
+      "sha256": "3b63ef7f94352801d9f9be1fba30e5657a53670f605a66589d7b478932ce8e88"
+    },
+    {
+      "path": "src/virtualst/projective_field.py",
+      "bytes": 31852,
+      "sha256": "ef432445d016d93ca3d940c3997ac978a31ec1eba6d0e1f2aab27b843217d3ae"
+    },
+    {
+      "path": "src/virtualst/projective_staged.py",
+      "bytes": 19516,
+      "sha256": "8a0c50899849e50abdc456b479435b34af86068a28cf35a86ec74c45edc1f0ec"
+    },
+    {
+      "path": "src/virtualst/projective_development.py",
+      "bytes": 26082,
+      "sha256": "1a133c3f9d42701f6f141f5bf0828768d2a3dcb3a470e831fc52e1540f177e16"
+    }
+  ],
+  "test_pins": [
+    {
+      "path": "tests/test_virtualst_projective_field.py",
+      "bytes": 20272,
+      "sha256": "eecc2abe90c931beddeed089848f5b38dc4ee648d6223a93f470fdee9947b737"
+    },
+    {
+      "path": "tests/test_virtualst_projective_staged.py",
+      "bytes": 10068,
+      "sha256": "fb2192ae8ae2e166f159b17c10e10e25b97ce3fe284fa4daf1f84229b41da61b"
+    },
+    {
+      "path": "tests/test_virtualst_projective_development.py",
+      "bytes": 17799,
+      "sha256": "a93f4ab9e2d38ec61d499226fc7755218ab407c3ae456b005c6e7abdc04607b9"
+    },
+    {
+      "path": "tests/test_virtualst_projective_geometry.py",
+      "bytes": 9834,
+      "sha256": "774e66d8db4f1811e21ff91225423bb1c91ea0d1ffe7894ed778edff11ebc3fd"
+    },
+    {
+      "path": "tests/test_virtualst_compiled_circuit.py",
+      "bytes": 13030,
+      "sha256": "1d0681a7171a4ada0646f014a5ab5bfe6cf8500d675d3d04aa09916565f9556d"
+    },
+    {
+      "path": "tests/test_virtualst_feature_identity.py",
+      "bytes": 4358,
+      "sha256": "87a9dd6b90388a23787c56ca9d2016fbeae86d42d936cff8f60163d5b5ffe9c2"
+    }
+  ],
+  "constructed_checks": [
+    {
+      "path": "work/projective_development_20261016/constructed_projective_checks.txt",
+      "bytes": 4247,
+      "sha256": "27690e7520ed7f39093ac3068f66754a06790f205ef7729516e978eb2bfb0dc9"
+    },
+    {
+      "path": "work/projective_development_20261016/geometry_checks.txt",
+      "bytes": 1907,
+      "sha256": "079b64d86aa92f7a4de2e4c456c8495a79533335db0889f0e4e60957ebcf8548"
+    },
+    {
+      "path": "work/projective_development_20261016/staged_checks.txt",
+      "bytes": 3359,
+      "sha256": "4c77dd23379d8b466548ab7393c42c72da6e1ace77ab82dcab9f312eec5f2106"
+    },
+    {
+      "path": "work/projective_development_20261016/runner_checks_summary.json",
+      "bytes": 6728,
+      "sha256": "91e4224d7b165e2045d851f0c8727e4e71c3f3f62606decf68970a077dd6d008"
+    }
+  ],
+  "mathematics": {
+    "path": "knowledge/minimal_projective_test_20261016.md",
+    "bytes": 7503,
+    "sha256": "a90999fe629ad5e2d92ff45459b780602285c5d9961d9f8baa0f85222d9984d8"
+  },
+  "source_verification": "All20executedsourcepins matchafterrun.",
+  "barrier": "20fields beforeheldcounts; exact no-pickle means and original frozenfields.",
+  "launch": {
+    "path": "work/projective_development_20261016/launch_runtime.json",
+    "bytes": 545,
+    "sha256": "f849de8c2f6eb5a2362500810a8488e599b1207214fa0da539b263285af583be"
+  },
+  "large_data_authorized": false,
+  "new_large_payloads": 0,
+  "artifact_policy": "Fitted/native arrays remain ignored; small results only."
+}

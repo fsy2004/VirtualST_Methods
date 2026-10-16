@@ -1,6 +1,6 @@
 # VirtualST operating rules
 
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; owner01a144e4-c50e-7713-8be6-eea9fd8787db after actual transferV007. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a14558-b737-71b2-817b-5f56f800b8e6 under D181. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
 
 ## Recover the mainline
 
@@ -12,7 +12,7 @@ Read knowledge/PROJECT_MEMORY.md for durable lessons; knowledge/project.json for
 
 Substantially improving an existing method IS innovation. New paradigm/model/theorem is optional. Existing papers are starting points and strongest comparisons, not automatic vetoes. Current scientific question is a useful VirtualST accuracy/resolution/cost/transfer/data-efficiency improvement using public existing data and rented computation. No new wet-lab measurement is assumed.
 
-Method-first: derive a concrete corrective mechanism and algorithm, then implement the meaningful slice and smallest informative comparison within actual scope. Read original Methods/code and relevantAI/math theory where they change the construction. Use docs/agents/innovation.md for constructive prompting. Current frontier is the complete molecular count circuit and complementary teaching in protocols/PARADIGM_LEARNING_20261016.md and src/virtualst/molecular_field.py. Prioritize substantial learning/model changes. Preserve0.4negative/0.6mixed,0.7isolated ALS and0.8spectral comparator; first same-tree comparison is complete (D172); next freeze the implemented raw-count covariance learner with same-network native and marginal-diagonal controls. Prior N3/N1/A1–A3 and specific negatives retain their historical meanings; closed cards/gates/budgets do not resume by default.
+Method-first: derive a concrete corrective mechanism and algorithm, then implement the meaningful slice and smallest informative comparison within actual scope. Read original Methods/code and relevantAI/math theory where they change the construction. Use docs/agents/innovation.md for constructive prompting. Current frontier follows D181 and PLAN L3: learn from actual methodological increments and reconstruct a useful contribution before further fitting. Six adaptive runs and their negative/mixed outcomes remain frozen. Compiled-band model/runner are complete source-only work; latest user steering stops their pending freeze/run. Read knowledge/method_increment_*_20261016.md and source ledgers. Prior N3/N1/A1–A3 and specific negatives retain their historical meanings; closed cards/gates/budgets do not resume by default.
 
 Keep assay/support/output units, train-versus-deployment inputs, patient/source identity and fit-only learned preprocessing explicit. H&E-only inference does not silently receive target RNA or its derived quantities. Independent patients/source groups are outer inference units; cached outcomes remain adaptive. Distinguish source claims, symbolic deductions, computational behavior and actual scientific results. Preserve adverse results. Verify only the changed behavior/claim and necessary checks; avoid process replacing method work.
 
@@ -25,7 +25,24 @@ Before bulk rewrite/migration keep a recoverable copy. Preserve raw inputs, sour
 Before commit/sync inspect final diff, staged paths, branch, payload size and sensitive content; verify gh account, owned private fsy2004/VirtualST_Methods and actual remote tip/result. No force/unknown-branch overwrite/public release/contact without applicable authorization. Raw data, weights, restricted PDFs/fulltext, credentials and caches remain outside Git. Password/token/cookie values never enter output or project records. Deleted automation stays deleted.
 
 
-## Latest construction and continuation / D170
+## Current coordination / D181
+
+The hub alone edits canonical PLAN/STATE/HANDOFF/AGENTS/DECISIONS/project.json,
+common indexes and Git. Workers own only their registered disjoint paths.
+Read the active thread registry before dispatch, ownership changes or reporting
+writer completion; creation or partial completion is not a stopped-writer receipt.
+Internal dispatch/reporting among registered VirtualST roles is user-authorized.
+Carry literature into explicit task mathematics and implementable mechanisms;
+maintain actual-increment and extra-information comparisons in the existing plan.
+Final scientific mainline/material resources remain the user's decision.
+For future actual compaction preserve this hub/worker topology under the updated
+continuation procedure; reading an old transfer is not a new event.
+
+## Historical construction and continuation / D170-D180
+
+These dated summaries locate their original decisions. Current execution and
+ownership are governed by D181, PLAN L3, STATE and the active thread registry.
+
 
 Read source→changedobject→
 fitting/deployment computation; turn a material critique into a repair/comparison.
@@ -62,3 +79,22 @@ D176: allocationmean has mixed9.3725%averageprimarygain vsraw, only2of4sources;
 tree0.1642%betterflat, no substantivehierarchyincrement.90.3506%gainobservedmass.
 NoK/epoch/blendrescue/broaderadaptivebenchmark. Nextchangesresponsibletotal/source
 learning orusefulpublicdatacapability; exactnewconstruction statesinSTATE.
+
+D177directuser: minimumtestbeforelargedata. NoCRCdownloadapproval. Currentnew
+projectivefield/geometry complete; stagedcommon20+4fresh20/wd0cachednative
+comparison next,100updates/fineA-B/coarseC-D. Exactsource/check/freeze/run states
+inSTATE. No8umclaim; BFSunionsarecomputational. Noordinarysliceprojectstop.
+
+D179: cachedcoarseaddition failsprimaryALL4; no data/epoch/rankrescue. Standalone
+isolatedfineisexploratorycostlead, notcoarse-screenpass. Nextcompiledlearnedrowbasis
+versusequallycachedfull; no sourcefit/configuntilSTATEsaysactual. Countallprep/
+SVD/cache/optimizer/compose/parentcost; no unprovedartifact/inference/Adamclaim.
+
+
+D180 direct user: a few percent is too small for the intended contribution; learn
+from other methods papers' actual increments. Current priority is primary-source
+templates -> changed useful capability/object -> complete mathematics/algorithm.
+No compiled freeze/run or broad data acquisition. Compare absolute and relative
+effects with actual metrics, strongest baselines, information budgets and units.
+Generic reference transfer/panel selection are known foundations, not new claims.
+Actual compaction V008 now requires verified continuation; receipt controls owner.

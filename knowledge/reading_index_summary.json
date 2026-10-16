@@ -1,17 +1,20 @@
 {
   "schema": "virtualst.reading_lookup.v1",
   "date": "2026-10-16",
-  "source_files_with_title_rows": 71,
-  "title_observations": 1763,
-  "normalized_title_groups": 756,
+  "source_files_with_title_rows": 79,
+  "title_observations": 1784,
+  "normalized_title_groups": 762,
   "malformed_rows": [],
   "canonical_studies_rows": 104,
   "master_2026_rows": 124,
   "policy": "Retrieval aid across VST, adjacent and theory sources. No automatic depth upgrade, full-read claim, complete coverage or independent-study count.",
+  "excluded_active_writer_prefixes": [
+    "literature/cross_domain_20261016/"
+  ],
   "index": {
     "path": "knowledge/reading_index.jsonl",
-    "bytes": 553092,
-    "sha256": "75506979e26e09b5255b4ce8268894b794ba52c1bfc874f4bf9b179d848216f1"
+    "bytes": 560106,
+    "sha256": "190b9665d42f13be1dafa739f7bffa4dd3cc175ee6668f3d11287ce3ef31a9b0"
   },
   "source_pins": [
     {
@@ -249,6 +252,42 @@
       "title_rows": 8
     },
     {
+      "path": "literature/method_increment_20261016/design_sources.jsonl",
+      "bytes": 12444,
+      "sha256": "08dd33c3565de05fbf7144f2c7713a6c63b9a21ff059ae9b435dae3f2b57fcd7",
+      "title_rows": 3
+    },
+    {
+      "path": "literature/method_increment_20261016/image_information_sources.jsonl",
+      "bytes": 12576,
+      "sha256": "4c780346752d82cbb02289144e041b1479c1f66b64f741360b491971bcf9a318",
+      "title_rows": 3
+    },
+    {
+      "path": "literature/method_increment_20261016/offpanel_contract_sources.jsonl",
+      "bytes": 12019,
+      "sha256": "3bb0b98cd25899d403dade17ab40169adea67dae6ba85a57af29527967b75961",
+      "title_rows": 2
+    },
+    {
+      "path": "literature/method_increment_20261016/query_math_sources.jsonl",
+      "bytes": 5924,
+      "sha256": "46e8b86985ed35a9a7d44041917632e981216f14fed19334bc1977370cf2fe18",
+      "title_rows": 3
+    },
+    {
+      "path": "literature/method_increment_20261016/spatial_capability_sources.jsonl",
+      "bytes": 4191,
+      "sha256": "46a0465f50f95f344447a4e3f5af39a03a4f88c8ecb4b6bd8732dc75264c0dc8",
+      "title_rows": 3
+    },
+    {
+      "path": "literature/method_increment_20261016/virtualst_sources.jsonl",
+      "bytes": 16437,
+      "sha256": "606da042bcc68ad2dc3a4e5ac20ada05c9e39bce67ad76f3f3725e286d121f03",
+      "title_rows": 4
+    },
+    {
       "path": "literature/paradigm_learning_20261016/astra_sources.jsonl",
       "bytes": 10465,
       "sha256": "b50a872eb06b9edffe27f70d0420788fd59ccd6b9ee8ed81302b132c3f970e8b",
@@ -420,6 +459,18 @@
       "path": "literature/teaching_iteration_20261016/balanced_sources.jsonl",
       "bytes": 5802,
       "sha256": "0cee25efd12633e64c7856116e18278dab96be5895c0dd83d9d7e5c28671fdf0",
+      "title_rows": 2
+    },
+    {
+      "path": "literature/teaching_iteration_20261016/compiled_band_sources.jsonl",
+      "bytes": 8064,
+      "sha256": "2761fe8b823a9845274f0fbc3c4ad1e0adf987c0485b1945deed3a1001164759",
+      "title_rows": 1
+    },
+    {
+      "path": "literature/teaching_iteration_20261016/post_allocation_sources.jsonl",
+      "bytes": 24034,
+      "sha256": "72ffa276566badad0745852b69c7495d9dbbb66f50a3482e9cdd94e2cd57a7e8",
       "title_rows": 2
     },
     {

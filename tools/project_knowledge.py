@@ -105,7 +105,7 @@ def role(path):
     return 'active_entry_or_project_tool'
 
 
-def inventory():
+def inventory(exclude_prefixes=()):
     KNOWLEDGE.mkdir(exist_ok=True)
     SCRATCH.mkdir(parents=True, exist_ok=True)
     tracked = paths()
@@ -118,6 +118,8 @@ def inventory():
             candidate = Path(directory) / name
             if name == '.git':
                 continue
+            if (candidate.relative_to(ROOT).as_posix() + '/').startswith(exclude_prefixes):
+                continue
             junction = getattr(candidate, 'is_junction', lambda: False)()
             if candidate.is_symlink() or junction or ROOT.resolve() not in candidate.resolve().parents:
                 errors.append({'path': candidate.relative_to(ROOT).as_posix(), 'status': 'linked_or_external_directory_not_followed'})
@@ -127,6 +129,8 @@ def inventory():
         for name in sorted(files):
             file = Path(directory) / name
             relative = file.relative_to(ROOT).as_posix()
+            if relative.startswith(exclude_prefixes):
+                continue
             if relative in GENERATED or relative.startswith(('work/paradigm_reset_20261012/', 'work/direction_discovery_20261012/', 'work/public_data_direction_20261012/', 'work/method_first_math_20261012/', 'work/skill_model_reset_20261014/', 'work/coverage_expansion_20261014/')):
                 continue
             try:
@@ -192,9 +196,10 @@ def inventory():
                              'interpretation': 'metadata availability only; no runtime/scientific readiness test'})
     audit = {'schema': 'virtualst.repository_audit.v1', 'created_utc': datetime.now(timezone.utc).isoformat(),
              'repository': ROOT.as_posix(), 'head': git('rev-parse', 'HEAD').decode().strip(),
-             'scope': 'complete regular-file path/size inventory except .git, symlinks and this generated scratch; tracked sources hashed; arrays not decoded',
+             'scope': 'regular-file path/size inventory except .git, symlinks, generated scratch and explicitly excluded active-writer prefixes; source files hashed; arrays not decoded',
+             'excluded_active_writer_prefixes': list(exclude_prefixes),
              'groups': summary, 'total_files': len(rows), 'total_bytes': sum(r['bytes'] for r in rows),
-             'missing_tracked': sorted(tracked - {r['path'] for r in rows} - GENERATED),
+             'missing_tracked': sorted({p for p in tracked if not p.startswith(exclude_prefixes)} - {r['path'] for r in rows} - GENERATED),
              'errors': errors, 'cjk_markdown': cjk, 'dependencies': dependencies,
              'largest_assets': [{k: r[k] for k in ('path', 'bytes', 'git_state')} for r in sorted(rows, key=lambda r: r['bytes'], reverse=True)[:25]],
              'stale_entry_sources': ['coordination/task_registry.json', 'coordination/ACTIVE_TASKS.json', 'coordination/HUB_STATUS.json', 'outputs/PROJECT_MASTER_PLAN_SUMMARY.md'],
@@ -575,5 +580,12 @@ def validate():
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('action', choices=['inventory', 'validate'])
+    parser.add_argument('--exclude-prefix', action='append', default=[],
+                        help='Inventory only: repository-relative active-writer directory prefix; repeatable.')
     args = parser.parse_args()
-    sys.exit(validate() if args.action == 'validate' else (inventory() or 0))
+    excluded = tuple(value.replace('\\', '/').rstrip('/') + '/' for value in args.exclude_prefix)
+    if any(value.startswith('/') or '..' in value.split('/') or ':' in value or value == '/' for value in excluded):
+        parser.error('Exclusions must be repository-relative directory prefixes.')
+    if args.action == 'validate' and excluded:
+        parser.error('Validation checks the recorded inventory; exclusions apply only to inventory generation.')
+    sys.exit(validate() if args.action == 'validate' else (inventory(excluded) or 0))

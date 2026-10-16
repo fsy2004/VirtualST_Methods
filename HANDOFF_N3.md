@@ -1,84 +1,98 @@
-# V007 active continuation / latest D176
+# Active VirtualST project hub handoff / D181
 
-Sole repoC:/Users/fsy/Desktop/VirtualST_Methods; owner
-01a144e4-c50e-7713-8be6-eea9fd8787db. V007receipt
-manifests/continuation_20261016_v007.json TRANSFERRED_PREDECESSOR_FROZEN.
-Predecessor01a12e8d-21af-7d61-982e-fdfa8f4e883a stoppedwriting. This handoff is
-the active same conversation, not evidence of another compaction. After a genuine
-futurecompaction readfullmandate/PLAN, principles/STATE/latestDECISIONS/liveGit,
-then docs/agents/continuation.md; create one verifiedsuccessor for that newevent.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Current hub and sole
+canonical writer01a14558-b737-71b2-817b-5f56f800b8e6. Read active roles/scopes:
+coordination/research_hub_20261016/thread_registry.json. Registry READY and actual
+V008 canonical-stop acknowledgement were verified before any hub writes.
+Launching predecessor stopped after registration. V007/V008 continuation receipts
+are historical source records. This is one project and the existing PLAN is sole.
 
-User wants continuous substantive ownmath/algorithm/code/minimumimplementations
-fromcross-fieldreading untilstop. Betterknownmethods countsasinnovation. Public
-existingdata+rentedcompute, no wetlab; bothcapabilityroutesopen, finalmainlineheld
-byuser. Chineseconversation, EnglishAIretrieval. Routine6.1-sol/ultra;
-keyinnovation6-astra/ultra only; nofallback/rootruntimeunattested.
+## Recovery and authorized purpose
 
-## Actual latest run
+Fully read USER_RESEARCH_PROMPT.md and PLAN.md separately, then principles,
+AGENTS/STATE/latestDECISIONS/liveGit and exact pending originals. D181 direct-user
+instruction makes this chat the project hub, integrates the dedicated cross-domain
+literature chat with the method chat, and continues substantive innovation.
+Use Chinese conversation and English project records. Model policy is
+knowledge/model_policy.json: routine6.1-sol/ultra; only key original-math/new-
+direction6-astra/ultra; no fallback/root runtime unattested.
 
-ALLOCATION_DEVELOPMENT_20261016/config_v001 SHA
-a9316ce78c879444b9845bc3d2a6952a7b7d3e8506a9c24ba96b934e12ae646c.
-work/allocation_development_20261016/run01/result.json COMPLETE,nofailedarm/retry;
-16fields beforeheldcounts;17sourcepins match, newmeans exactno-picklereload and
-oldraw fields copiedasoriginalbytes.2newfits160updates,55.7503651s/
-639512576bytesRSSsnapshot; launchfinished/no scientificsubprocessrunning.
-Summary/manifest:experiments/ALLOCATION_DEVELOPMENT_20261016/summary_v001.json;
-manifests/allocation_development_20261016.json.
+Final scientific mainline/material resources are user decisions after concrete
+reviewable work. Routine reversible construction/checks and inspected small-text
+private sync remain authorized. Papers may be lawfully downloaded/extracted;
+original PDFs/full extraction stay ignored work. CRC21.9GB remains unapproved;
+no data/weights/install/server/wetlab/externalcontact/automation authorization.
 
-Primarytree.650151349536/flat.651220709303/rawbest.717388675413/constant.787603826649.
-Tree9.3725%betterrawaverage but E1/F1onlybetter,G2/H1worse; tree0.1642%betterflat
-with3of4favorable. Prespecified3of4againstbothfails.118456parameterstree/flatvsraw60830.
-Fit17.8750656stree/11.2445556sflat vsrawhistorical21.2752706s, cachedheadonly.
-Constant bestbothsquared-errors; H1countMSEworse.90.3506%ofmeanprimarygain is
-observedmass,mainlyE1; allocationcomponentraw.441066675->tree.434578684,
-slightlybetterall4. This isdescriptive, not causal/sourcecaptureproof.
+## Active work and exact ownership
 
-Complete newsource src/virtualst/allocation_field.py and allocation_development.py
-muststaybytefrozen. Rawmean=T_g(H)*q_ig(H), H-onlytotal plusper-gene recursiveflow,
-4sharedsignedsplitcontrasts. Tree/flat matchtotalarchitecture/seed/opportunity,
-not necessarilyfittedTunderpartialmasks. Fullnativecasecomputedbeforequery.
-13estimatorchecks4.020s plus3runnerchecks3.056s; actualpersistence rowfailure
-preservedthenfixedbeforefreeze. Alllogs/failedregressioninignoredwork.
-Math/sourcepins:knowledge/precision_next_construction_20261016.md SHA
-18d7584951e75940a6a26199c4da1d7cd304c0de67024dd51cffee058b71ba45;
-literature/teaching_iteration_20261016/precision_next_sources.jsonl11records.
-Earliermassshape/Poissonfactorizationcredited. No biologicalprogram/newresolution.
+Literature worker01a14558-0306-7e50-a99a-bfd752b831a3 owns only literature/
+cross_domain_20261016/**, knowledge/cross_domain_20261016/** and ignored work/
+cross_domain_literature_20261016/**. Math/AI/clinical delegates plus ST-root reading
+are active. Expected finite packets include lawful acquisition/text/equation/
+table QA, version/depth evidence, synthesis.md and method_proposals.json. It sends
+material packets to hub and method worker under direct-user internal authorization.
 
-## Prior outcomes never rerun
+Method worker01a1454f-b5ba-70f3-9614-95c1c0d8e0bc owns NEW knowledge/
+method_construction_20261016/**, protocols/method_construction_20261016/**,
+src/virtualst/method_construction_20261016/**, tests/method_construction_20261016/**,
+ignored work/method_construction_20261016/**. It first collects all three prior
+disjoint audits with actual stopped status/hashes. All three original audits are now FINAL/STOPPED, with all six hashes
+and 10/5/6 unique JSONL rows independently verified by the hub. Never take those files while
+their original delegates finish. Root/worker canonical/index/Git stop acknowledged.
 
-Precisionrun COMPLETEnegative: configSHAde8ef5d78278f3deff09a1ec29ef8e78cf3e470f57b74c1de065ac280d94ca08.
-Full.757550356 beatsdiag.810740342 all4butlosesnative.719317789/raw.717388675all4;
-bothsquarederrorsworse.7fits400updates,20fieldbarrier,18sourcepins unchanged,
-sharedgeometrysameSHA.102.1110145s/662401024bytesRSS. Preserve/nofloor-stepridge
-rescue. See manifests/precision_development_20261016.json.
-Firstmolecular COMPLETE:configSHA9659d3db0582f31912f666b6a146f9377fa6379d2ce2e7a98dc66ae655f9e652;
-raw.717388675 vsoldMLP.737185317,soft.783371503worseall4. Constantbestbothsquarederrors.
-Noalpha/epochrescue.15sourceclosure andoldsourcearchivepreserved.
-Earlier0.4negative/0.6mixed/source/raw/adverserecords remain. Cumulative5realruns/
-23fits/1440AdamWupdates+16FW/same8adaptiveHER2STcases. Assay/nativecatalogue/
-masks/zeros/sourcealiases/encoderpretraininglimits unchanged; no confirmation.
+Expected construction: fixed positive reference-mean bridge, shared-parameter
+global query design, complete objective/derivatives/train/deploy/complexity/limits,
+minimal code and meaningful constructed checks. Prospective real-data config is
+DRAFT, no new scientific fit released by ownership transfer. Accept literature
+alternatives and image-learning route; B beta(H) is not a selected mainline.
 
-## Immediate next work and ownership
+## Scientific originals and necessary correction
 
-Do not expand oldcasebenchmark or tuneK/epochs/blend. Construct one serious
-nexttotal/sourcelearning estimator orusefulpublicdatacapability based on actual
-decomposition. Active critical6-astra/ultra agent /root/next_constructive_math
-owns NEW knowledge/post_allocation_construction_20261016.md and
-literature/teaching_iteration_20261016/post_allocation_sources.jsonl only;
-it mustnotedit pinnedearliernotes/sources. Core/runneragentscompleted; no old
-sourcewriters. Root integrates explicitnewobject/math/algorithm andimplements
-minimumnewcode beforeanotherprospectivecomparison. No newconfig/run implied.
-Image-invisiblecapture isidentifiabilityboundary; arbitrarysharednetwork source
-invariance mustnotbeclaimed. No materialnewresources grantedby a designnote.
+Read knowledge/method_increment_{virtualst,foundations,spatial_capabilities,design}_20261016.md
+and paired literature/method_increment_20261016 source ledgers. Off-panel audit:
+knowledge/offpanel_contract_audit_20261016.md; image audit:
+knowledge/image_information_audit_20261016.md; query-math completion expected at
+knowledge/query_design_repair_20261016.md. These are selected primary reads, not
+all-paper completeness or author-result reproduction.
 
-## Git and AIretrieval
+RedeHist prediction.py28-31/95-106 already gives image/nucleus abundance times
+full scRNA reference whole-transcriptome with model.exp zeroed. GeneQuery already
+reports training-unseen genes. Generic reference readout/decoder/panel selection
+are prior art; useful substantial improvements are eligible. Per-spot anchor
+curvature is not shared-image-learner information: derive sum_i J_i^T I_A,i J_i
+and target-query risk, compare BAIT direct transfer, PERSIST, RedeHist-style same-
+reference mixture and imageMLP+NNLS. Rowspace support/conditioning, model bias,
+reference transport, image predictability and total acquisition compute matter.
+32-to-128 is a proposed label-budget target, not a measured4x or assay saving.
+Frozen-head failures do not prove image information was discarded. Preserve the
+raw-image-adaptation/context alternative with matched legal pixels and resources.
 
-Completedsource/docs/archive/smallresults dirty; HEADmain
-a5a22f80dce95a4963f6fc540dbf2aad7edd65ce beforethischeckpoint. Lastlivegh account
-fsy2004/privatefsy2004/VirtualST_Methods/defaultmain/remotea5a22f80... verified.
-Refresh reading/decision/context/materialindexes, waitinventorycompletion before
-validate, check195oldsourcebytes/frozenclosures/diff/stagedsecrets/scope then sync
-completedsmalltext underexistingauthorization. Newinprogresscriticalfiles excluded
-untilfinished. tools/sync_private_git.py expectedremoteonlyifstillmatches.
-Noreset/revert/force/public/PR/automation. Ignoreweights/rawcounts/nativefields/
-restrictedpapers; nolargepayload. Actualcommit/remotefromGit/API/ignoredreceipts.
+## Preserved executions and frozen sources
+
+6realcalls/28fits/1540AdamWupdates+16FW/same8adaptiveHER2STcases. Latest projective
+result in experiments/PROJECTIVE_DEVELOPMENT_20261016/summary_v001.json and
+manifests/projective_development_20261016.json.20fields beforetruth/20pins unchanged;
+100updates/5fits/255.9459682s/768417792RSS. Coarse IC vs IF worsens4.733%all4 and
+fails old5%/3of4screen. Separate IFvsSF2.131%all4/secondary-cost lead remains
+exploratory with large capacity/no independent confirmation. Preserve teaching,
+precision and allocation negatives/mixed results; no threshold/endpoint rescue.
+
+Compiled source is COMPLETE/SOURCE_ONLY_UNFITTED, no config/freeze/fit. SHA256:
+src/virtualst/compiled_band.py df2d83d29f9f93bbbd20e608e87176deaf6d480ceceb5ea2e0bbc02a9766773d;
+src/virtualst/compiled_band_development.py d88b9264b98db23644068f2189a7c3cbd7fd5f73f3143b63233e5bbd8d44888d.
+Do not resume compiled-cost or old scientific queues from historical text.
+
+## Canonical maintenance and continuation
+
+Hub owns necessary indexes and scope-reviewed meaningful commits/private sync.
+Last confirmed synced HEAD da191aa74fdf99b59470392bced6c3055886691a; later edits are
+dirty until a live receipt says otherwise. Keep active worker files out of staged
+snapshots. Never git add-A or commit arrays/weights/PDF/fulltext/secrets. Inspect
+owned-private fsy2004/VirtualST_Methods and actual tip before/after ordinary sync.
+Pre-D181 recoverable originals/hashes are in ignored work/research_hub_20261016.
+DECISIONS historical byte prefix is preserved; append new English UTF-8 records.
+
+For a future observed actual compaction follow docs/agents/continuation.md while
+preserving the dedicated hub/worker topology. Reading these records is not an
+event and does not create another hub. Refresh existing canonical state with
+actual algorithms/packets/results rather than creating a second master plan.

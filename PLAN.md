@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version5.74,2026-10-16 / D176. ALLOCATION_MIXED; TOTAL_SOURCE_LEARNING_CONSTRUCTION.
+Version5.80,2026-10-16 / D181. RESEARCH_HUB_INTEGRATION; CONSTRUCTIVE_METHOD_DEVELOPMENT.
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Mandate
 USER_RESEARCH_PROMPT.md; latest principles in protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English AI retrieval records. Explicit model routing:
@@ -36,7 +36,7 @@ No diagrams/PDF presentation needed. Ordinary authorized work/private sync proce
    one authorized fresh continuation chat; explicit workflow in
    docs/agents/continuation.md. No invented context percentage or background hook.
 
-## L2 — Current constructed candidate
+## L2 — Constructed lineage and computational objects
 
 **Molecular teaching for data-efficient VirtualST:** an image-conditioned latent
 tree over native supports, exactly marginalized count emissions, and out-of-source
@@ -81,38 +81,77 @@ with14prior checks, as a strong mean comparator.0.4negative and0.6mixed real out
 are preserved: best0.6primarygain0.390%, secondaryerrorsworse/E1worse/allheads, no
 uniqueimplicitincrement. Do not resume smallheadtuning or enlarge their benchmark.
 
-## L3 — Current concrete frontier
+## L3 — Current concrete frontier / D181
 
-- Allocation run COMPLETE: tree.650151350/flat.651220709/raw.717388675/
-  constant.787603827 primary. Tree9.3725%betterraw average but only2of4sources;
-  tree-over-flat0.1642% and3of4. Mixedfamily signal, no substantive hierarchy
-  increment. Both118456parameters; constant winsbothsquared-error averages.
-- Exactprespecified decomposition:90.3506%of averagegain isobservedmass,
-  mainlyE1. Treeallocationcomponent slightlybetterall4vsraw. This identifies a
-  responsible learningobject, not a proved sourcecapturecausalmechanism.
-- Develop ONE substantive total/sourcelearning construction or stronger useful
-  public-data capability. A criticalmath delegate owns the new
-  knowledge/post_allocation_construction_20261016.md and sourceJSONL; prior
-  allocationmath and17executed sources stayfrozen. Complete equations and
-  minimal code before another useful discriminator; no rank/epoch/blendrescue,
-  repeated oldcase campaign or generic validation expansion.
-- Preserve failedsoftteaching/precision and all mixedsource results. Native
-  outputunits, masks, zeros, unknownaliases/pretraining and adaptivehistory
-  remain explicit. Newdata/server only after concrete necessary resourceplan.
-- Update AIretrieval records/indexes and inspectedownedprivate Git; no diagrams,
-  PDF, automation/publicrelease or finalscientificmainline claim.
+Central hub 01a14558-b737-71b2-817b-5f56f800b8e6 owns canonical navigation,
+integration and reviewed Git/private sync. Actual roles, acknowledgements and
+disjoint scopes are in coordination/research_hub_20261016/thread_registry.json.
+V008 is the method-construction worker; the new cross-domain chat is the
+literature/method-transfer worker. The launching predecessor stopped shared writes.
+This is one project and one PLAN. Historical D171-D180 sections below preserve
+the executed lineage and do not queue another old run or continuation transfer.
+
+- Preserve all six adaptive scientific invocations, negative/mixed results and
+  old endpoints/thresholds. Compiled-band stays SOURCE_ONLY_UNFITTED: no config,
+  freeze or fit. A few-percent adaptive lead is insufficient for the user's goal.
+- Primary template reading is complete at its stated selected depth in
+  knowledge/method_increment_{virtualst,foundations,spatial_capabilities,design}_20261016.md.
+  Compare absolute effects, strongest matched baselines, information and cost.
+- Reconcile the three V008 disjoint audits with exact paths/hashes and actual
+  writer completion. RedeHist already has image-abundance times full-reference
+  readout; GeneQuery already tests training-unseen genes. Generic H-only
+  reference-covered off-panel output, RNA-decoder transfer and panel selection
+  are established operations. Useful substantial improvements remain eligible.
+- Method worker constructs a frozen positive reference-mean bridge and global
+  shared-image-parameter query design, with complete objective, derivatives,
+  fitting/deployment data contract, complexity and failure boundaries. Replace
+  per-spot curvature as a learner-information claim by the shared Jacobian
+  pullback sum_i J_i^T I_A,i J_i. Compare direct BAIT transfer, PERSIST/reference
+  panels, RedeHist-style mixtures and same-reference imageMLP+NNLS. B beta(H)
+  remains an unselected candidate; 32-to-128 is an ambition, not measured4x gain.
+- Literature worker lawfully acquires/extracts/QA-checks originals across math,
+  AI/information, clinical and ST. It returns finite complete mechanisms and
+  alternative routes; evidence is not selected merely to endorse the old anchor.
+  Original papers/full extraction stay in ignored work, Git receives metadata
+  and original synthesis. Read-depth and version gaps stay explicit.
+- Keep the alternative image-adaptation/context learner open. The frozen-head
+  failures do not establish discarded image information. Compare legal pixels,
+  encoder learning, context and extra RNA separately; inspect local assets first.
+- Integrate proposals by important clinical/research use, observed bottleneck,
+  applicable theory, changed objective/algorithm, useful expected capability,
+  strongest equal-information explanation and smallest feasible discriminator.
+  Construct scoped new code/checks and prospective experiment drafts; no new
+  scientific fit is released by the ownership transfer. The user retains final
+  scientific mainline and material resource choices. Continue ordinary authorized
+  work without adding stage approvals. No CRC21.9GB/data/weights/install/server.
+
+### Candidate comparison after the first cross-domain packet
+
+These are parallel unselected constructions, not three approved mainlines.
+
+| Object / useful target | Changed mechanism and indispensable comparator | Current discriminator / unknown |
+|---|---|---|
+| Reference-covered gene means with fewer paired gene columns | Frozen positive mean bridge plus global whole-gene shared-parameter query design; cross panels and final learners against Q-targeted PERSIST, RedeHist-style reference mixture and imageMLP+NNLS | Small disjoint implementation/checks underway; exact singular new-nuisance counterexample preserved. Reference bias/image signal/actual useful budget effect unknown. |
+| Native-support spatial prediction from more useful H information | Existing Kaiko raw-pixel spatial tokens/adaptation/context, compared factorially with frozen/local and matched context controls | Raw8H&E images/343240902B encoder weights exist; only768D final embeddings are cached. Pixel-to-token/gradient/cost behavior unverified; physical calibration incomplete. |
+| Expected fixed-support spatial program coactivity | Learn corrected count-pair targets and a coherent second-moment operator; compare same-mean product, direct image-to-query regression and composition-matched nulls | First ST/math derivations received; clinical target, closest prior art, count/capture law, overlapping-program coherence and physical support must be fixed. No fit/clinical capability/novelty established. |
+
+Existing paired Q counts were used in prior whole-panel adaptive work; Q can be
+hidden from the new candidate's reveal/training interface, never called historically
+untouched. Existing8cases support feasibility only. Nominal array pitch does not
+by itself calibrate JPEG microns or identify cell contacts. First-moment means,
+second moments and threshold-event probabilities remain separate estimands.
 
 ## Evidence and recovery
 
-Cumulative scientific path is5realinvocations/23fittingobjects/1440AdamWupdates
+Cumulative scientific path is6realinvocations/28fittingobjects/1540AdamWupdates
 +16Frank-Wolfe expansions on the
 same8adaptiveHER2STcases. Nativecatalogue/support/masks/zeros/sourcealias/encoder
 pretraining limits and195historicalsource/test bytes remain intact. No untouched
 confirmation, absolute-molecule or fine-resolution result follows from this work.
 
 After actual compaction recover the full mandate/PLAN, principles/STATE/latest
-decisions/liveGit and exact pending source, then perform the authorized verified
-new-chat transfer. Preserve substantial construction, model routing, failures and
+decisions/liveGit and exact pending source, then follow the topology-preserving
+continuation procedure in docs/agents/continuation.md. Preserve substantial construction, model routing, failures and
 next concrete task. Routine small-text sync to owned privatefsy2004/VirtualST_Methods
 is authorized; actual commit/tree from Git/API/work/paradigm_learning_20261016/
 private_sync.json. Final scientific mainline remains open for conversation.
@@ -121,7 +160,7 @@ Useroptionalreply2026-10-16: both capability routes remain open; select by metho
 potential and public-data feasibility. Current construction has priority, not an
 irrevocable final scientific commitment.
 
-## D171 current execution and next algorithm
+## Historical D171 current execution and next algorithm
 
 User requests continuous forward method/code development from transferred ideas
 and our own task construction; build minimum implementations and ask material
@@ -145,7 +184,7 @@ not add arms to it. Proper-mean identity needs a common conditional mean or an
 appropriate independent-source target; no source-shift cure is implied. Change
 the responsible learner after evidence instead of extending weak old headtuning.
 
-## D172 actual outcome and continuation
+## Historical D172 actual outcome and continuation
 
 First run completed without failure/retry. Result snapshot reports127.5272541s,
 695816192bytes peakRSS and20persistedfields before held truth. Six new neural fits
@@ -160,7 +199,7 @@ An actual automatic compaction triggered continuationV007. Follow
 manifests/continuation_20261016_v007.json for actual owner/child registration.
 The successor resumes the concrete new freeze/run, not the already completed run.
 
-## D174 current measured outcome and next construction
+## Historical D174 current measured outcome and next construction
 
 One precision invocation completed20fields beforetruth,7fits400updates,
 102.1110145s/662401024bytesRSS snapshot, nofailure/retry; full/diag share exact
@@ -174,7 +213,7 @@ gene allocations; matched flat control. Ordinary method construction continues.
 Actual completion/check/freeze/run states remain in STATE/experiment manifests.
 No final scientific mainline selected, no new compaction/continuation event.
 
-## D176 measured mixed result and forward mathematics
+## Historical D176 measured mixed result and forward mathematics
 
 Allocationrun complete16fields beforetruth,2new80updatefits,55.7503651s/
 639512576bytesRSS;17sourcepins/no-picklereload/originalrawfields verified.
@@ -184,3 +223,13 @@ hasalmostsameprimary atlowercachedheadcost. Preserve independent mathematical
 conservation behavior withoutcreditingitwithsubstantialempiricalincrement.
 Next mathematical object follows actual total/source/generalization bottleneck,
 not a newalpha/rank/epochgrid. Bothcapabilityroutes remain open by methodpotential.
+
+## Historical D179 minimum-first outcome and next cost object
+
+Userminimum-first correction was implementedwithoutnewdata. Onecommon20 plus
+four20branches completed100updates/5fits,20fields beforetruth; sixrealinvocations
+total. Coarseprimaryhypothesisfails; standaloneisolatedfinelead isretained with
+2.131%primary/consistentsecondary/costadvantages overfunctionmatchedsharedcontrol.
+Do notturnthat into a5%coarse-screenpass or retrospectiveclinicalthreshold.
+Next compiledlearnedrowbasis targetstrainable/activationcost; equallycachedfull
+control preventscreditinggenericfixedfeaturecaching. Actualcost/accuracyisunknown.

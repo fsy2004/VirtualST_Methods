@@ -30,3 +30,16 @@ Unknown context percentage or elapsed time is not evidence of actual compaction.
 No heartbeat automation is needed. This user authorization persists across the
 current long-running VirtualST project. Model routing is knowledge/model_policy.json;
 key innovation may use6-astra/ultra, routine continuation uses6.1-sol/ultra only.
+
+
+## D181 dedicated hub topology supersession
+
+On a future actual hub compaction, preserve the active role topology in
+coordination/research_hub_20261016/thread_registry.json. A necessary authorized
+successor replaces this hub role after actual stop/registration; it does not
+become a second simultaneous hub. Preserve worker chat IDs, disjoint scopes,
+pending writer states and internal-message authority, and notify those existing
+roles. Method/literature worker continuation replaces only its own registered
+role after coordination with the hub; it never acquires canonical ownership.
+Existing V007/V008 receipts and this bootstrap are historical evidence, not new
+compaction events. No new conversation is opened by reading this instruction.

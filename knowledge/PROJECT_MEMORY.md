@@ -100,3 +100,35 @@ gain vsraw is2of4sourcegain/90.3506%massattribution; flatnearlymatches cheaper.
 Do notcreditconservationwithsubstantiallocalizationgain; preservefullalgorithm
 andchange responsiblelearningobject beforebroaderadaptivevalidation.
 Exactrecords:manifests/allocation_development_20261016.json.
+
+D179: globalfineconditionalprotection canholdexactly whilecoarseadditionalRNA
+worsensnativeprimaryall4sources. Preservepropertyvsutilityseparation. Standalone
+isolatedfinebeatsfunctionmatchedsharedallsourceprimary/secondary, butprimary2.131%
+andlargecapacityremainbounded. Newcostobject mayfreezelearnedrowbasis andcompile
+Hinputs; exactcheckpointrepresentationdoesnotpreservefutureAdamtrajectory or
+fullfeatureexpressivity. Savedbasis/composedcachemustbecharged, notcalledcompression
+ofallstorage. Exactrealoutcomein manifests/projective_development_20261016.json.
+
+
+D180 durable lesson: user rejects treating repeatedly adaptive few-percent gains
+as sufficient contribution. Primary templates show substantial absolute effects,
+new operations, changed information requirements or computation; compare actual
+metric/baseline/information/unit, preserve small/negative paper findings. Do not
+replace a failed primary endpoint or raise its cutoff retrospectively. A frozen
+image head cannot restore discarded information by a new score alone. Generic RNA
+reference transfer/panel selection is established (Morpho-FM/GenST/PERSIST); useful
+improvement is eligible but needs its own changed task mechanism and fair control.
+Exact evidence: knowledge/method_increment_*_20261016.md +source ledgers. Pending
+compiled experiment stopped before config/fit; source-only work remains available.
+
+
+D181: the dedicated project hub is the sole canonical/Git writer; actual active
+roles and disjoint worker scopes are in coordination/research_hub_20261016/thread_registry.json.
+Old task_registry/HUB_STATUS/continuation owners are historical. Preserve topology
+on an actual future compaction. Source audits show RedeHist already supplies an
+image-abundance times full-reference readout and GeneQuery training-unseen genes;
+off-panel output alone is not a new contribution. Global shared-learner query
+information requires Jacobian pullbacks; per-spot latent curvature is a different
+object. Frozen-head failures do not demonstrate discarded image information.
+Compare complete mechanisms and equal-information strong controls before claims;
+literature broadening must remain open to new useful routes, not endorse one seed.

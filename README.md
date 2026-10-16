@@ -1,32 +1,50 @@
 # VirtualST Methods
 
-Active research: useful VirtualST improvements from public paired data and rented computation; improving existing methods is innovation. Two fixed adaptive comparisons found no unique useful implicit-solver increment. Latest primary: base0.737185/localFisherresidual0.734314/implicit0.734671, with both squared-error outcomes worse after correction. Current candidate is molecular teaching for data-efficient VirtualST: an H-only conditional count tree plus source-cross-fitted, query-excluded molecular soft supervision. Complete source is src/virtualst/molecular_field.py; protocol PARADIGM_LEARNING_20261016.md. The full-image spectral learner remains a mean comparator. Scientific gain remains unmeasured.
+Develop consequential histology-to-spatial-transcriptomics improvements using
+public existing data and rented computation. Substantial improvements to known
+methods are eligible. The final scientific mainline remains user-reserved.
 
-## AI retrieval and continuation
+D181 active coordination: dedicated hub01a14558-b737-71b2-817b-5f56f800b8e6
+is identified precisely by coordination/research_hub_20261016/thread_registry.json.
+The registry's central_hub.thread_id is authoritative. The hub integrates the
+dedicated literature and method-construction workers and alone owns canonical
+navigation/indexes/Git. Worker scopes are disjoint; older hub/task registries
+and V007/V008 ownership receipts are historical records.
 
-- PLAN.md: single active layered plan; STATE.md: actual frontier.
-- protocols/RESEARCH_PRINCIPLES_20261014.md: direct user constraints, gpt-6.1-sol/ultra, useful improvement criterion, method-first progress and AI-only documentation.
-- knowledge/project.json: canonical paths and historical source/evidence routes.
-- knowledge/reading_index.jsonl: deterministic lookup of existing reading observations; original rows govern depth and version. Build with python tools/build_reading_index.py.
-- literature/coverage_expansion_20261014/COVERAGE_FRONTIER.md: collected/unread methods and version gaps. All-method coverage remains open.
-- docs/ARCHITECTURE.md and docs/tasks/: short cohort/observation/estimator/development path and local dependencies.
-- knowledge/PROJECT_MEMORY.md and knowledge/decision_index.jsonl: durable lessons and original decision locators; docs/agents/context.md and skill-routing.md define layered context and narrow skill use.
-- knowledge/skills_maintenance_20261014.json:33installedskills/78validpersonalentrypoints, pinned sources/backups/adaptations. Context/innovation skills are file-based local adaptations. REA runtime is not installed by its skill.
+Current research compares complete useful mathematical mechanisms: reference-
+supported lower-paired-label prediction with global query design; image spatial-
+token/adaptation/context learning; and a new proposed fixed-support second-moment
+query. Generic off-panel reference decoding/program generation/panel selection
+already exist. None of these candidates is selected or scientifically validated.
 
-After compaction read the entire USER_RESEARCH_PROMPT.md and current PLAN.md separately, then current principles, STATE, latest decisions, live Git and the exact pending source. Conversation is Chinese; active files are English and serve AI management. Presentation artifacts are unnecessary unless requested.
+Six real adaptive invocations/28fits/1540AdamWupdates+16FW used the same8HER2STcases.
+Teaching/precision failed, allocation was mixed/mass-dominated, and the coarse
+projective screen failed. A separate2.131%fine lead is exploratory. Complete
+compiled-band source remains unfitted/no config/freeze. Original sources, exact
+endpoints, failures and measured results stay in place. No independent confirmation,
+absolute-molecule or fine physical-resolution result is established.
 
-Prior source snapshots, adverse results, exact run endpoints and original code remain in place. Historical source/negative meaning is preserved; old runners, markers, gates and unused budgets are not the next default. Metadata QA does not establish scientific benefit. Routine inspected small-text sync to owned private fsy2004/VirtualST_Methods is authorized; raw data, paper payloads, weights and credentials stay outside Git.
+## Entry points and continuity
 
-Current code: src/virtualst/molecular_circuit.py owns exact hidden-tree count
-inference; molecular_field.py owns the complete image-conditioned learner,
-cross-source complementary teaching, H-only query and no-pickle persistence.
-11new constructed checks pass4.126s after a retained numerical regression/repair.
-The0.8spectral learner, old0.4/0.6runs and0.7isolated prior remain intact. Next freeze
-one finite same-tree raw/teaching comparison with strong image/mean controls.
+- USER_RESEARCH_PROMPT.md and PLAN.md: full mandate and single active layered plan.
+- STATE.md and HANDOFF_N3.md: actual frontier, pending work and preserved evidence.
+- AGENTS.md and protocols/RESEARCH_PRINCIPLES_20261014.md: current operating rules.
+- knowledge/project.json: canonical paths; active role/scope registry is linked there.
+- knowledge/reading_index.jsonl: lookup only; source rows govern versions/read depth.
+- knowledge/PROJECT_MEMORY.md and decision_index.jsonl: lessons and original locators.
+- docs/tasks/ and docs/agents/: current work, context, innovation and continuation.
 
-D170currentfrontier: molecular_circuit.py/molecular_field.py complete training/
-H-onlyinference/query/no-picklepersistence;11newconstructedchecks. Nextonefinite
-raw-vs-teaching native-count comparison. Modelrouting knowledge/model_policy.json;
-actualcompaction/newchat docs/agents/continuation.md. Originalfourmethod reading,
-clinical/mathtransfer and targetedhistory/skill updates are source-linked in
-literature/paradigm_learning_20261016. No newrealfit/dataweights/server thisslice.
+After actual compaction fully read the mandate and PLAN separately, then current
+principles/STATE/latest decisions/liveGit and exact pending sources. Preserve the
+dedicated hub/worker topology using docs/agents/continuation.md. Conversation is
+Chinese, research records English. Model routing is knowledge/model_policy.json.
+
+Index generation may exclude explicitly active writer directories with repeatable
+--exclude-prefix options on tools/build_reading_index.py and project_knowledge.py
+inventory. The resulting metadata records that finite snapshot scope; it is not
+scientific verification or an all-literature completeness claim.
+
+Routine inspected small-text sync to owned privatefsy2004/VirtualST_Methods is
+authorized. Raw arrays/weights/full papers/full extraction/credentials stay outside
+Git. Lawful relevant paper acquisition is authorized; CRC21.9GB, new large data,
+weights/install/server computation/publication/external contact are separate choices.

@@ -43,3 +43,16 @@ roles. Method/literature worker continuation replaces only its own registered
 role after coordination with the hub; it never acquires canonical ownership.
 Existing V007/V008 receipts and this bootstrap are historical evidence, not new
 compaction events. No new conversation is opened by reading this instruction.
+
+
+D186 sidebar continuity: current user requires all VirtualST conversations grouped
+under the project sidebar. The live available grouping is the existing custom
+section "VirtualST Methods Research" (UI name is recorded verbatim in the registry),
+sectionId24e5a793-f3cd-4b58-813a-5197171c5776. After creating/accepting a necessary
+ready continuation, use move_thread_to_sidebar_section with this actual sectionId
+and verify membership; do not create a second section. Prefer a matching saved
+local project if it actually exists in list_projects. A custom sidebar section
+is not a registered local project; current tools expose no local-project creation.
+No new continuation is triggered merely by this instruction. New download/install
+and minimal-validation permissions from D186 persist; all scientific constraints
+and the final user mainline choice remain.

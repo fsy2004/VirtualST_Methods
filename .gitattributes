@@ -415,3 +415,9 @@ src/virtualst/method_construction_20261016/** -text whitespace=blank-at-eol,-bla
 tests/method_construction_20261016/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
 protocols/method_construction_20261016/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
 knowledge/research_hub_20261016/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve the exact executed query-pilot source before the CLI-only repair.
+archive/20261017_query_pilot_v001_executed/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve the actual Windows CLI failure transcript without CRLF rewriting.
+experiments/QUERY_PILOT_20261017/*.txt whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol

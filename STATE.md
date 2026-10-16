@@ -1,46 +1,36 @@
 # Current state
 
-2026-10-17 / PLAN5.84 / D185. SOURCE_ACCEPTED; REAL_FALSIFIER_PROPOSED_UNRELEASED.
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; sole hub
-01a145d0-f937-7571-b3d7-f61a4ccacfa7. HUB_V001 transfer is complete; predecessor
-stopped. Method V009 and all delegates frozen/standby; literature v004 frozen.
-Registry remains authoritative; do not create another child for this event.
+2026-10-17 / PLAN5.85 / D187. REAL_QUERY_PILOT_NEGATIVE_VERIFIED; NEXT_METHOD_CONSTRUCTION.
+Sole hub01a145d0-f937-7571-b3d7-f61a4ccacfa7, sole repository VirtualST_Methods.
+Direct userD186 authorizes minimumvalidation, sustainedprojectwork and necessary
+downloads/installations; earlier UNRELEASED/source-only limits are superseded.
+Finalscientificmainline/modelrouting/evidenceconstraints remain. No ordinary
+phase approvals; no new publicrelease/externalcontact/automation requested.
 
-Completed minimal release/adapter/CLI and pilot source accepted at
-knowledge/research_hub_20261016/query_pilot_intake_v005.json.88constructed checks
-passed55.3041261s wrapper,0errors/failures/skips;20source/test/DRAFT and old28
-pins unchanged. Independent focused recheck found no scoped material defect on
-matching pins; all4originalfindings plus prior mean-row/final-provider regressions
-closed. No full-suite rerun or generic audit is pending.
+One actual config547f344c numerical engine COMPLETE; terminalCLIexit1 occurred
+after savedresult dueMappingProxyTypeJSONsummary. Preserved actual_run01, no
+retry/refit. Independent directrawcount/ID/query recomputation matchesprimary/raw
+metrics<=1.7053e-13;23input/archive34/seal107pins,6models48fields and304/67/189
+populationsverified. Manifest manifests/query_pilot_development_20261017.json.
+PrimaryMSE Qmu34.40325/constant22.37099/calib114.61143/additive162.08654/
+pairouter239.59955;pairlosesbothcontrolsall4sources. Stopthisfixedcandidate,
+no parametertuning/endpointrescue. Fitting/evalquerymagnitudes differ, causeunknown.
+Headmax_steps100/gradient.0728269, snapshot22.938s/RSS450.5MB/output1,518,793B.
+Ledger7realfitinvocations/35objects/1540AdamW+100newArmijo+16FW; sourcegroups
+not proved patients, all8adaptive. Alloldernegative/mixedoutcomes unchanged.
 
-Concrete proposed config: experiments/QUERY_PILOT_20261017/proposal_config_v001.json
-SHA547f344c1841703f799e690fbf0781753b9e97c0301e9d504a2359eed9657c2f.
-19localtransitivesourcepins/23inheritedinputpins17,533,177B; metadata-only check
-confirms304occupied/67fit/189evaltiles, A1 no RNA. Real payload byte hashes are
-inherited and not yet revalidated. Protocol QUERY_PILOT_FALSIFIER_20261017_v001.md.
-Explicit actual kind/one invocation/no retry/exclusiveoutput,1CPU/1800s/300sstage/
-3GiBRSS/256MiB. Seven fitting objects/tencomponents,48fields before E-H truth.
-Current scope stops at source+concrete preparation: actual verifier/claim/decode/
-fit/configSHA approval remain UNRELEASED. Next is the user's concrete release
-choice for this one local test; no new material resource is required.
+CLI-onlyV002repair closed:2redregressions/4greenchecks, no full88rerun orrealfit.
+Old34executedsourcefiles archived byteexact beforepatch; originalconfig is not
+repinned. New receipt knowledge/method_construction_20261016/query_pilot_v001/
+cli_fix_v002/completion.json. MethodV009 nowowns fiveNEWquery_sampling_v001 source/test/protocol/knowledge/work
+prefixes afterrepair; allpilotfiles frozen. Literaturev005 finiteprimaryreadingactive;
+allv001-v004frozen. Criticaloriginalmath delegate finalizing graph-endpointRB/modelassisted sampling
+mechanism; no finalmainline selected. Implementable prototype
+and necessaryconstructedchecks precede NEW finiteprospectivetest; no broadrescue.
 
-Fixed6gene unit sums/4x4origin0/internal cardinal bidirectional query remain.
-Input H&E plus retained catalogue C; QC ancestry unresolved/exactIDjoins.
-Commonfull768Dmeans/PCA8query/fivearms/max0rawdiagnostics; sourceequalMSE with
-offset/centered decomposition. Raw82columns are redundant by symmetric geometry.
-Finite100steps do not certify stationary/correct conditional means. Test direct
-query utility vs calibration/additive, no coherent-law/contact/H-onlyselection/
-independentpatient claim or arbitrary useful-effect cutoff.
-
-Actual scientific ledger unchanged6invocations/28fits/1540AdamWupdates+16FW on
-same8adaptive cases. Preserve teaching/precision negatives, mixedmass allocation,
-failedcoarse and fine2.131%exploratory; compiled source unfit/no config. Prior
-42/32checks remain separate. Final scientific mainline remains user-reserved.
-
-Private sync basea6cdb309a01138e8ea521fc13bf8b54c49bfc51d/tree6cd75269
-completed28files; receipt private_sync_v004.json. Resolve the completed sync of
-this D185/source/proposal snapshot from liveGit/API and the stable actual receipt
-work/research_hub_20261016/latest_private_sync.json; dated base is not currenttip.
-No git add-A.
-Routine6.1-sol/ultra; key new-direction6-astra/ultra only/no fallback/root runtime
-unattested. No newdata/weights/install/server/CRC21.9GB/automation/externalcontact.
+AllidentifiedVirtualSTchats now existing26itemcustomsidebarsection24e5a793-f3cd-
+4b58-813a-5197171c5776; savedlocalproject creation unavailable in currenttools.
+Futurecontinuations preserveonehub/workerroles and thisgroup. No newcompaction
+event observed. StableactualGitreceipt work/research_hub_20261016/latest_private_sync.json;
+base72dd9a0, D186/D187/run/CLI/archive pending inspectedsmalltextsync.
+Routine6.1-sol/ultra; onlykeyoriginalmath6-astra/ultra; nofallback/rootunattested.

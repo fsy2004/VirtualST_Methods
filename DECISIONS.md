@@ -1971,3 +1971,78 @@ completed scoped private synca6cdb309/tree6cd75269; source/D185/proposal awaitin
 next inspected text-only sync. OldDECISIONS exact bytes preserved with recoverable
 pre_D185_20261017 backup and this UTF8/CRLF append. No newdata/weights/install/
 server/CRC21.9GB/wetlab/automation/externalcontact/systemmemory write.
+
+
+## D186 / 2026-10-17 / User releases minimal real validation and sustained authorized development
+
+Direct current user approves continuing the prepared minimal validation and
+project, grants necessary download/install permissions and asks all VirtualST
+chats grouped in project sidebar; all earlier scientific requirements remain.
+No repeated routine phase/resource approval is required within this authority.
+Final scientific mainline stays user-owned; no new automation, external contact
+or public release was requested. Sidebar organization is an independent app task.
+
+Release exact previously reviewed config547f344c1841703f799e690fbf0781753b9e97c0301e9d504a2359eed9657c2f
+for ONE actual_scientific invocation, unchanged19source/23inputpins, fivearms,
+fixed6gene/4x4origin0/cardinalbothdirections/population/primary/raw/decomposition.
+Root owns only exact actual_run01 output; method source packet remains frozen.
+Prospective receipt manifests/query_pilot_development_20261017_release_v001.json
+is written before byte verification/decoding/fitting. ActualCLI verifiespins,
+claims exclusiveoutput, consumes oneattempt and preserves prediction-before-truth.
+No A1RNA, outcome-guided retry/parameter/ROI/gene/endpoint rescue. Internal budget
+1800stotal/300sstage/1CPU/3GiBRSS/256MiB unchanged; external1860swatchdog includes
+startup and only bounds hungnativecalls, grants no scientificbudget extension.
+No install/download needed for this already prepared local test. Actual numerical
+result/cost/failure unknown until invocation finishes; source checks are reused.
+
+After the finite result, preserve all failures and use its actual bottleneck to
+continue substantial method construction. Ordinary slice completion is not a
+project stop. Scientific ledger before invocation remains6calls/28fits/1540AdamW
+updates+16FW; record actual new fits/mean-Armijo steps with their own optimizer
+type, never silently add them as AdamW. DECISIONS historical bytes preserved.
+
+
+## D187 / 2026-10-17 / Preserve negative fixed-query result and continue changed method construction
+
+One actual invocation config547f344c completed its numerical engine and saved
+ACTUAL_COMPLETE before CLI summary JSON serialization failed with MappingProxyType.
+Process exit1/outer23.8902921s remain recorded; do not relabel process success.
+Independent direct7gzip6column/exactID/native4x4origin0/cardinal query recomputation
+matches every primary/raw source metric <=1.7053e-13.23inputpins/archive34/
+107sealedartifacts/6modelIDs48fields and E-H postseal order verified.304occupied/
+67fit/189eval/781Hfit/777countfit rows unchanged; A1RNA never opened. Finalself-
+inclusiveoutput1,518,793B/219,830Bresult; snapshot22.9380582s/RSS450510848B,
+7returnedfits/10learnedcomponents/100meanArmijoacceptedupdates. Headmax_steps,
+gradient.072826909; no stationarity/correctconditionalmean proof.
+
+PrimarysourceequalMSE meanproduct34.40324797/constant22.37099148/calibration
+114.61142767/additive162.08654148/pairouter239.59954691. Pairouterlosesboth
+calibrationandadditive inall4sources;primarydelta+124.98811923/+77.51300543.
+Offsetandcentered errorsalsoworse. Stop expansion ofthisfixedpairoutercandidate
+underitsprospective rule, no lambda/steps/rank/ROI/panel/endpointrescue.
+Fittingquerysource means9.4853/2.04494/3.03304 vs eval.12966/.30628/.006144/.09004
+establish observed magnitude/sparsitydifferences only, no globalcapture/QC or
+biologicalcause. No H-information/covariance impossibility or clinicalclaim.
+
+Exact executed34source/test/config/protocol files archived BEFORE minimalCLI
+repair; .gitattributes preservesrawarchivebytes. V002onlyfixes recursiveJSON
+conversion of printedsummary;2new nestedMappingProxy regressionsfail beforefix,
+4affectedCLIchecks pass afterward1.8327819s/no realfit or full88rerun. Original
+sourcecompletion andconfig remain historical, not silentlyrepinned tofixedCLI.
+Actual_run01 bytes unchanged. Resultmanifest/recheck/sourcepins remain traceable.
+
+Ledger now7realmodelinvocations/35fittedobjects/1540oldAdamWupdates+100NEWmean
+Armijoupdates+16FW; optimizer types staydistinct. This actualnegative and all
+priornegatives/mixed outcomes retained. User D186 permits sustainedminimum
+validation/methodconstruction and necessarydownload/install, no repeatedordinary
+approval. Criticaloriginalmath and finiteprimaryv005reading develop a changed
+querylearning/explicitmolecularassistance mechanism; sourceprototype next, no
+finalmainlinechoice. LowdimfullSTtotals are oracle inputs, not cheapmeasurements;
+sampling must charge uniqueendpoints and use genuine designratherthaniidspotCI.
+
+Sidebar toolreadback: all20VirtualSTchats identified within recent50 plus retained
+history grouped in existing26itemcustomsection24e5a793-f3cd-4b58-813a-5197171c5776.
+No savedlocalVirtualSTproject exposed and no localprojectcreate tool; don'tcall
+customsection a registeredproject. Future readycontinuations reuse thisgroup.
+CanonicalhistoricalDECISIONS bytes preserved; no systemmemory/publicrelease/
+externalcontact/automation action. Continue substantial methodwork afterthisslice.

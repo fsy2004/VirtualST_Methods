@@ -1,0 +1,139 @@
+{
+  "schema": "virtualst.query_pilot.actual_user_release.v1",
+  "status": "RELEASED_ONE_INVOCATION_NOT_YET_STARTED",
+  "authorized_utc_recorded": "2026-10-16T18:41:46.439922+00:00",
+  "authority_thread": "01a145d0-f937-7571-b3d7-f61a4ccacfa7",
+  "authority": "Direct current human user explicitly approves continuing the prepared minimal validation and ongoing project, including necessary downloads/installations; all earlier scientific requirements remain.",
+  "configuration": {
+    "path": "experiments/QUERY_PILOT_20261017/proposal_config_v001.json",
+    "bytes": 81025,
+    "sha256": "547f344c1841703f799e690fbf0781753b9e97c0301e9d504a2359eed9657c2f"
+  },
+  "protocol": {
+    "path": "protocols/QUERY_PILOT_FALSIFIER_20261017_v001.md",
+    "bytes": 7235,
+    "sha256": "3e9565809a0e1a4392d8d64a5486c9538682ef6ce77606b300ee9aacf0800ae2"
+  },
+  "base_source_commit": "72dd9a0aee5c0de0478ad46dcc2dca3027a1d637",
+  "source_pins": [
+    {
+      "path": "src/virtualst/__init__.py",
+      "bytes": 83,
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/cohort.py",
+      "bytes": 15722,
+      "sha256": "2717871936f8a41c587f93a4844030b8bdf5815ab65b1b6158278a38827faa02"
+    },
+    {
+      "path": "src/virtualst/data.py",
+      "bytes": 8307,
+      "sha256": "fb95273be3feb02a1f6f150148cd3a22e760f182ad9ff64d7c6bb065ba55bc67"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/__init__.py",
+      "bytes": 84,
+      "sha256": "968d0e766f1ffb07e8f74cf5598826c1224bbb6baab46b741b1fcf3a12ab14e9"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/direct_query/__init__.py",
+      "bytes": 79,
+      "sha256": "7ca0a1d123f2ab11c7af3ef200080f8342acc24ae25d943883385a4d1814ec22"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/direct_query/query.py",
+      "bytes": 22167,
+      "sha256": "e4af37836fc81d8bc1c7bc45f50922e96b0eeb54bee32a377f73bd76f4fdf326"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/direct_query/ridge.py",
+      "bytes": 19113,
+      "sha256": "3cee86c1de40a2c50c4722b0e602acf3b3ea1fe3c1434db84d851abf94c2aa5d"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/mean_bridge.py",
+      "bytes": 18989,
+      "sha256": "d5b7e78048c388c207825a7c182414f47159e91ed21580fd62956b08c5c717b3"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/__init__.py",
+      "bytes": 84,
+      "sha256": "3c4522e91170811b83a0482af52bfb0f4d2556b2647475e068db9d5cefcd2e57"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/__main__.py",
+      "bytes": 2219,
+      "sha256": "b16d1fbfe887b36168067913eb4681784d2bbcbe53f833ac49edc3d4d63ff5ee"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/barrier.py",
+      "bytes": 14514,
+      "sha256": "d2bd639ffbdf8d154f7529921f485dd13f2a8fa4891c7fe4d3c72cb10996bf43"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/contract.py",
+      "bytes": 22427,
+      "sha256": "cac0c94ff4681f7a12dcd6fa7fadc1b8e7afeb666ab02d29b5bae3350e43bb99"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/learning.py",
+      "bytes": 28356,
+      "sha256": "eaf81fac4df26f5520877b3e4904fa042fa566b24a64ce6bdbfb346c0fe6eae0"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/metrics.py",
+      "bytes": 13111,
+      "sha256": "d781bf6652ac3d935315ac9b99f9e5ef7c484625894bf7a97ccd33e2f785c207"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/real_adapter.py",
+      "bytes": 12852,
+      "sha256": "edf4c555d1f1b5c0cb865ff453be72fe805d48f9cfaafa004a30de9b83b2106f"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/release.py",
+      "bytes": 23106,
+      "sha256": "9ddf1b9afe4a551a7335c3e7cc376268170df8c11895d65ce44e9067a097a016"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/runner.py",
+      "bytes": 36951,
+      "sha256": "db1a953ad8228cb0869f7470e389f09005f0e84e95764efe8993e69a52447f63"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/training.py",
+      "bytes": 13824,
+      "sha256": "db120b8666775afae54c6ad82c71f9e3e33abcd8e8e39578214548ea34395208"
+    },
+    {
+      "path": "src/virtualst/observation.py",
+      "bytes": 5882,
+      "sha256": "119dd3464a6cb2ed4e5bf780cfffe9946f2db0712515bf8cf0c627b0eca2d2e3"
+    }
+  ],
+  "output_dir": "work/method_construction_20261016/query_pilot_v001/actual_run01",
+  "owner": "central_hub",
+  "one_invocation": true,
+  "retry_allowed": false,
+  "prediction_before_truth": "six model IDs/48 fields before E-H numeric providers; A1 RNA absent",
+  "scientific_options_unchanged": true,
+  "no_parameter_or_endpoint_search": true,
+  "new_dependencies_needed": false,
+  "outer_watchdog_seconds": 1860,
+  "watchdog_boundary": "includes interpreter start; protects against a hung native call; grants no extension to internal1800s scientific budget",
+  "historical_ledger_before": {
+    "real_invocations": 6,
+    "fitting_objects": 28,
+    "AdamW_updates": 1540,
+    "Frank_Wolfe_expansions": 16
+  },
+  "continuing_authority": {
+    "necessary_minimal_validation": true,
+    "ongoing_method_construction": true,
+    "necessary_downloads_and_installations": true,
+    "project_sidebar_organization": true,
+    "final_scientific_mainline_user_retained": true,
+    "no_new_automation_or_external_contact_requested": true
+  }
+}

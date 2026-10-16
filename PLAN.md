@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version5.84,2026-10-17 / D185. QUERY_PILOT_SOURCE_ACCEPTED; REAL_FALSIFIER_PROPOSED_UNRELEASED.
+Version5.85,2026-10-17 / D187. REAL_QUERY_NEGATIVE_VERIFIED; CHANGED_METHOD_CONSTRUCTION.
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Mandate
 USER_RESEARCH_PROMPT.md; latest principles in protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English AI retrieval records. Explicit model routing:
@@ -36,7 +36,7 @@ No diagrams/PDF presentation needed. Ordinary authorized work/private sync proce
    one authorized fresh continuation chat; explicit workflow in
    docs/agents/continuation.md. No invented context percentage or background hook.
 
-## L2 — Constructed lineage and computational objects
+## L2 — Constructed lineage and computational objects (historical foundations)
 
 **Molecular teaching for data-efficient VirtualST:** an image-conditioned latent
 tree over native supports, exactly marginalized count emissions, and out-of-source
@@ -81,57 +81,60 @@ with14prior checks, as a strong mean comparator.0.4negative and0.6mixed real out
 are preserved: best0.6primarygain0.390%, secondaryerrorsworse/E1worse/allheads, no
 uniqueimplicitincrement. Do not resume smallheadtuning or enlarge their benchmark.
 
-## L3 — Current concrete frontier / D185
+## L3 — Current concrete frontier / D187
 
-Sole hub01a145d0-f937-7571-b3d7-f61a4ccacfa7 accepted the V009 stopped-writer
-source packet. Actual hub event HUB_V001 is fully transferred; do not create a
-duplicate continuation. Method01a145ce-2c57-7ac0-8b9a-6069a1b17b67 and its
-delegates are FROZEN/STANDBY for concrete repair only. Literature v004 stays frozen.
-Source intake: knowledge/research_hub_20261016/query_pilot_intake_v005.json.
+Direct userD186 approves the prepared realtest, sustainedminimumvalidation and
+methoddevelopment, necessarydownloads/installations, and sidebarorganization.
+No repeatedordinaryphaseapproval. Finalscientificmainline/modelpolicy/source-
+evidence/failurepreservation remain; no newwetlab/automation/externalcontact/public
+release was requested. Onehub01a145d0-f937-7571-b3d7-f61a4ccacfa7 owns canonical/
+Git. MethodV009 owns only fiveNEW query_sampling_v001 prefixes; literature owns
+threeNEW v005_conditional_allocation prefixes. All completed packets frozen.
 
-The complete minimal release/real_adapter/CLI and shared engine now exist. One
-settled88test invocation passed55.3041261swrapper/54.399sunittest, zero errors/
-failures/skips;20source/test/DRAFT pins and28oldfrozenfiles unchanged. An
-independent focused reviewer found no scoped material defect on matching start/
-end pins, including the original4findings,2retainedregressions and production
-path. Reuse this exact-version evidence; do not restart a generic audit loop.
-Prior42 and32 remain separate earlier evidence, not a unified scientific test.
+Actual fixedquery config547f344c numerical engine COMPLETE and independently
+recomputed from7rawgzip/exactIDs/cardinalquery. Metricdifference<=1.7053e-13;
+23input/archive34/seal107pins/6models48fields and304/67/189populations exact.
+Process exit1 occurred AFTER savingresult dueCLI summary MappingProxyTypeJSON;
+retained, not relabelledsuccess. CLI-onlyv002fix/2red/4greenchecks, norefit/full88
+rerun; original executedsource archivedbeforepatch. Resultmanifest:
+manifests/query_pilot_development_20261017.json. Primary MSE Qmu34.40325/
+constant22.37099/calib114.61143/additive162.08654/pairouter239.59955. Pairouter
+loses calibrationandadditiveall4sources; STOP thisfixedcandidate, norescuegrid.
+Headmax_steps100/gradient.0728269; source/assay/meanfamily limits remain. Observed
+fit/evalquerymagnitudes differ; causeunknown. Ledger7calls/35objects/1540oldAdamW
++100newmeanArmijo+16FW. Alloldernegative/mixed results and adaptive8cases retained.
 
-Fixed unit sums A=CXCL9+CXCL10, B=CD3D+CD3E+CD8A+CD8B, original integer4x4
-tiles/origin0/internal Manhattan1 edges both orientations/fixed denominator.
-Input H&E PLUS provided retained catalogue C; unresolved upstream selection/QC,
-exact ID joins, no physical contact/MAR/whole-tissue/H-only selection claim.
-A1 remains CD3E-unavailable with no count input. B-D fit/E-H adaptive evaluation;
-304occupied/67fit/189evaltiles are coverage, not independent patients.
+NEXT CONSTRUCTION: graph-endpoint Rao-Blackwellized model-assisted fixedquery
+reconstruction, explicitly sparseRNA-assisted rather than H-only forecasting.
+The same numeric T=mean_e (A_iB_j+A_jB_i)/2 has a new finitepopulation/design
+inferential contract. Draw m=min(2,M) undirectededges SRSWOR, revealonlynative
+endpointunion S sixgenes; count actualuniqueendpoints, notmedges. FixedHhelperb.
+Average theordinarydifference estimate over everypossiblem-edge samplewiththe
+sameobservedS. Weightsalpha_e(S)/m yield design-unbiased T reconstruction and
+variance<=plainPPI usingSAMEb/S/cost. Fourcycle ambiguity can givestrictgain.
+KnownRaoBlackwell/modelassistedsampling foundations are credited, notnewtheorems.
 
-Common full768D fit-only standardized two-softplus means, query-only PCA8,
-Q_mu/constant/calibration/additive/pairouter5arms, lambda1, common finalmax0 and
-raw diagnostics remain fixed. Bidirectional edges imply equal left/right pools
-and symmetric pairouter;2/18/82rawcolumns are not independent ranks/directions.
-Report source-equal MSE and exact offset/centered decomposition. This finite
-identity-softplus objective is strict-convex;100steps do not prove stationarity
-or correct conditional covariance. Preserve actual solver status/gradient/steps.
+Trainb=Xtheta with sourceequal/ROIuniform exactdesignrisk C_RB andfixedL2,
+using centereddesignrows andaugmentedlstsq. ComparemolecularonlySRS/RB, sameb
+ordinaryPPI, PPIwithitsownC_SRSlearner, andstrongdirectconditionalqueryregression
+withidenticalH/S/observedcounts. No hiddenfulltruth, sampleadaptivecoefficientbias,
+iidspotCI or cheapfullSTtotal claim. Unclippedestimator definesunbiasedness and
+varianceidentity; anymax0diagnostics separate. No outofsourcevarianceguarantee
+forseparatelylearnedhelpers. No physicalassaycost measured by retrospectivecounts.
 
-The concrete UNRELEASED proposal is
-experiments/QUERY_PILOT_20261017/proposal_config_v001.json,
-SHA547f344c1841703f799e690fbf0781753b9e97c0301e9d504a2359eed9657c2f.
-It binds19localtransitivesourcefiles/23inputfiles17,533,177B from inherited pins;
-metadata-only checks reproduce the fixed304/67/189population. Real count/cache
-payloads were not opened/hashed, no actual verifier/output claim/fit occurred.
-Protocol: protocols/QUERY_PILOT_FALSIFIER_20261017_v001.md. One local invocation,
-seed20261017/float64/1CPU/100acceptedsteps/1800stotal/300sstage/3GiBRSS/256MiB;
-no retry or search. Six modelIDs/sevenfits/tencomponents and48fields before E-H;
-actual scientific counters/accepted updates are charged, fixture tests are not science.
-CLI timing includes verification/claim/imports, excludes interpreter startup.
+Current authorized method slice is fullgenericgeometry/typedobservation/inference/
+design-risklearning/persistence plus meaningfulconstructedchecks under
+query_sampling_v001. Critical6-astraoriginalmath note is being finalized under
+work/research_hub_20261016/next_original_math_v001.md; routineV0096.1-solsource
+construction alreadyactive. Finitev005primaryreading checksS2-omics, established
+sampling/PPI andonlynecessaryconditional-allocationbackup; no broadreviewqueue.
+After minimumsourceclosure, fixactualHfeaturecompiler/strongcontrol/cost/roles
+andNEWfiniteprospectivevalidation underD186authority. Ordinarysliceisnotstop.
 
-Next concrete user choice: release this single actual-data falsifier beyond the
-current source-only/preparation scope, or defer it. No new data/weights/install/
-server/CRC/automation/resources are needed. Source closure is accepted; actual
-execution/configSHA approval is NOT granted by this plan. Final mainline remains
-user-reserved. Interpret primary loss vs calibration, pair increment vs additive,
-source patterns and cost; do not invent a useful-effect percentage or rescue an
-outcome with new endpoints/ranks/panels/steps/ROIs. This tests direct query utility,
-not coherent-law superiority or independent confirmation.
+Sidebar existingcustomsection24e5a793-f3cd-4b58-813a-5197171c5776 contains26items
+includingallidentifiedVirtualSTchats inavailablelisting. No savedlocalVirtualST
+project or projectcreate tool is exposed; don'tfake registration. Futureactual
+compaction mustpreservethisgroup andonehub/worker topology. No neweventobserved.
 
 ## Evidence and recovery
 

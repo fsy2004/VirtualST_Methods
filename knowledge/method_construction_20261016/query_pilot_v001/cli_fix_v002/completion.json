@@ -1,0 +1,123 @@
+{
+  "schema": "virtualst.query_pilot.cli_serialization_fix.v002",
+  "created_utc": "2026-10-16T18:49:16.153154+00:00",
+  "status": "CLOSED_AFFECTED_CLI_CHECKS_ONLY_WRITERS_STOPPED",
+  "owner": "01a145ce-2c57-7ac0-8b9a-6069a1b17b67",
+  "hub": "01a145d0-f937-7571-b3d7-f61a4ccacfa7",
+  "scope": "Only __main__.py/test_cli.py plus new cli_fix_v002 evidence; no canonical/Git writes",
+  "cause": "Completed engine returned immutable release_identity; direct CLI json.dumps raised TypeError after result persistence.",
+  "repair": "Reuse existing stdlib release._plain recursively on the printed summary only; result status, numeric counters, verifier/claim and single engine call semantics unchanged.",
+  "original_actual_stderr": {
+    "path": "work/research_hub_20261016/query_pilot_actual_v001.stderr.txt",
+    "bytes": 1429,
+    "sha256": "b4cc2657d0b08f00cc14c6c1b7c71de3165b215940ea6c5342cfaadaad0971af"
+  },
+  "archive_manifest": {
+    "path": "archive/20261017_query_pilot_v001_executed/snapshot_manifest.json",
+    "bytes": 11597,
+    "sha256": "55123ad6bc8e780d9c5bd3cc05167f63a07d49cf5f29b68ade9d6fcf52d9aac4"
+  },
+  "previous_code_test_archive_mapping": [
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/__main__.py",
+      "bytes": 2219,
+      "sha256": "b16d1fbfe887b36168067913eb4681784d2bbcbe53f833ac49edc3d4d63ff5ee",
+      "archive_path": "archive/20261017_query_pilot_v001_executed/src/virtualst/method_construction_20261016/query_pilot_v001/__main__.py"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_pilot_v001/test_cli.py",
+      "bytes": 1869,
+      "sha256": "50aa0fd5168b9d96af0bc878d7185409ccaa31a172901e5b8b634f66fd739923",
+      "archive_path": "archive/20261017_query_pilot_v001_executed/tests/method_construction_20261016/query_pilot_v001/test_cli.py"
+    }
+  ],
+  "current_code_test_pins": [
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/__main__.py",
+      "bytes": 2235,
+      "sha256": "aa2564531cb5893b322b8068c92664e3bfdc9c9ab6159bcab161c023a8a0f0cf"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_pilot_v001/test_cli.py",
+      "bytes": 4253,
+      "sha256": "668628126039fac0cfed3f634b774a1c9da33bd5f507877d6ae02a520ff74244"
+    }
+  ],
+  "original_completion_preserved": {
+    "path": "knowledge/method_construction_20261016/query_pilot_v001/completion_v001.json",
+    "bytes": 14305,
+    "sha256": "cde0d5c48e45dc161fd8b31f492a93bfc831f6484378e6d0887faf6dac8ed482"
+  },
+  "regression_red": {
+    "command": "PYTHONPATH=src python -X utf8 -m unittest discover -s tests/method_construction_20261016/query_pilot_v001 -p test_cli.py -k CompletedRunCommandLine -v",
+    "tests": 2,
+    "errors": 2,
+    "exit_code": 1,
+    "expected_failure": "TypeError: Object of type mappingproxy is not JSON serializable",
+    "log": {
+      "path": "work/method_construction_20261016/query_pilot_v001/cli_fix_v002/red_nested_mapping.log",
+      "bytes": 4516,
+      "sha256": "c37ac545b7f54121798609b6e1dfa9c3ae65be33ca8ad78a8c4a532f6302c3f3"
+    }
+  },
+  "checks_green": {
+    "command": "PYTHONPATH=src OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python -X utf8 work/method_construction_20261016/query_pilot_v001/cli_fix_v002/check_cli_fix.py",
+    "tests": 4,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "wrapper_seconds": 1.8327818999969168,
+    "unittest_seconds": 1.544,
+    "exit_code": 0,
+    "covered": [
+      "complete summary nested immutable mapping JSON + exit0",
+      "incomplete fixed-population summary JSON + exit1",
+      "default/help no numeric imports",
+      "incomplete/unapproved action no numeric imports"
+    ],
+    "engine_in_regressions": "stubbed module with Mock; exactly one call asserted per case; no numerical engine loaded or scientific fitting",
+    "log": {
+      "path": "work/method_construction_20261016/query_pilot_v001/cli_fix_v002/green_cli.log",
+      "bytes": 760,
+      "sha256": "9e7f5ef70268764d2b2c3b38eb3ec24cd2c78f4fc2968213367c6565ba869f0a"
+    },
+    "summary": {
+      "path": "work/method_construction_20261016/query_pilot_v001/cli_fix_v002/check_summary.json",
+      "bytes": 1453,
+      "sha256": "440bc3b712260251388fa066fe02275784273e54e3a3b8d9596e4db964202606"
+    },
+    "script": {
+      "path": "work/method_construction_20261016/query_pilot_v001/cli_fix_v002/check_cli_fix.py",
+      "bytes": 3510,
+      "sha256": "5b8815134c24018f6534b40f36938b61cc75ac8fd8a2f82d08c78d81226b0731"
+    },
+    "diff": {
+      "path": "work/method_construction_20261016/query_pilot_v001/cli_fix_v002/final_diff.patch",
+      "bytes": 4794,
+      "sha256": "868b04e6f7e510628381967ce9a5ec7c9bd77dae604d55d9e26aec195d90b32c"
+    },
+    "git_diff_check": "PASSED"
+  },
+  "preservation": {
+    "executed_archive_files": 34,
+    "unchanged_executed_live_files": 32,
+    "prior28_unchanged": true,
+    "actual_run01_metadata_unchanged": true,
+    "actual_run01_contents_opened": false,
+    "baseline": {
+      "path": "work/method_construction_20261016/query_pilot_v001/cli_fix_v002/baseline_state.json",
+      "bytes": 14652,
+      "sha256": "d34e27f3af195ba097779be30eca708c8b44f129a08d8962d2c4e4fb76322142"
+    },
+    "full88suite_rerun": false,
+    "actual_run_or_fit_repeated": false,
+    "actual_output_or_old_config_rewritten": false
+  },
+  "review": {
+    "kind": "read-only delegated focused diff/source review; no tests/data writes",
+    "agent": "/root/cli_fix_review",
+    "status": "NO_MATERIAL_ISSUE_REPORTED_ON_SETTLED_TWO_FILE_DIFF"
+  },
+  "limits": "This CLI repair does not change or reinterpret the persisted scientific result. Original547f344c config binds archived executed source, not repaired current CLI; it is never retried or silently repinned. Hub owns result interpretation and future prospective source/config decisions.",
+  "writers": "Root and delegated reviewer stopped after this new receipt; waiting only for concrete further dispatch."
+}

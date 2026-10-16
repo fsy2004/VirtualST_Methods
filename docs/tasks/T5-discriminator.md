@@ -1,18 +1,20 @@
 # T5-discriminator
 
-D185 / PLAN5.84. Query-pilot source complete/frozen/accepted.88constructed tests
-passed; independent focused review has no scoped material finding. Original4
-issues and mean-row/final-provider regressions closed. No further audit/suite
-pending. Evidence: knowledge/research_hub_20261016/query_pilot_intake_v005.json.
+D187 / PLAN5.85. Exactfixedquery actualrun completeandnegative, independent
+rawcount recheck<=1.7053e-13. Pairouter239.59955 vs114.61143calibration, all4
+sourcesworse; stopthiscandidate. After-saveCLIexit1preserved, printbugfixed4
+affectedchecks/no scientificrefit. Ledger7calls/35fits/1540AdamW+100Armijo+16FW.
+Manifest manifests/query_pilot_development_20261017.json. Alloldfailures retained.
 
-Concrete unreleased config experiments/QUERY_PILOT_20261017/proposal_config_v001.json
-SHA547f344c1841703f799e690fbf0781753b9e97c0301e9d504a2359eed9657c2f,
-19localcodepins/23inputpins17,533,177B. Metadata304/67/189population verified.
-Read protocols/QUERY_PILOT_FALSIFIER_20261017_v001.md. Next user choice is release
-of this one local1CPU/1800s/3GiB/256MiB/no-retry actual test; current source-only+
-preparation scope has not granted actual numeric decode/fit/configSHA approval.
+DirectD186userpermits continuousminimumvalidation/methodconstruction/necessary
+downloads/installations; no ordinaryapproval pending. Currentverticalslice:
+V009 fiveNEWquery_sampling_v001 prefixes implement endpointunionRaoBlackwell
+difference estimator, exactdesign-risklearner, typedlimitedobservations/persistence
+andmeaningfulconstructedchecks. Criticalmath note finalizing; finiteprimaryv005
+reading active. No oldpilot/source/CLI edits, no realfit inthissourcework.
 
-Preserve6gene fixed query/A1unavailable/B-Dfit/E-Hadaptive/catalogueC/exactjoins.
-Direct query utility vs calibration/additive; no law superiority/contact/independent
-patient claim. Scientific ledger6calls/28fits/1540updates+16FW unchanged. No new
-resources/mainline/automation. Method/literature frozen, single hub ownership.
+Then fixactualHfeaturecompiler/samemolecularbudgetstrongcontrols/roles/cost and
+NEWfiniteprospectivevalidation. ExplicitRNA-assistedfixedquery reconstruction,
+not H-onlyforecaster/independentpatients/cheapfullSTtotal/iidCI/physicalassayclaim.
+Sourceequalrealrisk and exactuniqueendpointcost must decideusefulness. No
+scientificmainline selected; ordinaryslicecompletion isnot projectstop.

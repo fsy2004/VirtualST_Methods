@@ -114,3 +114,24 @@ UNRELEASED. No actual numerical intake/fit/configSHA approval follows from sourc
 acceptance. Protocol QUERY_PILOT_FALSIFIER_20261017_v001.md defines the one local
 finite test; user retains release/finalmainline/material choices. Keep source
 packet frozen while waiting; any real invocation must charge true fitting work.
+
+
+D186 CURRENT USER AUTHORIZATION: exact config547f344c real invocation is now
+RELEASED by direct user; earlier UNRELEASED paragraphs are dated D185.
+See manifests/query_pilot_development_20261017_release_v001.json. Continue
+minimum validation and substantial method work after the finite result;
+necessary downloads/installations and project-sidebar organization are
+authorized. No repeated ordinary approvals. All scientific constraints,
+model routing, preserved failures and final user mainline choice remain.
+
+
+D187 CURRENT: config547f344c actualnumericalrun COMPLETE/independentlyverified,
+CLIexit1after-save preserved/printbug nowfixedwithoutrefit. Pairouterprimary
+239.59955 vs114.61143calibration/all4worse; stopthiscandidate. Ledger7/35/
+1540AdamW+100Armijo+16FW. Read STATE/resultmanifest beforeacting; priorD185
+UNRELEASED and source-only restrictions are historical afterdirectD186approval.
+Next changedmethod construction proceeds undercurrentuserpermission, finalmainline
+stilluser-owned. Preserve executedarchive34files and oldsourcecompletion; don't
+retryorre-pin oldconfig. MethodCLIrepairclosed4affectedchecks; v005literature and
+criticalnewmathactive. No newcompactionevent/duplicatehub. Sidebarregistryrecords
+oneexisting26itemcustomgroup; don'tclaimlocalprojectregistration.

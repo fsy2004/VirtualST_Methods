@@ -25,7 +25,7 @@ def main(argv=None):
     # This import and verification use only the standard library. No numerical
     # library, archive header or count stream is inspected before complete pins.
     invocation_started=perf_counter()
-    from .release import verify_actual_release
+    from .release import verify_actual_release, _plain
     try:
         release=verify_actual_release(args.config,args.expected_config_sha256)
         release.claim_output()
@@ -37,9 +37,9 @@ def main(argv=None):
     except Exception as error:
         print(type(error).__name__+': '+str(error),file=sys.stderr)
         return 1
-    print(json.dumps({'status':result['status'],'release_identity':result['release_identity'],
+    print(json.dumps(_plain({'status':result['status'],'release_identity':result['release_identity'],
         'scientific_fit_count':result['costs']['scientific_fit_count'],
-        'accepted_optimizer_updates':result['costs']['scientific_optimizer_updates']},sort_keys=True))
+        'accepted_optimizer_updates':result['costs']['scientific_optimizer_updates']}),sort_keys=True))
     return 0 if result['status']=='ACTUAL_COMPLETE' else 1
 
 

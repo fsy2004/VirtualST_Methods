@@ -1,61 +1,39 @@
 # Current state
 
-2026-10-17 / PLAN5.94 / D197. JOINT_ACTUAL_RUNNING_ONCE; HUB_V003_READY_SUCCESSOR_REGISTERED.
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Sole canonical/index/Git
-hub01a146b5-10ea-79d2-9910-eb87c35f02d4 is registered ready successor; predecessor final writes complete.
-HUB_V002 event handled once; NEW observed actualcompaction HUB_V003 transfer
-prepared. Preserve PID23596/exec68301 numericalwriter and37frozen sourcefiles.
-Receipt manifests/continuation_20261017_hub_v003.json; same methodV009/literatureV002. D186continuous
-minimumvalidation/methodwork/resources authority persists; finalmainline userowned.
+2026-10-17 / PLAN5.95 / D198. JOINT_ACTUAL_COMPLETE_SCREEN_FAIL; ADAPTIVE_SOURCE_ACTIVE.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Sole hub
+01a146b5-10ea-79d2-9910-eb87c35f02d4 has predecessor explicit STOP ACK; completed
+HUB_V003 receipt unchanged. Same V010/literatureV002 and29-member sidebar topology.
+D186 continuous authority persists; final scientific mainline user-owned.
 
-NEW config4ba3ed3265a68d712552d1b531e5e303edd7c4561b33dda8668bc05645fa6263 invoked
-ONCE. E1 sparse prediction316.6279944s>300s cap caused process exit1/outer405.9174s.
-5fits/6components/4closedsolves/0optimizer completed; H/models/designs sealed,
-E1 simulator decoded once. NO persistedpredictions/NO fulltruthscoring/NO efficacy
-result. No rejection of theory/utility follows. F-H unopened thisinvocation; A1
-neverRNA. Rawunclipped9arms/25inputs/same304/67/189bank/all8adaptive retained.
-Output work/method_construction_20261016/query_sampling_v001/actual_run01 immutable;
-no retry/repin/refit/capextension. Summary experiments/QUERY_SAMPLING_20261017/
-result_summary_v001.json; manifest manifests/query_sampling_development_20261017.json.
+Ninth invocation config0d2a9dfd completed ONCE, exit0, outer2157.076868s.
+Independent check PASS,37source/25input pins, native targets/predictions/8risks;
+checker adds0fits/calls. FulljointMSE0.07434669979 vs packet0.06794875764,
+9.4158%worse ALL4sources; reference0.07300044021/1.8442%worse. Diagonal gain
+0.6193% is mixed (E/F/Gworse). PREOUTCOME20%/all4vsEACH7 screen FAIL. Stop this
+fixed object's expansion/tuning; preserve every arm/outcome, no rescue/retry.
+Summary experiments/QUERY_JOINT_DESIGN_20261017/result_summary_v001.json;
+manifest manifests/query_joint_design_development_20261017.json. Full independent
+ROI check remains local/pinned, no raw/prediction arrays/weights enter Git.
 
-32executedsource/config/card/release/failure files archived byte-exact at
-archive/20261017_query_sampling_v001_executed;3092seal pins verified. Original
-D18983tests refer to archived version, no rerun/scientificgain from them.
-Ledger8realinvocations/40objects/1540AdamW+100Armijo+16FW; inheritedPCA2cost
-separate.581382144B sampledRSS/81243020B snapshotoutput. Oldpilot numericalCOMPLETE/
-CLIexit1 and pairouternegative, all prior negative/mixed outcomes unchanged.
+7newobjects11components3closedsolves,58sourcePG and121551H-onlydeploymentFW;
+instrumented2153.6984722s,859897856B sampledRSS,120519697B output snapshot.
+Cumulative9realcalls/47objects; historical1540AdamW+100meanArmijo+16trainingFW
+and inheritedPCA2 separate.168/189 evalfull laws TIME_CAP_UNRESOLVED;21census,
+0constructionfallback. No ideal-minimax rejection or cap extension follows.
+All37executedsource pins remain frozen. Old547negative/CLIexit1 and4baE1runtime
+failure unscored, archives and all earlier adverse/mixed results preserved.
 
-V009 runtime repair ACCEPTED_STOPPED:2fileschanged, measured repeated ancestry
-resolution97percent guardtime;4directnofollowlstat controls perS with fullcapture/
-caseboundary checks.14affectedchecks pass9.5584428s;900inventedrequests9.1942->
-.9698s,43200requests39.8669s. No actual300scompliance validation or actualrerun.
-NEWjointsourceFROZEN_ACCEPTED/allwritersSTOPPED. ONEsettled77testsPASS0fail/error/
-skip69.272s;genuineinventedverifier/adapter/runner7objects11components3solves,
-PCArefitforbidden/strictS/Hseal/persistbeforetruth/partialfitcost.20source/test+
-37ASTpins. Completion knowledge/research_hub_20261016/joint_source_completion_v001.json
-SHA2716a14d79a8a21b6221439773cb03bd630e3e5714c6c06ae33ab6a2bf7e3615.
-NEWconfig0d2a9dfdd62295b4722822038cba01e7012a4226d91dc5cd187ded4fffee3f04
-RELEASED_ONCE; newactual_run01 ACTUALRUNNING_ONCE/lease+invocationclaimed.25inputs,
-8arms/same304/67/189/Bmin4all6genes; sourcePG/deploymentFW counts separate.
-D195NEW3000stotal/300s namedsource-lawstage/3GiB/256MiB/1thread. Nooldretry.
-Cardprotocols/QUERY_JOINT_DESIGN_FALSIFIER_20261017_v001.md fixedNEW20percent
-primary/all4source screenvsALL7controls beforeoutcomes. ActualinvokedONCE(execsession68301),
-thenactualresult-basedconstructionunderD186; finalmainline userowned.
-LiteratureV002 v005 frozen/standby; no broadreading/sourceaudit queue.
+Next complete math is RNA-adaptive two-round sampling at sameB4: uniformpilot,
+conditional squared-difference policy, symmetricpadding, exact final-S positive
+convex RB with designunbiasedness. Mathquery_adaptive_construction_v002.md
+95a8ad3d... COMPLETE_STOPPED/accepted. Known foundations credited; toy is not
+actual gain. NEWquery_adaptive_v002 source-only implementation active: existing
+V010features/learning/direct; temporarycorecontract/inference; rootstagedbroker/CLI/integration plus disjointrunner/release delegates. Exact seamsquery_adaptive_interfaces_v002.md.
+No new realconfig/release/numericintake/fit/run; constructed fixtures only.
+All8HER2ST cases remain adaptive, patientaliases/QC/pretraining unknown; A1 unavailable.
 
-Private owned fsy2004/VirtualST_Methods verified exactcommitd8f2ee818a33121d0dd5e13a497a46f5c2f0397d,
-tree1b3d0f37299aeaefd9f59ed4cc1feb6f56ed3b94 viaGitDatabaseAPI forcefalse after
-2HTTPSuploadresets; latest52smalltextfiles1105366B, receipt private_sync_v008.json; allobjects read immutablecommit,
-remoteAPI exactcommit/tree verified. Newjoint source/config canonicalprogress synced; administrativehandoff currentlyunsynced;
-allsourcewritersSTOPPED/sourcefrozen; onlycanonical/Git remainhub-owned. No rawwork/arrays/weights/PDF/cache/
-globalmemory/publicrelease/externalcontact/automation. Sidebar28customgroup unchanged.
-
-D197 checkpoint: source moment fits converged21/12/25PGsteps (58 newPG), direct
-and finalcosts pending;6objects observed in savedmodelmetadata. Noscientific
-MSE yet. Independentchecker source-only delegate awaits STOPPED receipt; root
-checks only after finalprocess exit0+completeactualresult/exactconfig gate.
-
-D197 HUB_V003 final registration: ready solehub 01a146b5-10ea-79d2-9910-eb87c35f02d4;
-predecessor 01a1464b-be4d-7c22-9887-e7928c04f1bf canonical/index/Git STOPPED.
-Existing workers preserved,29sidebaritems/membership verified. Verifier source
-STOP receipt accepted; existing numerical job preserved,37executionpins unchanged.
+Ownedprivate sync verified2dedf3030345e55a0f5ff2efcd379b9a719f1451/tree91b2f066870074ea5e26cc3d03da8d42bfc422ba,
+receipt work/research_hub_20261016/private_sync_v009.json, exactAPI/forcefalse.
+D198 outcome/nextsource are localpending sync. No new automation/publicrelease/
+externalcontact/globalmemory/worktree/clone/project. No active scientific process.

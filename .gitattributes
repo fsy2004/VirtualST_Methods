@@ -429,3 +429,13 @@ archive/20261017_query_sampling_v001_executed/** -text whitespace=blank-at-eol,-
 knowledge/method_construction_20261016/query_sampling_v001/runtime_fix_v002/verification/final_diff.patch -whitespace
 
 knowledge/method_construction_20261016/query_joint_design_v001/preparation_v002/verification/scoped_diff.patch -whitespace
+
+# Preserve byte-exact post-completion independent verifier source.
+tools/research_hub_20261016/verify_joint_actual_v001.py -text
+tools/research_hub_20261016/joint_result_verifier_v001/test_independent_helpers.py -text
+
+# Preserve NEW adaptive construction/source bytes at future freeze.
+src/virtualst/method_construction_20261016/query_adaptive_v002/** -text
+tests/method_construction_20261016/query_adaptive_v002/** -text
+knowledge/research_hub_20261016/query_adaptive_construction_v002.md -text
+knowledge/research_hub_20261016/query_adaptive_interfaces_v002.md -text

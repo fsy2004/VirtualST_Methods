@@ -1,0 +1,192 @@
+{
+  "schema": "virtualst.method_worker_actual_compaction_continuation.v1",
+  "event": "METHOD_V010_20261017_OBSERVED_AUTOMATIC_COMPACTION",
+  "actual_compaction_observed": true,
+  "one_child_per_event": true,
+  "status": "CHILD_READY_PREDECESSOR_ALL_WRITES_STOPPED_AWAITING_HUB_REGISTRY_ACK",
+  "prepared_utc": "2026-10-16T22:24:08.225598+00:00",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "role": "method_worker_only",
+  "predecessor_thread": "01a145ce-2c57-7ac0-8b9a-6069a1b17b67",
+  "central_hub_thread": "01a146b5-10ea-79d2-9910-eb87c35f02d4",
+  "literature_thread": "01a14621-0df6-7891-be20-e0d12b38d5cd",
+  "child_thread": "01a146d1-7c67-72b0-843b-59585c6d1052",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning_effort": "ultra",
+  "project_match": "Actual list_projects: only Inscryption/mod and SSc_project; no saved VirtualST project. Local projectless continuation.",
+  "previous_transfer": {
+    "event": "METHOD_V009_20261017_OBSERVED_AUTOMATIC_COMPACTION",
+    "child_thread": "01a145ce-2c57-7ac0-8b9a-6069a1b17b67",
+    "already_handled": true
+  },
+  "handoff": "knowledge/method_construction_20261016/query_adaptive_v002/HANDOFF_METHOD_20261017_v010.md",
+  "handoff_pin": {
+    "path": "knowledge/method_construction_20261016/query_adaptive_v002/HANDOFF_METHOD_20261017_v010.md",
+    "bytes": 14793,
+    "sha256": "b0d52c946873f5b3f9adc174a062b4daa2669b2a725d11241801365bb6ace446"
+  },
+  "context_pins_at_preparation": [
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "bytes": 32877,
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 17677,
+      "sha256": "5c48725d47a589b7f98c7bfca0ff1cb61f18574ac45f1a8c353dd12781d0b95b"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 2771,
+      "sha256": "bb36ab874769dcf0c8b1545b7ef7d6a60afc8a69e4969dd17e22ec76dca2665d"
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "bytes": 26636,
+      "sha256": "805b15c20dc87908af82501d9d7024511b0297707d9d17077b9774befe2af55c"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 14790,
+      "sha256": "5a07736510ad798288269bae3eb0d244f861ee840baca270a00e52b18aeb44c8"
+    },
+    {
+      "path": "protocols/RESEARCH_PRINCIPLES_20261014.md",
+      "bytes": 5468,
+      "sha256": "887df9f1f3aa21b7a5fd85d709656d79c6d311e12f99ae93131453141d382513"
+    },
+    {
+      "path": "docs/agents/continuation.md",
+      "bytes": 3802,
+      "sha256": "e202fd404b637c3dc0f292f439231fd66061ab921bbe4f53a4b9cde3dcf2ffdd"
+    },
+    {
+      "path": "knowledge/model_policy.json",
+      "bytes": 1989,
+      "sha256": "9a928fd6d552eced182267a14ef5d0661d8afc7095c1a3bb4ace58ee853adaea"
+    },
+    {
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "bytes": 20473,
+      "sha256": "3f93d6604fd85bb2579e4bf76fc84b2a95bddc7f8305970297cb58760851642b"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/query_adaptive_construction_v002.md",
+      "bytes": 39013,
+      "sha256": "95a8ad3db8c56e6a2c76ad9bf8dea829d40f329be1fec1d5b6f2fa8942636f4b"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/query_adaptive_interfaces_v002.md",
+      "bytes": 6845,
+      "sha256": "f9cf36243cc3f30390880d4afcaaf32f998cb492ee24c314a50492b476eb2062"
+    },
+    {
+      "path": "experiments/QUERY_JOINT_DESIGN_20261017/result_summary_v001.json",
+      "bytes": 59291,
+      "sha256": "a1ef4073231f919d2636bdc131dc3549b46d36575729bedd4b698f41f7db2cb3"
+    },
+    {
+      "path": "manifests/query_joint_design_development_20261017.json",
+      "bytes": 2458,
+      "sha256": "d2f4f3470e4ac26231b60596464a7703550bd96cf206f08d25e75fcb284f14e0"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/query_pilot_v001/continuation_20261017_method_v009.json",
+      "bytes": 12521,
+      "sha256": "f91f784585b07456de410304aaf4672bb8b46d23aaade6878199b31fe10dc74e"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/query_adaptive_v002/HANDOFF_METHOD_20261017_v010.md",
+      "bytes": 14793,
+      "sha256": "b0d52c946873f5b3f9adc174a062b4daa2669b2a725d11241801365bb6ace446"
+    }
+  ],
+  "git_head_at_preparation": "2dedf3030345e55a0f5ff2efcd379b9a719f1451",
+  "git_tree_at_preparation": "91b2f066870074ea5e26cc3d03da8d42bfc422ba",
+  "git_branch_at_preparation": "main",
+  "git_dirty_at_preparation": [
+    "M .gitattributes",
+    " M .gitignore",
+    " M AGENTS.md",
+    " M DECISIONS.md",
+    " M HANDOFF_N3.md",
+    " M PLAN.md",
+    " M STATE.md",
+    " M coordination/research_hub_20261016/thread_registry.json",
+    " M docs/tasks/T5-discriminator.md",
+    " M knowledge/PROJECT_MEMORY.md",
+    " M knowledge/decision_index.jsonl",
+    " M knowledge/project.json",
+    "?? experiments/QUERY_JOINT_DESIGN_20261017/result_summary_v001.json",
+    "?? knowledge/method_construction_20261016/query_adaptive_v002/",
+    "?? knowledge/research_hub_20261016/query_adaptive_construction_v002.json",
+    "?? knowledge/research_hub_20261016/query_adaptive_construction_v002.md",
+    "?? knowledge/research_hub_20261016/query_adaptive_interfaces_v002.md",
+    "?? manifests/query_joint_design_development_20261017.json",
+    "?? src/virtualst/method_construction_20261016/query_adaptive_v002/"
+  ],
+  "canonical_ownership": "Hub only; no worker canonical/index/registry/Git edits",
+  "active_exact_files": [
+    "src/virtualst/method_construction_20261016/query_adaptive_v002/features.py",
+    "src/virtualst/method_construction_20261016/query_adaptive_v002/learning.py",
+    "src/virtualst/method_construction_20261016/query_adaptive_v002/direct.py",
+    "tests/method_construction_20261016/query_adaptive_v002/test_features.py",
+    "tests/method_construction_20261016/query_adaptive_v002/test_learning.py",
+    "tests/method_construction_20261016/query_adaptive_v002/test_direct.py",
+    "knowledge/method_construction_20261016/query_adaptive_v002/learning_direct_completion.json",
+    "knowledge/method_construction_20261016/query_adaptive_v002/HANDOFF_METHOD_20261017_v010.md",
+    "knowledge/method_construction_20261016/query_adaptive_v002/continuation_20261017_method_v010.json"
+  ],
+  "active_exact_file_existence": {
+    "src/virtualst/method_construction_20261016/query_adaptive_v002/features.py": false,
+    "src/virtualst/method_construction_20261016/query_adaptive_v002/learning.py": false,
+    "src/virtualst/method_construction_20261016/query_adaptive_v002/direct.py": false,
+    "tests/method_construction_20261016/query_adaptive_v002/test_features.py": false,
+    "tests/method_construction_20261016/query_adaptive_v002/test_learning.py": false,
+    "tests/method_construction_20261016/query_adaptive_v002/test_direct.py": false,
+    "knowledge/method_construction_20261016/query_adaptive_v002/learning_direct_completion.json": false,
+    "knowledge/method_construction_20261016/query_adaptive_v002/HANDOFF_METHOD_20261017_v010.md": true,
+    "knowledge/method_construction_20261016/query_adaptive_v002/continuation_20261017_method_v010.json": false
+  },
+  "added_scope_authority": "Direct current hub app message confirms exactly named V010 handoff/receipt plus work/method_construction_20261016/query_adaptive_v002/**; no other paths",
+  "no_adaptive_source_written_by_predecessor": true,
+  "no_adaptive_tests_started": true,
+  "no_new_actual_payload_read_fit_or_invocation": true,
+  "no_active_method_exec_session": true,
+  "scientific_ledger": {
+    "real_invocations": 9,
+    "fitted_objects": 47,
+    "historical_adamw_updates": 1540,
+    "historical_mean_armijo_steps": 100,
+    "historical_training_fw": 16,
+    "ninth_source_pg": 58,
+    "ninth_deployment_fw": 121551
+  },
+  "latest_result": "JOINT_ACTUAL_COMPLETE_SCREEN_FAIL; all37 execution sources frozen; no retry/cap rescue",
+  "new_task": "SOURCE_ONLY adaptive260features/sharedtrainonlyscaler+adaptive and noRNA PG moments+actualRNAdependent finalS weighted direct387",
+  "latest_seam_correction": "HOnlyQueryContext from query_sampling_v001.inference; AdaptiveCounts.context_identity strictly PreparedContext.identity; root broker authenticates request_identity",
+  "pending_hub_core": "/root/adaptive_core ACTIVE disjoint contract/inference+tests; preserve role",
+  "delegates": "ALL_COMPLETED_STOPPED; continuation_scope_check final readonly report received; writes0; docs match current39013/6845 bytepins",
+  "old_source_writes": "ALL_SOURCE_WRITES_STOPPED; ALL delegates COMPLETE_STOPPED; after this final named receipt write predecessor makes no shared-file writes",
+  "successor_write_gate": "READ_ONLY until hub registry+explicit sole-method ACK",
+  "next_action": "After hub ACK read full sources and implement exact ownedfeatures/learning/direct with disjoint6.1-sol/ultra delegates if useful; invented scopedchecks only; report COMPLETE_STOPPED to hub",
+  "sidebar_section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
+  "sidebar_membership_verified": true,
+  "independent_readonly_check": {
+    "status": "COMPLETE_STOPPED",
+    "all_writes_stopped": true,
+    "source_doc_pins_match": true,
+    "scope_count": 9,
+    "checkpoint_note": "Agent observed V010receipt absent just before predecessor created it; no prior child/eventduplicate found"
+  },
+  "child_host": "local",
+  "child_title": "VirtualST 方法 V010：RNA 自适应学习与直接对照",
+  "successor_directory": "C:/Users/fsy/Documents/Codex/2026-10-17/virtualst-method-worker-v010-20261017",
+  "actual_create_result": "READY_THREAD_ID_RETURNED",
+  "ready_identity_recorded_utc": "2026-10-16T22:25:54.479990+00:00",
+  "sidebar_verified_items": 30,
+  "sidebar_name": "VirtualST 方法研究",
+  "sidebar_membership_key": "codex:thread:local:01a146d1-7c67-72b0-843b-59585c6d1052",
+  "predecessor_final_shared_write": true
+}

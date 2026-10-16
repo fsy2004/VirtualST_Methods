@@ -154,3 +154,14 @@ each-draw inverse/query. Generic callback/checkpoint metadata does not certify
 law/commonmean compatibility. Preserve unavailable A1 and explicit estimable
 population; zero weights cannot bypass API availability. New query/module32
 checks are computational evidence, not a real study or a unified74test run.
+
+
+D198: feasible designunbiasedness and modeled moment-risk improvement do not establish
+realrisk gain. Fulljoint actual0.07434669979 loses simplepacket0.06794875764 ALL4
+sources;20percent/all4screen fails.88.9percent evalfull laws timeunresolved limit
+ideal optimization inference, never authorize caprescue. Preserve fixednegative.
+Next changed mechanism uses pilotRNA to select secondedge, sameB4; uniformpilot
+and symmetricpadding make adaptive final-RB positiveconvex anddesignunbiased.
+Policy q andfinalS probabilities depend on observedRNA; oldfixedlaw conservation
+cannot replace conditionalhistory proof. Exactweights must be replayable fromH
+andS only. Mathematics/toy remain separate from actualusefulness.

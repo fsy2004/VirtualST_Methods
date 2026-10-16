@@ -1,3 +1,57 @@
+# VirtualST CENTRAL HUB / D198 actual result and adaptive source implementation
+
+Sole hub01a146b5-10ea-79d2-9910-eb87c35f02d4, explicit predecessor STOP ACK received.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; same workers/sidebar.
+HUB_V003 was already transferred; no new compaction event observed in this turn.
+D186 continuous authority; final mainline user-owned.
+
+## Actual result, no running scientific process
+
+Ninthconfig0d2a9dfd completed ONCE exit0/outer2157.076868s. Root gate checked
+JOINT_ACTUAL_COMPLETE/scientific_evidencetrue/exactSHA before independent checker.
+Independent raw-native finite-design check PASS (dc4def5740f66c978d63c95f4c4b34ba7b1634a14f589ec216c1051fe97d781c),
+0fits/calls added. Process/result/predictions preserved in original exclusiveoutput.
+Summaryexperiments/QUERY_JOINT_DESIGN_20261017/result_summary_v001.json and
+manifestmanifests/query_joint_design_development_20261017.json control this result.
+Candidate0.07434669979 loses packet0.06794875764 ALL4sources (9.4158%worse),
+reference0.07300044021 (1.8442%worse); diagonal gain0.6193% mixed. ScreenFAIL,
+stop fixedobject expansion/tuning; no parameter/cap/data/B/gene rescue orretry.
+88.8889%evalfull laws unresolved attimecap,21census0fallback; no idealtheory rejection.
+Actual7newobjects11components3solves/58PG/121551deploymentFW. Ledger9calls47objects,
+old1540AdamW+100meanArmijo+16trainingFW/inheritedPCA2 separate.2153.6984722s
+instrumented/859897856B RSS/120519697B output snapshot. All37executed sources frozen.
+
+## Concrete unfinished method
+
+Complete key6-astra mathquery_adaptive_construction_v002.md SHA95a8ad3db8c56e6a2c76ad9bf8dea829d40f329be1fec1d5b6f2fa8942636f4b
+is accepted for NEWsource-onlyquery_adaptive_v002. Uniformpilotedge -> RNAconditioned
+secondedge -> symmetricpadding tosameB4 -> final-observationRB. Finalvalue equals
+positiveobserved-edge convexmean, exactdesignunbiased foranylawfulfixedpolicy.
+Learning260features direct conditional squareddifference loss/PG, noRNArefit control;
+387directsameactualadaptivefinalS probabilities. Toy gain/loss only mathematical.
+
+Read exact seamsknowledge/research_hub_20261016/query_adaptive_interfaces_v002.md.
+Existing METHODV010 ownsfeatures/learning/direct+tests/completion; temporary
+/root/adaptive_core ownscontract/inference+theirtests+completion. Hub ownsadapter/CLI/integration/canonical/Git; temporary /root/adaptive_runner
+owns runner and /root/adaptive_release owns release/real_adapter. Core22checks
+COMPLETE_STOPPED; rootstagedadapter5checks pass. Active exactscope isregistry. Before dispatch/edit read live registry.
+Wait each writer explicitSTOPreceipt before taking its paths. Root integrates
+necessaryNEWnamespace tests only after components complete; no old77/83/14 repeats.
+No newactual config/release/fit/run; actual-format invented fixtures andcost first,
+then oneNEWprospective finite discriminator underD186. No ordinaryapprovalloop.
+Same304/67/189bank/all8adaptive, unknownpatient/QC/aliases/pretraining/A1unavailable.
+H-only route remains open; finalscientificmainline is not automatically selected.
+
+## Sync and preservation
+
+Latest exactprivate API commit2dedf3030345e55a0f5ff2efcd379b9a719f1451,
+tree91b2f066870074ea5e26cc3d03da8d42bfc422ba, private_sync_v009.json; forcefalse.
+D198 result/nextsource localpending scoped sync; inspectactualtip viaAPI, not stale
+origin/main. Full independent ROI report local/pinned; compactsummary/checker source
+are versionable. Rawwork/counts/weights/predictionarrays/PDF/cache stay out ofGit.
+
+## Historical D197 transfer record
+
 # VirtualST CENTRAL HUB / D197 actual compaction HUB_V003
 
 Observed a NEW actual automatic root compaction during the running joint-design

@@ -2281,3 +2281,41 @@ no raw/cache/weights/PDF included. Scientificscreen/caps unchanged; aftertermina
 result continue substantive methodconstruction underD186, finalmainlineuserowned.
 
 D197 final identity: ready solehub 01a146b5-10ea-79d2-9910-eb87c35f02d4, predecessor 01a1464b-be4d-7c22-9887-e7928c04f1bf canonical/index/Git STOPPED; same roles/sidebar29 verified. Verifier explicitSTOP received, existingPID23596 preserved.
+
+
+## D198 / 2026-10-17 / Joint-law result fails prospective screen; construct RNA-adaptive acquisition
+
+Ninth actual config0d2a9dfd completed ONCE exit0, outer2157.076868s. Root completion/
+config gates passed before independent raw4gzip/nativeT/q-p-a/8arm risk verification.
+Independent PASSdc4def57...,0calls/fits added. Sourceequal MSE full0.07434669979
+vs packet0.06794875764 (9.4158%worse ALL4sources), ref0.07300044021 (1.8442%worse),
+diag0.07480996616 (0.6193%gain but E/F/Gworse). Large wins vs poor direct/ownhelpers
+do not establish a useful increment. PREOUTCOME20%/ALL4vsEACH7 screen FAIL. Stop
+expansion/tuning of fixed object, no B/gene/eta/delta/rank/lambda/steps/data/caprescue.
+168/189evalfull laws TIME_CAP_UNRESOLVED,21census0fallback; do not reject ideal
+minimax/source-moment theory or extend tested budget. Measured7objects11components
+3solves,58sourcePG/121551H-onlydeploymentFW;2153.6984722s/RSS859897856B/output120519697B.
+Ledger9calls47objects; historical1540AdamW+100meanArmijo+16trainingFW/PCA2 separate.
+Summary/manifest QUERY_JOINT_DESIGN_20261017/result_summary_v001.json and
+query_joint_design_development_20261017.json; full ROIcheck local/pinned.37sourcesfrozen.
+
+Critical6-astra/ultra conditionalmath39013B SHA95a8ad3d... COMPLETE_STOPPED accepted
+after actual evidence, not an outcome-dependent rescue of old object. New mechanism
+changes information flow: uniformpilot edge, RNA-conditioned secondedge, symmetric
+padding sameB4; exact final-observation RB reduces to positive observededge convex
+weights and remains designunbiased. Complete260feature conditional squared-difference
+learner/PG, noRNA policy control,387sameactual-law direct, analytic gain/loss and
+limits in query_adaptive_construction_v002.md. Foundations credited; no utility/
+priority/clinical claim from math. Newquery_adaptive_v002 source-only implementation
+dispatched to disjoint existingV009features/learning/direct andtemporarycore; root
+owns stagedassay adapter/runner/release/integration. Exact seamsregistered; no real
+payload/config/release/fit/run. One necessaryNEWnamespace integration afterwriters
+STOP, constructed cost, then NEWprospective minimumtest underD186. Finalmainline
+userowned, bothcapabilityroutes open. No ordinary slice projectstop or approvalloop.
+
+D198 method-role continuation: V009 observed its own NEW actual compaction,
+METHOD_V010. Scoped handoff saved/verified, exactlyone6.1-sol/ultra readychild
+01a146d1-7c67-72b0-843b-59585c6d1052 registeredafterexplicitoldwriterSTOP; hub ACK
+releases same6source/test+completion scope. Same sole repo/no worktree/clone,
+existingmethodrole replaced, hub/core/literature roles unchanged. Sidebar30verified.
+This is not a new root compaction; no competing method writer or scientific call.

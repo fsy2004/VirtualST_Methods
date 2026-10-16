@@ -1,20 +1,14 @@
 # T5-discriminator
 
-D187 / PLAN5.85. Exactfixedquery actualrun completeandnegative, independent
-rawcount recheck<=1.7053e-13. Pairouter239.59955 vs114.61143calibration, all4
-sourcesworse; stopthiscandidate. After-saveCLIexit1preserved, printbugfixed4
-affectedchecks/no scientificrefit. Ledger7calls/35fits/1540AdamW+100Armijo+16FW.
-Manifest manifests/query_pilot_development_20261017.json. Alloldfailures retained.
+D198 / PLAN5.95. Ninth jointlaw real invocation complete exit0; independentcheck
+PASS,0newfits/calls. Full0.07434669979 vs packet0.06794875764 ALL4worse; fixedobject
+screenFAIL/noexpansion/tuning/retry.168/189evalfull laws timeunresolved bounds ideal
+solver conclusions. Summary/manifest QUERY_JOINT_DESIGN_20261017 andquery_joint_design_development_20261017.json.
+Ledger9/47; sourcePG58/deploymentFW121551 separatefromoldAdamW1540/Armijo100/trainingFW16.
 
-DirectD186userpermits continuousminimumvalidation/methodconstruction/necessary
-downloads/installations; no ordinaryapproval pending. Currentverticalslice:
-V009 fiveNEWquery_sampling_v001 prefixes implement endpointunionRaoBlackwell
-difference estimator, exactdesign-risklearner, typedlimitedobservations/persistence
-andmeaningfulconstructedchecks. Criticalmath note finalizing; finiteprimaryv005
-reading active. No oldpilot/source/CLI edits, no realfit inthissourcework.
-
-Then fixactualHfeaturecompiler/samemolecularbudgetstrongcontrols/roles/cost and
-NEWfiniteprospectivevalidation. ExplicitRNA-assistedfixedquery reconstruction,
-not H-onlyforecaster/independentpatients/cheapfullSTtotal/iidCI/physicalassayclaim.
-Sourceequalrealrisk and exactuniqueendpointcost must decideusefulness. No
-scientificmainline selected; ordinaryslicecompletion isnot projectstop.
+NEXT build NEWquery_adaptive_v002 complete two-round H+pilotRNA policy and final
+unbiased convexRB, conditional260learner/noRNAcontrol/direct387 under actual law.
+Mathquery_adaptive_construction_v002.md COMPLETE_STOPPED; exactseamsquery_adaptive_interfaces_v002.md.
+Source-only constructed checks/integration/cost before NEWprospective actualcard.
+Samebank/B/6genes/assay/alias limits; no newactualfit/config yet. D186continuous
+authority persists, finalscientificmainline userowned. Older failures immutable.

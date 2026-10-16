@@ -1,0 +1,40 @@
+{
+  "schema": "virtualst.adaptive_staged_adapter.source.v2",
+  "created_utc": "2026-10-16T22:33:58.782411+00:00",
+  "status": "SCOPED_SOURCE_CHECKS_COMPLETE_PENDING_FULL_INTEGRATION",
+  "writer": "sole_hub",
+  "source_test_pins": [
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/adapter.py",
+      "bytes": 8879,
+      "sha256": "71c6b68c95946fcb3862d11ac13e9a1247c7648ab89500cd08b7220a42a0e586"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_adaptive_v002/test_adapter.py",
+      "bytes": 7445,
+      "sha256": "5487a3f678ed466fb4e98f23b9d9d76a9c51e6b8450f0664106275a9cef973ee"
+    }
+  ],
+  "checks": {
+    "command": "PYTHONPATH=src PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s tests/method_construction_20261016/query_adaptive_v002 -p test_adapter.py -v",
+    "tests": 5,
+    "unittest_seconds": 0.059,
+    "exit_code": 0,
+    "evidence": {
+      "path": "work/research_hub_20261016/adaptive_adapter_v002/first_checks.txt",
+      "bytes": 866,
+      "sha256": "91acc38608bfb69b4a6c04cd578d7d7c5f14686d5b97c45ffded2fd29a96e9ec"
+    }
+  },
+  "behavior": [
+    "pilot law sealed before second/padding RNA",
+    "exactB unique active endpoints",
+    "fresh singleuse, failure consumesattempt",
+    "censusknownT bypass withoutpolicy",
+    "afterassay policy mutation rejected",
+    "invalidpadding cannotrequest outsideendpoint"
+  ],
+  "scientific_payload_reads": false,
+  "scientific_fits_or_invocations": 0,
+  "old_suite_repeated": false
+}

@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version5.94,2026-10-17 / D197. JOINT_ACTUAL_RUNNING_ONCE; HUB_V003_ACTUAL_COMPACTION_TRANSFER.
+Version5.95,2026-10-17 / D198. JOINT_ACTUAL_COMPLETE_SCREEN_FAIL; ADAPTIVE_CONSTRUCTION_SOURCE_ACTIVE.
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Mandate
 USER_RESEARCH_PROMPT.md; latest principles in protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English AI retrieval records. Explicit model routing:
@@ -81,81 +81,58 @@ with14prior checks, as a strong mean comparator.0.4negative and0.6mixed real out
 are preserved: best0.6primarygain0.390%, secondaryerrorsworse/E1worse/allheads, no
 uniqueimplicitincrement. Do not resume smallheadtuning or enlarge their benchmark.
 
-## L3 — Current concrete frontier / D196
+## L3 — Current concrete frontier / D198
 
-D186 authorizes continuous minimum validation/substantial method work/resources.
-Hub01a146b5-10ea-79d2-9910-eb87c35f02d4 is the registered ready sole canonical/index/Git successor;
-predecessor 01a1464b-be4d-7c22-9887-e7928c04f1bf final registration writes are complete. A NEW actual automatic compaction
-was observed; receipt manifests/continuation_20261017_hub_v003.json governs transfer.
-Final mainline remains user-owned; source/data/assay/independence limits persist.
+D186 continuous minimum-test/substantial-method/resource authority persists.
+Sole canonical/index/Git hub01a146b5-10ea-79d2-9910-eb87c35f02d4 has explicit
+predecessor STOP ACK; HUB_V003 handled exactly once. Existing V009 and literature
+V002 roles retained. No new compaction event is inferred from these records.
 
-Old config547f344c ran once, numerical COMPLETE/CLIexit1 after save preserved.
-Pairouter239.59955 loses calibration114.61143/additive162.08654 all4sources;
-STOP it/no rescue. Raw recheck<=1.7053e-13; archived34executedfiles immutable.
-All teaching/precision negatives, allocation mixed and coarse failure remain.
+Ninth actual invocation config0d2a9dfd completed ONCE, process exit0/outer2157.076868s.
+Independent raw4gzip/nativeT/q-p-a/8arm risk check PASS; no fits/calls added.
+Manifest manifests/query_joint_design_development_20261017.json and summary
+experiments/QUERY_JOINT_DESIGN_20261017/result_summary_v001.json govern the result.
+Fulljoint primary0.07434669979 vs packet0.06794875764:9.4158%WORSE, ALL4sources.
+Vs reference0.07300044021:1.8442%WORSE; vs diagonal0.07480996616:0.6193%better,
+but E/F/G worse. Other direct/own-helper arms lose badly; their losses do not
+establish a useful fulljoint increment. PREOUTCOME20%/ALL4vsEACH7 screen FAIL.
+STOP expansion/tuning of this fixed object; no cap/rank/eta/lambda/data/B/gene rescue.
 
-D189 accepted sampling source83checks remains historical exact-version evidence.
-ONE NEW config4ba3ed3265a68d712552d1b531e5e303edd7c4561b33dda8668bc05645fa6263
-was frozen/released underD186/D190 and invoked ONCE.9arms/25inputpins/28closure,
-fixedB=min4activeendpoints/all6genes, weightedFINAL-S packet/paddedSRS,52Hcompiler,
-design-ownhelpers/362same-inputdirect, same304/67/189bank/all8adaptive.
+Actual2153.6984722s instrumented/859897856B sampledRSS/120519697B output snapshot;
+7newobjects11components3solves,58sourcePG,121551H-onlydeploymentFW. New cumulative
+ledger9calls/47objects; historical1540AdamW+100meanArmijo+16trainingFW unchanged,
+inheritedPCA2separate.168/189evaluationfull laws TIME_CAP_UNRESOLVED (88.8889%);
+21census; no construction fallback. This bounds ideal-optimization inference,
+not a reason to extend/retry the tested solver budget. All37executed sources frozen.
 
-ACTUAL execution FAILED after E1 sparse predictions316.6279944s exceeded300s
-stage cap. Outer405.9174316s; instrumented404.5155868s/581382144B sampledRSS/
-81243020B output snapshot.5newobjects/6components/4closedsolves/0optimizer
-completed. AllH/model/designs sealed; E1 fullfield simulator decoded ONCE.
-Predictions were NOT persisted and fulltruth scoring NEVER started; F-H not
-opened in this invocation. No measured MSE/utility/theory-failure claim exists.
-Manifest manifests/query_sampling_development_20261017.json and summary govern.
-Consumed output/config unchanged; NO RETRY/REPIn/refit or cap extension.
+NEXT changed mechanism: uniform pilot edge -> pilotRNA-conditioned second edge
+-> symmetric padding to SAMEB4 -> exact final-observation RB. Conditional parent
+is unbiased; uniformpilot/symmetricpadding cancels corrections, giving positive
+observed-edge convex weights and exact designunbiasedness. It changes within-assay
+information flow; no fulltargetRNA/policy update. Conditional moment score260,
+train-onlyH/RNAscalers, convex exp-link loss/PG; sameactual-law direct387 control.
+Complete math knowledge/research_hub_20261016/query_adaptive_construction_v002.md
+SHA95a8ad3db8c56e6a2c76ad9bf8dea829d40f329be1fec1d5b6f2fa8942636f4b; constructor
+COMPLETE_STOPPED, analytic toy and losing case are not real utility evidence.
 
-Before necessary repair,32executedsource/config/card/release/failure files were
-copied byte-exact to archive/20261017_query_sampling_v001_executed; all32/28source
-pins verified and3092sealedartifact pins rechecked. New ledger8realinvocations/
-40objects/1540AdamW+100Armijo+16FW. InheritedPCA2 remains separate historicalcost.
+Source-only NEWquery_adaptive_v002 now dispatched with exact shared seams at
+knowledge/research_hub_20261016/query_adaptive_interfaces_v002.md. ExistingV010
+owns features/learning/direct; temporarycore owns contract/inference; root owns stagedadapter/CLI/integration; temporaryrunner and release delegates own
+runner/release/realadapter, respectively. Invented fixtures/necessary behavior checks
+only. No new actualconfig/release/payload/fit/call. Finish complete learner plus
+staged observation boundary, integrate oneNEWnamespace check, measure invented
+cost then freeze oneNEWprospective discriminator underD186. No old77/83/14 rerun.
+Preserve original304/67/189bank, all8adaptive/unknownpatient/QC/pretraining andA1
+unavailable. Both capability routes and final scientificmainline remain user-owned.
 
-V009 focused runtime repair is COMPLETE_ACCEPTED_STOPPED: measured repeated
-ancestry/resolve consumed97percent guardtime. Preserve full capture/case boundary
-checks, use4exact nofollowlstat controlpath checks perS.14affectedchecks pass
-9.5584428s;900inventedrequests9.1942035->0.9697866s,43200requests39.8668621s.
-Receipt runtime_fix_v002/completion.json SHA50d59d95..., root sampling_runtime_fix_
-intake_v001.json. No real300scompliance validation,83suite/rerun/refit or repin.
-D193 critical6-astra math COMPLETE_STOPPED accepted: query_next_construction_v001.md
-34010B/571a584c30785ac110fefbf09878cd8b1c0410a466641284039554541d164a03.
-Changed object jointly optimizes H-conditioned endpoint law AND reconstruction
-weights q_Se with exactuniformedge marginals. Source-specific PSD contrastmoment
-regression, positive cover mixtureeta.05, delta.01/kappa2 robustshaperisk; sparse
-FWcertificate vs originalminimax. SameB/all6genes/rawrealizedT; no utility claim.
-
-NEW query_joint_design_v001 SOURCE_FROZEN_ACCEPTED; ALLwritersSTOPPED.
-Settled77NEWnamespace checksPASS0fail/error/skip69.272s,20source/testpins+37AST
-closure; genuineon-diskverifier/adapter/fullrunnerfixture scientific_evidencefalse.
-No old83/14rerun or scientificfitfromthosechecks. Completion2716a14d... .
-ExplicitpreassayPreparedJointLaw eliminatedrepeatedfull-lawcopy/hash whileRAW
-publictamperpath preserved; native/geneindicesprivatecache/Sonly. Oneinvented
-fulltile25.2049->8.1497s, checksumexact, no realruntime/gain claim.
-
-D196 NEWconfig0d2a9dfdd62295b4722822038cba01e7012a4226d91dc5cd187ded4fffee3f04
-RELEASED underD186; ONEexclusivework/.../query_joint_design_v001/actual_run01,
-25inputpins sameold23+PCA2;9th real invocation RUNNING_ONCE, exec68301/PID23596.
-8fixedarms/fulljointvsreference/diagonal/direct/oldownhelpers/molecular controls;
-rawexactsourceequalROIuniformMSE. CardQUERY_JOINT_DESIGN_FALSIFIER_20261017_v001.md
-fixesNEWoperational20percent+all4source strictscreenvsALL7controls BEFOREoutcomes,
-notclinicalthreshold.7newobjects11components3closedsolves, PGsourceupdates and
-H-onlydeploymentFW separatelycharged; inheritedPCA2costseparate. Same304/67/189,
-Bmin4active/all6genes, censusoriginalweights/unavailableA1/data/QC/aliaslimits.
-
-NEXT follow EXISTING invocation to terminal status, never invokeagain. D195NEW3000s
-total/300s pernamedsource-lawstage/3GiB/256MiB/1thread, unchangedsolveraccuracy,
-sourcePG2000/60s anddesignFW2000/2s caps. Noold4ba/547retry/refit/capextension.
-AllH/models/laws seal beforehelddecodeonce; freshonlytypedS observations,
-casepredictionspersist beforescore. Afteractualoutcome applyscreen, preserveall
-negative/mixed/incomplete evidence andcontinue substantialmethodconstruction.
-Finalscientificmainline userowned, no automaticbroadcohort/tuningrescue.
+Old547pilot numericalCOMPLETE/CLIexit1after-save/all4negative and old4ba sampling
+E1runtimefailure316.6279944s beforepersist/scoring remain immutable. No retry,
+repin, refit or old efficacy/theory conclusion. Earlier molecular/precision/
+allocation/projective failures and mixed findings remain at their manifests.
 
 ## Evidence and recovery
 
-Completed path BEFORE active9th invocation is8realinvocations/40fittingobjects/1540AdamWupdates
+Completed path after9th invocation is9realinvocations/47fittingobjects/1540AdamWupdates
 +100Armijo steps+16Frank-Wolfe expansions on the
 same8adaptiveHER2STcases. Nativecatalogue/support/masks/zeros/sourcealias/encoder
 pretraining limits and195historicalsource/test bytes remain intact. No untouched

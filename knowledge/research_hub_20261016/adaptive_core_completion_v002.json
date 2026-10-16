@@ -1,0 +1,124 @@
+{
+  "schema": "virtualst.query_adaptive_core_completion.v002",
+  "status": "COMPLETE_STOPPED",
+  "all_writes_stopped": true,
+  "completed_utc": "2026-10-16T22:28:42Z",
+  "decision": "D198",
+  "owner": "/root/adaptive_core",
+  "sole_hub": "01a146b5-10ea-79d2-9910-eb87c35f02d4",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "requested_model_route": "gpt-6.1-sol/ultra; no fallback; hidden runtime identity not independently attested",
+  "evidence_kind": "CONSTRUCTED_FIXTURES_ONLY",
+  "scientific_fit_or_run": false,
+  "real_numeric_payload_read": false,
+  "installs_downloads_git_or_canonical_edits": false,
+  "existing_execution_sources_edited": false,
+  "written_scope": [
+    "src/virtualst/method_construction_20261016/query_adaptive_v002/contract.py",
+    "src/virtualst/method_construction_20261016/query_adaptive_v002/inference.py",
+    "tests/method_construction_20261016/query_adaptive_v002/test_contract.py",
+    "tests/method_construction_20261016/query_adaptive_v002/test_inference.py",
+    "knowledge/research_hub_20261016/adaptive_core_completion_v002.json"
+  ],
+  "read_authorities": [
+    {
+      "path": "knowledge/research_hub_20261016/query_adaptive_construction_v002.md",
+      "bytes": 39013,
+      "sha256": "95a8ad3db8c56e6a2c76ad9bf8dea829d40f329be1fec1d5b6f2fa8942636f4b",
+      "depth": "entire document, recovered in bounded sections"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/query_adaptive_interfaces_v002.md",
+      "bytes": 6845,
+      "sha256": "f9cf36243cc3f30390880d4afcaaf32f998cb492ee24c314a50492b476eb2062",
+      "depth": "entire shared seam"
+    }
+  ],
+  "implementation": {
+    "geometry": "reuse unchanged query_sampling_v001.geometry.CompiledDesign; original native edge IDs and denominator",
+    "image_context_type": "actual existing query_sampling_v001.inference.HOnlyQueryContext; no ImageContext class exists in current src",
+    "prepared_context": "recompile native geometry and copy PCA8 H once; immutable bytes-owner arrays; constant-size field-binding checks thereafter; active IDs in native row-major slot order",
+    "counts": "AdaptiveCounts(geometry_fingerprint, endpoint_ids, gene_ids, counts, context_identity, request_identity, stage); exact ordered SIX_GENE_IDS; context_identity strictly PreparedContext.identity; pilot ordered two-edge rows; final exactly B active rows",
+    "count_numeric_representation": "finite nonnegative integer-valued float64 entries in 0..2**53 inclusive; larger/inexact inputs explicitly fail, never round/clip",
+    "water_filling": "full N scores and q, self0, fixed 1/[2(N-1)] floor; stable sqrt-scale finite active-set solve; allzero/equal uniform; returned effective q unchanged by clipping or renormalization",
+    "final_endpoint_sets": "geometry-only census singleton or four-active-endpoint sets with at least two original induced edges; edge-empty raises existing UnavailableDesignError",
+    "reconstruction": "H+typed final S+explicit pilot-only callable; actual RNA-dependent p(S); each hypothetical pilot callback sees its own ordered two rows only; all full-bank q denominators retained",
+    "primary_value": "nonnegative convex pilot-edge average with r_i=sum_f q_if*g_if, coefficients zero outside observed original edges",
+    "independent_identity": "actual p*q*g weighted raw signed parent mean independently agrees with primary convex value; parent second moment and raw negative histories retained",
+    "history_type": "frozen AdaptiveHistory(pilot_index, second_index, padding_probability, probability, conditional_probability, parent_value)",
+    "prediction": "AdaptivePrediction fields follow shared seam, arrays/maps immutable; diagnostics reports coefficient/history/q/probability/parent residuals",
+    "census": "known original-edge average, probability1, no score callback or learner dependence",
+    "unsupported_observation": "noncensus final S with fewer than two induced edges is a ValueError, distinct from edge-empty unavailable geometry",
+    "probability_absolute_tolerance": 2e-14,
+    "parent_identity_relative_tolerance": 2e-12,
+    "parent_identity_absolute_tolerance": 2e-12
+  },
+  "tests": [
+    {
+      "command": "$env:PYTHONPATH='src'; python -m unittest discover -s tests/method_construction_20261016/query_adaptive_v002 -p test_contract.py -v",
+      "working_directory": "C:/Users/fsy/Desktop/VirtualST_Methods",
+      "exit_code": 0,
+      "checks": 8,
+      "reported_seconds": 0.321,
+      "result": "PASS"
+    },
+    {
+      "command": "$env:PYTHONPATH='src'; python -m unittest discover -s tests/method_construction_20261016/query_adaptive_v002 -p test_inference.py -v",
+      "working_directory": "C:/Users/fsy/Desktop/VirtualST_Methods",
+      "exit_code": 0,
+      "checks": 14,
+      "reported_seconds": 3.464,
+      "result": "PASS"
+    }
+  ],
+  "behavior_evidence": [
+    "Independent direct Fraction history enumeration over all 243 tiny five-vertex finite fields: actual final-S probabilities, unbiasedness, edge coefficient marginals, convex range, parent-to-RB and initial-pilot-to-RB variance bounds.",
+    "Exact three-disjoint-edge two-world analytic fixture: final pair probabilities 1/4,5/14,11/28; estimates 1/3,32/15,23/11; risk587/990. This is constructed algebra, not fitted/scientific gain.",
+    "Same specified toy rule on losing field (0,1,0): adaptive risk1/15 versus uniform1/18, exactly20% worse; no superiority claim.",
+    "Incomplete native geometry, disconnected components, isolated catalogue rows, extra induced square edges, unequal shared-union/disjoint padding factors and unequal conditional history weights.",
+    "Full4x4 independent enumeration:647 final sets,1800 histories; every reconstructed final set uses <=4pilot callbacks and <=12ordered histories.",
+    "Only exact two pilot rows enter each policy callback; q remains full original-edge length including candidates outside final S. Altering all outside-S invented counts leaves final p/value/coefficients/q exactly unchanged.",
+    "Same endpoint set changes probability with observed pilot RNA; H-only law substitution would fail this check.",
+    "Negative raw parent retained while final value remains nonnegative; original denominator differs from number of observed edges.",
+    "Constant/allzero fields, one-edge/three-active/square census independently bypass policy, edge-empty unavailable, unsupported final S rejected.",
+    "Water-filling known active-set KKT, half-uniform floor, allzero/equal/single-alternative cases, extreme finite scales, invalid scores and comparison against independent feasible-simplex grid.",
+    "Original support permutation retains canonical edge order/numerical answers while exact geometry/H binding changes; bytes-owner arrays, frozen dataclasses/maps and replaced-field guards tested."
+  ],
+  "bounded_constructed_timing": {
+    "command": "PYTHONPATH=src python via PowerShell here-string: runpy.run_path(test_inference.py), prepare invented4x4 H, enumerate final sets, time reconstruct_final on first32 supported sets with invented direct legal-q squared-score callback; no file output",
+    "exit_code": 0,
+    "prepare_4x4_seconds": 0.016265499994915444,
+    "enumerate_647_sets_seconds": 0.015914199997496326,
+    "final_reconstruction_count": 32,
+    "final_reconstruction_seconds_min": 0.0010347999996156432,
+    "final_reconstruction_seconds_median": 0.001911750001454493,
+    "final_reconstruction_seconds_max": 0.004466899998078588,
+    "policy": "constructed direct legal-q reference squared scores; no MomentState or fitting",
+    "limit": "One local Python process; first32 supported sets only; excludes data IO, learned-policy cost, simulator, training and exact real-bank evaluation. Not a real-run resource promise."
+  },
+  "source_pins": [
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/contract.py",
+      "bytes": 11240,
+      "sha256": "137b7d967c7ec49d84cb7eef528c27b45468420de0bb421b54edd3671dc2926a"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/inference.py",
+      "bytes": 13351,
+      "sha256": "d41013ac7739b8a7614c07e11426a24f3be814d2d0901e4d96bbb95b72fd64dc"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_adaptive_v002/test_contract.py",
+      "bytes": 6911,
+      "sha256": "a125009db436510c1466e2c847884efb030098258538cfa47a40073b17787ab4"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_adaptive_v002/test_inference.py",
+      "bytes": 19109,
+      "sha256": "772491c0dbb3b2868328b069927f5b3b413b5ee8fe7865615cba4ed611f26ba9"
+    }
+  ],
+  "remaining_owner_work": "Hub owns __init__/staged adapter/runner/release/integration; existing method owner owns features/learning/direct. No whole-new-namespace or old77/83/14 suites run here.",
+  "scientific_boundary": "Source implementation and invented finite-field checks establish specified computational behavior only. No actual-input efficacy, fitted-policy quality or final scientific-mainline choice follows.",
+  "stop_receipt": "COMPLETE_STOPPED; all authored writes stopped after this receipt."
+}

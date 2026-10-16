@@ -1,0 +1,269 @@
+{
+  "schema": "virtualst.molecular_development_config.v1",
+  "date": "2026-10-16",
+  "status": "FROZEN_BEFORE_REAL_INTAKE",
+  "seed": 20261016,
+  "protocol": {
+    "path": "protocols/MOLECULAR_DEVELOPMENT_20261016_v001.md",
+    "bytes": 5743,
+    "sha256": "9d1d36fb6ad62702ff9ceb72f155b7a43c8cf1307ae93ac487e534898b9ae21d"
+  },
+  "contract": {
+    "path": "knowledge/native_count_contract_20261014.json",
+    "bytes": 36507,
+    "sha256": "07108ca418849d6d7d2ceeda847e0b68821ec9a4d0e4b02c99267f08ea410d58"
+  },
+  "parent_panel": {
+    "path": "work/count_development_20261014/run01/panel_before_counts.json",
+    "bytes": 2447,
+    "sha256": "8e714c8c6715f3559d2c46d4c16386759017a4f03dbf55b3da8b0dd3d6dfebbc"
+  },
+  "base_checkpoint": {
+    "path": "work/count_development_20261014/run01/direct_mlp_model.npz",
+    "bytes": 224570,
+    "sha256": "894239d3f1c5a437c725d08ff7aa89c6a99d11ae29cb419a0262dfb2d4beca13"
+  },
+  "base_predictions": [
+    {
+      "case": "E1",
+      "path": "work/count_development_20261014/run01/direct_mlp_E1.npz",
+      "bytes": 1188783,
+      "sha256": "6e354bf005762be8066bbc776f0514e137778c50945935ef43a8775a02f8f94e"
+    },
+    {
+      "case": "F1",
+      "path": "work/count_development_20261014/run01/direct_mlp_F1.npz",
+      "bytes": 1394289,
+      "sha256": "40137499cd622ebe75971fe2cf777c4b40f5a815d8a755bfcec305ff1a26efc2"
+    },
+    {
+      "case": "G2",
+      "path": "work/count_development_20261014/run01/direct_mlp_G2.npz",
+      "bytes": 942358,
+      "sha256": "8146db5c5a20b950d3d4bf50297a36bff832cc0eb20a3c75a7e1033a59c1cf60"
+    },
+    {
+      "case": "H1",
+      "path": "work/count_development_20261014/run01/direct_mlp_H1.npz",
+      "bytes": 1234870,
+      "sha256": "cb3a36e769c46937e4738b5cbb85ef7f5c33771e7b75da5a9958d73bd9c3d81a"
+    }
+  ],
+  "base_historical_cost": {
+    "steps": 80,
+    "fit_seconds": 6.871221299999888,
+    "source": {
+      "path": "work/count_development_20261014/run01/direct_mlp_attempt.json",
+      "bytes": 21628,
+      "sha256": "632622c2feb15bc946ec6bf32292d1e4b170ac6266550bca1d47bc9d1357ae92"
+    }
+  },
+  "feature_producer": {
+    "producer": "src/m1_her2st_encoder.py",
+    "producer_sha256": "34b919ac30ab7bfa5817799d33c29c314416a66b2f3878a1d5e7e341f31c146e",
+    "producer_matches_original_receipt": true,
+    "receipt": "work/m1_encoder_full_v001/receipt.json",
+    "receipt_sha256": "5a9d3ae9a36157d6382d471d3086b614f5b5576af5c7e0503e1cbb0bdb547e4c",
+    "frozen_copy": "experiments/M1A_HER2ST_V1/frozen_encoder_receipt_v001.json",
+    "receipt_copies_byte_identical": true,
+    "encoder": "Kaiko pathology ViT-B/16 release0.0.1",
+    "weight_sha256": "a7fce9a8bd97f4ab005facde9059489461ae085f91f2ece102f71a6d602a3c78",
+    "preprocessing": "one native lattice pitch square, bicubic224, RGB .5/.5",
+    "RNA_read_by_feature_producer": false,
+    "image_inputs": "RGB H&E and author selected native spot geometry; no counts/pathology labels in encoder",
+    "array_support": "source capture-location IDs, not an inferred fine grid",
+    "physical_scale": "article supports200um array pitch; native JPEG mpp and capture diameter unverified; pitch-square context is not capture area",
+    "pretraining_overlap": "exact patient/slide overlap unverifiable",
+    "license": "existing noncommercial academic-use contract; manifests/encoder_pilot_b13.json; no public weights/raw redistribution",
+    "feature_width": 768
+  },
+  "code_pins": [
+    {
+      "path": "src/virtualst/__init__.py",
+      "bytes": 83,
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/cohort.py",
+      "bytes": 15722,
+      "sha256": "2717871936f8a41c587f93a4844030b8bdf5815ab65b1b6158278a38827faa02"
+    },
+    {
+      "path": "src/virtualst/compiled_circuit.py",
+      "bytes": 12229,
+      "sha256": "447ab34a7ece706679735a0579aea6ce2585b9f0cc61cf388c8a2d7c14283680"
+    },
+    {
+      "path": "src/virtualst/count_operator.py",
+      "bytes": 17877,
+      "sha256": "075b5e13be1f0a53ebc73a878cab9b022e72f6748b87b65871faece2ce449389"
+    },
+    {
+      "path": "src/virtualst/data.py",
+      "bytes": 8307,
+      "sha256": "fb95273be3feb02a1f6f150148cd3a22e760f182ad9ff64d7c6bb065ba55bc67"
+    },
+    {
+      "path": "src/virtualst/development.py",
+      "bytes": 19113,
+      "sha256": "9eac1f0ea13a9b867c1d1ee90b144b80b189e780319fe585a53f58a6d8934b43"
+    },
+    {
+      "path": "src/virtualst/feature_identity.py",
+      "bytes": 1955,
+      "sha256": "e2c8c047433de144d1ef1ce7f8edb3b540ca63c3f89a24b3dac4ec8d29544cc5"
+    },
+    {
+      "path": "src/virtualst/model.py",
+      "bytes": 23486,
+      "sha256": "fec046c8ac952c9e241920e8fe0623b696269c8722369954beac4b78272edaba"
+    },
+    {
+      "path": "src/virtualst/molecular_circuit.py",
+      "bytes": 12366,
+      "sha256": "6b25f5909aa35edb6cd14da7a9dde61fe1e74f7aa5947be7377097df459d4a0e"
+    },
+    {
+      "path": "src/virtualst/molecular_development.py",
+      "bytes": 30555,
+      "sha256": "743608bf6f35697ff0baa7dcd1831ba9055ddd164c57b83ffc612ee6a33c7a08"
+    },
+    {
+      "path": "src/virtualst/molecular_field.py",
+      "bytes": 26079,
+      "sha256": "9794fc982abbcf7d84922b7b76e346cb43de8ddfaf18d7f2ac085e16cd503444"
+    },
+    {
+      "path": "src/virtualst/observation.py",
+      "bytes": 5882,
+      "sha256": "119dd3464a6cb2ed4e5bf780cfffe9946f2db0712515bf8cf0c627b0eca2d2e3"
+    },
+    {
+      "path": "src/virtualst/operator_features.py",
+      "bytes": 6183,
+      "sha256": "c8d20dec276d81493f04113cf911dc42f4e4b0140dbb18f838d5a1cb9f214666"
+    },
+    {
+      "path": "src/virtualst/operator_solver.py",
+      "bytes": 22673,
+      "sha256": "e9a43df6be594ee4e93b36565f44072b808d14703ef1b17194916ecf15708a85"
+    },
+    {
+      "path": "src/virtualst/solver.py",
+      "bytes": 16347,
+      "sha256": "9d1ec8f46a09e6fa5257d4460291998a2586ee76802ea08d5ac45ab19f98cf63"
+    }
+  ],
+  "test_pins": [
+    {
+      "path": "tests/test_virtualst_molecular_circuit.py",
+      "bytes": 9488,
+      "sha256": "9a765485e081797f363277c93f3c6e8125036da0753ea198d280cd14c19e73f9"
+    },
+    {
+      "path": "tests/test_virtualst_molecular_field.py",
+      "bytes": 7945,
+      "sha256": "b1b6241dc15f6802499ca4c4c8d5afac03db6351b8892f1cec50d564847865b7"
+    },
+    {
+      "path": "tests/test_virtualst_compiled_circuit.py",
+      "bytes": 13030,
+      "sha256": "1d0681a7171a4ada0646f014a5ab5bfe6cf8500d675d3d04aa09916565f9556d"
+    },
+    {
+      "path": "tests/test_virtualst_feature_identity.py",
+      "bytes": 4358,
+      "sha256": "87a9dd6b90388a23787c56ca9d2016fbeae86d42d936cff8f60163d5b5ffe9c2"
+    },
+    {
+      "path": "tests/test_virtualst_count_operator.py",
+      "bytes": 6301,
+      "sha256": "5204573cd99aa74f39236286cf6395c08d9b2b19908855194cffeb1524ac6bf8"
+    },
+    {
+      "path": "tests/test_virtualst_operator_solver.py",
+      "bytes": 11891,
+      "sha256": "3fc0bfbe06f8a91107a32aa9f98adaa1c7d4fef2f0353dac234d9759e6f4c8da"
+    },
+    {
+      "path": "tests/test_virtualst_molecular_development.py",
+      "bytes": 11562,
+      "sha256": "9b2441b6771540511ebb7b9c2f63a991140c71b80a0ca3e51b2be790d8f7ca15"
+    }
+  ],
+  "constructed_check_evidence": {
+    "path": "work/molecular_development_20261016/constructed_checks.txt",
+    "bytes": 6251,
+    "sha256": "2304f28365ae35292fa951eac3d11c1b2e8eb9c9f6c96f06558c75e12e482edb"
+  },
+  "output": "work/molecular_development_20261016/run01",
+  "arms": [
+    "molecular_raw",
+    "molecular_teaching",
+    "spectral_mean",
+    "direct_mlp",
+    "constant"
+  ],
+  "fit_sections": [
+    "A1",
+    "B1",
+    "C1",
+    "D1"
+  ],
+  "eval_sections": [
+    "E1",
+    "F1",
+    "G2",
+    "H1"
+  ],
+  "genes": 128,
+  "molecular_options": {
+    "states": 3,
+    "hidden_width": 24,
+    "fourier_width": 32,
+    "bandwidth": 1.0,
+    "seed": 20261016,
+    "teacher_steps": 40,
+    "student_steps": 80,
+    "learning_rate": 0.002,
+    "weight_decay": 0.0001,
+    "raw_fraction": 0.5,
+    "joint_weight": 0.25,
+    "mean_floor": 1e-08,
+    "gene_blocks": 2
+  },
+  "spectral_options": {
+    "radius": 8.0,
+    "steps": 16,
+    "temperature": 0.1,
+    "aggregation": "mean",
+    "ridge": 0.0001,
+    "fourier_width": 32,
+    "bandwidth": 1.0,
+    "seed": 20261016,
+    "mean_floor": 1e-08,
+    "correction_steps": 1,
+    "inner_steps": 8,
+    "gap_tolerance": 1e-09,
+    "line_tolerance": 1e-10,
+    "line_steps": 40,
+    "armijo": 0.0001,
+    "backtracking_steps": 30,
+    "damping": 1e-08
+  },
+  "arm_seconds": 300,
+  "total_seconds": 1200,
+  "rss_bytes": 3221225472,
+  "output_bytes": 536870912,
+  "scoring": {
+    "primary": "equal-source-group mean unweighted native Poisson deviance",
+    "secondary": [
+      "native count MSE",
+      "fixed graph count-difference MSE"
+    ],
+    "confirmation": false
+  },
+  "attempts": "one finite invocation;no post-outcome refit",
+  "resources": "installed CPU;one native/Torch thread;cached head cost;encoder/physical assay excluded",
+  "input_history": "same8previouslyadaptivecases;notnewindependentconfirmation"
+}

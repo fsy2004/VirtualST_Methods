@@ -1,0 +1,181 @@
+{
+  "schema": "virtualst.molecular_development_execution.v1",
+  "date": "2026-10-16",
+  "decision": "D172",
+  "config": {
+    "path": "experiments/MOLECULAR_DEVELOPMENT_20261016/config_v001.json",
+    "bytes": 9298,
+    "sha256": "9659d3db0582f31912f666b6a146f9377fa6379d2ce2e7a98dc66ae655f9e652"
+  },
+  "summary": {
+    "path": "experiments/MOLECULAR_DEVELOPMENT_20261016/summary_v001.json",
+    "bytes": 12092,
+    "sha256": "3b42102c1a08d0fee0a4dedfbb67e74897847fd634becc1c2572571ed1a5c9c3"
+  },
+  "result": {
+    "path": "work/molecular_development_20261016/run01/result.json",
+    "bytes": 120404,
+    "sha256": "b5a77f6dcf508bfe276f181afd2a21cfaa5c08febc389193f5644b9ba1cdd457"
+  },
+  "launch": {
+    "path": "work/molecular_development_20261016/launch_runtime.json",
+    "bytes": 356,
+    "sha256": "62c36dddad76445ee237cbaf363eade2e69c7e5e54c5bdaa266821b49628a83b"
+  },
+  "prediction_barrier": {
+    "path": "work/molecular_development_20261016/run01/prediction_barrier.json",
+    "bytes": 96522,
+    "sha256": "0d2d3f68e209f403900779fe3931d744f9cb58baa3bf73a45562f9b245cc8f17"
+  },
+  "executed_source_pins": [
+    {
+      "path": "src/virtualst/__init__.py",
+      "bytes": 83,
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/cohort.py",
+      "bytes": 15722,
+      "sha256": "2717871936f8a41c587f93a4844030b8bdf5815ab65b1b6158278a38827faa02"
+    },
+    {
+      "path": "src/virtualst/compiled_circuit.py",
+      "bytes": 12229,
+      "sha256": "447ab34a7ece706679735a0579aea6ce2585b9f0cc61cf388c8a2d7c14283680"
+    },
+    {
+      "path": "src/virtualst/count_operator.py",
+      "bytes": 17877,
+      "sha256": "075b5e13be1f0a53ebc73a878cab9b022e72f6748b87b65871faece2ce449389"
+    },
+    {
+      "path": "src/virtualst/data.py",
+      "bytes": 8307,
+      "sha256": "fb95273be3feb02a1f6f150148cd3a22e760f182ad9ff64d7c6bb065ba55bc67"
+    },
+    {
+      "path": "src/virtualst/development.py",
+      "bytes": 19113,
+      "sha256": "9eac1f0ea13a9b867c1d1ee90b144b80b189e780319fe585a53f58a6d8934b43"
+    },
+    {
+      "path": "src/virtualst/feature_identity.py",
+      "bytes": 1955,
+      "sha256": "e2c8c047433de144d1ef1ce7f8edb3b540ca63c3f89a24b3dac4ec8d29544cc5"
+    },
+    {
+      "path": "src/virtualst/model.py",
+      "bytes": 23486,
+      "sha256": "fec046c8ac952c9e241920e8fe0623b696269c8722369954beac4b78272edaba"
+    },
+    {
+      "path": "src/virtualst/molecular_circuit.py",
+      "bytes": 12366,
+      "sha256": "6b25f5909aa35edb6cd14da7a9dde61fe1e74f7aa5947be7377097df459d4a0e"
+    },
+    {
+      "path": "src/virtualst/molecular_development.py",
+      "bytes": 30555,
+      "sha256": "743608bf6f35697ff0baa7dcd1831ba9055ddd164c57b83ffc612ee6a33c7a08"
+    },
+    {
+      "path": "src/virtualst/molecular_field.py",
+      "bytes": 26079,
+      "sha256": "9794fc982abbcf7d84922b7b76e346cb43de8ddfaf18d7f2ac085e16cd503444"
+    },
+    {
+      "path": "src/virtualst/observation.py",
+      "bytes": 5882,
+      "sha256": "119dd3464a6cb2ed4e5bf780cfffe9946f2db0712515bf8cf0c627b0eca2d2e3"
+    },
+    {
+      "path": "src/virtualst/operator_features.py",
+      "bytes": 6183,
+      "sha256": "c8d20dec276d81493f04113cf911dc42f4e4b0140dbb18f838d5a1cb9f214666"
+    },
+    {
+      "path": "src/virtualst/operator_solver.py",
+      "bytes": 22673,
+      "sha256": "e9a43df6be594ee4e93b36565f44072b808d14703ef1b17194916ecf15708a85"
+    },
+    {
+      "path": "src/virtualst/solver.py",
+      "bytes": 16347,
+      "sha256": "9d1ec8f46a09e6fa5257d4460291998a2586ee76802ea08d5ac45ab19f98cf63"
+    }
+  ],
+  "all_executed_source_pins_current": true,
+  "preserved_pre_integration_source_map": {
+    "path": "archive/20261016_molecular_v09/source_map.json",
+    "bytes": 2472,
+    "sha256": "97cd378d1097f19239cd8f3f307e8b3256badce4f0e16fd663b5bd3d119de637"
+  },
+  "constructed_checks": {
+    "path": "work/molecular_development_20261016/checks_summary.json",
+    "bytes": 249,
+    "sha256": "1acb1b841441a0dfbb4d1cfd00accde11378bad72e6f7750da7b59e4af5c18b0"
+  },
+  "status": "COMPLETE",
+  "failed_arms": {},
+  "fields_before_held_truth": 20,
+  "resources_at_result_snapshot": {
+    "elapsed_seconds": 127.52725409999948,
+    "peak_rss_bytes": 695816192,
+    "peak_output_bytes": 22512715,
+    "resource_samples": 781,
+    "torch_cpu_threads": 1,
+    "arms": {
+      "molecular_raw": {
+        "peak_rss_bytes": 645419008,
+        "samples": 172
+      },
+      "molecular_teaching": {
+        "peak_rss_bytes": 650821632,
+        "samples": 500
+      },
+      "spectral_mean": {
+        "peak_rss_bytes": 694923264,
+        "samples": 45
+      },
+      "direct_mlp": {
+        "peak_rss_bytes": 694870016,
+        "samples": 11
+      },
+      "constant": {
+        "peak_rss_bytes": 694874112,
+        "samples": 10
+      }
+    },
+    "native_threadpool_monitor_available": true,
+    "native_threadpools": [
+      {
+        "internal_api": "openblas",
+        "user_api": "blas",
+        "num_threads": 1
+      },
+      {
+        "internal_api": "openmp",
+        "user_api": "openmp",
+        "num_threads": 1
+      },
+      {
+        "internal_api": "openmp",
+        "user_api": "openmp",
+        "num_threads": 1
+      }
+    ],
+    "monitoring": "cooperative within fit steps/folds and artifact boundaries; no asynchronous kill"
+  },
+  "new_neural_fits": 6,
+  "new_spectral_fits": 1,
+  "new_adamw_updates": 320,
+  "new_fw_expansions": 16,
+  "cumulative_real_invocations": 3,
+  "cumulative_fitting_objects": 14,
+  "cumulative_adamw_updates": 880,
+  "unique_adaptive_cases": 8,
+  "interpretation": "Raw model has modest adaptive primary gain; teaching worsens primary in every evaluation source. No useful teaching increment or capacity-attributed tree claim. Constant still best both squared-error averages.",
+  "next_algorithm": "Preserve adverse teaching result; do not rescue alpha/epochs. Next fixed H-only covariance precision learns raw targets with same-network marginal-diagonal control.",
+  "evidence_scope": "Same8previouslyadaptivecases/128genes, native retained catalogue/support/masks/zeros; cached-head CPU only, no confirmation/fullpipeline/clinical result.",
+  "scientific_goal_achieved": false
+}

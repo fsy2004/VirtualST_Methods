@@ -1,0 +1,355 @@
+{
+  "schema": "virtualst.molecular_development_summary.v1",
+  "date": "2026-10-16",
+  "result_pin": {
+    "path": "work/molecular_development_20261016/run01/result.json",
+    "bytes": 120404,
+    "sha256": "b5a77f6dcf508bfe276f181afd2a21cfaa5c08febc389193f5644b9ba1cdd457"
+  },
+  "config_pin": {
+    "path": "experiments/MOLECULAR_DEVELOPMENT_20261016/config_v001.json",
+    "bytes": 9298,
+    "sha256": "9659d3db0582f31912f666b6a146f9377fa6379d2ce2e7a98dc66ae655f9e652"
+  },
+  "status": "COMPLETE",
+  "means": {
+    "molecular_raw": {
+      "poisson_deviance": 0.7173886754126445,
+      "count_mse": 0.8831794420911993,
+      "graph_difference_mse": 0.5161352933601058
+    },
+    "molecular_teaching": {
+      "poisson_deviance": 0.7833715027923936,
+      "count_mse": 0.811216293626212,
+      "graph_difference_mse": 0.4878732779205418
+    },
+    "spectral_mean": {
+      "poisson_deviance": 0.7488421282757091,
+      "count_mse": 0.7213586089959345,
+      "graph_difference_mse": 0.49252681700336143
+    },
+    "direct_mlp": {
+      "poisson_deviance": 0.7371853171275927,
+      "count_mse": 0.9072176527842966,
+      "graph_difference_mse": 0.5301538472153837
+    },
+    "constant": {
+      "poisson_deviance": 0.7876038266488579,
+      "count_mse": 0.6610965205514042,
+      "graph_difference_mse": 0.48026152091280105
+    }
+  },
+  "source_group_means": {
+    "molecular_raw": {
+      "source_groups": {
+        "STNET_HER2ST_BC23567": {
+          "poisson_deviance": 1.1799254655879414,
+          "count_mse": 2.091263091315951,
+          "graph_difference_mse": 0.5901279737912675
+        },
+        "STNET_HER2ST_BC23810": {
+          "poisson_deviance": 0.6790281412753266,
+          "count_mse": 0.5070673018365668,
+          "graph_difference_mse": 0.58456515700875
+        },
+        "STNET_HER2ST_BC23903": {
+          "poisson_deviance": 0.5309934660367394,
+          "count_mse": 0.3945609311942838,
+          "graph_difference_mse": 0.5360128978689878
+        },
+        "STNET_HER2ST_BC24044": {
+          "poisson_deviance": 0.47960762875057067,
+          "count_mse": 0.5398264440179954,
+          "graph_difference_mse": 0.3538351447714178
+        }
+      },
+      "source_count": 4,
+      "mean": {
+        "poisson_deviance": 0.7173886754126445,
+        "count_mse": 0.8831794420911993,
+        "graph_difference_mse": 0.5161352933601058
+      }
+    },
+    "molecular_teaching": {
+      "source_groups": {
+        "STNET_HER2ST_BC23567": {
+          "poisson_deviance": 1.1830890330849961,
+          "count_mse": 1.6904844479127108,
+          "graph_difference_mse": 0.5227013212423356
+        },
+        "STNET_HER2ST_BC23810": {
+          "poisson_deviance": 0.7977438306333872,
+          "count_mse": 0.6596815811101205,
+          "graph_difference_mse": 0.5797823959287913
+        },
+        "STNET_HER2ST_BC23903": {
+          "poisson_deviance": 0.6000867649291474,
+          "count_mse": 0.44511681846057727,
+          "graph_difference_mse": 0.5286911705359357
+        },
+        "STNET_HER2ST_BC24044": {
+          "poisson_deviance": 0.5525663825220439,
+          "count_mse": 0.4495823270214394,
+          "graph_difference_mse": 0.3203182239751045
+        }
+      },
+      "source_count": 4,
+      "mean": {
+        "poisson_deviance": 0.7833715027923936,
+        "count_mse": 0.811216293626212,
+        "graph_difference_mse": 0.4878732779205418
+      }
+    },
+    "spectral_mean": {
+      "source_groups": {
+        "STNET_HER2ST_BC23567": {
+          "poisson_deviance": 0.9094837124997592,
+          "count_mse": 1.3149107065409047,
+          "graph_difference_mse": 0.5255911812120946
+        },
+        "STNET_HER2ST_BC23810": {
+          "poisson_deviance": 0.7229839093495218,
+          "count_mse": 0.548741400769332,
+          "graph_difference_mse": 0.5817861100468386
+        },
+        "STNET_HER2ST_BC23903": {
+          "poisson_deviance": 0.70598281752316,
+          "count_mse": 0.533988970162079,
+          "graph_difference_mse": 0.5480764242282051
+        },
+        "STNET_HER2ST_BC24044": {
+          "poisson_deviance": 0.6569180737303952,
+          "count_mse": 0.4877933585114224,
+          "graph_difference_mse": 0.3146535525263075
+        }
+      },
+      "source_count": 4,
+      "mean": {
+        "poisson_deviance": 0.7488421282757091,
+        "count_mse": 0.7213586089959345,
+        "graph_difference_mse": 0.49252681700336143
+      }
+    },
+    "direct_mlp": {
+      "source_groups": {
+        "STNET_HER2ST_BC23567": {
+          "poisson_deviance": 1.0621323023694849,
+          "count_mse": 1.6997718721167066,
+          "graph_difference_mse": 0.5647043113284088
+        },
+        "STNET_HER2ST_BC23810": {
+          "poisson_deviance": 0.7231375941540255,
+          "count_mse": 0.5643578611015042,
+          "graph_difference_mse": 0.5854905727654983
+        },
+        "STNET_HER2ST_BC23903": {
+          "poisson_deviance": 0.6063949929446925,
+          "count_mse": 0.5264800736441414,
+          "graph_difference_mse": 0.5762479315985426
+        },
+        "STNET_HER2ST_BC24044": {
+          "poisson_deviance": 0.557076379042168,
+          "count_mse": 0.8382608042748341,
+          "graph_difference_mse": 0.3941725731690851
+        }
+      },
+      "source_count": 4,
+      "mean": {
+        "poisson_deviance": 0.7371853171275927,
+        "count_mse": 0.9072176527842966,
+        "graph_difference_mse": 0.5301538472153837
+      }
+    },
+    "constant": {
+      "source_groups": {
+        "STNET_HER2ST_BC23567": {
+          "poisson_deviance": 0.7968753151127248,
+          "count_mse": 0.6794504646695129,
+          "graph_difference_mse": 0.47327054800696866
+        },
+        "STNET_HER2ST_BC23810": {
+          "poisson_deviance": 0.7463008676997651,
+          "count_mse": 0.5675309102942216,
+          "graph_difference_mse": 0.572184998056743
+        },
+        "STNET_HER2ST_BC23903": {
+          "poisson_deviance": 0.8005657716288039,
+          "count_mse": 0.7161081483707298,
+          "graph_difference_mse": 0.5697139511542322
+        },
+        "STNET_HER2ST_BC24044": {
+          "poisson_deviance": 0.8066733521541375,
+          "count_mse": 0.6812965588711526,
+          "graph_difference_mse": 0.3058765864332604
+        }
+      },
+      "source_count": 4,
+      "mean": {
+        "poisson_deviance": 0.7876038266488579,
+        "count_mse": 0.6610965205514042,
+        "graph_difference_mse": 0.48026152091280105
+      }
+    }
+  },
+  "training": [
+    {
+      "arm": "molecular_raw",
+      "status": "COMPLETE",
+      "fit_seconds": 21.275270600001022,
+      "prediction_seconds": 1.3340355000000272,
+      "cost": {
+        "parameter_elements": 60830,
+        "trainable_parameters": 60830,
+        "buffer_elements": 75424,
+        "capacity_matched": false,
+        "student_updates": 80,
+        "teacher_fits": 0,
+        "teacher_updates": 0,
+        "total_updates": 80,
+        "total_parameter_updates": 4866400,
+        "matched_final_student": "identical MolecularFieldOptions and final student update count",
+        "teacher_fit_seconds": 0,
+        "final_student_fit_seconds": 17.735499100001107
+      }
+    },
+    {
+      "arm": "molecular_teaching",
+      "status": "COMPLETE",
+      "fit_seconds": 39.007431,
+      "prediction_seconds": 1.4348513999993884,
+      "cost": {
+        "parameter_elements": 60830,
+        "trainable_parameters": 60830,
+        "buffer_elements": 75424,
+        "capacity_matched": false,
+        "student_updates": 80,
+        "teacher_fits": 4,
+        "teacher_updates": 160,
+        "total_updates": 240,
+        "total_parameter_updates": 14599200,
+        "matched_final_student": "identical MolecularFieldOptions and final student update count",
+        "teacher_fit_seconds": 20.32259129999875,
+        "final_student_fit_seconds": 17.5031041000002
+      }
+    },
+    {
+      "arm": "spectral_mean",
+      "status": "COMPLETE",
+      "fit_seconds": 41.813808799999606,
+      "prediction_seconds": 0.8085817999999563,
+      "cost": {
+        "parameter_elements": 0,
+        "trainable_parameters": 0,
+        "buffer_elements": 114880,
+        "capacity_matched": false,
+        "completed_steps": 16,
+        "requested_steps": 16,
+        "stored_atoms": 16,
+        "coefficient_matrix_elements": 299136,
+        "learned_factor_elements": 39584,
+        "solver": "finite exact-SVD Frank-Wolfe; mean source objective"
+      }
+    },
+    {
+      "arm": "direct_mlp",
+      "status": "COMPLETE",
+      "fit_seconds": 1.0000003385357559e-06,
+      "prediction_seconds": 0.7189538999991782,
+      "cost": {
+        "parameter_elements": 25872,
+        "trainable_parameters": 0,
+        "buffer_elements": 2657,
+        "capacity_matched": false,
+        "historical_training": {
+          "steps": 80,
+          "fit_seconds": 6.871221299999888,
+          "source": {
+            "path": "work/count_development_20261014/run01/direct_mlp_attempt.json",
+            "bytes": 21628,
+            "sha256": "632622c2feb15bc946ec6bf32292d1e4b170ac6266550bca1d47bc9d1357ae92"
+          }
+        },
+        "historical_trainable_parameters": 25872,
+        "invocation_updates": 0
+      }
+    },
+    {
+      "arm": "constant",
+      "status": "COMPLETE",
+      "fit_seconds": 0.026349699999627774,
+      "prediction_seconds": 0.14814260000093782,
+      "cost": {
+        "trainable_parameters": 0,
+        "fitted_scalar_means": 128,
+        "teacher_fits": 0,
+        "teacher_updates": 0,
+        "invocation_updates": 0,
+        "capacity_matched": false
+      }
+    }
+  ],
+  "resources": {
+    "elapsed_seconds": 127.52725409999948,
+    "peak_rss_bytes": 695816192,
+    "peak_output_bytes": 22512715,
+    "resource_samples": 781,
+    "torch_cpu_threads": 1,
+    "arms": {
+      "molecular_raw": {
+        "peak_rss_bytes": 645419008,
+        "samples": 172
+      },
+      "molecular_teaching": {
+        "peak_rss_bytes": 650821632,
+        "samples": 500
+      },
+      "spectral_mean": {
+        "peak_rss_bytes": 694923264,
+        "samples": 45
+      },
+      "direct_mlp": {
+        "peak_rss_bytes": 694870016,
+        "samples": 11
+      },
+      "constant": {
+        "peak_rss_bytes": 694874112,
+        "samples": 10
+      }
+    },
+    "native_threadpool_monitor_available": true,
+    "native_threadpools": [
+      {
+        "internal_api": "openblas",
+        "user_api": "blas",
+        "num_threads": 1
+      },
+      {
+        "internal_api": "openmp",
+        "user_api": "openmp",
+        "num_threads": 1
+      },
+      {
+        "internal_api": "openmp",
+        "user_api": "openmp",
+        "num_threads": 1
+      }
+    ],
+    "monitoring": "cooperative within fit steps/folds and artifact boundaries; no asynchronous kill"
+  },
+  "fields_before_truth": 20,
+  "failed_arms": {},
+  "raw_primary_relative_gain_vs_old_mlp": 0.026854362471684712,
+  "teaching_primary_relative_worsening_vs_raw": 0.09197639946267011,
+  "interpretation": "Raw model has modest adaptive primary gain; teaching worsens primary in every evaluation source. No useful teaching increment or capacity-attributed tree claim. Constant still best both squared-error averages.",
+  "learning_decision": "Preserve adverse teaching result; do not rescue alpha/epochs. Next fixed H-only covariance precision learns raw targets with same-network marginal-diagonal control.",
+  "scope": "Same8previouslyadaptivecases/128genes, native retained catalogue/support/masks/zeros; cached-head CPU only, no confirmation/fullpipeline/clinical result.",
+  "real_invocation_index": 3,
+  "new_neural_fits": 6,
+  "new_spectral_fits": 1,
+  "new_adamw_updates": 320,
+  "new_fw_expansions": 16,
+  "cumulative_fits": 14,
+  "cumulative_adamw_updates": 880,
+  "cumulative_real_invocations": 3,
+  "unique_cases": 8
+}

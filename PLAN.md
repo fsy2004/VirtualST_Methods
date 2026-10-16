@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version5.68,2026-10-16 / D170. MOLECULAR_CIRCUIT_TEACHING_CONSTRUCTION.
+Version5.74,2026-10-16 / D176. ALLOCATION_MIXED; TOTAL_SOURCE_LEARNING_CONSTRUCTION.
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Mandate
 USER_RESEARCH_PROMPT.md; latest principles in protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English AI retrieval records. Explicit model routing:
@@ -81,33 +81,31 @@ with14prior checks, as a strong mean comparator.0.4negative and0.6mixed real out
 are preserved: best0.6primarygain0.390%, secondaryerrorsworse/E1worse/allheads, no
 uniqueimplicitincrement. Do not resume smallheadtuning or enlarge their benchmark.
 
-## L3 — Next concrete frontier
+## L3 — Current concrete frontier
 
-- Freeze one finite native-target comparison of the complete circuit learner with
-  and without complementary teaching, the unchanged nonlinear image baseline and
-  the0.8mean learner as warranted by the central distinction. Match input/scaler
-  boundary/panel/source roles, reasonable capacity/opportunity and resources.
-  One prospective config/complete prediction barrier before numeric intake.
-- Assess raw native mean accuracy/paired-data efficiency first. Joint-law fit or
-  extra query capability alone does not meet that primary hypothesis. If a flat
-  conditional mixture/simple denoiser explains gains, retain the useful simpler
-  method and adjust attribution. Change a responsible assumption after weak gain.
-- New original reading covers CellOracle/CSOmap/scTenifoldKnk/Geneformer and their
-  implementation/version limitations, conditional circuits, Noise2Self and clinical
-  spatial programs. Sources/depth/download identity in
-  literature/paradigm_learning_20261016. Known-procedure naming is not novelty.
-  Remaining original-body/supplement/final-version gaps stay open.
-- Two existing personal skills adapted with backup and validation; no duplicate
-  skills/runtime/hooks installed. GitHub prompt transfer uses actual program
-  feedback to propose concrete algorithm changes. knowledge/history_skill_distillation_20261016.md links exact user-history corrections and source/license boundaries.
-- No new real arrays/scientific fits/server/install/dataweights this slice. Public
-  native inputs remain sufficient for this construction. User starts a concretely
-  needed server. Teachers add compute, so present goal is data efficiency/accuracy,
-  not an already established speed/physical-cost gain.
+- Allocation run COMPLETE: tree.650151350/flat.651220709/raw.717388675/
+  constant.787603827 primary. Tree9.3725%betterraw average but only2of4sources;
+  tree-over-flat0.1642% and3of4. Mixedfamily signal, no substantive hierarchy
+  increment. Both118456parameters; constant winsbothsquared-error averages.
+- Exactprespecified decomposition:90.3506%of averagegain isobservedmass,
+  mainlyE1. Treeallocationcomponent slightlybetterall4vsraw. This identifies a
+  responsible learningobject, not a proved sourcecapturecausalmechanism.
+- Develop ONE substantive total/sourcelearning construction or stronger useful
+  public-data capability. A criticalmath delegate owns the new
+  knowledge/post_allocation_construction_20261016.md and sourceJSONL; prior
+  allocationmath and17executed sources stayfrozen. Complete equations and
+  minimal code before another useful discriminator; no rank/epoch/blendrescue,
+  repeated oldcase campaign or generic validation expansion.
+- Preserve failedsoftteaching/precision and all mixedsource results. Native
+  outputunits, masks, zeros, unknownaliases/pretraining and adaptivehistory
+  remain explicit. Newdata/server only after concrete necessary resourceplan.
+- Update AIretrieval records/indexes and inspectedownedprivate Git; no diagrams,
+  PDF, automation/publicrelease or finalscientificmainline claim.
 
 ## Evidence and recovery
 
-Cumulative scientific path remains2realinvocations/7learnedarmfits/560updates on the
+Cumulative scientific path is5realinvocations/23fittingobjects/1440AdamWupdates
++16Frank-Wolfe expansions on the
 same8adaptiveHER2STcases. Nativecatalogue/support/masks/zeros/sourcealias/encoder
 pretraining limits and195historicalsource/test bytes remain intact. No untouched
 confirmation, absolute-molecule or fine-resolution result follows from this work.
@@ -122,3 +120,67 @@ private_sync.json. Final scientific mainline remains open for conversation.
 Useroptionalreply2026-10-16: both capability routes remain open; select by method
 potential and public-data feasibility. Current construction has priority, not an
 irrevocable final scientific commitment.
+
+## D171 current execution and next algorithm
+
+User requests continuous forward method/code development from transferred ideas
+and our own task construction; build minimum implementations and ask material
+choices in conversation. Ordinary slice completion is not a project stop.
+
+Frozen config SHA9659d3db0582f31912f666b6a146f9377fa6379d2ce2e7a98dc66ae655f9e652:
+same8adaptivecases/128genes; molecularraw/teaching80studentupdates,4teachers40updates,
+spectralmean16FWexpansions/R8, unchangedMLP/constant;300sarm/1200sinvocation/3GiBRSS/
+512MiB/oneCPUthread. ProtocolMOLECULAR_DEVELOPMENT_20261016_v001.md defines20fields
+beforeheldtruth.33affectedconstructedchecks pass10.033s; exactunfitted0.9source
+archived. Depth-batched messages/regionpooling preserve law, producer versus case
+provenance is explicit, and count-mask denominators stayfloat64.
+
+Independent next algorithm: molecular covariance teaching. Preserve raw counts,
+use fixed H-only cross-gene/region precision from an out-of-source teacher in a
+proper mean quadratic objective. Exact categorical-tree moments admit Gaussian
+innovation message solves without dense(NG)^2 or adaptiveCG. Compare fullC with
+same-teacher marginaldiag(C), not merely Poisson diagonal. Newtree_precision.py/
+precision_learning.py are outside this frozen run's execution closure. They do
+not add arms to it. Proper-mean identity needs a common conditional mean or an
+appropriate independent-source target; no source-shift cure is implied. Change
+the responsible learner after evidence instead of extending weak old headtuning.
+
+## D172 actual outcome and continuation
+
+First run completed without failure/retry. Result snapshot reports127.5272541s,
+695816192bytes peakRSS and20persistedfields before held truth. Six new neural fits
+plus one spectral fit used320AdamWupdates and16FWexpansions. Exact negative outcomes,
+oldMLP cost and capacity/source/assay limits remain in the summary/result manifest.
+Do not rescue alpha/epochs or widen the old comparison. Next proper quadratic mean
+identity is conditional on fixed H-only SPD weights/common target, with finite-family
+projection and source-heterogeneity limits; it does not preserve the old Poisson
+projection or establish a source-shift cure.
+
+An actual automatic compaction triggered continuationV007. Follow
+manifests/continuation_20261016_v007.json for actual owner/child registration.
+The successor resumes the concrete new freeze/run, not the already completed run.
+
+## D174 current measured outcome and next construction
+
+One precision invocation completed20fields beforetruth,7fits400updates,
+102.1110145s/662401024bytesRSS snapshot, nofailure/retry; full/diag share exact
+geometry SHA. Full6.561%betterdiag but5.315%worsenative/5.598%worseraw all4sources.
+This fails the prospective useful covariance signal. Native removal of jointterm
+also does not beat oldraw here. Fixed-SPD mean identity remains algebraically valid
+within its stated conditions; finite-family/count-score utility is not established.
+
+Change the learned mean itself: image-only total plus shared-program recursive
+gene allocations; matched flat control. Ordinary method construction continues.
+Actual completion/check/freeze/run states remain in STATE/experiment manifests.
+No final scientific mainline selected, no new compaction/continuation event.
+
+## D176 measured mixed result and forward mathematics
+
+Allocationrun complete16fields beforetruth,2new80updatefits,55.7503651s/
+639512576bytesRSS;17sourcepins/no-picklereload/originalrawfields verified.
+Meanprimarygain9.3725%vsraw is not broadsourcegain: onlyE1/F1better,G2/H1worse;
+118456vs60830parameters and90.3506%observedmassattribution retained. Matchedflat
+hasalmostsameprimary atlowercachedheadcost. Preserve independent mathematical
+conservation behavior withoutcreditingitwithsubstantialempiricalincrement.
+Next mathematical object follows actual total/source/generalization bottleneck,
+not a newalpha/rank/epochgrid. Bothcapabilityroutes remain open by methodpotential.

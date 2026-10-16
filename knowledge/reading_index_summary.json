@@ -1,17 +1,17 @@
 {
   "schema": "virtualst.reading_lookup.v1",
   "date": "2026-10-16",
-  "source_files_with_title_rows": 67,
-  "title_observations": 1756,
-  "normalized_title_groups": 753,
+  "source_files_with_title_rows": 71,
+  "title_observations": 1763,
+  "normalized_title_groups": 756,
   "malformed_rows": [],
   "canonical_studies_rows": 104,
   "master_2026_rows": 124,
   "policy": "Retrieval aid across VST, adjacent and theory sources. No automatic depth upgrade, full-read claim, complete coverage or independent-study count.",
   "index": {
     "path": "knowledge/reading_index.jsonl",
-    "bytes": 550769,
-    "sha256": "48e787a94005da9a4d7379d125a66021657445d18b49bda2e8cf97bb2464f9e7"
+    "bytes": 553092,
+    "sha256": "75506979e26e09b5255b4ce8268894b794ba52c1bfc874f4bf9b179d848216f1"
   },
   "source_pins": [
     {
@@ -415,6 +415,30 @@
       "bytes": 9260,
       "sha256": "5c0182cb77b45e54d63fc9c9adbf382a33dc4ea266a870ea164d1e988b09489e",
       "title_rows": 3
+    },
+    {
+      "path": "literature/teaching_iteration_20261016/balanced_sources.jsonl",
+      "bytes": 5802,
+      "sha256": "0cee25efd12633e64c7856116e18278dab96be5895c0dd83d9d7e5c28671fdf0",
+      "title_rows": 2
+    },
+    {
+      "path": "literature/teaching_iteration_20261016/precision_freeze_refresh.jsonl",
+      "bytes": 2533,
+      "sha256": "515ab8c6e4216ffc10d84448006823ea94f468692dbe170007d864ddff5dd5ed",
+      "title_rows": 2
+    },
+    {
+      "path": "literature/teaching_iteration_20261016/precision_next_sources.jsonl",
+      "bytes": 8318,
+      "sha256": "7d88695c402251b241622801a51dece1a8d6111e103a3a3f19ab1b99b04530c6",
+      "title_rows": 1
+    },
+    {
+      "path": "literature/teaching_iteration_20261016/theory_sources.jsonl",
+      "bytes": 6795,
+      "sha256": "d575910d524d4e13d1c837661e8e4c2593705445eeefb268ee50f2dd5d75cae5",
+      "title_rows": 2
     }
   ]
 }

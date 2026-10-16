@@ -403,3 +403,6 @@ knowledge/*20261016*.md -text whitespace=blank-at-eol,-blank-at-eof,space-before
 protocols/*20261016*.md -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
 experiments/MOLECULAR_TEACHING_20261016/*.txt -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
 knowledge/PROJECT_MEMORY.md -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+
+# D176 preserve archived source/test bytes across Windows and Linux checkouts
+archive/20261016_molecular_v09/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol

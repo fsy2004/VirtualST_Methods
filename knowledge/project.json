@@ -3,8 +3,8 @@
   "id": "VirtualST",
   "date": "2026-10-16",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "owner_thread": "01a12e8d-21af-7d61-982e-fdfa8f4e883a",
-  "predecessor_status": "FROZEN_AFTER_ACTUAL_TRANSFER_COMPLETE_V006",
+  "owner_thread": "01a144e4-c50e-7713-8be6-eea9fd8787db",
+  "predecessor_status": "V007_PREDECESSOR_FROZEN_AFTER_ACTUAL_TRANSFER",
   "base_commit": "2fd5f15d5b838782241063a4e127d0e8a6cc2965",
   "authority": [
     "USER_RESEARCH_PROMPT.md",
@@ -13,8 +13,8 @@
     "STATE.md",
     "DECISIONS.md"
   ],
-  "phase": "D170 complete molecular circuit and cross-source teaching construction",
-  "protocol": "protocols/PARADIGM_LEARNING_20261016.md",
+  "phase": "substantive next estimator mathematics after fifth adaptive real invocation",
+  "protocol": "protocols/MOLECULAR_DEVELOPMENT_20261016_v001.md",
   "canonical_indexes": {
     "materials": "knowledge/materials.jsonl",
     "directions": "knowledge/directions.jsonl",
@@ -98,7 +98,20 @@
     "history_distillation": "knowledge/history_skill_distillation_20261016.md",
     "current_skill_adaptation": "knowledge/skills_adaptation_20261016.json",
     "model_policy": "knowledge/model_policy.json",
-    "fresh_chat_continuation": "docs/agents/continuation.md"
+    "fresh_chat_continuation": "docs/agents/continuation.md",
+    "molecular_development": "src/virtualst/molecular_development.py",
+    "molecular_development_config": "experiments/MOLECULAR_DEVELOPMENT_20261016/config_v001.json",
+    "compiled_circuit": "src/virtualst/compiled_circuit.py",
+    "feature_identity": "src/virtualst/feature_identity.py",
+    "covariance_teaching_math": "knowledge/next_teaching_algorithm_20261016.md",
+    "molecular_result": "knowledge/molecular_development_result_20261016.md",
+    "molecular_summary": "experiments/MOLECULAR_DEVELOPMENT_20261016/summary_v001.json",
+    "molecular_development_manifest": "manifests/molecular_development_20261016.json",
+    "tree_precision": "src/virtualst/tree_precision.py",
+    "precision_learning": "src/virtualst/precision_learning.py",
+    "precision_development": "src/virtualst/precision_development.py",
+    "mean_preserving_component": "src/virtualst/mean_preserving_circuit.py",
+    "current_continuation": "manifests/continuation_20261016_v007.json"
   },
   "historical_indexes": {
     "studies": "literature/studies.jsonl",
@@ -127,7 +140,7 @@
     ]
   },
   "scientific_goal_achieved": false,
-  "new_scientific_runs": 2,
+  "new_scientific_runs": 3,
   "final_mainline": "USER_RESERVED_AFTER_RECOMMENDATION",
   "remote": {
     "name": "fsy2004/VirtualST_Methods",
@@ -149,20 +162,8 @@
     "historical_policy": "preserve exact original non-English bytes and literal identities; consult English overlay"
   },
   "automation": "DELETED_DO_NOT_RECREATE",
-  "status": "MOLECULAR_CIRCUIT_TEACHING_CONSTRUCTION",
-  "current_recommendation": {
-    "status": "COMPLETE_MOLECULAR_TEACHING_CANDIDATE_UNMEASURED",
-    "path": "protocols/PARADIGM_LEARNING_20261016.md",
-    "primary_capability": "native-support captured-mean prediction accuracy",
-    "algorithm_selected": false,
-    "numerical_release": "11NEWCONSTRUCTEDCHECKS;NO_NEW_REAL_FIT",
-    "user_information_mainline_choice": "UNSELECTED",
-    "design_version": "0.9 conditional molecular tree and out-of-source complementary teaching",
-    "innovation_criterion": "Substantially improving existing methods is innovation; new paradigm/model/theorem optional",
-    "real_data_fit": false,
-    "real_data_fit_scope": "prior0.4fourfits+0.6threeresidualfits;no0.7/0.8/0.9realfit",
-    "user_capability_preference": "OPEN_BOTH_BY_POTENTIAL_AND_PUBLIC_FEASIBILITY"
-  },
+  "status": "ALLOCATION_MIXED_TOTAL_SOURCE_LEARNING_CONSTRUCTION",
+  "current_recommendation": "Develop responsible total/source learning or stronger public-data capability; no selected finalmainline.",
   "discovery_contract": {
     "historical_templates": "six original N3/M1/query-independent common-field templates stay closed provenance; do not reuse their scope as reset defaults",
     "target_freeze": "user direction/information choice then prospective measured-target contract before evaluator/code",
@@ -193,8 +194,8 @@
     }
   },
   "scientific_jobs_pending": 0,
-  "agents_pending": 0,
-  "sync_record": "work/paradigm_learning_20261016/private_sync.json",
+  "agents_pending": 2,
+  "sync_record": "work/molecular_development_20261016/private_sync.json",
   "direction_selection_contract": {
     "user_instruction": "Chosen direction must solve an existing VirtualST problem such as cost, resolution or correctness.",
     "canonical_text": "knowledge/problem_led_targets.md",
@@ -581,40 +582,55 @@
     "actual_compaction_fresh_chat_required": true,
     "transfer_procedure": "docs/agents/continuation.md"
   },
-  "immediate_next": "Construct/freeze one finite same-tree raw/teaching native-count comparison with strong image/mean controls, then smallest useful real discriminator.",
+  "immediate_next": "Construct one complete next estimator from observedmass/allocation evidence; minimalcode before new prospective comparison; no rank/epoch/blend rescue.",
   "current_implementation": {
     "source": "src/virtualst",
     "behavior_checks": 92,
     "real_arrays_decoded": {
       "per_invocation_cached_image_archives": 8,
       "per_invocation_requested_count_matrices": 8,
-      "invocations": 2,
+      "invocations": 5,
       "unique_cases": 8
     },
-    "real_fits": 7,
+    "real_fits": 23,
     "server_jobs": 0,
     "final_mainline_selected": false,
     "generic_monotone_control_implemented": true,
     "behavior_checks_post_compact_query": 3,
-    "real_updates": 560,
-    "real_invocations": 2,
+    "real_updates": 1440,
+    "real_invocations": 5,
     "residual_state_implemented": true,
     "residual_state_real_fits": 1,
     "explicit_and_tangent_residual_controls_implemented": true,
     "complete_fields_before_truth": 20,
-    "behavior_checks_scope": "81historical atpinnedversions +11finalmolecularchecks, onepre-repairfailure retained",
+    "behavior_checks_scope": "Historical cumulative counts retain original pinnedversions; D17133affected and D17215newgroups recorded separately, not summed as unique.",
     "unique_real_cases": 8,
     "score_residual_prior_implemented": true,
     "score_residual_prior_integrated": false,
     "score_residual_prior_real_fits": 0,
     "full_image_count_operator_integrated": true,
-    "full_image_count_operator_real_fits": 0,
+    "full_image_count_operator_real_fits": 1,
     "new_operator_constructed_checks": 14,
     "mean_entropic_same_map_controls": true,
     "molecular_field_integrated": true,
-    "molecular_teaching_real_fits": 0,
+    "molecular_teaching_real_fits": 6,
     "new_molecular_constructed_checks": 11,
     "same_capacity_raw_teaching_controls": true,
-    "molecular_final_check_seconds": 4.125731499999802
-  }
+    "molecular_final_check_seconds": 4.125731499999802,
+    "new_fw_expansions": 16,
+    "molecular_teaching_fit_scope": "rawstudent1+teachingstudent1+sourceheldoutteachers4",
+    "precision_mean_learner_implemented": true,
+    "precision_mean_learner_real_fits": 7,
+    "new_precision_and_mean_component_constructed_checks": 15,
+    "precision_and_component_check_seconds": 5.224355199999991,
+    "precision_new_updates": 400,
+    "precision_result": "COMPLETE_NEGATIVE_USEFUL_COVARIANCE_CONDITION",
+    "allocation_estimator_status": "COMPLETE_TWO_ARM_REAL_COMPARISON_MIXED",
+    "allocation_real_fits": 2,
+    "allocation_new_updates": 160,
+    "allocation_constructed_groups": 16,
+    "allocation_real_result": "manifests/allocation_development_20261016.json"
+  },
+  "predecessor_thread": "01a12e8d-21af-7d61-982e-fdfa8f4e883a",
+  "precision_development_result": "manifests/precision_development_20261016.json"
 }

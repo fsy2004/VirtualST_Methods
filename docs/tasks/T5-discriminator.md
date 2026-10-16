@@ -1,7 +1,10 @@
 # T5-discriminator
 
-Status: 0.6complete limited/mixed;0.7no realfit
-Category: method
-Blocked by: T3newscore-estimator configuration
-
-0.6base.737185/tangent.734314/state.734671 primary;allresiduals worsen squared-errors,E1worsens,no uniqueimplicitincrement. Do not expand0.6benchmark. Nextsmallquestion: do native-risk residual coordinates provide useful gain over unchangedbase/cheapresidual? No secondpost-resultrealrun inD168.
+Status:D176 allocation realcomparison COMPLETE/mixed. Nexttotal/sourcelearningmath.
+Treeprimary.650151vsraw.717389 (9.3725%gain) butonly2of4sourcesbetter;
+flat.651221 nearlymatches atlowerfitcost.90.3506%gainobservedmass/mainlyE1.
+Constantwinsbothsquarederrors. NoK/epoch/blendrescue orbroaderoldcasebenchmark.
+Nextcompleteonechangedlearningobject andminimalcode, notanotherunfoundedmodule.
+Newcriticalnote:knowledge/post_allocation_construction_20261016.md (inprogress).
+Exact5run/23fit/1440update+16FW/adaptive8caseevidence inPLAN5.74/STATE/manifests.
+No newconfig/run orindependentconfirmation implied. Finalmainlineopen.

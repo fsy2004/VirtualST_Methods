@@ -301,8 +301,13 @@ def validate_public_research(problems):
     if resolution['empirically_closed_findings'] or any(resolution[key] for key in ['efficacy_approved', 'novelty_approved', 'numerical_release']):
         problems.append('public-unexpected-empirical-approval')
     public_state = project.get('D154_current_recommendation_history', project['current_recommendation'])
-    if recommendation['preferred']['id'] != public_state['preferred'] or project['agents_pending'] or project['scientific_jobs_pending']:
+    # This is the D154 recommendation record, not a prohibition on later
+    # authorized work. Live delegates/jobs may be active in subsequent stages.
+    if recommendation['preferred']['id'] != public_state['preferred']:
         problems.append('public-current-project-state')
+    if any(type(project.get(key)) is not int or project[key] < 0
+           for key in ('agents_pending', 'scientific_jobs_pending')):
+        problems.append('invalid-live-project-work-counters')
     preservation = read('manifests/public_data_direction_prefix_preservation_20261012.json')
     for pin in preservation['pins']:
         prior = git('show', preservation['base'] + ':' + pin['path'])

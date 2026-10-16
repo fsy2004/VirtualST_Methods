@@ -19,6 +19,8 @@ from .model import Prediction
 from .molecular_circuit import (CircuitState, prior_marginals, prior_log_marginals,
                                masked_log_prob, conditional_mean)
 from .operator_features import FullImageDictionary
+from .feature_identity import feature_identity
+from .compiled_circuit import CompiledTree, compile_tree
 
 
 @dataclass(frozen=True)
@@ -60,6 +62,8 @@ class RegionTree:
     parent: torch.Tensor
     leaf_nodes: torch.Tensor
     members: tuple[tuple[int, ...], ...]
+    topology: CompiledTree | None = None
+    sizes: torch.Tensor | None = None
 
 
 def image_region_tree(image):
@@ -106,8 +110,10 @@ def image_region_tree(image):
         build(sequence[cut:], index)
 
     build(list(range(n)), -1)
-    return RegionTree(torch.tensor(parents, dtype=torch.long),
-                      torch.tensor(leaves, dtype=torch.long), tuple(members))
+    parent = torch.tensor(parents, dtype=torch.long)
+    leaf_nodes = torch.tensor(leaves, dtype=torch.long)
+    return RegionTree(parent, leaf_nodes, tuple(members), compile_tree(parent,leaf_nodes),
+                      torch.tensor([len(indices) for indices in members],dtype=torch.float64))
 
 
 @dataclass(frozen=True)
@@ -150,7 +156,7 @@ def _validate_pairs(training_cases):
                 or observation.counts.dtype != torch.float64):
             raise ValueError('this prototype fits CPU float64 cases')
         if (observation.gene_ids != reference.gene_ids or image.assay != first.assay
-                or image.support != first.support or image.feature_source != first.feature_source
+                or image.support != first.support or feature_identity(image) != feature_identity(first)
                 or image.features.shape[1] != first.features.shape[1]):
             raise ValueError('one ordered gene panel/assay/support/image producer required')
     return pairs
@@ -167,7 +173,7 @@ def _mean_offset(pairs, floor):
         safe = torch.zeros_like(observation.counts)
         safe[mask] = observation.counts[mask]
         numerator += weight*safe.sum(0)
-        denominator += weight*mask.sum(0)
+        denominator += weight*mask.sum(0).to(torch.float64)
     if torch.any(denominator <= 0):
         raise ValueError('every trained gene needs observations inside each fitting fold')
     offset = (numerator/denominator).clamp_min(floor).log()
@@ -191,7 +197,7 @@ class MolecularField(torch.nn.Module):
     couple spot states. They are statistical programs, not identified cell types,
     regulatory directions or causal intervention responses.
     """
-    schema = 'virtualst-molecular-field-v1'
+    schema = 'virtualst-molecular-field-v2'
 
     def __init__(self, feature_width, gene_ids, *, assay, support, feature_source,
                  options, fit_case_ids=(), fit_groups=()):
@@ -204,6 +210,7 @@ class MolecularField(torch.nn.Module):
         self.options = options
         self.fit_case_ids, self.fit_groups = tuple(fit_case_ids), tuple(fit_groups)
         self.report = {}
+        self.fit_feature_sources = {}
         self.model_id = None
         self.dictionary = FullImageDictionary(feature_width,
             fourier_width=options.fourier_width, bandwidth=options.bandwidth,
@@ -230,22 +237,33 @@ class MolecularField(torch.nn.Module):
     def _initialized(cls, pairs, options):
         first, observation = pairs[0]
         model = cls(first.features.shape[1], observation.gene_ids,
-            assay=first.assay, support=first.support, feature_source=first.feature_source,
+            assay=first.assay, support=first.support, feature_source=feature_identity(first),
             options=options, fit_case_ids=tuple(image.case_id for image, _ in pairs),
             fit_groups=tuple(sorted({image.source_group for image, _ in pairs})))
         model.dictionary.fit(tuple(image for image, _ in pairs))
+        model.fit_feature_sources = {image.case_id:image.feature_source for image,_ in pairs}
         with torch.no_grad():
             model.offset.copy_(_mean_offset(pairs, options.mean_floor))
         return model
 
     def _circuit(self, phi, tree):
         hidden = self.encoder(phi)
-        pooled = torch.stack([hidden[list(indices)].mean(0) for indices in tree.members])
+        topology = tree.topology if tree.topology is not None else compile_tree(tree.parent,tree.leaf_nodes)
+        sizes = tree.sizes if tree.sizes is not None else hidden.new_tensor([len(indices) for indices in tree.members])
+        # Sum leaf features bottom-up in depth batches. Region pooling has the
+        # same mean as membership indexing, without one autograd op per node.
+        sums = [None]*len(topology.nodes_by_depth)
+        for depth in reversed(range(len(sums))):
+            values = hidden.new_zeros((len(topology.nodes_by_depth[depth]),hidden.shape[1]))
+            values = values.index_add(0,topology.leaf_positions[depth],hidden[topology.leaf_rows[depth]])
+            if depth+1<len(sums):
+                values = values.index_add(0,topology.parent_positions[depth+1],sums[depth+1])
+            sums[depth]=values
+        pooled = torch.cat(sums,0)[topology.restore_nodes]/sizes[:,None]
         log_root = self.root_gate(pooled[0]).log_softmax(0)
         if len(tree.parent) > 1:
             child = pooled[1:]
             parent = pooled[tree.parent[1:]]
-            sizes = hidden.new_tensor([len(indices) for indices in tree.members])
             ratios = torch.stack(((sizes[1:]/sizes[tree.parent[1:]]).log(),
                                   (sizes[1:]/len(hidden)).log()), 1)
             logits = self.edge_gate(torch.cat((child, parent, ratios), 1))
@@ -253,7 +271,7 @@ class MolecularField(torch.nn.Module):
         else:
             log_transition = hidden.new_empty((0, self.options.states, self.options.states))
         log_rate = self.offset[None, None, :] + self.readout(hidden)[:, None, :] + self.state_offsets[None, :, :]
-        return CircuitState(log_root, log_transition, log_rate, tree.parent, tree.leaf_nodes)
+        return CircuitState(log_root, log_transition, log_rate, tree.parent, tree.leaf_nodes,topology)
 
     def _prepare(self, pairs):
         return tuple((image, observation, self.dictionary(image).detach(), image_region_tree(image))
@@ -268,7 +286,7 @@ class MolecularField(torch.nn.Module):
             raise FloatingPointError('nonfinite/nonpositive H-only count mean; not clipped')
         return log_mean, mean
 
-    def _optimize(self, pairs, *, steps, soft_targets=None, joint_only=False):
+    def _optimize(self, pairs, *, steps, soft_targets=None, joint_only=False, guard=None):
         prepared = self._prepare(pairs)
         groups = Counter(image.source_group for image, _ in pairs)
         optimizer = torch.optim.AdamW(self.parameters(), lr=self.options.learning_rate,
@@ -276,6 +294,8 @@ class MolecularField(torch.nn.Module):
         history = []
         start = time.perf_counter()
         for step in range(steps):
+            if guard is not None:
+                guard()
             optimizer.zero_grad()
             losses = []
             for image, observation, phi, tree in prepared:
@@ -303,15 +323,19 @@ class MolecularField(torch.nn.Module):
                 raise FloatingPointError('nonfinite molecular fitting gradient')
             optimizer.step()
             history.append(dict(step=step+1, objective_before_update=float(objective.detach())))
+            if guard is not None:
+                guard()
         return dict(steps=steps, seconds=time.perf_counter()-start, history=history,
                     objective='native joint count log likelihood' if joint_only
                     else 'soft/raw mean score + declared raw joint term')
 
     @classmethod
-    def fit(cls, training_cases, *, options=None, teaching=True):
+    def fit(cls, training_cases, *, options=None, teaching=True, guard=None):
         options = options or MolecularFieldOptions()
         options.validate()
         pairs = _validate_pairs(training_cases)
+        if guard is not None:
+            guard()
         if type(teaching) is not bool:
             raise ValueError('explicit boolean teaching mode required')
         sources = tuple(sorted({image.source_group for image, _ in pairs}))
@@ -320,12 +344,16 @@ class MolecularField(torch.nn.Module):
         soft_targets, fold_report = ({}, [])
         if teaching:
             for source in sources:
+                if guard is not None:
+                    guard()
                 fitting = tuple(pair for pair in pairs if pair[0].source_group != source)
                 held = tuple(pair for pair in pairs if pair[0].source_group == source)
                 teacher = cls._initialized(fitting, options)
-                trace = teacher._optimize(fitting, steps=options.teacher_steps, joint_only=True)
+                trace = teacher._optimize(fitting, steps=options.teacher_steps, joint_only=True, guard=guard)
                 teacher._seal(dict(kind='out-of-source teacher', training=trace))
                 for image, observation in held:
+                    if guard is not None:
+                        guard()
                     soft_targets[image.case_id] = make_soft_targets(teacher, image, observation,
                         raw_fraction=options.raw_fraction, blocks=options.gene_blocks,
                         seed=options.seed)
@@ -336,7 +364,7 @@ class MolecularField(torch.nn.Module):
                 del teacher
         student = cls._initialized(pairs, options)
         trace = student._optimize(pairs, steps=options.student_steps,
-                                 soft_targets=soft_targets if teaching else None)
+                                 soft_targets=soft_targets if teaching else None, guard=guard)
         reports = []
         for image, observation in pairs:
             target = soft_targets.get(image.case_id)
@@ -357,7 +385,7 @@ class MolecularField(torch.nn.Module):
             gene_ids=list(self.gene_ids), assay=self.assay, support=self.support,
             feature_source=self.feature_source, options=asdict(self.options),
             dictionary=self.dictionary.configuration(), fit_case_ids=list(self.fit_case_ids),
-            fit_groups=list(self.fit_groups), report=self.report)
+            fit_groups=list(self.fit_groups), fit_feature_sources=self.fit_feature_sources, report=self.report)
 
     def _identity(self):
         digest = sha256(_json(self.configuration()).encode())
@@ -383,7 +411,7 @@ class MolecularField(torch.nn.Module):
         self._fitted()
         image.validate()
         if (image.assay != self.assay or image.support != self.support
-                or image.feature_source != self.feature_source
+                or feature_identity(image) != self.feature_source
                 or image.features.device.type != 'cpu' or image.features.dtype != torch.float64):
             raise ValueError('image deployment contract differs')
         state = self._circuit(self.dictionary(image), image_region_tree(image))
@@ -447,6 +475,7 @@ class MolecularField(torch.nn.Module):
                     raise ValueError('nonfinite molecular artifact')
                 restored[name] = torch.from_numpy(array.copy())
             model.load_state_dict(restored)
+            model.fit_feature_sources=meta['fit_feature_sources']
             model.dictionary.set_fit_ancestry(meta['fit_groups'], meta['fit_case_ids'])
             if model.dictionary.configuration() != meta['dictionary']:
                 raise ValueError('molecular dictionary conventions differ')

@@ -9,6 +9,7 @@ messages cost O(V K**2 + N K G), without hidden-assignment enumeration.
 from dataclasses import dataclass
 
 import torch
+from . import compiled_circuit
 
 
 @dataclass(frozen=True)
@@ -18,6 +19,7 @@ class CircuitState:
     log_rate: torch.Tensor
     parent: torch.Tensor
     leaf_nodes: torch.Tensor
+    topology: compiled_circuit.CompiledTree | None = None
 
 
 @dataclass(frozen=True)
@@ -101,6 +103,8 @@ def _prior_logs(state):
 def prior_log_marginals(state):
     """Return log priors without losing tiny state mass before rate weighting."""
     validate_state(state)
+    if state.topology is not None:
+        return compiled_circuit.prior_logs(state, state.topology)
     return _prior_logs(state)
 
 
@@ -172,6 +176,8 @@ def masked_log_prob(state, counts, observed):
     """Log probability of selected count cells, marginalizing all hidden states."""
     validate_state(state)
     _validate_evidence(state, counts, observed)
+    if state.topology is not None:
+        return compiled_circuit.log_prob(state, counts, observed, state.topology)
     if not bool(observed.any()):
         return _zero_log_prob(state)
     return _upward(state, counts, observed)[-1]
@@ -185,6 +191,9 @@ def posterior(state, counts, mask):
     """
     validate_state(state)
     _validate_evidence(state, counts, mask)
+    if state.topology is not None:
+        log_prob, node_logs, edges = compiled_circuit.posterior_logs(state, counts, mask, state.topology)
+        return CircuitPosterior(log_prob, node_logs.exp(), edges, node_logs)
     v, k = state.parent.numel(), state.log_root.numel()
     if not bool(mask.any()):
         node_logs = _prior_logs(state)
@@ -244,7 +253,7 @@ def mean(state, gene_indices=None):
     validate_state(state)
     indices = _gene_indices(state, gene_indices)
     eta = state.log_rate if indices is None else state.log_rate[:, :, indices]
-    leaf_logs = _prior_logs(state)[state.leaf_nodes]
+    leaf_logs = prior_log_marginals(state)[state.leaf_nodes]
     return torch.logsumexp(leaf_logs[:, :, None] + eta, dim=1).exp()
 
 

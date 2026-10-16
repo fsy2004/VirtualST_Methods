@@ -18,6 +18,7 @@ import torch
 from .model import Prediction
 from .operator_features import FullImageDictionary
 from .operator_solver import OperatorBlock, fit_operator
+from .feature_identity import feature_identity
 
 
 @dataclass(frozen=True)
@@ -81,7 +82,7 @@ class SourceRegretCountOperator(torch.nn.Module):
     Source weights affect fitting only. Section context makes predictions depend
     on the declared image support; this is not a pointwise crop-only predictor.
     """
-    schema = 'virtualst-source-regret-count-operator-v1'
+    schema = 'virtualst-source-regret-count-operator-v2'
 
     def __init__(self, dictionary, gene_ids, intercept, left_atoms, right_atoms,
                  coefficients, *, assay, support, feature_source, options,
@@ -121,7 +122,7 @@ class SourceRegretCountOperator(torch.nn.Module):
 
     @classmethod
     @torch.no_grad()
-    def fit(cls, training_cases, *, options):
+    def fit(cls, training_cases, *, options, guard=None):
         """Fit from declared (ImageCase, CountObservation) pairs, never held RNA.
 
         The intercept minimizes the equal-source/section/observed-cell mean
@@ -129,6 +130,8 @@ class SourceRegretCountOperator(torch.nn.Module):
         genes. Entropic optimization then uses excess risk about this offset.
         """
         options.validate()
+        if guard is not None:
+            guard()
         pairs = tuple(training_cases)
         if not pairs:
             raise ValueError('declared fitting cases required')
@@ -143,7 +146,7 @@ class SourceRegretCountOperator(torch.nn.Module):
                     or observation.counts.dtype != torch.float64):
                 raise ValueError('this prototype fits CPU float64 cases')
             if (observation.gene_ids != obs0.gene_ids or image.assay != first.assay
-                    or image.support != first.support or image.feature_source != first.feature_source
+                    or image.support != first.support or feature_identity(image) != feature_identity(first)
                     or image.features.shape[1] != first.features.shape[1]):
                 raise ValueError('one trained panel/assay/support/feature producer required')
         groups = Counter(image.source_group for image in images)
@@ -161,7 +164,7 @@ class SourceRegretCountOperator(torch.nn.Module):
             denominator.add_(mask.sum(0).to(torch.float64), alpha=weight)
             sections.append(dict(case_id=image.case_id, source_group=image.source_group,
                 observed_cells=observed_cells, source_equal_cell_weight=weight,
-                observation_source=observation.source))
+                observation_source=observation.source, feature_case_source=image.feature_source))
         if torch.any(denominator <= 0):
             raise ValueError('each queried gene needs fitting observations')
         mean = (numerator / denominator).clamp_min(options.mean_floor)
@@ -180,7 +183,7 @@ class SourceRegretCountOperator(torch.nn.Module):
         keys = ('radius', 'steps', 'aggregation', 'temperature', 'ridge',
                 'correction_steps', 'inner_steps', 'gap_tolerance', 'line_tolerance',
                 'line_steps', 'armijo', 'backtracking_steps', 'damping')
-        result = fit_operator(blocks, **{name: getattr(options, name) for name in keys})
+        result = fit_operator(blocks, guard=guard, **{name: getattr(options, name) for name in keys})
         report = dict(history=result.history, last_gap=result.last_gap,
             requested_steps=result.requested_steps, completed_steps=result.completed_steps,
             stop_reason=result.stop_reason, stored_atoms=len(result.coefficients),
@@ -190,7 +193,7 @@ class SourceRegretCountOperator(torch.nn.Module):
             scientific_efficacy='unmeasured')
         return cls(dictionary, obs0.gene_ids, intercept, result.left_atoms,
             result.right_atoms, result.coefficients, assay=first.assay,
-            support=first.support, feature_source=first.feature_source,
+            support=first.support, feature_source=feature_identity(first),
             options=options, fit_case_ids=result.fit_case_ids,
             fit_source_groups=result.source_groups, training_sections=sections,
             fit_report=report)
@@ -225,7 +228,7 @@ class SourceRegretCountOperator(torch.nn.Module):
         self._unchanged()
         image.validate()
         if (image.assay != self.assay or image.support != self.support
-                or image.feature_source != self.feature_source
+                or feature_identity(image) != self.feature_source
                 or image.features.device.type != 'cpu' or image.features.dtype != torch.float64):
             raise ValueError('image deployment contract differs from fitted operator')
         latent = self.dictionary(image) @ self.left_atoms.T

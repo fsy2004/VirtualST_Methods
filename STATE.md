@@ -1,40 +1,45 @@
 # Current state
 
-2026-10-16 / PLAN5.68 / D170. MOLECULAR_CIRCUIT_TEACHING_CONSTRUCTION.
-Explicit model policy: routine6.1-sol/ultra; key innovation6-astra/ultra only;
-no fallback. Actual root runtime identity unattested. docs/agents/continuation.md
-implements user's one-fresh-chat-per-observed-compaction instruction; no actual
-compaction/newchild was claimed in this slice.
+Sole owner01a144e4-c50e-7713-8be6-eea9fd8787db; V007 COMPLETE, predecessor frozen.
+This is the same conversation/transfer, not a new compaction trigger.
 
-Complete new candidate: molecular_circuit.py exact hidden-tree count messages;
-molecular_field.py H-only graph region tree, neural gates/count profiles,
-source-held-out teachers, complementary-gene conditional soft counts, H-onlystudent
-with mean+rawjoint objective, shared queries/no-pickle persistence. Query target
-genes are excluded at every support from teacher evidence; fractional targets
-stay separate from native counts. The raw alpha1samecapacitycontrol is exact.
+2026-10-16 /PLAN5.74/D176. New conserved-allocation estimator/flatcontrol and
+finite real comparison COMPLETE;16fields beforeheldcounts, nofailure/retry.
+Primarytree.650151349536/flat.651220709303/rawbest.717388675413/constant.787603826649.
+Tree9.3725%betterraw average but onlyE1/F1better;G2/H1worse. Tree0.1642%betterflat,
+3of4sourcesfavorable. Prespecified3of4againstbothfails; mixedfamily signal,
+no substantive tree-specific increment. Both118456parameters vsraw60830.
+Treefit17.8750656s/flat11.2445556s; cachedhead only. Constantbestbothsquarederrors.
+90.3506%of averagegain comes fromobservedmasscomponent, mainlyE1. Allocation
+component improves slightlyall4vsraw; no causal/sourcecapture explanation proved.
 
-11finaltinychecks pass4.1257315s (5core+6wholefield). A failing legal tiny-state
-underflow regression was preserved and repaired with log-state/rate mixing. No new
-realdataarray/scientificfit/accuracy result. Tree uses measured native support,
-not finer segmentation; teacher error can bias targets; known donor aliases remain
-unresolved. Composite student objective has no pure-mean consistency promise.
-0.8spectral learner preserved/unfit;0.4negative/0.6mixed results unchanged.
+ConfigSHAa9316ce78c879444b9845bc3d2a6952a7b7d3e8506a9c24ba96b934e12ae646c;
+17executedsourcepins matchafterrun. Exactmanifest/summary:
+manifests/allocation_development_20261016.json;
+experiments/ALLOCATION_DEVELOPMENT_20261016/summary_v001.json.
+Newmodels exactno-picklereload; frozenbestfiles originalbytes.2fits160updates,
+snapshot55.7503651s/639512576bytesRSS. No running scientificjob.
+Cumulative5realinvocations/23fittingobjects/1440AdamWupdates+16FW, same8adaptivecases.
+No independentconfirmation, cellresolution/biologicalprogram/clinical result.
 
-Original cross-field reading and lawful acquisitions recorded in literature/
-paradigm_learning_20261016; primary mechanisms, code/paper discrepancies and
-access failures retain actual scope. Two existing personal skills adapted with
-backup/format validation; no duplicate install/runtime/hooks. New model routing,
-history lessons and new-chat procedure recorded in project rules/memory.
+Precision run remains COMPLETEnegative:full.757550356/diag.810740342/native.719317789/
+raw.717388675. Fullbeatsdiag butlosesnative/raw all4; nofloor/ridge/steprescue.
+First softteachingfailure/alloldernegative/source/assay/mask/zero/encoderlimitskept.
+No rank/epoch/blendrescue or broaderevaluation ofnewallocation ontheseoldcases.
 
-Next: implement/freeze one finite native-count real discriminator with same-tree
-raw/teaching control and strong image/mean comparators; roles/panel/budget and
-prediction barrier before numeric intake. Then use the small result to improve
-the responsible learning mechanism. Broad validation/presentation is not next.
+Next: substantive mathematics that changes responsible total/sourcelearning or a
+useful public-data capability. Critical6-astra/ultra delegate is constructing one
+complete next estimator in knowledge/post_allocation_construction_20261016.md and
+its newsourceJSONL; no newcode/config/realfit is implied until actually complete.
+Earlier complete math/source in knowledge/precision_next_construction_20261016.md
+is pinned; do not overwriteit. Image-invisible capture is an identifiability
+boundary, not automatically technical noise. Current tree/flat remain frozen.
 
-Cumulative realpath unchanged2invocations/7fits/560updates/same8adaptivecases.
-195historical sources and all adverse/raw/source/version records retained. No
-server/install/newwetlab/dataweights/automation/publicrelease. Inspected routine
-owned-private sync authorized; actual identity from liveGit/API/newignoredreceipt.
-
-Userreply2026-10-16: both capability routes remain open; choose by methodpotential
-and publicdatafeasibility. Current candidate is prioritized, not irrevocably fixed.
+User: continuous ownalgorithm/math/code/minimumimplementation untilstop; material
+choices/resources inChinese conversation. Routine6.1-solultra/keymath6-astraultra,
+runtimeidentityunattested. Publicexistingdata/localboundedCPU; noinstall/server/
+newdata/weights required yet. Finalscientificmainline remainsopen.
+All delegates ofcompletedcore/runner done; nextcriticalnote has disjointownership.
+HEADmaina5a22f80dce95a4963f6fc540dbf2aad7edd65ce beforecheckpoint; inspect/update
+indexes and synccompletedsmalltext toownedprivatefsy2004/VirtualST_Methods under
+existingauthority. Exactcommit/remote status fromliveGit/API, noforce/public/PR.

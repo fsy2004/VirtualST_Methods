@@ -70,3 +70,33 @@ unknownpatient independence. Composite studentmean+rawjoint objective is explici
 0.4negative/0.6mixed and rawhistory. Graphregions arecomputational, no finertruth/
 causalnetwork. ProtocolPARADIGM_LEARNING_20261016.md is current. Clinical/mathAI
 reading must change learning computation. Existingknownmethods remain eligible.
+
+D172 supersedes earlier unmeasured0.8/0.9 statements: first moleculardevelopment
+completed, raw modest2.685%primarygain at highercapacity/cost, teachingprimaryworse
+inall4sources, constantbestbothsquared-error means. Preserve negative evidence and
+change the teacher's learning role instead of alpha/epochrescue. Exactresult/source
+in manifests/molecular_development_20261016.json. Fixed H-only covariance can teach
+correlation geometry while rawlabels retain the mean target; use matchedfullmarginal
+diag(C), source-excluded nuisance fitting and no joint student term. Properconditional
+mean identities do not settle finitefamilyprojection/sourceheterogeneity. Newcode
+exists; no measurednewlearnergain yet. Produceridentity must be separated from
+per-case feature provenance; canonical virtualst imports avoid duplicate class types.
+
+D174: exact fixed-SPD countprecision mathematics can be computationally correct
+while the finite mean learner worsens primary error. Full covariance beats its
+marginaldiag control but loses native/raw all4adaptive sources in the first
+precisionrun; preserve it, change learnedmean family instead of retuning weights.
+Exactresults in manifests/precision_development_20261016.json. Conservative
+allocation coordinates separate H-only gene total and recursively normalized
+gene-specific native-tree flow, sharing signed split contrasts. Whole-support
+mass-shape algebra was already present; conservation alone is not novelty or
+accuracy. Partial observation masks couple fitted total and allocation even for
+disjoint parameters; matching total architecture does not establish equal T.
+
+D176lesson: a stronger average count prediction can be mostly a section-mass
+calibration change and reverse acrosssources. Exactprespecified deviance split
+separates observedmass/allocation underpartialmasks. Allocationtree9.3725%mean
+gain vsraw is2of4sourcegain/90.3506%massattribution; flatnearlymatches cheaper.
+Do notcreditconservationwithsubstantiallocalizationgain; preservefullalgorithm
+andchange responsiblelearningobject beforebroaderadaptivevalidation.
+Exactrecords:manifests/allocation_development_20261016.json.

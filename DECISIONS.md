@@ -1423,3 +1423,139 @@ chosen by methodpotential/publicdatafeasibility. Initial10checks were followed b
 a confirmedtiny-prior underflow regression; its failing output is retained. Root
 now preserves logprior/logposterior weights through rate mixing. Final11combined
 checks pass4.1257315s. No realdata/fit was added; oldestsource/test bytes unchanged.
+
+
+## D171 / 2026-10-16 / Freeze first molecular teaching real discriminator
+
+Latestuserrequests substantive task-designed math/code fromtransferprinciples, minimumimplementation and continuousauthorizedprogressuntilstop. No stageapprovalloop. Explicitmodelpolicy remains routine6.1-solultra/keyinnovation6-astraultraonly. Readliveauthority/source; preserve0.4negative/0.6mixed/0.8and0.9unfittedsource.
+
+Compileddepth/degreeexacttree messages and bottom-up regionpooling, sourceproducer versus caseprovenance separation, float64maskdenominator and cooperative guards nowintegrated.33affectedconstructedchecks pass10.0329689s; initialtestfixture/importfailuresretained. Prior0.9/0.8sources+tests archivedbyteexact. No realarray or fit beforethe newfreeze.
+
+ProspectiveconfigMOLECULAR_DEVELOPMENT_20261016_v001 SHA9659d3db0582f31912f666b6a146f9377fa6379d2ce2e7a98dc66ae655f9e652, executed15dependencyclosure pinned. Same8adaptivecases/128genes/rolesnativecatalogue/masks/zeros; molecularraw andteaching80studentupdates,4sourceheldoutteachers40updates, spectralmeanR8/16FW/onecorrection8inner, unchangedMLP andtrainingconstant. Oneinvocation300sarm1200stotal3GiBRSS512MiBoutputsoneCPUthread;20fields beforeheldtruth andexplicitfailedarms. No post-outcomeretry/refit/selection. HistoricalMLPcheckpoint/fields/cost exact, all extra teacherscharged; no tunedcapacity/fullpipeline/speedclaim.
+
+Separatenextconstruction learnedmolecularcovariance->fixedGaussianinnovationprecision->rawcountproperquadraticmeanstudent, matchedmarginaldiag(C). It is not an addedarm in thisfreeze or a renamedparameterSVD. Independentnewsource development doesnotchange frozenexecutionclosure. Its propermean identitydoesnotpreserve oldPoissonprojection under arbitrary fixedsourceheterogeneity. No server/install/download/newwetlab/automation/publicchange. Routineinspectedprivate syncauthorized; continuealgorithmworkafterfiniteoutcome.
+
+## D172 / 2026-10-16 / Preserve first molecular result and implement raw-count covariance learning
+
+D171run01 COMPLETE,20fields before heldcounts,no failedarm/retry. Resultsnapshot
+127.5272541s/695816192bytes peakRSS. Raw deviance.717388675 vs unchangedMLP.737185317
+(2.685% adaptivegain), softteaching.783371503(9.198% worse raw/all4sourcesworse),
+spectralmean.748842128. Constant wins both squared-error means. Raw60830vsMLP25872
+parameters and highercost; modest gain doesnotidentify tree-specificsubstantial
+increment. Preserve source/result/summary via manifests/molecular_development_20261016.json.
+Six neuralfits+onespectralfit add320AdamWupdates/16FWexpansions; cumulative3runs/
+14fittingobjects/880AdamWupdates/same8adaptivecases. No alpha/epochrescue or expansion.
+
+Change teacher role: fixed other-source H-only covariance, unmodifiedrawlabels and
+mean-onlyquadraticstudent. Exact categorical-tree firsttwomoments yield Gaussian
+innovation tree precision without dense(NG)^2/adaptiveCG. Same-teacher marginaldiag(C)
+andnative-scorecontrols distinguish structure fromchangedrisk/jointtermremoval.
+tree_precision/precision_learning/precision_development complete;15constructedgroups
+pass5.2243552s, no realfit ornewconfigyet. Freeze NEW finite config beforeintake:
+4x40sharedteachers+3x80students,7plannedfits/400updates,300sarmstage1200stotal3GiBRSS
+512MiB/oneCPU; floor1/ridge0 declaredworkingcovariance. FixedSPDconditionalmean
+identity has finitefamily/sourceheterogeneity limits; no oldPoissonprojectionpromise.
+
+Separate meanpreservingcount component3checks is not completeestimator. Balanced
+state-geneprogram law remainsdesignonly withpartialpanel/trueamplitude limitations.
+Continuousownmethod/codeprogress requested, routine6.1-solultra/keyinnovation6-astraultra
+only. Actualcompaction triggers verifiedfreshchatV007; receipt controlsactualowner.
+No running scientificjob, no server/install/newdataset/weights/wetlab/publicaction.
+Currentturn dirty, not yetcommitted/synced; authorizedinspectedprivate sync remains.
+
+## D173 / 2026-10-16 / Freeze the raw-count precision discriminator after verified V007 transfer
+
+Mandatory mandate/PLAN/principles/state/source recovery complete. V007 receipt and
+app thread inventory agree on sole owner01a144e4-c50e-7713-8be6-eea9fd8787db;
+predecessor frozen, no duplicate continuation. Preserve prior negative evidence.
+
+Prospective PRECISION_DEVELOPMENT_20261016/config_v001 SHA
+de8ef5d78278f3deff09a1ec29ef8e78cf3e470f57b74c1de065ac280d94ca08,
+protocol SHA743e88c7dcc656eff0582a6f5c8d0a2a7a44abe810ac96472227e42787bd5ec8.
+All18execution dependencies/10tests and header-only provenance validated before
+numeric intake. Fixed native_mean/diag(C)/fullC/frozenraw/constant; four40update
+source-excluded teachers shared once, three80update same-network mean students,
+7plannedfits/400AdamWupdates. Raw labels, no joint student term or soft targets.
+Working shot floor1/ridge0; same8adaptivecases/128literalgenes/producer/seed.
+300sperstage-arm/1200stotal/3GiBRSS/512MiB/oneCPUthread; one exclusive run01.
+All20fields or terminal arm failures before held counts; no post-result rescue.
+Historical raw cost/fields exact; nuisance work charged once. This records intent,
+not an empirical outcome or a source-shift/common-mean guarantee.
+
+Routine freeze/implementation delegates explicitly6.1-sol/ultra; one critical
+next-construction delegate6-astra/ultra. Independent root runtime unattested.
+Narrow current VirtualST check2queries rechecks existing program-diffusion lineage;
+selectedMethods read and journal403 recorded, no new coverage/priority claim.
+Independent new allocation mean source may be developed without changing this
+frozen closure; no automatic extra arm or selected scientific mainline.
+
+## D174 / 2026-10-16 / Preserve precision failure and construct conserved allocation means
+
+D173run01 COMPLETE, nofailure/retry;20fields persistedbeforeheldcounts.18frozen
+sourcepins matched; full/diag fixedgeometrySHAidentical and no-picklemeanreload/
+unchangedrawfields exact.7newfits400updates, result102.1110145s/662401024bytesRSS.
+Nativeprimary.719317788934/diag.810740342100/full.757550356411/raw.717388675413/
+constant.787603826649. Full beatsdiag6.561%all4 but losesnative5.315%all4 andraw
+5.598%all4; bothsquared-error meansworse, constant stillbest. Prospective useful
+covariance condition fails. No floor/ridge/epoch rescue or expandedoldbenchmark.
+Source/config/resultpins in manifests/precision_development_20261016.json.
+Cumulative4runs21fits1280AdamWupdates+16FW/same8adaptiveHER2STcases, notconfirmation.
+
+Change the conditionalmean family/learning coordinates: image-only total plus
+per-gene recursive native-support allocations sharing Ksignedprogramcontrasts.
+Not an automatic B2/dependencemodule or a claim that algebraic reparameterization
+alone improves predictions. Earlier whole-support mass-shape already derived;
+known Poisson/binomial tree factorization supplies foundations. Build complete
+minimum estimator and matched flat control before a NEW finite freeze. Same
+totalarchitecture/seed does not imply same fittedT with partialmasks; retain
+correct masked score and diagnose observedmass/allocation deviance separately.
+Source-wide gene capture leaves an unrestricted within-section population shape
+unchanged, not a shared finite-network optimum/source-shift guarantee. Final
+scientificmainline remains open. Newsourceonly delegates are disjoint; none
+changes executed precision closure or opens further realarrays beforefreeze.
+Routine6.1-solultra/keymath6-astraultra only, no newresources/public/automation.
+
+## D175 / 2026-10-16 / Freeze a native-count conserved-allocation comparison
+
+Newcomplete AllocationField/tree+flat and runner are implemented.13estimator
+groups pass4.020s;3runner groups pass3.056s, including actual save/reload/predict/
+persist integration without realarrays/fits. Root found native-state row mismatch
+beforefreeze; actual failing regression preserved, leaf-aligned state repaired.
+Total and allocation branches are disjoint; both optimize unchanged masked raw
+native score.4shared signed split contrasts, hidden24/Fourier32; identical tree/
+flat parameter count/opportunity, matchedtotalarchitecture, not equal fittedT.
+
+NEW ALLOCATION_DEVELOPMENT_20261016/config_v001 SHA
+a9316ce78c879444b9845bc3d2a6952a7b7d3e8506a9c24ba96b934e12ae646c.
+17source dependencies/5testpins plus math/check/source/contract/producer identities
+validated before numeric intake. Fixedtree/flat80updates each, unchanged rawbest
+andconstant,16fields or explicitterminalfailures before heldtruth. Rawbest chosen
+adaptively frompreviousoutcomes; exactoriginalfields/checkpoint/cost copied. New
+models have larger capacity than oldraw; treevsflat is locally capacitymatched.
+Same8adaptivecases/128literalgenes/producer/seed.300sarm900stotal3GiBRSS512MiB,
+oneCPUthread; one exclusive invocation, no rescue. Prespecified nativeprimary/
+2secondaries and exactobservedmass-allocationdeviance diagnostic, notnewselection.
+This decision is prospective, not a gain/scientificmainline/confirmation claim.
+
+## D176 / 2026-10-16 / Retain mixed allocation gain and follow the total-learning bottleneck
+
+D175run01 COMPLETE,16fields beforeheldcounts,nofailure/retry;17executedsourcepins
+match,newmeanreload exact/oldraw originalbytes.2fits160updates,55.7503651s/
+639512576bytesRSSsnapshot. Primarytree.650151349536/flat.651220709303/
+raw.717388675413/constant.787603826649. Tree9.3725%betterrawmean but onlyE1/F1
+better,G2/H1worse; tree0.1642%betterflat with3of4favorable. Prespecified3of4
+againstbothfails: mixedfamilyevidence,no substantialhierarchyincrement.
+Both118456parameters vsraw60830; treefit17.8751s/flat11.2446s. Constantwins
+bothsquared-errors;H1countMSEmateriallyworse. Costsarecachedheadonly.
+
+Prespecifieddeviancedecomposition:90.3506%of averagegain isobservedmass, mainlyE1;
+allocationcomponent improves slightlyall4vsraw (.441066675->.434578684). Under
+partialmask observedmassisnotfullT; no causal/sourcecaptureexplanationproven.
+Exactsummary/manifests bindconfig/source/results; no rawpergene truth inGit.
+Cumulative5runs23fits1440AdamWupdates+16FW/same8adaptivecases,notconfirmation.
+
+Preservecompletealgorithm/mixedoutcome; noK/epoch/blendrescue orbroaderreusedcase
+benchmark. Continueconstructive total/sourcelearning orstrongerpublicdatacapability
+math/code. Criticalagent ownsnewpost_allocationnote/sources only, earlierpinned
+notes/17sourceclosure immutable. Both capabilityroutes/openfinalmainline and
+existingresource/sync/model/continuousprogressauthorization remainunchanged.

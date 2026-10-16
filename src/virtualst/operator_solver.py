@@ -380,7 +380,7 @@ class OperatorFit:
 def fit_operator(blocks, *, radius, steps, aggregation='entropic', temperature=1.,
                  ridge=0., correction_steps=2, inner_steps=12, gap_tolerance=1e-8,
                  line_tolerance=1e-11, line_steps=60, armijo=1e-4,
-                 backtracking_steps=30, damping=1e-8):
+                 backtracking_steps=30, damping=1e-8, guard=None):
     """Finite exact-oracle FW with true count-risk line search and correction.
 
     Each correction uses a fixed current robust Hessian in a matrix-free
@@ -412,6 +412,8 @@ def fit_operator(blocks, *, radius, steps, aggregation='entropic', temperature=1
                     **point.details)]
     stop_reason, completed = 'step_budget', 0
     for step in range(1, steps+1):
+        if guard is not None:
+            guard()
         u, v, gap = _oracle(point.gradient, b, radius)
         if gap <= gap_tolerance:
             stop_reason = 'gap_tolerance'
@@ -439,6 +441,8 @@ def fit_operator(blocks, *, radius, steps, aggregation='entropic', temperature=1
             coefficient_mass=float(alpha.sum()), gap_before=gap,
             line_evaluations=evaluations, line_failures=failures, **point.details))
         for _ in range(correction_steps):
+            if guard is not None:
+                guard()
             c = _coefficients(point.gradient, left, right)
             beta = alpha.clone()
             # Damping is a fixed positive numerical scale for this inner solve,
@@ -497,6 +501,8 @@ def fit_operator(blocks, *, radius, steps, aggregation='entropic', temperature=1
     if torch.any(alpha < 0) or float(alpha.sum()) > 1+1e-12:
         raise FloatingPointError('atom simplex feasibility lost')
     _, _, gap = _oracle(point.gradient, b, radius)
+    if guard is not None:
+        guard()
     return OperatorFit(left.clone(), right.clone(), alpha.clone(), tuple(history),
         risk.source_groups, risk.fit_case_ids, gap, radius, risk.aggregation,
         risk.temperature, risk.ridge, steps, completed, stop_reason)

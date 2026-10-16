@@ -7,12 +7,12 @@
   "coordination_status": "READY_FOR_HUB_OWNERSHIP",
   "launching_thread": "01a144e4-c50e-7713-8be6-eea9fd8787db",
   "method_worker": {
-    "thread_id": "01a1454f-b5ba-70f3-9614-95c1c0d8e0bc",
+    "thread_id": "01a145ce-2c57-7ac0-8b9a-6069a1b17b67",
     "host": "local",
-    "title": "VirtualST \u65b9\u6cd5\u5b66\u589e\u91cf\u6a21\u677f\u4e0e\u5b9e\u8d28\u80fd\u529b\u91cd\u6784",
+    "title": "VirtualST method worker V009 query pilot source",
     "canonical_write_stop": "ACKNOWLEDGED_NO_CANONICAL_WRITE_BY_V008",
     "acknowledgement_utc": "2026-10-16T15:33:23.275081+00:00",
-    "status": "DIRECT_QUERY_FROZEN_ACCEPTED_QUERY_PILOT_DRAFT_SCOPE_ACTIVE",
+    "status": "V009_READY_REGISTERED_SOURCE_ONLY_CONSTRUCTION",
     "disjoint_pending_files": [],
     "scope": [
       "knowledge/method_construction_20261016/**",
@@ -67,14 +67,22 @@
       "knowledge/method_construction_20261016/query_pilot_v001/",
       "work/method_construction_20261016/query_pilot_v001/"
     ],
-    "frozen_direct_query_completion": "knowledge/method_construction_20261016/direct_query/completion_v001.json"
+    "frozen_direct_query_completion": "knowledge/method_construction_20261016/direct_query/completion_v001.json",
+    "source_patches": "RUNNER_REPORTED_APPLIED_UNTESTED",
+    "production_adapter": "RELEASE_DELEGATE_PAUSED_NO_FINAL_API; REAL_ADAPTER_CLI_PENDING",
+    "predecessor_thread_id": "01a1454f-b5ba-70f3-9614-95c1c0d8e0bc",
+    "predecessor_source_writes": "STOPPED_WITH_ALL_DELEGATES_ACKNOWLEDGED",
+    "continuation_receipt": "knowledge/method_construction_20261016/query_pilot_v001/continuation_20261017_method_v009.json",
+    "scoped_handoff": "knowledge/method_construction_20261016/query_pilot_v001/HANDOFF_METHOD_20261017.md",
+    "scoped_handoff_sha256": "c4cbdd9216517d4e1f9c44398a5a0e9f44d69654a44caa5fbde1b1a2a38d509d",
+    "registered_utc": "2026-10-16T17:43:56.104445+00:00"
   },
   "literature_worker": {
     "thread_id": "01a14558-0306-7e50-a99a-bfd752b831a3",
     "host": "local",
     "scope_spec": "coordination/research_hub_20261016/LITERATURE_WORKER.md",
     "title": "VirtualST \u8de8\u9886\u57df\u6587\u732e\u4e0e\u539f\u521b\u65b9\u6cd5\u8fc1\u79fb",
-    "status": "V003_UNITS_FROZEN_ACCEPTED_V004_SUPPORT_PROVENANCE_ACTIVE",
+    "status": "V004_SUPPORT_POPULATION_FROZEN_ACCEPTED_STANDBY",
     "scope": [
       "literature/cross_domain_20261016/**",
       "knowledge/cross_domain_20261016/**",
@@ -82,25 +90,25 @@
     ],
     "frozen_manifest": "literature/cross_domain_20261016/packet_manifest_v001.json",
     "manifest_sha256": "1acfae08bd38ce2d3eb19b30cd0a3128ba6aa3801a5f95d7649f15a783a54ba5",
-    "active_exact_prefixes": [
-      "literature/cross_domain_20261016/v004_support_population/",
-      "knowledge/cross_domain_20261016/v004_support_population/",
-      "work/cross_domain_literature_20261016/v004_support_population/"
-    ],
+    "active_exact_prefixes": [],
     "v001_root_aggregate_edits_allowed": false,
     "frozen_comparator_manifest": "literature/cross_domain_20261016/v002_comparators/packet_manifest.json",
-    "frozen_units_manifest": "literature/cross_domain_20261016/v003_query_units/packet_manifest.json"
+    "frozen_units_manifest": "literature/cross_domain_20261016/v003_query_units/packet_manifest.json",
+    "frozen_support_manifest": "literature/cross_domain_20261016/v004_support_population/packet_manifest.json"
   },
   "central_hub": {
-    "thread_id": "01a14558-b737-71b2-817b-5f56f800b8e6",
+    "thread_id": "01a145d0-f937-7571-b3d7-f61a4ccacfa7",
     "host": "local",
     "scope_spec": "coordination/research_hub_20261016/HUB_BOOTSTRAP.md",
-    "canonical_ownership": "GRANTED_SOLE_CANONICAL_WRITER_AFTER_ACTUAL_V008_STOP_ACK",
-    "title": "VirtualST \u9879\u76ee\u4e2d\u67a2\uff1a\u7814\u7a76\u6574\u5408\u4e0e\u65b9\u6cd5\u63a8\u8fdb",
-    "status": "OWNERSHIP_ACCEPTED_ACTIVE",
-    "accepted_utc": "2026-10-16T15:45:12.716047+00:00",
+    "canonical_ownership": "GRANTED_AFTER_PREDECESSOR_FINAL_REGISTRATION_AND_STOP",
+    "title": "VirtualST \u9879\u76ee\u4e2d\u67a2 V002\uff1a\u67e5\u8be2 pilot \u63a8\u8fdb",
+    "status": "OWNERSHIP_GRANTED_READY_SOLE_CANONICAL_WRITER",
+    "accepted_utc": "2026-10-16T17:45:55.065122+00:00",
     "decision": "D181",
-    "latest_decision": "D183"
+    "latest_decision": "D184",
+    "continuation_receipt": "manifests/continuation_20261017_hub_v001.json",
+    "predecessor_thread_id": "01a14558-b737-71b2-817b-5f56f800b8e6",
+    "predecessor_canonical_writes": "STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION"
   },
   "authorized_internal_messages": {
     "source": "direct user instruction2026-10-16",
@@ -178,14 +186,28 @@
       "path": "literature/cross_domain_20261016/v003_query_units/packet_manifest.json",
       "sha256": "26b770bad9ccd0c8b6208d25604c208a7ee1adcaab94d444e7b3ae39fcee2209",
       "status": "FROZEN7PINS_TYPED_READOUT_ACCEPTED"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v004_support_population/packet_manifest.json",
+      "sha256": "4fb8e72cd7f5bb238d49dae7baabb854b092b8ee58c52a337665a5cfe195e747",
+      "status": "FROZEN15PINS_ACCEPTED_ALL_STOPPED"
     }
   ],
-  "last_hub_reconciled_utc": "2026-10-16T17:00:17.181289+00:00",
+  "last_hub_reconciled_utc": "2026-10-16T17:45:55.065122+00:00",
   "latest_private_sync": {
-    "commit": "3052ebe59b6f32f67b94588fccd137ca601060aa",
-    "tree": "8555e3fb81c7b3cfdf09263a6e2371854e7ff860",
-    "receipt": "work/research_hub_20261016/private_sync_v002.json",
-    "files": 70,
+    "commit": "56bfc98a09acc3dcd98621b2b68d83194b27fc39",
+    "tree": "840c6d267a3150ce58fa14df8f9b4ca6991d77da",
+    "receipt": "work/research_hub_20261016/private_sync_v003.json",
+    "files": 65,
     "exact": true
-  }
+  },
+  "hub_role_history": [
+    {
+      "thread_id": "01a14558-b737-71b2-817b-5f56f800b8e6",
+      "role": "central_hub",
+      "status": "STOPPED_CANONICAL_WRITES_AFTER_ACTUAL_COMPACTION",
+      "replaced_by": "01a145d0-f937-7571-b3d7-f61a4ccacfa7",
+      "receipt": "manifests/continuation_20261017_hub_v001.json"
+    }
+  ]
 }

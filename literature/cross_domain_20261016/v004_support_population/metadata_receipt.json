@@ -1,0 +1,392 @@
+{
+  "schema": "virtualst.support_population_metadata.v004",
+  "date_utc": "2026-10-16T17:04:41.008168+00:00",
+  "scope": "OnlyselectionTSVcoordinates/flagsandpreviouslyextractedspotIDJSON;nocountnumericrows/embeddings/images",
+  "geometry_manifest": {
+    "path": "manifests/m1_her2st_geometry_v001.json",
+    "bytes": 295124,
+    "sha256": "e392ab82351c14744384e434d9c8a3d84220ac299a2b3ffadf85da8dd43bc01f"
+  },
+  "sections": [
+    {
+      "section": "A1",
+      "selection": {
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/A1_selection.tsv",
+        "bytes": 12879,
+        "sha256": "e5f79223be2ea2aebb082c4759059ab7079b0132052d0944209048ac57788c5d"
+      },
+      "columns": [
+        "x",
+        "y",
+        "new_x",
+        "new_y",
+        "pixel_x",
+        "pixel_y",
+        "selected"
+      ],
+      "selection_rows": 348,
+      "literal_row_order_authoritative": true,
+      "all_original_xy_exact_integers": true,
+      "selected_value_counts": {
+        "1": 348
+      },
+      "first_3_selection_ids": [
+        "22x12",
+        "21x12",
+        "16x12"
+      ],
+      "duplicates": false,
+      "upstream_selection_criterion": "NOT_PROVEN_BY_THIS_METADATA",
+      "RNA_payload_opened": false,
+      "embedding_payload_opened": false,
+      "count_ids_snapshot": {
+        "path": "work/research_20260929/her2st_cohort_inputs/A1/A1_spot_ids.json",
+        "bytes": 2683,
+        "sha256": "6d2eccc295c0c04a7b15a6944e2b9cd45a21c21785aa5400a8b03c47fca111c2"
+      },
+      "count_id_count": 346,
+      "selection_without_count_id": [
+        "17x14",
+        "18x20"
+      ],
+      "count_ids_outside_selection": [],
+      "raw_count_order_equals_retained_selection_order": false,
+      "first_3_count_ids": [
+        "10x13",
+        "10x14",
+        "10x15"
+      ],
+      "comparison": "RecomputedfromexistingID-onlyJSON;rawRNAfileneveropened"
+    },
+    {
+      "section": "B1",
+      "selection": {
+        "path": "data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1_selection.tsv",
+        "bytes": 10794,
+        "sha256": "7ea9963677db80199db928d763b0b34ea1015fb7452e85ac7b21d42ee15c3875"
+      },
+      "columns": [
+        "x",
+        "y",
+        "new_x",
+        "new_y",
+        "pixel_x",
+        "pixel_y",
+        "selected"
+      ],
+      "selection_rows": 295,
+      "literal_row_order_authoritative": true,
+      "all_original_xy_exact_integers": true,
+      "selected_value_counts": {
+        "1": 295
+      },
+      "first_3_selection_ids": [
+        "7x11",
+        "6x11",
+        "9x12"
+      ],
+      "duplicates": false,
+      "upstream_selection_criterion": "NOT_PROVEN_BY_THIS_METADATA",
+      "RNA_payload_opened": false,
+      "embedding_payload_opened": false,
+      "count_id_count": 295,
+      "selection_without_count_id": [],
+      "count_ids_outside_selection": "notindependentlyrecomputed",
+      "comparison": "B1rowcount/setcoverageinheritedfromfrozengeometrymanifest;noindependentID-onlyJSONregisteredthere;RNAfilenotopened"
+    },
+    {
+      "section": "C1",
+      "selection": {
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/C1_selection.tsv",
+        "bytes": 6631,
+        "sha256": "9a5187c98d2c312064057d3bad192d4a19105b5135ff2b68f5e4547cade0954d"
+      },
+      "columns": [
+        "x",
+        "y",
+        "new_x",
+        "new_y",
+        "pixel_x",
+        "pixel_y",
+        "selected"
+      ],
+      "selection_rows": 177,
+      "literal_row_order_authoritative": true,
+      "all_original_xy_exact_integers": true,
+      "selected_value_counts": {
+        "1": 177
+      },
+      "first_3_selection_ids": [
+        "20x10",
+        "21x10",
+        "19x10"
+      ],
+      "duplicates": false,
+      "upstream_selection_criterion": "NOT_PROVEN_BY_THIS_METADATA",
+      "RNA_payload_opened": false,
+      "embedding_payload_opened": false,
+      "count_ids_snapshot": {
+        "path": "work/research_20260929/her2st_cohort_inputs/C1/C1_spot_ids.json",
+        "bytes": 1392,
+        "sha256": "066083a46c23686869218c826d911e2a252f13148b096a864d5cab06b3ba27d3"
+      },
+      "count_id_count": 176,
+      "selection_without_count_id": [
+        "18x20"
+      ],
+      "count_ids_outside_selection": [],
+      "raw_count_order_equals_retained_selection_order": false,
+      "first_3_count_ids": [
+        "10x16",
+        "10x17",
+        "10x18"
+      ],
+      "comparison": "RecomputedfromexistingID-onlyJSON;rawRNAfileneveropened"
+    },
+    {
+      "section": "D1",
+      "selection": {
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/D1_selection.tsv",
+        "bytes": 11444,
+        "sha256": "7ba7843b52ddc2b147ee968fe9466a5d1fa0d884b51def292ce340d88da034eb"
+      },
+      "columns": [
+        "x",
+        "y",
+        "new_x",
+        "new_y",
+        "pixel_x",
+        "pixel_y",
+        "selected"
+      ],
+      "selection_rows": 309,
+      "literal_row_order_authoritative": true,
+      "all_original_xy_exact_integers": true,
+      "selected_value_counts": {
+        "1": 309
+      },
+      "first_3_selection_ids": [
+        "9x10",
+        "10x10",
+        "7x10"
+      ],
+      "duplicates": false,
+      "upstream_selection_criterion": "NOT_PROVEN_BY_THIS_METADATA",
+      "RNA_payload_opened": false,
+      "embedding_payload_opened": false,
+      "count_ids_snapshot": {
+        "path": "work/research_20260929/her2st_cohort_inputs/D1/D1_spot_ids.json",
+        "bytes": 2358,
+        "sha256": "7895723605c07dc45cfc191aa04a3bb43f04796008e308c0c01d196997b13ebb"
+      },
+      "count_id_count": 306,
+      "selection_without_count_id": [
+        "17x14",
+        "11x17",
+        "18x20"
+      ],
+      "count_ids_outside_selection": [],
+      "raw_count_order_equals_retained_selection_order": false,
+      "first_3_count_ids": [
+        "10x10",
+        "10x11",
+        "10x12"
+      ],
+      "comparison": "RecomputedfromexistingID-onlyJSON;rawRNAfileneveropened"
+    },
+    {
+      "section": "E1",
+      "selection": {
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/E1_selection.tsv",
+        "bytes": 21672,
+        "sha256": "a979c36f6310fff965c96f05ad290ca322d88e400b5aed2a1139fdd6f0e2da92"
+      },
+      "columns": [
+        "x",
+        "y",
+        "new_x",
+        "new_y",
+        "pixel_x",
+        "pixel_y",
+        "selected"
+      ],
+      "selection_rows": 587,
+      "literal_row_order_authoritative": true,
+      "all_original_xy_exact_integers": true,
+      "selected_value_counts": {
+        "1": 587
+      },
+      "first_3_selection_ids": [
+        "11x3",
+        "10x3",
+        "10x4"
+      ],
+      "duplicates": false,
+      "upstream_selection_criterion": "NOT_PROVEN_BY_THIS_METADATA",
+      "RNA_payload_opened": false,
+      "embedding_payload_opened": false,
+      "count_ids_snapshot": {
+        "path": "work/research_20260929/her2st_cohort_inputs/E1/E1_spot_ids.json",
+        "bytes": 4528,
+        "sha256": "081ca21ac0fad35e49c4be83f60c0d64b0c94b5e6b3b8b8503cfda74a0ec9b1a"
+      },
+      "count_id_count": 587,
+      "selection_without_count_id": [],
+      "count_ids_outside_selection": [],
+      "raw_count_order_equals_retained_selection_order": false,
+      "first_3_count_ids": [
+        "10x10",
+        "10x11",
+        "10x12"
+      ],
+      "comparison": "RecomputedfromexistingID-onlyJSON;rawRNAfileneveropened"
+    },
+    {
+      "section": "F1",
+      "selection": {
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/F1_selection.tsv",
+        "bytes": 25344,
+        "sha256": "cf479a5812c317541c7f7d6a4ebf1bfd93b0a1ab3eef35a8da15b9e76164f2f4"
+      },
+      "columns": [
+        "x",
+        "y",
+        "new_x",
+        "new_y",
+        "pixel_x",
+        "pixel_y",
+        "selected"
+      ],
+      "selection_rows": 691,
+      "literal_row_order_authoritative": true,
+      "all_original_xy_exact_integers": true,
+      "selected_value_counts": {
+        "1": 691
+      },
+      "first_3_selection_ids": [
+        "10x2",
+        "6x2",
+        "9x2"
+      ],
+      "duplicates": false,
+      "upstream_selection_criterion": "NOT_PROVEN_BY_THIS_METADATA",
+      "RNA_payload_opened": false,
+      "embedding_payload_opened": false,
+      "count_ids_snapshot": {
+        "path": "work/research_20260929/her2st_cohort_inputs/F1/F1_spot_ids.json",
+        "bytes": 5261,
+        "sha256": "6ddf3658d804ce90265f8acc5dddbb704d6892c00b16074356accbeb1a8a106c"
+      },
+      "count_id_count": 691,
+      "selection_without_count_id": [],
+      "count_ids_outside_selection": [],
+      "raw_count_order_equals_retained_selection_order": false,
+      "first_3_count_ids": [
+        "10x10",
+        "10x11",
+        "10x12"
+      ],
+      "comparison": "RecomputedfromexistingID-onlyJSON;rawRNAfileneveropened"
+    },
+    {
+      "section": "G2",
+      "selection": {
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/G2_selection.tsv",
+        "bytes": 17128,
+        "sha256": "abae30bb6f434cb2aae34b8ef56da6b613c840d48c49279d55f4600ad496245c"
+      },
+      "columns": [
+        "x",
+        "y",
+        "new_x",
+        "new_y",
+        "pixel_x",
+        "pixel_y",
+        "selected"
+      ],
+      "selection_rows": 467,
+      "literal_row_order_authoritative": true,
+      "all_original_xy_exact_integers": true,
+      "selected_value_counts": {
+        "1": 467
+      },
+      "first_3_selection_ids": [
+        "18x5",
+        "19x5",
+        "20x5"
+      ],
+      "duplicates": false,
+      "upstream_selection_criterion": "NOT_PROVEN_BY_THIS_METADATA",
+      "RNA_payload_opened": false,
+      "embedding_payload_opened": false,
+      "count_ids_snapshot": {
+        "path": "work/research_20260929/her2st_cohort_inputs/G2/G2_spot_ids.json",
+        "bytes": 3564,
+        "sha256": "f5e6db48a7096fec7fac7ec033b69df4b43df9384078d7d12c70faa0ec466028"
+      },
+      "count_id_count": 467,
+      "selection_without_count_id": [],
+      "count_ids_outside_selection": [],
+      "raw_count_order_equals_retained_selection_order": false,
+      "first_3_count_ids": [
+        "10x10",
+        "10x11",
+        "10x12"
+      ],
+      "comparison": "RecomputedfromexistingID-onlyJSON;rawRNAfileneveropened"
+    },
+    {
+      "section": "H1",
+      "selection": {
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/H1_selection.tsv",
+        "bytes": 22695,
+        "sha256": "fc9cc5bad3a1e26e48f435696259df38b500042a9565486c15fd37ab7d8f9ed6"
+      },
+      "columns": [
+        "x",
+        "y",
+        "new_x",
+        "new_y",
+        "pixel_x",
+        "pixel_y",
+        "selected"
+      ],
+      "selection_rows": 613,
+      "literal_row_order_authoritative": true,
+      "all_original_xy_exact_integers": true,
+      "selected_value_counts": {
+        "1": 613
+      },
+      "first_3_selection_ids": [
+        "22x9",
+        "11x9",
+        "19x9"
+      ],
+      "duplicates": false,
+      "upstream_selection_criterion": "NOT_PROVEN_BY_THIS_METADATA",
+      "RNA_payload_opened": false,
+      "embedding_payload_opened": false,
+      "count_ids_snapshot": {
+        "path": "work/research_20260929/her2st_cohort_inputs/H1/H1_spot_ids.json",
+        "bytes": 4757,
+        "sha256": "548c2dc9b09e8aaf228888a6abc5e3c0473e061d35631df7551517f8b8f72d04"
+      },
+      "count_id_count": 613,
+      "selection_without_count_id": [],
+      "count_ids_outside_selection": [],
+      "raw_count_order_equals_retained_selection_order": false,
+      "first_3_count_ids": [
+        "10x10",
+        "10x11",
+        "10x12"
+      ],
+      "comparison": "RecomputedfromexistingID-onlyJSON;rawRNAfileneveropened"
+    }
+  ],
+  "sum_selection_rows": 3487,
+  "sum_count_ids_or_manifest_count": 3481,
+  "missing_row_count": 6,
+  "missing_row_cause": "UNKNOWN;setdifferencecannotidentifyfilter/exportstage/zeroexpression",
+  "all_selected1_does_not_prove_H_only_origin": true,
+  "new_scientific_fits": 0
+}

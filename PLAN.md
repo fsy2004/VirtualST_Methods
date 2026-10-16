@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version5.82,2026-10-17 / D183. RESEARCH_HUB_INTEGRATION; CONSTRUCTIVE_METHOD_DEVELOPMENT.
+Version5.83,2026-10-17 / D184. RESEARCH_HUB_INTEGRATION; CONSTRUCTIVE_METHOD_DEVELOPMENT.
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Mandate
 USER_RESEARCH_PROMPT.md; latest principles in protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English AI retrieval records. Explicit model routing:
@@ -81,53 +81,64 @@ with14prior checks, as a strong mean comparator.0.4negative and0.6mixed real out
 are preserved: best0.6primarygain0.390%, secondaryerrorsworse/E1worse/allheads, no
 uniqueimplicitincrement. Do not resume smallheadtuning or enlarge their benchmark.
 
-## L3 — Current concrete frontier / D183
+## L3 — Current concrete frontier / D184
 
-The dedicated hub is the only canonical/index/Git writer. Active roles, exact
-new scopes and frozen receipts are in coordination/research_hub_20261016/thread_registry.json.
-The launching predecessor stays read-only; one repository and one active PLAN.
+The hub is the sole canonical/index/Git writer. This actual hub compaction was
+transferred to sole successor 01a145d0-f937-7571-b3d7-f61a4ccacfa7; use
+manifests/continuation_20261017_hub_v001.json and the active thread registry. Method-role V009 is ready
+and registered after predecessor/all-delegate source stop. Preserve one writer per
+role and the same repository. Do not reopen historical V007/V008 transitions.
 
-Accepted frozen computation: reference/global design and same-B controls retain
-42prior constructed checks; the generic direct-query module adds32checks0.301s
-on its final pins. No unified74test invocation or scientific gain is claimed.
-The direct module supplies strict native-ID/overlap/mask/fixed-denominator
-queries, separate mean-product/true-moment readouts, T-Q_mu ridge, analytic
-mean-preserving atoms/restricted lognormal and bound no-pickle persistence.
-Generic callbacks do not certify a supplied law's mean or source provenance.
+Accepted computation remains42prior constructed checks and32direct-query checks
+0.301s, on their own pinned snapshots; no unified74test or scientific gain.
+Frozen literature v001/v002/v003 and separate nonnegative addendum remain exact.
+The new v004_support_population packet is frozen/accepted:15textpins+manifest,
+102935B, independent26link audit. Read support_population_intake_v004.json.
 
-Accepted comparator v002:25smalltextpins plus manifest;3selected substantive
-lineages and2triage-only inputs. STFlow is a coupled whole-field sampler needing
-explicit target/readout/schedule/RNA-free/selection adaptation. PSSD's default
-sample path factorizes across supports and its total-normalized target cannot
-be silently converted to raw counts. Alpha Spatial already computes neighboring
-program statistics on predicted maps. These are strong contract-specific prior
-art, not author-result reproductions or models executed here.
+The supported input is H&E plus the provided retained native catalogue C.
+Features are RNA-value-blind conditional on C; upstream H-only catalogue selection
+and the exact released RNA-QC/export stage remain unknown. Missing2/1/3 count
+rows have unknown cause. Exact ID joins are mandatory. Original integer x/y
+define Manhattan1 query topology; adjusted coordinates/JPEGpixels and the
+radius1.5 context graph with diagonals remain distinct. No physical contact or
+whole-tissue/MAR claim follows.
 
-Current concrete work is a prospective DRAFT/runner and metadata ledger for one
-fixed observed-program spatial query. Preserve {CXCL9,CXCL10} and
-{CD3D,CD3E,CD8A,CD8B}; all6 are outside the old128panel and A1 lacksCD3E. A1
-remains in coverage as unavailable. B-D fit/E-H adaptive evaluation is a proposed
-new estimable population, not eight complete cases or independent confirmation.
-Prepare fixed native4x4tiles/cardinal edges only after source-grid/catalogue
-ancestry audit; no micron/contact claim or denominator repair. Header/coordinate
-metadata may be inspected; real counts/embeddings/encoder computation and
-scientific fitting remain unreleased while this DRAFT is constructed.
+Complete one prospective source-only query pilot under query_pilot_v001. Fixed
+unit-sum programs A={CXCL9,CXCL10}, B={CD3D,CD3E,CD8A,CD8B}; all6 are outside
+the old128panel. A1 remains target-unavailable (missingCD3E). Proposed4x4 native
+tiles use explicit origin(0,0), internal cardinal edges both directions and fixed
+denominators. B1/C1/D1 fit, E1/F1/G2/H1 adaptive evaluation;67/189 metadata-eligible
+ROIs are not independent patients. All304 occupied tiles stay in coverage.
 
-Complete the common mean/image preprocessing and direct-versus-calibration
-controls, fitting-only reduction for pair interactions, source-equal ROI risk,
-source-centered diagnostics, prediction-before-truth barrier and finite costs.
-No tiny old gain, new output name, generic decoder/panel transfer or conditional
-moment formula is a contribution by itself. Preserve all adverse results and
-strong direct/statistical/joint controls. Root mathematical use rules:
-knowledge/research_hub_20261016/query_readout_contracts_20261017.md.
+The DRAFT has full768D fit-only standardized positive two-program common means;
+PCA8 is only for query features. Compare common Q_mu, training-query constant,
+calibration ridge, additive H ridge and directed-pair-outer H ridge. Fixed lambda1,
+unit exposure, common final max0 policy, raw diagnostics, source-equal ROI risk
+and exact source-offset/centered decomposition. Predict/persist48fields and six
+model bundles before E-H truth;7fitting objects/10learned components are charged.
+Specific identity-softplus mean fitting is strictly convex but100finite steps do
+not certify stationarity or unrestricted conditional means. Preserve its status.
 
-Literature v003_query_units is frozen/accepted at7textpins+manifest using existing
-sources only. Next v004_support_population audits original catalogue/QC/grid
-ancestry without expression values; typed readout obligations remain fixed. The method worker's
-query_pilot_v001 scope prepares DRAFT/source/constructed fixtures. All previous
-v001/v002/direct-query files stay frozen. No new broad search, candidate stack,
-CRC21.9GB/data/weights/install/server/automation is queued. User final mainline
-and material resource choices remain open; ordinary authorized work continues.
+Independent root source review found4repairable issues: fit/eval known-source
+isolation, self-inclusive final result budget/time, completed-fit accounting
+before post-stage budget failure, and stale barrier event-count assertions.
+Worker reports runner patches applied but UNTESTED; barrier assertion and final
+focused recheck remain pending. Preserve original findings and both existing
+worker P1 regressions (fixed mean rows; last-provider artifact tampering).
+
+The same method scope must finish a minimal real_adapter/release/CLI and tiny
+synthetic-file tests. Require explicit real execution kind, exact root config
+SHA/source/input pins, exclusive output, one finite invocation/no retry, actual
+production fitting counters, exact ID joins, no A1 RNA, and E-H counts only after
+the seal. Default/help is inert. No discovery/read of real numeric payloads while
+constructing it. No source closure or real run is released yet. The successor
+hub obtains the actual final receipt, resolves the4findings and prepares the
+concrete smallest real-data falsifier within authority; do not stay in an endless
+DRAFT/audit loop or restart old frozen queues.
+
+No final mainline is selected. No new data/weights/install/server/CRC21.9GB or
+automation. Ordinary local source construction/checks and inspected private
+small-text sync continue; user retains material resource/final scientific choices.
 
 ## Evidence and recovery
 

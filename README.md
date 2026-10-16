@@ -4,7 +4,7 @@ Develop consequential histology-to-spatial-transcriptomics improvements using
 public existing data and rented computation. Substantial improvements to known
 methods are eligible. The final scientific mainline remains user-reserved.
 
-D181 active coordination / D183 prospective construction: dedicated hub01a14558-b737-71b2-817b-5f56f800b8e6
+D181 active coordination / D184 source construction: dedicated hub01a145d0-f937-7571-b3d7-f61a4ccacfa7
 is identified precisely by coordination/research_hub_20261016/thread_registry.json.
 The registry's central_hub.thread_id is authoritative. The hub integrates the
 dedicated literature and method-construction workers and alone owns canonical

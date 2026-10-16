@@ -1,60 +1,55 @@
 # Current state
 
-2026-10-17 / PLAN5.82 / D183. DIRECT_QUERY_ACCEPTED; PROSPECTIVE_CONTRACT_CONSTRUCTION.
-Hub01a14558-b737-71b2-817b-5f56f800b8e6 alone owns canonical files/indexes/Git.
-Active registry coordination/research_hub_20261016/thread_registry.json;
-one repository C:/Users/fsy/Desktop/VirtualST_Methods, one PLAN, no competing hub.
+2026-10-17 / PLAN5.83 / D184. SUPPORT_POPULATION_ACCEPTED; SOURCE_REPAIRS_PENDING.
+Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. Sole hub 01a145d0-f937-7571-b3d7-f61a4ccacfa7; actual-compaction transfer:
+manifests/continuation_20261017_hub_v001.json. The registry is authoritative for
+ready role IDs and writer ownership. Old hub completed final identity registration and STOPPED canonical
+writes; no simultaneous hub writers. Method V009
+01a145ce-2c57-7ac0-8b9a-6069a1b17b67 is ready/registered; its predecessor and
+all old delegates STOPPED. Same source-only role/scope, no canonical ownership.
 
-New frozen inputs accepted: comparator v002(25textpins+manifest),3deep lineages
-and2triage-only; direct_query(10source/test/METHOD pins+completion),32new actual
-constructed tests0.301s. Prior42checks/17method files and old29literature pins
-retain their exact evidence. Independent provenance audit verified123aggregate
-links, logs/review hashes and all37newfiles376465B; no full-PDF reread/hash claim.
-Intake: knowledge/research_hub_20261016/query_comparator_intake_v003.json.
+Latest completed private sync is56bfc98a09acc3dcd98621b2b68d83194b27fc39,
+tree840c6d267a3150ce58fa14df8f9b4ca6991d77da. Exact receipt
+work/research_hub_20261016/private_sync_v003.json; latest_private_sync.json is the
+stable copy. D184/v004/continuation changes are LOCAL_UNSYNCED. Keep active pilot
+source out of staging until its actual frozen completion. No git add-A.
 
-New science-relevant distinction: STFlow joint-field samples, PSSD default
-cross-spot factorization/normalized totals and Alpha Spatial predicted-map program
-statistics require distinct target/information/cost controls. Latent-intensity
-draws use uncorrected Q; integer count draws use T; continuous surrogates use a
-separate declared readout. Transform each draw before query, never query a sample
-mean and call it the same expectation. For current disjoint-support programs
-the correction is0. No source model was imported or run.
+V004 support-population accepted:15textpins+manifest102935B; root read complete
+contract and independent audit verified26links/old62pins+4manifests unchanged.
+Intake knowledge/research_hub_20261016/support_population_intake_v004.json.
+Literature writers stopped; no new broad task. Input is H&E plus supplied retained
+catalogue C. Upstream selection/export QC and causes of missing2/1/3 rows remain
+unknown. Exact IDs/cardinal native topology retained; no whole-tissue/H-only
+selection, MAR, calibrated micron or cellular-contact claim.
 
-Method components are computationally accepted, with caller obligations: supplied
-atom IDs/base_means must equal actual frozen commonmean, not just a checkpoint
-string; fitting unavailable rows cannot be hidden with zero weights. No empirical
-coactivity/operator/efficiency gain or full joint-law identification follows.
+Current DRAFT query: fixed unit sums CXCL9+CXCL10 and CD3D+CD3E+CD8A+CD8B,
+4x4 original integer tiles/origin(0,0)/internal cardinal edges both orientations.
+A1 unavailable, B-D fit/E-H adaptive eval. Metadata67fit/189eval eligible ROIs,
+304occupied tiles; no independent-patient or numerical-signal validation.
 
-Current new scopes: method query_pilot_v001 prepares a prospective DRAFT/runner
-and metadata coverage; literature v003units is accepted/frozen, and the new
-v004_support_population scope audits catalogue/QC/grid ancestry using source and
-coordinate/ID metadata only. Old47newinput files and all preceding frozen source remain
-unchanged. Real counts/embeddings/encoder computation/scientific fits are not
-released by this intake. Coordinate/ID/header metadata are separately allowed
-and recorded. Proposed six-gene query has A1 missingCD3E and all6 absent old128;
-keep A1 unavailable in coverage, no substitution/zero-fill. Proposed observed
-population B-Dfit/E-Hadaptiveeval is not8completecases or independent patients.
-Grid/QC ancestry, exact4x4ROI rule, stronger commonmean, PCA for pair features,
-calibration/direct controls, source-level risk and truth barrier remain DRAFT.
+Query-pilot source has common full768D standardized positive means, query-only
+PCA8, five matched forecast arms, common max0 primary projection/raw diagnostics,
+source-equal risk/decomposition and prediction-before-truth checks. Proposed
+seed20261017/float64/1CPU/1800stotal/300sstage/3GiBRSS/256MiBoutput; no real freeze.
+Full mean status/gradient matter: this identity-softplus objective is strictly
+convex, but a100-step checkpoint need not be stationary. Generic B does not inherit.
 
-Scientific execution unchanged6realcalls/28fits/1540AdamWupdates+16FW/same8adaptive
-cases, no independent confirmation/fine physical truth. Teaching/precision
-negatives/allocation mixed mass-dominated and failed coarse screen stay intact;
-isolatedfine2.131% remains exploratory. Compiled source unfit/no config/freeze.
-CRC21.9GB and newdata/weights/install/server/automation unapproved. Lawful paper
-acquisition allowed; originals/fulltext stay ignored. Final mainline user-reserved.
+Four original independent findings remain awaiting verified closure: source
+isolation; final result budget/time; post-cap completed-fit counters; barrier
+pre/post event assertions. Runner patches are worker-reported applied UNTESTED.
+Keep the earlier mean-population and last-provider-tamper regression fixes.
+Minimal real_adapter/release/CLI and tiny synthetic-file fixtures still pending.
+No completion receipt, actual real config, real numeric read, scientific fit or
+release. Next: finish source, exact-pinned necessary checks/focused recheck,
+then prepare one finite concrete real-data falsifier, preserving the same target.
 
-Latest completed private sync at this checkpoint:3052ebe59b6f32f67b94588fccd137ca601060aa,
-tree8555e3fb81c7b3cfdf09263a6e2371854e7ff860; exact receipt
-work/research_hub_20261016/private_sync_v002.json. Stable current receipt pointer:
-work/research_hub_20261016/latest_private_sync.json. Subsequent completed intake
-needs scoped sync; active newworker prefixes excluded. Historical DECISIONS bytes
-and mixed LF/CRLF evidence preserved; explicit -text rules protect frozen blobs.
-Routine6.1-sol/ultra; key originalmath6-astra/ultra, no fallback/runtimeunattested.
+Scientific ledger unchanged6realinvocations/28fits/1540AdamWupdates+16FW on the
+same8adaptive HER2STcases. Teaching/precision negative; allocation mixed and
+mass-dominated; coarse screen failed; isolatedfine2.131% exploratory. Compiled
+source-only/unfit/no config. No independent confirmation/fine physical truth.
+Prior42+32constructed evidence remains version-specific, not unified74science.
 
-
-Typed units v003 accepted:7textpins+manifest, five exact small-law examples, no
-new primary breadth/download/model execution. Nonnegative native integer query
-targets permit a prospectively matched max0 forecast policy; retain raw forecasts,
-never clip targets. Current all frozen inputs are47packet files, distinct from
-the new pilot/provenance scopes. No scientific run was added.
+Routine6.1-sol/ultra; critical originalmath6-astra/ultra only; no fallback/root
+runtime unattested. Existing internal coordination/private small-text sync/lawful
+papers/local reversible work allowed. CRC21.9GB/new data/weights/install/server/
+automation/external contact unreleased. Final scientific mainline user-reserved.

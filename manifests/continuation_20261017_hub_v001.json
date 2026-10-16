@@ -1,0 +1,195 @@
+{
+  "schema": "virtualst.actual_compaction_continuation.v1",
+  "event": "HUB_V001_20261017_OBSERVED_AUTOMATIC_COMPACTION",
+  "actual_compaction_observed": true,
+  "status": "TRANSFERRED_PREDECESSOR_FROZEN",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "predecessor_thread": "01a14558-b737-71b2-817b-5f56f800b8e6",
+  "child_thread": "01a145d0-f937-7571-b3d7-f61a4ccacfa7",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning_effort": "ultra",
+  "role_replaced": "central_hub_only",
+  "method_role_transition": {
+    "status": "V009_READY_REGISTERED_ACKED_TO_CONTINUE_SOURCE_ONLY",
+    "predecessor": "01a1454f-b5ba-70f3-9614-95c1c0d8e0bc",
+    "child": "01a145ce-2c57-7ac0-8b9a-6069a1b17b67",
+    "receipt": "knowledge/method_construction_20261016/query_pilot_v001/continuation_20261017_method_v009.json",
+    "old_worker_and_delegates": "STOPPED_VERIFIED_28OLD_13CURRENT_PINS_AT_HANDOFF"
+  },
+  "literature_role": "FROZEN_STANDBY_SAME_THREAD",
+  "handoff": "HANDOFF_N3.md",
+  "prepared_utc": "2026-10-16T17:41:37.742508+00:00",
+  "verified_pins_at_preparation": [
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "bytes": 32877,
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 16900,
+      "sha256": "4f3765ff7403334d80b2f955130b57ef7c41043a7f6e438b4132f9d264f3cb9b"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 3689,
+      "sha256": "d39c9856b181d8f4cafb88c8ba61665ab1a5f96a29be28db1b71c5b603747496"
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "bytes": 13456,
+      "sha256": "6c000b5ae88660e179d9a8ec456c3c07f00a6258d15cb1283f34578b49fc7911"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 9949,
+      "sha256": "68223e2ade00ac9b17a6c4bd902ec3faf3c11a6a57dac6d01decf507a11ccf7c"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/support_population_intake_v004.json",
+      "bytes": 1689,
+      "sha256": "247dfa36a75c46f039e4e87151d7682f88b786a8977a2efd2766c1a3b763e44c"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v004_support_population/packet_manifest.json",
+      "bytes": 5452,
+      "sha256": "4fb8e72cd7f5bb238d49dae7baabb854b092b8ee58c52a337665a5cfe195e747"
+    }
+  ],
+  "active_source_snapshot_pins_not_frozen": [
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/__init__.py",
+      "bytes": 84,
+      "sha256": "3c4522e91170811b83a0482af52bfb0f4d2556b2647475e068db9d5cefcd2e57"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/barrier.py",
+      "bytes": 14514,
+      "sha256": "d2bd639ffbdf8d154f7529921f485dd13f2a8fa4891c7fe4d3c72cb10996bf43"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/contract.py",
+      "bytes": 22427,
+      "sha256": "cac0c94ff4681f7a12dcd6fa7fadc1b8e7afeb666ab02d29b5bae3350e43bb99"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/learning.py",
+      "bytes": 28356,
+      "sha256": "eaf81fac4df26f5520877b3e4904fa042fa566b24a64ce6bdbfb346c0fe6eae0"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/metrics.py",
+      "bytes": 13111,
+      "sha256": "d781bf6652ac3d935315ac9b99f9e5ef7c484625894bf7a97ccd33e2f785c207"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/runner.py",
+      "bytes": 32595,
+      "sha256": "6ff9e9c3a0cbce3be3a88b83912fa838399e97db804ec2945b3470cb7e0d9871"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_pilot_v001/__init__.py",
+      "bytes": 72,
+      "sha256": "312875da5989f145017dc674be77864f7094dbb921bc31c43c27bea7532fb070"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_pilot_v001/test_barrier.py",
+      "bytes": 9531,
+      "sha256": "57022f0fb38f2070edc679e676c26c5bb4748a6c0da06149b6e3ff056a66a827"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_pilot_v001/test_contract.py",
+      "bytes": 12751,
+      "sha256": "e809eb67e89e30064144f4f11324352c4b00031292b9957bee556b2e1226e33f"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_pilot_v001/test_learning.py",
+      "bytes": 12875,
+      "sha256": "073fa216511ff2f8832d437ccb7e838df44f189fddddedae3255251eb11e2235"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_pilot_v001/test_metrics.py",
+      "bytes": 10665,
+      "sha256": "a356f6afb471ef828b87860e78c18fade4252401e2d25cd9b5b11d735869f53f"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_pilot_v001/test_runner.py",
+      "bytes": 10749,
+      "sha256": "ef1d41d068b8632c4f8de34317e2da063457681f6c03ddfa960c380d49dc1ffc"
+    },
+    {
+      "path": "protocols/method_construction_20261016/query_pilot_v001/DRAFT.md",
+      "bytes": 19096,
+      "sha256": "3e570f7ad93e724663e9f61a1fef5196f88988c6433abd869575bc093f0c0f50"
+    }
+  ],
+  "git_head_at_preparation": "56bfc98a09acc3dcd98621b2b68d83194b27fc39",
+  "tree_at_preparation": "840c6d267a3150ce58fa14df8f9b4ca6991d77da",
+  "current_slice_commit_sync": "D184_V004_CONTINUATION_LOCAL_UNSYNCED; ACTIVE_METHOD_EXCLUDED",
+  "backup": "work/research_hub_20261016/pre_D184_20261016T174137Z",
+  "old_decisions_prefix_bytes": 393950,
+  "old_decisions_prefix_sha256": "a3c384fced9c7933d660c988d4866fe0f67b0b8a329d9d653d475c92235f7c94",
+  "old_decisions_prefix_preserved": true,
+  "scientific_subprocess": "NONE_RELEASED_OR_RUNNING_BY_HUB",
+  "scientific_fits_added": 0,
+  "source_writers": "V009_SOLE_REGISTERED_METHOD_SOURCE_WRITER; CHILD_HUB_SOLE_CANONICAL_WRITER; OLD_HUB_AND_OLD_METHOD_STOPPED; LITERATURE_FROZEN_STANDBY",
+  "predecessor_allowed_after_create": "FINAL_IDENTITY_REGISTRATION_COMPLETED; READ_ONLY_AND_AUTHORIZED_COORDINATION_ONLY",
+  "no_duplicate_child_for_this_event": true,
+  "next_action": "Complete source repairs/real adapter/CLI plus exact final necessary tests and focused recheck, then prepare one finite real-data falsifier within authority.",
+  "method_transition_receipt_pin": {
+    "path": "knowledge/method_construction_20261016/query_pilot_v001/continuation_20261017_method_v009.json",
+    "bytes": 12521,
+    "sha256": "f91f784585b07456de410304aaf4672bb8b46d23aaade6878199b31fe10dc74e"
+  },
+  "preparation_refreshed_utc": "2026-10-16T17:43:56.135445+00:00",
+  "child_host": "local",
+  "actual_create_result": "READY_THREAD_ID_RETURNED",
+  "successor_directory": "C:/Users/fsy/Documents/Codex/2026-10-17/virtualst-central-hub-v002-20261017",
+  "registered_utc": "2026-10-16T17:45:55.065122+00:00",
+  "predecessor_canonical_writes": "STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
+  "handoff_sha256_at_transfer": "49f2670db4103aa00cbf141a12a885b9fdb2bd475fef9163923b8a3ee0a2f94d",
+  "verified_pins_at_transfer": [
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "bytes": 32877,
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 16909,
+      "sha256": "e6aa5570691f16797e32cf1741259b159d2fb1e9d9f6595ff0589dd34210f7e7"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 3733,
+      "sha256": "d09338b543ded9f04c374fa1fae0c435c1cb12b5b596aa2b6e1d9a6883f59669"
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "bytes": 13554,
+      "sha256": "49f2670db4103aa00cbf141a12a885b9fdb2bd475fef9163923b8a3ee0a2f94d"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 9970,
+      "sha256": "e53722324c8e7dba76793c0e27c66fa1bb0c0355ca04fd6dcb1fa4857c2d5661"
+    },
+    {
+      "path": "knowledge/project.json",
+      "bytes": 36055,
+      "sha256": "b0ec5c1ae04aa09e7f61aeb2eabf5c94001f90318e79ea623e25712938220503"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/support_population_intake_v004.json",
+      "bytes": 1689,
+      "sha256": "247dfa36a75c46f039e4e87151d7682f88b786a8977a2efd2766c1a3b763e44c"
+    }
+  ],
+  "registry_pin_at_transfer": {
+    "path": "coordination/research_hub_20261016/thread_registry.json",
+    "bytes": 10012,
+    "sha256": "910b92153a18ccdd1201fcfb390a4da008bac81ec8d424c22310540f3d60e252"
+  },
+  "independent_preparation_check": "sync_scope_audit PASS;7preparedpins/393950Bhistoricaldecisionprefix/onechildplaceholder/sourcependinghonesty. Identity-only refresh afterward.",
+  "private_sync_status": "HEAD56bfc98EXACT_COMPLETED; D184_V004_CONTINUATION_LOCAL_UNSYNCED; successor owns next scoped sync"
+}

@@ -1889,3 +1889,41 @@ algebraic; latent expectation interpretation still needs the measurement premise
 Apply a common forecast projection to the final scalar estimate, not silently to
 each draw or the true target. Paper-analysis RNAQC does not alone identify the
 released native catalogue/export stage; source provenance remains under audit.
+
+
+## D184 / 2026-10-17 / Accept retained-catalogue evidence and preserve active construction through actual compaction
+
+V00415smalltextpins+manifest102935B accepted; independent26links and all old62
+textpins+4manifests unchanged. Root read complete support-population contract.
+The supported comparison is H&E plus provided retained catalogue C/declared M/K.
+RNA-value-blind downstream feature extraction does not prove H-only selection.
+Paper analysisQC, later Rmd20/300 and50/300 objects, and current released export
+stage remain distinct. Missing2/1/3 row causes unknown; exact ID joins mandatory.
+Integer Manhattan1 query topology must not inherit radius1.5 diagonal context.
+No whole-tissue/MAR/calibrated-contact claim or numeric payload read follows.
+
+Query-pilot source/metadata and mathematical objective were read; the particular
+identity-softplus commonmean is strictly convex at fixed H, but finite100steps
+do not certify stationarity or conditionalcovariance. Unit-sum6gene/4x4origin0/
+both-directedcardinal/A1unavailable/B-Dfit/E-Hadaptive target remains unchanged.
+Independent review found source-isolation/final-budget/completed-fit-ledger/stale-
+barrier-assertion issues. Worker reports runner patches applied but untested;
+final checks/receipt/focused recheck remain pending. Minimal explicit real release/
+adapter/CLI is authorized source construction, not a release to read/fit real data.
+Retain7fitobjects/10components and actual optimization counters for future realrun.
+
+An actual hub automatic-compaction summary was observed. Recover full mandate/
+PLAN/current principles/STATE/decisions/Git and preserve same project/topology.
+Prepare verified HANDOFF then create exactly one6.1-sol/ultra successor replacing
+only hub role per manifests/continuation_20261017_hub_v001.json; old hub stops
+canonical writes after identity registration. Method worker also observed actual
+compaction and prepares a disjoint role replacement coordinated through registry.
+No duplicate hub/method writer. Literature remains frozen/standby. Historical
+V007/V008 receipts are not new events. No scientific run/mainline/resource release.
+
+Scientific ledger remains6calls/28fits/1540AdamWupdates+16FW on8adaptive cases.
+All teaching/precision negatives, allocation mixedmass and coarse failure remain;
+fine2.131% exploratory. Latest actual private sync56bfc98/tree840c6d2; D184/v004/
+continuation pending scoped sync. Old DECISIONS bytes preserved exactly before
+this UTF8/CRLF append and recoverable backup. No newdata/weights/install/server/
+CRC21.9GB/automation/externalcontact; ordinary authorized construction continues.

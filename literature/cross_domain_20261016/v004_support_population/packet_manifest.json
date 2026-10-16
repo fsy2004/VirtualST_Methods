@@ -1,0 +1,127 @@
+{
+  "schema": "virtualst.support_population_packet.v004",
+  "status": "FROZEN_ALL_WRITERS_STOPPED",
+  "completed_utc": "2026-10-16T17:12:15.881065+00:00",
+  "completed_Asia_Shanghai": "2026-10-17T01:12:15.881065+08:00",
+  "entry": "knowledge/cross_domain_20261016/v004_support_population/support_population_contract.md",
+  "files": [
+    {
+      "path": "knowledge/cross_domain_20261016/v004_support_population/author_pipeline.md",
+      "bytes": 9048,
+      "sha256": "f8d762cb4c101b4feee83b55fc698b6be67b6ce8a4d5964e3bf04e05e73d801e"
+    },
+    {
+      "path": "knowledge/cross_domain_20261016/v004_support_population/geometry_producer.md",
+      "bytes": 7668,
+      "sha256": "230a80f5ec03634a30235d21d0cd89fd240d2f809075c1c2e6e653c778bd2fb5"
+    },
+    {
+      "path": "knowledge/cross_domain_20261016/v004_support_population/progress.json",
+      "bytes": 815,
+      "sha256": "eeb06e3a860a01af676224c605e31e8499961caf2530183a7efd542d8276bd11"
+    },
+    {
+      "path": "knowledge/cross_domain_20261016/v004_support_population/support_population_contract.md",
+      "bytes": 8163,
+      "sha256": "95d3908be2303fd209c076f39a782e2b47dc98753397d8685f15be1a1b5d8ff9"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v004_support_population/author/packet_receipt.json",
+      "bytes": 1579,
+      "sha256": "e820adfbfcae75e0a6f76fbfcc789be15daadf590c4a8f484834ed4d910d3752"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v004_support_population/author/reuse_and_acquisition.jsonl",
+      "bytes": 2609,
+      "sha256": "07b3c36f79460eceae323667015a90cb55f799378228f1a5e6af0a1d8a87b99b"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v004_support_population/author/source_registry.jsonl",
+      "bytes": 4363,
+      "sha256": "1871701cbff1c27af2afb724fd9d4b20eba647826c870409e2771c5705795f9a"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v004_support_population/author/stage_evidence.jsonl",
+      "bytes": 2384,
+      "sha256": "8b3251937b55a2336237136c48c51d9fa5e3eeafb218389661fc802914c29ac8"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v004_support_population/geometry/author_stage_coordination.json",
+      "bytes": 864,
+      "sha256": "806fcdb6c9d5553a96a70d621ccb46c431c37edbdd6376fd619e75387c563b38"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v004_support_population/geometry/completion_receipt.json",
+      "bytes": 2028,
+      "sha256": "fcebbb6810fa503fab3cb90899e15d9a627773386ea91400abd18b1eab99adf2"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v004_support_population/geometry/metadata_audit.json",
+      "bytes": 15545,
+      "sha256": "7bf674f00001d43fca89bb08282f99af0b5fc6a5c81fbbeddfa01c2d5bb23c79"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v004_support_population/geometry/source_reuse_records.jsonl",
+      "bytes": 11115,
+      "sha256": "ef4aa16dc8ae615c109b5ad39e18b3dec9ff73db365d7886cc937d5323a98e42"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v004_support_population/metadata_receipt.json",
+      "bytes": 12326,
+      "sha256": "759609cb5353f0f2b6a17718fbaa6c891c99856e39bf3d55bf9a8d094fdc2f7c"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v004_support_population/source_registry.jsonl",
+      "bytes": 18445,
+      "sha256": "c4810f050736acd2760bc54bbee66c9987fb2074726d752f679a46d820c571af"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v004_support_population/validation.json",
+      "bytes": 531,
+      "sha256": "6d5bfd6aba46e4b9c6ea5c059c0a1d2054e235b163b35aa2572f197851a2a2e0"
+    }
+  ],
+  "frozen_parent_manifests": [
+    {
+      "path": "literature/cross_domain_20261016/packet_manifest_v001.json",
+      "sha256": "1acfae08bd38ce2d3eb19b30cd0a3128ba6aa3801a5f95d7649f15a783a54ba5"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v002_comparators/packet_manifest.json",
+      "sha256": "b2bc90d775ae6f1e2ef832ce829118a79a826e5942083efd19cabb80e95a1697"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v003_query_units/packet_manifest.json",
+      "sha256": "26b770bad9ccd0c8b6208d25604c208a7ee1adcaab94d444e7b3ae39fcee2209"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v003_query_units/nonnegative_addendum_manifest.json",
+      "sha256": "e5dc530264962fa76ac942834384f21e14eb7c03fc28dc4f853d7ca9cf9e3cd3"
+    }
+  ],
+  "validation": {
+    "schema": "virtualst.support_population_validation.v004",
+    "validated_utc": "2026-10-16T17:12:15.881065+00:00",
+    "verified_allowed_source_file_checks": 51,
+    "verified_unique_metadata_code_files": 42,
+    "payload_references_not_opened": [],
+    "older_text_pins_unchanged": 62,
+    "older_manifests_unchanged": true,
+    "JSON_JSONL_valid": true,
+    "numeric_RNA_rows_read": 0,
+    "embedding_image_model_payloads_read": 0,
+    "scientific_fits": 0,
+    "new_network_payload": "One23030BofficialRmdcodefileonly;nocohortdata"
+  },
+  "essential_unknowns": [
+    "Originalselectiongenerationinputs/rejectedcatalogue",
+    "WhichanalysisQCifanyproducedcurrentST-cntsexports",
+    "CauseofA1/C1/D1missing2/1/3rows",
+    "Scannerphysicalsupportcalibration"
+  ],
+  "no_new_scientific_fit_or_scope_change": true,
+  "report_targets": [
+    "01a14558-b737-71b2-817b-5f56f800b8e6",
+    "01a1454f-b5ba-70f3-9614-95c1c0d8e0bc"
+  ]
+}

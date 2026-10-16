@@ -1,6 +1,6 @@
 # VirtualST operating rules
 
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a14558-b737-71b2-817b-5f56f800b8e6 under D181. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a145d0-f937-7571-b3d7-f61a4ccacfa7 under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
 
 ## Recover the mainline
 
@@ -12,7 +12,7 @@ Read knowledge/PROJECT_MEMORY.md for durable lessons; knowledge/project.json for
 
 Substantially improving an existing method IS innovation. New paradigm/model/theorem is optional. Existing papers are starting points and strongest comparisons, not automatic vetoes. Current scientific question is a useful VirtualST accuracy/resolution/cost/transfer/data-efficiency improvement using public existing data and rented computation. No new wet-lab measurement is assumed.
 
-Method-first: derive a concrete corrective mechanism and algorithm, then implement the meaningful slice and smallest informative comparison within actual scope. Read original Methods/code and relevantAI/math theory where they change the construction. Use docs/agents/innovation.md for constructive prompting. Current frontier follows D183 and PLAN L3: learn from actual methodological increments and reconstruct a useful contribution before further fitting. Six adaptive runs and their negative/mixed outcomes remain frozen. Compiled-band model/runner are complete source-only work; latest user steering stops their pending freeze/run. Read knowledge/method_increment_*_20261016.md and source ledgers. Prior N3/N1/A1–A3 and specific negatives retain their historical meanings; closed cards/gates/budgets do not resume by default.
+Method-first: derive a concrete corrective mechanism and algorithm, then implement the meaningful slice and smallest informative comparison within actual scope. Read original Methods/code and relevantAI/math theory where they change the construction. Use docs/agents/innovation.md for constructive prompting. Current frontier follows D184 and PLAN L3: learn from actual methodological increments and reconstruct a useful contribution before further fitting. Six adaptive runs and their negative/mixed outcomes remain frozen. Compiled-band model/runner are complete source-only work; latest user steering stops their pending freeze/run. Read knowledge/method_increment_*_20261016.md and source ledgers. Prior N3/N1/A1–A3 and specific negatives retain their historical meanings; closed cards/gates/budgets do not resume by default.
 
 Keep assay/support/output units, train-versus-deployment inputs, patient/source identity and fit-only learned preprocessing explicit. H&E-only inference does not silently receive target RNA or its derived quantities. Independent patients/source groups are outer inference units; cached outcomes remain adaptive. Distinguish source claims, symbolic deductions, computational behavior and actual scientific results. Preserve adverse results. Verify only the changed behavior/claim and necessary checks; avoid process replacing method work.
 
@@ -25,7 +25,7 @@ Before bulk rewrite/migration keep a recoverable copy. Preserve raw inputs, sour
 Before commit/sync inspect final diff, staged paths, branch, payload size and sensitive content; verify gh account, owned private fsy2004/VirtualST_Methods and actual remote tip/result. No force/unknown-branch overwrite/public release/contact without applicable authorization. Raw data, weights, restricted PDFs/fulltext, credentials and caches remain outside Git. Password/token/cookie values never enter output or project records. Deleted automation stays deleted.
 
 
-## Current coordination / D181 topology, D183 intake
+## Current coordination / D181 topology, D184 support intake/continuation
 
 The hub alone edits canonical PLAN/STATE/HANDOFF/AGENTS/DECISIONS/project.json,
 common indexes and Git. Workers own only their registered disjoint paths.
@@ -98,3 +98,10 @@ No compiled freeze/run or broad data acquisition. Compare absolute and relative
 effects with actual metrics, strongest baselines, information budgets and units.
 Generic reference transfer/panel selection are known foundations, not new claims.
 Actual compaction V008 now requires verified continuation; receipt controls owner.
+
+D184: v004 is frozen/accepted, literature standby. Current method scope finishes
+query-pilot repairs and minimal real adapter/CLI with constructed fixtures only.
+Actual hub continuation is manifests/continuation_20261017_hub_v001.json; method
+role V00901a145ce-2c57-7ac0-8b9a-6069a1b17b67 is ready/registered after old
+worker/all-delegate stop. Resolve actual registered IDs
+and stopped writers; do not create duplicate roles or release numeric data/fit.

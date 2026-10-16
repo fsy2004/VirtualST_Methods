@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version5.81,2026-10-17 / D182. RESEARCH_HUB_INTEGRATION; CONSTRUCTIVE_METHOD_DEVELOPMENT.
+Version5.82,2026-10-17 / D183. RESEARCH_HUB_INTEGRATION; CONSTRUCTIVE_METHOD_DEVELOPMENT.
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Mandate
 USER_RESEARCH_PROMPT.md; latest principles in protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English AI retrieval records. Explicit model routing:
@@ -81,101 +81,53 @@ with14prior checks, as a strong mean comparator.0.4negative and0.6mixed real out
 are preserved: best0.6primarygain0.390%, secondaryerrorsworse/E1worse/allheads, no
 uniqueimplicitincrement. Do not resume smallheadtuning or enlarge their benchmark.
 
-## L3 — Current concrete frontier / D182
+## L3 — Current concrete frontier / D183
 
-Central hub 01a14558-b737-71b2-817b-5f56f800b8e6 owns canonical navigation,
-integration and reviewed Git/private sync. Actual roles, acknowledgements and
-disjoint scopes are in coordination/research_hub_20261016/thread_registry.json.
-V008 is the method-construction worker; the new cross-domain chat is the
-literature/method-transfer worker. The launching predecessor stopped shared writes.
-This is one project and one PLAN. Historical D171-D180 sections below preserve
-the executed lineage and do not queue another old run or continuation transfer.
+The dedicated hub is the only canonical/index/Git writer. Active roles, exact
+new scopes and frozen receipts are in coordination/research_hub_20261016/thread_registry.json.
+The launching predecessor stays read-only; one repository and one active PLAN.
 
-- Preserve all six adaptive scientific invocations, negative/mixed results and
-  old endpoints/thresholds. Compiled-band stays SOURCE_ONLY_UNFITTED: no config,
-  freeze or fit. A few-percent adaptive lead is insufficient for the user's goal.
-- Primary template reading is complete at its stated selected depth in
-  knowledge/method_increment_{virtualst,foundations,spatial_capabilities,design}_20261016.md.
-  Compare absolute effects, strongest matched baselines, information and cost.
-- Reconcile the three V008 disjoint audits with exact paths/hashes and actual
-  writer completion. RedeHist already has image-abundance times full-reference
-  readout; GeneQuery already tests training-unseen genes. Generic H-only
-  reference-covered off-panel output, RNA-decoder transfer and panel selection
-  are established operations. Useful substantial improvements remain eligible.
-- Method worker constructs a frozen positive reference-mean bridge and global
-  shared-image-parameter query design, with complete objective, derivatives,
-  fitting/deployment data contract, complexity and failure boundaries. Replace
-  per-spot curvature as a learner-information claim by the shared Jacobian
-  pullback sum_i J_i^T I_A,i J_i. Compare direct BAIT transfer, PERSIST/reference
-  panels, RedeHist-style mixtures and same-reference imageMLP+NNLS. B beta(H)
-  remains an unselected candidate; 32-to-128 is an ambition, not measured4x gain.
-- Literature worker lawfully acquires/extracts/QA-checks originals across math,
-  AI/information, clinical and ST. It returns finite complete mechanisms and
-  alternative routes; evidence is not selected merely to endorse the old anchor.
-  Original papers/full extraction stay in ignored work, Git receives metadata
-  and original synthesis. Read-depth and version gaps stay explicit.
-- Keep the alternative image-adaptation/context learner open. The frozen-head
-  failures do not establish discarded image information. Compare legal pixels,
-  encoder learning, context and extra RNA separately; inspect local assets first.
-- Integrate proposals by important clinical/research use, observed bottleneck,
-  applicable theory, changed objective/algorithm, useful expected capability,
-  strongest equal-information explanation and smallest feasible discriminator.
-  Construct scoped new code/checks and prospective experiment drafts; no new
-  scientific fit is released by the ownership transfer. The user retains final
-  scientific mainline and material resource choices. Continue ordinary authorized
-  work without adding stage approvals. No CRC21.9GB/data/weights/install/server.
+Accepted frozen computation: reference/global design and same-B controls retain
+42prior constructed checks; the generic direct-query module adds32checks0.301s
+on its final pins. No unified74test invocation or scientific gain is claimed.
+The direct module supplies strict native-ID/overlap/mask/fixed-denominator
+queries, separate mean-product/true-moment readouts, T-Q_mu ridge, analytic
+mean-preserving atoms/restricted lognormal and bound no-pickle persistence.
+Generic callbacks do not certify a supplied law's mean or source provenance.
 
-### Accepted computation and present finite work
+Accepted comparator v002:25smalltextpins plus manifest;3selected substantive
+lineages and2triage-only inputs. STFlow is a coupled whole-field sampler needing
+explicit target/readout/schedule/RNA-free/selection adaptation. PSSD's default
+sample path factorizes across supports and its total-normalized target cannot
+be silently converted to raw counts. Alpha Spatial already computes neighboring
+program statistics on predicted maps. These are strong contract-specific prior
+art, not author-result reproductions or models executed here.
 
-The reference-mean/global-query minimum implementation is accepted at exact
-completion_v001 pins:29 constructed tests0.550s and independent repair recheck,
-no scientific fit. Read knowledge/research_hub_20261016/method_intake_v001.json
-and knowledge/method_construction_20261016/METHOD.md. Reference factorization,
-fit-only image projection orchestration, faithful PERSIST and a real experiment
-are not supplied by this prototype. V001 is frozen; the worker separately owns
-a completed same-reference completion/comparator extension. V002 adds13checks;
-the actual unified42tests0.166s passed with independent numerical recheck. It
-does not alterv001pins or release a fit. Next only new direct_query subdirectories
-construct the pure same-query interface/direct ridge/analytic toy readouts.
+Current concrete work is a prospective DRAFT/runner and metadata ledger for one
+fixed observed-program spatial query. Preserve {CXCL9,CXCL10} and
+{CD3D,CD3E,CD8A,CD8B}; all6 are outside the old128panel and A1 lacksCD3E. A1
+remains in coverage as unavailable. B-D fit/E-H adaptive evaluation is a proposed
+new estimable population, not eight complete cases or independent confirmation.
+Prepare fixed native4x4tiles/cardinal edges only after source-grid/catalogue
+ancestry audit; no micron/contact claim or denominator repair. Header/coordinate
+metadata may be inspected; real counts/embeddings/encoder computation and
+scientific fitting remain unreleased while this DRAFT is constructed.
 
-Hub read all four domain notes and structured proposals at their stated version
-snapshots. The final four-domain packet is frozen with all writers stopped; root verified
-29smalltextpins/manifest and read the critical construction.15selected primary
-lineages have source-specific depth; no complete15paper-proof or field coverage claim. The next
-action is compare useful objects and complete strong direct controls. No new scientific mainline is selected by this intake.
+Complete the common mean/image preprocessing and direct-versus-calibration
+controls, fitting-only reduction for pair interactions, source-equal ROI risk,
+source-centered diagnostics, prediction-before-truth barrier and finite costs.
+No tiny old gain, new output name, generic decoder/panel transfer or conditional
+moment formula is a contribution by itself. Preserve all adverse results and
+strong direct/statistical/joint controls. Root mathematical use rules:
+knowledge/research_hub_20261016/query_readout_contracts_20261017.md.
 
-### Candidate comparison after the first cross-domain packet
-
-These are parallel unselected constructions, not three approved mainlines.
-
-| Object / useful target | Changed mechanism and indispensable comparator | Current discriminator / unknown |
-|---|---|---|
-| Reference-covered gene means with fewer paired gene columns | Frozen positive mean bridge plus global whole-gene shared-parameter query design; cross panels and final learners against Q-targeted PERSIST, RedeHist-style reference mixture and imageMLP+NNLS | Minimum implementation29constructed checks passed; exact singular new-nuisance counterexample preserved. Reference bias/image signal/actual useful budget effect unknown. |
-| Native-support spatial prediction from more useful H information | Existing Kaiko raw-pixel spatial tokens/adaptation/context, compared factorially with frozen/local and matched context controls | Raw8H&E images/343240902B encoder weights exist; only768D final embeddings are cached. Pixel-to-token/gradient/cost behavior unverified; physical calibration incomplete. |
-| Expected fixed-support spatial program coactivity | Learn corrected count-pair targets and a coherent second-moment operator; compare same-mean product, direct image-to-query regression and composition-matched nulls | Four-domain mechanisms read; clinical target, closest prior art, count/capture law, overlapping-program coherence and physical support must be fixed. No fit/clinical capability/novelty established. |
-
-The AI packet also derives a conventional conditional-chain event learner:
-aggregate event-count likelihood plus explicitly charged local joint anchors,
-with a run-event automaton at H-only deployment. The old molecular-tree event
-extension and LLP-PVC independent law are strong direct controls. This distinct
-event target remains unimplemented/unselected and requires its own threshold,
-program, path, source and information contract; do not stack it into the moment
-candidate. Root math note: knowledge/research_hub_20261016/moment_query_construction.md.
-
-Clinical candidate programs are {CXCL9,CXCL10} and {CD3D,CD3E,CD8A,CD8B}.
-Header-only checking finds all6 absent from the old128panel and CD3E absent in A1
-raw header; other7 raw headers include all6. No numeric rows read. A new explicit
-panel/query/mask contract is needed, preserving A1 and the original program
-finding. Do not silently replace genes, zero-fill or exclude a case. In the
-disjoint-program/different-native-support query the factorial correction is0;
-its existence cannot be the claimed increment. Conditional means do not identify
-second moments; no off-panel second moment follows from the mean bridge alone.
-
-Existing paired Q counts were used in prior whole-panel adaptive work; Q can be
-hidden from the new candidate's reveal/training interface, never called historically
-untouched. Existing8cases support feasibility only. Nominal array pitch does not
-by itself calibrate JPEG microns or identify cell contacts. First-moment means,
-second moments and threshold-event probabilities remain separate estimands.
+Literature v003_query_units is frozen/accepted at7textpins+manifest using existing
+sources only. Next v004_support_population audits original catalogue/QC/grid
+ancestry without expression values; typed readout obligations remain fixed. The method worker's
+query_pilot_v001 scope prepares DRAFT/source/constructed fixtures. All previous
+v001/v002/direct-query files stay frozen. No new broad search, candidate stack,
+CRC21.9GB/data/weights/install/server/automation is queued. User final mainline
+and material resource choices remain open; ordinary authorized work continues.
 
 ## Evidence and recovery
 

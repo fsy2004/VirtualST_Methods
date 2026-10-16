@@ -1819,3 +1819,73 @@ install/download resources or erase negative evidence. Literature's separate
 v002_comparators scope continues. All completed v001 literature and v001/v002
 method source receipts remain exact. Final scientific mainline/material choices
 remain with the user. No scientific run added to6calls/28fits/1540updates+16FW.
+
+
+## D183 / 2026-10-17 / Accept direct-query construction and source-specific comparator contracts
+
+Root read the new direct METHOD/completion and comparator contract; independent
+provenance review verified25comparator textpins+manifest,10direct pins+completion,
+log/review hashes and123aggregate links.37newtextfiles376465B, no forbidden payload/
+secret pattern. Old29literature pins and17method files unchanged. Direct32new
+constructed tests0.301s passed on pinned source; old42same-version evidence is
+reused, not misreported as a unified74test invocation or scientific validation.
+
+STFlow's pinned source supplies coupled whole-field draws requiring explicit
+G/target/selection/RNA-free/schedule/graph-cost adaptation. PSSD's default
+conditional law factorizes across spots and its normalized1000Y/T target cannot
+be silently treated as rawcount moments. Alpha Spatial already computes adjacent
+program statistics on predicted maps. These are contract-specific primary/code
+readings, not models run/reproduced or a complete2026 review.
+
+Independent mathematical source review accepts core query/overlap/missing/fixed
+denominator/T-Q_mu/atom algebra with caller obligations. A checkpoint name does
+not prove supplied-law means equal frozen commonmu; align IDs/actual values.
+Latent intensity draws useQ without shot correction, integer observed drawsT;
+continuous count surrogates need a separate declared prediction interface. For
+the current disjoint-support target correction=0, so a real-valued point forecast
+is legitimate without an integer law, but gains no Poisson latent guarantee.
+Transform each draw before query; query of mean draws shrinks covariance1/S.
+
+Advance to a source-only prospective DRAFT/runner and metadata ledger under new
+query_pilot_v001 directories, preserving all frozen files. The literal6gene
+programs stay fixed; A1missingCD3E remains in coverage as unavailable. Proposed
+B-D fitting/E-Hadaptive evaluation is a new declared estimable population, not
+8complete cases or independent patients. Prepare fixed4x4native-lattice ROI/
+cardinal-edge query only after grid/catalogue/QC ancestry audit; no pixelKNN,
+micron/contact or silent missing-denominator change. Complete stronger common
+means, direct-versus-calibration controls, fit-only pair reduction, source-level
+query risk/centered diagnostic, prediction-before-truth and finite cost before
+numerical intake. Coordinate/ID/header metadata allowed; real counts/embeddings/
+encoder pass and scientific fitting are not released by this intake.
+
+Literature v003_query_units uses existing original/code only to settle typed
+readouts; no new broad search/resources/model import. No final mainline, new
+science run, CRC21.9GB/weights/install/server/automation. Preserve all6oldcalls/
+28fits/1540updates+16FW and negative/mixed evidence. Stable latest_private_sync
+pointer retains the actual completed receipt while historical numbered receipts
+stay intact. DECISIONS old bytes remain an exact prefix with UTF8/CRLF append.
+
+
+D183 typed-unit completion checkpoint: v003units7textpins+manifest
+26b770bad9ccd0c8b6208d25604c208a7ee1adcaab94d444e7b3ae39fcee2209 accepted/frozen;
+root read the full dispatch contract. Existing primary/code only, five exact
+small-law examples, no new scientific evidence/source breadth/downloads. Actual
+truth, model counts, latent intensities, continuous surrogates and point means
+retain distinct semantic roles; count dtype alone cannot choose a readout.
+
+For nonnegative native integer counts/nonnegative forms, T expands into positive
+cross terms and weightedY(Y-1), henceT>=0. A prospectively common max0 forecast
+projection weakly improves squared risk when forecasts are negative; save raw
+diagnostics, never clip truth, do not generalize to signed/continuous variants.
+This is a mathematical policy option, not outcome-guided rescue or empirical gain.
+Next only new v004_support_population audits catalogue/QC/grid ancestry; frozen
+v003/source packets stay unchanged. The query pilot remains DRAFT with no real
+numeric intake/scientific run/mainline selection released by this checkpoint.
+
+
+D183 nonnegative-unit addendum: a separately frozen note/receipt preserves the
+v003sevenpins. Native integer/nonnegative-weight target nonnegativity is purely
+algebraic; latent expectation interpretation still needs the measurement premise.
+Apply a common forecast projection to the final scalar estimate, not silently to
+each draw or the true target. Paper-analysis RNAQC does not alone identify the
+released native catalogue/export stage; source provenance remains under audit.

@@ -1,17 +1,18 @@
 {
   "schema": "virtualst.repository_audit.v1",
-  "created_utc": "2026-10-16T16:23:29.004712+00:00",
+  "created_utc": "2026-10-16T17:03:47.771723+00:00",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "head": "90f89a562afa81038a2516183a824b691bf768c1",
+  "head": "3052ebe59b6f32f67b94588fccd137ca601060aa",
   "scope": "regular-file path/size inventory except .git, symlinks, generated scratch and explicitly excluded active-writer prefixes; source files hashed; arrays not decoded",
   "excluded_active_writer_prefixes": [
-    "literature/cross_domain_20261016/v002_comparators/",
-    "knowledge/cross_domain_20261016/v002_comparators/",
-    "work/cross_domain_literature_20261016/v002_comparators/",
-    "src/virtualst/method_construction_20261016/direct_query/",
-    "tests/method_construction_20261016/direct_query/",
-    "knowledge/method_construction_20261016/direct_query/",
-    "work/method_construction_20261016/direct_query/"
+    "literature/cross_domain_20261016/v004_support_population/",
+    "knowledge/cross_domain_20261016/v004_support_population/",
+    "work/cross_domain_literature_20261016/v004_support_population/",
+    "src/virtualst/method_construction_20261016/query_pilot_v001/",
+    "tests/method_construction_20261016/query_pilot_v001/",
+    "protocols/method_construction_20261016/query_pilot_v001/",
+    "knowledge/method_construction_20261016/query_pilot_v001/",
+    "work/method_construction_20261016/query_pilot_v001/"
   ],
   "groups": [
     {
@@ -29,14 +30,14 @@
     {
       "git_state": "ignored",
       "root": "src",
-      "files": 33,
-      "bytes": 826876
+      "files": 37,
+      "bytes": 930296
     },
     {
       "git_state": "ignored",
       "root": "tests",
-      "files": 31,
-      "bytes": 578108
+      "files": 35,
+      "bytes": 649068
     },
     {
       "git_state": "ignored",
@@ -47,8 +48,8 @@
     {
       "git_state": "ignored",
       "root": "work",
-      "files": 3578,
-      "bytes": 3941408173
+      "files": 3742,
+      "bytes": 3994819652
     },
     {
       "git_state": "tracked",
@@ -72,7 +73,7 @@
       "git_state": "tracked",
       "root": "DECISIONS.md",
       "files": 1,
-      "bytes": 389291
+      "bytes": 393950
     },
     {
       "git_state": "tracked",
@@ -84,25 +85,25 @@
       "git_state": "tracked",
       "root": "HANDOFF_N3.md",
       "files": 1,
-      "bytes": 8937
+      "bytes": 10528
     },
     {
       "git_state": "tracked",
       "root": "PLAN.md",
       "files": 1,
-      "bytes": 20666
+      "bytes": 16202
     },
     {
       "git_state": "tracked",
       "root": "README.md",
       "files": 1,
-      "bytes": 3504
+      "bytes": 3683
     },
     {
       "git_state": "tracked",
       "root": "STATE.md",
       "files": 1,
-      "bytes": 5409
+      "bytes": 4048
     },
     {
       "git_state": "tracked",
@@ -120,13 +121,13 @@
       "git_state": "tracked",
       "root": "coordination",
       "files": 285,
-      "bytes": 1631932
+      "bytes": 1633068
     },
     {
       "git_state": "tracked",
       "root": "docs",
       "files": 15,
-      "bytes": 21418
+      "bytes": 21211
     },
     {
       "git_state": "tracked",
@@ -138,7 +139,7 @@
       "git_state": "tracked",
       "root": "knowledge",
       "files": 104,
-      "bytes": 3752374
+      "bytes": 3759839
     },
     {
       "git_state": "tracked",
@@ -187,10 +188,34 @@
       "root": "workstreams",
       "files": 459,
       "bytes": 10626049
+    },
+    {
+      "git_state": "untracked",
+      "root": "knowledge",
+      "files": 13,
+      "bytes": 124065
+    },
+    {
+      "git_state": "untracked",
+      "root": "literature",
+      "files": 27,
+      "bytes": 199190
+    },
+    {
+      "git_state": "untracked",
+      "root": "src",
+      "files": 4,
+      "bytes": 65481
+    },
+    {
+      "git_state": "untracked",
+      "root": "tests",
+      "files": 5,
+      "bytes": 37292
     }
   ],
-  "total_files": 11128,
-  "total_bytes": 7781450155,
+  "total_files": 11349,
+  "total_bytes": 7835471040,
   "missing_tracked": [],
   "errors": [],
   "cjk_markdown": [

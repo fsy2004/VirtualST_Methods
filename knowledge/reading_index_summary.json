@@ -1,20 +1,20 @@
 {
   "schema": "virtualst.reading_lookup.v1",
   "date": "2026-10-17",
-  "source_files_with_title_rows": 84,
-  "title_observations": 1820,
-  "normalized_title_groups": 774,
+  "source_files_with_title_rows": 88,
+  "title_observations": 1830,
+  "normalized_title_groups": 777,
   "malformed_rows": [],
   "canonical_studies_rows": 104,
   "master_2026_rows": 124,
   "policy": "Retrieval aid across VST, adjacent and theory sources. No automatic depth upgrade, full-read claim, complete coverage or independent-study count.",
   "excluded_active_writer_prefixes": [
-    "literature/cross_domain_20261016/v002_comparators/"
+    "literature/cross_domain_20261016/v004_support_population/"
   ],
   "index": {
     "path": "knowledge/reading_index.jsonl",
-    "bytes": 574697,
-    "sha256": "219ff1bc5bd951f41e9a3c8d21e2b8b7d41c289b4a590f662faebdd154f05c3e"
+    "bytes": 579463,
+    "sha256": "efe0c229f3866e5be81cef89520e397a4ea7940a428d955697b945f4ce1d32c7"
   },
   "source_pins": [
     {
@@ -76,6 +76,30 @@
       "bytes": 8479,
       "sha256": "b37d1ee009f2316325cf6ddebb18aaa6f87c64d2e6801c3f31017a7e0272ea1d",
       "title_rows": 5
+    },
+    {
+      "path": "literature/cross_domain_20261016/v002_comparators/newest/source_registry.jsonl",
+      "bytes": 8729,
+      "sha256": "02a843146de2748ce3f6045d9fc791c018dac8af79f9227946d441bef7ffacac",
+      "title_rows": 3
+    },
+    {
+      "path": "literature/cross_domain_20261016/v002_comparators/pssd/source_registry.jsonl",
+      "bytes": 11664,
+      "sha256": "72f30bb364140d054c664e515609dcddcd0e0fcc2537aac7b13aef14905cc88d",
+      "title_rows": 1
+    },
+    {
+      "path": "literature/cross_domain_20261016/v002_comparators/source_registry.jsonl",
+      "bytes": 13070,
+      "sha256": "fb7859ae89482337182fc29b9f199bc8f4eb93e363c6c486231213da3d3afb64",
+      "title_rows": 5
+    },
+    {
+      "path": "literature/cross_domain_20261016/v002_comparators/stflow/source_registry.jsonl",
+      "bytes": 1634,
+      "sha256": "15293be2e2e9cea602f958c562dfc4c1d4d94b1a120b81558b78d445bee4e914",
+      "title_rows": 1
     },
     {
       "path": "literature/direction_discovery_20261012/adjacent_sources.jsonl",

@@ -12,7 +12,7 @@
     "title": "VirtualST \u65b9\u6cd5\u5b66\u589e\u91cf\u6a21\u677f\u4e0e\u5b9e\u8d28\u80fd\u529b\u91cd\u6784",
     "canonical_write_stop": "ACKNOWLEDGED_NO_CANONICAL_WRITE_BY_V008",
     "acknowledgement_utc": "2026-10-16T15:33:23.275081+00:00",
-    "status": "V001_V002_FROZEN_ACCEPTED_DIRECT_QUERY_SUBDIRECTORIES_DISPATCHED",
+    "status": "DIRECT_QUERY_FROZEN_ACCEPTED_QUERY_PILOT_DRAFT_SCOPE_ACTIVE",
     "disjoint_pending_files": [],
     "scope": [
       "knowledge/method_construction_20261016/**",
@@ -61,18 +61,20 @@
     "active_exact_files": [],
     "frozen_comparator_completion": "knowledge/method_construction_20261016/completion_v002.json",
     "active_exact_prefixes": [
-      "src/virtualst/method_construction_20261016/direct_query/",
-      "tests/method_construction_20261016/direct_query/",
-      "knowledge/method_construction_20261016/direct_query/",
-      "work/method_construction_20261016/direct_query/"
-    ]
+      "src/virtualst/method_construction_20261016/query_pilot_v001/",
+      "tests/method_construction_20261016/query_pilot_v001/",
+      "protocols/method_construction_20261016/query_pilot_v001/",
+      "knowledge/method_construction_20261016/query_pilot_v001/",
+      "work/method_construction_20261016/query_pilot_v001/"
+    ],
+    "frozen_direct_query_completion": "knowledge/method_construction_20261016/direct_query/completion_v001.json"
   },
   "literature_worker": {
     "thread_id": "01a14558-0306-7e50-a99a-bfd752b831a3",
     "host": "local",
     "scope_spec": "coordination/research_hub_20261016/LITERATURE_WORKER.md",
     "title": "VirtualST \u8de8\u9886\u57df\u6587\u732e\u4e0e\u539f\u521b\u65b9\u6cd5\u8fc1\u79fb",
-    "status": "V001_FROZEN_ACCEPTED_V002_COMPARATOR_SUBDIRECTORIES_DISPATCHED",
+    "status": "V003_UNITS_FROZEN_ACCEPTED_V004_SUPPORT_PROVENANCE_ACTIVE",
     "scope": [
       "literature/cross_domain_20261016/**",
       "knowledge/cross_domain_20261016/**",
@@ -81,11 +83,13 @@
     "frozen_manifest": "literature/cross_domain_20261016/packet_manifest_v001.json",
     "manifest_sha256": "1acfae08bd38ce2d3eb19b30cd0a3128ba6aa3801a5f95d7649f15a783a54ba5",
     "active_exact_prefixes": [
-      "literature/cross_domain_20261016/v002_comparators/",
-      "knowledge/cross_domain_20261016/v002_comparators/",
-      "work/cross_domain_literature_20261016/v002_comparators/"
+      "literature/cross_domain_20261016/v004_support_population/",
+      "knowledge/cross_domain_20261016/v004_support_population/",
+      "work/cross_domain_literature_20261016/v004_support_population/"
     ],
-    "v001_root_aggregate_edits_allowed": false
+    "v001_root_aggregate_edits_allowed": false,
+    "frozen_comparator_manifest": "literature/cross_domain_20261016/v002_comparators/packet_manifest.json",
+    "frozen_units_manifest": "literature/cross_domain_20261016/v003_query_units/packet_manifest.json"
   },
   "central_hub": {
     "thread_id": "01a14558-b737-71b2-817b-5f56f800b8e6",
@@ -96,7 +100,7 @@
     "status": "OWNERSHIP_ACCEPTED_ACTIVE",
     "accepted_utc": "2026-10-16T15:45:12.716047+00:00",
     "decision": "D181",
-    "latest_decision": "D182"
+    "latest_decision": "D183"
   },
   "authorized_internal_messages": {
     "source": "direct user instruction2026-10-16",
@@ -159,14 +163,29 @@
       "path": "literature/cross_domain_20261016/packet_manifest_v001.json",
       "sha256": "1acfae08bd38ce2d3eb19b30cd0a3128ba6aa3801a5f95d7649f15a783a54ba5",
       "status": "FROZEN_ALL_STOPPED_HUB_29SMALLTEXT_PINS_VERIFIED"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v002_comparators/packet_manifest.json",
+      "sha256": "b2bc90d775ae6f1e2ef832ce829118a79a826e5942083efd19cabb80e95a1697",
+      "status": "FROZEN25PINS_ACCEPTED"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/direct_query/completion_v001.json",
+      "sha256": "97b268a68419b99e1765e6d8233fbe6b4c8fdc9930d7602e5f643200d8757058",
+      "status": "FROZEN10PINS_32CHECKS_ACCEPTED"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v003_query_units/packet_manifest.json",
+      "sha256": "26b770bad9ccd0c8b6208d25604c208a7ee1adcaab94d444e7b3ae39fcee2209",
+      "status": "FROZEN7PINS_TYPED_READOUT_ACCEPTED"
     }
   ],
-  "last_hub_reconciled_utc": "2026-10-16T16:18:38.197710+00:00",
+  "last_hub_reconciled_utc": "2026-10-16T17:00:17.181289+00:00",
   "latest_private_sync": {
-    "commit": "90f89a562afa81038a2516183a824b691bf768c1",
-    "tree": "c086a8fab40593ed63bd2ae0d7d6a92397aa5080",
-    "receipt": "work/research_hub_20261016/private_sync_v001.json",
-    "files": 60,
+    "commit": "3052ebe59b6f32f67b94588fccd137ca601060aa",
+    "tree": "8555e3fb81c7b3cfdf09263a6e2371854e7ff860",
+    "receipt": "work/research_hub_20261016/private_sync_v002.json",
+    "files": 70,
     "exact": true
   }
 }

@@ -1,4 +1,4 @@
-# Active VirtualST project hub handoff / D182
+# Active VirtualST project hub handoff / D183
 
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Current hub and sole
 canonical writer01a14558-b737-71b2-817b-5f56f800b8e6. Read active roles/scopes:
@@ -7,6 +7,30 @@ V008 canonical-stop acknowledgement were verified before any hub writes.
 Launching predecessor stopped after registration. V007/V008 continuation receipts
 are historical source records. This is one project and the existing PLAN is sole.
 
+
+
+## Latest D183; older D182/D181 sections below are historical checkpoints
+
+PLAN5.82/STATE and active thread registry govern. New comparator v002 and direct
+query packets are frozen/all stopped and accepted after25+10pins/logs/review and
+independent123aggregate-link audit. Direct module32newchecks0.301s plus reused
+old42checks are computational evidence, not unified74or scientific results.
+Read knowledge/research_hub_20261016/query_comparator_intake_v003.json and
+query_readout_contracts_20261017.md for exact units/caller obligations.
+
+Worker now has query_pilot_v001 new directories for DRAFT/runner/constructed
+fixtures and geometry/ID/missingness metadata only. Literature v003units is accepted/frozen(7textpins+manifest); only new
+v004_support_population directories are active for catalogue/QC/grid source audit. No previous source edited.
+No real counts/embeddings/encoder pass/fit released. A1 stays missingCD3E/unavailable;
+proposed B-D fit/E-H adaptive eval and fixed4x4native lattice query are DRAFT,
+not chosen final mainline or8completecases. Audit catalogue RNA-QC ancestry.
+Use actual commonmean values/IDs to verify atom law compatibility. Keep sampler
+latent/count/surrogate readouts typed and each-draw transformations explicit.
+
+Last completed sync3052ebe59b6f32f67b94588fccd137ca601060aa/tree8555e3fb81c7b3cfdf09263a6e2371854e7ff860.
+Stable actual receipt is work/research_hub_20261016/latest_private_sync.json;
+historical v001/v002 receipts retained. Live Git/actual receipt override dated
+pending-sync prose in historical handoff sections.
 
 ## Latest D182 intake; read this before the historical D181 recovery body
 

@@ -144,3 +144,13 @@ Clinical proposed6genes are absent from old128panel; A1 raw header lacksCD3E;
 preserve this finding and declare a new panel/mask target before numerical work.
 Kaiko/raw8images exist; final768D cache is not dense token/gradient readiness.
 Scanner scale unknown; nominal pitch/empirical registration do not prove contacts.
+
+
+D183: source comparator units matter before headline scores. STFlow joint draws,
+PSSD normalized/conditionally factorized draws, Alpha Spatial deterministic map
+statistics are distinct controls. Latent draws useQ, observed integer drawsT;
+continuous surrogate point predictions need their own declared readout, with
+each-draw inverse/query. Generic callback/checkpoint metadata does not certify
+law/commonmean compatibility. Preserve unavailable A1 and explicit estimable
+population; zero weights cannot bypass API availability. New query/module32
+checks are computational evidence, not a real study or a unified74test run.

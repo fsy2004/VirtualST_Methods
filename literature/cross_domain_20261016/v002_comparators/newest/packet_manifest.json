@@ -1,0 +1,43 @@
+{
+  "schema": "virtualst.crossdomain.newestcomparator.packet.v002",
+  "date_local": "2026-10-17",
+  "status": "COMPLETE_STOPPED_WRITING",
+  "selected_deep_lineages": 1,
+  "triaged_primary_lineages": 3,
+  "note": {
+    "path": "knowledge/cross_domain_20261016/v002_comparators/newest.md",
+    "bytes": 21717,
+    "sha256": "e9f0269d0f777b14cde232e6fe0cae95f52c2335231c5321094bf049eec00c3e"
+  },
+  "ledgers": [
+    {
+      "path": "literature/cross_domain_20261016/v002_comparators/newest/acquisition_and_extraction.jsonl",
+      "bytes": 25238,
+      "sha256": "53210e5cc993c3770fbc76c64e6af9f26f7e2866f656cbe05c2570dba3fb4c31"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v002_comparators/newest/search_log.jsonl",
+      "bytes": 4497,
+      "sha256": "0558fa685e25dd843ad9f2fba07ee8ca68e2026464843a3468eb91f138ff8ff4"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v002_comparators/newest/source_registry.jsonl",
+      "bytes": 8729,
+      "sha256": "02a843146de2748ce3f6045d9fc791c018dac8af79f9227946d441bef7ffacac"
+    }
+  ],
+  "selected_original": {
+    "path": "work/cross_domain_literature_20261016/v002_comparators/newest/alpha.main.pdf",
+    "bytes": 12098847,
+    "sha256": "a12bbb1244ad0596d0672c1655ae5b82dbdd8efaaf4001ebf825a75debd4f65c"
+  },
+  "selected_complete_extraction": {
+    "path": "work/cross_domain_literature_20261016/v002_comparators/newest/alpha.pdf_extracted.txt",
+    "bytes": 124415,
+    "sha256": "e174d2b5080b628965d666e91daa27ae96cdda48e3b45bbeda272312f1ab52de"
+  },
+  "official_code_commit": "42c8686455b96c2ace2b8c9756f377f5863993bd",
+  "frozen_v001_clinical_unchanged": true,
+  "scope": "onlynewestv002ownedpaths;noindex/canonical/staging;noinstall/weights/newcohortpayload/server/fit",
+  "scientific_status": "sourceandstaticcodeaudit;noindependentreproduction"
+}

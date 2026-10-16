@@ -12,7 +12,7 @@ Read knowledge/PROJECT_MEMORY.md for durable lessons; knowledge/project.json for
 
 Substantially improving an existing method IS innovation. New paradigm/model/theorem is optional. Existing papers are starting points and strongest comparisons, not automatic vetoes. Current scientific question is a useful VirtualST accuracy/resolution/cost/transfer/data-efficiency improvement using public existing data and rented computation. No new wet-lab measurement is assumed.
 
-Method-first: derive a concrete corrective mechanism and algorithm, then implement the meaningful slice and smallest informative comparison within actual scope. Read original Methods/code and relevantAI/math theory where they change the construction. Use docs/agents/innovation.md for constructive prompting. Current frontier follows D182 and PLAN L3: learn from actual methodological increments and reconstruct a useful contribution before further fitting. Six adaptive runs and their negative/mixed outcomes remain frozen. Compiled-band model/runner are complete source-only work; latest user steering stops their pending freeze/run. Read knowledge/method_increment_*_20261016.md and source ledgers. Prior N3/N1/A1–A3 and specific negatives retain their historical meanings; closed cards/gates/budgets do not resume by default.
+Method-first: derive a concrete corrective mechanism and algorithm, then implement the meaningful slice and smallest informative comparison within actual scope. Read original Methods/code and relevantAI/math theory where they change the construction. Use docs/agents/innovation.md for constructive prompting. Current frontier follows D183 and PLAN L3: learn from actual methodological increments and reconstruct a useful contribution before further fitting. Six adaptive runs and their negative/mixed outcomes remain frozen. Compiled-band model/runner are complete source-only work; latest user steering stops their pending freeze/run. Read knowledge/method_increment_*_20261016.md and source ledgers. Prior N3/N1/A1–A3 and specific negatives retain their historical meanings; closed cards/gates/budgets do not resume by default.
 
 Keep assay/support/output units, train-versus-deployment inputs, patient/source identity and fit-only learned preprocessing explicit. H&E-only inference does not silently receive target RNA or its derived quantities. Independent patients/source groups are outer inference units; cached outcomes remain adaptive. Distinguish source claims, symbolic deductions, computational behavior and actual scientific results. Preserve adverse results. Verify only the changed behavior/claim and necessary checks; avoid process replacing method work.
 
@@ -25,7 +25,7 @@ Before bulk rewrite/migration keep a recoverable copy. Preserve raw inputs, sour
 Before commit/sync inspect final diff, staged paths, branch, payload size and sensitive content; verify gh account, owned private fsy2004/VirtualST_Methods and actual remote tip/result. No force/unknown-branch overwrite/public release/contact without applicable authorization. Raw data, weights, restricted PDFs/fulltext, credentials and caches remain outside Git. Password/token/cookie values never enter output or project records. Deleted automation stays deleted.
 
 
-## Current coordination / D181 topology, D182 intake
+## Current coordination / D181 topology, D183 intake
 
 The hub alone edits canonical PLAN/STATE/HANDOFF/AGENTS/DECISIONS/project.json,
 common indexes and Git. Workers own only their registered disjoint paths.

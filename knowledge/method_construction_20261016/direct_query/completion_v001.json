@@ -1,0 +1,186 @@
+{
+  "schema": "virtualst.direct_query.pure_construction.v001",
+  "status": "COMPLETE_CONSTRUCTED_ONLY_FROZEN_FOR_HUB",
+  "completed_utc": "2026-10-16T16:35:56.654654+00:00",
+  "completed_Asia_Shanghai": "2026-10-17T00:35:56.654654+08:00",
+  "method_worker": "01a1454f-b5ba-70f3-9614-95c1c0d8e0bc",
+  "canonical_hub": "01a14558-b737-71b2-817b-5f56f800b8e6",
+  "parent_receipts": [
+    {
+      "path": "knowledge/method_construction_20261016/completion_v001.json",
+      "bytes": 10028,
+      "sha256": "9016bc55f5bffec6fe92c6272130c8acd724776e48f5b055d925135943ae7d96"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/completion_v002.json",
+      "bytes": 7538,
+      "sha256": "c69bc8ad95d2c9348f40ba7850a3799300dcee03ebd9aae7ba1f33a83a69e55e"
+    }
+  ],
+  "all_17_parent_files_exact_unchanged": true,
+  "implemented": [
+    "Sparse exact-native-ID fixed directed product query with common-base overlap correction",
+    "Explicit missing/empty unavailable results without zero fill or changed fixed denominator",
+    "Separate frozen-mean product, second-moment callback and finite-intensity-law contractions",
+    "Query-level fixed-mean residual ridge to T-Qmu with fit-only scales, fixed regularizer and explicit ordered target identity/availability",
+    "H-only oriented side-pool/cross features and separately bound kernel-pair-outer feature schema",
+    "Mean-preserving finite atoms and restricted PSD-lognormal analytic readouts with amplitude/loading gradients",
+    "No-pickle ridge/readout persistence and query/checkpoint/input ancestry"
+  ],
+  "not_implemented_or_selected": [
+    "Clinical program/panel/kernel/source-role contract",
+    "Real-data loader or real scientific fit",
+    "Residual MLP or trained coherent moment family",
+    "Whole-slide generator/STFlow/AlphaSpatial integration",
+    "Micrometer-calibrated adjacency, cell contact, TLS diagnosis or clinical response prediction"
+  ],
+  "checks": {
+    "command": [
+      "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests/method_construction_20261016/direct_query",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "PYTHONPATH": "src",
+    "exit_code": 0,
+    "passed": true,
+    "tests": 32,
+    "reported_seconds": 0.301,
+    "created_utc": "2026-10-16T16:34:29.617825+00:00",
+    "log": {
+      "path": "work/method_construction_20261016/direct_query/constructed_checks.txt",
+      "bytes": 5334,
+      "sha256": "aff346d003bd0108bafc029e6ab2ebb79c3940d59bb7dcb652e80334c0fec8ba"
+    },
+    "frozen_parent_files_verified_unchanged": 17,
+    "scientific_validation": false
+  },
+  "check_scope": "32 new tiny constructed/synthetic tests on the final pinned files. Frozen prior42checks retain their old evidence; not rerun or promoted to scientific validation.",
+  "review": {
+    "report": {
+      "path": "work/method_construction_20261016/direct_query/review.md",
+      "bytes": 7091,
+      "sha256": "d568e3fa360ca2920d1592aeadd0dc807d8ba1b3d1a182bb263c8791217fc76e"
+    },
+    "scope": "Independent ridge API/numerics/persistence; sibling query/readouts read and integrated by root, not independently audited in full",
+    "findings_resolved": [
+      "Six equal weights manufactured a tiny standard deviation for an exact constant feature; fixed moment-mass normalization and exact constant branch",
+      "Initial bare-target fitting API could not reject wrong sample/query identity or unavailable placeholders; now mandatory exact ordered metadata and availability"
+    ],
+    "additional_root_repair": "Positive kernel referencing an empty active form now unavailable across four contractions, not a valid0; zero-weight terms/native observedzero remain separate.",
+    "status": "Focused final independent recheck passed; original evidence retained."
+  },
+  "mathematical_behavior_checked": [
+    "Exact exclusion has finite-atom crossmoment0 while marginal-matched lognormal lower bound1/8",
+    "Shared base law preserves overlapping/redundant program linear relations",
+    "Common atom weights supply compatible means/moments; positive PSD Gaussian example",
+    "Identical atoms/zero loadings have stationary collapse; distinct initialization gradients match finite differences",
+    "Different region IDs do not remove base overlap; disjoint native supports need zero correction",
+    "Fixed-query residual target differs from centered observed product and ROI query risk differs from edge risk",
+    "Query/sample/checkpoint identity, missing/empty behavior, target-free model readout and no-pickle exact reload"
+  ],
+  "foundation": {
+    "critical_math": {
+      "path": "knowledge/cross_domain_20261016/critical_math.md",
+      "bytes": 22873,
+      "sha256": "42446d480cf11c9360282e779c1380545d9d2f9c3a6476e88c50923291505d1e"
+    },
+    "classification": "Known probability/moment/ridge/mixture foundations plus explicit task construction and bounded checks; no novelty or generalization theorem established."
+  },
+  "clinical_metadata_only": {
+    "proposed_not_selected": [
+      "CXCL9",
+      "CXCL10",
+      "CD3D",
+      "CD3E",
+      "CD8A",
+      "CD8B"
+    ],
+    "old_128_panel": "All six absent",
+    "A1_raw_header": "CD3E missing",
+    "action": "No gene/case substitution, exclusion, zero fill, numeric read or clinical panel freeze performed. New prospective contract remains hub task.",
+    "spatial_scale": "Native support/lattice only; scanner mpp and capture footprint unconfirmed."
+  },
+  "facts": {
+    "new_scientific_array_reads": 0,
+    "new_scientific_fits": 0,
+    "new_image_encoding": 0,
+    "new_data_weights_installs_server": false,
+    "canonical_index_or_git_edits_by_worker": false,
+    "prior_real_invocations": 6,
+    "prior_fitting_objects": 28,
+    "prior_AdamW_updates": 1540,
+    "prior_FW_expansions": 16,
+    "final_scientific_mainline_selected": false,
+    "all_delegates_stopped": true,
+    "worker_writes_stopped_after_this_receipt": true
+  },
+  "limitations": [
+    "Query origin/source/checkpoint strings bind supplied records but do not independently certify provenance",
+    "Corrected latent interpretation needs declared second-order count measurement law; shared capture remains in target",
+    "Finite query-risk integrability, source independence and transport are scientific obligations, not test outcomes",
+    "One scalar query establishes no coherent-operator superiority; same-query direct estimators and matched joint-generator readouts remain strong controls",
+    "Dense PSD/lognormal utilities are capped tiny checks; analytic cost is not measured whole-slide speed",
+    "Ridge output is unconstrained; any future positivity rule must be prospectively matched"
+  ],
+  "next": "Hub integrates the finite pure components and literature; specify supported prospective query/panel/mask/data roles before any scientific run. No autonomous candidate expansion or real execution queued.",
+  "pins": [
+    {
+      "path": "knowledge/method_construction_20261016/direct_query/METHOD.md",
+      "bytes": 13209,
+      "sha256": "7523788796ed80942d21cb17b72ffc2d139a221a5fec9da438b9b4f4cf17c84e"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/direct_query/__init__.py",
+      "bytes": 79,
+      "sha256": "7ca0a1d123f2ab11c7af3ef200080f8342acc24ae25d943883385a4d1814ec22"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/direct_query/query.py",
+      "bytes": 22167,
+      "sha256": "e4af37836fc81d8bc1c7bc45f50922e96b0eeb54bee32a377f73bd76f4fdf326"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/direct_query/readouts.py",
+      "bytes": 24122,
+      "sha256": "8bc50ec2897afa4c322c571fdfd43f0f53c649b612be22377e7007953e9789c1"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/direct_query/ridge.py",
+      "bytes": 19113,
+      "sha256": "3cee86c1de40a2c50c4722b0e602acf3b3ea1fe3c1434db84d851abf94c2aa5d"
+    },
+    {
+      "path": "tests/method_construction_20261016/direct_query/__init__.py",
+      "bytes": 66,
+      "sha256": "0b03093ce4f976896745739839c6459e4f725e46224c0442b7bd56ff27d11603"
+    },
+    {
+      "path": "tests/method_construction_20261016/direct_query/test_integration.py",
+      "bytes": 4959,
+      "sha256": "5ad90021c9d7357d117a23b1d360929af42cf1565106845a1fdf067281d0f2ed"
+    },
+    {
+      "path": "tests/method_construction_20261016/direct_query/test_query.py",
+      "bytes": 10485,
+      "sha256": "6fc08342ccb0413a5ee27fc85654ffa2f0daa6796c94a9d50e99a263690e45e5"
+    },
+    {
+      "path": "tests/method_construction_20261016/direct_query/test_readouts.py",
+      "bytes": 12904,
+      "sha256": "f79024347920c24bbde38cf127fecc57a8765cc416d519c902887823b4e6b766"
+    },
+    {
+      "path": "tests/method_construction_20261016/direct_query/test_ridge.py",
+      "bytes": 8878,
+      "sha256": "7f38acbf32f10101f149fb2d9279b24c4574fb5d60dbe6d38d0d322493457ade"
+    }
+  ]
+}

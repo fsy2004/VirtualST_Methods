@@ -1,0 +1,88 @@
+{
+  "schema": "virtualst.query_comparator_intake.v003",
+  "accepted_utc": "2026-10-16T16:55:15.016678+00:00",
+  "comparator_manifest": {
+    "path": "literature/cross_domain_20261016/v002_comparators/packet_manifest.json",
+    "bytes": 7236,
+    "sha256": "b2bc90d775ae6f1e2ef832ce829118a79a826e5942083efd19cabb80e95a1697"
+  },
+  "direct_query_completion": {
+    "path": "knowledge/method_construction_20261016/direct_query/completion_v001.json",
+    "bytes": 9181,
+    "sha256": "97b268a68419b99e1765e6d8233fbe6b4c8fdc9930d7602e5f643200d8757058"
+  },
+  "comparator_small_text_pins_verified": 25,
+  "direct_query_pins_verified": 10,
+  "new_constructed_checks": {
+    "command": [
+      "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests/method_construction_20261016/direct_query",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "PYTHONPATH": "src",
+    "exit_code": 0,
+    "passed": true,
+    "tests": 32,
+    "reported_seconds": 0.301,
+    "created_utc": "2026-10-16T16:34:29.617825+00:00",
+    "log": {
+      "path": "work/method_construction_20261016/direct_query/constructed_checks.txt",
+      "bytes": 5334,
+      "sha256": "aff346d003bd0108bafc029e6ab2ebb79c3940d59bb7dcb652e80334c0fec8ba"
+    },
+    "frozen_parent_files_verified_unchanged": 17,
+    "scientific_validation": false
+  },
+  "prior_constructed_checks": {
+    "tests": 42,
+    "same_version_evidence_reused": true
+  },
+  "check_claim": "32newchecks and42frozenpriorchecks; no claimed unified74test invocation or scientific validation",
+  "independent_provenance_review": "123aggregate links, old29literature/17method files unchanged; new37files376465bytes, no forbidden payloads/credentials; no repeated largePDFhash",
+  "scientific_interface_review": {
+    "read_scope": "Root fully read common comparator contract and METHOD/completion; independent critical agent statically reviewed query/readouts/ridge and comparator contract without tests or scientific values.",
+    "accepted": "Generic math/query components with caller obligations; not an execution-ready real-data discriminator",
+    "obligations": [
+      "Verify supplied finite-law IDs and means against actual frozen commonmeans, not checkpoint strings",
+      "Distinguish latent-intensity, integer-count and continuous-surrogate draw readouts",
+      "Predeclare fitting/evaluation populations and retain A1 unavailable coverage; zero weights cannot bypass API availability"
+    ]
+  },
+  "new_scientific_runs": 0,
+  "final_mainline_selected": false,
+  "next": "Prospective DRAFT/runner and geometry/ID/missingness ledger only; no real count/embedding reads or fit released.",
+  "typed_units_packet": {
+    "manifest": {
+      "path": "literature/cross_domain_20261016/v003_query_units/packet_manifest.json",
+      "bytes": 3421,
+      "sha256": "26b770bad9ccd0c8b6208d25604c208a7ee1adcaab94d444e7b3ae39fcee2209"
+    },
+    "small_text_pins_verified": 7,
+    "source_use": "Existing acquired originals/code only; no new lineage/read/download/model-fit claim",
+    "root_reading": "Full typed contract; source-specific independent mathematical review is pinned by the packet",
+    "exact_law_examples": "Five small algebra/law checks, not scientific validation or an added software suite",
+    "status": "FROZEN_ALL_WRITERS_STOPPED_ACCEPTED",
+    "nonnegative_addendum": {
+      "manifest": {
+        "path": "literature/cross_domain_20261016/v003_query_units/nonnegative_addendum_manifest.json",
+        "bytes": 766,
+        "sha256": "e5dc530264962fa76ac942834384f21e14eb7c03fc28dc4f853d7ca9cf9e3cd3"
+      },
+      "note": {
+        "path": "knowledge/cross_domain_20261016/v003_query_units/nonnegative_target_addendum.md",
+        "bytes": 2260,
+        "sha256": "3e26ac42c709e6467001702a8e2c743244233ea4cdabf5163b44b2b802d4605e"
+      },
+      "status": "FROZEN_STOPPED_WRITING_ACCEPTED",
+      "root_reading": "Exact algebra verified; projection applies to final scalarforecast, not truth or silently to eachdraw."
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schema": "virtualst.typed_readout_packet.v003",
+  "status": "FROZEN_ALL_WRITERS_STOPPED",
+  "completed_utc": "2026-10-16T16:56:50.152162+00:00",
+  "completed_Asia_Shanghai": "2026-10-17T00:56:50.152162+08:00",
+  "entry": "knowledge/cross_domain_20261016/v003_query_units/typed_readout_contract.md",
+  "scope": "newv003_query_unitssubtreesonly",
+  "files": [
+    {
+      "path": "knowledge/cross_domain_20261016/v003_query_units/math_readout_review.md",
+      "bytes": 6114,
+      "sha256": "fa7508024a1251b491448094f004cc19bbe3c532807fccb1c371d3dde012d401"
+    },
+    {
+      "path": "knowledge/cross_domain_20261016/v003_query_units/progress.json",
+      "bytes": 710,
+      "sha256": "80bc06186beefd943c4c56072c1948389c74ffffa7b752eeb20ece928dbab102"
+    },
+    {
+      "path": "knowledge/cross_domain_20261016/v003_query_units/typed_readout_contract.md",
+      "bytes": 11967,
+      "sha256": "8a374d0ce8d8d17d2b52359f6c37655229953ae02307ea1e71dd02534ecece37"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v003_query_units/counterexample_receipt.json",
+      "bytes": 1481,
+      "sha256": "9e70be22f56474806cdfe5eac8dff7136e2acff5861a599e6b795b6df6db72c3"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v003_query_units/reuse_log.jsonl",
+      "bytes": 4261,
+      "sha256": "0949d67af38767edcad13441a34ed19ea4717624e3472339b540e4f3cf9e9b08"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v003_query_units/source_registry.jsonl",
+      "bytes": 5724,
+      "sha256": "debf4263d8d1e01685b318973001bf6fac37ee660e8f402b56f8ecbc476d6f48"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v003_query_units/validation.json",
+      "bytes": 551,
+      "sha256": "d063177c5a4c6f354592d23cba2b7213158eece430d66b23e99a765bd88ae7f2"
+    }
+  ],
+  "frozen_parents": [
+    {
+      "path": "literature/cross_domain_20261016/packet_manifest_v001.json",
+      "sha256": "1acfae08bd38ce2d3eb19b30cd0a3128ba6aa3801a5f95d7649f15a783a54ba5"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v002_comparators/packet_manifest.json",
+      "sha256": "b2bc90d775ae6f1e2ef832ce829118a79a826e5942083efd19cabb80e95a1697"
+    }
+  ],
+  "validation": {
+    "schema": "virtualst.typed_readout_validation.v003",
+    "date_utc": "2026-10-16T16:56:50.152162+00:00",
+    "source_assets_verified": 15,
+    "unique_source_assets": 15,
+    "v001_v002_parent_text_pins_verified_unchanged": 54,
+    "parent_manifests_unchanged": true,
+    "JSON_JSONL_valid": true,
+    "read_scope": "Existingfrozenpapers/code/contracts;noaddedfulltextread/completenessclaim",
+    "counterexamples": "Exactsmalllaws/algebraonly;notimplementationorscientificvalidation",
+    "model_imports": 0,
+    "downloads": 0,
+    "scientific_fits": 0
+  },
+  "key_rules": [
+    "ObservedactualcountsT(Y)truth;syntheticcountdrawsMCTmodelreadoutnevertruth",
+    "LatentintensityMCQwithoutshotcorrection",
+    "Continuoussurrogateorpointforecastsallowedassuch;notstrictnativeintegertruthorautomaticlatentlaw",
+    "EachdrawnonlinearinverseandquerybeforeMCaveraging;productmeanscovarianceonly1/S",
+    "PSSDnormalizedlawdoesnotrecoverrawmomentswithoutjointtotal/profilemodel"
+  ],
+  "scientific_fit_or_resource_release": false,
+  "report_targets": [
+    "01a14558-b737-71b2-817b-5f56f800b8e6",
+    "01a1454f-b5ba-70f3-9614-95c1c0d8e0bc"
+  ]
+}

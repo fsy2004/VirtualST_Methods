@@ -1,0 +1,295 @@
+{
+  "schema": "virtualst.method_worker_actual_compaction_continuation.v1",
+  "event": "METHOD_V009_20261017_OBSERVED_AUTOMATIC_COMPACTION",
+  "actual_compaction_observed": true,
+  "status": "CHILD_READY_PREDECESSOR_FROZEN_AWAITING_HUB_REGISTRY",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "role": "method_worker_only",
+  "predecessor_thread": "01a1454f-b5ba-70f3-9614-95c1c0d8e0bc",
+  "historical_hub_thread": "01a14558-b737-71b2-817b-5f56f800b8e6",
+  "literature_worker": "01a14558-0306-7e50-a99a-bfd752b831a3",
+  "child_thread": "01a145ce-2c57-7ac0-8b9a-6069a1b17b67",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning_effort": "ultra",
+  "project_match": "No matching saved project in actual list_projects; projectless local continuation",
+  "handoff": "knowledge/method_construction_20261016/query_pilot_v001/HANDOFF_METHOD_20261017.md",
+  "canonical_writer": "Hub only; worker never owns canonical files, registry or Git",
+  "old_source_writes": "STOPPED; ALL old-context delegates stopped; no method source writes after child readiness",
+  "delegates": "ALL_COMPLETED_STOPPED; offpanel release planning explicitly paused before any new file",
+  "new_release_adapter_files_created": false,
+  "latest_four_review_repairs": "runner patches applied UNTESTED; barrier test assertion still needs change; production adapter pending",
+  "current_scientific_execution_authorized": false,
+  "actual_numeric_reads_this_pilot": 0,
+  "new_scientific_fits": 0,
+  "frozen_prior_28_verified": [
+    {
+      "path": "knowledge/method_construction_20261016/METHOD.md",
+      "bytes": 10660,
+      "sha256": "4bd4d6cc5fedd2c51af62458846d9efbb151ac5a5510c68539f2ec18860b6de1"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/capability_comparison.md",
+      "bytes": 7806,
+      "sha256": "5704f5b53f8dc3c3c19ec252f52305808d6e88efcba197e1a2a1077bab8afb5d"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/global_design_review.md",
+      "bytes": 9028,
+      "sha256": "3fdd6c16b993e8642d41d994cadfb7bd983bbe9d78b4830034e5597ecd6024f4"
+    },
+    {
+      "path": "protocols/method_construction_20261016/minimal_discriminator_DRAFT.md",
+      "bytes": 16885,
+      "sha256": "cd99c2c83027b9fbf6e2ea00bd72ac6cff9a72cbbc552cfdc9a6a7ec526743aa"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/__init__.py",
+      "bytes": 84,
+      "sha256": "968d0e766f1ffb07e8f74cf5598826c1224bbb6baab46b741b1fcf3a12ab14e9"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/global_design.py",
+      "bytes": 15369,
+      "sha256": "b8463c28163a2cb4c1953100605e933e0ef49d55ad07773d536df1dad63de713"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/mean_bridge.py",
+      "bytes": 18989,
+      "sha256": "d5b7e78048c388c207825a7c182414f47159e91ed21580fd62956b08c5c717b3"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/training.py",
+      "bytes": 13824,
+      "sha256": "db120b8666775afae54c6ad82c71f9e3e33abcd8e8e39578214548ea34395208"
+    },
+    {
+      "path": "tests/method_construction_20261016/test_global_design.py",
+      "bytes": 7713,
+      "sha256": "870fac68ac56dfc8f7d24d6a9a999de58d1282059538762eda0ccba540fde228"
+    },
+    {
+      "path": "tests/method_construction_20261016/test_mean_bridge.py",
+      "bytes": 12743,
+      "sha256": "36796ca9536770f1864c3c3948b54f5c59dc96c6052b33f7d5491c63a6b5f7f9"
+    },
+    {
+      "path": "tests/method_construction_20261016/test_reference_design_integration.py",
+      "bytes": 2705,
+      "sha256": "4c0c0280d7f430c9a8d876c6c2890e8be2265fb5e3aa7ab0fcb7a4593bd75902"
+    },
+    {
+      "path": "tests/method_construction_20261016/test_training.py",
+      "bytes": 9582,
+      "sha256": "9159485e8a1dd57ca2cb7a01585ed9f38fd75057c29423199ca76e4e607a7886"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/completion_v001.json",
+      "bytes": 10028,
+      "sha256": "9016bc55f5bffec6fe92c6272130c8acd724776e48f5b055d925135943ae7d96"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/reference_completion.py",
+      "bytes": 15465,
+      "sha256": "f9467ce43ec1b92688370c0bf8be0a32a3b532863175e783ff2cb8724915a83d"
+    },
+    {
+      "path": "tests/method_construction_20261016/test_reference_completion.py",
+      "bytes": 11682,
+      "sha256": "cf398ab462b5c4d333924120d8f97140e266034937f710d844abae9b21df20bc"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/comparator_contract_v002.md",
+      "bytes": 19897,
+      "sha256": "072f8d39c45e8055ff41459225d9f546ffc17c11c22df0771e452a216c8f5b60"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/completion_v002.json",
+      "bytes": 7538,
+      "sha256": "c69bc8ad95d2c9348f40ba7850a3799300dcee03ebd9aae7ba1f33a83a69e55e"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/direct_query/METHOD.md",
+      "bytes": 13209,
+      "sha256": "7523788796ed80942d21cb17b72ffc2d139a221a5fec9da438b9b4f4cf17c84e"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/direct_query/__init__.py",
+      "bytes": 79,
+      "sha256": "7ca0a1d123f2ab11c7af3ef200080f8342acc24ae25d943883385a4d1814ec22"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/direct_query/query.py",
+      "bytes": 22167,
+      "sha256": "e4af37836fc81d8bc1c7bc45f50922e96b0eeb54bee32a377f73bd76f4fdf326"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/direct_query/readouts.py",
+      "bytes": 24122,
+      "sha256": "8bc50ec2897afa4c322c571fdfd43f0f53c649b612be22377e7007953e9789c1"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/direct_query/ridge.py",
+      "bytes": 19113,
+      "sha256": "3cee86c1de40a2c50c4722b0e602acf3b3ea1fe3c1434db84d851abf94c2aa5d"
+    },
+    {
+      "path": "tests/method_construction_20261016/direct_query/__init__.py",
+      "bytes": 66,
+      "sha256": "0b03093ce4f976896745739839c6459e4f725e46224c0442b7bd56ff27d11603"
+    },
+    {
+      "path": "tests/method_construction_20261016/direct_query/test_integration.py",
+      "bytes": 4959,
+      "sha256": "5ad90021c9d7357d117a23b1d360929af42cf1565106845a1fdf067281d0f2ed"
+    },
+    {
+      "path": "tests/method_construction_20261016/direct_query/test_query.py",
+      "bytes": 10485,
+      "sha256": "6fc08342ccb0413a5ee27fc85654ffa2f0daa6796c94a9d50e99a263690e45e5"
+    },
+    {
+      "path": "tests/method_construction_20261016/direct_query/test_readouts.py",
+      "bytes": 12904,
+      "sha256": "f79024347920c24bbde38cf127fecc57a8765cc416d519c902887823b4e6b766"
+    },
+    {
+      "path": "tests/method_construction_20261016/direct_query/test_ridge.py",
+      "bytes": 8878,
+      "sha256": "7f38acbf32f10101f149fb2d9279b24c4574fb5d60dbe6d38d0d322493457ade"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/direct_query/completion_v001.json",
+      "bytes": 9181,
+      "sha256": "97b268a68419b99e1765e6d8233fbe6b4c8fdc9930d7602e5f643200d8757058"
+    }
+  ],
+  "current_active_source_snapshot": [
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/__init__.py",
+      "bytes": 84,
+      "sha256": "3c4522e91170811b83a0482af52bfb0f4d2556b2647475e068db9d5cefcd2e57"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/barrier.py",
+      "bytes": 14514,
+      "sha256": "d2bd639ffbdf8d154f7529921f485dd13f2a8fa4891c7fe4d3c72cb10996bf43"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/contract.py",
+      "bytes": 22427,
+      "sha256": "cac0c94ff4681f7a12dcd6fa7fadc1b8e7afeb666ab02d29b5bae3350e43bb99"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/learning.py",
+      "bytes": 28356,
+      "sha256": "eaf81fac4df26f5520877b3e4904fa042fa566b24a64ce6bdbfb346c0fe6eae0"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/metrics.py",
+      "bytes": 13111,
+      "sha256": "d781bf6652ac3d935315ac9b99f9e5ef7c484625894bf7a97ccd33e2f785c207"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/runner.py",
+      "bytes": 32595,
+      "sha256": "6ff9e9c3a0cbce3be3a88b83912fa838399e97db804ec2945b3470cb7e0d9871"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_pilot_v001/__init__.py",
+      "bytes": 72,
+      "sha256": "312875da5989f145017dc674be77864f7094dbb921bc31c43c27bea7532fb070"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_pilot_v001/test_barrier.py",
+      "bytes": 9531,
+      "sha256": "57022f0fb38f2070edc679e676c26c5bb4748a6c0da06149b6e3ff056a66a827"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_pilot_v001/test_contract.py",
+      "bytes": 12751,
+      "sha256": "e809eb67e89e30064144f4f11324352c4b00031292b9957bee556b2e1226e33f"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_pilot_v001/test_learning.py",
+      "bytes": 12875,
+      "sha256": "073fa216511ff2f8832d437ccb7e838df44f189fddddedae3255251eb11e2235"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_pilot_v001/test_metrics.py",
+      "bytes": 10665,
+      "sha256": "a356f6afb471ef828b87860e78c18fade4252401e2d25cd9b5b11d735869f53f"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_pilot_v001/test_runner.py",
+      "bytes": 10749,
+      "sha256": "ef1d41d068b8632c4f8de34317e2da063457681f6c03ddfa960c380d49dc1ffc"
+    },
+    {
+      "path": "protocols/method_construction_20261016/query_pilot_v001/DRAFT.md",
+      "bytes": 19096,
+      "sha256": "3e570f7ad93e724663e9f61a1fef5196f88988c6433abd869575bc093f0c0f50"
+    }
+  ],
+  "handoff_context_pins_at_preparation": [
+    {
+      "path": "PLAN.md",
+      "bytes": 16202,
+      "sha256": "0cbc61629f157ba18102a059deaf478ec86a6e45c62f59fba7c9faa106bf4eea"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 4048,
+      "sha256": "8bbab91823bb91eb51ec9db5d56f85884e614c7317bd157c45349458ea98fee3"
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "bytes": 10528,
+      "sha256": "c036ce6a14aab328dc0fc442910cdcb3c2a3f214e3b37cedc9a73edb1848a15d"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 9465,
+      "sha256": "2703951d1f517836c65c1ad2d761b7ebd96206eabb0c3df0459f6c421a23cf74"
+    },
+    {
+      "path": "docs/agents/continuation.md",
+      "bytes": 2928,
+      "sha256": "3d8bd4b75eadd77d92dd81ec400421c9fe5ade10055104a8e7c3e575fca4b52e"
+    },
+    {
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "bytes": 8675,
+      "sha256": "f33fae20e2e39d789ec4a9bfe5a3c21b397db7f663cef8a8b77b71d2ec4a57fb"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/query_pilot_v001/HANDOFF_METHOD_20261017.md",
+      "bytes": 16037,
+      "sha256": "c4cbdd9216517d4e1f9c44398a5a0e9f44d69654a44caa5fbde1b1a2a38d509d"
+    },
+    {
+      "path": "work/method_construction_20261016/query_pilot_v001/coverage_metadata.json",
+      "bytes": 201021,
+      "sha256": "a3e89824385757c1303847d9944a7d49f38f578cb8ae2f438075c468d6f99599"
+    },
+    {
+      "path": "work/method_construction_20261016/query_pilot_v001/review_runner.md",
+      "bytes": 8409,
+      "sha256": "ee6278b54c9f3e479b0619c1de7f436f01de94182c1441c18a4a3a67703ffbc9"
+    },
+    {
+      "path": "work/method_construction_20261016/query_pilot_v001/review_learning_integration.md",
+      "bytes": 14424,
+      "sha256": "7bedd52618a4e8f74814f81cb0828fae4f27504eea4fd7bcb2f977c3e080a15b"
+    }
+  ],
+  "git_head_at_preparation": "56bfc98a09acc3dcd98621b2b68d83194b27fc39",
+  "git_tree_at_preparation": "840c6d267a3150ce58fa14df8f9b4ca6991d77da",
+  "prepared_utc": "2026-10-16T17:41:05.925836+00:00",
+  "one_child_per_event": true,
+  "no_competing_hub": true,
+  "next_action": "Close four source review findings then implement strict production release/adapter/CLI using constructed disk fixtures only; no real config freeze or run.",
+  "child_host": "local",
+  "actual_create_result": "READY_THREAD_ID_RETURNED",
+  "registered_identity_utc": "2026-10-16T17:42:10.732321+00:00",
+  "successor_directory": "C:/Users/fsy/Documents/Codex/2026-10-17/virtualst-method-worker-v009-20261017"
+}

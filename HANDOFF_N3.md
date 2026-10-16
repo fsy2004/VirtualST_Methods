@@ -1,4 +1,4 @@
-# Active VirtualST hub handoff / D184
+# Active VirtualST hub handoff / D185
 
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; one PLAN. The actual
 hub compaction was transferred to READY successor 01a145d0-f937-7571-b3d7-f61a4ccacfa7.
@@ -22,7 +22,7 @@ model improvement and continuous method construction; ordinary slice completion
 is not project completion. Known methods substantially improved are eligible.
 Do not replace scientific progress with indefinite audits or a new candidate stack.
 
-Canonical PLAN5.83/D184. Hub alone writes canonical files/indexes/Git. Method
+Canonical PLAN5.84/D185. Hub alone writes canonical files/indexes/Git. Method
 role continuation receipt is knowledge/method_construction_20261016/query_pilot_v001/
 continuation_20261017_method_v009.json; scoped HANDOFF_METHOD_20261017.md in the
 same directory SHA c4cbdd9216517d4e1f9c44398a5a0e9f44d69654a44caa5fbde1b1a2a38d509d. Worker
@@ -33,7 +33,7 @@ assignment. Launching/report-only predecessor01a144e4-c50e-7713-8be6-eea9fd8787d
 has stopped writes. Internal dispatch/results among these project roles and
 their registered replacements is authorized; no external contact or automation.
 
-## Exact Git, dirty ownership and accepted inputs
+## Pre-transfer Git snapshot and accepted inputs (historical)
 
 HEAD/private main56bfc98a09acc3dcd98621b2b68d83194b27fc39,
 tree840c6d267a3150ce58fa14df8f9b4ca6991d77da. Completed exact receipt:
@@ -102,84 +102,59 @@ joins required. Integer x/y topology, adjusted new_x/y, JPEGpixels and labelpixe
 are distinct. Cardinal Manhattan1 query is not generic radius1.5 context (diagonal
 edges included there). Physical mpp/footprint unknown. No whole-tissue/MAR/contact.
 
-## Active source and concrete next action
+## Accepted source and concrete next action / D185
 
-Read protocols/method_construction_20261016/query_pilot_v001/DRAFT.md plus current
-contract.py/learning.py/barrier.py/metrics.py/runner.py and method-role handoff.
-Root read these sources before compaction, but they remain a moving UNFROZEN
-snapshot. Worker final receipt and exact final test/review hashes do not exist yet.
-Metadata ledger: work/method_construction_20261016/query_pilot_v001/coverage_metadata.json.
-No numeric RNA/embedding/image payload was opened by this slice.
+V009 source/test/DRAFT writers are all STOPPED; complete packet frozen. Source
+completion knowledge/method_construction_20261016/query_pilot_v001/completion_v001.json
+14305B SHAcde0d5c48e45dc161fd8b31f492a93bfc831f6484378e6d0887faf6dac8ed482.
+Root intake knowledge/research_hub_20261016/query_pilot_intake_v005.json is accepted.
+Read METHOD/DRAFT and exact code if resuming execution; do not reopen pending fixes.
+88settledchecks pass54.399sunittest/55.3041261swrapper,0errors/failures/skips,
+20source/test/DRAFT+old28frozenfiles unchanged. Independent focused SOURCE recheck
+6917f60d7574c5e8133142827a5fb04d686addfafb58faa0de69929dfa9dceab found no
+scoped material defect, matching start/end pins; tracked copy in knowledge/
+research_hub_20261016/query_pilot_final_recheck_v001.md. No extra suite needed.
+Original4findings and older mean-row/lastprovider-tamper regressions are closed.
+The scoped method handoff remains historical pre-repair evidence, not active queue.
 
-Fixed unit sums A=CXCL9+CXCL10, B=CD3D+CD3E+CD8A+CD8B. All6 absent old128panel;
-A1missingCD3E remains unavailable in coverage. Fixed4x4 native integer tiles,
-explicit origin(0,0), internal cardinal edges both directions, no denominator
-repair.304occupied tiles: A1 30/29/0, B1 28/27/27, C1 18/16/15, D1 29/28/25,
-E1 51/48/48, F1 55/53/53, G2 42/41/41, H1 51/47/47 (occupied/edge/eligible).
-B-D fit67ROIs; E-H adaptive eval189.781fitH rows/777metadata mean rows. Actual
-numeric validity/signal unexamined; these are source groups, not proved patients.
+Minimum stdlib approvedSHA release/real_adapter/inertCLI is complete. Strict
+actual_scientific mode,19localimportpins/23operationalinputs, exclusivelease and
+oneattempt/noretry; true counts/accepted steps. Invented actual-format fixture
+tests are marked scientific_evidence=false and add no scientific fits. B-D only
+fit; A1 has NO count pin/provider; E-H after exact6model/48fieldseal with pre/post
+verification. CLI wall includes preflight/claim/imports but not interpreter startup;
+direct API explicitly excludes earlier caller preflight. Final JSON includes its
+own bytes/failure reserve and postwrite budgetcheck; preserve snapshot limits.
 
-Full768D fit-only standardized H -> two independent softplus program means,
-identity readout/unit exposure/slopeL2lambda1. PCA8 is for query interactions.
-Five arms: Q_mu, trainingqueryconstant, calibration residualridge2cols, additive
-18cols, directedpairouter82cols, fixedlambda1/unpenalized intercept/no grid.
-All primary outputs max(0,f), raw diagnostic fields; never clip T. Fit response
-is T-Q_mu. Equal-source ROI MSE and exact offset+centered decomposition, same
-fixed ID/eligibility sets across arms. Unexpected missing declared truth fails.
+One concrete UNRELEASED proposal now exists:
+experiments/QUERY_PILOT_20261017/proposal_config_v001.json 81025B
+SHA547f344c1841703f799e690fbf0781753b9e97c0301e9d504a2359eed9657c2f.
+Sourcepins equal finalclosure19; metadata/input provenance in query_pilot_proposal_v001.json.
+Input23files17,533,177B inheritedhash/currentstat only: no real payload was
+opened or hashed by preparation, no actual verifier/claim/decode/fit. Fixed metadata
+population304occupied/67fit/189eval matches proposal. Actual output path
+work/method_construction_20261016/query_pilot_v001/actual_run01 DOES NOT EXIST.
+Protocol protocols/QUERY_PILOT_FALSIFIER_20261017_v001.md gives exact question,
+controls/limits/interpretation. Current authorization is source-only+preparation;
+next concrete decision is user's release for this single local actual test.
+No configSHA approval/execution release is implied by file existence. If released,
+record authority then run exactCLI once/no retry; verifyallpins beforedecode, count
+7fits/actualacceptedupdates and preserve failures/outcome before next construction.
 
-Specific identity-softplus head is strictly convex at fixed H: f''=mu''+
-y[(mu')^2-mu*mu'']/mu^2>0 for y>=0, because exp(eta)>log(1+exp(eta)). Positive
-L2 slopes/nonzero intercept and positive fitting weights make finite parameter
-objective strict; logit bounds convex. Does not apply to general Bmixtures or
-certify100-step stationarity. Record status/steps/final gradient, do not interpret
-mean-family/optimization residuals as established conditional covariance.
+Fixed6gene unit sums, origin0 width4/nativecardinalbothdirections/fixeddenominators;
+A1missingCD3E/B-Dfit/E-Hadaptive, provided catalogue C/exactIDjoin/QCunknown remain.
+Full768Dmeans, queryPCA8, fivefixedarms/commonmax0/rawdiagnostics, sourceequalMSE+
+offset/centered attribution. Bidirection implies equalleft/right and symmetric
+pairouter;82rawcolumns are not rank/directional biology.100steps are finite,
+not stationary conditionalmean/covariance proof. No law-superiority/contact/
+whole-tissue/H-onlyselection/independentpatient or arbitrary-percent claim.
+No new source task, broad audit, scientific mainline or material resource released.
 
-Proposed seed20261017/float64/1CPU/1800stotal/300sstage/3GiBRSS/256MiBoutput,
-Armijo100accepted/c1e-4/50halvings/relativegrad1e-6/initfloor1e-6/logitbound700
-(lowerAPI default60), ranktol1e-12. Future config must bind actual passed values,
-penalty/feature-column order, fixed roles/input/source pins and one invocation.
-7fitting objects=2transforms+mean+constant+3ridges;10learnedcomponents because
-ridge internal scalers. Six model bundles +8means+40query fields persist before
-E-H provider, verified before/after each provider and before use/result commit.
-
-Independent root reviewer /root/pilot_source_review found4issues on an earlier
-moving snapshot; preserve original findings, no clean-review claim yet:
-1 P1 source isolation: same-case image/coverage equality did not reject shared
-  fit/eval known sources; case IDs were incorrectly used as source aggregation.
-  Reject overlap/repeatedevalsource or bind fixed mapping BEFORE any provider.
-2 P2 final JSON was outside byte/time cap; result must count itself/receipt and
-  pass final storage/time check before COMPLETE.
-3 P2 stage returned model then postcap could throw before fit/update accounting;
-  account completed work first, partial thrown work explicitly unknown.
-4 P2 stale test expected4verificationevents after pre+post guards made8; test
-  both phases/order and retain post-provider protection.
-Worker2026-10-17checkpoint: runner patches APPLIED BUT UNTESTED, barrier-test
-assertion pending. Previous8runner checks13.431s predate these changes. Existing
-own independent reviews also repaired declared mean-row filtering before PCA and
-lastH1 provider tamper+refreshedselfhash. Preserve both regressions. Never run a
-whole suite simply to reinterpret old42/32 evidence; run necessary changed checks
-and exact final source suite once closure is ready, then focused independent recheck.
-Ignored own reviews: work/method_construction_20261016/query_pilot_v001/
-review_runner.md and review_learning_integration.md. Current root review agents
-are read-only/completed; successor can spawn an ordinary independent focused reviewer.
-
-Finish the ALREADY AUTHORIZED minimal real_adapter.py/release.py/CLI in this
-same source scope; release writer is paused for method-role transfer. No adapter
-finalized, CLI not started. Explicit separate real execution kind; never call
-real input constructed. Gate exact root prospective configSHA/source/input pins,
-exclusiveoutput and finite one-invocation/no-retry release. Default/--help inert,
-no input discovery/numeric reads now. Synthetic tiny temp files only in tests.
-Reuse verified count/cache interfaces; declare coverage beforehand, no A1RNA,
-no E-H numeric values before all H-only fields seal. Charge actual7objects/
-10components and real mean steps, never production scientific_fit_count0.
-
-NEXT: method V009 is ready/registered; obtain actual source closure; resolve4findings
-with meaningful regressions/focused recheck; prepare concrete finite real-run
-card binding all transitive source/input/config. Then advance to the smallest
-real-data falsifier within actual authority. There is NO actual freeze/release/
-fit yet; do not claim source tests as scientific validation. User retains final
-mainline/material resource decisions; routine local work does not need a new
-phase approval. Do not perpetuate DRAFT-only paperwork after executable closure.
+Private-sync basea6cdb309/tree6cd75269 has exact receipt
+work/research_hub_20261016/private_sync_v004.json. Resolve this D185/source/
+proposal snapshot completed sync from liveGit/API/latest_private_sync.json.
+Both that base and older56bfc98 transfer observation above are dated snapshots;
+do not treat them as the live tip or reopen already synchronized packets.
 
 ## Frozen scientific outcomes and resource boundaries
 

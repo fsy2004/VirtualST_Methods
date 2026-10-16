@@ -1,19 +1,18 @@
 # T5-discriminator
 
-D184 / PLAN5.83. V004 support-population packet accepted/frozen, source-only
-query pilot still active. Read STATE/HANDOFF and the active role registry.
+D185 / PLAN5.84. Query-pilot source complete/frozen/accepted.88constructed tests
+passed; independent focused review has no scoped material finding. Original4
+issues and mean-row/final-provider regressions closed. No further audit/suite
+pending. Evidence: knowledge/research_hub_20261016/query_pilot_intake_v005.json.
 
-Finish source repairs and minimal real_adapter/release/CLI + tiny synthetic-file
-fixtures, then exact final receipt/checks and focused recheck of4root findings:
-source isolation; final self-inclusive budget/time; completed-fit accounting on
-postcapfailure; barrier pre/post assertion. Runner patches reported untested.
-Preserve mean-row and last-provider-tamper regressions. No real numeric intake.
+Concrete unreleased config experiments/QUERY_PILOT_20261017/proposal_config_v001.json
+SHA547f344c1841703f799e690fbf0781753b9e97c0301e9d504a2359eed9657c2f,
+19localcodepins/23inputpins17,533,177B. Metadata304/67/189population verified.
+Read protocols/QUERY_PILOT_FALSIFIER_20261017_v001.md. Next user choice is release
+of this one local1CPU/1800s/3GiB/256MiB/no-retry actual test; current source-only+
+preparation scope has not granted actual numeric decode/fit/configSHA approval.
 
-Fixed6gene unit-sum/4x4origin0/cardinal target, A1 unavailable, B-Dfit/E-Hadaptive
-eval. Conditional on provided retained catalogue, not pure H-only selection.
-Prepare one finite root-pinned actual run card after source closure, no endless
-DRAFT or old-queue rescue. Final mainline remains open. Ledger6calls/28fits/1540
-updates+16FW unchanged; no newdata/weights/install/server/CRC/automation.
-
-Actual hub and method compactions require coordinated one-role replacements;
-manifests/continuation_20261017_hub_v001.json controls hub event. No competing writers.
+Preserve6gene fixed query/A1unavailable/B-Dfit/E-Hadaptive/catalogueC/exactjoins.
+Direct query utility vs calibration/additive; no law superiority/contact/independent
+patient claim. Scientific ledger6calls/28fits/1540updates+16FW unchanged. No new
+resources/mainline/automation. Method/literature frozen, single hub ownership.

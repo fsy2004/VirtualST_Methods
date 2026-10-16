@@ -1927,3 +1927,47 @@ fine2.131% exploratory. Latest actual private sync56bfc98/tree840c6d2; D184/v004
 continuation pending scoped sync. Old DECISIONS bytes preserved exactly before
 this UTF8/CRLF append and recoverable backup. No newdata/weights/install/server/
 CRC21.9GB/automation/externalcontact; ordinary authorized construction continues.
+
+
+## D185 / 2026-10-17 / Accept fixed-query pilot source and prepare one unreleased real falsifier
+
+Sole successor hub verified transferred ownership/stopped predecessor and accepts
+V009 frozen source. Completion cde0d5c48e45dc161fd8b31f492a93bfc831f6484378e6d0887faf6dac8ed482.
+88settledconstructedchecks pass55.3041261swrapper/54.399sunittest,0errors/failures/
+skips;20source/test/DRAFT and28priorfiles exact before/after. Root reused logs,
+verified receipt links and matching19localclosure; independent focused review
+6917f60d7574c5e8133142827a5fb04d686addfafb58faa0de69929dfa9dceab found no
+scoped material defect. Original4findings/2olderregressions and production path
+closed; no generic audit/suite repetition needed. Method/literature now frozen/
+standby; one hub, no duplicate compaction child. Runtime requested6.1-sol/ultra,
+hidden root identity unattested; no fallback. No scientific proof from agreement.
+
+Minimum stdlib SHA/fullsource-inputpin release, exclusivelease/oneattempt/no retry,
+real_adapter and inertCLI complete. Real fitting objects/acceptedsteps charged,
+invented actual-format fixture outputs scientific_evidence=false. SixmodelIDs/
+48fields before E-H, pre/post guards, A1 noRNA; source isolation/mean-row invariants
+preserved. FinalJSON self-inclusive budget/failure reserve and ownedfile cleanup;
+CLI wall includes preflight/claim/imports, interpreter startup excluded/directAPI
+boundary explicit. Specific strictconvex objective and100finite steps are distinct.
+
+Concrete UNRELEASED proposal experiments/QUERY_PILOT_20261017/proposal_config_v001.json
+81025B SHA547f344c1841703f799e690fbf0781753b9e97c0301e9d504a2359eed9657c2f
+binds19sourcepins/23inputfiles17,533,177B inheritedhash/currentstat. Metadata-only
+check reproduces304occupied/67fit/189evaltiles; no real payload open/hash/verifier/
+claim/decode/fit/configSHA approval. Protocol QUERY_PILOT_FALSIFIER_20261017_v001.md
+keeps fixed6gene/unitweights/4x4origin0/cardinalbothdirections/denominators,
+A1unavailable/B-Dfit/E-Hadaptive, catalogueC/exactjoins/QCunknown. One proposed
+1CPU/1800s/300sstage/3GiB/256MiB invocation, no rescue/search/retry. Next user's
+concrete choice releases this actual test beyond current source/preparation scope;
+source acceptance itself does not. No new material resource/mainline is selected.
+
+Interpret direct pairouter utility vs calibration and additive with sourceequal
+MSE/offset/centered results; bidirection makes pools equal/outer symmetric,
+82rawcolumns are not independent rank/directional biology. No arbitrary useful-
+effect cutoff, coherent-law superiority, conditionalcovariance/contact/H-only
+selection/independentconfirmation claim. Scientific ledger remains6calls/28fits/
+1540AdamWupdates+16FW; preserve all negative/mixed/exploratory outcomes. Latest
+completed scoped private synca6cdb309/tree6cd75269; source/D185/proposal awaiting
+next inspected text-only sync. OldDECISIONS exact bytes preserved with recoverable
+pre_D185_20261017 backup and this UTF8/CRLF append. No newdata/weights/install/
+server/CRC21.9GB/wetlab/automation/externalcontact/systemmemory write.

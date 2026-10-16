@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version5.83,2026-10-17 / D184. RESEARCH_HUB_INTEGRATION; CONSTRUCTIVE_METHOD_DEVELOPMENT.
+Version5.84,2026-10-17 / D185. QUERY_PILOT_SOURCE_ACCEPTED; REAL_FALSIFIER_PROPOSED_UNRELEASED.
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Mandate
 USER_RESEARCH_PROMPT.md; latest principles in protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English AI retrieval records. Explicit model routing:
@@ -81,64 +81,57 @@ with14prior checks, as a strong mean comparator.0.4negative and0.6mixed real out
 are preserved: best0.6primarygain0.390%, secondaryerrorsworse/E1worse/allheads, no
 uniqueimplicitincrement. Do not resume smallheadtuning or enlarge their benchmark.
 
-## L3 — Current concrete frontier / D184
+## L3 — Current concrete frontier / D185
 
-The hub is the sole canonical/index/Git writer. This actual hub compaction was
-transferred to sole successor 01a145d0-f937-7571-b3d7-f61a4ccacfa7; use
-manifests/continuation_20261017_hub_v001.json and the active thread registry. Method-role V009 is ready
-and registered after predecessor/all-delegate source stop. Preserve one writer per
-role and the same repository. Do not reopen historical V007/V008 transitions.
+Sole hub01a145d0-f937-7571-b3d7-f61a4ccacfa7 accepted the V009 stopped-writer
+source packet. Actual hub event HUB_V001 is fully transferred; do not create a
+duplicate continuation. Method01a145ce-2c57-7ac0-8b9a-6069a1b17b67 and its
+delegates are FROZEN/STANDBY for concrete repair only. Literature v004 stays frozen.
+Source intake: knowledge/research_hub_20261016/query_pilot_intake_v005.json.
 
-Accepted computation remains42prior constructed checks and32direct-query checks
-0.301s, on their own pinned snapshots; no unified74test or scientific gain.
-Frozen literature v001/v002/v003 and separate nonnegative addendum remain exact.
-The new v004_support_population packet is frozen/accepted:15textpins+manifest,
-102935B, independent26link audit. Read support_population_intake_v004.json.
+The complete minimal release/real_adapter/CLI and shared engine now exist. One
+settled88test invocation passed55.3041261swrapper/54.399sunittest, zero errors/
+failures/skips;20source/test/DRAFT pins and28oldfrozenfiles unchanged. An
+independent focused reviewer found no scoped material defect on matching start/
+end pins, including the original4findings,2retainedregressions and production
+path. Reuse this exact-version evidence; do not restart a generic audit loop.
+Prior42 and32 remain separate earlier evidence, not a unified scientific test.
 
-The supported input is H&E plus the provided retained native catalogue C.
-Features are RNA-value-blind conditional on C; upstream H-only catalogue selection
-and the exact released RNA-QC/export stage remain unknown. Missing2/1/3 count
-rows have unknown cause. Exact ID joins are mandatory. Original integer x/y
-define Manhattan1 query topology; adjusted coordinates/JPEGpixels and the
-radius1.5 context graph with diagonals remain distinct. No physical contact or
-whole-tissue/MAR claim follows.
+Fixed unit sums A=CXCL9+CXCL10, B=CD3D+CD3E+CD8A+CD8B, original integer4x4
+tiles/origin0/internal Manhattan1 edges both orientations/fixed denominator.
+Input H&E PLUS provided retained catalogue C; unresolved upstream selection/QC,
+exact ID joins, no physical contact/MAR/whole-tissue/H-only selection claim.
+A1 remains CD3E-unavailable with no count input. B-D fit/E-H adaptive evaluation;
+304occupied/67fit/189evaltiles are coverage, not independent patients.
 
-Complete one prospective source-only query pilot under query_pilot_v001. Fixed
-unit-sum programs A={CXCL9,CXCL10}, B={CD3D,CD3E,CD8A,CD8B}; all6 are outside
-the old128panel. A1 remains target-unavailable (missingCD3E). Proposed4x4 native
-tiles use explicit origin(0,0), internal cardinal edges both directions and fixed
-denominators. B1/C1/D1 fit, E1/F1/G2/H1 adaptive evaluation;67/189 metadata-eligible
-ROIs are not independent patients. All304 occupied tiles stay in coverage.
+Common full768D fit-only standardized two-softplus means, query-only PCA8,
+Q_mu/constant/calibration/additive/pairouter5arms, lambda1, common finalmax0 and
+raw diagnostics remain fixed. Bidirectional edges imply equal left/right pools
+and symmetric pairouter;2/18/82rawcolumns are not independent ranks/directions.
+Report source-equal MSE and exact offset/centered decomposition. This finite
+identity-softplus objective is strict-convex;100steps do not prove stationarity
+or correct conditional covariance. Preserve actual solver status/gradient/steps.
 
-The DRAFT has full768D fit-only standardized positive two-program common means;
-PCA8 is only for query features. Compare common Q_mu, training-query constant,
-calibration ridge, additive H ridge and directed-pair-outer H ridge. Fixed lambda1,
-unit exposure, common final max0 policy, raw diagnostics, source-equal ROI risk
-and exact source-offset/centered decomposition. Predict/persist48fields and six
-model bundles before E-H truth;7fitting objects/10learned components are charged.
-Specific identity-softplus mean fitting is strictly convex but100finite steps do
-not certify stationarity or unrestricted conditional means. Preserve its status.
+The concrete UNRELEASED proposal is
+experiments/QUERY_PILOT_20261017/proposal_config_v001.json,
+SHA547f344c1841703f799e690fbf0781753b9e97c0301e9d504a2359eed9657c2f.
+It binds19localtransitivesourcefiles/23inputfiles17,533,177B from inherited pins;
+metadata-only checks reproduce the fixed304/67/189population. Real count/cache
+payloads were not opened/hashed, no actual verifier/output claim/fit occurred.
+Protocol: protocols/QUERY_PILOT_FALSIFIER_20261017_v001.md. One local invocation,
+seed20261017/float64/1CPU/100acceptedsteps/1800stotal/300sstage/3GiBRSS/256MiB;
+no retry or search. Six modelIDs/sevenfits/tencomponents and48fields before E-H;
+actual scientific counters/accepted updates are charged, fixture tests are not science.
+CLI timing includes verification/claim/imports, excludes interpreter startup.
 
-Independent root source review found4repairable issues: fit/eval known-source
-isolation, self-inclusive final result budget/time, completed-fit accounting
-before post-stage budget failure, and stale barrier event-count assertions.
-Worker reports runner patches applied but UNTESTED; barrier assertion and final
-focused recheck remain pending. Preserve original findings and both existing
-worker P1 regressions (fixed mean rows; last-provider artifact tampering).
-
-The same method scope must finish a minimal real_adapter/release/CLI and tiny
-synthetic-file tests. Require explicit real execution kind, exact root config
-SHA/source/input pins, exclusive output, one finite invocation/no retry, actual
-production fitting counters, exact ID joins, no A1 RNA, and E-H counts only after
-the seal. Default/help is inert. No discovery/read of real numeric payloads while
-constructing it. No source closure or real run is released yet. The successor
-hub obtains the actual final receipt, resolves the4findings and prepares the
-concrete smallest real-data falsifier within authority; do not stay in an endless
-DRAFT/audit loop or restart old frozen queues.
-
-No final mainline is selected. No new data/weights/install/server/CRC21.9GB or
-automation. Ordinary local source construction/checks and inspected private
-small-text sync continue; user retains material resource/final scientific choices.
+Next concrete user choice: release this single actual-data falsifier beyond the
+current source-only/preparation scope, or defer it. No new data/weights/install/
+server/CRC/automation/resources are needed. Source closure is accepted; actual
+execution/configSHA approval is NOT granted by this plan. Final mainline remains
+user-reserved. Interpret primary loss vs calibration, pair increment vs additive,
+source patterns and cost; do not invent a useful-effect percentage or rescue an
+outcome with new endpoints/ranks/panels/steps/ROIs. This tests direct query utility,
+not coherent-law superiority or independent confirmation.
 
 ## Evidence and recovery
 

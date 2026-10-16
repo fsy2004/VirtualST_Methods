@@ -12,7 +12,7 @@
     "title": "VirtualST method worker V009 query pilot source",
     "canonical_write_stop": "ACKNOWLEDGED_NO_CANONICAL_WRITE_BY_V008",
     "acknowledgement_utc": "2026-10-16T15:33:23.275081+00:00",
-    "status": "V009_READY_REGISTERED_SOURCE_ONLY_CONSTRUCTION",
+    "status": "QUERY_PILOT_FROZEN_SOURCE_ACCEPTED_STANDBY",
     "disjoint_pending_files": [],
     "scope": [
       "knowledge/method_construction_20261016/**",
@@ -60,22 +60,18 @@
     "frozen_completion": "knowledge/method_construction_20261016/completion_v001.json",
     "active_exact_files": [],
     "frozen_comparator_completion": "knowledge/method_construction_20261016/completion_v002.json",
-    "active_exact_prefixes": [
-      "src/virtualst/method_construction_20261016/query_pilot_v001/",
-      "tests/method_construction_20261016/query_pilot_v001/",
-      "protocols/method_construction_20261016/query_pilot_v001/",
-      "knowledge/method_construction_20261016/query_pilot_v001/",
-      "work/method_construction_20261016/query_pilot_v001/"
-    ],
+    "active_exact_prefixes": [],
     "frozen_direct_query_completion": "knowledge/method_construction_20261016/direct_query/completion_v001.json",
-    "source_patches": "RUNNER_REPORTED_APPLIED_UNTESTED",
-    "production_adapter": "RELEASE_DELEGATE_PAUSED_NO_FINAL_API; REAL_ADAPTER_CLI_PENDING",
+    "source_patches": "FOUR_FINDINGS_CLOSED_88CHECKS_AND_INDEPENDENT_HUB_RECHECK",
+    "production_adapter": "COMPLETE_SOURCE_ONLY_NO_ACTUAL_RELEASE",
     "predecessor_thread_id": "01a1454f-b5ba-70f3-9614-95c1c0d8e0bc",
     "predecessor_source_writes": "STOPPED_WITH_ALL_DELEGATES_ACKNOWLEDGED",
     "continuation_receipt": "knowledge/method_construction_20261016/query_pilot_v001/continuation_20261017_method_v009.json",
     "scoped_handoff": "knowledge/method_construction_20261016/query_pilot_v001/HANDOFF_METHOD_20261017.md",
     "scoped_handoff_sha256": "c4cbdd9216517d4e1f9c44398a5a0e9f44d69654a44caa5fbde1b1a2a38d509d",
-    "registered_utc": "2026-10-16T17:43:56.104445+00:00"
+    "registered_utc": "2026-10-16T17:43:56.104445+00:00",
+    "frozen_query_pilot_completion": "knowledge/method_construction_20261016/query_pilot_v001/completion_v001.json",
+    "hub_intake": "knowledge/research_hub_20261016/query_pilot_intake_v005.json"
   },
   "literature_worker": {
     "thread_id": "01a14558-0306-7e50-a99a-bfd752b831a3",
@@ -100,12 +96,12 @@
     "thread_id": "01a145d0-f937-7571-b3d7-f61a4ccacfa7",
     "host": "local",
     "scope_spec": "coordination/research_hub_20261016/HUB_BOOTSTRAP.md",
-    "canonical_ownership": "GRANTED_AFTER_PREDECESSOR_FINAL_REGISTRATION_AND_STOP",
+    "canonical_ownership": "SOLE_CANONICAL_WRITER_ACCEPTED",
     "title": "VirtualST \u9879\u76ee\u4e2d\u67a2 V002\uff1a\u67e5\u8be2 pilot \u63a8\u8fdb",
-    "status": "OWNERSHIP_GRANTED_READY_SOLE_CANONICAL_WRITER",
+    "status": "OWNERSHIP_ACCEPTED_ACTIVE",
     "accepted_utc": "2026-10-16T17:45:55.065122+00:00",
     "decision": "D181",
-    "latest_decision": "D184",
+    "latest_decision": "D185",
     "continuation_receipt": "manifests/continuation_20261017_hub_v001.json",
     "predecessor_thread_id": "01a14558-b737-71b2-817b-5f56f800b8e6",
     "predecessor_canonical_writes": "STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION"
@@ -191,14 +187,19 @@
       "path": "literature/cross_domain_20261016/v004_support_population/packet_manifest.json",
       "sha256": "4fb8e72cd7f5bb238d49dae7baabb854b092b8ee58c52a337665a5cfe195e747",
       "status": "FROZEN15PINS_ACCEPTED_ALL_STOPPED"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/query_pilot_v001/completion_v001.json",
+      "sha256": "cde0d5c48e45dc161fd8b31f492a93bfc831f6484378e6d0887faf6dac8ed482",
+      "status": "FROZEN_SOURCE_ACCEPTED_88CHECKS_INDEPENDENT_FOCUSED_RECHECK"
     }
   ],
-  "last_hub_reconciled_utc": "2026-10-16T17:45:55.065122+00:00",
+  "last_hub_reconciled_utc": "2026-10-16T18:07:42.792513+00:00",
   "latest_private_sync": {
-    "commit": "56bfc98a09acc3dcd98621b2b68d83194b27fc39",
-    "tree": "840c6d267a3150ce58fa14df8f9b4ca6991d77da",
-    "receipt": "work/research_hub_20261016/private_sync_v003.json",
-    "files": 65,
+    "commit": "a6cdb309a01138e8ea521fc13bf8b54c49bfc51d",
+    "tree": "6cd75269dc62573075a4f964807918ad7b9f44ca",
+    "receipt": "work/research_hub_20261016/private_sync_v004.json",
+    "files": 28,
     "exact": true
   },
   "hub_role_history": [

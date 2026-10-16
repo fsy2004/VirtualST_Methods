@@ -4,7 +4,7 @@ Develop consequential histology-to-spatial-transcriptomics improvements using
 public existing data and rented computation. Substantial improvements to known
 methods are eligible. The final scientific mainline remains user-reserved.
 
-D181 active coordination / D184 source construction: dedicated hub01a145d0-f937-7571-b3d7-f61a4ccacfa7
+D181 active coordination / D185 source accepted/proposal unreleased: dedicated hub01a145d0-f937-7571-b3d7-f61a4ccacfa7
 is identified precisely by coordination/research_hub_20261016/thread_registry.json.
 The registry's central_hub.thread_id is authoritative. The hub integrates the
 dedicated literature and method-construction workers and alone owns canonical
@@ -18,8 +18,10 @@ query. Generic off-panel reference decoding/program generation/panel selection
 already exist. The reference/global-query minimum source plus reference-completion controls passed42combined constructed checks and
 independent numerical repair review; no scientific fit. None of these candidates is selected
 or scientifically validated. The generic spatial-query module adds32constructed checks; the first prospective
-query pilot contract/runner is being prepared without real numeric intake.
-Exact latest intake: knowledge/research_hub_20261016/query_comparator_intake_v003.json.
+query pilot release/adapter/CLI is complete:88constructed checks and independent
+focused source recheck accepted. Concrete single-run proposal remains UNRELEASED;
+no real numeric intake or new scientific fit. Latest intake:
+knowledge/research_hub_20261016/query_pilot_intake_v005.json.
 
 Six real adaptive invocations/28fits/1540AdamWupdates+16FW used the same8HER2STcases.
 Teaching/precision failed, allocation was mixed/mass-dominated, and the coarse

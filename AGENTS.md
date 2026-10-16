@@ -105,3 +105,12 @@ Actual hub continuation is manifests/continuation_20261017_hub_v001.json; method
 role V00901a145ce-2c57-7ac0-8b9a-6069a1b17b67 is ready/registered after old
 worker/all-delegate stop. Resolve actual registered IDs
 and stopped writers; do not create duplicate roles or release numeric data/fit.
+
+D185: query-pilot source accepted/frozen after88exact-version constructed checks
+and independent focused source recheck; do not restart its closed4finding queue.
+Concrete proposal experiments/QUERY_PILOT_20261017/proposal_config_v001.json
+SHA547f344c1841703f799e690fbf0781753b9e97c0301e9d504a2359eed9657c2f is
+UNRELEASED. No actual numerical intake/fit/configSHA approval follows from source
+acceptance. Protocol QUERY_PILOT_FALSIFIER_20261017_v001.md defines the one local
+finite test; user retains release/finalmainline/material choices. Keep source
+packet frozen while waiting; any real invocation must charge true fitting work.

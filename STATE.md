@@ -1,36 +1,41 @@
 # Current state
 
-2026-10-17 / PLAN5.85 / D187. REAL_QUERY_PILOT_NEGATIVE_VERIFIED; NEXT_METHOD_CONSTRUCTION.
-Sole hub01a145d0-f937-7571-b3d7-f61a4ccacfa7, sole repository VirtualST_Methods.
-Direct userD186 authorizes minimumvalidation, sustainedprojectwork and necessary
-downloads/installations; earlier UNRELEASED/source-only limits are superseded.
-Finalscientificmainline/modelrouting/evidenceconstraints remain. No ordinary
-phase approvals; no new publicrelease/externalcontact/automation requested.
+2026-10-17 / PLAN5.90 / D192. ACTUAL_SAMPLING_INCOMPLETE_STAGE_CAP.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Sole canonical/index/Git
+hub01a1464b-be4d-7c22-9887-e7928c04f1bf has explicit predecessor ACK; oldhubSTOPPED.
+HUB_V002 event handled once; same methodV009/literatureV002 preserved. D186continuous
+minimumvalidation/methodwork/resources authority persists; finalmainline userowned.
 
-One actual config547f344c numerical engine COMPLETE; terminalCLIexit1 occurred
-after savedresult dueMappingProxyTypeJSONsummary. Preserved actual_run01, no
-retry/refit. Independent directrawcount/ID/query recomputation matchesprimary/raw
-metrics<=1.7053e-13;23input/archive34/seal107pins,6models48fields and304/67/189
-populationsverified. Manifest manifests/query_pilot_development_20261017.json.
-PrimaryMSE Qmu34.40325/constant22.37099/calib114.61143/additive162.08654/
-pairouter239.59955;pairlosesbothcontrolsall4sources. Stopthisfixedcandidate,
-no parametertuning/endpointrescue. Fitting/evalquerymagnitudes differ, causeunknown.
-Headmax_steps100/gradient.0728269, snapshot22.938s/RSS450.5MB/output1,518,793B.
-Ledger7realfitinvocations/35objects/1540AdamW+100newArmijo+16FW; sourcegroups
-not proved patients, all8adaptive. Alloldernegative/mixedoutcomes unchanged.
+NEW config4ba3ed3265a68d712552d1b531e5e303edd7c4561b33dda8668bc05645fa6263 invoked
+ONCE. E1 sparse prediction316.6279944s>300s cap caused process exit1/outer405.9174s.
+5fits/6components/4closedsolves/0optimizer completed; H/models/designs sealed,
+E1 simulator decoded once. NO persistedpredictions/NO fulltruthscoring/NO efficacy
+result. No rejection of theory/utility follows. F-H unopened thisinvocation; A1
+neverRNA. Rawunclipped9arms/25inputs/same304/67/189bank/all8adaptive retained.
+Output work/method_construction_20261016/query_sampling_v001/actual_run01 immutable;
+no retry/repin/refit/capextension. Summary experiments/QUERY_SAMPLING_20261017/
+result_summary_v001.json; manifest manifests/query_sampling_development_20261017.json.
 
-CLI-onlyV002repair closed:2redregressions/4greenchecks, no full88rerun orrealfit.
-Old34executedsourcefiles archived byteexact beforepatch; originalconfig is not
-repinned. New receipt knowledge/method_construction_20261016/query_pilot_v001/
-cli_fix_v002/completion.json. MethodV009 nowowns fiveNEWquery_sampling_v001 source/test/protocol/knowledge/work
-prefixes afterrepair; allpilotfiles frozen. Literaturev005 finiteprimaryreadingactive;
-allv001-v004frozen. Criticaloriginalmath delegate finalizing graph-endpointRB/modelassisted sampling
-mechanism; no finalmainline selected. Implementable prototype
-and necessaryconstructedchecks precede NEW finiteprospectivetest; no broadrescue.
+32executedsource/config/card/release/failure files archived byte-exact at
+archive/20261017_query_sampling_v001_executed;3092seal pins verified. Original
+D18983tests refer to archived version, no rerun/scientificgain from them.
+Ledger8realinvocations/40objects/1540AdamW+100Armijo+16FW; inheritedPCA2cost
+separate.581382144B sampledRSS/81243020B snapshotoutput. Oldpilot numericalCOMPLETE/
+CLIexit1 and pairouternegative, all prior negative/mixed outcomes unchanged.
 
-AllidentifiedVirtualSTchats now existing26itemcustomsidebarsection24e5a793-f3cd-
-4b58-813a-5197171c5776; savedlocalproject creation unavailable in currenttools.
-Futurecontinuations preserveonehub/workerroles and thisgroup. No newcompaction
-event observed. StableactualGitreceipt work/research_hub_20261016/latest_private_sync.json;
-base72dd9a0, D186/D187/run/CLI/archive pending inspectedsmalltextsync.
-Routine6.1-sol/ultra; onlykeyoriginalmath6-astra/ultra; nofallback/rootunattested.
+V009 runtime repair ACCEPTED_STOPPED:2fileschanged, measured repeated ancestry
+resolution97percent guardtime;4directnofollowlstat controls perS with fullcapture/
+caseboundary checks.14affectedchecks pass9.5584428s;900inventedrequests9.1942->
+.9698s,43200requests39.8669s. No actual300scompliance validation or actualrerun.
+Root critical6-astra/ultra constructor ACTIVE: query_next_construction_v001.md only,
+joint endpointdesign/reconstructionweights from learnedHconditional PSD moments.
+No scientific failure inferred from timeout. Complete math then meaningful core
+implementation/minimum discriminator; no ordinaryapproval or broadreading gate.
+LiteratureV002 v005 frozen/standby; no broadreading/sourceaudit queue.
+
+Private owned fsy2004/VirtualST_Methods ADMIN/main verified; API tip equals local
+HEAD5c9751c156a88e1455b0dd3aa5e7e2b332a910b6. Current accepted math/v005/source,
+continuation/newfailure evidence LOCAL_UNSYNCED; inspect owned completed text only.
+Runtime source writers STOPPED; newmath writer ACTIVE: exclude its changingfiles. No rawwork/
+arrays/weights/PDF/cache/globalmemory/publicrelease/externalcontact/automation.
+Sidebar28items in existing VirtualST 方法研究 customsection; no savedlocalproject.

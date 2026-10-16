@@ -1,0 +1,242 @@
+{
+  "schema": "virtualst.v005.packet_validation.v1",
+  "date_utc": "2026-10-16T19:24:22.451591+00:00",
+  "status": "PASS",
+  "registered_role": "01a14621-0df6-7891-be20-e0d12b38d5cd",
+  "old_manifest_pins": [
+    {
+      "path": "literature/cross_domain_20261016/packet_manifest_v001.json",
+      "bytes": 7617,
+      "sha256": "1acfae08bd38ce2d3eb19b30cd0a3128ba6aa3801a5f95d7649f15a783a54ba5"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v002_comparators/packet_manifest.json",
+      "bytes": 7236,
+      "sha256": "b2bc90d775ae6f1e2ef832ce829118a79a826e5942083efd19cabb80e95a1697"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v003_query_units/packet_manifest.json",
+      "bytes": 3421,
+      "sha256": "26b770bad9ccd0c8b6208d25604c208a7ee1adcaab94d444e7b3ae39fcee2209"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v003_query_units/nonnegative_addendum_manifest.json",
+      "bytes": 766,
+      "sha256": "e5dc530264962fa76ac942834384f21e14eb7c03fc28dc4f853d7ca9cf9e3cd3"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v004_support_population/packet_manifest.json",
+      "bytes": 5452,
+      "sha256": "4fb8e72cd7f5bb238d49dae7baabb854b092b8ee58c52a337665a5cfe195e747"
+    }
+  ],
+  "old_file_pins_verified": 77,
+  "old_delegate_snapshot_links_verified": 20,
+  "current_receipts": [
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/bulk2space/packet_receipt.json",
+      "bytes": 2067,
+      "sha256": "357fc740f84adb92503f4a7b0a7cd63bee6a2972f1674dac571bcdf31dfd1c83"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/coarse/packet_manifest.json",
+      "bytes": 1936,
+      "sha256": "7dbedb53656bb0df46f28c097c97c5cb652e33754c54bf7ee8585b5bbaeb8f04"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/math/completion_receipt.json",
+      "bytes": 3194,
+      "sha256": "0b3d65a2e6ac5fe6d8151362249767c80350915856eb924419947883fe2fef19"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/s2omics/packet_receipt.json",
+      "bytes": 4391,
+      "sha256": "d455f07d415f2531ac1b9857625a6d2e469452f266fbef3d596e9a3ec02e1743"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/network/completion_receipt.json",
+      "bytes": 6664,
+      "sha256": "0dc8d5953047a40092dab39ddb6a931db957640b0178ebc7396a54a0200487d8"
+    }
+  ],
+  "current_receipt_links_verified": 60,
+  "jsonl": [
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/bulk2space/acquisition_and_extraction.jsonl",
+      "bytes": 14762,
+      "sha256": "ece3e22dea512c12ebb5c5e149c7a5b753b3b321e6c5a64e48421b3f6cc55d5f",
+      "records": 22,
+      "explicit_record_identifiers": 22,
+      "identifierless_rows": 0,
+      "unique_explicit_identifiers": true
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/bulk2space/initial_SSL_access_attempts.jsonl",
+      "bytes": 1627,
+      "sha256": "931ad51de53521b80c7c17cb173eb792d5973536dfe666dba8c5c2eb3c1a3e82",
+      "records": 4,
+      "explicit_record_identifiers": 4,
+      "identifierless_rows": 0,
+      "unique_explicit_identifiers": true
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/bulk2space/qa.jsonl",
+      "bytes": 3220,
+      "sha256": "bc1b6801d45592650b6c653eaebc6854cccf5db866c4e49d28dbed041ca4ac3b",
+      "records": 5,
+      "explicit_record_identifiers": 5,
+      "identifierless_rows": 0,
+      "unique_explicit_identifiers": true
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/bulk2space/search_and_reuse.jsonl",
+      "bytes": 1699,
+      "sha256": "bb29c20a5d9f2a5132e69354634399094c953fffc4515a0c9513e1348d94027a",
+      "records": 4,
+      "explicit_record_identifiers": 4,
+      "identifierless_rows": 0,
+      "unique_explicit_identifiers": true
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/bulk2space/source_registry.jsonl",
+      "bytes": 10424,
+      "sha256": "effae376d3432ee3a5133dffa5036c588fa0f8e46853a26dd5530e7fbbc8ee47",
+      "records": 11,
+      "explicit_record_identifiers": 11,
+      "identifierless_rows": 0,
+      "unique_explicit_identifiers": true
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/coarse/acquisition_and_extraction.jsonl",
+      "bytes": 27614,
+      "sha256": "5b58e4f72b8e71dd6a3a72b1b6de9c0724c95f5d3ee3bcc5e95bc64e793cc036",
+      "records": 35,
+      "explicit_record_identifiers": 0,
+      "identifierless_rows": 35,
+      "unique_explicit_identifiers": true
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/coarse/search_log.jsonl",
+      "bytes": 1971,
+      "sha256": "54dd0cc827cb2f549cc88962aa4152b9c6a64224da0510873d7deb90d45e2a81",
+      "records": 5,
+      "explicit_record_identifiers": 5,
+      "identifierless_rows": 0,
+      "unique_explicit_identifiers": true
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/coarse/source_registry.jsonl",
+      "bytes": 6692,
+      "sha256": "7cbac19faa4c1e277cf55439f38d3741e44f502ddbbb4811cf87344c03d173d6",
+      "records": 1,
+      "explicit_record_identifiers": 1,
+      "identifierless_rows": 0,
+      "unique_explicit_identifiers": true
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/math/acquisition_and_extraction.jsonl",
+      "bytes": 3435,
+      "sha256": "4cb90e23ffbf096ccf7d557acb4c0c436143e393aeda51f45340da72e265fbd4",
+      "records": 2,
+      "explicit_record_identifiers": 2,
+      "identifierless_rows": 0,
+      "unique_explicit_identifiers": true
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/math/reuse_records.jsonl",
+      "bytes": 2701,
+      "sha256": "b5aadf02a5af21d1ccf56293444f8a273a6722597e15983fd730f0077a1365d4",
+      "records": 7,
+      "explicit_record_identifiers": 0,
+      "identifierless_rows": 7,
+      "unique_explicit_identifiers": true
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/math/search_log.jsonl",
+      "bytes": 2087,
+      "sha256": "d706f2b3b90379cf023fb08f3ab1507441fafbf9a5afda108c6426d1361f8670",
+      "records": 5,
+      "explicit_record_identifiers": 5,
+      "identifierless_rows": 0,
+      "unique_explicit_identifiers": true
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/math/source_registry.jsonl",
+      "bytes": 4621,
+      "sha256": "070871002af41bc5db28d511c8a6fa06679de79b3e8e89377d5b7384b1b03919",
+      "records": 2,
+      "explicit_record_identifiers": 2,
+      "identifierless_rows": 0,
+      "unique_explicit_identifiers": true
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/network/acquisition_and_extraction.jsonl",
+      "bytes": 2164,
+      "sha256": "a25d85d7b230a34d86268844344ed8454698a76563473f1ba2b4ae15bbb60d43",
+      "records": 1,
+      "explicit_record_identifiers": 0,
+      "identifierless_rows": 1,
+      "unique_explicit_identifiers": true
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/network/search_log.jsonl",
+      "bytes": 2150,
+      "sha256": "d5f2c03211502ac64141abdc824923373c74c2994b5efa9d09f58cd6bc4c5dcf",
+      "records": 4,
+      "explicit_record_identifiers": 3,
+      "identifierless_rows": 1,
+      "unique_explicit_identifiers": true
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/s2omics/acquisition_and_extraction.jsonl",
+      "bytes": 7332,
+      "sha256": "12805805235bdf478d6717b509491496721e2c320c1d0bd25706ea8aebf048bd",
+      "records": 15,
+      "explicit_record_identifiers": 15,
+      "identifierless_rows": 0,
+      "unique_explicit_identifiers": true
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/s2omics/qa.jsonl",
+      "bytes": 2880,
+      "sha256": "76002116a247ce598ab619972b7fa744562c84ca6770349f864a1bbb70a59b32",
+      "records": 3,
+      "explicit_record_identifiers": 3,
+      "identifierless_rows": 0,
+      "unique_explicit_identifiers": true
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/s2omics/search_log.jsonl",
+      "bytes": 1310,
+      "sha256": "e536c112c9bbfef5c18ea28adb186523dbf8fba890ad4f08986ec20f8366ae85",
+      "records": 3,
+      "explicit_record_identifiers": 3,
+      "identifierless_rows": 0,
+      "unique_explicit_identifiers": true
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/s2omics/source_registry.jsonl",
+      "bytes": 4426,
+      "sha256": "1fd1318d37733a00bb140bce74c7aac3011677f77fba454db88d064f7758748b",
+      "records": 2,
+      "explicit_record_identifiers": 2,
+      "identifierless_rows": 0,
+      "unique_explicit_identifiers": true
+    }
+  ],
+  "all_jsonl_parsed": true,
+  "identifier_scope": "Only explicit record IDs checked for uniqueness within each ledger; source_id uniqueness applied to source registries. Identifierless legacy/search rows counted, not silently claimed uniquely named.",
+  "root_read_depth": {
+    "old_delegate_notes": "All3mainnotes+receipts fully read by successor root",
+    "s2omics": "Formal Methods and workflow/gastricResults; full rectangle/broadcast source; formula pixels15-17/Fig1; no fullsupplement read",
+    "network": "Delegate note/receipt plus original pp13,14,16,18 text; root pixels13/16; no final publishedfulltext"
+  },
+  "constructed_geometry": {
+    "path": "work/cross_domain_literature_20261016/v005_conditional_allocation/geometry_check.json",
+    "bytes": 2511,
+    "sha256": "a1e1b096fa13b0e4758d85263aee50c9f5dedcc25618f610ad5f0df22dc30fa1"
+  },
+  "source_only": true,
+  "new_scientific_fits": 0,
+  "old_source_or_canonical_or_Git_mutations_by_role": false
+}

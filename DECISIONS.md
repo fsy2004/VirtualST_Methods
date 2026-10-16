@@ -2046,3 +2046,146 @@ No savedlocalVirtualSTproject exposed and no localprojectcreate tool; don'tcall
 customsection a registeredproject. Future readycontinuations reuse thisgroup.
 CanonicalhistoricalDECISIONS bytes preserved; no systemmemory/publicrelease/
 externalcontact/automation action. Continue substantial methodwork afterthisslice.
+
+
+## D188 / 2026-10-17 / Accept graph-budgeted query construction and finite primary contract
+
+Completecriticalmath45310B/4e553db1df08862e6cbbcd518fa978d397df7c4549d27167560674f66bc2d7a4
+andv00534textpins216342B+manifest2b79880ad6f9096ea8e459b19666bb3b0575da8ea8154171c92d4127f33bac7e
+accepted. Rootread fullmath/integratedcontract/networknote; independentbounded
+34pin/5parent/60linkrecheck no materialfinding,37payloads metadataonly. Actual
+readingdepths remain source-specific, no fullfield/priority/theorem/sciencegain.
+Thompsonfinal-labelledobservations conditioning and classicalmodel-assisted
+estimation are foundational; task-specific usefulimprovement remains tobetested.
+
+Newcompleteobject preservesnumericTbut explicitlychanges deploymentinformation
+and inferentialtarget to sparseRNA-assisted realizedqueryreconstruction. Fixed
+Hhelper/design beforeassay, packet orSRS histories, weightedconditionalfinalS,
+exactdesigncovariance andsourceROI-balancedrisklearning. SameB=min4,nactive
+ACTUALendpoints/all6genes/padding go toallcontrols;362columnsame-inputdirectridge
+anddesign-ownhelper/molecularonlycontrols required. Framecount/denominator/
+missingness/A1/patients/sourceQC limits unchanged. Helpersignedcontrast notRNAmean.
+Rawunclippedestimate definesunbiasedness/variance; commonmax0 isseparatediagnostic.
+
+Rootindependentgeometrycheckagrees24edges/276SRSdraws/900paddinghistories/647S/
+7packets and4traces;39.92percenttrace illustration assumesidentityresidualsecond
+moment, notrealgain. Covariancecross-design difference isindefinite. Restricted
+7packetoptimality isedge-partitiononly, notglobalquery/realrisk/assayoptimum.
+Irregulartiles keepallqueryedges andtruthblindgreedypartition/paddingonlyACTIVE
+vertices;FINALweightedS aliases matter. No ROIexclusionsorsourceleveltuning.
+
+Pre-outcomecommoncensuspolicy: whenfixedB=nactive, allassisted/direct estimators
+returnexactTfromgivenS; loss0rows remain in declaredpop/weights, no lambda
+renormalization. Genericunpaddedrawparent retainedonlyformechanismproof. Frozen
+PCA8oldancestry/52edgecompiler/362directcontrol areconcrete; nomeanheadrefit.
+Retrospectivesimulator maydecodefullheld6genefieldonce AFTERH/model/designseal,
+butfreshinferenceconsumesONLYtypedS; nofalseclaimneveropenedfulltruth oronly4
+measurementsacrossallhypotheticalmasks. No targetadaptationwithoutnewproof.
+
+V009continuesfiveNEWquery_sampling_v001 prefixes through completeadapter/runner/
+release/CLI/controls andnecessaryconstructedchecks, thenNEWfiniteactualcardunder
+existingD186authority. Sourceactive/unfrozen; individualpasses notfinalsuite.
+No newrealfit/mainlineselection bythisdecision;ledger7/35/1540AdamW+100Armijo+16FW.
+Oldquerynegative/CLIexit1/archivedsource andallolderfailurespreserved.
+
+ActualLITERATURE-onlycompaction replacementregistered: READYV00201a14621-0df6-
+7891-be20-e0d12b38d5cd inheritsv005only afterold01a14558-0306-7e50-a99a-bfd752b831a3
+andall3delegatesSTOPPED;25source/oldmanifestlinksverified,ACKCONTINUE thenfrozen
+completionaccepted. No newhub/methodreplacement. Childjoinedexistingsidebar group.
+Usernewpermissions persist, oldD185pendingapprovalobsolete; no systemmemory/
+automation/externalcontact/publicrelease. Continue substantivework, noordinary
+sliceend. DECISIONShistoricalrawprefix remains exact.
+
+
+## D189 / 2026-10-17 / Accept stopped sampling source and transfer actual root compaction once
+
+V009 query_sampling_v001 is source-frozen/accepted: completion8a8365b73986174f3fc34690131916f1385153f4d3c0a475480ca4eb888d2982,
+21 source/test/DRAFT pins,28 local execution-closure pins and prior53method files
+match. Settled NEW83tests pass0fail/error/skip,38.982sunittest/39.4751131swrapper.
+Reused exact-version evidence, no test rerun or real payload intake. Independent
+hub execution-chain reviewer found no material issue on the ten final sources;
+root mathematical/geometry intake remains source-linked. Root acceptance:
+knowledge/research_hub_20261016/query_sampling_intake_v007.json. All source and
+review delegates STOPPED; V009 retains frozen scope for concrete repairs only.
+
+Complete route is sparse-RNA-assisted realized finite captured-count query
+reconstruction, fixedB=min4 activevertices/all6genes, weighted FINAL-S packet
+versus padded-SRS, common52H compiler, design-own helpers and362same-input direct
+control. Census loss0 retains originalweights; raw unclipped risk, no universal
+cross-design risk/physical assay/novelty claim. Retrospective fullfield simulator
+opens once only AFTER all H/models/designs seal; typedSonly inference persists
+case predictions before separate scoring. This is computational source closure,
+not measured utility. Scienceledger remains7/35/1540AdamW+100Armijo+16FW.
+
+A NEW actual automatic ROOT compaction is observed. Full mandate/PLAN separately,
+principles/STATE/latestdecisions/liveGit/pending source were recovered. This is
+HUB_V002, distinct from handledHUB_V001 and literatureV002 events. Save/verify
+HANDOFF_N3/STATE and manifests/continuation_20261017_hub_v002.json, then create
+exactly ONE ready6.1-sol/ultra successor. Preserve methodV009/literatureV002 and
+same sole repo; register actual child before predecessor canonical/Git STOP.
+Startup child is read-only until explicit registration ACK. Existing sidebar
+section24e5a793-f3cd-4b58-813a-5197171c5776 currently has27entries; no matching
+saved local project exists in current list_projects. Add ready child to it.
+
+The substantive next action is ONE NEW finite actual card/release/invocation
+using25operationalpins including frozenPCA2,9arms/5newfitobjects/6components/
+4closedsolves/0optimizerupdates. Preserve304/67/189bank, all8adaptive and existing
+assay/source/QC/patient limits. D186already authorizes this and necessary resources;
+no repeated phase approval or administrative-only stop. No new wetlab, automation,
+public release or external contact requested. Preserve all negative/mixed runs.
+
+ActualREADY child01a1464b-be4d-7c22-9887-e7928c04f1bf created with6.1-sol/ultra and registered
+2026-10-16T19:59:54.147450+00:00; predecessor01a145d0-f937-7571-b3d7-f61a4ccacfa7 sharedwrites STOPPED
+afterthisfinalidentityregistration. Sameworkerroles preserved. Actualsidebar
+readback28items includes child; ONEchildforthisrootHUB_V002event.
+
+
+## D190 / 2026-10-17 / New finite sampling release after acknowledged sole-hub takeover
+
+Predecessor explicit ACK received; solehub01a1464b-be4d-7c22-9887-e7928c04f1bf
+owns canonical/index/Git. Mandatory mandate/PLAN separately and live recovery done.
+D186 authorizes ONE new finite actual comparison; no source-suite rerun/new gate.
+NEW config4ba3ed3265a68d712552d1b531e5e303edd7c4561b33dda8668bc05645fa6263,
+25operational/28closurepins verified; protocols/QUERY_SAMPLING_FALSIFIER_20261017_v001.md
+and manifests/query_sampling_development_20261017_release_v001.json freeze9arms,
+raw exact design MSE/sourceequalROIuniform and the operational20percent+all4source
+screen against molecular/design-own/direct controls BEFORE outcomes. This is not
+clinical utility.5newobjects/6components/4closedsolves/0optimizer, inheritedPCA2
+separate; same304/67/189bank/all8adaptive, typedSonly/informationbarrier unchanged.
+Oneinvocation/newexclusiveactual_run01/no retry with fixed300s/1800s/3GiB/256MiB/
+1thread. Failed/mixedscreen stops fixedcandidate expansion, no outcome rescue.
+Substantialmethod construction continues from actualresult; finalmainline userowned.
+No actualrun follows from this preinvocation decision entry alone.
+
+
+## D191 / 2026-10-17 / Preserve incomplete sampling execution and repair measured runtime
+
+D190 config4ba3ed32 ranONCE; E1sparseprediction316.6279944s exceeded300scap.
+Numerical fits5objects/6components/4closedsolves/0optimizer complete, H/model/design
+sealed and E1simulator decodedonce; no persistedpredictions/scoring/completeMSE.
+Process1/405.9174316s outer,404.5155868s snapshot/581382144B sampledRSS/81243020B.
+Treat as executionfailure, no theory/efficacy elimination. No retry/repin/refit or
+ceilingextension.32executedsource/config/card/release/failure archivedexact before
+repair;3092sealpin verified. Ledger8/40/1540AdamW+100Armijo+16FW; oldnegatives intact.
+Manifest manifests/query_sampling_development_20261017.json; resultsummarySHA
+fe1f09f25aaf879ab348def5b4178f5c8195f22c69285f7735f383707096faa6.
+V009 onlyfocusedsource/profile/tamper/perfbatch repair real_adapter/test_real_adapter,
+NEWruntime_fix_v002 evidence, no realrun or old83suite. Suspectedfilesystem control
+cost is hypothesis until profile. Critical6-astra/ultra forwardconstructor owns only
+query_next_construction_v001.md/+receipt; produce substantial changedmethod, not
+rename speedfix science. D186 continuouswork retained; finalmainline userowned.
+
+
+## D192 / 2026-10-17 / Accept measured runtime repair without scientific retry
+
+V009 explicitly ALL_WRITES_STOPPED and app wait turnCompleted/idle. Newcompletion
+50d59d952f6ac423ab0b20a203700b43cf1c14eaefc703aef4807e1eb32659db accepted after
+22declaredpins verified and scoped2filediff read. Profile500oldsessionverify3.302s,
+_no_links3.201s/97percentcum;4000resolve. Preserve fullcapture/caseboundary checks;
+perS4exactnofollowlstat plusreparse/type/inode/time/state guards. GenuineRED,14green
+9.5584428s exactversion reused, no old83rerun.900inventedrequest9.1942035->.9697866s;
+48inventedtiles43200requests39.8668621s. These measure requestprepare/observe only,
+not scientific gain/fullreal300scompliance. No actualretry/repin/newfit/ledgerchange.
+Root intake knowledge/research_hub_20261016/sampling_runtime_fix_intake_v001.json.
+Critical6-astra joint endpointdesign/reconstructionweight newmath remainsACTIVE,
+sole disjointfile. Continue completeobject->coreimplementation, finalmainline userowned.

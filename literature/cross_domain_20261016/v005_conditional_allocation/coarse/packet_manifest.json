@@ -1,0 +1,43 @@
+{
+  "schema": "virtualst.v005.coarse-allocation.packet.v1",
+  "status": "COMPLETE_STOPPED_WRITING",
+  "date_local": "2026-10-17",
+  "selected_deep_lineages": 1,
+  "lineage": "ASTRAv1",
+  "priority": "backupconditionalallocation;rootcurrentsparsequeryprioritypreserved",
+  "note": {
+    "path": "knowledge/cross_domain_20261016/v005_conditional_allocation/coarse_allocation.md",
+    "bytes": 13023,
+    "sha256": "172c3b02db6a6f1a65bcf03958119532efdaec041c34e12c141d36c558168ba2"
+  },
+  "ledgers": [
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/coarse/acquisition_and_extraction.jsonl",
+      "bytes": 27614,
+      "sha256": "5b58e4f72b8e71dd6a3a72b1b6de9c0724c95f5d3ee3bcc5e95bc64e793cc036"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/coarse/search_log.jsonl",
+      "bytes": 1971,
+      "sha256": "54dd0cc827cb2f549cc88962aa4152b9c6a64224da0510873d7deb90d45e2a81"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/coarse/source_registry.jsonl",
+      "bytes": 6692,
+      "sha256": "7cbac19faa4c1e277cf55439f38d3741e44f502ddbbb4811cf87344c03d173d6"
+    }
+  ],
+  "original": {
+    "path": "work/cross_domain_literature_20261016/v005_conditional_allocation/coarse/astra.full.html",
+    "bytes": 244427,
+    "sha256": "87ead703b8040bd7788b1c6746c4a57048908f8668153cc6ea12ff1d223652be"
+  },
+  "full_extraction": {
+    "path": "work/cross_domain_literature_20261016/v005_conditional_allocation/coarse/astra.html_extracted.txt",
+    "bytes": 77355,
+    "sha256": "6d2cdde0a516a6801e84b443b56834622390c87274b11b3eeb941dff8d667cf3"
+  },
+  "code_commit": "66ab7af692213305accd9d8b44f5c482e64f89fa",
+  "scientific_execution": "none;readonlysourceaudit",
+  "write_scope": "coarse_allocation.md;v005literature/coarse;ignoredv005work/coarse only;frozenv001-v004unchangedbythisworker"
+}

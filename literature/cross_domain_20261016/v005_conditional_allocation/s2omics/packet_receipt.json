@@ -1,0 +1,105 @@
+{
+  "schema": "virtualst.v005.s2omics.packet.v1",
+  "status": "COMPLETE_ROOT_READ_STOPPED_S2_WRITING",
+  "date_utc": "2026-10-16T19:21:37.560365+00:00",
+  "model_execution": false,
+  "scientific_fits": 0,
+  "code_files_corrected": 7,
+  "code_bytes_corrected": 58455,
+  "original_download_repeated": false,
+  "source_files": [
+    {
+      "path": "work/cross_domain_literature_20261016/v005_conditional_allocation/s2omics/code/LICENSE",
+      "bytes": 3781,
+      "sha256": "165b31bfdab089c7665433da7c6c51b682d1a0bfd24568a57fe90ffeaf45b32a"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v005_conditional_allocation/s2omics/code/p4_get_histology_segmentation.py",
+      "bytes": 9959,
+      "sha256": "349993dfec0bc1d2acbfb224c93ab6a00c01f834353fe5784ebb4d1196b6dcaa"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v005_conditional_allocation/s2omics/code/p6_roi_selection_rectangle.py",
+      "bytes": 24350,
+      "sha256": "c202cd96cb0fadf59575aac143769ea421dbfacc9db5bee0cbff0e731488e9e3"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v005_conditional_allocation/s2omics/code/p7_cell_label_broadcasting.py",
+      "bytes": 11414,
+      "sha256": "39d9848d48fb57645d555b4ce13a8706fbba407322fab20cc4ea1c2839f82e17"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v005_conditional_allocation/s2omics/code/README.md",
+      "bytes": 4070,
+      "sha256": "6f9733dff2dbb2ad08f95f1d5cfc0e5d8dc4f3ea205ee494912e3a1591e136c8"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v005_conditional_allocation/s2omics/code/run_roi_selection.sh",
+      "bytes": 1916,
+      "sha256": "0fc985af87509cda6e534a9421f93be253d7d01a42dd4a64e479475deff9ec1a"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v005_conditional_allocation/s2omics/code/s1_utils.py",
+      "bytes": 4034,
+      "sha256": "c974b648b204f811fcc4c71a40795ab5edb66ad07b5af137646b11877482241b"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v005_conditional_allocation/s2omics/code/s2_label_broadcasting.py",
+      "bytes": 2712,
+      "sha256": "dff983baf625fec08e2022eb5c9bc3bbc0524475dd5010b7907622919e64b28e"
+    }
+  ],
+  "originals": [
+    {
+      "path": "work/cross_domain_literature_20261016/v005_conditional_allocation/s2omics/formal.pdf",
+      "bytes": 20200253,
+      "sha256": "25259af1b10944138e412ba6bd55bdc36fae2797a1f9dfab1c56e37b5296d9fb"
+    },
+    {
+      "path": "work/b08_n3/s2omics.xml",
+      "bytes": 282150,
+      "sha256": "129d23d02fe54dd65a153567bc70b63860df22c26e32db3f6f799428a8280d61"
+    }
+  ],
+  "full_extractions": [
+    {
+      "path": "work/cross_domain_literature_20261016/v005_conditional_allocation/s2omics/formal_reextracted.txt",
+      "bytes": 140730,
+      "sha256": "b177a5661d2e99db2a34a08d891b5c298b39d8bf02051538d9b4cd1552e4a6eb"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v005_conditional_allocation/s2omics/formal.layout.txt",
+      "bytes": 157174,
+      "sha256": "e86d97f85ab082818b4a4c47c04ac3c749c08845a953286de465180cd0b2b6a7"
+    }
+  ],
+  "files": [
+    {
+      "path": "knowledge/cross_domain_20261016/v005_conditional_allocation/sampling_control.md",
+      "bytes": 6434,
+      "sha256": "854ecafef5777697e074bd79754b26a9625aa251c8734f4b01748d055ed04203"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/s2omics/source_registry.jsonl",
+      "bytes": 4426,
+      "sha256": "1fd1318d37733a00bb140bce74c7aac3011677f77fba454db88d064f7758748b"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/s2omics/search_log.jsonl",
+      "bytes": 1310,
+      "sha256": "e536c112c9bbfef5c18ea28adb186523dbf8fba890ad4f08986ec20f8366ae85"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/s2omics/qa.jsonl",
+      "bytes": 2880,
+      "sha256": "76002116a247ce598ab619972b7fa744562c84ca6770349f864a1bbb70a59b32"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/s2omics/acquisition_and_extraction.jsonl",
+      "bytes": 7332,
+      "sha256": "12805805235bdf478d6717b509491496721e2c320c1d0bd25706ea8aebf048bd"
+    }
+  ],
+  "acquisition_records": 15,
+  "wrong_layout_404s_preserved": 5
+}

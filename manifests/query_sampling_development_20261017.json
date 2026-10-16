@@ -1,0 +1,27 @@
+{
+  "schema": "virtualst.query_sampling.development_manifest.v1",
+  "status": "EXECUTION_FAILED_STAGE_CAP_NO_SCIENTIFIC_RISK_RESULT",
+  "summary": {
+    "path": "experiments/QUERY_SAMPLING_20261017/result_summary_v001.json",
+    "bytes": 4219,
+    "sha256": "fe1f09f25aaf879ab348def5b4178f5c8195f22c69285f7735f383707096faa6"
+  },
+  "actual_output_dir": "work/method_construction_20261016/query_sampling_v001/actual_run01",
+  "source_archive": {
+    "path": "archive/20261017_query_sampling_v001_executed/snapshot_manifest.json",
+    "bytes": 11506,
+    "sha256": "a5b554357dd9bb1f3e6c98803878f14514de37c33eabd0dd42c10e301135bac2"
+  },
+  "result_complete": false,
+  "no_retry": true,
+  "ledger": {
+    "real_invocations": 8,
+    "fit_objects": 40,
+    "AdamW_updates": 1540,
+    "Armijo_accepted_steps": 100,
+    "FrankWolfe_expansions": 16,
+    "adaptive_cases": 8,
+    "independent_confirmation": false
+  },
+  "limits": "Actual finite execution failure, not an efficacy/theory rejection. F-H counts not opened in this invocation; A1 never opened. Preserve source/model/output and partial charged cost. Separate focused runtime repair is source-only. No prior negative/mixed result changed."
+}

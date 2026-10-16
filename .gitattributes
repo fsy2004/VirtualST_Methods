@@ -421,3 +421,9 @@ archive/20261017_query_pilot_v001_executed/** -text whitespace=blank-at-eol,-bla
 
 # Preserve the actual Windows CLI failure transcript without CRLF rewriting.
 experiments/QUERY_PILOT_20261017/*.txt whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve failed finite sampling executed bytes before measured runtime repair.
+archive/20261017_query_sampling_v001_executed/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+
+# Unified-diff context lines intentionally contain one space; preserve pinned evidence.
+knowledge/method_construction_20261016/query_sampling_v001/runtime_fix_v002/verification/final_diff.patch -whitespace

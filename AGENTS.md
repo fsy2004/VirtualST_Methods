@@ -1,6 +1,6 @@
 # VirtualST operating rules
 
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a145d0-f937-7571-b3d7-f61a4ccacfa7 under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a1464b-be4d-7c22-9887-e7928c04f1bf under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
 
 ## Recover the mainline
 
@@ -12,7 +12,7 @@ Read knowledge/PROJECT_MEMORY.md for durable lessons; knowledge/project.json for
 
 Substantially improving an existing method IS innovation. New paradigm/model/theorem is optional. Existing papers are starting points and strongest comparisons, not automatic vetoes. Current scientific question is a useful VirtualST accuracy/resolution/cost/transfer/data-efficiency improvement using public existing data and rented computation. No new wet-lab measurement is assumed.
 
-Method-first: derive a concrete corrective mechanism and algorithm, then implement the meaningful slice and smallest informative comparison within actual scope. Read original Methods/code and relevantAI/math theory where they change the construction. Use docs/agents/innovation.md for constructive prompting. Current frontier follows D184 and PLAN L3: learn from actual methodological increments and reconstruct a useful contribution before further fitting. Six adaptive runs and their negative/mixed outcomes remain frozen. Compiled-band model/runner are complete source-only work; latest user steering stops their pending freeze/run. Read knowledge/method_increment_*_20261016.md and source ledgers. Prior N3/N1/A1–A3 and specific negatives retain their historical meanings; closed cards/gates/budgets do not resume by default.
+Method-first: derive a concrete corrective mechanism and algorithm, then implement the meaningful slice and smallest informative comparison within actual scope. Read original Methods/code and relevantAI/math theory where they change the construction. Use docs/agents/innovation.md for constructive prompting. Current frontier follows D191 and PLAN L3: the one new sparse-query invocation failed its E1 runtime cap before persisted predictions/scoring. Preserve it and all prior seven negative/mixed invocations; focused source-only runtime repair plus a substantial forward method construction continue under D186. No failed-config retry. Compiled-band model/runner are complete source-only work; latest user steering stops their pending freeze/run. Read knowledge/method_increment_*_20261016.md and source ledgers. Prior N3/N1/A1–A3 and specific negatives retain their historical meanings; closed cards/gates/budgets do not resume by default.
 
 Keep assay/support/output units, train-versus-deployment inputs, patient/source identity and fit-only learned preprocessing explicit. H&E-only inference does not silently receive target RNA or its derived quantities. Independent patients/source groups are outer inference units; cached outcomes remain adaptive. Distinguish source claims, symbolic deductions, computational behavior and actual scientific results. Preserve adverse results. Verify only the changed behavior/claim and necessary checks; avoid process replacing method work.
 
@@ -135,3 +135,28 @@ stilluser-owned. Preserve executedarchive34files and oldsourcecompletion; don't
 retryorre-pin oldconfig. MethodCLIrepairclosed4affectedchecks; v005literature and
 criticalnewmathactive. No newcompactionevent/duplicatehub. Sidebarregistryrecords
 oneexisting26itemcustomgroup; don'tclaimlocalprojectregistration.
+
+
+D188 acceptedmath/finiteprimarycontract: source remains ACTIVE inquery_sampling_v001.
+Literaturev00534pins+manifest frozen/accepted, V002standby. Read
+knowledge/research_hub_20261016/sparse_query_intake_v006.json for finalweighted-
+padding/packet/sameB/census/direct/simulator obligations andfoundationcredit.
+No actualsamplingrun yet; no newordinaryapprovalneeded underD186.
+
+
+D189 CURRENT: query_sampling_v001 frozen/accepted after83 exact-version checks and
+independent execution-path intake; all source/review writers STOPPED. Read
+knowledge/research_hub_20261016/query_sampling_intake_v007.json. ONE NEW finite
+25input sampling comparison is next underD186, no repeated ordinary approval.
+ActualROOTcompaction HUB_V002 is new; its single successor/ownership receipt is
+manifests/continuation_20261017_hub_v002.json. Preserve V009/literatureV002 and
+existing sidebar group; oldroot canonical/Git STOP afterfinalREADYregistration.
+
+
+D191 CURRENT: actualsampling config4ba3ed32 invokedONCE and failed E1 prediction
+316.6279944s>300scap before predictionpersistence/scoring; no efficacyresult.
+Ledger8invocations/40objects/1540AdamW+100Armijo+16FW.32executedfiles archived
+exact before source-only measured runtime repair in real_adapter/test_real_adapter;
+D18983checks refer to archived source. No actualrun retry/repin/refit/capextension.
+Critical6-astra forwardconstruction is source-only/newmathematicalobject, not a
+scientificfailure diagnosis or speedfix novelty. Read currentSTATE/PLAN/D191.

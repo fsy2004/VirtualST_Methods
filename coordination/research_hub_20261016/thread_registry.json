@@ -4,7 +4,7 @@
   "created_utc": "2026-10-16T15:32:04.345168+00:00",
   "user_authority_thread": "01a144e4-c50e-7713-8be6-eea9fd8787db",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "READY_FOR_HUB_OWNERSHIP",
+  "coordination_status": "READY_SUCCESSOR_REGISTERED_PREDECESSOR_STOPPED",
   "launching_thread": "01a144e4-c50e-7713-8be6-eea9fd8787db",
   "method_worker": {
     "thread_id": "01a145ce-2c57-7ac0-8b9a-6069a1b17b67",
@@ -12,7 +12,7 @@
     "title": "VirtualST method worker V009 query pilot source",
     "canonical_write_stop": "ACKNOWLEDGED_NO_CANONICAL_WRITE_BY_V008",
     "acknowledgement_utc": "2026-10-16T15:33:23.275081+00:00",
-    "status": "QUERY_SAMPLING_V001_SOURCE_CONSTRUCTION",
+    "status": "RUNTIME_FIX_V002_FROZEN_ACCEPTED_STANDBY",
     "disjoint_pending_files": [],
     "scope": [
       "knowledge/method_construction_20261016/**",
@@ -60,13 +60,7 @@
     "frozen_completion": "knowledge/method_construction_20261016/completion_v001.json",
     "active_exact_files": [],
     "frozen_comparator_completion": "knowledge/method_construction_20261016/completion_v002.json",
-    "active_exact_prefixes": [
-      "src/virtualst/method_construction_20261016/query_sampling_v001/",
-      "tests/method_construction_20261016/query_sampling_v001/",
-      "protocols/method_construction_20261016/query_sampling_v001/",
-      "knowledge/method_construction_20261016/query_sampling_v001/",
-      "work/method_construction_20261016/query_sampling_v001/"
-    ],
+    "active_exact_prefixes": [],
     "frozen_direct_query_completion": "knowledge/method_construction_20261016/direct_query/completion_v001.json",
     "source_patches": "FOUR_FINDINGS_CLOSED_88CHECKS_AND_INDEPENDENT_HUB_RECHECK",
     "production_adapter": "COMPLETE_SOURCE_ONLY_NO_ACTUAL_RELEASE",
@@ -79,14 +73,19 @@
     "frozen_query_pilot_completion": "knowledge/method_construction_20261016/query_pilot_v001/completion_v001.json",
     "hub_intake": "knowledge/research_hub_20261016/query_pilot_intake_v005.json",
     "frozen_cli_fix_completion": "knowledge/method_construction_20261016/query_pilot_v001/cli_fix_v002/completion.json",
-    "query_pilot_source_state": "FROZEN_AFTER_CLI_FIX_V002; oldexecutedarchivepreserved"
+    "query_pilot_source_state": "FROZEN_AFTER_CLI_FIX_V002; oldexecutedarchivepreserved",
+    "frozen_query_sampling_completion": "knowledge/method_construction_20261016/query_sampling_v001/completion_v001.json",
+    "sampling_hub_intake": "knowledge/research_hub_20261016/query_sampling_intake_v007.json",
+    "source_writers": "ALL_STOPPED_EXPLICIT_RECEIPT_AND_IDLE_READBACK",
+    "runtime_fix_completion": "knowledge/method_construction_20261016/query_sampling_v001/runtime_fix_v002/completion.json",
+    "runtime_fix_hub_intake": "knowledge/research_hub_20261016/sampling_runtime_fix_intake_v001.json"
   },
   "literature_worker": {
-    "thread_id": "01a14558-0306-7e50-a99a-bfd752b831a3",
+    "thread_id": "01a14621-0df6-7891-be20-e0d12b38d5cd",
     "host": "local",
     "scope_spec": "coordination/research_hub_20261016/LITERATURE_WORKER.md",
-    "title": "VirtualST \u8de8\u9886\u57df\u6587\u732e\u4e0e\u539f\u521b\u65b9\u6cd5\u8fc1\u79fb",
-    "status": "V005_CONDITIONAL_ALLOCATION_PRIMARY_READ_ACTIVE",
+    "title": "VirtualST 文献 V002：稀疏 query 采样证据",
+    "status": "V005_FROZEN_ACCEPTED_STANDBY",
     "scope": [
       "literature/cross_domain_20261016/**",
       "knowledge/cross_domain_20261016/**",
@@ -94,33 +93,43 @@
     ],
     "frozen_manifest": "literature/cross_domain_20261016/packet_manifest_v001.json",
     "manifest_sha256": "1acfae08bd38ce2d3eb19b30cd0a3128ba6aa3801a5f95d7649f15a783a54ba5",
-    "active_exact_prefixes": [
-      "literature/cross_domain_20261016/v005_conditional_allocation/",
-      "knowledge/cross_domain_20261016/v005_conditional_allocation/",
-      "work/cross_domain_literature_20261016/v005_conditional_allocation/"
-    ],
+    "active_exact_prefixes": [],
     "v001_root_aggregate_edits_allowed": false,
     "frozen_comparator_manifest": "literature/cross_domain_20261016/v002_comparators/packet_manifest.json",
     "frozen_units_manifest": "literature/cross_domain_20261016/v003_query_units/packet_manifest.json",
-    "frozen_support_manifest": "literature/cross_domain_20261016/v004_support_population/packet_manifest.json"
+    "frozen_support_manifest": "literature/cross_domain_20261016/v004_support_population/packet_manifest.json",
+    "predecessor_thread_id": "01a14558-0306-7e50-a99a-bfd752b831a3",
+    "predecessor_source_writes": "STOPPED_ALL_SHARED_SOURCE_AND_ALL_THREE_DELEGATES",
+    "continuation_receipt": "knowledge/cross_domain_20261016/v005_conditional_allocation/continuation_20261017_literature_v002.json",
+    "scoped_handoff": "knowledge/cross_domain_20261016/v005_conditional_allocation/HANDOFF_LITERATURE_20261017_v001.md",
+    "scoped_handoff_sha256": "694aeecceb1ce0e70ece43019c4522a9f94b17992e272a18b3babb108e769e0f",
+    "registered_utc": "2026-10-16T19:15:19.901003+00:00",
+    "frozen_sparse_query_manifest": "literature/cross_domain_20261016/v005_conditional_allocation/packet_manifest.json"
   },
   "central_hub": {
-    "thread_id": "01a145d0-f937-7571-b3d7-f61a4ccacfa7",
+    "thread_id": "01a1464b-be4d-7c22-9887-e7928c04f1bf",
     "host": "local",
     "scope_spec": "coordination/research_hub_20261016/HUB_BOOTSTRAP.md",
-    "canonical_ownership": "SOLE_CANONICAL_WRITER_ACCEPTED",
-    "title": "VirtualST \u9879\u76ee\u4e2d\u67a2 V002\uff1a\u67e5\u8be2 pilot \u63a8\u8fdb",
-    "status": "OWNERSHIP_ACCEPTED_ACTIVE",
+    "canonical_ownership": "SOLE_CANONICAL_WRITER_ACK_RECEIVED_ACTIVE",
+    "title": "VirtualST 项目中枢 V003：稀疏 query 最小实测",
+    "status": "ACTIVE_FORWARD_CONSTRUCTION_RUNTIME_REPAIR_ACCEPTED",
     "accepted_utc": "2026-10-16T17:45:55.065122+00:00",
     "decision": "D181",
-    "latest_decision": "D187",
-    "continuation_receipt": "manifests/continuation_20261017_hub_v001.json",
-    "predecessor_thread_id": "01a14558-b737-71b2-817b-5f56f800b8e6",
+    "latest_decision": "D192",
+    "continuation_receipt": "manifests/continuation_20261017_hub_v002.json",
+    "predecessor_thread_id": "01a145d0-f937-7571-b3d7-f61a4ccacfa7",
     "predecessor_canonical_writes": "STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
     "actual_run_ownership": {
       "release": "manifests/query_pilot_development_20261017_release_v001.json",
       "output_dir": "work/method_construction_20261016/query_pilot_v001/actual_run01",
       "status": "NUMERICAL_COMPLETE_INDEPENDENTLY_VERIFIED_CLI_EXIT1_PRESERVED"
+    },
+    "registered_utc": "2026-10-16T19:59:54.147450+00:00",
+    "actual_sampling_run_ownership": {
+      "release": "manifests/query_sampling_development_20261017_release_v001.json",
+      "config_sha256": "4ba3ed3265a68d712552d1b531e5e303edd7c4561b33dda8668bc05645fa6263",
+      "output_dir": "work/method_construction_20261016/query_sampling_v001/actual_run01",
+      "status": "EXECUTED_ONCE_STAGE_CAP_FAILURE_NO_SCORED_RESULT_NO_RETRY"
     }
   },
   "authorized_internal_messages": {
@@ -137,7 +146,19 @@
   "models": {
     "routine": "gpt-6.1-sol/ultra",
     "critical_reasoning": "gpt-6-astra/ultra",
-    "fallback": false
+    "fallback": false,
+    "current_original_math_dispatch": {
+      "task": "/root/next_original_math",
+      "requested": "gpt-6-astra/ultra",
+      "status": "COMPLETE_STOPPED",
+      "artifact": "knowledge/research_hub_20261016/query_sampling_math_v001.md"
+    },
+    "current_forward_construction_dispatch": {
+      "task": "/root/next_substantial_construction",
+      "requested": "gpt-6-astra/ultra",
+      "status": "ACTIVE",
+      "scope": "knowledge/research_hub_20261016/query_next_construction_v001.md/+json only; no scientificfit"
+    }
   },
   "public_crc_large_download_authorized": false,
   "no_new_automation": true,
@@ -209,14 +230,19 @@
       "path": "knowledge/method_construction_20261016/query_pilot_v001/completion_v001.json",
       "sha256": "cde0d5c48e45dc161fd8b31f492a93bfc831f6484378e6d0887faf6dac8ed482",
       "status": "FROZEN_SOURCE_ACCEPTED_88CHECKS_INDEPENDENT_FOCUSED_RECHECK"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/packet_manifest.json",
+      "sha256": "2b79880ad6f9096ea8e459b19666bb3b0575da8ea8154171c92d4127f33bac7e",
+      "status": "FROZEN34PINS_SOURCE_CONTRACT_ACCEPTED"
     }
   ],
   "last_hub_reconciled_utc": "2026-10-16T18:07:42.792513+00:00",
   "latest_private_sync": {
-    "commit": "a6cdb309a01138e8ea521fc13bf8b54c49bfc51d",
-    "tree": "6cd75269dc62573075a4f964807918ad7b9f44ca",
-    "receipt": "work/research_hub_20261016/private_sync_v004.json",
-    "files": 28,
+    "commit": "5c9751c156a88e1455b0dd3aa5e7e2b332a910b6",
+    "tree": "8b31db1ecc43593c626d50f0550a6f7b2bb24ec4",
+    "receipt": "work/research_hub_20261016/latest_private_sync.json",
+    "files": 57,
     "exact": true
   },
   "hub_role_history": [
@@ -226,6 +252,13 @@
       "status": "STOPPED_CANONICAL_WRITES_AFTER_ACTUAL_COMPACTION",
       "replaced_by": "01a145d0-f937-7571-b3d7-f61a4ccacfa7",
       "receipt": "manifests/continuation_20261017_hub_v001.json"
+    },
+    {
+      "thread_id": "01a145d0-f937-7571-b3d7-f61a4ccacfa7",
+      "role": "central_hub",
+      "status": "STOPPED_CANONICAL_INDEX_GIT_AFTER_THIS_IDENTITY_REGISTRATION",
+      "replaced_by": "01a1464b-be4d-7c22-9887-e7928c04f1bf",
+      "receipt": "HUB_V002_20261017_OBSERVED_AUTOMATIC_COMPACTION"
     }
   ],
   "continuing_user_authority_20261017": {
@@ -238,9 +271,18 @@
   },
   "sidebar_group": {
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
-    "name": "VirtualST \u65b9\u6cd5\u7814\u7a76",
+    "name": "VirtualST 方法研究",
     "kind": "custom_sidebar_section",
-    "verified_items": 26,
-    "saved_local_project_registered": false
-  }
+    "verified_items": 28,
+    "saved_local_project_registered": false,
+    "literature_v002_membership_verified": true,
+    "hub_v003_membership_verified": true
+  },
+  "literature_role_history": [
+    {
+      "thread_id": "01a14558-0306-7e50-a99a-bfd752b831a3",
+      "status": "STOPPED_AFTER_ACTUAL_AUTOMATIC_COMPACTION",
+      "replaced_by": "01a14621-0df6-7891-be20-e0d12b38d5cd"
+    }
+  ]
 }

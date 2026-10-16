@@ -1,0 +1,14 @@
+{
+  "phase": "before",
+  "source_sha256": "952b754067f0794064f5585e4f707aa76f85f4a8a5b94be2b3f762bfeea8b016",
+  "n_invented_full_tiles": 1,
+  "observations": 900,
+  "session_verifications": 1800,
+  "wall_seconds": 9.194203500002914,
+  "CPU_seconds": 1.28125,
+  "repeated_no_links_calls_per_10_verifications": 40,
+  "profiled_verifications": 500,
+  "profile": "see before_guard_profile.txt",
+  "scope": "Only invented native integer gzip rows/session control files; no actual data, H transform/model fit, estimator efficacy or real runtime validation",
+  "timing_boundary": "request preparation + isolated sparse observe; excludes imports, geometry construction and invented-file decode"
+}

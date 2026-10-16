@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version5.85,2026-10-17 / D187. REAL_QUERY_NEGATIVE_VERIFIED; CHANGED_METHOD_CONSTRUCTION.
+Version5.90,2026-10-17 / D192. SAMPLING_EXECUTION_INCOMPLETE; RUNTIME_REPAIR_ACCEPTED; FORWARD_CONSTRUCTION.
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Mandate
 USER_RESEARCH_PROMPT.md; latest principles in protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English AI retrieval records. Explicit model routing:
@@ -81,65 +81,55 @@ with14prior checks, as a strong mean comparator.0.4negative and0.6mixed real out
 are preserved: best0.6primarygain0.390%, secondaryerrorsworse/E1worse/allheads, no
 uniqueimplicitincrement. Do not resume smallheadtuning or enlarge their benchmark.
 
-## L3 — Current concrete frontier / D187
+## L3 — Current concrete frontier / D192
 
-Direct userD186 approves the prepared realtest, sustainedminimumvalidation and
-methoddevelopment, necessarydownloads/installations, and sidebarorganization.
-No repeatedordinaryphaseapproval. Finalscientificmainline/modelpolicy/source-
-evidence/failurepreservation remain; no newwetlab/automation/externalcontact/public
-release was requested. Onehub01a145d0-f937-7571-b3d7-f61a4ccacfa7 owns canonical/
-Git. MethodV009 owns only fiveNEW query_sampling_v001 prefixes; literature owns
-threeNEW v005_conditional_allocation prefixes. All completed packets frozen.
+D186 authorizes continuous minimum validation/substantial method work/resources.
+Hub01a1464b-be4d-7c22-9887-e7928c04f1bf is sole canonical/index/Git writer after
+predecessor explicit ACK; HUB_V002 event fully handled, no new continuation event.
+Final mainline remains user-owned; source/data/assay/independence limits persist.
 
-Actual fixedquery config547f344c numerical engine COMPLETE and independently
-recomputed from7rawgzip/exactIDs/cardinalquery. Metricdifference<=1.7053e-13;
-23input/archive34/seal107pins/6models48fields and304/67/189populations exact.
-Process exit1 occurred AFTER savingresult dueCLI summary MappingProxyTypeJSON;
-retained, not relabelledsuccess. CLI-onlyv002fix/2red/4greenchecks, norefit/full88
-rerun; original executedsource archivedbeforepatch. Resultmanifest:
-manifests/query_pilot_development_20261017.json. Primary MSE Qmu34.40325/
-constant22.37099/calib114.61143/additive162.08654/pairouter239.59955. Pairouter
-loses calibrationandadditiveall4sources; STOP thisfixedcandidate, norescuegrid.
-Headmax_steps100/gradient.0728269; source/assay/meanfamily limits remain. Observed
-fit/evalquerymagnitudes differ; causeunknown. Ledger7calls/35objects/1540oldAdamW
-+100newmeanArmijo+16FW. Alloldernegative/mixed results and adaptive8cases retained.
+Old config547f344c ran once, numerical COMPLETE/CLIexit1 after save preserved.
+Pairouter239.59955 loses calibration114.61143/additive162.08654 all4sources;
+STOP it/no rescue. Raw recheck<=1.7053e-13; archived34executedfiles immutable.
+All teaching/precision negatives, allocation mixed and coarse failure remain.
 
-NEXT CONSTRUCTION: graph-endpoint Rao-Blackwellized model-assisted fixedquery
-reconstruction, explicitly sparseRNA-assisted rather than H-only forecasting.
-The same numeric T=mean_e (A_iB_j+A_jB_i)/2 has a new finitepopulation/design
-inferential contract. Draw m=min(2,M) undirectededges SRSWOR, revealonlynative
-endpointunion S sixgenes; count actualuniqueendpoints, notmedges. FixedHhelperb.
-Average theordinarydifference estimate over everypossiblem-edge samplewiththe
-sameobservedS. Weightsalpha_e(S)/m yield design-unbiased T reconstruction and
-variance<=plainPPI usingSAMEb/S/cost. Fourcycle ambiguity can givestrictgain.
-KnownRaoBlackwell/modelassistedsampling foundations are credited, notnewtheorems.
+D189 accepted sampling source83checks remains historical exact-version evidence.
+ONE NEW config4ba3ed3265a68d712552d1b531e5e303edd7c4561b33dda8668bc05645fa6263
+was frozen/released underD186/D190 and invoked ONCE.9arms/25inputpins/28closure,
+fixedB=min4activeendpoints/all6genes, weightedFINAL-S packet/paddedSRS,52Hcompiler,
+design-ownhelpers/362same-inputdirect, same304/67/189bank/all8adaptive.
 
-Trainb=Xtheta with sourceequal/ROIuniform exactdesignrisk C_RB andfixedL2,
-using centereddesignrows andaugmentedlstsq. ComparemolecularonlySRS/RB, sameb
-ordinaryPPI, PPIwithitsownC_SRSlearner, andstrongdirectconditionalqueryregression
-withidenticalH/S/observedcounts. No hiddenfulltruth, sampleadaptivecoefficientbias,
-iidspotCI or cheapfullSTtotal claim. Unclippedestimator definesunbiasedness and
-varianceidentity; anymax0diagnostics separate. No outofsourcevarianceguarantee
-forseparatelylearnedhelpers. No physicalassaycost measured by retrospectivecounts.
+ACTUAL execution FAILED after E1 sparse predictions316.6279944s exceeded300s
+stage cap. Outer405.9174316s; instrumented404.5155868s/581382144B sampledRSS/
+81243020B output snapshot.5newobjects/6components/4closedsolves/0optimizer
+completed. AllH/model/designs sealed; E1 fullfield simulator decoded ONCE.
+Predictions were NOT persisted and fulltruth scoring NEVER started; F-H not
+opened in this invocation. No measured MSE/utility/theory-failure claim exists.
+Manifest manifests/query_sampling_development_20261017.json and summary govern.
+Consumed output/config unchanged; NO RETRY/REPIn/refit or cap extension.
 
-Current authorized method slice is fullgenericgeometry/typedobservation/inference/
-design-risklearning/persistence plus meaningfulconstructedchecks under
-query_sampling_v001. Critical6-astraoriginalmath note is being finalized under
-work/research_hub_20261016/next_original_math_v001.md; routineV0096.1-solsource
-construction alreadyactive. Finitev005primaryreading checksS2-omics, established
-sampling/PPI andonlynecessaryconditional-allocationbackup; no broadreviewqueue.
-After minimumsourceclosure, fixactualHfeaturecompiler/strongcontrol/cost/roles
-andNEWfiniteprospectivevalidation underD186authority. Ordinarysliceisnotstop.
+Before necessary repair,32executedsource/config/card/release/failure files were
+copied byte-exact to archive/20261017_query_sampling_v001_executed; all32/28source
+pins verified and3092sealedartifact pins rechecked. New ledger8realinvocations/
+40objects/1540AdamW+100Armijo+16FW. InheritedPCA2 remains separate historicalcost.
 
-Sidebar existingcustomsection24e5a793-f3cd-4b58-813a-5197171c5776 contains26items
-includingallidentifiedVirtualSTchats inavailablelisting. No savedlocalVirtualST
-project or projectcreate tool is exposed; don'tfake registration. Futureactual
-compaction mustpreservethisgroup andonehub/worker topology. No neweventobserved.
+V009 focused runtime repair is COMPLETE_ACCEPTED_STOPPED: measured repeated
+ancestry/resolve consumed97percent guardtime. Preserve full capture/case boundary
+checks, use4exact nofollowlstat controlpath checks perS.14affectedchecks pass
+9.5584428s;900inventedrequests9.1942035->0.9697866s,43200requests39.8668621s.
+Receipt runtime_fix_v002/completion.json SHA50d59d95..., root sampling_runtime_fix_
+intake_v001.json. No real300scompliance validation,83suite/rerun/refit or repin.
+Root critical6-astra/ultra constructor develops ONE substantial changed learning/
+acquisition/inference object at knowledge/research_hub_20261016/
+query_next_construction_v001.md; no scientific rejection inferred from timeout.
+Integrate equations/algorithm, implement meaningful slice, minimum new discriminator
+when technically complete. No broad audit gate, smallhead rescue or finalmainline
+claim. Source repair is engineering; do not rename it scientific innovation.
 
 ## Evidence and recovery
 
-Cumulative scientific path is6realinvocations/28fittingobjects/1540AdamWupdates
-+16Frank-Wolfe expansions on the
+Cumulative scientific path is8realinvocations/40fittingobjects/1540AdamWupdates
++100Armijo steps+16Frank-Wolfe expansions on the
 same8adaptiveHER2STcases. Nativecatalogue/support/masks/zeros/sourcealias/encoder
 pretraining limits and195historicalsource/test bytes remain intact. No untouched
 confirmation, absolute-molecule or fine-resolution result follows from this work.
@@ -256,3 +246,14 @@ It selects no clinical gene panel, reads no real count/feature/pixel values,
 starts no scientific fit and preserves all17v001/v002 completed files. Literature
 v002_comparators independently examines STFlow actual inference and only necessary
 closest controls, preserving all30v001 packet files. Final mainline remains open.
+
+
+Historical D188 acceptedmath/finiteprimarycontract; D189 now FROZEN_ACCEPTED query_sampling_v001.
+Literaturev00534pins+manifest frozen/accepted, V002standby. Read
+knowledge/research_hub_20261016/sparse_query_intake_v006.json for finalweighted-
+padding/packet/sameB/census/direct/simulator obligations andfoundationcredit.
+No actualsamplingrun yet; no newordinaryapprovalneeded underD186.
+
+D189 HUB_V002 identity: actualREADY solehub 01a1464b-be4d-7c22-9887-e7928c04f1bf;
+predecessor 01a145d0-f937-7571-b3d7-f61a4ccacfa7 canonical/index/Git STOPPED.
+Exactlyonechild created6.1-sol/ultra, existingworkerroles preserved; sidebar28items.

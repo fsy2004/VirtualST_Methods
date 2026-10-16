@@ -1,0 +1,240 @@
+{
+  "schema": "virtualst.query_sampling.runtime_fix.v002",
+  "created_utc": "2026-10-16T20:23:20.930399+00:00",
+  "status": "SOURCE_FIX_CLOSED_FOCUSED_CHECKS_ONLY_WRITERS_STOPPED",
+  "method_worker": "01a145ce-2c57-7ac0-8b9a-6069a1b17b67",
+  "hub": "01a1464b-be4d-7c22-9887-e7928c04f1bf",
+  "scope": "Only2 registered source/test files plus NEW runtime_fix_v002 evidence; no canonical/index/Git/DRAFT changes or extra agents",
+  "root_cause_report": {
+    "path": "knowledge/method_construction_20261016/query_sampling_v001/runtime_fix_v002/ROOT_CAUSE.md",
+    "bytes": 5035,
+    "sha256": "ad411fcf376b6b887745261bab47081c6773b70d6323808f0199a2aad7d5f0e5"
+  },
+  "changed_files": [
+    {
+      "path": "src/virtualst/method_construction_20261016/query_sampling_v001/real_adapter.py",
+      "bytes": 20278,
+      "sha256": "4a0649871f3c10b7421f5f406b8b8a2e562734356fe8f2ebf0dd2b8096eec569"
+    },
+    {
+      "path": "tests/method_construction_20261016/query_sampling_v001/test_real_adapter.py",
+      "bytes": 24732,
+      "sha256": "fe301cfe071c5e602cc12aa6e2a0adc3498d515248080f73fc53cb77beece456"
+    }
+  ],
+  "executed_source_before": {
+    "path": "work/method_construction_20261016/query_sampling_v001/runtime_fix_v002/before_source_real_adapter.py",
+    "bytes": 19629,
+    "sha256": "952b754067f0794064f5585e4f707aa76f85f4a8a5b94be2b3f762bfeea8b016"
+  },
+  "test_before": {
+    "path": "work/method_construction_20261016/query_sampling_v001/runtime_fix_v002/before_test_test_real_adapter.py",
+    "bytes": 19739,
+    "sha256": "2abdb90021bc419422fbdd973adb7c566bfe1aa3b9338b3b9c5aa7c7ec76197a"
+  },
+  "repair": "Retain4fullancestry validations at capture; reuse exactpaths; perverify4directnofollowlstat/reparse/type/identitychecks, no repeatedresolve/ancestor walk",
+  "preserved_boundaries": "Full release/barrier checks release/heldopen/casepredictionpersist/scoring unchanged; immutable decodedcounts/designs; not arbitrary externalrace defense",
+  "red": {
+    "tests": 1,
+    "failures": 1,
+    "errors": 0,
+    "expected_failure": "Repeated parent ancestry after capture",
+    "source_sha256": "952b754067f0794064f5585e4f707aa76f85f4a8a5b94be2b3f762bfeea8b016",
+    "log": {
+      "path": "knowledge/method_construction_20261016/query_sampling_v001/runtime_fix_v002/verification/red_checks.log",
+      "bytes": 1962,
+      "sha256": "16b8c076c890333ca4a49fa3eb72f491252a7de28f304aefe9a0914ff18bc776"
+    }
+  },
+  "green": {
+    "tests": 14,
+    "failures": 0,
+    "errors": 0,
+    "wrapper_seconds": 9.558442800000194,
+    "unittest_seconds": 9.558,
+    "log": {
+      "path": "knowledge/method_construction_20261016/query_sampling_v001/runtime_fix_v002/verification/green_checks.log",
+      "bytes": 2615,
+      "sha256": "224c67b8cf0c12c0145d3d9a3e5599def2c18527dcdb607962b0de9cf2114f34"
+    },
+    "command": "PYTHONPATH=src OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python -X utf8 work/method_construction_20261016/query_sampling_v001/runtime_fix_v002/focused_check.py"
+  },
+  "profiling": {
+    "guard500_before_seconds": 3.302,
+    "guard500_after_seconds": 0.109,
+    "before_no_links_cumulative_seconds": 3.201,
+    "before_Path_resolve_calls": 4000,
+    "before_no_links_calls_per10": 40,
+    "after_no_links_calls_per10": 0,
+    "same900_request_batch": {
+      "before": {
+        "phase": "before",
+        "source_sha256": "952b754067f0794064f5585e4f707aa76f85f4a8a5b94be2b3f762bfeea8b016",
+        "n_invented_full_tiles": 1,
+        "observations": 900,
+        "session_verifications": 1800,
+        "wall_seconds": 9.194203500002914,
+        "CPU_seconds": 1.28125,
+        "repeated_no_links_calls_per_10_verifications": 40,
+        "profiled_verifications": 500,
+        "profile": "see before_guard_profile.txt",
+        "scope": "Only invented native integer gzip rows/session control files; no actual data, H transform/model fit, estimator efficacy or real runtime validation",
+        "timing_boundary": "request preparation + isolated sparse observe; excludes imports, geometry construction and invented-file decode"
+      },
+      "after": {
+        "phase": "after",
+        "source_sha256": "4a0649871f3c10b7421f5f406b8b8a2e562734356fe8f2ebf0dd2b8096eec569",
+        "n_invented_full_tiles": 1,
+        "observations": 900,
+        "session_verifications": 1800,
+        "wall_seconds": 0.9697865999987698,
+        "CPU_seconds": 0.359375,
+        "repeated_no_links_calls_per_10_verifications": 0,
+        "profiled_verifications": 500,
+        "profile": "see after_guard_profile.txt",
+        "scope": "Only invented native integer gzip rows/session control files; no actual data, H transform/model fit, estimator efficacy or real runtime validation",
+        "timing_boundary": "request preparation + isolated sparse observe; excludes imports, geometry construction and invented-file decode"
+      },
+      "measured_wall_ratio": 9.480646051424692
+    },
+    "representative_invented_batch": {
+      "phase": "realistic",
+      "source_sha256": "4a0649871f3c10b7421f5f406b8b8a2e562734356fe8f2ebf0dd2b8096eec569",
+      "n_invented_full_tiles": 48,
+      "observations": 43200,
+      "session_verifications": 86400,
+      "wall_seconds": 39.86686209999607,
+      "CPU_seconds": 6.03125,
+      "repeated_no_links_calls_per_10_verifications": 0,
+      "profiled_verifications": 500,
+      "profile": "see realistic_guard_profile.txt",
+      "scope": "Only invented native integer gzip rows/session control files; no actual data, H transform/model fit, estimator efficacy or real runtime validation",
+      "timing_boundary": "request preparation + isolated sparse observe; excludes imports, geometry construction and invented-file decode"
+    },
+    "timing_limit": "isolated constructed requestprepare/observe only; excludesimports/setup/geometry/decode and full estimator/prediction/scoring; single before/after measurement"
+  },
+  "preservation": {
+    "frozen": {
+      "unchanged_live_pins": 76,
+      "prior53_verified": 53,
+      "archives": [
+        {
+          "manifest": {
+            "path": "archive/20261017_query_pilot_v001_executed/snapshot_manifest.json",
+            "bytes": 11597,
+            "sha256": "55123ad6bc8e780d9c5bd3cc05167f63a07d49cf5f29b68ade9d6fcf52d9aac4"
+          },
+          "files": 34
+        },
+        {
+          "manifest": {
+            "path": "archive/20261017_query_sampling_v001_executed/snapshot_manifest.json",
+            "bytes": 11506,
+            "sha256": "a5b554357dd9bb1f3e6c98803878f14514de37c33eabd0dd42c10e301135bac2"
+          },
+          "files": 32
+        }
+      ],
+      "mismatches": []
+    },
+    "actual_run01_metadata_unchanged": true,
+    "failure_unchanged": true
+  },
+  "history": {
+    "real_invocations": 8,
+    "fitted_objects": 40,
+    "AdamW_updates": 1540,
+    "Armijo_steps": 100,
+    "Frank_Wolfe_expansions": 16
+  },
+  "scientific_state": {
+    "new_real_data_decode": false,
+    "new_actual_invocation_or_fit": false,
+    "old83_suite_rerun": false,
+    "failed_actual_run_retry_or_repin": false,
+    "efficacy_result_for_failed_sampling_run": false,
+    "real300second_stage_limit_revalidated": false,
+    "fixtures": "only newly invented native gzip/sessionfiles; existingfocusedadaptertests prepare invented PCA only; benchmarks fit no H/model",
+    "metadata_read_scope": "Only saved failure/resource metadata; no actual count, embedding or field arrays decoded"
+  },
+  "durable_evidence": [
+    {
+      "path": "knowledge/method_construction_20261016/query_sampling_v001/runtime_fix_v002/verification/red_checks.log",
+      "bytes": 1962,
+      "sha256": "16b8c076c890333ca4a49fa3eb72f491252a7de28f304aefe9a0914ff18bc776"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/query_sampling_v001/runtime_fix_v002/verification/red_checks_summary.json",
+      "bytes": 440,
+      "sha256": "560767a817e433234af1ef19bbbc8a59387cbf71847d79ce544460e6c0c6fb1b"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/query_sampling_v001/runtime_fix_v002/verification/green_checks.log",
+      "bytes": 2615,
+      "sha256": "224c67b8cf0c12c0145d3d9a3e5599def2c18527dcdb607962b0de9cf2114f34"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/query_sampling_v001/runtime_fix_v002/verification/green_checks_summary.json",
+      "bytes": 439,
+      "sha256": "43aa9b136631f9e4308382e94c520cf8262c031337c93c942967a5a80e463c2b"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/query_sampling_v001/runtime_fix_v002/verification/before_guard_profile.txt",
+      "bytes": 2342,
+      "sha256": "750e9eb77592802c966b9c98fa7c311e5f6286d09b261f4cfb25edc5dec9d0a9"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/query_sampling_v001/runtime_fix_v002/verification/after_guard_profile.txt",
+      "bytes": 1089,
+      "sha256": "281cfa2eca258baa4612277712024196cfb3a68b6240f7eeef4dec51e7dd2d63"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/query_sampling_v001/runtime_fix_v002/verification/realistic_guard_profile.txt",
+      "bytes": 1089,
+      "sha256": "ed6eb6e74d6818b5a8eb61d3e80fa5b3781f20df16390a0e045b643d6e04a9b6"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/query_sampling_v001/runtime_fix_v002/verification/before_benchmark.json",
+      "bytes": 703,
+      "sha256": "57b65cf6963e59c301b33375779085c5b12fd8892a65d64a8937bd5c51dd38ed"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/query_sampling_v001/runtime_fix_v002/verification/after_benchmark.json",
+      "bytes": 702,
+      "sha256": "e0a3086f59b7624484519c073f8851bb7f8933276489e547476c5edb1a1a6c4c"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/query_sampling_v001/runtime_fix_v002/verification/realistic_benchmark.json",
+      "bytes": 712,
+      "sha256": "2335b582fb6f1ebeedbe378259c7e947955287949972d55a1be0e35b2979d60b"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/query_sampling_v001/runtime_fix_v002/verification/final_diff.patch",
+      "bytes": 9092,
+      "sha256": "493dcdd7ce4896e17e68e8f0591f4391fd19e4f8980d41aec4ac7083594e9202"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/query_sampling_v001/runtime_fix_v002/verification/preservation_after.json",
+      "bytes": 768,
+      "sha256": "da65cc1d3a5fc4c103f44e6e1fd44b2a68426a100265ad0e82bea46a405480f7"
+    }
+  ],
+  "reproducer_scripts": [
+    {
+      "path": "work/method_construction_20261016/query_sampling_v001/runtime_fix_v002/profile_session.py",
+      "bytes": 5026,
+      "sha256": "6ff8c4bef1266f36b748775c5af2e16880adee828e7d2a669812f8c05ede6af9"
+    },
+    {
+      "path": "work/method_construction_20261016/query_sampling_v001/runtime_fix_v002/focused_check.py",
+      "bytes": 1707,
+      "sha256": "c3b21aec9b55872be4c75befd41b1d82c492f247ef9e80809c81c9da73c0f474"
+    },
+    {
+      "path": "work/method_construction_20261016/query_sampling_v001/runtime_fix_v002/preserve.py",
+      "bytes": 3349,
+      "sha256": "7541548c2d8c370e030d425ce56f73fbcd883bf3ea5f4f4191f9fb9c39ede31d"
+    }
+  ],
+  "next_owner": "Hub owns later scientific construction/card; no automatic retry. All method writers STOPPED after this receipt."
+}

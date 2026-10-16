@@ -1,0 +1,141 @@
+{
+  "schema": "virtualst.query_sampling.failed_actual_summary.v1",
+  "created_utc": "2026-10-16T20:13:23.276418+00:00",
+  "status": "EXECUTION_FAILED_STAGE_CAP_NO_SCIENTIFIC_RISK_RESULT",
+  "config": {
+    "path": "experiments/QUERY_SAMPLING_20261017/actual_config_v001.json",
+    "bytes": 83844,
+    "sha256": "4ba3ed3265a68d712552d1b531e5e303edd7c4561b33dda8668bc05645fa6263"
+  },
+  "failure": {
+    "path": "work/method_construction_20261016/query_sampling_v001/actual_run01/failure.json",
+    "bytes": 12664,
+    "sha256": "076024a7518610c5dddf893c846655328441c73c78d409e1906230745ca16c5b"
+  },
+  "process": {
+    "exit_code": 1,
+    "outer_seconds": 405.9174316
+  },
+  "pre_outcome_release": {
+    "path": "manifests/query_sampling_development_20261017_release_v001.json",
+    "bytes": 2314,
+    "sha256": "f6000ae600ddd792d4aa9b6f9003c966b066ff82cf7f193f0efb21707a86e2da"
+  },
+  "executed_source_archive": {
+    "path": "archive/20261017_query_sampling_v001_executed/snapshot_manifest.json",
+    "bytes": 11506,
+    "sha256": "a5b554357dd9bb1f3e6c98803878f14514de37c33eabd0dd42c10e301135bac2"
+  },
+  "archived_pins_verified": 32,
+  "execution_closure_verified_at_archive": 28,
+  "sealed_artifact_pins_verified": 3092,
+  "fit_objects": 5,
+  "learned_components": 6,
+  "closed_solves": 4,
+  "optimizer_updates": 0,
+  "new_fitting_names": [
+    "edge_scaler",
+    "padded_rb_helper",
+    "padded_ordinary_helper",
+    "packet_helper",
+    "direct_query"
+  ],
+  "total_wall_seconds_snapshot": 404.51558680000016,
+  "sampled_max_rss_bytes": 581382144,
+  "output_bytes_at_snapshot": 81243020,
+  "stages": [
+    {
+      "stage": "H_and_frozen_projection_loading",
+      "seconds": 2.0111604999983683,
+      "status": "complete"
+    },
+    {
+      "stage": "geometry_designs_H_features_before_counts",
+      "seconds": 12.538618399994448,
+      "status": "complete"
+    },
+    {
+      "stage": "common_edge_H_scaler",
+      "seconds": 0.0037654000043403357,
+      "status": "complete"
+    },
+    {
+      "stage": "fitting_count_loading:B1",
+      "seconds": 0.729849599993031,
+      "status": "complete"
+    },
+    {
+      "stage": "fitting_count_loading:C1",
+      "seconds": 0.5897843999991892,
+      "status": "complete"
+    },
+    {
+      "stage": "fitting_count_loading:D1",
+      "seconds": 0.9159417999981088,
+      "status": "complete"
+    },
+    {
+      "stage": "fit:padded_rb_helper",
+      "seconds": 0.1591896000027191,
+      "status": "complete"
+    },
+    {
+      "stage": "fit:padded_ordinary_helper",
+      "seconds": 0.0961745999957202,
+      "status": "complete"
+    },
+    {
+      "stage": "fit:packet_helper",
+      "seconds": 0.01612629999726778,
+      "status": "complete"
+    },
+    {
+      "stage": "direct_training_mask_feature_compilation",
+      "seconds": 1.4382213999997475,
+      "status": "complete"
+    },
+    {
+      "stage": "fit:direct_query",
+      "seconds": 0.08690879999630852,
+      "status": "complete"
+    },
+    {
+      "stage": "persist_all_H_helpers_and_acquisition_designs",
+      "seconds": 30.233673200003977,
+      "status": "complete"
+    },
+    {
+      "stage": "H_model_design_barrier",
+      "seconds": 5.62573710000288,
+      "status": "complete"
+    },
+    {
+      "stage": "held_simulator_decode_once:E1",
+      "seconds": 18.411944599996787,
+      "status": "complete"
+    },
+    {
+      "stage": "sparse_hypothetical_predictions:E1",
+      "seconds": 316.627994399998,
+      "status": "complete"
+    }
+  ],
+  "held_fullfield_decode_cases": [
+    "E1"
+  ],
+  "predictions_persisted": false,
+  "full_truth_scored": false,
+  "primary_MSE": null,
+  "prespecified_screen": "UNASSESSABLE_NO_COMPLETE_RESULT",
+  "cumulative_ledger": {
+    "real_invocations": 8,
+    "fit_objects": 40,
+    "AdamW_updates": 1540,
+    "Armijo_accepted_steps": 100,
+    "FrankWolfe_expansions": 16,
+    "adaptive_cases": 8,
+    "independent_confirmation": false
+  },
+  "no_retry_or_repin": true,
+  "interpretation": "Actual finite execution failure, not an efficacy/theory rejection. F-H counts not opened in this invocation; A1 never opened. Preserve source/model/output and partial charged cost. Separate focused runtime repair is source-only. No prior negative/mixed result changed."
+}

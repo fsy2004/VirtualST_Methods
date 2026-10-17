@@ -1,0 +1,529 @@
+{
+  "schema": "virtualst.d217.comparator_strength.v1",
+  "date": "2026-10-17",
+  "status": "COMPLETE_STOPPED",
+  "scope": "One lineage; original source comparator and achieved increment audit",
+  "old_v009_immutable": true,
+  "scientific_execution": false,
+  "stopping_receipt": {
+    "all_owned_writes": "STOPPED_AFTER_THIS_RECORD",
+    "all_owned_processes": "STOPPED_AFTER_WRITER_EXIT",
+    "children": [],
+    "author_code_imported_or_executed": false,
+    "biological_payload_acquired": false,
+    "fits_tests_configs_server_canonical_index_git_contact": false
+  },
+  "d217_boundary": "User mean target near30percent with strictly>20percent minimum; no3of4 hard gate; primary need not be strongest internal comparator; choose credibly before outcomes; retain matched BP/MIL attribution. No paper results converted into our criterion.",
+  "id": "HESPOTEX_2026_D217",
+  "title": "HESpotEx: a dual-stream deep learning framework for spot-level gene expression prediction from histological images",
+  "doi": "10.1038/s43588-026-00992-0",
+  "versions": {
+    "formal": "Nature Computational Science6(8):842-855",
+    "online": "2026-05-15",
+    "code_commit_live": "c3964aac60de9332c5cb2c7582829f2ba983fae5",
+    "code_commit_date": "2026-05-12T08:15:03Z",
+    "independent_study_lineages": 1
+  },
+  "access": {
+    "live_receipts": [
+      {
+        "label": "crossref_live",
+        "url": "https://api.crossref.org/works/10.1038/s43588-026-00992-0",
+        "queried_utc": "2026-10-17T06:03:01.944161+00:00",
+        "method": "GET",
+        "status": 200,
+        "final_url": "https://api.crossref.org/works/10.1038/s43588-026-00992-0",
+        "content_type": "application/json",
+        "bytes": 20312,
+        "sha256": "eab04f70651beb62a3d7f07cef143187413d7d9a310d7a004f2b0077064d09c5"
+      },
+      {
+        "label": "commit_live",
+        "url": "https://api.github.com/repos/wwYinYin/HESpotEx/commits/main",
+        "queried_utc": "2026-10-17T06:03:01.944161+00:00",
+        "method": "GET",
+        "status": 200,
+        "final_url": "https://api.github.com/repos/wwYinYin/HESpotEx/commits/main",
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 5255,
+        "sha256": "6329a8d391fdb73a9d6e1966aa6ef3a77a4e2cce0fb3b348e1d425670f55ad48"
+      },
+      {
+        "label": "publisher_live",
+        "url": "https://www.nature.com/articles/s43588-026-00992-0",
+        "queried_utc": "2026-10-17T06:03:01.944161+00:00",
+        "method": "GET",
+        "status": 200,
+        "final_url": "https://www.nature.com/articles/s43588-026-00992-0",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 3038,
+        "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea"
+      }
+    ],
+    "web_main": "Nature idp redirect inaccessible",
+    "direct_main": "HTTP2003038byteHTML access page, not complete paper",
+    "live_supplement_web": "inaccessible; reused preexisting pinned originalPDF",
+    "search_snippet_numbers_used": false,
+    "main_methods_complete": false,
+    "formal_tables_claimed_from_main": false
+  },
+  "read_depth": {
+    "supplement_text": "Notes1-3,5-7,10 and relevant captions",
+    "visual_qa": "OriginalPDFpages5,6,11,12 rendered and visually inspected; quantitative plots/text only",
+    "code_this_slice": "Relevant normalization,train/test-selection,README, tutorial and frozen v009 source registry; static only",
+    "not_read": "Inaccessible complete mainMethods and exact baseline implementation/tuning ledger"
+  },
+  "task_information": {
+    "target": "normalized retained-panel spot expression; current code ln(1+1e6*C/sum_panel C)",
+    "training": [
+      "pairedH&E/ST",
+      "coordinates",
+      "RNA graph-autoencoder teacher",
+      "image-derived nuclei factor"
+    ],
+    "deployment": [
+      "H&E",
+      "coordinate-neighbour adjacency",
+      "image-derived nuclei factor"
+    ],
+    "standard_scRNA_reference_required": false,
+    "encoder": "frozenQuilt-Net",
+    "native_raw_count_MSE": false,
+    "paper_metric_transform_fully_reconstructed": false
+  },
+  "published_comparators": [
+    "OmiCLIP",
+    "THItoGene",
+    "IGI-DL",
+    "TCGN",
+    "Hist2ST",
+    "mclSTExp",
+    "BLEEP"
+  ],
+  "comparator_strength": {
+    "tier": "seven relevant published field methods",
+    "strongest_eligible_definition": "metric-specific best reported alternative named in supplement, not all2026literature",
+    "ncISD_retrained": "explicitly stated Note6",
+    "backbone_information_compute_matching": "not established by accessible sources",
+    "same_forward_internal_ablation": "numeric main ablations inaccessible"
+  },
+  "achieved_increments": [
+    {
+      "method_value": 0.322,
+      "comparator_value": 0.251,
+      "absolute_change_method_minus_comparator": 0.07100000000000001,
+      "relative_improvement_percent": 28.286852589641438,
+      "denominator": "comparator_value",
+      "higher_is_better": true,
+      "evidence_type": "arithmetic_on_rounded_published_values_not_new_measurement",
+      "dataset": "HER2+",
+      "metric": "PCC",
+      "comparator": "THItoGene",
+      "sections_or_samples": 24,
+      "genes": 2759,
+      "independent_patients": null,
+      "source": "Note1;Fig1",
+      "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs43588-026-00992-0/MediaObjects/43588_2026_992_MOESM1_ESM.pdf",
+      "unit": "dimensionlessPCC"
+    },
+    {
+      "method_value": 0.19,
+      "comparator_value": 0.184,
+      "absolute_change_method_minus_comparator": 0.006000000000000005,
+      "relative_improvement_percent": -3.2608695652173942,
+      "denominator": "comparator_value",
+      "higher_is_better": false,
+      "evidence_type": "arithmetic_on_rounded_published_values_not_new_measurement",
+      "dataset": "HER2+",
+      "metric": "MSE",
+      "comparator": "TCGN",
+      "sections_or_samples": 24,
+      "genes": 2759,
+      "independent_patients": null,
+      "source": "Note1;Fig1",
+      "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs43588-026-00992-0/MediaObjects/43588_2026_992_MOESM1_ESM.pdf",
+      "unit": "paperNormalizedExpressionMetricNotRawCounts"
+    },
+    {
+      "method_value": 1.321,
+      "comparator_value": 1.497,
+      "absolute_change_method_minus_comparator": -0.17600000000000016,
+      "relative_improvement_percent": 11.756847027388119,
+      "denominator": "comparator_value",
+      "higher_is_better": false,
+      "evidence_type": "arithmetic_on_rounded_published_values_not_new_measurement",
+      "dataset": "HER2+",
+      "metric": "KL",
+      "comparator": "OmiCLIP",
+      "sections_or_samples": 24,
+      "genes": 2759,
+      "independent_patients": null,
+      "source": "Note1;Fig1",
+      "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs43588-026-00992-0/MediaObjects/43588_2026_992_MOESM1_ESM.pdf",
+      "unit": "paperNormalizedExpressionMetricNotRawCounts"
+    },
+    {
+      "method_value": 0.239,
+      "comparator_value": 0.188,
+      "absolute_change_method_minus_comparator": 0.05099999999999999,
+      "relative_improvement_percent": 27.12765957446808,
+      "denominator": "comparator_value",
+      "higher_is_better": true,
+      "evidence_type": "arithmetic_on_rounded_published_values_not_new_measurement",
+      "dataset": "cSCC",
+      "metric": "PCC",
+      "comparator": "IGI-DL",
+      "sections_or_samples": 12,
+      "genes": 1971,
+      "independent_patients": null,
+      "source": "Note1;Fig2",
+      "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs43588-026-00992-0/MediaObjects/43588_2026_992_MOESM1_ESM.pdf",
+      "unit": "dimensionlessPCC"
+    },
+    {
+      "method_value": 0.213,
+      "comparator_value": 0.218,
+      "absolute_change_method_minus_comparator": -0.0050000000000000044,
+      "relative_improvement_percent": 2.2935779816513784,
+      "denominator": "comparator_value",
+      "higher_is_better": false,
+      "evidence_type": "arithmetic_on_rounded_published_values_not_new_measurement",
+      "dataset": "cSCC",
+      "metric": "MSE",
+      "comparator": "mclSTExp",
+      "sections_or_samples": 12,
+      "genes": 1971,
+      "independent_patients": null,
+      "source": "Note1;Fig2",
+      "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs43588-026-00992-0/MediaObjects/43588_2026_992_MOESM1_ESM.pdf",
+      "unit": "paperNormalizedExpressionMetricNotRawCounts"
+    },
+    {
+      "method_value": 1.617,
+      "comparator_value": 1.696,
+      "absolute_change_method_minus_comparator": -0.07899999999999996,
+      "relative_improvement_percent": 4.658018867924526,
+      "denominator": "comparator_value",
+      "higher_is_better": false,
+      "evidence_type": "arithmetic_on_rounded_published_values_not_new_measurement",
+      "dataset": "cSCC",
+      "metric": "KL",
+      "comparator": "OmiCLIP",
+      "sections_or_samples": 12,
+      "genes": 1971,
+      "independent_patients": null,
+      "source": "Note1;Fig2",
+      "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs43588-026-00992-0/MediaObjects/43588_2026_992_MOESM1_ESM.pdf",
+      "unit": "paperNormalizedExpressionMetricNotRawCounts"
+    },
+    {
+      "method_value": 0.427,
+      "comparator_value": 0.385,
+      "absolute_change_method_minus_comparator": 0.04199999999999998,
+      "relative_improvement_percent": 10.909090909090905,
+      "denominator": "comparator_value",
+      "higher_is_better": true,
+      "evidence_type": "arithmetic_on_rounded_published_values_not_new_measurement",
+      "dataset": "AD",
+      "metric": "PCC",
+      "comparator": "OmiCLIP",
+      "sections_or_samples": 18,
+      "genes": 2698,
+      "independent_patients": null,
+      "source": "Note6;Fig10",
+      "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs43588-026-00992-0/MediaObjects/43588_2026_992_MOESM1_ESM.pdf",
+      "unit": "dimensionlessPCC"
+    },
+    {
+      "method_value": 0.078,
+      "comparator_value": 0.195,
+      "absolute_change_method_minus_comparator": -0.117,
+      "relative_improvement_percent": 60.0,
+      "denominator": "comparator_value",
+      "higher_is_better": false,
+      "evidence_type": "arithmetic_on_rounded_published_values_not_new_measurement",
+      "dataset": "AD",
+      "metric": "MSE",
+      "comparator": "mclSTExp",
+      "sections_or_samples": 18,
+      "genes": 2698,
+      "independent_patients": null,
+      "source": "Note6;Fig10",
+      "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs43588-026-00992-0/MediaObjects/43588_2026_992_MOESM1_ESM.pdf",
+      "unit": "paperNormalizedExpressionMetricNotRawCounts"
+    },
+    {
+      "method_value": 1.71,
+      "comparator_value": 2.28,
+      "absolute_change_method_minus_comparator": -0.5699999999999998,
+      "relative_improvement_percent": 24.999999999999996,
+      "denominator": "comparator_value",
+      "higher_is_better": false,
+      "evidence_type": "arithmetic_on_rounded_published_values_not_new_measurement",
+      "dataset": "AD",
+      "metric": "KL",
+      "comparator": "OmiCLIP",
+      "sections_or_samples": 18,
+      "genes": 2698,
+      "independent_patients": null,
+      "source": "Note6;Fig10",
+      "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs43588-026-00992-0/MediaObjects/43588_2026_992_MOESM1_ESM.pdf",
+      "unit": "paperNormalizedExpressionMetricNotRawCounts"
+    },
+    {
+      "method_value": 0.307,
+      "comparator_value": 0.263,
+      "absolute_change_method_minus_comparator": 0.043999999999999984,
+      "relative_improvement_percent": 16.730038022813684,
+      "denominator": "comparator_value",
+      "higher_is_better": true,
+      "evidence_type": "arithmetic_on_rounded_published_values_not_new_measurement",
+      "dataset": "LP",
+      "metric": "PCC",
+      "comparator": "OmiCLIP",
+      "sections_or_samples": 23,
+      "genes": 5457,
+      "independent_patients": null,
+      "source": "Note6;Fig11a",
+      "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs43588-026-00992-0/MediaObjects/43588_2026_992_MOESM1_ESM.pdf",
+      "unit": "dimensionlessPCC"
+    },
+    {
+      "method_value": 0.085,
+      "comparator_value": 0.172,
+      "absolute_change_method_minus_comparator": -0.08699999999999998,
+      "relative_improvement_percent": 50.5813953488372,
+      "denominator": "comparator_value",
+      "higher_is_better": false,
+      "evidence_type": "arithmetic_on_rounded_published_values_not_new_measurement",
+      "dataset": "LP",
+      "metric": "MSE",
+      "comparator": "mclSTExp",
+      "sections_or_samples": 23,
+      "genes": 5457,
+      "independent_patients": null,
+      "source": "Note6;Fig11a",
+      "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs43588-026-00992-0/MediaObjects/43588_2026_992_MOESM1_ESM.pdf",
+      "unit": "paperNormalizedExpressionMetricNotRawCounts"
+    },
+    {
+      "method_value": 2.28,
+      "comparator_value": 2.7,
+      "absolute_change_method_minus_comparator": -0.4200000000000004,
+      "relative_improvement_percent": 15.555555555555568,
+      "denominator": "comparator_value",
+      "higher_is_better": false,
+      "evidence_type": "arithmetic_on_rounded_published_values_not_new_measurement",
+      "dataset": "LP",
+      "metric": "KL",
+      "comparator": "OmiCLIP",
+      "sections_or_samples": 23,
+      "genes": 5457,
+      "independent_patients": null,
+      "source": "Note6;Fig11a",
+      "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs43588-026-00992-0/MediaObjects/43588_2026_992_MOESM1_ESM.pdf",
+      "unit": "paperNormalizedExpressionMetricNotRawCounts"
+    },
+    {
+      "method_value": 0.305,
+      "comparator_value": 0.261,
+      "absolute_change_method_minus_comparator": 0.043999999999999984,
+      "relative_improvement_percent": 16.858237547892713,
+      "denominator": "comparator_value",
+      "higher_is_better": true,
+      "evidence_type": "arithmetic_on_rounded_published_values_not_new_measurement",
+      "dataset": "Psoriasis",
+      "metric": "PCC",
+      "comparator": "OmiCLIP",
+      "sections_or_samples": 18,
+      "genes": 5344,
+      "independent_patients": null,
+      "source": "Note6;Fig11b",
+      "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs43588-026-00992-0/MediaObjects/43588_2026_992_MOESM1_ESM.pdf",
+      "unit": "dimensionlessPCC"
+    },
+    {
+      "method_value": 0.08,
+      "comparator_value": 0.181,
+      "absolute_change_method_minus_comparator": -0.10099999999999999,
+      "relative_improvement_percent": 55.80110497237569,
+      "denominator": "comparator_value",
+      "higher_is_better": false,
+      "evidence_type": "arithmetic_on_rounded_published_values_not_new_measurement",
+      "dataset": "Psoriasis",
+      "metric": "MSE",
+      "comparator": "mclSTExp",
+      "sections_or_samples": 18,
+      "genes": 5344,
+      "independent_patients": null,
+      "source": "Note6;Fig11b",
+      "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs43588-026-00992-0/MediaObjects/43588_2026_992_MOESM1_ESM.pdf",
+      "unit": "paperNormalizedExpressionMetricNotRawCounts"
+    },
+    {
+      "method_value": 2.34,
+      "comparator_value": 2.72,
+      "absolute_change_method_minus_comparator": -0.38000000000000034,
+      "relative_improvement_percent": 13.97058823529413,
+      "denominator": "comparator_value",
+      "higher_is_better": false,
+      "evidence_type": "arithmetic_on_rounded_published_values_not_new_measurement",
+      "dataset": "Psoriasis",
+      "metric": "KL",
+      "comparator": "OmiCLIP",
+      "sections_or_samples": 18,
+      "genes": 5344,
+      "independent_patients": null,
+      "source": "Note6;Fig11b",
+      "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs43588-026-00992-0/MediaObjects/43588_2026_992_MOESM1_ESM.pdf",
+      "unit": "paperNormalizedExpressionMetricNotRawCounts"
+    }
+  ],
+  "aggregation": {
+    "reported": "dataset mean metrics; boxplot n is genes",
+    "exact_gene_section_weights": "unresolved without mainMethods/source data",
+    "patient_equal_inference": false,
+    "donor_pairing": "ncISD lesional/nonlesional pairing not audited",
+    "displayed_section_prefixes": {
+      "HER2+": [
+        "B",
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "cSCC": [
+        "P2",
+        "P5",
+        "P9",
+        "P10"
+      ]
+    },
+    "prefixes_are_audited_patient_counts": false,
+    "paper_wide_source_equal_gain": null
+  },
+  "different_endpoints": [
+    {
+      "method_value": 0.498,
+      "comparator_value": 0.088,
+      "absolute_change_method_minus_comparator": 0.41000000000000003,
+      "relative_improvement_percent": 465.90909090909093,
+      "denominator": "comparator_value",
+      "higher_is_better": true,
+      "evidence_type": "arithmetic_on_rounded_published_values_not_new_measurement",
+      "endpoint": "predictionToBulkPCC",
+      "comparator": "OmiCLIP",
+      "TCGA_BRCA_samples": 1042,
+      "absolute_PCC_gain": 0.41,
+      "source": "Note7"
+    },
+    {
+      "method_value": 0.526,
+      "comparator_value": 0.101,
+      "absolute_change_method_minus_comparator": 0.42500000000000004,
+      "relative_improvement_percent": 420.79207920792084,
+      "denominator": "comparator_value",
+      "higher_is_better": true,
+      "evidence_type": "arithmetic_on_rounded_published_values_not_new_measurement",
+      "endpoint": "predictionToBulkPCC",
+      "comparator": "OmiCLIP",
+      "TCGA_HER2_samples": 169,
+      "absolute_PCC_gain": 0.425,
+      "source": "Note7"
+    },
+    {
+      "endpoint": "VisiumHDWithinSlideSubsectionCV",
+      "independent_slides": 1,
+      "subsections": 16,
+      "genes": 2968,
+      "bin_um": [
+        16,
+        16
+      ],
+      "precise_gain_extracted": false
+    }
+  ],
+  "prespecified_success_threshold": {
+    "found": false,
+    "value": null,
+    "search_scope": "accessible supplement, preview and README",
+    "complete_article_absence_claim": false,
+    "achieved_percentages_are_thresholds": false
+  },
+  "discrepancies_adverse": [
+    "HER2+MSE .190 exceedsTCGN .184 despite closing claim of lowestMSE",
+    "AD/LP/PsoriasisKL prose33/18/16percent conflicts with comparator-denominator25/15.5556/13.9706percent",
+    "Low-expression and histologically void-region genes poorly predicted",
+    "Extra-scRNA variants worse than standardHER2+; lowercSCCPCC with marginalMSE benefit",
+    "One-slide16subsections not16patients"
+  ],
+  "implementation_fairness": {
+    "observed_public_path": [
+      "RNA preprocessing/teacher beforesectionLOO",
+      "testPCC checkpoint selection",
+      "frozenQuilt; trainable teacher/head"
+    ],
+    "publication_use_established": false,
+    "fair_repair": "fit-only panel/teacher; held-label-free selection; same decoder and fit budget; count all teacher/image/segmentation costs",
+    "runtime_statement": "README15h/A10080GB for10samples42212spots; Cellpose about1h20000x20000image",
+    "measured_by_this_audit": false,
+    "complete_matched_cost": null
+  },
+  "sources": [
+    {
+      "path": "work/research_20260929/biomed_full/HESPOTEX_supplement.pdf",
+      "bytes": 5121516,
+      "sha256": "0bb415bbfd709a44685f34c1865b23725bad23b994b753d296dfe9c0ea4c67a0",
+      "mode": "read_only_reused",
+      "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs43588-026-00992-0/MediaObjects/43588_2026_992_MOESM1_ESM.pdf"
+    },
+    {
+      "path": "work/skill_model_reset_20261014/research/hespotex_cached_supplement.txt",
+      "bytes": 38625,
+      "sha256": "407e4ba652b0d5abde63395d50563ec2698dbe6119f62f767c29bcd5d4a8947b",
+      "mode": "read_only_reused"
+    },
+    {
+      "path": "work/research_20260929/biomed_full/HESPOTEX_publisher.html",
+      "bytes": 346462,
+      "sha256": "96866dd935bd5a0eee439a2c2468ffcf821e1850380c9bd6da657767a2b483ca",
+      "mode": "read_only_reused"
+    },
+    {
+      "path": "knowledge/cross_domain_20261016/v009_he_st_reanchor/hespotex.md",
+      "bytes": 13575,
+      "sha256": "850983aa7a519586882264fbaed9682650266a1115f57ecfa6c21c407c923532",
+      "mode": "read_only_reused"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v009_he_st_reanchor/hespotex/source_registry.json",
+      "bytes": 12996,
+      "sha256": "17eaa8a8f42a8ee121d04fde8706483e26c8136083d7ac7bb4fa212f8e7dc222",
+      "mode": "read_only_reused"
+    },
+    {
+      "path": "work/skill_model_reset_20261014/research/HESpotEx__train.py",
+      "bytes": 7173,
+      "sha256": "63f485719bde911a86cf95d1b7a9ea209bb6a9debd1d7fda04fd63b0034275d7",
+      "url": "https://raw.githubusercontent.com/wwYinYin/HESpotEx/c3964aac60de9332c5cb2c7582829f2ba983fae5/train.py",
+      "read_depth": "staticL121-175",
+      "executed": false
+    },
+    {
+      "path": "work/skill_model_reset_20261014/research/HESpotEx__model__expression_embedding.py",
+      "bytes": 6710,
+      "sha256": "8790de7d92a9b97735649e626a9e6c429fe5d927a5bfc3854861b368f3978e46",
+      "url": "https://raw.githubusercontent.com/wwYinYin/HESpotEx/c3964aac60de9332c5cb2c7582829f2ba983fae5/model/expression_embedding.py",
+      "read_depth": "staticL75-111",
+      "executed": false
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/hespotex/README.md",
+      "bytes": 4902,
+      "sha256": "7c7d2558c2add1693cab8bffea4877bc3d421278d730979308b7f54780253eff",
+      "url": "https://raw.githubusercontent.com/wwYinYin/HESpotEx/c3964aac60de9332c5cb2c7582829f2ba983fae5/README.md",
+      "read_depth": "fullREADME",
+      "executed": false
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema": "virtualst.finite_source_packet_qa.v010",
+  "created_utc": "2026-10-17T06:10:22.911672+00:00",
+  "status": "PASS_SOURCE_METADATA_AND_LITERAL_ARITHMETIC_ONLY",
+  "focal_lineages": 5,
+  "parent_read_coverage": "All five completed paper MDs; paired source metadata/completion fields; source tables/critical pages as recorded",
+  "arithmetic": "Sixteen selected rounded-operand comparisons recomputed; source metric units/denominators retained",
+  "old_v009_preserved_pins": [
+    {
+      "path": "knowledge/cross_domain_20261016/v009_he_st_reanchor/istar.md",
+      "bytes": 9863,
+      "sha256": "4e8201a2693026678e51e2283b859d2c4392bcd06ef2a558233b8186aeac6b2c"
+    },
+    {
+      "path": "knowledge/cross_domain_20261016/v009_he_st_reanchor/hespotex.md",
+      "bytes": 13575,
+      "sha256": "850983aa7a519586882264fbaed9682650266a1115f57ecfa6c21c407c923532"
+    },
+    {
+      "path": "knowledge/cross_domain_20261016/v009_he_st_reanchor/genar.md",
+      "bytes": 22058,
+      "sha256": "0daa9108153dd1bffbef19baa093f068960b3663c78d4f074ff904aa8c7de1ee"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v009_he_st_reanchor/packet_manifest.json",
+      "bytes": 5672,
+      "sha256": "17e815218bb0ed40659a6bac53476bc542bbb850a798bd94755d07acfe1339b9"
+    },
+    {
+      "path": "knowledge/cross_domain_20261016/v009_he_st_reanchor/completion_v003.json",
+      "bytes": 3238,
+      "sha256": "33078602867349f840e332e5e65a644920bc0ecaff13d6478ede1a413ada043d"
+    }
+  ],
+  "all_match": true,
+  "checks": [
+    "All5MD/JSON pairs exist and JSON parses",
+    "Live active role/prefixes checked",
+    "Paper-specific source versions/access/depth recorded",
+    "No output values claimed as scientific reproduction"
+  ],
+  "no_recursive_biological_pointer_hashing": true,
+  "source_models_imported_executed": false,
+  "scientific_fits_tests_runs": 0,
+  "source_helpers": "v010_istar/v010_hes_genar/v010_ghist explicitly ALL_STOPPED/no children; parent source-preparation tools completed",
+  "canonical_indexes_registry_git_mutated": false
+}

@@ -1,0 +1,254 @@
+{
+  "schema": "virtualst.primary_comparator_increment.v010",
+  "lineage": "STFlow",
+  "status": "COMPLETE_STOPPED",
+  "owner": "LITERATUREV003_ROOT",
+  "created_utc": "2026-10-17T06:01:45.072916+00:00",
+  "formal_source": {
+    "url": "https://proceedings.mlr.press/v267/huang25t.html",
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/huang25t/huang25t.pdf",
+    "venue": "ICML2025/PMLR267:25550-25565",
+    "paper": {
+      "path": "work/cross_domain_literature_20261016/v002_comparators/stflow/huang25t.formal.pdf",
+      "bytes": 16715723,
+      "sha256": "a25a3ecbc281f6674d6561beb3fc5b26d45ccfa832514442ecdb658c02dd6908"
+    }
+  },
+  "task": "Whole native-spot field generation from H&E features and coordinates; measured benchmark log1p expression",
+  "deployment": "H&E features/coordinates/config/prior draws; test wrapper takes target shape, not numerical targetRNA forward",
+  "comparator_roster": [
+    "Ciga+RF70",
+    "UNI+RF70",
+    "GigaPath+RF70",
+    "STNet",
+    "BLEEP",
+    "GigaPath-slide",
+    "HisToGene",
+    "TRIPLEX"
+  ],
+  "strongest_eligible": {
+    "Table1_HEST": "TRIPLEX .395 complete aggregate",
+    "Table1_STImage": "GigaPath .269 complete aggregate",
+    "expanded_matched_UNI_architecture": "EGNN .400 in Table3; TRIPLEX .395",
+    "caveat": "best aggregate varies by benchmark and eligible roster, not global world ranking"
+  },
+  "increments": [
+    {
+      "endpoint": "HEST Table1",
+      "metric": "PCC after log1p on50HVGs",
+      "candidate": 0.415,
+      "reference": 0.395,
+      "comparator": "TRIPLEX",
+      "absolute_difference": 0.019999999999999962,
+      "relative_improvement_percent": 5.063291139240489,
+      "relative_denominator": "reported comparator benchmark mean PCC",
+      "locator": "p6 Table1",
+      "operands_rounded": true,
+      "raw_count_MSE_percent": false,
+      "patient_mean_relative_gain": false
+    },
+    {
+      "endpoint": "HEST Table1",
+      "metric": "PCC after log1p on50HVGs",
+      "candidate": 0.415,
+      "reference": 0.344,
+      "comparator": "UNI+RF70",
+      "absolute_difference": 0.07100000000000001,
+      "relative_improvement_percent": 20.639534883720945,
+      "relative_denominator": "reported comparator benchmark mean PCC",
+      "locator": "p6 Table1",
+      "operands_rounded": true,
+      "raw_count_MSE_percent": false,
+      "patient_mean_relative_gain": false
+    },
+    {
+      "endpoint": "HEST Table3",
+      "metric": "PCC after log1p on50HVGs",
+      "candidate": 0.415,
+      "reference": 0.4,
+      "comparator": "same-UNI EGNN architecture",
+      "absolute_difference": 0.014999999999999958,
+      "relative_improvement_percent": 3.7499999999999867,
+      "relative_denominator": "reported comparator benchmark mean PCC",
+      "locator": "p8 Table3",
+      "operands_rounded": true,
+      "raw_count_MSE_percent": false,
+      "patient_mean_relative_gain": false
+    },
+    {
+      "endpoint": "HEST Table4",
+      "metric": "PCC after log1p on50HVGs",
+      "candidate": 0.415,
+      "reference": 0.405,
+      "comparator": "same-UNI no-flow ablation",
+      "absolute_difference": 0.009999999999999953,
+      "relative_improvement_percent": 2.4691358024691246,
+      "relative_denominator": "reported comparator benchmark mean PCC",
+      "locator": "p8 Table4/p15 Table9",
+      "operands_rounded": true,
+      "raw_count_MSE_percent": false,
+      "patient_mean_relative_gain": false
+    },
+    {
+      "endpoint": "STImage Table1",
+      "metric": "PCC after log1p on50HVGs",
+      "candidate": 0.293,
+      "reference": 0.269,
+      "comparator": "GigaPath+RF70",
+      "absolute_difference": 0.023999999999999966,
+      "relative_improvement_percent": 8.921933085501843,
+      "relative_denominator": "reported comparator benchmark mean PCC",
+      "locator": "p6 Table1",
+      "operands_rounded": true,
+      "raw_count_MSE_percent": false,
+      "patient_mean_relative_gain": false
+    }
+  ],
+  "headline": {
+    "author_achieved_claim": "over18percent relative improvement over pathology foundation models",
+    "comparator_not_same_as_best_listed_method": true,
+    "not_prespecified_success_bar": true
+  },
+  "numeric_success_threshold": {
+    "found": false,
+    "coverage": "MainResults4.1-4.3; AppendixA-C; fulltext keyword scan",
+    "meaning": "No numeric minimum useful improvement threshold located in inspected text; not proof no preregistration exists",
+    "other_numbers_not_success_threshold": [
+      "PCC>.1 STImage organ inclusion rule",
+      "100epoch budget/20epoch patience"
+    ]
+  },
+  "aggregation": {
+    "genes": "50HVG after log1p",
+    "HEST": "10benchmark means; patient-stratified kfold with per-dataset split counts",
+    "STImage": "7organs,slide-level8:1:1 split, patient isolation unestablished",
+    "seeds": "three random seeds mean/SD per dataset",
+    "unit_caveat": "benchmark means not patient-level effect inference",
+    "HEST_patient_counts_reported": [
+      4,
+      2,
+      3,
+      2,
+      3,
+      2,
+      24,
+      2,
+      2,
+      4
+    ]
+  },
+  "fairness": {
+    "shared": "STFlow/TRIPLEX frozenUNI, BLEEP/TRIPLEX repeated across3PFMs, tuned shared LR/dropout/neighbour/head grids",
+    "varying": "Different model families/capacity and context; matched steps not equal compute",
+    "params_million": {
+      "STFlow": 1.147,
+      "TRIPLEX": 13.767
+    },
+    "runtime": "Fig5 100repeated inference runs; excludes visual feature extraction for all",
+    "HEST_COAD": "data version updated relative to original HEST manuscript"
+  },
+  "adverse_rows": [
+    {
+      "setting": "IDC",
+      "candidate": 0.587,
+      "better_comparator": "TRIPLEX",
+      "reference": 0.606
+    },
+    {
+      "setting": "STImageBreast",
+      "candidate": 0.404,
+      "better_comparator": "TRIPLEX",
+      "reference": 0.418
+    },
+    {
+      "setting": "STImageBrain",
+      "candidate": 0.357,
+      "better_comparator": "GigaPath",
+      "reference": 0.364
+    },
+    {
+      "setting": "STImageSkin",
+      "candidate": 0.31,
+      "better_comparator": "TRIPLEX",
+      "reference": 0.319
+    },
+    {
+      "setting": "STImageMouth",
+      "candidate": 0.146,
+      "better_comparator": "GigaPath",
+      "reference": 0.198
+    }
+  ],
+  "code_version": {
+    "url": "https://api.github.com/repos/Graph-and-Geometric-Learning/STFlow/commits/main",
+    "sha": "880c2eeaa64aaf64ffcd30f3c3278bdab4ab1dbe",
+    "date": "2025-08-11T17:20:43Z"
+  },
+  "release_limit": "Earlier frozen static audit reports constructor/G50/schedule/held-PCC-selection seams; not authenticated executed-paper version",
+  "read_depth": "MainResults4.1-4.3/Tables1-5; AppendixA-C/Tables6-13; currentp6/13/14/16 pixels; inherited core source audit reused",
+  "source_access": [
+    {
+      "url": "https://proceedings.mlr.press/v267/huang25t.html",
+      "status": "WEB_READ_SUCCESS_FORMAL_METADATA_AND_PDF_LINK"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/huang25t/huang25t.pdf",
+      "status": "WEB_UNSUPPORTED_OCTET_STREAM_REUSED_PINNED_FORMAL_PDF"
+    },
+    {
+      "url": "https://github.com/Graph-and-Geometric-Learning/STFlow",
+      "status": "WEB_READ_SUCCESS_OFFICIAL_REPO"
+    }
+  ],
+  "read_sources": [
+    {
+      "path": "work/cross_domain_literature_20261016/v002_comparators/stflow/huang25t.formal.pdf",
+      "bytes": 16715723,
+      "sha256": "a25a3ecbc281f6674d6561beb3fc5b26d45ccfa832514442ecdb658c02dd6908"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v002_comparators/stflow/huang25t.formal.layout.txt",
+      "bytes": 108813,
+      "sha256": "5b21ee367c3b3ab31910122da43913efc7e0bdaa913f009e3d74b9fe15df20b1"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v010_comparator_strength/stflow/source_receipt.json",
+      "bytes": 2213,
+      "sha256": "c253762de268fc22598797e0182976a40fbfa30418d8825f334e4d7476d2d49b"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v010_comparator_strength/stflow/formal-p6.png",
+      "bytes": 250939,
+      "sha256": "2446f0a5f55bd8ca75a57fdd07db9c9505d17fdba94044f6f57836bff76ee85b"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v010_comparator_strength/stflow/formal-p13.png",
+      "bytes": 251939,
+      "sha256": "50d2453f823de1a82621dc42f7f1890221b65386077b7ed5fc8701e59a67c2a7"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v010_comparator_strength/stflow/formal-p14.png",
+      "bytes": 189194,
+      "sha256": "6f96bb2c5b03096bd9901bdc3037944b8bb831bdeac019db12f84b763a8784ba"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v010_comparator_strength/stflow/formal-p16.png",
+      "bytes": 336412,
+      "sha256": "6dc5d7d92c459ee2882c2c7e469290eee099ebee7b99b66535bb0d2b36477052"
+    }
+  ],
+  "frozen_reading": {
+    "path": "knowledge/cross_domain_20261016/v002_comparators/stflow.md",
+    "bytes": 13200,
+    "sha256": "d4e5acf67271208c82939690fd03128aa91002418da43a0c1b6bf576f11489c9"
+  },
+  "note": {
+    "path": "knowledge/cross_domain_20261016/v010_comparator_strength/papers/stflow.md",
+    "bytes": 4056,
+    "sha256": "a293eaabc39595b3f5a1e0696c1560bb681f9e940dd419a5609db9a80ec52883"
+  },
+  "scientific_execution": false,
+  "published_arithmetic_only": true,
+  "all_source_helpers_processes_stopped_after_receipt": true,
+  "children": []
+}

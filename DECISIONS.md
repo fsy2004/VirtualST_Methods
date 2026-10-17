@@ -2883,3 +2883,85 @@ D215 geometry final:14focused synthetic checks PASS/8.047s outer; first missing-
 implementation import failure preserved. All helper/process/source writes STOPPED.
 Completion08db9dc6 pins22ownedfiles94875B and1canonical dependency. Root pins/
 STOP accepted, full source intake pending; original null aggregate field untouched.
+
+D215 final HUB007 registration: solehub V00801a1484e-c96c-73a1-9d01-4c4e7e88d6a1 after actual
+read-only recovery READY/ACK; predecessor V00701a147f2-e8ed-7771-9a60-e5eb09784f73 ALL canonical/
+index/Git writes STOPPED. Existing METHODV012/LITERATUREV003 preserved stopped/
+standby, all root helpers/processes STOPPED,37sidebaritems/membership verified.
+Private exact b47db1745c9a48cfc111e3e1d2d31529bf6a1147/tree7113f84fa3a9c1c84c86b4db52c7994c2fa6ad77
+54files1161649B verified; final actual-ID metadata localunsynced for successor.
+No source/data/result/run change or duplicate child. Continue concrete algorithm.
+
+## D216 / 2026-10-17 / Global native source construction after complete mathematical intake
+
+V008 final transfer ACK and23transfer pins verified before edits. Sole repo/roles,
+eventcount7/nextreview10 retained. Root complete565-line count-scale MD/JSON read
+and NEW independent literal arithmetic agree (maxcurvatureerror4.65e-16); profile
+derivative differences agree. Initial unmatched-parenthesis script failure was
+corrected before any arithmetic/output;0models/fits/root/CG/backwards/realpayload.
+
+Construct the proposed observed-target bias/GGN/late-BP solver as an unselected
+NEW source mechanism, with same CPU64-forward ordinaryBP and strong unrestricted
+MIL. Geometry/token immutable complete-source intake precedes image learner
+dispatch; numeric source has a disjoint he_st_native_solver_v001 scope. Contract
+HE_ST_GLOBAL_NATIVE_SOURCE_SLICE_v001.md defines precision, deterministic rendering,
+prefix cache, exact two-pass gradients, rollback and H-only persistence. Old
+measure/token/source/results/probe remain unchanged. No real card/input/fit,
+actual encoder invocation, server task or finalmainline is released.
+
+## D217 / 2026-10-17 / User sets mean improvement target and requests paper-level comparator calibration
+
+Direct human reply to prospective threshold question prefers mean gain around30percent,
+with strictly>20percent minimum; the mean matters, so a3-of4casewin count is not
+retained as a hard gate. The user allows a primary comparison other than the
+strongest matched internal control and asks to learn actual methods-paper
+increment thresholds and comparison strength. Do not presume all papers use
+weak controls. Determine primary-source metrics/denominators/comparator tiers,
+then fix a credible task-relevant comparator before outcomes. Retain same-forward
+BP and strong unrestrictedMIL for attribution; do not quietly reintroduce a
+strongest-control primary-success veto. No per-case result or adverse effect is
+hidden, and a solver-specific claim still needs its actual matched evidence.
+
+This supersedes the earlier PLAN primary-strongest-control wording. Exact success
+bands/score/weights/comparator remain prospective; no30percent biological result
+or common journal threshold is asserted. Separate reported gains from predefined
+success criteria and avoid PCC-to-rawMSE conversion. Existing literatureV003 is
+reused for bounded NEW v010_comparator_strength original-paper reading; original
+v009/frozen notes unchanged. Native implementation/integration continues in
+parallel; no actual biological payload/card/fit/server/mainline is released.
+
+## D218 / 2026-10-17 / Accept global native source, calibrate comparator and prepare separate card
+
+All METHODV012 source/helpers/processes STOPPED; completionb823aeb9 and count-only
+supplement2eb72b69 preserve first record and correct root directlearner count27.
+Root293recursivepinrows/288unique exact;16encoder/11streaming/16persistence and
+12distinct root seams span versioned executions, not one final whole-tree suite.
+Root current-version independent2image/5support/642atom/7window fullbackbone/dense
+vs two-pass profile/MIL check PASS:gradient1.863e-9/mean<=6.67e-16,0updates/fits/
+actualKaiko/biologicalreads. Independent final persistence review no blocker;
+resume storage does not establish continuation equivalence. Numeric source33
+checks/24pins+root literal PASS. Complete exact source intakes saved.
+
+Root disjoint common-mean initializer6literal checks PASS; fit-only means+.01
+changes INITIAL parameters only, unequal simplex profiles/gates retained, ridge
+anchors afterwards. Default/oldmodel constructors and all old executed source
+unchanged. New root canonical independent checkers are exact-byte copies of the
+executed work references, not additional invocations.
+
+LITV003 V010ALLSTOP:5primary lineages/15contentfiles174609B+manifest/STOP verified;
+16published-operand calculations exact. Root full aggregate/recommendation and
+focused GenAR/STFlow notes plus independentprimaryweb readings support credible
+predeclared comparator tier; reported gain depends on metric/denominator. No
+common20-30percent prospective journal cutoff found in read material; access/version
+limits retained. D217 mean30/strict>20/no3of4/primarynotnecessarilystrongest stands.
+
+Separate DRAFT prospective card now proposes5arms and frozen retained-token
+unrestricted MIL primary (iSTAR-inspired direct transfer, differentencoder/score,
+not reproduction); strongerMIL/sameforwardBP explanatory, no hidden primaryveto.
+PrimaryR=mean_case100*(1-MSEnew/MSEprimary), allcases/rawMSE/ratioofmeans visible.
+Source/readiness remains separate:0actual newCUDA/global/realRNA/fit/server/mainline
+released. Local metadata16GBRAM/~2.28GBfreeatquery,RTX4060Laptop8GB is not actual
+global feasibility. Concrete host/launcher/firstCUDA/input+source/budget freeze
+precedes release. PLAN7.5/STATE/HANDOFF consolidated with recoverable backup.
+HUB007 handled once,count7/reviewcompleted5/next10; no newcompaction/chat. Existing
+roles preserved/standby; root alone canonical/index/Git, inspected private sync next.

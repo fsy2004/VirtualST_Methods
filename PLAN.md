@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version7.2 / 2026-10-17 / D215. D211 whole-project reanchor retained.
+Version7.5 / 2026-10-17 / D218. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English project records. Routine gpt-6.1-sol/ultra;
@@ -31,8 +31,10 @@ they need a demonstrated benefit to expression or another useful capability.
 3. Check actual backbone tokens/gradient, support interpretation, source/patient
    and panel availability, and measured resources. Freeze ONE new prospective
    adaptive engineering card before any real fitting or outcome inspection.
-4. If a useful effect survives strong matched controls, propose a separate independent-
-   source study and discuss final mainline/material resources with the user.
+4. If the prespecified primary pipeline effect is useful, use the explanatory
+   comparisons to define its supported scope, then propose an independent-source
+   study and discuss final mainline/material resources with the user. Winning
+   every stronger internal comparison is not an automatic primary-success gate.
 5. Only later freeze untouched confirmation, manuscript and reproducibility claims.
 
 Distinguish implementation/interface faults; optimizer/runtime uncertainty; finite
@@ -47,9 +49,11 @@ Correct a concrete issue in a NEW version and charge all fitting work.
 
 Full derivation: knowledge/research_hub_20261016/he_st_paradigm_reconstruction_v001.md.
 Root intake: knowledge/research_hub_20261016/he_st_reanchor_intake_v001.json.
-Status: COMPLETE construction and frozen v001 numerical/expected-pixel checks;
-real efficacy UNMEASURED, mainline UNSELECTED. The status-only v002 deadline-history
-repair is accepted and frozen. Known token/MIL/EM foundations are credited, not claimed novel.
+Status: NEW global native learner, observed head solver and common-mean initializer
+are COMPLETE_STOPPED/accepted under constructed checks; actual new CUDA/global
+feasibility and real prediction benefit UNMEASURED, mainline UNSELECTED. Frozen
+measurev001/statusv002/tokenprobe results remain unchanged. Known token/MIL/EM/
+GGN foundations are credited, not claimed novel.
 
 - Disjoint atomic image tiles or a partition-of-unity basis retain positioned local
   tokens with equal declared context. Selected late image weights can adapt. Existing
@@ -64,92 +68,102 @@ repair is accepted and frozen. Known token/MIL/EM foundations are credited, not 
   the declared mask/weight population, without asserting the true joint noise law.
   Preserve zeros, omit missing entries, reject empty A rows. Regularization and a
   finite family alter the projection; informative QC/source shift remain concerns.
-- Stream exact count-allocation E-step statistics without N*J*K*G storage. Solve
-  each masked profile Q block by its unique simplex scalar root and check KKT.
-  Hold old allocations fixed; increase the SAME full neural Q with positive-
-  preconditioned gradient and bounded Armijo steps. Recheck observed penalized
-  score descent after the whole block. Deterministic forwards/transforms/dropout
-  are required within acceptance tests; stalls remain explicit.
-- Same-forward ordinary backprop is mandatory: the first infinitesimal neural
-  gradient is identical. Only finite block fitting/conditioning could add a solver
-  benefit. Store H-only tensor/JSON state, fit ancestry and full costs.
+- Current implemented candidate is observed-target block fitting: profile the
+  EXISTING amplitude bias, solve analytic positive observed-logmean GGN head/
+  profile blocks by bounded damped PCG, then ordinary late-image gradient with
+  full observed-objective acceptance. GPU32 features bridge to CPU64 affine head;
+  same actual precision in score/line tests/deployment. Exact prior and original
+  ridge anchor, fresh derivatives, bounded retries and latest accepted state.
+- Exact two-pass full-window gradients accumulate across all images before one
+  update. Full197 prefix cache, unique atom ownership, partial COO empty rows,
+  controlled-pass validation and bounded nominal-box ROI rendering are implemented.
+  Strong unrestricted MIL streams genes without mandatory residentJxG. The numeric
+  head operator currently uses full residentNG, not gene-streamed GGN.
+- Frozen v001 GEM allocation/Q/profile-root construction and its run remain
+  evidence/reference, not a newly implemented global GEM route. Same-family BP
+  and strong MIL separate solver/family effects. No generic optimum claim.
+- New-image H-only selected state binds base/source/transform/panel and flags;
+  accepted-state resume STORAGE is separate, without proven trainer continuation.
+  Fitting-only common positive gene-mean initialization aligns all arm scales;
+  unequal profiles/gates remain and original ridge anchors follow initialization.
 
-Small known-law packet: (a) unequal sparse supports, zero counts/partial mask,
+Frozen v001 known-law packet (complete, not a rerun queue): unequal supports/masks,
 dense versus streamed allocations/gradients, profile KKT and one Q step;
 (b) fixed oracle image amplitudes/full panel versus an independent tiny convex
 observed-profile reference; (c) a pixel teacher with pooled-identical/token-distinct
 morphology, GEM versus identical-forward BP versus destructively pooled control.
 Keep expected fractional targets distinct from integer draws. Include a rank-
 exceeding analytic losing regime. Judge native mu, not recovery of arbitrary factors.
-Freeze constructed fitting counts/seeds/budgets before running; no adaptive rescue.
+Original constructed counts/seeds/budgets and outputs are immutable; no rescue.
 
-Prospective real comparison, NOT released: same raw pixels/context/A/panel/masks/
-splits/score and fitting information in all five arms: frozen pooled-broadcast;
-frozen unpooled BP; adapted unpooled BP; identical adapted GEM; strong unrestricted
-per-token MIL/count-mean decoder with adapted backbone. Contrasts isolate retention,
-adaptation, solver and profile restriction. This is a modified direct transfer,
-not reproduction of a paper. Match compute opportunity and fit-only selection;
-record objective/stationarity/curves and capacity, not merely equal step counts.
+Prospective real comparison, NOT released: five same-input arms use frozen
+CLS-broadcast MIL; frozen retained-token MIL (primary reference); adapted token
+MIL; adapted profile BP; identical adapted profile observed solver. Contrasts
+separate retention, adaptation, profile restriction and solver. Primary reference
+is an iSTAR-inspired native-count DIRECT TRANSFER with declared different encoder/
+score, not reproduction. Match data/information and reasonable fitting opportunity;
+record objective/gradient/cost curves, not equal steps as an optimum certificate.
 
-Primary utility is source-equal native gene-expression prediction against the
-strongest direct control. Retain raw MSE, within-section spatial-difference error,
-mass/allocation decomposition, every source and full preprocessing/fitting/inference
-cost. A numeric meaningful-effect criterion and exact score/weights must be agreed
-and frozen before a real card; no retrospective bar or selected-gene gains.
+Primary utility is source-equal native gene-expression prediction. D217 direct user
+prefers MEAN improvement around30percent, with strictly>20percent as the minimum
+useful interval. A3-of4win rule is not a hard gate; report all cases and dispersion.
+The primary comparator need not be the strongest matched internal control. Review
+actual methods-paper comparator strength and metric-specific increments, then
+predefine a credible relevant primary comparator before outcomes. Same-forward BP
+and strong MIL remain mechanism comparisons, with no automatic strongest-control
+primary-success gate. Retain raw MSE, spatial differences, mass/allocation and all
+costs. Exact comparator/score/weights and success bands await the source-informed
+prospective card; no retrospective bar, selected-gene gain or cross-metric conversion.
 Same8HER2ST cases are adaptive engineering material, not fresh confirmation.
 
 ## L3 — Exact current queue and ownership
 
-Completed: whole-project26family/evidence-unit reconciliation, 28config pins and
-143text/metadata snapshot pins; own algorithm31source pins; frozen V009 three-
-lineage original-Methods/code transfer21small-text pins; root complete-text intake.
-Mutable navigation snapshot differences are explained; scientific inputs unchanged.
+D218 source/reading closure: V008 solehub, all METHODV012/LITERATUREV003/root
+source/helpers/processes STOPPED/standby. No actual compaction occurred this round;
+HUB007 handled once, eventcount7/project review completed5/next10 unchanged.
 
-Completed: frozen he_st_measure_v001 source plus ONE constructed run01. Root
-independent dense-loop/gradient/KKT and saved-metric checks PASS. GEM/BP native
-MSE1.04286e-5/9.49311e-6; pooled1.55909691 matches its constructed floor. GEM
-stalls after8 rejected final trials with Q gradient .00301172; BP MAX_STEPS is
-also not an optimum. No GEM superiority or real effect follows. Completion and
-independent check are linked from STATE; preserve exact executed source/output.
+Accepted root receipts in knowledge/research_hub_20261016:
+- he_st_tokens_source_intake_v001.json and he_st_native_geometry_source_intake_v001.json.
+- native_solver_math_intake_v001.json and native_solver_source_intake_v001.json:
+  complete565-line math+literal checks;33primitive checks,24pins and root independent
+  score/gradient/adjoint agree (gradient2.22e-16). Numeric fullNG mode only.
+- global_native_source_intake_v001.json: completionb823aeb9 plus count-only
+  supplement2eb72b69;293recursive pinrows/288unique.16encoder+11streaming+
+  16persistence+12distinct root seams across exact-version invocations; no blanket
+  whole-tree rerun claim. Root independent2image/5support/642atom/7window full-
+  backbone/dense versus two-pass profile/MIL gradients agree1.863e-9 in CPU32/64;
+  means<=6.67e-16.0optimizer/fit/actualKaiko/biological calls in root check.
+- native_initialization_source_v001.json:6literal checks PASS, unchanged old
+  constructors; q=fitmean+.01 changes INITIAL parameters only.
+- comparator_strength_intake_v001.json: V010 five original-paper lineages,
+  15contentfiles174609B,16published-operand calculations independently checked.
+  Achieved gains differ from predefined thresholds; all version/access gaps remain.
 
-Completed: status-only v002 aligns deadline/stall history after five zero-accepted-
-update fault seams; all writers stopped and source accepted. Its v001 bug was
-outside run01 (no timeout/all8 trials); keep the original packet immutable.
-Completed: METHODV012 he_st_tokens_v001 and ONE actual-weight probe01, synthetic
-inputs only, all writers/helpers/runs STOPPED. Shape[2,197,768], both token branches
-and late attention/MLP/norm receive native-score gradients; frozen prefix has none.
-Two loads/three full forwards/one backward/zero optimizer; exact CLS and saved
-H-only reload agreement. Runtime34.285s, CUDA allocated470629888B; all fixed caps
-passed. Snapshot is probe-image/geometry/panel-bound, not a real deployment model.
-Root saved-artifact/hash/selected-state intake PASS; complete probe/controller
-source intake is pending. Current interface uses CUDA32 head -> CPU64 V/core.
+Next concrete frontier is the separate prospective engineering card:
+protocols/HE_ST_NATIVE_ENGINEERING_20261017_v001.md and
+experiments/HE_ST_NATIVE_ENGINEERING_20261017/proposal_config_v001.json.
+Mean CASE-RELATIVE rawMSE reduction target30percent, useful interval strictly>20;
+no3of4hardgate, no strongest-internal primary veto. Every arm/case remains visible.
+Candidate vs frozen-token unrestricted MIL tests pipeline utility; solver-specific
+claims use same-forward BP. Same8adaptive cases and historical fit-header128panel
+are PROPOSED for finite use; no new final-confirmation interpretation.
 
-Global he_st_native_geometry_v001 is COMPLETE_STOPPED:14focused synthetic checks
-PASS; root verified22owned pins plus1dependency. Full independent source intake
-is pending; no actual image/RNA/model/fit or pixel renderer.
-Count-scale solver native_solver_count_scale_v001 MD/JSON is COMPLETE_STOPPED;
-root verified both pins, but complete math read and independent arithmetic remain
-pending. It proposes exact conditional amplitude-bias calibration plus observed
-log-mean GGN head/profile updates and late-block BP with full-objective acceptance.
-Its FUTURE interface is GPU32 features -> CPU64 affine/profile head, distinct from
-the immutable token probe. No source implementation or mainline adoption follows.
-Global-window exact two-pass native gradients are derived in
-native_streaming_adapter_construction_v001.json; implementation is next after
-focused stopped-source intake. Keep same-forward BP and strong unrestricted MIL.
-Real card, panel/validation roles, numeric meaningful-effect criterion and finite
-budgets remain prospective; no biological payload or scientific fit released.
-LiteratureV003 standby; root alone canonical/index/Git. Registry governs scopes.
+Before release, prepare concrete host/executable launcher/input+source freeze and
+finite first NEW actual-CUDA/global-interface stage in the same card, with0RNA/
+optimizer and no oldprobe rerun; then finite5arm fit/prediction/scoring. Local
+metadata query16GBRAM/~2.28GBavailable atquery/RTX4060Laptop8GB is not measured
+global feasibility. Concrete rented-server start remains user-owned. No biological
+payload, realfit, server task, mainline or public release is authorized by this draft.
 
-NEW actual HUB_V007 event is observed and being handled by one V008 successor.
-Preserve METHODV012 and LITERATUREV003 IDs/standby. HUB006 already handled exactly
-once; historical receipts do not trigger children. Eventcount7/next project review10.
+Root alone canonical/index/Git. Registry governs new dispatch; frozen packages
+and existing worker IDs remain. Preserve reading-index SHA c6d0a273... unchanged;
+refresh only decision locator after new decisions. Current exact Git/API and
+work/research_hub_20261016/latest_private_sync.json govern private sync.
 
-Every actual compaction: fully reread mandate and this PLAN separately, then
-principles/STATE/latest decisions/live Git/pending source, and verify one-successor
-handoff. Every FIVE recorded central-hub events: additionally review the whole
-project/evidence/architecture and reconcile PLAN/principles. D211 completes the
-review covering HUB001-005; next milestone10. Worker events are separate. Registry
-and reanchor_cycle.json carry actual event IDs/read coverage, never guessed capacity.
+Every actual compaction: full mandate/currentPLAN separately, then principles/
+STATE/latest decisions/liveGit/exact pending source and one-successor handoff.
+Every FIVE recordedhub events: project review; D211 covers001-005, next10.
+Worker events are separate; historical receipts do not trigger new chats.
 
 ## Preserved evidence and authorization
 

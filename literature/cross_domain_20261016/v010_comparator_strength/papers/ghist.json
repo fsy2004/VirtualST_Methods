@@ -1,0 +1,371 @@
+{
+  "schema": "virtualst.v010_comparator_strength.paper.v1",
+  "study_id": "ghist_2025",
+  "status": "COMPLETE_STOPPED",
+  "date": "2026-10-17",
+  "scope_authority": "PLAN7.4 / D217; bounded GHIST primary-source comparator calibration only",
+  "title": "Spatial gene expression at single-cell resolution from histology using deep learning with GHIST",
+  "doi": "10.1038/s41592-025-02795-z",
+  "version": "Final Nature Methods22:1900-1910, published2025-09-15; preprint10.1101/2024.07.02.601790v1 known lineage, version diff not audited; GHIST+ excluded",
+  "primary_task": {
+    "target": "Single-cell spatial gene-expression prediction and localization; separate spot adaptation",
+    "training_inputs": [
+      "paired H&E and subcellular SGE, segmentation-derived cell expression",
+      "scClassify/reference cell-type and neighborhood labels",
+      "optional fixed average scRNA cell-type expression profiles R",
+      "HER2ST adaptation additionally uses NuCLS/Hover-Net morphology and cell-type training supervision"
+    ],
+    "deployment_inputs": [
+      "H&E and stain normalization",
+      "optional R kept identical during training and inference",
+      "TCGA additionally uses disease-specific knowledge and checkpoint ensemble; no target spatial RNA"
+    ],
+    "native_count_equivalence": false,
+    "task_limit": "Expression is log-normalized; spot Eq14 sums cell predictions with squared spot loss Eq16. This is relevant native-support expression analogy, not a verified captured-count-mean estimator or benchmark-eligible native-count control for our task."
+  },
+  "published_comparison_roster": [
+    "ST-Net",
+    "HisToGene",
+    "GeneCodeR",
+    "DeepSpaCE",
+    "DeepPT",
+    "Hist2ST",
+    "THItoGene",
+    "iStar"
+  ],
+  "roster_evidence": "Fig3 page5 pixels show all eight. Checked Methods comparison passage details seven; THItoGene-specific implementation details not present there. BLEEP is mentioned in introduction but is not in Fig3 roster.",
+  "strongest_directly_eligible_published_comparator": {
+    "scope": "Published HER2ST all-gene PCC and SSIM",
+    "name": "ST-Net",
+    "evidence": "Author rounded scalar .14 PCC/.08 SSIM versus GHIST.16/.10; eight-method plot supports ranking. This is comparator strength within this published panel, not a proof of strongest available2025/2026 method.",
+    "other_metrics": "SVG ranking and per-gene distributions differ; no exact comparator SVG operand extracted, no invented gain."
+  },
+  "implementation_and_fairness": {
+    "positive_controls": [
+      "Authors report official repository implementations, same dataset and cross-validation splits, trained downstream models anew",
+      "HER2ST patient-grouped4fold, two train/one validation/one test",
+      "GHIST selected on validation PCC for HER2ST"
+    ],
+    "mismatches": [
+      "Architecture and encoder differ: GHIST UNet3+ initialized from scratch; ST-Net DenseNet121 and DeepPT ResNet50 ImageNet pretrained; no same-encoder comparison",
+      "NuCLS six-class segmentation/type annotations and Hover-Net pseudo masks add GHIST training information; HER2ST reference-on/off exact setting not resolved by checked published passage/current demo",
+      "GHIST spot patch center crop112 then resize256 versus original224 patches; context/input processing differs",
+      "Hist2ST channels reduced32to16 for limited compute, patch112to224 and embedding1024to2048; not unchanged official model capacity",
+      "Epoch policies differ: GHIST50, HisToGene100(final), DeepSpaCE<=50 with5epoch patience, iStar400; measured equal compute/tuning budgets not established",
+      "Paper says downstream fitting from scratch while specifically retaining ImageNet pretrained backbones; do not interpret as no pretraining"
+    ],
+    "compute_claims": "Author GHIST BreastCancer2 training<10h, RTX4090 24GB, ~21GB VRAM/~10GB RAM; TCGA92WSI inference~20h. No matched all-method walltime/accounting verified.",
+    "code_pin": "917456be305fc82e92293ea272812e79675e821c; current code only, paper-time identity not established"
+  },
+  "metric_population": {
+    "HER2ST": "36sections from8individuals;785genes after top1000HVG-per-section and expression-in>=1000spots across all sections filtering. That preprocessing uses all-section RNA; fold-only feature selection not stated.",
+    "folds": "4 patient-grouped folds, each two train/one validation/one test; image-level metric then average over individual then over gene",
+    "independent_unit": "Patient, not785genes, spots or4 folds; one source HER2ST, not a source-equal multi-source gain; patient difference uncertainty not extracted",
+    "Xenium": "Default five horizontal regions within each image; within-image folds are not independent-patient evidence. Separate BreastCancer1 held-out-from-other-breast-sections experiment exists, full patient provenance not audited.",
+    "selected_gene_metrics": "HVG/SVG selected using measured target expression; SVGSPARK-X adjustedP<.05, selected present>30of36sections, top20ranked adjustedP. Selected-gene scores do not equal all-gene prospective utility.",
+    "survival": "92TCGA HER2+ patients;3foldCV repeated100times =>300 overlapping test-set C-indices, not300independent patients. Separate outcome/application task; not native expression accuracy."
+  },
+  "achieved_increment_arithmetic": [
+    {
+      "metric": "all_gene_PCC",
+      "ghist_published_rounded_operand": 0.16,
+      "comparator": "ST-Net",
+      "comparator_published_rounded_operand": 0.14,
+      "absolute_increment": 0.01999999999999999,
+      "relative_increment_percent": 14.285714285714278,
+      "formula": "100*(GHIST-comparator)/comparator",
+      "denominator": 0.14,
+      "unit": "dimensionless Pearson r",
+      "precision_limit": "Arithmetic derived from published rounded scalar operands, not full-precision source-data recomputation.",
+      "locator": "Results GHIST outperforms existing methods on spot-based data; Fig3a-b (PDFp5/printed1904)"
+    },
+    {
+      "metric": "all_gene_SSIM",
+      "ghist_published_rounded_operand": 0.1,
+      "comparator": "ST-Net",
+      "comparator_published_rounded_operand": 0.08,
+      "absolute_increment": 0.020000000000000004,
+      "relative_increment_percent": 25.000000000000004,
+      "formula": "100*(GHIST-comparator)/comparator",
+      "denominator": 0.08,
+      "unit": "dimensionless SSIM",
+      "precision_limit": "Arithmetic derived from published rounded scalar operands, not full-precision source-data recomputation.",
+      "locator": "Results GHIST outperforms existing methods on spot-based data; Fig3a-b (PDFp5/printed1904)"
+    },
+    {
+      "metric": "all_gene_PCC",
+      "ghist_published_rounded_operand": 0.16,
+      "comparator": "DeepPT",
+      "comparator_published_rounded_operand": 0.11,
+      "absolute_increment": 0.05,
+      "relative_increment_percent": 45.45454545454545,
+      "formula": "100*(GHIST-comparator)/comparator",
+      "denominator": 0.11,
+      "unit": "dimensionless Pearson r",
+      "precision_limit": "Arithmetic derived from published rounded scalar operands, not full-precision source-data recomputation.",
+      "locator": "Results GHIST outperforms existing methods on spot-based data; Fig3a-b (PDFp5/printed1904)"
+    },
+    {
+      "metric": "all_gene_SSIM",
+      "ghist_published_rounded_operand": 0.1,
+      "comparator": "DeepPT",
+      "comparator_published_rounded_operand": 0.07,
+      "absolute_increment": 0.03,
+      "relative_increment_percent": 42.857142857142854,
+      "formula": "100*(GHIST-comparator)/comparator",
+      "denominator": 0.07,
+      "unit": "dimensionless SSIM",
+      "precision_limit": "Arithmetic derived from published rounded scalar operands, not full-precision source-data recomputation.",
+      "locator": "Results GHIST outperforms existing methods on spot-based data; Fig3a-b (PDFp5/printed1904)"
+    },
+    {
+      "metric": "survival_C_index",
+      "ghist_published_rounded_operand": 0.57,
+      "comparator": "RNA-Seq-STgene",
+      "comparator_published_rounded_operand": 0.55,
+      "absolute_increment": 0.019999999999999907,
+      "relative_increment_percent": 3.636363636363619,
+      "formula": "100*(GHIST-comparator)/comparator",
+      "denominator": 0.55,
+      "unit": "dimensionless C-index",
+      "precision_limit": "Arithmetic derived from published rounded scalar operands, not full-precision source-data recomputation.",
+      "locator": "Main Results / Fig3; survival is separate downstream task"
+    }
+  ],
+  "other_reported_metrics": {
+    "all_gene_RMSE": 0.2,
+    "SVG_RMSE": 0.22,
+    "HVG_PCC": 0.2,
+    "SVG_PCC": 0.27,
+    "HVG_SSIM": 0.17,
+    "SVG_SSIM": 0.26,
+    "limit": "GHIST-only rounded operands; no rival denominator read, hence no relative RMSE/HVG/SVG gain calculated. No PCC-to-MSE conversion."
+  },
+  "prespecified_numeric_success_threshold": {
+    "found": false,
+    "scope": "No numeric minimum effect/success bar found in read final main Results/Methods/Discussion and selected current official source; separate supplement unavailable, so this is not a statement about every unseen source.",
+    "not_success_thresholds": [
+      "achieved .16/.14 or .10/.08 increments",
+      "SVG adjustedP<.05 and sample/gene filtering",
+      "training epochs, patch sizes, checkpoint ranks and statistical P values"
+    ],
+    "project_interpretation": "GHIST demonstrates a journal publication can include a14.3%relative PCC increment over its best reported all-gene comparator,25%relative SSIM, plus distinct resolution/application capability. It does not establish a universal Nature Methods effect threshold or determine our >20%mean raw-MSE bar."
+  },
+  "adverse_and_limits": [
+    "Non-SVG/low-expression gene correlations are0to.1 in body; selected SVG r~.7 does not describe all genes.",
+    "Fig3 all-gene distributions overlap and include negative per-gene correlations; no all-patient/all-gene win follows from mean improvement.",
+    "Limited slides/cells are not interchangeable independent units; authors acknowledge small training dataset and staining sensitivity.",
+    "Cell-expression truth depends on segmentation/transcript assignment and cell-type truth on scClassify; these are estimated labels.",
+    "iStar evaluated at reduced/spot or pseudospot resolution, not direct measured single-cell superiority.",
+    "No audited numerical adverse per-patient difference or native-count MSE ranking; absence of extraction is not evidence no adverse cases."
+  ],
+  "recommendation_to_parent": "Use as Nature Methods comparator/effect-size analogy. Retain credible task-relevant primary comparator chosen before outcomes, and separate solver-specific same-forwardBP/strongMIL attribution. Do not claim weak baselines universally or automatic GHIST native-count eligibility.",
+  "access_attempts": [
+    {
+      "file": "nature_html_access_response.html",
+      "url": "https://www.nature.com/articles/s41592-025-02795-z?error=cookies_not_supported",
+      "bytes": 3038,
+      "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+      "valid_scientific_payload": false,
+      "access_result": "HTTP200 HTML access/challenge payload, not requested paper/image/PDF"
+    },
+    {
+      "file": "nature_pdf_access_response.html",
+      "url": "https://www.nature.com/articles/s41592-025-02795-z.pdf",
+      "bytes": 3038,
+      "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+      "valid_scientific_payload": false,
+      "access_result": "HTTP200 HTML access/challenge payload, not requested paper/image/PDF"
+    },
+    {
+      "file": "repo_readme.md",
+      "url": "https://raw.githubusercontent.com/SydneyBioX/GHIST/main/README.md",
+      "bytes": 1845,
+      "sha256": "79a2fdcacc2084d219be54ab789f45ffd726993265d9f5391b81505a0d79ea5b",
+      "valid_scientific_payload": true
+    },
+    {
+      "file": "repo_commit.json",
+      "url": "https://api.github.com/repos/SydneyBioX/GHIST/commits/main",
+      "bytes": 4216,
+      "sha256": "261af356d593f537cdb08400df95b5b016811358c100d1b793c6c597011090ac",
+      "valid_scientific_payload": true
+    },
+    {
+      "file": "article.xml",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12446070/fullTextXML",
+      "bytes": 359095,
+      "sha256": "54824f825512092aa0ff4cd4844c865fdf310c0ba4183ece32e5e205264cb4c8",
+      "magic": "\n<!DOCTYPE article\n  PUBLIC \"-",
+      "content_type": "application/xml",
+      "valid_scientific_payload": true
+    },
+    {
+      "file": "supplement.pdf",
+      "url": "https://static-content.springer-cdn.com/esm/art%3A10.1038%2Fs41592-025-02795-z/MediaObjects/41592_2025_2795_MOESM1_ESM.pdf",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>"
+    },
+    {
+      "file": "repo_tree.json",
+      "url": "https://api.github.com/repos/SydneyBioX/GHIST/git/trees/917456be305fc82e92293ea272812e79675e821c?recursive=1",
+      "bytes": 8588,
+      "sha256": "2320209bae95dd0a71d5aa5e3859dc2b526d0911130ce69fbcbc941b5f9565b9",
+      "magic_hex": "7b22736861223a223931373435366265",
+      "content_type": "application/json; charset=utf-8",
+      "valid_scientific_payload": true
+    },
+    {
+      "file": "supplement_media_access_response.html",
+      "url": "https://media.springernature.com/full/springer-static/esm/art%3A10.1038%2Fs41592-025-02795-z/MediaObjects/41592_2025_2795_MOESM1_ESM.pdf",
+      "bytes": 3038,
+      "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+      "magic_hex": "3c21444f43545950452068746d6c3e0a",
+      "content_type": "text/html; charset=utf-8",
+      "valid_scientific_payload": false,
+      "access_result": "HTTP200 HTML access/challenge payload, not requested paper/image/PDF"
+    },
+    {
+      "file": "fig3_media_access_response.html",
+      "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-025-02795-z/MediaObjects/41592_2025_2795_Fig3_HTML.png",
+      "bytes": 3038,
+      "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+      "magic_hex": "3c21444f43545950452068746d6c3e0a",
+      "content_type": "text/html; charset=utf-8",
+      "valid_scientific_payload": false,
+      "access_result": "HTTP200 HTML access/challenge payload, not requested paper/image/PDF"
+    },
+    {
+      "file": "article_dnb.pdf",
+      "url": "https://d-nb.info/1381949827/34",
+      "bytes": 8300992,
+      "sha256": "26eb600b12882fe22660df28d8fa13ee8f1124330778d3433c57ca29cd88d5a6",
+      "magic_hex": "255044462d312e340d25e2e3cfd30d0a",
+      "content_type": "application/pdf;charset=base64",
+      "valid_scientific_payload": true
+    },
+    {
+      "file": "article_europepmc.pdf",
+      "url": "https://europepmc.org/articles/PMC12446070?pdf=render",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "file": "supplement_pmc.pdf",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12446070/bin/41592_2025_2795_MOESM1_ESM.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "file": "model.py",
+      "url": "https://raw.githubusercontent.com/SydneyBioX/GHIST/917456be305fc82e92293ea272812e79675e821c/model/model.py",
+      "bytes": 12046,
+      "sha256": "3dce6dce0354db85337909cd535c31da3ec09a95b6c0fe9f07e4610776167604",
+      "magic_hex": "696d706f727420746f7263680d0a696d",
+      "content_type": "text/plain; charset=utf-8",
+      "valid_scientific_payload": true
+    },
+    {
+      "file": "backbone.py",
+      "url": "https://raw.githubusercontent.com/SydneyBioX/GHIST/917456be305fc82e92293ea272812e79675e821c/model/backbone.py",
+      "bytes": 13675,
+      "sha256": "24224d25c70cb0ca67bdbc740d23e69f5c594c2f89cc2097e0f67351f68c4133",
+      "magic_hex": "23202d2a2d20636f64696e673a207574",
+      "content_type": "text/plain; charset=utf-8",
+      "valid_scientific_payload": true
+    },
+    {
+      "file": "inference.py",
+      "url": "https://raw.githubusercontent.com/SydneyBioX/GHIST/917456be305fc82e92293ea272812e79675e821c/inference.py",
+      "bytes": 20339,
+      "sha256": "2865ad3fbbe7e47d28ceb5888ee0ae68246b753b14397cea71f250d678b25e33",
+      "magic_hex": "696d706f72742061726770617273650d",
+      "content_type": "text/plain; charset=utf-8",
+      "valid_scientific_payload": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "final_article_xml",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12446070/fullTextXML",
+      "local_path": "work/cross_domain_literature_20261016/v010_comparator_strength/ghist/article.xml",
+      "bytes": 359095,
+      "sha256": "54824f825512092aa0ff4cd4844c865fdf310c0ba4183ece32e5e205264cb4c8",
+      "reading_depth": "Final published original article mirrored by Europe PMC; targeted Results, Fig3 caption, Methods task/preprocessing/model/training/comparison/evaluation and Discussion read. Not a full supplementary audit."
+    },
+    {
+      "source_id": "final_article_pdf",
+      "url": "https://d-nb.info/1381949827/34",
+      "local_path": "work/cross_domain_literature_20261016/v010_comparator_strength/ghist/article_dnb.pdf",
+      "bytes": 8300992,
+      "sha256": "26eb600b12882fe22660df28d8fa13ee8f1124330778d3433c57ca29cd88d5a6",
+      "reading_depth": "Original published PDF mirror, matching final DOI/title/journal; critical page5 Fig3 and page16 equations9-18 visually inspected; other relevant Methods text crosschecked via XML/PDF text. Not every page visually read."
+    },
+    {
+      "source_id": "official_readme",
+      "url": "https://raw.githubusercontent.com/SydneyBioX/GHIST/main/README.md",
+      "local_path": "work/cross_domain_literature_20261016/v010_comparator_strength/ghist/repo_readme.md",
+      "bytes": 1845,
+      "sha256": "79a2fdcacc2084d219be54ab789f45ffd726993265d9f5391b81505a0d79ea5b",
+      "reading_depth": "Full short README read; no installation/execution."
+    },
+    {
+      "source_id": "official_model",
+      "url": "https://raw.githubusercontent.com/SydneyBioX/GHIST/917456be305fc82e92293ea272812e79675e821c/model/model.py",
+      "local_path": "work/cross_domain_literature_20261016/v010_comparator_strength/ghist/model.py",
+      "bytes": 12046,
+      "sha256": "3dce6dce0354db85337909cd535c31da3ec09a95b6c0fe9f07e4610776167604",
+      "reading_depth": "Lines1-290 read, especially Framework reference/no-reference branch, nuclei/patch pooling and composition cross-attention; remainder not audited; no imports/execution."
+    },
+    {
+      "source_id": "official_inference",
+      "url": "https://raw.githubusercontent.com/SydneyBioX/GHIST/917456be305fc82e92293ea272812e79675e821c/inference.py",
+      "local_path": "work/cross_domain_literature_20261016/v010_comparator_strength/ghist/inference.py",
+      "bytes": 20339,
+      "sha256": "2865ad3fbbe7e47d28ceb5888ee0ae68246b753b14397cea71f250d678b25e33",
+      "reading_depth": "Selected lines around reference-file loading and forwarding, predict-mode placeholder RNA and correction callsites; not full inference-path audit."
+    },
+    {
+      "source_id": "official_tree",
+      "url": "https://api.github.com/repos/SydneyBioX/GHIST/git/trees/917456be305fc82e92293ea272812e79675e821c?recursive=1",
+      "local_path": "work/cross_domain_literature_20261016/v010_comparator_strength/ghist/repo_tree.json",
+      "bytes": 8588,
+      "sha256": "2320209bae95dd0a71d5aa5e3859dc2b526d0911130ce69fbcbc941b5f9565b9",
+      "reading_depth": "Repository path inventory only."
+    },
+    {
+      "source_id": "official_commit",
+      "url": "https://api.github.com/repos/SydneyBioX/GHIST/commits/main",
+      "local_path": "work/cross_domain_literature_20261016/v010_comparator_strength/ghist/repo_commit.json",
+      "bytes": 4216,
+      "sha256": "261af356d593f537cdb08400df95b5b016811358c100d1b793c6c597011090ac",
+      "reading_depth": "Commit identity pin only; current head917456be305fc82e92293ea272812e79675e821c. Mutable README not proof of paper-time code identity."
+    },
+    {
+      "source_id": "figure_pixel_receipt",
+      "url": "https://www.nature.com/articles/s41592-025-02795-z.pdf",
+      "local_path": "work/cross_domain_literature_20261016/v010_comparator_strength/ghist/article_fig3_page5.png",
+      "bytes": 540038,
+      "sha256": "99f022b18932b675d3c32143b3a21ce07f14e1e41477a6e63c031456cdf8f5e3",
+      "reading_depth": "Locally rendered from original published PDF mirror; visual Fig3 roster/distributions/caption and quoted body scalar crosscheck."
+    },
+    {
+      "source_id": "equation_pixel_receipt",
+      "url": "https://www.nature.com/articles/s41592-025-02795-z.pdf",
+      "local_path": "work/cross_domain_literature_20261016/v010_comparator_strength/ghist/article_eq14_16_page16.png",
+      "bytes": 580914,
+      "sha256": "7fcc27217c864b53216111f50adfca51444d82a9ca0e75ab4135c51019d1c74c",
+      "reading_depth": "Locally rendered from original published PDF mirror; visual optional fixed R, reference/no-reference heads, sum-to-spot Eq14, squared losses Eq15-16 and combined loss Eq18."
+    }
+  ],
+  "operations": {
+    "author_code_executed": false,
+    "imports_instantiations_tests_fits": 0,
+    "biological_data_features_weights_outcomes_downloaded": false,
+    "biomedical_pixels_inspected": false,
+    "paper_graph_equation_pixels_inspected": [
+      "PDFp5Fig3",
+      "PDFp16Eq9-18"
+    ],
+    "children_spawned": 0,
+    "canonical_index_git_mutations": false,
+    "all_owned_writers_helpers_processes_stopped": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "virtualst.native_learner.completion_count_correction.v002",
+  "status": "COMPLETE_STOPPED",
+  "original_completion": {
+    "path": "knowledge/method_construction_20261016/he_st_native_learner_v001/completion_v001.json",
+    "bytes": 129196,
+    "sha256": "b823aeb9783f46df4389469262044580e4cf8102955413e194fe95163d35c328"
+  },
+  "original_completion_preserved": true,
+  "root_direct_learner_counter": 21,
+  "root_H_only_loader_learner_constructions": 6,
+  "root_total_NativeLearner_constructions": 27,
+  "root_fake_backbone_constructor_calls": 27,
+  "root_total_WindowEncoder_constructor_calls": 35,
+  "derivation": "Passed source paths: run001=13 direct learners+2 H-only loaded learners; run002=4 direct learners+4 loaded learners; run003=4 direct learners. Every H-only factory make_encoder also constructs an encoder, followed by load_h_only encoder construction; two frozen-control wrappers add two more. Thus 27 fake backbones,27 learners,35 encoders. The original direct counter21 excluded6 load-internal learners.",
+  "counting_rule": "Constructor calls, not scientific fitting objects; underlying fake-backbone linear initializations and total primitive execution counts remain in per-run ledgers.",
+  "root_backward_attempts": 39,
+  "root_optimizer_mutations": 3,
+  "root_accepted_BP_updates": 2,
+  "root_rolled_back_optimizer_mutations": 1,
+  "root_numeric_solve_head_primitive_calls": 1,
+  "root_numeric_scalar_root_evaluations": 7,
+  "root_numeric_CG_iterations": 7,
+  "root_numeric_accepted_bias_head_image_updates": [
+    1,
+    1,
+    1
+  ],
+  "all_final_completion_pin_rows_verified": 291,
+  "pin_mismatches": [],
+  "production_source_changes_after_seal": 0,
+  "additional_tests_model_calls_or_updates": 0,
+  "all_source_test_helpers_processes_and_record_writes_stop_after_this_correction": true,
+  "scientific_boundary": "No actual Kaiko construction/load/FW/BW or biological payload; no real card, scientific campaign, efficacy or mainline claim"
+}

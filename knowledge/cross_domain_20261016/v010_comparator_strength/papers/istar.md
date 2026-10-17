@@ -1,0 +1,41 @@
+# iSTAR: comparator strength and achieved increment audit
+
+Status: COMPLETE_STOPPED, bounded original-source audit under PLAN7.4/D217; 2026-10-17. v009 is unchanged. This note calibrates evidence, without selecting our primary comparator or releasing a fit.
+
+## What was actually compared
+
+The numerical super-resolution expression benchmark directly compares **iSTAR with XFuse**. Xenium measurements supply pseudo-Visium training counts and fine-grid evaluation truth. Breast data contain **313 genes in two consecutive sections from one patient**. Training and prediction on the same section is reconstruction; training section1 and predicting section2 from its H&E is **same-patient adjacent-section transfer**. Extended Data3 reverses the direction. Mouse brain adds **248 genes**, with one dot per gene in Extended Data8; a patient/animal replication count cannot be reconstructed from the inspected caption. Additional tissue examples establish applications, not an independent-patient expression benchmark. [Original paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC11260191/), manuscript pp3-5,10,13,18,25-26.
+
+XFuse is the sole, and hence strongest directly eligible **reported numerical expression comparator in this inspected roster**. It already combines spatial RNA and histology for super-resolution and H&E-only expression prediction; this is a relevant prior deep method, not a null or a pooled mean. [XFuse original abstract](https://www.nature.com/articles/s41587-021-01075-3), [official implementation](https://github.com/ludvb/xfuse). No field-wide strongest-baseline ranking follows from a one-method roster. Manual tissue annotations, original HER2ST spot-level TLS results and Allen atlas anatomy are reference/application comparisons; they are not additional numerical H&E expression baselines. No HisToGene/Hist2ST/ST-Net/Tangram numerical comparison appears in the inspected main Results/Methods and displayed benchmark figures. Supplement coverage remains incomplete.
+
+## Information, implementation and compute fairness
+
+Both packages are evaluated against the same Xenium-derived benchmark and resolutions. iSTAR retains local/global histology tokens plus RGB (384+192+3 channels), uses a TCGA/DINO-pretrained HIPT extractor without fine tuning, then fits a four-hidden-layer,256-wide gene decoder through spot-support supervision (pp7-8). XFuse is a different end-to-end model; the inspected paper does **not** isolate a solver effect with the same encoder/forward map, equal pretrained information, equal capacity or equal tuning/compute opportunity. Exact pretraining-patient overlap, comparator revision/configuration and tuning parity are unestablished in this read. This limits mechanism attribution; it does not prove an unfair or deliberately weak comparator.
+
+Static official iSTAR code pinned at `3cb0e5352a86df337f41c5841d0808da0003457b` is dated2024-12-20, after publication; the published experiment revision is unverified. `extract_features.py:185-230` averages16 shifted views by default, `impute.py:288-326,377-405` defaults to5 fitted states and median prediction, and `run.sh:38` specifies400epochs. Charge preprocessing, pretrained resources and all fits in a new comparison. These later-code defaults are not authenticated as the exact paper timing setup. Code was read as text only.
+
+The common-mask sum/mean result from v009 is retained: with gene range `[a,a+b]` and m positions per mask, fitting `mean(f)` to `(Y-a)/b` and exporting `(b*f+a)/m` gives spot sum `a+b*mean(f)`. This is a consistent reparameterization; no sum/mean bug is asserted. Variable supports need their own valid observation map.
+
+## Achieved effects, denominators and success bars
+
+| Evidence | Metric, unit and aggregation | What can be stated exactly |
+|---|---|---|
+| Fig.1c; Extended Data3 (pp13,25-26) | Per-gene RMSE lower is better; SSIM higher is better, on gene images standardized to[0,1]. Breast313 genes. Extended Data3 Average averages the two section metric values **for each gene**. | Authors report superiority for virtually all genes across resolutions; plots support a broad advantage. No printed aggregate RMSE/SSIM pair or mean relative accuracy percentage was recovered. Exact relative accuracy gain is **unavailable**, not0%. No plot digitization or selected-gene extrapolation. |
+| Extended Data8a (p18) | Same normalized gene-image RMSE/SSIM, all248 mouse-brain genes, separate resolutions. | Broad plotted advantage; no exact aggregate accuracy pair recovered. No pooling of genes/resolutions/species into a fabricated paper-wide percentage. |
+| Results p5; Computational efficiency p11 | End-to-end minutes for Xenium-derived breast pseudo-Visium analysis; RTX2080Ti is reported. Comparator denominator1,969min. | Printed pair iSTAR9min vs XFuse1,969min. Direct arithmetic:1,960min saved;1,969/9=218.7778x;100*(1,969-9)/1,969=99.5429% time reduction. Authors state218x / approximately200x. Rounded source times do not support extra timing precision. **This is runtime benefit, not expression accuracy.** |
+
+Methods p10 labels the error RMSE but describes a Euclidean distance after vectorization without writing the averaging factor. Exact scoring-code normalization (including1/sqrt(number of pixels)) was not authenticated. Standardization changes the estimand: these dimensionless pattern metrics do not establish raw native-count calibration. The128x enhancement is a ratio of output superpixel count to fitting spot count (p26), not128x accuracy or independent biological resolution.
+
+**No prespecified numeric efficacy threshold was found** in the inspected main Results pp2-5, Methods pp6-11 and benchmark captions. There is no evidenced20%/30% success bar, per-patient minimum or3-of4rule. The cell-type assignment threshold in Methods p9 is an annotation rule, not a method-success criterion. Publication and observed superiority cannot be converted into a prespecified threshold. This absence statement is bounded to inspected material; Supplementary Tables1-3/Figs1-24 and Reporting Summary were not fully read.
+
+## Adverse evidence and access limits
+
+The authors qualify their wins as virtually all genes; no all-gene guarantee or exact win fraction is claimed. The visual scatterplots contain near-equality cases; individual gene identities/counts and adverse effect sizes cannot be recovered exactly from the raster plots. High-resolution PCC is acknowledged to have limited discrimination in noisy sparse images (pp10-11); source references Supplementary Figs23-24, which were not inspected. Neither genes nor pixels are independent patients. Same-patient adjacent sections and finite targeted Xenium panels limit transfer and transcriptome-wide generalization.
+
+Live2026-10-17 verification succeeded on PMC and XFuse's official GitHub. Nature article/epdf requests encountered an inaccessible identity-provider redirect. PMC lists a67MB supplementary DOCX; it was **not downloaded**, per the bounded small-original-source scope. Publisher search exposes statistical source-data TXT links, but the linked data were not acquired; no exact source-data-table claim is made. No raw biological data, separate biomedical images, features, weights, project outcomes, author imports/execution, tests or fits were accessed. Only permitted source-paper pages were rendered.
+
+## D217 use
+
+iSTAR supplies a credible task-relevant prior-method comparison and a clear capability/runtime story. It supplies **no recovered exact aggregate accuracy percentage or prospective numerical success threshold**. Therefore it cannot numerically justify our30%target or strictly>20%minimum. Our primary comparator may be a credible relevant method selected prospectively; same-forward BP and strong MIL should still quantify what the proposed mechanism adds. Report the native-expression metric, comparator denominator, source-equal aggregation, all cases and dispersion separately from image-pattern and runtime effects. Final comparator/score/card remain the hub/user's decision.
+
+Source hashes, live-access outcomes, precise read depth and ALL_WRITERS_AND_PROCESSES_STOPPED receipt are in the paired literature JSON. No full-paper/supplement-complete or independent reproduction claim.

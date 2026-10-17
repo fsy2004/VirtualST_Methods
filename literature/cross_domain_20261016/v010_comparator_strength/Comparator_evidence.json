@@ -1,0 +1,383 @@
+{
+  "schema": "virtualst.primary_comparator_strength.v010",
+  "created_utc": "2026-10-17T06:10:22.911672+00:00",
+  "authority": "D217 human steering; PLAN7.4 read completely before work",
+  "owner": "01a147d4-99c8-7851-8ae1-423eb625113d",
+  "status": "COMPLETE_BOUNDED_PRIMARY_SOURCE_READING",
+  "focal_studies": [
+    {
+      "id": "istar",
+      "note": {
+        "path": "knowledge/cross_domain_20261016/v010_comparator_strength/papers/istar.md",
+        "bytes": 8230,
+        "sha256": "470c720dfe38dba9931886c0fec52650f4f5c7b2588f80140c8cb838e65c3d90"
+      },
+      "source_metadata": {
+        "path": "literature/cross_domain_20261016/v010_comparator_strength/papers/istar.json",
+        "bytes": 16297,
+        "sha256": "ff64fd82e9c118dfbded6add3046d4b59750a5120c13cd9fa4775b9b8ea19787"
+      }
+    },
+    {
+      "id": "hespotex",
+      "note": {
+        "path": "knowledge/cross_domain_20261016/v010_comparator_strength/papers/hespotex.md",
+        "bytes": 7115,
+        "sha256": "919796b45be92b82f6571649dc8d70ffcc90c1898a8aed2be3ebe91ac0c0cc4f"
+      },
+      "source_metadata": {
+        "path": "literature/cross_domain_20261016/v010_comparator_strength/papers/hespotex.json",
+        "bytes": 22469,
+        "sha256": "23c710506b4c757f0bcbb2545df89927603b856e9701216a173809f1b8f6d8be"
+      }
+    },
+    {
+      "id": "genar",
+      "note": {
+        "path": "knowledge/cross_domain_20261016/v010_comparator_strength/papers/genar.md",
+        "bytes": 7261,
+        "sha256": "491cd8932402926186bccf1717255da48c70e1f67f2f301688a3173b4f0184f3"
+      },
+      "source_metadata": {
+        "path": "literature/cross_domain_20261016/v010_comparator_strength/papers/genar.json",
+        "bytes": 37650,
+        "sha256": "99ed81ab69a214851bd7e539378999878d5cf1da5360b67e219efc56e0ed8474"
+      }
+    },
+    {
+      "id": "stflow",
+      "note": {
+        "path": "knowledge/cross_domain_20261016/v010_comparator_strength/papers/stflow.md",
+        "bytes": 4056,
+        "sha256": "a293eaabc39595b3f5a1e0696c1560bb681f9e940dd419a5609db9a80ec52883"
+      },
+      "source_metadata": {
+        "path": "literature/cross_domain_20261016/v010_comparator_strength/papers/stflow.json",
+        "bytes": 9605,
+        "sha256": "eecac81a243b19f3240aca272174afdf87bb48677058548dbd249b8d0936f198"
+      }
+    },
+    {
+      "id": "ghist",
+      "note": {
+        "path": "knowledge/cross_domain_20261016/v010_comparator_strength/papers/ghist.md",
+        "bytes": 8841,
+        "sha256": "d1268537c7d59b508c639c5286f8fa7fda28dd1b98a1c52fd362a565eb508f56"
+      },
+      "source_metadata": {
+        "path": "literature/cross_domain_20261016/v010_comparator_strength/papers/ghist.json",
+        "bytes": 21825,
+        "sha256": "48a0528189c051f37738bb5bb887cf4eaa54cfc77db7e2628884ff6abeca1637"
+      }
+    }
+  ],
+  "conclusions": [
+    "Relevant primary comparator can differ from strongest matched internal control; select prospectively and identify the claim",
+    "Source rosters include real methods/shared encoder controls; a blanket weak-baseline explanation is unsupported",
+    "Comparator and metric denominators substantially change achieved percentages within the same article",
+    "No common prospective20-30percent success threshold was located in inspected passages; access gaps remain",
+    "Human mean target around30percent/minimumstrictly>20percent is project choice, not journal-derived rule"
+  ],
+  "examples_from_rounded_primary_operands": [
+    {
+      "study": "HESpotEx",
+      "metric": "normalized-expression PCC",
+      "endpoint": "HER2",
+      "candidate": 0.322,
+      "reference": 0.251,
+      "comparator": "THItoGene",
+      "absolute_candidate_minus_reference": 0.07100000000000001,
+      "relative_improvement_percent": 28.286852589641438,
+      "lower_is_better": false,
+      "denominator": "rounded published reference operand",
+      "achieved_not_prespecified_threshold": true,
+      "raw_count_MSE_conversion": false
+    },
+    {
+      "study": "HESpotEx",
+      "metric": "normalized-expression MSE",
+      "endpoint": "HER2",
+      "candidate": 0.19,
+      "reference": 0.184,
+      "comparator": "TCGN",
+      "absolute_candidate_minus_reference": 0.006000000000000005,
+      "relative_improvement_percent": -3.260869565217394,
+      "lower_is_better": true,
+      "denominator": "rounded published reference operand",
+      "achieved_not_prespecified_threshold": true,
+      "raw_count_MSE_conversion": false
+    },
+    {
+      "study": "HESpotEx",
+      "metric": "normalized-expression MSE",
+      "endpoint": "AD",
+      "candidate": 0.078,
+      "reference": 0.195,
+      "comparator": "mclSTExp",
+      "absolute_candidate_minus_reference": -0.117,
+      "relative_improvement_percent": 60.0,
+      "lower_is_better": true,
+      "denominator": "rounded published reference operand",
+      "achieved_not_prespecified_threshold": true,
+      "raw_count_MSE_conversion": false
+    },
+    {
+      "study": "HESpotEx",
+      "metric": "normalized-expression MSE",
+      "endpoint": "LP",
+      "candidate": 0.085,
+      "reference": 0.172,
+      "comparator": "mclSTExp",
+      "absolute_candidate_minus_reference": -0.08699999999999998,
+      "relative_improvement_percent": 50.5813953488372,
+      "lower_is_better": true,
+      "denominator": "rounded published reference operand",
+      "achieved_not_prespecified_threshold": true,
+      "raw_count_MSE_conversion": false
+    },
+    {
+      "study": "HESpotEx",
+      "metric": "normalized-expression MSE",
+      "endpoint": "Psoriasis",
+      "candidate": 0.08,
+      "reference": 0.181,
+      "comparator": "mclSTExp",
+      "absolute_candidate_minus_reference": -0.10099999999999999,
+      "relative_improvement_percent": 55.80110497237569,
+      "lower_is_better": true,
+      "denominator": "rounded published reference operand",
+      "achieved_not_prespecified_threshold": true,
+      "raw_count_MSE_conversion": false
+    },
+    {
+      "study": "GenARv1",
+      "metric": "log-space PCC200",
+      "endpoint": "PRAD single test slide",
+      "candidate": 0.512,
+      "reference": 0.442,
+      "comparator": "M2OST",
+      "absolute_candidate_minus_reference": 0.07,
+      "relative_improvement_percent": 15.837104072398192,
+      "lower_is_better": false,
+      "denominator": "rounded published reference operand",
+      "achieved_not_prespecified_threshold": true,
+      "raw_count_MSE_conversion": false
+    },
+    {
+      "study": "GenARv1",
+      "metric": "log-space MSE",
+      "endpoint": "PRAD single test slide",
+      "candidate": 1.191,
+      "reference": 1.29,
+      "comparator": "M2OST",
+      "absolute_candidate_minus_reference": -0.09899999999999998,
+      "relative_improvement_percent": 7.67441860465116,
+      "lower_is_better": true,
+      "denominator": "rounded published reference operand",
+      "achieved_not_prespecified_threshold": true,
+      "raw_count_MSE_conversion": false
+    },
+    {
+      "study": "GenARv1",
+      "metric": "log-space PCC200",
+      "endpoint": "PRAD Table4",
+      "candidate": 0.512,
+      "reference": 0.383,
+      "comparator": "same-UNI simple discrete decoder",
+      "absolute_candidate_minus_reference": 0.129,
+      "relative_improvement_percent": 33.68146214099217,
+      "lower_is_better": false,
+      "denominator": "rounded published reference operand",
+      "achieved_not_prespecified_threshold": true,
+      "raw_count_MSE_conversion": false
+    },
+    {
+      "study": "GenARv1",
+      "metric": "log-space MSE",
+      "endpoint": "PRAD Table4",
+      "candidate": 1.191,
+      "reference": 1.741,
+      "comparator": "same-UNI simple discrete decoder",
+      "absolute_candidate_minus_reference": -0.55,
+      "relative_improvement_percent": 31.591039632395173,
+      "lower_is_better": true,
+      "denominator": "rounded published reference operand",
+      "achieved_not_prespecified_threshold": true,
+      "raw_count_MSE_conversion": false
+    },
+    {
+      "study": "STFlow",
+      "metric": "log1p-expression benchmark mean PCC",
+      "endpoint": "HEST Table1",
+      "candidate": 0.415,
+      "reference": 0.395,
+      "comparator": "TRIPLEX",
+      "absolute_candidate_minus_reference": 0.019999999999999962,
+      "relative_improvement_percent": 5.063291139240497,
+      "lower_is_better": false,
+      "denominator": "rounded published reference operand",
+      "achieved_not_prespecified_threshold": true,
+      "raw_count_MSE_conversion": false
+    },
+    {
+      "study": "STFlow",
+      "metric": "log1p-expression benchmark mean PCC",
+      "endpoint": "HEST Table1",
+      "candidate": 0.415,
+      "reference": 0.344,
+      "comparator": "UNI+RF70",
+      "absolute_candidate_minus_reference": 0.07100000000000001,
+      "relative_improvement_percent": 20.639534883720934,
+      "lower_is_better": false,
+      "denominator": "rounded published reference operand",
+      "achieved_not_prespecified_threshold": true,
+      "raw_count_MSE_conversion": false
+    },
+    {
+      "study": "STFlow",
+      "metric": "log1p-expression benchmark mean PCC",
+      "endpoint": "HEST Table3",
+      "candidate": 0.415,
+      "reference": 0.4,
+      "comparator": "same-UNI EGNN",
+      "absolute_candidate_minus_reference": 0.014999999999999958,
+      "relative_improvement_percent": 3.7499999999999893,
+      "lower_is_better": false,
+      "denominator": "rounded published reference operand",
+      "achieved_not_prespecified_threshold": true,
+      "raw_count_MSE_conversion": false
+    },
+    {
+      "study": "STFlow",
+      "metric": "log1p-expression benchmark mean PCC",
+      "endpoint": "HEST Table4",
+      "candidate": 0.415,
+      "reference": 0.405,
+      "comparator": "same-UNI no-flow ablation",
+      "absolute_candidate_minus_reference": 0.009999999999999953,
+      "relative_improvement_percent": 2.469135802469124,
+      "lower_is_better": false,
+      "denominator": "rounded published reference operand",
+      "achieved_not_prespecified_threshold": true,
+      "raw_count_MSE_conversion": false
+    },
+    {
+      "study": "GHIST",
+      "metric": "all-gene spot PCC",
+      "endpoint": "HER2ST",
+      "candidate": 0.16,
+      "reference": 0.14,
+      "comparator": "ST-Net",
+      "absolute_candidate_minus_reference": 0.01999999999999999,
+      "relative_improvement_percent": 14.285714285714276,
+      "lower_is_better": false,
+      "denominator": "rounded published reference operand",
+      "achieved_not_prespecified_threshold": true,
+      "raw_count_MSE_conversion": false
+    },
+    {
+      "study": "GHIST",
+      "metric": "all-gene spot SSIM",
+      "endpoint": "HER2ST",
+      "candidate": 0.1,
+      "reference": 0.08,
+      "comparator": "ST-Net",
+      "absolute_candidate_minus_reference": 0.020000000000000004,
+      "relative_improvement_percent": 25.000000000000007,
+      "lower_is_better": false,
+      "denominator": "rounded published reference operand",
+      "achieved_not_prespecified_threshold": true,
+      "raw_count_MSE_conversion": false
+    },
+    {
+      "study": "GHIST",
+      "metric": "all-gene spot PCC",
+      "endpoint": "HER2ST",
+      "candidate": 0.16,
+      "reference": 0.11,
+      "comparator": "DeepPT",
+      "absolute_candidate_minus_reference": 0.05,
+      "relative_improvement_percent": 45.45454545454546,
+      "lower_is_better": false,
+      "denominator": "rounded published reference operand",
+      "achieved_not_prespecified_threshold": true,
+      "raw_count_MSE_conversion": false
+    }
+  ],
+  "istar": {
+    "aggregate_accuracy_percent": null,
+    "reason": "Per-gene plot comparisons; exact aggregate pair not recovered",
+    "runtime_minutes": {
+      "candidate": 9,
+      "xfuse": 1969
+    },
+    "runtime_speedup": 218.77777777777777,
+    "runtime_reduction_percent": 99.54291518537329,
+    "runtime_not_accuracy": true
+  },
+  "thresholds": {
+    "project": {
+      "source": "D217 direct human",
+      "target_mean_percent": 30,
+      "minimum_mean_percent_strictly_greater_than": 20,
+      "hard3of4rule": false
+    },
+    "literature": {
+      "numeric_improvement_bar_located": false,
+      "absence_scope": "Read main/Methods/supplements or available versions only; no universal no-threshold claim",
+      "gaps": [
+        "iSTAR large supplement not downloaded",
+        "HESpotEx main Methods inaccessible",
+        "GenAR final2026 body inaccessible/v1-currentcode versions differ",
+        "GHIST supplements inaccessible"
+      ]
+    }
+  },
+  "primary_comparator_recommendation": {
+    "status": "PROPOSAL_NOT_RELEASED",
+    "tier": "Frozen pretrained local/context tokens + unrestricted support-aware multi-gene MIL native-count mean decoder",
+    "lineage": "Explicit iSTAR-inspired direct transfer with declared different encoder/score; not published-result reproduction",
+    "comparability": [
+      "same support/bag convention",
+      "same fit-defined panel/masks/patient/source roles",
+      "same permitted paired RNA",
+      "fit-only preprocessing/selection",
+      "prospective fitting opportunity and full cost ledger"
+    ],
+    "intended_claim": "whole-pipeline utility relative to declared frozen tier",
+    "explanatory_controls": [
+      "adapted unrestricted MIL",
+      "identical-forward ordinary BP"
+    ],
+    "strongest_internal_primary_success_veto": false,
+    "solver_claim": "Requires actual same-forward BP evidence; no solver-specific percentage inferred from pipeline win",
+    "external_field_tier": "TRIPLEX or explicitly adapted STFlow may add field comparison when target/info/license/compute are comparable"
+  },
+  "prospective_mean_statistic": {
+    "status": "PROPOSED_FOR_CARD_TO_CHOOSE",
+    "per_unit_MSE": "sum_observed(Y-mu)^2 / number_observed; squared count units",
+    "mean_relative_percent": "mean_u[100*(1-MSE_new,u/MSE_reference,u)]",
+    "different_alternative": "100*(1-mean_u MSE_new,u/mean_u MSE_reference,u)",
+    "no_equivalence": true,
+    "units_weights_zero_denominators": "declare before outcomes; patient/source aliases remain explicit",
+    "report": "all cases and dispersion, raw MSE and costs; no hard3of4win gate"
+  },
+  "limits": [
+    "Published outcomes not independently reproduced",
+    "No PCC/SSIM/normalized/log MSE-to-raw MSE conversion",
+    "Same adaptive HER2ST material is not final confirmation",
+    "Static code does not authenticate every formal experiment"
+  ],
+  "paper_only_arithmetic": true,
+  "scientific_fits_tests_runs": 0,
+  "primary_output": {
+    "path": "knowledge/cross_domain_20261016/v010_comparator_strength/Comparator_evidence.md",
+    "bytes": 7604,
+    "sha256": "8cd2258538f5530c5fedb602f9dc7bd493a275df057f4e88f38c59f6815fbebf"
+  },
+  "recommendation": {
+    "path": "knowledge/cross_domain_20261016/v010_comparator_strength/comparator_recommendation.md",
+    "bytes": 5332,
+    "sha256": "c8960da749dc9e89b0d63ccf95df2c238218e67bde7133f1c1de6c7b5befd439"
+  }
+}

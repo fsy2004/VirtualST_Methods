@@ -4,18 +4,21 @@ Develop a substantial, reproducible improvement in H&E-to-spatial gene expressio
 using public existing data and rented computation. Known methods are eligible
 starting points. Final scientific mainline remains the user's decision.
 
-## Current research entry / D215, PLAN7.2, 2026-10-17
+## Current research entry / D218, PLAN7.5, 2026-10-17
 
-The native-expression source and ONE constructed packet are complete, with
-independent numerical and saved-metric checks. Both unpooled image learners fit
-the expected pixel law; GEM has no advantage over matched BP and remains
-nonstationary. A separate status-only wrapper repairs deadline/history reporting.
-One actual-weight token/native-score probe passed with synthetic inputs and zero
-optimizer updates. Global image-bag geometry passed14synthetic checks; complete
-count-scale solver mathematics is pending independent intake. Next is a global
-native learner and a separately prospective real card. Distinguish
-implementation, finite optimization, representation and task/measurement limits.
-The current evidence does not establish a stable large H&E-to-expression gain.
+Global native learner, observed CPU64 head solver and common fit-mean initializer
+are accepted under constructed fidelity checks and independent gradient/persistence
+intake. New actual-CUDA/global feasibility and real prediction benefit remain
+unmeasured. Frozen measure/status/token/geometry results and adverse history are
+unchanged. Root source receipts are in knowledge/research_hub_20261016.
+
+V010 original-paper comparator reading supports a credible prospectively fixed
+comparison tier; no common journal30percent cutoff was established. The user's
+mean target30percent/strict>20minimum and no3of4hardgate govern the separate
+HE_ST_NATIVE_ENGINEERING_20261017 protocol/config PROPOSAL. Primary reference is
+frozen retained-token unrestricted MIL; BP/adaptedMIL explain mechanisms without
+an automatic strongest-internal primary veto. Concrete host/launcher/input+source
+freeze and NEW global CUDA stage precede realRNA; no actual fit is released here.
 
 Use [PLAN.md](PLAN.md) as the sole active layered plan, [STATE.md](STATE.md) for
 actual status, and [the role registry](coordination/research_hub_20261016/thread_registry.json)

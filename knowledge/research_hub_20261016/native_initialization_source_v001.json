@@ -1,0 +1,17 @@
+{
+  "schema": "virtualst.root_native_initialization_source.v001",
+  "status": "COMPLETE_SOURCE_STOPPED_6_LITERAL_CHECKS_PASS",
+  "purpose": "Align initial count scale across profile and unrestricted families before a prospective real comparison",
+  "source": {"path": "src/virtualst/he_st_native_initialization_v001.py", "bytes": 4216, "sha256": "fe9c2039a1e5747cd2edae987f57eb46410cad61db1e3e5a9f15ac1172c49663"},
+  "tests": {"path": "tests/he_st_native_initialization_v001/test_initialization.py", "bytes": 3549, "sha256": "36b9145d09399c6e6afc22d4e9b59e31397f0a8412aa2b06b32e527830694306"},
+  "invocations": 1, "tests_passed": 6, "outer_seconds": 8.870258499999181,
+  "reference": "work/research_hub_20261016/native_initialization_check01/invocation.json",
+  "construction": "q=fit_gene_mean+epsilon; profile amplitude=sum q, unequal fixed gates pi and positive unequal B with pi B=q/sum q; unrestricted decoder bias=log q; all nonconstant terminal coefficients zero",
+  "semantics": "Same constant atomic/native mean under shared A at initialization. Preserve private RNG and CPU64, validate all values before mutation. Capture original ridge anchors AFTER initialization.",
+  "epsilon_is_initialization_only": true,
+  "caller_obligation": "Array-only function cannot prove fit patient/source ancestry; prospective loader must supply fitting-only ordered panel summaries",
+  "encoder_nn_Module_optimizer_constructions": 0,
+  "scientific_or_neural_fits": 0,
+  "biological_file_reads": 0,
+  "old_source_or_default_constructor_changes": 0
+}

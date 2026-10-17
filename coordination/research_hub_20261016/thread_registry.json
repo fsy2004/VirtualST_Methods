@@ -12,7 +12,7 @@
     "title": "VirtualST 方法 V012：真实 token 接入与一次探针",
     "canonical_write_stop": "ACKNOWLEDGED_NO_CANONICAL_WRITE_BY_V008",
     "acknowledgement_utc": "2026-10-16T15:33:23.275081+00:00",
-    "status": "COMPLETE_STOPPED_TOKEN_PROBE01_PASS_STANDBY",
+    "status": "COMPLETE_STOPPED_GLOBAL_NATIVE_SOURCE_ACCEPTED_STANDBY",
     "disjoint_pending_files": [],
     "scope": [
       "knowledge/method_construction_20261016/**",
@@ -76,7 +76,7 @@
     "query_pilot_source_state": "FROZEN_AFTER_CLI_FIX_V002; oldexecutedarchivepreserved",
     "frozen_query_sampling_completion": "knowledge/method_construction_20261016/query_sampling_v001/completion_v001.json",
     "sampling_hub_intake": "knowledge/research_hub_20261016/query_sampling_intake_v007.json",
-    "source_writers": "ALL_SOURCE_TEST_WORK_KNOWLEDGE_HELPERS_AND_RUNS_STOPPED",
+    "source_writers": "ALL_NEW_AND_OLD_SOURCE_HELPERS_PROCESSES_STOPPED",
     "runtime_fix_completion": "knowledge/method_construction_20261016/query_sampling_v001/runtime_fix_v002/completion.json",
     "runtime_fix_hub_intake": "knowledge/research_hub_20261016/sampling_runtime_fix_intake_v001.json",
     "joint_components_completion": "knowledge/method_construction_20261016/query_joint_design_v001/completion_components_v001.json",
@@ -126,14 +126,19 @@
       "work/method_construction_20261016/he_st_tokens_v001/"
     ],
     "token_completion": "knowledge/method_construction_20261016/he_st_tokens_v001/completion_v001.json",
-    "token_completion_sha256": "dac2f881ac81fcb6a9637dc8f479910fffe097d818d214247d481c1363579a40"
+    "token_completion_sha256": "dac2f881ac81fcb6a9637dc8f479910fffe097d818d214247d481c1363579a40",
+    "he_st_global_source_slice": "coordination/research_hub_20261016/HE_ST_GLOBAL_NATIVE_SOURCE_SLICE_v001.md",
+    "immutable_token_source_intake": "knowledge/research_hub_20261016/he_st_tokens_source_intake_v001.json",
+    "global_native_completion": "knowledge/method_construction_20261016/he_st_native_learner_v001/completion_v001.json",
+    "global_native_count_supplement": "knowledge/method_construction_20261016/he_st_native_learner_v001/completion_counts_v002.json",
+    "global_native_hub_intake": "knowledge/research_hub_20261016/global_native_source_intake_v001.json"
   },
   "literature_worker": {
     "thread_id": "01a147d4-99c8-7851-8ae1-423eb625113d",
     "host": "local",
     "scope_spec": "coordination/research_hub_20261016/LITERATURE_WORKER.md",
     "title": "VirtualST 文献 V003：H&E-to-ST 原始方法整合",
-    "status": "V009_FROZEN_ROOT_INTAKE_ACCEPTED_STANDBY_ALL_WRITERS_STOPPED",
+    "status": "V010_FROZEN_ROOT_ACCEPTED_STANDBY_ALL_WRITERS_STOPPED",
     "scope": [
       "literature/cross_domain_20261016/**",
       "knowledge/cross_domain_20261016/**",
@@ -161,27 +166,30 @@
     "frozen_relative_feasibility_manifest": "literature/cross_domain_20261016/v008_relative_moment_feasibility/packet_manifest.json",
     "relative_feasibility_hub_intake": "knowledge/research_hub_20261016/relative_feasibility_intake_v008.json",
     "reanchor_completion": "knowledge/cross_domain_20261016/v009_he_st_reanchor/completion_v003.json",
-    "reanchor_hub_intake": "knowledge/research_hub_20261016/he_st_reanchor_intake_v001.json"
+    "reanchor_hub_intake": "knowledge/research_hub_20261016/he_st_reanchor_intake_v001.json",
+    "new_scientific_fit_released": false,
+    "v010_completion": "knowledge/cross_domain_20261016/v010_comparator_strength/completion_v010.json",
+    "v010_hub_intake": "knowledge/research_hub_20261016/comparator_strength_intake_v001.json"
   },
   "central_hub": {
-    "thread_id": "01a147f2-e8ed-7771-9a60-e5eb09784f73",
+    "thread_id": "01a1484e-c96c-73a1-9d01-4c4e7e88d6a1",
     "host": "local",
     "scope_spec": "coordination/research_hub_20261016/HUB_BOOTSTRAP.md",
-    "canonical_ownership": "SOLE_HUB_PREDECESSOR_STOPPED_AFTER_FINAL_REGISTRATION",
-    "title": "VirtualST 项目中枢 V007：H&E 原生表达算法推进",
+    "canonical_ownership": "SOLE_HUB_PREDECESSOR_ALL_CANONICAL_INDEX_GIT_STOPPED",
+    "title": "VirtualST 项目中枢 V008：全局原生表达学习算法",
     "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_FINAL_IDENTITY_ACK",
-    "accepted_utc": "2026-10-17T03:42:12.926206+00:00",
+    "accepted_utc": "2026-10-17T05:26:10.396061+00:00",
     "decision": "D181",
-    "latest_decision": "D215",
-    "continuation_receipt": "manifests/continuation_20261017_hub_v006.json",
-    "predecessor_thread_id": "01a14784-1d93-74f1-9b5a-ac318438db72",
-    "predecessor_canonical_writes": "STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
+    "latest_decision": "D218",
+    "continuation_receipt": "manifests/continuation_20261017_hub_v007.json",
+    "predecessor_thread_id": "01a147f2-e8ed-7771-9a60-e5eb09784f73",
+    "predecessor_canonical_writes": "ALL_STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
     "actual_run_ownership": {
       "release": "manifests/query_pilot_development_20261017_release_v001.json",
       "output_dir": "work/method_construction_20261016/query_pilot_v001/actual_run01",
       "status": "NUMERICAL_COMPLETE_INDEPENDENTLY_VERIFIED_CLI_EXIT1_PRESERVED"
     },
-    "registered_utc": "2026-10-17T03:42:12.926206+00:00",
+    "registered_utc": "2026-10-17T05:26:10.396061+00:00",
     "actual_sampling_run_ownership": {
       "release": "manifests/query_sampling_development_20261017_release_v001.json",
       "config_sha256": "4ba3ed3265a68d712552d1b531e5e303edd7c4561b33dda8668bc05645fa6263",
@@ -388,23 +396,23 @@
       "status": "FROZEN34PINS_SOURCE_CONTRACT_ACCEPTED"
     }
   ],
-  "last_hub_reconciled_utc": "2026-10-17T05:17:47.919130+00:00",
+  "last_hub_reconciled_utc": "2026-10-17T05:26:10.396061+00:00",
   "latest_private_sync": {
-    "schema": "virtualst.private_sync.v018",
-    "created_utc": "2026-10-17T04:25:02.697313+00:00",
+    "schema": "virtualst.private_sync.v019",
+    "created_utc": "2026-10-17T05:20:18.499923+00:00",
     "status": "VERIFIED_EXACT_COMMIT_TREE_VIA_GIT_DATABASE_API",
     "repository": "fsy2004/VirtualST_Methods",
     "private": true,
-    "commit": "5ed96c9bcdd7cb4c6bd3e5e97484aea203f0fbaa",
-    "tree": "5a744aa5c600a413a3b1efb28e286c10917f7e3b",
-    "parent": "15296ec2c6e330793cc520f0368f31940a1c4480",
-    "file_count": 49,
-    "working_payload_bytes": 1011840,
-    "new_unique_blobs_verified": 49,
+    "commit": "b47db1745c9a48cfc111e3e1d2d31529bf6a1147",
+    "tree": "7113f84fa3a9c1c84c86b4db52c7994c2fa6ad77",
+    "parent": "5ed96c9bcdd7cb4c6bd3e5e97484aea203f0fbaa",
+    "file_count": 54,
+    "working_payload_bytes": 1161649,
+    "new_unique_blobs_verified": 54,
     "transport": "Exact Git Database objects + forcefalse fast-forward ref; prior HTTPS reset history retained in v008",
     "source": "All uploaded payloads read from immutable local commit objects; active worktree excluded",
-    "remote_tip": "5ed96c9bcdd7cb4c6bd3e5e97484aea203f0fbaa",
-    "remote_tree": "5a744aa5c600a413a3b1efb28e286c10917f7e3b",
+    "remote_tip": "b47db1745c9a48cfc111e3e1d2d31529bf6a1147",
+    "remote_tree": "7113f84fa3a9c1c84c86b4db52c7994c2fa6ad77",
     "force": false
   },
   "hub_role_history": [
@@ -449,6 +457,13 @@
       "status": "STOPPED_CANONICAL_INDEX_GIT_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
       "replaced_by": "01a147f2-e8ed-7771-9a60-e5eb09784f73",
       "receipt": "manifests/continuation_20261017_hub_v006.json"
+    },
+    {
+      "thread_id": "01a147f2-e8ed-7771-9a60-e5eb09784f73",
+      "status": "ALL_CANONICAL_INDEX_GIT_WRITES_STOPPED_AFTER_FINAL_HUB007_REGISTRATION",
+      "replaced_by": "01a1484e-c96c-73a1-9d01-4c4e7e88d6a1",
+      "receipt": "manifests/continuation_20261017_hub_v007.json",
+      "registered_utc": "2026-10-17T05:26:10.396061+00:00"
     }
   ],
   "continuing_user_authority_20261017": {
@@ -463,7 +478,7 @@
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST 方法研究",
     "kind": "custom_sidebar_section",
-    "verified_items": 36,
+    "verified_items": 37,
     "saved_local_project_registered": false,
     "literature_v002_membership_verified": true,
     "hub_v003_membership_verified": true,
@@ -474,7 +489,8 @@
     "method_v011_membership_verified": true,
     "literature_v003_membership_verified": true,
     "hub_v007_membership_verified": true,
-    "method_v012_membership_verified": true
+    "method_v012_membership_verified": true,
+    "hub_v008_membership_verified": true
   },
   "literature_role_history": [
     {
@@ -712,7 +728,7 @@
     },
     "/root/native_count_solver_construction": {
       "requested_model": "gpt-6-astra/ultra",
-      "status": "COMPLETE_STOPPED_PINS_VERIFIED_FULL_ROOT_MATH_INTAKE_PENDING",
+      "status": "COMPLETE_STOPPED_FULL_MATH_ACCEPTED_D216",
       "scope": [
         "knowledge/research_hub_20261016/native_solver_count_scale_v001.md",
         "knowledge/research_hub_20261016/native_solver_count_scale_v001.json",
@@ -733,11 +749,12 @@
         }
       ],
       "children_status": "curvature_audit_COMPLETE_STOPPED",
-      "no_additional_source_data_model_fit": true
+      "no_additional_source_data_model_fit": true,
+      "hub_intake": "knowledge/research_hub_20261016/native_solver_math_intake_v001.json"
     },
     "/root/token_integration_map": {
       "requested_model": "gpt-6.1-sol/ultra",
-      "status": "COMPLETE_STOPPED_SYNTHETIC_GEOMETRY_PINS_VERIFIED_SOURCE_INTAKE_PENDING",
+      "status": "COMPLETE_STOPPED_FROZEN_GEOMETRY_SOURCE_ACCEPTED_D216",
       "scope": [
         "src/virtualst/he_st_native_geometry_v001/",
         "tests/he_st_native_geometry_v001/",
@@ -754,18 +771,74 @@
         "sha256": "08db9dc6f6581bbc2e4eccfd960c493dfdc8358804ef6d7505b4b1e924f99350"
       },
       "all_helpers_processes_stopped": true,
-      "root_transfer_intake": "knowledge/research_hub_20261016/he_st_native_geometry_transfer_v001.json"
+      "root_transfer_intake": "knowledge/research_hub_20261016/he_st_native_geometry_transfer_v001.json",
+      "source_hub_intake": "knowledge/research_hub_20261016/he_st_native_geometry_source_intake_v001.json"
+    },
+    "/root/token_source_intake": {
+      "requested_model": "gpt-6.1-sol/ultra",
+      "status": "COMPLETE_STOPPED_SOURCE_ACCEPTED_NO_EXECUTION",
+      "scope": [],
+      "purpose": "Complete immutable token probe/controller source intake",
+      "file_writes": false,
+      "models_or_numeric_runs": false
+    },
+    "/root/geometry_source_intake": {
+      "requested_model": "gpt-6.1-sol/ultra",
+      "status": "COMPLETE_STOPPED_SOURCE_ACCEPTED_NO_EXECUTION",
+      "scope": [],
+      "purpose": "Independent geometry/test static and literal intake",
+      "file_writes": false,
+      "models_or_numeric_runs": false,
+      "new_readonly_followup": {
+        "status": "COMPLETE_STOPPED_FINAL_PINS_NO_BLOCKERS",
+        "scope": [
+          "src/virtualst/he_st_native_learner_v001/persistence.py",
+          "tests/he_st_native_learner_v001/test_persistence.py"
+        ],
+        "writes_imports_tests_runs": false,
+        "purpose": "Independent H-only/new-input/bounds/CPU64/resume source review; reconcile final source pins before STOP"
+      }
+    },
+    "/root/native_solver_source": {
+      "requested_model": "gpt-6.1-sol/ultra",
+      "status": "COMPLETE_STOPPED_SOURCE_ACCEPTED_33CHECKS_PLUS_ROOT_LITERAL",
+      "scope": [
+        "src/virtualst/he_st_native_solver_v001/",
+        "tests/he_st_native_solver_v001/",
+        "knowledge/method_construction_20261016/he_st_native_solver_v001/",
+        "work/method_construction_20261016/he_st_native_solver_v001/"
+      ],
+      "contract": "coordination/research_hub_20261016/HE_ST_GLOBAL_NATIVE_SOURCE_SLICE_v001.md",
+      "biological_payload_or_fit": false,
+      "completion": "knowledge/method_construction_20261016/he_st_native_solver_v001/completion_v001.json",
+      "completion_sha256": "b2e18328ca7cd40dbe85eda110b70910cd09e8260d747a536a99a21aa81a90ff",
+      "hub_intake": "knowledge/research_hub_20261016/native_solver_source_intake_v001.json",
+      "all_helpers_processes_stopped": true
+    },
+    "root_native_initialization": {
+      "status": "COMPLETE_STOPPED_6_LITERAL_CHECKS_PASS",
+      "scope": [
+        "src/virtualst/he_st_native_initialization_v001.py",
+        "tests/he_st_native_initialization_v001/",
+        "work/research_hub_20261016/native_initialization_check01/"
+      ],
+      "purpose": "Fit-only common mean initialization; align count scale with unequal profiles/gates, no targets changed or biological file reads",
+      "actual_models_or_fits": false,
+      "completion": "knowledge/research_hub_20261016/native_initialization_source_v001.json"
     }
   },
   "pending_hub_continuation": {
     "event": "HUB_V007_20261017_OBSERVED_AUTOMATIC_COMPACTION",
     "receipt": "manifests/continuation_20261017_hub_v007.json",
-    "child_created": false,
+    "child_created": true,
     "predecessor": "01a147f2-e8ed-7771-9a60-e5eb09784f73",
-    "status": "HANDOFF_VERIFIED_ALL_WRITERS_STOPPED_READY_TO_CREATE",
+    "status": "READY_REGISTERED_PREDECESSOR_FINAL_WRITES_COMPLETE",
     "scientific_job_pending": false,
     "method_worker_preserved_stopped": "01a1482b-d9a9-7ec3-b72a-8cc1aa1377b2",
-    "literature_worker_preserved_standby": "01a147d4-99c8-7851-8ae1-423eb625113d"
+    "literature_worker_preserved_standby": "01a147d4-99c8-7851-8ae1-423eb625113d",
+    "ready_child_thread": "01a1484e-c96c-73a1-9d01-4c4e7e88d6a1",
+    "registered_utc": "2026-10-17T05:26:10.396061+00:00",
+    "child_readonly_recovery_ack_received": true
   },
   "method_role_history": [
     {
@@ -823,5 +896,13 @@
     "registered_utc": "2026-10-17T04:49:28.663214+00:00",
     "final_receipt_sha256": "18888913a53bc31dba8119ed852a43357f2f14056bdc3fddbe25a575cb6384a1",
     "activated_utc": "2026-10-17T04:51:17.844525+00:00"
-  }
+  },
+  "current_native_card": {
+    "protocol": "protocols/HE_ST_NATIVE_ENGINEERING_20261017_v001.md",
+    "proposal": "experiments/HE_ST_NATIVE_ENGINEERING_20261017/proposal_config_v001.json",
+    "status": "PROPOSAL_ONLY_NOT_FROZEN_OR_RELEASED",
+    "scientific_fit_released": false
+  },
+  "current_round_scientific_calls": 0,
+  "current_round_scientific_fit_release": false
 }

@@ -1,6 +1,6 @@
 # VirtualST operating rules
 
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a147f2-e8ed-7771-9a60-e5eb09784f73 under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a1484e-c96c-73a1-9d01-4c4e7e88d6a1 under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
 
 ## Recover the mainline
 
@@ -275,3 +275,21 @@ GPU32 features->CPU64 affine/profile head. Full critical math intake precedes ad
 NEW actual HUB007 transfer follows manifests/continuation_20261017_hub_v007.json;
 one successor, same workers/repo; eventcount7/next project review10. Older events
 do not trigger successors. Preserve STOP states and exact pending implementation.
+
+D215 HUB007 final registration: solehub V008 01a1484e-c96c-73a1-9d01-4c4e7e88d6a1;
+predecessor V00701a147f2-e8ed-7771-9a60-e5eb09784f73 ALL canonical/index/Git writes STOPPED.
+METHODV012/LITERATUREV003 preserved stopped/standby,37sidebaritems/membership
+verified. Native token/geometry results frozen; full count-solver/source intake
+pending. Follow continuation_20261017_hub_v007.json; no duplicate successor.
+
+D218 current source accepted: global_native_source_intake_v001.json and
+native_solver_source_intake_v001.json govern NEW frozen global learner/numeric
+packages; no actual newCUDAglobal/real benefit follows from CPU fake checks.
+Use common fit-only initialization before capturing original ridge anchors.
+D217 user: mean near30percent,strictly>20minimum; no3/4hardgate or mandatory
+strongest-internal primary veto. Current proposed credible tier/card in PLAN;
+retain BP/MIL attribution and allcase results, never change comparator postoutcome.
+Streaming lesson: full validation at controlled-pass boundaries plus bounded
+per-window checks; avoid quadratic cache scans/whole-image FP32 render perwindow.
+After deadline retain latestaccepted state and label missing diagnostics; do not
+add fresh costly passes merely to finish a report. Exact current scopes=registry.

@@ -1,0 +1,186 @@
+"""Root-owned invented runner -> independent verifier check; no learning or payload I/O.
+
+Every invocation creates a NEW attempt directory and preserves its exact sources,
+failure, events and outputs. All input placeholders are handwritten here. This
+checks sequencing/serialization only; it never constructs an image model.
+"""
+import argparse
+import hashlib
+import importlib.util
+import json
+from pathlib import Path
+from types import SimpleNamespace
+import time
+
+import numpy as np
+
+from virtualst.he_st_native_execution_v001.card import prepare_card, validate_release
+from virtualst.he_st_native_execution_v001.contracts import ARM_IDS, FIT_CASES, SCORE_CASES
+from virtualst.he_st_native_execution_v001.runner import run_pipeline
+
+
+ROOT = Path(__file__).resolve().parents[4]
+
+
+def digest(value):
+    return hashlib.sha256(json.dumps(value, sort_keys=True, separators=(',', ':'),
+                                    allow_nan=False).encode()).hexdigest()
+
+
+def write(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open('x', encoding='utf-8') as stream:
+        json.dump(value, stream, indent=2, allow_nan=False)
+        stream.write('\n')
+
+
+def pin(path):
+    value = path.read_bytes()
+    return dict(path=path.relative_to(ROOT).as_posix(), bytes=len(value),
+                sha256=hashlib.sha256(value).hexdigest())
+
+
+class RootLiteralBackend:
+    constructed_backend = True
+
+    def __init__(self):
+        self.calls = []
+
+    def cuda_interface(self, permit, output, ledger):
+        self.calls.append(('synthetic_stage_stub',))
+        ledger.add('constructed_cuda_calls')
+        return dict(status='PASS', mode='constructed', model_loads=0,
+                    optimizer_updates=0, biological_RNA_reads=0)
+
+    def load_fitting(self, permit, ledger):
+        self.calls.append(('fit_summary',))
+        ledger.add('constructed_fit_contexts')
+        return SimpleNamespace(summary=dict(case_ids=list(FIT_CASES),
+            kind='root_literal_no_learning', optimizer_updates=0, actual_data=False))
+
+    def fit(self, arm, context, permit, output, ledger):
+        arm_id = arm['id']
+        self.calls.append(('fit_state', arm_id))
+        ledger.add('constructed_fit_stubs')
+        directory = Path(output) / 'deployment' / arm_id
+        write(directory / 'literal_state.json', dict(
+            schema='virtualst.native_execution_stub_model.v001',
+            kind='handwritten_constructed_state', card_id=permit.card_id,
+            arm_id=arm_id, values=[.25,.5,1.], optimizer_updates=0))
+        return dict(artifact_dir=directory, status='MAX_STEPS', state_valid=True,
+                    details=dict(constructed=True, optimizer_updates=0,
+                                 latest_accepted_state_retained=True))
+
+    def close_fitting(self, context):
+        self.calls.append(('fit_context_closed',))
+
+    def metadata(self, case_id, permit):
+        case = permit.case(case_id)
+        genes = permit.card['panel']['gene_ids']
+        return dict(source_key=case['source_key'], support_ids=['1x1','2x1'], gene_ids=genes,
+            input_identity=digest(dict(card_id=permit.card_id, case=case,
+                panel_identity=permit.card['panel']['identity'], gene_ids=genes)),
+            image_identity=digest(['root_literal_rgb',case_id]),
+            geometry_identity=digest(['root_literal_geometry',case_id]),
+            neighbor_pairs=[] if case_id=='E1' else [[0,1]])
+
+    def predict(self, arm, model_result, case_id, permit, output, ledger):
+        self.calls.append(('H_only_prediction', arm['id'], case_id))
+        ledger.add('constructed_prediction_stubs')
+        # Fixed handwritten values, no trained object, optimizer or fitted state.
+        offset = (.25,.5,1.,2.,3.)[ARM_IDS.index(arm['id'])]
+        mean = np.full((2,3), offset, dtype=np.float64)
+        return dict(mean=mean, **self.metadata(case_id, permit))
+
+    def load_held(self, case_id, metadata, permit, gate, ledger):
+        gate.consume(permit.card_id, case_id)
+        self.calls.append(('literal_truth',case_id))
+        ledger.add('constructed_held_intakes')
+        Y = np.array([[0.,2.,np.nan],[1.,4.,8.]], dtype=np.float64)
+        value = self.metadata(case_id, permit)
+        value.pop('neighbor_pairs')
+        return SimpleNamespace(Y=Y, M=~np.isnan(Y), case_id=case_id,
+                               count_identity=digest(['root_literal_truth',case_id]), **value)
+
+    def close(self):
+        self.calls.append(('closed',))
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--attempt', required=True)
+    args = parser.parse_args()
+    if not args.attempt.isidentifier():
+        raise ValueError('simple unique attempt name required')
+    attempt = Path(__file__).parent / args.attempt
+    attempt.mkdir(exist_ok=False)
+    started = time.monotonic()
+    sources = [ROOT/'src/virtualst/he_st_native_scoring_v001.py',
+               ROOT/'tools/research_hub_20261016/verify_native_execution_v001.py',
+               Path(__file__).resolve()]
+    sources += sorted((ROOT/'src/virtualst/he_st_native_execution_v001').glob('*.py'))
+    snapshots = attempt/'source_snapshot'
+    snapshots.mkdir()
+    for index, source in enumerate(sources):
+        (snapshots/(str(index)+'_'+source.name)).write_bytes(source.read_bytes())
+    write(attempt/'executed_source_pins.json',[pin(source) for source in sources])
+    cases = []
+    for case_id in FIT_CASES+SCORE_CASES:
+        case = dict(case_id=case_id,role='fit' if case_id in FIT_CASES else 'score',
+                    source_key='ROOT_LITERAL_'+case_id,width=4,height=3,window_side=2,
+                    orientation=1,expected_support_count=2,selection_rows=2)
+        for kind in ('image','selection','counts'):
+            path = attempt/'inputs'/(case_id+'_'+kind+'.bin')
+            path.parent.mkdir(exist_ok=True)
+            with path.open('xb') as stream:
+                stream.write(('root handwritten placeholder '+case_id+' '+kind).encode())
+            case[kind] = pin(path)
+        cases.append(case)
+    families = ('mil','mil','mil','profile','profile')
+    proposal = dict(data_roles=dict(fitting=list(FIT_CASES),adaptive_scoring=list(SCORE_CASES)),
+        arms=[dict(id=arm,arm=family,adapt_late=index>=2,
+                   token_retention='cls_broadcast' if index==0 else 'patch')
+              for index,(arm,family) in enumerate(zip(ARM_IDS,families))],
+        primary=dict(target_percent=30,minimum_useful_percent_strictly_greater_than=20,
+                     hard_case_win_requirement=None,strongest_internal_primary_veto=False))
+    proposal_path = attempt/'proposal.json'
+    manifest_path = attempt/'fixture_manifest.json'
+    card_path = attempt/'prepared_card.json'
+    release_path = attempt/'fixture_release.json'
+    write(proposal_path,proposal)
+    write(manifest_path,dict(fixture_root=attempt.relative_to(ROOT).as_posix(),
+        panel=dict(gene_ids=['g_zero','g_partial','g_large']),cases=cases,
+        assay='handwritten_count_fixture',support='root_literal_native_bag'))
+    card = prepare_card(ROOT,proposal_path,card_path,mode='fixture',fixture_manifest=manifest_path)
+    if card['needs']:
+        raise AssertionError(card['needs'])
+    write(release_path,dict(schema='virtualst.native_execution_release.v001',mode='fixture',
+        backend_kind='constructed',card_id=card['card_id'],card_file_sha256=pin(card_path)['sha256'],
+        source_digest=card['source_digest'],allowed_stages=['cuda_interface','fit_predict_score']))
+    permit = validate_release(ROOT,card_path,release_path,stage='cuda_interface',backend_kind='constructed')
+    backend = RootLiteralBackend()
+    result = run_pipeline(permit,backend)
+    fit = [i for i,call in enumerate(backend.calls) if call[0]=='fit_state']
+    predictions = [i for i,call in enumerate(backend.calls) if call[0]=='H_only_prediction']
+    held = [i for i,call in enumerate(backend.calls) if call[0]=='literal_truth']
+    assert len(fit)==5 and len(predictions)==20 and len(held)==4
+    assert max(fit)<min(predictions) and max(predictions)<min(held)
+    # Any verifier reopen of original inputs now fails, even for these placeholders.
+    for case in cases:
+        Path(ROOT/case['counts']['path']).rename(ROOT/(case['counts']['path']+'.not_for_verifier'))
+    checker = ROOT/'tools/research_hub_20261016/verify_native_execution_v001.py'
+    spec = importlib.util.spec_from_file_location('root_native_checker',checker)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    report = module.verify_run(ROOT/card['output_relative'],expected_card=card_path,
+                               mode='constructed_fixture')
+    write(attempt/'root_check_report.json',dict(status='PASS',constructed_only=True,
+        executed_source_pins=[pin(p) for p in sources],pipeline_status=result['status'],
+        checker=report,calls=backend.calls,original_count_reopen_possible=False,
+        optimizer_updates=0,models_or_actual_payload_reads=0,
+        outer_seconds=time.monotonic()-started))
+    print(json.dumps(dict(status='PASS',report=str(attempt/'root_check_report.json'))))
+
+
+if __name__=='__main__':
+    main()

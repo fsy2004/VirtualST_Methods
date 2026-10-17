@@ -1,0 +1,125 @@
+{
+  "schema": "virtualst.native_scoring.source.v001",
+  "status": "SOURCE_READY_9_PRIOR_VERSION_CHECKS_PLUS_1_TARGETED_EMPTY_GRAPH_CHECK",
+  "pins": [
+    {
+      "path": "src/virtualst/he_st_native_scoring_v001.py",
+      "bytes": 17637,
+      "sha256": "26d77d64ee04685ccc8fb90506f11d72331f0c831a9fcc553f52ad5b5a7d892d"
+    },
+    {
+      "path": "tests/he_st_native_scoring_v001/test_scoring.py",
+      "bytes": 6399,
+      "sha256": "61325d89925172135c7a38768d98eebbe0305013fa5f0981a0a9f5f41d079eb2"
+    }
+  ],
+  "checks": [
+    {
+      "invocation": "check01",
+      "exit_code": 1,
+      "outer_seconds": 1.9371951,
+      "tests": 8,
+      "pins": [
+        {
+          "path": "work/research_hub_20261016/native_scoring_v001/check01/he_st_native_scoring_v001.py",
+          "bytes": 13762,
+          "sha256": "18721f6f7cd4d8efbe2240d3765181476983b88bc1d7ad51d5300331dafa90b1"
+        },
+        {
+          "path": "work/research_hub_20261016/native_scoring_v001/check01/test_scoring.py",
+          "bytes": 5334,
+          "sha256": "09e2f3d62069a1216b9f038e8e27e6c166c472f44a9a0523a624849b5b4eceaf"
+        },
+        {
+          "path": "work/research_hub_20261016/native_scoring_v001/check01/unittest.log",
+          "bytes": 1824,
+          "sha256": "709f135bc38ca1013ca610837c0e0916554da6344d4282b8479863b024e5846f"
+        }
+      ]
+    },
+    {
+      "invocation": "check02",
+      "exit_code": 0,
+      "outer_seconds": 1.9419576,
+      "tests": 8,
+      "pins": [
+        {
+          "path": "work/research_hub_20261016/native_scoring_v001/check02/he_st_native_scoring_v001.py",
+          "bytes": 13762,
+          "sha256": "18721f6f7cd4d8efbe2240d3765181476983b88bc1d7ad51d5300331dafa90b1"
+        },
+        {
+          "path": "work/research_hub_20261016/native_scoring_v001/check02/test_scoring.py",
+          "bytes": 5328,
+          "sha256": "48f9751e668da90330065bd14363ab1a02328773c9384ca33689ae21b88f51ce"
+        },
+        {
+          "path": "work/research_hub_20261016/native_scoring_v001/check02/unittest.log",
+          "bytes": 1191,
+          "sha256": "bb082d91004d5eb22956d0bdc1d76c9fa1c76c74672fe8f4a94e059e9c1adbdc"
+        }
+      ]
+    },
+    {
+      "invocation": "check03",
+      "exit_code": 0,
+      "outer_seconds": 2.0084288,
+      "tests": 9,
+      "pins": [
+        {
+          "path": "work/research_hub_20261016/native_scoring_v001/check03/he_st_native_scoring_v001.py",
+          "bytes": 17499,
+          "sha256": "55b4af0df8b0ca8abff66b0fcd71531386e33d1aaaf7e07c99f51049b92f83c9"
+        },
+        {
+          "path": "work/research_hub_20261016/native_scoring_v001/check03/test_scoring.py",
+          "bytes": 5865,
+          "sha256": "e346b377dc381f563ef626edcf309a546631bd6c292402b598fd6ce84c6c24f6"
+        },
+        {
+          "path": "work/research_hub_20261016/native_scoring_v001/check03/unittest.log",
+          "bytes": 1357,
+          "sha256": "37eac0f37162dab65707bac8b3dee7c5a91ed0b5e7e9a24a2dd72022f87ca827"
+        }
+      ]
+    },
+    {
+      "invocation": "check04",
+      "exit_code": 0,
+      "outer_seconds": 1.8340286,
+      "tests": 1,
+      "scope": "Only persisted empty JSON neighbor graph after narrow compatibility patch",
+      "pins": [
+        {
+          "path": "work/research_hub_20261016/native_scoring_v001/check04/he_st_native_scoring_v001.py",
+          "bytes": 17637,
+          "sha256": "26d77d64ee04685ccc8fb90506f11d72331f0c831a9fcc553f52ad5b5a7d892d"
+        },
+        {
+          "path": "work/research_hub_20261016/native_scoring_v001/check04/test_scoring.py",
+          "bytes": 6399,
+          "sha256": "61325d89925172135c7a38768d98eebbe0305013fa5f0981a0a9f5f41d079eb2"
+        },
+        {
+          "path": "work/research_hub_20261016/native_scoring_v001/check04/unittest.log",
+          "bytes": 276,
+          "sha256": "b64664c6dda7c50853aa19a8d90f849b49fa3b2187cb1291e5f0fad6aabfc64c"
+        }
+      ]
+    }
+  ],
+  "retained_failure": "check01: threshold test used floating arithmetic below30; fixed test to another literal case without changing source or thresholds. check03 closes independent review of incomplete case identity.",
+  "independent_review": {
+    "task": "/root/recovery_pin_check",
+    "finding": "aggregate must reject incomplete/reidentified score cases",
+    "closed_by": "complete case/source/support/panel hashes and metric/count consistency; focused regression"
+  },
+  "arrays_only": true,
+  "scientific_payload_model_CUDA_optimizer_fits": 0,
+  "limits": [
+    "geometry radius graph O(N^2) time and O(N) temporary memory",
+    "array-free aggregate validates hashes and fields; saved-artifact verifier authenticates/recomputes arrays",
+    "no population p-values or independent-source claim"
+  ],
+  "version_limit": "9 check03 tests on its exact source; one targeted check04 regression after adding canonical JSON[] graph handling. Not a blanket final whole-tree suite."
+}

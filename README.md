@@ -4,7 +4,16 @@ Develop a substantial, reproducible improvement in H&E-to-spatial gene expressio
 using public existing data and rented computation. Known methods are eligible
 starting points. Final scientific mainline remains the user's decision.
 
-## Current research entry / D218, PLAN7.5, 2026-10-17
+## Current research entry / D222, PLAN7.8, 2026-10-17
+
+Native execution source is accepted/stopped after exact pin verification and one
+independent custom-stub production-runner to saved-artifact checker roundtrip.
+Five literal states, twenty H-only predictions and four truth objects passed;
+original count paths were unavailable to the checker. This is constructed source
+evidence, with actual model/CUDA/real-fit feasibility and benefit unmeasured.
+The [job guide](knowledge/method_construction_20261016/he_st_native_execution_v001/JOB_TEMPLATE_v001.md)
+and [source intake](knowledge/research_hub_20261016/native_execution_source_intake_v001.json)
+prepare the next concrete host/start/release decision; no actual card is released.
 
 Global native learner, observed CPU64 head solver and common fit-mean initializer
 are accepted under constructed fidelity checks and independent gradient/persistence

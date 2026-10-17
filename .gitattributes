@@ -480,3 +480,11 @@ tests/he_st_native_learner_v001/** -text
 tests/he_st_native_initialization_v001/** -text
 tools/research_hub_20261016/check_native_solver_v001.py -text
 tools/research_hub_20261016/check_global_native_v001.py -text
+
+# D219 NEW execution source keeps exact draft/checkpoint bytes.
+src/virtualst/he_st_native_execution_v001/** -text
+tests/he_st_native_execution_v001/** -text
+src/virtualst/he_st_native_scoring_v001.py -text
+tests/he_st_native_scoring_v001/** -text
+tools/research_hub_20261016/verify_native_execution_v001.py -text
+tests/research_hub_20261016/native_execution_verifier_v001/** -text

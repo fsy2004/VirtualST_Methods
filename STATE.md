@@ -1,95 +1,87 @@
 # Current state
 
-2026-10-17 / PLAN7.5 / D218. Global native SOURCE accepted; real prediction benefit
-and new actual-CUDA/global feasibility unmeasured. Final mainline unselected.
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods.
+2026-10-17 / PLAN7.8 / D222. Native execution SOURCE ACCEPTED/ALLSTOP.
+Actual NEW CUDA/global feasibility, real prediction benefit and costs UNMEASURED.
+Final scientific mainline UNSELECTED. Sole repo C:/Users/fsy/Desktop/VirtualST_Methods.
 
-## Ownership
+## Ownership and exact source completion
 
-V00801a1484e-c96c-73a1-9d01-4c4e7e88d6a1 solehub. V007 predecessor ALL shared/
-canonical/index/Git STOPPED after HUB007 actual-ID ACK. METHODV01201a1482b-d9a9-
-7ec3-b72a-8cc1aa1377b2 and LITERATUREV00301a147d4-99c8-7851-8ae1-423eb625113d
-preserved, ALL source/helpers/processes STOPPED/standby. Registry governs scopes.
-No new compaction this round; count7/reviewcompleted5/next10,37sidebaritems unchanged.
+Solehub V00901a14951-ab12-7ac2-8f50-1f09e538116c; predecessorV008 ALLSTOP after
+completed HUB008 actual-ID transfer. METHODV01301a14978-b8c1-7513-8c37-ab17b11bbfd4
+COMPLETE_STOPPED, active prefixes empty; LITERATUREV003
+01a147d4-99c8-7851-8ae1-423eb625113d frozen standby. METHODV012 separate actual
+worker transfer is completed, final receipt9d6d788e; no extra root event.
+Root count8/projectreviewcompleted5/next10;39sidebaritems/membership verified.
+All workers/helpers/check processes STOPPED. No scientific job pending.
 
-## Accepted new source and evidence
+Root acceptance native_execution_source_intake_v001.json in
+knowledge/research_hub_20261016: METHOD completion253952b75ee1de347f81a6c42e8965383a263980d576a8e7a7acbc6c6efdb11d,
+39785B;135 recursive pinrows/134 unique paths exact. Strict metadata card/release/
+lease, ordered rawRGB/exactinteger selection/native count adapter, finite NEW CUDA
+source,5arm backend/CLI/watchdog and artifact barriers are implemented. Frozen
+learner/solver/initializer/token/geometry packages are unchanged. Two final source
+repairs restrict RSS sampling to the launched child subtree and release expired
+pass-token/graph references before second base load.
 
-Root receipts:knowledge/research_hub_20261016/global_native_source_intake_v001.json,
-native_solver_source_intake_v001.json,native_initialization_source_v001.json.
-NEW he_st_native_learner_v001 has shared multi-image blockdiagonal native supports,
-nominal-box white bilinear ROI sampler, full197 pre-block11 ordinary-no-grad cache,
-late/full-sequence adaptation, CPU64 affine/profile or unrestricted heads, exact
-two-pass BP/MIL, observed head+image transactions, H-only new-image selected state.
-Explicit patch/CLS and frozen/adapted options cover5planned contrasts. Repairs
-close quadratic validation I/O, whole-image FP32 sampling, stale accepted-point
-features and post-deadline diagnostics. Resume is a separate STORAGE format;
-full trainer continuation equivalence is untested.
+Exact-version checks:19card/30adapter/14runner/11parent; repaired final source
+4targeted checks+1affected CLI check,3template checks. Root scorer9check03+1targeted
+emptygraph check; verifier14final checks. All failures/source/logs retained. This
+is not a blanket final-tree rerun and not a scientific result.
 
-Numeric solver completionb2e18328:33focused primitive checks,24pins and root literal
-gradient2.22e-16/JVP7.95e-11 PASS,0fit. Learner completionb823aeb9 + count-only
-supplement2eb72b69:293recursive pinrows/288unique verified.16encoder/11streaming/
-16persistence/12distinct root seams across exact versions; retained failures and
-targeted final patches, not one blanket final-tree suite. Root independent current
-source2image/5support/642atom/7window full-backbone+dense versus two-pass check
-PASS:mean<=6.67e-16,objective<=3.56e-15,gradient1.863e-9. Fakebackbones/encoders/
-learners2each;14directfullFF/2directBW+14prefix/28late/23replayBW,0updates/fits/
-actualKaiko/biologicalreads. Independent persistence review finalpins/ALLSTOP accepted.
+Root native_execution_independent_v001.json: ONE custom literal-backend production
+runner->independent checker PASS first attempt,5states/20predictions/4truth/41events,
+69files122013B,5.865s outer. Original handwritten count paths unavailable BEFORE
+checker; original input opens0/actual models0/fits0. EmptyE1graph, zero/missing and
+limited states retained. Any fixture primary status is invented-array arithmetic.
 
-Top-level he_st_native_initialization_v001.py aligns every family to the same
-fit-only constant gene mean while retaining unequal profiles/gates;6literal checks
-PASS. epsilon.01 affects INITIAL parameters only; original ridge anchors follow.
-Historical source/default constructors remain unchanged. Numeric solver uses
-residentNG; MIL avoids mandatoryJG. Byte guards estimate known buffers, not RSS;
-deadlines are cooperative. No measured real learning/cost/global optimum follows.
+## Concrete next job and remaining user-owned action
 
-## D217 human criterion and primary-source calibration
+METHOD knowledge/he_st_native_execution_v001/JOB_TEMPLATE_v001.md and
+job_template_v001.py describe exact commands and default to description only.
+Root native_execution_job_v001.json inventories174small source pins2968777B and
+declared24biological inputs86333912B. Including panel/weight/license429595079B;
+environment/source/output excluded. Header-only decodedRGB2085148875B excludes
+decoder/copies/cache/RSS. This is metadata inventory, not actual intake/transfer.
 
-Mean improvement around30percent; strict>20percent useful minimum. No3-of4hardgate.
-Primary need not be strongest matched internal control. V010 five-lineage original
-reading accepted in comparator_strength_intake_v001.json:15files174609B+manifest/
-STOP,16rounded published-operand calculations agree. Same paper/metric can show
-large gains against a declared comparator and much smaller gains against its best
-listed method. Achieved gain is not a common journal success threshold. Do not
-convert PCC/SSIM/normalized/log MSE into native rawMSE. HESmainMethods/GenARformal/
-GHISTsupp/iSTARlargesupp access/depth limits retained; no paper reproduction.
+Choose/start concrete host and authorize the actual job; then freeze exact actual
+host/executable/runtime/input/source/card and owner release. Proposed profile32GB
+nominalRAM/8GB nominalGPU, distinct measured identity; finite14400s overall,
+1800s/arm,180s prediction/firstCUDA,12GiB processRSS/3GiB allocatedCUDA/4GiB output.
+First NEW actual CUDA stage uses synthetic RGB,2base loads/2prefix pairs/2late
+pairs/1backward/0optimizer/0RNA, then authorized5arm fitting in SAMEcard. No oldprobe
+rerun. All5states and ALL20H-only predictions sealed BEFORE each held count stream
+openedONCE/allarms. Verifier uses saved truth, not second original decoding.
 
-## Exact next frontier: separate unreleased card
+Protocol/proposal_config remain PROPOSAL_ONLY_NOT_FROZEN_OR_RELEASED. Primary is
+frozen retained-token native count-MIL, iSTAR-inspired DIRECTTRANSFER with different
+encoder/score, not reproduction. R=mean_case100*(1-MSEcandidate/MSEprimary),target>=30,
+useful20<R<30; no3/4hardgate/strongest-control veto. BP/adaptedMIL fully reported for
+attribution. A1-D1fit/E1-H1adaptive, fixed historical128fit-header panel proposed;
+all8adaptive/onecohort, source/clinical F-H/capture/QC/pretraining limits retained.
+B1EXIFunknown; require absent/1 at authorized header check, no autorotate.
 
-protocols/HE_ST_NATIVE_ENGINEERING_20261017_v001.md and paired proposal_config_v001
-are PROPOSAL_ONLY. Proposed primary=frozen retained-token unrestricted count-MIL,
-explicit iSTAR-inspired direct transfer with different encoder/score. Other arms:
-frozen pooledMIL,adaptedMIL,adaptedprofileBP,adaptedprofileobserved. BP/MIL attribute
-mechanisms and remain reported without a strongest-control primary veto. Proposed
-R=mean_case[100*(1-MSEcandidate/MSEprimary)],target>=30,useful20<R<30;allcases/raw
-MSE/ratio-ofmeans/dispersion/costs reported. A-Dfit/E-Hadaptive,old128fitheaderpanel
-proposed;all8adaptive/onecohort,knownSTNetaliases/clinicalF-H/capture/QC/pretraining
-limits. No actual input/fit released. Freeze concrete host/launcher/source/input/
-budgets and first NEW CUDA/global stage before realRNA. Do not rerun oldprobe.
+## Accepted dependencies and preserved scientific evidence
 
-Resource metadata only:16GBRAM/~2.28GBavailableatquery,RTX4060Laptop8GB/~7.45GBfree,
-0model/load/FW/BW/optimizer/RNA. Not a global feasibility proof. Concrete rented-
-server start remains user-owned; no server/transfer action taken. D186 sustained
-source/minimal checks/download/install/internal/private-sync authority persists.
+Global learner completionb823aeb9/countsupp2eb72b69 accepted under293pinrows/288unique;
+16encoder/11streaming/16persistence/12distinct integration seams acrossversions.
+Independent fullbackbone/dense vs2pass gradient1.863e-9/mean<=6.67e-16, fake-only.
+Numeric solverb2e18328:33primitive checks/root24pins/gradient2.22e-16; residentNG,
+not streamedGGN. Fit-only mean initializer6literal checks;means+.01 INITIAL only,
+original ridge anchors AFTER. H-only state is separate from resume storage;
+trainer continuation equivalence unproven. Source acceptance does not prove actual
+new GPU32feature->CPU64head learning/resources.
 
-## Frozen prior evidence and continuity
+Native measure/run01, statusv002, old tokenprobe01dac2f881/3b77fed0 and geometry
+08db9dc6 unchanged; no rerun/re-pin/rescue. Old expected-pixel GEM MSE1.04286e-5,
+BP9.49311e-6/pooled1.5591;GEMstalled/BPmaxsteps, no optimum/GEM superiority.
+Recent actual campaign ONLY11invocations/56objects/1940AdamW, lifetimeunknown;
+Armijo100/FW16/sourcePG58+19/deployFW121551/PCA2 separate. Mixed40.96%mean2/6wins
+and9.37%2/4/no tree increment plus all failures/adverse cases retained. D21126
+evidence units are not26newmethods. Relative1880constructed updates separate;
+v001BUFFERalias prohibited/acceptedv002guard. No new scientific result here.
 
-Native measurev001/run01 + statusv002 frozen:71component checks; expected-pixel
-GEM1.042859858e-5/BP9.493107630e-6/pooled1.559096911. GEM50accepted/327trials/
-final8rejects,Qgrad.00301172;BP128MAX_STEPS. No optimum/GEM gain. Fixed-V reference
-agrees roundoff; statusv0025zeroaccepted seams. Old actual tokenprobe01 frozen:
-completiondac2f881/supp3b77fed0,2base/3fullFF/1BW/0optimizer,[2,197,768],bothbranches/
-late gradients, prefixnone,CLS/reload0;34.285s/CPUtree2.112GB/GPUallocated470.6MB.
-Its GPU32head->CPU64V and exact448 binding are not new CPU64-head/global runtime.
-Geometry08db9dc6/14synthetic checks/source accepted; null aggregate field preserved.
-
-D21126family/evidenceunits,28config/143metadata pins and original Methods/code
-read-depth boundaries retained,not26newmethods/exhaustive coverage. Recent real
-count-to-orientation campaign ONLY11invocations/56objects/1940AdamW,lifetimeunknown;
-Armijo100/FW16/sourcePG58+19/deployFW121551/PCA2 separate. EleventhPRIMARY_FAIL,
-earlier40.96percentmean2/6wins and9.37percent2/4/no tree increment retained. Relative
-moments6+2constructedfits1880updates separate; v001BUFFERalias prohibited,accepted
-v002guard21checks. No old retry/rescue/re-pin. Five failure categories remain.
-
-Git exact pre-round tipb47db1745c9a48cfc111e3e1d2d31529bf6a1147; liveGit and latest
-private-sync receipt govern later status. All rawarrays/weights/papers/work remain
-outsideGit. Readingindex SHA c6d0a273... unchanged. No global-memory writes/automation.
+Git/API and work/research_hub_20261016/latest_private_sync.json govern current tip;
+D219 entry main507ebf0/privatev020 preserved. New stopped source sync usesv021+,
+never rewrites prior receipts. Raw arrays/weights/PDFs/work remain outsideGit;
+small archival root fixture source is explicitly .py.txt. Readingindexc6d0a273...
+unchanged; decision locator refreshed. No global-memory writes or automation.

@@ -293,3 +293,21 @@ Streaming lesson: full validation at controlled-pass boundaries plus bounded
 per-window checks; avoid quadratic cache scans/whole-image FP32 render perwindow.
 After deadline retain latestaccepted state and label missing diagnostics; do not
 add fresh costly passes merely to finish a report. Exact current scopes=registry.
+
+D220 NEW actual HUB008 compaction: manifests/continuation_20261017_hub_v008.json
+controls one successor and final actual-ID ACK; preserve METHODV012/LITERATUREV003.
+Root count8/projectreviewcompleted5/next10. D219 execution source is incomplete;
+resume exact scopes/contracts from STATE after registration. Root scorer unwritten.
+Raw input/NEWCUDA/fit/server stages remain unreleased. Freeze accepted dependencies.
+
+D220 HUB008 final registration: solehub V00901a14951-ab12-7ac2-8f50-1f09e538116c;
+V00801a1484e-c96c-73a1-9d01-4c4e7e88d6a1 ALL canonical/index/Git writes STOPPED.
+Existing METHODV012/LITERATUREV003 preserved STOPPED/standby;38sidebaritems verified.
+
+D222 execution source COMPLETE_STOPPED/accepted: native_execution_source_intake_v001.json
+and native_execution_independent_v001.json govern the new runner/score/verifier.
+All source checks/one literal pipeline are constructed, not actualCUDA/efficacy.
+For process caps sample only controller plus its explicitly launched Popen child
+tree; unrelated parent children are outside this job. Release expired controlled-
+pass tokens and gradient/graph references before unloading/reloading an encoder.
+Current METHODV013 is stopped; actual host/start/card release remain user-owned.

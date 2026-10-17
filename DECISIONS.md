@@ -2965,3 +2965,110 @@ global feasibility. Concrete host/launcher/firstCUDA/input+source/budget freeze
 precedes release. PLAN7.5/STATE/HANDOFF consolidated with recoverable backup.
 HUB007 handled once,count7/reviewcompleted5/next10; no newcompaction/chat. Existing
 roles preserved/standby; root alone canonical/index/Git, inspected private sync next.
+
+## D219 / 2026-10-17 / Continue concrete native engineering execution preparation
+
+Direct user continues after D218. Live main507ebf0 is clean and exact private sync
+verified in v020. Existing METHODV012 receives only NEW native_execution_v001
+source/test/work/knowledge scope: metadata-only card preparation, pinned native
+adapter, strict release/lease, finite NEWCUDA stage source and five-arm execution
+ordering. Root owns independent native_scoring_v001 and verifier; metadata helper
+is read-only. Accepted learner/numeric/initializer/oldprobe remain immutable.
+
+Keep usermean30/strict>20/no3of4/crediblefrozen-tokenMILprimary and explanatory
+BP/MIL. Constructed files/stub backends validate fit-only summaries and ALL fit/
+H-only prediction seals before one heldRNA intake. No actual biological/model/
+CUDA/fit/server invocation or new real release follows from this source dispatch.
+Prepare the concrete reviewable execution before material resource/release choices.
+
+## D220 / 2026-10-17 / Actual HUB008 checkpoint preserves unfinished execution source
+
+One NEW actual automatic-compaction summary was observed by rootV008; full mandate
+and currentPLAN separately recovered, then principles/STATE/HANDOFF/liveGit and
+exact D219 source contract. D219 source only: METHOD initialcontracts/package,
+no delegates/tests at pause ACK; final scoped PARTIAL_STOPPED checkpoint830b95b2
+root-verified5pins, no source completion or scientific validation. Root pure
+scorer not yet written. Read-only metadata map and proposed scoring API saved.
+All accepted learner/solver/initializer/oldprobe source/evidence remain immutable.
+
+Save/verify currenthandoff then create exactlyONE6.1-sol/ultra root successor;
+preserve same sole repo, METHODV012/LITERATUREV003 IDs and explicit dirty ownership.
+Parent final actual-ID registration then ALL canonical/index/Git STOP. No actual
+biological/model/CUDA/fit/server/mainline released. D217 mean30/strict>20/no3of4/
+credibleprimary and full explanatory controls unchanged. Root eventcount8, D211
+projectreview covers5, next10; no extra whole-project review or scientific rerun.
+
+HUB008 final actual-ID registration: V00901a14951-ab12-7ac2-8f50-1f09e538116c
+read-only full recovery READY received;38sidebaritems/newmembership verified.
+V008 ALL canonical/index/Git writes STOPPED after this final registration.
+METHOD partial source and literature standby preserved; no new scientific call.
+
+## D221 / 2026-10-17 / Execution source construction and separate METHOD V012 continuation
+
+V009 completed full read-only recovery and verified11 final HUB008 transfer pins
+before explicit predecessor ACK and source reactivation. Recovery receipt:
+knowledge/research_hub_20261016/native_execution_recovery_v009.json. Sole repository,
+scientific question, D217 mean30/strict>20 criterion and user-owned mainline remain.
+
+Root pure scoring now has9 check03 literal checks plus1 targeted empty-JSON-graph
+check after a narrow compatibility patch; exact versions and first fixture failure
+are retained in native_scoring_source_v001.json. Independent saved-artifact checker
+COMPLETE_STOPPED after final14/14 checks12.122s, root25/25 receipt pins exact.
+It checks the externally fixed card/source/panel, five states/twenty predictions,
+once-held barriers and saved-array score recomputation; no original RNA reopen.
+Root's custom-stub production-runner roundtrip is written but UNEXECUTED.
+
+METHOD source components have version-qualified19 card/30 adapter/14 runner checks;
+parent run00111/11 seams PASS23.594s with one constructed child pipeline and no real
+backend invocation. Final review found two pending fixes: watchdog RSS sampling
+must exclude unrelated parent children; expired CUDA pass-token references must
+release the first encoder before the reload. D219 source remains PARTIAL/unaccepted.
+
+METHODV012 then observed its own NEW actual automatic compaction. All delegates/
+reviewer/processes STOPPED; it prepares exactly ONE METHODV013 scoped successor.
+Registry pending_method_continuation controls actual-ID/old-STOP/activation. V009
+remains solehub; ROOT eventcount8/reviewcompleted5/next10 unchanged. No new hub or
+scientific invocation follows. Final source intake/roundtrip/private sync waits for
+successor repair and explicit final ALLSTOP, without a broad new audit campaign.
+
+Metadata-only declared24 input files total86,333,912B; adding panel/weight/license
+gives429,595,079B, excluding environment/source/output. This copies historical
+declarations, not new payload hashing/transfer. Concrete host/start/release remains
+user-owned; no actual image/RNA/weight/model/CUDA/fit/server call or card release.
+
+## D222 / 2026-10-17 / Native execution source accepted after one independent runner roundtrip
+
+METHODV013 completed exact two resource repairs and ALLSTOP after final scoped
+completion253952b7 (39785B). Root135recursivepinrows/134unique exact; original
+receipt preserved. Watchdog excludes unrelated parent children; expired CUDA
+token/graph/gradient references release before reload. Baseline4fail and final
+4PASS0.328s preserved; affectedCLI1PASS7.375s and3template checks0.703s, with old
+19card/30adapter/14runner/11parent version-qualified. No blanket final-tree rerun.
+
+Root ONE handwritten custom-backend->productionrunner->independent savedchecker
+PASS firstattempt,5states/20predictions/4truth/41events/69files122013B,5.865s outer.
+Original handwritten count paths unavailable before checker; originalinputs0,
+actualmodels/fits0. Emptygraph/zero/missing/limited states covered; invented
+primarystatus is not efficacy. native_execution_source_intake_v001.json accepts
+SOURCE ONLY; native_execution_independent_v001.json pins actual evidence/source.
+Root scorer9prior+1targeted checks and verifier14final checks retain every failure.
+
+Source supports strict pre-I/O release/lease, native role/order/byte guards, fit-
+only mean initialization then original anchors, finite newCUDA and five-arm real
+backend/CLI/watchdog. ALL5states/ALL20H-onlypredictions before each heldcount ONCE;
+savedtruth verifier never reopens originalRNA. Accepted oldpackages/results frozen.
+
+Job guide/wrapper are describe-only bydefault. Rootjob inventory174smallsourcepins
+2968777B/declaredinputpanelweightlicense429595079B, noactualcard/release/transfer.
+Concretehost/start and actualrelease remain user-owned; future samecard may run
+finite syntheticCUDA then authorizedfits without repeated ordinary stage approval.
+Proposed32GBRAM/8GBGPU profile and14400s/12GiBRSS/3GiBallocatedGPU/4GiBoutput are
+limits, not measured feasibility. D217 mean30/strict>20/no3of4/crediblefrozenMIL
+primary and fullBP/MIL/case reporting unchanged. All8adaptive/onecohort; final
+mainline unselected. Scientificledger11/56/1940 unchanged, lifetimeunknown.
+
+METHODV013/LITERATUREV003/allhelpers STOPPED/standby, registry active scopes empty.
+V009solehub/root8/review5/next10,39sidebaritems; no newcompaction/event from receipt
+reading. PLAN7.8/STATE/HANDOFF/task/README consolidated from recoverable backup.
+Inspected stopped smalltext/code private sync uses NEWv021 helper; no rawpayload,
+weights/PDFs/work or globalmemorywrite/automation/publicrelease/contact.

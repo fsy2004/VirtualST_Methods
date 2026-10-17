@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version7.5 / 2026-10-17 / D218. D211 whole-project reanchor retained.
+Version7.8 / 2026-10-17 / D222. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English project records. Routine gpt-6.1-sol/ultra;
@@ -118,52 +118,63 @@ Same8HER2ST cases are adaptive engineering material, not fresh confirmation.
 
 ## L3 — Exact current queue and ownership
 
-D218 source/reading closure: V008 solehub, all METHODV012/LITERATUREV003/root
-source/helpers/processes STOPPED/standby. No actual compaction occurred this round;
-HUB007 handled once, eventcount7/project review completed5/next10 unchanged.
+D219 execution SOURCE is ACCEPTED/ALLSTOP under
+knowledge/research_hub_20261016/native_execution_source_intake_v001.json.
+METHOD completion253952b7:135 recursive pinrows/134 unique paths exact. Source
+implements metadata-only preparation, exact card/source release, exclusive lease,
+raw RGB/exact-grid/native-count adapter, finite NEW CUDA stage, five-arm real
+backend, lazy CLI/watchdog and saved artifact barriers. All earlier accepted
+learner/solver/initializer/token/geometry packages and executed results stay frozen.
 
-Accepted root receipts in knowledge/research_hub_20261016:
-- he_st_tokens_source_intake_v001.json and he_st_native_geometry_source_intake_v001.json.
-- native_solver_math_intake_v001.json and native_solver_source_intake_v001.json:
-  complete565-line math+literal checks;33primitive checks,24pins and root independent
-  score/gradient/adjoint agree (gradient2.22e-16). Numeric fullNG mode only.
-- global_native_source_intake_v001.json: completionb823aeb9 plus count-only
-  supplement2eb72b69;293recursive pinrows/288unique.16encoder+11streaming+
-  16persistence+12distinct root seams across exact-version invocations; no blanket
-  whole-tree rerun claim. Root independent2image/5support/642atom/7window full-
-  backbone/dense versus two-pass profile/MIL gradients agree1.863e-9 in CPU32/64;
-  means<=6.67e-16.0optimizer/fit/actualKaiko/biological calls in root check.
-- native_initialization_source_v001.json:6literal checks PASS, unchanged old
-  constructors; q=fitmean+.01 changes INITIAL parameters only.
-- comparator_strength_intake_v001.json: V010 five original-paper lineages,
-  15contentfiles174609B,16published-operand calculations independently checked.
-  Achieved gains differ from predefined thresholds; all version/access gaps remain.
+Version-qualified checks:19 card/30 adapter/14 runner/11 parent on their exact
+versions; two resource repairs4 targeted checks plus1 affected CLI check on final
+source;3 job-template checks. Root scorer9 prior-version checks plus1 targeted
+empty-JSON-graph check; independent verifier final14 checks. These are not one
+blanket final-tree rerun and establish no actual CUDA or scientific efficacy.
 
-Next concrete frontier is the separate prospective engineering card:
-protocols/HE_ST_NATIVE_ENGINEERING_20261017_v001.md and
-experiments/HE_ST_NATIVE_ENGINEERING_20261017/proposal_config_v001.json.
-Mean CASE-RELATIVE rawMSE reduction target30percent, useful interval strictly>20;
-no3of4hardgate, no strongest-internal primary veto. Every arm/case remains visible.
-Candidate vs frozen-token unrestricted MIL tests pipeline utility; solver-specific
-claims use same-forward BP. Same8adaptive cases and historical fit-header128panel
-are PROPOSED for finite use; no new final-confirmation interpretation.
+Root ONE independent custom-literal-backend -> production runner -> saved-artifact
+checker PASS first attempt:5 states/20 H-only predictions/4 truth objects,41events,
+69files122013B. All original handwritten count paths were made unavailable BEFORE
+checker execution; original inputs opened0. Empty graph/observed zero/missing mask
+and optimization-limited states retained. No model/optimizer/fit/actual biological
+call. Evidence native_execution_independent_v001.json, not a research result.
 
-Before release, prepare concrete host/executable launcher/input+source freeze and
-finite first NEW actual-CUDA/global-interface stage in the same card, with0RNA/
-optimizer and no oldprobe rerun; then finite5arm fit/prediction/scoring. Local
-metadata query16GBRAM/~2.28GBavailable atquery/RTX4060Laptop8GB is not measured
-global feasibility. Concrete rented-server start remains user-owned. No biological
-payload, realfit, server task, mainline or public release is authorized by this draft.
+Solehub V00901a14951-ab12-7ac2-8f50-1f09e538116c. METHODV013
+01a14978-b8c1-7513-8c37-ab17b11bbfd4 COMPLETE_STOPPED with no active prefixes;
+LITERATUREV00301a147d4-99c8-7851-8ae1-423eb625113d frozen standby. Completed
+worker-only transfer9d6d788e is separate from ROOT HUB008; root count8/review5/next10.
+Existing section has39 items/membership verified. No new compaction follows from
+reading these receipts. Root alone canonical/index/Git; all source helpers stopped.
 
-Root alone canonical/index/Git. Registry governs new dispatch; frozen packages
-and existing worker IDs remain. Preserve reading-index SHA c6d0a273... unchanged;
-refresh only decision locator after new decisions. Current exact Git/API and
-work/research_hub_20261016/latest_private_sync.json govern private sync.
+NEXT is a concretely prepared finite actual job, pending the user's host/start
+and actual-release decision. JOB_TEMPLATE_v001.md/job_template_v001.py under the
+METHOD execution knowledge scope describe exact CLI and default to command output
+only. Root native_execution_job_v001.json is a source/input INVENTORY, not another
+card:174 small-source pins2968777B; declared24 biological files86333912B, plus
+panel/weight/license total429595079B, excluding environment/source/output.
 
-Every actual compaction: full mandate/currentPLAN separately, then principles/
-STATE/latest decisions/liveGit/exact pending source and one-successor handoff.
-Every FIVE recordedhub events: project review; D211 covers001-005, next10.
-Worker events are separate; historical receipts do not trigger new chats.
+The engineering protocol/proposal_config_v001 remain UNRELEASED. Finalize actual
+host/executable, installed pinned runtime, portable input/source/panel identities,
+budgets and ONE owner release tied to exact card/source before payload/model I/O.
+Proposed host profile32GB nominal RAM/8GB nominal GPU; measured identity and
+minimum capacity are separate. Limits14400s overall/1800s per arm/180s prediction/
+180s firstCUDA,12GiB process RSS/3GiB allocatedCUDA/4GiB output. No measured global
+feasibility follows. The same card can progress automatically through synthetic
+NEW CUDA (2 base loads/2 prefix pairs/2 late pairs/1 backward/0 optimizer/RNA),
+then all fits/all20 predictions before held RNA ONCE/case/all arms. No oldprobe
+rerun, retry/output reuse or ordinary human approval between authorized stages.
+
+Preserve D217 primary R=mean_case100*(1-MSEcandidate/MSEfrozen_token_MIL),target>=30,
+useful strictly>20; no hard win count or strongest-internal primary veto. Report
+every case/arm/raw MSE/ratio-of-means/cost and retain BP/MIL attribution. Proposed
+A-D fit/E-H adaptive/128 fit-header panel, all8 adaptive/one cohort. No mainline,
+new confirmation, actual payload/model/CUDA/fit/server/transfer/release is created
+by source completion. B1 orientation stays unknown until admitted runtime header
+check absent/1 before raw decode; no autorotate or silent metadata backfill.
+
+Source receipts, current Git/API and work/research_hub_20261016/latest_private_sync.json
+govern state. Use NEW private syncv021+ after stopped text inspection, preserve
+v020/v019 and reading-index SHA c6d0a273...; decision locator alone refreshes.
 
 ## Preserved evidence and authorization
 

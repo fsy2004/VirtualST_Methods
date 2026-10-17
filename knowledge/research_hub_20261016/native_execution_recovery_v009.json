@@ -1,0 +1,31 @@
+{
+  "schema": "virtualst.native_execution.hub_recovery.v009",
+  "status": "READ_ONLY_RECOVERY_COMPLETE_THEN_EXPLICIT_REGISTRATION_ACK_RECEIVED",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "hub": "01a14951-ab12-7ac2-8f50-1f09e538116c",
+  "predecessor": "01a1484e-c96c-73a1-9d01-4c4e7e88d6a1",
+  "continuation": "manifests/continuation_20261017_hub_v008.json",
+  "actual_compaction_count": 8,
+  "new_compaction_observed_by_this_recovery": false,
+  "recovery": ["entire USER_RESEARCH_PROMPT in two bounded halves", "entire current PLAN separately", "principles, AGENTS, STATE, HANDOFF, continuation, model policy", "original latest D217-D220, live Git and active registry", "entire D219 source slice, pending scoring, metadata map, METHOD partial handoff/checkpoint and both source drafts", "prospective engineering protocol and proposal configuration"],
+  "root_transfer_pin_check": {"rows": 11, "sha256_and_bytes_pass": 11, "mismatches": 0},
+  "handoff_sha256_at_transfer": "187a3023c3bcd8bbda2e44a712a7cf5a4eed0513b6d8cea4b40937dbd687a426",
+  "method_checkpoint_sha256": "830b95b2510ce41ce9a63d7617455d8494408c945ac597ba6548f8c3e33a84e2",
+  "method_checkpoint_inner_pins_pass": 5,
+  "independent_read_only_helper": {
+    "task": "/root/recovery_pin_check",
+    "requested_configuration": "gpt-6.1-sol/ultra",
+    "status": "COMPLETE_STOPPED_FOR_RECOVERY_SCOPE",
+    "continuation_rows": 32,
+    "current_rows_exact": 24,
+    "preparation_rows_explicitly_superseded_by_final_registration": 8,
+    "immutable_mismatches": 0,
+    "accepted_dependencies": {"loaded_documents": 12, "recursive_pin_rows": 530, "small_text_pin_rows_pass": 480, "unique_small_text_paths": 341, "nontext_rows_deliberately_unhashed": 50, "unique_nontext_paths_unhashed": 46, "mismatches": 0},
+    "pin_rule": "Only recursive dictionaries inside loaded accepted completion documents. No referenced historical JSON expansion. Binary/tensor/model/payload paths were not hashed.",
+    "writes_imports_tests_models_or_scientific_calls": 0
+  },
+  "git": {"branch": "main", "head_at_recovery": "507ebf012f75edd286722e014b3d1d3dddccb79a", "dirty_entries_at_recovery": 16, "preserved": true},
+  "scope_after_ack": "Same METHODV012 four NEW execution prefixes; root independent scoring and artifact verifier; literature remains standby",
+  "real_payload_model_CUDA_fit_server_release": false,
+  "scientific_ledger_changed": false
+}

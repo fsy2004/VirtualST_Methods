@@ -1,0 +1,1211 @@
+{
+  "schema": "virtualst.native_execution_reviewable_job.v001",
+  "status": "STOPPED_SOURCE_JOB_SPEC_PENDING_CONCRETE_HOST_AND_OWNER_RELEASE",
+  "actual_card_created": false,
+  "actual_release_created": false,
+  "output_lease_created": false,
+  "actual_model_payload_CUDA_fit_server_calls": 0,
+  "sole_scientific_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "execution_location": "Future private rented-host job directory from this frozen project; no new scientific Git repository",
+  "source_pins": [
+    {
+      "path": "data/runtime/b13_pkgs/timm-1.0.30.dist-info/METADATA",
+      "bytes": 33005,
+      "sha256": "385c77b58e59de4193487c5056e92ac0f3c8422df103880f5a5e521afef1b815"
+    },
+    {
+      "path": "data/runtime/b13_pkgs/timm-1.0.30.dist-info/WHEEL",
+      "bytes": 91,
+      "sha256": "63cc452ce1fe16b4b880b13a38de2d8b4eac9765bff505038916932b7b5fc228"
+    },
+    {
+      "path": "data/runtime/b13_pkgs/timm/__init__.py",
+      "bytes": 604,
+      "sha256": "9668df8ff48b33f846428cd7607399cf14b4f0feef157930eabf6defe932b1d3"
+    },
+    {
+      "path": "data/runtime/b13_pkgs/timm/models/vision_transformer.py",
+      "bytes": 218502,
+      "sha256": "88891e4af894a7797b2d625db1be93c85c9843110d8491fd6aba927320b06df7"
+    },
+    {
+      "path": "experiments/B03_G0_B1/contract_result.json",
+      "bytes": 9801,
+      "sha256": "234f271c15356cff127c35162f6d2c8788f00336f4ffae3628f21efb55d5a086"
+    },
+    {
+      "path": "experiments/HE_ST_NATIVE_ENGINEERING_20261017/proposal_config_v001.json",
+      "bytes": 5064,
+      "sha256": "aa8476f850d448df8eedc766d7131a5ee03c4da83a2b1592e3bb8da70d141a98"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/he_st_tokens_v001/preflight_v001.json",
+      "bytes": 1910,
+      "sha256": "fb0282b9f8aa7adcb2eb7a0ed8d647c9a6c7d26aae30100a2f2d46ae09302112"
+    },
+    {
+      "path": "knowledge/native_count_contract_20261014.json",
+      "bytes": 36507,
+      "sha256": "07108ca418849d6d7d2ceeda847e0b68821ec9a4d0e4b02c99267f08ea410d58"
+    },
+    {
+      "path": "manifests/her2st_cohort_inputs_20260930_v001.json",
+      "bytes": 46750,
+      "sha256": "dbf8744e6dcef58c1293865ad8da4ce6ea7a74c9b338a7427eaecf4878d92951"
+    },
+    {
+      "path": "manifests/m1_her2st_geometry_v001.json",
+      "bytes": 295124,
+      "sha256": "e392ab82351c14744384e434d9c8a3d84220ac299a2b3ffadf85da8dd43bc01f"
+    },
+    {
+      "path": "protocols/HE_ST_NATIVE_ENGINEERING_20261017_v001.md",
+      "bytes": 7211,
+      "sha256": "897c94e45e40714e2c578edf2593c5c1a6cea84aaff6b9e1ffeb2cacf374adaa"
+    },
+    {
+      "path": "src/frozen_kaiko_encoder.py",
+      "bytes": 28084,
+      "sha256": "98a5a90890104905bc514b99b5b8e26e1a55ee8ee8c0e506f1aae1a3bc477a94"
+    },
+    {
+      "path": "src/stnet_input.py",
+      "bytes": 22162,
+      "sha256": "7c33fd17301a3ade29d36cb44133d60a891bc8486cff7ba664b2413b421b2154"
+    },
+    {
+      "path": "src/virtualst/__init__.py",
+      "bytes": 83,
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/allocation_development.py",
+      "bytes": 24415,
+      "sha256": "3b63ef7f94352801d9f9be1fba30e5657a53670f605a66589d7b478932ce8e88"
+    },
+    {
+      "path": "src/virtualst/allocation_field.py",
+      "bytes": 24613,
+      "sha256": "27cf27bf4f56307f34474a887f31b00dc745cd97ceece0ef9e39317c920f92df"
+    },
+    {
+      "path": "src/virtualst/cohort.py",
+      "bytes": 15722,
+      "sha256": "2717871936f8a41c587f93a4844030b8bdf5815ab65b1b6158278a38827faa02"
+    },
+    {
+      "path": "src/virtualst/compiled_band.py",
+      "bytes": 23399,
+      "sha256": "df2d83d29f9f93bbbd20e608e87176deaf6d480ceceb5ea2e0bbc02a9766773d"
+    },
+    {
+      "path": "src/virtualst/compiled_band_development.py",
+      "bytes": 27711,
+      "sha256": "d88b9264b98db23644068f2189a7c3cbd7fd5f73f3143b63233e5bbd8d44888d"
+    },
+    {
+      "path": "src/virtualst/compiled_circuit.py",
+      "bytes": 12229,
+      "sha256": "447ab34a7ece706679735a0579aea6ce2585b9f0cc61cf388c8a2d7c14283680"
+    },
+    {
+      "path": "src/virtualst/count_operator.py",
+      "bytes": 17877,
+      "sha256": "075b5e13be1f0a53ebc73a878cab9b022e72f6748b87b65871faece2ce449389"
+    },
+    {
+      "path": "src/virtualst/data.py",
+      "bytes": 8307,
+      "sha256": "fb95273be3feb02a1f6f150148cd3a22e760f182ad9ff64d7c6bb065ba55bc67"
+    },
+    {
+      "path": "src/virtualst/development.py",
+      "bytes": 19113,
+      "sha256": "9eac1f0ea13a9b867c1d1ee90b144b80b189e780319fe585a53f58a6d8934b43"
+    },
+    {
+      "path": "src/virtualst/feature_identity.py",
+      "bytes": 1955,
+      "sha256": "e2c8c047433de144d1ef1ce7f8edb3b540ca63c3f89a24b3dac4ec8d29544cc5"
+    },
+    {
+      "path": "src/virtualst/he_st_measure_status_v002/__init__.py",
+      "bytes": 186,
+      "sha256": "6e1504bb9334f2c060be0668d146ad609af7f5c5f9b460340c4e9884f556b6b8"
+    },
+    {
+      "path": "src/virtualst/he_st_measure_status_v002/learning.py",
+      "bytes": 2087,
+      "sha256": "ab2ff9c105b874805b5296622929197f7a3c15426a1f26fa1291b5d4423b57c2"
+    },
+    {
+      "path": "src/virtualst/he_st_measure_v001/__init__.py",
+      "bytes": 74,
+      "sha256": "d32e09667ce9ccd3d4ce0ed08c3efbfd82fb3be0eb48b37d06f4610b159a8abb"
+    },
+    {
+      "path": "src/virtualst/he_st_measure_v001/allocation.py",
+      "bytes": 3635,
+      "sha256": "75beaa43fd25f46b23bb9658f03c4658a0069abc966afd34f5e35eaf5e5aaa4f"
+    },
+    {
+      "path": "src/virtualst/he_st_measure_v001/card.py",
+      "bytes": 6239,
+      "sha256": "cb39b4045326861efabd4816d5527af5576ea5b775339e723fa00a9ef357f428"
+    },
+    {
+      "path": "src/virtualst/he_st_measure_v001/contract.py",
+      "bytes": 5570,
+      "sha256": "a7b7ebb8c0eb1c00e5380ed86ffc6204effc171ed9281063ff849f31fbf4f9d2"
+    },
+    {
+      "path": "src/virtualst/he_st_measure_v001/fixtures.py",
+      "bytes": 7423,
+      "sha256": "6cb5795389679157961686a36ad412456ecb3e44b72d9dc345849e635130f2cd"
+    },
+    {
+      "path": "src/virtualst/he_st_measure_v001/initialization.py",
+      "bytes": 6728,
+      "sha256": "160f3f0316e674769f839a6f16f3d962c61d4d572a25ab9441d0e03da5dea99d"
+    },
+    {
+      "path": "src/virtualst/he_st_measure_v001/learning.py",
+      "bytes": 20649,
+      "sha256": "773e599ee70b5b333a920a27117cfead01d45015423c77cba019878f4a908339"
+    },
+    {
+      "path": "src/virtualst/he_st_measure_v001/model.py",
+      "bytes": 11659,
+      "sha256": "d6e7176135d21d617ed0020436969689bb9ad5fe4a6bd6a481b69f50f78269c0"
+    },
+    {
+      "path": "src/virtualst/he_st_measure_v001/operator.py",
+      "bytes": 6806,
+      "sha256": "197b2cf16b2321c224d08ec452c9c03dc8d922eb432e5e2d06533edc7bd14f47"
+    },
+    {
+      "path": "src/virtualst/he_st_measure_v001/persistence.py",
+      "bytes": 18740,
+      "sha256": "13247d3915b093954c4e7b71a1c60c2200e9267e6e031b9cba67cf2aa498cdcc"
+    },
+    {
+      "path": "src/virtualst/he_st_measure_v001/profiles.py",
+      "bytes": 8851,
+      "sha256": "05007fe59f0aa4902cd99ae50413ccbbe20c37d2eef8e02e13e0c7ab091082f0"
+    },
+    {
+      "path": "src/virtualst/he_st_measure_v001/runner.py",
+      "bytes": 22050,
+      "sha256": "091258b0853cfa0e41cd89d6d6b99b7adda5537b459a3462092f0d0fb91dc746"
+    },
+    {
+      "path": "src/virtualst/he_st_measure_v001/score.py",
+      "bytes": 4098,
+      "sha256": "e0a2f7c56b925039b625c23914980149d133da7422cb8b1ec90a2e0a8deaab85"
+    },
+    {
+      "path": "src/virtualst/he_st_native_execution_v001/__init__.py",
+      "bytes": 79,
+      "sha256": "b939f000973574200ac0506be3b387b295972f715ee07d4e0ab0aff248a71635"
+    },
+    {
+      "path": "src/virtualst/he_st_native_execution_v001/adapter.py",
+      "bytes": 25290,
+      "sha256": "43b9b1387d8a0cd6ca01f9f04bc84b83f1d1856721671e0ecad2fe7da54f492a"
+    },
+    {
+      "path": "src/virtualst/he_st_native_execution_v001/artifacts.py",
+      "bytes": 19256,
+      "sha256": "ecd7cabd4249f6ffcb5f50e4cdaceda3b5c74135f9799095e61e35b7097788a5"
+    },
+    {
+      "path": "src/virtualst/he_st_native_execution_v001/backend.py",
+      "bytes": 16601,
+      "sha256": "b92ff3089c677a0aebe082b52e2f759f0f00c0fafda2fbdbdd0a5a2c16ef3604"
+    },
+    {
+      "path": "src/virtualst/he_st_native_execution_v001/card.py",
+      "bytes": 32432,
+      "sha256": "e007518cb3236efd280eb6386e438c36712acaed2fe1c0d1b8ad1e9e1ea00893"
+    },
+    {
+      "path": "src/virtualst/he_st_native_execution_v001/cli.py",
+      "bytes": 3692,
+      "sha256": "684589b4323795d7f3d0da65a0f347e299aca580aa6cb368065a10992f65897f"
+    },
+    {
+      "path": "src/virtualst/he_st_native_execution_v001/contracts.py",
+      "bytes": 4702,
+      "sha256": "bce68081c00de90409e5a5326fc1497930f61889fbe8a40a4e157fe85bcc2634"
+    },
+    {
+      "path": "src/virtualst/he_st_native_execution_v001/cuda_stage.py",
+      "bytes": 9654,
+      "sha256": "1a306365077f2e3decb265f5e10160b413b40bf4e25e9a317d9e54c88cf0c7ce"
+    },
+    {
+      "path": "src/virtualst/he_st_native_execution_v001/fixture_backend.py",
+      "bytes": 4659,
+      "sha256": "0aea6e1d3c14dda1e7ae241871aa567c24779419fcacefbb3bfb3b717ee5b415"
+    },
+    {
+      "path": "src/virtualst/he_st_native_execution_v001/runner.py",
+      "bytes": 11967,
+      "sha256": "e321b794a5517d1aff5260200120929a562f10d9081cc7b057de24f286271726"
+    },
+    {
+      "path": "src/virtualst/he_st_native_execution_v001/runtime.py",
+      "bytes": 11323,
+      "sha256": "03d51c0b44c4a766bcc906c6e8f734fe244f300b3e98c01c0758f489a02a3366"
+    },
+    {
+      "path": "src/virtualst/he_st_native_execution_v001/supervisor.py",
+      "bytes": 7163,
+      "sha256": "de3068625787c17fcb3afe7d74c6e29696e8e27e017b9c7252c092859cdfa0d8"
+    },
+    {
+      "path": "src/virtualst/he_st_native_geometry_v001/__init__.py",
+      "bytes": 391,
+      "sha256": "562156ffa0e5619b62ec948891be5f55fae5a7fe991e35c9c9650608f676a72f"
+    },
+    {
+      "path": "src/virtualst/he_st_native_geometry_v001/geometry.py",
+      "bytes": 16990,
+      "sha256": "1e32b23e2fb6b77edce4b88ceacf242ee8303db869ebf21cce28ec1b7b8d9a0f"
+    },
+    {
+      "path": "src/virtualst/he_st_native_initialization_v001.py",
+      "bytes": 4216,
+      "sha256": "fe9c2039a1e5747cd2edae987f57eb46410cad61db1e3e5a9f15ac1172c49663"
+    },
+    {
+      "path": "src/virtualst/he_st_native_learner_v001/__init__.py",
+      "bytes": 68,
+      "sha256": "66ef31fac0cb27553fa1ae7d67c484417b90a192c2baa5ef07bf312a34f6b39d"
+    },
+    {
+      "path": "src/virtualst/he_st_native_learner_v001/contracts.py",
+      "bytes": 7819,
+      "sha256": "54cd85a43f342a381de79b773a7f34eae044079640721902f36881e6450f1ec6"
+    },
+    {
+      "path": "src/virtualst/he_st_native_learner_v001/encoder.py",
+      "bytes": 24807,
+      "sha256": "07ec6c974747ca7652a18e3caf7d3db2ffa1e3840da5f975e3651bd7ba2a6442"
+    },
+    {
+      "path": "src/virtualst/he_st_native_learner_v001/model.py",
+      "bytes": 10313,
+      "sha256": "2510559694a9c9799c2f3e6f9fec2224c516815b079b74beedc643a3c7a31d63"
+    },
+    {
+      "path": "src/virtualst/he_st_native_learner_v001/persistence.py",
+      "bytes": 28396,
+      "sha256": "b04667218d1e79d79dcf5044883adf9008c22fbde96265258fe1c76998ecf704"
+    },
+    {
+      "path": "src/virtualst/he_st_native_learner_v001/render.py",
+      "bytes": 4690,
+      "sha256": "bae9fcea4559c402452616e6231c373d883325f7e8dc04b417d26cd21c466057"
+    },
+    {
+      "path": "src/virtualst/he_st_native_learner_v001/streaming.py",
+      "bytes": 20044,
+      "sha256": "3eb86f98c29adaff3538056c8ae69394c2c3d6a80eed2bd1e0cf3b8811cf3d8a"
+    },
+    {
+      "path": "src/virtualst/he_st_native_learner_v001/training.py",
+      "bytes": 18085,
+      "sha256": "c63bd554ed3995d6b76869f020f63e1183eaffa096fdbd28eb74dadf3eb6034a"
+    },
+    {
+      "path": "src/virtualst/he_st_native_scoring_v001.py",
+      "bytes": 17637,
+      "sha256": "26d77d64ee04685ccc8fb90506f11d72331f0c831a9fcc553f52ad5b5a7d892d"
+    },
+    {
+      "path": "src/virtualst/he_st_native_solver_v001/__init__.py",
+      "bytes": 475,
+      "sha256": "5567e8c48a5ff7fdbc7e07c8d7cfc90b23df4c54d5301215e6c3fb69a926bf1a"
+    },
+    {
+      "path": "src/virtualst/he_st_native_solver_v001/core.py",
+      "bytes": 15106,
+      "sha256": "4141aa7eab4e541bca891bef26cbff4d959c243c47cf373bce9add90cb169247"
+    },
+    {
+      "path": "src/virtualst/he_st_native_solver_v001/solver.py",
+      "bytes": 18742,
+      "sha256": "0619a96fdf03a65e2c5fff5f7300b78c44d1fd0fb07a247ff160e6544e5320de"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/__init__.py",
+      "bytes": 80,
+      "sha256": "e5d79315ff987d1db94dcfec61b02b05f315a2d11c8883a9e4b306570b986a95"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/card.py",
+      "bytes": 16162,
+      "sha256": "b3a4d236088ebee27fc3862b67409dfd458ea4d23cbad8fb8c2a859c38f829ba"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/checks.py",
+      "bytes": 3887,
+      "sha256": "73a4f916d0b30af0671848cfc268bfde6c309a9c28d9724e2735f60c5ec29ba0"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/contract.py",
+      "bytes": 5364,
+      "sha256": "de890ac801879a86f31c60e48790f6249c723f406fc1a985a7929475ca42db82"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/geometry.py",
+      "bytes": 5043,
+      "sha256": "3ffd878d41b310d8ef6717c8465341e0d903d7db48b75bccf4e492e92e47e232"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/inputs.py",
+      "bytes": 3980,
+      "sha256": "9f2cc6196e7be3d77aa2edf08265e625c7e9dd227cf15ff2c47fd3708386bd1f"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/loader.py",
+      "bytes": 8252,
+      "sha256": "81363eb962f9053ca91bd5a930135ed25932c2c99b27e00f1d591d78bf270b50"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/model.py",
+      "bytes": 11009,
+      "sha256": "d6cb5cd48b162ebcd5a68d6bc6ec0241f9479c330480a1e224eefb004706b4d8"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/persistence.py",
+      "bytes": 18777,
+      "sha256": "2a9d4e5e970ee61494b2874f0e8b58fc684bf3d255e13ff8eaba35346954c640"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/preflight.py",
+      "bytes": 3529,
+      "sha256": "1c8ba742e90c181240cf4ec52091729e14d4e3d376a4da158e145e3fc0391d4d"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/probe.py",
+      "bytes": 20937,
+      "sha256": "1a6649acde6dad2bc6b613fb72154bcdf816e82d3a89e0e35b39e26ddc09acd5"
+    },
+    {
+      "path": "src/virtualst/mean_preserving_circuit.py",
+      "bytes": 4053,
+      "sha256": "1d5f840c58378a6f2efcd8d360aaff52b515a7deb547a3a5dc000cf407c360be"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/__init__.py",
+      "bytes": 84,
+      "sha256": "968d0e766f1ffb07e8f74cf5598826c1224bbb6baab46b741b1fcf3a12ab14e9"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/arrangement_geometry_v001.py",
+      "bytes": 5703,
+      "sha256": "d552213af225bc108c91b8b567394bd0381d4d3f9925d53aa0c3a18de45fa538"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/direct_query/__init__.py",
+      "bytes": 79,
+      "sha256": "7ca0a1d123f2ab11c7af3ef200080f8342acc24ae25d943883385a4d1814ec22"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/direct_query/query.py",
+      "bytes": 22167,
+      "sha256": "e4af37836fc81d8bc1c7bc45f50922e96b0eeb54bee32a377f73bd76f4fdf326"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/direct_query/readouts.py",
+      "bytes": 24122,
+      "sha256": "8bc50ec2897afa4c322c571fdfd43f0f53c649b612be22377e7007953e9789c1"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/direct_query/ridge.py",
+      "bytes": 19113,
+      "sha256": "3cee86c1de40a2c50c4722b0e602acf3b3ea1fe3c1434db84d851abf94c2aa5d"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/global_design.py",
+      "bytes": 15369,
+      "sha256": "b8463c28163a2cb4c1953100605e933e0ef49d55ad07773d536df1dad63de713"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/__init__.py",
+      "bytes": 81,
+      "sha256": "1322387c1cb1e3cebfa90443b12de3448409a895571ad3d881e0148ffe795932"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/evaluation.py",
+      "bytes": 6533,
+      "sha256": "2555b10023fe1bb3a633761f1ff7c1fe422801fdc71d31396cca5b7eae945fd6"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/geometry.py",
+      "bytes": 9067,
+      "sha256": "c2d4b4dfd964533a3bba5658146b3a244f01b16f5ce3d3f0fc8ae08e8adaa149"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/real_adapter.py",
+      "bytes": 19613,
+      "sha256": "5cc571044ee34440383e8067d745bfc0f638fd114ce4f7523edd6e0b7c1886be"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/release.py",
+      "bytes": 34390,
+      "sha256": "27db46df55f8a1b14edf4fd93f4d33babdeebdfe178e821cc97ca3d6dbe69241"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/runner.py",
+      "bytes": 17459,
+      "sha256": "ca48970c66b59174a7d30e4ae53a86ed48cda38c8fbc341464a2914eb5c09f33"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/weighted_fit.py",
+      "bytes": 19711,
+      "sha256": "b1d38f1e1eb094adbc144f089892260979709ddcf6e882c0519849ba804ec52c"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/__init__.py",
+      "bytes": 85,
+      "sha256": "9e94788db15bf1c7e67b38f7ab2a79d470ca45e987e5d438c751b9048b4c0f55"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/contract.py",
+      "bytes": 15351,
+      "sha256": "fcb246270267b794a32c2e2cf874df85627210515883272f77a731ce084d46e0"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/deployment.py",
+      "bytes": 15378,
+      "sha256": "7958a26548721c3b001fdb53fdb73e036ff295f58d1a2e945fb2b139cf8e7bb4"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/kernel.py",
+      "bytes": 3203,
+      "sha256": "ecde9160d5a10d48d448dc2537b4e448dac1f3915a4ee41a5e92a35f0f2a4c74"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/learning.py",
+      "bytes": 10121,
+      "sha256": "df5f86c97d1df787830f3118463ccf9db3d3b48fbda1e65c719323260879172f"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/model.py",
+      "bytes": 10504,
+      "sha256": "6e0acfe098660556711a0ecf148f2de87611861654f08f525907a85c3ba98950"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/ppml.py",
+      "bytes": 22966,
+      "sha256": "3217639987129bf839431b51d27d2677229097bc368d68271859dfa516b9b687"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/scaler.py",
+      "bytes": 5813,
+      "sha256": "c1be77ea122aa462c620c91002f646e890db7e9a6902471205545b4ced2e1524"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/utils.py",
+      "bytes": 1204,
+      "sha256": "5cf8688aa581fc5938f408262f080090e78cf8e49e4f4dcaf3ed49d5cfd96c46"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/mean_bridge.py",
+      "bytes": 18989,
+      "sha256": "d5b7e78048c388c207825a7c182414f47159e91ed21580fd62956b08c5c717b3"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/__init__.py",
+      "bytes": 78,
+      "sha256": "0a38b538a7a5d5a00d587dbe00485d9af99addb892f9526a5300518cf300335b"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/__main__.py",
+      "bytes": 139,
+      "sha256": "2647cd2799632dbda56c5042f6b73442e38189c33aa7a9af57da27b8c3acb31a"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/adapter.py",
+      "bytes": 8879,
+      "sha256": "71c6b68c95946fcb3862d11ac13e9a1247c7648ab89500cd08b7220a42a0e586"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/cli.py",
+      "bytes": 1491,
+      "sha256": "3699ec2114ebbb5dbafd391fed57ef1aef6c87087c03b871520e251e278eef91"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/contract.py",
+      "bytes": 11240,
+      "sha256": "137b7d967c7ec49d84cb7eef528c27b45468420de0bb421b54edd3671dc2926a"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/direct.py",
+      "bytes": 27345,
+      "sha256": "3f6a9f7526f1b6d8ab2fdb032436aa0da7d4a56f79c080a9667ec1b099047f04"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/features.py",
+      "bytes": 34438,
+      "sha256": "8916aca60e98778d159e63b567d6192b86540c73aa3f681c8f99d2df10bd782e"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/inference.py",
+      "bytes": 13351,
+      "sha256": "d41013ac7739b8a7614c07e11426a24f3be814d2d0901e4d96bbb95b72fd64dc"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/learning.py",
+      "bytes": 27206,
+      "sha256": "350c89b8dd9c1f393ba086287944be1150bbb9249cb2289e9de0c99c04fb73a1"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/real_adapter.py",
+      "bytes": 18869,
+      "sha256": "72d7e517135cb4ac4b63ab2f07a9e09457bf12502ee35b6c154170719aba2fe6"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/release.py",
+      "bytes": 20209,
+      "sha256": "f856c6c861d0e2329db6f47667ead39b5fa198045ea7c752a8926ae561625091"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002/runner.py",
+      "bytes": 44961,
+      "sha256": "ec6cee18e9b9d4e286cbc6ac43b7adf00cd625dff6c5e04df7535bb5a80f766d"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_joint_design_v001/__init__.py",
+      "bytes": 296,
+      "sha256": "e1fe9edf5ac759e67bf0988b340b92873595a76b0a36c0018221a84c35142e43"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_joint_design_v001/__main__.py",
+      "bytes": 1657,
+      "sha256": "2c26f71acf0abf8b52080155b31fa5bd15e74af078d743e8d02341ebdae7b234"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_joint_design_v001/direct.py",
+      "bytes": 10340,
+      "sha256": "73dcaa0a30e3f2b4422cd281dfa23fb5b4c857349617dbc866066ce17303fb39"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_joint_design_v001/inference.py",
+      "bytes": 18804,
+      "sha256": "dc2a347936e1a95c08056ea6d76e3278558c18929af2af5a73ac7ec1db4b7095"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_joint_design_v001/moments.py",
+      "bytes": 28424,
+      "sha256": "5d2b490a202caffa2696d2216f4f0acd78d44c5f0ab82f3f6dc9e3cb98467233"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_joint_design_v001/optimizer.py",
+      "bytes": 17755,
+      "sha256": "4530c6b53d6f493b0d14f3fb86ccc63192ad78c162be1de51dd24aded79ac555"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_joint_design_v001/population.py",
+      "bytes": 12700,
+      "sha256": "f67aa2383d44bbe9f6c8a029ecd4e5e9db8e8963f1336695c26f0a3d979f913b"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_joint_design_v001/real_adapter.py",
+      "bytes": 17173,
+      "sha256": "8eb67bd56b07b07d3c79257bd506a74b209819b8774d86c6a0fae0f4b02a8761"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_joint_design_v001/release.py",
+      "bytes": 13457,
+      "sha256": "31abd07b82f90957b59a84d12b111d609e77f577746d6ed8b9af00a12be7b652"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_joint_design_v001/runner.py",
+      "bytes": 25969,
+      "sha256": "50875794cb7352eb131206cf0c85b5c5179265d16c93bc4249ccb91f060490b6"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/__init__.py",
+      "bytes": 84,
+      "sha256": "3c4522e91170811b83a0482af52bfb0f4d2556b2647475e068db9d5cefcd2e57"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/__main__.py",
+      "bytes": 2235,
+      "sha256": "aa2564531cb5893b322b8068c92664e3bfdc9c9ab6159bcab161c023a8a0f0cf"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/barrier.py",
+      "bytes": 14514,
+      "sha256": "d2bd639ffbdf8d154f7529921f485dd13f2a8fa4891c7fe4d3c72cb10996bf43"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/contract.py",
+      "bytes": 22427,
+      "sha256": "cac0c94ff4681f7a12dcd6fa7fadc1b8e7afeb666ab02d29b5bae3350e43bb99"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/learning.py",
+      "bytes": 28356,
+      "sha256": "eaf81fac4df26f5520877b3e4904fa042fa566b24a64ce6bdbfb346c0fe6eae0"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/metrics.py",
+      "bytes": 13111,
+      "sha256": "d781bf6652ac3d935315ac9b99f9e5ef7c484625894bf7a97ccd33e2f785c207"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/real_adapter.py",
+      "bytes": 12852,
+      "sha256": "edf4c555d1f1b5c0cb865ff453be72fe805d48f9cfaafa004a30de9b83b2106f"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/release.py",
+      "bytes": 23106,
+      "sha256": "9ddf1b9afe4a551a7335c3e7cc376268170df8c11895d65ce44e9067a097a016"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001/runner.py",
+      "bytes": 36951,
+      "sha256": "db1a953ad8228cb0869f7470e389f09005f0e84e95764efe8993e69a52447f63"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_sampling_v001/__init__.py",
+      "bytes": 88,
+      "sha256": "9dd51076da20a934c1287a46a528ae68d53a13d2cc0b6b6c2d277bfcc8b19601"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_sampling_v001/__main__.py",
+      "bytes": 1961,
+      "sha256": "21e5a93257038fb6e86c253ab7d529faafaaf2cf4fb2676654eba91d814565f7"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_sampling_v001/features.py",
+      "bytes": 27710,
+      "sha256": "3baa151442d110f6ade2d75b19e08069ccb28a0c6a158d2fb326559fd9747be0"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_sampling_v001/geometry.py",
+      "bytes": 27477,
+      "sha256": "c0a5776978708931515a082651674438659a8c12f066adb56f56448d7adb725a"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_sampling_v001/inference.py",
+      "bytes": 20242,
+      "sha256": "c8118de61449ab3be9fb4f3b72af8db84b02487beeb1ff65c1b1dafa391d2642"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_sampling_v001/learning.py",
+      "bytes": 46430,
+      "sha256": "c352f919eab4730e1c9a79a6ab989af698e7b19841f9b6b2f2d1a2c749e13018"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_sampling_v001/packet.py",
+      "bytes": 8553,
+      "sha256": "a1f6492f335fc0edc0a31d14d69d324b85a6134d78442d21ec0c5518b52c4b20"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_sampling_v001/real_adapter.py",
+      "bytes": 20278,
+      "sha256": "4a0649871f3c10b7421f5f406b8b8a2e562734356fe8f2ebf0dd2b8096eec569"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_sampling_v001/release.py",
+      "bytes": 11044,
+      "sha256": "f9f6217befd1edb0ddad7d59f0ffdda40eccc9eb3d04a63c978bbf475f029362"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/query_sampling_v001/runner.py",
+      "bytes": 26241,
+      "sha256": "3a18b8ebdd1978bc32a3c902b0972c0f38dad7bfe8989faac59bb610744d66d3"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/reference_completion.py",
+      "bytes": 15465,
+      "sha256": "f9467ce43ec1b92688370c0bf8be0a32a3b532863175e783ff2cb8724915a83d"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/relative_moment_nuisance_v002.py",
+      "bytes": 9039,
+      "sha256": "56db00f9f5996f1ad6d3ca72d73e0c43066f806d8666b31e43ebf72c6e450cf0"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/relative_moment_v001/__init__.py",
+      "bytes": 239,
+      "sha256": "8f1ca124924f48b03116c9dc810813ff97ed3e8afed2983fa829d8e3d8986842"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/relative_moment_v001/balance.py",
+      "bytes": 13952,
+      "sha256": "15ca62588b96af773bf5f137723f7b11149d6be818adf05eddc007b256edf7fc"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/relative_moment_v001/contract.py",
+      "bytes": 23207,
+      "sha256": "a27ac3d131ae0a12b7a7306d7f1bbe4035b8356159ec7728a033ebddb9c00481"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/relative_moment_v001/deployment.py",
+      "bytes": 21767,
+      "sha256": "227331415e0dabc0d7294b2e919dcb47a693ef19f9105f6a99ce20b28c229f7e"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/relative_moment_v001/known_law.py",
+      "bytes": 17699,
+      "sha256": "fedacacb8d474f6b91f4a4aff615db35110f1a4ef9e867b0a61d236b116ae535"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/relative_moment_v001/learning.py",
+      "bytes": 11290,
+      "sha256": "49c8e3a3bf7ddbba1e19757934902d4f22a5b9590e7f585d8aa7e376d280b6e9"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/relative_moment_v001/model.py",
+      "bytes": 9518,
+      "sha256": "6e290ffbc2a6d5f49e913a0b5bfc7e3017cc98187e4c98f0277dc5e466f755fc"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/relative_moment_v001/nuisance.py",
+      "bytes": 29094,
+      "sha256": "00923da9fb95e3055479952d465d8e7ad60b0b2f4716a684fa66916643b3241a"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/relative_moment_v001/scaler.py",
+      "bytes": 3303,
+      "sha256": "fd31e3e86ad5bbbf65290812e9316254e83fba8780f0ac5eb6ee9f60730d1694"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/training.py",
+      "bytes": 13824,
+      "sha256": "db120b8666775afae54c6ad82c71f9e3e33abcd8e8e39578214548ea34395208"
+    },
+    {
+      "path": "src/virtualst/model.py",
+      "bytes": 23486,
+      "sha256": "fec046c8ac952c9e241920e8fe0623b696269c8722369954beac4b78272edaba"
+    },
+    {
+      "path": "src/virtualst/molecular_circuit.py",
+      "bytes": 12366,
+      "sha256": "6b25f5909aa35edb6cd14da7a9dde61fe1e74f7aa5947be7377097df459d4a0e"
+    },
+    {
+      "path": "src/virtualst/molecular_development.py",
+      "bytes": 30555,
+      "sha256": "743608bf6f35697ff0baa7dcd1831ba9055ddd164c57b83ffc612ee6a33c7a08"
+    },
+    {
+      "path": "src/virtualst/molecular_field.py",
+      "bytes": 26079,
+      "sha256": "9794fc982abbcf7d84922b7b76e346cb43de8ddfaf18d7f2ac085e16cd503444"
+    },
+    {
+      "path": "src/virtualst/observation.py",
+      "bytes": 5882,
+      "sha256": "119dd3464a6cb2ed4e5bf780cfffe9946f2db0712515bf8cf0c627b0eca2d2e3"
+    },
+    {
+      "path": "src/virtualst/operator_features.py",
+      "bytes": 6183,
+      "sha256": "c8d20dec276d81493f04113cf911dc42f4e4b0140dbb18f838d5a1cb9f214666"
+    },
+    {
+      "path": "src/virtualst/operator_solver.py",
+      "bytes": 22673,
+      "sha256": "e9a43df6be594ee4e93b36565f44072b808d14703ef1b17194916ecf15708a85"
+    },
+    {
+      "path": "src/virtualst/precision_development.py",
+      "bytes": 25106,
+      "sha256": "b424ec0d3dffb0740a5c30011017f62b606b6810c7e07688071a227529429f3b"
+    },
+    {
+      "path": "src/virtualst/precision_learning.py",
+      "bytes": 15838,
+      "sha256": "9c4adddafc0133c71cd411641783cae264eb11d6f5e636816bf749f2c8005e1f"
+    },
+    {
+      "path": "src/virtualst/projective_development.py",
+      "bytes": 26082,
+      "sha256": "1a133c3f9d42701f6f141f5bf0828768d2a3dcb3a470e831fc52e1540f177e16"
+    },
+    {
+      "path": "src/virtualst/projective_field.py",
+      "bytes": 31852,
+      "sha256": "ef432445d016d93ca3d940c3997ac978a31ec1eba6d0e1f2aab27b843217d3ae"
+    },
+    {
+      "path": "src/virtualst/projective_geometry.py",
+      "bytes": 6836,
+      "sha256": "f880a5a4df8a5e5960c6929d1e7b6473bad12e8d2c14ebe9de3bd07e69d58864"
+    },
+    {
+      "path": "src/virtualst/projective_staged.py",
+      "bytes": 19516,
+      "sha256": "8a0c50899849e50abdc456b479435b34af86068a28cf35a86ec74c45edc1f0ec"
+    },
+    {
+      "path": "src/virtualst/residual_development.py",
+      "bytes": 17946,
+      "sha256": "62a64c765044c026f633ecb2cc17d3375984bf2a0c016c12013d8a3954181da9"
+    },
+    {
+      "path": "src/virtualst/score_residual_prior.py",
+      "bytes": 10805,
+      "sha256": "4809a2a0b15ae9922d17f18ab13b899a985b6db49f2a9ddfac832549d57ba15b"
+    },
+    {
+      "path": "src/virtualst/solver.py",
+      "bytes": 16347,
+      "sha256": "9d1ec8f46a09e6fa5257d4460291998a2586ee76802ea08d5ac45ab19f98cf63"
+    },
+    {
+      "path": "src/virtualst/tree_precision.py",
+      "bytes": 14342,
+      "sha256": "1a1796bc25c501a79f1bbfeec8cf8ce9cc4d7f920e91ebc0c5d807f8012baa84"
+    },
+    {
+      "path": "tools/research_hub_20261016/verify_native_execution_v001.py",
+      "bytes": 49789,
+      "sha256": "b1eab647e5882a61a23fc2e131bf44206fc9fbaa5d15b272f732b60c1ad56b3a"
+    },
+    {
+      "path": "work/count_development_20261014/run01/panel_before_counts.json",
+      "bytes": 2447,
+      "sha256": "8e714c8c6715f3559d2c46d4c16386759017a4f03dbf55b3da8b0dd3d6dfebbc"
+    }
+  ],
+  "source_bytes": 2968777,
+  "source_intake": "knowledge/research_hub_20261016/native_execution_source_intake_v001.json",
+  "protocol": "protocols/HE_ST_NATIVE_ENGINEERING_20261017_v001.md",
+  "proposal": "experiments/HE_ST_NATIVE_ENGINEERING_20261017/proposal_config_v001.json",
+  "runtime_expected": {
+    "python": "3.12.5",
+    "torch": "2.6.0+cu124",
+    "timm": "1.0.30",
+    "runtime_path": "data/runtime/b13_pkgs",
+    "constructor": {
+      "model_name": "vit_base_patch16_224",
+      "num_classes": 0,
+      "dynamic_img_size": true,
+      "pretrained": false
+    }
+  },
+  "limits": {
+    "max_selection_bytes": 4194304,
+    "max_image_compressed_bytes": 67108864,
+    "max_image_pixels": 100000000,
+    "max_image_array_bytes": 300000000,
+    "max_count_compressed_bytes": 16777216,
+    "max_count_decompressed_bytes": 134217728,
+    "max_count_array_bytes": 67108864,
+    "max_supports": 2048,
+    "max_neighbor_pairs": 32768,
+    "max_fitting_bytes": 2147483648,
+    "max_output_bytes": 4294967296,
+    "max_artifact_bytes": 536870912,
+    "max_array_bytes": 536870912,
+    "max_json_bytes": 8388608,
+    "max_adapter_working_bytes": 3221225472,
+    "total_wall_seconds": 14400,
+    "process_RSS_bytes": 12884901888,
+    "CUDA_peak_allocated_bytes": 3221225472,
+    "fit_wall_seconds_per_arm": 1800,
+    "prediction_seconds": 180,
+    "first_cuda_seconds": 180,
+    "max_base_loads": 12,
+    "first_cuda_base_loads": 2,
+    "first_cuda_prefix_pairs": 2,
+    "first_cuda_late_pairs": 2,
+    "first_cuda_backward_calls": 1,
+    "first_cuda_optimizer_updates": 0,
+    "first_cuda_biological_RNA_reads": 0
+  },
+  "host_profile": {
+    "proposed_minimum_nominal_RAM_GB": 32,
+    "proposed_minimum_nominal_GPU_GB": 8,
+    "actual_hostname": null,
+    "actual_python_executable": null,
+    "actual_OS": null,
+    "actual_GPU": null,
+    "capacity_policy": "Profile is a proposal; final card binds measured host bytes/identity separately from nominal capacity"
+  },
+  "input_declarations": [
+    {
+      "case_id": "A1",
+      "role": "fit",
+      "source_key": "HER2ST_2021_A",
+      "image": {
+        "bytes": 28071304,
+        "sha256": "c68f5b572845eb18f818979479a6afe53f7a223836c2021b9b6092636e138001",
+        "path": "work/research_20260929/her2st_cohort_inputs/A1/9769_C1_HE_small.jpg"
+      },
+      "selection": {
+        "bytes": 12879,
+        "sha256": "e5f79223be2ea2aebb082c4759059ab7079b0132052d0944209048ac57788c5d",
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/A1_selection.tsv"
+      },
+      "counts": {
+        "bytes": 1033376,
+        "sha256": "d91035e5d8a9c4ce7865e4c61446deec1a7318602d41b3220e9fcb3ce7e41fe3",
+        "path": "work/research_20260929/her2st_cohort_inputs/A1/A1.tsv.gz"
+      },
+      "width": 6954,
+      "height": 7435,
+      "window_side": 218,
+      "orientation": 1
+    },
+    {
+      "case_id": "B1",
+      "role": "fit",
+      "source_key": "HER2ST_2021_B",
+      "image": {
+        "bytes": 4850462,
+        "sha256": "be789a0788020cc199872dc860263becd415f24d1d020c621f99130581f9247e",
+        "path": "data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/BT10737_C1_HE.jpg"
+      },
+      "selection": {
+        "bytes": 10794,
+        "sha256": "7ea9963677db80199db928d763b0b34ea1015fb7452e85ac7b21d42ee15c3875",
+        "path": "data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1_selection.tsv"
+      },
+      "counts": {
+        "bytes": 657516,
+        "sha256": "97b3abf2676c596ac7dd53829780005724cab62a6f676697516006481a443f74",
+        "path": "data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1.tsv.gz"
+      },
+      "width": 9260,
+      "height": 9912,
+      "window_side": 289,
+      "orientation": null
+    },
+    {
+      "case_id": "C1",
+      "role": "fit",
+      "source_key": "HER2ST_2021_C",
+      "image": {
+        "bytes": 4888799,
+        "sha256": "9136e4b16272168d66ffc5e1e9790f55fd7a836e145f69ea2e49f5a466203942",
+        "path": "work/research_20260929/her2st_cohort_inputs/C1/5714_HE_BT_C1.jpg"
+      },
+      "selection": {
+        "bytes": 6631,
+        "sha256": "9a5187c98d2c312064057d3bad192d4a19105b5135ff2b68f5e4547cade0954d",
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/C1_selection.tsv"
+      },
+      "counts": {
+        "bytes": 752999,
+        "sha256": "8383130eebf0f9f8186f006ed6b704149ba62303605a312a9080fa9901be9c20",
+        "path": "work/research_20260929/her2st_cohort_inputs/C1/C1.tsv.gz"
+      },
+      "width": 9252,
+      "height": 9932,
+      "window_side": 291,
+      "orientation": 1
+    },
+    {
+      "case_id": "D1",
+      "role": "fit",
+      "source_key": "HER2ST_2021_D",
+      "image": {
+        "bytes": 6944209,
+        "sha256": "1d2eafcfce046921fe112d02b1fcbb1e076f087d681ef8025318c79af57e8123",
+        "path": "work/research_20260929/her2st_cohort_inputs/D1/10426_HE_BT_C1.jpg"
+      },
+      "selection": {
+        "bytes": 11444,
+        "sha256": "7ba7843b52ddc2b147ee968fe9466a5d1fa0d884b51def292ce340d88da034eb",
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/D1_selection.tsv"
+      },
+      "counts": {
+        "bytes": 1251370,
+        "sha256": "8fe13d29763b3f6a9e85322dae97e05c4ca42b57cef4b1077c88b9b7b6a980ac",
+        "path": "work/research_20260929/her2st_cohort_inputs/D1/D1.tsv.gz"
+      },
+      "width": 9275,
+      "height": 9885,
+      "window_side": 291,
+      "orientation": 1
+    },
+    {
+      "case_id": "E1",
+      "role": "adaptive_score",
+      "source_key": "STNET_HER2ST_BC23567",
+      "image": {
+        "bytes": 9502957,
+        "sha256": "310c4994da1b9d824c7a3121a877ecbbae8e3689d99389b324faa63cb879f43d",
+        "path": "work/research_20260929/her2st_cohort_inputs/E1/HE_BT23567_D2.jpg"
+      },
+      "selection": {
+        "bytes": 21672,
+        "sha256": "a979c36f6310fff965c96f05ad290ca322d88e400b5aed2a1139fdd6f0e2da92",
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/E1_selection.tsv"
+      },
+      "counts": {
+        "bytes": 1017499,
+        "sha256": "b2f572ea0a95d256cb172a9284e96b6d2ff236398d4934a992df85c96d11c4cc",
+        "path": "work/research_20260929/her2st_cohort_inputs/E1/E1.tsv.gz"
+      },
+      "width": 9322,
+      "height": 9922,
+      "window_side": 291,
+      "orientation": 1
+    },
+    {
+      "case_id": "F1",
+      "role": "adaptive_score",
+      "source_key": "STNET_HER2ST_BC23810",
+      "image": {
+        "bytes": 10224131,
+        "sha256": "da8d070c7c389a0a56393482674f32f87bf752c950cda2a8d7421970bc60fbb1",
+        "path": "work/research_20260929/her2st_cohort_inputs/F1/HE_BT23810_D2.jpg"
+      },
+      "selection": {
+        "bytes": 25344,
+        "sha256": "cf479a5812c317541c7f7d6a4ebf1bfd93b0a1ab3eef35a8da15b9e76164f2f4",
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/F1_selection.tsv"
+      },
+      "counts": {
+        "bytes": 1778749,
+        "sha256": "187aa13f204d514851d3674dfa09b4a8d7f2676f1d40d2ef63e9e368c7cf672a",
+        "path": "work/research_20260929/her2st_cohort_inputs/F1/F1.tsv.gz"
+      },
+      "width": 9307,
+      "height": 9855,
+      "window_side": 291,
+      "orientation": 1
+    },
+    {
+      "case_id": "G2",
+      "role": "adaptive_score",
+      "source_key": "STNET_HER2ST_BC23903",
+      "image": {
+        "bytes": 6150751,
+        "sha256": "9e893177b2e38defdf5b9c49dce82385344e6542665aa57960a62e1ef111f7fb",
+        "path": "work/research_20260929/her2st_cohort_inputs/G2/HE_BT23903_C2a.jpg"
+      },
+      "selection": {
+        "bytes": 17128,
+        "sha256": "abae30bb6f434cb2aae34b8ef56da6b613c840d48c49279d55f4600ad496245c",
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/G2_selection.tsv"
+      },
+      "counts": {
+        "bytes": 954118,
+        "sha256": "9d51a5ed85bdf60069dcf51beeffba4e90e35e8630ec3b707a2453ffdd608e3b",
+        "path": "work/research_20260929/her2st_cohort_inputs/G2/G2.tsv.gz"
+      },
+      "width": 9326,
+      "height": 9863,
+      "window_side": 290,
+      "orientation": 1
+    },
+    {
+      "case_id": "H1",
+      "role": "adaptive_score",
+      "source_key": "STNET_HER2ST_BC24044",
+      "image": {
+        "bytes": 7154315,
+        "sha256": "7ad6ea7a5c9bb63b7b10a0cf49cd0ec6efb3c0a0481483844b4e428f13bc0d4b",
+        "path": "work/research_20260929/her2st_cohort_inputs/H1/HE_BT24044_D2.jpg"
+      },
+      "selection": {
+        "bytes": 22695,
+        "sha256": "fc9cc5bad3a1e26e48f435696259df38b500042a9565486c15fd37ab7d8f9ed6",
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/H1_selection.tsv"
+      },
+      "counts": {
+        "bytes": 972770,
+        "sha256": "90b391782535f38c9ab20fe8b38f44ebbfdad2201075a677a198cbef12c29b07",
+        "path": "work/research_20260929/her2st_cohort_inputs/H1/H1.tsv.gz"
+      },
+      "width": 9301,
+      "height": 9869,
+      "window_side": 291,
+      "orientation": 1
+    }
+  ],
+  "panel_metadata": {
+    "path": "work/count_development_20261014/run01/panel_before_counts.json",
+    "bytes": 2447,
+    "sha256": "8e714c8c6715f3559d2c46d4c16386759017a4f03dbf55b3da8b0dd3d6dfebbc"
+  },
+  "resource_declarations": [
+    {
+      "kind": "weight",
+      "path": "data/encoders/kaiko-vitb16/0.0.1/vitb16.pth",
+      "bytes": 343240902,
+      "sha256": "a7fce9a8bd97f4ab005facde9059489461ae085f91f2ece102f71a6d602a3c78"
+    },
+    {
+      "kind": "license",
+      "path": "data/encoders/kaiko-vitb16/0.0.1/LICENSE.original.txt",
+      "bytes": 17818,
+      "sha256": "58d29a8cbffdf401be211864482425bcb5023eeeecf20e0218d883fdd9bd83d2"
+    }
+  ],
+  "declared_bytes": {
+    "by_role": {
+      "fit": {
+        "image": 44754774,
+        "selection": 41748,
+        "counts": 3695261
+      },
+      "adaptive_score": {
+        "image": 33032154,
+        "selection": 86839,
+        "counts": 4723136
+      }
+    },
+    "biological_payload": 86333912,
+    "input_panel_weight_license_total": 429595079,
+    "uint8_RGB_header_arithmetic": 2085148875,
+    "exclusions": "Executable environment, source/other metadata, decoder/copies/cache/RSS and outputs"
+  },
+  "intake_policy": "Declarations copied from existing JSON. No actual image/count/selection/weight/license payload opened or hashed here.",
+  "execution_order": [
+    "Exact host/input/source/card freeze and owner release; exclusive output lease",
+    "Finite NEW actual CUDA/global interface: synthetic only,2 base loads,2 prefix pairs,2 late pairs,1 backward,0 optimizer/RNA",
+    "Load four fitting cases once; common case-equal gene means; original anchors after initialization",
+    "Fit and seal all five final accepted states; preserve cooperative limits and all costs",
+    "Seal all twenty H-only predictions; no held checkpoint selection",
+    "Open each of four held count streams once for all arms; save truth; score all arms/cases",
+    "Independent checker recomputes from saved truth/predictions without original count decoding"
+  ],
+  "launcher": {
+    "environment": {
+      "PYTHONPATH": "<job_root>/src",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "prepare": "<python> -m virtualst.he_st_native_execution_v001.cli prepare --root <job_root> --proposal experiments/HE_ST_NATIVE_ENGINEERING_20261017/proposal_config_v001.json --output knowledge/method_construction_20261016/he_st_native_execution_v001/prepared_card_v001.json --mode actual --host <concrete_host_metadata.json>",
+    "run": "<python> -m virtualst.he_st_native_execution_v001.cli run --root <job_root> --card knowledge/method_construction_20261016/he_st_native_execution_v001/prepared_card_v001.json --release <owner_release_bound_to_exact_card.json> --stage all",
+    "verify": "<python> tools/research_hub_20261016/verify_native_execution_v001.py --output <card_bound_output> --expected-card <exact_prepared_card> --mode actual"
+  },
+  "primary": "mean of four case-relative observed raw-count MSE reductions; target>=30%, useful strictly>20%; no hard win-count or strongest-control veto",
+  "outstanding_user_owned": "Concrete rented-host start/access and actual release. No separate human approval at each internal stage.",
+  "scientific_limits": [
+    "All eight cases adaptive; one HER2ST cohort",
+    "Final scientific mainline unselected",
+    "No actual global CUDA/fit/runtime/benefit measured",
+    "No physical capture/cell truth or independent confirmation"
+  ],
+  "method_job_template": {
+    "path": "knowledge/method_construction_20261016/he_st_native_execution_v001/JOB_TEMPLATE_v001.md",
+    "bytes": 8317,
+    "sha256": "82ae6ad0115c45f21083dee9d3b967c0540cc109f595ce24d15aadecee1bf188"
+  },
+  "describe_only_wrapper": {
+    "path": "knowledge/method_construction_20261016/he_st_native_execution_v001/job_template_v001.py",
+    "bytes": 7678,
+    "sha256": "7cd744609db1e8729e68bce160439d4aa8859d946c6452819ae0431ac4b81607"
+  },
+  "source_completion": {
+    "path": "knowledge/method_construction_20261016/he_st_native_execution_v001/completion_v001.json",
+    "bytes": 39785,
+    "sha256": "253952b75ee1de347f81a6c42e8965383a263980d576a8e7a7acbc6c6efdb11d"
+  },
+  "single_actual_card_policy": "This inventory and METHOD guide are descriptive; exactly one future prepared card/release/lease governs actual execution."
+}

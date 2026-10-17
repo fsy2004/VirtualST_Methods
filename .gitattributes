@@ -452,3 +452,8 @@ tests/research_hub_20261016/test_adaptive_checker_metadata_v006.py -text
 tools/research_hub_20261016/verify_h_only_arrangement_v001.py -text
 tests/research_hub_20261016/h_only_arrangement_verifier_v001/** -text
 tools/research_hub_20261016/run_h_only_arrangement_v001.py -text
+
+# D211 preserve the archived plan and NEW image-measure execution sources exactly.
+archive/20261017_pre_native_expression_reanchor/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+src/virtualst/he_st_measure_v001/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+tests/he_st_measure_v001/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol

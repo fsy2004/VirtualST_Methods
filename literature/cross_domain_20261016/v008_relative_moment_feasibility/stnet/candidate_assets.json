@@ -1,0 +1,558 @@
+{
+  "schema": "virtualst.v008.stnet_candidate_assets.v001",
+  "status": "COMPLETE_STOPPED",
+  "created_utc": "2026-10-17T02:04:47.385946+00:00",
+  "resource": "https://data.mendeley.com/datasets/29ntw7sh4r/5",
+  "version": 5,
+  "primary_CSV_pin": {
+    "path": "work/m1_panel/raw/STNet_metadata_v5.csv",
+    "bytes": 7857,
+    "sha256": "997ba1b948fdff8529442a0c28f1f0a02cdb74c92b5bb3d21c4910244bb63e56"
+  },
+  "patient_field_rows": 68,
+  "reported_patient_labels": 23,
+  "known_HER2ST_STNet_alias_exclusions": [
+    "BC23567",
+    "BC23810",
+    "BC23903",
+    "BC24044"
+  ],
+  "A_D_source_identifier_scan": {
+    "9769": "no lexical match in reviewed CSV fields;global overlap unresolved",
+    "10737": "no lexical match in reviewed CSV fields;global overlap unresolved",
+    "5714": "no lexical match in reviewed CSV fields;global overlap unresolved",
+    "10426": "no lexical match in reviewed CSV fields;global overlap unresolved"
+  },
+  "all23_R0_adaptive": {
+    "manifest": "manifests/r0_cohort_resources.json",
+    "all68_rows_covered": true,
+    "role": "Adaptive development only; not final confirmation"
+  },
+  "selection_rule": "Two smallest nonexcluded reported-patient groups by sum of source-declared count_matrix+histology_image+spot_coordinates bytes across every available CSV replicate;not a scientific selection/split. Optional tumour annotations reported separately.",
+  "conditional_availability_candidates_only": [
+    {
+      "patient": "BC23901",
+      "source_subtype": "HER2_luminal",
+      "reported_patient_label_not_author_independent_identity": true,
+      "replicate_labels": [
+        "C2",
+        "D1"
+      ],
+      "sections": [
+        {
+          "source_section_id": "BC23901_C2",
+          "replicate": "C2",
+          "assets": [
+            {
+              "patient": "BC23901",
+              "replicate": "C2",
+              "source_section_id": "BC23901_C2",
+              "kind": "count_matrix",
+              "filename": "BC23901_C2_stdata.tsv.gz",
+              "source_declared_bytes": 1677765,
+              "source_declared_sha256_unverified_this_turn": "81d8ab206f1192c0c5ea778c7f8d6f4472445866985f94e1e032b988758e4f1a",
+              "file_id": "ce892caf-ac92-4a15-b519-dfdd757df117",
+              "source_url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/ce892caf-ac92-4a15-b519-dfdd757df117/file_downloaded",
+              "local_path": "data/STNet/mendeley_v5/BC23901_C2_stdata.tsv.gz",
+              "local_exists_stat_only": true,
+              "local_stat_bytes": 1677765,
+              "payload_opened_or_hashed_this_turn": false,
+              "needed_for_unannotated_native_pair_moment": true
+            },
+            {
+              "patient": "BC23901",
+              "replicate": "C2",
+              "source_section_id": "BC23901_C2",
+              "kind": "histology_image",
+              "filename": "HE_BT23901_C2.jpg",
+              "source_declared_bytes": 4667975,
+              "source_declared_sha256_unverified_this_turn": "3826a53ccc15a376459e532587e8728dd27224277aa541575f11e5180cf0c709",
+              "file_id": "0ba7a47e-fa52-4577-a7cb-4f592db0c12a",
+              "source_url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/0ba7a47e-fa52-4577-a7cb-4f592db0c12a/file_downloaded",
+              "local_path": "data/STNet/mendeley_v5/HE_BT23901_C2.jpg",
+              "local_exists_stat_only": true,
+              "local_stat_bytes": 4667975,
+              "payload_opened_or_hashed_this_turn": false,
+              "needed_for_unannotated_native_pair_moment": true
+            },
+            {
+              "patient": "BC23901",
+              "replicate": "C2",
+              "source_section_id": "BC23901_C2",
+              "kind": "spot_coordinates",
+              "filename": "spots_BT23901_C2.csv.gz",
+              "source_declared_bytes": 3365,
+              "source_declared_sha256_unverified_this_turn": "49dc093ca5a8167b5a8693c7fe509f4574aedb12a9dda4c7fbba67565512aba2",
+              "file_id": "4de4d2ee-8231-413a-90db-70158c1ae052",
+              "source_url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/4de4d2ee-8231-413a-90db-70158c1ae052/file_downloaded",
+              "local_path": "data/STNet/mendeley_v5/spots_BT23901_C2.csv.gz",
+              "local_exists_stat_only": true,
+              "local_stat_bytes": 3365,
+              "payload_opened_or_hashed_this_turn": false,
+              "needed_for_unannotated_native_pair_moment": true
+            },
+            {
+              "patient": "BC23901",
+              "replicate": "C2",
+              "source_section_id": "BC23901_C2",
+              "kind": "tumor_annotation",
+              "filename": "BC23901_C2_Coords.tsv.gz",
+              "source_declared_bytes": 1930,
+              "source_declared_sha256_unverified_this_turn": "d6151114bd3b3ece418a1161af7eaf0cc82c9bc8e27f23447f5a28e2ad9b2db4",
+              "file_id": "be0f19f4-d071-40d3-a2c2-81908ce873ed",
+              "source_url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/be0f19f4-d071-40d3-a2c2-81908ce873ed/file_downloaded",
+              "local_path": "data/STNet/mendeley_v5/BC23901_C2_Coords.tsv.gz",
+              "local_exists_stat_only": false,
+              "local_stat_bytes": null,
+              "payload_opened_or_hashed_this_turn": false,
+              "needed_for_unannotated_native_pair_moment": false
+            }
+          ],
+          "existing_structural_assay_header": {
+            "path": "data/derived/R0_structural_qc_v2/BC23901_C2.genes.json",
+            "bytes": 364866,
+            "sha256": "f39e3d8d9a13ad443b3152883f3154d2eed12404ebfe0480dade86048de9655c"
+          },
+          "stored_header_gene_names": 18082,
+          "all_names_match_Ensembl_gene_ID_pattern": false,
+          "singleton_Ensembl_gene_names": 17392,
+          "ambiguous_composite_feature_names": 690,
+          "other_feature_names": [],
+          "ambiguous_feature_examples": [
+            "__ambiguous[ENSG00000001630+ENSG00000240720]",
+            "__ambiguous[ENSG00000003756+ENSG00000004534]",
+            "__ambiguous[ENSG00000004059+ENSG00000106328]"
+          ],
+          "nominal_capture_diameter_um_from_R0_metadata": 100.0,
+          "header_is_training_HVG_or250_output": false,
+          "header_evidence_scope": "existing structural assay-header inventory; no count values rechecked",
+          "G6_availability": "UNRESOLVED_VERSIONED_HGNC_ENSEMBL_MAP_REQUIRED; symbol absence not inferred"
+        },
+        {
+          "source_section_id": "BC23901_D1",
+          "replicate": "D1",
+          "assets": [
+            {
+              "patient": "BC23901",
+              "replicate": "D1",
+              "source_section_id": "BC23901_D1",
+              "kind": "count_matrix",
+              "filename": "BC23901_D1_stdata.tsv.gz",
+              "source_declared_bytes": 1491389,
+              "source_declared_sha256_unverified_this_turn": "12ec1478b4ee30992eea30a4d21caf8427e9de309a83e6c55fb10142bdbaee7d",
+              "file_id": "d1da4ffb-5a46-494b-83a5-f33609046ec0",
+              "source_url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/d1da4ffb-5a46-494b-83a5-f33609046ec0/file_downloaded",
+              "local_path": "data/STNet/mendeley_v5/BC23901_D1_stdata.tsv.gz",
+              "local_exists_stat_only": true,
+              "local_stat_bytes": 1491389,
+              "payload_opened_or_hashed_this_turn": false,
+              "needed_for_unannotated_native_pair_moment": true
+            },
+            {
+              "patient": "BC23901",
+              "replicate": "D1",
+              "source_section_id": "BC23901_D1",
+              "kind": "histology_image",
+              "filename": "HE_BT23901_D1.jpg",
+              "source_declared_bytes": 4940925,
+              "source_declared_sha256_unverified_this_turn": "bebcb716886199301c7f5fa06b3e667b3e0193a00567961c9c2a9f271deeedcd",
+              "file_id": "8d7b82d7-f306-44a5-9dc6-85cb4c347474",
+              "source_url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/8d7b82d7-f306-44a5-9dc6-85cb4c347474/file_downloaded",
+              "local_path": "data/STNet/mendeley_v5/HE_BT23901_D1.jpg",
+              "local_exists_stat_only": true,
+              "local_stat_bytes": 4940925,
+              "payload_opened_or_hashed_this_turn": false,
+              "needed_for_unannotated_native_pair_moment": true
+            },
+            {
+              "patient": "BC23901",
+              "replicate": "D1",
+              "source_section_id": "BC23901_D1",
+              "kind": "spot_coordinates",
+              "filename": "spots_BT23901_D1.csv.gz",
+              "source_declared_bytes": 3425,
+              "source_declared_sha256_unverified_this_turn": "7e111d10168fd030082ed235a0b2bb3df82b9cfcfdc031b81c7cb3856ea76cf9",
+              "file_id": "e2e0a628-2d20-4f69-810b-990ee06c0af2",
+              "source_url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/e2e0a628-2d20-4f69-810b-990ee06c0af2/file_downloaded",
+              "local_path": "data/STNet/mendeley_v5/spots_BT23901_D1.csv.gz",
+              "local_exists_stat_only": true,
+              "local_stat_bytes": 3425,
+              "payload_opened_or_hashed_this_turn": false,
+              "needed_for_unannotated_native_pair_moment": true
+            },
+            {
+              "patient": "BC23901",
+              "replicate": "D1",
+              "source_section_id": "BC23901_D1",
+              "kind": "tumor_annotation",
+              "filename": "BC23901_D1_Coords.tsv.gz",
+              "source_declared_bytes": 1951,
+              "source_declared_sha256_unverified_this_turn": "7f46465da2a08867466317dedff1d8f7dd243583faaca3b5e54f6a9e81b4cbb3",
+              "file_id": "4a36c224-c4f6-466e-b597-a3e03ab04aae",
+              "source_url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/4a36c224-c4f6-466e-b597-a3e03ab04aae/file_downloaded",
+              "local_path": "data/STNet/mendeley_v5/BC23901_D1_Coords.tsv.gz",
+              "local_exists_stat_only": false,
+              "local_stat_bytes": null,
+              "payload_opened_or_hashed_this_turn": false,
+              "needed_for_unannotated_native_pair_moment": false
+            }
+          ],
+          "existing_structural_assay_header": {
+            "path": "data/derived/R0_structural_qc_v2/BC23901_D1.genes.json",
+            "bytes": 354807,
+            "sha256": "c05688ad0b0ffec4710efed1e632a3110611c957346362155981ea1a6cf62e35"
+          },
+          "stored_header_gene_names": 17636,
+          "all_names_match_Ensembl_gene_ID_pattern": false,
+          "singleton_Ensembl_gene_names": 16999,
+          "ambiguous_composite_feature_names": 637,
+          "other_feature_names": [],
+          "ambiguous_feature_examples": [
+            "__ambiguous[ENSG00000001630+ENSG00000240720]",
+            "__ambiguous[ENSG00000004059+ENSG00000106328]",
+            "__ambiguous[ENSG00000007545+ENSG00000261732]"
+          ],
+          "nominal_capture_diameter_um_from_R0_metadata": 100.0,
+          "header_is_training_HVG_or250_output": false,
+          "header_evidence_scope": "existing structural assay-header inventory; no count values rechecked",
+          "G6_availability": "UNRESOLVED_VERSIONED_HGNC_ENSEMBL_MAP_REQUIRED; symbol absence not inferred"
+        }
+      ],
+      "core_file_count": 6,
+      "core_source_declared_and_local_stat_bytes": 12784844,
+      "optional_annotation_declared_bytes": 3881,
+      "optional_annotation_missing_locally": [
+        "BC23901_C2_Coords.tsv.gz",
+        "BC23901_D1_Coords.tsv.gz"
+      ],
+      "R0_registered_adaptive": true,
+      "later_C15_C16_roles_found_in_reviewed_M1": [],
+      "no_later_role_found_does_not_imply_fresh": true,
+      "independent_field_or_mixing_validation": "NOT_ESTABLISHED"
+    },
+    {
+      "patient": "BC23287",
+      "source_subtype": "HER2_luminal",
+      "reported_patient_label_not_author_independent_identity": true,
+      "replicate_labels": [
+        "C1",
+        "C2",
+        "D1"
+      ],
+      "sections": [
+        {
+          "source_section_id": "BC23287_C1",
+          "replicate": "C1",
+          "assets": [
+            {
+              "patient": "BC23287",
+              "replicate": "C1",
+              "source_section_id": "BC23287_C1",
+              "kind": "count_matrix",
+              "filename": "BC23287_C1_stdata.tsv.gz",
+              "source_declared_bytes": 1190431,
+              "source_declared_sha256_unverified_this_turn": "623ed59048052295cff3e6f64934dc3390598163e3d2a9d4b26f2e3146b0afa4",
+              "file_id": "96122c60-595f-41c4-80b8-a58e27282ae1",
+              "source_url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/96122c60-595f-41c4-80b8-a58e27282ae1/file_downloaded",
+              "local_path": "data/STNet/mendeley_v5/BC23287_C1_stdata.tsv.gz",
+              "local_exists_stat_only": true,
+              "local_stat_bytes": 1190431,
+              "payload_opened_or_hashed_this_turn": false,
+              "needed_for_unannotated_native_pair_moment": true
+            },
+            {
+              "patient": "BC23287",
+              "replicate": "C1",
+              "source_section_id": "BC23287_C1",
+              "kind": "histology_image",
+              "filename": "HE_BT23287_C1.jpg",
+              "source_declared_bytes": 4243483,
+              "source_declared_sha256_unverified_this_turn": "4736611b96becbeee4e426f701c47355f7612651393d45f4fa5572e9bb624e5e",
+              "file_id": "64b31f12-880d-4138-94e8-6d311560c054",
+              "source_url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/64b31f12-880d-4138-94e8-6d311560c054/file_downloaded",
+              "local_path": "data/STNet/mendeley_v5/HE_BT23287_C1.jpg",
+              "local_exists_stat_only": true,
+              "local_stat_bytes": 4243483,
+              "payload_opened_or_hashed_this_turn": false,
+              "needed_for_unannotated_native_pair_moment": true
+            },
+            {
+              "patient": "BC23287",
+              "replicate": "C1",
+              "source_section_id": "BC23287_C1",
+              "kind": "spot_coordinates",
+              "filename": "spots_BT23287_C1.csv.gz",
+              "source_declared_bytes": 2984,
+              "source_declared_sha256_unverified_this_turn": "740b996843ae5d38dab7da6d8ffd2d01453e411f36166b7e7e129132b1ea6b3c",
+              "file_id": "592f1581-0e85-4229-a808-d35a8efeb67e",
+              "source_url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/592f1581-0e85-4229-a808-d35a8efeb67e/file_downloaded",
+              "local_path": "data/STNet/mendeley_v5/spots_BT23287_C1.csv.gz",
+              "local_exists_stat_only": true,
+              "local_stat_bytes": 2984,
+              "payload_opened_or_hashed_this_turn": false,
+              "needed_for_unannotated_native_pair_moment": true
+            },
+            {
+              "patient": "BC23287",
+              "replicate": "C1",
+              "source_section_id": "BC23287_C1",
+              "kind": "tumor_annotation",
+              "filename": "BC23287_C1_Coords.tsv.gz",
+              "source_declared_bytes": 1632,
+              "source_declared_sha256_unverified_this_turn": "d96332e9c12a132016270aa58d500833122ab49fa51d1873f5e5768c648903da",
+              "file_id": "23747f7f-7567-418c-999d-bca6f07b4842",
+              "source_url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/23747f7f-7567-418c-999d-bca6f07b4842/file_downloaded",
+              "local_path": "data/STNet/mendeley_v5/BC23287_C1_Coords.tsv.gz",
+              "local_exists_stat_only": false,
+              "local_stat_bytes": null,
+              "payload_opened_or_hashed_this_turn": false,
+              "needed_for_unannotated_native_pair_moment": false
+            }
+          ],
+          "existing_structural_assay_header": {
+            "path": "data/derived/R0_structural_qc_v2/BC23287_C1.genes.json",
+            "bytes": 335728,
+            "sha256": "3e3f58ba8372f82d46b64672727b2192420dde7c32c27e3aae7fd5f2a4d92343"
+          },
+          "stored_header_gene_names": 16744,
+          "all_names_match_Ensembl_gene_ID_pattern": false,
+          "singleton_Ensembl_gene_names": 16170,
+          "ambiguous_composite_feature_names": 574,
+          "other_feature_names": [],
+          "ambiguous_feature_examples": [
+            "__ambiguous[ENSG00000001630+ENSG00000240720]",
+            "__ambiguous[ENSG00000004059+ENSG00000106328]",
+            "__ambiguous[ENSG00000006194+ENSG00000281005]"
+          ],
+          "nominal_capture_diameter_um_from_R0_metadata": 100.0,
+          "header_is_training_HVG_or250_output": false,
+          "header_evidence_scope": "existing structural assay-header inventory; no count values rechecked",
+          "G6_availability": "UNRESOLVED_VERSIONED_HGNC_ENSEMBL_MAP_REQUIRED; symbol absence not inferred"
+        },
+        {
+          "source_section_id": "BC23287_C2",
+          "replicate": "C2",
+          "assets": [
+            {
+              "patient": "BC23287",
+              "replicate": "C2",
+              "source_section_id": "BC23287_C2",
+              "kind": "count_matrix",
+              "filename": "BC23287_C2_stdata.tsv.gz",
+              "source_declared_bytes": 1168138,
+              "source_declared_sha256_unverified_this_turn": "7722a6e40f6b00fef11430946ff1b51484257ed7f8e129d3865b3d5d8951b893",
+              "file_id": "1fd06d6f-59b7-4987-b327-c2cc7255db51",
+              "source_url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/1fd06d6f-59b7-4987-b327-c2cc7255db51/file_downloaded",
+              "local_path": "data/STNet/mendeley_v5/BC23287_C2_stdata.tsv.gz",
+              "local_exists_stat_only": true,
+              "local_stat_bytes": 1168138,
+              "payload_opened_or_hashed_this_turn": false,
+              "needed_for_unannotated_native_pair_moment": true
+            },
+            {
+              "patient": "BC23287",
+              "replicate": "C2",
+              "source_section_id": "BC23287_C2",
+              "kind": "histology_image",
+              "filename": "HE_BT23287_C2.jpg",
+              "source_declared_bytes": 4768432,
+              "source_declared_sha256_unverified_this_turn": "7dd37a72edab69a5d39327fd39926a3d9067951a0e0cd6a60beb17033e738a6b",
+              "file_id": "4eb92ad4-27e5-4bb5-8883-507e013474a5",
+              "source_url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/4eb92ad4-27e5-4bb5-8883-507e013474a5/file_downloaded",
+              "local_path": "data/STNet/mendeley_v5/HE_BT23287_C2.jpg",
+              "local_exists_stat_only": true,
+              "local_stat_bytes": 4768432,
+              "payload_opened_or_hashed_this_turn": false,
+              "needed_for_unannotated_native_pair_moment": true
+            },
+            {
+              "patient": "BC23287",
+              "replicate": "C2",
+              "source_section_id": "BC23287_C2",
+              "kind": "spot_coordinates",
+              "filename": "spots_BT23287_C2.csv.gz",
+              "source_declared_bytes": 3860,
+              "source_declared_sha256_unverified_this_turn": "ed020be1dc991d630ae6de7da89ca7e84843518754ffa07731480a60a43834f3",
+              "file_id": "c7958e63-2c72-43fe-8607-27b8e9d71209",
+              "source_url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/c7958e63-2c72-43fe-8607-27b8e9d71209/file_downloaded",
+              "local_path": "data/STNet/mendeley_v5/spots_BT23287_C2.csv.gz",
+              "local_exists_stat_only": true,
+              "local_stat_bytes": 3860,
+              "payload_opened_or_hashed_this_turn": false,
+              "needed_for_unannotated_native_pair_moment": true
+            },
+            {
+              "patient": "BC23287",
+              "replicate": "C2",
+              "source_section_id": "BC23287_C2",
+              "kind": "tumor_annotation",
+              "filename": "BC23287_C2_Coords.tsv.gz",
+              "source_declared_bytes": 2197,
+              "source_declared_sha256_unverified_this_turn": "48758f197c393400fc04d972a5e8347924058438533252526f5961a85b7dec2c",
+              "file_id": "a9e86a94-6013-476f-9681-18de186c9983",
+              "source_url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/a9e86a94-6013-476f-9681-18de186c9983/file_downloaded",
+              "local_path": "data/STNet/mendeley_v5/BC23287_C2_Coords.tsv.gz",
+              "local_exists_stat_only": false,
+              "local_stat_bytes": null,
+              "payload_opened_or_hashed_this_turn": false,
+              "needed_for_unannotated_native_pair_moment": false
+            }
+          ],
+          "existing_structural_assay_header": {
+            "path": "data/derived/R0_structural_qc_v2/BC23287_C2.genes.json",
+            "bytes": 336564,
+            "sha256": "d424c4d823e4998f678a8959b1635f5b7f6467baeb8f8965c4e85791f281b648"
+          },
+          "stored_header_gene_names": 16773,
+          "all_names_match_Ensembl_gene_ID_pattern": false,
+          "singleton_Ensembl_gene_names": 16198,
+          "ambiguous_composite_feature_names": 575,
+          "other_feature_names": [],
+          "ambiguous_feature_examples": [
+            "__ambiguous[ENSG00000001630+ENSG00000240720]",
+            "__ambiguous[ENSG00000004059+ENSG00000106328]",
+            "__ambiguous[ENSG00000006194+ENSG00000281005]"
+          ],
+          "nominal_capture_diameter_um_from_R0_metadata": 100.0,
+          "header_is_training_HVG_or250_output": false,
+          "header_evidence_scope": "existing structural assay-header inventory; no count values rechecked",
+          "G6_availability": "UNRESOLVED_VERSIONED_HGNC_ENSEMBL_MAP_REQUIRED; symbol absence not inferred"
+        },
+        {
+          "source_section_id": "BC23287_D1",
+          "replicate": "D1",
+          "assets": [
+            {
+              "patient": "BC23287",
+              "replicate": "D1",
+              "source_section_id": "BC23287_D1",
+              "kind": "count_matrix",
+              "filename": "BC23287_D1_stdata.tsv.gz",
+              "source_declared_bytes": 1327758,
+              "source_declared_sha256_unverified_this_turn": "8ce7385214139220efe5efc4a3e902e1103ddb69ece34add21003a9ae8000df4",
+              "file_id": "55d2c259-c512-4d4c-9849-03e265cd0f42",
+              "source_url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/55d2c259-c512-4d4c-9849-03e265cd0f42/file_downloaded",
+              "local_path": "data/STNet/mendeley_v5/BC23287_D1_stdata.tsv.gz",
+              "local_exists_stat_only": true,
+              "local_stat_bytes": 1327758,
+              "payload_opened_or_hashed_this_turn": false,
+              "needed_for_unannotated_native_pair_moment": true
+            },
+            {
+              "patient": "BC23287",
+              "replicate": "D1",
+              "source_section_id": "BC23287_D1",
+              "kind": "histology_image",
+              "filename": "HE_BT23287_D1.jpg",
+              "source_declared_bytes": 5374085,
+              "source_declared_sha256_unverified_this_turn": "41c0d4ce611620c73b5d55aee75f382910c2965dfabf3a549ec08545b630409a",
+              "file_id": "226c4e97-b0be-474e-b2c7-705dbb6cbe5a",
+              "source_url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/226c4e97-b0be-474e-b2c7-705dbb6cbe5a/file_downloaded",
+              "local_path": "data/STNet/mendeley_v5/HE_BT23287_D1.jpg",
+              "local_exists_stat_only": true,
+              "local_stat_bytes": 5374085,
+              "payload_opened_or_hashed_this_turn": false,
+              "needed_for_unannotated_native_pair_moment": true
+            },
+            {
+              "patient": "BC23287",
+              "replicate": "D1",
+              "source_section_id": "BC23287_D1",
+              "kind": "spot_coordinates",
+              "filename": "spots_BT23287_D1.csv.gz",
+              "source_declared_bytes": 4114,
+              "source_declared_sha256_unverified_this_turn": "bb4661524cfafcd7ec57cc396e7094bee1d54e38a3f1c94f6ec493cc45de9853",
+              "file_id": "7c344241-a7f7-46b5-af97-d6f08fa42e6b",
+              "source_url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/7c344241-a7f7-46b5-af97-d6f08fa42e6b/file_downloaded",
+              "local_path": "data/STNet/mendeley_v5/spots_BT23287_D1.csv.gz",
+              "local_exists_stat_only": true,
+              "local_stat_bytes": 4114,
+              "payload_opened_or_hashed_this_turn": false,
+              "needed_for_unannotated_native_pair_moment": true
+            },
+            {
+              "patient": "BC23287",
+              "replicate": "D1",
+              "source_section_id": "BC23287_D1",
+              "kind": "tumor_annotation",
+              "filename": "BC23287_D1_Coords.tsv.gz",
+              "source_declared_bytes": 2313,
+              "source_declared_sha256_unverified_this_turn": "3e2a7c5cc239e945c4b64b14457ae010ef6c774d7f496aab01a1292f864d7396",
+              "file_id": "90c349a6-b85d-44dc-9aae-8b302356f8dc",
+              "source_url": "https://data.mendeley.com/public-files/datasets/29ntw7sh4r/files/90c349a6-b85d-44dc-9aae-8b302356f8dc/file_downloaded",
+              "local_path": "data/STNet/mendeley_v5/BC23287_D1_Coords.tsv.gz",
+              "local_exists_stat_only": false,
+              "local_stat_bytes": null,
+              "payload_opened_or_hashed_this_turn": false,
+              "needed_for_unannotated_native_pair_moment": false
+            }
+          ],
+          "existing_structural_assay_header": {
+            "path": "data/derived/R0_structural_qc_v2/BC23287_D1.genes.json",
+            "bytes": 337682,
+            "sha256": "72a20b86ca4f177770dccce4c40eea2bcb5ad7d6a8d6ee9545899140ced497ae"
+          },
+          "stored_header_gene_names": 16826,
+          "all_names_match_Ensembl_gene_ID_pattern": false,
+          "singleton_Ensembl_gene_names": 16240,
+          "ambiguous_composite_feature_names": 586,
+          "other_feature_names": [],
+          "ambiguous_feature_examples": [
+            "__ambiguous[ENSG00000001630+ENSG00000240720]",
+            "__ambiguous[ENSG00000004059+ENSG00000106328]",
+            "__ambiguous[ENSG00000015479+ENSG00000280987]"
+          ],
+          "nominal_capture_diameter_um_from_R0_metadata": 100.0,
+          "header_is_training_HVG_or250_output": false,
+          "header_evidence_scope": "existing structural assay-header inventory; no count values rechecked",
+          "G6_availability": "UNRESOLVED_VERSIONED_HGNC_ENSEMBL_MAP_REQUIRED; symbol absence not inferred"
+        }
+      ],
+      "core_file_count": 9,
+      "core_source_declared_and_local_stat_bytes": 18083285,
+      "optional_annotation_declared_bytes": 6142,
+      "optional_annotation_missing_locally": [
+        "BC23287_C1_Coords.tsv.gz",
+        "BC23287_C2_Coords.tsv.gz",
+        "BC23287_D1_Coords.tsv.gz"
+      ],
+      "R0_registered_adaptive": true,
+      "later_C15_C16_roles_found_in_reviewed_M1": [],
+      "no_later_role_found_does_not_imply_fresh": true,
+      "independent_field_or_mixing_validation": "NOT_ESTABLISHED"
+    }
+  ],
+  "combined_core_files": 15,
+  "combined_core_local_stat_bytes": 30868129,
+  "shared_metadata_csv_bytes": 7857,
+  "combined_core_plus_one_csv_bytes": 30875986,
+  "optional_annotation_bytes": 10023,
+  "G6_ordered_unselected_proposal": [
+    "CXCL9",
+    "CXCL10",
+    "CD3D",
+    "CD3E",
+    "CD8A",
+    "CD8B"
+  ],
+  "fixed_w_unselected_proposal": [
+    0.5,
+    0.5,
+    -0.25,
+    -0.25,
+    -0.25,
+    -0.25
+  ],
+  "G6_status": "UNRESOLVED: reviewed inventories contain singleton Ensembl IDs and ambiguous composite features. M1 records no gene mapping performed. Need a versioned HGNC/Ensembl crosswalk, explicit ambiguous-feature handling and source-header join. No gene declared absent; no replacement panel. Structural assay catalogue differs from model-selected250/HVG output.",
+  "readiness": "NO_VALIDATED_INDEPENDENT_FIELD_DISCRIMINATOR_READY",
+  "missing_conditions": [
+    "credible independent replicated fields or prespecified spatialmixing/localstationarity+buffer design;replicate suffixes alone do not establish blocks/independence",
+    "versionedG6identifier/header join and native untransformed deposited-count/zero/support contract",
+    "patient/section/source alias and encoder-pretraining exposure record;all23remainadaptive",
+    "H descriptor/coordinate/assay interface and physical support provenance;no compatible readyembeddings established",
+    "crossfitted evaluator pairmargins from separate RNA supports with common nuisance/control score and full fitting/cost ledger;no ready margins established"
+  ],
+  "scientific_split_or_new_panel_selected": false,
+  "fresh_confirmation_claim": false,
+  "HEST_status": "known unresolved baseline from V006/section11 only;not a second new alternative and not reaudited"
+}

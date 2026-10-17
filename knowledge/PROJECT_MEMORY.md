@@ -1,3 +1,11 @@
+> D210 authority update, 2026-10-17: PLAN/STATE/registry alone define current
+> work. The dated method/unfit/current claims below are historical lessons;
+> consult their original source and later supersession. Whole-project mapping:
+> knowledge/research_hub_20261016/project_reconciliation_20261017.md. The active
+> reanchor returns to H&E-to-ST and separates representation, observation,
+> algorithm and optimization. Five-event project review is tracked in
+> coordination/research_hub_20261016/reanchor_cycle.json. No old queue revives.
+
 # Durable project memory
 
 This is project-local semantic memory, not a second plan or a substitute for live source. Current stage/tasks live in PLAN.md/STATE.md; exact historical events live in DECISIONS.md and its generated index. The latest direct-user principles live in protocols/RESEARCH_PRINCIPLES_20261014.md.

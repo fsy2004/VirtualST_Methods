@@ -1,0 +1,89 @@
+{
+  "schema": "virtualst.bounded_methods_selection.v1",
+  "created_utc": "2026-10-17T03:14:02.906897+00:00",
+  "scope": "Finite original-Methods update for D210 H&E-to-spatial gene expression; not systematic review/exhaustive2026 census",
+  "query_provenance": {
+    "executed_by": "predecessor literature V002",
+    "date": "2026-10-17",
+    "source": {
+      "path": "knowledge/cross_domain_20261016/v009_he_st_reanchor/HANDOFF_LITERATURE_20261017_v003.md",
+      "bytes": 15459,
+      "sha256": "402f509f467767e0e23b139dff90e37822cd662543cd7ba91042cb0fde81840a"
+    },
+    "queries": [
+      "\"HESpotEx\" spatial transcriptomics histology",
+      "\"STPath\" histology transcriptomics 2026",
+      "\"spatial transcriptomics\" histology \"2026\" multiscale count prediction gene",
+      "iSTAR Inferring super resolution tissue architecture histology Nature Biotechnology official github 2024",
+      "\"HESpotEx\" \"GenAR\" \"2026\" prediction histology",
+      "\"histology\" \"spatial transcriptomics\" \"2026\" \"alignment\" \"benchmark\" primary"
+    ],
+    "exact_hit_counts": "not reconstructed; no fabricated counts",
+    "rerun_by_v003": false
+  },
+  "selection_rule": "Three complementary algorithm mechanisms: retained local/context/support supervision; fit-only molecular-latent teaching; count hierarchy/ordinal decoding. Reuse original Methods/code caches, stop after transfer.",
+  "selected_lineages": [
+    {
+      "id": "V009-ISTAR",
+      "note": "knowledge/cross_domain_20261016/v009_he_st_reanchor/istar.md",
+      "depth_metadata": "literature/cross_domain_20261016/v009_he_st_reanchor/istar/source_registry.json"
+    },
+    {
+      "id": "V009-HESPOTEX",
+      "note": "knowledge/cross_domain_20261016/v009_he_st_reanchor/hespotex.md",
+      "depth_metadata": "literature/cross_domain_20261016/v009_he_st_reanchor/hespotex/source_registry.json"
+    },
+    {
+      "id": "V009-GENAR",
+      "note": "knowledge/cross_domain_20261016/v009_he_st_reanchor/genar.md",
+      "depth_metadata": "literature/cross_domain_20261016/v009_he_st_reanchor/genar/sources.jsonl"
+    }
+  ],
+  "unselected_metadata_or_snippet_leads": [
+    {
+      "name": "STAG",
+      "id": "10.1016/j.media.2026.104206"
+    },
+    {
+      "name": "Path2Space",
+      "id": "10.1016/j.cell.2026.04.023"
+    },
+    {
+      "name": "COAST",
+      "id": "https://papers.miccai.org/miccai-2026/0178-Paper5249.html"
+    },
+    {
+      "name": "SpaFactor",
+      "id": "arXiv:2609.28563"
+    },
+    {
+      "name": "PaSTel",
+      "id": "arXiv:2608.14924"
+    },
+    {
+      "name": "STPath",
+      "id": "10.1038/s41746-025-02020-3"
+    },
+    {
+      "name": "CMRCNet/DeepSpotM",
+      "id": "unresolved leads; no bibliographic/mechanistic assertion"
+    }
+  ],
+  "blocked_unread_lead": {
+    "url": "https://openreview.net/pdf/4e0ffa2dfb9deb103c0fb77d4c40c9c74a951fdf.pdf",
+    "status": "browser challenge in predecessor; not read; no bypass"
+  },
+  "access_version_limits": [
+    "HESpotEx main Methods/PDF not obtained: publisher identity redirect/HTML masquerading as PDF; supplement and code only",
+    "GenAR formal2026 body/abs/PDF HTTP403; v1 and current code remain distinct versions",
+    "iSTAR accepted manuscript reused; current code postdates publication"
+  ],
+  "not_selected_or_performed": [
+    "fourth deep source",
+    "new data/weights",
+    "author code execution",
+    "fitting/tests/config/release",
+    "final direction/panel/split/run decision"
+  ],
+  "source_claim_vs_project_efficacy": "Published numbers are author claims; no independent scientific reproduction in this packet"
+}

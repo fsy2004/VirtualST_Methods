@@ -2632,3 +2632,152 @@ No actual payload/scientificfit/release or final scientific mainline selected.
 All previous11scientificcalls/56objects/1940AdamW and failedscreen remain unchanged.
 Both capabilityroutes remain open; a concrete useful operation, replication model
 and held evaluator must precede a later real discriminator. D186 continues.
+
+
+## D208 / 2026-10-17 / Actual METHOD V011 continuation, same hub and construction
+
+METHODV010 reported a new observed actual automatic compaction, stopped all3
+delegates and all own source/shared writes, then created exactlyone requested
+6.1-sol/ultra ready METHODV01101a14797-dfc3-7260-9c5f-2afb62e71a10. Hub verified
+finalreceipt/handoff/partialcontract pins and actual33item sidebar membership.
+V011 is now solemethod except the registry's two root numerical-core exclusions;
+V006 remains solehub and literatureV002 unchanged. No clone/worktree/newproject.
+
+Only partial unverified contract.py landed before transfer. No new tests or six
+planned known-law fits ran. All3old helpers STOPPED; root disjoint numerical
+builder owns balance.py/test_balance.py until explicitSTOP, avoiding idle handoff
+time without competing writers. Source/fixture/options and all historical
+scientific results/ledger remain unchanged. Root acceptance receipt binds the
+actual identities and hashes; this is no scientific release or mainline choice.
+
+
+## D209 / 2026-10-17 / Relative-moment construction, risk refinement and concrete RNA-alias repair
+
+New relative_moment_v001 completed16source/testpins and71componentchecks across
+separate invocations. Six fixed300update oracle-table fits completedONCE/exit0,
+1800constructedAdamW/6exactH-onlyreloads. Field/direct both recover signedS,
+meanKL7.97e-10/1.23e-9 versus constant/null.0134237; no substantive uniquefield
+increment. Wrong(.6,.4) margins produce spuriousnullS~.149. Separate raw nuisance
+2fits80updates/9checkpoints learns the population pair-margin~.8273 instead of
+realizedfraction.5.1880constructed updates stay separate from scientific1940.
+Root verified101pinrows/92uniquepaths,13executedclosure and independent scalar
+odds/analyticgradient3casePASS, nofit/fullsuite rerun. Full intake binds evidence.
+
+A focused independent read-only review found a P1 buffer identity defect:
+sameRNAinput/originalsupport can crossfold via differentH/section wrappers.
+Executed independent-field fixture is unaffected. v001bufferAPI is prohibited;
+METHODV011 owns only NEW v002 prefit RNAkey+buffer guard/tests, no oldsourceedit
+or6fit/rawcheck retry. Preserve this concrete failure and every prior adverse
+scientific result. Identity exclusion never proves physical independence.
+
+Critical6-astra/ultra derivation COMPLETE_STOPPED corrects earlier truth-only
+risk wording. For arbitrary fixed sealedB under stableconditional scoredmean,
+R_B(mhat)-R_B(m*)=tau KL(P_B(m*)||P_B(mhat)); risk differences/expectedgradient
+are locally marginorthogonal too. Root independently checked the identity at
+falseB, finite ranking reversal and dependent-positive-nuisance counterexample.
+FiniteBdependentbias, dependence remainder, positivity/curvature and calibration
+requirements remain; no rates/CI/validatedSranking/scientificefficacy follows.
+
+V00812textpins/8parentmanifests accepted; no ready validatednativeROItrueSranking
+reference/freshcohort. ConditionalheldCE is a different bounded nextstep after
+source-conditioned sampling/calibration/sensitivity/cost design. ProgramG6 stays
+proposalonly; source-pooling capturecounterexample binding. No actualpayload/
+scientificfit/config/release or finalmainline choice. Scientificledger11/56/1940
+and D186 authority unchanged. Next concrete task is aliasguard, then NEWconditional
+adapter/metadata/cost contract, without ordinary approval repetition.
+
+
+## D210 / 2026-10-17 / Direct user whole-project and H&E-to-ST reorientation
+
+User asks to organize/reconcile the whole project after many attempted methods;
+lack of large gains may reflect a poor implementation/optimization algorithm,
+a mismatched method, or both. Build paradigm/model/algorithm from BOTH H&E slice
+and spatial-transcriptomic measurement properties; read more original literature,
+develop our own algorithms, update and follow the solePLAN. User adds a
+comprehensive project/plan/principles reread every5actualcompactions to prevent
+large scientific drift. No new scientific result or finalmainline is declared.
+
+Full160-line mandate and currentPLAN recovered separately in boundedparts, then
+principles/README/liveGit/currentevidence. V002 necessaryaliasrepair is COMPLETE
+and pendingrootintake; sourceworkerthenstandby. New conditionalCE adapter/actual
+run is no longer the automatic nextqueue. Registry assigns disjoint projectwide
+method/run inventory, original H&E/ST Methods/code reading and critical own-
+algorithm reconstruction. Root integrates them into solePLAN without moving/
+deleting source/data or erasing failed/capped/unscored results.
+
+Five observedhub continuation receipts HUB001-005 deduplicated; the current
+user-requested project review covers this milestone, next10. Worker-role events
+remain separate; everycompactionfullrecovery and one-successor rules retained.
+No inferredevent/runtimepercentage/automation/newrepo. Scientific11/56/1940
+campaign ledger and earlier campaign histories remain separately attributable.
+
+D210 support-role continuation: literatureV002 observedactualcompaction, saved/
+verifiedhandoff and created exactlyone6.1-sol/ultra readyV003
+01a147d4-99c8-7851-8ae1-423eb625113d; parent/allolddelegates STOPPED. Root registered
+actualID/ACK,34sidebaritemsverified. Samev009only, frozen3primarynotes, pending
+finiteMethods_transfer/packet closure; no expandedsearch orscientificrelease.
+HubV006 and scientificledger unchanged; this doesnot increment hubcounter5.
+
+
+## D211 / 2026-10-17 / Complete whole-project reanchor; construct native-expression algorithm
+
+D210 source packets are COMPLETE_STOPPED and root fully read/integrated. Inventory
+contains26families/evidenceunits,28config pins and143metadata/source snapshots;
+31own-algorithm source pins and21V009files178200B checked. Six mutable inventory
+navigation snapshots and one algorithm STATE snapshot changed under canonical
+ownership; scientific source/config pins exact. Root intake preserves distinctions.
+First intake attempt stopped before output on an overly narrow STOP status literal;
+recognized actual explicit STOP token, no evidence/scientific change or fit replay.
+
+Most recent models share frozen pooledKaiko768. This identifies an untested pixel/
+token adaptation frontier, not the cause of every failure or absent H signal.
+Preserve mixed large averages (M1relativev2 40.96%/2of6;allocation9.37%/2of4),
+all failures/caps/unscored outcomes, and recent11/56/1940 scope distinct from unknown
+lifetime count. Separate implementation, optimization, finite representation/model,
+task/proxy/metric and unresolved measurement/data/source explanations.
+
+PLAN7.0 returns the primary output to expected observed native gene counts. Own
+complete proposal mu=A V B uses retained/adaptable local/context image tokens,
+honest sparse support convention, masked working-frailty mean score, streamed
+allocations, exact simplex Q-profile roots and deterministic full-Q neural GEM.
+Same-forward BP, independent oracle and strong unrestricted MIL controls remain
+essential; first infinitesimal gradient is ordinary BP. No novelty/efficacy/fine-
+resolution/mainline claim. Existing METHODV011 receives only NEW source/constructed
+slice after explicit registry dispatch; actual token readiness and real card later.
+Conditional-CE auxiliary adapter is superseded as the automatic queue.
+
+V009 reading/version caveats retained: iSTAR common-support scale recovers sums;
+HESpotEx public-path leakage/teacher caveats do not indict every formal run;
+GenARv1/currentcode losses differ and soft-target/clipping means need a changed
+native-mean bridge. Paper results are not independently reproduced here.
+
+PLAN/STATE/HANDOFF/project/task entries consolidated with recoverable backup and
+labeled historicalPLAN6.07 archive; no source/data/result moves/deletion. Five-
+event project review covering HUB001-005 complete, next10; every-event full recovery
+and one-successor rule retained. A newly observed actual HUB006 compaction now
+requires one verified V007 handoff, preserving existing workers/sole repo/nextsource.
+D186 authorization and final user mainline/resource boundaries unchanged.
+
+
+## D212 / 2026-10-17 / Actual hub compaction HUB006; preserve native-expression implementation
+
+A NEW actual root automatic-compaction summary was observed during D210 integration.
+Full mandate/currentPLAN restored separately, principles/liveGit/roles/evidence read.
+D211 completes the five-event project review and PLAN7.0. Newly recorded HUB006
+makes central-hub eventcount6; next comprehensive milestone10, worker events separate.
+Saved current STATE/HANDOFF and exact pins precede exactly one requested6.1-sol/ultra
+V007 hub successor. No clone/worktree/new scientific repository or duplicate roles.
+
+Existing METHODV011 is ACTIVE only on NEW he_st_measure_v001 source/constructed
+contract; LITERATUREV003 frozen/standby. No real job, card or scientific release.
+Preserve current next construction, all historical failures and D186 permissions.
+Child remains read-only until actual-ready-ID registration/ACK; predecessor owns
+canonical/index/Git until that final registration, then stops all such writes.
+Routine inspected sync excludes every activeworker prefix. Old compaction receipts
+remain immutable and do not trigger another child.
+
+Reading-index rebuild preserved all1830original source observations plus8complete
+manual rows in a new root-owned sidecar; added5version/depth V009 bridges without
+altering frozen sources. Result98sourcefiles/787titlegroups/1852observations is a
+retrieval count, not independent-study/full-read coverage. Exact preservation receipt
+and recoverable index/summary backups retained; no scientific replay.

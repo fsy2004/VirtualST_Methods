@@ -7,12 +7,12 @@
   "coordination_status": "READY_SUCCESSOR_REGISTERED_PREDECESSOR_STOPPED",
   "launching_thread": "01a144e4-c50e-7713-8be6-eea9fd8787db",
   "method_worker": {
-    "thread_id": "01a146d1-7c67-72b0-843b-59585c6d1052",
+    "thread_id": "01a14797-dfc3-7260-9c5f-2afb62e71a10",
     "host": "local",
-    "title": "VirtualST 方法 V010：RNA 自适应学习与直接对照",
+    "title": "VirtualST 方法 V011：H&E 原生表达算法",
     "canonical_write_stop": "ACKNOWLEDGED_NO_CANONICAL_WRITE_BY_V008",
     "acknowledgement_utc": "2026-10-16T15:33:23.275081+00:00",
-    "status": "RELATIVE_MOMENT_V001_CONSTRUCTED_SOURCE_ACTIVE",
+    "status": "ACTIVE_NEW_HE_ST_MEASURE_SOURCE_AND_FIXED_CONSTRUCTED_SLICE_D211",
     "disjoint_pending_files": [],
     "scope": [
       "knowledge/method_construction_20261016/**",
@@ -61,20 +61,20 @@
     "active_exact_files": [],
     "frozen_comparator_completion": "knowledge/method_construction_20261016/completion_v002.json",
     "active_exact_prefixes": [
-      "src/virtualst/method_construction_20261016/relative_moment_v001/",
-      "tests/method_construction_20261016/relative_moment_v001/",
-      "knowledge/method_construction_20261016/relative_moment_v001/",
-      "work/method_construction_20261016/relative_moment_v001/"
+      "src/virtualst/he_st_measure_v001/",
+      "tests/he_st_measure_v001/",
+      "knowledge/method_construction_20261016/he_st_measure_v001/",
+      "work/method_construction_20261016/he_st_measure_v001/"
     ],
     "frozen_direct_query_completion": "knowledge/method_construction_20261016/direct_query/completion_v001.json",
     "source_patches": "FOUR_FINDINGS_CLOSED_88CHECKS_AND_INDEPENDENT_HUB_RECHECK",
     "production_adapter": "COMPLETE_SOURCE_ONLY_NO_ACTUAL_RELEASE",
-    "predecessor_thread_id": "01a145ce-2c57-7ac0-8b9a-6069a1b17b67",
-    "predecessor_source_writes": "ALL_SOURCE_SHARED_WRITES_STOPPED_EXPLICIT_ACK",
-    "continuation_receipt": "knowledge/method_construction_20261016/query_adaptive_v002/continuation_20261017_method_v010.json",
-    "scoped_handoff": "knowledge/method_construction_20261016/query_adaptive_v002/HANDOFF_METHOD_20261017_v010.md",
-    "scoped_handoff_sha256": "b0d52c946873f5b3f9adc174a062b4daa2669b2a725d11241801365bb6ace446",
-    "registered_utc": "2026-10-16T22:26:49.099494+00:00",
+    "predecessor_thread_id": "01a146d1-7c67-72b0-843b-59585c6d1052",
+    "predecessor_source_writes": "ALL_SOURCE_SHARED_WRITES_STOPPED_EXPLICIT_ACK_ALL3DELEGATES_STOPPED",
+    "continuation_receipt": "knowledge/method_construction_20261016/relative_moment_v001/continuation_20261017_method_v011.json",
+    "scoped_handoff": "knowledge/method_construction_20261016/relative_moment_v001/HANDOFF_METHOD_20261017_v011.md",
+    "scoped_handoff_sha256": "23152ddabfee40cf891e45314e67fa5acba2bb0fb90fc4adcf7bb4bf4d8a441f",
+    "registered_utc": "2026-10-17T02:03:53.673301+00:00",
     "frozen_query_pilot_completion": "knowledge/method_construction_20261016/query_pilot_v001/completion_v001.json",
     "hub_intake": "knowledge/research_hub_20261016/query_pilot_intake_v005.json",
     "frozen_cli_fix_completion": "knowledge/method_construction_20261016/query_pilot_v001/cli_fix_v002/completion.json",
@@ -86,8 +86,8 @@
     "runtime_fix_hub_intake": "knowledge/research_hub_20261016/sampling_runtime_fix_intake_v001.json",
     "joint_components_completion": "knowledge/method_construction_20261016/query_joint_design_v001/completion_components_v001.json",
     "joint_preparation_completion": "knowledge/method_construction_20261016/query_joint_design_v001/preparation_v002/completion.json",
-    "pending_continuation_event": "METHOD_V010_20261017_OBSERVED_AUTOMATIC_COMPACTION",
-    "source_writer_until_successor_ack": "TRANSFER_COMPLETE_REGISTERED_CHILD_IS_SOLE_METHOD",
+    "pending_continuation_event": "METHOD_V011_20261017_OBSERVED_AUTOMATIC_COMPACTION",
+    "source_writer_until_successor_ack": "TRANSFER_COMPLETE_REGISTERED_CHILD_SOLE_METHOD_EXCEPT_ROOT_NUMERICAL_CORE",
     "adaptive_completion": "knowledge/method_construction_20261016/query_adaptive_v002/learning_direct_completion.json",
     "arrangement_source_only_contract": {
       "math": "knowledge/research_hub_20261016/h_only_next_construction_v003.md",
@@ -109,14 +109,23 @@
       "old_sources_immutable": true,
       "evidence": "invented laws and computational learning only; exact expected-law example distinct from empirical noisy training",
       "next_receipt": "knowledge/method_construction_20261016/relative_moment_v001/completion_v001.json"
-    }
+    },
+    "active_exact_file_exclusions": [],
+    "root_balance_completion": "knowledge/research_hub_20261016/relative_balanced_core_completion_v001.json",
+    "root_balance_rule": "Root numerical writer STOPPED; both files accepted byte-pinned dependencies. Do not edit without explicit coordinated repair ownership.",
+    "relative_moment_completion": "knowledge/method_construction_20261016/relative_moment_v001/completion_v001.json",
+    "relative_moment_state": "V001_CONSTRUCTED_OUTPUTS_FROZEN; DIRECT_BUFFER_UNSAFE; V002_SAFE_ORIGIN_GUARD_ACCEPTED",
+    "relative_moment_hub_intake": "knowledge/research_hub_20261016/relative_moment_source_intake_v001.json",
+    "alias_repair_completion": "knowledge/method_construction_20261016/relative_moment_nuisance_v002/completion_v001.json",
+    "alias_repair_hub_intake": "knowledge/research_hub_20261016/relative_alias_repair_intake_v002.json",
+    "he_st_source_slice": "coordination/research_hub_20261016/HE_ST_MEASURE_SOURCE_SLICE_v001.md"
   },
   "literature_worker": {
-    "thread_id": "01a14621-0df6-7891-be20-e0d12b38d5cd",
+    "thread_id": "01a147d4-99c8-7851-8ae1-423eb625113d",
     "host": "local",
     "scope_spec": "coordination/research_hub_20261016/LITERATURE_WORKER.md",
-    "title": "VirtualST 文献 V002：稀疏 query 采样证据",
-    "status": "V008_OPERATION_REPLICATION_FEASIBILITY_ACTIVE_SOURCE_METADATA_ONLY",
+    "title": "VirtualST 文献 V003：H&E-to-ST 原始方法整合",
+    "status": "V009_FROZEN_ROOT_INTAKE_ACCEPTED_STANDBY_ALL_WRITERS_STOPPED",
     "scope": [
       "literature/cross_domain_20261016/**",
       "knowledge/cross_domain_20261016/**",
@@ -124,27 +133,27 @@
     ],
     "frozen_manifest": "literature/cross_domain_20261016/packet_manifest_v001.json",
     "manifest_sha256": "1acfae08bd38ce2d3eb19b30cd0a3128ba6aa3801a5f95d7649f15a783a54ba5",
-    "active_exact_prefixes": [
-      "knowledge/cross_domain_20261016/v008_relative_moment_feasibility/",
-      "literature/cross_domain_20261016/v008_relative_moment_feasibility/",
-      "work/cross_domain_literature_20261016/v008_relative_moment_feasibility/"
-    ],
+    "active_exact_prefixes": [],
     "v001_root_aggregate_edits_allowed": false,
     "frozen_comparator_manifest": "literature/cross_domain_20261016/v002_comparators/packet_manifest.json",
     "frozen_units_manifest": "literature/cross_domain_20261016/v003_query_units/packet_manifest.json",
     "frozen_support_manifest": "literature/cross_domain_20261016/v004_support_population/packet_manifest.json",
-    "predecessor_thread_id": "01a14558-0306-7e50-a99a-bfd752b831a3",
-    "predecessor_source_writes": "STOPPED_ALL_SHARED_SOURCE_AND_ALL_THREE_DELEGATES",
-    "continuation_receipt": "knowledge/cross_domain_20261016/v005_conditional_allocation/continuation_20261017_literature_v002.json",
-    "scoped_handoff": "knowledge/cross_domain_20261016/v005_conditional_allocation/HANDOFF_LITERATURE_20261017_v001.md",
-    "scoped_handoff_sha256": "694aeecceb1ce0e70ece43019c4522a9f94b17992e272a18b3babb108e769e0f",
-    "registered_utc": "2026-10-16T19:15:19.901003+00:00",
+    "predecessor_thread_id": "01a14621-0df6-7891-be20-e0d12b38d5cd",
+    "predecessor_source_writes": "STOPPED_ALL_SHARED_SOURCE_WRITES_AND_ALL_OLD_DELEGATES",
+    "continuation_receipt": "knowledge/cross_domain_20261016/v009_he_st_reanchor/continuation_20261017_literature_v003.json",
+    "scoped_handoff": "knowledge/cross_domain_20261016/v009_he_st_reanchor/HANDOFF_LITERATURE_20261017_v003.md",
+    "scoped_handoff_sha256": "402f509f467767e0e23b139dff90e37822cd662543cd7ba91042cb0fde81840a",
+    "registered_utc": "2026-10-17T03:10:32.949014+00:00",
     "frozen_sparse_query_manifest": "literature/cross_domain_20261016/v005_conditional_allocation/packet_manifest.json",
-    "new_scope": "Bounded original-source operation/program and independent-field/evaluator-nuisance feasibility for the completed relative-moment target; no dataset payload, model, fit or canonical writes.",
+    "new_scope": "Finish only finite v009 Methods_transfer/validation/packet integration from frozen iSTAR/HESpotEx/GenAR notes; no expanded search/data/fit.",
     "frozen_arrangement_manifest": "literature/cross_domain_20261016/v006_h_only_arrangement/packet_manifest.json",
     "arrangement_hub_intake": "knowledge/research_hub_20261016/arrangement_literature_intake_v001.json",
     "frozen_identity_manifest": "literature/cross_domain_20261016/v007_her2st_identity/packet_manifest.json",
-    "identity_hub_intake": "knowledge/research_hub_20261016/her2st_identity_intake_v007.json"
+    "identity_hub_intake": "knowledge/research_hub_20261016/her2st_identity_intake_v007.json",
+    "frozen_relative_feasibility_manifest": "literature/cross_domain_20261016/v008_relative_moment_feasibility/packet_manifest.json",
+    "relative_feasibility_hub_intake": "knowledge/research_hub_20261016/relative_feasibility_intake_v008.json",
+    "reanchor_completion": "knowledge/cross_domain_20261016/v009_he_st_reanchor/completion_v003.json",
+    "reanchor_hub_intake": "knowledge/research_hub_20261016/he_st_reanchor_intake_v001.json"
   },
   "central_hub": {
     "thread_id": "01a14784-1d93-74f1-9b5a-ac318438db72",
@@ -155,7 +164,7 @@
     "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_REGISTRATION_ACK",
     "accepted_utc": "2026-10-16T17:45:55.065122+00:00",
     "decision": "D181",
-    "latest_decision": "D207",
+    "latest_decision": "D212",
     "continuation_receipt": "manifests/continuation_20261017_hub_v005.json",
     "predecessor_thread_id": "01a1471a-127c-76d2-b149-845da59a931f",
     "predecessor_canonical_writes": "STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
@@ -370,23 +379,23 @@
       "status": "FROZEN34PINS_SOURCE_CONTRACT_ACCEPTED"
     }
   ],
-  "last_hub_reconciled_utc": "2026-10-17T01:52:25.458508+00:00",
+  "last_hub_reconciled_utc": "2026-10-17T03:33:57.390321+00:00",
   "latest_private_sync": {
-    "schema": "virtualst.private_sync.v014",
-    "created_utc": "2026-10-17T01:39:22.914846+00:00",
+    "schema": "virtualst.private_sync.v015",
+    "created_utc": "2026-10-17T01:54:39.595741+00:00",
     "status": "VERIFIED_EXACT_COMMIT_TREE_VIA_GIT_DATABASE_API",
     "repository": "fsy2004/VirtualST_Methods",
     "private": true,
-    "commit": "dfb7ae15a1a428895301282afb3465bc2a6e7ec0",
-    "tree": "4596f3d2391d1501350eecf40db2e1b018e65621",
-    "parent": "217b1924a3a5ecd94fabf9bfc7810f7c79e11a3e",
-    "file_count": 12,
-    "working_payload_bytes": 607838,
-    "new_unique_blobs_verified": 12,
+    "commit": "c968d2f8bdca0e239547f0f17879ddac184faae1",
+    "tree": "b7a6f9dc5461356e6cb623e90f370fcb2440a9b9",
+    "parent": "dfb7ae15a1a428895301282afb3465bc2a6e7ec0",
+    "file_count": 14,
+    "working_payload_bytes": 1291321,
+    "new_unique_blobs_verified": 14,
     "transport": "Exact Git Database objects + forcefalse fast-forward ref; prior HTTPS reset history retained in v008",
     "source": "All uploaded payloads read from immutable local commit objects; active worktree excluded",
-    "remote_tip": "dfb7ae15a1a428895301282afb3465bc2a6e7ec0",
-    "remote_tree": "4596f3d2391d1501350eecf40db2e1b018e65621",
+    "remote_tip": "c968d2f8bdca0e239547f0f17879ddac184faae1",
+    "remote_tree": "b7a6f9dc5461356e6cb623e90f370fcb2440a9b9",
     "force": false
   },
   "hub_role_history": [
@@ -438,20 +447,28 @@
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST 方法研究",
     "kind": "custom_sidebar_section",
-    "verified_items": 32,
+    "verified_items": 34,
     "saved_local_project_registered": false,
     "literature_v002_membership_verified": true,
     "hub_v003_membership_verified": true,
     "hub_v004_membership_verified": true,
     "method_v010_membership_verified": true,
     "hub_v005_membership_verified": true,
-    "hub_v006_membership_verified": true
+    "hub_v006_membership_verified": true,
+    "method_v011_membership_verified": true,
+    "literature_v003_membership_verified": true
   },
   "literature_role_history": [
     {
       "thread_id": "01a14558-0306-7e50-a99a-bfd752b831a3",
       "status": "STOPPED_AFTER_ACTUAL_AUTOMATIC_COMPACTION",
       "replaced_by": "01a14621-0df6-7891-be20-e0d12b38d5cd"
+    },
+    {
+      "thread_id": "01a14621-0df6-7891-be20-e0d12b38d5cd",
+      "status": "STOPPED_ALL_SHARED_SOURCE_AFTER_ACTUAL_LITERATURE_V003_EVENT",
+      "replaced_by": "01a147d4-99c8-7851-8ae1-423eb625113d",
+      "receipt": "knowledge/cross_domain_20261016/v009_he_st_reanchor/continuation_20261017_literature_v003.json"
     }
   ],
   "hub_disjoint_delegates": {
@@ -607,21 +624,84 @@
     },
     "/root/original_moment_source_check": {
       "requested_model": "gpt-6.1-sol/ultra",
-      "status": "COMPLETE_STOPPED_READ_ONLY",
+      "status": "COMPLETE_STOPPED_FROZEN_D210_PACKET_ROOT_ACCEPTED",
       "files_owned": [],
-      "completion": "knowledge/research_hub_20261016/symmetric_math_intake_v001.json"
+      "completion": "knowledge/research_hub_20261016/symmetric_math_intake_v001.json",
+      "finding": "v001 nuisance buffer path can alias scored RNA via different H/section wrappers; known constructed independent-field check unaffected",
+      "scope": [
+        "knowledge/research_hub_20261016/project_reconciliation_20261017.md",
+        "knowledge/research_hub_20261016/project_reconciliation_20261017.json"
+      ],
+      "purpose": "User-directed whole-project method/run/failure-attribution inventory; no source/canonical/Git mutations",
+      "read_only_followup": "COMPLETE_STOPPED_READ_ONLY_NO_WRITES"
+    },
+    "/root/relative_balanced_core": {
+      "requested_model": "gpt-6.1-sol/ultra",
+      "status": "COMPLETE_STOPPED_ROOT_SOURCE_READ_ACCEPTED",
+      "scope": [
+        "src/virtualst/method_construction_20261016/relative_moment_v001/balance.py",
+        "tests/method_construction_20261016/relative_moment_v001/test_balance.py"
+      ],
+      "actual_payload_fit_or_run": false,
+      "basis": "METHODV010 reports all3previoussource delegates STOPPED; numericalfiles absent, source-only disjoint work during rolecontinuation",
+      "completion": "knowledge/research_hub_20261016/relative_balanced_core_completion_v001.json",
+      "artifact_pins": [
+        {
+          "path": "src/virtualst/method_construction_20261016/relative_moment_v001/balance.py",
+          "bytes": 13952,
+          "sha256": "15ca62588b96af773bf5f137723f7b11149d6be818adf05eddc007b256edf7fc"
+        },
+        {
+          "path": "tests/method_construction_20261016/relative_moment_v001/test_balance.py",
+          "bytes": 12686,
+          "sha256": "728af0d6cf556528781ee4b4f8b7d07123bbbc8f23be202db1ae1aa6702cf755"
+        }
+      ]
+    },
+    "/root/relative_risk_orthogonality": {
+      "requested_model": "gpt-6-astra/ultra",
+      "status": "COMPLETE_STOPPED_FULL_ROOT_INTAKE_AND_ARITHMETIC_CHECK",
+      "scope": [
+        "knowledge/research_hub_20261016/relative_risk_orthogonality_v001.md",
+        "knowledge/research_hub_20261016/relative_risk_orthogonality_v001.json"
+      ],
+      "actual_payload_source_fit_or_run": false,
+      "purpose": "Check and repair local orthogonality statement for arbitrary fixed sealed candidate risks; no algorithm/fixture/realrelease change",
+      "completion": "knowledge/research_hub_20261016/relative_risk_orthogonality_v001.json",
+      "artifact_pins": [
+        {
+          "path": "knowledge/research_hub_20261016/relative_risk_orthogonality_v001.md",
+          "bytes": 8556,
+          "sha256": "68dac9669b75c9ce863f6bf7bf675ce9631b5aca5f67ac70c24bddcf867fe4fd"
+        },
+        {
+          "path": "knowledge/research_hub_20261016/relative_risk_orthogonality_v001.json",
+          "bytes": 5052,
+          "sha256": "05710d947ccdde8f683a2e232fb9b03e696675cc2bab3bd233c7052729c465ac"
+        }
+      ]
+    },
+    "/root/he_st_reconstruction": {
+      "requested_model": "gpt-6-astra/ultra",
+      "status": "COMPLETE_STOPPED_FROZEN_D210_PACKET_ROOT_ACCEPTED",
+      "scope": [
+        "knowledge/research_hub_20261016/he_st_paradigm_reconstruction_v001.md",
+        "knowledge/research_hub_20261016/he_st_paradigm_reconstruction_v001.json"
+      ],
+      "actual_payload_source_fit_or_run": false,
+      "purpose": "Re-anchor in H&E and ST properties, distinguish method from algorithm and construct own concrete algorithm; no selected mainline.",
+      "completion": "knowledge/research_hub_20261016/he_st_paradigm_reconstruction_v001.json"
     }
   },
   "pending_hub_continuation": {
-    "event": "HUB_V005_20261017_OBSERVED_AUTOMATIC_COMPACTION",
-    "receipt": "manifests/continuation_20261017_hub_v005.json",
-    "child_created": true,
-    "predecessor": "01a1471a-127c-76d2-b149-845da59a931f",
-    "status": "READY_REGISTERED_PREDECESSOR_FINAL_WRITES_COMPLETE",
+    "event": "HUB_V006_20261017_OBSERVED_AUTOMATIC_COMPACTION",
+    "receipt": "manifests/continuation_20261017_hub_v006.json",
+    "child_created": false,
+    "predecessor": "01a14784-1d93-74f1-9b5a-ac318438db72",
+    "status": "PREPARED_ONE_SUCCESSOR_REQUIRED",
     "scientific_job_pending": false,
-    "ready_child_thread": "01a14784-1d93-74f1-9b5a-ac318438db72",
-    "registered_utc": "2026-10-17T01:48:15.225922+00:00",
-    "critical_math_status": "COMPLETE_STOPPED"
+    "method_worker_preserved_active": "01a14797-dfc3-7260-9c5f-2afb62e71a10",
+    "literature_worker_preserved_standby": "01a147d4-99c8-7851-8ae1-423eb625113d"
   },
   "method_role_history": [
     {
@@ -629,6 +709,12 @@
       "status": "STOPPED_ALL_SOURCE_SHARED_WRITES_AFTER_ACTUAL_METHOD_V010_COMPACTION",
       "replaced_by": "01a146d1-7c67-72b0-843b-59585c6d1052",
       "receipt": "knowledge/method_construction_20261016/query_adaptive_v002/continuation_20261017_method_v010.json"
+    },
+    {
+      "thread_id": "01a146d1-7c67-72b0-843b-59585c6d1052",
+      "status": "STOPPED_ALL_SOURCE_SHARED_WRITES_AFTER_METHOD_V011_ACTUAL_COMPACTION",
+      "replaced_by": "01a14797-dfc3-7260-9c5f-2afb62e71a10",
+      "receipt": "knowledge/method_construction_20261016/relative_moment_v001/continuation_20261017_method_v011.json"
     }
   ],
   "current_scientific_ledger": {

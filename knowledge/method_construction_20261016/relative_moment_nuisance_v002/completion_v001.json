@@ -1,0 +1,196 @@
+{
+  "accepted_finding": {
+    "executed_v001_independent_field_fixture_affected": false,
+    "failure": "Different H/section wrappers can name the same original RNA input and native support in buffer mode, bypassing H-based exclusion.",
+    "frozen_v001_nexus": [
+      "nuisance.py:109-120 H/section support exclusion",
+      "nuisance.py:336-342 shared RNA identity guard only in independent_fields",
+      "contract.py:384-389 buffer ancestry permission"
+    ],
+    "old_direct_buffer_entry": "UNSAFE for physical-origin exclusion; immutable historical engine retained.",
+    "reproducer": "NEW targeted test constructs the old accepted H-only plan, then verifies v002 rejection before any base fitter call.",
+    "source": "Hub accepted independent reviewer original_moment_source_check finding"
+  },
+  "actual_payload_reads": 0,
+  "all_writes_stopped_after_this_receipt": true,
+  "artifact_pins": [
+    {
+      "bytes": 9456,
+      "path": "work/method_construction_20261016/relative_moment_nuisance_v002/finalize_completion_v001.py",
+      "sha256": "a8b3fe20231120e0211dc75efa58a2efbec7b1458989791355e062b52077116a"
+    },
+    {
+      "bytes": 7444,
+      "path": "work/method_construction_20261016/relative_moment_nuisance_v002/tests/completion.json",
+      "sha256": "7e9d01787bb329a67a5c6061a5f4b5afea16f2dcc1aab41b3d811bbb071dae3e"
+    },
+    {
+      "bytes": 3508,
+      "path": "work/method_construction_20261016/relative_moment_nuisance_v002/tests/unittest_run01.log",
+      "sha256": "31dad73a6c18fcf4001b7e43d84f6d1e0c0f69126c341d60db77c11d46454a2b"
+    },
+    {
+      "bytes": 55,
+      "path": "work/method_construction_20261016/relative_moment_nuisance_v002/tests/unittest_run01_timing.json",
+      "sha256": "b310f314c33d9ce4cee8ecabfa242bb84080700e1304e13295ad81f12029f24a"
+    },
+    {
+      "bytes": 4582,
+      "path": "work/method_construction_20261016/relative_moment_nuisance_v002/tests/UNRESOLVED_roundtrip_6bis8xby/artifact/nuisance.json",
+      "sha256": "206c7420b7eaaf322d4495642189416c9a54c61e1035864c941ddb8be77f639e"
+    }
+  ],
+  "canonical_index_registry_writes": 0,
+  "completed_utc": "2026-10-17T02:42:27.326359+00:00",
+  "downloads": 0,
+  "fallback_used": false,
+  "frozen_v001_verified": {
+    "all_pin_rows_checked": 101,
+    "all_v001_sources_outputs_and_receipts_modified": false,
+    "code_test_pins": 16,
+    "completion_bytes": 58828,
+    "completion_sha256": "b4c87e633ea4a795a7a45036d423e5ac644981c95bd188b98997df5cca635d94",
+    "executed_source_closure_pins": 13,
+    "mismatches": 0,
+    "unique_paths_checked": 92
+  },
+  "git_mutations": 0,
+  "hub": "01a14784-1d93-74f1-9b5a-ac318438db72",
+  "implementation": {
+    "all_fold_modes": "Training endpoints checked against scored endpoints AND all declared buffer supports, across H/section wrappers.",
+    "artifact": "New immutable PairMarginArtifact copy preserves base status/margins/models/costs, adds fit_info.rna_physical_support_guard_v002 and separate rna_physical_support_guard_seconds.",
+    "base_engine": "Unmodified v001 fitter called only after successful guard; existing scaler/source/options/constructed-only checks remain.",
+    "binding": "Exact plan metadata identity, complete RawMomentSection bank, H/edge bindings and raw record identities; record identity includes count/mask/ancestry hashes.",
+    "buffer_mode": "Same RNA input with disjoint original support blocks remains admissible to the unchanged engine.",
+    "independent_fields": "Reject any shared original RNA input even when support sets are disjoint; preserves the stricter base guard.",
+    "module": "src/virtualst/method_construction_20261016/relative_moment_nuisance_v002.py",
+    "origin_mapping": "All declared truth inputs conservatively paired with every record support; no finer mapping is invented.",
+    "persisted_receipt_validator": "validate_guard_receipt(receipt, records, plan)",
+    "persistence": "Unmodified PairMarginArtifact.save/load preserves the bound guard receipt and costs; targeted artifact is honestly UNRESOLVED with zero models.",
+    "physical_key": "(training_truth.input_id, original native support_id)",
+    "pure_validator": "validate_rna_support_exclusion(records, plan)",
+    "receipt": "Immutable deterministic guard identity binds exact plan/record/order and per-fold physical-key hashes/counts; alias ValueErrors carry a rejected receipt.",
+    "safe_entry": "fit_nuisance_safe; fit_nuisance is its alias"
+  },
+  "installs": 0,
+  "method_worker": "01a14797-dfc3-7260-9c5f-2afb62e71a10",
+  "model_constructions": 0,
+  "new_actual_config_or_release": false,
+  "next_owner": "Hub intake/review of stopped NEW v002 files. Future adapters must use the safe entry and a separately valid origin/source/dependence contract; do not rerun old fits.",
+  "old_executed_lease_pin": {
+    "bytes": 3079,
+    "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01_lease.json",
+    "sha256": "f61117f500483dc3edf7945a6d39b89f04c6e4bdd9067c08cebb427fbb6e286a"
+  },
+  "old_known_law_runs": 0,
+  "old_raw_nuisance_runs": 0,
+  "old_suite_runs": 0,
+  "old_v001_completion_pin": {
+    "bytes": 58828,
+    "path": "knowledge/method_construction_20261016/relative_moment_v001/completion_v001.json",
+    "sha256": "b4c87e633ea4a795a7a45036d423e5ac644981c95bd188b98997df5cca635d94"
+  },
+  "optimizer_constructions": 0,
+  "optimizer_updates": 0,
+  "ownership": {
+    "delegate": {
+      "owner": "/root/rna_alias_tests",
+      "receipt": {
+        "bytes": 7444,
+        "path": "work/method_construction_20261016/relative_moment_nuisance_v002/tests/completion.json",
+        "sha256": "7e9d01787bb329a67a5c6061a5f4b5afea16f2dcc1aab41b3d811bbb071dae3e"
+      },
+      "status": "ALL_WRITES_RUNS_STOPPED"
+    },
+    "old_v001_files": "FROZEN_UNMODIFIED",
+    "root": [
+      "NEW v002 source module",
+      "NEW v002 work/knowledge only"
+    ]
+  },
+  "pins": [
+    {
+      "bytes": 18900,
+      "path": "tests/method_construction_20261016/test_relative_moment_nuisance_v002.py",
+      "sha256": "04c597767934684049fa39405f8286250b389fad703d649ec6e5af82e859a139"
+    },
+    {
+      "bytes": 9039,
+      "path": "src/virtualst/method_construction_20261016/relative_moment_nuisance_v002.py",
+      "sha256": "56db00f9f5996f1ad6d3ca72d73e0c43066f806d8666b31e43ebf72c6e450cf0"
+    }
+  ],
+  "preserved_history": {
+    "prior_constructed_AdamW_updates": 1880,
+    "prior_constructed_association_fits": 6,
+    "prior_constructed_nuisance_fits": 2,
+    "prior_known_law_result": "Field/direct recover true-margin association; no substantive field-over-direct gain; finite q=.6 bias retained.",
+    "scientific_AdamW_updates": 1940,
+    "scientific_calls": 11,
+    "scientific_fitting_objects": 56
+  },
+  "real_base_fitter_calls": 0,
+  "regressions": [
+    "Different H wrappers with shared RNA/native support IDs rejected before base fitter, zero fitting calls",
+    "Third H view declared-buffer RNA alias checked, including an unscored view",
+    "Same RNA file with disjoint original support blocks admitted in buffer mode",
+    "Ordinary distinct-RNA independent fields admitted; shared RNA file still rejected even on disjoint supports",
+    "Multiple RNA ancestry inputs conservatively protected",
+    "Exact types, complete bank, H/edge binding, record/H/plan and nested-fold mutation checked",
+    "Receipt immutable, deterministic and bound to exact raw count record, origins and plan policy",
+    "Tampered or rehashed foreign physical-key hashes rejected on receipt revalidation",
+    "UNRESOLVED no-model artifact save/reload preserves receipt/costs and leaves original artifact unchanged",
+    "Actual-evidence label rejected before guard or base fitter"
+  ],
+  "remaining_bounds": [
+    "RNA input IDs and native support IDs must denote stable physical origins across views; mutable view names are invalid origins.",
+    "The guard checks declared identifiers. Unknown source aliases and untruthful upstream mappings cannot be certified.",
+    "Disjoint supports do not prove independence or adequate mixing; dependence and source-conditioned nuisance assumptions remain.",
+    "Multiple truth-input ancestry uses a conservative Cartesian mapping and may reject an origin partition that cannot be expressed in the v001 record type.",
+    "This source wrapper remains constructed-only and provides no actual-data release; actual records must never be relabeled as constructed.",
+    "All permitted regression paths used zero-model UNRESOLVED base stubs. These tests establish origin/receipt behavior, not learned nuisance accuracy or scientific utility."
+  ],
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning_effort": "ultra",
+  "runtime_identity_attested": false,
+  "scaler_fits": 0,
+  "schema": "virtualst.relative_moment_nuisance_v002.completion.v001",
+  "scientific_calls_added": 0,
+  "scientific_evidence": false,
+  "scientific_fits_added": 0,
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "source_only": true,
+  "status": "COMPLETE_STOPPED_TARGETED_ORIGIN_ALIAS_REPAIR_CONSTRUCTED_ONLY",
+  "tests": {
+    "call_accounting": {
+      "Git_commands": 0,
+      "actual_payload_reads": 0,
+      "installs": 0,
+      "known_law_runs": 0,
+      "neural_model_constructions": 0,
+      "old_suite_runs": 0,
+      "optimizer_constructions": 0,
+      "optimizer_updates": 0,
+      "raw_nuisance_runs": 0,
+      "real_base_fit_calls": 0,
+      "scaler_fits": 0,
+      "scientific_calls": 0
+    },
+    "command": "PYTHONPATH=src PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 C:/Users/fsy/AppData/Local/Programs/Python/Python312/python.exe -B tests/method_construction_20261016/test_relative_moment_nuisance_v002.py -v",
+    "command_environment": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONPATH": "src",
+      "shell": "Windows PowerShell"
+    },
+    "exit_code": 0,
+    "failure_history": [],
+    "invocations": 1,
+    "outer_seconds": 8.5133745,
+    "tests_failed": 0,
+    "tests_passed": 21,
+    "tests_run": 21,
+    "unittest_seconds": 0.081
+  }
+}

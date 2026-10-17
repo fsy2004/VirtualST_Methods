@@ -1,0 +1,64 @@
+{
+  "schema": "virtualst.five_compaction_reanchor_cycle.v001",
+  "scope": "central_hub_lineage_project_level; worker-role recoveries remain separate",
+  "direct_user_instruction_date": "2026-10-17",
+  "cadence_observed_compactions": 5,
+  "observed_event_count": 6,
+  "observed_events": [
+    {
+      "event": "HUB_V001_20261017_OBSERVED_AUTOMATIC_COMPACTION",
+      "receipt": "manifests/continuation_20261017_hub_v001.json",
+      "recorded_observed_event": true
+    },
+    {
+      "event": "HUB_V002_20261017_OBSERVED_AUTOMATIC_COMPACTION",
+      "receipt": "manifests/continuation_20261017_hub_v002.json",
+      "recorded_observed_event": true
+    },
+    {
+      "event": "HUB_V003_20261017_OBSERVED_AUTOMATIC_COMPACTION",
+      "receipt": "manifests/continuation_20261017_hub_v003.json",
+      "recorded_observed_event": true
+    },
+    {
+      "event": "HUB_V004_20261017_OBSERVED_AUTOMATIC_COMPACTION",
+      "receipt": "manifests/continuation_20261017_hub_v004.json",
+      "recorded_observed_event": true
+    },
+    {
+      "event": "HUB_V005_20261017_OBSERVED_AUTOMATIC_COMPACTION",
+      "receipt": "manifests/continuation_20261017_hub_v005.json",
+      "recorded_observed_event": true
+    },
+    {
+      "event": "HUB_V006_20261017_OBSERVED_AUTOMATIC_COMPACTION",
+      "receipt": "manifests/continuation_20261017_hub_v006.json",
+      "recorded_observed_event": true,
+      "observed_utc": "2026-10-17T03:37:11.679860+00:00"
+    }
+  ],
+  "current_review": "D211_COMPLETED_PROJECT_REANCHOR_COVERS_HUB001_THROUGH005",
+  "review_started_utc": "2026-10-17T02:50:11.233366+00:00",
+  "last_completed_project_review_count": 5,
+  "next_due_after_this_review": 10,
+  "review_contract": "Reread full project entry/source architecture, method/run evidence, USER_RESEARCH_PROMPT, solePLAN and principles; reconcile task alignment before choosing next method/algorithm. Log actual read coverage and resulting plan.",
+  "each_compaction_rule_retained": "Full mandate/PLAN/principles recovery and verified one-successor procedure remain required after every actual compaction.",
+  "no_inference": "Do not guess context capacity or infer a new event from reading a historical receipt; no duplicate children or background automation.",
+  "review_completed_utc": "2026-10-17T03:33:57.394313+00:00",
+  "completed_review": {
+    "decision": "D211",
+    "plan_version": "7.0",
+    "intake": "knowledge/research_hub_20261016/he_st_reanchor_intake_v001.json",
+    "coverage": [
+      "full mandate and prior/current solePLAN separately",
+      "principles/AGENTS and continuation",
+      "live Git/roles/entry/navigation",
+      "whole-project26family ledger/source/config records",
+      "image encoder and native-observation architecture",
+      "original V009 Methods/code transfer and actual reading-depth gaps",
+      "own complete proposed model and training/deployment algorithm"
+    ],
+    "changed_plan": "Native-expression source fidelity/oracle/pixel learnability before actual token integration and any prospective real card",
+    "limits": "No claim every source line/paper was reread; exact source depth is recorded. No scientific fit or new efficacy from review."
+  }
+}

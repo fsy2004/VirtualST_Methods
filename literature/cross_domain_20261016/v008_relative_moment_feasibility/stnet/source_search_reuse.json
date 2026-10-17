@@ -1,0 +1,166 @@
+{
+  "schema": "virtualst.v008.stnet_source_search_reuse.v001",
+  "status": "COMPLETE_STOPPED",
+  "created_utc": "2026-10-17T02:04:47.385946+00:00",
+  "sole_resource_alternative": "Mendeley29ntw7sh4r/v5 STNet",
+  "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "owner_literature": "01a14621-0df6-7891-be20-e0d12b38d5cd",
+  "sole_hub": "01a14784-1d93-74f1-9b5a-ac318438db72",
+  "source_queries": [
+    "\"ST-Net\" \"Integrating spatial gene expression\" github",
+    "\"Integrating spatial gene expression and breast tumour morphology\" 2020 spatial transcriptomics spots 100"
+  ],
+  "new_primary_web_reads": [
+    {
+      "url": "https://data.mendeley.com/datasets/29ntw7sh4r/5",
+      "accessed_date": "2026-10-17",
+      "locators": "landing description/version/licence",
+      "findings": "v5 dated2021-11-30;23reportedpatients;metadata.csv associates patient/replicate/subtype;23901_C1 dropped in v2;CCBY4.0;protocol DOI10.1126/science.aaf2403"
+    },
+    {
+      "url": "https://www.spatialresearch.org/resources-published-datasets/10-1038-s41551-020-0578-x/",
+      "accessed_date": "2026-10-17",
+      "locators": "dataset publication paragraph and Mendeley link",
+      "findings": "author-lab source links He2020 DOI10.1038/s41551-020-0578-x directly to dataset29ntw7sh4r"
+    },
+    {
+      "url": "https://github.com/bryanhe/ST-Net",
+      "accessed_date": "2026-10-17",
+      "locators": "README identity, download and preparation paragraphs",
+      "findings": "author repository identifies He2020 title and points to Mendeley raw spatial inputs; normalized model output not native pair-moment input; no repository code run or downloaded"
+    },
+    {
+      "url": "https://ai.stanford.edu/~bryanhe/publications/stnet.pdf",
+      "accessed_date": "2026-10-17",
+      "locators": "PDFp1opening/Results;PDFp2Fig1caption;PDFp6Methods spatial-transcriptomics paragraph",
+      "findings": "original study reports23patients/68sections;Fig1 groups2sections in one patient and3in others;flash-frozen barcoded spatialRNAseq assay;approximately100um native spot support;model targets normalized/logtransformed selected genes;no local PDF download"
+    }
+  ],
+  "access_limits": [
+    "Publisher URL https://www.nature.com/articles/s41551-020-0578-x failed via inaccessible cookie/identity redirect;author-hosted original used.",
+    "Attempted line473 reopen of author PDF timed out after successful initial read/find;no retry or local download.",
+    "Official filelist/CSV not redownloaded;V007/B07 primary-cache receipts reused;historical403 not represented as new failure."
+  ],
+  "reused_sources": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 17762,
+      "sha256": "28a7c44a7a028997b67c58439deface40002f8ced803726a97451a88fcca5348"
+    },
+    {
+      "path": "knowledge/model_policy.json",
+      "bytes": 1989,
+      "sha256": "9a928fd6d552eced182267a14ef5d0661d8afc7095c1a3bb4ace58ee853adaea"
+    },
+    {
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "bytes": 35740,
+      "sha256": "aef962d80ee9444b07bd91e8b7fb112f44a5f9aab8ddc9dfb04cef92196e11c2"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/symmetric_next_construction_v001.md",
+      "bytes": 34917,
+      "sha256": "9ca0ba104d7bb7333695de6f1ffe7dfab72820783528789e877e807e3c0922ed"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/symmetric_next_construction_v001.json",
+      "bytes": 13570,
+      "sha256": "2432c28a98e21822ae94c95ea0a89bbb7ee8fc475378d0800e87f6bb8525535b"
+    },
+    {
+      "path": "manifests/resources_b07.json",
+      "bytes": 212426,
+      "sha256": "613656ceb821b903d0a4c5946620b045186ff3476b2b9aeb4e5c25e061ffde12"
+    },
+    {
+      "path": "manifests/m1_her2st_panel_roles_v001.json",
+      "bytes": 61245,
+      "sha256": "5eb02a85929e256326cc66605e8b564afdbd28822b8b75cffb85305fccc65f37"
+    },
+    {
+      "path": "manifests/r0_cohort_resources.json",
+      "bytes": 3105,
+      "sha256": "71bc385cb1fdccc2cf9d63a25f330ba02a1a1ab953ebb85b69c84852f5794374"
+    },
+    {
+      "path": "manifests/r0_structural_resources.json",
+      "bytes": 822,
+      "sha256": "e0f0a7034da1b1e135d564042a8d15f93e0b286092ba9fea87a683002f756ce8"
+    },
+    {
+      "path": "manifests/r0_cohort_qc.json",
+      "bytes": 1535673,
+      "sha256": "e76403abffc05bab4f408bb82c0effaa6b280240fcfac91f3834c3104e3f5085"
+    },
+    {
+      "path": "manifests/public_data_b11.json",
+      "bytes": 101106,
+      "sha256": "e495009f14825259f519ca8ed41b0b54e1086051e8a85594905159a68888a7f1"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v007_her2st_identity/root/source_reuse.jsonl",
+      "bytes": 2265,
+      "sha256": "720b56bf2fb3f2322676408984de3a9cb60d5dc48cb2e0e07970321be1960f68"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v007_her2st_identity/root/acquisition_and_reuse.jsonl",
+      "bytes": 2085,
+      "sha256": "4ec5ff3cb4491e4ca3866fa031fa0f6680f6106f72205c9469802f3ff5103562"
+    },
+    {
+      "path": "work/m1_panel/raw/STNet_metadata_v5.csv",
+      "bytes": 7857,
+      "sha256": "997ba1b948fdff8529442a0c28f1f0a02cdb74c92b5bb3d21c4910244bb63e56"
+    },
+    {
+      "path": "work/b11_sources/metadata.csv",
+      "bytes": 7857,
+      "sha256": "997ba1b948fdff8529442a0c28f1f0a02cdb74c92b5bb3d21c4910244bb63e56"
+    },
+    {
+      "path": "data/derived/R0_structural_qc_v2/BC23901_C2.genes.json",
+      "bytes": 364866,
+      "sha256": "f39e3d8d9a13ad443b3152883f3154d2eed12404ebfe0480dade86048de9655c"
+    },
+    {
+      "path": "data/derived/R0_structural_qc_v2/BC23901_D1.genes.json",
+      "bytes": 354807,
+      "sha256": "c05688ad0b0ffec4710efed1e632a3110611c957346362155981ea1a6cf62e35"
+    },
+    {
+      "path": "data/derived/R0_structural_qc_v2/BC23287_C1.genes.json",
+      "bytes": 335728,
+      "sha256": "3e3f58ba8372f82d46b64672727b2192420dde7c32c27e3aae7fd5f2a4d92343"
+    },
+    {
+      "path": "data/derived/R0_structural_qc_v2/BC23287_C2.genes.json",
+      "bytes": 336564,
+      "sha256": "d424c4d823e4998f678a8959b1635f5b7f6467baeb8f8965c4e85791f281b648"
+    },
+    {
+      "path": "data/derived/R0_structural_qc_v2/BC23287_D1.genes.json",
+      "bytes": 337682,
+      "sha256": "72a20b86ca4f177770dccce4c40eea2bcb5ad7d6a8d6ee9545899140ced497ae"
+    }
+  ],
+  "reuse_depth": {
+    "symmetric_construction": "sections6/9/11 plus JSON contract",
+    "M1": "source grouping,STNetmetadata,namespace,R0/laterinputroles;no fitted outcomes",
+    "R0": "registered sections/cohort role/structuralheader provenance only",
+    "B07": "public file declarations and named CSV;declared raw hashes not recomputed",
+    "V007": "existing identity/acquisition receipts;known4STNet aliases retained"
+  },
+  "payload_boundaries": {
+    "count_image_spot_annotation_feature_weight_prediction_payloads_opened_or_hashed": 0,
+    "payload_stat_allowed_named_files": true,
+    "installs": 0,
+    "scientific_fits": 0,
+    "configs_runs_releases": 0,
+    "canonical_or_common_index_writes": 0,
+    "git_operations": 0,
+    "new_dataset_transfers": 0,
+    "accounts_terms_contacts": 0,
+    "HEST_full_audit_repeated": false
+  },
+  "memory_routing_only": "MEMORY.md18-25 used only to locate live policy;policy/ownership verified from live files;no scientific fact derived from memory"
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "virtualst.v008.relative_program_proposal.v1",
+  "status": "PROPOSAL_ONLY_NOT_SELECTED_NO_PANEL_OR_EXPERIMENT_RELEASE",
+  "genes": [
+    "CXCL9",
+    "CXCL10",
+    "CD3D",
+    "CD3E",
+    "CD8A",
+    "CD8B"
+  ],
+  "weights": [
+    0.5,
+    0.5,
+    -0.25,
+    -0.25,
+    -0.25,
+    -0.25
+  ],
+  "gene_choice_rule": "Reuseexistingexternallymotivatedsixnames, nooutcome-selectedadditions. Thisisnotselectedpanelorneweligibilityfilter; namespace/assaycoveragecheckedonlyviaexistingmetadata.",
+  "sum_weights": 0,
+  "target": "S_ij=w^T C log(M_ij) C w=w^T log(M_ij)w; M_ij,gh=E[R_ig R_jh|H,c]",
+  "regional_output": "Q_R=mean_{e in fixedH-onlynativeE_R} S_e; rankpredefinedROIsascendingQ_R forrelativebalancealternation,descendingforconcordance. No threshold/treatmentdecisionselected.",
+  "meaning": "Relativechemokine-associated versusT-lineage-marker organization atnativecaptureregions; underlognormalrepresentative,covarianceoflogprogrambalance. General-lawtargetremainsrelativelogcrossmomentassociation.",
+  "not_equivalent": [
+    "poolCXCL9+CXCL10andTgenesbeforeproducts",
+    "oldswappedorientationodds",
+    "marginalcoenrichmentorimmuneabundance",
+    "macrophage/Tcellcounts orcellcontact",
+    "TLS/recruitment/function/therapyoutcome"
+  ],
+  "reference_requirement": "Independentfield/sharedconditionalregression ordefensiblemixing/source-conditionedmargincalibration plusreferencepopulationmoment/rankprecision. Singlerealizedrankoneouterproduct isnottrueSlabel.",
+  "strong_controls": [
+    "D0withSAMEfrozenmargins",
+    "learnedH-independentassociation",
+    "freefullpairendpoint-transposeequivariantdirect",
+    "correct-meanmodelsD0readoutnotduplicatewins",
+    "sameinformationdirecttransfermarkedfield/sharedoffset score"
+  ],
+  "native_assay": "CurrentHER2STlegacyprintedoligo(dT)1kUMIcaptureregions; allGobservedateachendpoint; no cellresolutionclaim",
+  "primary_sources": [
+    "10.1038/s41467-021-26271-2",
+    "10.1038/s41588-021-00911-1"
+  ],
+  "old_endpoint_or_genes_or_split_modified": false
+}

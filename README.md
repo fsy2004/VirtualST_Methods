@@ -1,67 +1,64 @@
 # VirtualST Methods
 
-Develop consequential histology-to-spatial-transcriptomics improvements using
-public existing data and rented computation. Substantial improvements to known
-methods are eligible. The final scientific mainline remains user-reserved.
+Develop a substantial, reproducible improvement in H&E-to-spatial gene expression
+using public existing data and rented computation. Known methods are eligible
+starting points. Final scientific mainline remains the user's decision.
 
-D204 / PLAN6.01: the current sole hub and disjoint writer scopes are in
-coordination/research_hub_20261016/thread_registry.json. STATE.md gives the live
-frontier; prior continuation receipts preserve former ownership.
+## Current research entry / D211, PLAN7.0, 2026-10-17
 
-The tenth finite RNA-assisted comparison completed once, with independent raw
-arithmetic verification. Adaptive source-equal MSE0.0745943664721 loses the simple
-packet0.0679487576420 on all4sources (9.7803%worse) and the no-RNA policy0.0739328579618
-on all4sources (0.8947%worse). Its fixed prospective screen fails; expansion and
-tuning are stopped. Numerical/config/output evidence remains unchanged. Checker
-metadata adapters were repaired with retained failures and focused regressions.
-Small evidence: experiments/QUERY_ADAPTIVE_20261017/result_summary_v003.json and
-manifests/query_adaptive_development_20261017.json; full arrays/solver detail stay local.
+Whole-project reconciliation and a modality-grounded algorithm construction are
+complete. The next source slice implements the proposed native-expression learner
+and matched ordinary-backprop/oracle controls before any new real experiment. Distinguish implementation defects,
+finite optimization, representation limits, method mismatch and task proxies.
+The current evidence does not establish a stable large H&E-to-expression gain.
 
-A separate H-only arrangement field has complete source and three strong controls,
-strict image-only deployment and no-pickle persistence:43constructed core checks.
-Its new adapter passed42scoped checks; an independent checker passed19units and
-one complete final invented runner-output roundtrip. A fixed-setting two-state
-law demonstrates learned non-mean behavior; real benefit remains unestablished.
-The prospective minimal config61adf050... and600s/90sstage resource card are frozen;
-STATE.md and actual receipts govern whether its one invocation has started.
+Use [PLAN.md](PLAN.md) as the sole active layered plan, [STATE.md](STATE.md) for
+actual status, and [the role registry](coordination/research_hub_20261016/thread_registry.json)
+for writer ownership. Historical NEXT/RUNNING words never override these entries.
 
-V007 primary metadata binds the selected files to reported study patientsA-H,
-with BCD3fit versus EFGH4otherreportedpatients in one repeatedly adaptive cohort.
-Known STNet images are aliases. The legacy ten-row clinical workbook's letters
-conflictF-H; clinical attributes are not joined by folder letter. Global aliases,
-export QC and encoder pretraining remain unverified. No ready homogeneous
-independent-patient multi-study HEST cohort was established by V006.
+The completed [whole-project reconciliation](knowledge/research_hub_20261016/project_reconciliation_20261017.md)
+maps 26 method families or evidence units; this is not a claim of 26 new methods.
+Its source/config pins distinguish source-only work, constructed checks, actual
+fits, solver/runtime failures and completed negative or mixed comparisons.
 
-Completed ledger before the H-only minimum:10calls/51fittingobjects on the same8cases.
-Historical1540AdamW+100meanArmijo+16trainingFW, previous58sourcePG/121551deploymentFW
-and newest19sourcePG/1solve remain distinct costs. All negative/mixed/runtime/CLI
-outcomes are retained. No independent confirmation, absolute-molecule or fine
-physical-resolution result is established; unknown patient/QC/pretraining identities
-stay bounded by the source-linked V007 clarification. Current authority is D186.
+The recent count-development→orientation campaign has 11 scientific invocations,
+56 fitting objects and 1940 AdamW updates on the same 8 adaptive HER2ST cases.
+Earlier B/R0/C/M1 campaigns have separate histories; no lifetime total is asserted.
+Mixed improvements are preserved alongside adverse patients and stronger controls.
 
-## Entry points and continuity
+The relative-moment prototype completed its fixed constructed example and H-only
+persistence; it establishes no substantial field-over-direct advantage or real
+expression-prediction utility. Its historical buffer API has a confirmed RNA
+alias defect; the accepted [v002 guard](src/virtualst/method_construction_20261016/relative_moment_nuisance_v002.py)
+checks RNA-origin/support exclusion before fitting. Existing outputs stay frozen.
+This auxiliary route is not the automatic next experiment during D210 reanchoring.
 
-- USER_RESEARCH_PROMPT.md and PLAN.md: full mandate and single active layered plan.
-- STATE.md and HANDOFF_N3.md: actual frontier, pending work and preserved evidence.
-- AGENTS.md and protocols/RESEARCH_PRINCIPLES_20261014.md: current operating rules.
-- knowledge/project.json: canonical paths; active role/scope registry is linked there.
-- knowledge/reading_index.jsonl: lookup only; source rows govern versions/read depth.
-- knowledge/PROJECT_MEMORY.md and decision_index.jsonl: lessons and original locators.
-- docs/tasks/ and docs/agents/: current work, context, innovation and continuation.
+## Evidence and navigation
 
-After actual compaction fully read the mandate and PLAN separately, then current
-principles/STATE/latest decisions/liveGit and exact pending sources. Preserve the
-dedicated hub/worker topology using docs/agents/continuation.md. Conversation is
-Chinese, research records English. Model routing is knowledge/model_policy.json.
+- [Research mandate](USER_RESEARCH_PROMPT.md), [principles](protocols/RESEARCH_PRINCIPLES_20261014.md) and [AGENTS.md](AGENTS.md): goals and rules.
+- [HANDOFF_N3.md](HANDOFF_N3.md), [DECISIONS.md](DECISIONS.md) and [project.json](knowledge/project.json): current recovery and original decisions.
+- [Architecture boundaries](docs/ARCHITECTURE.md), [completed T7 review](docs/tasks/T7-he-st-reanchor.md), [current T8 source slice](docs/tasks/T8-he-st-measure.md), [docs/agents](docs/agents): implementation and continuity entry points.
+- [Reading lookup](knowledge/reading_index.jsonl) and original literature registries: versions and actual reading depth; no completeness claim.
+- [Project memory](knowledge/PROJECT_MEMORY.md): dated lessons, not an independent active plan.
 
-Index generation may exclude explicitly active writer directories with repeatable
---exclude-prefix options on tools/build_reading_index.py and project_knowledge.py
-inventory. The resulting metadata records that finite snapshot scope; it is not
-scientific verification or an all-literature completeness claim.
+Historical A1-A3, B/R0/C/M1 and recent count/query experiments remain in their
+original paths with source/config/result provenance. No bulk move or deletion
+is part of this organization. T0-T6 are historical/completed task records.
 
-Routine inspected small-text sync to owned privatefsy2004/VirtualST_Methods is
-authorized. Raw arrays/weights/full papers/full extraction/credentials stay outside
-Git. D186 authorizes necessary method/minimum-validation downloads and installs.
-Concrete rental-server launches, material scientific/mainline choices, public
-release and external contact retain their applicable authorization boundaries;
-CRC21.9GB has not been selected or downloaded.
+Native support/assay, zero versus missing, patient/source identity and H-only
+deployment inputs are explicit contracts. Known HER2ST/STNet aliases, clinical
+F-H key conflict, upstream QC/capture and encoder-pretraining gaps remain.
+No independent confirmation, absolute molecules, cell contact, fine-resolution
+truth or validated clinical function is established.
+
+After every actual compaction fully recover mandate/PLAN/principles and preserve
+one-successor writer topology. Every five recorded hub compactions perform a
+comprehensive project review using [the event cycle](coordination/research_hub_20261016/reanchor_cycle.json).
+D211 completed review covers HUB001-005; historical receipts do not create events.
+
+Conversation is Chinese; research records English. Requested model routing is
+[model_policy.json](knowledge/model_policy.json), not hidden runtime attestation.
+Routine inspected small-text sync to owned private fsy2004/VirtualST_Methods is
+authorized. Raw arrays, weights, papers/full extraction, caches and credentials
+stay outside Git. Concrete server launches, final mainline, public release and
+external contact keep their existing authorization boundaries.

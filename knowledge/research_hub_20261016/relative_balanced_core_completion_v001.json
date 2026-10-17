@@ -1,0 +1,35 @@
+{
+  "schema": "virtualst.relative_balanced_core_completion.v001",
+  "status": "COMPLETE_STOPPED_ROOT_SOURCE_READ_ACCEPTED",
+  "created_utc": "2026-10-17T02:10:03.146098+00:00",
+  "agent": "/root/relative_balanced_core",
+  "all_writes_stopped": true,
+  "requested_model": "gpt-6.1-sol/ultra",
+  "pins": [
+    {
+      "path": "src/virtualst/method_construction_20261016/relative_moment_v001/balance.py",
+      "bytes": 13952,
+      "sha256": "15ca62588b96af773bf5f137723f7b11149d6be818adf05eddc007b256edf7fc"
+    },
+    {
+      "path": "tests/method_construction_20261016/relative_moment_v001/test_balance.py",
+      "bytes": 12686,
+      "sha256": "728af0d6cf556528781ee4b4f8b7d07123bbbc8f23be202db1ae1aa6702cf755"
+    }
+  ],
+  "tests": {
+    "command": "python tests/method_construction_20261016/relative_moment_v001/test_balance.py -v",
+    "passed": 19,
+    "failed": 0,
+    "unittest_seconds": 0.461,
+    "process_seconds": 7.689,
+    "CPU_threads": 1,
+    "numerical_first_attempt": true
+  },
+  "source_review": "Root read entire balance.py and relevant independent-gradient tests; fixed-margin implicit projection/gauge/time/error/cost behavior matches accepted interface.",
+  "failure_history": "pytest unavailable on initial capability probe; used installed stdlib unittest, no install. No numerical test failures or repair reruns.",
+  "scientific_calls": 0,
+  "fitting_objects": 0,
+  "actual_payload_reads": 0,
+  "next": "METHODV011 integrates these byte-pinned files; any concrete repair requires explicit coordinated writer ownership."
+}

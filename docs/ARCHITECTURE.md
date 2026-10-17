@@ -1,3 +1,24 @@
+# Architecture entry / D210, 2026-10-17
+
+PLAN/STATE and the active role registry govern current work. The earlier snapshot
+below is historical; its NEXT/current-model phrases do not release an experiment.
+Current reconstruction follows the complete H&E-to-ST chain:
+
+1. H&E pixels, registration, native support and image-only tissue information.
+2. Explicit local/context representation and the information lost by pooling.
+3. ST observation unit, count/noise/mask/capture and lawful prediction target.
+4. Own estimator/optimization algorithm, with representation and solver controls.
+5. H-only deployment, patient/source evaluation and measured useful improvement.
+
+Recent frozen-Kaiko downstream variants did not test task-adapted pixel encoders
+or retained local tokens/true multiscale views. The new scientific construction
+is under D210 review, not a selected or implemented final mainline. See
+knowledge/research_hub_20261016/project_reconciliation_20261017.md for all families.
+Source prototypes stay immutable; accepted v002 RNA support guard is required
+instead of the historical relative-moment v001 buffer entry.
+
+## Historical D169-D170 implementation snapshot
+
 # A short path for the next method
 
 2026-10-14. Short implementation path now exists in src/virtualst; historical sources remain unchanged. Full audit: knowledge/architecture_audit_20261014.md/.json. Fresh identity check: 195/195 historical source/test paths unchanged. Numerical innovation is concentrated in the estimator.

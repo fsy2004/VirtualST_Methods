@@ -1,0 +1,75 @@
+{
+  "schema": "virtualst.literature_scoped_completion.v003",
+  "created_utc": "2026-10-17T03:19:44.564628+00:00",
+  "status": "COMPLETE_STOPPED",
+  "owner": "01a147d4-99c8-7851-8ae1-423eb625113d",
+  "hub": "01a14784-1d93-74f1-9b5a-ac318438db72",
+  "method": "01a14797-dfc3-7260-9c5f-2afb62e71a10",
+  "all_owned_shared_source_writes_stopped_after_this_receipt": true,
+  "sole_repo": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "scope": [
+    "knowledge/cross_domain_20261016/v009_he_st_reanchor/",
+    "literature/cross_domain_20261016/v009_he_st_reanchor/",
+    "work/cross_domain_literature_20261016/v009_he_st_reanchor/"
+  ],
+  "packet_manifest": {
+    "path": "literature/cross_domain_20261016/v009_he_st_reanchor/packet_manifest.json",
+    "bytes": 5672,
+    "sha256": "17e815218bb0ed40659a6bac53476bc542bbb850a798bd94755d07acfe1339b9"
+  },
+  "primary_output": {
+    "path": "knowledge/cross_domain_20261016/v009_he_st_reanchor/Methods_transfer.md",
+    "bytes": 12330,
+    "sha256": "683715921e1c5f4bb77f71141f10b8d550d7e18a47ab450eeeeb7251d2e864d0"
+  },
+  "source_depth_receipt": {
+    "path": "literature/cross_domain_20261016/v009_he_st_reanchor/istar/depth_receipt_v003.json",
+    "bytes": 909,
+    "sha256": "25cc24f5d2a2db45298095f7e45b76e2aadc8aa4ea807e572b7778eb5d741e67"
+  },
+  "qa": {
+    "path": "literature/cross_domain_20261016/v009_he_st_reanchor/qa_v003.json",
+    "bytes": 5850,
+    "sha256": "793f6340925f36be3c23216e5fd8415c5690c84c6e6e6397f852325b0300e4d9"
+  },
+  "readonly_checker": {
+    "path": "literature/cross_domain_20261016/v009_he_st_reanchor/readonly_transfer_check_v003.json",
+    "bytes": 1705,
+    "sha256": "5f2cd7c716ef1465d88c4596d652ea90729801ceaa46ad306df22302bb304b7b"
+  },
+  "new_selected_lineages": 3,
+  "packet_file_count": 21,
+  "packet_total_bytes": 178200,
+  "verification": {
+    "inherited_v009_small_text_pins": 12,
+    "istar_source_cache_pins": 20,
+    "all_match": true,
+    "old_frozen_same_version_evidence": "9parents/155rows match in verified snapshot",
+    "istar_p10_additional_visual_check": true,
+    "biological_pointers_followed": false
+  },
+  "delegates": [
+    {
+      "agent": "/root/v009_transfer_check",
+      "status": "COMPLETE_STOPPED",
+      "no_children": true,
+      "files_written": 0,
+      "requested_model": "gpt-6.1-sol/ultra"
+    }
+  ],
+  "predecessor_source_writers": "All explicit COMPLETE_STOPPED in inherited continuation receipt",
+  "scientific_tests_fits_runs": 0,
+  "author_code_execution": false,
+  "actual_biological_payload_reads_hashes": false,
+  "new_data_weights_downloads": false,
+  "canonical_index_registry_git_mutations": false,
+  "final_direction_panel_split_config_release_choice": false,
+  "frozen_notes_handoffs_receipts_rewritten": false,
+  "remaining_limits": [
+    "HESpotEx main Methods inaccessible",
+    "GenAR formal2026 body inaccessible; v1/current loss version differs",
+    "Static public code does not authenticate every formal experiment",
+    "No independently reproduced paper performance or new scientific efficacy"
+  ],
+  "next": "Authorized internal exact-path/hash reporting then standby; hub alone updates canonical PLAN/state/index/Git"
+}

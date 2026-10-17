@@ -1,0 +1,1861 @@
+{
+  "active_writer_receipts": [
+    {
+      "files": [
+        "balance.py",
+        "test_balance.py"
+      ],
+      "owner": "hub/relative_balanced_core",
+      "status": "COMPLETE_STOPPED"
+    },
+    {
+      "owner": "/root/nuisance_contract",
+      "receipt": "work/method_construction_20261016/relative_moment_v001/nuisance_check/completion.json",
+      "status": "ALL_WRITES_RUNS_STOPPED"
+    },
+    {
+      "files": [
+        "model.py",
+        "deployment.py",
+        "test_model.py",
+        "test_deployment.py"
+      ],
+      "owner": "/root/model_deployment",
+      "status": "ALL_WRITES_RUNS_STOPPED"
+    },
+    {
+      "files": [
+        "known_law.py",
+        "test_known_law.py"
+      ],
+      "owner": "/root/knownlaw_math",
+      "status": "ALL_WRITES_RUNS_STOPPED"
+    }
+  ],
+  "actual_payload_reads": 0,
+  "all_writes_stopped_after_this_receipt": true,
+  "artifact_pins": [
+    {
+      "bytes": 12226,
+      "path": "work/method_construction_20261016/relative_moment_v001/finalize_completion_v001.py",
+      "sha256": "233a6214d7784d00d8253f359796744ba041eecb2037b574a061f89ea4f63bba"
+    },
+    {
+      "bytes": 5095,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/fixture.json",
+      "sha256": "7051e5d63b499c4e22bc69ee5f93507ef5b908e8cd968c2a9ddf4330a1d24759"
+    },
+    {
+      "bytes": 534,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/perturbed/constant/deployment_receipt.json",
+      "sha256": "a72327dae368dc1a03f74164173fda70410568e186f573240d428e1d05684522"
+    },
+    {
+      "bytes": 46479,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/perturbed/constant/fit_receipt.json",
+      "sha256": "e86933f7aa7d4755ff265b3f29dc60f9b4d63f3ab15f23f56b2c19e33f122688"
+    },
+    {
+      "bytes": 4758,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/perturbed/constant/H_only_model/kernel.json",
+      "sha256": "f5f6175a99f46fbd2a079f76c1cbad6c33ba0654bef78718cbfb3db7915d2cb9"
+    },
+    {
+      "bytes": 1132,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/perturbed/constant/H_only_model/state.npz",
+      "sha256": "8edfff88ad43e426863a1702a208846ab7dc3ccef8a05cb8344f903775b20882"
+    },
+    {
+      "bytes": 1115,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/perturbed/constant/sealed_H_only_predictions.json",
+      "sha256": "6bea7a9b1517bbe58615f1f91c54ec0a455daab1e5f177d121da2bd3bac676ab"
+    },
+    {
+      "bytes": 531,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/perturbed/direct/deployment_receipt.json",
+      "sha256": "dee74ae2793a63e84b0e1994bc024e23976dda0f77d962ef45d4b4286bd67dd3"
+    },
+    {
+      "bytes": 46534,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/perturbed/direct/fit_receipt.json",
+      "sha256": "b3af4af98a639eddc36aac8814dd0865110d512ec47b7e2552cf78d81c3f2513"
+    },
+    {
+      "bytes": 5789,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/perturbed/direct/H_only_model/kernel.json",
+      "sha256": "7510e8720b051d0d9e210f716cfe2acd3c4a73e736d9c27ccc4bcac1d77ac71d"
+    },
+    {
+      "bytes": 11230,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/perturbed/direct/H_only_model/state.npz",
+      "sha256": "09f794fe2e6548fb781717331773be48e681917b613e0f3d9b72a27ae2ad52e1"
+    },
+    {
+      "bytes": 1114,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/perturbed/direct/sealed_H_only_predictions.json",
+      "sha256": "d8b3b4b55fd70312919ef8de04cae4286f2ae31470725fe1d8981aa446978311"
+    },
+    {
+      "bytes": 526,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/perturbed/field/deployment_receipt.json",
+      "sha256": "a4725cff012c26018e647bd016530f78589a98cd61d91dd9617b8d3c2a558e69"
+    },
+    {
+      "bytes": 46521,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/perturbed/field/fit_receipt.json",
+      "sha256": "dbd10c7690d18824fdd290796ce593688db7ff7cc77f52c723cab79ae7612126"
+    },
+    {
+      "bytes": 5475,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/perturbed/field/H_only_model/kernel.json",
+      "sha256": "060d43f37010e1873255fabfa822c37f99c6ce092a70197232b393008057946b"
+    },
+    {
+      "bytes": 6370,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/perturbed/field/H_only_model/state.npz",
+      "sha256": "364a0796d6f133562ce4e467b7693d06861769fc33912be7159684e9bd101e79"
+    },
+    {
+      "bytes": 1109,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/perturbed/field/sealed_H_only_predictions.json",
+      "sha256": "0c5f2cd02b1da1081eed92c4e7722cdca24c7823f8401afb55d6a525c8d724b6"
+    },
+    {
+      "bytes": 1614,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/perturbed/known_law_negative_evaluator_margins/margins.json",
+      "sha256": "fe11c5d350290b077013742e393076116ad7374d3d2f6e0bdd75fa686b361fe2"
+    },
+    {
+      "bytes": 536,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/perturbed/known_law_negative_evaluator_margins/margins.npz",
+      "sha256": "6d40dc620208dc6f7a38c0a4fc2b13a995af3da5f1fcc19d2685bd43e2f947a3"
+    },
+    {
+      "bytes": 1590,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/perturbed/known_law_null_evaluator_margins/margins.json",
+      "sha256": "b123b555920312c32c02cf48030568c17ec4f268b5ee8b32dc18f855de96a371"
+    },
+    {
+      "bytes": 536,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/perturbed/known_law_null_evaluator_margins/margins.npz",
+      "sha256": "6d40dc620208dc6f7a38c0a4fc2b13a995af3da5f1fcc19d2685bd43e2f947a3"
+    },
+    {
+      "bytes": 1614,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/perturbed/known_law_positive_evaluator_margins/margins.json",
+      "sha256": "c919e8626b774c6450773f10f7b2ed560f8dc909ec376cf23cb330900659ab89"
+    },
+    {
+      "bytes": 536,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/perturbed/known_law_positive_evaluator_margins/margins.npz",
+      "sha256": "6d40dc620208dc6f7a38c0a4fc2b13a995af3da5f1fcc19d2685bd43e2f947a3"
+    },
+    {
+      "bytes": 23410,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/perturbed/metrics.json",
+      "sha256": "9f4d6a064364d7d0f71bd290952d351891c009e5fce3ba882825b702400cdfbf"
+    },
+    {
+      "bytes": 59949,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/report.json",
+      "sha256": "8c9d6a19f9c29fbc443e90888b090f5b4cb47f6c4ae2c54971b4248405357feb"
+    },
+    {
+      "bytes": 532,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/true/constant/deployment_receipt.json",
+      "sha256": "40263a4b51e5ddaec9b0c4772a9a22a69c744701a114e9a72cf683f9c32c6e7b"
+    },
+    {
+      "bytes": 46149,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/true/constant/fit_receipt.json",
+      "sha256": "a7fe397a8b058b8faf57be826254f5542d95b25b9db25701aa4e7b12b6e2b6ad"
+    },
+    {
+      "bytes": 4756,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/true/constant/H_only_model/kernel.json",
+      "sha256": "e2f231814166337efa6cd8ec7a4ef304c5a14bdf37c3668b0e8077870b8c35c7"
+    },
+    {
+      "bytes": 1132,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/true/constant/H_only_model/state.npz",
+      "sha256": "3d0882c0ec1e498e8cf373c4c8d3a39f436c6b92317ce60b2f992bf7646aa69f"
+    },
+    {
+      "bytes": 869,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/true/constant/sealed_H_only_predictions.json",
+      "sha256": "5b990dfddad52f673762c82ed77813c5a4d145ca8d13e95a4cde45c6855261dc"
+    },
+    {
+      "bytes": 531,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/true/direct/deployment_receipt.json",
+      "sha256": "1dddb9a81a80e9ed6693ed22e30f01f169e0034b7a141a9e8ffde18cfff57366"
+    },
+    {
+      "bytes": 46510,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/true/direct/fit_receipt.json",
+      "sha256": "58b2fe1c645d0b0e0f3f6421a26e5d251306d1ccb6b5b367d19c32f653402f20"
+    },
+    {
+      "bytes": 5789,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/true/direct/H_only_model/kernel.json",
+      "sha256": "2696415a4c035d8d404d1c05350000b281c778b2abe1bdbcdbe2c10e789f77d9"
+    },
+    {
+      "bytes": 11230,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/true/direct/H_only_model/state.npz",
+      "sha256": "2264d39f8fbcd6779c62669e9406cda1ff72f0e55f38006ba4030009f992a2f3"
+    },
+    {
+      "bytes": 1124,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/true/direct/sealed_H_only_predictions.json",
+      "sha256": "c22b3878e1a509035a8ee3b77f4ecb14cc05721a2738edda32764ed13e5ee05a"
+    },
+    {
+      "bytes": 527,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/true/field/deployment_receipt.json",
+      "sha256": "27ce89f281554daf2e3bebc8b867394715b422bbc8a2e10110293cba82271aa4"
+    },
+    {
+      "bytes": 46506,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/true/field/fit_receipt.json",
+      "sha256": "f2bac0ef60d9a09a10a16a687456960f1ad4603bfb68dfc90ff14abaa51208aa"
+    },
+    {
+      "bytes": 5476,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/true/field/H_only_model/kernel.json",
+      "sha256": "b182b2bfdebec17f09a94340b5fdedc98228ea45b0b75ac093cb93231e83cc56"
+    },
+    {
+      "bytes": 6370,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/true/field/H_only_model/state.npz",
+      "sha256": "c609eec94e2a0ce494b9f14e64acaee822794273a1040cce5cd62be75ac90607"
+    },
+    {
+      "bytes": 1120,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/true/field/sealed_H_only_predictions.json",
+      "sha256": "1bff7359dc95e9ab33261e111f70eeac905dcea194f61d4851c2c269f9a750c2"
+    },
+    {
+      "bytes": 1510,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/true/known_law_negative_evaluator_margins/margins.json",
+      "sha256": "0ad070961bd1ebd91dde78ce77e3675068eaced14964991f5a8c1e75e1914b3d"
+    },
+    {
+      "bytes": 536,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/true/known_law_negative_evaluator_margins/margins.npz",
+      "sha256": "4be67fa4e01eeae688c195e500243811064fe974e577a21a18caa0f1f256fbb2"
+    },
+    {
+      "bytes": 1486,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/true/known_law_null_evaluator_margins/margins.json",
+      "sha256": "c7743f1e4cba6df8529ce67733171120e0c6444c796a2766f19cce39858dac15"
+    },
+    {
+      "bytes": 536,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/true/known_law_null_evaluator_margins/margins.npz",
+      "sha256": "4be67fa4e01eeae688c195e500243811064fe974e577a21a18caa0f1f256fbb2"
+    },
+    {
+      "bytes": 1510,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/true/known_law_positive_evaluator_margins/margins.json",
+      "sha256": "3706cd7aceb9ac5df7d378bdb7fdfad062c28304af702895a80036cf6eb3ea25"
+    },
+    {
+      "bytes": 536,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/true/known_law_positive_evaluator_margins/margins.npz",
+      "sha256": "4be67fa4e01eeae688c195e500243811064fe974e577a21a18caa0f1f256fbb2"
+    },
+    {
+      "bytes": 22595,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01/true/metrics.json",
+      "sha256": "078c545d1ea54387661ed7a2f9f8ccacaa3e850149271ca952d98f9fa9c61b9d"
+    },
+    {
+      "bytes": 3079,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01_lease.json",
+      "sha256": "f61117f500483dc3edf7945a6d39b89f04c6e4bdd9067c08cebb427fbb6e286a"
+    },
+    {
+      "bytes": 666,
+      "path": "work/method_construction_20261016/relative_moment_v001/known_law_run01_terminal.json",
+      "sha256": "cebfe802aacd26e5c0d2e760daece60779e3a52992832fcdfb4d19877e631e32"
+    },
+    {
+      "bytes": 2485,
+      "path": "work/method_construction_20261016/relative_moment_v001/nuisance_check/completion.json",
+      "sha256": "e0c5c82ad10a75dfde33aa2c84dd7cd88d445ae48dc925880cfb49d5327a2d84"
+    },
+    {
+      "bytes": 1568,
+      "path": "work/method_construction_20261016/relative_moment_v001/nuisance_check/contract_tests.log",
+      "sha256": "3d466d2134f348f559072f7783673a74e967e860af7ce5f1fc4dbfdd8175a6d0"
+    },
+    {
+      "bytes": 1382,
+      "path": "work/method_construction_20261016/relative_moment_v001/nuisance_check/nuisance_tests.log",
+      "sha256": "9fd71fb16ef77cb327bb10e25803841516ec4d44f94fb609bc937bb6bd0e8cdd"
+    },
+    {
+      "bytes": 23207,
+      "path": "work/method_construction_20261016/relative_moment_v001/nuisance_check/run01/executed_source/contract.py",
+      "sha256": "a27ac3d131ae0a12b7a7306d7f1bbe4035b8356159ec7728a033ebddb9c00481"
+    },
+    {
+      "bytes": 29094,
+      "path": "work/method_construction_20261016/relative_moment_v001/nuisance_check/run01/executed_source/nuisance.py",
+      "sha256": "00923da9fb95e3055479952d465d8e7ad60b0b2f4716a684fa66916643b3241a"
+    },
+    {
+      "bytes": 822,
+      "path": "work/method_construction_20261016/relative_moment_v001/nuisance_check/run01/executed_source/pins.json",
+      "sha256": "2817d7fca6e7b37ffc59c65fae548e46541919a4231c4ade6984384bb4d29ab7"
+    },
+    {
+      "bytes": 8816,
+      "path": "work/method_construction_20261016/relative_moment_v001/nuisance_check/run01/executed_source/test_contract.py",
+      "sha256": "f29eb249f136b6301228afd4125f03f7721b8d48b0cab2113c53805f014649ec"
+    },
+    {
+      "bytes": 13188,
+      "path": "work/method_construction_20261016/relative_moment_v001/nuisance_check/run01/executed_source/test_nuisance.py",
+      "sha256": "b7a8a04105652fe1a7e15e83e0a106525076a76692fc8601810d84655f9d933a"
+    },
+    {
+      "bytes": 5541,
+      "path": "work/method_construction_20261016/relative_moment_v001/nuisance_check/run01/result.json",
+      "sha256": "855cbdcaec7fbc641861b9c06cb618feb321d86d5954490e6c449d3a0cd67dbf"
+    },
+    {
+      "bytes": 7128,
+      "path": "work/method_construction_20261016/relative_moment_v001/nuisance_check/run01/separate_nuisance_artifact/nuisance.json",
+      "sha256": "a517bbe62124b91d93303326c870ab60ea7fc74b2f00b4b27ae0cf86bfb9b015"
+    },
+    {
+      "bytes": 6626,
+      "path": "work/method_construction_20261016/relative_moment_v001/nuisance_check/run01/separate_nuisance_artifact/nuisance_models.npz",
+      "sha256": "f49d614faf61842e2445866c6e57de2953ca74c715ec73e434b01cb699ccf1e5"
+    },
+    {
+      "bytes": 2481,
+      "path": "work/method_construction_20261016/relative_moment_v001/nuisance_check/run01/separate_nuisance_artifact/prediction_0/margins.json",
+      "sha256": "397aff4de0baff775f95f590f02e8489743399860efc286fccfff84809980a81"
+    },
+    {
+      "bytes": 536,
+      "path": "work/method_construction_20261016/relative_moment_v001/nuisance_check/run01/separate_nuisance_artifact/prediction_0/margins.npz",
+      "sha256": "3f8c018dfa55441f5db88520d596c22b09894d2f93c58a7acba1861225a37381"
+    },
+    {
+      "bytes": 2481,
+      "path": "work/method_construction_20261016/relative_moment_v001/nuisance_check/run01/separate_nuisance_artifact/prediction_1/margins.json",
+      "sha256": "944bc47cb0255ab09d507be708e43ca6e3584ad5427328a1600cf782586abe1d"
+    },
+    {
+      "bytes": 536,
+      "path": "work/method_construction_20261016/relative_moment_v001/nuisance_check/run01/separate_nuisance_artifact/prediction_1/margins.npz",
+      "sha256": "3f8c018dfa55441f5db88520d596c22b09894d2f93c58a7acba1861225a37381"
+    },
+    {
+      "bytes": 2482,
+      "path": "work/method_construction_20261016/relative_moment_v001/nuisance_check/run01/separate_nuisance_artifact/prediction_2/margins.json",
+      "sha256": "b9d5b06724b36df6b0b22928bb167de2ad073954cd87babc6de01a2ad53bd639"
+    },
+    {
+      "bytes": 536,
+      "path": "work/method_construction_20261016/relative_moment_v001/nuisance_check/run01/separate_nuisance_artifact/prediction_2/margins.npz",
+      "sha256": "9f2db6ea2b840efef4672aa47e8444116a6ed88d6fc543a830462a617ab01c36"
+    },
+    {
+      "bytes": 2482,
+      "path": "work/method_construction_20261016/relative_moment_v001/nuisance_check/run01/separate_nuisance_artifact/prediction_3/margins.json",
+      "sha256": "e3f88969427928739c74b1c96bfcaf234bb023630368a84e11e594ca24c27b67"
+    },
+    {
+      "bytes": 536,
+      "path": "work/method_construction_20261016/relative_moment_v001/nuisance_check/run01/separate_nuisance_artifact/prediction_3/margins.npz",
+      "sha256": "9f2db6ea2b840efef4672aa47e8444116a6ed88d6fc543a830462a617ab01c36"
+    },
+    {
+      "bytes": 4231,
+      "path": "work/method_construction_20261016/relative_moment_v001/nuisance_check/run01_console.log",
+      "sha256": "be0eadaf3d76f5f64d492a442d7b681c0816ab9040f26879980979d44be125c7"
+    },
+    {
+      "bytes": 2549,
+      "path": "work/method_construction_20261016/relative_moment_v001/run_fixed_known_law_v001.py",
+      "sha256": "4bee52002107e25f57f18afd10dec99127b23f268d7dd5520cdb04d5593bdce9"
+    }
+  ],
+  "canonical_index_registry_writes": 0,
+  "checks": {
+    "components": [
+      {
+        "evidence": "knowledge/research_hub_20261016/relative_balanced_core_completion_v001.json",
+        "internal_seconds": 0.461,
+        "name": "balance",
+        "owner": "hub numerical delegate",
+        "passed": 19
+      },
+      {
+        "internal_seconds": 0.271,
+        "name": "contract",
+        "owner": "nuisance_contract",
+        "passed": 9
+      },
+      {
+        "internal_seconds": 0.101,
+        "name": "nuisance",
+        "owner": "nuisance_contract",
+        "passed": 7
+      },
+      {
+        "internal_seconds": 0.26,
+        "name": "model",
+        "owner": "model_deployment",
+        "passed": 10
+      },
+      {
+        "internal_seconds": 0.288,
+        "name": "deployment",
+        "owner": "model_deployment",
+        "passed": 11
+      },
+      {
+        "internal_seconds": 0.332,
+        "name": "known_law",
+        "owner": "knownlaw_math",
+        "passed": 9
+      },
+      {
+        "internal_seconds": 0.022,
+        "name": "scaler_learning",
+        "owner": "METHOD V011",
+        "passed": 6,
+        "process_seconds": 7.6861764
+      }
+    ],
+    "distinct_component_checks_passed": 71,
+    "optimizer_free_known_law_mock_dispatches": 6,
+    "optimizer_free_mock_real_optimizer_calls": 0,
+    "raw_nuisance_checkpoints_passed": 9,
+    "root_zero_missing_failure_attempts": 2,
+    "root_zero_missing_initialized_models": 0,
+    "runner": "stdlib unittest; separate component invocations, not one unified suite"
+  },
+  "completed_utc": "2026-10-17T02:22:14.532092+00:00",
+  "development_failure_history": [
+    "pytest absent on capability probes; used existing stdlib unittest without installation",
+    "Before any association fit, exact-law test exposed floating summation asymmetry; rational state probabilities repaired enumeration without changing the declared law/options",
+    "Deployment 11 checks passed before and after factory-only prepared-context hardening",
+    "No executed association fit failed, retried or changed its schedule"
+  ],
+  "downloads": 0,
+  "fallback_used": false,
+  "git_mutations": 0,
+  "git_read_only_snapshot": {
+    "branch": "main",
+    "head": "c968d2f8bdca0e239547f0f17879ddac184faae1"
+  },
+  "hub": "01a14784-1d93-74f1-9b5a-ac318438db72",
+  "implementation": [
+    "Typed raw full GxG products including same-gene cells, zeros and explicit missingness; original native edges",
+    "H/ID-only predetermined folds; endpoint/buffer/field/truth-identity exclusion declarations",
+    "Shared directional raw product CE pair-margin regression; separately persisted frozen crossfit margins and models",
+    "Positive log balancing with exact P-weighted implicit backward and finite failed-closed receipts",
+    "Centered H-only field, endpoint-transpose direct, learned H-independent symmetric constant and parameter-free D0",
+    "H-only source-balanced scaler, finite explicit-L2 AdamW learner, immutable H-only prepare/query and no-pickle persistence"
+  ],
+  "installs": 0,
+  "known_law": {
+    "all_context_rows": [
+      {
+        "KL": [
+          7.969245707743354e-10
+        ],
+        "S": [
+          0.8107672315369123
+        ],
+        "S_error": [
+          -0.00016298467941644468
+        ],
+        "common_null_improvement_CE": [
+          0.32216820406022606
+        ],
+        "condition": "true",
+        "context": 1.0,
+        "model": "field",
+        "oracle_S": [
+          0.8109302162163288
+        ],
+        "raw_expected_CE": [
+          21.858541573858023
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          9.405834777695735e-10
+        ],
+        "S": [
+          0.810753149546134
+        ],
+        "S_error": [
+          -0.00017706667019479205
+        ],
+        "common_null_improvement_CE": [
+          0.32216820176168426
+        ],
+        "condition": "true",
+        "context": 1.0,
+        "model": "direct",
+        "oracle_S": [
+          0.8109302162163288
+        ],
+        "raw_expected_CE": [
+          21.858541576156565
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          0.02013551355068878
+        ],
+        "S": [
+          0.0
+        ],
+        "S_error": [
+          -0.8109302162163288
+        ],
+        "common_null_improvement_CE": [
+          0.0
+        ],
+        "condition": "true",
+        "context": 1.0,
+        "model": "constant",
+        "oracle_S": [
+          0.8109302162163288
+        ],
+        "raw_expected_CE": [
+          22.18070977791825
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          -1.3322676295501878e-16
+        ],
+        "S": [
+          0.8109302162163288
+        ],
+        "S_error": [
+          0.0
+        ],
+        "common_null_improvement_CE": [
+          0.32216821681102203
+        ],
+        "condition": "true",
+        "context": 1.0,
+        "model": "oracle",
+        "oracle_S": [
+          0.8109302162163288
+        ],
+        "raw_expected_CE": [
+          21.858541561107227
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          0.02013551355068878
+        ],
+        "S": [
+          0.0
+        ],
+        "S_error": [
+          -0.8109302162163288
+        ],
+        "common_null_improvement_CE": [
+          0.0
+        ],
+        "condition": "true",
+        "context": 1.0,
+        "model": "fixed_zero",
+        "oracle_S": [
+          0.8109302162163288
+        ],
+        "raw_expected_CE": [
+          22.18070977791825
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          3.2885081324741125e-10
+        ],
+        "S": [
+          -0.8108255182878221
+        ],
+        "S_error": [
+          0.00010469792850664739
+        ],
+        "common_null_improvement_CE": [
+          0.3221682115494069
+        ],
+        "condition": "true",
+        "context": -1.0,
+        "model": "field",
+        "oracle_S": [
+          -0.8109302162163288
+        ],
+        "raw_expected_CE": [
+          21.858541566368842
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          2.3382362712641674e-09
+        ],
+        "S": [
+          -0.8106510379921541
+        ],
+        "S_error": [
+          0.00027917822417466986
+        ],
+        "common_null_improvement_CE": [
+          0.32216817939923814
+        ],
+        "condition": "true",
+        "context": -1.0,
+        "model": "direct",
+        "oracle_S": [
+          -0.8109302162163288
+        ],
+        "raw_expected_CE": [
+          21.85854159851901
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          0.02013551355068878
+        ],
+        "S": [
+          0.0
+        ],
+        "S_error": [
+          0.8109302162163288
+        ],
+        "common_null_improvement_CE": [
+          0.0
+        ],
+        "condition": "true",
+        "context": -1.0,
+        "model": "constant",
+        "oracle_S": [
+          -0.8109302162163288
+        ],
+        "raw_expected_CE": [
+          22.18070977791825
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          -1.3322676295501878e-16
+        ],
+        "S": [
+          -0.8109302162163288
+        ],
+        "S_error": [
+          0.0
+        ],
+        "common_null_improvement_CE": [
+          0.32216821681102203
+        ],
+        "condition": "true",
+        "context": -1.0,
+        "model": "oracle",
+        "oracle_S": [
+          -0.8109302162163288
+        ],
+        "raw_expected_CE": [
+          21.858541561107227
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          0.02013551355068878
+        ],
+        "S": [
+          0.0
+        ],
+        "S_error": [
+          0.8109302162163288
+        ],
+        "common_null_improvement_CE": [
+          0.0
+        ],
+        "condition": "true",
+        "context": -1.0,
+        "model": "fixed_zero",
+        "oracle_S": [
+          -0.8109302162163288
+        ],
+        "raw_expected_CE": [
+          22.18070977791825
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          1.2661149906278979e-09
+        ],
+        "S": [
+          0.0002012850635614032
+        ],
+        "S_error": [
+          0.0002012850635614032
+        ],
+        "common_null_improvement_CE": [
+          -2.0257839850046366e-08
+        ],
+        "condition": "true",
+        "context": 0.0,
+        "model": "field",
+        "oracle_S": [
+          0.0
+        ],
+        "raw_expected_CE": [
+          22.18070979817609
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          4.173148493435974e-10
+        ],
+        "S": [
+          -0.00011555980766552463
+        ],
+        "S_error": [
+          -0.00011555980766552463
+        ],
+        "common_null_improvement_CE": [
+          -6.677037589497559e-09
+        ],
+        "condition": "true",
+        "context": 0.0,
+        "model": "direct",
+        "oracle_S": [
+          0.0
+        ],
+        "raw_expected_CE": [
+          22.180709784595287
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          0.0
+        ],
+        "S": [
+          0.0
+        ],
+        "S_error": [
+          0.0
+        ],
+        "common_null_improvement_CE": [
+          0.0
+        ],
+        "condition": "true",
+        "context": 0.0,
+        "model": "constant",
+        "oracle_S": [
+          0.0
+        ],
+        "raw_expected_CE": [
+          22.18070977791825
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          0.0
+        ],
+        "S": [
+          0.0
+        ],
+        "S_error": [
+          0.0
+        ],
+        "common_null_improvement_CE": [
+          0.0
+        ],
+        "condition": "true",
+        "context": 0.0,
+        "model": "oracle",
+        "oracle_S": [
+          0.0
+        ],
+        "raw_expected_CE": [
+          22.18070977791825
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          0.0
+        ],
+        "S": [
+          0.0
+        ],
+        "S_error": [
+          0.0
+        ],
+        "common_null_improvement_CE": [
+          0.0
+        ],
+        "condition": "true",
+        "context": 0.0,
+        "model": "fixed_zero",
+        "oracle_S": [
+          0.0
+        ],
+        "raw_expected_CE": [
+          22.18070977791825
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          0.033730613101762716
+        ],
+        "S": [
+          0.9186770314616644
+        ],
+        "S_error": [
+          0.10774681524533558
+        ],
+        "common_null_improvement_CE": [
+          0.43563031950690245
+        ],
+        "condition": "perturbed",
+        "context": 1.0,
+        "model": "field",
+        "oracle_S": [
+          0.8109302162163288
+        ],
+        "raw_expected_CE": [
+          22.39823137073543
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          0.033730614204891776
+        ],
+        "S": [
+          0.9185489180861119
+        ],
+        "S_error": [
+          0.10761870186978317
+        ],
+        "common_null_improvement_CE": [
+          0.43563030185683616
+        ],
+        "condition": "perturbed",
+        "context": 1.0,
+        "model": "direct",
+        "oracle_S": [
+          0.8109302162163288
+        ],
+        "raw_expected_CE": [
+          22.398231388385497
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          0.052752992062857954
+        ],
+        "S": [
+          0.14918514593918572
+        ],
+        "S_error": [
+          -0.661745070277143
+        ],
+        "common_null_improvement_CE": [
+          0.1312722561293782
+        ],
+        "condition": "perturbed",
+        "context": 1.0,
+        "model": "constant",
+        "oracle_S": [
+          0.8109302162163288
+        ],
+        "raw_expected_CE": [
+          22.702589434112955
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          0.034095299937170614
+        ],
+        "S": [
+          0.8109302162163288
+        ],
+        "S_error": [
+          0.0
+        ],
+        "common_null_improvement_CE": [
+          0.42979533014037585
+        ],
+        "condition": "perturbed",
+        "context": 1.0,
+        "model": "oracle",
+        "oracle_S": [
+          0.8109302162163288
+        ],
+        "raw_expected_CE": [
+          22.404066360101957
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          0.06095750807094388
+        ],
+        "S": [
+          0.0
+        ],
+        "S_error": [
+          -0.8109302162163288
+        ],
+        "common_null_improvement_CE": [
+          3.552713678800501e-15
+        ],
+        "condition": "perturbed",
+        "context": 1.0,
+        "model": "fixed_zero",
+        "oracle_S": [
+          0.8109302162163288
+        ],
+        "raw_expected_CE": [
+          22.83386169024233
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          0.049081008575396365
+        ],
+        "S": [
+          -0.5938169338156133
+        ],
+        "S_error": [
+          0.21711328240071548
+        ],
+        "common_null_improvement_CE": [
+          0.19002399192875785
+        ],
+        "condition": "perturbed",
+        "context": -1.0,
+        "model": "field",
+        "oracle_S": [
+          -0.8109302162163288
+        ],
+        "raw_expected_CE": [
+          22.643837698313572
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          0.04908100838254735
+        ],
+        "S": [
+          -0.5938275389087344
+        ],
+        "S_error": [
+          0.21710267730759436
+        ],
+        "common_null_improvement_CE": [
+          0.19002399501434297
+        ],
+        "condition": "perturbed",
+        "context": -1.0,
+        "model": "direct",
+        "oracle_S": [
+          -0.8109302162163288
+        ],
+        "raw_expected_CE": [
+          22.643837695227987
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          0.06767150665677647
+        ],
+        "S": [
+          0.14918514593918572
+        ],
+        "S_error": [
+          0.9601153621555145
+        ],
+        "common_null_improvement_CE": [
+          -0.10742397737332254
+        ],
+        "condition": "perturbed",
+        "context": -1.0,
+        "model": "constant",
+        "oracle_S": [
+          -0.8109302162163288
+        ],
+        "raw_expected_CE": [
+          22.941285667615652
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          0.05065155631335386
+        ],
+        "S": [
+          -0.8109302162163288
+        ],
+        "S_error": [
+          0.0
+        ],
+        "common_null_improvement_CE": [
+          0.16489522812143775
+        ],
+        "condition": "perturbed",
+        "context": -1.0,
+        "model": "oracle",
+        "oracle_S": [
+          -0.8109302162163288
+        ],
+        "raw_expected_CE": [
+          22.668966462120892
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          0.060957508070943855
+        ],
+        "S": [
+          0.0
+        ],
+        "S_error": [
+          0.8109302162163288
+        ],
+        "common_null_improvement_CE": [
+          0.0
+        ],
+        "condition": "perturbed",
+        "context": -1.0,
+        "model": "fixed_zero",
+        "oracle_S": [
+          -0.8109302162163288
+        ],
+        "raw_expected_CE": [
+          22.83386169024233
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          0.04007673583058771
+        ],
+        "S": [
+          0.1491630443832074
+        ],
+        "S_error": [
+          0.1491630443832074
+        ],
+        "common_null_improvement_CE": [
+          0.01192413903467937
+        ],
+        "condition": "perturbed",
+        "context": 0.0,
+        "model": "field",
+        "oracle_S": [
+          0.0
+        ],
+        "raw_expected_CE": [
+          22.821937551207654
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          0.04007673650805668
+        ],
+        "S": [
+          0.14904395717510138
+        ],
+        "S_error": [
+          0.14904395717510138
+        ],
+        "common_null_improvement_CE": [
+          0.011924128195175854
+        ],
+        "condition": "perturbed",
+        "context": 0.0,
+        "model": "direct",
+        "oracle_S": [
+          0.0
+        ],
+        "raw_expected_CE": [
+          22.821937562047157
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          0.04007673580912843
+        ],
+        "S": [
+          0.14918514593918572
+        ],
+        "S_error": [
+          0.14918514593918572
+        ],
+        "common_null_improvement_CE": [
+          0.011924139378027832
+        ],
+        "condition": "perturbed",
+        "context": 0.0,
+        "model": "constant",
+        "oracle_S": [
+          0.0
+        ],
+        "raw_expected_CE": [
+          22.821937550864305
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          0.04082199452025509
+        ],
+        "S": [
+          0.0
+        ],
+        "S_error": [
+          0.0
+        ],
+        "common_null_improvement_CE": [
+          3.552713678800501e-15
+        ],
+        "condition": "perturbed",
+        "context": 0.0,
+        "model": "oracle",
+        "oracle_S": [
+          0.0
+        ],
+        "raw_expected_CE": [
+          22.83386169024233
+        ],
+        "status": "SCORED"
+      },
+      {
+        "KL": [
+          0.04082199452025509
+        ],
+        "S": [
+          0.0
+        ],
+        "S_error": [
+          0.0
+        ],
+        "common_null_improvement_CE": [
+          3.552713678800501e-15
+        ],
+        "condition": "perturbed",
+        "context": 0.0,
+        "model": "fixed_zero",
+        "oracle_S": [
+          0.0
+        ],
+        "raw_expected_CE": [
+          22.83386169024233
+        ],
+        "status": "SCORED"
+      }
+    ],
+    "cross_fitted": false,
+    "empirical_independent_field_evidence": false,
+    "evaluator_balance_ledgers": [
+      {
+        "adjoint_solves": 0,
+        "balance_seconds": 0.010347400013415609,
+        "balanced_calls": 15,
+        "balancing_sweeps": 15,
+        "condition": "true",
+        "errors": 0,
+        "solve_seconds": 0.0
+      },
+      {
+        "adjoint_solves": 0,
+        "balance_seconds": 0.04087629997957265,
+        "balanced_calls": 15,
+        "balancing_sweeps": 66,
+        "condition": "perturbed",
+        "errors": 0,
+        "solve_seconds": 0.0
+      }
+    ],
+    "evidence_kind": "constructed_oracle",
+    "exact_H_only_roundtrips": 6,
+    "fit_order": [
+      "true/field",
+      "true/direct",
+      "true/constant",
+      "perturbed/field",
+      "perturbed/direct",
+      "perturbed/constant"
+    ],
+    "fits": [
+      {
+        "condition": "true",
+        "cost": {
+          "AdamW_updates": 300,
+          "association_fit_attempts": 1,
+          "balancing": {
+            "adjoint_solves": 900,
+            "balance_seconds": 1.0375634999873,
+            "balanced_calls": 903,
+            "balancing_sweeps": 903,
+            "errors": 0,
+            "solve_seconds": 1.6404415999277262
+          },
+          "gradient_evaluations": 300,
+          "initialized_models": 1,
+          "scaler_fits": 0,
+          "seconds": 9.565257400005066
+        },
+        "deployment_status": "EXACT_RELOAD_VERIFIED",
+        "kind": "field",
+        "status": "MAX_STEPS"
+      },
+      {
+        "condition": "true",
+        "cost": {
+          "AdamW_updates": 300,
+          "association_fit_attempts": 1,
+          "balancing": {
+            "adjoint_solves": 900,
+            "balance_seconds": 0.8732948000615579,
+            "balanced_calls": 903,
+            "balancing_sweeps": 903,
+            "errors": 0,
+            "solve_seconds": 1.3675063999617123
+          },
+          "gradient_evaluations": 300,
+          "initialized_models": 1,
+          "scaler_fits": 0,
+          "seconds": 5.638247800001409
+        },
+        "deployment_status": "EXACT_RELOAD_VERIFIED",
+        "kind": "direct",
+        "status": "MAX_STEPS"
+      },
+      {
+        "condition": "true",
+        "cost": {
+          "AdamW_updates": 300,
+          "association_fit_attempts": 1,
+          "balancing": {
+            "adjoint_solves": 900,
+            "balance_seconds": 0.8507993000821443,
+            "balanced_calls": 903,
+            "balancing_sweeps": 903,
+            "errors": 0,
+            "solve_seconds": 1.339800800102239
+          },
+          "gradient_evaluations": 300,
+          "initialized_models": 1,
+          "scaler_fits": 0,
+          "seconds": 3.559327700000722
+        },
+        "deployment_status": "EXACT_RELOAD_VERIFIED",
+        "kind": "constant",
+        "status": "MAX_STEPS"
+      },
+      {
+        "condition": "perturbed",
+        "cost": {
+          "AdamW_updates": 300,
+          "association_fit_attempts": 1,
+          "balancing": {
+            "adjoint_solves": 900,
+            "balance_seconds": 3.2027837999849,
+            "balanced_calls": 903,
+            "balancing_sweeps": 5346,
+            "errors": 0,
+            "solve_seconds": 1.48997159996361
+          },
+          "gradient_evaluations": 300,
+          "initialized_models": 1,
+          "scaler_fits": 0,
+          "seconds": 7.836120100000699
+        },
+        "deployment_status": "EXACT_RELOAD_VERIFIED",
+        "kind": "field",
+        "status": "MAX_STEPS"
+      },
+      {
+        "condition": "perturbed",
+        "cost": {
+          "AdamW_updates": 300,
+          "association_fit_attempts": 1,
+          "balancing": {
+            "adjoint_solves": 900,
+            "balance_seconds": 2.950663700074074,
+            "balanced_calls": 903,
+            "balancing_sweeps": 5387,
+            "errors": 0,
+            "solve_seconds": 1.3782613000148558
+          },
+          "gradient_evaluations": 300,
+          "initialized_models": 1,
+          "scaler_fits": 0,
+          "seconds": 7.716776599998411
+        },
+        "deployment_status": "EXACT_RELOAD_VERIFIED",
+        "kind": "direct",
+        "status": "MAX_STEPS"
+      },
+      {
+        "condition": "perturbed",
+        "cost": {
+          "AdamW_updates": 300,
+          "association_fit_attempts": 1,
+          "balancing": {
+            "adjoint_solves": 900,
+            "balance_seconds": 2.0502685000901693,
+            "balanced_calls": 903,
+            "balancing_sweeps": 3612,
+            "errors": 0,
+            "solve_seconds": 1.3134095001150854
+          },
+          "gradient_evaluations": 300,
+          "initialized_models": 1,
+          "scaler_fits": 0,
+          "seconds": 4.734469300005003
+        },
+        "deployment_status": "EXACT_RELOAD_VERIFIED",
+        "kind": "constant",
+        "status": "MAX_STEPS"
+      }
+    ],
+    "fixed_options": {
+      "balance_options": {
+        "max_iterations": 500,
+        "max_seconds": 1.0,
+        "solve_tolerance": 1e-09,
+        "tolerance": 1e-10
+      },
+      "learning_rate": 0.02,
+      "max_seconds": 30.0,
+      "max_steps": 300,
+      "penalty": 0.0001,
+      "rank": 2,
+      "seed": 20261017,
+      "width": 16
+    },
+    "interpretation": "Field and direct both recover true-margin signed association; this example establishes no substantive field-over-direct advantage. Wrong margins produce finite bias including spurious null S near .149, as predicted. Tiny negative oracle KL roundoff is retained without clipping.",
+    "no_retry": true,
+    "outer_seconds": 45.53235870000208,
+    "parameter_counts": {
+      "constant": 4,
+      "direct": 1044,
+      "field": 500,
+      "zero": 0
+    },
+    "result": "work/method_construction_20261016/relative_moment_v001/known_law_run01/report.json",
+    "summaries": [
+      {
+        "S_order_positive_negative_null": [
+          0.8107672315369123,
+          -0.8108255182878221,
+          0.0002012850635614032
+        ],
+        "condition": "true",
+        "mean_KL": 7.972967915498815e-10,
+        "model": "field"
+      },
+      {
+        "S_order_positive_negative_null": [
+          0.810753149546134,
+          -0.8106510379921541,
+          -0.00011555980766552463
+        ],
+        "condition": "true",
+        "mean_KL": 1.2320448661257795e-09,
+        "model": "direct"
+      },
+      {
+        "S_order_positive_negative_null": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "condition": "true",
+        "mean_KL": 0.013423675700459187,
+        "model": "constant"
+      },
+      {
+        "S_order_positive_negative_null": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "condition": "true",
+        "mean_KL": 0.013423675700459187,
+        "model": "fixed_zero"
+      },
+      {
+        "S_order_positive_negative_null": [
+          0.8109302162163288,
+          -0.8109302162163288,
+          0.0
+        ],
+        "condition": "true",
+        "mean_KL": -8.881784197001252e-17,
+        "model": "oracle"
+      },
+      {
+        "S_order_positive_negative_null": [
+          0.9186770314616644,
+          -0.5938169338156133,
+          0.1491630443832074
+        ],
+        "condition": "perturbed",
+        "mean_KL": 0.040962785835915595,
+        "model": "field"
+      },
+      {
+        "S_order_positive_negative_null": [
+          0.9185489180861119,
+          -0.5938275389087344,
+          0.14904395717510138
+        ],
+        "condition": "perturbed",
+        "mean_KL": 0.04096278636516527,
+        "model": "direct"
+      },
+      {
+        "S_order_positive_negative_null": [
+          0.14918514593918572,
+          0.14918514593918572,
+          0.14918514593918572
+        ],
+        "condition": "perturbed",
+        "mean_KL": 0.05350041150958762,
+        "model": "constant"
+      },
+      {
+        "S_order_positive_negative_null": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "condition": "perturbed",
+        "mean_KL": 0.054245670220714276,
+        "model": "fixed_zero"
+      },
+      {
+        "S_order_positive_negative_null": [
+          0.8109302162163288,
+          -0.8109302162163288,
+          0.0
+        ],
+        "condition": "perturbed",
+        "mean_KL": 0.041856283590259856,
+        "model": "oracle"
+      }
+    ],
+    "totals": {
+      "AdamW_updates": 1800,
+      "association_fit_attempts": 6,
+      "association_seconds": 39.05019890001131,
+      "gradient_evaluations": 1800,
+      "initialized_models": 6,
+      "nuisance_fits": 0,
+      "scaler_fits": 1,
+      "scaler_seconds": 0.0011470000026747584,
+      "scientific_fits": 0,
+      "total_seconds_before_final_report_save": 39.48026459999528
+    },
+    "training_balance_ledger": {
+      "adjoint_solves": 5400,
+      "balance_seconds": 10.965373600280145,
+      "balanced_calls": 5418,
+      "balancing_sweeps": 17054,
+      "errors": 0,
+      "solve_seconds": 8.529391200085229
+    }
+  },
+  "limits": [
+    "Expected-table learning is constructed-oracle optimization, not empirical crossfitting, patient evidence or scientific utility",
+    "Finite schedule completion does not certify global optimization; no useful field-over-direct advantage established here",
+    "Wrong nuisance margins retain finite bias; empirical per-edge margins collapse rank-one raw products",
+    "Independent-field or mixing assumptions remain explicit declarations; no real replication/evaluator calibration established",
+    "Fixed within-source capture cancellation does not apply after pooling heterogeneous sources",
+    "Auxiliary balanced tables do not establish a coherent full count law, count restoration, cell contact or causal regulation",
+    "Useful real program operation, native-ROI truth and defensible held evaluator/replication remain unresolved; no real release",
+    "Final mainline and both capability routes remain user-owned"
+  ],
+  "method_worker": "01a14797-dfc3-7260-9c5f-2afb62e71a10",
+  "new_real_config_release_or_invocation": false,
+  "next_owner": "Hub: independent small reference check after STOP. Do not rerun six fits or old suites; preserve all outcomes and resolve actual-operation/replication feasibility before any real release.",
+  "old_core_adapter_pins_verified_unchanged": 26,
+  "old_suites_rerun": 0,
+  "optimization_accounting": {
+    "association_AdamW_updates": 1800,
+    "constructed_association_models_fitted": 6,
+    "constructed_nuisance_models_fitted": 2,
+    "learning_run_H_scaler_fits": 2,
+    "nuisance_AdamW_updates": 80,
+    "total_constructed_AdamW_updates": 1880,
+    "unit_mock_fixture_preprocessing": "Separate deterministic validation statistics and network initialization, zero optimizer updates; not scientific fitting objects. Nuisance delegate reports 6 additional analytic fixture scaler fits."
+  },
+  "original_context_pins": [
+    {
+      "bytes": 21910,
+      "path": "knowledge/method_construction_20261016/relative_moment_v001/HANDOFF_METHOD_20261017_v011.md",
+      "sha256": "23152ddabfee40cf891e45314e67fa5acba2bb0fb90fc4adcf7bb4bf4d8a441f"
+    },
+    {
+      "bytes": 10279,
+      "path": "knowledge/method_construction_20261016/relative_moment_v001/continuation_20261017_method_v011.json",
+      "sha256": "f188201c70af741b4df049344037eb19f99cafe21d240a9d86fb4dd2aac10dea"
+    }
+  ],
+  "pins": [
+    {
+      "bytes": 239,
+      "path": "src/virtualst/method_construction_20261016/relative_moment_v001/__init__.py",
+      "sha256": "8f1ca124924f48b03116c9dc810813ff97ed3e8afed2983fa829d8e3d8986842"
+    },
+    {
+      "bytes": 13952,
+      "path": "src/virtualst/method_construction_20261016/relative_moment_v001/balance.py",
+      "sha256": "15ca62588b96af773bf5f137723f7b11149d6be818adf05eddc007b256edf7fc"
+    },
+    {
+      "bytes": 23207,
+      "path": "src/virtualst/method_construction_20261016/relative_moment_v001/contract.py",
+      "sha256": "a27ac3d131ae0a12b7a7306d7f1bbe4035b8356159ec7728a033ebddb9c00481"
+    },
+    {
+      "bytes": 21767,
+      "path": "src/virtualst/method_construction_20261016/relative_moment_v001/deployment.py",
+      "sha256": "227331415e0dabc0d7294b2e919dcb47a693ef19f9105f6a99ce20b28c229f7e"
+    },
+    {
+      "bytes": 17699,
+      "path": "src/virtualst/method_construction_20261016/relative_moment_v001/known_law.py",
+      "sha256": "fedacacb8d474f6b91f4a4aff615db35110f1a4ef9e867b0a61d236b116ae535"
+    },
+    {
+      "bytes": 11290,
+      "path": "src/virtualst/method_construction_20261016/relative_moment_v001/learning.py",
+      "sha256": "49c8e3a3bf7ddbba1e19757934902d4f22a5b9590e7f585d8aa7e376d280b6e9"
+    },
+    {
+      "bytes": 9518,
+      "path": "src/virtualst/method_construction_20261016/relative_moment_v001/model.py",
+      "sha256": "6e290ffbc2a6d5f49e913a0b5bfc7e3017cc98187e4c98f0277dc5e466f755fc"
+    },
+    {
+      "bytes": 29094,
+      "path": "src/virtualst/method_construction_20261016/relative_moment_v001/nuisance.py",
+      "sha256": "00923da9fb95e3055479952d465d8e7ad60b0b2f4716a684fa66916643b3241a"
+    },
+    {
+      "bytes": 3303,
+      "path": "src/virtualst/method_construction_20261016/relative_moment_v001/scaler.py",
+      "sha256": "fd31e3e86ad5bbbf65290812e9316254e83fba8780f0ac5eb6ee9f60730d1694"
+    },
+    {
+      "bytes": 12686,
+      "path": "tests/method_construction_20261016/relative_moment_v001/test_balance.py",
+      "sha256": "728af0d6cf556528781ee4b4f8b7d07123bbbc8f23be202db1ae1aa6702cf755"
+    },
+    {
+      "bytes": 8816,
+      "path": "tests/method_construction_20261016/relative_moment_v001/test_contract.py",
+      "sha256": "f29eb249f136b6301228afd4125f03f7721b8d48b0cab2113c53805f014649ec"
+    },
+    {
+      "bytes": 11459,
+      "path": "tests/method_construction_20261016/relative_moment_v001/test_deployment.py",
+      "sha256": "506a7cee3235ba7b80da9e34b63c7054ac2dd0162f0fdd0ad80e88d21f7e74f5"
+    },
+    {
+      "bytes": 13102,
+      "path": "tests/method_construction_20261016/relative_moment_v001/test_known_law.py",
+      "sha256": "4e9702662b835f0185e496268c2b1e1602ad7cfb2406d76ede324b37a4cf9ae7"
+    },
+    {
+      "bytes": 7402,
+      "path": "tests/method_construction_20261016/relative_moment_v001/test_model.py",
+      "sha256": "427484bb156c23c934ee78046e2c7a1e0cbcf62fe5b072fdb1746f3ec69ddc2d"
+    },
+    {
+      "bytes": 13188,
+      "path": "tests/method_construction_20261016/relative_moment_v001/test_nuisance.py",
+      "sha256": "b7a8a04105652fe1a7e15e83e0a106525076a76692fc8601810d84655f9d933a"
+    },
+    {
+      "bytes": 5686,
+      "path": "tests/method_construction_20261016/relative_moment_v001/test_scaler_learning.py",
+      "sha256": "34192014a41e9750d330b9e151a4093d7d44aa512735a6f3c66653d9fa2e0cd4"
+    }
+  ],
+  "preserved_science": {
+    "AdamW_updates": 1940,
+    "calls": 11,
+    "deployment_FW_separate": 121551,
+    "eleventh": "PRIMARY_FAIL; direct only .6998913021 percent mixed versus posthoc D0, no rerun",
+    "fitting_objects": 56,
+    "inherited_PCA_separate": 2,
+    "mean_Armijo_separate": 100,
+    "source_PG_separate": [
+      58,
+      19
+    ],
+    "training_FW_separate": 16
+  },
+  "raw_nuisance": {
+    "analytic_scaler_accounting": {
+      "constructed_check_scaler_fits": 1,
+      "optimizer_updates": 0,
+      "source_test_fixture_scaler_fits": 6,
+      "total_constructed_analytic_scaler_fits": 7
+    },
+    "comparisons": [
+      {
+        "column": [
+          [
+            0.49470664562672684,
+            0.505293354373273
+          ]
+        ],
+        "column_target": [
+          0.5,
+          0.5
+        ],
+        "incorrect_mean_of_realized_endpoint_fractions": [
+          0.5,
+          0.5
+        ],
+        "independent_raw_pair_margin_target": [
+          0.8272727272727273,
+          0.17272727272727273
+        ],
+        "row": [
+          [
+            0.8237166352783385,
+            0.17628336472166142
+          ]
+        ],
+        "scored_truth_excluded": true,
+        "section_id": "fieldA"
+      },
+      {
+        "column": [
+          [
+            0.49470664562672684,
+            0.505293354373273
+          ]
+        ],
+        "column_target": [
+          0.5,
+          0.5
+        ],
+        "incorrect_mean_of_realized_endpoint_fractions": [
+          0.5,
+          0.5
+        ],
+        "independent_raw_pair_margin_target": [
+          0.8272727272727273,
+          0.17272727272727273
+        ],
+        "row": [
+          [
+            0.8237166352783385,
+            0.17628336472166142
+          ]
+        ],
+        "scored_truth_excluded": true,
+        "section_id": "fieldB"
+      },
+      {
+        "column": [
+          [
+            0.5036995053997676,
+            0.4963004946002323
+          ]
+        ],
+        "column_target": [
+          0.5,
+          0.5
+        ],
+        "incorrect_mean_of_realized_endpoint_fractions": [
+          0.5,
+          0.5
+        ],
+        "independent_raw_pair_margin_target": [
+          0.8272727272727273,
+          0.17272727272727273
+        ],
+        "row": [
+          [
+            0.8332780942047497,
+            0.16672190579525034
+          ]
+        ],
+        "scored_truth_excluded": true,
+        "section_id": "fieldC"
+      },
+      {
+        "column": [
+          [
+            0.5036995053997676,
+            0.4963004946002323
+          ]
+        ],
+        "column_target": [
+          0.5,
+          0.5
+        ],
+        "incorrect_mean_of_realized_endpoint_fractions": [
+          0.5,
+          0.5
+        ],
+        "independent_raw_pair_margin_target": [
+          0.8272727272727273,
+          0.17272727272727273
+        ],
+        "row": [
+          [
+            0.8332780942047497,
+            0.16672190579525034
+          ]
+        ],
+        "scored_truth_excluded": true,
+        "section_id": "fieldD"
+      }
+    ],
+    "cost": {
+      "fit_seconds": 3.2737696999975014,
+      "fold_receipts": [
+        {
+          "excluded_support_ids": [],
+          "final_objective": 126.87789296082697,
+          "fold_id": "fold0",
+          "independence_kind": "independent_fields",
+          "independence_statement": "Constructed independent molecular fields with one shared conditional pair law; independence is a declared synthetic input assumption, not inferred from graph buffers.",
+          "initial_objective": 142.8703592100122,
+          "n_train_edges": 2,
+          "parameter_count": 194,
+          "score_refs": [
+            [
+              "fieldA",
+              0
+            ],
+            [
+              "fieldB",
+              0
+            ]
+          ],
+          "seconds": 0.15475619999779155,
+          "status": "MAX_STEPS",
+          "train_refs": [
+            [
+              "fieldC",
+              0
+            ],
+            [
+              "fieldD",
+              0
+            ]
+          ],
+          "training_raw_pair_mass": 110.0,
+          "updates": 40,
+          "zero_mass_train_edges": 0
+        },
+        {
+          "excluded_support_ids": [],
+          "final_objective": 126.88411079024338,
+          "fold_id": "fold1",
+          "independence_kind": "independent_fields",
+          "independence_statement": "Constructed independent molecular fields with one shared conditional pair law; independence is a declared synthetic input assumption, not inferred from graph buffers.",
+          "initial_objective": 145.31227748527456,
+          "n_train_edges": 2,
+          "parameter_count": 194,
+          "score_refs": [
+            [
+              "fieldC",
+              0
+            ],
+            [
+              "fieldD",
+              0
+            ]
+          ],
+          "seconds": 0.13509049999993294,
+          "status": "MAX_STEPS",
+          "train_refs": [
+            [
+              "fieldA",
+              0
+            ],
+            [
+              "fieldB",
+              0
+            ]
+          ],
+          "training_raw_pair_mass": 110.0,
+          "updates": 40,
+          "zero_mass_train_edges": 0
+        }
+      ],
+      "nuisance_fit_attempts": 2,
+      "nuisance_models": 2,
+      "nuisance_optimizer_updates": 80,
+      "prediction_seconds": 0.002309600000444334
+    },
+    "limits": "Computational estimator behavior only; no measured replication, nuisance consistency or scientific efficacy claim.",
+    "result": {
+      "association_fits": 0,
+      "checks_passed": 9,
+      "fit_attempts": 2,
+      "fit_seconds": 3.2737696999975014,
+      "fits_repeated": 0,
+      "fitted_models": 2,
+      "optimizer_updates": 80,
+      "prediction_seconds": 0.002309600000444334,
+      "result": "work/method_construction_20261016/relative_moment_v001/nuisance_check/run01/result.json",
+      "scientific_fits": 0
+    }
+  },
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning_effort": "ultra",
+  "runtime_identity_attested": false,
+  "schema": "virtualst.relative_moment_constructed_completion.v001",
+  "scientific_calls_added": 0,
+  "scientific_evidence": false,
+  "scientific_fits_added": 0,
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "status": "COMPLETE_STOPPED_CONSTRUCTED_ONLY_NO_SCIENTIFIC_RELEASE"
+}

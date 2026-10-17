@@ -42,3 +42,13 @@ before critique, followed by repairs and useful comparisons, while preserving fa
 D170userclarification: both accuracy/dataefficiency and cross-scale/programstructure
 capabilities remain open. Choose by methodpotential and lawfulpublicdatafeasibility;
 currentconstruction is an executable candidate, not a lockedfinalmainline.
+
+D210 direct user: re-anchor method work in H&E-to-spatial gene expression and
+the distinct properties of both modalities. Organize/reconcile the entire
+project; explicitly distinguish an algorithm implementation/optimization failure
+from a scientific-method or task mismatch. Read original Methods/code and build
+our own complete algorithm, then update/follow the solePLAN. Auxiliary query or
+association targets need a task-benefit bridge; do not replace the main question
+merely because their algebra is convenient. Every5 recordedactualhubcompactions
+perform project-level review; retain mandatory recovery after every event.
+Cycle/read coverage: coordination/research_hub_20261016/reanchor_cycle.json.

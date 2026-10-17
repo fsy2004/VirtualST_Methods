@@ -1,0 +1,59 @@
+{
+  "schema": "virtualst.relative_risk_orthogonality.v001",
+  "date": "2026-10-17",
+  "status": "COMPLETE_STOPPED",
+  "writer": "/root/relative_risk_orthogonality",
+  "hub": "01a14784-1d93-74f1-9b5a-ac318438db72",
+  "requested_configuration": "gpt-6-astra/ultra",
+  "fallback_authorized": false,
+  "runtime_identity": "UNATTESTED",
+  "scope": "Only this JSON and same-stem Markdown; no additional helper",
+  "md_pin": {
+    "path": "knowledge/research_hub_20261016/relative_risk_orthogonality_v001.md",
+    "lines": 147,
+    "bytes": 8556,
+    "sha256": "68dac9669b75c9ce863f6bf7bf675ce9631b5aca5f67ac70c24bddcf867fe4fd"
+  },
+  "verdict": "VALID_ON_DECLARED_DOMAIN: arbitrary fixed sealed candidate risk, risk difference and expected gradient are locally first-order margin-orthogonal; finite ranking bias remains",
+  "own_task_derivation": [
+    "R_B(mhat)-R_B(m*)=tau D_F_B(m*||mhat)=tau KL(P_B(m*)||P_B(mhat))>=0, even when P_B(m*) differs from P*",
+    "Fixed-total Hessian h'K^+h=h'(J|T)^(-1)h; conditional quadratic risk bound requires a positive curvature eigenvalue lower bound along the margin segment",
+    "Pairwise risk perturbation is tau(D_F_B-D_F_C), with unrestricted sign; differentiation in B yields expected-gradient nuisance orthogonality at all fixed candidates",
+    "Mean-dependence remainder and positive outcome-dependent one-hot counterexample; retained q=.6 analytic ranking reversal"
+  ],
+  "conditions": "Positive finite balanced tables; 0<tau<infinity; source/H conditioning; E[X|H,c,all sealed training and evaluator information]=A*; fixed candidate during margin perturbation; interchange/integrability and curvature conditions where stated",
+  "refinement": "Original construction Sec7 truth-only proof remains valid, but its denial of orthogonality for arbitrary held-model loss differences is too broad for fixed sealed candidates. V008 warnings against automatic validation remain valid.",
+  "preserved_boundaries": [
+    "q=.6 uniform truth still has spurious optimum S=0.14918862547 and ranking reversal",
+    "Source-specific D=0 capture mixture still yields S=log(25/9); no pooling from shared D alone",
+    "Empirical per-edge margins still collapse rank-one observations; no dependence/mixing guarantee from crossfit or buffering alone",
+    "Near separation invalidates a uniform quadratic bound; no double robustness, finite-error immunity, rate, CI or patient independence",
+    "No validated true-S native-ROI ranking, scientific efficacy, actual release or final mainline choice"
+  ],
+  "actionable_consequence": "A prespecified source-conditioned conditional held-CE discriminator can be a bounded next step with adequate calibration, declared dependence law and sensitivity controls. This does not change METHODV011 algorithm, options or fixed six constructed fits, and does not release any real invocation.",
+  "source_foundation_reuse": {
+    "provenance": "Pinned original construction Sec3; no fresh primary-paper read in this task",
+    "versions": ["Cuturi arXiv1306.0895v1: positive scaling", "Hessellund arXiv2012.02155v2: full mark table", "Chernozhukov arXiv1608.00060v7: orthogonality motivation"],
+    "attribution_boundary": "New risk/Bregman/KL and gradient extensions above are self-contained task derivations, not claims that these papers proved this estimator's guarantee"
+  },
+  "exact_inputs": [
+    {"path":"knowledge/research_hub_20261016/symmetric_next_construction_v001.md","bytes":34917,"sha256":"9ca0ba104d7bb7333695de6f1ffe7dfab72820783528789e877e807e3c0922ed"},
+    {"path":"knowledge/research_hub_20261016/symmetric_next_construction_v001.json","bytes":13570,"sha256":"2432c28a98e21822ae94c95ea0a89bbb7ee8fc475378d0800e87f6bb8525535b"},
+    {"path":"knowledge/cross_domain_20261016/v008_relative_moment_feasibility/replication.md","bytes":12470,"sha256":"741d44859de98532a5b8a143fa518a31089236e71558404389eb885083ec9cdb"},
+    {"path":"knowledge/cross_domain_20261016/v008_relative_moment_feasibility/feasibility.md","bytes":10050,"sha256":"ad4521de1beebd4739e7b91f021fa97f80b1edb6dbc2d7309c84b3e64d5f5e85"}
+  ],
+  "authority_snapshots": [
+    {"path":"knowledge/model_policy.json","bytes":1989,"sha256":"9a928fd6d552eced182267a14ef5d0661d8afc7095c1a3bb4ace58ee853adaea"},
+    {"path":"coordination/research_hub_20261016/thread_registry.json","bytes":37170,"sha256":"6c310805c14872dbe25889af8501dea125723400d83d08e86b53f73fc8156694","note":"Dispatch ownership snapshot; registry remains hub-owned and mutable"}
+  ],
+  "verification": "Self-contained symbolic proof and counterexamples; final JSON parse, line/byte limits and exact input/Markdown hash verification only",
+  "scope_accounting": {
+    "new_files": 2,
+    "source_test_canonical_index_registry_or_git_mutations": 0,
+    "actual_payload_reads": 0,
+    "numeric_tests_fits_scientific_runs_downloads_installs_new_chats": 0,
+    "existing_METHODV011_schedule_changed": false,
+    "all_writes_stopped": true
+  },
+  "stop_boundary": "COMPLETE_STOPPED; only hub may integrate the result or authorize subsequent work"
+}

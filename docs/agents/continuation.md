@@ -56,3 +56,13 @@ is not a registered local project; current tools expose no local-project creatio
 No new continuation is triggered merely by this instruction. New download/install
 and minimal-validation permissions from D186 persist; all scientific constraints
 and the final user mainline choice remain.
+
+D210 direct user: re-anchor method work in H&E-to-spatial gene expression and
+the distinct properties of both modalities. Organize/reconcile the entire
+project; explicitly distinguish an algorithm implementation/optimization failure
+from a scientific-method or task mismatch. Read original Methods/code and build
+our own complete algorithm, then update/follow the solePLAN. Auxiliary query or
+association targets need a task-benefit bridge; do not replace the main question
+merely because their algebra is convenient. Every5 recordedactualhubcompactions
+perform project-level review; retain mandatory recovery after every event.
+Cycle/read coverage: coordination/research_hub_20261016/reanchor_cycle.json.

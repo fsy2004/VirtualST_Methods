@@ -1,0 +1,94 @@
+{
+  "schema": "virtualst.v008.relative_replication.sources.v1",
+  "date": "2026-10-17",
+  "delegate": "/root/relative_replication",
+  "owner_literature_thread": "01a14621-0df6-7891-be20-e0d12b38d5cd",
+  "sole_hub_thread": "01a14784-1d93-74f1-9b5a-ac318438db72",
+  "scope": "D207 bounded replication and pair-margin evaluator contract; no new theory, scientific payload or real test",
+  "search": {
+    "method": "Only exact local source/cache and identity receipt reuse; no broad search",
+    "web_queries": [],
+    "new_downloads": 0,
+    "new_external_lineages": 0
+  },
+  "sources": [
+    {
+      "id": "HESSELLUND2012.02155V2",
+      "title": "Second-Order Semi-Parametric Inference for Multivariate Log Gaussian Cox Processes",
+      "authors": "Kristian Bjorn Hessellund; Ganggang Xu; Yongtao Guan; Rasmus Waagepetersen",
+      "version": "arXiv2012.02155v2, 2022-01-03; JRSS C71(1):244-268, DOI10.1111/rssc.12530",
+      "url": "https://arxiv.org/abs/2012.02155v2",
+      "primary_text": {
+        "path": "work/cross_domain_literature_20261016/v006_h_only_arrangement/methods/hessellund_v2.layout.txt",
+        "bytes": 94928,
+        "sha256": "c4b28176f93c596970fbce05978bbf58f798325f2535e6d38513bac3e37cd732"
+      },
+      "fresh_read_depth": "Section2.3/3/3.1 lines204-355; Section3.3 lines435-467; Section6 lines1539-1578",
+      "support": "Full conditional type-pair table in Eq6; source random-pair CV is dependent; original cross-PCF confidence/asymptotic inference remains open in Sec6",
+      "not_transferred": "independent product likelihood, donor independence count, consistency or coverage for spatial neural estimator",
+      "visual_or_software_reproduction_this_turn": false
+    },
+    {
+      "id": "ANDERSSON2021-HER2ST",
+      "title": "Spatial deconvolution of HER2-positive breast cancer delineates tumor-associated cell type interactions",
+      "doi": "10.1038/s41467-021-26271-2",
+      "pmcid": "PMC8516894",
+      "url": "https://www.nature.com/articles/s41467-021-26271-2",
+      "primary_text": {
+        "path": "work/research_20260929/endpoint/HER2ST_original_PMC8516894.xml",
+        "bytes": 203285,
+        "sha256": "0cb0892535b4f426c8622a3e8c7a2b8813351765ec8ca75ff15c5b8f56d14110"
+      },
+      "fresh_read_depth": "JATS /article/body/sec[@id=Sec2]/p[1] and //sec[@id=Sec30]/p[1]",
+      "support": "Eight reported patients A-H; same-person sections called replicates; six sections A-D and three E-H",
+      "supplement_text": {
+        "path": "work/cross_domain_literature_20261016/v007_her2st_identity/root/HER2ST_supplement.layout.txt",
+        "bytes": 35814,
+        "sha256": "c744c084f66c8f25e9680b7cd4606d2ddd7a5170ed59a3cdf7c88e7150cd0f91"
+      },
+      "fresh_supplement_depth": "Supplementary Figure1 caption, PDFp2, layout lines51-57: 32um separated A-D, consecutive E-H, 16um thick",
+      "prior_visual_depth_reused": "V007 whole-page Supplementary Figure1 verification; no fresh visual check or original biomedical image payload access",
+      "not_established": "exact field/technical independence, biological mixing radius, same-H replicates, fresh confirmation"
+    }
+  ],
+  "internal_contract_inputs": [
+    {
+      "path": "knowledge/research_hub_20261016/symmetric_next_construction_v001.md",
+      "bytes": 34917,
+      "sha256": "9ca0ba104d7bb7333695de6f1ffe7dfab72820783528789e877e807e3c0922ed",
+      "depth": "Complete600lines in bounded reads; its inherited result summary was not independently re-opened"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/symmetric_next_construction_v001.json",
+      "bytes": 13570,
+      "sha256": "2432c28a98e21822ae94c95ea0a89bbb7ee8fc475378d0800e87f6bb8525535b",
+      "depth": "Complete file"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/symmetric_math_intake_v001.json",
+      "bytes": 2929,
+      "sha256": "883cf5dc3dcee84246a381b0d95ddc1fe5fc05dde267e8edf8b0e9652baec16d",
+      "depth": "Complete file"
+    },
+    {
+      "path": "knowledge/cross_domain_20261016/v007_her2st_identity/identity_assay_contract.md",
+      "bytes": 8646,
+      "sha256": "8704d2a2fb28d75db90d88071053434ea191dbd5bcfabdebd8bd36fcef38cd2d",
+      "depth": "Complete file; reused exact source-filechain and known alias conclusions, no raw payload access"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v007_her2st_identity/paper/sources.json",
+      "bytes": 5804,
+      "sha256": "a7d4a313abe76b608f1b11be39ff3bdb8d7d1944d417be268414bf9a08029a24",
+      "depth": "Complete file; provenance and prior visual depth only"
+    }
+  ],
+  "evidence_classification": {
+    "primary_source_claims": "paper identity, type-pair conditional table, source CV and inference limitations, original section design",
+    "internal_existing_construction": "D/S definition, pair margins, rank-one collapse, nuisance-error counterexample, sealed evaluator contract",
+    "symbolic_audit": "Fixed donor-specific capture can create positive pooled odds even when every donor D=0; no numerical test executed",
+    "explicit_working_assumptions": "restricted shared regression, source-specific calibration, conditional finite-range/mixing and uniform-LLN requirements; not a universal theorem or established real-assay property"
+  },
+  "verbatim_prose_quote_words": 0,
+  "memory": "No relevant memory-registry hit used; all reported project/source facts verified from live local files"
+}

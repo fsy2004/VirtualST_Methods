@@ -1,20 +1,18 @@
 {
   "schema": "virtualst.reading_lookup.v1",
   "date": "2026-10-17",
-  "source_files_with_title_rows": 88,
-  "title_observations": 1830,
-  "normalized_title_groups": 777,
+  "source_files_with_title_rows": 98,
+  "title_observations": 1852,
+  "normalized_title_groups": 787,
   "malformed_rows": [],
   "canonical_studies_rows": 104,
   "master_2026_rows": 124,
   "policy": "Retrieval aid across VST, adjacent and theory sources. No automatic depth upgrade, full-read claim, complete coverage or independent-study count.",
-  "excluded_active_writer_prefixes": [
-    "literature/cross_domain_20261016/v004_support_population/"
-  ],
+  "excluded_active_writer_prefixes": [],
   "index": {
     "path": "knowledge/reading_index.jsonl",
-    "bytes": 579463,
-    "sha256": "efe0c229f3866e5be81cef89520e397a4ea7940a428d955697b945f4ce1d32c7"
+    "bytes": 590103,
+    "sha256": "c6d0a273c3d4e020f4384865c6a2b3a142c50b777c966edd14215970d8a98fb9"
   },
   "source_pins": [
     {
@@ -99,6 +97,54 @@
       "path": "literature/cross_domain_20261016/v002_comparators/stflow/source_registry.jsonl",
       "bytes": 1634,
       "sha256": "15293be2e2e9cea602f958c562dfc4c1d4d94b1a120b81558b78d445bee4e914",
+      "title_rows": 1
+    },
+    {
+      "path": "literature/cross_domain_20261016/v004_support_population/author/source_registry.jsonl",
+      "bytes": 4363,
+      "sha256": "1871701cbff1c27af2afb724fd9d4b20eba647826c870409e2771c5705795f9a",
+      "title_rows": 1
+    },
+    {
+      "path": "literature/cross_domain_20261016/v004_support_population/source_registry.jsonl",
+      "bytes": 18445,
+      "sha256": "c4810f050736acd2760bc54bbee66c9987fb2074726d752f679a46d820c571af",
+      "title_rows": 1
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/bulk2space/source_registry.jsonl",
+      "bytes": 10424,
+      "sha256": "effae376d3432ee3a5133dffa5036c588fa0f8e46853a26dd5530e7fbbc8ee47",
+      "title_rows": 1
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/coarse/source_registry.jsonl",
+      "bytes": 6692,
+      "sha256": "7cbac19faa4c1e277cf55439f38d3741e44f502ddbbb4811cf87344c03d173d6",
+      "title_rows": 1
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/math/source_registry.jsonl",
+      "bytes": 4621,
+      "sha256": "070871002af41bc5db28d511c8a6fa06679de79b3e8e89377d5b7384b1b03919",
+      "title_rows": 2
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/network/acquisition_and_extraction.jsonl",
+      "bytes": 2164,
+      "sha256": "a25d85d7b230a34d86268844344ed8454698a76563473f1ba2b4ae15bbb60d43",
+      "title_rows": 1
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/s2omics/source_registry.jsonl",
+      "bytes": 4426,
+      "sha256": "1fd1318d37733a00bb140bce74c7aac3011677f77fba454db88d064f7758748b",
+      "title_rows": 1
+    },
+    {
+      "path": "literature/cross_domain_20261016/v006_h_only_arrangement/methods/source_registry.jsonl",
+      "bytes": 4223,
+      "sha256": "8514024ee3f2486a9a6376f973d1e22930d7e7e8d795b304f84ac4415356928b",
       "title_rows": 1
     },
     {
@@ -484,6 +530,18 @@
       "bytes": 4724,
       "sha256": "b49732900015f8222e8cb6080b357bb6573105628bd8513b743b5c1df9736dcd",
       "title_rows": 2
+    },
+    {
+      "path": "literature/root_reading_observations_D211.jsonl",
+      "bytes": 5953,
+      "sha256": "1c91d190a3cb4a4a58746d90408d5baf39b11e4b532edccb08d525caeed396a7",
+      "title_rows": 8
+    },
+    {
+      "path": "literature/root_v009_reading_bridge_D211.jsonl",
+      "bytes": 7179,
+      "sha256": "9170312103a0873cfc67392d773429e701a1a69bb1183b07ff6c5f63db4d0589",
+      "title_rows": 5
     },
     {
       "path": "literature/skill_model_reset_20261014/research_sources.jsonl",

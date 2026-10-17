@@ -1,0 +1,57 @@
+{
+  "schema": "virtualst.literature.worker_completion.v1",
+  "date": "2026-10-17",
+  "completed_utc": "2026-10-17T03:02:59.5095761Z",
+  "owner": "/root/genar_methods",
+  "parent": "/root",
+  "hub_thread_id": "01a14784-1d93-74f1-9b5a-ac318438db72",
+  "decision": "D210",
+  "scope": "v009_he_st_reanchor/genar only",
+  "status": "COMPLETE_STOPPED",
+  "all_writes_stopped_after_this_receipt": true,
+  "owned_report_and_metadata_pins": [
+    {
+      "path": "knowledge/cross_domain_20261016/v009_he_st_reanchor/genar.md",
+      "bytes": 22058,
+      "sha256": "0daa9108153dd1bffbef19baa093f068960b3663c78d4f074ff904aa8c7de1ee"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v009_he_st_reanchor/genar/sources.jsonl",
+      "bytes": 16573,
+      "sha256": "cca94ba04809d9f35c99b46a0f37f3757feb1ff781a156ffa0e21bea7e68212d"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v009_he_st_reanchor/genar/access_and_failures.json",
+      "bytes": 2200,
+      "sha256": "aec55f92a63402701b349bac27763113ebb28b912f0ed6677991c2ddc736ccc5"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v009_he_st_reanchor/genar/cache_metadata_pins.json",
+      "bytes": 1065,
+      "sha256": "d513ab36ef155795aeedd95a13bbaa6f8bd22509f78484b224c46ade150570a9"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v009_he_st_reanchor/genar/qa.json",
+      "bytes": 6775,
+      "sha256": "a4ceee60b0c7494fe5a71f9f2e5346673ec9db397140d50959124340573a583a"
+    }
+  ],
+  "official_code_commit": "15ed137010f97dcfc3a203ea924562125a52629d",
+  "code_files": 23,
+  "code_cache_bytes": 244734,
+  "source_rows": 26,
+  "qa": "PASS_STATIC_METADATA_ONLY",
+  "qa_limits": "No source execution, imports, tests, data values, pixel values, feature values, weights, model downloads, fit, config freeze, scientific run or outcome",
+  "paper_fulltext": "V1_ORIGINAL_HTML_CACHE_REUSED; FORMAL2026_BODY_PDF_UNAVAILABLE_HTTP403",
+  "formal_preprint_equivalence": false,
+  "v001_v008_canonical_indexes_git_touched": false,
+  "key_material_change": "Current official Gaussian soft-token KL/entry alpha.01 distinct from v1 stated CountHead NLL; raw count cap and mode readout require proper-mean bridge",
+  "read_depth": "V1 Methods/results/algorithm and Appendix A/B/D targeted reread; current official model/loader/preprocess/train/inference/metrics/FLOP static core",
+  "remaining_gaps": [
+    "Formal2026 Methods/results not read",
+    "Final experiment/checkpoint and selected-panel fitting ancestry not authenticated",
+    "Patient aliases/encoder pretraining overlap and end-to-end cost not established"
+  ],
+  "evidence_cache": "work/cross_domain_literature_20261016/v009_he_st_reanchor/genar/",
+  "metadata_files_are_small_text_only": true
+}

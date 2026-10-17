@@ -1,0 +1,255 @@
+{
+  "schema": "virtualst.d210.primary_source_mechanism.v1",
+  "id": "HESPOTEX_2026_D210",
+  "date": "2026-10-17",
+  "status": "COMPLETE_STOPPED",
+  "scope": "One HESpotEx lineage, original accessible supplement and invoked official core; no scientific execution",
+  "doi": "10.1038/s43588-026-00992-0",
+  "pmid": "42141326",
+  "title": "HESpotEx: a dual-stream deep learning framework for spot-level gene expression prediction from histological images",
+  "version": {
+    "formal": "Nature Computational Science 6(8):842-855",
+    "vor": "2026-05-15",
+    "issue": "2026-08",
+    "crossref_live_date": "2026-10-17",
+    "crossref_relations": {},
+    "crossref_update_to": null,
+    "preprint": "No distinct primary preprint located by bounded exact-title search",
+    "complete_lineage_claim": false
+  },
+  "official_code": {
+    "repository": "https://github.com/wwYinYin/HESpotEx",
+    "sha": "c3964aac60de9332c5cb2c7582829f2ba983fae5",
+    "commit_date": "2026-05-12T08:15:03Z",
+    "live_main_same": true,
+    "license": "MIT",
+    "executed": false
+  },
+  "paper_license": "The authors under exclusive licence to Springer Nature America; supplement redistribution unverified; payload stays ignored",
+  "read_depth": {
+    "main": "Metadata/access notice only; main Methods and equation pixels inaccessible",
+    "supplement": "Selected relevant text Notes1-7/10 and captions; original 28-page PDF reused; p03 and p18 rendered and visually inspected",
+    "code": "Full models.py, train.py, expression_embedding.py; invoked STAGATE class/forward exp_module.py L19-51; relevant dataset/preprocess/image_modules/tutorial; unused GVAE/regularizer not audited",
+    "equations": "Reconstructed from pinned code; no claim to paper equation numbering",
+    "independent_reproduction": false
+  },
+  "finding_summary": [
+    "Frozen Quilt image encoder, trainable molecular latent and gene decoder; no end-to-end pixel adaptation evidence",
+    "GATE preprocessing on all supplied sections before LOO; sequential shared teacher can pass held RNA into fitting-section latents; publication use not established",
+    "Panel-normalized natural log expression MSE plus rowwise latent PCC; not raw-count likelihood",
+    "Nuclei multiplier is clipped relative image factor plus1, not a calibrated count inverse; ST1K class omits it",
+    "test_PCC_loss selects checkpoint; no held-label-free model selection on this supplied path",
+    "Parallel one-hop branches, gene-width two-layer LSTM; capacity and teacher effects not separated",
+    "Current association heads omit molecular marginal prediction; this is a construction/target seam, not H&E task impossibility"
+  ],
+  "reported_increment": {
+    "type": "Author supplement values; differences arithmetic on rounded values; no reproduction",
+    "HER2_PCC": [
+      0.322,
+      0.251
+    ],
+    "HER2_KL": [
+      1.321,
+      1.497
+    ],
+    "HER2_MSE": [
+      0.19,
+      0.184
+    ],
+    "cSCC_PCC": [
+      0.239,
+      0.188
+    ],
+    "cSCC_KL": [
+      1.617,
+      1.696
+    ],
+    "cSCC_MSE": [
+      0.213,
+      0.218
+    ],
+    "units": "Normalized-expression metrics; boxplot n genes; section LOO not established patient LOO",
+    "main_ablations": "Unavailable, no numeric attribution",
+    "capacity": "Code-derived LSTM formula4G(L+3G+4), illustrative92,095,420 atL64/G2759, not instantiated"
+  },
+  "read_locations": {
+    "teacher": "expression_embedding.py L72-111,115-162; exp_module.py L19-51",
+    "learner": "models.py L26-134,142-199; train.py L46,121-175",
+    "normalization": "expression_embedding.py L85-111; preprocess.py L80-112",
+    "deployment": "models.py L53-73; dataset.py L69-83",
+    "split": "tutorials_ST1K.ipynb L64,102-122",
+    "pixels": "dataset.py L17-78; data_processing.py L39-70; image_modules.py L58-80",
+    "metric": "Original supplement PDFp3, Fig1p11/Fig2p12; Note7",
+    "extra_reference": "Original supplement Note5p5, Fig8p18/9p19",
+    "current_project_source": "relative_moment_v001/model.py L1-6,96-135; h_only_arrangement_v001/model.py L1-6,137-165"
+  },
+  "original_payloads": [
+    {
+      "path": "work/research_20260929/biomed_full/HESPOTEX_supplement.pdf",
+      "bytes": 5121516,
+      "sha256": "0bb415bbfd709a44685f34c1865b23725bad23b994b753d296dfe9c0ea4c67a0",
+      "acquisition": "reused existing ignored cache"
+    },
+    {
+      "path": "work/research_20260929/biomed_full/HESPOTEX_publisher.html",
+      "bytes": 346462,
+      "sha256": "96866dd935bd5a0eee439a2c2468ffcf821e1850380c9bd6da657767a2b483ca",
+      "acquisition": "reused existing ignored cache"
+    },
+    {
+      "path": "work/skill_model_reset_20261014/research/hespotex_cached_supplement.txt",
+      "bytes": 38625,
+      "sha256": "407e4ba652b0d5abde63395d50563ec2698dbe6119f62f767c29bcd5d4a8947b",
+      "acquisition": "reused existing ignored cache"
+    },
+    {
+      "path": "work/skill_model_reset_20261014/research/hespotex_cached_publisher.txt",
+      "bytes": 22033,
+      "sha256": "d5c2e1885c1221df9a9b79f511f97995a5f0ede90dea73968f0bc6394959cca4",
+      "acquisition": "reused existing ignored cache"
+    }
+  ],
+  "code_payloads": [
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/hespotex/common__data_processing.py",
+      "source_path": "common/data_processing.py",
+      "url": "https://raw.githubusercontent.com/wwYinYin/HESpotEx/c3964aac60de9332c5cb2c7582829f2ba983fae5/common/data_processing.py",
+      "bytes": 10128,
+      "sha256": "a6fb099367f1066b70ffab82729b8660f64f885e4c90768d34fdef3ef79473f0",
+      "acquisition": "downloaded pinned official source 2026-10-17",
+      "executed": false
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/hespotex/common__dataset.py",
+      "source_path": "common/dataset.py",
+      "url": "https://raw.githubusercontent.com/wwYinYin/HESpotEx/c3964aac60de9332c5cb2c7582829f2ba983fae5/common/dataset.py",
+      "bytes": 10869,
+      "sha256": "d9fe7265ca128d66748bb86830607c079e50e2aa9b5e8c7a676081e85212a94c",
+      "acquisition": "downloaded pinned official source 2026-10-17",
+      "executed": false
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/hespotex/model__GATLayer.py",
+      "source_path": "model/GATLayer.py",
+      "url": "https://raw.githubusercontent.com/wwYinYin/HESpotEx/c3964aac60de9332c5cb2c7582829f2ba983fae5/model/GATLayer.py",
+      "bytes": 2428,
+      "sha256": "664a204605888e606ffc933e1c77d71b0d45ed4677b7e76a45ae7f2846876db6",
+      "acquisition": "downloaded pinned official source 2026-10-17",
+      "executed": false
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/hespotex/model__image_modules.py",
+      "source_path": "model/image_modules.py",
+      "url": "https://raw.githubusercontent.com/wwYinYin/HESpotEx/c3964aac60de9332c5cb2c7582829f2ba983fae5/model/image_modules.py",
+      "bytes": 3085,
+      "sha256": "86fadf2ac14761c6bdbdbb8530d3f2ef1af1e1c154f34804481419c008bf6e25",
+      "acquisition": "downloaded pinned official source 2026-10-17",
+      "executed": false
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/hespotex/model__preprocess.py",
+      "source_path": "model/preprocess.py",
+      "url": "https://raw.githubusercontent.com/wwYinYin/HESpotEx/c3964aac60de9332c5cb2c7582829f2ba983fae5/model/preprocess.py",
+      "bytes": 8906,
+      "sha256": "4bbe23199ba93019921bd16a732ea547156e4385e49bbf87d568d1881ae5b53c",
+      "acquisition": "downloaded pinned official source 2026-10-17",
+      "executed": false
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/hespotex/model__utils.py",
+      "source_path": "model/utils.py",
+      "url": "https://raw.githubusercontent.com/wwYinYin/HESpotEx/c3964aac60de9332c5cb2c7582829f2ba983fae5/model/utils.py",
+      "bytes": 3873,
+      "sha256": "a0d97a7a94b1c9fbcce84ed18e5fbc19207ad56d4dacab27d1fe2e70767cdf90",
+      "acquisition": "downloaded pinned official source 2026-10-17",
+      "executed": false
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/hespotex/README.md",
+      "source_path": "README.md",
+      "url": "https://raw.githubusercontent.com/wwYinYin/HESpotEx/c3964aac60de9332c5cb2c7582829f2ba983fae5/README.md",
+      "bytes": 4902,
+      "sha256": "7c7d2558c2add1693cab8bffea4877bc3d421278d730979308b7f54780253eff",
+      "acquisition": "downloaded pinned official source 2026-10-17",
+      "executed": false
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/hespotex/tutorials_ST1K.ipynb",
+      "source_path": "tutorials_ST1K.ipynb",
+      "url": "https://raw.githubusercontent.com/wwYinYin/HESpotEx/c3964aac60de9332c5cb2c7582829f2ba983fae5/tutorials_ST1K.ipynb",
+      "bytes": 4569,
+      "sha256": "7688471a06bda9cd7762780e93710a5cba26b8dac649308e24b84a512413b875",
+      "acquisition": "downloaded pinned official source 2026-10-17",
+      "executed": false
+    },
+    {
+      "path": "work/skill_model_reset_20261014/research/HESpotEx__model__models.py",
+      "source_path": "model/models.py",
+      "url": "https://raw.githubusercontent.com/wwYinYin/HESpotEx/c3964aac60de9332c5cb2c7582829f2ba983fae5/model/models.py",
+      "bytes": 9697,
+      "sha256": "a35e670335ac9afc11b481ac82a7cc05a99ba197fc1307ac3657f718fc2cf201",
+      "acquisition": "reused prior pinned cache, live main SHA verified unchanged",
+      "executed": false
+    },
+    {
+      "path": "work/skill_model_reset_20261014/research/HESpotEx__model__expression_embedding.py",
+      "source_path": "model/expression_embedding.py",
+      "url": "https://raw.githubusercontent.com/wwYinYin/HESpotEx/c3964aac60de9332c5cb2c7582829f2ba983fae5/model/expression_embedding.py",
+      "bytes": 6710,
+      "sha256": "8790de7d92a9b97735649e626a9e6c429fe5d927a5bfc3854861b368f3978e46",
+      "acquisition": "reused prior pinned cache, live main SHA verified unchanged",
+      "executed": false
+    },
+    {
+      "path": "work/skill_model_reset_20261014/research/HESpotEx__model__exp_module.py",
+      "source_path": "model/exp_module.py",
+      "url": "https://raw.githubusercontent.com/wwYinYin/HESpotEx/c3964aac60de9332c5cb2c7582829f2ba983fae5/model/exp_module.py",
+      "bytes": 16754,
+      "sha256": "ee09b71c2d2e3e7a464b08a2aa1d74a8e344eb6d0779c9b88536bf1f434d38db",
+      "acquisition": "reused prior pinned cache, live main SHA verified unchanged",
+      "executed": false
+    },
+    {
+      "path": "work/skill_model_reset_20261014/research/HESpotEx__train.py",
+      "source_path": "train.py",
+      "url": "https://raw.githubusercontent.com/wwYinYin/HESpotEx/c3964aac60de9332c5cb2c7582829f2ba983fae5/train.py",
+      "bytes": 7173,
+      "sha256": "63f485719bde911a86cf95d1b7a9ea209bb6a9debd1d7fda04fd63b0034275d7",
+      "acquisition": "reused prior pinned cache, live main SHA verified unchanged",
+      "executed": false
+    },
+    {
+      "path": "work/skill_model_reset_20261014/research/HESpotEx__LICENSE",
+      "source_path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/wwYinYin/HESpotEx/c3964aac60de9332c5cb2c7582829f2ba983fae5/LICENSE",
+      "bytes": 1065,
+      "sha256": "ce035bfaf7c4479906f797da35c38c40a4487d08e7c33fbaa4ab89e6c2175331",
+      "acquisition": "reused prior pinned cache, live main SHA verified unchanged",
+      "executed": false
+    }
+  ],
+  "acquisition_failures": [
+    {
+      "resource": "Main article HTML",
+      "url": "https://www.nature.com/articles/s43588-026-00992-0",
+      "result": "web500 redirected to idp.nature.com authorization; existing cache explicitly subscription preview",
+      "claim_limit": "No complete main Methods/equations/ablations claim"
+    },
+    {
+      "resource": "Main PDF",
+      "url": "https://www.nature.com/articles/s43588-026-00992-0.pdf",
+      "result": "web internal error; HEAD200 text/html; charset=utf-8,3038 bytes",
+      "claim_limit": "No original main PDF/equation pixels available"
+    },
+    {
+      "resource": "Supplement live web parser",
+      "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs43588-026-00992-0/MediaObjects/43588_2026_992_MOESM1_ESM.pdf",
+      "result": "web inaccessible; existing legitimate cached5,121,516-byte PDF reused",
+      "claim_limit": "PDF cache hash pinned; no live payload redownload claimed"
+    }
+  ],
+  "proposal": "Fit-only final common RNA-program teacher, fixed-cache image bottleneck expression head, matched no-alignment control, fixed held-label-free selection; no run/config/source implementation",
+  "scientific_execution": false,
+  "actual_data_or_model_import": false,
+  "data_weights_install_server_fit_config_run": false
+}

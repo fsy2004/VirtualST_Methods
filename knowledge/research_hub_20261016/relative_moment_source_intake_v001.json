@@ -1,0 +1,389 @@
+{
+  "schema": "virtualst.relative_moment_source_intake.v001",
+  "created_utc": "2026-10-17T02:35:19.463200+00:00",
+  "status": "CONSTRUCTED_SOURCE_FROZEN; V001_BUFFER_ALIAS_DEFECT_REAL_USE_PROHIBITED_V002_REPAIR_ACTIVE",
+  "completion": {
+    "path": "knowledge/method_construction_20261016/relative_moment_v001/completion_v001.json",
+    "bytes": 58828,
+    "sha256": "b4c87e633ea4a795a7a45036d423e5ac644981c95bd188b98997df5cca635d94"
+  },
+  "pins_verified_rows": 101,
+  "unique_pin_paths": 92,
+  "executed_source_closure": 13,
+  "source_leakage_boundary": "Known-law expected-table fitting and explicit independent-field synthetic nuisance demonstrate only computational behavior. v001 buffer path has a concrete RNA-support alias bug; no real invocation allowed.",
+  "checks": {
+    "components": [
+      {
+        "evidence": "knowledge/research_hub_20261016/relative_balanced_core_completion_v001.json",
+        "internal_seconds": 0.461,
+        "name": "balance",
+        "owner": "hub numerical delegate",
+        "passed": 19
+      },
+      {
+        "internal_seconds": 0.271,
+        "name": "contract",
+        "owner": "nuisance_contract",
+        "passed": 9
+      },
+      {
+        "internal_seconds": 0.101,
+        "name": "nuisance",
+        "owner": "nuisance_contract",
+        "passed": 7
+      },
+      {
+        "internal_seconds": 0.26,
+        "name": "model",
+        "owner": "model_deployment",
+        "passed": 10
+      },
+      {
+        "internal_seconds": 0.288,
+        "name": "deployment",
+        "owner": "model_deployment",
+        "passed": 11
+      },
+      {
+        "internal_seconds": 0.332,
+        "name": "known_law",
+        "owner": "knownlaw_math",
+        "passed": 9
+      },
+      {
+        "internal_seconds": 0.022,
+        "name": "scaler_learning",
+        "owner": "METHOD V011",
+        "passed": 6,
+        "process_seconds": 7.6861764
+      }
+    ],
+    "distinct_component_checks_passed": 71,
+    "optimizer_free_known_law_mock_dispatches": 6,
+    "optimizer_free_mock_real_optimizer_calls": 0,
+    "raw_nuisance_checkpoints_passed": 9,
+    "root_zero_missing_failure_attempts": 2,
+    "root_zero_missing_initialized_models": 0,
+    "runner": "stdlib unittest; separate component invocations, not one unified suite"
+  },
+  "known_law": {
+    "summaries": [
+      {
+        "S_order_positive_negative_null": [
+          0.8107672315369123,
+          -0.8108255182878221,
+          0.0002012850635614032
+        ],
+        "condition": "true",
+        "mean_KL": 7.972967915498815e-10,
+        "model": "field"
+      },
+      {
+        "S_order_positive_negative_null": [
+          0.810753149546134,
+          -0.8106510379921541,
+          -0.00011555980766552463
+        ],
+        "condition": "true",
+        "mean_KL": 1.2320448661257795e-09,
+        "model": "direct"
+      },
+      {
+        "S_order_positive_negative_null": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "condition": "true",
+        "mean_KL": 0.013423675700459187,
+        "model": "constant"
+      },
+      {
+        "S_order_positive_negative_null": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "condition": "true",
+        "mean_KL": 0.013423675700459187,
+        "model": "fixed_zero"
+      },
+      {
+        "S_order_positive_negative_null": [
+          0.8109302162163288,
+          -0.8109302162163288,
+          0.0
+        ],
+        "condition": "true",
+        "mean_KL": -8.881784197001252e-17,
+        "model": "oracle"
+      },
+      {
+        "S_order_positive_negative_null": [
+          0.9186770314616644,
+          -0.5938169338156133,
+          0.1491630443832074
+        ],
+        "condition": "perturbed",
+        "mean_KL": 0.040962785835915595,
+        "model": "field"
+      },
+      {
+        "S_order_positive_negative_null": [
+          0.9185489180861119,
+          -0.5938275389087344,
+          0.14904395717510138
+        ],
+        "condition": "perturbed",
+        "mean_KL": 0.04096278636516527,
+        "model": "direct"
+      },
+      {
+        "S_order_positive_negative_null": [
+          0.14918514593918572,
+          0.14918514593918572,
+          0.14918514593918572
+        ],
+        "condition": "perturbed",
+        "mean_KL": 0.05350041150958762,
+        "model": "constant"
+      },
+      {
+        "S_order_positive_negative_null": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "condition": "perturbed",
+        "mean_KL": 0.054245670220714276,
+        "model": "fixed_zero"
+      },
+      {
+        "S_order_positive_negative_null": [
+          0.8109302162163288,
+          -0.8109302162163288,
+          0.0
+        ],
+        "condition": "perturbed",
+        "mean_KL": 0.041856283590259856,
+        "model": "oracle"
+      }
+    ],
+    "totals": {
+      "AdamW_updates": 1800,
+      "association_fit_attempts": 6,
+      "association_seconds": 39.05019890001131,
+      "gradient_evaluations": 1800,
+      "initialized_models": 6,
+      "nuisance_fits": 0,
+      "scaler_fits": 1,
+      "scaler_seconds": 0.0011470000026747584,
+      "scientific_fits": 0,
+      "total_seconds_before_final_report_save": 39.48026459999528
+    },
+    "outer_seconds": 45.53235870000208,
+    "training_balance_ledger": {
+      "adjoint_solves": 5400,
+      "balance_seconds": 10.965373600280145,
+      "balanced_calls": 5418,
+      "balancing_sweeps": 17054,
+      "errors": 0,
+      "solve_seconds": 8.529391200085229
+    },
+    "evaluator_balance_ledgers": [
+      {
+        "adjoint_solves": 0,
+        "balance_seconds": 0.010347400013415609,
+        "balanced_calls": 15,
+        "balancing_sweeps": 15,
+        "condition": "true",
+        "errors": 0,
+        "solve_seconds": 0.0
+      },
+      {
+        "adjoint_solves": 0,
+        "balance_seconds": 0.04087629997957265,
+        "balanced_calls": 15,
+        "balancing_sweeps": 66,
+        "condition": "perturbed",
+        "errors": 0,
+        "solve_seconds": 0.0
+      }
+    ],
+    "interpretation": "Field and direct both recover true-margin signed association; this example establishes no substantive field-over-direct advantage. Wrong margins produce finite bias including spurious null S near .149, as predicted. Tiny negative oracle KL roundoff is retained without clipping.",
+    "fixed_options": {
+      "balance_options": {
+        "max_iterations": 500,
+        "max_seconds": 1.0,
+        "solve_tolerance": 1e-09,
+        "tolerance": 1e-10
+      },
+      "learning_rate": 0.02,
+      "max_seconds": 30.0,
+      "max_steps": 300,
+      "penalty": 0.0001,
+      "rank": 2,
+      "seed": 20261017,
+      "width": 16
+    },
+    "parameter_counts": {
+      "constant": 4,
+      "direct": 1044,
+      "field": 500,
+      "zero": 0
+    },
+    "no_retry": true
+  },
+  "optimization_accounting": {
+    "association_AdamW_updates": 1800,
+    "constructed_association_models_fitted": 6,
+    "constructed_nuisance_models_fitted": 2,
+    "learning_run_H_scaler_fits": 2,
+    "nuisance_AdamW_updates": 80,
+    "total_constructed_AdamW_updates": 1880,
+    "unit_mock_fixture_preprocessing": "Separate deterministic validation statistics and network initialization, zero optimizer updates; not scientific fitting objects. Nuisance delegate reports 6 additional analytic fixture scaler fits."
+  },
+  "raw_nuisance": {
+    "cost": {
+      "fit_seconds": 3.2737696999975014,
+      "fold_receipts": [
+        {
+          "excluded_support_ids": [],
+          "final_objective": 126.87789296082697,
+          "fold_id": "fold0",
+          "independence_kind": "independent_fields",
+          "independence_statement": "Constructed independent molecular fields with one shared conditional pair law; independence is a declared synthetic input assumption, not inferred from graph buffers.",
+          "initial_objective": 142.8703592100122,
+          "n_train_edges": 2,
+          "parameter_count": 194,
+          "score_refs": [
+            [
+              "fieldA",
+              0
+            ],
+            [
+              "fieldB",
+              0
+            ]
+          ],
+          "seconds": 0.15475619999779155,
+          "status": "MAX_STEPS",
+          "train_refs": [
+            [
+              "fieldC",
+              0
+            ],
+            [
+              "fieldD",
+              0
+            ]
+          ],
+          "training_raw_pair_mass": 110.0,
+          "updates": 40,
+          "zero_mass_train_edges": 0
+        },
+        {
+          "excluded_support_ids": [],
+          "final_objective": 126.88411079024338,
+          "fold_id": "fold1",
+          "independence_kind": "independent_fields",
+          "independence_statement": "Constructed independent molecular fields with one shared conditional pair law; independence is a declared synthetic input assumption, not inferred from graph buffers.",
+          "initial_objective": 145.31227748527456,
+          "n_train_edges": 2,
+          "parameter_count": 194,
+          "score_refs": [
+            [
+              "fieldC",
+              0
+            ],
+            [
+              "fieldD",
+              0
+            ]
+          ],
+          "seconds": 0.13509049999993294,
+          "status": "MAX_STEPS",
+          "train_refs": [
+            [
+              "fieldA",
+              0
+            ],
+            [
+              "fieldB",
+              0
+            ]
+          ],
+          "training_raw_pair_mass": 110.0,
+          "updates": 40,
+          "zero_mass_train_edges": 0
+        }
+      ],
+      "nuisance_fit_attempts": 2,
+      "nuisance_models": 2,
+      "nuisance_optimizer_updates": 80,
+      "prediction_seconds": 0.002309600000444334
+    },
+    "result": {
+      "association_fits": 0,
+      "checks_passed": 9,
+      "fit_attempts": 2,
+      "fit_seconds": 3.2737696999975014,
+      "fits_repeated": 0,
+      "fitted_models": 2,
+      "optimizer_updates": 80,
+      "prediction_seconds": 0.002309600000444334,
+      "result": "work/method_construction_20261016/relative_moment_v001/nuisance_check/run01/result.json",
+      "scientific_fits": 0
+    },
+    "analytic_scaler_accounting": {
+      "constructed_check_scaler_fits": 1,
+      "optimizer_updates": 0,
+      "source_test_fixture_scaler_fits": 6,
+      "total_constructed_analytic_scaler_fits": 7
+    }
+  },
+  "development_failures_preserved": [
+    "pytest absent on capability probes; used existing stdlib unittest without installation",
+    "Before any association fit, exact-law test exposed floating summation asymmetry; rational state probabilities repaired enumeration without changing the declared law/options",
+    "Deployment 11 checks passed before and after factory-only prepared-context hardening",
+    "No executed association fit failed, retried or changed its schedule"
+  ],
+  "independent_balance_check": {
+    "path": "work/research_hub_20261016/symmetric_balance_reference_v001_result.json",
+    "bytes": 923,
+    "sha256": "05f39f76afbe69db59eae0899a2dad41d455f96f07f17806f33c4d48c9090817"
+  },
+  "read_only_nuisance_review": {
+    "agent": "/root/original_moment_source_check",
+    "status": "COMPLETE_STOPPED",
+    "finding": "P1: buffer fold can alias same training_truth.input_id and original support through distinct section/H wrappers. New physical RNA-support prefit guard required for all fold modes and declared buffers.",
+    "affected": "nuisance.py109-120/336-342; contract.py384-389",
+    "prior_independent_field_result_affected": false,
+    "repair_scope": "relative_moment_nuisance_v002.py plus targeted zero-optimizer tests; preserve executed v001 source/outputs."
+  },
+  "risk_math": {
+    "md": {
+      "path": "knowledge/research_hub_20261016/relative_risk_orthogonality_v001.md",
+      "bytes": 8556,
+      "sha256": "68dac9669b75c9ce863f6bf7bf675ce9631b5aca5f67ac70c24bddcf867fe4fd"
+    },
+    "json": {
+      "path": "knowledge/research_hub_20261016/relative_risk_orthogonality_v001.json",
+      "bytes": 5052,
+      "sha256": "05710d947ccdde8f683a2e232fb9b03e696675cc2bab3bd233c7052729c465ac"
+    },
+    "verdict": "VALID_ON_DECLARED_DOMAIN: arbitrary fixed sealed candidate risk, risk difference and expected gradient are locally first-order margin-orthogonal; finite ranking bias remains",
+    "independent_arithmetic": {
+      "path": "work/research_hub_20261016/relative_risk_identity_v001_result.json",
+      "bytes": 2109,
+      "sha256": "3ef68a54845fb84e2d10ca2dd95f8c405f2519d4ef51b2173a19aafd959e9262"
+    },
+    "identity": "For any fixed sealed B under conditional mean stability: R_B(mhat)-R_B(m*)=tau KL(P_B(m*)||P_B(mhat)); first-order risk/risk-difference/expected-gradient orthogonality at correct margins. Candidate-dependent finite bias, ranking reversal and dependency remainder remain."
+  },
+  "feasibility": "knowledge/research_hub_20261016/relative_feasibility_intake_v008.json",
+  "scientific_calls_added": 0,
+  "scientific_fitting_objects_added": 0,
+  "scientific_AdamW_added": 0,
+  "final_scientific_mainline": "USER_OWNED_UNSELECTED",
+  "next": "Complete NEW RNA alias guard; then a concrete conditional held-CE adapter/fold/cost contract, no validated true-S ranking or actual release yet."
+}

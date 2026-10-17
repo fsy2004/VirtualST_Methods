@@ -1,0 +1,411 @@
+{
+  "schema": "virtualst.he_st_paradigm_reconstruction.v1",
+  "date": "2026-10-17",
+  "owner": "/root/he_st_reconstruction",
+  "status": "COMPLETE_STOPPED",
+  "scope": [
+    "knowledge/research_hub_20261016/he_st_paradigm_reconstruction_v001.md",
+    "knowledge/research_hub_20261016/he_st_paradigm_reconstruction_v001.json"
+  ],
+  "authority": "D210 direct user reanchor; parent-scoped critical construction only",
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "runtime_identity": "not independently attested",
+  "actions": {
+    "scientific_fits": 0,
+    "constructed_fits": 0,
+    "source_edits": 0,
+    "tests_run": 0,
+    "scientific_numeric_arrays_read": 0,
+    "image_pixels_or_weights_read": 0,
+    "installs": 0,
+    "server_jobs": 0,
+    "git_mutations": 0,
+    "canonical_edits": 0,
+    "new_chats": 0,
+    "memory_writes": 0
+  },
+  "proposal": {
+    "name": "support-integrated image molecular measure with checked count-allocation learning",
+    "status": "unimplemented and unselected; no efficacy claim",
+    "primary_estimand": "E[retained native gene counts | H, declared assay/catalogue/support population]",
+    "native_outputs": [
+      "mu_ig",
+      "normalized conditional count mean p_ig",
+      "declared sums of native means"
+    ],
+    "not_identified": [
+      "absolute biological molecules",
+      "realized target capture depth",
+      "fine-grid or cell-state truth",
+      "unobserved genes",
+      "intrinsic H information limit"
+    ],
+    "training_information": [
+      "raw paired H&E",
+      "registered geometry and sparse nonnegative A",
+      "source-retained counts and observed masks",
+      "fit-only panel/transforms/initialization",
+      "existing pinned backbone"
+    ],
+    "deployment_information": [
+      "H&E",
+      "geometry/A contract",
+      "stored fitted state only"
+    ],
+    "representation": "disjoint atomic image grid; unpooled local tokens plus aligned context; selected late backbone low-rank updates; context adds features not mass",
+    "forward": {
+      "V_jk": "exp(u_theta(z_j))*softmax_k(v_theta(z_j))",
+      "B": "positive K by G row-simplex",
+      "S": "A V",
+      "mu": "S B"
+    },
+    "working_observation": "e_i~Gamma(kappa,kappa), Y_ig|e,H~Poisson(e_i mu_ig), missing genes marginalized",
+    "objective": "sum_i omega_i[(kappa+n_i)log(kappa+t_i^M)-sum_g M_ig Y_ig log mu_ig] - beta sum_kg log b_kg + lambda_R norm(Delta_theta)^2",
+    "proper_mean_conditions": [
+      "fixed positive kappa",
+      "finite true observed conditional mean",
+      "unrestricted unpenalized means for population minimizer",
+      "mask/retained population explicit"
+    ],
+    "propriety_limits": [
+      "working joint distribution need not be calibrated",
+      "finite profile family and penalties change projection",
+      "capture/source shift stability unproved",
+      "normalized means are not unweighted mean realized fractions"
+    ],
+    "e_step": {
+      "ehat": "(kappa+n_i)/(kappa+t_i^M)",
+      "R": "omega[:,None]*M*Y/mu",
+      "C": "B .* (S.T @ R)",
+      "T": "V .* (A.T @ (R @ B.T))",
+      "D": "S.T @ ((omega*ehat)[:,None]*M)"
+    },
+    "profile_m_step": "b_kg=(C_kg+beta)/(D_kg+nu_k), unique bracketed scalar root sum_g b_kg=1; exact complete-Q block only",
+    "neural_m_step": "E=A.T @ (((omega*ehat)[:,None]*M) @ B_new.T); maximize frozen Q with full accumulated gradient, positive diagonal RMS direction d=P grad Q, and bounded Armijo acceptance on the same full Q; then verify observed penalized J nonincrease.",
+    "certificates": [
+      "profile simplex/KKT residual",
+      "same full frozen-Q increase",
+      "observed penalized score nonincrease"
+    ],
+    "not_certified": [
+      "general observed B-block global minimum under partial masks",
+      "global neural optimum",
+      "large practical speedup",
+      "real generalization"
+    ],
+    "fisher_identity": "At the current parameter the infinitesimal image gradient equals ordinary likelihood backprop; benefit must arise from finite block optimization/conditioning.",
+    "complexity_without_encoder": "O(nnz(A)*K+N*K*G+J*K) work; O(J*K+K*G+N*gene_chunk) state; no dense J*G molecular map required",
+    "initialization": "training-only deterministic diverse count compositions with explicit prior filling for unobserved entries, as initialization only; seeded unequal gates; observable mean in A units",
+    "physical_support_dependency": "verified capture footprint and pixel registration absent in current contract; explicit fixed pitch-square image-bag alternative narrows test to representation/learning",
+    "losing_regimes": [
+      "H-private molecular states",
+      "capture/source shift",
+      "registration error",
+      "insufficient profile cone",
+      "GEM slower or poorer than ordinary optimized backprop"
+    ]
+  },
+  "next_slice": {
+    "proposed_prefix": "src/virtualst/he_st_measure_v001/",
+    "implementation_order": [
+      "sparse support and missing-entry contract",
+      "masked mean score and dense/streamed allocation",
+      "profile scalar-root solver and Q/observed-score checks",
+      "small differentiable image model and identical-family backprop",
+      "pure H-only persistence",
+      "subsequent actual token/gradient integration"
+    ],
+    "current_source_or_fit_authorization": "none in this delegated packet",
+    "constructed_discriminator": [
+      "four atoms/two profiles/three genes with zeros, unequal supports and missing mask",
+      "full-panel fixed-image oracle with independent convex observed-profile solver",
+      "one image teacher: pooled-identical but token-distinct morphology; GEM/backprop/pooled controls"
+    ],
+    "interpretation": "algorithm fidelity and finite learnability only; no real H information theorem",
+    "real_arms": [
+      "equal-view frozen pooled tokens broadcast, program family",
+      "same frozen unpooled tokens, program family/backprop",
+      "same adapted unpooled, program family/backprop",
+      "identical adapted family/init, checked GEM",
+      "adapted unpooled unrestricted per-token gene decoder with same support and count score"
+    ],
+    "real_comparison": "one new prospective finite adaptive engineering test; same pixels/context/units/fit-only panel/masks/splits/compute opportunity; no old retry",
+    "primary": "source-equal native gene count prediction against strongest direct control",
+    "retained_diagnostics": [
+      "count MSE",
+      "within-section spatial-difference error",
+      "mass/allocation decomposition",
+      "all source effects",
+      "full compute cost",
+      "training objective and stationarity"
+    ],
+    "numerical_success_cutoff": null,
+    "release_dependencies": [
+      "accepted algorithm-fidelity slice",
+      "actual token access/gradient/memory check",
+      "source-patient/panel availability contract",
+      "support A interpretation",
+      "new finite prospective resource card"
+    ],
+    "confirmation": "same eight HER2ST cases remain adaptive; independent source confirmation is a later distinct study"
+  },
+  "primary_web_reading": [
+    {
+      "id": "DLR1977",
+      "doi": "10.1111/j.2517-6161.1977.tb01600.x",
+      "url": "https://www.maths.usyd.edu.au/u/jchan/GLM/Dempster1977EM.pdf",
+      "depth": "Original Sections2-3; equations2.17 and3.5-3.10 read from browser-extracted full text",
+      "use": "Q-increase acceptance condition and conditional GEM descent; does not prove NN global optimality",
+      "bytes_or_hash": "not locally saved; unavailable"
+    },
+    {
+      "id": "SHEPP_VARDI1982",
+      "doi": "10.1109/TMI.1982.4307558",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18238264/",
+      "depth": "Indexed primary abstract only; PDF fetched but screenshot not rendered to this agent",
+      "use": "historical Poisson imaging locator only; no detailed Methods claim"
+    }
+  ],
+  "parallel_reading": {
+    "istar": "V009 early receipt located primary cache; this agent then directly read accepted Methods pp6-8 and official3cb0e535 code listed in source_pins. Final aggregate remains literature-worker owned.",
+    "HESpotEx_GenAR": "Parent early source corrections and local knowledge summaries were consulted for alignment/target cautions; no detailed claim copied as own primary read"
+  },
+  "source_pins": [
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "bytes": 32877,
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "read_depth": "complete",
+      "role": "mandate"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 26840,
+      "sha256": "c8e6a16eaeb73456cd3e1194446f1fea3c47460fda5c06c3108fd46762e7f7c5",
+      "read_depth": "complete separately",
+      "role": "D210 scope snapshot, canonical owner may supersede"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 19109,
+      "sha256": "21a9a57c82d48fc89b6a6e45fa82109f76cef816b65837e657975199351deb64",
+      "read_depth": "recovery/current rules and D209/D210",
+      "role": "live scope/model policy"
+    },
+    {
+      "path": "protocols/RESEARCH_PRINCIPLES_20261014.md",
+      "bytes": 6159,
+      "sha256": "bcb218d8c3bce906de21ec6fe17116cb94b678c508508460ea45b19224f1392b",
+      "read_depth": "complete",
+      "role": "modality-centered constructive task"
+    },
+    {
+      "path": "knowledge/model_policy.json",
+      "bytes": 1989,
+      "sha256": "9a928fd6d552eced182267a14ef5d0661d8afc7095c1a3bb4ace58ee853adaea",
+      "read_depth": "complete",
+      "role": "requested configuration only"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 3658,
+      "sha256": "bd4d4d79751401da034d23513ffd927496cf9373d19399c4975c393b4eed4814",
+      "read_depth": "complete current state",
+      "role": "ledger and evidence limits"
+    },
+    {
+      "path": "src/m1_her2st_encoder.py",
+      "bytes": 7588,
+      "sha256": "34b919ac30ab7bfa5817799d33c29c314416a66b2f3878a1d5e7e341f31c146e",
+      "read_depth": "lines1-145 including original extraction path",
+      "role": "frozen pooled representation evidence"
+    },
+    {
+      "path": "src/frozen_kaiko_encoder.py",
+      "bytes": 28084,
+      "sha256": "98a5a90890104905bc514b99b5b8e26e1a55ee8ee8c0e506f1aae1a3bc477a94",
+      "read_depth": "load_local_model and extract_section",
+      "role": "all parameters frozen and inference-only"
+    },
+    {
+      "path": "src/virtualst/cohort.py",
+      "bytes": 15722,
+      "sha256": "2717871936f8a41c587f93a4844030b8bdf5815ab65b1b6158278a38827faa02",
+      "read_depth": "bounded cached loading and alignment entry",
+      "role": "native ID/count separation"
+    },
+    {
+      "path": "src/virtualst/operator_features.py",
+      "bytes": 6183,
+      "sha256": "c8d20dec276d81493f04113cf911dc42f4e4b0140dbb18f838d5a1cb9f214666",
+      "read_depth": "complete",
+      "role": "full image dictionary remains downstream of cache"
+    },
+    {
+      "path": "src/virtualst/molecular_field.py",
+      "bytes": 26079,
+      "sha256": "9794fc982abbcf7d84922b7b76e346cb43de8ddfaf18d7f2ac085e16cd503444",
+      "read_depth": "targeted image dictionary/encoder/preparation/fitting/inference lines",
+      "role": "cached representation boundary"
+    },
+    {
+      "path": "src/virtualst/molecular_development.py",
+      "bytes": 30555,
+      "sha256": "743608bf6f35697ff0baa7dcd1831ba9055ddd164c57b83ffc612ee6a33c7a08",
+      "read_depth": "targeted intake and train/eval paths",
+      "role": "cached image loading and historic role constants"
+    },
+    {
+      "path": "src/virtualst/projective_field.py",
+      "bytes": 31852,
+      "sha256": "ef432445d016d93ca3d940c3997ac978a31ec1eba6d0e1f2aab27b843217d3ae",
+      "read_depth": "targeted dictionary/preparation/representation paths",
+      "role": "cached downstream learning"
+    },
+    {
+      "path": "src/virtualst/allocation_field.py",
+      "bytes": 24613,
+      "sha256": "27cf27bf4f56307f34474a887f31b00dc745cd97ceece0ef9e39317c920f92df",
+      "read_depth": "first150lines plus exact score decomposition",
+      "role": "conservation prior and partial-mask warning"
+    },
+    {
+      "path": "experiments/MOLECULAR_DEVELOPMENT_20261016/config_v001.json",
+      "bytes": 9298,
+      "sha256": "9659d3db0582f31912f666b6a146f9377fa6379d2ce2e7a98dc66ae655f9e652",
+      "read_depth": "feature_producer and fit contract",
+      "role": "same frozen Kaiko768/pitch-square/unknown capture footprint"
+    },
+    {
+      "path": "experiments/MOLECULAR_DEVELOPMENT_20261016/summary_v001.json",
+      "bytes": 12092,
+      "sha256": "3b42102c1a08d0fee0a4dedfbb67e74897847fd634becc1c2572571ed1a5c9c3",
+      "read_depth": "primary summary",
+      "role": "raw and adverse teaching results"
+    },
+    {
+      "path": "experiments/ALLOCATION_DEVELOPMENT_20261016/summary_v001.json",
+      "bytes": 18229,
+      "sha256": "a753f1399d5eb921d8530ccfda69170461d37123564c00d439134844576bea5d",
+      "read_depth": "primary and source summary",
+      "role": "mixed allocation gain and flat comparator"
+    },
+    {
+      "path": "knowledge/native_count_contract_20261014.json",
+      "bytes": 36507,
+      "sha256": "07108ca418849d6d7d2ceeda847e0b68821ec9a4d0e4b02c99267f08ea410d58",
+      "read_depth": "original measurement/source and selected inventory sections",
+      "role": "retained counts, mask, units and support uncertainty"
+    },
+    {
+      "path": "knowledge/image_information_audit_20261016.md",
+      "bytes": 18174,
+      "sha256": "6e3c94c31ac75104b7e46380ac3cfcbe90876d5c79dcde2e069314ce2efcd307",
+      "read_depth": "complete",
+      "role": "previous representation alternative and source locators"
+    },
+    {
+      "path": "literature/method_increment_20261016/image_information_sources.jsonl",
+      "bytes": 12576,
+      "sha256": "4c780346752d82cbb02289144e041b1479c1f66b64f741360b491971bcf9a318",
+      "read_depth": "source metadata/cache/version rows",
+      "role": "primary version provenance"
+    },
+    {
+      "path": "work/direction_discovery_20261012/vst/morphofm_main.txt",
+      "bytes": 80051,
+      "sha256": "44333ab69043e3ea28f1e9e295eece0206b8fc1355a7aa666aa1820c44c75f22",
+      "read_depth": "lines633-733: cache, disk bags, architecture, NB, training",
+      "role": "original Methods directly reread"
+    },
+    {
+      "path": "work/coverage_expansion_20261014/vst/Morpho-FM__src__st_pipeline__model__morpho_cellfm_mil.py",
+      "bytes": 3066,
+      "sha256": "66107f669db70aed81db66bd722e21b797b858db3b661ee79394c0356e76111c",
+      "read_depth": "complete90line file",
+      "role": "official positive instance/aggregation/size-factor path"
+    },
+    {
+      "path": "work/coverage_expansion_20261014/vst/hyperst_cvpr2026.txt",
+      "bytes": 77405,
+      "sha256": "6f8bc55e9a97df2a0eda90731dfc259c00f5e623173bdf0c975a21711b0ab257",
+      "read_depth": "Methods3.2 lines269-333",
+      "role": "original pixel adaptation and niche input"
+    },
+    {
+      "path": "work/coverage_expansion_20261014/vst/HyperST__HyperST__model.py",
+      "bytes": 5724,
+      "sha256": "221f55fbfd924b49d6f9e277eeebcdfb1d020f6d2373d27b3f68460dcb5cf624",
+      "read_depth": "encoder_lora lines1-45",
+      "role": "official qkv adaptation versus full freeze"
+    },
+    {
+      "path": "work/research_20261001/virtualst/triplex_arxiv_v2.txt",
+      "bytes": 80596,
+      "sha256": "2eb30d861e0f05ad1ba0f593739827c714380a0bea018081c5eac15d9e6e326c",
+      "read_depth": "Methods3.3-3.5 lines352-454",
+      "role": "original local tokens and context representation"
+    },
+    {
+      "path": "work/research_20260929/endpoint/HER2ST_original_PMC8516894.xml",
+      "bytes": 203285,
+      "sha256": "0cb0892535b4f426c8622a3e8c7a2b8813351765ec8ca75ff15c5b8f56d14110",
+      "read_depth": "Array production exact paragraph only",
+      "role": "ambiguous capture geometry; not diameter verification"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/project_reconciliation_20261017.md",
+      "bytes": 14311,
+      "sha256": "7736ace2a8863dc71ac639efda4d971397e93d16ac92a97a9ad38211d706f18b",
+      "read_depth": "evidence matrix, diagnostic and remaining-untested sections",
+      "role": "parallel inventory read after early handoff; original source governs"
+    },
+    {
+      "path": "work/method_increment_20261016/root/istar_author.txt",
+      "bytes": 62639,
+      "sha256": "867c41d6e7292949e8ae073939816ab29f24e832f719989af0bbbbb8bfcc8f4b",
+      "read_depth": "Methods pp6-8 lines238-360: hierarchical local/global features and weak support-sum supervision",
+      "role": "original accepted manuscript directly read"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/code/impute.py",
+      "bytes": 12277,
+      "sha256": "d4b8206bf05a83fa03c09fc25a28c57a2fa2ff3c824eb0cbf69d125786d4c30d",
+      "read_depth": "ForwardSumModel, SpotDataset, normalize, prediction export and impute lines1-175,225-264,331-375",
+      "role": "official3cb0e535 code: mean training and support-normalized exported counts"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/code/hipt_model_utils.py",
+      "bytes": 4930,
+      "sha256": "3c6ac33b002c27a3ecaabe687f590282c9a99b6a73497e153eab60fcbe983560",
+      "read_depth": "get_vit256/get_vit4k freeze lines20-47 and70-92",
+      "role": "official3cb0e535 frozen backbone verification"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v009_he_st_reanchor/istar/acquisition_and_extraction.jsonl",
+      "bytes": 8932,
+      "sha256": "f0f8b32165352523c3d4df69d7a06bba6bd0f9f23d78e00f2ae5415922bb7336",
+      "read_depth": "primary source URL/version/code/cache pins",
+      "role": "V009 shared provenance snapshot; no ownership taken"
+    }
+  ],
+  "artifact": {
+    "path": "knowledge/research_hub_20261016/he_st_paradigm_reconstruction_v001.md",
+    "bytes": 20258,
+    "sha256": "59249838bdeafbb1917604d69720dd8932d5bc27f08461c3b4ff80b8af17886a",
+    "read_depth": "complete authored construction",
+    "role": "proposed mathematics, no numerical efficacy"
+  },
+  "all_writes_stopped_after_this_receipt": true,
+  "completed_utc": "2026-10-17T03:07:38.439987+00:00",
+  "final_checks": {
+    "kind": "text/JSON provenance and scope checks only; no tests or fitting",
+    "source_pin_rows": 31,
+    "md_lines": 295,
+    "md_bytes": 20258,
+    "scope_files_exact": true,
+    "runtime_or_efficacy_claim": false
+  },
+  "source_snapshot_rule": "Source pins record the versions used for this derivation. Canonical and active parallel evidence may later be superseded by their owners; no authority is transferred by this pin."
+}

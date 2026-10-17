@@ -1,0 +1,156 @@
+{
+  "schema": "virtualst.actual_compaction_continuation.v1",
+  "event": "HUB_V006_20261017_OBSERVED_AUTOMATIC_COMPACTION",
+  "actual_compaction_observed": true,
+  "status": "PREPARED_VERIFIED_HANDOFF_BEFORE_SINGLE_CHILD",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "predecessor_thread": "01a14784-1d93-74f1-9b5a-ac318438db72",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning_effort": "ultra",
+  "role_replaced": "central_hub_only",
+  "method_role": "01a14797-dfc3-7260-9c5f-2afb62e71a10",
+  "literature_role": "01a147d4-99c8-7851-8ae1-423eb625113d",
+  "prepared_utc": "2026-10-17T03:37:11.679860+00:00",
+  "verified_pins_at_preparation": [
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "bytes": 32877,
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 10131,
+      "sha256": "79d9b215f21fc4d1054ae7c69b67006ff6b9fc204ba6f6c176b63265c23fcd80"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 4804,
+      "sha256": "d49bbb5e9ec5263a2a446fddd5587e02f9fac4ba459efced1df0d2b4c86f956e"
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "bytes": 6835,
+      "sha256": "8a586303e34f4f86dd698729eee80a8c5d052f5c3048b85bc4a5f24a738ab4b2"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 19204,
+      "sha256": "4fae6365ee6d8e502bde9cd8089a877026cbcb64a460f569c4c36126d4723702"
+    },
+    {
+      "path": "protocols/RESEARCH_PRINCIPLES_20261014.md",
+      "bytes": 6159,
+      "sha256": "bcb218d8c3bce906de21ec6fe17116cb94b678c508508460ea45b19224f1392b"
+    },
+    {
+      "path": "docs/agents/continuation.md",
+      "bytes": 4496,
+      "sha256": "415f091a79e3ab979cb768086f3e82939860ed89f46929696df47a8d02bce759"
+    },
+    {
+      "path": "knowledge/project.json",
+      "bytes": 50520,
+      "sha256": "c6bc3beb26b3d142a1c0752b1eb456633c4336f6ae3f80fda359655e8186f7ac"
+    },
+    {
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "bytes": 39928,
+      "sha256": "220f94935863d31a5abdf6a54ca63b16b41e438d4394550c55e590c195f2b1ea"
+    },
+    {
+      "path": "coordination/research_hub_20261016/reanchor_cycle.json",
+      "bytes": 3238,
+      "sha256": "2c5cb54c125b2ef8fd72780d3e13d06e76fd43bfbf2b6ba039573941ad45524d"
+    },
+    {
+      "path": "coordination/research_hub_20261016/HE_ST_MEASURE_SOURCE_SLICE_v001.md",
+      "bytes": 6304,
+      "sha256": "c0f971b543178e6a460746294361657c19588196c968a5652f3a221c1ec5b7ca"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/he_st_reanchor_intake_v001.json",
+      "bytes": 126021,
+      "sha256": "3f8b4dcf41a4553e613f6c142e461e045ef58e457d25ea3c25a1a95e3ad4d2aa"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/project_reconciliation_20261017.md",
+      "bytes": 14311,
+      "sha256": "7736ace2a8863dc71ac639efda4d971397e93d16ac92a97a9ad38211d706f18b"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/project_reconciliation_20261017.json",
+      "bytes": 91008,
+      "sha256": "77772e50f62529f5e13bc4e819c242e6086907cc6f25cf56d11a78200245d327"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/he_st_paradigm_reconstruction_v001.md",
+      "bytes": 20258,
+      "sha256": "59249838bdeafbb1917604d69720dd8932d5bc27f08461c3b4ff80b8af17886a"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/he_st_paradigm_reconstruction_v001.json",
+      "bytes": 18966,
+      "sha256": "3f320278606a5c9e4c346a4f6e9566f3cae12f3715e2535936a700074e543a5e"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v009_he_st_reanchor/packet_manifest.json",
+      "bytes": 5672,
+      "sha256": "17e815218bb0ed40659a6bac53476bc542bbb850a798bd94755d07acfe1339b9"
+    },
+    {
+      "path": "knowledge/cross_domain_20261016/v009_he_st_reanchor/completion_v003.json",
+      "bytes": 3238,
+      "sha256": "33078602867349f840e332e5e65a644920bc0ecaff13d6478ede1a413ada043d"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/reading_index_preservation_D211_v001.json",
+      "bytes": 2691,
+      "sha256": "ba3267de7f12914950c87f21c582535b172bce052c0ec9857e671b87bbbd5828"
+    },
+    {
+      "path": "knowledge/reading_index.jsonl",
+      "bytes": 590103,
+      "sha256": "c6d0a273c3d4e020f4384865c6a2b3a142c50b777c966edd14215970d8a98fb9"
+    },
+    {
+      "path": "knowledge/reading_index_summary.json",
+      "bytes": 22492,
+      "sha256": "1077b982e8a707892d130700817f810c0b89054370cd3548c08eadf2c9976151"
+    },
+    {
+      "path": "experiments/H_ONLY_ARRANGEMENT_20261017/result_summary_v001.json",
+      "bytes": 8422,
+      "sha256": "7b3e7a734ad24d8e1a3197a98eb8775541837cae73cd3dda69da00be593233bf"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/relative_alias_repair_intake_v002.json",
+      "bytes": 3111,
+      "sha256": "7f09fdcc92aa6332542100f4c8c9ec29b07c9f7f3cece4a432e9001499db914f"
+    }
+  ],
+  "git_head_at_preparation": "c968d2f8bdca0e239547f0f17879ddac184faae1",
+  "backup": "work/research_hub_20261016/pre_D211_consolidation",
+  "historical_plan_archive": "archive/20261017_pre_native_expression_reanchor/PLAN_v6_07_historical.md",
+  "scientific_job_pending": false,
+  "active_method_source_scope": [
+    "src/virtualst/he_st_measure_v001/",
+    "tests/he_st_measure_v001/",
+    "knowledge/method_construction_20261016/he_st_measure_v001/",
+    "work/method_construction_20261016/he_st_measure_v001/"
+  ],
+  "method_state": "ACTIVE_NEW_SOURCE_AND_FIXED_SYNTHETIC_PACKET_ONLY",
+  "literature_state": "COMPLETE_STOPPED_STANDBY",
+  "project_review_completed_count": 5,
+  "observed_hub_count": 6,
+  "next_project_review_count": 10,
+  "sidebar_section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
+  "saved_local_project_match": false,
+  "no_duplicate_child_for_this_event": true,
+  "child_startup": "READ_ONLY_UNTIL_READY_IDENTITY_REGISTRATION_ACK",
+  "predecessor_allowed_after_create": "FINAL_IDENTITY_REGISTRATION_ONLY_THEN_CANONICAL_INDEX_GIT_STOP",
+  "next_action": "Follow existing METHODV011 NEW native-expression source and fixed synthetic/oracle packet. Integrate stopped source with minimal necessary independent check, then actual-token gradient/resources and prospective real card; do not restart old auxiliary adapter or expand audit.",
+  "final_mainline": "USER_RETAINED_UNSELECTED",
+  "real_scientific_ledger_unchanged": "recent_campaign11/56/1940; lifetime unknown",
+  "memory_writes": false,
+  "background_automation": false
+}

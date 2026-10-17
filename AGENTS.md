@@ -12,18 +12,25 @@ Read knowledge/PROJECT_MEMORY.md for durable lessons; knowledge/project.json for
 
 Substantially improving an existing method IS innovation. New paradigm/model/theorem is optional. Existing papers are starting points and strongest comparisons, not automatic vetoes. Current scientific question is a useful VirtualST accuracy/resolution/cost/transfer/data-efficiency improvement using public existing data and rented computation. No new wet-lab measurement is assumed.
 
-Method-first: derive a concrete corrective mechanism and algorithm, implement it,
-then the smallest informative comparison. Current D205: eleventh H-only orientation
-task is complete/independently verified and fails; direct only0.6999percent/mixed
-against the posthoc fixed.5 null. STATE/result_summary_v001.json govern actual status.
-Stop its expansion/tuning; finish the registry's changed symmetric-association math
-with exclusive ownership before NEWsource. Strongly beating fitted mean controls
-does not establish nontrivial signal when a no-fit null is competitive. Include a
-scientifically appropriate null prospectively in future changed-target discriminators.
-Preserve all observedzero product mass and distinguish single-field product labels
-from conditional population moments. Both capability routes/finalmainline stay open.
-Original Methods/code and cross-field theory must change the construction;
-docs/agents/innovation.md supplies constructive prompts.
+Method-first: derive the corrective mechanism, construct a complete algorithm,
+implement it with the strongest matched control, then the smallest discriminator.
+D211/PLAN7.0 integrates the whole-project reanchor: primary H&E→native observed
+gene-expression means; NEW he_st_measure_v001 is the next source slice. Separate
+implementation/optimization, representation and task/measurement explanations.
+The proposed local-token/support/count-allocation learner is unmeasured/unselected.
+Same-forward BP and independent oracle controls are necessary. Former auxiliary
+conditional-CE queue is superseded; no actual real release follows from derivation.
+Current STATE/registry/source contract govern dispatch and writes. Preserve all old
+negative/mixed/runtime outcomes; recent11/56/1940 is not a lifetime count.
+
+D209 current construction/known-law learning is complete; it establishes no
+substantive field-over-direct advantage or real utility. v001 nuisance BUFFER
+mode has a confirmed RNA-support alias defect; do not use it. Use the accepted
+relative_moment_nuisance_v002.py physical-RNA-support guard before any buffer fitting.
+Preserve executed v001/knownlaw source and results. Exact fixed-candidate risk
+orthogonality refinement is relative_risk_orthogonality_v001.md: conditional mean
+stability is essential, finite margin error still changes rankings. Current
+source/repaired API and real-release state are in STATE/registry, not old claims.
 
 Keep assay/support/output units, train-versus-deployment inputs, patient/source identity and fit-only learned preprocessing explicit. H&E-only inference does not silently receive target RNA or its derived quantities. Independent patients/source groups are outer inference units; cached outcomes remain adaptive. Distinguish source claims, symbolic deductions, computational behavior and actual scientific results. Preserve adverse results. Verify only the changed behavior/claim and necessary checks; avoid process replacing method work.
 
@@ -235,3 +242,13 @@ Critical symmetric_next_construction_v001 two-file packet COMPLETE_STOPPED/pinne
 successor's next step is full mathematical intake then minimal NEWsource/known-law
 discriminator. Follow manifests/continuation_20261017_hub_v005.json; old events do
 not create another successor. Final scientificmainline remains user-owned.
+
+D210 direct user: re-anchor method work in H&E-to-spatial gene expression and
+the distinct properties of both modalities. Organize/reconcile the entire
+project; explicitly distinguish an algorithm implementation/optimization failure
+from a scientific-method or task mismatch. Read original Methods/code and build
+our own complete algorithm, then update/follow the solePLAN. Auxiliary query or
+association targets need a task-benefit bridge; do not replace the main question
+merely because their algebra is convenient. Every5 recordedactualhubcompactions
+perform project-level review; retain mandatory recovery after every event.
+Cycle/read coverage: coordination/research_hub_20261016/reanchor_cycle.json.

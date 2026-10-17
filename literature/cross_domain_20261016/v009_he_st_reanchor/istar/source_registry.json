@@ -1,0 +1,213 @@
+{
+  "schema": "virtualst.original_methods_source_depth.v1",
+  "completed_utc": "2026-10-17T03:14:02.906897+00:00",
+  "lineage_id": "V009-ISTAR",
+  "title": "Inferring super-resolution tissue architecture by integrating spatial transcriptomics with histology",
+  "doi": "10.1038/s41587-023-02019-9",
+  "pmid": "38168986",
+  "pmc": "PMC11260191",
+  "publication_date": "2024-01-02",
+  "journal": "Nature Biotechnology 42, 1372-1377 (2024)",
+  "article_url": "https://doi.org/10.1038/s41587-023-02019-9",
+  "accepted_manuscript_url": "https://scholarworks.indianapolis.iu.edu/server/api/core/bitstreams/98df79f8-57b3-469b-86ed-c8559cf1615d/content",
+  "manuscript": {
+    "id": "V009-ISTAR-PDF-REUSE",
+    "date_utc": "2026-10-17T02:56:35.487627+00:00",
+    "url": "https://scholarworks.indianapolis.iu.edu/server/api/core/bitstreams/98df79f8-57b3-469b-86ed-c8559cf1615d/content",
+    "path": "work/method_increment_20261016/root/istar_author.pdf",
+    "bytes": 5375186,
+    "sha256": "57d56722d83c070699a861dc90c190fd1ca499c0c068cecb1a114d7f69294a1f",
+    "pages": 28,
+    "version": "lawfulauthoracceptedmanuscript;notassertedidenticalpublisherPDF",
+    "extraction": {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/author.layout.txt",
+      "bytes": 92706,
+      "sha256": "2a8e17f45022e36f8b689ba36f4ed035293f3acdfb422a6997b20a5e72cf0b7a"
+    },
+    "renders": [
+      {
+        "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/author-p6.png",
+        "bytes": 155018,
+        "sha256": "942df18751c89ea01807ca3c36a82151a82b2fb36a6ccb48015d2da75a471a40"
+      },
+      {
+        "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/author-p7.png",
+        "bytes": 204356,
+        "sha256": "bd30dd1871d0adc0eb13eb8422db7b58c7b92585315a7e7ef17d7d12b9f73842"
+      },
+      {
+        "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/author-p8.png",
+        "bytes": 198226,
+        "sha256": "13756b0e0280716fb4dbf71d7ca2b96f7f2443c9622e2cac6151f5656e224e35"
+      },
+      {
+        "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/author-p10.png",
+        "bytes": 216332,
+        "sha256": "c3920fe51e5e5ab8c506723ef0bbb05212289f5e9e14eb28a93c32bbf92561cd"
+      }
+    ]
+  },
+  "official_code": {
+    "repository": "https://github.com/daviddaiweizhang/istar",
+    "commit": "3cb0e5352a86df337f41c5841d0808da0003457b",
+    "commit_date": "2024-12-20",
+    "text_files": 14,
+    "later_than_original_publication": true,
+    "exact_paper_revision_authenticated": false,
+    "license": "GPL-3.0 text; README also requests commercial contact; no contact made"
+  },
+  "acquisition_ledger": {
+    "path": "literature/cross_domain_20261016/v009_he_st_reanchor/istar/acquisition_and_extraction.jsonl",
+    "bytes": 8932,
+    "sha256": "f0f8b32165352523c3d4df69d7a06bba6bd0f9f23d78e00f2ae5415922bb7336"
+  },
+  "ledger_rows": 15,
+  "cache_pin_checks": [
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/code/README.md",
+      "bytes": 4213,
+      "sha256": "666a6568b2c2128063e9b0f3b42a6261ecf8522f466b539a9015ba3162062134"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/code/LICENSE",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/code/impute.py",
+      "bytes": 12277,
+      "sha256": "d4b8206bf05a83fa03c09fc25a28c57a2fa2ff3c824eb0cbf69d125786d4c30d"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/code/train.py",
+      "bytes": 3720,
+      "sha256": "01a79161da1a3cf639da874a7781559e231ab002f032eb24d384bb1448a632da"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/code/extract_features.py",
+      "bytes": 15599,
+      "sha256": "c3b2aecbe1427582c429f70810e12b1f659ebb7cfa165054a2743f9957048cef"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/code/hipt_4k.py",
+      "bytes": 11015,
+      "sha256": "03b5a5f0a3a122195b75dffca243eeaafe7008c71a50953965a522ebc0c68e92"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/code/hipt_model_utils.py",
+      "bytes": 4930,
+      "sha256": "3c6ac33b002c27a3ecaabe687f590282c9a99b6a73497e153eab60fcbe983560"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/code/preprocess.py",
+      "bytes": 1932,
+      "sha256": "cca89219ad98bae958570f1ef84d150d5af80decf3c8666c002e809a2f5c2f8b"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/code/rescale.py",
+      "bytes": 2989,
+      "sha256": "a2551cfc63961eeb781f0647b3b129e3bb06713521de32a368b459891ce585af"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/code/select_genes.py",
+      "bytes": 1184,
+      "sha256": "f5ca2a8ce563856864a8e4a5cfc8a6f9ee51db50e11c7d4a30d13475287cbc60"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/code/aggregate_imputed.py",
+      "bytes": 1735,
+      "sha256": "9d0406c1e13529efff6fddbd9795fba954d5d6bc129d8bc63b56debbe2f41979"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/code/run.sh",
+      "bytes": 3210,
+      "sha256": "4feaac0b71d64e063ec44b8d908566fea4c5c44ccfb79341df9206510d205d7c"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/code/utils.py",
+      "bytes": 2972,
+      "sha256": "abb7addcf68736566f00aac62329b0c9011da41831be540444d6ee5e77786474"
+    },
+    {
+      "path": "work/method_increment_20261016/root/istar_author.pdf",
+      "bytes": 5375186,
+      "sha256": "57d56722d83c070699a861dc90c190fd1ca499c0c068cecb1a114d7f69294a1f"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/author.layout.txt",
+      "bytes": 92706,
+      "sha256": "2a8e17f45022e36f8b689ba36f4ed035293f3acdfb422a6997b20a5e72cf0b7a"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/author-p6.png",
+      "bytes": 155018,
+      "sha256": "942df18751c89ea01807ca3c36a82151a82b2fb36a6ccb48015d2da75a471a40"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/author-p7.png",
+      "bytes": 204356,
+      "sha256": "bd30dd1871d0adc0eb13eb8422db7b58c7b92585315a7e7ef17d7d12b9f73842"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/author-p8.png",
+      "bytes": 198226,
+      "sha256": "13756b0e0280716fb4dbf71d7ca2b96f7f2443c9622e2cac6151f5656e224e35"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/author-p10.png",
+      "bytes": 216332,
+      "sha256": "c3920fe51e5e5ab8c506723ef0bbb05212289f5e9e14eb28a93c32bbf92561cd"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/code/impute_by_basic.py",
+      "bytes": 7194,
+      "sha256": "f091a0f4ac0d5c54dafb02d3d7e1195a9f589096e9759e2b7c61b60c64289156"
+    }
+  ],
+  "actual_read_depth": {
+    "inherited_v002": "Selected original Methods pp6-8, evaluation pp10-11, Results pp2-4 and official core functions; not full-paper complete",
+    "inherited_equation_page_visual_checks": [
+      6,
+      7,
+      8
+    ],
+    "v003_additional_visual_check": {
+      "page": 10,
+      "render": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/author-p10.png",
+      "checked": "Benchmark 55um discs/100um pitch; fine-grid settings; normalized gene-image RMSE/SSIM and PCC caveat",
+      "page11_new_visual_check": false
+    },
+    "v003_static_rechecks": [
+      "impute.py:61-95 masked-mean MSE and positive decoder",
+      "impute.py:225-241 gene min-max; 251-259 export; 329-364 common support-size scaling",
+      "impute_by_basic.py:176-184 count loader and CLS/local/RGB concatenation"
+    ],
+    "code_mechanism_locators": [
+      "hipt_4k.py:68-124",
+      "extract_features.py:106-230",
+      "rescale.py:59-99",
+      "impute.py:288-326,377-405",
+      "hipt_model_utils.py frozen/eval"
+    ]
+  },
+  "extraction": {
+    "status": "REUSED_LAYOUT_TEXT_AND_EXISTING_RENDERS",
+    "helper_rerun": false,
+    "new_equation_transcription": false,
+    "note": "p10 QA supplements the frozen note; note not rewritten"
+  },
+  "limitations": [
+    "Accepted manuscript is not asserted byte-equivalent to publisher PDF",
+    "Current code is later than publication and not exact experiment provenance",
+    "Uniform-support sum/mean equivalence is not variable-support validation",
+    "No author execution or independent reproduction; same-patient adjacent-section setting",
+    "Scale and raw-count calibration do not transfer to uncalibrated legacy1kST"
+  ],
+  "completed_frozen_note": {
+    "path": "knowledge/cross_domain_20261016/v009_he_st_reanchor/istar.md",
+    "bytes": 9863,
+    "sha256": "4e8201a2693026678e51e2283b859d2c4392bcd06ef2a558233b8186aeac6b2c"
+  },
+  "source_import_or_execution": false,
+  "data_weights_biomedical_pixels_features_outcomes_read": false
+}

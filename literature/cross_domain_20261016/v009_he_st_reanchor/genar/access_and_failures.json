@@ -1,0 +1,70 @@
+[
+  {
+    "access_date": "2026-10-17",
+    "operation": "web.open",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1361841526003014",
+    "status": "HTTP403",
+    "tool_ref": "turn39view0",
+    "body_read": false
+  },
+  {
+    "access_date": "2026-10-17",
+    "operation": "web.open",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S1361841526003014",
+    "status": "HTTP403",
+    "tool_ref": "turn43view0",
+    "body_read": false
+  },
+  {
+    "access_date": "2026-10-17",
+    "operation": "web.open",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1361841526003014/pdfft",
+    "status": "HTTP403",
+    "tool_ref": "turn43view1",
+    "body_read": false
+  },
+  {
+    "access_date": "2026-10-17",
+    "operation": "web.open",
+    "url": "https://api.elsevier.com/content/article/pii/S1361841526003014?httpAccept=text/xml",
+    "status": "INTERNAL_ERROR_NO_BODY",
+    "tool_ref": "turn41view0",
+    "body_read": false
+  },
+  {
+    "access_date": "2026-10-17",
+    "operation": "web.open",
+    "url": "https://europepmc.org/articles/MED/42503259",
+    "status": "INTERNAL_ERROR_NO_BODY",
+    "tool_ref": "turn41view1",
+    "body_read": false
+  },
+  {
+    "access_date": "2026-10-17",
+    "operation": "web.open",
+    "url": "https://arxiv.org/abs/2510.04315",
+    "status": "SUCCESS_HTML",
+    "tool_ref": "turn39view1",
+    "depth": "version/submission/license pointer metadata"
+  },
+  {
+    "access_date": "2026-10-17",
+    "operation": "web.open",
+    "url": "https://arxiv.org/html/2510.04315v1",
+    "status": "SUCCESS_HTML",
+    "tool_ref": "turn43view2",
+    "depth": "original Methods cross-check; local prior cache reused for bounded full reading"
+  },
+  {
+    "access_date": "2026-10-17",
+    "operation": "web.search_query",
+    "queries": [
+      "\"10.1016/j.media.2026.104232\" pdf",
+      "\"GenAR\" \"Final\" \"loss\" gene Ouyang",
+      "\"GenAR\" \"104232\" HKUST"
+    ],
+    "status": "LOCATION_LEADS_ONLY",
+    "tool_ref": "turn41search1",
+    "depth": "Final text fragments suggest Gaussian soft-token KL and five datasets; no formal text/table extraction"
+  }
+]

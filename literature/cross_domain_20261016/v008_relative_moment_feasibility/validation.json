@@ -1,0 +1,117 @@
+{
+  "schema": "virtualst.v008.validation.v1",
+  "status": "PASS_SOURCE_METADATA_ONLY",
+  "completed_utc": "2026-10-17T02:07:21.264017+00:00",
+  "parent_manifests": [
+    {
+      "path": "literature/cross_domain_20261016/packet_manifest_v001.json",
+      "bytes": 7617,
+      "sha256": "1acfae08bd38ce2d3eb19b30cd0a3128ba6aa3801a5f95d7649f15a783a54ba5"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v002_comparators/packet_manifest.json",
+      "bytes": 7236,
+      "sha256": "b2bc90d775ae6f1e2ef832ce829118a79a826e5942083efd19cabb80e95a1697"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v003_query_units/packet_manifest.json",
+      "bytes": 3421,
+      "sha256": "26b770bad9ccd0c8b6208d25604c208a7ee1adcaab94d444e7b3ae39fcee2209"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v003_query_units/nonnegative_addendum_manifest.json",
+      "bytes": 766,
+      "sha256": "e5dc530264962fa76ac942834384f21e14eb7c03fc28dc4f853d7ca9cf9e3cd3"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v004_support_population/packet_manifest.json",
+      "bytes": 5452,
+      "sha256": "4fb8e72cd7f5bb238d49dae7baabb854b092b8ee58c52a337665a5cfe195e747"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/packet_manifest.json",
+      "bytes": 12717,
+      "sha256": "2b79880ad6f9096ea8e459b19666bb3b0575da8ea8154171c92d4127f33bac7e"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v006_h_only_arrangement/packet_manifest.json",
+      "bytes": 8843,
+      "sha256": "84b50b1464b9664f0e1c1b94d7c43b4bda65caae3f67a9794cfbcd1f540a7337"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v007_her2st_identity/packet_manifest.json",
+      "bytes": 7648,
+      "sha256": "a4030f1c7e9ca118587631b8b8c144d04d63011aff810884094f4f2dc2b2725f"
+    }
+  ],
+  "old_small_text_pins_exact": 143,
+  "input_construction": [
+    {
+      "path": "knowledge/research_hub_20261016/symmetric_next_construction_v001.md",
+      "bytes": 34917,
+      "sha256": "9ca0ba104d7bb7333695de6f1ffe7dfab72820783528789e877e807e3c0922ed"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/symmetric_next_construction_v001.json",
+      "bytes": 13570,
+      "sha256": "2432c28a98e21822ae94c95ea0a89bbb7ee8fc475378d0800e87f6bb8525535b"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/symmetric_math_intake_v001.json",
+      "bytes": 2929,
+      "sha256": "883cf5dc3dcee84246a381b0d95ddc1fe5fc05dde267e8edf8b0e9652baec16d"
+    }
+  ],
+  "scoped_receipts": [
+    {
+      "path": "literature/cross_domain_20261016/v008_relative_moment_feasibility/replication/completion.json",
+      "bytes": 2566,
+      "sha256": "2d87a9fa3d3f7f209602a207db7d6d6183dd90f814e4f80a3e7db08ae43bb383"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v008_relative_moment_feasibility/stnet/completion.json",
+      "bytes": 2098,
+      "sha256": "34614885c6c84bcaa2fb20505b22ec1cf44de2bb2704cae74824b2e2b0c23e66"
+    }
+  ],
+  "delegate_output_links_checked": 5,
+  "root_read_depth": "Complete600lineconstruction+JSON+intake; fullreplication/STNetnotesandreceipts; HER2primaryPar24-27/37/68 andWuFig7Results/legendselectedtext; rootviewedoriginalWuFig7. Priorprimaryreaddepthnotupgraded.",
+  "asset_metadata": {
+    "CSV_rows": 68,
+    "reported_patient_labels": 23,
+    "all_in_R0_adaptive": true,
+    "R0_cohort_role": "Adaptive development only; not final confirmation",
+    "R0_role_manifest": {
+      "path": "manifests/r0_cohort_resources.json",
+      "bytes": 3105,
+      "sha256": "71bc385cb1fdccc2cf9d63a25f330ba02a1a1ab953ebb85b69c84852f5794374"
+    },
+    "core_files_stat_checked": 15,
+    "core_stat_bytes": 30868129,
+    "core_plus_CSV": 30875986,
+    "payload_files_opened_or_hashed": 0,
+    "proposed_G6_mapping": "UNRESOLVED/versionedHGNC-Ensemblandambiguousfeatures"
+  },
+  "program_proposal": {
+    "path": "literature/cross_domain_20261016/v008_relative_moment_feasibility/root/program_proposal.json",
+    "bytes": 2082,
+    "sha256": "0f80e5b8106b35f4e621502df317b79e3bc92a50516c56ccf0b3446d56765108"
+  },
+  "jsonl": [
+    {
+      "path": "literature/cross_domain_20261016/v008_relative_moment_feasibility/root/sources.jsonl",
+      "bytes": 3635,
+      "sha256": "95c45b884ad91255e74c0fbf2ee3b09a29f007a7a82a0b8520a1b1ac5d91f36e",
+      "rows": 4,
+      "unique_explicit_ids": true
+    }
+  ],
+  "all_current_JSON_parsed": true,
+  "counterexample": "Analyticonly: individualD0withb1(3,1)/b2(1,3) producespooled[[5,3],[3,5]],odds25/9; noexecutableor scientificdataused.",
+  "conclusion": "NO_JUSTIFIED_REAL_DISCRIMINATOR_READY_FOR_VALIDATED_TRUE_CONDITIONAL_S_NATIVE_ROI_RANKING",
+  "conditional_route": "EvaluatorassistedheldCEunderexplicitrestrictedsharedregression/source-specificmargins/mixing/calibration. This isexploratoryriskdiscrimination, not validatedSranking.",
+  "smallest_missing_condition": "A reviewable source-conditioned calibration/block law plus an independent/effective-block populationmomentreference at the sameHconditioningandnativeROIresolution with enoughprecision toresolveprespecifiedordering; source/assay/G/Hcontracts also incomplete.",
+  "scientific_fits_runs_installs": 0,
+  "raw_research_payloads_or_models_read": 0,
+  "old_endpoint_panel_ROI_split_or_canonical_Git_changed": false
+}

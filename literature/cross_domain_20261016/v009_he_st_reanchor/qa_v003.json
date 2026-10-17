@@ -1,0 +1,143 @@
+{
+  "schema": "virtualst.finite_methods_packet_qa.v1",
+  "created_utc": "2026-10-17T03:14:02.906897+00:00",
+  "status": "PASS_SOURCE_METADATA_ONLY",
+  "owner": "01a147d4-99c8-7851-8ae1-423eb625113d",
+  "exact_live_registration_verified": true,
+  "explicit_hub_ack_received": true,
+  "predecessor_small_text_pins_rechecked": [
+    {
+      "path": "knowledge/cross_domain_20261016/v009_he_st_reanchor/genar.md",
+      "bytes": 22058,
+      "sha256": "0daa9108153dd1bffbef19baa093f068960b3663c78d4f074ff904aa8c7de1ee"
+    },
+    {
+      "path": "knowledge/cross_domain_20261016/v009_he_st_reanchor/HANDOFF_LITERATURE_20261017_v003.md",
+      "bytes": 15459,
+      "sha256": "402f509f467767e0e23b139dff90e37822cd662543cd7ba91042cb0fde81840a"
+    },
+    {
+      "path": "knowledge/cross_domain_20261016/v009_he_st_reanchor/hespotex.md",
+      "bytes": 13575,
+      "sha256": "850983aa7a519586882264fbaed9682650266a1115f57ecfa6c21c407c923532"
+    },
+    {
+      "path": "knowledge/cross_domain_20261016/v009_he_st_reanchor/istar.md",
+      "bytes": 9863,
+      "sha256": "4e8201a2693026678e51e2283b859d2c4392bcd06ef2a558233b8186aeac6b2c"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v009_he_st_reanchor/genar/access_and_failures.json",
+      "bytes": 2200,
+      "sha256": "aec55f92a63402701b349bac27763113ebb28b912f0ed6677991c2ddc736ccc5"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v009_he_st_reanchor/genar/cache_metadata_pins.json",
+      "bytes": 1065,
+      "sha256": "d513ab36ef155795aeedd95a13bbaa6f8bd22509f78484b224c46ade150570a9"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v009_he_st_reanchor/genar/completion.json",
+      "bytes": 2796,
+      "sha256": "fc1e4ecfd141920f2a6a4d0ad0012ffd359af092372afb2a2376eeaf6a7dbb5d"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v009_he_st_reanchor/genar/qa.json",
+      "bytes": 6775,
+      "sha256": "a4ceee60b0c7494fe5a71f9f2e5346673ec9db397140d50959124340573a583a"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v009_he_st_reanchor/genar/sources.jsonl",
+      "bytes": 16573,
+      "sha256": "cca94ba04809d9f35c99b46a0f37f3757feb1ff781a156ffa0e21bea7e68212d"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v009_he_st_reanchor/hespotex/completion.json",
+      "bytes": 4848,
+      "sha256": "5ead4f3c0fb4eec6d2514fd92890dac8a515e9ad337f1984bfd99c13cf2c93e9"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v009_he_st_reanchor/hespotex/source_registry.json",
+      "bytes": 12996,
+      "sha256": "17eaa8a8f42a8ee121d04fde8706483e26c8136083d7ac7bb4fa212f8e7dc222"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v009_he_st_reanchor/istar/acquisition_and_extraction.jsonl",
+      "bytes": 8932,
+      "sha256": "f0f8b32165352523c3d4df69d7a06bba6bd0f9f23d78e00f2ae5415922bb7336"
+    }
+  ],
+  "current_code_metadata_pins": [
+    {
+      "path": "src/m1_her2st_encoder.py",
+      "bytes": 7588,
+      "sha256": "34b919ac30ab7bfa5817799d33c29c314416a66b2f3878a1d5e7e341f31c146e"
+    },
+    {
+      "path": "src/frozen_kaiko_encoder.py",
+      "bytes": 28084,
+      "sha256": "98a5a90890104905bc514b99b5b8e26e1a55ee8ee8c0e506f1aae1a3bc477a94"
+    },
+    {
+      "path": "work/m1_encoder_full_v001/receipt.json",
+      "bytes": 4714,
+      "sha256": "5a9d3ae9a36157d6382d471d3086b614f5b5576af5c7e0503e1cbb0bdb547e4c"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/relative_moment_v001/model.py",
+      "bytes": 9518,
+      "sha256": "6e290ffbc2a6d5f49e913a0b5bfc7e3017cc98187e4c98f0277dc5e466f755fc"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/model.py",
+      "bytes": 10504,
+      "sha256": "6e0acfe098660556711a0ecf148f2de87611861654f08f525907a85c3ba98950"
+    }
+  ],
+  "istar_cache_pin_checks": 20,
+  "istar_p10_pixels_checked": true,
+  "old_frozen_packet_evidence": {
+    "reused_same_version_evidence": true,
+    "snapshot": {
+      "path": "literature/cross_domain_20261016/v009_he_st_reanchor/continuation_source_snapshot_v003.json",
+      "bytes": 20658,
+      "sha256": "b13a0d702101b2025d3f78c8a457213d604d755ad0a9b4b18ff68f2531fecbc4"
+    },
+    "evidence": {
+      "checker": "/root/genar_methods",
+      "status": "COMPLETE_STOPPED_READ_ONLY_NO_CHILD_WRITER",
+      "reported_utc": "2026-10-17T03:06:31.8880356Z",
+      "parent_manifests": 9,
+      "files_rows": 155,
+      "unique_paths": 155,
+      "rows_per_parent": [
+        29,
+        25,
+        7,
+        1,
+        15,
+        34,
+        19,
+        13,
+        12
+      ],
+      "all155_sha256_and_available_bytes_match": true,
+      "bytes_total": 1285426,
+      "max_file_bytes": 69364,
+      "missing_skipped_substantive_mismatches": 0,
+      "parent_hashes": "First8matcholder_snapshot/subsequentfrozenpins; v008matchespredecessorknownacceptedpin e315bf113b82632eb648efba54bf49d1ccfd064338fbda1f1ff176daeeff1a2f",
+      "comparison_implementation_correction": "Twoabsentoptionalbytesfieldsweremisclassifiedbyinitialcheck;presenceawarecomparisoncorrected,hashesalwaysmatch",
+      "biological_payload_reads_hashes": false,
+      "recursive_asset_scanning": false,
+      "file_writes": false
+    },
+    "no_repeated155_file_check": "Already complete in verified continuation snapshot; no changed old source"
+  },
+  "evidence_scope": "Fixed small-text manifests and paper/code cache only. No recursion through metadata asset pointers.",
+  "biological_payload_reads_hashes": false,
+  "imports_author_models": false,
+  "scientific_tests_fits_runs": 0,
+  "metadata_validation_not_scientific_validation": true,
+  "old_notes_handoffs_receipts_unchanged": true,
+  "canonical_index_git_writes": false
+}

@@ -1,0 +1,262 @@
+{
+  "schema": "virtualst.method_worker_actual_compaction_continuation.v2",
+  "event": "METHOD_V011_20261017_OBSERVED_AUTOMATIC_COMPACTION",
+  "actual_compaction_observed": true,
+  "one_child_per_event": true,
+  "status": "CHILD_READY_PREDECESSOR_ALL_SHARED_WRITES_STOPPED_AWAITING_HUB_REGISTRY_ACK",
+  "prepared_utc": "2026-10-17T02:01:11.9444086Z",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "role": "method_worker_only",
+  "predecessor_thread": "01a146d1-7c67-72b0-843b-59585c6d1052",
+  "central_hub_thread": "01a14784-1d93-74f1-9b5a-ac318438db72",
+  "literature_thread": "01a14621-0df6-7891-be20-e0d12b38d5cd",
+  "child_thread": "01a14797-dfc3-7260-9c5f-2afb62e71a10",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning_effort": "ultra",
+  "no_hidden_runtime_attestation": true,
+  "project_match": "Live list_projects: only Inscryption/mod and SSc_project; no saved VirtualST match. Local projectless continuation, same sole repo.",
+  "previous_transfer": {
+    "event": "METHOD_V010_20261017_OBSERVED_AUTOMATIC_COMPACTION",
+    "child_thread": "01a146d1-7c67-72b0-843b-59585c6d1052",
+    "already_handled": true
+  },
+  "handoff": "knowledge/method_construction_20261016/relative_moment_v001/HANDOFF_METHOD_20261017_v011.md",
+  "context_pins_at_preparation": [
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "bytes": 32877,
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 25437,
+      "sha256": "d05da356608aaac49b3eff3e20bc93f9c07fb06f9e66a6941b5cb3a4d62c8265"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 3327,
+      "sha256": "d3e12660eb56ead9a940520c04a54a4250e2e544b416360c9af533ffe3e2ff37"
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "bytes": 8372,
+      "sha256": "ef3c40b1862de55c39db842269f7b886e5ca43c3da166ef8250a4eec9ca5b023"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 17762,
+      "sha256": "28a7c44a7a028997b67c58439deface40002f8ced803726a97451a88fcca5348"
+    },
+    {
+      "path": "DECISIONS.md",
+      "bytes": 446097,
+      "sha256": "ef010ceeb73786794b78e6f4320b2e2a8ab9173d4fad545fe068aab933432ed6"
+    },
+    {
+      "path": "protocols/RESEARCH_PRINCIPLES_20261014.md",
+      "bytes": 5468,
+      "sha256": "887df9f1f3aa21b7a5fd85d709656d79c6d311e12f99ae93131453141d382513"
+    },
+    {
+      "path": "docs/agents/continuation.md",
+      "bytes": 3802,
+      "sha256": "e202fd404b637c3dc0f292f439231fd66061ab921bbe4f53a4b9cde3dcf2ffdd"
+    },
+    {
+      "path": "knowledge/model_policy.json",
+      "bytes": 1989,
+      "sha256": "9a928fd6d552eced182267a14ef5d0661d8afc7095c1a3bb4ace58ee853adaea"
+    },
+    {
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "bytes": 34547,
+      "sha256": "7c66f8b331e2e0087ac043e6f927fef0bbb3519a1bc0d97796a4caac02703a06"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/symmetric_next_construction_v001.md",
+      "bytes": 34917,
+      "sha256": "9ca0ba104d7bb7333695de6f1ffe7dfab72820783528789e877e807e3c0922ed"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/symmetric_next_construction_v001.json",
+      "bytes": 13570,
+      "sha256": "2432c28a98e21822ae94c95ea0a89bbb7ee8fc475378d0800e87f6bb8525535b"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/symmetric_math_intake_v001.json",
+      "bytes": 2929,
+      "sha256": "883cf5dc3dcee84246a381b0d95ddc1fe5fc05dde267e8edf8b0e9652baec16d"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/relative_moment_v001/contract.py",
+      "bytes": 16732,
+      "sha256": "401e1be84d7da533fe7eace885bc695802fc88564996cd768d7c6d573aadc0e1"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/contract.py",
+      "bytes": 15351,
+      "sha256": "fcb246270267b794a32c2e2cf874df85627210515883272f77a731ce084d46e0"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/scaler.py",
+      "bytes": 5813,
+      "sha256": "c1be77ea122aa462c620c91002f646e890db7e9a6902471205545b4ced2e1524"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/kernel.py",
+      "bytes": 3203,
+      "sha256": "ecde9160d5a10d48d448dc2537b4e448dac1f3915a4ee41a5e92a35f0f2a4c74"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/utils.py",
+      "bytes": 1204,
+      "sha256": "5cf8688aa581fc5938f408262f080090e78cf8e49e4f4dcaf3ed49d5cfd96c46"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/relative_moment_v001/HANDOFF_METHOD_20261017_v011.md",
+      "bytes": 21910,
+      "sha256": "23152ddabfee40cf891e45314e67fa5acba2bb0fb90fc4adcf7bb4bf4d8a441f"
+    }
+  ],
+  "git_head_at_preparation": "c968d2f8bdca0e239547f0f17879ddac184faae1",
+  "git_tree_at_preparation": "b7a6f9dc5461356e6cb623e90f370fcb2440a9b9",
+  "git_branch_at_preparation": "main",
+  "git_dirty_at_preparation": [
+    "?? knowledge/cross_domain_20261016/v008_relative_moment_feasibility/",
+    "?? knowledge/method_construction_20261016/relative_moment_v001/",
+    "?? literature/cross_domain_20261016/v008_relative_moment_feasibility/",
+    "?? src/virtualst/method_construction_20261016/relative_moment_v001/"
+  ],
+  "active_exact_prefixes": [
+    "src/virtualst/method_construction_20261016/relative_moment_v001/",
+    "tests/method_construction_20261016/relative_moment_v001/",
+    "knowledge/method_construction_20261016/relative_moment_v001/",
+    "work/method_construction_20261016/relative_moment_v001/"
+  ],
+  "canonical_ownership": "Hub only; worker no canonical/index/registry/Git edits",
+  "partial_source": {
+    "path": "src/virtualst/method_construction_20261016/relative_moment_v001/contract.py",
+    "bytes": 16732,
+    "sha256": "401e1be84d7da533fe7eace885bc695802fc88564996cd768d7c6d573aadc0e1",
+    "status": "PARTIAL_UNVERIFIED; parent read full after STOP",
+    "tests_run": 0,
+    "fits_run": 0
+  },
+  "delegates": [
+    {
+      "agent": "/root/features",
+      "status": "STOPPED_ALL_WRITES_RUNS_EXPLICIT",
+      "written": [
+        "src/virtualst/method_construction_20261016/relative_moment_v001/contract.py"
+      ],
+      "tests_fits": 0,
+      "pending_sessions": []
+    },
+    {
+      "agent": "/root/direct",
+      "status": "STOPPED_ALL_WRITES_RUNS_EXPLICIT",
+      "written": [],
+      "tests_fits": 0,
+      "pending_sessions": []
+    },
+    {
+      "agent": "/root/learning_review",
+      "status": "STOPPED_ALL_WRITES_RUNS_EXPLICIT",
+      "written": [],
+      "tests_fits": 0,
+      "pending_sessions": []
+    }
+  ],
+  "no_active_method_exec_session": true,
+  "no_new_actual_payload_or_scientific_fit_or_config_or_invocation": true,
+  "relative_discriminator_fits_started": 0,
+  "prospective_discriminator": {
+    "contexts": [
+      1,
+      -1,
+      0
+    ],
+    "kappa_scale": 0.8,
+    "endpoint_H": [
+      [
+        1,
+        0,
+        "c"
+      ],
+      [
+        0,
+        1,
+        "c"
+      ]
+    ],
+    "G": 2,
+    "program": [
+      1,
+      -1
+    ],
+    "true_margins": [
+      0.5,
+      0.5
+    ],
+    "single_perturbation": [
+      0.6,
+      0.4
+    ],
+    "models_fit_per_condition": [
+      "field",
+      "direct",
+      "learned_constant"
+    ],
+    "unfitted_null": "D0",
+    "total_planned_association_fits": 6,
+    "updates_per_fit": 300,
+    "optimizer": "AdamW",
+    "lr": 0.02,
+    "explicit_L2_coefficient": 0.0001,
+    "width": 16,
+    "rank": 2,
+    "seed": 20261017,
+    "max_seconds_per_fit": 30,
+    "evidence": "deterministic_expected_table_constructed_oracle_NOT_crossfit_NOT_empirical_independent_fields",
+    "no_tuning_retry": true
+  },
+  "separate_raw_nuisance_check": "Pending learned independent-field synthetic check with all additional fitting costs separate",
+  "scientific_ledger": {
+    "real_invocations": 11,
+    "fitting_objects": 56,
+    "AdamW_updates": 1940,
+    "historical_Armijo": 100,
+    "historical_training_FW": 16,
+    "historical_source_PG": [
+      58,
+      19
+    ],
+    "historical_deployment_FW": 121551,
+    "inherited_PCA": 2
+  },
+  "latest_result": "ELEVENTH_COMPLETE_PRIMARY_FAIL; field loses direct ALL4; direct only .6998913021 percent mixed versus posthoc fixed null; no retry",
+  "predecessor_write_boundary": "ALL_SOURCE_AND_SHARED_FILE_WRITES_STOPPED_AFTER_THIS_FINAL_NAMED_RECEIPT_UPDATE; all three delegates explicitly STOPPED",
+  "successor_write_gate": "READ_ONLY until hub registry and explicit sole-method ACK",
+  "next_action": "After hub ACK inspect/test partial contract and implement pending nuisance/balance/model/scaler/learning/deployment/known-law with disjoint routine delegates, run fixed constructed discriminator once per condition and necessary new scoped checks; no old suite",
+  "sidebar_section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
+  "sidebar_membership_verified": true,
+  "successor_directory": "C:/Users/fsy/Documents/Codex/2026-10-17/virtualst-method-worker-v011-20261017",
+  "actual_create_result": "READY_THREAD_ID_RETURNED",
+  "child_host": "local",
+  "predecessor_final_shared_write": true,
+  "requested_child_title": "VirtualST 方法 V011：相对矩关联学习",
+  "sidebar_membership_key": "codex:thread:local:01a14797-dfc3-7260-9c5f-2afb62e71a10",
+  "git_head_at_final_receipt": "c968d2f8bdca0e239547f0f17879ddac184faae1",
+  "stop_receipts_confirmed": 3,
+  "ready_identity_recorded_utc": "2026-10-17T02:02:28.0629415Z",
+  "sidebar_verified_items": 33,
+  "transfer_source_pin_recheck": "contract + full math MD/JSON + scoped handoff exact",
+  "git_dirty_at_final_receipt": [
+    " M coordination/research_hub_20261016/thread_registry.json",
+    "?? knowledge/cross_domain_20261016/v008_relative_moment_feasibility/",
+    "?? knowledge/method_construction_20261016/relative_moment_v001/",
+    "?? literature/cross_domain_20261016/v008_relative_moment_feasibility/",
+    "?? src/virtualst/method_construction_20261016/relative_moment_v001/"
+  ],
+  "sidebar_name": "VirtualST 方法研究"
+}

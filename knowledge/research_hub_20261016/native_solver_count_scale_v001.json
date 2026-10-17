@@ -1,0 +1,462 @@
+{
+  "schema": "virtualst.native_solver_count_scale_construction.v001",
+  "created_utc": "2026-10-17T05:08:46.641817+00:00",
+  "status": "COMPLETE_STOPPED",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "owner": "/root/native_count_solver_construction",
+  "requested_model": "gpt-6-astra",
+  "requested_reasoning_effort": "ultra",
+  "runtime_attestation": false,
+  "ownership": [
+    "knowledge/research_hub_20261016/native_solver_count_scale_v001.md",
+    "knowledge/research_hub_20261016/native_solver_count_scale_v001.json",
+    "work/research_hub_20261016/native_solver_count_scale_v001/"
+  ],
+  "canonical_index_git_thread_writes": false,
+  "method_role_changed": false,
+  "current_worker_routing": "METHODV012 sole active per parent message; registry not modified",
+  "scientific_status": {
+    "estimand": "H-only expected observed captured counts on declared native supports for fit-defined panel",
+    "model": "mu=A V B; V=a*w; a=exp(u); w and B positive row simplex",
+    "same_task_information_objective": true,
+    "mainline_selected": false,
+    "real_card_released": false,
+    "real_efficacy_measured": false,
+    "historical_failure_cause_proven": false
+  },
+  "recommendation": {
+    "name": "Sequential existing-bias profile + observed-log-mean Gauss-Newton terminal head/profile block + checked ordinary-gradient late-image block",
+    "objective": "Original masked shared-Gamma-Poisson native score + positive profile prior + exact existing neural penalty",
+    "metric": "C_i=r_i I_i; r_i=(kappa+n_i)/(kappa+t_i); I_i=omega_i(diag(1/mu_i)-11^T/(kappa+t_i))",
+    "parameter_operator": "J_mu^* C J_mu + exact PSD head/profile prior Hessian + tau Dq, tau>0,Dq>0",
+    "solver": "bounded zero-start PCG, explicit residual/descent check, bounded damping retries and full original-objective Armijo",
+    "full_backbone_hessian": false,
+    "full_backbone_JVP_required": false,
+    "head_jacobians": "explicit analytic J and adjoint at current cached penultimate features",
+    "precision": "Future new adapter: GPU32 image outputs copied differentiably to CPU64; affine head/profiles/root/CG/objective/deployment retain CPU64. No post-accept GPU32 recast. Same-family BP matches.",
+    "alternative": "Accepted GEM block -> existing-bias observed-target profile -> fresh E-step; no stale-Q continuation",
+    "known_foundations_not_novelty_claim": [
+      "EM missing-information rate",
+      "ECME conditional observed-target optimization",
+      "Gauss-Newton/scoring and damped block optimization"
+    ],
+    "future_fitting_semantics": "all root/CG/rejected trials/feature and prefix caches/backward/acceptance work charged; no same-step-count fairness assumption"
+  },
+  "preserved_evidence": {
+    "source": "knowledge/research_hub_20261016/he_st_measure_source_intake_v001.json",
+    "GEM_native_MSE": 1.0428598583317748e-05,
+    "BP_native_MSE": 9.49310763040123e-06,
+    "GEM_outer": 51,
+    "GEM_final_rejected_trials": 8,
+    "GEM_frozen_Q_gradient": 0.003011724477000186,
+    "GEM_status": "STALLED_LINE_SEARCH",
+    "BP_status": "MAX_STEPS",
+    "old_sources_and_outputs_unchanged": true,
+    "claim": "Both learn specified expected law; no GEM advantage, real effect or joint optimum established"
+  },
+  "derivation_obligations": [
+    "Exact scalar EM map a_plus=y(kappa+a)/(kappa+y), error factor y/(kappa+y), unpenalized positive scalar only.",
+    "Existing amplitude bias profile strictly convex in finite c on positive-weight observed supports; existing penalty coefficient/reference retained; no extra free scale gauge.",
+    "Without bias ridge and with all weighted counts zero, scalar infimum is c -> -infinity, not a finite root.",
+    "Expected working curvature I positive definite on positive-weight observed genes; inverse residual identity is saturated mean-space only.",
+    "Observed mean Hessian can be indefinite; exact observed log-mean Hessian equals r D I D and is positive definite.",
+    "The pulled-back positive matrix omits parameter-map second derivatives and is GGN, not full Hessian or global convexity.",
+    "Profile-logit barrier Hessian is beta*G*(diag(B)-B B^T); G is full panel size.",
+    "Ridge makes head-gate recentering nonneutral; preserve actual gauge/penalty, use positive damping.",
+    "Full-observation shape tangents simplify rank-one and global-scale cross terms; partial masks generally do not.",
+    "Fresh final-state observed neural/head gradients and B KKT residual, not frozen old Q, govern stationarity."
+  ],
+  "primary_sources": [
+    {
+      "lineage": "EM_DLR1977",
+      "title": "Maximum Likelihood from Incomplete Data via the EM Algorithm",
+      "version": "JRSS B39(1),1977,original paper with discussion PDF",
+      "doi": "10.1111/j.2517-6161.1977.tb01600.x",
+      "url": "https://www.maths.usyd.edu.au/u/jchan/GLM/Dempster1977EM.pdf",
+      "prior_depth": "Accepted predecessor JSON: original Sections2-3 via browser, no local cache",
+      "current_depth": "Direct local extracted PDF pp7-12 / printed pp6-11; Q2.17; GEM3.5; difference3.10; local rate3.19/3.26; penalty and missing-information discussion",
+      "cache": {
+        "path": "work/research_hub_20261016/native_solver_count_scale_v001/dempster1977.pdf",
+        "bytes": 4671818,
+        "sha256": "b0988a82c1c10274298c83b31d88a22422e61f5fb3371749fdaeb22587166db1"
+      },
+      "transfer": "Correct Q ascent can still be slow; exact scalar native-count rate is our derivation. General convergence claims are not adopted without assumptions."
+    },
+    {
+      "lineage": "ECME_LIU_RUBIN",
+      "versions": [
+        {
+          "year": 1994,
+          "doi": "10.1093/biomet/81.4.633",
+          "url": "https://doi.org/10.1093/biomet/81.4.633",
+          "depth": "original publisher metadata/abstract; full PDF access unavailable"
+        },
+        {
+          "year": 1998,
+          "title": "Maximum Likelihood Estimation of Factor Analysis Using the ECME Algorithm with Complete and Incomplete Data",
+          "journal": "Statistica Sinica8:729-747",
+          "url": "https://www.stat.purdue.edu/~chuanhai/teaching/Stat598A/LiuRubinSinica1998.pdf",
+          "depth": "Original author PDF Sections1-4/PDFpp1-9 and CPU-versus-iteration qualification/PDFp14",
+          "cache": {
+            "path": "work/research_hub_20261016/native_solver_count_scale_v001/liurubin1998.pdf",
+            "bytes": 213101,
+            "sha256": "0d03448be6ec796c4076f354bd4a9f1159b45c4c398105f54db9363bbac9aacf"
+          }
+        }
+      ],
+      "transfer": "Selected observed-target block maximizations with checked objective ascent; no Gaussian-factor theorem or source speedup transfers to counts."
+    },
+    {
+      "lineage": "QUASI_GN_WEDDERBURN1974",
+      "title": "Quasi-likelihood functions, generalized linear models, and the Gauss-Newton method",
+      "doi": "10.1093/biomet/61.3.439",
+      "version": "Biometrika61(3):439-447,1974",
+      "url": "https://doi.org/10.1093/biomet/61.3.439",
+      "depth": "Original publisher metadata/abstract only; no full Methods access through tested route",
+      "transfer": "Foundation credit only; no detailed unread theorem used. Exact native logmean curvature and pullback derived in this packet."
+    }
+  ],
+  "cache": {
+    "files": [
+      {
+        "path": "work/research_hub_20261016/native_solver_count_scale_v001/dempster1977.pdf",
+        "bytes": 4671818,
+        "sha256": "b0988a82c1c10274298c83b31d88a22422e61f5fb3371749fdaeb22587166db1"
+      },
+      {
+        "path": "work/research_hub_20261016/native_solver_count_scale_v001/dempster1977.pdf.txt",
+        "bytes": 152381,
+        "sha256": "c4a1229bbb4cd8b8b2182357b398132942d31f3db5f9ed6f8fe20c6f450f5bb9"
+      },
+      {
+        "path": "work/research_hub_20261016/native_solver_count_scale_v001/liurubin1998.pdf",
+        "bytes": 213101,
+        "sha256": "0d03448be6ec796c4076f354bd4a9f1159b45c4c398105f54db9363bbac9aacf"
+      },
+      {
+        "path": "work/research_hub_20261016/native_solver_count_scale_v001/liurubin1998.pdf.txt",
+        "bytes": 39611,
+        "sha256": "dd4e37b723a67bc8e51f0ff0789b1ae78f0c460b4b7292453f9decba9a28d3dd"
+      }
+    ],
+    "total_persisted_bytes": 5076911,
+    "budget_bytes": 10485760,
+    "primary_pdf_files": 2,
+    "source_lineages_consulted": 3,
+    "copyrighted_reading_material_excluded_from_git": true,
+    "initial_download_failure": "First DLR bounded4MiB request exceeded cap and was discarded; later successful4,671,818-byte original fits total cache cap."
+  },
+  "literal_non_fitting_checks": {
+    "invocations": 2,
+    "runtime": {
+      "python": "3.12.5",
+      "numpy": "2.4.6"
+    },
+    "scope": "only fixed literal arithmetic/matrix formulas; no model objects, trajectory or optimization update",
+    "scalar": {
+      "y": 10000.0,
+      "kappa": 1.0,
+      "old_a": 5000.0,
+      "exact_EM_a_plus": 5000.499950005,
+      "contraction": 0.9999000099990001,
+      "error_ratio": 0.9999000099990001,
+      "analytic_95_percent_reduction_iterations": 29959,
+      "iterations_executed": 0,
+      "closed_form_bias_shift": 0.6931471805599453
+    },
+    "curvature": {
+      "mu": [
+        2.0,
+        3.0
+      ],
+      "observed_y": [
+        5.0,
+        0.0
+      ],
+      "omega": 2.0,
+      "kappa": 4.0,
+      "I_eigenvalues": [
+        0.3333333333333333,
+        0.888888888888889
+      ],
+      "inverse_identity_maxabs": 6.938893903907228e-17,
+      "Iinverse_gradient_residual_maxabs": 0.0,
+      "direction": [
+        0.4,
+        -0.7
+      ],
+      "stable_action_maxabs": 5.551115123125783e-17,
+      "positive_energy_error": 5.551115123125783e-17,
+      "all_zero_observed_Hessian_eigenvalues": [
+        -0.19753086419753085,
+        0.0
+      ],
+      "literal_pullback_J": [
+        [
+          1.0,
+          0.0,
+          0.2
+        ],
+        [
+          0.0,
+          1.0,
+          -0.3
+        ]
+      ],
+      "damping": 0.1,
+      "linear_solve_dimension": 3,
+      "linear_solve_count": 1,
+      "descent_inner_product": -13.561286313500078,
+      "linear_residual": 4.440892098500626e-16
+    },
+    "sparse_masked": {
+      "A": [
+        [
+          1.0,
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          0.75,
+          1.25
+        ],
+        [
+          0.2,
+          0.0,
+          0.8
+        ]
+      ],
+      "V": [
+        [
+          2.0,
+          1.0
+        ],
+        [
+          1.0,
+          3.0
+        ],
+        [
+          0.5,
+          1.5
+        ]
+      ],
+      "B": [
+        [
+          0.5,
+          0.3,
+          0.2
+        ],
+        [
+          0.1,
+          0.2,
+          0.7
+        ]
+      ],
+      "mask": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "observed_Y_null_means_missing": [
+        [
+          4.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          null,
+          2.0
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "omega": [
+        0.5,
+        1.5,
+        0.0
+      ],
+      "kappa": 2.0,
+      "deltaV": [
+        [
+          0.2,
+          -0.1
+        ],
+        [
+          -0.1,
+          0.3
+        ],
+        [
+          0.15,
+          -0.2
+        ]
+      ],
+      "deltaB": [
+        [
+          0.1,
+          -0.04,
+          -0.06
+        ],
+        [
+          -0.02,
+          0.05,
+          -0.03
+        ]
+      ],
+      "A_nnz": 6,
+      "observed_entries": 5,
+      "adjoint_absolute_error": 5.551115123125783e-17,
+      "directional_gradient": -0.13549144135970476,
+      "central_formula_difference": -0.135491442065927,
+      "finite_difference_epsilon": 1e-06,
+      "finite_difference_absolute_error": 7.062222473486202e-10,
+      "observed_logmean_curvature_energies": [
+        0.03152507936507937,
+        0.021261768786868293
+      ],
+      "all_missing_gradient_l1": 0.0,
+      "score_formula_evaluations": 2,
+      "parameter_updates": 0
+    }
+  },
+  "added_work_ledger": {
+    "scientific_invocations": 0,
+    "model_constructions": 0,
+    "fitting_objects": 0,
+    "optimizer_updates": 0,
+    "iterative_learner_invocations": 0,
+    "neural_backwards": 0,
+    "EM_or_GEM_updates": 0,
+    "profile_optimization_iterations": 0,
+    "scalar_root_iterations": 0,
+    "CG_iterations": 0,
+    "literal_direct_linear_solves": 1,
+    "literal_central_difference_score_evaluations": 2,
+    "real_data_or_pixel_or_weight_or_feature_reads": 0,
+    "installs": 0,
+    "remote_material_changes": 0
+  },
+  "independent_review": {
+    "agent": "/root/native_count_solver_construction/curvature_audit",
+    "requested_model": "gpt-6.1-sol",
+    "requested_reasoning_effort": "ultra",
+    "scope": "read-only analytic verification; no files/data/weights/features/model/fit",
+    "status": "COMPLETE_STOPPED",
+    "material_repairs_integrated": [
+      "weighted curvature is not weighted-score covariance",
+      "same existing amplitude bias and ridge anchor; no extra scale gauge",
+      "sequential profile is not Schur-complement profiled Fisher",
+      "positive observed-logmean GGN refinement",
+      "positive damping for factor/logit null directions",
+      "actual CPU64-head precision contract",
+      "full observed acceptance on late-image updates",
+      "refresh features and derivatives after accepted blocks",
+      "exact operator versus bounded approximate CG solve distinction",
+      "masked native rank-one sums and stream costs",
+      "fresh observed stationarity instead of old neural Q"
+    ]
+  },
+  "prospective_only": [
+    "actual CPU64-head token adapter",
+    "source-only implementation slice",
+    "any new finite learner packet",
+    "same-forward strong BP/MIL comparison",
+    "real validation/panel/meaningful effect criterion",
+    "real compute/tuning/resource caps",
+    "H-only export/reload behavior",
+    "GPU/late-gradient and memory feasibility",
+    "final scientific mainline"
+  ],
+  "source_pins": [
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "bytes": 32877,
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "read_depth": "complete, separately before PLAN"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 11450,
+      "sha256": "227365ce66d18bd99b8c53cf08953af8b0e7b13fdeca04f4b7f86855b57e7374",
+      "read_depth": "complete separately; PLAN7.1/D213 at task entry; canonical owner may update"
+    },
+    {
+      "path": "protocols/RESEARCH_PRINCIPLES_20261014.md",
+      "bytes": 6159,
+      "sha256": "bcb218d8c3bce906de21ec6fe17116cb94b678c508508460ea45b19224f1392b",
+      "read_depth": "complete"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 20206,
+      "sha256": "3d9800161d40f57e3933ec329cf25cbb6e99c4e2e356651c5341019398b84222",
+      "read_depth": "current scientific/ownership clauses and latest D213; historical text read in bounded tool output"
+    },
+    {
+      "path": "docs/agents/innovation.md",
+      "bytes": 3639,
+      "sha256": "73cabe8a1f22e0f66c1215f0ac19dfc07255c54b6396928823665006679c414a",
+      "read_depth": "complete"
+    },
+    {
+      "path": "knowledge/model_policy.json",
+      "bytes": 1989,
+      "sha256": "9a928fd6d552eced182267a14ef5d0661d8afc7095c1a3bb4ace58ee853adaea",
+      "read_depth": "complete; routing only, no runtime attestation"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 8047,
+      "sha256": "f353ddb701cbf5fbc2048e1328c10cd074afb4c52cc3adc41b77011c52593e96",
+      "read_depth": "complete at task entry; snapshot may be superseded by hub"
+    },
+    {
+      "path": "DECISIONS.md",
+      "bytes": 460699,
+      "sha256": "d9acd14692a8e8b57b56783277bf63dff44d0053c604d6f73004b1cf52ea95e1",
+      "read_depth": "D213 lines2795-2836 only"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/he_st_paradigm_reconstruction_v001.md",
+      "bytes": 20258,
+      "sha256": "59249838bdeafbb1917604d69720dd8932d5bc27f08461c3b4ff80b8af17886a",
+      "read_depth": "complete"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/he_st_paradigm_reconstruction_v001.json",
+      "bytes": 18966,
+      "sha256": "3f320278606a5c9e4c346a4f6e9566f3cae12f3715e2535936a700074e543a5e",
+      "read_depth": "DLR primary-source depth and cache-absence record"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/he_st_measure_source_intake_v001.json",
+      "bytes": 6660,
+      "sha256": "c7880b9cf9cbcaa6e530737e25a037542b7921f000d746f5a4e12e6c898b006b",
+      "read_depth": "complete metadata and accepted finite-results/intake; no numeric payload"
+    }
+  ],
+  "source_pin_note": "Hashes are finalization-time live metadata pins; mutable canonical navigation may change under hub ownership and is not a frozen experimental input.",
+  "deliverable": {
+    "path": "knowledge/research_hub_20261016/native_solver_count_scale_v001.md",
+    "bytes": 34484,
+    "sha256": "aa21e29f9f02f5c253545590f9cc3638244425f3765bcecb89ee25370f09a7ff",
+    "read_depth": "complete constructed record"
+  },
+  "no_more_writes_after_receipt": true
+}

@@ -2834,3 +2834,52 @@ Old run01/source/completion unchanged. Full source intake he_st_measure_source_i
 Existing METHODV011 now receives only NEW he_st_tokens_v001 and one finite
 synthetic-input actual-weight gradient/resource/H-only probe under exact contract.
 Real fitting/card/mainline remain unselected; scientific ledger unchanged.
+
+
+## D214 / 2026-10-17 / Actual METHOD V012 continuation; preserve single token probe
+
+METHODV011 observed an actual worker compaction, collected all3delegate STOP
+receipts and created one ready METHODV01201a1482b-d9a9-7ec3-b72a-8cc1aa1377b2.
+Root verified source snapshot265f70da/handoff1e7cb177, actual child/recoveryACK
+and36item sidebar membership. Sole-method ID is registered; child remains
+read-only until parent final transfer-receipt STOP. Same NEW token prefixes,
+no clone/worktree/new project. Probe/card/controller uncreated, actual calls0.
+V007 solehub/literatureV003 unchanged; hubcount6/nextreview10 unchanged.
+Critical count-scale solver math is disjoint and performs no data/model fitting.
+
+D214 final: V011 ALL shared writes/runs/receipts STOPPED; final transfer4122B
+SHA18888913 accepted. V012 solemethod is ACTIVE under same4NEW token prefixes.
+Child explicit recovery and both ACKs complete,36sidebaritems verified. No actual
+model/load/FF/backward/optimizer/probe/card/controller at transfer; pending fake
+review remains unexecuted. Root acceptance records preserve all exact pins.
+
+
+## D215 / 2026-10-17 / Token integration PASS; actual HUB007 continuation
+
+METHODV012 completed ONE synthetic-input actual-weight token/native-score probe01
+within frozen caps.2base loads/3fullFF/1BW/0optimizer; [2,197,768], both local/context
+and selected late gradients nonzero, prefix none; CLS/H-only reload delta0. All
+writers/helpers/runs STOPPED. Completiondac2f881/supplement3b77fed0 immutable.
+Root saved-artifact intake178recursive pinrows60unique verifies exact predictions,
+selected tensor archive and dependencies without another model/load/FW/BW. Focused
+source read only; full probe/controller intake pending. No image-learning or real
+efficacy claim. Snapshot is exact synthetic probe binding, not real-data deployment.
+
+Critical native_solver_count_scale_v001 two-file derivation COMPLETE_STOPPED; root
+pins verified, complete math read/independent arithmetic deferred to successor.
+New global geometry source is finishing its bounded synthetic checks/STOP receipt.
+Neither changes immutable probe, real card/mainline or scientific ledger11/56/1940.
+PLAN7.2 records exact two-pass/native geometry and count-conditioning next work.
+
+A NEW actual ROOT compaction HUB007 was observed. Full mandate/currentPLAN read
+separately, principles/STATE/latest decisions/liveGit/roles/pending source restored.
+Checkpoint and source/STOP pins precede exactly ONE requested6.1-sol/ultra V008
+successor, same sole repo. Count7/next five-event project review10; worker events
+separate. V007 canonical/index/Git STOP only after ready actual-ID registration/ACK.
+METHODV012/LITERATUREV003 preserved, no new scientific process/retry/release. D186
+ongoing method/minimal-check/resources/internal/private-sync authority retained.
+
+D215 geometry final:14focused synthetic checks PASS/8.047s outer; first missing-
+implementation import failure preserved. All helper/process/source writes STOPPED.
+Completion08db9dc6 pins22ownedfiles94875B and1canonical dependency. Root pins/
+STOP accepted, full source intake pending; original null aggregate field untouched.

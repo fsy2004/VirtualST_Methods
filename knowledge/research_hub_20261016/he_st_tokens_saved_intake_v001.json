@@ -1,0 +1,81 @@
+{
+  "schema": "virtualst.root_saved_token_intake.v001",
+  "status": "PASS_SAVED_ARTIFACT_AND_PIN_CHECK_ONLY",
+  "roots": [
+    {
+      "path": "knowledge/method_construction_20261016/he_st_tokens_v001/completion_v001.json",
+      "bytes": 75513,
+      "sha256": "dac2f881ac81fcb6a9637dc8f479910fffe097d818d214247d481c1363579a40"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/he_st_tokens_v001/completion_checks_v001.json",
+      "bytes": 2848,
+      "sha256": "3b77fed096f5bc1467f164928cd26a2fa54e863dd0cce44c45f83fd739dc447b"
+    }
+  ],
+  "pin_row_rule": "Recursive dictionary traversal within the two loaded completion JSON documents; no referenced JSON expansion",
+  "recursive_pin_rows": 178,
+  "unique_paths_verified": 60,
+  "unique_bytes_stream_hashed": 373383140,
+  "token_shape_reported": [
+    2,
+    197,
+    768
+  ],
+  "saved_native_mu_shape": [
+    4,
+    3
+  ],
+  "saved_reload_max_absolute_difference": 0.0,
+  "selected_tensor_count": 21,
+  "selected_elements": 7138697,
+  "selected_tensor_bytes": 28554812,
+  "selected_names": [
+    "amplitude.bias",
+    "amplitude.weight",
+    "backbone.blocks.11.attn.proj.bias",
+    "backbone.blocks.11.attn.proj.weight",
+    "backbone.blocks.11.attn.qkv.bias",
+    "backbone.blocks.11.attn.qkv.weight",
+    "backbone.blocks.11.mlp.fc1.bias",
+    "backbone.blocks.11.mlp.fc1.weight",
+    "backbone.blocks.11.mlp.fc2.bias",
+    "backbone.blocks.11.mlp.fc2.weight",
+    "backbone.blocks.11.norm1.bias",
+    "backbone.blocks.11.norm1.weight",
+    "backbone.blocks.11.norm2.bias",
+    "backbone.blocks.11.norm2.weight",
+    "backbone.norm.bias",
+    "backbone.norm.weight",
+    "fusion.bias",
+    "fusion.weight",
+    "gate.bias",
+    "gate.weight",
+    "profile_logits"
+  ],
+  "archive_validation": "Every member hash and NPY header/shape/dtype/size; no model reconstruction or tensor operations",
+  "actual_calls_from_probe_receipt": {
+    "full_backbone_forwards": 3,
+    "native_backwards": 1,
+    "optimizer_constructor_attempts": 0,
+    "optimizer_updates": 0
+  },
+  "additional_root_model_loads_forwards_backwards_optimizers": 0,
+  "actual_calls_independent_instrumentation_limit": "Saved receipts and focused source reading, not a second observed execution",
+  "source_read_depth": "Focused model forward/bridge, strict loader and persistence reload/predict paths; complete probe/controller source intake remains pending",
+  "native_solver_pins": [
+    {
+      "path": "knowledge/research_hub_20261016/native_solver_count_scale_v001.md",
+      "bytes": 34484,
+      "sha256": "aa21e29f9f02f5c253545590f9cc3638244425f3765bcecb89ee25370f09a7ff"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_solver_count_scale_v001.json",
+      "bytes": 17605,
+      "sha256": "5f1330869384cdcce367af58854f3c5d9128d11bcba9edda7223e935c89372f3"
+    }
+  ],
+  "native_solver_root_read_status": "PINS_VERIFIED_FULL_MATH_READ_AND_INDEPENDENT_ARITHMETIC_PENDING_SUCCESSOR",
+  "deployment_limit": "Snapshot is explicitly bound to the synthetic probe image/geometry/panel; not a general real-data model",
+  "scientific_limit": "No biological payload, image learning or real efficacy follows; original one-probe outputs immutable"
+}

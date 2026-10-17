@@ -1,0 +1,247 @@
+{
+  "schema": "virtualst.he_st_native_geometry.completion.v1",
+  "created_utc": "2026-10-17T05:16:23.3633783Z",
+  "status": "COMPLETE_STOPPED",
+  "owner": "/root/token_integration_map",
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "ultra",
+  "runtime_identity": "UNATTESTED",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "scope": [
+    "src/virtualst/he_st_native_geometry_v001",
+    "tests/he_st_native_geometry_v001",
+    "knowledge/method_construction_20261016/he_st_native_geometry_v001",
+    "work/method_construction_20261016/he_st_native_geometry_v001"
+  ],
+  "source_frozen_after": "checks_002_implemented",
+  "source_driver_pins_match_green": true,
+  "test_invocations": [
+    {
+      "name": "checks_001_missing_implementation",
+      "exit_code": 1,
+      "status": "EXPECTED_PRE_IMPLEMENTATION_IMPORT_FAILURE",
+      "outer_wall_seconds": 8.593,
+      "tests_passed": 0
+    },
+    {
+      "name": "checks_002_implemented",
+      "exit_code": 0,
+      "status": "PASS",
+      "outer_wall_seconds": 8.047000000005937,
+      "tests_passed": 14,
+      "failures": 0,
+      "errors": 0
+    }
+  ],
+  "costs": {
+    "tests_run": 14,
+    "failures": 0,
+    "errors": 0,
+    "successful": true,
+    "test_body_wall_seconds": 0.34300000000803266,
+    "primitive_calls": {
+      "accepted_operator.<genexpr>": 593,
+      "accepted_operator.<module>": 1,
+      "accepted_operator.SupportOperator": 1,
+      "accepted_operator.__post_init__": 22,
+      "accepted_operator._apply": 4,
+      "accepted_operator._ids": 44,
+      "accepted_operator._state": 25,
+      "accepted_operator.adjoint": 2,
+      "accepted_operator.forward": 2,
+      "accepted_operator.frozen_array": 475,
+      "accepted_operator.identity": 24,
+      "accepted_operator.metadata": 1,
+      "accepted_operator.n_atoms": 10,
+      "accepted_operator.n_supports": 10,
+      "accepted_operator.nnz": 1,
+      "accepted_operator.to_dense": 6,
+      "geometry.<genexpr>": 1309,
+      "geometry.<module>": 1,
+      "geometry.Atom": 1,
+      "geometry.GeometryLimits": 1,
+      "geometry.ImageBagGeometry": 1,
+      "geometry.WindowGather": 1,
+      "geometry.__post_init__": 105,
+      "geometry._area": 425,
+      "geometry._canonical": 304,
+      "geometry._clip": 495,
+      "geometry._integer": 498,
+      "geometry._intersection_area": 630,
+      "geometry._label": 85,
+      "geometry._limits": 52,
+      "geometry._padding": 70,
+      "geometry._payload": 21,
+      "geometry._unique_pairs": 13,
+      "geometry.array_identity": 21,
+      "geometry.arrays": 36,
+      "geometry.build_geometry": 43,
+      "geometry.geometry_from_json": 9,
+      "geometry.identity": 384,
+      "geometry.inputs": 21,
+      "geometry.reject_constant": 1,
+      "geometry.to_json": 2,
+      "geometry.to_jsonable": 13
+    },
+    "cpu_threads": 1,
+    "torch_autograd_backwards": 1,
+    "model_constructions": 0,
+    "optimizer_constructions": 0,
+    "optimizer_updates": 0,
+    "real_data_decodes": 0,
+    "base_weight_loads": 0
+  },
+  "scientific_fits": 0,
+  "real_data_decodes": 0,
+  "feature_decodes": 0,
+  "base_weight_loads": 0,
+  "model_constructions": 0,
+  "optimizer_constructions": 0,
+  "optimizer_updates": 0,
+  "all_delegate_status": "COMPLETE_STOPPED",
+  "delegates": [
+    {
+      "name": "/root/token_integration_map/geometry_contract_audit",
+      "status": "COMPLETE_STOPPED",
+      "writes": 0,
+      "executions": 0
+    }
+  ],
+  "active_descendants": 0,
+  "active_owned_processes": 0,
+  "owned_subprocesses": "BOTH_TERMINAL_NO_EXEC_SESSION",
+  "canonical_index_git_edits": 0,
+  "dependency_pins": [
+    {
+      "path": "src/virtualst/he_st_measure_v001/operator.py",
+      "bytes": 6806,
+      "sha256": "197b2cf16b2321c224d08ec452c9c03dc8d922eb432e5e2d06533edc7bd14f47",
+      "access": "READ_ONLY_CANONICAL_IMPORT_UNMODIFIED"
+    }
+  ],
+  "artifact_count": 22,
+  "artifact_total_bytes": null,
+  "files": [
+    {
+      "path": "knowledge/method_construction_20261016/he_st_native_geometry_v001/CONTRACT.md",
+      "bytes": 4412,
+      "sha256": "ef316fd21370be34d0576f36da4a7be25606bf228b657b56b67219d135e5306b"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/he_st_native_geometry_v001/HANDOFF.md",
+      "bytes": 3343,
+      "sha256": "e2ffeaf537e9eeb813a047104f21ad134fa326cc97ca2d8ba517d80d409e6743"
+    },
+    {
+      "path": "src/virtualst/he_st_native_geometry_v001/__init__.py",
+      "bytes": 391,
+      "sha256": "562156ffa0e5619b62ec948891be5f55fae5a7fe991e35c9c9650608f676a72f"
+    },
+    {
+      "path": "src/virtualst/he_st_native_geometry_v001/geometry.py",
+      "bytes": 16990,
+      "sha256": "1e32b23e2fb6b77edce4b88ceacf242ee8303db869ebf21cce28ec1b7b8d9a0f"
+    },
+    {
+      "path": "tests/he_st_native_geometry_v001/test_geometry.py",
+      "bytes": 11802,
+      "sha256": "a5cfe37f80cbf5e26365a23794393510956031dc717eff7aefaa7580edfc92f5"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_native_geometry_v001/check_suite.py",
+      "bytes": 1556,
+      "sha256": "de47833b4540e699d9b0415ff20304df4527f0d713a770dd7f3c7c6fa7a5a4d7"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_native_geometry_v001/checks_001_missing_implementation/invocation.json",
+      "bytes": 779,
+      "sha256": "33395dacd4487106b70f07aaad2c8cd6d180dce63dc08bbfd98b2127de63f351"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_native_geometry_v001/checks_001_missing_implementation/pre_execution_pins.json",
+      "bytes": 185,
+      "sha256": "cc4e8216e05c77b68a8802133159fc38d3677a78586a8ffe001efb1b07d9193e"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_native_geometry_v001/checks_001_missing_implementation/source_snapshot/tests/he_st_native_geometry_v001/test_geometry.py",
+      "bytes": 11802,
+      "sha256": "a5cfe37f80cbf5e26365a23794393510956031dc717eff7aefaa7580edfc92f5"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_native_geometry_v001/checks_001_missing_implementation/stderr.txt",
+      "bytes": 1136,
+      "sha256": "aec376e32c1bf62a72e9904f03a1ad581eb9e3db739c9aaff39c51fcd2822499"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_native_geometry_v001/checks_001_missing_implementation/stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_native_geometry_v001/checks_002_implemented/invocation.json",
+      "bytes": 1740,
+      "sha256": "56d1cb5ea079e142d84ac18b2230b17bb5998083e53ce8b25d6edeeedc450964"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_native_geometry_v001/checks_002_implemented/pre_execution_pins.json",
+      "bytes": 958,
+      "sha256": "408587ffaa9e26b8acb622f63d97967d3327edad203b867a6d620c68ffa59729"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_native_geometry_v001/checks_002_implemented/primitive_calls.json",
+      "bytes": 1816,
+      "sha256": "9736b9a2559256bdbdb2e3a96836df5067c69c199c45148b0849fc6da3ec2027"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_native_geometry_v001/checks_002_implemented/source_snapshot/src/virtualst/he_st_native_geometry_v001/__init__.py",
+      "bytes": 391,
+      "sha256": "562156ffa0e5619b62ec948891be5f55fae5a7fe991e35c9c9650608f676a72f"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_native_geometry_v001/checks_002_implemented/source_snapshot/src/virtualst/he_st_native_geometry_v001/geometry.py",
+      "bytes": 16990,
+      "sha256": "1e32b23e2fb6b77edce4b88ceacf242ee8303db869ebf21cce28ec1b7b8d9a0f"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_native_geometry_v001/checks_002_implemented/source_snapshot/tests/he_st_native_geometry_v001/test_geometry.py",
+      "bytes": 11802,
+      "sha256": "a5cfe37f80cbf5e26365a23794393510956031dc717eff7aefaa7580edfc92f5"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_native_geometry_v001/checks_002_implemented/source_snapshot/work/method_construction_20261016/he_st_native_geometry_v001/check_suite.py",
+      "bytes": 1556,
+      "sha256": "de47833b4540e699d9b0415ff20304df4527f0d713a770dd7f3c7c6fa7a5a4d7"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_native_geometry_v001/checks_002_implemented/source_snapshot/work/method_construction_20261016/he_st_native_geometry_v001/run_checks.py",
+      "bytes": 2631,
+      "sha256": "805c79be65b3040ca79a877e8c02f055a78bf732dc1983e1fc62fe7b9b234180"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_native_geometry_v001/checks_002_implemented/stderr.txt",
+      "bytes": 1964,
+      "sha256": "b35526676738c8b6a12b6e3fb506d2782d9450d38451e54c974bcc0f8c16d4b3"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_native_geometry_v001/checks_002_implemented/stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_native_geometry_v001/run_checks.py",
+      "bytes": 2631,
+      "sha256": "805c79be65b3040ca79a877e8c02f055a78bf732dc1983e1fc62fe7b9b234180"
+    }
+  ],
+  "limitations": [
+    "Synthetic geometry component only; no pixel interpolation implemented.",
+    "IMAGE_BAG_AVERAGE, not physical capture, molecular mass or scientific efficacy.",
+    "Validation/panel/meaningful-effect and real execution budgets remain unselected.",
+    "Python object RSS is not the numeric-array estimate; future card requires runtime budgeting."
+  ],
+  "remaining_work": [
+    "Hub independent source/metadata intake.",
+    "Any later encoder/streaming adapter only under its own explicit scope."
+  ],
+  "stop": "ALL_WRITES_CHECKS_HELPERS_STOPPED_AFTER_THIS_RECEIPT"
+}

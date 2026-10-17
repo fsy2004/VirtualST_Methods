@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version7.1 / 2026-10-17 / D213. D211 whole-project reanchor retained.
+Version7.2 / 2026-10-17 / D215. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English project records. Routine gpt-6.1-sol/ultra;
@@ -48,8 +48,8 @@ Correct a concrete issue in a NEW version and charge all fitting work.
 Full derivation: knowledge/research_hub_20261016/he_st_paradigm_reconstruction_v001.md.
 Root intake: knowledge/research_hub_20261016/he_st_reanchor_intake_v001.json.
 Status: COMPLETE construction and frozen v001 numerical/expected-pixel checks;
-real efficacy UNMEASURED, mainline UNSELECTED. A narrow v002 deadline-history
-repair is active. Known token/MIL/EM foundations are credited, not claimed novel.
+real efficacy UNMEASURED, mainline UNSELECTED. The status-only v002 deadline-history
+repair is accepted and frozen. Known token/MIL/EM foundations are credited, not claimed novel.
 
 - Disjoint atomic image tiles or a partition-of-unity basis retain positioned local
   tokens with equal declared context. Selected late image weights can adapt. Existing
@@ -115,18 +115,34 @@ independent check are linked from STATE; preserve exact executed source/output.
 Completed: status-only v002 aligns deadline/stall history after five zero-accepted-
 update fault seams; all writers stopped and source accepted. Its v001 bug was
 outside run01 (no timeout/all8 trials); keep the original packet immutable.
-Current: METHODV011 owns only NEW he_st_tokens_v001 prefixes for actual-token/
-native-score gradient, H-only reload and resources under the dispatched slice. The
-frozen v001 operator/score are CPU float64; a differentiable CUDA-FP32 V to CPU-
-float64 bridge is proposed for that connectivity check, not general GPU training.
-Real fitting still requires a separate prospective finite card. LiteratureV003
-is standby, finite V009 closed. Hub alone owns canonical files/indexes/Git; the
-registry supplies active scopes and explicit stopped writers.
+Completed: METHODV012 he_st_tokens_v001 and ONE actual-weight probe01, synthetic
+inputs only, all writers/helpers/runs STOPPED. Shape[2,197,768], both token branches
+and late attention/MLP/norm receive native-score gradients; frozen prefix has none.
+Two loads/three full forwards/one backward/zero optimizer; exact CLS and saved
+H-only reload agreement. Runtime34.285s, CUDA allocated470629888B; all fixed caps
+passed. Snapshot is probe-image/geometry/panel-bound, not a real deployment model.
+Root saved-artifact/hash/selected-state intake PASS; complete probe/controller
+source intake is pending. Current interface uses CUDA32 head -> CPU64 V/core.
 
-Actual HUB_V006 transfer is COMPLETE: solehub V007 01a147f2-e8ed-7771-9a60-e5eb09784f73;
-predecessor V006 canonical/index/Git STOPPED after final actual-ID registration.
-Existing METHODV011 active source and LITERATUREV003 standby preserved;35sidebar
-items/childmembership verified. No duplicate successor from this historical event.
+Global he_st_native_geometry_v001 is COMPLETE_STOPPED:14focused synthetic checks
+PASS; root verified22owned pins plus1dependency. Full independent source intake
+is pending; no actual image/RNA/model/fit or pixel renderer.
+Count-scale solver native_solver_count_scale_v001 MD/JSON is COMPLETE_STOPPED;
+root verified both pins, but complete math read and independent arithmetic remain
+pending. It proposes exact conditional amplitude-bias calibration plus observed
+log-mean GGN head/profile updates and late-block BP with full-objective acceptance.
+Its FUTURE interface is GPU32 features -> CPU64 affine/profile head, distinct from
+the immutable token probe. No source implementation or mainline adoption follows.
+Global-window exact two-pass native gradients are derived in
+native_streaming_adapter_construction_v001.json; implementation is next after
+focused stopped-source intake. Keep same-forward BP and strong unrestricted MIL.
+Real card, panel/validation roles, numeric meaningful-effect criterion and finite
+budgets remain prospective; no biological payload or scientific fit released.
+LiteratureV003 standby; root alone canonical/index/Git. Registry governs scopes.
+
+NEW actual HUB_V007 event is observed and being handled by one V008 successor.
+Preserve METHODV012 and LITERATUREV003 IDs/standby. HUB006 already handled exactly
+once; historical receipts do not trigger children. Eventcount7/next project review10.
 
 Every actual compaction: fully reread mandate and this PLAN separately, then
 principles/STATE/latest decisions/live Git/pending source, and verify one-successor

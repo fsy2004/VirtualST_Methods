@@ -3,7 +3,7 @@
   "scope": "central_hub_lineage_project_level; worker-role recoveries remain separate",
   "direct_user_instruction_date": "2026-10-17",
   "cadence_observed_compactions": 5,
-  "observed_event_count": 6,
+  "observed_event_count": 7,
   "observed_events": [
     {
       "event": "HUB_V001_20261017_OBSERVED_AUTOMATIC_COMPACTION",
@@ -35,6 +35,12 @@
       "receipt": "manifests/continuation_20261017_hub_v006.json",
       "recorded_observed_event": true,
       "observed_utc": "2026-10-17T03:37:11.679860+00:00"
+    },
+    {
+      "event": "HUB_V007_20261017_OBSERVED_AUTOMATIC_COMPACTION",
+      "receipt": "manifests/continuation_20261017_hub_v007.json",
+      "recorded_observed_event": true,
+      "observed_utc": "2026-10-17T05:17:47.919130+00:00"
     }
   ],
   "current_review": "D211_COMPLETED_PROJECT_REANCHOR_COVERS_HUB001_THROUGH005",

@@ -1,0 +1,66 @@
+{
+  "schema": "virtualst.he_st_tokens.completion_checks.v001",
+  "status": "COMPLETE_STOPPED",
+  "no_further_writes_or_runs": true,
+  "completion_pin_verification_mismatches": [],
+  "all_source_test_receipt_output_pins_verified": true,
+  "probe_invocations": 1,
+  "probe_status": "PASS",
+  "parent_status": "PASS",
+  "call_counts": {
+    "full_backbone_forwards": 3,
+    "native_backwards": 1,
+    "optimizer_constructor_attempts": 0,
+    "optimizer_updates": 0
+  },
+  "actual_base_loads": 2,
+  "actual_model_initializations": 2,
+  "loaded_parameter_elements": 171597312,
+  "selected_state_elements": 7138697,
+  "frozen_prefix_gradient_tensors": 0,
+  "legacy_CLS_delta": 0.0,
+  "reload_delta": 0.0,
+  "CUDA_peak_allocated_bytes": 470629888,
+  "CUDA_peak_reserved_bytes": 513802240,
+  "CPU_sampled_tree_RSS_peak_bytes": 2112102400,
+  "CPU_conservative_combined_OS_peak_bound_bytes": 2105880576,
+  "actual_probe_hash_calls_excluding_prefreeze": 186,
+  "prefreeze_hash_calls": 45,
+  "outer_invocation_seconds": 34.2846873,
+  "output_bytes_at_final_completion": 28908004,
+  "source_execution_freeze_unchanged": true,
+  "scientific_fits": 0,
+  "optimizer_updates": 0,
+  "retry": false,
+  "source_changes_after_actual_probe": 0,
+  "post_probe_saved_artifact_validation": "PASS; saved predictions exactly equal,21selectedtensors only; no model/load/forward/backward",
+  "administrative_inspection_error": "One PowerShell parser error in a read-only inventory command occurred before command execution; corrected; no test/model/probe invocation",
+  "pins": [
+    {
+      "path": "knowledge/method_construction_20261016/he_st_tokens_v001/completion_v001.json",
+      "bytes": 75513,
+      "sha256": "dac2f881ac81fcb6a9637dc8f479910fffe097d818d214247d481c1363579a40"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/probe_outer_invocation_v001.json",
+      "bytes": 361,
+      "sha256": "8410fb30f2846a9bb76c9a9e8d954a1c7de9321ae913e85f01e2200b74016e61"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/probe_parent_console_v001.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/saved_artifact_check_v012.json",
+      "bytes": 1760,
+      "sha256": "9560ffd5dcdb5a15000ce76ecb8666cd2d481d9cecc4d2c896917fcf38089b2d"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/check_saved_v012.py",
+      "bytes": 4393,
+      "sha256": "c8cb8fa0631ed794c0106f7764ba32ca0a7a1ec2f68b658be3a87696c000d410"
+    }
+  ],
+  "limitation": "Constructed-input actual-weight connectivity/resources/H-only persistence only; efficacy and learning unmeasured, final mainline unselected"
+}

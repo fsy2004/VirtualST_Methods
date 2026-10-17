@@ -1,0 +1,257 @@
+{
+  "schema": "virtualst.method_continuation_source_snapshot.v012",
+  "created_utc": "2026-10-17T04:42:39.770752+00:00",
+  "purpose": "Administrative handoff snapshot; NOT an actual-probe execution freeze",
+  "all_delegates_stopped": true,
+  "delegate_receipts": [
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/core_checks/completion_v001.json",
+      "bytes": 6845,
+      "sha256": "4ac1ecb30fe7a8612fdfe53607eb71f86c4afe9addb5af0542d083d9eb47f234",
+      "status": "COMPLETE_STOPPED"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/storage_checks/completion_v001.json",
+      "bytes": 3721,
+      "sha256": "f1a65731b122423703d3101023f470969356723a4c9010d216b29e0ead61d326",
+      "status": "COMPLETE_STOPPED"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/fake_integration/completion.json",
+      "bytes": 5560,
+      "sha256": "430de2cdc3c56f2582b2aeb30648f01c74ab78cee474544b74bb2b07056bceaa",
+      "status": "PARTIAL_UNEXECUTED_COMPLETE_STOPPED_FOR_ACTUAL_METHOD_V011_COMPACTION"
+    }
+  ],
+  "recursive_delegate_pin_rows_verified": 32,
+  "recursive_delegate_unique_paths_verified": 29,
+  "owned_pins": [
+    {
+      "path": "knowledge/method_construction_20261016/he_st_tokens_v001/HANDOFF_METHOD_20261017_v012.md",
+      "bytes": 14961,
+      "sha256": "1e7cb1774ddc70126dc4ce97acea12eb2303317b35bde28fc32317dc15c3dc88"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/he_st_tokens_v001/preflight_v001.json",
+      "bytes": 1910,
+      "sha256": "fb0282b9f8aa7adcb2eb7a0ed8d647c9a6c7d26aae30100a2f2d46ae09302112"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/__init__.py",
+      "bytes": 80,
+      "sha256": "e5d79315ff987d1db94dcfec61b02b05f315a2d11c8883a9e4b306570b986a95"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/checks.py",
+      "bytes": 3887,
+      "sha256": "73a4f916d0b30af0671848cfc268bfde6c309a9c28d9724e2735f60c5ec29ba0"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/contract.py",
+      "bytes": 5364,
+      "sha256": "de890ac801879a86f31c60e48790f6249c723f406fc1a985a7929475ca42db82"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/geometry.py",
+      "bytes": 5043,
+      "sha256": "3ffd878d41b310d8ef6717c8465341e0d903d7db48b75bccf4e492e92e47e232"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/inputs.py",
+      "bytes": 3980,
+      "sha256": "9f2cc6196e7be3d77aa2edf08265e625c7e9dd227cf15ff2c47fd3708386bd1f"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/loader.py",
+      "bytes": 8252,
+      "sha256": "81363eb962f9053ca91bd5a930135ed25932c2c99b27e00f1d591d78bf270b50"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/model.py",
+      "bytes": 11009,
+      "sha256": "d6cb5cd48b162ebcd5a68d6bc6ec0241f9479c330480a1e224eefb004706b4d8"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/persistence.py",
+      "bytes": 18777,
+      "sha256": "2a9d4e5e970ee61494b2874f0e8b58fc684bf3d255e13ff8eaba35346954c640"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/preflight.py",
+      "bytes": 3529,
+      "sha256": "1c8ba742e90c181240cf4ec52091729e14d4e3d376a4da158e145e3fc0391d4d"
+    },
+    {
+      "path": "tests/he_st_tokens_v001/test_bridge_branches.py",
+      "bytes": 17172,
+      "sha256": "bd91c5b78a419397e544ef07e11362e89f41724dfd62af476dc73a1543c156fc"
+    },
+    {
+      "path": "tests/he_st_tokens_v001/test_contract.py",
+      "bytes": 3924,
+      "sha256": "4cbdeaccae9c8099aa8f5a8124baa723643873988153b17f38a8f07e78e14945"
+    },
+    {
+      "path": "tests/he_st_tokens_v001/test_geometry.py",
+      "bytes": 3565,
+      "sha256": "af4c67248961a793a4eb14fc37f5d53df7ef57e203054d96502d73ea66bd2e0d"
+    },
+    {
+      "path": "tests/he_st_tokens_v001/test_loader.py",
+      "bytes": 7636,
+      "sha256": "508194be5f630c68dd0df0b6d6987ab0d2f96e3f42a20151a7835b732b08cc4f"
+    },
+    {
+      "path": "tests/he_st_tokens_v001/test_model.py",
+      "bytes": 8385,
+      "sha256": "a08bfe9d507d66d240f4af6034895d87cd5fffb725ecdb8ede10ec175e8b9802"
+    },
+    {
+      "path": "tests/he_st_tokens_v001/test_persistence.py",
+      "bytes": 12084,
+      "sha256": "7cc9a74727ddb89aa8db904d4255f9c51392238323b09f671a9b2010bc5475c5"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/core_checks/completion_v001.json",
+      "bytes": 6845,
+      "sha256": "4ac1ecb30fe7a8612fdfe53607eb71f86c4afe9addb5af0542d083d9eb47f234"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/core_checks/execution_failure_001.json",
+      "bytes": 496,
+      "sha256": "641c8d152086ce56b1b1860cc938714cdefc17ed3e41cfbcc4e2b7fe6a9a70a8"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/core_checks/invocation_20261017T043533_374107Z/summary.json",
+      "bytes": 1893,
+      "sha256": "6f7aed03a58ce76dde1b2d3003980b47afc7ea0a381c933c9adcb1a41fc544a7"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/core_checks/invocation_20261017T043533_374107Z/unittest.log",
+      "bytes": 2748,
+      "sha256": "960bb3ad1f09feec340dc645916ab2e561c858e0b7bcfd6994d4694e5485578b"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/core_checks/invocation_20261017T043643_193506Z/summary.json",
+      "bytes": 1893,
+      "sha256": "f94aa768cc64076dbbfc4e140accf683f58cfd471c3251882013229542807d52"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/core_checks/invocation_20261017T043643_193506Z/unittest.log",
+      "bytes": 2748,
+      "sha256": "c2d921d8199db016976465c3540d49a53fac49d41ce865af2f5edae558645ca4"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/core_checks/invocation_20261017T043756_967567Z/summary.json",
+      "bytes": 1894,
+      "sha256": "819fb55a9fff2ded05433d1675e5e2504869886d8408103d718cf39187b9e2e9"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/core_checks/invocation_20261017T043756_967567Z/unittest.log",
+      "bytes": 2918,
+      "sha256": "6db3a105d2528f61e7ac166db041668eff9b7780e9cdfae42a9a95e7a19e33a6"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/core_checks/run_checks_v001.py",
+      "bytes": 2233,
+      "sha256": "a9911559d1c6cdc34498d4a60b4ab10866f9ae255035710b3f71154ec7036a12"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/core_checks/run_checks_v001_pre_path_repair.py",
+      "bytes": 2233,
+      "sha256": "dee1c4d8d92c2d6d8c69e96f1bd29a2f77b28827bef0d75c2a5dffb6197d8232"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/fake_integration/completion.json",
+      "bytes": 5560,
+      "sha256": "430de2cdc3c56f2582b2aeb30648f01c74ab78cee474544b74bb2b07056bceaa"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/fake_integration/run_checks.py",
+      "bytes": 6421,
+      "sha256": "c29bf432fdad36eab9c388a853b5d72fe42ed86e22e76c050490fdcdfc403c86"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/inputs_v001/synthetic_inputs.json",
+      "bytes": 1775,
+      "sha256": "016b9d2f7cc5aafbea339eb34b974d2099a3471964d91a2c8ef4cb9c101843bc"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/inputs_v001/synthetic_inputs.npz",
+      "bytes": 603550,
+      "sha256": "b33659d4eff7ba3faf7a2f05c0a75d3f3c75f2701f64842e513cfe079403c119"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/save_continuation_v012.py",
+      "bytes": 6563,
+      "sha256": "893dac8863d178311ebf74eeccd502c7977b410624a07d392183a91c515fbcc8"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/storage_checks/completion_v001.json",
+      "bytes": 3721,
+      "sha256": "f1a65731b122423703d3101023f470969356723a4c9010d216b29e0ead61d326"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/storage_checks/invocation_001_not_started.txt",
+      "bytes": 455,
+      "sha256": "04c540c2ef89e3fb8b5cd07865b9652d1a87929bc844b5fd8d7a51dc0c59140f"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/storage_checks/unit_invocation_002.log",
+      "bytes": 4068,
+      "sha256": "658787c9ea9098ba828a07cbbed15acbc37315973cca702e8f6d1f9942c52421"
+    },
+    {
+      "path": "work/method_construction_20261016/he_st_tokens_v001/storage_checks/unit_invocation_003.log",
+      "bytes": 552,
+      "sha256": "458233d5f7dca55789bc46ddb91d1ff336085043e8e4cbe986df48110de15dce"
+    }
+  ],
+  "frozen_dependency_pins": [
+    {
+      "path": "src/virtualst/he_st_measure_v001/operator.py",
+      "bytes": 6806,
+      "sha256": "197b2cf16b2321c224d08ec452c9c03dc8d922eb432e5e2d06533edc7bd14f47"
+    },
+    {
+      "path": "src/virtualst/he_st_measure_v001/score.py",
+      "bytes": 4098,
+      "sha256": "e0a2f7c56b925039b625c23914980149d133da7422cb8b1ec90a2e0a8deaab85"
+    },
+    {
+      "path": "coordination/research_hub_20261016/HE_ST_TOKEN_INTEGRATION_SLICE_v001.md",
+      "bytes": 6915,
+      "sha256": "164ac69fb8a60d9417d9008e4f7ca8aa3431ff30e2ef8c81f3a7683dbe08c320"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/token_integration_source_map_v001.json",
+      "bytes": 3403,
+      "sha256": "7a04a3362b653c630088787c702e105f8433bd87406854e730e3517c9b8c7edc"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/token_slice_review_v001.json",
+      "bytes": 1063,
+      "sha256": "4565085c9a07ea9faa9710a819bdb653fb5bf7aad3df0b015dce25deeb3cde58"
+    }
+  ],
+  "git_branch": "main",
+  "git_tip": "5ed96c9bcdd7cb4c6bd3e5e97484aea203f0fbaa",
+  "git_status_snapshot": [
+    " M HANDOFF_N3.md",
+    " M STATE.md",
+    " M coordination/research_hub_20261016/thread_registry.json",
+    " M knowledge/project.json",
+    "?? knowledge/method_construction_20261016/he_st_tokens_v001/",
+    "?? knowledge/research_hub_20261016/native_real_card_metadata_v001.json",
+    "?? src/virtualst/he_st_tokens_v001/",
+    "?? tests/he_st_tokens_v001/"
+  ],
+  "actual_model_constructions": 0,
+  "actual_checkpoint_tensor_loads": 0,
+  "actual_full_backbone_forwards": 0,
+  "actual_native_backwards": 0,
+  "optimizer_updates": 0,
+  "probe01_started": false,
+  "card_source_freeze_complete": false,
+  "next": "After sole-role ACK, finish only unexecuted fake suite, build probe/card/controller, freeze then ONE actual probe"
+}

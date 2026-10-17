@@ -1,0 +1,213 @@
+{
+  "schema": "virtualst.native_real_card_metadata_preparation.v001",
+  "created_utc": "2026-10-17T04:37:25.003084+00:00",
+  "status": "READ_ONLY_PREPARATION_COMPLETE_NOT_A_REAL_CARD_OR_RELEASE",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "delegate": "/root/token_integration_map",
+  "delegate_state": "COMPLETE_STOPPED_FOR_THIS_METADATA_SCOPE",
+  "root_checks": "Historical native and auxiliary role fields, fitting-header panel source/hash, native reader zero/missing contract, empirical coordinate/capture metadata independently read.",
+  "pins": [
+    {
+      "path": "experiments/H_ONLY_ARRANGEMENT_20261017/actual_config_v001.json",
+      "bytes": 87550,
+      "sha256": "61adf05003e6246c9a38c58d4d1901654dc2e3bd42213042c8e851f4bd6bdf1e"
+    },
+    {
+      "path": "experiments/PROJECTIVE_DEVELOPMENT_20261016/config_v001.json",
+      "bytes": 13455,
+      "sha256": "dd68cfb55431bdc2ae8c1a28a0df3f526f7457e297f587fa0622802cf96961ef"
+    },
+    {
+      "path": "knowledge/native_count_contract_20261014.json",
+      "bytes": 36507,
+      "sha256": "07108ca418849d6d7d2ceeda847e0b68821ec9a4d0e4b02c99267f08ea410d58"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/her2st_identity_intake_v007.json",
+      "bytes": 1273,
+      "sha256": "dc027cc02f191aee73b5c42bfb0bbd109c953bf00e6d549fbaa7f2b17b8d9e84"
+    },
+    {
+      "path": "manifests/m1_her2st_geometry_v001.json",
+      "bytes": 295124,
+      "sha256": "e392ab82351c14744384e434d9c8a3d84220ac299a2b3ffadf85da8dd43bc01f"
+    },
+    {
+      "path": "manifests/her2st_cohort_inputs_20260930_v001.json",
+      "bytes": 46750,
+      "sha256": "dbf8744e6dcef58c1293865ad8da4ce6ea7a74c9b338a7427eaecf4878d92951"
+    },
+    {
+      "path": "work/count_development_20261014/run01/panel_before_counts.json",
+      "bytes": 2447,
+      "sha256": "8e714c8c6715f3559d2c46d4c16386759017a4f03dbf55b3da8b0dd3d6dfebbc"
+    },
+    {
+      "path": "src/virtualst/data.py",
+      "bytes": 8307,
+      "sha256": "fb95273be3feb02a1f6f150148cd3a22e760f182ad9ff64d7c6bb065ba55bc67"
+    },
+    {
+      "path": "src/virtualst/cohort.py",
+      "bytes": 15722,
+      "sha256": "2717871936f8a41c587f93a4844030b8bdf5815ab65b1b6158278a38827faa02"
+    },
+    {
+      "path": "src/m1_her2st_encoder.py",
+      "bytes": 7588,
+      "sha256": "34b919ac30ab7bfa5817799d33c29c314416a66b2f3878a1d5e7e341f31c146e"
+    }
+  ],
+  "cases": [
+    {
+      "section": "A1",
+      "reported_patient_label": "A",
+      "isolation_key": "HER2ST_2021_A",
+      "historical_auxiliary_role": "unavailable_coverage",
+      "historical_native_role": "fitting",
+      "selection_rows": 348,
+      "count_rows_available": 346,
+      "selection_missing_count_rows": [
+        "17x14",
+        "18x20"
+      ],
+      "legacy_pitch_pixels": 218.21558797429856,
+      "legacy_rounded_pitch": 218
+    },
+    {
+      "section": "B1",
+      "reported_patient_label": "B",
+      "isolation_key": "HER2ST_2021_B",
+      "historical_auxiliary_role": "fitting",
+      "historical_native_role": "fitting",
+      "selection_rows": 295,
+      "count_rows_available": 295,
+      "selection_missing_count_rows": [],
+      "legacy_pitch_pixels": 289.28961204001195,
+      "legacy_rounded_pitch": 289
+    },
+    {
+      "section": "C1",
+      "reported_patient_label": "C",
+      "isolation_key": "HER2ST_2021_C",
+      "historical_auxiliary_role": "fitting",
+      "historical_native_role": "fitting",
+      "selection_rows": 177,
+      "count_rows_available": 176,
+      "selection_missing_count_rows": [
+        "18x20"
+      ],
+      "legacy_pitch_pixels": 290.6670191129356,
+      "legacy_rounded_pitch": 291
+    },
+    {
+      "section": "D1",
+      "reported_patient_label": "D",
+      "isolation_key": "HER2ST_2021_D",
+      "historical_auxiliary_role": "fitting",
+      "historical_native_role": "fitting",
+      "selection_rows": 309,
+      "count_rows_available": 306,
+      "selection_missing_count_rows": [
+        "17x14",
+        "11x17",
+        "18x20"
+      ],
+      "legacy_pitch_pixels": 291.41772114955535,
+      "legacy_rounded_pitch": 291
+    },
+    {
+      "section": "E1",
+      "reported_patient_label": "E",
+      "isolation_key": "STNET_HER2ST_BC23567",
+      "historical_auxiliary_role": "adaptive_evaluation",
+      "historical_native_role": "adaptive_evaluation",
+      "selection_rows": 587,
+      "count_rows_available": 587,
+      "selection_missing_count_rows": [],
+      "legacy_pitch_pixels": 290.9593294603215,
+      "legacy_rounded_pitch": 291
+    },
+    {
+      "section": "F1",
+      "reported_patient_label": "F",
+      "isolation_key": "STNET_HER2ST_BC23810",
+      "historical_auxiliary_role": "adaptive_evaluation",
+      "historical_native_role": "adaptive_evaluation",
+      "selection_rows": 691,
+      "count_rows_available": 691,
+      "selection_missing_count_rows": [],
+      "legacy_pitch_pixels": 290.8510465857044,
+      "legacy_rounded_pitch": 291
+    },
+    {
+      "section": "G2",
+      "reported_patient_label": "G",
+      "isolation_key": "STNET_HER2ST_BC23903",
+      "historical_auxiliary_role": "adaptive_evaluation",
+      "historical_native_role": "adaptive_evaluation",
+      "selection_rows": 467,
+      "count_rows_available": 467,
+      "selection_missing_count_rows": [],
+      "legacy_pitch_pixels": 290.37558747250097,
+      "legacy_rounded_pitch": 290
+    },
+    {
+      "section": "H1",
+      "reported_patient_label": "H",
+      "isolation_key": "STNET_HER2ST_BC24044",
+      "historical_auxiliary_role": "adaptive_evaluation",
+      "historical_native_role": "adaptive_evaluation",
+      "selection_rows": 613,
+      "count_rows_available": 613,
+      "selection_missing_count_rows": [],
+      "legacy_pitch_pixels": 291.2605625552489,
+      "legacy_rounded_pitch": 291
+    }
+  ],
+  "critical_role_distinction": "304/67/189 are auxiliary ROI-bank counts; not native expression train/validation/evaluation counts. Historical native A-D fit and E-H adaptive score roles, including old A-B fine/C-D coarse, are not a new card.",
+  "validation": "No independent validation existed in those two historical cards. New patient/validation roles must be prospective; all8 cases are adaptive, no untouched confirmation.",
+  "historical_panel": {
+    "n_genes": 128,
+    "n_anchors": 16,
+    "fit_sections": [
+      "A1",
+      "B1",
+      "C1",
+      "D1"
+    ],
+    "seed": 20261014,
+    "policy": "fit-header hash subset with lexical output order; independent anchor hash",
+    "sha256": "8e714c8c6715f3559d2c46d4c16386759017a4f03dbf55b3da8b0dd3d6dfebbc",
+    "new_panel_selected": false,
+    "metadata_only_held_availability_reported": {
+      "E1": 127,
+      "F1": 125,
+      "G2": 126,
+      "H1": 125
+    },
+    "availability_source": "Existing header metadata compared by the read-only delegate; not a numeric RNA read or permission to reselect on held availability."
+  },
+  "native_observation": "Released retained-catalogue captured-count means conditional on source retention/QC, with explicit stored zero versus missing row/column NaN/False; no library offset, CP10k or log1p inversion.",
+  "remaining_assay_limits": [
+    "Paper prevalence threshold10 versus fixed Rmd20; exact release export stage unresolved",
+    "scanner MPP and capture diameter/area unknown",
+    "global donor/block aliases and foundation pretraining overlap unknown"
+  ],
+  "identity_limits": [
+    "E-H share known STNet source images; retain source isolation keys",
+    "HER2ST gene-symbol matrices are not interchangeable with STNet Ensembl exports",
+    "Clinical old F/G/H workbook letters conflict with current image folders; no attribute backfill by letter"
+  ],
+  "geometry_for_new_adapter": [
+    "Use actual selection pixel coordinates, not integer-grid affine centers (reported deviations38.65-67.73px).",
+    "Freeze global disjoint atom/window origin, side, IDs/order, boundary padding/clipping and local/context source boxes. Existing per-spot crops do not define a global atomic partition.",
+    "Compute sparse overlap A with an explicit image-bag denominator/units; context supplies features without adding mass.",
+    "Nominal array pitch200um does not establish a physical capture kernel or finer/cell truth."
+  ],
+  "rights": "Retain existing private-local research/no redistribution boundary and unresolved fixed GitHub per-file rights; no new authorization is granted.",
+  "biological_numeric_arrays_pixels_features_or_weights_decoded": 0,
+  "models_optimizers_or_fits": 0,
+  "real_card_or_data_release": false,
+  "next": "After actual-token interface result, construct a complete global-geometry/native learner adapter and prospective finite matched real card before fitting."
+}

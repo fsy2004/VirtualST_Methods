@@ -266,3 +266,12 @@ For deadline-versus-stall reporting, use the NEW accepted status-only v002 route
 once STATE records acceptance; keep v001 execution unchanged. Actual token APIs
 require their separate Tensor/device/persistence contract, including BOTH local
 and context gradient checks; current CPU64 Tiny interfaces are not CUDA adapters.
+
+
+D215 token probe01 PASS/ALLSTOP: follow he_st_tokens_saved_intake_v001.json and
+completiondac2f881; do not rerun or repin. Probe-bound persistence is not the real
+adapter. Source takes GPU32 head->CPU64 V/core; future count-solver proposal takes
+GPU32 features->CPU64 affine/profile head. Full critical math intake precedes adoption.
+NEW actual HUB007 transfer follows manifests/continuation_20261017_hub_v007.json;
+one successor, same workers/repo; eventcount7/next project review10. Older events
+do not trigger successors. Preserve STOP states and exact pending implementation.

@@ -7,12 +7,12 @@
   "coordination_status": "READY_SUCCESSOR_REGISTERED_PREDECESSOR_STOPPED",
   "launching_thread": "01a144e4-c50e-7713-8be6-eea9fd8787db",
   "method_worker": {
-    "thread_id": "01a14797-dfc3-7260-9c5f-2afb62e71a10",
+    "thread_id": "01a1482b-d9a9-7ec3-b72a-8cc1aa1377b2",
     "host": "local",
-    "title": "VirtualST 方法 V011：H&E 原生表达算法",
+    "title": "VirtualST 方法 V012：真实 token 接入与一次探针",
     "canonical_write_stop": "ACKNOWLEDGED_NO_CANONICAL_WRITE_BY_V008",
     "acknowledgement_utc": "2026-10-16T15:33:23.275081+00:00",
-    "status": "ACTIVE_NEW_ACTUAL_TOKEN_INTERFACE_AND_ONE_SYNTHETIC_PROBE_D213",
+    "status": "COMPLETE_STOPPED_TOKEN_PROBE01_PASS_STANDBY",
     "disjoint_pending_files": [],
     "scope": [
       "knowledge/method_construction_20261016/**",
@@ -60,33 +60,28 @@
     "frozen_completion": "knowledge/method_construction_20261016/completion_v001.json",
     "active_exact_files": [],
     "frozen_comparator_completion": "knowledge/method_construction_20261016/completion_v002.json",
-    "active_exact_prefixes": [
-      "src/virtualst/he_st_tokens_v001/",
-      "tests/he_st_tokens_v001/",
-      "knowledge/method_construction_20261016/he_st_tokens_v001/",
-      "work/method_construction_20261016/he_st_tokens_v001/"
-    ],
+    "active_exact_prefixes": [],
     "frozen_direct_query_completion": "knowledge/method_construction_20261016/direct_query/completion_v001.json",
     "source_patches": "FOUR_FINDINGS_CLOSED_88CHECKS_AND_INDEPENDENT_HUB_RECHECK",
     "production_adapter": "COMPLETE_SOURCE_ONLY_NO_ACTUAL_RELEASE",
-    "predecessor_thread_id": "01a146d1-7c67-72b0-843b-59585c6d1052",
-    "predecessor_source_writes": "ALL_SOURCE_SHARED_WRITES_STOPPED_EXPLICIT_ACK_ALL3DELEGATES_STOPPED",
-    "continuation_receipt": "knowledge/method_construction_20261016/relative_moment_v001/continuation_20261017_method_v011.json",
-    "scoped_handoff": "knowledge/method_construction_20261016/relative_moment_v001/HANDOFF_METHOD_20261017_v011.md",
-    "scoped_handoff_sha256": "23152ddabfee40cf891e45314e67fa5acba2bb0fb90fc4adcf7bb4bf4d8a441f",
-    "registered_utc": "2026-10-17T02:03:53.673301+00:00",
+    "predecessor_thread_id": "01a14797-dfc3-7260-9c5f-2afb62e71a10",
+    "predecessor_source_writes": "ALL_SHARED_WRITES_RUNS_AND_TRANSFER_RECEIPTS_STOPPED_EXPLICIT_FINAL_ACK",
+    "continuation_receipt": "knowledge/method_construction_20261016/he_st_tokens_v001/continuation_20261017_method_v012.json",
+    "scoped_handoff": "knowledge/method_construction_20261016/he_st_tokens_v001/HANDOFF_METHOD_20261017_v012.md",
+    "scoped_handoff_sha256": "1e7cb1774ddc70126dc4ce97acea12eb2303317b35bde28fc32317dc15c3dc88",
+    "registered_utc": "2026-10-17T04:49:28.663214+00:00",
     "frozen_query_pilot_completion": "knowledge/method_construction_20261016/query_pilot_v001/completion_v001.json",
     "hub_intake": "knowledge/research_hub_20261016/query_pilot_intake_v005.json",
     "frozen_cli_fix_completion": "knowledge/method_construction_20261016/query_pilot_v001/cli_fix_v002/completion.json",
     "query_pilot_source_state": "FROZEN_AFTER_CLI_FIX_V002; oldexecutedarchivepreserved",
     "frozen_query_sampling_completion": "knowledge/method_construction_20261016/query_sampling_v001/completion_v001.json",
     "sampling_hub_intake": "knowledge/research_hub_20261016/query_sampling_intake_v007.json",
-    "source_writers": "ALL_STOPPED_EXPLICIT_RECEIPT",
+    "source_writers": "ALL_SOURCE_TEST_WORK_KNOWLEDGE_HELPERS_AND_RUNS_STOPPED",
     "runtime_fix_completion": "knowledge/method_construction_20261016/query_sampling_v001/runtime_fix_v002/completion.json",
     "runtime_fix_hub_intake": "knowledge/research_hub_20261016/sampling_runtime_fix_intake_v001.json",
     "joint_components_completion": "knowledge/method_construction_20261016/query_joint_design_v001/completion_components_v001.json",
     "joint_preparation_completion": "knowledge/method_construction_20261016/query_joint_design_v001/preparation_v002/completion.json",
-    "pending_continuation_event": "METHOD_V011_20261017_OBSERVED_AUTOMATIC_COMPACTION",
+    "pending_continuation_event": "METHOD_V012_20261017_OBSERVED_AUTOMATIC_COMPACTION",
     "source_writer_until_successor_ack": "TRANSFER_COMPLETE_REGISTERED_CHILD_SOLE_METHOD_EXCEPT_ROOT_NUMERICAL_CORE",
     "adaptive_completion": "knowledge/method_construction_20261016/query_adaptive_v002/learning_direct_completion.json",
     "arrangement_source_only_contract": {
@@ -123,7 +118,15 @@
     "he_st_measure_state": "FROZEN_NUMERICAL_PACKET; V001_TIME_STATUS_DEFECT_PRESERVED_AND_REPAIRED_IN_NEW_V002",
     "he_st_status_v002_completion": "knowledge/method_construction_20261016/he_st_measure_status_v002/completion_v001.json",
     "he_st_measure_hub_intake": "knowledge/research_hub_20261016/he_st_measure_source_intake_v001.json",
-    "he_st_token_source_slice": "coordination/research_hub_20261016/HE_ST_TOKEN_INTEGRATION_SLICE_v001.md"
+    "he_st_token_source_slice": "coordination/research_hub_20261016/HE_ST_TOKEN_INTEGRATION_SLICE_v001.md",
+    "frozen_token_prefixes": [
+      "src/virtualst/he_st_tokens_v001/",
+      "tests/he_st_tokens_v001/",
+      "knowledge/method_construction_20261016/he_st_tokens_v001/",
+      "work/method_construction_20261016/he_st_tokens_v001/"
+    ],
+    "token_completion": "knowledge/method_construction_20261016/he_st_tokens_v001/completion_v001.json",
+    "token_completion_sha256": "dac2f881ac81fcb6a9637dc8f479910fffe097d818d214247d481c1363579a40"
   },
   "literature_worker": {
     "thread_id": "01a147d4-99c8-7851-8ae1-423eb625113d",
@@ -169,7 +172,7 @@
     "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_FINAL_IDENTITY_ACK",
     "accepted_utc": "2026-10-17T03:42:12.926206+00:00",
     "decision": "D181",
-    "latest_decision": "D213",
+    "latest_decision": "D215",
     "continuation_receipt": "manifests/continuation_20261017_hub_v006.json",
     "predecessor_thread_id": "01a14784-1d93-74f1-9b5a-ac318438db72",
     "predecessor_canonical_writes": "STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
@@ -311,7 +314,8 @@
   "no_new_automation": true,
   "latest_method_facts": [
     "RedeHist official prediction.py28-31/95-106 supports whole_transcriptome from H-only nuclei/abundance times full scRNA reference; offpanel operation alone is prior art.",
-    "Per-spot anchor curvature is not shared image learner information; global sum J_i^T I_A,i J_i / BAIT needs exact transfer audit, matched PERSIST and imageMLP+NNLS controls."
+    "Per-spot anchor curvature is not shared image learner information; global sum J_i^T I_A,i J_i / BAIT needs exact transfer audit, matched PERSIST and imageMLP+NNLS controls.",
+    "D215 actual-weight synthetic token probe01 PASS and all METHOD/helper runs/writes STOPPED; real efficacy/card still unmeasured/unreleased. Root178pinrows60unique saved-only check PASS."
   ],
   "launching_thread_shared_writes": "STOPPED_AFTER_THIS_REGISTRATION",
   "registered_utc": "2026-10-16T15:34:10.930773+00:00",
@@ -384,23 +388,23 @@
       "status": "FROZEN34PINS_SOURCE_CONTRACT_ACCEPTED"
     }
   ],
-  "last_hub_reconciled_utc": "2026-10-17T04:22:09.013641+00:00",
+  "last_hub_reconciled_utc": "2026-10-17T05:17:47.919130+00:00",
   "latest_private_sync": {
-    "schema": "virtualst.private_sync.v017",
-    "created_utc": "2026-10-17T03:47:34.694727+00:00",
+    "schema": "virtualst.private_sync.v018",
+    "created_utc": "2026-10-17T04:25:02.697313+00:00",
     "status": "VERIFIED_EXACT_COMMIT_TREE_VIA_GIT_DATABASE_API",
     "repository": "fsy2004/VirtualST_Methods",
     "private": true,
-    "commit": "15296ec2c6e330793cc520f0368f31940a1c4480",
-    "tree": "bf9227de680b472ef56ff2da32f1a6ab65c97ad9",
-    "parent": "89b45e32c0706bf32e2f608cd0c4b7da49eaa50d",
-    "file_count": 10,
-    "working_payload_bytes": 671680,
-    "new_unique_blobs_verified": 10,
+    "commit": "5ed96c9bcdd7cb4c6bd3e5e97484aea203f0fbaa",
+    "tree": "5a744aa5c600a413a3b1efb28e286c10917f7e3b",
+    "parent": "15296ec2c6e330793cc520f0368f31940a1c4480",
+    "file_count": 49,
+    "working_payload_bytes": 1011840,
+    "new_unique_blobs_verified": 49,
     "transport": "Exact Git Database objects + forcefalse fast-forward ref; prior HTTPS reset history retained in v008",
     "source": "All uploaded payloads read from immutable local commit objects; active worktree excluded",
-    "remote_tip": "15296ec2c6e330793cc520f0368f31940a1c4480",
-    "remote_tree": "bf9227de680b472ef56ff2da32f1a6ab65c97ad9",
+    "remote_tip": "5ed96c9bcdd7cb4c6bd3e5e97484aea203f0fbaa",
+    "remote_tree": "5a744aa5c600a413a3b1efb28e286c10917f7e3b",
     "force": false
   },
   "hub_role_history": [
@@ -459,7 +463,7 @@
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST 方法研究",
     "kind": "custom_sidebar_section",
-    "verified_items": 35,
+    "verified_items": 36,
     "saved_local_project_registered": false,
     "literature_v002_membership_verified": true,
     "hub_v003_membership_verified": true,
@@ -469,7 +473,8 @@
     "hub_v006_membership_verified": true,
     "method_v011_membership_verified": true,
     "literature_v003_membership_verified": true,
-    "hub_v007_membership_verified": true
+    "hub_v007_membership_verified": true,
+    "method_v012_membership_verified": true
   },
   "literature_role_history": [
     {
@@ -704,19 +709,63 @@
       "actual_payload_source_fit_or_run": false,
       "purpose": "Re-anchor in H&E and ST properties, distinguish method from algorithm and construct own concrete algorithm; no selected mainline.",
       "completion": "knowledge/research_hub_20261016/he_st_paradigm_reconstruction_v001.json"
+    },
+    "/root/native_count_solver_construction": {
+      "requested_model": "gpt-6-astra/ultra",
+      "status": "COMPLETE_STOPPED_PINS_VERIFIED_FULL_ROOT_MATH_INTAKE_PENDING",
+      "scope": [
+        "knowledge/research_hub_20261016/native_solver_count_scale_v001.md",
+        "knowledge/research_hub_20261016/native_solver_count_scale_v001.json",
+        "work/research_hub_20261016/native_solver_count_scale_v001/**"
+      ],
+      "scientific_data_models_or_fits": false,
+      "purpose": "Complete count-scale conditioning and practical solver construction for same native mean, no source overwrite or released real mainline.",
+      "artifact_pins": [
+        {
+          "path": "knowledge/research_hub_20261016/native_solver_count_scale_v001.md",
+          "bytes": 34484,
+          "sha256": "aa21e29f9f02f5c253545590f9cc3638244425f3765bcecb89ee25370f09a7ff"
+        },
+        {
+          "path": "knowledge/research_hub_20261016/native_solver_count_scale_v001.json",
+          "bytes": 17605,
+          "sha256": "5f1330869384cdcce367af58854f3c5d9128d11bcba9edda7223e935c89372f3"
+        }
+      ],
+      "children_status": "curvature_audit_COMPLETE_STOPPED",
+      "no_additional_source_data_model_fit": true
+    },
+    "/root/token_integration_map": {
+      "requested_model": "gpt-6.1-sol/ultra",
+      "status": "COMPLETE_STOPPED_SYNTHETIC_GEOMETRY_PINS_VERIFIED_SOURCE_INTAKE_PENDING",
+      "scope": [
+        "src/virtualst/he_st_native_geometry_v001/",
+        "tests/he_st_native_geometry_v001/",
+        "knowledge/method_construction_20261016/he_st_native_geometry_v001/",
+        "work/method_construction_20261016/he_st_native_geometry_v001/"
+      ],
+      "source_reference": "knowledge/research_hub_20261016/native_real_card_metadata_v001.json",
+      "actual_data_models_or_fits": false,
+      "rule": "Synthetic geometry/accepted SupportOperator only; excludes every active METHOD token file and all frozen source.",
+      "completion": "knowledge/method_construction_20261016/he_st_native_geometry_v001/completion_v001.json",
+      "completion_pin": {
+        "path": "knowledge/method_construction_20261016/he_st_native_geometry_v001/completion_v001.json",
+        "bytes": 10075,
+        "sha256": "08db9dc6f6581bbc2e4eccfd960c493dfdc8358804ef6d7505b4b1e924f99350"
+      },
+      "all_helpers_processes_stopped": true,
+      "root_transfer_intake": "knowledge/research_hub_20261016/he_st_native_geometry_transfer_v001.json"
     }
   },
   "pending_hub_continuation": {
-    "event": "HUB_V006_20261017_OBSERVED_AUTOMATIC_COMPACTION",
-    "receipt": "manifests/continuation_20261017_hub_v006.json",
-    "child_created": true,
-    "predecessor": "01a14784-1d93-74f1-9b5a-ac318438db72",
-    "status": "READY_REGISTERED_PREDECESSOR_FINAL_WRITES_COMPLETE",
+    "event": "HUB_V007_20261017_OBSERVED_AUTOMATIC_COMPACTION",
+    "receipt": "manifests/continuation_20261017_hub_v007.json",
+    "child_created": false,
+    "predecessor": "01a147f2-e8ed-7771-9a60-e5eb09784f73",
+    "status": "HANDOFF_VERIFIED_ALL_WRITERS_STOPPED_READY_TO_CREATE",
     "scientific_job_pending": false,
-    "method_worker_preserved_active": "01a14797-dfc3-7260-9c5f-2afb62e71a10",
-    "literature_worker_preserved_standby": "01a147d4-99c8-7851-8ae1-423eb625113d",
-    "ready_child_thread": "01a147f2-e8ed-7771-9a60-e5eb09784f73",
-    "registered_utc": "2026-10-17T03:42:12.926206+00:00"
+    "method_worker_preserved_stopped": "01a1482b-d9a9-7ec3-b72a-8cc1aa1377b2",
+    "literature_worker_preserved_standby": "01a147d4-99c8-7851-8ae1-423eb625113d"
   },
   "method_role_history": [
     {
@@ -730,6 +779,12 @@
       "status": "STOPPED_ALL_SOURCE_SHARED_WRITES_AFTER_METHOD_V011_ACTUAL_COMPACTION",
       "replaced_by": "01a14797-dfc3-7260-9c5f-2afb62e71a10",
       "receipt": "knowledge/method_construction_20261016/relative_moment_v001/continuation_20261017_method_v011.json"
+    },
+    {
+      "thread_id": "01a14797-dfc3-7260-9c5f-2afb62e71a10",
+      "status": "ALL_SHARED_WRITES_RUNS_AND_TRANSFER_RECEIPTS_STOPPED_EXPLICIT_FINAL_ACK",
+      "replaced_by": "01a1482b-d9a9-7ec3-b72a-8cc1aa1377b2",
+      "receipt": "knowledge/method_construction_20261016/he_st_tokens_v001/continuation_20261017_method_v012.json"
     }
   ],
   "current_scientific_ledger": {
@@ -753,5 +808,20 @@
     "historical_H_only_deployment_FW_separate": 121551,
     "inherited_PCA_objects_separate": 2,
     "checker_and_null_added_fits": 0
+  },
+  "pending_method_continuation": {
+    "event": "METHOD_V012_20261017_OBSERVED_AUTOMATIC_COMPACTION",
+    "predecessor": "01a14797-dfc3-7260-9c5f-2afb62e71a10",
+    "ready_child": "01a1482b-d9a9-7ec3-b72a-8cc1aa1377b2",
+    "status": "TRANSFER_COMPLETE_PREDECESSOR_ALL_STOP_CHILD_ACTIVE",
+    "receipt": "knowledge/method_construction_20261016/he_st_tokens_v001/continuation_20261017_method_v012.json",
+    "source_writes_stopped": true,
+    "all_old_helpers_stopped": true,
+    "actual_probe_started": false,
+    "hub_event_count_unchanged": 6,
+    "child_readonly_recovery_ack_received": true,
+    "registered_utc": "2026-10-17T04:49:28.663214+00:00",
+    "final_receipt_sha256": "18888913a53bc31dba8119ed852a43357f2f14056bdc3fddbe25a575cb6384a1",
+    "activated_utc": "2026-10-17T04:51:17.844525+00:00"
   }
 }

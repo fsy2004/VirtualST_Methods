@@ -4,14 +4,16 @@ Develop a substantial, reproducible improvement in H&E-to-spatial gene expressio
 using public existing data and rented computation. Known methods are eligible
 starting points. Final scientific mainline remains the user's decision.
 
-## Current research entry / D213, PLAN7.1, 2026-10-17
+## Current research entry / D215, PLAN7.2, 2026-10-17
 
 The native-expression source and ONE constructed packet are complete, with
 independent numerical and saved-metric checks. Both unpooled image learners fit
 the expected pixel law; GEM has no advantage over matched BP and remains
 nonstationary. A separate status-only wrapper repairs deadline/history reporting.
-The current slice checks actual Kaiko tokens, gradients, H-only reload and
-resources using synthetic inputs and zero optimizer updates. Distinguish
+One actual-weight token/native-score probe passed with synthetic inputs and zero
+optimizer updates. Global image-bag geometry passed14synthetic checks; complete
+count-scale solver mathematics is pending independent intake. Next is a global
+native learner and a separately prospective real card. Distinguish
 implementation, finite optimization, representation and task/measurement limits.
 The current evidence does not establish a stable large H&E-to-expression gain.
 

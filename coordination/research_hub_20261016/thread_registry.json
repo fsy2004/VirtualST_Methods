@@ -463,21 +463,21 @@
   ],
   "last_hub_reconciled_utc": "2026-10-17T16:41:38.326625+00:00",
   "latest_private_sync": {
-    "schema": "virtualst.private_sync.v023",
-    "created_utc": "2026-10-17T14:47:26.735087+00:00",
+    "schema": "virtualst.private_sync.v027",
+    "created_utc": "2026-10-17T16:46:57.021833+00:00",
     "status": "VERIFIED_EXACT_COMMIT_TREE_VIA_GIT_DATABASE_API",
     "repository": "fsy2004/VirtualST_Methods",
     "private": true,
-    "commit": "ffab6268d9602a2364d882ab8d2372f6fd268e22",
-    "tree": "71d34727a80feb6e410613f75a54092a6336e9e9",
-    "parent": "a59b0da50e35203180eb77faffeab5acc9753dd8",
-    "file_count": 45,
-    "working_payload_bytes": 3102260,
-    "new_unique_blobs_verified": 45,
+    "commit": "448db79f788b99d2e8b8f9123674eb839ef0d31e",
+    "tree": "7d036c324b6f15f7ad35cc6918964836c45d2d4f",
+    "parent": "b860e9b9474c26525e093413e5034013a2cc2000",
+    "file_count": 56,
+    "working_payload_bytes": 1398625,
+    "new_unique_blobs_verified": 56,
     "transport": "Exact Git Database objects + forcefalse fast-forward ref; prior HTTPS reset history retained in v008",
     "source": "All uploaded payloads read from immutable local commit objects; active worktree excluded",
-    "remote_tip": "ffab6268d9602a2364d882ab8d2372f6fd268e22",
-    "remote_tree": "71d34727a80feb6e410613f75a54092a6336e9e9",
+    "remote_tip": "448db79f788b99d2e8b8f9123674eb839ef0d31e",
+    "remote_tree": "7d036c324b6f15f7ad35cc6918964836c45d2d4f",
     "force": false
   },
   "hub_role_history": [
@@ -1037,7 +1037,7 @@
     },
     "fusion_safe_deploy_v001": {
       "task": "/root/fusion_safe_deploy",
-      "status": "ACTIVE_SCOPED_STDLIB_SCRIPT_ONLY",
+      "status": "COMPLETE_STOPPED",
       "requested_model": "gpt-6.1-sol",
       "requested_reasoning_effort": "ultra",
       "paths": [
@@ -1045,7 +1045,9 @@
         "work/research_hub_20261016/fusion_safe_deploy_check_v001.json",
         "work/research_hub_20261016/fusion_safe_deploy_fixture_v001/"
       ],
-      "server_network_credential_or_scientific_activity": false
+      "server_network_credential_or_scientific_activity": false,
+      "script_sha256": "2724359dff13c32d4ed241fca7fe7b24aaddbce3f7a02510d0bf0c928806d7aa",
+      "actual_archive_check": "PASS197source20payload; Windows constructed extraction only; actual Linux branch next"
     }
   },
   "pending_hub_continuation": {
@@ -1309,7 +1311,19 @@
         "AdamW_committed": 25
       },
       "legacy_fitted_object_and_update_semantics_preserved_separate": true
-    }
+    },
+    "fusion_native_v001": {
+      "invocations": 1,
+      "neural_fits": 27,
+      "selected_states": 3,
+      "reference_bank_constructions": 27,
+      "training_posterior_objects": 16,
+      "optimizer_attempts": 679,
+      "optimizer_executed": 679,
+      "optimizer_committed": 672
+    },
+    "recent_invocation_count_after_fusion": 14,
+    "lifetime_total": "UNKNOWN"
   },
   "pending_method_continuation": {
     "status": "TRANSFERRED_PREDECESSOR_FINAL_STOPPED",
@@ -1437,7 +1451,7 @@
     "primary_mean_reduction_percent": 45.13660836396127,
     "BP_mean_reduction_percent": 40.047133519289055
   },
-  "next_user_choice": "FUSION_DEVELOPMENT_ACCEPTED_D234_EXECUTE_WITH_SERVER_AUTHORIZATION",
+  "next_user_choice": "FAILED_FUSION_SCREEN_PRESERVED; CHANGED_CONSTRUCTION_BEFORE_ANY_NEW_SCIENTIFIC_CARD",
   "D234_user_authorization": {
     "accepted_development_direction": "selective_ABCD_fusion",
     "server_validation": true,
@@ -1457,5 +1471,24 @@
       "work/research_hub_20261016/fusion_*"
     ],
     "old_source_edits": false
+  },
+  "current_fusion_native_v001": {
+    "status": "COMPLETE_INDEPENDENT_SAVED_VERIFIED_BELOW_MINIMUM",
+    "card_id": "36ce1d6f6df320ddffeb95a46eeb86e6ec55905950ae50381adb351754c9fc34",
+    "source_digest": "47d17c6cfd949a6645f0286b72c19b2c699d8afc2c29b411b9f3bca771ed1d23",
+    "supervisor_pid": null,
+    "child_pid": null,
+    "actual_scientific_invocations": 1,
+    "invocation": "knowledge/research_hub_20261016/fusion_actual_invocation_v001.json",
+    "source_write_enabled": false,
+    "current_scientific_process": null,
+    "result": "knowledge/research_hub_20261016/fusion_actual_result_v001.json",
+    "primary_mean_reduction_percent": -7.846979543097916,
+    "actual_fits": 27,
+    "selected_states": 3,
+    "optimizer_attempts": 679,
+    "optimizer_executed": 679,
+    "optimizer_committed": 672,
+    "no_retry": true
   }
 }

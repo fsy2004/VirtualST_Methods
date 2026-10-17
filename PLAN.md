@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version8.00 / 2026-10-17 / D234. D211 whole-project reanchor retained.
+Version8.01 / 2026-10-18 / D238. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
 Current hub V012 01a14ab8-1a8f-7990-ba75-9ca31abfd19f; predecessor shared/Git/server writes STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
@@ -148,6 +148,8 @@ Same8HER2ST cases are adaptive engineering material, not fresh confirmation.
 
 ## L3 — Current D234 queue; retained D230 evidence snapshot
 
+D238 actual status: first fusion card36ce1d6f/source47d17c6c COMPLETE/independently saved-verified, primary -7.8469795431% BELOW_MINIMUM. All27 fits time-capped; final direct/reference/full commits31/19/8, gamma0/0/.1. No process remains and this card/output is closed. Result fusion_actual_result_v001.json; interpretation fusion_interpretation_v001.md. Next substantial changed training/representation/selection construction from saved cost/curve evidence, before any NEW prospective scientific card. No cap/step/rank/seed rescue or broad validation of this failed version; final scientific mainline remains user-owned.
+
 D230 / PLAN7.17 / 2026-10-17: BOTH finite server micros are COMPLETE and
 independently saved-artifact VERIFIED. No scientific process or installer remains.
 D230 historical choice was discussion before experiments. D234 now authorizes
@@ -186,7 +188,7 @@ recent invocations13, lifetime total UNKNOWN.
    exact integration/theory intake/card/transport/release/run/checker/canonical/Git.
 2. No old card/output/source is reopened. Actual science starts only after its NEW
    prospective freeze, inside the current user authorization. Final claims unfrozen.
-3. Existing source/real-result evidence and review10/next15 are retained. No new
+3. D238 first fusion finite validation and independent saved verification are COMPLETE with failed primary. Preserve exact negative result; next changed construction follows the boundary above. Existing source/real-result evidence and review10/next15 are retained. No new
    compaction event is inferred from reading older transfers.
 
 Exact receipts, environment, stopped roles and output paths are in STATE/HANDOFF_N3.

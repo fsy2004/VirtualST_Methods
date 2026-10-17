@@ -506,3 +506,8 @@ tools/research_hub_20261016/fusion_native_io_v001.py -text
 tools/research_hub_20261016/run_fusion_native_v001.py -text
 tools/research_hub_20261016/verify_fusion_native_v001.py -text
 tests/research_hub_20261016/fusion_native_v001/** -text
+
+# D238 keep task-owned transport and saved-intake source bytes exact.
+tools/research_hub_20261016/deploy_fusion_delta_v001.py -text
+tools/research_hub_20261016/launch_fusion_native_v001.py -text
+tools/research_hub_20261016/intake_fusion_saved_v001.py -text

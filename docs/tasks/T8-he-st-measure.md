@@ -1,3 +1,10 @@
+# T8 - Accepted fusion and finite native screens
+
+Status: FUSION_NATIVE_V001_COMPLETE_VERIFIED_BELOW_MINIMUM / D238 / PLAN8.01.
+One actual card36ce1d6f/source47d17c6c completed under D234. Fixed full/direct primary -7.8469795431%;27time-capped neural fits,3states/12predictions/4once-heldreads,679attempted=executed and672committed; final31/19/8 updates. Supervisor1233.086s PASS/allcaps respected; both server saved checker and root saved-array arithmetic PASS. All processes/source writers stopped. Result knowledge/research_hub_20261016/fusion_actual_result_v001.json and fusion_interpretation_v001.md. No retry/cap rescue/broader validation; next changed substantial training/representation/selection construction. Preserve finalmainline choice and old adverse results.
+
+## Historical D231 status (superseded by accepted D234 fusion)
+
 # T8 - Native execution and finite real screens
 
 Status: BOTH_REAL_MICROS_COMPLETE_VERIFIED_DIRECTION_DISCUSSION / D231 / PLAN7.17.

@@ -3294,3 +3294,11 @@ D235 HUB011 finalregistration: READY solehub V012 01a14ab8-1a8f-7990-ba75-9ca31a
 ## D236 / 2026-10-18 / Final fusion source independently accepted
 
 D236 / HUB V012 / 2026-10-17T16:44:32.133835+00:00: Final-source fused_native_v001 accepted after ONE independent production literal PASS:27 invented fits/54 attempted=executed=committed updates,3 H-only exports/reloads,12 predictions/4 truths,5 strict panels.14 current+20 evidence pins exact. No scientific call or original scientific RNA read. Source intake knowledge/research_hub_20261016/fusion_source_intake_v001.json. Next inspected private source sync, new prospective finite server card and ONE actual invocation under D234.
+
+## D237 / 2026-10-18 / First finite fusion server invocation
+
+D237 / HUB V012 / 2026-10-17T16:52:25.475353+00:00: NEW fusion card36ce1d6f/source47d17c6c,197 local/server pins exact; actual invocation ONCE, supervisor10990/child10991 RUNNING. Source frozen. Follow owned process/events through terminal; NEVER relaunch. Output work/research_hub_20261016/fusion_native_server_v001/run01/output on same server task root. D234 finite caps/primary unchanged; fits/outcomes pending.
+
+## D238 / 2026-10-18 / First fusion actual screen fails, independently verified
+
+D238 / HUB V012 / 2026-10-17T17:14:50.901007+00:00: First actual fusion micro COMPLETE/independently saved-verified. Fixed primary -7.8469795431% BELOW_MINIMUM; E1+8.726%,F1-13.224%,G2-13.253%,H1-13.636%.27time-capped fits/3states/12pred/4once-heldreads;679attempted=executed,672committed; finalupdates31/19/8; gamma0/0/.1. Supervisor1233.086s PASS, all caps respected; owned10990/10991 terminal. Result knowledge/research_hub_20261016/fusion_actual_result_v001.json. No retry/cap rescue/broader validation. Next changed training/representation/selection construction from saved evidence; finalmainline unfrozen.

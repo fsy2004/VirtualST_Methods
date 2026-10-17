@@ -1,3 +1,34 @@
+D236 / HUB V012 / 2026-10-17T16:44:32.133835+00:00: Final-source fused_native_v001 accepted after ONE independent production literal PASS:27 invented fits/54 attempted=executed=committed updates,3 H-only exports/reloads,12 predictions/4 truths,5 strict panels.14 current+20 evidence pins exact. No scientific call or original scientific RNA read. Source intake knowledge/research_hub_20261016/fusion_source_intake_v001.json. Next inspected private source sync, new prospective finite server card and ONE actual invocation under D234.
+
+HUB011 FINAL REGISTRATION / 2026-10-17T16:41:38.326625+00:00
+READY solehub V012 01a14ab8-1a8f-7990-ba75-9ca31abfd19f; predecessorV011 01a14a55-e797-76e3-9339-a7566069ee24
+ALL shared/canonical/index/Git/server writes STOPPED after this final registration.
+METHODV014 FINALSTOP/rootintegrationpending and LITV003 complete/standby unchanged.
+Sidebar43/childmembership verified; same sole repo/PLAN8.00/D234serverauthorization.
+Count11/projectreview10complete/next15. Exact source and methodcompletion pins
+unchanged. No fusion scientificjob/invocation. Next final-source productionliteral,
+acceptance/private sync/new finite actualserver card/run/checker; no newapproval.
+All D234 source/records remain dirty/uncommitted at HEADb860e9b9474c26525e093413e5034013a2cc2000.
+Receipt manifests/continuation_20261018_hub_v011.json; successor owns next implementation/integration/Git/server actions.
+
+D235 / Actual ROOT HUB011 / 2026-10-17T16:35:10.175974+00:00: ONE successor preparing; count11,
+review10complete/next15. D234 fusion/server authorization retained. METHODV014
+FINALCOMPLETE_STOPPED; finalcompletion_v002 SHA bf16401e... source7/pins14/evidence20
+exact verified, P2deadlinefix+ONEregressionPASS. Finalsource rootproductionliteral
+NEXT; acceptancepending, no fusionactualinvocation. SameLITV003complete/standby.
+Current handoff HANDOFF_N3.md supersedes historical active/incomplete paragraphs.
+Receipt manifests/continuation_20261018_hub_v011.json. No new science/serverjob.
+
+METHODV014 sole source writer 01a14a9e-50fd-7431-a7f2-5750b82d546f ACTIVE in4NEWprefixes;
+V013 finalALLSTOP receipt c705b754496019dadc1ab6b0798de7843dd3e145e3ff6d831380a5bddde8c762
+verified. Gate/persistence/roundtrip finishing; rootactualjob0 untilcomplete source.
+
+D234 / HUB011 / PLAN8.00: user accepts selective A/B/C/D fusion development and
+authorizes proceeding, supplied-server validation and deeper primary literature/
+theory. New source slice FUSION_SOURCE_SLICE_v001.md; METHODV013 and LITV003
+resume only their NEW disjoint scopes. Root owns integration/real release/Git.
+No new scientific invocation yet. Prior results immutable; final claims unfrozen.
+
 D233 / HUB011 / PLAN7.19 / 2026-10-17: user asks to combine A/B/C/D with
 tradeoffs. Unified mean-anchored count model, native support operator, optional
 fully gated fitting-only reference, and patient-risk capacity learning derived at

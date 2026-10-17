@@ -1,0 +1,128 @@
+{
+  "schema": "virtualst.fusion.source_qa.v012",
+  "created_utc": "2026-10-17T15:57:42.288248+00:00",
+  "status": "PASS_BOUNDED_SOURCE_DOCUMENTATION_ONLY",
+  "owner": "01a147d4-99c8-7851-8ae1-423eb625113d",
+  "focal_studies": 11,
+  "metadata_only_ancestry": 1,
+  "deduplicated_study_records": 12,
+  "focal_titles": [
+    "Scalable Generation of Spatial Transcriptomics from Histology Images via Whole-Slide Flow Matching",
+    "Diffusion Generative Modeling for Spatially Resolved Gene Expression Inference from Histology Images",
+    "Program-space Diffusion for Morphology-to-Transcriptomics Prediction",
+    "Spatially Resolved Gene Expression Prediction from H&E Histology Images via Bi-modal Contrastive Learning",
+    "A visual\u2013omics foundation model to bridge histopathology with spatial transcriptomics",
+    "BRIDGE: A Multi-organ Histo-ST Foundation Model Enables Virtual Spatial Transcriptomics for Enhanced Few-shot Cancer Diagnosis",
+    "Bilevel Programming for Hyperparameter Optimization and Meta-Learning",
+    "On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation",
+    "Inferring super-resolution tissue architecture by integrating spatial transcriptomics with histology",
+    "Variational inference for probabilistic Poisson PCA",
+    "A View of the EM Algorithm that Justifies Incremental, Sparse, and Other Variants"
+  ],
+  "ledger_rows": {
+    "generative": 4,
+    "reference": 60,
+    "risk": 2,
+    "root": 4
+  },
+  "delegate_output_pins": [
+    {
+      "path": "knowledge/cross_domain_20261016/v012_fusion/generative_methods.md",
+      "bytes": 13542,
+      "sha256": "e5640b6e7edee902a149e1de176f7a9cdecc928ad46b28e4b61af0912cc31734"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v012_fusion/generative_sources.jsonl",
+      "bytes": 33500,
+      "sha256": "0692e66d05bebb9257ebd4991068b9c0163f5124314056de04fc77cf7c2f2779"
+    },
+    {
+      "path": "knowledge/cross_domain_20261016/v012_fusion/reference_methods.md",
+      "bytes": 17250,
+      "sha256": "7034c69e835ca486c06272d76abf648460baaabe752bc47bbea7ef65f523e006"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v012_fusion/reference_sources.jsonl",
+      "bytes": 53325,
+      "sha256": "4326275ef67f9d63a722d9ac7f5b616afcac9eebf46beee9dbab311361a01736"
+    },
+    {
+      "path": "knowledge/cross_domain_20261016/v012_fusion/risk_learning.md",
+      "bytes": 11837,
+      "sha256": "cfc70734c64e1081d8c754da0d7ceecb46c883147f58701d8a01cdc2e31aaa28"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v012_fusion/risk_sources.jsonl",
+      "bytes": 11065,
+      "sha256": "48c79b703645236be7b6244e027d7775ca069e365085005072c11632358227ed"
+    }
+  ],
+  "checks": [
+    "All supplied MD/JSONL final pins match",
+    "JSONL parses with explicit UTF-8; 12 unique sourceIDs/11 focal studies",
+    "Parent read all5MDs; explicit original theory equation/page checks and delegated source QA",
+    "Program-space/PSSD and BRIDGE homonyms separated",
+    "Formal/preprint versions deduplicated; Program-space camera-ready text match recorded",
+    "Parent corrected log-loading rank versus count covariance rank and fitted-model mean wording before final seal",
+    "Current role/prefixes and ignored cache locations verified",
+    "Reading index and prior v011 manifest unchanged"
+  ],
+  "equation_qa": {
+    "parent": "Neal-Hinton pp2-5 original pixels; PLN pp8/13 original pixels and pp6-9/13-14 text",
+    "delegated": "STFlow algorithms/equations, STEM Gaussian diffusion, Program-space Eqs1-9, BLEEP Algorithm1, OmiCLIP Eq16, F18/CT10 equations as detailed in ledgers",
+    "extraction_limits": "Neal-Hinton text CMap garbled; selected rendered pages used; CT10 initial missing symbols rerendered with existing pdftocairo"
+  },
+  "frozen_controls": [
+    {
+      "path": "knowledge/reading_index.jsonl",
+      "bytes": 590103,
+      "sha256": "c6d0a273c3d4e020f4384865c6a2b3a142c50b777c966edd14215970d8a98fb9"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v011_native_micro/packet_manifest.json",
+      "bytes": 2745,
+      "sha256": "d2dfedb0d2c261a36d190c8620a2c9a194f886ab444358bcd7b87e2eef7e2e5e"
+    },
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "bytes": 32877,
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69"
+    }
+  ],
+  "source_control_snapshots": [
+    {
+      "path": "PLAN.md",
+      "bytes": 15437,
+      "sha256": "f4cb1e2f9534c138e5c30e7cb73356d1181aac43fb2ffe0bcdb90a3c75948d10"
+    },
+    {
+      "path": "coordination/research_hub_20261016/FUSION_SOURCE_SLICE_v001.md",
+      "bytes": 6973,
+      "sha256": "e15bbd8139cc97b8d9281915fa086cc18de8a292a2ca9044e1e52d9ef3a099de"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/abcd_fusion_construction_v001.md",
+      "bytes": 10378,
+      "sha256": "fe87839380c48fa5a076e5359b9394088c214e866c58d5d560b43fe17a18ad97"
+    },
+    {
+      "path": "knowledge/model_policy.json",
+      "bytes": 1989,
+      "sha256": "9a928fd6d552eced182267a14ef5d0661d8afc7095c1a3bb4ace58ee853adaea"
+    }
+  ],
+  "mutable_root_source_warning": "Control pins identify as-read source; root owns later plan/integration changes",
+  "scientific_fits_runs_tests": 0,
+  "author_models_imported_executed": false,
+  "no_recursive_biological_pointer_hashing": true,
+  "proof_of_novelty_or_utility": false,
+  "independent_count_bound_check": "Root critical helper, separate scope; not a numerical/model proof by this literature role",
+  "source_limits": [
+    "AitchisonHo1989 full text unavailable/ancestry only",
+    "BRIDGE mainbody/PDF blocked; selected indexed body and actual official code depth separated",
+    "Program-space no code/supplement linked",
+    "STEM released variance/selection defaults differ from paper description",
+    "Several paper-time code/config identities and patient aliases/pretraining overlap remain unverified",
+    "Exact permissive rights not inferred from public access or API null licence"
+  ]
+}

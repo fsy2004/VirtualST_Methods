@@ -1,8 +1,8 @@
 # VirtualST research plan
 
-Version7.19 / 2026-10-17 / D233. D211 whole-project reanchor retained.
+Version8.00 / 2026-10-17 / D234. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
-Current hub V011 01a14a55-e797-76e3-9339-a7566069ee24; predecessor shared/Git/server writes STOPPED.
+Current hub V012 01a14ab8-1a8f-7990-ba75-9ca31abfd19f; predecessor shared/Git/server writes STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English project records. Routine gpt-6.1-sol/ultra;
 key innovation only gpt-6-astra/ultra; no fallback/runtime attestation.
@@ -46,7 +46,34 @@ from a failing oracle. A failed frozen-feature head cannot establish absent H si
 Do not rescue old candidates with more steps/rank/data/caps or rewrite old outcomes.
 Correct a concrete issue in a NEW version and charge all fitting work.
 
-## L2 — Current proposed model and algorithm
+## L2 — Accepted fusion development direction / D234
+
+User now explicitly authorizes proceeding with selective A/B/C/D fusion, supplied-
+server validation and primary literature/theory work. Final scientific claims and
+confirmation remain unfrozen; the development direction is selected.
+Construction: knowledge/research_hub_20261016/abcd_fusion_construction_v001.md.
+Source slice: coordination/research_hub_20261016/FUSION_SOURCE_SLICE_v001.md.
+
+A positive H-conditioned mean with fully gated fitting-only reference corrections
+and bounded correlated lognormal loadings gives model E[Y|H,R]=W*m. B initially
+retains fixed same-protocol native support. D chooses a few strengths by other-
+fitting-patient predictive risk; mean rawMSE is direct, joint likelihood auxiliary.
+The completed Jensen/allocation Gaussian lower bound is derived against original theory.
+No arbitrary assay/fine-resolution claim or target-RNA deployment input.
+
+1. Reconcile closest original generative/retrieval/PLN/variational/bilevel sources
+   and explicit changed mechanism; write bounded evidence and assumption records.
+2. Build NEW fused_native_v001 source and essential constructed behavior checks;
+   integrate an independent literal new-input reload/prediction roundtrip.
+3. Inspect current supplied-server runtime/resources and retained inputs read-only.
+   Freeze a NEW finite source/config/panel/patient/support/card/output before fitting.
+4. Run necessary actual minimal validation under direct D234 server authorization;
+   preserve all prior source/outcomes. Charge all inner/final fits and real decoding.
+   A frozen-backbone first micro is explicitly narrower than full pixel adaptation.
+5. Independently verify saved outputs, report all case/risk/cost and limitations;
+   distinguish interface, optimization, family, information and assay explanations.
+
+## Preserved native implementation / historical D230 evidence
 
 Full derivation: knowledge/research_hub_20261016/he_st_paradigm_reconstruction_v001.md.
 Root intake: knowledge/research_hub_20261016/he_st_reanchor_intake_v001.json.
@@ -119,12 +146,12 @@ costs. Exact comparator/score/weights and success bands were fixed by the two fi
 three-arm cards; future changed studies require their own prospective contracts; no retrospective bar, selected-gene gain or cross-metric conversion.
 Same8HER2ST cases are adaptive engineering material, not fresh confirmation.
 
-## L3 — Exact current queue and ownership
+## L3 — Current D234 queue; retained D230 evidence snapshot
 
 D230 / PLAN7.17 / 2026-10-17: BOTH finite server micros are COMPLETE and
 independently saved-artifact VERIFIED. No scientific process or installer remains.
-Latest direct user choice: discuss overall method direction BEFORE arranging the
-next experiment. No new experiment, configuration, fit, sweep or source slice is queued.
+D230 historical choice was discussion before experiments. D234 now authorizes
+accepted fusion construction and necessary supplied-server validation.
 
 The NEW v002 fixed primary observed-vs-frozen mean case-relative raw-MSE reduction
 is +45.1366084% (four improvements); planned profile-BP contrast +40.0471335%.
@@ -153,18 +180,14 @@ pretraining limits remain. New two-micro ledger:2 invocations/6 selected models/
 2 shared means/26 returned and25 committed AdamW, separate from legacy11/56/1940;
 recent invocations13, lifetime total UNKNOWN.
 
-1. Seal v002 stopped source, independent verification, result and exact small server
-   controls; inspect final diff/sensitive scope and complete private synchronization.
-2. D233: user asks to fuse A/B/C/D with tradeoffs. Unified proposed construction:
-   A mean-anchored joint count model; B fixed same-protocol support operator;
-   C fully gated optional reference embedding/correction; D low-dimensional
-   patient-risk capacity selection. Cross-assay/fine-resolution expansion deferred.
-   Derivation: knowledge/research_hub_20261016/abcd_fusion_construction_v001.md.
-   Final mainline unselected; conceptual construction only, no next source/card/run.
-3. NO next experiment/configuration/source dispatch now. After user direction choice,
-   derive the full method and strongest informative comparison before experimental design.
-4. Actual HUB010: complete due project review10 and verified one-successor handoff;
-   preserve METHODV013/LITV003 and discussion-first queue. No duplicate HUB009 child.
+1. D234 supersedes discussion-only D230-D233 queue: execute the accepted fused
+   development plan above without repeated ordinary approval. METHODV014 completed/stopped its four
+   NEW fused_native_v001 prefixes; LITV003 owns NEW v012_fusion evidence. Root owns
+   exact integration/theory intake/card/transport/release/run/checker/canonical/Git.
+2. No old card/output/source is reopened. Actual science starts only after its NEW
+   prospective freeze, inside the current user authorization. Final claims unfrozen.
+3. Existing source/real-result evidence and review10/next15 are retained. No new
+   compaction event is inferred from reading older transfers.
 
 Exact receipts, environment, stopped roles and output paths are in STATE/HANDOFF_N3.
 Previous D227-D229 running/construction paragraphs are historical in DECISIONS and
@@ -194,3 +217,10 @@ server tasks, final mainline, public release/contact and background automation k
 their existing authorization boundaries. No global-memory write is requested.
 Preserve raw inputs, failures, unrelated dirty work and restricted papers/weights;
 keep scientific payloads outside Git. Current tip comes from Git/API/sync receipt.
+
+D235 actual HUB011: count11, review10complete/next15. Final METHODV014 completion_v002
+is stopped/accepted after one final-source production literal27fits/3exports/12pred/4truth PASS (D236). Source intake fusion_source_intake_v001.json. Next private sync/new prospective server card/one actual finite run.
+Single successor via manifests/continuation_20261018_hub_v011.json. No actual
+fusion invocation yet. D234 authorization and protocolv002 retained.
+
+D235 HUB011 finalregistration: READY solehub V012 01a14ab8-1a8f-7990-ba75-9ca31abfd19f; predecessorV011 ALLshared/index/Git/serverwritesSTOPPED. Same stoppedworkerIDs, sidebar43/childmembership verified. Finalsource literal and actualserver queue retained.

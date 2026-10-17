@@ -1,6 +1,6 @@
 # VirtualST operating rules
 
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a14a55-e797-76e3-9339-a7566069ee24 under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a14ab8-1a8f-7990-ba75-9ca31abfd19f under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
 
 ## Recover the mainline
 
@@ -332,3 +332,5 @@ queued. Actual HUB010 count10/projectreview10complete/next15; one successor via
 manifests/continuation_20261017_hub_v010.json, same repo and stopped worker roles.
 
 D231 HUB010 finalregistration: solehub V011 01a14a55-e797-76e3-9339-a7566069ee24; V010 01a149d3-686d-7ab1-9e29-80b4d459ae5c allshared/index/Git/serverwritesSTOPPED. ExistingworkerIDs unchanged; no experiments queued.
+
+D235 HUB011 finalregistration: solehub V012 01a14ab8-1a8f-7990-ba75-9ca31abfd19f; predecessorV011 01a14a55-e797-76e3-9339-a7566069ee24 ALLshared/index/Git/serverwritesSTOPPED. Same stopped METHODV014/LITV003 preserved; finalsource productionliteral then finite servervalidation under D234. Count11/review10complete/next15; receipt manifests/continuation_20261018_hub_v011.json.

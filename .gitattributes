@@ -498,3 +498,11 @@ tools/research_hub_20261016/verify_native_micro_v001.py -text
 tools/research_hub_20261016/verify_native_micro_v002.py -text
 tests/research_hub_20261016/native_micro_verifier_v001/** -text
 tests/research_hub_20261016/native_micro_verifier_v002/** -text
+
+# D234 preserve exact new fused-source, IO and saved-checker byte pins.
+src/virtualst/fused_native_v001/** -text
+tests/fused_native_v001/** -text
+tools/research_hub_20261016/fusion_native_io_v001.py -text
+tools/research_hub_20261016/run_fusion_native_v001.py -text
+tools/research_hub_20261016/verify_fusion_native_v001.py -text
+tests/research_hub_20261016/fusion_native_v001/** -text

@@ -1,0 +1,401 @@
+{
+  "schema": "virtualst.fused_native_v001.method_completion.v1",
+  "created_utc": "2026-10-17T16:29:30.494420+00:00",
+  "status": "COMPLETE_STOPPED",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "method_thread": "01a14a9e-50fd-7431-a7f2-5750b82d546f",
+  "hub_thread": "01a14a55-e797-76e3-9339-a7566069ee24",
+  "authority": "D234/PLAN8; both final hub registration ACK and V013 all-source final STOP consumed before writes",
+  "scope": [
+    "src/virtualst/fused_native_v001/",
+    "tests/fused_native_v001/",
+    "knowledge/method_construction_20261016/fused_native_v001/",
+    "work/method_construction_20261016/fused_native_v001/"
+  ],
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning_effort": "ultra",
+  "runtime_attestation": "unavailable; requested configuration only",
+  "implementation_complete": true,
+  "hub_acceptance": "PENDING_ROOT_INDEPENDENT_LITERAL_INTEGRATION",
+  "source_pins": [
+    {
+      "path": "src/virtualst/fused_native_v001/__init__.py",
+      "bytes": 221,
+      "sha256": "d409167e6c0770f14d370073e5ec8297e2df92a8afcc46740a8e409d05689a2d"
+    },
+    {
+      "path": "src/virtualst/fused_native_v001/contracts.py",
+      "bytes": 9747,
+      "sha256": "9b5ef6a039e6b61f62e2f37efbf430cf43efb67ab0193678135cbca2f6e68647"
+    },
+    {
+      "path": "src/virtualst/fused_native_v001/joint.py",
+      "bytes": 8284,
+      "sha256": "bfa66584e60b1557f8cd83a62a559b4f87f914aec6d73ee548674e560a6782ba"
+    },
+    {
+      "path": "src/virtualst/fused_native_v001/model.py",
+      "bytes": 18599,
+      "sha256": "c6052b085c01980d9e67f4d80fd7deca9b2bcee046bb15e2de63f45453462d8c"
+    },
+    {
+      "path": "src/virtualst/fused_native_v001/persistence.py",
+      "bytes": 26661,
+      "sha256": "8f97fdfd827eaf688f81f808d663935d6258c3927d5d0e4c4d6d85aeacc125be"
+    },
+    {
+      "path": "src/virtualst/fused_native_v001/reference.py",
+      "bytes": 15298,
+      "sha256": "98a15a6caf884e01d45988d0b73a39f6547025c798f60bacdbe149ac63fb8cb8"
+    },
+    {
+      "path": "src/virtualst/fused_native_v001/training.py",
+      "bytes": 30123,
+      "sha256": "fc238ecafc43fa13545e7c161c4b303cb8367f2eb03a988329461881efd5d5e2"
+    }
+  ],
+  "pins": [
+    {
+      "path": "src/virtualst/fused_native_v001/__init__.py",
+      "bytes": 221,
+      "sha256": "d409167e6c0770f14d370073e5ec8297e2df92a8afcc46740a8e409d05689a2d"
+    },
+    {
+      "path": "src/virtualst/fused_native_v001/contracts.py",
+      "bytes": 9747,
+      "sha256": "9b5ef6a039e6b61f62e2f37efbf430cf43efb67ab0193678135cbca2f6e68647"
+    },
+    {
+      "path": "src/virtualst/fused_native_v001/joint.py",
+      "bytes": 8284,
+      "sha256": "bfa66584e60b1557f8cd83a62a559b4f87f914aec6d73ee548674e560a6782ba"
+    },
+    {
+      "path": "src/virtualst/fused_native_v001/model.py",
+      "bytes": 18599,
+      "sha256": "c6052b085c01980d9e67f4d80fd7deca9b2bcee046bb15e2de63f45453462d8c"
+    },
+    {
+      "path": "src/virtualst/fused_native_v001/persistence.py",
+      "bytes": 26661,
+      "sha256": "8f97fdfd827eaf688f81f808d663935d6258c3927d5d0e4c4d6d85aeacc125be"
+    },
+    {
+      "path": "src/virtualst/fused_native_v001/reference.py",
+      "bytes": 15298,
+      "sha256": "98a15a6caf884e01d45988d0b73a39f6547025c798f60bacdbe149ac63fb8cb8"
+    },
+    {
+      "path": "src/virtualst/fused_native_v001/training.py",
+      "bytes": 30123,
+      "sha256": "fc238ecafc43fa13545e7c161c4b303cb8367f2eb03a988329461881efd5d5e2"
+    },
+    {
+      "path": "tests/fused_native_v001/test_contracts_reference.py",
+      "bytes": 11881,
+      "sha256": "1b534468d702a270060a9d2eb9f3693773027a01dbfa25f1f5b668bd28f0b98b"
+    },
+    {
+      "path": "tests/fused_native_v001/test_end_to_end_v014.py",
+      "bytes": 7411,
+      "sha256": "1c7affca7ae9282f3bb1e077f276a69aac7ad1890a9584d615b89ba18687f05a"
+    },
+    {
+      "path": "tests/fused_native_v001/test_joint.py",
+      "bytes": 6856,
+      "sha256": "f25e1f7b905d0d3dcf28323b4fd414532b6a80cbf9055fe68d6d0462c3f267d3"
+    },
+    {
+      "path": "tests/fused_native_v001/test_model.py",
+      "bytes": 16100,
+      "sha256": "f89d9fe91863dae8bdc565bb008a841245a33bc7b906b3a6857000e107a96a9b"
+    },
+    {
+      "path": "tests/fused_native_v001/test_persistence.py",
+      "bytes": 17193,
+      "sha256": "4f59dbd24267a486faa023f0fd2a0dd9ebbb7626d7c4f51f1eb96e030d195964"
+    },
+    {
+      "path": "tests/fused_native_v001/test_training.py",
+      "bytes": 12554,
+      "sha256": "69c14c1826a6c67951e9ccd0f5cc766d99e39f9970f4d7fc3271b1f5f121b7d9"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/fused_native_v001/INTERFACES_v001.md",
+      "bytes": 12110,
+      "sha256": "cbb404074b35f9851e30378d40335e605d7c2393733f71471035b906b7c9c189"
+    }
+  ],
+  "source_digest": "3bbe8dcb0058517a1f2c8899051d82f4c9236a8c1179971ff74f8ed2d280934d",
+  "evidence_pins": [
+    {
+      "path": "work/method_construction_20261016/fused_native_v001/contracts_bank/completion_v002.json",
+      "bytes": 3843,
+      "sha256": "890bc64bfcca42cb85c6f2392630a9e1d540b827eae645ad2fbca0452cbf26b5"
+    },
+    {
+      "path": "work/method_construction_20261016/fused_native_v001/model/completion.json",
+      "bytes": 2130,
+      "sha256": "52ed5d7b4fe1ac38083eeefcd33d80e524f64de062f00590980fca79cb493b44"
+    },
+    {
+      "path": "work/method_construction_20261016/fused_native_v001/model/completion_reference_enabled_v002.json",
+      "bytes": 1737,
+      "sha256": "ad553190581e581ee6822a28af628e5c25776753f08cb7613aca79190e334201"
+    },
+    {
+      "path": "work/method_construction_20261016/fused_native_v001/joint/run001/summary.json",
+      "bytes": 1792,
+      "sha256": "8b1db606f35e17dc792d04d887dec5762dc37356d8a01682bf41bafdeebf9f3c"
+    },
+    {
+      "path": "work/method_construction_20261016/fused_native_v001/training/completion.json",
+      "bytes": 3840,
+      "sha256": "19d7a7c3529eb2f1f808e8870534057d27d8a48d1eb004bf2106d8def7c3510c"
+    },
+    {
+      "path": "work/method_construction_20261016/fused_native_v001/quality_gate_v014/completion.json",
+      "bytes": 4992,
+      "sha256": "8bee02ec5ea510adebc7f979817cda7b9b80629b57a3c4b2af05cde971b7a4bc"
+    },
+    {
+      "path": "work/method_construction_20261016/fused_native_v001/persistence_v014/completion.json",
+      "bytes": 8139,
+      "sha256": "a1addad5fa843be7c5d71e0c8850cc23b09441ad4f57b7bacccc60e4dd7df6b5"
+    },
+    {
+      "path": "work/method_construction_20261016/fused_native_v001/persistence_v014/run002/result.json",
+      "bytes": 1778,
+      "sha256": "9f237ec26887428eab07460e76c9e0fe297f3b61f2ae86a1d0b1910de010a34e"
+    },
+    {
+      "path": "work/method_construction_20261016/fused_native_v001/persistence_v014/run003/result.json",
+      "bytes": 2004,
+      "sha256": "98c2836684e160faf8c0d8e82b06f78f0a008112b3db3d7624fd667e9675eca9"
+    },
+    {
+      "path": "work/method_construction_20261016/fused_native_v001/persistence_v014/run004/result.json",
+      "bytes": 1940,
+      "sha256": "2b8e5a81eb9ce95cfa435984bd59d8be966ddb9d99f178a45add1bd52a5c5ef5"
+    },
+    {
+      "path": "work/method_construction_20261016/fused_native_v001/end_to_end_v014/run001/prospective.json",
+      "bytes": 1928,
+      "sha256": "9a92080fd14f9a62bafa928a36b51ca7678a953f9a115ea4c06fbc14c51969af"
+    },
+    {
+      "path": "work/method_construction_20261016/fused_native_v001/end_to_end_v014/run001/summary.json",
+      "bytes": 76924,
+      "sha256": "91c89a81ee37764031bc8d1e17270b68baa8751f7d7c1b5fc4a840a48a0d8e3a"
+    },
+    {
+      "path": "work/method_construction_20261016/fused_native_v001/end_to_end_v014/run001/deployment/metadata.json",
+      "bytes": 10036,
+      "sha256": "2ee58549adbdf4e154e293587187b95eb67df56e2acaea4356a0be2f62e533cc"
+    },
+    {
+      "path": "work/method_construction_20261016/fused_native_v001/end_to_end_v014/run001/deployment/state.npz",
+      "bytes": 7496,
+      "sha256": "761288245500fc4dadcf76ad0594bb56c5ac600626cc6e4569795fcd2be122ef"
+    },
+    {
+      "path": "work/method_construction_20261016/fused_native_v001/end_to_end_v014/run001/new_h_prediction.npz",
+      "bytes": 310,
+      "sha256": "ecb4dda01d6e9fd0d71b7a008da987cd43a5d2c456e40707453eee5275165e7a"
+    }
+  ],
+  "recovery": {
+    "full_mandate_and_plan_read_separately": true,
+    "snapshot_pins_verified": 17,
+    "handoff": {
+      "path": "knowledge/method_construction_20261016/fused_native_v001/HANDOFF_METHOD_20261018_v014.md",
+      "bytes": 15627,
+      "sha256": "6c973bb53463763d43592ffb86ceb21fc9f916b4efd2e3053b9a2c2bc037c3a2"
+    },
+    "snapshot": {
+      "path": "knowledge/method_construction_20261016/fused_native_v001/continuation_source_pins_v014.json",
+      "bytes": 3768,
+      "sha256": "4ebd4409627d2134d3249268493bfc569c192a95dcd75cefc58ce42aad15829d"
+    },
+    "transfer": {
+      "path": "knowledge/method_construction_20261016/fused_native_v001/continuation_20261018_method_v014.json",
+      "bytes": 2925,
+      "sha256": "c705b754496019dadc1ab6b0798de7843dd3e145e3ff6d831380a5bddde8c762"
+    },
+    "new_hub_compaction_events": 0
+  },
+  "changes_v014": [
+    "H plus CURRENT allowed reference projected-key max-cosine/normalized-entropy gate; M1 entropy0; all mean/loading reference effects gated",
+    "Fixed reference_quality_features JSON list accepted as exact constructor tuple; explicit reference/joint-training flags",
+    "Exclusive metadata.json plus bounded NPZ_STORED H-only state with exact seven-file source/config/bank/panel/basis identities",
+    "Bounded ZIP central/local preflight before ZipFile and all numeric NPY1/2 headers before payload arrays/Torch construction",
+    "Strict flags, explicit basis, original bank dtypes, declared support convention, finite/hash/shape and excluded-transform guards; no callback/q/optimizer/target serialization",
+    "ONE invented grouped selection, final refit, export, NEW H reload and prediction with exact constructor/update accounting",
+    "Updated INTERFACES with concrete format, limits, flags, basis and external-transform obligations"
+  ],
+  "version_qualified_checks": {
+    "prior": "Preserved contracts/bank12; original model9 plus saved-reference flag1; joint6; training7 plus two focused guards. Historical receipts and tested pins retained; no old-suite replay.",
+    "gate_current_model": {
+      "checks": 2,
+      "status": "PASS",
+      "seconds_including_imports": 5.960307000001194
+    },
+    "persistence": [
+      {
+        "run": "run002",
+        "status": "PASS",
+        "tests": 9,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "seconds_including_imports": 12.998654800001532,
+        "scientific_fit_calls": 0,
+        "selection_calls": 0,
+        "scope": "NEW constructed persistence tests only; no scientific efficacy evidence",
+        "receipt": "work/method_construction_20261016/fused_native_v001/persistence_v014/run002/result.json",
+        "pins": "work/method_construction_20261016/fused_native_v001/persistence_v014/run002/source_pins.json"
+      },
+      {
+        "run": "run003",
+        "status": "PASS",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "selected_methods": [
+          "test_archive_hash_size_extra_duplicate_traversal_compression_encryption",
+          "test_source_config_flags_and_manifest_tampering",
+          "test_mixed_dtypes_roundtrip_and_explicit_model_cast"
+        ],
+        "seconds_including_imports": 10.057514600004652,
+        "scientific_fit_calls": 0,
+        "selection_calls": 0,
+        "scope": "NEW constructed persistence tests only; no scientific efficacy evidence",
+        "receipt": "work/method_construction_20261016/fused_native_v001/persistence_v014/run003/result.json",
+        "pins": "work/method_construction_20261016/fused_native_v001/persistence_v014/run003/source_pins.json"
+      },
+      {
+        "run": "run004",
+        "status": "PASS",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "selected_methods": [
+          "test_npy_nonfinite_object_shape_fortran_version_header_and_dtype",
+          "test_mixed_dtypes_roundtrip_and_explicit_model_cast"
+        ],
+        "seconds_including_imports": 7.890043299994431,
+        "scientific_fit_calls": 0,
+        "selection_calls": 0,
+        "scope": "NEW constructed persistence tests only; no scientific efficacy evidence",
+        "receipt": "work/method_construction_20261016/fused_native_v001/persistence_v014/run004/result.json",
+        "pins": "work/method_construction_20261016/fused_native_v001/persistence_v014/run004/source_pins.json"
+      }
+    ],
+    "persistence_qualification": "run002 has nine NEW persistence methods before ZIP preflight; run003 has three affected methods after ZIP preflight/strict JSON shapes; run004 final source has two affected NPY-header and mixed-dtype methods after strict integer NPY shapes. Do not combine counts into a final-version whole-suite claim.",
+    "main_current_source_roundtrip": {
+      "invocations": 1,
+      "status": "PASS",
+      "seconds_including_imports": 10.337733399996068
+    },
+    "no_current_whole_suite_claim": true
+  },
+  "main_roundtrip_costs": {
+    "inner_fit_count": 4,
+    "final_fit_count": 1,
+    "total_fit_count": 5,
+    "model_constructions": 5,
+    "bank_constructions": 5,
+    "posterior_constructions": 4,
+    "inner_optimizer_attempts": 8,
+    "inner_optimizer_executed": 8,
+    "inner_optimizer_committed": 8,
+    "final_optimizer_attempts": 2,
+    "final_optimizer_executed": 2,
+    "final_optimizer_committed": 2,
+    "optimizer_attempts": 10,
+    "optimizer_executed": 10,
+    "optimizer_committed": 10,
+    "fit_elapsed_seconds": 4.04570039997634,
+    "elapsed_seconds": 4.061105200002203,
+    "total_seconds_limit": 30.0
+  },
+  "main_roundtrip_actual_constructor_calls_including_reload": {
+    "model": 6,
+    "bank": 6,
+    "posterior": 4
+  },
+  "main_roundtrip_selected_control": {
+    "gamma": 0.1,
+    "residual": 0.001,
+    "reference": 0.001,
+    "adapter": 0.001,
+    "loadings": 0.001,
+    "reference_enabled": true,
+    "reference_dropout": 0.2
+  },
+  "main_roundtrip": {
+    "new_case_id": "invented_new_h",
+    "new_patient_id": "invented_unseen_patient",
+    "input_atoms": 4,
+    "output_shape": [
+      3,
+      2
+    ],
+    "bitwise_equal": true,
+    "exact_no_reference_fallback": true,
+    "target_or_posterior_access": 0,
+    "new_fit_on_reload": 0,
+    "prediction_sha256": "c72b4de9f6362ca736e354a37ce8c866ac116630e7aaa08170bd7ccccf68cff0"
+  },
+  "cumulative_constructed_training_costs": {
+    "model_constructions": 15,
+    "posterior_constructions": 21,
+    "optimizer_attempts": 21,
+    "optimizer_executed": 20,
+    "optimizer_committed": 17,
+    "fits": 15,
+    "reference_bank_constructions": 15,
+    "selection_invocations": 2
+  },
+  "cost_semantics": "Prior ten constructed training fits plus this five-fit selection only. Gate/persistence have zero fits. Their fixture/reload construction objects are not added as fits. Main constructor instrumentation counts 6 models/6 banks including one deployment reload and 4 q. Scientific runs remain zero.",
+  "retained_failure": {
+    "run": "run001",
+    "status": "FAIL_BEFORE_IMPORT",
+    "tests": 0,
+    "fits": 0,
+    "reason": "Driver ROOT parents[5] selected Desktop, corrected to parents[4] selecting sole repository",
+    "preserved": [
+      "run001/run_checks_failed.py",
+      "run001/startup_failure.json"
+    ]
+  },
+  "symlink_test_limit": {
+    "actual_link_created": false,
+    "mode": "Windows creation-denied fallback: patched Path.is_symlink predicate exercised real path rejection",
+    "basis": "run002 retained cases contain no link_* entry; test fallback executes only after symlink_to raises OSError; no actual filesystem symlink claim"
+  },
+  "scientific_payload_reads": 0,
+  "scientific_fits_or_invocations": 0,
+  "server_calls": 0,
+  "installs": 0,
+  "git_mutations": 0,
+  "canonical_or_old_source_writes": 0,
+  "science_limits": [
+    "All present checks and tiny fit/selection inputs are invented computational fixtures, not efficacy or biological evidence.",
+    "No current original RNA/pixels/weights read; root owns actual IO, encoder, finite prospective card, server, checker and scientific ledger.",
+    "No calibrated reference-quality/OOD claim, identified latent state, physical fine resolution, absolute molecules or verified joint-law utility.",
+    "No serialized arbitrary transform/trainer continuation; caller supplies/reconstructs declared lawful H recipe.",
+    "D234 direction is accepted development only; final scientific claims/mainline/confirmation remain unfrozen.",
+    "Preserve native micro v001 failure and v00245.14% fixed engineering gain together with old BP lower absolute MSE in all four cases."
+  ],
+  "next_root_action": "Inspect final pins and completion; ONE independent production-path invented runner/checker roundtrip, then root-owned prospective freeze/actual release under D234 if accepted. Protocol v002 on retained v001: 27 planned heads if complete, full gamma0/.1 controls; actual q/optimizer costs from outputs. No worker rerun queue.",
+  "stopped": {
+    "helpers": [
+      "quality_gate COMPLETE_STOPPED",
+      "safe_persistence COMPLETE_STOPPED"
+    ],
+    "main": "After this receipt is sealed and read back, all owned source/test/work/knowledge/import/check/process activity STOPPED; no background sessions remain. Internal final report only."
+  }
+}

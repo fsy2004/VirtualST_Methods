@@ -3266,3 +3266,31 @@ Direct user asks whether validation had useful effects and requests several larg
 ## D233 / 2026-10-17 / User requests selective A/B/C/D fusion
 
 User asks whether the four proposed directions can be combined with tradeoffs. Root constructs one H-only mean-anchored joint count model with a fixed same-protocol native-support operator, optional fitting-only reference embeddings, complete gating of every reference-dependent mean/covariance path, and patient-grouped low-dimensional capacity selection. The concrete Gaussian normalized intensity retains model E[Y|H,R]=W*m without sampling. Native mean risk is primary within the proposed objective; variational joint likelihood is auxiliary. All learned banks/panels/teachers/preprocessing respect inner fitting boundaries; derived multi-scale RNA aggregates are not independent evidence. Defer cross-assay calibration, fine-resolution claims and expensive flexible generation. Record knowledge/research_hub_20261016/abcd_fusion_construction_v001.md; prior four options/results retained. The critical read-only helper is COMPLETE_STOPPED. This is a proposed fusion, not a selected final mainline, efficacy result, code scope, acquisition/configuration or experiment release. PLAN7.19 preserves discussion/construction before experiments.
+
+
+## D234 / 2026-10-17 / User accepts fused development and server validation
+
+Direct user instructs proceeding with the fused A/B/C/D approach, permits the supplied server, and requests more literature to support innovation and theory. This supersedes D230-D233 discussion-only queue. Development direction is now accepted; no final efficacy/novelty/journal claim is established. PLAN8.00/source slice defines original-source evidence, complete analytic mechanism, NEW source/essential checks, NEW finite prospective real card/output and saved-only verification. Routine implementation/literature resume existing METHODV013/LITV003 in disjoint NEW prefixes; root owns canonical/index/Git/transport/release. Critical gpt-6-astra/ultra helper derives mean-preserving native variational allocation bound in two files. All past cards/source/results and ledger remain immutable; no new scientific invocation at this registration. No repeated ordinary approval or unbounded server campaign.
+
+D234 METHOD role-only continuation registered: actual V014 01a14a9e-50fd-7431-a7f2-5750b82d546f READ_ONLY_READY, 17 scoped source pins verified and sidebar42/membership checked. Predecessor V013 01a14978-b8c1-7513-8c37-ab17b11bbfd4 source STOPPED, final administrative receipt/STOP pending before child writes. No root event increment, no scientific invocation, same sole repo and four NEW scopes.
+
+
+## D235 / 2026-10-18 / Actual ROOT HUB011 continuation during accepted fusion development
+
+Observed actual automatic compaction; full mandate/PLAN separately, principles,
+STATE/latest decisions/Git and current ownership recovered. One HUB successor
+preparing under manifests/continuation_20261018_hub_v011.json; count11/review10complete/next15. Same sole repo/workerIDs,
+D234 server authorization preserved. METHODV014 finalcompletion_v002/STOP accepted
+as source delivery (rootintegrationpending),14currentpins+20evidencepins verified;
+P2poststepdeadline transaction fixed with one controlledclock regression. Root
+helpers ALLSTOPPED. Next final-source productionliteral then prospective finite
+actualserver run, no extra approval/review ladder. No NEWscientificinvocation yet.
+Predecessor makes only actualID/READY/sidebar finalregistration after childcreate,
+then ALLshared/index/Git/server STOP. No claim that constructedchecks are science.
+
+D235 HUB011 finalregistration: READY solehub V012 01a14ab8-1a8f-7990-ba75-9ca31abfd19f; predecessorV011 01a14a55-e797-76e3-9339-a7566069ee24 ALLshared/index/Git/serverwritesSTOPPED. Existing METHODV014 finalSTOP/LITV003complete preserved, sidebar43/membership verified, count11/review10complete/next15. No scientificinvocation; D234 finalsource productionliteral and suppliedserver finite validation continue.
+
+
+## D236 / 2026-10-18 / Final fusion source independently accepted
+
+D236 / HUB V012 / 2026-10-17T16:44:32.133835+00:00: Final-source fused_native_v001 accepted after ONE independent production literal PASS:27 invented fits/54 attempted=executed=committed updates,3 H-only exports/reloads,12 predictions/4 truths,5 strict panels.14 current+20 evidence pins exact. No scientific call or original scientific RNA read. Source intake knowledge/research_hub_20261016/fusion_source_intake_v001.json. Next inspected private source sync, new prospective finite server card and ONE actual invocation under D234.

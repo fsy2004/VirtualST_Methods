@@ -185,3 +185,14 @@ actualrelease, with realgate and failures preserved. A separate frozenH-only
 field learned a nonmean two-state law below ALLfree-mean optimum in100fixedsteps;
 this is computational learning evidence, not realbenefit. Gene-centering u can
 remove its mechanism; source stationaryconstraint is not a generic newfieldgauge.
+
+
+D205 source-linked lesson: H-only orientation field failed prospective screen;
+direct .0218960 beats mean .0335615/PPML .0387318 but no-fit T0/p.5 .0220503
+leaves only .6998913percent mixed gain. Weak fitted controls can overstate useful
+capability. New changed-target discriminators need the appropriate no-fit null
+before outcomes. Keep allzero product mass (999/49800 nonzero here), source/ROI
+weights and sparse-information limit; no retrospective success or no-H-information
+theorem. Full evidence: experiments/H_ONLY_ARRANGEMENT_20261017/result_summary_v001.json
+and manifests/h_only_arrangement_development_20261017.json.11calls56objects1940AdamW;
+scaler+models vs model-only costcounts stay explicitly distinct.

@@ -2544,3 +2544,58 @@ COMPLETE/scientifictrue/exactSHA/outputidentity; do not refit whilechecking.
 On failure preserve partialcost/unscoredstatus; on complete applyfixedscreen,
 retainnegative/mixed and continue changedmethodconstruction. Finalmainline remains
 user-owned; no clinical/countscale/cellcontact/independentconfirmation claim.
+
+
+## D205 / 2026-10-17 / Preserve eleventh negative and null correction; construct a changed useful object
+
+Config61adf05003e6246c9a38c58d4d1901654dc2e3bd42213042c8e851f4bd6bdf1e
+executed ONCE, PID68468/controller45870 TERMINATED exit0, outer156.5685212s.
+Source commit217b1924a3a5ecd94fabf9bfc7810f7c79e11a3e/tree6884e9cf... fixed.
+Independent final checker PASS exit0/6.1614229s,0newfits/calls; raw geometry,
+integercounts/masks/T,p/weights/losses/costs rebuilt. No rerun or cap/parameter rescue.
+Small summary8422B SHA7b3e7a734ad24d8e1a3197a98eb8775541837cae73cd3dda69da00be593233bf
+and manifest2936B SHAbe5dbca7d5bd0048b8b71d0ad29781f3f0fe1f200b4bfc97740e476c039ac77d
+bind source-level and global metrics, all four model/source results and raw receipts.
+
+Primary raw product risk: field .03773791486135073, mean .03356154729970821,
+direct .021896002311866444, PPML .038731784709409155. Prospective field20percent
+vs EACH3 + strictALL4 screen FAIL. Field loses direct72.3507percent ALL4, mean
+12.4439percent average;2.5660percent average gain vs PPML is mixed. Fixed100step
+models completed their schedules (MAX_STEPS; PPML nuisance RESOLVED does not
+certify neural global optimum). Stop tested fixed field/orientation-task expansion.
+
+Root immediately computed explicitly POSTHOC zero-fit T0/p.5 diagnostic from the
+same raw products/unchanged source/ROI/query weights. Constant risk .02205033065823525;
+direct only .6998913021percent better, E1 worse and other3better. Direct34.7587percent
+overmean and43.4676percent overPPML do not establish useful nontrivial capability.
+No primary redefinition or success rescue. Only999/49800 evalqueries nonzeroA+B
+(E231,F515,G13,H240); allzero terms and their mass remain. This sparsity/near-null
+behavior motivates a changed estimand/learner, not a proven absent-H-information claim.
+
+Actual5initialized/returned fittingobjects=oneHscaler+fourNNs; modelcost scientificfits4
+is separately defined.400AdamW,303PPMLprofiles,7426IPFsweeps, inner148.7295470s,
+sampledRSS778321920B/output23293046B. Global11scientificinvocations/56objects/
+1940AdamW. Historical Armijo100/trainingFW16/sourcePG58+19/deployFW121551/PCA2
+remain separate. Independent checker/null add0fits/calls. All8cases remain adaptive;
+reported-study patient clarification does not yield untouched or multistudy evidence.
+
+Changed key construction delegated6-astra/ultra, exclusive two files
+knowledge/research_hub_20261016/symmetric_next_construction_v001.{md,json}.
+ACTIVE source-only, no actualpayload/sourcecode/fit/run. Complete useful relative
+program-association/fullconditionalcross-moment learner, fixed-vs-random nuisance,
+replication/sharedlearning and exact training/deployment/identifiability. Single-field
+rank-one outerproducts do not identify conditionalpopulation association; arbitrary
+per-pair row/column nuisance can erase signal. No gene/epoch/rank/lambda/data rescue.
+Final scientific mainline remains user-owned; ordinary substantial method work continues.
+
+## D206 / 2026-10-17 / NEW observed hub automatic compaction HUB_V005, preparation
+
+A newly observed actual automatic compaction triggered docs/agents/continuation.md.
+Full mandate and PLAN recovered separately in bounded reads; principles/STATE/
+HANDOFF/AGENTS/liveGit/results/roles reconciled. HUB_V004 is historical. Exactlyone
+NEWroutine6.1-sol/ultra successor will replace hub01a1471a-127c-76d2-b149-845da59a931f;
+no worktree/clone/newrepo. Preparation receipt manifests/continuation_20261017_hub_v005.json.
+Existing METHODV010/literatureV002 preserved. Criticalmath ACTIVEtwo-file scope is
+exclusive until explicit STOP; successor READ_ONLY until finalreadyID registration
+and predecessor ACK/STOP. Same D186 authority, bothroutes, failureledger and next
+construction preserved. Current savedprojects have no matching sole repository.

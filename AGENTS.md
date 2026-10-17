@@ -12,7 +12,18 @@ Read knowledge/PROJECT_MEMORY.md for durable lessons; knowledge/project.json for
 
 Substantially improving an existing method IS innovation. New paradigm/model/theorem is optional. Existing papers are starting points and strongest comparisons, not automatic vetoes. Current scientific question is a useful VirtualST accuracy/resolution/cost/transfer/data-efficiency improvement using public existing data and rented computation. No new wet-lab measurement is assumed.
 
-Method-first: derive a concrete corrective mechanism and algorithm, implement it, then the smallest informative comparison. Current frontier D200: NEWquery_adaptive_v002 source is frozen after96checks, exactconfig7e986ed7... released for ONEnewactual comparison underD186. Source38pins stay frozen while running; follow process/result and gated independentcheck, never reinvoke. Explicit immutable H-only features/policies prepare once/ROI before RNA; keep raw fullvalidation and O1prepared guards, no RNAcache. Prior ninth joint-law candidate loses simplepacket ALL4sources and stays stopped. Read PLAN L3/STATE/live registry for current execution/ownership; preserve adverse evidence. H-only capability and final mainline remain user-owned. Original Methods/code and cross-field theory must change the construction; docs/agents/innovation.md supplies constructive prompts.
+Method-first: derive a concrete corrective mechanism and algorithm, implement it,
+then the smallest informative comparison. Current D205: eleventh H-only orientation
+task is complete/independently verified and fails; direct only0.6999percent/mixed
+against the posthoc fixed.5 null. STATE/result_summary_v001.json govern actual status.
+Stop its expansion/tuning; finish the registry's changed symmetric-association math
+with exclusive ownership before NEWsource. Strongly beating fitted mean controls
+does not establish nontrivial signal when a no-fit null is competitive. Include a
+scientifically appropriate null prospectively in future changed-target discriminators.
+Preserve all observedzero product mass and distinguish single-field product labels
+from conditional population moments. Both capability routes/finalmainline stay open.
+Original Methods/code and cross-field theory must change the construction;
+docs/agents/innovation.md supplies constructive prompts.
 
 Keep assay/support/output units, train-versus-deployment inputs, patient/source identity and fit-only learned preprocessing explicit. H&E-only inference does not silently receive target RNA or its derived quantities. Independent patients/source groups are outer inference units; cached outcomes remain adaptive. Distinguish source claims, symbolic deductions, computational behavior and actual scientific results. Preserve adverse results. Verify only the changed behavior/claim and necessary checks; avoid process replacing method work.
 

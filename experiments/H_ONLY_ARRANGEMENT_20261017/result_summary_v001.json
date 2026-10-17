@@ -1,0 +1,231 @@
+{
+  "schema": "virtualst.h_only_arrangement.actual_summary.v1",
+  "created_utc": "2026-10-17T01:31:08.129374+00:00",
+  "status": "COMPLETE_INDEPENDENTLY_VERIFIED_PRIMARY_FAIL",
+  "scientific_evidence": true,
+  "config_sha256": "61adf05003e6246c9a38c58d4d1901654dc2e3bd42213042c8e851f4bd6bdf1e",
+  "actual_config": {
+    "path": "experiments/H_ONLY_ARRANGEMENT_20261017/actual_config_v001.json",
+    "bytes": 87550,
+    "sha256": "61adf05003e6246c9a38c58d4d1901654dc2e3bd42213042c8e851f4bd6bdf1e"
+  },
+  "source_result": {
+    "path": "work/method_construction_20261016/h_only_arrangement_adapter_v001/actual_run01/result.json",
+    "bytes": 169454,
+    "sha256": "858eb6b2dad8581e56f1af1c12500bd2b4e0d72105aa0a83c1dedf8669e1aa97"
+  },
+  "independent_check": {
+    "path": "work/research_hub_20261016/h_only_arrangement_verifier_v001/actual_check01/report.json",
+    "bytes": 3071,
+    "sha256": "dc5122ea8020ab9864110601d30b2c4bb375698d763af52b31446afbf732d952"
+  },
+  "process": {
+    "config_sha256": "61adf05003e6246c9a38c58d4d1901654dc2e3bd42213042c8e851f4bd6bdf1e",
+    "output_dir": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\method_construction_20261016\\h_only_arrangement_adapter_v001\\actual_run01",
+    "source_commit": "217b1924a3a5ecd94fabf9bfc7810f7c79e11a3e",
+    "source_tree": "6884e9cf341a948c06a51f20b7f8b91d2c9d75fc",
+    "pid": 68468,
+    "controller_sha256": "2af53aaacdd7fa5e221691cc310f0722ce68a3f4c8cd6fa868d2d1998dbe6dcb",
+    "kind": "terminal_process_receipt",
+    "created_utc": "2026-10-17T01:11:30.500285+00:00",
+    "exit_code": 0,
+    "outer_seconds": 156.5685211999953,
+    "outer_deadline_seconds": 600.0,
+    "outer_watchdog_terminated": false,
+    "no_retry": true
+  },
+  "protocol": {
+    "path": "protocols/H_ONLY_ARRANGEMENT_FALSIFIER_20261017_v001.md",
+    "bytes": 6674,
+    "sha256": "2db82fa8fcfce8fc825ca863aeb2643c756228d54371ac22eb2d09cd59c8cbeb"
+  },
+  "resource_card": {
+    "path": "protocols/H_ONLY_ARRANGEMENT_RESOURCE_20261017_v001.json",
+    "bytes": 5189,
+    "sha256": "2ecf3ba2ebdd94c55a5b214e9dd31698c4e3a2919c8f9e9e96db9a3340e28c5d"
+  },
+  "pre_outcome_release": {
+    "path": "manifests/h_only_arrangement_development_20261017_release_v001.json",
+    "bytes": 3024,
+    "sha256": "fcc3f61c261c63ccaf75764b403d3f48c89618c2570de99af01524c6ed79de39"
+  },
+  "original_bank": {
+    "adaptive_evaluation": 189,
+    "fitting": 67,
+    "total": 304
+  },
+  "primary_raw_product_risk": {
+    "direct_pair": 0.021896002311866444,
+    "field": 0.03773791486135073,
+    "mean_only": 0.03356154729970821,
+    "ppml_mean": 0.038731784709409155
+  },
+  "source_risks": {
+    "E1": {
+      "direct_pair": 0.02441013847569069,
+      "field": 0.04715472420421609,
+      "mean_only": 0.04086687293704679,
+      "ppml_mean": 0.04200336927699533
+    },
+    "F1": {
+      "direct_pair": 0.042235178275071346,
+      "field": 0.07065272168205072,
+      "mean_only": 0.061778964976168464,
+      "ppml_mean": 0.07223831558559678
+    },
+    "G2": {
+      "direct_pair": 0.0008313040152499876,
+      "field": 0.0015270785970728212,
+      "mean_only": 0.0017583377201974932,
+      "ppml_mean": 0.0022105161822556932
+    },
+    "H1": {
+      "direct_pair": 0.020107388481453756,
+      "field": 0.03161713496206329,
+      "mean_only": 0.029842013565420072,
+      "ppml_mean": 0.03847493779278883
+    }
+  },
+  "prospective_primary_field_screen": {
+    "status": "FAIL",
+    "comparisons": {
+      "direct_pair": {
+        "all_four_strictly_better": false,
+        "pass": false,
+        "relative_reduction": -0.7235070732934127
+      },
+      "mean_only": {
+        "all_four_strictly_better": false,
+        "pass": false,
+        "relative_reduction": -0.12443906487228122
+      },
+      "ppml_mean": {
+        "all_four_strictly_better": false,
+        "pass": false,
+        "relative_reduction": 0.025660316340057047
+      }
+    },
+    "action": "STOP_FIXED_FIELD_TARGET_EXPANSION_NO_TUNING_OR_DATA_RESCUE"
+  },
+  "models": {
+    "field": {
+      "status": "MAX_STEPS",
+      "parameters": 153630,
+      "optimizer_updates": 100,
+      "fit_seconds": 17.455883099995845
+    },
+    "mean_only": {
+      "status": "MAX_STEPS",
+      "parameters": 152070,
+      "optimizer_updates": 100,
+      "fit_seconds": 13.869097400005558
+    },
+    "direct_pair": {
+      "status": "MAX_STEPS",
+      "parameters": 160833,
+      "optimizer_updates": 100,
+      "fit_seconds": 53.248467500001425
+    },
+    "ppml_mean": {
+      "status": "RESOLVED",
+      "parameters": 152070,
+      "optimizer_updates": 100,
+      "fit_seconds": 35.66595049999887
+    }
+  },
+  "verified_costs": {
+    "AdamW_updates": 400,
+    "PPML_log_IPF_sweeps": 7426,
+    "PPML_profile_calls": 303,
+    "checker_new_fits": 0,
+    "checker_scientific_invocations": 0,
+    "elapsed_seconds": 148.72954700000264,
+    "final_output_bytes": 23293046,
+    "historical_separate": {
+      "AdamW_updates": 1540,
+      "fitting_objects": 51,
+      "mean_Armijo_steps": 100,
+      "scientific_invocations": 10,
+      "training_FW_iterations": 16
+    },
+    "initialized_fitting_objects": 5,
+    "returned_fitting_objects": 5,
+    "sampled_peak_rss_bytes": 778321920,
+    "scientific_fits_reported": 4,
+    "stage_cpu_seconds": 31.015625,
+    "stage_wall_seconds": 136.67841149999003
+  },
+  "ledger": {
+    "new_scientific_calls": 1,
+    "cumulative_scientific_calls": 11,
+    "new_fitting_objects": 5,
+    "cumulative_fitting_objects": 56,
+    "new_neural_model_fits": 4,
+    "new_shared_H_scaler_fits": 1,
+    "reported_model_scientific_fits": 4,
+    "new_AdamW_updates": 400,
+    "cumulative_AdamW_updates": 1940,
+    "new_PPML_profiles": 303,
+    "new_PPML_log_IPF_sweeps": 7426,
+    "historical_mean_Armijo_steps_separate": 100,
+    "historical_training_FW_separate": 16,
+    "historical_source_PG_separate": {
+      "joint": 58,
+      "RNA_adaptive": 19
+    },
+    "historical_H_only_deployment_FW_separate": 121551,
+    "inherited_PCA_objects_separate": 2,
+    "checker_and_null_added_fits": 0
+  },
+  "posthoc_null": {
+    "receipt": {
+      "path": "work/research_hub_20261016/h_only_constant_diagnostic_v001_result.json",
+      "bytes": 1472,
+      "sha256": "4ad866eeb087b803e462b79ecfc301682e5b6eeee48d825c685b4a14fdf6ba39"
+    },
+    "constant": {
+      "T": 0,
+      "p": 0.5,
+      "primary": 0.02205033065823525,
+      "source_risks": {
+        "E1": 0.02429067863499973,
+        "F1": 0.04244230092365919,
+        "G2": 0.000900801029182979,
+        "H1": 0.0205675420450991
+      }
+    },
+    "direct_relative_gain_vs_constant": 0.00699891302134148,
+    "direct_strictly_better_all_four": false,
+    "coverage": {
+      "E1": {
+        "unique_queries": 12345,
+        "nonzero_product_queries": 231
+      },
+      "F1": {
+        "unique_queries": 14745,
+        "nonzero_product_queries": 515
+      },
+      "G2": {
+        "unique_queries": 9690,
+        "nonzero_product_queries": 13
+      },
+      "H1": {
+        "unique_queries": 13020,
+        "nonzero_product_queries": 240
+      }
+    },
+    "direct_gain_vs_mean": 0.34758662595818957,
+    "direct_gain_vs_PPML": 0.4346761328933231,
+    "status": "POSTHOC_DIAGNOSTIC_NOT_A_NEW_PRIMARY_OR_RESCUED_SUCCESS",
+    "added_scientific_fits_or_calls": 0,
+    "interpretation": "Direct improves34.7587percent overmean but only0.6999percent/mixedvsfixed.5null; useful nontrivial capability is not established."
+  },
+  "limitations": [
+    "One repeatedlyadaptive cohort, reported3fit/4otherpatients; not independentconfirmation/globalalias/pretraining proof.",
+    "Mean/field/direct100steps complete MAX_STEPS, not neuralglobaloptimality; PPMLRESOLVED certifies nuisance/schedule only.",
+    "Conditional true moment ratios are not observed in a single field; observed properloss is development evidence.",
+    "Bothzero products retainmass; only999/49800evalqueries have nonzero productmass; sparse-information boundary is not proof of absent image information.",
+    "No countscale/cellcontact/causal/clinicalclaim, no rawarrays/weights exported."
+  ],
+  "next": "Construct a changed useful estimand/learningmechanism with originaltheory; no expansion/tuning of failed orientation task or promotionofdirect from weakcomparators."
+}

@@ -138,7 +138,7 @@
     "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_REGISTRATION_ACK",
     "accepted_utc": "2026-10-16T17:45:55.065122+00:00",
     "decision": "D181",
-    "latest_decision": "D204",
+    "latest_decision": "D206",
     "continuation_receipt": "manifests/continuation_20261017_hub_v004.json",
     "predecessor_thread_id": "01a146b5-10ea-79d2-9910-eb87c35f02d4",
     "predecessor_canonical_writes": "STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
@@ -220,9 +220,31 @@
     "h_only_actual_run_ownership": {
       "config_sha256": "61adf05003e6246c9a38c58d4d1901654dc2e3bd42213042c8e851f4bd6bdf1e",
       "release": "manifests/h_only_arrangement_development_20261017_release_v001.json",
-      "status": "RELEASED_ONCE_NOT_INVOKED",
+      "status": "COMPLETE_INDEPENDENTLY_VERIFIED_PRIMARY_FAIL",
       "output_dir": "work/method_construction_20261016/h_only_arrangement_adapter_v001/actual_run01",
-      "runtime_source_count": 18
+      "runtime_source_count": 18,
+      "pid": 68468,
+      "controller_exec": 45870,
+      "execution_binding": "manifests/h_only_arrangement_development_20261017_execution_v001.json",
+      "process": {
+        "config_sha256": "61adf05003e6246c9a38c58d4d1901654dc2e3bd42213042c8e851f4bd6bdf1e",
+        "output_dir": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\method_construction_20261016\\h_only_arrangement_adapter_v001\\actual_run01",
+        "source_commit": "217b1924a3a5ecd94fabf9bfc7810f7c79e11a3e",
+        "source_tree": "6884e9cf341a948c06a51f20b7f8b91d2c9d75fc",
+        "pid": 68468,
+        "controller_sha256": "2af53aaacdd7fa5e221691cc310f0722ce68a3f4c8cd6fa868d2d1998dbe6dcb",
+        "kind": "terminal_process_receipt",
+        "created_utc": "2026-10-17T01:11:30.500285+00:00",
+        "exit_code": 0,
+        "outer_seconds": 156.5685211999953,
+        "outer_deadline_seconds": 600.0,
+        "outer_watchdog_terminated": false,
+        "no_retry": true
+      },
+      "checker_status": "INDEPENDENT_ARRANGEMENT_CHECK_PASSED",
+      "result_manifest": "manifests/h_only_arrangement_development_20261017.json",
+      "no_retry": true,
+      "current_scientific_process": null
     }
   },
   "authorized_internal_messages": {
@@ -331,14 +353,24 @@
       "status": "FROZEN34PINS_SOURCE_CONTRACT_ACCEPTED"
     }
   ],
-  "last_hub_reconciled_utc": "2026-10-16T18:07:42.792513+00:00",
+  "last_hub_reconciled_utc": "2026-10-17T01:37:54.140365+00:00",
   "latest_private_sync": {
-    "commit": "c373af15bda03474a98d12740ef390d114001c4b",
-    "tree": "47052ed5bde9ca13912e3fe0b16033edd696b3a6",
-    "file_count": 67,
+    "schema": "virtualst.private_sync.v013",
+    "created_utc": "2026-10-17T01:08:12.254082+00:00",
+    "status": "VERIFIED_EXACT_COMMIT_TREE_VIA_GIT_DATABASE_API",
+    "repository": "fsy2004/VirtualST_Methods",
+    "private": true,
+    "commit": "217b1924a3a5ecd94fabf9bfc7810f7c79e11a3e",
+    "tree": "6884e9cf341a948c06a51f20b7f8b91d2c9d75fc",
+    "parent": "c373af15bda03474a98d12740ef390d114001c4b",
+    "file_count": 54,
+    "working_payload_bytes": 1743343,
+    "new_unique_blobs_verified": 54,
     "transport": "Exact Git Database objects + forcefalse fast-forward ref; prior HTTPS reset history retained in v008",
-    "receipt": "work/research_hub_20261016/private_sync_v012.json",
-    "exact": true
+    "source": "All uploaded payloads read from immutable local commit objects; active worktree excluded",
+    "remote_tip": "217b1924a3a5ecd94fabf9bfc7810f7c79e11a3e",
+    "remote_tree": "6884e9cf341a948c06a51f20b7f8b91d2c9d75fc",
+    "force": false
   },
   "hub_role_history": [
     {
@@ -522,17 +554,27 @@
       "no_actual_payload_or_fit_or_invocation": true,
       "required_before_actualrelease": "Final-version invented runner-output to checker end-to-end PASS, distinct non-scientific fixture mode; strict actualcompletiongate unchanged",
       "completion": "knowledge/research_hub_20261016/h_only_arrangement_verifier_source_v001.json",
-      "fixture_unit_tests": 19
+      "fixture_unit_tests": 19,
+      "final_record_check": "COMPLETE_STOPPED_READ_ONLY_12PINS_PRIMARY_FAIL_NULL_MIXED_LEDGER_MATCH_NO_NEW_CALLS"
+    },
+    "/root/symmetric_next_construction": {
+      "requested_model": "gpt-6-astra/ultra",
+      "status": "ACTIVE_KEY_NEW_OBJECT_CONSTRUCTION_SOURCE_ONLY",
+      "scope": [
+        "knowledge/research_hub_20261016/symmetric_next_construction_v001.md",
+        "knowledge/research_hub_20261016/symmetric_next_construction_v001.json"
+      ],
+      "actual_payload_or_fit_or_run": false,
+      "basis": "11thfieldfailsdirectALL4; directonly.6999percentmixedgainvsfixed.5null. Repairusefulestimand/learningmechanism, nohyperparameterrescue."
     }
   },
   "pending_hub_continuation": {
-    "event": "HUB_V004_20261017_OBSERVED_AUTOMATIC_COMPACTION",
-    "receipt": "manifests/continuation_20261017_hub_v004.json",
-    "child_created": true,
-    "predecessor": "01a146b5-10ea-79d2-9910-eb87c35f02d4",
-    "numeric_job_preserved": true,
-    "status": "READY_REGISTERED_PREDECESSOR_FINAL_WRITES_COMPLETE",
-    "ready_child_thread": "01a1471a-127c-76d2-b149-845da59a931f"
+    "event": "HUB_V005_20261017_OBSERVED_AUTOMATIC_COMPACTION",
+    "receipt": "manifests/continuation_20261017_hub_v005.json",
+    "child_created": false,
+    "predecessor": "01a1471a-127c-76d2-b149-845da59a931f",
+    "status": "PREPARED_VERIFIED_NO_CHILD_YET",
+    "scientific_job_pending": false
   },
   "method_role_history": [
     {
@@ -541,5 +583,27 @@
       "replaced_by": "01a146d1-7c67-72b0-843b-59585c6d1052",
       "receipt": "knowledge/method_construction_20261016/query_adaptive_v002/continuation_20261017_method_v010.json"
     }
-  ]
+  ],
+  "current_scientific_ledger": {
+    "new_scientific_calls": 1,
+    "cumulative_scientific_calls": 11,
+    "new_fitting_objects": 5,
+    "cumulative_fitting_objects": 56,
+    "new_neural_model_fits": 4,
+    "new_shared_H_scaler_fits": 1,
+    "reported_model_scientific_fits": 4,
+    "new_AdamW_updates": 400,
+    "cumulative_AdamW_updates": 1940,
+    "new_PPML_profiles": 303,
+    "new_PPML_log_IPF_sweeps": 7426,
+    "historical_mean_Armijo_steps_separate": 100,
+    "historical_training_FW_separate": 16,
+    "historical_source_PG_separate": {
+      "joint": 58,
+      "RNA_adaptive": 19
+    },
+    "historical_H_only_deployment_FW_separate": 121551,
+    "inherited_PCA_objects_separate": 2,
+    "checker_and_null_added_fits": 0
+  }
 }

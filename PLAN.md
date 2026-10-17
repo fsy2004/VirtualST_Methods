@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version5.98,2026-10-17 / D201. ADAPTIVE_ACTUAL_RUNNING_ONCE; HUB_V004_TRANSFERRED.
+Version6.02,2026-10-17 / D205. ELEVENTH_COMPLETE_PRIMARY_FAIL; NEW_HUB_V005_PREPARING.
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Mandate
 USER_RESEARCH_PROMPT.md; latest principles in protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English AI retrieval records. Explicit model routing:
@@ -81,70 +81,57 @@ with14prior checks, as a strong mean comparator.0.4negative and0.6mixed real out
 are preserved: best0.6primarygain0.390%, secondaryerrorsworse/E1worse/allheads, no
 uniqueimplicitincrement. Do not resume smallheadtuning or enlarge their benchmark.
 
-## L3 — Current concrete frontier / D200
+## L3 — Current concrete frontier / D205
 
-D186 authorizes continuous minimum validation, method construction and resources.
-Sole hub01a1471a-127c-76d2-b149-845da59a931f has explicit predecessor STOP ACK;
-HUB_V003 handled once. Existing METHODV01001a146d1-7c67-72b0-843b-59585c6d1052
-and literatureV002 retained; all execution/checker/source writers STOPPED.
-Final scientific mainline stays user-owned; both capability routes remain open.
+D186 continuous minimum validation and substantial method construction remain
+authorized. Sole hub01a1471a-127c-76d2-b149-845da59a931f owns canonical/index/Git
+until the NEW actual-compaction HUB_V005 successor is registered and ACKed.
+Existing METHODV01001a146d1-7c67-72b0-843b-59585c6d1052 and literatureV002
+01a14621-0df6-7891-be20-e0d12b38d5cd remain STOPPED/standby; preserve role IDs.
+Final scientific mainline and both capability routes remain user-owned.
 
-NEW RNA-adaptive object COMPLETE/FROZEN_ACCEPTED. Final complete-version96checks
-PASS0fail/error/skip43.488s, genuine invented verifier/CLI/fullpipeline included;
-23source/test pins and38transitive execution source pins. Source completion
-knowledge/research_hub_20261016/adaptive_source_completion_v002.json SHA5289e66f...
-Independent checker13invented helpers pass1.175s after NEWresource-bound update;
-actual checker gate neverrun. No old77/83/14 rerun or actual fit from sourcechecks.
+ELEVENTH actual config61adf050... is COMPLETE/exit0/independentPASS. Never invoke
+PID68468/controller45870 again. Four fixed100step H-only neural fits + one Hscaler
+returned; all16 heldT,p saved before heldRNA. Primary product risk field .03773791486,
+mean .03356154730, direct .02189600231, PPML .03873178471. Field screen FAIL:
+72.3507percent worse direct ALL4,12.4439percent worse mean on average;2.5660percent
+better PPML is mixed. STOP expansion/tuning of this fixed orientation object.
 
-Uniform pilot -> RNA-conditioned second edge -> symmetric padding SAMEBmin4 ->
-positive final-observation RB, exact designunbiasedness for fixed lawful policy.
-260conditional squared-difference learner, train-only H/RNA scalers, lambda.001/
-radius10/PG500/60s; refitted noRNA control. Direct387/ridge1, actual adaptive pS,
-raw+range outputs share one fit. Five new arms plus all8 frozen old readouts.
-UniformRB exactly equals old padded molecular; duplicates are disclosed.
+POSTHOC no-fit T0/p.5 null risk .02205033066. Direct improves only .6998913percent,
+E1 worse/other3 better, despite34.7587percent gain vs mean/43.4676percent vs PPML.
+No useful nontrivial capability established; no promotion from weak comparisons.
+999/49800 evalqueries have nonzero A+B; all observedzero products/weights stay.
+Null is a diagnostic, not a changed primary/screen. Preserve every adverse result.
 
-Explicit immutable H-only policy bundles now prepare ONCE/ROI before heldRNA;
-raw fullvalidation remains, no RNAcache. Matched invented fulltile647S/1941fresh
-acquisitions56.4877623->13.4833057s, checksum236748.23176948016 identical. Newprep
-.0065886s included; four nofollow stat checks/guard, learned callbacks/broker/IO.
-Fulllease/barrier/privatebank duplicate checks and real loading excluded, so no
-actual cap-compliance claim. Exact pre-repair source and measured evidence kept.
+Actual outer156.5685212s/inner148.7295470s/RSS778321920B/output23293046B,
+400AdamW/303PPMLprofiles/7426IPFsweeps. New5objects=1scaler+4models; modelreport4
+is a separate count. Global ledger11calls/56objects/1940AdamW; prior Armijo100,
+trainingFW16, sourcePG58+19, deploymentFW121551 and inheritedPCA2 stay separate.
+Summary experiments/H_ONLY_ARRANGEMENT_20261017/result_summary_v001.json;
+result manifest manifests/h_only_arrangement_development_20261017.json binds
+raw result/terminal/independent report/null. Final checker already PASS6.1614s,
+adds0fits/calls; no same-version rerun needed. All executed code/config stay fixed.
 
-NEW actual config 7e986ed778d765e681e7f0a15c4c81087c5fc84ad5c1b13aeca7c203a2da97f5 RELEASED_ONCE underD186,
-experiments/QUERY_ADAPTIVE_20261017/actual_config_v002.json; source38 frozen,
-25operational+5metadata pins, original304/67/189bank/all8adaptive/A1unavailable.
-One exclusive work/method_construction_20261016/query_adaptive_v002/actual_run01,
-ACTUAL_RUNNING_ONCE, PID67756/exec48159; lease+invocation consumed. Resource card fixes3000s TOTAL/
-360s per named source-law stage/3GiB/256MiB/1CPU, PG60s/model unchanged. Geometry
-projects1589.97s heldprediction and Fadaptive294.435s before omittedchecks; NEW360
-stage gives finite reserve BEFORE any actualadaptiveconfig/outcome. Previous
-547/4ba/0d2a actual budgets/results stay immutable; no retry/cap rescue.
+NEXT substantial changed construction: critical delegate /root/symmetric_next_construction
+uses6-astra/ultra and owns ONLY knowledge/research_hub_20261016/
+symmetric_next_construction_v001.md and same-stem.json. It is ACTIVE, no payload,
+source, fit or run. Complete full conditional cross-moment/relative program
+association mechanism retaining symmetric covariance; derive observation nuisance,
+replication/shared learning, identifiability, training/deploy and null/strong controls.
+No single realized rank-one product is a population association label. Wait for
+explicit COMPLETE_STOPPED before intake/taking these files; do not duplicate work.
+Then construct minimal NEW source/known-law discriminator, with existing METHODV010
+dispatched only after concrete new interface/ownership. No real fit from math alone.
 
-Prospective QUERY_ADAPTIVE_FALSIFIER_20261017_v002.md: >=20%sourceequal MSE decrease
-vs EACH12 fixed comparison readouts AND strictly better ALL4sources vs EACH.
-Operational screen, no clinical/statistical/journal threshold. Every outcome and
-cost remains visible. All4case predictions/q audit/journals persist before fullT
-or cached numericoldcontrol reads. B/6B PER hypothetical acquisition; no physical
-assay cost claim. Patient/QC/aliases/pretraining unknown; no untouched confirmation.
-
-NEXT follow EXISTING PID67756/exec48159 to terminal; NEVER invoke again.
-Charge actual returned fits/PG/solves dynamically; inheritedPCA2/old9calls47objects
-separate. Follow existing process to terminal status, no restart/reinvoke. Root
-runs tools/research_hub_20261016/verify_adaptive_actual_v002.py ONLY AFTER exit0+
-ADAPTIVE_ACTUAL_COMPLETE/scientifictrue/exactSHA (process receipt includes SHA).
-Then preserve negative/mixed/failure and continue changed substantial method work.
-No B/gene/floor/lambda/radius/step/data rescue, final mainline user-owned.
-
-Previous ninth config0d2a completed exit0 and independently verified: fulljoint
-0.07434669979 loses simplepacket0.06794875764 ALL4sources (9.4158%worse), reference
-0.07300044021 (1.8442%worse); diagonal0.6193%gain mixed. ScreenFAIL/noexpansion.
-168/189full eval laws timeunresolved; no ideal-theory rejection. SourcePG58 and
-H-onlydeploymentFW121551 separate from historical1540AdamW/100meanArmijo/16trainingFW.
-Old547 all4negative/CLIexit1after-save and4ba E1runtimefail unscored preserved.
+Same8 repeatedlyadaptive HER2ST cases; BCD3 reported patients versus EFGH4 other
+reported patients within ONE cohort, no untouchedconfirmation. Native legacy1kST,
+notVisium/cells; clinicalletter conflict and knownSTNet aliases remain bounded.
+V007 identity intake and original rawdata/masks/splits remain unchanged. No HEST
+homogeneous independentpatientmultistudy cohort established/acquired. No data rescue.
 
 ## Evidence and recovery
 
-Completed path after9th invocation is9realinvocations/47fittingobjects/1540AdamWupdates
+Completed path after11th invocation is11realinvocations/56fittingobjects/1940AdamWupdates
 +100Armijo steps+16Frank-Wolfe expansions on the
 same8adaptiveHER2STcases. Nativecatalogue/support/masks/zeros/sourcealias/encoder
 pretraining limits and195historicalsource/test bytes remain intact. No untouched
@@ -362,7 +349,7 @@ field100fixedupdates risk5.50279194 beats ALLfree-mean optimum5.53120346; truecy
 knowledge/research_hub_20261016/arrangement_constructed_learning_v001.json.
 This establishes learnednonmean behavior only; next realadapter remains source-only.
 
-## D204 current concrete action
+## Historical D204 release and invocation snapshot (superseded by D205 L3)
 
 H-onlyminimum source/card/config61adf050... RELEASED_ONCE after42scopedadapter
 checks and19independentcheckerunits+finalinventedfullpipeline PASS. Core14/prior38
@@ -376,3 +363,9 @@ Primarynewproperproductrisk/query/scorebar in protocol H_ONLY_ARRANGEMENT_FALSIF
 V007primarymetadata resolves within-reported-study BCD3vsEFGH4patients, oneadaptive
 cohort; knownSTNetaliases/clinicalletterconflict do not allow newclinicaljoins or
 independentconfirmation. Rawdata/splits unchanged. Finalscientificmainline unselected.
+
+D204 actualinvokedONCE: PID68468/controllerexec45870/config61adf050..., sourcecommit
+217b1924a3a5ecd94fabf9bfc7810f7c79e11a3e/treef6884e9cf..., exactprivate54files
+verified. Newlease/attempt consumed. Followexistingprocess/terminalreceipt; NEVER
+reinvoke.18algorithm sources+controller stayfrozen. No currentoutcome read.
+Completedledger10/51 beforethisactive11thattempt; actualfitcosts pending.

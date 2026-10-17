@@ -1,3 +1,13 @@
+HUB010 FINAL REGISTRATION / 2026-10-17T14:53:11.130960+00:00
+READY sole hub V011 01a14a55-e797-76e3-9339-a7566069ee24; predecessor V010 01a149d3-686d-7ab1-9e29-80b4d459ae5c
+ALL canonical/index/Git/server writes STOPPED after this registration. Same sole
+repository and stopped METHODV013/LITV003 retained. Sidebar41/child membership
+verified. Both scientific jobs terminal/verified; latest direction-discussion-first
+choice retained. Commit ffab6268d9602a2364d882ab8d2372f6fd268e22/tree71d34727a80feb6e410613f75a54092a6336e9e9
+was privately synchronized and verified. Only actual-ID/READY/sidebar registration
+metadata changed after child creation; successor owns remaining administrative sync.
+Receipt manifests/continuation_20261017_hub_v010.json; review10complete/next15.
+
 D231 / Actual HUB010: project review10 COMPLETE; next due15. Full mandate/PLAN
 recovered, both readonly helpers COMPLETE_STOPPED. Single successor is PREPARING;
 no competing writer or scientific job. Receipt manifests/continuation_20261017_hub_v010.json
@@ -69,8 +79,8 @@ recent invocations13, lifetime total UNKNOWN.
 
 ## Ownership and next action
 
-Sole scientific repo C:/Users/fsy/Desktop/VirtualST_Methods. Current hub V010
-01a149d3-686d-7ab1-9e29-80b4d459ae5c alone owns canonical/index/Git/transport/release.
+Sole scientific repo C:/Users/fsy/Desktop/VirtualST_Methods. Current hub V011
+01a14a55-e797-76e3-9339-a7566069ee24 alone owns canonical/index/Git/transport/release.
 METHOD V013 01a14978-b8c1-7513-8c37-ab17b11bbfd4 and LITERATURE V003
 01a147d4-99c8-7851-8ae1-423eb625113d are COMPLETE_STOPPED; preserve these roles.
 All v002/checker writers stopped. Conceptual 6-astra/ultra helper completed read-only;

@@ -2,6 +2,7 @@
 
 Version7.17 / 2026-10-17 / D231. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
+Current hub V011 01a14a55-e797-76e3-9339-a7566069ee24; predecessor shared/Git/server writes STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English project records. Routine gpt-6.1-sol/ultra;
 key innovation only gpt-6-astra/ultra; no fallback/runtime attestation.

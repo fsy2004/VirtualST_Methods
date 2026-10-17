@@ -3254,3 +3254,5 @@ Evidence: knowledge/research_hub_20261016/native_micro_v002_actual_result_v010.j
 ## D231 / 2026-10-17 / Actual HUB010, completed project review10 and discussion-first continuation
 
 Actual automatic compaction observed; one successor pending verified handoff/READY registration. Project review10 completed from bounded root/delegate coverage at knowledge/research_hub_20261016/project_reanchor_hub010_v001.md. Both native micros and all writers stopped; same repo/roles, latest discussion-first user choice preserved. No new experiment/source dispatch. Next review15. Receipt manifests/continuation_20261017_hub_v010.json.
+
+D231 HUB010 finalregistration: READY solehub 01a14a55-e797-76e3-9339-a7566069ee24; predecessor 01a149d3-686d-7ab1-9e29-80b4d459ae5c allshared/index/Git/server writes STOPPED. Same roles, sidebar41/membership verified, review10complete/next15. User directiondiscussion precedes experiments.

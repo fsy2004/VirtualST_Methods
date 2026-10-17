@@ -354,3 +354,25 @@ before NEWactualcard/config; no realfit or selectedfinalmainline now. Prospectiv
 one exploratory discriminator, not replace oldcapturedcountMSE or establish
 clinical/patient/independent/scaleclaims. D186 ordinary minimumvalidation remains
 authorized; final scientificmainline stays user-owned.
+
+D203 concrete learning discriminator: one exact two-state integer-count law, sameH/means2,
+field100fixedupdates risk5.50279194 beats ALLfree-mean optimum5.53120346; truecycle
+.51082562 versus learned.48741254, oracleexcess6.24845e-5. BothfitsMAX_STEPS,
+2constructedfits+1scaler,0scientificfits/calls, no tuning. Receipt
+knowledge/research_hub_20261016/arrangement_constructed_learning_v001.json.
+This establishes learnednonmean behavior only; next realadapter remains source-only.
+
+## D204 current concrete action
+
+H-onlyminimum source/card/config61adf050... RELEASED_ONCE after42scopedadapter
+checks and19independentcheckerunits+finalinventedfullpipeline PASS. Core14/prior38
+unchanged, algorithm18runtimepins frozen. Card600stotal/90sstage/3GiB/256MiB/1CPU;
+same fixed100steps60spermodel/.001/rank4/seed20261017. Metadata-only actualpositive
+release check passed withoutnumericimport/values/outputclaim. NEXT sync inspected
+stoppedscope then invokeONCE via tools/research_hub_20261016/run_h_only_arrangement_v001.py,
+followterminal/configgate and independentchecker; no retry/cap/parameter rescue.
+10calls51objects is still completedledger before newinvocation; actualfitsdynamic.
+Primarynewproperproductrisk/query/scorebar in protocol H_ONLY_ARRANGEMENT_FALSIFIER_20261017_v001.md.
+V007primarymetadata resolves within-reported-study BCD3vsEFGH4patients, oneadaptive
+cohort; knownSTNetaliases/clinicalletterconflict do not allow newclinicaljoins or
+independentconfirmation. Rawdata/splits unchanged. Finalscientificmainline unselected.

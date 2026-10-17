@@ -1,0 +1,232 @@
+{
+  "schema": "virtualst.h_only_arrangement.adapter_intake.v1",
+  "created_utc": "2026-10-17T00:57:29.655018+00:00",
+  "status": "FROZEN_ACCEPTED_SOURCE_AND_FINAL_INVENTED_CHECKER_ROUNDTRIP",
+  "scientific_evidence": false,
+  "source_completion": {
+    "path": "knowledge/method_construction_20261016/h_only_arrangement_adapter_v001/completion_v001.json",
+    "bytes": 23041,
+    "sha256": "bd91233b84d8f73f5bbd3cba7ceea012279511d6b500c561c1496cc0286705f4"
+  },
+  "runtime_source_pins": [
+    {
+      "bytes": 83,
+      "path": "src/virtualst/__init__.py",
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "bytes": 84,
+      "path": "src/virtualst/method_construction_20261016/__init__.py",
+      "sha256": "968d0e766f1ffb07e8f74cf5598826c1224bbb6baab46b741b1fcf3a12ab14e9"
+    },
+    {
+      "bytes": 81,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/__init__.py",
+      "sha256": "1322387c1cb1e3cebfa90443b12de3448409a895571ad3d881e0148ffe795932"
+    },
+    {
+      "bytes": 6533,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/evaluation.py",
+      "sha256": "2555b10023fe1bb3a633761f1ff7c1fe422801fdc71d31396cca5b7eae945fd6"
+    },
+    {
+      "bytes": 9067,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/geometry.py",
+      "sha256": "c2d4b4dfd964533a3bba5658146b3a244f01b16f5ce3d3f0fc8ae08e8adaa149"
+    },
+    {
+      "bytes": 19613,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/real_adapter.py",
+      "sha256": "5cc571044ee34440383e8067d745bfc0f638fd114ce4f7523edd6e0b7c1886be"
+    },
+    {
+      "bytes": 34390,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/release.py",
+      "sha256": "27db46df55f8a1b14edf4fd93f4d33babdeebdfe178e821cc97ca3d6dbe69241"
+    },
+    {
+      "bytes": 17459,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/runner.py",
+      "sha256": "ca48970c66b59174a7d30e4ae53a86ed48cda38c8fbc341464a2914eb5c09f33"
+    },
+    {
+      "bytes": 19711,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/weighted_fit.py",
+      "sha256": "b1d38f1e1eb094adbc144f089892260979709ddcf6e882c0519849ba804ec52c"
+    },
+    {
+      "bytes": 85,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/__init__.py",
+      "sha256": "9e94788db15bf1c7e67b38f7ab2a79d470ca45e987e5d438c751b9048b4c0f55"
+    },
+    {
+      "bytes": 15351,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/contract.py",
+      "sha256": "fcb246270267b794a32c2e2cf874df85627210515883272f77a731ce084d46e0"
+    },
+    {
+      "bytes": 15378,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/deployment.py",
+      "sha256": "7958a26548721c3b001fdb53fdb73e036ff295f58d1a2e945fb2b139cf8e7bb4"
+    },
+    {
+      "bytes": 3203,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/kernel.py",
+      "sha256": "ecde9160d5a10d48d448dc2537b4e448dac1f3915a4ee41a5e92a35f0f2a4c74"
+    },
+    {
+      "bytes": 10121,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/learning.py",
+      "sha256": "df5f86c97d1df787830f3118463ccf9db3d3b48fbda1e65c719323260879172f"
+    },
+    {
+      "bytes": 10504,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/model.py",
+      "sha256": "6e0acfe098660556711a0ecf148f2de87611861654f08f525907a85c3ba98950"
+    },
+    {
+      "bytes": 22966,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/ppml.py",
+      "sha256": "3217639987129bf839431b51d27d2677229097bc368d68271859dfa516b9b687"
+    },
+    {
+      "bytes": 5813,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/scaler.py",
+      "sha256": "c1be77ea122aa462c620c91002f646e890db7e9a6902471205545b4ced2e1524"
+    },
+    {
+      "bytes": 1204,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/utils.py",
+      "sha256": "5cf8688aa581fc5938f408262f080090e78cf8e49e4f4dcaf3ed49d5cfd96c46"
+    }
+  ],
+  "source_test_count": 12,
+  "scoped_tests": 42,
+  "verification": {
+    "kind": "scopedcomponentchecks+one completefinalinventedpipeline, notonecombined42testtiming",
+    "environment": {
+      "PYTHONPATH": "src",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "commands": [
+      {
+        "command": "python -X utf8 -m unittest discover -s tests/method_construction_20261016/h_only_arrangement_adapter_v001 -p test_release.py -v",
+        "tests": 15,
+        "pass": true,
+        "unittest_seconds": 18.034
+      },
+      {
+        "command": "python -X utf8 -m unittest discover -s tests/method_construction_20261016/h_only_arrangement_adapter_v001 -p test_geometry.py -v",
+        "tests": 5,
+        "pass": true,
+        "unittest_seconds": 0.377
+      },
+      {
+        "command": "python -X utf8 -m unittest discover -s tests/method_construction_20261016/h_only_arrangement_adapter_v001 -p test_real_adapter.py -v",
+        "tests": 6,
+        "pass": true,
+        "unittest_seconds": 15.667
+      },
+      {
+        "command": "python -B -m unittest discover -s tests/method_construction_20261016/h_only_arrangement_adapter_v001 -p test_weighted_fit.py -v",
+        "tests": 10,
+        "pass": true,
+        "unittest_seconds": 4.119
+      },
+      {
+        "command": "python -X utf8 -m unittest discover -s tests/method_construction_20261016/h_only_arrangement_adapter_v001 -p test_runner.py -v",
+        "tests": 6,
+        "pass": true,
+        "unittest_seconds": 28.985,
+        "outer_seconds": 35.8683342,
+        "log": {
+          "path": "work/method_construction_20261016/h_only_arrangement_adapter_v001/runner/checks_v002.log",
+          "bytes": 1250,
+          "sha256": "b0217f13ec1f84613bd91a73f4f1f53a22490afaa12b54fceb62a7b35e9542df"
+        },
+        "process": {
+          "path": "work/method_construction_20261016/h_only_arrangement_adapter_v001/runner/checks_v002_process.json",
+          "bytes": 717,
+          "sha256": "88bed5e81b09635efccac82ebeb893eab3b8ccf54f1b03612b0a8ce4b5f4d95d"
+        }
+      }
+    ],
+    "total_distinct_tests": 42,
+    "combined_namespace_suite_run": false,
+    "core_old_suites_rerun": false,
+    "historical_reds": [
+      {
+        "scope": "weightedfit",
+        "observation": "Initial8checks7pass/1error: frozen core raisednumericValueError outsidefirstrollbackcatch. Correctedonlynewweightedfit explicitpoststepfinitecheck/catch;10finalpass."
+      },
+      {
+        "scope": "runner",
+        "observation": "Initial6checks5pass/1error: analyticalfakeHsectionID didnotmatchdeclaredE1. Correctedtestinputonly; productioncodeunchanged. Final6pass.",
+        "log": {
+          "path": "work/method_construction_20261016/h_only_arrangement_adapter_v001/runner/checks_v001.log",
+          "bytes": 2382,
+          "sha256": "1f571a55152d71b36105f0c1b6889ea65c7daa9a2b65d6b5489e4e085cd3e64d"
+        }
+      }
+    ],
+    "important_behavior": [
+      "byte/source/config/native/header/gene/selection binding andoneattemptfailclosed",
+      "original67/189ROIweights vsoccupied ornew71wrongdenominator",
+      "all4model/all4heldpredictions-beforeRNA realformatfakepipeline",
+      "unobservedNone/incompletefail, observedbothzero realloss0",
+      "sourceROI-vsquartetuniformanalyticrisk andfixedprospectivescreen",
+      "PPMLunavailable nofallback/nohelddecode andlaterfailure fitworkpreserved"
+    ]
+  },
+  "verifier_completion": {
+    "path": "knowledge/research_hub_20261016/h_only_arrangement_verifier_source_v001.json",
+    "bytes": 6729,
+    "sha256": "bb89cc0de77c01f7d751760394348f70cbfe26b8d9e4632db0cbdaee7b1007e7"
+  },
+  "verifier_source": {
+    "path": "tools/research_hub_20261016/verify_h_only_arrangement_v001.py",
+    "bytes": 55879,
+    "sha256": "455de9bf7944f592f9876d9f8afc547afbc5a8dc202a023026d3a3de55002c66"
+  },
+  "verifier_unit_tests": 19,
+  "final_fixture_roundtrip": {
+    "unit_checks": 19,
+    "unit_status": "PASS",
+    "test_output": {
+      "path": "work/research_hub_20261016/h_only_arrangement_verifier_v001/final_integration_v001/unit_checks_stderr.txt",
+      "bytes": 3049,
+      "sha256": "730b7ea54c4c5535e130da7ff03f81cfa419b5c746448fc35f4be4fef95d2f45"
+    },
+    "test_process": {
+      "path": "work/research_hub_20261016/h_only_arrangement_verifier_v001/final_integration_v001/unit_checks_process.json",
+      "bytes": 419,
+      "sha256": "33645967885fee81f1208b001432ebafabde7b9e1551b922c11fef1a6933ad6a"
+    },
+    "complete_pipeline": "PASS_EXIT0",
+    "complete_report": {
+      "path": "work/research_hub_20261016/h_only_arrangement_verifier_v001/final_integration_v001/invented_pipeline_check/report.json",
+      "bytes": 3008,
+      "sha256": "2627273cf644fb4698ddc421150de5b8b19f4d4055ec6e0f4ceefd3a6d9b1bc7"
+    },
+    "negative_metadata": "EXPECTED_METADATA_REJECTION",
+    "negative_report": {
+      "path": "work/research_hub_20261016/h_only_arrangement_verifier_v001/final_integration_v001/negative_metadata.json",
+      "bytes": 1532,
+      "sha256": "8ba023013a6c59037faf66fe92f28bb99fae19bf24c64428a5da6d95948b391b"
+    },
+    "full_integration": {
+      "path": "work/research_hub_20261016/h_only_arrangement_verifier_v001/final_integration_v001/completion.json",
+      "bytes": 5499,
+      "sha256": "3dec13a964befa2154ba4154286e5f3cc3c87a029d2f56970dbc93d2daaab7b8"
+    },
+    "producer_manifest_pins_verified_after_gate": 102
+  },
+  "actual_payload_values_decoded": 0,
+  "scientific_fits_or_calls_added": 0,
+  "core14_prior38_unchanged": true,
+  "next": "Root prospective resource/card/config metadata freeze; genuine actual invocation remains unstarted. Patient/alias audit independently active; no clinical attribute join by rawfolderletter."
+}

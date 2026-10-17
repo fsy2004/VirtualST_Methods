@@ -447,3 +447,8 @@ tools/research_hub_20261016/adaptive_result_verifier_v002/** -text
 # Preserve the source of the metadata-corrected independent checker and regressions.
 tools/research_hub_20261016/verify_adaptive_actual_v006.py -text
 tests/research_hub_20261016/test_adaptive_checker_metadata_v006.py -text
+
+# Preserve final H-only independent verifier and its constructed integration checks.
+tools/research_hub_20261016/verify_h_only_arrangement_v001.py -text
+tests/research_hub_20261016/h_only_arrangement_verifier_v001/** -text
+tools/research_hub_20261016/run_h_only_arrangement_v001.py -text

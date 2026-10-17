@@ -1,0 +1,97 @@
+{
+  "schema": "virtualst.targeted_patient_identity_extraction.v1",
+  "created_utc": "2026-10-17T00:55:20.871583+00:00",
+  "claims": [
+    {
+      "id": "I1",
+      "status": "CONFIRMED_PRIMARY_AUTHOR_REPORTED",
+      "claim": "Within the original2021 cohort, A through H designate eight different reported individuals, rather than eight generic section identifiers.",
+      "support": [
+        {
+          "source": "PAPER",
+          "locator": "/article/body/sec[@id=\"Sec2\"]/p[1]",
+          "reason": "Explicitly associates eight individuals with patient letters A-H and defines same-individual sections as replicates."
+        },
+        {
+          "source": "SUPP",
+          "locator": "Supplementary Table2, PDF/printedp30, patient column A-H",
+          "reason": "The clinical receptor table independently presents one row per patient letter."
+        }
+      ],
+      "limit": "Author-reported within-study identities; not an independent biological/genetic identity assay or cross-study deduplication."
+    },
+    {
+      "id": "I2",
+      "status": "CONFIRMED_PRIMARY",
+      "claim": "The original study has six sections for each of A-D and three sections for each of E-H.",
+      "support": [
+        {
+          "source": "PAPER",
+          "locator": "//sec[@id=\"Sec30\"]/p[1]"
+        },
+        {
+          "source": "SUPP",
+          "locator": "Supplementary Figure1, PDF/printedp2, A-H stacks and caption"
+        }
+      ],
+      "limit": "Each patient remains one reported individual; section count is not patient count."
+    },
+    {
+      "id": "I3",
+      "status": "CONFIRMED_PRIMARY",
+      "claim": "Supplementary Figure1 specifies16-micrometer sections,32-micrometer separation for the six A-D cryosections, and three consecutive cryosections for E-H.",
+      "support": [
+        {
+          "source": "SUPP",
+          "locator": "Supplementary Figure1, PDF/printedp2, complete caption and diagram"
+        }
+      ],
+      "limit": "This supports the sectioning design; it does not itself map filename numeric suffixes to anatomical serial positions."
+    },
+    {
+      "id": "I4",
+      "status": "CONFIRMED_PRIMARY",
+      "claim": "The relevant clinical table is Supplementary Table2 onp30. It gives ER/PgR status for patient letters A-H, with B the only PgR-positive row and all ER entries negative. Supplementary Table1 onp29 concerns within-patient ERBB2 cluster comparisons.",
+      "support": [
+        {
+          "source": "SUPP",
+          "locator": "Supplementary Table2p30 and Supplementary Table1p29"
+        }
+      ],
+      "limit": "Neither targeted table gives the numeric tumor Nr or a STNet/BT/BC alias crosswalk."
+    },
+    {
+      "id": "I5",
+      "status": "UNRESOLVED_WITHIN_TARGETED_PAPER_SCOPE",
+      "claim": "The targeted original text, experimental-setup figure and clinical receptor table do not establish a published-letter to legacy ten-patient numeric-Nr crosswalk, or directly certify current selected E1/F1/G2/H1 mixed-lineage filenames.",
+      "support": [
+        {
+          "source": "PAPER",
+          "locator": "Targeted identity/Methods locators above"
+        },
+        {
+          "source": "SUPP",
+          "locator": "Supplementary Figure1p2; Supplementary Table2p30"
+        }
+      ],
+      "limit": "No claim that such a crosswalk is absent everywhere. The independent official release audit belongs to the root; legacy ten-row clinical letters must not be blindly joined to eight published labels."
+    },
+    {
+      "id": "I6",
+      "status": "BOUNDARY_PRESERVED",
+      "claim": "A1/B1/C1/D1 may be treated as four different original reported patients only after official filename-to-original-letter linkage is independently established. Current E-H aliases require their own source linkage.",
+      "support": [
+        {
+          "source": "PAPER",
+          "locator": "I1 supplies the conditional original-cohort identity fact"
+        }
+      ],
+      "limit": "No declaration of new independent validation: all eight current cases remain adaptive. Cross-study aliases and foundation-model/pretraining overlap remain unknown."
+    }
+  ],
+  "prose_quote_words_per_source": {
+    "PAPER": 0,
+    "SUPP": 0
+  },
+  "no_filename_alias_proof_claimed": true
+}

@@ -1,0 +1,448 @@
+{
+  "schema": "virtualst.h_only_arrangement_adapter.source_completion.v1",
+  "status": "COMPLETE_STOPPED",
+  "all_writes_stopped": true,
+  "completed_utc": "2026-10-17T00:50:21.216738+00:00",
+  "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "hub": "01a1471a-127c-76d2-b149-845da59a931f",
+  "method_worker": "01a146d1-7c67-72b0-843b-59585c6d1052",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning_effort": "ultra",
+  "runtime_identity_attested": false,
+  "automatic_fallback": false,
+  "source_only": true,
+  "scientific_evidence": false,
+  "actual_numeric_payloads_decoded": 0,
+  "actual_scientific_fits": 0,
+  "actual_scientific_invocations": 0,
+  "actual_new_config_card_release_written": false,
+  "actual_authorization_positive_path_executed": false,
+  "old_scientific_lease_or_cli_reused": false,
+  "old_namespace_tests_rerun": false,
+  "frozen_core14_verified_unchanged": true,
+  "prior_actual38_modified": 0,
+  "git_mutations": 0,
+  "canonical_index_registry_edits": 0,
+  "installs": 0,
+  "downloads": 0,
+  "pins": [
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/__init__.py",
+      "bytes": 81,
+      "sha256": "1322387c1cb1e3cebfa90443b12de3448409a895571ad3d881e0148ffe795932"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/evaluation.py",
+      "bytes": 6533,
+      "sha256": "2555b10023fe1bb3a633761f1ff7c1fe422801fdc71d31396cca5b7eae945fd6"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/geometry.py",
+      "bytes": 9067,
+      "sha256": "c2d4b4dfd964533a3bba5658146b3a244f01b16f5ce3d3f0fc8ae08e8adaa149"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/real_adapter.py",
+      "bytes": 19613,
+      "sha256": "5cc571044ee34440383e8067d745bfc0f638fd114ce4f7523edd6e0b7c1886be"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/release.py",
+      "bytes": 34390,
+      "sha256": "27db46df55f8a1b14edf4fd93f4d33babdeebdfe178e821cc97ca3d6dbe69241"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/runner.py",
+      "bytes": 17459,
+      "sha256": "ca48970c66b59174a7d30e4ae53a86ed48cda38c8fbc341464a2914eb5c09f33"
+    },
+    {
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/weighted_fit.py",
+      "bytes": 19711,
+      "sha256": "b1d38f1e1eb094adbc144f089892260979709ddcf6e882c0519849ba804ec52c"
+    },
+    {
+      "path": "tests/method_construction_20261016/h_only_arrangement_adapter_v001/test_geometry.py",
+      "bytes": 4929,
+      "sha256": "666f29a9f1f8da9f6b9ff92200c8b20de35a05f3c1b4f4cc8eeee8fe5f0a6c71"
+    },
+    {
+      "path": "tests/method_construction_20261016/h_only_arrangement_adapter_v001/test_real_adapter.py",
+      "bytes": 8455,
+      "sha256": "08f45d342798764cabc68ffd4faace205eef65a757e10168c81af1286b71e716"
+    },
+    {
+      "path": "tests/method_construction_20261016/h_only_arrangement_adapter_v001/test_release.py",
+      "bytes": 17334,
+      "sha256": "b56ad5464090fd556b116e14ed85c210d6ca7df3a2fad81e570ad2ec18852f90"
+    },
+    {
+      "path": "tests/method_construction_20261016/h_only_arrangement_adapter_v001/test_runner.py",
+      "bytes": 10442,
+      "sha256": "c1f2cb8febac8168a748c519e88d374eb49a1a08670b85080cbfc635e01cdde1"
+    },
+    {
+      "path": "tests/method_construction_20261016/h_only_arrangement_adapter_v001/test_weighted_fit.py",
+      "bytes": 13183,
+      "sha256": "902e5e1ece1247b15e081a8643cae128fba45b0c7c0e202505568d2da8588af9"
+    }
+  ],
+  "runtime_source_pins": [
+    {
+      "bytes": 83,
+      "path": "src/virtualst/__init__.py",
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "bytes": 84,
+      "path": "src/virtualst/method_construction_20261016/__init__.py",
+      "sha256": "968d0e766f1ffb07e8f74cf5598826c1224bbb6baab46b741b1fcf3a12ab14e9"
+    },
+    {
+      "bytes": 81,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/__init__.py",
+      "sha256": "1322387c1cb1e3cebfa90443b12de3448409a895571ad3d881e0148ffe795932"
+    },
+    {
+      "bytes": 6533,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/evaluation.py",
+      "sha256": "2555b10023fe1bb3a633761f1ff7c1fe422801fdc71d31396cca5b7eae945fd6"
+    },
+    {
+      "bytes": 9067,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/geometry.py",
+      "sha256": "c2d4b4dfd964533a3bba5658146b3a244f01b16f5ce3d3f0fc8ae08e8adaa149"
+    },
+    {
+      "bytes": 19613,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/real_adapter.py",
+      "sha256": "5cc571044ee34440383e8067d745bfc0f638fd114ce4f7523edd6e0b7c1886be"
+    },
+    {
+      "bytes": 34390,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/release.py",
+      "sha256": "27db46df55f8a1b14edf4fd93f4d33babdeebdfe178e821cc97ca3d6dbe69241"
+    },
+    {
+      "bytes": 17459,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/runner.py",
+      "sha256": "ca48970c66b59174a7d30e4ae53a86ed48cda38c8fbc341464a2914eb5c09f33"
+    },
+    {
+      "bytes": 19711,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/weighted_fit.py",
+      "sha256": "b1d38f1e1eb094adbc144f089892260979709ddcf6e882c0519849ba804ec52c"
+    },
+    {
+      "bytes": 85,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/__init__.py",
+      "sha256": "9e94788db15bf1c7e67b38f7ab2a79d470ca45e987e5d438c751b9048b4c0f55"
+    },
+    {
+      "bytes": 15351,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/contract.py",
+      "sha256": "fcb246270267b794a32c2e2cf874df85627210515883272f77a731ce084d46e0"
+    },
+    {
+      "bytes": 15378,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/deployment.py",
+      "sha256": "7958a26548721c3b001fdb53fdb73e036ff295f58d1a2e945fb2b139cf8e7bb4"
+    },
+    {
+      "bytes": 3203,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/kernel.py",
+      "sha256": "ecde9160d5a10d48d448dc2537b4e448dac1f3915a4ee41a5e92a35f0f2a4c74"
+    },
+    {
+      "bytes": 10121,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/learning.py",
+      "sha256": "df5f86c97d1df787830f3118463ccf9db3d3b48fbda1e65c719323260879172f"
+    },
+    {
+      "bytes": 10504,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/model.py",
+      "sha256": "6e0acfe098660556711a0ecf148f2de87611861654f08f525907a85c3ba98950"
+    },
+    {
+      "bytes": 22966,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/ppml.py",
+      "sha256": "3217639987129bf839431b51d27d2677229097bc368d68271859dfa516b9b687"
+    },
+    {
+      "bytes": 5813,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/scaler.py",
+      "sha256": "c1be77ea122aa462c620c91002f646e890db7e9a6902471205545b4ced2e1524"
+    },
+    {
+      "bytes": 1204,
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001/utils.py",
+      "sha256": "5cf8688aa581fc5938f408262f080090e78cf8e49e4f4dcaf3ed49d5cfd96c46"
+    }
+  ],
+  "documentation_pins": [
+    {
+      "path": "knowledge/method_construction_20261016/h_only_arrangement_adapter_v001/adapter_API.md",
+      "bytes": 3460,
+      "sha256": "1d95001434b438d3d3e786a756874a4c6a61e08743069565650428257097a4cc"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/h_only_arrangement_adapter_v001/PIPELINE_API.md",
+      "bytes": 9255,
+      "sha256": "ea5d2a0ccfb0a64c22852eabe392d1ba6f2939a74ca5054e43d1e4d5d4dc9b1e"
+    }
+  ],
+  "protocol": {
+    "path": "protocols/H_ONLY_ARRANGEMENT_FALSIFIER_20261017_v001.md",
+    "bytes": 6674,
+    "sha256": "2db82fa8fcfce8fc825ca863aeb2643c756228d54371ac22eb2d09cd59c8cbeb"
+  },
+  "core_completion": {
+    "path": "knowledge/method_construction_20261016/h_only_arrangement_v001/completion_v001.json",
+    "bytes": 15439,
+    "sha256": "998ca787b54fc45af6ae41202ae3d36e59615e4c5dffdbd463564eb1eb90d180"
+  },
+  "ownership": {
+    "parent_METHOD_V010": [
+      "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/__init__.py",
+      "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/evaluation.py",
+      "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/runner.py",
+      "tests/method_construction_20261016/h_only_arrangement_adapter_v001/test_runner.py",
+      "knowledge/method_construction_20261016/h_only_arrangement_adapter_v001/PIPELINE_API.md",
+      "knowledge/method_construction_20261016/h_only_arrangement_adapter_v001/completion_v001.json",
+      "work/method_construction_20261016/h_only_arrangement_adapter_v001/runner/**",
+      "work/method_construction_20261016/h_only_arrangement_adapter_v001/retained_fixture_manifest_v001.json",
+      "work/method_construction_20261016/h_only_arrangement_adapter_v001/header_scale_cost_v001.py",
+      "work/method_construction_20261016/h_only_arrangement_adapter_v001/header_scale_cost_v001.json"
+    ],
+    "/root/features": [
+      "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/geometry.py",
+      "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/real_adapter.py",
+      "tests/method_construction_20261016/h_only_arrangement_adapter_v001/test_geometry.py",
+      "tests/method_construction_20261016/h_only_arrangement_adapter_v001/test_real_adapter.py",
+      "knowledge/method_construction_20261016/h_only_arrangement_adapter_v001/adapter_API.md",
+      "work/method_construction_20261016/h_only_arrangement_adapter_v001/adapter/**"
+    ],
+    "/root/direct": [
+      "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/release.py",
+      "tests/method_construction_20261016/h_only_arrangement_adapter_v001/test_release.py",
+      "work/method_construction_20261016/h_only_arrangement_adapter_v001/release_fixtures/**"
+    ],
+    "/root/learning_review": [
+      "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/weighted_fit.py",
+      "tests/method_construction_20261016/h_only_arrangement_adapter_v001/test_weighted_fit.py"
+    ]
+  },
+  "delegate_stop_receipts": {
+    "/root/features": "ALL WRITES STOPPED adapter/geometry5+6tests",
+    "/root/direct": "ALL WRITES STOPPED finalprotocolseam15tests",
+    "/root/learning_review": "ALL WRITES STOPPED weightedfit10tests"
+  },
+  "population": {
+    "actual_metadata_bank": {
+      "occupied": 304,
+      "available_fitting": 67,
+      "available_adaptive_evaluation": 189
+    },
+    "unavailable": "All304statuses retained, A1CD3E30 unavailable; C1one/D1three metadata countrow-unavailable retained; edgeempty retained",
+    "fitting_declared_quartets": 14475,
+    "evaluation_declared_quartets": 49800,
+    "gene_pairs": 15,
+    "rule": "originalnative4x4origin0/internalundirectedcardinaledges/canonicalcoordinateorder/allunorderedgenesincatalogueorder",
+    "risk_weight": "source_equal_original_available_ROI_equal_declared_quartet_equal",
+    "mask_rule": "maskedtrainingterms absent withoriginalmass; ANYdeclaredmissingevalquartet/source/control riskNone/UNOBSERVED->UNASSESSED/FAIL_INCOMPLETE, nofill/drop/reweight",
+    "duplicates": "uniquequartetunion plus exactROIindexledger andaggregatedweights; duplicatecounts disclosed"
+  },
+  "implementation": {
+    "release": "distinctstdlibverifiedcapability,23bytepinnedinputs,18localruntimeclosurepins,newexclusiveoneuselease/invocation,defaultactualreject,actualfutureprotocol/provenance/card/runtime_limits+exactcallback",
+    "adapter": "all8complete768H/nativegraphs/designs beforeanycountdecode; rawfullgeneheaderhash/required6literalreordering/nativeIDs/pixel-coordinatealignment/masks/pins; consumedonecountattempt/source; A1nevercounts; heldroletruthfulno fabricatedfittingancestry",
+    "weighted_fit": "frozenpurecore networks/scaler/deployment, fullHforwardonce/section, reconstructexactROIweights inclduplicateaggregation; explicit100/60/.001defaults unmodified; attempt/accepted updates andfailureledger",
+    "models": "one sharedtrainonlyHScaler+field/rank0product/freeantisymdirect/rawcount2wayFEPPML, no new missingcountlaw controls; PPMLobservedcelltrainingrisk intentionallydiffers/scoredsameROIproductrisk",
+    "gauge": "frozen unconstrained u retained; no sumgene-loading centering/commonshiftgauge ornewRNA-derivednormalization",
+    "persist_then_evaluate": "all4models/scaler +all16heldsourcearmT,p artifacts writtenandgloballyauthenticatedbeforefirsthelddecode; exact4designids,nonce-boundbarrier; samepersistedarrays rescored",
+    "failure": "noPPMLdeployment->COMPARATOR_UNAVAILABLE/noheldread; nonfinitefitsfail; returnedworkaccountedinsideactionbeforepoststagefailure; nogainsclaimedwithmissingcomparison",
+    "screen": "D203>=20percent sourceequalrawproductrisk vsEACH3 +strictALL4sourcedirections; zero-comparatorrelativegainNone/fail; nooldMSEreplacement orclinicalthreshold",
+    "resource": "fixturetestlimits explicitlysynthetic; actualfuturelimits verifiedfromcard only; sampledRSSbetweenstages/finiteoperationclockbounds disclosed"
+  },
+  "verification": {
+    "kind": "scopedcomponentchecks+one completefinalinventedpipeline, notonecombined42testtiming",
+    "environment": {
+      "PYTHONPATH": "src",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "commands": [
+      {
+        "command": "python -X utf8 -m unittest discover -s tests/method_construction_20261016/h_only_arrangement_adapter_v001 -p test_release.py -v",
+        "tests": 15,
+        "pass": true,
+        "unittest_seconds": 18.034
+      },
+      {
+        "command": "python -X utf8 -m unittest discover -s tests/method_construction_20261016/h_only_arrangement_adapter_v001 -p test_geometry.py -v",
+        "tests": 5,
+        "pass": true,
+        "unittest_seconds": 0.377
+      },
+      {
+        "command": "python -X utf8 -m unittest discover -s tests/method_construction_20261016/h_only_arrangement_adapter_v001 -p test_real_adapter.py -v",
+        "tests": 6,
+        "pass": true,
+        "unittest_seconds": 15.667
+      },
+      {
+        "command": "python -B -m unittest discover -s tests/method_construction_20261016/h_only_arrangement_adapter_v001 -p test_weighted_fit.py -v",
+        "tests": 10,
+        "pass": true,
+        "unittest_seconds": 4.119
+      },
+      {
+        "command": "python -X utf8 -m unittest discover -s tests/method_construction_20261016/h_only_arrangement_adapter_v001 -p test_runner.py -v",
+        "tests": 6,
+        "pass": true,
+        "unittest_seconds": 28.985,
+        "outer_seconds": 35.8683342,
+        "log": {
+          "path": "work/method_construction_20261016/h_only_arrangement_adapter_v001/runner/checks_v002.log",
+          "bytes": 1250,
+          "sha256": "b0217f13ec1f84613bd91a73f4f1f53a22490afaa12b54fceb62a7b35e9542df"
+        },
+        "process": {
+          "path": "work/method_construction_20261016/h_only_arrangement_adapter_v001/runner/checks_v002_process.json",
+          "bytes": 717,
+          "sha256": "88bed5e81b09635efccac82ebeb893eab3b8ccf54f1b03612b0a8ce4b5f4d95d"
+        }
+      }
+    ],
+    "total_distinct_tests": 42,
+    "combined_namespace_suite_run": false,
+    "core_old_suites_rerun": false,
+    "historical_reds": [
+      {
+        "scope": "weightedfit",
+        "observation": "Initial8checks7pass/1error: frozen core raisednumericValueError outsidefirstrollbackcatch. Correctedonlynewweightedfit explicitpoststepfinitecheck/catch;10finalpass."
+      },
+      {
+        "scope": "runner",
+        "observation": "Initial6checks5pass/1error: analyticalfakeHsectionID didnotmatchdeclaredE1. Correctedtestinputonly; productioncodeunchanged. Final6pass.",
+        "log": {
+          "path": "work/method_construction_20261016/h_only_arrangement_adapter_v001/runner/checks_v001.log",
+          "bytes": 2382,
+          "sha256": "1f571a55152d71b36105f0c1b6889ea65c7daa9a2b65d6b5489e4e085cd3e64d"
+        }
+      }
+    ],
+    "important_behavior": [
+      "byte/source/config/native/header/gene/selection binding andoneattemptfailclosed",
+      "original67/189ROIweights vsoccupied ornew71wrongdenominator",
+      "all4model/all4heldpredictions-beforeRNA realformatfakepipeline",
+      "unobservedNone/incompletefail, observedbothzero realloss0",
+      "sourceROI-vsquartetuniformanalyticrisk andfixedprospectivescreen",
+      "PPMLunavailable nofallback/nohelddecode andlaterfailure fitworkpreserved"
+    ]
+  },
+  "retained_complete_fixture": {
+    "manifest": {
+      "path": "work/method_construction_20261016/h_only_arrangement_adapter_v001/retained_fixture_manifest_v001.json",
+      "bytes": 30041,
+      "sha256": "0875d5428f4275a8a932da243636f7f71a50a22f697dd945b36e133aa2e558fd"
+    },
+    "fixture_root": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\method_construction_20261016\\h_only_arrangement_adapter_v001\\runner\\retained_pipeline_4a6520f24f32412db22d1aa77a388a31",
+    "config": {
+      "path": "work/method_construction_20261016/h_only_arrangement_adapter_v001/runner/retained_pipeline_4a6520f24f32412db22d1aa77a388a31/constructed_config.json",
+      "bytes": 9863,
+      "sha256": "4eda6dc9fcb4d545322832fbb376f38f6725ee7b5fadb835310738e6f5f23e3b"
+    },
+    "process": {
+      "path": "work/method_construction_20261016/h_only_arrangement_adapter_v001/runner/checks_v002_process.json",
+      "bytes": 717,
+      "sha256": "88bed5e81b09635efccac82ebeb893eab3b8ccf54f1b03612b0a8ce4b5f4d95d"
+    },
+    "result": {
+      "path": "work/method_construction_20261016/h_only_arrangement_adapter_v001/runner/retained_pipeline_4a6520f24f32412db22d1aa77a388a31/new_run/result.json",
+      "bytes": 16854,
+      "sha256": "fd182b97419db180b81451c088bc6ded2b18c3cca4d9a94f6734fbf7a5f284d7"
+    },
+    "barrier": {
+      "path": "work/method_construction_20261016/h_only_arrangement_adapter_v001/runner/retained_pipeline_4a6520f24f32412db22d1aa77a388a31/new_run/global_prediction_barrier.json",
+      "bytes": 6996,
+      "sha256": "e14bebfbfbc177eb58772bfcde06483b1f769f89820fd5a691206ade7443d882"
+    },
+    "H_geometry": {
+      "path": "work/method_construction_20261016/h_only_arrangement_adapter_v001/runner/retained_pipeline_4a6520f24f32412db22d1aa77a388a31/new_run/H_geometry.json",
+      "bytes": 11395,
+      "sha256": "0e19e413a380f14cd73424343ff9b53c2f538fce88a1e3e629c2e7102ee96007"
+    },
+    "bank_mode": "constructed_tiny_not_real_bank",
+    "observed_geometry_bank": {
+      "total": 8,
+      "fitting": 3,
+      "adaptive_evaluation": 4
+    },
+    "scientific_evidence": false,
+    "returned_fitting_objects": 5,
+    "constructed_optimizer_updates": 8,
+    "ppml_profiles": 9,
+    "ppml_log_ipf_sweeps": 54,
+    "pipeline_elapsed_seconds_after_import": 18.152077600003395,
+    "sampled_peak_rss_bytes": 501985280,
+    "output_files": 56,
+    "output_bytes": 5215267,
+    "checker_scope": "--invented-fixture only. Data relativeconfigparent,source/protocoltextsrelativeREPO,model/predpinsrelativeRUN. GenuineOS testprocess exit0 withdesignatedcompletepipeline; not an actualscientificprocess.",
+    "roundoff_note": "Fullyobservedweightedfit45labels report missing_original_weight_mass1.11e-16 fromfloating1-sum(weights); explicitmasks/countcoveragearecomplete, evaluationusesbooleanmaskgapsnot this residual."
+  },
+  "metadata_and_cost": {
+    "scan_script": {
+      "path": "work/method_construction_20261016/h_only_arrangement_adapter_v001/adapter/metadata_scan.py",
+      "bytes": 4771,
+      "sha256": "57be285a5264a41d8b5fe5c7d1b3fe66abdad4c16bdcd7e9a4973f50c718a55c"
+    },
+    "scan": {
+      "path": "work/method_construction_20261016/h_only_arrangement_adapter_v001/adapter/metadata_scan.json",
+      "bytes": 10655,
+      "sha256": "d1d983853f8f8de4685a7c98ffb4bb1739de1f96e36d6a995c1e72d835d2ca2b"
+    },
+    "actual_count_files_opened": 0,
+    "actual_H_values_read": 0,
+    "header_probe_script": {
+      "path": "work/method_construction_20261016/h_only_arrangement_adapter_v001/header_scale_cost_v001.py",
+      "bytes": 5915,
+      "sha256": "5bd9319b12177ef14c4a339f25f3af630d8c9b8e08feeb64733331e2a94ea311"
+    },
+    "header_probe": {
+      "path": "work/method_construction_20261016/h_only_arrangement_adapter_v001/header_scale_cost_v001.json",
+      "bytes": 2898,
+      "sha256": "6db1e703862e8211d2e4bd3a05ca85635c0f2e78998cfb8aa6b89bba730257d5"
+    },
+    "probe_shape": [
+      691,
+      768
+    ],
+    "probe_quartets_per_arm": 14745,
+    "probe_new_fits": 0,
+    "postimport_probe_seconds": 1.0987361000006786,
+    "linear_projected_all_held_prepare_query_seconds": 2.4870101324287552,
+    "all_H_float64_bytes": 21424128,
+    "all_descriptors_float64_bytes": 64272384,
+    "fit_descriptors_float64_bytes": 14395392,
+    "allheld_T_p_numeric_bytes": 3187200,
+    "limits": "InventedH/retainedinventedweights +actualselection/headerdimensions only. No realvalue decoding. Projections excluderealI/O/full100-stepbackward/realPPMLsparsityprofiles/releasebarrierIO; noactualcap guarantee. Retainedfulltiny pipeline includescoldfirstoptimizerstartup(all4fit/save/guard/score), notfairperarmtiming."
+  },
+  "controls_implemented": [
+    "field",
+    "mean_only",
+    "direct_pair",
+    "rawcount2wayFEppml_mean"
+  ],
+  "additional_countlaw_controls_added": false,
+  "root_owned_pending": "Independentchecker mustconsume exactretainedinventedoutput before anyrootactualresource/card/config/invocation; workerdoesnotimplementrootchecker orselectfinalscientificmainline.",
+  "scientific_limits": [
+    "Existing8cases adaptive; sourceIDs/patientaliases/QC/pretrainingunknown, patientNone preserved.",
+    "Newarrangement estimand remains an alternative; oldcaptured-count endpoints andallnegativeoutcomes retained.",
+    "No clinical/contact/causal/physicalresolution/independentpopulationcycle/data-efficiencyclaim.",
+    "No cap/steps/gene/ROI/normalization/rank changes basedon outcomes.",
+    "D203 protocol fixes20percent/EACH3/ALL4 prospectively; allnewactualresources/config/releases remain root-owned/unreleased."
+  ]
+}

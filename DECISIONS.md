@@ -2498,3 +2498,49 @@ or choosing a scientificmainline. Root prospective minimum screen will require
 20percent rawproduct-logscore gain versus EACH3 plus strictALL4 sources; operational
 usefulness screen only, before any newfit/outcome. No clinical cutoff or independent
 evidence is inferred. Source/fixture/cost then NEWprospectivecard underD186.
+
+## D204 / 2026-10-17 / Freeze one H-only minimum discriminator after complete invented checker integration
+
+D186 continuous minimum validation proceeds after the failed tenthadaptive
+object. H-only core14pins/43checks, NEWadapter12source-test/18runtimepins with
+42distinct scopedchecks, and independentverifier19units/finalinventedpipeline
+roundtrip PASS are accepted/stopped. Complete fixture8/3/4 is explicitly synthetic,
+102artifactpins checked; no invented304realbank claim. Rootfixed-setting100step
+two-statelearning beats ALLfree-mean optimum, constructedonly/no source rescue.
+
+NEWactual config61adf05003e6246c9a38c58d4d1901654dc2e3bd42213042c8e851f4bd6bdf1e
+87550B, card2ecf3ba2...5189B, protocol2db82fa8...6674B RELEASED_ONCE underD186.
+Metadata positiveauthorization/pins passed without NumPy/Torch import, numerical
+values or lease/output claim. No invocation yet. New outputexclusive actual_run01
+in h_only_arrangement_adapter_v001. FourH-onlymodels/sharedtrainHscaler, fixed100/
+60s/.001/rank4/seed20261017; same8adaptivecases/304occupied/67fit/189eval/raw6genes,
+15genecontrasts x nativeundirectededges,14,475fit/49,800evalQ. Score/source/ROI/
+query weights and>=20percentvsEACH3+strictALL4 fixed before anynewfit/outcome.
+Missingevalterms stayNone andblockscreen; PPMLunavailable has nofallback.
+
+New resource envelope600s TOTAL/90s namedstage/3GiB/256MiB/1CPU, four60sfitcaps
+plus360s reserve. Tinyfullpipeline18.152s plus inventedH/headergeometry F691x768
+prepare/query1.0987s supports finite planning, not realcap/speedpromise. Excludes
+actual100step/backward/PPMLsparsity/realIO in projection. Newcontroller includes
+coldstartup/verification in600s outer deadline; sampledRSS boundary retained.
+Controller separatelyversioned; algorithmclosure18 unchanged. No oldactualcap
+changed and no newcount/gene/steps/data rescue. Actualreturnedcosts staydynamic.
+
+V00713textpins/manifesta4030f1c... now accepted. Originalpaper explicitlypatient
+A-H=8individuals and authorfilename/code/metadata trace binds selectedcases.
+Thus BCD3reportedpatients and EFGH4otherreportedpatients within ONE repeatedly
+adaptivecohort are established; this resolves a narrower priorunknown, not global
+aliases/confirmation/pretraining. E-H have knownSTNetimage/specimen rehostaliases;
+currentRNA is authorrelease and not STNet-export interchangeable. Legacy10row
+clinicalworkbookF/G/H/I mismatchescurrentfolderF/G/H numericIDs; no grade/node/
+clinicalattribute join byletters. No underlyingdata/split/numericalresult changed.
+Native assay is legacyprintedoligo(dT)1kST, notVisium/cellresolution; QC/export/
+missingrowcauses and physicalcalibration remain bounded. Keep older snapshots
+as dated evidence; new source-linked identityintake supplies current clarification.
+
+Next inspected ownedprivate sync of stoppedcode/card/config/metadata, theninvoke
+exactNEWconfigONCE and followterminal. Independentchecker ONLY actualexit0+
+COMPLETE/scientifictrue/exactSHA/outputidentity; do not refit whilechecking.
+On failure preserve partialcost/unscoredstatus; on complete applyfixedscreen,
+retainnegative/mixed and continue changedmethodconstruction. Finalmainline remains
+user-owned; no clinical/countscale/cellcontact/independentconfirmation claim.

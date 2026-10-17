@@ -12,7 +12,7 @@
     "title": "VirtualST 方法 V010：RNA 自适应学习与直接对照",
     "canonical_write_stop": "ACKNOWLEDGED_NO_CANONICAL_WRITE_BY_V008",
     "acknowledgement_utc": "2026-10-16T15:33:23.275081+00:00",
-    "status": "ACTIVE_NEW_H_ONLY_ADAPTER_SOURCE_ONLY",
+    "status": "H_ONLY_ADAPTER_V001_FROZEN_ACCEPTED_STOPPED",
     "disjoint_pending_files": [],
     "scope": [
       "knowledge/method_construction_20261016/**",
@@ -60,12 +60,7 @@
     "frozen_completion": "knowledge/method_construction_20261016/completion_v001.json",
     "active_exact_files": [],
     "frozen_comparator_completion": "knowledge/method_construction_20261016/completion_v002.json",
-    "active_exact_prefixes": [
-      "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001/**",
-      "tests/method_construction_20261016/h_only_arrangement_adapter_v001/**",
-      "knowledge/method_construction_20261016/h_only_arrangement_adapter_v001/**",
-      "work/method_construction_20261016/h_only_arrangement_adapter_v001/**"
-    ],
+    "active_exact_prefixes": [],
     "frozen_direct_query_completion": "knowledge/method_construction_20261016/direct_query/completion_v001.json",
     "source_patches": "FOUR_FINDINGS_CLOSED_88CHECKS_AND_INDEPENDENT_HUB_RECHECK",
     "production_adapter": "COMPLETE_SOURCE_ONLY_NO_ACTUAL_RELEASE",
@@ -99,14 +94,16 @@
     },
     "arrangement_completion": "knowledge/method_construction_20261016/h_only_arrangement_v001/completion_v001.json",
     "arrangement_hub_intake": "knowledge/research_hub_20261016/arrangement_source_intake_v001.json",
-    "arrangement_adapter_authority": "D186 minimum-first alternative exploration; SOURCE_ONLY, no actual payload/fit/config/release/invocation, core14pins and previous38executionpins frozen; no selected mainline"
+    "arrangement_adapter_authority": "D186 minimum-first alternative exploration; SOURCE_ONLY, no actual payload/fit/config/release/invocation, core14pins and previous38executionpins frozen; no selected mainline",
+    "adapter_completion": "knowledge/method_construction_20261016/h_only_arrangement_adapter_v001/completion_v001.json",
+    "adapter_hub_intake": "knowledge/research_hub_20261016/h_only_arrangement_adapter_intake_v001.json"
   },
   "literature_worker": {
     "thread_id": "01a14621-0df6-7891-be20-e0d12b38d5cd",
     "host": "local",
     "scope_spec": "coordination/research_hub_20261016/LITERATURE_WORKER.md",
     "title": "VirtualST 文献 V002：稀疏 query 采样证据",
-    "status": "V006_FROZEN_ACCEPTED_STANDBY_ALL_WRITERS_STOPPED",
+    "status": "V007_FROZEN_ACCEPTED_STANDBY_ALL_WRITERS_STOPPED",
     "scope": [
       "literature/cross_domain_20261016/**",
       "knowledge/cross_domain_20261016/**",
@@ -128,7 +125,9 @@
     "frozen_sparse_query_manifest": "literature/cross_domain_20261016/v005_conditional_allocation/packet_manifest.json",
     "new_scope": "Primary methods/moment query comparisons and HEST metadata-only independent-field feasibility; no dataset download or actual payload.",
     "frozen_arrangement_manifest": "literature/cross_domain_20261016/v006_h_only_arrangement/packet_manifest.json",
-    "arrangement_hub_intake": "knowledge/research_hub_20261016/arrangement_literature_intake_v001.json"
+    "arrangement_hub_intake": "knowledge/research_hub_20261016/arrangement_literature_intake_v001.json",
+    "frozen_identity_manifest": "literature/cross_domain_20261016/v007_her2st_identity/packet_manifest.json",
+    "identity_hub_intake": "knowledge/research_hub_20261016/her2st_identity_intake_v007.json"
   },
   "central_hub": {
     "thread_id": "01a1471a-127c-76d2-b149-845da59a931f",
@@ -139,7 +138,7 @@
     "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_REGISTRATION_ACK",
     "accepted_utc": "2026-10-16T17:45:55.065122+00:00",
     "decision": "D181",
-    "latest_decision": "D203",
+    "latest_decision": "D204",
     "continuation_receipt": "manifests/continuation_20261017_hub_v004.json",
     "predecessor_thread_id": "01a146b5-10ea-79d2-9910-eb87c35f02d4",
     "predecessor_canonical_writes": "STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
@@ -217,7 +216,14 @@
       "tests/method_construction_20261016/test_arrangement_geometry_v001.py",
       "knowledge/research_hub_20261016/arrangement_query_geometry_v001.md",
       "knowledge/research_hub_20261016/arrangement_ppml_seam_v001.md"
-    ]
+    ],
+    "h_only_actual_run_ownership": {
+      "config_sha256": "61adf05003e6246c9a38c58d4d1901654dc2e3bd42213042c8e851f4bd6bdf1e",
+      "release": "manifests/h_only_arrangement_development_20261017_release_v001.json",
+      "status": "RELEASED_ONCE_NOT_INVOKED",
+      "output_dir": "work/method_construction_20261016/h_only_arrangement_adapter_v001/actual_run01",
+      "runtime_source_count": 18
+    }
   },
   "authorized_internal_messages": {
     "source": "direct user instruction2026-10-16",
@@ -327,12 +333,12 @@
   ],
   "last_hub_reconciled_utc": "2026-10-16T18:07:42.792513+00:00",
   "latest_private_sync": {
-    "commit": "8cf23b6a9d56ebb362b3e808e7cd84b701c5eac2",
-    "tree": "f55f125a87d230ff8c8cc07d90cc446b73bf0daf",
-    "receipt": "work/research_hub_20261016/private_sync_v011.json",
-    "files": 40,
-    "exact": true,
-    "transport": "Git Database API forcefalse"
+    "commit": "c373af15bda03474a98d12740ef390d114001c4b",
+    "tree": "47052ed5bde9ca13912e3fe0b16033edd696b3a6",
+    "file_count": 67,
+    "transport": "Exact Git Database objects + forcefalse fast-forward ref; prior HTTPS reset history retained in v008",
+    "receipt": "work/research_hub_20261016/private_sync_v012.json",
+    "exact": true
   },
   "hub_role_history": [
     {
@@ -503,6 +509,20 @@
       "no_file_writes": true,
       "no_payload_or_scientific_fits": true,
       "checker_static_outcome": "No further concrete static mismatch reported beyond LF/config and source-lawstage; later legacyROI-row-source omission was found by root runtime trace and repaired. No numeric/artifact reads by delegate."
+    },
+    "/root/h_only_result_verifier": {
+      "requested_model": "gpt-6.1-sol/ultra",
+      "status": "COMPLETE_STOPPED_FINAL_INVENTED_PIPELINE_ROUNDTRIP_PASSED",
+      "scope": [
+        "tools/research_hub_20261016/verify_h_only_arrangement_v001.py",
+        "tests/research_hub_20261016/h_only_arrangement_verifier_v001/**",
+        "knowledge/research_hub_20261016/h_only_arrangement_verifier_source_v001.json",
+        "work/research_hub_20261016/h_only_arrangement_verifier_v001/**"
+      ],
+      "no_actual_payload_or_fit_or_invocation": true,
+      "required_before_actualrelease": "Final-version invented runner-output to checker end-to-end PASS, distinct non-scientific fixture mode; strict actualcompletiongate unchanged",
+      "completion": "knowledge/research_hub_20261016/h_only_arrangement_verifier_source_v001.json",
+      "fixture_unit_tests": 19
     }
   },
   "pending_hub_continuation": {

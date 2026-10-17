@@ -1,0 +1,788 @@
+{
+  "schema": "virtualst.v007.current_case_file_trace.v1",
+  "date_utc": "2026-10-17T00:50:08.981693+00:00",
+  "current_config": {
+    "path": "experiments/QUERY_ADAPTIVE_20261017/actual_config_v002.json",
+    "bytes": 87633,
+    "sha256": "7e986ed778d765e681e7f0a15c4c81087c5fc84ad5c1b13aeca7c203a2da97f5"
+  },
+  "primary_author_pin": "85df7411b987a7dec3feff9718b869a7a82091ec",
+  "old_roles_manifest": {
+    "path": "manifests/m1_her2st_panel_roles_v001.json",
+    "bytes": 61245,
+    "sha256": "5eb02a85929e256326cc66605e8b564afdbd28822b8b75cffb85305fccc65f37"
+  },
+  "cases": [
+    {
+      "case": "A1",
+      "source_group": "HER2ST_2021_A",
+      "role": "unavailable_coverage",
+      "current_count_metadata": null,
+      "selection_metadata": {
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/A1_selection.tsv",
+        "bytes": 12879,
+        "sha256": "e5f79223be2ea2aebb082c4759059ab7079b0132052d0944209048ac57788c5d"
+      },
+      "coverage_genes": [
+        "CXCL9",
+        "CXCL10",
+        "CD3D",
+        "CD8A",
+        "CD8B"
+      ],
+      "author_count_tree": {
+        "path": "data/ST-cnts/A1.tsv.gz",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ed06cdd5316bcbf9fabf38f7675cdc99d5ecc12e",
+        "size": 1033376,
+        "url": "https://api.github.com/repos/almaan/her2st/git/blobs/ed06cdd5316bcbf9fabf38f7675cdc99d5ecc12e"
+      },
+      "author_image_tree": {
+        "path": "data/ST-imgs/A/A1/9769_C1_HE_small.jpg",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9e3ffa0bc368b2c89fb56f6db66f124aca2d8805",
+        "size": 28071304,
+        "url": "https://api.github.com/repos/almaan/her2st/git/blobs/9e3ffa0bc368b2c89fb56f6db66f124aca2d8805"
+      },
+      "known_STNet_image_identity_receipt": [],
+      "raw_count_or_image_or_feature_reopened": false,
+      "historical_acquisition_trace": {
+        "status": "CURRENT_CONFIG_NO_COUNT_INPUT;A1unavailablecoverage",
+        "primary_count_metadata_exists": true
+      },
+      "STNet_primary_metadata_row": null,
+      "feature_provenance_metadata": {
+        "receipt": {
+          "path": "work/m1_encoder_full_v001/receipt.json",
+          "bytes": 4714,
+          "sha256": "5a9d3ae9a36157d6382d471d3086b614f5b5576af5c7e0503e1cbb0bdb547e4c"
+        },
+        "array_sha256": "4db2a72f791f2c7c82f8de414263ba990867a70dfd2974c077e75ce41eb2a92b",
+        "image_sha256": "c68f5b572845eb18f818979479a6afe53f7a223836c2021b9b6092636e138001",
+        "selection_sha256": "e5f79223be2ea2aebb082c4759059ab7079b0132052d0944209048ac57788c5d",
+        "sites": 348,
+        "current_config_feature_pin_matches": true,
+        "current_config_selection_pin_matches": true,
+        "source_image": {
+          "sha256": "c68f5b572845eb18f818979479a6afe53f7a223836c2021b9b6092636e138001",
+          "git_blob_sha": "9e3ffa0bc368b2c89fb56f6db66f124aca2d8805",
+          "remote_path": "data/ST-imgs/A/A1/9769_C1_HE_small.jpg",
+          "status": "historicallyacquiredandverified;metadatareused"
+        },
+        "raw_features_images_or_counts_opened": false,
+        "pretraining_overlap": "UNRESOLVED_NOT_AUDITED_BY_IDENTITYTASK"
+      }
+    },
+    {
+      "case": "B1",
+      "source_group": "HER2ST_2021_B",
+      "role": "fitting",
+      "current_count_metadata": {
+        "path": "data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1.tsv.gz",
+        "bytes": 657516,
+        "sha256": "97b3abf2676c596ac7dd53829780005724cab62a6f676697516006481a443f74",
+        "header_columns": 15109,
+        "ordered_gene_ids_sha256": "75a679700fb1162221257a9094904bc133394699bc57212c214a12e14cadd981"
+      },
+      "selection_metadata": {
+        "path": "data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1_selection.tsv",
+        "bytes": 10794,
+        "sha256": "7ea9963677db80199db928d763b0b34ea1015fb7452e85ac7b21d42ee15c3875"
+      },
+      "coverage_genes": [
+        "CXCL9",
+        "CXCL10",
+        "CD3D",
+        "CD3E",
+        "CD8A",
+        "CD8B"
+      ],
+      "author_count_tree": {
+        "path": "data/ST-cnts/B1.tsv.gz",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3334df264f77ecb89c3111f49d37336753462ee7",
+        "size": 657516,
+        "url": "https://api.github.com/repos/almaan/her2st/git/blobs/3334df264f77ecb89c3111f49d37336753462ee7"
+      },
+      "author_image_tree": {
+        "path": "data/ST-imgs/B/B1/BT10737_C1_HE.jpg",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "2f88e1cdbf5fc2ddc79a21e0d61353b659a6915c",
+        "size": 4850462,
+        "url": "https://api.github.com/repos/almaan/her2st/git/blobs/2f88e1cdbf5fc2ddc79a21e0d61353b659a6915c"
+      },
+      "known_STNet_image_identity_receipt": [],
+      "raw_count_or_image_or_feature_reopened": false,
+      "historical_acquisition_trace": {
+        "status": "B1separatelyacquiredhistoricalresourcepin",
+        "manifest": "manifests/resources_b07.json",
+        "current_bytes_equal_author_tree": true,
+        "sha256": "97b3abf2676c596ac7dd53829780005724cab62a6f676697516006481a443f74"
+      },
+      "STNet_primary_metadata_row": null,
+      "feature_provenance_metadata": {
+        "receipt": {
+          "path": "work/m1_encoder_full_v001/receipt.json",
+          "bytes": 4714,
+          "sha256": "5a9d3ae9a36157d6382d471d3086b614f5b5576af5c7e0503e1cbb0bdb547e4c"
+        },
+        "array_sha256": "5f0c508cfae96a3edd756c76798aea350f4216a0a9540e43f05d72ffa448309e",
+        "image_sha256": "be789a0788020cc199872dc860263becd415f24d1d020c621f99130581f9247e",
+        "selection_sha256": "7ea9963677db80199db928d763b0b34ea1015fb7452e85ac7b21d42ee15c3875",
+        "sites": 295,
+        "current_config_feature_pin_matches": true,
+        "current_config_selection_pin_matches": true,
+        "source_image": {
+          "sha256": "be789a0788020cc199872dc860263becd415f24d1d020c621f99130581f9247e",
+          "git_blob_sha": "2f88e1cdbf5fc2ddc79a21e0d61353b659a6915c",
+          "remote_path": "data/ST-imgs/B/B1/BT10737_C1_HE.jpg",
+          "status": "B1historicalresources_b07pin; nofreshimagehash"
+        },
+        "raw_features_images_or_counts_opened": false,
+        "pretraining_overlap": "UNRESOLVED_NOT_AUDITED_BY_IDENTITYTASK"
+      }
+    },
+    {
+      "case": "C1",
+      "source_group": "HER2ST_2021_C",
+      "role": "fitting",
+      "current_count_metadata": {
+        "path": "work/research_20260929/her2st_cohort_inputs/C1/C1.tsv.gz",
+        "bytes": 752999,
+        "sha256": "8383130eebf0f9f8186f006ed6b704149ba62303605a312a9080fa9901be9c20",
+        "header_columns": 15557,
+        "ordered_gene_ids_sha256": "b3bec92c55fd1772dcd157660955c898882ec467cb039bf3499dc2ab14070a60"
+      },
+      "selection_metadata": {
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/C1_selection.tsv",
+        "bytes": 6631,
+        "sha256": "9a5187c98d2c312064057d3bad192d4a19105b5135ff2b68f5e4547cade0954d"
+      },
+      "coverage_genes": [
+        "CXCL9",
+        "CXCL10",
+        "CD3D",
+        "CD3E",
+        "CD8A",
+        "CD8B"
+      ],
+      "author_count_tree": {
+        "path": "data/ST-cnts/C1.tsv.gz",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d1ec7da82a26808fc292e10d65b9dd11b225ff31",
+        "size": 752999,
+        "url": "https://api.github.com/repos/almaan/her2st/git/blobs/d1ec7da82a26808fc292e10d65b9dd11b225ff31"
+      },
+      "author_image_tree": {
+        "path": "data/ST-imgs/C/C1/5714_HE_BT_C1.jpg",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "3b128d5006a5d7a67a11fd3be5e3d482063663c7",
+        "size": 4888799,
+        "url": "https://api.github.com/repos/almaan/her2st/git/blobs/3b128d5006a5d7a67a11fd3be5e3d482063663c7"
+      },
+      "known_STNet_image_identity_receipt": [],
+      "raw_count_or_image_or_feature_reopened": false,
+      "historical_acquisition_trace": {
+        "section": "C1",
+        "kind": "native_count",
+        "source_version": "85df7411b987a7dec3feff9718b869a7a82091ec",
+        "remote_path": "data/ST-cnts/C1.tsv.gz",
+        "url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/C1.tsv.gz",
+        "git_blob_url": "https://api.github.com/repos/almaan/her2st/git/blobs/d1ec7da82a26808fc292e10d65b9dd11b225ff31",
+        "expected_git_blob_sha": "d1ec7da82a26808fc292e10d65b9dd11b225ff31",
+        "expected_bytes": 752999,
+        "local_path": "work/research_20260929/her2st_cohort_inputs/C1/C1.tsv.gz",
+        "acquisition_mode": "NETWORK_DOWNLOAD",
+        "status": "VERIFIED",
+        "started_utc": "2026-09-30T12:16:18.734049+00:00",
+        "HTTP_status": 200,
+        "network_payload_bytes": 752999,
+        "bytes": 752999,
+        "sha256": "8383130eebf0f9f8186f006ed6b704149ba62303605a312a9080fa9901be9c20",
+        "git_blob_sha": "d1ec7da82a26808fc292e10d65b9dd11b225ff31",
+        "completed_utc": "2026-09-30T12:16:21.129663+00:00"
+      },
+      "STNet_primary_metadata_row": null,
+      "feature_provenance_metadata": {
+        "receipt": {
+          "path": "work/m1_encoder_full_v001/receipt.json",
+          "bytes": 4714,
+          "sha256": "5a9d3ae9a36157d6382d471d3086b614f5b5576af5c7e0503e1cbb0bdb547e4c"
+        },
+        "array_sha256": "b31e662849211ac5de7b73fbb50c92aa61173c6d3000b99e67835752b5dc072e",
+        "image_sha256": "9136e4b16272168d66ffc5e1e9790f55fd7a836e145f69ea2e49f5a466203942",
+        "selection_sha256": "9a5187c98d2c312064057d3bad192d4a19105b5135ff2b68f5e4547cade0954d",
+        "sites": 177,
+        "current_config_feature_pin_matches": true,
+        "current_config_selection_pin_matches": true,
+        "source_image": {
+          "sha256": "9136e4b16272168d66ffc5e1e9790f55fd7a836e145f69ea2e49f5a466203942",
+          "git_blob_sha": "3b128d5006a5d7a67a11fd3be5e3d482063663c7",
+          "remote_path": "data/ST-imgs/C/C1/5714_HE_BT_C1.jpg",
+          "status": "historicallyacquiredandverified;metadatareused"
+        },
+        "raw_features_images_or_counts_opened": false,
+        "pretraining_overlap": "UNRESOLVED_NOT_AUDITED_BY_IDENTITYTASK"
+      }
+    },
+    {
+      "case": "D1",
+      "source_group": "HER2ST_2021_D",
+      "role": "fitting",
+      "current_count_metadata": {
+        "path": "work/research_20260929/her2st_cohort_inputs/D1/D1.tsv.gz",
+        "bytes": 1251370,
+        "sha256": "8fe13d29763b3f6a9e85322dae97e05c4ca42b57cef4b1077c88b9b7b6a980ac",
+        "header_columns": 15661,
+        "ordered_gene_ids_sha256": "44246197af46f93bd0c520876a4c218cb29a1f35d7fa4ef9910432593a9a6940"
+      },
+      "selection_metadata": {
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/D1_selection.tsv",
+        "bytes": 11444,
+        "sha256": "7ba7843b52ddc2b147ee968fe9466a5d1fa0d884b51def292ce340d88da034eb"
+      },
+      "coverage_genes": [
+        "CXCL9",
+        "CXCL10",
+        "CD3D",
+        "CD3E",
+        "CD8A",
+        "CD8B"
+      ],
+      "author_count_tree": {
+        "path": "data/ST-cnts/D1.tsv.gz",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "265843364b2d2d3842b0665bc35efd89e5408e5b",
+        "size": 1251370,
+        "url": "https://api.github.com/repos/almaan/her2st/git/blobs/265843364b2d2d3842b0665bc35efd89e5408e5b"
+      },
+      "author_image_tree": {
+        "path": "data/ST-imgs/D/D1/10426_HE_BT_C1.jpg",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "0666416fa4640d15994a949397390f02a7bf6952",
+        "size": 6944209,
+        "url": "https://api.github.com/repos/almaan/her2st/git/blobs/0666416fa4640d15994a949397390f02a7bf6952"
+      },
+      "known_STNet_image_identity_receipt": [],
+      "raw_count_or_image_or_feature_reopened": false,
+      "historical_acquisition_trace": {
+        "section": "D1",
+        "kind": "native_count",
+        "source_version": "85df7411b987a7dec3feff9718b869a7a82091ec",
+        "remote_path": "data/ST-cnts/D1.tsv.gz",
+        "url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/D1.tsv.gz",
+        "git_blob_url": "https://api.github.com/repos/almaan/her2st/git/blobs/265843364b2d2d3842b0665bc35efd89e5408e5b",
+        "expected_git_blob_sha": "265843364b2d2d3842b0665bc35efd89e5408e5b",
+        "expected_bytes": 1251370,
+        "local_path": "work/research_20260929/her2st_cohort_inputs/D1/D1.tsv.gz",
+        "acquisition_mode": "NETWORK_DOWNLOAD",
+        "status": "VERIFIED",
+        "started_utc": "2026-09-30T12:16:21.130706+00:00",
+        "HTTP_status": 200,
+        "network_payload_bytes": 1251370,
+        "bytes": 1251370,
+        "sha256": "8fe13d29763b3f6a9e85322dae97e05c4ca42b57cef4b1077c88b9b7b6a980ac",
+        "git_blob_sha": "265843364b2d2d3842b0665bc35efd89e5408e5b",
+        "completed_utc": "2026-09-30T12:16:23.395165+00:00"
+      },
+      "STNet_primary_metadata_row": null,
+      "feature_provenance_metadata": {
+        "receipt": {
+          "path": "work/m1_encoder_full_v001/receipt.json",
+          "bytes": 4714,
+          "sha256": "5a9d3ae9a36157d6382d471d3086b614f5b5576af5c7e0503e1cbb0bdb547e4c"
+        },
+        "array_sha256": "68208afacf1b0546e615576a65006058bbd0741f02be19332d9271646d54ce28",
+        "image_sha256": "1d2eafcfce046921fe112d02b1fcbb1e076f087d681ef8025318c79af57e8123",
+        "selection_sha256": "7ba7843b52ddc2b147ee968fe9466a5d1fa0d884b51def292ce340d88da034eb",
+        "sites": 309,
+        "current_config_feature_pin_matches": true,
+        "current_config_selection_pin_matches": true,
+        "source_image": {
+          "sha256": "1d2eafcfce046921fe112d02b1fcbb1e076f087d681ef8025318c79af57e8123",
+          "git_blob_sha": "0666416fa4640d15994a949397390f02a7bf6952",
+          "remote_path": "data/ST-imgs/D/D1/10426_HE_BT_C1.jpg",
+          "status": "historicallyacquiredandverified;metadatareused"
+        },
+        "raw_features_images_or_counts_opened": false,
+        "pretraining_overlap": "UNRESOLVED_NOT_AUDITED_BY_IDENTITYTASK"
+      }
+    },
+    {
+      "case": "E1",
+      "source_group": "STNET_HER2ST_BC23567",
+      "role": "adaptive_evaluation",
+      "current_count_metadata": {
+        "path": "work/research_20260929/her2st_cohort_inputs/E1/E1.tsv.gz",
+        "bytes": 1017499,
+        "sha256": "b2f572ea0a95d256cb172a9284e96b6d2ff236398d4934a992df85c96d11c4cc",
+        "header_columns": 15701,
+        "ordered_gene_ids_sha256": "30295c3d3674561f1b5e43e2d4bf54d1294e9b13a5ebc06da12aec7a0438ef78"
+      },
+      "selection_metadata": {
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/E1_selection.tsv",
+        "bytes": 21672,
+        "sha256": "a979c36f6310fff965c96f05ad290ca322d88e400b5aed2a1139fdd6f0e2da92"
+      },
+      "coverage_genes": [
+        "CXCL9",
+        "CXCL10",
+        "CD3D",
+        "CD3E",
+        "CD8A",
+        "CD8B"
+      ],
+      "author_count_tree": {
+        "path": "data/ST-cnts/E1.tsv.gz",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "622c33652fe59d7bb2279fd2cfb19c6ed943e38f",
+        "size": 1017499,
+        "url": "https://api.github.com/repos/almaan/her2st/git/blobs/622c33652fe59d7bb2279fd2cfb19c6ed943e38f"
+      },
+      "author_image_tree": {
+        "path": "data/ST-imgs/E/E1/HE_BT23567_D2.jpg",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "002df3eb261e101533c481d2f8c29ec3a558f94a",
+        "size": 9502957,
+        "url": "https://api.github.com/repos/almaan/her2st/git/blobs/002df3eb261e101533c481d2f8c29ec3a558f94a"
+      },
+      "known_STNet_image_identity_receipt": [
+        {
+          "author_group": "E",
+          "her2st_section": "E1",
+          "author_path": "data/ST-imgs/E/E1/HE_BT23567_D2.jpg",
+          "pinned_author_git_blob_sha1": "002df3eb261e101533c481d2f8c29ec3a558f94a",
+          "pinned_author_bytes": 9502957,
+          "stnet_image": {
+            "path": "data/STNet/mendeley_v5/HE_BT23567_D2.jpg",
+            "bytes": 9502957,
+            "sha256": "310c4994da1b9d824c7a3121a877ecbbae8e3689d99389b324faa63cb879f43d"
+          },
+          "stnet_computed_git_blob_sha1": "002df3eb261e101533c481d2f8c29ec3a558f94a",
+          "bytes_and_git_blob_equal": true
+        }
+      ],
+      "raw_count_or_image_or_feature_reopened": false,
+      "historical_acquisition_trace": {
+        "section": "E1",
+        "kind": "native_count",
+        "source_version": "85df7411b987a7dec3feff9718b869a7a82091ec",
+        "remote_path": "data/ST-cnts/E1.tsv.gz",
+        "url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/E1.tsv.gz",
+        "git_blob_url": "https://api.github.com/repos/almaan/her2st/git/blobs/622c33652fe59d7bb2279fd2cfb19c6ed943e38f",
+        "expected_git_blob_sha": "622c33652fe59d7bb2279fd2cfb19c6ed943e38f",
+        "expected_bytes": 1017499,
+        "local_path": "work/research_20260929/her2st_cohort_inputs/E1/E1.tsv.gz",
+        "acquisition_mode": "NETWORK_DOWNLOAD",
+        "status": "VERIFIED",
+        "started_utc": "2026-09-30T12:16:21.876945+00:00",
+        "HTTP_status": 200,
+        "network_payload_bytes": 1017499,
+        "bytes": 1017499,
+        "sha256": "b2f572ea0a95d256cb172a9284e96b6d2ff236398d4934a992df85c96d11c4cc",
+        "git_blob_sha": "622c33652fe59d7bb2279fd2cfb19c6ed943e38f",
+        "completed_utc": "2026-09-30T12:16:24.314040+00:00"
+      },
+      "STNet_primary_metadata_row": {
+        "type": "HER2_non_luminal",
+        "patient": "BC23567",
+        "replicate": "D2",
+        "count_matrix": "BC23567_D2_stdata.tsv.gz",
+        "histology_image": "HE_BT23567_D2.jpg",
+        "spot_coordinates": "spots_BT23567_D2.csv.gz",
+        "tumor_annotation": "BC23567_D2_Coords.tsv.gz"
+      },
+      "STNet_row_line": 16,
+      "count_rehost_equivalence": "NOT_ESTABLISHED; historicalheaders/rowsdiffer despite identicalH&Eobject",
+      "reused_count_interface_metadata": {
+        "uncompressed_byte_identity": false,
+        "gene_header_set_equal": false,
+        "spot_id_set_equal": false,
+        "numeric_count_fields_parsed": false
+      },
+      "feature_provenance_metadata": {
+        "receipt": {
+          "path": "work/m1_encoder_full_v001/receipt.json",
+          "bytes": 4714,
+          "sha256": "5a9d3ae9a36157d6382d471d3086b614f5b5576af5c7e0503e1cbb0bdb547e4c"
+        },
+        "array_sha256": "aca4c3b088bf0d4087c632bb4874f503a174061146e9d8f8aae2be833a160e02",
+        "image_sha256": "310c4994da1b9d824c7a3121a877ecbbae8e3689d99389b324faa63cb879f43d",
+        "selection_sha256": "a979c36f6310fff965c96f05ad290ca322d88e400b5aed2a1139fdd6f0e2da92",
+        "sites": 587,
+        "current_config_feature_pin_matches": true,
+        "current_config_selection_pin_matches": true,
+        "source_image": {
+          "sha256": "310c4994da1b9d824c7a3121a877ecbbae8e3689d99389b324faa63cb879f43d",
+          "git_blob_sha": "002df3eb261e101533c481d2f8c29ec3a558f94a",
+          "remote_path": "data/ST-imgs/E/E1/HE_BT23567_D2.jpg",
+          "status": "historicallyacquiredandverified;metadatareused"
+        },
+        "raw_features_images_or_counts_opened": false,
+        "pretraining_overlap": "UNRESOLVED_NOT_AUDITED_BY_IDENTITYTASK"
+      }
+    },
+    {
+      "case": "F1",
+      "source_group": "STNET_HER2ST_BC23810",
+      "role": "adaptive_evaluation",
+      "current_count_metadata": {
+        "path": "work/research_20260929/her2st_cohort_inputs/F1/F1.tsv.gz",
+        "bytes": 1778749,
+        "sha256": "187aa13f204d514851d3674dfa09b4a8d7f2676f1d40d2ef63e9e368c7cf672a",
+        "header_columns": 14861,
+        "ordered_gene_ids_sha256": "a8d0b586ff78e4f684c92c3137ca01abebe8d27c952647522fe8874908481d8d"
+      },
+      "selection_metadata": {
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/F1_selection.tsv",
+        "bytes": 25344,
+        "sha256": "cf479a5812c317541c7f7d6a4ebf1bfd93b0a1ab3eef35a8da15b9e76164f2f4"
+      },
+      "coverage_genes": [
+        "CXCL9",
+        "CXCL10",
+        "CD3D",
+        "CD3E",
+        "CD8A",
+        "CD8B"
+      ],
+      "author_count_tree": {
+        "path": "data/ST-cnts/F1.tsv.gz",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "251239709026e4ee83f7bc55724dcf82ee44151e",
+        "size": 1778749,
+        "url": "https://api.github.com/repos/almaan/her2st/git/blobs/251239709026e4ee83f7bc55724dcf82ee44151e"
+      },
+      "author_image_tree": {
+        "path": "data/ST-imgs/F/F1/HE_BT23810_D2.jpg",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "d0863987f72d96517b28c7515854700cfbb4556d",
+        "size": 10224131,
+        "url": "https://api.github.com/repos/almaan/her2st/git/blobs/d0863987f72d96517b28c7515854700cfbb4556d"
+      },
+      "known_STNet_image_identity_receipt": [
+        {
+          "author_group": "F",
+          "her2st_section": "F1",
+          "author_path": "data/ST-imgs/F/F1/HE_BT23810_D2.jpg",
+          "pinned_author_git_blob_sha1": "d0863987f72d96517b28c7515854700cfbb4556d",
+          "pinned_author_bytes": 10224131,
+          "stnet_image": {
+            "path": "data/STNet/mendeley_v5/HE_BT23810_D2.jpg",
+            "bytes": 10224131,
+            "sha256": "da8d070c7c389a0a56393482674f32f87bf752c950cda2a8d7421970bc60fbb1"
+          },
+          "stnet_computed_git_blob_sha1": "d0863987f72d96517b28c7515854700cfbb4556d",
+          "bytes_and_git_blob_equal": true
+        }
+      ],
+      "raw_count_or_image_or_feature_reopened": false,
+      "historical_acquisition_trace": {
+        "section": "F1",
+        "kind": "native_count",
+        "source_version": "85df7411b987a7dec3feff9718b869a7a82091ec",
+        "remote_path": "data/ST-cnts/F1.tsv.gz",
+        "url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/F1.tsv.gz",
+        "git_blob_url": "https://api.github.com/repos/almaan/her2st/git/blobs/251239709026e4ee83f7bc55724dcf82ee44151e",
+        "expected_git_blob_sha": "251239709026e4ee83f7bc55724dcf82ee44151e",
+        "expected_bytes": 1778749,
+        "local_path": "work/research_20260929/her2st_cohort_inputs/F1/F1.tsv.gz",
+        "acquisition_mode": "NETWORK_DOWNLOAD",
+        "status": "VERIFIED",
+        "started_utc": "2026-09-30T12:16:23.187988+00:00",
+        "HTTP_status": 200,
+        "network_payload_bytes": 1778749,
+        "bytes": 1778749,
+        "sha256": "187aa13f204d514851d3674dfa09b4a8d7f2676f1d40d2ef63e9e368c7cf672a",
+        "git_blob_sha": "251239709026e4ee83f7bc55724dcf82ee44151e",
+        "completed_utc": "2026-09-30T12:16:25.633344+00:00"
+      },
+      "STNet_primary_metadata_row": {
+        "type": "HER2_non_luminal",
+        "patient": "BC23810",
+        "replicate": "D2",
+        "count_matrix": "BC23810_D2_stdata.tsv.gz",
+        "histology_image": "HE_BT23810_D2.jpg",
+        "spot_coordinates": "spots_BT23810_D2.csv.gz",
+        "tumor_annotation": "BC23810_D2_Coords.tsv.gz"
+      },
+      "STNet_row_line": 19,
+      "count_rehost_equivalence": "NOT_ESTABLISHED; historicalheaders/rowsdiffer despite identicalH&Eobject",
+      "reused_count_interface_metadata": {
+        "uncompressed_byte_identity": false,
+        "gene_header_set_equal": false,
+        "spot_id_set_equal": false,
+        "numeric_count_fields_parsed": false
+      },
+      "feature_provenance_metadata": {
+        "receipt": {
+          "path": "work/m1_encoder_full_v001/receipt.json",
+          "bytes": 4714,
+          "sha256": "5a9d3ae9a36157d6382d471d3086b614f5b5576af5c7e0503e1cbb0bdb547e4c"
+        },
+        "array_sha256": "b8c5efeeda900bddb09e98a31be171329543cfe35151a3b86b2a29263b31a993",
+        "image_sha256": "da8d070c7c389a0a56393482674f32f87bf752c950cda2a8d7421970bc60fbb1",
+        "selection_sha256": "cf479a5812c317541c7f7d6a4ebf1bfd93b0a1ab3eef35a8da15b9e76164f2f4",
+        "sites": 691,
+        "current_config_feature_pin_matches": true,
+        "current_config_selection_pin_matches": true,
+        "source_image": {
+          "sha256": "da8d070c7c389a0a56393482674f32f87bf752c950cda2a8d7421970bc60fbb1",
+          "git_blob_sha": "d0863987f72d96517b28c7515854700cfbb4556d",
+          "remote_path": "data/ST-imgs/F/F1/HE_BT23810_D2.jpg",
+          "status": "historicallyacquiredandverified;metadatareused"
+        },
+        "raw_features_images_or_counts_opened": false,
+        "pretraining_overlap": "UNRESOLVED_NOT_AUDITED_BY_IDENTITYTASK"
+      }
+    },
+    {
+      "case": "G2",
+      "source_group": "STNET_HER2ST_BC23903",
+      "role": "adaptive_evaluation",
+      "current_count_metadata": {
+        "path": "work/research_20260929/her2st_cohort_inputs/G2/G2.tsv.gz",
+        "bytes": 954118,
+        "sha256": "9d51a5ed85bdf60069dcf51beeffba4e90e35e8630ec3b707a2453ffdd608e3b",
+        "header_columns": 15258,
+        "ordered_gene_ids_sha256": "97e610524016fa67ebfe861ee34f26a9f9a4d7b7e0a59b9b6f1d3d1a5992e533"
+      },
+      "selection_metadata": {
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/G2_selection.tsv",
+        "bytes": 17128,
+        "sha256": "abae30bb6f434cb2aae34b8ef56da6b613c840d48c49279d55f4600ad496245c"
+      },
+      "coverage_genes": [
+        "CXCL9",
+        "CXCL10",
+        "CD3D",
+        "CD3E",
+        "CD8A",
+        "CD8B"
+      ],
+      "author_count_tree": {
+        "path": "data/ST-cnts/G2.tsv.gz",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fea756a9da507fc7c6ab2c3081d9755ea151c65f",
+        "size": 954118,
+        "url": "https://api.github.com/repos/almaan/her2st/git/blobs/fea756a9da507fc7c6ab2c3081d9755ea151c65f"
+      },
+      "author_image_tree": {
+        "path": "data/ST-imgs/G/G2/HE_BT23903_C2a.jpg",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "19914bbc8169a2e33799c6e295a5b5afb6e496a0",
+        "size": 6150751,
+        "url": "https://api.github.com/repos/almaan/her2st/git/blobs/19914bbc8169a2e33799c6e295a5b5afb6e496a0"
+      },
+      "known_STNet_image_identity_receipt": [
+        {
+          "author_group": "G",
+          "her2st_section": "G2",
+          "author_path": "data/ST-imgs/G/G2/HE_BT23903_C2a.jpg",
+          "pinned_author_git_blob_sha1": "19914bbc8169a2e33799c6e295a5b5afb6e496a0",
+          "pinned_author_bytes": 6150751,
+          "stnet_image": {
+            "path": "data/STNet/mendeley_v5/HE_BT23903_C2.jpg",
+            "bytes": 6150751,
+            "sha256": "9e893177b2e38defdf5b9c49dce82385344e6542665aa57960a62e1ef111f7fb"
+          },
+          "stnet_computed_git_blob_sha1": "19914bbc8169a2e33799c6e295a5b5afb6e496a0",
+          "bytes_and_git_blob_equal": true
+        }
+      ],
+      "raw_count_or_image_or_feature_reopened": false,
+      "historical_acquisition_trace": {
+        "section": "G2",
+        "kind": "native_count",
+        "source_version": "85df7411b987a7dec3feff9718b869a7a82091ec",
+        "remote_path": "data/ST-cnts/G2.tsv.gz",
+        "url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/G2.tsv.gz",
+        "git_blob_url": "https://api.github.com/repos/almaan/her2st/git/blobs/fea756a9da507fc7c6ab2c3081d9755ea151c65f",
+        "expected_git_blob_sha": "fea756a9da507fc7c6ab2c3081d9755ea151c65f",
+        "expected_bytes": 954118,
+        "local_path": "work/research_20260929/her2st_cohort_inputs/G2/G2.tsv.gz",
+        "acquisition_mode": "NETWORK_DOWNLOAD",
+        "status": "VERIFIED",
+        "started_utc": "2026-09-30T12:16:24.317136+00:00",
+        "HTTP_status": 200,
+        "network_payload_bytes": 954118,
+        "bytes": 954118,
+        "sha256": "9d51a5ed85bdf60069dcf51beeffba4e90e35e8630ec3b707a2453ffdd608e3b",
+        "git_blob_sha": "fea756a9da507fc7c6ab2c3081d9755ea151c65f",
+        "completed_utc": "2026-09-30T12:16:26.535755+00:00"
+      },
+      "STNet_primary_metadata_row": {
+        "type": "HER2_non_luminal",
+        "patient": "BC23903",
+        "replicate": "C2",
+        "count_matrix": "BC23903_C2_stdata.tsv.gz",
+        "histology_image": "HE_BT23903_C2.jpg",
+        "spot_coordinates": "spots_BT23903_C2.csv.gz",
+        "tumor_annotation": "BC23903_C2_Coords.tsv.gz"
+      },
+      "STNet_row_line": 23,
+      "count_rehost_equivalence": "NOT_ESTABLISHED; historicalheaders/rowsdiffer despite identicalH&Eobject",
+      "reused_count_interface_metadata": {
+        "uncompressed_byte_identity": false,
+        "gene_header_set_equal": false,
+        "spot_id_set_equal": false,
+        "numeric_count_fields_parsed": false
+      },
+      "feature_provenance_metadata": {
+        "receipt": {
+          "path": "work/m1_encoder_full_v001/receipt.json",
+          "bytes": 4714,
+          "sha256": "5a9d3ae9a36157d6382d471d3086b614f5b5576af5c7e0503e1cbb0bdb547e4c"
+        },
+        "array_sha256": "5af089da2a57575924587ee5081f5ffce520c477994899d820464422a4bd52e5",
+        "image_sha256": "9e893177b2e38defdf5b9c49dce82385344e6542665aa57960a62e1ef111f7fb",
+        "selection_sha256": "abae30bb6f434cb2aae34b8ef56da6b613c840d48c49279d55f4600ad496245c",
+        "sites": 467,
+        "current_config_feature_pin_matches": true,
+        "current_config_selection_pin_matches": true,
+        "source_image": {
+          "sha256": "9e893177b2e38defdf5b9c49dce82385344e6542665aa57960a62e1ef111f7fb",
+          "git_blob_sha": "19914bbc8169a2e33799c6e295a5b5afb6e496a0",
+          "remote_path": "data/ST-imgs/G/G2/HE_BT23903_C2a.jpg",
+          "status": "historicallyacquiredandverified;metadatareused"
+        },
+        "raw_features_images_or_counts_opened": false,
+        "pretraining_overlap": "UNRESOLVED_NOT_AUDITED_BY_IDENTITYTASK"
+      }
+    },
+    {
+      "case": "H1",
+      "source_group": "STNET_HER2ST_BC24044",
+      "role": "adaptive_evaluation",
+      "current_count_metadata": {
+        "path": "work/research_20260929/her2st_cohort_inputs/H1/H1.tsv.gz",
+        "bytes": 972770,
+        "sha256": "90b391782535f38c9ab20fe8b38f44ebbfdad2201075a677a198cbef12c29b07",
+        "header_columns": 15029,
+        "ordered_gene_ids_sha256": "6eb20a9b66c8b624002c2fe845066f6d3c212c1f28f2f96b76df2e379b7ff23a"
+      },
+      "selection_metadata": {
+        "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/H1_selection.tsv",
+        "bytes": 22695,
+        "sha256": "fc9cc5bad3a1e26e48f435696259df38b500042a9565486c15fd37ab7d8f9ed6"
+      },
+      "coverage_genes": [
+        "CXCL9",
+        "CXCL10",
+        "CD3D",
+        "CD3E",
+        "CD8A",
+        "CD8B"
+      ],
+      "author_count_tree": {
+        "path": "data/ST-cnts/H1.tsv.gz",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0e1caaadf4d222ca6e676c0c990fea9b6d07d1ba",
+        "size": 972770,
+        "url": "https://api.github.com/repos/almaan/her2st/git/blobs/0e1caaadf4d222ca6e676c0c990fea9b6d07d1ba"
+      },
+      "author_image_tree": {
+        "path": "data/ST-imgs/H/H1/HE_BT24044_D2.jpg",
+        "mode": "100755",
+        "type": "blob",
+        "sha": "9a9b455fa697252cd9faa63b1b0b91c18e600566",
+        "size": 7154315,
+        "url": "https://api.github.com/repos/almaan/her2st/git/blobs/9a9b455fa697252cd9faa63b1b0b91c18e600566"
+      },
+      "known_STNet_image_identity_receipt": [
+        {
+          "author_group": "H",
+          "her2st_section": "H1",
+          "author_path": "data/ST-imgs/H/H1/HE_BT24044_D2.jpg",
+          "pinned_author_git_blob_sha1": "9a9b455fa697252cd9faa63b1b0b91c18e600566",
+          "pinned_author_bytes": 7154315,
+          "stnet_image": {
+            "path": "data/STNet/mendeley_v5/HE_BT24044_D2.jpg",
+            "bytes": 7154315,
+            "sha256": "7ad6ea7a5c9bb63b7b10a0cf49cd0ec6efb3c0a0481483844b4e428f13bc0d4b"
+          },
+          "stnet_computed_git_blob_sha1": "9a9b455fa697252cd9faa63b1b0b91c18e600566",
+          "bytes_and_git_blob_equal": true
+        }
+      ],
+      "raw_count_or_image_or_feature_reopened": false,
+      "historical_acquisition_trace": {
+        "section": "H1",
+        "kind": "native_count",
+        "source_version": "85df7411b987a7dec3feff9718b869a7a82091ec",
+        "remote_path": "data/ST-cnts/H1.tsv.gz",
+        "url": "https://raw.githubusercontent.com/almaan/her2st/85df7411b987a7dec3feff9718b869a7a82091ec/data/ST-cnts/H1.tsv.gz",
+        "git_blob_url": "https://api.github.com/repos/almaan/her2st/git/blobs/0e1caaadf4d222ca6e676c0c990fea9b6d07d1ba",
+        "expected_git_blob_sha": "0e1caaadf4d222ca6e676c0c990fea9b6d07d1ba",
+        "expected_bytes": 972770,
+        "local_path": "work/research_20260929/her2st_cohort_inputs/H1/H1.tsv.gz",
+        "acquisition_mode": "NETWORK_DOWNLOAD",
+        "status": "VERIFIED",
+        "started_utc": "2026-09-30T12:16:25.657311+00:00",
+        "HTTP_status": 200,
+        "network_payload_bytes": 972770,
+        "bytes": 972770,
+        "sha256": "90b391782535f38c9ab20fe8b38f44ebbfdad2201075a677a198cbef12c29b07",
+        "git_blob_sha": "0e1caaadf4d222ca6e676c0c990fea9b6d07d1ba",
+        "completed_utc": "2026-09-30T12:16:27.945957+00:00"
+      },
+      "STNet_primary_metadata_row": {
+        "type": "HER2_non_luminal",
+        "patient": "BC24044",
+        "replicate": "D2",
+        "count_matrix": "BC24044_D2_stdata.tsv.gz",
+        "histology_image": "HE_BT24044_D2.jpg",
+        "spot_coordinates": "spots_BT24044_D2.csv.gz",
+        "tumor_annotation": "BC24044_D2_Coords.tsv.gz"
+      },
+      "STNet_row_line": 25,
+      "count_rehost_equivalence": "NOT_ESTABLISHED; historicalheaders/rowsdiffer despite identicalH&Eobject",
+      "reused_count_interface_metadata": {
+        "uncompressed_byte_identity": false,
+        "gene_header_set_equal": false,
+        "spot_id_set_equal": false,
+        "numeric_count_fields_parsed": false
+      },
+      "feature_provenance_metadata": {
+        "receipt": {
+          "path": "work/m1_encoder_full_v001/receipt.json",
+          "bytes": 4714,
+          "sha256": "5a9d3ae9a36157d6382d471d3086b614f5b5576af5c7e0503e1cbb0bdb547e4c"
+        },
+        "array_sha256": "10496625a10ec4229acb7dcf29fe95d123465ac369d1d178bf5e2091586b6f89",
+        "image_sha256": "7ad6ea7a5c9bb63b7b10a0cf49cd0ec6efb3c0a0481483844b4e428f13bc0d4b",
+        "selection_sha256": "fc9cc5bad3a1e26e48f435696259df38b500042a9565486c15fd37ab7d8f9ed6",
+        "sites": 613,
+        "current_config_feature_pin_matches": true,
+        "current_config_selection_pin_matches": true,
+        "source_image": {
+          "sha256": "7ad6ea7a5c9bb63b7b10a0cf49cd0ec6efb3c0a0481483844b4e428f13bc0d4b",
+          "git_blob_sha": "9a9b455fa697252cd9faa63b1b0b91c18e600566",
+          "remote_path": "data/ST-imgs/H/H1/HE_BT24044_D2.jpg",
+          "status": "historicallyacquiredandverified;metadatareused"
+        },
+        "raw_features_images_or_counts_opened": false,
+        "pretraining_overlap": "UNRESOLVED_NOT_AUDITED_BY_IDENTITYTASK"
+      }
+    }
+  ],
+  "interpretation": "Currentcountfiles are almaan/HER2ST A-H releases. E-Himagealiases toSTNet are historicalexactblob evidence reused; no new rawobjecthashing. No donoridentity inferred merely fromlocalnames.",
+  "count_file_hashes": "Inheritedmetadata only; did NOT open/hash countpayloads.",
+  "old_image_hashes": "HistoricalcomputedGitSHA1/bytes reused, matched currentpinnedauthor tree metadata; no newpixelbytesread.",
+  "source_assay_limits": "Publishednativelegacy1kSTsupport; featureproducerpixelpitchmetadata doesnotestablishcalibratedmicroncrop/cellresolution."
+}

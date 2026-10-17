@@ -202,3 +202,16 @@ RUNNING paragraphs. Use byte-pinned verifier_v006 for that artifact. Metadata
 canonicalization/stage/legacy-row repairs have retained failures and regressions;
 preserve actual inputs/output and screen when fixing a checker. H-only core is
 frozen; only the registry's NEW adapter scope is active, with no actualrelease.
+
+Verifier integration after D203: before a NEW scientific release, exercise the
+final independent checker against one complete invented pipeline output, including
+config/card encoding, stage names, current/legacy row schemas and saved metadata.
+Helper-only tests missed3actual metadata mismatches. Keep constructed verification
+explicitly non-scientific and preserve the strict actual terminal/config gate;
+retain every failure and source-version before a necessary checker repair.
+
+D204 current: H-only minimum config61adf050... is released once after final
+invented pipeline/checker roundtrip; STATE/actual receipts govern invocation.
+V007 resolves within-study reported patient labels/filechain, while clinical
+workbook letters conflictF-H. Use the identityintake before clinical annotation;
+keep knownSTNet aliases grouped and all8 cases adaptive. No oldresult rewrite.

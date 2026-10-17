@@ -1,0 +1,141 @@
+{
+  "schema": "virtualst.h_only_arrangement.verifier_source_completion.v1",
+  "status": "COMPLETE_STOPPED",
+  "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "sole_hub": "01a1471a-127c-76d2-b149-845da59a931f",
+  "requested_route": "gpt-6.1-sol/ultra; no fallback; hidden runtime identity unattested",
+  "source_scope_only": true,
+  "scientific_evidence": false,
+  "actual_payload_reads": 0,
+  "scientific_fits": 0,
+  "scientific_invocations": 0,
+  "actual_check_invocations": 0,
+  "implementation": [
+    {
+      "path": "tools/research_hub_20261016/verify_h_only_arrangement_v001.py",
+      "bytes": 55879,
+      "sha256": "455de9bf7944f592f9876d9f8afc547afbc5a8dc202a023026d3a3de55002c66"
+    },
+    {
+      "path": "tests/research_hub_20261016/h_only_arrangement_verifier_v001/test_verifier.py",
+      "bytes": 12968,
+      "sha256": "80dae1dec3d36a5c1abece25fcb70f48477711cfbd0db2cbc497fd2faafc389b"
+    }
+  ],
+  "final_version_checks": {
+    "unit_checks": 19,
+    "unit_status": "PASS",
+    "test_output": {
+      "path": "work/research_hub_20261016/h_only_arrangement_verifier_v001/final_integration_v001/unit_checks_stderr.txt",
+      "bytes": 3049,
+      "sha256": "730b7ea54c4c5535e130da7ff03f81cfa419b5c746448fc35f4be4fef95d2f45"
+    },
+    "test_process": {
+      "path": "work/research_hub_20261016/h_only_arrangement_verifier_v001/final_integration_v001/unit_checks_process.json",
+      "bytes": 419,
+      "sha256": "33645967885fee81f1208b001432ebafabde7b9e1551b922c11fef1a6933ad6a"
+    },
+    "complete_pipeline": "PASS_EXIT0",
+    "complete_report": {
+      "path": "work/research_hub_20261016/h_only_arrangement_verifier_v001/final_integration_v001/invented_pipeline_check/report.json",
+      "bytes": 3008,
+      "sha256": "2627273cf644fb4698ddc421150de5b8b19f4d4055ec6e0f4ceefd3a6d9b1bc7"
+    },
+    "negative_metadata": "EXPECTED_METADATA_REJECTION",
+    "negative_report": {
+      "path": "work/research_hub_20261016/h_only_arrangement_verifier_v001/final_integration_v001/negative_metadata.json",
+      "bytes": 1532,
+      "sha256": "8ba023013a6c59037faf66fe92f28bb99fae19bf24c64428a5da6d95948b391b"
+    },
+    "full_integration": {
+      "path": "work/research_hub_20261016/h_only_arrangement_verifier_v001/final_integration_v001/completion.json",
+      "bytes": 5499,
+      "sha256": "3dec13a964befa2154ba4154286e5f3cc3c87a029d2f56970dbc93d2daaab7b8"
+    },
+    "producer_manifest_pins_verified_after_gate": 102
+  },
+  "constructed_bank": {
+    "adaptive_evaluation": 4,
+    "fitting": 3,
+    "total": 8
+  },
+  "constructed_dynamic_costs": {
+    "AdamW_updates": 8,
+    "PPML_log_IPF_sweeps": 54,
+    "PPML_profile_calls": 9,
+    "checker_new_fits": 0,
+    "checker_scientific_invocations": 0,
+    "elapsed_seconds": 18.152077600003395,
+    "final_output_bytes": 5215267,
+    "historical_separate": {
+      "AdamW_updates": 1540,
+      "fitting_objects": 51,
+      "mean_Armijo_steps": 100,
+      "scientific_invocations": 10,
+      "training_FW_iterations": 16
+    },
+    "initialized_fitting_objects": 5,
+    "returned_fitting_objects": 5,
+    "sampled_peak_rss_bytes": 501985280,
+    "scientific_fits_reported": 0,
+    "stage_cpu_seconds": 1.3125,
+    "stage_wall_seconds": 10.542098599973542
+  },
+  "previous_constructed_versions_retained": [
+    {
+      "path": "work/research_hub_20261016/h_only_arrangement_verifier_v001/invented_check01/report.json",
+      "bytes": 3010,
+      "sha256": "7560bfb55c0c9622b6c3451a17da2e468bb19e40f392a39c3d5733997e2dad64"
+    },
+    {
+      "path": "work/research_hub_20261016/h_only_arrangement_verifier_v001/invented_check01/checker_source.py",
+      "bytes": 47767,
+      "sha256": "84c4405e729d43bef46dd008cb1b2070d1f24343ffe0d0ee46c209c7696a5ae8"
+    },
+    {
+      "path": "work/research_hub_20261016/h_only_arrangement_verifier_v001/invented_check02/report.json",
+      "bytes": 3010,
+      "sha256": "fe7e786484c3dee7733c1696bb7a917c2dd35656d5c22f7b17458890a315016c"
+    }
+  ],
+  "no_check_failures_during_source_construction": true,
+  "negative_cases_are_explicit_expected_rejections": true,
+  "gates": [
+    "stdlib-only import",
+    "terminal integer exit0; exact config SHA/output identity; COMPLETE/scientifictrue for actual",
+    "explicit invented mode scientificfalse + bounded NEW adapter fixture root and every DATA path before any payload hash/import",
+    "invented mode cannot create actual-check output",
+    "canonical release/card LF encoding independent of core metadata encoding"
+  ],
+  "independent_reconstruction": [
+    "original native coordinate selection; full-H graph; origin0 4x4 occupied status bank",
+    "actual original AVAILABLE304/67/189 status bank vs explicit tiny8/3/4 constructed bank; no71edge-nonempty substitute",
+    "all canonical native edges x all15gene pairs; original availableROI/query weights",
+    "wholeH/model/scaler provenance and exact fit-only H/truth ancestry; no learned-state replay claim",
+    "all4models/all16heldT,p persisted barrier + exact stage/event order + eachsourcecountonce",
+    "six raw native integer counts/allfour masks; observed doublezero remainstrue0+populationmass",
+    "independent stable raw product loss, ROIequal/sourceequal risks, each3control/all4source fixed20percent screen",
+    "missing/unobserved/comparator/PPML failures cannot supply deployment/success; zero comparator relativegain null",
+    "dynamic returned/initialized fits, parameters, AdamWtrace, PPMLprofilecalls/sweeps, wall/CPU/RSS/disk; separate historical10/51 ledger"
+  ],
+  "future_actual_cli": {
+    "config": "experiments/H_ONLY_ARRANGEMENT_20261017/actual_config_v001.json",
+    "run": "work/method_construction_20261016/h_only_arrangement_adapter_v001/actual_run01",
+    "process": "work/research_hub_20261016/h_only_arrangement_actual01_process.json",
+    "output": "work/research_hub_20261016/h_only_arrangement_verifier_v001/actual_check01",
+    "process_required": [
+      "exit_code integer0",
+      "config_sha256 exact",
+      "output_dir exact"
+    ],
+    "not_invoked_or_released": true
+  },
+  "limits": [
+    "Constructed arithmetic/integration only; no scientific efficacy evidence",
+    "Saved model/scaler state integrity and ancestry are checked; no model prediction replay or refit",
+    "Actual card/legacy metadata path is source-implemented and fabricated metadata-tested; no actual release/config or actual numerical checker call",
+    "All checker raw arrays remain local; completion contains only source-level summaries and pins"
+  ],
+  "writes_stopped": true,
+  "canonical_index_git_and_producer_writes": false
+}

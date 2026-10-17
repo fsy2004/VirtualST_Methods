@@ -175,3 +175,13 @@ efficacy result. Record source-law stage budgets before the new card; here F
 projection294.435s plus omitted realchecks motivated NEW360s stage/3000s total
 before any actual adaptive config. Previous actual budgets never change.
 Uniform two-round RB equals existing paddedSRS; duplicate controls are disclosed.
+
+D203: adaptive pilotRNA policy CONVERGED but .0745943664721 loses simplepacket
+.0679487576420 and noRNA.0739328579618 ALL4; sourcefit objective convergence and
+feasible unbiased finalRB did not yield useful held risk. Stop fixedobject, no
+rescue. Checker helperfixtures missed canonicalLF/stagewrapper/legacyROI schema;
+future verifier needs final-version invented end-to-end pipeline roundtrip before
+actualrelease, with realgate and failures preserved. A separate frozenH-only
+field learned a nonmean two-state law below ALLfree-mean optimum in100fixedsteps;
+this is computational learning evidence, not realbenefit. Gene-centering u can
+remove its mechanism; source stationaryconstraint is not a generic newfieldgauge.

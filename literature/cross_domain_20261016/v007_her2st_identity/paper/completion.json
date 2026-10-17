@@ -1,0 +1,59 @@
+{
+  "schema": "virtualst.targeted_primary_identity_completion.v1",
+  "created_utc": "2026-10-17T00:55:20.959804+00:00",
+  "status": "COMPLETE_STOPPED",
+  "writer": "/root/her2_primary_paper",
+  "registered_literature_role": "01a14621-0df6-7891-be20-e0d12b38d5cd",
+  "authorized_hub": "01a1471a-127c-76d2-b149-845da59a931f",
+  "owned_scope": [
+    "knowledge/cross_domain_20261016/v007_her2st_identity/paper_identity.md",
+    "literature/cross_domain_20261016/v007_her2st_identity/paper/**",
+    "work/cross_domain_literature_20261016/v007_her2st_identity/paper/**"
+  ],
+  "delivered_pins": [
+    {
+      "path": "knowledge/cross_domain_20261016/v007_her2st_identity/paper_identity.md",
+      "bytes": 3799,
+      "sha256": "dfc1016f2f3d4d9ad15acd49a65829c33aea24e0f444eb91cf5e07c9880867b0"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v007_her2st_identity/paper/sources.json",
+      "bytes": 5804,
+      "sha256": "a7d4a313abe76b608f1b11be39ff3bdb8d7d1944d417be268414bf9a08029a24"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v007_her2st_identity/paper/extraction.json",
+      "bytes": 4356,
+      "sha256": "9e08d706e343220fd97dd3a67a744583a547d6a02ea4c3fc94bb6d9542a80193"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v007_her2st_identity/paper/qa.json",
+      "bytes": 3104,
+      "sha256": "92bea4bc668f15c9e4c6eaed6019344e42fa8499644ad4db8691c2cfc9a3c174"
+    }
+  ],
+  "primary_source_pins": [
+    {
+      "path": "work/research_20260929/endpoint/HER2ST_original_PMC8516894.xml",
+      "bytes": 203285,
+      "sha256": "0cb0892535b4f426c8622a3e8c7a2b8813351765ec8ca75ff15c5b8f56d14110"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v007_her2st_identity/paper/41467_2021_26271_MOESM1_ESM.pdf",
+      "bytes": 26361470,
+      "sha256": "3a61d9aea6e1ad1e1429865f34d9617280a8f250e641e2c601967dacb36d27b6"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v007_her2st_identity/paper/nature_article.html",
+      "bytes": 595109,
+      "sha256": "a87811e650ee3f622d0ea6eab21547e3b6ca5e57fb95d9cc69859d16c839cf98"
+    }
+  ],
+  "qa": "qa.json",
+  "key_result": "Original published A-H explicitly are eight author-reported individuals; A-D six sections, E-H three. Current mixed-lineage filename/Nr mapping remains the root official-source audit.",
+  "scientific_state_unchanged": true,
+  "all_eight_adaptive_preserved": true,
+  "cross_study_alias_and_pretraining_unknown": true,
+  "no_git_or_common_canonical_writes": true,
+  "stopped_writer_receipt": "All owned writes complete. No further writes without a new scoped dispatch."
+}

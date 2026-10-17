@@ -4,7 +4,7 @@ Develop consequential histology-to-spatial-transcriptomics improvements using
 public existing data and rented computation. Substantial improvements to known
 methods are eligible. The final scientific mainline remains user-reserved.
 
-D203 / PLAN6.00: the current sole hub and disjoint writer scopes are in
+D204 / PLAN6.01: the current sole hub and disjoint writer scopes are in
 coordination/research_hub_20261016/thread_registry.json. STATE.md gives the live
 frontier; prior continuation receipts preserve former ownership.
 
@@ -18,20 +18,26 @@ Small evidence: experiments/QUERY_ADAPTIVE_20261017/result_summary_v003.json and
 manifests/query_adaptive_development_20261017.json; full arrays/solver detail stay local.
 
 A separate H-only arrangement field has complete source and three strong controls,
-strict image-only deployment and no-pickle persistence:43constructed checks pass.
-It predicts conditional cross-moment ratios; utility and final mainline remain
-unselected. A NEW disjoint source-only adapter prepares one smallest exploratory
-comparison on the same already adaptive8cases, with fixed ROI/query weights and
-predictions before held counts. No new actual configuration/fit is released yet.
-LiteratureV006 sharpens the original-method transfer; its HEST metadata audit
-establishes no ready homogeneous independent-patient multi-study cohort.
+strict image-only deployment and no-pickle persistence:43constructed core checks.
+Its new adapter passed42scoped checks; an independent checker passed19units and
+one complete final invented runner-output roundtrip. A fixed-setting two-state
+law demonstrates learned non-mean behavior; real benefit remains unestablished.
+The prospective minimal config61adf050... and600s/90sstage resource card are frozen;
+STATE.md and actual receipts govern whether its one invocation has started.
 
-Completed scientific ledger:10calls/51fittingobjects on the same8HER2STcases.
+V007 primary metadata binds the selected files to reported study patientsA-H,
+with BCD3fit versus EFGH4otherreportedpatients in one repeatedly adaptive cohort.
+Known STNet images are aliases. The legacy ten-row clinical workbook's letters
+conflictF-H; clinical attributes are not joined by folder letter. Global aliases,
+export QC and encoder pretraining remain unverified. No ready homogeneous
+independent-patient multi-study HEST cohort was established by V006.
+
+Completed ledger before the H-only minimum:10calls/51fittingobjects on the same8cases.
 Historical1540AdamW+100meanArmijo+16trainingFW, previous58sourcePG/121551deploymentFW
 and newest19sourcePG/1solve remain distinct costs. All negative/mixed/runtime/CLI
 outcomes are retained. No independent confirmation, absolute-molecule or fine
 physical-resolution result is established; unknown patient/QC/pretraining identities
-stay unknown. Current method/minimum-validation authority is D186.
+stay bounded by the source-linked V007 clarification. Current authority is D186.
 
 ## Entry points and continuity
 

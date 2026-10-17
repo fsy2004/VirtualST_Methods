@@ -1,3 +1,10 @@
+D232 / HUB011 / PLAN7.18 / 2026-10-17: user requests several macro-algorithm
+options before choosing and constructing a new framework with coherent modules.
+See knowledge/research_hub_20261016/direction_options_v002.md. Four directions
+A/B/C/D are proposals only; final mainline UNSELECTED. No new experiment, config,
+source dispatch, acquisition or scientific computation. Both read-only conceptual/
+history helpers COMPLETE_STOPPED. Earlier result limits and worker roles retained.
+
 HUB010 FINAL REGISTRATION / 2026-10-17T14:53:11.130960+00:00
 READY sole hub V011 01a14a55-e797-76e3-9339-a7566069ee24; predecessor V010 01a149d3-686d-7ab1-9e29-80b4d459ae5c
 ALL canonical/index/Git/server writes STOPPED after this registration. Same sole

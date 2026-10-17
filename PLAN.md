@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version7.17 / 2026-10-17 / D231. D211 whole-project reanchor retained.
+Version7.18 / 2026-10-17 / D232. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
 Current hub V011 01a14a55-e797-76e3-9339-a7566069ee24; predecessor shared/Git/server writes STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
@@ -155,10 +155,13 @@ recent invocations13, lifetime total UNKNOWN.
 
 1. Seal v002 stopped source, independent verification, result and exact small server
    controls; inspect final diff/sensitive scope and complete private synchronization.
-2. Discuss the overall method objective and complete candidate mechanisms with the
-   user. Current recommendation for discussion is transferable representation and
-   shrinkage learned by patient-level predictive risk; assay/source observation is
-   a separate alternative if source transfer is the primary use. Neither is selected.
+2. D232: present four macro-algorithm options for the user to choose before building
+   a complete new algorithm and its connected module improvements. Options: A joint
+   native-mean-anchored generation; B image-conditioned observation operators;
+   C reference retrieval/correction/fallback; D patient-risk capacity allocation.
+   Discussion recommendation: A with D as training mechanism, or B for cross-support
+   utility. Record: knowledge/research_hub_20261016/direction_options_v002.md.
+   None is selected; no next source/configuration/experiment is scheduled.
 3. NO next experiment/configuration/source dispatch now. After user direction choice,
    derive the full method and strongest informative comparison before experimental design.
 4. Actual HUB010: complete due project review10 and verified one-successor handoff;

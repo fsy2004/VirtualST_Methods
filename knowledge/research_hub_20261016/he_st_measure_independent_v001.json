@@ -1,0 +1,54 @@
+{
+  "schema": "virtualst.he_st_measure_independent_intake.v001",
+  "created_utc": "2026-10-17T04:09:24.645079+00:00",
+  "status": "PASS",
+  "completion_sha256": "27ed59b86ce8b00e6e72060415af5dd073119725f6dc85cecebbd65190f26fe7",
+  "recursive_pin_rows": 148,
+  "recursive_unique_paths": 117,
+  "counting_rule": "Every recursive path+sha256 dictionary in the final completion; not the worker top-level pin-list counting rule.",
+  "independent_fixture": "Five supports, four atoms, two profiles, three genes; unequal sparse A, weights, observed zeros, partial mask and one all-missing row.",
+  "dense_loop_residuals": {
+    "mu": 1.1102230246251565e-16,
+    "C": 2.7755575615628914e-17,
+    "T": 4.440892098500626e-16,
+    "D": 0.0,
+    "ehat": 0.0
+  },
+  "native_score_residual": 0.0,
+  "autograd_V_residual": 2.220446049250313e-16,
+  "first_gradient_Fisher_residual": 1.6653345369377348e-16,
+  "profile_Q_KKT": 3.3306690738754696e-16,
+  "profile_simplex_residual": 0.0,
+  "wrong_partial_mask_count_normalization_KKT": 0.672056285692207,
+  "saved_prediction_MSE_recomputed": {
+    "gem": 1.0428598583317748e-05,
+    "bp": 9.49310763040123e-06,
+    "pooled": 1.5590969113016946
+  },
+  "pooled_mean_MSE_floor_recomputed": 1.5590963541666663,
+  "rank_exceeding_MSE_bound_recomputed": 0.44444444444444425,
+  "additional_root_work": {
+    "optimizer_steps": 0,
+    "neural_fits": 0,
+    "autograd_calls": 1,
+    "profile_Q_solver_calls": 1,
+    "profile_scalar_root_iterations": 12,
+    "scientific_calls": 0,
+    "old_packet_invocations": 0
+  },
+  "source_references": [
+    {
+      "path": "tools/research_hub_20261016/check_he_st_measure_v001.py",
+      "bytes": 7080,
+      "sha256": "097ff9e2975caf7b39235be074f192edd61ca2557bb5df770aa1ab2c4bbb7617"
+    },
+    {
+      "path": "tools/research_hub_20261016/he_st_independent_reference_v001.py",
+      "bytes": 2943,
+      "sha256": "3d3d6779d5063a6731e54ca62a820c8132eff29922e559936b970571fa735ca7"
+    }
+  ],
+  "known_static_finding": "v001 GEM can mislabel a deadline-interrupted history as a line-search stall. Observed run01 used all8 trials without timeout; NEW status-only v002 repair is separately assigned.",
+  "limits": "Constructed numerical fidelity and saved-metric arithmetic; no new fitting, global neural optimum, solver superiority or real efficacy.",
+  "seconds_excluding_import": 0.3889534000045387
+}

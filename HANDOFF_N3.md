@@ -1,3 +1,30 @@
+# V007 live progress / D213 / PLAN7.1
+
+Solehub V007 and existing METHODV011/literatureV003 unchanged. HUB006 transfer
+handled once; no new compaction event. Full recovery receipt:knowledge/research_hub_20261016/hub_v007_recovery_v001.json.
+Source he_st_measure_v001 and unique run01 are FROZEN after all-writer STOP.
+Completion SHA27ed59b86ce8b00e6e72060415af5dd073119725f6dc85cecebbd65190f26fe7;
+root independent numerical/saved-metric PASS in he_st_measure_independent_v001.json.
+GEM/BP learn the constructed expected pixel law, no GEM increment. GEM final8
+line-search rejects/Qgrad .003011724477 and BP MAX_STEPS remain nonstationary.
+Scientific11/56/1940 unchanged; new constructed fitting costs remain separate.
+
+Status-only v002 is accepted after5zero-accepted-update seams and all-writer STOP;
+completion SHAa36be9f2, root source intake he_st_measure_source_intake_v001.json.
+Current method ownership is ONLY NEW he_st_tokens_v001 source/tests/knowledge/
+work prefixes. Actual-token interface slice is dispatched: synthetic inputs, one
+finite actual-weight gradient/resource/H-only probe, zero optimizer/real fitting.
+All executed v001 source/output remain exact; no run01 retry. Registry governs.
+
+Prepared token contract includes H-only two-view geometry, real local weight hash,
+late-block and BOTH branch gradients, differentiable CUDA32→CPU64 native core,
+explicit state/resource/call budget with synthetic inputs and zero optimization.
+Runtime readiness not yet measured. Legacy768 is CLS, not patch-token mean.
+No real card/server/mainline selected. Current exact private tip15296ec2/treebf9227de
+from v017; new stopped source/intake pending sync excludes active token prefixes. All prior
+permissions, failures, unknown identity/assay/pretraining and reading-depth limits
+continue. The remaining text is the historical HUB006 transfer record.
+
 # FINAL HUB006 registration / V007 sole ownership
 
 Ready actual solehub 01a147f2-e8ed-7771-9a60-e5eb09784f73; title: VirtualST 项目中枢 V007：H&E 原生表达算法推进.

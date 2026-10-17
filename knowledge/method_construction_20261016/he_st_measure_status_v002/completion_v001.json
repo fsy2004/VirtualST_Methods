@@ -1,0 +1,372 @@
+{
+  "AdamW_constructions_or_updates": 0,
+  "accepted_defect": "v001 can log a nonaccepted search as STALLED_LINE_SEARCH while reporting TIME_LIMIT; clock expiry after the final rejected candidate can also misclassify an exhausted search.",
+  "accepted_neural_updates": 0,
+  "actual_biological_payload_or_backbone_reads": 0,
+  "actual_v001_cost_counters_preserved": {
+    "accepted_line_trials": 0,
+    "allocation_calls": 4,
+    "backward_calls": 4,
+    "block_rollbacks": 0,
+    "bp_optimizer_steps": 0,
+    "completed_outer_steps": 4,
+    "exposure_passes": 4,
+    "line_search_calls": 4,
+    "line_trials": 18,
+    "neural_forward_calls": 35,
+    "neural_updates": 0,
+    "objective_evaluations": 9,
+    "profile_calls": 4,
+    "profile_iterations": 0,
+    "q_evaluations": 22,
+    "rejected_line_trials": 18
+  },
+  "all_writes_stopped_after_this_receipt": true,
+  "artifact_pins": [
+    {
+      "bytes": 9044,
+      "path": "work/method_construction_20261016/he_st_measure_status_v002/finalize_completion_v001.py",
+      "sha256": "d4ef4c2fbd079a8b65881b8ff62f1fca7596606d0efee04acbc38e6a12475217"
+    },
+    {
+      "bytes": 446,
+      "path": "work/method_construction_20261016/he_st_measure_status_v002/historical_status_identity_v001.json",
+      "sha256": "bd31d8d072bac216d5b673f359dacc9b83bd161a77cbd404e353e0f9b5d7c5cb"
+    },
+    {
+      "bytes": 4747,
+      "path": "work/method_construction_20261016/he_st_measure_status_v002/tests/completion.json",
+      "sha256": "2c678aa4363ba52dffebb4ec11fd68b5a62fc0fe192501c4184b6abcb47f0d30"
+    },
+    {
+      "bytes": 4903,
+      "path": "work/method_construction_20261016/he_st_measure_status_v002/tests/run_checks.py",
+      "sha256": "2da4799bb8806a285c8abf738b2e127e1ee8d97b1d5488f88999039421d8d986"
+    },
+    {
+      "bytes": 22739,
+      "path": "work/method_construction_20261016/he_st_measure_status_v002/tests/telemetry.json",
+      "sha256": "0b5c083e4e2d9eb8f30e181b980b9417306c2b4ebd0ac2551fb5d41380853156"
+    },
+    {
+      "bytes": 766,
+      "path": "work/method_construction_20261016/he_st_measure_status_v002/tests/unittest.log",
+      "sha256": "bef1e593722f230313d093538b15922c8b5dd699a8fdef50541aad7a82d970fe"
+    }
+  ],
+  "canonical_registry_index_writes": 0,
+  "case_summaries": [
+    {
+      "actual_backward_hooks": 1,
+      "actual_wall_seconds": 0.1411091000045417,
+      "all_final_parameters_bitwise_unchanged": true,
+      "allocation_primitive_calls": 1,
+      "candidate_q_calls": 0,
+      "case": "before_first",
+      "exposure_primitive_calls": 1,
+      "final_history_statuses": [
+        "INITIAL",
+        "TIME_LIMIT"
+      ],
+      "final_status": "TIME_LIMIT",
+      "full_state_rollback_calls": 0,
+      "gradient_q_calls": 1,
+      "injected_cost_seconds": 2.0,
+      "neural_restore_calls": 1,
+      "profile_stub_calls": 1,
+      "raw_history_statuses": [
+        "INITIAL",
+        "STALLED_LINE_SEARCH"
+      ],
+      "raw_status": "TIME_LIMIT",
+      "retained_cost_object": true,
+      "retained_model_object": true,
+      "returned_same_fit_result_object": false,
+      "temporary_trial_parameter_sets": 0
+    },
+    {
+      "actual_backward_hooks": 1,
+      "actual_wall_seconds": 0.010847500001545995,
+      "all_final_parameters_bitwise_unchanged": true,
+      "allocation_primitive_calls": 1,
+      "candidate_q_calls": 2,
+      "case": "after_two",
+      "exposure_primitive_calls": 1,
+      "final_history_statuses": [
+        "INITIAL",
+        "TIME_LIMIT"
+      ],
+      "final_status": "TIME_LIMIT",
+      "full_state_rollback_calls": 0,
+      "gradient_q_calls": 1,
+      "injected_cost_seconds": 2.0,
+      "neural_restore_calls": 1,
+      "profile_stub_calls": 1,
+      "raw_history_statuses": [
+        "INITIAL",
+        "STALLED_LINE_SEARCH"
+      ],
+      "raw_status": "TIME_LIMIT",
+      "retained_cost_object": true,
+      "retained_model_object": true,
+      "returned_same_fit_result_object": false,
+      "temporary_trial_parameter_sets": 2
+    },
+    {
+      "actual_backward_hooks": 1,
+      "actual_wall_seconds": 0.014316600005258806,
+      "all_final_parameters_bitwise_unchanged": true,
+      "allocation_primitive_calls": 1,
+      "candidate_q_calls": 8,
+      "case": "full_rejection",
+      "exposure_primitive_calls": 1,
+      "final_history_statuses": [
+        "INITIAL",
+        "STALLED_LINE_SEARCH"
+      ],
+      "final_status": "STALLED_LINE_SEARCH",
+      "full_state_rollback_calls": 0,
+      "gradient_q_calls": 1,
+      "injected_cost_seconds": 0.0,
+      "neural_restore_calls": 1,
+      "profile_stub_calls": 1,
+      "raw_history_statuses": [
+        "INITIAL",
+        "STALLED_LINE_SEARCH"
+      ],
+      "raw_status": "STALLED_LINE_SEARCH",
+      "retained_cost_object": true,
+      "retained_model_object": true,
+      "returned_same_fit_result_object": true,
+      "temporary_trial_parameter_sets": 8
+    },
+    {
+      "actual_backward_hooks": 1,
+      "actual_wall_seconds": 0.013549799994507339,
+      "all_final_parameters_bitwise_unchanged": true,
+      "allocation_primitive_calls": 1,
+      "candidate_q_calls": 8,
+      "case": "after_last",
+      "exposure_primitive_calls": 1,
+      "final_history_statuses": [
+        "INITIAL",
+        "STALLED_LINE_SEARCH"
+      ],
+      "final_status": "STALLED_LINE_SEARCH",
+      "full_state_rollback_calls": 0,
+      "gradient_q_calls": 1,
+      "injected_cost_seconds": 2.0,
+      "neural_restore_calls": 1,
+      "profile_stub_calls": 1,
+      "raw_history_statuses": [
+        "INITIAL",
+        "STALLED_LINE_SEARCH"
+      ],
+      "raw_status": "TIME_LIMIT",
+      "retained_cost_object": true,
+      "retained_model_object": true,
+      "returned_same_fit_result_object": false,
+      "temporary_trial_parameter_sets": 8
+    },
+    {
+      "actual_backward_hooks": 0,
+      "actual_wall_seconds": 0.005447000003186986,
+      "all_final_parameters_bitwise_unchanged": true,
+      "allocation_primitive_calls": 0,
+      "candidate_q_calls": 0,
+      "case": "outer_timeout",
+      "exposure_primitive_calls": 0,
+      "final_history_statuses": [
+        "INITIAL"
+      ],
+      "final_status": "TIME_LIMIT",
+      "full_state_rollback_calls": 0,
+      "gradient_q_calls": 0,
+      "injected_cost_seconds": 2.0,
+      "neural_restore_calls": 0,
+      "profile_stub_calls": 0,
+      "raw_history_statuses": [
+        "INITIAL"
+      ],
+      "raw_status": "TIME_LIMIT",
+      "retained_cost_object": true,
+      "retained_model_object": true,
+      "returned_same_fit_result_object": true,
+      "temporary_trial_parameter_sets": 0
+    }
+  ],
+  "completed_utc": "2026-10-17T04:18:00.205783+00:00",
+  "delegate": {
+    "owner": "/root/status_fault_tests",
+    "receipt": {
+      "bytes": 4747,
+      "path": "work/method_construction_20261016/he_st_measure_status_v002/tests/completion.json",
+      "sha256": "2c678aa4363ba52dffebb4ec11fd68b5a62fc0fe192501c4184b6abcb47f0d30"
+    },
+    "status": "ALL_STOP"
+  },
+  "downloads": 0,
+  "fallback_used": false,
+  "fault_budget_and_actual": {
+    "accepted_updates": 0,
+    "actual_backward_hooks": 4,
+    "actual_profile_root_calls": 0,
+    "actual_real_v001_fit_gem_controlflow_calls": 5,
+    "actual_tiny_model_constructions": 5,
+    "all_final_parameters_bitwise_unchanged": true,
+    "fit_seam_cap": 6,
+    "gradient_Q_calls": 4,
+    "identity_profile_stub_calls": 4,
+    "line_trials_per_seam_max": 8,
+    "outer_iterations_per_seam_max": 1,
+    "temporary_rejected_trial_parameter_sets": 18,
+    "tiny_model_construction_cap": 8
+  },
+  "frozen_v001": {
+    "completion": {
+      "bytes": 60462,
+      "path": "knowledge/method_construction_20261016/he_st_measure_v001/completion_v001.json",
+      "sha256": "27ed59b86ce8b00e6e72060415af5dd073119725f6dc85cecebbd65190f26fe7"
+    },
+    "mismatches": 0,
+    "pin_rows_verified": 121,
+    "source_card_outputs_unchanged": true,
+    "unique_paths_verified": 115
+  },
+  "git_mutations": 0,
+  "historical_check_added_model_fit_or_optimizer_calls": 0,
+  "historical_run01_metadata_only_check": {
+    "actual_rejected_trials": 8,
+    "canonical_classes_identical": true,
+    "fit_seams": 0,
+    "model_constructions": 0,
+    "old_packet_runs": 0,
+    "optimizer_updates": 0,
+    "original_fit_receipt_sha256": "1fc6c945ec513987f05bc34042ae53a9767513deb9720012d8d29cadff361fba",
+    "same_model_cost_history": true,
+    "same_result_object": true,
+    "schema": "he_st_status_v002.historical_metadata_identity.v1",
+    "status": "STALLED_LINE_SEARCH"
+  },
+  "hub": "01a147f2-e8ed-7771-9a60-e5eb09784f73",
+  "independent_profile_reference_invocations": 0,
+  "installs": 0,
+  "limits": [
+    "Status classification repair only; no optimizer, numerical model or scientific efficacy improvement is established.",
+    "Fault checks use fake clocks, a rejecting Q and identity profile stubs; they are actual control-flow checks with zero accepted updates, not teacher learning.",
+    "The actual frozen run01 had a complete rejected search and no time cap, so its saved result remains unchanged.",
+    "Token integration and real-data execution remain undispatched/unreleased."
+  ],
+  "method_worker": "01a14797-dfc3-7260-9c5f-2afb62e71a10",
+  "new_actual_release_or_token_integration": false,
+  "next_owner": "Hub intake of stopped v002 metadata repair; no old packet retry or frozen source/completion edits.",
+  "old_source_output_completion_writes": 0,
+  "old_suite_or_packet_replays": 0,
+  "pins": [
+    {
+      "bytes": 186,
+      "path": "src/virtualst/he_st_measure_status_v002/__init__.py",
+      "sha256": "6e1504bb9334f2c060be0668d146ad609af7f5c5f9b460340c4e9884f556b6b8"
+    },
+    {
+      "bytes": 2087,
+      "path": "src/virtualst/he_st_measure_status_v002/learning.py",
+      "sha256": "ab2ff9c105b874805b5296622929197f7a3c15426a1f26fa1291b5d4423b57c2"
+    },
+    {
+      "bytes": 17476,
+      "path": "tests/he_st_measure_status_v002/test_status.py",
+      "sha256": "a9558bf55b30bd3cce79ff45d83dc802b0461b09c033b8ae6e87487217655122"
+    }
+  ],
+  "preserved_history": {
+    "he_st_v001_AdamW_updates": 256,
+    "he_st_v001_accepted_GEM_Q_updates": 50,
+    "he_st_v001_actual_run01_status": "STALLED_LINE_SEARCH; all8 final trials rejected; unchanged",
+    "project_lifetime_attempt_total": "UNKNOWN",
+    "recent_scientific_AdamW_updates": 1940,
+    "recent_scientific_campaign_invocations": 11,
+    "recent_scientific_fitting_objects": 56,
+    "relative_constructed_AdamW_updates": 1880
+  },
+  "repair": {
+    "canonical_classes": "FitOptions and FitResult are aliases of the exact v001 classes; no duplicate module/class imports.",
+    "classification_reason": "For a nonstationary nonaccepted v001 search, the loop can leave before its maximum only via its pre-trial deadline check; exhaustion establishes that all declared candidates were rejected.",
+    "implementation": "Unmodified canonical v001 fit_gem call followed by terminal-search metadata reconciliation only.",
+    "metadata_only_copy": "Only when needed: canonical FitResult with a copied final history row and aligned fit_info.status/history; earlier history/cost values preserved.",
+    "outer_timeout": "No final nonaccepted search row means return the original result unchanged.",
+    "public_entry": "virtualst.he_st_measure_status_v002.fit_gem",
+    "rule": "For a final nonaccepted search, actual line_trials < declared max -> TIME_LIMIT; actual line_trials == max -> STALLED_LINE_SEARCH regardless of later clock expiry.",
+    "unchanged": [
+      "model and cost objects",
+      "parameters and achieved objective",
+      "inputs and optimizer settings/budgets",
+      "all numerical cost counters"
+    ]
+  },
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning_effort": "ultra",
+  "runtime_identity_attested": false,
+  "schema": "virtualst.he_st_measure_status_v002.completion.v001",
+  "scientific_calls_added": 0,
+  "scientific_evidence": false,
+  "scientific_fits_added": 0,
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "status": "COMPLETE_STOPPED_METADATA_ONLY_ZERO_ACCEPTED_UPDATE_FAULT_CHECKS",
+  "teacher_learning_invocations": 0,
+  "tests": {
+    "command": "C:/Users/fsy/AppData/Local/Programs/Python/Python312/python.exe -B work/method_construction_20261016/he_st_measure_status_v002/tests/run_checks.py",
+    "driver_perf_counter_seconds": 0.26969690000260016,
+    "errors": [],
+    "failfast": true,
+    "failures": [],
+    "first_failures": "None occurred; no failed evidence was discarded.",
+    "retries": 0,
+    "tests_passed": 5,
+    "time_boundary": "Injected monotonic values determine branch timing and cost.seconds; actual driver wall uses perf_counter. The reported driver interval excludes interpreter/import startup.",
+    "unittest_invocations": 1,
+    "unittest_log_seconds": 0.237
+  },
+  "v001_dependency_pins": [
+    {
+      "bytes": 20649,
+      "path": "src/virtualst/he_st_measure_v001/learning.py",
+      "sha256": "773e599ee70b5b333a920a27117cfead01d45015423c77cba019878f4a908339"
+    },
+    {
+      "bytes": 11659,
+      "path": "src/virtualst/he_st_measure_v001/model.py",
+      "sha256": "d6e7176135d21d617ed0020436969689bb9ad5fe4a6bd6a481b69f50f78269c0"
+    },
+    {
+      "bytes": 5570,
+      "path": "src/virtualst/he_st_measure_v001/contract.py",
+      "sha256": "a7b7ebb8c0eb1c00e5380ed86ffc6204effc171ed9281063ff849f31fbf4f9d2"
+    },
+    {
+      "bytes": 6806,
+      "path": "src/virtualst/he_st_measure_v001/operator.py",
+      "sha256": "197b2cf16b2321c224d08ec452c9c03dc8d922eb432e5e2d06533edc7bd14f47"
+    },
+    {
+      "bytes": 3635,
+      "path": "src/virtualst/he_st_measure_v001/allocation.py",
+      "sha256": "75beaa43fd25f46b23bb9658f03c4658a0069abc966afd34f5e35eaf5e5aaa4f"
+    },
+    {
+      "bytes": 8851,
+      "path": "src/virtualst/he_st_measure_v001/profiles.py",
+      "sha256": "05007fe59f0aa4902cd99ae50413ccbbe20c37d2eef8e02e13e0c7ab091082f0"
+    },
+    {
+      "bytes": 4098,
+      "path": "src/virtualst/he_st_measure_v001/score.py",
+      "sha256": "e0a2f7c56b925039b625c23914980149d133da7422cb8b1ec90a2e0a8deaab85"
+    },
+    {
+      "bytes": 6728,
+      "path": "src/virtualst/he_st_measure_v001/initialization.py",
+      "sha256": "160f3f0316e674769f839a6f16f3d962c61d4d572a25ab9441d0e03da5dea99d"
+    }
+  ]
+}

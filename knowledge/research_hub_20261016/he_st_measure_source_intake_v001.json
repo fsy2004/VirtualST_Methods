@@ -1,0 +1,164 @@
+{
+  "schema": "virtualst.root_he_st_measure_source_intake.v001",
+  "created_utc": "2026-10-17T04:21:03.682755+00:00",
+  "status": "ACCEPTED_CONSTRUCTED_NUMERICS_AND_STATUS_V002_NOT_REAL_EFFICACY",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "pins": [
+    {
+      "path": "knowledge/method_construction_20261016/he_st_measure_v001/completion_v001.json",
+      "bytes": 60462,
+      "sha256": "27ed59b86ce8b00e6e72060415af5dd073119725f6dc85cecebbd65190f26fe7"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/he_st_measure_status_v002/completion_v001.json",
+      "bytes": 14572,
+      "sha256": "a36be9f26bbe769d4352a1dea2b8b2012adceeaa4bbf2534fb1a2c799584231a"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/he_st_measure_independent_v001.json",
+      "bytes": 2366,
+      "sha256": "9d48685ab6abdafc9208ba2139d99963ace6c519fcd84b69e6cfe385f707f5e5"
+    }
+  ],
+  "stopped_source_owned_files": 24,
+  "executed_closure_pins": 26,
+  "root_recursive_pin_rule": {
+    "rows": 148,
+    "unique_paths": 117,
+    "definition": "all recursive path+sha256 records, including duplicated top-level/nested references"
+  },
+  "repair_recursive_pin_rule": {
+    "rows": 19,
+    "unique_paths": 18
+  },
+  "root_source_read_scope": [
+    "contract/operator/score/allocation/profile solver and independent reference",
+    "Tiny pixel components and H-only persistence path",
+    "GEM/BP critical flow and focused independent static review",
+    "v002 complete status-only wrapper and canonical aliases"
+  ],
+  "independent_numeric_check": "knowledge/research_hub_20261016/he_st_measure_independent_v001.json",
+  "preserved_result": [
+    {
+      "kind": "gem",
+      "native_mean_MSE": 1.0428598583317748e-05,
+      "total_count_MSE": 4.127875314302328e-05,
+      "within_section_difference_MSE": 2.020818892147176e-05
+    },
+    {
+      "kind": "bp",
+      "native_mean_MSE": 9.49310763040123e-06,
+      "total_count_MSE": 2.5728674488024103e-05,
+      "within_section_difference_MSE": 1.6927865597064023e-05
+    },
+    {
+      "kind": "pooled",
+      "native_mean_MSE": 1.5590969113016946,
+      "total_count_MSE": 5.625000001620165,
+      "within_section_difference_MSE": 4.3654697916666665
+    }
+  ],
+  "optimizer_limits": {
+    "bp": {
+      "deployable": true,
+      "objective_final": 12.970463514461553,
+      "objective_initial": 13.58952025919525,
+      "stationarity": {
+        "evaluated_at": "last_pre_step",
+        "norm": "l2",
+        "objective": "observed_penalized_score",
+        "value": 0.0022532496929371687
+      },
+      "status": "MAX_STEPS"
+    },
+    "gem": {
+      "deployable": true,
+      "last_stall": {
+        "inactive_profiles": 0,
+        "line_trial_q": [
+          3.868615955689578,
+          3.8991726352012797,
+          3.9068197478239552,
+          3.9087200632987034,
+          3.909188424814337,
+          3.9093020998526975,
+          3.9093288082374746,
+          3.9093346300882175
+        ],
+        "line_trials": 8,
+        "neural_q_after": 3.9093354304132872,
+        "neural_q_before": 3.9093354304132872,
+        "neural_q_gradient_norm": 0.003011724477000186,
+        "objective": 12.971532862410314,
+        "objective_previous": 12.97153780545334,
+        "preconditioned_directional_derivative": 0.0021893397476338613,
+        "profile_iterations": 9,
+        "profile_kkt": 2.959871930885427e-16,
+        "profile_status": "CONVERGED",
+        "status": "STALLED_LINE_SEARCH",
+        "step": 51,
+        "step_size": 0.0
+      },
+      "objective_final": 12.971532862410314,
+      "objective_initial": 13.58952025919525,
+      "stationarity": {
+        "evaluated_at": "last_pre_step",
+        "norm": "l2",
+        "objective": "frozen_neural_Q",
+        "value": 0.003011724477000186
+      },
+      "status": "STALLED_LINE_SEARCH"
+    },
+    "pooled": {
+      "deployable": true,
+      "objective_final": 13.447577151441187,
+      "objective_initial": 13.589756602805505,
+      "stationarity": {
+        "evaluated_at": "last_pre_step",
+        "norm": "l2",
+        "objective": "observed_penalized_score",
+        "value": 0.0010675506946732293
+      },
+      "status": "MAX_STEPS"
+    }
+  },
+  "packet_cost_types": {
+    "AdamW_updates": 256,
+    "GEM_line_trials": 327,
+    "GEM_outer_blocks": 51,
+    "GEM_rejected_line_trials": 277,
+    "H_only_roundtrips_and_new_queries": 3,
+    "accepted_GEM_neural_Q_updates": 50,
+    "actual_packet_closed_form_initializers": 2,
+    "actual_packet_diagnostic_pixel_backwards": 1,
+    "actual_packet_model_constructions": 4,
+    "actual_packet_neural_amplitude_initializations": 1,
+    "actual_packet_profile_initializations": 2,
+    "algorithmic_free_logV_gradient_evaluations": 4,
+    "algorithmic_free_logV_steps": 1,
+    "image_fit_backwards": 307,
+    "image_fit_neural_forwards": 995,
+    "image_learning_invocations": 3,
+    "independent_reference_invocations": 1,
+    "independent_reference_optimizer_iterations": 9,
+    "inference_functional_forwards": 12,
+    "inner_seconds": 18.53435940000054,
+    "outer_seconds": 28.493250999999873,
+    "persisted_run_output_bytes_at_terminal": 336600,
+    "profile_Q_blocks": 119,
+    "profile_scalar_root_iterations": 432
+  },
+  "status_review": {
+    "finding": "Deadline-interrupted final line search can disagree between v001 history and top status; complete final rejection can be mislabeled after a late clock crossing.",
+    "actual_run01_affected": false,
+    "repair": "knowledge/method_construction_20261016/he_st_measure_status_v002/completion_v001.json",
+    "root_wrapper_inspection": "Canonical v001 FitOptions/FitResult and fit_gem reused; only terminal metadata copied when necessary; model and cost unchanged.",
+    "checks": "Five actual control-flow fault seams, no accepted updates/AdamW/profile optimization; old packet never repeated."
+  },
+  "future_optimizer_interpretation": "The tagged frozen-neural-Q stationarity diagnostic is not joint observed-score stationarity. Future actual-token fitting needs its own device-compatible learner and fresh objective/gradient curves for all trainable blocks.",
+  "scientific_calls_added": 0,
+  "previous_scientific_ledger": "recent campaign11/56/1940; lifetime unknown",
+  "previous_relative_constructed_AdamW": 1880,
+  "real_backbone_readiness": "not yet measured",
+  "next": "Dispatch only NEW actual-token Tensor/geometry/native-score gradient/persistence/resources source plus one finite synthetic-input probe; no real card or fit."
+}

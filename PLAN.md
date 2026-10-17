@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version7.0 / 2026-10-17 / D211. D210 whole-project reanchor integrated.
+Version7.1 / 2026-10-17 / D213. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English project records. Routine gpt-6.1-sol/ultra;
@@ -47,8 +47,9 @@ Correct a concrete issue in a NEW version and charge all fitting work.
 
 Full derivation: knowledge/research_hub_20261016/he_st_paradigm_reconstruction_v001.md.
 Root intake: knowledge/research_hub_20261016/he_st_reanchor_intake_v001.json.
-Status: COMPLETE mathematical construction; new source slice next; UNMEASURED,
-UNSELECTED. Known token/MIL/EM foundations are credited, not claimed novel.
+Status: COMPLETE construction and frozen v001 numerical/expected-pixel checks;
+real efficacy UNMEASURED, mainline UNSELECTED. A narrow v002 deadline-history
+repair is active. Known token/MIL/EM foundations are credited, not claimed novel.
 
 - Disjoint atomic image tiles or a partition-of-unity basis retain positioned local
   tokens with equal declared context. Selected late image weights can adapt. Existing
@@ -104,12 +105,23 @@ Completed: whole-project26family/evidence-unit reconciliation, 28config pins and
 lineage original-Methods/code transfer21small-text pins; root complete-text intake.
 Mutable navigation snapshot differences are explained; scientific inputs unchanged.
 
-Next: existing METHODV011 implements ONLY NEW he_st_measure_v001 source/tests/
-knowledge/work under the explicit source-slice contract in coordination. No real
-payload, actual backbone weights, real adapter/config/fit or server launch in this
-slice. Source fidelity and finite known-law learnability precede actual-token work.
-LiteratureV003 is standby, finite V009 closed. Hub alone owns canonical files,
-indexes and Git. Consult the live role registry for actual active/stopped writers.
+Completed: frozen he_st_measure_v001 source plus ONE constructed run01. Root
+independent dense-loop/gradient/KKT and saved-metric checks PASS. GEM/BP native
+MSE1.04286e-5/9.49311e-6; pooled1.55909691 matches its constructed floor. GEM
+stalls after8 rejected final trials with Q gradient .00301172; BP MAX_STEPS is
+also not an optimum. No GEM superiority or real effect follows. Completion and
+independent check are linked from STATE; preserve exact executed source/output.
+
+Completed: status-only v002 aligns deadline/stall history after five zero-accepted-
+update fault seams; all writers stopped and source accepted. Its v001 bug was
+outside run01 (no timeout/all8 trials); keep the original packet immutable.
+Current: METHODV011 owns only NEW he_st_tokens_v001 prefixes for actual-token/
+native-score gradient, H-only reload and resources under the dispatched slice. The
+frozen v001 operator/score are CPU float64; a differentiable CUDA-FP32 V to CPU-
+float64 bridge is proposed for that connectivity check, not general GPU training.
+Real fitting still requires a separate prospective finite card. LiteratureV003
+is standby, finite V009 closed. Hub alone owns canonical files/indexes/Git; the
+registry supplies active scopes and explicit stopped writers.
 
 Actual HUB_V006 transfer is COMPLETE: solehub V007 01a147f2-e8ed-7771-9a60-e5eb09784f73;
 predecessor V006 canonical/index/Git STOPPED after final actual-ID registration.

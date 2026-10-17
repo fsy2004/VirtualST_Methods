@@ -258,3 +258,11 @@ predecessor V00601a14784-1d93-74f1-9b5a-ac318438db72 canonical/index/Git STOPPED
 Existing METHODV011 active NEWhe_st_measure_v001 and LITERATUREV003 standby preserved.
 35sidebaritems/childmembership verified. PLAN7.0/D211 project review complete,
 eventcount6/nextreview10. Follow continuation_20261017_hub_v006.json; no duplicate.
+
+D213 native source: preserve frozen he_st_measure_v001/run01; inspect its completion
+and root he_st_measure_independent_v001.json before reuse. Its constructed pixel
+GEM/BP learnability is not real efficacy; GEM line-search stall is nonstationary.
+For deadline-versus-stall reporting, use the NEW accepted status-only v002 route
+once STATE records acceptance; keep v001 execution unchanged. Actual token APIs
+require their separate Tensor/device/persistence contract, including BOTH local
+and context gradient checks; current CPU64 Tiny interfaces are not CUDA adapters.

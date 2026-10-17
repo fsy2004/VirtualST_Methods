@@ -2790,3 +2790,47 @@ HUB006 successor created, no clone/worktree/newscientificproject.104STOPPEDfiles
 2316572B privateexact89b45e32c0706bf32e2f608cd0c4b7da49eaa50d/tree4c09b6abc127e7ec0e9e319b7f9b943ee83c70e4
 verified; finalidentitymetadata localunsynced for successor. Source/real ledger
 unchanged. Follow active implementation to STOP/intake, not another audit/retry.
+
+
+## D213 / 2026-10-17 / Native-expression constructed implementation and finite optimizer distinction
+
+METHODV011 and all3delegates explicitly STOPPED after frozen source/card/inputs
+and ONE run01 (exit0,28.493s outer,336600B).71distinct component checks refer to
+separate exact invocations, with early threshold/persistence hardening retained.
+Root verified final completion27ed59b8 and148recursive pinrows/117uniquepaths,
+then independently checked five-support dense enumeration, gradients, partial-
+mask roots and saved predictions. Residuals ~1e-16; wrong count normalization
+has KKT.6720563. No neural refit or packet replay. Source and input hashes exact.
+
+Fixed-V/full-panel profile learner agrees with independent SLSQP to roundoff.
+One expected-pixel teacher gives nativeMSE GEM1.042859858e-5/BP9.493107630e-6/
+pooled1.559096911, with analytic pooledfloor1.559096354/oracle0 and rank3>K2
+bound4/9. GEM STALLED_LINE_SEARCH after50 accepted updates/51outer/327trials,
+final8rejects and Qgrad.003011724477; BP/pooled128MAX_STEPS also nonstationary.
+No solver superiority/global optimum/efficiency/real efficacy follows. Constructed
+3imagefits/256AdamW/50GEMupdates/119profileblocks/1reference and root1profile
+primitive/12rootiterations/1autograd remain separate from prior1880constructed
+and scientific11/56/1940. Lifetime attempts unknown; no real input/job/release.
+
+A focused source review found v001 history can say STALLED_LINE_SEARCH when a
+deadline interrupted trials while top status says TIME_LIMIT. Run01 exhausted
+all8trials without timeout and is unaffected. Existing METHODV011 now owns ONLY
+NEW he_st_measure_status_v002 metadata wrapper and <=6 zero-accepted-update fault
+seams; original source/results/completion immutable. Final repair STOP/intake pending.
+
+PLAN7.1 preserves D211 native-mean construction and five-arm proposal. Prepared
+next actual-token interface uses existing local Kaiko weights only after repair
+intake, synthetic views/counts, native-score backward/H-only reload, zero optimizer
+and finite resource/call budget. Source confirms old768 cache is CLS;14x14 tokens
+and late gradient readiness still require runtime proof. Both context and local
+branch gradients must be checked; frozen native core is CPU64, so the prepared
+probe declares a differentiable CUDA32→CPU64 V bridge. No general GPU learner,
+prospective real card, physical capture, new cohort or final mainline is released.
+
+D213 completion: status-v002 final SHAa36be9f2 accepted after5first-pass control-flow
+seams/5Tiny constructions/18rejected trials/0accepted updates or AdamW. All source
+writers stopped; root inspected complete wrapper/19recursive pinrows18paths.
+Old run01/source/completion unchanged. Full source intake he_st_measure_source_intake_v001.json.
+Existing METHODV011 now receives only NEW he_st_tokens_v001 and one finite
+synthetic-input actual-weight gradient/resource/H-only probe under exact contract.
+Real fitting/card/mainline remain unselected; scientific ledger unchanged.

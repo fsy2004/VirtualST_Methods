@@ -1,6 +1,6 @@
 # Current state
 
-2026-10-17 / PLAN7.0 / D211. Whole-project and H&E→ST reanchor COMPLETE.
+2026-10-17 / PLAN7.1 / D213. Native-expression constructed source accepted; real efficacy unmeasured.
 Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. Final mainline unselected.
 
 ## Current work
@@ -12,13 +12,41 @@ METHODV01101a14797-dfc3-7260-9c5f-2afb62e71a10 is the existing implementation ro
 LiteratureV00301a147d4-99c8-7851-8ae1-423eb625113d V009 COMPLETE_STOPPED/standby.
 Exact scopes/statuses: coordination/research_hub_20261016/thread_registry.json.
 
-Next constructive slice: NEW he_st_measure_v001 sparse support/mean score/streamed
-allocations/masked Q-profile roots/TinyImageEncoder/GEM and matched BP/persistence,
-then three fixed small oracle/known-law discriminators. No real payload, backbone
-weight access, actual adapter/config/fit/server in that slice. Source contract and
-actual dispatch status live in registry; a proposed algorithm is not a tested gain.
-After this slice, actual token-access/gradient/resources and a prospective real
-comparison card precede real fitting. Former conditional-CE adapter queue superseded.
+Frozen he_st_measure_v001 completed71 distinct component checks in separate
+invocations and ONE run01 (28.493s outer/336600B). All original writers stopped.
+Completion:knowledge/method_construction_20261016/he_st_measure_v001/completion_v001.json,
+SHA27ed59b86ce8b00e6e72060415af5dd073119725f6dc85cecebbd65190f26fe7.
+Root independent:knowledge/research_hub_20261016/he_st_measure_independent_v001.json.
+148 recursive pin rows/117 unique paths verified under that explicit counting rule.
+Independent masked/zero/all-missing dense-loop, gradients and KKT agree ~1e-16;
+three saved native MSEs and pooled/rank bounds recomputed without fitting.
+
+Pixelteacher GEM1.042859858e-5/BP9.493107630e-6/pooled1.559096911. Both unpooled
+models learn the fixed expected law; no GEM increment or real benefit established.
+GEM STALLED_LINE_SEARCH at51 (50 accepted Q updates/327 trials/277 rejects),
+Q gradient .003011724477; BP/pooled128 MAX_STEPS, all nonstationary. Profile-only
+full-panel reference agrees at roundoff; no joint-neural convex certificate.
+Packet3 image fits/256AdamW/50GEM neural updates/119profile blocks plus1reference
+solve remain separate from scientific1940 and earlier relative-constructed1880.
+Root check adds1profile primitive/12root iterations/1autograd, zero neural updates.
+
+Accepted status-only v002: five first-pass fault seams, zero accepted updates/
+AdamW/profile optimization; canonical v001 math/model/cost identity preserved.
+Final completion SHAa36be9f26bbe769d4352a1dea2b8b2012adceeaa4bbf2534fb1a2c799584231a.
+Root full intake:knowledge/research_hub_20261016/he_st_measure_source_intake_v001.json.
+Current METHODV011 scope: NEW he_st_tokens_v001 only, interface and one probe.
+Independent source review found deadline-interrupted searches can have STALLED
+history but TIME_LIMIT top status. Run01 had all8 trials/no cap, so its result
+is unaffected. Preserve v001; bounded zero-accepted-update fault-injection checks
+and final STOP/pins are accepted. No packet retry.
+
+Dispatched:coordination/research_hub_20261016/HE_ST_TOKEN_INTEGRATION_SLICE_v001.md.
+Actual local Kaiko token/native-score gradient/resources/H-only reload using
+synthetic inputs and zero optimizer updates. Legacy768 is CLS;14x14 positioned
+tokens and CUDA gradient readiness remain source-inferred/unverified. Existing
+RTX4060 Laptop8GiB verified only via nvidia-smi. Local/context branch gradients
+must both survive the proposed differentiable CUDA32→CPU64 native-core bridge.
+No actual backbone load, real payload/card/fit or server job has occurred.
 
 ## Accepted D210 evidence
 
@@ -66,9 +94,10 @@ Five-event project review covering HUB001-005 complete; nextdue10. Every-event
 full recovery/single-successor rule retained. HUB006 is newly observed, distinct
 from support-worker compactions. reanchor_cycle.json records event/read coverage.
 
-Last exact private sync:89b45e32c0706bf32e2f608cd0c4b7da49eaa50d,
-tree4c09b6abc127e7ec0e9e319b7f9b943ee83c70e4;104STOPPEDfiles2316572B verified.
-Final identity registration remains locally unsynced; activeworker prefixes excluded. work/research_hub_20261016/latest_private_sync.json governs newer results.
+Last exact private sync:15296ec2c6e330793cc520f0368f31940a1c4480,
+treebf9227de680b472ef56ff2da32f1a6ab65c97ad9;10identity/recovery files671680B
+verified. New stopped source/intake awaits inspected sync; active token prefixes excluded.
+work/research_hub_20261016/latest_private_sync.json governs newer results.
 D186 ongoing construction/minimal validation/resources/internal messaging/private
 sync/sidebar authority persists; final mainline and concrete server/public actions
 retain existing boundaries. No global-memory edits or background automation.

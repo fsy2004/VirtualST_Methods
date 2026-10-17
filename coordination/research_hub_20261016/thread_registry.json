@@ -12,7 +12,7 @@
     "title": "VirtualST 方法 V011：H&E 原生表达算法",
     "canonical_write_stop": "ACKNOWLEDGED_NO_CANONICAL_WRITE_BY_V008",
     "acknowledgement_utc": "2026-10-16T15:33:23.275081+00:00",
-    "status": "ACTIVE_NEW_HE_ST_MEASURE_SOURCE_AND_FIXED_CONSTRUCTED_SLICE_D211",
+    "status": "ACTIVE_NEW_ACTUAL_TOKEN_INTERFACE_AND_ONE_SYNTHETIC_PROBE_D213",
     "disjoint_pending_files": [],
     "scope": [
       "knowledge/method_construction_20261016/**",
@@ -61,10 +61,10 @@
     "active_exact_files": [],
     "frozen_comparator_completion": "knowledge/method_construction_20261016/completion_v002.json",
     "active_exact_prefixes": [
-      "src/virtualst/he_st_measure_v001/",
-      "tests/he_st_measure_v001/",
-      "knowledge/method_construction_20261016/he_st_measure_v001/",
-      "work/method_construction_20261016/he_st_measure_v001/"
+      "src/virtualst/he_st_tokens_v001/",
+      "tests/he_st_tokens_v001/",
+      "knowledge/method_construction_20261016/he_st_tokens_v001/",
+      "work/method_construction_20261016/he_st_tokens_v001/"
     ],
     "frozen_direct_query_completion": "knowledge/method_construction_20261016/direct_query/completion_v001.json",
     "source_patches": "FOUR_FINDINGS_CLOSED_88CHECKS_AND_INDEPENDENT_HUB_RECHECK",
@@ -118,7 +118,12 @@
     "relative_moment_hub_intake": "knowledge/research_hub_20261016/relative_moment_source_intake_v001.json",
     "alias_repair_completion": "knowledge/method_construction_20261016/relative_moment_nuisance_v002/completion_v001.json",
     "alias_repair_hub_intake": "knowledge/research_hub_20261016/relative_alias_repair_intake_v002.json",
-    "he_st_source_slice": "coordination/research_hub_20261016/HE_ST_MEASURE_SOURCE_SLICE_v001.md"
+    "he_st_source_slice": "coordination/research_hub_20261016/HE_ST_MEASURE_SOURCE_SLICE_v001.md",
+    "he_st_measure_completion": "knowledge/method_construction_20261016/he_st_measure_v001/completion_v001.json",
+    "he_st_measure_state": "FROZEN_NUMERICAL_PACKET; V001_TIME_STATUS_DEFECT_PRESERVED_AND_REPAIRED_IN_NEW_V002",
+    "he_st_status_v002_completion": "knowledge/method_construction_20261016/he_st_measure_status_v002/completion_v001.json",
+    "he_st_measure_hub_intake": "knowledge/research_hub_20261016/he_st_measure_source_intake_v001.json",
+    "he_st_token_source_slice": "coordination/research_hub_20261016/HE_ST_TOKEN_INTEGRATION_SLICE_v001.md"
   },
   "literature_worker": {
     "thread_id": "01a147d4-99c8-7851-8ae1-423eb625113d",
@@ -164,7 +169,7 @@
     "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_FINAL_IDENTITY_ACK",
     "accepted_utc": "2026-10-17T03:42:12.926206+00:00",
     "decision": "D181",
-    "latest_decision": "D212",
+    "latest_decision": "D213",
     "continuation_receipt": "manifests/continuation_20261017_hub_v006.json",
     "predecessor_thread_id": "01a14784-1d93-74f1-9b5a-ac318438db72",
     "predecessor_canonical_writes": "STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
@@ -379,23 +384,23 @@
       "status": "FROZEN34PINS_SOURCE_CONTRACT_ACCEPTED"
     }
   ],
-  "last_hub_reconciled_utc": "2026-10-17T03:42:12.926206+00:00",
+  "last_hub_reconciled_utc": "2026-10-17T04:22:09.013641+00:00",
   "latest_private_sync": {
-    "schema": "virtualst.private_sync.v016",
-    "created_utc": "2026-10-17T03:40:02.124335+00:00",
+    "schema": "virtualst.private_sync.v017",
+    "created_utc": "2026-10-17T03:47:34.694727+00:00",
     "status": "VERIFIED_EXACT_COMMIT_TREE_VIA_GIT_DATABASE_API",
     "repository": "fsy2004/VirtualST_Methods",
     "private": true,
-    "commit": "89b45e32c0706bf32e2f608cd0c4b7da49eaa50d",
-    "tree": "4c09b6abc127e7ec0e9e319b7f9b943ee83c70e4",
-    "parent": "c968d2f8bdca0e239547f0f17879ddac184faae1",
-    "file_count": 104,
-    "working_payload_bytes": 2316572,
-    "new_unique_blobs_verified": 104,
+    "commit": "15296ec2c6e330793cc520f0368f31940a1c4480",
+    "tree": "bf9227de680b472ef56ff2da32f1a6ab65c97ad9",
+    "parent": "89b45e32c0706bf32e2f608cd0c4b7da49eaa50d",
+    "file_count": 10,
+    "working_payload_bytes": 671680,
+    "new_unique_blobs_verified": 10,
     "transport": "Exact Git Database objects + forcefalse fast-forward ref; prior HTTPS reset history retained in v008",
     "source": "All uploaded payloads read from immutable local commit objects; active worktree excluded",
-    "remote_tip": "89b45e32c0706bf32e2f608cd0c4b7da49eaa50d",
-    "remote_tree": "4c09b6abc127e7ec0e9e319b7f9b943ee83c70e4",
+    "remote_tip": "15296ec2c6e330793cc520f0368f31940a1c4480",
+    "remote_tree": "bf9227de680b472ef56ff2da32f1a6ab65c97ad9",
     "force": false
   },
   "hub_role_history": [

@@ -1,0 +1,168 @@
+{
+  "CPU_threads": 1,
+  "discriminator_1": {
+    "armijo_c": 0.0001,
+    "classification": "Algorithmic allocation/Q block, not an image-network fit",
+    "dense_reference_only_checker_shape": [
+      3,
+      4,
+      2,
+      3
+    ],
+    "description": "Four atoms, unequal sparse A, two profiles/three genes, integer zeros and partial masks",
+    "free_logV_Q_gradient_steps": 1,
+    "initial_step": 0.1,
+    "kappa": 2.0,
+    "max_line_trials": 8,
+    "neural_penalty_for_free_logV": 0.0001,
+    "observed_descent_tolerance": 1e-09,
+    "profile_Q_blocks": 1,
+    "profile_prior_beta": 0.001,
+    "profile_root_max_iterations": 128,
+    "shrink": 0.5
+  },
+  "discriminator_2": {
+    "certification_scope": "Fixed V/full panel observed profile problem only",
+    "description": "Fixed oracle V, full common panel; profile learner versus independent convex observed reference",
+    "independent_reference_invocations": 1,
+    "profile_initializer_calls": 1,
+    "profile_learner_invocations": 1,
+    "profile_learner_max_iterations": 128,
+    "reference_max_iterations": 128,
+    "reference_positive_bound": 1e-12,
+    "reference_solver": "SLSQP",
+    "stationarity_stop": 1e-09
+  },
+  "discriminator_3": {
+    "BP_AdamW_updates_max": 128,
+    "GEM_line_trials_max": 8,
+    "GEM_neural_Q_gradients_per_outer": 1,
+    "GEM_outer_steps_max": 64,
+    "H_only_persistence": "Native mu from pixels+fixed geometry+saved state; exact reload and new count-free H-only query",
+    "analytic_oracle_learning_calls": 0,
+    "arm_order": [
+      "gem",
+      "bp",
+      "pooled"
+    ],
+    "description": "One exact expected pixel teacher; one common training-only initialization and three matched-state arms",
+    "pooled_AdamW_updates_max": 128,
+    "raw_pixel_gradient_check_backward_calls": 1,
+    "shared_initializer_calls": 1,
+    "teacher": {
+      "all_pooled_summaries_identical": true,
+      "amplitudes_H_V": [
+        10.0,
+        4.0
+      ],
+      "analytic_pixel_oracle_MSE": 0.0,
+      "atom_types": "HHVVHVVH",
+      "constant_native_mean_MSE_lower_bound": 1.5590963541666663,
+      "gate0_H_V": [
+        0.85,
+        0.15
+      ],
+      "native_mean_population_variance": 1.5590963541666663,
+      "native_rows": "disjoint atom pairs with weights .25,.75; every A row has unit mass",
+      "patch_shape": [
+        3,
+        2,
+        2
+      ],
+      "pooled_impossibility": "Identical per-atom RGB summaries and unit-mass A rows force one common native mean in this pooled family; targets differ."
+    }
+  },
+  "final_mainline_selected": false,
+  "fit_options": {
+    "armijo_c": 0.0001,
+    "armijo_shrink": 0.5,
+    "beta": 0.001,
+    "bp_learning_rate": 0.02,
+    "bp_max_steps": 128,
+    "bp_weight_decay": 0.0,
+    "gem_max_steps": 64,
+    "gene_chunk": 2,
+    "initial_step": 0.1,
+    "kappa": 2.0,
+    "lambda_R": 0.0001,
+    "max_line_trials": 8,
+    "max_seconds": 120.0,
+    "observed_descent_tolerance": 1e-09,
+    "profile_max_iterations": 128,
+    "profile_tolerance": 1e-10,
+    "rms_epsilon": 1e-08,
+    "rms_momentum": 0.9,
+    "stationarity_tolerance": 1e-10
+  },
+  "frozen_utc": "2026-10-17T03:55:37.675731+00:00",
+  "input_directory": "work/method_construction_20261016/he_st_measure_v001/inputs_v001",
+  "input_pins": [
+    {
+      "bytes": 6123,
+      "path": "work/method_construction_20261016/he_st_measure_v001/inputs_v001/inputs.json",
+      "sha256": "1f02253394c6e3a635a2ec85963edd7c18e7fd13b9f99929ea5bbb5d8f64ace3"
+    },
+    {
+      "bytes": 8375,
+      "path": "work/method_construction_20261016/he_st_measure_v001/inputs_v001/inputs.npz",
+      "sha256": "9a4013069b4e261799f89756bc18b0be1ae4e87ae88f21b8e6d1ffe2fc8d37a5"
+    }
+  ],
+  "interpretation": "Fidelity and finite learnability only. MAX_STEPS is not an optimum; no requirement for GEM to win, no efficiency comparison from unequal costs, no real H&E efficacy or fine/factor identification.",
+  "model_architecture": {
+    "activation": "silu",
+    "backbone": "none_raw_pixels_trainable",
+    "channels": 3,
+    "context": "whole_field_mean_of_encoded_tokens_shared_fusion",
+    "device": "cpu",
+    "dtype": "float64",
+    "height": 2,
+    "hidden": 8,
+    "n_genes": 3,
+    "n_profiles": 2,
+    "pooling": "unpooled",
+    "preprocessing": "fixed_identity_except_declared_pooling",
+    "schema": "virtualst.he_st_measure.tiny_raw_image.v001",
+    "seed": 20261017,
+    "stochastic_forward": false,
+    "width_pixels": 2
+  },
+  "no_tuning_restarts_retries_or_cap_extension": true,
+  "outer_seconds_ceiling": 600.0,
+  "parameter_counts": {
+    "neural": 339,
+    "profile_logits": 6,
+    "total": 345
+  },
+  "persisted_output_bytes_ceiling": 268435456,
+  "predeclared_diagnostics": [
+    "dense/streamed allocation and gradient residuals",
+    "profile KKT and observed full-block descent",
+    "fixed-V objective gap and stationarity against independent reference",
+    "native mean/total/spatial-difference errors for every pixel arm",
+    "all forward/backward/Q/line/root/initializer/optimizer work, stalls/failures and wall times"
+  ],
+  "rank_exceeding_losing_regime": {
+    "interpretation": "mu=A V B has rank at most2; no optimizer can exactly represent this positive rank3 table.",
+    "n_profiles": 2,
+    "native_entry_MSE_lower_bound": 0.4444444444444444,
+    "singular_values": [
+      5.0,
+      2.0,
+      2.0
+    ],
+    "true_rank": 3,
+    "unrestricted_rank2_Frobenius_squared_lower_bound": 4.0
+  },
+  "schema": "he_st_measure_constructed_card.v001",
+  "scientific_release": false,
+  "seed": 20261017,
+  "source_manifest": {
+    "bytes": 5283,
+    "path": "knowledge/method_construction_20261016/he_st_measure_v001/execution_source_manifest_v001.json",
+    "sha256": "50a46437a6e58adf3fc9ddc80307fd703e8bf25debabfb6eb8ef0d43067867b7"
+  },
+  "status": "FROZEN_BEFORE_LEARNING",
+  "unique_lease": "work/method_construction_20261016/he_st_measure_v001/run01_lease.json",
+  "unique_output_directory": "work/method_construction_20261016/he_st_measure_v001/run01"
+}

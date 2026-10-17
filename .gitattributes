@@ -457,3 +457,13 @@ tools/research_hub_20261016/run_h_only_arrangement_v001.py -text
 archive/20261017_pre_native_expression_reanchor/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
 src/virtualst/he_st_measure_v001/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
 tests/he_st_measure_v001/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+
+# D213 retain exact stopped checker and NEW status-only repair bytes.
+tools/research_hub_20261016/check_he_st_measure_v001.py -text
+tools/research_hub_20261016/he_st_independent_reference_v001.py -text
+src/virtualst/he_st_measure_status_v002/** -text
+tests/he_st_measure_status_v002/** -text
+
+# Exact NEW pretrained-token integration sources.
+src/virtualst/he_st_tokens_v001/** -text
+tests/he_st_tokens_v001/** -text

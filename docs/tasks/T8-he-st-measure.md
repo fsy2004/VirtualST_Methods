@@ -1,3 +1,17 @@
+# T8 - Native execution and finite real screens
+
+Status: BOTH_REAL_MICROS_COMPLETE_VERIFIED_DIRECTION_DISCUSSION / D231 / PLAN7.17.
+Actual Stage0 passed. v001 fixed primary failed (-68.61%); repaired v002 fixed
+primary met its screen (+45.14%). Planned BP gains30.42%/40.05%; old four-step BP
+has lower absolute MSE in all cases. Exact evidence is in STATE and the two native
+micro actual result receipts under knowledge/research_hub_20261016.
+
+All source workers and scientific jobs stopped. User chose overall-method
+discussion before experiments; no next experiment/config/source dispatch queued.
+Review10: knowledge/research_hub_20261016/project_reanchor_hub010_v001.md.
+
+## Preserved D222 source-acceptance snapshot
+
 # T8 - Native execution source and prospective actual job
 
 Status: EXECUTION_SOURCE_ACCEPTED_ALLSTOP_REAL_JOB_UNRELEASED / D222 / PLAN7.8.

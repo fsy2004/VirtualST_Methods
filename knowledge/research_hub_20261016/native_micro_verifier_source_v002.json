@@ -1,0 +1,137 @@
+{
+  "actual_mode": "Strict v002 schema/card/policy/config/source/host Stage0 ancestry; exact3/12/4 H-only barrier; no fixture alias mapping",
+  "all_writers_stopped": true,
+  "authority": "D227 root V010 disjoint independent checker task",
+  "checks": [
+    {
+      "log": {
+        "bytes": 1550,
+        "path": "work/research_hub_20261016/native_micro_verifier_v002/checks_v004_barrier.log",
+        "sha256": "1137500781a87eeb837580820bb8e53ba8efac45ee707e010b71c6cd283cbc62"
+      },
+      "seconds": 16.36,
+      "status": "PASS",
+      "suite": "barrier",
+      "tests": 9
+    },
+    {
+      "log": {
+        "bytes": 1795,
+        "path": "work/research_hub_20261016/native_micro_verifier_v002/checks_v004_provenance.log",
+        "sha256": "d40824a42fef5fc4b68f38c8c9a53ac98b8cefad2e5fadbb45e687c03c22d318"
+      },
+      "seconds": 45.437,
+      "status": "PASS",
+      "suite": "provenance",
+      "tests": 10
+    }
+  ],
+  "child_agents": [],
+  "cold_import": {
+    "log": {
+      "bytes": 85,
+      "path": "work/research_hub_20261016/native_micro_verifier_v002/cold_import_v004.log",
+      "sha256": "db4b26482e0d506bf943b98b4a751adb39a30edd732db45a6c1000818968f42c"
+    },
+    "numeric_modules_imported": 0,
+    "producer_modules_imported": 0,
+    "status": "PASS"
+  },
+  "created_utc": "2026-10-17T13:35:22.185568+00:00",
+  "earlier_logs_retained": [
+    {
+      "bytes": 1550,
+      "path": "work/research_hub_20261016/native_micro_verifier_v002/checks_v001.log",
+      "sha256": "7a12dafec76d836c1666b429499223f28eeae58ebeb73efdd6d6207017b04d95"
+    },
+    {
+      "bytes": 2919,
+      "path": "work/research_hub_20261016/native_micro_verifier_v002/checks_v002.log",
+      "sha256": "7edfda9438c6b64402016755b1f30f341d4cf720cc8dae7c6135bc2744cafaf6"
+    },
+    {
+      "bytes": 1550,
+      "path": "work/research_hub_20261016/native_micro_verifier_v002/checks_v003_barrier.log",
+      "sha256": "43585f8380dcdc5bef565261b10fc74f989351ce19b558eaf9ddc1a5e9f7daac"
+    },
+    {
+      "bytes": 1795,
+      "path": "work/research_hub_20261016/native_micro_verifier_v002/checks_v003_provenance.log",
+      "sha256": "c40d5aabb12de4b35273bce40e683a850313d8eb8f05a3f4b73e6409bef84f18"
+    }
+  ],
+  "fixture_mode": "constructed_fixture; only dedicated NEW verifier work subtree; full three-file models",
+  "interface": {
+    "bytes": 3728,
+    "path": "work/research_hub_20261016/native_micro_verifier_v002/CHECKER_INTERFACE_v002.md",
+    "sha256": "d28f674df7338c45869af49f43c2e9d007dee1b1f879061bcd5dd58168a4391e"
+  },
+  "limitation": "Constructed saved consistency/source checks only; no actual CUDA/speedup/efficacy or independent scientific confirmation.",
+  "model_contract": "Honest v001 H-only deployment schema with native_micro_v002 training method, verified commit/fence/state digest, exact metadata/state/provenance pins; actual old-loader views match the first two files",
+  "models_constructed": 0,
+  "new_invented_saved_file_tests": 19,
+  "old_globals_monkeypatched": false,
+  "old_sources_modified": false,
+  "old_suite_invocations": 0,
+  "original_inputs_opened": 0,
+  "owned_paths": [
+    "tools/research_hub_20261016/verify_native_micro_v002.py",
+    "tests/research_hub_20261016/native_micro_verifier_v002/test_verifier.py",
+    "knowledge/research_hub_20261016/native_micro_verifier_source_v002.json",
+    "work/research_hub_20261016/native_micro_verifier_v002/**"
+  ],
+  "owner": "/root/stage0_launch_audit",
+  "producer_contract_snapshot_pin": {
+    "bytes": 7691,
+    "path": "knowledge/method_construction_20261016/he_st_native_micro_v002/INTERFACES_v002.md",
+    "sha256": "73c726ff385809b665d1da1e2d94fd49b6b7b8e0be0a72ac63740a624c80f732"
+  },
+  "public_api": "verify_run(output, expected_card, mode='actual')",
+  "readonly_dependency_pins": [
+    {
+      "bytes": 32907,
+      "path": "tools/research_hub_20261016/verify_native_micro_v001.py",
+      "sha256": "7205a99b7014f7734b1b32a206fcd3a27089250665e5781ed7ddd37ba4534b62"
+    },
+    {
+      "bytes": 49789,
+      "path": "tools/research_hub_20261016/verify_native_execution_v001.py",
+      "sha256": "b1eab647e5882a61a23fc2e131bf44206fc9fbaa5d15b272f732b60c1ad56b3a"
+    },
+    {
+      "bytes": 17637,
+      "path": "src/virtualst/he_st_native_scoring_v001.py",
+      "sha256": "26d77d64ee04685ccc8fb90506f11d72331f0c831a9fcc553f52ad5b5a7d892d"
+    }
+  ],
+  "root_independent_literal_runner_roundtrip": "PENDING_AFTER_THIS_STOP",
+  "schema": "virtualst.native_micro_verifier_source.v002",
+  "scientific_fits": 0,
+  "server_actions": 0,
+  "source_pins": [
+    {
+      "bytes": 50320,
+      "path": "tools/research_hub_20261016/verify_native_micro_v002.py",
+      "sha256": "1d3a12253bd1352211c9528766e2824e9b1e50e28b86c79f9f72f21961db27bc"
+    },
+    {
+      "bytes": 39266,
+      "path": "tests/research_hub_20261016/native_micro_verifier_v002/test_verifier.py",
+      "sha256": "bedd7052387f60dd7584497c3f8274902fee12952bca038d559a94086cc51c61"
+    }
+  ],
+  "status": "COMPLETE_STOPPED",
+  "tested_source_copies": [
+    {
+      "bytes": 50320,
+      "path": "work/research_hub_20261016/native_micro_verifier_v002/checks_v004_sources/verify_native_micro_v002.py",
+      "sha256": "1d3a12253bd1352211c9528766e2824e9b1e50e28b86c79f9f72f21961db27bc"
+    },
+    {
+      "bytes": 39266,
+      "path": "work/research_hub_20261016/native_micro_verifier_v002/checks_v004_sources/test_verifier.py",
+      "sha256": "bedd7052387f60dd7584497c3f8274902fee12952bca038d559a94086cc51c61"
+    }
+  ],
+  "weights_opened": 0
+}

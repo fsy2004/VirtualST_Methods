@@ -3189,3 +3189,68 @@ actualdisplacement g·delta Armijo with BP-block metric(.001fusion/.00001late).
 Honlydeployment retainsoldcore format, NEWtraining provenance and methodid honest;
 NEWschema/card/output/sourcefreeze needed before one finite actualrelease. Full
 contract NATIVE_MICRO_REPAIR_SLICE_v002.md. Final scientificmainline unselected.
+
+
+## D229 / 2026-10-17 / V002 corrected source accepted and one finite actual micro invoked
+
+D229 V002 CURRENT: NEW source accepted after version-qualified51 checks +ONE
+counter-failure regression, independentchecker19finalchecks and root fullthreefile
+literal3/12/4 roundtrip PASS first attempt. Root verified165strict pinrows/145unique
+paths; superseded priorcounterpins and earlierchecker documentation-read snapshot
+are explicitly historical, not silently repinned. All writers/helpers STOPPED.
+201local/server source/config pins exact, sourcezip19files75045B CRC/SHA PASS.
+NEWactual cardbbc8ff0269d772f3 SHAd2a33cd60f53c18b source39bef01ec0d508bb invoked
+ONCE/controller5996, output he_st_native_micro_v002/server_micro_20261017_v002/output
+under the SAME server task root. Preserve running process and source; no reinvoke.
+First real BP update accepted at75.73s, objective187.80067105683875 EXACT oldfirst
+update; speed/totalupdates/heldbenefit still pending. All8H-onlyplans precededRNA.
+Same3arms/128panel/seed/300sarm/2400sjob,10sauditreserve inside300,8imagetrials.
+No new Stage0 call; prioractual proof binds unchanged oldcore only. Oldv001 primary
+-68.6147% andpreplannedBP+30.4238% remain immutable, not replaced by this newrun.
+Next follow existing5996 through terminal, independent saved-only v002 verifier,
+report acceptedvsattempted work/cost/percase primary/BP and concrete diagnosis.
+Sourceintake native_micro_v002_source_intake_v001.json and invocation
+native_micro_v002_actual_invocation_v010.json are exact pointers. Finalmainline
+user-owned. No repeated ordinary permission. No server installer is active.
+
+
+## D230 / 2026-10-17 / Repaired real micro meets fixed screen; user chooses overall direction discussion
+
+D230 / PLAN7.16 / 2026-10-17: BOTH finite server micros are COMPLETE and
+independently saved-artifact VERIFIED. No scientific process or installer remains.
+Latest direct user choice: discuss overall method direction BEFORE arranging the
+next experiment. No new experiment, configuration, fit, sweep or source slice is queued.
+
+The NEW v002 fixed primary observed-vs-frozen mean case-relative raw-MSE reduction
+is +45.1366084% (four improvements); planned profile-BP contrast +40.0471335%.
+This meets the prospectively fixed engineering screen. Old v001 primary -68.6146769%
+and planned BP +30.4237557% remain immutable. Old four-step BP absolute mean MSE
+.4025114 is lower than v002 observed .5320884 in ALL four cases. New frozen mean
+MSE .9885020 versus old .5812506 makes cross-version percentage gains insufficient
+to establish superiority. The v002 observed-over-BP gain is only mean7.6380%,
+median1.7421%, heterogeneous across cases; adaptation/profile attribution remains open.
+Working objective is not raw MSE; raw fitting MSE was NOT computed and is UNKNOWN.
+Generalization, finite-family score projection and overfitting are hypotheses.
+
+V002 supervisor1078.4930s, 3 states/12 H-only predictions/4 held-RNA opens once,
+121 events/89 files261585339B. Saved-only checker added zero original-RNA reads,
+models or fits. GPU peak602019840B/process-treeRSS3286310912B. FrozenMIL9 committed
+updates; profileBP9 returned/8 committed; observed5 head+5 image commits. All arms
+TIME_LIMIT, latest verified states9/8/5; missing/stale final diagnostics are labeled.
+No optimum or total-wall speedup claim (v0011053.9458s). First four BP objectives
+match v001 exactly in both BP arms. Concrete transaction-proof scheduling and
+block-scaled image descent repairs enabled more accepted work within the same cap.
+
+One cohort/same8 adaptive HER2ST cases, sampled16fit/32score supports/128genes/one
+seed. No independent confirmation, full-support, fine/cell truth, final mainline
+or journal-grade claim. Patient aliases, clinical F-H key conflict, capture/QC and
+pretraining limits remain. New two-micro ledger:2 invocations/6 selected models/
+2 shared means/26 returned and25 committed AdamW, separate from legacy11/56/1940;
+recent invocations13, lifetime total UNKNOWN.
+
+Evidence: knowledge/research_hub_20261016/native_micro_v002_actual_result_v010.json. No next experiment queued.
+
+
+## D231 / 2026-10-17 / Actual HUB010, completed project review10 and discussion-first continuation
+
+Actual automatic compaction observed; one successor pending verified handoff/READY registration. Project review10 completed from bounded root/delegate coverage at knowledge/research_hub_20261016/project_reanchor_hub010_v001.md. Both native micros and all writers stopped; same repo/roles, latest discussion-first user choice preserved. No new experiment/source dispatch. Next review15. Receipt manifests/continuation_20261017_hub_v010.json.

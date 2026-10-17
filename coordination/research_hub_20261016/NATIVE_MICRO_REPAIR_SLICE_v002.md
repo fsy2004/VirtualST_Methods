@@ -134,3 +134,12 @@ Deliver source+tests, exact source copies/pins, version-qualified checks and a
 compact completion/STOP receipt with helpers stopped. Root then reads actual
 source, builds its independent literal runner/checker roundtrip and freezes one
 NEW prospective real micro. No claim of a speedup/effect before actual evidence.
+
+Integration clarification: INITIAL_VERIFIED can precede prefix-cache construction,
+with an explicit empty-cache identity and complete source/base/input proof; a
+partial cache is rejected and every later commit requires all image caches.
+No extra prefix forward is performed just to save the initialized state.
+Unchanged frozen GlobalBatch.identity still independently hashes inputs during
+global passes. Session binding counters exclude that residual unledgered path;
+do not claim total pixel hashing occurs only once. The shared frozen-prefix
+fence complexity correction remains the concrete delivered scheduling change.

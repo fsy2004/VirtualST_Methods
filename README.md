@@ -4,30 +4,32 @@ Develop a substantial, reproducible improvement in H&E-to-spatial gene expressio
 using public existing data and rented computation. Known methods are eligible
 starting points. Final scientific mainline remains the user's decision.
 
-## Current research entry / D222, PLAN7.8, 2026-10-17
+## Current research entry / D230, PLAN7.17, 2026-10-17
 
-Native execution source is accepted/stopped after exact pin verification and one
-independent custom-stub production-runner to saved-artifact checker roundtrip.
-Five literal states, twenty H-only predictions and four truth objects passed;
-original count paths were unavailable to the checker. This is constructed source
-evidence, with actual model/CUDA/real-fit feasibility and benefit unmeasured.
-The [job guide](knowledge/method_construction_20261016/he_st_native_execution_v001/JOB_TEMPLATE_v001.md)
-and [source intake](knowledge/research_hub_20261016/native_execution_source_intake_v001.json)
-prepare the next concrete host/start/release decision; no actual card is released.
+Actual CUDA Stage0 and two finite server micros are complete and independently
+verified from saved artifacts. The [first micro](knowledge/research_hub_20261016/native_micro_actual_result_v010.json)
+failed its fixed observed-vs-frozen primary (-68.61% mean case-relative MSE reduction),
+while its planned BP comparison improved30.42%. Concrete transaction-proof and
+image-step repairs in [v002](src/virtualst/he_st_native_micro_v002) enabled more
+accepted work within the same300s arm cap.
 
-Global native learner, observed CPU64 head solver and common fit-mean initializer
-are accepted under constructed fidelity checks and independent gradient/persistence
-intake. New actual-CUDA/global feasibility and real prediction benefit remain
-unmeasured. Frozen measure/status/token/geometry results and adverse history are
-unchanged. Root source receipts are in knowledge/research_hub_20261016.
+The [repaired micro](knowledge/research_hub_20261016/native_micro_v002_actual_result_v010.json)
+met its fixed primary (+45.14%, four improvements); planned BP improved40.05%.
+Old four-step BP still has lower absolute MSE in all four cases (mean.4025 versus
+v002 observed.5321). Percent gains across changing fitted references do not
+establish a best method. Working objectives differ from raw MSE; raw fitting MSE
+is unknown. All arms reached time limits, without an optimum claim.
 
-V010 original-paper comparator reading supports a credible prospectively fixed
-comparison tier; no common journal30percent cutoff was established. The user's
-mean target30percent/strict>20minimum and no3of4hardgate govern the separate
-HE_ST_NATIVE_ENGINEERING_20261017 protocol/config PROPOSAL. Primary reference is
-frozen retained-token unrestricted MIL; BP/adaptedMIL explain mechanisms without
-an automatic strongest-internal primary veto. Concrete host/launcher/input+source
-freeze and NEW global CUDA stage precede realRNA; no actual fit is released here.
+These are sampled-support adaptive screens on the same8 HER2ST cases/one cohort,
+128 genes and one seed. Adaptation versus profile effects are not uniquely
+isolated. No independent confirmation, full-support/fine-resolution truth, selected
+final mainline or journal-grade conclusion follows. Exact small cards, source
+pins and H-only support plans are saved in the [control manifest](manifests/native_micro_20261017_server_controls_v010.json).
+
+The user chose overall method-direction discussion before further experiments.
+No next experiment is queued. The discussion concerns patient generalization/
+paired-data efficiency and assay/source-conditioned prediction; it retains the
+H&E-to-native-expression task and lawful H-only deployment contract.
 
 Use [PLAN.md](PLAN.md) as the sole active layered plan, [STATE.md](STATE.md) for
 actual status, and [the role registry](coordination/research_hub_20261016/thread_registry.json)
@@ -38,9 +40,11 @@ maps 26 method families or evidence units; this is not a claim of 26 new methods
 Its source/config pins distinguish source-only work, constructed checks, actual
 fits, solver/runtime failures and completed negative or mixed comparisons.
 
-The recent count-development→orientation campaign has 11 scientific invocations,
+The earlier count-development→orientation campaign has 11 scientific invocations,
 56 fitting objects and 1940 AdamW updates on the same 8 adaptive HER2ST cases.
-Earlier B/R0/C/M1 campaigns have separate histories; no lifetime total is asserted.
+Two new micros add2 invocations/6 selected models/2 shared means and26 returned,
+25 committed AdamW updates, recorded separately. Recent invocations total13;
+earlier B/R0/C/M1 histories remain separate and lifetime total is unknown.
 Mixed improvements are preserved alongside adverse patients and stronger controls.
 
 The relative-moment prototype completed its fixed constructed example and H-only
@@ -71,7 +75,8 @@ truth or validated clinical function is established.
 After every actual compaction fully recover mandate/PLAN/principles and preserve
 one-successor writer topology. Every five recorded hub compactions perform a
 comprehensive project review using [the event cycle](coordination/research_hub_20261016/reanchor_cycle.json).
-D211 completed review covers HUB001-005; historical receipts do not create events.
+D211 review covers HUB001-005; D231 review covers HUB006-010; the next is due at15.
+Historical receipts do not create events.
 
 Conversation is Chinese; research records English. Requested model routing is
 [model_policy.json](knowledge/model_policy.json), not hidden runtime attestation.

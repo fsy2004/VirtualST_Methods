@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version7.14 / 2026-10-17 / D228. D211 whole-project reanchor retained.
+Version7.17 / 2026-10-17 / D231. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English project records. Routine gpt-6.1-sol/ultra;
@@ -49,9 +49,10 @@ Correct a concrete issue in a NEW version and charge all fitting work.
 
 Full derivation: knowledge/research_hub_20261016/he_st_paradigm_reconstruction_v001.md.
 Root intake: knowledge/research_hub_20261016/he_st_reanchor_intake_v001.json.
-Status: NEW global native learner, observed head solver and common-mean initializer
-are COMPLETE_STOPPED/accepted under constructed checks; actual new CUDA/global
-feasibility and real prediction benefit UNMEASURED, mainline UNSELECTED. Frozen
+Status: global native learner, observed head solver and common-mean initializer
+are COMPLETE_STOPPED. Actual CUDA Stage0 and two finite real micros are complete;
+v001 fixed primary failed, repaired v002 fixed primary met its screen. These are
+adaptive sampled-support results; final scientific mainline remains UNSELECTED. Frozen
 measurev001/statusv002/tokenprobe results remain unchanged. Known token/MIL/EM/
 GGN foundations are credited, not claimed novel.
 
@@ -96,7 +97,8 @@ Keep expected fractional targets distinct from integer draws. Include a rank-
 exceeding analytic losing regime. Judge native mu, not recovery of arbitrary factors.
 Original constructed counts/seeds/budgets and outputs are immutable; no rescue.
 
-Prospective real comparison, NOT released: five same-input arms use frozen
+Historical five-arm comparison template (UNRELEASED as a five-arm study; actual
+D223 micros used the frozen three-arm cards recorded below): same-input arms use frozen
 CLS-broadcast MIL; frozen retained-token MIL (primary reference); adapted token
 MIL; adapted profile BP; identical adapted profile observed solver. Contrasts
 separate retention, adaptation, profile restriction and solver. Primary reference
@@ -112,44 +114,58 @@ actual methods-paper comparator strength and metric-specific increments, then
 predefine a credible relevant primary comparator before outcomes. Same-forward BP
 and strong MIL remain mechanism comparisons, with no automatic strongest-control
 primary-success gate. Retain raw MSE, spatial differences, mass/allocation and all
-costs. Exact comparator/score/weights and success bands await the source-informed
-prospective card; no retrospective bar, selected-gene gain or cross-metric conversion.
+costs. Exact comparator/score/weights and success bands were fixed by the two finite
+three-arm cards; future changed studies require their own prospective contracts; no retrospective bar, selected-gene gain or cross-metric conversion.
 Same8HER2ST cases are adaptive engineering material, not fresh confirmation.
 
 ## L3 — Exact current queue and ownership
 
-D227 actual micro COMPLETE/independentlyverified. Primary observed-vs-frozen
-R=-68.6146769%all4worse. Preplanned BP-vs-frozen+30.4237557%all4better, secondary
-pipeline signal, not a changed primary. Source/card/output immutable. BothBP4
-completeupdates/300scap; observed1acceptedhead/noimage,8overshootingtrials,nonzero
-remaininggradients. Total1053.95s. Same8adaptive/onecohort; no finalmainline.
-Evidence: knowledge/research_hub_20261016/native_micro_actual_result_v010.json.
+D230 / PLAN7.17 / 2026-10-17: BOTH finite server micros are COMPLETE and
+independently saved-artifact VERIFIED. No scientific process or installer remains.
+Latest direct user choice: discuss overall method direction BEFORE arranging the
+next experiment. No new experiment, configuration, fit, sweep or source slice is queued.
 
-Next ordinary constructive source iteration under D223: NEW transaction-bound
-immutable input/cache proof with raw-storage commit fences and a NEW block-scaled
-image descent/Armijo mechanism. Keep exact objective/forward/roles/panel/seed,
-300sarm/2400stotal/8imagetrials/64BP/12outer. Do not extend or rerun oldcard.
-First complete construction -> disjoint NEWimplementation -> minimal numeric-
-equivalence/mutation(.data+alias)/rollback/call-count checks -> NEW prospective
-source/card/output -> one smallest informative real screen. Reuse passed actual
-Stage0 only within honest old-core dependency ancestry; new logic needs its own
-focused proof, never relabel old GPU proof. Root alone release/run/saved checking.
+The NEW v002 fixed primary observed-vs-frozen mean case-relative raw-MSE reduction
+is +45.1366084% (four improvements); planned profile-BP contrast +40.0471335%.
+This meets the prospectively fixed engineering screen. Old v001 primary -68.6146769%
+and planned BP +30.4237557% remain immutable. Old four-step BP absolute mean MSE
+.4025114 is lower than v002 observed .5320884 in ALL four cases. New frozen mean
+MSE .9885020 versus old .5812506 makes cross-version percentage gains insufficient
+to establish superiority. The v002 observed-over-BP gain is only mean7.6380%,
+median1.7421%, heterogeneous across cases; adaptation/profile attribution remains open.
+Working objective is not raw MSE; raw fitting MSE was NOT computed and is UNKNOWN.
+Generalization, finite-family score projection and overfitting are hypotheses.
 
-Measured prefix validation~182-184s/302s includes~161s binding/~97s frozenhash;
-nested timings not additive. Prefix forward244once/arm, repeatedvalidation is
-the overhead. Pure _version guard cannot detect rawstorage writes: retain full
-hash at global transaction commit with private immutable cache and rollback.
-Observedimage raw-g steps1...1/128 all overshoot; use a declared positive block
-metric with correct descent/actual FP32 displacement, no extra oldtrials/grid.
-Final scientific mainline/materialscope stays user-owned; no generic approvalgate.
+V002 supervisor1078.4930s, 3 states/12 H-only predictions/4 held-RNA opens once,
+121 events/89 files261585339B. Saved-only checker added zero original-RNA reads,
+models or fits. GPU peak602019840B/process-treeRSS3286310912B. FrozenMIL9 committed
+updates; profileBP9 returned/8 committed; observed5 head+5 image commits. All arms
+TIME_LIMIT, latest verified states9/8/5; missing/stale final diagnostics are labeled.
+No optimum or total-wall speedup claim (v0011053.9458s). First four BP objectives
+match v001 exactly in both BP arms. Concrete transaction-proof scheduling and
+block-scaled image descent repairs enabled more accepted work within the same cap.
 
-D228 METHODV013 ACTIVE_SOURCE_ONLY in four NEWhe_st_native_micro_v002 prefixes;
-root helper independently implements NEWv002 savedchecker. Exact disjoint scope
-is coordination/research_hub_20261016/NATIVE_MICRO_REPAIR_SLICE_v002.md. Construction
-accepted; no actualv002 invocation/release until accepted stopped source/card freeze.
-LITERATUREV003 v011 and all root helpers stopped. Old packages/checkers/results
-immutable. STATE/HANDOFF give exact realoutcomes/runtime/transport/ownership.
-D223 user server/download/install/code-iteration authority remains current.
+One cohort/same8 adaptive HER2ST cases, sampled16fit/32score supports/128genes/one
+seed. No independent confirmation, full-support, fine/cell truth, final mainline
+or journal-grade claim. Patient aliases, clinical F-H key conflict, capture/QC and
+pretraining limits remain. New two-micro ledger:2 invocations/6 selected models/
+2 shared means/26 returned and25 committed AdamW, separate from legacy11/56/1940;
+recent invocations13, lifetime total UNKNOWN.
+
+1. Seal v002 stopped source, independent verification, result and exact small server
+   controls; inspect final diff/sensitive scope and complete private synchronization.
+2. Discuss the overall method objective and complete candidate mechanisms with the
+   user. Current recommendation for discussion is transferable representation and
+   shrinkage learned by patient-level predictive risk; assay/source observation is
+   a separate alternative if source transfer is the primary use. Neither is selected.
+3. NO next experiment/configuration/source dispatch now. After user direction choice,
+   derive the full method and strongest informative comparison before experimental design.
+4. Actual HUB010: complete due project review10 and verified one-successor handoff;
+   preserve METHODV013/LITV003 and discussion-first queue. No duplicate HUB009 child.
+
+Exact receipts, environment, stopped roles and output paths are in STATE/HANDOFF_N3.
+Previous D227-D229 running/construction paragraphs are historical in DECISIONS and
+the recoverable pre_D230_hub010 snapshot, not active execution instructions.
 
 ## Preserved evidence and authorization
 

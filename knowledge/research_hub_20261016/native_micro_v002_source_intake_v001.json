@@ -1,0 +1,91 @@
+{
+  "schema": "virtualst.native_micro_v002_root_source_intake.v001",
+  "status": "ACCEPTED_NEW_SOURCE_CONSTRUCTED_ROOT_ROUNDTRIP_PASS_ACTUAL_V002_UNMEASURED",
+  "created_utc": "2026-10-17T13:54:56.351212+00:00",
+  "method_completion": {
+    "path": "knowledge/method_construction_20261016/he_st_native_micro_v002/completion_v002.json",
+    "bytes": 30366,
+    "sha256": "aa80bcaa6e0daff073f2f7568d1bab793b40f43f0afca2079cfbe314a2f84f5e"
+  },
+  "counter_fix": {
+    "path": "knowledge/method_construction_20261016/he_st_native_micro_v002/completion_counter_fix_v003.json",
+    "bytes": 14094,
+    "sha256": "24a9ba80c3a14007ce3fda7cb6d364a551d5e4159b1367eacf3b144bc37f15a2"
+  },
+  "checker_completion": {
+    "path": "knowledge/research_hub_20261016/native_micro_verifier_source_v002.json",
+    "bytes": 5498,
+    "sha256": "07ef31be287b67cebfb080327db331d3c96a908c238314d39b06ff7b7b4385f2"
+  },
+  "root_roundtrip": {
+    "path": "work/research_hub_20261016/native_micro_verifier_v002/root_roundtrip01/root_receipt.json",
+    "bytes": 3883,
+    "sha256": "93521072b1eb0a8036d7f474c6d5a6f5c8629322e1abfe2a3a0006ae41c36941"
+  },
+  "strict_pin_rows_verified": 165,
+  "strict_unique_paths": 145,
+  "historical_version_rows": [
+    {
+      "kind": "EXPLICIT_SUPERSEDED_LIVE_PIN",
+      "pin": {
+        "path": "src/virtualst/he_st_native_micro_v002/transactions.py",
+        "bytes": 27056,
+        "sha256": "306c5f2251971a60a0cd84b8a10668e4e1fa4f38cdf04a38dae6c86e0ba150fa"
+      }
+    },
+    {
+      "kind": "EXPLICIT_SUPERSEDED_LIVE_PIN",
+      "pin": {
+        "path": "tests/he_st_native_micro_v002/test_transactions.py",
+        "bytes": 35031,
+        "sha256": "d7aa9812c1ecb2fa94ad2adcebf11ed59282ba8a14391177886bc6d95a81dbad"
+      }
+    },
+    {
+      "kind": "DECLARED_PRIOR_PIN",
+      "pin": {
+        "path": "src/virtualst/he_st_native_micro_v002/transactions.py",
+        "bytes": 27056,
+        "sha256": "306c5f2251971a60a0cd84b8a10668e4e1fa4f38cdf04a38dae6c86e0ba150fa"
+      }
+    },
+    {
+      "kind": "DECLARED_PRIOR_PIN",
+      "pin": {
+        "path": "tests/he_st_native_micro_v002/test_transactions.py",
+        "bytes": 35031,
+        "sha256": "d7aa9812c1ecb2fa94ad2adcebf11ed59282ba8a14391177886bc6d95a81dbad"
+      }
+    },
+    {
+      "kind": "HISTORICAL_READ_SNAPSHOT_DOCUMENT_ONLY",
+      "prior": {
+        "bytes": 7691,
+        "path": "knowledge/method_construction_20261016/he_st_native_micro_v002/INTERFACES_v002.md",
+        "sha256": "73c726ff385809b665d1da1e2d94fd49b6b7b8e0be0a72ac63740a624c80f732"
+      },
+      "current": {
+        "path": "knowledge/method_construction_20261016/he_st_native_micro_v002/INTERFACES_v002.md",
+        "bytes": 8559,
+        "sha256": "1c0ad22bbdcf24c151440389940f0ea41c78d736e5dc111cd5392a226845b87c"
+      }
+    }
+  ],
+  "checks": {
+    "original51": "Exact specific source invocations; retained, not blanket current-source rerun",
+    "final_counter_regression": "ONE PASS, oldcounter red retained; no numerical path change",
+    "independent_checker": 19,
+    "root_literal_pipeline": "PASS first attempt3/12/4/32events/56files398474B; full3filemodels; no actual data/model/fit"
+  },
+  "read_coverage": [
+    "Current interface/policy/configuration and full explicit export/selected ArtifactStore",
+    "Global raw-source/prefix/input/cache fence and cheap object/version guards",
+    "BP work reserve, counter ordering, optimizer rollback, prepared publication rollback",
+    "Block metric/actual FP32 displacement/Armijo and finite candidate handling",
+    "Backend rolling generation, verified state/counters, source provenance and two-file deployment view",
+    "Independent strict selected-array/state digest and saved-score/barrier checks"
+  ],
+  "historical_doc_delta": "Checker read snapshot7691B differs from final8559B; producer confirms documentation-only callback/emptycache/residual-global-hash clarifications, schemas/digests unchanged. Final root literal roundtrip uses current contract. Historical receipt preserved.",
+  "actual_v002_calls": 0,
+  "next": "Freeze NEW exact server source/card/release/output and invoke one finite D223 real micro; old result remains immutable"
+}

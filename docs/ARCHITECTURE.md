@@ -1,3 +1,17 @@
+# Current architecture entry / D231 / 2026-10-17
+
+Actual local/context token learning and selected late-image adaptation have now
+run in two finite native-count micros. The v002 transaction-proof/block-step
+correction is implemented and independently verified; its fixed primary meets
+the engineering screen, while old four-step BP has lower absolute MSE in every
+case. See STATE, the v001/v002 actual result receipts and
+knowledge/research_hub_20261016/project_reanchor_hub010_v001.md.
+User requested overall-direction discussion before further experiments. No new
+source slice, experiment or final mainline is selected. Historical architecture
+snapshots below retain their dates and do not define the current queue.
+
+## Historical D210 architecture entry
+
 # Architecture entry / D210, 2026-10-17
 
 PLAN/STATE and the active role registry govern current work. The earlier snapshot

@@ -323,3 +323,10 @@ secrets. Old v001 packages/results and prior source-only records stay immutable.
 
 
 D224 actual ROOT HUB009 uses manifests/continuation_20261017_hub_v009.json for the single V010 successor. Preserve existing METHODV013/LITV003 stopped roles and owned server installer2195/2197; no actual scientificjob yet. D223 supersedes older unreleased host/start clauses. STATE/HANDOFF carry pending newmicro roundtrip/Stage0/actualrun.
+
+
+D231 current: both native real micros COMPLETE_VERIFIED; preserve v001 primaryfail
+and repaired v002 fixedprimary+45.14%, with oldfourstepBP lowerabsoluteMSE all4.
+Latestuser chooses overallmethod discussion before next experiments; no newrun
+queued. Actual HUB010 count10/projectreview10complete/next15; one successor via
+manifests/continuation_20261017_hub_v010.json, same repo and stopped worker roles.

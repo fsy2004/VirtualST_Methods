@@ -2386,3 +2386,115 @@ yet at this entry. Next invokeONCEexclusiveactual_run01 now, no ordinaryapproval
 or extragate. Rootchecker ONLY terminalexit0+ADAPTIVE_ACTUAL_COMPLETE/scientifictrue/
 exactSHA, without refit/call. Preservefailure/mixed/negative andcontinue substantial
 methodwork; noB/gene/floor/λ/radius/step/datarescue. Final scientificmainline userowned.
+
+D200 actualinvokedONCE: PID67756/exec48159/config7e986ed7, lease+invocation consumed.
+Followexistingprocess andterminalreceipt;38execution sources frozen. Beforeactive
+completedledger9calls47objects, newactualfitcosts pending. DoNOTreinvoke. Private
+exactAPIcommit8cf23b6a9d56ebb362b3e808e7cd84b701c5eac2/treef55f125a87d230ff8c8cc07d90cc446b73bf0daf verified.
+
+
+## D201 / 2026-10-17 / Actual root compaction HUB_V004 during tenth invocation
+
+NEW actual automatic compaction observed, distinct from completed HUB_V003. Full
+mandate and PLAN separately reread; principles/STATE/latestD200/liveGit/exactpending
+source recovered. Save/verify same HANDOFF/STATE, then ONE6.1-sol/ultra same-repo
+continuation; receipt manifests/continuation_20261017_hub_v004.json. Oldroot alone
+owns canonical/index/Git until actualready-ID registration/ACK, then STOP. Preserve
+METHODV010/literatureV002/sidebar group. PID67756/exec48159/config7e986ed7 remains
+RUNNING_ONCE, consumedlease, frozen38 unchanged; no kill/restart/reinvoke. No current
+outcomes observed, fixed screen/caps/genes/B unchanged. Ninth9calls47objects stays
+completed ledger until dynamic tenth receipt. Independent checker source STOPPED;
+gate remains exactSHA+exit0+completeactual/scientifictrue, then rawcheck/compactsummary.
+Temporary critical6-astra/ultra H-only cross-moment-field construction has exclusive
+two knowledge files, no numeric/source access; await explicitSTOP before takeover.
+Shared hidden states and capture scale identifiability require explicit modeling;
+PPML strong mean control under NB. This is conditional method work, not user-selected
+new estimand/mainline. Exactprivate8cf23b6a/tree f55f125a already verified; new admin
+localunsynced. Continue substantial authorized methods after actual result.
+
+D201 HUB_V004 final registration: ready solehub 01a1471a-127c-76d2-b149-845da59a931f;
+predecessor 01a146b5-10ea-79d2-9910-eb87c35f02d4 canonical/index/Git STOPPED after this
+registration. Same METHODV010/literatureV002 preserved,31sidebaritems/membership
+verified. Existing scientific PID67756/exec48159/config7e986ed7 preserved;38pins
+unchanged. Critical H-only candidate now COMPLETE_STOPPED, two-file receipt pinned
+in registry/continuation; complete mathematical intake is successor's next disjoint
+work while following the existing scientific job. No selected new mainline/estimand.
+
+## D202 / 2026-10-17 / V005 accepts sole hub and constructs independent H-only alternative
+
+Explicit final-ID ACK received from predecessor after actualready registration;
+hub01a1471a-127c-76d2-b149-845da59a931f is sole canonical/index/Git owner. Final
+handoff/continuation/two-file completed critical math and38execution pins verified.
+Existing tenth PID67756/config7e986ed7 remains runningONCE; no outcome read/retry/
+source modification. Current actual gates/caps/screen and prior adverse results stand.
+
+D186 authorizes independent local method construction. METHODV010 receives only
+NEW h_only_arrangement_v001 source/test/knowledge/work prefixes to complete latent
+field/product-profile learner and legal H-only deployment, mean/direct controls
+and necessary invented checks. This makes a reviewable alternative and selects
+no material estimand/mainline, data or actual invocation. Read-only6.1-sol/ultra
+PPML seam constructs strong sparse-mask two-way nuisance mean control, keeping
+NB correct-mean population versus finite incidental-effects behavior distinct.
+LiteratureV002 NEWv006 examines one closest original transfer and HEST independent
+patient/accession/file metadata only, no collection download or numeric payload.
+
+Root original Hodge source Sec5.1/Theorem5.1 changes the minimal discriminator:
+weighted projection onto all free spot/gene mean log potentials, not a comparison
+of two arbitrary neural capacities. Tree-by-tree domains have no extra dimension;
+squarecycles suffice withouttriangles. One observedlogproducttable is always
+meancompatible; independentfields remain essential for population inference.
+New disjoint arrangement_geometry_v001 has7necessary constructed checks PASS
+0.272s/0scientificfits/calls; source/reading/limits in its knowledge note. No
+architecture stacking, utility/causal/scaleclaim or replacement of old endpoints.
+
+## D203 / 2026-10-17 / Adaptive result fails fixed screen; freeze H-only core and prepare minimum adapter
+
+Tenth actual config7e986ed7 completedONCE exit0/outer2191.4335932s. All4prediction/
+q/journals preceded fullT/cachednumeric scoring. Root independentcheckv006 PASS
+547.9345541s, zero addedfits/calls; raw4gzip/nativeT/history/q/p/positiveRB/all13
+risks/cached8/uniformequivalence rebuilt. Originalv002checker failed canonicalLF,
+v003 stale wrapperstage, v004 oldROI missing row-sourcefield; ownv005indentation
+error failed before arithmetic then fixed. All original sources/failures retained;
+finalv006 changes only3metadata adapters. Pure metadata2checks PASS.002s plus
+source-proven focusedregressions. Science/config/caps/screen never changed/retried.
+
+Sourceequal MSE adaptive .0745943664721 vs bestsimplepacket .0679487576420:
+9.7803243percent worse ALL4. noRNA .0739328579618: adaptive .8947422percent worse
+ALL4. Uniform .0749292473180: .4469294percent averagegain but onlyE1/F1 better;
+reference .0730004402059:2.1834475percent worse. Fixed20percentvsEACH12+strictALL4
+screen FAIL; STOP expansion/tuning of this tested object, no gene/B/floor/lambda/
+steps/data/cap rescue. Both sourcelearners CONVERGED (11+8PGsteps), no optimizer
+time-unresolved explanation in these fits; no rejection of all adaptive designs.
+Actual4objects8components/19sourcePG/32gradientevals/1closedsolve; ledger10calls51
+objects. Historical1540AdamW+100meanArmijo+16trainingFW and earlier58sourcePG/
+121551deploymentFW/PCA2 separate. Runtime2190.2132664s/RSS600477696B/finaloutput
+128986794B. All8cases adaptive/patientQCpretrainingunknown, no independent claim.
+
+Small sourcelevel result_summary_v003.json26918B and main resultmanifest4862B
+preserve13arms/fixedscreen/scalarcosts/sourcepins. Prepared full2.44MBsummary and
+1.26MBmanifest contained raw solver vectors/RSS histories; kept byte-exact locally
+in work/research_hub_20261016/adaptive_full_prepared_summary_v002, not Git. No loss
+of unfavorable outcomes or costdetail. Original result/independentcheck stay local.
+
+Independent H-only alternative core COMPLETE/FROZEN_ACCEPTED14source/testpins,
+43actualconstructedchecks5.545s; strong mean-only/directpair/2wayFEPPML controls,
+strict H-only deploy/no-pickle state. Rootgeometry7checks .272s and PPMLface729
+inventedcases preserve independent-field/sparse/NBprofile limits. Materialfinal
+estimand/mainline unselected. LiteratureV00619pins accepted/frozen: stationary
+symmetricLGCP orientation cancellation and rawmeanproduct readout clarified.
+No eligible homogeneous independentpatientmultistudyHEST subset established;
+conditional crosschemistry2block assetcard is not acquired/confirmation-ready.
+
+D186 minimum-first exploration continues. BEFORE currentefficacy inspection,
+METHODV010 received NEWdisjoint h_only_arrangement_adapter_v001 source/test/
+knowledge/work scope. Core14/prior38sources remain frozen. It prepares one later
+adaptive-feasibility discriminator on the SAME8cases/originalROIbank/raw6genes:
+all15canonicalgene pairs x nativeundirectedcardinal edges in original4x4ROIs;
+sourceequal/eligibleROIequal/quartetequal rawproduct logscore, field versus each
+mean-only/directpair/rawcountPPML. AllHmodels/heldH-only predictions must persist
+before heldcountdecode/scoring. No realpayload/actualfit/config/release yet.
+It explores a different output without replacing prior capturedcount endpoints
+or choosing a scientificmainline. Root prospective minimum screen will require
+20percent rawproduct-logscore gain versus EACH3 plus strictALL4 sources; operational
+usefulness screen only, before any newfit/outcome. No clinical cutoff or independent
+evidence is inferred. Source/fixture/cost then NEWprospectivecard underD186.

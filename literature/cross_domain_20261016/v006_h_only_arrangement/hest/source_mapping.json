@@ -1,0 +1,98 @@
+{
+  "utc": "2026-10-16T23:59:48.975987+00:00",
+  "groups": [
+    {
+      "ids": [
+        "TENX13",
+        "TENX14"
+      ],
+      "group": "10x-Block-A",
+      "source_unit": "Block A sections1/2; slides V19L29-097/B1 and V19L29-098/B1",
+      "patient_id": null,
+      "deduplication": "Keep one anonymous source-patient/block group; serial sections do not add patients. No proven source alias to HER2ST or Janesick Sample#1.",
+      "assay": "native 55um Visium, fresh-frozen WTA",
+      "decision": "exclude duplicate section for any minimum subset",
+      "primary_urls": [
+        "https://www.10xgenomics.com/datasets/human-breast-cancer-block-a-section-1-1-standard-1-1-0",
+        "https://www.10xgenomics.com/datasets/human-breast-cancer-block-a-section-2-1-standard-1-1-0"
+      ]
+    },
+    {
+      "ids": [
+        "TENX23",
+        "TENX24"
+      ],
+      "group": "10x-V19L29-095-A1",
+      "source_unit": "same slide/capture area and original T1T2-A6 library",
+      "patient_id": null,
+      "deduplication": "TENX23 targeted Immunology and TENX24 WTA share the same source material; patch listing also has identical Git object ID and bytes. This is metadata identity, not a downloaded byte comparison.",
+      "assay": "native55um Visium; targeted derivative versus WTA",
+      "decision": "exclude TENX23; retain TENX24 only as patient-unresolved source",
+      "primary_urls": [
+        "https://www.10xgenomics.com/datasets/human-breast-cancer-targeted-immunology-panel-1-standard-1-2-0",
+        "https://www.10xgenomics.com/datasets/human-breast-cancer-whole-transcriptome-analysis-1-standard-1-2-0"
+      ]
+    },
+    {
+      "ids": [
+        "TENX39"
+      ],
+      "group": "10x-738811QB",
+      "source_unit": "Block738811QB section1, gradeII, female age73; source page donor count1",
+      "patient_id": null,
+      "deduplication": "Source block documented. Distinct anonymous donor from TENX53 is a deduction from incompatible reported ages; no cross-catalog patient ID/alias table.",
+      "assay": "native55um Visium FFPE probe-based; 5um section; SpaceRanger1.3.0",
+      "decision": "conditional two-source preparation candidate",
+      "primary_urls": [
+        "https://www.10xgenomics.com/datasets/human-breast-cancer-ductal-carcinoma-in-situ-invasive-carcinoma-ffpe-1-standard-1-3-0"
+      ]
+    },
+    {
+      "ids": [
+        "TENX53"
+      ],
+      "group": "10x-1168993F",
+      "source_unit": "Block1168993F, gradeIII, female age60s; V19B23-014/A1",
+      "patient_id": null,
+      "deduplication": "Singular specimen/block and demographic recorded; a global unique anonymous donor ID is absent. Distinctness from TENX39 is source-metadata deduction, not payload verification.",
+      "assay": "native55um Visium fresh-frozen WTA; 10um section; SpaceRanger1.3.0",
+      "decision": "conditional two-source preparation candidate",
+      "primary_urls": [
+        "https://www.10xgenomics.com/datasets/human-breast-cancer-visium-fresh-frozen-whole-transcriptome-1-standard"
+      ]
+    },
+    {
+      "ids": [
+        "TENX68"
+      ],
+      "group": "10x-CytAssist-V42U20-030-A1",
+      "source_unit": "Avaden Biosciences tissue; Visium CytAssist6.5mm; no donor/block identity supplied on inspected page",
+      "patient_id": null,
+      "deduplication": "Different vendor/page does not establish donor independence.",
+      "assay": "native55um Visium CytAssist probe-based fresh-frozen;10um section;SpaceRanger2.0.1",
+      "decision": "not independent-patient eligible from inspected metadata",
+      "primary_urls": [
+        "https://www.10xgenomics.com/datasets/fresh-frozen-visium-on-cytassist-human-breast-cancer-probe-based-whole-transcriptome-profiling-2-standard"
+      ]
+    },
+    {
+      "ids": [
+        "NCBI776"
+      ],
+      "group": "Janesick2023-Sample1",
+      "source_unit": "GSM7782699/GSE243275, super-seriesGSE243280; BioSampleSAMN37400434",
+      "patient_id": null,
+      "deduplication": "HEST exact title/subseries matches sole Visium GEO sample. GEO identifies two serial Visium and Xenium sections of FFPE Sample#1. Group with Janesick Sample#1 Xenium NCBI784/785 rather than independent cohort. No proven TENX13/14 alias.",
+      "assay": "native55um Visium CytAssist probe-based; GEOFFPE5um versus HESTFreshFrozen conflict",
+      "decision": "exclude from minimum independent-source card until original block/section mapping resolves",
+      "primary_urls": [
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM7782699",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE243275",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10730913/"
+      ]
+    }
+  ],
+  "HER2ST_exclusion": "Exclude exact HER2ST lineage PMID34650042/Zenodo4751624/SPA119-SPA154 and its rehosts. All eight candidate IDs are different source records; this is not proof of no undisclosed patient overlap.",
+  "independence_status": "NO verified multi-study or homogeneous-chemistry independent-patient subset. Two-block candidate is metadata-distinct by demographic deduction only; no payload/patient verification.",
+  "patient_fields_in_cached_csv": "empty for all8 nativeVisium humanBreast rows"
+}

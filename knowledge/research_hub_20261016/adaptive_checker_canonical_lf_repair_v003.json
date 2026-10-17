@@ -1,0 +1,25 @@
+{
+  "status": "CHECKER_CANONICAL_LF_REGRESSION_PASSED",
+  "old_checker": {
+    "path": "tools/research_hub_20261016/verify_adaptive_actual_v002.py",
+    "bytes": 65955,
+    "sha256": "c2c006fe87efda90b4383409121c11eac978d6f49452728a6425d9c9f173e826"
+  },
+  "new_checker": {
+    "path": "tools/research_hub_20261016/verify_adaptive_actual_v003.py",
+    "bytes": 66308,
+    "sha256": "58182c1024760b61a1d0ed54fac09076c2e03c05745abeea902645431c9e6ae1"
+  },
+  "regressions": [
+    "literalUnicodeUTF8sortedcompactJSONwithLF",
+    "actualprospectivecardmatchesfrozencanonicalLF",
+    "oldencoderreproducesactualfailure",
+    "otheridentityencoderunchanged"
+  ],
+  "old_failure_logs": [
+    "work/research_hub_20261016/adaptive_actual01_independent_v002_stdout.log",
+    "work/research_hub_20261016/adaptive_actual01_independent_v002_process.json"
+  ],
+  "configuration_outputs_sources_changed": false,
+  "scientific_fits_or_invocations_added": 0
+}

@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version5.97,2026-10-17 / D200. ADAPTIVE_SOURCE_FROZEN_ACCEPTED; NEW_ACTUAL_RELEASED_ONCE.
+Version5.98,2026-10-17 / D201. ADAPTIVE_ACTUAL_RUNNING_ONCE; HUB_V004_TRANSFERRED.
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Mandate
 USER_RESEARCH_PROMPT.md; latest principles in protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English AI retrieval records. Explicit model routing:
@@ -84,7 +84,7 @@ uniqueimplicitincrement. Do not resume smallheadtuning or enlarge their benchmar
 ## L3 — Current concrete frontier / D200
 
 D186 authorizes continuous minimum validation, method construction and resources.
-Sole hub01a146b5-10ea-79d2-9910-eb87c35f02d4 has explicit predecessor STOP ACK;
+Sole hub01a1471a-127c-76d2-b149-845da59a931f has explicit predecessor STOP ACK;
 HUB_V003 handled once. Existing METHODV01001a146d1-7c67-72b0-843b-59585c6d1052
 and literatureV002 retained; all execution/checker/source writers STOPPED.
 Final scientific mainline stays user-owned; both capability routes remain open.
@@ -114,7 +114,7 @@ NEW actual config 7e986ed778d765e681e7f0a15c4c81087c5fc84ad5c1b13aeca7c203a2da97
 experiments/QUERY_ADAPTIVE_20261017/actual_config_v002.json; source38 frozen,
 25operational+5metadata pins, original304/67/189bank/all8adaptive/A1unavailable.
 One exclusive work/method_construction_20261016/query_adaptive_v002/actual_run01,
-NOT YET CLAIMED at this pre-invocation plan. Resource card fixes3000s TOTAL/
+ACTUAL_RUNNING_ONCE, PID67756/exec48159; lease+invocation consumed. Resource card fixes3000s TOTAL/
 360s per named source-law stage/3GiB/256MiB/1CPU, PG60s/model unchanged. Geometry
 projects1589.97s heldprediction and Fadaptive294.435s before omittedchecks; NEW360
 stage gives finite reserve BEFORE any actualadaptiveconfig/outcome. Previous
@@ -127,7 +127,7 @@ cost remains visible. All4case predictions/q audit/journals persist before fullT
 or cached numericoldcontrol reads. B/6B PER hypothetical acquisition; no physical
 assay cost claim. Patient/QC/aliases/pretraining unknown; no untouched confirmation.
 
-NEXT invoke this NEWconfig ONCE now; no further ordinary approval/audit gate.
+NEXT follow EXISTING PID67756/exec48159 to terminal; NEVER invoke again.
 Charge actual returned fits/PG/solves dynamically; inheritedPCA2/old9calls47objects
 separate. Follow existing process to terminal status, no restart/reinvoke. Root
 runs tools/research_hub_20261016/verify_adaptive_actual_v002.py ONLY AFTER exit0+
@@ -282,3 +282,75 @@ D197 HUB_V003 final registration: ready solehub 01a146b5-10ea-79d2-9910-eb87c35f
 predecessor 01a1464b-be4d-7c22-9887-e7928c04f1bf canonical/index/Git STOPPED.
 Existing workers preserved,29sidebaritems/membership verified. Verifier source
 STOP receipt accepted; existing numerical job preserved,37executionpins unchanged.
+
+## D201 actual root compaction HUB_V004 / transfer pending
+
+A NEW observed automatic compaction in hub V004 triggered exactly one fresh
+routine6.1-sol/ultra continuation. HUB_V003 is historical and is not duplicated.
+Receipt manifests/continuation_20261017_hub_v004.json records prepared pins and
+the eventual actual ready child. Child is READ_ONLY until explicit final-ID ACK;
+predecessor alone edits canonical/index/Git until that registration, then STOP.
+Same sole repository, worker IDs, existing sidebar group and D186 authority.
+The tenth scientific job PID67756/exec48159 remains RUNNING_ONCE, source38 frozen;
+follow its terminal receipt, never restart/reinvoke. No outcome has been read.
+Temporary critical-math delegate /root/h_only_next_construction owns ONLY
+knowledge/research_hub_20261016/h_only_next_construction_v003.md and same-stem.json.
+Await its explicit STOP receipt before taking those files; no source/data/fit/run.
+It constructs H-only cross-moment program arrangement with capture/identifiability,
+shared hidden-state and PPML controls, not a selected mainline or count-scale claim.
+Both capability routes and final scientific mainline remain user-owned.
+
+D201 HUB_V004 final registration: ready solehub 01a1471a-127c-76d2-b149-845da59a931f;
+predecessor 01a146b5-10ea-79d2-9910-eb87c35f02d4 canonical/index/Git STOPPED after this
+registration. Same METHODV010/literatureV002 preserved,31sidebaritems/membership
+verified. Existing scientific PID67756/exec48159/config7e986ed7 preserved;38pins
+unchanged. Critical H-only candidate now COMPLETE_STOPPED, two-file receipt pinned
+in registry/continuation; complete mathematical intake is successor's next disjoint
+work while following the existing scientific job. No selected new mainline/estimand.
+
+## D202 V005 intake and independent source-only alternative
+
+Final explicit predecessor ACK received; hub01a1471a-127c-76d2-b149-845da59a931f
+alone owns canonical/index/Git.38 frozen execution pins and completed two-file
+H-only mathematical packet verified. Existing PID67756/config7e986ed7 is followed
+without restart/reinvoke/outcome reads; all terminal/independent-check gates stand.
+
+While it runs, construct a reviewable independent H-only arrangement alternative,
+not a selected material estimand or scientific mainline. Existing METHODV010 owns
+only NEW h_only_arrangement_v001 source/test/knowledge/work prefixes; no real
+payload/fit/config/release/invocation. Complete shared a/u latent field, raw product
+profile score, fit-only descriptor/scaler, finite training, H-only deployment,
+no-pickle persistence and matched mean/direct pair controls on invented laws.
+Strong row+section-gene PPML must handle sparse-mask facial support/separation;
+NB correct-mean population identity does not grant finite two-way-profile immunity.
+Read-only routine delegate derives that exact seam. LiteratureV002 owns NEWv006
+original-method/HEST patient-and-file metadata only; no collection/data payload.
+
+Root disjoint mean-compatibility geometry implements weighted projection onto ALL
+free spot-by-gene log potentials. Seven necessary constructed checks PASS0.272s,
+zero fits. Tree-by-tree query designs have no complement; square cycles can have
+one without triangles. A predicted residual is not population evidence, and one
+realized log count-product table is always mean-compatible. Exact source/reading/
+limits: knowledge/research_hub_20261016/arrangement_query_geometry_v001.md.
+Keep both routes open and preserve all historical negative endpoints. After the
+actual result, fixed screen drives the tested candidate; user retains final route.
+
+## D203 current frontier: preserve negative adaptive result, finish new adapter
+
+Tenth7e986ed7 is COMPLETE/independentPASS; sourceequalMSE.0745943664721 loses
+packet.0679487576420 ALL4 (9.7803percent worse) and noRNA.0739328579618 ALL4
+(.8947percent worse). Uniformgain.4469percent mixed. FixedscreenFAIL/no expansion/
+rescue. Actual4objects/19sourcePG/1solve, ledger10calls51objects; oldcosttypes
+separate. Full result summary/manifest and checkerrepair receipt govern details.
+
+H-onlycore accepted/frozen14pins/43checks5.545s, rootgeometry7checks.272s;
+V006literature frozen19pins, independentHESTasset not established. NEXT NEW
+h_only_arrangement_adapter_v001 source-only minimum adapter/pipeline with
+same8alreadyadaptivecases/raw6genes/original4x4ROIs, all15genecontrasts andnative
+undirected edges, originalsource/ROI/quartetweights, fourmodels/prediction-before-
+heldcounts, strongcontrols/no fallback and genuinecosts. Source/fixtures/cost
+before NEWactualcard/config; no realfit or selectedfinalmainline now. Prospective
+20percent product-logscore decrease vs EACH3controls+strictALL4 will govern that
+one exploratory discriminator, not replace oldcapturedcountMSE or establish
+clinical/patient/independent/scaleclaims. D186 ordinary minimumvalidation remains
+authorized; final scientificmainline stays user-owned.

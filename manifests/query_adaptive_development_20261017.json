@@ -1,0 +1,109 @@
+{
+  "schema": "virtualst.query_adaptive.development_manifest.v3",
+  "created_utc": "2026-10-17T00:22:00.410354+00:00",
+  "status": "COMPLETE_INDEPENDENTLY_VERIFIED",
+  "summary": {
+    "path": "experiments/QUERY_ADAPTIVE_20261017/result_summary_v003.json",
+    "bytes": 26918,
+    "sha256": "c2cfd6a58b1abd3bb42c2a705fff433d625bcb81c56d03ef2a88a671e8e8dacf"
+  },
+  "actual_output_dir": "work/method_construction_20261016/query_adaptive_v002/actual_run01",
+  "source_result": {
+    "path": "work/method_construction_20261016/query_adaptive_v002/actual_run01/result.json",
+    "bytes": 1860408,
+    "sha256": "b5b8afe7f7a39422c9b3e891779799f2e5744239c0a038a7f4ca44baa9e3b3fb"
+  },
+  "independent_check": {
+    "path": "experiments/QUERY_ADAPTIVE_20261017/independent_check_v002.json",
+    "bytes": 1854016,
+    "sha256": "db574ecf552b2ae6548b2d4117c7ee8cf0b95d0ddbbcd5fc6d00f879a456eb81"
+  },
+  "actual_config": {
+    "path": "experiments/QUERY_ADAPTIVE_20261017/actual_config_v002.json",
+    "bytes": 87633,
+    "sha256": "7e986ed778d765e681e7f0a15c4c81087c5fc84ad5c1b13aeca7c203a2da97f5"
+  },
+  "resource_card": {
+    "path": "protocols/QUERY_ADAPTIVE_RESOURCE_20261017_v002.json",
+    "bytes": 2140,
+    "sha256": "5c684c28fa3161fd19be10f04ea570cacefc52edc85f8fc2b506d53ef8ecf144"
+  },
+  "process": {
+    "kind": "terminal_process_receipt",
+    "created_utc": "2026-10-17T00:05:01.088045+00:00",
+    "pid": 67756,
+    "exit_code": 0,
+    "outer_seconds": 2191.433593199996,
+    "config_sha256": "7e986ed778d765e681e7f0a15c4c81087c5fc84ad5c1b13aeca7c203a2da97f5",
+    "source_commit": "8cf23b6a9d56ebb362b3e808e7cd84b701c5eac2",
+    "source_tree": "f55f125a87d230ff8c8cc07d90cc446b73bf0daf"
+  },
+  "prospective_screen_pass": false,
+  "fixed_object_expansion": "STOPPED_BY_PROSPECTIVE_SCREEN_NO_TUNING_RESCUE",
+  "no_retry": true,
+  "ledger": {
+    "new_scientific_calls": 1,
+    "cumulative_scientific_calls": 10,
+    "new_fitting_objects": 4,
+    "cumulative_fitting_objects": 51,
+    "learned_components": 8,
+    "projected_gradient_steps": 19,
+    "objective_gradient_evaluations": 32,
+    "closed_solves": 1,
+    "inherited_PCA_objects_separate": 2,
+    "moment_statuses": {
+      "moment_adaptive": {
+        "status": "CONVERGED",
+        "accepted_steps": 11,
+        "relative_gap": 2.309929073302966e-07,
+        "gap_bound": 2.309929073302966e-07,
+        "elapsed_seconds": 1.0959749999965425,
+        "objective_gradient_evaluations": 18,
+        "n_original_rois": 67,
+        "n_pairs": 17706
+      },
+      "moment_no_rna": {
+        "status": "CONVERGED",
+        "accepted_steps": 8,
+        "relative_gap": 5.711298774321852e-07,
+        "gap_bound": 5.711298774321852e-07,
+        "elapsed_seconds": 0.9303504999988945,
+        "objective_gradient_evaluations": 14,
+        "n_original_rois": 67,
+        "n_pairs": 17706
+      }
+    }
+  },
+  "limits": [
+    "Recorded byte pins, AST closure, source and ancestry checks establish the saved workflow only; no adversarial filesystem guarantee.",
+    "No independent scientific re-fit, full260-feature policy reconstruction, direct compiler replay, reoptimization, or proof of policy Bayes optimality.",
+    "Saved direct predictions are risk-checked under actual adaptive probabilities; their model mapping is not independently rederived.",
+    "Uniform_rb and frozen padded_molecular are duplicate algorithmic controls at Bmin4: two uniform distinct edges, active uniform padding and final-S RB.",
+    "All8sources remain adaptive; patient aliases, QC and encoder pretraining unknown; native source rows are not independent patients.",
+    "Prospective operational20percent/strictALL4 screen is not a statistical, clinical, causal, priority, untouched-confirmation or physical-turnaround claim.",
+    "All mixed/adverse risks, raw direct values, parent negatives, unresolved optimizer states and full recorded costs retained."
+  ],
+  "checker_source": {
+    "path": "tools/research_hub_20261016/verify_adaptive_actual_v006.py",
+    "bytes": 66660,
+    "sha256": "7beae92dbd5b41a4f9d4dd81be2a01e3e667a790c611b48463a1a3d58483e159"
+  },
+  "checker_process": {
+    "exit_code": 0,
+    "seconds": 547.9345541000002,
+    "checker_added_fits": 0,
+    "checker_added_scientific_calls": 0
+  },
+  "full_detail_retention": [
+    {
+      "path": "work/research_hub_20261016/adaptive_full_prepared_summary_v002/result_summary_v002.json",
+      "bytes": 2442975,
+      "sha256": "0fac34f5c1b4a7d1a63c1147bdda997099207a2cab34e9ee4350412da05e530e"
+    },
+    {
+      "path": "work/research_hub_20261016/adaptive_full_prepared_summary_v002/query_adaptive_development_20261017.json",
+      "bytes": 1264323,
+      "sha256": "3b5a3b2b97fa9876e47cf79c4a925899f0c81fbc81ca7eaba090a54877805a6e"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "status": "CONDITIONAL_METADATA_ONLY_PREPARATION_NOT_ACQUISITION_READY",
+  "sample_ids": [
+    "TENX39",
+    "TENX53"
+  ],
+  "independent_units": "two source blocks; distinct anonymous donors inferred from reported73 versus60s ages, not documented global patientIDs; one10x publiccollection, not2independentstudies",
+  "assay_match": "both native55um Visium/100um centers, but TENX39 FFPEprobe-based and TENX53 fresh-frozenWTA differ; cross-chemistry feasibility only",
+  "count_wsi_metadata_bytes": 3844389331,
+  "count_patch_metadata_bytes": 1385169317,
+  "gene_availability": "cached HEST nb_genes17943/36601; gene identities, retained probes/control genes and shared eligible genes unread; no panel chosen",
+  "source_access": "HFauto-gated; no authenticated permission assumed. Original10x pages licenseCCBY4; HESTreleaseCCBYNCSA4. Data access/terms and redistribution checked separately.",
+  "minimal_next_metadata_keys": [
+    "anonymous donor/block alias crosswalk for TENX39 andTENX53 and other breast releases",
+    "native capture/chemistry and raw-count/probe definition perID",
+    "same-section image/coordinate/barcode registration provenance",
+    "encoder exactversion/license/pretraining-overlap manifest if embeddings planned"
+  ],
+  "future_payload_checks": [
+    "verify released content SHA256/length",
+    "integer count/raw layer and genes/probes",
+    "spot barcode uniqueness and one-to-one coordinate/image join",
+    "full native support and tissue mask/QC with no outcome-based exclusion",
+    "freeze source/patient split and fitting-only preprocessing before outcome access"
+  ],
+  "not_released": "No download, numerical intake, fit/config/run or final mainline/gene/threshold choice from this card."
+}

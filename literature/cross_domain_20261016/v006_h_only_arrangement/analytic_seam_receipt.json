@@ -1,0 +1,23 @@
+{
+  "schema": "virtualst.v006.readonly_analytic_seam.v1",
+  "completed_utc": "2026-10-17T00:02:59.490289+00:00",
+  "agent": "/root/arrangement_seams",
+  "requested_model": "gpt-6.1-sol/ultra",
+  "status": "STOP_READONLY_NO_FILES_WRITTEN",
+  "root_recorded": true,
+  "checks": [
+    {
+      "seam": "stationary/isotropic symmetriccrossPCF cancellation",
+      "result": "PASS in analytic reasoning",
+      "limitation": "Stationarity alone need not imply directional crossPCF symmetry; H-varyingallows butdoesnotguarantee nonzero; gene-only or scalarspatialtimesgeneloadingscanstillcancel"
+    },
+    {
+      "seam": "random RNA-row-total normalization of ratioofexpectedproducts",
+      "result": "PASS in analytic reasoning",
+      "counterexample": "Twoequiprobable counttables [[2,0],[0,2]] and[[0,1],[1,0]]: rawproductratio4/propensity.8, rownormalizedratio1/propensity.5; fixedfactorsgivenconditioningcanstillcancel"
+    }
+  ],
+  "executable_tests_or_simulations": 0,
+  "scientific_evidence": false,
+  "current_payload_or_outcome_access": false
+}

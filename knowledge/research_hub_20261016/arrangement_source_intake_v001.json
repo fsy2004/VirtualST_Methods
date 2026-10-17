@@ -1,0 +1,127 @@
+{
+  "schema": "virtualst.arrangement_source_intake.v1",
+  "created_utc": "2026-10-17T00:12:20.179121+00:00",
+  "status": "FROZEN_ACCEPTED_SOURCE_ONLY_NO_SCIENTIFIC_RELEASE",
+  "completion": {
+    "path": "knowledge/method_construction_20261016/h_only_arrangement_v001/completion_v001.json",
+    "bytes": 15439,
+    "sha256": "998ca787b54fc45af6ae41202ae3d36e59615e4c5dffdbd463564eb1eb90d180"
+  },
+  "source_test_pins_verified": 14,
+  "specification_pins_verified": 3,
+  "API": {
+    "path": "knowledge/method_construction_20261016/h_only_arrangement_v001/API.md",
+    "bytes": 6817,
+    "sha256": "558f30758b93a94027b27f8e8f3f89d4ed1226c5020cea83f02cb19af014bb13"
+  },
+  "verification": {
+    "command": "python -X utf8 -m unittest discover -s tests/method_construction_20261016/h_only_arrangement_v001 -p 'test_*.py' -v",
+    "cwd": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+    "environment": {
+      "PYTHONPATH": "src",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "tests": 43,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "unittest_seconds": 5.545,
+    "outer_seconds": 12.5481797,
+    "target_seconds": 60,
+    "log": {
+      "path": "work/method_construction_20261016/h_only_arrangement_v001/namespace_checks_v001.log",
+      "bytes": 7665,
+      "sha256": "3b43af4ba9873b4f11d8d39049bd954b469c1da30659c59d65366d1a74304b10"
+    },
+    "process_receipt": {
+      "path": "work/method_construction_20261016/h_only_arrangement_v001/namespace_checks_v001_process.json",
+      "bytes": 268,
+      "sha256": "bb42a2d2a348b42849d3c825cbd863704e87ba7b9a75d6bad831033f1e6ef92a"
+    },
+    "scope": "ONE settled NEW namespace only, no old suites",
+    "behavior": "rawunits/allfourmask/zeros/unknowns, PSD/overlap/isolated, orientation/permutation, GaussianMGF/nonfactorizingcycle2/stationaryloadingscancel, gradient/scatter, source/section/emptyweights, finitefit/controlcapacity, strictHonly/batching, exactpersistence/preallocationguards, PPMLfullmask/triangularSCC/zero margins/IPF/envelope/finalprofile/failclosed/NBfiniteprofilebias"
+  },
+  "constructed_cost": {
+    "script": {
+      "path": "work/method_construction_20261016/h_only_arrangement_v001/measure_constructed_v001.py",
+      "bytes": 3734,
+      "sha256": "a1447fd72f273f2e000abece2f90ebf57827b843516b4c2e5d9cb4ae80f56522"
+    },
+    "receipt": {
+      "path": "work/method_construction_20261016/h_only_arrangement_v001/constructed_cost_v001.json",
+      "bytes": 4392,
+      "sha256": "962c03c86af0bb7f7d33135f73e141a3fed75b3e59c705365d21921adf80a8ea"
+    },
+    "fixture": "three invented4support/3gene square sections,2 declared sources, full raw masks",
+    "source_section_weights": [
+      0.25,
+      0.25,
+      0.5
+    ],
+    "wall_seconds_excluding_imports": 4.469657700006792,
+    "shared_scaler_fits": 1,
+    "models": {
+      "field": {
+        "parameters": 5775,
+        "optimizer_updates": 2,
+        "status": "MAX_STEPS",
+        "profile_calls": 0,
+        "fit_wall_seconds": 4.293523400003323,
+        "prepare_seconds": 0.005292499998176936,
+        "query_seconds": 0.0008059000028879382
+      },
+      "mean_only": {
+        "parameters": 4995,
+        "optimizer_updates": 2,
+        "status": "MAX_STEPS",
+        "profile_calls": 0,
+        "fit_wall_seconds": 0.024679500005731825,
+        "prepare_seconds": 0.0038544999988516793,
+        "query_seconds": 0.0006379999977070838
+      },
+      "direct_pair": {
+        "parameters": 13569,
+        "optimizer_updates": 2,
+        "status": "MAX_STEPS",
+        "profile_calls": 0,
+        "fit_wall_seconds": 0.055054199998266995,
+        "prepare_seconds": 0.007230999995954335,
+        "query_seconds": 0.006277400003455114
+      },
+      "ppml_mean": {
+        "parameters": 4995,
+        "optimizer_updates": 2,
+        "status": "RESOLVED",
+        "profile_calls": 9,
+        "fit_wall_seconds": 0.06328310000390047,
+        "prepare_seconds": 0.005222700005106162,
+        "query_seconds": 0.0006955999997444451
+      }
+    },
+    "interpretation": "One invented3section example with2updates/model, not accuracy/data-efficiency or realruntime evidence",
+    "helper_initial_failure": "Work-only helper initially chose wrong parentdirectory and failedimport beforeanyfit; corrected parents4->3. No source/test changes or scientific retry.",
+    "ordering_note": "Fixed field/mean/direct/PPML order; first fit includes cold optimizer initialization. Per-arm times are not a fair speed comparison."
+  },
+  "implemented_controls": [
+    "sameinput mean-only rank0 product-score field",
+    "sameinput sharedencoder antisymmetric freepair product-score network",
+    "strong sameinput rawcount row+sectiongene unpenalizedFE PPML mean model, freshnuisance percurrentf plus finalprofile"
+  ],
+  "controls_not_implemented": [
+    "new rawcount-law molecular-tree fit/cross-moment readout",
+    "shared-amplitude raw cross-moment PPML latentfield control",
+    "exact N1 conditional-Poisson diagnostic wrapper",
+    "constant p=.5 diagnostic wrapper"
+  ],
+  "source_review": "Root read completeAPI/completion, PPMLprofile/SCC/logIPF/envelope/failure code and actual43testlog/process receipt; independent parentread-only review repairs included in exactpins. Same-version tests reused.",
+  "scientific_fits_added": 0,
+  "scientific_calls_added": 0,
+  "actual_config_created": false,
+  "material_estimand_or_mainline_selected": false,
+  "old_frozen_38_execution_pins_unchanged": true,
+  "next": "Keep alternative source frozen; a useful actual discriminator still needs material capability/task and eligible independent-field asset contract. Historical8cases can only be adaptive exploratory evidence."
+}

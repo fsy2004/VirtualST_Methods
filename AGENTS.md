@@ -1,6 +1,6 @@
 # VirtualST operating rules
 
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a146b5-10ea-79d2-9910-eb87c35f02d4 under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a1471a-127c-76d2-b149-845da59a931f under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
 
 ## Recover the mainline
 
@@ -182,3 +182,23 @@ D197 HUB_V003 final registration: ready solehub 01a146b5-10ea-79d2-9910-eb87c35f
 predecessor 01a1464b-be4d-7c22-9887-e7928c04f1bf canonical/index/Git STOPPED.
 Existing workers preserved,29sidebaritems/membership verified. Verifier source
 STOP receipt accepted; existing numerical job preserved,37executionpins unchanged.
+
+D201 actual HUB_V004 continuation: follow manifests/continuation_20261017_hub_v004.json.
+Same sole repo/roles; preserve running PID67756/exec48159/config7e986ed7 and frozen38.
+No restart/reinvoke/outcome access during administrative transfer. Temporary H-only
+critical-math two-file delegate awaits explicit STOP; final mainline user-owned.
+
+D201 HUB_V004 final registration: ready solehub 01a1471a-127c-76d2-b149-845da59a931f;
+predecessor 01a146b5-10ea-79d2-9910-eb87c35f02d4 canonical/index/Git STOPPED after this
+registration. Same METHODV010/literatureV002 preserved,31sidebaritems/membership
+verified. Existing scientific PID67756/exec48159/config7e986ed7 preserved;38pins
+unchanged. Critical H-only candidate now COMPLETE_STOPPED, two-file receipt pinned
+in registry/continuation; complete mathematical intake is successor's next disjoint
+work while following the existing scientific job. No selected new mainline/estimand.
+
+D203 checker/result boundary: the tenth adaptive result is independently verified
+and fails its fixed screen; follow STATE/result_summary_v003.json, not older
+RUNNING paragraphs. Use byte-pinned verifier_v006 for that artifact. Metadata
+canonicalization/stage/legacy-row repairs have retained failures and regressions;
+preserve actual inputs/output and screen when fixing a checker. H-only core is
+frozen; only the registry's NEW adapter scope is active, with no actualrelease.

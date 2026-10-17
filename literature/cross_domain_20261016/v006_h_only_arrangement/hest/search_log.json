@@ -1,0 +1,26 @@
+{
+  "utc_closed": "2026-10-16T23:59:48.975987+00:00",
+  "dates": "2026-10-17 Asia/Shanghai; HTTP UTC timestamps in acquisition receipts",
+  "scope": "finite official HEST metadata/file lists plus primary original10x/GEO metadata; no numerical/image payload",
+  "web_queries": [
+    "site.github.com/mahmoodlab/HEST HEST-Metadata",
+    "site.huggingface.co/datasets/MahmoodLab/hest breast Visium metadata",
+    "\"HEST-Metadata\"",
+    "\"HEST_v1_3_0.csv\" github",
+    "site.github.com/mahmoodlab/HEST \"Breast\" \"patient\"",
+    "\"HEST-Metadata\" MahmoodLab huggingface",
+    "\"HEST metadata\" \"NCBI\" breast Visium",
+    "site.huggingface.co/spaces/MahmoodLab HEST"
+  ],
+  "local_cache_first": true,
+  "negative_route_note": "Named HEST-Metadata guessed GitHub path404; HF exact-name routes401/searchempty. These guessed-route results are not an eligibility prerequisite; official HESTpublicCSV and HFlistings used instead.",
+  "stop_rule": "Stop after8candidate source mapping,8x4exactasset listings and two conditional source cards. No further search tail.",
+  "not_done": [
+    "dataset download",
+    "count/image/coordinate/feature-value read",
+    "weights/install/model import",
+    "fit/config/run",
+    "current adaptive outcome access",
+    "new gene/threshold/mainline selection"
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "schema": "virtualst.v006.validation.v1",
+  "status": "PASS",
+  "completed_utc": "2026-10-17T00:02:59.490289+00:00",
+  "parent_manifests": [
+    {
+      "path": "literature/cross_domain_20261016/packet_manifest_v001.json",
+      "bytes": 7617,
+      "sha256": "1acfae08bd38ce2d3eb19b30cd0a3128ba6aa3801a5f95d7649f15a783a54ba5"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v002_comparators/packet_manifest.json",
+      "bytes": 7236,
+      "sha256": "b2bc90d775ae6f1e2ef832ce829118a79a826e5942083efd19cabb80e95a1697"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v003_query_units/packet_manifest.json",
+      "bytes": 3421,
+      "sha256": "26b770bad9ccd0c8b6208d25604c208a7ee1adcaab94d444e7b3ae39fcee2209"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v003_query_units/nonnegative_addendum_manifest.json",
+      "bytes": 766,
+      "sha256": "e5dc530264962fa76ac942834384f21e14eb7c03fc28dc4f853d7ca9cf9e3cd3"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v004_support_population/packet_manifest.json",
+      "bytes": 5452,
+      "sha256": "4fb8e72cd7f5bb238d49dae7baabb854b092b8ee58c52a337665a5cfe195e747"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v005_conditional_allocation/packet_manifest.json",
+      "bytes": 12717,
+      "sha256": "2b79880ad6f9096ea8e459b19666bb3b0575da8ea8154171c92d4127f33bac7e"
+    }
+  ],
+  "parent_file_pins_exact": 111,
+  "input_construction": [
+    {
+      "path": "knowledge/research_hub_20261016/h_only_next_construction_v003.md",
+      "bytes": 33376,
+      "sha256": "a550ecf909f2386767f001ed7a08088e8163b5806d9569ce1fca46559e9f5c90"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/h_only_next_construction_v003.json",
+      "bytes": 8634,
+      "sha256": "f8a76960f04ec92139ef4047959dd0b2e9ca839ce0758fd39eaa941ed5fae885"
+    }
+  ],
+  "receipt_links_exact": 42,
+  "scoped_receipts": [
+    {
+      "path": "literature/cross_domain_20261016/v006_h_only_arrangement/methods/completion_receipt.json",
+      "bytes": 3309,
+      "sha256": "252a719cecf6d783965edb62d011650073b2b2c492cad982962c021641010587"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v006_h_only_arrangement/hest/completion_receipt.json",
+      "bytes": 8713,
+      "sha256": "aae9584a370234a44037a0ef6d5a56a8e80e291ba816ed5c9e68b144bd28dd50"
+    }
+  ],
+  "jsonl": [
+    {
+      "path": "literature/cross_domain_20261016/v006_h_only_arrangement/hest/sources.jsonl",
+      "bytes": 4231,
+      "sha256": "bcd7d3b5b24c1f9d5fd2950b80b9639b2dc606bd9376d62b567a6c558ccbcd1b",
+      "rows": 7,
+      "explicit_ids": 7,
+      "idless_rows": 0,
+      "explicit_ids_unique": true
+    },
+    {
+      "path": "literature/cross_domain_20261016/v006_h_only_arrangement/methods/acquisition_and_extraction.jsonl",
+      "bytes": 1695,
+      "sha256": "349be266118499f54c6d8d5bc886349cb1c3f51733c9f6430d8d7dfd1b64d9c1",
+      "rows": 5,
+      "explicit_ids": 5,
+      "idless_rows": 0,
+      "explicit_ids_unique": true
+    },
+    {
+      "path": "literature/cross_domain_20261016/v006_h_only_arrangement/methods/qa.jsonl",
+      "bytes": 1594,
+      "sha256": "b2dd308924f682be08a21579bba9d888ca883e7f05920567697b64390a07b7ac",
+      "rows": 2,
+      "explicit_ids": 2,
+      "idless_rows": 0,
+      "explicit_ids_unique": true
+    },
+    {
+      "path": "literature/cross_domain_20261016/v006_h_only_arrangement/methods/search_log.jsonl",
+      "bytes": 1262,
+      "sha256": "31090624871cbab20513ebb221a13b815e777c8ea2699fa898c9169e83fcc74d",
+      "rows": 4,
+      "explicit_ids": 4,
+      "idless_rows": 0,
+      "explicit_ids_unique": true
+    },
+    {
+      "path": "literature/cross_domain_20261016/v006_h_only_arrangement/methods/source_registry.jsonl",
+      "bytes": 4223,
+      "sha256": "8514024ee3f2486a9a6376f973d1e22930d7e7e8d795b304f84ac4415356928b",
+      "rows": 4,
+      "explicit_ids": 4,
+      "idless_rows": 0,
+      "explicit_ids_unique": true
+    }
+  ],
+  "all_current_json_parsed": true,
+  "metadata": {
+    "public_v1_1_eligible_rows": 8,
+    "patient_fields_all_blank": true,
+    "current_pinned_assets_checked": 32,
+    "listing_items_considered": 5104,
+    "all_asset_bytes_GitOIDs_match": true,
+    "conditional_route_bytes": {
+      "wsi_route": 3844389331,
+      "patch_route": 1385169317
+    },
+    "payload_bytes_fetched": 0,
+    "readiness": "UNRESOLVED: donoraliases/chemistry/rawlayer/genes/coordinatejoin/access/encoder"
+  },
+  "root_primary_checks": [
+    "10xTENX39andTENX53visibleprimarymetadata/ages/blocks/licenses",
+    "exactGSM7782699sourceblockFFPE5umandSample1serialreplication",
+    "32assetname/size/GitOIDmatchesagainstpublicpaginatedHFmetadata",
+    "HessellundoriginalformulaPDFpages5-6"
+  ],
+  "root_read_notes": "Full h_onlyv003 MD/JSON, method_transfer,hest_resources,minimumcard,source_mapping,sources and receipts; earlier reading depth not upgraded",
+  "analytic_seam": {
+    "path": "literature/cross_domain_20261016/v006_h_only_arrangement/analytic_seam_receipt.json",
+    "bytes": 1075,
+    "sha256": "f1fe4d2c7b6a076c18cf7609975386fc58e641c2f75687e526e0501d31707409"
+  },
+  "scientific_fits": 0,
+  "current_adaptive_outcome_access": false
+}

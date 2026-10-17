@@ -1,0 +1,13 @@
+{
+  "status": "CHECKER_STAGE_REGRESSION_PASSED",
+  "new_checker": {
+    "path": "tools/research_hub_20261016/verify_adaptive_actual_v004.py",
+    "bytes": 66315,
+    "sha256": "9a20c9a40a070b52332e4e04940a4616733487bdb6ed7910fad92c10a06baf40"
+  },
+  "old_failure": "Missing/repeated stage all_supported_S_predictions:E1",
+  "repair": "Use actualpersiststage in broad ordering; keepthreeuniqueorderedsource-lawstages/barrier/baseline/truth gates",
+  "constructed_cases": 5,
+  "actual_payload_reads": 0,
+  "scientific_fits_or_invocations_added": 0
+}

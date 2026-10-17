@@ -443,3 +443,7 @@ knowledge/research_hub_20261016/query_adaptive_interfaces_v002.md -text
 # Preserve adaptive post-completion checker source bytes.
 tools/research_hub_20261016/verify_adaptive_actual_v002.py -text
 tools/research_hub_20261016/adaptive_result_verifier_v002/** -text
+
+# Preserve the source of the metadata-corrected independent checker and regressions.
+tools/research_hub_20261016/verify_adaptive_actual_v006.py -text
+tests/research_hub_20261016/test_adaptive_checker_metadata_v006.py -text

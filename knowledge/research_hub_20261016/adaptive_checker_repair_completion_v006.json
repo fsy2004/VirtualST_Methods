@@ -1,0 +1,75 @@
+{
+  "schema": "virtualst.adaptive_checker_repair_completion.v1",
+  "created_utc": "2026-10-17T00:23:28.437370+00:00",
+  "status": "POSTCOMPLETION_CHECK_PASSED_AFTER_METADATA_REPAIRS",
+  "scientific_fits_or_calls_added": 0,
+  "original_checker": {
+    "path": "tools/research_hub_20261016/verify_adaptive_actual_v002.py",
+    "bytes": 65955,
+    "sha256": "c2c006fe87efda90b4383409121c11eac978d6f49452728a6425d9c9f173e826"
+  },
+  "corrected_checker": {
+    "path": "tools/research_hub_20261016/verify_adaptive_actual_v006.py",
+    "bytes": 66660,
+    "sha256": "7beae92dbd5b41a4f9d4dd81be2a01e3e667a790c611b48463a1a3d58483e159"
+  },
+  "independent_check": {
+    "path": "experiments/QUERY_ADAPTIVE_20261017/independent_check_v002.json",
+    "bytes": 1854016,
+    "sha256": "db574ecf552b2ae6548b2d4117c7ee8cf0b95d0ddbbcd5fc6d00f879a456eb81"
+  },
+  "process": {
+    "exit_code": 0,
+    "seconds": 547.9345541000002,
+    "checker_added_fits": 0,
+    "checker_added_scientific_calls": 0
+  },
+  "metadata_regressions": {
+    "passed": 2,
+    "seconds": 0.002,
+    "source": {
+      "path": "tests/research_hub_20261016/test_adaptive_checker_metadata_v006.py",
+      "bytes": 4260,
+      "sha256": "6e6057554b8dfa4844b2aabc1ea2733cb51ff0b5856b24948b03669cb0424504"
+    }
+  },
+  "repairs": {
+    "original_source_unchanged": "tools/research_hub_20261016/verify_adaptive_actual_v002.py",
+    "repairs": [
+      "Frozen config canonicalJSON terminalLF",
+      "Actual three named source-law stages/persist anchor",
+      "Legacy ninthROI source binding through already verified case-level coverage/config"
+    ],
+    "failed_checker_logs_retained": "work/research_hub_20261016/adaptive_actual01_independent_v002-v005_*",
+    "intermediate_sources": "work/research_hub_20261016/checker_repair_intermediate_sources/relocation_manifest.json",
+    "own_syntax_error": "v005 indentation failed before arithmetic; v006 corrected, previous failed source/log retained",
+    "new_metadata_tests": {
+      "passed": 2,
+      "seconds": 0.002
+    },
+    "scientific_fits_or_calls_added": 0
+  },
+  "failure_receipts": [
+    {
+      "path": "work/research_hub_20261016/adaptive_actual01_independent_v002_process.json",
+      "bytes": 125,
+      "sha256": "7e3fb1bc520f936ef65adeeced13eb52a6b748ad8a057098a806065a22fcd54b"
+    },
+    {
+      "path": "work/research_hub_20261016/adaptive_actual01_independent_v003_process.json",
+      "bytes": 125,
+      "sha256": "3f1cff094b95721f099401faa922cdd6e4fd8fcc59a8b9d52734ae23dbc511be"
+    },
+    {
+      "path": "work/research_hub_20261016/adaptive_actual01_independent_v004_process.json",
+      "bytes": 125,
+      "sha256": "ae9681ddf8ec48ec40d798bd760335e2929649c32b6f40b3bc94569a78aa57d6"
+    },
+    {
+      "path": "work/research_hub_20261016/adaptive_actual01_independent_v005_process.json",
+      "bytes": 127,
+      "sha256": "e21d37d8c591313b4f7dfb381b7a3d99195f66a24188619f291fb4cbead8f2c0"
+    }
+  ],
+  "raw_science_config_sources_output_unchanged": true
+}

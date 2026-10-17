@@ -4,33 +4,34 @@ Develop consequential histology-to-spatial-transcriptomics improvements using
 public existing data and rented computation. Substantial improvements to known
 methods are eligible. The final scientific mainline remains user-reserved.
 
-D181 active coordination / D187 realnegative retained/newconstruction: dedicated hub01a145d0-f937-7571-b3d7-f61a4ccacfa7
-is identified precisely by coordination/research_hub_20261016/thread_registry.json.
-The registry's central_hub.thread_id is authoritative. The hub integrates the
-dedicated literature and method-construction workers and alone owns canonical
-navigation/indexes/Git. Worker scopes are disjoint; older hub/task registries
-and V007/V008 ownership receipts are historical records.
+D203 / PLAN6.00: the current sole hub and disjoint writer scopes are in
+coordination/research_hub_20261016/thread_registry.json. STATE.md gives the live
+frontier; prior continuation receipts preserve former ownership.
 
-Current research compares complete useful mathematical mechanisms: reference-
-supported lower-paired-label prediction with global query design; image spatial-
-token/adaptation/context learning; and a new proposed fixed-support second-moment
-query. Generic off-panel reference decoding/program generation/panel selection
-already exist. The reference/global-query minimum source plus reference-completion controls passed42combined constructed checks and
-independent numerical repair review; no scientific fit. None of these candidates is selected
-or scientifically validated. The generic spatial-query module adds32constructed checks; the first prospective
-query pilot actuallyran: pairouter faileditsprimarycontrastall4sources, independently
-recomputed fromrawcounts. Savednumericalresultcomplete; aftersaveCLIprintfailure
-recordedandfixedwithoutrefit. Next graph-endpoint modelassisted sampling/reconstruction
-is underdisjointsourceconstruction. Actualmanifest:
-manifests/query_pilot_development_20261017.json.
+The tenth finite RNA-assisted comparison completed once, with independent raw
+arithmetic verification. Adaptive source-equal MSE0.0745943664721 loses the simple
+packet0.0679487576420 on all4sources (9.7803%worse) and the no-RNA policy0.0739328579618
+on all4sources (0.8947%worse). Its fixed prospective screen fails; expansion and
+tuning are stopped. Numerical/config/output evidence remains unchanged. Checker
+metadata adapters were repaired with retained failures and focused regressions.
+Small evidence: experiments/QUERY_ADAPTIVE_20261017/result_summary_v003.json and
+manifests/query_adaptive_development_20261017.json; full arrays/solver detail stay local.
 
-Seven real adaptive modelinvocations/35fits/1540AdamWupdates+100newmeanArmijo
-updates+16FW used the same8HER2STcases.
-Teaching/precision failed, allocation was mixed/mass-dominated, and the coarse
-projective screen failed. A separate2.131%fine lead is exploratory. Complete
-compiled-band source remains unfitted/no config/freeze. Original sources, exact
-endpoints, failures and measured results stay in place. No independent confirmation,
-absolute-molecule or fine physical-resolution result is established.
+A separate H-only arrangement field has complete source and three strong controls,
+strict image-only deployment and no-pickle persistence:43constructed checks pass.
+It predicts conditional cross-moment ratios; utility and final mainline remain
+unselected. A NEW disjoint source-only adapter prepares one smallest exploratory
+comparison on the same already adaptive8cases, with fixed ROI/query weights and
+predictions before held counts. No new actual configuration/fit is released yet.
+LiteratureV006 sharpens the original-method transfer; its HEST metadata audit
+establishes no ready homogeneous independent-patient multi-study cohort.
+
+Completed scientific ledger:10calls/51fittingobjects on the same8HER2STcases.
+Historical1540AdamW+100meanArmijo+16trainingFW, previous58sourcePG/121551deploymentFW
+and newest19sourcePG/1solve remain distinct costs. All negative/mixed/runtime/CLI
+outcomes are retained. No independent confirmation, absolute-molecule or fine
+physical-resolution result is established; unknown patient/QC/pretraining identities
+stay unknown. Current method/minimum-validation authority is D186.
 
 ## Entry points and continuity
 
@@ -54,5 +55,7 @@ scientific verification or an all-literature completeness claim.
 
 Routine inspected small-text sync to owned privatefsy2004/VirtualST_Methods is
 authorized. Raw arrays/weights/full papers/full extraction/credentials stay outside
-Git. Lawful relevant paper acquisition is authorized; CRC21.9GB, new large data,
-weights/install/server computation/publication/external contact are separate choices.
+Git. D186 authorizes necessary method/minimum-validation downloads and installs.
+Concrete rental-server launches, material scientific/mainline choices, public
+release and external contact retain their applicable authorization boundaries;
+CRC21.9GB has not been selected or downloaded.

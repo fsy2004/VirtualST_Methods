@@ -1,0 +1,71 @@
+{
+  "schema": "virtualst.native_micro_root_intake.v001",
+  "created_utc": "2026-10-17T12:34:58.130133+00:00",
+  "status": "ACCEPTED_SOURCE_CONSTRUCTED_ROUNDTRIP_PASS_ACTUAL_UNMEASURED",
+  "source_completion": {
+    "path": "knowledge/method_construction_20261016/he_st_native_micro_v001/completion_v001.json",
+    "bytes": 17912,
+    "sha256": "69bc035df17d9819a830c0ddd4cbd93f8c14ab5aa0cca7359710b7659f332acd"
+  },
+  "checker_completion": {
+    "path": "knowledge/research_hub_20261016/native_micro_verifier_source_v001.json",
+    "bytes": 10926,
+    "sha256": "62260446886dc60f82da90ebacff02242a32baebeeb489e1537b7f607f0d4dcd"
+  },
+  "root_roundtrip": {
+    "path": "work/research_hub_20261016/native_micro_verifier_v001/root_roundtrip02/root_receipt.json",
+    "bytes": 3681,
+    "sha256": "79284c5c0f661e1dacb66a7fd6768cf2b25266e2e0a54ec4d89e7efeff5ae450"
+  },
+  "root_script": {
+    "path": "work/research_hub_20261016/native_micro_verifier_v001/root_roundtrip_v002.py",
+    "bytes": 10064,
+    "sha256": "f86309cb2270f96b53bcdb97296a27d3ae3f8f9b4b6802267ce265ce8562297b"
+  },
+  "verification": {
+    "card_id": "b0bfaa4e1818ce89b82a1e9b7f88bdefc87b45d850018dabd073c36c5fa49bdf",
+    "event_count": 32,
+    "evidence_kind": "constructed_saved_micro_consistency",
+    "fits": 0,
+    "limitation": "Saved consistency cannot authenticate unrecorded execution, full-support utility or independent confirmation.",
+    "mode": "constructed_fixture",
+    "model_count": 3,
+    "models_constructed": 0,
+    "original_inputs_opened": 0,
+    "output_bytes": 313408,
+    "output_file_count": 50,
+    "panel_identity": "88c091e8ec26ef29e89621fd8235bf0b97addc8b5feed3103274f8cfe975fad8",
+    "prediction_count": 12,
+    "primary_status": "TARGET_MET",
+    "schema": "virtualst.native_micro_verification.v001",
+    "scientific_scope": "Adaptive sampled-support micro only",
+    "source_digest": "65b14cb54ffd1fbebb2c0ecbecfa195d8a2c2badfc73ecb2ea741b742b33337d",
+    "source_pins": [
+      {
+        "bytes": 32907,
+        "path": "tools/research_hub_20261016/verify_native_micro_v001.py",
+        "sha256": "7205a99b7014f7734b1b32a206fcd3a27089250665e5781ed7ddd37ba4534b62"
+      },
+      {
+        "bytes": 49789,
+        "path": "tools/research_hub_20261016/verify_native_execution_v001.py",
+        "sha256": "b1eab647e5882a61a23fc2e131bf44206fc9fbaa5d15b272f732b60c1ad56b3a"
+      },
+      {
+        "bytes": 17637,
+        "path": "src/virtualst/he_st_native_scoring_v001.py",
+        "sha256": "26d77d64ee04685ccc8fb90506f11d72331f0c831a9fcc553f52ad5b5a7d892d"
+      }
+    ],
+    "status": "PASS",
+    "support_plan_identity": "4d43e55a5a9aa9cd8b6fd536ce6214ae15d9f605c372817e4aa9e6587ccbf3d4",
+    "truth_count": 4
+  },
+  "actual_scientific_calls": 0,
+  "preserved_first_fixture_failure": {
+    "scope": "work/research_hub_20261016/native_micro_verifier_v001/root_roundtrip01",
+    "reason": "Root handwritten state.json leaf did not match literal_state.json constructed-model schema. Production pipeline completed; checker rejected. Fixed only root fixture in a NEW scope.",
+    "production_or_checker_source_changed": false
+  },
+  "interpretation": "Three literal states/twelve predictions/four saved truths, missing/zero/empty-graph, latest-state labels and embedded synthetic Stage0 verified. No actual CUDA/model/RNA/optimizer/scientific fit; TARGET_MET is invented arithmetic only."
+}

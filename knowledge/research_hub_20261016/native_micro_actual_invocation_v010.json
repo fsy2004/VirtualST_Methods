@@ -1,0 +1,38 @@
+{
+  "schema": "virtualst.native_micro_actual_invocation.v010",
+  "status": "INVOKED_ONCE_RUNNING",
+  "created_utc": "2026-10-17T12:52:06.885507+00:00",
+  "authority": "D223",
+  "owner": "01a149d3-686d-7ab1-9e29-80b4d459ae5c",
+  "card_id": "d21d8bd9b8314da85302df361ee5f943f318884d25654678c74d08c0ef8eeb7c",
+  "card_file_sha256": "ebd3e78e7225967f67e3688e3fccb6b02482b50a0102f65ba8da0a5bc47d0fed",
+  "source_digest": "607022e6f8d5ee1ddf825f24ccfc330e04ee157315804f9146a25eefc7a22efb",
+  "source_files": 187,
+  "controller_pid": 3956,
+  "remote_root": "/root/autodl-tmp/virtualst_native_20261017_v001",
+  "remote_output": "work/method_construction_20261016/he_st_native_micro_v001/server_micro_20261017_v010/output",
+  "stage0_intake": {
+    "path": "knowledge/research_hub_20261016/native_actual_stage0_v010.json",
+    "bytes": 2899,
+    "sha256": "285d0fb6ba065068609a5cbee86c0a74173711daf003ae34c94ebb770a6eb774"
+  },
+  "metadata_snapshot": {
+    "path": "work/research_hub_20261016/server_v010/micro_prepare_snapshot.json",
+    "bytes": 1934,
+    "sha256": "e8c56c1821b9e97f39c36a3989777f0636a835f542251628ea7de9454b261c88"
+  },
+  "real_scientific_invocations_this_phase": 1,
+  "actual_fit_completion_and_updates": "PENDING_TERMINAL_ARTIFACTS",
+  "historical_recent_campaign": {
+    "invocations": 11,
+    "objects": 56,
+    "AdamW_updates": 1940,
+    "lifetime_total": "UNKNOWN"
+  },
+  "fixed_arms": [
+    "frozen_token_mil",
+    "adapted_profile_bp",
+    "adapted_profile_observed"
+  ],
+  "scientific_scope": "Adaptive sampled-support micro only"
+}

@@ -1,0 +1,117 @@
+{
+  "schema": "virtualst.literature.native_micro_decision_map.v011",
+  "date": "2026-10-17",
+  "source_as_read_utc": "2026-10-17T12:03:58Z",
+  "status": "COMPLETE_STOPPED",
+  "allstop": true,
+  "children_spawned": 0,
+  "owner": "LITERATUREV003 v011 bounded diagnostic delegate",
+  "authority": "Parent D223 dispatch and live PLAN7.9; requested gpt-6.1-sol/ultra, no fallback or runtime-identity attestation",
+  "evidence_kind": "prospective source-derived interpretation; no new scientific result",
+  "mutable_source_warning": "METHODV013 micro preparation active; interface hash is an as-read version, not accepted final source/card/release. PLAN/STATE may change after reading. Earlier five-arm protocol is historical context for this micro.",
+  "writes_only": [
+    "knowledge/cross_domain_20261016/v011_native_micro/micro_decision_map.md",
+    "literature/cross_domain_20261016/v011_native_micro/micro_decision_map.json"
+  ],
+  "micro_contract": {
+    "fitting_cases": ["A1", "B1", "C1", "D1"],
+    "adaptive_scoring_cases": ["E1", "F1", "G2", "H1"],
+    "supports_per_fitting_case": 16,
+    "supports_per_scoring_case": 32,
+    "fit_defined_genes": 128,
+    "seed": 20261017,
+    "arm_labels": ["frozen retained-token unrestricted MIL", "adapted profile with BP", "adapted profile with observed solver"],
+    "candidate": "adapted profile with observed solver",
+    "primary_reference": "frozen retained-token unrestricted MIL",
+    "labels_are_executable_id_claims": false,
+    "proposed_limits": {"BP_updates": 64, "observed_outer": 12, "seconds_per_arm": 300, "overall_seconds": 2400},
+    "ordering": "Prospective source/card/support plan; all3 selected states and all12 H-only predictions sealed before held RNA once/case/shared arms; root independent saved-artifact acceptance precedes primary interpretation",
+    "primary": {
+      "formula": "R_micro=mean_case[100*(1-MSE_candidate_case/MSE_frozen_token_MIL_case)]",
+      "target_minimum_inclusive_percent": 30,
+      "useful_minimum_strict_percent": 20,
+      "hard_case_win_requirement": null,
+      "strongest_internal_primary_veto": false,
+      "all_four_cases_retained": true,
+      "zero_reference": "both zero ->0; reference zero and candidate positive ->undefined primary without case deletion",
+      "descriptive_only": ["win count", "ratio of mean MSE reduction", "spread", "spatial and panel-mass diagnostics", "cost"]
+    },
+    "attribution": {
+      "observed_vs_BP": "same profile forward family, finite optimizer/acceptance/cost contrast; not convergence equality",
+      "profile_vs_frozen_MIL": "combined adaptation/family/optimizer pipeline contrast",
+      "omitted_contrast": "adapted unrestricted MIL; adaptation versus family restriction not isolated",
+      "scope": "one previously adaptive cohort and sampled native supports; no full-support, independent-source, unique-solver or journal claim"
+    }
+  },
+  "diagnostic_semantics": {
+    "training_objective": "masked case-weighted Gamma-Poisson working score plus profile barrier and original-anchor ridge, not raw observed-count MSE",
+    "data_loss": "working data score, not training MSE",
+    "cross_family_objective": "Do not use absolute MIL/profile objectives as an equal-loss comparison; profile prior differs",
+    "freshness": "BP gradient is pre-update and score post-update; observed block/final gradients have different state points. Missing fresh joint diagnostic is UNKNOWN",
+    "training_MSE_availability": "Frozen backend does not guarantee raw training-MSE series; interpret only an already produced released fit-only summary, never launch a replay/refit for this packet",
+    "initialization": "q=fit_gene_mean+.01; epsilon only initializes; unequal positive simplex profiles/gates and exponential amplitude; zero nonconstant terminal coefficients; original ridge anchors AFTER initialization",
+    "initial_image_zero_gradient": "Expected by chain rule at the constant head; reassess after feature coefficients change, before alleging disconnected image gradients",
+    "family": "mu=A*V*B finite positive profile cone is restrictive; unrestricted MIL has positive per-token per-gene mean",
+    "precision": "float32 image/fusion/late parameters ->float64 CPU head; CPU64 score does not remove float32 step representability limits",
+    "acceptance": "Observed full-objective head/image transactions may accept NUMERICAL_PLATEAU within tolerance; accepted head survives later image failure; BP complete transaction need not be monotone",
+    "checkpoint": "Hard interruption retains last committed saved state, not an unexported in-flight head; accepted flags/counts are not strict decrease or stationarity",
+    "score_components": "row-mean plus within-row SSE is mask-dependent algebra; panel mass uses observed genes; spatial differences use common observed-gene edges; absent edges ->UNAVAILABLE"
+  },
+  "branches": [
+    {"id":"invalid_pipeline","finding":"Stage0/identity/order/mask/A/replay/nonfinite/seal/checker failure","supports":"implementation/interface validity unresolved; no partial primary","changed_algorithm":"NEW version repairs the identified adapter, gradient, precision or persistence invariant","not_identified":["scientific idea failure","family capacity","absent H signal","global feasibility from Stage0 alone"]},
+    {"id":"resource_cap","finding":"deadline/OOM/work cap before informative completed learning","supports":"measured pipeline/resource limitation","changed_algorithm":"NEW storage/replay/solver schedule addressing measured bottleneck, with unchanged units and all costs","not_identified":["optimum","scientific failure","permission to extend old cap"]},
+    {"id":"flat_nonzero_gradient","finding":"flat objective/raw training MSE; fresh nonzero gradient; rejected/stalled useful updates","supports":"finite optimization remains limiting; localize root/CG/descent versus image acceptance/replay","changed_algorithm":"NEW evidence-linked conditioning, block scaling, preconditioning or acceptance mechanism","not_identified":["dominant mechanism without diagnostic","family impossibility","benefit of more steps"]},
+    {"id":"flat_small_unknown_gradient","finding":"flat loss with small or unavailable gradients","supports":"check freshness and constant-head initialization first; head tolerance is block-local","changed_algorithm":"NEW diagnostic/gradient-path repair only if a concrete inconsistency is found","not_identified":["joint/global optimum","adequate family","absent H signal"]},
+    {"id":"mixed_precision_plateau","finding":"nonzero image gradient with identical trial displacement/score or NUMERICAL_PLATEAU","supports":"float32 representability, replay and tolerance are diagnostic candidates","changed_algorithm":"NEW precision-aware step/parameterization and acceptance mechanism if recorded evidence supports it","not_identified":["quantization versus true flatness","too-small step versus tolerance","joint stationarity"]},
+    {"id":"score_MSE_mismatch","finding":"working objective improves; raw training MSE flat/worse","supports":"finite-family/penalty/weight projection may differ from raw-MSE utility","changed_algorithm":"derive a NEW primary-aligned or noise/scale-aware estimator if mismatch is material","not_identified":["coding fault","failure of unrestricted mean propriety","permission for held-out score retuning"]},
+    {"id":"BP_works_observed_stalls","finding":"valid same-family BP learns while observed stalls/fails","supports":"observed solver/acceptance/finite-cost mechanism implicated","changed_algorithm":"NEW repair of failing head/image block, or retain simpler BP in next construction","not_identified":["profile-family impossibility","whole-task failure"]},
+    {"id":"observed_train_only_gain","finding":"observed improves train objective faster; held MSE equal/worse than BP","supports":"optimization gain has not supplied predictive solver utility; report charged cost","changed_algorithm":"NEW generalization/estimator mechanism rather than inner accuracy alone","not_identified":["general solver superiority","unique solver contribution","convergence equality"]},
+    {"id":"train_held_gap","finding":"raw training MSE improves; held raw MSE remains poor","supports":"overfit, source/capture/assay shift, finite samples and representation remain candidates","changed_algorithm":"NEW derived fit-only regularization, transfer or scale-robust mechanism","not_identified":["which candidate dominates","no H signal","authorization for held calibration or seed/panel rescue"]},
+    {"id":"MIL_beats_profiles","finding":"frozen MIL succeeds; both healthy profile learners fail","supports":"combined adapted-profile pipeline is weaker on this screen","changed_algorithm":"NEW profile or adaptation change as hypothesis; attribution later needs omitted adapted-MIL contrast","not_identified":["family versus adaptation","equal fitted optima","permission to add arms now"]},
+    {"id":"scale_not_shape","finding":"row-mean/panel-mass improves; within-row/spatial differences do not","supports":"scale/total correction consistent with gain","changed_algorithm":"NEW coupled head/spatial representation only if a useful shape claim is pursued","not_identified":["composition/state recovery","whole-panel mass under missing genes","zero spatial error when no edges"]},
+    {"id":"healthy_both_poor","finding":"healthy profile optimization; raw fit and held predictions both poor","supports":"finite family/features/support/assay/unresolved signal jointly remain","changed_algorithm":"NEW reconstruction of a specific responsible assumption using diagnostic evidence","not_identified":["absent H signal","task impossibility","unique source of error from tiny screen"]}
+  ],
+  "oracle_reference_knownlaw": {
+    "knownlaw": "Tests specified mathematics/law; pass is not real efficacy, fail first localizes the check's mathematics/implementation",
+    "independent_reference": "Conditional solver diagnostic only when forward object, fixed representation, mask and objective truly match",
+    "oracle_success_learned_failure": "localizes toward representation/learning/information estimation under the oracle's extra information; not a primary comparator",
+    "oracle_failure": "check reference/numerics/family before scientific interpretation",
+    "restriction_gap": "representable oracle versus restricted-family gap identifies restriction for that instance only",
+    "native_target": "native mean, not unique recovery of ambiguous factors",
+    "new_calls_or_old_replays": 0
+  },
+  "actionable_limits": [
+    "Negative micro establishes this finite pipeline's failure on this screen, not no-H-signal or scientific impossibility",
+    "Positive micro is a bounded development signal; root may propose full-support/strong-control study, retaining all adverse cases and BP/MIL attribution",
+    "Each warranted repair requires a concrete changed mechanism and NEW prospective source/card/output; no old-run rescue, new bar, unbudgeted arms or scientific-mainline selection",
+    "Missing train raw-MSE, fresh gradients, accepted-state ancestry or spatial edges stay UNKNOWN/UNAVAILABLE; no additional computation is authorized here"
+  ],
+  "source_pins": [
+    {"path":"PLAN.md","bytes":16334,"sha256":"8a6ba1614bcc43e3e6db8ac538e4515fb0f219c7bb0503b0211b2eccad7623ee","read_depth":"full text; PLAN7.9; mutable planning authority"},
+    {"path":"STATE.md","bytes":6674,"sha256":"a0076791e6e71941cefd4f3c18c055ab38ecf54397c8a4e122d9773a4b2e6d05","read_depth":"full text; latest D223 supersedes dated lower sections; mutable"},
+    {"path":"knowledge/method_construction_20261016/he_st_native_micro_v001/INTERFACES_v001.md","bytes":5149,"sha256":"f57a5c34f752711f1d6618f1296b72d73871ba248833e170104f003fd811ec73","read_depth":"full text; active preparation, as-read only"},
+    {"path":"protocols/HE_ST_NATIVE_ENGINEERING_20261017_v001.md","bytes":7211,"sha256":"897c94e45e40714e2c578edf2593c5c1a6cea84aaff6b9e1ffeb2cacf374adaa","read_depth":"full text; older five-arm proposal; mechanics/metric context, not current release"},
+    {"path":"coordination/research_hub_20261016/HE_ST_NATIVE_EXECUTION_SOURCE_SLICE_v001.md","bytes":6368,"sha256":"0d582146223b09aad4515513d3cd0e0587a2481fde3c9bcdb706cec733b329fe","read_depth":"full text; frozen parent execution-contract context"},
+    {"path":"knowledge/research_hub_20261016/native_execution_source_intake_v001.json","bytes":3665,"sha256":"90eeed1b32286a766af05958f9ef48f01d5e1dd6fea7cff2a6ce3bda2a3aa57d","read_depth":"full small JSON; no receipt/input pointers followed"},
+    {"path":"knowledge/research_hub_20261016/native_solver_source_intake_v001.json","bytes":1890,"sha256":"6be0c56572980b975ee7fe1709a88f243d8f69b45b621aa275397e0330cad374","read_depth":"full small JSON; no test/result replay"},
+    {"path":"knowledge/research_hub_20261016/native_initialization_source_v001.json","bytes":1542,"sha256":"418c397fa7f8cee74cef583c4efea1b06c50daee4adb675b74b773ed5e6b1f66","read_depth":"full small JSON; source semantics only"},
+    {"path":"src/virtualst/he_st_native_initialization_v001.py","bytes":4216,"sha256":"fe9c2039a1e5747cd2edae987f57eb46410cad61db1e3e5a9f15ac1172c49663","read_depth":"full source text; no import/execution"},
+    {"path":"src/virtualst/he_st_native_learner_v001/training.py","bytes":18085,"sha256":"c63bd554ed3995d6b76869f020f63e1183eaffa096fdbd28eb74dadf3eb6034a","read_depth":"full source text in two bounded parts; BP/observed/rollback/acceptance/diagnostic flow; no execution"},
+    {"path":"src/virtualst/he_st_native_learner_v001/streaming.py","bytes":20044,"sha256":"3eb86f98c29adaff3538056c8ae69394c2c3d6a80eed2bd1e0cf3b8811cf3d8a","read_depth":"targeted text lines227-275,293-328,385-403 plus objective/gradient-symbol rg; not full source"},
+    {"path":"src/virtualst/he_st_native_learner_v001/model.py","bytes":10313,"sha256":"2510559694a9c9799c2f3e6f9fec2224c516815b079b74beedc643a3c7a31d63","read_depth":"targeted positivity/profile/MIL/dtype rg, including lines13-66,150-183; not full source"},
+    {"path":"src/virtualst/he_st_native_learner_v001/encoder.py","bytes":24807,"sha256":"07ec6c974747ca7652a18e3caf7d3db2ffa1e3840da5f975e3651bd7ba2a6442","read_depth":"targeted dtype/gradient rg and lines97-118,183-187,417-434; not full source"},
+    {"path":"src/virtualst/he_st_native_solver_v001/solver.py","bytes":18742,"sha256":"0619a96fdf03a65e2c5fff5f7300b78c44d1fd0fb07a247ff160e6544e5320de","read_depth":"targeted root/CG/gradient/status/acceptance/tolerance rg; not full source"},
+    {"path":"src/virtualst/he_st_native_execution_v001/backend.py","bytes":16601,"sha256":"b92ff3089c677a0aebe082b52e2f759f0f00c0fafda2fbdbdd0a5a2c16ef3604","read_depth":"source lines1-230 plus objective/status rg; inherited fit/checkpoint flow only; no actual calls"},
+    {"path":"src/virtualst/he_st_native_scoring_v001.py","bytes":17637,"sha256":"26d77d64ee04685ccc8fb90506f11d72331f0c831a9fcc553f52ad5b5a7d892d","read_depth":"source lines138-173,270-311 plus metric rg; no arrays or scoring calls"}
+  ],
+  "scope_audit": {
+    "allowed": "small source/protocol/summary text read/hash and the two document writes; documentation JSON parsing only",
+    "author_or_model_code_imports_execution_tests_fits": 0,
+    "actual_data_RNA_features_pixels_arrays_weights_credentials": 0,
+    "outcome_replays_GPU_server_downloads": 0,
+    "canonical_index_Git_app_chat_external_contact_changes": 0,
+    "new_work_prefix_or_cache": false,
+    "children": 0,
+    "final_state": "ALLSTOP; no background work or pending execution"
+  }
+}

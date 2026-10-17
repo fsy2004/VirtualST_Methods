@@ -1,0 +1,252 @@
+{
+  "all_failures_and_logs_retained": true,
+  "all_owned_writers_helpers_and_processes_stopped": true,
+  "authority": "D223 independent NEW saved-artifact micro checker; root alone transport/release/actual/Git/canonical",
+  "cli": "python tools/research_hub_20261016/verify_native_micro_v001.py --output PATH --expected-card PATH [--mode actual|constructed_fixture]",
+  "compatibility": {
+    "immutable_five_arm_checker_unchanged": true,
+    "immutable_module_globals_mutated": false,
+    "old_verify_run_or_events_invoked": false,
+    "production_native_execution_method_id_preserved": true,
+    "read_only_safe_primitives_only": true
+  },
+  "failures_observed": 0,
+  "final_check": {
+    "id": "check03",
+    "passed": 9,
+    "tests": 9,
+    "unittest_seconds": 9.421,
+    "wall_seconds": 10.656000000002678
+  },
+  "invariants": [
+    "Exact external NEW micro card/source/panel/output/mode; fixed three arm families and opportunities",
+    "All eight original source-order H-only plans; SHA256 rank16fit32score, strict integer indices, selected order/centers, plan identity/source pin",
+    "Raw embedded Stage0 card/result/receipt/supervisor JSON exact bytes and SHA; no dependence on server files existing locally",
+    "PASS_STAGE with raw receipt PASS, fixed actual runtime/native core, positive gradient paths, integer calls0RNA0optimizer, single child exit0, same host/base/resources/panel/core source subset",
+    "All three model states and all twelve H-only predictions and full support plan sealed before once-held case intake",
+    "Safe artifact paths/file caps/NPZ headers/selected H-only state via exact immutable safe primitives",
+    "All saved truth/prediction identities and support plan; actual neighbor graph recomputed from saved H-only centers",
+    "Pure root scoring full case/aggregate recomputation from saved Y/M/mean only, preserving zero/missing/nonfinite rejection and micro-only scope"
+  ],
+  "invocations": [
+    {
+      "failed": 0,
+      "id": "check01",
+      "passed": 6,
+      "pins": [
+        {
+          "bytes": 29329,
+          "path": "work/research_hub_20261016/native_micro_verifier_v001/check01/verifier.py",
+          "sha256": "5b8987e3fb841da92c091580bbce243d9aab2cdaef3f96623570e22f1ccc2c72"
+        },
+        {
+          "bytes": 19349,
+          "path": "work/research_hub_20261016/native_micro_verifier_v001/check01/test_verifier.py",
+          "sha256": "a1ba29bef480081af3c3b3fa3df9c64c90af27d046cad4ecaf5f5d3daf34e6e1"
+        },
+        {
+          "bytes": 17637,
+          "path": "work/research_hub_20261016/native_micro_verifier_v001/check01/scorer.py",
+          "sha256": "26d77d64ee04685ccc8fb90506f11d72331f0c831a9fcc553f52ad5b5a7d892d"
+        },
+        {
+          "bytes": 1033,
+          "path": "work/research_hub_20261016/native_micro_verifier_v001/check01/tests.log",
+          "sha256": "4a8951d60b409597419539a70df1af482bb300948109c4c03fa37c7cd87b0a11"
+        },
+        {
+          "bytes": 392,
+          "path": "work/research_hub_20261016/native_micro_verifier_v001/check01/run.json",
+          "sha256": "ad243ce7f4c27dea3ecfa3f2a5de87e83b5b418945c799ac5a47e491c1af14c3"
+        }
+      ],
+      "run": {
+        "command": [
+          "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests/research_hub_20261016/native_micro_verifier_v001",
+          "-v"
+        ],
+        "elapsed_seconds": 8.078000000008615,
+        "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+        "returncode": 0
+      },
+      "tests": 6
+    },
+    {
+      "failed": 0,
+      "id": "check02",
+      "passed": 7,
+      "pins": [
+        {
+          "bytes": 30145,
+          "path": "work/research_hub_20261016/native_micro_verifier_v001/check02/verifier.py",
+          "sha256": "91de0044506d95c90a936f55a9eec7db6abfdc48f93eb3c7106e76752705c868"
+        },
+        {
+          "bytes": 19696,
+          "path": "work/research_hub_20261016/native_micro_verifier_v001/check02/test_verifier.py",
+          "sha256": "d70f9cc45171ce82435153a63005099902ec8814b2d83e9a2425fac0bf1af1ed"
+        },
+        {
+          "bytes": 17637,
+          "path": "work/research_hub_20261016/native_micro_verifier_v001/check02/scorer.py",
+          "sha256": "26d77d64ee04685ccc8fb90506f11d72331f0c831a9fcc553f52ad5b5a7d892d"
+        },
+        {
+          "bytes": 1207,
+          "path": "work/research_hub_20261016/native_micro_verifier_v001/check02/tests.log",
+          "sha256": "c5fe81ba9f4e1f03c527a139689b0d450bb4fb42ee276582743b02310bda24ca"
+        },
+        {
+          "bytes": 392,
+          "path": "work/research_hub_20261016/native_micro_verifier_v001/check02/run.json",
+          "sha256": "754b26013e8e38e5afa3c44d45a294f44173a9ec470d12dce3f655f6915f51b4"
+        }
+      ],
+      "run": {
+        "command": [
+          "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests/research_hub_20261016/native_micro_verifier_v001",
+          "-v"
+        ],
+        "elapsed_seconds": 9.202999999994063,
+        "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+        "returncode": 0
+      },
+      "tests": 7
+    },
+    {
+      "failed": 0,
+      "id": "check03",
+      "passed": 9,
+      "pins": [
+        {
+          "bytes": 32907,
+          "path": "work/research_hub_20261016/native_micro_verifier_v001/check03/verifier.py",
+          "sha256": "7205a99b7014f7734b1b32a206fcd3a27089250665e5781ed7ddd37ba4534b62"
+        },
+        {
+          "bytes": 21594,
+          "path": "work/research_hub_20261016/native_micro_verifier_v001/check03/test_verifier.py",
+          "sha256": "041326168b97028328561896d769e961b2bf656176e03f92335f97a5a8acf8fe"
+        },
+        {
+          "bytes": 17637,
+          "path": "work/research_hub_20261016/native_micro_verifier_v001/check03/scorer.py",
+          "sha256": "26d77d64ee04685ccc8fb90506f11d72331f0c831a9fcc553f52ad5b5a7d892d"
+        },
+        {
+          "bytes": 1549,
+          "path": "work/research_hub_20261016/native_micro_verifier_v001/check03/tests.log",
+          "sha256": "b18b695e7b67f910fa025a405cfde727601b8cf7a3a5ec3c4d0dd3ecfcac931b"
+        },
+        {
+          "bytes": 393,
+          "path": "work/research_hub_20261016/native_micro_verifier_v001/check03/run.json",
+          "sha256": "3347d25252eac321615425ef2c21ffa8c1c64c890cd2ead278b3c7a80484b5df"
+        }
+      ],
+      "run": {
+        "command": [
+          "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests/research_hub_20261016/native_micro_verifier_v001",
+          "-v"
+        ],
+        "elapsed_seconds": 10.656000000002678,
+        "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+        "returncode": 0
+      },
+      "tests": 9
+    }
+  ],
+  "limitations": [
+    "No micro scientific result, real learning trajectory or CUDA feasibility is claimed.",
+    "Saved records establish internal consistency; unrecorded execution history cannot be authenticated independently.",
+    "R_micro retains adaptive sampled-support-only scope, with no full-support or independent confirmation interpretation."
+  ],
+  "numerical_or_external_calls": {
+    "CUDA": 0,
+    "actual_images_or_RNA": 0,
+    "credential_files": 0,
+    "fits": 0,
+    "models": 0,
+    "optimizer_updates": 0,
+    "original_selection_reads": 0,
+    "pretrained_weight_reads": 0,
+    "server": 0,
+    "torch_imports": 0
+  },
+  "outstanding": [
+    "Root has not executed the one final custom invented-output production NEW micro runner-to-checker roundtrip; these primitive checks do not replace it.",
+    "Actual Stage0 has not been run as of explicit root handoff message; only root may provision/transport/release/run.",
+    "Producer should always embed raw_base_card_json when base_card_pin and card_pin bytes differ. Current checker supports that field; absent field requires exact same raw card bytes."
+  ],
+  "public_signature": "verify_run(output, *, expected_card: dict|Path|str, mode=actual) -> JSON dict",
+  "read_only_dependency_pins": [
+    {
+      "bytes": 49789,
+      "path": "tools/research_hub_20261016/verify_native_execution_v001.py",
+      "sha256": "b1eab647e5882a61a23fc2e131bf44206fc9fbaa5d15b272f732b60c1ad56b3a"
+    },
+    {
+      "bytes": 17637,
+      "path": "src/virtualst/he_st_native_scoring_v001.py",
+      "sha256": "26d77d64ee04685ccc8fb90506f11d72331f0c831a9fcc553f52ad5b5a7d892d"
+    }
+  ],
+  "review": {
+    "imports_tests_data_server_writes": 0,
+    "issues_closed": [
+      "experiment kind and fixture scope alignment",
+      "explicit raw receipt PASS",
+      "strict primitive shape/memory integer types",
+      "actual runtime and core/panel source closure",
+      "large embedded Stage0 event lines",
+      "dict card JSON byte cap",
+      "raw_base_card_json optional support for whitespace-distinct copies"
+    ],
+    "read_only": true,
+    "role": "/root/native_execution_verifier/verifier_security_review",
+    "status": "COMPLETE_STOPPED"
+  },
+  "root_handoff": "Root reported actual automatic compaction; source fixed and STOP receipt requested before sole successor continuation.",
+  "runtime": {
+    "executable": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "numpy": "2.4.6",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+    "scope": "local handwritten fixture verification only"
+  },
+  "schema": "virtualst.native_micro_verifier_source.v001",
+  "scope": [
+    "tools/research_hub_20261016/verify_native_micro_v001.py",
+    "tests/research_hub_20261016/native_micro_verifier_v001/**",
+    "knowledge/research_hub_20261016/native_micro_verifier_source_v001.json",
+    "work/research_hub_20261016/native_micro_verifier_v001/**"
+  ],
+  "source_pins": [
+    {
+      "bytes": 32907,
+      "path": "tools/research_hub_20261016/verify_native_micro_v001.py",
+      "sha256": "7205a99b7014f7734b1b32a206fcd3a27089250665e5781ed7ddd37ba4534b62"
+    },
+    {
+      "bytes": 21594,
+      "path": "tests/research_hub_20261016/native_micro_verifier_v001/test_verifier.py",
+      "sha256": "041326168b97028328561896d769e961b2bf656176e03f92335f97a5a8acf8fe"
+    }
+  ],
+  "status": "COMPLETE_STOPPED_SOURCE_READY_ROOT_ROUNDTRIP_AND_ACTUAL_STAGE0_PENDING"
+}

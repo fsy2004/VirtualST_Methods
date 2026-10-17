@@ -1,118 +1,96 @@
-# V009 anchored handoff / D222 / PLAN7.8
+# Current V010 / D228 / PLAN7.14
 
-Sole scientific repo C:/Users/fsy/Desktop/VirtualST_Methods. Projectless app cwd is
-chat placement only. SolehubV00901a14951-ab12-7ac2-8f50-1f09e538116c after completed
-HUB008 registration; V008 ALL shared/index/Git STOPPED. METHODV013
-01a14978-b8c1-7513-8c37-ab17b11bbfd4 COMPLETE_STOPPED, no active prefixes;
-LITERATUREV00301a147d4-99c8-7851-8ae1-423eb625113d frozen standby. One separate
-METHODV012 actual compaction transferred toV013 under final9d6d788e receipt.
-Root count8/reviewcompleted5/next10;39sidebaritems verified. These completed
-historical events do not trigger more successors. No running scientific process.
+Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. Sole hub V010
+01a149d3-686d-7ab1-9e29-80b4d459ae5c. HUB009 transfer completed once under
+manifests/continuation_20261017_hub_v009.json; predecessor all shared/Git/server
+writes STOPPED. This progress update is NOT another compaction event. Count9,
+project review completed5/next10. Same METHODV013 and LITERATUREV003 retained.
+Routine gpt-6.1-sol/ultra; key innovation6-astra/ultra only; no fallback/runtime
+attestation. Chinese conversation, English project records. Final mainline USER-owned.
 
-On a NEW actual compaction read entire USER_RESEARCH_PROMPT and CURRENT PLAN
-separately, then principles/AGENTS/STATE/latest decisions/liveGit/exact source.
-Requested routine6.1-sol/ultra, criticalinnovation only6-astra/ultra, no fallback
-or hidden-runtime attestation. Chinese conversation, English research records.
-Root alone canonical/index/Git. Preserve sole repo, actual IDs and writer scopes.
+## Actual result and interpretation
 
-## Objective and controlling human criterion
+ONE D223 server micro cardd21d8bd9b8314da8/source607022e6f8d5ee1d ran and ended
+PASS with independent saved-only checker PASS:3selected states/12H-only predictions/
+4heldRNA opens once/97events/74files174996018B. Supervisor1053.9458s, peakGPU
+601149952B and sampled process-treeRSS3405766656B. No active scientific process.
+Output remains on /root/autodl-tmp/virtualst_native_20261017_v001 under
+work/method_construction_20261016/he_st_native_micro_v001/server_micro_20261017_v010/output.
+All source/card/release/output immutable; never rerun, overwrite, repin or rescue.
 
-Useful H&E->expected OBSERVED native captured gene-count prediction for a
-fit-defined panel. Substantial known-method improvement qualifies innovation.
-Separate implementation, optimizer/runtime, finite learner, task/proxy and
-unresolved assay/source/signal. Absolute molecules/celltruth not identified.
-Final scientific mainline remains USER-OWNED/UNSELECTED.
+PRIMARY observed-vs-frozen mean case-relative MSE reduction = -68.6146769183%,
+all4cases worse, BELOW_MINIMUM. Preplanned BP-vs-frozen contrast = +30.4237556683%,
+all4cases better (E27.3603/F19.5768/G36.3352/H38.4227). BP is secondary evidence,
+not a retrospectively substituted primary. Raw MSEs (frozen/BP/observed):
+E .637525/.463096/1.354914; F .515214/.414351/1.089572;
+G .514963/.327850/.764314; H .657301/.404748/.670649.
 
-D217: mean near30%, strictly>20% minimum; no3/4hardgate, no mandatory strongest-
-internal primary veto. Proposed primary frozen retained-token unrestricted count-
-MIL is an iSTAR-inspired DIRECTTRANSFER with changed encoder/score, not paper
-reproduction. AdaptedMIL/sameforwardBP are explanatory and all reported. Unique
-solver claims require actualBP evidence. R=mean_case100*(1-MSEcandidate/MSEprimary),
-target>=30/useful20<R<30; ratio-of-meanMSE separate, reference0/candidate>0 undefined
-without dropping/pass. Allcases/adverse outcomes remain. Paper increments vary by
-metric/comparator and establish no universal journal20-30%bar.
+This is adaptive sampled-support engineering on the same8 already used HER2ST
+cases, one cohort. No full-support/independent confirmation or unique profile-vs-
+adaptation attribution (adapted unrestricted MIL absent). No absence-H-signal,
+global optimum, final mainline or journal claim. The working score is not rawMSE;
+raw fitting MSE was NOT computed. Both BP arms4complete sharedAdamW updates then
+300s TIME_LIMIT rollback; observed1acceptedhead/0image/STALLED_LINE_SEARCH after
+243.26s. Headnorm21.391/imagegradnorm²299.868 remain nonzero. HeadCG37 iterations,
+Armijo head accepts.25; image8trials1...1/128 allreject (2358.73 down to209.685
+versus base192.7435). Initial imagegradient0 becomes nonzero after BP headmoves.
 
-## D219 source COMPLETE/accepted; no real run
+Measured runtime issue: BP prefix validation~182-184s/302s includes binding~161-
+162s, which includes frozen-prefixhash~97s; timings NESTED, not additive.4images*
+3BPpasses*2boundaryvalidations=24full validations/update.244actual prefixcalls
+once perarm; not repeated prefix forward. Repeated weight/pixel/cache checks
+consume much of the finite budget. These concrete issues warrant NEW source repair.
 
-Root receipt knowledge/research_hub_20261016/native_execution_source_intake_v001.json
-accepts METHOD completion253952b75ee1de347f81a6c42e8965383a263980d576a8e7a7acbc6c6efdb11d,
-39785B;135recursivepinrows/134unique exact. All source/helpers/processes STOPPED.
-Metadata-only prepare, exact card/source release before payload/model, exclusive
-lease, rawRGB/exactinteger grid/count adapter, finite NEW CUDA source,5arm real
-backend, lazyCLI/watchdog and allfit/prediction seals are implemented. Old learner/
-solver/initializer/token/geometry packages/results immutable. Missing count rows
-stay in geometry asNaN/False; observedzeros retained. No half-even selection IDs.
-Means use fit-only caseequal gene summaries; original ridge anchors AFTER init.
+## Exact next work and ownership
 
-Final two fixes: watchdog samples controller plus ONLY explicitly launched child
-subtree; CUDA expired token/graph/gradient references released before second load.
-Old19card/30adapter/14runner/11parent checks are exact-version evidence. Final4
-repair checks +1affectedCLI +3template checks passed. Rootscorer9prior+1targeted
-emptygraph, verifier14final. Failures/logs/source snapshots preserved, no blanket
-whole-tree rerun. RealBackend/actualCUDA/biologicalpayload/fit/server calls all0.
+D228 METHODV013 is ACTIVE_SOURCE_ONLY in the four NEW he_st_native_micro_v002
+prefixes. Exact scope: coordination/research_hub_20261016/NATIVE_MICRO_REPAIR_SLICE_v002.md.
+Root helper independently owns NEWv002 checker/tests/receipt/work only. Old all frozen. Existing
+microv001/executionv001/globallearner/solver/token/geometry/scorer/checkers/results
+remain immutable. Root accepted the concrete construction; implementation and independent saved
+checker proceed in disjoint scopes, then focused proof/STOP/rootroundtrip/card/run. Keep numeric objective/forward/caps/trialcount/seed/panel/roles and
+all old failed results. Do not merely increase old caps/trials or relabel old run.
+Once-bound immutable pixels/cache ancestry plus raw-storage transaction fences
+must retain .data/alias detection before accepted publication and rollback/costs.
+Image preconditioning must use correct g^TDg/installed-FP32 displacement slope,
+not old raw -g/start1 with extra trials. No final scientific mainline chosen.
 
-Root native_execution_independent_v001.json: ONE independent handwritten custom
-backend->productionrunner->savedchecker PASS firstattempt,5literalstates/20H-only
-predictions/4truth/41events/69files122013B,5.865s outer. Original handwritten count
-paths made unavailable BEFORE checker; originalinputs0/actualmodels0/fits0. E1empty
-JSONgraph/observedzero/missing/limited states retained. Fixtureprimarystatus is
-invented-array arithmetic, not efficacy. Canonical archival source
-native_execution_root_roundtrip_source_v001.py.txt restores the recorded work
-path for reproduction; arrays/work stay outsideGit.
+Root alone canonical/index/Git/transport/release/run/independent scoring. All
+temporary root helpers COMPLETE_STOPPED. LITERATUREV003 v011 COMPLETE_STOPPED;
+use its12 outcome-to-repair branches and26history+7increment reconciliation.
+Only NEW targeted equivalence/mutation/rollback/call-complexity checks; no old
+suite rerun. NEW finite real screen after exact accepted source/card freeze is
+already authorized by D223; no repeated ordinary permission gate.
 
-## Exact NEXT: concrete host/start and one actual-release decision
+## Evidence and environment
 
-METHOD knowledge/method_construction_20261016/he_st_native_execution_v001/
-JOB_TEMPLATE_v001.md and job_template_v001.py are command-description-only by
-default. Root knowledge/research_hub_20261016/native_execution_job_v001.json is an
-inventory, not an actual card.174small sourcepins2968777B;24declaredbiologicalfiles
-86333912B; panel+weight+license yields429595079B. Environment/source/output excluded.
-HeaderdecodedRGB2085148875B excludes copies/cache/RSS; actual feasibility unknown.
+Result/cost/history/case metrics and source snapshots: knowledge/research_hub_20261016/native_micro_actual_result_v010.json.
+Source/card/release metadata snapshots: work/research_hub_20261016/server_v010/.
+Root literal runner/checker intake: knowledge/research_hub_20261016/native_micro_independent_v001.json.
+Actual NEWStage0: knowledge/research_hub_20261016/native_actual_stage0_v010.json,
+PASS22.1272s,2base/2prefixpairs/2latepairs/1BW/0optimizer/0RNA,reload0,all5gradients>0;
+prepared/savedcard byteidentical. Original tokenprobe remains frozen, not rerun.
+Runtime is exact Python3.12.5/Torch2.6.0+cu124/timm1.0.30, task env/bin/python3.12.
+18wheels3080420124B officialSHA verified, prefetch399.75s; oldinstaller logs and
+575668224B Torchprefix preserved. Only ownedpip stopped; no active installer.
+Server RTX3080Ti12GB/12CPU/90GiB cgroup/50GB data disk; no Git repo there.
 
-User chooses/starts concrete rented host and actual job release. Proposed nominal
-32GBRAM/8GBGPU profile; finalcard binds actualexecutable/hostname/OS/measuredcapacity
-separately. Required Python3.12.5/Torch2.6.0+cu124/isolatedtimm1.0.30. Freeze portable
-inputs/panel/source/config/budgets and exact owner release BEFORE payload/model.
-14400s overall/1800s perarm/180s prediction+firstCUDA,12GiBprocessRSS/3GiBallocatedGPU/
-4GiBoutput,<=12baseloads. No actual host/card/release/lease/transfer yet.
+Private transport helper work/research_hub_20261016/remote_native_v001.py exec
+--file LOCALSH --timeout90 (actual options separate --timeout 90),put/get.
+Credentials only in original user file/in-memory transport, never print/copy/log.
+Do not reexecute extract/install/launch scripts or prior one-use leases.
 
-Samecard runs finite NEW syntheticCUDA stage2loads/2prefixpairs/2latepairs/1BW/
-0optimizer/0RNA, then authorizedfivearms. ALL5fitstates and ALL20H-onlypredictions
-seal BEFORE original heldcounts ONCE/case/sharedallarms. Independent verifier uses
-savedtruth. No oldprobe rerun, outputreuse/retry, extra ordinary human stage gate,
-or postoutcome comparator/cap/panel rescue. Failure retains latestacceptedstate/
-versions/costs and labels interface/optimizer/family/task/source uncertainty.
+Recent legacy campaign before micro11invocations/56objects/1940AdamW is not
+lifetime. NEW phase:1invocation/3selectedmodels/commonfitmeans1/8AdamW/
+1observedhead+1biasroot/37CG/7rootevals/2rollbacktransactions. Invocationtotal12,
+AdamW1948; new fitted object TYPES reported separately, no invented lifetimecount.
+Preserve40.96%mixed2/6 and9.37%mixed2/4 and original failures; all8adaptive.
+Source v001RNA-bufferalias prohibited; acceptedv002supportguard only.
 
-Protocol/proposal remain DRAFT/unreleased: A1/B1/C1/D1fit,E1/F1/G2/H1adaptive,
-historical128fit-headerpanel fixedproposal; all8alreadyadaptive/onecohort. Rawpixel
-centers/P14/origin0/clippedpitch-square imagebag, no physicalcapture/resolution
-claim. B1EXIFunknown until authorized header check absent/1 beforedecode, no
-autorotate. Missing/QC/clinicalF-H/globalpatient/pretraining limitations retained.
-
-## Accepted dependencies and preserved adverse history
-
-Global learnerb823aeb9+supp2eb72b69:293pinrows/288unique;16encoder/11streaming/
-16persistence/12distinct root seams acrossversions. Root2image/5support/642atom/
-7window fullbackbone/dense vs2pass gradient1.863e-9/mean<=6.67e-16, fake-only.
-Numeric solverb2e18328:33checks/root24pins/literalgradient2.22e-16, residentNG.
-Initializer6literal checks,means+.01 INITIAL only, anchorsafter. H-only selected
-state differs from resumeSTORAGE; trainercontinuation equivalence unproven.
-Source receipts global_native_source_intake_v001/native_solver_source_intake_v001/
-native_initialization_source_v001 govern limits. Newglobal actualCUDA/learning/cost
-unmeasured; old tokenprobe01 is not that proof.
-
-Native measure/status/tokenprobe/geometry unchanged. Old GEM1.04286e-5 vsBP9.49311e-6/
-pooled1.5591 with GEMstall/BPmaxsteps establishes no optimum/GEM superiority.
-Recent actual campaign ONLY11invocations/56objects/1940AdamW, lifetimeunknown;
-Armijo100/FW16/sourcePG58+19/deployFW121551/PCA2 separate. Mixed40.96%2/6wins and
-9.37%2/4/no tree increment plus all adverse/capped/unscored results preserved.
-Relative1880constructed separate; v001BUFFERalias prohibited/acceptedv002guard.
-D21126evidenceunits not26newmethods; no broad literature/review restart required.
-
-Git/API/latest_private_sync.json govern tip. D219 entry507ebf0/privatev020 preserved;
-new completedsource uses NEWv021+ helper after exact diff/bytes/secrets/stopped-scope
-check, no overwrite/force. Readingindexc6d0a273...unchanged; decisionlocator only
-refreshes. Backups pre_D221_v009_source_resume and pre_D222_source_acceptance
-retain canonical states. Rawarrays/weights/PDFs/work excluded. No globalmemory/
-automation/publicrelease/contact. D186 continuous source/minimalchecks/download/
-install/internal/private-sync authority persists; actualserver/mainline user-owned.
+Git live main3546dde2168fc77d56e5caf9982c731dd6d5830d at D227, last owned-private
+syncv021 samecommit/tree012cc60e3a31f1d452cba5ea2479de43f7f11763. Intentional dirty
+root controls/receipts, METHODmicrov001, LITv011, checker. No staged files. Latest
+current state is liveGit/registry. Prior hot files recoverable under
+work/research_hub_20261016/pre_D227_result_v010; readingindex SHA c6d0a273... unchanged.
+Ordinary inspected owned-private smalltext sync authorized; no force/publicrelease/
+contacts/automation/globalmemorywrite. Rawimages/counts/weights/PDF/work stayoutsideGit.

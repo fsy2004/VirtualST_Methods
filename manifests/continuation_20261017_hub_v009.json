@@ -1,0 +1,237 @@
+{
+  "schema": "virtualst.actual_compaction_continuation.v1",
+  "event": "HUB_V009_20261017_OBSERVED_AUTOMATIC_COMPACTION",
+  "actual_compaction_observed": true,
+  "status": "TRANSFERRED_PREDECESSOR_FROZEN",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "predecessor_thread": "01a14951-ab12-7ac2-8f50-1f09e538116c",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning_effort": "ultra",
+  "role_replaced": "CENTRAL_HUB_ONLY",
+  "method_role": "01a14978-b8c1-7513-8c37-ab17b11bbfd4",
+  "literature_role": "01a147d4-99c8-7851-8ae1-423eb625113d",
+  "prepared_utc": "2026-10-17T12:23:45.380711+00:00",
+  "backup": "work/research_hub_20261016/pre_D224_hub009",
+  "git_head_at_preparation": "3546dde2168fc77d56e5caf9982c731dd6d5830d",
+  "scientific_job_pending": false,
+  "environment_job_pending": {
+    "installer_pid": 2195,
+    "owned_pip_pid": 2197,
+    "log": "/root/autodl-tmp/virtualst_native_20261017_v001/bootstrap/install_env_v002.log",
+    "preserve_no_restart": true
+  },
+  "observed_hub_count": 9,
+  "project_review_completed_count": 5,
+  "next_project_review_count": 10,
+  "sidebar_section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
+  "sidebar_items_before": 39,
+  "saved_local_project_match": false,
+  "no_duplicate_child_for_this_event": true,
+  "child_startup": "READ_ONLY_UNTIL_READY_IDENTITY_REGISTRATION_ACK",
+  "predecessor_allowed_after_create": "FINAL_IDENTITY_REGISTRATION_ONLY_THEN_CANONICAL_INDEX_GIT_STOP",
+  "next_action": "Preserve installer, newmicro root custom runner/checker roundtrip, actual pinned runtime/Stage0 then ONE finite D223 server micro",
+  "final_mainline": "USER_RETAINED_UNSELECTED",
+  "actual_server_minimal_validation_authorized": true,
+  "actual_scientific_fits_this_phase": 0,
+  "root_custom_micro_roundtrip_pending": true,
+  "intake": {
+    "path": "knowledge/research_hub_20261016/native_micro_transfer_intake_v001.json",
+    "bytes": 2568,
+    "sha256": "616a7a2a8caac53165f04e5f7af52784961b61ade3bd6ac7cbbd228a53d2a8e1"
+  },
+  "method_completion": {
+    "path": "knowledge/method_construction_20261016/he_st_native_micro_v001/completion_v001.json",
+    "bytes": 17912,
+    "sha256": "69bc035df17d9819a830c0ddd4cbd93f8c14ab5aa0cca7359710b7659f332acd"
+  },
+  "literature_completion": {
+    "path": "knowledge/cross_domain_20261016/v011_native_micro/completion_v011.json",
+    "bytes": 2985,
+    "sha256": "4e9a07277d3e522dc79df7fe00c9ec5c919c4338c9b00629f2b7c9180b30f16f"
+  },
+  "checker_receipt": {
+    "path": "knowledge/research_hub_20261016/native_micro_verifier_source_v001.json",
+    "bytes": 10926,
+    "sha256": "62260446886dc60f82da90ebacff02242a32baebeeb489e1537b7f607f0d4dcd"
+  },
+  "all_root_delegate_writers_stopped": true,
+  "private_sync": {
+    "schema": "virtualst.private_sync.v021",
+    "created_utc": "2026-10-17T11:12:10.086669+00:00",
+    "status": "VERIFIED_EXACT_COMMIT_TREE_VIA_GIT_DATABASE_API",
+    "repository": "fsy2004/VirtualST_Methods",
+    "private": true,
+    "commit": "3546dde2168fc77d56e5caf9982c731dd6d5830d",
+    "tree": "012cc60e3a31f1d452cba5ea2479de43f7f11763",
+    "parent": "507ebf012f75edd286722e014b3d1d3dddccb79a",
+    "file_count": 54,
+    "working_payload_bytes": 1296409,
+    "new_unique_blobs_verified": 54,
+    "transport": "Exact Git Database objects + forcefalse fast-forward ref; prior HTTPS reset history retained in v008",
+    "source": "All uploaded payloads read from immutable local commit objects; active worktree excluded",
+    "remote_tip": "3546dde2168fc77d56e5caf9982c731dd6d5830d",
+    "remote_tree": "012cc60e3a31f1d452cba5ea2479de43f7f11763",
+    "force": false
+  },
+  "verified_pins_at_preparation": [
+    {
+      "path": "PLAN.md",
+      "bytes": 15954,
+      "sha256": "caecfd580631d29c0d5db56b1abd1bcfd13619e619cf31a2e706f347a4551f7c"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 11733,
+      "sha256": "74d01863ff216cf1c5ccdfd8fb36b3f7ac90730798dba2407702a2bcae5b9f50"
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "bytes": 11743,
+      "sha256": "67fe591382eabde396f37a41d10e3f9021e83b495a5318c1aceafb9f4691f8b4"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 24308,
+      "sha256": "7a3277f1b244734582aa4bddb5b5d5fda4f709f3d0c6982e9cfe555505b2d4e2"
+    },
+    {
+      "path": "DECISIONS.md",
+      "bytes": 478394,
+      "sha256": "8860fa182375cd74daa89a4c8f7f52aca6c3ff39c5fc69cfe075230cbe924582"
+    },
+    {
+      "path": "knowledge/project.json",
+      "bytes": 56889,
+      "sha256": "79e3e54fd1024d232c6c18b6b1e45cae142d53224cf8d8c413311623577d7708"
+    },
+    {
+      "path": "knowledge/decision_index.jsonl",
+      "bytes": 65024,
+      "sha256": "34c8a7b06bb5704d2d5da87a28494f8ae38e673cac3e5c1dc0fcb6276650f6e9"
+    },
+    {
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "bytes": 66524,
+      "sha256": "c7947fd4c7e073553a17e9e62b1e8b5515d2fb98cb58f62d70bf756892ea33e5"
+    },
+    {
+      "path": "coordination/research_hub_20261016/reanchor_cycle.json",
+      "bytes": 3979,
+      "sha256": "daf2a8355fa6eba8c26ea109187d612c29203c8e35bd658826e678098ab067bc"
+    },
+    {
+      "path": "knowledge/reading_index.jsonl",
+      "bytes": 590103,
+      "sha256": "c6d0a273c3d4e020f4384865c6a2b3a142c50b777c966edd14215970d8a98fb9"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_micro_transfer_intake_v001.json",
+      "bytes": 2568,
+      "sha256": "616a7a2a8caac53165f04e5f7af52784961b61ade3bd6ac7cbbd228a53d2a8e1"
+    }
+  ],
+  "handoff_sha256_at_preparation": "67fe591382eabde396f37a41d10e3f9021e83b495a5318c1aceafb9f4691f8b4",
+  "current_dirty_paths": [
+    " M AGENTS.md",
+    " M DECISIONS.md",
+    " M HANDOFF_N3.md",
+    " M PLAN.md",
+    " M STATE.md",
+    " M coordination/research_hub_20261016/reanchor_cycle.json",
+    " M coordination/research_hub_20261016/thread_registry.json",
+    " M knowledge/decision_index.jsonl",
+    " M knowledge/project.json",
+    "?? knowledge/cross_domain_20261016/v011_native_micro/",
+    "?? knowledge/method_construction_20261016/he_st_native_micro_v001/",
+    "?? knowledge/research_hub_20261016/native_micro_transfer_intake_v001.json",
+    "?? knowledge/research_hub_20261016/native_micro_verifier_source_v001.json",
+    "?? literature/cross_domain_20261016/v011_native_micro/",
+    "?? src/virtualst/he_st_native_micro_v001/",
+    "?? tests/he_st_native_micro_v001/",
+    "?? tests/research_hub_20261016/native_micro_verifier_v001/",
+    "?? tools/research_hub_20261016/verify_native_micro_v001.py"
+  ],
+  "memory_writes": false,
+  "background_automation": false,
+  "environment_live_observation": {
+    "elapsed": "14m05s",
+    "wheel_bytes": 300941312,
+    "expected_wheel_bytes": 766624563,
+    "installer_pid": 2195,
+    "pip_pid": 2197
+  },
+  "child_thread": "01a149d3-686d-7ab1-9e29-80b4d459ae5c",
+  "child_host": "local",
+  "child_title": "VirtualST 项目中枢 V010：服务器最小真实验证",
+  "child_created_utc": "2026-10-17T12:26:19.486015+00:00",
+  "successor_directory": "C:/Users/fsy/Documents/Codex/2026-10-17/virtualst-central-hub-v010-20261017",
+  "registered_utc": "2026-10-17T12:30:22.636317+00:00",
+  "child_readonly_recovery_ack_received": true,
+  "readonly_recovery_ack_pin": {
+    "path": "work/research_hub_20261016/hub009_child_readonly_READY.json",
+    "bytes": 575,
+    "sha256": "c0e36daeeecbd5e2095ba51fe6738ed7b92c803918ff773640aec83426d444d5"
+  },
+  "predecessor_canonical_writes": "ALL_STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
+  "sidebar_items_verified": 40,
+  "sidebar_child_membership_verified": true,
+  "actual_ready_child_creation_metadata_deltas": "Actual child ID/sidebar/finalregistration ONLY; no science/source edits after creation",
+  "handoff_sha256_at_transfer": "e380e0605177bfd9a87677197c398e27f9bb59f9014eb50a9b6502ad6955eefe",
+  "verified_pins_at_transfer": [
+    {
+      "path": "PLAN.md",
+      "bytes": 16042,
+      "sha256": "163cf643da7bed272c328cdf6608a424269a178be953873a665fd84a360f7391"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 11851,
+      "sha256": "3310de94d3050de0893bfc09db3a8def7f2bdd5b667596073377e6bb868d465c"
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "bytes": 11861,
+      "sha256": "e380e0605177bfd9a87677197c398e27f9bb59f9014eb50a9b6502ad6955eefe"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 24356,
+      "sha256": "020a676d49da8ba23a9d9b389b266b08fadb2de5e9f0a1abdbb8ae4007d5f3e8"
+    },
+    {
+      "path": "DECISIONS.md",
+      "bytes": 478756,
+      "sha256": "f3b8184ad99128e2ad0e51aa105fd6969e67c953b78c1eaf1737b4661186db6a"
+    },
+    {
+      "path": "knowledge/project.json",
+      "bytes": 56992,
+      "sha256": "0d7a8f80bed6e184141229a8e1211c32899bf0fee4dc7dab359162b8e79e3b70"
+    },
+    {
+      "path": "knowledge/decision_index.jsonl",
+      "bytes": 65024,
+      "sha256": "6874d49b509e03eec9f6cbd3838c55a9463a0ce65d4f3a65c2a1e64059a6a939"
+    },
+    {
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "bytes": 67369,
+      "sha256": "2e90641d8707fdd4b2fa74b50c69d8c894aeda4f764fda054531f2937966830c"
+    },
+    {
+      "path": "coordination/research_hub_20261016/reanchor_cycle.json",
+      "bytes": 3979,
+      "sha256": "daf2a8355fa6eba8c26ea109187d612c29203c8e35bd658826e678098ab067bc"
+    },
+    {
+      "path": "knowledge/reading_index.jsonl",
+      "bytes": 590103,
+      "sha256": "c6d0a273c3d4e020f4384865c6a2b3a142c50b777c966edd14215970d8a98fb9"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_micro_transfer_intake_v001.json",
+      "bytes": 2568,
+      "sha256": "616a7a2a8caac53165f04e5f7af52784961b61ade3bd6ac7cbbd228a53d2a8e1"
+    }
+  ]
+}

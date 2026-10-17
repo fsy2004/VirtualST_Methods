@@ -1,0 +1,60 @@
+{
+  "schema": "virtualst.actual_native_stage0_intake.v010",
+  "status": "PASS_ACTUAL_STAGE0_NOT_EFFICACY",
+  "actual_card_id": "52e4a0d1adac7071b419270cba92e128fc4790ddadc49885df9d31fb24cf7cc5",
+  "source_digest": "4ae29880fdc58c684fc1d9860dc1c58f4b7eaf760eae042e3eb2725e6d8dad7a",
+  "prepared_saved_card_byteidentical": true,
+  "pins": [
+    {
+      "path": "work/research_hub_20261016/server_v010/stage0/work/method_construction_20261016/he_st_native_execution_v001/server_stage0_20261017_v010/prepared_card.json",
+      "bytes": 53282,
+      "sha256": "5e0d95ea8edcd3b72205176925f3b0894fc58e0e5b521eb0fc40261db2e5c3f1"
+    },
+    {
+      "path": "work/research_hub_20261016/server_v010/stage0/work/method_construction_20261016/he_st_native_execution_v001/server_stage0_20261017_v010/owner_release.json",
+      "bytes": 563,
+      "sha256": "57a4a830f80dddcccb9507db886962e6274b577f04b6fa0410a54bf6ba40d0a2"
+    },
+    {
+      "path": "work/research_hub_20261016/server_v010/stage0/work/method_construction_20261016/he_st_native_execution_v001/server_stage0_20261017_v010/output/card.json",
+      "bytes": 53282,
+      "sha256": "5e0d95ea8edcd3b72205176925f3b0894fc58e0e5b521eb0fc40261db2e5c3f1"
+    },
+    {
+      "path": "work/research_hub_20261016/server_v010/stage0/work/method_construction_20261016/he_st_native_execution_v001/server_stage0_20261017_v010/output/finalresult.json",
+      "bytes": 10474,
+      "sha256": "efa15bd76379d2302fa3885e426a8d2607ea484c0c5afe06983cf471eec823cb"
+    },
+    {
+      "path": "work/research_hub_20261016/server_v010/stage0/work/method_construction_20261016/he_st_native_execution_v001/server_stage0_20261017_v010/output/cuda_interface/result.json",
+      "bytes": 3508,
+      "sha256": "aa3632e44698398c20fdaf5731e5c0059da81cb9c1134ab84d6eee27cb681f1f"
+    },
+    {
+      "path": "work/research_hub_20261016/server_v010/stage0/work/method_construction_20261016/he_st_native_execution_v001/server_stage0_20261017_v010/output/supervisor_result.json",
+      "bytes": 1478,
+      "sha256": "79e1b740f8ba45e435b3d27fa1a6d71b8a8fed35847a9156405ab2b919bc4829"
+    }
+  ],
+  "actual_calls": {
+    "backward_calls": 1,
+    "base_loads": 2,
+    "biological_RNA_reads": 0,
+    "late_pairs": 2,
+    "optimizer_updates": 0,
+    "prefix_pairs": 2
+  },
+  "gradient_l1": {
+    "final_norm": 2177.0147705078125,
+    "late_attention": 1518478.5749511719,
+    "late_mlp": 41118.73551654816,
+    "local_tokens": 1077.143798828125,
+    "mapped_context_tokens": 1021.070068359375
+  },
+  "GPU_peak_allocated_bytes": 463482368,
+  "cuda_elapsed_seconds": 20.837234819307923,
+  "supervisor_elapsed_seconds": 22.127159766852856,
+  "reload_max_absolute_error": 0.0,
+  "scientific_fit_calls": 0,
+  "interpretation": "Synthetic tensors on actual GPU32 features/CPU64 affine head; no actual RNA or scientific effect measured."
+}

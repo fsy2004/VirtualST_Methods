@@ -1,0 +1,149 @@
+{
+  "schema": "virtualst.literature.native_micro_methods.v011",
+  "date": "2026-10-17",
+  "owner_role": "LITERATUREV003 / v011_methods delegate",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning_effort": "ultra",
+  "runtime_identity": "UNATTESTED; requested routing is not runtime telemetry",
+  "status": "COMPLETE_STOPPED_ALL_WRITES_NO_CHILDREN",
+  "scope": "Bounded original Methods/code mechanisms for native-count micro development; no new direction selection or broad review",
+  "owned_files": [
+    "knowledge/cross_domain_20261016/v011_native_micro/methods_mechanisms.md",
+    "literature/cross_domain_20261016/v011_native_micro/methods_mechanisms.json"
+  ],
+  "authority_read": {
+    "plan": "PLAN.md version7.9 / D223, read in full",
+    "v010_recommendation": "knowledge/cross_domain_20261016/v010_comparator_strength/comparator_recommendation.md, read in full and preserved",
+    "other": ["AGENTS.md", "USER_RESEARCH_PROMPT.md bounded recovery", "protocols/RESEARCH_PRINCIPLES_20261014.md", "STATE.md", "knowledge/model_policy.json", "coordination/research_hub_20261016/thread_registry.json selected literature role", "knowledge/research_hub_20261016/he_st_paradigm_reconstruction_v001.md", "knowledge/reading_index.jsonl selected source routing"]
+  },
+  "sources": [
+    {
+      "id": "ISTAR",
+      "primary_url": "https://doi.org/10.1038/s41587-023-02019-9",
+      "official_code": "https://github.com/daviddaiweizhang/istar/tree/3cb0e5352a86df337f41c5841d0808da0003457b",
+      "commit": "3cb0e5352a86df337f41c5841d0808da0003457b",
+      "inherited_depth": "Frozen V009 accepted-manuscript Methods pp6-8, selected evaluation/metrics and official core static code; not an exact published-revision reproduction",
+      "this_slice_depth": "Reused frozen istar.md; reread cached impute.py selected aggregate/MSE, positive output, normalization, export and mask-size lines61-95,225-241,251-259,337-364 through selected searches",
+      "train": "Frozen retained local/context/RGB features, nonlinear positive per-instance decoder, mean fitting on min-max gene targets; equal-area export recovers spot sum",
+      "deploy": "Image features plus saved fitting transforms and geometry; no target RNA depth required by the predictor",
+      "changed_native_algorithm": "Retain tokens; decode positive gene rates before fixed support aggregation; use matched unrestricted MIL with a native-count objective",
+      "limits": "Token retention/support supervision already exist; no physical fine-resolution or unique latent-field claim; original code postdates publication"
+    },
+    {
+      "id": "MORPHOFM",
+      "primary_url": "https://doi.org/10.64898/2026.06.15.732498",
+      "version": "bioRxiv v1, 2026-06-19; live API published NA",
+      "official_code": "https://github.com/StickTaTa/Morpho-FM/tree/9ca946b88b83d85b02e262e7d03e919cd05cf795",
+      "commit": "9ca946b88b83d85b02e262e7d03e919cd05cf795",
+      "this_slice_depth": "Original cached main Methods lines595-749, selected feature/NB/training lines via searches; complete cached morpho_cellfm_mil.py, nb_loss.py and predict_cli.py; live pinned README commit diff and official nontruncated tree",
+      "not_read": "Separate supplement Notes1-12; exact loader/collate implementation is absent from the inspected pinned src/st_pipeline/data subtree; no reproduction",
+      "paper_cache_provenance": "Inherited lawful v1 cache; original old acquisition URL unknown; no new paper/cache download",
+      "train": "Frozen579-dimensional HIPT-derived morphology cache; adapter/CellFM positive instance rates; mean aggregation; NB mean equals observed training size_factor times normalized bag rate; size_factor is raw location total divided by mean training library size",
+      "deploy_paper": "Dense normalized rate without spot-specific size-factor scaling; external transcriptomic pretrained CellFM prior is extra training information",
+      "wrapper_gap": "Cached generic predict_cli constructs RNA-oriented loaders and calls forward that multiplies SIZE_FACTOR; live pinned README explicitly says fitting-only factors. Missing imported data modules prevent authenticating exact inference factor/default. This is a release-wrapper completeness gap, not evidence of paper leakage or native-raw calibration",
+      "live_tree_blobs": [
+        {"path": "src/st_pipeline/model/morpho_cellfm_mil.py", "git_blob": "94cfd9f4d277b0fbecd738115ff92a847515d68a", "bytes": 3066},
+        {"path": "src/st_pipeline/infer/predict_cli.py", "git_blob": "284671587b5a1d0d7e60218189343075f869e925", "bytes": 5167}
+      ],
+      "changed_native_algorithm": "Learn H-only captured-count amplitude with the native mean score; do not invert normalized predictions using held RNA depth. Preserve a strong count-MIL control",
+      "limits": "Fitting-depth normalization and H-only normalized-rate inference do not establish H-only observed-count scale or latent absolute molecules"
+    },
+    {
+      "id": "HYPERST",
+      "primary_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_HyperST_Hierarchical_Hyperbolic_Learning_for_Spatial_Transcriptomics_Prediction_CVPR_2026_paper.html",
+      "version": "Formal CVPR2026 cached paper; preprint/formal complete version diff not performed",
+      "official_code": "https://github.com/liesgame/HyperST/tree/93ce2379d66ebf0ce186d1ccf2fa9d570f276289",
+      "commit": "93ce2379d66ebf0ce186d1ccf2fa9d570f276289",
+      "this_slice_depth": "Cached formal Methods3.2-3.4 and preprocessing/LoRA prose at lines268-331,375-399,482-491; full model.py and encoder.py; alignment.py image/gene feature paths and return branches; live official commit page and eval.ipynb static text",
+      "not_read": "Complete supplement/proofs, exact Fig4 coordinates, patient mapping and exact paper configuration; no isolated LoRA reproduction",
+      "train": "Spot/niche pixels with actual last-block UNI qkv LoRA plus spot/averaged-neighbor RNA alignment and selected log-target MSE",
+      "deploy": "Image projection features depend separately on spot/niche images; RNA influences training alignment. Current forward signature includes RNA for loss, but this is not evidence of predictor leakage. eval.ipynb only scores saved predictions",
+      "implementation": "encoder_lora targets blocks.i.attn.qkv; default last_layer3, rank8, alpha16; last_layer0 freezes image encoder. Defaults are not authenticated paper configuration",
+      "changed_native_algorithm": "Actual gradient through selected image weights, same input/context across controls, positive native-count head and matched score",
+      "limits": "Full-system/alignment gains do not isolate adaptation; more LoRA layers is not uniformly better in author MSE/MAE prose; no speed benefit established"
+    },
+    {
+      "id": "HESPOTEX",
+      "primary_url": "https://doi.org/10.1038/s43588-026-00992-0",
+      "official_code": "https://github.com/wwYinYin/HESpotEx/tree/c3964aac60de9332c5cb2c7582829f2ba983fae5",
+      "commit": "c3964aac60de9332c5cb2c7582829f2ba983fae5",
+      "inherited_depth": "Frozen V009 selected supplement Notes1-7/10 and full relevant teacher/model/train source; main article Methods inaccessible, not upgraded here",
+      "this_slice_depth": "Reused frozen hespotex.md; reread models.py lines26-76 explicit inference and expression_embedding.py lines85-111 normalization",
+      "train": "Frozen Quilt features; RNA-program alignment and log1p selected-panel total-normalized expression MSE; supplied tutorial fit-boundary and checkpoint issues remain version-specific",
+      "deploy": "Explicit standard inference consumes image, adjacency and H-derived nuclei factor; convenience wrapper RNA fields are a different interface issue",
+      "changed_native_algorithm": "If later molecular teaching is tested, fit all teacher/preprocessing on fitting units, recompute one final teacher gauge, and keep native-count primary head with matched no-alignment control",
+      "limits": "No new teaching queue/mainline selected; nuclei scaling does not undo log normalization; source behaviors do not establish every formal experiment"
+    },
+    {
+      "id": "GENAR",
+      "primary_url": "https://arxiv.org/html/2510.04315v1",
+      "journal_doi": "10.1016/j.media.2026.104232",
+      "official_code": "https://github.com/oyjr/genar/tree/15ed137010f97dcfc3a203ea924562125a52629d",
+      "commit": "15ed137010f97dcfc3a203ea924562125a52629d",
+      "inherited_depth": "Frozen V009 v1 Eq1-5/Algorithms1-2 and relevant experimental/appendix text plus pinned current core code; final2026 body unavailable",
+      "this_slice_depth": "Reused genar.md source contract and reread multiscale_genar.py soft-token KL/distribution lines597-643; selected function searches, not a new full-code read",
+      "train": "Frozen UNI/position-conditioned gene-scale model, clipped counts and Gaussian soft-token KL at current source; molecular hierarchy/history learned on fitting RNA",
+      "deploy": "H/location predictor path without target_genes; generated coarse history. RNA-bearing loader/loss pass is distinct; continuous diagnostic depth inversion cannot serve as H-only raw prediction",
+      "changed_native_algorithm": "Borrow gene sharing only with explicit uncapped positive native-mean head/score; clipping/smoothing/history change the target and need their own bridge",
+      "limits": "No equivalence of v1 CountHead description and current soft-token objective or final journal tables; gene-scale refinement is not physical resolution"
+    }
+  ],
+  "live_checks": [
+    {"source": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.06.15.732498", "method": "PowerShell Invoke-RestMethod, in-memory selected metadata only", "result": "version1/date2026-06-19/publishedNA/licensecc_by_nc; web tool route itself was inaccessible", "saved_cache": false},
+    {"source": "https://www.biorxiv.org/content/10.64898/2026.06.15.732498v1.full", "method": "web open", "result": "403", "saved_cache": false},
+    {"source": "https://github.com/StickTaTa/Morpho-FM/commit/9ca946b88b83d85b02e262e7d03e919cd05cf795", "method": "web open", "result": "resolved commit/README workflow diff; fitting-only size-factor statement", "saved_cache": false},
+    {"source": "repos/StickTaTa/Morpho-FM/git/trees/9ca946b88b83d85b02e262e7d03e919cd05cf795?recursive=1", "method": "gh API read, in-memory metadata only", "result": "truncatedfalse; model and CLI paths verified; no src/st_pipeline/data subtree", "saved_cache": false},
+    {"source": "https://github.com/liesgame/HyperST/commit/93ce2379d66ebf0ce186d1ccf2fa9d570f276289", "method": "web open", "result": "resolved commit", "saved_cache": false},
+    {"source": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_HyperST_Hierarchical_Hyperbolic_Learning_for_Spatial_Transcriptomics_Prediction_CVPR_2026_paper.html", "method": "web open", "result": "inaccessible via tool; inherited formal cache used", "saved_cache": false},
+    {"source": "https://raw.githubusercontent.com/liesgame/HyperST/93ce2379d66ebf0ce186d1ccf2fa9d570f276289/eval.ipynb", "method": "web static text", "result": "saved-prediction scoring notebook read; not a prediction API", "saved_cache": false},
+    {"source": "Morpho-FM pinned raw data/mil_dataset.py and data/h5ad_loader.py", "method": "targeted web open", "result": "both404; official tree confirmed missing subtree rather than repeated acquisition", "saved_cache": false}
+  ],
+  "own_deductions_and_proposals": [
+    "Unrestricted proper observable-mean score does not prove H-predictable captured depth, latent absolute molecules, transport, restricted-family calibration or convergence",
+    "For Poisson loss with endogenous training offset s(Y), q*=E[Y_g|H]/E[s(Y)|H]; NB has a different offset-dependent score equation. Normalized-rate output is not directly the native count mean",
+    "Direct unrestricted token MIL and finite shared-profile family use the same A and native score; the latter restricts local gene compositions to a shared cone",
+    "Strong MIL superiority can motivate keeping MIL or a positive gene-specific residual under the same support map; it does not establish absent image signal",
+    "Same-forward BP superiority motivates replacing the solver while retaining the useful representation/mean target; train-only solver gains do not establish held utility",
+    "A frozen-tier primary win may support pipeline utility while stronger controls narrow component attribution; no retrospective strongest-control gate or comparator switch"
+  ],
+  "diagnostic_scope": "Current D223 micro has frozen_token_MIL, adaptedprofileBP and adaptedprofileobserved only. Adapted unrestricted MIL is omitted, so adaptation and profile-family effects are not separately identifiable. Strong adapted-MIL/profile branches are later diagnostics only if that contrast exists, not current micro observables or extra-arm requirements.",
+  "diagnostic_branches": [
+    {"condition": "train flat with material gradients/cap/stall", "interpretation": "optimization/runtime unresolved", "constructive_action": "independent tiny oracle/full-objective-gradient check; concrete new-version conditioning/batching repair"},
+    {"condition": "BP improves same-forward objective but observed solver fails", "interpretation": "solver-specific limitation", "constructive_action": "retain BP learner and mechanism; account for full accepted/rejected/copy cost"},
+    {"condition": "train objective improves but held native risk does not", "interpretation": "optimization benefit without demonstrated utility", "constructive_action": "retain negative held result; prospectively examine restriction/generalization/capture source rather than relabeling endpoint"},
+    {"condition": "later diagnostic only, if adapted unrestricted MIL exceeds same-image profile", "interpretation": "finite profile restriction is a plausible modifiable explanation; unavailable in current three-arm micro", "constructive_action": "retain MIL or propose profile plus positive gene-specific residual; no extra micro arm or automatic rank/data search"},
+    {"condition": "candidate wins frozen primary but matches BP", "interpretation": "possible whole-pipeline benefit, no unique solver increment", "constructive_action": "report all controls and mechanism limits under frozen comparison"}
+  ],
+  "source_pins": [
+    {"path": "PLAN.md", "bytes": 16334, "sha256": "8a6ba1614bcc43e3e6db8ac538e4515fb0f219c7bb0503b0211b2eccad7623ee", "note": "point-in-time read; hub may legitimately advance canonical state"},
+    {"path": "knowledge/cross_domain_20261016/v010_comparator_strength/comparator_recommendation.md", "bytes": 5332, "sha256": "c8960da749dc9e89b0d63ccf95df2c238218e67bde7133f1c1de6c7b5befd439"},
+    {"path": "knowledge/cross_domain_20261016/v009_he_st_reanchor/istar.md", "bytes": 9863, "sha256": "4e8201a2693026678e51e2283b859d2c4392bcd06ef2a558233b8186aeac6b2c"},
+    {"path": "knowledge/cross_domain_20261016/v009_he_st_reanchor/hespotex.md", "bytes": 13575, "sha256": "850983aa7a519586882264fbaed9682650266a1115f57ecfa6c21c407c923532"},
+    {"path": "knowledge/cross_domain_20261016/v009_he_st_reanchor/genar.md", "bytes": 22058, "sha256": "0daa9108153dd1bffbef19baa093f068960b3663c78d4f074ff904aa8c7de1ee"},
+    {"path": "work/direction_discovery_20261012/vst/morphofm_main.txt", "bytes": 80051, "sha256": "44333ab69043e3ea28f1e9e295eece0206b8fc1355a7aa666aa1820c44c75f22"},
+    {"path": "work/coverage_expansion_20261014/vst/Morpho-FM__src__st_pipeline__model__morpho_cellfm_mil.py", "bytes": 3066, "sha256": "66107f669db70aed81db66bd722e21b797b858db3b661ee79394c0356e76111c"},
+    {"path": "work/coverage_expansion_20261014/vst/Morpho-FM__src__st_pipeline__model__nb_loss.py", "bytes": 784, "sha256": "196419e90261b62207b3b990a4b10f3d3a6631bba20d95af6dc361e83c51d6b4"},
+    {"path": "work/coverage_expansion_20261014/vst/Morpho-FM__src__st_pipeline__infer__predict_cli.py", "bytes": 5167, "sha256": "39705ffb73532c1b78bb17f5e2d41fd7cc50cff765e0d29484ff36bee3249ed7"},
+    {"path": "work/coverage_expansion_20261014/vst/hyperst_cvpr2026.txt", "bytes": 77405, "sha256": "6f8bc55e9a97df2a0eda90731dfc259c00f5e623173bdf0c975a21711b0ab257"},
+    {"path": "work/coverage_expansion_20261014/vst/HyperST__HyperST__model.py", "bytes": 5724, "sha256": "221f55fbfd924b49d6f9e277eeebcdfb1d020f6d2373d27b3f68460dcb5cf624"},
+    {"path": "work/coverage_expansion_20261014/vst/HyperST__HyperST__modules__alignment.py", "bytes": 9272, "sha256": "d0863a490da6d3b28557a3465d816a3028f799608c5982a9ef1aea0ac5095261"},
+    {"path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/istar/code/impute.py", "bytes": 12277, "sha256": "d4b8206bf05a83fa03c09fc25a28c57a2fa2ff3c824eb0cbf69d125786d4c30d"},
+    {"path": "work/skill_model_reset_20261014/research/HESpotEx__model__models.py", "bytes": 9697, "sha256": "a35e670335ac9afc11b481ac82a7cc05a99ba197fc1307ac3657f718fc2cf201"},
+    {"path": "work/skill_model_reset_20261014/research/HESpotEx__model__expression_embedding.py", "bytes": 6710, "sha256": "8790de7d92a9b97735649e626a9e6c429fe5d927a5bfc3854861b368f3978e46"},
+    {"path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/genar/code/src/model/genar/multiscale_genar.py", "bytes": 61451, "sha256": "8314c9788d9f52de20513ceb55f6c8e36cb47b5b24bb059942e9d5716117ce7a"}
+  ],
+  "explicit_nonclaims": ["No new final mainline", "No panel/split/threshold/card selection", "No efficacy result", "No absent-H-signal theorem", "No isolated adaptation effect", "No latent absolute molecules", "No physical fine-resolution claim", "No independent paper reproduction"],
+  "actions": {
+    "new_files_written": 2,
+    "new_cache_or_paper_downloads": 0,
+    "scientific_payload_reads": 0,
+    "author_code_import_or_execution": 0,
+    "tests_or_fits": 0,
+    "models_weights_features_or_outcomes_accessed": 0,
+    "gpu_server_install_actions": 0,
+    "canonical_index_git_mutations": 0,
+    "external_contact": 0,
+    "children": 0
+  },
+  "stop_receipt": "Both assigned v011 files complete. No further source acquisition, paper queue, writes or children. ALLSTOP."
+}

@@ -2781,3 +2781,12 @@ manual rows in a new root-owned sidecar; added5version/depth V009 bridges withou
 altering frozen sources. Result98sourcefiles/787titlegroups/1852observations is a
 retrieval count, not independent-study/full-read coverage. Exact preservation receipt
 and recoverable index/summary backups retained; no scientific replay.
+
+D212 final actual registration: ready solehub V00701a147f2-e8ed-7771-9a60-e5eb09784f73;
+predecessor V00601a14784-1d93-74f1-9b5a-ac318438db72 canonical/index/Git STOPPED after
+this final registration. Existing METHODV011 ACTIVE NEWhe_st_measure_v001;
+LITERATUREV003 standby;35sidebaritems/actualchildmembership verified. One actual
+HUB006 successor created, no clone/worktree/newscientificproject.104STOPPEDfiles
+2316572B privateexact89b45e32c0706bf32e2f608cd0c4b7da49eaa50d/tree4c09b6abc127e7ec0e9e319b7f9b943ee83c70e4
+verified; finalidentitymetadata localunsynced for successor. Source/real ledger
+unchanged. Follow active implementation to STOP/intake, not another audit/retry.

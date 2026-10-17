@@ -1,3 +1,17 @@
+# FINAL HUB006 registration / V007 sole ownership
+
+Ready actual solehub 01a147f2-e8ed-7771-9a60-e5eb09784f73; title: VirtualST 项目中枢 V007：H&E 原生表达算法推进.
+Predecessor 01a14784-1d93-74f1-9b5a-ac318438db72 has STOPPED all canonical/index/Git writes after this final
+registration. Existing METHODV011 active NEW source and LITERATUREV003 standby
+preserved, no new scientific job.35sidebaritems/childmembership verified.
+Receipt manifests/continuation_20261017_hub_v006.json; this event is HANDLED,
+do not create another child. Full PLAN7.0/D211 and source contract govern nextwork.
+Private tip89b45e32c0706bf32e2f608cd0c4b7da49eaa50d/tree4c09b6abc127e7ec0e9e319b7f9b943ee83c70e4,
+104files2316572B exactremote verified. THIS final registration locally unsynced
+for successor's inspected nextsync, activeworker prefixes excluded. Source/intake/
+historical evidence unchanged. The following prepared handoff is retained as the
+transfer record; its prospective registration words are now superseded here.
+
 # V006→V007 handoff / observed HUB_V006 compaction
 
 2026-10-17 / D211 / PLAN7.0. This is a NEW actual root automatic-compaction event,

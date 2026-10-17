@@ -156,24 +156,24 @@
     "reanchor_hub_intake": "knowledge/research_hub_20261016/he_st_reanchor_intake_v001.json"
   },
   "central_hub": {
-    "thread_id": "01a14784-1d93-74f1-9b5a-ac318438db72",
+    "thread_id": "01a147f2-e8ed-7771-9a60-e5eb09784f73",
     "host": "local",
     "scope_spec": "coordination/research_hub_20261016/HUB_BOOTSTRAP.md",
-    "canonical_ownership": "SOLE_SUCCESSOR_AFTER_EXPLICIT_PREDECESSOR_ACK",
-    "title": "VirtualST 项目中枢 V006：对称关联方法构造",
-    "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_REGISTRATION_ACK",
-    "accepted_utc": "2026-10-16T17:45:55.065122+00:00",
+    "canonical_ownership": "SOLE_HUB_PREDECESSOR_STOPPED_AFTER_FINAL_REGISTRATION",
+    "title": "VirtualST 项目中枢 V007：H&E 原生表达算法推进",
+    "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_FINAL_IDENTITY_ACK",
+    "accepted_utc": "2026-10-17T03:42:12.926206+00:00",
     "decision": "D181",
     "latest_decision": "D212",
-    "continuation_receipt": "manifests/continuation_20261017_hub_v005.json",
-    "predecessor_thread_id": "01a1471a-127c-76d2-b149-845da59a931f",
+    "continuation_receipt": "manifests/continuation_20261017_hub_v006.json",
+    "predecessor_thread_id": "01a14784-1d93-74f1-9b5a-ac318438db72",
     "predecessor_canonical_writes": "STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
     "actual_run_ownership": {
       "release": "manifests/query_pilot_development_20261017_release_v001.json",
       "output_dir": "work/method_construction_20261016/query_pilot_v001/actual_run01",
       "status": "NUMERICAL_COMPLETE_INDEPENDENTLY_VERIFIED_CLI_EXIT1_PRESERVED"
     },
-    "registered_utc": "2026-10-17T01:48:15.225922+00:00",
+    "registered_utc": "2026-10-17T03:42:12.926206+00:00",
     "actual_sampling_run_ownership": {
       "release": "manifests/query_sampling_development_20261017_release_v001.json",
       "config_sha256": "4ba3ed3265a68d712552d1b531e5e303edd7c4561b33dda8668bc05645fa6263",
@@ -379,23 +379,23 @@
       "status": "FROZEN34PINS_SOURCE_CONTRACT_ACCEPTED"
     }
   ],
-  "last_hub_reconciled_utc": "2026-10-17T03:33:57.390321+00:00",
+  "last_hub_reconciled_utc": "2026-10-17T03:42:12.926206+00:00",
   "latest_private_sync": {
-    "schema": "virtualst.private_sync.v015",
-    "created_utc": "2026-10-17T01:54:39.595741+00:00",
+    "schema": "virtualst.private_sync.v016",
+    "created_utc": "2026-10-17T03:40:02.124335+00:00",
     "status": "VERIFIED_EXACT_COMMIT_TREE_VIA_GIT_DATABASE_API",
     "repository": "fsy2004/VirtualST_Methods",
     "private": true,
-    "commit": "c968d2f8bdca0e239547f0f17879ddac184faae1",
-    "tree": "b7a6f9dc5461356e6cb623e90f370fcb2440a9b9",
-    "parent": "dfb7ae15a1a428895301282afb3465bc2a6e7ec0",
-    "file_count": 14,
-    "working_payload_bytes": 1291321,
-    "new_unique_blobs_verified": 14,
+    "commit": "89b45e32c0706bf32e2f608cd0c4b7da49eaa50d",
+    "tree": "4c09b6abc127e7ec0e9e319b7f9b943ee83c70e4",
+    "parent": "c968d2f8bdca0e239547f0f17879ddac184faae1",
+    "file_count": 104,
+    "working_payload_bytes": 2316572,
+    "new_unique_blobs_verified": 104,
     "transport": "Exact Git Database objects + forcefalse fast-forward ref; prior HTTPS reset history retained in v008",
     "source": "All uploaded payloads read from immutable local commit objects; active worktree excluded",
-    "remote_tip": "c968d2f8bdca0e239547f0f17879ddac184faae1",
-    "remote_tree": "b7a6f9dc5461356e6cb623e90f370fcb2440a9b9",
+    "remote_tip": "89b45e32c0706bf32e2f608cd0c4b7da49eaa50d",
+    "remote_tree": "4c09b6abc127e7ec0e9e319b7f9b943ee83c70e4",
     "force": false
   },
   "hub_role_history": [
@@ -433,6 +433,13 @@
       "status": "STOPPED_CANONICAL_INDEX_GIT_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
       "replaced_by": "01a14784-1d93-74f1-9b5a-ac318438db72",
       "receipt": "manifests/continuation_20261017_hub_v005.json"
+    },
+    {
+      "thread_id": "01a14784-1d93-74f1-9b5a-ac318438db72",
+      "role": "central_hub",
+      "status": "STOPPED_CANONICAL_INDEX_GIT_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
+      "replaced_by": "01a147f2-e8ed-7771-9a60-e5eb09784f73",
+      "receipt": "manifests/continuation_20261017_hub_v006.json"
     }
   ],
   "continuing_user_authority_20261017": {
@@ -447,7 +454,7 @@
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST 方法研究",
     "kind": "custom_sidebar_section",
-    "verified_items": 34,
+    "verified_items": 35,
     "saved_local_project_registered": false,
     "literature_v002_membership_verified": true,
     "hub_v003_membership_verified": true,
@@ -456,7 +463,8 @@
     "hub_v005_membership_verified": true,
     "hub_v006_membership_verified": true,
     "method_v011_membership_verified": true,
-    "literature_v003_membership_verified": true
+    "literature_v003_membership_verified": true,
+    "hub_v007_membership_verified": true
   },
   "literature_role_history": [
     {
@@ -696,12 +704,14 @@
   "pending_hub_continuation": {
     "event": "HUB_V006_20261017_OBSERVED_AUTOMATIC_COMPACTION",
     "receipt": "manifests/continuation_20261017_hub_v006.json",
-    "child_created": false,
+    "child_created": true,
     "predecessor": "01a14784-1d93-74f1-9b5a-ac318438db72",
-    "status": "PREPARED_ONE_SUCCESSOR_REQUIRED",
+    "status": "READY_REGISTERED_PREDECESSOR_FINAL_WRITES_COMPLETE",
     "scientific_job_pending": false,
     "method_worker_preserved_active": "01a14797-dfc3-7260-9c5f-2afb62e71a10",
-    "literature_worker_preserved_standby": "01a147d4-99c8-7851-8ae1-423eb625113d"
+    "literature_worker_preserved_standby": "01a147d4-99c8-7851-8ae1-423eb625113d",
+    "ready_child_thread": "01a147f2-e8ed-7771-9a60-e5eb09784f73",
+    "registered_utc": "2026-10-17T03:42:12.926206+00:00"
   },
   "method_role_history": [
     {

@@ -1,0 +1,172 @@
+{
+  "schema": "virtualst.hub_v007_recovery.v001",
+  "created_utc": "2026-10-17T03:45:18.570493+00:00",
+  "status": "READY_AFTER_EXPLICIT_PREDECESSOR_ACK_AND_FULL_REQUIRED_RECOVERY",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "sole_hub_thread": "01a147f2-e8ed-7771-9a60-e5eb09784f73",
+  "explicit_ack": {
+    "source_thread": "01a14784-1d93-74f1-9b5a-ac318438db72",
+    "ack_received_in_current_chat": true,
+    "predecessor_shared_writes": "STOPPED"
+  },
+  "receipt": {
+    "path": "manifests/continuation_20261017_hub_v006.json",
+    "sha256": "98741e019ef2d18c264ddc4d339cebee78d869dfbb1ae54fba27ddacd8f70fb4"
+  },
+  "verified_transfer_pins": [
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "bytes": 32877,
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 10147,
+      "sha256": "99153d532ae02d168ce0da41947bfa470a3bcbc3151a0c91f2eb59826ae4496f"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 4855,
+      "sha256": "409482a917baaea141b6aa56102d0679886f5f4c4ae16678e6318033f6dcf326"
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "bytes": 7870,
+      "sha256": "4183c23e13b718f5ccdb3351c381992976707192e891d09994c4089c5a2c53a7"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 19626,
+      "sha256": "debe282534c800f21f77784d6e164a4cf59401ddb0e1a2618822fc48209733fd"
+    },
+    {
+      "path": "protocols/RESEARCH_PRINCIPLES_20261014.md",
+      "bytes": 6159,
+      "sha256": "bcb218d8c3bce906de21ec6fe17116cb94b678c508508460ea45b19224f1392b"
+    },
+    {
+      "path": "docs/agents/continuation.md",
+      "bytes": 4496,
+      "sha256": "415f091a79e3ab979cb768086f3e82939860ed89f46929696df47a8d02bce759"
+    },
+    {
+      "path": "knowledge/project.json",
+      "bytes": 51503,
+      "sha256": "429b853dc1a5a2619fcea98133f41460eadf5cac9af2c845af2c99978753fba0"
+    },
+    {
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "bytes": 40451,
+      "sha256": "9cb949f65f5706deb5b8931ec3e38b5d876cbce1c93160f585df7bd35f7ff085"
+    },
+    {
+      "path": "coordination/research_hub_20261016/reanchor_cycle.json",
+      "bytes": 3238,
+      "sha256": "2c5cb54c125b2ef8fd72780d3e13d06e76fd43bfbf2b6ba039573941ad45524d"
+    },
+    {
+      "path": "coordination/research_hub_20261016/HE_ST_MEASURE_SOURCE_SLICE_v001.md",
+      "bytes": 6304,
+      "sha256": "c0f971b543178e6a460746294361657c19588196c968a5652f3a221c1ec5b7ca"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/he_st_reanchor_intake_v001.json",
+      "bytes": 126021,
+      "sha256": "3f8b4dcf41a4553e613f6c142e461e045ef58e457d25ea3c25a1a95e3ad4d2aa"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/project_reconciliation_20261017.md",
+      "bytes": 14311,
+      "sha256": "7736ace2a8863dc71ac639efda4d971397e93d16ac92a97a9ad38211d706f18b"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/project_reconciliation_20261017.json",
+      "bytes": 91008,
+      "sha256": "77772e50f62529f5e13bc4e819c242e6086907cc6f25cf56d11a78200245d327"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/he_st_paradigm_reconstruction_v001.md",
+      "bytes": 20258,
+      "sha256": "59249838bdeafbb1917604d69720dd8932d5bc27f08461c3b4ff80b8af17886a"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/he_st_paradigm_reconstruction_v001.json",
+      "bytes": 18966,
+      "sha256": "3f320278606a5c9e4c346a4f6e9566f3cae12f3715e2535936a700074e543a5e"
+    },
+    {
+      "path": "literature/cross_domain_20261016/v009_he_st_reanchor/packet_manifest.json",
+      "bytes": 5672,
+      "sha256": "17e815218bb0ed40659a6bac53476bc542bbb850a798bd94755d07acfe1339b9"
+    },
+    {
+      "path": "knowledge/cross_domain_20261016/v009_he_st_reanchor/completion_v003.json",
+      "bytes": 3238,
+      "sha256": "33078602867349f840e332e5e65a644920bc0ecaff13d6478ede1a413ada043d"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/reading_index_preservation_D211_v001.json",
+      "bytes": 2691,
+      "sha256": "ba3267de7f12914950c87f21c582535b172bce052c0ec9857e671b87bbbd5828"
+    },
+    {
+      "path": "knowledge/reading_index.jsonl",
+      "bytes": 590103,
+      "sha256": "c6d0a273c3d4e020f4384865c6a2b3a142c50b777c966edd14215970d8a98fb9"
+    },
+    {
+      "path": "knowledge/reading_index_summary.json",
+      "bytes": 22492,
+      "sha256": "1077b982e8a707892d130700817f810c0b89054370cd3548c08eadf2c9976151"
+    },
+    {
+      "path": "experiments/H_ONLY_ARRANGEMENT_20261017/result_summary_v001.json",
+      "bytes": 8422,
+      "sha256": "7b3e7a734ad24d8e1a3197a98eb8775541837cae73cd3dda69da00be593233bf"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/relative_alias_repair_intake_v002.json",
+      "bytes": 3111,
+      "sha256": "7f09fdcc92aa6332542100f4c8c9ec29b07c9f7f3cece4a432e9001499db914f"
+    }
+  ],
+  "required_full_text_recovery": [
+    "USER_RESEARCH_PROMPT.md",
+    "PLAN.md",
+    "protocols/RESEARCH_PRINCIPLES_20261014.md",
+    "AGENTS.md",
+    "STATE.md",
+    "HANDOFF_N3.md",
+    "knowledge/research_hub_20261016/he_st_paradigm_reconstruction_v001.md",
+    "knowledge/research_hub_20261016/project_reconciliation_20261017.md",
+    "knowledge/cross_domain_20261016/v009_he_st_reanchor/Methods_transfer.md",
+    "coordination/research_hub_20261016/HE_ST_MEASURE_SOURCE_SLICE_v001.md"
+  ],
+  "additional_recovery": [
+    "DECISIONS.md D210-D212",
+    "knowledge/model_policy.json",
+    "docs/agents/continuation.md",
+    "knowledge/project.json current navigation",
+    "knowledge/research_hub_20261016/he_st_reanchor_intake_v001.json semantic qualifications",
+    "coordination/research_hub_20261016/thread_registry.json active roles and scopes",
+    "coordination/research_hub_20261016/reanchor_cycle.json"
+  ],
+  "git_head": "89b45e32c0706bf32e2f608cd0c4b7da49eaa50d",
+  "git_tree": "4c09b6abc127e7ec0e9e319b7f9b943ee83c70e4",
+  "branch": "main",
+  "preserved_active_method_scope": [
+    "src/virtualst/he_st_measure_v001/",
+    "tests/he_st_measure_v001/",
+    "knowledge/method_construction_20261016/he_st_measure_v001/",
+    "work/method_construction_20261016/he_st_measure_v001/"
+  ],
+  "method_wait_cursor": "ff01fb03-4951-4412-b0fd-293bac2ece70:16",
+  "scientific_jobs_launched": 0,
+  "numerical_packet_reinvoked": false,
+  "new_compaction_event": false,
+  "observed_hub_count": 6,
+  "next_comprehensive_review_at": 10,
+  "next": "Follow the existing METHOD V011 unique constructed packet to explicit all-writer STOP; then inspect source/results and perform only a minimal necessary independent check.",
+  "independent_preparation": "Read-only token integration source/metadata map, no weights/raw data/learning/source edits.",
+  "global_memory_writes": false
+}

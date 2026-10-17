@@ -1,6 +1,6 @@
 # VirtualST operating rules
 
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a14784-1d93-74f1-9b5a-ac318438db72 under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a147f2-e8ed-7771-9a60-e5eb09784f73 under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
 
 ## Recover the mainline
 
@@ -252,3 +252,9 @@ association targets need a task-benefit bridge; do not replace the main question
 merely because their algebra is convenient. Every5 recordedactualhubcompactions
 perform project-level review; retain mandatory recovery after every event.
 Cycle/read coverage: coordination/research_hub_20261016/reanchor_cycle.json.
+
+D212 HUB006 final registration: solehub V007 01a147f2-e8ed-7771-9a60-e5eb09784f73;
+predecessor V00601a14784-1d93-74f1-9b5a-ac318438db72 canonical/index/Git STOPPED.
+Existing METHODV011 active NEWhe_st_measure_v001 and LITERATUREV003 standby preserved.
+35sidebaritems/childmembership verified. PLAN7.0/D211 project review complete,
+eventcount6/nextreview10. Follow continuation_20261017_hub_v006.json; no duplicate.

@@ -5,9 +5,9 @@ Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. Final mainline unselected.
 
 ## Current work
 
-V00601a14784-1d93-74f1-9b5a-ac318438db72 alone owns canonical/index/Git until
-actual HUB_V006 successor registration. New actual automatic compaction observed;
-one V007 continuation must preserve this repo/PLAN/roles, with no duplicate hub.
+V00701a147f2-e8ed-7771-9a60-e5eb09784f73 is solehub after final ready-ID registration.
+Predecessor V00601a14784-1d93-74f1-9b5a-ac318438db72 canonical/index/Git STOPPED.
+HUB006 handled exactly once;35sidebaritems/childmembership verified. Existing
 METHODV01101a14797-dfc3-7260-9c5f-2afb62e71a10 is the existing implementation role.
 LiteratureV00301a147d4-99c8-7851-8ae1-423eb625113d V009 COMPLETE_STOPPED/standby.
 Exact scopes/statuses: coordination/research_hub_20261016/thread_registry.json.
@@ -66,9 +66,9 @@ Five-event project review covering HUB001-005 complete; nextdue10. Every-event
 full recovery/single-successor rule retained. HUB006 is newly observed, distinct
 from support-worker compactions. reanchor_cycle.json records event/read coverage.
 
-Last verified private tip before this consolidation:c968d2f8bdca0e239547f0f17879ddac184faae1,
-treeb7a6f9dc5461356e6cb623e90f370fcb2440a9b9. New STOPPED text/code pending inspected
-sync. work/research_hub_20261016/latest_private_sync.json governs newer results.
+Last exact private sync:89b45e32c0706bf32e2f608cd0c4b7da49eaa50d,
+tree4c09b6abc127e7ec0e9e319b7f9b943ee83c70e4;104STOPPEDfiles2316572B verified.
+Final identity registration remains locally unsynced; activeworker prefixes excluded. work/research_hub_20261016/latest_private_sync.json governs newer results.
 D186 ongoing construction/minimal validation/resources/internal messaging/private
 sync/sidebar authority persists; final mainline and concrete server/public actions
 retain existing boundaries. No global-memory edits or background automation.

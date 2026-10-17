@@ -111,10 +111,10 @@ slice. Source fidelity and finite known-law learnability precede actual-token wo
 LiteratureV003 is standby, finite V009 closed. Hub alone owns canonical files,
 indexes and Git. Consult the live role registry for actual active/stopped writers.
 
-A newly observed actual HUB_V006 compaction requires one topology-preserving
-V007 successor after saved/verified handoff; do not duplicate HUB001-005. Preserve
-the existing worker roles and pending NEW source; predecessor stops canonical/
-index/Git after final actual child registration. No new scientific repository.
+Actual HUB_V006 transfer is COMPLETE: solehub V007 01a147f2-e8ed-7771-9a60-e5eb09784f73;
+predecessor V006 canonical/index/Git STOPPED after final actual-ID registration.
+Existing METHODV011 active source and LITERATUREV003 standby preserved;35sidebar
+items/childmembership verified. No duplicate successor from this historical event.
 
 Every actual compaction: fully reread mandate and this PLAN separately, then
 principles/STATE/latest decisions/live Git/pending source, and verify one-successor

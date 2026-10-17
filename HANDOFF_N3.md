@@ -1,3 +1,28 @@
+# Current V006 method frontier / D207
+
+V006 accepted the explicit predecessor STOP ACK and verified all17transferpins.
+Full600-line symmetric construction and JSON read; intake at
+knowledge/research_hub_20261016/symmetric_math_intake_v001.json. METHODV010 owns
+NEW relative_moment_v001 source/test/knowledge/work prefixes; literatureV002
+owns NEW v008_relative_moment_feasibility source/metadata prefixes. Both active;
+root alone owns canonical/index/Git. No actual payload, scientific fit/config/
+release. Next: complete constructed learner/known-law discriminator and concrete
+real-operation/replication feasibility; old scientific ledger/results unchanged.
+PLAN6.04/STATE/registry govern current work. The following D206 transfer text
+is historical ownership evidence; its pending intake wording is superseded.
+
+# Final ready-ID registration / D206 / historical transfer evidence
+
+Ready solehub 01a14784-1d93-74f1-9b5a-ac318438db72 (VirtualST 项目中枢 V006：对称关联方法构造), local,6.1-sol/ultra.
+Predecessor 01a1471a-127c-76d2-b149-845da59a931f STOPPED canonical/index/Git after this
+finalregistration; successor may proceed after explicit ACK.32sidebaritems verified.
+Criticalmath two-file packet COMPLETE_STOPPED and bytepinned in continuationreceipt;
+full mathematical intake is next. No scientificjob running; neverreinvoke completedruns.
+Latest exactprivate dfb7ae15a1a428895301282afb3465bc2a6e7ec0/tree4596f3d2391d1501350eecf40db2e1b018e65621,
+12files607838B. Finalregistration/math locallydirty, inspect/sync after ACK. Preserve
+existingworkerIDs and finalmainlineuserchoice. Remaining preparation text is dated;
+this registration and receipt currentownership supersede pending wording below.
+
 # V005 to V006 actual-compaction handoff / D205-D206
 
 Recover USER_RESEARCH_PROMPT.md and CURRENT PLAN.md FULLY/separately, then principles,
@@ -10,10 +35,10 @@ Preserve METHODV01001a146d1-7c67-72b0-843b-59585c6d1052 and literatureV002
 01a14621-0df6-7891-be20-e0d12b38d5cd; stopped/standby. Sidebar existingsection
 24e5a793-f3cd-4b58-813a-5197171c5776; no savedlocalproject match atpreparation.
 
-Concrete next science: WAIT for existing exclusive critical6-astra/ultra delegate
-/root/symmetric_next_construction COMPLETE_STOPPED/pins before taking its ONLYfiles:
+Concrete next science: FULL INTAKE of completed exclusive critical6-astra/ultra
+/root/symmetric_next_construction packet; explicit COMPLETE_STOPPED received, ONLYfiles:
 knowledge/research_hub_20261016/symmetric_next_construction_v001.md and .json.
-Currently ACTIVE, no realpayload/source/fit/run, constructing fullGxG conditional
+Now COMPLETE_STOPPED/pinned, no realpayload/source/fit/run, constructing fullGxG conditional
 cross-moment learner and relativeprogram-association output. It repairs symmetric
 covariance cancelled by oldorientationratio, while deriving sharednuisance,
 finiteprofilebias, independentfieldreplication/sharedHlearning, identifiability,
@@ -76,3 +101,16 @@ verify owner/private/API tip/diff/secret/bytes, neverforce. Rawarrays/weights/tr
 PDFs/cache staylocal. D186 continuousmethodwork/necessaryresources/private sync/internal
 registeredmessages/sidebar organization persists. No serverlaunch withoutconcretetask,
 publicrelease/contact/automation/globalmemorywrites. Rootruntime unattested.
+
+## D207 successor intake and active constructed source
+
+V006 solehub accepted explicit predecessorSTOP and verified17transferpins.
+Full600-line symmetric construction/JSON read and intake saved at
+knowledge/research_hub_20261016/symmetric_math_intake_v001.json. Both critical
+writers STOPPED. Existing METHODV010 now owns only NEW relative_moment_v001
+source/test/knowledge/work prefixes; no actualpayload/scientificfit/config/release.
+Full-table moment quotient plus frozen crossfit pair margins and balanced score
+govern the implementation. First deliver computational/known-law learning with
+null/direct/constant controls, margin-error counterexample and H-only reload.
+Real program operation, replication/mixing and evaluator need a concrete contract.
+Old11calls56objects1940AdamW and all negative results stay unchanged.

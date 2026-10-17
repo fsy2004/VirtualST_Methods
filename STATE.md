@@ -1,10 +1,10 @@
 # Current state
 
-2026-10-17 / PLAN6.02 / D205-D206. ELEVENTH_COMPLETE_PRIMARY_FAIL; HUB_V005_PREPARING.
-Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. Hub01a1471a-127c-76d2-b149-845da59a931f
-alone owns canonical/index/Git until one NEWactualcompaction successor ready+ACK.
+2026-10-17 / PLAN6.04 / D207. ELEVENTH_COMPLETE_PRIMARY_FAIL; RELATIVE_MOMENT_CONSTRUCTED_SOURCE.
+Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. Hub01a14784-1d93-74f1-9b5a-ac318438db72
+alone owns canonical/index/Git; predecessor 01a1471a-127c-76d2-b149-845da59a931f STOPPED.
 Existing METHODV01001a146d1-7c67-72b0-843b-59585c6d1052 and literatureV002
-01a14621-0df6-7891-be20-e0d12b38d5cd STOPPED/standby. D186 continuousminimum/
+01a14621-0df6-7891-be20-e0d12b38d5cd retain disjoint active scopes in registry. D186 continuousminimum/
 resources/methodwork authorized; finalmainline/both capabilityroutes remain user-owned.
 
 ELEVENTH config61adf050... completedONCE/exit0, PID68468/controller45870 TERMINATED.
@@ -24,20 +24,23 @@ All4NN100steps/MAX_STEPS; PPMLRESOLVED means nuisance/schedule, not neuraloptimu
 TenthRNAadaptive negative .07459436647 vs packet .06794875764 ALL4 preserved;
 no cap/data/hyperparameter rescue. No numericaljob pending.
 
-NEXT criticalnewmath delegate /root/symmetric_next_construction ACTIVE6-astra/ultra,
-ONLY knowledge/research_hub_20261016/symmetric_next_construction_v001.md + .json.
-No payload/sourcecode/fit/run. Finish fullcross-moment/relativeprogramassociation
-construction retaining symmetric covariance, validsharednuisance/replication,
-training/deploy/controls. Await explicit COMPLETE_STOPPED/pins before intake/file
-ownershiptransfer. No duplicateconstruction. Then implement minimal NEWsource
-through existing METHODV010, known-law discriminator first; no realfit from mathalone.
+NEXT / D207: full symmetric math packet accepted for constructed source only;
+17transferpins exact, predecessor/criticalmath/algebra child STOPPED. METHODV010
+owns NEW relative_moment_v001 source/test/knowledge/work prefixes. Implement
+fullGxG moments, frozen crossfit population pair margins, balanced association
+score/implicit gradient, centered H-only D/S plus direct/constant/null controls,
+no-pickle state and one known-law learning discriminator. Preserve finite wrong-
+margin bias and rank-one collapse. No actualpayload/scientificfit/config/release.
+Root intake knowledge/research_hub_20261016/symmetric_math_intake_v001.json.
+LiteratureV002 owns only NEW v008_relative_moment_feasibility prefixes for a
+bounded operation/program/replication/evaluator source-and-metadata packet.
 
 Same8alreadyadaptivecases/304occupied/67fit/189eval/original6genes/masks/ROIbank.
 V007 binds BCD3 vs EFGH4 reported patients withinONEcohort; clinicalletterconflict/
 STNetaliases/QC/pretraininglimits remain. Nativelegacy1kST, no cellcontact/countscale/
 independentconfirmation claim. HEST independentmultistudy cohort unestablished.
-Latest exactprivate code/config sync217b1924a3a5ecd94fabf9bfc7810f7c79e11a3e;
-receipt work/research_hub_20261016/latest_private_sync.json. Newresult/admin pending
-inspected small-text sync; exclude active two-file mathscope until STOP.
+Latest exactprivate result/preparation syncdfb7ae15a1a428895301282afb3465bc2a6e7ec0;
+receipt work/research_hub_20261016/latest_private_sync.json. Finalregistration/math remain local for successor
+inspected small-text sync; original math writers STOPPED, NEW worker scopes active.
 Continuation receipt manifests/continuation_20261017_hub_v005.json controls transfer.
 No rawarrays/weights/PDF/cache/globalmemory/publicrelease/contact/automation/newrepo.

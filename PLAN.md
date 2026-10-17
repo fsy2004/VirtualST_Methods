@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version6.02,2026-10-17 / D205. ELEVENTH_COMPLETE_PRIMARY_FAIL; NEW_HUB_V005_PREPARING.
+Version6.04,2026-10-17 / D207. ELEVENTH_COMPLETE_PRIMARY_FAIL; RELATIVE_MOMENT_CONSTRUCTED_SOURCE.
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Mandate
 USER_RESEARCH_PROMPT.md; latest principles in protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English AI retrieval records. Explicit model routing:
@@ -81,13 +81,13 @@ with14prior checks, as a strong mean comparator.0.4negative and0.6mixed real out
 are preserved: best0.6primarygain0.390%, secondaryerrorsworse/E1worse/allheads, no
 uniqueimplicitincrement. Do not resume smallheadtuning or enlarge their benchmark.
 
-## L3 — Current concrete frontier / D205
+## L3 — Current concrete frontier / D207
 
 D186 continuous minimum validation and substantial method construction remain
-authorized. Sole hub01a1471a-127c-76d2-b149-845da59a931f owns canonical/index/Git
-until the NEW actual-compaction HUB_V005 successor is registered and ACKed.
+authorized. Sole hub01a14784-1d93-74f1-9b5a-ac318438db72 owns canonical/index/Git
+after final HUB_V005 ready-ID registration; predecessor 01a1471a-127c-76d2-b149-845da59a931f STOPPED.
 Existing METHODV01001a146d1-7c67-72b0-843b-59585c6d1052 and literatureV002
-01a14621-0df6-7891-be20-e0d12b38d5cd remain STOPPED/standby; preserve role IDs.
+01a14621-0df6-7891-be20-e0d12b38d5cd retain the registry's disjoint scopes and role IDs.
 Final scientific mainline and both capability routes remain user-owned.
 
 ELEVENTH actual config61adf050... is COMPLETE/exit0/independentPASS. Never invoke
@@ -112,16 +112,24 @@ result manifest manifests/h_only_arrangement_development_20261017.json binds
 raw result/terminal/independent report/null. Final checker already PASS6.1614s,
 adds0fits/calls; no same-version rerun needed. All executed code/config stay fixed.
 
-NEXT substantial changed construction: critical delegate /root/symmetric_next_construction
-uses6-astra/ultra and owns ONLY knowledge/research_hub_20261016/
-symmetric_next_construction_v001.md and same-stem.json. It is ACTIVE, no payload,
-source, fit or run. Complete full conditional cross-moment/relative program
-association mechanism retaining symmetric covariance; derive observation nuisance,
-replication/shared learning, identifiability, training/deploy and null/strong controls.
-No single realized rank-one product is a population association label. Wait for
-explicit COMPLETE_STOPPED before intake/taking these files; do not duplicate work.
-Then construct minimal NEW source/known-law discriminator, with existing METHODV010
-dispatched only after concrete new interface/ownership. No real fit from math alone.
+NEXT / D207: full600-line critical construction and JSON read; both original writers
+COMPLETE_STOPPED,17transferpins exact and predecessor finalSTOP ACK accepted.
+Accepted for constructed implementation: D=C log(M) C / fixed program association;
+cross-fitted population pair margins frozen before Sinkhorn-balanced product CE;
+P-weighted implicit gradient, centered H-only kernel and null/direct/constant controls.
+Local nuisance orthogonality does not remove finite margin bias. Keep the explicit
+wrong-margin counterexample and same-realization rank-one collapse. No coherent
+full count law or count restoration follows from auxiliary balanced tables.
+Existing METHODV010 owns ONLY NEW relative_moment_v001 source/test/knowledge/work
+prefixes. Build typed full-mark/edge/fold contracts, balancing/adjoint, learned
+margins, field/direct/constant/null, finite fit and H-only persistence. Invented
+two-H-context + null known-law learning first, with exact KL/S, true and one fixed
+perturbed margin condition, all failures/costs and no tuning. No actual payload,
+scientific fit, real config/release or final mainline follows from this slice.
+Before a real test resolve a useful fixed program operation, defensible replication/
+mixing and held evaluator margins/costs; raw CE percentage alone is not a capability.
+LiteratureV002 owns only NEW v008_relative_moment_feasibility prefixes for that
+bounded original-source/metadata contract; no payload, acquisition or real fit.
 
 Same8 repeatedlyadaptive HER2ST cases; BCD3 reported patients versus EFGH4 other
 reported patients within ONE cohort, no untouchedconfirmation. Native legacy1kST,
@@ -369,3 +377,10 @@ D204 actualinvokedONCE: PID68468/controllerexec45870/config61adf050..., sourceco
 verified. Newlease/attempt consumed. Followexistingprocess/terminalreceipt; NEVER
 reinvoke.18algorithm sources+controller stayfrozen. No currentoutcome read.
 Completedledger10/51 beforethisactive11thattempt; actualfitcosts pending.
+
+D206 final HUB_V005 registration: ready solehub 01a14784-1d93-74f1-9b5a-ac318438db72;
+predecessor 01a1471a-127c-76d2-b149-845da59a931f canonical/index/Git STOPPED. Critical
+two-file mathematical packet COMPLETE_STOPPED/pinned; fullintake is next, no new
+mainline selected.32sidebaritems/childmembership verified. Actual lastprivate
+syncdfb7ae15a1a428895301282afb3465bc2a6e7ec0/tree4596f3d2391d1501350eecf40db2e1b018e65621,
+12files607838B; this finalregistration/math may remain local for successor sync.

@@ -12,7 +12,7 @@
     "title": "VirtualST 方法 V010：RNA 自适应学习与直接对照",
     "canonical_write_stop": "ACKNOWLEDGED_NO_CANONICAL_WRITE_BY_V008",
     "acknowledgement_utc": "2026-10-16T15:33:23.275081+00:00",
-    "status": "H_ONLY_ADAPTER_V001_FROZEN_ACCEPTED_STOPPED",
+    "status": "RELATIVE_MOMENT_V001_CONSTRUCTED_SOURCE_ACTIVE",
     "disjoint_pending_files": [],
     "scope": [
       "knowledge/method_construction_20261016/**",
@@ -60,7 +60,12 @@
     "frozen_completion": "knowledge/method_construction_20261016/completion_v001.json",
     "active_exact_files": [],
     "frozen_comparator_completion": "knowledge/method_construction_20261016/completion_v002.json",
-    "active_exact_prefixes": [],
+    "active_exact_prefixes": [
+      "src/virtualst/method_construction_20261016/relative_moment_v001/",
+      "tests/method_construction_20261016/relative_moment_v001/",
+      "knowledge/method_construction_20261016/relative_moment_v001/",
+      "work/method_construction_20261016/relative_moment_v001/"
+    ],
     "frozen_direct_query_completion": "knowledge/method_construction_20261016/direct_query/completion_v001.json",
     "source_patches": "FOUR_FINDINGS_CLOSED_88CHECKS_AND_INDEPENDENT_HUB_RECHECK",
     "production_adapter": "COMPLETE_SOURCE_ONLY_NO_ACTUAL_RELEASE",
@@ -96,14 +101,22 @@
     "arrangement_hub_intake": "knowledge/research_hub_20261016/arrangement_source_intake_v001.json",
     "arrangement_adapter_authority": "D186 minimum-first alternative exploration; SOURCE_ONLY, no actual payload/fit/config/release/invocation, core14pins and previous38executionpins frozen; no selected mainline",
     "adapter_completion": "knowledge/method_construction_20261016/h_only_arrangement_adapter_v001/completion_v001.json",
-    "adapter_hub_intake": "knowledge/research_hub_20261016/h_only_arrangement_adapter_intake_v001.json"
+    "adapter_hub_intake": "knowledge/research_hub_20261016/h_only_arrangement_adapter_intake_v001.json",
+    "relative_moment_contract": {
+      "math": "knowledge/research_hub_20261016/symmetric_next_construction_v001.md",
+      "hub_intake": "knowledge/research_hub_20261016/symmetric_math_intake_v001.json",
+      "actual_payload_fit_config_or_invocation": false,
+      "old_sources_immutable": true,
+      "evidence": "invented laws and computational learning only; exact expected-law example distinct from empirical noisy training",
+      "next_receipt": "knowledge/method_construction_20261016/relative_moment_v001/completion_v001.json"
+    }
   },
   "literature_worker": {
     "thread_id": "01a14621-0df6-7891-be20-e0d12b38d5cd",
     "host": "local",
     "scope_spec": "coordination/research_hub_20261016/LITERATURE_WORKER.md",
     "title": "VirtualST 文献 V002：稀疏 query 采样证据",
-    "status": "V007_FROZEN_ACCEPTED_STANDBY_ALL_WRITERS_STOPPED",
+    "status": "V008_OPERATION_REPLICATION_FEASIBILITY_ACTIVE_SOURCE_METADATA_ONLY",
     "scope": [
       "literature/cross_domain_20261016/**",
       "knowledge/cross_domain_20261016/**",
@@ -111,7 +124,11 @@
     ],
     "frozen_manifest": "literature/cross_domain_20261016/packet_manifest_v001.json",
     "manifest_sha256": "1acfae08bd38ce2d3eb19b30cd0a3128ba6aa3801a5f95d7649f15a783a54ba5",
-    "active_exact_prefixes": [],
+    "active_exact_prefixes": [
+      "knowledge/cross_domain_20261016/v008_relative_moment_feasibility/",
+      "literature/cross_domain_20261016/v008_relative_moment_feasibility/",
+      "work/cross_domain_literature_20261016/v008_relative_moment_feasibility/"
+    ],
     "v001_root_aggregate_edits_allowed": false,
     "frozen_comparator_manifest": "literature/cross_domain_20261016/v002_comparators/packet_manifest.json",
     "frozen_units_manifest": "literature/cross_domain_20261016/v003_query_units/packet_manifest.json",
@@ -123,31 +140,31 @@
     "scoped_handoff_sha256": "694aeecceb1ce0e70ece43019c4522a9f94b17992e272a18b3babb108e769e0f",
     "registered_utc": "2026-10-16T19:15:19.901003+00:00",
     "frozen_sparse_query_manifest": "literature/cross_domain_20261016/v005_conditional_allocation/packet_manifest.json",
-    "new_scope": "Primary methods/moment query comparisons and HEST metadata-only independent-field feasibility; no dataset download or actual payload.",
+    "new_scope": "Bounded original-source operation/program and independent-field/evaluator-nuisance feasibility for the completed relative-moment target; no dataset payload, model, fit or canonical writes.",
     "frozen_arrangement_manifest": "literature/cross_domain_20261016/v006_h_only_arrangement/packet_manifest.json",
     "arrangement_hub_intake": "knowledge/research_hub_20261016/arrangement_literature_intake_v001.json",
     "frozen_identity_manifest": "literature/cross_domain_20261016/v007_her2st_identity/packet_manifest.json",
     "identity_hub_intake": "knowledge/research_hub_20261016/her2st_identity_intake_v007.json"
   },
   "central_hub": {
-    "thread_id": "01a1471a-127c-76d2-b149-845da59a931f",
+    "thread_id": "01a14784-1d93-74f1-9b5a-ac318438db72",
     "host": "local",
     "scope_spec": "coordination/research_hub_20261016/HUB_BOOTSTRAP.md",
     "canonical_ownership": "SOLE_SUCCESSOR_AFTER_EXPLICIT_PREDECESSOR_ACK",
-    "title": "VirtualST 项目中枢 V005：RNA 自适应实测接续",
+    "title": "VirtualST 项目中枢 V006：对称关联方法构造",
     "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_REGISTRATION_ACK",
     "accepted_utc": "2026-10-16T17:45:55.065122+00:00",
     "decision": "D181",
-    "latest_decision": "D206",
-    "continuation_receipt": "manifests/continuation_20261017_hub_v004.json",
-    "predecessor_thread_id": "01a146b5-10ea-79d2-9910-eb87c35f02d4",
+    "latest_decision": "D207",
+    "continuation_receipt": "manifests/continuation_20261017_hub_v005.json",
+    "predecessor_thread_id": "01a1471a-127c-76d2-b149-845da59a931f",
     "predecessor_canonical_writes": "STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
     "actual_run_ownership": {
       "release": "manifests/query_pilot_development_20261017_release_v001.json",
       "output_dir": "work/method_construction_20261016/query_pilot_v001/actual_run01",
       "status": "NUMERICAL_COMPLETE_INDEPENDENTLY_VERIFIED_CLI_EXIT1_PRESERVED"
     },
-    "registered_utc": "2026-10-16T23:46:38.148484+00:00",
+    "registered_utc": "2026-10-17T01:48:15.225922+00:00",
     "actual_sampling_run_ownership": {
       "release": "manifests/query_sampling_development_20261017_release_v001.json",
       "config_sha256": "4ba3ed3265a68d712552d1b531e5e303edd7c4561b33dda8668bc05645fa6263",
@@ -353,23 +370,23 @@
       "status": "FROZEN34PINS_SOURCE_CONTRACT_ACCEPTED"
     }
   ],
-  "last_hub_reconciled_utc": "2026-10-17T01:37:54.140365+00:00",
+  "last_hub_reconciled_utc": "2026-10-17T01:52:25.458508+00:00",
   "latest_private_sync": {
-    "schema": "virtualst.private_sync.v013",
-    "created_utc": "2026-10-17T01:08:12.254082+00:00",
+    "schema": "virtualst.private_sync.v014",
+    "created_utc": "2026-10-17T01:39:22.914846+00:00",
     "status": "VERIFIED_EXACT_COMMIT_TREE_VIA_GIT_DATABASE_API",
     "repository": "fsy2004/VirtualST_Methods",
     "private": true,
-    "commit": "217b1924a3a5ecd94fabf9bfc7810f7c79e11a3e",
-    "tree": "6884e9cf341a948c06a51f20b7f8b91d2c9d75fc",
-    "parent": "c373af15bda03474a98d12740ef390d114001c4b",
-    "file_count": 54,
-    "working_payload_bytes": 1743343,
-    "new_unique_blobs_verified": 54,
+    "commit": "dfb7ae15a1a428895301282afb3465bc2a6e7ec0",
+    "tree": "4596f3d2391d1501350eecf40db2e1b018e65621",
+    "parent": "217b1924a3a5ecd94fabf9bfc7810f7c79e11a3e",
+    "file_count": 12,
+    "working_payload_bytes": 607838,
+    "new_unique_blobs_verified": 12,
     "transport": "Exact Git Database objects + forcefalse fast-forward ref; prior HTTPS reset history retained in v008",
     "source": "All uploaded payloads read from immutable local commit objects; active worktree excluded",
-    "remote_tip": "217b1924a3a5ecd94fabf9bfc7810f7c79e11a3e",
-    "remote_tree": "6884e9cf341a948c06a51f20b7f8b91d2c9d75fc",
+    "remote_tip": "dfb7ae15a1a428895301282afb3465bc2a6e7ec0",
+    "remote_tree": "4596f3d2391d1501350eecf40db2e1b018e65621",
     "force": false
   },
   "hub_role_history": [
@@ -400,6 +417,13 @@
       "status": "STOPPED_CANONICAL_INDEX_GIT_AFTER_THIS_FINAL_REGISTRATION",
       "replaced_by": "01a1471a-127c-76d2-b149-845da59a931f",
       "receipt": "manifests/continuation_20261017_hub_v004.json"
+    },
+    {
+      "thread_id": "01a1471a-127c-76d2-b149-845da59a931f",
+      "role": "central_hub",
+      "status": "STOPPED_CANONICAL_INDEX_GIT_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
+      "replaced_by": "01a14784-1d93-74f1-9b5a-ac318438db72",
+      "receipt": "manifests/continuation_20261017_hub_v005.json"
     }
   ],
   "continuing_user_authority_20261017": {
@@ -414,13 +438,14 @@
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST 方法研究",
     "kind": "custom_sidebar_section",
-    "verified_items": 31,
+    "verified_items": 32,
     "saved_local_project_registered": false,
     "literature_v002_membership_verified": true,
     "hub_v003_membership_verified": true,
     "hub_v004_membership_verified": true,
     "method_v010_membership_verified": true,
-    "hub_v005_membership_verified": true
+    "hub_v005_membership_verified": true,
+    "hub_v006_membership_verified": true
   },
   "literature_role_history": [
     {
@@ -559,22 +584,44 @@
     },
     "/root/symmetric_next_construction": {
       "requested_model": "gpt-6-astra/ultra",
-      "status": "ACTIVE_KEY_NEW_OBJECT_CONSTRUCTION_SOURCE_ONLY",
+      "status": "COMPLETE_STOPPED",
       "scope": [
         "knowledge/research_hub_20261016/symmetric_next_construction_v001.md",
         "knowledge/research_hub_20261016/symmetric_next_construction_v001.json"
       ],
       "actual_payload_or_fit_or_run": false,
-      "basis": "11thfieldfailsdirectALL4; directonly.6999percentmixedgainvsfixed.5null. Repairusefulestimand/learningmechanism, nohyperparameterrescue."
+      "basis": "11thfieldfailsdirectALL4; directonly.6999percentmixedgainvsfixed.5null. Repairusefulestimand/learningmechanism, nohyperparameterrescue.",
+      "artifact_pins": [
+        {
+          "path": "knowledge/research_hub_20261016/symmetric_next_construction_v001.md",
+          "bytes": 34917,
+          "sha256": "9ca0ba104d7bb7333695de6f1ffe7dfab72820783528789e877e807e3c0922ed"
+        },
+        {
+          "path": "knowledge/research_hub_20261016/symmetric_next_construction_v001.json",
+          "bytes": 13570,
+          "sha256": "2432c28a98e21822ae94c95ea0a89bbb7ee8fc475378d0800e87f6bb8525535b"
+        }
+      ],
+      "review_status": "MATH_COMPLETE_STOPPED_PENDING_SUCCESSOR_FULL_INTAKE_NOT_SELECTED"
+    },
+    "/root/original_moment_source_check": {
+      "requested_model": "gpt-6.1-sol/ultra",
+      "status": "COMPLETE_STOPPED_READ_ONLY",
+      "files_owned": [],
+      "completion": "knowledge/research_hub_20261016/symmetric_math_intake_v001.json"
     }
   },
   "pending_hub_continuation": {
     "event": "HUB_V005_20261017_OBSERVED_AUTOMATIC_COMPACTION",
     "receipt": "manifests/continuation_20261017_hub_v005.json",
-    "child_created": false,
+    "child_created": true,
     "predecessor": "01a1471a-127c-76d2-b149-845da59a931f",
-    "status": "PREPARED_VERIFIED_NO_CHILD_YET",
-    "scientific_job_pending": false
+    "status": "READY_REGISTERED_PREDECESSOR_FINAL_WRITES_COMPLETE",
+    "scientific_job_pending": false,
+    "ready_child_thread": "01a14784-1d93-74f1-9b5a-ac318438db72",
+    "registered_utc": "2026-10-17T01:48:15.225922+00:00",
+    "critical_math_status": "COMPLETE_STOPPED"
   },
   "method_role_history": [
     {

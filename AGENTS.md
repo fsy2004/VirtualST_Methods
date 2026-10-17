@@ -1,6 +1,6 @@
 # VirtualST operating rules
 
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a1471a-127c-76d2-b149-845da59a931f under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a14784-1d93-74f1-9b5a-ac318438db72 under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
 
 ## Recover the mainline
 
@@ -226,3 +226,12 @@ invented pipeline/checker roundtrip; STATE/actual receipts govern invocation.
 V007 resolves within-study reported patient labels/filechain, while clinical
 workbook letters conflictF-H. Use the identityintake before clinical annotation;
 keep knownSTNet aliases grouped and all8 cases adaptive. No oldresult rewrite.
+
+D206 NEWactual HUB_V005 transfer complete: ready solehub 01a14784-1d93-74f1-9b5a-ac318438db72;
+predecessor 01a1471a-127c-76d2-b149-845da59a931f canonical/index/Git STOPPED after final
+registration. Existing METHODV010/literatureV002 IDs preserved,32sidebaritems and
+childmembership verified. Both scientific jobs terminal/verified; no reinvocation.
+Critical symmetric_next_construction_v001 two-file packet COMPLETE_STOPPED/pinned;
+successor's next step is full mathematical intake then minimal NEWsource/known-law
+discriminator. Follow manifests/continuation_20261017_hub_v005.json; old events do
+not create another successor. Final scientificmainline remains user-owned.

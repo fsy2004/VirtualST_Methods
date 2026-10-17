@@ -2599,3 +2599,36 @@ Existing METHODV010/literatureV002 preserved. Criticalmath ACTIVEtwo-file scope 
 exclusive until explicit STOP; successor READ_ONLY until finalreadyID registration
 and predecessor ACK/STOP. Same D186 authority, bothroutes, failureledger and next
 construction preserved. Current savedprojects have no matching sole repository.
+
+D206 HUB_V005 finalregistration: exactlyone ready successor 01a14784-1d93-74f1-9b5a-ac318438db72
+(VirtualST 项目中枢 V006：对称关联方法构造) createdroutine6.1-sol/ultra, same sole repo,
+no matching savedlocalproject. Existing customsection32items and childmembership
+verified. Predecessor 01a1471a-127c-76d2-b149-845da59a931f canonical/index/Git STOPPED
+after thisregistration/explicitACK. METHODV010/literatureV002 preserved. Critical
+mathdelegate explicit COMPLETE_STOPPED/twofilepins verified; fullconstruction
+intake remains successor work, not selected scientificmainline or empiricalgain.
+Lastprivate syncdfb7ae15a1a428895301282afb3465bc2a6e7ec0/tree4596f3d2391d1501350eecf40db2e1b018e65621,
+12files607838B exactAPIverified. This finalregistration/math may remain locally
+dirty for successor inspected sync. Eleventhactual terminal/primaryFAIL/nullmixed
+and global11calls56objects1940AdamW preserved; no numericaljob/retry/changedoutcome.
+
+
+## D207 / 2026-10-17 / V006 full math intake; construct relative-moment learner
+
+Explicit predecessor finalSTOP ACK accepted. Actualready hub
+01a14784-1d93-74f1-9b5a-ac318438db72 verified all17transferpins, read the entire
+600-line symmetric construction and same-stem JSON; criticalworker/algebra child
+COMPLETE_STOPPED. Intake symmetric_math_intake_v001.json records source boundaries.
+Original Eq4-7 read-only recheck confirms full conditional mark tables retain
+symmetric association; Sec3.1/3.3 clarify Eq7's literal indicator-product ambiguity.
+No independent-product or finite-profile inference theorem is imported.
+
+Existing METHODV010 is dispatched only NEW relative_moment_v001 source/test/
+knowledge/work prefixes for full-mark contracts, frozen crossfit population pair
+margins, positive balancing/exact implicit gradient, centered H-only D/S,
+direct/constant/null controls and no-pickle state. Known-law learning comes before
+any real config; preserve finite wrong-margin bias and empirical rank-one collapse.
+No actual payload/scientificfit/release or final scientific mainline selected.
+All previous11scientificcalls/56objects/1940AdamW and failedscreen remain unchanged.
+Both capabilityroutes remain open; a concrete useful operation, replication model
+and held evaluator must precede a later real discriminator. D186 continues.

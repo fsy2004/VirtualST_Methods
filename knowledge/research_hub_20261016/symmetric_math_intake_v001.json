@@ -1,0 +1,49 @@
+{
+  "schema": "virtualst.symmetric_math_intake.v001",
+  "created_utc": "2026-10-17T01:50:46.723659+00:00",
+  "status": "FULL_MATH_INTAKE_ACCEPTED_FOR_CONSTRUCTED_SOURCE_ONLY",
+  "hub_thread": "01a14784-1d93-74f1-9b5a-ac318438db72",
+  "transfer_pins_verified": 17,
+  "full_markdown_lines_read": 600,
+  "source_packet_pins": [
+    {
+      "path": "knowledge/research_hub_20261016/symmetric_next_construction_v001.md",
+      "bytes": 34917,
+      "sha256": "9ca0ba104d7bb7333695de6f1ffe7dfab72820783528789e877e807e3c0922ed"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/symmetric_next_construction_v001.json",
+      "bytes": 13570,
+      "sha256": "2432c28a98e21822ae94c95ea0a89bbb7ee8fc475378d0800e87f6bb8525535b"
+    }
+  ],
+  "objects": {
+    "target": "D=C log(M) C and fixed balanced program w^T D v",
+    "observation": "fixed separable factors outside moments; queried cross-support conditional technical covariance zero",
+    "nuisance": "population pair-moment margins, cross-fitted on independent fields or an explicit dependence model; frozen before association fitting",
+    "score": "raw full-table product CE, fixed source/section/edge weights; zero products retain mass",
+    "gradient": "P-weighted nuisance projection by gauge-fixed adjoint solve; fail closed on unresolved balance/solve",
+    "deployment": "H-only centered kernel D/S; margins/counts/nuisance models kept outside deployment state"
+  },
+  "accepted_boundaries": [
+    "local first-order nuisance orthogonality only",
+    "finite wrong-margin second-order bias retained",
+    "empirical per-edge margins collapse rank-one products",
+    "balanced auxiliary P tables need not form a globally coherent count law",
+    "positive relevant population cells and independent replication/shared-law assumptions explicit",
+    "no old-result rescue, scientific efficacy, real fit, config release or final mainline selection"
+  ],
+  "original_source_check": {
+    "agent": "/root/original_moment_source_check",
+    "status": "COMPLETE_STOPPED_READ_ONLY",
+    "source": "arxiv2012.02155v2 cached layout",
+    "sha256": "c4b28176f93c596970fbce05978bbf58f798325f2535e6d38513bac3e37cd732",
+    "locators": "Sec2.3/Eq4-5 pp5-6 lines204-249; Eq6 pp6 lines265-277; Sec3.1 lines329-350; Sec3.3 lines435-467; Sec6 lines1551-1558",
+    "Eq7_boundary": "Literal indicator-times-probability product has a printing ambiguity; use restricted-pair sum of log p, consistent with Sec3.1 gradient and Sec3.3 pair set.",
+    "statistical_boundary": "No independent-product law, finite profile immunity, patient replication count or CI theorem transfers."
+  },
+  "next": "Existing METHODV010 owns new relative_moment_v001 namespace; complete constructed-only core and fixed known-law discriminator, no actual payload/config/fit.",
+  "scientific_calls_added": 0,
+  "scientific_fits_added": 0,
+  "backup": "work/research_hub_20261016/pre_D207_symmetric_intake_v001"
+}

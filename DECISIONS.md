@@ -3302,3 +3302,15 @@ D237 / HUB V012 / 2026-10-17T16:52:25.475353+00:00: NEW fusion card36ce1d6f/sour
 ## D238 / 2026-10-18 / First fusion actual screen fails, independently verified
 
 D238 / HUB V012 / 2026-10-17T17:14:50.901007+00:00: First actual fusion micro COMPLETE/independently saved-verified. Fixed primary -7.8469795431% BELOW_MINIMUM; E1+8.726%,F1-13.224%,G2-13.253%,H1-13.636%.27time-capped fits/3states/12pred/4once-heldreads;679attempted=executed,672committed; finalupdates31/19/8; gamma0/0/.1. Supervisor1233.086s PASS, all caps respected; owned10990/10991 terminal. Result knowledge/research_hub_20261016/fusion_actual_result_v001.json. No retry/cap rescue/broader validation. Next changed training/representation/selection construction from saved evidence; finalmainline unfrozen.
+
+## D239 / 2026-10-18 / Continue substantial fused-training reconstruction
+
+D239 / HUB V012 / 2026-10-18T01:59:29.383434+00:00: User continues substantial method reconstruction after D238. Saved-JSON diagnosis6.1-sol/ultra and critical new-math6-astra/ultra active in disjoint two-file scopes; method/literature source roles remain stopped. ONE invented shape profile3forward/backwards/0optimizer/0scientific calls completed; direct/ref/joint total .843/1.687/3.269s on localCPU, not a server speed claim. Original variable-projection/PCGrad/Bloop mechanisms read with assumptions. New construction/source/real card pending; old fusion run remains closed.
+
+## D240 / 2026-10-18 / Native positive-quadratic projection implementation
+
+D240 / HUB V012 / 2026-10-18T02:23:08.972559+00:00: Complete native quadratic mean projection accepted for NEW implementation (native_psd_math_intake_v001.json). METHODV014 active only native_psd_v001 fourprefixes EXCLUDING root psd_solver.py/test; root corev002 STOPPED/5currentchecksPASS with compact operator/normalizer. Oldfusioncard/results immutable. Critical math+saved diagnosis STOPPED; LITV003 NEWv013PSDoriginals active. Root owns NEW4arm36fit pipeline/card/server; no NEWscientific invocation. Next complete implementation/constructed integration, finite prospective source/card freeze and actual discriminator under continuing D234.
+
+## D241 / 2026-10-18 / Native PSD final-source production integration accepted
+
+D241 / HUB V012 / 2026-10-18T02:54:51.562532+00:00: NEWnative_psd_v001 source accepted after14current+13closure+21evidence exactpins and FINALproductionliteral36fits/4reload/16pred4truth/5panelsPASS. Firstcompletefixture retained for checkercohort-gate failure; modeonlyrepair has3affectedchecksPASS, actualgate strict. Allmethod/checker/literature writers STOPPED. No newactualscience yet. Sourceintake native_psd_source_intake_v001.json; next exactprivate sync/NEWfinite4armcard/oneactualrun/savedverify underD234.

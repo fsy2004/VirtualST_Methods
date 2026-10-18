@@ -1,0 +1,81 @@
+{
+  "schema": "virtualst.literature.completion.v013",
+  "created_utc": "2026-10-18T02:23:17.593160+00:00",
+  "status": "COMPLETE_STOPPED",
+  "owner": "01a147d4-99c8-7851-8ae1-423eb625113d",
+  "hub_at_completion": "01a14ab8-1a8f-7990-ba75-9ca31abfd19f",
+  "authority": "D239",
+  "scopes": [
+    "knowledge/cross_domain_20261016/v013_native_psd/",
+    "literature/cross_domain_20261016/v013_native_psd/",
+    "work/cross_domain_literature_20261016/v013_native_psd/"
+  ],
+  "all_owned_writers_helpers_download_extract_render_processes_stopped_after_this_receipt": true,
+  "delegates": [
+    {
+      "agent": "/root/v013_positive_model",
+      "status": "COMPLETE_STOPPED",
+      "children": [],
+      "requested_model": "gpt-6.1-sol/ultra"
+    },
+    {
+      "agent": "/root/v013_factorization",
+      "status": "COMPLETE_STOPPED",
+      "children": [],
+      "requested_model": "gpt-6.1-sol/ultra"
+    },
+    {
+      "agent": "/root/v013_profile",
+      "status": "COMPLETE_STOPPED",
+      "children": [],
+      "requested_model": "gpt-6.1-sol/ultra"
+    }
+  ],
+  "active_children": [],
+  "focal_original_studies": 4,
+  "main": {
+    "path": "knowledge/cross_domain_20261016/v013_native_psd/native_psd_transfer.md",
+    "bytes": 9610,
+    "sha256": "d7635f6521424efa60b3c516a2830cbd898fae75618935ffe61a495a207fa7bc"
+  },
+  "sources": {
+    "path": "literature/cross_domain_20261016/v013_native_psd/sources.jsonl",
+    "bytes": 29110,
+    "sha256": "a1e6477dff7a69237e67809ec3ced506a7761fb3560e036cb77fbffcd0b6d3a2"
+  },
+  "manifest": {
+    "path": "literature/cross_domain_20261016/v013_native_psd/packet_manifest.json",
+    "bytes": 3015,
+    "sha256": "9cf53a1d84070c2f19e3b13268932d49a4742402696c9ba63d3d9176931fecc3"
+  },
+  "qa": {
+    "path": "literature/cross_domain_20261016/v013_native_psd/qa_v013.json",
+    "bytes": 4280,
+    "sha256": "52eb4f65d509e15e4bcd7dde316515447ba2d1445c20ed6cb4c047423e640d45"
+  },
+  "file_count": 12,
+  "bytes_total": 113320,
+  "source_limits": [
+    "Selected original equations/proofs not complete results audits",
+    "Nonnegative not strict positive",
+    "Convexity/certificates fixedfeatures only; no global end-to-end or heldutility guarantee",
+    "Source paper Frobenius coefficient normalization mismatch",
+    "2010 journal/preprint identity separated",
+    "Profilev1 landing2016/servedPDF2022 explicitly recorded",
+    "Numerical residual/gap certificate not executed here"
+  ],
+  "operations": {
+    "author_or_model_code_import_execution": false,
+    "solver_numerical_tests_fits_science_runs": 0,
+    "actual_biological_data_pixels_features_weights_outcomes_credentials_read": false,
+    "rental_server_GPU_installs": 0,
+    "public_small_original_paper_metadata_only": true,
+    "large_data_model_downloads": false,
+    "canonical_shared_index_registry_Git_writes": false,
+    "old_frozen_files_rewritten": false,
+    "new_app_chats": false,
+    "external_contact": false
+  },
+  "no_new_threshold_rank_seed_cap_or_source_release_by_literature": true,
+  "next": "Report exact paths/hashes to actual registered hub then STANDBY; no new source queue"
+}

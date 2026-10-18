@@ -1,0 +1,37 @@
+{
+  "schema": "virtualst.root_psd_core.v001",
+  "status": "COMPLETE_STOPPED_PENDING_INTEGRATION",
+  "source_pins": [
+    {
+      "path": "src/virtualst/native_psd_v001/psd_solver.py",
+      "bytes": 9040,
+      "sha256": "240f1e95f3c0e1b3cc56eab817e2cb700ea935697dcb11517c914896e9e9829e"
+    },
+    {
+      "path": "tests/native_psd_v001/test_psd_solver.py",
+      "bytes": 3538,
+      "sha256": "d60923e42b67ff446e9d85c1e060c871f689b098241e6e9fd2c890632668a820"
+    }
+  ],
+  "checks": {
+    "tests": 4,
+    "status": "PASS",
+    "unittest_seconds": 0.17,
+    "including_imports_seconds": 7.2382737
+  },
+  "retained_failure": "work/research_hub_20261016/native_psd_core_v001/run01/failure.json",
+  "correction": "Original missing-value accuracy check requested element tolerance tighter than its head-gap bound implied. Tightened constructed solve gap from1e-12to1e-14; solver source unchanged for that correction.",
+  "mathematics": "Positive per-gene ridge with PSD-matrix linear penalty; spectral proximal updates, monotone restart, global conditional head gap upper bound from subgradient/strong convexity. Not an outer representation/global scientific optimum.",
+  "constructed_solver_calls": "4 original checks +1 failing-case diagnosis +4 final checks; no neural or actual-data fits",
+  "root_writer": "STOPPED for integration, pending concrete repair only",
+  "scientific_calls": 0,
+  "neural_fits": 0,
+  "torch_optimizer_calls": 0,
+  "constructed_convex_solver_invocations": {
+    "total": 10,
+    "completed": 9,
+    "rejected_input": 1,
+    "basis": "Original4test methods each reached1solve before the missing-value assertion failed;1diagnosis solve;final4methods reached5solves including1expected input rejection.",
+    "aggregate_iterations": "UNKNOWN_not_retained_across_all_test_fixtures"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "virtualst.native_psd.checker_scope_repair.v002",
+  "created_utc": "2026-10-18T02:54:51.562532+00:00",
+  "status": "ACCEPTED_FINAL_SOURCE",
+  "source_pins": [
+    {
+      "path": "tools/research_hub_20261016/verify_native_psd_v001.py",
+      "bytes": 61933,
+      "sha256": "d364d69c30d6769f1af0c2013fcba5b4e393666ede00d57aabe9c465337a0e4d"
+    },
+    {
+      "path": "tests/research_hub_20261016/native_psd_verifier_v001/test_saved_checker.py",
+      "bytes": 29368,
+      "sha256": "6cea0d3b890273ff686ee78a2a94e2931ba92d16af2f40583810ec6e30fb53d7"
+    }
+  ],
+  "supersedes_completion": {
+    "path": "knowledge/research_hub_20261016/native_psd_checker_completion_v001.json",
+    "bytes": 6765,
+    "sha256": "ddfef2cbede8b00f2917cc62898e23fba4d2433e711c7bb1667182ab25bef233"
+  },
+  "concrete_defect": "Constructed production output with explicitly invented cohort was rejected by unconditional actual-HER2ST cohort gate.",
+  "repair": "Mode-specific scope helper; actual cohort remains strict, constructed also accepts explicitly invented fixture cohort. Other case/support/claims gates unchanged.",
+  "checks": {
+    "affected_scope_checks": 3,
+    "status": "PASS",
+    "seconds_including_imports": 1.6369326
+  },
+  "version_qualification": "Prior20checkerchecks and directinventedCLI remain historical pre-scope-repair. Final3affectedscopechecks+FINAL completeproductionliteral36fits/4reloads/16pred4truth PASS qualify currentsource.",
+  "retained_failure": "work/research_hub_20261016/native_psd_literal_v001/literal_roundtrip01/checker_scope_failure/",
+  "final_production_literal": {
+    "path": "work/research_hub_20261016/native_psd_literal_v001/literal_roundtrip02/verification.json",
+    "bytes": 3964,
+    "sha256": "b2ea66a882bcf529da097073b0764547cb23863d1c9d60f5cb63f8aa27786d29"
+  },
+  "scientific_calls": 0
+}

@@ -1,3 +1,7 @@
+# D240 active implementation frontier
+
+Native PSD mathematical/source contract accepted; rootcorev0025currentchecks PASS; METHODremainingNEWscope active, root4armrunner/literal/checker integration pending. No newactualcard/job yet. Current PLAN8.03 and STATE/HANDOFF supersede historical status below; firstfusion failed and remains closed.
+
 # T8 - Accepted fusion and finite native screens
 
 Status: FUSION_NATIVE_V001_COMPLETE_VERIFIED_BELOW_MINIMUM / D238 / PLAN8.01.

@@ -511,3 +511,10 @@ tests/research_hub_20261016/fusion_native_v001/** -text
 tools/research_hub_20261016/deploy_fusion_delta_v001.py -text
 tools/research_hub_20261016/launch_fusion_native_v001.py -text
 tools/research_hub_20261016/intake_fusion_saved_v001.py -text
+
+# D241 exact native PSD source and independent saved-checker pins.
+src/virtualst/native_psd_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+tests/native_psd_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+tests/research_hub_20261016/native_psd_verifier_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+tools/research_hub_20261016/run_native_psd_v001.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+tools/research_hub_20261016/verify_native_psd_v001.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version8.01 / 2026-10-18 / D238. D211 whole-project reanchor retained.
+Version8.04 / 2026-10-18 / D241. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
 Current hub V012 01a14ab8-1a8f-7990-ba75-9ca31abfd19f; predecessor shared/Git/server writes STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
@@ -47,6 +47,10 @@ Do not rescue old candidates with more steps/rank/data/caps or rewrite old outco
 Correct a concrete issue in a NEW version and charge all fitting work.
 
 ## L2 — Accepted fusion development direction / D234
+
+D240 current construction replaces the failed softplus/joint training with Native quadratic mean projection: m=epsilon+zTQz,QPSD, exact native C/t/u statistics, convex anchored raw-MSE head, conditional-gap profiled adapter and fixed-H bounded fitting-reference coordinate. Deterministic .8on/.2off risk; no joint auxiliary in this next mean study. Complete math fusion_next_construction_v002.md; root intake native_psd_math_intake_v001.json; source contract NATIVE_PSD_SOURCE_SLICE_v001.md. METHODV014 implements NEWnative_psd_v001, excluding root core. Root prepares4arms (softplusdirect primary; PSDdirect/profile; PSDreference/profile candidate; same-forwardPSDreference/factorBP),2controls/4LOPO+final=36fits ifcomplete. Actual caps/card await necessary constructed runtime/source integration; no extra human stage gate. This is development, not finalmainline selection.
+
+### Preserved first-fusion construction / D234-D238
 
 User now explicitly authorizes proceeding with selective A/B/C/D fusion, supplied-
 server validation and primary literature/theory work. Final scientific claims and
@@ -147,6 +151,12 @@ three-arm cards; future changed studies require their own prospective contracts;
 Same8HER2ST cases are adaptive engineering material, not fresh confirmation.
 
 ## L3 — Current D234 queue; retained D230 evidence snapshot
+
+D241 current: final NEWnative_psd_v001/4armrunner/checker source accepted after exactpins and finalproductionliteral36/4/16/4PASS. AllsourcewritersSTOPPED. Sourceintake native_psd_source_intake_v001.json. NEXT inspectedprivate sync, newprospectivefiniteactualcard/run, saved-onlycheck/report. No actualPSD invocationyet.
+
+D240 current queue: finish NEWsource and bounded originalPSD/proximal/profile intake; root independent complete invented runner/checker roundtrip; inspect/private-sync finalsource; freeze NEWfinite4arm card and run necessary actual discriminator; saved-only verification and allcase/cost report. No oldcap/rank/data rescue or oldcard retry. All initial SOURCE/rootcore work is constructed/non-scientific.
+
+D239 current: user continues. Derive a substantial changed training/estimator mechanism from saved curves and ONE invented-shape computational profile, read original theory, then implement NEW source and essential discriminator before a NEW finite actual card. Root source reading fusion_solver_source_read_v002.json; critical next construction and saved diagnosis v002 are pending disjoint helper outputs. No new scientific fit/invocation yet.
 
 D238 actual status: first fusion card36ce1d6f/source47d17c6c COMPLETE/independently saved-verified, primary -7.8469795431% BELOW_MINIMUM. All27 fits time-capped; final direct/reference/full commits31/19/8, gamma0/0/.1. No process remains and this card/output is closed. Result fusion_actual_result_v001.json; interpretation fusion_interpretation_v001.md. Next substantial changed training/representation/selection construction from saved cost/curve evidence, before any NEW prospective scientific card. No cap/step/rank/seed rescue or broad validation of this failed version; final scientific mainline remains user-owned.
 

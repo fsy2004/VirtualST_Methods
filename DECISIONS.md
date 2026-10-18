@@ -3314,3 +3314,16 @@ D240 / HUB V012 / 2026-10-18T02:23:08.972559+00:00: Complete native quadratic me
 ## D241 / 2026-10-18 / Native PSD final-source production integration accepted
 
 D241 / HUB V012 / 2026-10-18T02:54:51.562532+00:00: NEWnative_psd_v001 source accepted after14current+13closure+21evidence exactpins and FINALproductionliteral36fits/4reload/16pred4truth/5panelsPASS. Firstcompletefixture retained for checkercohort-gate failure; modeonlyrepair has3affectedchecksPASS, actualgate strict. Allmethod/checker/literature writers STOPPED. No newactualscience yet. Sourceintake native_psd_source_intake_v001.json; next exactprivate sync/NEWfinite4armcard/oneactualrun/savedverify underD234.
+
+## D242 / 2026-10-18 / First finite native PSD actual invocation
+
+D242 / HUB V012 / 2026-10-18T03:01:13.284579+00:00: NEWnativePSD card5287346c/source202b1445,216local/server pins exact, sourcecommit/privatee68acbb verified. Invoked ONCE supervisor26430/child26431 RUNNING; sourcefrozen, no retry. Output work/research_hub_20261016/native_psd_server_v001/run01/output on same taskexport.4arms/36plannedfits,45sfit/2400scontroller/8GiBRSS/4GiBGPU/1thread unchanged.8pureH caches copied, no newpixels/base; all16predictions must precede4onceheldRNA. No outcome yet. Follow existingownedprocess; nextsavedchecker and independent savedarithmetic.
+
+
+## D243 / 2026-10-18 / Native PSD actual screen fails, independently verified
+
+D243 / HUB V012 / 2026-10-18T03:32:31.794006+00:00: NativePSD card5287346c/source202b1445 COMPLETE/independently saved-verified; fixed primary -19.8058183886% BELOW_MINIMUM, case gains E1-21.748/F1-49.913/G2-14.210/H1+6.648%.36fits/4states/16pred4once-heldreads; supervisorPASS1499.104s/RSS2113511424B. Adam557attempt=executed/547commit;130headcalls/20048spectral/53outeraccepted. PSDdirect explanatory+11.2975%, below20; reference-profile final0adapteraccepts, conditional head-gap.000857863. NEWchecker v0036focusedchecks+actualsavedPASS repairs countingunits only; originalFAILs/frozen216pins retained. No retry or broader validation; substantial changed construction from saved evidence next.
+
+## D244 / 2026-10-18 / Actual HUB012 continuation
+
+ONE observed ROOT automatic compaction; recover full mandate/PLAN separately and verified handoff. Count12, lastprojectreview10, next15. All jobs and helper/source writers STOPPED. Single successor replaces hub only, same sole repository, same stopped METHODV014/LITV003, continuing D234. Receipt manifests/continuation_20261018_hub_v012.json. No new scientific invocation or automatic old-result rescue.

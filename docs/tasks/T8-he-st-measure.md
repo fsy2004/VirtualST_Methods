@@ -1,3 +1,9 @@
+D243 / HUB V012 / 2026-10-18T03:32:31.794006+00:00: NativePSD card5287346c/source202b1445 COMPLETE/independently saved-verified; fixed primary -19.8058183886% BELOW_MINIMUM, case gains E1-21.748/F1-49.913/G2-14.210/H1+6.648%.36fits/4states/16pred4once-heldreads; supervisorPASS1499.104s/RSS2113511424B. Adam557attempt=executed/547commit;130headcalls/20048spectral/53outeraccepted. PSDdirect explanatory+11.2975%, below20; reference-profile final0adapteraccepts, conditional head-gap.000857863. NEWchecker v0036focusedchecks+actualsavedPASS repairs countingunits only; originalFAILs/frozen216pins retained. No retry or broader validation; substantial changed construction from saved evidence next.
+
+Current STATE/HANDOFF and PLAN8.06 govern. All scientificjobs terminal; NEW source/fitting requires its own changed construction and prospective finite card.
+
+## Historical task snapshots
+
 # D240 active implementation frontier
 
 Native PSD mathematical/source contract accepted; rootcorev0025currentchecks PASS; METHODremainingNEWscope active, root4armrunner/literal/checker integration pending. No newactualcard/job yet. Current PLAN8.03 and STATE/HANDOFF supersede historical status below; firstfusion failed and remains closed.

@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version8.04 / 2026-10-18 / D241. D211 whole-project reanchor retained.
+Version8.06 / 2026-10-18 / D243. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
 Current hub V012 01a14ab8-1a8f-7990-ba75-9ca31abfd19f; predecessor shared/Git/server writes STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
@@ -151,6 +151,12 @@ three-arm cards; future changed studies require their own prospective contracts;
 Same8HER2ST cases are adaptive engineering material, not fresh confirmation.
 
 ## L3 — Current D234 queue; retained D230 evidence snapshot
+
+D243 / HUB V012 / 2026-10-18T03:32:31.794006+00:00: NativePSD card5287346c/source202b1445 COMPLETE/independently saved-verified; fixed primary -19.8058183886% BELOW_MINIMUM, case gains E1-21.748/F1-49.913/G2-14.210/H1+6.648%.36fits/4states/16pred4once-heldreads; supervisorPASS1499.104s/RSS2113511424B. Adam557attempt=executed/547commit;130headcalls/20048spectral/53outeraccepted. PSDdirect explanatory+11.2975%, below20; reference-profile final0adapteraccepts, conditional head-gap.000857863. NEWchecker v0036focusedchecks+actualsavedPASS repairs countingunits only; originalFAILs/frozen216pins retained. No retry or broader validation; substantial changed construction from saved evidence next.
+
+D244 actual HUB012 compaction: count12/review10complete/next15, one successor via manifests/continuation_20261018_hub_v012.json. All jobs/source roles STOPPED; next saved diagnosis/changed mathematical construction, no old-card retry. Handoff controls concrete ownership.
+
+D242 current: NEWnativePSD216-pin card5287346c/source202b1445 invoked ONCE, supervisor26430/child26431 RUNNING. Sourcefrozen; follow terminal/saved-only checker/arithmetic, allcase/cost report. No retry. Invocation native_psd_actual_invocation_v001.json. Previous source-only paragraphs are completed historical progression.
 
 D241 current: final NEWnative_psd_v001/4armrunner/checker source accepted after exactpins and finalproductionliteral36/4/16/4PASS. AllsourcewritersSTOPPED. Sourceintake native_psd_source_intake_v001.json. NEXT inspectedprivate sync, newprospectivefiniteactualcard/run, saved-onlycheck/report. No actualPSD invocationyet.
 

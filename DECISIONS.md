@@ -3461,3 +3461,13 @@ MethodV015 READY verified; root registration ACK releases frozen standby only. S
 
 D249 FINAL REGISTRATION / 2026-10-18T05:14:14.489556+00:00: sole hub V014 01a14d67-b5c6-7d70-a763-355327fc74dd; predecessor V013 01a14d16-3552-7963-acbc-6944bf8f66ca permanently ALL shared/index/Git/server/source STOPPED after this final identity registration. READY20126B/221209a6 verified;33 current and216legacy pins verified by readonly successor. Same METHODV015 frozenstandby/LITV004 completeSTOP. Sidebar47/membertrue. D246 counter3/next5; root13/review10/next15. No new actual card/invocation.
 
+
+## D250 / 2026-10-18 / Exact-byte private source sync and new finite transfer freeze
+
+D250 / 2026-10-18T05:22:15.898479+00:00: NativeTransfer card183ba81f/source24d1471e/sourcecommitaed26f5d79f49c6448fc8549bcc81d95cf63ff06 prospectively FROZEN_DEPLOYED_NOT_INVOKED;245sourcepins/old216unchanged. Private syncv031 exact commit/tree verified; RAW execution bytes preserved. Fourarms20wrapperfits/90s wrapper88s engine3s reserve/2400s total/RSS8GiB/GPU4GiB/1thread. Context/support seeds20261018/20261017 separate. Primary patient_meta vs contemporaneous softplus_direct: mean case-relative rawMSE strict>20minimum/30target/allcases; ERM/ridge explanatory. Same8adaptiveHER2ST, no finalmainline or independentconfirmation. Source/roles frozen. Next launch exactlyONCE underD234, seal16predictions before4once-heldRNA; follow terminal and saved-only independent verification.
+
+Server read-only inventory2026-10-18T05:19:41Z: Python3.12.5/torch distribution2.6.0; deployment static version2.6.0+cu124 matched;0active science jobs/32input file stats matched/0contentopens. Available memory410111717376B/free disk39895805952B/RTX3080Ti12288MiB with1MiBused. Archive1128793B/aa3874da, exclusive deployment247files:216identical+31new. Local metadata recording had a default-encoding UnicodeDecodeError before launch; explicit UTF8 repairs recording only. No scientific invocation or source/card change arose from this error.
+
+## D251 / 2026-10-18 / One finite NativeTransfer actual invocation
+
+D251 / 2026-10-18T05:24:07.102122+00:00: NEWNativeTransfer card183ba81f/source24d1471e invokedONCE underD234. Supervisor30511/child30514 RUNNING, newoutput work/research_hub_20261016/native_transfer_server_v001/run01/output. All245sourcepins frozen; old216unchanged, no retry. Prospective20wrapperfits/4arms/90s wrapper88s engine3s reserve/2400s total/RSS8GiB/GPU4GiB/1thread. Follow owned process to terminal, then strict savedchecker/independent array arithmetic/allcase costreport. No source/config/outcome/cap changes. Recentinvocations16/lifetimeUNKNOWN.

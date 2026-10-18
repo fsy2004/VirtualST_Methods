@@ -1,0 +1,41 @@
+{
+  "schema": "virtualst.native_transfer.actual_invocation.v001",
+  "status": "RUNNING_INVOKED_EXACTLY_ONCE",
+  "created_utc": "2026-10-18T05:24:07.102122+00:00",
+  "card_id": "183ba81fb09b702a6ed339292439f7f83b5d7c9edd568af6e5ffda15b298b5df",
+  "source_digest": "24d1471eee84c10d1c5b9dcb15c22c136a904888134be76549147a49f5f13083",
+  "source_commit": "aed26f5d79f49c6448fc8549bcc81d95cf63ff06",
+  "source_pin_count": 245,
+  "authority": "D234",
+  "launcher": {
+    "card_id": "183ba81fb09b702a6ed339292439f7f83b5d7c9edd568af6e5ffda15b298b5df",
+    "command": [
+      "/root/autodl-tmp/virtualst_native_20261017_v001/env/bin/python3.12",
+      "-B",
+      "/root/autodl-tmp/virtualst_native_20261017_v001/tools/research_hub_20261016/run_native_transfer_v001.py",
+      "supervise",
+      "--root",
+      "/root/autodl-tmp/virtualst_native_20261017_v001",
+      "--card",
+      "work/research_hub_20261016/native_transfer_server_v001/run01/prepared_card.json",
+      "--release",
+      "work/research_hub_20261016/native_transfer_server_v001/run01/owner_release.json"
+    ],
+    "created_utc": "2026-10-18T05:23:34.815601+00:00",
+    "no_retry": true,
+    "schema": "virtualst.native_transfer.launcher.v001",
+    "supervisor_pid": 30511
+  },
+  "supervisor_pid": 30511,
+  "child_pid": 30514,
+  "output_relative": "work/research_hub_20261016/native_transfer_server_v001/run01/output",
+  "scientific_invocations": 1,
+  "no_retry": true,
+  "held_RNA_access_policy": "16predictions saved/sealed before4once-only reads",
+  "prospective_fit_wrapper_calls": 20,
+  "executed_fit_wrapper_calls": "PENDING_TERMINAL_RECEIPTS",
+  "recent_invocations_before": 15,
+  "recent_invocations_after": 16,
+  "lifetime_invocations": "UNKNOWN",
+  "all_source_writers_stopped": true
+}

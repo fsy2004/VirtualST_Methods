@@ -483,7 +483,13 @@
     "adaptive_closed_solves": 1,
     "latest_h_only_complete": true,
     "latest_h_only_screen_pass": false,
-    "latest_h_only_result_manifest": "manifests/h_only_arrangement_development_20261017.json"
+    "latest_h_only_result_manifest": "manifests/h_only_arrangement_development_20261017.json",
+    "native_transfer_v001": {
+      "invocations": 1,
+      "status": "RUNNING",
+      "executed_fit_counts": "PENDING_TERMINAL_RECEIPTS"
+    },
+    "recent_invocation_count_after_native_transfer": 16
   },
   "constructed_method_checks": {
     "combined": 42,
@@ -715,21 +721,21 @@
     }
   },
   "latest_private_sync": {
-    "schema": "virtualst.private_sync.v030",
-    "created_utc": "2026-10-18T03:36:41.164155+00:00",
+    "schema": "virtualst.private_sync.v031",
+    "created_utc": "2026-10-18T05:19:53.978876+00:00",
     "status": "VERIFIED_EXACT_COMMIT_TREE_VIA_GIT_DATABASE_API",
     "repository": "fsy2004/VirtualST_Methods",
     "private": true,
-    "commit": "6cdee02dbdec9438f864cf3b6bca235bf0cb853e",
-    "tree": "20d1b386bd4debe99d5b8aeafbab161025c3777e",
-    "parent": "e68acbb9e87dc42d4986fa04a0a72ec12d316cc7",
-    "file_count": 19,
-    "working_payload_bytes": 1026812,
-    "new_unique_blobs_verified": 19,
+    "commit": "aed26f5d79f49c6448fc8549bcc81d95cf63ff06",
+    "tree": "c4104e11f6e46ce70021b280a53df6c69ed4424e",
+    "parent": "6cdee02dbdec9438f864cf3b6bca235bf0cb853e",
+    "file_count": 64,
+    "working_payload_bytes": 1590597,
+    "new_unique_blobs_verified": 64,
     "transport": "Exact Git Database objects + forcefalse fast-forward ref; prior HTTPS reset history retained in v008",
     "source": "All uploaded payloads read from immutable local commit objects; active worktree excluded",
-    "remote_tip": "6cdee02dbdec9438f864cf3b6bca235bf0cb853e",
-    "remote_tree": "20d1b386bd4debe99d5b8aeafbab161025c3777e",
+    "remote_tip": "aed26f5d79f49c6448fc8549bcc81d95cf63ff06",
+    "remote_tree": "c4104e11f6e46ce70021b280a53df6c69ed4424e",
     "force": false
   },
   "relative_feasibility_intake": "knowledge/research_hub_20261016/relative_feasibility_intake_v008.json",
@@ -1161,15 +1167,18 @@
   "hub_continuation_v012": "manifests/continuation_20261018_hub_v012.json",
   "conversation_creation_review": "coordination/research_hub_20261016/reanchor_cycle.json#conversation_creation_review",
   "current_native_transfer_v001": {
-    "status": "NEW_SOURCE_AND_INDEPENDENT_RUNNER_CHECKER_INTEGRATION_ACTIVE_NO_ACTUAL_RUN",
-    "math": "knowledge/research_hub_20261016/native_transfer_next_construction_v001.md",
-    "root_intake": "knowledge/research_hub_20261016/native_transfer_math_intake_v001.json",
-    "initialization_amendment": "knowledge/research_hub_20261016/native_transfer_initialization_amendment_v001.md",
-    "source_contract": "coordination/research_hub_20261016/NATIVE_TRANSFER_SOURCE_SLICE_v001.md",
-    "output_contract": "coordination/research_hub_20261016/NATIVE_TRANSFER_OUTPUTS_v001.md",
-    "core_completion": "knowledge/research_hub_20261016/native_transfer_core_completion_v001.json",
-    "literature_intake": "knowledge/research_hub_20261016/native_transfer_literature_intake_v001.json",
-    "new_actual_calls": 0,
-    "final_mainline_selected": false
+    "status": "RUNNING_INVOKED_ONCE_NO_RETRY",
+    "card_id": "183ba81fb09b702a6ed339292439f7f83b5d7c9edd568af6e5ffda15b298b5df",
+    "source_digest": "24d1471eee84c10d1c5b9dcb15c22c136a904888134be76549147a49f5f13083",
+    "source_commit": "aed26f5d79f49c6448fc8549bcc81d95cf63ff06",
+    "source_pin_count": 245,
+    "intake": "knowledge/research_hub_20261016/native_transfer_source_intake_v001.json",
+    "frozen_controls": "manifests/native_transfer_20261018_controls_v001.json",
+    "scientific_invocations": 1,
+    "source_write_enabled": false,
+    "output_relative": "work/research_hub_20261016/native_transfer_server_v001/run01/output",
+    "supervisor_pid": 30511,
+    "child_pid": 30514,
+    "invocation": "knowledge/research_hub_20261016/native_transfer_actual_invocation_v001.json"
   }
 }

@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version8.11 / 2026-10-18 / D249. D211 whole-project reanchor retained.
+Version8.13 / 2026-10-18 / D251. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
 Current hub V014 01a14d67-b5c6-7d70-a763-355327fc74dd; predecessorV013 ALLshared/index/Git/server/source activity STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
@@ -172,18 +172,9 @@ costs. Exact comparator/score/weights and success bands were fixed by the two fi
 three-arm cards; future changed studies require their own prospective contracts; no retrospective bar, selected-gene gain or cross-metric conversion.
 Same8HER2ST cases are adaptive engineering material, not fresh confirmation.
 
-## L3 — Current D234 queue; retained D230 evidence snapshot
+## L3 — Current one finite actual run
 
-D249 / actual HUB013 compaction: source intake ACCEPTED_CONSTRUCTED_ONLY, no new
-actual card or invocation. METHODV015 READY checked/registered frozen standby;
-LITV004 and all root helpers STOPPED. One successor is required by the actual
-compaction event, tracked in manifests/continuation_20261018_hub_v013.json. Startup
-READ_ONLY until actual-ID registration ACK. D246 APPcount3/next5 after actual creation;
-rootcompaction13/review10/next15. Next source/private sync -> NEW finite card -> one
-actual adaptive validation under D234. Preserve accepted execution bytes: Git
-core.autocrlf=true, text/eol unspecified for new source; stage without normalizing
-and compare immutable commit blob SHA256 with accepted pins. No source rerun or
-scientific rescue is needed for the administrative transfer.
+D251 / 2026-10-18T05:24:07.102122+00:00: NEWNativeTransfer card183ba81f/source24d1471e invokedONCE underD234. Supervisor30511/child30514 RUNNING, newoutput work/research_hub_20261016/native_transfer_server_v001/run01/output. All245sourcepins frozen; old216unchanged, no retry. Prospective20wrapperfits/4arms/90s wrapper88s engine3s reserve/2400s total/RSS8GiB/GPU4GiB/1thread. Follow owned process to terminal, then strict savedchecker/independent array arithmetic/allcase costreport. No source/config/outcome/cap changes. Recentinvocations16/lifetimeUNKNOWN.
 
 ### Historical progression through D248
 

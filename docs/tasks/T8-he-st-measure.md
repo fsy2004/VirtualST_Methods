@@ -1,3 +1,15 @@
+# D264 current frontier
+
+D264 / 2026-10-18T09:58:13.452001+00:00: NEW native_relation_v002 COMPLETE computationally;22NEW constructed methods PASS, body48.109s/outer62.922s, zero failures/errors/skips.23source closure/31source-test-dependency pins; all3source helpers STOPPED. Intake knowledge/research_hub_20261016/native_relation_v002/source_intake_v001.json. Query14/relation22/executed245 old pins unchanged; no old suites/scientific arrays/baseweights/server. Next sustained internal finite-patient reference-use construction under D253; actualqueueEMPTY.
+
+Earlier dated draft/pending transfer/review statements below are historical.
+
+# D263 current frontier
+
+D263 / 2026-10-18T09:48:29.895853+00:00: joint full-stack actual-source review COMPLETE root15/app5; next20/10. Intake knowledge/research_hub_20261016/project_reanchor_hub016_v001.md. Scoped v002 completion and targeted constructed checks next; D253 sustained internal construction, actualqueueEMPTY.
+
+D262 handoff below is historical; its completed ACK/review pending words do not reopen transfer.
+
 D252 / 2026-10-18T05:38:12.936880+00:00: NativeTransfer card183ba81f/source24d1471e COMPLETE/independently saved-verified, fixedprimary-2.6673857767% BELOW_MINIMUM; cases E1+23.247/F1-12.002/G2-12.345/H1-9.570%. Meta/ERM+0.556353%, meta/ridge-3.645469%.20wrappers/4states/16sealedpredictions/4once-heldreads;supervisorPASS670.108371s/RSS2104602624B.855core/109440local/850shared;200outeraccepted/backwards;softplus293attempt=executed/291commit. No retry or broader validation. Saved diagnosis and substantial changed mechanism construction next. Alljobs/source roles STOPPED; recentinvocations16/lifetimeUNKNOWN.
 
 D251 / 2026-10-18T05:24:07.102122+00:00: NEWNativeTransfer card183ba81f/source24d1471e invokedONCE underD234. Supervisor30511/child30514 RUNNING, newoutput work/research_hub_20261016/native_transfer_server_v001/run01/output. All245sourcepins frozen; old216unchanged, no retry. Prospective20wrapperfits/4arms/90s wrapper88s engine3s reserve/2400s total/RSS8GiB/GPU4GiB/1thread. Follow owned process to terminal, then strict savedchecker/independent array arithmetic/allcase costreport. No source/config/outcome/cap changes. Recentinvocations16/lifetimeUNKNOWN.
@@ -76,3 +88,9 @@ D258 completion: PMRI internal alternative and ROOT streamed moment-adjointv004 
 D259 source COMPLETE: native_relation_v00131NEWconstructed checks PASS, source/dependency/test22pins; oldCMQR14unchanged. D260 critical initial-learning math active, preserve source; no actualrun queue. PLAN10.6/HANDOFF current.
 
 D260 complete: initial-learningv005/rootintake accepted internal unimplemented correction; stronger same-probe controls pendingNEWsourcecontract. PMRI31PASS/CMQR38PASS source preserved, allhelpersSTOP, no actualqueue. PLAN10.7/current HANDOFF/private_sync_v035 receipt pointer.
+
+
+D262 / 2026-10-18T09:30:25.103309+00:00: actual V015 automatic context compaction observed. D261 NEW native_relation_v002 is an UNVALIDATED atomic draft: all7source files and4fixture/test files exist; test_model_v002.py and all3helper completion receipts are unwritten. All3helpers explicitly STOPPED, no imports/compile/tests/fits/processes. Root checkpoint knowledge/research_hub_20261016/native_relation_v002/compaction_checkpoint_hub015.json pins12draft/contract files. ONE same-repo V016 continuation is being prepared via manifests/continuation_20261018_hub_v015.json; child READ_ONLY until verified READY/final actual-ID ACK. Root count15/review10/next15 DUE; app4 before creation ->5 DUE when actual child confirmed. Finish atomic ownership transfer, then one full-stack review satisfying both triggers before new scientific/direction/source release. D253 sustained construction retained; actualqueueEMPTY.
+
+
+D262 FINAL ACTUAL-ID REGISTRATION / 2026-10-18T09:38:56.156868+00:00: READY sole hub V016 01a14e5a-806a-75e2-b222-fb7e2a82407c; predecessor V015 01a14df9-88f9-7c80-b897-792caf2ea01e permanently ALL shared/index/Git/server/source STOPPED after this registration. Exact child READY bytes/SHA verified,22critical pins and9creation canonical pins unchanged; independent295pin entries including245frozen executed source MATCH. Newv002 is UNVALIDATED atomic draft; model tests/3helper receipts and static corrections pending,0v002 imports/checks/fits. Same METHODV015 frozenstandby/LITV004 completeSTOP. Sidebar49/membertrue. Root15/review10/next15 and D246APP5/next5 are BOTH DUE: successor completes one combined full-stack actual-source review before new direction/source/science release, then resumes D261 under D253 sustained internal construction. ActualqueueEMPTY; no finalmainline chosen.

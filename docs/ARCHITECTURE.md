@@ -1,14 +1,32 @@
-# Current architecture entry / D231 / 2026-10-17
+# Current architecture entry / D264 / 2026-10-18
 
-Actual local/context token learning and selected late-image adaptation have now
-run in two finite native-count micros. The v002 transaction-proof/block-step
-correction is implemented and independently verified; its fixed primary meets
-the engineering screen, while old four-step BP has lower absolute MSE in every
-case. See STATE, the v001/v002 actual result receipts and
-knowledge/research_hub_20261016/project_reanchor_hub010_v001.md.
-User requested overall-direction discussion before further experiments. No new
-source slice, experiment or final mainline is selected. Historical architecture
-snapshots below retain their dates and do not define the current queue.
+Active construction: NEW `native_relation_v002` reuses immutable query encoder/
+input/persistence guards and PMRIv001 moments/contracts. It changes nonzero private
+fan-in relation initialization, independently fitted probe-matched direct/readout
+controls, the direct joint objective and exact v2 state inventory. The current-
+state full query/reference VJP and final code/weights transaction are retained.
+This package passed22 focused constructed methods; see the
+[source intake](../knowledge/research_hub_20261016/native_relation_v002/source_intake_v001.json).
+Internal finite-patient reference-use construction is next. This slice uses
+invented CPU inputs and has no scientific data/actual base/server release.
+
+CMQRv00138 contracts and PMRIv00131 checks remain frozen computational evidence.
+CCCT is separate unimplemented mathematics. Historical native/global/fusion/PSD/
+transfer sources and adverse/mixed outcomes stay version-pinned. The latest real
+result is NativeTransfer -2.6673857767% below minimum.
+
+Current graph: H-only local/context pixels + lawful native geometry -> selected
+late image state -> direct and image-only probes -> fitting-patient centered
+molecular relations -> patient-excluded conditional image reads -> online mean
+of complete positive native means. Compiled deployment stores fitted codes bound
+to exact final image/head weights; target RNA/optimizer/moments are excluded.
+Direct/output-only controls learn independently; active capacity/work differ.
+
+See the exact [source contract](../coordination/research_hub_20261016/NATIVE_RELATION_SOURCE_SLICE_v002.md),
+[joint review](../knowledge/research_hub_20261016/project_reanchor_hub016_v001.md),
+[PLAN](../PLAN.md) and [STATE](../STATE.md). One sole hub V016 owns integration;
+old registered workers stay stopped. No new real card is queued. Historical
+architecture snapshots below retain dates and do not define current work.
 
 ## Historical D210 architecture entry
 

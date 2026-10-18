@@ -4,7 +4,7 @@
   "created_utc": "2026-10-16T23:32:04.345168+08:00",
   "user_authority_thread": "01a144e4-c50e-7713-8be6-eea9fd8787db",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "HUB015_D260_PMRI31PASS_AND_INITIAL_LEARNING_MATH_COMPLETE_ALLSTOP_NO_REAL_QUEUE",
+  "coordination_status": "HUB016_SOURCE_V002_ACCEPTED_INTERNAL_REFERENCE_MECHANISM_CONSTRUCTION",
   "launching_thread": "01a144e4-c50e-7713-8be6-eea9fd8787db",
   "method_worker": {
     "thread_id": "01a14d5b-d9f9-77d1-b009-1565ef7d96b0",
@@ -261,24 +261,24 @@
     }
   },
   "central_hub": {
-    "thread_id": "01a14df9-88f9-7c80-b897-792caf2ea01e",
+    "thread_id": "01a14e5a-806a-75e2-b222-fb7e2a82407c",
     "host": "local",
     "scope_spec": "coordination/research_hub_20261016/HUB_BOOTSTRAP.md",
-    "canonical_ownership": "SOLE_HUB_PREDECESSOR_ALL_SHARED_INDEX_GIT_SERVER_SOURCE_STOPPED",
-    "title": "VirtualST 项目中枢 V015：原生分子查询算法构建",
+    "canonical_ownership": "SOLE_CANONICAL_OWNER_V016_AFTER_D262_ACK",
+    "title": "VirtualST 项目中枢 V016：PMRI 学习机制与全栈整合",
     "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_FINAL_IDENTITY_ACK",
-    "accepted_utc": "2026-10-18T15:54:19.490598+08:00",
+    "accepted_utc": "2026-10-18T09:38:56.156868+00:00",
     "decision": "D181",
-    "latest_decision": "D260",
-    "continuation_receipt": "manifests/continuation_20261018_hub_v014.json",
-    "predecessor_thread_id": "01a14d67-b5c6-7d70-a763-355327fc74dd",
+    "latest_decision": "D264",
+    "continuation_receipt": "manifests/continuation_20261018_hub_v015.json",
+    "predecessor_thread_id": "01a14df9-88f9-7c80-b897-792caf2ea01e",
     "predecessor_canonical_writes": "ALL_STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
     "actual_run_ownership": {
       "release": "manifests/query_pilot_development_20261017_release_v001.json",
       "output_dir": "work/method_construction_20261016/query_pilot_v001/actual_run01",
       "status": "NUMERICAL_COMPLETE_INDEPENDENTLY_VERIFIED_CLI_EXIT1_PRESERVED"
     },
-    "registered_utc": "2026-10-18T15:54:19.490598+08:00",
+    "registered_utc": "2026-10-18T09:38:56.156868+00:00",
     "actual_sampling_run_ownership": {
       "release": "manifests/query_sampling_development_20261017_release_v001.json",
       "config_sha256": "4ba3ed3265a68d712552d1b531e5e303edd7c4561b33dda8668bc05645fa6263",
@@ -500,7 +500,7 @@
       "status": "FROZEN34PINS_SOURCE_CONTRACT_ACCEPTED"
     }
   ],
-  "last_hub_reconciled_utc": "2026-10-18T15:54:19.490598+08:00",
+  "last_hub_reconciled_utc": "2026-10-18T09:38:56.156868+00:00",
   "latest_private_sync": {
     "receipt": "work/research_hub_20261016/private_sync_v035.json",
     "status": "READ_LIVE_RECEIPT_AND_GIT_FOR_ACTUAL_TIP"
@@ -600,6 +600,14 @@
       "successor_thread_id": "01a14df9-88f9-7c80-b897-792caf2ea01e",
       "receipt": "manifests/continuation_20261018_hub_v014.json",
       "registered_utc": "2026-10-18T15:54:19.490598+08:00"
+    },
+    {
+      "thread_id": "01a14df9-88f9-7c80-b897-792caf2ea01e",
+      "title": "VirtualST 项目中枢 V015：原生分子查询算法构建",
+      "status": "ALL_SHARED_INDEX_GIT_SERVER_SOURCE_STOPPED",
+      "replaced_by": "01a14e5a-806a-75e2-b222-fb7e2a82407c",
+      "decision": "D262",
+      "registered_utc": "2026-10-18T09:38:56.156868+00:00"
     }
   ],
   "continuing_user_authority_20261017": {
@@ -623,7 +631,7 @@
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST 方法研究",
     "kind": "custom_sidebar_section",
-    "verified_items": 47,
+    "verified_items": 49,
     "saved_local_project_registered": false,
     "literature_v002_membership_verified": true,
     "hub_v003_membership_verified": true,
@@ -637,9 +645,10 @@
     "method_v012_membership_verified": true,
     "hub_v008_membership_verified": true,
     "hub_v009_membership_verified": true,
-    "item_count": 47,
+    "item_count": 49,
     "child_membership_verified": true,
-    "checked_utc": "2026-10-18T13:09:32.280283+08:00"
+    "checked_utc": "2026-10-18T09:32:58.019419+00:00",
+    "hub_v016_membership_verified": true
   },
   "literature_role_history": [
     {
@@ -1320,23 +1329,24 @@
   },
   "pending_hub_continuation": {
     "status": "TRANSFERRED_PREDECESSOR_FROZEN",
-    "event": "HUB_V014_20261018_OBSERVED_AUTOMATIC_COMPACTION",
-    "receipt": "manifests/continuation_20261018_hub_v014.json",
-    "child_thread_id": "01a14df9-88f9-7c80-b897-792caf2ea01e",
+    "event": "HUB_V015_20261018_OBSERVED_AUTOMATIC_COMPACTION",
+    "receipt": "manifests/continuation_20261018_hub_v015.json",
+    "child_thread_id": "01a14e5a-806a-75e2-b222-fb7e2a82407c",
+    "predecessor_thread_id": "01a14df9-88f9-7c80-b897-792caf2ea01e",
     "root_create_calls": 1,
-    "predecessor_thread_id": "01a14d67-b5c6-7d70-a763-355327fc74dd",
     "all_source_helpers_stopped": true,
-    "created_utc": "2026-10-18T15:46:31.352033+08:00",
-    "D246_creation_count_after": 4,
-    "registered_utc": "2026-10-18T15:54:19.490598+08:00",
+    "joint_project_review_due_after_ack": false,
+    "creation_confirmed_utc": "2026-10-18T09:32:58.019419+00:00",
+    "D246_creation_count_after": 5,
+    "sidebar_items_verified": 49,
+    "sidebar_child_membership_verified": true,
+    "registered_utc": "2026-10-18T09:38:56.156868+00:00",
     "readonly_ready_received": true,
     "readonly_ready": {
-      "path": "work/research_hub_20261016/hub014_child_readonly_READY.json",
-      "bytes": 20256,
-      "sha256": "bb896a00f1bf752838909426f070f26c1f56166a72897ebfa85cce881300a76c"
-    },
-    "sidebar_items_verified": 48,
-    "sidebar_child_membership_verified": true
+      "path": "work/research_hub_20261016/hub015_child_readonly_READY.json",
+      "bytes": 96867,
+      "sha256": "fd764cf7a15362f92fd79e93c7bd44a8f13dbb64ee4136c046aabc84c4b4ad27"
+    }
   },
   "method_role_history": [
     {
@@ -2141,7 +2151,7 @@
     }
   },
   "current_pmri_internal_refinement": {
-    "status": "INITIAL_LEARNING_CORRECTION_COMPLETE_UNIMPLEMENTED",
+    "status": "V005_INIT_COMPUTATION_ACCEPTED_IN_NEW_V002;NEXT_REFERENCE_USE_MATH",
     "root_intake": "knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_initial_learning_root_intake_v005.json",
     "actual_run_queue": []
   },
@@ -2204,5 +2214,149 @@
     "boundary": "Critical internal mechanism math only, no source/tests/fits/data/server/canonical; preserve v00131PASS source",
     "actual_run_queue": [],
     "root_intake": "knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_initial_learning_root_intake_v005.json"
+  },
+  "D261_relation_v002": {
+    "status": "COMPLETE_CONSTRUCTED22CHECKS_PASS_ALL_SOURCE_WRITERS_STOPPED",
+    "contract": "coordination/research_hub_20261016/NATIVE_RELATION_SOURCE_SLICE_v002.md",
+    "root_owns": [
+      "src/virtualst/native_relation_v002/{__init__,contracts,preprocessing,relations,training}.py",
+      "tests/native_relation_v002/v002_fixture.py",
+      "tests/native_relation_v002/test_fit_v002.py",
+      "canonical/Git"
+    ],
+    "helpers": [
+      {
+        "role": "relation_v002_model",
+        "owns": [
+          "src/virtualst/native_relation_v002/model.py",
+          "tests/native_relation_v002/test_model_v002.py"
+        ],
+        "status": "STOPPED_EXPLICIT_AT_COMPACTION_NO_EXECUTION",
+        "receipt": "knowledge/research_hub_20261016/native_relation_v002/model_completion.json"
+      },
+      {
+        "role": "relation_v002_persistence",
+        "owns": [
+          "src/virtualst/native_relation_v002/persistence.py",
+          "tests/native_relation_v002/test_persistence_v002.py"
+        ],
+        "status": "STOPPED_EXPLICIT_AT_COMPACTION_NO_EXECUTION",
+        "receipt": "knowledge/research_hub_20261016/native_relation_v002/persistence_completion.json"
+      },
+      {
+        "role": "relation_v002_learning",
+        "owns": [
+          "tests/native_relation_v002/test_learning_v002.py"
+        ],
+        "status": "STOPPED_EXPLICIT_AT_COMPACTION_NO_EXECUTION",
+        "receipt": "knowledge/research_hub_20261016/native_relation_v002/learning_completion.json"
+      }
+    ],
+    "requested_routing": "gpt-6.1-sol/ultra, nofallback",
+    "source_imports_or_tests": "22NEW_CONSTRUCTED_CHECKS_PASS",
+    "actual_scientific_fits": 0,
+    "actual_run_queue": [],
+    "checkpoint": "knowledge/research_hub_20261016/native_relation_v002/compaction_checkpoint_hub015.json",
+    "source_intake": "knowledge/research_hub_20261016/native_relation_v002/source_intake_v001.json"
+  },
+  "joint_full_stack_review": {
+    "decision": "D263",
+    "plan_version": "11.0",
+    "intake": "knowledge/research_hub_20261016/project_reanchor_hub016_v001.md",
+    "pin": {
+      "path": "knowledge/research_hub_20261016/project_reanchor_hub016_v001.md",
+      "bytes": 10576,
+      "sha256": "7e318d8549b6f71ac07e66bee90743ac7b9000f5ea19c68e2df5116f7cc2c786"
+    },
+    "completed_utc": "2026-10-18T09:48:29.895853+00:00",
+    "coverage": [
+      "Bounded root+three independent actual-source coverage documented in intake",
+      "Code/math/literature/data-assay-patient/environment/outputs/roles/Git/navigation"
+    ],
+    "changed_plan": "Complete D261 then finite-patient reference-use construction under D253; actual queue EMPTY",
+    "limits": "Not exhaustive historical line/paper rereading; no new science"
+  },
+  "hub016_review_delegates": {
+    "requested_model": "gpt-6.1-sol",
+    "requested_reasoning_effort": "ultra",
+    "status": "ALLSTOP_READONLY_COMPLETE",
+    "roles": [
+      "review016_code",
+      "review016_math_lit",
+      "review016_data_env"
+    ],
+    "writes": 0,
+    "imports": 0,
+    "checks": 0,
+    "fits": 0
+  },
+  "hub016_source_delegates": {
+    "requested_model": "gpt-6.1-sol",
+    "requested_reasoning_effort": "ultra",
+    "root_owns": [
+      "src/virtualst/native_relation_v002/training.py",
+      "tests/native_relation_v002/test_fit_v002.py",
+      "canonical/Git/integrated execution"
+    ],
+    "boundary": "Source/test/receipt writes only, NO imports/compile/checks/fits/server/Git/canonical; preserve all old files. ROOT executes after explicit ALLSTOP.",
+    "helpers": [
+      {
+        "role": "review016_code",
+        "task": "model_completion",
+        "owns": [
+          "src/virtualst/native_relation_v002/model.py",
+          "tests/native_relation_v002/test_model_v002.py",
+          "knowledge/research_hub_20261016/native_relation_v002/model_completion.json"
+        ],
+        "status": "COMPLETE_EXPLICIT_ALLSTOP_UNEXECUTED",
+        "completion_pin": {
+          "path": "knowledge/research_hub_20261016/native_relation_v002/model_completion.json",
+          "bytes": 5836,
+          "sha256": "91ab05fd47a75721d69f761bb8e42822a24336bc64a6d3832a167f53d8018cfa"
+        }
+      },
+      {
+        "role": "review016_math_lit",
+        "task": "learning_completion",
+        "owns": [
+          "tests/native_relation_v002/test_learning_v002.py",
+          "knowledge/research_hub_20261016/native_relation_v002/learning_completion.json"
+        ],
+        "status": "COMPLETE_EXPLICIT_ALLSTOP_UNEXECUTED",
+        "completion_pin": {
+          "path": "knowledge/research_hub_20261016/native_relation_v002/learning_completion.json",
+          "bytes": 3256,
+          "sha256": "3ddfcde261bfb792d3705c1bdbf7b7d28f21076dafaeb30927a5bf96c37cfbf6"
+        }
+      },
+      {
+        "role": "review016_data_env",
+        "task": "persistence_completion",
+        "owns": [
+          "src/virtualst/native_relation_v002/persistence.py",
+          "tests/native_relation_v002/test_persistence_v002.py",
+          "knowledge/research_hub_20261016/native_relation_v002/persistence_completion.json"
+        ],
+        "status": "COMPLETE_EXPLICIT_ALLSTOP_UNEXECUTED",
+        "completion_pin": {
+          "path": "knowledge/research_hub_20261016/native_relation_v002/persistence_completion.json",
+          "bytes": 5262,
+          "sha256": "960e4e6945ac4639cc32b3fe565d64dbfd781ea29b97866fac93cde346c35f76"
+        }
+      }
+    ],
+    "status": "ALL_WRITERS_EXPLICIT_STOPPED"
+  },
+  "hub016_reference_math": {
+    "role": "pmri_reference_reliability_v006",
+    "requested_model": "gpt-6-astra",
+    "requested_reasoning_effort": "ultra",
+    "status": "DISPATCHED_CRITICAL_INTERNAL_CONSTRUCTION",
+    "owns": [
+      "knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_construction_v006.md",
+      "knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_construction_v006.json"
+    ],
+    "boundary": "Mathematics/original-source learning only; no source/tests/fits/data/server/Git/canonical; no finalmainline or realcard",
+    "actual_run_queue": []
   }
 }

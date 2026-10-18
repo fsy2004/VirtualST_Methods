@@ -1,6 +1,6 @@
 # VirtualST operating rules
 
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a14df9-88f9-7c80-b897-792caf2ea01e under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a14e5a-806a-75e2-b222-fb7e2a82407c under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
 
 ## Conversation creation review / D246
 
@@ -369,3 +369,15 @@ failures and reuse same-source passes; a corrected test reference needs its
 affected check, not a new scientific fit. Source intake native_query_v001/source_intake_v001.json.
 
 D259-D260 PMRI: compiler binds exact fitting cases/count-mask/five-input hashes and final weights; query/reference gradients accumulate before one step, installed code state rolls back on finalization failure. Zero centered relation is a value, not a gradient mask. The wR0/C0 reference-route stationary law is a qualified analytical limitation; shared direct learning can rescue. Preserve executed v00131PASS and proposed nonzero-init distinction. No scientific release follows from these contracts.
+
+
+D262 actual V015 compaction: follow manifests/continuation_20261018_hub_v015.json for ONE V016 successor, read-only until final actual-ID ACK. All v002 helpers STOPPED; source/checks are UNVALIDATED draft, model checks/receipts pending. Root15 and next app5 reviews DUE: safe atomic ownership transfer first, then one joint full-stack review before new direction/source/science release. Preserve D253 priority and empty real queue.
+
+
+D262 FINAL ACTUAL-ID REGISTRATION / 2026-10-18T09:38:56.156868+00:00: READY sole hub V016 01a14e5a-806a-75e2-b222-fb7e2a82407c; predecessor V015 01a14df9-88f9-7c80-b897-792caf2ea01e permanently ALL shared/index/Git/server/source STOPPED after this registration. Exact child READY bytes/SHA verified,22critical pins and9creation canonical pins unchanged; independent295pin entries including245frozen executed source MATCH. Newv002 is UNVALIDATED atomic draft; model tests/3helper receipts and static corrections pending,0v002 imports/checks/fits. Same METHODV015 frozenstandby/LITV004 completeSTOP. Sidebar49/membertrue. Root15/review10/next15 and D246APP5/next5 are BOTH DUE: successor completes one combined full-stack actual-source review before new direction/source/science release, then resumes D261 under D253 sustained internal construction. ActualqueueEMPTY; no finalmainline chosen.
+
+
+D263 joint review root15/app5 COMPLETE: knowledge/research_hub_20261016/project_reanchor_hub016_v001.md; next root20/app10. ROOT V016 owns v002 source completion; old METHODV015/LITV004 remain frozen/stopped. Current PLAN/STATE supersede historical pending-review wording. No scientific queue.
+
+
+D264 native_relation_v002 source_intake_v001.json accepts22NEW constructed checks; allsourcehelpersSTOP. Reuse old evidence, no realcard queue. Continue D253 internal reference-use mechanism construction, keeping exact direct/null fallback and independent strong controls.

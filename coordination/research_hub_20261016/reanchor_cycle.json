@@ -3,7 +3,7 @@
   "scope": "central_hub_lineage_project_level; worker-role recoveries remain separate",
   "direct_user_instruction_date": "2026-10-17",
   "cadence_observed_compactions": 5,
-  "observed_event_count": 14,
+  "observed_event_count": 15,
   "observed_events": [
     {
       "event": "HUB_V001_20261017_OBSERVED_AUTOMATIC_COMPACTION",
@@ -83,17 +83,40 @@
       "receipt": "manifests/continuation_20261018_hub_v014.json",
       "recorded_observed_event": true,
       "observed_utc": "2026-10-18T07:45:21.733673+00:00"
+    },
+    {
+      "event": "HUB_V015_20261018_OBSERVED_AUTOMATIC_COMPACTION",
+      "receipt": "manifests/continuation_20261018_hub_v015.json",
+      "recorded_observed_event": true,
+      "recorded_utc": "2026-10-18T09:30:25.103309+00:00"
     }
   ],
-  "current_review": "D231_COMPLETED_PROJECT_REANCHOR_COVERS_HUB006_THROUGH010",
+  "current_review": "COMPLETE_D263_ROOT15_APP5",
   "review_started_utc": "2026-10-17T02:50:11.233366+00:00",
-  "last_completed_project_review_count": 10,
-  "next_due_after_this_review": 15,
+  "last_completed_project_review_count": 15,
+  "next_due_after_this_review": 20,
   "review_contract": "Reread full project entry/source architecture, method/run evidence, USER_RESEARCH_PROMPT, solePLAN and principles; reconcile task alignment before choosing next method/algorithm. Log actual read coverage and resulting plan.",
   "each_compaction_rule_retained": "Full mandate/PLAN/principles recovery and verified one-successor procedure remain required after every actual compaction.",
   "no_inference": "Do not guess context capacity or infer a new event from reading a historical receipt; no duplicate children or background automation.",
-  "review_completed_utc": "2026-10-17T14:45:02.207912+00:00",
+  "review_completed_utc": "2026-10-18T09:48:29.895853+00:00",
   "completed_review": {
+    "decision": "D263",
+    "plan_version": "11.0",
+    "intake": "knowledge/research_hub_20261016/project_reanchor_hub016_v001.md",
+    "pin": {
+      "path": "knowledge/research_hub_20261016/project_reanchor_hub016_v001.md",
+      "bytes": 10576,
+      "sha256": "7e318d8549b6f71ac07e66bee90743ac7b9000f5ea19c68e2df5116f7cc2c786"
+    },
+    "completed_utc": "2026-10-18T09:48:29.895853+00:00",
+    "coverage": [
+      "Bounded root+three independent actual-source coverage documented in intake",
+      "Code/math/literature/data-assay-patient/environment/outputs/roles/Git/navigation"
+    ],
+    "changed_plan": "Complete D261 then finite-patient reference-use construction under D253; actual queue EMPTY",
+    "limits": "Not exhaustive historical line/paper rereading; no new science"
+  },
+  "previous_completed_review": {
     "decision": "D231",
     "plan_version": "7.17",
     "intake": "knowledge/research_hub_20261016/project_reanchor_hub010_v001.md",
@@ -105,31 +128,15 @@
     "changed_plan": "Discuss patient-generalization/data-efficiency versus measurement/source transfer; no next experiment until discussion",
     "limits": "Actual bounded root/delegate coverage; not every old paper/source line reread; no new scientific computation"
   },
-  "previous_completed_review": {
-    "decision": "D211",
-    "plan_version": "7.0",
-    "intake": "knowledge/research_hub_20261016/he_st_reanchor_intake_v001.json",
-    "coverage": [
-      "full mandate and prior/current solePLAN separately",
-      "principles/AGENTS and continuation",
-      "live Git/roles/entry/navigation",
-      "whole-project26family ledger/source/config records",
-      "image encoder and native-observation architecture",
-      "original V009 Methods/code transfer and actual reading-depth gaps",
-      "own complete proposed model and training/deployment algorithm"
-    ],
-    "changed_plan": "Native-expression source fidelity/oracle/pixel learnability before actual token integration and any prospective real card",
-    "limits": "No claim every source line/paper was reread; exact source depth is recorded. No scientific fit or new efficacy from review."
-  },
   "conversation_creation_review": {
     "authority": "D246 direct user2026-10-18",
     "effective_utc": "2026-10-18T03:59:24.241932+00:00",
     "cadence_confirmed_new_conversations": 5,
     "scope": "All newly created VirtualST app chats across roles after adoption",
     "count_at_adoption": 0,
-    "confirmed_creation_count": 4,
-    "last_completed_review_creation_count": 0,
-    "next_due_creation_count": 5,
+    "confirmed_creation_count": 5,
+    "last_completed_review_creation_count": 5,
+    "next_due_creation_count": 10,
     "creations": [
       {
         "creation_number": 1,
@@ -170,6 +177,16 @@
         "created_utc": "2026-10-18T07:46:31.352033+00:00",
         "actual_tool_result_confirmed": true,
         "title": "VirtualST 项目中枢 V015：原生分子查询算法构建"
+      },
+      {
+        "creation_number": 5,
+        "thread_id": "01a14e5a-806a-75e2-b222-fb7e2a82407c",
+        "host": "local",
+        "role": "CENTRAL_HUB_V016",
+        "event": "HUB_V015_20261018_OBSERVED_AUTOMATIC_COMPACTION",
+        "creation_confirmed_utc": "2026-10-18T09:32:58.019419+00:00",
+        "actual_tool_result_confirmed": true,
+        "title": "VirtualST 项目中枢 V016：PMRI 学习机制与全栈整合"
       }
     ],
     "historical_total_before_adoption": "UNKNOWN_NOT_BACKFILLED_FROM_SIDEBAR",
@@ -191,6 +208,52 @@
     ],
     "review_requirements": "Actual inventory/readcoverage; classify active/frozen/superseded/pending; eachpart objective/dependencies/owner/nextstep/stoprules; update sole PLAN and existing indexes",
     "current_due": false,
-    "completed_reviews": []
-  }
+    "completed_reviews": [
+      {
+        "creation_count": 5,
+        "root_count": 15,
+        "decision": "D263",
+        "plan_version": "11.0",
+        "intake": "knowledge/research_hub_20261016/project_reanchor_hub016_v001.md",
+        "pin": {
+          "path": "knowledge/research_hub_20261016/project_reanchor_hub016_v001.md",
+          "bytes": 10576,
+          "sha256": "7e318d8549b6f71ac07e66bee90743ac7b9000f5ea19c68e2df5116f7cc2c786"
+        },
+        "completed_utc": "2026-10-18T09:48:29.895853+00:00",
+        "coverage": [
+          "Bounded root+three independent actual-source coverage documented in intake",
+          "Code/math/literature/data-assay-patient/environment/outputs/roles/Git/navigation"
+        ],
+        "changed_plan": "Complete D261 then finite-patient reference-use construction under D253; actual queue EMPTY",
+        "limits": "Not exhaustive historical line/paper rereading; no new science"
+      }
+    ]
+  },
+  "joint_review_pending": {
+    "root_count": 15,
+    "expected_creation_count": 5,
+    "status": "COMPLETE_D263",
+    "confirmed_creation_count": 5,
+    "intake": "knowledge/research_hub_20261016/project_reanchor_hub016_v001.md",
+    "completed_utc": "2026-10-18T09:48:29.895853+00:00"
+  },
+  "completed_review_history": [
+    {
+      "decision": "D211",
+      "plan_version": "7.0",
+      "intake": "knowledge/research_hub_20261016/he_st_reanchor_intake_v001.json",
+      "coverage": [
+        "full mandate and prior/current solePLAN separately",
+        "principles/AGENTS and continuation",
+        "live Git/roles/entry/navigation",
+        "whole-project26family ledger/source/config records",
+        "image encoder and native-observation architecture",
+        "original V009 Methods/code transfer and actual reading-depth gaps",
+        "own complete proposed model and training/deployment algorithm"
+      ],
+      "changed_plan": "Native-expression source fidelity/oracle/pixel learnability before actual token integration and any prospective real card",
+      "limits": "No claim every source line/paper was reread; exact source depth is recorded. No scientific fit or new efficacy from review."
+    }
+  ]
 }

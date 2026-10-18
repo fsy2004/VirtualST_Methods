@@ -1,0 +1,43 @@
+{
+  "schema": "virtualst.readonly_handoff_integrity.v1",
+  "recorded_utc": "2026-10-18T09:32:58.019419+00:00",
+  "verifier": "/root/handoff015_pin_verify",
+  "status": "ALLSTOP_READONLY_REHASH_MATCH",
+  "pin_entries_checked": 295,
+  "missing": 0,
+  "mismatches": 0,
+  "distinct_pin_count": "NOT_DEDUPLICATED",
+  "coverage": [
+    {
+      "authority": "knowledge/research_hub_20261016/native_query_v001/source_intake_v001.json",
+      "count": 14
+    },
+    {
+      "authority": "knowledge/research_hub_20261016/native_relation_v001/source_intake_v001.json",
+      "count": 22
+    },
+    {
+      "authority": "knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_initial_learning_root_intake_v005.json",
+      "count": 2
+    },
+    {
+      "authority": "knowledge/research_hub_20261016/innovation_rebuild_20261018/cmqr_refinement_root_intake_v003.json",
+      "count": 12
+    },
+    {
+      "authority": "work/research_hub_20261016/native_transfer_server_v001/run01/prepared_card.json",
+      "count": 245
+    }
+  ],
+  "frozen_card": {
+    "bytes": 61079,
+    "sha256": "72eb3454eacd4172545c474f3457de45f440b2ce11871d99ca717535146dd3e5"
+  },
+  "source_bytes_rehashed": 3485654,
+  "project_imports": 0,
+  "checks_executed": 0,
+  "fits": 0,
+  "server_network": 0,
+  "git_mutations": 0,
+  "v002_passing_claim": false
+}

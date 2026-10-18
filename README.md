@@ -4,55 +4,36 @@ Develop a substantial, reproducible improvement in H&E-to-spatial gene expressio
 using public existing data and rented computation. Known methods are eligible
 starting points. Final scientific mainline remains the user's decision.
 
-## Current research entry / D230, PLAN7.17, 2026-10-17
+## Current research entry / D264, PLAN11.1, 2026-10-18
 
-Actual CUDA Stage0 and two finite server micros are complete and independently
-verified from saved artifacts. The [first micro](knowledge/research_hub_20261016/native_micro_actual_result_v010.json)
-failed its fixed observed-vs-frozen primary (-68.61% mean case-relative MSE reduction),
-while its planned BP comparison improved30.42%. Concrete transaction-proof and
-image-step repairs in [v002](src/virtualst/he_st_native_micro_v002) enabled more
-accepted work within the same300s arm cap.
+Current work is sustained internal PMRI algorithm construction and NEW
+`native_relation_v002` computational completion, with ordinary nonzero-start
+relation readout and independently learned probe-matched direct/output-only
+controls. The package has passed22 focused constructed methods; model/learning/persistence
+receipts and the [source intake](knowledge/research_hub_20261016/native_relation_v002/source_intake_v001.json)
+bind the settled source. Next is internal finite-patient reference-use construction.
+CMQR `native_query_v001`38 distinct
+contracts and PMRI `native_relation_v001`31 checks remain frozen computational
+evidence. CCCT stays a separate mathematical alternative. No real-run queue.
 
-The [repaired micro](knowledge/research_hub_20261016/native_micro_v002_actual_result_v010.json)
-met its fixed primary (+45.14%, four improvements); planned BP improved40.05%.
-Old four-step BP still has lower absolute MSE in all four cases (mean.4025 versus
-v002 observed.5321). Percent gains across changing fitted references do not
-establish a best method. Working objectives differ from raw MSE; raw fitting MSE
-is unknown. All arms reached time limits, without an optimum claim.
+The [joint full-stack review](knowledge/research_hub_20261016/project_reanchor_hub016_v001.md)
+satisfies root15/app5; next reviews root20/app10. Use [PLAN.md](PLAN.md),
+[STATE.md](STATE.md), [HANDOFF_N3.md](HANDOFF_N3.md) and the
+[role registry](coordination/research_hub_20261016/thread_registry.json) for current
+ownership and dependencies. Sole hub V016; METHODV015 standby/frozen, LITV004 stopped.
 
-These are sampled-support adaptive screens on the same8 HER2ST cases/one cohort,
-128 genes and one seed. Adaptation versus profile effects are not uniquely
-isolated. No independent confirmation, full-support/fine-resolution truth, selected
-final mainline or journal-grade conclusion follows. Exact small cards, source
-pins and H-only support plans are saved in the [control manifest](manifests/native_micro_20261017_server_controls_v010.json).
+Latest actual [NativeTransfer](knowledge/research_hub_20261016/native_transfer_actual_result_v001.json)
+fixed primary -2.6673857767% is below the strict>20% useful minimum. Earlier
+[PSD](knowledge/research_hub_20261016/native_psd_actual_result_v001.json) -19.8058183886%
+and [fusion](knowledge/research_hub_20261016/fusion_actual_result_v001.json) -7.8469795431%
+remain closed. Native micro primaries -68.6146769%/+45.1366084% are preserved;
+old four-step BP has lower absolute MSE in all cases. Same8 adaptive HER2ST,
+recent scoped invocations16, lifetime UNKNOWN; no independent confirmation,
+fine/cell truth or final mainline. All old cards/source/results remain frozen.
 
-The user chose overall method-direction discussion before further experiments.
-No next experiment is queued. The discussion concerns patient generalization/
-paired-data efficiency and assay/source-conditioned prediction; it retains the
-H&E-to-native-expression task and lawful H-only deployment contract.
-
-Use [PLAN.md](PLAN.md) as the sole active layered plan, [STATE.md](STATE.md) for
-actual status, and [the role registry](coordination/research_hub_20261016/thread_registry.json)
-for writer ownership. Historical NEXT/RUNNING words never override these entries.
-
-The completed [whole-project reconciliation](knowledge/research_hub_20261016/project_reconciliation_20261017.md)
-maps 26 method families or evidence units; this is not a claim of 26 new methods.
-Its source/config pins distinguish source-only work, constructed checks, actual
-fits, solver/runtime failures and completed negative or mixed comparisons.
-
-The earlier count-development→orientation campaign has 11 scientific invocations,
-56 fitting objects and 1940 AdamW updates on the same 8 adaptive HER2ST cases.
-Two new micros add2 invocations/6 selected models/2 shared means and26 returned,
-25 committed AdamW updates, recorded separately. Recent invocations total13;
-earlier B/R0/C/M1 histories remain separate and lifetime total is unknown.
-Mixed improvements are preserved alongside adverse patients and stronger controls.
-
-The relative-moment prototype completed its fixed constructed example and H-only
-persistence; it establishes no substantial field-over-direct advantage or real
-expression-prediction utility. Its historical buffer API has a confirmed RNA
-alias defect; the accepted [v002 guard](src/virtualst/method_construction_20261016/relative_moment_nuisance_v002.py)
-checks RNA-origin/support exclusion before fitting. Existing outputs stay frozen.
-This auxiliary route is not the automatic next experiment during D210 reanchoring.
+The [dated26-unit inventory](knowledge/research_hub_20261016/project_reconciliation_20261017.md)
+is historical coverage, not26new methods or a current execution queue. Runtime,
+optimization, representation, task/assay and information explanations remain distinct.
 
 ## Evidence and navigation
 
@@ -75,7 +56,7 @@ truth or validated clinical function is established.
 After every actual compaction fully recover mandate/PLAN/principles and preserve
 one-successor writer topology. Every five recorded hub compactions perform a
 comprehensive project review using [the event cycle](coordination/research_hub_20261016/reanchor_cycle.json).
-D211 review covers HUB001-005; D231 review covers HUB006-010; the next is due at15.
+D211/D231/D263 reviews cover root5/10/15; next root review20. D246 app5 review is complete; next app10.
 Historical receipts do not create events.
 
 Conversation is Chinese; research records English. Requested model routing is

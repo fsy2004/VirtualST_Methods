@@ -1,8 +1,8 @@
 # VirtualST research plan
 
-Version10.7 / 2026-10-18 / D259-D260. D211 whole-project reanchor retained.
+Version11.1 / 2026-10-18 / D264. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
-Current hub V015 01a14df9-88f9-7c80-b897-792caf2ea01e; predecessorV014 ALLshared/index/Git/server/source activity STOPPED.
+Current hub V016 01a14e5a-806a-75e2-b222-fb7e2a82407c; predecessorV015 ALLshared/index/Git/server/source activity STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English project records. Routine gpt-6.1-sol/ultra;
 key innovation only gpt-6-astra/ultra; no fallback/runtime attestation.
@@ -28,7 +28,7 @@ they need a demonstrated benefit to expression or another useful capability.
 D246 ongoing organization: count all confirmed new VirtualST app conversations
 from adoption across hub/method/literature roles. Every5 creations perform a
 full-stack classification and per-part plan/direction review using actual sources,
-results, environments and ownership. Counter4/next5 is in the existing
+results, environments and ownership. Counter5/review5 COMPLETE D263/next10 is in the existing
 reanchor_cycle.json; ordinary subagents/messages do not count. Retain the separate
 root-compaction cadence and reuse a joint review if both are due.
 
@@ -235,9 +235,14 @@ and accessible tangent prove a narrower stationary/descent case; shared direct
 updates may rescue actualsource. This is an initialization correction supporting
 PMRI, not a new method or a measured gain. Sensitivity/probe limitations remain.
 
-Next NEW source contract must include this initialization recipe, common initial
+D261 user continues: implement NEW native_relation_v002 under
+NATIVE_RELATION_SOURCE_SLICE_v002.md, preserving all v001 bytes. Root owns
+finite trainer/aliases/integration; three routine helpers own model/persistence/
+learning checks. ActualqueueEMPTY. The source contract includes this initialization
+recipe, common initial
 tensors and stronger independently learned same-probe direct/output-only controls.
-Those strengthened controls and nonzero default are NOT implemented in frozenv001;
+Those strengthened controls and nonzero default remain unimplemented in frozenv001;
+the NEWv002 scope is currently in progress;
 existing adapted direct/readout modes remain as executed. Reuse exact currentstate
 compiler/VJP and joint saved state. AllhelpersSTOPPED. ActualqueueEMPTY, validation
 GROUPED after maturation; finalmainline/materialchoices user-owned, no new ordinary
@@ -374,3 +379,22 @@ D257 / 2026-10-18T07:45:21.733673+00:00: actual HUBV014 automatic compaction obs
 
 
 D257 FINAL ACTUAL-ID REGISTRATION / 2026-10-18T07:54:19.490598+00:00: READY sole hub V015 01a14df9-88f9-7c80-b897-792caf2ea01e; predecessor V014 01a14d67-b5c6-7d70-a763-355327fc74dd permanently ALL shared/index/Git/server/source STOPPED after this registration. Child READY exact bytes/SHA verified;11draft checkpoint pins unchanged;245frozen executed source pins independently rehashed MATCH. Startup registry/cycle deltas are actualID/creation metadata only; no scientific change. Same METHODV015 frozenstandby/LITV004 completeSTOP. Sidebar48/membertrue. Root14/review10/next15; D246APPcount4/next5, no review due. D256 source remains UNVALIDATED/INCOMPLETE: training.py and all targeted tests unwritten. Next complete training/interface/targeted constructed checks and sustain internal algorithm iteration under D253; no real card/server queue.
+
+
+## D262 current compaction checkpoint and due combined review
+
+D262 / 2026-10-18T09:30:25.103309+00:00: actual V015 automatic context compaction observed. D261 NEW native_relation_v002 is an UNVALIDATED atomic draft: all7source files and4fixture/test files exist; test_model_v002.py and all3helper completion receipts are unwritten. All3helpers explicitly STOPPED, no imports/compile/tests/fits/processes. Root checkpoint knowledge/research_hub_20261016/native_relation_v002/compaction_checkpoint_hub015.json pins12draft/contract files. ONE same-repo V016 continuation is being prepared via manifests/continuation_20261018_hub_v015.json; child READ_ONLY until verified READY/final actual-ID ACK. Root count15/review10/next15 DUE; app4 before creation ->5 DUE when actual child confirmed. Finish atomic ownership transfer, then one full-stack review satisfying both triggers before new scientific/direction/source release. D253 sustained construction retained; actualqueueEMPTY.
+
+
+D262 FINAL ACTUAL-ID REGISTRATION / 2026-10-18T09:38:56.156868+00:00: READY sole hub V016 01a14e5a-806a-75e2-b222-fb7e2a82407c; predecessor V015 01a14df9-88f9-7c80-b897-792caf2ea01e permanently ALL shared/index/Git/server/source STOPPED after this registration. Exact child READY bytes/SHA verified,22critical pins and9creation canonical pins unchanged; independent295pin entries including245frozen executed source MATCH. Newv002 is UNVALIDATED atomic draft; model tests/3helper receipts and static corrections pending,0v002 imports/checks/fits. Same METHODV015 frozenstandby/LITV004 completeSTOP. Sidebar49/membertrue. Root15/review10/next15 and D246APP5/next5 are BOTH DUE: successor completes one combined full-stack actual-source review before new direction/source/science release, then resumes D261 under D253 sustained internal construction. ActualqueueEMPTY; no finalmainline chosen.
+
+
+## D263 current joint review and implementation frontier
+
+2026-10-18T09:48:29.895853+00:00: joint actual-source review COMPLETE for root15/app5, coverage and classifications in knowledge/research_hub_20261016/project_reanchor_hub016_v001.md; next root20/app10. No new scientific release. Finish D261 v002 model tests, direct/readout warmup checks, helper receipts and floating/self-comparison corrections; settle interfaces then ONE focused bounded constructed set after ALLSTOP. Preserve query38/relation31 evidence and executed245pins. Next internal objective after source completion: finite-patient noisy/conflicting reference increments and H-only reliability/shrinkage with exact direct/null fallback; complete mechanisms before grouped real validation. CCCT separate, finalmainline/material choices user-owned, actualqueueEMPTY. D254 remains COMPLETE.
+
+
+## D264 current PMRI computational completion and internal construction
+
+D264 / 2026-10-18T09:58:13.452001+00:00: NEW native_relation_v002 COMPLETE computationally;22NEW constructed methods PASS, body48.109s/outer62.922s, zero failures/errors/skips.23source closure/31source-test-dependency pins; all3source helpers STOPPED. Intake knowledge/research_hub_20261016/native_relation_v002/source_intake_v001.json. Query14/relation22/executed245 old pins unchanged; no old suites/scientific arrays/baseweights/server. Next sustained internal finite-patient reference-use construction under D253; actualqueueEMPTY.
+Nonzero initialization remains an ordinary correction; strengthened controls learn independently. Hidden scale, source heterogeneity and reference noise remain. The next mathematical construction is not a final mainline choice or a real-study release. CCCT separate.

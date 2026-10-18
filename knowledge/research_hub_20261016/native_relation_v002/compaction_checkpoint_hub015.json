@@ -1,0 +1,121 @@
+{
+  "schema": "virtualst.native_relation_v002.compaction_checkpoint.v1",
+  "event": "HUB_V015_20261018_OBSERVED_AUTOMATIC_COMPACTION",
+  "recorded_utc": "2026-10-18T09:30:25.103309+00:00",
+  "status": "UNVALIDATED_ATOMIC_DRAFT_ALL_WRITERS_STOPPED",
+  "source_imports": 0,
+  "compilations": 0,
+  "executed_checks": 0,
+  "fits": 0,
+  "actual_scientific_jobs": 0,
+  "source_pins": [
+    {
+      "path": "src/virtualst/native_relation_v002/__init__.py",
+      "bytes": 84,
+      "sha256": "9b381a95a20bde2eb5bb1b04be2844d167f47ce6b3f0e93b4e93b86395ce136f"
+    },
+    {
+      "path": "src/virtualst/native_relation_v002/contracts.py",
+      "bytes": 274,
+      "sha256": "bcab8c72cb6d8b61326f9034a5af5b7c67fcf6bd45f4d512660a8e99eba08110"
+    },
+    {
+      "path": "src/virtualst/native_relation_v002/model.py",
+      "bytes": 9832,
+      "sha256": "be83df562fd79f39a759293bdada26734eff483602757a042f94b3c8ae473856"
+    },
+    {
+      "path": "src/virtualst/native_relation_v002/persistence.py",
+      "bytes": 20465,
+      "sha256": "f4c0e82baf93976b068d0cdb05789c935b19fa4e8daa11846a1748d59ee1b8ab"
+    },
+    {
+      "path": "src/virtualst/native_relation_v002/preprocessing.py",
+      "bytes": 164,
+      "sha256": "4fe3fc252598b4b9d55e9791cd37584454c03e0943dafe04d446d59642efb08c"
+    },
+    {
+      "path": "src/virtualst/native_relation_v002/relations.py",
+      "bytes": 188,
+      "sha256": "580a83a9c8827ace9a17de16b555dd07aa9b297ea38dd66b191d7efb55b90163"
+    },
+    {
+      "path": "src/virtualst/native_relation_v002/training.py",
+      "bytes": 19289,
+      "sha256": "faf3f1c8f71426068b0bc0cd0b29a05e13dc71657e9a66eb319016a74a97f3e0"
+    },
+    {
+      "path": "tests/native_relation_v002/test_fit_v002.py",
+      "bytes": 5565,
+      "sha256": "4dd8e5105a165c13a3121e8a88d048c57b7d4bf417424b288de760d242a1573c"
+    },
+    {
+      "path": "tests/native_relation_v002/test_learning_v002.py",
+      "bytes": 9972,
+      "sha256": "3fb5fd0306e97bb16f84abad6289dd8f62234bc210195698e6e59da861ccc997"
+    },
+    {
+      "path": "tests/native_relation_v002/test_persistence_v002.py",
+      "bytes": 17784,
+      "sha256": "7b8fe13f6792ea3a5262508db11a7c4da8ee78417cdd24e3edb2c099ebef1824"
+    },
+    {
+      "path": "tests/native_relation_v002/v002_fixture.py",
+      "bytes": 197,
+      "sha256": "0d30dfdb123d12d2af4d6650354bbf4171cb3c0ad240e667860db83af1c1286d"
+    },
+    {
+      "path": "coordination/research_hub_20261016/NATIVE_RELATION_SOURCE_SLICE_v002.md",
+      "bytes": 7280,
+      "sha256": "e4983d7684ed2733ca8f4e22740b22bbaa354b43681bca5564db731e419f2b45"
+    }
+  ],
+  "helpers": [
+    {
+      "role": "relation_v002_model",
+      "status": "STOPPED_EXPLICIT",
+      "completed": [
+        "model.py"
+      ],
+      "pending": [
+        "test_model_v002.py",
+        "model_completion.json"
+      ],
+      "note": "No atomic write underway at STOP; no execution or background work"
+    },
+    {
+      "role": "relation_v002_persistence",
+      "status": "STOPPED_EXPLICIT",
+      "completed": [
+        "persistence.py",
+        "test_persistence_v002.py"
+      ],
+      "pending": [
+        "persistence_completion.json"
+      ],
+      "note": "Six checks drafted, none executed"
+    },
+    {
+      "role": "relation_v002_learning",
+      "status": "STOPPED_EXPLICIT",
+      "completed": [
+        "test_learning_v002.py"
+      ],
+      "pending": [
+        "learning_completion.json"
+      ],
+      "note": "Four checks drafted; remove redundant final self-comparison and inspect floating zero assertions; no execution"
+    }
+  ],
+  "root_completed": [
+    "Seven-file package including trainer/aliases",
+    "v002_fixture.py",
+    "test_fit_v002.py"
+  ],
+  "pending": [
+    "Complete model checks and helper receipts",
+    "Full static interface intake",
+    "ONE focused bounded integrated check set after successor ownership ACK and due joint review"
+  ],
+  "no_passing_claim": true
+}

@@ -3549,3 +3549,26 @@ Critical math examines the analytical C=0,wR=0 stationary regime with visible hi
 
 
 D260 completion: FULL initial-learningv005 and JSON read,8sourcepins matched. Nonzero fan-in wR retains exact null fallback and can expose reference covariance tangent; integer law shows local descent under explicit sensitivity, while scale-only probe and hidden source scale still fail. Classified ordinary initialization/learning correction supportingPMRI, not newmethod/efficacy. Nonzero default and stronger same-probe controls UNIMPLEMENTED; executedv00131PASS frozen. AllhelpersSTOP; next NEWsourcecontract, actualqueueEMPTY. Eligible inspected private checkpoint, same ownedrepo/login/private/main tip verified; source/raw bytes preserved.
+
+
+## D261 / 2026-10-18 / Implement nonzero-start PMRI and stronger probe controls
+
+2026-10-18T09:19:14.579297+00:00: User continues. NEWnative_relation_v002 source contract implements acceptedD260 init and independently learned same-probe direct/output-only paths, retaining exact currentstate compiler/VJP and H-only joint state. Oldv001/CMQR pins frozen. Root trainer,3routine helper disjoint paths. Only targeted constructed math/gradient/state checks afterALLSTOP; no realdata/baseweights/server/card. No ordinaryapprovalgate/finalmainline change.
+
+
+## D262 / 2026-10-18 / Actual V015 compaction and unvalidated v002 checkpoint
+
+D262 / 2026-10-18T09:30:25.103309+00:00: actual V015 automatic context compaction observed. D261 NEW native_relation_v002 is an UNVALIDATED atomic draft: all7source files and4fixture/test files exist; test_model_v002.py and all3helper completion receipts are unwritten. All3helpers explicitly STOPPED, no imports/compile/tests/fits/processes. Root checkpoint knowledge/research_hub_20261016/native_relation_v002/compaction_checkpoint_hub015.json pins12draft/contract files. ONE same-repo V016 continuation is being prepared via manifests/continuation_20261018_hub_v015.json; child READ_ONLY until verified READY/final actual-ID ACK. Root count15/review10/next15 DUE; app4 before creation ->5 DUE when actual child confirmed. Finish atomic ownership transfer, then one full-stack review satisfying both triggers before new scientific/direction/source release. D253 sustained construction retained; actualqueueEMPTY.
+
+
+D262 FINAL ACTUAL-ID REGISTRATION / 2026-10-18T09:38:56.156868+00:00: READY sole hub V016 01a14e5a-806a-75e2-b222-fb7e2a82407c; predecessor V015 01a14df9-88f9-7c80-b897-792caf2ea01e permanently ALL shared/index/Git/server/source STOPPED after this registration. Exact child READY bytes/SHA verified,22critical pins and9creation canonical pins unchanged; independent295pin entries including245frozen executed source MATCH. Newv002 is UNVALIDATED atomic draft; model tests/3helper receipts and static corrections pending,0v002 imports/checks/fits. Same METHODV015 frozenstandby/LITV004 completeSTOP. Sidebar49/membertrue. Root15/review10/next15 and D246APP5/next5 are BOTH DUE: successor completes one combined full-stack actual-source review before new direction/source/science release, then resumes D261 under D253 sustained internal construction. ActualqueueEMPTY; no finalmainline chosen.
+
+
+## D263 / 2026-10-18 / Joint actual-source full-stack review completes root15 and app5
+
+D263 / 2026-10-18T09:48:29.895853+00:00: joint full-stack actual-source review COMPLETE root15/app5; next20/10. Intake knowledge/research_hub_20261016/project_reanchor_hub016_v001.md. Scoped v002 completion and targeted constructed checks next; D253 sustained internal construction, actualqueueEMPTY. Three disjoint read-only reviewers returned explicit ALLSTOP, no scientific execution. Reconcile stale current navigation without altering historical evidence. The static frontier has missing model/warmup coverage and pending learning-reference corrections; no concrete source blocker found. Final scientific mainline remains user-owned.
+
+
+## D264 / 2026-10-18 / PMRI v002 computational contracts complete
+
+D264 / 2026-10-18T09:58:13.452001+00:00: NEW native_relation_v002 COMPLETE computationally;22NEW constructed methods PASS, body48.109s/outer62.922s, zero failures/errors/skips.23source closure/31source-test-dependency pins; all3source helpers STOPPED. Intake knowledge/research_hub_20261016/native_relation_v002/source_intake_v001.json. Query14/relation22/executed245 old pins unchanged; no old suites/scientific arrays/baseweights/server. Next sustained internal finite-patient reference-use construction under D253; actualqueueEMPTY. Root trainer records explicit active paths/unequal capacity. Persistence closes two free-metadata fitting-payload avenues. Exact rational-law/actual neural C0 chain-rule checks and all3mode complete gradients passed. No scientific efficacy or real queue follows.

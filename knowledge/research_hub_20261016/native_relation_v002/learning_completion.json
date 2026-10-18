@@ -1,0 +1,61 @@
+{
+  "schema": "virtualst.native_relation_v002.learning_completion.v1",
+  "created_utc": "2026-10-18T09:51:49.8394570Z",
+  "decision": "D261/D263",
+  "owner": "review016_math_lit",
+  "status": "SOURCE_COMPLETE_UNEXECUTED_ALLSTOP",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning_effort": "ultra",
+  "runtime_attestation": "Requested routing only; no independent hidden runtime identity claim",
+  "owned_paths": [
+    "tests/native_relation_v002/test_learning_v002.py",
+    "knowledge/research_hub_20261016/native_relation_v002/learning_completion.json"
+  ],
+  "source_pins": [
+    {
+      "path": "tests/native_relation_v002/test_learning_v002.py",
+      "bytes": 10946,
+      "sha256": "089e8b61cb15c8286b1e037d7ac72615390dfaa1324a5ab42a2887630c6178be"
+    }
+  ],
+  "prior_checkpoint_pin": {
+    "bytes": 9972,
+    "sha256": "3fb5fd0306e97bb16f84abad6289dd8f62234bc210195698e6e59da861ccc997",
+    "source": "knowledge/research_hub_20261016/native_relation_v002/compaction_checkpoint_hub015.json"
+  },
+  "changes": [
+    {
+      "assertion": "Actual probe square tangent",
+      "change": "Removed final self-comparison. A temporary forward hook captures actual probe_output u, is removed in finally, and autograd supplies dL/du. The check compares it against dL/dzeta_linear + 2*u*dL/dzeta_square for both fixed new and frozen graphs.",
+      "rationale": "Tests the actual source chain rule at u=0 instead of comparing a tensor with itself; does not replace the source graph with a hand-written probe."
+    },
+    {
+      "assertion": "Theoretical-zero direct scalar gradients",
+      "change": "Only the three direct derivatives in the finite polynomial family use rtol=0, atol=1e-12. Structural zero readout/probe product derivatives remain exact.",
+      "rationale": "The three direct derivatives reduce cancelling nonzero float64 terms of fixed count/polynomial scale; exact Fraction identities remain unchanged and prove the mathematical zeros. The tolerance is confined to roundoff and does not apply to live/nonzero neural derivatives."
+    }
+  ],
+  "preserved": [
+    "All exact Fraction count/covariance/derivative algebra",
+    "Fixed network seed37 and one explicit constructed neural current state",
+    "Exact null prediction, C/code/current-zero graph checks",
+    "Existing finite/nonzero actual Jacobian and probe gradient thresholds >1e-14",
+    "Frozen v001 source and prior31PASS evidence",
+    "All four test method names; no seed/rank/fit search"
+  ],
+  "static_review": "Read complete owned test, checkpoint notes, relevant frozen/v002 probe definitions, and final edited assertion region. No Python source was imported, parsed by Python, compiled or executed.",
+  "execution": {
+    "project_imports": 0,
+    "compilations": 0,
+    "test_executions": 0,
+    "constructed_fits": 0,
+    "scientific_fits": 0,
+    "server_operations": 0,
+    "git_commands": 0,
+    "passing_claim": false
+  },
+  "next": "ROOT integrates settled source and alone executes the focused bounded check set after all source writers STOP; no scientific release follows",
+  "all_writes_stopped": true,
+  "all_processes_stopped": true,
+  "remaining_writer_or_background_process": false
+}

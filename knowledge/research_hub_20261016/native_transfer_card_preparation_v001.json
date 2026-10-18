@@ -1,0 +1,100 @@
+{
+  "schema": "virtualst.native_transfer.card_preparation.v001",
+  "created_utc": "2026-10-18T04:34:09.4630335Z",
+  "status": "FACTORY_IMPLEMENTED_NOT_PREPARED_STOPPED",
+  "authority": "D186/D223/D234 constructive metadata preparation; scientific freeze and release remain root-owned",
+  "owner_scope": [
+    "work/research_hub_20261016/prepare_native_transfer_card_v001.py",
+    "knowledge/research_hub_20261016/native_transfer_card_preparation_v001.json"
+  ],
+  "factory_pin": {
+    "path": "work/research_hub_20261016/prepare_native_transfer_card_v001.py",
+    "bytes": 19683,
+    "sha256": "5c554e5fe144ba2ac01be92fa47b420a78031a86d413ec6ec81dd735d446ab08"
+  },
+  "frozen_metadata_input": {
+    "path": "manifests/native_psd_20261018_controls_v001.json",
+    "bytes": 57439,
+    "sha256": "bc02539e34ce843523679b2f69ab68166e0bd0964195c9876f01f60907fa29e8",
+    "card_source": "controls['prepared_card.json'].raw_utf8",
+    "immutable_old_runtime_pin_count": 216,
+    "old_runtime_pins_rehashed_by_this_delegate": 0,
+    "reuse": "Exact cases, support_plans, pure-H feature pins, feature basis/recipe/width and cache_parent; no source count, image, H cache or weight file opened"
+  },
+  "planned_contract": {
+    "schema": "virtualst.native_transfer.card.v001",
+    "arms_in_order": ["softplus_direct", "span_ridge", "hierarchical_erm", "patient_meta"],
+    "configuration_count_per_arm": 1,
+    "diagnostic_wrapper_fits_per_arm": 4,
+    "final_wrapper_fits_per_arm": 1,
+    "wrapper_fit_count": 20,
+    "nested_head_counts": "Separate unmodified source receipts;20wrapper fits is not total nested head work",
+    "support_selection_seed": 20261017,
+    "card_seed": 20261017,
+    "model_and_context_seed": 20261018,
+    "fit_supports": 16,
+    "held_supports": 32,
+    "context_size": 16,
+    "panel_size": 128,
+    "feature_width": 1536,
+    "context_selection_field": "context_selection {rule,seed,context_size,cases:{case:{support_ids,chosen_ids}}}",
+    "context_rule": "sha256(native-transfer-context-v001|seed|case_id|support_id)_ascending_lexical_ties",
+    "context_selection_scope": "Independent standard-library metadata hash; future root runner checks IDs before any original fitting RNA read",
+    "softplus_control": {
+      "residual": 0.01,
+      "reference": 0.01,
+      "adapter": 0.01,
+      "loadings": 0.01,
+      "gamma": 0.0,
+      "reference_enabled": false,
+      "reference_dropout": 0.2
+    },
+    "softplus_model": "Exact deep copy of frozen OLD card.model",
+    "softplus_max_steps": 128,
+    "softplus_lr": 0.003,
+    "span_ridge": {"geometry": "identity", "max_steps": 0},
+    "hierarchical_erm": {"geometry": "learned", "max_steps": 20},
+    "patient_meta": {"geometry": "learned", "max_steps": 20},
+    "primary": "patient_meta versus contemporaneous softplus_direct; case-equal mean case-relative observed-entry raw native count MSE reduction strictly greater than20percent; target30percent; all4case outcomes and no3of4gate",
+    "explanatory": ["patient_meta versus hierarchical_erm", "patient_meta versus span_ridge"],
+    "resource_ceilings": {"wall_seconds": 2400.0, "RSS_bytes": 8589934592, "GPU_bytes": 4294967296, "threads": 1},
+    "fit_budget_rule": "Explicit finite positive profiled fit_seconds>2;20*fit_seconds+5<=2400; explicit finite positive final_reserve_seconds<fit_seconds-2",
+    "output_relative": "work/research_hub_20261016/native_transfer_server_v001/run01/output",
+    "release_exact_fields": ["schema", "card_id", "source_digest", "authority", "allowed_stage", "invocations"],
+    "release_schema": "virtualst.native_transfer.owner_release.v001",
+    "release_authority": "D234",
+    "release_allowed_stage": "one_finite_actual_micro",
+    "release_invocations": 1
+  },
+  "future_root_inputs": {
+    "source_intake": "knowledge/research_hub_20261016/native_transfer_source_intake_v001.json",
+    "source_intake_schema": "virtualst.native_transfer.root_source_intake.v001",
+    "source_intake_status": "Existing final root receipt with status beginning ACCEPTED",
+    "source_commit": "Exact lowercase40hex immutable private commit supplied by root after final source acceptance/sync",
+    "caps": "Both fit_seconds and final_reserve_seconds explicitly supplied after complete constructed profile",
+    "source_closure": "Future sorted closure retains and verifies every exact OLD216pin, adds all NEW package/test Python files, root solver/test, runner/checker, literal driver, normative contracts, method completion and root intake. No final closure computed while writers remain active."
+  },
+  "validation": {
+    "compile": "PASS: Python compile() of own UTF-8 source without imports or pyc creation",
+    "describe": "PASS: python -B factory --describe; compact planned structure/boundary only, no project reads or writes",
+    "build_card_invocations": 0,
+    "prepare_invocations": 0,
+    "models_constructed": 0,
+    "scientific_fit_calls": 0,
+    "original_RNA_reads": 0,
+    "image_decodes": 0,
+    "H_cache_opens": 0,
+    "weight_opens": 0,
+    "outcome_array_opens": 0,
+    "server_calls": 0,
+    "Git_operations": 0,
+    "actual_card_release_lease_invocation_created": false
+  },
+  "limitations": [
+    "Metadata factory implementation and compile/describe checks do not establish final source acceptance, resource completion, runtime availability or scientific efficacy",
+    "No actual card or release has been created; root independently inspects the factory before any future use",
+    "Existing OLD failure/output/pins remain immutable; source pin mismatch returns exact expected/actual evidence and STOP",
+    "All fitting, transport, server runtime admission, private Git sync and final scientific release remain root-owned"
+  ],
+  "writer_receipt": "Both assigned files complete; all delegate writers/processes STOPPED. Ordinary subagent creation does not change D246 APPcount1/next5."
+}

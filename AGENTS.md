@@ -1,6 +1,16 @@
 # VirtualST operating rules
 
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a14ab8-1a8f-7990-ba75-9ca31abfd19f under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a14d67-b5c6-7d70-a763-355327fc74dd under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
+
+## Conversation creation review / D246
+
+The sole hub records each confirmed new VirtualST app chat in the cross-role counter
+in coordination/research_hub_20261016/reanchor_cycle.json. Every fifth creation
+triggers full-stack classification and per-part planning/direction review under
+protocols/RESEARCH_PRINCIPLES_20261014.md#d246-full-stack-organization-after-every-five-new-conversations.
+Count new hub/method/literature chats; ordinary subagents and messages do not count.
+Worker creators report the actual threadID/event to the hub; only the hub deduplicates and updates the counter.
+Keep the sole PLAN and the separate actual-compaction recovery/review rules.
 
 ## Recover the mainline
 
@@ -334,3 +344,7 @@ manifests/continuation_20261017_hub_v010.json, same repo and stopped worker role
 D231 HUB010 finalregistration: solehub V011 01a14a55-e797-76e3-9339-a7566069ee24; V010 01a149d3-686d-7ab1-9e29-80b4d459ae5c allshared/index/Git/serverwritesSTOPPED. ExistingworkerIDs unchanged; no experiments queued.
 
 D235 HUB011 finalregistration: solehub V012 01a14ab8-1a8f-7990-ba75-9ca31abfd19f; predecessorV011 01a14a55-e797-76e3-9339-a7566069ee24 ALLshared/index/Git/serverwritesSTOPPED. Same stopped METHODV014/LITV003 preserved; finalsource productionliteral then finite servervalidation under D234. Count11/review10complete/next15; receipt manifests/continuation_20261018_hub_v011.json.
+
+D244 HUB012 finalregistration: solehub V013 01a14d16-3552-7963-acbc-6944bf8f66ca; predecessorV012 01a14ab8-1a8f-7990-ba75-9ca31abfd19f ALLshared/index/Git/server/source activity STOPPED. Same stopped METHODV014/LITV003,44sidebaritems verified. NativePSD failedprimary preserved; count12/review10complete/next15, one successor via manifests/continuation_20261018_hub_v012.json.
+
+D249 HUB013 finalregistration: solehub V014 01a14d67-b5c6-7d70-a763-355327fc74dd; predecessorV013 01a14d16-3552-7963-acbc-6944bf8f66ca ALLshared/index/Git/server/source STOPPED. METHODV015 frozenstandby/LITV004 completeSTOP preserved;47sidebaritems/childmembership verified. D246APPcount3/next5; rootcompaction13/review10/next15. Receipt manifests/continuation_20261018_hub_v013.json; no newscientificcard orinvocation attransfer.

@@ -66,3 +66,12 @@ association targets need a task-benefit bridge; do not replace the main question
 merely because their algebra is convenient. Every5 recordedactualhubcompactions
 perform project-level review; retain mandatory recovery after every event.
 Cycle/read coverage: coordination/research_hub_20261016/reanchor_cycle.json.
+
+
+D246 /2026-10-18: every confirmed new VirtualST app conversation, including role-only
+continuations, increments conversation_creation_review in the existing reanchor_cycle.json
+once by actual threadID. At each multiple of5 the sole hub performs full-stack
+classification and reconciles every part's plan/direction under the current principles.
+Complete atomic registration/ACK safely, then satisfy any due review before new
+science/direction release. Collaboration subagents do not count. This counter starts
+at adoption, independently of the preserved root-compaction counter; no automation.

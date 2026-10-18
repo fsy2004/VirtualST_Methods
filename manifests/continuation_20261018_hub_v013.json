@@ -1,0 +1,276 @@
+{
+  "schema": "virtualst.actual_compaction_continuation.v1",
+  "event": "HUB_V013_20261018_OBSERVED_AUTOMATIC_COMPACTION",
+  "actual_compaction_observed": true,
+  "status": "TRANSFERRED_PREDECESSOR_FROZEN",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "predecessor_thread": "01a14d16-3552-7963-acbc-6944bf8f66ca",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning_effort": "ultra",
+  "role_replaced": "CENTRAL_HUB_ONLY",
+  "method_role": "01a14d5b-d9f9-77d1-b009-1565ef7d96b0",
+  "literature_role": "01a14d2c-e1d0-7891-8e1d-c8eb429ae6fe",
+  "prepared_utc": "2026-10-18T05:06:01.105670+00:00",
+  "backup": "work/research_hub_20261016/pre_hub013_20261018",
+  "observed_hub_count": 13,
+  "project_review_completed_count": 10,
+  "next_project_review_count": 15,
+  "D246_creation_count_before": 2,
+  "D246_next_due": 5,
+  "scientific_job_pending": false,
+  "environment_job_pending": false,
+  "all_root_delegate_writers_stopped": true,
+  "method_all_stopped": true,
+  "literature_all_stopped": true,
+  "child_startup": "READ_ONLY_UNTIL_READY_ACTUAL_ID_REGISTRATION_ACK",
+  "child_allowed_write": "work/research_hub_20261016/hub013_child_readonly_READY.json",
+  "saved_local_project_match": false,
+  "sidebar_section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
+  "new_actual_native_transfer_invocations": 0,
+  "git_head_at_preparation": "6cdee02dbdec9438f864cf3b6bca235bf0cb853e",
+  "verified_critical_pins": [
+    {
+      "path": "src/virtualst/__init__.py",
+      "bytes": 83,
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/fused_native_v001/__init__.py",
+      "bytes": 221,
+      "sha256": "d409167e6c0770f14d370073e5ec8297e2df92a8afcc46740a8e409d05689a2d"
+    },
+    {
+      "path": "src/virtualst/fused_native_v001/contracts.py",
+      "bytes": 9747,
+      "sha256": "9b5ef6a039e6b61f62e2f37efbf430cf43efb67ab0193678135cbca2f6e68647"
+    },
+    {
+      "path": "src/virtualst/fused_native_v001/model.py",
+      "bytes": 18599,
+      "sha256": "c6052b085c01980d9e67f4d80fd7deca9b2bcee046bb15e2de63f45453462d8c"
+    },
+    {
+      "path": "src/virtualst/fused_native_v001/persistence.py",
+      "bytes": 26661,
+      "sha256": "8f97fdfd827eaf688f81f808d663935d6258c3927d5d0e4c4d6d85aeacc125be"
+    },
+    {
+      "path": "src/virtualst/fused_native_v001/reference.py",
+      "bytes": 15298,
+      "sha256": "98a15a6caf884e01d45988d0b73a39f6547025c798f60bacdbe149ac63fb8cb8"
+    },
+    {
+      "path": "src/virtualst/native_transfer_v001/__init__.py",
+      "bytes": 164,
+      "sha256": "7c25fed7bb9f5e6908b7c5f96f65337e32302cf0ff900e11cd9bd45781b2d27b"
+    },
+    {
+      "path": "src/virtualst/native_transfer_v001/context.py",
+      "bytes": 11591,
+      "sha256": "136837b15830491c63a848ebd9b64b0ce756dd81b667bbca62bdd708cde191e3"
+    },
+    {
+      "path": "src/virtualst/native_transfer_v001/model.py",
+      "bytes": 6545,
+      "sha256": "8e0a48878d97aa1073e8de217651fba24e96f2fda80e82876e0c9b97e59875e5"
+    },
+    {
+      "path": "src/virtualst/native_transfer_v001/persistence.py",
+      "bytes": 18116,
+      "sha256": "07005160b6868398e023dfecd04f9fad127ecb2c3f48f0f91e8e61f9722445cf"
+    },
+    {
+      "path": "src/virtualst/native_transfer_v001/preprocessing.py",
+      "bytes": 23861,
+      "sha256": "67bac4b14897ef62e6e4ec52d265e48b1941d9fb404fb112eafdd3935a875d95"
+    },
+    {
+      "path": "src/virtualst/native_transfer_v001/solver.py",
+      "bytes": 6461,
+      "sha256": "2a0a6ffd2067c5798f059cff954a117d13a58da873d15de2d709bb1b9e4f7ef5"
+    },
+    {
+      "path": "src/virtualst/native_transfer_v001/training.py",
+      "bytes": 32019,
+      "sha256": "9954a18f24f77f2786d272d4fe4a1658ece80db95f37183d10cc8a0e02ce752f"
+    },
+    {
+      "path": "tools/research_hub_20261016/fusion_native_io_v001.py",
+      "bytes": 16843,
+      "sha256": "9d43481dcc2026b6fe5516c9188083aa6e45f79ab1fe2f21ec5e285920d699f3"
+    },
+    {
+      "path": "tools/research_hub_20261016/run_fusion_native_v001.py",
+      "bytes": 23395,
+      "sha256": "fec5b5e889448c5d40b3ba2eed445033e0412459b3b9b9760d7aec4beec7120a"
+    },
+    {
+      "path": "tools/research_hub_20261016/run_native_psd_v001.py",
+      "bytes": 19292,
+      "sha256": "578ba3fba45260ef493cdea1548cfefeaa3e982436dcfd9ffd117a26df837458"
+    },
+    {
+      "path": "tools/research_hub_20261016/run_native_transfer_v001.py",
+      "bytes": 24103,
+      "sha256": "87859f95b9725aa73446a181f480306fcfeec88bca95ac6a924b69c6f7e9ac8d"
+    },
+    {
+      "path": "tools/research_hub_20261016/verify_native_transfer_v001.py",
+      "bytes": 79667,
+      "sha256": "3b17a33f5a9eb6399b77a6bb04e0f599ceaa17573e36cc091476a9c01355a0ec"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/native_transfer_v001/completion_v001.json",
+      "bytes": 46049,
+      "sha256": "d59a40ffa759e84631369d396821a3a67b657cb0b8e3ad7de29a421711ed802e"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/native_transfer_v001/INTERFACES_v001.md",
+      "bytes": 9579,
+      "sha256": "3708b36bc378686d2d5b65ae5cbbd6e15211a28068dbdfe74c3c22c093a34374"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_transfer_core_completion_v001.json",
+      "bytes": 2794,
+      "sha256": "f9c70f3387eac69dfcb7500269b1e8e8a2b0fb9f087bbc46b28023681f1548fe"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_transfer_checker_completion_v001.json",
+      "bytes": 8209,
+      "sha256": "99699ba8be8bf03d2f66bc54a2663e444bcffd937495314d57f61ebec1c94dc1"
+    },
+    {
+      "path": "work/research_hub_20261016/native_transfer_literal_v001/literal_roundtrip01/verification.json",
+      "bytes": 73971,
+      "sha256": "38a49f2cc5638e86028035ce9fd52acfb1d351c238249a2167f139ba768c5c3c"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_transfer_source_intake_v001.json",
+      "bytes": 9548,
+      "sha256": "8aae26113b8319d04098c3b6a94cfdde45b8d99b20aed10e6c56fdceaf2b4dc6"
+    },
+    {
+      "path": "work/method_construction_20261016/native_transfer_v001/method_v015_readonly_READY.json",
+      "bytes": 20121,
+      "sha256": "bb7ae77efce96a0d451c2d5051dafc1743adab2bac14004bb1b56dace20a773d"
+    }
+  ],
+  "verified_canonical_pins_at_preparation": [
+    {
+      "path": "PLAN.md",
+      "bytes": 24626,
+      "sha256": "c25d7ad2e9051645e265398a3764e1e77a1126f0fa886cd8b01ccbcceb586c11"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 2653,
+      "sha256": "dabff87419fc4e78c805158f519034ab1fc6402b178e8cd99ca0d82857c16dba"
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "bytes": 9820,
+      "sha256": "156557f78d39ad097f16df9f571df7b6b27cbef9dc0b38566ae0e4fa8be42970"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 26081,
+      "sha256": "3fb4b3bb91d0815c52e67c30626b3088145c861e0e3c06899e63c89980acad79"
+    },
+    {
+      "path": "DECISIONS.md",
+      "bytes": 510211,
+      "sha256": "8f1dced816d47a277a39939d053576ced9b8faab78b6dbe5087a8bfa4b4e1f55"
+    },
+    {
+      "path": "knowledge/project.json",
+      "bytes": 61677,
+      "sha256": "ea3da63689fb4f868ff1fa51633dada640833ea206dc4c4e213e45bfe1189d80"
+    },
+    {
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "bytes": 92960,
+      "sha256": "dc431f4fde258ecc37e5dd01b5bc453cf43461a3a1d06a11c3dd788c8ae64cd5"
+    },
+    {
+      "path": "coordination/research_hub_20261016/reanchor_cycle.json",
+      "bytes": 7678,
+      "sha256": "ce02d6380aa8cbb92d656216ffb91b99f30766321c0cda0925fc93202684c5c4"
+    },
+    {
+      "path": "docs/tasks/T8-he-st-measure.md",
+      "bytes": 4898,
+      "sha256": "417567ba1158751af5b35b17d7f4996399f9debdb9b11bf2ec74b31fbc662eae"
+    }
+  ],
+  "read_coverage": [
+    "FULL mandate and FULL PLAN separately",
+    "FULL principles; AGENTS recovered bounded tail; current STATE/HANDOFF and latest decisions",
+    "live Git/status and registry/cycle/modelpolicy/continuation",
+    "FULL accepted native transfer root intake;23 consequential runtime/receipt pins and METHOD READY verified"
+  ],
+  "next_action": "Inspected private exact-byte source sync, NEW90s/3s finite card, one actual supplied-server validation under D234; no old retry",
+  "memory_writes": false,
+  "background_automation": false,
+  "child_thread": "01a14d67-b5c6-7d70-a763-355327fc74dd",
+  "child_host": "local",
+  "child_created_utc": "2026-10-18T05:07:05.509370+00:00",
+  "child_title": "VirtualST 项目中枢 V014：患者迁移有限验证",
+  "root_create_calls": 1,
+  "D246_creation_count_after": 3,
+  "sidebar_items_verified": 47,
+  "sidebar_child_membership_verified": true,
+  "creation_registration_metadata_updated_utc": "2026-10-18T05:09:32.280283+00:00",
+  "registered_utc": "2026-10-18T05:14:14.489556+00:00",
+  "child_readonly_recovery_ack_received": true,
+  "readonly_recovery_ack_pin": {
+    "path": "work/research_hub_20261016/hub013_child_readonly_READY.json",
+    "bytes": 20126,
+    "sha256": "221209a6f1fbb24fa8cb21b077e94431e7fad05a78f227165119a876c918fbc1"
+  },
+  "predecessor_canonical_writes": "ALL_SHARED_INDEX_GIT_SERVER_SOURCE_STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
+  "actual_ready_child_creation_metadata_deltas": "ActualID/READY/sidebar/counter/finalregistration metadata ONLY; science unchanged",
+  "current_git_head_at_transfer": "6cdee02dbdec9438f864cf3b6bca235bf0cb853e",
+  "verified_canonical_pins_at_transfer": [
+    {
+      "path": "STATE.md",
+      "bytes": 3156,
+      "sha256": "78ca394089a9bdc9c62132620fabe91f724552e52c1f2fcb689e491d4ae6fe89"
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "bytes": 10323,
+      "sha256": "1d8b45b909157cce118b3f725192d10f96dc95e9bfa0e48117a38b243c0bdc36"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 24975,
+      "sha256": "59a84e09eda86cf96fc0354c3495139d799eed2ba342a1052c79d63fc954d2f7"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 26513,
+      "sha256": "bb3833cb1abbef35cc98269c13b8a805600c0c0462960cbe5455c95c4eafac1b"
+    },
+    {
+      "path": "DECISIONS.md",
+      "bytes": 510716,
+      "sha256": "cc3cd44559d4f07fcf1312e9938d65532bada5505fea0c211ad1a4b35fb08f2e"
+    },
+    {
+      "path": "knowledge/project.json",
+      "bytes": 60488,
+      "sha256": "aa79a97c1f6af83d9a898afce244a2b0acb4b74a60c4feaffb156a94f62bb2d9"
+    },
+    {
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "bytes": 94254,
+      "sha256": "2a54da8726f17040f19d394491ea1d6e005f7557491ee9ed9e882cefbd119240"
+    },
+    {
+      "path": "coordination/research_hub_20261016/reanchor_cycle.json",
+      "bytes": 8094,
+      "sha256": "fd03750992887269839a9eb7d04858a5641c84e06aa7301d0f30548fb5f22d49"
+    }
+  ],
+  "handoff_sha256_at_transfer": "1d8b45b909157cce118b3f725192d10f96dc95e9bfa0e48117a38b243c0bdc36"
+}

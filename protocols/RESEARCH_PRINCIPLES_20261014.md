@@ -52,3 +52,35 @@ association targets need a task-benefit bridge; do not replace the main question
 merely because their algebra is convenient. Every5 recordedactualhubcompactions
 perform project-level review; retain mandatory recovery after every event.
 Cycle/read coverage: coordination/research_hub_20261016/reanchor_cycle.json.
+
+
+## D246: full-stack organization after every five new conversations
+
+Direct user instruction on2026-10-18: after every five newly created VirtualST
+conversations, perform a full-stack organization/classification and review each
+part's plan and direction. Count confirmed app-chat creations across CENTRAL_HUB,
+METHOD, LITERATURE and any newly authorized VirtualST chat. Ordinary collaboration
+subagents, messages, reopening an existing chat and reading historical handoffs do
+not count. One creation counts once by actual threadID; resolve unknown outcomes
+before retrying. This new counter starts at zero at adoption; historical sidebar
+membership is not retroactive creation evidence.
+
+The hub alone updates coordination/research_hub_20261016/reanchor_cycle.json after
+each creation; worker creators report actual threadID/event for deduplication.
+At counts5,10,15,... complete an integrated review of code/modules and
+interfaces; mathematical methods and scientific direction; original literature
+and reading gaps; data/source/assay/patient mapping and manifests; environments,
+server/compute dependencies and resources; outputs, claims, failures and provenance;
+role/file ownership and task dependencies; Git/private-sync and navigation. Reuse
+existing indexes and the sole PLAN. Classify active, frozen, superseded and pending
+parts; reconcile actual evidence; set each part's next objective, dependency,
+owner and stop/continue condition. Save actual inventory/read coverage and the
+resulting plan changes in the existing project records. Finish a necessary atomic
+ownership transfer, then do a due review before new scientific release/direction
+work. Organization does not itself authorize deletion, a new scientific mainline
+or an unbounded validation campaign.
+
+Retain recovery after every actual compaction and the earlier five-root-compaction
+review counter. A single sufficiently broad recorded review can satisfy both
+triggers when due; never fabricate a past review or event count. This is a
+project-workflow rule, not an automation or global-memory write.

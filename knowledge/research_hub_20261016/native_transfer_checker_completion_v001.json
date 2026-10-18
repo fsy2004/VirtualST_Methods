@@ -1,0 +1,168 @@
+{
+  "schema": "virtualst.native_transfer.checker_completion.v001",
+  "created_utc": "2026-10-18T04:57:50.532140+00:00",
+  "status": "COMPLETE_STOPPED_CONSTRUCTED_INTEGRATION_PASS",
+  "owner": "/root/native_transfer_checker",
+  "root_owner": "01a14d16-3552-7963-acbc-6944bf8f66ca",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "authority": "Registered disjoint saved-output checker scope under D234/D247; no actual scientific invocation by this helper",
+  "source_pins": [
+    {
+      "path": "tools/research_hub_20261016/verify_native_transfer_v001.py",
+      "bytes": 79667,
+      "sha256": "3b17a33f5a9eb6399b77a6bb04e0f599ceaa17573e36cc091476a9c01355a0ec"
+    }
+  ],
+  "test_pins": [
+    {
+      "path": "tests/research_hub_20261016/native_transfer_verifier_v001/test_saved_checks.py",
+      "bytes": 21912,
+      "sha256": "868efaee8bfb4e4e34a5222e9ae7064805dfd95ef31bb3a019f17e7b810d65a6"
+    }
+  ],
+  "public_interface": {
+    "call": "verify(output_dir, *, mode='actual', original_output_root=None) -> dict",
+    "cli": "python -B tools/research_hub_20261016/verify_native_transfer_v001.py --output-dir OUTPUT --mode actual|constructed [--original-output-root ORIGINAL]",
+    "alias": "--output is accepted for earlier root orchestration",
+    "output_mutation": false
+  },
+  "contracts": [
+    {
+      "path": "coordination/research_hub_20261016/NATIVE_TRANSFER_OUTPUTS_v001.md",
+      "bytes": 6877,
+      "sha256": "ad676be0d6a18940b7cc7f2827adc88f4b587cde661bd932c34272421cb55efe"
+    },
+    {
+      "path": "knowledge/method_construction_20261016/native_transfer_v001/INTERFACES_v001.md",
+      "bytes": 9579,
+      "sha256": "3708b36bc378686d2d5b65ae5cbbd6e15211a28068dbdfe74c3c22c093a34374"
+    }
+  ],
+  "method_final_completion": {
+    "path": "knowledge/method_construction_20261016/native_transfer_v001/completion_v001.json",
+    "bytes": 46049,
+    "sha256": "d59a40ffa759e84631369d396821a3a67b657cb0b8e3ad7de29a421711ed802e"
+  },
+  "latest_exact_version_unit_run": {
+    "command": "C:/Users/fsy/AppData/Local/Programs/Python/Python312/python.exe -B -m unittest discover -s tests/research_hub_20261016/native_transfer_verifier_v001 -v",
+    "status": "PASS",
+    "exit_code": 0,
+    "test_methods": 12,
+    "unittest_seconds": 1.33,
+    "evidence": "Observed exec_command result chunk 828b63 after final selection-ledger/identifier patch; source and tests have not changed since that run",
+    "source_pins": [
+      {
+        "path": "tools/research_hub_20261016/verify_native_transfer_v001.py",
+        "bytes": 79667,
+        "sha256": "3b17a33f5a9eb6399b77a6bb04e0f599ceaa17573e36cc091476a9c01355a0ec"
+      },
+      {
+        "path": "tests/research_hub_20261016/native_transfer_verifier_v001/test_saved_checks.py",
+        "bytes": 21912,
+        "sha256": "868efaee8bfb4e4e34a5222e9ae7064805dfd95ef31bb3a019f17e7b810d65a6"
+      }
+    ],
+    "coverage": [
+      "bounded nonpickle NPZ/object rejection",
+      "duplicate archive members and header-shape lies",
+      "duplicate/nonfinite JSON and canonical identities",
+      "confined paths and relocated output mapping",
+      "observed zeros/missing values/residual decomposition",
+      "equal-case primary strictly greater than20percent",
+      "actual dimension and separate support/model seed gate",
+      "exact20 wrapper LOPO/no config selection",
+      "Adam attempt/executed/committed units independent of history length",
+      "nested core/factorization units and unknown backend work",
+      "16predictions then seal before every held read",
+      "no Torch or virtualst import in the standalone checker test process"
+    ]
+  },
+  "earlier_persisted_unit_run": {
+    "receipt": {
+      "path": "work/research_hub_20261016/native_transfer_checker_v001/unit_run_de3f826d25984012b13ccffed24a39da/receipt.json",
+      "bytes": 955,
+      "sha256": "6b09be7cdca98f9eb800bcc2e7e4fe1ecf442266a45e9b86f2b0127ec9e70b7f"
+    },
+    "stderr": {
+      "path": "work/research_hub_20261016/native_transfer_checker_v001/unit_run_de3f826d25984012b13ccffed24a39da/stderr.txt",
+      "bytes": 2084,
+      "sha256": "3038fb92fdd3eb75094871928eedf312c9a49fcc210b61b43e3d15ecf6930be3"
+    },
+    "version_note": "This retained12PASS1.294s receipt predates the final selection-ledger patch; do not present its older source pins as the final exact-version pins"
+  },
+  "complete_root_production_integration": {
+    "status": "PASS",
+    "attempt": "FIRST final-source complete invented production roundtrip01",
+    "verification": {
+      "path": "work/research_hub_20261016/native_transfer_literal_v001/literal_roundtrip01/verification.json",
+      "bytes": 73971,
+      "sha256": "38a49f2cc5638e86028035ce9fd52acfb1d351c238249a2167f139ba768c5c3c"
+    },
+    "card": {
+      "path": "work/research_hub_20261016/native_transfer_literal_v001/literal_roundtrip01/output/card.json",
+      "bytes": 54089,
+      "sha256": "61d334f70275ee802dfed6c6c9aa25d927b078957c6daac1c25e59de4c9eeb9b"
+    },
+    "card_id": "82162dc46ff22763b7a6dd626f04c13c04a7c0bc9beb288f7762891952a5f4e8",
+    "source_digest": "f295c2c0ea5b9ad02483618b13841607f3ecd7e70133fc13dfcee4d367f2b66d",
+    "checker_pin_matches_prospective_card": true,
+    "counts": {
+      "saved_fit_reports_verified": 20,
+      "models_verified": 4,
+      "predictions_verified": 16,
+      "truths_verified": 4,
+      "root_panels_verified": 5,
+      "saved_feature_pins_verified": 8,
+      "contexts_verified": 8,
+      "events_verified": 130
+    },
+    "constructed_wrapper_fits": 20,
+    "actual_scientific_fit_calls": 0,
+    "fixture_mean_primary_relative_reduction_percent": -3.77707741828538,
+    "efficacy_interpretation": "Arbitrary mechanical constructed fixture; the negative primary value is not a scientific efficacy result or actual screen",
+    "finalization_action": "Static existing JSON/interface/pin inspection only; no rerun of checker, tests or full pipeline"
+  },
+  "checked_contract": [
+    "one fixed configuration per each of four arms",
+    "four LOPO diagnostic plus one final wrapper per arm",
+    "S-only episode panels/q/spans/full-assay inventory ancestry",
+    "matched meta/ERM owned union and initialization",
+    "final T-only panel/preprocessing/q anchors and accepted-theta/head bindings",
+    "explicit legacy softplus and new composed-transfer deployment schemas",
+    "bounded saved predictor archive members/headers/expanded sizes and exact array manifests",
+    "no D/L/training targets/optimizer/teacher/callable in transfer deployment state",
+    "source/card/release/lease/supervisor actual gate and measured caps",
+    "eight exact selection/cache/context metadata boundaries",
+    "all20 fits before16 H-only predictions; all16 persisted before seal; four once-only held streams after seal",
+    "all16 original observed-entry native MSE/SSE and fixed primary/explanatory comparisons",
+    "descriptive observed gene-mean/centered residual decomposition without held calibration",
+    "explicit per-engine/per-nested-head counter units and preserved unknown work"
+  ],
+  "helper_activity": {
+    "original_scientific_inputs_opened": 0,
+    "H_caches_decoded": 0,
+    "pretrained_weights_opened": 0,
+    "models_constructed": 0,
+    "fits": 0,
+    "server_actions": 0,
+    "Git_actions": 0,
+    "installs": 0,
+    "new_actual_cards_or_releases": 0
+  },
+  "preserved_outputs": "All invented fixture trees, corrupt artifacts, observed test outputs and earlier source-version unit receipt are retained; no old scientific source/card/result was edited",
+  "limitations": [
+    "Saved consistency does not independently observe or authenticate conduct",
+    "Constructed pipeline PASS establishes interfaces/barriers/arithmetic, not scientific accuracy, optimizer optimality or generalization",
+    "Actual supervisor terminal gate has not been exercised on a new scientific output by this helper",
+    "Root owns private sync, prospective actual card/caps, numerical invocation and final scientific mainline"
+  ],
+  "ALLSTOP": true,
+  "stopped": {
+    "all_owned_writers": true,
+    "all_helpers": true,
+    "all_background_processes": true,
+    "helpers_spawned": [],
+    "running_processes": [],
+    "pending_owned_work": []
+  }
+}

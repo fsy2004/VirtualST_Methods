@@ -1,3 +1,11 @@
+D249 FINAL REGISTRATION / 2026-10-18T05:14:14.489556+00:00: sole hub V014 01a14d67-b5c6-7d70-a763-355327fc74dd; predecessor V013 01a14d16-3552-7963-acbc-6944bf8f66ca permanently ALL shared/index/Git/server/source STOPPED after this final identity registration. READY20126B/221209a6 verified;33 current and216legacy pins verified by readonly successor. Same METHODV015 frozenstandby/LITV004 completeSTOP. Sidebar47/membertrue. D246 counter3/next5; root13/review10/next15. No new actual card/invocation.
+
+D249 / PLAN8.11: NativeTransfer finalsource/completeconstructedliteral ACCEPTED_STOPPED; noactualcard/invocation. METHODV015 frozenstandby/LITV004 completeSTOP. ActualHUB013compaction -> one readonlysuccessor. D246APPcount2/next5 beforecreation; root13/review10/next15. Next inspectedprivate exactbyte source sync -> NEWfinite90s/3s card -> oneactualadaptive validation under D234.
+
+## Historical task snapshots
+
+D247 /PLAN8.09: NEW native_transfer_v001 source/independent20fit runner+savedchecker active; rootnumerical5checks+shapePASS, noactualscience. Source/outputcontracts under coordination/research_hub_20261016. LITV0043-sourcepacket acceptedSTOP; METHODV014source and rootchecker active. D246APPcount1/next5; rootcompaction12 separate.
+
 D243 / HUB V012 / 2026-10-18T03:32:31.794006+00:00: NativePSD card5287346c/source202b1445 COMPLETE/independently saved-verified; fixed primary -19.8058183886% BELOW_MINIMUM, case gains E1-21.748/F1-49.913/G2-14.210/H1+6.648%.36fits/4states/16pred4once-heldreads; supervisorPASS1499.104s/RSS2113511424B. Adam557attempt=executed/547commit;130headcalls/20048spectral/53outeraccepted. PSDdirect explanatory+11.2975%, below20; reference-profile final0adapteraccepts, conditional head-gap.000857863. NEWchecker v0036focusedchecks+actualsavedPASS repairs countingunits only; originalFAILs/frozen216pins retained. No retry or broader validation; substantial changed construction from saved evidence next.
 
 Current STATE/HANDOFF and PLAN8.06 govern. All scientificjobs terminal; NEW source/fitting requires its own changed construction and prospective finite card.

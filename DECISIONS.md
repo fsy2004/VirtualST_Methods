@@ -3327,3 +3327,137 @@ D243 / HUB V012 / 2026-10-18T03:32:31.794006+00:00: NativePSD card5287346c/sourc
 ## D244 / 2026-10-18 / Actual HUB012 continuation
 
 ONE observed ROOT automatic compaction; recover full mandate/PLAN separately and verified handoff. Count12, lastprojectreview10, next15. All jobs and helper/source writers STOPPED. Single successor replaces hub only, same sole repository, same stopped METHODV014/LITV003, continuing D234. Receipt manifests/continuation_20261018_hub_v012.json. No new scientific invocation or automatic old-result rescue.
+
+
+D244 HUB012 finalregistration: HUB012 FINAL REGISTRATION / 2026-10-18T03:42:42.637445+00:00: READY solehub V013 01a14d16-3552-7963-acbc-6944bf8f66ca; predecessorV012 01a14ab8-1a8f-7990-ba75-9ca31abfd19f ALLshared/index/Git/server/source activity STOPPED after this final registration. Same stopped METHODV014/LITV003 preserved; sidebar44/childmembership verified; count12/review10complete/next15. NativePSD failedprimary/result closed,216frozenpins unchanged. Result/source snapshot private6cdee02/tree20d1b386 verified; only continuation identity/READY/sidebar/sync metadata remain uncommitted for successor. No new scientific call. Receipt manifests/continuation_20261018_hub_v012.json. Successor proceeds saved diagnosis and substantial changed construction under D234.
+
+
+## D245 / 2026-10-18 / Saved count-mean diagnosis and changed transfer-learning construction
+
+D245 / HUB V013: final D244 ACK accepted; sole canonical/index/Git/server owner is
+01a14d16-3552-7963-acbc-6944bf8f66ca. Saved residual decomposition has zero fits,
+models or original reads: directPSD MSE118.473331=bias61.852686+centered56.620645;
+referencePSD148.699433=88.630605+60.068827. Gene-mean residual component explains
+26.777919 of30.226102 excess (~88.6%); no causal source/depth conclusion or held
+calibration. Root owns saved-array/source intake and critical changed-mechanism
+construction. METHODV014 owns NEW native_psd_diagnosis_v001 saved-JSON output;
+LITV003 owns NEW v014_patient_transfer originals; all previous source remains
+frozen. Critical native_transfer_math6-astra/ultra owns two NEW construction files.
+Next: integrate these actual findings into a complete changed estimator/training
+mechanism, then NEW source/essential discriminator; no new scientific invocation,
+old-card retry or additional ordinary human gate. Finalmainline remains user-owned.
+
+
+## D246 /2026-10-18 / Full-stack review after every five new conversations
+
+Direct user instruction on2026-10-18: after every five newly created VirtualST
+conversations, perform a full-stack organization/classification and review each
+part's plan and direction. Count confirmed app-chat creations across CENTRAL_HUB,
+METHOD, LITERATURE and any newly authorized VirtualST chat. Ordinary collaboration
+subagents, messages, reopening an existing chat and reading historical handoffs do
+not count. One creation counts once by actual threadID; resolve unknown outcomes
+before retrying. This new counter starts at zero at adoption; historical sidebar
+membership is not retroactive creation evidence.
+
+The hub updates coordination/research_hub_20261016/reanchor_cycle.json after each
+creation. At counts5,10,15,... complete an integrated review of code/modules and
+interfaces; mathematical methods and scientific direction; original literature
+and reading gaps; data/source/assay/patient mapping and manifests; environments,
+server/compute dependencies and resources; outputs, claims, failures and provenance;
+role/file ownership and task dependencies; Git/private-sync and navigation. Reuse
+existing indexes and the sole PLAN. Classify active, frozen, superseded and pending
+parts; reconcile actual evidence; set each part's next objective, dependency,
+owner and stop/continue condition. Save actual inventory/read coverage and the
+resulting plan changes in the existing project records. Finish a necessary atomic
+ownership transfer, then do a due review before new scientific release/direction
+work. Organization does not itself authorize deletion, a new scientific mainline
+or an unbounded validation campaign.
+
+Retain recovery after every actual compaction and the earlier five-root-compaction
+review counter. A single sufficiently broad recorded review can satisfy both
+triggers when due; never fabricate a past review or event count. This is a
+project-workflow rule, not an automation or global-memory write.
+
+
+## D247 /2026-10-18 / Complete patient-predictive estimator and NEW source implementation
+
+D247 CURRENT construction: Native patient-predictive molecular regression, complete
+math native_transfer_next_construction_v001.md/json + root mathintakev001 and
+initialization_amendment_v001.md. Changed mechanism is H-context mean/local complete
+fitting spans, exact masked fullrank-residual/output-coupled ridge with shrunk
+fitting-patient offsets, and excluded-patient projected raw-risk outer learning.
+H-only native outputmax(0,a*q+X*B); no arbitrarysupportadditivity or depthidentification.
+METHODV014 owns NEWnative_transfer_v001 fourprefixes excluding root solver/test.
+Rootcore5unittestchecks and oneinvented64x128shapePASS;9constructedsolves/4reject,
+noactualscience. Next NEWsource/essentialknownlaw+literalintegration then a NEW
+finiteprospectivecard; existingPSD216pins/failedprimary immutable. D246 APPcount1/
+next5; rootcompaction12/review10/next15 independent. Finalmainline remainsuser-owned.
+
+### Closed D240 construction and evidence
+
+D247 literature-only finalregistration: LITV004 01a14d2c-e1d0-7891-8e1d-c8eb429ae6fe replaces stoppedV003 01a147d4-99c8-7851-8ae1-423eb625113d; READY14901B/f71de551 verified, sidebar45/membertrue. Same boundedv014 prefixes; APPcount1/next5, rootcompaction12 unchanged. ACK releases bounded remaining primarypacket only; no scientific call.
+
+
+## D248 /2026-10-18 / New estimator final source and production literal accepted
+
+D248 / HUB V013: final native_transfer_v001 source COMPLETE_STOPPED/sourceDigest
+33cf7545 after7context+6training+7persistence distinct helper checks,15fixedlaw fits
+andONE completeatomicprofile (fit16.592s/total31.425s/RSS1.03GB). Meta losesERM on
+sharedlaw andridge onunrelatedlaw; equalHhidden scale remainsunrecovered. Noefficacy
+claim. Root FIRST completeproductionliteral PASS20wrappers/4reloads/16predictions/
+4truth/5panels/8contexts/130events withfinalsavedchecker;0actualscience/originalRNA.
+RuntimecodeallSTOP; oldMETHODV014 actualcompaction produced ONEreadonlyMETHODV015
+child01a14d5b-d9f9-77d1-b009-1565ef7d96b0, awaitingactualIDACK; no sourceedit/test
+pending. LITV004 acceptedSTOP. D246APPcount2/next5, rootcompaction12/review10/next15.
+Next inspectedprivate source sync/NEWfinitecard/oneactualadaptive validation under
+continuingD234. Source/core/checker andalloldcards preservepins; no ordinaryhuman gate.
+
+
+## D249 /2026-10-18 / Actual HUB013 compaction and verified continuation
+
+# D249 / HUB V013 actual compaction handoff
+
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods. Hub V013
+01a14d16-3552-7963-acbc-6944bf8f66ca is preparing ONE V014 successor after an
+observed automatic compaction. Receipt manifests/continuation_20261018_hub_v013.json
+controls creation and final registration. Until ACK, the child is READ_ONLY.
+All scientific/source/helper jobs terminal; no new actual NativeTransfer card,
+release or invocation exists. No original biological inputs were opened this round.
+
+D246 new user rule: every5 confirmed newly created VirtualST app conversations
+across hub/method/literature roles triggers full-stack classification and each
+part's plan/direction review. Actual threadID dedup; counter2/next5 before pending
+root successor, separate from rootcompaction13/review10/next15. No automation.
+
+Native patient-predictive molecular regression final source accepted. Intake:
+knowledge/research_hub_20261016/native_transfer_source_intake_v001.json
+SHA8aae26113b8319d04098c3b6a94cfdde45b8d99b20aed10e6c56fdceaf2b4dc6.
+Worker sourceDigest33cf7545;18runtime intake digestb7d832df. Root final production
+literal PASS20wrapperfits/4reloads/16predictions/4truth/5panels/8contexts/130events.
+These are invented constructed inputs, no efficacy result. Fixed-law meta loses
+ERM on shared law and ridge on unrelated law; equalH hidden scale unrecovered.
+Full atomic profile fit16.592s/total31.425s/RSS1030524928B, not actual server timing.
+
+METHODV015 01a14d5b-d9f9-77d1-b009-1565ef7d96b0 READY verified and registered
+STANDBY_FROZEN; predecessor14 permanently allSTOP. LITV004
+01a14d2c-e1d0-7891-8e1d-c8eb429ae6fe completeSTOP. Root helpers allSTOP.
+
+Closed NativePSD invoked once, primary-19.8058183886% below20minimum. Original
+216sourcepins/results retained, no retry. Same8adaptiveHER2ST, no independent
+confirmation/finecelltruth/finalmainline. Saved residual decomposition is descriptive.
+
+Next: inspect final smalltext diff/scope/sensitive content and preserve exact source
+bytes at Git staging; verify owned-private account/repo/tip, commit/sync. Prepare
+NEW prospective card using accepted metadata factory (not yet called), wrapper90s,
+source88s/reserve3s,total2400s,RSS8GiB/GPU4GiB/1thread. Then inspect supplied server
+and existing inputs metadata only, exclusive source export/one finite actual run,
+saved checker/allcase costs. No old-card retry or extra ordinary approval under
+D186/D223/D234. Finalmainline/material choices/publicrelease/contact/automation
+remain user-owned. Last exact private commit6cdee02/tree20d1b386; current owned
+smalltext changes uncommitted. Full next instructions in HANDOFF_N3.md.
+
+MethodV015 READY verified; root registration ACK releases frozen standby only. Sole sourceintake/runtimepins and constructedliteral receipt rehashed23pins PASS; no new scientific computation. Existing prehandoff backup retained. One root successor only, rootcount13 separate from D246counter2 before creation.
+
+
+D249 FINAL REGISTRATION / 2026-10-18T05:14:14.489556+00:00: sole hub V014 01a14d67-b5c6-7d70-a763-355327fc74dd; predecessor V013 01a14d16-3552-7963-acbc-6944bf8f66ca permanently ALL shared/index/Git/server/source STOPPED after this final identity registration. READY20126B/221209a6 verified;33 current and216legacy pins verified by readonly successor. Same METHODV015 frozenstandby/LITV004 completeSTOP. Sidebar47/membertrue. D246 counter3/next5; root13/review10/next15. No new actual card/invocation.
+

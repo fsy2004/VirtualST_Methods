@@ -1,8 +1,8 @@
 # VirtualST research plan
 
-Version8.06 / 2026-10-18 / D243. D211 whole-project reanchor retained.
+Version8.11 / 2026-10-18 / D249. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
-Current hub V012 01a14ab8-1a8f-7990-ba75-9ca31abfd19f; predecessor shared/Git/server writes STOPPED.
+Current hub V014 01a14d67-b5c6-7d70-a763-355327fc74dd; predecessorV013 ALLshared/index/Git/server/source activity STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English project records. Routine gpt-6.1-sol/ultra;
 key innovation only gpt-6-astra/ultra; no fallback/runtime attestation.
@@ -24,6 +24,13 @@ identified by this output. Auxiliary association/query routes remain preserved;
 they need a demonstrated benefit to expression or another useful capability.
 
 ## L1 — Evidence stages and correction rules
+
+D246 ongoing organization: count all confirmed new VirtualST app conversations
+from adoption across hub/method/literature roles. Every5 creations perform a
+full-stack classification and per-part plan/direction review using actual sources,
+results, environments and ownership. Counter3/next5 is in the existing
+reanchor_cycle.json; ordinary subagents/messages do not count. Retain the separate
+root-compaction cadence and reuse a joint review if both are due.
 
 1. Reconcile original methods/code and project outcomes; derive a complete task-
    specific observation, representation, estimator and training/deployment algorithm.
@@ -47,6 +54,21 @@ Do not rescue old candidates with more steps/rank/data/caps or rewrite old outco
 Correct a concrete issue in a NEW version and charge all fitting work.
 
 ## L2 — Accepted fusion development direction / D234
+
+D247 CURRENT construction: Native patient-predictive molecular regression, complete
+math native_transfer_next_construction_v001.md/json + root mathintakev001 and
+initialization_amendment_v001.md. Changed mechanism is H-context mean/local complete
+fitting spans, exact masked fullrank-residual/output-coupled ridge with shrunk
+fitting-patient offsets, and excluded-patient projected raw-risk outer learning.
+H-only native outputmax(0,a*q+X*B); no arbitrarysupportadditivity or depthidentification.
+Final source accepted by native_transfer_source_intake_v001.json; all source,
+tests and literal checks are COMPLETE_STOPPED. METHODV015 is registered frozen
+standby; LITV004 is complete/stopped. Constructed evidence is not real efficacy.
+D246 APPcount3/next5 after confirmed readonly root successor; rootcompaction13/review10/
+next15 is separate. Final scientific mainline remains user-owned.
+
+
+### Closed D240 construction and evidence
 
 D240 current construction replaces the failed softplus/joint training with Native quadratic mean projection: m=epsilon+zTQz,QPSD, exact native C/t/u statistics, convex anchored raw-MSE head, conditional-gap profiled adapter and fixed-H bounded fitting-reference coordinate. Deterministic .8on/.2off risk; no joint auxiliary in this next mean study. Complete math fusion_next_construction_v002.md; root intake native_psd_math_intake_v001.json; source contract NATIVE_PSD_SOURCE_SLICE_v001.md. METHODV014 implements NEWnative_psd_v001, excluding root core. Root prepares4arms (softplusdirect primary; PSDdirect/profile; PSDreference/profile candidate; same-forwardPSDreference/factorBP),2controls/4LOPO+final=36fits ifcomplete. Actual caps/card await necessary constructed runtime/source integration; no extra human stage gate. This is development, not finalmainline selection.
 
@@ -152,6 +174,44 @@ Same8HER2ST cases are adaptive engineering material, not fresh confirmation.
 
 ## L3 — Current D234 queue; retained D230 evidence snapshot
 
+D249 / actual HUB013 compaction: source intake ACCEPTED_CONSTRUCTED_ONLY, no new
+actual card or invocation. METHODV015 READY checked/registered frozen standby;
+LITV004 and all root helpers STOPPED. One successor is required by the actual
+compaction event, tracked in manifests/continuation_20261018_hub_v013.json. Startup
+READ_ONLY until actual-ID registration ACK. D246 APPcount3/next5 after actual creation;
+rootcompaction13/review10/next15. Next source/private sync -> NEW finite card -> one
+actual adaptive validation under D234. Preserve accepted execution bytes: Git
+core.autocrlf=true, text/eol unspecified for new source; stage without normalizing
+and compare immutable commit blob SHA256 with accepted pins. No source rerun or
+scientific rescue is needed for the administrative transfer.
+
+### Historical progression through D248
+
+D248 / HUB V013: final native_transfer_v001 source COMPLETE_STOPPED/sourceDigest
+33cf7545 after7context+6training+7persistence distinct helper checks,15fixedlaw fits
+andONE completeatomicprofile (fit16.592s/total31.425s/RSS1.03GB). Meta losesERM on
+sharedlaw andridge onunrelatedlaw; equalHhidden scale remainsunrecovered. Noefficacy
+claim. Root FIRST completeproductionliteral PASS20wrappers/4reloads/16predictions/
+4truth/5panels/8contexts/130events withfinalsavedchecker;0actualscience/originalRNA.
+RuntimecodeallSTOP; oldMETHODV014 actualcompaction produced ONEreadonlyMETHODV015
+child01a14d5b-d9f9-77d1-b009-1565ef7d96b0, awaitingactualIDACK; no sourceedit/test
+pending. LITV004 acceptedSTOP. D246APPcount2/next5, rootcompaction12/review10/next15.
+Next inspectedprivate source sync/NEWfinitecard/oneactualadaptive validation under
+continuingD234. Source/core/checker andalloldcards preservepins; no ordinaryhuman gate.
+
+D245 / HUB V013: final D244 ACK accepted; sole canonical/index/Git/server owner is
+01a14d16-3552-7963-acbc-6944bf8f66ca. Saved residual decomposition has zero fits,
+models or original reads: directPSD MSE118.473331=bias61.852686+centered56.620645;
+referencePSD148.699433=88.630605+60.068827. Gene-mean residual component explains
+26.777919 of30.226102 excess (~88.6%); no causal source/depth conclusion or held
+calibration. Root owns saved-array/source intake and critical changed-mechanism
+construction. METHODV014 owns NEW native_psd_diagnosis_v001 saved-JSON output;
+LITV003 owns NEW v014_patient_transfer originals; all previous source remains
+frozen. Critical native_transfer_math6-astra/ultra owns two NEW construction files.
+Next: integrate these actual findings into a complete changed estimator/training
+mechanism, then NEW source/essential discriminator; no new scientific invocation,
+old-card retry or additional ordinary human gate. Finalmainline remains user-owned.
+
 D243 / HUB V012 / 2026-10-18T03:32:31.794006+00:00: NativePSD card5287346c/source202b1445 COMPLETE/independently saved-verified; fixed primary -19.8058183886% BELOW_MINIMUM, case gains E1-21.748/F1-49.913/G2-14.210/H1+6.648%.36fits/4states/16pred4once-heldreads; supervisorPASS1499.104s/RSS2113511424B. Adam557attempt=executed/547commit;130headcalls/20048spectral/53outeraccepted. PSDdirect explanatory+11.2975%, below20; reference-profile final0adapteraccepts, conditional head-gap.000857863. NEWchecker v0036focusedchecks+actualsavedPASS repairs countingunits only; originalFAILs/frozen216pins retained. No retry or broader validation; substantial changed construction from saved evidence next.
 
 D244 actual HUB012 compaction: count12/review10complete/next15, one successor via manifests/continuation_20261018_hub_v012.json. All jobs/source roles STOPPED; next saved diagnosis/changed mathematical construction, no old-card retry. Handoff controls concrete ownership.
@@ -242,3 +302,7 @@ Single successor via manifests/continuation_20261018_hub_v011.json. No actual
 fusion invocation yet. D234 authorization and protocolv002 retained.
 
 D235 HUB011 finalregistration: READY solehub V012 01a14ab8-1a8f-7990-ba75-9ca31abfd19f; predecessorV011 ALLshared/index/Git/serverwritesSTOPPED. Same stoppedworkerIDs, sidebar43/childmembership verified. Finalsource literal and actualserver queue retained.
+
+D244 HUB012 finalregistration: solehub V013 01a14d16-3552-7963-acbc-6944bf8f66ca; predecessorV012 ALLshared/index/Git/server/source STOPPED. Same stopped workerIDs, sidebar44/childmembership verified, count12/review10complete/next15. Result closed; next substantial changed construction from saved evidence.
+
+D249 finalregistration: READY solehub V014 01a14d67-b5c6-7d70-a763-355327fc74dd; predecessorV013 ALLSTOP after this final registration. Same stoppedMETHODV015/LITV004 preserved. Counter3/next5 and root13/review10/next15; source accepted/noactualcard. Actual-ID ACK releases concrete source/private-sync/card/onefiniteD234run queue.

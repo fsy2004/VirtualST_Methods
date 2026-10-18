@@ -3,7 +3,7 @@
   "scope": "central_hub_lineage_project_level; worker-role recoveries remain separate",
   "direct_user_instruction_date": "2026-10-17",
   "cadence_observed_compactions": 5,
-  "observed_event_count": 12,
+  "observed_event_count": 13,
   "observed_events": [
     {
       "event": "HUB_V001_20261017_OBSERVED_AUTOMATIC_COMPACTION",
@@ -71,6 +71,12 @@
       "receipt": "manifests/continuation_20261018_hub_v012.json",
       "recorded_observed_event": true,
       "observed_utc": "2026-10-18T03:32:31.794006+00:00"
+    },
+    {
+      "event": "HUB_V013_20261018_OBSERVED_AUTOMATIC_COMPACTION",
+      "receipt": "manifests/continuation_20261018_hub_v013.json",
+      "recorded_observed_event": true,
+      "observed_utc": "2026-10-18T05:06:01.105670+00:00"
     }
   ],
   "current_review": "D231_COMPLETED_PROJECT_REANCHOR_COVERS_HUB006_THROUGH010",
@@ -108,5 +114,67 @@
     ],
     "changed_plan": "Native-expression source fidelity/oracle/pixel learnability before actual token integration and any prospective real card",
     "limits": "No claim every source line/paper was reread; exact source depth is recorded. No scientific fit or new efficacy from review."
+  },
+  "conversation_creation_review": {
+    "authority": "D246 direct user2026-10-18",
+    "effective_utc": "2026-10-18T03:59:24.241932+00:00",
+    "cadence_confirmed_new_conversations": 5,
+    "scope": "All newly created VirtualST app chats across roles after adoption",
+    "count_at_adoption": 0,
+    "confirmed_creation_count": 3,
+    "last_completed_review_creation_count": 0,
+    "next_due_creation_count": 5,
+    "creations": [
+      {
+        "creation_number": 1,
+        "thread_id": "01a14d2c-e1d0-7891-8e1d-c8eb429ae6fe",
+        "host": "local",
+        "role": "LITERATURE_V004",
+        "event": "LITERATURE_V003_20261018_ACTUAL_AUTOMATIC_COMPACTION",
+        "created_utc": "2026-10-18T04:03:57.470168+00:00",
+        "actual_tool_result_confirmed": true,
+        "title": "VirtualST 文献 V004：患者迁移理论整合"
+      },
+      {
+        "creation_number": 2,
+        "thread_id": "01a14d5b-d9f9-77d1-b009-1565ef7d96b0",
+        "host": "local",
+        "role": "METHOD_V015",
+        "event": "METHOD_V014_ACTUAL_AUTOMATIC_COMPACTION_20261018",
+        "created_utc": "2026-10-18T04:56:17.810215+00:00",
+        "actual_tool_result_confirmed": true,
+        "title": "VirtualST 方法 V015：患者迁移估计器收尾"
+      },
+      {
+        "creation_number": 3,
+        "thread_id": "01a14d67-b5c6-7d70-a763-355327fc74dd",
+        "host": "local",
+        "role": "CENTRAL_HUB_V014",
+        "event": "HUB_V013_20261018_OBSERVED_AUTOMATIC_COMPACTION",
+        "created_utc": "2026-10-18T05:07:05.509370+00:00",
+        "actual_tool_result_confirmed": true,
+        "title": "VirtualST 项目中枢 V014：患者迁移有限验证"
+      }
+    ],
+    "historical_total_before_adoption": "UNKNOWN_NOT_BACKFILLED_FROM_SIDEBAR",
+    "excluded": [
+      "collaboration subagents",
+      "messages",
+      "existing chat reopen",
+      "historical receipt recovery"
+    ],
+    "review_scope": [
+      "code/modules/interfaces",
+      "method mathematics and scientific direction",
+      "original literature and reading gaps",
+      "data/source/assay/patient manifests",
+      "environment/server/compute/resources",
+      "outputs/claims/failures/provenance",
+      "role ownership/task dependencies",
+      "Git/private sync/navigation"
+    ],
+    "review_requirements": "Actual inventory/readcoverage; classify active/frozen/superseded/pending; eachpart objective/dependencies/owner/nextstep/stoprules; update sole PLAN and existing indexes",
+    "current_due": false,
+    "completed_reviews": []
   }
 }

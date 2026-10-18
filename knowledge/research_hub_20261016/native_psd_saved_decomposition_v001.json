@@ -1,0 +1,798 @@
+{
+  "schema": "virtualst.native_psd.saved_residual_decomposition.v001",
+  "created_utc": "2026-10-18T03:46:24.588098+00:00",
+  "operation": "Descriptive exact residual identity on the existing sealed saved predictions and truth; no fit, scaling, tuning or candidate selection.",
+  "formula": "MSE = sum_g n_g mean_i(residual_ig)^2/N + sum_ig observed*(residual_ig-mean_i(residual_ig))^2/N",
+  "inputs": [
+    {
+      "path": "work/research_hub_20261016/native_psd_server_v001/run01/saved_small_v001/truth/E1.npz",
+      "bytes": 45274,
+      "sha256": "fffcbda0c298983362e159942dce0ca3be69e500c7f1777da8e8e06ec99f3807"
+    },
+    {
+      "path": "work/research_hub_20261016/native_psd_server_v001/run01/saved_small_v001/predictions/softplus_direct__E1.npz",
+      "bytes": 41502,
+      "sha256": "4dc61048a7aeac80473a283908d562a87ab0897abbe7479bbe0aca0e400945c5"
+    },
+    {
+      "path": "work/research_hub_20261016/native_psd_server_v001/run01/saved_small_v001/predictions/psd_direct_profile__E1.npz",
+      "bytes": 41514,
+      "sha256": "62d8fb7f8e06a4c01c105344fc617afe0abeb9a8bf2d2ec39fe58b93f573cd72"
+    },
+    {
+      "path": "work/research_hub_20261016/native_psd_server_v001/run01/saved_small_v001/predictions/psd_reference_profile__E1.npz",
+      "bytes": 41526,
+      "sha256": "3009e9d0aa955855e851d1b2ce06e8fb6d86dba62e48bcaf62675a802a7bf641"
+    },
+    {
+      "path": "work/research_hub_20261016/native_psd_server_v001/run01/saved_small_v001/predictions/psd_reference_bp__E1.npz",
+      "bytes": 41506,
+      "sha256": "fc65aaa73d07cc341375dd01a5cb83b9e7e10f8af8a92fbb64065cc5bd7d0ec1"
+    },
+    {
+      "path": "work/research_hub_20261016/native_psd_server_v001/run01/saved_small_v001/truth/F1.npz",
+      "bytes": 45274,
+      "sha256": "0d2e9dc240088e3494572e143af516c982ff142516196168162b298465f0cb09"
+    },
+    {
+      "path": "work/research_hub_20261016/native_psd_server_v001/run01/saved_small_v001/predictions/softplus_direct__F1.npz",
+      "bytes": 41502,
+      "sha256": "c37c705c873868d112c5efed4095cbbf9f15ee84dded117490d08588f96d1a3f"
+    },
+    {
+      "path": "work/research_hub_20261016/native_psd_server_v001/run01/saved_small_v001/predictions/psd_direct_profile__F1.npz",
+      "bytes": 41514,
+      "sha256": "8e39b1c63e7431f6eb690247dce77a8a39c244959865b7d6742e18710993f52d"
+    },
+    {
+      "path": "work/research_hub_20261016/native_psd_server_v001/run01/saved_small_v001/predictions/psd_reference_profile__F1.npz",
+      "bytes": 41526,
+      "sha256": "5afb6209ff1a79289b8d57b506916ee8e69652caeaf08b903240e10770debf76"
+    },
+    {
+      "path": "work/research_hub_20261016/native_psd_server_v001/run01/saved_small_v001/predictions/psd_reference_bp__F1.npz",
+      "bytes": 41506,
+      "sha256": "f40ceecca3c2f0f328444426f37cadc4aa8a6b0e469f7463c724b67df5b8cfca"
+    },
+    {
+      "path": "work/research_hub_20261016/native_psd_server_v001/run01/saved_small_v001/truth/G2.npz",
+      "bytes": 45274,
+      "sha256": "cdbf9348a3e91b4c6c51470b7b551d0c0a3afc89584481791334616d3dded0fd"
+    },
+    {
+      "path": "work/research_hub_20261016/native_psd_server_v001/run01/saved_small_v001/predictions/softplus_direct__G2.npz",
+      "bytes": 41502,
+      "sha256": "11d7e4e4e16f38a79ad4fb3490be96f671c5121a224ce6b528e1e4d60f80d597"
+    },
+    {
+      "path": "work/research_hub_20261016/native_psd_server_v001/run01/saved_small_v001/predictions/psd_direct_profile__G2.npz",
+      "bytes": 41514,
+      "sha256": "2bcc06ab29f13073416e77b48b4276ff78f7991878ee2e257b7c58f4f012dcf3"
+    },
+    {
+      "path": "work/research_hub_20261016/native_psd_server_v001/run01/saved_small_v001/predictions/psd_reference_profile__G2.npz",
+      "bytes": 41526,
+      "sha256": "c71dc21d0fed5825ea5cb1c89ca6d5c06ec2f33b222a9db4328f34b51f93d512"
+    },
+    {
+      "path": "work/research_hub_20261016/native_psd_server_v001/run01/saved_small_v001/predictions/psd_reference_bp__G2.npz",
+      "bytes": 41506,
+      "sha256": "d942809ffaef3ad7f7eabab74d5b00a17aada88f3989807c9fe2b71d5c61b31a"
+    },
+    {
+      "path": "work/research_hub_20261016/native_psd_server_v001/run01/saved_small_v001/truth/H1.npz",
+      "bytes": 45274,
+      "sha256": "f59b1eae40da0355f3386b3204b434339f1f63b598437b724fe2f6ac5bc51f92"
+    },
+    {
+      "path": "work/research_hub_20261016/native_psd_server_v001/run01/saved_small_v001/predictions/softplus_direct__H1.npz",
+      "bytes": 41502,
+      "sha256": "a00a8989ca7f3e092d54a0bb0cf9780601f0af1e81f71bd81de8f7e9b6d8a1d0"
+    },
+    {
+      "path": "work/research_hub_20261016/native_psd_server_v001/run01/saved_small_v001/predictions/psd_direct_profile__H1.npz",
+      "bytes": 41514,
+      "sha256": "67d626d7741344ba77a2452148181985220a4488bee5b06ce0aa0f3d587f4e61"
+    },
+    {
+      "path": "work/research_hub_20261016/native_psd_server_v001/run01/saved_small_v001/predictions/psd_reference_profile__H1.npz",
+      "bytes": 41526,
+      "sha256": "8706d1668b84a191099b34414b220495cc29811628e529d107295dcb3c9f6775"
+    },
+    {
+      "path": "work/research_hub_20261016/native_psd_server_v001/run01/saved_small_v001/predictions/psd_reference_bp__H1.npz",
+      "bytes": 41506,
+      "sha256": "319a5c6297e9ec42577b4ed14ed8120e8fa59c2f8b73a4ccc33c4de1e86a8eb2"
+    }
+  ],
+  "cases": {
+    "E1": {
+      "arms": {
+        "softplus_direct": {
+          "raw_mse": 186.9319391247924,
+          "squared_gene_mean_residual_component": 97.24331418436861,
+          "centered_residual_component": 89.68862494042384,
+          "gene_mean_bias_fraction": 0.5202070584601957,
+          "observed_total": 23382.0,
+          "predicted_observed_entry_total": 41443.48140703612,
+          "predicted_to_observed_total_ratio": 1.7724523739216542,
+          "residual_mean": 4.409541359139678,
+          "observed_entries": 4096,
+          "top5_squared_error_contributors": [
+            {
+              "gene": "IGHG3",
+              "mse_contribution": 51.22073889767013,
+              "gene_mean_residual": -62.58023659193738
+            },
+            {
+              "gene": "IGKC",
+              "mse_contribution": 36.31844912262545,
+              "gene_mean_residual": -20.98733272003113
+            },
+            {
+              "gene": "ERBB2",
+              "mse_contribution": 10.092366934640673,
+              "gene_mean_residual": 23.466593668566734
+            },
+            {
+              "gene": "IGHA1",
+              "mse_contribution": 7.722934502139705,
+              "gene_mean_residual": -20.273748999372003
+            },
+            {
+              "gene": "IGHM",
+              "mse_contribution": 6.243311732722591,
+              "gene_mean_residual": -17.56131585003493
+            }
+          ]
+        },
+        "psd_direct_profile": {
+          "raw_mse": 210.02397513836888,
+          "squared_gene_mean_residual_component": 128.28674724682577,
+          "centered_residual_component": 81.73722789154309,
+          "gene_mean_bias_fraction": 0.6108195369709927,
+          "observed_total": 23382.0,
+          "predicted_observed_entry_total": 33355.066985052916,
+          "predicted_to_observed_total_ratio": 1.4265275419148453,
+          "residual_mean": 2.434830806897684,
+          "observed_entries": 4096,
+          "top5_squared_error_contributors": [
+            {
+              "gene": "IGHG3",
+              "mse_contribution": 61.8732009130681,
+              "gene_mean_residual": -74.30273093798792
+            },
+            {
+              "gene": "IGKC",
+              "mse_contribution": 51.88374611759004,
+              "gene_mean_residual": -56.99062059427381
+            },
+            {
+              "gene": "ERBB2",
+              "mse_contribution": 10.804582298809311,
+              "gene_mean_residual": 23.649691752486497
+            },
+            {
+              "gene": "IGHA1",
+              "mse_contribution": 10.084267362416231,
+              "gene_mean_residual": -27.70234764326668
+            },
+            {
+              "gene": "IGHM",
+              "mse_contribution": 7.687973474450598,
+              "gene_mean_residual": -23.83017591221841
+            }
+          ]
+        },
+        "psd_reference_profile": {
+          "raw_mse": 227.58617250434557,
+          "squared_gene_mean_residual_component": 144.6044233667422,
+          "centered_residual_component": 82.98174913760334,
+          "gene_mean_bias_fraction": 0.6353831683863882,
+          "observed_total": 23382.0,
+          "predicted_observed_entry_total": 49606.96671075768,
+          "predicted_to_observed_total_ratio": 2.1215878329808264,
+          "residual_mean": 6.402579763368576,
+          "observed_entries": 4096,
+          "top5_squared_error_contributors": [
+            {
+              "gene": "IGHG3",
+              "mse_contribution": 50.78774253404741,
+              "gene_mean_residual": -63.25824661007671
+            },
+            {
+              "gene": "IGKC",
+              "mse_contribution": 29.493166401933312,
+              "gene_mean_residual": -14.333676157176798
+            },
+            {
+              "gene": "ERBB2",
+              "mse_contribution": 21.033791249546514,
+              "gene_mean_residual": 44.26809727146375
+            },
+            {
+              "gene": "MIEN1",
+              "mse_contribution": 7.4075228101267525,
+              "gene_mean_residual": 30.007513635117377
+            },
+            {
+              "gene": "TMSB10",
+              "mse_contribution": 7.064826828623182,
+              "gene_mean_residual": 21.66232198564421
+            }
+          ]
+        },
+        "psd_reference_bp": {
+          "raw_mse": 208.93324934685916,
+          "squared_gene_mean_residual_component": 114.16716767424596,
+          "centered_residual_component": 94.7660816726132,
+          "gene_mean_bias_fraction": 0.5464289098606421,
+          "observed_total": 23382.0,
+          "predicted_observed_entry_total": 47338.05586844973,
+          "predicted_to_observed_total_ratio": 2.0245511875994238,
+          "residual_mean": 5.848646452258234,
+          "observed_entries": 4096,
+          "top5_squared_error_contributors": [
+            {
+              "gene": "IGHG3",
+              "mse_contribution": 49.33234690932031,
+              "gene_mean_residual": -60.048684912287165
+            },
+            {
+              "gene": "IGKC",
+              "mse_contribution": 35.54464706718324,
+              "gene_mean_residual": -17.51457345768864
+            },
+            {
+              "gene": "ERBB2",
+              "mse_contribution": 11.206097306313046,
+              "gene_mean_residual": 26.164225138216846
+            },
+            {
+              "gene": "IGHA1",
+              "mse_contribution": 7.365064266433291,
+              "gene_mean_residual": -18.098078558152785
+            },
+            {
+              "gene": "IGHM",
+              "mse_contribution": 5.892113395034688,
+              "gene_mean_residual": -15.465671481170226
+            }
+          ]
+        }
+      },
+      "reference_minus_direct": {
+        "total_mse": 17.562197365976687,
+        "gene_mean_bias_component": 16.317676119916428,
+        "centered_component": 1.244521246060259
+      }
+    },
+    "F1": {
+      "arms": {
+        "softplus_direct": {
+          "raw_mse": 80.9108508224319,
+          "squared_gene_mean_residual_component": 32.72858557918009,
+          "centered_residual_component": 48.18226524325179,
+          "gene_mean_bias_fraction": 0.4045018096646482,
+          "observed_total": 22836.0,
+          "predicted_observed_entry_total": 33595.97039178565,
+          "predicted_to_observed_total_ratio": 1.4711845503496959,
+          "residual_mean": 2.647630509789777,
+          "observed_entries": 4064,
+          "top5_squared_error_contributors": [
+            {
+              "gene": "IGKC",
+              "mse_contribution": 24.332909307537047,
+              "gene_mean_residual": 11.841576747179008
+            },
+            {
+              "gene": "IGLC2",
+              "mse_contribution": 7.6058626591174,
+              "gene_mean_residual": 24.835636473532634
+            },
+            {
+              "gene": "TMSB10",
+              "mse_contribution": 3.862066161538582,
+              "gene_mean_residual": -6.117319582273395
+            },
+            {
+              "gene": "ERBB2",
+              "mse_contribution": 3.108675996695393,
+              "gene_mean_residual": 16.033498837058605
+            },
+            {
+              "gene": "ACTB",
+              "mse_contribution": 3.100459627934087,
+              "gene_mean_residual": -12.257455781041305
+            }
+          ]
+        },
+        "psd_direct_profile": {
+          "raw_mse": 69.87226243504011,
+          "squared_gene_mean_residual_component": 28.479667777530977,
+          "centered_residual_component": 41.392594657509136,
+          "gene_mean_bias_fraction": 0.4075961874571956,
+          "observed_total": 22836.0,
+          "predicted_observed_entry_total": 28967.508073825487,
+          "predicted_to_observed_total_ratio": 1.2685018424341166,
+          "residual_mean": 1.5087372228901297,
+          "observed_entries": 4064,
+          "top5_squared_error_contributors": [
+            {
+              "gene": "IGKC",
+              "mse_contribution": 22.641422368954036,
+              "gene_mean_residual": -26.112976270819605
+            },
+            {
+              "gene": "TMSB10",
+              "mse_contribution": 4.801996453626977,
+              "gene_mean_residual": -13.505736236769014
+            },
+            {
+              "gene": "ACTB",
+              "mse_contribution": 4.206840808886545,
+              "gene_mean_residual": -17.334712369618988
+            },
+            {
+              "gene": "MUCL1",
+              "mse_contribution": 2.6952512751759348,
+              "gene_mean_residual": 17.874123445727555
+            },
+            {
+              "gene": "ERBB2",
+              "mse_contribution": 2.271320422135826,
+              "gene_mean_residual": 9.51818606665281
+            }
+          ]
+        },
+        "psd_reference_profile": {
+          "raw_mse": 121.29560960500284,
+          "squared_gene_mean_residual_component": 64.19701695756052,
+          "centered_residual_component": 57.09859264744232,
+          "gene_mean_bias_fraction": 0.5292608460159197,
+          "observed_total": 22836.0,
+          "predicted_observed_entry_total": 45825.515577565035,
+          "predicted_to_observed_total_ratio": 2.00672252485396,
+          "residual_mean": 5.656868990542577,
+          "observed_entries": 4064,
+          "top5_squared_error_contributors": [
+            {
+              "gene": "IGKC",
+              "mse_contribution": 27.162820499473547,
+              "gene_mean_residual": 14.763282668985077
+            },
+            {
+              "gene": "IGLC2",
+              "mse_contribution": 9.118001184711918,
+              "gene_mean_residual": 26.685205874696397
+            },
+            {
+              "gene": "ERBB2",
+              "mse_contribution": 8.897631001282177,
+              "gene_mean_residual": 29.62770296283345
+            },
+            {
+              "gene": "MUCL1",
+              "mse_contribution": 5.129099700478484,
+              "gene_mean_residual": 25.189365365548646
+            },
+            {
+              "gene": "TMSB10",
+              "mse_contribution": 4.688209936860299,
+              "gene_mean_residual": 4.555427094222937
+            }
+          ]
+        },
+        "psd_reference_bp": {
+          "raw_mse": 82.0082056382418,
+          "squared_gene_mean_residual_component": 33.765787171426716,
+          "centered_residual_component": 48.2424184668151,
+          "gene_mean_bias_fraction": 0.41173669035481447,
+          "observed_total": 22836.0,
+          "predicted_observed_entry_total": 34578.86263547151,
+          "predicted_to_observed_total_ratio": 1.5142258992586928,
+          "residual_mean": 2.8894839162085395,
+          "observed_entries": 4064,
+          "top5_squared_error_contributors": [
+            {
+              "gene": "IGKC",
+              "mse_contribution": 23.84183800806959,
+              "gene_mean_residual": 10.315688504054052
+            },
+            {
+              "gene": "IGLC2",
+              "mse_contribution": 7.130921455996373,
+              "gene_mean_residual": 23.641465751385567
+            },
+            {
+              "gene": "TMSB10",
+              "mse_contribution": 4.034201423871681,
+              "gene_mean_residual": -7.495532727901015
+            },
+            {
+              "gene": "ACTB",
+              "mse_contribution": 3.2691517879629117,
+              "gene_mean_residual": -12.956201737677457
+            },
+            {
+              "gene": "ERBB2",
+              "mse_contribution": 3.009632533434133,
+              "gene_mean_residual": 15.474144608605416
+            }
+          ]
+        }
+      },
+      "reference_minus_direct": {
+        "total_mse": 51.423347169962724,
+        "gene_mean_bias_component": 35.717349180029544,
+        "centered_component": 15.70599798993318
+      }
+    },
+    "G2": {
+      "arms": {
+        "softplus_direct": {
+          "raw_mse": 97.79679977270919,
+          "squared_gene_mean_residual_component": 63.99737885537989,
+          "centered_residual_component": 33.79942091732931,
+          "gene_mean_bias_fraction": 0.6543913400450426,
+          "observed_total": 17238.0,
+          "predicted_observed_entry_total": 35326.12315758044,
+          "predicted_to_observed_total_ratio": 2.0493168092342757,
+          "residual_mean": 4.450817706097548,
+          "observed_entries": 4064,
+          "top5_squared_error_contributors": [
+            {
+              "gene": "IGKC",
+              "mse_contribution": 25.517128980515885,
+              "gene_mean_residual": 52.945191839026435
+            },
+            {
+              "gene": "ERBB2",
+              "mse_contribution": 10.943286099185883,
+              "gene_mean_residual": 36.58337735988047
+            },
+            {
+              "gene": "IGLC2",
+              "mse_contribution": 9.75646318597869,
+              "gene_mean_residual": 22.78784558204108
+            },
+            {
+              "gene": "TMSB10",
+              "mse_contribution": 4.169292031472606,
+              "gene_mean_residual": 4.560140474722836
+            },
+            {
+              "gene": "IGHA1",
+              "mse_contribution": 2.9108136934362876,
+              "gene_mean_residual": -3.0849955708371963
+            }
+          ]
+        },
+        "psd_direct_profile": {
+          "raw_mse": 64.7467972808957,
+          "squared_gene_mean_residual_component": 30.26174689689433,
+          "centered_residual_component": 34.48505038400139,
+          "gene_mean_bias_fraction": 0.467386004679237,
+          "observed_total": 17238.0,
+          "predicted_observed_entry_total": 29283.724464663755,
+          "predicted_to_observed_total_ratio": 1.6987889815908896,
+          "residual_mean": 2.9640070041003335,
+          "observed_entries": 4064,
+          "top5_squared_error_contributors": [
+            {
+              "gene": "IGKC",
+              "mse_contribution": 10.689543363495831,
+              "gene_mean_residual": 26.046943035824082
+            },
+            {
+              "gene": "ERBB2",
+              "mse_contribution": 6.687023058006052,
+              "gene_mean_residual": 27.421568141220558
+            },
+            {
+              "gene": "IGLC2",
+              "mse_contribution": 6.188898642759538,
+              "gene_mean_residual": 8.598979085869335
+            },
+            {
+              "gene": "TMSB10",
+              "mse_contribution": 3.483048170154899,
+              "gene_mean_residual": -4.656572683080551
+            },
+            {
+              "gene": "IGHA1",
+              "mse_contribution": 3.053968224650302,
+              "gene_mean_residual": -7.227612561526651
+            }
+          ]
+        },
+        "psd_reference_profile": {
+          "raw_mse": 111.6939691620813,
+          "squared_gene_mean_residual_component": 76.93650848851915,
+          "centered_residual_component": 34.757460673562164,
+          "gene_mean_bias_fraction": 0.68881524280756,
+          "observed_total": 17238.0,
+          "predicted_observed_entry_total": 39692.267463210796,
+          "predicted_to_observed_total_ratio": 2.302602823019538,
+          "residual_mean": 5.525164237994782,
+          "observed_entries": 4064,
+          "top5_squared_error_contributors": [
+            {
+              "gene": "IGKC",
+              "mse_contribution": 23.688518540845454,
+              "gene_mean_residual": 49.20292873263842
+            },
+            {
+              "gene": "ERBB2",
+              "mse_contribution": 16.35907131360322,
+              "gene_mean_residual": 43.17270199000994
+            },
+            {
+              "gene": "IGLC2",
+              "mse_contribution": 9.868922373379721,
+              "gene_mean_residual": 22.21572365481908
+            },
+            {
+              "gene": "MIEN1",
+              "mse_contribution": 4.192942671156096,
+              "gene_mean_residual": 22.456507198950618
+            },
+            {
+              "gene": "MUCL1",
+              "mse_contribution": 3.810048315583324,
+              "gene_mean_residual": 21.08588388466776
+            }
+          ]
+        },
+        "psd_reference_bp": {
+          "raw_mse": 104.3404822348468,
+          "squared_gene_mean_residual_component": 69.18563482952895,
+          "centered_residual_component": 35.15484740531785,
+          "gene_mean_bias_fraction": 0.6630756667753149,
+          "observed_total": 17238.0,
+          "predicted_observed_entry_total": 37267.54524270748,
+          "predicted_to_observed_total_ratio": 2.1619413645844925,
+          "residual_mean": 4.928529833343376,
+          "observed_entries": 4064,
+          "top5_squared_error_contributors": [
+            {
+              "gene": "IGKC",
+              "mse_contribution": 25.129453343841206,
+              "gene_mean_residual": 52.31844957558741
+            },
+            {
+              "gene": "ERBB2",
+              "mse_contribution": 11.165299452351082,
+              "gene_mean_residual": 36.87117896405828
+            },
+            {
+              "gene": "IGLC2",
+              "mse_contribution": 9.645194263453027,
+              "gene_mean_residual": 22.313112585630122
+            },
+            {
+              "gene": "TMSB10",
+              "mse_contribution": 4.201469610168769,
+              "gene_mean_residual": 3.849073329632529
+            },
+            {
+              "gene": "MIEN1",
+              "mse_contribution": 3.5051079864131207,
+              "gene_mean_residual": 20.916607036431675
+            }
+          ]
+        }
+      },
+      "reference_minus_direct": {
+        "total_mse": 46.9471718811856,
+        "gene_mean_bias_component": 46.67476159162482,
+        "centered_component": 0.2724102895607743
+      }
+    },
+    "H1": {
+      "arms": {
+        "softplus_direct": {
+          "raw_mse": 143.78017508923907,
+          "squared_gene_mean_residual_component": 59.14831775792356,
+          "centered_residual_component": 84.63185733131553,
+          "gene_mean_bias_fraction": 0.41138020398996156,
+          "observed_total": 19525.0,
+          "predicted_observed_entry_total": 32122.951532680985,
+          "predicted_to_observed_total_ratio": 1.6452215893818687,
+          "residual_mean": 3.075671760908444,
+          "observed_entries": 4096,
+          "top5_squared_error_contributors": [
+            {
+              "gene": "IGKC",
+              "mse_contribution": 36.365723617747335,
+              "gene_mean_residual": -24.41572173936622
+            },
+            {
+              "gene": "IGHA1",
+              "mse_contribution": 20.57682509228165,
+              "gene_mean_residual": -32.08335691616655
+            },
+            {
+              "gene": "IGHG3",
+              "mse_contribution": 12.089151016127804,
+              "gene_mean_residual": -16.26635476382807
+            },
+            {
+              "gene": "ERBB2",
+              "mse_contribution": 10.109764052024891,
+              "gene_mean_residual": 33.361293207976
+            },
+            {
+              "gene": "IGLC3",
+              "mse_contribution": 7.554372595424977,
+              "gene_mean_residual": -15.227428066889823
+            }
+          ]
+        },
+        "psd_direct_profile": {
+          "raw_mse": 129.25028836406278,
+          "squared_gene_mean_residual_component": 60.38258297370452,
+          "centered_residual_component": 68.86770539035825,
+          "gene_mean_bias_fraction": 0.467175615141556,
+          "observed_total": 19525.0,
+          "predicted_observed_entry_total": 25791.41478810409,
+          "predicted_to_observed_total_ratio": 1.3209431389553952,
+          "residual_mean": 1.5298864228769746,
+          "observed_entries": 4096,
+          "top5_squared_error_contributors": [
+            {
+              "gene": "IGKC",
+              "mse_contribution": 47.83164999545923,
+              "gene_mean_residual": -56.63981677001651
+            },
+            {
+              "gene": "IGHA1",
+              "mse_contribution": 22.176152911053915,
+              "gene_mean_residual": -35.84469447648329
+            },
+            {
+              "gene": "IGHG3",
+              "mse_contribution": 12.884032136728214,
+              "gene_mean_residual": -24.353008823644856
+            },
+            {
+              "gene": "IGLC3",
+              "mse_contribution": 7.402537053197248,
+              "gene_mean_residual": -16.77665047031211
+            },
+            {
+              "gene": "TMSB10",
+              "mse_contribution": 4.420341592874384,
+              "gene_mean_residual": -1.2254213582607196
+            }
+          ]
+        },
+        "psd_reference_profile": {
+          "raw_mse": 134.22197895147275,
+          "squared_gene_mean_residual_component": 68.78447257295474,
+          "centered_residual_component": 65.43750637851804,
+          "gene_mean_bias_fraction": 0.5124680258053966,
+          "observed_total": 19525.0,
+          "predicted_observed_entry_total": 37422.70138997885,
+          "predicted_to_observed_total_ratio": 1.9166556409720281,
+          "residual_mean": 4.369556003412805,
+          "observed_entries": 4096,
+          "top5_squared_error_contributors": [
+            {
+              "gene": "IGKC",
+              "mse_contribution": 26.579155125836316,
+              "gene_mean_residual": -26.36243901519571
+            },
+            {
+              "gene": "IGHA1",
+              "mse_contribution": 17.384083039742247,
+              "gene_mean_residual": -28.97612462361311
+            },
+            {
+              "gene": "ERBB2",
+              "mse_contribution": 11.280128466790162,
+              "gene_mean_residual": 35.493272970372864
+            },
+            {
+              "gene": "IGHG3",
+              "mse_contribution": 10.889757676294863,
+              "gene_mean_residual": -16.911602023024148
+            },
+            {
+              "gene": "IGLC2",
+              "mse_contribution": 7.002346521172192,
+              "gene_mean_residual": 26.148307287121096
+            }
+          ]
+        },
+        "psd_reference_bp": {
+          "raw_mse": 143.6389231299322,
+          "squared_gene_mean_residual_component": 60.52311749176731,
+          "centered_residual_component": 83.11580563816491,
+          "gene_mean_bias_fraction": 0.4213559679573732,
+          "observed_total": 19525.0,
+          "predicted_observed_entry_total": 32845.80356903504,
+          "predicted_to_observed_total_ratio": 1.6822434606419994,
+          "residual_mean": 3.2521493088464464,
+          "observed_entries": 4096,
+          "top5_squared_error_contributors": [
+            {
+              "gene": "IGKC",
+              "mse_contribution": 36.691257271730386,
+              "gene_mean_residual": -26.475998315612717
+            },
+            {
+              "gene": "IGHA1",
+              "mse_contribution": 21.0118433524963,
+              "gene_mean_residual": -33.11889277151771
+            },
+            {
+              "gene": "IGHG3",
+              "mse_contribution": 12.220288768059726,
+              "gene_mean_residual": -17.260688089662064
+            },
+            {
+              "gene": "ERBB2",
+              "mse_contribution": 9.395852141440985,
+              "gene_mean_residual": 32.03383183799685
+            },
+            {
+              "gene": "IGLC3",
+              "mse_contribution": 7.514472445554285,
+              "gene_mean_residual": -15.35700694868046
+            }
+          ]
+        }
+      },
+      "reference_minus_direct": {
+        "total_mse": 4.971690587409967,
+        "gene_mean_bias_component": 8.401889599250218,
+        "centered_component": -3.430199011840216
+      }
+    }
+  },
+  "fits": 0,
+  "model_constructions": 0,
+  "original_RNA_reads": 0,
+  "limits": [
+    "Adaptive four held development cases, same fit-defined final128-gene panel.",
+    "Gene-mean residual bias includes model error and patient/assay/tissue shift; this identity cannot isolate causes.",
+    "Centered residual MSE is a descriptive within-case spatial-variation error, not a fine-resolution truth or independent endpoint.",
+    "No held-derived calibration is applied to any predictor; no model is selected using these decompositions."
+  ],
+  "arm_case_equal_means": {
+    "softplus_direct": {
+      "raw_mse": 127.35494120229313,
+      "squared_gene_mean_residual_component": 63.27939909421305,
+      "centered_residual_component": 64.07554210808011,
+      "gene_mean_bias_fraction": 0.49762010303996207,
+      "predicted_to_observed_total_ratio": 1.7345438307218737
+    },
+    "psd_direct_profile": {
+      "raw_mse": 118.47333080459187,
+      "squared_gene_mean_residual_component": 61.8526862237389,
+      "centered_residual_component": 56.62064458085297,
+      "gene_mean_bias_fraction": 0.4882443360622453,
+      "predicted_to_observed_total_ratio": 1.4286903762238117
+    },
+    "psd_reference_profile": {
+      "raw_mse": 148.69943255572562,
+      "squared_gene_mean_residual_component": 88.63060534644416,
+      "centered_residual_component": 60.068827209281466,
+      "gene_mean_bias_fraction": 0.5914818207538162,
+      "predicted_to_observed_total_ratio": 2.0868922054565884
+    },
+    "psd_reference_bp": {
+      "raw_mse": 134.73021508747,
+      "squared_gene_mean_residual_component": 69.41042679174224,
+      "centered_residual_component": 65.31978829572776,
+      "gene_mean_bias_fraction": 0.5106493087370362,
+      "predicted_to_observed_total_ratio": 1.8457404780211522
+    }
+  },
+  "source_script": {
+    "path": "work/research_hub_20261016/native_psd_saved_decomposition_v001.py",
+    "bytes": 4568,
+    "sha256": "4bbbf77f2f237355177a1a1088507fd6fb85c1710cc3c990394c00bd7ed0624a"
+  }
+}

@@ -1,0 +1,1166 @@
+{
+  "schema": "virtualst.native_transfer.source_completion.v001",
+  "created_utc": "2026-10-18T04:49:17.705387+00:00",
+  "owner_thread": "01a14a9e-50fd-7431-a7f2-5750b82d546f",
+  "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "status": "COMPLETE_STOPPED_SOURCE_CONSTRUCTED_ONLY",
+  "source_digest": "33cf7545eff133576c1cbbc851b4feb49efac365e042661312b774a7707b61e8",
+  "source_digest_rule": "SHA256 canonical sorted-key compact UTF8 JSON source_pins list",
+  "source_pins": [
+    {
+      "path": "src/virtualst/native_transfer_v001/__init__.py",
+      "bytes": 164,
+      "sha256": "7c25fed7bb9f5e6908b7c5f96f65337e32302cf0ff900e11cd9bd45781b2d27b"
+    },
+    {
+      "path": "src/virtualst/native_transfer_v001/context.py",
+      "bytes": 11591,
+      "sha256": "136837b15830491c63a848ebd9b64b0ce756dd81b667bbca62bdd708cde191e3"
+    },
+    {
+      "path": "src/virtualst/native_transfer_v001/model.py",
+      "bytes": 6545,
+      "sha256": "8e0a48878d97aa1073e8de217651fba24e96f2fda80e82876e0c9b97e59875e5"
+    },
+    {
+      "path": "src/virtualst/native_transfer_v001/persistence.py",
+      "bytes": 18116,
+      "sha256": "07005160b6868398e023dfecd04f9fad127ecb2c3f48f0f91e8e61f9722445cf"
+    },
+    {
+      "path": "src/virtualst/native_transfer_v001/preprocessing.py",
+      "bytes": 23861,
+      "sha256": "67bac4b14897ef62e6e4ec52d265e48b1941d9fb404fb112eafdd3935a875d95"
+    },
+    {
+      "path": "src/virtualst/native_transfer_v001/solver.py",
+      "bytes": 6461,
+      "sha256": "2a0a6ffd2067c5798f059cff954a117d13a58da873d15de2d709bb1b9e4f7ef5"
+    },
+    {
+      "path": "src/virtualst/native_transfer_v001/training.py",
+      "bytes": 32019,
+      "sha256": "9954a18f24f77f2786d272d4fe4a1658ece80db95f37183d10cc8a0e02ce752f"
+    }
+  ],
+  "test_pins": [
+    {
+      "path": "tests/native_transfer_v001/test_context_preprocessing.py",
+      "bytes": 14181,
+      "sha256": "10bc6f59f2fa37e278157a8fbc6ab2dcdc3b9ca1e669e503d97b392515a86ee3"
+    },
+    {
+      "path": "tests/native_transfer_v001/test_model_persistence.py",
+      "bytes": 18802,
+      "sha256": "fd0bd9a7b3b915710c00e8acc9d92cd9457b59aeef199893486bc1efbce2483b"
+    },
+    {
+      "path": "tests/native_transfer_v001/test_solver.py",
+      "bytes": 4646,
+      "sha256": "4c84012321667fac3c5b8bfbf12a7af52a5049f0634c71147348f5a9e1dfa5d3"
+    },
+    {
+      "path": "tests/native_transfer_v001/test_training.py",
+      "bytes": 15228,
+      "sha256": "6f291d1d21f1a07f99302097158ac755c0e554408e6e6269cb1b5ab313890997"
+    }
+  ],
+  "deployment_source_closure": [
+    {
+      "path": "src/virtualst/__init__.py",
+      "bytes": 83,
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/fused_native_v001/__init__.py",
+      "bytes": 221,
+      "sha256": "d409167e6c0770f14d370073e5ec8297e2df92a8afcc46740a8e409d05689a2d"
+    },
+    {
+      "path": "src/virtualst/fused_native_v001/contracts.py",
+      "bytes": 9747,
+      "sha256": "9b5ef6a039e6b61f62e2f37efbf430cf43efb67ab0193678135cbca2f6e68647"
+    },
+    {
+      "path": "src/virtualst/fused_native_v001/model.py",
+      "bytes": 18599,
+      "sha256": "c6052b085c01980d9e67f4d80fd7deca9b2bcee046bb15e2de63f45453462d8c"
+    },
+    {
+      "path": "src/virtualst/fused_native_v001/persistence.py",
+      "bytes": 26661,
+      "sha256": "8f97fdfd827eaf688f81f808d663935d6258c3927d5d0e4c4d6d85aeacc125be"
+    },
+    {
+      "path": "src/virtualst/fused_native_v001/reference.py",
+      "bytes": 15298,
+      "sha256": "98a15a6caf884e01d45988d0b73a39f6547025c798f60bacdbe149ac63fb8cb8"
+    },
+    {
+      "path": "src/virtualst/native_transfer_v001/__init__.py",
+      "bytes": 164,
+      "sha256": "7c25fed7bb9f5e6908b7c5f96f65337e32302cf0ff900e11cd9bd45781b2d27b"
+    },
+    {
+      "path": "src/virtualst/native_transfer_v001/context.py",
+      "bytes": 11591,
+      "sha256": "136837b15830491c63a848ebd9b64b0ce756dd81b667bbca62bdd708cde191e3"
+    },
+    {
+      "path": "src/virtualst/native_transfer_v001/model.py",
+      "bytes": 6545,
+      "sha256": "8e0a48878d97aa1073e8de217651fba24e96f2fda80e82876e0c9b97e59875e5"
+    },
+    {
+      "path": "src/virtualst/native_transfer_v001/persistence.py",
+      "bytes": 18116,
+      "sha256": "07005160b6868398e023dfecd04f9fad127ecb2c3f48f0f91e8e61f9722445cf"
+    },
+    {
+      "path": "src/virtualst/native_transfer_v001/preprocessing.py",
+      "bytes": 23861,
+      "sha256": "67bac4b14897ef62e6e4ec52d265e48b1941d9fb404fb112eafdd3935a875d95"
+    },
+    {
+      "path": "src/virtualst/native_transfer_v001/solver.py",
+      "bytes": 6461,
+      "sha256": "2a0a6ffd2067c5798f059cff954a117d13a58da873d15de2d709bb1b9e4f7ef5"
+    },
+    {
+      "path": "src/virtualst/native_transfer_v001/training.py",
+      "bytes": 32019,
+      "sha256": "9954a18f24f77f2786d272d4fe4a1658ece80db95f37183d10cc8a0e02ce752f"
+    }
+  ],
+  "source_owned": [
+    "src/virtualst/native_transfer_v001/__init__.py",
+    "src/virtualst/native_transfer_v001/context.py",
+    "src/virtualst/native_transfer_v001/model.py",
+    "src/virtualst/native_transfer_v001/persistence.py",
+    "src/virtualst/native_transfer_v001/preprocessing.py",
+    "src/virtualst/native_transfer_v001/training.py"
+  ],
+  "immutable_root_dependencies": [
+    {
+      "path": "src/virtualst/native_transfer_v001/solver.py",
+      "bytes": 6461,
+      "sha256": "2a0a6ffd2067c5798f059cff954a117d13a58da873d15de2d709bb1b9e4f7ef5"
+    },
+    {
+      "path": "tests/native_transfer_v001/test_solver.py",
+      "bytes": 4646,
+      "sha256": "4c84012321667fac3c5b8bfbf12a7af52a5049f0634c71147348f5a9e1dfa5d3"
+    }
+  ],
+  "interface": {
+    "path": "knowledge/method_construction_20261016/native_transfer_v001/INTERFACES_v001.md",
+    "bytes": 9579,
+    "sha256": "3708b36bc378686d2d5b65ae5cbbd6e15211a28068dbdfe74c3c22c093a34374"
+  },
+  "handoff": {
+    "path": "knowledge/method_construction_20261016/native_transfer_v001/HANDOFF_METHOD_20261018_v015.md",
+    "bytes": 14770,
+    "sha256": "fbfd6258f52534a1662f0d0ec8358a2ba148a97ae32bebb62328926960ea85fd"
+  },
+  "exact_evidence_inventory": {
+    "path": "knowledge/method_construction_20261016/native_transfer_v001/continuation_source_pins_v015.json",
+    "bytes": 62481,
+    "sha256": "24eeeda11c543cfd67ec171438f343a28931cbe1ee96d0e8be87cc8143000c13"
+  },
+  "helper_receipts": [
+    {
+      "path": "work/method_construction_20261016/native_transfer_v001/context_preprocessing/completion_v001.json",
+      "bytes": 8083,
+      "sha256": "1395ab5bca83720fba29fa66366c8326b5860c17973b9f84b610dea577ed3783"
+    },
+    {
+      "path": "work/method_construction_20261016/native_transfer_v001/training/completion.json",
+      "bytes": 7369,
+      "sha256": "7393a3a934f41103db8e841cd67b9df10648919c6e6be6e8a0668bc4166f21f0"
+    },
+    {
+      "path": "work/method_construction_20261016/native_transfer_v001/model_persistence/completion.json",
+      "bytes": 7013,
+      "sha256": "96e49c45e8af5388c5e8f246d06e982eb30a1b8643c06eea4c6886e1de7a6f39"
+    }
+  ],
+  "final_helper_checks": {
+    "context_preprocessing": {
+      "run": "run03",
+      "tests_run": 7,
+      "success": true,
+      "test_seconds": 0.23399999999674037,
+      "one_cpu": true,
+      "source_unchanged": true,
+      "counts": {
+        "native_support_vectors_attempted": 41,
+        "native_support_vectors_completed": 41,
+        "make_context_attempted": 17,
+        "make_context_completed": 16,
+        "fit_preprocessing_attempted": 7,
+        "svd_attempted": 8,
+        "svd_completed": 8,
+        "preprocessor_constructor_attempted": 6,
+        "preprocessor_constructor_completed": 6,
+        "fit_preprocessing_completed": 4,
+        "build_boundary_attempted": 2,
+        "select_panel_attempted": 8,
+        "select_panel_completed": 6,
+        "build_boundary_completed": 1
+      },
+      "case_objects": {
+        "atomic_case_constructions": 23,
+        "truth_proxy_constructions": 22
+      }
+    },
+    "training": {
+      "test_methods": 6,
+      "tests_passed": true,
+      "suite_seconds": 1.181
+    },
+    "model_persistence": {
+      "test_methods": 7,
+      "test_status": "PASS",
+      "unittest_seconds": 20.029
+    }
+  },
+  "version_scope": "Final context7, training6, persistence7 checks are distinct test slices; earlier context6 and initial driver failures remain separate. Immutable root suite was not replayed.",
+  "learning_packet": [
+    {
+      "law": "shared_positive",
+      "saved_result": {
+        "path": "work/method_construction_20261016/native_transfer_v001/learning_packet/shared_positive/run001/result.json",
+        "bytes": 404386,
+        "sha256": "7cc5160ce2339126c90a161186e7427db55ce738d2c50f8258ab8f45529df880"
+      },
+      "status": "COMPLETE_DESCRIPTIVE_NO_WIN_REQUIREMENT",
+      "models": [
+        {
+          "variant": {
+            "geometry": "learned",
+            "mode": "meta",
+            "name": "meta_learned"
+          },
+          "patient_equal_query_mse": 58.877504005030055,
+          "query_cases": [
+            {
+              "H_conditional_oracle_mse": 22.410256457156503,
+              "case_id": "invented_shared_positive_4",
+              "mse": 67.95230968921894,
+              "q_only_mse": 231.18244515179634,
+              "rectified_fraction": 0.0,
+              "signed_mse": 67.95230968921894
+            },
+            {
+              "H_conditional_oracle_mse": 37.73460621370967,
+              "case_id": "invented_shared_positive_5",
+              "mse": 49.80269832084117,
+              "q_only_mse": 61.41677368349358,
+              "rectified_fraction": 0.0,
+              "signed_mse": 49.80269832084117
+            }
+          ],
+          "accepted_updates": 4,
+          "loading_movement_from_initial": 0.8181539962028662,
+          "scalar_movement_from_initial": 0.39990503558946516
+        },
+        {
+          "variant": {
+            "geometry": "fixed_qr",
+            "mode": "meta",
+            "name": "meta_fixed_qr"
+          },
+          "patient_equal_query_mse": 66.94153030156255,
+          "query_cases": [
+            {
+              "H_conditional_oracle_mse": 22.410256457156503,
+              "case_id": "invented_shared_positive_4",
+              "mse": 88.67548558486793,
+              "q_only_mse": 231.18244515179634,
+              "rectified_fraction": 0.0,
+              "signed_mse": 88.67548558486793
+            },
+            {
+              "H_conditional_oracle_mse": 37.73460621370967,
+              "case_id": "invented_shared_positive_5",
+              "mse": 45.207575018257174,
+              "q_only_mse": 61.41677368349358,
+              "rectified_fraction": 0.0,
+              "signed_mse": 45.207575018257174
+            }
+          ],
+          "accepted_updates": 4,
+          "loading_movement_from_initial": 0.0,
+          "scalar_movement_from_initial": 0.39997064812590577
+        },
+        {
+          "variant": {
+            "geometry": "identity",
+            "mode": "meta",
+            "name": "meta_identity"
+          },
+          "patient_equal_query_mse": 69.21664628244643,
+          "query_cases": [
+            {
+              "H_conditional_oracle_mse": 22.410256457156503,
+              "case_id": "invented_shared_positive_4",
+              "mse": 92.42148046726783,
+              "q_only_mse": 231.18244515179634,
+              "rectified_fraction": 0.0,
+              "signed_mse": 92.42148046726783
+            },
+            {
+              "H_conditional_oracle_mse": 37.73460621370967,
+              "case_id": "invented_shared_positive_5",
+              "mse": 46.01181209762504,
+              "q_only_mse": 61.41677368349358,
+              "rectified_fraction": 0.0,
+              "signed_mse": 46.01181209762504
+            }
+          ],
+          "accepted_updates": 4,
+          "loading_movement_from_initial": 0.0,
+          "scalar_movement_from_initial": 0.3999812115158963
+        },
+        {
+          "variant": {
+            "geometry": "learned",
+            "mode": "erm",
+            "name": "erm_learned"
+          },
+          "patient_equal_query_mse": 57.849491120223576,
+          "query_cases": [
+            {
+              "H_conditional_oracle_mse": 22.410256457156503,
+              "case_id": "invented_shared_positive_4",
+              "mse": 65.58104576102565,
+              "q_only_mse": 231.18244515179634,
+              "rectified_fraction": 0.0,
+              "signed_mse": 65.58104576102565
+            },
+            {
+              "H_conditional_oracle_mse": 37.73460621370967,
+              "case_id": "invented_shared_positive_5",
+              "mse": 50.1179364794215,
+              "q_only_mse": 61.41677368349358,
+              "rectified_fraction": 0.0,
+              "signed_mse": 50.1179364794215
+            }
+          ],
+          "accepted_updates": 4,
+          "loading_movement_from_initial": 0.8223049162068612,
+          "scalar_movement_from_initial": 0.39989169728638485
+        },
+        {
+          "variant": {
+            "geometry": "identity",
+            "mode": "ridge",
+            "name": "span_ridge"
+          },
+          "patient_equal_query_mse": 81.91815558765263,
+          "query_cases": [
+            {
+              "H_conditional_oracle_mse": 22.410256457156503,
+              "case_id": "invented_shared_positive_4",
+              "mse": 121.77702470391188,
+              "q_only_mse": 231.18244515179634,
+              "rectified_fraction": 0.0,
+              "signed_mse": 121.77702470391188
+            },
+            {
+              "H_conditional_oracle_mse": 37.73460621370967,
+              "case_id": "invented_shared_positive_5",
+              "mse": 42.05928647139339,
+              "q_only_mse": 61.41677368349358,
+              "rectified_fraction": 0.0,
+              "signed_mse": 42.05928647139339
+            }
+          ],
+          "accepted_updates": 0,
+          "loading_movement_from_initial": 0.0,
+          "scalar_movement_from_initial": 0.0
+        }
+      ],
+      "seconds_including_imports": 11.825171599979512,
+      "peak_process_RSS_bytes": 443207680
+    },
+    {
+      "law": "unrelated_genes",
+      "saved_result": {
+        "path": "work/method_construction_20261016/native_transfer_v001/learning_packet/unrelated_genes/run001/result.json",
+        "bytes": 409677,
+        "sha256": "85c6bf6a3a3341d8a3afbc8e8d65626e9b0ac703ccfa6a6dc084f3f1f2c07854"
+      },
+      "status": "COMPLETE_DESCRIPTIVE_NO_WIN_REQUIREMENT",
+      "models": [
+        {
+          "variant": {
+            "geometry": "learned",
+            "mode": "meta",
+            "name": "meta_learned"
+          },
+          "patient_equal_query_mse": 54.83959439230678,
+          "query_cases": [
+            {
+              "H_conditional_oracle_mse": 36.868543446539434,
+              "case_id": "invented_unrelated_genes_4",
+              "mse": 48.55554992539146,
+              "q_only_mse": 55.10286379637037,
+              "rectified_fraction": 0.0,
+              "signed_mse": 48.55554992539146
+            },
+            {
+              "H_conditional_oracle_mse": 35.23820917034789,
+              "case_id": "invented_unrelated_genes_5",
+              "mse": 61.12363885922209,
+              "q_only_mse": 65.6020714522338,
+              "rectified_fraction": 0.0,
+              "signed_mse": 61.12363885922209
+            }
+          ],
+          "accepted_updates": 4,
+          "loading_movement_from_initial": 0.782005575669012,
+          "scalar_movement_from_initial": 0.39141070515813753
+        },
+        {
+          "variant": {
+            "geometry": "fixed_qr",
+            "mode": "meta",
+            "name": "meta_fixed_qr"
+          },
+          "patient_equal_query_mse": 55.620086623273096,
+          "query_cases": [
+            {
+              "H_conditional_oracle_mse": 36.868543446539434,
+              "case_id": "invented_unrelated_genes_4",
+              "mse": 49.696673369332665,
+              "q_only_mse": 55.10286379637037,
+              "rectified_fraction": 0.0,
+              "signed_mse": 49.696673369332665
+            },
+            {
+              "H_conditional_oracle_mse": 35.23820917034789,
+              "case_id": "invented_unrelated_genes_5",
+              "mse": 61.54349987721352,
+              "q_only_mse": 65.6020714522338,
+              "rectified_fraction": 0.0,
+              "signed_mse": 61.54349987721352
+            }
+          ],
+          "accepted_updates": 4,
+          "loading_movement_from_initial": 0.0,
+          "scalar_movement_from_initial": 0.39998969555496655
+        },
+        {
+          "variant": {
+            "geometry": "identity",
+            "mode": "meta",
+            "name": "meta_identity"
+          },
+          "patient_equal_query_mse": 55.755666901016966,
+          "query_cases": [
+            {
+              "H_conditional_oracle_mse": 36.868543446539434,
+              "case_id": "invented_unrelated_genes_4",
+              "mse": 50.32340471847565,
+              "q_only_mse": 55.10286379637037,
+              "rectified_fraction": 0.0,
+              "signed_mse": 50.32340471847565
+            },
+            {
+              "H_conditional_oracle_mse": 35.23820917034789,
+              "case_id": "invented_unrelated_genes_5",
+              "mse": 61.187929083558274,
+              "q_only_mse": 65.6020714522338,
+              "rectified_fraction": 0.0,
+              "signed_mse": 61.187929083558274
+            }
+          ],
+          "accepted_updates": 4,
+          "loading_movement_from_initial": 0.0,
+          "scalar_movement_from_initial": 0.3470431004671285
+        },
+        {
+          "variant": {
+            "geometry": "learned",
+            "mode": "erm",
+            "name": "erm_learned"
+          },
+          "patient_equal_query_mse": 52.645387846476495,
+          "query_cases": [
+            {
+              "H_conditional_oracle_mse": 36.868543446539434,
+              "case_id": "invented_unrelated_genes_4",
+              "mse": 46.263761414189844,
+              "q_only_mse": 55.10286379637037,
+              "rectified_fraction": 0.0,
+              "signed_mse": 46.263761414189844
+            },
+            {
+              "H_conditional_oracle_mse": 35.23820917034789,
+              "case_id": "invented_unrelated_genes_5",
+              "mse": 59.02701427876315,
+              "q_only_mse": 65.6020714522338,
+              "rectified_fraction": 0.0,
+              "signed_mse": 59.02701427876315
+            }
+          ],
+          "accepted_updates": 4,
+          "loading_movement_from_initial": 0.8480103633641175,
+          "scalar_movement_from_initial": 0.39990385573228876
+        },
+        {
+          "variant": {
+            "geometry": "identity",
+            "mode": "ridge",
+            "name": "span_ridge"
+          },
+          "patient_equal_query_mse": 54.22177205031326,
+          "query_cases": [
+            {
+              "H_conditional_oracle_mse": 36.868543446539434,
+              "case_id": "invented_unrelated_genes_4",
+              "mse": 48.360507668527106,
+              "q_only_mse": 55.10286379637037,
+              "rectified_fraction": 0.0,
+              "signed_mse": 48.360507668527106
+            },
+            {
+              "H_conditional_oracle_mse": 35.23820917034789,
+              "case_id": "invented_unrelated_genes_5",
+              "mse": 60.083036432099426,
+              "q_only_mse": 65.6020714522338,
+              "rectified_fraction": 0.0,
+              "signed_mse": 60.083036432099426
+            }
+          ],
+          "accepted_updates": 0,
+          "loading_movement_from_initial": 0.0,
+          "scalar_movement_from_initial": 0.0
+        }
+      ],
+      "seconds_including_imports": 12.810243999992963,
+      "peak_process_RSS_bytes": 442871808
+    },
+    {
+      "law": "equal_H_independent_scale",
+      "saved_result": {
+        "path": "work/method_construction_20261016/native_transfer_v001/learning_packet/equal_H_independent_scale/run001/result.json",
+        "bytes": 431344,
+        "sha256": "5915415e0c978a334fab141140cf4e83abf0059df9be17c40007d2aeb4a099f1"
+      },
+      "status": "COMPLETE_DESCRIPTIVE_NO_WIN_REQUIREMENT",
+      "models": [
+        {
+          "variant": {
+            "geometry": "learned",
+            "mode": "meta",
+            "name": "meta_learned"
+          },
+          "patient_equal_query_mse": 242.2634147478846,
+          "query_cases": [
+            {
+              "H_conditional_oracle_mse": 237.03769531250003,
+              "case_id": "invented_equal_H_independent_scale_4",
+              "mse": 267.00922181470185,
+              "q_only_mse": 266.5958437539266,
+              "rectified_fraction": 0.0,
+              "signed_mse": 267.00922181470185
+            },
+            {
+              "H_conditional_oracle_mse": 238.11738281249998,
+              "case_id": "invented_equal_H_independent_scale_5",
+              "mse": 217.5176076810674,
+              "q_only_mse": 217.84287111390768,
+              "rectified_fraction": 0.0,
+              "signed_mse": 217.5176076810674
+            }
+          ],
+          "accepted_updates": 4,
+          "loading_movement_from_initial": 0.8281264270996552,
+          "scalar_movement_from_initial": 0.39752719154433175
+        },
+        {
+          "variant": {
+            "geometry": "fixed_qr",
+            "mode": "meta",
+            "name": "meta_fixed_qr"
+          },
+          "patient_equal_query_mse": 242.2631434010959,
+          "query_cases": [
+            {
+              "H_conditional_oracle_mse": 237.03769531250003,
+              "case_id": "invented_equal_H_independent_scale_4",
+              "mse": 267.02094677881826,
+              "q_only_mse": 266.5958437539266,
+              "rectified_fraction": 0.0,
+              "signed_mse": 267.02094677881826
+            },
+            {
+              "H_conditional_oracle_mse": 238.11738281249998,
+              "case_id": "invented_equal_H_independent_scale_5",
+              "mse": 217.50534002337355,
+              "q_only_mse": 217.84287111390768,
+              "rectified_fraction": 0.0,
+              "signed_mse": 217.50534002337355
+            }
+          ],
+          "accepted_updates": 4,
+          "loading_movement_from_initial": 0.0,
+          "scalar_movement_from_initial": 0.39999025276388334
+        },
+        {
+          "variant": {
+            "geometry": "identity",
+            "mode": "meta",
+            "name": "meta_identity"
+          },
+          "patient_equal_query_mse": 242.25058859529014,
+          "query_cases": [
+            {
+              "H_conditional_oracle_mse": 237.03769531250003,
+              "case_id": "invented_equal_H_independent_scale_4",
+              "mse": 266.9978913213669,
+              "q_only_mse": 266.5958437539266,
+              "rectified_fraction": 0.0,
+              "signed_mse": 266.9978913213669
+            },
+            {
+              "H_conditional_oracle_mse": 238.11738281249998,
+              "case_id": "invented_equal_H_independent_scale_5",
+              "mse": 217.50328586921336,
+              "q_only_mse": 217.84287111390768,
+              "rectified_fraction": 0.0,
+              "signed_mse": 217.50328586921336
+            }
+          ],
+          "accepted_updates": 4,
+          "loading_movement_from_initial": 0.0,
+          "scalar_movement_from_initial": 0.39998794596034487
+        },
+        {
+          "variant": {
+            "geometry": "learned",
+            "mode": "erm",
+            "name": "erm_learned"
+          },
+          "patient_equal_query_mse": 242.25029956253857,
+          "query_cases": [
+            {
+              "H_conditional_oracle_mse": 237.03769531250003,
+              "case_id": "invented_equal_H_independent_scale_4",
+              "mse": 266.8907573906021,
+              "q_only_mse": 266.5958437539266,
+              "rectified_fraction": 0.0,
+              "signed_mse": 266.8907573906021
+            },
+            {
+              "H_conditional_oracle_mse": 238.11738281249998,
+              "case_id": "invented_equal_H_independent_scale_5",
+              "mse": 217.60984173447503,
+              "q_only_mse": 217.84287111390768,
+              "rectified_fraction": 0.0,
+              "signed_mse": 217.60984173447503
+            }
+          ],
+          "accepted_updates": 1,
+          "loading_movement_from_initial": 0.0062499999999997636,
+          "scalar_movement_from_initial": 0.0031250000000000006
+        },
+        {
+          "variant": {
+            "geometry": "identity",
+            "mode": "ridge",
+            "name": "span_ridge"
+          },
+          "patient_equal_query_mse": 242.21935743391714,
+          "query_cases": [
+            {
+              "H_conditional_oracle_mse": 237.03769531250003,
+              "case_id": "invented_equal_H_independent_scale_4",
+              "mse": 266.5958437539266,
+              "q_only_mse": 266.5958437539266,
+              "rectified_fraction": 0.0,
+              "signed_mse": 266.5958437539266
+            },
+            {
+              "H_conditional_oracle_mse": 238.11738281249998,
+              "case_id": "invented_equal_H_independent_scale_5",
+              "mse": 217.84287111390768,
+              "q_only_mse": 217.84287111390768,
+              "rectified_fraction": 0.0,
+              "signed_mse": 217.84287111390768
+            }
+          ],
+          "accepted_updates": 0,
+          "loading_movement_from_initial": 0.0,
+          "scalar_movement_from_initial": 0.0
+        }
+      ],
+      "seconds_including_imports": 13.374917900015134,
+      "peak_process_RSS_bytes": 442314752
+    }
+  ],
+  "complete_atomic_H_profile": {
+    "saved_result": {
+      "path": "work/method_construction_20261016/native_transfer_v001/complete_shape_profile/run001/result.json",
+      "bytes": 138364,
+      "sha256": "74bcb99ec515235080777e0712bc2b593998eed34f4e748ac39118f93c869e4c"
+    },
+    "status": "PASS_COMPUTATIONAL_PROFILE_ONLY",
+    "fit_elapsed_seconds": 16.592058999987785,
+    "seconds_including_imports": 31.425139200000558,
+    "peak_process_RSS_bytes": 1030524928,
+    "roundtrip": {
+      "bitwise_equal": true,
+      "context": {
+        "case_id": "invented_shape_query",
+        "chosen_ids": [
+          "invented_shape_query:27",
+          "invented_shape_query:15",
+          "invented_shape_query:17",
+          "invented_shape_query:30",
+          "invented_shape_query:1",
+          "invented_shape_query:19",
+          "invented_shape_query:13",
+          "invented_shape_query:8",
+          "invented_shape_query:24",
+          "invented_shape_query:26",
+          "invented_shape_query:10",
+          "invented_shape_query:4",
+          "invented_shape_query:25",
+          "invented_shape_query:28",
+          "invented_shape_query:5",
+          "invented_shape_query:7"
+        ],
+        "context_size": 16,
+        "feature_identity": "invented_frozen_H1536_shape_v001",
+        "identity": "db8d071cc5a6b97c89629a4cc66523013e44a4b4f2e6c5ba7edc8c811210c19f",
+        "masses": {
+          "dtype": "float64",
+          "sha256": "dd78bf56ceb4b244829299d5ae3acce35a3398ef044ff44c1975f29e4d4d2f59",
+          "shape": [
+            32
+          ]
+        },
+        "mean": {
+          "dtype": "float64",
+          "sha256": "a8715e32a98938a2ec72c9844144ceb2ddcc31171ab890b6e3f8ce423f833ac5",
+          "shape": [
+            1536
+          ]
+        },
+        "normalization": "h/max(l2_norm(h),1e-12);native_W_sum/original_positive_row_mass",
+        "patient_id": "invented_shape_query_patient",
+        "rule": "sha256(native-transfer-context-v001|seed|case_id|support_id)_ascending_lexical_ties",
+        "schema": "virtualst.native_transfer.context.v001",
+        "seed": 20261018,
+        "support_ids": [
+          "invented_shape_query:0",
+          "invented_shape_query:1",
+          "invented_shape_query:2",
+          "invented_shape_query:3",
+          "invented_shape_query:4",
+          "invented_shape_query:5",
+          "invented_shape_query:6",
+          "invented_shape_query:7",
+          "invented_shape_query:8",
+          "invented_shape_query:9",
+          "invented_shape_query:10",
+          "invented_shape_query:11",
+          "invented_shape_query:12",
+          "invented_shape_query:13",
+          "invented_shape_query:14",
+          "invented_shape_query:15",
+          "invented_shape_query:16",
+          "invented_shape_query:17",
+          "invented_shape_query:18",
+          "invented_shape_query:19",
+          "invented_shape_query:20",
+          "invented_shape_query:21",
+          "invented_shape_query:22",
+          "invented_shape_query:23",
+          "invented_shape_query:24",
+          "invented_shape_query:25",
+          "invented_shape_query:26",
+          "invented_shape_query:27",
+          "invented_shape_query:28",
+          "invented_shape_query:29",
+          "invented_shape_query:30",
+          "invented_shape_query:31"
+        ],
+        "vectors": {
+          "dtype": "float64",
+          "sha256": "6788c3772795abc7443c9577c42b13a7f8a139d3686b873f7a66895d6d49c8c1",
+          "shape": [
+            32,
+            1536
+          ]
+        }
+      },
+      "new_case": "invented_shape_query",
+      "prediction_sha256": "21d1bb3460f88e700fe303ce6330fccac237dfa54aafeee1c1cf9130d772264c",
+      "query_context_costs": {
+        "context_calls": 1,
+        "support_aggregation_calls": 1
+      },
+      "shape": [
+        32,
+        128
+      ],
+      "zero_fit_q_readout_shape": [
+        32,
+        128
+      ]
+    },
+    "actual_linear_algebra_calls_including_validation": {
+      "torch_Cholesky_batched_calls": 18,
+      "torch_Cholesky_matrices": 1161,
+      "torch_QR_calls": 1,
+      "torch_SVD_calls": 11,
+      "torch_eigvalsh_calls": 11
+    },
+    "constructor_calls_including_reload": {
+      "model": 2,
+      "preprocessor": 6
+    },
+    "costs": {
+      "accepted_proposals": 1,
+      "autograd_backward_calls": 1,
+      "boundary_calls": 5,
+      "context_calls": 4,
+      "core_solve_calls": 9,
+      "core_solve_failures": 0,
+      "core_solve_returns": 9,
+      "expired_final_heads": 0,
+      "expired_objectives": 0,
+      "expired_proposals": 0,
+      "final_compositions": 1,
+      "final_head_calls": 1,
+      "geometry_covariance_products": 0,
+      "geometry_eigendecompositions": 11,
+      "geometry_gram_products": 11,
+      "gradient_evaluations": 1,
+      "initialization_qrs": 1,
+      "initialization_svds": 1,
+      "local_cholesky_factorizations_completed": 1152,
+      "model_constructions": 1,
+      "native_risk_evaluations": 12,
+      "objective_evaluations": 2,
+      "panel_calls": 5,
+      "preprocessing_calls": 5,
+      "preprocessing_svd_calls": 10,
+      "projection_svds": 1,
+      "rejected_proposals": 0,
+      "shared_cholesky_factorizations_completed": 9,
+      "support_aggregation_calls": 44,
+      "trial_evaluations": 1,
+      "wrapper_fit_calls": 1
+    },
+    "cost_units": {
+      "accepted_proposals": "one fully objective/clock-verified atomic theta commit",
+      "autograd_backward_calls": "one actual torch.autograd.grad invocation through all completed inner solves",
+      "boundary_calls": "one complete panel/preprocessor/q/nuisance boundary build",
+      "context_calls": "one fixed H-only context construction",
+      "core_solve_calls": "one immutable solve_hierarchical invocation including failure/expiry",
+      "core_solve_failures": "one immutable core call raising before result; partial primitive work unknown",
+      "core_solve_returns": "one successfully returned immutable solve_hierarchical result, including later expiry",
+      "elapsed_seconds": "wall perf_counter including preparation, reporting and failed/expired work",
+      "expired_final_heads": "one final all-T head/composition/model transaction expiring before predictor verification",
+      "expired_objectives": "one started objective expiring before full clock verification",
+      "expired_proposals": "one started trial expiring before atomic theta commit",
+      "final_compositions": "one completed B/q-to-predictor composition transaction entered after a returned final head",
+      "final_head_calls": "one final all-T solve attempt; no initialization calibration fit",
+      "geometry_covariance_products": "one actual G-by-G I+LL-transpose multiplication for G<=32",
+      "geometry_eigendecompositions": "one actual r-by-r Gram eigendecomposition per nonempty-r spectrum",
+      "geometry_gram_products": "one r-by-r loading Gram multiplication per reported geometry",
+      "gradient_evaluations": "one requested complete objective autograd gradient",
+      "initialization_qrs": "one whole-union thin QR",
+      "initialization_svds": "one whole-union hash-matrix rank SVD",
+      "local_cholesky_factorizations_completed": "one returned gene-local SPD factor per selected gene",
+      "model_constructions": "one composed prediction-state constructor call",
+      "native_risk_evaluations": "one native projected/signed/q-only patient risk computation",
+      "objective_evaluations": "one started complete all-episode or all-T objective, including expiry",
+      "panel_calls": "one full-assay S/T-only panel ranking",
+      "preprocessing_calls": "one fitting-only two-branch H span construction",
+      "preprocessing_svd_calls": "one thin SVD per between/within branch",
+      "projection_svds": "one whole-union spectral-ball thin SVD per attempted loading projection",
+      "rejected_proposals": "one started trial rejected for direction/Armijo/numerical failure",
+      "shared_cholesky_factorizations_completed": "one returned kr-by-kr factor when r>0",
+      "support_aggregation_calls": "one exact support-vector/mass pooling operation",
+      "trial_evaluations": "one actual projected Armijo candidate; up to six per iteration",
+      "wrapper_fit_calls": "one public fit_model invocation"
+    }
+  },
+  "actual_wrapper_counts": {
+    "helper_training": 8,
+    "main_learning": 15,
+    "main_atomic_profile": 1,
+    "total": 24,
+    "complete_predictors": 22,
+    "intentional_unscored_NO_COMPLETE_PREDICTOR": 2
+  },
+  "main_16_fit_report_costs": {
+    "accepted_proposals": 46,
+    "autograd_backward_calls": 47,
+    "boundary_calls": 56,
+    "context_calls": 64,
+    "core_solve_calls": 346,
+    "core_solve_failures": 0,
+    "core_solve_returns": 346,
+    "expired_final_heads": 0,
+    "expired_objectives": 0,
+    "expired_proposals": 0,
+    "final_compositions": 16,
+    "final_head_calls": 16,
+    "geometry_covariance_products": 141,
+    "geometry_eigendecompositions": 110,
+    "geometry_gram_products": 152,
+    "gradient_evaluations": 47,
+    "initialization_qrs": 10,
+    "initialization_svds": 10,
+    "local_cholesky_factorizations_completed": 3848,
+    "model_constructions": 16,
+    "native_risk_evaluations": 484,
+    "objective_evaluations": 105,
+    "panel_calls": 68,
+    "preprocessing_calls": 56,
+    "preprocessing_svd_calls": 112,
+    "projection_svds": 33,
+    "rejected_proposals": 12,
+    "shared_cholesky_factorizations_completed": 240,
+    "support_aggregation_calls": 536,
+    "trial_evaluations": 58,
+    "wrapper_fit_calls": 16
+  },
+  "cost_units": {
+    "accepted_proposals": "one fully objective/clock-verified atomic theta commit",
+    "autograd_backward_calls": "one actual torch.autograd.grad invocation through all completed inner solves",
+    "boundary_calls": "one complete panel/preprocessor/q/nuisance boundary build",
+    "context_calls": "one fixed H-only context construction",
+    "core_solve_calls": "one immutable solve_hierarchical invocation including failure/expiry",
+    "core_solve_failures": "one immutable core call raising before result; partial primitive work unknown",
+    "core_solve_returns": "one successfully returned immutable solve_hierarchical result, including later expiry",
+    "expired_final_heads": "one final all-T head/composition/model transaction expiring before predictor verification",
+    "expired_objectives": "one started objective expiring before full clock verification",
+    "expired_proposals": "one started trial expiring before atomic theta commit",
+    "final_compositions": "one completed B/q-to-predictor composition transaction entered after a returned final head",
+    "final_head_calls": "one final all-T solve attempt; no initialization calibration fit",
+    "geometry_covariance_products": "one actual G-by-G I+LL-transpose multiplication for G<=32",
+    "geometry_eigendecompositions": "one actual r-by-r Gram eigendecomposition per nonempty-r spectrum",
+    "geometry_gram_products": "one r-by-r loading Gram multiplication per reported geometry",
+    "gradient_evaluations": "one requested complete objective autograd gradient",
+    "initialization_qrs": "one whole-union thin QR",
+    "initialization_svds": "one whole-union hash-matrix rank SVD",
+    "local_cholesky_factorizations_completed": "one returned gene-local SPD factor per selected gene",
+    "model_constructions": "one composed prediction-state constructor call",
+    "native_risk_evaluations": "one native projected/signed/q-only patient risk computation",
+    "objective_evaluations": "one started complete all-episode or all-T objective, including expiry",
+    "panel_calls": "one full-assay S/T-only panel ranking",
+    "preprocessing_calls": "one fitting-only two-branch H span construction",
+    "preprocessing_svd_calls": "one thin SVD per between/within branch",
+    "projection_svds": "one whole-union spectral-ball thin SVD per attempted loading projection",
+    "rejected_proposals": "one started trial rejected for direction/Armijo/numerical failure",
+    "shared_cholesky_factorizations_completed": "one returned kr-by-kr factor when r>0",
+    "support_aggregation_calls": "one exact support-vector/mass pooling operation",
+    "trial_evaluations": "one actual projected Armijo candidate; up to six per iteration",
+    "wrapper_fit_calls": "one public fit_model invocation"
+  },
+  "helper_training_wrapper_costs": {
+    "wrapper_fit_calls": 8,
+    "context_calls": 21,
+    "support_aggregation_calls": 114,
+    "panel_calls": 22,
+    "boundary_calls": 13,
+    "preprocessing_calls": 13,
+    "preprocessing_svd_calls": 26,
+    "core_solve_calls": 15,
+    "core_solve_returns": 15,
+    "core_solve_failures": 0,
+    "local_cholesky_factorizations_completed": 60,
+    "shared_cholesky_factorizations_completed": 13,
+    "objective_evaluations": 6,
+    "gradient_evaluations": 3,
+    "autograd_backward_calls": 3,
+    "trial_evaluations": 3,
+    "projection_svds": 2,
+    "accepted_proposals": 2,
+    "rejected_proposals": 0,
+    "expired_proposals": 1,
+    "expired_objectives": 1,
+    "expired_final_heads": 1,
+    "final_head_calls": 7,
+    "final_compositions": 6,
+    "model_constructions": 6,
+    "initialization_svds": 5,
+    "initialization_qrs": 5,
+    "geometry_eigendecompositions": 45,
+    "native_risk_evaluations": 33,
+    "geometry_gram_products": 51,
+    "geometry_covariance_products": 51
+  },
+  "helper_training_direct_check_costs": {
+    "wrapper_fit_calls": 0,
+    "context_calls": 9,
+    "support_aggregation_calls": 14,
+    "panel_calls": 1,
+    "boundary_calls": 1,
+    "preprocessing_calls": 1,
+    "preprocessing_svd_calls": 2,
+    "core_solve_calls": 11,
+    "core_solve_returns": 11,
+    "core_solve_failures": 0,
+    "local_cholesky_factorizations_completed": 44,
+    "shared_cholesky_factorizations_completed": 11,
+    "objective_evaluations": 0,
+    "gradient_evaluations": 0,
+    "autograd_backward_calls": 0,
+    "trial_evaluations": 0,
+    "projection_svds": 1,
+    "accepted_proposals": 0,
+    "rejected_proposals": 0,
+    "expired_proposals": 0,
+    "expired_objectives": 0,
+    "expired_final_heads": 0,
+    "final_head_calls": 0,
+    "final_compositions": 0,
+    "model_constructions": 0,
+    "initialization_svds": 3,
+    "initialization_qrs": 2,
+    "geometry_eigendecompositions": 1,
+    "native_risk_evaluations": 11,
+    "geometry_gram_products": 1,
+    "geometry_covariance_products": 1
+  },
+  "combined_main16_plus_helper_training8_and_11_direct_FD_calls": {
+    "accepted_proposals": 48,
+    "autograd_backward_calls": 50,
+    "boundary_calls": 70,
+    "context_calls": 94,
+    "core_solve_calls": 372,
+    "core_solve_failures": 0,
+    "core_solve_returns": 372,
+    "expired_final_heads": 1,
+    "expired_objectives": 1,
+    "expired_proposals": 1,
+    "external_rejected_nuisance_argument_calls": 3,
+    "external_successful_prediction_calls": 6,
+    "external_support_aggregation_calls_from_predictions": 6,
+    "final_compositions": 22,
+    "final_head_calls": 23,
+    "geometry_covariance_products": 193,
+    "geometry_eigendecompositions": 156,
+    "geometry_gram_products": 204,
+    "gradient_evaluations": 50,
+    "initialization_qrs": 17,
+    "initialization_svds": 18,
+    "local_cholesky_factorizations_completed": 3952,
+    "model_constructions": 22,
+    "native_risk_evaluations": 528,
+    "objective_evaluations": 111,
+    "panel_calls": 91,
+    "preprocessing_calls": 70,
+    "preprocessing_svd_calls": 140,
+    "projection_svds": 36,
+    "rejected_proposals": 12,
+    "shared_cholesky_factorizations_completed": 264,
+    "support_aggregation_calls": 670,
+    "trial_evaluations": 61,
+    "wrapper_fit_calls": 24
+  },
+  "combined_count_scope": "Includes helper direct FD11 exactly once. Excludes root primitive9success/4invalid dependency calls, separate context primitive tests, manual persistence models/reloads, main query readouts and backend backward kernels.",
+  "helper_context_all_version_activity": {
+    "python_process_invocations": 3,
+    "python_processes_completed": 3,
+    "test_methods_executed": 13,
+    "source_module_imports_explicit_context": 2,
+    "source_module_imports_explicit_preprocessing": 2,
+    "preprocessor_constructions": 12,
+    "preprocessor_reload_constructions": 4,
+    "context_constructions": 30,
+    "support_aggregations": 79,
+    "completed_svd_calls": 16,
+    "completed_panel_constructions": 11,
+    "completed_preprocessing_fits": 8,
+    "completed_boundaries": 2,
+    "atomic_case_objects": 44,
+    "truth_proxy_objects": 44,
+    "root_solver_calls": 0,
+    "model_constructions": 0,
+    "scientific_fits": 0,
+    "original_input_reads": 0,
+    "server_calls": 0,
+    "git_mutations": 0,
+    "git_status_reads": 1
+  },
+  "helper_persistence_in_process_counters": {
+    "completed_reloads": 2,
+    "core_solves": 0,
+    "fresh_process_reloads": 1,
+    "invalid_load_attempts": 22,
+    "load_model_constructions": 2,
+    "load_preprocessor_constructions": 2,
+    "manual_model_constructions": 27,
+    "manual_preprocessor_constructions": 27,
+    "training_calls": 0
+  },
+  "helper_persistence_fresh_process_counts": {
+    "core_solves": 0,
+    "model_constructions": 1,
+    "preprocessor_constructions": 1,
+    "training_calls": 0,
+    "reloads": 1
+  },
+  "backend_backward_kernel_counts": null,
+  "backend_backward_kernel_status": "Not instrumented. Actual 50 backward calls counted; no fabricated kernel/factorization zeros.",
+  "saved_core_diagnostics": {
+    "helper_residual_norm_max": 3.16878711858094e-14,
+    "helper_conditional_gap_max": 5.833053524712403e-28,
+    "main_all_core_records": "Preserved in each pinned result/report; no report-only re-solve."
+  },
+  "preserved_failures": [
+    "Context first driver path failure before source import",
+    "Training first driver path failure before source import",
+    "Two intentional incomplete predictor deadline checks; unscored",
+    "All earlier run/version receipts and outputs retained in work artifact inventory",
+    "Failed documentation apply_patch attempts were atomic and changed no bytes",
+    "Initial stdlib sealing script had an overly strict equality assertion: cost_units also declares top-level elapsed_seconds. No receipt was written; failed script preserved; subset assertion repairs only sealing."
+  ],
+  "stopped_helpers": [
+    "transfer_context_preprocessing",
+    "transfer_training",
+    "transfer_model_persistence",
+    "handoff_inventory"
+  ],
+  "handoff_inventory_check": "Independent read-only helper confirmed 15 complete law fits plus 1 profile and matching saved aggregate costs; COMPLETE_STOPPED, zero writes/imports/fits/Git.",
+  "scientific_invocations": 0,
+  "original_scientific_input_reads": 0,
+  "server_operations": 0,
+  "installs": 0,
+  "git_mutations": 0,
+  "git_read_scope": "Context helper records one historical git status; V014 also read git status for compaction recovery. No claim of zero Git reads or lifetime read count.",
+  "source_changed_after_last_checks": false,
+  "after_checks_changes": "Only interface documentation, scoped handoff, stdlib evidence-sealing script and final receipts.",
+  "limitations": [
+    "Invented computational evidence only; no real efficacy or final mainline claim.",
+    "Meta does not beat ERM in shared_positive and does not beat ridge in unrelated_genes; all outcomes preserved.",
+    "Equal lawful H cannot recover the independent hidden patient scale; no query calibration.",
+    "One localCPU full atomic-H profile measures this implementation shape; no server speed or full pipeline superiority claim.",
+    "Root independent literal/checker acceptance and NEW finite actual card remain pending."
+  ],
+  "next_root_action": "Verify final exact pins and ALL STOP; root creates ONE METHOD V015 and owns registry/APP count/sidebar, independent NEW20wrapper literal/checker, sync and prospective actual card.",
+  "continuation": {
+    "event": "METHOD_V014_ACTUAL_AUTOMATIC_COMPACTION_20261018",
+    "predecessor_create_calls": 0,
+    "creator": "sole_hub_V013",
+    "child_identity": "Pending root creation; never infer a ready child.",
+    "child_first_action": "Read-only recovery and exclusive method_v015_readonly_READY.json only; await root registration/ACK."
+  },
+  "stop": {
+    "source_test_writers": "ALL_STOPPED",
+    "scientific_imports_checks": "ALL_STOPPED",
+    "subprocesses": "ALL_TERMINAL",
+    "helpers": "ALL_COMPLETE_STOPPED",
+    "predecessor_writes": "Only final continuation receipt remains after this completion; then ALL shared activity STOP."
+  }
+}

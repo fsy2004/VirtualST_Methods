@@ -1,4 +1,4 @@
-# Current architecture entry / D264 / 2026-10-18
+# Current architecture entry / D265 / 2026-10-18
 
 Active construction: NEW `native_relation_v002` reuses immutable query encoder/
 input/persistence guards and PMRIv001 moments/contracts. It changes nonzero private
@@ -7,7 +7,9 @@ controls, the direct joint objective and exact v2 state inventory. The current-
 state full query/reference VJP and final code/weights transaction are retained.
 This package passed22 focused constructed methods; see the
 [source intake](../knowledge/research_hub_20261016/native_relation_v002/source_intake_v001.json).
-Internal finite-patient reference-use construction is next. This slice uses
+The [reference-use mathematics](../knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_root_intake_v006.json)
+is complete internally, with fixed B/C lineage, risk-operator/QCQP and strict
+certificate/finalization interfaces. It is unimplemented and requires a NEW source contract. This slice uses
 invented CPU inputs and has no scientific data/actual base/server release.
 
 CMQRv00138 contracts and PMRIv00131 checks remain frozen computational evidence.

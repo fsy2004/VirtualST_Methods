@@ -4,14 +4,16 @@ Develop a substantial, reproducible improvement in H&E-to-spatial gene expressio
 using public existing data and rented computation. Known methods are eligible
 starting points. Final scientific mainline remains the user's decision.
 
-## Current research entry / D264, PLAN11.1, 2026-10-18
+## Current research entry / D265, PLAN11.2, 2026-10-18
 
-Current work is sustained internal PMRI algorithm construction and NEW
-`native_relation_v002` computational completion, with ordinary nonzero-start
+Current work is sustained internal PMRI algorithm construction. The frozen
+`native_relation_v002` computational base uses ordinary nonzero-start
 relation readout and independently learned probe-matched direct/output-only
 controls. The package has passed22 focused constructed methods; model/learning/persistence
 receipts and the [source intake](knowledge/research_hub_20261016/native_relation_v002/source_intake_v001.json)
-bind the settled source. Next is internal finite-patient reference-use construction.
+bind the settled source. The [reference-use construction](knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_root_intake_v006.json)
+now has a complete fixed-B/C dictionary, native-risk envelope and deployment
+definition; it remains unimplemented and unmeasured. Next is its NEW source contract.
 CMQR `native_query_v001`38 distinct
 contracts and PMRI `native_relation_v001`31 checks remain frozen computational
 evidence. CCCT stays a separate mathematical alternative. No real-run queue.

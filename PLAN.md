@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version11.1 / 2026-10-18 / D264. D211 whole-project reanchor retained.
+Version11.2 / 2026-10-18 / D265. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
 Current hub V016 01a14e5a-806a-75e2-b222-fb7e2a82407c; predecessorV015 ALLshared/index/Git/server/source activity STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
@@ -194,9 +194,11 @@ costs. Exact comparator/score/weights and success bands were fixed by the two fi
 three-arm cards; future changed studies require their own prospective contracts; no retrospective bar, selected-gene gain or cross-metric conversion.
 Same8HER2ST cases are adaptive engineering material, not fresh confirmation.
 
-## L3 — CMQR implementation complete; sustained internal learning-mechanism revision
+## L3 — PMRI computational base complete; reference-use construction
 
-D258 / 2026-10-18 / V015: NEW native_query_v001 computational slice is complete.
+Current D265: v00222constructed methods complete; reference-usev006 full internal mathematics accepted. Next translate knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_root_intake_v006.json into a NEW source contract; preserve all base code. No real queue.
+
+Historical D258 / 2026-10-18 / V015: NEW native_query_v001 computational slice is complete.
 Source intake knowledge/research_hub_20261016/native_query_v001/source_intake_v001.json.
 Actual3step constructed trainer, patient-weighted full gradient, genuine selected
 late/norm and predicted-state gradients, mask arithmetic, atomic optimizer rollback,
@@ -398,3 +400,9 @@ D262 FINAL ACTUAL-ID REGISTRATION / 2026-10-18T09:38:56.156868+00:00: READY sole
 
 D264 / 2026-10-18T09:58:13.452001+00:00: NEW native_relation_v002 COMPLETE computationally;22NEW constructed methods PASS, body48.109s/outer62.922s, zero failures/errors/skips.23source closure/31source-test-dependency pins; all3source helpers STOPPED. Intake knowledge/research_hub_20261016/native_relation_v002/source_intake_v001.json. Query14/relation22/executed245 old pins unchanged; no old suites/scientific arrays/baseweights/server. Next sustained internal finite-patient reference-use construction under D253; actualqueueEMPTY.
 Nonzero initialization remains an ordinary correction; strengthened controls learn independently. Hidden scale, source heterogeneity and reference noise remain. The next mathematical construction is not a final mainline choice or a real-study release. CCCT separate.
+
+
+## D265 current mature internal reference-use mechanism
+
+D265 / 2026-10-18T10:24:06.394038+00:00: FULL PMRI reference-usev006 MD/JSON/root mathematical intake accepted;2packet+14input pins matched. Complete frozen B/C dictionary, H-only morphology basis, native Gram/alignment operator, convex patient/deletion safety envelope, canonical gain objective, feasible-ray repair/weak-dual bounds and joint deployment contract. ROOT empty-scenario collapse counterexample repaired; finite calibration safety does not establish new-patient benefit. UNIMPLEMENTED/UNMEASURED;0newfits/checks/server. Intake knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_root_intake_v006.json. All helpers STOPPED; actualqueueEMPTY.
+Default one fixed B/C split; no final refit. All learned preprocessing and basis B-only; C trains coefficients only. Full-F independent probe-matched direct remains a strong comparison. Next ordinary frontier: a NEW composed source contract for dictionary/scenario/basis/risk operator/finite QCQP/strict feasibility/finalizer boundaries. Current v002 schema accepts none of the new coefficient/basis payload. Implementation must qualify key/value projection work, block deletion ancestry and numeric versus strict certificates as in root intake. Preserve sustained construction/grouped real validation and user-owned finalmainline/material choices.

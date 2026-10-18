@@ -1,0 +1,62 @@
+{
+  "schema": "virtualst.pmri.reference_use_root_intake.v006",
+  "created_utc": "2026-10-18T10:24:06.394038+00:00",
+  "status": "COMPLETE_INTERNAL_MATH_ACCEPTED_UNIMPLEMENTED",
+  "owner": "01a14e5a-806a-75e2-b222-fb7e2a82407c",
+  "packet_pins": [
+    {
+      "path": "knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_construction_v006.md",
+      "bytes": 41002,
+      "sha256": "e56408b2826e3d5d7086f19d509e369f6216ba30daa09205eca942b958c898f6"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_construction_v006.json",
+      "bytes": 27959,
+      "sha256": "033b47659d2dadb71e183dd9700a3db7957d94f6d66941c11659fda5493e34e1"
+    }
+  ],
+  "input_pins_verified": 14,
+  "read_depth": "ROOT FULL MD1-645 and FULL JSON; exact MD/JSON and14input hashes matched before reading-index append",
+  "primary_root_read": [
+    {
+      "url": "https://statistics.berkeley.edu/sites/default/files/tech-reports/367.pdf",
+      "depth": "Official1996 PDFpp1-5, sections1-2 and beginning3; text, no new experiment/code"
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/5a142a55461d5fef016acfb927fee0bd-Paper.pdf",
+      "depth": "Official NIPS2017 PDFpp1-3 introduction and variance-expansion opening/Eq4-7; bounded-loss qualifications; no appendices/2019revision"
+    }
+  ],
+  "changed_method": "Train PMRI on B with positive branch exposure; freeze complete dictionary/basis; fit morphology-dependent convex native-mean reference coefficients on excluded C using full Gram/residual alignment, patient/deletion excess-risk constraints and canonical gain objective",
+  "root_analytical_intake": [
+    "Eq6 nonnegative capped-simplex coefficients and partition of unity retain positive native means, exact zero/direct and null branch fallback without renormalization",
+    "Eq7-8 native residual expansion keeps cross-reference terms and exact patient/observed-entry denominators; missing values excluded",
+    "Eq9 convex QCQP and positive coefficient regularizer have zero feasible and unique exact minimizer; feasibility is calibration-only",
+    "Eq12 weak affine lower bound over product capped simplices is valid for any nonnegative multipliers; no Slater/finite-dual-attainment assumption",
+    "Eq13 feasible ray interval, incompatible signs and constrained one-dimensional minimizer checked algebraically",
+    "ROOT empty-scenario counterexample: canonical t²-2t, deleted0; minimax+lambda*t² collapses; constrained canonical objective yields1/(1+lambda)",
+    "Honest one-C counterexample Y1or3 still raises new-patient risk1+t²; hard opposing constraints may reject population mean benefit",
+    "Eq14 coefficient norm bound sqrt(K), refit-risk expansion and independent hidden scale limit are bounded deterministic deductions, not confidence/identification results"
+  ],
+  "implementation_qualifications": [
+    "Strict outward-rounded/rational coefficient/entry verification is a FUTURE source obligation; v00222PASS does not validate the new solver or certificate",
+    "Attention O(N_C G(P_B+L)Jd) term describes reads with prepared keys/values; dense key/value projection, basis fitting, current v002 recomputation and actual cache costs must also be charged unless explicitly implemented and measured",
+    "Block deletion changes compiled demonstrations while theta_B still learned original B; it is a deterministic sensitivity scenario, not removal of that patient from all ancestors or an independent variance sample",
+    "Use actual patient/source alias groups for B/C and common native panel/units; rotation needs externally predefined common axes and cannot inherit a union calibration guarantee"
+  ],
+  "controls": "Independent full-F probe-matched adapted direct primary/simple alternative; B-only direct; independently learned output-only induction with same calibration; fixed-dictionary uniform/canonical-only combination; full-F uniform and fixed-read/ensemble work alternatives",
+  "preserved": "Frozen v00222computational methods/31pins, query38/relation31 prior contracts,245executed sources, all16adaptive scientific invocations and negative outcomes",
+  "actual_actions": {
+    "new_scientific_fits": 0,
+    "new_model_checks": 0,
+    "symbolic_code_evaluation": 0,
+    "server": 0,
+    "source_edits": 0,
+    "original_paper_lookups": 2,
+    "full_record_reads": true
+  },
+  "all_helpers_stopped": true,
+  "real_queue": [],
+  "final_mainline_selected": false,
+  "next": "Translate accepted fixed-dictionary/risk-operator/QCQP/certificate interfaces into ONE NEW source contract; retain v002 as immutable base. Only unresolved numerical contracts warrant focused constructed checks; real validation remains GROUPED."
+}

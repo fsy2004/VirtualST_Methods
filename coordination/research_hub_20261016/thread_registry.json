@@ -4,7 +4,7 @@
   "created_utc": "2026-10-16T23:32:04.345168+08:00",
   "user_authority_thread": "01a144e4-c50e-7713-8be6-eea9fd8787db",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "HUB016_SOURCE_V002_ACCEPTED_INTERNAL_REFERENCE_MECHANISM_CONSTRUCTION",
+  "coordination_status": "HUB016_REFERENCE_USE_MATH_ACCEPTED_ALL_HELPERS_STOPPED",
   "launching_thread": "01a144e4-c50e-7713-8be6-eea9fd8787db",
   "method_worker": {
     "thread_id": "01a14d5b-d9f9-77d1-b009-1565ef7d96b0",
@@ -269,7 +269,7 @@
     "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_FINAL_IDENTITY_ACK",
     "accepted_utc": "2026-10-18T09:38:56.156868+00:00",
     "decision": "D181",
-    "latest_decision": "D264",
+    "latest_decision": "D265",
     "continuation_receipt": "manifests/continuation_20261018_hub_v015.json",
     "predecessor_thread_id": "01a14df9-88f9-7c80-b897-792caf2ea01e",
     "predecessor_canonical_writes": "ALL_STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
@@ -502,8 +502,8 @@
   ],
   "last_hub_reconciled_utc": "2026-10-18T09:38:56.156868+00:00",
   "latest_private_sync": {
-    "receipt": "work/research_hub_20261016/private_sync_v035.json",
-    "status": "READ_LIVE_RECEIPT_AND_GIT_FOR_ACTUAL_TIP"
+    "receipt": "work/research_hub_20261016/private_sync_v036.json",
+    "status": "READ_ACTUAL_RECEIPT_AND_GIT;prior_v035_retained"
   },
   "hub_role_history": [
     {
@@ -2151,8 +2151,8 @@
     }
   },
   "current_pmri_internal_refinement": {
-    "status": "V005_INIT_COMPUTATION_ACCEPTED_IN_NEW_V002;NEXT_REFERENCE_USE_MATH",
-    "root_intake": "knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_initial_learning_root_intake_v005.json",
+    "status": "REFERENCE_USE_V006_COMPLETE_INTERNAL_MATH_UNIMPLEMENTED",
+    "root_intake": "knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_root_intake_v006.json",
     "actual_run_queue": []
   },
   "D259_pmri_source": {
@@ -2351,12 +2351,25 @@
     "role": "pmri_reference_reliability_v006",
     "requested_model": "gpt-6-astra",
     "requested_reasoning_effort": "ultra",
-    "status": "DISPATCHED_CRITICAL_INTERNAL_CONSTRUCTION",
+    "status": "COMPLETE_ALLSTOP_ROOT_FULL_INTAKE_ACCEPTED_UNIMPLEMENTED",
     "owns": [
       "knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_construction_v006.md",
       "knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_construction_v006.json"
     ],
     "boundary": "Mathematics/original-source learning only; no source/tests/fits/data/server/Git/canonical; no finalmainline or realcard",
-    "actual_run_queue": []
+    "actual_run_queue": [],
+    "packet_pins": [
+      {
+        "path": "knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_construction_v006.md",
+        "bytes": 41002,
+        "sha256": "e56408b2826e3d5d7086f19d509e369f6216ba30daa09205eca942b958c898f6"
+      },
+      {
+        "path": "knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_construction_v006.json",
+        "bytes": 27959,
+        "sha256": "033b47659d2dadb71e183dd9700a3db7957d94f6d66941c11659fda5493e34e1"
+      }
+    ],
+    "root_intake": "knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_root_intake_v006.json"
   }
 }

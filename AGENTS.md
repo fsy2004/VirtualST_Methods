@@ -381,3 +381,6 @@ D263 joint review root15/app5 COMPLETE: knowledge/research_hub_20261016/project_
 
 
 D264 native_relation_v002 source_intake_v001.json accepts22NEW constructed checks; allsourcehelpersSTOP. Reuse old evidence, no realcard queue. Continue D253 internal reference-use mechanism construction, keeping exact direct/null fallback and independent strong controls.
+
+
+For reference-use implementation, read knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_root_intake_v006.json and its FULL v006 packet: frozen B/C dictionary ancestry, native mean envelope, finite feasibility/gap and new H-only state boundaries are required. D265 mathematics is accepted internally; v002 remains frozen22-check computational evidence.

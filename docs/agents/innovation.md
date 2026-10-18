@@ -9,7 +9,7 @@ Use when exploring or revising a VirtualST method. User criterion: substantially
 3. Separate ideas from assessment while generating: first make each promising construction technically complete enough to inspect; then challenge its mechanism. Do not discard it at the first familiar component or missing experiment. Earlier work is a starting point and strongest comparator.
 4. Convert criticism into an action: target mismatch -> define/repair the observation and learning target; linear absorption -> exploit a useful constrained/shared estimator or improve computation; expensive inference -> structured operator/preconditioning/adaptive work; weak prior -> bounded adapter or learnable replacement. State irreparable contradictions precisely, but seek the next useful construction instead of stopping at a veto.
 5. Write one compact candidate record: existing route and defect; changed math/algorithm; why it could improve accuracy/cost/resolution/transfer; exact lawful inputs; strongest fair comparator; likely losing regime; immediate implementation step. Proven results and proposed effects remain distinguishable without repeating disclaimers in every paragraph.
-6. Build the smallest meaningful method slice and a matched direct control under the actual authorization. Use necessary numerical/behavior checks and then one real-data discriminator. Expand only when that result informs the method. A new theorem is optional; a substantial practical improvement is eligible.
+6. Iterate complete mathematical/architectural alternatives and their repairs internally, learning from original Methods/code before converging on a mechanism. Use only targeted constructed checks for specific unresolved questions. Group real-data validation after algorithm maturation; a new source version is not an automatic experiment trigger. A new theorem is optional; a substantial practical improvement is eligible.
 
 ## Resume prompt
 
@@ -27,3 +27,21 @@ change. The next code slice should change that mechanism, not repeat tuning.
 Use knowledge/history_skill_distillation_20261016.md for exact recurring user
 corrections/source prompts. Current example is molecular teaching; prior facts
 remain distinct from proposed effects. No fixed idea count/voting/review loop.
+
+
+## D253 / 2026-10-18 / Algorithm and paradigm construction takes priority
+
+Direct user correction: concentrate the main reasoning/compute effort on algorithm
+iteration and paradigm construction, learning how other researchers innovate from
+original Methods, derivations and code. Replace the repeated one-version -> actual
+validation cadence with sustained internal method development. Reconcile successful
+papers' problem reformulation, changed mathematical object, inductive bias,
+information flow and training mechanism, then transfer those principles into a
+complete own algorithm and iterate its alternatives/repairs before grouped real
+validation. A renamed head, extra module or faster experiment loop is insufficient.
+Use small mathematical/constructed checks only to answer a concrete unresolved
+mechanism question. Mature the estimand, objective, training, deployment, persisted
+state, useful change and losing regimes before preparing the next scientific card.
+This is a work-priority correction, not a new approval stage. Current real-run
+queue is empty; all old source/cards/results stay frozen. Final mainline and
+material direction/resources remain user-owned. Keep the same sole PLAN.

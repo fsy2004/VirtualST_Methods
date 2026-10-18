@@ -1,24 +1,34 @@
-# Skill routes for the long project
+# Stage-specific skill aggregation
 
-Use a narrow relevant skill; do not load all78entrypoints each turn.
+Choose the current task's primary route, then only its necessary companions.
+Personal skills live in C:/Users/fsy/.agents/skills; managed skills use the runtime's
+supplied current path. The all-personal inventory is SKILL_INDEX.md there.
 
-| Need | Skill / project authority |
+| Current task | Primary route and conditional companions |
 |---|---|
-| Resume existing work | env-resume; current recovery in AGENTS/PLAN; memory-systems only for durable knowledge retrieval/reconciliation |
-| Hierarchical plan and open decisions | wayfinder using existing PLAN and local tracker operations; writing-plans for the implementation frontier |
-| Source architecture | codebase-design/domain-modeling/improve-codebase-architecture; docs/ARCHITECTURE.md |
-| Method innovation or useful improvement | scientific-brainstorming; docs/agents/innovation.md; deep-research/research for exact primary gaps |
-| Prompt/context design | writing-for-agents plus the project constructive work-packet template; source-specific requirements before boilerplate |
-| Stepwise implementation | to-spec/to-tickets/implement or executing-plans, following local task dependencies and actual authorization |
-| Bulky source/tool output | filesystem-context; current literature/run paths and bounded retrieval |
-| Durable project memory | memory-systems; PROJECT_MEMORY/decision index/source pointers |
-| Compaction or substantive handoff | context-compression with existing STATE/HANDOFF; retain objective, user corrections, method/inputs, exact pending work and dirty ownership |
+| Algorithm/model/paradigm construction | scientific-brainstorming + docs/agents/innovation.md; deep-research/get-paper for exact original method/code gaps. Iterate mechanisms internally; group real validation after maturation under D253. |
+| Existing-repo engineering | engineering-workflow; source/module design via codebase-design, domain-modeling for real terminology/ADR needs; existing plan via executing-plans. |
+| Missing implementation structure | writing-plans/to-spec/to-tickets only for missing specification/dependencies; wayfinder reuses PLAN and docs/agents/issue-tracker.md, no competing map. |
+| Actual source bug | diagnosing-bugs or systematic-debugging; relevant behavior regression via test-driven-development/tdd. Scientific primary failure alone is not a source bug. |
+| Authorized parallel implementation | dispatching-parallel-agents/subagent-driven-development with disjoint owners and ready dependencies; registered app roles stay within registry scope. |
+| Review of a concrete diff | code-review or requesting-code-review; receiving-code-review for actual feedback. Review is not a default gate after every conceptual iteration. |
+| Primary evidence and specific papers | deep-research/research/get-paper; reuse reading_index and paper versions. Broad literature synthesis is distinct from paper lookup. |
+| Large context/history retrieval | filesystem-context; filter conversation reads to relevant user messages/source evidence before emitting bulky results. memory-systems only for actual durable retrieval/reconciliation. |
+| Resume/real handoff | env-resume/context-compression; current AGENTS/continuation rules retain one repo/plan and source ownership. Historical receipts do not create a new chat. |
+| Biomedical study design | research-study-router only for an unresolved mixed-method question; otherwise the appropriate single-cell/MR/QTL/clinical planner. Not the default for VirtualST algorithm design. |
+| Manuscript/review/language | academic-paper, academic-paper-reviewer, ppw-polish/ppw-translation by the requested work; academic-pipeline only for explicit end-to-end delivery. |
+| Requested data figures/schematics | research-figure versus academic-figures; drawio-reconstruction for a reference reconstruction; actual data versus mechanism meaning stays explicit. |
+| Requested formal artifacts | active documents/presentations/spreadsheets/pdf/latex skills for the requested format and rendered verification; no default presentation package for method work. |
+| Runtime/workstation issue | onboard-research/onboard-daily for the needed environment check only; browsing/computer-use for actual UI interaction; plugins only when an external capability is needed. |
+| Skill/procedure distillation | writing-skills + writing-for-agents; current skill-creator for discovery/metadata changes. Keep source evidence, backup and representative route checks. |
 
-The4new context/innovation entries are local MIT adaptations with pinned upstream copies and licenses. No memory database, hooks, scheduler or runtime is installed. Newly installedskills are discoverable in subsequentturns; currentwork applied their savedinstructions directly. Raw long-horizon proof/audit defaults and a duplicate planning framework are unnecessary for this project.
+The27-entry Matt engineering/productivity bundle was installed2026-10-14 from
+pinned source. Its explicit-only leaf policies remain intact. The new implicit
+engineering-workflow entry aggregates relevant capabilities without importing the
+entire interview/ticket/TDD/PR sequence. Scientific construction uses the updated
+scientific-brainstorming entry and its construction-learning reference.
 
-
-D170: scientific-brainstorming now includes actual-result-to-complete-construction
-learning. context-compression follows the user-authorized actualcompaction/newchat
-rule through docs/agents/continuation.md. Current model routing is centralized in
-knowledge/model_policy.json. Two existing entries adapted/formatvalidated, no new
-duplicate entry/runtime. Exact provenance/backups: knowledge/skills_adaptation_20261016.json.
+D254 distillation is evidence-linked in knowledge/skills_distillation_20261018.json.
+Personal/global changes have recoverable copies under ignored
+work/research_hub_20261016/skill_distillation_20261018/backup. Runtime model identity,
+UI skill cache refresh, tools and permissions are not established by skill metadata.

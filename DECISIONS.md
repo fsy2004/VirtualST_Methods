@@ -3477,3 +3477,36 @@ D251 / 2026-10-18T05:24:07.102122+00:00: NEWNativeTransfer card183ba81f/source24
 D252 / 2026-10-18T05:38:12.936880+00:00: NativeTransfer card183ba81f/source24d1471e COMPLETE/independently saved-verified, fixedprimary-2.6673857767% BELOW_MINIMUM; cases E1+23.247/F1-12.002/G2-12.345/H1-9.570%. Meta/ERM+0.556353%, meta/ridge-3.645469%.20wrappers/4states/16sealedpredictions/4once-heldreads;supervisorPASS670.108371s/RSS2104602624B.855core/109440local/850shared;200outeraccepted/backwards;softplus293attempt=executed/291commit. No retry or broader validation. Saved diagnosis and substantial changed mechanism construction next. Alljobs/source roles STOPPED; recentinvocations16/lifetimeUNKNOWN.
 
 Inner linear algebra returned complete predictors and learned geometry moved. Both learned transfer arms stop at20accepted updates/MAX_STEPS, not certified outer optima. Meta suppresses between-patient branch to lower box0.25; finite four-patient episode risk improves but transfer utility fails. Cause remains unresolved across finite representation, sampled context, small-patient learning and count/source/assay; no absent-H-information or depth-identification claim.
+
+## D253 / 2026-10-18 / Algorithm and paradigm construction takes priority
+
+Direct user correction: concentrate the main reasoning/compute effort on algorithm
+iteration and paradigm construction, learning how other researchers innovate from
+original Methods, derivations and code. Replace the repeated one-version -> actual
+validation cadence with sustained internal method development. Reconcile successful
+papers' problem reformulation, changed mathematical object, inductive bias,
+information flow and training mechanism, then transfer those principles into a
+complete own algorithm and iterate its alternatives/repairs before grouped real
+validation. A renamed head, extra module or faster experiment loop is insufficient.
+Use small mathematical/constructed checks only to answer a concrete unresolved
+mechanism question. Mature the estimand, objective, training, deployment, persisted
+state, useful change and losing regimes before preparing the next scientific card.
+This is a work-priority correction, not a new approval stage. Current real-run
+queue is empty; all old source/cards/results stay frozen. Final mainline and
+material direction/resources remain user-owned. Keep the same sole PLAN.
+
+D253 / 2026-10-18T06:23:38.545478+00:00: user directs sustained algorithm/paradigm construction and original Methods/code learning; grouped real validation only after internal maturation. Current actual-run queue EMPTY. Root parallel scopes are spatial innovation extraction, AI/statistical innovation extraction, and critical complete own formulations; root iterates/integrates. Same sole repo/PLAN9.0; finalmainline remains user-owned.
+
+## D254 / 2026-10-18 / Skill aggregation, discovery repair and source-linked distillation
+
+D254 / 2026-10-18T06:48:09.352085+00:00: direct user requests allskill aggregation and priorchat/project distillation. Baseline231entries(78personal/5system/148cache),27Mattbundle installed,16personal explicitonly match16unexposed. Original implicit engineering-workflow added; scientific-brainstorming/verification and5observed-problem engineeringleafs adapted with backups.79personalformatPASS; final forward-route recheck pending. No blanket leaf enable, managededit, runtime/install, globalmemory or scientificrun. D253 algorithm/paradigm reconstruction continues; six source mechanisms accepted, critical ownformulations and exact teacher-prior review active.
+
+Authoritative skill map docs/agents/skill-routing.md; application/evidence/pins knowledge/skills_distillation_20261018.json. Original leaf policies, source indexes/notices/licenses preserved; actual routing exercise distinct from runtime exposure. No new scientific validation authorized by skill selection.
+
+D254 completion:79/79personalformatPASS,12selectedresource linksPASS,10independent prospective routes/repaired-leaf reread complete. Initial5workflowfindings repaired;0remainingobligatory conflicts/1nonblockingvocabulary note.71of78oldentrybodiesunchanged;7narrowadaptations+1originalgateway. All16explicit-leaf policies preserved, managed0/no newruntime/hook/globalmemory. Runtime automatic injection was not empirically tested. Source/evidence/backups in knowledge/skills_distillation_20261018.json. D253 intellectual algorithm construction remains active, no realrun queue.
+
+## D255 / 2026-10-18 / Internally revised native learning mechanisms and source-credit integration
+
+D255 / 2026-10-18T07:01:57.117129+00:00: D253 internal method reconstruction complete at mathematical-contract level, with6original-method mechanisms,2complete distinct candidates androot refinementv002. CMQR:task-trained localtokens/continuous gene-state guided image re-read; CCCT:bidirectional complementarycount teaching/adaptedH-only student with establishedN2S/two-projection credit, finite teacher bias andpatientcrossfit. Root adds symmetricteacher excess-risk -> meanbias/rawstudentrisk bridge. No newcode/fit/test/originalarray/server/actualcard. D254skills COMPLETE:231baselineentries/79personalformatPASS/10forwardcases;1gateway+7narrowexisting adaptations, global/projectroutes and backups. Allhelpers STOPPED.
+
+Math/source intake knowledge/research_hub_20261016/innovation_rebuild_20261018/construction_intake_v001.json; original source access/version boundaries preserved. These are complete algorithm hypotheses, not measured efficacy or final scientific mainline. D253 supersedes per-version actual-validation cadence; next sustained algorithm/source design, with current realrunqueue empty. Source245pins and all prior failures retained.

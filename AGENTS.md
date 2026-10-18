@@ -46,6 +46,9 @@ Keep assay/support/output units, train-versus-deployment inputs, patient/source 
 
 ## Files, skills and authorized progress
 
+At a substantive task transition read docs/agents/skill-routing.md: scientific-brainstorming leads algorithm/paradigm work; engineering-workflow aggregates implementation/architecture/debugging capabilities. Select only the current stage and necessary companions; use the existing PLAN/tracker and D253 internal-iteration priority.
+
+
 PLAN is the sole active layered plan; STATE records actual progress; DECISIONS records consequential events; docs/tasks is the local tracker. Ordinary authorized reversible work and inspected owned-private small-text synchronization proceed continuously. Material user decisions and concretely needed rental-server tasks are asked in conversation. No presentation diagrams/PDF unless requested.
 
 Before bulk rewrite/migration keep a recoverable copy. Preserve raw inputs, source identities, fitted artifacts and historical negative evidence; temporary names/age do not establish disposability. Newagents require current authorization or an applicable skill's explicit delegation, with disjoint ownership. Skills supplement existing project conventions and authorization. Their examples do not authorize runtime installs, external services, autonomous instruction changes, cleanup or remote messages. Project-local memory does not grant system-memory writes.
@@ -348,3 +351,6 @@ D235 HUB011 finalregistration: solehub V012 01a14ab8-1a8f-7990-ba75-9ca31abfd19f
 D244 HUB012 finalregistration: solehub V013 01a14d16-3552-7963-acbc-6944bf8f66ca; predecessorV012 01a14ab8-1a8f-7990-ba75-9ca31abfd19f ALLshared/index/Git/server/source activity STOPPED. Same stopped METHODV014/LITV003,44sidebaritems verified. NativePSD failedprimary preserved; count12/review10complete/next15, one successor via manifests/continuation_20261018_hub_v012.json.
 
 D249 HUB013 finalregistration: solehub V014 01a14d67-b5c6-7d70-a763-355327fc74dd; predecessorV013 01a14d16-3552-7963-acbc-6944bf8f66ca ALLshared/index/Git/server/source STOPPED. METHODV015 frozenstandby/LITV004 completeSTOP preserved;47sidebaritems/childmembership verified. D246APPcount3/next5; rootcompaction13/review10/next15. Receipt manifests/continuation_20261018_hub_v013.json; no newscientificcard orinvocation attransfer.
+
+
+D253: prioritize sustained algorithm/paradigm construction and deep original Methods/code learning. Read docs/agents/innovation.md when constructing or revising a method. Iterate complete mechanisms internally; group real validation after maturation instead of testing every version. No current real-run queue or extra ordinary approval stage.

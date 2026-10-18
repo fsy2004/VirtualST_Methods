@@ -1,62 +1,94 @@
-# D252 / HUB V014 current verified handoff
+# D255 / HUB V014 current handoff
 
-D252 / 2026-10-18T05:38:12.936880+00:00: NativeTransfer card183ba81f/source24d1471e COMPLETE/independently saved-verified, fixedprimary-2.6673857767% BELOW_MINIMUM; cases E1+23.247/F1-12.002/G2-12.345/H1-9.570%. Meta/ERM+0.556353%, meta/ridge-3.645469%.20wrappers/4states/16sealedpredictions/4once-heldreads;supervisorPASS670.108371s/RSS2104602624B.855core/109440local/850shared;200outeraccepted/backwards;softplus293attempt=executed/291commit. No retry or broader validation. Saved diagnosis and substantial changed mechanism construction next. Alljobs/source roles STOPPED; recentinvocations16/lifetimeUNKNOWN.
+D255 / 2026-10-18T07:01:57.117129+00:00: D253 internal method reconstruction complete at mathematical-contract level, with6original-method mechanisms,2complete distinct candidates androot refinementv002. CMQR:task-trained localtokens/continuous gene-state guided image re-read; CCCT:bidirectional complementarycount teaching/adaptedH-only student with establishedN2S/two-projection credit, finite teacher bias andpatientcrossfit. Root adds symmetricteacher excess-risk -> meanbias/rawstudentrisk bridge. No newcode/fit/test/originalarray/server/actualcard. D254skills COMPLETE:231baselineentries/79personalformatPASS/10forwardcases;1gateway+7narrowexisting adaptations, global/projectroutes and backups. Allhelpers STOPPED.
 
-Sole scientific repo C:/Users/fsy/Desktop/VirtualST_Methods; no clone/worktree/second repo.
-Solehub V01401a14d67-b5c6-7d70-a763-355327fc74dd; V013 permanently ALLSTOP after
-final registration manifests/continuation_20261018_hub_v013.json. This historical
-transfer is consumed, no new automatic compaction observed by V014.
-Read full mandate/current PLAN separately at recovery, then principles/AGENTS/
-currentSTATE/latestDECISIONS/liveGit/registry/cycle/modelpolicy/continuation.
-Chinese conversation/English projectrecords; routine6.1-sol/ultra, only keynew
-innovation6-astra/ultra; no fallback or hidden runtime attestation.
+Sole scientific repository C:/Users/fsy/Desktop/VirtualST_Methods; generated appcwd
+is placement only. Sole hub V01401a14d67-b5c6-7d70-a763-355327fc74dd; V013/all
+predecessors permanently ALLSTOP. No fresh automatic-compaction event observed
+by V014; do not create a child from reading historical transfer receipts.
+Full USER_RESEARCH_PROMPT/current PLAN separately at required recovery, then
+principles/AGENTS/STATE/latestDECISIONS/liveGit/registry/cycle/modelpolicy/continuation.
+Chinese conversation/Englishrecords; routine6.1-sol/ultra, keyinnovation only
+6-astra/ultra; no fallback or hidden runtime identity claim.
 
-## Evidence and terminal state
+## Latest direct human corrections
 
-Controls manifests/native_transfer_20261018_controls_v001.json; actualinvocation
-knowledge/research_hub_20261016/native_transfer_actual_invocation_v001.json.
-Sourcecommitaed26f5d79f49c6448fc8549bcc81d95cf63ff06; source245pins exact, old216unchanged.
-Output /root/autodl-tmp/virtualst_native_20261017_v001/work/research_hub_20261016/native_transfer_server_v001/run01/output.
-Supervisor30511/child30514 terminal observed; no installer/source/job pending.
-Saved-only server checker passed without source inputs/models/fits. Local saved
-arithmetic passed, no original RNA or models. Result/diagnosis/interpretation
-in knowledge/research_hub_20261016/native_transfer_*v001.*. Full smallsaved outputs
-under work/research_hub_20261016/native_transfer_server_v001/run01/saved_small_v001;
-Hcaches/numeric model states remain onserver. No old output/source is reopened.
+D253: main reasoning/compute on sustained algorithm iteration and paradigm
+construction; learn how original Methods/code innovate; internally develop and
+repair complete mechanisms before grouped real validation. A new code version
+is not an actual experiment trigger. No ordinary approval gate is added.
+D254: audit all installed skills, aggregate relevant engineering capabilities,
+and distill prior dialogue/project failures into actionable skills.
+Global userAGENTS now includes engineering-workflow and scientific-brainstorming
+entry pointers. Keep the same sole PLAN and finalmainline/material user choices.
 
-Fixed primary mean-case-relative-2.6673857767%; a lower absolute mean MSE is a
-secondary result and does not replace it. Meta/ERM+0.55635%, meta/ridge-3.64547%.
-Meta/ERM each20acceptedupdates perfit, no expired/failedcore work. Finalmeta
-betweenbeta0.25, within1.956858, ridge1.626966, nuisance.800328, Omega max5;
-meta trainrisk416.688889->386.611623 with q-only389.513798. Smallpatient/linearH/
-sampledcontext restrictions remain; no technical-depth/absent-H/outer-optimum claim.
+## Substantive internal algorithms and next action
 
-Closed NativePSD-19.8058183886%, firstfusion-7.84698%, oldnative001negative and
-002+45.1366% with old4stepBP lowerabsoluteMSE all4 preserved. Same8adaptiveHER2ST;
-no independentconfirmation/finecelltruth/finalmainline. LifetimeinvocationsUNKNOWN.
+knowledge/research_hub_20261016/innovation_rebuild_20261018/ contains:
+- spatial_templates/sources: iSTAR/TRIPLEX/GenAR qualifiedoriginalMethods+code;
+  HESpotEx bounded supplement/code and2026GenAR maintext gaps retained.
+- crossfield_templates/sources: I-JEPA/TriDeNT/MultiVI originalmechanisms/code;
+  sourceversion/metric/observation differences retained.
+- own_formulations_v001.md/json: complete CMQR/CCCT, A0-A2/B0-B3 repairs,
+  objective/fitting/deployment/persistedstate/cost/strongsimplecontrols/losingcases.
+- count_teaching_sources.md/json:4selectedoriginal theorysources/MCVofficialcode;
+  N2S3.1 alreadybidirectional moleculeprediction; exacttwo-projection identity
+  exists. No SUM/operator novelty/priority claim; genericcountcov inference is
+  ideal target only, not finite teacher efficacy.
+- own_formulations_root_refinement_v002.md: teacherpredictive excessrisk Delta_T
+  controls ideal mixingbias <=4alpha²Delta_T; rawstudentrisk bound adds student
+  approximation/optimization/generalization term. Teacher regularized empirical
+  loss is not thatpopulationexcess. No data were fitted.
+- construction_intake_v001.json pins/records actualrootreading/algebra/mask/
+  sampling/sourcecredit review and allSTOP. Source_intake_v001.json binds4source
+  packets. Root verified full draft+finalJSON+changedfinalsections; no pretending
+  every original paper/codebase independently reread.
 
-## Ownership, cadence, authorization and next task
+Next continue sustained executable-learning/interface/source construction from
+complete trainableimage/gene-query mechanism with direct adapted comparator.
+Complementary count teaching remains a separate route, not an automatic module.
+No current new source/test/fit/server/card task is released by this handoff;
+ordinary current user construction authorization persists. Do not substitute
+another immediate20wrapper HER2ST validation for algorithm development.
 
-METHODV01501a14d5b-d9f9-77d1-b009-1565ef7d96b0 STANDBY_FROZEN; activeprefixesempty.
-LITV00401a14d2c-e1d0-7891-8e1d-c8eb429ae6fe COMPLETE_STOPPED; activeprefixesempty.
-All helper writers STOPPED. Root alone canonical/commonindex/Git/server ownership.
-No new role/chat/helper created in V014. D246APPcount3/next5; root13/review10/next15;
-existing sidebar47members, section24e5a793-f3cd-4b58-813a-5197171c5776. No review due.
+## Skill aggregation and recoverability
 
-D186/D223/D234 continuous substantial construction/necessary finite suppliedserver
-validation/downloads/installs/registered internal messages/inspected ownedprivate
-smalltext sync persist. No repeated ordinary stage approval. Finalmainline/material
-newdirection/resources/publicrelease/contact/automation user-owned. Credentials
-are DATA via inspected ignored transport, never execute/log them. No globalmemorywrite.
+D254 COMPLETE: baseline231SKILL.md(78personal/5system/148plugin cache),86session
+exposed then;27Mattinstalled at49dd158d.16personalexplicit-only leaves explained
+same16absentcatalog. Neworiginal engineering-workflow is impliciteligible;
+scientific-brainstorming/verification plus5observedproblem leaves adapted.
+79/79personalformatPASS,12selectedresource linksPASS,10independent prospective
+routingcases/repairedbody reread,0remainingobligatory conflicts/1nonblocking
+vocabulary note.71of78oldentrybodies unchanged; all16leaf policies and managed
+skills preserved. No package/runtime/hook or globalmemory modification.
+Actualfutureharness automatic selection is not proved by metadata/route exercises.
+Evidence knowledge/skills_distillation_20261018.json; backup and detailed231entry
+inventory/user-message-only history/validation under ignored
+work/research_hub_20261016/skill_distillation_20261018/. Personal/global skills
+live outside scientificGit; sourcepins/backup path recorded, not duplicateauthority.
 
-Next: finish inspected private result sync then construct a substantial changed
-observation/representation/training estimator from original papers/code and these
-saved failures; discriminate mathematical/oracle versus finite learned-model limits.
-No cap/steps/rank/seed/metric rescue or broad validation of this failed version.
-No new source/card/run currently exists. Source/math credit and accepted contracts
-remain under native_transfer_next_construction_v001, initialization_amendment_v001,
-root intake/INTERFACES; preserve exact bytes, do not normalize/refit oldsource.
-Before future private sync inspect scope/diff/size/sensitive/ownedprivate tip;
-per-command autocrlf=false and immutableblobSHA preserve executed RAW bytes.
-Source syncv031 aed26f5 and prospective invocation syncv032 d198697 are exact
-private GitDatabaseAPI(forcefalse); latest current tip from Git/API/sync receipt.
+## Closed science, roles, cadence and authorizations
+
+D252 NativeTransfer card183ba81f/source24d1471e/sourcecommitaed26f5 invokedONCE:
+primary-2.6673857767%;meta/ERM+.556353%;meta/ridge-3.645469%;20wrappers/4states/
+16sealedpredictions/4heldonce;PASS670.108371s/RSS2104602624B;855core/109440local/
+850shared,200accepted/backwards,softplus293executed/291committed. Source245pins
+reverifiedunchanged. Supervisor30511/child30514 terminal; no installer/process.
+NativePSD-19.8058183886%, firstfusion-7.84698%, mixednative001/002 and oldBP
+lowerabsoluteMSE all4 retained. Same8adaptiveHER2ST; no externalconfirmation,
+fine/celltruth, efficacy of newconstructs or finalmainline. Recent16/lifetimeUNKNOWN.
+
+METHODV01501a14d5b-d9f9-77d1-b009-1565ef7d96b0 frozenstandby; LITV004
+01a14d2c-e1d0-7891-8e1d-c8eb429ae6fe completeSTOP, activeprefixesempty. Allroot
+sourcelearning/math/skill helpers COMPLETE_STOPPED, no pending write or process.
+D246APPcount3/next5;root13/review10/next15. Ordinarysubagents/messages excluded;
+no review due. Existing sidebar47/section24e5a793-f3cd-4b58-813a-5197171c5776.
+
+D186/D223/D234 construction/necessaryfinitevalidation/downloads/installs/internal
+registeredmessages/inspected ownedprivate smalltextsync persist, subject toD253
+workpriority. Finalmainline/materialdirection/resources/publicrelease/contact/
+automation user-owned. Credentialfile DATAonly through inspected ignoredtransport;
+never execute/log secrets. No globalmemorywrites. Root owns canonical/index/Git.
+Git tips from liveGit/API/ignoredsync receipt; lastbeforethiswork1d498b5/privatev033.
+Preserve executedRAWbytes via attribute/filter inspection, scopedautocrlf=false
+staging and immutableblobSHA checking. Do not normalize/refit oldaccepted source.

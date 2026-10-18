@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version8.14 / 2026-10-18 / D252. D211 whole-project reanchor retained.
+Version9.2 / 2026-10-18 / D253-D255. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
 Current hub V014 01a14d67-b5c6-7d70-a763-355327fc74dd; predecessorV013 ALLshared/index/Git/server/source activity STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
@@ -32,18 +32,18 @@ results, environments and ownership. Counter3/next5 is in the existing
 reanchor_cycle.json; ordinary subagents/messages do not count. Retain the separate
 root-compaction cadence and reuse a joint review if both are due.
 
-1. Reconcile original methods/code and project outcomes; derive a complete task-
-   specific observation, representation, estimator and training/deployment algorithm.
-2. Implement the changed mechanism with matched direct controls. Use the smallest
-   informative known-law/oracle checks to separate faults from finite learnability.
-3. Check actual backbone tokens/gradient, support interpretation, source/patient
-   and panel availability, and measured resources. Freeze ONE new prospective
-   adaptive engineering card before any real fitting or outcome inspection.
-4. If the prespecified primary pipeline effect is useful, use the explanatory
-   comparisons to define its supported scope, then propose an independent-source
-   study and discuss final mainline/material resources with the user. Winning
-   every stronger internal comparison is not an automatic primary-success gate.
-5. Only later freeze untouched confirmation, manuscript and reproducibility claims.
+1. Deeply reconstruct selected spatial and cross-field method innovations from
+   original Methods, derivations and code; retrieve prior reading before extending.
+2. Develop complete alternative problem formulations, representations and learning
+   mechanisms. Iterate their mathematics, training/deployment and failure repairs;
+   prioritize substantial useful changes over another frozen-head variant.
+3. Consolidate an implementable own algorithm and a mechanism-to-evidence ledger.
+   Use targeted constructed checks only for unresolved mathematical/computational
+   questions; actual validation is grouped after maturation, not after each version.
+4. Only then predefine a finite informative real comparison with fair matched
+   controls and actual resource limits. No new real card or server job is queued.
+5. Final mainline, independent confirmation and material direction/resources stay
+   user-owned. Ordinary authorized construction proceeds continuously.
 
 Distinguish implementation/interface faults; optimizer/runtime uncertainty; finite
 learner/representation restriction; task/proxy/metric mismatch; unresolved assay,
@@ -53,7 +53,29 @@ from a failing oracle. A failed frozen-feature head cannot establish absent H si
 Do not rescue old candidates with more steps/rank/data/caps or rewrite old outcomes.
 Correct a concrete issue in a NEW version and charge all fitting work.
 
-## L2 — Accepted fusion development direction / D234
+## L2 — Active D253 algorithm/paradigm rebuild
+
+Rebuild H&E-to-native molecular prediction through sustained internal algorithm
+iteration. Six primary method mechanisms and exact code/version differences are
+accepted in innovation_rebuild_20261018/source_intake_v001.json. Two complete
+candidate formulations, their internal A0-A2/B0-B3 repairs and root refinementv002
+are accepted in construction_intake_v001.json. CMQR changes task-trained local
+image tokens and self-conditioned molecular image reads; CCCT changes the count
+teaching target for an adapted H-only student, with source credit and finite-error
+accounting. They remain separate candidates; no finalmainline or empirical gain.
+
+D254 stage-aware skill aggregation/history distillation is COMPLETE, backed up,
+79personalformat/10forwardroutes verified. See knowledge/skills_distillation_20261018.json.
+Root helpers and registered METHODV015/LITV004 roles are allSTOPPED. Next mature
+the executable learning interfaces and optimizer/data flow of the trainable image/
+gene-query path with a strong direct adapted comparator; retain count teaching as
+an independent route. Use only targeted constructed checks for actual unresolved
+mechanism questions. The next real study is grouped after algorithm maturation;
+no implementation/source/test/server/card queue is currently released by this record.
+
+### Closed D234-D252 development constructions
+
+### Accepted fusion development direction / D234
 
 D252 CLOSED below minimum: Native patient-predictive molecular regression, complete
 math native_transfer_next_construction_v001.md/json + root mathintakev001 and
@@ -172,11 +194,16 @@ costs. Exact comparator/score/weights and success bands were fixed by the two fi
 three-arm cards; future changed studies require their own prospective contracts; no retrospective bar, selected-gene gain or cross-metric conversion.
 Same8HER2ST cases are adaptive engineering material, not fresh confirmation.
 
-## L3 — Current changed-method frontier after closed NativeTransfer
+## L3 — Sustained internal algorithm/source construction frontier
 
-D252 / 2026-10-18T05:38:12.936880+00:00: NativeTransfer card183ba81f/source24d1471e COMPLETE/independently saved-verified, fixedprimary-2.6673857767% BELOW_MINIMUM; cases E1+23.247/F1-12.002/G2-12.345/H1-9.570%. Meta/ERM+0.556353%, meta/ridge-3.645469%.20wrappers/4states/16sealedpredictions/4once-heldreads;supervisorPASS670.108371s/RSS2104602624B.855core/109440local/850shared;200outeraccepted/backwards;softplus293attempt=executed/291commit. No retry or broader validation. Saved diagnosis and substantial changed mechanism construction next. Alljobs/source roles STOPPED; recentinvocations16/lifetimeUNKNOWN.
+D255 / 2026-10-18T07:01:57.117129+00:00: D253 internal method reconstruction complete at mathematical-contract level, with6original-method mechanisms,2complete distinct candidates androot refinementv002. CMQR:task-trained localtokens/continuous gene-state guided image re-read; CCCT:bidirectional complementarycount teaching/adaptedH-only student with establishedN2S/two-projection credit, finite teacher bias andpatientcrossfit. Root adds symmetricteacher excess-risk -> meanbias/rawstudentrisk bridge. No newcode/fit/test/originalarray/server/actualcard. D254skills COMPLETE:231baselineentries/79personalformatPASS/10forwardcases;1gateway+7narrowexisting adaptations, global/projectroutes and backups. Allhelpers STOPPED.
 
-Preserve exact failed primary/secondary/allcase/cost evidence. Next complete a substantial changed H-to-native-count algorithm from original methods and the saved diagnosis, with a discriminating mathematical/oracle versus finite-learner design. No new source/card/actual invocation exists or is implied; finalmainline remains user-owned.
+Next: carry the complete equations and root critique into an implementable image-
+learning/data/gradient/persistence contract, preserving direct adapted controls.
+Do not collapse the two routes into a module stack or immediately run another
+four-case card. D253 continuous authorized construction persists; finalmainline
+and material choices stay user-owned. D252-2.6673857767% fixed primary/secondary/
+allcase/cost record remains closed; old245sourcepins unchanged. No new realrun.
 
 ### Historical progression through D248
 

@@ -84,3 +84,21 @@ Retain recovery after every actual compaction and the earlier five-root-compacti
 review counter. A single sufficiently broad recorded review can satisfy both
 triggers when due; never fabricate a past review or event count. This is a
 project-workflow rule, not an automation or global-memory write.
+
+
+## D253 / 2026-10-18 / Algorithm and paradigm construction takes priority
+
+Direct user correction: concentrate the main reasoning/compute effort on algorithm
+iteration and paradigm construction, learning how other researchers innovate from
+original Methods, derivations and code. Replace the repeated one-version -> actual
+validation cadence with sustained internal method development. Reconcile successful
+papers' problem reformulation, changed mathematical object, inductive bias,
+information flow and training mechanism, then transfer those principles into a
+complete own algorithm and iterate its alternatives/repairs before grouped real
+validation. A renamed head, extra module or faster experiment loop is insufficient.
+Use small mathematical/constructed checks only to answer a concrete unresolved
+mechanism question. Mature the estimand, objective, training, deployment, persisted
+state, useful change and losing regimes before preparing the next scientific card.
+This is a work-priority correction, not a new approval stage. Current real-run
+queue is empty; all old source/cards/results stay frozen. Final mainline and
+material direction/resources remain user-owned. Keep the same sole PLAN.

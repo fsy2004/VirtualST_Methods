@@ -1,0 +1,370 @@
+{
+  "schema": "virtualst.d253.own_formulations.v001",
+  "created_utc": "2026-10-18",
+  "status": "COMPLETE_STOPPED",
+  "owner": "/root/paradigm_construction",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "requested_dispatch": {
+    "model": "gpt-6-astra",
+    "reasoning_effort": "ultra",
+    "runtime_attestation": false
+  },
+  "authority": [
+    "USER_RESEARCH_PROMPT.md",
+    "PLAN.md version9.0 D253",
+    "protocols/RESEARCH_PRINCIPLES_20261014.md",
+    "docs/agents/innovation.md",
+    "D254 skill/history aggregation is root-owned"
+  ],
+  "owned_writes": [
+    "knowledge/research_hub_20261016/innovation_rebuild_20261018/own_formulations_v001.md",
+    "knowledge/research_hub_20261016/innovation_rebuild_20261018/own_formulations_v001.json"
+  ],
+  "mandatory_recovery": {
+    "full_separate_reads": [
+      "USER_RESEARCH_PROMPT.md",
+      "PLAN.md"
+    ],
+    "live_read": [
+      "STATE.md",
+      "AGENTS.md current rules",
+      "knowledge/model_policy.json",
+      "protocols/RESEARCH_PRINCIPLES_20261014.md",
+      "docs/agents/innovation.md"
+    ],
+    "skill": "C:/Users/fsy/.agents/skills/scientific-brainstorming/SKILL.md",
+    "skill_reference": "C:/Users/fsy/.agents/skills/scientific-brainstorming/references/construction-learning.md",
+    "memory": "Routing only; current policy verified from live repository files"
+  },
+  "preserved_actual_evidence": {
+    "card_id": "183ba81fb09b702a6ed339292439f7f83b5d7c9edd568af6e5ffda15b298b5df",
+    "source_digest": "24d1471eee84c10d1c5b9dcb15c22c136a904888134be76549147a49f5f13083",
+    "source_pin_count": 245,
+    "primary_mean_case_relative_reduction_percent": -2.6673857766959053,
+    "meta_over_erm_percent": 0.5563527613547783,
+    "meta_over_ridge_percent": -3.645469404024562,
+    "meta_final_accepted_updates": 20,
+    "meta_termination": "MAX_STEPS",
+    "returned_quadratic_core_solves": 855,
+    "reported_inner_failures": 0,
+    "meta_between_hits_lower_bound": 0.25,
+    "earlier_native001_002_adapted_late_tokens": true,
+    "old_four_step_BP_lower_absolute_MSE_all_four": true,
+    "interpretation": "Finite frozen-span transfer failed; earlier actual adaptation had short trajectories. Neither establishes absent H signal; numerical exactness is not transfer evidence."
+  },
+  "common_contract": {
+    "target": "Expected observed native captured-count vector conditional on full lawful H and declared geometry/protocol, with stated population weights",
+    "raw_risk": "Patient-equal observed-entry MSE; missingness/selection assumptions needed to identify unconditional mean",
+    "allowed_inference": [
+      "H&E pixels",
+      "lawful geometry and fixed H-only context",
+      "saved fitted predictor"
+    ],
+    "excluded_inference": [
+      "target RNA",
+      "realized RNA library",
+      "target-derived latent/teacher code",
+      "target calibration",
+      "patient-ID embeddings"
+    ],
+    "scope_limits": [
+      "native fixed assay/support",
+      "no identified cell or subspot expression",
+      "no physical absolute molecule inference",
+      "no confirmation",
+      "final mainline unselected"
+    ]
+  },
+  "candidates": [
+    {
+      "id": "CMQR",
+      "label": "Continuous molecular query refinement",
+      "problem": "Native paired supervision must learn which positioned image distinctions matter to different genes",
+      "object_change": "Trainable local tokens with continuous molecular prediction states controlling a second leaf image read and sparse group image queries",
+      "equations": [
+        "T=F_phi(F_0(H))",
+        "Att(q,T)=sum_j softmax(log(pi_j)+qK_j/sqrt(d)+position)V_j",
+        "mu0=softplus(native gene skip+gene-query state)",
+        "z=B*mu0; group query uses predicted z only",
+        "mu1=softplus(native gene skip+second image-read state)"
+      ],
+      "loss": "[R1+eta0 R0+etaL Rlocal]/c_global^2+etaG Rgroup+lambda Omega",
+      "group_identity": "Group sum score alone is PSD reweighting; new computation comes from task-trained image features and molecularly conditioned image reads",
+      "masks": "Only complete observed group members contribute group scores; missing entries are not zeros",
+      "grouping": "Fitting-only within-patient centered log1p pair cosine; patient-equal similarity; deterministic average linkage; K=ceil(sqrt(G)); all leaf paths retained",
+      "schedule": [
+        "first .1T decoder/context warmup",
+        "through .7T full backprop including late image block and predicted-state feedback; auxiliary schedules return to zero",
+        "last .3T final full-context raw-native loss plus fixed regularization"
+      ],
+      "inference": "Two leaf-query stages and intervening group queries, all H-only; complete provisional group state before chunked second pass",
+      "complexity": "O(S(2G+K)Jd) cross-attention; no obligatory G^2 deployed attention or JxG molecular field",
+      "strong_controls": [
+        "direct adapted token MIL",
+        "matched-depth flat gene queries",
+        "same group supervision without molecular image re-read",
+        "frozen-local CMQR"
+      ],
+      "losing_regimes": [
+        "uninformative grouping",
+        "few-patient overfit",
+        "source shortcuts",
+        "no H-predictable count scale",
+        "wrong feedback amplified",
+        "same useful information already in simple features"
+      ],
+      "sampling": "Uniform patient, support s with probability pi_p(s): sum_g M_sg error^2/[n_obs,p*pi_p(s)]; full-patient accumulation keeps explicit1/P",
+      "group_message_bound": "Only preprojection m has norm<=1; trainable U_M is unconstrained; no hard bound or safety claim for injected update"
+    },
+    {
+      "id": "CCCT",
+      "label": "Complementary conditional count teaching",
+      "problem": "Generic privileged RNA targets need not preserve the H-only native count mean; one-sided splitting may increase noise",
+      "object_change": "Sum both complementary conditional count predictions to teach an adaptable H-only student",
+      "split": "A|Y~Binomial(Y,.5); B=Y-A; observed integer counts only",
+      "ideal_teacher": "T*=E[B|H,A]+E[A|H,B]=(P+Q-I)Y",
+      "mean_identity": "E[T*|H]=E[Y|H]",
+      "covariance_identity": "Cov(Y|H)-Cov(T*|H)=E[((P-Q)Y)((P-Q)Y)^T|H] PSD",
+      "proof": "P,Q orthogonal conditional projections; R=P+Q-I self-adjoint; R^2=I-(P-Q)^2; R preserves H-measurable variables",
+      "assumptions": [
+        "finite second moments",
+        "exact complementary decomposition",
+        "true conditional expectation operators for ideal identity",
+        "full lawful H in conditioning",
+        "actual observed vector or explicit observed-population/missingness boundary"
+      ],
+      "not_required": [
+        "Poisson law",
+        "independent genes",
+        "independent split views",
+        "commuting P and Q"
+      ],
+      "finite_error": "T_hat=T*+e; target mixing bias alpha E[e|H]; finite covariance has unknown error and cross terms",
+      "teacher": "Shared full-H/count-token attention network with symmetric raw half-count MSE; no RNA library input or count likelihood required",
+      "teacher_schedule": [
+        "K whole-patient excluded teacher fits with all ancestors refitted",
+        "freeze teachers; form two-direction out-of-fold targets on L prespecified complementary splits",
+        "student raw warmup .1T",
+        "adapt image student with alpha rising and returning to zero through .7T",
+        "last .3T raw-only native student loss"
+      ],
+      "panel_coverage": "Teacher inner panel and student outer panel matched by gene ID; unavailable teacher genes receive direct raw supervision; practical gene-dependent availability does not inherit full-vector scalar-alpha PSD claim",
+      "inference": "Only direct adapted H-only student; teacher/split/target artifacts absent from prediction loader",
+      "cost": "K complete teacher fits + 2L frozen teacher predictions per support + student updates; all image/count work charged",
+      "strong_controls": [
+        "same adapted raw-count student",
+        "same total-budget extra direct updates",
+        "one-sided split teaching",
+        "teacher omitting H",
+        "simple count smoothing with same student"
+      ],
+      "losing_regimes": [
+        "teacher approximation bias",
+        "few-patient cross-fit instability",
+        "assay/QC mismatch",
+        "compressed H omission",
+        "extra compute exceeds benefit",
+        "raw terminal phase erases representation benefit"
+      ],
+      "foundation": "Noise2Self section3.1 explicitly uses bidirectional captured-molecule splitting; section4 supplies block conditional predictor. Summing two H-conditioned outputs is a task transfer, not an isolated new concept.",
+      "proof_credit": "Foulis,Jencova,Pulmannova arXiv1501.06374v1 Theorem4.3(i),(v) gives the operator identity; conditional native-count covariance is a task deduction, no priority asserted",
+      "exact_masked_loss": "M_sg{(1-alpha*a_sg)(mu-Y)^2+alpha*a_sg(mu-Tbar)^2}/n_obs,p; unavailable target payload omitted before arithmetic; original observed-entry denominator retained"
+    }
+  ],
+  "internal_iterations": [
+    {
+      "id": "A0->A1",
+      "challenge": "categorical mode/mean mismatch, teacher forcing, total-fraction factorization",
+      "repair": "continuous self-generated mean history, raw mean anchor, unrestricted leaf path"
+    },
+    {
+      "id": "A1->A2",
+      "challenge": "group loss only reweights; feedback adds no information; group bottlenecks/cost",
+      "repair": "group-conditioned image re-reading, normalized preprojection states, direct leaf bypass, sparse membership, flat/direct comparators"
+    },
+    {
+      "id": "B0->B1",
+      "challenge": "arbitrary teacher latent and nonlinear decoder bias",
+      "repair": "count-space tower-compatible teacher target"
+    },
+    {
+      "id": "B1->B2",
+      "challenge": "one-sided split can increase target variance even with perfect teacher",
+      "repair": "unscaled two-direction complementary sum and projection covariance identity"
+    },
+    {
+      "id": "B2->B3",
+      "challenge": "omitted full H, finite teacher error, patient/mask/panel boundaries",
+      "repair": "full-H teacher architecture, complete patient cross-fitting, finite-error equation, direct anchor and final raw phase"
+    }
+  ],
+  "analytic_examples": [
+    {
+      "id": "constant_group_total",
+      "law": "Y1=1+H,Y2=1-H",
+      "lesson": "group sums alone erase opposing gene signal; leaf path needed"
+    },
+    {
+      "id": "nonlinear_latent",
+      "law": "Y=0 or4 with equal probability, t=sqrt(Y)",
+      "lesson": "decode(E[t])=1 differs from E[Y]=2"
+    },
+    {
+      "id": "one_sided_variance",
+      "law": "Y=k conditional H; A~Binomial(k,r)",
+      "lesson": "Var(E[B/(1-r)|H,A]|H)=kr/(1-r)>0 while raw conditional variance0"
+    },
+    {
+      "id": "omitted_H",
+      "law": "H~Bernoulli(.5),Y=H,r=.5; teacher conditions only split counts",
+      "lesson": "two-direction target becomes2/3 atH0 and1/3 atH1; mean relationship reverses"
+    },
+    {
+      "id": "ideal_poisson",
+      "law": "conditional Poisson with fixed H intensity",
+      "lesson": "ideal complementary target becomes conditional mean; this is an illustrative sufficient law, not required assumption"
+    },
+    {
+      "id": "deterministic_count",
+      "law": "Y deterministic conditional H",
+      "lesson": "ideal complementary target equalsY, with no possible conditional variance reduction"
+    }
+  ],
+  "source_learning": {
+    "final_packets_full_read": [
+      "spatial_templates.md",
+      "crossfield_templates.md"
+    ],
+    "receipt_reads": [
+      "spatial_sources.json relevant lineage/read-depth/code pins",
+      "crossfield_sources.json source/read-depth/code pins"
+    ],
+    "additional_direct_code_reads": [
+      "istar3cb0e535 hipt_4k.py68-124; impute.py61-119",
+      "TRIPLEX58d4c863 models/TRIPLEX.py113-232",
+      "GenAR15ed1370 multiscale_genar.py580-657 and782-905",
+      "I-JEPA52c1ae95 src/train.py295-337",
+      "TriDeNT28317e1e ssl_base.py117-155",
+      "MultiVI8646fb5f _multivae.py603-667",
+      "MCVf757d491 util.py108-169"
+    ],
+    "credit": "Original primary sources supply established foundations; complete Methods depth inherited with explicit source-helper attribution",
+    "gaps": [
+      "GenAR2026 journal main Methods inaccessible",
+      "HESpotEx main Methods inaccessible",
+      "MCV original full paper inaccessible in current source helper packet",
+      "no exhaustive novelty determination"
+    ],
+    "additional_primary_reads": [
+      {
+        "url": "https://proceedings.mlr.press/v97/batson19a/batson19a.pdf",
+        "version": "PMLR97,2019",
+        "read_depth": "Section3.1 PDFp5 molecule-split passage/web359-363; section4 PDFp6 conditional-expectation discussion/web443-495",
+        "source_fact": "Bidirectional molecule denoising and block conditional predictors preexist",
+        "source_limit": "No complete-paper or code reread; clean-signal noise assumptions not inherited"
+      },
+      {
+        "url": "https://arxiv.org/html/1501.06374#S4.Thmthm4.3",
+        "version": "arXiv1501.06374v1,2015",
+        "read_depth": "Theorem4.3(i),(v) and surrounding operator setting",
+        "source_fact": "(P+Q-I)^2=I-(P-Q)^2 already established",
+        "source_limit": "No whole-paper novelty review"
+      }
+    ]
+  },
+  "root_feedback_integrated": [
+    "Single-direction tower mean identity is distribution-free; Poisson only needed for latent-intensity interpretation",
+    "H-only feedback changes computation/inductive bias, not information",
+    "Group squared losses alone are PSD residual reweighting",
+    "Root independently checked complementary-projection algebra; agreement is not efficacy",
+    "Full H conditioning, finite error and mask/panel coverage constraints explicit",
+    "Exact support-importance weights under missingness; no per-support-mean target drift",
+    "Normalized latent state does not bound unconstrained projected message",
+    "Noise2Self3.1 direct bidirectional molecular denoising credit, section4 and original projection theorem",
+    "Exact unavailable-teacher mask weights retain original n_obs,p"
+  ],
+  "claims": {
+    "scientific_efficacy": false,
+    "novelty": false,
+    "biological_identifiability": false,
+    "finite_teacher_no_harm": false,
+    "new_scientific_mainline": false,
+    "ready_real_run": false
+  },
+  "actions": {
+    "scientific_imports": 0,
+    "model_constructions": 0,
+    "fits": 0,
+    "tests": 0,
+    "original_data_or_arrays_opened": 0,
+    "server_calls": 0,
+    "installs": 0,
+    "new_cards": 0,
+    "app_chats": 0,
+    "git_writes": 0,
+    "read_only_git_status": 1,
+    "canonical_or_other_agent_writes": 0
+  },
+  "pins": [
+    {
+      "path": "knowledge/research_hub_20261016/native_transfer_next_construction_v001.md",
+      "bytes": 27127,
+      "sha256": "30837fa0909318f4a486081aadb444fab6d7404da9004962e7e4441f7f48e9de"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_transfer_initialization_amendment_v001.md",
+      "bytes": 3379,
+      "sha256": "d6431282d1f16b4514e0ac38ccef751a637b270f25913024f231e01cecdf34f0"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_transfer_actual_result_v001.json",
+      "bytes": 212251,
+      "sha256": "aded6af8669760746316673e96449e6c5e9f6a4390a4b6a8978c0358e31e8cf1"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_transfer_saved_diagnosis_v001.json",
+      "bytes": 18790,
+      "sha256": "fe8bec0341ceabd52148880d653cd4934bad475513dfefe674c86518c8634473"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_transfer_interpretation_v001.md",
+      "bytes": 4175,
+      "sha256": "bb803c49ae4b38f4f3cfa5daf26dae0c36bdb1ec259c5f0bc76aadbfd6ee8ab2"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/innovation_rebuild_20261018/spatial_templates.md",
+      "bytes": 28614,
+      "sha256": "c94867ca7ecad8dcdad0c0b8daf9af855968e2c4ceb67a106baacd7c4e6a49a8"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/innovation_rebuild_20261018/spatial_sources.json",
+      "bytes": 30886,
+      "sha256": "e44296550a89f89883a42515ce93e6265fa8e53e91ced050fdb1eef9b2c1de31"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/innovation_rebuild_20261018/crossfield_templates.md",
+      "bytes": 22624,
+      "sha256": "ec0167f6bda77616d0b58e0e2648aeb44f8cf4156c2570cd37e720c9e2ce523e"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/innovation_rebuild_20261018/crossfield_sources.json",
+      "bytes": 17601,
+      "sha256": "91508f7d6b6cd7ba0bedd551ea2556f44ba875ff614b2ca4f0eec292ad4adc9d"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/innovation_rebuild_20261018/own_formulations_v001.md",
+      "bytes": 50962,
+      "sha256": "53a2caee7b8caf46cec02b42012b12fe99b80d5615e79b8d29af53f70b3e1316"
+    }
+  ],
+  "next": "STOP; root integrates complete candidates and source attribution. No source/test/fit/server/canonical action pending in this helper scope.",
+  "completed_utc": "2026-10-18 06:53:58 UTC",
+  "completion_receipt": {
+    "owned_markdown_complete": true,
+    "completion_check_scope": "Final JSON parse and referenced Markdown pin verification are metadata-only; no scientific check implied",
+    "mathematical_root_review": "Substantive corrections incorporated; root independently checked ideal projection algebra",
+    "scientific_validation": "NONE",
+    "next_source_card_or_fit": "NONE",
+    "writer_stopped": true
+  }
+}

@@ -1,0 +1,475 @@
+{
+  "schema": "virtualst.native_transfer.saved_diagnosis.v001",
+  "created_utc": "2026-10-18T05:38:12.936880+00:00",
+  "card_id": "183ba81fb09b702a6ed339292439f7f83b5d7c9edd568af6e5ffda15b298b5df",
+  "operation": "Saved JSON/arrays only;0fits/models/originalreads",
+  "mean_residual_components": {
+    "softplus_direct": {
+      "raw_mse": 133.42523382649705,
+      "squared_gene_mean_residual_component": 65.21395143745623,
+      "centered_residual_component": 68.21128238904082
+    },
+    "span_ridge": {
+      "raw_mse": 126.21215723556017,
+      "squared_gene_mean_residual_component": 64.73949463472901,
+      "centered_residual_component": 61.47266260083116
+    },
+    "hierarchical_erm": {
+      "raw_mse": 146.36994794556193,
+      "squared_gene_mean_residual_component": 86.56517368074401,
+      "centered_residual_component": 59.804774264817944
+    },
+    "patient_meta": {
+      "raw_mse": 128.13246758677104,
+      "squared_gene_mean_residual_component": 68.04481447314103,
+      "centered_residual_component": 60.08765311363003
+    }
+  },
+  "final_source": {
+    "softplus_direct": {
+      "status": "time_cap",
+      "elapsed_seconds": 88.56431869417429,
+      "optimizer_attempts": 45,
+      "optimizer_executed": 45,
+      "optimizer_committed": 45,
+      "latest_metrics": {
+        "native_raw_mse": 214.4298424385162,
+        "objective": 214.4298598972309,
+        "patient_normalized_negative_bound": 0.0,
+        "penalty": 1.7458714685587334e-05,
+        "summed_case_bound": null
+      },
+      "final_patient_mse_status": "UNKNOWN_time_cap_no_extra_forward"
+    },
+    "span_ridge": {
+      "termination_reason": "RIDGE_NO_OUTER",
+      "accepted_updates": 0,
+      "elapsed_seconds": 6.234151155687869,
+      "preparation_elapsed_seconds": 6.199145266786218,
+      "final_scalars": {
+        "beta_between": 1.0,
+        "beta_within": 1.0,
+        "nuisance_ridge": 1.0,
+        "ridge": 1.0
+      },
+      "scalar_movement_from_initial": 0.0,
+      "loading_movement_from_initial": 0.0,
+      "final_reserve_seconds_effective": 3.0,
+      "final_training_diagnostics": [
+        {
+          "case_id": "A1",
+          "observed_entries": 2048,
+          "patient_id": "HER2ST_2021_A",
+          "projected_raw_mse": 137.65191950869826,
+          "q_only_raw_mse": 173.04191780090326,
+          "rectified_fraction": 0.0,
+          "signed_raw_mse": 137.65191950869826
+        },
+        {
+          "case_id": "B1",
+          "observed_entries": 2048,
+          "patient_id": "HER2ST_2021_B",
+          "projected_raw_mse": 109.3587394044246,
+          "q_only_raw_mse": 167.3422870635987,
+          "rectified_fraction": 0.0,
+          "signed_raw_mse": 109.3587394044246
+        },
+        {
+          "case_id": "C1",
+          "observed_entries": 2048,
+          "patient_id": "HER2ST_2021_C",
+          "projected_raw_mse": 469.5316551467456,
+          "q_only_raw_mse": 592.5310993194587,
+          "rectified_fraction": 0.0,
+          "signed_raw_mse": 469.5316551467456
+        },
+        {
+          "case_id": "D1",
+          "observed_entries": 2048,
+          "patient_id": "HER2ST_2021_D",
+          "projected_raw_mse": 88.73550781715826,
+          "q_only_raw_mse": 108.57534980773907,
+          "rectified_fraction": 0.0,
+          "signed_raw_mse": 88.73550781715826
+        }
+      ],
+      "final_head": {
+        "certificate_scope": "Fixed X/L/weights/positive penalties, signed inner quadratic C/V/D only; finite-precision stationarity bound. Not rectified training optimum, outer neural/meta optimum or held-risk guarantee.",
+        "conditional_signed_objective_gap_upper": 3.651647321910681e-28,
+        "elapsed_seconds": 0.030453682877123356,
+        "exact_linear_system_solves": true,
+        "features": 64,
+        "gene_count": 128,
+        "iterative_optimizer_steps": 0,
+        "local_dimension": 64,
+        "local_factorizations": 128,
+        "normalized_signed_gap_upper": 2.8528494702427196e-30,
+        "nuisance_columns": 0,
+        "objective": 14577.802068356785,
+        "program_columns": 0,
+        "rows": 64,
+        "schema": "virtualst.native_transfer.hierarchical_solve.v001",
+        "shared_dimension": 0,
+        "shared_factorizations": 0,
+        "stationarity_residual_norm": 2.702460849637116e-14
+      },
+      "autograd_backward_kernel_solve_counts": null,
+      "autograd_backward_kernel_solve_count_status": "not instrumented; backward invocations counted, forward factorizations exact",
+      "initial_omega_max": 1.0,
+      "final_omega_max": 1.0
+    },
+    "hierarchical_erm": {
+      "termination_reason": "MAX_STEPS",
+      "accepted_updates": 20,
+      "elapsed_seconds": 18.629456887952983,
+      "preparation_elapsed_seconds": 14.232494253665209,
+      "final_scalars": {
+        "beta_between": 2.9439468724346063,
+        "beta_within": 2.6943157093609047,
+        "nuisance_ridge": 1.1093596248953441,
+        "ridge": 0.35506737890065837
+      },
+      "scalar_movement_from_initial": 1.7975406407111425,
+      "loading_movement_from_initial": 2.4504421578904227,
+      "final_reserve_seconds_effective": 3.0,
+      "final_training_diagnostics": [
+        {
+          "case_id": "A1",
+          "observed_entries": 2048,
+          "patient_id": "HER2ST_2021_A",
+          "projected_raw_mse": 30.206623642337263,
+          "q_only_raw_mse": 173.04191780090326,
+          "rectified_fraction": 0.03662109375,
+          "signed_raw_mse": 30.464738131736762
+        },
+        {
+          "case_id": "B1",
+          "observed_entries": 2048,
+          "patient_id": "HER2ST_2021_B",
+          "projected_raw_mse": 18.449525320436123,
+          "q_only_raw_mse": 167.3422870635987,
+          "rectified_fraction": 0.07421875,
+          "signed_raw_mse": 18.655956793377445
+        },
+        {
+          "case_id": "C1",
+          "observed_entries": 2048,
+          "patient_id": "HER2ST_2021_C",
+          "projected_raw_mse": 66.4826980401717,
+          "q_only_raw_mse": 592.5310993194587,
+          "rectified_fraction": 0.0,
+          "signed_raw_mse": 66.4826980401717
+        },
+        {
+          "case_id": "D1",
+          "observed_entries": 2048,
+          "patient_id": "HER2ST_2021_D",
+          "projected_raw_mse": 26.04243852557714,
+          "q_only_raw_mse": 108.57534980773907,
+          "rectified_fraction": 0.01416015625,
+          "signed_raw_mse": 26.05454886829188
+        }
+      ],
+      "final_head": {
+        "certificate_scope": "Fixed X/L/weights/positive penalties, signed inner quadratic C/V/D only; finite-precision stationarity bound. Not rectified training optimum, outer neural/meta optimum or held-risk guarantee.",
+        "conditional_signed_objective_gap_upper": 2.108769332422033e-25,
+        "elapsed_seconds": 0.04768632631748915,
+        "exact_linear_system_solves": true,
+        "features": 64,
+        "gene_count": 128,
+        "iterative_optimizer_steps": 0,
+        "local_dimension": 68,
+        "local_factorizations": 128,
+        "normalized_signed_gap_upper": 1.6474760409547134e-27,
+        "nuisance_columns": 4,
+        "objective": 3711.33426102603,
+        "program_columns": 4,
+        "rows": 64,
+        "schema": "virtualst.native_transfer.hierarchical_solve.v001",
+        "shared_dimension": 256,
+        "shared_factorizations": 1,
+        "stationarity_residual_norm": 3.869767950586139e-13
+      },
+      "autograd_backward_kernel_solve_counts": null,
+      "autograd_backward_kernel_solve_count_status": "not instrumented; backward invocations counted, forward factorizations exact",
+      "initial_omega_max": 2.0000000000000018,
+      "final_omega_max": 5.0,
+      "first_outer_objective": {
+        "elapsed_seconds": 0.06082909554243088,
+        "objective": 0.4838101076385288,
+        "queries": [
+          {
+            "case_id": "A1",
+            "observed_entries": 2048,
+            "patient_id": "HER2ST_2021_A",
+            "projected_raw_mse": 142.28827488652664,
+            "q_only_raw_mse": 173.04191780090326,
+            "rectified_fraction": 0.0,
+            "signed_raw_mse": 142.28827488652664
+          },
+          {
+            "case_id": "B1",
+            "observed_entries": 2048,
+            "patient_id": "HER2ST_2021_B",
+            "projected_raw_mse": 114.85272736758766,
+            "q_only_raw_mse": 167.3422870635987,
+            "rectified_fraction": 0.0,
+            "signed_raw_mse": 114.85272736758766
+          },
+          {
+            "case_id": "C1",
+            "observed_entries": 2048,
+            "patient_id": "HER2ST_2021_C",
+            "projected_raw_mse": 487.4641677657335,
+            "q_only_raw_mse": 592.5310993194587,
+            "rectified_fraction": 0.0,
+            "signed_raw_mse": 487.4641677657335
+          },
+          {
+            "case_id": "D1",
+            "observed_entries": 2048,
+            "patient_id": "HER2ST_2021_D",
+            "projected_raw_mse": 91.40286820745379,
+            "q_only_raw_mse": 108.57534980773907,
+            "rectified_fraction": 0.0,
+            "signed_raw_mse": 91.40286820745379
+          }
+        ],
+        "raw_projected_risk": 209.0020095568254,
+        "raw_signed_risk": 209.0020095568254,
+        "regularizer": 0.0
+      },
+      "last_accepted_outer_objective": {
+        "elapsed_seconds": 0.052087523974478245,
+        "objective": 0.0825204567703732,
+        "queries": [
+          {
+            "case_id": "A1",
+            "observed_entries": 2048,
+            "patient_id": "HER2ST_2021_A",
+            "projected_raw_mse": 30.206623642337263,
+            "q_only_raw_mse": 173.04191780090326,
+            "rectified_fraction": 0.03662109375,
+            "signed_raw_mse": 30.464738131736762
+          },
+          {
+            "case_id": "B1",
+            "observed_entries": 2048,
+            "patient_id": "HER2ST_2021_B",
+            "projected_raw_mse": 18.449525320436123,
+            "q_only_raw_mse": 167.3422870635987,
+            "rectified_fraction": 0.07421875,
+            "signed_raw_mse": 18.655956793377445
+          },
+          {
+            "case_id": "C1",
+            "observed_entries": 2048,
+            "patient_id": "HER2ST_2021_C",
+            "projected_raw_mse": 66.4826980401717,
+            "q_only_raw_mse": 592.5310993194587,
+            "rectified_fraction": 0.0,
+            "signed_raw_mse": 66.4826980401717
+          },
+          {
+            "case_id": "D1",
+            "observed_entries": 2048,
+            "patient_id": "HER2ST_2021_D",
+            "projected_raw_mse": 26.04243852557714,
+            "q_only_raw_mse": 108.57534980773907,
+            "rectified_fraction": 0.01416015625,
+            "signed_raw_mse": 26.05454886829188
+          }
+        ],
+        "raw_projected_risk": 35.29532138213055,
+        "raw_signed_risk": 35.414485458394445,
+        "regularizer": 0.8167771108615871
+      },
+      "meta_or_train_risk_scope": "Same T fitting patients without D"
+    },
+    "patient_meta": {
+      "termination_reason": "MAX_STEPS",
+      "accepted_updates": 20,
+      "elapsed_seconds": 28.319862687960267,
+      "preparation_elapsed_seconds": 18.98531033564359,
+      "final_scalars": {
+        "beta_between": 0.25,
+        "beta_within": 1.9568580098588664,
+        "nuisance_ridge": 0.8003275013284934,
+        "ridge": 1.6269664403722932
+      },
+      "scalar_movement_from_initial": 1.6306482793096744,
+      "loading_movement_from_initial": 1.9937785767725411,
+      "final_reserve_seconds_effective": 3.0,
+      "final_training_diagnostics": [
+        {
+          "case_id": "A1",
+          "observed_entries": 2048,
+          "patient_id": "HER2ST_2021_A",
+          "projected_raw_mse": 157.54983728106714,
+          "q_only_raw_mse": 173.04191780090326,
+          "rectified_fraction": 0.0,
+          "signed_raw_mse": 157.54983728106714
+        },
+        {
+          "case_id": "B1",
+          "observed_entries": 2048,
+          "patient_id": "HER2ST_2021_B",
+          "projected_raw_mse": 137.30189960177404,
+          "q_only_raw_mse": 167.3422870635987,
+          "rectified_fraction": 0.0,
+          "signed_raw_mse": 137.30189960177404
+        },
+        {
+          "case_id": "C1",
+          "observed_entries": 2048,
+          "patient_id": "HER2ST_2021_C",
+          "projected_raw_mse": 571.0365518856983,
+          "q_only_raw_mse": 592.5310993194587,
+          "rectified_fraction": 0.0,
+          "signed_raw_mse": 571.0365518856983
+        },
+        {
+          "case_id": "D1",
+          "observed_entries": 2048,
+          "patient_id": "HER2ST_2021_D",
+          "projected_raw_mse": 101.36819843537995,
+          "q_only_raw_mse": 108.57534980773907,
+          "rectified_fraction": 0.0,
+          "signed_raw_mse": 101.36819843537995
+        }
+      ],
+      "final_head": {
+        "certificate_scope": "Fixed X/L/weights/positive penalties, signed inner quadratic C/V/D only; finite-precision stationarity bound. Not rectified training optimum, outer neural/meta optimum or held-risk guarantee.",
+        "conditional_signed_objective_gap_upper": 9.453721855182577e-28,
+        "elapsed_seconds": 0.048985681496560574,
+        "exact_linear_system_solves": true,
+        "features": 64,
+        "gene_count": 128,
+        "iterative_optimizer_steps": 0,
+        "local_dimension": 68,
+        "local_factorizations": 128,
+        "normalized_signed_gap_upper": 7.385720199361389e-30,
+        "nuisance_columns": 4,
+        "objective": 13300.151723944526,
+        "program_columns": 4,
+        "rows": 64,
+        "schema": "virtualst.native_transfer.hierarchical_solve.v001",
+        "shared_dimension": 256,
+        "shared_factorizations": 1,
+        "stationarity_residual_norm": 3.890006064420168e-14
+      },
+      "autograd_backward_kernel_solve_counts": null,
+      "autograd_backward_kernel_solve_count_status": "not instrumented; backward invocations counted, forward factorizations exact",
+      "initial_omega_max": 2.0000000000000018,
+      "final_omega_max": 4.999999999999998,
+      "first_outer_objective": {
+        "elapsed_seconds": 0.13137173559516668,
+        "objective": 0.9645758744749555,
+        "queries": [
+          {
+            "case_id": "A1",
+            "observed_entries": 2048,
+            "patient_id": "HER2ST_2021_A",
+            "projected_raw_mse": 285.60888681661004,
+            "q_only_raw_mse": 250.53269788954017,
+            "rectified_fraction": 0.0,
+            "signed_raw_mse": 285.60888681661004
+          },
+          {
+            "case_id": "B1",
+            "observed_entries": 2048,
+            "patient_id": "HER2ST_2021_B",
+            "projected_raw_mse": 287.04756017698213,
+            "q_only_raw_mse": 244.8807271321617,
+            "rectified_fraction": 0.0,
+            "signed_raw_mse": 287.04756017698213
+          },
+          {
+            "case_id": "C1",
+            "observed_entries": 2048,
+            "patient_id": "HER2ST_2021_C",
+            "projected_raw_mse": 905.3646695353793,
+            "q_only_raw_mse": 910.9572686089413,
+            "rectified_fraction": 0.0,
+            "signed_raw_mse": 905.3646695353793
+          },
+          {
+            "case_id": "D1",
+            "observed_entries": 2048,
+            "patient_id": "HER2ST_2021_D",
+            "projected_raw_mse": 188.7344386147332,
+            "q_only_raw_mse": 151.68449910481718,
+            "rectified_fraction": 0.0,
+            "signed_raw_mse": 188.7344386147332
+          }
+        ],
+        "raw_projected_risk": 416.68888878592617,
+        "raw_signed_risk": 416.68888878592617,
+        "regularizer": 0.0
+      },
+      "last_accepted_outer_objective": {
+        "elapsed_seconds": 0.11383257806301117,
+        "objective": 0.8956219607922601,
+        "queries": [
+          {
+            "case_id": "A1",
+            "observed_entries": 2048,
+            "patient_id": "HER2ST_2021_A",
+            "projected_raw_mse": 247.95141544207007,
+            "q_only_raw_mse": 250.53269788954017,
+            "rectified_fraction": 0.0,
+            "signed_raw_mse": 247.95141544207007
+          },
+          {
+            "case_id": "B1",
+            "observed_entries": 2048,
+            "patient_id": "HER2ST_2021_B",
+            "projected_raw_mse": 239.24758874193168,
+            "q_only_raw_mse": 244.8807271321617,
+            "rectified_fraction": 0.0,
+            "signed_raw_mse": 239.24758874193168
+          },
+          {
+            "case_id": "C1",
+            "observed_entries": 2048,
+            "patient_id": "HER2ST_2021_C",
+            "projected_raw_mse": 908.0568759452591,
+            "q_only_raw_mse": 910.9572686089413,
+            "rectified_fraction": 0.0,
+            "signed_raw_mse": 908.0568759452591
+          },
+          {
+            "case_id": "D1",
+            "observed_entries": 2048,
+            "patient_id": "HER2ST_2021_D",
+            "projected_raw_mse": 151.1906129324227,
+            "q_only_raw_mse": 151.68449910481718,
+            "rectified_fraction": 0.0,
+            "signed_raw_mse": 151.1906129324227
+          }
+        ],
+        "raw_projected_risk": 386.61162326542086,
+        "raw_signed_risk": 386.6116232654209,
+        "regularizer": 0.6707042805679679
+      },
+      "meta_or_train_risk_scope": "Other-patient inner episodes"
+    }
+  },
+  "source_seconds_by_arm": {
+    "softplus_direct": 442.3908833321184,
+    "span_ridge": 26.109037831425667,
+    "hierarchical_erm": 66.22289538383484,
+    "patient_meta": 97.03365913778543
+  },
+  "wrapper_seconds_by_arm": {
+    "softplus_direct": 443.3735830448568,
+    "span_ridge": 27.84296516701579,
+    "hierarchical_erm": 67.92302555870265,
+    "patient_meta": 98.85433080978692
+  },
+  "returned_core_calls": 855,
+  "local_cholesky_factorizations": 109440,
+  "shared_cholesky_factorizations": 850,
+  "max_conditional_signed_gap_upper": 3.7574222074667976e-25,
+  "interpretation": "Inner linear algebra returned complete predictors and learned geometry moved. Both learned transfer arms stop at20accepted updates/MAX_STEPS, not certified outer optima. Meta suppresses between-patient branch to lower box0.25; finite four-patient episode risk improves but transfer utility fails. Cause remains unresolved across finite representation, sampled context, small-patient learning and count/source/assay; no absent-H-information or depth-identification claim."
+}

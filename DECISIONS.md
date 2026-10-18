@@ -3471,3 +3471,9 @@ Server read-only inventory2026-10-18T05:19:41Z: Python3.12.5/torch distribution2
 ## D251 / 2026-10-18 / One finite NativeTransfer actual invocation
 
 D251 / 2026-10-18T05:24:07.102122+00:00: NEWNativeTransfer card183ba81f/source24d1471e invokedONCE underD234. Supervisor30511/child30514 RUNNING, newoutput work/research_hub_20261016/native_transfer_server_v001/run01/output. All245sourcepins frozen; old216unchanged, no retry. Prospective20wrapperfits/4arms/90s wrapper88s engine3s reserve/2400s total/RSS8GiB/GPU4GiB/1thread. Follow owned process to terminal, then strict savedchecker/independent array arithmetic/allcase costreport. No source/config/outcome/cap changes. Recentinvocations16/lifetimeUNKNOWN.
+
+## D252 / 2026-10-18 / NativeTransfer fixed primary fails; independently saved verified
+
+D252 / 2026-10-18T05:38:12.936880+00:00: NativeTransfer card183ba81f/source24d1471e COMPLETE/independently saved-verified, fixedprimary-2.6673857767% BELOW_MINIMUM; cases E1+23.247/F1-12.002/G2-12.345/H1-9.570%. Meta/ERM+0.556353%, meta/ridge-3.645469%.20wrappers/4states/16sealedpredictions/4once-heldreads;supervisorPASS670.108371s/RSS2104602624B.855core/109440local/850shared;200outeraccepted/backwards;softplus293attempt=executed/291commit. No retry or broader validation. Saved diagnosis and substantial changed mechanism construction next. Alljobs/source roles STOPPED; recentinvocations16/lifetimeUNKNOWN.
+
+Inner linear algebra returned complete predictors and learned geometry moved. Both learned transfer arms stop at20accepted updates/MAX_STEPS, not certified outer optima. Meta suppresses between-patient branch to lower box0.25; finite four-patient episode risk improves but transfer utility fails. Cause remains unresolved across finite representation, sampled context, small-patient learning and count/source/assay; no absent-H-information or depth-identification claim.

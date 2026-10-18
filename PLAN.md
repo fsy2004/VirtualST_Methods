@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version8.13 / 2026-10-18 / D251. D211 whole-project reanchor retained.
+Version8.14 / 2026-10-18 / D252. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
 Current hub V014 01a14d67-b5c6-7d70-a763-355327fc74dd; predecessorV013 ALLshared/index/Git/server/source activity STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
@@ -55,7 +55,7 @@ Correct a concrete issue in a NEW version and charge all fitting work.
 
 ## L2 — Accepted fusion development direction / D234
 
-D247 CURRENT construction: Native patient-predictive molecular regression, complete
+D252 CLOSED below minimum: Native patient-predictive molecular regression, complete
 math native_transfer_next_construction_v001.md/json + root mathintakev001 and
 initialization_amendment_v001.md. Changed mechanism is H-context mean/local complete
 fitting spans, exact masked fullrank-residual/output-coupled ridge with shrunk
@@ -172,9 +172,11 @@ costs. Exact comparator/score/weights and success bands were fixed by the two fi
 three-arm cards; future changed studies require their own prospective contracts; no retrospective bar, selected-gene gain or cross-metric conversion.
 Same8HER2ST cases are adaptive engineering material, not fresh confirmation.
 
-## L3 — Current one finite actual run
+## L3 — Current changed-method frontier after closed NativeTransfer
 
-D251 / 2026-10-18T05:24:07.102122+00:00: NEWNativeTransfer card183ba81f/source24d1471e invokedONCE underD234. Supervisor30511/child30514 RUNNING, newoutput work/research_hub_20261016/native_transfer_server_v001/run01/output. All245sourcepins frozen; old216unchanged, no retry. Prospective20wrapperfits/4arms/90s wrapper88s engine3s reserve/2400s total/RSS8GiB/GPU4GiB/1thread. Follow owned process to terminal, then strict savedchecker/independent array arithmetic/allcase costreport. No source/config/outcome/cap changes. Recentinvocations16/lifetimeUNKNOWN.
+D252 / 2026-10-18T05:38:12.936880+00:00: NativeTransfer card183ba81f/source24d1471e COMPLETE/independently saved-verified, fixedprimary-2.6673857767% BELOW_MINIMUM; cases E1+23.247/F1-12.002/G2-12.345/H1-9.570%. Meta/ERM+0.556353%, meta/ridge-3.645469%.20wrappers/4states/16sealedpredictions/4once-heldreads;supervisorPASS670.108371s/RSS2104602624B.855core/109440local/850shared;200outeraccepted/backwards;softplus293attempt=executed/291commit. No retry or broader validation. Saved diagnosis and substantial changed mechanism construction next. Alljobs/source roles STOPPED; recentinvocations16/lifetimeUNKNOWN.
+
+Preserve exact failed primary/secondary/allcase/cost evidence. Next complete a substantial changed H-to-native-count algorithm from original methods and the saved diagnosis, with a discriminating mathematical/oracle versus finite-learner design. No new source/card/actual invocation exists or is implied; finalmainline remains user-owned.
 
 ### Historical progression through D248
 

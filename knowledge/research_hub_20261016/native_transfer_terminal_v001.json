@@ -1,0 +1,52 @@
+{
+  "schema": "virtualst.native_transfer.terminal.v001",
+  "recorded_utc": "2026-10-18T05:38:53.928608+00:00",
+  "status": "TERMINAL_COMPLETE_INDEPENDENT_SAVED_VERIFIED_CLOSED_BELOW_MINIMUM",
+  "card_id": "183ba81fb09b702a6ed339292439f7f83b5d7c9edd568af6e5ffda15b298b5df",
+  "source_digest": "24d1471eee84c10d1c5b9dcb15c22c136a904888134be76549147a49f5f13083",
+  "source_commit": "aed26f5d79f49c6448fc8549bcc81d95cf63ff06",
+  "supervisor": {
+    "GPU_cap_exceeded": false,
+    "RSS_cap_exceeded": false,
+    "card_id": "183ba81fb09b702a6ed339292439f7f83b5d7c9edd568af6e5ffda15b298b5df",
+    "elapsed_seconds": 670.1083705024794,
+    "exit_code": 0,
+    "process_tree_RSS_peak_bytes": 2104602624,
+    "schema": "virtualst.native_transfer.supervisor.v001",
+    "status": "PASS",
+    "wall_cap_exceeded": false
+  },
+  "owned_pids": [
+    30511,
+    30514
+  ],
+  "owned_pid_status": "Both observed not alive by native_transfer_status_v001.sh after RESULT_SAVED",
+  "invocations": 1,
+  "no_retry": true,
+  "pending_scientific_jobs": false,
+  "pending_installers": false,
+  "verification_added_original_reads": 0,
+  "verification_added_models_or_fits": 0,
+  "pins": [
+    {
+      "path": "knowledge/research_hub_20261016/native_transfer_actual_result_v001.json",
+      "bytes": 212251,
+      "sha256": "aded6af8669760746316673e96449e6c5e9f6a4390a4b6a8978c0358e31e8cf1"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_transfer_saved_diagnosis_v001.json",
+      "bytes": 18790,
+      "sha256": "fe8bec0341ceabd52148880d653cd4934bad475513dfefe674c86518c8634473"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_transfer_interpretation_v001.md",
+      "bytes": 4175,
+      "sha256": "bb803c49ae4b38f4f3cfa5daf26dae0c36bdb1ec259c5f0bc76aadbfd6ee8ab2"
+    },
+    {
+      "path": "manifests/native_transfer_20261018_controls_v001.json",
+      "bytes": 66931,
+      "sha256": "4ccffda6cefae106beb4c91206a076f4e44af8186c8d78a7659f973082b4bf70"
+    }
+  ]
+}

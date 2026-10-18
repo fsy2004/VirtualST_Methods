@@ -1,8 +1,8 @@
 # VirtualST research plan
 
-Version9.2 / 2026-10-18 / D253-D255. D211 whole-project reanchor retained.
+Version10.7 / 2026-10-18 / D259-D260. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
-Current hub V014 01a14d67-b5c6-7d70-a763-355327fc74dd; predecessorV013 ALLshared/index/Git/server/source activity STOPPED.
+Current hub V015 01a14df9-88f9-7c80-b897-792caf2ea01e; predecessorV014 ALLshared/index/Git/server/source activity STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English project records. Routine gpt-6.1-sol/ultra;
 key innovation only gpt-6-astra/ultra; no fallback/runtime attestation.
@@ -28,7 +28,7 @@ they need a demonstrated benefit to expression or another useful capability.
 D246 ongoing organization: count all confirmed new VirtualST app conversations
 from adoption across hub/method/literature roles. Every5 creations perform a
 full-stack classification and per-part plan/direction review using actual sources,
-results, environments and ownership. Counter3/next5 is in the existing
+results, environments and ownership. Counter4/next5 is in the existing
 reanchor_cycle.json; ordinary subagents/messages do not count. Retain the separate
 root-compaction cadence and reuse a joint review if both are due.
 
@@ -194,16 +194,56 @@ costs. Exact comparator/score/weights and success bands were fixed by the two fi
 three-arm cards; future changed studies require their own prospective contracts; no retrospective bar, selected-gene gain or cross-metric conversion.
 Same8HER2ST cases are adaptive engineering material, not fresh confirmation.
 
-## L3 — Sustained internal algorithm/source construction frontier
+## L3 — CMQR implementation complete; sustained internal learning-mechanism revision
 
-D255 / 2026-10-18T07:01:57.117129+00:00: D253 internal method reconstruction complete at mathematical-contract level, with6original-method mechanisms,2complete distinct candidates androot refinementv002. CMQR:task-trained localtokens/continuous gene-state guided image re-read; CCCT:bidirectional complementarycount teaching/adaptedH-only student with establishedN2S/two-projection credit, finite teacher bias andpatientcrossfit. Root adds symmetricteacher excess-risk -> meanbias/rawstudentrisk bridge. No newcode/fit/test/originalarray/server/actualcard. D254skills COMPLETE:231baselineentries/79personalformatPASS/10forwardcases;1gateway+7narrowexisting adaptations, global/projectroutes and backups. Allhelpers STOPPED.
+D258 / 2026-10-18 / V015: NEW native_query_v001 computational slice is complete.
+Source intake knowledge/research_hub_20261016/native_query_v001/source_intake_v001.json.
+Actual3step constructed trainer, patient-weighted full gradient, genuine selected
+late/norm and predicted-state gradients, mask arithmetic, atomic optimizer rollback,
+strict safe state and fresh-process new-H reload passed.38distinct contracts:
+first38method execution37PASS/1referenceflagFAIL; test-only exact-constant reference
+repair thenONEaffectedPASS, all production source unchanged;37same-source passes
+reused. This is computational conduct on a tiny invented CPU backbone, no efficacy.
+All3routine source helpers STOPPED. No actual base/WSI/CUDA/scientific data/server.
 
-Next: carry the complete equations and root critique into an implementable image-
-learning/data/gradient/persistence contract, preserving direct adapted controls.
-Do not collapse the two routes into a module stack or immediately run another
-four-case card. D253 continuous authorized construction persists; finalmainline
-and material choices stay user-owned. D252-2.6673857767% fixed primary/secondary/
-allcase/cost record remains closed; old245sourcepins unchanged. No new realrun.
+Current intellectual work is COMPLETE at mathematical-contract level: PMRI
+(patient-excluded molecular relation induction) and ROOT streamed-gradientv004.
+Root intake innovation_rebuild_20261018/cmqr_refinement_root_intake_v003.json.
+It replaces provisional-count feedback/hard grouping with gene-specific learned
+relations from other fitting patients, separate conditional image reads and
+native-mean aggregation. Nonlinear-probe/code-cancellation/intercept-copying
+counterexamples produced actual internal repairs. Hidden query-patient scale
+remains unidentifiable. CNP same-function conditioning does not automatically
+transfer to different patients; current-state code/VJP and joint final export
+are fully specified. Extra fitted-code storage/reference work requires matched
+same-statistics readout and adapted direct controls. No gain or final selection.
+
+D259 NEW native_relation_v001 is complete at computational level, under the
+NATIVE_RELATION_SOURCE_SLICE_v001.md contract.31newchecks PASS: independent
+all-model dense/streamed gradient, fitting ancestry, currentstate compiled-code
+transaction,1/1/1trainer and fresh-process new-H reload. Intake native_relation_v001/
+source_intake_v001.json. All3routine source helpers STOPPED. Same fake CPU8dim
+12block/G4/3patient4case7support context, no efficacy/actualbase/data/server.
+OldCMQR14pins and38contracts remain unchanged. Existing adapted direct and same-code
+readout-only paths implemented. No new actual validation follows.
+
+D260 complete internal correction: nonzero ordinary fan-in wR removes an
+avoidable zero factor in the reference-probe task gradient atC0, while exact
+r0 direct fallback remains. Full packet pmri_initial_learning_revision_v005.md/json
+and root intake pmri_initial_learning_root_intake_v005.json. Exact integer law
+and accessible tangent prove a narrower stationary/descent case; shared direct
+updates may rescue actualsource. This is an initialization correction supporting
+PMRI, not a new method or a measured gain. Sensitivity/probe limitations remain.
+
+Next NEW source contract must include this initialization recipe, common initial
+tensors and stronger independently learned same-probe direct/output-only controls.
+Those strengthened controls and nonzero default are NOT implemented in frozenv001;
+existing adapted direct/readout modes remain as executed. Reuse exact currentstate
+compiler/VJP and joint saved state. AllhelpersSTOPPED. ActualqueueEMPTY, validation
+GROUPED after maturation; finalmainline/materialchoices user-owned, no new ordinary
+approval stage. CCCT separate. Current source/checkpoint is eligible for inspected
+owned-private smalltext sync; actual commit/tree/status comes from Git and ignored
+work/research_hub_20261016/private_sync_v035.json, never an inferred remote tip.
 
 ### Historical progression through D248
 
@@ -326,3 +366,11 @@ D235 HUB011 finalregistration: READY solehub V012 01a14ab8-1a8f-7990-ba75-9ca31a
 D244 HUB012 finalregistration: solehub V013 01a14d16-3552-7963-acbc-6944bf8f66ca; predecessorV012 ALLshared/index/Git/server/source STOPPED. Same stopped workerIDs, sidebar44/childmembership verified, count12/review10complete/next15. Result closed; next substantial changed construction from saved evidence.
 
 D249 finalregistration: READY solehub V014 01a14d67-b5c6-7d70-a763-355327fc74dd; predecessorV013 ALLSTOP after this final registration. Same stoppedMETHODV015/LITV004 preserved. Counter3/next5 and root13/review10/next15; source accepted/noactualcard. Actual-ID ACK releases concrete source/private-sync/card/onefiniteD234run queue.
+
+
+## D257 current source checkpoint and continuation
+
+D257 / 2026-10-18T07:45:21.733673+00:00: actual HUBV014 automatic compaction observed. All three D256 source helpers returned explicit STOP and seven declared source/receipt pins match. New package is an UNVALIDATED atomic draft, trainer and all targeted test files unwritten; no source import/test/fit/base weights/real data/server/card occurred. ONE V015 continuation is being prepared via manifests/continuation_20261018_hub_v014.json; child READ_ONLY until exact READY/actual-ID registration ACK. Root count14/review10/next15; D246 app count3/next5 before creation. Continue D256 implementation after transfer under D253 sustained construction priority. No actual-run queue.
+
+
+D257 FINAL ACTUAL-ID REGISTRATION / 2026-10-18T07:54:19.490598+00:00: READY sole hub V015 01a14df9-88f9-7c80-b897-792caf2ea01e; predecessor V014 01a14d67-b5c6-7d70-a763-355327fc74dd permanently ALL shared/index/Git/server/source STOPPED after this registration. Child READY exact bytes/SHA verified;11draft checkpoint pins unchanged;245frozen executed source pins independently rehashed MATCH. Startup registry/cycle deltas are actualID/creation metadata only; no scientific change. Same METHODV015 frozenstandby/LITV004 completeSTOP. Sidebar48/membertrue. Root14/review10/next15; D246APPcount4/next5, no review due. D256 source remains UNVALIDATED/INCOMPLETE: training.py and all targeted tests unwritten. Next complete training/interface/targeted constructed checks and sustain internal algorithm iteration under D253; no real card/server queue.

@@ -64,3 +64,15 @@ ALL5states/20predictions before onceheldRNA; no oldprobe or outputreuse.
 Mean30/strict>20/no3of4/crediblefrozen-tokenMILprimary; BP/adaptedMIL fullyreported.
 All8adaptive/onecohort, mainlineUNSELECTED. METHODV013/LITV003/helpers STOPPED;
 rootV009/count8/nextreview10 unchanged. Old packages/results immutable.
+
+
+D256-D257 current: native_query_v0017source files drafted, no training/tests yet. All helper writers STOPPED; V015 01a14df9-88f9-7c80-b897-792caf2ea01e owns completion after verified transfer. See PLAN10.2, source slice and HANDOFF_N3. Internal construction only; no real experiment queue.
+
+
+D258 / V015: native_query_v001 computational implementation complete, source_intake_v001.json;38distinct constructed contracts covered with retained initial reference failure and ONEaffectedrepair. Full-patient trainer/atomic state/fresh-new-H reload pass; no real efficacy/card/server. Critical patient-disjoint operator mathematics active; root intake next. Keep sustained internal construction/D253, old source/results frozen.
+
+D258 completion: PMRI internal alternative and ROOT streamed moment-adjointv004 FULL-intake accepted, allhelpersSTOPPED. PLAN10.4; next NEW relationcompiler/VJP/jointexport source contract. No PMRI implementation/scientificrun/mainline chosen.
+
+D259 source COMPLETE: native_relation_v00131NEWconstructed checks PASS, source/dependency/test22pins; oldCMQR14unchanged. D260 critical initial-learning math active, preserve source; no actualrun queue. PLAN10.6/HANDOFF current.
+
+D260 complete: initial-learningv005/rootintake accepted internal unimplemented correction; stronger same-probe controls pendingNEWsourcecontract. PMRI31PASS/CMQR38PASS source preserved, allhelpersSTOP, no actualqueue. PLAN10.7/current HANDOFF/private_sync_v035 receipt pointer.

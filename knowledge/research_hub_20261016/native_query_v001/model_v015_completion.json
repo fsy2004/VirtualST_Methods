@@ -1,0 +1,60 @@
+{
+  "schema": "virtualst.native_query.model_v015_completion.v1",
+  "status": "SOURCE_AND_TESTS_COMPLETE_STOPPED_UNEXECUTED",
+  "created_utc": "2026-10-18T08:02:20.9175114Z",
+  "authority": "D256/D257 V015 source helper dispatch and ROOT cache-replay repair request",
+  "writer": "/root/query_model_v015",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning_effort": "ultra",
+  "runtime_attestation": "Requested routing only; no independent hidden-runtime identity claim",
+  "source_and_test_files": [
+    {
+      "path": "src/virtualst/native_query_v001/model.py",
+      "bytes": 22164,
+      "sha256": "a0883656b8f9d7d5eb8758d904a7915061fed4afee4b6d3a57df494bf47385a4"
+    },
+    {
+      "path": "tests/native_query_v001/test_model.py",
+      "bytes": 13911,
+      "sha256": "5fbefa77a7ce36075a8ea5bafe4b2de7d98f8598209598b7e6f803e2156bb5b9"
+    }
+  ],
+  "source_change": "In _encoded, validate complete rendered pixels only without prefix_cache; cached replay relies on initial cache validation plus encoder object/tensor-version binding. Equations, architecture and output state schema preserved.",
+  "tests_written": 10,
+  "test_contracts": [
+    "Nonzero genuine selected late-block and norm task gradients after directly activating initialized zero readouts; frozen prefix remains gradient-free",
+    "Final-only loss reaches provisional means, group-count features and group image reread with direct self-count route disabled",
+    "feedback=False retains both leaf reads and omits group/self count routes; explicit override equals configured direct model",
+    "Requested gene subset/order uses full provisional gene/group state; support subsets and permutations preserve fixed per-support context",
+    "local_only bypasses learned context read and ignores changes to context pixels",
+    "Cached forward avoids full pixel validation, keeps uncached validation and rejects mutated cached input",
+    "Prediction tensor state specification exactly matches non-encoder state and constructs no modules",
+    "Caller CPU RNG preserved and saved head seed reproduces exact initial state across different caller RNG states",
+    "Inference preserves learned parameter/buffer values and module modes; group output equals final leaf sums",
+    "Fitting-case input, unknown/duplicate genes and changed recipe/geometry order rejected"
+  ],
+  "static_review": "Read model.py/contracts.py/encoder.py, previous model_completion.json, source contract and CMQR formulations sections2-4 plus root refinement; inspected written source and tests as text only",
+  "verification": {
+    "source_imports": 0,
+    "compile_executions": 0,
+    "test_executions": 0,
+    "model_check_executions": 0,
+    "source_hashes_only": true
+  },
+  "cost_scope": {
+    "scientific_fits": 0,
+    "constructed_model_fits": 0,
+    "optimizer_steps": 0,
+    "real_data_reads": 0,
+    "actual_weight_loads": 0,
+    "server_jobs": 0,
+    "downloads": 0,
+    "git_commands": 0,
+    "canonical_edits": 0
+  },
+  "pending": [
+    "ROOT executes one bounded integrated constructed unittest set after all source writers stop",
+    "Runtime gradient, invariance and cache assertions remain unexecuted; no computational/scientific completion claim"
+  ],
+  "writer_stop": "STOPPED: all owned writes/imports/compiles/tests/processes STOP after this receipt and hash report; no background process launched. Resume only by explicit ROOT request."
+}

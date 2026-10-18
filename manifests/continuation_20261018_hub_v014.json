@@ -1,0 +1,205 @@
+{
+  "schema": "virtualst.actual_compaction_continuation.v1",
+  "event": "HUB_V014_20261018_OBSERVED_AUTOMATIC_COMPACTION",
+  "actual_compaction_observed": true,
+  "status": "TRANSFERRED_PREDECESSOR_FROZEN",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "predecessor_thread": "01a14d67-b5c6-7d70-a763-355327fc74dd",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning_effort": "ultra",
+  "role_replaced": "CENTRAL_HUB_ONLY",
+  "prepared_utc": "2026-10-18T07:45:21.733673+00:00",
+  "backup": "work/research_hub_20261016/pre_hub014_20261018",
+  "observed_hub_count": 14,
+  "project_review_completed_count": 10,
+  "next_project_review_count": 15,
+  "D246_creation_count_before": 3,
+  "D246_next_due": 5,
+  "scientific_job_pending": false,
+  "environment_job_pending": false,
+  "all_root_delegate_writers_stopped": true,
+  "method_role": "01a14d5b-d9f9-77d1-b009-1565ef7d96b0",
+  "method_all_stopped": true,
+  "literature_role": "01a14d2c-e1d0-7891-8e1d-c8eb429ae6fe",
+  "literature_all_stopped": true,
+  "child_startup": "READ_ONLY_UNTIL_READY_ACTUAL_ID_REGISTRATION_ACK",
+  "child_allowed_write": "work/research_hub_20261016/hub014_child_readonly_READY.json",
+  "child_thread": "01a14df9-88f9-7c80-b897-792caf2ea01e",
+  "root_create_calls": 1,
+  "saved_local_project_match": false,
+  "sidebar_section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
+  "git_head_at_preparation": "86bcc492a09bfa29ecdee7fd326c98556498ac95",
+  "verified_critical_pins": [
+    {
+      "path": "src/virtualst/native_query_v001/__init__.py",
+      "bytes": 78,
+      "sha256": "33171bb4cfca6110632ed29d66be2afaa79b0a05b5ca8ec894e6e6abcba3ed0f"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/contracts.py",
+      "bytes": 9299,
+      "sha256": "2485b83554674ccfff8af8de9c9fb82826d11aba457db565da9b9bd45f25523e"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/encoder.py",
+      "bytes": 12773,
+      "sha256": "f8cb87fc59e6ab007b5917b364709492f1f1176c47365fb2d2d2e0d5f7741345"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/losses.py",
+      "bytes": 4750,
+      "sha256": "bca7968cfff80cbadc5b48a4b7cdc9ac79850f66ec55c4e389c83550495983fd"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/model.py",
+      "bytes": 21890,
+      "sha256": "bcc37a197894442d91ab2597e6e33970fc85bdb7b779b6898a57ef67d2f0f6a0"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/persistence.py",
+      "bytes": 24130,
+      "sha256": "18456870b557a3c5c80df448d37edd08a057b3df930373bab2bf2c94d3f0be9f"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/preprocessing.py",
+      "bytes": 14911,
+      "sha256": "cb5fcc29193a8ae0829da3060fbb9a63f3f17d859e60a844bcb0e5627f5d756e"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_query_v001/model_completion.json",
+      "bytes": 3364,
+      "sha256": "35f0d21c501952008e3a7c375f9d3f7c868d68c16797727312dd3b5807ed2ce2"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_query_v001/persistence_completion.json",
+      "bytes": 3791,
+      "sha256": "3fa1e5251ec7b8461ce11449f716b9e650cc9933814d6e1040e97f9c04c55315"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_query_v001/preprocessing_completion.json",
+      "bytes": 2293,
+      "sha256": "baf3524d27d61d7e72686d258651d494f7454b9c464e3448cb36bf7a0425bbfb"
+    },
+    {
+      "path": "coordination/research_hub_20261016/NATIVE_QUERY_SOURCE_SLICE_v001.md",
+      "bytes": 12341,
+      "sha256": "15a3da96e007a3079e64c328b14a2d8a5ee112a9365bbea063056c0dfd91c8e3"
+    }
+  ],
+  "verified_canonical_pins_at_preparation": [
+    {
+      "path": "PLAN.md",
+      "bytes": 27554,
+      "sha256": "fe06b080ff6f70649937b17c9744224d2834a723005d5a1a60e605bfdc0f0cfd"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 1143,
+      "sha256": "0fa3e3b5bea75e9b5edb0035ad221d01f0f8145c61370e340b35d2f0ff46f3dd"
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "bytes": 13514,
+      "sha256": "cff3ccf0f4612e6f510878078e26f1179c505714c364063ba37afeab83d58677"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 27193,
+      "sha256": "2608bb118fa637c52da5d7f47d04a99adce254a3355fee2183e825b2b61192dd"
+    },
+    {
+      "path": "DECISIONS.md",
+      "bytes": 520320,
+      "sha256": "d5bda8d38a660e520dba537e815be4539c9d4bfee9f96a97ab1c2512ce1f5500"
+    },
+    {
+      "path": "knowledge/project.json",
+      "bytes": 63186,
+      "sha256": "fea87a39e854e26df54a161b299eab999c09f7a1f95a72b6a2f9b22502fcac91"
+    },
+    {
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "bytes": 106657,
+      "sha256": "92b908f2789ffc790d6d9c2125e1cb30ac0a080cccf61abc6e5e5526509d1210"
+    },
+    {
+      "path": "coordination/research_hub_20261016/reanchor_cycle.json",
+      "bytes": 8521,
+      "sha256": "63f26d76116cc76e39eab32557ef9ac86e01c63569e711ff9149ad522a34a2c8"
+    }
+  ],
+  "read_coverage": [
+    "FULL mandate and FULL PLAN separately; truncated ranges recovered",
+    "FULL principles/AGENTS/STATE/continuation/modelpolicy and latest decisions",
+    "Live Git/registry/cycle; exact source contract/contracts/encoder; helper STOP bytepins",
+    "Helper draft model/preprocessing/persistence require full successor intake; not accepted"
+  ],
+  "next_action": "Finish D256 training.py and targeted checks, reconcile settled draft interfaces; sustain internal method construction. No real card/server queue.",
+  "memory_writes": false,
+  "background_automation": false,
+  "child_host": "local",
+  "child_created_utc": "2026-10-18T07:46:31.352033+00:00",
+  "child_title": "VirtualST 项目中枢 V015：原生分子查询算法构建",
+  "D246_creation_count_after": 4,
+  "registered_utc": "2026-10-18T07:54:19.490598+00:00",
+  "child_readonly_recovery_ack_received": true,
+  "readonly_recovery_ack_pin": {
+    "path": "work/research_hub_20261016/hub014_child_readonly_READY.json",
+    "bytes": 20256,
+    "sha256": "bb896a00f1bf752838909426f070f26c1f56166a72897ebfa85cce881300a76c"
+  },
+  "sidebar_items_verified": 48,
+  "sidebar_child_membership_verified": true,
+  "predecessor_canonical_writes": "ALL_SHARED_INDEX_GIT_SERVER_SOURCE_STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
+  "actual_ready_child_creation_metadata_deltas": "ActualID/READY/sidebar/counter/finalregistration metadata ONLY; all science and draft source unchanged",
+  "frozen_execution_source_pins_reverified": 245,
+  "current_git_head_at_transfer": "86bcc492a09bfa29ecdee7fd326c98556498ac95",
+  "verified_canonical_pins_at_transfer": [
+    {
+      "path": "PLAN.md",
+      "bytes": 28407,
+      "sha256": "f6a58429ddd2d073dc9cbbbfb21d030ab91edd7bab75b5fe6ceefb93903e110a"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 1254,
+      "sha256": "466b4b6f94240a6fe7e33edc6097327e00fe635b82aabfd92a731bff736d885f"
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "bytes": 14367,
+      "sha256": "49e550ea340de2a80555594610a14405ad09864855c4c92af23f818843fd9e7e"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 28402,
+      "sha256": "8b5c4e4c13c5449fb35f3899d0bdcbe409b2f96a3f8b3e002af7cdd0f80025b8"
+    },
+    {
+      "path": "DECISIONS.md",
+      "bytes": 521173,
+      "sha256": "05122b951d1c809ca0457323a8bedaf792f46e28c0cc7fd4d95d1faaed62f414"
+    },
+    {
+      "path": "knowledge/project.json",
+      "bytes": 63963,
+      "sha256": "8b671371d5c8a1af5a673522a6edc8347254bf6b502fc36e1dc20a1c78ef04a3"
+    },
+    {
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "bytes": 108196,
+      "sha256": "f827a40f57d1029e933c45e327f55398e26ff66041a49cf965767d13d0f26a64"
+    },
+    {
+      "path": "coordination/research_hub_20261016/reanchor_cycle.json",
+      "bytes": 8953,
+      "sha256": "c78fb600a3923e31771dd9eb4d6e6869142470905739d166ea3a28c6ea19ae80"
+    },
+    {
+      "path": "docs/tasks/T8-he-st-measure.md",
+      "bytes": 7724,
+      "sha256": "343b36134e5606a2f9dc0d7da289705ffb775a91d09cd37b94bd4071086dc103"
+    }
+  ],
+  "handoff_sha256_at_transfer": "49e550ea340de2a80555594610a14405ad09864855c4c92af23f818843fd9e7e"
+}

@@ -1,0 +1,54 @@
+{
+  "schema": "virtualst.native_query.persistence_checkpoint.v001",
+  "decision": "D256",
+  "date": "2026-10-18",
+  "owner": "/root/query_persistence",
+  "status": "CHECKPOINT_INCOMPLETE_ALL_ACTIVITY_STOPPED_FOR_ACTUAL_ROOT_COMPACTION",
+  "writer_stopped": true,
+  "source": {
+    "path": "src/virtualst/native_query_v001/persistence.py",
+    "bytes": 24130,
+    "sha256": "18456870b557a3c5c80df448d37edd08a057b3df930373bab2bf2c94d3f0be9f"
+  },
+  "tests": {
+    "path": "tests/native_query_v001/test_persistence.py",
+    "written": false,
+    "executed": false
+  },
+  "implemented_unvalidated": [
+    "Exclusive two-file JSON plus ZIP_STORED NPZ deployment export",
+    "Selected late-image state and exact non-encoder model heads/buffers only; fitted state reconstructed from group_index/scales/initial_means and bounded fitted metadata",
+    "No historical executable parser imports; bounded ZIP/NPY parser implemented locally after inspecting fused_native_v001 persistence source",
+    "Raw-byte complete native_query_v001 Python source closure plus src/virtualst/__init__.py bound at export and checked at load; requires every planned module to exist",
+    "Duplicate JSON/member rejection; strict key inventories; bounded ZIP offsets/header/types/shapes/order/hashes and nonfinite checks before caller backbone factory",
+    "Caller-supplied factory receives a JSON copy of base_reference; frozen encoder architecture/fingerprint equality required before selected weights are loaded",
+    "Exact model-state dtype/order preserved; no serialized factory/callback/checkpoint loader/pickle/optimizer/teacher/target or prefix cache"
+  ],
+  "interface_dependencies": {
+    "model": "NativeQueryModel(encoder, preprocessing, config=QueryConfig(...)); architecture(); preprocessing property; prediction_state_spec(architecture) -> exact non-encoder key -> {shape:list[int],dtype:str}",
+    "encoder": "NativeImageEncoder(backbone,base_reference=...,adapt_late=...,device=...); selected_state_dict(); load_selected_state_dict(); architecture including exact existing convention fields plus embedding_dim/base_reference/frozen_base_fingerprint/selected_state_spec/adapt_late",
+    "selected_state_spec": "JSON key -> {shape:list[int],dtype:'float32'/'float64'/'int64'/'bool'}; selected keys must start blocks.11. or norm.",
+    "api": "save_h_only(model,directory,ancestry=None) -> metadata; load_h_only(directory,backbone_factory=...,device='cpu') -> (model,metadata)"
+  },
+  "pending": [
+    "Re-read settled encoder/model source and reconcile their exact architecture/state-spec APIs before integration",
+    "Write focused unittest fixtures using a tiny invented 12-block backbone and caller factory; no actual base weights",
+    "Cover fresh-process new-H roundtrip, distinct training-state exclusion, strict corruption before factory invocation, source/base mismatch, dtype and requested gene-order stability",
+    "Cover duplicate JSON/ZIP members, object-array/wrong dtype/wrong shape/nonfinite/hash/extra-entry corruption with bounded checks",
+    "ROOT alone runs the final bounded integrated constructed set once all source helpers have stopped; repair concrete failures in new source if authorized"
+  ],
+  "checks": {
+    "source_imports": 0,
+    "source_execution": 0,
+    "static_compile": false,
+    "test_execution": 0,
+    "scientific_fits": 0,
+    "actual_base_weight_loads": 0,
+    "real_data_access": false,
+    "server_activity": false,
+    "installs": false,
+    "git_activity": false,
+    "only_check": "Read file byte length and SHA256 with PowerShell Get-Item/Get-FileHash"
+  },
+  "stop": "No pending writer, imports, tests, source execution, processes or further activity. Resume requires successor dispatch. This checkpoint is not a completion or validation claim."
+}

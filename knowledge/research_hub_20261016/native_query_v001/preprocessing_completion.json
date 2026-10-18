@@ -1,0 +1,43 @@
+{
+  "schema": "virtualst.native_query_preprocessing_completion.v001",
+  "status": "STOPPED_ATOMIC_SOURCE_CHECKPOINT_INCOMPLETE",
+  "authority": "ROOT actual automatic compaction stop request",
+  "completed_utc": "2026-10-18T07:42:28.7625215Z",
+  "owner": "/root/query_preprocessing",
+  "source_files": [
+    {
+      "path": "src/virtualst/native_query_v001/preprocessing.py",
+      "bytes": 14911,
+      "sha256": "cb5fcc29193a8ae0829da3060fbb9a63f3f17d859e60a844bcb0e5627f5d756e"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/losses.py",
+      "bytes": 4750,
+      "sha256": "bca7968cfff80cbadc5b48a4b7cdc9ac79850f66ec55c4e389c83550495983fd"
+    }
+  ],
+  "apis": [
+    "fit_preprocessing(cases, *, panel_size: int) -> FittedPreprocessing",
+    "align_case(case, preprocessing) -> (counts, observed)",
+    "loss_terms(output, counts, observed, preprocessing) -> dict(final_sse, initial_sse, group_sse, observed_entries, complete_group_rows)"
+  ],
+  "implemented_draft": [
+    "fit-only patient-grouped eligible panel with patient-equal raw ranking and lexical ties",
+    "constant q with selected-panel original patient-entry weights; scales and global second moment",
+    "joint-observed pair-centered log1p correlations and deterministic average linkage",
+    "fit ancestry, compact upper-triangle pair flags, method and cost dimensions",
+    "mask-before-arithmetic detached alignment and raw/group loss sums with output validation"
+  ],
+  "checks_executed": [],
+  "source_imports_executed": 0,
+  "tests_executed": 0,
+  "scientific_fits": 0,
+  "real_data_reads": 0,
+  "pending": [
+    "Write tests/native_query_v001/test_preprocessing.py with independent weighted q, multiple-case patient grouping, zero/missing alignment, ancestry/copy, tie grouping, pair correlation and exact group mask/gradient checks",
+    "Static review of draft source and API integration; no draft correctness or completion claim",
+    "ROOT executes one bounded integrated constructed set only after all writers stop",
+    "Potential numeric edge review: pair variance cancellation and finite squared-loss overflow"
+  ],
+  "explicit_stop": "All owned writes/imports/tests/processes STOPPED after this receipt; resume only by next explicit ROOT dispatch."
+}

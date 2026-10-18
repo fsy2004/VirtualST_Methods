@@ -1,94 +1,37 @@
-# D255 / HUB V014 current handoff
+# D260 / V015: PMRI executable contracts PASS; initial-learning correction complete
 
-D255 / 2026-10-18T07:01:57.117129+00:00: D253 internal method reconstruction complete at mathematical-contract level, with6original-method mechanisms,2complete distinct candidates androot refinementv002. CMQR:task-trained localtokens/continuous gene-state guided image re-read; CCCT:bidirectional complementarycount teaching/adaptedH-only student with establishedN2S/two-projection credit, finite teacher bias andpatientcrossfit. Root adds symmetricteacher excess-risk -> meanbias/rawstudentrisk bridge. No newcode/fit/test/originalarray/server/actualcard. D254skills COMPLETE:231baselineentries/79personalformatPASS/10forwardcases;1gateway+7narrowexisting adaptations, global/projectroutes and backups. Allhelpers STOPPED.
+Sole scientific repo C:/Users/fsy/Desktop/VirtualST_Methods. App projectless cwd is placement only. Sole hub V015 actual ID01a14df9-88f9-7c80-b897-792caf2ea01e; D257 final ACK transferred ownership and predecessor V014 permanently stopped ALL shared/index/Git/server/source writes. Receipt manifests/continuation_20261018_hub_v014.json is historical transfer identity, not a new event. No actual automatic compaction observed in V015. Root count14/review10/next15, D246APP4/next5; no review due. No new chat, clone, worktree, automation or globalmemory writes.
 
-Sole scientific repository C:/Users/fsy/Desktop/VirtualST_Methods; generated appcwd
-is placement only. Sole hub V01401a14d67-b5c6-7d70-a763-355327fc74dd; V013/all
-predecessors permanently ALLSTOP. No fresh automatic-compaction event observed
-by V014; do not create a child from reading historical transfer receipts.
-Full USER_RESEARCH_PROMPT/current PLAN separately at required recovery, then
-principles/AGENTS/STATE/latestDECISIONS/liveGit/registry/cycle/modelpolicy/continuation.
-Chinese conversation/Englishrecords; routine6.1-sol/ultra, keyinnovation only
-6-astra/ultra; no fallback or hidden runtime identity claim.
+Chinese conversation; English records. Requested routine/mainline/delegates gpt-6.1-sol/ultra, critical innovation only gpt-6-astra/ultra, no fallback/hidden runtime attestation. Follow current principles/model_policy/continuation. Full mandate and PLAN separately recovered at startup; full principles/AGENTS/STATE/HANDOFF/registry/cycle/policy/continuation/skill-routing and latest decisions restored. Exact startup READY20,256B/bb896a00 and final transfer pins verified. Existing latest direct user is continue project with D253 sustained algorithm/paradigm work and original Methods/code learning, internally revise complete mechanisms before GROUPED actual validation. D254 all-skill distillation is COMPLETE, do not redo it.
 
-## Latest direct human corrections
+## Current source and evidence
 
-D253: main reasoning/compute on sustained algorithm iteration and paradigm
-construction; learn how original Methods/code innovate; internally develop and
-repair complete mechanisms before grouped real validation. A new code version
-is not an actual experiment trigger. No ordinary approval gate is added.
-D254: audit all installed skills, aggregate relevant engineering capabilities,
-and distill prior dialogue/project failures into actionable skills.
-Global userAGENTS now includes engineering-workflow and scientific-brainstorming
-entry pointers. Keep the same sole PLAN and finalmainline/material user choices.
+NEW src/virtualst/native_query_v001/{__init__,contracts,encoder,model,preprocessing,losses,training,persistence}.py is COMPLETE at constructed computational level. Normative contract coordination/research_hub_20261016/NATIVE_QUERY_SOURCE_SLICE_v001.md and full CMQR own_formulations_v001.md sections2-4/root refinementv002 remain. Source intake knowledge/research_hub_20261016/native_query_v001/source_intake_v001.json pins all8new source files, canonical virtualst root and5focused fixture/test files. Read complete intake before reuse; neither scientific efficacy nor actual Kaiko/CUDA/WSI integration is established.
 
-## Substantive internal algorithms and next action
+The encoder freezes embeddings/blocks0..10 and caches FULL197 before actual block11/norm. Selected local late weights really receive gradients, context prefix remains frozen with a new trainable context encoder. Cache initial validation plus object/tensor/frozen versions avoids repeated pixel scans on replay. Model continuous predicted native gene means/group sums guide new image reads with a full gradient; individual gene skips avoid a positive lowrank cone. feedback=False is a complete equal-two-leaf-read adapted direct control. Prediction accepts only count-free renderedH/geometry and completes full provisional group state before requested gene order/subsets.
 
-knowledge/research_hub_20261016/innovation_rebuild_20261018/ contains:
-- spatial_templates/sources: iSTAR/TRIPLEX/GenAR qualifiedoriginalMethods+code;
-  HESpotEx bounded supplement/code and2026GenAR maintext gaps retained.
-- crossfield_templates/sources: I-JEPA/TriDeNT/MultiVI originalmechanisms/code;
-  sourceversion/metric/observation differences retained.
-- own_formulations_v001.md/json: complete CMQR/CCCT, A0-A2/B0-B3 repairs,
-  objective/fitting/deployment/persistedstate/cost/strongsimplecontrols/losingcases.
-- count_teaching_sources.md/json:4selectedoriginal theorysources/MCVofficialcode;
-  N2S3.1 alreadybidirectional moleculeprediction; exacttwo-projection identity
-  exists. No SUM/operator novelty/priority claim; genericcountcov inference is
-  ideal target only, not finite teacher efficacy.
-- own_formulations_root_refinement_v002.md: teacherpredictive excessrisk Delta_T
-  controls ideal mixingbias <=4alpha²Delta_T; rawstudentrisk bound adds student
-  approximation/optimization/generalization term. Teacher regularized empirical
-  loss is not thatpopulationexcess. No data were fitted.
-- construction_intake_v001.json pins/records actualrootreading/algebra/mask/
-  sampling/sourcecredit review and allSTOP. Source_intake_v001.json binds4source
-  packets. Root verified full draft+finalJSON+changedfinalsections; no pretending
-  every original paper/codebase independently reread.
+Preprocessing remains fit-only and patient-equal, including multiple cases per patient, original selected-panel n_obs,p q weights, deterministic grouping and genuine missingness. Common-subset/tiny correlation and representable-moment arithmetic were stabilized; finite SSE overflow is rejected. Trainer FitConfig requires finite seconds and positive warmup/structured/raw counts, separate image/new rates, clip and declared L2. Full case/patient backward sums precede ONE update; image weights freeze for warmup, intermediate auxiliaries decay, raw-only terminal objective retains explicit regularizer. AdamW's own decay0 avoids double penalty. Selected parameters plus optimizer state restore atomically after expired/nonfinite proposals; frozen base is never snapshotted. Partial/no-complete-predictor states explicit, finite steps not an optimum.
 
-Next continue sustained executable-learning/interface/source construction from
-complete trainableimage/gene-query mechanism with direct adapted comparator.
-Complementary count teaching remains a separate route, not an automatic module.
-No current new source/test/fit/server/card task is released by this handoff;
-ordinary current user construction authorization persists. Do not substitute
-another immediate20wrapper HER2ST validation for algorithm development.
+Persistence validates bounded exact JSON/ZIP_STORED/NPY before supplied factory, pins full source/base/fitted state, saves only heads/selected image and fitted arrays/identities. Root found/repaired equal-value whole-model load invalidating frozen tensor versions: now head-only copies plus separately validated selected-image load. No raw fitting target/images/cache/optimizer/teacher objects in deployment.
 
-## Skill aggregation and recoverability
+Actual integrated01:38tests,37PASS/1referenceconstantflagFAIL, wall44.6758687s/testbody29.419s/mainRSSsample542707712B, childRSS UNMEASURED. Independent scalar reference rounded the mean of an exact constant pair, producing false variance; production source was correct. Test-only exact common-subset constant repair, no tolerance relaxation. Affected02:ONEtest PASS, wall11.4592099s/body.020s; all production source unchanged and37passes reused. Distinct contracts38, unittest method executions39, original failure log/pins preserved. Source intake gives exact paths. One complete tiny3update trainer (2patients/3cases/5supports/G4), one early deadline NO_COMPLETE_PREDICTOR invocation, isolated optimizer rollback, late/norm/group-state gradients and one fresh-process new-H reload checked. Additional root4gene scalar diagnostic used no fit. Python3.12.5/torchdistribution2.6.0+cu124/numpy2.4.6; CPU-only invented8dim12block backbone, OMP/MKL/OPENBLAS1. All actualbase/realdata/server/scientificfit counts0.
 
-D254 COMPLETE: baseline231SKILL.md(78personal/5system/148plugin cache),86session
-exposed then;27Mattinstalled at49dd158d.16personalexplicit-only leaves explained
-same16absentcatalog. Neworiginal engineering-workflow is impliciteligible;
-scientific-brainstorming/verification plus5observedproblem leaves adapted.
-79/79personalformatPASS,12selectedresource linksPASS,10independent prospective
-routingcases/repairedbody reread,0remainingobligatory conflicts/1nonblocking
-vocabulary note.71of78oldentrybodies unchanged; all16leaf policies and managed
-skills preserved. No package/runtime/hook or globalmemory modification.
-Actualfutureharness automatic selection is not proved by metadata/route exercises.
-Evidence knowledge/skills_distillation_20261018.json; backup and detailed231entry
-inventory/user-message-only history/validation under ignored
-work/research_hub_20261016/skill_distillation_20261018/. Personal/global skills
-live outside scientificGit; sourcepins/backup path recorded, not duplicateauthority.
+## Current PMRI source and intellectual frontier
 
-## Closed science, roles, cadence and authorizations
+User continues in D259. NEW native_relation_v0017source files COMPLETE at constructed computational level. Exact contract NATIVE_RELATION_SOURCE_SLICE_v001.md; source intake knowledge/research_hub_20261016/native_relation_v001/source_intake_v001.json pins22source/dependency/test files. All oldCMQR14pins remain byte-identical and its38distinct computational contracts are retained. Reuse immutable old encoder/context/read/parser/optimizer components is explicitly bound in source closure; no old-source edits.
 
-D252 NativeTransfer card183ba81f/source24d1471e/sourcecommitaed26f5 invokedONCE:
-primary-2.6673857767%;meta/ERM+.556353%;meta/ridge-3.645469%;20wrappers/4states/
-16sealedpredictions/4heldonce;PASS670.108371s/RSS2104602624B;855core/109440local/
-850shared,200accepted/backwards,softplus293executed/291committed. Source245pins
-reverifiedunchanged. Supervisor30511/child30514 terminal; no installer/process.
-NativePSD-19.8058183886%, firstfusion-7.84698%, mixednative001/002 and oldBP
-lowerabsoluteMSE all4 retained. Same8adaptiveHER2ST; no externalconfirmation,
-fine/celltruth, efficacy of newconstructs or finalmainline. Recent16/lifetimeUNKNOWN.
+Actual integrated01:31NEWmethods PASS, wall51.783551s/testbody37.298s/mainRSSsample884961280B, childpeakUNMEASURED. Independent dense FULL autograd versus streamed query/Phi/referenceVJP gradients (3inventedpatients/4cases/7supports/G4), one finite1/1/1 trainer3commits, compiled-state joint transaction/finalizer failure, exact reference ancestry, zero/unavailable direct fallback, stale-state rejection, mask/patient math and fresh-process newH reload all passed. Fake CPU8dim12block only;0actualbase/realdata/scientificfits/server/cards. Source remains frozen at this passing recipe. No broader oldsuite or efficacy campaign.
 
-METHODV01501a14d5b-d9f9-77d1-b009-1565ef7d96b0 frozenstandby; LITV004
-01a14d2c-e1d0-7891-8e1d-c8eb429ae6fe completeSTOP, activeprefixesempty. Allroot
-sourcelearning/math/skill helpers COMPLETE_STOPPED, no pending write or process.
-D246APPcount3/next5;root13/review10/next15. Ordinarysubagents/messages excluded;
-no review due. Existing sidebar47/section24e5a793-f3cd-4b58-813a-5197171c5776.
+PMRI model uses image-only nonlinear probes, fitting-patient/gene stable centered moments, shared Phi(a,v,asinhC)-Phi(a,v,0) codes, patient-excluded conditional image reads, and sequential online mean of complete native count means. Strong adapted direct and same-code output-only paths implemented. No true/provisional target count, hard grouping or patient embedding. Allcases of onepatient share n_obs,p. Fitting compile checks exactcase/patient/gene/support IDs, raw count/mask SHA and five image/cache hashes; no reference-substitution under an old model/preprocessing identity. Model and pre-factory archive checks enforce exact ordered fitting-patient axis; direct mode only empty bank. Compilation binds final weights/codes, restores prior installed state on timeout/error, and reports NO_COMPLETE_PREDICTOR with separate fitting checkpoint if unfinished. FitConfig seconds bounds fit+in-memory code compilation; any future actual wrapper must also charge durable export/IO to total study budget. No actual production/real admission is established.
 
-D186/D223/D234 construction/necessaryfinitevalidation/downloads/installs/internal
-registeredmessages/inspected ownedprivate smalltextsync persist, subject toD253
-workpriority. Finalmainline/materialdirection/resources/publicrelease/contact/
-automation user-owned. Credentialfile DATAonly through inspected ignoredtransport;
-never execute/log secrets. No globalmemorywrites. Root owns canonical/index/Git.
-Git tips from liveGit/API/ignoredsync receipt; lastbeforethiswork1d498b5/privatev033.
-Preserve executedRAWbytes via attribute/filter inspection, scopedautocrlf=false
-staging and immutableblobSHA checking. Do not normalize/refit oldaccepted source.
+D260 critical helper pmri_initial_learning_revision_v005 is COMPLETE_ALLSTOP, MD18819B/286ad821 and JSON12071B/f2c78510 FULL-read;8read-source hashes verified. Root intake pmri_initial_learning_root_intake_v005.json. Init correction only: ordinary nonzero fan-in wR; keep exactr0 direct fallback, permit different initial outputs for nonzero codes. All other representation/episodeobjective/compiler/VJP/finalization preserved. Query/probe sensitivity and residual alignment still required. Current executed v001 is NOT edited; defaultwR0 and31PASS remain its evidence. Newinit and stronger independently learned same-probe direct/same-statistics output-only controls are proposed, not implemented or tested. No newmethod/efficacy claim.
+
+ROOT exact Fraction law work/.../native_relation_v001/initial_gradient_exact_arithmetic.json confirms x=-2,-1,0,1,2, g=35x^4-155x²+72 gives12,-48,72,-48,12 andY100+g positiveinteger. CovxY=Covx²Y=0; Eg²2016; foru_e=x+ex³, dC2/de=576/5. Conditional softplus(inv100+w*asinhC2*g) has loss derivative -(2322432/5)*w*sigmoid(inv100). Full finite stationary example restricts direct tangent1/x/x²; actualsource shareddirect/regularizer can rescue, so no assertion all actual neural trajectories stall. Scaled-only probeu_e=(1+e)x still fails afterrepair. C0 is a value, not an availability/gradient mask. No instantiated neuralcheck/fit in this mathstage.
+
+Next NEW source contract: initialization recipe+common tensors+strengthened independently trained same-probe controls, reuse exactcompiler/VJP/jointcode state. Preserve executed PMRI31PASS and CMQR38PASS source and scientific failures. D253 sustains internal algorithm work before GROUPED actual validation; realrunqueueEMPTY. No repeated ordinary human approval. Finalmainline/materialresources user-owned, CCCT separate. All3D259sourcehelpers and D260criticalhelper ALLSTOP; METHODV015 frozenstandby/LITV004 completeSTOP. PLAN10.7. No actualcompaction observed/no newappchat; root14/review10/next15 and app4/next5 unchanged.
+
+## Frozen science and Git
+
+D252 NativeTransfer once-only card183ba81f/source24d1471e remains CLOSED: primary mean case-relative rawMSE -2.6673857767%, below strict>20minimum/near30target. E1+23.247432/F1-12.002116/G2-12.344547/H1-9.570313; meta/ERM+.556353/meta/ridge-3.645469.20wrappers/4states/16sealedpredictions/4once-heldRNA;670.108371s/RSS2104602624B.855core/109440local/850shared/200acceptedouter;softplus293executed/291committed. MAX_STEPS not optimum. NativePSD-19.8058183886%, firstfusion-7.8469795431%, oldernative001/002 mixed and old4stepBP lowerabsoluteMSE all4 preserved. Same8adaptiveHER2ST; no independentconfirmation/fine-celltruth/finalmainline. Recent16/lifetimeUNKNOWN. All245old executed source bytes/pins frozen, independently matched by predecessor at transfer; this round only NEW nativequery source changed. No scientific/installer/server process started.
+
+HEAD86bcc492a09bfa29ecdee7fd326c98556498ac95/tree0f3465512198ab64109c94f7ab5417fd7608fc3a; D256-D260 current checkpoint undergoes inspected owned-private source sync; actual tip/tree/result are read from Git and ignored work/research_hub_20261016/private_sync_v035.json. PrecheckpointHEAD86bcc492/tree0f346551 is historical. Last exactprivatev034 receipt under ignoredwork. Do not commit/sync unvalidated or unresolved payload silently; later necessary sync inspects live branch/diff/staging/privateidentity and preserves accepted RAW bytes with scoped core.autocrlf=false/blob SHA comparisons. Never normalize/rewrite old execution source. Backups pre_D256_native_query, pre_hub014_20261018 and pre_D258_hub015/pre_D259_hub015 under work/research_hub_20261016. Preserve unrelated dirty state, source data and all failures. Credentials remain DATA in lawful transport, never logs/source/response/memory. Sidebar existing VirtualST 方法研究 section24e5a793-f3cd-4b58-813a-5197171c5776,48items/V015membership verified.

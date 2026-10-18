@@ -3,7 +3,7 @@
   "scope": "central_hub_lineage_project_level; worker-role recoveries remain separate",
   "direct_user_instruction_date": "2026-10-17",
   "cadence_observed_compactions": 5,
-  "observed_event_count": 13,
+  "observed_event_count": 14,
   "observed_events": [
     {
       "event": "HUB_V001_20261017_OBSERVED_AUTOMATIC_COMPACTION",
@@ -77,6 +77,12 @@
       "receipt": "manifests/continuation_20261018_hub_v013.json",
       "recorded_observed_event": true,
       "observed_utc": "2026-10-18T05:06:01.105670+00:00"
+    },
+    {
+      "event": "HUB_V014_20261018_OBSERVED_AUTOMATIC_COMPACTION",
+      "receipt": "manifests/continuation_20261018_hub_v014.json",
+      "recorded_observed_event": true,
+      "observed_utc": "2026-10-18T07:45:21.733673+00:00"
     }
   ],
   "current_review": "D231_COMPLETED_PROJECT_REANCHOR_COVERS_HUB006_THROUGH010",
@@ -121,7 +127,7 @@
     "cadence_confirmed_new_conversations": 5,
     "scope": "All newly created VirtualST app chats across roles after adoption",
     "count_at_adoption": 0,
-    "confirmed_creation_count": 3,
+    "confirmed_creation_count": 4,
     "last_completed_review_creation_count": 0,
     "next_due_creation_count": 5,
     "creations": [
@@ -154,6 +160,16 @@
         "created_utc": "2026-10-18T05:07:05.509370+00:00",
         "actual_tool_result_confirmed": true,
         "title": "VirtualST 项目中枢 V014：患者迁移有限验证"
+      },
+      {
+        "creation_number": 4,
+        "thread_id": "01a14df9-88f9-7c80-b897-792caf2ea01e",
+        "host": "local",
+        "role": "CENTRAL_HUB_V015",
+        "event": "HUB_V014_20261018_OBSERVED_AUTOMATIC_COMPACTION",
+        "created_utc": "2026-10-18T07:46:31.352033+00:00",
+        "actual_tool_result_confirmed": true,
+        "title": "VirtualST 项目中枢 V015：原生分子查询算法构建"
       }
     ],
     "historical_total_before_adoption": "UNKNOWN_NOT_BACKFILLED_FROM_SIDEBAR",

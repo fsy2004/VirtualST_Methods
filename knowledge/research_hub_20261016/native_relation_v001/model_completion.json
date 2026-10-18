@@ -1,0 +1,50 @@
+{
+  "schema": "virtualst.native_relation.model_source_receipt.v001",
+  "date": "2026-10-18",
+  "scope": "D259_pmri_source/relation_model",
+  "status": "COMPLETE_STOPPED_SOURCE_ONLY",
+  "contract": "coordination/research_hub_20261016/NATIVE_RELATION_SOURCE_SLICE_v001.md",
+  "requested_model_configuration": "gpt-6.1-sol/ultra; no substitution or fallback",
+  "runtime_identity_claimed": false,
+  "owned_files": [
+    {
+      "path": "src/virtualst/native_relation_v001/model.py",
+      "sha256": "4e8dbcaabaf6ed6c4c9c82ad9eee56e4b858f1624a65c603c0feb9e1c4c3b6ce"
+    },
+    {
+      "path": "tests/native_relation_v001/test_model.py",
+      "sha256": "237ed270ec9457f5c8bb26889ab4b2361cd404e1ac10d13721462ad515e2cd4b"
+    }
+  ],
+  "implemented": [
+    "RelationConfig and bank-free architecture with pure exact prediction_state_spec",
+    "credited real NativeImageEncoder reuse and differentiable image32 to head64 bridge",
+    "two-read direct path with gene skip and inverse-softplus fitted constant bias",
+    "deterministic learned image-only probe attention with concatenated u and squared u",
+    "shared Phi(a,v,asinh(C))-Phi(a,v,0) with exact unavailable codes",
+    "per-reference query/readout controls and sequential online average of native means",
+    "wR zero initialization with nonzero preceding relation factors",
+    "pure prediction_identity_from_state matching persistence head./image. inventory",
+    "owned compiled code copies, exact ordered preprocessing training-patient ancestry, minimum conditional reference count and tensor version guards",
+    "H-only prediction with ordered gene subsets, fixed support contexts and stable modes",
+    "private CPU head RNG with no caller CPU/CUDA RNG consumption"
+  ],
+  "initialization_note": "Direct readout is normally initialized, allowing immediate direct image gradients. The count bias still uses fitted q, but unlike CMQR the initial direct output need not equal q. Conditional wR is exactly zero.",
+  "constructed_test_methods_written": 12,
+  "source_followup": "ROOT pre-execution ancestry guard: query/readout installation requires exactly preprocessing.metadata.training_patient_ids in declared order; direct installation requires empty reference axis. Focused tests reject reordered, held-patient and nonempty direct-bank substitution. Free means_from_codes still permits arbitrary K for episode evaluation.",
+  "source_review": "Static read and interface coordination only; no imported module, compilation, test invocation or fit.",
+  "source_imports": 0,
+  "compilations": 0,
+  "tests_executed": 0,
+  "constructed_fits": 0,
+  "scientific_data_reads": 0,
+  "real_fits": 0,
+  "base_weight_loads": 0,
+  "server_operations": 0,
+  "old_source_edits": 0,
+  "canonical_or_registry_edits": 0,
+  "git_mutations": 0,
+  "remaining_validation_owner": "ROOT bounded integrated set after all source writers STOP",
+  "allstop": true,
+  "active_processes_or_writers": 0
+}

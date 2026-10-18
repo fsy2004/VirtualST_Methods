@@ -1,6 +1,6 @@
 # VirtualST operating rules
 
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a14d67-b5c6-7d70-a763-355327fc74dd under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a14df9-88f9-7c80-b897-792caf2ea01e under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
 
 ## Conversation creation review / D246
 
@@ -354,3 +354,18 @@ D249 HUB013 finalregistration: solehub V014 01a14d67-b5c6-7d70-a763-355327fc74dd
 
 
 D253: prioritize sustained algorithm/paradigm construction and deep original Methods/code learning. Read docs/agents/innovation.md when constructing or revising a method. Iterate complete mechanisms internally; group real validation after maturation instead of testing every version. No current real-run queue or extra ordinary approval stage.
+
+
+D257 FINAL ACTUAL-ID REGISTRATION / 2026-10-18T07:54:19.490598+00:00: READY sole hub V015 01a14df9-88f9-7c80-b897-792caf2ea01e; predecessor V014 01a14d67-b5c6-7d70-a763-355327fc74dd permanently ALL shared/index/Git/server/source STOPPED after this registration. Child READY exact bytes/SHA verified;11draft checkpoint pins unchanged;245frozen executed source pins independently rehashed MATCH. Startup registry/cycle deltas are actualID/creation metadata only; no scientific change. Same METHODV015 frozenstandby/LITV004 completeSTOP. Sidebar48/membertrue. Root14/review10/next15; D246APPcount4/next5, no review due. D256 source remains UNVALIDATED/INCOMPLETE: training.py and all targeted tests unwritten. Next complete training/interface/targeted constructed checks and sustain internal algorithm iteration under D253; no real card/server queue.
+
+
+D258 observed native-query contract repairs: a version-bound frozen image encoder
+must not receive an equal-value whole-model state_dict rewrite during reload;
+restore only validated head tensors and selected image state. A reusable prefix
+cache validates input/frozen versions and avoids repeated full-pixel scans.
+For masked pair correlations, independently centered scalar references must
+recognize exact common-subset constants before rounded means. Preserve first
+failures and reuse same-source passes; a corrected test reference needs its
+affected check, not a new scientific fit. Source intake native_query_v001/source_intake_v001.json.
+
+D259-D260 PMRI: compiler binds exact fitting cases/count-mask/five-input hashes and final weights; query/reference gradients accumulate before one step, installed code state rolls back on finalization failure. Zero centered relation is a value, not a gradient mask. The wR0/C0 reference-route stationary law is a qualified analytical limitation; shared direct learning can rescue. Preserve executed v00131PASS and proposed nonzero-init distinction. No scientific release follows from these contracts.

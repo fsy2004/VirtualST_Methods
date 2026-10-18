@@ -1,0 +1,113 @@
+{
+  "schema": "virtualst.pmri.root_intake.v003",
+  "created_utc": "2026-10-18T08:27:04.413259+00:00",
+  "status": "COMPLETE_INTERNAL_ALTERNATIVE_ACCEPTED_WITH_STREAMED_VJP_REFINEMENT",
+  "owner": "01a14df9-88f9-7c80-b897-792caf2ea01e",
+  "packet_pins": [
+    {
+      "path": "knowledge/research_hub_20261016/innovation_rebuild_20261018/cmqr_internal_refinement_v003.md",
+      "bytes": 36582,
+      "sha256": "aefc87f97e70d11a8fddc9a711499fc540b8c18e72d073ead06310d2f8791329"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/innovation_rebuild_20261018/cmqr_internal_refinement_v003.json",
+      "bytes": 16038,
+      "sha256": "ae4516db3fa6ae96dc7bc14a870bab9a27db68ef555f99cd274f6ebd30cf1304"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_streamed_gradient_root_v004.md",
+      "bytes": 9185,
+      "sha256": "865b1ec7dbe4f46db9aa4b4bb2f28a9192125acc6b3293b6710a0b997f0e501e"
+    }
+  ],
+  "verified_local_source_input_pins": [
+    {
+      "path": "knowledge/research_hub_20261016/innovation_rebuild_20261018/own_formulations_v001.md",
+      "bytes": 50962,
+      "sha256": "53a2caee7b8caf46cec02b42012b12fe99b80d5615e79b8d29af53f70b3e1316"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/innovation_rebuild_20261018/own_formulations_root_refinement_v002.md",
+      "bytes": 8499,
+      "sha256": "b41736d6e012624868e2d958363ead65f4c2e8051b57bb1886f25da845cc0eac"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/innovation_rebuild_20261018/spatial_templates.md",
+      "bytes": 28614,
+      "sha256": "c94867ca7ecad8dcdad0c0b8daf9af855968e2c4ceb67a106baacd7c4e6a49a8"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/innovation_rebuild_20261018/crossfield_templates.md",
+      "bytes": 22624,
+      "sha256": "ec0167f6bda77616d0b58e0e2648aeb44f8cf4156c2570cd37e720c9e2ce523e"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/innovation_rebuild_20261018/source_intake_v001.json",
+      "bytes": 2586,
+      "sha256": "20cd30e890f78516df4c50d3d40a1f4ed3a33c94dbe34b01273787083a53cb5c"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/innovation_rebuild_20261018/construction_intake_v001.json",
+      "bytes": 4576,
+      "sha256": "6433c806a7269410f3fdcf4f10ddb97ef38b8d23aa553a7e67a27f5f035dcae6"
+    },
+    {
+      "path": "work/direction_discovery_20261012/vst/genar_main.txt",
+      "bytes": 37956,
+      "sha256": "7d5c66e88e92e5c3eeb9dab833b1c8944ae015354638b16bbcfc76e1c5d9ceaf"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v009_he_st_reanchor/genar/code/src/model/genar/multiscale_genar.py",
+      "bytes": 61451,
+      "sha256": "8314c9788d9f52de20513ceb55f6c8e36cb47b5b24bb059942e9d5716117ce7a"
+    },
+    {
+      "path": "work/research_hub_20261016/innovation_rebuild_20261018/spatial_innovation/triplex_20240624/models/TRIPLEX.py",
+      "bytes": 18442,
+      "sha256": "9a837cc442cb65a3a8ec9d743956ef913dfad57ded0bf5bf063680525be2f2ee"
+    }
+  ],
+  "root_read_depth": {
+    "critical_md": "FULL597lines",
+    "critical_json": "FULL",
+    "CNP": "Direct original PDF Methods2.2-2.3 pp2-3 via web tool",
+    "GenAR_code": "580-657 and782-905 directly read; other ranges helper-qualified",
+    "TRIPLEX_code": "113-232 directly read",
+    "remaining_primary_reading": "Accepted source/helper-qualified, no false complete paper audit"
+  },
+  "complete_mechanism": "Fit-patient gene-specific centered nonlinear image-count relations induce query-patient image reads; patient-excluded forward contexts; final native-mean aggregation; no provisional target count or hard gene grouping",
+  "actual_internal_revisions": [
+    "Samepatient context/intercept copying -> patient-excluded demonstration contexts + centered relations + direct native baseline",
+    "Firstorder covariance blindness -> nonlinear learned image probes plus coordinate squares",
+    "Nonlinear code mean cancellation -> perpatient nonlinear reads then native-mean aggregation",
+    "Stale code/weights -> exact current-state differentiable moments + joint final code/predictor commit",
+    "ROOT v004 derives explicit A/n+2V*(x-a)/n+D*(y-b)/n reference VJP and complete query/reference accumulation before ONE optimizer update"
+  ],
+  "root_analytical_checks": [
+    "Cov(x^2,Y)=b/4 for x=-1,0,1 with probabilities1/4,1/2,1/4 and Y=a+b(x^2-1/2)",
+    "Mean component SSE - ensemble-mean SSE equals component prediction variance on the SAME entry",
+    "FixedTheta dC/dY_i=(zeta_i-a)/n and root exact moment-to-image adjoint; supervision remains fixed",
+    "Y=S(a+bx), S=1/3 equiprobable independent: mean2(a+bx), irreducible MSE(a+bx)^2; no newpatient scale identification"
+  ],
+  "operational_refinements": [
+    "Deterministic paired Phi evaluations preserve exact null-code fallback; no independent dropout masks",
+    "Recompute small Phi graphs perquery case, accumulate shared moment leaves; do not backward a freed shared graph",
+    "Anchor-center actual observed sets and detect exact constants before rounded variance; finite64 moment/code checks",
+    "Frozen preblock prefix only; recompute selected-tail/probe under sameTheta for reference VJP",
+    "Final reserve budget compiles codes under exact accepted weights and commits one common state or reports NO_COMPLETE_PREDICTOR"
+  ],
+  "retained_limits": [
+    "CNP context/query belong to same sampled function; crosspatient functions here can differ, shared relation is an empirical transfer assumption",
+    "Training query patient labels still train shared weights/preprocessing; forward demonstration exclusion is not OOF evidence",
+    "Extra P*G*r learned fittedstate and reference/query compute need same-statistics readout-only and fair extra-read controls",
+    "Hidden count scale/source reversal/codeblindness/fewpatient shortcuts remain; directadapted andCMQR preserved",
+    "No universal mean/safety/Bayesian/causal/efficacy/novelty or mainline claim"
+  ],
+  "source_implementation": false,
+  "new_tests_or_fits": 0,
+  "actual_data_or_baseweights": 0,
+  "server_or_real_card": 0,
+  "final_mainline_selected": false,
+  "all_helpers_stopped": true,
+  "next_internal_task": "Prepare NEW relationcompiler/currentstateVJP/jointexport source contract under these complete mechanisms; preserve accepted native_query_v001. No actual validation queued."
+}

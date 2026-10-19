@@ -1,8 +1,8 @@
 # VirtualST research plan
 
-Version11.2 / 2026-10-18 / D265. D211 whole-project reanchor retained.
+Version11.8 / 2026-10-19 / D270. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
-Current hub V016 01a14e5a-806a-75e2-b222-fb7e2a82407c; predecessorV015 ALLshared/index/Git/server/source activity STOPPED.
+Current hub V017 01a15346-2bc1-75f3-a2e9-e231ec73c5ec; predecessorV016 ALLshared/index/Git/server/source activity STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English project records. Routine gpt-6.1-sol/ultra;
 key innovation only gpt-6-astra/ultra; no fallback/runtime attestation.
@@ -194,9 +194,9 @@ costs. Exact comparator/score/weights and success bands were fixed by the two fi
 three-arm cards; future changed studies require their own prospective contracts; no retrospective bar, selected-gene gain or cross-metric conversion.
 Same8HER2ST cases are adaptive engineering material, not fresh confirmation.
 
-## L3 — PMRI computational base complete; reference-use construction
+## L3 — Joint-operator computation complete; matched explanation controls
 
-Current D265: v00222constructed methods complete; reference-usev006 full internal mathematics accepted. Next translate knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_root_intake_v006.json into a NEW source contract; preserve all base code. No real queue.
+Current D270: NEW native_joint_operator_v001 has38distinct consolidated computational contracts (10final affected methods reexecuted,28original passes reused). Complete joint-response learning/calibration/H-only state implemented. Envelope31contract baseline remains frozen. Next implement defined joint-regression/fixed-extra-read explanation controls in NEW separate scope, then grouped real-study/resource readiness; no actual queue.
 
 Historical D258 / 2026-10-18 / V015: NEW native_query_v001 computational slice is complete.
 Source intake knowledge/research_hub_20261016/native_query_v001/source_intake_v001.json.
@@ -406,3 +406,34 @@ Nonzero initialization remains an ordinary correction; strengthened controls lea
 
 D265 / 2026-10-18T10:24:06.394038+00:00: FULL PMRI reference-usev006 MD/JSON/root mathematical intake accepted;2packet+14input pins matched. Complete frozen B/C dictionary, H-only morphology basis, native Gram/alignment operator, convex patient/deletion safety envelope, canonical gain objective, feasible-ray repair/weak-dual bounds and joint deployment contract. ROOT empty-scenario collapse counterexample repaired; finite calibration safety does not establish new-patient benefit. UNIMPLEMENTED/UNMEASURED;0newfits/checks/server. Intake knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_root_intake_v006.json. All helpers STOPPED; actualqueueEMPTY.
 Default one fixed B/C split; no final refit. All learned preprocessing and basis B-only; C trains coefficients only. Full-F independent probe-matched direct remains a strong comparison. Next ordinary frontier: a NEW composed source contract for dictionary/scenario/basis/risk operator/finite QCQP/strict feasibility/finalizer boundaries. Current v002 schema accepts none of the new coefficient/basis payload. Implementation must qualify key/value projection work, block deletion ancestry and numeric versus strict certificates as in root intake. Preserve sustained construction/grouped real validation and user-owned finalmainline/material choices.
+
+
+## D266 current continuous construction mandate
+
+D266 / 2026-10-18T12:18:08.172627+00:00: direct user instructs continuous complete method/paradigm construction before validation. Implement NEW native_envelope_v001 under NATIVE_ENVELOPE_SOURCE_SLICE_v001.md, composing frozen PMRIv002. ROOT contracts/trainer/integration;3routine disjoint helpers risk-certificate/model-dictionary/persistence. Preserve B-only fitted dictionary, excluded C coefficient stage, exact finite calibration rescoring and separate scientific usefulness. No actual data/baseweights/server/card or automatic per-version experiment; only unresolved mathematical/computational contracts after complete interfaces/ALLSTOP.
+The complete composed pipeline, strict source/ancestry/state contract, full-F direct and same-statistics output-only alternatives, finite work/losing regimes must be mature before validation. Source acceptance alone is not method effectiveness. Continue ordinary authorized work without a new human approval stage.
+
+
+## D267 current user steering, integration failure and actual continuation
+
+D267 / 2026-10-19T08:25:53.294040+00:00: latest user reiterates algorithm/model optimization first, then grouped real validation; new rented server credentials remain in the same existing file (not read or connected in this turn). User asks how to construct a VirtualST paradigm with innovation comparable to CellOracle/SCENIC and how to innovate stepwise. Treat that as innovation-level analogy while retaining H&E-to-native expression; a causal perturbation task would require explicit changed estimand and suitable intervention evidence. Recovered D266 integrated01:30NEW constructed methods,29PASS/1FAIL,0errors/skips, body33.516s/outer45.094s; one invented base fit, two coefficient-stage calls,0scientific fits. Failure is final calibrated dictionary identity replay; do not claim source completion or efficacy. All14 source/test snapshot pins and old14/22/31/245 authority entries match. Actual V016 automatic compaction observed; prepare ONE V017 successor via manifests/continuation_20261019_hub_v016.json, read-only until verified READY/final actual-ID ACK. Root16/review15/next20; app5 before creation/next10; no full-stack review currently due. All source writers STOPPED; actual scientific queue EMPTY.
+
+After source repair, map paradigm construction into one coherent scientific operation: (1) useful estimand/capability and observation law; (2) image-conditioned molecular representation; (3) a task-specific inference/transfer operator; (4) complete learning and reference-use mechanism; (5) lawful H-only deployment and finite reliability boundaries; (6) grouped evidence and reusable implementation. PMRI supplies conditional molecular image reads; the reference envelope supplies a finite reference-use component. Neither by itself establishes a new field paradigm. Learn original SCENIC regulon/activity and CellOracle GRN/perturbation computations with primary sources; do not silently graft a GRN/KO objective onto predicted RNA or select finalmainline. Mature mathematics/training/deployment/losing regimes first. New server is available per user, credentials stay private in their existing file; inspect only concretely needed metadata/connection later, no current server workload.
+
+
+D267 FINAL ACTUAL-ID REGISTRATION / 2026-10-19T08:37:45.475362+00:00: READY sole hub V017 01a15346-2bc1-75f3-a2e9-e231ec73c5ec; predecessor V016 01a14e5a-806a-75e2-b222-fb7e2a82407c permanently ALL shared/index/Git/server/source STOPPED after this registration. Exact READY and29critical checkpoint pins verified;14newsource/test bytes and312old frozen authority entries (including245executed) independently MATCH. Only actual creation/ID/READY/sidebar/counter/registration metadata changed during startup. Source acceptance remains INCOMPLETE:30constructed checks29PASS/1FAIL at final dictionary replay, no scientific fit. Same stopped METHODV015/LITV004; primary source helper ALLSTOP. Sidebar50/membertrue. Root16/review15/next20; APP6/review5/next10, no review due. Successor continues source repair and sustained complete algorithm/model/paradigm construction; latest user server/password same file UNREAD, no connection/job, actualqueueEMPTY. No finalmainline selected.
+
+
+## D268 current computational closure and continued algorithm construction
+
+D268 / 2026-10-19T08:53:05.377338+00:00: NEW native_envelope_v001 computational integration repaired. Extra post-compile requires_grad=False changed final codes by5.55e-17 despite equal weights/axes/metadata/cache. Preserve canonical base flags and reject external execution-flag mutations; exact final replay unchanged. Affected02 PASS7/body28.453s/outer37.266s, one invented base fit/two coefficient calls and actual fitted export/fresh-process new-H bit-exact. Original29PASS/1FAIL preserved;24 unchanged-behavior passes reused for31distinct consolidated contracts, not31rerun. Old14/22/31/245 source authority entries MATCH. Intake knowledge/research_hub_20261016/native_envelope_v001/source_intake_v001.json.0science/baseweights/server/credentials. Continue substantive representation/operator/learning construction; no actualqueue or automatic experiment.
+
+
+## D269 current joint-operator construction and implementation
+
+D269 / 2026-10-19T09:08:41.231319+00:00: Complete PMRI-JCO internal construction accepted after final MD/JSON and18inputpins matched. FULL Gram/partial-pooling shared native-response inference, learned boundedlocal/context productcoordinates, single molecularimagequery and exactimplicit/referenceVJP replaceindependentdiagonalcodes. New10file native_joint_operator_v001 source is IN_PROGRESS/UNEXECUTED; ROOTcontracts drafted, three disjoint routinehelpers next. Directmode bypasses allsolves, fullFdirect/outputonly preserved; additionalregression/extraread explanations remainunimplemented. Oldenvelope D26831consolidatedcomputationalcontracts frozen. No actualdata/baseweights/server/card, no efficacy/finalmainline; sustain internalconstruction beforegroupedrealvalidation.
+
+
+## D270 current computational closure and remaining consolidation
+
+D270 / 2026-10-19T09:45:25.935231+00:00: NEW native_joint_operator_v001 computational integration COMPLETE: initial37 methods31PASS/1FAIL/5ERROR; local uncached digest/empty-array reference repairs and interrupted work accounting then affected02 all10PASS.28 original PASS reused=38distinct consolidated contracts, not38final-suite executions. Full-model query/readout/direct dense-block versus streamed gradients and actual3step Bfit/C strict calibration/bitexact same+freshprocess newH passed. Two invented basefit calls/three coefficient-stage calls across these two sets;0scientificfits/data/baseweights/server/credentials. Source 36actual imported files/10NEWsource/5fixture-test pinned in knowledge/research_hub_20261016/native_joint_operator_v001/source_intake_v001.json; allwritersSTOP. Old14/22/31/245 entries and complete14file envelope snapshot unchanged. Next implement already-defined simpler explanation controls separately, then consolidate grouped real readiness. No finalmainline or actualqueue.

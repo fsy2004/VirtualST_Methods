@@ -1,6 +1,6 @@
 # VirtualST operating rules
 
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a14e5a-806a-75e2-b222-fb7e2a82407c under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a15346-2bc1-75f3-a2e9-e231ec73c5ec under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
 
 ## Conversation creation review / D246
 
@@ -384,3 +384,15 @@ D264 native_relation_v002 source_intake_v001.json accepts22NEW constructed check
 
 
 For reference-use implementation, read knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_root_intake_v006.json and its FULL v006 packet: frozen B/C dictionary ancestry, native mean envelope, finite feasibility/gap and new H-only state boundaries are required. D265 mathematics is accepted internally; v002 remains frozen22-check computational evidence.
+
+
+D267 actual V016 compaction: ONE V017 via manifests/continuation_20261019_hub_v016.json. Source native_envelope_v001 is INCOMPLETE29PASS/1FAIL final dictionary replay; preserve first failure. Latest user: finish algorithm/model optimization before real validation; new server credentials same file, unread; explain/stage innovation comparable to CellOracle/SCENIC without implicit causal-task switch. Source/checkpoint and exact next action in HANDOFF_N3. Root16/review15/next20, APP5/next10 before creation; no due review.
+
+
+D267 FINAL ACTUAL-ID REGISTRATION / 2026-10-19T08:37:45.475362+00:00: READY sole hub V017 01a15346-2bc1-75f3-a2e9-e231ec73c5ec; predecessor V016 01a14e5a-806a-75e2-b222-fb7e2a82407c permanently ALL shared/index/Git/server/source STOPPED after this registration. Exact READY and29critical checkpoint pins verified;14newsource/test bytes and312old frozen authority entries (including245executed) independently MATCH. Only actual creation/ID/READY/sidebar/counter/registration metadata changed during startup. Source acceptance remains INCOMPLETE:30constructed checks29PASS/1FAIL at final dictionary replay, no scientific fit. Same stopped METHODV015/LITV004; primary source helper ALLSTOP. Sidebar50/membertrue. Root16/review15/next20; APP6/review5/next10, no review due. Successor continues source repair and sustained complete algorithm/model/paradigm construction; latest user server/password same file UNREAD, no connection/job, actualqueueEMPTY. No finalmainline selected.
+
+
+D268 execution-state lesson: preserve the immutable base trainer/loader canonical requires_grad recipe across dictionary compilation, calibration and reload. Mathematical freezing uses no optimizer/no_grad/version guards; toggling flags can change final code bytes while old tensor hashes stay equal. NEW envelope guard rejects flags mismatches. Source acceptance/evidence reuse is explicit in native_envelope_v001/source_intake_v001.json; no scientific queue.
+
+
+D270: uncached image ancestry must use exactly the encoder dtype/shape/bytes digest, while count/mask hashes retain their declared raw-array recipe. Preserve first failures and distinguish a zero-size ownership test from numerical output behavior. Joint operator source is frozen by source_intake_v001.json; implement further controls in NEW scope, never modify its accepted source implicitly.

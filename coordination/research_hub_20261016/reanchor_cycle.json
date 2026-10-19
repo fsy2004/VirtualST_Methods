@@ -3,7 +3,7 @@
   "scope": "central_hub_lineage_project_level; worker-role recoveries remain separate",
   "direct_user_instruction_date": "2026-10-17",
   "cadence_observed_compactions": 5,
-  "observed_event_count": 15,
+  "observed_event_count": 16,
   "observed_events": [
     {
       "event": "HUB_V001_20261017_OBSERVED_AUTOMATIC_COMPACTION",
@@ -89,6 +89,12 @@
       "receipt": "manifests/continuation_20261018_hub_v015.json",
       "recorded_observed_event": true,
       "recorded_utc": "2026-10-18T09:30:25.103309+00:00"
+    },
+    {
+      "event": "HUB_V016_20261019_OBSERVED_AUTOMATIC_COMPACTION",
+      "receipt": "manifests/continuation_20261019_hub_v016.json",
+      "recorded_observed_event": true,
+      "recorded_utc": "2026-10-19T08:25:53.294040+00:00"
     }
   ],
   "current_review": "COMPLETE_D263_ROOT15_APP5",
@@ -134,7 +140,7 @@
     "cadence_confirmed_new_conversations": 5,
     "scope": "All newly created VirtualST app chats across roles after adoption",
     "count_at_adoption": 0,
-    "confirmed_creation_count": 5,
+    "confirmed_creation_count": 6,
     "last_completed_review_creation_count": 5,
     "next_due_creation_count": 10,
     "creations": [
@@ -187,6 +193,16 @@
         "creation_confirmed_utc": "2026-10-18T09:32:58.019419+00:00",
         "actual_tool_result_confirmed": true,
         "title": "VirtualST 项目中枢 V016：PMRI 学习机制与全栈整合"
+      },
+      {
+        "creation_number": 6,
+        "thread_id": "01a15346-2bc1-75f3-a2e9-e231ec73c5ec",
+        "host": "local",
+        "role": "CENTRAL_HUB_V017",
+        "event": "HUB_V016_20261019_OBSERVED_AUTOMATIC_COMPACTION",
+        "creation_confirmed_utc": "2026-10-19T08:28:39.618827+00:00",
+        "actual_tool_result_confirmed": true,
+        "title": "VirtualST 项目中枢 V017：算法优化与范式分步构建"
       }
     ],
     "historical_total_before_adoption": "UNKNOWN_NOT_BACKFILLED_FROM_SIDEBAR",

@@ -1,0 +1,756 @@
+{
+  "schema": "virtualst.native_joint_operator.root_source_intake.v001",
+  "created_utc": "2026-10-19T09:45:25.935231+00:00",
+  "owner": "01a15346-2bc1-75f3-a2e9-e231ec73c5ec",
+  "status": "COMPLETE_COMPUTATIONAL_CONTRACT_COVERAGE_WITH_EXPLICIT_REUSE_NOT_SCIENTIFIC_VALIDATION",
+  "source_closure": [
+    {
+      "path": "src/virtualst/__init__.py",
+      "bytes": 83,
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/__init__.py",
+      "bytes": 83,
+      "sha256": "9d35c94947bdde0aac7a8cd871ade6f1104132c5d41c88f0b491ea5ac8072ee0"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/certificate.py",
+      "bytes": 13909,
+      "sha256": "2b4c399c7f54ab3d5265d58daebbfd83828d62eab68d78d6653a0814497e2e8d"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/contracts.py",
+      "bytes": 9347,
+      "sha256": "5313b28772cf6fff8d184a1db77c5dea943122d883a0819d80d37ef02b431d46"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/risk.py",
+      "bytes": 17198,
+      "sha256": "c10f2eacddc0b0cd5adefba238f88657177813ceef04cd92acc2ca0d2a3b72a6"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/__init__.py",
+      "bytes": 82,
+      "sha256": "1a67c5c26a0b0866a6a4e313fe3008f2b30b0f0dfc809e7adce70588c1944415"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/basis.py",
+      "bytes": 10614,
+      "sha256": "2ac4068f04233fa25be92e403e6c3920c40ec782f9efdb8e1bdedcc2c7344c5d"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/calibration.py",
+      "bytes": 20708,
+      "sha256": "f94e1cab3db05f93386f07d00a3748a63c92ebb183a6ad208a6b9213c23e0ed0"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/contracts.py",
+      "bytes": 7901,
+      "sha256": "c2081dd0e46652b4944d48add2275a2134e91360465889f05974469ccfd83a12"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/dictionary.py",
+      "bytes": 11768,
+      "sha256": "f340115f32b03672ef4bed044f7e85621b4cd11f5cbc80da5b6b310e172d5e51"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/model.py",
+      "bytes": 36246,
+      "sha256": "d5474122e4f635343be7bb3b7ffa6e4cb159e922e0580c364e61012a4c48d20e"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/moments.py",
+      "bytes": 23105,
+      "sha256": "efa1eef52ef217ff644ad7d29ff2f2dbfe8af6ecf78357083de3db4b8fac3edd"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/operator.py",
+      "bytes": 14967,
+      "sha256": "a4e85dd562ddf39a1a5af277cd17c8b0ff0c7acc0b258c0aa34b69c993cbd79d"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/persistence.py",
+      "bytes": 22978,
+      "sha256": "7f6bf7fff31ab6f96f66586c022a76c94e0dc98c473a54f4cb6a6b8740235b52"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/training.py",
+      "bytes": 17713,
+      "sha256": "98aa5e8bb932ebeeec254cfab4f58c86e699a1a36166f64f09d48cbf2ea65299"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/__init__.py",
+      "bytes": 78,
+      "sha256": "33171bb4cfca6110632ed29d66be2afaa79b0a05b5ca8ec894e6e6abcba3ed0f"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/contracts.py",
+      "bytes": 9299,
+      "sha256": "2485b83554674ccfff8af8de9c9fb82826d11aba457db565da9b9bd45f25523e"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/encoder.py",
+      "bytes": 12773,
+      "sha256": "f8cb87fc59e6ab007b5917b364709492f1f1176c47365fb2d2d2e0d5f7741345"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/losses.py",
+      "bytes": 5172,
+      "sha256": "2174c677494501686e848f1417d2c11d31d958170bfca12bfbbac308856b4b85"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/model.py",
+      "bytes": 22164,
+      "sha256": "a0883656b8f9d7d5eb8758d904a7915061fed4afee4b6d3a57df494bf47385a4"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/persistence.py",
+      "bytes": 24802,
+      "sha256": "319a1f95c6aa5c5017314b0899a1d832221cecfbf84104dc916507cb4f876dc9"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/preprocessing.py",
+      "bytes": 17485,
+      "sha256": "13ea4ea35ad015b30b612afd722706c20ebe4a16854130d6dbeb80501c6b9307"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/training.py",
+      "bytes": 14370,
+      "sha256": "1c316d88a8d171c145e622a0f4c1fc4fcabdde641ebfa80315bc5b2ad2fcb6a8"
+    },
+    {
+      "path": "src/virtualst/native_relation_v001/__init__.py",
+      "bytes": 77,
+      "sha256": "024b3d9054390ce0879858b570757e20d5a90eb1512e65f8309894adcc95aa1f"
+    },
+    {
+      "path": "src/virtualst/native_relation_v001/contracts.py",
+      "bytes": 3646,
+      "sha256": "a7425599417c78023ae1abb637f7e953f8211c80e53ae8c20002482091a9418f"
+    },
+    {
+      "path": "src/virtualst/native_relation_v001/model.py",
+      "bytes": 26924,
+      "sha256": "4e8dbcaabaf6ed6c4c9c82ad9eee56e4b858f1624a65c603c0feb9e1c4c3b6ce"
+    },
+    {
+      "path": "src/virtualst/native_relation_v001/persistence.py",
+      "bytes": 19845,
+      "sha256": "ff3ca1de30baa792a324d27dc750b0bdbe2b508a2c1a3455f6503d42b92220b9"
+    },
+    {
+      "path": "src/virtualst/native_relation_v001/preprocessing.py",
+      "bytes": 8392,
+      "sha256": "3dac319fe5446f7ff8d4da9632ec9a7509cea63ed9a4c22296531ed50fd3c645"
+    },
+    {
+      "path": "src/virtualst/native_relation_v001/relations.py",
+      "bytes": 17058,
+      "sha256": "a999689ac89f78ce1ad2e830b412c11b00216d2ac5401c5ed8a6e225dce22ceb"
+    },
+    {
+      "path": "src/virtualst/native_relation_v002/__init__.py",
+      "bytes": 84,
+      "sha256": "9b381a95a20bde2eb5bb1b04be2844d167f47ce6b3f0e93b4e93b86395ce136f"
+    },
+    {
+      "path": "src/virtualst/native_relation_v002/contracts.py",
+      "bytes": 274,
+      "sha256": "bcab8c72cb6d8b61326f9034a5af5b7c67fcf6bd45f4d512660a8e99eba08110"
+    },
+    {
+      "path": "src/virtualst/native_relation_v002/model.py",
+      "bytes": 9832,
+      "sha256": "be83df562fd79f39a759293bdada26734eff483602757a042f94b3c8ae473856"
+    },
+    {
+      "path": "src/virtualst/native_relation_v002/persistence.py",
+      "bytes": 21463,
+      "sha256": "b1ca5c294487529db8897868982e15d20f1c8e9b7280b857e1aa7dd62443cb79"
+    },
+    {
+      "path": "src/virtualst/native_relation_v002/preprocessing.py",
+      "bytes": 164,
+      "sha256": "4fe3fc252598b4b9d55e9791cd37584454c03e0943dafe04d446d59642efb08c"
+    },
+    {
+      "path": "src/virtualst/native_relation_v002/relations.py",
+      "bytes": 188,
+      "sha256": "580a83a9c8827ace9a17de16b555dd07aa9b297ea38dd66b191d7efb55b90163"
+    },
+    {
+      "path": "src/virtualst/native_relation_v002/training.py",
+      "bytes": 19836,
+      "sha256": "6a1a188f98ca4ffff34617caf75227b39e079b89e158d0a10fdc8ffcfa080f24"
+    }
+  ],
+  "source_closure_count": 36,
+  "source_and_tests": [
+    {
+      "path": "src/virtualst/native_joint_operator_v001/__init__.py",
+      "bytes": 82,
+      "sha256": "1a67c5c26a0b0866a6a4e313fe3008f2b30b0f0dfc809e7adce70588c1944415"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/basis.py",
+      "bytes": 10614,
+      "sha256": "2ac4068f04233fa25be92e403e6c3920c40ec782f9efdb8e1bdedcc2c7344c5d"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/calibration.py",
+      "bytes": 20708,
+      "sha256": "f94e1cab3db05f93386f07d00a3748a63c92ebb183a6ad208a6b9213c23e0ed0"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/contracts.py",
+      "bytes": 7901,
+      "sha256": "c2081dd0e46652b4944d48add2275a2134e91360465889f05974469ccfd83a12"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/dictionary.py",
+      "bytes": 11768,
+      "sha256": "f340115f32b03672ef4bed044f7e85621b4cd11f5cbc80da5b6b310e172d5e51"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/model.py",
+      "bytes": 36246,
+      "sha256": "d5474122e4f635343be7bb3b7ffa6e4cb159e922e0580c364e61012a4c48d20e"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/moments.py",
+      "bytes": 23105,
+      "sha256": "efa1eef52ef217ff644ad7d29ff2f2dbfe8af6ecf78357083de3db4b8fac3edd"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/operator.py",
+      "bytes": 14967,
+      "sha256": "a4e85dd562ddf39a1a5af277cd17c8b0ff0c7acc0b258c0aa34b69c993cbd79d"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/persistence.py",
+      "bytes": 22978,
+      "sha256": "7f6bf7fff31ab6f96f66586c022a76c94e0dc98c473a54f4cb6a6b8740235b52"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/training.py",
+      "bytes": 17713,
+      "sha256": "98aa5e8bb932ebeeec254cfab4f58c86e699a1a36166f64f09d48cbf2ea65299"
+    },
+    {
+      "path": "tests/native_joint_operator_v001/joint_fixture.py",
+      "bytes": 2610,
+      "sha256": "5dd98744b82cba0a7d10aa644276a29db9d4c28e2d61043161b73e678d977d03"
+    },
+    {
+      "path": "tests/native_joint_operator_v001/test_fit.py",
+      "bytes": 15436,
+      "sha256": "69457db4221c377cd4f54bfdb9dcaf653050b7f45ede574a4c10647d4081ffb9"
+    },
+    {
+      "path": "tests/native_joint_operator_v001/test_joint_model.py",
+      "bytes": 15099,
+      "sha256": "f628bb324885fdb6f8cb849d6306b7e298f685fa13ff38af22cba7e18c5202b2"
+    },
+    {
+      "path": "tests/native_joint_operator_v001/test_joint_persistence.py",
+      "bytes": 12181,
+      "sha256": "2b51828f579f3f14d006e69c2a773bdbd0aefe4167d8cbb399a3805276e32bb2"
+    },
+    {
+      "path": "tests/native_joint_operator_v001/test_operator.py",
+      "bytes": 15141,
+      "sha256": "b0fbc69fae8c045a8feeb831cfcb3e84265103c4e18e87f4c03d0e374302b6f4"
+    }
+  ],
+  "new_source_files": 10,
+  "new_test_fixture_files": 5,
+  "helper_receipts": [
+    {
+      "path": "knowledge/research_hub_20261016/native_joint_operator_v001/operator_completion.json",
+      "bytes": 8147,
+      "sha256": "c7d55daf96fe813820556f7be7f2b022e6b29a34434b40308143e61cea470b8c"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_joint_operator_v001/model_completion.json",
+      "bytes": 7893,
+      "sha256": "eabe32ba568386973de74d6cd96dad10003bbd7091236b67f4eeefd3f3fdbb29"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_joint_operator_v001/persistence_completion.json",
+      "bytes": 4054,
+      "sha256": "1bcfc0de5adaecb357a82850793956ccf8c0176800fb5bf7d168575eb853d2f6"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_joint_operator_v001/repair_receipt_operator_hub017.json",
+      "bytes": 5579,
+      "sha256": "a9ec97690f4a2684bf75dfa11cfff55317e3e5237740d07c144992af3eccc2c5"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_joint_operator_v001/repair_receipt_model_hub017.json",
+      "bytes": 1712,
+      "sha256": "28e691c94f5d0582914bb9f48036701a42ce2e442f3b64850093fb06c7ba85b1"
+    }
+  ],
+  "all_source_helpers_stopped": true,
+  "mathematical_authority": {
+    "path": "knowledge/research_hub_20261016/native_joint_operator_v001/math_intake_v001.json",
+    "bytes": 3173,
+    "sha256": "21255a65d38cf938923e084bea8268f34c3f97f7343f27967486c12b2f71a7b9"
+  },
+  "implementation_contract": {
+    "path": "coordination/research_hub_20261016/NATIVE_JOINT_OPERATOR_SOURCE_SLICE_v001.md",
+    "bytes": 11761,
+    "sha256": "1a866872fc3296792aa4b22b0cb8ece704792d54276d484f72605c2535ed4e43"
+  },
+  "core_mechanism": "Task-trained bounded local/context-product coordinates -> full patient/gene Gram and centered native cross moments -> partial-pooling Schur joint response -> one molecular image read -> frozen B/C native-mean envelope",
+  "training": "Whole query patient excluded from response statistics; complete implicit G/c adjoints and same-state reference VJP before one atomic update. Direct bypasses all operator work. Shared B training/preprocessing is not OOF.",
+  "actual_verification": {
+    "initial": {
+      "schema": "virtualst.native_joint_operator.constructed_checks.v001",
+      "recorded_utc": "2026-10-19T09:29:00.274538+00:00",
+      "status": "FAIL",
+      "methods_executed": 37,
+      "failures": 1,
+      "errors": 5,
+      "skipped": 0,
+      "rows": [
+        {
+          "id": "test_fit.JointFitTests.test_all_model_dense_block_gradient_matches_streamed_all_modes",
+          "status": "PASS",
+          "seconds": 6.155999999999949
+        },
+        {
+          "id": "test_fit.JointFitTests.test_complete_fit_excludes_C_and_exports_exact_fresh_H",
+          "status": "PASS",
+          "seconds": 29.96900000000005
+        },
+        {
+          "id": "test_fit.JointFitTests.test_low_patient_full_F_direct_and_common_panel_control",
+          "status": "PASS",
+          "seconds": 1.5150000000003274
+        },
+        {
+          "id": "test_fit.JointFitTests.test_unusable_C_finishes_explicit_zero_but_bad_replay_is_incomplete",
+          "status": "PASS",
+          "seconds": 6.094000000000051
+        },
+        {
+          "id": "test_fit.JointFitTests.test_warmup_freezes_local_context_probes_and_retains_direct_learning",
+          "status": "PASS",
+          "seconds": 0.2029999999995198
+        },
+        {
+          "id": "test_joint_model.TestJointModel.test_all_modes_are_h_only_and_direct_has_empty_operator_axis",
+          "status": "PASS",
+          "seconds": 1.094000000000051
+        },
+        {
+          "id": "test_joint_model.TestJointModel.test_basis_and_scenarios_require_exact_current_B_input_and_deadline",
+          "status": "PASS",
+          "seconds": 0.6410000000005311
+        },
+        {
+          "id": "test_joint_model.TestJointModel.test_basis_uses_full_frozen_z_stable_B_anchors_and_exact_K1",
+          "status": "PASS",
+          "seconds": 0.7339999999994689
+        },
+        {
+          "id": "test_joint_model.TestJointModel.test_bounded_product_probe_and_shared_direct_adapter_direct",
+          "status": "PASS",
+          "seconds": 0.15599999999994907
+        },
+        {
+          "id": "test_joint_model.TestJointModel.test_bounded_product_probe_and_shared_direct_adapter_query",
+          "status": "PASS",
+          "seconds": 0.1570000000001528
+        },
+        {
+          "id": "test_joint_model.TestJointModel.test_bounded_product_probe_and_shared_direct_adapter_readout",
+          "status": "PASS",
+          "seconds": 0.1710000000002765
+        },
+        {
+          "id": "test_joint_model.TestJointModel.test_common_named_initialization_and_caller_rng",
+          "status": "PASS",
+          "seconds": 0.25
+        },
+        {
+          "id": "test_joint_model.TestJointModel.test_compiled_flags_and_code_mutation_are_stale",
+          "status": "PASS",
+          "seconds": 0.4539999999997235
+        },
+        {
+          "id": "test_joint_model.TestJointModel.test_compiled_state_cannot_disguise_operator_as_patient",
+          "status": "PASS",
+          "seconds": 0.43699999999989814
+        },
+        {
+          "id": "test_joint_model.TestJointModel.test_deletion_recomputes_entire_joint_code_and_retains_theta_B_ancestry",
+          "status": "ERROR",
+          "seconds": 0.8440000000000509
+        },
+        {
+          "id": "test_joint_model.TestJointModel.test_one_operator_full_gene_axis_exact_null_with_live_beta_derivative_query",
+          "status": "PASS",
+          "seconds": 0.18699999999989814
+        },
+        {
+          "id": "test_joint_model.TestJointModel.test_one_operator_full_gene_axis_exact_null_with_live_beta_derivative_readout",
+          "status": "PASS",
+          "seconds": 0.1720000000004802
+        },
+        {
+          "id": "test_joint_model.TestJointModel.test_predictor_decomposition_full_gene_chain_owned_state_and_zero_pruning_direct",
+          "status": "FAIL",
+          "seconds": 3.7349999999996726
+        },
+        {
+          "id": "test_joint_model.TestJointModel.test_predictor_decomposition_full_gene_chain_owned_state_and_zero_pruning_query",
+          "status": "ERROR",
+          "seconds": 1.4369999999998981
+        },
+        {
+          "id": "test_joint_model.TestJointModel.test_predictor_decomposition_full_gene_chain_owned_state_and_zero_pruning_readout",
+          "status": "ERROR",
+          "seconds": 1.4380000000001019
+        },
+        {
+          "id": "test_joint_model.TestJointModel.test_pure_new_state_inventory_and_identity_reject_missing_head",
+          "status": "PASS",
+          "seconds": 0.10900000000037835
+        },
+        {
+          "id": "test_joint_model.TestJointModel.test_warmup_flags_include_both_probe_streams_and_keep_direct_adapter_live",
+          "status": "PASS",
+          "seconds": 0.06199999999989814
+        },
+        {
+          "id": "test_joint_model.TestJointModel.test_whole_patient_block_empty_gene_keeps_full_patient_denominator",
+          "status": "ERROR",
+          "seconds": 0.7349999999996726
+        },
+        {
+          "id": "test_joint_persistence.JointPersistenceTests.test_exact_type_forbidden_ancestry_exclusive_and_partial_failure_are_unloadable",
+          "status": "PASS",
+          "seconds": 16.71900000000005
+        },
+        {
+          "id": "test_joint_persistence.JointPersistenceTests.test_expired_export_and_stale_source_or_parameters_never_export_complete_predictor",
+          "status": "PASS",
+          "seconds": 2.016000000000531
+        },
+        {
+          "id": "test_joint_persistence.JointPersistenceTests.test_load_restores_only_selected_image_and_head_preserving_frozen_versions_and_flags",
+          "status": "PASS",
+          "seconds": 5.70299999999952
+        },
+        {
+          "id": "test_joint_persistence.JointPersistenceTests.test_new_schema_actual_closure_operator_axis_and_plain_prediction_inventory",
+          "status": "PASS",
+          "seconds": 0.5309999999999491
+        },
+        {
+          "id": "test_joint_persistence.JointPersistenceTests.test_one_fresh_process_new_h_reproduces_native_cpu64_and_requested_gene_order",
+          "status": "PASS",
+          "seconds": 13.609000000000378
+        },
+        {
+          "id": "test_joint_persistence.JointPersistenceTests.test_resealed_arrays_stay_bound_to_full_prediction_identity_before_factory",
+          "status": "PASS",
+          "seconds": 5.484999999999673
+        },
+        {
+          "id": "test_joint_persistence.JointPersistenceTests.test_resealed_invalid_recipe_axes_payload_and_source_rejected_before_factory",
+          "status": "PASS",
+          "seconds": 6.078000000000429
+        },
+        {
+          "id": "test_operator.JointOperatorTests.test_centered_full_gram_vjp_mixed_masks_and_zero_cross_stays_live",
+          "status": "PASS",
+          "seconds": 0.015000000000327418
+        },
+        {
+          "id": "test_operator.JointOperatorTests.test_complementary_full_gram_coverage_and_diagonal_descriptor_alias",
+          "status": "PASS",
+          "seconds": 0.01599999999962165
+        },
+        {
+          "id": "test_operator.JointOperatorTests.test_complete_ancestry_two_pass_deletion_and_reference_graph_replay",
+          "status": "ERROR",
+          "seconds": 0.125
+        },
+        {
+          "id": "test_operator.JointOperatorTests.test_implicit_adjoint_matches_dense_autograd_with_full_input_axis",
+          "status": "PASS",
+          "seconds": 0.03099999999994907
+        },
+        {
+          "id": "test_operator.JointOperatorTests.test_non_spd_or_deadline_rejects_without_zero_fallback",
+          "status": "PASS",
+          "seconds": 0.03099999999994907
+        },
+        {
+          "id": "test_operator.JointOperatorTests.test_schur_matches_independent_block_spd_and_owns_outputs",
+          "status": "PASS",
+          "seconds": 0.032000000000152795
+        },
+        {
+          "id": "test_operator.JointOperatorTests.test_unavailable_and_constant_counts_keep_fixed_patient_denominator",
+          "status": "PASS",
+          "seconds": 0.015000000000327418
+        }
+      ],
+      "body_seconds": 111.4369999999999,
+      "actual_constructed_calls": {
+        "base_neural_fit_calls": 1,
+        "coefficient_stage_calls": 2
+      },
+      "scientific_fits": 0,
+      "runtime": {
+        "python": "3.12.5",
+        "torch": "2.6.0+cu124",
+        "numpy": "2.4.6",
+        "threads": 1,
+        "device": "CPU invented8dim12block"
+      },
+      "scope": "Only NEW fullGram/implicitgradient/state/fit/calibration/reload contracts; no scientific data, actual weights or server"
+    },
+    "final_affected": {
+      "schema": "virtualst.native_joint_operator.constructed_checks.v001",
+      "recorded_utc": "2026-10-19T09:38:48.321013+00:00",
+      "status": "PASS",
+      "methods_executed": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "rows": [
+        {
+          "id": "test_joint_model.TestJointModel.test_deletion_recomputes_entire_joint_code_and_retains_theta_B_ancestry",
+          "status": "PASS",
+          "seconds": 2.842999999999847
+        },
+        {
+          "id": "test_joint_model.TestJointModel.test_predictor_decomposition_full_gene_chain_owned_state_and_zero_pruning_query",
+          "status": "PASS",
+          "seconds": 8.92200000000048
+        },
+        {
+          "id": "test_joint_model.TestJointModel.test_predictor_decomposition_full_gene_chain_owned_state_and_zero_pruning_readout",
+          "status": "PASS",
+          "seconds": 8.75
+        },
+        {
+          "id": "test_joint_model.TestJointModel.test_predictor_decomposition_full_gene_chain_owned_state_and_zero_pruning_direct",
+          "status": "PASS",
+          "seconds": 6.640999999999622
+        },
+        {
+          "id": "test_joint_model.TestJointModel.test_whole_patient_block_empty_gene_keeps_full_patient_denominator",
+          "status": "PASS",
+          "seconds": 1.9220000000004802
+        },
+        {
+          "id": "test_operator.JointOperatorTests.test_complete_ancestry_two_pass_deletion_and_reference_graph_replay",
+          "status": "PASS",
+          "seconds": 2.342999999999847
+        },
+        {
+          "id": "test_operator.JointOperatorTests.test_non_spd_or_deadline_rejects_without_zero_fallback",
+          "status": "PASS",
+          "seconds": 0.01599999999962165
+        },
+        {
+          "id": "test_fit.JointFitTests.test_all_model_dense_block_gradient_matches_streamed_all_modes",
+          "status": "PASS",
+          "seconds": 3.516000000000531
+        },
+        {
+          "id": "test_fit.JointFitTests.test_complete_fit_excludes_C_and_exports_exact_fresh_H",
+          "status": "PASS",
+          "seconds": 28.764999999999418
+        },
+        {
+          "id": "test_fit.JointFitTests.test_interrupted_moment_solve_adjoint_and_reference_work_is_retained",
+          "status": "PASS",
+          "seconds": 1.469000000000051
+        }
+      ],
+      "body_seconds": 65.26599999999962,
+      "actual_constructed_calls": {
+        "base_neural_fit_calls": 1,
+        "coefficient_stage_calls": 1
+      },
+      "scientific_fits": 0,
+      "runtime": {
+        "python": "3.12.5",
+        "torch": "2.6.0+cu124",
+        "numpy": "2.4.6",
+        "threads": 1,
+        "device": "CPU invented8dim12block"
+      },
+      "scope": "Only NEW fullGram/implicitgradient/state/fit/calibration/reload contracts; no scientific data, actual weights or server"
+    },
+    "execution": {
+      "run": "affected02",
+      "exit_code": 0,
+      "outer_seconds": 73.4369999999999,
+      "source_files": 15,
+      "source_unchanged": true,
+      "helper_receipts": [
+        {
+          "path": "knowledge/research_hub_20261016/native_joint_operator_v001/operator_completion.json",
+          "bytes": 8147,
+          "sha256": "c7d55daf96fe813820556f7be7f2b022e6b29a34434b40308143e61cea470b8c"
+        },
+        {
+          "path": "knowledge/research_hub_20261016/native_joint_operator_v001/model_completion.json",
+          "bytes": 7893,
+          "sha256": "eabe32ba568386973de74d6cd96dad10003bbd7091236b67f4eeefd3f3fdbb29"
+        },
+        {
+          "path": "knowledge/research_hub_20261016/native_joint_operator_v001/persistence_completion.json",
+          "bytes": 4054,
+          "sha256": "1bcfc0de5adaecb357a82850793956ccf8c0176800fb5bf7d168575eb853d2f6"
+        }
+      ],
+      "frozen_authorities": [
+        {
+          "authority": {
+            "path": "knowledge/research_hub_20261016/native_query_v001/source_intake_v001.json",
+            "bytes": 6871,
+            "sha256": "25c1dc7eaba0ad214ba4c86117bd2d578ed45c329de0a002986fb9d54bf153bf"
+          },
+          "matched": 14
+        },
+        {
+          "authority": {
+            "path": "knowledge/research_hub_20261016/native_relation_v001/source_intake_v001.json",
+            "bytes": 6928,
+            "sha256": "61c90a2e696b74f53e35b72478a70443e919d5c670e116fd09f680ecb5bb2182"
+          },
+          "matched": 22
+        },
+        {
+          "authority": {
+            "path": "knowledge/research_hub_20261016/native_relation_v002/source_intake_v001.json",
+            "bytes": 15328,
+            "sha256": "8001351946d4de683b305fd654c47f9b72fcc01b5c2670536daa782f0eb8056b"
+          },
+          "matched": 31
+        },
+        {
+          "authority": {
+            "path": "work/research_hub_20261016/native_transfer_server_v001/run01/prepared_card.json",
+            "bytes": 61079,
+            "sha256": "72eb3454eacd4172545c474f3457de45f440b2ce11871d99ca717535146dd3e5"
+          },
+          "matched": 245
+        },
+        {
+          "authority": {
+            "path": "knowledge/research_hub_20261016/native_envelope_v001/source_intake_v001.json",
+            "bytes": 23751,
+            "sha256": "38d0f4bcb09b9169ac0b2c574a0fa7e28a65df858867d5e1cc3e1862f85c4629"
+          },
+          "matched": 14
+        }
+      ],
+      "scientific_fits": 0,
+      "actual_data_or_weights": false,
+      "server": false
+    },
+    "inherited_pass_count": 28,
+    "final_affected_methods": 10,
+    "distinct_consolidated_contracts": 38,
+    "coverage": "All-mode complete neural gradient versus independent dense block system, fullGram/Schur/implicit/reference derivatives, live null/common initialization, strict B ancestry/deletions, direct/emptyC/incomplete modes, actual3stepfit/calibration/export/bit-exact new-H same/freshprocess reload, preflight/source/axes/flags and ownership boundaries.",
+    "reuse": "28 prior PASS methods not rerun; unchanged numerical/persistence computations and unaffected boundaries reused. Final10 specifically cover6initial failures/errors, matrix-gradient and complete pipeline after repair, backend failure accounting and new outer accounting contract. This is38distinct consolidated coverage, not38final-method executions.",
+    "run_pins": [
+      {
+        "path": "work/research_hub_20261016/native_joint_operator_v001/integrated01/checks.json",
+        "bytes": 7880,
+        "sha256": "08777b220208d365c1dd71d57b69313f5a20876d005acf91e613e0a8f07c4650"
+      },
+      {
+        "path": "work/research_hub_20261016/native_joint_operator_v001/integrated01/execution.json",
+        "bytes": 2331,
+        "sha256": "d8facf5b43168e284770a82fff06caf60d75e4414bef06cff4aad4d682cc7f52"
+      },
+      {
+        "path": "work/research_hub_20261016/native_joint_operator_v001/integrated01/source_before.json",
+        "bytes": 2739,
+        "sha256": "bb87fb7b354e6f10743af90edcca92d86b32437d0b4e8966ff8ec47d97ee5680"
+      },
+      {
+        "path": "work/research_hub_20261016/native_joint_operator_v001/integrated01/stderr.txt",
+        "bytes": 15439,
+        "sha256": "c219a0ac1ff1f322418fd921bb0d3459791b52c39f46285991d7d79adc2324b0"
+      },
+      {
+        "path": "work/research_hub_20261016/native_joint_operator_v001/affected02/checks.json",
+        "bytes": 2609,
+        "sha256": "b859991bfac21632ba12e754bd924f4eecd2c6d858fd886ee604f45c99fba136"
+      },
+      {
+        "path": "work/research_hub_20261016/native_joint_operator_v001/affected02/execution.json",
+        "bytes": 2328,
+        "sha256": "4afc59d701504e5db28423bc227eacf65cafc4edbc3eb7b427bc65a38d56a17a"
+      },
+      {
+        "path": "work/research_hub_20261016/native_joint_operator_v001/affected02/source_before.json",
+        "bytes": 2739,
+        "sha256": "6203c8cd54c1a26c65ef0cdd548b3a68bf7455aca259176532a90e2f899f5bc1"
+      },
+      {
+        "path": "work/research_hub_20261016/native_joint_operator_v001/affected02/stderr.txt",
+        "bytes": 1884,
+        "sha256": "808b3cd57483a8436e1e0f6f871bdbf5629bfdc42b0ba2f8bedfd7e97bd1ded2"
+      }
+    ]
+  },
+  "initial_failure_preserved": true,
+  "initial_source_snapshot": "work/research_hub_20261016/native_joint_operator_v001/pre_affected02",
+  "repairs": [
+    {
+      "issue": "Uncached five-image-input ancestry used raw tensor SHA instead of encoder dtype/shape/bytes digest",
+      "change": "Use identical immutable encoder digest on cache and uncached paths; no ancestry guard weakened",
+      "scope": "moments.py"
+    },
+    {
+      "issue": "Empty coefficients are equal after fill even when copies are independent",
+      "change": "Resize/fill returned empty array and verify predictor shape/size unchanged; nonempty value-mutation test retained",
+      "scope": "test_joint_model.py test reference only"
+    },
+    {
+      "issue": "Interrupted factor/backsolve/VJP work omitted from enclosing cost reports",
+      "change": "Distinct primitive attempted/returned counters, partial error.costs and outer attempted/returned/failed calls preserved",
+      "scope": "operator.py/training.py and affected failure tests"
+    },
+    {
+      "issue": "Residual cache policy needed explicit matrix-count convention",
+      "change": "Document fullB local-cache check and actual selectedS local-normal/Schur/fullblock checks; no numerical solve/gradient/threshold changed",
+      "scope": "source contract clarification"
+    }
+  ],
+  "runtime": {
+    "new_constructed_base_fit_calls": 2,
+    "new_coefficient_stage_calls": 3,
+    "nested_linear_solve_total": "UNKNOWN_ACROSS_ALL_FIXTURE_CALLS; per-fit/source counters explicit",
+    "scientific_fits": 0,
+    "actual_data_or_base_weights": false,
+    "server": false,
+    "credential_file_reads": 0,
+    "total_check_body_seconds": 176.70299999999952,
+    "total_check_outer_seconds": 193.1239999999998
+  },
+  "implementation_qualifications": [
+    "Resident fullP*G*D*D moments/factors; no gene-stream memory implementation claim",
+    "New-H requested genes retain full-panel arithmetic then selection where implemented; no unmeasured gene-stream speed claim",
+    "Numeric SPD/residual checks and exact saved-float calibration safety do not establish new-patient gain, an optimum or causal/cell truth",
+    "One-operator sharing can lose patient heterogeneity; bounded coordinates can saturate; finiteB/C, source/mask/capture shift and hidden scale remain",
+    "FullF independent same-probe direct and same-statistics output-only implemented; additional direct-regression/fixed-extra-read explanation controls remain UNIMPLEMENTED",
+    "All prior adverse scientific results and adaptive same8HER2ST status preserved; no independent confirmation or finalmainline"
+  ],
+  "scientific_queue": [],
+  "next": "Implement the already-defined simpler joint-regression/fixed-extra-read explanation controls in a NEW disjoint package preserving this frozen source, then consolidate grouped real-study/resource readiness. No automatic scientific invocation."
+}

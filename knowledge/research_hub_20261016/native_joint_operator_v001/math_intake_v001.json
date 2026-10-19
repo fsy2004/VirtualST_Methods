@@ -1,0 +1,59 @@
+{
+  "schema": "virtualst.native_joint_operator.root_math_intake.v001",
+  "created_utc": "2026-10-19T09:08:41.231319+00:00",
+  "owner": "01a15346-2bc1-75f3-a2e9-e231ec73c5ec",
+  "status": "ACCEPTED_COMPLETE_INTERNAL_CONSTRUCTION_NEW_SOURCE_IN_PROGRESS_NO_REAL_RELEASE",
+  "packet_pins": [
+    {
+      "path": "knowledge/research_hub_20261016/native_envelope_v001/paradigm_native_inference_construction_v002.md",
+      "bytes": 51958,
+      "sha256": "4aeb6463a941818fda691afe36402e86583656300bea2453010690519b1862ff"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_envelope_v001/paradigm_native_inference_construction_v002.json",
+      "bytes": 28973,
+      "sha256": "a6bfe78e99edef2c4fb0686cb2fda16d251d28b98ddb0771e4b1d70bba653d57"
+    }
+  ],
+  "input_pins_verified": 18,
+  "root_read_depth": "MDsections1-14 read in bounded construction/final ranges; final revisedfullGram/Schur/adjoint/invariance and cancellation sections checked; finalJSON FULL read. Initial construction during helper drafting was not treated immutable until final pin check.",
+  "root_algebra": [
+    "Eliminate localv fromlambda beta+tau(beta-averagev)=0 toobtainA=lambdaI+sumomega*tau*K^-1G",
+    "BlockSPD normalmatrixanduniqueinneroptimum checked;positive ridge remainsfinite numericalrecipe not certifiedfloatbound",
+    "Implicitdc=omega*u,dG=-omega*sym(u*vT) followsfromsymmetricblockadjoint;centeredfullGramVJP yields2Sx/n+ty/n",
+    "Complementarycoverage5/7vs5/11 anddiagonalaliascrosscovexamples checkedanalytically;notrealresults",
+    "Orthogonalpenaltyequivariance isinneronly;generalscalingchangesridge andhiddenqueryscale remainsunidentified",
+    "Rootantisymmetricoutputlaw isrestricted/local andnotafullPMRIno-learning theorem;actualB2onebranch/directwarmupcanrescue"
+  ],
+  "implementation_contract": {
+    "path": "coordination/research_hub_20261016/NATIVE_JOINT_OPERATOR_SOURCE_SLICE_v001.md",
+    "bytes": 11131,
+    "sha256": "f274365557a549fb4c5dab1efdadfd93793e52007d8cadcc613613bac689578e"
+  },
+  "initial_root_sources": [
+    {
+      "path": "src/virtualst/native_joint_operator_v001/__init__.py",
+      "bytes": 82,
+      "sha256": "1a67c5c26a0b0866a6a4e313fe3008f2b30b0f0dfc809e7adce70588c1944415"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/contracts.py",
+      "bytes": 7901,
+      "sha256": "c2081dd0e46652b4944d48add2275a2134e91360465889f05974469ccfd83a12"
+    }
+  ],
+  "critical_helper_allstop": true,
+  "source_status": "ROOT contracts drafted; remaining NEWsource UNWRITTEN/UNEXECUTED",
+  "comparisons": {
+    "required_primary": "IndependentfullFsameboundedproductprobe direct/commonBpanel/nativeunits",
+    "required_mechanism": "Independent same-statistics output-only jointinduction",
+    "preserved_alternative": "FrozenpatientbankPMRI-RRE",
+    "additional_explanation_controls": "Jointoperatordirectregression/fixedextraread aredefinedinmath andremainUNIMPLEMENTED pendingconsolidation;donotclaimthemareexecuted"
+  },
+  "source_imports": 0,
+  "tests": 0,
+  "fits": 0,
+  "scientific_fits": 0,
+  "actual_queue": [],
+  "final_mainline_selected": false
+}

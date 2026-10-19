@@ -1,0 +1,107 @@
+{
+  "schema": "virtualst.native_joint_operator.operator_completion.v001",
+  "recorded_utc": "2026-10-19T09:21:27Z",
+  "helper": "/root/envelope_replay_readonly",
+  "owner": "01a15346-2bc1-75f3-a2e9-e231ec73c5ec",
+  "status": "SOURCE_COMPLETE_EXPLICIT_ALLSTOP_UNEXECUTED",
+  "allstop": true,
+  "scope": "NEW moments, joint Schur operator, exact real-arithmetic adjoint implementation and unexecuted constructed tests only",
+  "pins": [
+    {
+      "path": "src/virtualst/native_joint_operator_v001/moments.py",
+      "bytes": 23024,
+      "sha256": "eadc93c77e62ffd6127617aee12f6b8dbcff272fb8f3a8c25aabfc3b77738ecd"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/operator.py",
+      "bytes": 13467,
+      "sha256": "562371b455788e2a23202c55679a0061f89ca3bb2b5e445ceb0bc753ade1a03e"
+    },
+    {
+      "path": "tests/native_joint_operator_v001/test_operator.py",
+      "bytes": 11905,
+      "sha256": "50128e63c053e275e06cd4b7615d78b3bf61221b1ced29252c3149e21e25587d"
+    }
+  ],
+  "interfaces": {
+    "compile_contrast_moments": "(model,cases,preprocessing,caches=None,*,deadline=inf,excluded_supports=None) -> ContrastMoments",
+    "excluded_supports": "Optional mapping case_id -> ordered list/tuple of ORIGINAL support IDs. Exact original full-B input ancestry is checked first. Only the effective observed mask is then reduced. Full original patient axis remains fixed; exclusion metadata is canonical original-support order.",
+    "ContrastMoments": {
+      "patient_ids": "Ordered tuple of all original B patients, sorted; unchanged by exclusions",
+      "gene_ids": "Ordered tuple equal to model/preprocessing gene axis",
+      "model_identity": "Exact fitted prediction-state SHA256",
+      "operator_gram": "Owned accessor: CPU float64[P,G,D,D], exactly symmetric full Gram",
+      "cross": "Owned accessor: CPU float64[P,G,D]",
+      "mean_z": "Owned accessor: CPU float64[P,G,D]",
+      "mean_y": "Owned accessor: CPU float64[P,G]",
+      "n": "Owned accessor: CPU int64[P,G], actual effective observed support counts",
+      "available": "Owned accessor: CPU bool[P,G], exactly n>=2",
+      "dimension": "D",
+      "metadata": "Owned plain JSON: preprocessing identity, original case/probe/effective-mask ancestry, exclusions, constant flags, centering, storage and costs",
+      "costs": "Owned costs dictionary",
+      "identity": "Stable binding of values/anchors/axes/model and scientific ancestry; runtime costs/seconds excluded",
+      "validate": "Rejects altered tensor state or bound model versions/flags/prediction identity"
+    },
+    "solve_joint": "(moments,reference_ids,*,config,deadline=inf) -> JointSolveState; nonempty declared ordered references; omega=1/len(reference_ids) includes unavailable patients",
+    "JointSolveState": {
+      "beta": "Validated owned CPU float64[G,D] accessor",
+      "local_v": "Validated owned CPU float64[P_selected,G,D] accessor in reference_ids order",
+      "K_cholesky": "Validated owned CPU float64[P_selected,G,D,D] accessor",
+      "A_cholesky": "Validated owned CPU float64[G,D,D] accessor",
+      "schur_matrix": "Validated owned CPU float64[G,D,D] accessor",
+      "rhs": "Validated owned CPU float64[G,D] accessor",
+      "patient_ids": "Full input moment patient axis",
+      "reference_ids": "Selected ordered reference subset",
+      "gene_ids": "Full input gene axis",
+      "model_identity": "Input moment model identity",
+      "moments_identity": "Exact full input moment binding",
+      "identity": "Stable input/value/factor/config/numerical-policy binding; runtime costs excluded",
+      "report": "Owned numerical residual report; includes primal costs and accumulated adjoint_costs",
+      "costs": "Owned merged primal and accumulated adjoint work counters",
+      "adjoint_costs": "Owned cumulative attempted/completed adjoint and A/K backsolve counters"
+    },
+    "joint_adjoint": "(state,beta_adjoint[G,D],*,deadline=inf) -> (gram_adjoint[P_full,G,D,D],cross_adjoint[P_full,G,D]); CPU64 owned tuple; excluded patients remain exact zero",
+    "contrast_vjp": "(moments,patient_id,z[N,D],counts[N,G],observed[N,G],gram_adjoint[P_full,G,D,D],cross_adjoint[P_full,G,D]) -> detached owned CPU64[N,D] Eq10 gradient values",
+    "reference_vjp": "(model,cases,preprocessing,moments,gram_adjoint,cross_adjoint,caches=None,*,deadline=inf) -> {status,moments_identity,costs}; regenerates live probe graphs and backpropagates once per case"
+  },
+  "math_and_numerical_contracts": [
+    "Two same-state no-grad probe passes; first-observed anchor plus offset mean; all cases of a patient combine by gene-specific actual observed masks",
+    "Missing entries gathered away before arithmetic. n<2 yields exact zero G/c. Constant observed counts retain G. A zero cross value never Boolean-masks its derivative",
+    "Full D-by-D Gram with fixed half-M plus half-M-transpose roundoff symmetrization; no diagonal approximation",
+    "Positive lambda/tau Schur solve uses CPU64 Cholesky and solves only, without explicit inverse, jitter or eigenspace truncation",
+    "Local K factors/J/h are cached over full input P for reuse across leave-query solves; cache tied to stable moments identity, tau and array digest; stale model state invalidates the moments before cache access",
+    "Schur, selected local normal and full block normal residuals use the fixed declared 1024*eps*(1+D*(S+1)) numerical acceptance law; cache local solve checks use the full input P bound",
+    "Failures raise and never become an unlabelled zero operator; partial reference gradients must be discarded by the ROOT trainer transaction",
+    "Eq9 G/c adjoints retain full input P axis and symmetric off-diagonal contributions. Eq10 uses saved stable anchors/offsets and live model.probe replay; no project graph is detached without its reference VJP restoration",
+    "Execution flags are part of the process-local model-version binding and are never toggled by these functions",
+    "Runtime costs are reported separately from stable identities so a repeated canonical compile can retain identity despite elapsed time or factor-cache-hit differences"
+  ],
+  "storage_and_cost_limits": {
+    "storage": "RESIDENT_FULL_P_G_D_D; full-P local factor cache plus selected solve state; no gene-streamed memory claim",
+    "tensor_bound": "64*1024**2 elements per owned tensor; D bounded to192",
+    "reported_work": "Actual probe passes/supports/materialized CPU bytes; target alignment and original hashing; full-Gram/cross coordinate products; resident tensor bytes; K/A factorizations and RHS backsolves; normal residual work; adjoint solves; reference backward and gradient bytes; elapsed time",
+    "peak_rss": "UNMEASURED",
+    "certificate": "NUMERICAL_RESIDUAL_ACCEPTED only; strict=false, rigorous_float_certificate=false; no neural optimum or scientific efficacy claim"
+  },
+  "draft_test_methods": [
+    "test_schur_matches_independent_block_spd_and_owns_outputs",
+    "test_complementary_full_gram_coverage_and_diagonal_descriptor_alias",
+    "test_implicit_adjoint_matches_dense_autograd_with_full_input_axis",
+    "test_unavailable_and_constant_counts_keep_fixed_patient_denominator",
+    "test_centered_full_gram_vjp_mixed_masks_and_zero_cross_stays_live",
+    "test_complete_ancestry_two_pass_deletion_and_reference_graph_replay",
+    "test_non_spd_or_deadline_rejects_without_zero_fallback"
+  ],
+  "test_inputs": "Pure tensors plus ROOT joint_fixture invented H/case reexports and the immutable native_relation_v002 preprocessing. ProbeOnly is a parameter-tensor seam, not a new image backbone.",
+  "validation_performed": "Source reading, mathematical reconciliation, static text inspection, file-size and SHA256 reads only",
+  "project_source_imports": 0,
+  "compilations": 0,
+  "tests_run": 0,
+  "fits": 0,
+  "scientific_fits": 0,
+  "actual_data_or_encoder_weights": false,
+  "server_or_credentials": false,
+  "new_agents": 0,
+  "old_source_or_canonical_or_git_writes": false,
+  "pending": "ROOT independent source intake and finite targeted constructed execution after every source writer ALLSTOP. No runtime correctness or efficacy asserted by this receipt."
+}

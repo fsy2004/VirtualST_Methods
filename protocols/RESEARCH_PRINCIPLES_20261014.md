@@ -102,3 +102,6 @@ state, useful change and losing regimes before preparing the next scientific car
 This is a work-priority correction, not a new approval stage. Current real-run
 queue is empty; all old source/cards/results stay frozen. Final mainline and
 material direction/resources remain user-owned. Keep the same sole PLAN.
+
+
+D266 /2026-10-18 direct user reiterates continuous advancement until the complete method and paradigm are constructed, then validation. Prioritize complete internal mechanisms and repairs; ordinary implementation proceeds continuously. Necessary targeted mathematical/computational checks resolve specific questions; avoid per-version real experiments.

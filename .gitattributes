@@ -524,3 +524,12 @@ tools/research_hub_20261016/verify_native_psd_v002.py -text
 tools/research_hub_20261016/verify_native_psd_v003.py -text
 tests/research_hub_20261016/native_psd_verifier_v002/** -text
 tests/research_hub_20261016/native_psd_verifier_v003/** -text
+
+# D270 preserve exact envelope and joint-operator source/test checkpoint bytes.
+src/virtualst/native_envelope_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+tests/native_envelope_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+src/virtualst/native_joint_operator_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+tests/native_joint_operator_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Keep executed unittest-conversion bytes, including its indented empty lines.
+tests/native_joint_operator_v001/test_joint_model.py -text whitespace=-blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

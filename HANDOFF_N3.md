@@ -1,45 +1,29 @@
-# D265 / HUB V016 current handoff
+# D270 / V017 current joint-operator computation and continued consolidation
 
-Sole scientific repository C:/Users/fsy/Desktop/VirtualST_Methods; sole hub
-01a14e5a-806a-75e2-b222-fb7e2a82407c. D262 transfer is complete; predecessor V015
-permanently STOPPED. Historical transfer authority manifests/continuation_20261018_hub_v015.json;
-previous long handoff is recoverable at local commit75cc431 and pre_D263_hub016.
-No compaction is inferred from this record and no successor is requested.
+Sole scientific repo C:/Users/fsy/Desktop/VirtualST_Methods. Sole hubV017 01a15346-2bc1-75f3-a2e9-e231ec73c5ec; predecessorV016 permanently ALLshared/index/Git/server/source STOP. FinalactualIDACK accepted via manifests/continuation_20261019_hub_v016.json; reading this record is NOT a new compaction event. No clone/worktree/project/automation/globalmemory. Chinese conversation, English artifacts. Routine6.1-sol/ultra, criticalinnovation6-astra/ultra, nofallback/runtimeattestation.
 
-Chinese conversation; English records. Routine gpt-6.1-sol/ultra, key innovation
-gpt-6-astra/ultra only; no fallback/hidden runtime assertion. D253 sustained internal
-construction and grouped later real validation remain. Finalmainline/material choices
-are user-owned. One PLAN11.2; full mandate/PLAN recovery rules remain unchanged.
+## User objective and current scientific boundary
 
-D265 / 2026-10-18T10:24:06.394038+00:00: FULL PMRI reference-usev006 MD/JSON/root mathematical intake accepted;2packet+14input pins matched. Complete frozen B/C dictionary, H-only morphology basis, native Gram/alignment operator, convex patient/deletion safety envelope, canonical gain objective, feasible-ray repair/weak-dual bounds and joint deployment contract. ROOT empty-scenario collapse counterexample repaired; finite calibration safety does not establish new-patient benefit. UNIMPLEMENTED/UNMEASURED;0newfits/checks/server. Intake knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_root_intake_v006.json. All helpers STOPPED; actualqueueEMPTY.
+Continue complete algorithm/model/paradigm construction before GROUPED realvalidation; latest human supplied newrentedserver credentials in SAME existingfile, UNREAD/unconnected this hub. CellOracle/SCENIC is innovation-level analogy, not permission to change H&E→native expectedOBSERVEDcapturedexpression intoKO/OE/causalGRN. Finalmainline/materialchoices user-owned; ordinarysource/necessarychecks/privateinspectedtextsync authorized, noordinaryhumanstagegate.
 
-Next: use knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_root_intake_v006.json and FULL v006 packet to specify one NEW composed source slice.
-Core interfaces are fit_dictionary(B), compile_reference_scenarios, fit_h_basis(B_H),
-calibrate_reference_use(C), finalizer and H-only prediction. Keep B/C lineage and
-the calibrated dictionary identical; patient/assay/panel/support axes explicit.
-Strict certificate implementation, finite solver uncertainty and projection/read
-costs are actual obligations. This method is not yet implemented or validated.
+## Actual completion and exact source
 
-Base native_relation_v002 is COMPLETE/FROZEN at computational level, intake
-knowledge/research_hub_20261016/native_relation_v002/source_intake_v001.json:
-22NEW methods PASS, body48.109s/outer62.922s,31source/test/dependency pins,
-allmode full gradients, exact null/live tangent,1/1/1query/finalizer/newH reload.
-Fake CPU8dim12block only; no actualbase/data/server/efficacy. Old query14/relation22/
-executed245pins remain. Source/helper receipts and local logs are exact indexed evidence.
+D268 native_envelope_v001 computationalrepair COMPLETE: canonical requires_grad preserved across compile/C/reload;31consolidated contracts(7reexecuted+24inherited),0science. Intake knowledge/research_hub_20261016/native_envelope_v001/source_intake_v001.json. Source32closure/14src-test immutable.
 
-All internal helpers STOPPED. METHODV01501a14d5b-d9f9-77d1-b009-1565ef7d96b0 frozenstandby;
-LITV00401a14d2c-e1d0-7891-8e1d-c8eb429ae6fe completeSTOP. No old handle reuse assumed.
-Joint fullstack review D263 root15/app5 COMPLETE; next20/10. D254 skills COMPLETE.
+D269 FULL PMRI-JCO math sealed native_envelope_v001/paradigm_native_inference_construction_v002.md/json. ROOTintake native_joint_operator_v001/math_intake_v001.json verifies2packet/18inputs. Native descriptor z=[tanhlocal,tanhlocal²,tanhlocal*tanhcontext],D=3r; common direct probe-adapter ALL modes. Patient/gene centered fullG=E[xxT],c=E[x(Y-b)]. Jointmin sum_pomega[vTGv-2cTv+tau||v-beta||²]+lambda||beta||². K=G+tauI,J=tauK^-1G,h=tauK^-1c,A=lambdaI+sumomegaJ,b=sumomegah,beta=A^-1b. v=K^-1(c+tau beta). Adjoint a=A^-1t,u=tauK^-1a,dc=omegau,dG=-omega sym(uvT); referenceVJP=(2dG*x+dc*(Y-b))/n. Nonzero branchreadout, rawcounts not in-sample residualcompiler, wholequerypatient statisticsexclusion; sharedtheta/PP are NOT OOF.
 
-Frozen science: latest NativeTransfer-2.6673857767%, PSD-19.8058183886%, fusion-7.8469795431%;
-native micros mixed and old4stepBP lower absolute MSE all4. Same8adaptiveHER2ST,
-recent16invocations/lifetimeUNKNOWN;0independentconfirmation/finecelltruth/finalmainline.
-No retry/rank/seed/cap rescue; ACTUAL RUN QUEUE EMPTY. CCCT separate alternative.
+Current NEW package src/virtualst/native_joint_operator_v001 exact10files: __init__/contracts/moments/operator/model/training/dictionary/basis/calibration/persistence. Contracts config width32/heads4/probe8/code16/seed0/query/ridge.1/pooling1 defaults; constructed8/2/2/4/37. Immutable base v002 preprocessing (fiveinputancestry, no oldgenegroup). Resident[P,G,D,D] moments, fullPcacheK/J/h, no gene-streammemoryclaim. Model32image/64heads, CPU64solves/mixtures; phi(asinh(beta/cB))-phi0 producesonecode[1,G,R]; typedoperatorIDs joint_native_contrast distinctfromBpatientancestry. B-onlypanel/scale/model/operator/basis/scenarios; C fits[K,1,G]coefs only, allC Hforwards beforetargetarithmetic; everyfinitepatient/gene/scenario riskconstraint + strictsavedfloatrescore. FullF independentlytrainedsameprobe direct andsame-statistics output-only implemented. LowF<3explicitfullFdirect, no usableC explicitBdirect aftercompletefinalization. NoCrefit. Actualcompletefit uses1/1/1steps,wdecay0,base55s/envelope150s,solver8x8/ridge.1/K1; theseareconstructed-only,notrealcard settings.
 
-Git: latest verified source local checkpoint75cc431, receipt work/research_hub_20261016/
-native_relation_v002/local_checkpoint_v001.json (33raw staged+commit and31dependency
-blob comparisons). Private sync v036 status is recorded in its actual receipt; authoritative live
-tip/status is Git/API/receipt. Scope core.autocrlf=false and raw blob SHA comparisons;
-preserve CRLF bytes with cr-at-eol check, never normalize executed sources. Raw data,
-weights, papers, credentials and reconstructible work stay outside Git. No new repo,
-worktree, global memory or automation. Existing sidebar section/membership unchanged.
+source_intake_v001.json accepts38consolidatedcontracts: initialintegrated01=37methods31PASS/1FAIL/5ERROR, affected02=10PASS;28unchangedPASS inherited. work/research_hub_20261016/native_joint_operator_v001/{integrated01,affected02} preservechecks/execution/stderr/source_before. Initial15files+3receipts preserved pre_affected02/. Uncachedimagehashencoding, emptycoefownershiptest and partialfailedworkledger repaired. Numericalsolver/gradientunchanged. Actualallmodel3mode fullgradient vsindependentdenseblock, fullGram/Schur/implicitVJP,3stepfit→Cstrict→export→same/freshprocessnewH BITEXACT passed.2inventedbasefits/3coeffcalls across2sets,0science/actualweights/server. No oldsuite rerun. Old14/22/31/245 authority entries+envelope14finalsrc-test MATCH. Sourceintake pins actual36importclosure and15newsrc-test; source/testwritersALLSTOP.
+
+## Deployment and next work
+
+New Honlypredictor storesselectedimage/heads,code[1,G,R],Bbasis,coefs+plainIDs/hashes. NoG/c/beta/v/rawRNA/images/Carrays/scenarios/optimizer. Newplain metadata.json/state.npz preflightsource/exactstate BEFOREfactory; head-only restore preservesfrozenprefix. Canonicalflags/compiledweights/inputancestry checked; intermediatefailure nevercompletedzero. FullGnumericforward beforegene selection retained whereimplemented; noinventedgenestream speed.
+
+NEXT is ordinary continuousconsolidation: implement mathematicallydefined simpler JOINT-OPERATOR DIRECT REGRESSION and FIXED-EXTRA-READ DIRECT controls in a NEW disjoint package without editing acceptedJCO/envelope. Native reg f=max(0,d+zTbeta),boundarygrad0; samecurrentstateepisode/B-C machinery and honestindependentfit. Fixedextra usesfittedgeneconstantimagequery independentofmolecularreference; trainwithfullF/commonBpanel toseparate extraimagecompute. Their exact wrapper/stateinterface stillneedsconstruction; do not pretendtheyareimplemented. Preservecandidate/fullFdirect/output-only/patientbank alternatives andallwork accounting. Aftercompletecontrols/production feasibility, prepare onegrouped finiteprospectivecomparison and actualneededresources, no automaticperversionexperiment.
+
+## Ownership/resources/Git/limits
+
+All3NEWsourcehelpers andreadonlyreviewers explicitALLSTOP; originalreceipts+twoNEWrepairreceipts pinned in intake. Old app METHODV01501a14d5b-d9f9-77d1-b009-1565ef7d96b0 frozenstandby/LITV00401a14d2c-e1d0-7891-8e1d-c8eb429ae6fe COMPLETESTOP remainfrozen; nooldqueues. ROOT ownssolecanonical/index/Git; freshhelpers onlydisjointscopes asneeded. Root16/review15/next20;APP6/review5/next10, noduereview. Same50itemcustomsidebar registration, no newappconversation created thisrun.
+
+LiveHEAD lastchecked89a56ac64a8c5ebb4660718bd0ab0cabd869a66f/main; ghLIVEverified fsy2004/VirtualST_Methods ownedPRIVATE/originmain same89a56ac. AllcurrentD266-D270source/canonical UNCOMMITTED; preserve dirtyownership andRAWbytes. Eligibleprivatecheckpoint afterfinaldiff/staged/sensitive/rawblob checks; scopedcore.autocrlf=false, noforce/publicrelease/PR. workcontainsrawlogs/receipts/backupsnotforceadded. No server/installer/scientificqueue. Additional source methods/checkfits are NOT the16adaptiveREAL invocations. Same8HER2ST adaptive,0independentconfirmation/celltruth/finalmainline; all priornegativeoutcomes retained. OriginalSCENIC/CellOracle/R2D2 reading/depth/gaps are qualified, noexhaustivenoveltyclaim.

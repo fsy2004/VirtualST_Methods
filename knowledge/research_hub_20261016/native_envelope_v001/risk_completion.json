@@ -1,0 +1,89 @@
+{
+  "schema": "virtualst.native_envelope.risk_source_completion.v001",
+  "created_utc": "2026-10-18T12:27:24.0045475Z",
+  "owner": "/root/envelope_risk_v001",
+  "hub": "01a14e5a-806a-75e2-b222-fb7e2a82407c",
+  "authority": "D266 and NATIVE_ENVELOPE_SOURCE_SLICE_v001.md; complete mechanism before grouped real validation",
+  "requested_routing": "gpt-6.1-sol/ultra; no fallback or hidden runtime identity assertion",
+  "status": "COMPLETE_SOURCE_DRAFT_ALL_WRITES_IMPORTS_CHECKS_PROCESSES_STOPPED_UNEXECUTED",
+  "owned_source_pins": [
+    {
+      "path": "src/virtualst/native_envelope_v001/risk.py",
+      "bytes": 17198,
+      "sha256": "c10f2eacddc0b0cd5adefba238f88657177813ceef04cd92acc2ca0d2a3b72a6"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/certificate.py",
+      "bytes": 13909,
+      "sha256": "2b4c399c7f54ab3d5265d58daebbfd83828d62eab68d78d6653a0814497e2e8d"
+    },
+    {
+      "path": "tests/native_envelope_v001/test_risk_certificate.py",
+      "bytes": 9053,
+      "sha256": "fc35bf8f605207ca7c35e357520b99215f7a235736719f7ca02a63db97f5d7f2"
+    }
+  ],
+  "public_api": {
+    "risk.fit_coefficients": "fit_coefficients(cases, *, scale_squared, config, deadline=inf) -> CoefficientFit; owned .coefficients[K,P,G] and detached JSON .report; strict=False, strict_rescore_required=True",
+    "risk.build_gene_operators": "build_gene_operators(cases, gene_index, *, scale_squared, deadline=inf) -> GeneOperators with G[Q,S,D,D], b[Q,S,D], nonempty[Q], patient_n_obs and canonical_G/canonical_b",
+    "risk.project_capped_simplex": "project_capped_simplex(blocks[K,P]) -> owned projected blocks with exact stored row-sum roundoff guard",
+    "risk.weak_affine_lower_bound": "weak_affine_lower_bound(Q,c,x,*,K,P) -> numerical Eq12 diagnostic only",
+    "certificate.certify_coefficients": "certify_coefficients(cases, coefficients, *, scale_squared, ridge, deadline=inf) -> JSON report including strict/status/per_gene; no positive risk tolerance",
+    "certificate.repair_and_certify": "repair_and_certify(cases, coefficients, *, scale_squared, ridge, max_shrinks=8, deadline=inf) -> CertificateResult with owned .coefficients/.report; finite power-of-two shrinks then structural zero",
+    "invalid_inputs": "negative/nonfinite/substantively excessive coefficients reject with ValueError; exact row overshoot inside float acceptance tolerance returns strict=False EXACT_SIMPLEX_VIOLATION",
+    "deadlines": "TimeoutError propagates; final serialization/copy is followed by a deadline check; timeout never becomes a completed zero predictor"
+  },
+  "math_coverage": [
+    "Owned CalibrationCase snapshots, shared ordered axes, unique case IDs, patient-grouped observed-entry denominators over all cases and all genes; masked NaN targets excluded from arithmetic",
+    "Gene-streamed complete basis/reference cross-product Gram and residual alignment; no all-gene Gram collection; all usable C patients enter the canonical average including zero missing-gene contributions",
+    "Canonical average excess plus positive ridge objective; every nonempty patient/gene/scenario constraint; product of nonnegative capped reference simplices; never a minimax-excess objective",
+    "Finite projected quadratic inner search and nonnegative diminishing dual updates; Eq12 weak affine lower bound without Slater; Eq13 feasible-ray proposal; zero incumbent retained",
+    "MAX_STEPS, numerical failure and LB-above-UB are explicit uncertainty; binary64 PSD/dual/gap arithmetic has no rigorous outward rounding and is always NUMERICAL_DIAGNOSTIC",
+    "Strict certificate evaluates actual complete mix_native CPU64 outputs, then exact Fraction.from_float excess differences, common per-patient n_obs and scale, per-gene/scenario feasibility and canonical plus exact ridge-norm objective",
+    "Exact stored simplex row checks; zero structural certificate; finite shrink/recheck and zero fallback; all strict claims confined to listed fitting calibration patients and scenarios",
+    "Explicit bounded prototype output materialization during exact rescoring; no deployment/efficiency/scientific-efficacy claim"
+  ],
+  "draft_contract_tests": {
+    "unittest_methods": 7,
+    "executed": false,
+    "specific_questions": [
+      "Empty deletion scenario retains canonical optimum 1/(1+lambda) rather than minimax-zero degeneracy",
+      "Conflicting positive/negative patient residual laws force zero",
+      "Off-diagonal basis/reference Gram cross terms and all-case/all-gene patient denominator with missing genes",
+      "Weak affine lower bound and one-step MAX_STEPS with unresolved diagnostic gap/deadline",
+      "Exact stored simplex overshoot and arbitrarily small positive unsafe excess reject strict acceptance; zero repair and expired-time rejection",
+      "Actual float-forward cancellation differs from ideal Gram identity; exact original-entry certificate excludes masked NaN values",
+      "Capped projection and result coefficient/report accessors own detached values"
+    ]
+  },
+  "provenance_read": [
+    "AGENTS.md and live registry D266 owned scope; current STATE and PLAN D263-D266 frontier",
+    "FULL coordination/research_hub_20261016/NATIVE_ENVELOPE_SOURCE_SLICE_v001.md",
+    "FULL knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_construction_v006.md",
+    "FULL knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_root_intake_v006.json",
+    "Live ROOT contracts.CalibrationCase/SolverConfig/coefficient_array/mix_native/snapshot public APIs",
+    "scientific-brainstorming and engineering-workflow/executing-plans/research-engineering routing; no workflow stage added"
+  ],
+  "preserved_evidence": "Immutable PMRI v002 22/query38/relation31 and prior scientific source/results are reused as component evidence only; no old file was edited or rerun",
+  "actions": {
+    "source_text_writes": 2,
+    "test_text_writes": 1,
+    "receipt_writes": 1,
+    "source_imports": 0,
+    "compilation_or_syntax_execution": 0,
+    "tests_or_constructed_fits": 0,
+    "scientific_data_or_base_weights": 0,
+    "server_actions": 0,
+    "git_actions": 0,
+    "canonical_or_other_scope_writes": 0,
+    "subagents_or_app_messages": 0
+  },
+  "integration_limits": [
+    "ROOT alone imports/runs the finite unresolved-contract set after every source writer ALLSTOP; these test/source drafts have no execution evidence yet",
+    "ROOT must call repair_and_certify after fit_coefficients; no Fraction rescore is duplicated inside the optimizer",
+    "A repaired final coefficient hash and exact feasibility report supersede the proposed candidate for export; the old numerical optimizer gap does not automatically transfer after shrink",
+    "Strict certificate is calibration-only, does not certify optimizer optimality or new-patient benefit; complete trainer/dictionary/finalization identity remains ROOT's obligation",
+    "No actual source/data/baseweights/server study or per-version efficacy experiment is queued"
+  ],
+  "allstop": "All owned source/test/receipt writes, imports, compilations, tests, processes and tasks STOPPED after final receipt hash. No background process was launched. ROOT owns next integration."
+}

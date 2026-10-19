@@ -1,0 +1,577 @@
+{
+  "schema": "virtualst.native_envelope.root_source_intake.v001",
+  "created_utc": "2026-10-19T08:53:05.377338+00:00",
+  "owner": "01a15346-2bc1-75f3-a2e9-e231ec73c5ec",
+  "status": "COMPLETE_CONSTRUCTED_CONTRACT_COVERAGE_WITH_EXPLICIT_EVIDENCE_REUSE_NO_SCIENTIFIC_VALIDATION",
+  "source_closure": [
+    {
+      "path": "src/virtualst/native_relation_v002/__init__.py",
+      "bytes": 84,
+      "sha256": "9b381a95a20bde2eb5bb1b04be2844d167f47ce6b3f0e93b4e93b86395ce136f"
+    },
+    {
+      "path": "src/virtualst/native_relation_v002/contracts.py",
+      "bytes": 274,
+      "sha256": "bcab8c72cb6d8b61326f9034a5af5b7c67fcf6bd45f4d512660a8e99eba08110"
+    },
+    {
+      "path": "src/virtualst/native_relation_v002/model.py",
+      "bytes": 9832,
+      "sha256": "be83df562fd79f39a759293bdada26734eff483602757a042f94b3c8ae473856"
+    },
+    {
+      "path": "src/virtualst/native_relation_v002/preprocessing.py",
+      "bytes": 164,
+      "sha256": "4fe3fc252598b4b9d55e9791cd37584454c03e0943dafe04d446d59642efb08c"
+    },
+    {
+      "path": "src/virtualst/native_relation_v002/relations.py",
+      "bytes": 188,
+      "sha256": "580a83a9c8827ace9a17de16b555dd07aa9b297ea38dd66b191d7efb55b90163"
+    },
+    {
+      "path": "src/virtualst/native_relation_v002/training.py",
+      "bytes": 19836,
+      "sha256": "6a1a188f98ca4ffff34617caf75227b39e079b89e158d0a10fdc8ffcfa080f24"
+    },
+    {
+      "path": "src/virtualst/native_relation_v002/persistence.py",
+      "bytes": 21463,
+      "sha256": "b1ca5c294487529db8897868982e15d20f1c8e9b7280b857e1aa7dd62443cb79"
+    },
+    {
+      "path": "src/virtualst/native_relation_v001/__init__.py",
+      "bytes": 77,
+      "sha256": "024b3d9054390ce0879858b570757e20d5a90eb1512e65f8309894adcc95aa1f"
+    },
+    {
+      "path": "src/virtualst/native_relation_v001/contracts.py",
+      "bytes": 3646,
+      "sha256": "a7425599417c78023ae1abb637f7e953f8211c80e53ae8c20002482091a9418f"
+    },
+    {
+      "path": "src/virtualst/native_relation_v001/model.py",
+      "bytes": 26924,
+      "sha256": "4e8dbcaabaf6ed6c4c9c82ad9eee56e4b858f1624a65c603c0feb9e1c4c3b6ce"
+    },
+    {
+      "path": "src/virtualst/native_relation_v001/preprocessing.py",
+      "bytes": 8392,
+      "sha256": "3dac319fe5446f7ff8d4da9632ec9a7509cea63ed9a4c22296531ed50fd3c645"
+    },
+    {
+      "path": "src/virtualst/native_relation_v001/relations.py",
+      "bytes": 17058,
+      "sha256": "a999689ac89f78ce1ad2e830b412c11b00216d2ac5401c5ed8a6e225dce22ceb"
+    },
+    {
+      "path": "src/virtualst/native_relation_v001/training.py",
+      "bytes": 18633,
+      "sha256": "97534447343498e314c9aed19cf98d140e147050b9926cf67d91c535d044aff3"
+    },
+    {
+      "path": "src/virtualst/native_relation_v001/persistence.py",
+      "bytes": 19845,
+      "sha256": "ff3ca1de30baa792a324d27dc750b0bdbe2b508a2c1a3455f6503d42b92220b9"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/__init__.py",
+      "bytes": 78,
+      "sha256": "33171bb4cfca6110632ed29d66be2afaa79b0a05b5ca8ec894e6e6abcba3ed0f"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/contracts.py",
+      "bytes": 9299,
+      "sha256": "2485b83554674ccfff8af8de9c9fb82826d11aba457db565da9b9bd45f25523e"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/encoder.py",
+      "bytes": 12773,
+      "sha256": "f8cb87fc59e6ab007b5917b364709492f1f1176c47365fb2d2d2e0d5f7741345"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/losses.py",
+      "bytes": 5172,
+      "sha256": "2174c677494501686e848f1417d2c11d31d958170bfca12bfbbac308856b4b85"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/model.py",
+      "bytes": 22164,
+      "sha256": "a0883656b8f9d7d5eb8758d904a7915061fed4afee4b6d3a57df494bf47385a4"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/preprocessing.py",
+      "bytes": 17485,
+      "sha256": "13ea4ea35ad015b30b612afd722706c20ebe4a16854130d6dbeb80501c6b9307"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/training.py",
+      "bytes": 14370,
+      "sha256": "1c316d88a8d171c145e622a0f4c1fc4fcabdde641ebfa80315bc5b2ad2fcb6a8"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/persistence.py",
+      "bytes": 24802,
+      "sha256": "319a1f95c6aa5c5017314b0899a1d832221cecfbf84104dc916507cb4f876dc9"
+    },
+    {
+      "path": "src/virtualst/__init__.py",
+      "bytes": 83,
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/__init__.py",
+      "bytes": 83,
+      "sha256": "9d35c94947bdde0aac7a8cd871ade6f1104132c5d41c88f0b491ea5ac8072ee0"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/basis.py",
+      "bytes": 10589,
+      "sha256": "1c4f7b115d3d5a03cc62d05c333bd1922f942694d0cd3b1a6a0a0aed7659eda3"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/certificate.py",
+      "bytes": 13909,
+      "sha256": "2b4c399c7f54ab3d5265d58daebbfd83828d62eab68d78d6653a0814497e2e8d"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/contracts.py",
+      "bytes": 9347,
+      "sha256": "5313b28772cf6fff8d184a1db77c5dea943122d883a0819d80d37ef02b431d46"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/dictionary.py",
+      "bytes": 12411,
+      "sha256": "d65f27ca630d09e053fd88d6e4d6a4aab1781ebe060f9927b5b3350478e0e825"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/model.py",
+      "bytes": 22306,
+      "sha256": "1f23c364ef025bf00520afcf5d5ae9cebf66dfce30abdb11737731068a7e0239"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/persistence.py",
+      "bytes": 22320,
+      "sha256": "72d519ce9cba44bc846d7c7cd558258e37c27d8257f57bda5825a854f600feed"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/risk.py",
+      "bytes": 17198,
+      "sha256": "c10f2eacddc0b0cd5adefba238f88657177813ceef04cd92acc2ca0d2a3b72a6"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/training.py",
+      "bytes": 17942,
+      "sha256": "f32afa42600eee14738e8f33f6b7ee233a8da08fce343e15bb747cc48a2a7665"
+    }
+  ],
+  "source_and_tests": [
+    {
+      "path": "src/virtualst/native_envelope_v001/__init__.py",
+      "bytes": 83,
+      "sha256": "9d35c94947bdde0aac7a8cd871ade6f1104132c5d41c88f0b491ea5ac8072ee0"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/basis.py",
+      "bytes": 10589,
+      "sha256": "1c4f7b115d3d5a03cc62d05c333bd1922f942694d0cd3b1a6a0a0aed7659eda3"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/certificate.py",
+      "bytes": 13909,
+      "sha256": "2b4c399c7f54ab3d5265d58daebbfd83828d62eab68d78d6653a0814497e2e8d"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/contracts.py",
+      "bytes": 9347,
+      "sha256": "5313b28772cf6fff8d184a1db77c5dea943122d883a0819d80d37ef02b431d46"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/dictionary.py",
+      "bytes": 12411,
+      "sha256": "d65f27ca630d09e053fd88d6e4d6a4aab1781ebe060f9927b5b3350478e0e825"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/model.py",
+      "bytes": 22306,
+      "sha256": "1f23c364ef025bf00520afcf5d5ae9cebf66dfce30abdb11737731068a7e0239"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/persistence.py",
+      "bytes": 22320,
+      "sha256": "72d519ce9cba44bc846d7c7cd558258e37c27d8257f57bda5825a854f600feed"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/risk.py",
+      "bytes": 17198,
+      "sha256": "c10f2eacddc0b0cd5adefba238f88657177813ceef04cd92acc2ca0d2a3b72a6"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/training.py",
+      "bytes": 17942,
+      "sha256": "f32afa42600eee14738e8f33f6b7ee233a8da08fce343e15bb747cc48a2a7665"
+    },
+    {
+      "path": "tests/native_envelope_v001/envelope_fixture.py",
+      "bytes": 3091,
+      "sha256": "5143fbb97b74ca3e710d6c4a8c3d6146a4438809938f49e89b17a073f4e924db"
+    },
+    {
+      "path": "tests/native_envelope_v001/test_dictionary_model.py",
+      "bytes": 12658,
+      "sha256": "2104b9914ef4776ebd033358d41a95eadcd28bafce2412a9db9fafce46a57f31"
+    },
+    {
+      "path": "tests/native_envelope_v001/test_envelope_fit.py",
+      "bytes": 10256,
+      "sha256": "9015b45775f5e99d2fe9dff53252bb365eca9e8f150d8fcb63461c34fcd7e57a"
+    },
+    {
+      "path": "tests/native_envelope_v001/test_envelope_persistence.py",
+      "bytes": 15666,
+      "sha256": "ce8dca64db1537c3eab191a2296c07d00c31ba9cab366905b255b310ddb157c2"
+    },
+    {
+      "path": "tests/native_envelope_v001/test_risk_certificate.py",
+      "bytes": 9053,
+      "sha256": "fc35bf8f605207ca7c35e357520b99215f7a235736719f7ca02a63db97f5d7f2"
+    }
+  ],
+  "source_closure_count": 32,
+  "new_source_files": 9,
+  "new_test_fixture_files": 5,
+  "original_failure": {
+    "run": "integrated01",
+    "status": "29PASS_1FAIL_RETAINED",
+    "pins": [
+      {
+        "path": "work/research_hub_20261016/native_envelope_v001/integrated01/source_before.json",
+        "bytes": 2495,
+        "sha256": "fe2f10b8503a5f690683074383f4e9729d28fa5b2ebf41a20b18aa0e15fe78dc"
+      },
+      {
+        "path": "work/research_hub_20261016/native_envelope_v001/integrated01/checks.json",
+        "bytes": 6638,
+        "sha256": "30ac13137f6365e9342a76dfacd6f4a46eb638eaf4b05c53709508b1ff792108"
+      },
+      {
+        "path": "work/research_hub_20261016/native_envelope_v001/integrated01/execution.json",
+        "bytes": 1364,
+        "sha256": "52e815b568b3d35bb308062ede1370738dc74240b1647fb7e7ea3395283906dd"
+      },
+      {
+        "path": "work/research_hub_20261016/native_envelope_v001/integrated01/stderr.txt",
+        "bytes": 23409,
+        "sha256": "fea65e40daa50086c9a5add14d3c4b8ba8f8f953380004fdc60509f246f286ce"
+      }
+    ]
+  },
+  "diagnosis": {
+    "actual_fit_replay": {
+      "path": "work/research_hub_20261016/native_envelope_v001/replay_diagnosis01/diagnosis.json",
+      "bytes": 65221,
+      "sha256": "73839c049f9d9126f883aa4169e0c85dad69887e37b0af53473a287bdabefa0e"
+    },
+    "no_fit_toggle": {
+      "path": "work/research_hub_20261016/native_envelope_v001/execution_flags01/diagnosis.json",
+      "bytes": 596,
+      "sha256": "032650a3c2dd84d6ddc5f836c234b124f66ae3550ecaa1b63c9833b47d8e78dd"
+    },
+    "trained_toggle": {
+      "path": "work/research_hub_20261016/native_envelope_v001/trained_flags01/diagnosis.json",
+      "bytes": 774,
+      "sha256": "8b57a79242fcc559cadf990a57a1cf0d5d043f2685741a9a31cd3ae8ebac0d03"
+    },
+    "result": "Actual trained codes differ by5.551115123125783e-17 after requires_grad toggling; restoring flags restores exact code bytes. No-fit fixture did not exhibit the difference. Actual envelope metadata/model/axes/cache/architecture remained equal.",
+    "qualification": "The trained toggle probe passed unsorted B into replay whereas base trainer sorts internally, so its metadata differs from initial; code comparison isolates flags among repeated calls. No specific low-level kernel identified."
+  },
+  "repair": {
+    "changed_source": [
+      "src/virtualst/native_envelope_v001/training.py",
+      "src/virtualst/native_envelope_v001/dictionary.py"
+    ],
+    "behavior": "Preserve base trainer/loader execution flags; freeze dictionary through no optimizer/no_grad/state guards. Shared dictionary guard rejects non-reconstructible head/selected-image/frozen-prefix flags. Exact final code replay retained.",
+    "before": "work/research_hub_20261016/native_envelope_v001/pre_replay_repair_hub017",
+    "negative_regression": {
+      "path": "work/research_hub_20261016/native_envelope_v001/red_flags_before_fix.json",
+      "bytes": 3066,
+      "sha256": "5526de87e56589354b1879cab69e39904e611b2d443e6b2bb99431ea49e8e457"
+    },
+    "independent_readonly_review": "/root/envelope_replay_readonly returned ALLSTOP; no supported finding; no helper execution"
+  },
+  "verification": {
+    "final_affected_run": {
+      "status": "PASS",
+      "methods_executed": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "rows": [
+        {
+          "id": "test_envelope_fit.EnvelopeFitTests.test_one_complete_fit_keeps_C_outside_dictionary_and_exports_new_H",
+          "status": "PASS",
+          "seconds": 21.92199999999957
+        },
+        {
+          "id": "test_envelope_fit.EnvelopeFitTests.test_incomplete_solver_or_finalizer_never_becomes_a_completed_zero",
+          "status": "PASS",
+          "seconds": 0.75
+        },
+        {
+          "id": "test_envelope_fit.EnvelopeFitTests.test_low_patient_mode_is_explicit_and_uses_full_F_direct_ancestry",
+          "status": "PASS",
+          "seconds": 0.5150000000003274
+        },
+        {
+          "id": "test_envelope_fit.EnvelopeFitTests.test_invalid_B_split_or_existing_export_fails_before_any_fit",
+          "status": "PASS",
+          "seconds": 0.06300000000010186
+        },
+        {
+          "id": "test_dictionary_model.DictionaryModelTests.test_canonical_uniform_matches_actual_frozen_query_and_readout_forward",
+          "status": "PASS",
+          "seconds": 0.5779999999995198
+        },
+        {
+          "id": "test_dictionary_model.DictionaryModelTests.test_predictor_native_mixture_order_owned_state_and_H_only",
+          "status": "PASS",
+          "seconds": 2.54700000000048
+        },
+        {
+          "id": "test_dictionary_model.DictionaryModelTests.test_execution_flags_reject_mutated_and_unrestorable_dictionary_states",
+          "status": "PASS",
+          "seconds": 1.7029999999995198
+        }
+      ],
+      "body_seconds": 28.45299999999952,
+      "actual_constructed_calls": {
+        "base_neural_fit_calls": 1,
+        "coefficient_stage_calls": 2
+      },
+      "scientific_fits": 0,
+      "runtime": {
+        "python": "3.12.5",
+        "torch": "2.6.0+cu124",
+        "numpy": "2.4.6",
+        "device": "CPU invented8dim12block",
+        "threads": 1
+      },
+      "scope": "Affected identity/flags/completefit/reload contracts only; no scientific data/base weights/server"
+    },
+    "execution": {
+      "exit_code": 0,
+      "outer_seconds": 37.26600000000053,
+      "source_unchanged": true,
+      "frozen_authorities": [
+        {
+          "authority": {
+            "path": "knowledge/research_hub_20261016/native_query_v001/source_intake_v001.json",
+            "bytes": 6871,
+            "sha256": "25c1dc7eaba0ad214ba4c86117bd2d578ed45c329de0a002986fb9d54bf153bf"
+          },
+          "matched": 14
+        },
+        {
+          "authority": {
+            "path": "knowledge/research_hub_20261016/native_relation_v001/source_intake_v001.json",
+            "bytes": 6928,
+            "sha256": "61c90a2e696b74f53e35b72478a70443e919d5c670e116fd09f680ecb5bb2182"
+          },
+          "matched": 22
+        },
+        {
+          "authority": {
+            "path": "knowledge/research_hub_20261016/native_relation_v002/source_intake_v001.json",
+            "bytes": 15328,
+            "sha256": "8001351946d4de683b305fd654c47f9b72fcc01b5c2670536daa782f0eb8056b"
+          },
+          "matched": 31
+        },
+        {
+          "authority": {
+            "path": "work/research_hub_20261016/native_transfer_server_v001/run01/prepared_card.json",
+            "bytes": 61079,
+            "sha256": "72eb3454eacd4172545c474f3457de45f440b2ce11871d99ca717535146dd3e5"
+          },
+          "matched": 245
+        }
+      ],
+      "scientific_fits": 0,
+      "actual_data_or_weights": false,
+      "server": false
+    },
+    "affected_pins": [
+      {
+        "path": "work/research_hub_20261016/native_envelope_v001/affected02/source_before.json",
+        "bytes": 2496,
+        "sha256": "7864b97ab02f74fc6be088433ce9849a9882f51f28cdf7219537272b8331af98"
+      },
+      {
+        "path": "work/research_hub_20261016/native_envelope_v001/affected02/checks.json",
+        "bytes": 1928,
+        "sha256": "876f7d8783c544cb5a59041435ac77343e2be2c91d74d20501cd475aecb7c8a4"
+      },
+      {
+        "path": "work/research_hub_20261016/native_envelope_v001/affected02/execution.json",
+        "bytes": 1308,
+        "sha256": "923b62da5c6f3b0e72c6710e11bc4580c6c7c3d0d3d487e144fa3c97c522748e"
+      },
+      {
+        "path": "work/research_hub_20261016/native_envelope_v001/affected02/stderr.txt",
+        "bytes": 1367,
+        "sha256": "b0b5184d0832f6bf06cb6d33ed1278331f11c0c1d0df19eca3c7b73a1328c9d8"
+      }
+    ],
+    "inherited_pass_methods": [
+      {
+        "id": "test_dictionary_model.DictionaryModelTests.test_canonical_exact_and_each_deletion_changes_only_its_reference",
+        "status": "PASS",
+        "seconds": 0.031000000000176442
+      },
+      {
+        "id": "test_dictionary_model.DictionaryModelTests.test_constant_basis_has_no_probe_and_binds_only_original_B",
+        "status": "PASS",
+        "seconds": 0.06299999999987449
+      },
+      {
+        "id": "test_dictionary_model.DictionaryModelTests.test_decomposition_one_encode_complete_native_branches_and_null_fallback",
+        "status": "PASS",
+        "seconds": 0.07799999999997453
+      },
+      {
+        "id": "test_dictionary_model.DictionaryModelTests.test_exact_zero_skips_conditional_reads_and_returns_exact_direct",
+        "status": "PASS",
+        "seconds": 1.0470000000000255
+      },
+      {
+        "id": "test_dictionary_model.DictionaryModelTests.test_farthest_basis_is_deterministic_and_uses_probe_u_half",
+        "status": "PASS",
+        "seconds": 0.06200000000012551
+      },
+      {
+        "id": "test_dictionary_model.DictionaryModelTests.test_joint_state_rejects_mutation_and_target_payload_provenance",
+        "status": "PASS",
+        "seconds": 0.7970000000000255
+      },
+      {
+        "id": "test_dictionary_model.DictionaryModelTests.test_new_observed_sets_use_stable_centering_and_true_nulls",
+        "status": "PASS",
+        "seconds": 0.0
+      },
+      {
+        "id": "test_dictionary_model.DictionaryModelTests.test_nonconstant_probe_reuses_encoded_image_state",
+        "status": "PASS",
+        "seconds": 0.10999999999989996
+      },
+      {
+        "id": "test_dictionary_model.DictionaryModelTests.test_original_full_assay_ancestry_is_checked_before_deletion",
+        "status": "PASS",
+        "seconds": 0.1089999999999236
+      },
+      {
+        "id": "test_envelope_fit.EnvelopeFitTests.test_strong_direct_control_uses_all_F_and_preserves_the_common_panel",
+        "status": "PASS",
+        "seconds": 0.29700000000002547
+      },
+      {
+        "id": "test_envelope_fit.EnvelopeFitTests.test_zero_weight_reference_values_do_not_change_exact_null_fallback",
+        "status": "PASS",
+        "seconds": 0.0
+      },
+      {
+        "id": "test_envelope_persistence.EnvelopePersistenceTests.test_current_base_artifact_and_actual_compiled_weight_binding_precede_factory",
+        "status": "PASS",
+        "seconds": 1.2029999999999745
+      },
+      {
+        "id": "test_envelope_persistence.EnvelopePersistenceTests.test_exact_new_model_excluded_payloads_exclusive_directory_and_failed_export",
+        "status": "PASS",
+        "seconds": 1.4220000000000255
+      },
+      {
+        "id": "test_envelope_persistence.EnvelopePersistenceTests.test_joint_outer_inventory_exact32_sources_and_owned_state_restore",
+        "status": "PASS",
+        "seconds": 2.1870000000001255
+      },
+      {
+        "id": "test_envelope_persistence.EnvelopePersistenceTests.test_one_fresh_process_new_h_predicts_native_cpu64_in_requested_gene_order",
+        "status": "PASS",
+        "seconds": 8.093999999999824
+      },
+      {
+        "id": "test_envelope_persistence.EnvelopePersistenceTests.test_recipe_axes_outer_inventory_and_source_mismatches_fail_before_factory",
+        "status": "PASS",
+        "seconds": 6.0620000000001255
+      },
+      {
+        "id": "test_envelope_persistence.EnvelopePersistenceTests.test_resealed_coefficient_and_basis_payloads_remain_jointly_bound_before_factory",
+        "status": "PASS",
+        "seconds": 2.469000000000051
+      },
+      {
+        "id": "test_risk_certificate.RiskCertificateContracts.test_actual_forward_cancellation_and_missing_targets_are_authoritative",
+        "status": "PASS",
+        "seconds": 0.0
+      },
+      {
+        "id": "test_risk_certificate.RiskCertificateContracts.test_conflicting_patient_constraints_force_zero",
+        "status": "PASS",
+        "seconds": 0.0
+      },
+      {
+        "id": "test_risk_certificate.RiskCertificateContracts.test_empty_deletion_preserves_canonical_closed_form",
+        "status": "PASS",
+        "seconds": 0.0
+      },
+      {
+        "id": "test_risk_certificate.RiskCertificateContracts.test_exact_simplex_and_positive_unsafe_excess_have_no_tolerance",
+        "status": "PASS",
+        "seconds": 0.015999999999849024
+      },
+      {
+        "id": "test_risk_certificate.RiskCertificateContracts.test_full_cross_terms_and_same_patient_all_gene_denominator",
+        "status": "PASS",
+        "seconds": 0.0
+      },
+      {
+        "id": "test_risk_certificate.RiskCertificateContracts.test_projection_and_result_accessors_own_their_values",
+        "status": "PASS",
+        "seconds": 0.0
+      },
+      {
+        "id": "test_risk_certificate.RiskCertificateContracts.test_weak_bound_and_finite_search_uncertainty",
+        "status": "PASS",
+        "seconds": 0.0
+      }
+    ],
+    "inherited_pass_count": 24,
+    "final_reexecuted_methods": 7,
+    "consolidated_distinct_methods": 31,
+    "reuse_basis": "Only trainer execution flags and a stricter canonical flag precondition changed. Complete trainer/failure/lowpatient and ordinary query/readout/predictor paths reexecuted, plus new mutation/init contract. Unchanged risk/certificate/basis/deletion/persistence computations retain their exact original passes. This is consolidated coverage, not a31-method final suite execution.",
+    "fresh_process": "Actual fitted/exported predictor gives array_equal new-H output in fresh Python; same-process reload also bit-exact and complete requires_grad inventory equal",
+    "frozen_authority_entries": 312,
+    "old_suites_rerun": 0
+  },
+  "root_activity": {
+    "new_constructed_base_fit_calls": 3,
+    "new_coefficient_stage_calls": 3,
+    "initial_base_fit_calls": 1,
+    "initial_coefficient_stage_calls": 2,
+    "total_constructed_base_fit_calls": 4,
+    "total_coefficient_stage_calls": 5,
+    "scientific_fits": 0,
+    "actual_data_reads": 0,
+    "actual_encoder_weights": 0,
+    "server_connections": 0,
+    "credential_file_reads": 0
+  },
+  "limits": [
+    "CPU invented8dim12block fixtures only; no actual encoder, CUDA, WSI or scientific data",
+    "Computational conduct only; calibration feasibility, optimizer uncertainty and scientific usefulness remain separate",
+    "Uniform base exposure versus calibrated reference-use training objective remains a substantive construction question",
+    "Full-F probe-matched direct/common-panel guard and same-statistics output-only preserved; no finalmainline chosen"
+  ],
+  "all_source_writers_stopped": true,
+  "actual_scientific_queue": [],
+  "next": "Complete substantive core representation/operator/learning construction in paradigm_native_inference_construction_v002; internal counterexamples/repairs then necessary new source. No automatic real card."
+}

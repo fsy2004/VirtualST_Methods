@@ -1,0 +1,117 @@
+{
+  "schema": "virtualst.native_joint_controls.control_completion.v001",
+  "created_utc": "2026-10-19T10:12:11.6037248Z",
+  "owner": "/root/jco_model",
+  "status": "UNVALIDATED_SOURCE_DRAFT_CHECKPOINT_ALLSTOP_ACTUAL_HUB017_TO_HUB018_COMPACTION",
+  "allstop": true,
+  "remaining_writer_or_process": false,
+  "stop_authority": "ROOT actual compaction instruction: atomically preserve current draft and stop without expanding implementation",
+  "owned_source": {
+    "path": "src/virtualst/native_joint_controls_v001/controls.py",
+    "absolute_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\src\\virtualst\\native_joint_controls_v001\\controls.py",
+    "bytes": 44423,
+    "sha256": "be57ba8d7e7b8e1dd3640deb46a81e451ce9359c5928e1014982736da4c69d20"
+  },
+  "test_file_exists": false,
+  "tests_status": "UNWRITTEN; ROOT interrupted before NEW test draft",
+  "source_status": "Initial controls.py draft saved; no imports/compilations/tests/fits and final static integration review incomplete",
+  "interfaces": [
+    "ControlDictionary(base_model,*,kind,beta=None,fixed_codes=None,provenance)",
+    "ControlDictionary.base_model/kind/gene_ids/operator_ids/training_patient_ids/provenance/beta/fixed_codes/payload/costs/identity/_check/architecture/copy",
+    "ControlDictionary.predict_parts(H_batch,*,prefix_cache=None,deadline=inf)->direct[N,G],branch[1,N,G],z[N,D],costs",
+    "dictionary_state_spec(dictionary_architecture)->{beta|fixed_codes:{shape,dtype}}",
+    "dictionary_identity_from_state(dictionary_architecture,auxiliary_numpy)",
+    "initialize_fixed_codes(base)->independent live nn.Parameter[G,R] outside base",
+    "regression_mean(encoded,direct,beta)->relu(d+z@beta.T)",
+    "decompose_control_batch(dictionary,H_batch,payloads,*,prefix_cache=None,deadline=inf)->direct[N,G],branches[S,1,N,G],z[N,D],costs",
+    "compile_control_dictionary(base_model,cases,preprocessing=None,caches=None,*,kind,fixed_codes=None,provenance=None,deadline=inf)->ControlDictionary",
+    "accumulate_control_gradients(base,cases,preprocessing,caches,*,kind,fixed_codes=None,direct_weight=0.,warmup=False,deadline=inf,costs=None)",
+    "ControlTrainingCheckpoint(base_model,fixed_codes,optimizer,committed_steps)",
+    "ControlFitResult(model,report,checkpoint)",
+    "fit_control_dictionary(cases,*,kind,backbone_factory,base_reference,joint_config,panel_size,config,device=cpu)",
+    "NativeExplanationPredictor(dictionary,basis,coefficients,*,provenance)",
+    "predictor_state_spec(predictor_architecture)",
+    "predictor_identity_from_state(predictor_architecture,basis,coefficients)"
+  ],
+  "dictionary_architecture_keys": [
+    "schema",
+    "kind",
+    "base_architecture",
+    "base_prediction_identity",
+    "gene_ids",
+    "operator_ids",
+    "training_patient_ids",
+    "provenance",
+    "auxiliary",
+    "source_pins"
+  ],
+  "dictionary_provenance_keys": [
+    "fitting_population",
+    "training_patient_ids",
+    "training_case_ids",
+    "preprocessing_identity",
+    "compiler",
+    "moments_identity",
+    "solve_identity"
+  ],
+  "predictor_architecture_keys": [
+    "schema",
+    "kind",
+    "dictionary_architecture",
+    "dictionary_identity",
+    "gene_ids",
+    "operator_ids",
+    "basis",
+    "coefficients",
+    "provenance",
+    "source_pins"
+  ],
+  "predictor_provenance_locked_P10_keys": [
+    "mode",
+    "B_patient_ids",
+    "C_patient_ids",
+    "F_patient_ids",
+    "B_case_ids",
+    "C_case_ids",
+    "F_case_ids",
+    "panel_gene_ids",
+    "panel_B_patient_ids",
+    "calibration_receipt_id"
+  ],
+  "predictor_modes": [
+    "REFERENCE_ENVELOPE",
+    "DIRECT_NO_CALIBRATION_MODE",
+    "FULL_F_FIXED_EXTRA_READ"
+  ],
+  "implementation_draft": [
+    "Uncompiled exact query-mode JCO base; no attached free-code parameter or fake installed codes",
+    "Independent private named fan-in free-code leaf; per-case live graph and extraG*R disclosure",
+    "Native regression response with ReLU boundary; patient-excluded Schur and implicit/reference VJP accumulated before atomic optimizer transaction",
+    "Own canonical regression beta or final free-code arrays; exact provenance/hash/spec identities before factory",
+    "Own predictor complete-G array chain and unchanged native mixture; frozen numeric full-z BasisState reuse",
+    "Warmup direct-only; local/context probes and extra code freeze; final canonical flags True"
+  ],
+  "unfinished": [
+    "NEW tests/native_joint_controls_v001/test_controls.py not yet written",
+    "Final static review of controls source and cross-helper calibration/persistence integration not performed",
+    "ROOT source parse/import/constructed checks remain forbidden until explicit successor dispatch and all writers STOP",
+    "No runtime claims: dense/streamed gradients, fixed code learning/no-solver, boundary, B/C provenance and persistence roundtrip all unexecuted",
+    "Preserve frozen JCO/envelope and all accepted receipts; successor may repair only NEW control draft"
+  ],
+  "actions": {
+    "project_imports": 0,
+    "compilations": 0,
+    "tests": 0,
+    "fits": 0,
+    "scientific_fits": 0,
+    "scientific_data_reads": 0,
+    "actual_base_weight_loads": 0,
+    "server_operations": 0,
+    "credential_access": 0,
+    "git_operations": 0,
+    "accepted_source_edits": 0,
+    "canonical_or_index_edits": 0,
+    "new_agents": 0
+  },
+  "final_mainline_selected": false
+}

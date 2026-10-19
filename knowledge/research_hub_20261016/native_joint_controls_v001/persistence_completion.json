@@ -1,0 +1,105 @@
+{
+  "schema": "virtualst.native_joint_controls.persistence_checkpoint.v001",
+  "created_utc": "2026-10-19T10:10:23.2636523Z",
+  "owner": "ROOT_subagent_jco_persistence",
+  "status": "CHECKPOINT_SOURCE_DRAFT_INCOMPLETE_ALLSTOP_FOR_V017_V018_COMPACTION_TRANSFER",
+  "allstop": true,
+  "remaining_writer_or_process": false,
+  "source_pin": {
+    "path": "C:/Users/fsy/Desktop/VirtualST_Methods/src/virtualst/native_joint_controls_v001/persistence.py",
+    "bytes": 23278,
+    "sha256": "5ee5543ae1b514acbad510a3aaea4eb85968a38b5b79f429819914e5334c063e"
+  },
+  "test_path": "C:/Users/fsy/Desktop/VirtualST_Methods/tests/native_joint_controls_v001/test_persistence.py",
+  "test_exists": false,
+  "test_status": "UNWRITTEN_ROOT_FIXTURE_NOT_YET_PROVIDED",
+  "interface_lock": {
+    "version": "FINAL_LOCK_P10",
+    "predictor_provenance": [
+      "mode",
+      "B_patient_ids",
+      "C_patient_ids",
+      "F_patient_ids",
+      "B_case_ids",
+      "C_case_ids",
+      "F_case_ids",
+      "panel_gene_ids",
+      "panel_B_patient_ids",
+      "calibration_receipt_id"
+    ],
+    "modes": [
+      "REFERENCE_ENVELOPE",
+      "DIRECT_NO_CALIBRATION_MODE",
+      "FULL_F_FIXED_EXTRA_READ"
+    ],
+    "dictionary_provenance": [
+      "fitting_population",
+      "training_patient_ids",
+      "training_case_ids",
+      "preprocessing_identity",
+      "compiler",
+      "moments_identity",
+      "solve_identity"
+    ],
+    "dictionary_architecture": [
+      "schema",
+      "kind",
+      "base_architecture",
+      "base_prediction_identity",
+      "gene_ids",
+      "operator_ids",
+      "training_patient_ids",
+      "provenance",
+      "auxiliary",
+      "source_pins"
+    ],
+    "predictor_architecture": [
+      "schema",
+      "kind",
+      "dictionary_architecture",
+      "dictionary_identity",
+      "gene_ids",
+      "operator_ids",
+      "basis",
+      "coefficients",
+      "provenance",
+      "source_pins"
+    ],
+    "pure_interfaces": [
+      "dictionary_state_spec(architecture)",
+      "dictionary_identity_from_state(architecture,auxiliary_numpy)",
+      "predictor_state_spec(architecture)",
+      "predictor_identity_from_state(architecture,basis,coefficients)"
+    ]
+  },
+  "implemented_draft": [
+    "Exclusive NEW metadata.json/state.npz ZIP_STORED; regression dictionary.beta.npy OR fixed dictionary.fixed_codes.npy",
+    "Pure kind/source/base head/image/auxiliary/basis/coefficient dtype-shape-hash-axis preflight before factory",
+    "UNCOMPILED NativeJCOModel only; restore selected image and validated heads without frozen-prefix rewrite",
+    "Own dictionary/predictor reconstruction and P10 B/C/F ancestry/basis matching",
+    "Canonical flags preserved and fixed K1/coefficient-one enforced",
+    "Partial write/deadline failure marker prevents load"
+  ],
+  "unresolved": [
+    "No final static source-to-source comparison against modelhelper controls.py or calibration.py completed after interface negotiation",
+    "ROOT control_fixture.py has not been supplied; test_persistence.py remains unwritten",
+    "Persistence draft not imported, compiled or tested; V018 must settle interfaces and complete focused NEW constructed tests after all writers STOP",
+    "Desired fixture proposal sent to ROOT: make_control(kind)->ControlDictionary, make_control_predictor(kind)->NativeExplanationPredictor plus make_batch/backbone_factory/BASE_REFERENCE"
+  ],
+  "validation": {
+    "new_source_imports": 0,
+    "compilations": 0,
+    "tests": 0,
+    "fits": 0,
+    "scientific_data_reads": 0,
+    "weights": 0,
+    "server_operations": 0,
+    "credential_access": 0,
+    "git_operations": 0,
+    "new_agents": 0,
+    "metadata_checks": "Owned file byte count and SHA256 only"
+  },
+  "forbidden_edits": "No accepted JCO/envelope/source/test/receipt or other owner/canonical/index/Git edits",
+  "next_owner": "V018 ROOT after actual-ID ownership transfer; helper STOP until explicit new dispatch",
+  "scientific_queue": []
+}

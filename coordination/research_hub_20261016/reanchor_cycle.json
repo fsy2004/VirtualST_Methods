@@ -3,7 +3,7 @@
   "scope": "central_hub_lineage_project_level; worker-role recoveries remain separate",
   "direct_user_instruction_date": "2026-10-17",
   "cadence_observed_compactions": 5,
-  "observed_event_count": 16,
+  "observed_event_count": 17,
   "observed_events": [
     {
       "event": "HUB_V001_20261017_OBSERVED_AUTOMATIC_COMPACTION",
@@ -95,6 +95,12 @@
       "receipt": "manifests/continuation_20261019_hub_v016.json",
       "recorded_observed_event": true,
       "recorded_utc": "2026-10-19T08:25:53.294040+00:00"
+    },
+    {
+      "event": "HUB_V017_20261019_OBSERVED_AUTOMATIC_COMPACTION",
+      "receipt": "manifests/continuation_20261019_hub_v017.json",
+      "recorded_observed_event": true,
+      "recorded_utc": "2026-10-19T10:14:31.229624+00:00"
     }
   ],
   "current_review": "COMPLETE_D263_ROOT15_APP5",
@@ -140,7 +146,7 @@
     "cadence_confirmed_new_conversations": 5,
     "scope": "All newly created VirtualST app chats across roles after adoption",
     "count_at_adoption": 0,
-    "confirmed_creation_count": 6,
+    "confirmed_creation_count": 7,
     "last_completed_review_creation_count": 5,
     "next_due_creation_count": 10,
     "creations": [
@@ -152,7 +158,7 @@
         "event": "LITERATURE_V003_20261018_ACTUAL_AUTOMATIC_COMPACTION",
         "created_utc": "2026-10-18T04:03:57.470168+00:00",
         "actual_tool_result_confirmed": true,
-        "title": "VirtualST 文献 V004：患者迁移理论整合"
+        "title": "VirtualST \u6587\u732e V004\uff1a\u60a3\u8005\u8fc1\u79fb\u7406\u8bba\u6574\u5408"
       },
       {
         "creation_number": 2,
@@ -162,7 +168,7 @@
         "event": "METHOD_V014_ACTUAL_AUTOMATIC_COMPACTION_20261018",
         "created_utc": "2026-10-18T04:56:17.810215+00:00",
         "actual_tool_result_confirmed": true,
-        "title": "VirtualST 方法 V015：患者迁移估计器收尾"
+        "title": "VirtualST \u65b9\u6cd5 V015\uff1a\u60a3\u8005\u8fc1\u79fb\u4f30\u8ba1\u5668\u6536\u5c3e"
       },
       {
         "creation_number": 3,
@@ -172,7 +178,7 @@
         "event": "HUB_V013_20261018_OBSERVED_AUTOMATIC_COMPACTION",
         "created_utc": "2026-10-18T05:07:05.509370+00:00",
         "actual_tool_result_confirmed": true,
-        "title": "VirtualST 项目中枢 V014：患者迁移有限验证"
+        "title": "VirtualST \u9879\u76ee\u4e2d\u67a2 V014\uff1a\u60a3\u8005\u8fc1\u79fb\u6709\u9650\u9a8c\u8bc1"
       },
       {
         "creation_number": 4,
@@ -182,7 +188,7 @@
         "event": "HUB_V014_20261018_OBSERVED_AUTOMATIC_COMPACTION",
         "created_utc": "2026-10-18T07:46:31.352033+00:00",
         "actual_tool_result_confirmed": true,
-        "title": "VirtualST 项目中枢 V015：原生分子查询算法构建"
+        "title": "VirtualST \u9879\u76ee\u4e2d\u67a2 V015\uff1a\u539f\u751f\u5206\u5b50\u67e5\u8be2\u7b97\u6cd5\u6784\u5efa"
       },
       {
         "creation_number": 5,
@@ -192,7 +198,7 @@
         "event": "HUB_V015_20261018_OBSERVED_AUTOMATIC_COMPACTION",
         "creation_confirmed_utc": "2026-10-18T09:32:58.019419+00:00",
         "actual_tool_result_confirmed": true,
-        "title": "VirtualST 项目中枢 V016：PMRI 学习机制与全栈整合"
+        "title": "VirtualST \u9879\u76ee\u4e2d\u67a2 V016\uff1aPMRI \u5b66\u4e60\u673a\u5236\u4e0e\u5168\u6808\u6574\u5408"
       },
       {
         "creation_number": 6,
@@ -202,7 +208,17 @@
         "event": "HUB_V016_20261019_OBSERVED_AUTOMATIC_COMPACTION",
         "creation_confirmed_utc": "2026-10-19T08:28:39.618827+00:00",
         "actual_tool_result_confirmed": true,
-        "title": "VirtualST 项目中枢 V017：算法优化与范式分步构建"
+        "title": "VirtualST \u9879\u76ee\u4e2d\u67a2 V017\uff1a\u7b97\u6cd5\u4f18\u5316\u4e0e\u8303\u5f0f\u5206\u6b65\u6784\u5efa"
+      },
+      {
+        "creation_number": 7,
+        "thread_id": "01a153a8-7814-7143-b4c6-9648fc7b805b",
+        "host": "local",
+        "role": "CENTRAL_HUB_V018",
+        "event": "HUB_V017_20261019_OBSERVED_AUTOMATIC_COMPACTION",
+        "creation_confirmed_utc": "2026-10-19T10:15:56.329817+00:00",
+        "actual_tool_result_confirmed": true,
+        "title": "VirtualST \u9879\u76ee\u4e2d\u67a2 V018\uff1a\u8054\u5408\u63a8\u65ad\u5bf9\u7167\u4e0e\u65b9\u6cd5\u6574\u5408"
       }
     ],
     "historical_total_before_adoption": "UNKNOWN_NOT_BACKFILLED_FROM_SIDEBAR",

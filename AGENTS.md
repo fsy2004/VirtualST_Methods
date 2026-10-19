@@ -1,6 +1,6 @@
 # VirtualST operating rules
 
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a15346-2bc1-75f3-a2e9-e231ec73c5ec under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a153a8-7814-7143-b4c6-9648fc7b805b under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
 
 ## Conversation creation review / D246
 
@@ -396,3 +396,14 @@ D268 execution-state lesson: preserve the immutable base trainer/loader canonica
 
 
 D270: uncached image ancestry must use exactly the encoder dtype/shape/bytes digest, while count/mask hashes retain their declared raw-array recipe. Preserve first failures and distinguish a zero-size ownership test from numerical output behavior. Joint operator source is frozen by source_intake_v001.json; implement further controls in NEW scope, never modify its accepted source implicitly.
+
+
+## D272 / 2026-10-19 / Actual V017 compaction and source-only continuation
+
+D272 / 2026-10-19T10:14:31.229624+00:00: actual V017 automatic compaction observed. All three D271 helpers checkpointed and explicitly ALLSTOP. NEW controls has four source drafts, calibration.py and all five fixture/test files ABSENT; zero imports/compile/tests/fits. Checkpoint knowledge/research_hub_20261016/native_joint_controls_v001/compaction_checkpoint_hub017.json independently verifies draft/receipt bytes and accepted source authorities. ONE V018 continuation prepared via manifests/continuation_20261019_hub_v017.json; child READ_ONLY until exact READY/final actual-ID registration ACK. Root17/review15/next20; APP6 before creation/next10, no review due. Local68b8a51 audited60blobs remains REMOTE_UNSYNCED at last live API old89a56ac; same-commit Git-object recovery pending with no API writes performed. ScientificqueueEMPTY, server/credentials untouched, finalmainline user-owned.
+
+
+D272 FINAL ACTUAL-ID REGISTRATION / 2026-10-19T10:23:22.640226+00:00: READY sole hub V018 01a153a8-7814-7143-b4c6-9648fc7b805b; predecessor V017 01a15346-2bc1-75f3-a2e9-e231ec73c5ec permanently ALL shared/index/Git/server/source STOPPED after this registration. Exact READY,15critical pins,8unchanged preparation canonical pins plus2creation metadata pins and409frozen authority entries independently MATCH. Four NEW control source drafts remain UNVALIDATED;calibration and five fixture/tests unwritten,0newimports/compile/tests/fits. Same stopped METHODV015/LITV004 and three stopped D271 helpers. Sidebar51/membertrue. Root17/review15/next20;APP7/review5/next10,no review due. Continue complete D271 controls/mechanism consolidation under D253 before grouped realvalidation;actualqueueEMPTY. Local68b8a51/private remote89a56ac unsynced pending safe same-commit API recovery;no Git-object API writes/server/credentials. Finalmainline user-owned.
+
+
+D273 NEW controls are computationally accepted by knowledge/research_hub_20261016/native_joint_controls_v001/source_intake_v001.json. Immutable internal arrays are read-only: test corruption through owned accessor copies and assert the original stays intact. Preserve original failures/partial-progress and distinguish function entries, returned fit objects and committed updates. Source-guard/file-discovery costs belong in production resource accounting. No scientific release follows from the41consolidated contracts.

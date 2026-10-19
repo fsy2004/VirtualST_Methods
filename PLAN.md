@@ -1,8 +1,8 @@
 # VirtualST research plan
 
-Version11.8 / 2026-10-19 / D270. D211 whole-project reanchor retained.
+Version11.11 / 2026-10-19 / D273. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
-Current hub V017 01a15346-2bc1-75f3-a2e9-e231ec73c5ec; predecessorV016 ALLshared/index/Git/server/source activity STOPPED.
+Current hub V018 01a153a8-7814-7143-b4c6-9648fc7b805b; predecessorV017 ALLshared/index/Git/server/source activity STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English project records. Routine gpt-6.1-sol/ultra;
 key innovation only gpt-6-astra/ultra; no fallback/runtime attestation.
@@ -196,7 +196,7 @@ Same8HER2ST cases are adaptive engineering material, not fresh confirmation.
 
 ## L3 — Joint-operator computation complete; matched explanation controls
 
-Current D270: NEW native_joint_operator_v001 has38distinct consolidated computational contracts (10final affected methods reexecuted,28original passes reused). Complete joint-response learning/calibration/H-only state implemented. Envelope31contract baseline remains frozen. Next implement defined joint-regression/fixed-extra-read explanation controls in NEW separate scope, then grouped real-study/resource readiness; no actual queue.
+Current D273: NEW native_joint_controls_v001 COMPLETE at computational-contract level:41distinct contracts(29same-source passes reused+12focused executions),40sourceclosure. Independent native regression and full-F LIVE-free-code extra-read controls, own B/C or full-F finalization and strict H-only state are implemented. JCO38/envelope31 remain frozen. Next consolidate same-source production encoder/CPU64-bridge literal, complete resource/source-guard costs and a finite patient/source/panel/B-C/support/comparator/endpoint manifest for one GROUPED real comparison. Method priority D253/D266/D267 remains; no automatic real card/server invocation or ordinary human gate.
 
 Historical D258 / 2026-10-18 / V015: NEW native_query_v001 computational slice is complete.
 Source intake knowledge/research_hub_20261016/native_query_v001/source_intake_v001.json.
@@ -437,3 +437,23 @@ D269 / 2026-10-19T09:08:41.231319+00:00: Complete PMRI-JCO internal construction
 ## D270 current computational closure and remaining consolidation
 
 D270 / 2026-10-19T09:45:25.935231+00:00: NEW native_joint_operator_v001 computational integration COMPLETE: initial37 methods31PASS/1FAIL/5ERROR; local uncached digest/empty-array reference repairs and interrupted work accounting then affected02 all10PASS.28 original PASS reused=38distinct consolidated contracts, not38final-suite executions. Full-model query/readout/direct dense-block versus streamed gradients and actual3step Bfit/C strict calibration/bitexact same+freshprocess newH passed. Two invented basefit calls/three coefficient-stage calls across these two sets;0scientificfits/data/baseweights/server/credentials. Source 36actual imported files/10NEWsource/5fixture-test pinned in knowledge/research_hub_20261016/native_joint_operator_v001/source_intake_v001.json; allwritersSTOP. Old14/22/31/245 entries and complete14file envelope snapshot unchanged. Next implement already-defined simpler explanation controls separately, then consolidate grouped real readiness. No finalmainline or actualqueue.
+
+
+## D271 current explanation-control implementation
+
+D271 / 2026-10-19T10:05:23.069585+00:00: Implement the two prospectively defined explanation controls in NEW native_joint_controls_v001, preserving accepted JCO36sourceclosure/38consolidatedcontracts and envelope. joint_regression usesnative relu(d+z beta),completecurrentstateimplicitreferencegradient andB/Cenvelope; fixed_extra_read usesindependentfree gene-code[G,R] outsideexactUNCOMPILEDbase,fullF/commonBpanel,nomoments/solves/Ccertificate. Own5files/schema/state/provenance/loader. Three disjoint routinehelpers sourceonly,ROOTcontracts/integration. No imports/checks/fits/scientificdata/baseweights/server/credentials yet. Localcheckpoint68b8a51 verified60rawblobs;CLIpushnetworkfailed,APIremote stillold89a56ac beforeauthorizedsamecommitGit-objectsync. No actualsciencequeue/finalmainline.
+
+
+## D272 current atomic continuation
+
+D272 / 2026-10-19T10:14:31.229624+00:00: actual V017 automatic compaction observed. All three D271 helpers checkpointed and explicitly ALLSTOP. NEW controls has four source drafts, calibration.py and all five fixture/test files ABSENT; zero imports/compile/tests/fits. Checkpoint knowledge/research_hub_20261016/native_joint_controls_v001/compaction_checkpoint_hub017.json independently verifies draft/receipt bytes and accepted source authorities. ONE V018 continuation prepared via manifests/continuation_20261019_hub_v017.json; child READ_ONLY until exact READY/final actual-ID registration ACK. Root17/review15/next20; APP6 before creation/next10, no review due. Local68b8a51 audited60blobs remains REMOTE_UNSYNCED at last live API old89a56ac; same-commit Git-object recovery pending with no API writes performed. ScientificqueueEMPTY, server/credentials untouched, finalmainline user-owned.
+
+
+D272 FINAL ACTUAL-ID REGISTRATION / 2026-10-19T10:23:22.640226+00:00: READY sole hub V018 01a153a8-7814-7143-b4c6-9648fc7b805b; predecessor V017 01a15346-2bc1-75f3-a2e9-e231ec73c5ec permanently ALL shared/index/Git/server/source STOPPED after this registration. Exact READY,15critical pins,8unchanged preparation canonical pins plus2creation metadata pins and409frozen authority entries independently MATCH. Four NEW control source drafts remain UNVALIDATED;calibration and five fixture/tests unwritten,0newimports/compile/tests/fits. Same stopped METHODV015/LITV004 and three stopped D271 helpers. Sidebar51/membertrue. Root17/review15/next20;APP7/review5/next10,no review due. Continue complete D271 controls/mechanism consolidation under D253 before grouped realvalidation;actualqueueEMPTY. Local68b8a51/private remote89a56ac unsynced pending safe same-commit API recovery;no Git-object API writes/server/credentials. Finalmainline user-owned.
+
+
+## D273 current controls and grouped-readiness frontier
+
+D273 / 2026-10-19T11:05:28.877598+00:00: NEW native_joint_controls_v001 computational coverage COMPLETE: 41 distinct contracts, with29 prior same-production-source PASS methods reused and12 focused methods executed in affected05/persistence06/fitted07 (3/8/1); not41 final-suite reruns. All5 production source files remain exact independent-review bytes; two immutable-array test setups repaired. Actual fitted07 completed two3step invented CPU models/6 committed updates/one C coefficient stage; both same/fresh-process new-H outputs BITEXACT.40 source-closure files/5NEWsource/5fixture-tests pinned in knowledge/research_hub_20261016/native_joint_controls_v001/source_intake_v001.json.409 frozen authority entries MATCH; allsourcewritersSTOP. Original timeout/harness exception, wrong-class diagnostic and native Windows exit3221225477 after 31completed methods/29PASS/2testErrors are preserved. Native crash cause remains unresolved; grouped fresh-process checks pass. Interrupted-run total fitting work UNKNOWN; legacy entry counts include prefit rejects. No science/actualencoder/WSI/CUDA/server/credential access. Finalmainline user-owned; actualqueueEMPTY.
+
+Next consolidate same-source production encoder/CPU64-bridge literal, complete resource/source-guard costs and a finite patient/source/panel/B-C/support/comparator/endpoint manifest for one GROUPED real comparison. Method priority D253/D266/D267 remains; no automatic real card/server invocation or ordinary human gate.

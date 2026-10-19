@@ -1,3 +1,11 @@
+# D273 current frontier
+
+D273 / 2026-10-19T11:05:28.877598+00:00: NEW native_joint_controls_v001 computational coverage COMPLETE: 41 distinct contracts, with29 prior same-production-source PASS methods reused and12 focused methods executed in affected05/persistence06/fitted07 (3/8/1); not41 final-suite reruns. All5 production source files remain exact independent-review bytes; two immutable-array test setups repaired. Actual fitted07 completed two3step invented CPU models/6 committed updates/one C coefficient stage; both same/fresh-process new-H outputs BITEXACT.40 source-closure files/5NEWsource/5fixture-tests pinned in knowledge/research_hub_20261016/native_joint_controls_v001/source_intake_v001.json.409 frozen authority entries MATCH; allsourcewritersSTOP. Original timeout/harness exception, wrong-class diagnostic and native Windows exit3221225477 after 31completed methods/29PASS/2testErrors are preserved. Native crash cause remains unresolved; grouped fresh-process checks pass. Interrupted-run total fitting work UNKNOWN; legacy entry counts include prefit rejects. No science/actualencoder/WSI/CUDA/server/credential access. Finalmainline user-owned; actualqueueEMPTY.
+
+Next consolidate same-source production encoder/CPU64-bridge literal, complete resource/source-guard costs and a finite patient/source/panel/B-C/support/comparator/endpoint manifest for one GROUPED real comparison. Method priority D253/D266/D267 remains; no automatic real card/server invocation or ordinary human gate.
+
+Earlier task states below are historical.
+
 # D265 current frontier
 
 D265 / 2026-10-18T10:24:06.394038+00:00: FULL PMRI reference-usev006 MD/JSON/root mathematical intake accepted;2packet+14input pins matched. Complete frozen B/C dictionary, H-only morphology basis, native Gram/alignment operator, convex patient/deletion safety envelope, canonical gain objective, feasible-ray repair/weak-dual bounds and joint deployment contract. ROOT empty-scenario collapse counterexample repaired; finite calibration safety does not establish new-patient benefit. UNIMPLEMENTED/UNMEASURED;0newfits/checks/server. Intake knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_root_intake_v006.json. All helpers STOPPED; actualqueueEMPTY.

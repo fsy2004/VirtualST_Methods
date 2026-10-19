@@ -1,0 +1,144 @@
+{
+  "schema": "virtualst.native_joint_controls.calibration_completion.v018",
+  "created_utc": "2026-10-19T10:37:08.3773771Z",
+  "owner": "/root/control_calibration",
+  "hub": "01a153a8-7814-7143-b4c6-9648fc7b805b",
+  "status": "SOURCE_COMPLETE_UNVALIDATED_ROOT_CHECKS_PENDING_EXPLICIT_ALLSTOP",
+  "allstop": true,
+  "remaining_writer_or_process": false,
+  "owned_files": [
+    {
+      "path": "src/virtualst/native_joint_controls_v001/calibration.py",
+      "sha256": "3c2cced7490408be1e22ebe4206c87d2fc61ca2a83ed2b01e49871240e6725e9",
+      "bytes": 34956
+    },
+    {
+      "path": "tests/native_joint_controls_v001/test_calibration.py",
+      "sha256": "41cb02e7ca6e253db911d159899abac6b52e73dc938f202787a36dcaa414f5ba",
+      "bytes": 19427
+    }
+  ],
+  "input_pins": [
+    {
+      "path": "coordination/research_hub_20261016/NATIVE_JOINT_CONTROLS_SOURCE_SLICE_v001.md",
+      "sha256": "f68a1b65c364f5bba8c91d000060babe8bfff715938adc0916599ca44ad01e61",
+      "bytes": 9398
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_joint_controls_v001/calibration_completion.json",
+      "sha256": "c38257c20fbbad432c662eae62949ec2e880aa952015ac3204f3a9dbaf368071",
+      "bytes": 11921
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_joint_controls_v001/control_completion.json",
+      "sha256": "dfadc64bf11d51acb011fdf5765a1a4c8c495a5bc74eb2d12c02f90217875ea0",
+      "bytes": 5463
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_joint_controls_v001/persistence_completion.json",
+      "sha256": "9e47870d9976692ccd12be874858bfa4e48bbd7e483270e7743f5a614ad81e00",
+      "bytes": 4041
+    }
+  ],
+  "interface_lock": "FINAL_LOCK_P10",
+  "public_interfaces": [
+    "fit_control_basis(dictionary,images,*,anchors,caches=None,deadline=inf)->BasisState",
+    "ControlCalibrationCase(...,operator_ids,metadata=None).numeric_adapter()->private owned exact numeric CalibrationCase",
+    "ControlScenarioBank.betas/payloads/metadata/identity/operator_ids/training_patient_ids/canonical_identity",
+    "compile_control_scenarios(dictionary,B_cases,block_manifest,*,caches=None,deadline=inf)->ControlScenarioBank",
+    "ControlEnvelopeFitConfig(seconds,base_config,solver_config,basis_anchors=1,finalization_fraction=.2,base_fraction=.6)",
+    "fit_control(kind,cases,*,B_patient_ids,block_manifest,backbone_factory,base_reference,joint_config,panel_size,config,panel_gene_ids=None,device=cpu,export_directory=None)->ControlFitResult"
+  ],
+  "predictor_provenance_exact_keys": [
+    "mode",
+    "B_patient_ids",
+    "C_patient_ids",
+    "F_patient_ids",
+    "B_case_ids",
+    "C_case_ids",
+    "F_case_ids",
+    "panel_gene_ids",
+    "panel_B_patient_ids",
+    "calibration_receipt_id"
+  ],
+  "predictor_modes": [
+    "REFERENCE_ENVELOPE",
+    "DIRECT_NO_CALIBRATION_MODE",
+    "FULL_F_FIXED_EXTRA_READ"
+  ],
+  "dictionary_provenance_exact_keys": [
+    "fitting_population",
+    "training_patient_ids",
+    "training_case_ids",
+    "preprocessing_identity",
+    "compiler",
+    "moments_identity",
+    "solve_identity"
+  ],
+  "implemented": [
+    "Own-control-bound pure immutable full-z BasisState; exact K1 zero/one/zero with no probe; K>1 stable complete 3r standardization and farthest anchors; actual original B/F H ancestry",
+    "Raw native beta[S,G,D] bank; canonical-first own dictionary replay; predeclared whole-patient and patient-block deletions recompute masked moments on original complete B and pass all original B patients to every solve; fixed original theta ancestry and denominator",
+    "Typed public operator-axis calibration adapter; seal every C H-only native direct/scenario prediction and basis before any C target alignment; total common-panel patient n_obs; missing-C genes exact zero via accepted numeric solver and strict actual-binary64 certificate",
+    "Explicit low-F regression unsupported result before fitting; unusable C completes structural direct only after canonical replay; incomplete search/certificate/replay never yields completed zero",
+    "Fixed extra-read restricts full F to caller ordered candidate-B common panel, checks every requested gene in each patient before fitting; one full-F fit; final learned codes canonical replay; K1/ones; no moment solve, C split, coefficient solve or certificate",
+    "Exact P10 B/C/F/panel provenance and seven-key dictionary contract preserved; no fake JCO compiled state",
+    "Finite main/finalization budgets; actual work and interrupted scenario work retained; exclusive export failures/deadlines produce no complete predictor and partial failure markers"
+  ],
+  "report_fields": [
+    "complete_predictor",
+    "base_fit.costs.committed_steps",
+    "calibration.strict",
+    "mode",
+    "B_patient_ids",
+    "C_patient_ids",
+    "F_patient_ids",
+    "panel_gene_ids",
+    "panel_B_patient_ids",
+    "costs",
+    "coefficient_solver",
+    "scenario_metadata",
+    "prediction_identity",
+    "export",
+    "stopped_stage"
+  ],
+  "test_methods_authored": 13,
+  "test_status": "UNEXECUTED: ROOT alone executes focused NEW checks after every writer ALLSTOP",
+  "test_contracts": [
+    "Config budget rejection",
+    "Owned operator numeric adapter and whole-panel patient denominator",
+    "K1 no-probe own identity and original-image ancestry",
+    "Deterministic full-z basis under image reordering",
+    "Raw-beta deletion full-B denominator and independent replay",
+    "Original B count/mask ancestry and exact block manifest",
+    "Two C cases: all H-only predictions before first target alignment",
+    "Unusable C direct only after final replay",
+    "Missing-all-C gene exact zero coefficient",
+    "Fixed full-F/common panel K1/ones/no solver or certificate",
+    "Low-F and unsupported panel before fitting",
+    "Interrupted or explicitly incomplete solver and final replay mismatch remain incomplete",
+    "Partial export unloadable before factory"
+  ],
+  "actions": {
+    "git_writes": 0,
+    "tests": 0,
+    "server_operations": 0,
+    "git_readonly_status": 1,
+    "project_source_imports": 0,
+    "source_parses": 0,
+    "accepted_source_edits": 0,
+    "compilations": 0,
+    "canonical_or_index_edits": 0,
+    "credential_access": 0,
+    "new_agents": 0,
+    "base_weight_loads": 0,
+    "fits": 0,
+    "scientific_fits": 0,
+    "scientific_data_reads": 0
+  },
+  "limitations": [
+    "Source completion and static reading establish no behavior acceptance or efficacy",
+    "ROOT owns final source closure pinning, focused execution and integration receipts",
+    "No scientific data, actual weights, server, credentials, final-mainline selection or real-run release"
+  ],
+  "stop_statement": "ALLSTOP: after this receipt no remaining calibration source/test/receipt writers or owned background processes. Further writes require a new explicit ROOT assignment."
+}

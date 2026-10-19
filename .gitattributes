@@ -533,3 +533,7 @@ tests/native_joint_operator_v001/** -text whitespace=blank-at-eol,blank-at-eof,s
 
 # Keep executed unittest-conversion bytes, including its indented empty lines.
 tests/native_joint_operator_v001/test_joint_model.py -text whitespace=-blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# D273 preserve exact NEW control source/test bytes.
+src/virtualst/native_joint_controls_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+tests/native_joint_controls_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

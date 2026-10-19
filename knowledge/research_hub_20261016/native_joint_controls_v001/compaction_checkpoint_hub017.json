@@ -1,0 +1,218 @@
+{
+  "schema": "virtualst.native_joint_controls.compaction_checkpoint.v001",
+  "recorded_utc": "2026-10-19T10:14:31.229624+00:00",
+  "event": "HUB_V017_20261019_OBSERVED_AUTOMATIC_COMPACTION",
+  "status": "UNVALIDATED_PARTIAL_SOURCE_DRAFT_ALL_WRITERS_STOPPED",
+  "source_test_pins": [
+    {
+      "path": "src/virtualst/native_joint_controls_v001/__init__.py",
+      "bytes": 82,
+      "sha256": "1ded44972582f7c954a462f3849b674be243f09790cf51017c2e612210d583b4"
+    },
+    {
+      "path": "src/virtualst/native_joint_controls_v001/contracts.py",
+      "bytes": 3187,
+      "sha256": "067176c9860c636798a11a9ac16ff3265f0b657a29534ec28d19a5ded11bf0e7"
+    },
+    {
+      "path": "src/virtualst/native_joint_controls_v001/controls.py",
+      "bytes": 44423,
+      "sha256": "be57ba8d7e7b8e1dd3640deb46a81e451ce9359c5928e1014982736da4c69d20"
+    },
+    {
+      "path": "src/virtualst/native_joint_controls_v001/persistence.py",
+      "bytes": 23278,
+      "sha256": "5ee5543ae1b514acbad510a3aaea4eb85968a38b5b79f429819914e5334c063e"
+    }
+  ],
+  "helper_receipts": [
+    {
+      "path": "knowledge/research_hub_20261016/native_joint_controls_v001/control_completion.json",
+      "bytes": 5463,
+      "sha256": "dfadc64bf11d51acb011fdf5765a1a4c8c495a5bc74eb2d12c02f90217875ea0"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_joint_controls_v001/calibration_completion.json",
+      "bytes": 11921,
+      "sha256": "c38257c20fbbad432c662eae62949ec2e880aa952015ac3204f3a9dbaf368071"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_joint_controls_v001/persistence_completion.json",
+      "bytes": 4041,
+      "sha256": "9e47870d9976692ccd12be874858bfa4e48bbd7e483270e7743f5a614ad81e00"
+    }
+  ],
+  "absent_files": [
+    "src/virtualst/native_joint_controls_v001/calibration.py",
+    "tests/native_joint_controls_v001/control_fixture.py",
+    "tests/native_joint_controls_v001/test_controls.py",
+    "tests/native_joint_controls_v001/test_calibration.py",
+    "tests/native_joint_controls_v001/test_persistence.py",
+    "tests/native_joint_controls_v001/test_fit.py"
+  ],
+  "critical_pins": [
+    {
+      "path": "src/virtualst/native_joint_controls_v001/__init__.py",
+      "bytes": 82,
+      "sha256": "1ded44972582f7c954a462f3849b674be243f09790cf51017c2e612210d583b4"
+    },
+    {
+      "path": "src/virtualst/native_joint_controls_v001/contracts.py",
+      "bytes": 3187,
+      "sha256": "067176c9860c636798a11a9ac16ff3265f0b657a29534ec28d19a5ded11bf0e7"
+    },
+    {
+      "path": "src/virtualst/native_joint_controls_v001/controls.py",
+      "bytes": 44423,
+      "sha256": "be57ba8d7e7b8e1dd3640deb46a81e451ce9359c5928e1014982736da4c69d20"
+    },
+    {
+      "path": "src/virtualst/native_joint_controls_v001/persistence.py",
+      "bytes": 23278,
+      "sha256": "5ee5543ae1b514acbad510a3aaea4eb85968a38b5b79f429819914e5334c063e"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_joint_controls_v001/control_completion.json",
+      "bytes": 5463,
+      "sha256": "dfadc64bf11d51acb011fdf5765a1a4c8c495a5bc74eb2d12c02f90217875ea0"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_joint_controls_v001/calibration_completion.json",
+      "bytes": 11921,
+      "sha256": "c38257c20fbbad432c662eae62949ec2e880aa952015ac3204f3a9dbaf368071"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_joint_controls_v001/persistence_completion.json",
+      "bytes": 4041,
+      "sha256": "9e47870d9976692ccd12be874858bfa4e48bbd7e483270e7743f5a614ad81e00"
+    },
+    {
+      "path": "coordination/research_hub_20261016/NATIVE_JOINT_CONTROLS_SOURCE_SLICE_v001.md",
+      "bytes": 9398,
+      "sha256": "f68a1b65c364f5bba8c91d000060babe8bfff715938adc0916599ca44ad01e61"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_joint_operator_v001/math_intake_v001.json",
+      "bytes": 3173,
+      "sha256": "21255a65d38cf938923e084bea8268f34c3f97f7343f27967486c12b2f71a7b9"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_joint_operator_v001/source_intake_v001.json",
+      "bytes": 32168,
+      "sha256": "7132b13df86a292d4e56aa1b6a66e5bce4a8975112ae3184f8f5e263996fcc52"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_envelope_v001/source_intake_v001.json",
+      "bytes": 23751,
+      "sha256": "38d0f4bcb09b9169ac0b2c574a0fa7e28a65df858867d5e1cc3e1862f85c4629"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_envelope_v001/paradigm_native_inference_construction_v002.md",
+      "bytes": 51958,
+      "sha256": "4aeb6463a941818fda691afe36402e86583656300bea2453010690519b1862ff"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_envelope_v001/paradigm_native_inference_construction_v002.json",
+      "bytes": 28973,
+      "sha256": "a6bfe78e99edef2c4fb0686cb2fda16d251d28b98ddb0771e4b1d70bba653d57"
+    },
+    {
+      "path": "work/research_hub_20261016/private_sync_v037.json",
+      "bytes": 12961,
+      "sha256": "f30f7e0fd7f6c20a7a92f79673ed3b64a58e8c189bbd47f2d15901b952e0b73e"
+    }
+  ],
+  "frozen_authority_checks": [
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_query_v001/source_intake_v001.json",
+        "bytes": 6871,
+        "sha256": "25c1dc7eaba0ad214ba4c86117bd2d578ed45c329de0a002986fb9d54bf153bf"
+      },
+      "keys": [
+        "source_and_tests"
+      ],
+      "matched": 14
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_relation_v001/source_intake_v001.json",
+        "bytes": 6928,
+        "sha256": "61c90a2e696b74f53e35b72478a70443e919d5c670e116fd09f680ecb5bb2182"
+      },
+      "keys": [
+        "source_dependency_test_pins"
+      ],
+      "matched": 22
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_relation_v002/source_intake_v001.json",
+        "bytes": 15328,
+        "sha256": "8001351946d4de683b305fd654c47f9b72fcc01b5c2670536daa782f0eb8056b"
+      },
+      "keys": [
+        "source_closure",
+        "test_and_fixture_pins"
+      ],
+      "matched": 31
+    },
+    {
+      "authority": {
+        "path": "work/research_hub_20261016/native_transfer_server_v001/run01/prepared_card.json",
+        "bytes": 61079,
+        "sha256": "72eb3454eacd4172545c474f3457de45f440b2ce11871d99ca717535146dd3e5"
+      },
+      "keys": [
+        "source_pins"
+      ],
+      "matched": 245
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_envelope_v001/source_intake_v001.json",
+        "bytes": 23751,
+        "sha256": "38d0f4bcb09b9169ac0b2c574a0fa7e28a65df858867d5e1cc3e1862f85c4629"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 46
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_joint_operator_v001/source_intake_v001.json",
+        "bytes": 32168,
+        "sha256": "7132b13df86a292d4e56aa1b6a66e5bce4a8975112ae3184f8f5e263996fcc52"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 51
+    }
+  ],
+  "all_source_writers_stopped": true,
+  "source_imports": 0,
+  "compilations": 0,
+  "tests": 0,
+  "fits": 0,
+  "scientific_fits": 0,
+  "server_connections": 0,
+  "credential_reads": 0,
+  "scientific_queue": [],
+  "git": {
+    "local_commit": "68b8a51b9ed0e3e21b24343828fb8b47c6540eed",
+    "tree": "bb4d15308bd6b79f233216efddfe408585674f4d",
+    "remote_main_last_live_read": "89a56ac64a8c5ebb4660718bd0ab0cabd869a66f",
+    "remote_private": true,
+    "owner": "fsy2004/VirtualST_Methods",
+    "status": "LOCAL_AUDITED_60_BLOBS_COMMITTED_REMOTE_NOT_SYNCHRONIZED",
+    "transport": "TWO_TERMINAL_GIT_HTTPS_FAILURES; gh API remains accessible",
+    "git_object_api_writes_performed": 0,
+    "next": "Create immutable audited commit blobs/tree/commit via Git API only if resulting exact tree/commit match; lease main expected old89, forcefalse. Never include current D271/D272 worktree changes in the old commit payload. If remote changed unexpectedly preserve it and reconcile."
+  },
+  "interface_lock": "FINAL_LOCK_P10; exact 10 keys and three modes in both model/persistence/calibration receipts; earlier crossed 9-key messages superseded",
+  "next": "After child READY/final actual-ID ACK settle existing source interfaces, implement calibration/fixture/tests and complete targeted control gradient/live-code/native boundary/ancestry/fresh-H persistence checks; preserve frozen JCO/envelope and method-first grouped real validation."
+}

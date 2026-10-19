@@ -4,33 +4,36 @@ Develop a substantial, reproducible improvement in H&E-to-spatial gene expressio
 using public existing data and rented computation. Known methods are eligible
 starting points. Final scientific mainline remains the user's decision.
 
-## Current research entry / D278, PLAN12.4, 2026-10-19
+## Current research entry / D282, PLAN12.8, 2026-10-19
 
 Current work follows cell/molecular biology -> mathematical object -> own
-learning/inference algorithm -> clinically feasible VirtualST use. The internally
-constructed [native tissue-response inverse](knowledge/research_hub_20261016/native_paradigm_v001/biological_paradigm_root_intake_v001.json)
-now has a complete finite CPU learner in `native_response_v001`: anchored B gene
-coordinates, signed cross-region morphology response, nuisance-profiled inverse,
-native-count learning and frozen C scalar mixing. Its [source intake](knowledge/research_hub_20261016/native_response_v001/source_intake_v001.json)
-records57distinct constructed contracts with explicit reuse, actual invented RGB
-learning/export/fresh-H roundtrip, independent direct/eco fitting and all original
-failures. A harness routing defect lost3original full report JSONs; original raw
-test logs/events and derived summaries survive, with unknown fields declared.
-No actual encoder/WSI/CUDA/scientific efficacy or clinical-readiness claim follows.
+learning/inference algorithm -> clinically feasible VirtualST use. Native
+tissue-response inversion now has NEW `native_response_v002` numerical extension
+and `native_response_study_v001` four-arm evidence workflow. Its [source intake](knowledge/research_hub_20261016/native_response_study_v001/source_intake_v001.json)
+records69distinct constructed contracts (13same-source numerical passes reused,
+56NEW evaluation/runner/integration passes),15NEWsource/5fixture-tests and53source
+closure. A genuine invented RGB workflow independently fit inverse/full-F direct/
+same-B direct/same-B eco, exported/reloaded/dropped models serially, sealed all8
+held predictions before2once-only truth reads, and passed fresh-process saved-only
+rescore plus independent NumPy arithmetic.5actualfitentries=4complete+1deliberate
+failed-adjoint partial;12committed optimizer updates/1rollback. No scientific gain
+or actual encoder/WSI/CUDA/clinical-readiness claim follows. Initial harness and
+intake metadata-check failures are retained.497old frozen authority entries MATCH.
 
-The [mechanism competition audit](knowledge/research_hub_20261016/native_paradigm_v001/mechanism_competition_v001.json)
-records21qualified source entries/44queries, including SciSt/GHIST/XFuse/program
-methods. Current inverse is a candidate, not a final mainline or priority claim.
-Next complete its full-slide numerical/resources and prediction-before-truth fair
-study interfaces; a general zero-RHS large-system branch remains incomplete.
-PMRI-JCO/envelope/controls and CCCT remain preserved comparisons/alternatives.
-No actual scientific card or server job is queued.
+The [whole-slide learning construction](knowledge/research_hub_20261016/native_response_study_v001/fullslide_root_intake_v001.json)
+now specifies gene-block adjoint compression, complete-case F finite-PCG image
+replay, separate qualified implicit gradients and full preparation/resource/state
+contracts. Mathematics is internally accepted; NEW six-module implementation and
+its equivalence/resource checks are next and remain unexecuted. Server OFFLINE/no probes/credentials and
+no scientific card/job queued. Final mainline remains the user's decision.
+The [D276 mechanism/competition intake](knowledge/research_hub_20261016/native_paradigm_v001/biological_paradigm_root_intake_v001.json)
+and frozen [v00157-contract evidence](knowledge/research_hub_20261016/native_response_v001/source_intake_v001.json)
+remain unchanged, including3irrecoverable original full-report metadata losses and
+preserved raw logs/UNKNOWN work. PMRI-JCO/envelope/controls/CCCT remain alternatives.
 
-The [joint full-stack review](knowledge/research_hub_20261016/project_reanchor_hub016_v001.md)
-satisfies root15/app5; next reviews root20/app10. Use [PLAN.md](PLAN.md),
-[STATE.md](STATE.md), [HANDOFF_N3.md](HANDOFF_N3.md) and the
-[role registry](coordination/research_hub_20261016/thread_registry.json) for current
-ownership and dependencies. Sole hub V019; METHODV015 standby/frozen, LITV004 stopped.
+Use [PLAN.md](PLAN.md), [STATE.md](STATE.md), [HANDOFF_N3.md](HANDOFF_N3.md) and the
+[role registry](coordination/research_hub_20261016/thread_registry.json). Sole hub
+V020; METHODV015 standby/frozen, LITV004 stopped. Root19/app9; next reviews20/10.
 
 Latest actual [NativeTransfer](knowledge/research_hub_20261016/native_transfer_actual_result_v001.json)
 fixed primary -2.6673857767% is below the strict>20% useful minimum. Earlier

@@ -1,8 +1,8 @@
 # VirtualST research plan
 
-Version12.4 / 2026-10-19 / D278. D211 whole-project reanchor retained.
+Version12.8 / 2026-10-19 / D282. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
-Current hub V019 01a15407-2036-7621-8fe0-2f9586979a10; predecessorV018 ALLshared/index/Git/server/source activity STOPPED.
+Current hub V020 01a15477-32e0-7ad2-b644-bc55f90c5ee0; predecessorV019 ALLshared/index/Git/server/source activity STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English project records. Routine gpt-6.1-sol/ultra;
 key innovation only gpt-6-astra/ultra; no fallback/runtime attestation.
@@ -54,6 +54,47 @@ Do not rescue old candidates with more steps/rank/data/caps or rewrite old outco
 Correct a concrete issue in a NEW version and charge all fitting work.
 
 ## L2 — Active D253 algorithm/paradigm rebuild
+
+### D281 current own-method computational closure and full-slide construction
+
+NEW native_response_v002 + native_response_study_v001 complete69distinct local
+constructed contracts:13same-source numerical PASS reused plus56NEW evaluation/
+runner/integration PASS. Intake native_response_study_v001/source_intake_v001.json
+pins15NEWsource/5fixture-tests/53production-source closure. Genuine invented RGB
+four-arm public workflow passed serial fit/export/drop, all4leaf preflight,
+8fit+8reload backbonecalls,8held predictions sealed before2once-only truth reads,
+same/fresh-process saved-only rescore and independent NumPy risk arithmetic.
+Five actual fit entries=4complete+1failed-adjoint partial;13attempts/12commits/
+1rollback. Preserve first harness import/virtual-file failures and intake-metadata
+repair; no rerun of the13settled numeric checks or old suites.497frozen entries MATCH.
+
+Current mathematical frontier: complete bounded-memory whole-slide learning with
+the actual native-risk denominators, global frozen geometry/inventory and lawful
+H-only deployment. Keep finite-PCG replay and all-RHS implicit derivatives as
+explicitly different contracts unless an equivalence/error statement applies.
+Fullslide learning MD/JSON is internally accepted by fullslide_root_intake_v001.json.
+First source is F finite-PCG replay in NEW native_response_stream_v001 six-module
+frontier; source/region reader remains UNIMPLEMENTED. ROOT next specifies exact
+interfaces/disjoint scope and implements necessary constructed equivalence. All
+helpers STOPPED; existing69-contract source remains frozen.
+Real encoder/WSI/CUDA scaling and scientific utility remain unmeasured. Server
+OFFLINE/no probes/credentials; scientific queue EMPTY; grouped real validation
+after mechanism/resource maturation, final scientific mainline user-owned.
+
+### D279 source-construction record (computationally closed by D281)
+
+Direct user is shutting down the rented server and asks continuous local progress.
+No server probes/connections/credential access or actual scientific job. Extend
+in NEW native_response_v002 while preserving acceptedv001/57contracts and raw
+older459entries. Resolve large zero-RHS first-order response gradient with a
+matrixfree adjoint, and retain actual backward work/failure in training receipts.
+NEW native_response_study_v001 closes four independently fitted arms (response,
+full-F direct,same-B direct,same-B eco), serial fit/export/reload/drop, all held
+predictions sealed before once-only truth and independent saved-only rescore.
+Contract NATIVE_RESPONSE_LOCAL_STUDY_SOURCE_v001.md and registryD279 govern
+disjoint source-only helpers. ROOT executes necessary NEW contracts and one
+invented local RGB-to-fourfit-to-heldseal-to-truth-to-rescore path after ALLSTOP.
+No actual data/weights/CUDA/server or clinical/scientific-efficacy release.
 
 ### D277 current own-method implementation
 
@@ -576,3 +617,21 @@ D275 / 2026-10-19T11:57:47.454718+00:00: actual V018 automatic compaction observ
 
 
 D275 FINAL ACTUAL-ID REGISTRATION / 2026-10-19T12:07:20.331142+00:00: READY sole hub V019 01a15407-2036-7621-8fe0-2f9586979a10; predecessor V018 01a153a8-7814-7143-b4c6-9648fc7b805b permanently ALL shared/index/Git/server/source STOPPED after this registration. Exact READY,29critical pins,8unchanged preparation canonical pins+2creation metadata pins and459frozen authority ENTRIES independently MATCH. NEW native_paradigm_v001 remains PARTIAL/UNVALIDATED:8source/5fixture-test, fit.py/runner.py and evaluation/fit/integration tests absent;0imports/AST/compile/tests/fits. All4wave2scopes ALLSTOP including INCOMPLETE evaluation draft. Same METHODV015/LITV004 stopped. Sidebar52/membertrue. Root18/review15/next20;APP8/review5/next10,no due review. Continue whole paradigm modular construction after ACK; no actual scientific queue/server/credentials/finalmainline selection. Local/private baseline93c312f matched; D274/D275 work UNCOMMITTED. Latest direct-user AGENTS replacement additionally requires all organization to serve AI indexing/retrieval: stable IDs, semantic module names, layered entries, machine-readable purpose/I-O/dependency/source/status manifests; synchronize indexes/references/old-new path maps on moves or renames.
+
+
+## D280 / Actual continuation; local-only source checkpoint
+
+D280 / 2026-10-19T14:00:26.917709+00:00: actual V019 automatic compaction observed. All D279 source helpers explicitly ALLSTOP. NEW responsev00210source + studyv0015source +5fixture/test files exist,64authored tests UNEXECUTED;0imports/AST/compile/tests/fits. Exact pins/pending in knowledge/research_hub_20261016/native_response_study_v001/compaction_checkpoint_hub019.json;497frozen authority ENTRIES independently MATCH (459old+38responsev001). ONE V020 via manifests/continuation_20261019_hub_v019.json, READ_ONLY until exact READY/finalactualID ACK. Root19/review15/next20;APP8 before creation->9/next10,no due review. Latestuser has shut down server: local-only/no probes/credentials. LocalHEAD186044a; currentD279/D280 uncommitted. Fix runner I/O retry/latefailure presentation and execute genuine fourfit constructed path after ACK. No scientificcard/efficacy/clinical/finalmainline claim.
+
+
+D280 FINAL ACTUAL-ID REGISTRATION / 2026-10-19T14:08:15.600855+00:00: READY sole hub V020 01a15477-32e0-7ad2-b644-bc55f90c5ee0; predecessor V019 01a15407-2036-7621-8fe0-2f9586979a10 permanently ALL shared/index/Git/server/source STOPPED after this registration. Exact READY,34critical pins,8unchanged preparation canonical pins+2creation metadata pins and497frozen authority ENTRIES independently MATCH. NEW responsev00210sources/studyv0015sources/5fixture-tests remain UNVALIDATED,64authoredtests UNEXECUTED,0newimports/AST/compile/tests/fits. All3sourcehelpers ALLSTOP; METHODV015/LITV004 frozenstopped. Sidebar53/membertrue. Root19/review15/next20;APP9/review5/next10,no due review. ServerOFFLINE per latestuser,no probes/connection/credentials. LocalHEAD186044a,D279/D280uncommitted. Continue concrete local runner repair/focusedcontracts/genuineinvented4fit publicpath after ACK, then sustained biological-mathematical algorithm/resource construction before GROUPED realvalidation. No sciencecard/clinical/efficacy/finalmainline claim.
+
+
+## D281 / Local four-arm computational closure
+
+D281 / 2026-10-19T14:27:33.616592+00:00: NEW native_response_v002 + native_response_study_v001 computational coverage COMPLETE: 69distinct constructed contracts,13same-source numerical PASS reused from integrated01+56first-executed evaluation/runner/integration PASS in affected02; not69final-suite reruns. 15NEWsource/5fixture-tests/53production-source closure pinned in knowledge/research_hub_20261016/native_response_study_v001/source_intake_v001.json. Actual invented RGB four independently learned inverse/fullFdirect/Bdirect/Beco arms completed serial fit/export/drop, all4leaf preflight,8reload-backbone calls/8held predictions sealed before2once-only original truth reads, and same/fresh-process saved-only rescore. Five actual fit entries=4complete predictors+1deliberate failed-adjoint partial return;13optimizer attempts/12commits/1rollback. Initial3test-module load errors from missing shared-fixture path and virtual-module dependency-scan error retained;0fits in that first run. Runner original-I/O preservation, separate latefailure resource status and five new negative contracts passed; report metadata-check repair retained without refitting. ROOT independent saved-array NumPy risk arithmetic PASS;497old frozen authority ENTRIES MATCH. All source/review writers STOPPED; one disjoint critical MATH-ONLY full-slide construction remains active. No science/realencoder/WSI/CUDA/server/credentials. Finalmainline user-owned; actualqueueEMPTY. Next mature bounded-memory whole-slide learning before GROUPED real validation; ordinary authorized progress/private raw-byte sync continues.
+
+
+## D282 / Whole-slide learning mechanism and resource construction
+
+D282 / 2026-10-19T14:32:35.215743+00:00: FULL whole-slide learning MD696lines/JSON accepted internally after2packet+18staticinputpins MATCH. Own-family native masked-gene-risk adjoint compression into hidden/molecular coordinates and two adaptive-tail passes preserve complete-case response coupling and complete patient denominators. First implementation is F finite-PCG/custom-zero-gradient replay; all-RHS I is a separately qualified NEW implicit-gradient contract, including primal/adjoint/dKz/ReLU errors. Complete preparation/teacher/initializer/C/export/provider/prefix/resource/transaction and losing regimes are specified; original DEQ selected reading credited. 6module native_response_stream_v001 frontier is UNIMPLEMENTED/UNEXECUTED/UNMEASURED. Root intake fullslide_root_intake_v001.json; allhelpersALLSTOP. Next exact NEW interface/scope and F implementation with necessary constructed equivalence; no source/card/server/scientific release, finalmainline user-owned.

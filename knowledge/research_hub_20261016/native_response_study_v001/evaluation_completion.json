@@ -1,0 +1,81 @@
+{
+  "schema": "virtualst.native_response_study.v001.evaluation_source_checkpoint",
+  "worker": "/root/local_study_evaluation",
+  "owner": "rootV019",
+  "checkpoint_reason": "ROOT_ACTUAL_AUTOMATIC_COMPACTION_V019_TO_V020",
+  "status": "SOURCE_IMPLEMENTED_UNEXECUTED_VERIFICATION_INCOMPLETE",
+  "source_stopped": true,
+  "ALLSTOP": true,
+  "scope": [
+    "src/virtualst/native_response_study_v001/evaluation.py",
+    "tests/native_response_study_v001/test_evaluation.py",
+    "knowledge/research_hub_20261016/native_response_study_v001/evaluation_completion.json"
+  ],
+  "source_pins": [
+    {
+      "path": "src/virtualst/native_response_study_v001/evaluation.py",
+      "bytes": 30069,
+      "sha256": "145082d58673d1ba5e5c812734b5573cf66639dca80392382ec4a27bc5c8d82a"
+    },
+    {
+      "path": "tests/native_response_study_v001/test_evaluation.py",
+      "bytes": 29579,
+      "sha256": "4c9ef72f4139340b85081f14c8985309bdd8797d649b692b0592b51d4a0f53ad"
+    }
+  ],
+  "receipt_pin_policy": "Receipt itself is hashed externally after writing; no recursive self-hash.",
+  "implemented_source": [
+    "Own exact four arm IDs and StudyPlan metadata, original full H-only slide/source/panel/model bindings.",
+    "Exclusive output roots, manifest last, explicit partial failure receipts, strict bounded JSON/NPY helpers only reused from accepted old evaluator.",
+    "All predictions preflighted, copied and completely revalidated before first original truth callback.",
+    "Original held case_id string callback exactly once in declared order; exact NativeTruth type and support SET; original extra/reordered gene axes retained.",
+    "Self-contained saved original truth arrays and copied predictions; independent saved-only score recomputation without source/model/factory/original input reopening.",
+    "Case SSE/nobs; patient pooled SSE/nobs then equal patients; known sources unioned across shared patients then equal conservative components; unknown source remains null and makes source aggregate unavailable.",
+    "Independent mean-case-relative and relative-of-aggregate contrasts, explicit zero/nonfinite denominator statuses, no epsilon/pvalues/automatic success.",
+    "Saved report canonical-byte comparison rejects risk forgery and boolean-as-zero equality; strict actual bool NPY bytes, source/code provenance and identity bindings."
+  ],
+  "public_api": {
+    "PredictionWriter": "PredictionWriter(plan,directory,*,panel_gene_ids,panel_identity,model_refs,deadline=inf)",
+    "add": "add(arm_id,slide,means)",
+    "finish_return_fields": ["status", "complete", "manifest", "directory", "manifest_path", "prediction_seal_identity"],
+    "preflight_prediction_set": "preflight_prediction_set(plan,directory)",
+    "evaluate_saved_predictions": "evaluate_saved_predictions(plan,predictions_directory,output_directory,*,truth_reader,deadline=inf)",
+    "evaluate_return_fields": ["status", "complete", "manifest", "report", "directory", "manifest_path", "report_path", "prediction_seal_identity", "truth_read_calls"],
+    "score_saved": "score_saved(directory) returns exact sealed plain report; evaluate result.report is its independent saved rescore.",
+    "truth_reader_argument": "Original declared held case_id string, once each, in held_case_ids order."
+  },
+  "unexecuted_test_method_count": 35,
+  "authored_test_coverage": [
+    "Throwing truth barrier, corrupted final prediction zero callback, once-only all held cases and saved-only rescore.",
+    "Nonuniform case/patient/source weights, original truth axis preservation, panel/support SET, empty-case rejection.",
+    "Unknown source/patient, known-source union components, alias leakage, exact truth source, zero denominator contrasts.",
+    "Exact new arm IDs, invalid means/duplicate/changed slides, exclusive roots and manifest-last ordering.",
+    "Prediction source/slide/panel/model/complete forgery, saved plan/code/report/truth/read-count forgery, boolean NPY actual bytes and report bool-as-zero.",
+    "Actual NPY dtype/shape/order, allocation and byte-record types, unknown inventory/failed marker, deadlines before truth and during truth, exact plan/truth types."
+  ],
+  "execution": {
+    "imports": 0,
+    "AST_parses": 0,
+    "compiles": 0,
+    "test_methods_executed": 0,
+    "fits": 0,
+    "numerical_experiments": 0,
+    "server_or_credentials_access": 0,
+    "new_agents_or_chats": 0,
+    "background_processes_started": 0,
+    "active_owned_processes": 0,
+    "verification_performed": "Source reading, authored source review, text method count, raw byte length and SHA256 only."
+  },
+  "missing_owned_files": [],
+  "remaining_work": [
+    "ROOT must first confirm all source writers ALLSTOP and resume ownership under V020.",
+    "ROOT alone must execute the 35 authored evaluator methods and finite integrated study; no behavior or scientific outcome has been validated here.",
+    "Perform runtime interface verification with runner and ROOT fixtures; failures, if any, must be preserved and repaired under re-established ownership."
+  ],
+  "known_implementation_defects_at_checkpoint": [],
+  "limitations": [
+    "Runtime correctness, method count execution and integrated workflow remain UNVERIFIED.",
+    "Cooperative saved integrity and provenance hashes do not constitute a malicious-Python sandbox or external signature.",
+    "No scientific efficacy, biological or clinical claim follows from this source checkpoint."
+  ]
+}

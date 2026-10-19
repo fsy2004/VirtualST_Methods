@@ -1,0 +1,132 @@
+{
+  "schema": "virtualst.native_response.numerics_completion.v002",
+  "date": "2026-10-19",
+  "decision": "D279",
+  "task": "/root/response_numerics",
+  "owner": "01a15407-2036-7621-8fe0-2f9586979a10",
+  "status": "SOURCE_COMPLETE_UNEXECUTED_ALLSTOP",
+  "contract": "coordination/research_hub_20261016/NATIVE_RESPONSE_LOCAL_STUDY_SOURCE_v001.md",
+  "scope": [
+    "src/virtualst/native_response_v002/solver.py",
+    "tests/native_response_v002/test_solver_v002.py",
+    "knowledge/research_hub_20261016/native_response_v002/numerics_completion.json"
+  ],
+  "model_routing": {
+    "requested_model": "gpt-6.1-sol",
+    "requested_reasoning_effort": "ultra",
+    "fallback_used": false,
+    "independent_hidden_runtime_attestation": "UNAVAILABLE"
+  },
+  "server_policy": "LOCAL_ONLY_NO_SERVER_PROBE_CONNECTION_CREDENTIALS_DATA_WEIGHTS_CUDA",
+  "pins": [
+    {
+      "path": "src/virtualst/native_response_v002/solver.py",
+      "bytes": 24938,
+      "sha256": "3c3bf30db1104a3b07e5ef6cf650eb371acc3bf0caf7133b35f77ee2f788f02c"
+    },
+    {
+      "path": "tests/native_response_v002/test_solver_v002.py",
+      "bytes": 18356,
+      "sha256": "2345cfe456224f7a71ed84428d0c09db5be6680bbb9a43470ee6d1c0c1af9f81"
+    }
+  ],
+  "authored_unexecuted_test_count": 13,
+  "authored_unexecuted_tests": [
+    {
+      "method": "test_general_zero_rhs_all_parameter_gradients_match_independent_dense",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "method": "test_large_zero_r_full_input_gradients_and_live_backward_receipt",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "method": "test_large_nonzero_residual_zero_backprojection_has_no_dimension_cap",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "method": "test_zero_rhs_never_uses_dense_K_or_Q_forward_or_backward",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "method": "test_inference_needs_no_adjoint_and_report_remains_plain",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "method": "test_incomplete_adjoint_raises_named_error_and_blocks_optimizer_proposal",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "method": "test_backward_deadline_is_checked_even_after_complete_primal",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "method": "test_mid_adjoint_deadline_retains_verified_partial_work",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "method": "test_changed_saved_input_is_a_named_failed_adjoint",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "method": "test_multiple_backward_entries_are_retained_in_same_report",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "method": "test_ordinary_nonzero_forward_and_finite_gradients_match_frozen_v001",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "method": "test_large_exact_zero_A_still_uses_connected_b_over_lambda",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "method": "test_zero_upstream_needs_no_adjoint_iterations_and_returns_zero_gradients",
+      "status": "AUTHORED_UNEXECUTED"
+    }
+  ],
+  "implementation": {
+    "unchanged_paths": "Ordinary nonzero finite PCG arithmetic and exact A=0 connected b/lambda arithmetic retained in v002; v001 files untouched. NEW tests compare their actual values and finite gradients when ROOT executes.",
+    "zero_rhs_primal": "For nonzero A and exactly b=A^T Q r=0, custom autograd Function returns exact primal z=0 at arbitrary NK; no dense Q/K, no 128 cap.",
+    "adjoint": "Backward solves K v=upstream by finite matrixfree PCG under no_grad, using the declared lambda-plus-weighted-squared-block diagonal and one q-by-q Schur Cholesky; each accepted proposal receives a fresh true residual. Same max_iterations/rtol/atol/deadline as primal invocation.",
+    "all_input_gradient": "With v detached, reenable autograd on all seven saved floating inputs and differentiate v^T A^T Q r + 0*lambda. Both block families, r, Omega, nuisance and gamma dependencies retain their first-order paths; lambda derivative is zero. Q is reconstructed and differentiated through its separately counted small Cholesky.",
+    "reporting": "Same plain report object is retained live. Primal complete is separate from gradient_complete. Mutable backward dictionary records entries/status/calls_entered/returned/failed and attempted/verified-returned iterations, RHS norm, true residual, tolerance, adjoint residual/lambda bound, costs, gradient-autograd attempts/returns and failure. No learned tensors in report.",
+    "failure": "IncompleteResponseAdjoint(RuntimeError) attaches solver_report by object identity. Budget, curvature, nonfinite, saved-input mutation and deadline failures publish a FAILED backward receipt, gradient_complete=false and no returned gradient. ROOT actual-fit rollback integration is separately owned.",
+    "memory": "No dense Q or K allocation in any v002 solver path. Cached E*m*K blocks, nuisance design/small factor, working Krylov vectors and differentiable RHS graph remain. Ordinary finite-autograd iteration intermediates and internal Schur/backward workspace are not claimed as O(E)-only or fully measured.",
+    "derivative_qualification": "First-order only, once_differentiable. Finite adjoint residual/lambda bounds ||v-v_exact|| in exact arithmetic; no full parameter-gradient error certificate or exact implicit-gradient claim."
+  },
+  "source_reasoning_only": [
+    "At z=0, dz=K^-1 db because dK*z=0. Hence the scalar v_detached^T A^T Q r yields the required first-order dependencies.",
+    "For lambda>0 and SPD profiled Q, K is SPD; the true adjoint residual divided by lambda bounds adjoint solution error in exact arithmetic.",
+    "No primitive numerical assertion has been executed by this helper; all matrices in test files are authored invented-source fixtures only."
+  ],
+  "actions": {
+    "project_imports": 0,
+    "ast_parse": 0,
+    "compile": 0,
+    "tests_executed": 0,
+    "model_fits": 0,
+    "scientific_fits": 0,
+    "numerical_experiments": 0,
+    "scientific_arrays_opened": 0,
+    "weights_opened": 0,
+    "cuda": 0,
+    "server_probes": 0,
+    "server_connections": 0,
+    "credentials": 0,
+    "git_commands": 0,
+    "canonical_index_edits": 0,
+    "v001_edits": 0,
+    "other_scope_edits": 0,
+    "new_agents": 0,
+    "new_chats": 0,
+    "background_processes": 0
+  },
+  "unresolved": [
+    "ROOT must execute the 13 NEW authored methods only after every D279 source writer ALLSTOP, preserve failures and verify pins.",
+    "ROOT owns real fit_response rollback and strict v002 saved-state/source-identity integration checks.",
+    "Finite adjoint may fail the declared iteration/time budget; this is a named transaction failure, never silent success.",
+    "No higher-order derivative guarantee, scientific efficacy or clinical-readiness claim."
+  ],
+  "ALLSTOP": "Only the two owned v002 source/test files and this receipt were written. Source construction is complete and frozen; no writer or background process remains active. No further writes without explicit ROOT follow-up."
+}

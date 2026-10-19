@@ -1,0 +1,500 @@
+{
+  "schema": "virtualst.native_response.fullslide_learning_construction.v001",
+  "id": "NATIVE_RESPONSE_FULLSLIDE_LEARNING_V001",
+  "date": "2026-10-19",
+  "owner_task": "/root/fullslide_response_math",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "requested_route": {
+    "model": "gpt-6-astra",
+    "effort": "ultra",
+    "fallback": false,
+    "runtime_attestation": "Requested dispatch only, not independently exposed hidden runtime"
+  },
+  "status": {
+    "construction": "COMPLETE_MATHEMATICAL_RESOURCE_CONSTRUCTION",
+    "implementation": "UNIMPLEMENTED",
+    "execution": "UNEXECUTED",
+    "scientific_utility": "UNMEASURED",
+    "worker": "COMPLETE_STOPPED_ALLSTOP",
+    "source_imports": 0,
+    "source_compile_ast_tests": 0,
+    "fits": 0,
+    "actual_data_weights_WSI_CUDA_server_reads": 0,
+    "canonical_index_git_writes": 0
+  },
+  "authority": {
+    "handoff_read": "HANDOFF_N3.md D280 lines1-42",
+    "mandate_read": "USER_RESEARCH_PROMPT.md full",
+    "plan_read": "PLAN.md full Version12.6 D280",
+    "later_root_update": "Root reports D281 metadata/source acceptance; its evidence is not evidence for this unimplemented streaming algorithm",
+    "rules_read": [
+      "AGENTS.md",
+      "protocols/RESEARCH_PRINCIPLES_20261014.md",
+      "docs/agents/innovation.md",
+      "docs/agents/skill-routing.md",
+      "knowledge/model_policy.json"
+    ],
+    "registry_scope": "hub020_resource_construction"
+  },
+  "document": {
+    "path": "knowledge/research_hub_20261016/native_response_study_v001/fullslide_learning_construction_v001.md",
+    "bytes": 46154,
+    "sha256": "a1aa2e6f3907b4a86b705b5feb2d7ffae7c8a77fa2a4ee9610f88a36ff6d98de"
+  },
+  "navigation": [
+    {
+      "section": 1,
+      "topic": "Useful task change, actual source facts and original theoretical reading"
+    },
+    {
+      "section": 2,
+      "topic": "Complete same-family computation and native patient-mask objective"
+    },
+    {
+      "section": 3,
+      "topic": "F finite-algorithm replay versus NEW I implicit derivative; all parameter adjoints"
+    },
+    {
+      "section": 4,
+      "topic": "Gene-block adjoint compression and complete two-image-pass transaction"
+    },
+    {
+      "section": 5,
+      "topic": "Concrete internal critiques and completed repairs"
+    },
+    {
+      "section": 6,
+      "topic": "Finite precision, primal/adjoint error and equivalence limits"
+    },
+    {
+      "section": 7,
+      "topic": "Lawful region provider, global geometry, distinct prefix caches and read guards"
+    },
+    {
+      "section": 8,
+      "topic": "Full preparation/teachers/initializer/joint/control/C/export/deployment chain"
+    },
+    {
+      "section": 9,
+      "topic": "Complete storage/computation/I-O/deadline/failure accounting"
+    },
+    {
+      "section": 10,
+      "topic": "Independent equivalence obligations, exact NEW source frontier and losing regimes"
+    }
+  ],
+  "task_specific_change": {
+    "same_family": "Fixed B molecular coordinates, signed tissue-response inversion, nuisance profiling, observed native-count risk",
+    "mechanism": "Compress masked gene-risk adjoints to direct hidden and molecular coordinates before bounded image replay, preserving complete case coupling and complete patient denominators",
+    "foundations_credited": [
+      "implicit differentiation",
+      "matrix-free linear solves",
+      "checkpoint/replay"
+    ],
+    "no_claims": [
+      "causal identified response",
+      "scientific accuracy gain",
+      "actual WSI reader",
+      "constant storage in tissue size",
+      "clinical usability",
+      "final mainline",
+      "new adjoint foundation"
+    ]
+  },
+  "source_facts": {
+    "A": "Frozen inventory/global geometry plus trainable coefficients/context-scale; no adaptive-local input",
+    "global_summary": "Whole-case frozen inventory mean",
+    "image_boundary": "Complete local197 before block11, weighted local196 after late/norm; context prefix CLS before block11",
+    "pooling": "float64 native weights promote weighted pooling",
+    "reference_adaptive": "Distinct modules/parameter storage/cache ownership",
+    "ordinary_solver": "Finite differentiable PCG including preconditioner; detached stopping",
+    "zero_rhs": "Custom first-order finite adjoint",
+    "current_inputs": "Resident RGB/two full image view arrays/full CPU prefixes and strong slide cache ownership"
+  },
+  "target": {
+    "state": "z=(A'QA+lambda I)^-1 A'Qr",
+    "precision": "Q=W-WN(N'WN+gamma I)^-1 N'W",
+    "inverse": "f=ReLU(d+c_B z V')",
+    "deployed": "d+alpha*(f-d)",
+    "objective": "sum M*((f-y)^2+beta*(d-y)^2)/(P*D_patient*c_B^2)",
+    "denominator": "D_patient pools every case and gene observation in selected panel; reject empty B patient",
+    "case_solves": "Independent complete-case Q/K even when cases share patient",
+    "fixed_preparation": [
+      "V",
+      "c_B",
+      "inventory transforms",
+      "panel",
+      "geometry",
+      "masks"
+    ],
+    "no_mask_to_A": true
+  },
+  "derivative_contracts": {
+    "F": {
+      "first_frontier": true,
+      "target": "Same finite computation/custom gradient branch via chain-rule replay",
+      "keeps": [
+        "PCG/preconditioner/Schur/step-size derivatives",
+        "A=0 b/lambda",
+        "zero-RHS custom adjoint reports",
+        "tiny nonzero initial-tolerance b*0 gradient"
+      ],
+      "memory_limit": "Retains finite response unroll history; image graph is bounded",
+      "optional_later": "NEW finite-PCG segment checkpoints with branch tape; not implemented"
+    },
+    "I": {
+      "first_frontier": false,
+      "target": "NEW all-RHS implicit linear-system gradient contract",
+      "equivalent_to_current_finite_unroll": false,
+      "requires": [
+        "fresh primal and adjoint residuals",
+        "dK*z term",
+        "new gradient-mode metadata",
+        "paired F comparison"
+      ],
+      "higher_order_claim": false
+    }
+  },
+  "implicit_adjoint_equations": {
+    "definitions": "v=K^-1*t; er=r-Az; a=Av; qe=Qer; qa=Qa",
+    "r": "qa",
+    "operator_blocks": "barS_i=qe_i*v_i'-qa_i*z_i'; barT_ij=qe_i*v_j'-qa_i*z_j'",
+    "lambda": "-v'*z",
+    "nuisance_helpers": "he=R^-1 N'W er; ha=R^-1 N'W a; e0=er-Nhe; a0=a-Nha",
+    "omega": "a0 elementwise e0",
+    "nuisance_matrix": "-(W*a0)*he'-(W*e0)*ha'",
+    "gamma": "ha'*he",
+    "global_context": "sum_edges inner(barT,T_unscaled) through context-scale tanh and whole-case cbar",
+    "shared_parameters": "Sum all direct/reader/background/operator paths exactly once",
+    "zero_rhs": "z=0 but A/r/Q derivatives can remain nonzero for cancelling r; lambda derivative zero",
+    "zero_operator": "A gradient=(Qr)*(t/lambda)'; r/Q/lambda gradients zero"
+  },
+  "gene_compression": {
+    "gp": "2*M*(p-y)/(P*D_patient*c_B^2)",
+    "s": "indicator(d+c_B z V'>0), actual zero subgradient",
+    "bar_d": "(1-alpha+alpha*s)*gp+2*beta*w*(d-y)",
+    "bar_correction": "alpha*s*gp",
+    "bar_eta": "bar_d times actual softplus derivative including threshold branch",
+    "t": "c_B*bar_correction*V",
+    "bar_h": "bar_eta*W_o",
+    "grad_output": "bar_eta' h and column sums",
+    "resident_NG_required": false,
+    "mandatory_storage_retained": [
+      "G*w head and optimizer",
+      "original assay/count masks",
+      "C seals",
+      "held outputs"
+    ]
+  },
+  "transaction": [
+    "Admit global case geometry/frozen inventory/summary and full patient denominators",
+    "Snapshot theta/Adam/RNG/buffers/flags and immutable source-prefix leases",
+    "No-grad image pass1 produces compact h/r",
+    "Independent case primal F or I solve",
+    "Gene-block loss and t/barh/output-gradient compression",
+    "Complete response backward and coefficient VJP",
+    "Grad image pass2 with detached adjoint surrogate",
+    "Accumulate every B case at unchanged theta",
+    "One AdamW proposal and additional complete no-grad B verification",
+    "Atomic commit or rollback with partial-work/failure receipt"
+  ],
+  "internal_repairs": [
+    "Whole-slide frozen summary instead of chunk-local mean; context/background parameter gradients retained",
+    "Named shared-parameter contribution ledger prevents omitted/doubled direct/reader/operator paths",
+    "Preserve grad=None versus connected zero for AdamW, especially absent initializer lambda",
+    "Full local197 replay and original frozen context-prefix boundary",
+    "Actual ReLU zero convention, near-zero margins and active-set checks",
+    "Actual softplus high-value branch and float64 weighted pooling",
+    "Nonzero implicit dK*z contribution",
+    "Primal, adjoint, loss-adjoint and direct-path errors separated",
+    "Gene adjoints compressed through true full-gene affine output; original/disk NG still charged",
+    "Separate bounded reference/adaptive caches, no owner-guard bypass"
+  ],
+  "numerical_qualification": {
+    "primal_bound": "||dz||<=rho_p/lambda in exact arithmetic",
+    "adjoint_bound": "||dv||<=(rho_a+||t(ztilde)-t(zstar)||)/lambda",
+    "parameter_direction_bound": "||dv||*||b_xi-K_xi*ztilde||+||vstar||*||K_xi||*rho_p/lambda plus direct-gradient change",
+    "fixed_active_Hessian": "2*c_B^2 V' diag(w_i*(alpha*s_i)^2) V",
+    "ReLU_margin": "c_B*||V_g||*rho_p/lambda plus arithmetic allowance",
+    "not_certified": "Residuals alone are not full floating-point/parameter-gradient guarantees",
+    "precision": "Image backbone32, native weighted pool64, heads/operator64; changed backend/reduction/chunk kernels can change floats and branches"
+  },
+  "provider": {
+    "status": "PROPOSED_NO_ACTUAL_WSI_READER",
+    "methods": [
+      "describe",
+      "read_region",
+      "close"
+    ],
+    "all_geometry_first": true,
+    "requires": [
+      "original support/center/component roster",
+      "source identity/version",
+      "dimensions/RGB-alpha-color convention",
+      "coordinate transform",
+      "decoder metadata/limits",
+      "bilinear halo/nominal boxes",
+      "white padding before normalization",
+      "clipped bag weights",
+      "read receipts"
+    ],
+    "mutable_source_guard": "Charged full hashes and per-used-region/replay checks or actual immutable capability; mtime alone insufficient"
+  },
+  "prefix_policy": {
+    "mode": "DISTINCT_ROLE_CACHES_NO_DUALBINDING",
+    "reference": "Bounded own cache to fixed descriptors then release",
+    "adaptive": "NEW typed complete local197/context197 shards",
+    "binding": [
+      "role",
+      "encoder/frozen prefix",
+      "original support slice",
+      "recipe",
+      "input hashes",
+      "shape/dtype",
+      "boundary",
+      "payload hashes",
+      "transaction lease"
+    ],
+    "context": "CLS-only compact reads allowed by inspected model; preserve full prefix identity",
+    "RNG": "Stable eval, private initialization streams and exact replay snapshots; mutable stochastic/batch-dependent state must be controlled or rejected"
+  },
+  "complete_learning": {
+    "preparation": "Stream original assay panel/scalar/axis statistics and B descriptors/inventory; finite source formulas and actual traversals",
+    "axis_vs_teacher_ridge": "Axis fit uses axis_ridge*D_p/n_patient; residual teacher uses distinct constant axis_ridge",
+    "initializer": "e'Qe and declared block penalty, frozen image/direct snapshot, response refresh, lambda absent",
+    "controls": "Independent B/F direct, own prep/panel-order alignment; eco requires receiver+sender graph feature VJP",
+    "C": "All H-only d/f seals before target arithmetic, one saved scalar and bounded saved-arithmetic checks, no response final F refit",
+    "export": "NEW source/schema/gradient-mode/precision binding; no targets/optimizer/RNG/cache",
+    "held": "All arms/cases sealed before once-only held truth and saved-only rescore"
+  },
+  "resources": {
+    "resident_views_bytes": "8*n*3*224^2",
+    "prefix_disk_bytes": "8*n*197*e",
+    "graph_payload_bytes": "40*E",
+    "response_blocks_bytes": "8*(n+E)*m*K",
+    "edge_workspace_bytes": "8*(BE*C^2+2*BE*3*m*K)",
+    "current_explicit_N_bytes": "8*n*m*q",
+    "assay_bytes": "9*n*G_assay plus optional 9*n*G aligned store",
+    "C_seal_bytes": "16*n_C*G",
+    "held_bytes": "8*n_held*G per arm",
+    "F_history": "Iteration-dependent; conservative O(I*((n+E)*m*K+n*m*q+nK+q^2)) numbers, not backend peak",
+    "I_vectors": "O(n*(m+K)+q^2), plus blocks or charged regeneration",
+    "graph_construction": "Candidate checks can be O(n^2), saved E cap does not make setup E-only",
+    "matvec": "A/Q/A' plus fresh residual verification matvec",
+    "cold_image_work": "2n reference prefixes+n reference tails+2n adaptive prefixes",
+    "gradient_image_work": "Two adaptive tail passes+one tail VJP, verification/finalization/C/held additional",
+    "always_charge": [
+      "full model copies",
+      "full head/Adam/rollback",
+      "source/file hashes",
+      "decoder ROI/workspace",
+      "all prefix/descriptor/count/solver/output disk I-O",
+      "all preparation solves/QR",
+      "export/reload factories",
+      "saved rescore",
+      "unknown allocator/library work"
+    ],
+    "formula_example": {
+      "n": 4000,
+      "embedding_width": 768,
+      "two_views_bytes": 4816896000,
+      "two_prefixes_bytes": 4841472000,
+      "measured": false
+    }
+  },
+  "failure": {
+    "deadline_start": "Before opaque provider/factory",
+    "enforcement": "COOPERATIVE_NOT_PREEMPTIVE",
+    "on": [
+      "primal/adjoint failure",
+      "replay/state/source mismatch",
+      "nonfinite",
+      "I-O failure",
+      "deadline",
+      "resource bound"
+    ],
+    "action": "Restore theta/Adam/RNG/buffers; no uncommitted gradient/output seals; retain actual partial work and failure",
+    "silent_rescue": false,
+    "resume": "Recoverable state is not a proven resume implementation"
+  },
+  "independent_obligations": [
+    "Explicit-loop dense A/Q/K versus all root derivatives",
+    "Full graph versus F replay for nonzero/zero/cancelling/tiny RHS and A=0",
+    "Full NG versus compressed h/z adjoints with masks/NaNs/softplus/ReLU/crosschunk edges",
+    "Every active parameter including global-context/background/image/direct/shared and None-gradient semantics",
+    "Independent case systems with complete same-patient denominator",
+    "I dense root comparison with approximate-primal dK*z error and failed adjoints",
+    "Intentionally truncated F-versus-I difference, then convergence qualification",
+    "Replay guards/atomic rollback/resource I-O receipts",
+    "Constructed provider versus resident ROI rendering, no actual WSI claim"
+  ],
+  "new_source_frontier": {
+    "directory": "src/virtualst/native_response_stream_v001/",
+    "existing_or_authored": false,
+    "gradient_mode": "F",
+    "modules": {
+      "contracts.py": "Full manifests/resource/mode/lease/report",
+      "regions.py": "Provider protocol and constructed/resident RGB adapter",
+      "prefix.py": "Distinct-role complete197 shards/replay",
+      "learning.py": "Full-B gene compression/finite response VJP/transaction",
+      "preparation.py": "Stream panel/axes/inventory/teachers",
+      "deployment.py": "Own schema/preflight and complete-case prediction"
+    },
+    "later": [
+      "all-RHS I module/version plus F comparator",
+      "eco/four-arm adapter if absent",
+      "actual WSI decoder"
+    ],
+    "release": "Root registers exact disjoint scope before implementation"
+  },
+  "losing_regimes": [
+    "small cases/replay I-O overhead",
+    "large G head/Adam/output cost",
+    "large C/m/K/dense response blocks",
+    "small lambda/poor conditioning",
+    "ReLU near-zero margins",
+    "decoder/storage limits",
+    "uncontrolled stochastic or batch-dependent image execution",
+    "weak H signal/global coupling overfit"
+  ],
+  "primary_reading": {
+    "index": "knowledge/reading_index.jsonl:200",
+    "original": "work/skill_model_reset_20261014/research/deq_v1.txt:193-285",
+    "url": "https://arxiv.org/abs/1909.01377",
+    "depth": "Selected original Sections3.1.2-3.1.3/Theorem1/Eq11 and beginning3.2, not full-paper reread",
+    "prior": "knowledge/count_solver_construction_20261014.md Section5",
+    "new_web_calls": 0
+  },
+  "memory": {
+    "use": "Historical routing pointer verified against live policy",
+    "citation": "MEMORY.md:14-25",
+    "unverified_current_claims": false
+  },
+  "document_validation": {
+    "method": "PowerShell plain JSON parse plus raw SHA256 input/document checks; no source runtime",
+    "first_attempt": "JSON notation keys e/E collided in case-insensitive PowerShell object conversion, producing only an invalid null placeholder at this owned NEW JSON path; replaced with unique semantic keys before final validation",
+    "final": "PASS_JSON_PARSE_AND_18_INPUT_PINS_PLUS_MD_HASH"
+  },
+  "inspected_input_pins": [
+    {
+      "path": "src/virtualst/native_response_v002/contracts.py",
+      "bytes": 11540,
+      "sha256": "117164757ee8d1c35b8b2ca8ed65baabb93cb202bf385557ca8dbede868f2f10",
+      "read_scope": "Functions/selected source sections identified in MD; whole-file pin is integrity, not full-paper reading claim"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/geometry.py",
+      "bytes": 2993,
+      "sha256": "be8cc5ce28dc6caec8766cdb0d129729e8e6270eaa7e2c4790661bfb72009f11",
+      "read_scope": "Functions/selected source sections identified in MD; whole-file pin is integrity, not full-paper reading claim"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/observations.py",
+      "bytes": 19488,
+      "sha256": "88700f2bb8ddb88d70cdb7200c1aca3adc3f35963a356e87b6464a9b68a4c27f",
+      "read_scope": "Functions/selected source sections identified in MD; whole-file pin is integrity, not full-paper reading claim"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/preprocessing.py",
+      "bytes": 21015,
+      "sha256": "8b1e7de1a26fdb4592f092d0602dee8d7a3b4591278aa03d38bc193172fc50df",
+      "read_scope": "Functions/selected source sections identified in MD; whole-file pin is integrity, not full-paper reading claim"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/operator.py",
+      "bytes": 7467,
+      "sha256": "261ef58f24dd669c4d1635b63a09097249f46a537f23a6f3348e6d925f4f43ab",
+      "read_scope": "Functions/selected source sections identified in MD; whole-file pin is integrity, not full-paper reading claim"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/solver.py",
+      "bytes": 24938,
+      "sha256": "3c3bf30db1104a3b07e5ef6cf650eb371acc3bf0caf7133b35f77ee2f788f02c",
+      "read_scope": "Functions/selected source sections identified in MD; whole-file pin is integrity, not full-paper reading claim"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/model.py",
+      "bytes": 23999,
+      "sha256": "d2433964513ea45039ea12d2c3fc52eef4db52dddd022a6510ed3cdd00368e38",
+      "read_scope": "Functions/selected source sections identified in MD; whole-file pin is integrity, not full-paper reading claim"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/training.py",
+      "bytes": 19316,
+      "sha256": "5f26865d9afb2869e4827badcccc4728b4a998496accb7412e253a5cbc944387",
+      "read_scope": "Functions/selected source sections identified in MD; whole-file pin is integrity, not full-paper reading claim"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/persistence.py",
+      "bytes": 17783,
+      "sha256": "861dc8ed7ecf42981e98e9343db0a7eb26890564f3f5e5407460008983dff4ec",
+      "read_scope": "Functions/selected source sections identified in MD; whole-file pin is integrity, not full-paper reading claim"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/encoder.py",
+      "bytes": 12773,
+      "sha256": "f8cb87fc59e6ab007b5917b364709492f1f1176c47365fb2d2d2e0d5f7741345",
+      "read_scope": "Functions/selected source sections identified in MD; whole-file pin is integrity, not full-paper reading claim"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/contracts.py",
+      "bytes": 9299,
+      "sha256": "2485b83554674ccfff8af8de9c9fb82826d11aba457db565da9b9bd45f25523e",
+      "read_scope": "Functions/selected source sections identified in MD; whole-file pin is integrity, not full-paper reading claim"
+    },
+    {
+      "path": "src/virtualst/native_paradigm_v001/image_views.py",
+      "bytes": 13816,
+      "sha256": "7f83ddbe110fc1ed90d251480cee0edefbadf7749db1046626480e392fe8f468",
+      "read_scope": "Functions/selected source sections identified in MD; whole-file pin is integrity, not full-paper reading claim"
+    },
+    {
+      "path": "src/virtualst/native_relation_v001/preprocessing.py",
+      "bytes": 8392,
+      "sha256": "3dac319fe5446f7ff8d4da9632ec9a7509cea63ed9a4c22296531ed50fd3c645",
+      "read_scope": "Functions/selected source sections identified in MD; whole-file pin is integrity, not full-paper reading claim"
+    },
+    {
+      "path": "knowledge/model_policy.json",
+      "bytes": 2673,
+      "sha256": "620ee0edb3006327fb916562013f61ea3e352e1659b40d94ffea25f33fec9d56",
+      "read_scope": "Functions/selected source sections identified in MD; whole-file pin is integrity, not full-paper reading claim"
+    },
+    {
+      "path": "knowledge/reading_index.jsonl",
+      "bytes": 617499,
+      "sha256": "39a1ae9a895db7bfdc13082a9873352d981bdeb4c948eaa1beebd449f03d4d90",
+      "read_scope": "Functions/selected source sections identified in MD; whole-file pin is integrity, not full-paper reading claim"
+    },
+    {
+      "path": "literature/count_construction_20261014/solver_sources.jsonl",
+      "bytes": 2592,
+      "sha256": "b48d789bef871fc6ddb64f4cbcfb369465d45f8a219e442fa378fd8f7c6d2a4a",
+      "read_scope": "Functions/selected source sections identified in MD; whole-file pin is integrity, not full-paper reading claim"
+    },
+    {
+      "path": "knowledge/count_solver_construction_20261014.md",
+      "bytes": 13832,
+      "sha256": "454c64d331394fb38679208cb4a81b5305a4f89176026bc308f5c1431e00d20f",
+      "read_scope": "Functions/selected source sections identified in MD; whole-file pin is integrity, not full-paper reading claim"
+    },
+    {
+      "path": "work/skill_model_reset_20261014/research/deq_v1.txt",
+      "bytes": 81723,
+      "sha256": "e6da6f5dde1747cb57cd441db35d8886f0ab33bb336192cdafb25e57947171d1",
+      "read_scope": "Functions/selected source sections identified in MD; whole-file pin is integrity, not full-paper reading claim"
+    }
+  ],
+  "personal_skill_pins": [
+    {
+      "path": "C:\\Users\\fsy\\.agents\\skills\\scientific-brainstorming\\SKILL.md",
+      "bytes": 3310,
+      "sha256": "884b7f2f36f4718a7453d21c273aa4eff05df2ff130350a1c200368bee699c84"
+    },
+    {
+      "path": "C:\\Users\\fsy\\.agents\\skills\\scientific-brainstorming\\references\\construction-learning.md",
+      "bytes": 3451,
+      "sha256": "e5a6656f159ed617f61e35196b413fabfa979b102ffe060d3087eaa43c04a254"
+    }
+  ]
+}

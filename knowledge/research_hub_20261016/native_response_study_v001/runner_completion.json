@@ -1,0 +1,59 @@
+{
+  "schema": "virtualst.native_response_study.runner_source_checkpoint.v001",
+  "date": "2026-10-19",
+  "task": "/root/local_study_runner",
+  "status": "INCOMPLETE_CHECKPOINT_ALLSTOP",
+  "reason": "ROOT observed actual automatic compaction and ordered immediate V019 to V020 checkpoint; implementation and manual source review are not finally accepted.",
+  "governing_source": "coordination/research_hub_20261016/NATIVE_RESPONSE_LOCAL_STUDY_SOURCE_v001.md",
+  "files": [
+    {
+      "path": "src/virtualst/native_response_study_v001/runner.py",
+      "bytes": 23100,
+      "sha256": "96de717d1175d7d88e797c513c7dad4288166d1e6fe1452aa46bf4af77901cf0"
+    },
+    {
+      "path": "tests/native_response_study_v001/test_runner.py",
+      "bytes": 17901,
+      "sha256": "04cb85e1aec185e513a8d8d2a97b8e6eef2c1b732746d062331c8db3baac4247"
+    }
+  ],
+  "missing_owned_files": [],
+  "implemented_unexecuted": [
+    "Actual native_response_v002 four-independent-fit serial fit/export/drop and serial reload/predict/drop public runner.",
+    "Inverse-learned B panel set passed to independent controls; full-F/control predictions reordered to original B panel order.",
+    "Weak-only factory object/parameter-storage alias guards, separate per-arm fit/reload factory counts, no live model truth boundary.",
+    "Ledger before fitting loader, exact F/H admission, entry config/plan snapshots, unchanged per-arm opportunities plus downstream reserves.",
+    "All four export leaves preflighted before first reload factory; all held predictions sealed before once-only truth and saved-only rescore.",
+    "Plain fit/export/resource/prediction/evaluation reports, incomplete/FAILED markers, late report retained as uncommitted artifact.",
+    "Eleven unittest methods through run_study for patched orchestration, panel order, serial ownership, admission, config drift, budget/deadline, partial fit, factory reuse/storage alias, all-export preflight, H identity barrier and late report write deadline. Patched harness is not actual fit evidence."
+  ],
+  "remaining_issues": [
+    "Manual review found _fit_export_arm report_recorded is set after ledger.record_fit; if record_fit stores the report then its file write fails, the exception handler may retry record_fit and mask the original I/O error with duplicate-arm ValueError. Resolve before execution.",
+    "Factory reuse test currently covers two calls within the first fit. Add or adapt a cross-arm live-backbone reuse negative case to exercise the additional study guard beyond native fit admission.",
+    "Original-H failure test currently fails the first held prediction. A final-grid-cell failure regression would more directly exercise the complete 4 x held truth barrier.",
+    "ROOT final real public integration, imports/compilation/unittest execution, all genuine fits, saved-only fresh-process rescore and final acceptance remain entirely unexecuted.",
+    "A late final report I/O/deadline failure can follow the ledger's COMPLETE terminal snapshot; top-level FAILED and absence of study_report.json identify study incompletion. Review resource status presentation during ROOT final acceptance."
+  ],
+  "evaluation_interface": {
+    "truth_reader_argument": "Original declared case_id string, once per held_case_ids order; runner wrapper also admits canonical plan.case row and forwards same original argument.",
+    "prediction_writer": "PredictionWriter(plan,directory,panel_gene_ids=...,panel_identity=inverse_preparation.identity,model_refs=exact_export_prediction_identity,deadline=ledger.deadline)",
+    "score_comparison": "score_saved(evaluation_directory) exactly equals evaluate_saved_predictions result['report']."
+  },
+  "fixed_outputs": [
+    "bundle/<arm_id>/{metadata.json,state.npz}",
+    "predictions/manifest.json",
+    "evaluation/{manifest.json,report.json}",
+    "resources/{events.jsonl,<arm_id>.fit.json,summary.json}",
+    "study_report.json only final success marker",
+    "FAILED.json; study_report.uncommitted.json after detected late report deadline failure"
+  ],
+  "unexecuted_methods": [
+    "No project import, AST, compile, tests, fit or numerical run.",
+    "No old source, canonical/index/Git, server/credentials/scientific data/weights/CUDA, new agent or new chat operation."
+  ],
+  "verification_performed": "Owned-file existence, byte lengths and SHA256 through PowerShell Get-Item/Get-FileHash only; source was inspected as text.",
+  "allstop": true,
+  "active_processes": [],
+  "active_delegates": [],
+  "writer_state": "ALLSTOP; no more edits or execution; ROOT successor owns final review and execution after all-writer stop."
+}

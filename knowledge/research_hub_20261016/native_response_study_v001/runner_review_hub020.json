@@ -1,0 +1,106 @@
+{
+  "schema": "virtualst.native_response_study.v001.runner_source_review.hub020",
+  "review_id": "D279_RUNNER_FINAL_SOURCE_REVIEW_HUB020",
+  "recorded_utc": "2026-10-19T14:19:14Z",
+  "reviewer": "/root/review_response_evaluation",
+  "hub_owner": "01a15477-32e0-7ad2-b644-bc55f90c5ee0",
+  "requested_model_policy": "gpt-6.1-sol/ultra; no fallback; hidden runtime identity not independently asserted",
+  "status": "COMPLETE_SOURCE_REVIEW_ALLSTOP",
+  "decision": "NO_ACTIONABLE_FINDING_IN_REVIEWED_SOURCE_VERSION",
+  "scope": "New disjoint read-only final runner review while ROOT runs frozen-source constructed checks; only this NEW runner review receipt is writable",
+  "governing_contract": "coordination/research_hub_20261016/NATIVE_RESPONSE_LOCAL_STUDY_SOURCE_v001.md",
+  "input_pins": [
+    {
+      "path": "src/virtualst/native_response_study_v001/runner.py",
+      "bytes": 24302,
+      "sha256": "dd7d6092552b9068e5c20c404bf2944703a0570f043e41a917a9a6f37a8b6880"
+    },
+    {
+      "path": "src/virtualst/native_response_study_v001/resources.py",
+      "bytes": 4184,
+      "sha256": "8d4be28274975324b96b8131e6beb5eb89abcd955bbc64dd44658a41e5974268"
+    },
+    {
+      "path": "tests/native_response_study_v001/test_runner.py",
+      "bytes": 23220,
+      "sha256": "e41d9d059f540d624ffbc75bace330bd1355d89957093711ce2bffb9d5930c20"
+    },
+    {
+      "path": "tests/native_response_study_v001/test_integration.py",
+      "bytes": 8727,
+      "sha256": "ce30910fbd72ce8ed7cba1f2de754dd3e511bb34ca7a3f4d78e74cbeeec54104"
+    },
+    {
+      "path": "coordination/research_hub_20261016/NATIVE_RESPONSE_LOCAL_STUDY_SOURCE_v001.md",
+      "bytes": 9136,
+      "sha256": "1d381a40262b00fc0e01d0638720c1350edf738c97b7bca31307450eb078e536"
+    }
+  ],
+  "pin_verification": "Four source/test inputs rehashed before and after review MATCH; governing contract hash MATCH to the prior evaluation review's exact input pin",
+  "findings": [],
+  "observations": [
+    {
+      "topic": "Fit-report write attempt and original exception preservation",
+      "source": "src/virtualst/native_response_study_v001/runner.py",
+      "lines": [127, 189],
+      "assessment": "report_record_attempted is set before the first ledger.record_fit invocation. Actual ledger.record_fit retains the plain report before exclusive output I/O. A write failure therefore neither retries the same arm nor replaces the real returned report with FAILED_TO_RETURN. When fit itself fails before reporting, a secondary record failure is added to the original exception and the original is reraised. Failure-handler report extraction reads the ledger's retained actual reports."
+    },
+    {
+      "topic": "Targeted fit-report I/O regression checks",
+      "source": "tests/native_response_study_v001/test_runner.py",
+      "lines": [291, 316],
+      "assessment": "One check exercises actual record_fit with a directory at the intended exclusive file path and asserts exactly one call, original platform I/O failure, retained completed actual report and zero truth reads. The other forces original fit failure plus secondary report-I/O failure and asserts original RuntimeError/message with secondary error in notes. The surrounding fit is the explicitly labelled patched orchestration harness."
+    },
+    {
+      "topic": "Late failure and resource-status semantics",
+      "source": "src/virtualst/native_response_study_v001/runner.py",
+      "lines": [406, 457],
+      "assessment": "The immutable successful computation snapshot is labelled COMPUTATION_COMPLETE with an explicit scope that final study status resides in study_report.json or FAILED.json. Final resource and study-report I/O are followed by the cooperative guard. A late I/O/deadline failure returns incomplete, writes separate resources/failure_summary.json without rewriting the prior summary, renames any late success report to study_report.uncommitted.json and writes FAILED.json with precedence. Secondary resource/marker errors are reported separately."
+    },
+    {
+      "topic": "Targeted late-failure checks",
+      "source": "tests/native_response_study_v001/test_runner.py",
+      "lines": [377, 423],
+      "assessment": "The post-report deadline case asserts absence of final success report, preservation of uncommitted report and FAILED marker, prior COMPUTATION_COMPLETE resource snapshot and separate incomplete failure snapshot. The final report-I/O case asserts original failure, incomplete resources and separate failure_summary while preserving the prior computation snapshot. These are authored checks; this reviewer did not execute them."
+    },
+    {
+      "topic": "Independent serial ownership and common original-B panel",
+      "source": "src/virtualst/native_response_study_v001/runner.py",
+      "lines": [45, 125, 127, 175, 210, 249, 303, 357],
+      "assessment": "Factory observations of backbones/parameters/models are weak only; live object reuse and same-storage parameter alias are rejected, with attempted/returned counts separated. Each completed fit/reload requires two genuine factory returns. Fit/export/drop and reload/predict/drop happen one arm at a time with explicit model-release guards. Full-F direct receives B+C, B direct/eco receive B, and controls are constrained to original B gene SET; predictions are ID-reordered into original B panel ORDER. All four exported leaves are preflighted before first reload factory."
+    },
+    {
+      "topic": "Truth barrier and independent saved-only rescore",
+      "source": "src/virtualst/native_response_study_v001/runner.py",
+      "lines": [358, 405],
+      "assessment": "ALL4 by held predictions finish, preflight and release every observed model before evaluation. guarded_truth checks model release and exact once-only held roster, increments before callback and checks the deadline after return. The public path then independently calls score_saved and compares the reconstructed report before resource/final output commitment. No live model is returned in the plain result."
+    },
+    {
+      "topic": "Genuine four-fit integration versus patched orchestration evidence",
+      "source": "tests/native_response_study_v001/test_integration.py",
+      "lines": [20, 69],
+      "assessment": "The main integration directly invokes run_study with the invented RGB/count fixture and actual fit/save/preflight paths; only load_h_only is wrapped to observe weak references while calling the original loader. It asserts four fit reports, three committed optimizer updates for every arm, eight fit and eight reload backbone returns, truth access after model release and saved-score equality. test_runner's model/fit/persistence replacements are explicitly labelled orchestration/failure tests, not numerical evidence."
+    },
+    {
+      "topic": "Fresh-process saved-only rescore and Windows path quoting",
+      "source": "tests/native_response_study_v001/test_integration.py",
+      "lines": [46, 69],
+      "assessment": "Generated subprocess Python embeds all path strings with repr via !r, so Windows backslashes remain Python string data. Resolved input/output parent and fixed output name are asserted. The child forbids fit_response and model loading, calls score_saved using saved evidence only and writes an exclusive JSON output. The parent retains child stdout/stderr/returncode in its temporary test workspace and requires exact report equality."
+    }
+  ],
+  "limitations": [
+    "SOURCE REVIEW ONLY: no project imports, AST/compile, tests, fits or numerical execution by this reviewer. ROOT's concurrent runtime results are outside this receipt.",
+    "Review covered exact frozen new runner/resources/tests; no broad history or old source review, canonical/index/Git changes, server/credential access or agents/chats.",
+    "Cooperative deadline enforcement and fallible output files are explicitly labelled. No hard preemptive wall guarantee or successful durable write after underlying filesystem failure is inferred.",
+    "No actual scientific/clinical efficacy or final-mainline acceptance follows from invented-fixture integration or this static review."
+  ],
+  "writes": [
+    "knowledge/research_hub_20261016/native_response_study_v001/runner_review_hub020.json"
+  ],
+  "allstop": {
+    "status": "ALLSTOP",
+    "source_writes": "NONE",
+    "receipt_writes": "COMPLETE; no further writes or runtime after reporting exact receipt bytes/SHA256",
+    "remaining_root_action": "Combine this source-only no-finding receipt with actual frozen-source runtime evidence; preserve any failures and report only the checked computational result."
+  }
+}

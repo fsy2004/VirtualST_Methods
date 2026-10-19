@@ -4,4 +4,4 @@ D273 / 2026-10-19T11:05:28.877598+00:00: NEW native_joint_controls_v001 computat
 
 Next consolidate same-source production encoder/CPU64-bridge literal, complete resource/source-guard costs and a finite patient/source/panel/B-C/support/comparator/endpoint manifest for one GROUPED real comparison. Method priority D253/D266/D267 remains; no automatic real card/server invocation or ordinary human gate.
 
-Sole hub V018 01a153a8-7814-7143-b4c6-9648fc7b805b. Root17/review15/next20; APP7/review5/next10, no full-stack review due. METHODV015/LITV004 frozen/stopped. Old audited68b8a51 exact remote synchronization completed via atomic expected-old API (v038); current D271-D273 private checkpoint status comes from Git and work/research_hub_20261016/private_sync_v039.json.
+Sole hub V018 01a153a8-7814-7143-b4c6-9648fc7b805b. Root17/review15/next20; APP7/review5/next10, no full-stack review due. METHODV015/LITV004 frozen/stopped. Old audited68b8a51 exact remote synchronization completed via atomic expected-old API (v038); current D271-D273 private checkpoint status comes from Git and work/research_hub_20261016/private_sync_v042.json.

@@ -6,7 +6,7 @@ Next consolidate same-source production encoder/CPU64-bridge literal, complete r
 
 Canonical source/receipt/limits: knowledge/research_hub_20261016/native_joint_controls_v001/source_intake_v001.json; mechanism_consolidation_v001.md; root_test_repair_v001.json. All four routine implementation/review roles explicitALLSTOP. Source/core boundaries: native relu(d+z beta)/B-C envelope; independent LIVE codes[G,R]/fullF/commonBpanel/K1ones; exact UNCOMPILED JCO image/head base and own P10 state/preflight. Retain separate fullFdirect/output-only/patient-bank alternatives. No source normalization or oldsuite rerun. New rented-server credential file stays SAME existing file UNREAD/unconnected.
 
-Git v038 recovered SAME audited commit68b8a51/treebb4d153 with Git-object APIs and atomic beforeOid89a56ac/afterOid68b8a51 forcefalse; remote exact verified. New D271-D273 small-text checkpoint receipt is work/research_hub_20261016/private_sync_v039.json; read live Git/API/receipt for its actual state. Root17/review15/next20, APP7/review5/next10, no new compaction or due full-stack review. Earlier D272/D270 paragraphs below are retained history and do not reopen their queues.
+Git v038 recovered SAME audited commit68b8a51/treebb4d153 with Git-object APIs and atomic beforeOid89a56ac/afterOid68b8a51 forcefalse; remote exact verified. New D271-D273 small-text checkpoint receipt is work/research_hub_20261016/private_sync_v042.json; read live Git/API/receipt for its actual state. Root17/review15/next20, APP7/review5/next10, no new compaction or due full-stack review. Earlier D272/D270 paragraphs below are retained history and do not reopen their queues.
 
 # D272 / V017 to V018 atomic continuation: current frontier
 

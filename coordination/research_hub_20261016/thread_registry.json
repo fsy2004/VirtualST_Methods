@@ -502,8 +502,8 @@
   ],
   "last_hub_reconciled_utc": "2026-10-19T16:37:45.475362+08:00",
   "latest_private_sync": {
-    "receipt": "work/research_hub_20261016/private_sync_v039.json",
-    "status": "READ_ACTUAL_RECEIPT_AND_GIT; v038 exact68b8a51 recovery complete"
+    "receipt": "work/research_hub_20261016/private_sync_v042.json",
+    "status": "READ_ACTUAL_RECEIPT_AND_GIT; audited source commit ad3f3a5 remote verified"
   },
   "hub_role_history": [
     {
@@ -2646,21 +2646,46 @@
         }
       }
     ],
-    "source_imports": 0,
-    "tests": 0,
-    "fits": 0,
+    "source_imports": "41 actual imported local source files;40 declared source-closure files",
+    "tests": "41 distinct contracts covered:29same-source PASS reused +12focused executions",
+    "fits": "Whole slice total UNKNOWN after interrupted runs; final fitted07 exactly2returned fit objects/6committed steps/1Ccoefficient stage",
     "scientific_queue": [],
     "checkpoint": "knowledge/research_hub_20261016/native_joint_controls_v001/compaction_checkpoint_hub017.json",
-    "absent_files": [
-      "src/virtualst/native_joint_controls_v001/calibration.py",
-      "tests/native_joint_controls_v001/control_fixture.py",
-      "tests/native_joint_controls_v001/test_controls.py",
-      "tests/native_joint_controls_v001/test_calibration.py",
-      "tests/native_joint_controls_v001/test_persistence.py",
-      "tests/native_joint_controls_v001/test_fit.py"
-    ],
+    "absent_files": [],
     "all_helpers_stopped": true,
-    "source_intake": "knowledge/research_hub_20261016/native_joint_controls_v001/source_intake_v001.json"
+    "source_intake": "knowledge/research_hub_20261016/native_joint_controls_v001/source_intake_v001.json",
+    "historical_unexecuted_checkpoint_fields": {
+      "source_imports": 0,
+      "tests": 0,
+      "fits": 0,
+      "absent_files": [
+        "src/virtualst/native_joint_controls_v001/calibration.py",
+        "tests/native_joint_controls_v001/control_fixture.py",
+        "tests/native_joint_controls_v001/test_controls.py",
+        "tests/native_joint_controls_v001/test_calibration.py",
+        "tests/native_joint_controls_v001/test_persistence.py",
+        "tests/native_joint_controls_v001/test_fit.py"
+      ],
+      "checkpoint": "knowledge/research_hub_20261016/native_joint_controls_v001/compaction_checkpoint_hub017.json"
+    },
+    "root_test_repair": "knowledge/research_hub_20261016/native_joint_controls_v001/root_test_repair_v001.json",
+    "final_helper_receipts": [
+      {
+        "path": "knowledge/research_hub_20261016/native_joint_controls_v001/control_completion_v018.json",
+        "bytes": 7940,
+        "sha256": "2cf85e4f6533076e084319325ef113e1c2f61347cc717853935ac14335c5ad9b"
+      },
+      {
+        "path": "knowledge/research_hub_20261016/native_joint_controls_v001/calibration_completion_v018.json",
+        "bytes": 6953,
+        "sha256": "62fddfc19b8c5312811069ec0a06afc4eff1e16e5c64faa0c0ee0eb657e04c73"
+      },
+      {
+        "path": "knowledge/research_hub_20261016/native_joint_controls_v001/persistence_completion_v018.json",
+        "bytes": 4933,
+        "sha256": "ab5b1edbe0acfb9997c9a7d0878037acc43a1136a4747afd4bfc32b596a0007f"
+      }
+    ]
   },
   "hub018_source_delegates": {
     "owner": "01a153a8-7814-7143-b4c6-9648fc7b805b",
@@ -2676,7 +2701,7 @@
     "helpers": [
       {
         "task": "/root/control_training",
-        "status": "SOURCE_COMPLETE_EXPLICIT_ALLSTOP_ROOT_CHECKS_NEXT",
+        "status": "COMPLETE_EXPLICIT_ALLSTOP_COMPUTATIONAL_INTAKE_ACCEPTED",
         "owns": [
           "src/virtualst/native_joint_controls_v001/controls.py",
           "tests/native_joint_controls_v001/test_controls.py",
@@ -2685,7 +2710,7 @@
       },
       {
         "task": "/root/control_calibration",
-        "status": "SOURCE_COMPLETE_EXPLICIT_ALLSTOP_ROOT_CHECKS_NEXT",
+        "status": "COMPLETE_EXPLICIT_ALLSTOP_COMPUTATIONAL_INTAKE_ACCEPTED",
         "owns": [
           "src/virtualst/native_joint_controls_v001/calibration.py",
           "tests/native_joint_controls_v001/test_calibration.py",
@@ -2694,7 +2719,7 @@
       },
       {
         "task": "/root/control_persistence",
-        "status": "SOURCE_COMPLETE_EXPLICIT_ALLSTOP_ROOT_CHECKS_NEXT",
+        "status": "COMPLETE_EXPLICIT_ALLSTOP_COMPUTATIONAL_INTAKE_ACCEPTED",
         "owns": [
           "src/virtualst/native_joint_controls_v001/persistence.py",
           "tests/native_joint_controls_v001/test_persistence.py",

@@ -1,3 +1,174 @@
+# D278 / Own native tissue-response core computationally complete
+
+Sole repo C:/Users/fsy/Desktop/VirtualST_Methods; sole PLAN12.4; hubV019
+01a15407-2036-7621-8fe0-2f9586979a10. All source/review helpers ALLSTOP.
+Root18/app8; no new actual compaction or due review (next20/10).
+
+NEW native_response_v001 TEN sources/9fixture-tests,19production-source closure.
+57distinct constructed contracts PASS with explicit reuse, not57final-suite runs.
+Actual invented RGB -> B neuralfit/Cscalar -> H-only export -> same/freshprocess
+newH BITEXACT passed; fullFdirect and Beco independently fitted.11function entries,
+1prefit raise/2partial returns/8complete predictors/20committed optimizer steps.
+No actual molecular data, pretrained base, WSI, CUDA or scientific fit/server.
+Source intake knowledge/research_hub_20261016/native_response_v001/source_intake_v001.json.
+
+Preserve first56methods55PASS/1test-referenceERROR, affected02onePASS and affected03
+sixPASS after independent P2 geometry radius repair. Harness escaped-path reuse
+misrouted affected03 metadata and overwrote3original full fit report JSONs. Original
+raw stdout/stderr/events/source snapshots survive; recovered phase pointers and
+previously observed summaries are explicit. Missing nested counters are UNKNOWN.
+Do not claim intact metadata or rerun originals to fabricate recovery.
+
+Scientific hypothesis remains biology-inspired distributed morphology-response
+inversion; no causal/state identification, efficacy, clinical utility or final
+mainline established. Old459frozen authority entries independently rawbyte MATCH.
+PMRI native_paradigm composition remains partial, evaluator28contracts accepted.
+
+NEXT: NEW own-family full-slide numerical/resource and fair-study interfaces,
+including all predictions sealed before once-only heldtruth/saved-only rescore.
+General A!=0,b0,NK>128 currently returns incomplete; real encoder/WSI resource
+scaling unmeasured. Preserve accepted source; no automatic actual card/server job.
+Local/private baseline93c312f was live verified before checkpoint; exact current
+commit/sync is tracked by Git and work/research_hub_20261016/private_sync_v044.json.
+Inspected owned-private small-text checkpoint is within continuing authorization.
+No credentials read.
+
+Historical D277/D276 and transfer records follow. No duplicate continuation event.
+
+# D277 / Own native tissue-response inversion implementation
+
+Sole repo C:/Users/fsy/Desktop/VirtualST_Methods; sole PLAN12.3; sole hubV019
+01a15407-2036-7621-8fe0-2f9586979a10. Root18/app8, no due review or new compaction.
+
+Direct user continues own biological->mathematical->algorithm->clinical paradigm.
+NEW native_response_v001 TEN source files are authored, runtime UNVALIDATED.
+Source contract coordination/research_hub_20261016/NATIVE_RESPONSE_SOURCE_SLICE_v001.md.
+ROOT contracts/geometry/training/fixture/integration; numerics/preparation/model-state
+helpers own disjoint code/tests/receipts, final static review in progress. No NEW
+imports/AST/compile/test/neural fit yet; ROOT executes only after ALLsourceSTOP.
+Actual paired data/weights/server/credentials untouched; scientific queue EMPTY.
+
+Complete learning is warmup direct -> B-only residual-teacher response initialization
+-> native-risk learning through deployed inverse -> frozen C scalar stacking.
+Full-slide geometry/context before subsets, source-anchored fixed V, same-device
+image32/head64, strict canonical flags and selected-only image restore. Independent
+direct/eco modes and common-B-panel F direct support remain explicit. No final
+mainline, mechanism efficacy or clinical readiness claim. D276 four packets/root
+math qualifications and old459frozen authority entries remain preserved.
+
+Next: collect explicit ALLSTOP/finalpins -> root exact-interface audit -> necessary
+NEW numeric/gradient/geometry/ancestry/state contracts plus actual invented RGB Bfit/
+Cmix/export/newH same+freshprocess roundtrip. Preserve first failures and charge
+all work; repair only supported NEW defects. Group real validation after complete
+mechanism/production/resource maturation. pytest absent: tests use unittest.
+
+Historical D276 state follows:
+
+# D276 / V019 current priority: own biological-to-mathematical VirtualST method
+
+Latest direct user clarifies that the central task is an OWN method with a coherent
+cell/molecular biology -> mathematical theory -> architecture/learning/inference ->
+clinically feasible use chain. Compare existing methods to identify substantive
+innovation; do not retrofit a biological story to PMRI-JCO or equate engineering
+completion with method contribution. Sole PLAN12.2, sole repo and V019 ownership
+remain. Critical biological/math and routine primary-method comparison packets are
+in their registered disjoint scopes under hub019_current_scopes. They construct a
+response-inverse alternative; final mainline remains user-owned. Further fit/runner
+source for an unsettled mechanism is deferred; evaluator boundary work is useful
+independently. No new scientific card/job/data/weights/server/credential access.
+
+Evaluator scope completed ALLSTOP; original INCOMPLETE receipt preserved. ROOT
+fixed MEAN_CASE_RELATIVE->CASE at plan admission.28distinct NEW data/evaluation
+behavioral contracts observed PASS:19completed in run01,3in run02,5in run03,1in
+run04. Two120s timeout runs and2interrupted method entries preserved;30actual
+entries,28completed passes; no28-method final rerun or neural/scientific fit.
+Intake knowledge/research_hub_20261016/native_paradigm_v001/data_evaluation_intake_hub019.json.
+Whole native_paradigm_v001 still8source/6fixture-tests; fit.py/runner.py and
+fit/integration tests absent. Do not claim complete5fit/public-path validation.
+ROOT rehashed all459frozen authority entries MATCH after D276 edits. Bounded
+biological root reading and six analytic challenges are in biological_evidence_root_v001.json
+and mechanism_root_counterexamples_v001.json; primary study lineages updated in
+reading_index without duplicating Pelka/benchmark studies. Review counters remain
+root18/review15/next20,APP8/review5/next10; no new actual compaction or due review.
+
+D276 SCIENTIFIC INTAKE COMPLETE: FULL construction MD/JSON and FULL competition
+MD/JSON read;4exact pins match. Native tissue-response inversion is an internally
+accepted own-method candidate, not final mainline. B-only native molecular axes,
+frozen H-only inventory/global geometry, signed rectangular source-program to
+recipient-morphology response A, Schur Q, joint inverse, native-risk training and
+C one-scalar mixing are complete mathematically. Root intake
+knowledge/research_hub_20261016/native_paradigm_v001/biological_paradigm_root_intake_v001.json
+checks algebra and fixes scalar c_B, weighted-mask estimand, held roster, real block
+construction cost and interpretation.21qualified competition entries/44queries;
+SciSt/GHIST/XFuse/program methods remain strong comparisons. No first/inverse or
+identified biology claim. All3V019helpers now ALLSTOP. NEXT NEW native-response
+observation/operator/state contract with exact feature/global-geometry/learning/
+solver/cost boundaries, then coherent NEW source and necessary constructed checks.
+No extra ordinary approval gate or automatic scientific release. The old PMRI
+fit/runner need not be completed before the current scientific construction.
+
+The following D275 section is retained transfer history, not a new READ_ONLY gate.
+
+# D275 / V018 to V019: whole-paradigm modular construction CURRENT
+
+Sole scientific repo C:/Users/fsy/Desktop/VirtualST_Methods; sole PLAN12.1. READY sole hub V019 01a15407-2036-7621-8fe0-2f9586979a10 replaces V018 01a153a8-7814-7143-b4c6-9648fc7b805b after final actual-ID registration; predecessor permanently ALLshared/index/Git/server/source STOPPED. All old-context source writers have explicit ALLSTOP receipts; no remaining processes. V019 starts READ_ONLY and may write only work/research_hub_20261016/hub018_child_readonly_READY.json until predecessor's final actual-ID registration ACK. Same repo, no clone/worktree/second scientific project. Routine gpt-6.1-sol/ultra; key innovation only gpt-6-astra/ultra; no fallback/runtime attestation. Chinese conversation, English artifacts. Root18/review15/next20; APP7 before child ->8, review5/next10; no due review.
+
+Latest direct user: continue continuously and complete the WHOLE paradigm by modules. Preserve H&E -> expected OBSERVED native captured counts, H-only deployment and patient/source independence. CellOracle/SCENIC is innovation-level analogy; no causal GRN/KO/OE task switch. Complete sustained mathematics/model/training/deployment before GROUPED real validation. No final scientific mainline selected. New rented-server credentials remain in SAME existing file UNREAD/unconnected; no current real card, scientific job, weights, WSI, CUDA or data intake. No ordinary human approval stage. Existing METHODV015 01a14d5b-d9f9-77d1-b009-1565ef7d96b0 frozen standby and LITV004 01a14d2c-e1d0-7891-8e1d-c8eb429ae6fe completeSTOP remain untouched.
+
+## Exact current source and ownership
+
+coordination/research_hub_20261016/NATIVE_PARADIGM_SOURCE_SLICE_v001.md is the full governing contract. Package exactly TEN files __init__/contracts/data/image_views/calibration/fit/deployment/evaluation/resources/runner.py. Checkpoint knowledge/research_hub_20261016/native_paradigm_v001/compaction_checkpoint_hub018.json pins all currently present source/fixture/tests, six design MD/JSONs and four helper receipts, and lists ABSENT files. Current bytes are UNVALIDATED, not executed source acceptance. No D274 project import, AST parse, compile, tests or fits has occurred. The source_pins closure intentionally cannot succeed until all10 sources exist.
+
+WAVE1 design packets deployment_design_v001,orchestration_design_v001,data_evaluation_design_v001 MD/JSON are complete/stopped; source contract supersedes their provisional float/weights/positions/layout alternatives. WAVE2 calibration +9 unexecuted unittest methods completeALLSTOP (control_training); deployment +9 unexecuted methods completeALLSTOP (control_persistence); data/image +23 unexecuted methods completeALLSTOP (controls_review). control_training was then reassigned evaluation.py/test_evaluation.py/evaluation_completion.json; its CURRENT incomplete checkpoint is authoritative. Do not resume any old agent automatically. Successor may create fresh disjoint routine helpers after ACK. ROOT owns __init__/contracts/fit/resources/runner/shared fixture/test_integration/canonical/index/Git; evaluator may be delegated. No parallel writes to frozen completed helper files unless a concrete coordinated repair.
+
+## Integration decisions already settled
+
+1. Archived global multiwindow geometry is incompatible with per-support224/196 H batches. NEW NativeViewRecipe uses actual C-contiguous uint8 RGB, L-pixel centered nominal local and2L context boxes, CPU32 bilinear grid_sample pixel-center white-at-each-tap normalization. Cell weights are intersection with CLIPPED_BAG divided by CLIPPED_BAG_AREA, exact geometric zeros, sum1 checked without normalization; row-major local PM1 token positions. Geometry names EXACT ('log_native_mass','valid_fraction'), log actual mass and clippedArea/L^2. Recipe SHA includes algorithm/L/backend/version/axes; pixels/source/centers separately bind. No physicalcapture/RNAdepth/global-atom equivalence. Borrow RGB by memoryview; no whole-image FP32/copy; ROI/work limits and two source-hash scans counted.
+2. Actual current graph imagefloat32 and headsfloat64 are on SAME compute device. Prefix cache CPU32 then replay to model device. Detached moments/solves/basis/calibration/export CPU64. Never inherit the old GPUimage->CPUhead learner description for this family.
+3. Frozen JCO only had canonical+patientBLOCK deletion and regression wholePATIENT deletion. NEW calibration genuinely composes canonical + each original B wholepatient + sorted blocks for ALL three B/C arms. Genuine solves/codes, fixed original B denominator/ancestry; never inject a fake state or edit accepted source. Canonical replay and final replay exact under canonical requires_grad flags. Full-z B basis; all C H predictions before this module's C alignment; finite completed solver + strict saved-float certificate. No usable C direct fallback only AFTER complete exact final replay. Partial/interrupted/replay mismatch never completed zero.
+4. full_F_direct wraps genuine NativeJointOperatorModel(mode direct) with genuine empty compiled codes[0,G,R]/available[0,G]. Own FullFDirectPredictor/schema/FULL_F_DIRECT mode; never DIRECT_LOW_PATIENT_MODE or fake basis/coefficients. Allfive common panel SET from B; independently fit F preprocessing may rerank and change scales/q. Uniform handle returns common B ORDER. Named RNG streams do not imply identical gene-keyed random head values after row reorder.
+5. Fit/export/drop each arm, writer retains metadata only; preflight all5 leafs BEFORE any factory, then reload/predict/drop one arm. No measured memory/speed claim. All5 x held H predictions persist and seal before any once-only original held truth callback. Saved-only rescore opens saved arrays only, no model/fits/original paths. Unknown patient/source/global donor remains unknown; aliases one conservative group. Same8HER2ST adaptive; F-H clinical workbook letter conflict no join. No spot/seed pseudo-replication.
+
+## Public APIs and exact provenance
+
+contracts.ParadigmFitConfig(seconds,base_config,solver_config,basis_anchors=1,finalization_fraction=.2,base_fraction=.6) is PER ARM; ArmFitResult(model,report,checkpoint=None). fitting_case_record gives exact original F row: case_id,patient_id,gene_ids,support_ids,counts,observed,image_sha256. Counts/mask array_identity; image five inputs use native_query.encoder._digest dtype+shape+bytes, not raw array hash. source_pins traverses actual local-import AST closure after10files exist; source traversal costs matter.
+
+data.NativeStudyPlan(case_identities,*,study_id,protocol=EXPLICIT6) exposes B/C/F/held IDs, patient groups, input_recipe_id, identity, metadata()/from_metadata. Protocol: assessment_kind,aggregation,primary_arm,comparator_arm,primary_contrast,allow_unknown_independence. Enforce MEAN_CASE_RELATIVE only when aggregation CASE (inspect current code; likely still pending). bind_training_population(plan,F_cases,*,panel_size)->TrainingPopulation(B_cases,C_cases,F_cases,panel_gene_ids,panel_identity,panel_metadata,study_identity,original_F_records,identity). Admit exact F/held roster/support/recipe IDs. Unknown patient None requires declared split_group_id; model_patient_id preserves conservative grouping. NativeTruth(Y,M,*,case_id,support_ids,gene_ids,source_id=None), owned arrays, construct only after prediction seal.
+
+calibration.calibrate_native_arm(arm_id,dictionary,*,B_cases,C_cases,block_manifest,basis_anchors,solver_config,deadline=inf)->ArmFitResult, no neural fit. scenario_declarations and compile_common_scenarios are real own shared composition. Full report includes composition/scenario declarations+IDs, source identity, B/C/F/panel, strict complete cert, actual basis/scenario/prediction/solver/replay work. Checkpoint stores partial stage state.
+
+deployment.predictor_handle(arm_id,family,predictor,*,panel_gene_ids,provenance), family EXACT arm_id; handle predict_mean(H,*,gene_ids=None) uses fullG leaf arithmetic then ID reorder/subset, CPU64. HOnlyBundleWriter(...).add(handle),finish()manifestLAST,fail(); load_h_only_arm(prepared_or_directory,arm_id,*,backbone_factory,device='cpu') preflights ALLfive then selected factory only. load_h_only_bundle explicit allresident convenience, not runner production path. Leaf inventory exactly arms/<arm>/metadata.json/state.npz plus outer manifest.json.
+
+Direct provenance exact10: mode,F_patient_ids,F_case_ids,panel_B_patient_ids,panel_B_case_ids,panel_gene_ids,panel_identity,study_identity,arm_id,fit_ancestry_identity. Handle provenance exact9: study_identity,panel_identity,panel_B_patient_ids,panel_B_case_ids,F_patient_ids,F_case_ids,composition_identity,training_recipe_identity,fit_ancestry. fit_ancestry exact5: schema='virtualst.native_paradigm.fit_ancestry.v001',original_F_inputs,restricted_preprocessing_identity,training_recipe_identity,composition_identity. original_F_inputs ordered(patient_id,case_id), exact7 row from fitting_case_record. restricted PP identity actual base.pp.identity. Original input RNA may have extra/reorderedgenes; never equate original-count SHA with restricted preprocessing SHA. Handle/Fdirect rechecks crossbindings, plain ID/hash only.
+
+evaluation assigned APIs: PredictionWriter(plan,directory,*,panel_gene_ids,panel_identity,model_refs,input_recipe_id,deadline=inf), add(arm_id,H_batch,means),finish()/fail. model_refs exact5 arm->handle.prediction_identity SHA. preflight_prediction_set(plan,directory) checks ALL prediction headers/IDs/domain/hash before truth. evaluate_saved_predictions(plan,predictions_directory,output_directory,*,truth_reader,deadline=inf), callback exactly once per heldcase AFTER complete seal, yields data.NativeTruth; no usable held case is failure, no silent drop. score_saved(evaluation_directory) reads self-contained copied predictions + ORIGINAL saved truth, realigns and recomputes report; no originals/models/callback. Report percase SSE/nobs; patient sumSSE/sumobs then patientmean; source meanpatient risk per known source, then sourcemean; known sources spanning samepatient conservatively union or unavailable, nullsources never pooled UNKNOWN. Both meanCaseRelative and relativeOfAggregate independently reported; zero comparator undefined None/status, no epsilon/threshold/pvalues/defaultsuccess/confirmationclaim. Current helper may only have checkpoint, not source.
+
+## ROOT fit/runner next concrete work (unimplemented proposals, not locked existing APIs)
+
+Suggested separate ParadigmSuiteConfig(arm_config:ParadigmFitConfig,total_seconds,export_reserve_seconds,arm_order=ARM_IDS). fit_paradigm(population,*,backbone_factory,base_reference,joint_config,config,device='cpu',export_directory,ledger,input_recipe) uses actual B fit_joint_dictionary for query/readout, fit_control_dictionary for regression then NEW calibration; accepted fullF fixed_extra fit; accepted fit_joint_direct_control wrapped by own FullFDirectPredictor. Need inspect exact accepted signatures. Do not call old fit_joint_envelope (would omit wholepatient scenarios). Common B panel; actual original/restricted ancestry and training/composition hashes; return serialized refs/reports, not retain five encoders+optimizers. Partial failure may retain ONE recoverable active checkpoint, never a complete bundle.
+
+Predeclare per-arm finite opportunity and study total including preprocessing/export; do not silently squeeze later arm caps from remaining time. Either preflight total>=sum declared opportunities+exportreserve or return explicit incomplete BEFORE invoking an arm without its full opportunity. Reference effective neural cap min(basecfg.seconds,armseconds*(1-finalization_fraction)*base_fraction); fixed accepted wrapper formula; fullF direct opportunity must not silently narrower than candidate effective base cap. Same declared steps/rates; no outcome-adaptive extra steps. Wrap factory to count actual calls and reject same backbone/parameter reuse across independent fits using weak refs, no keeping all models or injecting attributes.
+
+runner.run_study could accept plan and fitting_loader/H_loader/truth_reader + factory/base/config/output. Start WorkLedger BEFORE fitting_loader so preparation wall counts. No heldtruthreader in fit/predict. Fit/export/drop, ALL5 preflight, serial held reload/predict/drop, writer.finish seal, then evaluation and independent score_saved. Loader internal work not exposed remains UNKNOWN, not zero. Avoid gratuitous shallow wrapper types.
+
+resources.py WorkLedger is SOURCE ONLY: cooperative clocks/events/spans, observed own-process RSS if optional existingpsutil, source-labelled numeric counter leaves without summing aliases, model-return/update distinctions, raw report hashes. GPU observation unavailable unless actual external own supervisor; source bytes/AST remain UNKNOWN until measured. Inspect psutil.AccessDenied handling (current catch only ImportError/OSError/RuntimeError), actual base report nesting and cumulative-counter deltas when integrating. No preemptive or continuous process-tree peak promise.
+
+ROOT paradigm_fixture.py is SOURCE ONLY: actual syntheticRGB96x128 -> new views, 3patients/3supports/G4 with zeros/missing; exports make_batch/make_cases/cases_three_patients/block_manifest/make_dictionary/make_handles/joint_config, BASE_REFERENCE/backbone_factory. make_handles constructs genuine leaf states WITHOUT neural fit and labels NO_NEURAL_FIT; not the five-fit integration proof. Exact test fixture default3supports; large n could leave image, no silent clipping. Root integrated actual small fit must separately execute complete public path, bitexact same/fresh-H reload in fresh process and truthful fit/update ledger after ALLwritersSTOP. No old suites. Preserve failed checks/source snapshots, rerun only affected behavior; source guards can be expensive. D273 Windows native crash cause UNKNOWN; grouped fresh processes passed, no unsupported rootcause.
+
+## Frozen evidence and Git
+
+D273 controls41 distinct contracts =29same-source prior passes reused+12focused executions(3/8/1). Fitted07 two3step inventedCPUmodels/6commits/oneC stage; same+fresh newH BITEXACT. Controls40closure+10source/tests; envelope32closure+14source/tests; JCO36closure+15source/tests; old14/22/31/245. TOTAL459 authority ENTRIES with duplicates, not unique source count. Every entry rehashed at this handoff. No scientific efficacy. Original timeout/harness error/wrongclass diagnostic/native accessviolation exit3221225477 and interrupted total work UNKNOWN retained. Legacy basefitcalls means functionENTRY incl prefit rejects; returned model/committed updates separate. Do not add leaf hardcoded sciencefits0 or cumulative aliases as total work.
+
+Live local main and PRIVATE owned fsy2004/VirtualST_Methods/main baseline exactly93c312fceb589f3c53ca0ac6c97a85498ce95cab/tree72ab16e04fbb513902bb51ecce9bcfdd4b585f59, verified currentturn. D273 sourcead3f3a5 and metadata93c312f synced via exactGitobjects and expectedold atomicGraphQL forcefalse; receipts work/.../private_sync_v042.json and v043. Current D274/D275 source/canonical dirty UNCOMMITTED. Preserve all RAW executed source bytes and .gitattributes -text rules; work ignored. Existing prepare_private_sync_v042_hub018.py/sync_private_v042_hub018.py show byteaudit/API retry pattern. Future sync must inspect live tip/privateowner/scope/sensitivefields; noforce/unknownoverwrite/publicrelease/PR. Never log author/credential fields. No Git mutation during read-only bootstrap.
+
+The checkpoint and continuation manifest pin exact source/receipts/designs/absentfiles/canonical preparation and later creation deltas. Child must separately read entire USER_RESEARCH_PROMPT and PLAN, principles/STATE/currentdecisions/Git, verify pins and459entries, then READY with actual ID + sidebar membership. Reading this handoff is NOT a new compaction event. Parent final registration changes ownership metadata only; successor resumes after ACK without duplicate chat.
+
+## Preserved D274 and earlier history below (dated)
+
+# D274 / Whole-paradigm modular construction CURRENT
+
+User now authorizes continuous completion by modules. PLAN12.0 and NATIVE_PARADIGM_SOURCE_SLICE_v001 govern NEW native_paradigm_v001 TEN files. Three design2file packets completeALLSTOP; new disjoint source wave2 registered. ROOT contracts/__init__ exist; calibration/deployment/data/image helpers receive exact NEW scopes; ROOT fit/evaluation/resources/runner/fixture/integration pending. Critical explicit corrections: native per-support RGB224 recipe versus old global windows, same-device image32/head64 with CPU64 detached numerics, common WHOLE_PATIENT+BLOCK calibration for3B/C arms, genuine fullFdirect empty-axis own schema, F/B gene/order/scale init differences and held truth barrier.459 frozen authority entries matched. No source execution/newfits/science/server/credentials so far in D274. Current source/design owners and missing files are in registry wave2; prior D273 below is frozen history. No new compaction event or chat inferred; root17/app7 no review due.
+
 # D273 / V018 current frontier override
 
 D273 / 2026-10-19T11:05:28.877598+00:00: NEW native_joint_controls_v001 computational coverage COMPLETE: 41 distinct contracts, with29 prior same-production-source PASS methods reused and12 focused methods executed in affected05/persistence06/fitted07 (3/8/1); not41 final-suite reruns. All5 production source files remain exact independent-review bytes; two immutable-array test setups repaired. Actual fitted07 completed two3step invented CPU models/6 committed updates/one C coefficient stage; both same/fresh-process new-H outputs BITEXACT.40 source-closure files/5NEWsource/5fixture-tests pinned in knowledge/research_hub_20261016/native_joint_controls_v001/source_intake_v001.json.409 frozen authority entries MATCH; allsourcewritersSTOP. Original timeout/harness exception, wrong-class diagnostic and native Windows exit3221225477 after 31completed methods/29PASS/2testErrors are preserved. Native crash cause remains unresolved; grouped fresh-process checks pass. Interrupted-run total fitting work UNKNOWN; legacy entry counts include prefit rejects. No science/actualencoder/WSI/CUDA/server/credential access. Finalmainline user-owned; actualqueueEMPTY.
@@ -65,3 +236,6 @@ D271 / 2026-10-19T10:05:23.069585+00:00: Implement the two prospectively defined
 
 
 D272 FINAL ACTUAL-ID REGISTRATION / 2026-10-19T10:23:22.640226+00:00: READY sole hub V018 01a153a8-7814-7143-b4c6-9648fc7b805b; predecessor V017 01a15346-2bc1-75f3-a2e9-e231ec73c5ec permanently ALL shared/index/Git/server/source STOPPED after this registration. Exact READY,15critical pins,8unchanged preparation canonical pins plus2creation metadata pins and409frozen authority entries independently MATCH. Four NEW control source drafts remain UNVALIDATED;calibration and five fixture/tests unwritten,0newimports/compile/tests/fits. Same stopped METHODV015/LITV004 and three stopped D271 helpers. Sidebar51/membertrue. Root17/review15/next20;APP7/review5/next10,no review due. Continue complete D271 controls/mechanism consolidation under D253 before grouped realvalidation;actualqueueEMPTY. Local68b8a51/private remote89a56ac unsynced pending safe same-commit API recovery;no Git-object API writes/server/credentials. Finalmainline user-owned.
+
+
+D275 FINAL ACTUAL-ID REGISTRATION / 2026-10-19T12:07:20.331142+00:00: READY sole hub V019 01a15407-2036-7621-8fe0-2f9586979a10; predecessor V018 01a153a8-7814-7143-b4c6-9648fc7b805b permanently ALL shared/index/Git/server/source STOPPED after this registration. Exact READY,29critical pins,8unchanged preparation canonical pins+2creation metadata pins and459frozen authority ENTRIES independently MATCH. NEW native_paradigm_v001 remains PARTIAL/UNVALIDATED:8source/5fixture-test, fit.py/runner.py and evaluation/fit/integration tests absent;0imports/AST/compile/tests/fits. All4wave2scopes ALLSTOP including INCOMPLETE evaluation draft. Same METHODV015/LITV004 stopped. Sidebar52/membertrue. Root18/review15/next20;APP8/review5/next10,no due review. Continue whole paradigm modular construction after ACK; no actual scientific queue/server/credentials/finalmainline selection. Local/private baseline93c312f matched; D274/D275 work UNCOMMITTED. Latest direct-user AGENTS replacement additionally requires all organization to serve AI indexing/retrieval: stable IDs, semantic module names, layered entries, machine-readable purpose/I-O/dependency/source/status manifests; synchronize indexes/references/old-new path maps on moves or renames.

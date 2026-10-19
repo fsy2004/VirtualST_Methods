@@ -1,0 +1,66 @@
+{
+  "schema": "virtualst.native_response.root_learning_review.v001",
+  "decision": "D277",
+  "scope": "D277.independent_root_review",
+  "reviewer": "/root/response_preparation",
+  "status": "COMPLETE_READ_ONLY_STATIC_REVIEW_ALLSTOP",
+  "source_snapshot": [
+    {
+      "path": "src/virtualst/native_response_v001/training.py",
+      "bytes": 19330,
+      "sha256": "f61065d2fa01bd3b2fee447b43e9e378ef2f8b88aec7f4d4f9ca911c32891ddd"
+    },
+    {
+      "path": "src/virtualst/native_response_v001/geometry.py",
+      "bytes": 2694,
+      "sha256": "22485c47c73c845096d620b3503c0aaa825cbc428c492b652d3b2e7ac1fc6b43"
+    },
+    {
+      "path": "tests/native_response_v001/test_training.py",
+      "bytes": 6844,
+      "sha256": "69536dc29180d9653b41d866127353128318e67abd1b0b542093d64020eea0f2"
+    },
+    {
+      "path": "tests/native_response_v001/test_integration.py",
+      "bytes": 2859,
+      "sha256": "1d3f57eefa6bd4b25892416316dcebe66498f57deeec3b08409eaf879db4ac37"
+    },
+    {
+      "path": "coordination/research_hub_20261016/NATIVE_RESPONSE_SOURCE_SLICE_v001.md",
+      "bytes": 14216,
+      "sha256": "2e5d07fbeae47a6be6a4846abd9137a967e0697363506f06b47fa5738bf4a076"
+    }
+  ],
+  "method": "Full source/text review; no project imports, AST, compilation, tests, fitting or numerical experiments",
+  "findings": [
+    {
+      "id": "RLR-V001-001",
+      "priority": 2,
+      "title": "Admitted finite radius can underflow or overflow the squared-distance kernel",
+      "file": "src/virtualst/native_response_v001/geometry.py",
+      "start_line": 25,
+      "end_line": 26,
+      "supported_trigger": "radius=1e-200 with two distinct supports at coincident finite centers makes radius*radius zero, so admitted d2==0 reaches division by zero; radius=1e200 with centers (0,0) and (1e200,0) makes both d2 and radius squared infinite and admits NaN exponential/normalization kernels",
+      "consequence": "build_graph fails or returns nonfinite kernels for inputs accepted by its explicit finite-positive-radius and finite-centers contract",
+      "correction": "Compute distance in normalized radius units, using overflow-safe length comparison before squaring; alternatively explicitly reject an unsupported numerical domain and validate returned kernels. Keep deterministic receiver/sender ordering and component rules.",
+      "evidence_kind": "STATIC_SOURCE_AND_IEEE_FLOAT_DOMAIN_REASONING_NOT_EXECUTED",
+      "required_regression": "Constructed coincident-center tiny-radius and finite huge-radius cases through build_graph, verifying lawful finite kernels or explicit declared domain rejection"
+    }
+  ],
+  "other_supported_actionable_defects": 0,
+  "review_conclusion": "No additional supported source defect found in patient-wide observed-entry denominators, residual-only fixed teachers, response-only initialization optimizer, complete native-risk gradients, optimizer parameter/state rollback, cooperative incomplete returns, all-C prediction sealing before target arithmetic, aggregate saved-float scalar repair, independent direct/eco fitting or whole-slide-before-subset prediction.",
+  "excluded_known_issue": "ROOT is already diagnosing the integrated01 test denominator NaN/gene-order fixture setup; this review neither reexecutes nor relabels that issue as a new source finding.",
+  "execution_counts": {
+    "project_imports": 0,
+    "AST_parse": 0,
+    "compile": 0,
+    "tests": 0,
+    "fits": 0,
+    "numerical_experiments": 0,
+    "source_edits": 0,
+    "other_owned_scope_edits": 0
+  },
+  "remaining": "ROOT assesses and repairs the supported finding, then performs the necessary actual constructed check; no runtime correctness or scientific efficacy is inferred from this static review.",
+  "ALLSTOP": true,
+  "background_processes": 0
+}

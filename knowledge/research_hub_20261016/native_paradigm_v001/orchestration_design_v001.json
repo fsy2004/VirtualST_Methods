@@ -1,0 +1,383 @@
+{
+  "schema": "virtualst.native_paradigm.orchestration_design.v001",
+  "created_utc": "2026-10-19T11:30:11.3861801Z",
+  "owner": "/root/control_training",
+  "hub": "01a153a8-7814-7143-b4c6-9648fc7b805b",
+  "authority": "D274 direct user continuous whole-paradigm modular completion; PLAN12.0; ROOT explicit shared-calibration composition decision",
+  "status": "COMPLETE_SOURCE_DESIGN_ONLY_ALLSTOP_ROOT_IMPLEMENTATION_PENDING",
+  "allstop": true,
+  "remaining_writer_or_process": false,
+  "md_pin": {
+    "path": "knowledge/research_hub_20261016/native_paradigm_v001/orchestration_design_v001.md",
+    "bytes": 31938,
+    "sha256": "788ba789a67128e05e631150cfd53eee25f4783fb445875ab2566775d7905c87"
+  },
+  "input_pins": [
+    {
+      "path": "PLAN.md",
+      "bytes": 50834,
+      "sha256": "b4fe6f90f3849cb17a0594cafd1e093d3c7ba6e402c719e9e4c8100226013f6d"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 1354,
+      "sha256": "7378d87f585220d70fc5a73ee17c803e3253b590a6fd3061409189dfc69f73ff"
+    },
+    {
+      "path": "knowledge/model_policy.json",
+      "bytes": 2673,
+      "sha256": "620ee0edb3006327fb916562013f61ea3e352e1659b40d94ffea25f33fec9d56"
+    },
+    {
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "bytes": 139603,
+      "sha256": "94f5dbdc7ba70f2ba8494f68e8f5780637617271e1988bb68afa27a10266f9e8"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_envelope_v001/paradigm_native_inference_construction_v002.md",
+      "bytes": 51958,
+      "sha256": "4aeb6463a941818fda691afe36402e86583656300bea2453010690519b1862ff"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_envelope_v001/paradigm_native_inference_construction_v002.json",
+      "bytes": 28973,
+      "sha256": "a6bfe78e99edef2c4fb0686cb2fda16d251d28b98ddb0771e4b1d70bba653d57"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_joint_controls_v001/source_intake_v001.json",
+      "bytes": 167116,
+      "sha256": "cdee37f3180f7802741f94d52b8711f2b2ae9e0b5680a0068b28fd4dece15c7b"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/contracts.py",
+      "bytes": 7901,
+      "sha256": "c2081dd0e46652b4944d48add2275a2134e91360465889f05974469ccfd83a12"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/model.py",
+      "bytes": 36246,
+      "sha256": "d5474122e4f635343be7bb3b7ffa6e4cb159e922e0580c364e61012a4c48d20e"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/training.py",
+      "bytes": 17713,
+      "sha256": "98aa5e8bb932ebeeec254cfab4f58c86e699a1a36166f64f09d48cbf2ea65299"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/dictionary.py",
+      "bytes": 11768,
+      "sha256": "f340115f32b03672ef4bed044f7e85621b4cd11f5cbc80da5b6b310e172d5e51"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/basis.py",
+      "bytes": 10614,
+      "sha256": "2ac4068f04233fa25be92e403e6c3920c40ec782f9efdb8e1bdedcc2c7344c5d"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/calibration.py",
+      "bytes": 20708,
+      "sha256": "f94e1cab3db05f93386f07d00a3748a63c92ebb183a6ad208a6b9213c23e0ed0"
+    },
+    {
+      "path": "src/virtualst/native_joint_operator_v001/persistence.py",
+      "bytes": 22978,
+      "sha256": "7f6bf7fff31ab6f96f66586c022a76c94e0dc98c473a54f4cb6a6b8740235b52"
+    },
+    {
+      "path": "src/virtualst/native_joint_controls_v001/contracts.py",
+      "bytes": 3187,
+      "sha256": "067176c9860c636798a11a9ac16ff3265f0b657a29534ec28d19a5ded11bf0e7"
+    },
+    {
+      "path": "src/virtualst/native_joint_controls_v001/controls.py",
+      "bytes": 45549,
+      "sha256": "26cc4be82925eb68086c4518407a7e3d0aacd7a10c065d75ffef8a8a78f627f6"
+    },
+    {
+      "path": "src/virtualst/native_joint_controls_v001/calibration.py",
+      "bytes": 34956,
+      "sha256": "3c2cced7490408be1e22ebe4206c87d2fc61ca2a83ed2b01e49871240e6725e9"
+    },
+    {
+      "path": "src/virtualst/native_joint_controls_v001/persistence.py",
+      "bytes": 24173,
+      "sha256": "dc06f5ab271109c413f80188c1db2910e34576df456e366408d0eb87b840daa2"
+    },
+    {
+      "path": "src/virtualst/native_relation_v001/model.py",
+      "bytes": 26924,
+      "sha256": "4e8dbcaabaf6ed6c4c9c82ad9eee56e4b858f1624a65c603c0feb9e1c4c3b6ce"
+    },
+    {
+      "path": "src/virtualst/native_relation_v001/preprocessing.py",
+      "bytes": 8392,
+      "sha256": "3dac319fe5446f7ff8d4da9632ec9a7509cea63ed9a4c22296531ed50fd3c645"
+    },
+    {
+      "path": "src/virtualst/native_relation_v002/training.py",
+      "bytes": 19836,
+      "sha256": "6a1a188f98ca4ffff34617caf75227b39e079b89e158d0a10fdc8ffcfa080f24"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/contracts.py",
+      "bytes": 9299,
+      "sha256": "2485b83554674ccfff8af8de9c9fb82826d11aba457db565da9b9bd45f25523e"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/encoder.py",
+      "bytes": 12773,
+      "sha256": "f8cb87fc59e6ab007b5917b364709492f1f1176c47365fb2d2d2e0d5f7741345"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/training.py",
+      "bytes": 14370,
+      "sha256": "1c316d88a8d171c145e622a0f4c1fc4fcabdde641ebfa80315bc5b2ad2fcb6a8"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/contracts.py",
+      "bytes": 9347,
+      "sha256": "5313b28772cf6fff8d184a1db77c5dea943122d883a0819d80d37ef02b431d46"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/risk.py",
+      "bytes": 17198,
+      "sha256": "c10f2eacddc0b0cd5adefba238f88657177813ceef04cd92acc2ca0d2a3b72a6"
+    },
+    {
+      "path": "src/virtualst/native_envelope_v001/certificate.py",
+      "bytes": 13909,
+      "sha256": "2b4c399c7f54ab3d5265d58daebbfd83828d62eab68d78d6653a0814497e2e8d"
+    }
+  ],
+  "frozen_authority_entries": {
+    "root_reported_count": 459,
+    "helper_rehash_scope": "Only enumerated input files above, not independent whole459 verification",
+    "accepted_source_edits": 0
+  },
+  "core_arms": [
+    {
+      "id": "jco_query",
+      "base_fit": "native_joint_operator_v001.training.fit_joint_dictionary",
+      "mode": "query",
+      "dictionary": "compiled exact NativeJointOperatorModel",
+      "calibration": "NEW shared calibration.py",
+      "leaf": "NativeJointOperatorPredictor",
+      "labels": "B neural/preprocessing/operator/basis; C coefficients"
+    },
+    {
+      "id": "jco_readout",
+      "base_fit": "native_joint_operator_v001.training.fit_joint_dictionary",
+      "mode": "readout",
+      "dictionary": "compiled exact NativeJointOperatorModel",
+      "calibration": "NEW shared calibration.py",
+      "leaf": "NativeJointOperatorPredictor",
+      "labels": "Independent B neural/preprocessing/operator/basis; C coefficients"
+    },
+    {
+      "id": "joint_regression",
+      "base_fit": "native_joint_controls_v001.controls.fit_control_dictionary",
+      "mode": "query",
+      "dictionary": "ControlDictionary kind joint_regression",
+      "calibration": "NEW shared calibration.py",
+      "leaf": "NativeExplanationPredictor",
+      "labels": "Independent B native regression/implicit gradient; C coefficients"
+    },
+    {
+      "id": "fixed_extra_read",
+      "base_fit": "native_joint_controls_v001.calibration.fit_control",
+      "mode": "query",
+      "dictionary": "ControlDictionary kind fixed_extra_read",
+      "calibration": "K1 constant exact-one branch; NOT_APPLICABLE_CALIBRATION",
+      "leaf": "NativeExplanationPredictor",
+      "labels": "Independent ALL F labels/scale/weights/LIVE code; caller B-defined panel"
+    },
+    {
+      "id": "full_F_direct",
+      "base_fit": "native_joint_operator_v001.calibration.fit_joint_direct_control",
+      "mode": "direct",
+      "dictionary": "genuine empty CompiledJointState operator axis",
+      "calibration": "NOT_APPLICABLE_CALIBRATION",
+      "leaf": "NEW FullFDirectPredictor wrapping exact NativeJointOperatorModel",
+      "labels": "Independent ALL F labels/scale/weights; caller B-defined panel"
+    }
+  ],
+  "optional_alternative": {
+    "name": "patient-bank PMRI-RRE and its full-F uniform alternative",
+    "status": "PRESERVED_SEPARATE_OPTIONAL_REGISTRATION",
+    "included_in_core_five": false,
+    "selected_mainline": false
+  },
+  "public_proposals": [
+    "FittingCohort(cases:tuple[NativeTrainingCase,...],*,provenance:dict)",
+    "NativeFitSplit(B_patient_ids:tuple[str,...],block_manifest:dict)",
+    "ParadigmFitConfig(envelope_config:JointEnvelopeFitConfig,total_seconds:float,export_reserve_seconds:float,arm_order=CORE_ARM_IDS)",
+    "fit_paradigm(cohort,*,split,backbone_factory,base_reference,joint_config,panel_size,config,device=cpu,export_directory=None)->ParadigmFitResult",
+    "calibrate_native_arm(arm_id,dictionary,*,B_cases,C_cases,block_manifest,basis_anchors,solver_config,deadline=inf)->NativeCalibrationResult",
+    "FittedArmHandle.predict_mean(H_batch,*,gene_ids=None)->detached CPU64[N,requested_G]",
+    "FittedArmHandle.prediction_identity()/architecture(); arm_id/gene_ids/operator_ids/provenance/costs",
+    "save_h_only(handle,directory,*,deadline=inf)->metadata",
+    "prepare_h_only(directory)->PreparedArm; construct_prepared(prepared,*,backbone_factory,device=cpu)->FittedArmHandle",
+    "run_study(plan,*,fitting_loader,H_loader,truth_loader,backbone_factory,device=cpu,export_directory)->NativeStudyResult"
+  ],
+  "result_shapes": [
+    "NativeCalibrationResult(model|None,report,checkpoint|None)",
+    "ArmFitOutcome(arm_id,status,handle|None,report,checkpoint|None,artifact|None)",
+    "ParadigmFitResult(panel,arms:ordered mapping[str,ArmFitOutcome],report,ledger)",
+    "NativeStudyResult(status,fit_manifest,prediction_manifest,score_manifest,ledger)"
+  ],
+  "new_schemas": [
+    "virtualst.native_paradigm.fit.v001",
+    "virtualst.native_paradigm.arm.v001",
+    "virtualst.native_paradigm.common_panel.v001",
+    "virtualst.native_paradigm.scenario_declarations.v001",
+    "virtualst.native_paradigm.calibration.v001",
+    "virtualst.native_paradigm.work_event.v001",
+    "virtualst.native_paradigm.study.v001"
+  ],
+  "shared_calibration": {
+    "selection": "ROOT settled requirement; NEW composition, accepted source untouched",
+    "arms": [
+      "jco_query",
+      "jco_readout",
+      "joint_regression"
+    ],
+    "neural_refits_after_C": 0,
+    "scenario_order": "canonical; each sorted patient whole deletion then its sorted block deletions",
+    "scenario_id": "delete: + identity({kind:patient|block,patient_id,block_id:null|block})",
+    "same_original_B_denominator": true,
+    "same_frozen_theta_ancestry": true,
+    "JCO_bank": "Genuine JointScenarioBank codes[S,1,G,R], available[S,1,G], existing actual canonical CompiledJointState identity; deletion state never installed",
+    "regression_bank": "Raw native beta[S,G,D], no scale/asinh/Phi, same declarations/IDs",
+    "basis": "Full D=3r B-only; actual independent trained coordinates/basis values differ",
+    "C_order": "All C H-only full-G predictions sealed before C target alignment",
+    "risk": "Same accepted numeric objective/config, patient total observed common-panel denominator, exact stored-float strict certificate",
+    "finalization": "Exact canonical dictionary/basis replay under unchanged original B/theta/flags",
+    "provenance": "Genuine JCO six-key or controls P10 leaf provenance; richer F/panel/new training/calibration recipe outer-bound",
+    "failure": "No predictor for incomplete scenarios/C pass/certificate/replay; no unlabeled zero fallback"
+  },
+  "panel_and_initialization": {
+    "core_split": "F>=3,B>=2,C>=1; otherwise unsupported before fitting, no lowpatient candidate substitution",
+    "panel": "Frozen fit_preprocessing(original B,panel_size) once shared, plus honestly charged actual per-fit preprocessing",
+    "full_F": "Restrict by gene ID without changing common set; require every gene observed in every F patient or explicit unsupported",
+    "public_order": "Ordered original B panel; each leaf internal order/permutation recorded",
+    "initialization": "Same architecture/base/seed/named streams; B arms aligned. FullF q/scales and gene-index row order can differ; no exact all5 gene-keyed equality claim or unused hook",
+    "capacity": "Fixed extra G*R disclosed, independent leaf outside base; no equal-active-capacity claim"
+  },
+  "direct_provenance_exact10": [
+    "mode",
+    "F_patient_ids",
+    "F_case_ids",
+    "panel_B_patient_ids",
+    "panel_B_case_ids",
+    "panel_gene_ids",
+    "panel_identity",
+    "study_identity",
+    "arm_id",
+    "fit_ancestry_identity"
+  ],
+  "deadlines_and_ledger": {
+    "outer_timer": "Before panel/restriction/factory/source checks; nested effective caps and compilation/export reserves explicit",
+    "hard_cap": "NEW process-tree supervisor; source checks do not preempt blocking kernels",
+    "fitting_opportunity": "Same predeclared architecture/seed/schedule/rates/regularizer; prospective total opportunity limits. No numeric cap/threshold chosen by helper",
+    "entries_not_fits": true,
+    "counter_scopes": [
+      "outer entry/return/error",
+      "returned base reports",
+      "neural attempted/proposed/returned/committed/rejected",
+      "models with>=1committed update derived",
+      "nested moments/solves/factors/backsolves/RHS/adjoints/reference",
+      "basis/scenarios/replays/C/QCQP/certificate/export/load/predict",
+      "source/hash/AST/prefix/bridge/input traversals",
+      "wall/process-treeRSS/GPU/artifactbytes"
+    ],
+    "count_alias_policy": "Never add unqualified returned aliases and qualified returned counters, or aggregate and children",
+    "leaf_scientific_fits_zero": "Constructed-source field cannot establish future actual scientific work; NEW invocation ledger governs",
+    "interrupted_work": "UNKNOWN or actual observed lower bounds, never inferred zero/lifetime total",
+    "failure": "PARTIAL/INCOMPLETE if any required handle/export missing; prior complete artifacts retained, no automatic retry/refit/cap extension; all5 seal before held truth/scoring"
+  },
+  "maturity": [
+    {
+      "module": "M0 data/provenance",
+      "reuse": "NativeHOnlyBatch/NativeTrainingCase/preprocessing/ancestry",
+      "remaining": "Typed cohort/split/native-source/support/assay adapter and actual eligibility"
+    },
+    {
+      "module": "M1 image",
+      "reuse": "NativeImageEncoder genuine12block/197token prefix and block11/norm tail",
+      "remaining": "Shared real per-support224/196 recipe; image32->head64 same compute device; actual bridge literal"
+    },
+    {
+      "module": "M2 joint inference",
+      "reuse": "FullGram/partialpool/Schur/exact implicit/reference primitives",
+      "remaining": "Common patient/block scenario composition and honest work"
+    },
+    {
+      "module": "M3 conditional read",
+      "reuse": "JCO query/readout; native regression; LIVE fixed and same-probe direct",
+      "remaining": "Unified typed arm handle/registry and differences"
+    },
+    {
+      "module": "M4 learning/calibration",
+      "reuse": "Accepted finite trainers/basis/typed risk/strict certificate",
+      "remaining": "NEW shared calibration, five-arm fit and total-opportunity contract"
+    },
+    {
+      "module": "M5 persistence",
+      "reuse": "Strict JCO and controls source-bound leaf state/preflight",
+      "remaining": "Own fullFdirect codec, uniform dispatch and all-leaf before-factory preflight"
+    },
+    {
+      "module": "M6 evaluation",
+      "reuse": "Native masked patient-risk principles",
+      "remaining": "NEW all5 H seal, once-held truth, explicit caller endpoints and independent saved-only checker"
+    },
+    {
+      "module": "M7 production/ledger",
+      "reuse": "Accepted optimizer transactions/error work primitives",
+      "remaining": "Finite runner, source/config/sample IDs, durable events, process-tree resource/failure ledger"
+    }
+  ],
+  "required_NEW_code": [
+    "contracts.py",
+    "fit.py",
+    "calibration.py",
+    "ledger.py",
+    "runner.py",
+    "deployment/direct codec from parallel design",
+    "data/evaluation/checker adapters from parallel design"
+  ],
+  "smallest_integrated_check": {
+    "purpose": "ONE finite invented five-arm public-interface integration, not science",
+    "shape": "F3,B2,C1, multiple same-patient cases, masks, declared B panel/blocks, fresh held H",
+    "training": "One warmup/joint/terminal per independent arm; no cap/steps/actual benchmark selected here",
+    "checks": [
+      "common B panel only and explicit fullF order permutation",
+      "same common scenario declarations/exclusions/original B denominator",
+      "five actual independent fits and honest work; LIVE fixed updates/no base attachment; genuine direct empty state",
+      "all5 heldH saved predictions before once truth and saved-only score/reverify",
+      "export + freshprocess newH equality for all genuine leaf kinds",
+      "one injected incomplete arm/export -> PARTIAL/no scoring/no retry and retained work/artifacts"
+    ],
+    "production_frontier": "Separate actual encoder/bridge literal required before any scientific invocation"
+  },
+  "actions": {
+    "source_edits": 0,
+    "test_edits": 0,
+    "canonical_or_index_edits": 0,
+    "Git_operations": 0,
+    "project_imports": 0,
+    "AST_parses": 0,
+    "compilations": 0,
+    "tests": 0,
+    "fits": 0,
+    "scientific_fits": 0,
+    "scientific_data_reads": 0,
+    "base_weight_loads": 0,
+    "server_operations": 0,
+    "credential_access": 0,
+    "new_agents": 0,
+    "design_files_written": 2
+  },
+  "final_mainline_selected": false,
+  "actual_study_released": false
+}

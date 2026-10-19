@@ -1,0 +1,73 @@
+{
+  "schema": "virtualst.native_paradigm.evaluation_checkpoint.v001",
+  "created_utc": "2026-10-19T11:55:22.9767668Z",
+  "owner": "/root/control_training",
+  "hub_at_checkpoint": "01a153a8-7814-7143-b4c6-9648fc7b805b",
+  "status": "INCOMPLETE_SOURCE_DRAFT_CHECKPOINT_ALLSTOP_ACTUAL_HUB018_TO_HUB019_COMPACTION",
+  "allstop": true,
+  "remaining_writer_or_process": false,
+  "stop_authority": "ROOT reported an actual automatic compaction and ordered immediate recoverable checkpoint/ALLSTOP before further evaluation implementation.",
+  "source_file": {
+    "path": "src/virtualst/native_paradigm_v001/evaluation.py",
+    "bytes": 32044,
+    "sha256": "f34570339a00f07493f4b10f3719e21ead6caf83b799750b92df94617bcdb32f"
+  },
+  "tests_file": {
+    "path": "tests/native_paradigm_v001/test_evaluation.py",
+    "exists": false,
+    "status": "UNWRITTEN"
+  },
+  "input_interfaces_read": [
+    "data.NativeStudyPlan.case/held_case_ids/metadata/identity/protocol/input_recipe_id",
+    "data.CaseIdentity.source_id/patient_id/model_patient_id/status metadata",
+    "data.NativeTruth(Y,M,*,case_id,support_ids,gene_ids,source_id=None); owned Y/M/metadata/identity",
+    "data.validate_native_truth/_check_H",
+    "contracts ARM_IDS/native types/IDs/hash helpers/image_tensor_digest",
+    "accepted native_query persistence bounded plain path/file/JSON and NPY parser pattern"
+  ],
+  "draft_interfaces": [
+    "PredictionWriter(plan,directory,*,panel_gene_ids,panel_identity,model_refs,input_recipe_id,deadline=inf)",
+    "PredictionWriter.add(arm_id,H_batch,means)->plain record",
+    "PredictionWriter.finish()->ALL5xheld complete seal manifest LAST",
+    "PredictionWriter.fail(error,phase=prediction)",
+    "preflight_prediction_set(plan,directory)->plain dict(manifest,records,directory)",
+    "evaluate_saved_predictions(plan,predictions_directory,output_directory,*,truth_reader,deadline=inf)->complete result dict; failure raises with marker if own output directory begun",
+    "score_saved(evaluation_directory)->saved-only report"
+  ],
+  "draft_implemented_unvalidated": [
+    "Initial evaluation.py source saved only; no final static integration review.",
+    "PredictionWriter uses flat deterministic plain NPY names, exact5xheld roster, own H/model/panel/support/recipe/hash bindings and final manifest; failure marker unloadable.",
+    "Prediction preflight checks complete declared inventory, bounded NPY headers/dtype/shape/hash/domain before truth reader use.",
+    "Self-contained evaluation copies predictions and stores ORIGINAL NativeTruth arrays/metadata, checks aligned common-panel identities, and calls truth reader once per declared held case.",
+    "Saved-only score reopens only evaluation files, re-aligns saved truth and independently computes/report-compares masked case risks, pooled patient risks and patient-equal source-component means.",
+    "Both contrast formulas are separate; zero comparator and unknown-source aggregate produce explicit undefined/unavailable; same-patient sources union conservatively.",
+    "All code is an initial unparsed/unimported draft; every implementation claim here is source intent, not observed runtime behavior."
+  ],
+  "unfinished": [
+    "tests/native_paradigm_v001/test_evaluation.py absent; no unittest methods authored.",
+    "Final static review of evaluation.py, bounds/strict field validation, unknown-file/partial/deadline semantics and root runner compatibility incomplete.",
+    "Required throwing truth barrier, once-only truth, bad last prediction zero truth calls, source/patient unequal-case weights, exact contrast formulas and saved-only forgery rejection tests unwritten.",
+    "No runtime proof for prediction writer/seal, NPY preflight, truth alignment/persistence, aggregate formulas or saved-only recheck.",
+    "Source currently returns a complete-success dictionary and raises on invalid/interrupted operations; finalize exact ROOT runner expectations in successor.",
+    "Preserve calibration completed receipt/source/tests and all other owners; do not resume writes without new registered hub dispatch."
+  ],
+  "actions": {
+    "project_imports": 0,
+    "AST_parses": 0,
+    "compilations": 0,
+    "tests": 0,
+    "fits": 0,
+    "scientific_fits": 0,
+    "scientific_data_reads": 0,
+    "actual_base_weight_loads": 0,
+    "server_operations": 0,
+    "credential_access": 0,
+    "Git_operations": 0,
+    "accepted_source_edits": 0,
+    "calibration_or_other_owner_edits": 0,
+    "canonical_or_index_edits": 0,
+    "new_agents": 0
+  },
+  "final_mainline_selected": false,
+  "actual_study_released": false
+}

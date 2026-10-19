@@ -1,0 +1,38 @@
+{
+  "schema": "virtualst.native_paradigm.root_protocol_fix.v001",
+  "status": "SOURCE_ONLY_UNEXECUTED",
+  "decision": "D276",
+  "change": "Reject MEAN_CASE_RELATIVE unless aggregation CASE at study-plan construction; add affected behavioral check",
+  "pins": [
+    {
+      "before": {
+        "path": "work/research_hub_20261016/hub019_pre_protocol_fix/data.py",
+        "bytes": 21093,
+        "sha256": "89ebc256e93eff3f492c6b0371fd967654a460a81877767cfaa595d807011d06"
+      },
+      "after": {
+        "path": "src/virtualst/native_paradigm_v001/data.py",
+        "bytes": 21268,
+        "sha256": "b79417c1f8a98f7155cb67be634b3e21fe50e94c7f6e5c478aa860fbeb43182b"
+      }
+    },
+    {
+      "before": {
+        "path": "work/research_hub_20261016/hub019_pre_protocol_fix/test_data.py",
+        "bytes": 11624,
+        "sha256": "6996ec27d318af6b46b45e51e380c2ca1c4ff1d15f84805b32174dfc2a653033"
+      },
+      "after": {
+        "path": "tests/native_paradigm_v001/test_data.py",
+        "bytes": 12062,
+        "sha256": "4f20e596652c7625ba7924224d40f385400a29f2102214692ac24ad959f6ca23"
+      }
+    }
+  ],
+  "authored_unexecuted_new_methods": 1,
+  "project_imports": 0,
+  "AST": 0,
+  "compile": 0,
+  "tests": 0,
+  "fits": 0
+}

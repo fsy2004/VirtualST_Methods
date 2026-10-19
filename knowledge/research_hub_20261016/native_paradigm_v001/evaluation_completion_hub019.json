@@ -1,0 +1,120 @@
+{
+  "schema": "virtualst.native_paradigm.evaluation_source_completion.v001",
+  "created_utc": "2026-10-19T12:20:21Z",
+  "owner": "/root/paradigm_evaluation",
+  "hub": "01a15407-2036-7621-8fe0-2f9586979a10",
+  "scope_authority": "hub019_current_scopes in coordination/research_hub_20261016/thread_registry.json and explicit ROOT dispatch",
+  "status": "SOURCE_COMPLETE_STATIC_ONLY_EXPLICIT_ALLSTOP_RUNTIME_UNVALIDATED",
+  "allstop": true,
+  "remaining_writer_or_process": false,
+  "source_acceptance": "PENDING_ROOT_GROUPED_EXECUTION_AFTER_ALL_SOURCE_WRITERS_STOP",
+  "owned_paths": [
+    "src/virtualst/native_paradigm_v001/evaluation.py",
+    "tests/native_paradigm_v001/test_evaluation.py",
+    "knowledge/research_hub_20261016/native_paradigm_v001/evaluation_completion_hub019.json"
+  ],
+  "source_file": {
+    "path": "src/virtualst/native_paradigm_v001/evaluation.py",
+    "bytes": 34931,
+    "sha256": "1fd6c17252d08aa1d2a37f7fd71b20a32811d48778707d8616bc1c18a413e76f"
+  },
+  "tests_file": {
+    "path": "tests/native_paradigm_v001/test_evaluation.py",
+    "bytes": 24219,
+    "sha256": "c6108976862e3da364eb78de3237576a1fc818c83c9c03c404b3f0d625659de2",
+    "authored_unexecuted_unittest_methods": 15
+  },
+  "preserved_checkpoint": {
+    "path": "knowledge/research_hub_20261016/native_paradigm_v001/evaluation_completion.json",
+    "status": "ORIGINAL_INCOMPLETE_RECEIPT_UNMODIFIED",
+    "original_draft_source_pin_from_that_receipt": {
+      "bytes": 32044,
+      "sha256": "f34570339a00f07493f4b10f3719e21ead6caf83b799750b92df94617bcdb32f"
+    },
+    "historical_failures_and_frozen_other_modules": "UNMODIFIED"
+  },
+  "exact_public_apis": [
+    "PredictionWriter(plan,directory,*,panel_gene_ids,panel_identity,model_refs,input_recipe_id,deadline=math.inf)",
+    "PredictionWriter.add(arm_id,H_batch,means)->plain prediction record",
+    "PredictionWriter.finish()->ALL5xheld complete manifest written LAST",
+    "PredictionWriter.fail(error,phase='prediction')->FAILED_UNLOADABLE marker for unfinished writer",
+    "preflight_prediction_set(plan,directory)->dict(manifest,records,directory)",
+    "evaluate_saved_predictions(plan,predictions_directory,output_directory,*,truth_reader,deadline=math.inf)->dict(status,complete,manifest,report,manifest_path,report_path,prediction_seal_identity,truth_read_calls)",
+    "score_saved(evaluation_directory)->independently recomputed saved-only report"
+  ],
+  "static_source_changes": [
+    "Retained original five-arm writer and deterministic case-major/arm-major seal APIs; complete roster, metadata identities, allocation bounds, exact support/panel order, model refs, recipe, common H identities, byte/data hashes, bounded NPY headers and finite nonnegative domains are checked before any truth callback.",
+    "Moved exact prediction inventory and all record/allocation validation before payload reads; all arrays are preflighted and copied with their seal before first original held truth callback.",
+    "Canonical saved bool NPY payload bytes must be zero or one before NumPy boolean coercion; exact plain integer metadata shapes and call counts reject boolean aliases.",
+    "Explicit monotonic deadline rejects NaN, negative infinity and nonnumeric types. Expired/interrupted unfinished writes produce unloadable failures. Postseal add/finish/fail misuse does not damage an already complete prediction artifact.",
+    "Original NativeTruth is snapshotted once per declared held case and saved on its ORIGINAL support/gene axes. Exact declared support SET is required; extra/reordered original genes are allowed only when the complete common B panel is covered. All alignment uses IDs. Any selected-panel no-observation held case fails and cannot be dropped.",
+    "Saved-only checking reads self-contained copied predictions, original saved truth and metadata only, recreates original truth identities, realigns axes, recomputes all risks/contrasts and compares the complete saved report; it accepts no model, original input path or truth callback.",
+    "Report explicitly states per-case SSE/nobs; each conservative model-patient risk pools SSE and nobs; PATIENT averages those risks equally; source components average patient risks equally and SOURCE averages components equally. Same-patient source coupling unions known sources; any null source makes whole SOURCE aggregation unavailable. Unknown patients/global donor aliases remain explicit and descriptive.",
+    "meanCaseRelative and relativeOfAggregate remain distinct explicit formulas. Zero comparator is undefined with None value/percent; no epsilon, threshold, pvalue, automatic screen pass or confirmation claim is added.",
+    "Per-array and total saved prediction/truth byte bounds are enforced in generation and saved checking. Failure markers remain unloadable. No scientific efficacy or runtime success is claimed."
+  ],
+  "unexecuted_test_methods": [
+    "test_incomplete_seal_cannot_reach_throwing_truth_reader",
+    "test_complete_all_five_seal_precedes_first_throwing_truth_and_failure_is_unloadable",
+    "test_bad_last_prediction_hash_domain_axes_ids_and_inventory_make_zero_truth_calls",
+    "test_truth_is_called_exactly_once_and_original_axes_survive_saved_only_recheck",
+    "test_unequal_case_patient_source_weights_use_pooled_patient_denominators",
+    "test_mean_case_relative_and_relative_of_aggregate_are_separate_explicit_formulas",
+    "test_zero_comparator_is_undefined_without_epsilon_threshold_or_pvalue",
+    "test_known_patient_across_sources_unions_sources_without_duplicate_patient_weight",
+    "test_unknown_sources_remain_null_and_source_primary_unavailable",
+    "test_alias_and_unknown_patient_groups_are_conservative_and_not_fabricated",
+    "test_exact_support_and_panel_coverage_and_usable_each_case_are_required",
+    "test_saved_only_report_and_original_truth_tampering_are_rejected_even_after_rehash",
+    "test_saved_bool_payload_requires_zero_one_bytes_before_numpy_boolean_coercion",
+    "test_writer_failure_deadlines_and_postseal_misuse_never_create_or_damage_complete_seal",
+    "test_expired_evaluation_and_midtruth_deadline_are_unloadable"
+  ],
+  "fixture_and_expected_arithmetic": {
+    "scientific_status": "INVENTED_UNIT_FIXTURE_NO_NEURAL_FIT_NO_EFFICACY_RESULT",
+    "H": "ROOT-owned paradigm_fixture.make_batch; original declared native support IDs and recipe",
+    "model_refs": "genuine SHA256 identity values labelled CONSTRUCTED_NO_FIT_MODEL_REFERENCE",
+    "held_case_nobs": [2, 6, 2, 2],
+    "primary_case_risks": [1.0, 9.0, 4.0, 16.0],
+    "comparator_case_risks": [4.0, 16.0, 1.0, 9.0],
+    "first_patient_primary_pooled_risk": 7.0,
+    "first_patient_comparator_pooled_risk": 13.0,
+    "primary_CASE_equal_risk": 7.5,
+    "primary_PATIENT_equal_risk": 9.0,
+    "primary_SOURCE_equal_risk": 10.75,
+    "comparator_SOURCE_equal_risk": 8.0,
+    "note": "These are hand-derived fixture expectations in unexecuted tests, not observed outputs."
+  },
+  "integration_coordination": {
+    "data_protocol_gap_reported_to_ROOT": "data._protocol originally permitted MEAN_CASE_RELATIVE with PATIENT/SOURCE. Evaluator defensively rejects it. ROOT acknowledged sole ownership of data.py/test_data.py repair; this helper never edited them and has not verified their repair.",
+    "axis_interpretation": "ROOT explicitly accepted exact declared support SET, reorder allowed; original truth may have extra/reordered genes but must cover all common B panel genes; preserve original truth; each unusable held case fails.",
+    "root_next": "After ALL source writers stop, execute these NEW contracts and the ROOT-owned complete invented public-path integration including genuine five fits, seal-before-throwing-truth and saved-only rescore. Repair only observed affected failures with preserved evidence."
+  },
+  "actual_verification": {
+    "method": "Plain-text source/API inspection and text-method inventory; own-file byte sizes and SHA256 only",
+    "project_imports": 0,
+    "AST_parses": 0,
+    "compilations": 0,
+    "tests_executed": 0,
+    "tests_passed_claimed": 0,
+    "fits": 0,
+    "scientific_data_reads": 0,
+    "model_or_weight_loads": 0,
+    "CUDA_or_server_operations": 0,
+    "credential_access": 0,
+    "Git_operations": 0,
+    "canonical_or_index_edits": 0,
+    "other_owner_source_edits": 0,
+    "new_agents_or_chats": 0
+  },
+  "remaining_concerns": [
+    "All authored source/tests remain unparsed, unimported, uncompiled and unexecuted. This is source completion with a stopped writer, not accepted runtime correctness.",
+    "The complete ROOT runner/fitting/bundle integration and fresh-process saved deployment contracts require ROOT execution after all writers stop.",
+    "Integrity artifacts protect cooperative local persistence; they are not signed evidence or a malicious-Python sandbox. Coordinated replacement of all data and every reference cannot be authenticated without an external trusted pin.",
+    "Deadlines are cooperative checks and do not promise preemption or continuous peak-memory supervision.",
+    "Unknown donor/source/patient identities and adaptive history do not support an independent clinical or confirmatory claim."
+  ],
+  "final_mainline_selected": false,
+  "actual_study_released": false,
+  "stop_statement": "ALLSTOP: no remaining writer, child, runtime or process in this helper scope; ROOT alone may execute after every source writer is stopped."
+}

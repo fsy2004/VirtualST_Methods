@@ -4,25 +4,33 @@ Develop a substantial, reproducible improvement in H&E-to-spatial gene expressio
 using public existing data and rented computation. Known methods are eligible
 starting points. Final scientific mainline remains the user's decision.
 
-## Current research entry / D265, PLAN11.2, 2026-10-18
+## Current research entry / D278, PLAN12.4, 2026-10-19
 
-Current work is sustained internal PMRI algorithm construction. The frozen
-`native_relation_v002` computational base uses ordinary nonzero-start
-relation readout and independently learned probe-matched direct/output-only
-controls. The package has passed22 focused constructed methods; model/learning/persistence
-receipts and the [source intake](knowledge/research_hub_20261016/native_relation_v002/source_intake_v001.json)
-bind the settled source. The [reference-use construction](knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_root_intake_v006.json)
-now has a complete fixed-B/C dictionary, native-risk envelope and deployment
-definition; it remains unimplemented and unmeasured. Next is its NEW source contract.
-CMQR `native_query_v001`38 distinct
-contracts and PMRI `native_relation_v001`31 checks remain frozen computational
-evidence. CCCT stays a separate mathematical alternative. No real-run queue.
+Current work follows cell/molecular biology -> mathematical object -> own
+learning/inference algorithm -> clinically feasible VirtualST use. The internally
+constructed [native tissue-response inverse](knowledge/research_hub_20261016/native_paradigm_v001/biological_paradigm_root_intake_v001.json)
+now has a complete finite CPU learner in `native_response_v001`: anchored B gene
+coordinates, signed cross-region morphology response, nuisance-profiled inverse,
+native-count learning and frozen C scalar mixing. Its [source intake](knowledge/research_hub_20261016/native_response_v001/source_intake_v001.json)
+records57distinct constructed contracts with explicit reuse, actual invented RGB
+learning/export/fresh-H roundtrip, independent direct/eco fitting and all original
+failures. A harness routing defect lost3original full report JSONs; original raw
+test logs/events and derived summaries survive, with unknown fields declared.
+No actual encoder/WSI/CUDA/scientific efficacy or clinical-readiness claim follows.
+
+The [mechanism competition audit](knowledge/research_hub_20261016/native_paradigm_v001/mechanism_competition_v001.json)
+records21qualified source entries/44queries, including SciSt/GHIST/XFuse/program
+methods. Current inverse is a candidate, not a final mainline or priority claim.
+Next complete its full-slide numerical/resources and prediction-before-truth fair
+study interfaces; a general zero-RHS large-system branch remains incomplete.
+PMRI-JCO/envelope/controls and CCCT remain preserved comparisons/alternatives.
+No actual scientific card or server job is queued.
 
 The [joint full-stack review](knowledge/research_hub_20261016/project_reanchor_hub016_v001.md)
 satisfies root15/app5; next reviews root20/app10. Use [PLAN.md](PLAN.md),
 [STATE.md](STATE.md), [HANDOFF_N3.md](HANDOFF_N3.md) and the
 [role registry](coordination/research_hub_20261016/thread_registry.json) for current
-ownership and dependencies. Sole hub V016; METHODV015 standby/frozen, LITV004 stopped.
+ownership and dependencies. Sole hub V019; METHODV015 standby/frozen, LITV004 stopped.
 
 Latest actual [NativeTransfer](knowledge/research_hub_20261016/native_transfer_actual_result_v001.json)
 fixed primary -2.6673857767% is below the strict>20% useful minimum. Earlier

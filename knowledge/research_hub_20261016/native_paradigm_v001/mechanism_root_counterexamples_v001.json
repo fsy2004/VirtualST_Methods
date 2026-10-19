@@ -1,0 +1,48 @@
+{
+  "schema": "virtualst.paradigm.root_analytic_challenges.v001",
+  "date": "2026-10-19",
+  "authority": "D276 biological-to-mathematical own-method construction",
+  "owner": "01a15407-2036-7621-8fe0-2f9586979a10",
+  "status": "ANALYTIC_CHALLENGES_SENT_TO_CONSTRUCTOR_NOT_RUNTIME_TESTS",
+  "purpose": "Complete a positive response-inverse construction through concrete repairs and comparisons; known foundations are credited rather than used as vetoes.",
+  "challenges": [
+    {
+      "id": "RC01_REGRESSION_REVERSAL",
+      "setting": "Z~N(0,1), H=Z+epsilon with independent epsilon~N(0,sigma^2), sigma>0",
+      "result": "E[H|Z]=Z; inverting that forward conditional mean gives H. E[Z|H]=H/(1+sigma^2), so the inverse forward-mean estimator is not the conditional molecular mean.",
+      "repair_required": "Use a declared likelihood/prior with valid integration, or train the actual inverse/native-count output under observed-count prediction risk. The forward response then supplies a learned structural bias rather than a proven identified biological inverse."
+    },
+    {
+      "id": "RC02_INVISIBLE_SIGN",
+      "setting": "Symmetric signed molecular contrast Z; noiseless morphological response H=Z^2",
+      "result": "The conditional distribution has opposite signs with the same H; E[Z|H]=0. Selecting a nonzero inverse branch invents information.",
+      "repair_required": "Treat programs as computational coordinates; preserve hidden/null directions and compute the declared expected native output or discriminatively train it. A posterior mode followed by a nonlinear decoder is not automatically an expected count."
+    },
+    {
+      "id": "RC03_GAUGE_AND_ASSAY",
+      "setting": "Morphology response A Z is unchanged by Z'=T Z,A'=A T^-1. Hidden capture scale can also change observed counts at equal morphology.",
+      "result": "Free response columns and program coordinates do not identify named molecular mechanisms. H-only input cannot identify arbitrary held-patient RNA capture scale.",
+      "repair_required": "Pin fitting-only statistical gene axes/scales or limit interpretation to native mean and response-space predictions. Keep source/assay-conditional count estimand and hidden-scale failure mode."
+    },
+    {
+      "id": "RC04_SMOOTHER_REDUCTION",
+      "setting": "Regularized inverse uses A=I and graph-Laplacian precision Q=lambda I+eta L",
+      "result": "The operation reduces to an ordinary graph smoother. Matrix inversion or a biological label alone is not the changed mechanism.",
+      "repair_required": "Specify the actual rectangular signed sender-program to recipient-morphology response, its learned adjoint/forward operation and native supervision. Compare with equal-information direct/context and generic-smoother controls; demonstrate where their operations differ."
+    },
+    {
+      "id": "RC05_GLOBAL_GEOMETRY",
+      "setting": "Existing NativeHOnlyBatch uses local PM1 token positions and only log_native_mass/valid_fraction geometry",
+      "result": "Those fields do not define a global sender/recipient graph. Repurposing them would silently change the existing observation contract.",
+      "repair_required": "A NEW response family explicitly owns lawful global support coordinates/transform, compartment or tissue barriers, adjacency/context scope and subset-stable inference. Keep frozen old source APIs unchanged."
+    },
+    {
+      "id": "RC06_END_TO_END_INVERSE_GRADIENT",
+      "setting": "A differentiable positive-definite quadratic layer M(theta) z=b(theta), and loss L(z,theta)",
+      "result": "For M symmetric positive definite, solve M a=partial_z L. Then dL/dtheta=partial_theta L + a^T(db/dtheta - (dM/dtheta)z). Every dependency of the H-conditioned response, right-hand side and regularizer participates.",
+      "repair_required": "Declare positivity/regularization and solver/error semantics; do not detach a learned response operator or ignore its right-hand-side derivative. This is standard implicit differentiation, not a new theorem."
+    }
+  ],
+  "validation": {"analytic_only": true, "project_imports": 0, "AST": 0, "compile": 0, "tests": 0, "fits": 0, "science": 0},
+  "final_mainline_selected": false
+}

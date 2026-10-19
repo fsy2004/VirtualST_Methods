@@ -1,0 +1,444 @@
+{
+  "schema": "virtualst.native_paradigm.data_evaluation_intake.v001",
+  "decision": "D276",
+  "status": "COMPLETE_28_DISTINCT_NEW_BEHAVIORAL_CONTRACTS_WITH_PARTIAL_RUN_EVIDENCE_REUSE",
+  "scope": "Only data admission/protocol and prediction/truth/saved-only evaluator; complete paradigm/new biological candidate NOT implemented or validated",
+  "distinct_contracts": 28,
+  "completed_pass_method_executions": 28,
+  "actual_method_entries": 30,
+  "interrupted_method_entries": 2,
+  "evidence_reuse": "run01 completed13data+6evaluation methods; run02 completed3 evaluation methods; run03 completed5; run04 completed1. No28-method final rerun. Original two120s timeouts retained.",
+  "receipt_assembly_note": "Initial receipt assertion counted completed lines only (28); regex corrected to include two interrupted entry lines (30). Test evidence/source unchanged.",
+  "runs": [
+    {
+      "run": 1,
+      "execution": {
+        "status": "TIMEOUT",
+        "outer_seconds": 120.09399999999732
+      },
+      "completed_pass_methods": [
+        "test_data.NativeDataTests.test_F_and_held_admission_preserves_exact_original_axis_and_recipe",
+        "test_data.NativeDataTests.test_case_relative_primary_requires_case_aggregation",
+        "test_data.NativeDataTests.test_common_panel_is_original_B_only_with_C_high_expression_and_order_preserved",
+        "test_data.NativeDataTests.test_explicit_protocol_has_no_defaults_or_inferred_confirmation",
+        "test_data.NativeDataTests.test_known_alias_within_role_cannot_create_different_model_patients",
+        "test_data.NativeDataTests.test_known_patient_slide_alias_and_split_components_never_cross_roles",
+        "test_data.NativeDataTests.test_minimum_core_five_groups_and_duplicate_or_incomplete_case_metadata_reject",
+        "test_data.NativeDataTests.test_native_truth_owned_zero_missing_and_unknown_source_identity",
+        "test_data.NativeDataTests.test_native_truth_rejects_wrong_axes_noninteger_mask_and_empty_domain",
+        "test_data.NativeDataTests.test_original_fitting_hash_receipt_guards_later_mutation",
+        "test_data.NativeDataTests.test_original_integer_domain_rejects_fractional_labels_before_panel_fit",
+        "test_data.NativeDataTests.test_owned_metadata_unknown_source_and_conservative_unknown_patient_are_explicit",
+        "test_data.NativeDataTests.test_plan_exact_original_role_and_patient_rosters",
+        "test_evaluation.EvaluationTests.test_alias_and_unknown_patient_groups_are_conservative_and_not_fabricated",
+        "test_evaluation.EvaluationTests.test_bad_last_prediction_hash_domain_axes_ids_and_inventory_make_zero_truth_calls",
+        "test_evaluation.EvaluationTests.test_complete_all_five_seal_precedes_first_throwing_truth_and_failure_is_unloadable",
+        "test_evaluation.EvaluationTests.test_exact_support_and_panel_coverage_and_usable_each_case_are_required",
+        "test_evaluation.EvaluationTests.test_expired_evaluation_and_midtruth_deadline_are_unloadable",
+        "test_evaluation.EvaluationTests.test_incomplete_seal_cannot_reach_throwing_truth_reader"
+      ],
+      "entered_methods": [
+        "test_data.NativeDataTests.test_F_and_held_admission_preserves_exact_original_axis_and_recipe",
+        "test_data.NativeDataTests.test_case_relative_primary_requires_case_aggregation",
+        "test_data.NativeDataTests.test_common_panel_is_original_B_only_with_C_high_expression_and_order_preserved",
+        "test_data.NativeDataTests.test_explicit_protocol_has_no_defaults_or_inferred_confirmation",
+        "test_data.NativeDataTests.test_known_alias_within_role_cannot_create_different_model_patients",
+        "test_data.NativeDataTests.test_known_patient_slide_alias_and_split_components_never_cross_roles",
+        "test_data.NativeDataTests.test_minimum_core_five_groups_and_duplicate_or_incomplete_case_metadata_reject",
+        "test_data.NativeDataTests.test_native_truth_owned_zero_missing_and_unknown_source_identity",
+        "test_data.NativeDataTests.test_native_truth_rejects_wrong_axes_noninteger_mask_and_empty_domain",
+        "test_data.NativeDataTests.test_original_fitting_hash_receipt_guards_later_mutation",
+        "test_data.NativeDataTests.test_original_integer_domain_rejects_fractional_labels_before_panel_fit",
+        "test_data.NativeDataTests.test_owned_metadata_unknown_source_and_conservative_unknown_patient_are_explicit",
+        "test_data.NativeDataTests.test_plan_exact_original_role_and_patient_rosters",
+        "test_evaluation.EvaluationTests.test_alias_and_unknown_patient_groups_are_conservative_and_not_fabricated",
+        "test_evaluation.EvaluationTests.test_bad_last_prediction_hash_domain_axes_ids_and_inventory_make_zero_truth_calls",
+        "test_evaluation.EvaluationTests.test_complete_all_five_seal_precedes_first_throwing_truth_and_failure_is_unloadable",
+        "test_evaluation.EvaluationTests.test_exact_support_and_panel_coverage_and_usable_each_case_are_required",
+        "test_evaluation.EvaluationTests.test_expired_evaluation_and_midtruth_deadline_are_unloadable",
+        "test_evaluation.EvaluationTests.test_incomplete_seal_cannot_reach_throwing_truth_reader",
+        "test_evaluation.EvaluationTests.test_known_patient_across_sources_unions_sources_without_duplicate_patient_weight"
+      ],
+      "files": [
+        {
+          "path": "work/research_hub_20261016/hub019_evaluation01/command.py.txt",
+          "bytes": 609,
+          "sha256": "12f4fb05b811e7e58e06106d97d8b40ce7b1ed691f25354d58943b1b56f2a48b"
+        },
+        {
+          "path": "work/research_hub_20261016/hub019_evaluation01/execution.json",
+          "bytes": 67,
+          "sha256": "d87727de615b171300877fb67903a1fe08e52ae22ce46a3591d524950834a8bf"
+        },
+        {
+          "path": "work/research_hub_20261016/hub019_evaluation01/source_before.json",
+          "bytes": 2291,
+          "sha256": "1ecd8de3b8cc11225079a2c8dcb55ae2e663725a0cebc5e9234b64e0eb137cf1"
+        },
+        {
+          "path": "work/research_hub_20261016/hub019_evaluation01/stderr.txt",
+          "bytes": 3532,
+          "sha256": "7908c82458bf52528d415749803b08ec6374feba2a879ff89694a1dac9ee1e2e"
+        },
+        {
+          "path": "work/research_hub_20261016/hub019_evaluation01/stdout.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "execution": {
+        "status": "TIMEOUT",
+        "outer_seconds": 120.14100000000326,
+        "methods": [
+          "test_known_patient_across_sources_unions_sources_without_duplicate_patient_weight",
+          "test_mean_case_relative_and_relative_of_aggregate_are_separate_explicit_formulas",
+          "test_saved_bool_payload_requires_zero_one_bytes_before_numpy_boolean_coercion",
+          "test_saved_only_report_and_original_truth_tampering_are_rejected_even_after_rehash"
+        ]
+      },
+      "completed_pass_methods": [
+        "test_evaluation.EvaluationTests.test_known_patient_across_sources_unions_sources_without_duplicate_patient_weight",
+        "test_evaluation.EvaluationTests.test_mean_case_relative_and_relative_of_aggregate_are_separate_explicit_formulas",
+        "test_evaluation.EvaluationTests.test_saved_bool_payload_requires_zero_one_bytes_before_numpy_boolean_coercion"
+      ],
+      "entered_methods": [
+        "test_evaluation.EvaluationTests.test_known_patient_across_sources_unions_sources_without_duplicate_patient_weight",
+        "test_evaluation.EvaluationTests.test_mean_case_relative_and_relative_of_aggregate_are_separate_explicit_formulas",
+        "test_evaluation.EvaluationTests.test_saved_bool_payload_requires_zero_one_bytes_before_numpy_boolean_coercion",
+        "test_evaluation.EvaluationTests.test_saved_only_report_and_original_truth_tampering_are_rejected_even_after_rehash"
+      ],
+      "files": [
+        {
+          "path": "work/research_hub_20261016/hub019_evaluation02/command.py.txt",
+          "bytes": 962,
+          "sha256": "e9f3ba29defac305c2b2b021c1cd7f3bbccff206b013b74c8769a2060f096d9e"
+        },
+        {
+          "path": "work/research_hub_20261016/hub019_evaluation02/execution.json",
+          "bytes": 444,
+          "sha256": "74d36426fee3e363b8cebddeeff0d5ae3b56f926c3251813a0b2d26dff9f3160"
+        },
+        {
+          "path": "work/research_hub_20261016/hub019_evaluation02/source_before.json",
+          "bytes": 2291,
+          "sha256": "1ecd8de3b8cc11225079a2c8dcb55ae2e663725a0cebc5e9234b64e0eb137cf1"
+        },
+        {
+          "path": "work/research_hub_20261016/hub019_evaluation02/stderr.txt",
+          "bytes": 812,
+          "sha256": "c87cadb9679eb837260359ae8283c4260368d7dbdc0a81bb8033236b96d4332c"
+        },
+        {
+          "path": "work/research_hub_20261016/hub019_evaluation02/stdout.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "execution": {
+        "exit_code": 0,
+        "outer_seconds": 112.09400000000096,
+        "methods": [
+          "test_truth_is_called_exactly_once_and_original_axes_survive_saved_only_recheck",
+          "test_unequal_case_patient_source_weights_use_pooled_patient_denominators",
+          "test_unknown_sources_remain_null_and_source_primary_unavailable",
+          "test_writer_failure_deadlines_and_postseal_misuse_never_create_or_damage_complete_seal",
+          "test_zero_comparator_is_undefined_without_epsilon_threshold_or_pvalue"
+        ],
+        "scope": "Only interrupted/unexecuted NEW evaluator contracts after evaluation01 timeout; same source pins"
+      },
+      "completed_pass_methods": [
+        "test_evaluation.EvaluationTests.test_truth_is_called_exactly_once_and_original_axes_survive_saved_only_recheck",
+        "test_evaluation.EvaluationTests.test_unequal_case_patient_source_weights_use_pooled_patient_denominators",
+        "test_evaluation.EvaluationTests.test_unknown_sources_remain_null_and_source_primary_unavailable",
+        "test_evaluation.EvaluationTests.test_writer_failure_deadlines_and_postseal_misuse_never_create_or_damage_complete_seal",
+        "test_evaluation.EvaluationTests.test_zero_comparator_is_undefined_without_epsilon_threshold_or_pvalue"
+      ],
+      "entered_methods": [
+        "test_evaluation.EvaluationTests.test_truth_is_called_exactly_once_and_original_axes_survive_saved_only_recheck",
+        "test_evaluation.EvaluationTests.test_unequal_case_patient_source_weights_use_pooled_patient_denominators",
+        "test_evaluation.EvaluationTests.test_unknown_sources_remain_null_and_source_primary_unavailable",
+        "test_evaluation.EvaluationTests.test_writer_failure_deadlines_and_postseal_misuse_never_create_or_damage_complete_seal",
+        "test_evaluation.EvaluationTests.test_zero_comparator_is_undefined_without_epsilon_threshold_or_pvalue"
+      ],
+      "files": [
+        {
+          "path": "work/research_hub_20261016/hub019_evaluation03/checks.json",
+          "bytes": 147,
+          "sha256": "c87b58d998a6de7845c74fcda64026616d6135a26f153519dbb787efb04053f2"
+        },
+        {
+          "path": "work/research_hub_20261016/hub019_evaluation03/command.py.txt",
+          "bytes": 1014,
+          "sha256": "3cdf5b2cd37511fe698dcd367c18d4c4b527c5b648c222caf9c8d440f13ecc5a"
+        },
+        {
+          "path": "work/research_hub_20261016/hub019_evaluation03/execution.json",
+          "bytes": 608,
+          "sha256": "41619405269ce64ae29e33afb8e894e927a4602a5c0811bdc96f7712ff15d837"
+        },
+        {
+          "path": "work/research_hub_20261016/hub019_evaluation03/source_before.json",
+          "bytes": 2291,
+          "sha256": "1ecd8de3b8cc11225079a2c8dcb55ae2e663725a0cebc5e9234b64e0eb137cf1"
+        },
+        {
+          "path": "work/research_hub_20261016/hub019_evaluation03/stderr.txt",
+          "bytes": 1061,
+          "sha256": "6edee5008086eb369988e25feca050a7845d307d64a43b4d29b3ae8bde74adc3"
+        },
+        {
+          "path": "work/research_hub_20261016/hub019_evaluation03/stdout.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "run": 4,
+      "execution": {
+        "exit_code": 0,
+        "outer_seconds": 61.51499999999942,
+        "scope": "Only sole interrupted NEW saved-only tampering contract; no source change"
+      },
+      "completed_pass_methods": [
+        "test_evaluation.EvaluationTests.test_saved_only_report_and_original_truth_tampering_are_rejected_even_after_rehash"
+      ],
+      "entered_methods": [
+        "test_evaluation.EvaluationTests.test_saved_only_report_and_original_truth_tampering_are_rejected_even_after_rehash"
+      ],
+      "files": [
+        {
+          "path": "work/research_hub_20261016/hub019_evaluation04/checks.json",
+          "bytes": 146,
+          "sha256": "c46a20abff632060f13583d2d670c151ce319c44bda69fffa1ae83d32a304f98"
+        },
+        {
+          "path": "work/research_hub_20261016/hub019_evaluation04/command.py.txt",
+          "bytes": 712,
+          "sha256": "c44f357f1de7ebef5800d9d016e4841a4d1959f55f8c69ef16519125e33c422e"
+        },
+        {
+          "path": "work/research_hub_20261016/hub019_evaluation04/execution.json",
+          "bytes": 150,
+          "sha256": "555e84ba5b4073a67d3f589e9b8fd3b0346add153eb7c46e5d8fc65209212c14"
+        },
+        {
+          "path": "work/research_hub_20261016/hub019_evaluation04/source_before.json",
+          "bytes": 2291,
+          "sha256": "1ecd8de3b8cc11225079a2c8dcb55ae2e663725a0cebc5e9234b64e0eb137cf1"
+        },
+        {
+          "path": "work/research_hub_20261016/hub019_evaluation04/stderr.txt",
+          "bytes": 311,
+          "sha256": "2db9fcfabe30137a804bd96a186502ce67d74e9e4595df35631cbb0ccfa1bf6a"
+        },
+        {
+          "path": "work/research_hub_20261016/hub019_evaluation04/stdout.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    }
+  ],
+  "source_before_after": [
+    {
+      "path": "src/virtualst/native_paradigm_v001/calibration.py",
+      "expected": {
+        "bytes": 25322,
+        "sha256": "7d94ca1fcce626b21c4cdc2e3e3133b66c6b45b8dcda2035960db4ca2ff8539c"
+      },
+      "actual": {
+        "bytes": 25322,
+        "sha256": "7d94ca1fcce626b21c4cdc2e3e3133b66c6b45b8dcda2035960db4ca2ff8539c"
+      },
+      "match": true
+    },
+    {
+      "path": "src/virtualst/native_paradigm_v001/contracts.py",
+      "expected": {
+        "bytes": 5840,
+        "sha256": "a81c37153ca03c9a62c20b796ac3761df5adf3ec2e7853b12792bf67e02a150e"
+      },
+      "actual": {
+        "bytes": 5840,
+        "sha256": "a81c37153ca03c9a62c20b796ac3761df5adf3ec2e7853b12792bf67e02a150e"
+      },
+      "match": true
+    },
+    {
+      "path": "src/virtualst/native_paradigm_v001/data.py",
+      "expected": {
+        "bytes": 21268,
+        "sha256": "b79417c1f8a98f7155cb67be634b3e21fe50e94c7f6e5c478aa860fbeb43182b"
+      },
+      "actual": {
+        "bytes": 21268,
+        "sha256": "b79417c1f8a98f7155cb67be634b3e21fe50e94c7f6e5c478aa860fbeb43182b"
+      },
+      "match": true
+    },
+    {
+      "path": "src/virtualst/native_paradigm_v001/deployment.py",
+      "expected": {
+        "bytes": 50608,
+        "sha256": "d99d4349cdd91d65b349467a9852b85242cad6f60b8025d73dc686f06d981049"
+      },
+      "actual": {
+        "bytes": 50608,
+        "sha256": "d99d4349cdd91d65b349467a9852b85242cad6f60b8025d73dc686f06d981049"
+      },
+      "match": true
+    },
+    {
+      "path": "src/virtualst/native_paradigm_v001/evaluation.py",
+      "expected": {
+        "bytes": 34931,
+        "sha256": "1fd6c17252d08aa1d2a37f7fd71b20a32811d48778707d8616bc1c18a413e76f"
+      },
+      "actual": {
+        "bytes": 34931,
+        "sha256": "1fd6c17252d08aa1d2a37f7fd71b20a32811d48778707d8616bc1c18a413e76f"
+      },
+      "match": true
+    },
+    {
+      "path": "src/virtualst/native_paradigm_v001/image_views.py",
+      "expected": {
+        "bytes": 13816,
+        "sha256": "7f83ddbe110fc1ed90d251480cee0edefbadf7749db1046626480e392fe8f468"
+      },
+      "actual": {
+        "bytes": 13816,
+        "sha256": "7f83ddbe110fc1ed90d251480cee0edefbadf7749db1046626480e392fe8f468"
+      },
+      "match": true
+    },
+    {
+      "path": "src/virtualst/native_paradigm_v001/resources.py",
+      "expected": {
+        "bytes": 7341,
+        "sha256": "98f928e8a3738743dfa8e98c3176becc2009c567b7b1e647d3405686ac04f0d0"
+      },
+      "actual": {
+        "bytes": 7341,
+        "sha256": "98f928e8a3738743dfa8e98c3176becc2009c567b7b1e647d3405686ac04f0d0"
+      },
+      "match": true
+    },
+    {
+      "path": "src/virtualst/native_paradigm_v001/__init__.py",
+      "expected": {
+        "bytes": 88,
+        "sha256": "e462fbc3f7eb2488f677085c40eb350c6f35a262d1ce863e3ed36ea750c551ed"
+      },
+      "actual": {
+        "bytes": 88,
+        "sha256": "e462fbc3f7eb2488f677085c40eb350c6f35a262d1ce863e3ed36ea750c551ed"
+      },
+      "match": true
+    },
+    {
+      "path": "tests/native_paradigm_v001/paradigm_fixture.py",
+      "expected": {
+        "bytes": 6795,
+        "sha256": "258dca8f30f4f8e5ccb4349f6decf222b9ac5b87928984a94126c359e96b4c20"
+      },
+      "actual": {
+        "bytes": 6795,
+        "sha256": "258dca8f30f4f8e5ccb4349f6decf222b9ac5b87928984a94126c359e96b4c20"
+      },
+      "match": true
+    },
+    {
+      "path": "tests/native_paradigm_v001/test_calibration.py",
+      "expected": {
+        "bytes": 16958,
+        "sha256": "bc186cf392023e1de3ed4aea69c74733a0c685eca07dda96aec1d1839a5d56ab"
+      },
+      "actual": {
+        "bytes": 16958,
+        "sha256": "bc186cf392023e1de3ed4aea69c74733a0c685eca07dda96aec1d1839a5d56ab"
+      },
+      "match": true
+    },
+    {
+      "path": "tests/native_paradigm_v001/test_data.py",
+      "expected": {
+        "bytes": 12062,
+        "sha256": "4f20e596652c7625ba7924224d40f385400a29f2102214692ac24ad959f6ca23"
+      },
+      "actual": {
+        "bytes": 12062,
+        "sha256": "4f20e596652c7625ba7924224d40f385400a29f2102214692ac24ad959f6ca23"
+      },
+      "match": true
+    },
+    {
+      "path": "tests/native_paradigm_v001/test_deployment.py",
+      "expected": {
+        "bytes": 17806,
+        "sha256": "757864f55eb3739cd29566ec22c95b94b668d20ff5778546360c5f33ba9014ff"
+      },
+      "actual": {
+        "bytes": 17806,
+        "sha256": "757864f55eb3739cd29566ec22c95b94b668d20ff5778546360c5f33ba9014ff"
+      },
+      "match": true
+    },
+    {
+      "path": "tests/native_paradigm_v001/test_evaluation.py",
+      "expected": {
+        "bytes": 24219,
+        "sha256": "c6108976862e3da364eb78de3237576a1fc818c83c9c03c404b3f0d625659de2"
+      },
+      "actual": {
+        "bytes": 24219,
+        "sha256": "c6108976862e3da364eb78de3237576a1fc818c83c9c03c404b3f0d625659de2"
+      },
+      "match": true
+    },
+    {
+      "path": "tests/native_paradigm_v001/test_image_views.py",
+      "expected": {
+        "bytes": 8856,
+        "sha256": "34732109ae20fbbc6bb0c3f53b312ff36f45d80e465669aff6faccaa876e089e"
+      },
+      "actual": {
+        "bytes": 8856,
+        "sha256": "34732109ae20fbbc6bb0c3f53b312ff36f45d80e465669aff6faccaa876e089e"
+      },
+      "match": true
+    }
+  ],
+  "all_same_source": true,
+  "scientific_fits": 0,
+  "neural_fits": 0,
+  "real_data_or_original_RNA_reads": 0,
+  "base_weights": 0,
+  "server_connections": 0,
+  "credential_reads": 0,
+  "five_arm_fit_pipeline_complete": false,
+  "biological_candidate_validation": false,
+  "frozen_authorities": {
+    "entries": 459,
+    "including_duplicates": true,
+    "groups": [
+      14,
+      22,
+      31,
+      245,
+      46,
+      51,
+      50
+    ],
+    "all_match": true,
+    "verification": "ROOT rawbyte rehash after D276 source/canonical/index changes; current-turn actual output"
+  },
+  "next": "Complete biological/math/competition intake then own mechanism source contract; no old-suite rerun or real-study release"
+}

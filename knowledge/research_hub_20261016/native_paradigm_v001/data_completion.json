@@ -1,0 +1,186 @@
+{
+  "schema": "virtualst.native_paradigm.data_completion.v001",
+  "decision": "D274",
+  "hub": "V018",
+  "task": "/root/controls_review",
+  "requested_model": "gpt-6.1-sol/ultra",
+  "runtime_identity_attested": false,
+  "status": "SOURCE_ONLY_COMPLETE_EXPLICIT_ALLSTOP_PENDING_ROOT_EXECUTION",
+  "source_test_pins": [
+    {
+      "path": "src/virtualst/native_paradigm_v001/data.py",
+      "bytes": 21093,
+      "sha256": "89ebc256e93eff3f492c6b0371fd967654a460a81877767cfaa595d807011d06"
+    },
+    {
+      "path": "src/virtualst/native_paradigm_v001/image_views.py",
+      "bytes": 13816,
+      "sha256": "7f83ddbe110fc1ed90d251480cee0edefbadf7749db1046626480e392fe8f468"
+    },
+    {
+      "path": "tests/native_paradigm_v001/test_data.py",
+      "bytes": 11624,
+      "sha256": "6996ec27d318af6b46b45e51e380c2ca1c4ff1d15f84805b32174dfc2a653033"
+    },
+    {
+      "path": "tests/native_paradigm_v001/test_image_views.py",
+      "bytes": 8856,
+      "sha256": "34732109ae20fbbc6bb0c3f53b312ff36f45d80e465669aff6faccaa876e089e"
+    }
+  ],
+  "inspected_contract_pins": [
+    {
+      "path": "coordination/research_hub_20261016/NATIVE_PARADIGM_SOURCE_SLICE_v001.md",
+      "bytes": 13210,
+      "sha256": "eee193c92860855a9ac258decac5c1e1973ce637619d81cb4f277b2eecc5b187"
+    },
+    {
+      "path": "src/virtualst/native_paradigm_v001/contracts.py",
+      "bytes": 5840,
+      "sha256": "a81c37153ca03c9a62c20b796ac3761df5adf3ec2e7853b12792bf67e02a150e"
+    },
+    {
+      "path": "src/virtualst/native_query_v001/contracts.py",
+      "bytes": 9299,
+      "sha256": "2485b83554674ccfff8af8de9c9fb82826d11aba457db565da9b9bd45f25523e"
+    },
+    {
+      "path": "src/virtualst/native_relation_v001/preprocessing.py",
+      "bytes": 8392,
+      "sha256": "3dac319fe5446f7ff8d4da9632ec9a7509cea63ed9a4c22296531ed50fd3c645"
+    },
+    {
+      "path": "src/virtualst/he_st_native_learner_v001/render.py",
+      "bytes": 4690,
+      "sha256": "bae9fcea4559c402452616e6231c373d883325f7e8dc04b417d26cd21c466057"
+    }
+  ],
+  "public_data_contract": {
+    "CaseIdentity": "CaseIdentity(case_id,patient_id,source_id,*,role,assay_id,native_support_convention,support_ids=(),input_recipe_id=None,slide_id=None,alias_ids=(),split_group_id=None,patient_identity_status='UNKNOWN',source_identity_status='UNKNOWN',global_donor_alias_status='UNKNOWN',adaptive_history_status='UNKNOWN',clinical_join_status='UNKNOWN',pretraining_overlap_status='UNKNOWN')",
+    "CaseIdentity_properties": [
+      "case_id",
+      "patient_id",
+      "model_patient_id",
+      "source_id",
+      "role",
+      "support_ids",
+      "input_recipe_id",
+      "slide_id",
+      "alias_ids",
+      "split_group_id",
+      "assay_id",
+      "native_support_convention",
+      "identity"
+    ],
+    "CaseIdentity_serialization": [
+      "metadata()",
+      "to_jsonable()",
+      "from_metadata(record)"
+    ],
+    "NativeStudyPlan": "NativeStudyPlan(case_identities,*,study_id,protocol=None); omitted/None protocol is rejected",
+    "NativeStudyPlan_properties": [
+      "study_id",
+      "cases",
+      "case_ids",
+      "F_case_ids",
+      "B_case_ids",
+      "C_case_ids",
+      "held_case_ids",
+      "F_patient_ids",
+      "B_patient_ids",
+      "C_patient_ids",
+      "held_patient_ids",
+      "input_recipe_id",
+      "protocol",
+      "identity"
+    ],
+    "NativeStudyPlan_methods": [
+      "case(case_id)",
+      "metadata()",
+      "to_jsonable()",
+      "from_metadata(record)"
+    ],
+    "bind_training_population": "bind_training_population(plan,F_cases,*,panel_size)->TrainingPopulation",
+    "admit_fitting_cases": "admit_fitting_cases(plan,F_cases)->plan-ordered original F tuple",
+    "admit_held_inputs": "admit_held_inputs(plan,H_batches)->plan-ordered H-only held tuple",
+    "TrainingPopulation_properties": [
+      "F_cases",
+      "B_cases",
+      "C_cases",
+      "study_identity",
+      "panel_gene_ids",
+      "panel_metadata",
+      "panel_identity",
+      "original_F_records",
+      "identity"
+    ],
+    "NativeTruth": "NativeTruth(Y,M,*,case_id,support_ids,gene_ids,source_id=None)",
+    "validate_native_truth": "validate_native_truth(Y,M,*,support_ids,gene_ids,require_observed=True)->owned numpy64/bool pair",
+    "truth_ordering": "Separate callable domain validation; ROOT evaluator owns all5 seal and once-only original truth ordering"
+  },
+  "identity_and_data_rules": [
+    "UNKNOWN patient/source IDs stay null with explicit uppercase status",
+    "null patient requires UNKNOWN status and explicit conservative split_group_id; model_patient_id exposes actual model group",
+    "H.patient_id equals model_patient_id; unknown reported identity is never filled from H",
+    "known patient/slide/alias/split components cannot cross B/C/HELD or contain inconsistent model_patient_id values",
+    "complete core5 requires F>=3 conservative groups, B>=2 and nonempty C",
+    "all H roster/support/input-recipe IDs exact; locked two geometry names, valid fraction and unit clipped-average mass",
+    "assessment/aggregation/arm/contrast/unknown policy exact six explicit protocol fields; no thresholds or primary defaults",
+    "CONFIRMATION rejects unknown independence and reused/unknown adaptive history",
+    "original F domain validation explicit; common panel learned only from original B via accepted preprocessing",
+    "F controls retain common gene SET; outer handle owns common panel ORDER",
+    "observed zero retained; absent entries exactly NaN/False; original captured integer domain enforced",
+    "truth arrays remain separate from H; no held normalization/depth/preprocessing"
+  ],
+  "image_contract": {
+    "NativeViewRecipe": "NativeViewRecipe(side_pixels:int); identity,metadata(),to_jsonable()",
+    "recipe": "native_support_centered_patch14_clipped_average_bilinear_v001",
+    "function": "make_h_only_views(rgb,*,case_id,patient_id,support_ids,centers_xy,recipe,source_identity,coordinate_transform_id,max_work_bytes,deadline=inf)->NativeViewResult(image,receipt)",
+    "rgb": "caller-owned C-contiguous numpy uint8[H,W,3] only; explicit rejection of strided/float/gray/RGBA inputs",
+    "sampling": "credited native_learner renderer CPU32 nominal-box bilinear pixel centers, white at every tap, (uint8/255-.5)/.5",
+    "fixed_geometry": "side_pixels positive integer, context2, grid14, output224, local patch PM1 x/y row-major positions",
+    "weights": "cell intersection with CLIPPED_BAG / CLIPPED_BAG_AREA; verify sum1, never post-normalize",
+    "geometry_names": [
+      "log_native_mass",
+      "valid_fraction"
+    ],
+    "geometry_values": "log(actual weight sum), clipped bag area/L^2",
+    "input_recipe_identity": "canonical SHA256 of exact recipe metadata including backend/version/L/normalization/axes; stored as H.input_recipe_id",
+    "per_case_receipt": "pixels/source/transform/support/center/H-array identities separate from recipe; stable input_identity excludes costs; receipt identity also binds measured work",
+    "memory": "budget NEW returned/geometry/ROI-render work; borrow/hash contiguous source by memoryview, no whole RGB copy/FP32; count both full-source hash traversals",
+    "unsupported": [
+      "KNOWN_CAPTURE_KERNEL",
+      "legacy global atom/window geometry under this per-support recipe"
+    ],
+    "claims": "image convention only; no physical capture/fine-field/molecular-additivity/global-layout equivalence"
+  },
+  "declared_NEW_unittest_methods_unexecuted": {
+    "test_data.py": 12,
+    "test_image_views.py": 11,
+    "total": 23
+  },
+  "planned_checks": [
+    "unknown IDs/conservative groups and alias/role consistency",
+    "explicit assessment protocol and confirmation refusal",
+    "exact original F/held H admission and recipe/geometry rejection",
+    "B-only common panel with deliberately large C-only gene values",
+    "original fitting hash mutation guard and owned truth zero/missing/integer domain",
+    "actual RGB view shapes/dtypes and independent whole-image sampling oracle",
+    "edge white padding and clipped-average weights/positions/logmass/valid fraction",
+    "source/transform/center binding, memory/deadline and incompatible-layout rejection",
+    "source/recipe mutation during rendering never yields completed receipt"
+  ],
+  "actual_validation": {
+    "kind": "STATIC_SOURCE_TEXT_AND_OWNED_JSON_FILE_METADATA_ONLY",
+    "project_imports": 0,
+    "AST_parse_compile": 0,
+    "tests_executed": 0,
+    "fits_or_scientific_calls": 0,
+    "real_data_weights_CUDA_server_credentials": false,
+    "old_source_test_receipt_canonical_index_Git_edits": false,
+    "new_agents_or_app_messages": false,
+    "pending": "ROOT alone executes NEW tests and integrated public path after every writer ALLSTOP"
+  },
+  "allstop": true,
+  "remaining_writer_or_process": false
+}

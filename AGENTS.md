@@ -1,6 +1,19 @@
 # VirtualST operating rules
 
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a153a8-7814-7143-b4c6-9648fc7b805b under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
+## D276 / Own biological-to-mathematical method priority
+
+The latest direct user prioritizes an OWN VirtualST method: cell/molecular
+mechanism -> mathematical theory/assumptions -> architecture and learning/inference
+algorithm -> clinically feasible use. Compare existing methods to locate concrete
+differences; imitation is not required. Develop this coherent scientific chain
+before treating pipeline/source completion as method innovation. Existing PMRI-JCO
+is a candidate/comparison, not a final architecture to retrofit with biology.
+Read the current PLAN D276 and native_paradigm_v001 biological/math/competition
+packets; distinguish the effective predictive response operator from identified
+causal biology. Keep native observed counts, H-only deployment and GROUPED real
+validation, with ordinary authorized progress and final mainline user-owned.
+
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a15407-2036-7621-8fe0-2f9586979a10 under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
 
 ## Conversation creation review / D246
 
@@ -407,3 +420,11 @@ D272 FINAL ACTUAL-ID REGISTRATION / 2026-10-19T10:23:22.640226+00:00: READY sole
 
 
 D273 NEW controls are computationally accepted by knowledge/research_hub_20261016/native_joint_controls_v001/source_intake_v001.json. Immutable internal arrays are read-only: test corruption through owned accessor copies and assert the original stays intact. Preserve original failures/partial-progress and distinguish function entries, returned fit objects and committed updates. Source-guard/file-discovery costs belong in production resource accounting. No scientific release follows from the41consolidated contracts.
+
+
+## D275 / 2026-10-19 / Actual V018 compaction and whole-paradigm checkpoint
+
+D275 / 2026-10-19T11:57:47.454718+00:00: actual V018 automatic compaction observed. All D274 source writers explicitly ALLSTOP. NEW native_paradigm_v001 is PARTIAL/UNVALIDATED: 8 source files and 5 fixture/test files exist; exact present/absent/pins and incomplete evaluation checkpoint are in knowledge/research_hub_20261016/native_paradigm_v001/compaction_checkpoint_hub018.json. Zero D274 imports/AST/compile/tests/fits; 459 frozen authority ENTRIES rehashed MATCH. ONE V019 successor prepared via manifests/continuation_20261019_hub_v018.json; child READ_ONLY until verified READY/final actual-ID ACK. Root18/review15/next20; APP7 before creation/next10, no due full-stack review. Local/private remote baseline93c312f live MATCH; current D274/D275 work UNCOMMITTED. Continue entire paradigm by modules under PLAN12.1; scientific queue EMPTY, server/credential file untouched, finalmainline user-owned.
+
+
+D275 FINAL ACTUAL-ID REGISTRATION / 2026-10-19T12:07:20.331142+00:00: READY sole hub V019 01a15407-2036-7621-8fe0-2f9586979a10; predecessor V018 01a153a8-7814-7143-b4c6-9648fc7b805b permanently ALL shared/index/Git/server/source STOPPED after this registration. Exact READY,29critical pins,8unchanged preparation canonical pins+2creation metadata pins and459frozen authority ENTRIES independently MATCH. NEW native_paradigm_v001 remains PARTIAL/UNVALIDATED:8source/5fixture-test, fit.py/runner.py and evaluation/fit/integration tests absent;0imports/AST/compile/tests/fits. All4wave2scopes ALLSTOP including INCOMPLETE evaluation draft. Same METHODV015/LITV004 stopped. Sidebar52/membertrue. Root18/review15/next20;APP8/review5/next10,no due review. Continue whole paradigm modular construction after ACK; no actual scientific queue/server/credentials/finalmainline selection. Local/private baseline93c312f matched; D274/D275 work UNCOMMITTED. Latest direct-user AGENTS replacement additionally requires all organization to serve AI indexing/retrieval: stable IDs, semantic module names, layered entries, machine-readable purpose/I-O/dependency/source/status manifests; synchronize indexes/references/old-new path maps on moves or renames.

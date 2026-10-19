@@ -537,3 +537,12 @@ tests/native_joint_operator_v001/test_joint_model.py -text whitespace=-blank-at-
 # D273 preserve exact NEW control source/test bytes.
 src/virtualst/native_joint_controls_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 tests/native_joint_controls_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# D278 preserve executed paradigm boundaries and native-response learner bytes.
+src/virtualst/native_paradigm_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+tests/native_paradigm_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+src/virtualst/native_response_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+tests/native_response_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Pinned mathematical packet uses Markdown two-space hard line breaks.
+knowledge/research_hub_20261016/native_paradigm_v001/biological_mathematical_paradigm_v001.md -text whitespace=-blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

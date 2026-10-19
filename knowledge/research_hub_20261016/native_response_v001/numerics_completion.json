@@ -1,0 +1,187 @@
+{
+  "schema": "virtualst.native_response.numerics_completion.v001",
+  "date": "2026-10-19",
+  "decision": "D277",
+  "task": "/root/response_numerics",
+  "owner": "01a15407-2036-7621-8fe0-2f9586979a10",
+  "status": "SOURCE_COMPLETE_UNEXECUTED_ALLSTOP",
+  "source_contract": "coordination/research_hub_20261016/NATIVE_RESPONSE_SOURCE_SLICE_v001.md",
+  "model_routing": {
+    "requested_model": "gpt-6.1-sol",
+    "requested_reasoning_effort": "ultra",
+    "fallback_used": false,
+    "independent_hidden_runtime_attestation": "UNAVAILABLE"
+  },
+  "pins": [
+    {
+      "path": "src/virtualst/native_response_v001/operator.py",
+      "bytes": 7467,
+      "sha256": "261ef58f24dd669c4d1635b63a09097249f46a537f23a6f3348e6d925f4f43ab"
+    },
+    {
+      "path": "src/virtualst/native_response_v001/solver.py",
+      "bytes": 14215,
+      "sha256": "c83976847424650f13f77271feec6d742f5644fd3bdc78559e9cabccde5910ea"
+    },
+    {
+      "path": "tests/native_response_v001/test_operator.py",
+      "bytes": 8934,
+      "sha256": "39550f4258847b0f2d6b6a5ed80468a17ecfd7dd951c2c50086b069a08c3ca62"
+    },
+    {
+      "path": "tests/native_response_v001/test_solver.py",
+      "bytes": 15218,
+      "sha256": "02c2b44bf5f3a0d7f2aeb3d5bace60bc05c436259f1ccddf1b28f7a8399b9510"
+    }
+  ],
+  "authored_unexecuted_test_count": 20,
+  "authored_unexecuted_tests": [
+    {
+      "path": "tests/native_response_v001/test_operator.py",
+      "method": "test_signed_rectangular_contraction_and_truthful_storage",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "path": "tests/native_response_v001/test_operator.py",
+      "method": "test_both_inventory_roles_and_all_coefficients_are_differentiable",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "path": "tests/native_response_v001/test_operator.py",
+      "method": "test_full_block_forward_adjoint_and_inner_product_with_isolated_supports",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "path": "tests/native_response_v001/test_operator.py",
+      "method": "test_empty_edges_forward_adjoint_and_zero_operator_are_legal",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "path": "tests/native_response_v001/test_operator.py",
+      "method": "test_apply_and_adjoint_gradients_match_independent_block_placement",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "path": "tests/native_response_v001/test_operator.py",
+      "method": "test_receiver_sender_are_distinct_signed_roles",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "path": "tests/native_response_v001/test_operator.py",
+      "method": "test_invalid_domains_rejected_without_input_mutation",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "path": "tests/native_response_v001/test_solver.py",
+      "method": "test_schur_precision_vector_and_multiple_rhs_match_dense",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "path": "tests/native_response_v001/test_solver.py",
+      "method": "test_empty_and_collinear_nuisance_design_are_valid",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "path": "tests/native_response_v001/test_solver.py",
+      "method": "test_full_joint_block_system_equals_profiled_dense_and_pcg",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "path": "tests/native_response_v001/test_solver.py",
+      "method": "test_gradients_for_A_r_omega_nuisance_gamma_lambda_match_dense",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "path": "tests/native_response_v001/test_solver.py",
+      "method": "test_one_finite_iteration_gradient_matches_actual_finite_difference",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "path": "tests/native_response_v001/test_solver.py",
+      "method": "test_exact_zero_operator_has_nonzero_correct_first_order_A_gradient",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "path": "tests/native_response_v001/test_solver.py",
+      "method": "test_nonzero_A_zero_r_uses_differentiable_dense_branch",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "path": "tests/native_response_v001/test_solver.py",
+      "method": "test_zero_backprojection_nonzero_residual_requires_K_inverse_derivative",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "path": "tests/native_response_v001/test_solver.py",
+      "method": "test_large_general_zero_rhs_is_incomplete_but_large_zero_A_is_complete",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "path": "tests/native_response_v001/test_solver.py",
+      "method": "test_signed_two_source_shrinkage_and_invisible_axis",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "path": "tests/native_response_v001/test_solver.py",
+      "method": "test_iteration_budget_and_early_deadline_preserve_incomplete_status",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "path": "tests/native_response_v001/test_solver.py",
+      "method": "test_mid_solve_deadline_returns_verified_partial_and_real_residual",
+      "status": "AUTHORED_UNEXECUTED"
+    },
+    {
+      "path": "tests/native_response_v001/test_solver.py",
+      "method": "test_invalid_weights_scalars_shapes_and_budgets_fail",
+      "status": "AUTHORED_UNEXECUTED"
+    }
+  ],
+  "implementation": {
+    "operator": "Exact signed rectangular self and receiver/sender inventory contractions; full-slide differentiable forward and adjoint scatter. Context scale applies to nonself blocks. Cached edge blocks consume E*m*K float64 values; pair/coefficient/kernel intermediates and contraction arithmetic are exposed by construction_costs.",
+    "precision": "Schur Q application through one differentiable q-by-q Cholesky and cholesky_solve; supports single and multiple RHS, empty/collinear nuisance; no dense Q.",
+    "ordinary_solve": "Actual finite differentiable PCG arithmetic with positive lambda-plus-weighted-squared-block diagonal preconditioner, detached stopping only. Every accepted proposal receives fresh matrix-free Kz residual verification. Ordinary path creates no dense K. Gradients are of the actual selected finite operations, not an exact-inverse claim.",
+    "zero_operator": "At exactly zero self and edge blocks, connected b/lambda returns exact primal and correct first-order derivatives for any NK. Higher-order derivatives are not guaranteed by this branch.",
+    "general_zero_rhs": "For A nonzero and b exactly zero, NK<=128 constructs differentiable dense K from basis matvecs and uses torch.linalg.solve. Matrix, column cache, basis construction, matvec, small solve and dense factor costs disclosed. Internal linear-algebra workspace and backward work are unmeasured. NK>128 returns explicit complete=false, reason zero_rhs_gradient_dense_limit; a zero primal residual does not waive derivative completeness.",
+    "interrupted_work": "Deadline and iteration-budget failures return explicit incomplete status; unverified proposals roll back to last verified z. A pre-RHS deadline has unavailable residual/bound, never an invented zero residual.",
+    "residual_bound": "Report ||b-Kz|| and ||b-Kz||/lambda as a numerical exact-arithmetic error bound, with no biological or uncertainty interpretation."
+  },
+  "source_reasoning_only": [
+    "Equation (3) is implemented with distinct receiver/sender morphotype roles and signed coefficient blocks.",
+    "Schur objective profiles u through N^T Omega N+gamma I and uses positive lambda ridge.",
+    "At A=0, dK=0 to first order, K=lambda I, and dz=db/lambda retains dz/dA=Q r/lambda.",
+    "At A nonzero and A^T Q r=0, first derivatives require K^-1 db; the bounded dense branch retains this term.",
+    "PCG residual qualification concerns numerical conduct only; independent constructed references remain unexecuted."
+  ],
+  "limits": [
+    "All 20 unittest methods are authored source only, with no executed numeric/gradient assertion.",
+    "General exactly-zero RHS at NK>128 remains an explicitly incomplete inverse; no fake complete large-slide path.",
+    "Finite-PCG gradients depend on detached iteration selection and are not asserted to equal exact implicit derivatives.",
+    "Cooperative deadline cannot preempt a running torch kernel.",
+    "Autograd-retained intermediate and internal factorization workspace are disclosed as unmeasured; no O(E)-only memory claim.",
+    "No scientific efficacy, biology, novelty priority, clinical readiness or model-fit completion is established."
+  ],
+  "actions": {
+    "project_imports": 0,
+    "ast_parse": 0,
+    "compile": 0,
+    "tests_executed": 0,
+    "model_fits": 0,
+    "scientific_fits": 0,
+    "scientific_arrays_opened": 0,
+    "pretrained_weights_opened": 0,
+    "cuda": 0,
+    "server": 0,
+    "credentials": 0,
+    "git_commands": 0,
+    "canonical_index_edits": 0,
+    "new_agents": 0,
+    "new_chats": 0,
+    "background_processes": 0
+  },
+  "unresolved": [
+    "Root must execute the authored tests after every D277 source writer gives ALLSTOP and retain any failures.",
+    "Large nonzero-A exact-zero-RHS first-order solve remains deliberately incomplete above NK=128."
+  ],
+  "ALLSTOP": "Owned operator/solver/test source and this receipt are complete and frozen. No writer or process remains active in this helper scope; no further edits without explicit root follow-up."
+}

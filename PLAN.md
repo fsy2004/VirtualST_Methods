@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version13.5 / 2026-10-20 / D289. D211 whole-project reanchor retained.
+Version13.6 / 2026-10-20 / D290. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
 Current hub V021 01a15971-ff30-7f60-a008-d64932495b69; predecessorV020 ALLshared/index/Git/server/source activity STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
@@ -685,3 +685,8 @@ D288 / 2026-10-20T13:35:04.847506+00:00: coherent NEW optimized residual-native 
 ## D289 / Complete optimized computational path and local resource admission
 
 D289 / 2026-10-20T14:22:01.108413+00:00: NEW optimized residual-native source computationally complete at47distinct consolidated constructed contracts (not47finalsuite). Eleven production/6fixture-test files, exact closure/source snapshots and failures in knowledge/research_hub_20261016/native_response_optimization_v001/source_intake_v001.json. Independent reviews closed5concrete binding/resource/report findings; review05four regressions and final workflow06 PASS. Actual invented four independent arms,8heldseals before2onceTruth, fresh saved-only rescore/newH outputsubset pass. Shared assay I/O now counted. 15constructed fit entries=10complete+5incomplete;30fit-stage commits, separate reference/rollback work.624old frozen entries MATCH;0scientificfits/actualpixelweightCUDA/server. Fresh actual24paired/Kaiko/runtime hashes MATCH via manifests/native_response_optimized_local_20261020_inputs_v001.json. Next finite H-only LOCAL resource profile, then NEW grouped actual card if feasible; finalmainline user-owned.
+
+
+## D290 / Actual H-only qualification and stable geometry
+
+D290 / 2026-10-20T14:44:08.019635+00:00: actual H-only profile01 failed CUDA-stat initialization before model/H load; wrapper fixed. Profile02 strict local Kaiko factory returned15.75s, sampledRSS2.277GB, then full-roster B1 H path exposed valid_fraction endpoint-rounding (11/295 rows, max1.000000000000003). No RNA/optimizer/scientificfit; partial prefix/reference work and unrecorded GPU/nested work UNKNOWN, original artifacts retained. NEW explicit geometry_v002 uses axiswise min-half overlap, no clamp/support deletion. Geometry07 all18source-image checks and codec08 affected1PASS;48distinct consolidated constructed contracts, not48finalsuite. Current source intake knowledge/research_hub_20261016/native_response_optimization_v001/source_intake_v002.json. Next profile03 under NEW prospective profilev002, same295supports/caps/tolerances; serverOFFLINE/no probes/credentials. Private c03597f exact remote commit/tree verified by official Git Data API after Git transport failure. Finalmainline user-owned.

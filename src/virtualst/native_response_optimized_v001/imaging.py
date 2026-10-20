@@ -26,7 +26,7 @@ from .contracts import (IMAGE_RECIPE, canonical, check_deadline, checked_ids,
 from .source import HOnlySession, _json, _npy_header, _plain, _record, _stat
 
 _BANK_SCHEMA='virtualst.native_response_optimized.image_bank.v001'
-_RENDER=dict(recipe='native_support_centered_patch14_clipped_average_bilinear_v001',
+_RENDER=dict(recipe='native_support_centered_patch14_clipped_average_bilinear_geometry_v002',
     grid_hw=[14,14],output_hw=[224,224],context_scale=2,
     interpolation='bilinear',align_corners=False,device='cpu',dtype='float32',
     backend='torch.nn.functional.grid_sample',backend_version=str(torch.__version__),
@@ -35,6 +35,7 @@ _RENDER=dict(recipe='native_support_centered_patch14_clipped_average_bilinear_v0
     boxes='nominal_side_pixels_local__twice_side_context',
     weight_recipe='cell_intersection_clipped_bag_divided_by_clipped_bag_area_no_post_normalization',
     token_order='row_major_y_then_x',geometry=['log_native_mass','valid_fraction'],
+    valid_fraction='product_axis_overlap_min_half_center_plus_min_half_extent_minus_center_divided_by_side',
     capture_kernel='UNKNOWN',physical_capture_claim=False)
 
 
@@ -89,7 +90,7 @@ def _render(rgb,boxes,roi):
 
 
 def render_rows(rgb,hcase,start,stop,*,limits,ledger,deadline):
-    """Exact original numerical renderer; caller owns the complete-source lease."""
+    """Nominal-box sampling with stable v002 geometry and a full-source lease."""
     check_deadline(deadline);hcase._check_live()
     if (type(rgb) is not np.ndarray or rgb.dtype!=np.uint8 or rgb.ndim!=3
             or rgb.shape[2]!=3 or not rgb.flags.c_contiguous):
@@ -123,7 +124,12 @@ def render_rows(rgb,hcase,start,stop,*,limits,ledger,deadline):
                 ox=max(0.,min(x1,bag[2])-max(x0,bag[0]));weights[row,iy*14+ix]=ox*oy/area
         mass=math.fsum(weights[row].tolist())
         if not math.isfinite(mass) or abs(mass-1)>1e-12:raise ValueError('Native image-bag mass failed')
-        geometry[row]=torch.tensor((math.log(float(weights[row].sum())),area/(side*side)),dtype=torch.float64)
+        # Algebraically identical image intersection fractions, with no large
+        # endpoint subtraction. Interior axes give half+half == side exactly.
+        x,y=centers[row]
+        fx=(min(half,x)+min(half,width-x))/side
+        fy=(min(half,y)+min(half,height-y))/side
+        geometry[row]=torch.tensor((math.log(float(weights[row].sum())),fx*fy),dtype=torch.float64)
         ledger.add('render_calls');ledger.add('render_ROI_bytes',(roi[2]-roi[0])*(roi[3]-roi[1])*3)
     rgb_means=torch.cat((local_views.to(torch.float64).mean((2,3)),context_views.to(torch.float64).mean((2,3))),dim=1)
     ledger.add('render_returned_view_bytes',local_views.numel()*8)

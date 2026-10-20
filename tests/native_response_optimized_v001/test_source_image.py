@@ -179,6 +179,28 @@ class SourceImageTests(unittest.TestCase):
         for name,p in tail.named_parameters():
             old_name=('blocks.11.'+name[6:]) if name.startswith('block.') else name
             self.assertIsNotNone(p.grad);self.assertTrue(torch.allclose(p.grad,old_named[old_name].grad,atol=1e-6,rtol=1e-6))
+    def test_fractional_interior_valid_fraction_is_exact_without_relaxing_validator(self):
+        from fractions import Fraction
+        rgb=(np.arange(128*128*3).reshape(128,128,3)%251).astype(np.uint8)
+        path=self.root/'fractional.png';Image.fromarray(rgb).save(path)
+        center=63.9;side=32
+        old_width=(center+side/2)-(center-side/2)
+        self.assertGreater(old_width*old_width/(side*side),1.)
+        case=HCase('fractional','P',('interior','border'),
+            torch.tensor([[center,center],[.1,126.7]],dtype=torch.float64),torch.zeros(2,dtype=torch.int64),path,side)
+        source=SourceSession({'fractional':case},{},limits=self.limits,ledger=self.ledger)
+        engine=ImageEngine(tiny_factory,device='cpu',base_reference=BASE,limits=self.limits,ledger=self.ledger)
+        bank=engine.prepare(source.H_only(),('fractional',),self.root/'fractional_bank',math.inf)
+        chunk=bank.rows('fractional',0,2);chunk.validate(bank.embedding_dim)
+        self.assertEqual(float(chunk.geometry[0,1]),1.)
+        def overlap(c):
+            c=Fraction(c);return min(Fraction(128),c+16)-max(Fraction(0),c-16)
+        expected=float(overlap('0.1')*overlap('126.7')/(side*side))
+        self.assertAlmostEqual(float(chunk.geometry[1,1]),expected,places=14)
+        self.assertEqual(case.n_supports,2)
+        torch.testing.assert_close(chunk.weights.sum(1),torch.ones(2,dtype=torch.float64),atol=1e-12,rtol=0)
+        chunk.geometry[0,1]=1.01
+        with self.assertRaises(ValueError):chunk.validate(bank.embedding_dim)
     def test_distinct_role_tails_and_complete_owned_bank(self):
         engine,bank,case,rgb=self.bank();a=engine.new_tail();b=engine.new_tail(trainable=False)
         self.assertEqual(set(a.state_dict()),set(engine.image_spec['tail_state_spec']))

@@ -1,3 +1,9 @@
+# D287 current review boundary
+
+D287 / 2026-10-20T13:30:02.822760+00:00: joint full-stack actual-source review COMPLETE root20/app10; next25/15. Three read-only reviewers ALLSTOP. D285 optimized model/coldprep internally complete but source UNWRITTEN/UNMEASURED; old69/52 evidence frozen, not new-model proof. Next coherent NEW source/API, complete learning/deployment/independent controls and necessary constructed obligations, then ONE finite grouped prospective LOCAL real discriminator if feasible. No concrete server dependency; serverOFFLINE/no probes/connections/credentials. Finalmainline user-owned. Review knowledge/research_hub_20261016/project_reanchor_hub021_v001.md.
+
+Existing dated operating rules below remain; current PLAN/STATE/registry govern ownership and scope.
+
 # VirtualST operating rules
 
 ## D276 / Own biological-to-mathematical method priority
@@ -13,7 +19,7 @@ packets; distinguish the effective predictive response operator from identified
 causal biology. Keep native observed counts, H-only deployment and GROUPED real
 validation, with ordinary authorized progress and final mainline user-owned.
 
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a15477-32e0-7ad2-b644-bc55f90c5ee0 under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a15971-ff30-7f60-a008-d64932495b69 under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
 
 ## Conversation creation review / D246
 
@@ -439,3 +445,11 @@ D280 FINAL ACTUAL-ID REGISTRATION / 2026-10-19T14:08:15.600855+00:00: READY sole
 
 
 D281: accepted local response-study source is governed by knowledge/research_hub_20261016/native_response_study_v001/source_intake_v001.json. A fit report must be recorded at most once across I/O failures, preserving the original error; computation-resource completion is distinct from final study-report commitment. Retain exclusive test outputs, explicit repr-formatted child paths and path assertions. Reuse the13same-source numeric passes;69distinct contracts do not mean69final-suite executions. No scientific release follows. Full-slide replay must preserve the actual finite solver-gradient semantics or explicitly introduce/qualify a NEW gradient contract.
+
+
+## D286 / Actual V020 compaction; model construction checkpoint
+
+D286 / 2026-10-20T13:12:44.531063+00:00: actual V020 automatic compaction observed. All three D285 helpers explicitly ALLSTOP. D285 optimized response mathematical construction and cold-preparation/deployment blueprint COMPLETE INTERNAL/UNIMPLEMENTED/UNMEASURED; six packet pins and25+24 static input pins MATCH,624 frozen authority ENTRIES MATCH. No optimized source files/imports/AST/compile/tests/fits/scientific execution. Local metadata confirms raw paired data, Kaiko weight and isolated timm present; no concrete server dependence established, throughput/peak UNKNOWN. ONE V021 prepared via manifests/continuation_20261020_hub_v020.json, READ_ONLY until exact READY/final actual-ID ACK. Root20/review15/next20 DUE; app9->10 DUE upon confirmed child. Successor completes one combined full-stack review after atomic transfer, then actual optimized source implementation/necessary constructed checks and grouped local minimal real validation when mature. Latest continuous user authority persists; serverOFFLINE/no probes/connection/credentials; finalmainline user-owned. LocalHEADab27c0a/currentD285-D286 UNCOMMITTED.
+
+
+D286 FINAL ACTUAL-ID REGISTRATION / 2026-10-20T13:20:01.992532+00:00: READY sole hub V021 01a15971-ff30-7f60-a008-d64932495b69; predecessor V020 01a15477-32e0-7ad2-b644-bc55f90c5ee0 permanently ALL shared/index/Git/server/source STOPPED after this registration. Exact READY,18critical pins,8unchanged preparation canonical pins+2creation metadata pins and624frozen authority ENTRIES independently MATCH. D285 optimized-model mathematics/coldprep design COMPLETE INTERNAL but UNIMPLEMENTED/UNMEASURED;0newsource/imports/AST/compile/tests/fits/scientificdataweights. AllD285 helpers plus readonly pin auditor ALLSTOP; METHODV015/LITV004 stay frozenstopped. Sidebar54/membertrue. Root20/review15/next20 andAPP10/review5/next10 BOTH DUE. Successor completes ONE combined actual-source full-stack review after ACK, then implements complete optimized residual-native learning/source/deployment/independentcontrols and necessary constructed obligations, followed by ONE grouped prospective minimum real validation LOCALLY if feasible. No concrete server dependency established; local raw data/Kaiko/isolatedtimm present by metadata, throughput/peakUNKNOWN. Latest continuous user authorization persists. ServerOFFLINE/no probes/connections/credentials. LocalHEADab27c0a/currentD285-D286 UNCOMMITTED. No efficacy/clinical/finalmainline claim.

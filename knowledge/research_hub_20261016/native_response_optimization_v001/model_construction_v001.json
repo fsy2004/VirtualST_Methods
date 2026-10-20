@@ -1,0 +1,504 @@
+{
+  "schema": "virtualst.native_response_optimization.model_construction.v001",
+  "record_id": "NTRI-OPT-20261020-001",
+  "decision": "D285",
+  "recorded_utc": "2026-10-20T12:51:23.6292626Z",
+  "status": "COMPLETE_INTERNAL_MATHEMATICAL_CONSTRUCTION_UNIMPLEMENTED_UNMEASURED",
+  "terminal": "ALLSTOP",
+  "owner": "/root/response_model_optimization",
+  "hub_owner": "01a15477-32e0-7ad2-b644-bc55f90c5ee0",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "sole_plan": "PLAN13.1",
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "runtime_attestation": "UNAVAILABLE_REQUEST_CONFIGURATION_ONLY",
+  "owned_paths": [
+    "knowledge/research_hub_20261016/native_response_optimization_v001/model_construction_v001.md",
+    "knowledge/research_hub_20261016/native_response_optimization_v001/model_construction_v001.json"
+  ],
+  "document": {
+    "path": "knowledge/research_hub_20261016/native_response_optimization_v001/model_construction_v001.md",
+    "bytes": 44553,
+    "sha256": "ff9c580d480111b4f9b47ed0e42a530c9f740aa698f621dd61e8b8341f5b205c",
+    "lines": 722
+  },
+  "input_pins": [
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "bytes": 32877,
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "role": "inspected_scientific_or_authority_record"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 71863,
+      "sha256": "8f244bdb7e4ba837937172ec126704f76b496191c6f56667e5cf56355785d717",
+      "role": "live_authority_snapshot_may_change_by_root"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 42033,
+      "sha256": "5edb0a8948f55742b184964f52c3298eeae89430079c86df8b5bfa7ced141438",
+      "role": "live_authority_snapshot_may_change_by_root"
+    },
+    {
+      "path": "protocols/RESEARCH_PRINCIPLES_20261014.md",
+      "bytes": 9894,
+      "sha256": "0d355a200ed9fbebf969e3adb97849865ec07080a066671a1df542fc624d2acb",
+      "role": "inspected_scientific_or_authority_record"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 1334,
+      "sha256": "c1f348d85531dc3c5f2520b5c60009085236953104550d8f253f3ad752c9095b",
+      "role": "live_authority_snapshot_may_change_by_root"
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "bytes": 64045,
+      "sha256": "142d838f5026ece1200b85b0f47fc2c6b7a6deef93efc1b5739b1241647ec1eb",
+      "role": "live_authority_snapshot_may_change_by_root"
+    },
+    {
+      "path": "knowledge/model_policy.json",
+      "bytes": 2673,
+      "sha256": "620ee0edb3006327fb916562013f61ea3e352e1659b40d94ffea25f33fec9d56",
+      "role": "inspected_scientific_or_authority_record"
+    },
+    {
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "bytes": 164353,
+      "sha256": "3a9200a509010ef30c415b53f5789df18d7f54c655976dcdacec308f11fe027f",
+      "role": "live_authority_snapshot_may_change_by_root"
+    },
+    {
+      "path": "docs/agents/innovation.md",
+      "bytes": 4987,
+      "sha256": "942016d3d5379dba8f386d8b8ccd608d4a9cfcfe38d12b084e498c5ecb4bc03a",
+      "role": "inspected_scientific_or_authority_record"
+    },
+    {
+      "path": "knowledge/reading_index.jsonl",
+      "bytes": 617499,
+      "sha256": "39a1ae9a895db7bfdc13082a9873352d981bdeb4c948eaa1beebd449f03d4d90",
+      "role": "live_authority_snapshot_may_change_by_root"
+    },
+    {
+      "path": "literature/method_first_math_20261012/reference_sources.jsonl",
+      "bytes": 14484,
+      "sha256": "8c6d2fd8be6a7caee84b45be9a86e82b29e330b9437021608daf148db484a7b0",
+      "role": "inspected_scientific_or_authority_record"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_paradigm_v001/biological_mathematical_paradigm_v001.md",
+      "bytes": 50125,
+      "sha256": "2db047a5dcf06ffa197194507b257a54bad12de597f42f83c93f3b6e9bb25dbd",
+      "role": "inspected_scientific_or_authority_record"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_paradigm_v001/mechanism_competition_v001.md",
+      "bytes": 22553,
+      "sha256": "0359e709984c1c959b5df7ef521a280f441171f10bc470879ae789ea6a07b80b",
+      "role": "inspected_scientific_or_authority_record"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_paradigm_v001/biological_paradigm_root_intake_v001.json",
+      "bytes": 9696,
+      "sha256": "65ed16a869c6138ae3c38bb0db86dd42741a2b23ca3ac64ac40a1f33fbd1cef2",
+      "role": "inspected_scientific_or_authority_record"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_study_v001/fullslide_learning_construction_v001.md",
+      "bytes": 46154,
+      "sha256": "a1aa2e6f3907b4a86b705b5feb2d7ffae7c8a77fa2a4ee9610f88a36ff6d98de",
+      "role": "inspected_scientific_or_authority_record"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_stream_v001/source_intake_v001.json",
+      "bytes": 29263,
+      "sha256": "6a3fb2d00c9bf20156d5f289d5f052de095400a412df6878d27fa9dc4ea07cb8",
+      "role": "inspected_scientific_or_authority_record"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/contracts.py",
+      "bytes": 11540,
+      "sha256": "117164757ee8d1c35b8b2ca8ed65baabb93cb202bf385557ca8dbede868f2f10",
+      "role": "inspected_frozen_source"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/model.py",
+      "bytes": 23999,
+      "sha256": "d2433964513ea45039ea12d2c3fc52eef4db52dddd022a6510ed3cdd00368e38",
+      "role": "inspected_frozen_source"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/operator.py",
+      "bytes": 7467,
+      "sha256": "261ef58f24dd669c4d1635b63a09097249f46a537f23a6f3348e6d925f4f43ab",
+      "role": "inspected_frozen_source"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/solver.py",
+      "bytes": 24938,
+      "sha256": "3c3bf30db1104a3b07e5ef6cf650eb371acc3bf0caf7133b35f77ee2f788f02c",
+      "role": "inspected_frozen_source"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/training.py",
+      "bytes": 19316,
+      "sha256": "5f26865d9afb2869e4827badcccc4728b4a998496accb7412e253a5cbc944387",
+      "role": "inspected_frozen_source"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/preprocessing.py",
+      "bytes": 21015,
+      "sha256": "8b1e7de1a26fdb4592f092d0602dee8d7a3b4591278aa03d38bc193172fc50df",
+      "role": "inspected_frozen_source"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/observations.py",
+      "bytes": 19488,
+      "sha256": "88700f2bb8ddb88d70cdb7200c1aca3adc3f35963a356e87b6464a9b68a4c27f",
+      "role": "inspected_frozen_source"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/geometry.py",
+      "bytes": 2993,
+      "sha256": "be8cc5ce28dc6caec8766cdb0d129729e8e6270eaa7e2c4790661bfb72009f11",
+      "role": "inspected_frozen_source"
+    },
+    {
+      "path": "src/virtualst/native_response_stream_v001/learning.py",
+      "bytes": 22053,
+      "sha256": "edeaa10363384b481265b86fc23e8216462049dae1d3d572f07a1e56f6cb79ee",
+      "role": "inspected_frozen_source"
+    }
+  ],
+  "recovery": {
+    "full_mandate_read_separately": true,
+    "full_current_plan_read_separately": true,
+    "truncated_plan_recovered_in_bounded_parts": true,
+    "read_current_state_handoff_D284_D285": true,
+    "live_model_policy_and_role_registry_checked": true,
+    "D276_biology_math_competition_and_root_qualifications_inspected": true,
+    "D282_fullslide_MD_read": true,
+    "D284_stream_source_and_intake_inspected": true,
+    "Git_actions": 0
+  },
+  "scientific_chain": {
+    "biology": "D276 distributed tissue morphology associations motivate signed source/recipient response, not causal molecular effects",
+    "target": "Expected observed native captured counts under declared assay/support/mask risk; no absolute molecules or cell-state identification",
+    "mathematical_change": "Frozen full-gene direct reference plus residual-initialized task-learned Stiefel gene frame, complete-case normalized nuisance and differentiable all-B response energy unit",
+    "learning": "Fixed-response operator-only initializer, then native-risk response/frame/image learning with complete global scale derivative",
+    "deployment": "Full new H-only case, saved final B scale, own joint frame/operator/frozen-direct state, scalar C mixture",
+    "clinical": "Proposed retrospective native-scale molecular-region characterization; no measured clinical usefulness"
+  },
+  "source_findings": [
+    {
+      "id": "S-AXIS",
+      "path": "src/virtualst/native_response_v002/preprocessing.py",
+      "symbol": "_axis_fit",
+      "fact": "Patient-centered raw-count axes fixed before residual teacher",
+      "deduction": "Useful residual can lie outside correction span even with oracle inverse"
+    },
+    {
+      "id": "S-INIT",
+      "path": "src/virtualst/native_response_v002/training.py",
+      "symbol": "initialize",
+      "fact": "Reader/background/A/omega/gamma participate in profiled reconstruction; lambda absent",
+      "deduction": "Reconstruction score may improve through response/precision changes without better native prediction"
+    },
+    {
+      "id": "S-NUISANCE",
+      "path": "src/virtualst/native_response_v002/model.py",
+      "symbol": "response_parts",
+      "fact": "Unnormalized repeated channel constants and stain columns",
+      "deduction": "Constant-mode shrinkage changes with complete-case support count"
+    },
+    {
+      "id": "S-JOINT",
+      "path": "src/virtualst/native_response_v002/training.py",
+      "symbol": "native_joint",
+      "fact": "Direct and response co-train with shared image tail; direct curriculum decays to zero",
+      "deduction": "Original warm residual allocation is not fixed"
+    },
+    {
+      "id": "S-F",
+      "path": "src/virtualst/native_response_stream_v001/learning.py",
+      "symbol": "backward_native",
+      "fact": "Exact NativeResponseModel type, fixed preparation.V and independent case accumulation",
+      "deduction": "Cannot reuse as proof for learned V and all-B scale dependency"
+    }
+  ],
+  "initialization_analysis": {
+    "m": 8,
+    "K": 2,
+    "morphotypes": 3,
+    "omega": 5.05,
+    "lambda_approx": 0.4752113,
+    "gamma": 5.0005,
+    "coefficient_draw": "Independent raw uniform[-.05,.05] then tanh",
+    "coefficient_variance_formula": "1-tanh(.05)/.05",
+    "variance_approx": 0.0008325008,
+    "self_mean_energy_formula": "omega*m*variance*sum_c inventory_c^2",
+    "self_mean_energy_to_lambda_approx": [
+      0.0236,
+      0.0708
+    ],
+    "mean_total_preprofile_energy_ensemble_upper_approx": 0.13874,
+    "mean_energy_to_lambda_upper_approx": 0.292,
+    "qualification": "Analytic initial-draw ensemble conditional on fixed inventory/graph; not actual seed41 spectrum or real data. Mean energy does not bound every eigenvalue; Q<=Omega. No empirical ridge-domination/vanishing-gradient claim."
+  },
+  "model": {
+    "name": "Residual-native response learning with a fixed scale convention",
+    "frozen_direct": "d0=softplus(W0*h0(H)+b0); full gene head and complete image/context snapshot frozen after finite B warm fit",
+    "axis_initialization": "Masked patient-balanced rank-K residual E=(Y-d0)/c_B WITHOUT patient residual-mean removal; finite row ridge eta_axis*D_p/N_p and QR",
+    "axis_terminal": "V is learned model state, V^T V=I; c_B and s_Z/c_R frozen; no patient residual-mean removal.",
+    "response": "Existing fixed descriptor plus bounded adapted reader minus inventory/context background",
+    "raw_operator": "Existing signed self/directed three-kernel contraction; concatenated U constrained to Frobenius norm1 instead of elementwise tanh",
+    "nuisance": "Each complete-case Nraw column divided by stable Euclidean norm; exact zero column remains zero",
+    "precision": "ell_j=log(2)*tanh(v_j); omega_j=m exp(ell_j)/sum exp(ell); mean1; gamma[.1,10] initial1",
+    "reference_precision": "Q0=I-N(I+N^T N)^-1 N^T; fixed H-only, reference omega1 gamma1",
+    "energy": "e_B=sum_cases tr(Araw^T Q0 Araw)/(P*N_patient*K); nu_B=sqrt(e_B)",
+    "energy_admission": "nu_B>=1e-8; no clamp, seed retry or silent operator replacement",
+    "normalized_operator": "A=Araw/nu_B; same saved final B scalar on every new H case",
+    "inverse": "z=(A^T Q A+rho I)^-1 A^T Q r",
+    "ridge": "rho in[.01,10], initialized exactly1 using inverse logistic",
+    "output": "f=ReLU(d0+c_R z V^T); mu=d0+alpha*(f-d0)",
+    "B_loss": "sum observed(f-Y)^2/(P*D_patient*c_B^2)",
+    "calibration": "Frozen B; seal every complete C d0/f before target arithmetic; one scalar alpha clipped[0,1] plus accepted finite-float checks; no final F refit",
+    "unknowns": "Actual predictive gain, source transport, clinical usefulness, real encoder/WSI/device scaling",
+    "residual_coordinate_scale": "Refresh row-ridge teacher at final initial V; s_Z=sqrt(sum_patient sum_support ||Zteacher||^2/(P*N_patient*K)); Tteacher=Zteacher/s_Z; c_R=c_B*s_Z. Freeze/export s_Z,c_R; risk still divided by c_B^2.",
+    "residual_scale_admission": "s_Z>=1e-8 and finite positive c_R; otherwise INCOMPLETE_RESIDUAL_SCALE with separately available frozen direct artifact, never completed inverse or automatic extra fitting."
+  },
+  "exact_gradients": {
+    "finite_contract": "Reuse pinned v002 F arithmetic and special zero-RHS derivative; no silent all-RHS implicit replacement",
+    "root_reference": "Kv=t,e=r-Az; G_A=Qe v^T-QAv z^T,bar_r=QAv,bar_Q=sym(Av e^T),bar_rho=-v^Tz",
+    "scale": "C=sum_s<G_s,Araw_s>; bar_nu=-C/nu^2; grad_Araw_s=G_s/nu-a_s Q0_s Araw_s*C/nu^3",
+    "scale_replay": "Full-B geometry-only energy prepass, serial finite case reversal accumulating shared scalar bar_nu, full-B geometry/operator energy VJP, one final update",
+    "energy_trace": "R0=I+N^TN,B_j=sum_i N_i^T Araw_ij; tr(Araw^TQ0Araw)=sum_allowed||Araw_ij||_F^2-tr(R0^-1 sum_j B_j B_j^T)",
+    "energy_cost": "n*q*K work entries and q*q factors; O((n+E)*m*q*K) contractions; combine duplicate blocks before squared norms",
+    "V": "G_V[g,:]=c_R sum_(s,i) indicator(preReLU>0)*native_loss_gradient_sig*z_si; t_si=c_R sum_g indicator(preReLU>0)*native_loss_gradient_sig*V_g. Native loss gradient uses denominator P*D_p*c_B^2.",
+    "updates": "V tangent projected SGD then positive-diagonal-R QR; U tangent projected SGD then unit normalization; no V/U Adam moments. AdamW for Euclidean response parameters only.",
+    "rollback": "One simultaneous proposal; recompute full-B scale and risk; failed finite solve/replay/energy/deadline rolls back all parameters and optimizer/RNG/flags. No optimum or monotonic risk guarantee.",
+    "mean_error_bound": "Exact-arithmetic ||mu(z)-mu(z*)||<=alpha*c_R*||b-Kz||/rho, using ||V||2=1. Numerical model error only; no whole-gradient/biological certificate."
+  },
+  "stages": [
+    "B panel/scalar/frozen observation preparation",
+    "Complete direct warm fit and whole-snapshot freeze",
+    "Residual rank-K frame, REFRESH row teachers at actual final initial V, fit fixed s_Z/c_R, normalize Tteacher",
+    "Fixed r/Q/V/image/background/precision operator-only initializer on normalized Tteacher; no exact reconstruction or optimum claim",
+    "Native risk response/frame/image/relative precision joint learning with frozen d0",
+    "Final B nu/V/U and fixed s_Z/c_R joint snapshot binding",
+    "All-C prediction sealing then scalar mixing",
+    "Own-schema export, serial role reload and new H-only full-case inference"
+  ],
+  "controls": [
+    {
+      "id": "FULL_F_DIRECT",
+      "training": "Independent complete B+C direct under common B panel and matched input/encoder opportunity",
+      "purpose": "Credible primary performance comparator chosen prospectively"
+    },
+    {
+      "id": "SAME_B_DIRECT",
+      "training": "Independent full-gene B direct",
+      "purpose": "Direct information/budget comparison; saved d0 is not falsely counted as an independent fit"
+    },
+    {
+      "id": "RESIDUAL_GRAPH_DIRECT",
+      "training": "Independent own warm direct freeze plus residual contextual/ECO with same residual axes/frame adaptation/teacher and s_Z/c_R statistic construction/input/tail opportunity",
+      "purpose": "Separates inverse from added residual capacity and context"
+    },
+    {
+      "id": "RESIDUAL_DIRECT_OR_BACKPROJECTION",
+      "training": "Independent if included by finite protocol",
+      "purpose": "Separates repeated inverse solve from learned frame/reader"
+    }
+  ],
+  "counterexamples": [
+    {
+      "id": "C-AXIS",
+      "construction": "G2,K1; raw high-variance x already fitted by d0; low-variance predictable residual gene2 outside V=e1",
+      "repair": "Residual initialization plus task-trained Stiefel V",
+      "remaining": "Rank-K and nonconvex optimization limits"
+    },
+    {
+      "id": "C-ROSTER",
+      "construction": "A=aI,r=constant,N=ones: q_n=omega*gamma/(omega*n+gamma)",
+      "repair": "Complete-case column normalization gives q=omega*gamma/(omega+gamma)",
+      "remaining": "Actual new H/graph/composition can legitimately change outputs"
+    },
+    {
+      "id": "C-INIT",
+      "construction": "q(r-a*z_teacher)^2 falls when q falls at unchanged residual",
+      "repair": "Freeze r/Q/V; operator-only init",
+      "remaining": "Teacher is noisy in-B residual, not independent molecular truth"
+    },
+    {
+      "id": "C-LOCAL-NORM",
+      "construction": "Per-case/per-column operator normalization erases different H-dependent gains",
+      "repair": "One fitted B scalar only",
+      "remaining": "No physical response gain interpretation"
+    },
+    {
+      "id": "C-DETACH",
+      "construction": "Loss of case1 changes raw operator gradient of case2 through common nu",
+      "repair": "Global scalar adjoint and second B energy VJP",
+      "remaining": "Existing F stream contracts are insufficient"
+    },
+    {
+      "id": "C-NEARZERO",
+      "construction": "Unit coefficient norm can yield zero operator under B inventory",
+      "repair": "Explicit fit/proposal admission failure, no clamp/retry",
+      "remaining": "Admissible family narrower"
+    },
+    {
+      "id": "C-BASE",
+      "construction": "Direct B overfit makes residual vanish despite poor held prediction",
+      "repair": "Retain failure and finite warm schedule; actual independent groups needed",
+      "remaining": "No OOF teacher or new crossfit is silently introduced"
+    },
+    {
+      "id": "C-ROTATION",
+      "construction": "Task V and response U can rotate jointly; zero latent may block frame gradient",
+      "repair": "Exact joint state plus defined retraction and residual initialization",
+      "remaining": "No biological identification or universal escape theorem"
+    },
+    {
+      "id": "C-SHORTCUT",
+      "construction": "Learned reader can render inverse an expensive readout",
+      "repair": "Independent residual direct/backprojection/graph controls",
+      "remaining": "Gain alone cannot establish response biology"
+    },
+    {
+      "id": "C-SOURCE",
+      "construction": "Uncentered residual/source/capture effects may not transport; equal H hidden count scale remains ambiguous",
+      "repair": "Source-conservative assessment; separate mean/contrast error; no held depth",
+      "remaining": "No nuisance deconfounding or hidden-scale recovery"
+    },
+    {
+      "id": "C-UNITS",
+      "construction": "Warm residual coordinates can have epsilon magnitude while morphology r0 and normalized A have order-one scales",
+      "repair": "Freeze B teacher-coordinate RMS s_Z, initialize normalized Tteacher and restore amplitude with c_R at count readout",
+      "remaining": "Arbitrary response/teacher directions remain incompatible; initializer need not fit exactly; noresidual is incomplete inverse"
+    },
+    {
+      "id": "C-RELU",
+      "construction": "Negative observed pre-ReLU values may zero task gradients despite accurate inverse solve, especially tiny d0 genes",
+      "repair": "Preserve zero subgradient and explicit active/cutoff/correction/gradient diagnostics",
+      "remaining": "No theorem avoiding dead active sets; no silent leaky head, loss or initialization change"
+    }
+  ],
+  "source_frontier": {
+    "package": "src/virtualst/native_response_optimized_v001",
+    "status": "PROPOSED_ONLY_ROOT_REGISTRATION_REQUIRED",
+    "production_files": [
+      "__init__.py",
+      "contracts.py",
+      "preparation.py",
+      "operator.py",
+      "model.py",
+      "learning.py",
+      "persistence.py"
+    ],
+    "unchanged_solver_dependency": "src/virtualst/native_response_v002/solver.py",
+    "changed_contracts": [
+      "learned V model state",
+      "frozen full direct role",
+      "unit-sphere coefficients",
+      "complete-case normalized nuisance",
+      "fixed-mean relative precision",
+      "all-B nu gradient",
+      "own export and new study arms",
+      "B residual-coordinate scalar s_Z/c_R with refreshed final-frame teachers",
+      "Explicit INCOMPLETE_RESIDUAL_SCALE rather than completed-inverse fallback"
+    ],
+    "separate_pending": "Cold assay/provider/deployment integration and actual device/source feasibility; current study runner cannot relabel its old modes"
+  },
+  "minimum_constructed_checks": [
+    "Independent dense versus sparse energy/Q/F derivative including collinear nuisance and duplicates negative reference",
+    "Complete all-B graph versus serial scale replay for every active parameter and unequal patient/case denominators; detached-nu negative reference",
+    "Initializer parameter-membership/fixed r-Q-V contract",
+    "Analytic raw-axis versus useful residual-axis representability",
+    "One invented warm-freeze-axis-refresh-teacher-scale-init-update-C-export-reload workflow with latefailure rollback, frozen-baseline bytes, s_Z/c_R persistence and zero-ReLU subgradient"
+  ],
+  "resources": {
+    "baseline_cache": "8*n*w bytes, full G*w head and serial direct tail; no resident NG baseline required",
+    "V": "G*K values plus gradient/proposal, no Adam moments",
+    "energy": "n*q*K plus q*q, two extra geometry/operator B passes plus proposal/final binding",
+    "F": "Iteration-dependent graph remains",
+    "image_roles": "Reference, frozen direct and adaptive response are distinct; serial loading permitted but all work charged; no illegal owner-cache sharing",
+    "assay_and_output": "Original assay and sealed n*G arrays remain; coldprep design separate",
+    "feasibility": "UNMEASURED_NO_ACTUAL_ENCODER_WSI_CUDA",
+    "residual_scale": "One B-only s_Z/c_R scalar, one final-frame teacher refresh and one complete patient-balanced norm reduction; all charged, no new network"
+  },
+  "sources": [
+    {
+      "id": "D276_BIOLOGY_COMPETITION",
+      "kind": "inherited primary reading record",
+      "depth": "Reuse qualified packet, no upgraded biological/paper reading",
+      "role": "Distributed morphology association and prior-art boundaries"
+    },
+    {
+      "id": "MFREF_TDL",
+      "url": "https://arxiv.org/html/1009.5358v2",
+      "doi": "10.1109/TPAMI.2011.156",
+      "kind": "original Methods reread",
+      "date": "2026-10-20",
+      "depth": "Sections II,III-A/B,III-C1 regression; earlier local record read",
+      "role": "Task-supervised dictionary learning and norm constraints are credited foundations",
+      "limit": "No transfer of sparse-code theorem to dependent masked counts/F solver"
+    },
+    {
+      "id": "ADLER_OKTEM_2018",
+      "url": "https://arxiv.org/html/1707.06474",
+      "kind": "original Methods reread",
+      "date": "2026-10-20",
+      "depth": "Sections I-A/B through III-B, equations1-8/Algorithm2",
+      "role": "Train whole inverse under target error and forward/adjoint computation",
+      "limit": "Known CT operator differs from learned observational response; no efficacy/theorem inherited"
+    },
+    {
+      "id": "D282_DEQ",
+      "url": "https://arxiv.org/abs/1909.01377",
+      "kind": "inherited selected original reading",
+      "depth": "Via full D282 construction, not a new full-paper read",
+      "role": "Separate implicit-gradient boundary and memory qualification"
+    }
+  ],
+  "actions": {
+    "new_documents": 2,
+    "source_edits": 0,
+    "source_imports": 0,
+    "Python_AST": 0,
+    "compile": 0,
+    "tests": 0,
+    "fits": 0,
+    "scientific_data_reads": 0,
+    "weights": 0,
+    "WSI": 0,
+    "CUDA": 0,
+    "server_probes_connections": 0,
+    "credentials": 0,
+    "installs": 0,
+    "downloaded_paper_files": 0,
+    "Git": 0,
+    "canonical_or_common_index_edits": 0,
+    "global_memory_writes": 0,
+    "app_chats": 0,
+    "subagents_spawned": 0,
+    "primary_web_reads": true,
+    "registered_internal_messages": true,
+    "memory_use": "Historical model/routing preference only, verified against live policy",
+    "document_hashing_and_JSON_verification": "Metadata only, not a mathematical or scientific test"
+  },
+  "release": {
+    "scientific_queue": [],
+    "local_validation": "D285 conditionally authorized AFTER maturation and a new finite protocol; none executed by this worker",
+    "server": "OFFLINE_NO_PROBES_CREDENTIALS_OR_JOB",
+    "final_mainline_selected": false,
+    "scientific_efficacy": false,
+    "clinical_utility": false,
+    "next": "Root inspect complete model plus coldprep/resource integration; register NEW implementation scope; only necessary constructed changed-contract checks; then one finite grouped real minimum locally if feasible, otherwise concrete server request"
+  }
+}

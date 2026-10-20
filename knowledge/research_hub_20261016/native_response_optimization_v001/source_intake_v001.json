@@ -1,0 +1,369 @@
+{
+  "schema": "virtualst.optimized.source_intake.v001",
+  "recorded_utc": "2026-10-20T14:22:01.108413+00:00",
+  "status": "COMPLETE_CONSTRUCTED_COMPUTATIONAL_COVERAGE_NOT_SCIENCE",
+  "production_files": 11,
+  "test_fixture_files": 6,
+  "source_and_tests": [
+    {
+      "path": "src/virtualst/native_response_optimized_v001/__init__.py",
+      "bytes": 725,
+      "sha256": "f2aca8f130535bd0d21c1a0fadf2dc5ffd6a9e824960782e5416cb5e4fe48642"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/adapters.py",
+      "bytes": 12724,
+      "sha256": "8b1d7599f287000f24b95db4da90c75b52ddfd163b03d4c8991c51f4bff8ff09"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/contracts.py",
+      "bytes": 4870,
+      "sha256": "e16b6e6cabfeb025e41ca496eb335fabbe89cb9a989df36ad2b84358cfb42321"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/imaging.py",
+      "bytes": 30717,
+      "sha256": "362db57fd14c0b5714070554f938bc78e0952d0c7226f9390acab14ccebe6012"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/learning.py",
+      "bytes": 26813,
+      "sha256": "253397dc17632c65cdc36d80627b93eb8da1ba4049a605ebb7519125e5d78822"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/model.py",
+      "bytes": 35792,
+      "sha256": "48470e7a42b45cb714c6d8ef517d3f66facf94434a59a62bc4631d308b64b442"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/operator.py",
+      "bytes": 15385,
+      "sha256": "2a303f730c485385938b8d6027b2aff6ee21da1bfa8546d1e824e2633b13971e"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/persistence.py",
+      "bytes": 25392,
+      "sha256": "f3c1b4f13d9f7f6816064a8f0af4dcbcb24f8410a58e57ea75895851e26187cd"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/preparation.py",
+      "bytes": 26178,
+      "sha256": "9c230455c8fa3c9a6a47b82b9455f75294a3d3f91478e831d5885fc4dac9b003"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/source.py",
+      "bytes": 28613,
+      "sha256": "8ccde035682db099a59c8a01881fc1fcb64380f97f3b45b77cca7afeeec6ea0e"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/study.py",
+      "bytes": 20265,
+      "sha256": "e23cdd10e42cb1feab642e3dd83177574c934d753a7d7ca1a3129d265459373c"
+    },
+    {
+      "path": "tests/native_response_optimized_v001/_fixtures.py",
+      "bytes": 3797,
+      "sha256": "760421c191c96e032f60ae8b4d0a7f2117cd2ddc9a1628d81be49c782e2164fe"
+    },
+    {
+      "path": "tests/native_response_optimized_v001/test_learning_study.py",
+      "bytes": 12038,
+      "sha256": "245185ea051b0ada8399f543e6a19fe3b5eb65cfebebc5c1de3031af60451be6"
+    },
+    {
+      "path": "tests/native_response_optimized_v001/test_model_preparation.py",
+      "bytes": 14169,
+      "sha256": "622a6cb0d1d1f08788b70b1aeb33961195d5c07b8923054013973218547d2775"
+    },
+    {
+      "path": "tests/native_response_optimized_v001/test_operator_persistence.py",
+      "bytes": 24160,
+      "sha256": "ad043d3240fa0bb4e67a5e07741673a70974c0fceac130dabd748ff6cc5ca93b"
+    },
+    {
+      "path": "tests/native_response_optimized_v001/test_review_regressions.py",
+      "bytes": 6350,
+      "sha256": "4064c835b18686a486d1644f12b36d35d6d35d5d1168cb9d247476b73116a325"
+    },
+    {
+      "path": "tests/native_response_optimized_v001/test_source_image.py",
+      "bytes": 13714,
+      "sha256": "6a0dfb2036ef7e6d0c345945bf02a06a5bb7da62374d1d08be3c326feb66216d"
+    }
+  ],
+  "source_closure": [
+    {
+      "path": "src/virtualst/__init__.py",
+      "bytes": 83,
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/__init__.py",
+      "bytes": 80,
+      "sha256": "e5d79315ff987d1db94dcfec61b02b05f315a2d11c8883a9e4b306570b986a95"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/loader.py",
+      "bytes": 8252,
+      "sha256": "81363eb962f9053ca91bd5a930135ed25932c2c99b27e00f1d591d78bf270b50"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/__init__.py",
+      "bytes": 725,
+      "sha256": "f2aca8f130535bd0d21c1a0fadf2dc5ffd6a9e824960782e5416cb5e4fe48642"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/adapters.py",
+      "bytes": 12724,
+      "sha256": "8b1d7599f287000f24b95db4da90c75b52ddfd163b03d4c8991c51f4bff8ff09"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/contracts.py",
+      "bytes": 4870,
+      "sha256": "e16b6e6cabfeb025e41ca496eb335fabbe89cb9a989df36ad2b84358cfb42321"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/imaging.py",
+      "bytes": 30717,
+      "sha256": "362db57fd14c0b5714070554f938bc78e0952d0c7226f9390acab14ccebe6012"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/learning.py",
+      "bytes": 26813,
+      "sha256": "253397dc17632c65cdc36d80627b93eb8da1ba4049a605ebb7519125e5d78822"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/model.py",
+      "bytes": 35792,
+      "sha256": "48470e7a42b45cb714c6d8ef517d3f66facf94434a59a62bc4631d308b64b442"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/operator.py",
+      "bytes": 15385,
+      "sha256": "2a303f730c485385938b8d6027b2aff6ee21da1bfa8546d1e824e2633b13971e"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/persistence.py",
+      "bytes": 25392,
+      "sha256": "f3c1b4f13d9f7f6816064a8f0af4dcbcb24f8410a58e57ea75895851e26187cd"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/preparation.py",
+      "bytes": 26178,
+      "sha256": "9c230455c8fa3c9a6a47b82b9455f75294a3d3f91478e831d5885fc4dac9b003"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/source.py",
+      "bytes": 28613,
+      "sha256": "8ccde035682db099a59c8a01881fc1fcb64380f97f3b45b77cca7afeeec6ea0e"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/study.py",
+      "bytes": 20265,
+      "sha256": "e23cdd10e42cb1feab642e3dd83177574c934d753a7d7ca1a3129d265459373c"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/__init__.py",
+      "bytes": 87,
+      "sha256": "4f947b10e0d363a6a2be6115739010e27e4b45840d4e3a04e1b037d3a646e913"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/operator.py",
+      "bytes": 7467,
+      "sha256": "261ef58f24dd669c4d1635b63a09097249f46a537f23a6f3348e6d925f4f43ab"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/solver.py",
+      "bytes": 24938,
+      "sha256": "3c3bf30db1104a3b07e5ef6cf650eb371acc3bf0caf7133b35f77ee2f788f02c"
+    }
+  ],
+  "distinct_constructed_contracts": 47,
+  "coverage_recipe": {
+    "initial_source_image_17": "Reused passing checks under unchanged exercised Tensor/source/image behavior; type/guard changes identified",
+    "affected02": "25PASS of26; complete gradient/mixed optimizer/rollback and first genuine fourfit workflow",
+    "affected04": "1PASS test-only scalar array fixture repair",
+    "review05": "4NEW review regressions PASS",
+    "workflow06": "1 affected complete fourfit workflow rerun PASS after final guards/accounting repairs",
+    "qualification": "47 distinct consolidated contracts, not47 final-suite executions; exact source snapshots retained per run"
+  },
+  "execution_reports": {
+    "integrated01": {
+      "path": "work/research_hub_20261016/native_response_optimized_v001/integrated01/report.json",
+      "bytes": 56736,
+      "sha256": "c79c35cd72e5fc57dbb6374fa123f30c2366f072e848493f065f37cb3bef0ebd"
+    },
+    "affected02": {
+      "path": "work/research_hub_20261016/native_response_optimized_v001/affected02/report.json",
+      "bytes": 19584,
+      "sha256": "37aa20c23090b9a404d16f370f01108186a65dfd35d041e7b989eb17b38874b1"
+    },
+    "affected03": {
+      "path": "work/research_hub_20261016/native_response_optimized_v001/affected03/report.json",
+      "bytes": 7574,
+      "sha256": "55f0a7fa446421b31ae5983a01a6ff84db1b9f571b62f79595cd2973ea05fea8"
+    },
+    "affected04": {
+      "path": "work/research_hub_20261016/native_response_optimized_v001/affected04/report.json",
+      "bytes": 7260,
+      "sha256": "0859fc9573648b092fd7426dcf29ff727e04e13f2f9650779fdb76c1069f5a37"
+    },
+    "review05": {
+      "path": "work/research_hub_20261016/native_response_optimized_v001/review05/report.json",
+      "bytes": 8974,
+      "sha256": "df83229677daa47df7d999203af0e49ed759e645ebf62aed42cd33cf26eaa0bc"
+    },
+    "workflow06": {
+      "path": "work/research_hub_20261016/native_response_optimized_v001/workflow06/report.json",
+      "bytes": 7669,
+      "sha256": "3bdf46464bffdd1bf041fa07e84d6732f827eeb87ec732ad6ddae15d04402993"
+    }
+  },
+  "first_failures": {
+    "integrated01": {
+      "method_entries": 43,
+      "passed_methods": 28,
+      "error_records": 18,
+      "causes": [
+        "CPU component Tensor versus string-label seam",
+        "nn.Parameter rejected by raw coefficient validator"
+      ]
+    },
+    "affected02": "25PASS/one scalar-forgery fixture error",
+    "affected03": "Wrong test method name; loader error, zero method bodies",
+    "fixes": [
+      "Own graph admits CPUint64 components explicitly",
+      "Own validators admit nn.Parameter without weakening original Tensor path",
+      "Test-only np.asarray scalar canonicalization"
+    ]
+  },
+  "independent_review": {
+    "complete": true,
+    "reviewers_stopped": true,
+    "findings_closed": [
+      "Exact HCase-to-bank original identity before descriptor access",
+      "ECO edge allocation guard and adaptive preallocation bound",
+      "One shared source/assay/study ledger, separately identified intake snapshot",
+      "Fit report persistence+post-write deadline before returned count",
+      "Independent failure marker after rename failure"
+    ]
+  },
+  "constructed_fit_accounting": {
+    "function_entries": 15,
+    "complete_returned": 10,
+    "incomplete": 5,
+    "fit_stage_commits": 30,
+    "extra_optimizer_work": "Two explicit dense/replay AdamW reference proposals and one deliberate late-failure rollback transaction are separate from fit-stage commits; opaque kernel internals not exhaustively counted",
+    "scientific_fits": 0
+  },
+  "final_workflow": {
+    "arms": 4,
+    "held_predictions": 8,
+    "once_truth_reads": 2,
+    "factory_calls": {
+      "attempted": 5,
+      "returned": 5
+    },
+    "fresh_process_saved_only_rescore": true,
+    "newH_subset_after_complete_solve": true,
+    "assay_accounting_present": true,
+    "resource_peak_measured": false
+  },
+  "frozen_authority_checks": [
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_query_v001/source_intake_v001.json",
+        "bytes": 6871,
+        "sha256": "25c1dc7eaba0ad214ba4c86117bd2d578ed45c329de0a002986fb9d54bf153bf"
+      },
+      "matched_entries": 14
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_relation_v001/source_intake_v001.json",
+        "bytes": 6928,
+        "sha256": "61c90a2e696b74f53e35b72478a70443e919d5c670e116fd09f680ecb5bb2182"
+      },
+      "matched_entries": 22
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_relation_v002/source_intake_v001.json",
+        "bytes": 15328,
+        "sha256": "8001351946d4de683b305fd654c47f9b72fcc01b5c2670536daa782f0eb8056b"
+      },
+      "matched_entries": 31
+    },
+    {
+      "authority": {
+        "path": "work/research_hub_20261016/native_transfer_server_v001/run01/prepared_card.json",
+        "bytes": 61079,
+        "sha256": "72eb3454eacd4172545c474f3457de45f440b2ce11871d99ca717535146dd3e5"
+      },
+      "matched_entries": 245
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_envelope_v001/source_intake_v001.json",
+        "bytes": 23751,
+        "sha256": "38d0f4bcb09b9169ac0b2c574a0fa7e28a65df858867d5e1cc3e1862f85c4629"
+      },
+      "matched_entries": 46
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_joint_operator_v001/source_intake_v001.json",
+        "bytes": 32168,
+        "sha256": "7132b13df86a292d4e56aa1b6a66e5bce4a8975112ae3184f8f5e263996fcc52"
+      },
+      "matched_entries": 51
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_joint_controls_v001/source_intake_v001.json",
+        "bytes": 167116,
+        "sha256": "cdee37f3180f7802741f94d52b8711f2b2ae9e0b5680a0068b28fd4dece15c7b"
+      },
+      "matched_entries": 50
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_response_v001/source_intake_v001.json",
+        "bytes": 42249,
+        "sha256": "748f10fa1b708b8a0694364b829ed6e86a519713aa3aacfbe5992ef8968230c0"
+      },
+      "matched_entries": 38
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_response_study_v001/source_intake_v001.json",
+        "bytes": 371326,
+        "sha256": "85e4f0b87fd61c10c3865148886c02ccefe7d770c0f5ac095cc1bc5c0959e1cc"
+      },
+      "matched_entries": 73
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_response_stream_v001/source_intake_v001.json",
+        "bytes": 29263,
+        "sha256": "6a3fb2d00c9bf20156d5f289d5f052de095400a412df6878d27fa9dc4ea07cb8"
+      },
+      "matched_entries": 54
+    }
+  ],
+  "frozen_authority_entries": 624,
+  "all_writers_stopped": true,
+  "scientific_gain": false,
+  "clinical_readiness": false,
+  "independent_confirmation": false,
+  "final_mainline_selected": false,
+  "limits": [
+    "Constructed CPU8dim image only; no real encoder/weight/data/CUDA or WSI execution yet",
+    "Finite F graph remains iteration dependent",
+    "JPEG RGB decode resident and ECO edge features admitted resident",
+    "Actual raw24+weight/runtime hashes verified separately; throughput/peak still unmeasured",
+    "Patient/source/capture/QC/pretraining unknowns retained",
+    "Old69/52/57 and three irrecoverable report losses remain frozen"
+  ],
+  "next": "Prospective local H-only resource profile; then one NEW finite grouped adaptive actual protocol if feasible. ServerOFFLINE/no probes/connection/credentials."
+}

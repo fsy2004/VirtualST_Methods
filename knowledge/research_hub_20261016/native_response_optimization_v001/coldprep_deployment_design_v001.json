@@ -1,0 +1,614 @@
+{
+  "schema": "virtualst.native_response_optimization.coldprep_deployment_design.v001",
+  "decision": "D285",
+  "recorded_date": "2026-10-20",
+  "status": "COMPLETE_SOURCE_DESIGN_ONLY_UNIMPLEMENTED_UNEXECUTED_UNMEASURED",
+  "owner": {
+    "task": "/root/response_coldprep_design",
+    "hub": "01a15477-32e0-7ad2-b644-bc55f90c5ee0",
+    "requested_route": "gpt-6.1-sol/ultra",
+    "fallback": false,
+    "runtime_identity_attested": false
+  },
+  "purpose": "Complete stable source-session, original-assay cold preparation and own H-only deployment seams while ROOT matures the optimized own-family model.",
+  "owns": [
+    "knowledge/research_hub_20261016/native_response_optimization_v001/coldprep_deployment_design_v001.md",
+    "knowledge/research_hub_20261016/native_response_optimization_v001/coldprep_deployment_design_v001.json"
+  ],
+  "scope": {
+    "allowed": [
+      "Read-only source/document byte inspection",
+      "Static file length/SHA256",
+      "Two NEW design documents"
+    ],
+    "not_performed": [
+      "imports",
+      "AST",
+      "compile",
+      "tests",
+      "fits",
+      "numeric scientific data reads",
+      "weight reads",
+      "server probes or connections",
+      "credential reads",
+      "Git",
+      "canonical/index edits",
+      "agent/chat creation or messaging outside collaboration",
+      "global memory"
+    ],
+    "scientific_queue": [],
+    "server": "OFFLINE_NO_PROBES_CONNECTIONS_CREDENTIALS",
+    "scientific_claim": "NONE",
+    "implementation_started": false,
+    "final_mainline_selected": false
+  },
+  "reuse": {
+    "D282": "Whole-slide construction section 8 complete prep/teacher/initializer/C/export and sections 7/9 lease/resources; finite F vs I remains explicit.",
+    "D284": "52 distinct constructed contracts historical same-source evidence; original interrupted/fixture failure preserved; original assay/cold prep resident.",
+    "prior_deployment": "Own schema/pure preflight/exact selected restore reused; historical proposed weights corrected to actual image_views finite recipe.",
+    "skills": [
+      {
+        "path": "C:/Users/fsy/.agents/skills/scientific-brainstorming/SKILL.md",
+        "use": "Method-first state/lifecycle and complete training/deployment construction"
+      },
+      {
+        "path": "C:/Users/fsy/.agents/skills/engineering-workflow/SKILL.md",
+        "use": "Stage-aware source/interface construction"
+      },
+      {
+        "path": "C:/Users/fsy/.agents/skills/codebase-design/SKILL.md",
+        "use": "Small deep module Interface and real adapter seam"
+      }
+    ]
+  },
+  "source_obstacles": [
+    {
+      "id": "O1",
+      "source": "response_v002/contracts.py ResponseTrainingCase",
+      "fact": "Whole counts/mask clone and full validation/hash",
+      "repair": "NEW original-assay bounded reader, separate FitCaseBinding"
+    },
+    {
+      "id": "O2",
+      "source": "response_v002/preprocessing.py; native_relation_v001/preprocessing.py",
+      "fact": "Full union/panel alignment and patient cat retained",
+      "repair": "Patient-gene statistics and three-pass bounded finite-axis recipe"
+    },
+    {
+      "id": "O3",
+      "source": "response_v002/observations.py",
+      "fact": "Exact old slide and all local/context tokens/descriptors",
+      "repair": "Distinct frozen reference chunk, descriptors on disk, inventory passes"
+    },
+    {
+      "id": "O4",
+      "source": "stream_v001/contracts.py",
+      "fact": "PreparedSlide.from_slide still needs resident old slide; StreamTrainingCase owns whole target",
+      "repair": "NEW HCaseManifest/PreparedHCase/AssayManifest identities"
+    },
+    {
+      "id": "O5",
+      "source": "stream_v001/learning.py",
+      "fact": "Exact model/case/preparation types and old tensor ancestry",
+      "repair": "NEW model-owned execution adapter; no fake old objects"
+    },
+    {
+      "id": "O6",
+      "source": "stream_v001/prefix.py",
+      "fact": "CPU-only live source/encoder binding, no restore",
+      "repair": "Explicit NEW execution/role/lease/restoration contract"
+    },
+    {
+      "id": "O7",
+      "source": "response_v002/model.py _context",
+      "fact": "Strong ownership of slide, observation, graph and input cache",
+      "repair": "Predictor retains compact handles/state only"
+    },
+    {
+      "id": "O8",
+      "source": "image_views.py make_h_only_views; stream_v001/regions.py",
+      "fact": "Full RGB hashes inside each render plus outer repeated hashes",
+      "repair": "NEW pass-leased numeric renderer wrapper; keep old guards unchanged"
+    },
+    {
+      "id": "O9",
+      "source": "response_v002/persistence.py",
+      "fact": "Old exact preparation/deployment schema with in-memory NPZ/arrays",
+      "repair": "NEW incremental NPY member inventory and bounded pure preflight before factory"
+    }
+  ],
+  "root_relayed_proposed_model": {
+    "evidence": "Parent collaboration message during this task; not independently inspected accepted source and not settled implementation.",
+    "warm_baseline": "Fixed warm-direct baseline with PRIVATE frozen selected tail and head identity",
+    "coordinates": "Residual-task initialization, then learned Stiefel frame; final V is learned model state, not immutable preprocessing.V",
+    "response_normalization": "Single differentiable B-global statistic; complete-B snapshot prepass and ONE summed global-normalization VJP; exact critical derivation pending",
+    "nuisance": "Complete-case unit-norm columns under NEW declared recipe, not old constant/stain scaling",
+    "deployment": "Final B-normalization scalar bound final theta_B/full B ancestry/preparation; learned V/frozen warm baseline exported; query/C/held never refits normalizer",
+    "unsettled_dependency": "ROOT critical model recipe, dimensions, normalization derivative and complete phase schedule must settle before source implementation"
+  },
+  "local_feasibility_routing": {
+    "source": "Parent-supplied current metadata only; worker did not open data/weights or run hardware.",
+    "reported_hardware": "RTX4060 Laptop 8GiB/about7.2GiBfree; RAM15.7GiB/about4.76GiBfree",
+    "reported_assets": "Local Kaiko ViTB16 checkpoint343MB, timm1.0.30 isolated runtime, all8HER2ST JPEG/count/selection inputs",
+    "inference": "Local full path should be considered first under admitted prospective budgets; no measured fit feasibility or default server need.",
+    "server_action": false
+  },
+  "interface": {
+    "namespace_status": "PROPOSED_NEW_NOT_AVAILABLE",
+    "external": [
+      "admit_sources(H_cases,fit_cases,source_plan,limits,ledger)->SourceSession",
+      "prepare_native(session,B_case_ids,preparation_recipe,reference_factory,directory,deadline)->PreparationCapsule",
+      "prepare_H(session,H_case_id,capsule,reference_factory,directory,deadline)->PreparedHCase",
+      "fit_native(session,capsule,B_case_ids,C_case_ids,model_recipe,execution_plan,directory,factory,deadline)->CompleteFit|IncompleteFit",
+      "save_h_only(predictor,directory,deadline)->DeploymentReceipt",
+      "preflight_h_only(directory,limits,current_source_pins)->CheckedDeployment",
+      "load_h_only(checked,factory,execution_plan,deadline)->SourcePredictor",
+      "predict_native(predictor,session,H_case_id,request,sink,directory,deadline)->PredictionSeal"
+    ],
+    "readers": [
+      "read_assay(case_id,row_start,row_stop,original_col_start,original_col_stop,lease)->AssayBlock",
+      "read_views(H_case_id,row_start,row_stop,lease)->NativeHOnlyBatch",
+      "read_geometry(H_case_id,row_start,row_stop,lease)->GeometryBlock"
+    ],
+    "no_retention": "SourceSession owns bounded reader handles/immutable manifests, no resident old slide/whole assays/backbones except explicitly declared resident adapter.",
+    "schemas": {
+      "HCaseManifest": {
+        "schema": "virtualst.native_response_source.h_case.v001",
+        "keys": [
+          "schema",
+          "case_id",
+          "model_patient_id",
+          "reported_patient_id",
+          "source_id",
+          "alias_ids",
+          "support_ids",
+          "image",
+          "geometry",
+          "input_recipe",
+          "identity"
+        ],
+        "image_keys": [
+          "source_identity",
+          "format_recipe",
+          "snapshot",
+          "dimensions",
+          "rgb_convention",
+          "coordinate_transform",
+          "storage",
+          "capabilities"
+        ],
+        "geometry_keys": [
+          "centers",
+          "component_ids",
+          "coordinate_recipe",
+          "support_order_identity",
+          "identity"
+        ],
+        "no_assay_payload": true
+      },
+      "FitCaseBinding": {
+        "keys": [
+          "schema",
+          "H_case_identity",
+          "case_id",
+          "model_patient_id",
+          "assay_manifest_identity",
+          "original_support_order_identity",
+          "role",
+          "identity"
+        ],
+        "join": "Exact original support axis/order and case/patient; not row count only"
+      },
+      "AssayManifest": {
+        "axes": "Ordered ORIGINAL gene_ids/support_ids",
+        "values": "float64 native integer captured counts at observed entries, bool mask, NaN iff unobserved; zero can be observed",
+        "adapters": [
+          "bounded physical counts/mask tiles",
+          "bounded original NPY row-range reader",
+          "explicit format-specific bounded conversion with original raw provenance"
+        ],
+        "not_sufficient": "Full np.load or full materialization behind a slicing method; mmap alone is not an RSS/page-cache bound"
+      },
+      "PreparationCapsule": {
+        "schema": "virtualst.native_response_source.preparation.v001",
+        "keys": [
+          "schema",
+          "preparation_recipe",
+          "dimension_spec",
+          "input_recipe",
+          "B_roster",
+          "original_inputs",
+          "panel",
+          "count_statistics",
+          "coordinates",
+          "observations",
+          "reference",
+          "arrays",
+          "work",
+          "source_pins",
+          "identity"
+        ],
+        "coordinate_roles": [
+          "initialization_only",
+          "frozen_predictor_state"
+        ],
+        "learned_frame": "Final learned V lives in parameter_spec/numeric_members, never confused with initial capsule frame"
+      },
+      "Deployment": {
+        "schema": "virtualst.native_response_source.h_only.v001",
+        "keys": [
+          "schema",
+          "model_recipe",
+          "preparation",
+          "parameter_spec",
+          "execution_semantics",
+          "fit_ancestry",
+          "calibration",
+          "source_pins",
+          "numeric_members",
+          "identity"
+        ],
+        "normalizer_binding_keys": [
+          "recipe",
+          "value_spec",
+          "final_parameter_identity",
+          "B_ancestry_identity",
+          "preparation_identity",
+          "complete_pass_receipt_identity"
+        ],
+        "numeric_layout": "Incremental exact bounded little-endian NPY members, optional declared row shards/exact cover, metadata completion last",
+        "forbidden": [
+          "pickle",
+          "arbitrary executable class/import names",
+          "optimizer",
+          "RNG",
+          "teacher",
+          "raw targets",
+          "query images",
+          "prefix caches"
+        ],
+        "preflight_order": "ALL metadata/source/shape/domain/hash/numeric/ancestry/identity checks before ANY factory; CheckedDeployment lease rechecked before load.",
+        "restore": "Declared base construction/fingerprint first; selected-only restore before selected leases; NEW model heads/state; no whole frozen-base rewrite"
+      }
+    }
+  },
+  "compatibility_routes": {
+    "RESIDENT_V002": "Actual validated old types/schema/entrypoints unchanged. Resident input bytes/repeated old guards disclosed; no assay streaming claim.",
+    "SOURCE_CAPSULE_V001": "NEW source/capsule/predictor/schema and execution route. No subclass, __new__, monkeypatch, fake slide hash, forged prefix owner or old-validator weakening.",
+    "comparison": "Same-values resident adapter under NEW interface is a real oracle, not old-object identity."
+  },
+  "lease": {
+    "admission": "Bound manifests/headers/axes/byte products/alias graph; original source full hashes and base identity once at declared boundaries.",
+    "block": "Bounds/axis/slice/leaf hash/cheap live versions/flags only; no whole source hash or selected_state_dict clone per block.",
+    "immutable": "Use actual snapshot capability/token; read-only flag or mtime is not an immutable snapshot.",
+    "mutable": "Initial full content roots + per-used-block root checks + end full hashes before transaction commit.",
+    "parameter_snapshot": "First/replay use same theta; proposal verification binds new theta. Selected adaptive state changes only between transactions.",
+    "failure": "Invalidate derived artifacts; preserve original exception/partial work; roll back enclosing optimizer/output transaction, no hidden retry.",
+    "scope": "Cooperative integrity contract, not a malicious-Python sandbox/authenticity signature."
+  },
+  "finite_v002_compatibility_recipe": {
+    "role": "BASELINE_ONLY; not a freeze of the optimized model",
+    "count_statistics": {
+      "eligibility": "n_pg>0 for every B patient, all original cases pooled within patient",
+      "ranking": "descending mean_patient(sum_observed(Y/n_pg)), lexical gene ID ties",
+      "panel_set_override": "Own cohort ranking inside requested common set; save permutation to original B order",
+      "D_p": "all observed selected-panel entries across every case of patient",
+      "constant": "[sum_p sum_i M*Y/D_p]/[sum_p n_pg/D_p]",
+      "scale": "c_B=sqrt(max(1,sum_p sum_ig M*(Y/sqrt(D_p)/sqrt(P))^2))",
+      "reduction": "Determine denominators first; source pre-scaling before reduction, avoid overflow-prone unbounded sumY/sumY2 rewrite",
+      "passes": "Original validity/count pass; denominator-scaled gene-mean pass; panel-mask D_p pass; scaled panel-stat pass. Reuse only verified sufficient statistics."
+    },
+    "axes": {
+      "initialization": "Private CPU seed -> randn[G,K] -> reduced QR -> largest absolute loading positive",
+      "ridge": "axis_ridge*D_p/N_patient",
+      "empty_rows": "Still one ridge solve per row, matching source _axis_fit",
+      "per_step_passes": [
+        "V_old row Gram/RHS and solve, save Z[N,K] shards",
+        "V_old residual gradient/curvature",
+        "V_new objective with SAVED old-solve Z"
+      ],
+      "step": "1/(1+2*mean_patient(||Z||^2/D_p))",
+      "row_solve_count": "axis_steps*sum_B N_s",
+      "QR_count": "axis_steps+1",
+      "forbidden": "Recompute Z for new-V objective or concatenate cases into one response nuisance system"
+    },
+    "observations": {
+      "recipe": "Actual source weighted mean/std + frozen prefix context CLS + RGB means + geometry; D=3e+8 only for finite-v002",
+      "reference": "eval/adapt_late=False/all frozen; reference selected state set before lease",
+      "role_separation": "Own reference local197/context197 chunk, frozen local block11/norm; release after descriptor shard; separate adaptive prefix construction",
+      "patient_weights": "1/(P*N_patient), H support counts only, no assay mask",
+      "stats": "Mean pass then centered population-variance pass; sqrt/clamp1e-6",
+      "random_stream": "Projection randn/signed QR then original torch.multinomial over complete weight vector; 8*N vector charged",
+      "inventory": "Farthest-first with original global first-index ties; each kmeans step assignment/update then fresh objective pass; retain empty centers",
+      "actual_view_weights": "clipped patch intersection/clipped bag area, sum approximately1/no postnormalization; positions2*(index+.5)/14-1"
+    },
+    "teacher": {
+      "snapshot": "Frozen warm-direct parameters/private image snapshot",
+      "passes": "First observed scaled residual means over complete patient; second centered row Gram/RHS/head traversal",
+      "ridge": "constant axis_ridge, not axis_ridge*D_p/N_patient",
+      "empty_rows": "Zero teacher row; skip solve",
+      "storage": "Z[N,K] shards, no mandatory direct/target NG"
+    },
+    "phases": [
+      "cold preparation",
+      "warmup",
+      "residual teacher",
+      "response initializer",
+      "native joint",
+      "B finalize",
+      "all-C H seal",
+      "C scalar saved-risk rechecks",
+      "save/preflight",
+      "fresh H complete prediction"
+    ],
+    "initializer": "e'Qe/(P*N_patient*m)+source self/edge penalty; image/direct not optimizer members, lambda grad None; exact stage reset/membership.",
+    "joint": "Complete patient denominators, whole-case global graph/inventory; same snapshot/replay; one B update+full proposal verification.",
+    "C": "Seal ALL C H d/f before C target arithmetic; compute usable patients/a/b, clip scalar or0, original up-to33 halving-to-zero saved arithmetic checks.",
+    "controls": "Independent fullF/sameB direct/eco weights/transforms/optimizers; fullF uses B+C and original B panel SET then maps order. Eco cannot route to inverse/direct.",
+    "subset": "Only output subset after complete inventory/response solve."
+  },
+  "execution": {
+    "first_recipe": "CPU64_HEAD_SOLVER__GPU32_IMAGE_v001 proposed NEW cross-device recipe; CPU-only separately selected, no silent fallback",
+    "transfer": "Bounded GPU32 image/prefix/tail, CPU64 pooled features/heads/solver; explicit transfer synchronization and cast VJP",
+    "first_residency": "SERIAL_DISTINCT_ROLE_INSTANCES; frozen reference descriptors completed/released before adaptive instance, later H reference rebuild work charged",
+    "optional_later": "FROZEN_SHARED_PREFIX_DISTINCT_TAILS with one explicit frozen foundation and separately owned role tails; NEW spec/lease/alias evidence required, not old-cache double-binding",
+    "factory_counters": [
+      "logical requests",
+      "attempts",
+      "returns",
+      "fresh loads",
+      "base hash bytes",
+      "parameter transfer bytes",
+      "live instance IDs",
+      "reuse lease entries",
+      "releases"
+    ],
+    "old_route_limit": "Existing stream PrefixStore CPU-only; existing v002 disallows shared reference/adaptive parameter storage"
+  },
+  "numerical_claims": {
+    "preserved": "Finite mathematical recipes/steps/seed stream/order/branch conventions when selecting FINITE_V002_COMPAT",
+    "not_claimed": [
+      "bit-exact blocked reductions",
+      "device equality",
+      "same ranking near ties",
+      "same center/QR/solver branch after changed arithmetic",
+      "scientific accuracy or clinical gain"
+    ],
+    "record": [
+      "backend/framework/dtypes",
+      "block traversal/reduction recipe",
+      "seeds",
+      "objectives/step sizes",
+      "discrete ranking/center/branch decisions",
+      "prospective same-value reference tolerances"
+    ],
+    "failure": "Nonfinite scaled terms/accumulators fail; no silent count clamp/ranking rounding/solver tolerance rescue"
+  },
+  "resources": {
+    "dimensions": "N,G_a,U,G,P,D,e,C,f,m,K,q,w derived configurable from exact model/preparation recipes",
+    "known_payloads": {
+      "assay_block": "9*B_s*B_g plus alignment/copy/index workspace",
+      "patient_gene_stats": "integer n_pg + scaled floating stats up to P*U, shardable",
+      "axis": "8*(B_s*K*K+B_s*K+B_s*B_g+G*K) live order plus8*N*K saved Z",
+      "descriptor": "8*N*D raw + optional8*N*f projected disk +8*N exact multinomial weight vector",
+      "prefix": "8*N*197*e local+context float32 disk +8*N*196 native weights +headers/manifests",
+      "prepared": "8*N*(f+C+3)+8*C summary, full geometry/IDs and40*E graph extra",
+      "teacher": "8*N*K saved plus8*P*G means, shardable",
+      "C_seals": "16*N_C*G",
+      "held_predictions": "8*N_held*G per arm",
+      "parameters": "ALL owned heads/coordinates/reference/baseline/adaptive selected tails/base lifetimes +grad/Adam/rollback/transient copies",
+      "response": "Full admitted finite F nonimage graph/blocks until ROOT changes recipe; no constant-memory total claim"
+    },
+    "counters": [
+      "attempted/returned/failed reads and bytes",
+      "physical amplification/decode",
+      "full/leaf hash calls/bytes",
+      "reference/adaptive prefix/tail/VJP",
+      "CPU-GPU transfer",
+      "stat/descriptor/inventory passes",
+      "QR/axis/teacher solves",
+      "graph candidate/edge",
+      "solver primal/adjoint/matvec/factor",
+      "optimizer attempt/return/commit/rollback",
+      "output/seal/export/preflight/reload",
+      "C saved risk"
+    ],
+    "unknown": [
+      "opaque decoder/factory/kernel partial work without receipt",
+      "allocator/driver/library workspace",
+      "page cache",
+      "Python container overhead",
+      "continuous process-tree peak"
+    ],
+    "enforcement": "Preallocate quota reservations, controlled cooperative deadlines, no preemption guarantee; logical payload bounds not RSS."
+  },
+  "deterministic_rules": [
+    "Select exact route/recipe/backend/residency policy before outcome; unsupported fails before factory.",
+    "Admit complete original rosters/axes/conservative grouping/global geometry/H recipe.",
+    "Derive block sizes from preregistered finite ordered candidates for same model/roster before arithmetic; record rejections.",
+    "No shrinking panel/rank/roster/steps/radius, no silent eco/direct/CPU/implicit fallback after failure.",
+    "If local complete plan admitted, local first. Otherwise concrete mature minimum discriminator with exact resources; ROI falsifier explicitly narrower.",
+    "Server need only after root reports exact task/data/source/budget/output/local insufficiency; no server action here.",
+    "On incomplete source/solve/replay/I-O/budget/deadline roll back provisional attempt and preserve actual partial work.",
+    "Complete predictor requires B phases+C recipe+export+preflight; scientific completion additionally all arm/case seals then once-only truth/saved rescore."
+  ],
+  "minimum_complete_slice": {
+    "semantic_dependency": "ROOT settles optimized model/normalization derivative/coordinate/nuisance/phase recipe before implementation.",
+    "behavior": "Bounded original-assay+completeH -> coldprep -> warmup -> teacher -> init -> joint -> Bfinalize -> allCseal/mix -> own incremental export -> pure preflight -> newH wholecase prediction sink.",
+    "real_adapter_minimum": "Physically bounded original assay reader + local JPEG/RGB recipe with honestly resident full decoder bytes; no WSI claim.",
+    "module_shape": [
+      "Preparation: sources/identities/leases/cold fit/prepared H",
+      "Predictor: model-owned phases/state/sink"
+    ],
+    "not_a_file_wishlist": true,
+    "reference": "Genuine same-values resident adapter plus physically bounded-source adapter, targeted original-axis/phase/rollback/export/subset obligations only.",
+    "no_execution_performed": true,
+    "explicit_extensions": [
+      "eco/fourarm if absent from minimal implementation",
+      "additional source-format ingestion",
+      "shared base/prefix codec",
+      "F versus new implicit contract",
+      "actual WSI"
+    ]
+  },
+  "static_input_pins": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 42033,
+      "sha256": "5edb0a8948f55742b184964f52c3298eeae89430079c86df8b5bfa7ced141438",
+      "read_scope": "Current D276/recovery/files rules and D280-D285; historical middle recovered in selected bounded sections. Whole-file hash does not assert every historical paragraph reread."
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 71863,
+      "sha256": "8f244bdb7e4ba837937172ec126704f76b496191c6f56667e5cf56355785d717",
+      "read_scope": "Lines 1-205 current L0/L1/L2, D281-D285 progression and relevant current-section search; historical closed plan retained, not reread as active."
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 1334,
+      "sha256": "c1f348d85531dc3c5f2520b5c60009085236953104550d8f253f3ad752c9095b",
+      "read_scope": "Full current D285 state."
+    },
+    {
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "bytes": 164353,
+      "sha256": "3a9200a509010ef30c415b53f5789df18d7f54c655976dcdacec308f11fe027f",
+      "read_scope": "Tail containing current D282/D284/D285 ownership and exact two-document task scope."
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_study_v001/fullslide_learning_construction_v001.md",
+      "bytes": 46154,
+      "sha256": "a1aa2e6f3907b4a86b705b5feb2d7ffae7c8a77fa2a4ee9610f88a36ff6d98de",
+      "read_scope": "FULL 696-line construction read in bounded sections; sections 7-10 reused rather than reinvented."
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_study_v001/fullslide_learning_construction_v001.json",
+      "bytes": 23305,
+      "sha256": "35a4b22d24493627912c9b0f54778291e1ab0996c4515633de242ee5e9b6f1f4",
+      "read_scope": "HASH_ONLY; detailed construction read in companion Markdown and root intake."
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_study_v001/fullslide_root_intake_v001.json",
+      "bytes": 9839,
+      "sha256": "76f3c1e6ed290f763733d00bba37770045a5aabae30427b6fcc378de988820af",
+      "read_scope": "FULL root intake and qualifications."
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_stream_v001/source_intake_v001.json",
+      "bytes": 29263,
+      "sha256": "6a3fb2d00c9bf20156d5f289d5f052de095400a412df6878d27fa9dc4ea07cb8",
+      "read_scope": "Read intake status, computational receipts, original failures, source closure, first-slice limits and next; terminal output truncated some inventory. No reexecution or independent rerun."
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_paradigm_v001/deployment_design_v001.md",
+      "bytes": 24077,
+      "sha256": "af86340a4cfe28b49136f3c444af79b1974dd30ea791264691df7d0fd9c1b577",
+      "read_scope": "Lines 1-230 prior own-schema/factory/production-H design; earlier proposed weights corrected against actual image_views source."
+    },
+    {
+      "path": "src/virtualst/native_response_v002/preprocessing.py",
+      "bytes": 21015,
+      "sha256": "8b1e7de1a26fdb4592f092d0602dee8d7a3b4591278aa03d38bc193172fc50df",
+      "read_scope": "_align, ResponsePreparation validation/state, _axis_fit, fit_preparation; bounded reads recovered core recipe; no execution."
+    },
+    {
+      "path": "src/virtualst/native_response_v002/observations.py",
+      "bytes": 19488,
+      "sha256": "88700f2bb8ddb88d70cdb7200c1aca3adc3f35963a356e87b6464a9b68a4c27f",
+      "read_scope": "FULL descriptor/reference flags/architecture/state/transform/finite inventory construction."
+    },
+    {
+      "path": "src/virtualst/native_response_v002/contracts.py",
+      "bytes": 11540,
+      "sha256": "117164757ee8d1c35b8b2ca8ed65baabb93cb202bf385557ca8dbede868f2f10",
+      "read_scope": "FULL source read including exact types and source_pins text; no AST/source_pins invocation."
+    },
+    {
+      "path": "src/virtualst/native_response_v002/persistence.py",
+      "bytes": 17783,
+      "sha256": "861dc8ed7ecf42981e98e9343db0a7eb26890564f3f5e5407460008983dff4ec",
+      "read_scope": "FULL source in bounded reads; pure preflight, numeric inventory, selected-only restore and factory order."
+    },
+    {
+      "path": "src/virtualst/native_response_v002/training.py",
+      "bytes": 19316,
+      "sha256": "5f26865d9afb2869e4827badcccc4728b4a998496accb7412e253a5cbc944387",
+      "read_scope": "FULL source; native patient risk, all phases, teacher/axis-ridge distinction, C seal/rechecks and failure accounting."
+    },
+    {
+      "path": "src/virtualst/native_response_v002/model.py",
+      "bytes": 23999,
+      "sha256": "d2433964513ea45039ea12d2c3fc52eef4db52dddd022a6510ed3cdd00368e38",
+      "read_scope": "FULL source across constructor and context/features/response/eco/forward/state; exact type and strong cache ownership."
+    },
+    {
+      "path": "src/virtualst/native_response_v002/geometry.py",
+      "bytes": 2993,
+      "sha256": "be8cc5ce28dc6caec8766cdb0d129729e8e6270eaa7e2c4790661bfb72009f11",
+      "read_scope": "FULL source; normalization/bin/neighbor order/candidate/edge work."
+    },
+    {
+      "path": "src/virtualst/native_response_stream_v001/regions.py",
+      "bytes": 18629,
+      "sha256": "f0ada07545018f6a70cf9eb8308340745f4cf34f088e5924424a5471ce5ad469",
+      "read_scope": "FULL source in bounded reads; resident source validation, owned chunks and repeated renderer/hash behavior."
+    },
+    {
+      "path": "src/virtualst/native_response_stream_v001/prefix.py",
+      "bytes": 28471,
+      "sha256": "62ab5b735b36fc44fb34765f315bd87c914cd785800dac4a908245ef8102bc45",
+      "read_scope": "Selected _encoder_check/_metadata/work planning, build, _live/validate/features/close; no disk-restoration claim."
+    },
+    {
+      "path": "src/virtualst/native_response_stream_v001/contracts.py",
+      "bytes": 10304,
+      "sha256": "ceb17d42406655967e415c129bd982d076f6c66d7421b50bb85fcca44be1543f",
+      "read_scope": "FULL PreparedSlide/StreamTrainingCase/denominator source."
+    },
+    {
+      "path": "src/virtualst/native_response_stream_v001/learning.py",
+      "bytes": 22053,
+      "sha256": "edeaa10363384b481265b86fc23e8216462049dae1d3d572f07a1e56f6cb79ee",
+      "read_scope": "Lines 1-180 plus function/source guards searches; first-pass/gene compression/ancestry; remaining transaction semantics via accepted intake and D282 construction."
+    },
+    {
+      "path": "src/virtualst/native_query_v001/contracts.py",
+      "bytes": 9299,
+      "sha256": "2485b83554674ccfff8af8de9c9fb82826d11aba457db565da9b9bd45f25523e",
+      "read_scope": "NativeHOnlyBatch/NativeTrainingCase/FittedPreprocessing/EncodedNative definitions."
+    },
+    {
+      "path": "src/virtualst/native_query_v001/encoder.py",
+      "bytes": 12773,
+      "sha256": "f8cb87fc59e6ab007b5917b364709492f1f1176c47365fb2d2d2e0d5f7741345",
+      "read_scope": "FULL native prefix owner/input/version flags, float32 boundary, selected restore and late replay."
+    },
+    {
+      "path": "src/virtualst/native_relation_v001/preprocessing.py",
+      "bytes": 8392,
+      "sha256": "3dac319fe5446f7ff8d4da9632ec9a7509cea63ed9a4c22296531ed50fd3c645",
+      "read_scope": "FULL patient-union panel/scaled means/q/globalY2 and original provenance recipe."
+    },
+    {
+      "path": "src/virtualst/native_paradigm_v001/image_views.py",
+      "bytes": 13816,
+      "sha256": "7f83ddbe110fc1ed90d251480cee0edefbadf7749db1046626480e392fe8f468",
+      "read_scope": "FULL numerical ROI/grid/render/weights and wrapper full-hash behavior; no renderer invocation."
+    }
+  ],
+  "terminal": {
+    "worker": "COMPLETE_SOURCE_DESIGN_ALLSTOP",
+    "writers_stopped": true,
+    "owned_writes": 2,
+    "source_changes": 0,
+    "test_runs": 0,
+    "fit_entries": 0,
+    "scientific_fits": 0,
+    "server_actions": 0,
+    "credentials_read": 0,
+    "git_actions": 0,
+    "canonical_edits": 0,
+    "global_memory_writes": 0
+  }
+}

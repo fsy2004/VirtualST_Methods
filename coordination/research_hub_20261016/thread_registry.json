@@ -535,24 +535,24 @@
     }
   },
   "central_hub": {
-    "thread_id": "01a15477-32e0-7ad2-b644-bc55f90c5ee0",
+    "thread_id": "01a15971-ff30-7f60-a008-d64932495b69",
     "host": "local",
     "scope_spec": "coordination/research_hub_20261016/HUB_BOOTSTRAP.md",
-    "canonical_ownership": "SOLE_CANONICAL_OWNER_V020_AFTER_D280_ACK",
-    "title": "VirtualST \u9879\u76ee\u4e2d\u67a2 V020\uff1a\u7ec4\u7ec7\u54cd\u5e94\u53cd\u6f14\u4e0e\u672c\u5730\u5b8c\u6574\u9a8c\u6536",
+    "canonical_ownership": "SOLE_CANONICAL_OWNER_V021_AFTER_D286_ACK",
+    "title": "VirtualST \u9879\u76ee\u4e2d\u67a2 V021\uff1a\u6b8b\u5dee\u539f\u751f\u6a21\u578b\u4e0e\u672c\u5730\u6700\u5c0f\u9a8c\u8bc1",
     "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_FINAL_IDENTITY_ACK",
-    "accepted_utc": "2026-10-19T22:08:15.600855+08:00",
+    "accepted_utc": "2026-10-20T13:20:01.992532+00:00",
     "decision": "D181",
-    "latest_decision": "D284",
-    "continuation_receipt": "manifests/continuation_20261019_hub_v019.json",
-    "predecessor_thread_id": "01a15407-2036-7621-8fe0-2f9586979a10",
+    "latest_decision": "D286",
+    "continuation_receipt": "manifests/continuation_20261020_hub_v020.json",
+    "predecessor_thread_id": "01a15477-32e0-7ad2-b644-bc55f90c5ee0",
     "predecessor_canonical_writes": "ALL_STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
     "actual_run_ownership": {
       "release": "manifests/query_pilot_development_20261017_release_v001.json",
       "output_dir": "work/method_construction_20261016/query_pilot_v001/actual_run01",
       "status": "NUMERICAL_COMPLETE_INDEPENDENTLY_VERIFIED_CLI_EXIT1_PRESERVED"
     },
-    "registered_utc": "2026-10-19T22:08:15.600855+08:00",
+    "registered_utc": "2026-10-20T13:20:01.992532+00:00",
     "actual_sampling_run_ownership": {
       "release": "manifests/query_sampling_development_20261017_release_v001.json",
       "config_sha256": "4ba3ed3265a68d712552d1b531e5e303edd7c4561b33dda8668bc05645fa6263",
@@ -914,6 +914,14 @@
       "successor_thread_id": "01a15477-32e0-7ad2-b644-bc55f90c5ee0",
       "receipt": "manifests/continuation_20261019_hub_v019.json",
       "registered_utc": "2026-10-19T22:08:15.600855+08:00"
+    },
+    {
+      "thread_id": "01a15477-32e0-7ad2-b644-bc55f90c5ee0",
+      "role": "CENTRAL_HUB_V020",
+      "status": "ALL_SHARED_INDEX_GIT_SERVER_SOURCE_STOPPED",
+      "successor_thread_id": "01a15971-ff30-7f60-a008-d64932495b69",
+      "receipt": "manifests/continuation_20261020_hub_v020.json",
+      "registered_utc": "2026-10-20T13:20:01.992532+00:00"
     }
   ],
   "continuing_user_authority_20261017": {
@@ -937,7 +945,7 @@
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST \u65b9\u6cd5\u7814\u7a76",
     "kind": "custom_sidebar_section",
-    "verified_items": 53,
+    "verified_items": 54,
     "saved_local_project_registered": false,
     "literature_v002_membership_verified": true,
     "hub_v003_membership_verified": true,
@@ -951,13 +959,14 @@
     "method_v012_membership_verified": true,
     "hub_v008_membership_verified": true,
     "hub_v009_membership_verified": true,
-    "item_count": 53,
+    "item_count": 54,
     "child_membership_verified": true,
-    "checked_utc": "2026-10-19T22:01:41.282459+08:00",
+    "checked_utc": "2026-10-20T13:14:21.254256+00:00",
     "hub_v016_membership_verified": true,
     "hub_v018_membership_verified": true,
     "hub_v019_membership_verified": true,
-    "hub_v020_membership_verified": true
+    "hub_v020_membership_verified": true,
+    "hub_v021_membership_verified": true
   },
   "literature_role_history": [
     {
@@ -1638,23 +1647,23 @@
   },
   "pending_hub_continuation": {
     "status": "TRANSFERRED_PREDECESSOR_FROZEN",
-    "event": "HUB_V019_20261019_OBSERVED_AUTOMATIC_COMPACTION",
-    "receipt": "manifests/continuation_20261019_hub_v019.json",
-    "predecessor_thread_id": "01a15407-2036-7621-8fe0-2f9586979a10",
-    "child_thread_id": "01a15477-32e0-7ad2-b644-bc55f90c5ee0",
+    "event": "HUB_V020_20261020_OBSERVED_AUTOMATIC_COMPACTION",
+    "receipt": "manifests/continuation_20261020_hub_v020.json",
+    "predecessor_thread_id": "01a15477-32e0-7ad2-b644-bc55f90c5ee0",
+    "child_thread_id": "01a15971-ff30-7f60-a008-d64932495b69",
     "root_create_calls": 1,
     "all_source_helpers_stopped": true,
-    "joint_project_review_due_after_ack": false,
-    "creation_confirmed_utc": "2026-10-19T22:01:41.282459+08:00",
-    "D246_creation_count_after": 9,
-    "registered_utc": "2026-10-19T22:08:15.600855+08:00",
+    "joint_project_review_due_after_ack": true,
+    "creation_confirmed_utc": "2026-10-20T13:14:21.254256+00:00",
+    "D246_creation_count_after": 10,
+    "registered_utc": "2026-10-20T13:20:01.992532+00:00",
     "readonly_ready_received": true,
     "readonly_ready": {
-      "path": "work/research_hub_20261016/hub019_child_readonly_READY.json",
-      "bytes": 146533,
-      "sha256": "057c0d9779c84cb45cab66ef36823b3389d577c28a5fe621629ed0a4cb732dba"
+      "path": "work/research_hub_20261016/hub020_child_readonly_READY.json",
+      "bytes": 20437,
+      "sha256": "c5d3da84cd6580006f1744bcd9a92b5b3384d842cd7ed56fca506b416dbdab10"
     },
-    "sidebar_items_verified": 53,
+    "sidebar_items_verified": 54,
     "sidebar_child_membership_verified": true
   },
   "method_role_history": [
@@ -2117,9 +2126,9 @@
   "sidebar": {
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST \u65b9\u6cd5\u7814\u7a76",
-    "item_count": 53,
+    "item_count": 54,
     "child_membership_verified": true,
-    "checked_utc": "2026-10-19T22:01:41.282459+08:00"
+    "checked_utc": "2026-10-20T13:14:21.254256+00:00"
   },
   "current_native_micro_v002": {
     "status": "COMPLETE_VERIFIED_TARGET_MET_DIRECTION_DISCUSSION",
@@ -2569,21 +2578,26 @@
     "source_intake": "knowledge/research_hub_20261016/native_relation_v002/source_intake_v001.json"
   },
   "joint_full_stack_review": {
-    "decision": "D263",
-    "plan_version": "11.0",
-    "intake": "knowledge/research_hub_20261016/project_reanchor_hub016_v001.md",
+    "decision": "D287",
+    "plan_version": "13.3",
+    "intake": "knowledge/research_hub_20261016/project_reanchor_hub021_v001.md",
     "pin": {
-      "path": "knowledge/research_hub_20261016/project_reanchor_hub016_v001.md",
-      "bytes": 10576,
-      "sha256": "7e318d8549b6f71ac07e66bee90743ac7b9000f5ea19c68e2df5116f7cc2c786"
+      "path": "knowledge/research_hub_20261016/project_reanchor_hub021_v001.md",
+      "bytes": 9141,
+      "sha256": "4824212473d41e7a605dab3af7ac9cac8a39ee9b761ee493415c81684cb0fd1f"
     },
-    "completed_utc": "2026-10-18T17:48:29.895853+08:00",
+    "completed_utc": "2026-10-20T13:30:02.822760+00:00",
     "coverage": [
-      "Bounded root+three independent actual-source coverage documented in intake",
-      "Code/math/literature/data-assay-patient/environment/outputs/roles/Git/navigation"
+      "actual code/interfaces",
+      "model mathematics/literature",
+      "source/assay/patients",
+      "environment/resources",
+      "outputs/negative provenance",
+      "roles/dependencies",
+      "live Git/private sync/navigation"
     ],
-    "changed_plan": "Complete D261 then finite-patient reference-use construction under D253; actual queue EMPTY",
-    "limits": "Not exhaustive historical line/paper rereading; no new science"
+    "changed_plan": "Implement coherent NEW optimized residual-native vertical path and independent controls, then grouped finite local real validation after maturation",
+    "limits": "Bounded actual-source review; no old scientific rerun or efficacy claim"
   },
   "hub016_review_delegates": {
     "requested_model": "gpt-6.1-sol",
@@ -3348,5 +3362,150 @@
     "source_intake": "knowledge/research_hub_20261016/native_response_stream_v001/source_intake_v001.json",
     "all_helpers_stopped": true,
     "distinct_contracts": 52
+  },
+  "D285_continuous_optimization": {
+    "owner": "01a15971-ff30-7f60-a008-d64932495b69",
+    "status": "INTERNAL_CONSTRUCTION_COMPLETE_SOURCE_UNWRITTEN_SUCCESSOR_AFTER_ACK",
+    "authority": "D285 / 2026-10-20T12:28:13.193121+00:00: latest direct user requires continuous optimization until a concrete minimum validation genuinely needs the rented server; use local validation if feasible, AFTER algorithm/paradigm/model maturation. Continue substantial own-family model/representation/learning construction, not engineering checks as a substitute. Critical new optimized response mechanism, routine cold-preparation/deployment design and local metadata/hardware feasibility are disjoint active scopes; no real-data/model run yet. No rented-server probes/connections/credentials. Existing source/results and adverse evidence frozen; local real validation is conditionally authorized after maturation and a NEW finite prospective protocol, not released now. Complete ordinary work without a new approval stage; final scientific mainline remains user-owned. If only server computation is feasible, prepare exact task/data/source/budget/output and report the concrete need before starting it.",
+    "delegates": [
+      {
+        "task": "/root/response_model_optimization",
+        "model": "gpt-6-astra",
+        "effort": "ultra",
+        "status": "COMPLETE_EXPLICIT_ALLSTOP_UNIMPLEMENTED",
+        "owns": [
+          "knowledge/research_hub_20261016/native_response_optimization_v001/model_construction_v001.md",
+          "knowledge/research_hub_20261016/native_response_optimization_v001/model_construction_v001.json"
+        ]
+      },
+      {
+        "task": "/root/response_coldprep_design",
+        "model": "gpt-6.1-sol",
+        "effort": "ultra",
+        "status": "COMPLETE_EXPLICIT_ALLSTOP_UNIMPLEMENTED",
+        "owns": [
+          "knowledge/research_hub_20261016/native_response_optimization_v001/coldprep_deployment_design_v001.md",
+          "knowledge/research_hub_20261016/native_response_optimization_v001/coldprep_deployment_design_v001.json"
+        ]
+      },
+      {
+        "task": "/root/local_validation_feasibility",
+        "model": "gpt-6.1-sol",
+        "effort": "ultra",
+        "status": "COMPLETE_EXPLICIT_ALLSTOP_UNIMPLEMENTED",
+        "owns": [
+          "knowledge/research_hub_20261016/native_response_optimization_v001/local_validation_feasibility_v001.json"
+        ]
+      }
+    ],
+    "server": "OFFLINE_NO_PROBES_CONNECTIONS_CREDENTIALS",
+    "actual_scientific_queue": [],
+    "local_real_validation": "AUTHORIZED_AFTER_MODEL_MATURATION_AND_NEW_FINITE_PROTOCOL_NOT_YET_RELEASED",
+    "maturation_frontier": [
+      "Complete optimized native-count estimator/training/deployment and task-specific change",
+      "Whole-slide resource/work/failure and fair independent comparator interfaces",
+      "Only necessary constructed mathematical/computational discriminators",
+      "Then one finite grouped minimum real comparison; local if actual resources/inputs suffice"
+    ],
+    "checkpoint": "knowledge/research_hub_20261016/native_response_optimization_v001/compaction_checkpoint_hub020.json",
+    "all_helpers_stopped": true,
+    "packet_pins": [
+      {
+        "path": "knowledge/research_hub_20261016/native_response_optimization_v001/model_construction_v001.md",
+        "bytes": 44553,
+        "sha256": "ff9c580d480111b4f9b47ed0e42a530c9f740aa698f621dd61e8b8341f5b205c"
+      },
+      {
+        "path": "knowledge/research_hub_20261016/native_response_optimization_v001/model_construction_v001.json",
+        "bytes": 25796,
+        "sha256": "07f0e4bb332d0a38932ff988246773cd8d7766b64a45e5b23f7067b66577758a"
+      },
+      {
+        "path": "knowledge/research_hub_20261016/native_response_optimization_v001/coldprep_deployment_design_v001.md",
+        "bytes": 47902,
+        "sha256": "1541d7afd1dc089c438a44c214f14fbe150abfe64aef3823b31b929f1b67a41f"
+      },
+      {
+        "path": "knowledge/research_hub_20261016/native_response_optimization_v001/coldprep_deployment_design_v001.json",
+        "bytes": 31007,
+        "sha256": "1aeb28432bc615acab2e15550b81fdad92393d07b4e00e5588297564d958d77b"
+      },
+      {
+        "path": "knowledge/research_hub_20261016/native_response_optimization_v001/local_validation_feasibility_v001.json",
+        "bytes": 39922,
+        "sha256": "9d470d2be4ab82c47e1aeb52804a4899fbee86227b64e81b6753870ebe73c4f2"
+      },
+      {
+        "path": "knowledge/research_hub_20261016/native_response_optimization_v001/root_model_challenges_v001.md",
+        "bytes": 4756,
+        "sha256": "2db64d300c7399cb6c90be776bae3090d0753727103b916a2dc20e6051bffd4d"
+      }
+    ],
+    "predecessor_all_shared_activity": "STOPPED_D286"
+  },
+  "hub021_review_delegates": {
+    "review021_code": {
+      "status": "READ_ONLY_REVIEW_COMPLETE_EXPLICIT_ALLSTOP",
+      "writes": 0,
+      "source_execution": 0
+    },
+    "review021_method": {
+      "status": "READ_ONLY_REVIEW_COMPLETE_EXPLICIT_ALLSTOP",
+      "writes": 0,
+      "source_execution": 0
+    },
+    "review021_data": {
+      "status": "READ_ONLY_REVIEW_COMPLETE_EXPLICIT_ALLSTOP",
+      "writes": 0,
+      "source_execution": 0
+    }
+  },
+  "D288_optimized_source": {
+    "owner": "01a15971-ff30-7f60-a008-d64932495b69",
+    "status": "CONSTRUCTED_COMPLETE47_ALLSTOP",
+    "contract": "coordination/research_hub_20261016/NATIVE_RESPONSE_OPTIMIZED_SOURCE_v001.md",
+    "production_prefix": "src/virtualst/native_response_optimized_v001",
+    "production_files": 11,
+    "helpers": {
+      "source_image": {
+        "task": "/root/review021_data",
+        "files": [
+          "source.py",
+          "imaging.py",
+          "adapters.py"
+        ],
+        "test": "test_source_image.py",
+        "status": "IMPLEMENTATION_AND_DISJOINT_REVIEW_EXPLICIT_ALLSTOP"
+      },
+      "model_preparation": {
+        "task": "/root/review021_method",
+        "files": [
+          "preparation.py",
+          "model.py"
+        ],
+        "test": "test_model_preparation.py",
+        "status": "IMPLEMENTATION_AND_DISJOINT_REVIEW_EXPLICIT_ALLSTOP"
+      },
+      "numeric_state": {
+        "task": "/root/review021_code",
+        "files": [
+          "operator.py",
+          "persistence.py"
+        ],
+        "test": "test_operator_persistence.py",
+        "status": "IMPLEMENTATION_AND_DISJOINT_REVIEW_EXPLICIT_ALLSTOP"
+      }
+    },
+    "root_files": [
+      "__init__.py",
+      "contracts.py",
+      "learning.py",
+      "study.py"
+    ],
+    "execution_owner": "ROOT_ONLY_AFTER_ALLSTOP",
+    "image_recipe": "OWN_SHARED_FROZEN_PREFIX_DISTINCT_ROLE_TAILS_v001",
+    "scientific_queue": [],
+    "server": "OFFLINE_NO_PROBES_CONNECTIONS_CREDENTIALS",
+    "intake": "knowledge/research_hub_20261016/native_response_optimization_v001/source_intake_v001.json"
   }
 }

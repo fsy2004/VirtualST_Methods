@@ -1,8 +1,8 @@
 # VirtualST research plan
 
-Version13.0 / 2026-10-20 / D284. D211 whole-project reanchor retained.
+Version13.5 / 2026-10-20 / D289. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
-Current hub V020 01a15477-32e0-7ad2-b644-bc55f90c5ee0; predecessorV019 ALLshared/index/Git/server/source activity STOPPED.
+Current hub V021 01a15971-ff30-7f60-a008-d64932495b69; predecessorV020 ALLshared/index/Git/server/source activity STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English project records. Routine gpt-6.1-sol/ultra;
 key innovation only gpt-6-astra/ultra; no fallback/runtime attestation.
@@ -55,7 +55,11 @@ Correct a concrete issue in a NEW version and charge all fitting work.
 
 ## L2 — Active D253 algorithm/paradigm rebuild
 
-### D284 current F replay completion and next full-slide modules
+### D285 current continuous model-first optimization
+
+D285 / 2026-10-20T12:28:13.193121+00:00: latest direct user requires continuous optimization until a concrete minimum validation genuinely needs the rented server; use local validation if feasible, AFTER algorithm/paradigm/model maturation. Continue substantial own-family model/representation/learning construction, not engineering checks as a substitute. Critical new optimized response mechanism, routine cold-preparation/deployment design and local metadata/hardware feasibility are disjoint active scopes; no real-data/model run yet. No rented-server probes/connections/credentials. Existing source/results and adverse evidence frozen; local real validation is conditionally authorized after maturation and a NEW finite prospective protocol, not released now. Complete ordinary work without a new approval stage; final scientific mainline remains user-owned. If only server computation is feasible, prepare exact task/data/source/budget/output and report the concrete need before starting it.
+
+### D284 F replay completion and remaining full-slide modules
 
 D284 / 2026-10-20T12:14:19.195386+00:00: NEW native_response_stream_v001 first F replay slice computationally COMPLETE. 52distinct NEW contracts=47unchanged-method/same-production PASS reused+5focused PASS after test-only eval setup correction. Original interrupted37.844s run and exact1method repro FAIL preserved; no52final-suite/old69rerun. 5production/5fixture-test/44sourceclosure pinned in native_response_stream_v001/source_intake_v001.json. Complete inverse/direct/fixed-alpha gradient and one AdamW update/moment equivalence, source/prefix/target guards, failed-adjoint/late-verification rollback, actual inventedRGB Bstep/export/reload/output-subset passed. 4returned replay transactions=2commits+2rollbacks,2additional pre-admissionraises; interrupted dense-reference internal workUNKNOWN. Cold preparation/assay resident and finite response graph remain; no fullstreamingprep/owncodec/actualWSI/CUDA/science claim.570older authorityENTRIES MATCH;allhelpersALLSTOP,serverOFFLINE,scientificqueueEMPTY. Next NEW cold-preparation/assay streaming and deployment/resource integration under same own biology/math/native/H-only goal; finalmainline user-owned.
 
@@ -653,3 +657,31 @@ D283 / 2026-10-19T14:43:03.653488+00:00: latest user continues. Implement NEW na
 ## D284 / F replay computational closure
 
 D284 / 2026-10-20T12:14:19.195386+00:00: NEW native_response_stream_v001 first F replay slice computationally COMPLETE. 52distinct NEW contracts=47unchanged-method/same-production PASS reused+5focused PASS after test-only eval setup correction. Original interrupted37.844s run and exact1method repro FAIL preserved; no52final-suite/old69rerun. 5production/5fixture-test/44sourceclosure pinned in native_response_stream_v001/source_intake_v001.json. Complete inverse/direct/fixed-alpha gradient and one AdamW update/moment equivalence, source/prefix/target guards, failed-adjoint/late-verification rollback, actual inventedRGB Bstep/export/reload/output-subset passed. 4returned replay transactions=2commits+2rollbacks,2additional pre-admissionraises; interrupted dense-reference internal workUNKNOWN. Cold preparation/assay resident and finite response graph remain; no fullstreamingprep/owncodec/actualWSI/CUDA/science claim.570older authorityENTRIES MATCH;allhelpersALLSTOP,serverOFFLINE,scientificqueueEMPTY. Next NEW cold-preparation/assay streaming and deployment/resource integration under same own biology/math/native/H-only goal; finalmainline user-owned.
+
+
+## D285 / Continue until concrete server need
+
+D285 / 2026-10-20T12:28:13.193121+00:00: latest direct user requires continuous optimization until a concrete minimum validation genuinely needs the rented server; use local validation if feasible, AFTER algorithm/paradigm/model maturation. Continue substantial own-family model/representation/learning construction, not engineering checks as a substitute. Critical new optimized response mechanism, routine cold-preparation/deployment design and local metadata/hardware feasibility are disjoint active scopes; no real-data/model run yet. No rented-server probes/connections/credentials. Existing source/results and adverse evidence frozen; local real validation is conditionally authorized after maturation and a NEW finite prospective protocol, not released now. Complete ordinary work without a new approval stage; final scientific mainline remains user-owned. If only server computation is feasible, prepare exact task/data/source/budget/output and report the concrete need before starting it.
+
+
+## D286 / Actual V020 continuation and optimized-model frontier
+
+D286 / 2026-10-20T13:12:44.531063+00:00: actual V020 automatic compaction observed. All three D285 helpers explicitly ALLSTOP. D285 optimized response mathematical construction and cold-preparation/deployment blueprint COMPLETE INTERNAL/UNIMPLEMENTED/UNMEASURED; six packet pins and25+24 static input pins MATCH,624 frozen authority ENTRIES MATCH. No optimized source files/imports/AST/compile/tests/fits/scientific execution. Local metadata confirms raw paired data, Kaiko weight and isolated timm present; no concrete server dependence established, throughput/peak UNKNOWN. ONE V021 prepared via manifests/continuation_20261020_hub_v020.json, READ_ONLY until exact READY/final actual-ID ACK. Root20/review15/next20 DUE; app9->10 DUE upon confirmed child. Successor completes one combined full-stack review after atomic transfer, then actual optimized source implementation/necessary constructed checks and grouped local minimal real validation when mature. Latest continuous user authority persists; serverOFFLINE/no probes/connection/credentials; finalmainline user-owned. LocalHEADab27c0a/currentD285-D286 UNCOMMITTED.
+
+
+D286 FINAL ACTUAL-ID REGISTRATION / 2026-10-20T13:20:01.992532+00:00: READY sole hub V021 01a15971-ff30-7f60-a008-d64932495b69; predecessor V020 01a15477-32e0-7ad2-b644-bc55f90c5ee0 permanently ALL shared/index/Git/server/source STOPPED after this registration. Exact READY,18critical pins,8unchanged preparation canonical pins+2creation metadata pins and624frozen authority ENTRIES independently MATCH. D285 optimized-model mathematics/coldprep design COMPLETE INTERNAL but UNIMPLEMENTED/UNMEASURED;0newsource/imports/AST/compile/tests/fits/scientificdataweights. AllD285 helpers plus readonly pin auditor ALLSTOP; METHODV015/LITV004 stay frozenstopped. Sidebar54/membertrue. Root20/review15/next20 andAPP10/review5/next10 BOTH DUE. Successor completes ONE combined actual-source full-stack review after ACK, then implements complete optimized residual-native learning/source/deployment/independentcontrols and necessary constructed obligations, followed by ONE grouped prospective minimum real validation LOCALLY if feasible. No concrete server dependency established; local raw data/Kaiko/isolatedtimm present by metadata, throughput/peakUNKNOWN. Latest continuous user authorization persists. ServerOFFLINE/no probes/connections/credentials. LocalHEADab27c0a/currentD285-D286 UNCOMMITTED. No efficacy/clinical/finalmainline claim.
+
+
+## D287 / Joint review and coherent optimized implementation
+
+D287 / 2026-10-20T13:30:02.822760+00:00: joint full-stack actual-source review COMPLETE root20/app10; next25/15. Three read-only reviewers ALLSTOP. D285 optimized model/coldprep internally complete but source UNWRITTEN/UNMEASURED; old69/52 evidence frozen, not new-model proof. Next coherent NEW source/API, complete learning/deployment/independent controls and necessary constructed obligations, then ONE finite grouped prospective LOCAL real discriminator if feasible. No concrete server dependency; serverOFFLINE/no probes/connections/credentials. Finalmainline user-owned. Review knowledge/research_hub_20261016/project_reanchor_hub021_v001.md.
+
+
+## D288 / Complete optimized vertical implementation
+
+D288 / 2026-10-20T13:35:04.847506+00:00: coherent NEW optimized residual-native vertical implementation registered in coordination/research_hub_20261016/NATIVE_RESPONSE_OPTIMIZED_SOURCE_v001.md. Eleven actual planned production files (seven core plus source/imaging/adapters/study); ROOT contracts/learning/study/integration, three disjoint source-only helpers. Explicit own shared frozen-prefix/distinct role-tail recipe extends D285 optional architecture; no old cache-owner forgery. Complete warm/private baseline/residual teacher+s_Z/c_R/U-only init/native global-B replay/finalB/C/own state/newH and independent full-F/same-B/residual-ECO arms required. Zero new method execution at registration; ROOT checks only after ALLSTOP. D287 review20/10 complete, next25/15. ScientificqueueEMPTY/serverOFFLINE; finalmainline user-owned.
+
+
+## D289 / Complete optimized computational path and local resource admission
+
+D289 / 2026-10-20T14:22:01.108413+00:00: NEW optimized residual-native source computationally complete at47distinct consolidated constructed contracts (not47finalsuite). Eleven production/6fixture-test files, exact closure/source snapshots and failures in knowledge/research_hub_20261016/native_response_optimization_v001/source_intake_v001.json. Independent reviews closed5concrete binding/resource/report findings; review05four regressions and final workflow06 PASS. Actual invented four independent arms,8heldseals before2onceTruth, fresh saved-only rescore/newH outputsubset pass. Shared assay I/O now counted. 15constructed fit entries=10complete+5incomplete;30fit-stage commits, separate reference/rollback work.624old frozen entries MATCH;0scientificfits/actualpixelweightCUDA/server. Fresh actual24paired/Kaiko/runtime hashes MATCH via manifests/native_response_optimized_local_20261020_inputs_v001.json. Next finite H-only LOCAL resource profile, then NEW grouped actual card if feasible; finalmainline user-owned.

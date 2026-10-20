@@ -1,0 +1,136 @@
+{
+  "schema": "virtualst.optimized.local_H_only_profile_plan.v001",
+  "created_utc": "2026-10-20T14:26:38.524578+00:00",
+  "source_pins": [
+    {
+      "path": "src/virtualst/__init__.py",
+      "bytes": 83,
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/__init__.py",
+      "bytes": 80,
+      "sha256": "e5d79315ff987d1db94dcfec61b02b05f315a2d11c8883a9e4b306570b986a95"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/loader.py",
+      "bytes": 8252,
+      "sha256": "81363eb962f9053ca91bd5a930135ed25932c2c99b27e00f1d591d78bf270b50"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/__init__.py",
+      "bytes": 725,
+      "sha256": "f2aca8f130535bd0d21c1a0fadf2dc5ffd6a9e824960782e5416cb5e4fe48642"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/adapters.py",
+      "bytes": 12724,
+      "sha256": "8b1d7599f287000f24b95db4da90c75b52ddfd163b03d4c8991c51f4bff8ff09"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/contracts.py",
+      "bytes": 4870,
+      "sha256": "e16b6e6cabfeb025e41ca496eb335fabbe89cb9a989df36ad2b84358cfb42321"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/imaging.py",
+      "bytes": 30717,
+      "sha256": "362db57fd14c0b5714070554f938bc78e0952d0c7226f9390acab14ccebe6012"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/learning.py",
+      "bytes": 26813,
+      "sha256": "253397dc17632c65cdc36d80627b93eb8da1ba4049a605ebb7519125e5d78822"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/model.py",
+      "bytes": 35792,
+      "sha256": "48470e7a42b45cb714c6d8ef517d3f66facf94434a59a62bc4631d308b64b442"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/operator.py",
+      "bytes": 15385,
+      "sha256": "2a303f730c485385938b8d6027b2aff6ee21da1bfa8546d1e824e2633b13971e"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/persistence.py",
+      "bytes": 25392,
+      "sha256": "f3c1b4f13d9f7f6816064a8f0af4dcbcb24f8410a58e57ea75895851e26187cd"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/preparation.py",
+      "bytes": 26178,
+      "sha256": "9c230455c8fa3c9a6a47b82b9455f75294a3d3f91478e831d5885fc4dac9b003"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/source.py",
+      "bytes": 28613,
+      "sha256": "8ccde035682db099a59c8a01881fc1fcb64380f97f3b45b77cca7afeeec6ea0e"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/study.py",
+      "bytes": 20265,
+      "sha256": "e23cdd10e42cb1feab642e3dd83177574c934d753a7d7ca1a3129d265459373c"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/__init__.py",
+      "bytes": 87,
+      "sha256": "4f947b10e0d363a6a2be6115739010e27e4b45840d4e3a04e1b037d3a646e913"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/operator.py",
+      "bytes": 7467,
+      "sha256": "261ef58f24dd669c4d1635b63a09097249f46a537f23a6f3348e6d925f4f43ab"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/solver.py",
+      "bytes": 24938,
+      "sha256": "3c3bf30db1104a3b07e5ef6cf650eb371acc3bf0caf7133b35f77ee2f788f02c"
+    }
+  ],
+  "input_manifest": {
+    "path": "manifests/native_response_optimized_local_20261020_inputs_v001.json",
+    "bytes": 11336,
+    "sha256": "44daaaba938e09d839740886e072dbba2b8a0a186c01983b8715953db4df3973"
+  },
+  "case_id": "B1",
+  "expected_supports": 295,
+  "device": "cuda:0",
+  "total_seconds": 1200,
+  "max_process_RSS_bytes": 3758096384,
+  "max_gpu_allocated_bytes": 4294967296,
+  "limits": {
+    "row_block": 4,
+    "gene_block": 64,
+    "max_supports": 100000,
+    "max_genes": 100000,
+    "max_edges": 1000000,
+    "max_candidates": 10000000,
+    "max_view_bytes": 134217728,
+    "max_array_bytes": 1073741824,
+    "max_artifact_bytes": 2147483648,
+    "max_store_bytes": 34359738368
+  },
+  "tolerance": {
+    "prefix": {
+      "atol": 0.0003,
+      "rtol": 0.002
+    },
+    "features": {
+      "atol": 2e-05,
+      "rtol": 0.0003
+    },
+    "gradients": {
+      "atol": 2e-05,
+      "rtol": 0.01
+    }
+  },
+  "protocol": "Complete original B1 H roster, pinned offline Kaiko, owned shared frozen prefix/distinct tail, one target-free selected-tail VJP and independent CPU reference; no RNA/optimizer/native risk/scientific fit",
+  "fixed_failure_rules": [
+    "No backend fallback",
+    "No source/hash/axis/recipe drift",
+    "No automatic cap extension",
+    "No scientific result inferred from resource profile"
+  ],
+  "on_resource_failure": "Record failure; prospectively choose smaller block plan for same mechanism if useful, otherwise concrete server task only when genuine local insufficiency is established"
+}

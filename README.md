@@ -4,7 +4,14 @@ Develop a substantial, reproducible improvement in H&E-to-spatial gene expressio
 using public existing data and rented computation. Known methods are eligible
 starting points. Final scientific mainline remains the user's decision.
 
-## Current research entry / D282, PLAN12.8, 2026-10-19
+## Current research entry / D284, PLAN13.0, 2026-10-20
+
+NEW [first F replay slice](knowledge/research_hub_20261016/native_response_stream_v001/source_intake_v001.json)
+now passes52distinct constructed contracts (47settled passes reused+5focused).
+Full-case finite-PCG gradients and one AdamW update match the fullgraph reference;
+actual invented RGB prefix replay/step/export/reload and failure rollback passed.
+Cold preparation/assay remain resident; streamed preparation, own deployment and
+real WSI/CUDA/resource feasibility are pending. No scientific gain is established.
 
 Current work follows cell/molecular biology -> mathematical object -> own
 learning/inference algorithm -> clinically feasible VirtualST use. Native
@@ -23,8 +30,9 @@ intake metadata-check failures are retained.497old frozen authority entries MATC
 The [whole-slide learning construction](knowledge/research_hub_20261016/native_response_study_v001/fullslide_root_intake_v001.json)
 now specifies gene-block adjoint compression, complete-case F finite-PCG image
 replay, separate qualified implicit gradients and full preparation/resource/state
-contracts. Mathematics is internally accepted; NEW six-module implementation and
-its equivalence/resource checks are next and remain unexecuted. Server OFFLINE/no probes/credentials and
+contracts. Mathematics is internally accepted. The first image/gene F replay slice is now
+computationally accepted; remaining preparation/deployment/full-resource modules
+and their necessary checks are next. Server OFFLINE/no probes/credentials and
 no scientific card/job queued. Final mainline remains the user's decision.
 The [D276 mechanism/competition intake](knowledge/research_hub_20261016/native_paradigm_v001/biological_paradigm_root_intake_v001.json)
 and frozen [v00157-contract evidence](knowledge/research_hub_20261016/native_response_v001/source_intake_v001.json)

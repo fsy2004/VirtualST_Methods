@@ -543,7 +543,7 @@
     "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_FINAL_IDENTITY_ACK",
     "accepted_utc": "2026-10-19T22:08:15.600855+08:00",
     "decision": "D181",
-    "latest_decision": "D282",
+    "latest_decision": "D284",
     "continuation_receipt": "manifests/continuation_20261019_hub_v019.json",
     "predecessor_thread_id": "01a15407-2036-7621-8fe0-2f9586979a10",
     "predecessor_canonical_writes": "ALL_STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
@@ -3284,12 +3284,69 @@
   },
   "hub020_work": {
     "owner": "01a15477-32e0-7ad2-b644-bc55f90c5ee0",
-    "latest_decision": "D282",
-    "source_status": "COMPLETE_FROZEN_LOCAL69CONTRACTS",
+    "latest_decision": "D284",
+    "source_status": "FIRST_F_REPLAY_COMPUTATION_COMPLETE",
     "mathematical_frontier": "COMPLETE_INTERNAL_FULLSLIDE_F_REPLAY_CONSTRUCTION_SOURCE_NEXT",
     "source_intake": "knowledge/research_hub_20261016/native_response_study_v001/source_intake_v001.json",
     "server": "OFFLINE_NO_PROBE_CREDENTIALS",
     "scientific_queue": [],
-    "all_delegates_stopped": true
+    "all_delegates_stopped": true,
+    "next": "NEW cold-preparation/assay streaming and own deployment/resource orchestration"
+  },
+  "D283_stream_source": {
+    "owner": "01a15477-32e0-7ad2-b644-bc55f90c5ee0",
+    "status": "COMPLETE_FIRST_F_REPLAY_D284_ALLSTOP",
+    "contract": "coordination/research_hub_20261016/NATIVE_RESPONSE_STREAM_SOURCE_SLICE_v001.md",
+    "gradient": "F",
+    "root_owns": [
+      "__init__.py",
+      "contracts.py",
+      "learning.py",
+      "tests/stream_fixture.py",
+      "tests/test_learning.py",
+      "tests/test_integration.py",
+      "canonical/index/Git"
+    ],
+    "delegates": [
+      {
+        "task": "/root/stream_regions",
+        "owns": [
+          "src/virtualst/native_response_stream_v001/regions.py",
+          "tests/native_response_stream_v001/test_regions.py",
+          "knowledge/research_hub_20261016/native_response_stream_v001/regions_completion.json"
+        ],
+        "status": "ALLSTOP"
+      },
+      {
+        "task": "/root/stream_prefix",
+        "owns": [
+          "src/virtualst/native_response_stream_v001/prefix.py",
+          "tests/native_response_stream_v001/test_prefix.py",
+          "knowledge/research_hub_20261016/native_response_stream_v001/prefix_completion.json"
+        ],
+        "status": "ALLSTOP"
+      },
+      {
+        "task": "/root/stream_design_review",
+        "owns": [
+          "knowledge/research_hub_20261016/native_response_stream_v001/source_design_review.json"
+        ],
+        "status": "ALLSTOP"
+      }
+    ],
+    "scientific_queue": [],
+    "server": "OFFLINE_NO_PROBE_CREDENTIALS",
+    "cold_preparation": "ACCEPTED_V002_RESIDENT_NOT_STREAMING",
+    "scope_limit": "Gradient/atomicstep/prediction core; full streamed preparation/new deployment schema/actualWSI/eco4arm integration pending",
+    "recovery_review": {
+      "task": "/root/stream_prefix",
+      "status": "COMPLETE_READONLY_ALLSTOP",
+      "owns": [
+        "knowledge/research_hub_20261016/native_response_stream_v001/prefix_failure_review02.json"
+      ]
+    },
+    "source_intake": "knowledge/research_hub_20261016/native_response_stream_v001/source_intake_v001.json",
+    "all_helpers_stopped": true,
+    "distinct_contracts": 52
   }
 }

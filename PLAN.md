@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version12.8 / 2026-10-19 / D282. D211 whole-project reanchor retained.
+Version13.0 / 2026-10-20 / D284. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
 Current hub V020 01a15477-32e0-7ad2-b644-bc55f90c5ee0; predecessorV019 ALLshared/index/Git/server/source activity STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
@@ -55,7 +55,15 @@ Correct a concrete issue in a NEW version and charge all fitting work.
 
 ## L2 — Active D253 algorithm/paradigm rebuild
 
-### D281 current own-method computational closure and full-slide construction
+### D284 current F replay completion and next full-slide modules
+
+D284 / 2026-10-20T12:14:19.195386+00:00: NEW native_response_stream_v001 first F replay slice computationally COMPLETE. 52distinct NEW contracts=47unchanged-method/same-production PASS reused+5focused PASS after test-only eval setup correction. Original interrupted37.844s run and exact1method repro FAIL preserved; no52final-suite/old69rerun. 5production/5fixture-test/44sourceclosure pinned in native_response_stream_v001/source_intake_v001.json. Complete inverse/direct/fixed-alpha gradient and one AdamW update/moment equivalence, source/prefix/target guards, failed-adjoint/late-verification rollback, actual inventedRGB Bstep/export/reload/output-subset passed. 4returned replay transactions=2commits+2rollbacks,2additional pre-admissionraises; interrupted dense-reference internal workUNKNOWN. Cold preparation/assay resident and finite response graph remain; no fullstreamingprep/owncodec/actualWSI/CUDA/science claim.570older authorityENTRIES MATCH;allhelpersALLSTOP,serverOFFLINE,scientificqueueEMPTY. Next NEW cold-preparation/assay streaming and deployment/resource integration under same own biology/math/native/H-only goal; finalmainline user-owned.
+
+### D283 source implementation record (closed by D284)
+
+D283 / 2026-10-19T14:43:03.653488+00:00: latest user continues. Implement NEW native_response_stream_v001 first F finite-gradient replay slice under exact source contract; ROOT contracts/learning/transactions/integration,2sourcehelpers regions/prefix and1readonly design reviewer. Existing accepted source/evidence frozen. Full-case compact H observation/graph and complete patient denominators compose existing v002 preparation/model; image activation and gene-loss blocks bounded. Cold preparation/original assay resident, full streaming preparation/new deployment/realWSI/eco4arm adapters remain pending. ROOT-only NEW constructed gradient/step/prediction contracts after ALLSTOP;0runtime yet,scientificqueueEMPTY,serverOFFLINE.
+
+### D281 computational closure and D282 full-slide construction
 
 NEW native_response_v002 + native_response_study_v001 complete69distinct local
 constructed contracts:13same-source numerical PASS reused plus56NEW evaluation/
@@ -635,3 +643,13 @@ D281 / 2026-10-19T14:27:33.616592+00:00: NEW native_response_v002 + native_respo
 ## D282 / Whole-slide learning mechanism and resource construction
 
 D282 / 2026-10-19T14:32:35.215743+00:00: FULL whole-slide learning MD696lines/JSON accepted internally after2packet+18staticinputpins MATCH. Own-family native masked-gene-risk adjoint compression into hidden/molecular coordinates and two adaptive-tail passes preserve complete-case response coupling and complete patient denominators. First implementation is F finite-PCG/custom-zero-gradient replay; all-RHS I is a separately qualified NEW implicit-gradient contract, including primal/adjoint/dKz/ReLU errors. Complete preparation/teacher/initializer/C/export/provider/prefix/resource/transaction and losing regimes are specified; original DEQ selected reading credited. 6module native_response_stream_v001 frontier is UNIMPLEMENTED/UNEXECUTED/UNMEASURED. Root intake fullslide_root_intake_v001.json; allhelpersALLSTOP. Next exact NEW interface/scope and F implementation with necessary constructed equivalence; no source/card/server/scientific release, finalmainline user-owned.
+
+
+## D283 / F replay implementation
+
+D283 / 2026-10-19T14:43:03.653488+00:00: latest user continues. Implement NEW native_response_stream_v001 first F finite-gradient replay slice under exact source contract; ROOT contracts/learning/transactions/integration,2sourcehelpers regions/prefix and1readonly design reviewer. Existing accepted source/evidence frozen. Full-case compact H observation/graph and complete patient denominators compose existing v002 preparation/model; image activation and gene-loss blocks bounded. Cold preparation/original assay resident, full streaming preparation/new deployment/realWSI/eco4arm adapters remain pending. ROOT-only NEW constructed gradient/step/prediction contracts after ALLSTOP;0runtime yet,scientificqueueEMPTY,serverOFFLINE.
+
+
+## D284 / F replay computational closure
+
+D284 / 2026-10-20T12:14:19.195386+00:00: NEW native_response_stream_v001 first F replay slice computationally COMPLETE. 52distinct NEW contracts=47unchanged-method/same-production PASS reused+5focused PASS after test-only eval setup correction. Original interrupted37.844s run and exact1method repro FAIL preserved; no52final-suite/old69rerun. 5production/5fixture-test/44sourceclosure pinned in native_response_stream_v001/source_intake_v001.json. Complete inverse/direct/fixed-alpha gradient and one AdamW update/moment equivalence, source/prefix/target guards, failed-adjoint/late-verification rollback, actual inventedRGB Bstep/export/reload/output-subset passed. 4returned replay transactions=2commits+2rollbacks,2additional pre-admissionraises; interrupted dense-reference internal workUNKNOWN. Cold preparation/assay resident and finite response graph remain; no fullstreamingprep/owncodec/actualWSI/CUDA/science claim.570older authorityENTRIES MATCH;allhelpersALLSTOP,serverOFFLINE,scientificqueueEMPTY. Next NEW cold-preparation/assay streaming and deployment/resource integration under same own biology/math/native/H-only goal; finalmainline user-owned.

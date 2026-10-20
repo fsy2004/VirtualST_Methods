@@ -1,0 +1,76 @@
+{
+  "schema": "virtualst.native_response_stream.source_completion.v001",
+  "task": "/root/stream_regions",
+  "decision": "D283",
+  "status": "COMPLETE_STOPPED_SOURCE_ONLY_UNEXECUTED",
+  "ALLSTOP": true,
+  "completed_utc": "2026-10-19T14:51:06.1910434Z",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "contract": "coordination/research_hub_20261016/NATIVE_RESPONSE_STREAM_SOURCE_SLICE_v001.md",
+  "owned_paths": [
+    "src/virtualst/native_response_stream_v001/regions.py",
+    "tests/native_response_stream_v001/test_regions.py",
+    "knowledge/research_hub_20261016/native_response_stream_v001/regions_completion.json"
+  ],
+  "file_pins": [
+    {
+      "path": "src/virtualst/native_response_stream_v001/regions.py",
+      "bytes": 18629,
+      "sha256": "f0ada07545018f6a70cf9eb8308340745f4cf34f088e5924424a5471ce5ad469"
+    },
+    {
+      "path": "tests/native_response_stream_v001/test_regions.py",
+      "bytes": 15395,
+      "sha256": "ac213149f837cf085d653a77b1f1fddec4cb81e7fdd75d694eb2bf41521aba24"
+    }
+  ],
+  "receipt_self_pin": "External final byte/SHA256 receipt supplied to ROOT; self-hashing JSON is not used",
+  "authored_test_method_count": 16,
+  "executed_test_method_count": 0,
+  "runtime_actions": {
+    "project_imports": 0,
+    "AST_parse": 0,
+    "compile": 0,
+    "tests": 0,
+    "fits": 0,
+    "server_or_credentials_access": 0,
+    "Git_operations": 0,
+    "new_agents_or_chats": 0
+  },
+  "source_implemented": [
+    "Exact ResidentViewSource(batch), describe(), validate()->None, read_batch(start,stop), and plain costs property",
+    "Exact RGBViewSource constructor without a deadline argument; borrowed full RGB and borrowed roster/centers/recipe/source identity guards",
+    "Immutable plain metadata copies with complete original roster/recipe, full content identities, and disclosed resident numeric input payload",
+    "Strict nonempty exact-int contiguous bounds; original NativeHOnlyBatch.select for owned resident chunks",
+    "Accepted image_views.make_h_only_views on requested original global centers only; nominal boxes, padding, IDs and geometry preserved by composition",
+    "Tensor version/content guards plus pre/post-read source validation; no strong references to returned partial batches",
+    "Attempted/returned/failed reads, materialized versus returned bytes, own full hashes and renderer receipt work accounting"
+  ],
+  "authored_contract_coverage": [
+    "Bitwise full-render versus blocked RGB IDs and all five arrays, including edge white padding and fractional/global centers",
+    "Owned resident select outputs, immutable JSON-safe describe/cost snapshots and actual read/hash byte increments",
+    "Borrowed tensor equal-value version changes, NumPy writes bypassing torch versions, replacement and autograd flag changes",
+    "Borrowed RGB, center, recipe, support roster and source identity changes",
+    "Invalid arrays/global geometry/recipes/bounds, single-block workspace admission versus oversized-block rejection",
+    "Post-render source mutation rejects output while retaining returned renderer work; returned chunk weak-reference release",
+    "Separate native targets rejected, attached RNA-like payload fields rejected, no source deadline parameter"
+  ],
+  "verification_performed": [
+    "Read the exact shared source contract in full and the relevant frozen batch/select/image renderer source",
+    "Text-only source review using Get-Content and authored test-method count using Select-String/rg",
+    "Native Get-FileHash SHA256 and file byte counts for the two authored code files"
+  ],
+  "limitations": [
+    "Source-only draft completion is not computational acceptance; ROOT must execute necessary NEW contracts after all writers stop",
+    "RGB is fully resident; compact global center snapshot is owned and the original center input remains borrowed and guarded",
+    "Mutable borrowed arrays incur disclosed complete content scans; this is not an E-only integrity scan or a real WSI reader",
+    "max_work_bytes covers known center conversion and the accepted renderer cooperative workspace; continuous RSS, allocator internals and Python container overhead are unmeasured",
+    "Opaque renderer exceptions without its returned receipt have explicitly UNKNOWN internal partial work; attempts and known source work remain recorded",
+    "No independent source deadline argument; enclosing replay callers own boundary deadline checks",
+    "No scientific data, actual encoder/WSI/CUDA, scientific fits, efficacy or whole-production completion claim"
+  ],
+  "frozen_dependencies_modified": false,
+  "shared_fixture_modified": false,
+  "canonical_or_index_files_modified": false,
+  "writer_terminal_statement": "ALL owned source/test/receipt writes STOPPED after final external receipt pin; no runtime work executed"
+}

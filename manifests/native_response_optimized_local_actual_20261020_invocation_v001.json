@@ -1,0 +1,32 @@
+{
+  "schema": "virtualst.optimized.local_actual_invocation.v001",
+  "status": "RUNNING_ONCE_NO_REINVOKE",
+  "recorded_utc": "2026-10-20T15:03:06.317423+00:00",
+  "actual_invocations": 1,
+  "card": {
+    "path": "protocols/NATIVE_RESPONSE_OPTIMIZED_LOCAL_ACTUAL_20261020_v001.json",
+    "bytes": 9746,
+    "sha256": "cb0be4988d00634231f03baef848bacbb7ea298671604d717e0fff0d8e137db7"
+  },
+  "source_commit": "0a466d9ac4826cf921da42813eb3a68b49a447e2",
+  "child_pid": 5760,
+  "child_create_time": 1792508405.4579382,
+  "root_exec_session_id": 10781,
+  "session_scope": "Session may remain predecessor-owned after chat transfer; follow exact PID/artifacts if unavailable, never restart",
+  "launch": {
+    "pid": 5760,
+    "script": "work/research_hub_20261016/run_optimized_actual_local_v001.py",
+    "plan": "protocols/NATIVE_RESPONSE_OPTIMIZED_LOCAL_ACTUAL_20261020_v001.json",
+    "output": "work/research_hub_20261016/native_response_optimized_local_actual_v001/run01"
+  },
+  "output": "work/research_hub_20261016/native_response_optimized_local_actual_v001/run01",
+  "supervisor": "work/research_hub_20261016/native_response_optimized_local_actual_v001/run01_supervisor.json",
+  "stdout": "work/research_hub_20261016/native_response_optimized_local_actual_v001/run01_supervisor.stdout.txt",
+  "stderr": "work/research_hub_20261016/native_response_optimized_local_actual_v001/run01_supervisor.stderr.txt",
+  "current_phase": "Original8H admitted, B/C4original assays converted, common complete H bank building; exact current phase in progress.json",
+  "scientific_outcomes": "NOT_AVAILABLE_DO_NOT_PEEK_OR_CHANGE_CARD",
+  "all_source_helpers_stopped": true,
+  "source_frozen": true,
+  "server": "OFFLINE_NO_PROBES_CONNECTIONS_CREDENTIALS",
+  "final_mainline_selected": false
+}

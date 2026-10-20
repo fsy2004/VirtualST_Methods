@@ -3507,5 +3507,21 @@
     "scientific_queue": [],
     "server": "OFFLINE_NO_PROBES_CONNECTIONS_CREDENTIALS",
     "intake": "knowledge/research_hub_20261016/native_response_optimization_v001/source_intake_v001.json"
+  },
+  "D291_local_actual": {
+    "owner": "01a15971-ff30-7f60-a008-d64932495b69",
+    "status": "RUNNING_ONCE",
+    "card": {
+      "path": "protocols/NATIVE_RESPONSE_OPTIMIZED_LOCAL_ACTUAL_20261020_v001.json",
+      "bytes": 9746,
+      "sha256": "cb0be4988d00634231f03baef848bacbb7ea298671604d717e0fff0d8e137db7"
+    },
+    "source_intake": "knowledge/research_hub_20261016/native_response_optimization_v001/source_intake_v002.json",
+    "server": "OFFLINE_NO_PROBES_CONNECTIONS_CREDENTIALS",
+    "final_mainline_selected": false,
+    "actual_invocations": 1,
+    "invocation": "manifests/native_response_optimized_local_actual_20261020_invocation_v001.json",
+    "child_pid": 5760,
+    "exec_session": 10781
   }
 }

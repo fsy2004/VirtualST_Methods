@@ -55,8 +55,10 @@ class Limits:
     max_array_bytes:int=1073741824
     max_artifact_bytes:int=2147483648
     max_store_bytes:int=34359738368
+    max_assay_leaf_cache_bytes:int=8388608
     def __post_init__(self):
         if any(type(v) is not int or v<1 for v in asdict(self).values()): raise ValueError('Positive integer limits required')
+        if self.max_assay_leaf_cache_bytes>8388608: raise ValueError('Assay leaf cache limit cannot exceed 8MiB per reader')
     def to_dict(self):return asdict(self)
 
 @dataclass(frozen=True)

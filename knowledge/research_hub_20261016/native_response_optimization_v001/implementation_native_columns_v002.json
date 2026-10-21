@@ -1,0 +1,85 @@
+{
+  "schema": "virtualst.optimized.implementation_native_columns.v002",
+  "decision": "D293",
+  "owner": "/root/review021_method",
+  "status": "COMPLETE_AUTHORED_STATIC_ONLY_UNEXECUTED_UNVALIDATED",
+  "terminal": "ALLSTOP",
+  "scope_contract": "coordination/research_hub_20261016/NATIVE_RESPONSE_ASSAY_EXECUTION_v002.md",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "owned_files": [
+    {
+      "path": "src/virtualst/native_response_optimized_v001/preparation.py",
+      "bytes": 28814,
+      "lines": 459,
+      "sha256": "53e3f2a979aa5695c796009f60caf610b5ed92339c6da0be3d6df9f75c976198"
+    },
+    {
+      "path": "tests/native_response_optimized_v001/test_model_preparation.py",
+      "bytes": 24107,
+      "lines": 369,
+      "sha256": "6bbc4dbcae08e399c69c8b634c9b92f023f834ff6b2349f593c561aee8aee914"
+    }
+  ],
+  "implemented": [
+    "Precompute native original-gene to canonical-union slots once per B case; reuse each native block placement",
+    "Patient counts and scaled means obtain input only through authorized SourceSession.original_blocks in native row/column order",
+    "Use one explicitly bounded row_block by canonical-union staging workspace, then reproduce the old contiguous canonical gene-block reduction shapes and per-gene row/case addition order",
+    "Counts first, scale before reduction, same B eligibility, patient weighting and lexical rank ties",
+    "Full-F common panel SET scans only that explicit set but retains complete original-union provenance and own cohort ranking/scale",
+    "Install selected B-only input panel caches immediately after gene selection under bank.directory.parent/assay_panel_caches",
+    "Keep Preparation ancestry pointing to original DirectoryAssay identities; no cache object, cache path, target or cache identity added to deployment state",
+    "Original scalar/panel moment, image inventory, rank, ridge, seed, residual axes and final teacher refresh formulas otherwise unchanged"
+  ],
+  "bounded_workspace": {
+    "payload_bytes": "9 * current_native_row_count * canonical_union_gene_count",
+    "admission": "Must fit Limits.max_array_bytes BEFORE allocation; no row-size shrink or changed reduction order on rejection",
+    "scope": "One native row block; not a full-slide N by G assay materialization",
+    "work_counters": [
+      "native_union_row_workspace_bytes_allocated",
+      "native_union_alignment_copy_bytes",
+      "native_canonical_reduction_copy_bytes"
+    ],
+    "note": "Allocation/copy payload counters are not measured process RSS peaks; original/cache physical reads remain source-helper ledger work"
+  },
+  "tests": {
+    "prior_methods_unchanged": 10,
+    "new_methods_authored": 2,
+    "file_total_methods": 12,
+    "new_contracts": [
+      "Shuffled original axes, unequal multi-case patient, unavailable genes, observed zeros/missing entries, exact dense-reference moments/rank/c_B/denominators/ancestry and B-cache-before-aligned-read barrier",
+      "Independent full-F common gene SET with its own changed ranking/scale and original ancestry, against an independent old finite-reduction reference"
+    ],
+    "executed": 0,
+    "reference": "Tiny invented dense alignment only; no new original_blocks/panel-cache implementation enters expected-statistic computation"
+  },
+  "coordination": {
+    "source_helper": "/root/review021_data",
+    "state_static_reviewer": "/root/review021_code",
+    "APIs": [
+      "SourceSession.original_blocks(cid, gene_ids=None_or_explicit_set, deadline=deadline)",
+      "SourceSession.install_panel_cache(ids, genes, directory, deadline=deadline)"
+    ],
+    "C_cache": "NOT_BUILT_HERE; ROOT installs only after all C H-only prediction seals",
+    "actual_compaction": "ROOT requested bounded draft completion then ALLSTOP for same-repository V022 transfer"
+  },
+  "verification": {
+    "source_text_and_owned_metadata_only": true,
+    "imports": 0,
+    "AST": 0,
+    "compile": 0,
+    "tests": 0,
+    "fits": 0,
+    "real_arrays_pixels_weights": 0,
+    "CUDA_server_credentials_network": 0,
+    "Git": 0,
+    "other_agent_files_or_canonical_writes": 0,
+    "new_agents_or_chats": 0
+  },
+  "pending": [
+    "Source helper final original_blocks/LRU/panel-cache API implementation and explicit ALLSTOP receipt",
+    "ROOT exact-source integration and focused affected execution after every helper ALLSTOP",
+    "ROOT C-seal cache integration and source-state twelve-file closure",
+    "Finite actual B-only resource qualification before any NEW scientific card",
+    "All current behavior remains unvalidated; original actual run01/card remains CLOSED with no retry or efficacy result"
+  ]
+}

@@ -194,6 +194,7 @@ class RoleTail(nn.Module):
 
 class ImageBank:
     def __init__(self,directory,session_H,*,limits,ledger):
+        from types import MappingProxyType
         if type(session_H) is not HOnlySession:raise TypeError('Independent HOnlySession required')
         self.directory=Path(directory).resolve(strict=True);self._source=session_H;self.limits=limits;self.ledger=ledger
         meta=_json(self.directory/'bank.json',limits.max_artifact_bytes)
@@ -202,6 +203,11 @@ class ImageBank:
             raise ValueError('Closed image-bank metadata required')
         self._meta=_plain(meta);self.case_ids=checked_ids(meta['case_ids'],'bank case')
         self.embedding_dim=meta['image_spec']['embedding_dim'];self._invalid=False
+        # These bindings exist before the constructor's first strict validation.
+        # Full verification can refresh stat snapshots only outside a live pass.
+        self._binding=(self.directory,self._source,self.case_ids,self.embedding_dim,stable_id(self._meta))
+        self._snapshots=MappingProxyType({});self._pass_frames=[]
+        self._pass_token=None;self._pass_snapshots=None
         self._meta_record=_record(self.directory/'bank.json',ledger);self.validate()
     @property
     def image_spec(self):return _plain(self._meta['image_spec'])
@@ -209,9 +215,58 @@ class ImageBank:
     def identity(self):
         if self._invalid:raise ValueError('Invalidated image bank')
         return self._meta['identity']
-    def validate(self):
-        if self._invalid:raise ValueError('Invalidated image bank')
+    @property
+    def in_pass(self):return bool(self._pass_frames) and not self._invalid
+    @property
+    def pass_token(self):
+        if not self.in_pass:raise ValueError('Active authenticated image-bank pass required')
+        return self._pass_token
+    @property
+    def pass_case_ids(self):
+        if not self.in_pass:raise ValueError('Active authenticated image-bank pass required')
+        return self._pass_frames[-1]['case_ids']
+    def _check_binding(self):
+        directory,source,ids,embedding,metadata=self._binding
+        if (self._invalid or self.directory!=directory or self._source is not source
+                or self.case_ids is not ids or self.embedding_dim!=embedding
+                or stable_id(self._meta)!=metadata):
+            raise ValueError('Image-bank metadata/axis/source binding changed')
+    def _file_stat(self,name):
+        self.ledger.add('imagebank_metadata_stat_entries')
+        try:value=_stat(self.directory/name)
+        except Exception:self.ledger.add('imagebank_metadata_stat_failures');raise
+        self.ledger.add('imagebank_metadata_stat_returns');return value
+    def _member_names(self):
+        self.ledger.add('imagebank_directory_scan_entries')
+        try:names={p.name for p in self.directory.iterdir()}
+        except Exception:self.ledger.add('imagebank_directory_scan_failures');raise
+        self.ledger.add('imagebank_directory_scan_returns');return names
+    def _validate_live(self):
+        # A private helper called without an admitted pass remains strict.
+        if not self._pass_frames:return self._validate_full()
+        self.ledger.add('imagebank_live_validation_entries')
         try:
+            self._check_binding()
+            if (self._snapshots is not self._pass_snapshots or not self._pass_token
+                    or any(frame['token']!=self._pass_token for frame in self._pass_frames)):
+                raise ValueError('Enclosing image-bank snapshot changed')
+            for cid in self.case_ids:
+                if self._source.case(cid).identity!=self._meta['cases'][cid]:
+                    raise ValueError('Image-bank original source identity changed')
+            for name,snapshot in self._pass_snapshots.items():
+                if self._file_stat(name)!=snapshot:raise ValueError('Image-bank file changed during authenticated pass')
+            if self._member_names()!=set(self._pass_snapshots):raise ValueError('Unexpected/incomplete bank members')
+        except Exception:
+            self._invalid=True;self.ledger.add('imagebank_live_validation_failures');raise
+        self.ledger.add('imagebank_live_validation_returns');return self
+    def _validate_full(self):
+        from types import MappingProxyType
+        self.ledger.add('imagebank_full_validation_entries')
+        try:
+            self._check_binding()
+            active=bool(self._pass_frames)
+            if active:self._validate_live()
+            snapshots={};metadata_before=self._file_stat('bank.json')
             if _record(self.directory/'bank.json',self.ledger)!=self._meta_record:raise ValueError('Image-bank metadata changed')
             names={'bank.json'}
             if set(self._meta['cases'])!=set(self.case_ids) or set(self._meta['shards'])!=set(self.case_ids):raise ValueError('Complete bank roster required')
@@ -236,18 +291,59 @@ class ImageBank:
                                 or type(spec['bytes']) is not int or spec['bytes']<1):raise ValueError('Exact image-bank shape/dtype metadata required')
                         name=spec['file']
                         if Path(name).name!=name or name in names:raise ValueError('Unique bounded image-bank member path required')
-                        names.add(name);rec=_record(self.directory/name,self.ledger)
+                        names.add(name);before=self._file_stat(name);rec=_record(self.directory/name,self.ledger)
                         if rec['bytes']!=spec['bytes'] or rec['sha256']!=spec['sha256']:raise ValueError('Image-bank shard changed')
                         _npy_header(self.directory/name,spec['shape'],spec['dtype'],self.limits.max_array_bytes)
+                        after=self._file_stat(name)
+                        if before!=after:raise ValueError('Image-bank shard changed during full verification')
+                        snapshots[name]=after
                 if end!=case.n_supports:raise ValueError('Complete native support roster required')
-            if {p.name for p in self.directory.iterdir()}!=names:raise ValueError('Unexpected/incomplete bank members')
-        except Exception:self._invalid=True;raise
-        return self
+            if self._member_names()!=names:raise ValueError('Unexpected/incomplete bank members')
+            snapshots['bank.json']=self._file_stat('bank.json')
+            if snapshots['bank.json']!=metadata_before:raise ValueError('Image-bank metadata changed during full verification')
+            if active:
+                if snapshots!=dict(self._pass_snapshots):raise ValueError('Enclosing image-bank snapshot changed')
+                self._validate_live()
+            else:self._snapshots=MappingProxyType(snapshots)
+        except Exception:
+            self._invalid=True;self.ledger.add('imagebank_full_validation_failures');raise
+        self.ledger.add('imagebank_full_validation_returns');return self
+    def validate(self):
+        return self._validate_live() if self._pass_frames else self._validate_full()
+    def verify_checkpoint(self):
+        """Force complete original-H and bank hashes, including inside a pass."""
+        self.ledger.add('imagebank_checkpoint_entries')
+        try:result=self._validate_full()
+        except Exception:self.ledger.add('imagebank_checkpoint_failures');raise
+        self.ledger.add('imagebank_checkpoint_returns');return result
     @contextmanager
-    def lease(self):
-        self.validate()
-        try:yield self;self.validate()
-        except Exception:self._invalid=True;raise
+    def lease(self,case_ids=None):
+        """One full-bank snapshot; nested numeric rosters may only narrow it."""
+        self.ledger.add('imagebank_pass_entries');frame=None
+        try:
+            ids=(self._pass_frames[-1]['case_ids'] if self._pass_frames else self.case_ids) if case_ids is None else checked_ids(case_ids,'image pass case')
+            if not set(ids)<=set(self.case_ids):raise ValueError('Image pass outside complete bank roster')
+            if self._pass_frames:
+                if not set(ids)<=set(self._pass_frames[-1]['case_ids']):raise ValueError('Nested image pass must be a subset of its enclosing roster')
+                self._validate_live();self.ledger.add('imagebank_nested_pass_entries')
+            else:
+                self._validate_full();self._pass_snapshots=self._snapshots
+                self._pass_token=stable_id(dict(bank=self.identity,directory=str(self.directory),
+                    snapshots=dict(self._snapshots),original_H=self._meta['cases']))
+            frame=dict(case_ids=tuple(ids),token=self._pass_token);self._pass_frames.append(frame)
+            self.ledger.event('imagebank_pass_admission',case_ids=list(ids),snapshot_token=self._pass_token,depth=len(self._pass_frames))
+            yield self
+            if self._pass_frames[-1] is not frame:raise ValueError('Image-bank pass stack mismatch')
+            if len(self._pass_frames)==1:self._validate_full()
+            else:self._validate_live()
+            self.ledger.add('imagebank_pass_returns')
+        except BaseException:
+            self._invalid=True;self.ledger.add('imagebank_pass_failures');raise
+        finally:
+            if frame is not None:
+                if self._pass_frames and self._pass_frames[-1] is frame:self._pass_frames.pop()
+                else:self._invalid=True;self._pass_frames.clear()
+            if not self._pass_frames:self._pass_token=None;self._pass_snapshots=None
     def _read(self,spec,start,stop):
         path=self.directory/spec['file']
         offset,size=_npy_header(path,spec['shape'],spec['dtype'],self.limits.max_array_bytes)
@@ -267,6 +363,8 @@ class ImageBank:
         return torch.from_numpy(full[start:stop].copy())
     def _rows(self,cid,start,stop,names):
         if self._invalid:raise ValueError('Invalidated image bank')
+        if self._pass_frames and cid not in self._pass_frames[-1]['case_ids']:
+            self._invalid=True;raise ValueError('Numeric image read outside active pass roster')
         case=self._source.case(cid)
         if (cid not in self.case_ids or case.identity!=self._meta['cases'][cid] or type(start) is not int
                 or type(stop) is not int or not 0<=start<stop<=case.n_supports or stop-start>self.limits.row_block):

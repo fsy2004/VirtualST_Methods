@@ -1,0 +1,25 @@
+{
+  "schema": "virtualst.optimized.assay_resource_invocation.v005",
+  "recorded_utc": "2026-10-21T08:37:59.734919+00:00",
+  "status": "RESOURCE_WORK_COMPLETE_CLI_TERMINAL_EMIT_ERROR_PRESERVED_ROOT_VERIFIED",
+  "invocations": 1,
+  "child_pid": 41932,
+  "child_create_time": 1792571750.3013525,
+  "root_exec_session_id": 23748,
+  "plan": {
+    "path": "protocols/NATIVE_RESPONSE_OPTIMIZED_B_ASSAY_PROFILE_20261021_v005.json",
+    "bytes": 8135,
+    "sha256": "f13cfea231cfbfb1fada960a9ddb2f28d5bdadee11a8e2b154206286388c1c29"
+  },
+  "output": "work/research_hub_20261016/native_response_optimized_assay_profile_v005/profile01",
+  "supervisor": "work/research_hub_20261016/native_response_optimized_assay_profile_v005/profile01_supervisor.json",
+  "scientific_fits": 0,
+  "C_held_target_accesses": 0,
+  "no_retry_or_cap_extension": true,
+  "server": "OFFLINE_NO_PROBES_CONNECTIONS_CREDENTIALS",
+  "terminal_result": {
+    "path": "knowledge/research_hub_20261016/native_response_optimization_v001/assay_resource_root_intake_v005.json",
+    "bytes": 2810,
+    "sha256": "225a13f587919a3be377751a4247105d5d044701c4892b8b26136de78d8deff8"
+  }
+}

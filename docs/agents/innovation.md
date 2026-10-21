@@ -45,3 +45,14 @@ state, useful change and losing regimes before preparing the next scientific car
 This is a work-priority correction, not a new approval stage. Current real-run
 queue is empty; all old source/cards/results stay frozen. Final mainline and
 material direction/resources remain user-owned. Keep the same sole PLAN.
+
+
+## D297 / Positive operation first
+
+For every method iteration apply the concrete positive technical-contribution
+rule in protocols/RESEARCH_PRINCIPLES_20261014.md#d297--concrete-positive-technical-innovation.
+Deliver its mathematical object, executable forward operation, complete learning/
+inference rule and resulting useful capability. Give the technical contribution
+first; evaluation/comparability/falsification supply evidence for that construction.
+When increment is insufficient, repair the responsible technical mechanism under
+the continuing user authority and preserve the previous outcomes.

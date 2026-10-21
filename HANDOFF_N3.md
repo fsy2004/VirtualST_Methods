@@ -1,3 +1,112 @@
+# D300 CURRENT / Resource work closed; inspected private source sync then NEW actual card
+
+D300 / 2026-10-21T08:50:51.907404+00:00: v005 actual B-only resource WORK COMPLETE at248.782s/supervisor249.422s/RSS455471104B:781Bsupports/128genes/99968selectedentries,3cachebuilds/3diskreuses, first/reusedvalues+maskSHA identical, complete original/source endhashes verified. Physicalleaf329848371B/logical220498722B plus20889776517Bfullhashes;4completebankvalidations. No model/optimizer/C/heldtruth. CLIexit1 AFTER complete report persistence due duplicate elapsed_seconds terminalemit; original report/FAILED/source retained, ROOT independently verified all10phase receipts/endpins/caps. No qualifier rerun or altered result. NEW futureTools qualifier/actualrunner emitter fixed;2actualfunctionASTmetadata regressionPASS/no programmain/fit/data. Source39targeted coverage/resource qualified for ONE NEW same-model finite LOCAL actual card under unchanged data/hypers/endpoints/caps. Positive-local-frame option complete internally/unreleased; no efficacy/currentmainline claim. ServerOFFLINE.
+
+Follow currentSTATE/PLAN and assay_resource_root_intake_v005.json. No live job; no new compaction event inferred. Earlier RUNNING labels below are historical.
+
+# D299 CURRENT / v005 qualifier; positive-operation internal option
+
+D299 / 2026-10-21T08:37:59.734919+00:00: controlled complete ImageBank pass/root fit+held+newH integration computationally accepted after bank16 all11affectedPASS/sourceunchanged; same invented four-arm saved means BITEXACT to guards15. Source intakev005 pins12production/12fixture-tests/18closure;39distinct targeted contractswithreuse, not39finalsuite or prior48rerun. Complete originalH/bank admission/end+everyprecommit hashes remain; active internal checks use all-member stats/binding and unchanged used-shard digest. Static4fitfullhashcount362->80 is source-count, not measuredwhole-run speedup. ONE NEW v005 B-only qualifier300s/3.5GiB RUNNING ownedPID41932/exec23748 under NEWscriptv003. AllsourcehelpersALLSTOP. Positive-operationv002 MD/JSON FULL-read and analytically intaken: local F_i insidebothresponseA_ij=B_ijF_j anddecoderc_RW F_i z_i, fixedlocalK/globalD increases. Complete internal optionUNIMPLEMENTED/UNMEASURED/UNRELEASED, no scientific failure inferred fromIO; finalmainline user-owned. ServerOFFLINE, oldscientificv001 andqualifierv003/v004CLOSED.
+
+Follow STATE/source_intake_v005 and manifests/native_response_optimized_assay_20261021_invocation_v005.json. This is ongoing V022 work, not another observed compaction. No duplicate continuation.
+
+Earlier current labels below are historical:
+
+# D298 CURRENT / V022 guard closure; v004 B-only resource qualification RUNNING
+
+Sole ROOT V022 01a159f5-d263-7541-b2f8-825bd1fd417f; same repo/PLAN13.11. No observed
+new compaction event. Root21/review20/next25;app11/review10/next15,no due review.
+Latest direct user D297: innovation must be a concrete positive mathematical,
+model, learning or inference operation and useful capability. Comparable designs
+and falsifiable questions supply evidence. Continue/self-repair insufficient gain;
+final scientific mainline remains user-owned. Principles/innovation workflow updated.
+
+D293 source cache/Cseal/native statistics integration complete24targeted contracts;
+all original failures retained. Missing import, single workspace and Windows cache
+MAX_PATH repaired. Source intakev003 pins old repair. V003 B-only qualifier CLOSED
+Timeout300.016s/supervisor300.906s/RSS430264320B,1282728native entries,
+10944512leaf/10744668logical bytes plus9377459027full-hash bytes;0fits/C/heldtruth.
+No cap extension/retry. Metadata call-path benchmark on ONE invented file gave
+0.9333654s old/0.0660588s candidate per1000calls, equal snapshots; no whole-run gain.
+
+D296 new direct nofollow stat/member entry-end guard repair after that terminal:
+all source admission/end/commit hashes and physical leaf authentication retained.
+Persisting snapshot-detectable source/cache changes fail before returned reads;
+cooperative integrity does not guarantee catching every restored transient change.
+All helpersALLSTOP. ROOT guards14 all19affected contracts PASS, source unchanged;
+source_intake_v004.json accepts28distinct targeted contracts with prior evidence
+reuse, not28finalsuite or old48rerun. Genuine4fit/C/held/fresh-rescore/newHsubset PASS.
+
+NOW: ONE NEW same300s/3.5GiB B-only qualifier v004 RUNNING ownedPID16928/exec13207,
+manifest manifests/native_response_optimized_assay_20261021_invocation_v004.json,
+plan protocols/NATIVE_RESPONSE_OPTIMIZED_B_ASSAY_PROFILE_20261021_v004.json,
+output work/research_hub_20261016/native_response_optimized_assay_profile_v004/profile01.
+Follow SAME process to terminal. Source frozen; do not edit/retry/cap-extend. No
+optimizer/model factory/C or held target capability. Original conversions/saved
+H bank reused read-only; old actual v001/run01 remains CLOSED with no effect score.
+NEXT after resource closure: inspected private exact-byte source sync, NEW same-model
+finite local actual card (same original constraints), invokeONCE and follow saved
+outcomes. If inadequate actual increment, positively reconstruct responsible model/
+learning/inference mechanism and preserve prior results. No extra ordinary gate.
+ServerOFFLINE/no probes/connections/credentials; no global memory/automation.
+GitHEADc963/currentD293-D298 uncommitted; gh account/private/main MATCHc963 verified.
+
+Earlier D294 transfer and older source labels below are historical:
+
+# D294 / V021 to V022 CURRENT: complete source-equivalent assay execution
+
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods, sole PLAN13.10. READY sole hub V022 01a159f5-d263-7541-b2f8-825bd1fd417f replaces V021 01a15971-ff30-7f60-a008-d64932495b69 after final actual-ID registration; predecessor permanently ALLshared/index/Git/server/source STOPPED. All source writers ALLSTOP; no science/runtime job. Child READ_ONLY until final actual-ID ACK; ONE allowed startup write work/research_hub_20261016/hub021_child_readonly_READY.json. No clone/worktree/new scientific project. Model requested gpt-6.1-sol/ultra; critical new direction only gpt-6-astra/ultra, no fallback or hidden runtime claim. METHODV015 01a14d5b-d9f9-77d1-b009-1565ef7d96b0 and LITV004 01a14d2c-e1d0-7891-8e1d-c8eb429ae6fe remain frozen STOPPED, do not wake. Sidebar section24e5a793-f3cd-4b58-813a-5197171c5776 actual name VirtualST 方法研究. Root21/review20/next25; app10 before creation->11/review10/next15, NO review due (D287 completed joint root20/app10).
+
+Latest direct user: 继续往后优化推进一直做到需要开服务器做最小验证为止如果本地可以验证就在本地验证，先把算法范式模型优化好再验证. Continue authorized method/model construction and local minimal validation to actual completion or a genuine concrete server-start requirement. Native expected observed captured counts, H-only deployment, original supports and patient denominators persist. Final scientific mainline remains user-owned. Server OFFLINE/no probes/connections/credential reads; no automation/global-memory writes.
+
+## Exact current frontier
+
+Read full coordination/research_hub_20261016/NATIVE_RESPONSE_ASSAY_EXECUTION_v002.md then the exact source and three new receipts pinned by knowledge/research_hub_20261016/native_response_optimization_v001/compaction_checkpoint_hub021.json. D293 source/cache/prep/persistence draft UNVALIDATED:12production files (new assay_cache.py) and8fixture/test files. ROOT C cache integration in learning.py is still unwritten. All D293 helpers were source/static-only; zero imports/AST/compile/tests/fits after dispatch. ROOT added Limits.max_assay_leaf_cache_bytes default8388608 and rejects larger quotas. Do not inherit old48 computational passes as new cache acceptance.
+
+Data helper /root/review021_data owns source.py+assay_cache.py+test_assay_cache.py, method helper /root/review021_method owns preparation.py+test_model_preparation.py, state reviewer /root/review021_code owns persistence.py+static receipt. Each receipt under knowledge/research_hub_20261016/native_response_optimization_v001/ ends ALLSTOP; no old helper owns further writing. Review residual findings recorded there before execution; successor can use new disjoint delegates if useful, ROOT alone executes.
+
+Raw panel cache is input alignment, not fitted state. Bind original assay identity, full H identity, supports/input roots and canonical selected gene SET, reuse only identical inputs; independent full-F may rank same gene set differently. Fitted B means/scales/frame/inventory remain cohort-owned. self.assays must remain original DirectoryAssay; HOnlySession has no assay/cache. Own C target arithmetic and cache build occur after each learner's ALL_C_PREDICTIONS_SEALED, even if another arm already has immutable raw C data. Cache payloads stay outside deployed state and original-assay directory.
+
+Native column scans assemble ONE bounded row_block x canonical-union workspace, checked before allocation, then reduce original canonical block shapes in original row/case order. This avoids source fragmentation while preserving numerical reduction semantics. Original per-reader immutable-byte leaf LRU <=8MiB is active only within nested original leases; original full hashes at admission/end/before optimizer commit remain. Cheap live axis/stat guards, immutable snapshots, active-yield guards and ledger costs must stay honest. Panel cache actual genes served via original_blocks must remain original-present native order; absent panel genes remain NaN/False in aligned assay_block, never mistaken for original-present genes.
+
+## Actual attempts and evidence limits
+
+Old card protocols/NATIVE_RESPONSE_OPTIMIZED_LOCAL_ACTUAL_20261020_v001.json SHAcb0be4988d00634231f03baef848bacbb7ea298671604d717e0fff0d8e137db7/run01 was invoked ONCE and is CLOSED. OwnedPID5760/create_time1792508405.4579382 terminated by ROOT, exit15,743.109s/sampleRSS2281299968B. Last725.641s progress measured27346337792physical/1992528logical assay bytes=13724.443x; one fit-function entry, zero observed optimizer attempts/returned predictors, no held prediction/truth/score. Tail work after checkpoint UNKNOWN; external kill gives no live-state rollback promise. All input conversions/H banks/progress/rawlogs preserved. Scientific effectiveness UNKNOWN; root cause is original-column request fragmentation and repeated leaf hash/read. Never reinvoke old card/output, extend its cap or call this a biological/model failure. Canonical result actual_intake_cost_result_v001.json, raw run01_source_cost_abort.json/supervisor are pinned.
+
+Deterministic ROOT io_red09 one test FAIL preserved:18874368physical bytes vs9216payload, expected<=36864. Same shuffled original-axis SourceSession.assay_block numerical values/mask passed before byte-bound assertion. Rerun in NEW namespace only after all draft integration/ALLSTOP. No wall-time threshold substituted for exact cost.
+
+Pre-D293 optimized evidence:48distinct consolidated constructed contracts (not48finalsuite). Original integrated/affected/review failures retained; workflow06 actual invented RGB independently fitted four arms, all8heldseals before2onceTruth, export/reload/freshprocess saved-only score/newH subset passed. Fifteen constructed fit entries=10complete+5incomplete,30fitstage commits plus separate reference/rollback work; not scientific efficacy. Old v001 three full-report JSONs irrecoverably overwritten, raw stdout/stderr/source snapshots remain; unknown nested work retained.
+
+Actual H-only profile03 COMPLETE with pinned local Kaiko/fullB1 295supports:52.218s total,20.297s prefix, sampledRSS2765697024B, GPUallocated458543104B/reserved568328192B. CPU/GPU prefix/feature/gradient within prospective tolerance. Zero RNA/optimizer. Prior profile01 CUDA-stat init failure and profile02 fractional geometry failure retained. Geometry_v002 stable axiswise overlap, no clamp/support removal; unchanged by D293, profile reusable subject source/image-backend match. No concrete server need established. Fresh input manifest24paired files+weight/runtime previously hashed; no downloads/installs needed.
+
+## Model and fixed new-card constraints
+
+Read model_construction_v001.md/json, coldprep_deployment_design_v001.md/json, root_model_challenges_v001.md and current source contract when needed. Existing owned optimized model stays unchanged: frozen private fullgene direct d0; uncentered masked residual Stiefel V, fixed s_Z/c_R; signed directed U sphere response, normalized nuisance/relative omega/gamma/rho; one B-global nu and exact all-B normalization VJP; unchanged v002 finite-F/custom-zero first-order solver; full rollback AdamW+projected V/U steps; finalB nu/freeze; all-C H prediction seals then scalar alpha. No hidden oldcache-owner forging or causal/cell/fine-field identification.
+
+Independent optimized_inverse/full_F_native_direct/same_B_native_direct/independent_residual_eco learners, own fitted stats/tails/baseline/frame. Own frozen-prefix distinct-role-tail recipe CPU64 head/solver with explicit GPU32 image/castVJP, full original geometry/inventory before output subset. Native risk preserves all original patient denominators, observed zeros, missing NaN omitted; no heldRNA at deployment. All arm exports/preflights/reloads/predictions seal before once-only held truth, saved-only NumPy/fresh-process scorer.
+
+Prospective NEW actual source/card may follow ONLY equivalence/resource closure, with same source data/model/hypers/endpoints/caps: B=B1/C1/D1,C=A1,held=E1/F1/G2/H1,3487originalsupports,128Bselectedgenes,rank2,seed41,warm/init/joint6/direct18,4independent fits,72transactions planned,16heldseals before4onceTruth,7200s,RSS3.5GiB/GPUallocator4GiB. Primary mean4patient relative rawMSE gain inverse over independentfullFdirect, >20minimum/~30target; no3/4gate. Same8HER2ST are adaptive engineering material; donor aliases/QC/MPP/capture/pretraining UNKNOWN, printedoligodT native1kST notVisium/cells. No prospective independent confirmation or efficacy claim.
+
+## Exact next actions after final actual-ID ACK
+
+1. After final actual-ID ACK read the D293 contract and exact authored source/receipts. Draft is UNVALIDATED; no D293 imports/AST/compile/tests/fits after helper dispatch. Review ROOT cap change and helper static findings; do not report prior48 checks as new-cache acceptance.
+2. Complete ROOT learning.py C integration: after ALL_C_PREDICTIONS_SEALED and before C target arithmetic, session.install_panel_cache(tuple(prepared_C),prep.gene_ids,directory/'target_cache',deadline=deadline) when C exists. No C cache in prepare_native; each learner owns its own all-C seal before target use even if raw cache exists from a prior arm.
+3. Run only affected NEW source/prep/cache/codec and genuine invented four-arm pipeline where needed after ALL writers STOP. First make io_red09 amplification feedback green in NEW output namespace; verify exact old numerical statistics/reduction shape/order, shuffled original columns, absent genes/masks/zeros/multicase patients, 8MiB bound/immutability/mutations/ancestry/nested leases/endhash, C/held barriers. Preserve original FAIL and all prior evidence.
+4. Perform one prospectively bounded actual B-only preprocessing/read resource qualification with exact original inputs, no optimizer and no held truth. Image profile03 remains applicable if image/backend unchanged. Pay full original hashes, native scans, aligned-cache creation/reuse/read/write and all peak payload/process memory. Diagnose implementation costs before method claims.
+5. If source equivalence/resource closure succeeds, freeze a NEW actual card/version and run ONCE locally: same model/biology/math, B=B1/C1/D1,C=A1,held=E1/F1/G2/H1,all3487supports,128gene rule,rank2,seed41,warm/init/joint6/direct18,72planned transactions,16heldseals before4onceTruth,7200s/RSS3.5GiB/GPUallocator4GiB, same primary mean-patient relative raw-MSE >20minimum/~30target. Do not reopen old v001/run01 or rescue caps/steps/rank/panel/seeds.
+6. Continue complete own-family method construction and authorized grouped local minimal validation to actual completion or a genuine concrete server-start requirement. Server remains OFFLINE: no probes/connections/credentials. Final scientific mainline remains user-owned; no extra ordinary approval gate.
+7. Inspect final diff/staged scope/account/private repository/live remote before authorized small-text exact-byte sync. Last confirmed receipt049 remote c963f0b; current D293/D294 dirty/uncommitted. Local origin/main may still be stale0a466d9; use API/Git facts, never force/overwrite unknown branch or upload data/weights/caches/PDFs.
+
+Mandatory recovery: full USER_RESEARCH_PROMPT.md and current PLAN.md separately, principles/currentSTATE/latestdecisions/liveGit, exact pending sources. Verify manifest critical/current draft/frozen624 and unchanged preparation8 plus creation2 canonical pins. Startup can wait for parent creation metadata if raced; do not edit canonical/source, import project or run tests/actual inputs. Write exactly ONE work/research_hub_20261016/hub021_child_readonly_READY.json, report pin and wait final parent actual-ID ACK. Parent then permanently stops ALL shared/index/Git/server/source writing. Historical manifests/notes are not new compaction triggers.
+
+Git HEADc963f0b0ba5e75a26095fa8ecd76910eeca3a17d/treea69856c8c5163413779838446b7a2d8ca6da3d45, main; private exact REMOTE verified by API receipt049, live not rechecked for this transfer. origin/main tracking may be0a466d9. D293/D294 dirty uncommitted, preserve all owners. No forced push, unknown branch overwrite, raw arrays/weights/restrictedPDF/cache export. Inspect diff/staged paths/private identity/live API before authorized sync after acceptance.
+
+Earlier dated records follow as history; current D294 frontier overrides historical RUNNING/unimplemented labels:
+
+# D293 CURRENT / No running science job; repair source execution
+
+D293 / 2026-10-20T15:21:47.780630+00:00: exact run01 CLOSED by ROOT owned-PID termination after verified cold-intake pathology, not timeout/efficacy failure. Last725.641s:27,346,337,792physical/1,992,528logical assay bytes (13724.4x),1fit-function entry,0observed optimizer attempts/returned predictors, no heldtruth/score. Supervisor743.109s exit15/sampledRSS2281299968B; post-checkpoint workUNKNOWN. Preserve all artifacts/oldcard, no retry/rescue. Deterministic io_red09 reproduced18,874,368B versus9,216B payload and failed bound as intended. NEW NATIVE_RESPONSE_ASSAY_EXECUTION_v002 source contract: original-column statistics + bounded verified immutable leaf snapshots + explicit raw-ancestry aligned panel caches. Same biology/math/model/hypers/roles/supports/endpoints/caps; exactly12productionfiles (NEWassay_cache.py),3disjoint source-only helpers/ROOT integration, no execution untilALLSTOP. ServerOFFLINE/no probes/credentials. Qualify source/resource then freeze a NEW actual card; finalmainline user-owned.
+
 # D292 CURRENT / Local actual job RUNNING: follow, never reinvoke
 
 D292 / 2026-10-20T15:03:06.317423+00:00: NEW exact LOCAL card cb0be4988d00634231f03baef848bacbb7ea298671604d717e0fff0d8e137db7 invokedONCE, owned childPID5760/exec10781 RUNNING, source0a466d9 frozen. Invocation manifests/native_response_optimized_local_actual_20261020_invocation_v001.json. All8fullH rosters admitted; B/C original assays converted, common prefix bank building. Follow SAME process/output/rawlogs/progress; NEVERreinvoke/retry/change source/card/caps/outcomes. Expected4independent predictors/72finite stage transactions/16held seals before4onceTruth ifcomplete, outcomesNOTAVAILABLE. Source helpers ALLSTOP; serverOFFLINE/no probes/credentials; finalmainline user-owned. Exact PID create_time protects reuse; if execsession inaccessible after transfer follow PID and terminal artifacts. No final efficacy from running status.
@@ -438,3 +547,6 @@ D280 FINAL ACTUAL-ID REGISTRATION / 2026-10-19T14:08:15.600855+00:00: READY sole
 
 
 D286 FINAL ACTUAL-ID REGISTRATION / 2026-10-20T13:20:01.992532+00:00: READY sole hub V021 01a15971-ff30-7f60-a008-d64932495b69; predecessor V020 01a15477-32e0-7ad2-b644-bc55f90c5ee0 permanently ALL shared/index/Git/server/source STOPPED after this registration. Exact READY,18critical pins,8unchanged preparation canonical pins+2creation metadata pins and624frozen authority ENTRIES independently MATCH. D285 optimized-model mathematics/coldprep design COMPLETE INTERNAL but UNIMPLEMENTED/UNMEASURED;0newsource/imports/AST/compile/tests/fits/scientificdataweights. AllD285 helpers plus readonly pin auditor ALLSTOP; METHODV015/LITV004 stay frozenstopped. Sidebar54/membertrue. Root20/review15/next20 andAPP10/review5/next10 BOTH DUE. Successor completes ONE combined actual-source full-stack review after ACK, then implements complete optimized residual-native learning/source/deployment/independentcontrols and necessary constructed obligations, followed by ONE grouped prospective minimum real validation LOCALLY if feasible. No concrete server dependency established; local raw data/Kaiko/isolatedtimm present by metadata, throughput/peakUNKNOWN. Latest continuous user authorization persists. ServerOFFLINE/no probes/connections/credentials. LocalHEADab27c0a/currentD285-D286 UNCOMMITTED. No efficacy/clinical/finalmainline claim.
+
+
+D294 FINAL ACTUAL-ID REGISTRATION / 2026-10-20T15:43:47.824312+00:00: READY sole hub V022 01a159f5-d263-7541-b2f8-825bd1fd417f; predecessor V021 01a15971-ff30-7f60-a008-d64932495b69 permanently ALL shared/index/Git/server/source STOPPED after registration. Exact READY,48critical pins,8unchanged preparation canonical+2creation pins and624older frozen authority entries MATCH. D29312production/8fixture-test draft UNVALIDATED; ROOT C-seal cache integration and all new execution pending. All3helpers ALLSTOP; original actualcard/run01 CLOSED no efficacy/heldtruth, no old retry. Sidebar55/membertrue. Root21/review20/next25;APP11/review10/next15, no review due. Continue exact I/O source-equivalence/targeted checks/B-only resource qualification then NEW same-model finite local actual card under continuing user mandate. ServerOFFLINE/no probes/credentials; finalmainline user-owned. HEADc963f0b/currentD293D294UNCOMMITTED.

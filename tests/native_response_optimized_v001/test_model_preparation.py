@@ -5,6 +5,7 @@ real pretrained encoder, assay or scientific validation.
 """
 from dataclasses import replace
 from pathlib import Path
+import math
 import tempfile
 import time
 import unittest
@@ -82,6 +83,89 @@ def setup_at(directory,*,ones=False):
     prep=prepare_native(session,bank,('a','b','c'),config=cfg,limits=limits,ledger=ledger,deadline=deadline)
     prepared={cid:prepare_H(session.case(cid),bank,prep,config=cfg,limits=limits,ledger=ledger,deadline=deadline) for cid in prep.B_case_ids}
     return session,engine,bank,prep,prepared,cfg,limits,ledger,deadline,truth
+
+
+def native_columns_fixture(directory):
+    """Independent shuffled assay axes, missing columns and a two-case patient."""
+    root=Path(directory);limits=Limits(row_block=2,gene_block=2,max_supports=64,max_genes=64)
+    ledger=Ledger();config=FitConfig(panel_size=3,rank=2,morphotypes=2,fixed_channels=2,
+        learned_channels=2,width=4,axis_steps=2,inventory_steps=1,pcg_iterations=100)
+    data={
+        'a':('p1',('tie_b','g2','g0','only_p1','tie_a','g1'),
+             {'tie_a':[5.,float('nan')],'tie_b':[5.,5.],'g0':[10.,10.],
+              'g1':[0.,float('nan')],'g2':[float('nan'),1.],'only_p1':[100.,100.]}),
+        'b':('p1',('g1','g0','tie_a','tie_b','g2'),
+             {'tie_a':[5.,5.,5.],'tie_b':[5.,5.,5.],'g0':[10.,10.,10.],
+              'g1':[1.,2.,0.],'g2':[1.,0.,float('nan')]}),
+        'c':('p2',('tie_b','tie_a','g1','g0'),
+             {'tie_a':[5.,5.],'tie_b':[5.,5.],'g0':[10.,10.],'g1':[2.,0.]}),
+        'd':('p3',('tie_b','g0','g1','tie_a','g2'),
+             {'tie_a':[1.,1.],'tie_b':[30.,30.],'g0':[0.,0.],'g1':[0.,0.],'g2':[0.,0.]})}
+    cases=[];assays={};truth={}
+    for j,(cid,(patient,genes,columns)) in enumerate(data.items()):
+        n=len(columns[genes[0]]);y=torch.tensor([[columns[g][i] for g in genes] for i in range(n)],dtype=torch.float64)
+        mask=~torch.isnan(y);path=root/(cid+'.png')
+        rgb=np.full((64,96,3),80+20*j,dtype=np.uint8);Image.fromarray(rgb).save(path)
+        case=HCase(cid,patient,tuple('s'+str(i) for i in range(n)),
+            torch.tensor([[16.+20*i,24.+3*i] for i in range(n)],dtype=torch.float64),
+            torch.zeros(n,dtype=torch.int64),path,24,source_id='source_'+patient)
+        assays[cid]=write_assay(root/('assay_'+cid),y,mask,case.support_ids,genes,limits,ledger)
+        cases.append(case);truth[cid]=(patient,genes,y.clone(),mask.clone())
+    session=SourceSession(cases,assays,limits=limits,ledger=ledger)
+    engine=ImageEngine(factory,device='cpu',base_reference=BASE,limits=limits,ledger=ledger)
+    deadline=time.monotonic()+600
+    bank=engine.prepare(session.H_only(),tuple(data),root/'bank',deadline)
+    return session,bank,config,limits,ledger,deadline,truth
+
+
+def dense_reference_native_statistics(truth,case_ids,config,limits,panel_set=None):
+    """Independent tiny aligned reference retaining the pre-repair reductions.
+
+    Dense matrices exist ONLY for the explicitly invented few-row test fixture.
+    Neither new original_blocks nor panel caches enter this reference.
+    """
+    ids=tuple(sorted(case_ids));union=tuple(sorted({g for cid in ids for g in truth[cid][1]}))
+    patients=tuple(sorted({truth[cid][0] for cid in ids}));P=len(patients)
+    aligned={};N={p:0 for p in patients};number={p:torch.zeros(len(union),dtype=torch.int64) for p in patients}
+    for cid in ids:
+        patient,genes,y,mask=truth[cid];lookup={g:i for i,g in enumerate(genes)}
+        a=torch.full((len(y),len(union)),float('nan'),dtype=torch.float64);m=torch.zeros_like(a,dtype=torch.bool)
+        for j,g in enumerate(union):
+            if g in lookup:a[:,j]=y[:,lookup[g]];m[:,j]=mask[:,lookup[g]]
+        aligned[cid]=(a,m);N[patient]+=len(y)
+        for r0 in range(0,len(y),limits.row_block):
+            r1=min(len(y),r0+limits.row_block)
+            for g0 in range(0,len(union),limits.gene_block):
+                g1=min(len(union),g0+limits.gene_block)
+                number[patient][g0:g1]+=m[r0:r1,g0:g1].contiguous().sum(0)
+    means={p:torch.zeros(len(union),dtype=torch.float64) for p in patients}
+    for cid in ids:
+        patient=truth[cid][0];y,m=aligned[cid]
+        for r0 in range(0,len(y),limits.row_block):
+            r1=min(len(y),r0+limits.row_block)
+            for g0 in range(0,len(union),limits.gene_block):
+                g1=min(len(union),g0+limits.gene_block);v=y[r0:r1,g0:g1].contiguous();mask=m[r0:r1,g0:g1].contiguous()
+                denominator=number[patient][g0:g1].clamp_min(1).to(torch.float64)
+                means[patient][g0:g1]+=(torch.where(mask,v,torch.zeros_like(v))/denominator[None]).sum(0)
+    eligible=torch.stack([number[p]>0 for p in patients]).all(0)
+    rank_mean=torch.stack([means[p]/P for p in patients]).sum(0)
+    rank=sorted((j for j,g in enumerate(union) if eligible[j] and (panel_set is None or g in panel_set)),
+                key=lambda j:(-float(rank_mean[j]),union[j]))[:config.panel_size]
+    genes=tuple(union[j] for j in rank);D={p:int(number[p][rank].sum()) for p in patients}
+    weight=torch.zeros(len(rank),dtype=torch.float64);total=torch.zeros_like(weight);second=0.
+    for p in patients:weight+=number[p][rank].to(torch.float64)/D[p]/P
+    for cid in ids:
+        patient=truth[cid][0];a,m=aligned[cid];y=a[:,rank].contiguous();mask=m[:,rank].contiguous()
+        for r0 in range(0,len(y),limits.row_block):
+            r1=min(len(y),r0+limits.row_block)
+            for g0 in range(0,len(rank),limits.gene_block):
+                g1=min(len(rank),g0+limits.gene_block);v=y[r0:r1,g0:g1].contiguous();obs=mask[r0:r1,g0:g1].contiguous()
+                safe=torch.where(obs,v,torch.zeros_like(v))
+                denominator=torch.full((g1-g0,),float(D[patient])*P,dtype=torch.float64)
+                total[g0:g1]+=(safe/denominator[None]).sum(0)
+                scaled=safe/math.sqrt(D[patient])/math.sqrt(P);second+=float(scaled.square().sum())
+    return dict(genes=genes,D=D,N=N,initial_means=total/weight,second_moment=second,
+                c_B=torch.tensor(math.sqrt(max(1.,second)),dtype=torch.float64),union=union)
 
 
 class ModelPreparationContracts(unittest.TestCase):
@@ -223,6 +307,63 @@ class ModelPreparationContracts(unittest.TestCase):
         self.assertTrue(torch.isinf(y.square().sum()))
         scaled=y/(2.**.5)
         self.assertTrue(torch.isfinite(scaled.square().sum()))
+
+
+class NativeColumnPreparationContracts(unittest.TestCase):
+    def setUp(self):
+        self.temp=tempfile.TemporaryDirectory();self.addCleanup(self.temp.cleanup)
+        (self.session,self.bank,self.config,self.limits,self.ledger,
+         self.deadline,self.truth)=native_columns_fixture(self.temp.name)
+
+    def assert_statistics_exact(self,prep,reference):
+        self.assertEqual(prep.gene_ids,reference['genes']);self.assertEqual(prep.patient_D,reference['D'])
+        self.assertEqual(prep.patient_N,reference['N'])
+        self.assertTrue(torch.equal(prep.initial_means,reference['initial_means']))
+        self.assertTrue(torch.equal(prep.c_B,reference['c_B']))
+        self.assertEqual(prep.metadata()['fit']['second_moment'],reference['second_moment'])
+        self.assertEqual(prep.metadata()['fit']['original_union_gene_ids'],list(reference['union']))
+
+    def test_shuffled_original_columns_exact_multicase_reference_and_B_cache_barrier(self):
+        B=('a','b','c');expected=dense_reference_native_statistics(self.truth,B,self.config,self.limits)
+        self.assertEqual(expected['genes'],('g0','tie_a','tie_b'))
+        installs=[];installed=False;original_install=self.session.install_panel_cache;original_read=self.session.assay_block
+        def install(ids,genes,directory,*,deadline):
+            nonlocal installed
+            self.assertEqual(tuple(ids),B);self.assertEqual(tuple(genes),expected['genes'])
+            self.assertEqual(Path(directory),self.bank.directory.parent/'assay_panel_caches')
+            result=original_install(ids,genes,directory,deadline=deadline)
+            installed=True;installs.append(result);return result
+        def panel_read(cid,r0,r1,genes):
+            self.assertTrue(installed,'Aligned reads occurred before native statistics selected/installed B panel')
+            self.assertIn(cid,B);self.assertTrue(set(genes)<=set(expected['genes']))
+            return original_read(cid,r0,r1,genes)
+        with patch.object(self.session,'install_panel_cache',side_effect=install),patch.object(self.session,'assay_block',side_effect=panel_read),patch.object(self.session,'original_blocks',wraps=self.session.original_blocks) as scans:
+            prep=prepare_native(self.session,self.bank,tuple(reversed(B)),config=self.config,limits=self.limits,
+                ledger=self.ledger,deadline=self.deadline)
+        self.assert_statistics_exact(prep,expected);self.assertEqual(len(installs),1)
+        statistic_scans=scans.call_args_list[:2*len(B)]
+        self.assertEqual([call.args[0] for call in statistic_scans],list(B)+list(B))
+        self.assertTrue(all(call.kwargs['gene_ids'] is None for call in statistic_scans))
+        self.assertTrue(all(call.args[0] in B for call in scans.call_args_list))
+        for ancestor in prep.ancestry:self.assertEqual(ancestor['assay_identity'],self.session.assays[ancestor['case_id']].identity)
+        self.assertFalse(any('cache' in key.lower() for key in prep.state_dict()))
+        self.assertNotIn('cache',str(prep.metadata()).lower())
+
+    def test_common_panel_full_F_has_own_native_ranking_scale_and_original_ancestry(self):
+        B=('a','b','c');F_ids=('a','b','c','d')
+        initial=prepare_native(self.session,self.bank,B,config=self.config,limits=self.limits,ledger=self.ledger,deadline=self.deadline)
+        common=tuple(reversed(initial.gene_ids));expected=dense_reference_native_statistics(self.truth,F_ids,self.config,self.limits,set(common))
+        self.assertEqual(expected['genes'],('tie_b','g0','tie_a'))
+        with patch.object(self.session,'original_blocks',wraps=self.session.original_blocks) as scans:
+            full=prepare_native(self.session,self.bank,F_ids,config=self.config,limits=self.limits,
+                ledger=self.ledger,deadline=self.deadline,panel_set=common)
+        self.assert_statistics_exact(full,expected)
+        self.assertEqual(set(full.gene_ids),set(initial.gene_ids));self.assertNotEqual(full.gene_ids,initial.gene_ids)
+        self.assertFalse(torch.equal(full.c_B,initial.c_B));self.assertEqual(full.B_case_ids,F_ids)
+        statistic_scans=scans.call_args_list[:2*len(F_ids)]
+        self.assertEqual([call.args[0] for call in statistic_scans],list(F_ids)+list(F_ids))
+        self.assertTrue(all(set(call.kwargs['gene_ids'])==set(common) for call in statistic_scans))
+        self.assertEqual({x['case_id'] for x in full.ancestry},set(F_ids))
 
 
 if __name__=='__main__':unittest.main()

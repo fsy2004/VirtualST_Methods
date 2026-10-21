@@ -7,18 +7,20 @@ hidden behind the source interface and an HOnlySession has no assay reference.
 """
 from __future__ import annotations
 
-from contextlib import contextmanager
+from contextlib import contextmanager, ExitStack
 from hashlib import sha256
 from pathlib import Path
 from types import MappingProxyType
 import json
 import math
 import os
+import stat
 
 import numpy as np
 import torch
 
-from .contracts import Limits, Ledger, canonical, checked_ids, file_record, stable_id, tensor_record
+from .contracts import Limits, Ledger, canonical, checked_ids, check_deadline, file_record, stable_id, tensor_record
+from .assay_cache import VerifiedLeafLRU, read_verified_member, native_column_plan, NATIVE_PLAN
 
 ASSAY_SCHEMA = 'virtualst.native_response_optimized.original_assay.v001'
 _LEAF_BYTES = 65536
@@ -60,7 +62,12 @@ def _regular(path):
 
 
 def _stat(path):
-    value = _regular(path).stat()
+    # Paths are canonically admitted by _regular at construction/header checks.
+    # Live guards retain nofollow regular-file checks without resolving every
+    # path component again for each immutable cached slice.
+    try:value = os.stat(path,follow_symlinks=False)
+    except OSError as error:raise ValueError('Regular source file required') from error
+    if not stat.S_ISREG(value.st_mode):raise ValueError('Regular source file required')
     return (value.st_size, value.st_mtime_ns, value.st_ctime_ns)
 
 
@@ -280,6 +287,10 @@ class DirectoryAssay:
             raise ValueError('Assay identity mismatch')
         self.support_ids = checked_ids(manifest['support_ids'], 'original support')
         self.gene_ids = checked_ids(manifest['gene_ids'], 'original gene')
+        self._axes=(self.support_ids,self.gene_ids)
+        self._gene_lookup={g:i for i,g in enumerate(self.gene_ids)}
+        self._invalid=False;self._pass_depth=0;self._pass_token=None
+        self._leaf_cache=VerifiedLeafLRU(self.limits.max_assay_leaf_cache_bytes,self.ledger)
         if len(self.support_ids) > self.limits.max_supports or len(self.gene_ids) > self.limits.max_genes:
             raise ValueError('Original assay axes exceed limits')
         if (manifest['measurement'] != 'author_retained_catalogue_native_captured_integer_counts'
@@ -306,16 +317,33 @@ class DirectoryAssay:
     @property
     def metadata(self): return _plain(self._manifest)
 
-    def _check_live(self):
-        if self.support_ids!=tuple(self._manifest['support_ids']) or self.gene_ids!=tuple(self._manifest['gene_ids']):
-            raise ValueError('Original assay axes changed')
-        for name, snapshot in self._snapshots.items():
-            if _stat(self.directory/name) != snapshot:
-                raise ValueError('Assay source changed during controlled pass')
-        for pin,snapshot in self._ancestors:
-            if _stat(pin['path'])!=snapshot:raise ValueError('Original raw assay ancestor changed')
+    @property
+    def in_pass(self):return self._pass_depth>0 and not self._invalid
+    @property
+    def pass_token(self):
+        if not self.in_pass:raise ValueError('Actual original source pass required')
+        return self._pass_token
+    @property
+    def leaf_cache_info(self):
+        return dict(active=self._leaf_cache.active,resident_bytes=self._leaf_cache.resident_bytes,
+                    peak_bytes=self._leaf_cache.peak_bytes,quota=self._leaf_cache.capacity,depth=self._pass_depth)
 
-    def validate(self):
+    def _invalidate(self):
+        self._invalid=True;self._leaf_cache.deactivate()
+
+    def _check_live(self):
+        try:
+            if self._invalid:raise ValueError('Invalidated original assay reader')
+            if self.support_ids is not self._axes[0] or self.gene_ids is not self._axes[1]:
+                raise ValueError('Original assay axes changed')
+            for name, snapshot in self._snapshots.items():
+                if _stat(self.directory/name) != snapshot:
+                    raise ValueError('Assay source changed during controlled pass')
+            for pin,snapshot in self._ancestors:
+                if _stat(pin['path'])!=snapshot:raise ValueError('Original raw assay ancestor changed')
+        except Exception:self._invalidate();raise
+
+    def _validate_content(self):
         self._check_live()
         for pin,snapshot in self._ancestors:
             if _record(pin['path'],self.ledger)!=pin:raise ValueError('Original raw assay ancestor content changed')
@@ -344,28 +372,32 @@ class DirectoryAssay:
         self._snapshots['assay.json'] = _stat(self.directory/'assay.json')
         return self
 
-    def _member_read(self, name, r0, r1, c0, c1):
-        spec = self._manifest['members'][name]; dtype = np.dtype(spec['dtype'])
-        if (r1-r0)*(c1-c0)*dtype.itemsize > self.limits.max_array_bytes:
-            raise ValueError('Returned assay block limit before allocation')
-        out = np.empty((r1-r0,c1-c0), dtype=dtype)
-        with (self.directory/spec['file']).open('rb') as stream:
-            for row in range(r0,r1):
-                start = (row*len(self.gene_ids)+c0)*dtype.itemsize
-                stop = (row*len(self.gene_ids)+c1)*dtype.itemsize
-                parts = []
-                for leaf in range(start//_LEAF_BYTES, (stop-1)//_LEAF_BYTES+1):
-                    lo = leaf*_LEAF_BYTES; amount = min(_LEAF_BYTES,spec['data_bytes']-lo)
-                    if amount > self.limits.max_array_bytes:
-                        raise ValueError('Physical assay leaf workspace exceeds limit')
-                    stream.seek(spec['offset']+lo); block = stream.read(amount)
-                    self.ledger.add('assay_physical_read_bytes',len(block)); self.ledger.add('leaf_hash_attempts')
-                    if len(block) != amount or sha256(block).hexdigest() != spec['leaves'][leaf]:
-                        raise ValueError('Assay leaf changed/truncated')
-                    self.ledger.add('leaf_hash_returns'); self.ledger.add('leaf_hash_bytes',len(block))
-                    parts.append(block[max(start,lo)-lo:min(stop,lo+amount)-lo])
-                out[row-r0] = np.frombuffer(b''.join(parts),dtype=dtype,count=c1-c0)
-        return out
+    def validate(self):
+        try:return self._validate_content()
+        except Exception:self._invalidate();raise
+
+    @contextmanager
+    def pass_lease(self):
+        """Nested original leases retain ONE immutable snapshot and bounded LRU."""
+        self.validate()
+        token=stable_id(dict(original=self._manifest['identity'],snapshots=self._snapshots,
+                             ancestors=[(pin,snapshot) for pin,snapshot in self._ancestors]))
+        if self._pass_depth and token!=self._pass_token:
+            self._invalidate();raise ValueError('Enclosing original source snapshot changed')
+        self._leaf_cache.activate(token);self._pass_token=token;self._pass_depth+=1
+        self.ledger.add('original_assay_pass_entries')
+        try:
+            yield self
+            # Every nested boundary still checks full raw/member hashes before
+            # an enclosing optimizer transaction can be committed.
+            self.validate();self.ledger.add('original_assay_pass_returns')
+        except Exception:self._invalidate();self.ledger.add('original_assay_pass_failures');raise
+        finally:
+            self._pass_depth-=1
+            if self._pass_depth==0:self._leaf_cache.deactivate();self._pass_token=None
+
+    def _member_read(self, name, r0, r1, c0, c1, *, _outer_guarded=False):
+        return read_verified_member(self,name,r0,r1,c0,c1,_outer_guarded=_outer_guarded)
 
     def read(self,row_start,row_stop,col_start,col_stop):
         _range(row_start,row_stop,len(self.support_ids),self.limits.row_block)
@@ -374,12 +406,13 @@ class DirectoryAssay:
             raise ValueError('Assay combined output limit before allocation')
         self._check_live(); self.ledger.add('assay_read_attempts')
         try:
-            y=self._member_read('counts',row_start,row_stop,col_start,col_stop)
-            mask=self._member_read('observed',row_start,row_stop,col_start,col_stop)
+            y=self._member_read('counts',row_start,row_stop,col_start,col_stop,_outer_guarded=True)
+            mask=self._member_read('observed',row_start,row_stop,col_start,col_stop,_outer_guarded=True)
             _validate_values(y,mask); self._check_live()
         except Exception:
-            self.ledger.add('assay_read_failures'); raise
+            self._invalidate();self.ledger.add('assay_read_failures'); raise
         self.ledger.add('assay_read_returns'); self.ledger.add('assay_logical_read_bytes',y.nbytes+mask.nbytes)
+        self.ledger.add('assay_return_copy_bytes',y.nbytes+mask.nbytes)
         return torch.from_numpy(y.copy()),torch.from_numpy(mask.copy())
 
 
@@ -407,6 +440,25 @@ def write_assay(directory,Y,M,support_ids,gene_ids,limits,ledger):
                 block=value[r:r+limits.row_block].detach().contiguous().numpy().astype(dtype,copy=False).tobytes()
                 stream.write(block); ledger.add('source_write_bytes',len(block))
     return _finish_assay(directory,supports,genes,dict(kind='constructed_fixture'),limits,ledger)
+
+
+def aligned_read(reader,start,stop,genes):
+    """Requested-order owned result using a precomputed reader gene index."""
+    genes=checked_ids(genes,'requested aligned gene')
+    _range(start,stop,len(reader.support_ids),reader.limits.row_block)
+    if len(genes)>reader.limits.gene_block or 9*(stop-start)*len(genes)>reader.limits.max_array_bytes:
+        raise ValueError('Aligned assay block limit')
+    y=torch.full((stop-start,len(genes)),float('nan'),dtype=torch.float64)
+    mask=torch.zeros_like(y,dtype=torch.bool);lookup=reader._gene_lookup
+    present=sorted((lookup[g],j) for j,g in enumerate(genes) if g in lookup)
+    cursor=0
+    while cursor<len(present):
+        end=cursor+1
+        while end<len(present) and present[end][0]==present[end-1][0]+1 and end-cursor<reader.limits.gene_block:end+=1
+        block,observed=reader.read(start,stop,present[cursor][0],present[end-1][0]+1)
+        columns=[j for _,j in present[cursor:end]];y[:,columns]=block;mask[:,columns]=observed;cursor=end
+    reader.ledger.add('assay_alignment_copy_bytes',y.numel()*9)
+    return y,mask
 
 
 class HOnlySession:
@@ -440,11 +492,13 @@ class SourceSession(HOnlySession):
     def __init__(self,H_cases,assays,*,limits,ledger):
         if type(limits) is not Limits or type(ledger) is not Ledger:
             raise TypeError('Owned limits and ledger required')
+        if limits.max_assay_leaf_cache_bytes>8*1024*1024:raise ValueError('At most8MiB immutable leaf quota per reader')
         items=list(H_cases.values()) if isinstance(H_cases,dict) else list(H_cases)
         if not items or any(type(x) is not HCase for x in items) or len({x.case_id for x in items})!=len(items):
             raise ValueError('Unique owned HCase objects required')
         super().__init__({x.case_id:x for x in items},limits=limits,ledger=ledger)
-        self.assays=MappingProxyType(dict(assays)); self._assay_active=[]
+        self.assays=MappingProxyType(dict(assays)); self._assay_active=[];self._assay_frames=[]
+        self._panel_caches={};self._native_plans={}
         if not set(self.assays)<=set(self.cases):raise ValueError('Assays require declared H cases')
         for cid,case in self.cases.items():
             if case.n_supports>limits.max_supports:raise ValueError('H support limit')
@@ -458,38 +512,111 @@ class SourceSession(HOnlySession):
     def lease(self,case_ids,include_assays=True):
         ids=checked_ids(case_ids,'pass case')
         if type(include_assays) is not bool:raise TypeError('Explicit assay lease flag required')
+        frame=None;active_added=False
         try:
             with super().lease(ids,include_assays=False):
-                if include_assays:
-                    for cid in ids:self.assays[cid].validate()
-                    self._assay_active.append(frozenset(ids))
-                yield self
-                if include_assays:
-                    for cid in ids:self.assays[cid].validate()
+                with ExitStack() as stack:
+                    if include_assays:
+                        for cid in ids:stack.enter_context(self.assays[cid].pass_lease())
+                        frame=dict(ids=frozenset(ids),stack=stack,panels=set())
+                        self._assay_frames.append(frame);self._assay_active.append(frozenset(ids));active_added=True
+                        for cid in ids:
+                            if cid in self._panel_caches:self._attach_panel(cid,frame)
+                        self._record_reader_bound()
+                    yield self
         except Exception:
             self._invalid=True;raise
         finally:
-            if include_assays and self._assay_active and self._assay_active[-1]==frozenset(ids):self._assay_active.pop()
+            if active_added:
+                self._assay_active.pop()
+                if not self._assay_frames or self._assay_frames[-1] is not frame:raise ValueError('Original pass stack mismatch')
+                self._assay_frames.pop()
     def H_only(self):
         if self._invalid:raise ValueError('Invalidated source session')
         return HOnlySession(self.cases,limits=self.limits,ledger=self.ledger)
     def assay_block(self,cid,start,stop,gene_ids):
         if self._invalid or not any(cid in x for x in self._assay_active):
             raise ValueError('Active assay pass lease required')
-        case=self.case(cid); assay=self.assays[cid]; genes=checked_ids(gene_ids,'panel gene')
+        case=self.case(cid); genes=checked_ids(gene_ids,'panel gene')
         _range(start,stop,case.n_supports,self.limits.row_block)
         if len(genes)>self.limits.gene_block or 9*(stop-start)*len(genes)>self.limits.max_array_bytes:
             raise ValueError('Aligned assay block limit')
-        y=torch.full((stop-start,len(genes)),float('nan'),dtype=torch.float64)
-        mask=torch.zeros_like(y,dtype=torch.bool); lookup={x:i for i,x in enumerate(assay.gene_ids)}
-        present=sorted((lookup[g],j) for j,g in enumerate(genes) if g in lookup)
-        cursor=0
-        while cursor<len(present):
-            end=cursor+1
-            while end<len(present) and present[end][0]==present[end-1][0]+1 and end-cursor<self.limits.gene_block:end+=1
-            block,observed=assay.read(start,stop,present[cursor][0],present[end-1][0]+1)
-            columns=[j for _,j in present[cursor:end]];y[:,columns]=block;mask[:,columns]=observed;cursor=end
-        return y,mask
+        # This branch precedes any original-axis lookup or alignment plan.
+        cache=self._panel_caches.get(cid)
+        if cache is not None and all(g in cache._gene_lookup for g in genes):
+            if cache.H_identity!=case.identity:raise ValueError('Installed panel H ancestry changed')
+            self.ledger.add('panel_cache_aligned_requests');return cache.aligned(start,stop,genes)
+        return aligned_read(self.assays[cid],start,stop,genes)
+
+    def _attach_panel(self,cid,frame):
+        if cid not in frame['panels']:
+            frame['stack'].enter_context(self._panel_caches[cid].pass_lease());frame['panels'].add(cid)
+
+    def _record_reader_bound(self):
+        active={cid for frame in self._assay_frames for cid in frame['ids']}
+        panel={cid for frame in self._assay_frames for cid in frame['panels']}
+        count=len(active)+len(panel)
+        self.ledger.counts['assay_max_active_readers']=max(self.ledger.counts.get('assay_max_active_readers',0),count)
+        self.ledger.counts['assay_max_active_leaf_quota_bytes']=max(self.ledger.counts.get('assay_max_active_leaf_quota_bytes',0),count*self.limits.max_assay_leaf_cache_bytes)
+        self.ledger.event('assay_reader_admission',original_readers=len(active),panel_readers=len(panel),
+            per_reader_leaf_quota_bytes=self.limits.max_assay_leaf_cache_bytes,
+            maximum_declared_leaf_payload_bytes=count*self.limits.max_assay_leaf_cache_bytes,
+            quota_scope='immutable_leaf_payload_not_process_RSS')
+
+    @property
+    def assay_resource_policy(self):
+        return dict(original_readers=len(self.assays),maximum_installed_panel_readers=len(self.assays),
+            maximum_total_readers=2*len(self.assays),per_reader_leaf_quota_bytes=self.limits.max_assay_leaf_cache_bytes,
+            maximum_session_leaf_payload_bytes=2*len(self.assays)*self.limits.max_assay_leaf_cache_bytes,
+            scope='reader_leaf_payload_only_not_all_process_memory')
+
+    def original_blocks(self,cid,*,gene_ids=None,deadline=math.inf):
+        if self._invalid or not any(cid in x for x in self._assay_active):raise ValueError('Active original assay pass required')
+        original=self.assays[cid];case=self.case(cid)
+        requested=None if gene_ids is None else tuple(sorted(checked_ids(gene_ids,'original requested gene set')))
+        key=(cid,requested)
+        if key not in self._native_plans:
+            self._native_plans[key]=native_column_plan(original,requested,self.limits.gene_block)
+            self.ledger.event('original_column_plan',case_id=cid,recipe=NATIVE_PLAN,
+                original_identity=original.identity,requested_gene_set_identity=None if requested is None else stable_id(list(requested)),
+                original_columns=len(original.gene_ids),coalesced_blocks=len(self._native_plans[key]))
+        plan=self._native_plans[key];cache=self._panel_caches.get(cid)
+        for r0 in range(0,case.n_supports,self.limits.row_block):
+            r1=min(r0+self.limits.row_block,case.n_supports)
+            for c0,c1 in plan:
+                if self._invalid or not original.in_pass or not any(cid in x for x in self._assay_active):
+                    raise ValueError('Active original assay pass required for every yielded block')
+                check_deadline(deadline);self.case(cid);genes=original.gene_ids[c0:c1]
+                if requested is not None and cache is not None and all(g in cache._gene_lookup for g in genes):
+                    y,mask=cache.aligned(r0,r1,genes);self.ledger.add('original_blocks_via_panel_cache')
+                else:y,mask=original.read(r0,r1,c0,c1)
+                self.ledger.add('original_blocks_returned');yield r0,r1,genes,y,mask
+
+    def install_panel_cache(self,case_ids,gene_ids,directory,*,deadline=math.inf):
+        from .assay_cache import build_panel_cache,original_reader_identity,PANEL_RECIPE
+        ids=checked_ids(case_ids,'panel cache case');genes=tuple(sorted(checked_ids(gene_ids,'panel cache gene set')))
+        check_deadline(deadline)
+        if self._invalid:raise ValueError('Invalidated source session')
+        if not all(any(cid in x for x in self._assay_active) for cid in ids):
+            with self.lease(ids,include_assays=True):
+                return self.install_panel_cache(ids,genes,directory,deadline=deadline)
+        result={};base=Path(directory)
+        for cid in ids:
+            check_deadline(deadline);case=self.case(cid);original=self.assays[cid]
+            if cid in self._panel_caches:
+                cache=self._panel_caches[cid]
+                if cache.gene_ids!=genes or cache.H_identity!=case.identity:raise ValueError('One fixed panel gene SET/H binding per source case')
+                cache.validate();self.ledger.add('panel_cache_binding_reuses')
+            else:
+                key=stable_id(dict(recipe=PANEL_RECIPE,case_id=cid,H_identity=case.identity,
+                    original_reader=original_reader_identity(original),gene_ids=list(genes)))
+                cache=build_panel_cache(base/key,original,case_id=cid,H_identity=case.identity,
+                    gene_ids=genes,limits=self.limits,ledger=self.ledger,deadline=deadline)
+                self._panel_caches[cid]=cache
+                for frame in self._assay_frames:
+                    if cid in frame['ids']:self._attach_panel(cid,frame)
+            result[cid]=cache.identity
+        self._record_reader_bound();return result
     def check_roles(self,B_case_ids,C_case_ids,held_case_ids):
         groups=[checked_ids(B_case_ids,'B role case')]
         for values in (C_case_ids,held_case_ids):

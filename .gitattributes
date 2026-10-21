@@ -561,3 +561,8 @@ src/virtualst/native_response_optimized_v001/** -text whitespace=blank-at-eol,bl
 tests/native_response_optimized_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 knowledge/research_hub_20261016/native_response_optimization_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 knowledge/research_hub_20261016/native_response_optimization_v001/coldprep_deployment_design_v001.md -text whitespace=-blank-at-eof,blank-at-eol,space-before-tab,cr-at-eol
+
+# D300 preserve exact local actual runner/supervisor and metadata-emitter repair.
+tools/research_hub_20261016/run_optimized_actual_local_v002.py -text
+tools/research_hub_20261016/supervise_optimized_local_v002.py -text
+tools/research_hub_20261016/profile_optimized_assay_v004.py -text

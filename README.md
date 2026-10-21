@@ -1,12 +1,22 @@
-# Current entry / D289 / PLAN13.5
+# Current entry / D300 / PLAN13.13
 
-D289 / 2026-10-20T14:22:01.108413+00:00: NEW optimized residual-native source computationally complete at47distinct consolidated constructed contracts (not47finalsuite). Eleven production/6fixture-test files, exact closure/source snapshots and failures in knowledge/research_hub_20261016/native_response_optimization_v001/source_intake_v001.json. Independent reviews closed5concrete binding/resource/report findings; review05four regressions and final workflow06 PASS. Actual invented four independent arms,8heldseals before2onceTruth, fresh saved-only rescore/newH outputsubset pass. Shared assay I/O now counted. 15constructed fit entries=10complete+5incomplete;30fit-stage commits, separate reference/rollback work.624old frozen entries MATCH;0scientificfits/actualpixelweightCUDA/server. Fresh actual24paired/Kaiko/runtime hashes MATCH via manifests/native_response_optimized_local_20261020_inputs_v001.json. Next finite H-only LOCAL resource profile, then NEW grouped actual card if feasible; finalmainline user-owned.
+Current source: `native_response_optimized_v001`,12productionfiles,39targeted
+constructed contracts with explicit evidence reuse. See source_intake_v005.json.
+B-only actual resource work completed248.782s/RSS455471104B with exact input-cache
+reuse/endhashes; original terminal CLI loggingerror is preserved and separately
+intaken in assay_resource_root_intake_v005.json. No model effectiveness result.
+Next: inspected owned-private exact-byte source sync, then ONE NEW finite LOCAL
+same-model actual card under continuing user authority. Oldactualv001 CLOSED.
 
-# Current entry / D287 / PLAN13.3
+Scientific contribution subject: H-conditioned molecular residual response and
+signed whole-case native-count inverse. The complete internal local-subspace
+extension is in positive_operation_root_intake_v002.json, UNIMPLEMENTED/UNRELEASED.
+D297 principles require concrete positive math/model/learning/inference innovation;
+comparison/falsification supply evidence. Finalmainline remains user-owned.
 
-D287 / 2026-10-20T13:30:02.822760+00:00: joint full-stack actual-source review COMPLETE root20/app10; next25/15. Three read-only reviewers ALLSTOP. D285 optimized model/coldprep internally complete but source UNWRITTEN/UNMEASURED; old69/52 evidence frozen, not new-model proof. Next coherent NEW source/API, complete learning/deployment/independent controls and necessary constructed obligations, then ONE finite grouped prospective LOCAL real discriminator if feasible. No concrete server dependency; serverOFFLINE/no probes/connections/credentials. Finalmainline user-owned. Review knowledge/research_hub_20261016/project_reanchor_hub021_v001.md.
-
-The dated D284 and earlier entry below is preserved history, not the current queue.
+Live authorities: PLAN.md, STATE.md, HANDOFF_N3.md and thread_registry.json.
+Sole hubV022; allhelpersSTOP, root21/app11, no reviewdue. ServerOFFLINE.
+The dated research overview below preserves historical evidence, not a current queue.
 
 # VirtualST Methods
 

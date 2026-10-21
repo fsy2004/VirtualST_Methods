@@ -1,0 +1,111 @@
+{
+  "schema": "virtualst.optimized.implementation_assay_state.v002",
+  "decision": "D293",
+  "owner": "/root/review021_code",
+  "status": "COMPLETE_SCOPED_EDIT_AND_BOUNDED_STATIC_REVIEW_UNEXECUTED",
+  "terminal": "ALLSTOP",
+  "scope_contract": "coordination/research_hub_20261016/NATIVE_RESPONSE_ASSAY_EXECUTION_v002.md",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "owned_production_files": [
+    {
+      "path": "src/virtualst/native_response_optimized_v001/persistence.py",
+      "bytes": 25410,
+      "lines": 485,
+      "sha256": "d90968944ba79b175ed8411672d2e12cc0eb7df35181b6b24f58013b42522347"
+    }
+  ],
+  "owned_record": "knowledge/research_hub_20261016/native_response_optimization_v001/implementation_assay_state_v002.json",
+  "changes": [
+    "Add assay_cache.py to exact _PRODUCTION set: twelve registered Python files, recursive extras/missing files still rejected",
+    "Update source-closure docstring/error count to twelve",
+    "Numeric deployment schemas, closed bundle-state inventory, source equality, pure preflight, factory barriers and root leases unchanged"
+  ],
+  "independent_static_coverage": [
+    "Full D293 source-cache/native-column/state execution contract",
+    "assay_cache.py complete authored implementation, including immutable byte LRU, native column plan, panel binding/domain admission, nested pass/reuse and bounded construction",
+    "source.py DirectoryAssay controlled-pass sections and complete SourceSession native/cache/role sections",
+    "preparation.py native row staging/canonical reduction/scale/cache integration, lines169-284; preparation helper completion receipt",
+    "contracts.py Limits8MiB upper bound, lines55-62",
+    "Existing model closed bundle/state specification inspected as the unchanged deployment exclusion seam; no wider historical audit"
+  ],
+  "inspected_production_pins": [
+    {
+      "path": "src/virtualst/native_response_optimized_v001/source.py",
+      "bytes": 36079,
+      "lines": 635,
+      "sha256": "c651dff908b6d31020f31297efb1a7bd9448a8d78205dc577d746e61606cde5f"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/assay_cache.py",
+      "bytes": 19460,
+      "lines": 301,
+      "sha256": "f89376c824a8e8a3658c27fe83cb5142b45bf104396e3487151652927a28a3c1"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/preparation.py",
+      "bytes": 28814,
+      "lines": 459,
+      "sha256": "53e3f2a979aa5695c796009f60caf610b5ed92339c6da0be3d6df9f75c976198"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/contracts.py",
+      "bytes": 5038,
+      "lines": 109,
+      "sha256": "57030dd4ef2696fda0ea16ea7c3b3634dbf8e04339595cdba1f62782567a5eb3"
+    }
+  ],
+  "static_findings": {
+    "unresolved_concrete_source_defects_in_examined_scope": [],
+    "raised_and_resolved": [
+      {
+        "issue": "Positive-only Limits admitted more than the registered8MiB per reader",
+        "resolution": "ROOT added explicit >8388608 rejection in Limits.__post_init__ at contracts.py61; inspected actual source"
+      },
+      {
+        "issue": "Potential original_blocks cache service yielding absent-original panel genes would break preparation native placement for multi-case patients",
+        "resolution": "Actual source.py567-587 emits original.gene_ids[c0:c1] from native plan even when reading cache; absent requested genes yield no fake original block"
+      },
+      {
+        "issue": "Escaped original_blocks generator could resume outside authorized assay lease",
+        "resolution": "Actual source.py581-582 rechecks source validity, original.in_pass and active case authorization before every yielded block"
+      }
+    ],
+    "binding_and_authority": [
+      "SourceSession.assays remains original DirectoryAssay mapping; panel caches are separate fitting-only registry",
+      "Cache binds original reader/directory and assay identity, full supports, original gene-axis identity, full H identity, canonical gene SET and raw provenance",
+      "Same gene SET reorder goes through aligned cache before original-G lookup; original native-order traversal remains available",
+      "H_only creates separate HOnlySession with cases/limits/ledger and no assay/panel references",
+      "Preparation ancestry retains original assay identity; input cache paths/objects/identity are not added to deployable preparation or predictor state"
+    ],
+    "transactions_and_accounting": [
+      "Nested original/panel pass contexts retain outer snapshot/LRU, full hashes at pass boundaries, invalidation on mutation, and cleanup at outer exit",
+      "Immutable bytes are admitted after leaf authentication; returned arrays are owned copies",
+      "Physical/logical/hash/copy/cache hit/miss/eviction/resident/peak counters and maximum original+panel reader quota are explicit; these are not process RSS",
+      "Panel numeric-domain scan occurs on explicit construction/reuse under original pass, not on ordinary lease entry/end; leases hash existing members",
+      "Native preparation stages only one9*row_block*union payload with preallocation limit, then retains old contiguous canonical block reduction shape/order and scale-before-reduction"
+    ]
+  },
+  "actual_validation": {
+    "source_text_and_file_metadata_only": true,
+    "unique_owned_or_reviewed_production_files_SHA256_verified": 5,
+    "imports": 0,
+    "AST_or_parser_execution": 0,
+    "compile": 0,
+    "tests": 0,
+    "fits": 0,
+    "real_arrays_pixels_weights": 0,
+    "CUDA_server_credentials_network": 0,
+    "Git": 0,
+    "writes_outside_owned_persistence_and_receipt": 0,
+    "new_agents_or_chats": 0
+  },
+  "pending_for_successor": [
+    "ROOT C-cache integration in learning.py remains unwritten/pending: install only after that learner's complete C H-only prediction seal and before its target arithmetic",
+    "Both source-cache and preparation helpers have now explicitly reported ALLSTOP; ROOT verifies their receipts/final pins for atomic V022 transfer",
+    "No new source has executed under this helper scope; ROOT or successor performs exact-source affected checks only after ALLSTOP",
+    "Run affected source/prep/cache/codec and genuine invented workflow checks as needed; no old-suite widening",
+    "Then one NEW finite real B-only read/preparation resource qualification with no optimizer or held truth; throughput/peak remains unmeasured",
+    "Freeze a NEW actual card/version only after closure; old actual card/run01 stays CLOSED, with original failed evidence and UNKNOWN tail work preserved",
+    "Actual ROOT compaction is observed by ROOT; hand off to its single V022 successor under the same sole repository/plan/ownership"
+  ]
+}

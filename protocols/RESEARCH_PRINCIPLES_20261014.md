@@ -105,3 +105,25 @@ material direction/resources remain user-owned. Keep the same sole PLAN.
 
 
 D266 /2026-10-18 direct user reiterates continuous advancement until the complete method and paradigm are constructed, then validation. Prioritize complete internal mechanisms and repairs; ordinary implementation proceeds continuously. Necessary targeted mathematical/computational checks resolve specific questions; avoid per-version real experiments.
+
+
+## D297 / Concrete positive technical innovation
+
+Direct user correction on2026-10-21: innovation must be a concrete positive
+technical contribution. Develop the new or substantially improved mathematical
+object, representation, model operation, learning rule or inference algorithm,
+its complete computation and the useful capability it enables. Main reasoning
+and construction effort advances that operation. Comparable designs, falsifiable
+questions, ablations and evaluation rules serve its evidence; they are not the
+innovation contribution. Retain this distinction when revising any candidate or
+explaining its contribution. Substantial improvement of a known method remains
+eligible; precise original-source differences and actual benefit still matter.
+
+For the current candidate, the positive technical subject is learning an
+H-conditioned distributed molecular-residual response and recovering native
+count corrections through a signed, morphology-conditioned whole-case inverse.
+The task-aligned learned gene frame, fixed-reference response units and complete
+native-risk learning make this a concrete estimator/representation/algorithm
+construction. Source I/O/guard/cache repairs are implementation cost work enabling
+its execution. Grouped evidence evaluates its usefulness and remaining novelty;
+final scientific mainline remains the user's.

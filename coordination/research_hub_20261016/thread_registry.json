@@ -535,24 +535,24 @@
     }
   },
   "central_hub": {
-    "thread_id": "01a15971-ff30-7f60-a008-d64932495b69",
+    "thread_id": "01a159f5-d263-7541-b2f8-825bd1fd417f",
     "host": "local",
     "scope_spec": "coordination/research_hub_20261016/HUB_BOOTSTRAP.md",
-    "canonical_ownership": "SOLE_CANONICAL_OWNER_V021_AFTER_D286_ACK",
-    "title": "VirtualST \u9879\u76ee\u4e2d\u67a2 V021\uff1a\u6b8b\u5dee\u539f\u751f\u6a21\u578b\u4e0e\u672c\u5730\u6700\u5c0f\u9a8c\u8bc1",
+    "canonical_ownership": "SOLE_CANONICAL_OWNER_V022_AFTER_D294_ACK",
+    "title": "VirtualST \u9879\u76ee\u4e2d\u67a2 V022\uff1a\u539f\u59cb\u8bfb\u53d6\u4f18\u5316\u4e0e\u672c\u5730\u6700\u5c0f\u9a8c\u8bc1",
     "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_FINAL_IDENTITY_ACK",
-    "accepted_utc": "2026-10-20T13:20:01.992532+00:00",
+    "accepted_utc": "2026-10-20T15:43:47.824312+00:00",
     "decision": "D181",
-    "latest_decision": "D286",
-    "continuation_receipt": "manifests/continuation_20261020_hub_v020.json",
-    "predecessor_thread_id": "01a15477-32e0-7ad2-b644-bc55f90c5ee0",
+    "latest_decision": "D294",
+    "continuation_receipt": "manifests/continuation_20261020_hub_v021.json",
+    "predecessor_thread_id": "01a15971-ff30-7f60-a008-d64932495b69",
     "predecessor_canonical_writes": "ALL_STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
     "actual_run_ownership": {
       "release": "manifests/query_pilot_development_20261017_release_v001.json",
       "output_dir": "work/method_construction_20261016/query_pilot_v001/actual_run01",
       "status": "NUMERICAL_COMPLETE_INDEPENDENTLY_VERIFIED_CLI_EXIT1_PRESERVED"
     },
-    "registered_utc": "2026-10-20T13:20:01.992532+00:00",
+    "registered_utc": "2026-10-20T15:43:47.824312+00:00",
     "actual_sampling_run_ownership": {
       "release": "manifests/query_sampling_development_20261017_release_v001.json",
       "config_sha256": "4ba3ed3265a68d712552d1b531e5e303edd7c4561b33dda8668bc05645fa6263",
@@ -922,6 +922,14 @@
       "successor_thread_id": "01a15971-ff30-7f60-a008-d64932495b69",
       "receipt": "manifests/continuation_20261020_hub_v020.json",
       "registered_utc": "2026-10-20T13:20:01.992532+00:00"
+    },
+    {
+      "thread_id": "01a15971-ff30-7f60-a008-d64932495b69",
+      "role": "CENTRAL_HUB_V021",
+      "status": "ALL_SHARED_INDEX_GIT_SERVER_SOURCE_STOPPED",
+      "successor_thread_id": "01a159f5-d263-7541-b2f8-825bd1fd417f",
+      "receipt": "manifests/continuation_20261020_hub_v021.json",
+      "registered_utc": "2026-10-20T15:43:47.824312+00:00"
     }
   ],
   "continuing_user_authority_20261017": {
@@ -945,7 +953,7 @@
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST \u65b9\u6cd5\u7814\u7a76",
     "kind": "custom_sidebar_section",
-    "verified_items": 54,
+    "verified_items": 55,
     "saved_local_project_registered": false,
     "literature_v002_membership_verified": true,
     "hub_v003_membership_verified": true,
@@ -959,14 +967,15 @@
     "method_v012_membership_verified": true,
     "hub_v008_membership_verified": true,
     "hub_v009_membership_verified": true,
-    "item_count": 54,
+    "item_count": 55,
     "child_membership_verified": true,
-    "checked_utc": "2026-10-20T13:14:21.254256+00:00",
+    "checked_utc": "2026-10-20T15:37:42.926493+00:00",
     "hub_v016_membership_verified": true,
     "hub_v018_membership_verified": true,
     "hub_v019_membership_verified": true,
     "hub_v020_membership_verified": true,
-    "hub_v021_membership_verified": true
+    "hub_v021_membership_verified": true,
+    "hub_v022_membership_verified": true
   },
   "literature_role_history": [
     {
@@ -1647,23 +1656,23 @@
   },
   "pending_hub_continuation": {
     "status": "TRANSFERRED_PREDECESSOR_FROZEN",
-    "event": "HUB_V020_20261020_OBSERVED_AUTOMATIC_COMPACTION",
-    "receipt": "manifests/continuation_20261020_hub_v020.json",
-    "predecessor_thread_id": "01a15477-32e0-7ad2-b644-bc55f90c5ee0",
-    "child_thread_id": "01a15971-ff30-7f60-a008-d64932495b69",
+    "event": "HUB_V021_20261020_OBSERVED_AUTOMATIC_COMPACTION",
+    "receipt": "manifests/continuation_20261020_hub_v021.json",
+    "predecessor_thread_id": "01a15971-ff30-7f60-a008-d64932495b69",
+    "child_thread_id": "01a159f5-d263-7541-b2f8-825bd1fd417f",
     "root_create_calls": 1,
     "all_source_helpers_stopped": true,
-    "joint_project_review_due_after_ack": true,
-    "creation_confirmed_utc": "2026-10-20T13:14:21.254256+00:00",
-    "D246_creation_count_after": 10,
-    "registered_utc": "2026-10-20T13:20:01.992532+00:00",
+    "joint_project_review_due_after_ack": false,
+    "creation_confirmed_utc": "2026-10-20T15:37:42.926493+00:00",
+    "D246_creation_count_after": 11,
+    "registered_utc": "2026-10-20T15:43:47.824312+00:00",
     "readonly_ready_received": true,
     "readonly_ready": {
-      "path": "work/research_hub_20261016/hub020_child_readonly_READY.json",
-      "bytes": 20437,
-      "sha256": "c5d3da84cd6580006f1744bcd9a92b5b3384d842cd7ed56fca506b416dbdab10"
+      "path": "work/research_hub_20261016/hub021_child_readonly_READY.json",
+      "bytes": 29621,
+      "sha256": "391586a99cba0704df5ef54088862b7640005c50499a4a654f63c962fce59069"
     },
-    "sidebar_items_verified": 54,
+    "sidebar_items_verified": 55,
     "sidebar_child_membership_verified": true
   },
   "method_role_history": [
@@ -2126,9 +2135,9 @@
   "sidebar": {
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST \u65b9\u6cd5\u7814\u7a76",
-    "item_count": 54,
+    "item_count": 55,
     "child_membership_verified": true,
-    "checked_utc": "2026-10-20T13:14:21.254256+00:00"
+    "checked_utc": "2026-10-20T15:37:42.926493+00:00"
   },
   "current_native_micro_v002": {
     "status": "COMPLETE_VERIFIED_TARGET_MET_DIRECTION_DISCUSSION",
@@ -3510,7 +3519,7 @@
   },
   "D291_local_actual": {
     "owner": "01a15971-ff30-7f60-a008-d64932495b69",
-    "status": "RUNNING_ONCE",
+    "status": "CLOSED_ABORTED_IMPLEMENTATION_COST_NO_EFFECTIVENESS_RESULT",
     "card": {
       "path": "protocols/NATIVE_RESPONSE_OPTIMIZED_LOCAL_ACTUAL_20261020_v001.json",
       "bytes": 9746,
@@ -3522,6 +3531,126 @@
     "actual_invocations": 1,
     "invocation": "manifests/native_response_optimized_local_actual_20261020_invocation_v001.json",
     "child_pid": 5760,
-    "exec_session": 10781
+    "exec_session": 10781,
+    "result": "knowledge/research_hub_20261016/native_response_optimization_v001/actual_intake_cost_result_v001.json"
+  },
+  "D293_assay_execution": {
+    "owner": "01a159f5-d263-7541-b2f8-825bd1fd417f",
+    "status": "COMPLETE39_SOURCE_RESOURCE_WORK_CLOSED_NEW_ACTUAL_CARD_NEXT",
+    "contract": "coordination/research_hub_20261016/NATIVE_RESPONSE_ASSAY_EXECUTION_v002.md",
+    "source_cache": {
+      "task": "/root/review021_data",
+      "files": [
+        "source.py",
+        "assay_cache.py",
+        "tests/test_assay_cache.py"
+      ],
+      "status": "EXPLICIT_ALLSTOP_SOURCE_ONLY_UNEXECUTED"
+    },
+    "preparation": {
+      "task": "/root/review021_method",
+      "files": [
+        "preparation.py",
+        "tests/test_model_preparation.py"
+      ],
+      "status": "EXPLICIT_ALLSTOP_SOURCE_ONLY_UNEXECUTED"
+    },
+    "state": {
+      "task": "/root/review021_code",
+      "files": [
+        "persistence.py"
+      ],
+      "status": "EXPLICIT_ALLSTOP_SOURCE_ONLY_UNEXECUTED"
+    },
+    "root_files": [
+      "contracts.py",
+      "learning.py",
+      "study.py",
+      "tests/test_assay_amplification.py"
+    ],
+    "server": "OFFLINE",
+    "checkpoint": "knowledge/research_hub_20261016/native_response_optimization_v001/compaction_checkpoint_hub021.json",
+    "all_helpers_stopped": true,
+    "helper_receipts": [
+      {
+        "path": "knowledge/research_hub_20261016/native_response_optimization_v001/implementation_assay_cache_v002.json",
+        "bytes": 7974,
+        "sha256": "61ed42a7475fe018da8c388280e60b0ffccc065f5cd0edec73b62a6a89186cfe"
+      },
+      {
+        "path": "knowledge/research_hub_20261016/native_response_optimization_v001/implementation_native_columns_v002.json",
+        "bytes": 4646,
+        "sha256": "2a1d275ef6d348c98fe6a79e629470a70c74eb38a7e73a28986ec00da24cba01"
+      },
+      {
+        "path": "knowledge/research_hub_20261016/native_response_optimization_v001/implementation_assay_state_v002.json",
+        "bytes": 6697,
+        "sha256": "cf3e73039503ee15e02439e3bfa891b427d3756fa9f10e6a71bce3d9b0d3bcf4"
+      }
+    ],
+    "predecessor_all_shared_activity": "STOPPED_D294"
+  },
+  "hub022_assay_scopes": {
+    "owner": "01a159f5-d263-7541-b2f8-825bd1fd417f",
+    "stage": "D293 source-equivalent integration and bounded resource qualification",
+    "registered_utc": "2026-10-20T15:44:41.704212+00:00",
+    "root": "contracts/learning/integration/source fixes/canonical/Git/ROOT_ONLY execution",
+    "delegates": [
+      {
+        "task": "/root/cache_static_v022",
+        "scope": "READ_ONLY exact source/cache/prep mutation/resource static review; no writes/runtime",
+        "status": "EXPLICIT_ALLSTOP_STATIC_ONLY_UNEXECUTED"
+      },
+      {
+        "task": "/root/cache_barrier_tests_v022",
+        "scope": "ONLY NEW tests/native_response_optimized_v001/test_cache_barriers_v002.py and NEW knowledge/research_hub_20261016/native_response_optimization_v001/cache_barrier_tests_v002.json; source-only",
+        "status": "EXPLICIT_ALLSTOP_STATIC_ONLY_UNEXECUTED"
+      },
+      {
+        "task": "/root/assay_profile_v022",
+        "scope": "ONLY NEW work/research_hub_20261016/profile_optimized_assay_v002.py; source-only prospective B-only resource script; no data/source execution",
+        "status": "EXPLICIT_ALLSTOP_STATIC_ONLY_UNEXECUTED"
+      }
+    ],
+    "server": "OFFLINE_NO_PROBES_CONNECTIONS_CREDENTIALS",
+    "all_helpers_stopped": true,
+    "root_execution_released": "TARGETED_NEW_CONTRACTS_ONLY_THEN_PROSPECTIVE_B_RESOURCE",
+    "root_repairs": [
+      "C install after own all-C seal",
+      "Missing check_deadline import",
+      "Single shared native-union workspace across both scans/cases"
+    ],
+    "qualification": {
+      "pid": 41932,
+      "exec_session": 23748,
+      "status": "V005_RESOURCE_WORK_COMPLETE_CLI_TERMINAL_ERROR_PRESERVED_ROOT_INTAKEN",
+      "invocation": "manifests/native_response_optimized_assay_20261021_invocation_v005.json",
+      "source_frozen": true
+    },
+    "hotpath_review": {
+      "task": "/root/cache_static_v022",
+      "status": "EXPLICIT_ALLSTOP_OWNED_READ_BOUNDARY_ACCEPTED",
+      "scope": "Review direct nofollow stat plus immutable-hit member entry/end guards; all original admission/end/commit hashes unchanged; actual qualifier v003 terminalFAILED300s"
+    }
+  },
+  "hub022_positive_construction": {
+    "task": "/root/positive_operation_v022",
+    "requested_model": "gpt-6-astra",
+    "requested_effort": "ultra",
+    "scope": "Critical positive technical mechanism construction; ONLY knowledge/research_hub_20261016/native_response_optimization_v001/positive_operation_v002.md and .json; no production/tests/data execution",
+    "status": "EXPLICIT_ALLSTOP_ROOT_FULL_INTAKE_COMPLETE_UNRELEASED",
+    "does_not_release_actual_source_or_change_final_mainline": true
+  },
+  "hub022_imagebank_source": {
+    "task": "/root/cache_static_v022",
+    "status": "EXPLICIT_ALLSTOP_ROOT_ACCEPTED11AFFECTEDPASS",
+    "files": [
+      "src/virtualst/native_response_optimized_v001/imaging.py",
+      "tests/native_response_optimized_v001/test_imagebank_pass_v003.py",
+      "knowledge/research_hub_20261016/native_response_optimization_v001/imagebank_pass_v003.json"
+    ],
+    "root_owns": "learning.py fit outer bank pass + explicit percommit checkpoint; qualification script/integration/canonical/Git",
+    "contract": "D298 measured repeated full bank cost; nested same-token controlled pass with exact full admission/end + precommit hashes; no numeric/image/backend/math change",
+    "runtime": "ROOT_ONLY_AFTER_EXPLICIT_SOURCE_ALLSTOP"
   }
 }

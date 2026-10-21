@@ -1,0 +1,31 @@
+{
+  "schema": "virtualst.optimized.assay_resource_invocation.v003",
+  "recorded_utc": "2026-10-20T16:05:06.647297+00:00",
+  "status": "CLOSED_TIMEOUT300_IMPLEMENTATION_COST_NO_FIT",
+  "invocations": 1,
+  "child_pid": 39240,
+  "child_create_time": 1792512238.7011003,
+  "root_exec_session_id": 65826,
+  "plan": {
+    "path": "protocols/NATIVE_RESPONSE_OPTIMIZED_B_ASSAY_PROFILE_20261021_v003.json",
+    "bytes": 6814,
+    "sha256": "1550361145c84cfaf18df51b33f72c2d3a898a61cb41a28674b96843c68b7700"
+  },
+  "output": "work/research_hub_20261016/native_response_optimized_assay_profile_v003/profile01",
+  "supervisor": "work/research_hub_20261016/native_response_optimized_assay_profile_v003/profile01_supervisor.json",
+  "scientific_fits": 0,
+  "C_held_target_accesses": 0,
+  "no_retry_or_cap_extension": true,
+  "server": "OFFLINE_NO_PROBES_CONNECTIONS_CREDENTIALS",
+  "terminal_utc": "2026-10-21T07:55:48.426565+00:00",
+  "result": {
+    "path": "work/research_hub_20261016/native_response_optimized_assay_profile_v003/profile01/FAILED.json",
+    "bytes": 14567,
+    "sha256": "a1786741bbe66a931244515a831b86265ac05fc761520c309227fd16d3db3a98"
+  },
+  "supervisor_pin": {
+    "path": "work/research_hub_20261016/native_response_optimized_assay_profile_v003/profile01_supervisor.json",
+    "bytes": 339,
+    "sha256": "0f71d2c4751ebe280328fb8e8d3d4ae50b65a004e7da4cd26893025703fb54b5"
+  }
+}

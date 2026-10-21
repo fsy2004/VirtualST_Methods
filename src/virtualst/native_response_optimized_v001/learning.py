@@ -217,7 +217,7 @@ def _transaction(model,optimizer,prepared,bank,session,config,limits,ledger,dead
             if failure_hook is not None:failure_hook(stage,index,model)
             _finite_state(model);verified=verify();check_deadline(deadline)
             if _prepared_record(prepared)!=guard:raise ValueError('Prepared H state changed within optimizer transaction')
-            bank.validate()
+            bank.verify_checkpoint()
         ledger.add('optimizer_commits');ledger.event('update_commit',stage_name=stage,index=index,training_value=float(value),verification_value=float(verified))
         return dict(stage=stage,index=index,status='COMMITTED',training_value=float(value),verification_value=float(verified))
     except BaseException as error:
@@ -317,6 +317,8 @@ def _calibrate(model,prepared_C,bank,session,config,limits,ledger,deadline,direc
     (directory/'predictions_sealed.json').write_bytes(canonical(seal)+b'\n')
     ledger.event('ALL_C_PREDICTIONS_SEALED',seal_identity=seal['identity'])
     # No C target access occurs above this point.
+    if prepared_C:
+        session.install_panel_cache(tuple(prepared_C),prep.gene_ids,directory/'target_cache',deadline=deadline)
     denominator=defaultdict(int)
     for cid,pc in prepared_C.items():
         for r0,r1 in _batches(_rows(pc),limits.row_block):
@@ -374,7 +376,7 @@ def fit_native(session,bank,B_case_ids,C_case_ids,*,engine,config,limits,ledger,
     ledger.add('fit_entries');receipt=dict(mode=mode,complete=False,stages=[],started=time.monotonic(),B_case_ids=list(B),C_case_ids=list(C),optimizer_meaning='Finite schedule, not optimum')
     phase='cold_preparation';baseline=None
     try:
-        with session.lease(B+C,include_assays=True):
+        with bank.lease(B+C), session.lease(B+C,include_assays=True):
             prep=prepare_native(session,bank,B,config=config,limits=limits,ledger=ledger,deadline=deadline,panel_set=panel_set)
             prepared={cid:prepare_H(session.case(cid),bank,prep,config=config,limits=limits,ledger=ledger,deadline=deadline) for cid in B}
             phase='direct_warm';baseline=DirectPredictor(prep,config,engine)

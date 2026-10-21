@@ -25,7 +25,8 @@ from .contracts import SCHEMA, Limits, Ledger, canonical, stable_id, check_deadl
 
 _SCHEMA = SCHEMA+'.directory'
 _PRODUCTION = {'__init__.py', 'contracts.py', 'source.py', 'imaging.py', 'adapters.py',
-    'preparation.py', 'model.py', 'operator.py', 'persistence.py', 'learning.py', 'study.py'}
+    'preparation.py', 'model.py', 'operator.py', 'persistence.py', 'learning.py', 'study.py',
+    'assay_cache.py'}
 _TOP = {'schema', 'bundle', 'source_pins', 'arrays', 'total_array_bytes', 'identity'}
 _MEMBER = {'file', 'shape', 'dtype', 'data_bytes', 'header_bytes', 'file_bytes',
     'data_sha256', 'sha256', 'order', 'endian'}
@@ -90,7 +91,7 @@ def _root_lease(root):
 
 
 def _source_snapshot(supplied=None, *, deadline=math.inf, ledger=None):
-    """Hash the actual local import closure, including ALL eleven new sources.
+    """Hash the actual local import closure, including ALL twelve sources.
 
 This function parses source for imports only; it never imports dependencies or
 evaluates model code. A supplied ROOT snapshot must equal the complete actual
@@ -100,7 +101,7 @@ closure, so it cannot waive files or substitute an old schema/source inventory.
     repository = package.parents[2]
     actual = {p.relative_to(package).as_posix() for p in package.rglob('*.py')}
     if actual != _PRODUCTION:
-        raise ValueError('Exact registered eleven-file optimized source package required')
+        raise ValueError('Exact registered twelve-file optimized source package required')
     pending = list(package.glob('*.py')); seen = {}
     def enqueue(module):
         if not module or module.split('.')[0] != 'virtualst': return

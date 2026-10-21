@@ -19,7 +19,7 @@ packets; distinguish the effective predictive response operator from identified
 causal biology. Keep native observed counts, H-only deployment and GROUPED real
 validation, with ordinary authorized progress and final mainline user-owned.
 
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a15971-ff30-7f60-a008-d64932495b69 under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a159f5-d263-7541-b2f8-825bd1fd417f under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
 
 ## Conversation creation review / D246
 
@@ -453,3 +453,20 @@ D286 / 2026-10-20T13:12:44.531063+00:00: actual V020 automatic compaction observ
 
 
 D286 FINAL ACTUAL-ID REGISTRATION / 2026-10-20T13:20:01.992532+00:00: READY sole hub V021 01a15971-ff30-7f60-a008-d64932495b69; predecessor V020 01a15477-32e0-7ad2-b644-bc55f90c5ee0 permanently ALL shared/index/Git/server/source STOPPED after this registration. Exact READY,18critical pins,8unchanged preparation canonical pins+2creation metadata pins and624frozen authority ENTRIES independently MATCH. D285 optimized-model mathematics/coldprep design COMPLETE INTERNAL but UNIMPLEMENTED/UNMEASURED;0newsource/imports/AST/compile/tests/fits/scientificdataweights. AllD285 helpers plus readonly pin auditor ALLSTOP; METHODV015/LITV004 stay frozenstopped. Sidebar54/membertrue. Root20/review15/next20 andAPP10/review5/next10 BOTH DUE. Successor completes ONE combined actual-source full-stack review after ACK, then implements complete optimized residual-native learning/source/deployment/independentcontrols and necessary constructed obligations, followed by ONE grouped prospective minimum real validation LOCALLY if feasible. No concrete server dependency established; local raw data/Kaiko/isolatedtimm present by metadata, throughput/peakUNKNOWN. Latest continuous user authorization persists. ServerOFFLINE/no probes/connections/credentials. LocalHEADab27c0a/currentD285-D286 UNCOMMITTED. No efficacy/clinical/finalmainline claim.
+
+
+## D294 / Actual V021 compaction; assay execution draft
+
+D294 / 2026-10-20T15:36:31.580197+00:00: actual V021 automatic compaction observed. All three D293 helpers explicitly ALLSTOP; NEW assay execution draft has12production/8fixture-test files, UNVALIDATED, ROOT C-seal cache integration still pending. 0D293 imports/AST/compile/tests/fits since helper dispatch; deterministic io_red09 FAIL remains prior feedback. Old actual v001/run01 CLOSED at743.109s after severe original-assay I/O amplification; no score/heldtruth/returned predictor, post-last-checkpoint workUNKNOWN. Current draft/receipts/evidence and624older frozen authority entries verified via knowledge/research_hub_20261016/native_response_optimization_v001/compaction_checkpoint_hub021.json. ONE V022 via manifests/continuation_20261020_hub_v021.json, READ_ONLY until exact READY/final actual-ID ACK. Root21/review20/next25;app10beforecreation->11/review10/next15, no review due. Continue exact source-equivalent I/O repair/targeted obligations/B-only real-resource qualification then NEW same-model finite local actual card, no old-card retry/cap rescue. ServerOFFLINE/no probes/connections/credentials; latest continuous user authorization and user-owned finalmainline persist. LocalHEADc963f0b, currentD293/D294UNCOMMITTED; private lastverified049 exactc963.
+
+
+D294 FINAL ACTUAL-ID REGISTRATION / 2026-10-20T15:43:47.824312+00:00: READY sole hub V022 01a159f5-d263-7541-b2f8-825bd1fd417f; predecessor V021 01a15971-ff30-7f60-a008-d64932495b69 permanently ALL shared/index/Git/server/source STOPPED after registration. Exact READY,48critical pins,8unchanged preparation canonical+2creation pins and624older frozen authority entries MATCH. D29312production/8fixture-test draft UNVALIDATED; ROOT C-seal cache integration and all new execution pending. All3helpers ALLSTOP; original actualcard/run01 CLOSED no efficacy/heldtruth, no old retry. Sidebar55/membertrue. Root21/review20/next25;APP11/review10/next15, no review due. Continue exact I/O source-equivalence/targeted checks/B-only resource qualification then NEW same-model finite local actual card under continuing user mandate. ServerOFFLINE/no probes/credentials; finalmainline user-owned. HEADc963f0b/currentD293D294UNCOMMITTED.
+
+
+## D297 / Positive technical-contribution priority
+
+Method construction must produce a concrete positive mathematical/model/learning/
+inference operation and useful capability. Follow the current D297 principles and
+docs/agents/innovation.md when iterating or stating innovation; keep comparison
+and falsification designs in their evidence role. Continuous self-repair is
+user-authorized; final scientific mainline remains user-owned.

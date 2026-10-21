@@ -1,0 +1,33 @@
+{
+  "schema": "virtualst.optimized.actual_intake_cost_result.v001",
+  "recorded_utc": "2026-10-20T15:21:47.780630+00:00",
+  "status": "CLOSED_ABORTED_IMPLEMENTATION_COST_NO_EFFECTIVENESS_RESULT",
+  "invocation": "manifests/native_response_optimized_local_actual_20261020_invocation_v001.json",
+  "card": "protocols/NATIVE_RESPONSE_OPTIMIZED_LOCAL_ACTUAL_20261020_v001.json",
+  "output": "work/research_hub_20261016/native_response_optimized_local_actual_v001/run01",
+  "source_cost_abort": "work/research_hub_20261016/native_response_optimized_local_actual_v001/run01_source_cost_abort.json",
+  "supervisor": {
+    "pid": 5760,
+    "exit_code": 15,
+    "elapsed_seconds": 743.1090000000004,
+    "sampled_process_RSS_peak": 2281299968,
+    "sample_interval_seconds": 0.2,
+    "samples": 3668,
+    "termination_reason": null,
+    "scope": "Explicitly launched child process only; sampled RSS not a continuous peak; CUDA allocator peak recorded by child"
+  },
+  "latest_checkpoint": {
+    "elapsed_seconds": 725.6409999999996,
+    "physical_assay_bytes": 27346337792,
+    "logical_assay_bytes": 1992528,
+    "amplification_ratio": 13724.443416604434,
+    "fit_function_entries": 1,
+    "optimizer_attempts": 0,
+    "returned_predictors": 0
+  },
+  "interpretation": "Original-axis request planning/leaf verification cost; not a learned-model or biological task failure. No gain/score or held truth.",
+  "retained": "All raw input/converted assays/H bank/partial source/stat work/streams/progress/source commit preserved; post-checkpoint work UNKNOWN. External process termination cannot promise live-state rollback.",
+  "redo": "Old card/run01 remains closed; no retry/cap rescue. NEW source-equivalent native-column and bounded cache implementation/qualification before any NEW actual card.",
+  "server_connections": 0,
+  "credential_reads": 0
+}

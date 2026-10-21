@@ -124,8 +124,9 @@ def predict_native(predictor,engine,H_source,case_id,*,limits,ledger,deadline,di
     if not set(supports)<=set(case.support_ids) or not set(genes)<=set(predictor.prep.gene_ids):raise ValueError('Unknown requested native output ID')
     destination=Path(directory);destination.mkdir(parents=True,exist_ok=False)
     bank=engine.prepare(H_source,(case_id,),destination/'image_bank',deadline)
-    pc=prepare_H(case,bank,predictor.prep,config=predictor.model.config,limits=limits,ledger=ledger,deadline=deadline)
-    full=_prediction(predictor,engine,pc,bank,predictor.prep.gene_ids,destination/'full_mean.npy',limits,ledger,deadline)
+    with bank.lease((case_id,)):
+        pc=prepare_H(case,bank,predictor.prep,config=predictor.model.config,limits=limits,ledger=ledger,deadline=deadline)
+        full=_prediction(predictor,engine,pc,bank,predictor.prep.gene_ids,destination/'full_mean.npy',limits,ledger,deadline)
     matrix=_read_checked(destination,full['file'])
     rr={v:i for i,v in enumerate(case.support_ids)};gg={v:i for i,v in enumerate(predictor.prep.gene_ids)}
     requested=np.lib.format.open_memmap(destination/'requested_mean.npy',mode='w+',dtype='<f8',shape=(len(supports),len(genes)))
@@ -250,10 +251,11 @@ def run_study(plan,session,*,factory,base_reference,device,config,limits,output_
             phase='reload_predict:'+arm
             predictor,engine=load_h_only(checked[arm],factory=counted_factory,device=device,limits=limits,ledger=ledger,deadline=deadline)
             bank=engine.prepare(session.H_only(),plan.held_case_ids,root/('held_bank_'+str(ai)),deadline)
-            for ci,cid in enumerate(plan.held_case_ids):
-                pc=prepare_H(session.case(cid),bank,predictor.prep,config=config,limits=limits,ledger=ledger,deadline=deadline)
-                predictions[arm][cid]=_prediction(predictor,engine,pc,bank,common_genes,root/'predictions'/(str(ai)+'_'+str(ci)+'.npy'),limits,ledger,deadline)
-            bank.validate();model_ref=weakref.ref(predictor.model);del predictor,engine,bank,pc;gc.collect()
+            with bank.lease(plan.held_case_ids):
+                for ci,cid in enumerate(plan.held_case_ids):
+                    pc=prepare_H(session.case(cid),bank,predictor.prep,config=config,limits=limits,ledger=ledger,deadline=deadline)
+                    predictions[arm][cid]=_prediction(predictor,engine,pc,bank,common_genes,root/'predictions'/(str(ai)+'_'+str(ci)+'.npy'),limits,ledger,deadline)
+            model_ref=weakref.ref(predictor.model);del predictor,engine,bank,pc;gc.collect()
             if model_ref() is not None:raise RuntimeError('Reloaded model retained before next arm/truth')
             ledger.event('RELOAD_PREDICT_DROP',arm=arm)
         phase='prediction_seal'

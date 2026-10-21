@@ -188,26 +188,74 @@ def prepare_native(session, bank, B_case_ids, *, config, limits, ledger, deadlin
     _bounded((P, len(union)), limits, 'panel_statistics')
     sums = {p: torch.zeros(len(union), dtype=torch.float64) for p in patients}
     numbers = {p: torch.zeros(len(union), dtype=torch.int64) for p in patients}
+    # Native source columns are scanned without repeatedly requesting arbitrary
+    # lexical subsets. These placements are B-fitting execution metadata only.
+    # Each gene still receives the same ordered row-block/case contributions.
+    union_index={gene:i for i,gene in enumerate(union)}
+    native_placement={cid:{gene:union_index[gene] for gene in session.assays[cid].gene_ids}
+                      for cid in ids}
+    block_placement={cid:{} for cid in ids}
+    workspace_rows=min(limits.row_block,max(case.n_supports for case in cases.values()))
+    _bounded((workspace_rows,len(union)),limits,'native_union_row_workspace',itemsize=9)
+    workspace_y=torch.full((workspace_rows,len(union)),float('nan'),dtype=torch.float64)
+    workspace_mask=torch.zeros_like(workspace_y,dtype=torch.bool)
+    workspace_bytes=9*workspace_y.numel()
+    ledger.add('native_union_row_workspace_bytes_allocated',workspace_bytes)
+    ledger.counts['native_union_row_workspace_peak_bytes']=max(
+        ledger.counts.get('native_union_row_workspace_peak_bytes',0),workspace_bytes)
+    def original_rows(cid):
+        current=None;aligned_y=aligned_mask=None
+        for r0,r1,source_genes,y,mask in session.original_blocks(cid,gene_ids=requested,deadline=deadline):
+            check_deadline(deadline)
+            if current!=(r0,r1):
+                if current is not None:
+                    if r0!=current[1]:raise ValueError('Native original row blocks changed order or cover')
+                    yield current[0],current[1],aligned_y,aligned_mask
+                # The prior row has been fully reduced before this generator
+                # resumes. Reuse one admitted pair across both scans/cases;
+                # consumers may still hold views, so replacing it would overlap
+                # two union workspaces even after the old row was consumed.
+                aligned_y=workspace_y[:r1-r0];aligned_mask=workspace_mask[:r1-r0]
+                aligned_y.fill_(float('nan'));aligned_mask.zero_()
+                current=(r0,r1)
+                ledger.add('native_union_workspace_reset_bytes',9*aligned_y.numel())
+            source_genes=tuple(source_genes)
+            placement=block_placement[cid].get(source_genes)
+            if placement is None:
+                placement=torch.tensor([native_placement[cid][gene] for gene in source_genes],dtype=torch.int64)
+                block_placement[cid][source_genes]=placement
+            aligned_y.index_copy_(1,placement,y);aligned_mask.index_copy_(1,placement,mask)
+            ledger.add('native_union_alignment_copy_bytes',9*y.numel())
+        if current is not None:yield current[0],current[1],aligned_y,aligned_mask
+    def canonical_blocks(cid):
+        # Preserve the old reduction shape/layout as well as each gene's row
+        # order: only source I/O traversal changes. One bounded row block is
+        # staged, never the complete slide assay. Absent columns remain missing.
+        for r0,r1,y,mask in original_rows(cid):
+            for g0 in range(0,len(union),limits.gene_block):
+                g1=min(len(union),g0+limits.gene_block)
+                y_block=y[:,g0:g1];mask_block=mask[:,g0:g1]
+                if not y_block.is_contiguous():ledger.add('native_canonical_reduction_copy_bytes',y_block.numel()*8)
+                if not mask_block.is_contiguous():ledger.add('native_canonical_reduction_copy_bytes',mask_block.numel())
+                yield r0,r1,g0,g1,y_block.contiguous(),mask_block.contiguous()
     ancestry = []
     with session.lease(ids, include_assays=True):
         for cid in ids:
             case = cases[cid]
             ancestry.append(dict(case_id=cid, patient_id=case.patient_id, H_identity=case.identity,
                 assay_identity=session.assays[cid].identity, support_count=case.n_supports))
-        for cid, case, r0, r1 in _rows(session, ids, limits):
-            for g0 in range(0, len(union), limits.gene_block):
-                check_deadline(deadline); g1=min(len(union), g0+limits.gene_block)
-                y, mask = session.assay_block(cid, r0, r1, union[g0:g1])
-                numbers[case.patient_id][g0:g1] += mask.sum(0)
+        for cid in ids:
+            patient=cases[cid].patient_id
+            for r0,r1,g0,g1,y,mask in canonical_blocks(cid):
+                numbers[patient][g0:g1]+=mask.sum(0)
                 ledger.add('native_original_entries', y.numel())
         # Counts are known before any Y reduction. Never construct raw sum(Y)
         # and divide afterwards, including when fitting the common F panel.
-        for cid,case,r0,r1 in _rows(session,ids,limits):
-            for g0 in range(0,len(union),limits.gene_block):
-                check_deadline(deadline);g1=min(len(union),g0+limits.gene_block)
-                y,mask=session.assay_block(cid,r0,r1,union[g0:g1])
-                denominator=numbers[case.patient_id][g0:g1].clamp_min(1).to(torch.float64)
-                sums[case.patient_id][g0:g1]+=scaled_observed_column_sum(y,mask,denominator)
+        for cid in ids:
+            patient=cases[cid].patient_id
+            for r0,r1,g0,g1,y,mask in canonical_blocks(cid):
+                denominator=numbers[patient][g0:g1].clamp_min(1).to(torch.float64)
+                sums[patient][g0:g1]+=scaled_observed_column_sum(y,mask,denominator)
                 ledger.add('native_rank_scaled_entries',y.numel())
         eligible=torch.ones(len(union), dtype=torch.bool); means=[]
         for p in patients:
@@ -219,6 +267,9 @@ def prepare_native(session, bank, B_case_ids, *, config, limits, ledger, deadlin
                       key=lambda i:(-float(rank_means[i]), union[i]))
         if len(ranked)<config.panel_size: raise IncompleteFit('INSUFFICIENT_COMMON_OBSERVED_GENES')
         chosen=ranked[:config.panel_size]; genes=tuple(union[i] for i in chosen)
+        # C/held cases are never included here. Cache identities are kept only
+        # by the fitting SourceSession/ledger, not Preparation or deployment.
+        session.install_panel_cache(ids,genes,bank.directory.parent/'assay_panel_caches',deadline=deadline)
         D={p:int(numbers[p][chosen].sum()) for p in patients}
         weighted_sum=torch.zeros(len(genes),dtype=torch.float64); weight_sum=torch.zeros_like(weighted_sum)
         for p in patients:weight_sum += numbers[p][chosen].to(torch.float64)/D[p]/P

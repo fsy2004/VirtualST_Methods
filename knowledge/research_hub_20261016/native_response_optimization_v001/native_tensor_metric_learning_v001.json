@@ -1,0 +1,526 @@
+{
+  "schema": "virtualst.native_tensor_metric_learning.v001",
+  "record_id": "NTRI-NATIVE-TENSOR-METRIC-20261021-001",
+  "date": "2026-10-21",
+  "status": "COMPLETE_INTERNAL_MATHEMATICAL_CANDIDATE_UNIMPLEMENTED_UNEXECUTED_UNMEASURED_UNRELEASED",
+  "terminal": "ALLSTOP",
+  "owner": "/root/native_tensor_metric_math_v024",
+  "hub_owner": "01a15e53-1f4a-7ca3-a01c-cd984db6b1a6",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "owned_paths": [
+    "knowledge/research_hub_20261016/native_response_optimization_v001/native_tensor_metric_learning_v001.md",
+    "knowledge/research_hub_20261016/native_response_optimization_v001/native_tensor_metric_learning_v001.json"
+  ],
+  "routing": {
+    "requested_model": "gpt-6-astra",
+    "requested_reasoning_effort": "ultra",
+    "fallback": false,
+    "hidden_runtime_attestation": false
+  },
+  "document": {
+    "path": "knowledge/research_hub_20261016/native_response_optimization_v001/native_tensor_metric_learning_v001.md",
+    "bytes": 40974,
+    "sha256": "4efac68fea02ac29cd3ef049412fa347529ebc29a69a1511d08fe86017c39180",
+    "lines": 666
+  },
+  "input_pins": [
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "bytes": 32877,
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "lines": 160
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 112537,
+      "sha256": "9c44945b148e2c2b7f44a87e40db15a66eebb7e3d76d280cba142b785ef88b63",
+      "lines": 932
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 53065,
+      "sha256": "f015397ceb3145055b81c88ee2be998772e5387858d5b83f7d27c043f2348b90",
+      "lines": 488
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 1685,
+      "sha256": "2920d0c00aabe702d0a0a08e4aeb8a1c69eb2a283502368f8e7e6537b732d86f",
+      "lines": 5
+    },
+    {
+      "path": "protocols/RESEARCH_PRINCIPLES_20261014.md",
+      "bytes": 11252,
+      "sha256": "ac84c15368bff30e7a55e9f6ac476c5e4cc33de328cc848b4eb73949ae43bd22",
+      "lines": 129
+    },
+    {
+      "path": "docs/agents/innovation.md",
+      "bytes": 5604,
+      "sha256": "13ff00197f3510e9791e0a731fd4db6c5f18e4e41141b771adef94d716deb744",
+      "lines": 58
+    },
+    {
+      "path": "knowledge/model_policy.json",
+      "bytes": 2673,
+      "sha256": "620ee0edb3006327fb916562013f61ea3e352e1659b40d94ffea25f33fec9d56",
+      "lines": 77
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/native_metric_learning_v001.md",
+      "bytes": 38512,
+      "sha256": "309a8ffe358ff81c959565fa5c0087c14275589f345349d53a1f60eb02dac0fd",
+      "lines": 644
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/native_metric_learning_v001.json",
+      "bytes": 22609,
+      "sha256": "f3d7911709c97daa6e6b9abdf258f75bf6d8d3b58f9c57b3d482be7babc1ee45",
+      "lines": 436
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/native_metric_root_intake_v001.json",
+      "bytes": 10385,
+      "sha256": "92fe4485ea5f0c2bf7eeb944bec2868d38d21f114f4f59add9a288b3cc972798",
+      "lines": 198
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/metric_source_intake_v001.json",
+      "bytes": 13002,
+      "sha256": "477bf2ccb372fff53672e118fd6f832ccc015cdf39ead78b2d2aba0a21f05036",
+      "lines": 303
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/native_tensor_primary_reading_hub024.json",
+      "bytes": 3706,
+      "sha256": "2908da0d7d02e95f679cadbe5abc2a5961140535c6d1d226d580ab409ee95a0a",
+      "lines": 60
+    },
+    {
+      "path": "src/virtualst/native_response_metric_v001/contracts.py",
+      "bytes": 1730,
+      "sha256": "3208e11cc3a420ec8c4b4f8508ece788ef53a71b5d6ecce70cd3d6e55dbb8c95",
+      "lines": 37
+    },
+    {
+      "path": "src/virtualst/native_response_metric_v001/metric.py",
+      "bytes": 48269,
+      "sha256": "f88ea7e54876a1a1e93e7609c14bf6eaf4fa30894982d964bf36df25e4e13bfa",
+      "lines": 831
+    },
+    {
+      "path": "src/virtualst/native_response_metric_v001/learning.py",
+      "bytes": 12863,
+      "sha256": "54e15b821d23fdb9f5ee84cde40237f95c39b7a772af6471889f90ef7e2d7082",
+      "lines": 217
+    },
+    {
+      "path": "src/virtualst/native_response_metric_v001/persistence.py",
+      "bytes": 32267,
+      "sha256": "d4fc0231373a8adf9df10ff579068ebcdcf45ffde0c359811354600398d027e9",
+      "lines": 564
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/learning.py",
+      "bytes": 26970,
+      "sha256": "ce43cb807d8fe5db2efc2e9d133660913a319333f300a667cf9340bd7593059a",
+      "lines": 426
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/model.py",
+      "bytes": 16625,
+      "sha256": "648fc21580a5275803a797ec6afc4544d1d8e208b908110f025c4eb3bd5acc4f",
+      "lines": 256
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/atlas.py",
+      "bytes": 7178,
+      "sha256": "7d21eaec465de476132c8c4a79752305fca2eb26f5e2dae51389bf3a06bf3488",
+      "lines": 141
+    }
+  ],
+  "pin_semantics": "Raw-byte read-source snapshots. Current PLAN fully recovered plus D311 exact live diff; STATE read at current D311. Mutable root metadata may subsequently change under the sole hub. Scientific source is frozen.",
+  "evidence": {
+    "authority": "knowledge/research_hub_20261016/native_response_optimization_v001/metric_source_intake_v001.json",
+    "full_metric_v001": "36 distinct PASS plus 1 host file-symlink SKIP; 33 same-production passes reused plus 3 focused PASS, not a final37 suite",
+    "public_invented_fits": 2,
+    "optimizer_attempts": 8,
+    "optimizer_commits": 7,
+    "optimizer_rollbacks": 1,
+    "scientific_efficacy": "UNKNOWN_UNMEASURED",
+    "actualv002": "CLOSED7200.015s; no held score; no retry/cap/source rescue",
+    "tensor_execution": "NONE",
+    "full_gram_scalar_production_cost": "UNMEASURED",
+    "final_mainline_selected": false
+  },
+  "root_seed_and_internal_choice": {
+    "root_seed": "A=Tr_D G0, B=Tr_L G0, T=tr G0; normalized marginal factors with one tau",
+    "root_primary_seed_pin": {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/native_tensor_primary_reading_hub024.json",
+      "bytes": 3706,
+      "sha256": "2908da0d7d02e95f679cadbe5abc2a5961140535c6d1d226d580ab409ee95a0a",
+      "lines": 60
+    },
+    "chosen": "Canonical tau=1, mean-one product of separately regularized partial-trace factors; fixed scalar compensated marginal assembly; true global-sphere KKT; original native eta",
+    "new_parameter_owner": "TensorMetricConfig canonical tau and arithmetic/resource limits only; FitConfig.operator_learning_rate owns eta",
+    "repairs": [
+      "Exact separability applies before damping; factor damping differs from full isotropic damping",
+      "Original full source mean scale differs by 1+tau from normalized full reference",
+      "Actual finite frame trace is used, not substituted ideal K",
+      "B is aggregated once per sender after accumulating outgoing feature energy",
+      "Field-lawful same-marginal different-full-Gram counterexample retained",
+      "Product-orthogonal coordinate covariance is narrower than general orthogonal or model-family invariance",
+      "No fullG nuisance bound inherited without the additional tensor comparison",
+      "Stored positive-diagonal factors define the finite SPD metric without a backend-universal ideal-geometry certificate",
+      "All U/W/S proposals are cached before Adam; only committed transactions publish proofs",
+      "New complete full report and mandatory outer envelope authenticate tensor training",
+      "ROOT projector-law bound independently verified: unconditional ideal r=D/K comparison and explicit nuisance composition, with stored-leaf eps qualification only"
+    ]
+  },
+  "positive_operation": {
+    "name": "Current-response partial-trace tensor metric native learning",
+    "changed_stage": "native joint U optimizer geometry",
+    "chain": "Old complete-B H/S/context -> two partial-trace marginals -> mean-one SPD factors -> two-sided solves of complete native covector and U -> global KKT tangent/retraction -> atomic whole-model transaction",
+    "useful_capability": "Factor storage O(L^2+D^2), factorization O(L^3+D^3), and reduced marginal assembly while retaining within-feature and within-molecular correlations",
+    "accuracy_or_progress_per_gradient": "PROPOSED_UNMEASURED",
+    "measured_speedup": false,
+    "unchanged": [
+      "Forward field capacity",
+      "Original Q0 global nu",
+      "Actual finite native gradient",
+      "Native mask/patient objective",
+      "Preparation/warm/atlas/refreshed K teachers/U-init",
+      "Original C scalar and H-only inference"
+    ],
+    "separate_fullG_GEMM": "Different math-only helper preserves full ideal G0; this candidate discards feature-frame dependence"
+  },
+  "native_model": {
+    "frame": "F_i=[I;sum_a c_ia S_a]*(I+S_i^T S_i)^(-1/2)",
+    "response": "Rraw_ij=Braw_ij(U,context)*F_sender; R=Rraw/nu_B",
+    "inverse": "Actual finite F(R,Q,r,rho), retaining qualified zero-RHS first-order VJP",
+    "native_decoder": "f_i=ReLU(d0_i+c_R W F_i z_i); mu_i=d0_i+alpha(f_i-d0_i)",
+    "objective": "sum_observed (f-Y)^2/(P*D_patient*c_B^2)",
+    "metric_weight": "a_s=1/(P*N_patient*K), complete original support denominator",
+    "actual_unit": "nu_B^2=sum_s a_s tr(Rraw_s^T Q0_s Rraw_s), nu_B>=1e-8",
+    "nuisance": "Q0_s=I-N_s(I+N_s^T N_s)^(-1)N_s^T",
+    "scale_gradient": "V_s/nu_B-a_s Q0_s Rraw_s*sum_q<V_q,Rraw_q>/nu_B^3",
+    "full_gradient": "Serial complete native reversal + one all-B nu VJP, W/S decoder and S/U/context response/unit plus all Euclidean/image/precision paths",
+    "metric_inputs": "Old prepared H inventory/graph, current S/context and exact all-B case/patient/support identities; no target, teacher or backbone forward",
+    "derivative_qualification": "U-only first-order native descent only on smooth stable actual finite solver trace and active set; homogeneous radial cancellation alone does not establish derivative correctness"
+  },
+  "geometry": {
+    "dimensions": {
+      "L": "C+3*C^2",
+      "t": "L*D",
+      "p": "m*L*D"
+    },
+    "layout": "Source feature/channel/D -> channel/feature/D; D fastest; channel matrix L-by-D; fixed full feature list",
+    "H": "F_sender F_sender^T",
+    "G0": "sum_blocks a_s (phi phi^T) tensor H",
+    "A": "sum_blocks a_s tr(H) phi phi^T",
+    "B": "sum_blocks a_s ||phi||^2 H",
+    "T": "tr(G0)=tr(A)=tr(B)>0",
+    "Ghat0": "A tensor B / T",
+    "Abar": "L*A/T",
+    "Bbar": "D*B/T",
+    "P": "(Abar+tau I_L)/(1+tau)",
+    "Q": "(Bbar+tau I_D)/(1+tau)",
+    "metric": "M_tau=P tensor Q; M_U=I_m tensor M_tau",
+    "canonical_tau": 1,
+    "theoretical_tau_domain": "tau>0",
+    "mean_eigenvalue": 1,
+    "ideal_spectral_interval": "[tau^2/(1+tau)^2,(L+tau)(D+tau)/(1+tau)^2]",
+    "ideal_condition_bound": "(1+L/tau)*(1+D/tau), may be worse than full metric",
+    "raw_lower_trace": "T>=1/C only for ideal complete self/simplex/orthonormal frames",
+    "finite_trace_rule": "Use actual finite F norms; independent T and tr(A),tr(B) agreement; common T for both factors",
+    "full_t_square_allocation": false,
+    "p_square_allocation": false,
+    "predictive_capacity_added": false,
+    "gradient_through_metric": false,
+    "primal_ridge": false,
+    "gauge_projection": false,
+    "eigencut": false,
+    "jitter": false,
+    "retry": false,
+    "fallback": false
+  },
+  "separability_and_bounds": {
+    "exact_regime": "If G0=X tensor Y, then Ghat0=G0 and Abar tensor Bbar=tG0/T; also common H or common normalized phi outer product",
+    "not_claimed": "Best Frobenius Kronecker approximation",
+    "mean_normalized_full": "F_tau=(tG0/T+tau I)/(1+tau)",
+    "frozen_full_source": "tG0/T+tau I=(1+tau)F_tau",
+    "separable_regularization_difference": "M_tau-F_tau=-tau/(1+tau)^2*(Abar-I) tensor (Bbar-I)",
+    "positive_tau_equal_only": "Abar=I or Bbar=I",
+    "source_scale_caution": "Even this equality yields a scalar-different direction from frozen full source at the same eta",
+    "weights": "x_r=||phi||^2,y_r=tr(H),w_r=a_s*x_r*y_r/T; zero x contributes zero",
+    "normalized_blocks": "P_r=phi phi^T/x_r; Q_r=H/y_r",
+    "rho": "G0/T; rho_A=A/T; rho_B=B/T",
+    "dependence": "Delta=rho-rho_A tensor rho_B=sum_r w_r(P_r-rho_A) tensor (Q_r-rho_B)",
+    "CS_bound": "||Delta||2<=||Delta||F<=epsilon=sqrt[(1-tr(rho_A^2))*(sum_r w_r tr(Q_r^2)-tr(rho_B^2))]",
+    "ideal_frame_purity": "tr(Q_r^2)=1/K for orthonormal frames",
+    "general_difference": "M_tau-F_tau=-t*Delta/(1+tau)-tau/(1+tau)^2*(Abar-I) tensor (Bbar-I)",
+    "error_bound": "e=t*epsilon/(1+tau)+tau*||Abar-I||2*||Bbar-I||2/(1+tau)^2",
+    "conditional_relative": "If e<f_min=tau/(1+tau), then (1-e/f_min)F_tau<=M_tau<=(1+e/f_min)F_tau",
+    "generic_relative": "tau^2/((1+tau)(t+tau))*F_tau<=M_tau<=(L+tau)(D+tau)/(tau(1+tau))*F_tau",
+    "finite_error_certificate": "NOT_COMPUTED_OR_CLAIMED; rounded purity substitutions need additional outward moment bounds",
+    "nuisance_bound_transfer": "No direct m+4 or kappa_N closeness; any valid composition must include tensor bound, damping and scales",
+    "counterexample": "C2/D2/K1, equal onehot self supports, charts +s/-s (0<s<=beta); swap charts -> same A/B but different G0. Feature1 v=(-s,1)/sqrt(1+s^2) has zero H+ energy but pooled B energy 2s^2/(1+s^2)^2>0; all L edge features remain",
+    "counterexample_implication": "No finite universal Ghat0<=cG0; actual positive nu possible with nonzero self coefficients",
+    "numeric_counterexample_executed": false,
+    "ideal_projector_law": {
+      "r": "D/K>=1",
+      "premises": "F_j^T F_j=I_K; H_j projector<=I_D with trace K",
+      "bounds": "G0<=(A/K) tensor I; C0=tG0/T<=r Abar tensor I; Bbar<=r I",
+      "product_argument": "Qprod=(Abar+tau I) tensor (Bbar+tau I)>=tau Abar tensor I+tau^2 I; C0+tau I<=(r/tau)Qprod",
+      "comparison": "tau/(r(1+tau))*F_tau<=M_tau<=(L+tau)(r+tau)/(tau(1+tau))*F_tau",
+      "condition": "cond2(M_tau)<=(L+tau)(r+tau)/tau^2",
+      "independence_required": false,
+      "nuisance_reference": "Eref=(tE/T+tau I_p)/(1+tau); Eref<=I_m tensor F_tau<=kappa_N Eref",
+      "composed": "tau/(r(1+tau))*Eref<=M_U<=kappa_N*(L+tau)*(r+tau)/(tau*(1+tau))*Eref",
+      "finite_leaf_extension": "If exact stored-leaf products satisfy uniform ||F^T F-I||2<=eps<1, use r_eps=D(1+eps)/(K(1-eps))",
+      "finite_rounded_extension": "Needs additional moment/factor error qualification; not computed or claimed",
+      "origin": "ROOT analytical suggestion, independently verified and incorporated before final stop"
+    }
+  },
+  "sphere": {
+    "two_sided": "For each channel RHS V, solve P Z=V then Q Y^T=Z^T",
+    "actual_RHS_families": [
+      "full_native_g",
+      "old_u"
+    ],
+    "factor_count": 2,
+    "SPD_solves_per_channel_for_both_RHS": 4,
+    "triangular_scalar_RHS_count": "4*m*(D+L)",
+    "h": "M_U^-1 g",
+    "b": "M_U^-1 u",
+    "beta": "<u,h>/<u,b>",
+    "d": "-h+beta*b",
+    "tangent": "<u,d>=0",
+    "exact_descent": "<g,d>=-<d,M_U d><=0, strict unless g parallel u",
+    "radial_covector_invariant": true,
+    "retraction": "(u+eta*d)/||u+eta*d|| with scaled finite normalization",
+    "eta_owner": "Original FitConfig.operator_learning_rate only",
+    "per_channel_sphere": false,
+    "energy_without_full_metric": "sum_c ||C_P^T D_c C_Q||_F^2",
+    "finite_step_or_joint_monotonicity": false,
+    "global_optimum": false,
+    "conditional_curvature_capability": "If invariant tangent native curvature is proportional to positive product modes Abar tensor Bbar, rates become (1+tau)^2*lambdaA/(lambdaA+tau)*lambdaB/(lambdaB+tau); Cartesian mode condition ratio contracts",
+    "native_Hessian_or_Fisher_claim": false
+  },
+  "invariance": {
+    "positive_global_feature_unit": "phi->a phi, a>0: A/B/T scale a^2; normalized factors same, if complete normalized forward and covector remain same",
+    "bitwise_finite_invariance": false,
+    "negative_scale": "No blanket sign invariance",
+    "product_orthogonal": "Covariance under consistent R_feature tensor V_molecular coordinate transformation; full model/frame chart representation must also remain lawful",
+    "general_mode_mixing_orthogonal": false,
+    "nonorthogonal": false,
+    "arbitrary_channel_mixing": false,
+    "unused_dimensions": "Remain fixed; changing L/D changes normalized metric",
+    "refresh": "Every current old S/context, no stale factor reuse"
+  },
+  "finite_contract": {
+    "dtype": "CPU64 detached metric arithmetic",
+    "recipe": "fixed compensated upper-triangle rank-one marginal reductions; original single-sender principal-frame operation",
+    "settings": {
+      "tau": 1,
+      "metric_rtol": 1e-10,
+      "tangent_rtol": 1e-10,
+      "stationary_atol": 1e-12,
+      "stationary_rtol": 1e-10
+    },
+    "admission": "Complete B originals, unique self-free graph, current field domains and actual nu>=1e-8; shape/resource preflight before optimizer/snapshot/hash/guard/backward",
+    "underflow_overflow": "Reject unresolved nonzero products rounding to zero or nonfinite required product/square/reciprocal/trace; use scaled norms, no silent sparse deletion",
+    "trace_check": "abs(tr(A)-T),abs(tr(B)-T)<=rtol*max(T,abs(trA),abs(trB)); shared independent T; no separate factor renormalization",
+    "factor_checks": "One Cholesky per factor, strictly positive finite diagonals, independently bounded residuals",
+    "stored_metric": "P*=C_P C_P^T, Q*=C_Q C_Q^T define actual SPD arithmetic metric; closeness to exact G0 not asserted",
+    "solve_checks": "Both intermediate systems plus complete P*Y Q*=V for g/u using bounded L-by-D scratch, scaled norm bounds",
+    "stationary": "Small Euclidean tangent covector -> exact zero U direction/trial old U only; no full-learner stationarity",
+    "cleanup": "Once-only bounded rounding radial correction, final tangent residual check",
+    "sign": "Outward nextafter interval of exact real stored binary64 g dot d; upper<0 required for nonzero direction",
+    "retraction": "Reject overflowing components; max-absolute scale then scaled norm; original sphere guard",
+    "no_rescue": [
+      "No eigen clip",
+      "No nearest-PSD projection",
+      "No gauge quotient",
+      "No jitter/refactor",
+      "No tau/eta/seed retry",
+      "No diagonal/full-G/SGD fallback"
+    ],
+    "failure_labels": [
+      "INCOMPLETE_TENSOR_BUDGET",
+      "INCOMPLETE_TENSOR_TRACE",
+      "INCOMPLETE_TENSOR_FACTOR",
+      "INCOMPLETE_TENSOR_SOLVE",
+      "INCOMPLETE_TENSOR_DIRECTION",
+      "Preserved original source/domain/lease/solver/deadline error"
+    ],
+    "finite_certificate_limits": "Stored factor SPD and stored-covector sign are distinct from ideal marginal closeness and native derivative interpretation"
+  },
+  "assembly_and_resources": {
+    "assembly": "Per sender F/H once; per block A+=a*tr(H)*phi phiT and T+=a*tr(H)*||phi||^2; w_sender+=a||phi||^2; per sender B+=w_sender*H",
+    "block_order": "Canonical B cases, original support order, self then sender/receiver/original-index unique outgoing blocks",
+    "assembly_cost": "O(n D^2 K + (n+e)L^2 + nD^2 + (n+e)L), plus inherited chart/context work",
+    "factor_cost": "O(L^3+D^3)",
+    "solve_residual_cost": "O(m*(L^2 D+L D^2))",
+    "raw_storage_ratio_to_full": "1/D^2+1/L^2",
+    "explicit_float64_slots": "12*(L^2+D^2)+16*p+6*D*K+8*L+8*D+4*K^2",
+    "explicit_int64_slots": "2*p plus bounded graph/adjacency metadata",
+    "largest_array": "max(8L^2,8D^2,8p,8DK,8K^2,all inherited arrays)",
+    "operation_bound": "64*(n+e)*(L^2+L)+64*n*(D^2*K+D^2)+32*(L^3+D^3)+256*m*(L^2*D+L*D^2)+4096*(p+n*C^2+e*C^2+D*K+K^2+cases)",
+    "operation_bound_scope": "Prospective conservative ceiling for specified scalar loops/checks; actual source count review required; inherited/native work separately charged",
+    "inherited_reservations": [
+      "Known model/baseline",
+      "Prepared H and bank/prefix",
+      "Existing and upcoming gradients",
+      "Adam moments and all rollback snapshots",
+      "Cached W/S/U proposals",
+      "Native autograd/solver",
+      "Principal-frame workspaces",
+      "Hash/serialization copies",
+      "Bounded metadata"
+    ],
+    "external_reservation": "Required positive caller-declared bound for opaque native/autograd/eigh/allocator/library work; NOT an RSS certificate",
+    "unknown_workspace_action": "Named pre-admission incomplete, no fallback",
+    "full_t_or_p_square_scratch": false,
+    "measured_speed_or_RSS_claim": false,
+    "all_work": "Setup/warm/atlas/teacher refresh/U-init/native joint/factors/checks/source-I/O/native VJP/verification/C/persistence/failed work"
+  },
+  "complete_learning": {
+    "new_package_prospective": "native_response_tensor_metric_v001",
+    "new_source_files": [
+      "__init__.py",
+      "contracts.py",
+      "metric.py",
+      "learning.py",
+      "persistence.py"
+    ],
+    "source_written": false,
+    "interfaces": [
+      "TensorMetricConfig",
+      "preflight_tensor_resources",
+      "build_tensor_proposal",
+      "validate_tensor_proof",
+      "joint_tensor_metric",
+      "fit_native_tensor_metric",
+      "TensorMetricFitResult",
+      "preflight_h_only",
+      "save_h_only",
+      "load_h_only"
+    ],
+    "schedule": "B/C roles -> B-only preparation/full-H -> private direct warm -> rank-D residual axes/atlas -> final K teacher refresh/s_Z/c_R -> ordinary U-only initializer -> tensor native joint -> B final risk/nu -> sealed C scalar -> export",
+    "old_state_order": "Actual native_backward then detached factor/KKT U and W/S proposals inside backward closure; all cached before inherited AdamW.step",
+    "proposal_callback": "Only copy cached W/S/U",
+    "manifold_Adam_moments": false,
+    "verification": "Full new true B nu, full finite native risk, original domains/count units/source/bank/prepared/lease/deadline",
+    "commit": "Whole snapshot atomically; proof published only after committed transaction return",
+    "failure": "Whole rollback; cached proposals/proof discarded; original failure and all attempted work retained; no retry",
+    "final": "Complete B bindings, all C predictions sealed before C truth, original alpha rule, no B+C refit",
+    "initializer_option_automatically_adopted": false
+  },
+  "persistence": {
+    "proof_schema": "virtualst.tensor_metric.proof.v001",
+    "full_report_schema": "virtualst.tensor_metric.full_fit.v001",
+    "actual_mode": "native_tensor_metric_field_inverse",
+    "actual_stage": "native_tensor_metric_joint",
+    "outer_schema": "virtualst.native_response_tensor_metric.h_only.v001.directory",
+    "proof_content": "Exact dimensions/config/sole eta/layout, old B/support/patient/input/U/S/context/g identities, A/B/T traces and factor digests, both factor/solve/tangent/sign/retraction diagnostics, resource/work/qualification records",
+    "complete_report": "Every configured stage/atlas/refresh commit, one sequential proof per joint commit, initialization ancestry, final nu/count/B verification and C seal; full source closure",
+    "compatibility": "Explicit validated new full-report -> unchanged compact field forward-family count projection only; no forged old full-fit labels",
+    "outer_required_for_new_method": true,
+    "source_quota_lease": "Closed schemas, exact source closure, no-follow regular members, two-layer quotas/device before factory, rechecks after factory before restore and after restore, close-on-failure, exclusive partial/atomic final metadata",
+    "old_inner_limitation": "Old field API can load stripped forward capsule without tensor training authentication",
+    "source_hash_limit": "Reproducibility binding under owned pipeline, not external proof of historical execution",
+    "deployment": "Saved field/model/preparation/count units/final B nu/alpha/finite solver; H-only complete-case inverse before requested output subset",
+    "excludes": [
+      "RNA",
+      "Teachers",
+      "Target depth",
+      "New-H metric fitting",
+      "Metric factors",
+      "Native gradients",
+      "Optimizer"
+    ],
+    "resume": "Separate future complete optimizer/RNG/config checkpoint plus rebuild factors at exact resumed S/context; H-only capsule is not training-resume proof"
+  },
+  "sources": [
+    {
+      "id": "MC-SHAMPOO-ICML2018",
+      "authors": "Vineet Gupta; Tomer Koren; Yoram Singer",
+      "title": "Shampoo: Preconditioned Stochastic Tensor Optimization",
+      "version": "Original ICML 2018 proceedings; PMLR80:1842-1850",
+      "url": "https://proceedings.mlr.press/v80/gupta18a.html",
+      "pdf": "https://proceedings.mlr.press/v80/gupta18a/gupta18a.pdf",
+      "read_depth": "Official page and selected original PDF Section1.1/Algorithm1 and Section4/Algorithm2; not full paper/code reproduction",
+      "operation": "Accumulated gradient mode Grams with inverse1/(2k) powers; matrix exponent1/4",
+      "transfer_limit": "Current response partial traces/full inverses/global sphere native gradient differ; no online-convex regret or measured runtime inheritance"
+    },
+    {
+      "id": "MC-KFAC-ICML2015",
+      "authors": "James Martens; Roger Grosse",
+      "title": "Optimizing Neural Networks with Kronecker-factored Approximate Curvature",
+      "version": "Original ICML2015 proceedings; PMLR37:2408-2417",
+      "url": "https://proceedings.mlr.press/v37/martens15.html",
+      "pdf": "https://proceedings.mlr.press/v37/martens15.pdf",
+      "read_depth": "Official page, PDF Fisher definition/Section2 Equation1 and caveat, Section3.2 two-sided inverse, Section6 factored damping discussion; not full paper/supplement/code",
+      "operation": "Fisher score-block expected Kronecker product approximated by marginal product, then two-sided inverses",
+      "transfer_limit": "No Fisher/native-Hessian claim, no general independence/equivalence, adaptive damping/scaling or invariance result inherited"
+    }
+  ],
+  "future_obligations": [
+    "Independent tiny dense G partial traces; lawful dependence-loss and regularized-inequivalence laws",
+    "Exact separable identity, positive-unit/product-orthogonal covariance, layout and trace identities",
+    "Independent two-sided KKT and radial-covector/sign finite checks",
+    "Overflow/underflow/domain rejection and bounded resource failure",
+    "All old W/S/U before Adam; late-lease rollback with no committed proof",
+    "Complete invented public fit including all atlas/refresh/init/joint/C/outer export stages",
+    "Same/fresh-process new-H/fullcase/outputsubset prediction and strict outer provenance/tamper/quota checks"
+  ],
+  "future_real_comparison": "Only after sustained mechanism/resource maturation, one grouped prospective comparison of sphere SGD/fullG metric/declared scalar-scale controls/tensor rule with fixed lawful information and total costs. No per-version actual run or closed-card retry.",
+  "read_depth": {
+    "full": [
+      "USER_RESEARCH_PROMPT.md",
+      "PLAN.md with exact D311 live delta",
+      "AGENTS.md",
+      "STATE.md current D311",
+      "principles",
+      "innovation",
+      "model_policy",
+      "scientific-brainstorming SKILL and construction-learning",
+      "native_metric_learning MD/JSON",
+      "native_metric_root_intake",
+      "metric_source_intake",
+      "metric package contracts/metric/learning/persistence TEXT",
+      "ROOT native_tensor_primary_reading_hub024"
+    ],
+    "selected_source": "Inherited optimized learning lines91-250 native_backward/_risk/_optimizer/_transaction/adjoining stages; field model lines91-220 frame/raw/scale/coordinates/readout; atlas lines1-95 principal-frame operation",
+    "prior_skill": "C:/Users/fsy/.agents/skills/scientific-brainstorming/SKILL.md and references/construction-learning.md",
+    "memory": "MEMORY.md18-25 historical policy routing only; live model policy checked",
+    "full_G_block_packet": "Not reread; separate ROOT message reports its closure/intake, no mathematical claim relies on unseen packet"
+  },
+  "actions": {
+    "new_document_files": 2,
+    "production_fixture_test_canonical_index_edits": 0,
+    "git_mutations": 0,
+    "git_readonly_status_and_diff": true,
+    "imports": 0,
+    "AST": 0,
+    "compile": 0,
+    "tests": 0,
+    "scientific_numerics": 0,
+    "fits": 0,
+    "raw_RNA_pixels_weights": 0,
+    "server_probes_connections_credentials": 0,
+    "process_GPU_access": 0,
+    "installs": 0,
+    "large_downloads": 0,
+    "new_agents": 0,
+    "new_app_chats": 0,
+    "external_messages": 0,
+    "registered_parent_messages": true,
+    "document_metadata_checks": "JSON parse, exact metadata SHA/byte/line counts only",
+    "tool_error": "One transient primary web connection failure; direct official read subsequently succeeded"
+  },
+  "all_prior_roles": "REMAIN_STOP",
+  "scientific_release": false,
+  "final_mainline_selected": false
+}

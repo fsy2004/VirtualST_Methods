@@ -1,0 +1,60 @@
+{
+  "schema": "virtualst.native_tensor.primary_reading_seed.hub024.v001",
+  "recorded_utc": "2026-10-21T13:10:58.461854+00:00",
+  "status": "SELECTED_PRIMARY_READING_AND_INTERNAL_FORMULATION_SEED_UNIMPLEMENTED_UNMEASURED",
+  "sources": [
+    {
+      "id": "MC-SHAMPOO-ICML2018",
+      "title": "Shampoo: Preconditioned Stochastic Tensor Optimization",
+      "authors": [
+        "Vineet Gupta",
+        "Tomer Koren",
+        "Yoram Singer"
+      ],
+      "year": 2018,
+      "venue": "ICML/PMLR80",
+      "pages": "1842-1850",
+      "url": "https://proceedings.mlr.press/v80/gupta18a.html",
+      "pdf": "https://proceedings.mlr.press/v80/gupta18a/gupta18a.pdf",
+      "read_depth": "ROOT selected original PDF Sec1.1/Algorithm1,Sec2.3,Algorithm2/p6; not full paper",
+      "operation": "Accumulated gradient mode second moments and inverse one-over-two-k matrix powers; structured tensor preconditioning.",
+      "transfer_limit": "No online convex regret or measured runtime result transferred to nonconvex native sphere/joint learning."
+    },
+    {
+      "id": "MC-KFAC-ICML2015",
+      "title": "Optimizing Neural Networks with Kronecker-factored Approximate Curvature",
+      "authors": [
+        "James Martens",
+        "Roger Grosse"
+      ],
+      "year": 2015,
+      "venue": "ICML/PMLR37",
+      "pages": "2408-2417",
+      "url": "https://proceedings.mlr.press/v37/martens15.html",
+      "pdf": "https://proceedings.mlr.press/v37/martens15.pdf",
+      "read_depth": "ROOT selected original PDF Fisher definition/Sec2 Eq1,Sec3.2 inverse, related factored damping discussion; not full paper/supplement",
+      "operation": "Approximate expected Kronecker score-gradient blocks by products of factor expectations, then use factored inverses.",
+      "transfer_limit": "Current native response-energy partial traces are neither a Fisher estimate nor this score-gradient factorization; independence/exactness and damping benefits are not inherited."
+    }
+  ],
+  "prior_reading_lookup": "No Shampoo/KFAC/Kronecker match in current reading_index.jsonl/decision_index.jsonl before these source reads; no completeness claim.",
+  "access": "First web search connection failed; official PMLR pages and PDFs subsequently opened successfully. No local fulltext download.",
+  "root_seed": {
+    "full_geometry": "G0=sum_blocks a_s(phi phi^T) tensor H_sender; H=F_sender F_sender^T",
+    "partial_traces": "A=sum a tr(H)phi phi^T; B=sum a||phi||^2H; T=tr(A)=tr(B)=tr(G0)",
+    "normalization": "Abar=L*A/T; Bbar=D*B/T. Candidate normalized factor metrics (Abar+tauI)/(1+tau) and (Bbar+tauI)/(1+tau).",
+    "solves": "Source feature-major D-fast U per channel reshapes L-by-D; apply factor inverse on left and right, then genuine metric-tangent KKT and scaled sphere retraction.",
+    "useful_operation": "Current H/S/context response-geometry learning with factor storage L^2+D^2 rather than L^2D^2; complete native gradient and model capacity remain unchanged.",
+    "cautions": [
+      "Exact separable G0 makes unregularized normalized Kronecker marginals match; general correlation is discarded.",
+      "Product factor regularization differs from isotropic fullG regularization even in many separable cases.",
+      "Any admitted SPD metric supports qualified U-only first-order descent; no fullmetric nuisance-closeness or joint/finite-step/global guarantee follows.",
+      "Positive response units cancel in trace normalization; arbitrary nonorthogonal or whole-model chart invariance not implied."
+    ]
+  },
+  "candidate_owner": "/root/native_tensor_metric_math_v024",
+  "source_frozen": true,
+  "scientific_execution": false,
+  "actual_card_release": false,
+  "final_mainline_selected": false
+}

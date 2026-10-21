@@ -19,7 +19,7 @@ packets; distinguish the effective predictive response operator from identified
 causal biology. Keep native observed counts, H-only deployment and GROUPED real
 validation, with ordinary authorized progress and final mainline user-owned.
 
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a15e53-1f4a-7ca3-a01c-cd984db6b1a6 under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a15ed2-39fb-7cd1-a890-cdd92261b90b under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
 
 ## Conversation creation review / D246
 
@@ -486,3 +486,8 @@ D308 / 2026-10-21T11:56:12.421011+00:00: actual V023 automatic compaction observ
 
 
 D308 FINAL ACTUAL-ID REGISTRATION / 2026-10-21T12:10:38.664577+00:00: READY sole hub V024 01a15e53-1f4a-7ca3-a01c-cd984db6b1a6; predecessor V023 01a15dd6-7a22-79b1-a298-f0797a3259f7 permanently ALL shared/index/Git/server/source STOPPED after this registration. Exact READY,63critical pins,8unchanged preparation canonical+2creation pins and665frozen authority ENTRIES independently MATCH; actual18+2 unchanged. Field53distinct computational contracts frozen, no realfield efficacy. Actualv002 CLOSED7200.015s/3exports/57attempts56commits1rollback,0heldtruth/no score; fourth eco partial weights NOT exported. No running job or old-run retry. Native metric644MD/436JSON complete internal math pending formal root intake,NEW5file implementation/strict outer provenance/necessary constructed proof; preserve old-state proposal order and sole operator eta. Same stopped METHODV015/LITV004/allhelpers. Sidebar57/membertrue. Root23/review20/next25;APP13/review10/next15,no due review. ServerOFFLINE/no probes/connections/credentials; HEAD0a6daa7/current field/math/canonical UNCOMMITTED,private checkpoint pending. Continuous authorized method-first work and final scientific mainline user-owned.
+
+
+## D314 / Tensor source and finite resource/failure lessons
+
+Accepted native_response_tensor_metric_v001 is frozen by tensor_source_intake_v001.json:42PASS+1host file-symlink SKIP across43distinct NEW contracts; junction rejection PASS. Extend in NEW scope. Shape-only preflight must enumerate inherited arrays, including receiver nuisance[E,m,m+3], before optimizer/snapshot/native backward; total reservation alone cannot prove a per-array cap. Preserve original error/phase receipt: Ledger.event owns phase, so use a distinct failure_phase field. Hash traversal and invented public/fresh-process behavior establish computational conduct only. Current native_energy_adjoint_v001 math pending; no automatic source/card/server release. Keep748frozen authorityentries and20actual pins unchanged.

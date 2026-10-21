@@ -1,4 +1,14 @@
-# Current entry / D300 / PLAN13.13
+# Current entry / D314 / PLAN13.26
+
+The method learns H-conditioned distributed molecular residual responses and recovers native-count corrections through a signed whole-case inverse. Current response partial-trace tensor geometry supplies a smaller structured native U learning operation with complete native gradients/global-sphere updates. Scientific usefulness and total training-cost gains remain unmeasured.
+
+NEW native_response_tensor_metric_v001 is computationally accepted: **42 PASS + 1 host file-symlink SKIP across43distinct contracts**. One complete invented public fit, old-state/rollback, strict outer state and same/fresh-process new-H/subset paths passed. Executed source traversal binds34files; see [source intake](knowledge/research_hub_20261016/native_response_optimization_v001/tensor_source_intake_v001.json). Frozen field/fullmetric and old actualv002 are retained; the latter is CLOSED without held score and cannot be retried.
+
+Next: complete disjoint native_energy_adjoint_v001 mathematics for bounded all-B normalization adjoints before any NEW implementation; grouped prospective local real validation follows maturation. No actual card is released; final scientific mainline remains user-owned. Sole hub V025; historical roles stopped. Server OFFLINE/no probes/credentials. Use [PLAN.md](PLAN.md), [STATE.md](STATE.md), [HANDOFF_N3.md](HANDOFF_N3.md) and the [registry](coordination/research_hub_20261016/thread_registry.json).
+
+Dated entries below preserve historical evidence and queues.
+
+# Historical entry / D300 / PLAN13.13
 
 Current source: `native_response_optimized_v001`,12productionfiles,39targeted
 constructed contracts with explicit evidence reuse. See source_intake_v005.json.

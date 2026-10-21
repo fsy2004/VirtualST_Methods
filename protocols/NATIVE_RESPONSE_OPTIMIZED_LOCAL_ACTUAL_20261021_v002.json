@@ -1,0 +1,264 @@
+{
+  "schema": "virtualst.optimized.local_actual_protocol.v002",
+  "study_id": "NTRI_OPT_LOCAL_20261021_002",
+  "created_utc": "2026-10-21T08:56:18.571415+00:00",
+  "status": "PROSPECTIVE_FROZEN_NOT_INVOKED",
+  "source_commit": "2fccde5603444a834d643c5c633f48100433f198",
+  "source_pins": [
+    {
+      "path": "src/virtualst/__init__.py",
+      "bytes": 83,
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/__init__.py",
+      "bytes": 80,
+      "sha256": "e5d79315ff987d1db94dcfec61b02b05f315a2d11c8883a9e4b306570b986a95"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/loader.py",
+      "bytes": 8252,
+      "sha256": "81363eb962f9053ca91bd5a930135ed25932c2c99b27e00f1d591d78bf270b50"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/__init__.py",
+      "bytes": 725,
+      "sha256": "f2aca8f130535bd0d21c1a0fadf2dc5ffd6a9e824960782e5416cb5e4fe48642"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/adapters.py",
+      "bytes": 12724,
+      "sha256": "8b1d7599f287000f24b95db4da90c75b52ddfd163b03d4c8991c51f4bff8ff09"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/assay_cache.py",
+      "bytes": 20422,
+      "sha256": "49ad0412f23d5b483cf575a06ecef205801904f8b50e3e04085070f342289d36"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/contracts.py",
+      "bytes": 5038,
+      "sha256": "57030dd4ef2696fda0ea16ea7c3b3634dbf8e04339595cdba1f62782567a5eb3"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/imaging.py",
+      "bytes": 37617,
+      "sha256": "5bbb9ed18f58bca3feacd5320b4657627fb21758fe85b2bf9ef2b4f55eeb5fff"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/learning.py",
+      "bytes": 26970,
+      "sha256": "ce43cb807d8fe5db2efc2e9d133660913a319333f300a667cf9340bd7593059a"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/model.py",
+      "bytes": 35792,
+      "sha256": "48470e7a42b45cb714c6d8ef517d3f66facf94434a59a62bc4631d308b64b442"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/operator.py",
+      "bytes": 15385,
+      "sha256": "2a303f730c485385938b8d6027b2aff6ee21da1bfa8546d1e824e2633b13971e"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/persistence.py",
+      "bytes": 25410,
+      "sha256": "d90968944ba79b175ed8411672d2e12cc0eb7df35181b6b24f58013b42522347"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/preparation.py",
+      "bytes": 29610,
+      "sha256": "7d936e54560a56f7e21235588d348f5e9a5234d77f84307f4c38555a9f936f0f"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/source.py",
+      "bytes": 36614,
+      "sha256": "5f7528461dc9ca54bd1f5c1234feada0880586032ab822b0360b2996977ae3f0"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/study.py",
+      "bytes": 20351,
+      "sha256": "f6375dbf5da77f7b0004d898dcaf1dfe358f2efc32886620148fdd7fce061a0d"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/__init__.py",
+      "bytes": 87,
+      "sha256": "4f947b10e0d363a6a2be6115739010e27e4b45840d4e3a04e1b037d3a646e913"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/operator.py",
+      "bytes": 7467,
+      "sha256": "261ef58f24dd669c4d1635b63a09097249f46a537f23a6f3348e6d925f4f43ab"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/solver.py",
+      "bytes": 24938,
+      "sha256": "3c3bf30db1104a3b07e5ef6cf650eb371acc3bf0caf7133b35f77ee2f788f02c"
+    }
+  ],
+  "input_manifest": {
+    "path": "manifests/native_response_optimized_local_20261020_inputs_v001.json",
+    "bytes": 11336,
+    "sha256": "44daaaba938e09d839740886e072dbba2b8a0a186c01983b8715953db4df3973"
+  },
+  "source_intake": {
+    "path": "knowledge/research_hub_20261016/native_response_optimization_v001/source_intake_v005.json",
+    "bytes": 10469,
+    "sha256": "c7a82fc8da24aaaf043e683c4ab6b98f79bb7378e69b3ddd5d539e33465cd4c7"
+  },
+  "profile": {
+    "path": "work/research_hub_20261016/native_response_optimized_local_profile_v001/profile03/profile_report.json",
+    "bytes": 44147,
+    "sha256": "ed2479b681cd7daf154e91bf171edd49adb3e43070e56421ad913ec1264511f4"
+  },
+  "profile_supervisor": {
+    "path": "work/research_hub_20261016/native_response_optimized_local_profile_v001/profile03_supervisor.json",
+    "bytes": 325,
+    "sha256": "8b28d73e5a428aecb0b33b8458a6666bcd9c3048e49cdc5e26f9b9497fa98c67"
+  },
+  "execution_scripts": [
+    {
+      "path": "tools/research_hub_20261016/run_optimized_actual_local_v002.py",
+      "bytes": 8875,
+      "sha256": "1c25494b7295039896b43f9882817111df73492c86b45b07574f3bbb21423005"
+    },
+    {
+      "path": "tools/research_hub_20261016/supervise_optimized_local_v002.py",
+      "bytes": 2279,
+      "sha256": "37261830e79be869846634edb168fad655654945b04bef278b348f24d2d54502"
+    }
+  ],
+  "B_case_ids": [
+    "B1",
+    "C1",
+    "D1"
+  ],
+  "C_case_ids": [
+    "A1"
+  ],
+  "held_case_ids": [
+    "E1",
+    "F1",
+    "G2",
+    "H1"
+  ],
+  "original_support_counts": {
+    "A1": 348,
+    "B1": 295,
+    "C1": 177,
+    "D1": 309,
+    "E1": 587,
+    "F1": 691,
+    "G2": 467,
+    "H1": 613
+  },
+  "model_config": {
+    "panel_size": 128,
+    "rank": 2,
+    "morphotypes": 3,
+    "fixed_channels": 4,
+    "learned_channels": 4,
+    "width": 16,
+    "inventory_steps": 2,
+    "axis_steps": 2,
+    "warm_steps": 6,
+    "initializer_steps": 6,
+    "joint_steps": 6,
+    "seed": 41,
+    "axis_ridge": 0.1,
+    "radius": 1.6,
+    "learning_rate": 0.001,
+    "frame_learning_rate": 0.001,
+    "operator_learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "pcg_iterations": 100,
+    "pcg_rtol": 1e-08,
+    "pcg_atol": 1e-10
+  },
+  "limits": {
+    "row_block": 4,
+    "gene_block": 64,
+    "max_supports": 100000,
+    "max_genes": 100000,
+    "max_edges": 1000000,
+    "max_candidates": 10000000,
+    "max_view_bytes": 134217728,
+    "max_array_bytes": 1073741824,
+    "max_artifact_bytes": 2147483648,
+    "max_store_bytes": 34359738368,
+    "max_assay_leaf_cache_bytes": 8388608
+  },
+  "device": "cuda:0",
+  "total_seconds": 7200,
+  "max_process_RSS_bytes": 3758096384,
+  "max_gpu_allocated_bytes": 4294967296,
+  "storage_planned_bytes_ceiling": 34359738368,
+  "primary": {
+    "estimand": "Expected observed author retained-catalogue native captured counts on B-selected128genes",
+    "score": "Mean of4conservative-patient relative raw-MSE reductions, inverse versus independently fitted full-F strong native direct",
+    "useful_minimum_percent": 20.0,
+    "strict_minimum": true,
+    "target_percent": 30.0,
+    "zero_comparator": "Unavailable primary; never silently drop patient"
+  },
+  "arms": {
+    "optimized_inverse": "B warm6/U-only initialize6/joint6; C global scalar; learnedV/U/private frozen baseline/globalBnu",
+    "full_F_native_direct": "Independent B+C native direct, B panel SET, own ranking/transforms/scale,18native updates",
+    "same_B_native_direct": "Independent B native direct,18native updates, noC labels",
+    "independent_residual_eco": "Independent own B warm6/teacher-graph initialize6/joint6/learnedV; sameC scalar; no inverse"
+  },
+  "opportunity": "Finite complete-patient gradient schedules, not convergence certificates or equal total work; all cold/teacher/axis/initializer/verify/factory/export/I-O charged",
+  "planned": {
+    "public_fit_functions": 4,
+    "fit_stage_transactions_if_complete": 72,
+    "model_exports": 4,
+    "held_prediction_seals": 16,
+    "once_only_held_truth_callbacks": 4,
+    "strict_actual_factories_if_complete": 5
+  },
+  "information": {
+    "B_only": "panel/countscale/imageinventory/baseline/residualframe+s_Z/operator/reader/learning; no final response F refit",
+    "C_only": "All C H d0/f sealed before C target arithmetic; only scalar alpha in response arms",
+    "deployment": "H-only full original support inventory/context/graph with saved B scales, no held RNA/depth/teacher",
+    "held": "ALL4arm/case predictions and all model preflight complete before once-only original truth"
+  },
+  "secondary": [
+    "All4patient outcomes and raw MSE",
+    "Inverse versus independent residualECO and sameBdirect",
+    "Perpatient gene-mean residual and centered error decomposition",
+    "All work/time/RSS/CUDA/partial/failed costs"
+  ],
+  "adaptivity": "All8 repeatedly adaptive; no independent confirmation; one author HER2ST source, known STNet rehosts E-H conservatively grouped; global donors/QC/MPP/capture/pretraining UNKNOWN",
+  "support_scope": "All3487original selected supports including6historically unmapped count rows as missing; complete supplied JPEG/native rosters, no physical fine-scale or vendorWSI claim",
+  "finite_failure_rules": [
+    "Any source/axis/alias/recipe mismatch",
+    "Nonfinite/incomplete primal/adjoint/replay/scale/units",
+    "Any prescribed deadline/resource violation",
+    "I/O/preflight/unsealed or duplicate truth failure",
+    "No cap/step/panel/rank/seed rescue or old-card retry"
+  ],
+  "resource_basis": {
+    "measured_B1_supports": 295,
+    "measured_prefix_seconds": 20.29700000000048,
+    "measured_target_free_batch4_tail_VJP_seconds": 0.11000000000058208,
+    "measured_profile_RSS_peak": 2765697024,
+    "measured_profile_GPU_peak": 458543104,
+    "prefix_support_evaluations_if_complete": 12919,
+    "inference": "Profile supports a plausible finite local full-roster route; complete-study throughput and peak remain unmeasured. External owned-child RSS/wall watchdog; CUDA peak at factory/truth/terminal checkpoints."
+  },
+  "server": "OFFLINE_NO_PROBES_CONNECTIONS_CREDENTIALS",
+  "final_mainline_selected": false,
+  "assay_resource_intake": {
+    "path": "knowledge/research_hub_20261016/native_response_optimization_v001/assay_resource_root_intake_v005.json",
+    "bytes": 2810,
+    "sha256": "225a13f587919a3be377751a4247105d5d044701c4892b8b26136de78d8deff8"
+  },
+  "supersedes_closed_implementation_cost_card": {
+    "path": "protocols/NATIVE_RESPONSE_OPTIMIZED_LOCAL_ACTUAL_20261020_v001.json",
+    "bytes": 9746,
+    "sha256": "cb0be4988d00634231f03baef848bacbb7ea298671604d717e0fff0d8e137db7"
+  },
+  "source_equivalence": "Native original-column counts/scaled means/c_B and patient denominators exact in independent constructed reference; originalH/assay immutable cache and complete ImageBank pass/checkpoint repairs. Numeric image recipe unchanged; before/after4arm saved means BITEXACT.",
+  "actual_old_run": "v001/run01 CLOSED, one invocation, no efficacy result; oldcap/source/output never retried or extended",
+  "unreleased_method_option": "positive_operation_v002 local molecular subspace field is internal/unimplemented and is NOT evaluated by this unchanged globalV/rank2 card"
+}

@@ -566,3 +566,16 @@ knowledge/research_hub_20261016/native_response_optimization_v001/coldprep_deplo
 tools/research_hub_20261016/run_optimized_actual_local_v002.py -text
 tools/research_hub_20261016/supervise_optimized_local_v002.py -text
 tools/research_hub_20261016/profile_optimized_assay_v004.py -text
+
+# D306 exact local molecular-field source, targeted tests and retained runners.
+src/virtualst/native_response_field_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+tests/native_response_field_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+tools/research_hub_20261016/run_field_constructed_v001.py -text
+tools/research_hub_20261016/supervise_field_constructed_v001.py -text
+tools/research_hub_20261016/verify_optimized_actual_saved_v003.py -text
+
+# D309 preserve exact native metric implementation and constructed evidence source.
+src/virtualst/native_response_metric_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+tests/native_response_metric_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+tools/research_hub_20261016/run_metric_constructed_v001.py -text
+tools/research_hub_20261016/supervise_metric_constructed_v001.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

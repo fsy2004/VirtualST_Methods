@@ -1,0 +1,236 @@
+{
+  "schema": "virtualst.native_response_field.teacher_source_implementation.v001",
+  "decision": "D303",
+  "recorded_utc": "2026-10-21T10:23:55.5862816Z",
+  "status": "SOURCE_AUTHORED_UNEXECUTED_ALLSTOP",
+  "owner": "/root/field_teachers_v023",
+  "root_owner": "01a15dd6-7a22-79b1-a298-f0797a3259f7",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "owned_paths": [
+    "src/virtualst/native_response_field_v001/teachers.py",
+    "tests/native_response_field_v001/test_local_field_teachers.py",
+    "knowledge/research_hub_20261016/native_response_optimization_v001/field_teachers_implementation_v001.json"
+  ],
+  "terminal": "ALL SOURCE/SHARED/GIT/RUNTIME STOP",
+  "output_pins": [
+    {
+      "path": "src/virtualst/native_response_field_v001/teachers.py",
+      "bytes": 27095,
+      "sha256": "4431cb051dc941db0503c14bfa722dc1bd84bc5bc844f12c1c732fdda7be54e9"
+    },
+    {
+      "path": "tests/native_response_field_v001/test_local_field_teachers.py",
+      "bytes": 20483,
+      "sha256": "d2aafab429c3aa30a23e5b8f806848edfeef0c4b329d465871f6fc2051623691"
+    }
+  ],
+  "input_pins": [
+    {
+      "path": "coordination/research_hub_20261016/NATIVE_RESPONSE_FIELD_LEARNING_v001.md",
+      "bytes": 5154,
+      "sha256": "e31a67503cdfc17c50de591cbc66e06537862b3165fcd7619a6bd4496de7c417"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/positive_operation_v002.md",
+      "bytes": 27985,
+      "sha256": "405304202e4800631736e29bdd7b8399775020fd6808d36ab096f79825ab9e31"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/positive_operation_v002.json",
+      "bytes": 15122,
+      "sha256": "920531d4ed86746ad45afaa480b15370d4d1e6d831fca1bc74909a9ff48a95ce"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/positive_operation_root_intake_v002.json",
+      "bytes": 4507,
+      "sha256": "e9f63f4f4515dc0fbb33bfe06ccea01c6c153f3b947e258be9d6c89bb486f784"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/contracts.py",
+      "bytes": 2491,
+      "sha256": "59d324b0178b40896dc8db600ee5ea71fb7e16e3369885ffdd2e08101c2c240f"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/atlas.py",
+      "bytes": 7178,
+      "sha256": "7d21eaec465de476132c8c4a79752305fca2eb26f5e2dae51389bf3a06bf3488"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/operator.py",
+      "bytes": 9556,
+      "sha256": "a8ffa81b2f62dadb0ea56317e23125995c9f821fb877923ec7e7f77892a44c78"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/decoder.py",
+      "bytes": 3424,
+      "sha256": "47137124eb0b7e64ae9a3a96474d05821630f2b08c78f3c7828d744ec54ea4e5"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/preparation.py",
+      "bytes": 29610,
+      "sha256": "7d936e54560a56f7e21235588d348f5e9a5234d77f84307f4c38555a9f936f0f"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/operator.py",
+      "bytes": 15385,
+      "sha256": "2a303f730c485385938b8d6027b2aff6ee21da1bfa8546d1e824e2633b13971e"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/contracts.py",
+      "bytes": 5038,
+      "sha256": "57030dd4ef2696fda0ea16ea7c3b3634dbf8e04339595cdba1f62782567a5eb3"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/model.py",
+      "bytes": 35792,
+      "sha256": "48470e7a42b45cb714c6d8ef517d3f66facf94434a59a62bc4631d308b64b442"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/imaging.py",
+      "bytes": 37617,
+      "sha256": "5bbb9ed18f58bca3feacd5320b4657627fb21758fe85b2bf9ef2b4f55eeb5fff"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/source.py",
+      "bytes": 36614,
+      "sha256": "5f7528461dc9ca54bd1f5c1234feada0880586032ab822b0360b2996977ae3f0"
+    },
+    {
+      "path": "knowledge/model_policy.json",
+      "bytes": 2673,
+      "sha256": "620ee0edb3006327fb916562013f61ea3e352e1659b40d94ffea25f33fec9d56"
+    },
+    {
+      "path": "docs/agents/innovation.md",
+      "bytes": 5604,
+      "sha256": "13ff00197f3510e9791e0a731fd4db6c5f18e4e41141b771adef94d716deb744"
+    }
+  ],
+  "pin_semantics": "Completion-time source bytes only. Root-owned mutable contracts are dependencies, not frozen by this helper receipt. Receipt self-pin is reported separately.",
+  "read_depth": {
+    "field_learning_contract": "FULL",
+    "positive_operation_MD": "FULL459lines",
+    "positive_operation_JSON": "FULL",
+    "positive_operation_root_intake": "FULL",
+    "field_contracts_atlas_operator_decoder": "FULL relevant current versions",
+    "original_preparation": "FULL including exact residual_coordinates",
+    "original_operator": "FULL geometry/raw blocks/reference energy/global scale/project_frame; sphere beyond scope",
+    "original_baseline": "Complete DirectPredictor frozen/hidden/readout paths",
+    "original_source": "Complete selected H/source/assay lease and aligned read paths",
+    "original_imaging": "Complete selected ImageBank validation/checkpoint/lease/read paths",
+    "current_authority": "Relevant AGENTS/current D302-D303 PLAN/STATE and exact registered own scope",
+    "skills": "scientific-brainstorming; engineering-workflow plus research-engineering; executing-plans; regression test guidance",
+    "memory": "MEMORY.md historical routing only; live policy verified"
+  },
+  "interface": {
+    "signature": "initialize_field(session,B_case_ids,prepared,bank,baseline,*,config,field_spec,field_config,limits,ledger,deadline)",
+    "returns": "W,S,normalized_K_teachers,s_Z,receipt",
+    "returned_receipt_schema": "virtualst.native_response_field.initialization.v001",
+    "returned_receipt_fields": [
+      "schema",
+      "complete",
+      "B_case_ids",
+      "preparation_identity",
+      "baseline_identity",
+      "ancestry",
+      "original_config",
+      "field_spec",
+      "field_config",
+      "initial_rank_D_config",
+      "initial_rank_D",
+      "initial_rank_D_teachers_and_scale_discarded",
+      "chart_seed",
+      "centering",
+      "atlas_steps_planned",
+      "atlas_steps_committed",
+      "atlas_objectives",
+      "atlas_components",
+      "final_atlas_objective",
+      "final_atlas_components",
+      "teacher_refreshed_after_final_frame",
+      "final_teacher_refresh_complete",
+      "final_verification_complete",
+      "s_Z",
+      "c_R",
+      "normalized_teacher_second_moment",
+      "teacher_scale_recipe",
+      "fixed_scales",
+      "W",
+      "S",
+      "teacher_specs",
+      "capacity",
+      "stage_costs",
+      "stage_cost_semantics",
+      "scientific_efficacy",
+      "final_mainline_selected"
+    ],
+    "completion_semantics": "Those runtime receipt flags are set only after the function actually returns through final all-row refresh, full objective/domain/ancestry verification, complete bank checkpoint and successful source/assay/bank lease exits. This worker generated no fitted completion receipt."
+  },
+  "construction": {
+    "rank_D": "Original residual_coordinates with replace(config,rank=D), original K Preparation/baseline/config unchanged; discard returned D teachers/scale; retain full original receipt and ledger delta",
+    "seed": "One CPU generator Gaussian tensor draw normalized per chart to beta*chart_seed_scale with fixed finite rounding margin; nonzero finite rejection, no retries",
+    "row_teacher": "Unique masked ridge with axis_ridge*D_patient/N_patient; mask both target and d0 before subtraction; missing rows solve to zero",
+    "objective": "sum_cases observed squared residual/(P*D_patient) plus axis_ridge*sum_rows norm2/(P*N_patient) plus chart_ridge*sum_charts norm2/C",
+    "profile_gradient": "All B genes/supports at one W/S state with row optima held fixed; analytic W and frame adjoints plus first-order principal-polar S VJP and explicit chart penalty gradient",
+    "updates": "Simultaneous old-state W tangent-positive-QR via original project_frame and S per-chart ball via project_charts; finite declared atlas_steps only",
+    "final": "Mandatory ALL-row refresh after final W/S; s_Z squared=sum_p,sum_i norm2/(P*N_p*K), c_R=c_B*s_Z; original positive-scale cutoff; final full objective and source checkpoint",
+    "costs": "All original rank-D counters plus explicit QR/random/scale/receipt-hash work, every local ridge attempt/return, full atlas/value/VJP/projection, final refresh/verification, ancestor guards, checkpoint and total ledger deltas; no inferred timing/RSS advantage",
+    "capacity": "Local inverse K retained; gene dictionary GK to GD, added C*(D-K)*K chart parameters and D/K response-width increase explicit"
+  },
+  "authored_tests": {
+    "status": "ALL_UNEXECUTED",
+    "count": 14,
+    "names": [
+      "def test_masked_rows_and_patient_denominators_match_independent_ridges(self):",
+      "def test_profiled_W_and_S_gradients_match_independent_reoptimized_finite_differences(self):",
+      "def test_chart_penalty_is_present_in_both_profile_value_and_gradient(self):",
+      "def test_missing_payload_is_excluded_before_arithmetic(self):",
+      "def test_invalid_observed_native_values_are_rejected(self):",
+      "def test_public_initializer_keeps_K_prep_and_returns_final_fresh_scaled_K_teachers(self):",
+      "def test_all_rows_are_refreshed_after_last_simultaneous_W_S_update(self):",
+      "def test_seed_is_bounded_nonzero_deterministic_and_draws_once_without_retry(self):",
+      "def test_changed_original_assay_or_prepared_ancestry_rejected_before_factorization(self):",
+      "def test_mismatched_dimensions_and_oversize_dictionary_rejected_before_draw(self):",
+      "def test_expired_deadline_and_nonB_roster_have_no_fit_return(self):",
+      "def test_frozen_baseline_mutation_during_final_bank_checkpoint_prevents_return(self):",
+      "def test_incomplete_original_D_receipt_is_not_promoted_to_complete_field(self):",
+      "def test_zero_final_teacher_scale_rejected_without_clamp_or_retry(self):"
+    ],
+    "independent_reference": "NumPy thin-SVD local frames, observed-only normal equations and reoptimized profiled finite differences for W/S",
+    "scope": "Invented arrays only when eventually executed; in-memory source/bank boundary fakes, genuine original Preparation/PreparedCase and rank-D function. These do not independently establish physical source/file guards."
+  },
+  "checks": {
+    "actual": "Text inspection; owned JSON parse; bytes/SHA256 only",
+    "imports": 0,
+    "AST": 0,
+    "compile": 0,
+    "tests_executed": 0,
+    "fits": 0,
+    "scientific_arrays_pixels_weights": 0,
+    "original_data_reads": 0,
+    "process_actions": 0,
+    "runtime_queries": 0,
+    "server_connections": 0,
+    "credentials": 0,
+    "network": 0,
+    "Git_queries": 0,
+    "Git_mutations": 0,
+    "canonical_index_shared_edits": 0,
+    "external_messages": 0,
+    "app_chats": 0,
+    "new_agents": 0,
+    "coordination": "Registered internal root/peer messages only",
+    "protected_source_claim": "Only the three registered new paths were written by this worker; frozen18/runtime2/card were not edited. This worker did not independently rehash all frozen authorities or inspect the job.",
+    "observed_read_errors": [
+      "Two harmless missing text-path reads: fixtures.py corrected to _fixtures.py; tests/conftest.py absent. No code was executed or source altered by these reads."
+    ]
+  },
+  "runtime_boundary": {
+    "PID": 23800,
+    "create_time": 1792573513.869058,
+    "authority": "Parent D303 dispatch; not a new runtime observation",
+    "worker_runtime_actions": 0
+  },
+  "scientific_status": "UNMEASURED_NO_EFFICACY_NO_EQUAL_CAPACITY_NO_FINAL_MAINLINE",
+  "next": "Root source intake/integration. Necessary new constructed execution only after original actual terminal and all source writers explicitly stopped; no automatic new real card."
+}

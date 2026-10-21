@@ -3,7 +3,7 @@
   "scope": "central_hub_lineage_project_level; worker-role recoveries remain separate",
   "direct_user_instruction_date": "2026-10-17",
   "cadence_observed_compactions": 5,
-  "observed_event_count": 21,
+  "observed_event_count": 23,
   "observed_events": [
     {
       "event": "HUB_V001_20261017_OBSERVED_AUTOMATIC_COMPACTION",
@@ -125,6 +125,18 @@
       "receipt": "manifests/continuation_20261020_hub_v021.json",
       "recorded_observed_event": true,
       "recorded_utc": "2026-10-20T15:36:31.580197+00:00"
+    },
+    {
+      "event": "HUB_V022_20261021_OBSERVED_AUTOMATIC_COMPACTION",
+      "receipt": "manifests/continuation_20261021_hub_v022.json",
+      "recorded_observed_event": true,
+      "recorded_utc": "2026-10-21T09:40:20.223161+00:00"
+    },
+    {
+      "event": "HUB_V023_20261021_OBSERVED_AUTOMATIC_COMPACTION",
+      "receipt": "manifests/continuation_20261021_hub_v023.json",
+      "recorded_observed_event": true,
+      "recorded_utc": "2026-10-21T11:56:12.421011+00:00"
     }
   ],
   "current_review": "COMPLETE_ROOT20_APP10_D287",
@@ -180,7 +192,7 @@
     "cadence_confirmed_new_conversations": 5,
     "scope": "All newly created VirtualST app chats across roles after adoption",
     "count_at_adoption": 0,
-    "confirmed_creation_count": 11,
+    "confirmed_creation_count": 13,
     "last_completed_review_creation_count": 10,
     "next_due_creation_count": 15,
     "creations": [
@@ -293,6 +305,26 @@
         "creation_confirmed_utc": "2026-10-20T15:37:42.926493+00:00",
         "actual_tool_result_confirmed": true,
         "title": "VirtualST \u9879\u76ee\u4e2d\u67a2 V022\uff1a\u539f\u59cb\u8bfb\u53d6\u4f18\u5316\u4e0e\u672c\u5730\u6700\u5c0f\u9a8c\u8bc1"
+      },
+      {
+        "creation_number": 12,
+        "thread_id": "01a15dd6-7a22-79b1-a298-f0797a3259f7",
+        "host": "local",
+        "role": "CENTRAL_HUB_V023",
+        "event": "HUB_V022_20261021_OBSERVED_AUTOMATIC_COMPACTION",
+        "creation_confirmed_utc": "2026-10-21T09:42:34.461856+00:00",
+        "actual_tool_result_confirmed": true,
+        "title": "VirtualST \u9879\u76ee\u4e2d\u67a2 V023\uff1a\u5206\u5b50\u54cd\u5e94\u573a\u6784\u5efa\u4e0e\u56fa\u5b9a\u9a8c\u8bc1"
+      },
+      {
+        "creation_number": 13,
+        "thread_id": "01a15e53-1f4a-7ca3-a01c-cd984db6b1a6",
+        "host": "local",
+        "role": "CENTRAL_HUB_V024",
+        "event": "HUB_V023_20261021_OBSERVED_AUTOMATIC_COMPACTION",
+        "creation_confirmed_utc": "2026-10-21T11:58:21.401843+00:00",
+        "actual_tool_result_confirmed": true,
+        "title": "VirtualST \u9879\u76ee\u4e2d\u67a2 V024\uff1a\u539f\u751f\u5ea6\u91cf\u5b66\u4e60\u4e0e\u65b9\u6cd5\u8fed\u4ee3"
       }
     ],
     "historical_total_before_adoption": "UNKNOWN_NOT_BACKFILLED_FROM_SIDEBAR",

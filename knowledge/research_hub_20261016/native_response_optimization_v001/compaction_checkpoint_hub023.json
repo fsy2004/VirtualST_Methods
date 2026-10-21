@@ -1,0 +1,786 @@
+{
+  "schema": "virtualst.compaction_checkpoint.hub023.v001",
+  "decision": "D308",
+  "recorded_utc": "2026-10-21T11:56:12.421011+00:00",
+  "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "root": "01a15dd6-7a22-79b1-a298-f0797a3259f7",
+  "all_source_writers": "ALLSTOP",
+  "scientific_jobs": [],
+  "environment_jobs": [],
+  "source_and_evidence_pins": [
+    {
+      "path": "src/virtualst/__init__.py",
+      "bytes": 83,
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/__init__.py",
+      "bytes": 133,
+      "sha256": "afa4651152c343fb05d0da2865bc355c2a860b18b27dc7fcab0297277e5e61af"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/atlas.py",
+      "bytes": 7178,
+      "sha256": "7d21eaec465de476132c8c4a79752305fca2eb26f5e2dae51389bf3a06bf3488"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/contracts.py",
+      "bytes": 2491,
+      "sha256": "59d324b0178b40896dc8db600ee5ea71fb7e16e3369885ffdd2e08101c2c240f"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/decoder.py",
+      "bytes": 3424,
+      "sha256": "47137124eb0b7e64ae9a3a96474d05821630f2b08c78f3c7828d744ec54ea4e5"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/learning.py",
+      "bytes": 8875,
+      "sha256": "7345d68e51dfed2497ef8a19f0411e2abc64d3d9e202b8fa89368798981b1723"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/model.py",
+      "bytes": 16625,
+      "sha256": "648fc21580a5275803a797ec6afc4544d1d8e208b908110f025c4eb3bd5acc4f"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/operator.py",
+      "bytes": 9556,
+      "sha256": "a8ffa81b2f62dadb0ea56317e23125995c9f821fb877923ec7e7f77892a44c78"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/persistence.py",
+      "bytes": 48031,
+      "sha256": "67749ad852fa751f50abf673cd92a6f3a446e740eaa61d32243e0be52b53d589"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/teachers.py",
+      "bytes": 27095,
+      "sha256": "4431cb051dc941db0503c14bfa722dc1bd84bc5bc844f12c1c732fdda7be54e9"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/__init__.py",
+      "bytes": 725,
+      "sha256": "f2aca8f130535bd0d21c1a0fadf2dc5ffd6a9e824960782e5416cb5e4fe48642"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/assay_cache.py",
+      "bytes": 20422,
+      "sha256": "49ad0412f23d5b483cf575a06ecef205801904f8b50e3e04085070f342289d36"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/contracts.py",
+      "bytes": 5038,
+      "sha256": "57030dd4ef2696fda0ea16ea7c3b3634dbf8e04339595cdba1f62782567a5eb3"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/imaging.py",
+      "bytes": 37617,
+      "sha256": "5bbb9ed18f58bca3feacd5320b4657627fb21758fe85b2bf9ef2b4f55eeb5fff"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/learning.py",
+      "bytes": 26970,
+      "sha256": "ce43cb807d8fe5db2efc2e9d133660913a319333f300a667cf9340bd7593059a"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/model.py",
+      "bytes": 35792,
+      "sha256": "48470e7a42b45cb714c6d8ef517d3f66facf94434a59a62bc4631d308b64b442"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/operator.py",
+      "bytes": 15385,
+      "sha256": "2a303f730c485385938b8d6027b2aff6ee21da1bfa8546d1e824e2633b13971e"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/persistence.py",
+      "bytes": 25410,
+      "sha256": "d90968944ba79b175ed8411672d2e12cc0eb7df35181b6b24f58013b42522347"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/preparation.py",
+      "bytes": 29610,
+      "sha256": "7d936e54560a56f7e21235588d348f5e9a5234d77f84307f4c38555a9f936f0f"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/source.py",
+      "bytes": 36614,
+      "sha256": "5f7528461dc9ca54bd1f5c1234feada0880586032ab822b0360b2996977ae3f0"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/study.py",
+      "bytes": 20351,
+      "sha256": "f6375dbf5da77f7b0004d898dcaf1dfe358f2efc32886620148fdd7fce061a0d"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/__init__.py",
+      "bytes": 87,
+      "sha256": "4f947b10e0d363a6a2be6115739010e27e4b45840d4e3a04e1b037d3a646e913"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/operator.py",
+      "bytes": 7467,
+      "sha256": "261ef58f24dd669c4d1635b63a09097249f46a537f23a6f3348e6d925f4f43ab"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/solver.py",
+      "bytes": 24938,
+      "sha256": "3c3bf30db1104a3b07e5ef6cf650eb371acc3bf0caf7133b35f77ee2f788f02c"
+    },
+    {
+      "path": "tests/native_response_field_v001/_field_fixtures.py",
+      "bytes": 2624,
+      "sha256": "95036fe4acb2052cebcaa5bebb76c8c26f4a8a75f1b3974a5571ab19a9c17f83"
+    },
+    {
+      "path": "tests/native_response_field_v001/test_local_field_atlas.py",
+      "bytes": 8875,
+      "sha256": "45ba19a09e5ebd7bf5755737ab065e32c004a06c5e17ba1eb3a21b800f7adb78"
+    },
+    {
+      "path": "tests/native_response_field_v001/test_local_field_decoder.py",
+      "bytes": 2798,
+      "sha256": "62b1753a040697504aaa37b992551ab364208362add16778f0e2871f4b7be47f"
+    },
+    {
+      "path": "tests/native_response_field_v001/test_local_field_learning.py",
+      "bytes": 8854,
+      "sha256": "ab6edaa7589b5959e653494c3d56bbaeb91d522d32459dc817b4928a6236cd98"
+    },
+    {
+      "path": "tests/native_response_field_v001/test_local_field_operator.py",
+      "bytes": 15164,
+      "sha256": "6bb3b8eaad048492dea0716ae8a433927a2155ac3e9cf80e3c3b11c5c887560e"
+    },
+    {
+      "path": "tests/native_response_field_v001/test_local_field_persistence.py",
+      "bytes": 16519,
+      "sha256": "87507221ec2ae037302179b20a84f53a1929dcab7d2a5bc057396877d4aa9b20"
+    },
+    {
+      "path": "tests/native_response_field_v001/test_local_field_teachers.py",
+      "bytes": 20483,
+      "sha256": "d2aafab429c3aa30a23e5b8f806848edfeef0c4b329d465871f6fc2051623691"
+    },
+    {
+      "path": "tests/native_response_optimized_v001/_fixtures.py",
+      "bytes": 3797,
+      "sha256": "760421c191c96e032f60ae8b4d0a7f2117cd2ddc9a1628d81be49c782e2164fe"
+    },
+    {
+      "path": "work/research_hub_20261016/native_response_field_v001/hub023_constructed01/run_receipt.json",
+      "bytes": 137851,
+      "sha256": "c85c09c2f9f7f67fd1d7713a849c4323b799e7c95a687f21c948539b71066c0c"
+    },
+    {
+      "path": "work/research_hub_20261016/native_response_field_v001/hub023_affected02/run_receipt.json",
+      "bytes": 51361,
+      "sha256": "007c84e32070b198ddadb66350d4fad599ee6c2bd145512c158bb05d5d912c36"
+    },
+    {
+      "path": "work/research_hub_20261016/native_response_field_v001/hub023_constructed01_supervisor.json",
+      "bytes": 421,
+      "sha256": "f1b97df3136bd1de621b4c0fe66d3928b3ddd291e962794efe0bb73affe5a6f3"
+    },
+    {
+      "path": "work/research_hub_20261016/native_response_field_v001/hub023_affected02_supervisor.json",
+      "bytes": 423,
+      "sha256": "1df856a9e5a326d986d5239b56fb66681fab4a30950b6307b098cc49d47c57a4"
+    },
+    {
+      "path": "tools/research_hub_20261016/run_field_constructed_v001.py",
+      "bytes": 4945,
+      "sha256": "644ceef4c63363775daa7ce9b49a21aca51f9fcce3c20197a4fa49b0f3295eb3"
+    },
+    {
+      "path": "tools/research_hub_20261016/supervise_field_constructed_v001.py",
+      "bytes": 2859,
+      "sha256": "7df5c7c4f2150cda5c4ab39a709b6c38bd6ac3b8f37986bb1bcf2fac7eba085d"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/__init__.py",
+      "bytes": 80,
+      "sha256": "e5d79315ff987d1db94dcfec61b02b05f315a2d11c8883a9e4b306570b986a95"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/loader.py",
+      "bytes": 8252,
+      "sha256": "81363eb962f9053ca91bd5a930135ed25932c2c99b27e00f1d591d78bf270b50"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/adapters.py",
+      "bytes": 12724,
+      "sha256": "8b1d7599f287000f24b95db4da90c75b52ddfd163b03d4c8991c51f4bff8ff09"
+    },
+    {
+      "path": "tools/research_hub_20261016/run_optimized_actual_local_v002.py",
+      "bytes": 8875,
+      "sha256": "1c25494b7295039896b43f9882817111df73492c86b45b07574f3bbb21423005"
+    },
+    {
+      "path": "tools/research_hub_20261016/supervise_optimized_local_v002.py",
+      "bytes": 2279,
+      "sha256": "37261830e79be869846634edb168fad655654945b04bef278b348f24d2d54502"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/field_source_intake_v001.json",
+      "bytes": 12352,
+      "sha256": "0aa6965f0fbd10ade8ed3b029a83f439b5e1b05ccb7631bc66c166066a5ff49e"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/positive_operation_v002.md",
+      "bytes": 27985,
+      "sha256": "405304202e4800631736e29bdd7b8399775020fd6808d36ab096f79825ab9e31"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/positive_operation_v002.json",
+      "bytes": 15122,
+      "sha256": "920531d4ed86746ad45afaa480b15370d4d1e6d831fca1bc74909a9ff48a95ce"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/positive_operation_root_intake_v002.json",
+      "bytes": 4507,
+      "sha256": "e9f63f4f4515dc0fbb33bfe06ccea01c6c153f3b947e258be9d6c89bb486f784"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/normalized_operator_initializer_v001.md",
+      "bytes": 41996,
+      "sha256": "f8a3cba79ca985a60c6d322a52b4727fd9bf9650c052b140e329ac7f4523b837"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/normalized_operator_initializer_v001.json",
+      "bytes": 20010,
+      "sha256": "d895e6f83f6d885f2069cda3c8b74767b15787190c340c8b7c8df5d0b1e32fac"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/normalized_operator_initializer_root_intake_v001.json",
+      "bytes": 5009,
+      "sha256": "391fcb46ca5e86e8960c5492800476f1ad3d458d602de4a587c74cf97ca4eb8d"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/native_metric_learning_v001.md",
+      "bytes": 38512,
+      "sha256": "309a8ffe358ff81c959565fa5c0087c14275589f345349d53a1f60eb02dac0fd"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/native_metric_learning_v001.json",
+      "bytes": 22609,
+      "sha256": "f3d7911709c97daa6e6b9abdf258f75bf6d8d3b58f9c57b3d482be7babc1ee45"
+    },
+    {
+      "path": "coordination/research_hub_20261016/NATIVE_RESPONSE_FIELD_CORE_v001.md",
+      "bytes": 2200,
+      "sha256": "b018b824ffe4db312b10995f6be5ccac290f9f4586ac46915b3314b0cbdf2a97"
+    },
+    {
+      "path": "coordination/research_hub_20261016/NATIVE_RESPONSE_FIELD_LEARNING_v001.md",
+      "bytes": 5154,
+      "sha256": "e31a67503cdfc17c50de591cbc66e06537862b3165fcd7619a6bd4496de7c417"
+    },
+    {
+      "path": "manifests/native_response_optimized_local_actual_20261021_invocation_v002.json",
+      "bytes": 1287,
+      "sha256": "51b9647f2500ff40c97c0866b3779f83c0b0457ec5a4ee2ecc0479368238224e"
+    },
+    {
+      "path": "manifests/native_response_optimized_local_actual_20261021_result_v002.json",
+      "bytes": 10259,
+      "sha256": "ef527f0e602b6e22c7d1a50832e53d098bfe0650f736e6bb4b1de6a89b05ee56"
+    },
+    {
+      "path": "protocols/NATIVE_RESPONSE_OPTIMIZED_LOCAL_ACTUAL_20261021_v002.json",
+      "bytes": 10823,
+      "sha256": "46f47a1b1e271acca8f7ede146cc78424af7491d7e0a01c214578e51f3b5d67e"
+    },
+    {
+      "path": "tools/research_hub_20261016/verify_optimized_actual_saved_v003.py",
+      "bytes": 16702,
+      "sha256": "49c0f5635c5fffbe0654506721616a9f245ce8f7b80c6b481e397ea0975f724b"
+    },
+    {
+      "path": "work/research_hub_20261016/native_response_optimized_local_actual_v002/independent_saved_v003_01.json",
+      "bytes": 458488,
+      "sha256": "e02cd184632825162d664662522d323f0642c1dc887dde6b54f1331f98dd9080"
+    },
+    {
+      "path": "work/research_hub_20261016/native_response_optimized_local_actual_v002/run01_supervisor.json",
+      "bytes": 340,
+      "sha256": "72e16dd915ee2dc3aaec472a05042aa9f89207ea375db555a6f72953fcc05592"
+    },
+    {
+      "path": "docs/agents/continuation.md",
+      "bytes": 5091,
+      "sha256": "403a6abae1d4441e4e648a0aac16595a8f35127f9f8e5090ef79c315710f7c9f"
+    },
+    {
+      "path": "knowledge/model_policy.json",
+      "bytes": 2673,
+      "sha256": "620ee0edb3006327fb916562013f61ea3e352e1659b40d94ffea25f33fec9d56"
+    }
+  ],
+  "frozen_authority_checks": [
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_query_v001/source_intake_v001.json",
+        "bytes": 6871,
+        "sha256": "25c1dc7eaba0ad214ba4c86117bd2d578ed45c329de0a002986fb9d54bf153bf"
+      },
+      "keys": [
+        "source_and_tests"
+      ],
+      "matched": 14
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_relation_v001/source_intake_v001.json",
+        "bytes": 6928,
+        "sha256": "61c90a2e696b74f53e35b72478a70443e919d5c670e116fd09f680ecb5bb2182"
+      },
+      "keys": [
+        "source_dependency_test_pins"
+      ],
+      "matched": 22
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_relation_v002/source_intake_v001.json",
+        "bytes": 15328,
+        "sha256": "8001351946d4de683b305fd654c47f9b72fcc01b5c2670536daa782f0eb8056b"
+      },
+      "keys": [
+        "source_closure",
+        "test_and_fixture_pins"
+      ],
+      "matched": 31
+    },
+    {
+      "authority": {
+        "path": "work/research_hub_20261016/native_transfer_server_v001/run01/prepared_card.json",
+        "bytes": 61079,
+        "sha256": "72eb3454eacd4172545c474f3457de45f440b2ce11871d99ca717535146dd3e5"
+      },
+      "keys": [
+        "source_pins"
+      ],
+      "matched": 245
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_envelope_v001/source_intake_v001.json",
+        "bytes": 23751,
+        "sha256": "38d0f4bcb09b9169ac0b2c574a0fa7e28a65df858867d5e1cc3e1862f85c4629"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 46
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_joint_operator_v001/source_intake_v001.json",
+        "bytes": 32168,
+        "sha256": "7132b13df86a292d4e56aa1b6a66e5bce4a8975112ae3184f8f5e263996fcc52"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 51
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_joint_controls_v001/source_intake_v001.json",
+        "bytes": 167116,
+        "sha256": "cdee37f3180f7802741f94d52b8711f2b2ae9e0b5680a0068b28fd4dece15c7b"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 50
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_response_v001/source_intake_v001.json",
+        "bytes": 42249,
+        "sha256": "748f10fa1b708b8a0694364b829ed6e86a519713aa3aacfbe5992ef8968230c0"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 38
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_response_study_v001/source_intake_v001.json",
+        "bytes": 371326,
+        "sha256": "85e4f0b87fd61c10c3865148886c02ccefe7d770c0f5ac095cc1bc5c0959e1cc"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 73
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_response_stream_v001/source_intake_v001.json",
+        "bytes": 29263,
+        "sha256": "6a3fb2d00c9bf20156d5f289d5f052de095400a412df6878d27fa9dc4ea07cb8"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 54
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_response_optimization_v001/field_source_intake_v001.json",
+        "bytes": 12352,
+        "sha256": "0aa6965f0fbd10ade8ed3b029a83f439b5e1b05ccb7631bc66c166066a5ff49e"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 41
+    }
+  ],
+  "frozen_authority_entries": 665,
+  "actual_source_runtime_pins": [
+    {
+      "path": "src/virtualst/__init__.py",
+      "bytes": 83,
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/__init__.py",
+      "bytes": 80,
+      "sha256": "e5d79315ff987d1db94dcfec61b02b05f315a2d11c8883a9e4b306570b986a95"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/loader.py",
+      "bytes": 8252,
+      "sha256": "81363eb962f9053ca91bd5a930135ed25932c2c99b27e00f1d591d78bf270b50"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/__init__.py",
+      "bytes": 725,
+      "sha256": "f2aca8f130535bd0d21c1a0fadf2dc5ffd6a9e824960782e5416cb5e4fe48642"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/adapters.py",
+      "bytes": 12724,
+      "sha256": "8b1d7599f287000f24b95db4da90c75b52ddfd163b03d4c8991c51f4bff8ff09"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/assay_cache.py",
+      "bytes": 20422,
+      "sha256": "49ad0412f23d5b483cf575a06ecef205801904f8b50e3e04085070f342289d36"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/contracts.py",
+      "bytes": 5038,
+      "sha256": "57030dd4ef2696fda0ea16ea7c3b3634dbf8e04339595cdba1f62782567a5eb3"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/imaging.py",
+      "bytes": 37617,
+      "sha256": "5bbb9ed18f58bca3feacd5320b4657627fb21758fe85b2bf9ef2b4f55eeb5fff"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/learning.py",
+      "bytes": 26970,
+      "sha256": "ce43cb807d8fe5db2efc2e9d133660913a319333f300a667cf9340bd7593059a"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/model.py",
+      "bytes": 35792,
+      "sha256": "48470e7a42b45cb714c6d8ef517d3f66facf94434a59a62bc4631d308b64b442"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/operator.py",
+      "bytes": 15385,
+      "sha256": "2a303f730c485385938b8d6027b2aff6ee21da1bfa8546d1e824e2633b13971e"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/persistence.py",
+      "bytes": 25410,
+      "sha256": "d90968944ba79b175ed8411672d2e12cc0eb7df35181b6b24f58013b42522347"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/preparation.py",
+      "bytes": 29610,
+      "sha256": "7d936e54560a56f7e21235588d348f5e9a5234d77f84307f4c38555a9f936f0f"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/source.py",
+      "bytes": 36614,
+      "sha256": "5f7528461dc9ca54bd1f5c1234feada0880586032ab822b0360b2996977ae3f0"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/study.py",
+      "bytes": 20351,
+      "sha256": "f6375dbf5da77f7b0004d898dcaf1dfe358f2efc32886620148fdd7fce061a0d"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/__init__.py",
+      "bytes": 87,
+      "sha256": "4f947b10e0d363a6a2be6115739010e27e4b45840d4e3a04e1b037d3a646e913"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/operator.py",
+      "bytes": 7467,
+      "sha256": "261ef58f24dd669c4d1635b63a09097249f46a537f23a6f3348e6d925f4f43ab"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/solver.py",
+      "bytes": 24938,
+      "sha256": "3c3bf30db1104a3b07e5ef6cf650eb371acc3bf0caf7133b35f77ee2f788f02c"
+    },
+    {
+      "path": "tools/research_hub_20261016/run_optimized_actual_local_v002.py",
+      "bytes": 8875,
+      "sha256": "1c25494b7295039896b43f9882817111df73492c86b45b07574f3bbb21423005"
+    },
+    {
+      "path": "tools/research_hub_20261016/supervise_optimized_local_v002.py",
+      "bytes": 2279,
+      "sha256": "37261830e79be869846634edb168fad655654945b04bef278b348f24d2d54502"
+    }
+  ],
+  "math_input_pins": [
+    {
+      "path": "protocols/RESEARCH_PRINCIPLES_20261014.md",
+      "bytes": 11252,
+      "sha256": "ac84c15368bff30e7a55e9f6ac476c5e4cc33de328cc848b4eb73949ae43bd22"
+    },
+    {
+      "path": "docs/agents/innovation.md",
+      "bytes": 5604,
+      "sha256": "13ff00197f3510e9791e0a731fd4db6c5f18e4e41141b771adef94d716deb744"
+    },
+    {
+      "path": "knowledge/model_policy.json",
+      "bytes": 2673,
+      "sha256": "620ee0edb3006327fb916562013f61ea3e352e1659b40d94ffea25f33fec9d56"
+    },
+    {
+      "path": "manifests/native_response_optimized_local_actual_20261021_result_v002.json",
+      "bytes": 10259,
+      "sha256": "ef527f0e602b6e22c7d1a50832e53d098bfe0650f736e6bb4b1de6a89b05ee56"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/field_source_intake_v001.json",
+      "bytes": 12352,
+      "sha256": "0aa6965f0fbd10ade8ed3b029a83f439b5e1b05ccb7631bc66c166066a5ff49e"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/normalized_operator_initializer_root_intake_v001.json",
+      "bytes": 5009,
+      "sha256": "391fcb46ca5e86e8960c5492800476f1ad3d458d602de4a587c74cf97ca4eb8d"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/normalized_operator_initializer_v001.md",
+      "bytes": 41996,
+      "sha256": "f8a3cba79ca985a60c6d322a52b4727fd9bf9650c052b140e329ac7f4523b837"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/normalized_operator_initializer_v001.json",
+      "bytes": 20010,
+      "sha256": "d895e6f83f6d885f2069cda3c8b74767b15787190c340c8b7c8df5d0b1e32fac"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/positive_operation_v002.md",
+      "bytes": 27985,
+      "sha256": "405304202e4800631736e29bdd7b8399775020fd6808d36ab096f79825ab9e31"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/positive_operation_v002.json",
+      "bytes": 15122,
+      "sha256": "920531d4ed86746ad45afaa480b15370d4d1e6d831fca1bc74909a9ff48a95ce"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/model.py",
+      "bytes": 16625,
+      "sha256": "648fc21580a5275803a797ec6afc4544d1d8e208b908110f025c4eb3bd5acc4f"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/operator.py",
+      "bytes": 9556,
+      "sha256": "a8ffa81b2f62dadb0ea56317e23125995c9f821fb877923ec7e7f77892a44c78"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/learning.py",
+      "bytes": 8875,
+      "sha256": "7345d68e51dfed2497ef8a19f0411e2abc64d3d9e202b8fa89368798981b1723"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/contracts.py",
+      "bytes": 2491,
+      "sha256": "59d324b0178b40896dc8db600ee5ea71fb7e16e3369885ffdd2e08101c2c240f"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/learning.py",
+      "bytes": 26970,
+      "sha256": "ce43cb807d8fe5db2efc2e9d133660913a319333f300a667cf9340bd7593059a"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/operator.py",
+      "bytes": 15385,
+      "sha256": "2a303f730c485385938b8d6027b2aff6ee21da1bfa8546d1e824e2633b13971e"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/solver.py",
+      "bytes": 24938,
+      "sha256": "3c3bf30db1104a3b07e5ef6cf650eb371acc3bf0caf7133b35f77ee2f788f02c"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/persistence.py",
+      "bytes": 48031,
+      "sha256": "67749ad852fa751f50abf673cd92a6f3a446e740eaa61d32243e0be52b53d589"
+    }
+  ],
+  "restoration": {
+    "full_mandate_lines": 160,
+    "full_current_plan_lines": 893,
+    "read_separately_in_bounded_segments": true,
+    "principles": "FULL129",
+    "live_Git": true,
+    "latest_decisions": "D303-D307",
+    "current_STATE_HANDOFF": true
+  },
+  "field": {
+    "status": "COMPUTATIONAL53DISTINCT_COMPLETE_FROZEN",
+    "source_closure": 24,
+    "authority_entries": 41,
+    "evidence": "51 original same-production PASS reused plus 2 affected PASS after TEST/HARNESS-only repair; no 53 final-suite rerun",
+    "public_invented_fits": 3,
+    "returned": 3,
+    "optimizer_attempts": 12,
+    "commits": 10,
+    "intentional_rollbacks": 2,
+    "scientific_efficacy": "UNKNOWN_NOT_TESTED"
+  },
+  "actual": {
+    "status": "CLOSED_TERMINAL_INCOMPLETE_NO_EFFICACY_SCORE",
+    "invocations": 1,
+    "child_seconds": 7200.015,
+    "supervisor_seconds": 7202.156,
+    "fit_entries": 4,
+    "predictors_returned_and_exported": 3,
+    "optimizer_attempts": 57,
+    "commits": 56,
+    "rollbacks": 1,
+    "held_truth_callbacks": 0,
+    "prediction_seals": 0,
+    "truth_seals": 0,
+    "primary": "UNAVAILABLE",
+    "no_retry": true,
+    "fourth_model": "eco partial warm state existed only in process memory and was NOT exported; logs/failure/rollback evidence retained",
+    "timing": "Inclusive update intervals, no CPU/GPU attribution. Uinit259.734s=3.6074percent of whole7200s; no whole-job cure claim"
+  },
+  "math": {
+    "status": "ALLSTOP_COMPLETE_INTERNAL_DOCUMENTS_PENDING_FORMAL_ROOT_INTAKE",
+    "prior_root_read_depth": "FULL MD644 lines and JSON436 lines before actual compaction; 18 inputs MATCH. Root formal intake/source contract not yet written.",
+    "initializer": "D304696MD/357JSON/root intake complete; unimplemented/unmeasured/unreleased",
+    "native_operation": "t=C*D*(1+3*C), p=m*t. Shared G0 with E0=I_m tensor G0; trace normalize and add positive tau to METRIC only. True metric-tangent direction, same actual native objective/global nu/full finite derivatives.",
+    "transaction": "ALL W/S/U proposals and detached Gram/factor/direction cached in OLD-STATE backward closure BEFORE Euclidean optimizer.step. Proposal only copies cached tensors. Per-step proof appended only after commit; full rollback.",
+    "qualifications": "U substep first-order descent only on smooth stable finite trace; no joint-Adam/finite-step/global monotonicity. Zero-RHS/stop branches and ReLU kinks qualified. No gauge projection/eigencut/jitter/retry/signflip/fallback.",
+    "rate": "One canonical operator_learning_rate in original FitConfig for initializer and NEW native U; MetricConfig contains tau/tolerances/resource limits, no duplicated eta.",
+    "costs": "Shared t-square Gram/factor; no full p-square. G adds work per native step; actual benefit unmeasured. Include all resident/workspaces/guards/backbone/native passes."
+  },
+  "next_source_design": {
+    "status": "READONLY_INTERFACE_REVIEW_COMPLETE_NO_IMPLEMENTATION_RELEASED",
+    "namespace": "src/virtualst/native_response_metric_v001",
+    "files": [
+      "__init__.py",
+      "contracts.py",
+      "metric.py",
+      "learning.py",
+      "persistence.py"
+    ],
+    "reuse": "Frozen original FieldResidualPredictor/FieldPredictor, preparation/warm/teachers/U-init/native_backward/transaction/risk/C calibration; no nine-file copy, no monkeypatch.",
+    "own_receipt": "NEW metric.full_fit with actual native_metric_joint stages and per-step proofs. Strictly validated compatibility projection to existing COMPACT field.deployment_receipt only; never forge old full-fit execution.",
+    "persistence": "NEW outer metric envelope binds MetricConfig, new trainer source closure, full report/proofs and inner forward capsule identity. Save inner forward/ then outer metadata last. Both-level pure preflight/all quotas/leases/source before factory; load returns original FieldPredictor+engine+own provenance.",
+    "provenance_limit": "Bare inner remains loadable through old forward-family API; all new scientific entry/checker must require outer metric envelope.",
+    "interfaces": [
+      "fit -> sealed MetricFitResult",
+      "save",
+      "preflight -> CheckedMetricDeployment",
+      "load -> predictor/engine/provenance"
+    ]
+  },
+  "pending": [
+    "Verify final transfer and ACK first. Successor FULL mandate/current PLAN and current exact packets.",
+    "Write formal root native metric intake from complete MD/JSON/18pins, preserving stated qualifications.",
+    "Define exact NEW source contract and disjoint ordinary source-only helpers; accepted field/optimized source frozen.",
+    "Complete new metric implementation and only necessary constructed computational checks after all source STOP.",
+    "Inspected owned-private small-text Git checkpoint remains pending; explicit scopes/raw blobs before commit and fresh remote-tip check; no stage/commit/push attempted here.",
+    "Continue sustained biological/mathematical learning construction; grouped real validation only when mature and NEW prospective finite protocol. No actual card queued."
+  ],
+  "git": {
+    "branch": "main",
+    "head": "0a6daa713928dadb9673b3e8c0e9a4559b6209c4",
+    "dirty": [
+      " M .gitattributes",
+      " M AGENTS.md",
+      " M DECISIONS.md",
+      " M HANDOFF_N3.md",
+      " M PLAN.md",
+      " M STATE.md",
+      " M coordination/research_hub_20261016/reanchor_cycle.json",
+      " M coordination/research_hub_20261016/thread_registry.json",
+      " M knowledge/decision_index.jsonl",
+      " M knowledge/project.json",
+      "?? coordination/research_hub_20261016/NATIVE_RESPONSE_FIELD_CORE_v001.md",
+      "?? coordination/research_hub_20261016/NATIVE_RESPONSE_FIELD_LEARNING_v001.md",
+      "?? knowledge/research_hub_20261016/native_response_optimization_v001/compaction_checkpoint_hub022.json",
+      "?? knowledge/research_hub_20261016/native_response_optimization_v001/field_atlas_implementation_v001.json",
+      "?? knowledge/research_hub_20261016/native_response_optimization_v001/field_component_checkpoint_hub022.json",
+      "?? knowledge/research_hub_20261016/native_response_optimization_v001/field_operator_implementation_v001.json",
+      "?? knowledge/research_hub_20261016/native_response_optimization_v001/field_persistence_implementation_v001.json",
+      "?? knowledge/research_hub_20261016/native_response_optimization_v001/field_source_checkpoint_hub023.json",
+      "?? knowledge/research_hub_20261016/native_response_optimization_v001/field_source_intake_v001.json",
+      "?? knowledge/research_hub_20261016/native_response_optimization_v001/field_teachers_implementation_v001.json",
+      "?? knowledge/research_hub_20261016/native_response_optimization_v001/native_metric_learning_v001.json",
+      "?? knowledge/research_hub_20261016/native_response_optimization_v001/native_metric_learning_v001.md",
+      "?? knowledge/research_hub_20261016/native_response_optimization_v001/normalized_operator_initializer_root_intake_v001.json",
+      "?? knowledge/research_hub_20261016/native_response_optimization_v001/normalized_operator_initializer_v001.json",
+      "?? knowledge/research_hub_20261016/native_response_optimization_v001/normalized_operator_initializer_v001.md",
+      "?? manifests/continuation_20261021_hub_v022.json",
+      "?? manifests/native_response_optimized_local_actual_20261021_invocation_v002.json",
+      "?? manifests/native_response_optimized_local_actual_20261021_result_v002.json",
+      "?? src/virtualst/native_response_field_v001/",
+      "?? tests/native_response_field_v001/",
+      "?? tools/research_hub_20261016/run_field_constructed_v001.py",
+      "?? tools/research_hub_20261016/supervise_field_constructed_v001.py",
+      "?? tools/research_hub_20261016/verify_optimized_actual_saved_v003.py"
+    ],
+    "index": "Previously empty, verify live before future staging",
+    "private_sync": "Owned private fsy2004/VirtualST_Methods main verified earlier V023; source/card exact sync receipts050/051 historical. No new commit/push this round.",
+    "byte_policy": "Scoped .gitattributes -text rules pending for field source/tests and3tools; inspect and staged raw-byte verify. Metadata repair backup pre_metadata_format_repair_hub023 retains original input; use Python UTF8 JSON, do not PowerShell roundtrip timestamps/empty keys."
+  },
+  "stopped_roles": {
+    "method": "01a14d5b-d9f9-77d1-b009-1565ef7d96b0",
+    "literature": "01a14d2c-e1d0-7891-8e1d-c8eb429ae6fe",
+    "delegates": [
+      "/root/field_operator_learning_math_v023",
+      "/root/field_static_review_v023",
+      "/root/field_teachers_v023",
+      "/root/readonly_transfer_pin_audit"
+    ]
+  },
+  "preserved_constraints": [
+    "Server OFFLINE: no probes/connections/credentials",
+    "Routine gpt-6.1-sol/ultra; critical innovation only gpt-6-astra/ultra; no fallback/runtime attestation",
+    "Final scientific mainline user-owned; continuous ordinary authorized work; no new approval gate",
+    "No automation/global memory/public release/contact",
+    "HER2ST all8 repeatedly adaptive original1k printed oligo-dT native captured counts, not Visium/cells; donor/globalalias/QC/MPP/capture/pretraining limitations",
+    "H-only no target RNA/depth/teacher. Prospective complete-study primary strict mean4patient relative raw-MSE >20 minimum/~30 target, no3of4 gate"
+  ]
+}

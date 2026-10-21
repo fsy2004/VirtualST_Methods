@@ -1,0 +1,357 @@
+{
+  "schema": "virtualst.normalized_operator_initializer.v001",
+  "record_id": "NTRI-NORMALIZED-INITIALIZER-20261021-001",
+  "date": "2026-10-21",
+  "decision": "D297",
+  "status": "COMPLETE_INTERNAL_ALGORITHM_CONSTRUCTION_UNIMPLEMENTED_UNEXECUTED_UNMEASURED_UNRELEASED",
+  "terminal": "ALLSTOP",
+  "owner": "/root/field_operator_learning_math_v023",
+  "hub_owner": "01a15dd6-7a22-79b1-a298-f0797a3259f7",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "owned_paths": [
+    "knowledge/research_hub_20261016/native_response_optimization_v001/normalized_operator_initializer_v001.md",
+    "knowledge/research_hub_20261016/native_response_optimization_v001/normalized_operator_initializer_v001.json"
+  ],
+  "requested_routing": {
+    "model": "gpt-6-astra",
+    "reasoning_effort": "ultra",
+    "runtime_identity": "UNATTESTED_REQUEST_ONLY",
+    "fallback": false
+  },
+  "document": {
+    "path": "knowledge/research_hub_20261016/native_response_optimization_v001/normalized_operator_initializer_v001.md",
+    "bytes": 41996,
+    "sha256": "f8a3cba79ca985a60c6d322a52b4727fd9bf9650c052b140e329ac7f4523b837",
+    "lines": 696
+  },
+  "input_pins": [
+    {
+      "path": "protocols/RESEARCH_PRINCIPLES_20261014.md",
+      "bytes": 11252,
+      "sha256": "ac84c15368bff30e7a55e9f6ac476c5e4cc33de328cc848b4eb73949ae43bd22",
+      "lines": 129
+    },
+    {
+      "path": "docs/agents/innovation.md",
+      "bytes": 5604,
+      "sha256": "13ff00197f3510e9791e0a731fd4db6c5f18e4e41141b771adef94d716deb744",
+      "lines": 58
+    },
+    {
+      "path": "knowledge/model_policy.json",
+      "bytes": 2673,
+      "sha256": "620ee0edb3006327fb916562013f61ea3e352e1659b40d94ffea25f33fec9d56",
+      "lines": 77
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/positive_operation_v002.md",
+      "bytes": 27985,
+      "sha256": "405304202e4800631736e29bdd7b8399775020fd6808d36ab096f79825ab9e31",
+      "lines": 459
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/positive_operation_v002.json",
+      "bytes": 15122,
+      "sha256": "920531d4ed86746ad45afaa480b15370d4d1e6d831fca1bc74909a9ff48a95ce",
+      "lines": 262
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/positive_operation_root_intake_v002.json",
+      "bytes": 4507,
+      "sha256": "e9f63f4f4515dc0fbb33bfe06ccea01c6c153f3b947e258be9d6c89bb486f784",
+      "lines": 104
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/model.py",
+      "bytes": 16625,
+      "sha256": "648fc21580a5275803a797ec6afc4544d1d8e208b908110f025c4eb3bd5acc4f",
+      "lines": 256
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/learning.py",
+      "bytes": 8875,
+      "sha256": "7345d68e51dfed2497ef8a19f0411e2abc64d3d9e202b8fa89368798981b1723",
+      "lines": 126
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/operator.py",
+      "bytes": 9556,
+      "sha256": "a8ffa81b2f62dadb0ea56317e23125995c9f821fb877923ec7e7f77892a44c78",
+      "lines": 205
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/teachers.py",
+      "bytes": 27095,
+      "sha256": "4431cb051dc941db0503c14bfa722dc1bd84bc5bc844f12c1c732fdda7be54e9",
+      "lines": 463
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/operator.py",
+      "bytes": 15385,
+      "sha256": "2a303f730c485385938b8d6027b2aff6ee21da1bfa8546d1e824e2633b13971e",
+      "lines": 271
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/learning.py",
+      "bytes": 26970,
+      "sha256": "ce43cb807d8fe5db2efc2e9d133660913a319333f300a667cf9340bd7593059a",
+      "lines": 426
+    }
+  ],
+  "pin_semantics": "Completion-time text/metadata snapshots, not freezes on ROOT-owned mutable authority or future source",
+  "read_depth": {
+    "scientific_skill": "FULL SKILL.md and construction-learning reference",
+    "D297": "Current principles section and FULL innovation.md; current PLAN D297/latest ownership selected",
+    "positive_operation": "FULL 459-line MD, FULL 262-line JSON, FULL 104-line root intake, recovered bounded output after truncation",
+    "field_source": "FULL model.py, learning.py, operator.py and teachers.py as TEXT ONLY; truncated teacher spans recovered",
+    "inherited_source": "Selected complete _graph, raw_blocks, reference_energy/global_scale, native_backward, _risk, _transaction and _initialize paths",
+    "ownership": "Current thread registry own critical-learning-math entry and field status",
+    "memory": "Historical model/workflow routing only; relevant live policy read",
+    "original_papers": "Selected original theory/algorithm sections; no code execution or full-literature priority audit"
+  },
+  "operation": {
+    "name": "Complete-B normalized U-only operator learning using compact sufficient statistics and a quadratic sphere solve",
+    "existing_restriction": "Finite U sphere tangent SGD repeatedly replays fixed image response and global normalization; no optimum guarantee",
+    "change": "Freeze W/S/teachers/r/Q0/context; compile original normalized teacher objective; solve for normalized coefficient direction; certify original full-p admitted objective before committing U",
+    "useful_effect_proposed": [
+      "More complete normalized operator fitting",
+      "Less ordinary seed/step dependence except declared hard ties",
+      "Two fixed-reader B passes instead of two per ordinary initializer step"
+    ],
+    "empirical_effect": "UNMEASURED",
+    "complete_method": "Initializer followed by existing finite native-risk field joint learner, final B scale binding, C-only scalar mixing and H-only inference",
+    "current_method_failure_claim": false
+  },
+  "objective": {
+    "p": "C*m*D*(1+3*C)",
+    "t": "C*D*(1+3*C)",
+    "q": "m+3",
+    "complete_patient_denominator": "N_p=sum of full original support counts across every B case from patient p",
+    "Q0": "I-N*(I+N^T*N)^-1*N^T, SPD",
+    "E": "sum_s trace(A_sa^T Q0_s A_sb)/(P*N_patient(s)*K)",
+    "X": "X_s*v=Araw_s(v)*T_s; local sender frame F_j multiplies every raw response block",
+    "M": "sum_s X_s^T Q0_s X_s/(P*N_patient(s)*m)",
+    "h": "sum_s X_s^T Q0_s r_s/(P*N_patient(s)*m)",
+    "c0": "sum_s r_s^T Q0_s r_s/(P*N_patient(s)*m)",
+    "original": "sum_s ||r_s-Araw_s(U)T_s/nu(U)||_Q0^2/(P*N_p*m), ||U||=1, nu>=1e-8",
+    "normalized": "v=U/nu(U); f(v)=c0+v^T M v-2h^T v; v^T E v=1; ||v||<=1e8",
+    "recover": "U=v/||v||, nu(U)=1/||v|| in exact arithmetic",
+    "W_energy": false,
+    "fixed_during_initializer": [
+      "W",
+      "S and all F_j",
+      "normalized refreshed K teachers",
+      "r and reader/tail/background/flags",
+      "Q0 and full-case nuisance",
+      "graph/inventory/kernels",
+      "context",
+      "preparation/count scales"
+    ]
+  },
+  "nullspace": {
+    "theorem": "ker(E) iff Araw_B(n)=0 on every declared B case; hence M*n=0 and h^T*n=0",
+    "quotient": "Canonical range(E) representative preserves full B objective and energy and reduces coefficient norm",
+    "qualification": "B-null need not be new-H-null; dropping it is a declared inductive bias affecting extrapolation",
+    "counterexample": "Morphotype self-feature absent throughout B but present in a new H case",
+    "arbitrary_positive_eigencut_exact": false
+  },
+  "sphere": {
+    "whitening": "Z=V_E diag(e_positive^-1/2); H=Z^T M Z; g=Z^T h; v=Z*w, ||w||=1",
+    "regular": "(H+lambda I)w=g; sum_i b_i^2/(d_i+lambda)^2=1; lambda>-d_min",
+    "lambda_may_be_negative": true,
+    "hardcase": "g orthogonal minimum eigenspace AND ||(H-d_min I)^dagger g||<=1; lambda=-d_min",
+    "hard_solution": "w=w0+sqrt(1-||w0||^2)*a with a a unit minimum eigenvector",
+    "tie": "Previous whitened-direction projection if nonzero; otherwise first original-U coordinate with nonzero minimum-projector image and positive orientation",
+    "record_ties": [
+      "minimum eigenspace or numeric-cluster dimension",
+      "ONE/TWO/CONTINUUM",
+      "hard radius zero flag",
+      "previous projection used",
+      "canonical index"
+    ],
+    "h_zero": "Select minimum generalized mode; can avoid teacher-output prediction without useful inverse learning",
+    "proof": "For equal-norm x,w, objective difference=(x-w)^T(H+lambda I)(x-w)>=0",
+    "unit_floor": "Chosen v norm must be <=1e8; otherwise INCOMPLETE_UNIT_CONSTRAINT, even if another constrained/tied solution exists",
+    "full_constrained_solver_for_violating_candidate": false
+  },
+  "compact_statistics": {
+    "U_order": "Explicit permutation from source self(a,channel,d), then edge(a,b,kernel,channel,d), to channel-major m-by-t",
+    "L": "L_ij=phi_ij tensor F_j [t,K], phi self/edge signed fixed feature weights",
+    "P": "P_i=sum_j L_ij*T_j [t]",
+    "E_case": "I_m tensor sum_(i,j) L_ij L_ij^T - sum_jk J_jk^T R^-1 J_jk",
+    "J": "J_jk[a,(c,l)]=sum_i N_i[c,a]*L_ij[l,k], one q-by-p sender/k table at a time",
+    "Xi": "Xi[a,(c,l)]=sum_i N_i[c,a]*P_i[l]",
+    "M_case": "I_m tensor sum_i P_i P_i^T-Xi^T R^-1 Xi",
+    "h_case": "d-Xi^T R^-1 bN; d[(c,l)]=sum_i r_i[c]P_i[l], bN=sum_i N_i^T r_i",
+    "c_case": "sum_i||r_i||^2-bN^T R^-1 bN",
+    "duplicate_blocks": "Current graph requires unique self-free edges; reject duplicates/overlap rather than square separately",
+    "forbidden_allocation": "(n*m)*(n*K)*p raw response design",
+    "dense_E_M_remain": true
+  },
+  "numeric_contract": {
+    "target": "Exact real arithmetic on pinned finite r/N/F/context/inventory/kernel/teacher snapshots, with original source-rounding checked separately",
+    "outward_arithmetic": "Binary64 endpoint arithmetic, one nextafter widening per elementary result; fixed-order sums; interval Schur Cholesky/solves; underflow enclosed, nonfinite or unresolved signs incomplete",
+    "proposal_eigensolver": "Deterministic cyclic Jacobi; 64 full sweeps maximum per E/H solve; explicit residual/orthogonality checks",
+    "proposal_tau": "64*2^-52*max(1,||Eprop||_F), where Eprop=B_g^T Ehat B_g; proposal only, never exact rank theorem",
+    "omitted_modes": "Every omitted interval and count recorded; full-p certificate required",
+    "root": "At most 32 upper-bracket doublings and 256 bisections; unit residual<=1e-12 or adjacent-float endpoint; no retries",
+    "hardcase_finite": "Numeric minimum cluster is only a candidate classification; final full-p certificate decides",
+    "stored_U": "Round stored payload before certificate; certify that exact payload direction; no later rounding/normalization",
+    "admission": "Interval lower x^T E x>0 and lower (x^T E x)/(x^T x)>=1e-16; fresh source sphere and nu>=1e-8 guards",
+    "certificate_K": "Kdual=M+lambda E+mu I, mu>=0",
+    "certificate_bound": "LB=c0-lambda-mu*Rmax^2-y^T Kdual y-2*Rmax*||h-Kdual*y|| for certified PSD Kdual",
+    "stronger_bound": "If interval-Cholesky certified SPD: c0-lambda-mu*Rmax^2-h^T Kdual^-1 h",
+    "intrinsic_bound": "f>=0",
+    "PSD": "Algebraic M/E PSD when lambda>=0 and mu>=0; otherwise interval positive-pivot Cholesky",
+    "multipliers": "(lambda_hat,0); for j=0..31 (lambda_hat+2^j*delta_lambda,0) and (lambda_hat,2^j*delta_K); then (0,0)",
+    "delta_lambda": "64*2^-52*max(1,||Hhat||_F), upward",
+    "delta_K": "2^-52*max(1,||Mhat+lambda_hat*Ehat||_F), upward",
+    "max_certificate_pairs": 66,
+    "mu_is_primal_ridge": false,
+    "dual_strong_duality_two_constraint_claim": false,
+    "eps_opt": "1e-7*max(1,c0_upper)",
+    "eps_replay": "1e-8*max(1,c0_upper)",
+    "success": "COMPLETE_CERTIFIED_INITIALIZER_TOLERANCE only when original full-p gap<=eps_opt and endpoint widths<=eps_opt/4",
+    "replay": "Second complete B replay regenerates identical fixed input bytes; max distance from J_source to either reference endpoint<=eps_replay; source unit/sphere pass",
+    "limitations": "Can conservatively reject feasible instances, especially negative-lambda singular E/hard cases or large norm-bound penalty",
+    "no_hidden_actions": [
+      "No primal ridge",
+      "No nu clamp",
+      "No seed retry",
+      "No outcome-dependent threshold/cap extension",
+      "No silently inherited SGD fallback",
+      "No unfinished matrix-free claim"
+    ],
+    "proposal_structural_complement": "Known gauge columns, deterministic block Householder QR, finite/orthogonality checks, original-map omission residual recorded; fail INCOMPLETE_STRUCTURAL_COMPLEMENT"
+  },
+  "resources": {
+    "new_config_required": [
+      "per_array_bytes",
+      "aggregate_resident_bytes",
+      "dense_workspace_bytes",
+      "deadline",
+      "operation_count_ceilings",
+      "deterministic_kernel_recipe"
+    ],
+    "existing_caps_changed": false,
+    "workspace_bound_bytes": "8*(20*p^2+4*t^2+8*q*p+8*q^2+32*p+8*t*K+8*t) plus complete case snapshots/graph/adjacency and caller resident state",
+    "caller_state_included": [
+      "model/baseline/tails",
+      "all-B teachers",
+      "prepared cases",
+      "bank buffers",
+      "source leases",
+      "rollback snapshot"
+    ],
+    "per_array_and_aggregate_checks": true,
+    "p_squared_excess": "INCOMPLETE_DENSE_BUDGET before allocation",
+    "matrixfree_alternative_in_this_version": false,
+    "complexity": "Structural small systems/complement QR; per-case raw O((n+e)*t^2*K), teacher O(n*t^2+n*m*q*t), nuisance sender O(n*K*(q^2*p+q*p^2)); reduced proposal Jacobi bounded by two O(64*p^3) solves; full-p certificate attempts",
+    "capacity": "GK->GD; +C*(D-K)*K charts; U width K->D; dense statistics scale (D/K)^2; inverse unknowns remain n*K",
+    "reader_passes_default": 2,
+    "upstream_fit_costs_included": true,
+    "ledger": "All cold passes, physical/logical/hash bytes, charts/graphs/Gram/interval operations, teacher inputs, spectral/factor/root/dual attempts, final verification, leases, rollback and persistence",
+    "structural_compression_budget": "Candidate dimension can decrease, but retained statistics/certification and worst-case arena remain full p in this finite version"
+  },
+  "integration": {
+    "before": "Complete original direct and final refreshed local-field atlas/teachers",
+    "mutated_on_success": [
+      "U",
+      "initializer provenance"
+    ],
+    "transaction": "Immutable input snapshots; candidate private; full source replay/guard/leases before single commit; rollback all parameter/gradient/optimizer/flag/RNG state on failure",
+    "no_U_Adam_moments": true,
+    "after": "Discard teachers from forward path; native joint W/S/U/reader/context/precision learning with actual finite F adjoints and global U/context/S scale chain",
+    "statistics_after_joint_change": "STALE_MUST_NOT_REUSE",
+    "final": "Rebind final B nu; native-risk verification; seal C; C scalar alpha only; no B+C refit",
+    "deployment_inputs": "New complete H-only case and saved fitted state",
+    "deployment_excludes": [
+      "teachers",
+      "target labels/RNA/depth",
+      "E/M/h/r training statistics",
+      "optimizer",
+      "query normalization"
+    ],
+    "persisted": "Current field model state plus initializer config/identities/statistic digests/tie/certificate/cost receipt",
+    "scientific_mainline_selected": false,
+    "implementation_release": false,
+    "scientific_card_release": false
+  },
+  "losing_regimes": [
+    "p-squared storage or dense interval/factor work more expensive than ordinary finite U-SGD",
+    "Unresolved near-zero E modes or negative-lambda singular hard-case certification",
+    "Unconstrained sphere minimizer violates existing nu floor",
+    "Training-null coefficient choices alter unseen morphotype responses",
+    "Teacher-fit improvement does not improve positive-ridge inverse/native-count risk",
+    "Baseline/teacher residual overfit and deficient H response information",
+    "Joint native learning erases initializer advantage"
+  ],
+  "original_sources": [
+    {
+      "authors": "Jorge J. More and D. C. Sorensen",
+      "title": "Computing a Trust Region Step",
+      "version": "ANL-81-83, December 1981 original report",
+      "url": "https://digital.library.unt.edu/ark:/67531/metadc283525/m2/1/high_res_d/metadc283525.pdf",
+      "read": "Introduction, Section 2 lemmas/secular/hard case, opening Section 3 algorithm",
+      "transfer": "Shifted quadratic systems, sphere-boundary structure and hard-case repair; equality multiplier sign explicitly rederived",
+      "limits": "No source performance/convergence theorem transferred; first attempted alternate INL URL returned 404, original UNT report succeeded"
+    },
+    {
+      "authors": "Satoru Adachi, Satoru Iwata, Yuji Nakatsukasa and Akiko Takeda",
+      "title": "Solving the Trust-Region Subproblem by a Generalized Eigenvalue Problem",
+      "version": "Author-hosted publishedpdf/TRSrev2rev.pdf",
+      "url": "https://people.maths.ox.ac.uk/nakatsukasa/publishedpdf/TRSrev2rev.pdf",
+      "read": "Introduction/optimality, secular reduction and Section 4 hard-case construction",
+      "transfer": "Ellipsoidal geometry and genuine hard-case conditions credited",
+      "limits": "Own proposal does not implement their generalized-eigenvalue algorithm or inherit their sparse timing"
+    }
+  ],
+  "evidence": {
+    "mathematics": "Analytic construction and internal counterexamples only",
+    "numeric_checks": "NONE",
+    "current_actual_job": "Preserved; reported RUNNING by ROOT during task, no process inspection by this worker",
+    "frozen_actual": "18 scientific+2 runtime pins/card unchanged by this worker; no reinvoke",
+    "field_checks": "53 newly authored checks remain UNEXECUTED by this worker",
+    "future": "One grouped comparison after source maturation/ROOT authorization; evidence only, no new card"
+  },
+  "actions": {
+    "new_documents": 2,
+    "source_edits": 0,
+    "test_edits": 0,
+    "canonical_index_edits": 0,
+    "imports": 0,
+    "AST": 0,
+    "compile": 0,
+    "tests": 0,
+    "scientific_numerics": 0,
+    "fits": 0,
+    "original_arrays_pixels_weights": 0,
+    "process_GPU_server_credentials": 0,
+    "Git_reads_or_mutations": 0,
+    "installs": 0,
+    "large_downloads": 0,
+    "new_agents": 0,
+    "app_chats": 0,
+    "external_messages": 0,
+    "registered_parent_messages": true,
+    "document_JSON_and_SHA_validation_only": true,
+    "tool_notes": "One apply_patch context mismatch caused no mutation; corrected against own document text. Bounded source reads recovered tool truncation. Root structural-gauge message integrated and verified symbolically without arrays."
+  },
+  "structural_gauge": {
+    "scope": "Exact ideal fixed-S field for EVERY lawful H simplex inventory, distinct from accidental B-only nullspace",
+    "grouping": "Self sender-morphotype group; each fixed recipient/kernel edge group; per channel",
+    "blocks": "U_b=[P_b(m,K),Q_b(m,D-K)]",
+    "null_direction": "Delta P_b=-L*S_b, Delta Q_b=L for same L across every sender b",
+    "identity": "sum_b c_jb*(-L*S_b+L*S_j)=0 with S_j=sum_b c_jb S_b and sum_b c_jb=1",
+    "null_dimension": "m*(D-K)*(1+3*C)",
+    "exact_complement_dimension": "m*(C*D-(D-K))*(1+3*C)",
+    "orthogonal_projection": "L*(C*I+sum_b S_b*S_b^T)=sum_b P_b*S_b^T-sum_b Q_b; P'_b=P_b-L*S_b, Q'_b=Q_b+L",
+    "small_system": "SPD with eigenvalue >= C",
+    "unit_effect": "For original unit positive-energy U, ||U_perp||<=1 and renormalized nu_new=nu_old/||U_perp||>=nu_old; normalized all-H response unchanged exactly",
+    "bad_anchor_repair": "Zeroing one Q_b is nonorthogonal and may worsen norm/unit admission; use minimum-norm orthogonal projection",
+    "finite_precision": "Stored binary64 F/c need not satisfy ideal identity exactly; candidate complement is not certified exact source nullspace",
+    "current_procedure": "Deterministic block Householder complement; candidate Eprop=B_g^T Ehat B_g; retain full-p original certificate/statistics",
+    "full_certificate_dimension_reduction": "Not claimed without exact identity or uniform omitted-direction error transfer",
+    "joint_projection": "Not inserted in native joint updates; changed S changes gauge/optimization coordinates"
+  }
+}

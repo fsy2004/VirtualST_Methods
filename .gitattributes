@@ -591,3 +591,8 @@ src/virtualst/native_response_energy_replay_v001/** -text whitespace=blank-at-eo
 tests/native_response_energy_replay_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 tools/research_hub_20261016/run_energy_constructed_v001.py -text
 tools/research_hub_20261016/supervise_energy_constructed_v001.py -text
+
+# D320 NEW finite ownfit qualifier and directly exercised boundary contracts.
+tools/research_hub_20261016/profile_energy_ownfit_local_v001.py -text
+tools/research_hub_20261016/supervise_energy_ownfit_local_v001.py -text
+tests/research_hub_20261016/energy_ownfit_qualifier_v001/** -text

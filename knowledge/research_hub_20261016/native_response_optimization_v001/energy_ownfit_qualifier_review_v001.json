@@ -1,0 +1,121 @@
+{
+  "schema": "virtualst.energy_ownfit.local_qualification.independent_review.v001",
+  "recorded_utc": "2026-10-22T05:14:32.1373262Z",
+  "status": "COMPLETE_STATIC_REVIEW_TWO_OPEN_FINDINGS_PERMANENT_ALLSTOP",
+  "reviewer_task": "/root/h26_qualifier_preflight_review",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "sole_hub": "V026 01a161c3-797e-7403-b26d-43a0760277ec",
+  "requested_configuration": "gpt-6.1-sol/ultra; no substitution or fallback; hidden runtime identity not attested",
+  "authority": {
+    "plan": "PLAN.md Version13.31, current D319 lines58-70",
+    "source_contract": "coordination/research_hub_20261016/NATIVE_ENERGY_OWNFIT_QUALIFIER_v001.md",
+    "prior_review": "knowledge/research_hub_20261016/reanchor_hub026_code_resources_v001.json",
+    "candidate_plan": "work/research_hub_20261016/hub026_energy_ownfit_plan_DRAFT_v001.json",
+    "author_stop": "ROOT explicitly reported author PERMANENT_ALLSTOP and both final source pins before finalization",
+    "server": "OFFLINE_NO_PROBES_CONNECTIONS_CREDENTIALS"
+  },
+  "reviewed_final_sources": [
+    {
+      "path": "tools/research_hub_20261016/profile_energy_ownfit_local_v001.py",
+      "bytes": 46207,
+      "sha256": "eb3a8331844c40f4310584838a77d366f7312a84c406ff4fb8bd3beff3d1a87c",
+      "lines": 809,
+      "read_depth": "FULL_SOURCE_TEXT",
+      "final_pin_independently_rehashed": true
+    },
+    {
+      "path": "tools/research_hub_20261016/supervise_energy_ownfit_local_v001.py",
+      "bytes": 25882,
+      "sha256": "299498e55d940762eb327e45d1a912d24a0a52ea4e4c8f049e2c5c2dd0d297e5",
+      "lines": 482,
+      "read_depth": "FULL_SOURCE_TEXT",
+      "final_pin_independently_rehashed": true
+    }
+  ],
+  "performed": {
+    "source_text_and_JSON_metadata_reads": true,
+    "final_new_program_raw_hashes": 2,
+    "reviewed_mutable_draft_then_matched_final_author_pins": true,
+    "accepted_39_source_closure_rehash": false,
+    "scientific_or_project_imports": 0,
+    "AST": 0,
+    "compilation": 0,
+    "tests": 0,
+    "source_execution": 0,
+    "input_or_image_or_count_or_NPY_or_weight_payload_reads": 0,
+    "model_factories_or_fit_invocations": 0,
+    "CUDA_or_GPU_probes": 0,
+    "server_or_network_or_credentials": 0,
+    "Git_or_other_role_or_chat_actions": 0,
+    "source_card_canonical_or_other_files_edited": false,
+    "exclusive_new_output": "knowledge/research_hub_20261016/native_response_optimization_v001/energy_ownfit_qualifier_review_v001.json"
+  },
+  "conclusion": {
+    "release_readiness": "NOT_READY_FOR_ACTUAL_RELEASE_ON_REVIEWED_BYTES",
+    "reason": "Two concrete supervisor/lease completion defects remain open. ROOT owns repairs and focused validation after this reviewer stops.",
+    "other_reviewed_integration": "No additional confirmed API, source-identity, assay-ancestry, NEW-bank/cache, public-fit, own-outer/drop/load or H-only-subset integration blocker was found in the bounded static review.",
+    "evidence_boundary": "This is final-byte static source/API/plan review only. Runtime imports, ABI/CUDA functionality, exact tensor/energy admission, resources, actual fitting, numerical behavior and scientific efficacy remain UNKNOWN. No actual card or invocation was released."
+  },
+  "findings": [
+    {
+      "id": "F1_TERMINAL_SUCCESS_OUTSIDE_FINAL_CAP_COVERAGE",
+      "priority": "P1_BEFORE_ACTUAL_INVOCATION",
+      "status": "OPEN_ROOT_REPAIR",
+      "path": "tools/research_hub_20261016/supervise_energy_ownfit_local_v001.py",
+      "lines": "408-415,439-466",
+      "finding": "The final output scan is completed at414 and complete is decided at443-445 before final terminal serialization/write at466. The terminal embeds child snapshots/results and can be multi-MB. There is no final-receipt disk admission or post-write deadline reconciliation. Thus a success record can contain complete=true and the supervisor can return0 even if its own terminal write crosses1200s or pushes the exclusive output beyond8GiB.",
+      "contract": "Source contract15-21 requires one inherited deadline including terminal, first wall/disk failure, and no renewed work clock; candidate plan resource_qualifications also includes terminal in the shared deadline.",
+      "required_resolution": "Include final receipt serialization/publication in the common time and output-byte decision, and fail closed if the terminal boundary exceeds either frozen cap. Preserve a bounded failed or uncommitted receipt rather than claiming complete success.",
+      "sent_to_ROOT_before_finalization": true
+    },
+    {
+      "id": "F2_PARENT_SUPERVISION_LEASE_NOT_RECHECKED",
+      "priority": "P1_BEFORE_ACTUAL_INVOCATION",
+      "status": "OPEN_ROOT_REPAIR",
+      "path": "tools/research_hub_20261016/profile_energy_ownfit_local_v001.py",
+      "lines": "400-408,424-460,511-516,754-763",
+      "finding": "The parent PID/create-time/ppid lease is admitted once at511-513. Neither Context.guard nor the0.2s child monitor revalidates the identity-bound supervisor while fitting. If that supervisor exits/crashes or fails to kill its child, scientific work may continue until the1200s deadline after aggregate RSS/disk supervision has disappeared. The child monitor records child RSS but does not replace the aggregate parent cap/coverage.",
+      "contract": "Source contract15-21 binds the owned launch lease to PID/deadline and requires stopping on the first lease or resource failure.",
+      "required_resolution": "Continuously revalidate the admitted supervisor identity and ownership during scientific work and fail closed when its supervision lease is lost, including while an opaque scientific call prevents the main thread from returning to a phase boundary.",
+      "sent_to_ROOT_before_finalization": true
+    }
+  ],
+  "bounded_positive_checks": [
+    {
+      "topic": "Candidate plan and actual dataclass/API names",
+      "evidence": "Profile28-53,217-295,610-618; optimized contracts65-99; field contracts7-20,33-50; energy learning101-118",
+      "assessment": "Original FitConfig seed41/rates.001/radius1.6/PCG100/tolerances/inventory2 are retained with axis/warm/Uinit/joint1; FieldSpecG128D4K2C3m8 and exact six-field atlas1 training recipe are coherent by source text. Candidatebudgets remain prospective/unmeasured."
+    },
+    {
+      "topic": "Pure validation and strict declared identities",
+      "evidence": "Profile57-323,738-742; supervisor284-325; implementation receipt CLI/plan_schema",
+      "assessment": "The source-only branch has stdlib helpers, bounded strict JSON, plain path checks, exact new executor pins and declared source/runtime/external identities. It does not read original input metadata/payloads/weights or create output. ROOT has not yet executed the planned guarded pureCLI check. Metadata/source pinning is not a transitive binary/ABI certificate."
+    },
+    {
+      "topic": "Original converted assay ancestry and roles",
+      "evidence": "Profile273-316,537-583,592-595,667-674; optimized adapters129-131; source DirectoryAssay/SourceSession definitions",
+      "assessment": "Only declared B1/C1/D1 plus C=A1 are resolved for actual source intake. Original converted manifests/member pins are matched to raw manifest ancestors, then DirectoryAssay performs native authentication. Original axes/missingness are retained by the accepted reader; no assay reconversion or held RNA callback is introduced."
+    },
+    {
+      "topic": "NEW bank/cache and all fitting stages",
+      "evidence": "Profile604-615,625-633; energy learning121-187; prior code-resource review F1-F3",
+      "assessment": "A genuine B+C bank is created at NEWoutput/ownfit/image_bank, so accepted preparation's parent-relative selected cache remains in NEWoutput/ownfit. Exactly one public energy fit is called; warm/axis/atlas/Uinit work preceding late tensor/energy admission stays in the common native ledger and phase receipts even on rejection."
+    },
+    {
+      "topic": "Own save/drop/preflight/load and lawful deployment subset",
+      "evidence": "Profile616-634,675-714; energy persistence471-585; optimized study117-132 and following subset seal",
+      "assessment": "The strict own outer saver and paired proofs are used. Function scope returns only JSON fit summary; engine closes and caller collects before own two-layer preflight/load. The deployment capability is an A1-only HOnlySession and requested gene IDs are sliced after full native context/prediction. alpha0 baseline versus residual-solve branch is explicit. This is conduct/resource replay on declared C, not independent held efficacy."
+    },
+    {
+      "topic": "Resource and accounting boundaries apart from open findings",
+      "evidence": "Profile374-485,639-662,715-722,767-805; supervisor166-282,337-421,448-463",
+      "assessment": "One common supervisor main-start clock is inherited. Parent RSS samples sum simultaneous bound supervisor/child/observed descendant RSS; output scans include streams and reject link/junction traversal. Child checks allocated and reserved allocator peaks. Unique ledger IDs, returned/partial counts, failure receipts and UNKNOWN work after the last snapshot avoid blind double summation. StartupRSS/transients/opaque work and unobserved short-lived descendants remain explicitly limited."
+    }
+  ],
+  "root_next_step": "Preserve these authored final bytes/implementation receipt, repair only the concrete new executor issues, then use targeted direct terminal/lease and guarded pureCLI checks. Freeze repaired source and exact prospective plan before considering any actual invocation. Do not rerun accepted old suites or read data/weights/fit as part of this review.",
+  "permanent_stop": {
+    "status": "PERMANENT_ALLSTOP",
+    "meaning": "Reviewer performs no further source/shared/canonical/index/Git/runtime/data/server/card/scientific activity after delivering this exclusive JSON. ROOT integrates and owns all repairs/validation/freeze/release.",
+    "no_future_compute_or_retry": true
+  }
+}

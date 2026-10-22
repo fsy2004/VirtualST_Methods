@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version13.32 / 2026-10-22 / D320 qualifier source accepted; exact prospective freeze next. D211 whole-project reanchor retained.
+Version13.33 / 2026-10-22 / D321 exact NEW local resource qualifier released once. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
 Current hub V026 01a161c3-797e-7403-b26d-43a0760277ec; predecessorV025 ALLshared/index/Git/server/source activity STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
@@ -54,6 +54,14 @@ Do not rescue old candidates with more steps/rank/data/caps or rewrite old outco
 Correct a concrete issue in a NEW version and charge all fitting work.
 
 ## L2 — Active D253 algorithm/paradigm rebuild
+
+### D321 current: released exact resource-only qualifier
+
+D321 / 2026-10-22T05:32:39.122870+00:00: exact NEW LOCAL resource-only qualification card59cb97afac59f8546eb92a519bc422f8c7e969312f7a31e58bb656fc59cba173 RELEASED ONCE, not invoked at this record. B=B1/C1/D1,C=A1,heldempty;1129originalsupports/128B-onlygenes/K2D4C3m8; warm/axis/atlas/Uinit/joint1each, originalrates/seed/solver/inventory. Total1200s/aggregateownedtreeRSS3.5GiB/GPUallocatorallocated+reserved4GiB/output8GiB, explicitmaxops/opaque/energyextra. Source64a2852 privateexact16rawblobs verified; source39+external5+runtime301 and expectedraw/member/weightpins frozen. GenuineNEWbank/output, strictownouter/drop/load/A1H-onlysubset/alpha0honest. PurefinalcardCLI passed zero scientificimports/payloadreads/writes. No efficacy/server/finalmainline claim; followone ownedinvocation toterminal, no retry/rescue.
+
+Next launchONCE exact supervisor/card/output and follow its NEWownedprocess/terminal/saved-only resource checks. Lateadmission failure retainsall priorfit, hardstopno cap/step/rank/seed rescue, no scientificscore.
+
+Earlier dated labels below are historical.
 
 ### D320 current: qualifier source accepted; no actual invocation
 

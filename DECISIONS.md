@@ -3981,3 +3981,10 @@ coordination/research_hub_20261016/NATIVE_ENERGY_OWNFIT_QUALIFIER_v001.md; the e
 D320 / 2026-10-22T05:25:43.347543+00:00: NEW ownfit profile/supervisor source accepted after ROOT fulltext/staticreview, two concrete terminalcap/continuoussupervisorlease repairs and8NEW boundarycontractsPASS (2pureCLI+6direct metadata/leasecontracts;1model-free opaque child). Zero realdata/weight/CUDA/model/fit invocation. Originalauthor/reviewbytes and all fakefailure evidence preserved. AllhelpersPERMANENT_ALLSTOP; acceptedscience39 unchanged. Next exact prospective source/runtime/data/budget freeze and ONE LOCAL resource-only invocation under existingD285; no efficacy/mainline/server claim.
 
 knowledge/research_hub_20261016/native_response_optimization_v001/energy_ownfit_qualifier_source_intake_v001.json records finalsource/testpins and actual limits; no realcard/invocation from sourceacceptancealone.
+
+
+## D321 / Exact NEW local resource-only ownfit qualification release
+
+D321 / 2026-10-22T05:32:39.122870+00:00: exact NEW LOCAL resource-only qualification card59cb97afac59f8546eb92a519bc422f8c7e969312f7a31e58bb656fc59cba173 RELEASED ONCE, not invoked at this record. B=B1/C1/D1,C=A1,heldempty;1129originalsupports/128B-onlygenes/K2D4C3m8; warm/axis/atlas/Uinit/joint1each, originalrates/seed/solver/inventory. Total1200s/aggregateownedtreeRSS3.5GiB/GPUallocatorallocated+reserved4GiB/output8GiB, explicitmaxops/opaque/energyextra. Source64a2852 privateexact16rawblobs verified; source39+external5+runtime301 and expectedraw/member/weightpins frozen. GenuineNEWbank/output, strictownouter/drop/load/A1H-onlysubset/alpha0honest. PurefinalcardCLI passed zero scientificimports/payloadreads/writes. No efficacy/server/finalmainline claim; followone ownedinvocation toterminal, no retry/rescue.
+
+Frozen card protocols/NATIVE_ENERGY_OWNFIT_LOCAL_QUALIFICATION_20261022_v001.json. No actualinvocation at this record; separateinvocation/terminal records govern observed work.

@@ -278,7 +278,7 @@
   "created_utc": "2026-10-16T23:32:04.345168+08:00",
   "user_authority_thread": "01a144e4-c50e-7713-8be6-eea9fd8787db",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "D320_V026_QUALIFIER_SOURCE_ACCEPTED_PROSPECTIVE_FREEZE_PENDING",
+  "coordination_status": "D321_EXACT_NEW_LOCAL_RESOURCE_QUALIFIER_RELEASED_NOT_INVOKED",
   "launching_thread": "01a144e4-c50e-7713-8be6-eea9fd8787db",
   "method_worker": {
     "thread_id": "01a14d5b-d9f9-77d1-b009-1565ef7d96b0",
@@ -543,7 +543,7 @@
     "status": "SOLE_ACTIVE_CANONICAL_OWNER_V026",
     "accepted_utc": "2026-10-22T04:36:32.717318+00:00",
     "decision": "D181",
-    "latest_decision": "D320",
+    "latest_decision": "D321",
     "continuation_receipt": "manifests/continuation_20261022_hub_v025.json",
     "predecessor_thread_id": "01a15ed2-39fb-7cd1-a890-cdd92261b90b",
     "predecessor_canonical_writes": "ALL_SHARED_INDEX_GIT_SERVER_SOURCE_STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
@@ -4299,7 +4299,7 @@
   },
   "hub026_ownfit_qualification_source": {
     "owner": "01a161c3-797e-7403-b26d-43a0760277ec",
-    "status": "SOURCE_ACCEPTED_NO_REAL_INVOCATION",
+    "status": "SOURCE_FROZEN_EXACT_ONE_LOCAL_QUALIFIER_RELEASED_NOT_INVOKED",
     "contract": "coordination/research_hub_20261016/NATIVE_ENERGY_OWNFIT_QUALIFIER_v001.md",
     "author": {
       "task": "/root/h26_ownfit_qualifier_author",
@@ -4325,6 +4325,14 @@
       "runtime_allowed": false
     },
     "source_intake": "knowledge/research_hub_20261016/native_response_optimization_v001/energy_ownfit_qualifier_source_intake_v001.json",
-    "root_source_writes": "STOPPED_FOR_PROSPECTIVE_FREEZE"
+    "root_source_writes": "STOPPED_FOR_PROSPECTIVE_FREEZE",
+    "card": {
+      "path": "protocols/NATIVE_ENERGY_OWNFIT_LOCAL_QUALIFICATION_20261022_v001.json",
+      "bytes": 79200,
+      "sha256": "59cb97afac59f8546eb92a519bc422f8c7e969312f7a31e58bb656fc59cba173"
+    },
+    "release": "manifests/native_energy_ownfit_local_qualification_20261022_release_v001.json",
+    "source_private_commit": "64a28520bcc53d3f468331d12a21603a14a68309",
+    "resource_only_actual_fit_release": true
   }
 }

@@ -1,3 +1,11 @@
+# D321 / Exact local resource qualifier released once
+
+D321 / 2026-10-22T05:32:39.122870+00:00: exact NEW LOCAL resource-only qualification card59cb97afac59f8546eb92a519bc422f8c7e969312f7a31e58bb656fc59cba173 RELEASED ONCE, not invoked at this record. B=B1/C1/D1,C=A1,heldempty;1129originalsupports/128B-onlygenes/K2D4C3m8; warm/axis/atlas/Uinit/joint1each, originalrates/seed/solver/inventory. Total1200s/aggregateownedtreeRSS3.5GiB/GPUallocatorallocated+reserved4GiB/output8GiB, explicitmaxops/opaque/energyextra. Source64a2852 privateexact16rawblobs verified; source39+external5+runtime301 and expectedraw/member/weightpins frozen. GenuineNEWbank/output, strictownouter/drop/load/A1H-onlysubset/alpha0honest. PurefinalcardCLI passed zero scientificimports/payloadreads/writes. No efficacy/server/finalmainline claim; followone ownedinvocation toterminal, no retry/rescue.
+
+Card protocols/NATIVE_ENERGY_OWNFIT_LOCAL_QUALIFICATION_20261022_v001.json; release manifest manifests/native_energy_ownfit_local_qualification_20261022_release_v001.json. No realinvocation yet at this timestamp; actual invocation manifest controls lifecycle. Oldactualv002 closed/noheld/noscore/no retry, no oldPIDpoll. AllhelpersPERMANENT_ALLSTOP.
+
+Earlier dated entries below are historical.
+
 # D320 / Qualifier source accepted; prospective freeze next
 
 D320 / 2026-10-22T05:25:43.347543+00:00: NEW ownfit profile/supervisor source accepted after ROOT fulltext/staticreview, two concrete terminalcap/continuoussupervisorlease repairs and8NEW boundarycontractsPASS (2pureCLI+6direct metadata/leasecontracts;1model-free opaque child). Zero realdata/weight/CUDA/model/fit invocation. Originalauthor/reviewbytes and all fakefailure evidence preserved. AllhelpersPERMANENT_ALLSTOP; acceptedscience39 unchanged. Next exact prospective source/runtime/data/budget freeze and ONE LOCAL resource-only invocation under existingD285; no efficacy/mainline/server claim.

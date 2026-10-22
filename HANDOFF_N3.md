@@ -1,3 +1,19 @@
+# D323 / Explicit existing-runtime binding accepted, NEW freeze next
+
+D323 / 2026-10-22T06:10:45.433136+00:00: NEW qualifier v002 sourceaccepted aftermetadata-driven correction:retainPYTHONNOUSERSITE1,explicitappendonlydeclaredexistinguserroot,no.pth/noinstall/nofallback. All29baseline dependencyorigins+METADATA frozen;347runtimepins5762387B, actual loadedorigins checked; sixcoreorigins unchanged. TwofinalpureCLI+oneexplicitbindingcontractPASS withzeroSciimports/payload/GPU/fit; six unchangedwall/disk/lease contracts narrowly reused. Independentdelta0findings/ALLSTOP. v001source/card/outputremainclosedbeforefit; algorithm/data/seed/rates/solver/caps unchanged; actualv002runtime/ABI/CUDA/fullfitUNKNOWN. Exactprivatecardb941 nowrecovered/raw9MATCH. NextNEWprospectivev002freeze thenoneinvocation; no extra userstagegate.
+
+knowledge/research_hub_20261016/native_response_optimization_v001/energy_ownfit_qualifier_source_intake_v002.json. Allhelpersstopped, no scientific/environmentprocess. Core39source untouched; oldactualv002 foreverclosed/noheld/noscore/noretry/noPIDpoll. Root25/app15review complete,next30/20; samehub/nocompactionevent.
+
+Earlier dated entries below are historical.
+
+# D322 / Qualifier v001 closed before fitting; runtime binding diagnosis
+
+D322 / 2026-10-22T05:44:48.713777+00:00: exact ONE qualifier v001 CLOSED at supervisor stdout3.047s/exit1/sampled aggregateownedtreeRSS56107008B. Torch import failed missingtyping_extensions under NEW PYTHONNOUSERSITE=1. Zero data/image/count/NPY/weight/CUDA/model/fit/optimizer/predictor/heldRNA/score. Child347source/runtimehashes6261521B retained; no actualfit entered. Preserve all source/card/output, never retry thisversion. New metadata-only diagnosis finds existing typing_extensions/filelock/fsspec in declareduser-site; main6 packageorigins unchanged. Prepare only a NEW corrected binding/version after exact diagnosis, same budgets/rates/data/solver. No scientific-method failure or demonstrated serverneed.
+
+Result manifests/native_energy_ownfit_local_qualification_20261022_result_v001.json. No running science/environment process. Gitcardlocalb941 syncpending after twoCLI transport failures; source64a exactprivate verified. NEW helpers runtime_dependency_audit (metadataonly) and exact_card_sync_recovery (sameb941/privateonly) active; all priorrolesSTOP. Oldactualv002 foreverclosed/no retry/noPIDpoll.
+
+Earlier dated entries below are historical.
+
 # D321 / Exact local resource qualifier released once
 
 D321 / 2026-10-22T05:32:39.122870+00:00: exact NEW LOCAL resource-only qualification card59cb97afac59f8546eb92a519bc422f8c7e969312f7a31e58bb656fc59cba173 RELEASED ONCE, not invoked at this record. B=B1/C1/D1,C=A1,heldempty;1129originalsupports/128B-onlygenes/K2D4C3m8; warm/axis/atlas/Uinit/joint1each, originalrates/seed/solver/inventory. Total1200s/aggregateownedtreeRSS3.5GiB/GPUallocatorallocated+reserved4GiB/output8GiB, explicitmaxops/opaque/energyextra. Source64a2852 privateexact16rawblobs verified; source39+external5+runtime301 and expectedraw/member/weightpins frozen. GenuineNEWbank/output, strictownouter/drop/load/A1H-onlysubset/alpha0honest. PurefinalcardCLI passed zero scientificimports/payloadreads/writes. No efficacy/server/finalmainline claim; followone ownedinvocation toterminal, no retry/rescue.

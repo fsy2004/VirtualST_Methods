@@ -1,0 +1,63 @@
+{
+  "schema": "virtualst.energy_ownfit.runtime_binding_source_intake.v002",
+  "decision": "D323",
+  "recorded_utc": "2026-10-22T06:10:45.433136+00:00",
+  "status": "SOURCE_ACCEPTED_NEW_RUNTIME_BINDING_NO_REAL_V002_INVOCATION",
+  "programs": [
+    {
+      "path": "tools/research_hub_20261016/profile_energy_ownfit_local_v002.py",
+      "bytes": 52550,
+      "sha256": "d61b34f40a357e0758f41749aad57781c849a1d167ea8e48e42fe789e5f67bef"
+    },
+    {
+      "path": "tools/research_hub_20261016/supervise_energy_ownfit_local_v002.py",
+      "bytes": 29019,
+      "sha256": "e99864eb97a47633983e82b320baecc66722ccce2601f162f4f3c3e6aa57b2d7"
+    }
+  ],
+  "previous_v001_result": {
+    "path": "manifests/native_energy_ownfit_local_qualification_20261022_result_v001.json",
+    "bytes": 3962,
+    "sha256": "39fc5b4209ebcdbe6b21d3bca719cb0da9004fe62d4f7d1446b5f7fafb1a3c53"
+  },
+  "runtime_audit": {
+    "path": "knowledge/research_hub_20261016/native_response_optimization_v001/energy_ownfit_runtime_dependency_audit_v001.json",
+    "bytes": 68894,
+    "sha256": "08cff2cb13596094e474604b7301b2595e9d3475429fe3bcca54e4e5eaf99911"
+  },
+  "independent_delta_review": {
+    "path": "knowledge/research_hub_20261016/native_response_optimization_v001/energy_ownfit_runtime_binding_review_v002.json",
+    "bytes": 10194,
+    "sha256": "ab3ee471a41c89cdc14e5d23e499a39e720c01a3f0d6271245c131e4532e0974"
+  },
+  "rootcause_discriminator": {
+    "path": "work/research_hub_20261016/hub026_runtime_path_discriminator_v001.json",
+    "bytes": 2416,
+    "sha256": "42dd455836247c6f52836d8d17dbaeb973ffbb1687e55f59ef57fa1fde35ee3a"
+  },
+  "explicit_binding_contract": {
+    "path": "work/research_hub_20261016/hub026_runtime_binding_contract_v002.json",
+    "bytes": 3857,
+    "sha256": "d3fc03448e69402b32482427585ea1e07780da3f766c90ebc53d96ab7d3279f8"
+  },
+  "proof": {
+    "declared_dependencies": 29,
+    "origin_and_metadata_pins": 58,
+    "runtime_source_pins": 347,
+    "source_metadata_bytes": 5762387,
+    "new_final_pure_CLI_contracts_PASS": 2,
+    "direct_binding_contract_PASS": 1,
+    "scientific_imports_in_new_contracts": 0,
+    "payload_or_GPU_or_fit_in_new_contracts": 0,
+    "runtime_library_import_ABI_CUDA_fullfit_success": "UNKNOWN",
+    "reuse": "Six prior directwall/disk/lease tests reused after exactsourcebodycompare of5called functions; no whole-executor equivalence claim"
+  },
+  "fix": "Keepautomaticusersitedisabled; explicitlyappendfixedexistingdependencyroot, neverexecuteuser.pth; requirefrozen29origin/source+METADATAversions andactual loadedorigins. Core6originsstrictunchanged; no install/fallback.",
+  "science_model_data_rates_seed_solver_caps": "IDENTICAL_TO_CLOSED_V001",
+  "v001_source_card_output": "FROZEN_NO_RETRY",
+  "all_helpers": "PERMANENT_ALLSTOP",
+  "source39": "UNCHANGED",
+  "next": "Freeze NEWv002prospectivecard/sources/external/runtime/inputidentities then invokeonceunderexistingD285; allfitting/counts/costs charged",
+  "server": "OFFLINE",
+  "final_mainline_selected": false
+}

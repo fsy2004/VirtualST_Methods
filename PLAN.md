@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version13.33 / 2026-10-22 / D321 exact NEW local resource qualifier released once. D211 whole-project reanchor retained.
+Version13.35 / 2026-10-22 / D323 v002 explicit runtime binding source accepted. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
 Current hub V026 01a161c3-797e-7403-b26d-43a0760277ec; predecessorV025 ALLshared/index/Git/server/source activity STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
@@ -54,6 +54,22 @@ Do not rescue old candidates with more steps/rank/data/caps or rewrite old outco
 Correct a concrete issue in a NEW version and charge all fitting work.
 
 ## L2 — Active D253 algorithm/paradigm rebuild
+
+### D323 current: v002 explicit dependency binding accepted
+
+D323 / 2026-10-22T06:10:45.433136+00:00: NEW qualifier v002 sourceaccepted aftermetadata-driven correction:retainPYTHONNOUSERSITE1,explicitappendonlydeclaredexistinguserroot,no.pth/noinstall/nofallback. All29baseline dependencyorigins+METADATA frozen;347runtimepins5762387B, actual loadedorigins checked; sixcoreorigins unchanged. TwofinalpureCLI+oneexplicitbindingcontractPASS withzeroSciimports/payload/GPU/fit; six unchangedwall/disk/lease contracts narrowly reused. Independentdelta0findings/ALLSTOP. v001source/card/outputremainclosedbeforefit; algorithm/data/seed/rates/solver/caps unchanged; actualv002runtime/ABI/CUDA/fullfitUNKNOWN. Exactprivatecardb941 nowrecovered/raw9MATCH. NextNEWprospectivev002freeze thenoneinvocation; no extra userstagegate.
+
+NextfreezeNEWv002card/executors/29dependencies/source/data/budgetidentity andnewoutput, thenonefiniteactualresourcequalification. No v001cardretry, broaderstudy/heldRNA/score/server/mainline release.
+
+Earlier dated labels below are historical.
+
+### D322 current: closed pre-fit runtime failure; precise correction next
+
+D322 / 2026-10-22T05:44:48.713777+00:00: exact ONE qualifier v001 CLOSED at supervisor stdout3.047s/exit1/sampled aggregateownedtreeRSS56107008B. Torch import failed missingtyping_extensions under NEW PYTHONNOUSERSITE=1. Zero data/image/count/NPY/weight/CUDA/model/fit/optimizer/predictor/heldRNA/score. Child347source/runtimehashes6261521B retained; no actualfit entered. Preserve all source/card/output, never retry thisversion. New metadata-only diagnosis finds existing typing_extensions/filelock/fsspec in declareduser-site; main6 packageorigins unchanged. Prepare only a NEW corrected binding/version after exact diagnosis, same budgets/rates/data/solver. No scientific-method failure or demonstrated serverneed.
+
+No pendingactualcard or compute. Discriminate user-site enabled/disabled origins with stdlib metadata, pin declared existing dependencies; no install/download/serverprobe. Correct only NEW executor/runtimebinding; preserve v001closure/card/output. After source correction and necessary targetedcontracts freeze NEW prospectivecard before anyrun, no automatic unchanged retry.
+
+Earlier dated labels below are historical.
 
 ### D321 current: released exact resource-only qualifier
 

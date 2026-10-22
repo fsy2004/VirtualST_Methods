@@ -1,0 +1,44 @@
+{
+  "schema": "virtualst.energy_ownfit.local_qualification.invocation.v001",
+  "status": "CLOSED_PRE_MODEL_RUNTIME_IMPORT_FAILURE_NO_FIT",
+  "invoked_utc": "2026-10-22T05:36:39.939698+00:00",
+  "invocation_count": 1,
+  "card": {
+    "path": "protocols/NATIVE_ENERGY_OWNFIT_LOCAL_QUALIFICATION_20261022_v001.json",
+    "bytes": 79200,
+    "sha256": "59cb97afac59f8546eb92a519bc422f8c7e969312f7a31e58bb656fc59cba173"
+  },
+  "output_directory": "work/research_hub_20261016/energy_ownfit_local_qualification_v001/run01",
+  "accepted_execution_source_commit": "64a28520bcc53d3f468331d12a21603a14a68309",
+  "local_frozen_card_commit": "b941c085bcc4fc7af73d9352ae54f9d7b115be26",
+  "private_source_sync": "64a2852EXACT16RAWBLOBS_VERIFIED",
+  "private_card_sync": "EXACT_B941_PRIVATE_RECOVERED_RAW9_MATCH",
+  "execution_scripts": [
+    {
+      "path": "tools/research_hub_20261016/profile_energy_ownfit_local_v001.py",
+      "bytes": 47769,
+      "sha256": "e9b37b93fe89ba4ef24ef93ff54d371933d187c235ca2c3045ad1b18022b6a4e"
+    },
+    {
+      "path": "tools/research_hub_20261016/supervise_energy_ownfit_local_v001.py",
+      "bytes": 29019,
+      "sha256": "af515cab2e87eed593978510736b16ecf0b145bf5f4bcdaaf8b1269a245b3a8e"
+    }
+  ],
+  "new_owned_process_only": true,
+  "old_actual_v002": "CLOSED_NO_RETRY_NO_PIDPOLL",
+  "server": "OFFLINE_NO_PROBES_CONNECTIONS_CREDENTIALS",
+  "purpose": "RESOURCE_ONLY_ALL_FITTING_CHARGED_NOHELD_RNA_CALLBACK_SCORE",
+  "session_id": null,
+  "supervisor_exit_code": 1,
+  "launch_id": "063b31fee10a4e578256415192ec47c7",
+  "child_pid": 29804,
+  "child_create_time": 1792647402.0310872,
+  "terminal": {
+    "path": "work/research_hub_20261016/energy_ownfit_local_qualification_v001/run01/supervisor_terminal.json",
+    "bytes": 8298,
+    "sha256": "8819b947d7b836587f510ac8bf49a3a64d62c963b2e42be5485d8cdacc2a51a6"
+  },
+  "result_manifest": "manifests/native_energy_ownfit_local_qualification_20261022_result_v001.json",
+  "private_card_sync_receipt": "work/research_hub_20261016/private_sync_hub026_card_recovery_v001.json"
+}

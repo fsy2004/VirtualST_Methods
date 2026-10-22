@@ -1,0 +1,88 @@
+{
+  "schema": "virtualst.energy_ownfit.local_qualification.result.v001",
+  "decision": "D322",
+  "recorded_utc": "2026-10-22T05:44:48.713777+00:00",
+  "status": "CLOSED_PRE_MODEL_RUNTIME_IMPORT_FAILURE_NO_FIT",
+  "invocations": 1,
+  "card": {
+    "path": "protocols/NATIVE_ENERGY_OWNFIT_LOCAL_QUALIFICATION_20261022_v001.json",
+    "bytes": 79200,
+    "sha256": "59cb97afac59f8546eb92a519bc422f8c7e969312f7a31e58bb656fc59cba173"
+  },
+  "source_commit": "64a28520bcc53d3f468331d12a21603a14a68309",
+  "terminal_pins": [
+    {
+      "path": "work/research_hub_20261016/energy_ownfit_local_qualification_v001/run01/supervisor_terminal.json",
+      "bytes": 8298,
+      "sha256": "8819b947d7b836587f510ac8bf49a3a64d62c963b2e42be5485d8cdacc2a51a6"
+    },
+    {
+      "path": "work/research_hub_20261016/energy_ownfit_local_qualification_v001/run01/FAILED.json",
+      "bytes": 2207,
+      "sha256": "449de625ae8cb39fb8be49f56469ca0328d6895232558932de137f988201e508"
+    },
+    {
+      "path": "work/research_hub_20261016/energy_ownfit_local_qualification_v001/run01/supervisor_launch.json",
+      "bytes": 1466,
+      "sha256": "52d25e10b984a128bfa4f9c32f0b7bf76a0535315645a751e9926313a58c3189"
+    },
+    {
+      "path": "work/research_hub_20261016/energy_ownfit_local_qualification_v001/run01/supervisor_terminal.stdout.txt",
+      "bytes": 427,
+      "sha256": "333a9768a90eae2eb88eba7c765c1bca34903ff7812385957f5106a1d81dc8c7"
+    },
+    {
+      "path": "work/research_hub_20261016/energy_ownfit_local_qualification_v001/run01/supervisor_terminal.stderr.txt",
+      "bytes": 1578,
+      "sha256": "3f63bc0fee0cca4727acb51689fa545c84cd65760ca70f600228b5fdbf289791"
+    }
+  ],
+  "supervisor_exit_code": 1,
+  "supervisor_elapsed_snapshot_before_terminal_persistence": 3.04700000000048,
+  "supervisor_stdout_postwrite_elapsed_seconds": 3.04700000000048,
+  "elapsed_stdout_source": "Exact returned supervisor OWNFit terminal event in execchunk8e932d; terminalJSON elapsed is explicitly pre-serialization",
+  "sampled_aggregate_owned_tree_RSS_peak_bytes": 56107008,
+  "CUDA_peaks": "UNKNOWN_NOT_INITIALIZED",
+  "observed_fit_entries": 0,
+  "confirmed_pre_fit_failure": true,
+  "observed_optimizer_attempts": 0,
+  "observed_predictors_returned": 0,
+  "data_image_count_NPY_weight_payload_reads": 0,
+  "held_RNA_reads": 0,
+  "efficacy_score": "NOT_COMPUTED",
+  "failure": {
+    "phase": "strict_runtime_import_and_CUDA_admission",
+    "type": "ModuleNotFoundError",
+    "message": "No module named 'typing_extensions'",
+    "trace": "Torch __init__.py38 typing_extensions import"
+  },
+  "all_actual_partial_work": {
+    "additive_policy": "Do not sum snapshots, gauges, ancestors or embedded descendant events",
+    "latest_native_counts": {},
+    "missing_opaque_work": "UNKNOWN; native ledger unknown entries retained",
+    "nodes": [
+      {
+        "counts": {
+          "metadata_read_bytes": 80666,
+          "metadata_read_returns": 2,
+          "metadata_write_bytes": 2084,
+          "metadata_write_returns": 2,
+          "raw_pin_hash_attempts": 347,
+          "raw_pin_hash_failures": 0,
+          "raw_pin_hash_read_bytes": 6261521,
+          "raw_pin_hash_returns": 347
+        },
+        "coverage": "Cumulative returned bytes and actual partial raw-hash reads",
+        "kind": "qualifier_IO",
+        "ledger_id": "063b31fee10a4e578256415192ec47c7:qualifier",
+        "parent_ledger_id": "063b31fee10a4e578256415192ec47c7:supervisor"
+      }
+    ]
+  },
+  "interpretation": "Executor runtime boundary failure before CUDA/model/data/fitting; not scientific failure and not evidence server required",
+  "no_retry_of_this_source_card_output": true,
+  "all_originals_preserved": true,
+  "next": "Diagnose declared existing user-site dependency closure; NEW corrected runtime executor/card prospectively frozen under continuousD285, no cap/rate/data/solver changes",
+  "server": "OFFLINE_NO_PROBES_CONNECTIONS_CREDENTIALS",
+  "final_mainline_selected": false
+}

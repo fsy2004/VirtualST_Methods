@@ -1,0 +1,719 @@
+{
+  "schema": "virtualst.hub026.actual_compaction_checkpoint.v001",
+  "decision": "D324",
+  "recorded_utc": "2026-10-22T06:28:37.147265+00:00",
+  "event": "HUB_V026_20261022_OBSERVED_AUTOMATIC_COMPACTION",
+  "actual_compaction_observed": true,
+  "predecessor_thread": "01a161c3-797e-7403-b26d-43a0760277ec",
+  "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "status": "V002_SOURCE_ACCEPTED_DRAFT_ONLY_NO_JOB_ALL_WRITERS_STOPPED",
+  "summary": "D324 / 2026-10-22T06:28:37.147265+00:00: actual V026 automatic compaction observed. All scientific/source/runtime-review writers PERMANENT_ALLSTOP; one disjoint saved-source pin auditor also STOPPED before checkpoint. No science/environment/Git sync job remains. Accepted qualifier v002 explicitly binds29existing dependencies while automatic user-site remains disabled; no .pth/install/fallback. Source1ec84af/tree673c5d56 PRIVATE exact15rawfiles verified. Scientificsource39 and796frozen authorityoccurrences+20historicalactualpins MATCH. v001 qualifier CLOSED beforefit at3.047s missingtyping_extensions, sampledownedtreeRSS56107008B; zero data/weights/CUDA/model/fit/heldRNA/score. v001source/card/output immutable/no retry. v002source accepted, draft only/not released/not invoked; ABI/CUDA/ownfit successUNKNOWN. SAME scientificmodel/data/rates/seed/solver/caps; next NEW prospectivev002freeze then ONE LOCAL resource-only ownfit. Root26/review25/next30, app15beforechild->16/review15/next20; no new fullstackreview due. D318 review retained. ONE V027 via manifests/continuation_20261022_hub_v026.json; childREAD_ONLY until immutableREADY/finalactual-ID ACK. ServerOFFLINE/no probes/credentials; old7200sactualv002 foreverclosed/3exports/57attempt56commit1rollback/0held/no score/no retry/no oldPIDpoll. Finalmainline user-owned; continuousD285 authority retained.",
+  "current_source_closure": [
+    {
+      "bytes": 83,
+      "path": "src/virtualst/__init__.py",
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "bytes": 674,
+      "path": "src/virtualst/native_response_energy_replay_v001/__init__.py",
+      "sha256": "d6824a40f48d62605de1a9355923456fa5d13571e91e042b0d2e261f74764e23"
+    },
+    {
+      "bytes": 43158,
+      "path": "src/virtualst/native_response_energy_replay_v001/backward.py",
+      "sha256": "3faeed3404cc810a4a5727d886d8d34dd887267a6c416f2aaa8c86d0159e6f39"
+    },
+    {
+      "bytes": 519,
+      "path": "src/virtualst/native_response_energy_replay_v001/contracts.py",
+      "sha256": "ba5ae428deae2c9c511d9b496a47445384f78bdba86d202bdfdbce316a9653e4"
+    },
+    {
+      "bytes": 13036,
+      "path": "src/virtualst/native_response_energy_replay_v001/learning.py",
+      "sha256": "69199f425e0fa3d71f7900013664554e5ca36ab04344049db3122a045f80b9ff"
+    },
+    {
+      "bytes": 33417,
+      "path": "src/virtualst/native_response_energy_replay_v001/persistence.py",
+      "sha256": "8fbbe823837e996a69280e246d38d30011ccee7e6fac6bb605a742c6aaaab160"
+    },
+    {
+      "bytes": 133,
+      "path": "src/virtualst/native_response_field_v001/__init__.py",
+      "sha256": "afa4651152c343fb05d0da2865bc355c2a860b18b27dc7fcab0297277e5e61af"
+    },
+    {
+      "bytes": 7178,
+      "path": "src/virtualst/native_response_field_v001/atlas.py",
+      "sha256": "7d21eaec465de476132c8c4a79752305fca2eb26f5e2dae51389bf3a06bf3488"
+    },
+    {
+      "bytes": 2491,
+      "path": "src/virtualst/native_response_field_v001/contracts.py",
+      "sha256": "59d324b0178b40896dc8db600ee5ea71fb7e16e3369885ffdd2e08101c2c240f"
+    },
+    {
+      "bytes": 3424,
+      "path": "src/virtualst/native_response_field_v001/decoder.py",
+      "sha256": "47137124eb0b7e64ae9a3a96474d05821630f2b08c78f3c7828d744ec54ea4e5"
+    },
+    {
+      "bytes": 8875,
+      "path": "src/virtualst/native_response_field_v001/learning.py",
+      "sha256": "7345d68e51dfed2497ef8a19f0411e2abc64d3d9e202b8fa89368798981b1723"
+    },
+    {
+      "bytes": 16625,
+      "path": "src/virtualst/native_response_field_v001/model.py",
+      "sha256": "648fc21580a5275803a797ec6afc4544d1d8e208b908110f025c4eb3bd5acc4f"
+    },
+    {
+      "bytes": 9556,
+      "path": "src/virtualst/native_response_field_v001/operator.py",
+      "sha256": "a8ffa81b2f62dadb0ea56317e23125995c9f821fb877923ec7e7f77892a44c78"
+    },
+    {
+      "bytes": 48031,
+      "path": "src/virtualst/native_response_field_v001/persistence.py",
+      "sha256": "67749ad852fa751f50abf673cd92a6f3a446e740eaa61d32243e0be52b53d589"
+    },
+    {
+      "bytes": 27095,
+      "path": "src/virtualst/native_response_field_v001/teachers.py",
+      "sha256": "4431cb051dc941db0503c14bfa722dc1bd84bc5bc844f12c1c732fdda7be54e9"
+    },
+    {
+      "bytes": 465,
+      "path": "src/virtualst/native_response_metric_v001/__init__.py",
+      "sha256": "860018f91ebe441999f2770854bc5598aee781e304e10b8397c0da76f5e9a514"
+    },
+    {
+      "bytes": 1730,
+      "path": "src/virtualst/native_response_metric_v001/contracts.py",
+      "sha256": "3208e11cc3a420ec8c4b4f8508ece788ef53a71b5d6ecce70cd3d6e55dbb8c95"
+    },
+    {
+      "bytes": 12863,
+      "path": "src/virtualst/native_response_metric_v001/learning.py",
+      "sha256": "54e15b821d23fdb9f5ee84cde40237f95c39b7a772af6471889f90ef7e2d7082"
+    },
+    {
+      "bytes": 48269,
+      "path": "src/virtualst/native_response_metric_v001/metric.py",
+      "sha256": "f88ea7e54876a1a1e93e7609c14bf6eaf4fa30894982d964bf36df25e4e13bfa"
+    },
+    {
+      "bytes": 32267,
+      "path": "src/virtualst/native_response_metric_v001/persistence.py",
+      "sha256": "d4fc0231373a8adf9df10ff579068ebcdcf45ffde0c359811354600398d027e9"
+    },
+    {
+      "bytes": 725,
+      "path": "src/virtualst/native_response_optimized_v001/__init__.py",
+      "sha256": "f2aca8f130535bd0d21c1a0fadf2dc5ffd6a9e824960782e5416cb5e4fe48642"
+    },
+    {
+      "bytes": 20422,
+      "path": "src/virtualst/native_response_optimized_v001/assay_cache.py",
+      "sha256": "49ad0412f23d5b483cf575a06ecef205801904f8b50e3e04085070f342289d36"
+    },
+    {
+      "bytes": 5038,
+      "path": "src/virtualst/native_response_optimized_v001/contracts.py",
+      "sha256": "57030dd4ef2696fda0ea16ea7c3b3634dbf8e04339595cdba1f62782567a5eb3"
+    },
+    {
+      "bytes": 37617,
+      "path": "src/virtualst/native_response_optimized_v001/imaging.py",
+      "sha256": "5bbb9ed18f58bca3feacd5320b4657627fb21758fe85b2bf9ef2b4f55eeb5fff"
+    },
+    {
+      "bytes": 26970,
+      "path": "src/virtualst/native_response_optimized_v001/learning.py",
+      "sha256": "ce43cb807d8fe5db2efc2e9d133660913a319333f300a667cf9340bd7593059a"
+    },
+    {
+      "bytes": 35792,
+      "path": "src/virtualst/native_response_optimized_v001/model.py",
+      "sha256": "48470e7a42b45cb714c6d8ef517d3f66facf94434a59a62bc4631d308b64b442"
+    },
+    {
+      "bytes": 15385,
+      "path": "src/virtualst/native_response_optimized_v001/operator.py",
+      "sha256": "2a303f730c485385938b8d6027b2aff6ee21da1bfa8546d1e824e2633b13971e"
+    },
+    {
+      "bytes": 25410,
+      "path": "src/virtualst/native_response_optimized_v001/persistence.py",
+      "sha256": "d90968944ba79b175ed8411672d2e12cc0eb7df35181b6b24f58013b42522347"
+    },
+    {
+      "bytes": 29610,
+      "path": "src/virtualst/native_response_optimized_v001/preparation.py",
+      "sha256": "7d936e54560a56f7e21235588d348f5e9a5234d77f84307f4c38555a9f936f0f"
+    },
+    {
+      "bytes": 36614,
+      "path": "src/virtualst/native_response_optimized_v001/source.py",
+      "sha256": "5f7528461dc9ca54bd1f5c1234feada0880586032ab822b0360b2996977ae3f0"
+    },
+    {
+      "bytes": 20351,
+      "path": "src/virtualst/native_response_optimized_v001/study.py",
+      "sha256": "f6375dbf5da77f7b0004d898dcaf1dfe358f2efc32886620148fdd7fce061a0d"
+    },
+    {
+      "bytes": 529,
+      "path": "src/virtualst/native_response_tensor_metric_v001/__init__.py",
+      "sha256": "6174be2616cbd8ee70284c07bcbce0da54f08d0f655d263bd4a555f87a31b57d"
+    },
+    {
+      "bytes": 1612,
+      "path": "src/virtualst/native_response_tensor_metric_v001/contracts.py",
+      "sha256": "f35d2681d169177e47a98eb8c17b3b1c868528c4e8ea524169cd53942e81144c"
+    },
+    {
+      "bytes": 13184,
+      "path": "src/virtualst/native_response_tensor_metric_v001/learning.py",
+      "sha256": "b91b10a52d3fbeacde1e1a189daa26ff551b363edfa51bbc8edb9c9cda7a1e59"
+    },
+    {
+      "bytes": 60540,
+      "path": "src/virtualst/native_response_tensor_metric_v001/metric.py",
+      "sha256": "10f57c0931fcb4f1a65ecdf114ca2b553a8a0ea3e5af711f16bec675a267083c"
+    },
+    {
+      "bytes": 32754,
+      "path": "src/virtualst/native_response_tensor_metric_v001/persistence.py",
+      "sha256": "8bf3349339681fad80b8d4b722e642980d0e484c834fe7fff7769a28fcc814af"
+    },
+    {
+      "bytes": 87,
+      "path": "src/virtualst/native_response_v002/__init__.py",
+      "sha256": "4f947b10e0d363a6a2be6115739010e27e4b45840d4e3a04e1b037d3a646e913"
+    },
+    {
+      "bytes": 7467,
+      "path": "src/virtualst/native_response_v002/operator.py",
+      "sha256": "261ef58f24dd669c4d1635b63a09097249f46a537f23a6f3348e6d925f4f43ab"
+    },
+    {
+      "bytes": 24938,
+      "path": "src/virtualst/native_response_v002/solver.py",
+      "sha256": "3c3bf30db1104a3b07e5ef6cf650eb371acc3bf0caf7133b35f77ee2f788f02c"
+    }
+  ],
+  "frozen_authority_checks": [
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_query_v001/source_intake_v001.json",
+        "bytes": 6871,
+        "sha256": "25c1dc7eaba0ad214ba4c86117bd2d578ed45c329de0a002986fb9d54bf153bf"
+      },
+      "keys": [
+        "source_and_tests"
+      ],
+      "matched": 14
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_relation_v001/source_intake_v001.json",
+        "bytes": 6928,
+        "sha256": "61c90a2e696b74f53e35b72478a70443e919d5c670e116fd09f680ecb5bb2182"
+      },
+      "keys": [
+        "source_dependency_test_pins"
+      ],
+      "matched": 22
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_relation_v002/source_intake_v001.json",
+        "bytes": 15328,
+        "sha256": "8001351946d4de683b305fd654c47f9b72fcc01b5c2670536daa782f0eb8056b"
+      },
+      "keys": [
+        "source_closure",
+        "test_and_fixture_pins"
+      ],
+      "matched": 31
+    },
+    {
+      "authority": {
+        "path": "work/research_hub_20261016/native_transfer_server_v001/run01/prepared_card.json",
+        "bytes": 61079,
+        "sha256": "72eb3454eacd4172545c474f3457de45f440b2ce11871d99ca717535146dd3e5"
+      },
+      "keys": [
+        "source_pins"
+      ],
+      "matched": 245
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_envelope_v001/source_intake_v001.json",
+        "bytes": 23751,
+        "sha256": "38d0f4bcb09b9169ac0b2c574a0fa7e28a65df858867d5e1cc3e1862f85c4629"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 46
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_joint_operator_v001/source_intake_v001.json",
+        "bytes": 32168,
+        "sha256": "7132b13df86a292d4e56aa1b6a66e5bce4a8975112ae3184f8f5e263996fcc52"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 51
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_joint_controls_v001/source_intake_v001.json",
+        "bytes": 167116,
+        "sha256": "cdee37f3180f7802741f94d52b8711f2b2ae9e0b5680a0068b28fd4dece15c7b"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 50
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_response_v001/source_intake_v001.json",
+        "bytes": 42249,
+        "sha256": "748f10fa1b708b8a0694364b829ed6e86a519713aa3aacfbe5992ef8968230c0"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 38
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_response_study_v001/source_intake_v001.json",
+        "bytes": 371326,
+        "sha256": "85e4f0b87fd61c10c3865148886c02ccefe7d770c0f5ac095cc1bc5c0959e1cc"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 73
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_response_stream_v001/source_intake_v001.json",
+        "bytes": 29263,
+        "sha256": "6a3fb2d00c9bf20156d5f289d5f052de095400a412df6878d27fa9dc4ea07cb8"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 54
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_response_optimization_v001/field_source_intake_v001.json",
+        "bytes": 12352,
+        "sha256": "0aa6965f0fbd10ade8ed3b029a83f439b5e1b05ccb7631bc66c166066a5ff49e"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 41
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_response_optimization_v001/metric_source_intake_v001.json",
+        "bytes": 13002,
+        "sha256": "477bf2ccb372fff53672e118fd6f832ccc015cdf39ead78b2d2aba0a21f05036"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 40
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_response_optimization_v001/tensor_source_intake_v001.json",
+        "bytes": 35219,
+        "sha256": "335bb4f9a2b3779e6635dba54eb2c977f2bd413240a87aacc30c5802b5d99eef"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 43
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_response_optimization_v001/energy_source_intake_v001.json",
+        "bytes": 38909,
+        "sha256": "930989f75cd7976eeefdaa707bda4b20b3ccab113b3e769e8a252e07495cfef5"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 48
+    }
+  ],
+  "frozen_authority_entries_MATCH": 796,
+  "actual_source_runtime_pins": [
+    {
+      "path": "src/virtualst/__init__.py",
+      "bytes": 83,
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/__init__.py",
+      "bytes": 80,
+      "sha256": "e5d79315ff987d1db94dcfec61b02b05f315a2d11c8883a9e4b306570b986a95"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/loader.py",
+      "bytes": 8252,
+      "sha256": "81363eb962f9053ca91bd5a930135ed25932c2c99b27e00f1d591d78bf270b50"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/__init__.py",
+      "bytes": 725,
+      "sha256": "f2aca8f130535bd0d21c1a0fadf2dc5ffd6a9e824960782e5416cb5e4fe48642"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/adapters.py",
+      "bytes": 12724,
+      "sha256": "8b1d7599f287000f24b95db4da90c75b52ddfd163b03d4c8991c51f4bff8ff09"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/assay_cache.py",
+      "bytes": 20422,
+      "sha256": "49ad0412f23d5b483cf575a06ecef205801904f8b50e3e04085070f342289d36"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/contracts.py",
+      "bytes": 5038,
+      "sha256": "57030dd4ef2696fda0ea16ea7c3b3634dbf8e04339595cdba1f62782567a5eb3"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/imaging.py",
+      "bytes": 37617,
+      "sha256": "5bbb9ed18f58bca3feacd5320b4657627fb21758fe85b2bf9ef2b4f55eeb5fff"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/learning.py",
+      "bytes": 26970,
+      "sha256": "ce43cb807d8fe5db2efc2e9d133660913a319333f300a667cf9340bd7593059a"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/model.py",
+      "bytes": 35792,
+      "sha256": "48470e7a42b45cb714c6d8ef517d3f66facf94434a59a62bc4631d308b64b442"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/operator.py",
+      "bytes": 15385,
+      "sha256": "2a303f730c485385938b8d6027b2aff6ee21da1bfa8546d1e824e2633b13971e"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/persistence.py",
+      "bytes": 25410,
+      "sha256": "d90968944ba79b175ed8411672d2e12cc0eb7df35181b6b24f58013b42522347"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/preparation.py",
+      "bytes": 29610,
+      "sha256": "7d936e54560a56f7e21235588d348f5e9a5234d77f84307f4c38555a9f936f0f"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/source.py",
+      "bytes": 36614,
+      "sha256": "5f7528461dc9ca54bd1f5c1234feada0880586032ab822b0360b2996977ae3f0"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/study.py",
+      "bytes": 20351,
+      "sha256": "f6375dbf5da77f7b0004d898dcaf1dfe358f2efc32886620148fdd7fce061a0d"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/__init__.py",
+      "bytes": 87,
+      "sha256": "4f947b10e0d363a6a2be6115739010e27e4b45840d4e3a04e1b037d3a646e913"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/operator.py",
+      "bytes": 7467,
+      "sha256": "261ef58f24dd669c4d1635b63a09097249f46a537f23a6f3348e6d925f4f43ab"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/solver.py",
+      "bytes": 24938,
+      "sha256": "3c3bf30db1104a3b07e5ef6cf650eb371acc3bf0caf7133b35f77ee2f788f02c"
+    },
+    {
+      "path": "tools/research_hub_20261016/run_optimized_actual_local_v002.py",
+      "bytes": 8875,
+      "sha256": "1c25494b7295039896b43f9882817111df73492c86b45b07574f3bbb21423005"
+    },
+    {
+      "path": "tools/research_hub_20261016/supervise_optimized_local_v002.py",
+      "bytes": 2279,
+      "sha256": "37261830e79be869846634edb168fad655654945b04bef278b348f24d2d54502"
+    }
+  ],
+  "energy_source_intake": {
+    "path": "knowledge/research_hub_20261016/native_response_optimization_v001/energy_source_intake_v001.json",
+    "bytes": 38909,
+    "sha256": "930989f75cd7976eeefdaa707bda4b20b3ccab113b3e769e8a252e07495cfef5"
+  },
+  "v002_source_intake": {
+    "path": "knowledge/research_hub_20261016/native_response_optimization_v001/energy_ownfit_qualifier_source_intake_v002.json",
+    "bytes": 3015,
+    "sha256": "45f5bfa063c7e0bc652c1f1edc54f6ec8805d19ff1110e067cb1a687cb5acc9e"
+  },
+  "v002_draft": {
+    "path": "work/research_hub_20261016/hub026_energy_ownfit_plan_DRAFT_v002.json",
+    "bytes": 96671,
+    "sha256": "74221fa95596adc62171e50358857e2fa8e0feb7c1bd67dd33c2b40403f4d3ca"
+  },
+  "critical_new_pins": [
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/energy_ownfit_qualifier_source_intake_v001.json",
+      "bytes": 5918,
+      "sha256": "9a3acc7e3ad607bda2db0960f88f704f38addef580b9aeed46757e6eff6f91dc"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/energy_ownfit_qualifier_source_intake_v002.json",
+      "bytes": 3015,
+      "sha256": "45f5bfa063c7e0bc652c1f1edc54f6ec8805d19ff1110e067cb1a687cb5acc9e"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/energy_ownfit_runtime_dependency_audit_v001.json",
+      "bytes": 68894,
+      "sha256": "08cff2cb13596094e474604b7301b2595e9d3475429fe3bcca54e4e5eaf99911"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/energy_ownfit_runtime_binding_review_v002.json",
+      "bytes": 10194,
+      "sha256": "ab3ee471a41c89cdc14e5d23e499a39e720c01a3f0d6271245c131e4532e0974"
+    },
+    {
+      "path": "protocols/NATIVE_ENERGY_OWNFIT_LOCAL_QUALIFICATION_20261022_v001.json",
+      "bytes": 79200,
+      "sha256": "59cb97afac59f8546eb92a519bc422f8c7e969312f7a31e58bb656fc59cba173"
+    },
+    {
+      "path": "manifests/native_energy_ownfit_local_qualification_20261022_release_v001.json",
+      "bytes": 1691,
+      "sha256": "485b55d272c88e945c35d7b0e4ffa2770e82da80512b9c2ecc88a255d35a03a7"
+    },
+    {
+      "path": "manifests/native_energy_ownfit_local_qualification_20261022_invocation_v001.json",
+      "bytes": 2053,
+      "sha256": "6a5ab110c4e356fea289b40765edb4059bf013421564ca77a62009d3bcbc012b"
+    },
+    {
+      "path": "manifests/native_energy_ownfit_local_qualification_20261022_result_v001.json",
+      "bytes": 3962,
+      "sha256": "39fc5b4209ebcdbe6b21d3bca719cb0da9004fe62d4f7d1446b5f7fafb1a3c53"
+    },
+    {
+      "path": "work/research_hub_20261016/hub026_energy_ownfit_plan_DRAFT_v002.json",
+      "bytes": 96671,
+      "sha256": "74221fa95596adc62171e50358857e2fa8e0feb7c1bd67dd33c2b40403f4d3ca"
+    },
+    {
+      "path": "work/research_hub_20261016/hub026_runtime_path_discriminator_v001.json",
+      "bytes": 2416,
+      "sha256": "42dd455836247c6f52836d8d17dbaeb973ffbb1687e55f59ef57fa1fde35ee3a"
+    },
+    {
+      "path": "work/research_hub_20261016/hub026_runtime_binding_contract_v002.json",
+      "bytes": 3857,
+      "sha256": "d3fc03448e69402b32482427585ea1e07780da3f766c90ebc53d96ab7d3279f8"
+    },
+    {
+      "path": "tools/research_hub_20261016/profile_energy_ownfit_local_v001.py",
+      "bytes": 47769,
+      "sha256": "e9b37b93fe89ba4ef24ef93ff54d371933d187c235ca2c3045ad1b18022b6a4e"
+    },
+    {
+      "path": "tools/research_hub_20261016/supervise_energy_ownfit_local_v001.py",
+      "bytes": 29019,
+      "sha256": "af515cab2e87eed593978510736b16ecf0b145bf5f4bcdaaf8b1269a245b3a8e"
+    },
+    {
+      "path": "tools/research_hub_20261016/profile_energy_ownfit_local_v002.py",
+      "bytes": 52550,
+      "sha256": "d61b34f40a357e0758f41749aad57781c849a1d167ea8e48e42fe789e5f67bef"
+    },
+    {
+      "path": "tools/research_hub_20261016/supervise_energy_ownfit_local_v002.py",
+      "bytes": 29019,
+      "sha256": "e99864eb97a47633983e82b320baecc66722ccce2601f162f4f3c3e6aa57b2d7"
+    },
+    {
+      "path": "tests/research_hub_20261016/energy_ownfit_qualifier_v001/pure_cli_boundary_v001.py",
+      "bytes": 3440,
+      "sha256": "cb13a6ea97b941a8bdbd72eaaba7034021ca820f448ce6f71b65ca8d068b5a66"
+    },
+    {
+      "path": "tests/research_hub_20261016/energy_ownfit_qualifier_v001/boundary_contracts_v001.py",
+      "bytes": 6311,
+      "sha256": "36fdb5b7f5bee2376b45462c8e3d59967e0ea47dfe35ff0c595b9cc977061677"
+    },
+    {
+      "path": "coordination/research_hub_20261016/NATIVE_ENERGY_OWNFIT_QUALIFIER_v001.md",
+      "bytes": 3558,
+      "sha256": "d6469c94cc25da9765fd2a9c616e34e41b8e44319520bcb3ea7d0dc35e1bca60"
+    },
+    {
+      "path": "work/research_hub_20261016/private_sync_hub026_v001.json",
+      "bytes": 11567,
+      "sha256": "3aeeb0e5244e063f512a7ea89961a6e3ed45b66e4bb3926114674f2d2cfa8ff6"
+    },
+    {
+      "path": "work/research_hub_20261016/private_sync_hub026_v002.json",
+      "bytes": 4920,
+      "sha256": "7e157f4be91507ffba4442609e3f597e6bde6b5848a3e884c877bf19723a1723"
+    },
+    {
+      "path": "work/research_hub_20261016/private_sync_hub026_card_recovery_v001.json",
+      "bytes": 4338,
+      "sha256": "5e961d51b68b79a5fd9e44d289047dc31cac56411d6f41994be83af1ba936da5"
+    },
+    {
+      "path": "work/research_hub_20261016/private_sync_hub026_runtime_v002.json",
+      "bytes": 6483,
+      "sha256": "583fd10c165a3251b4dbdd7b657cf62b83cef9ceea26aaffe92445a66a1d367f"
+    },
+    {
+      "path": "work/research_hub_20261016/hub026_continuation_pin_audit_v001.json",
+      "bytes": 786400,
+      "sha256": "17adcdbffd02ff815aca1743aa405da3d6cc6d9c1d8d48ab777a12d120955cb1"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/reanchor_hub026_code_resources_v001.json",
+      "bytes": 40555,
+      "sha256": "7014f376d8f5155ed0d1860e23e6d5a0306538670c2dd3819da78b61d9f27cec"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/reanchor_hub026_math_literature_v001.json",
+      "bytes": 32234,
+      "sha256": "fc01fffd5a770ab0786dfd69120d644d39ea2e094ff49d0d900107457c2f87fd"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/reanchor_hub026_data_outputs_v001.json",
+      "bytes": 35116,
+      "sha256": "7f8ea9c09f7bdf6a2b35e7ff52e5541efabf3b8e7c0b1fb6b838211b090c607d"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/project_reanchor_hub026_v001.md",
+      "bytes": 9504,
+      "sha256": "f366ab82cda186adc6a781c6a3b6729de2bbac5f51fe71865546490060ec594b"
+    },
+    {
+      "path": "work/research_hub_20261016/energy_ownfit_local_qualification_v001/run01/child_phase_01.json",
+      "bytes": 565,
+      "sha256": "6faaf6285bdb3c17a3aeb029f49f783a72f175e860e701bd4aee1caa97671b2b"
+    },
+    {
+      "path": "work/research_hub_20261016/energy_ownfit_local_qualification_v001/run01/child_progress.json",
+      "bytes": 1518,
+      "sha256": "4ce745098a45a2432af17f80d4321cdfa80c6ba0b3ab48d69785c91ead497e7c"
+    },
+    {
+      "path": "work/research_hub_20261016/energy_ownfit_local_qualification_v001/run01/FAILED.json",
+      "bytes": 2207,
+      "sha256": "449de625ae8cb39fb8be49f56469ca0328d6895232558932de137f988201e508"
+    },
+    {
+      "path": "work/research_hub_20261016/energy_ownfit_local_qualification_v001/run01/supervisor_launch.json",
+      "bytes": 1466,
+      "sha256": "52d25e10b984a128bfa4f9c32f0b7bf76a0535315645a751e9926313a58c3189"
+    },
+    {
+      "path": "work/research_hub_20261016/energy_ownfit_local_qualification_v001/run01/supervisor_progress.json",
+      "bytes": 2585,
+      "sha256": "64c85acd20c68c5737be21d7c8655b95984db3a352e100672d5ded54a7fba7ff"
+    },
+    {
+      "path": "work/research_hub_20261016/energy_ownfit_local_qualification_v001/run01/supervisor_terminal.json",
+      "bytes": 8298,
+      "sha256": "8819b947d7b836587f510ac8bf49a3a64d62c963b2e42be5485d8cdacc2a51a6"
+    },
+    {
+      "path": "work/research_hub_20261016/energy_ownfit_local_qualification_v001/run01/supervisor_terminal.stderr.txt",
+      "bytes": 1578,
+      "sha256": "3f63bc0fee0cca4727acb51689fa545c84cd65760ca70f600228b5fdbf289791"
+    },
+    {
+      "path": "work/research_hub_20261016/energy_ownfit_local_qualification_v001/run01/supervisor_terminal.stdout.txt",
+      "bytes": 427,
+      "sha256": "333a9768a90eae2eb88eba7c765c1bca34903ff7812385957f5106a1d81dc8c7"
+    }
+  ],
+  "independent_saved_pin_audit": {
+    "path": "work/research_hub_20261016/hub026_continuation_pin_audit_v001.json",
+    "bytes": 786400,
+    "sha256": "17adcdbffd02ff815aca1743aa405da3d6cc6d9c1d8d48ab777a12d120955cb1"
+  },
+  "latest_private_sync": {
+    "path": "work/research_hub_20261016/private_sync_hub026_runtime_v002.json",
+    "bytes": 6483,
+    "sha256": "583fd10c165a3251b4dbdd7b657cf62b83cef9ceea26aaffe92445a66a1d367f"
+  },
+  "git_head": "1ec84af489a33a2c9d3a64d601087a9c08223d8f",
+  "git_tree": "673c5d56c27619a9c0c26751090cbb3280c14e1b",
+  "git_status_at_start": "",
+  "staged_paths": [],
+  "backup": "work/research_hub_20261016/hub026_pre_D324",
+  "mandatory_recovery_read": {
+    "mandate": "FULL160lines",
+    "plan": "FULLcurrent13.35 boundedsegments withtruncatedpiecesrecovered",
+    "principles": "FULL",
+    "state_handoff": "currentD323plusclosedv001andexactv002pending",
+    "latest_decisions": "D318-D323",
+    "livegit": true
+  },
+  "all_helpers_permanent_ALLSTOP": true,
+  "scientific_jobs_pending": [],
+  "environment_job_pending": false,
+  "server": "OFFLINE_NO_PROBES_CONNECTIONS_CREDENTIALS",
+  "mainline_selected": false,
+  "next_actions": [
+    "READ_ONLY startup: fully recover USER_RESEARCH_PROMPT and current PLAN separately, principles, STATE/HANDOFF/latest decisions/live Git and checkpoint. Verify critical/source39/796authorityoccurrences/20historicalactualpins; write ONLY work/research_hub_20261016/hub026_child_readonly_READY.json with exclusive creation, or exclusive own-chat outputs if runtime denies repo writes and transparently report exact path/bytes/SHA. No source/index/Git/compute until final actual-ID ACK.",
+    "After final parent ACK reverify final10canonical, manifest, immutable READY and soleowner. Root26/review25/next30 and app16/review15/next20 are NOT due for a new fullstack review. D318 completed review remains valid. All old workers stay stopped. Sole repo/PLAN/user-owned finalmainline persist.",
+    "Freeze NEW prospective qualifier v002 from work/research_hub_20261016/hub026_energy_ownfit_plan_DRAFT_v002.json. Update source_commit to accepted1ec84af489a33a2c9d3a64d601087a9c08223d8f, add final source_intake v002 pin, release UTC/status and exact NEW protocol/output. Do not mutate the draft until after ownership ACK; oldv001 source/card/output/result frozen forever. Purevalidate final metadata without Sciimports/payload/write before actual invocation; preserve29dependency/347runtime source identities.",
+    "Create NEW release/invocation manifest for v002, count1, before ONE actual supervisor call. Explicit C:/Users/fsy/AppData/Local/Programs/Python/Python312/python.exe -s -B -X utf8 tools/research_hub_20261016/supervise_energy_ownfit_local_v002.py --repo ROOT --plan NEW_ABSOLUTE_v002_CARD --output NEW_ABSOLUTE_v002_RUN01. Do not use default python (Inkscape), precreate actualoutput, retryv001 or runv002 unchanged twice. No extra scientific imports/CUDA probes/tests while actual job runs.",
+    "Keep1200s common deadline, aggregate supervisor+ownedchild RSS3758096384B, CUDAallocated+reserved4294967296B, output8589934592B, original maxops/opaque/energyextra. Same originalB1/C1/D1 B+A1 C/heldempty,1129supports/128B-onlygenes/K2D4C3m8, seed41/rates/solver/inventory and warm/axis/atlas/Uinit/joint1each. All early fitting counts if later admission fails. Genuine NEW B+Cbank/output; convertedassay ancestors reused read-only with actual-task raw/member hash costs; preserveNaN/False missingrows.",
+    "Follow SAME NEW ownedprocess/controller to terminal, no oldPID polling/retry/cap/source/card rescue. Strict own public fit/own outer save/drop all fit references/preflight/load both layers/A1H-only fullcontext and fullprediction before8genesubset; alpha0 baselinebranch honest. ZeroheldRNA/callback/efficacyscore. Saved-only terminal/resource/source/ledger checks; retain failures/partialwork/UNKNOWNs. ActualABI/CUDA/fullfit success remainsUNKNOWN until observed.",
+    "If actual resource qualification succeeds, use actual evidence to advance coherent grouped-validation readiness under continuousD285; success is resource feasibility only. If fails, diagnose concrete implementation/runtime/learning limit, preserve failure and construct a substantively justified NEW change; never relabel unchangedretry. ServerOFFLINE/no probes/connections/credentials; no concrete rented-server need yet established. Final scientific mainline stays user-owned; no additional ordinary humanstagegate."
+  ],
+  "root_review_count": 26,
+  "root_last_review": 25,
+  "root_next_review": 30,
+  "app_count_before_creation": 15,
+  "app_last_review": 15,
+  "app_next_review": 20,
+  "fullstack_review_due": false,
+  "model_policy": {
+    "path": "knowledge/model_policy.json",
+    "bytes": 2673,
+    "sha256": "620ee0edb3006327fb916562013f61ea3e352e1659b40d94ffea25f33fec9d56"
+  }
+}

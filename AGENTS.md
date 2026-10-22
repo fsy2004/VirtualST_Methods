@@ -23,7 +23,7 @@ packets; distinguish the effective predictive response operator from identified
 causal biology. Keep native observed counts, H-only deployment and GROUPED real
 validation, with ordinary authorized progress and final mainline user-owned.
 
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a161c3-797e-7403-b26d-43a0760277ec under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a1624d-3b1f-7f30-83d3-05dd476c6f40 under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
 
 ## Conversation creation review / D246
 

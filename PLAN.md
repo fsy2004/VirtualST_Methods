@@ -1,8 +1,8 @@
 # VirtualST research plan
 
-Version13.35 / 2026-10-22 / D323 v002 explicit runtime binding source accepted. D211 whole-project reanchor retained.
+Version13.38 / 2026-10-22 / D326 saved child work and strict supervisor failure; D327 monitor repair. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
-Current hub V026 01a161c3-797e-7403-b26d-43a0760277ec; predecessorV025 ALLshared/index/Git/server/source activity STOPPED.
+Current hub V027 01a1624d-3b1f-7f30-83d3-05dd476c6f40; predecessorV026 ALLshared/index/Git/server/source activity STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English project records. Routine gpt-6.1-sol/ultra;
 key innovation only gpt-6-astra/ultra; no fallback/runtime attestation.
@@ -54,6 +54,34 @@ Do not rescue old candidates with more steps/rank/data/caps or rewrite old outco
 Correct a concrete issue in a NEW version and charge all fitting work.
 
 ## L2 — Active D253 algorithm/paradigm rebuild
+
+### D326-D327 current: saved resource work, monitor race repaired separately
+
+D326 / 2026-10-22T07:15:58.793463+00:00: exact ONE resource-only v002 carda71fc403 child COMPLETE1097.156s/exit0,13phase returns,onepublic predictor/ownouter pairedtensor+energyproof1each/dropGC/two-layerload/A1H-only348supports128fullgenes->8subset. Optimizer3attempt3commit/0recordedrollback,axis1/atlas1. alpha0 baselinebranch selected; NO new-H residualsolve and no efficacy/heldRNA/truthcallback. Supervisor rawFAIL/commandexit1/1098.437s because boundchild exited between alive() and children(), raising NoSuchProcess; terminaladmissionfalse, strict overallqualificationNOTPASS. SampledownedtreeRSS2278006784B,independentchildRSS2303447040B,CUDAallocated549312512B/reserved627048448B,disk1879101730B; samplesnottruepeak,opaque/physicaldiskUNKNOWN. Source39/card/v002executors unchanged; all output frozen/no retry. Independent audit51/52 hadone descriptor-versus-scalar checkererror; ROOT actual properinner.state_specs comparisons plusS/W MATCH; immutableaudit andexactprecloseinvocationsnapshot retained. No model/payload replay. No process remains/serverOFFLINE/finalmainlineuser-owned.
+
+D327 / 2026-10-22T07:15:58.793463+00:00: NEWv003 monitor-only source fixes only psutil.NoSuchProcess around boundchild descendantenumeration, retaining create-time/ancestry/othererror/caps/commondeadline. Allprofilefunctionbodies andother supervisornestedbodies EXACTunchanged; only discoverbody plusschema/pathversionconstants changed. Deterministic actualbody7contracts:oldv2RED6PASS1ERROR,NEWv3GREEN7PASS;2pureCLI PASS,0scientificimports/payload/model/GPU/fit. Sourceintake33fc3519 accepted narrowly; NEWdraft97184B/06cb42eef5db44ff8bc832cc27595160f52c5eb15c72f49c8f23d35af268e8e1 is NOTreleased/notinvoked; no rerun to repair terminal logging. Existing child work is savedresourceevidence, originalsupervisorFAIL retained, nonzeroHdeploymentefficacyUNKNOWN. Next coherent grouped-comparison source/information/resource integration undercontinuousD285 before any NEW finite scientificcard; do not resumeclosedcards. Root26/review25/next30,app16/review15/next20,no due review;allhelpersPERMANENT_ALLSTOP.
+
+Result: manifests/native_energy_ownfit_local_qualification_20261022_result_v002.json
+Source intake: knowledge/research_hub_20261016/native_response_optimization_v001/energy_ownfit_supervisor_exit_race_source_intake_v003.json
+
+Earlier dated labels below are historical.
+
+### D325 current: NEW v002 exact local resource freeze
+
+D325 / 2026-10-22T06:43:32.241975+00:00: V027 finalACK accepted after finalmanifest/10canonical/immutableREADY/soleowner MATCH. NEW qualifier v002 card a71fc4032e94ddf1a0c51bfc6c0b3ac6c513e1d19add7695875a40dea7462a49 prospectively frozen/released for exactly ONE LOCAL resource-only supervisor call; invocation reserved, not launched at this record. Only source_commit/sourceintake/status/releaseUTC changed from pinned draft; all model/data/rates/seed/solver/caps identical. FinalpureCLI PASS2.594s,zero scientificimports/dataweights/GPU/fit/output. Source39+5external+347runtime/29dependencies bound. Common1200s/RSS3758096384B/GPUallocated+reserved4294967296B/output8589934592B; full1129originalB+C supports/128Bgenes/K2D4C3m8/warm-axis-atlas-Uinit-joint1each. GenuineNEWbank/output,strictownouter/drop/load/A1H-onlysubset,zeroheldRNA/callback/score; alpha0 honest. All old helpers/outputs stopped/frozen,serverOFFLINE/no probes/credentials. D318review retained/root26app16 not due. Final scientificmainline user-owned; actualruntime/ABI/CUDA/fullfit UNKNOWN.
+
+Card: protocols/NATIVE_ENERGY_OWNFIT_LOCAL_QUALIFICATION_20261022_v002.json
+Invocation: manifests/native_energy_ownfit_local_qualification_20261022_invocation_v002.json
+
+Earlier dated labels below are historical.
+
+### D324 current: actual V026 continuation, v002 freeze pending
+
+D324 / 2026-10-22T06:28:37.147265+00:00: actual V026 automatic compaction observed. All scientific/source/runtime-review writers PERMANENT_ALLSTOP; one disjoint saved-source pin auditor also STOPPED before checkpoint. No science/environment/Git sync job remains. Accepted qualifier v002 explicitly binds29existing dependencies while automatic user-site remains disabled; no .pth/install/fallback. Source1ec84af/tree673c5d56 PRIVATE exact15rawfiles verified. Scientificsource39 and796frozen authorityoccurrences+20historicalactualpins MATCH. v001 qualifier CLOSED beforefit at3.047s missingtyping_extensions, sampledownedtreeRSS56107008B; zero data/weights/CUDA/model/fit/heldRNA/score. v001source/card/output immutable/no retry. v002source accepted, draft only/not released/not invoked; ABI/CUDA/ownfit successUNKNOWN. SAME scientificmodel/data/rates/seed/solver/caps; next NEW prospectivev002freeze then ONE LOCAL resource-only ownfit. Root26/review25/next30, app15beforechild->16/review15/next20; no new fullstackreview due. D318 review retained. ONE V027 via manifests/continuation_20261022_hub_v026.json; childREAD_ONLY until immutableREADY/finalactual-ID ACK. ServerOFFLINE/no probes/credentials; old7200sactualv002 foreverclosed/3exports/57attempt56commit1rollback/0held/no score/no retry/no oldPIDpoll. Finalmainline user-owned; continuousD285 authority retained.
+
+Checkpoint: knowledge/research_hub_20261016/native_response_optimization_v001/compaction_checkpoint_hub026.json
+
+Earlier dated labels below are historical.
 
 ### D323 current: v002 explicit dependency binding accepted
 
@@ -1039,3 +1067,8 @@ D313 FINAL ACTUAL-ID REGISTRATION / 2026-10-21T14:31:02.774733+00:00: READY sole
 ## D317 final sole-owner registration
 
 D317 FINAL ACTUAL-ID REGISTRATION / 2026-10-22T04:36:32.717318+00:00: READY sole hub V026 01a161c3-797e-7403-b26d-43a0760277ec; predecessor V025 01a15ed2-39fb-7cd1-a890-cdd92261b90b permanently ALL shared/index/Git/server/source activity STOPPED after this registration. Exact child READY independently pinned;150critical,8unchanged preparationcanonical+2creationpins and796frozen authority ENTRIES+20historical actualsource/runtime MATCH. D316 energy31PASS+1hostskip across32distinct with21same-sourcePASS reuse+11focused, not final32suite; sourceclosure39. Two confirmed invented publicfits/ownouter/newH, min9attempt7commit2rollback; original interrupted totalwork/elapsed/RSSUNKNOWN. Production5byte-identical, only testcap repair. All source/math/review/readiness helpers PERMANENT_ALLSTOP; no compute/card/realenergyfit. Oldactualv002 CLOSED7200.015s/3exports/57attempt56commit1rollback/0held/no score/no retry/no oldPIDpoll. Sidebar59/membertrue. Root25/review20/next25 and APP15/review10/next15 BOTH DUE: successor completes ONE combined actual-source full-stack review after ACK BEFORE new science/direction release, then prepares exact NEW finite LOCAL resource-only qualification under continuingD285. NEW B+Cbank/output avoids oldcachewrites; all fitting counted, realtensoradmission follows earlyfit, budgets/source/runtime need prospectivefreeze. ServerOFFLINE/no probes/credentials; finalmainline user-owned. HEADeaf227df300862e6c6d1c40146f2123d5634f269; D315-D317source/math/canonical UNCOMMITTED and newenergyrawblob/privatecheckpoint pending. No scientific source/data/threshold/card/result changes in this final administrative transfer.
+
+
+## D324 final sole-owner registration
+
+D324 FINAL ACTUAL-ID REGISTRATION / 2026-10-22T06:39:57.937676+00:00: immutable READY verified; sole hub V027 01a1624d-3b1f-7f30-83d3-05dd476c6f40. Predecessor V026 01a161c3-797e-7403-b26d-43a0760277ec permanently ALL shared/source/canonical/index/Git/server writes STOPPED after this registration. Verified186critical,8unchanged preparationcanonical+2creationpins,39scienceclosure,14groups796authorityoccurrences and20historicalactualpins. Scientificsource39 and bothqualifier versions unchanged; v001 CLOSED prefit runtimeimportfailure/zero scientificfit/heldRNA/score, preserved forever/no retry. NEWv002 source accepted29existingdependencybinding/347runtimepins; draft only, no cardrelease/invocation, ABI/CUDA/fullfitUNKNOWN. Exact1ec84af/tree673c5d56 private15rawfiles verified; currentD324administrativemetadataUNCOMMITTED/indexempty. Next after explicitACK: verify final10canonical/manifest/READY/soleowner, freeze NEWv002card from pinned draft updating inheritedsource_commit to1ec andsourceintakev2, then ONE finite LOCAL resource-only ownfit under continuousD285; unchanged data/model/rates/seed/solver/caps1200s/RSS3.5GiB/GPU4GiB/output8GiB. Follow SAME newownedjob toterminal/saved-only resources; no efficacy score/serverprobe/oldPIDpoll/retry. All source/runtime/review/audit helpers PERMANENT_ALLSTOP. METHODV015/LITV004 stay stopped. Sidebar60/membertrue; root26/review25/next30,APP16/review15/next20, no due fullstackreview;D318 retained. Old7200sactualv002 permanentlyCLOSED/3exports/57attempt56commit1rollback/0held/no score. ServerOFFLINE/no credentials; no concrete serverneed established; finalscientificmainline user-owned. No scientific source/config/card/data/result change in this administrative transfer.

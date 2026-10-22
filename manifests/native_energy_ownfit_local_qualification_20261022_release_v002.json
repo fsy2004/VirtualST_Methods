@@ -1,0 +1,54 @@
+{
+  "schema": "virtualst.energy_ownfit.local_qualification.release.v002",
+  "decision": "D325",
+  "released_utc": "2026-10-22T06:43:32.241975+00:00",
+  "status": "RELEASED_EXACTLY_ONE_NEW_LOCAL_RESOURCE_ONLY_SUPERVISOR_CALL",
+  "card": {
+    "path": "protocols/NATIVE_ENERGY_OWNFIT_LOCAL_QUALIFICATION_20261022_v002.json",
+    "bytes": 97017,
+    "sha256": "a71fc4032e94ddf1a0c51bfc6c0b3ac6c513e1d19add7695875a40dea7462a49"
+  },
+  "source_commit": "1ec84af489a33a2c9d3a64d601087a9c08223d8f",
+  "source_intake": {
+    "path": "knowledge/research_hub_20261016/native_response_optimization_v001/energy_ownfit_qualifier_source_intake_v002.json",
+    "bytes": 3015,
+    "sha256": "45f5bfa063c7e0bc652c1f1edc54f6ec8805d19ff1110e067cb1a687cb5acc9e"
+  },
+  "execution_scripts": [
+    {
+      "path": "tools/research_hub_20261016/profile_energy_ownfit_local_v002.py",
+      "bytes": 52550,
+      "sha256": "d61b34f40a357e0758f41749aad57781c849a1d167ea8e48e42fe789e5f67bef"
+    },
+    {
+      "path": "tools/research_hub_20261016/supervise_energy_ownfit_local_v002.py",
+      "bytes": 29019,
+      "sha256": "e99864eb97a47633983e82b320baecc66722ccce2601f162f4f3c3e6aa57b2d7"
+    }
+  ],
+  "B_case_ids": [
+    "B1",
+    "C1",
+    "D1"
+  ],
+  "C_case_ids": [
+    "A1"
+  ],
+  "held_case_ids": [],
+  "original_supports": 1129,
+  "resource_limits": {
+    "total_seconds": 1200,
+    "max_process_RSS_bytes": 3758096384,
+    "max_gpu_allocator_bytes": 4294967296,
+    "max_output_bytes": 8589934592
+  },
+  "new_output": "work/research_hub_20261016/energy_ownfit_local_qualification_v002/run01",
+  "expected_ownfit_entries": 1,
+  "all_warm_axis_atlas_Uinit_joint_are_fitting": true,
+  "heldRNA_callbacks_score": 0,
+  "no_retry": true,
+  "no_fallback": true,
+  "server": "OFFLINE_NO_PROBES_CONNECTIONS_CREDENTIALS",
+  "final_mainline_selected": false,
+  "authority": "Continuing direct-userD285/D186; D324 finalactualID ACK verified; D323 accepted v002source; no new ordinary stagegate"
+}

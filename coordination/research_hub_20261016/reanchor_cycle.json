@@ -3,7 +3,7 @@
   "scope": "central_hub_lineage_project_level; worker-role recoveries remain separate",
   "direct_user_instruction_date": "2026-10-17",
   "cadence_observed_compactions": 5,
-  "observed_event_count": 25,
+  "observed_event_count": 26,
   "observed_events": [
     {
       "event": "HUB_V001_20261017_OBSERVED_AUTOMATIC_COMPACTION",
@@ -149,6 +149,12 @@
       "receipt": "manifests/continuation_20261022_hub_v025.json",
       "recorded_observed_event": true,
       "recorded_utc": "2026-10-22T03:58:28.685212+00:00"
+    },
+    {
+      "event": "HUB_V026_20261022_OBSERVED_AUTOMATIC_COMPACTION",
+      "receipt": "manifests/continuation_20261022_hub_v026.json",
+      "recorded_observed_event": true,
+      "recorded_utc": "2026-10-22T06:28:37.147265+00:00"
     }
   ],
   "current_review": "COMPLETE_ROOT25_APP15_D318",
@@ -212,7 +218,7 @@
     "cadence_confirmed_new_conversations": 5,
     "scope": "All newly created VirtualST app chats across roles after adoption",
     "count_at_adoption": 0,
-    "confirmed_creation_count": 15,
+    "confirmed_creation_count": 16,
     "last_completed_review_creation_count": 15,
     "next_due_creation_count": 20,
     "creations": [
@@ -365,6 +371,16 @@
         "creation_confirmed_utc": "2026-10-22T03:59:42.753846+00:00",
         "actual_tool_result_confirmed": true,
         "title": "VirtualST 项目中枢 V026：完整方法整合与本地资源资格"
+      },
+      {
+        "creation_number": 16,
+        "thread_id": "01a1624d-3b1f-7f30-83d3-05dd476c6f40",
+        "host": "local",
+        "role": "CENTRAL_HUB_V027",
+        "event": "HUB_V026_20261022_OBSERVED_AUTOMATIC_COMPACTION",
+        "creation_confirmed_utc": "2026-10-22T06:30:36.457050+00:00",
+        "actual_tool_result_confirmed": true,
+        "title": "VirtualST 项目中枢 V027：原生能量模型资源验证"
       }
     ],
     "historical_total_before_adoption": "UNKNOWN_NOT_BACKFILLED_FROM_SIDEBAR",

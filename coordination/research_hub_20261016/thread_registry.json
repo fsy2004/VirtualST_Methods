@@ -278,7 +278,7 @@
   "created_utc": "2026-10-16T23:32:04.345168+08:00",
   "user_authority_thread": "01a144e4-c50e-7713-8be6-eea9fd8787db",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "D323_V002_EXPLICIT_RUNTIME_BINDING_SOURCE_ACCEPTED_NEW_FREEZE_PENDING",
+  "coordination_status": "D327_NO_JOB_V002_CHILD_COMPLETE_SUPERVISORFAIL_NEW_MONITOR_SOURCE_ACCEPTED",
   "launching_thread": "01a144e4-c50e-7713-8be6-eea9fd8787db",
   "method_worker": {
     "thread_id": "01a14d5b-d9f9-77d1-b009-1565ef7d96b0",
@@ -535,24 +535,24 @@
     }
   },
   "central_hub": {
-    "thread_id": "01a161c3-797e-7403-b26d-43a0760277ec",
+    "thread_id": "01a1624d-3b1f-7f30-83d3-05dd476c6f40",
     "host": "local",
     "scope_spec": "coordination/research_hub_20261016/HUB_BOOTSTRAP.md",
-    "canonical_ownership": "SOLE_CANONICAL_OWNER_V026_AFTER_D317_ACK",
-    "title": "VirtualST 项目中枢 V026：完整方法整合与本地资源资格",
-    "status": "SOLE_ACTIVE_CANONICAL_OWNER_V026",
-    "accepted_utc": "2026-10-22T04:36:32.717318+00:00",
+    "canonical_ownership": "SOLE_CANONICAL_OWNER_V027_AFTER_D324_ACK",
+    "title": "VirtualST 项目中枢 V027：原生能量模型资源验证",
+    "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_FINAL_IDENTITY_ACK",
+    "accepted_utc": "2026-10-22T06:39:57.937676+00:00",
     "decision": "D181",
-    "latest_decision": "D323",
-    "continuation_receipt": "manifests/continuation_20261022_hub_v025.json",
-    "predecessor_thread_id": "01a15ed2-39fb-7cd1-a890-cdd92261b90b",
+    "latest_decision": "D327",
+    "continuation_receipt": "manifests/continuation_20261022_hub_v026.json",
+    "predecessor_thread_id": "01a161c3-797e-7403-b26d-43a0760277ec",
     "predecessor_canonical_writes": "ALL_SHARED_INDEX_GIT_SERVER_SOURCE_STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
     "actual_run_ownership": {
       "release": "manifests/query_pilot_development_20261017_release_v001.json",
       "output_dir": "work/method_construction_20261016/query_pilot_v001/actual_run01",
       "status": "NUMERICAL_COMPLETE_INDEPENDENTLY_VERIFIED_CLI_EXIT1_PRESERVED"
     },
-    "registered_utc": "2026-10-22T04:36:32.717318+00:00",
+    "registered_utc": "2026-10-22T06:39:57.937676+00:00",
     "actual_sampling_run_ownership": {
       "release": "manifests/query_sampling_development_20261017_release_v001.json",
       "config_sha256": "4ba3ed3265a68d712552d1b531e5e303edd7c4561b33dda8668bc05645fa6263",
@@ -774,15 +774,15 @@
       "status": "FROZEN34PINS_SOURCE_CONTRACT_ACCEPTED"
     }
   ],
-  "last_hub_reconciled_utc": "2026-10-21T14:31:02.774733+00:00",
+  "last_hub_reconciled_utc": "2026-10-22T06:39:57.937676+00:00",
   "latest_private_sync": {
-    "receipt": "work/research_hub_20261016/private_sync_hub025_v001.json",
-    "status": "VERIFIED_OWNED_PRIVATE_REMOTE_EXACT_COMMIT_AND_TREE",
-    "head": "eaf227df300862e6c6d1c40146f2123d5634f269",
-    "tree": "b1f727bea7c5e855581b5cc19ff2eccac736b1b2",
-    "raw_blob_files_verified": 36,
-    "recorded_utc": "2026-10-21T14:58:13.569229+00:00",
-    "scope": "Accepted D314 smalltext/source; active native-energy math excluded"
+    "receipt": "work/research_hub_20261016/private_sync_hub026_runtime_v002.json",
+    "status": "COMPLETE_EXACT_SAME_COMMIT_REMOTE_RAW15_VERIFIED",
+    "head": "1ec84af489a33a2c9d3a64d601087a9c08223d8f",
+    "tree": "673c5d56c27619a9c0c26751090cbb3280c14e1b",
+    "raw_blob_files_verified": 15,
+    "recorded_utc": "2026-10-22T06:17:10.197310+00:00",
+    "scope": "Accepted v002 runtime binding source; canonical continuation metadata afterward uncommitted"
   },
   "hub_role_history": [
     {
@@ -1095,6 +1095,15 @@
       "decision": "D317",
       "registered_utc": "2026-10-22T04:36:32.717318+00:00",
       "receipt": "manifests/continuation_20261022_hub_v025.json"
+    },
+    {
+      "thread_id": "01a161c3-797e-7403-b26d-43a0760277ec",
+      "role": "CENTRAL_HUB_V026",
+      "status": "PERMANENT_ALL_SHARED_INDEX_GIT_SERVER_SOURCE_STOPPED",
+      "successor": "01a1624d-3b1f-7f30-83d3-05dd476c6f40",
+      "decision": "D324",
+      "registered_utc": "2026-10-22T06:39:57.937676+00:00",
+      "receipt": "manifests/continuation_20261022_hub_v026.json"
     }
   ],
   "continuing_user_authority_20261017": {
@@ -1118,7 +1127,7 @@
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST 方法研究",
     "kind": "custom_sidebar_section",
-    "verified_items": 59,
+    "verified_items": 60,
     "saved_local_project_registered": false,
     "literature_v002_membership_verified": true,
     "hub_v003_membership_verified": true,
@@ -1132,9 +1141,9 @@
     "method_v012_membership_verified": true,
     "hub_v008_membership_verified": true,
     "hub_v009_membership_verified": true,
-    "item_count": 59,
+    "item_count": 60,
     "child_membership_verified": true,
-    "checked_utc": "2026-10-22T04:00:45.588364+00:00",
+    "checked_utc": "2026-10-22T06:30:36.457050+00:00",
     "hub_v016_membership_verified": true,
     "hub_v018_membership_verified": true,
     "hub_v019_membership_verified": true,
@@ -1144,7 +1153,8 @@
     "hub_v023_membership_verified": true,
     "hub_v024_membership_verified": true,
     "hub_v025_membership_verified": true,
-    "hub_v026_membership_verified": true
+    "hub_v026_membership_verified": true,
+    "hub_v027_membership_verified": true
   },
   "literature_role_history": [
     {
@@ -1825,23 +1835,23 @@
   },
   "pending_hub_continuation": {
     "status": "TRANSFERRED_PREDECESSOR_FROZEN",
-    "event": "HUB_V025_20261022_OBSERVED_AUTOMATIC_COMPACTION",
-    "receipt": "manifests/continuation_20261022_hub_v025.json",
-    "predecessor_thread_id": "01a15ed2-39fb-7cd1-a890-cdd92261b90b",
-    "child_thread_id": "01a161c3-797e-7403-b26d-43a0760277ec",
+    "event": "HUB_V026_20261022_OBSERVED_AUTOMATIC_COMPACTION",
+    "receipt": "manifests/continuation_20261022_hub_v026.json",
+    "predecessor_thread_id": "01a161c3-797e-7403-b26d-43a0760277ec",
+    "child_thread_id": "01a1624d-3b1f-7f30-83d3-05dd476c6f40",
     "root_create_calls": 1,
     "all_source_helpers_stopped": true,
-    "joint_project_review_due_after_ack": true,
-    "creation_confirmed_utc": "2026-10-22T03:59:42.753846+00:00",
-    "D246_creation_count_after": 15,
-    "sidebar_items_verified": 59,
+    "joint_project_review_due_after_ack": false,
+    "creation_confirmed_utc": "2026-10-22T06:30:36.457050+00:00",
+    "D246_creation_count_after": 16,
+    "sidebar_items_verified": 60,
     "sidebar_child_membership_verified": true,
-    "registered_utc": "2026-10-22T04:36:32.717318+00:00",
+    "registered_utc": "2026-10-22T06:39:57.937676+00:00",
     "readonly_ready_received": true,
     "readonly_ready": {
-      "path": "work/research_hub_20261016/hub025_child_readonly_READY.json",
-      "bytes": 76131,
-      "sha256": "268a52c8125ecc3aa222b605b71987d7f3e14f19d6083160212f4eeeb7c18d7c"
+      "path": "work/research_hub_20261016/hub026_child_readonly_READY.json",
+      "bytes": 277013,
+      "sha256": "d37902a137b754e463863128ddd940e7f20bbf7e17611aaa0b2c6bba19bde5d9"
     }
   },
   "method_role_history": [
@@ -4370,5 +4380,78 @@
     "new_actual_card": false,
     "source_intake": "knowledge/research_hub_20261016/native_response_optimization_v001/energy_ownfit_qualifier_source_intake_v002.json",
     "root_source_writes": "STOPPED_BEFORE_PROSPECTIVE_FREEZE"
+  },
+  "hub026_continuation_pin_audit": {
+    "owner": "/root/h26_continuation_pin_audit",
+    "status": "PERMANENT_ALLSTOP",
+    "receipt": "work/research_hub_20261016/hub026_continuation_pin_audit_v001.json"
+  },
+  "hub027_energy_ownfit_v002": {
+    "owner": "01a1624d-3b1f-7f30-83d3-05dd476c6f40",
+    "status": "CLOSED_CHILD_COMPLETE_SUPERVISOR_FAILURE_NO_RETRY",
+    "card": {
+      "path": "protocols/NATIVE_ENERGY_OWNFIT_LOCAL_QUALIFICATION_20261022_v002.json",
+      "bytes": 97017,
+      "sha256": "a71fc4032e94ddf1a0c51bfc6c0b3ac6c513e1d19add7695875a40dea7462a49"
+    },
+    "release": {
+      "path": "manifests/native_energy_ownfit_local_qualification_20261022_release_v002.json",
+      "bytes": 1969,
+      "sha256": "286164f3ff6df02146235d51c099cd0106fc97419e6cfa56d8a63a9c8e88bacc"
+    },
+    "invocation": "manifests/native_energy_ownfit_local_qualification_20261022_invocation_v002.json",
+    "source_commit": "1ec84af489a33a2c9d3a64d601087a9c08223d8f",
+    "source_intake": {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/energy_ownfit_qualifier_source_intake_v002.json",
+      "bytes": 3015,
+      "sha256": "45f5bfa063c7e0bc652c1f1edc54f6ec8805d19ff1110e067cb1a687cb5acc9e"
+    },
+    "server": "OFFLINE",
+    "no_retry": true,
+    "process": null,
+    "result": {
+      "path": "manifests/native_energy_ownfit_local_qualification_20261022_result_v002.json",
+      "bytes": 8882,
+      "sha256": "b8d434c596a8fc3f38554d2fe878d5c58f4250f12e3e0b0b6d6016ea893007ba"
+    },
+    "immutable_saved_audit": {
+      "path": "work/research_hub_20261016/hub027_energy_ownfit_saved_audit_v002.json",
+      "bytes": 51955,
+      "sha256": "5f2e47edd803c15874496c2792b349773e1622939fc6d3d9de02eb94ea133841"
+    },
+    "root_audit_correction": {
+      "path": "work/research_hub_20261016/hub027_energy_ownfit_saved_audit_root_correction_v002.json",
+      "bytes": 1922,
+      "sha256": "4c7ce6575ffa73dc2740fa235935be5451c25e1e555ea7b424946047cc888536"
+    }
+  },
+  "hub027_monitor_exit_race_v003": {
+    "owner": "01a1624d-3b1f-7f30-83d3-05dd476c6f40",
+    "status": "SOURCE_TARGETED_CONTRACTS_ACCEPTED_NO_REAL_RELEASE_OR_INVOCATION",
+    "source_intake": {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/energy_ownfit_supervisor_exit_race_source_intake_v003.json",
+      "bytes": 3641,
+      "sha256": "33fc35194fb6539e57e5e2740d797d3553f8af2f3c3ba368b8e04341c246dc3c"
+    },
+    "new_contracts_PASS": 7,
+    "pure_CLI_PASS": 2,
+    "new_actual_invocations": 0,
+    "all_helpers": "PERMANENT_ALLSTOP",
+    "draft": "work/research_hub_20261016/hub027_energy_ownfit_plan_DRAFT_v003.json"
+  },
+  "hub027_saved_auditor": {
+    "task": "/root/readonly_authority_audit",
+    "requested_model": "gpt-6.1-sol/ultra",
+    "status": "PERMANENT_ALLSTOP",
+    "receipt": {
+      "path": "work/research_hub_20261016/hub027_energy_ownfit_saved_audit_v002.json",
+      "bytes": 51955,
+      "sha256": "5f2e47edd803c15874496c2792b349773e1622939fc6d3d9de02eb94ea133841"
+    },
+    "one_checker_error_corrected_by_root": {
+      "path": "work/research_hub_20261016/hub027_energy_ownfit_saved_audit_root_correction_v002.json",
+      "bytes": 1922,
+      "sha256": "4c7ce6575ffa73dc2740fa235935be5451c25e1e555ea7b424946047cc888536"
+    }
   }
 }

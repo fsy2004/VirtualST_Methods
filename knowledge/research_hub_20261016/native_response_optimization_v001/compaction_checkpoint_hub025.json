@@ -1,0 +1,697 @@
+{
+  "schema": "virtualst.hub025.actual_compaction_checkpoint.v001",
+  "decision": "D317",
+  "recorded_utc": "2026-10-22T03:58:28.685212+00:00",
+  "actual_compaction_observed": true,
+  "event": "HUB_V025_20261022_OBSERVED_AUTOMATIC_COMPACTION",
+  "predecessor_thread": "01a15ed2-39fb-7cd1-a890-cdd92261b90b",
+  "status": "ACCEPTED_ENERGY_SOURCE_ALL_WRITERS_STOPPED_NO_REAL_CARD",
+  "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "energy_source_intake": {
+    "path": "knowledge/research_hub_20261016/native_response_optimization_v001/energy_source_intake_v001.json",
+    "bytes": 38909,
+    "sha256": "930989f75cd7976eeefdaa707bda4b20b3ccab113b3e769e8a252e07495cfef5"
+  },
+  "current_source_closure": [
+    {
+      "bytes": 83,
+      "path": "src/virtualst/__init__.py",
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "bytes": 674,
+      "path": "src/virtualst/native_response_energy_replay_v001/__init__.py",
+      "sha256": "d6824a40f48d62605de1a9355923456fa5d13571e91e042b0d2e261f74764e23"
+    },
+    {
+      "bytes": 43158,
+      "path": "src/virtualst/native_response_energy_replay_v001/backward.py",
+      "sha256": "3faeed3404cc810a4a5727d886d8d34dd887267a6c416f2aaa8c86d0159e6f39"
+    },
+    {
+      "bytes": 519,
+      "path": "src/virtualst/native_response_energy_replay_v001/contracts.py",
+      "sha256": "ba5ae428deae2c9c511d9b496a47445384f78bdba86d202bdfdbce316a9653e4"
+    },
+    {
+      "bytes": 13036,
+      "path": "src/virtualst/native_response_energy_replay_v001/learning.py",
+      "sha256": "69199f425e0fa3d71f7900013664554e5ca36ab04344049db3122a045f80b9ff"
+    },
+    {
+      "bytes": 33417,
+      "path": "src/virtualst/native_response_energy_replay_v001/persistence.py",
+      "sha256": "8fbbe823837e996a69280e246d38d30011ccee7e6fac6bb605a742c6aaaab160"
+    },
+    {
+      "bytes": 133,
+      "path": "src/virtualst/native_response_field_v001/__init__.py",
+      "sha256": "afa4651152c343fb05d0da2865bc355c2a860b18b27dc7fcab0297277e5e61af"
+    },
+    {
+      "bytes": 7178,
+      "path": "src/virtualst/native_response_field_v001/atlas.py",
+      "sha256": "7d21eaec465de476132c8c4a79752305fca2eb26f5e2dae51389bf3a06bf3488"
+    },
+    {
+      "bytes": 2491,
+      "path": "src/virtualst/native_response_field_v001/contracts.py",
+      "sha256": "59d324b0178b40896dc8db600ee5ea71fb7e16e3369885ffdd2e08101c2c240f"
+    },
+    {
+      "bytes": 3424,
+      "path": "src/virtualst/native_response_field_v001/decoder.py",
+      "sha256": "47137124eb0b7e64ae9a3a96474d05821630f2b08c78f3c7828d744ec54ea4e5"
+    },
+    {
+      "bytes": 8875,
+      "path": "src/virtualst/native_response_field_v001/learning.py",
+      "sha256": "7345d68e51dfed2497ef8a19f0411e2abc64d3d9e202b8fa89368798981b1723"
+    },
+    {
+      "bytes": 16625,
+      "path": "src/virtualst/native_response_field_v001/model.py",
+      "sha256": "648fc21580a5275803a797ec6afc4544d1d8e208b908110f025c4eb3bd5acc4f"
+    },
+    {
+      "bytes": 9556,
+      "path": "src/virtualst/native_response_field_v001/operator.py",
+      "sha256": "a8ffa81b2f62dadb0ea56317e23125995c9f821fb877923ec7e7f77892a44c78"
+    },
+    {
+      "bytes": 48031,
+      "path": "src/virtualst/native_response_field_v001/persistence.py",
+      "sha256": "67749ad852fa751f50abf673cd92a6f3a446e740eaa61d32243e0be52b53d589"
+    },
+    {
+      "bytes": 27095,
+      "path": "src/virtualst/native_response_field_v001/teachers.py",
+      "sha256": "4431cb051dc941db0503c14bfa722dc1bd84bc5bc844f12c1c732fdda7be54e9"
+    },
+    {
+      "bytes": 465,
+      "path": "src/virtualst/native_response_metric_v001/__init__.py",
+      "sha256": "860018f91ebe441999f2770854bc5598aee781e304e10b8397c0da76f5e9a514"
+    },
+    {
+      "bytes": 1730,
+      "path": "src/virtualst/native_response_metric_v001/contracts.py",
+      "sha256": "3208e11cc3a420ec8c4b4f8508ece788ef53a71b5d6ecce70cd3d6e55dbb8c95"
+    },
+    {
+      "bytes": 12863,
+      "path": "src/virtualst/native_response_metric_v001/learning.py",
+      "sha256": "54e15b821d23fdb9f5ee84cde40237f95c39b7a772af6471889f90ef7e2d7082"
+    },
+    {
+      "bytes": 48269,
+      "path": "src/virtualst/native_response_metric_v001/metric.py",
+      "sha256": "f88ea7e54876a1a1e93e7609c14bf6eaf4fa30894982d964bf36df25e4e13bfa"
+    },
+    {
+      "bytes": 32267,
+      "path": "src/virtualst/native_response_metric_v001/persistence.py",
+      "sha256": "d4fc0231373a8adf9df10ff579068ebcdcf45ffde0c359811354600398d027e9"
+    },
+    {
+      "bytes": 725,
+      "path": "src/virtualst/native_response_optimized_v001/__init__.py",
+      "sha256": "f2aca8f130535bd0d21c1a0fadf2dc5ffd6a9e824960782e5416cb5e4fe48642"
+    },
+    {
+      "bytes": 20422,
+      "path": "src/virtualst/native_response_optimized_v001/assay_cache.py",
+      "sha256": "49ad0412f23d5b483cf575a06ecef205801904f8b50e3e04085070f342289d36"
+    },
+    {
+      "bytes": 5038,
+      "path": "src/virtualst/native_response_optimized_v001/contracts.py",
+      "sha256": "57030dd4ef2696fda0ea16ea7c3b3634dbf8e04339595cdba1f62782567a5eb3"
+    },
+    {
+      "bytes": 37617,
+      "path": "src/virtualst/native_response_optimized_v001/imaging.py",
+      "sha256": "5bbb9ed18f58bca3feacd5320b4657627fb21758fe85b2bf9ef2b4f55eeb5fff"
+    },
+    {
+      "bytes": 26970,
+      "path": "src/virtualst/native_response_optimized_v001/learning.py",
+      "sha256": "ce43cb807d8fe5db2efc2e9d133660913a319333f300a667cf9340bd7593059a"
+    },
+    {
+      "bytes": 35792,
+      "path": "src/virtualst/native_response_optimized_v001/model.py",
+      "sha256": "48470e7a42b45cb714c6d8ef517d3f66facf94434a59a62bc4631d308b64b442"
+    },
+    {
+      "bytes": 15385,
+      "path": "src/virtualst/native_response_optimized_v001/operator.py",
+      "sha256": "2a303f730c485385938b8d6027b2aff6ee21da1bfa8546d1e824e2633b13971e"
+    },
+    {
+      "bytes": 25410,
+      "path": "src/virtualst/native_response_optimized_v001/persistence.py",
+      "sha256": "d90968944ba79b175ed8411672d2e12cc0eb7df35181b6b24f58013b42522347"
+    },
+    {
+      "bytes": 29610,
+      "path": "src/virtualst/native_response_optimized_v001/preparation.py",
+      "sha256": "7d936e54560a56f7e21235588d348f5e9a5234d77f84307f4c38555a9f936f0f"
+    },
+    {
+      "bytes": 36614,
+      "path": "src/virtualst/native_response_optimized_v001/source.py",
+      "sha256": "5f7528461dc9ca54bd1f5c1234feada0880586032ab822b0360b2996977ae3f0"
+    },
+    {
+      "bytes": 20351,
+      "path": "src/virtualst/native_response_optimized_v001/study.py",
+      "sha256": "f6375dbf5da77f7b0004d898dcaf1dfe358f2efc32886620148fdd7fce061a0d"
+    },
+    {
+      "bytes": 529,
+      "path": "src/virtualst/native_response_tensor_metric_v001/__init__.py",
+      "sha256": "6174be2616cbd8ee70284c07bcbce0da54f08d0f655d263bd4a555f87a31b57d"
+    },
+    {
+      "bytes": 1612,
+      "path": "src/virtualst/native_response_tensor_metric_v001/contracts.py",
+      "sha256": "f35d2681d169177e47a98eb8c17b3b1c868528c4e8ea524169cd53942e81144c"
+    },
+    {
+      "bytes": 13184,
+      "path": "src/virtualst/native_response_tensor_metric_v001/learning.py",
+      "sha256": "b91b10a52d3fbeacde1e1a189daa26ff551b363edfa51bbc8edb9c9cda7a1e59"
+    },
+    {
+      "bytes": 60540,
+      "path": "src/virtualst/native_response_tensor_metric_v001/metric.py",
+      "sha256": "10f57c0931fcb4f1a65ecdf114ca2b553a8a0ea3e5af711f16bec675a267083c"
+    },
+    {
+      "bytes": 32754,
+      "path": "src/virtualst/native_response_tensor_metric_v001/persistence.py",
+      "sha256": "8bf3349339681fad80b8d4b722e642980d0e484c834fe7fff7769a28fcc814af"
+    },
+    {
+      "bytes": 87,
+      "path": "src/virtualst/native_response_v002/__init__.py",
+      "sha256": "4f947b10e0d363a6a2be6115739010e27e4b45840d4e3a04e1b037d3a646e913"
+    },
+    {
+      "bytes": 7467,
+      "path": "src/virtualst/native_response_v002/operator.py",
+      "sha256": "261ef58f24dd669c4d1635b63a09097249f46a537f23a6f3348e6d925f4f43ab"
+    },
+    {
+      "bytes": 24938,
+      "path": "src/virtualst/native_response_v002/solver.py",
+      "sha256": "3c3bf30db1104a3b07e5ef6cf650eb371acc3bf0caf7133b35f77ee2f788f02c"
+    }
+  ],
+  "current_source_and_tests": [
+    {
+      "path": "src/virtualst/native_response_energy_replay_v001/__init__.py",
+      "bytes": 674,
+      "sha256": "d6824a40f48d62605de1a9355923456fa5d13571e91e042b0d2e261f74764e23"
+    },
+    {
+      "path": "src/virtualst/native_response_energy_replay_v001/backward.py",
+      "bytes": 43158,
+      "sha256": "3faeed3404cc810a4a5727d886d8d34dd887267a6c416f2aaa8c86d0159e6f39"
+    },
+    {
+      "path": "src/virtualst/native_response_energy_replay_v001/contracts.py",
+      "bytes": 519,
+      "sha256": "ba5ae428deae2c9c511d9b496a47445384f78bdba86d202bdfdbce316a9653e4"
+    },
+    {
+      "path": "src/virtualst/native_response_energy_replay_v001/learning.py",
+      "bytes": 13036,
+      "sha256": "69199f425e0fa3d71f7900013664554e5ca36ab04344049db3122a045f80b9ff"
+    },
+    {
+      "path": "src/virtualst/native_response_energy_replay_v001/persistence.py",
+      "bytes": 33417,
+      "sha256": "8fbbe823837e996a69280e246d38d30011ccee7e6fac6bb605a742c6aaaab160"
+    },
+    {
+      "path": "tests/native_response_energy_replay_v001/_energy_fixtures.py",
+      "bytes": 3464,
+      "sha256": "df92cb572ce6f3238785f69e969717fef579662bddade69a10e70059a62d829e"
+    },
+    {
+      "path": "tests/native_response_energy_replay_v001/test_energy_backward.py",
+      "bytes": 21957,
+      "sha256": "5a042f6dfffff5814dd463f3cb88f134f89774fe068f4cf0795d637152a52c21"
+    },
+    {
+      "path": "tests/native_response_energy_replay_v001/test_energy_learning.py",
+      "bytes": 9147,
+      "sha256": "cf9b66b9f8946b218b52fb4f0b8c2b20bce8bec4596db9659ed09bf4448b0869"
+    },
+    {
+      "path": "tests/native_response_energy_replay_v001/test_energy_persistence.py",
+      "bytes": 26356,
+      "sha256": "630a10fed663baf47ba747c073deca661e9fa4c02d8b195d321f9eac2a012035"
+    }
+  ],
+  "source_contract": {
+    "path": "coordination/research_hub_20261016/NATIVE_ENERGY_REPLAY_SOURCE_v001.md",
+    "bytes": 8972,
+    "sha256": "9b1b81fa9cab4b183e6bdcf7c29431677365c8d18ee02e2cce0d22fd322603c1"
+  },
+  "harness_pins": [
+    {
+      "path": "tools/research_hub_20261016/run_energy_constructed_v001.py",
+      "bytes": 4842,
+      "sha256": "4cc0420794b7c18735d554e4934f368cecd4ed91ad969c238d2ad31214917834"
+    },
+    {
+      "path": "tools/research_hub_20261016/supervise_energy_constructed_v001.py",
+      "bytes": 2882,
+      "sha256": "579f1d1393fd26a7ce0778ee6e69fae6b1b769190818d3b9378c74fed19b1064"
+    }
+  ],
+  "author_receipts": [
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/energy_backward_implementation_v001.json",
+      "bytes": 12855,
+      "sha256": "bbc95f21d16b2298315fb1684e2affd885cbfe2ff8d880dbd3d3c09034520ee0"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/energy_persistence_implementation_v001.json",
+      "bytes": 7707,
+      "sha256": "72b1311de0b9a9cad2774150863012c8389c553b914ef53ff02717092685f978"
+    }
+  ],
+  "math_pins": [
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/native_energy_adjoint_v001.md",
+      "bytes": 39214,
+      "sha256": "069efd66c3700401f19e86206e6700de6d0b70835e40725011adc6d462f6f86f"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/native_energy_adjoint_v001.json",
+      "bytes": 38490,
+      "sha256": "966eb8bed77cb527d24b11a5ec13b07108c7e464ae1dbc755c0d07df20266b4f"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/native_energy_adjoint_root_intake_v001.json",
+      "bytes": 6671,
+      "sha256": "cdfcfefb123686c6fe6eca35d6ae1c5d62025d67e34b9e8cbca4e19debd8c35f"
+    }
+  ],
+  "frozen_authority_checks": [
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_query_v001/source_intake_v001.json",
+        "bytes": 6871,
+        "sha256": "25c1dc7eaba0ad214ba4c86117bd2d578ed45c329de0a002986fb9d54bf153bf"
+      },
+      "keys": [
+        "source_and_tests"
+      ],
+      "matched": 14
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_relation_v001/source_intake_v001.json",
+        "bytes": 6928,
+        "sha256": "61c90a2e696b74f53e35b72478a70443e919d5c670e116fd09f680ecb5bb2182"
+      },
+      "keys": [
+        "source_dependency_test_pins"
+      ],
+      "matched": 22
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_relation_v002/source_intake_v001.json",
+        "bytes": 15328,
+        "sha256": "8001351946d4de683b305fd654c47f9b72fcc01b5c2670536daa782f0eb8056b"
+      },
+      "keys": [
+        "source_closure",
+        "test_and_fixture_pins"
+      ],
+      "matched": 31
+    },
+    {
+      "authority": {
+        "path": "work/research_hub_20261016/native_transfer_server_v001/run01/prepared_card.json",
+        "bytes": 61079,
+        "sha256": "72eb3454eacd4172545c474f3457de45f440b2ce11871d99ca717535146dd3e5"
+      },
+      "keys": [
+        "source_pins"
+      ],
+      "matched": 245
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_envelope_v001/source_intake_v001.json",
+        "bytes": 23751,
+        "sha256": "38d0f4bcb09b9169ac0b2c574a0fa7e28a65df858867d5e1cc3e1862f85c4629"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 46
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_joint_operator_v001/source_intake_v001.json",
+        "bytes": 32168,
+        "sha256": "7132b13df86a292d4e56aa1b6a66e5bce4a8975112ae3184f8f5e263996fcc52"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 51
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_joint_controls_v001/source_intake_v001.json",
+        "bytes": 167116,
+        "sha256": "cdee37f3180f7802741f94d52b8711f2b2ae9e0b5680a0068b28fd4dece15c7b"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 50
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_response_v001/source_intake_v001.json",
+        "bytes": 42249,
+        "sha256": "748f10fa1b708b8a0694364b829ed6e86a519713aa3aacfbe5992ef8968230c0"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 38
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_response_study_v001/source_intake_v001.json",
+        "bytes": 371326,
+        "sha256": "85e4f0b87fd61c10c3865148886c02ccefe7d770c0f5ac095cc1bc5c0959e1cc"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 73
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_response_stream_v001/source_intake_v001.json",
+        "bytes": 29263,
+        "sha256": "6a3fb2d00c9bf20156d5f289d5f052de095400a412df6878d27fa9dc4ea07cb8"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 54
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_response_optimization_v001/field_source_intake_v001.json",
+        "bytes": 12352,
+        "sha256": "0aa6965f0fbd10ade8ed3b029a83f439b5e1b05ccb7631bc66c166066a5ff49e"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 41
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_response_optimization_v001/metric_source_intake_v001.json",
+        "bytes": 13002,
+        "sha256": "477bf2ccb372fff53672e118fd6f832ccc015cdf39ead78b2d2aba0a21f05036"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 40
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_response_optimization_v001/tensor_source_intake_v001.json",
+        "bytes": 35219,
+        "sha256": "335bb4f9a2b3779e6635dba54eb2c977f2bd413240a87aacc30c5802b5d99eef"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 43
+    },
+    {
+      "authority": {
+        "path": "knowledge/research_hub_20261016/native_response_optimization_v001/energy_source_intake_v001.json",
+        "bytes": 38909,
+        "sha256": "930989f75cd7976eeefdaa707bda4b20b3ccab113b3e769e8a252e07495cfef5"
+      },
+      "keys": [
+        "source_closure",
+        "source_and_tests"
+      ],
+      "matched": 48
+    }
+  ],
+  "frozen_authority_entries_MATCH": 796,
+  "actual_source_runtime_pins": [
+    {
+      "path": "src/virtualst/__init__.py",
+      "bytes": 83,
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/__init__.py",
+      "bytes": 80,
+      "sha256": "e5d79315ff987d1db94dcfec61b02b05f315a2d11c8883a9e4b306570b986a95"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/loader.py",
+      "bytes": 8252,
+      "sha256": "81363eb962f9053ca91bd5a930135ed25932c2c99b27e00f1d591d78bf270b50"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/__init__.py",
+      "bytes": 725,
+      "sha256": "f2aca8f130535bd0d21c1a0fadf2dc5ffd6a9e824960782e5416cb5e4fe48642"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/adapters.py",
+      "bytes": 12724,
+      "sha256": "8b1d7599f287000f24b95db4da90c75b52ddfd163b03d4c8991c51f4bff8ff09"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/assay_cache.py",
+      "bytes": 20422,
+      "sha256": "49ad0412f23d5b483cf575a06ecef205801904f8b50e3e04085070f342289d36"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/contracts.py",
+      "bytes": 5038,
+      "sha256": "57030dd4ef2696fda0ea16ea7c3b3634dbf8e04339595cdba1f62782567a5eb3"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/imaging.py",
+      "bytes": 37617,
+      "sha256": "5bbb9ed18f58bca3feacd5320b4657627fb21758fe85b2bf9ef2b4f55eeb5fff"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/learning.py",
+      "bytes": 26970,
+      "sha256": "ce43cb807d8fe5db2efc2e9d133660913a319333f300a667cf9340bd7593059a"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/model.py",
+      "bytes": 35792,
+      "sha256": "48470e7a42b45cb714c6d8ef517d3f66facf94434a59a62bc4631d308b64b442"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/operator.py",
+      "bytes": 15385,
+      "sha256": "2a303f730c485385938b8d6027b2aff6ee21da1bfa8546d1e824e2633b13971e"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/persistence.py",
+      "bytes": 25410,
+      "sha256": "d90968944ba79b175ed8411672d2e12cc0eb7df35181b6b24f58013b42522347"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/preparation.py",
+      "bytes": 29610,
+      "sha256": "7d936e54560a56f7e21235588d348f5e9a5234d77f84307f4c38555a9f936f0f"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/source.py",
+      "bytes": 36614,
+      "sha256": "5f7528461dc9ca54bd1f5c1234feada0880586032ab822b0360b2996977ae3f0"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/study.py",
+      "bytes": 20351,
+      "sha256": "f6375dbf5da77f7b0004d898dcaf1dfe358f2efc32886620148fdd7fce061a0d"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/__init__.py",
+      "bytes": 87,
+      "sha256": "4f947b10e0d363a6a2be6115739010e27e4b45840d4e3a04e1b037d3a646e913"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/operator.py",
+      "bytes": 7467,
+      "sha256": "261ef58f24dd669c4d1635b63a09097249f46a537f23a6f3348e6d925f4f43ab"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/solver.py",
+      "bytes": 24938,
+      "sha256": "3c3bf30db1104a3b07e5ef6cf650eb371acc3bf0caf7133b35f77ee2f788f02c"
+    },
+    {
+      "path": "tools/research_hub_20261016/run_optimized_actual_local_v002.py",
+      "bytes": 8875,
+      "sha256": "1c25494b7295039896b43f9882817111df73492c86b45b07574f3bbb21423005"
+    },
+    {
+      "path": "tools/research_hub_20261016/supervise_optimized_local_v002.py",
+      "bytes": 2279,
+      "sha256": "37261830e79be869846634edb168fad655654945b04bef278b348f24d2d54502"
+    }
+  ],
+  "coverage": {
+    "distinct_methods": 32,
+    "PASS": 31,
+    "SKIP": 1,
+    "reused_completed_same_production_PASS": 21,
+    "focused_methods_executed": 11,
+    "focused_PASS": 10,
+    "focused_SKIP": 1,
+    "final_32_method_suite_rerun": false,
+    "reused_methods": [
+      "test_energy_backward.EnergyBackwardContracts.test_closed_proof_rejects_crossfield_and_type_tampering_without_model_or_io",
+      "test_energy_backward.EnergyBackwardContracts.test_deadline_from_replay_hook_retains_original_timeout_and_no_case_return",
+      "test_energy_backward.EnergyBackwardContracts.test_exact_extra_reserve_edge_and_total_resident_bound_precede_value_guard",
+      "test_energy_backward.EnergyBackwardContracts.test_full_native_all_parameter_gradients_match_frozen_and_shared_patient_unit",
+      "test_energy_backward.EnergyBackwardContracts.test_late_case_original_exception_and_partial_returns_are_retained",
+      "test_energy_backward.EnergyBackwardContracts.test_prepared_guard_rejects_mutation_before_capture_response",
+      "test_energy_backward.EnergyBackwardContracts.test_repeated_root_zero_rhs_complete_native_backward_matches_original",
+      "test_energy_backward.EnergyBackwardContracts.test_replay_parameter_mutation_rejects_before_first_case_and_keeps_failure_metadata",
+      "test_energy_backward.EnergyBackwardContracts.test_saved_tensor_lifetimes_allow_at_most_one_energy_replay_case_graph",
+      "test_energy_backward.EnergyBackwardContracts.test_scalar_tape_matches_exact_original_energy_nu_and_actual_native_kappa",
+      "test_energy_backward.EnergyBackwardContracts.test_zero_scalar_seed_and_exact_zero_energy_case_still_reverse_every_case",
+      "test_energy_learning.EnergyLearningContracts.test_actual_joint_uses_complete_old_native_covector_and_old_manifold_state",
+      "test_energy_learning.EnergyLearningContracts.test_extra_budget_rejects_before_optimizer_snapshot_or_native_backward",
+      "test_energy_learning.EnergyLearningContracts.test_last_case_old_state_mutation_rolls_back_and_publishes_no_proof",
+      "test_energy_learning.EnergyLearningContracts.test_late_failure_restores_parameters_gradients_flags_modes_and_RNG_without_proofs",
+      "test_energy_learning.EnergyLearningContracts.test_public_case_tape_limit_rejects_before_fit_directory",
+      "test_energy_persistence.EnergyPersistenceContracts.test_actual_Windows_junction_rejected_without_factory",
+      "test_energy_persistence.EnergyPersistenceContracts.test_aggregate_both_metadata_and_numeric_quota",
+      "test_energy_persistence.EnergyPersistenceContracts.test_authentic_source_closure_duplicate_metadata_and_exclusive_failed_save",
+      "test_energy_persistence.EnergyPersistenceContracts.test_factory_outer_or_inner_mutation_detected_before_restore_and_engine_closed",
+      "test_energy_persistence.EnergyPersistenceContracts.test_fresh_process_new_H_subset_without_fit_and_finally_unique_ledgers"
+    ],
+    "focused_methods": [
+      "test_energy_backward.EnergyBackwardContracts.test_receiver_nuisance_array_rejects_before_any_field_guard_or_capture",
+      "test_energy_persistence.EnergyPersistenceContracts.test_invalid_actual_report_rejected_before_predictor_freezing",
+      "test_energy_persistence.EnergyPersistenceContracts.test_new_entry_requires_outer_and_discloses_bare_inner_old_API_limitation",
+      "test_energy_persistence.EnergyPersistenceContracts.test_no_follow_numeric_file_symlink_host_skip_explicit",
+      "test_energy_persistence.EnergyPersistenceContracts.test_nonregular_numeric_and_metadata_rejected",
+      "test_energy_persistence.EnergyPersistenceContracts.test_outer_numeric_inventory_limits_device_and_deadline_before_factory",
+      "test_energy_persistence.EnergyPersistenceContracts.test_paired_proof_native_covector_old_state_and_source_binding",
+      "test_energy_persistence.EnergyPersistenceContracts.test_public_full_fit_immutable_own_report_paired_proofs_and_compact_projection",
+      "test_energy_persistence.EnergyPersistenceContracts.test_rehashed_own_schema_config_proof_source_and_projection_before_factory",
+      "test_energy_persistence.EnergyPersistenceContracts.test_same_process_exact_state_and_new_H_fullcase_before_output_subset",
+      "test_energy_persistence.EnergyPersistenceContracts.test_self_consistent_paired_prepared_ancestry_rejected_before_factory"
+    ]
+  },
+  "confirmed_optimizer_minimum": {
+    "attempts": 9,
+    "commits": 7,
+    "rollbacks": 2,
+    "meaning": "Original persisted3public commits plus passed1joint commit/2rollback tests and focused3public commits; conservative minimum, not complete interrupted-ledger accounting."
+  },
+  "all_helpers_permanent_ALLSTOP": true,
+  "readiness": {
+    "status": "PERMANENT_ALLSTOP_METADATA_SOURCE_ONLY_ZERO_WRITES_IMPORTS_COMPUTE_PAYLOADREADS",
+    "source_paths": [
+      "tools/research_hub_20261016/run_optimized_actual_local_v002.py",
+      "tools/research_hub_20261016/profile_optimized_assay_v004.py",
+      "src/virtualst/native_response_optimized_v001/adapters.py",
+      "manifests/native_response_optimized_local_20261020_inputs_v001.json"
+    ],
+    "local_inputs": "All12image/count/selection paths exist with manifest lengths/noFileInfo reparse; B supports295/177/309,C348. Missing convertedrows0/1/3/2 preserved, no fresh large hashes.",
+    "assay_ancestors": "work/research_hub_20261016/native_response_optimized_local_actual_v001/run01/original_assays/{B1,C1,D1,A1}",
+    "runtime_metadata": {
+      "python": "C:/Users/fsy/AppData/Local/Programs/Python/Python312/python.exe",
+      "torch": "2.6.0+cu124",
+      "torchvision": "0.21.0+cu124",
+      "numpy": "2.4.6",
+      "Pillow": "12.3.0",
+      "psutil": "7.2.2",
+      "isolated_timm": "1.0.30",
+      "weight_bytes": 343240902,
+      "loader": "data/runtime/b13_pkgs; strict timm origin/no fallback"
+    },
+    "not_verified": "No import/CUDA availability/fresh payloadhash/fullfit throughput/budget success. Preserve base_reference external vision source/license/weight hashes separately from old20pins(18science+2oldscripts).",
+    "scientific_limits": "printedoligo(dT)1kST, all8adaptive; donor/block aliases,physicalMPP/capture,pretrain overlap,clinical labels unresolved; no finecelltruth/efficacy/mainline."
+  },
+  "scientific_jobs_pending": [],
+  "new_actual_card_release": false,
+  "server": "OFFLINE_NO_PROBES_CONNECTIONS_CREDENTIALS",
+  "mainline_selected": false,
+  "model_policy": {
+    "path": "knowledge/model_policy.json",
+    "bytes": 2673,
+    "sha256": "620ee0edb3006327fb916562013f61ea3e352e1659b40d94ffea25f33fec9d56"
+  },
+  "git_head": "eaf227df300862e6c6d1c40146f2123d5634f269",
+  "git_tree": "b1f727bea7c5e855581b5cc19ff2eccac736b1b2",
+  "git_status": "M DECISIONS.md\n M HANDOFF_N3.md\n M PLAN.md\n M README.md\n M STATE.md\n M coordination/research_hub_20261016/thread_registry.json\n M knowledge/decision_index.jsonl\n M knowledge/project.json\n?? coordination/research_hub_20261016/NATIVE_ENERGY_REPLAY_SOURCE_v001.md\n?? knowledge/research_hub_20261016/native_response_optimization_v001/energy_backward_implementation_v001.json\n?? knowledge/research_hub_20261016/native_response_optimization_v001/energy_persistence_implementation_v001.json\n?? knowledge/research_hub_20261016/native_response_optimization_v001/energy_source_intake_v001.json\n?? knowledge/research_hub_20261016/native_response_optimization_v001/native_energy_adjoint_root_intake_v001.json\n?? knowledge/research_hub_20261016/native_response_optimization_v001/native_energy_adjoint_v001.json\n?? knowledge/research_hub_20261016/native_response_optimization_v001/native_energy_adjoint_v001.md\n?? src/virtualst/native_response_energy_replay_v001/\n?? tests/native_response_energy_replay_v001/\n?? tools/research_hub_20261016/run_energy_constructed_v001.py\n?? tools/research_hub_20261016/supervise_energy_constructed_v001.py",
+  "git_staged_paths": [],
+  "dirty_owner": "01a15ed2-39fb-7cd1-a890-cdd92261b90b",
+  "last_verified_private_sync_receipt": {
+    "path": "work/research_hub_20261016/private_sync_hub025_v001.json",
+    "bytes": 8954,
+    "sha256": "bf20659fcec04d5dc368535b4e84c281cdc2470916a10925c011a9697b3a5d4f"
+  },
+  "backup": "work/research_hub_20261016/hub025_pre_D316_D317",
+  "mandatory_recovery_read": {
+    "mandate": "FULL160lines",
+    "plan": "FULL current13.27 bounded segments",
+    "principles": "FULL",
+    "state": "FULL",
+    "handoff": "LATEST current plus exact pending evidence",
+    "latest_decisions": "D314-D315 and nowD316-D317",
+    "live_git": true
+  },
+  "next_actions": [
+    "Recover full USER_RESEARCH_PROMPT and current PLAN separately, principles, STATE/HANDOFF/latest decisions/live Git; verify this checkpoint,796authorityentries,20actual pins and39current production closure. Child READ_ONLY until final actual-ID ACK; write ONLY work/research_hub_20261016/hub025_child_readonly_READY.json using exclusive creation.",
+    "After safe ownership ACK, complete ONE due full-stack actual-source review satisfying root25/app15. Classify active/frozen/superseded/pending code, mathematics, originals/reading gaps, source/assay/patient mapping, runtimes/resources, output/negative claims, role dependencies and Git/navigation. Reconcile solePLAN before scientific/direction release; do not rerun settled constructed checks.",
+    "Then prepare NEW exact LOCAL real-resource-only qualification, not oldcard retry: public fit_native_energy_replay B=B1/C1/D1,C=A1,held roster empty; full original1129supports and B-only128gene panel, K2,D4,C3,m8; original rates/seed/solver, warm/axis/atlas/Uinit/joint1 each, original inventory. All stages count as actual fitting. This is an unselected prospective shape, not an already released card.",
+    "Use NEW B+C genuine H bank in NEW output. prepare_native writes bank.directory.parent/assay_panel_caches; never give frozen old bank its original location. Optional oldall8bank reuse requires reviewed transparent location-only QualificationBank wrapper. Frozen converted DirectoryAssay ancestors actual_v001/run01/original_assays/{B1,C1,D1,A1} may be read-only reused with complete source/member hashes charged. Preserve missing rows NaN/False and original supports.",
+    "Before invocation freeze current source39+NEW profile/supervisor+external base_reference/runtime/data identities, common deadline, maxoperations, positiveopaque external reservation, energy extra, disk/RSS/GPU caps and terminal outputs. Candidate1200s/RSS3.5GiB/GPUallocator4GiB is not yet released. Actual tensor/energy admission is AFTER warm/axis/atlas/Uinit; later rejection must charge all previous fitting. No expandedB admission or measuredspeed claim.",
+    "Own strict outer save, dropfit, preflight/load both layers beforefactory then A1 H-only outputsubset with fullcontext/fullsolve; zero heldRNA/callback/efficacyscore. alpha0 baselinebranch must be honestly recorded. No server probe or new install/download needed by metadata. No actual job now.",
+    "Inspect stable smalltext private checkpoint under existing authorization; add scoped -text Gitattrs for NEWenergy source/tests/tools and verify every staged rawblob, branch/ownedprivate remote/finaldiff. Never force/publicrelease/rawdataweights. Current private baseline eaf227d exact verified, new work uncommitted."
+  ],
+  "root_review_count": 25,
+  "root_last_review": 20,
+  "root_next_review": 25,
+  "app_count_before_creation": 14,
+  "app_last_review": 10,
+  "app_next_review": 15,
+  "fullstack_review_due": true
+}

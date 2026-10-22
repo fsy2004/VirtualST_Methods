@@ -1,3 +1,7 @@
+# D318 current review boundary
+
+Joint actual-source review COMPLETE root25/app15; next root30/app20. All historical and three new review helpers PERMANENT_ALLSTOP. Current source is accepted native_response_energy_replay_v001; next exact NEW LOCAL resource-only qualifier source/budget freeze, no actual card/job released. knowledge/research_hub_20261016/project_reanchor_hub026_v001.md records classifications and reading limits. Dated rules below retain authority; newest PLAN/STATE/registry govern execution.
+
 # D287 current review boundary
 
 D287 / 2026-10-20T13:30:02.822760+00:00: joint full-stack actual-source review COMPLETE root20/app10; next25/15. Three read-only reviewers ALLSTOP. D285 optimized model/coldprep internally complete but source UNWRITTEN/UNMEASURED; old69/52 evidence frozen, not new-model proof. Next coherent NEW source/API, complete learning/deployment/independent controls and necessary constructed obligations, then ONE finite grouped prospective LOCAL real discriminator if feasible. No concrete server dependency; serverOFFLINE/no probes/connections/credentials. Finalmainline user-owned. Review knowledge/research_hub_20261016/project_reanchor_hub021_v001.md.
@@ -19,7 +23,7 @@ packets; distinguish the effective predictive response operator from identified
 causal biology. Keep native observed counts, H-only deployment and GROUPED real
 validation, with ordinary authorized progress and final mainline user-owned.
 
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a15ed2-39fb-7cd1-a890-cdd92261b90b under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a161c3-797e-7403-b26d-43a0760277ec under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
 
 ## Conversation creation review / D246
 

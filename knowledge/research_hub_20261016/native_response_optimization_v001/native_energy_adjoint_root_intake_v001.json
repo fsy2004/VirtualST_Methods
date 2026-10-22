@@ -1,0 +1,171 @@
+{
+  "schema": "virtualst.native_energy_adjoint.root_intake.v001",
+  "decision": "D315",
+  "recorded_utc": "2026-10-21T15:24:40.190835+00:00",
+  "owner": "01a15ed2-39fb-7cd1-a890-cdd92261b90b",
+  "status": "COMPLETE_INTERNAL_MATH_INTAKE_A1_NEW_SOURCE_NEXT",
+  "packet_pins": [
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/native_energy_adjoint_v001.md",
+      "bytes": 39214,
+      "sha256": "069efd66c3700401f19e86206e6700de6d0b70835e40725011adc6d462f6f86f"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/native_energy_adjoint_v001.json",
+      "bytes": 38490,
+      "sha256": "966eb8bed77cb527d24b11a5ec13b07108c7e464ae1dbc755c0d07df20266b4f"
+    }
+  ],
+  "input_pins_MATCH": 23,
+  "input_checks": [
+    {
+      "path": "C:/Users/fsy/.agents/skills/scientific-brainstorming/SKILL.md",
+      "MATCH": true,
+      "read_depth": "FULL_TEXT"
+    },
+    {
+      "path": "C:/Users/fsy/.agents/skills/scientific-brainstorming/references/construction-learning.md",
+      "MATCH": true,
+      "read_depth": "FULL_TEXT"
+    },
+    {
+      "path": "AGENTS.md",
+      "MATCH": true,
+      "read_depth": "SELECTED_TEXT"
+    },
+    {
+      "path": "knowledge/model_policy.json",
+      "MATCH": true,
+      "read_depth": "FULL_TEXT"
+    },
+    {
+      "path": "docs/agents/innovation.md",
+      "MATCH": true,
+      "read_depth": "FULL_TEXT"
+    },
+    {
+      "path": "protocols/RESEARCH_PRINCIPLES_20261014.md",
+      "MATCH": true,
+      "read_depth": "FULL_TEXT"
+    },
+    {
+      "path": "PLAN.md",
+      "MATCH": true,
+      "read_depth": "SELECTED_TEXT"
+    },
+    {
+      "path": "STATE.md",
+      "MATCH": true,
+      "read_depth": "FULL_TEXT"
+    },
+    {
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "MATCH": true,
+      "read_depth": "SELECTED_TEXT"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/learning.py",
+      "MATCH": true,
+      "read_depth": "FULL_TEXT"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/operator.py",
+      "MATCH": true,
+      "read_depth": "FULL_TEXT"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/operator.py",
+      "MATCH": true,
+      "read_depth": "FULL_TEXT"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/model.py",
+      "MATCH": true,
+      "read_depth": "FULL_TEXT"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/atlas.py",
+      "MATCH": true,
+      "read_depth": "FULL_TEXT"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/decoder.py",
+      "MATCH": true,
+      "read_depth": "FULL_TEXT"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/teachers.py",
+      "MATCH": true,
+      "read_depth": "SELECTED_SYMBOL_SEARCH"
+    },
+    {
+      "path": "src/virtualst/native_response_tensor_metric_v001/learning.py",
+      "MATCH": true,
+      "read_depth": "FULL_TEXT"
+    },
+    {
+      "path": "src/virtualst/native_response_tensor_metric_v001/metric.py",
+      "MATCH": true,
+      "read_depth": "SELECTED_TEXT"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/solver.py",
+      "MATCH": true,
+      "read_depth": "FULL_TEXT"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/operator.py",
+      "MATCH": true,
+      "read_depth": "FULL_TEXT"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/model.py",
+      "MATCH": true,
+      "read_depth": "SELECTED_TEXT"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/preparation.py",
+      "MATCH": true,
+      "read_depth": "SELECTED_TEXT"
+    },
+    {
+      "path": "C:\\Users\\fsy\\.codex\\memories\\MEMORY.md",
+      "MATCH": true,
+      "read_depth": "SELECTED_REGISTRY_SEARCH"
+    }
+  ],
+  "read_depth": "ROOT FULL final659lineMD and920lineJSON in separate bounded segments; original global_field_scale/reference_energy/native_backward/_residual_case call sites independently reopened; no NEW energy numerical execution.",
+  "root_checks": [
+    "Sparse fixed-nuisance Schur derivative2(A-NZ) and complete direct+global-scale covector algebra verified; no absent edge added.",
+    "Original case division uses integer(P*Npatient*K), energy order sorted B while native order original prep.B_case_ids; no observed-entry/case-local denominator substitution.",
+    "Cut original primitive graph at scalar energies; exact same division/addition/sqrt tape supplies actual AD seeds; one-case primitive replay keeps full S/U/context paths plus inherited decoder/image/precision/native finitePCG paths.",
+    "Principal-root Sylvester pullback uses eigenvalue sums and complete response+decoder contributions; repeated spectra included. No ideal-inverse/analytic-B replacement for finite primitive AD.",
+    "No zero-kappa/zero-energy case skip: zero-vs-None gradients and masked-no-loss cases remain connected.",
+    "A1 retains frozen tensor SUM_N/E admission and adds own scalar/proof reservation; graph working-set reduction does not enlarge admitted B or prove lower whole-fit RSS/time.",
+    "All old-state proposals precede Adam; own full-fit/proof/outer provenance required, original field compact projection only."
+  ],
+  "selected": "A1_SCALAR_CUT_SOURCE_PRIMITIVE_REPLAY_FROZEN_TENSOR_ADMISSION",
+  "root_execution_choices": {
+    "energy_order": "sorted case IDs",
+    "replay_order": "reverse sorted case IDs",
+    "captured_energy_replay": "Exact CPU64 scalar equality; original failure/no retry on mismatch",
+    "scalar_derivative": "Actual AD tape, no manual replacement by analytic coefficients",
+    "extra_reservation": "Own bounded scalar/proof/fingerprint scratch in addition to actual frozen preflight; checked before snapshots"
+  },
+  "unselected": [
+    "A2 new max-case admission/tensor driver",
+    "B1 analytical Schur derivative",
+    "B2 streamed forward energy",
+    "normalized quadratic U initializer"
+  ],
+  "qualifications": [
+    "Finite global parameter-gradient accumulation need not be bitwise identical to complete-B Torch traversal; compare whole gradients/one update under a fixed tolerance.",
+    "Known graph scheduling change only; all prepared H/model/engine/bank and original native case/value workspace remain resident or reserved.",
+    "No measured efficacy, runtime/RSS/fullslide/CUDA gain; oldactual remains CLOSED7200.015s/noheld/no score/no retry."
+  ],
+  "all_math_authors": "PERMANENT_ALLSTOP",
+  "new_source_package": "src/virtualst/native_response_energy_replay_v001",
+  "scientific_card": false,
+  "server": "OFFLINE_NO_PROBES_CONNECTIONS_CREDENTIALS",
+  "mainline": "USER_OWNED"
+}

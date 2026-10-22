@@ -1,20 +1,56 @@
 {
   "schema": "virtualst.reading_lookup.v1",
-  "date": "2026-10-17",
-  "source_files_with_title_rows": 98,
-  "title_observations": 1852,
-  "normalized_title_groups": 787,
+  "date": "2026-10-22",
+  "source_files_with_title_rows": 104,
+  "title_observations": 1890,
+  "normalized_title_groups": 802,
   "malformed_rows": [],
   "canonical_studies_rows": 104,
   "master_2026_rows": 124,
-  "policy": "Retrieval aid across VST, adjacent and theory sources. No automatic depth upgrade, full-read claim, complete coverage or independent-study count.",
+  "policy": "Lookup rows include exact normalized title groups and later manual version/foundation additions. Counts describe retrieval observations, never independent studies or complete coverage. Read original source/depth. source_pins.title_rows is linked index observation count for each source.",
   "excluded_active_writer_prefixes": [],
   "index": {
     "path": "knowledge/reading_index.jsonl",
-    "bytes": 590103,
-    "sha256": "c6d0a273c3d4e020f4384865c6a2b3a142c50b777c966edd14215970d8a98fb9"
+    "bytes": 619003,
+    "sha256": "7878d59c0b9603455e384121689a90b3362537b59a644832b7d0b29ba31f63de"
   },
   "source_pins": [
+    {
+      "path": "knowledge/research_hub_20261016/innovation_rebuild_20261018/pmri_reference_use_construction_v006.json",
+      "bytes": 27959,
+      "sha256": "033b47659d2dadb71e183dd9700a3db7957d94f6d66941c11659fda5493e34e1",
+      "title_rows": 2
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_envelope_v001/primary_method_root_read_hub017.json",
+      "bytes": 2917,
+      "sha256": "1aa78cb65630bad6d8a1f67450eed7ba44a4188327244be459c4d6b2797f8585",
+      "title_rows": 2
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_paradigm_v001/biological_evidence_root_v001.json",
+      "bytes": 8873,
+      "sha256": "89f64ae04a20086667a671a69f519b7bffa3122006dd425d1611e410d8b848f9",
+      "title_rows": 3
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_paradigm_v001/biological_mathematical_paradigm_v001.json",
+      "bytes": 22616,
+      "sha256": "57bc8b0045361c70dc7f8df4c063fd14c952533fda859e0b14cbfb7bb7652dd2",
+      "title_rows": 8
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_paradigm_v001/mechanism_competition_v001.json",
+      "bytes": 36289,
+      "sha256": "a3ca0b205a42a5ade96cab42d780816b8bd285ca73db3a09bf451133103b9be5",
+      "title_rows": 21
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_response_optimization_v001/native_tensor_primary_reading_hub024.json",
+      "bytes": 3706,
+      "sha256": "2908da0d7d02e95f679cadbe5abc2a5961140535c6d1d226d580ab409ee95a0a",
+      "title_rows": 2
+    },
     {
       "path": "literature/count_construction_20261014/solver_sources.jsonl",
       "bytes": 2592,
@@ -603,5 +639,19 @@
       "sha256": "d575910d524d4e13d1c837661e8e4c2593705445eeefb268ee50f2dd5d75cae5",
       "title_rows": 2
     }
-  ]
+  ],
+  "generation_snapshot_before_D318": {
+    "backup": "work/research_hub_20261016/hub026_pre_D318/knowledge/reading_index_summary.json",
+    "original_index": {
+      "path": "knowledge/reading_index.jsonl",
+      "bytes": 590103,
+      "sha256": "c6d0a273c3d4e020f4384865c6a2b3a142c50b777c966edd14215970d8a98fb9"
+    },
+    "original_source_files": 98,
+    "original_title_observations": 1852,
+    "original_normalized_title_groups": 787
+  },
+  "index_rows": 802,
+  "missing_observation_sources": [],
+  "reconciliation": "D318 summary-only refresh from actual preserved index802 rows/1890 linked observations/104source paths; original generator not rerun, manually added records retained. No full-read/depth/coverage/study-count upgrade."
 }

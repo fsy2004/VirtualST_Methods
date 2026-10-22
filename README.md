@@ -1,4 +1,19 @@
-# Current entry / D314 / PLAN13.26
+# D318 current / PLAN13.30 / V026
+
+D318 / 2026-10-22T04:52:54.514432+00:00: combined actual-source full-stack review COMPLETE root25/app15; next30/20. Three new reviewers PERMANENT_ALLSTOP; source39/796authority/20actual MATCH. Current energyA1 computationally accepted, no new real fit. Generic current pointers and reading summary reconciled; original depths/UNKNOWNs/old negative outcomes retained. Next NEW prospective LOCAL resource-only public ownfit profile/supervisor with NEW B+C bank/output, all prior-stage fitting charged, exact external/runtime/data/resource freeze before one invocation. No card released here; serverOFFLINE, finalmainline user-owned.
+See knowledge/research_hub_20261016/project_reanchor_hub026_v001.md and the sole PLAN/STATE. Earlier dated current labels below are historical.
+
+# Current entry / D317 / PLAN13.29
+
+Energy replay source computationally accepted:31PASS+1hostfile-symlinkSKIP across32distinct contracts with explicit same-source reuse. Sourceclosure39,796frozen authorityentries,20historical actual pins. No realenergy fit/efficacy/speed evidence. Actual compaction now requires atomic V026 transfer and combined root25/app15 full-stack review before a NEW local resource-only task. See [STATE](STATE.md), [handoff](HANDOFF_N3.md) and [energy intake](knowledge/research_hub_20261016/native_response_optimization_v001/energy_source_intake_v001.json). ServerOFFLINE; finalmainline user-owned.
+
+Earlier dated current entries are historical.
+
+# Current source frontier / D315 / PLAN13.27
+
+ROOT accepted the complete native-energy adjoint construction. NEW native_response_energy_replay_v001 implements A1: original all-B scalar energy tape, complete native reversal, then one-case source-primitive VJP replay. It retains frozen tensor admission plus added reserves; memory/speed and scientific benefits remain unmeasured. Source is being authored, with zero NEW execution. See [source contract](coordination/research_hub_20261016/NATIVE_ENERGY_REPLAY_SOURCE_v001.md) and [math intake](knowledge/research_hub_20261016/native_response_optimization_v001/native_energy_adjoint_root_intake_v001.json). Necessary NEW invented contracts follow all-author STOP and ROOT review; grouped real evidence follows maturation. ServerOFFLINE/no actualcard. D314 computational evidence below remains frozen.
+
+# Accepted computational entry / D314 / PLAN13.26
 
 The method learns H-conditioned distributed molecular residual responses and recovers native-count corrections through a signed whole-case inverse. Current response partial-trace tensor geometry supplies a smaller structured native U learning operation with complete native gradients/global-sphere updates. Scientific usefulness and total training-cost gains remain unmeasured.
 

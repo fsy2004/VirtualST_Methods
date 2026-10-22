@@ -1,0 +1,152 @@
+{
+  "schema": "virtualst.energy_replay.persistence.implementation.v001",
+  "status": "PERMANENT_ALLSTOP_SOURCE_ONLY_UNEXECUTED_UNVALIDATED",
+  "author": "/root/h25_energy_persistence",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "sole_hub": "01a15ed2-39fb-7cd1-a890-cdd92261b90b",
+  "requested_model_policy": "Routine gpt-6.1-sol/ultra; no substitution or fallback; independent runtime identity unavailable",
+  "owned_source_and_test": [
+    {
+      "path": "src/virtualst/native_response_energy_replay_v001/persistence.py",
+      "bytes": 33417,
+      "sha256": "8fbbe823837e996a69280e246d38d30011ccee7e6fac6bb605a742c6aaaab160",
+      "lines": 585,
+      "reading_depth": "FULL_TEXT_REVIEW_COMPLETE_IN_BOUNDED_CHUNKS_PLUS_FINAL_CHANGED_HUNKS"
+    },
+    {
+      "path": "tests/native_response_energy_replay_v001/test_energy_persistence.py",
+      "bytes": 26356,
+      "sha256": "630a10fed663baf47ba747c073deca661e9fa4c02d8b195d321f9eac2a012035",
+      "lines": 439,
+      "reading_depth": "FULL_TEXT_REVIEW_COMPLETE_IN_BOUNDED_CHUNKS_PLUS_FINAL_CHANGED_HUNKS"
+    }
+  ],
+  "input_pins": [
+    {
+      "path": "coordination/research_hub_20261016/NATIVE_ENERGY_REPLAY_SOURCE_v001.md",
+      "bytes": 8972,
+      "sha256": "9b1b81fa9cab4b183e6bdcf7c29431677365c8d18ee02e2cce0d22fd322603c1",
+      "reading_depth": "FULL_TEXT"
+    },
+    {
+      "path": "src/virtualst/native_response_tensor_metric_v001/persistence.py",
+      "bytes": 32754,
+      "sha256": "8bf3349339681fad80b8d4b722e642980d0e484c834fe7fff7769a28fcc814af",
+      "reading_depth": "FULL_TEXT_IN_BOUNDED_CHUNKS"
+    },
+    {
+      "path": "src/virtualst/native_response_tensor_metric_v001/metric.py",
+      "bytes": 60540,
+      "sha256": "10f57c0931fcb4f1a65ecdf114ca2b553a8a0ea3e5af711f16bec675a267083c",
+      "reading_depth": "TARGETED_INTERFACE_SCHEMA_AND_REUSED_PRIMITIVE_TEXT"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/persistence.py",
+      "bytes": 48031,
+      "sha256": "67749ad852fa751f50abf673cd92a6f3a446e740eaa61d32243e0be52b53d589",
+      "reading_depth": "TARGETED_INTERFACE_SCHEMA_AND_REUSED_PRIMITIVE_TEXT"
+    },
+    {
+      "path": "src/virtualst/native_response_field_v001/model.py",
+      "bytes": 16625,
+      "sha256": "648fc21580a5275803a797ec6afc4544d1d8e208b908110f025c4eb3bd5acc4f",
+      "reading_depth": "TARGETED_INTERFACE_SCHEMA_AND_REUSED_PRIMITIVE_TEXT"
+    },
+    {
+      "path": "src/virtualst/native_response_metric_v001/persistence.py",
+      "bytes": 32267,
+      "sha256": "d4fc0231373a8adf9df10ff579068ebcdcf45ffde0c359811354600398d027e9",
+      "reading_depth": "TARGETED_INTERFACE_SCHEMA_AND_REUSED_PRIMITIVE_TEXT"
+    },
+    {
+      "path": "src/virtualst/native_response_energy_replay_v001/backward.py",
+      "bytes": 37898,
+      "sha256": "9ea6fb7468f964d3222b0cfb4ee56b7e5d68d871cf328ae7460d338a7a521913",
+      "reading_depth": "TARGETED_INTERFACE_SCHEMA_AND_REUSED_PRIMITIVE_TEXT"
+    },
+    {
+      "path": "src/virtualst/native_response_energy_replay_v001/contracts.py",
+      "bytes": 519,
+      "sha256": "ba5ae428deae2c9c511d9b496a47445384f78bdba86d202bdfdbce316a9653e4",
+      "reading_depth": "FULL_TEXT"
+    },
+    {
+      "path": "src/virtualst/native_response_energy_replay_v001/learning.py",
+      "bytes": 13036,
+      "sha256": "69199f425e0fa3d71f7900013664554e5ca36ab04344049db3122a045f80b9ff",
+      "reading_depth": "TARGETED_INTERFACE_SCHEMA_AND_REUSED_PRIMITIVE_TEXT"
+    },
+    {
+      "path": "tests/native_response_energy_replay_v001/_energy_fixtures.py",
+      "bytes": 3464,
+      "sha256": "df92cb572ce6f3238785f69e969717fef579662bddade69a10e70059a62d829e",
+      "reading_depth": "FULL_TEXT"
+    }
+  ],
+  "authored_tests": 15,
+  "executed_tests": 0,
+  "source_closure": {
+    "expected_frozen_tensor_rows": 34,
+    "expected_own_rows": 5,
+    "expected_total_rows": 39,
+    "actual_runtime_traversal": "UNVERIFIED_NO_EXECUTION"
+  },
+  "interfaces": [
+    "EnergyReplayFitResult",
+    "CheckedEnergyReplayDeployment",
+    "current_source_pins(*,ledger=None,deadline=inf)",
+    "seal_fit_result(model,prep,alpha,nu,report,*,tensor_config,energy_config,ledger=None,deadline=inf)",
+    "save_h_only(result,directory,*,limits,ledger,deadline,source_pins=None)",
+    "preflight_h_only(directory,*,limits,source_pins=None,ledger=None,deadline=inf)",
+    "load_h_only(checked,*,factory,device,limits,ledger,deadline)"
+  ],
+  "implementation": [
+    "Own closed full-fit report before compact forward projection; no synthetic old full trainer report",
+    "Both actual energy and tensor proof sequences per committed native_energy_replay_joint stage",
+    "Original B/preparation/patient/support/prepared identity and paired old U/S/context bindings",
+    "Full native U gradient equals tensor native covector; replay nu equals tensor old_nu",
+    "First old W/S equal actual completed field initialization; s_Z/c_R records frozen through replay",
+    "Unchanged original field compact forward capsule with explicit bare-inner limitation",
+    "Frozen tensor generic no-follow paths/files/metadata/inventory/forward-binding/lease guards explicitly reused",
+    "Aggregate outer metadata plus inner metadata plus numeric quotas admitted before factory",
+    "Recheck both layers/source/leases before factory, before restore and after restore; close engine on failure",
+    "Exclusive output; partial failure receipt; atomic exclusive hard-link metadata publication"
+  ],
+  "tests_authored": [
+    "One actual invented public full fit through all stages, initialization, units, final B, Cseal and own export",
+    "Sameprocess exact state and newH complete inverse before output subset",
+    "Freshprocess no-fit newH full/subset roundtrip; unique LEDGERS snapshots in nested finally and parent finally",
+    "Own schema/config/stage/proof/source/projection strict rejection before factory",
+    "Paired proof oldstate/full U covector/all-B nu/source/fixedunit/initial frame binding",
+    "Both-layer ancestry mutation, patient rename and samepatient support redistribution rejection",
+    "Both metadata plus numeric quota; lease/inventory/exact limits/device/deadline before factory",
+    "Factory mutation closes engine; file symlink explicit host skip; actual Windows junction",
+    "Source closure traversal and exclusive partial failure contracts"
+  ],
+  "action_zeros": {
+    "package_imports": 0,
+    "AST_parses": 0,
+    "compiles": 0,
+    "test_execution": 0,
+    "numerical_execution": 0,
+    "public_fits": 0,
+    "real_data_reads": 0,
+    "image_reads": 0,
+    "weight_reads": 0,
+    "process_inventory_or_control": 0,
+    "server_actions": 0,
+    "Git_actions": 0,
+    "canonical_writes": 0,
+    "agents_created": 0,
+    "chats_created": 0
+  },
+  "limitations": [
+    "Authored source and tests are UNEXECUTED and UNVALIDATED; ROOT owns eventual grouped runtime",
+    "Expected39 authentic source rows are a future traversal obligation, not measured closure",
+    "Bare inner old field API remains loadable without energy-replay trainer authentication",
+    "Hashes/proofs establish local schema/state/source binding, not independent evidence of past execution",
+    "Inherited caller-declared external bookkeeping/resident bounds retain their stated qualifications; no RSS/fullslide/CUDA/efficacy claim",
+    "No old frozen source, authority entry or actual runtime pin modified by this author"
+  ],
+  "stop": "PERMANENT_ALLSTOP: no further writes, imports, AST, compilation, tests, fits, numeric work, Git, server or canonical activity after this receipt"
+}

@@ -1,8 +1,8 @@
 # VirtualST research plan
 
-Version13.26 / 2026-10-21 / D314 tensor computational intake. D211 whole-project reanchor retained.
+Version13.30 / 2026-10-22 / D318 combined root25/app15 review complete; NEW local resource-only qualifier preparation. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
-Current hub V025 01a15ed2-39fb-7cd1-a890-cdd92261b90b; predecessorV024 ALLshared/index/Git/server/source activity STOPPED.
+Current hub V026 01a161c3-797e-7403-b26d-43a0760277ec; predecessorV025 ALLshared/index/Git/server/source activity STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English project records. Routine gpt-6.1-sol/ultra;
 key innovation only gpt-6-astra/ultra; no fallback/runtime attestation.
@@ -54,6 +54,35 @@ Do not rescue old candidates with more steps/rank/data/caps or rewrite old outco
 Correct a concrete issue in a NEW version and charge all fitting work.
 
 ## L2 — Active D253 algorithm/paradigm rebuild
+
+### D318 current: combined review complete; exact resource qualifier next
+
+D318 / 2026-10-22T04:52:54.514432+00:00: combined actual-source full-stack review COMPLETE root25/app15; next30/20. Three new reviewers PERMANENT_ALLSTOP; source39/796authority/20actual MATCH. Current energyA1 computationally accepted, no new real fit. Generic current pointers and reading summary reconciled; original depths/UNKNOWNs/old negative outcomes retained. Next NEW prospective LOCAL resource-only public ownfit profile/supervisor with NEW B+C bank/output, all prior-stage fitting charged, exact external/runtime/data/resource freeze before one invocation. No card released here; serverOFFLINE, finalmainline user-owned.
+
+Classification/owners/dependencies/stoprules: knowledge/research_hub_20261016/project_reanchor_hub026_v001.md. Active selectedA1 and frozen dependencies; unselectedA2/analyticalB/normalizedU/blockGEMM remain separate pending options. Full1129supports B=B1/C1/D1,C=A1, heldempty/Bonly128, K2D4C3m8 and warm/axis/atlas/Uinit/joint1each are a candidate resource shape, not a released card. Candidate1200s/3.5GiB/4GiB is unmeasured; freeze exact budgets first. Reuse convertedassays read-only, never oldbank cacheparent. Strict ownouter/drop/load/H-onlysubset and alpha0 branch honest; zeroheldRNA/callback/score. Original rates/seed/solver/inventory; no threshold/cap rescue.
+
+Earlier dated current labels below are historical.
+
+### D317 current: actual continuation and combined review due
+
+D317 / 2026-10-22T03:58:28.685212+00:00: actual V025 automatic compaction observed. All source/math/review/readiness delegates PERMANENT_ALLSTOP; no compute remains. D316 energy computational source accepted; not zero-execution.796frozen authority ENTRIES+20historical actual source/runtime pins independently rehashedMATCH. Sourceclosure39; five new productionfiles remain exact throughout tests. ONE V026 continuation being prepared via manifests/continuation_20261022_hub_v025.json; READ_ONLY until immutable READY/final actual-ID ACK. Root25/review20/next25 and app14beforecreation->15/review10/next15 are BOTH DUE: safe atomic transfer first, then one combined full-stack actual-source review BEFORE new science/direction release. ServerOFFLINE/no probes/credentials; no actualcard or job, no oldactual retry/PIDpoll. HEADeaf227df300862e6c6d1c40146f2123d5634f269/treeb1f727bea7c5e855581b5cc19ff2eccac736b1b2; currentD315-D317source/math/metadata UNCOMMITTED. Newenergy Gitattrs/rawblob verification/private checkpoint pending. Same solePLAN/repo and continuous user authority; finalmainline user-owned.
+
+Checkpoint: knowledge/research_hub_20261016/native_response_optimization_v001/compaction_checkpoint_hub025.json
+
+### D316 current: energy-replay computational acceptance
+
+D316 / 2026-10-22T03:58:28.685212+00:00: NEW native_response_energy_replay_v001 computational intake COMPLETE:32distinct contracts=31PASS+1host file-symlink SKIP, with21same-production PASS reused and11focused executions(10PASS/1SKIP); no final32-method rerun. Actual Windows junction PASS. Original32-method invocation was interrupted(21PASS/1ERROR/10unfinished), whole elapsed/RSS/full ledger UNKNOWN. Isolated error reproduced a TEST-only cap mismatch: actual nuisance gather71680B was below81920B; test changed to50000B with explicit shape assertion, production5byte-identical. Focused supervisor120.109s/sampled owned-treeRSS516337664B/exit0 describes selected tests only. Two invented fullpublicfits/ownouter, same+freshprocessnewH/subsets and39actual imported source files verified. Known minimum optimizer9attempts/7commits/2rollbacks; interrupted totalUNKNOWN.48newauthorityentries plus748older=796frozen entries;20historical actual pins preserved. Complete native S/U/context/W/image/precision gradients, true scalarAD seeds, one-case energy-graph lifetime and old-state rollback passed. No efficacy/actualencoderCUDA/fullslide/speed or totalRSS gain claim. A1 retains frozenSUM_N/E admission plus own reserve. No newrealcard/fit; serverOFFLINE; finalmainline user-owned.
+
+Authority: knowledge/research_hub_20261016/native_response_optimization_v001/energy_source_intake_v001.json. Next: safe transfer, combined review, then exact NEW local resource-only ownfit qualification; not yet released.
+
+Earlier dated entries below are historical.
+
+### D315 current: complete scalar-energy replay learning
+
+D315 / 2026-10-21T15:38:23.909726+00:00: ROOT FULL final659MD/920JSON native_energy_adjoint_v001 intake COMPLETE;23inputpins MATCH. Selected A1 cuts the original all-B response-unit computation at scalar case energies, preserves actual division/addition/sqrt AD seeds, then replays one old-state case VJP at a time after complete native reversal. Full S/U/context/decoder/W/image/precision and finitePCG paths retained; gradient accumulation need not be bitwise identical. Frozen tensor SUM_N/E admission stays plus own extra scalar/source/fingerprint/proof reservation: no enlarged admissible B or measured wholefit RSS/speed claim. NEW five-file native_response_energy_replay_v001 implementation IN_PROGRESS/UNEXECUTED under exact sourcecontract; ROOT config/learning/integration, disjoint routine backward and persistence authors. Mathematical author PERMANENT_ALLSTOP. Frozen tensor42PASS+1hostskip/748authority+20actual pins preserved. No new actualcard/scientific/environmentjob,serverOFFLINE; oldactualv002 CLOSED/noheld/no score/no retry. Finalmainline user-owned;root24/app14,no reviewdue.
+
+Math intake: knowledge/research_hub_20261016/native_response_optimization_v001/native_energy_adjoint_root_intake_v001.json. Sourcecontract: coordination/research_hub_20261016/NATIVE_ENERGY_REPLAY_SOURCE_v001.md. ROOT executes only necessary NEW invented gradient/lifetime/oldstate/rollback/publicfit/ownouter/freshprocess contracts after ALLsourceSTOP, then sustains maturation before GROUPED real validation.
+
 
 ### D314 current: tensor computational closure and native-adjoint maturation
 
@@ -965,3 +994,8 @@ D313 / 2026-10-21T14:15:01.412724+00:00: actual V024 automatic compaction observ
 
 
 D313 FINAL ACTUAL-ID REGISTRATION / 2026-10-21T14:31:02.774733+00:00: READY sole hub V025 01a15ed2-39fb-7cd1-a890-cdd92261b90b; predecessor V024 01a15e53-1f4a-7ca3-a01c-cd984db6b1a6 permanently ALL shared/index/Git/server/source activity STOPPED after this final registration. Immutable child READY58414B/SHA b51d29b7a568790ebba04ef4e0bdc2d8ac7f4ac3c7cf8e9c241098174badd22c independently verified with106critical/12draft/2authorreceipt/705frozen authority ENTRIES/20actualsource-runtime MATCH, plus8unchanged preparation canonical+2creation metadata. NEWtensor5source/4fixture-test/2tools remains UNEXECUTED_UNVALIDATED,42authored methods ZEROexecution; expectedruntimeclosure34 UNVERIFIED. All V024 source/math/review helpers permanentlyALLSTOP; final static review no open correctness finding. Frozenfield53/fullmetric36PASS+1hostskip retained. Actualv002 CLOSED7200.015s/3exports/57attempt56commit1rollback/0heldtruth/no efficacy score; fourth eco partialweights NOTexported, no retry/no oldPIDpoll. Sidebar58/membertrue;root24/review20/next25,app14/review10/next15,no due review. ServerOFFLINE/no probes/connections/credentials; HEADb9cbe84/tree1a606f7 exactprivate sync historical receipt retained,currenttensor/math/canonical UNCOMMITTED. Continuous authorized method-first construction and final scientific mainline user-owned.
+
+
+## D317 final sole-owner registration
+
+D317 FINAL ACTUAL-ID REGISTRATION / 2026-10-22T04:36:32.717318+00:00: READY sole hub V026 01a161c3-797e-7403-b26d-43a0760277ec; predecessor V025 01a15ed2-39fb-7cd1-a890-cdd92261b90b permanently ALL shared/index/Git/server/source activity STOPPED after this registration. Exact child READY independently pinned;150critical,8unchanged preparationcanonical+2creationpins and796frozen authority ENTRIES+20historical actualsource/runtime MATCH. D316 energy31PASS+1hostskip across32distinct with21same-sourcePASS reuse+11focused, not final32suite; sourceclosure39. Two confirmed invented publicfits/ownouter/newH, min9attempt7commit2rollback; original interrupted totalwork/elapsed/RSSUNKNOWN. Production5byte-identical, only testcap repair. All source/math/review/readiness helpers PERMANENT_ALLSTOP; no compute/card/realenergyfit. Oldactualv002 CLOSED7200.015s/3exports/57attempt56commit1rollback/0held/no score/no retry/no oldPIDpoll. Sidebar59/membertrue. Root25/review20/next25 and APP15/review10/next15 BOTH DUE: successor completes ONE combined actual-source full-stack review after ACK BEFORE new science/direction release, then prepares exact NEW finite LOCAL resource-only qualification under continuingD285. NEW B+Cbank/output avoids oldcachewrites; all fitting counted, realtensoradmission follows earlyfit, budgets/source/runtime need prospectivefreeze. ServerOFFLINE/no probes/credentials; finalmainline user-owned. HEADeaf227df300862e6c6d1c40146f2123d5634f269; D315-D317source/math/canonical UNCOMMITTED and newenergyrawblob/privatecheckpoint pending. No scientific source/data/threshold/card/result changes in this final administrative transfer.

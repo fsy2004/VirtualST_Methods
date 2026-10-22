@@ -278,7 +278,7 @@
   "created_utc": "2026-10-16T23:32:04.345168+08:00",
   "user_authority_thread": "01a144e4-c50e-7713-8be6-eea9fd8787db",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "D313_V025_SOLE_HUB_AFTER_ACK_TENSOR_DRAFT_UNEXECUTED_ALL_PREDECESSORS_STOPPED",
+  "coordination_status": "D318_V026_SOLE_HUB_COMBINED_ROOT25_APP15_REVIEW_COMPLETE_NEW_QUALIFIER_PENDING",
   "launching_thread": "01a144e4-c50e-7713-8be6-eea9fd8787db",
   "method_worker": {
     "thread_id": "01a14d5b-d9f9-77d1-b009-1565ef7d96b0",
@@ -535,24 +535,24 @@
     }
   },
   "central_hub": {
-    "thread_id": "01a15ed2-39fb-7cd1-a890-cdd92261b90b",
+    "thread_id": "01a161c3-797e-7403-b26d-43a0760277ec",
     "host": "local",
     "scope_spec": "coordination/research_hub_20261016/HUB_BOOTSTRAP.md",
-    "canonical_ownership": "SOLE_CANONICAL_OWNER_V025_AFTER_D313_ACK",
-    "title": "VirtualST 项目中枢 V025：张量原生学习与完整方法构建",
-    "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_FINAL_IDENTITY_ACK",
-    "accepted_utc": "2026-10-21T14:31:02.774733+00:00",
+    "canonical_ownership": "SOLE_CANONICAL_OWNER_V026_AFTER_D317_ACK",
+    "title": "VirtualST 项目中枢 V026：完整方法整合与本地资源资格",
+    "status": "SOLE_ACTIVE_CANONICAL_OWNER_V026",
+    "accepted_utc": "2026-10-22T04:36:32.717318+00:00",
     "decision": "D181",
-    "latest_decision": "D314",
-    "continuation_receipt": "manifests/continuation_20261021_hub_v024.json",
-    "predecessor_thread_id": "01a15e53-1f4a-7ca3-a01c-cd984db6b1a6",
+    "latest_decision": "D318",
+    "continuation_receipt": "manifests/continuation_20261022_hub_v025.json",
+    "predecessor_thread_id": "01a15ed2-39fb-7cd1-a890-cdd92261b90b",
     "predecessor_canonical_writes": "ALL_SHARED_INDEX_GIT_SERVER_SOURCE_STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
     "actual_run_ownership": {
       "release": "manifests/query_pilot_development_20261017_release_v001.json",
       "output_dir": "work/method_construction_20261016/query_pilot_v001/actual_run01",
       "status": "NUMERICAL_COMPLETE_INDEPENDENTLY_VERIFIED_CLI_EXIT1_PRESERVED"
     },
-    "registered_utc": "2026-10-21T14:31:02.774733+00:00",
+    "registered_utc": "2026-10-22T04:36:32.717318+00:00",
     "actual_sampling_run_ownership": {
       "release": "manifests/query_sampling_development_20261017_release_v001.json",
       "config_sha256": "4ba3ed3265a68d712552d1b531e5e303edd7c4561b33dda8668bc05645fa6263",
@@ -776,11 +776,13 @@
   ],
   "last_hub_reconciled_utc": "2026-10-21T14:31:02.774733+00:00",
   "latest_private_sync": {
-    "status": "VERIFIED_EXACT_PRIVATE_REMOTE_COMMIT_TREE",
-    "head": "b9cbe84e7edc07e954cc67ce2e9ae2a0db1b3487",
-    "tree": "1a606f76113e57b3dd62c17afd2c3745ef841104",
-    "receipt": "work/research_hub_20261016/private_sync_hub024_v001.json",
-    "raw_blob_files_verified": 66
+    "receipt": "work/research_hub_20261016/private_sync_hub025_v001.json",
+    "status": "VERIFIED_OWNED_PRIVATE_REMOTE_EXACT_COMMIT_AND_TREE",
+    "head": "eaf227df300862e6c6d1c40146f2123d5634f269",
+    "tree": "b1f727bea7c5e855581b5cc19ff2eccac736b1b2",
+    "raw_blob_files_verified": 36,
+    "recorded_utc": "2026-10-21T14:58:13.569229+00:00",
+    "scope": "Accepted D314 smalltext/source; active native-energy math excluded"
   },
   "hub_role_history": [
     {
@@ -1084,6 +1086,15 @@
       },
       "stopped_utc": "2026-10-21T14:31:02.774733+00:00",
       "successor_thread_id": "01a15ed2-39fb-7cd1-a890-cdd92261b90b"
+    },
+    {
+      "thread_id": "01a15ed2-39fb-7cd1-a890-cdd92261b90b",
+      "role": "CENTRAL_HUB_V025",
+      "status": "PERMANENT_ALL_SHARED_INDEX_GIT_SERVER_SOURCE_STOPPED",
+      "successor": "01a161c3-797e-7403-b26d-43a0760277ec",
+      "decision": "D317",
+      "registered_utc": "2026-10-22T04:36:32.717318+00:00",
+      "receipt": "manifests/continuation_20261022_hub_v025.json"
     }
   ],
   "continuing_user_authority_20261017": {
@@ -1107,7 +1118,7 @@
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST 方法研究",
     "kind": "custom_sidebar_section",
-    "verified_items": 58,
+    "verified_items": 59,
     "saved_local_project_registered": false,
     "literature_v002_membership_verified": true,
     "hub_v003_membership_verified": true,
@@ -1121,9 +1132,9 @@
     "method_v012_membership_verified": true,
     "hub_v008_membership_verified": true,
     "hub_v009_membership_verified": true,
-    "item_count": 58,
+    "item_count": 59,
     "child_membership_verified": true,
-    "checked_utc": "2026-10-21T14:17:21.890498+00:00",
+    "checked_utc": "2026-10-22T04:00:45.588364+00:00",
     "hub_v016_membership_verified": true,
     "hub_v018_membership_verified": true,
     "hub_v019_membership_verified": true,
@@ -1132,7 +1143,8 @@
     "hub_v022_membership_verified": true,
     "hub_v023_membership_verified": true,
     "hub_v024_membership_verified": true,
-    "hub_v025_membership_verified": true
+    "hub_v025_membership_verified": true,
+    "hub_v026_membership_verified": true
   },
   "literature_role_history": [
     {
@@ -1813,23 +1825,23 @@
   },
   "pending_hub_continuation": {
     "status": "TRANSFERRED_PREDECESSOR_FROZEN",
-    "event": "HUB_V024_20261021_OBSERVED_AUTOMATIC_COMPACTION",
-    "receipt": "manifests/continuation_20261021_hub_v024.json",
-    "predecessor_thread_id": "01a15e53-1f4a-7ca3-a01c-cd984db6b1a6",
-    "child_thread_id": "01a15ed2-39fb-7cd1-a890-cdd92261b90b",
+    "event": "HUB_V025_20261022_OBSERVED_AUTOMATIC_COMPACTION",
+    "receipt": "manifests/continuation_20261022_hub_v025.json",
+    "predecessor_thread_id": "01a15ed2-39fb-7cd1-a890-cdd92261b90b",
+    "child_thread_id": "01a161c3-797e-7403-b26d-43a0760277ec",
     "root_create_calls": 1,
     "all_source_helpers_stopped": true,
-    "joint_project_review_due_after_ack": false,
-    "creation_confirmed_utc": "2026-10-21T14:17:21.890498+00:00",
-    "D246_creation_count_after": 14,
-    "sidebar_items_verified": 58,
+    "joint_project_review_due_after_ack": true,
+    "creation_confirmed_utc": "2026-10-22T03:59:42.753846+00:00",
+    "D246_creation_count_after": 15,
+    "sidebar_items_verified": 59,
     "sidebar_child_membership_verified": true,
-    "registered_utc": "2026-10-21T14:31:02.774733+00:00",
+    "registered_utc": "2026-10-22T04:36:32.717318+00:00",
     "readonly_ready_received": true,
     "readonly_ready": {
-      "path": "work/research_hub_20261016/hub024_child_readonly_READY.json",
-      "bytes": 58414,
-      "sha256": "b51d29b7a568790ebba04ef4e0bdc2d8ac7f4ac3c7cf8e9c241098174badd22c"
+      "path": "work/research_hub_20261016/hub025_child_readonly_READY.json",
+      "bytes": 76131,
+      "sha256": "268a52c8125ecc3aa222b605b71987d7f3e14f19d6083160212f4eeeb7c18d7c"
     }
   },
   "method_role_history": [
@@ -2744,26 +2756,29 @@
     "source_intake": "knowledge/research_hub_20261016/native_relation_v002/source_intake_v001.json"
   },
   "joint_full_stack_review": {
-    "decision": "D287",
-    "plan_version": "13.3",
-    "intake": "knowledge/research_hub_20261016/project_reanchor_hub021_v001.md",
+    "decision": "D318",
+    "plan_version": "13.30",
+    "root_count": 25,
+    "creation_count": 15,
+    "intake": "knowledge/research_hub_20261016/project_reanchor_hub026_v001.md",
     "pin": {
-      "path": "knowledge/research_hub_20261016/project_reanchor_hub021_v001.md",
-      "bytes": 9141,
-      "sha256": "4824212473d41e7a605dab3af7ac9cac8a39ee9b761ee493415c81684cb0fd1f"
+      "path": "knowledge/research_hub_20261016/project_reanchor_hub026_v001.md",
+      "bytes": 9504,
+      "sha256": "f366ab82cda186adc6a781c6a3b6729de2bbac5f51fe71865546490060ec594b"
     },
-    "completed_utc": "2026-10-20T13:30:02.822760+00:00",
+    "completed_utc": "2026-10-22T04:52:54.514432+00:00",
     "coverage": [
-      "actual code/interfaces",
-      "model mathematics/literature",
-      "source/assay/patients",
-      "environment/resources",
-      "outputs/negative provenance",
+      "actualcode/interfaces/resources",
+      "mathematics/positiveoperation",
+      "original literature/readdepth/gaps",
+      "data/source/assay/patients",
+      "runtime/encoder/budgets",
+      "outputs/negativeclaims/UNKNOWN",
       "roles/dependencies",
-      "live Git/private sync/navigation"
+      "Git/privateidentity/index/navigation"
     ],
-    "changed_plan": "Implement coherent NEW optimized residual-native vertical path and independent controls, then grouped finite local real validation after maturation",
-    "limits": "Bounded actual-source review; no old scientific rerun or efficacy claim"
+    "changed_plan": "Construct exact NEW LOCAL ownfit resource qualifier from accepted39source with NEW B+C bank/output, then prospective finite freeze and one invocation under continuingD285 if ready; no scientific efficacy release from review",
+    "limits": "Bounded source/metadata/evidence audit; no whole-repository/full-paper reread, new scientific results or settled test rerun"
   },
   "hub016_review_delegates": {
     "requested_model": "gpt-6.1-sol",
@@ -4099,7 +4114,7 @@
     "owner": "/root/h25_native_energy_adjoint_math",
     "requested_model": "gpt-6-astra",
     "reasoning_effort": "ultra",
-    "status": "MATH_ONLY_NEW_TWO_FILE_CONSTRUCTION_ACTIVE",
+    "status": "PERMANENT_ALLSTOP_ROOT_FULL_INTAKE_COMPLETE",
     "files": [
       "knowledge/research_hub_20261016/native_response_optimization_v001/native_energy_adjoint_v001.md",
       "knowledge/research_hub_20261016/native_response_optimization_v001/native_energy_adjoint_v001.json"
@@ -4107,6 +4122,179 @@
     "purpose": "Complete bounded all-B native response-energy adjoint with full S/U/context and original objective/nu; no measured throughput gain",
     "source_or_runtime_allowed": false,
     "scientific_card": false,
-    "server": "OFFLINE"
+    "server": "OFFLINE",
+    "root_intake": "knowledge/research_hub_20261016/native_response_optimization_v001/native_energy_adjoint_root_intake_v001.json"
+  },
+  "hub025_energy_replay_source": {
+    "owner": "01a15ed2-39fb-7cd1-a890-cdd92261b90b",
+    "status": "COMPUTATIONAL31PASS_1HOST_FILE_SYMLINK_SKIP_WITH_SAME_SOURCE_REUSE",
+    "contract": "coordination/research_hub_20261016/NATIVE_ENERGY_REPLAY_SOURCE_v001.md",
+    "root": [
+      "contracts.py",
+      "learning.py",
+      "__init__.py",
+      "sharedfixture/learningtests/tools/integration/canonical/Git"
+    ],
+    "backward": {
+      "task": "/root/h25_energy_backward",
+      "status": "PERMANENT_ALLSTOP",
+      "files": [
+        "backward.py",
+        "test_energy_backward.py",
+        "energy_backward_implementation_v001.json"
+      ]
+    },
+    "persistence": {
+      "task": "/root/h25_energy_persistence",
+      "status": "PERMANENT_ALLSTOP",
+      "files": [
+        "persistence.py",
+        "test_energy_persistence.py",
+        "energy_persistence_implementation_v001.json"
+      ]
+    },
+    "model": "gpt-6.1-sol",
+    "effort": "ultra",
+    "imports_AST_compile_numerics_fits": "CONSTRUCTED_ONLY_SEE_INTAKE",
+    "actual_card": false,
+    "server": "OFFLINE",
+    "readonly_review": {
+      "task": "/root/h25_energy_readonly_review",
+      "status": "PERMANENT_ALLSTOP_NO_OPEN_FINDING"
+    },
+    "source_checkpoint": "work/research_hub_20261016/energy_replay_v001/h25_source_checkpoint_v001.json",
+    "authored_methods": 32,
+    "root_source_writes": "PERMANENT_ALLSTOP_FOR_TRANSFER",
+    "source_intake": "knowledge/research_hub_20261016/native_response_optimization_v001/energy_source_intake_v001.json",
+    "executed_methods": 32,
+    "coverage": {
+      "distinct_methods": 32,
+      "PASS": 31,
+      "SKIP": 1,
+      "reused_completed_same_production_PASS": 21,
+      "focused_methods_executed": 11,
+      "focused_PASS": 10,
+      "focused_SKIP": 1,
+      "final_32_method_suite_rerun": false,
+      "reused_methods": [
+        "test_energy_backward.EnergyBackwardContracts.test_closed_proof_rejects_crossfield_and_type_tampering_without_model_or_io",
+        "test_energy_backward.EnergyBackwardContracts.test_deadline_from_replay_hook_retains_original_timeout_and_no_case_return",
+        "test_energy_backward.EnergyBackwardContracts.test_exact_extra_reserve_edge_and_total_resident_bound_precede_value_guard",
+        "test_energy_backward.EnergyBackwardContracts.test_full_native_all_parameter_gradients_match_frozen_and_shared_patient_unit",
+        "test_energy_backward.EnergyBackwardContracts.test_late_case_original_exception_and_partial_returns_are_retained",
+        "test_energy_backward.EnergyBackwardContracts.test_prepared_guard_rejects_mutation_before_capture_response",
+        "test_energy_backward.EnergyBackwardContracts.test_repeated_root_zero_rhs_complete_native_backward_matches_original",
+        "test_energy_backward.EnergyBackwardContracts.test_replay_parameter_mutation_rejects_before_first_case_and_keeps_failure_metadata",
+        "test_energy_backward.EnergyBackwardContracts.test_saved_tensor_lifetimes_allow_at_most_one_energy_replay_case_graph",
+        "test_energy_backward.EnergyBackwardContracts.test_scalar_tape_matches_exact_original_energy_nu_and_actual_native_kappa",
+        "test_energy_backward.EnergyBackwardContracts.test_zero_scalar_seed_and_exact_zero_energy_case_still_reverse_every_case",
+        "test_energy_learning.EnergyLearningContracts.test_actual_joint_uses_complete_old_native_covector_and_old_manifold_state",
+        "test_energy_learning.EnergyLearningContracts.test_extra_budget_rejects_before_optimizer_snapshot_or_native_backward",
+        "test_energy_learning.EnergyLearningContracts.test_last_case_old_state_mutation_rolls_back_and_publishes_no_proof",
+        "test_energy_learning.EnergyLearningContracts.test_late_failure_restores_parameters_gradients_flags_modes_and_RNG_without_proofs",
+        "test_energy_learning.EnergyLearningContracts.test_public_case_tape_limit_rejects_before_fit_directory",
+        "test_energy_persistence.EnergyPersistenceContracts.test_actual_Windows_junction_rejected_without_factory",
+        "test_energy_persistence.EnergyPersistenceContracts.test_aggregate_both_metadata_and_numeric_quota",
+        "test_energy_persistence.EnergyPersistenceContracts.test_authentic_source_closure_duplicate_metadata_and_exclusive_failed_save",
+        "test_energy_persistence.EnergyPersistenceContracts.test_factory_outer_or_inner_mutation_detected_before_restore_and_engine_closed",
+        "test_energy_persistence.EnergyPersistenceContracts.test_fresh_process_new_H_subset_without_fit_and_finally_unique_ledgers"
+      ],
+      "focused_methods": [
+        "test_energy_backward.EnergyBackwardContracts.test_receiver_nuisance_array_rejects_before_any_field_guard_or_capture",
+        "test_energy_persistence.EnergyPersistenceContracts.test_invalid_actual_report_rejected_before_predictor_freezing",
+        "test_energy_persistence.EnergyPersistenceContracts.test_new_entry_requires_outer_and_discloses_bare_inner_old_API_limitation",
+        "test_energy_persistence.EnergyPersistenceContracts.test_no_follow_numeric_file_symlink_host_skip_explicit",
+        "test_energy_persistence.EnergyPersistenceContracts.test_nonregular_numeric_and_metadata_rejected",
+        "test_energy_persistence.EnergyPersistenceContracts.test_outer_numeric_inventory_limits_device_and_deadline_before_factory",
+        "test_energy_persistence.EnergyPersistenceContracts.test_paired_proof_native_covector_old_state_and_source_binding",
+        "test_energy_persistence.EnergyPersistenceContracts.test_public_full_fit_immutable_own_report_paired_proofs_and_compact_projection",
+        "test_energy_persistence.EnergyPersistenceContracts.test_rehashed_own_schema_config_proof_source_and_projection_before_factory",
+        "test_energy_persistence.EnergyPersistenceContracts.test_same_process_exact_state_and_new_H_fullcase_before_output_subset",
+        "test_energy_persistence.EnergyPersistenceContracts.test_self_consistent_paired_prepared_ancestry_rejected_before_factory"
+      ]
+    }
+  },
+  "hub025_energy_real_readiness": {
+    "status": "PERMANENT_ALLSTOP_METADATA_SOURCE_ONLY_ZERO_WRITES_IMPORTS_COMPUTE_PAYLOADREADS",
+    "source_paths": [
+      "tools/research_hub_20261016/run_optimized_actual_local_v002.py",
+      "tools/research_hub_20261016/profile_optimized_assay_v004.py",
+      "src/virtualst/native_response_optimized_v001/adapters.py",
+      "manifests/native_response_optimized_local_20261020_inputs_v001.json"
+    ],
+    "local_inputs": "All12image/count/selection paths exist with manifest lengths/noFileInfo reparse; B supports295/177/309,C348. Missing convertedrows0/1/3/2 preserved, no fresh large hashes.",
+    "assay_ancestors": "work/research_hub_20261016/native_response_optimized_local_actual_v001/run01/original_assays/{B1,C1,D1,A1}",
+    "runtime_metadata": {
+      "python": "C:/Users/fsy/AppData/Local/Programs/Python/Python312/python.exe",
+      "torch": "2.6.0+cu124",
+      "torchvision": "0.21.0+cu124",
+      "numpy": "2.4.6",
+      "Pillow": "12.3.0",
+      "psutil": "7.2.2",
+      "isolated_timm": "1.0.30",
+      "weight_bytes": 343240902,
+      "loader": "data/runtime/b13_pkgs; strict timm origin/no fallback"
+    },
+    "not_verified": "No import/CUDA availability/fresh payloadhash/fullfit throughput/budget success. Preserve base_reference external vision source/license/weight hashes separately from old20pins(18science+2oldscripts).",
+    "scientific_limits": "printedoligo(dT)1kST, all8adaptive; donor/block aliases,physicalMPP/capture,pretrain overlap,clinical labels unresolved; no finecelltruth/efficacy/mainline."
+  },
+  "hub026_joint_review": {
+    "owner": "01a161c3-797e-7403-b26d-43a0760277ec",
+    "status": "COMPLETE_ALL_REVIEWERS_PERMANENT_ALLSTOP",
+    "root_count": 25,
+    "app_count": 15,
+    "registered_utc": "2026-10-22T04:39:47.297886+00:00",
+    "backup": "work/research_hub_20261016/hub026_pre_D318",
+    "scopes": {
+      "code_resources": {
+        "task": "/root/h26_review_code_resources",
+        "requested_model": "gpt-6.1-sol",
+        "effort": "ultra",
+        "status": "PERMANENT_ALLSTOP",
+        "file": "knowledge/research_hub_20261016/reanchor_hub026_code_resources_v001.json"
+      },
+      "math_literature": {
+        "task": "/root/h26_review_math_literature",
+        "requested_model": "gpt-6.1-sol",
+        "effort": "ultra",
+        "status": "PERMANENT_ALLSTOP",
+        "file": "knowledge/research_hub_20261016/reanchor_hub026_math_literature_v001.json"
+      },
+      "data_outputs": {
+        "task": "/root/h26_review_data_outputs",
+        "requested_model": "gpt-6.1-sol",
+        "effort": "ultra",
+        "status": "PERMANENT_ALLSTOP",
+        "file": "knowledge/research_hub_20261016/reanchor_hub026_data_outputs_v001.json"
+      }
+    },
+    "root_scope": "Git/private identity/index/navigation/solePLAN and integrated report",
+    "science_card_release": false,
+    "server": "OFFLINE_NO_PROBES_CONNECTIONS_CREDENTIALS",
+    "completed_utc": "2026-10-22T04:52:54.514432+00:00",
+    "intake": "knowledge/research_hub_20261016/project_reanchor_hub026_v001.md",
+    "receipts": [
+      {
+        "path": "knowledge/research_hub_20261016/reanchor_hub026_code_resources_v001.json",
+        "bytes": 40555,
+        "sha256": "7014f376d8f5155ed0d1860e23e6d5a0306538670c2dd3819da78b61d9f27cec"
+      },
+      {
+        "path": "knowledge/research_hub_20261016/reanchor_hub026_math_literature_v001.json",
+        "bytes": 32234,
+        "sha256": "fc01fffd5a770ab0786dfd69120d644d39ea2e094ff49d0d900107457c2f87fd"
+      },
+      {
+        "path": "knowledge/research_hub_20261016/reanchor_hub026_data_outputs_v001.json",
+        "bytes": 35116,
+        "sha256": "7f8ea9c09f7bdf6a2b35e7ff52e5541efabf3b8e7c0b1fb6b838211b090c607d"
+      }
+    ]
+  },
+  "current_outcome_routing": {
+    "old_actual_v002": "CLOSED_NOHELD_NOSCORE_NO_RETRY_NO_PIDPOLL",
+    "authority": "manifests/native_response_optimized_local_actual_20261021_result_v002.json",
+    "historical_process_snapshots": "Nested dated alive/running fields are historical; top-level current_scientific_process=null and terminal result are current",
+    "current_A1_count_access": "Current input manifest includes A1 counts as C; old query-identity unavailable is historical"
   }
 }

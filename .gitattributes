@@ -585,3 +585,9 @@ src/virtualst/native_response_tensor_metric_v001/** -text whitespace=blank-at-eo
 tests/native_response_tensor_metric_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 tools/research_hub_20261016/run_tensor_constructed_v001.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 tools/research_hub_20261016/supervise_tensor_constructed_v001.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# D318 preserve accepted A1 energy-replay source, tests and constructed-tool bytes.
+src/virtualst/native_response_energy_replay_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+tests/native_response_energy_replay_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+tools/research_hub_20261016/run_energy_constructed_v001.py -text
+tools/research_hub_20261016/supervise_energy_constructed_v001.py -text

@@ -3,7 +3,7 @@
   "scope": "central_hub_lineage_project_level; worker-role recoveries remain separate",
   "direct_user_instruction_date": "2026-10-17",
   "cadence_observed_compactions": 5,
-  "observed_event_count": 24,
+  "observed_event_count": 25,
   "observed_events": [
     {
       "event": "HUB_V001_20261017_OBSERVED_AUTOMATIC_COMPACTION",
@@ -143,17 +143,48 @@
       "receipt": "manifests/continuation_20261021_hub_v024.json",
       "recorded_observed_event": true,
       "recorded_utc": "2026-10-21T14:15:01.412724+00:00"
+    },
+    {
+      "event": "HUB_V025_20261022_OBSERVED_AUTOMATIC_COMPACTION",
+      "receipt": "manifests/continuation_20261022_hub_v025.json",
+      "recorded_observed_event": true,
+      "recorded_utc": "2026-10-22T03:58:28.685212+00:00"
     }
   ],
-  "current_review": "COMPLETE_ROOT20_APP10_D287",
+  "current_review": "COMPLETE_ROOT25_APP15_D318",
   "review_started_utc": "2026-10-17T02:50:11.233366+00:00",
-  "last_completed_project_review_count": 20,
-  "next_due_after_this_review": 25,
+  "last_completed_project_review_count": 25,
+  "next_due_after_this_review": 30,
   "review_contract": "Reread full project entry/source architecture, method/run evidence, USER_RESEARCH_PROMPT, solePLAN and principles; reconcile task alignment before choosing next method/algorithm. Log actual read coverage and resulting plan.",
   "each_compaction_rule_retained": "Full mandate/PLAN/principles recovery and verified one-successor procedure remain required after every actual compaction.",
   "no_inference": "Do not guess context capacity or infer a new event from reading a historical receipt; no duplicate children or background automation.",
-  "review_completed_utc": "2026-10-20T13:30:02.822760+00:00",
+  "review_completed_utc": "2026-10-22T04:52:54.514432+00:00",
   "completed_review": {
+    "decision": "D318",
+    "plan_version": "13.30",
+    "root_count": 25,
+    "creation_count": 15,
+    "intake": "knowledge/research_hub_20261016/project_reanchor_hub026_v001.md",
+    "pin": {
+      "path": "knowledge/research_hub_20261016/project_reanchor_hub026_v001.md",
+      "bytes": 9504,
+      "sha256": "f366ab82cda186adc6a781c6a3b6729de2bbac5f51fe71865546490060ec594b"
+    },
+    "completed_utc": "2026-10-22T04:52:54.514432+00:00",
+    "coverage": [
+      "actualcode/interfaces/resources",
+      "mathematics/positiveoperation",
+      "original literature/readdepth/gaps",
+      "data/source/assay/patients",
+      "runtime/encoder/budgets",
+      "outputs/negativeclaims/UNKNOWN",
+      "roles/dependencies",
+      "Git/privateidentity/index/navigation"
+    ],
+    "changed_plan": "Construct exact NEW LOCAL ownfit resource qualifier from accepted39source with NEW B+C bank/output, then prospective finite freeze and one invocation under continuingD285 if ready; no scientific efficacy release from review",
+    "limits": "Bounded source/metadata/evidence audit; no whole-repository/full-paper reread, new scientific results or settled test rerun"
+  },
+  "previous_completed_review": {
     "decision": "D287",
     "plan_version": "13.3",
     "intake": "knowledge/research_hub_20261016/project_reanchor_hub021_v001.md",
@@ -175,32 +206,15 @@
     "changed_plan": "Implement coherent NEW optimized residual-native vertical path and independent controls, then grouped finite local real validation after maturation",
     "limits": "Bounded actual-source review; no old scientific rerun or efficacy claim"
   },
-  "previous_completed_review": {
-    "decision": "D263",
-    "plan_version": "11.0",
-    "intake": "knowledge/research_hub_20261016/project_reanchor_hub016_v001.md",
-    "pin": {
-      "path": "knowledge/research_hub_20261016/project_reanchor_hub016_v001.md",
-      "bytes": 10576,
-      "sha256": "7e318d8549b6f71ac07e66bee90743ac7b9000f5ea19c68e2df5116f7cc2c786"
-    },
-    "completed_utc": "2026-10-18T09:48:29.895853+00:00",
-    "coverage": [
-      "Bounded root+three independent actual-source coverage documented in intake",
-      "Code/math/literature/data-assay-patient/environment/outputs/roles/Git/navigation"
-    ],
-    "changed_plan": "Complete D261 then finite-patient reference-use construction under D253; actual queue EMPTY",
-    "limits": "Not exhaustive historical line/paper rereading; no new science"
-  },
   "conversation_creation_review": {
     "authority": "D246 direct user2026-10-18",
     "effective_utc": "2026-10-18T03:59:24.241932+00:00",
     "cadence_confirmed_new_conversations": 5,
     "scope": "All newly created VirtualST app chats across roles after adoption",
     "count_at_adoption": 0,
-    "confirmed_creation_count": 14,
-    "last_completed_review_creation_count": 10,
-    "next_due_creation_count": 15,
+    "confirmed_creation_count": 15,
+    "last_completed_review_creation_count": 15,
+    "next_due_creation_count": 20,
     "creations": [
       {
         "creation_number": 1,
@@ -341,6 +355,16 @@
         "creation_confirmed_utc": "2026-10-21T14:17:21.890498+00:00",
         "actual_tool_result_confirmed": true,
         "title": "VirtualST 项目中枢 V025：张量原生学习与完整方法构建"
+      },
+      {
+        "creation_number": 15,
+        "thread_id": "01a161c3-797e-7403-b26d-43a0760277ec",
+        "host": "local",
+        "role": "CENTRAL_HUB_V026",
+        "event": "HUB_V025_20261022_OBSERVED_AUTOMATIC_COMPACTION",
+        "creation_confirmed_utc": "2026-10-22T03:59:42.753846+00:00",
+        "actual_tool_result_confirmed": true,
+        "title": "VirtualST 项目中枢 V026：完整方法整合与本地资源资格"
       }
     ],
     "historical_total_before_adoption": "UNKNOWN_NOT_BACKFILLED_FROM_SIDEBAR",
@@ -405,13 +429,38 @@
         "limits": "Bounded actual-source review; no old scientific rerun or efficacy claim",
         "creation_count": 10,
         "root_count": 20
+      },
+      {
+        "decision": "D318",
+        "plan_version": "13.30",
+        "root_count": 25,
+        "creation_count": 15,
+        "intake": "knowledge/research_hub_20261016/project_reanchor_hub026_v001.md",
+        "pin": {
+          "path": "knowledge/research_hub_20261016/project_reanchor_hub026_v001.md",
+          "bytes": 9504,
+          "sha256": "f366ab82cda186adc6a781c6a3b6729de2bbac5f51fe71865546490060ec594b"
+        },
+        "completed_utc": "2026-10-22T04:52:54.514432+00:00",
+        "coverage": [
+          "actualcode/interfaces/resources",
+          "mathematics/positiveoperation",
+          "original literature/readdepth/gaps",
+          "data/source/assay/patients",
+          "runtime/encoder/budgets",
+          "outputs/negativeclaims/UNKNOWN",
+          "roles/dependencies",
+          "Git/privateidentity/index/navigation"
+        ],
+        "changed_plan": "Construct exact NEW LOCAL ownfit resource qualifier from accepted39source with NEW B+C bank/output, then prospective finite freeze and one invocation under continuingD285 if ready; no scientific efficacy release from review",
+        "limits": "Bounded source/metadata/evidence audit; no whole-repository/full-paper reread, new scientific results or settled test rerun"
       }
     ]
   },
   "joint_review_pending": {
-    "root_count": 20,
-    "confirmed_creation_count": 10,
-    "status": "COMPLETE_D287"
+    "root_count": 25,
+    "confirmed_creation_count": 15,
+    "status": "COMPLETE_D318_NEXT_ROOT30_APP20"
   },
   "completed_review_history": [
     {

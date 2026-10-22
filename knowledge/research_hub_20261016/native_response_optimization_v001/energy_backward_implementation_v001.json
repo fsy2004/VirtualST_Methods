@@ -1,0 +1,138 @@
+{
+  "schema": "virtualst.energy_replay.backward_authorship.v001",
+  "status": "PERMANENT_ALLSTOP_SOURCE_ONLY_UNEXECUTED_UNVALIDATED",
+  "owner": "/root/h25_energy_backward",
+  "sole_hub": "01a15ed2-39fb-7cd1-a890-cdd92261b90b",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "requested_routing": {"model": "gpt-6.1-sol", "reasoning_effort": "ultra", "fallback": false},
+  "runtime_identity": "Not independently attested; requested configuration only",
+  "scope": [
+    "src/virtualst/native_response_energy_replay_v001/backward.py",
+    "tests/native_response_energy_replay_v001/test_energy_backward.py",
+    "knowledge/research_hub_20261016/native_response_optimization_v001/energy_backward_implementation_v001.json"
+  ],
+  "authored_raw_pins": [
+    {"path": "src/virtualst/native_response_energy_replay_v001/backward.py", "bytes": 43158, "lines": 762, "sha256": "3faeed3404cc810a4a5727d886d8d34dd887267a6c416f2aaa8c86d0159e6f39"},
+    {"path": "tests/native_response_energy_replay_v001/test_energy_backward.py", "bytes": 21744, "lines": 395, "sha256": "2f77eb27b8aefe574dfca431cd5f9384dfa5b9c8a74e3be668c1e11a6574255a"}
+  ],
+  "contract_pin": {"path": "coordination/research_hub_20261016/NATIVE_ENERGY_REPLAY_SOURCE_v001.md", "bytes": 8972, "sha256": "9b1b81fa9cab4b183e6bdcf7c29431677365c8d18ee02e2cce0d22fd322603c1"},
+  "frozen_input_raw_pins": [
+    {"path": "src/virtualst/native_response_tensor_metric_v001/metric.py", "bytes": 60540, "sha256": "10f57c0931fcb4f1a65ecdf114ca2b553a8a0ea3e5af711f16bec675a267083c"},
+    {"path": "src/virtualst/native_response_tensor_metric_v001/contracts.py", "bytes": 1612, "sha256": "f35d2681d169177e47a98eb8c17b3b1c868528c4e8ea524169cd53942e81144c"},
+    {"path": "src/virtualst/native_response_tensor_metric_v001/persistence.py", "bytes": 32754, "sha256": "8bf3349339681fad80b8d4b722e642980d0e484c834fe7fff7769a28fcc814af"},
+    {"path": "src/virtualst/native_response_metric_v001/metric.py", "bytes": 48269, "sha256": "f88ea7e54876a1a1e93e7609c14bf6eaf4fa30894982d964bf36df25e4e13bfa"},
+    {"path": "src/virtualst/native_response_field_v001/operator.py", "bytes": 9556, "sha256": "a8ffa81b2f62dadb0ea56317e23125995c9f821fb877923ec7e7f77892a44c78"},
+    {"path": "src/virtualst/native_response_field_v001/model.py", "bytes": 16625, "sha256": "648fc21580a5275803a797ec6afc4544d1d8e208b908110f025c4eb3bd5acc4f"},
+    {"path": "src/virtualst/native_response_field_v001/atlas.py", "bytes": 7178, "sha256": "7d21eaec465de476132c8c4a79752305fca2eb26f5e2dae51389bf3a06bf3488"},
+    {"path": "src/virtualst/native_response_optimized_v001/learning.py", "bytes": 26970, "sha256": "ce43cb807d8fe5db2efc2e9d133660913a319333f300a667cf9340bd7593059a"},
+    {"path": "src/virtualst/native_response_optimized_v001/contracts.py", "bytes": 5038, "sha256": "57030dd4ef2696fda0ea16ea7c3b3634dbf8e04339595cdba1f62782567a5eb3"},
+    {"path": "src/virtualst/native_response_optimized_v001/operator.py", "bytes": 15385, "sha256": "2a303f730c485385938b8d6027b2aff6ee21da1bfa8546d1e824e2633b13971e"},
+    {"path": "src/virtualst/native_response_optimized_v001/preparation.py", "bytes": 29610, "sha256": "7d936e54560a56f7e21235588d348f5e9a5234d77f84307f4c38555a9f936f0f"}
+  ],
+  "api": [
+    "preflight_energy_resources(model, prepared, *, tensor_config, energy_config, config, limits, ledger, deadline)",
+    "capture_scale_tape(model, prepared, *, tensor_config, energy_config, config, limits, ledger, deadline)",
+    "replay_scale_case_vjps(model, prepared, tape, *, ledger, deadline, replay_hook=None)",
+    "native_backward_replay(model, prepared, bank, session, *, tensor_config, energy_config, config, limits, ledger, deadline, replay_hook=None)",
+    "validate_replay_proof(proof, *, tensor_config, energy_config, config, field_spec, ledger=None, deadline=inf)"
+  ],
+  "proof": {
+    "schema": "virtualst.energy_replay.proof.v001",
+    "recipe": "ORIGINAL_SCALAR_DIVIDE_FIRST_SEQUENTIAL_ADD_SQRT_CASE_REPLAY_v001",
+    "resource_policy": "A1_FROZEN_SUM_ADMISSION",
+    "root_old_state_case_schemas": "Exactly the fixed source-contract key sets; no added public tensor/graph fields",
+    "native_order": "Original model.prep.B_case_ids",
+    "energy_order": "Sorted B",
+    "replay_order": "Reverse sorted B",
+    "scalar_capture": "Original field whole-B validation sequence and exact original field_raw_blocks/reference_energy under no_grad; detached scalar leaves with original integer division, first term/sequential additions, sqrt and original floors",
+    "native_nu": "One separate shared scalar leaf, original _residual_case unchanged for each native case",
+    "energy_vjp": "Actual scalar tape seeds; unchanged case energy AD; zero seeds and zero-energy cases still reversed",
+    "identity": "Original named parameters/buffers/flags/module training modes, complete prep/prepared, complete source pins; changing gradients excluded. Private config/field/image/device/mode checks also retained.",
+    "gradient_binding": "Every named parameter final finite gradient record or None, including frozen baseline names; U available for actual tensor proof native_covector binding",
+    "scalar_validation": "Pure bounded local CPU64 scalar AD tape under torch.enable_grad; no model/IO/RNG or graph escape. Does not assume Python-regrouped arithmetic is bitwise equal to Torch AD."
+  },
+  "resource_keys": [
+    "meaning", "frozen_tensor", "scalar_tape_bytes", "fingerprint_payload_bytes",
+    "fingerprint_copy_bytes", "source_manifest_bytes", "metadata_bytes",
+    "extra_reserved_bytes", "total_reserved_bytes", "max_array_payload_bytes",
+    "max_extra_bytes", "max_resident_bytes", "max_cases", "case_count",
+    "parameter_count", "buffer_count", "module_count", "source_file_count",
+    "opaque_bookkeeping_is_caller_declared"
+  ],
+  "resource_formula": {
+    "notation": "C=number of B cases; Q=parameter_count+buffer_count+module_count; M=frozen max_array_payload_bytes; F=39; Bsrc=16MiB",
+    "scalar_tape_bytes": "65536+4096*C, conservatively covering capture and local scalar validation tapes; opaque autograd bookkeeping remains declared",
+    "fingerprint_payload_bytes": "frozen known_model_bytes+known_prepared_bytes; logical input payload, not another live duplicate allocation",
+    "fingerprint_copy_bytes": "4*M",
+    "source_manifest_bytes": "6*Bsrc+4096*F; bounded raw source/authentication scratch plus plain manifest; AST object payload remains opaque",
+    "metadata_bytes": "65536+32768*C+8192*Q+16384*F",
+    "extra_reserved_bytes": "scalar_tape_bytes+fingerprint_copy_bytes+source_manifest_bytes+metadata_bytes",
+    "total_reserved_bytes": "ACTUAL frozen tensor preflight total_reserved_bytes+extra_reserved_bytes",
+    "admission": "extra<=energy max_extra_bytes; total<=tensor max_resident_bytes; cases<=energy max_cases; largest known individual array<=original max_array_bytes",
+    "unchanged": "Frozen SUM_N/E complete-B admission retained; repeated actual tensor preflight remains in builder. No larger B or RSS/throughput certificate."
+  },
+  "work_keys": [
+    "capture_attempts", "capture_returns", "native_attempts", "native_returns",
+    "scalar_backward_attempts", "scalar_backward_returns", "replay_attempts",
+    "replay_returns", "fingerprint_attempts", "fingerprint_returns", "source_checks",
+    "energy_equality_attempts", "energy_equality_returns", "gradient_records",
+    "hash_bytes", "elapsed_seconds"
+  ],
+  "complete_work_counts": "C capture/native/replay/equality attempts and returns; one scalar backward attempt and return; 2*C+2 fingerprint attempts/returns/sourcechecks; parameter_count gradient_records; actual explicit record hash payload counted",
+  "separate_validation_ledger_keys": [
+    "energy_replay_scalar_validation_attempts", "energy_replay_scalar_validation_returns",
+    "energy_replay_scalar_validation_leaves", "energy_replay_scalar_validation_backwards"
+  ],
+  "failure_contract": {
+    "hook_stage": "before_replay_identity_check",
+    "events": "ENERGY_REPLAY_CASE_ENTRY/RETURN with case_id; exactly one ENERGY_REPLAY_FAILURE per failing wrapped core call",
+    "receipt": "Original exception preserved, attached plain energy_replay_receipt with failure_phase and attempted/returned partial work; original IncompleteFit receipt not replaced",
+    "rollback_owner": "ROOT learning.py composes original complete transaction; backward itself does not claim transaction rollback"
+  },
+  "authored_test_methods": 12,
+  "authored_test_obligations": [
+    "All named gradients versus frozen original native_backward, exact loss/nu, nonzero S/context/kappa, U radial identity, zero-loss b1 with positive shared-patient denominator and wrong case-denominator negative control",
+    "Actual scalar tape leaves/nu/native kappa and source AD upstream comparison",
+    "Repeated principal roots and original finite zero-RHS native adjoint with complete all-parameter gradient control",
+    "Exact zero-energy case and zero scalar seeds still reverse all B cases",
+    "saved_tensors_hooks lifetime capsules with weak references: at most one ENERGY replay case graph live; capture has scalar tape only",
+    "Receiver nuisance max-array preflight before corrupted field guard, exact extra-reserve edge, extra+frozen resident edge",
+    "Prepared-state and late parameter mutation guards, original late-case exception, timeout, partial attempted/returned receipts and single failure event",
+    "Closed proof/config/type/roster/denominator/energy/seed/source/gradient/work/resource rejection"
+  ],
+  "read_depth": {
+    "own_final_source": "FULL 762 lines plus final failure-receipt delta reread; TEXT ONLY",
+    "own_final_tests": "FULL 395 lines plus final single-event assertion delta reread; TEXT ONLY",
+    "source_contract": "FULL initial contract plus latest changed section/tail reread; final pin above",
+    "field_operator_and_atlas": "FULL unchanged source text",
+    "field_model": "Targeted complete model construction, guards, prepared-B, scale, native coordinates and deployment binding sections",
+    "native_learning": "Targeted complete _residual_case/native_backward plus original transaction, initializer and optimizer sections",
+    "tensor_metric": "Targeted resource helper formulas and complete actual preflight; partial other arithmetic returned by reads, not claimed FULL",
+    "tensor_persistence": "Targeted complete current_source_pins implementation and limits/import traversal",
+    "fullmetric_identity": "Targeted complete _old_identity and adjacent gram sections",
+    "preparation": "Targeted complete Preparation state/identity validation and PreparedCase/prepare_H sections",
+    "math_packet": "Selected native-energy MD anchors/derivation/API/resource obligations; ROOT owns complete MD659/JSON920 intake",
+    "skills": "engineering-workflow, research-engineering, scientific-brainstorming, executing-plans, test-driven-development read as source guidance",
+    "live_policy": "knowledge/model_policy.json read; configuration is not runtime attestation",
+    "coordination": "Current AGENTS/PLAN/STATE and registry relevant scope inspected; no canonical writes or Git commands"
+  },
+  "actions": {
+    "production_imports": 0, "ast_or_parser_checks": 0, "compilations": 0,
+    "test_methods_executed": 0, "numeric_experiments": 0, "fits": 0,
+    "scientific_or_test_processes": 0, "raw_data_or_pixels_or_weights_reads": 0,
+    "server_probes_or_connections": 0, "installs": 0, "downloads": 0,
+    "new_agents_or_chats": 0, "git_commands": 0, "canonical_or_other_owner_writes": 0,
+    "permitted_work": "Source text reads, rg source searches, owned source/test/receipt writes, raw SHA256/byte/line accounting only"
+  },
+  "limitations": [
+    "Source and 12 necessary invented tests remain UNEXECUTED_UNVALIDATED; no PASS or gradient/scientific efficacy claim",
+    "Expected actual runtime source closure39 has not been traversed by this author",
+    "Conservative original SUM_N/E admission retained; no larger B, fullslide, CUDA, measured RSS or speed claim",
+    "Opaque autograd/AST/library/allocator and backend workspace remain positive caller-declared external reserve",
+    "Exact scalar energy mismatch causes incomplete execution; reverse-case floating gradient accumulation is not bitwise equality to frozen global graph",
+    "Pure proof validation establishes consistency and bindings, not external proof of historical execution",
+    "ROOT alone integrates learning rollback, actual tensor proof/fullgrad U binding, strict persistence, final source closure and any later authorized execution",
+    "Accepted748authority+20actual pins and closed oldactual remain immutable; no old-role contact/retry/heldtruth/efficacy score; server OFFLINE"
+  ],
+  "stop": "PERMANENT_ALLSTOP: no pending owned source/test/receipt edits after this receipt. ROOT owns integration and any necessary later repairs."
+}

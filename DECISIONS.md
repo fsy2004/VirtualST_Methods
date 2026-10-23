@@ -4121,14 +4121,14 @@ Checkpoint: knowledge/research_hub_20261016/image_context_study_v001/compaction_
 D341 FINAL ACTUAL-ID REGISTRATION / 2026-10-23T14:38:58.657322+00:00: immutable child READ_ONLY READY independently verified with106critical,45executedlive+45RAWsnapshot,7core,14groups796frozen authorityoccurrences and20historicalactualpins;8unchangedpreparationcanonical+2creationpins MATCH. Sole hub V029 01a16927-feec-7d32-8402-c2bccf87d611; predecessor V028 01a16897-9746-78c3-8c9a-ec2f2fffcfe7 permanently ALL shared/source/test/canonical/index/Git/server writes and execution STOPPED after this final registration. Currentstudy remains PARTIAL computational validation:01/02/03PASS,04/06fixture doubleprepareERROR before workflowfit,05dependentFAIL;original45/output retained. Newtools remain SOURCE_ONLY_UNTESTED/threeopenfindings/drafttargetedchecks anddelayedclosureaudit unfinished. No model job/actualtrainingcard/heldtruth/score. Allhelpers/readonlydescendant PERMANENT_ALLSTOP. Next ONLYNEWfixture/newplan/affected04-06 withsameproductionPASSreuse,executorprovenance/scan/receipt repairs andfocusedchecks,then ONE LOCAL F4 joint2step train_resource cost qualification before prospectivegrouped6arm. Same solePLAN13.49/repo;root28/review25/next30,APP18/review15/next20,no reviewdue;sidebar62/membertrue. ServerOFFLINE/no probes/credentials;alloldcardsclosed/no retry/no oldPIDpoll;finalscientificmainline user-owned. HEAD0e37d998/tree1be0f9c2 privateprior72RAWverified;currentD340-D341 UNCOMMITTED,newstudyattrs/privatecheckpoint pending. No scientific source/test/tool/card/data/result change in final transfer.
 
 
-## D342 / V029 local affected repair and training-cost preparation
+## D342 / 2026-10-23 / V029 local affected repair and training-cost preparation
 
 D342 / 2026-10-23T14:43:05.423324+00:00: V029 verified final D341 manifest/10canonical/immutableREADY/soleowner. Continue existing local minimum-validation plan with three disjoint source-only scopes: NEW workflowfixture04/06 repair and affected04-06 plan; two NEW executor T01 provenance/T02 owned atomic-scan/T03 truthful scope repairs; independent puretools/late-import/runtime closure preparation. Original45 executed files/source8/core/v002 and oldoutputs retained. Root alone releases exact bounded affected checks after writersSTOP, then ONE prospective900s F4/G128/dynamicK4R2w16/seed41 joint2step training-cost card before feasible grouped6arm. No actualcard/job/heldtruth/score now. Same solePLAN/repo;root28/app18,no reviewdue. ServerOFFLINE/no probes/credentials/install/download; user-owned finalmainline.
 
 Scopes: coordination/research_hub_20261016/IMAGE_CONTEXT_STUDY_REPAIR_v002.json.
 
 
-## D343 / Computational study closure with same-production reuse
+## D343 / 2026-10-23 / Computational study closure with same-production reuse
 
 D343 / 2026-10-23T14:58:03.614307+00:00: Study computational intake accepted: six distinct contracts with exact same-production01/02/03 PASS reused plus ONLY04/05/06 newly executed PASS in workflow_affected02;not a final six-method suite. Affected supervisor111.563s/sampledRSS953638912B/output3543358B/48before-afterMATCH. Six independent2step fits/export-drop-publicreload,all24inventedpredictions beforeone truth,freshprocessnewH/model-free savedscore andpartialpublicstate passed. Original45/source8/core/v002/oldoutputs preserved. NEW tools T01-T03 corrected including active-writer-at-scan-entry exit window;source-only checks remain pending. Root next exact metadata release then one prospective LOCAL F4/G128/dynamicK4R2w16/seed41 joint2step resource900s/RSS3.5GiB/GPU4GiB/output8GiB,lr.003/reserve120s draft only. No actualtrainingcard/job/realheldtruth/efficacy. ServerOFFLINE;finalmainlineuser-owned.
 
@@ -4142,7 +4142,7 @@ D343 executor closure / 2026-10-23T15:06:58.629677+00:00: Eight distinct NEW met
 Intake: knowledge/research_hub_20261016/image_context_study_v001/executor_source_intake_v003.json
 
 
-## D344 / One finite local F4 training-resource qualification
+## D344 / 2026-10-23 / One finite local F4 training-resource qualification
 
 D344 / 2026-10-23T15:13:40.786608+00:00: ONE NEW LOCAL F4/G128/dynamicK4R2w16/seed41 joint2step training-resource card frozen SHAe8230d20dab381549a75eb3f9cd7b2ed7c40d3b9723fc6c26786daf945d008d0/88892B. Source2ae9847/treecafe1cff PRIVATE55RAWfiles independentlyMATCH;finalpureCLI PASS4.828s. F=A1/B1/C1/D1 all1129supports,lr.003,exportreserve120s;common900s/RSS3758096384B/GPUallocated+reserved4294967296B/output8589934592B. Freshbank/ownexport/drop/publicload/A1savedH-onlyprediction;zeroheldRNA/callback/efficacyscore. Released/reservedONCE,not yetinvoked atthisrecord. Allscientificsource/testwritersSTOP;one disjoint saved-auditprepareronly. No oldcardretry/capextension/serverprobe;finalmainlineuser-owned. Same solePLAN/repo;root28/app18,nextreview30/20,nodue.
 
@@ -4154,21 +4154,26 @@ Card: protocols/IMAGE_STUDY_F4_TRAIN_RESOURCE_LOCAL_20261023_v001.json
 D344 current running / 2026-10-23T15:16:54.529738+00:00: Exact carde8230d20 invoked ONCE;supervisor36632/create1792768477.424857,child46652/create1792768482.041213,exec69943,launch06ef07f1d9874cfa9ca72a88003f31b5. Follow SAME ownedprocess/artifacts toterminal;no reinvocation/retry/source/card/capchange. F4joint2step resource-only,zeroheldRNA/callback/efficacyscore. Source2ae9847/private55RAWMATCH;cardcommite30006f privateHEADMATCH. ServerOFFLINE. Saved-audit preparationdisjoint;no othermodel/taskrelease.
 
 
-## D345 / Real local F4 training-resource qualification PASS
+## D345 / 2026-10-23 / Real local F4 training-resource qualification PASS
 
 D345 / 2026-10-23T15:35:13.989931+00:00: ONE exact LOCAL F4joint2step resourcequalification CLOSEDPASS;child494.531s,supervisorprewrite496.641s/postwrite497.203s/exit0. Twoattempt2commit0rollback;all40source+2toolsbefore-afterMATCH. SampledRSS2466254848B/CUDAallocated486720512B/reserved597688320B/output1763157283B. Own150ancestry+27model arrays fullSHA/header/layout/flags andsavedA1348x128finitepositive independentlyverified;2775saveditemsPASS,0FAIL/INCONCLUSIVE;bankpayloadSHA not independentlyread. Joint2step154.969s=77.4845s/step,prepare148.016s/Fassay83.875s/export-load12.969s/A1predict29.593s. No heldtruth/score/efficacy. Alljobs/helpersSTOPPED. Source2ae9847/private55RAW;carde30006f/privatecard+release2RAW. Next ONE prospective8step-per-arm grouped6arm F4/H4/seed41/7200s/local,all24predictions beforeonceTruth,crediblefrozenimageprimary/rawMSE>20minimum/~30target/all8adaptive;prospective resourceextrapolation notguarantee. ServerOFFLINE/finalmainlineuser-owned.
 
 
-## D346 / One finite prospective local six-arm grouped comparison
+## D346 / 2026-10-23 / One finite prospective local six-arm grouped comparison
 
 D346 / 2026-10-23T15:46:32.352520+00:00: Exact ONE NEW LOCAL grouped six-arm F4/H4 card44d55eee/98809B frozen/released/reservedONCE,notinvoked atthisrecord;finalpureCLI PASS4.657s. Same source2ae9847/37source+3externalproject/2tools/347runtime29deps;G128/seed41/lr.003/commoninit;8steps each=48commits ifcomplete,900sfitperarm/common7200s/exportreserve600s/RSS3.5GiB/GPU4GiB/output8GiB. Step rulefloor(900/(77.4845*1.35))=8 fromactualF-onlyresourcebeforegroupedoutcomes;scaling/prediction/heldconversion costs are uncertainprospectiveextrapolations,not throughputguarantees/convergence. F1129/H2358 all3487supports;dynamicK4,fixedK4,fixedK7,localdynamic,contextdirect,frozenimagecontextdirect PRIMARY;allstrongcontrolsreported/noaddedstrongestgate. All24savedpredictions seal/validate beforeonceheldtruth/saved-onlyscore;rawMSE source-patient-equalcase-relative>20minimum/~30target,all8adaptive. Source/model/testwritersSTOP;one disjoint grouped savedcheckerprepareronly. No oldcardretry/serverprobe/finalmainline selection.
 
 
-## D347 / Source-supported actual factory lifecycle defect;owned earlystop
+## D347 / 2026-10-24 / Source-supported actual factory lifecycle defect;owned earlystop
 
 D347 / 2026-10-23T16:03:31.274591+00:00: ROOT/sourceauditor confirmedactualgroupedfactory binding defect: ImageEngine.prepare finally closesengine;v001 groupedfactory thenSystem(engine,...)requireslivefoundation/_backbone. Currentcard44d55 wasalreadyinvokedONCE;ROOTidentity-terminatedonlyownedchild20376/create1792770877.5337937 whilecoldprefixunfinished;supervisor217.469s/exit15/RSS2133680128B/output2319324865B. No study directory orloadablebankmetadata;0fit/optimizer/returnedpredictor/predictions/heldtruth/score/Fcountingestion. PartialprefixpostcheckpointworkUNKNOWN. Bothv001tools/source40/card/output preservedpermanentlyclosed,not retried;not a scientificrejection. Actualfactorypath missing fromearlierCPUworkflow (fresh engines),rootresponsibleintegrationrepair. NEWtwo executorv002 siblings byAstra-low;Sol preparesactualproductionTinyfactory lifecycle/callsite/one2step-publicpath checks. Same data/source8/hypers/8steps/caps7200,notcaprescue. No currentmodeljob;serverOFFLINE;finalmainlineuser-owned.
 
 
-## D348 / Actual factory lifecycle source accepted through targetedCPUproof
+## D348 / 2026-10-24 / Actual factory lifecycle source accepted through targetedCPUproof
 
 D348 / 2026-10-23T16:31:15.621207+00:00: NEW executorv002 factorysource accepted narrowly after3targetedCPUcontractsPASS15.687s/RSS532975616B/59before-afterMATCH. Actualoldnestedfactory rejectsclosedengine;actualNEWnestedfactory/helper builds6independentcanonicalSystem/ImageEngine/live-then-close/sharedbank/matchedinit;dynamic2step/publicsave-drop-load/newH PASS. Base/weightadmission/commondeadline/cleanup/counters and2newCLIs verified. Original40science/2v001tools/13oldtestfiles unchanged;old6study/8metadata proofs reusedversion-bound,not rerun. NEWprofilef164b3ea/54492B,supervisor08f0a199/30983B;no scientificforward/optimizer/data/panel/8steps/lr.003/7200capschange. Sixfreshbaseconstructions/weighthashes explicitlycharged underexistingcommonbudget;NEWbudgetv002 recordsuncertainty. Allscientificsource/testwritersSTOP. Next inspectedprivatecommit thenNEWv002card/oneinvocation;oldv001foreverclosed217.469s beforefit/zeroheldRNA/score. ServerOFFLINE;finalmainlineuser-owned.
+
+
+## D349 / 2026-10-24 / NEWv002 grouped freeze after actualfactoryproof
+
+D349 / 2026-10-23T16:42:23.385402+00:00: ExactNEWv002 groupedcard702687b9/99825B frozen/releasedONCE,pendinginvocation;finalpureCLI PASS1.922s. Sourceb91ab766/treedfffdf09 PRIVATE19RAWfilesMATCH;actualfactory3CPUcontractsPASS/59MATCH. Same source40/F4H4/G128/seed41/lr.003/8stepsperarm/900sfit/common7200s/exportreserve600s/RSS3.5GiB/GPU4GiB/output8GiB/primaryfrozen_image_direct/rawMSE>20minimum/~30target/all8adaptive. Onlyv002factorylifecyclefix:eacharmfreshlawfulSystembeforefoundationclose/sharedNEWbank;6extraweight/factorycosts chargedinsideunchangedbudget. Oldv001foreverclosed217.469s beforefit/zeroRNA/heldscore;nooldpartialbankreuse. Allsource/test/auditpreparersSTOP. Forthcomingoneownedinvocation followsall24savedpredictions beforeonceheldtruth/saved-onlyindependentaudit;no source/cap/seed rescue;serverOFFLINE/finalmainlineuser-owned.

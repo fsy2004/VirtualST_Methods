@@ -543,7 +543,7 @@
     "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_FINAL_IDENTITY_ACK",
     "accepted_utc": "2026-10-23T14:38:58.657322+00:00",
     "decision": "D181",
-    "latest_decision": "D348",
+    "latest_decision": "D349",
     "continuation_receipt": "manifests/continuation_20261023_hub_v028.json",
     "predecessor_thread_id": "01a16897-9746-78c3-8c9a-ec2f2fffcfe7",
     "predecessor_canonical_writes": "PERMANENT_ALL_SHARED_INDEX_GIT_SERVER_SOURCE_TEST_AND_EXECUTION_STOPPED",
@@ -4895,7 +4895,7 @@
     "agent": "/root/train_resource_saved_audit",
     "model": "gpt-6.1-sol",
     "effort": "ultra",
-    "status": "PREPARING_NEW_V002_SAVED_CHECKER_FOR_6_FRESH_FACTORY_PHASES_NO_EXECUTION",
+    "status": "NEWV002_PREPARED_PERMANENT_ALLSTOP_STD_HELP_PASS_NO_AUDIT",
     "writes": [
       "work/research_hub_20261016/hub029_grouped_saved_audit_v002.py",
       "knowledge/research_hub_20261016/image_context_study_v001/grouped_saved_audit_contract_v002.json"
@@ -4916,5 +4916,15 @@
     "Sol_status": "PERMANENT_ALLSTOP",
     "source_intake": "knowledge/research_hub_20261016/image_context_study_v001/executor_factory_source_intake_v002.json",
     "CPU_output": "work/research_hub_20261016/image_context_study_v001/executor_factory01"
+  },
+  "hub029_grouped_v002_D349": {
+    "status": "RELEASED_ONCE_NOT_YET_INVOKED",
+    "card": "protocols/IMAGE_STUDY_GROUPED_F4H4_LOCAL_20261024_v002.json",
+    "sha256": "702687b951845a01bd4d6cc52f8cee29f267e99d92c9fce3e2dad1755ff2de03",
+    "source_commit": "b91ab766f8701ae97bc894792ee844a4ee382bcc",
+    "output": "work/research_hub_20261016/image_study_grouped_local_v002/run01",
+    "common_seconds": 7200,
+    "steps_per_arm": 8,
+    "no_retry": true
   }
 }

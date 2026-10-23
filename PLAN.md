@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version13.56 / D348 actual grouped-factory repaired and computationally accepted. D211 whole-project reanchor retained.
+Version13.57 / D349 NEW v002 grouped card frozen after actual factory proof. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
 Current hub V029 01a16927-feec-7d32-8402-c2bccf87d611; predecessorV028 ALLshared/index/Git/server/source/test activity STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
@@ -55,7 +55,13 @@ Correct a concrete issue in a NEW version and charge all fitting work.
 
 ## L2 — Active D253 algorithm/paradigm rebuild
 
-### D348 current:NEW actualfactory sourceaccepted;NEW comparison freeze next
+### D349 current:ONE NEW v002 grouped comparison
+
+D349 / 2026-10-23T16:42:23.385402+00:00: ExactNEWv002 groupedcard702687b9/99825B frozen/releasedONCE,pendinginvocation;finalpureCLI PASS1.922s. Sourceb91ab766/treedfffdf09 PRIVATE19RAWfilesMATCH;actualfactory3CPUcontractsPASS/59MATCH. Same source40/F4H4/G128/seed41/lr.003/8stepsperarm/900sfit/common7200s/exportreserve600s/RSS3.5GiB/GPU4GiB/output8GiB/primaryfrozen_image_direct/rawMSE>20minimum/~30target/all8adaptive. Onlyv002factorylifecyclefix:eacharmfreshlawfulSystembeforefoundationclose/sharedNEWbank;6extraweight/factorycosts chargedinsideunchangedbudget. Oldv001foreverclosed217.469s beforefit/zeroRNA/heldscore;nooldpartialbankreuse. Allsource/test/auditpreparersSTOP. Forthcomingoneownedinvocation followsall24savedpredictions beforeonceheldtruth/saved-onlyindependentaudit;no source/cap/seed rescue;serverOFFLINE/finalmainlineuser-owned.
+
+Card: protocols/IMAGE_STUDY_GROUPED_F4H4_LOCAL_20261024_v002.json
+
+### D348 historical:NEW actualfactory sourceaccepted;NEW comparison freeze next
 
 D348 / 2026-10-23T16:31:15.621207+00:00: NEW executorv002 factorysource accepted narrowly after3targetedCPUcontractsPASS15.687s/RSS532975616B/59before-afterMATCH. Actualoldnestedfactory rejectsclosedengine;actualNEWnestedfactory/helper builds6independentcanonicalSystem/ImageEngine/live-then-close/sharedbank/matchedinit;dynamic2step/publicsave-drop-load/newH PASS. Base/weightadmission/commondeadline/cleanup/counters and2newCLIs verified. Original40science/2v001tools/13oldtestfiles unchanged;old6study/8metadata proofs reusedversion-bound,not rerun. NEWprofilef164b3ea/54492B,supervisor08f0a199/30983B;no scientificforward/optimizer/data/panel/8steps/lr.003/7200capschange. Sixfreshbaseconstructions/weighthashes explicitlycharged underexistingcommonbudget;NEWbudgetv002 recordsuncertainty. Allscientificsource/testwritersSTOP. Next inspectedprivatecommit thenNEWv002card/oneinvocation;oldv001foreverclosed217.469s beforefit/zeroheldRNA/score. ServerOFFLINE;finalmainlineuser-owned.
 

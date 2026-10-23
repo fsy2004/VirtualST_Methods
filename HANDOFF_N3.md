@@ -1,3 +1,12 @@
+# D344 / ONE LOCAL F4 training-resource freeze
+
+D344 / 2026-10-23T15:13:40.786608+00:00: ONE NEW LOCAL F4/G128/dynamicK4R2w16/seed41 joint2step training-resource card frozen SHAe8230d20dab381549a75eb3f9cd7b2ed7c40d3b9723fc6c26786daf945d008d0/88892B. Source2ae9847/treecafe1cff PRIVATE55RAWfiles independentlyMATCH;finalpureCLI PASS4.828s. F=A1/B1/C1/D1 all1129supports,lr.003,exportreserve120s;common900s/RSS3758096384B/GPUallocated+reserved4294967296B/output8589934592B. Freshbank/ownexport/drop/publicload/A1savedH-onlyprediction;zeroheldRNA/callback/efficacyscore. Released/reservedONCE,not yetinvoked atthisrecord. Allscientificsource/testwritersSTOP;one disjoint saved-auditprepareronly. No oldcardretry/capextension/serverprobe;finalmainlineuser-owned. Same solePLAN/repo;root28/app18,nextreview30/20,nodue.
+
+Card: protocols/IMAGE_STUDY_F4_TRAIN_RESOURCE_LOCAL_20261023_v001.json
+Release: manifests/image_study_f4_train_resource_local_20261023_release_v001.json
+
+Earlier dated entries below are historical.
+
 # D343 / Computational closure;one local training-cost next
 
 D343 executor closure / 2026-10-23T15:06:58.629677+00:00: Eight distinct NEW metadata contracts accepted through7same-production PASS reused from tools_affected02 plus1affected T02 PASS in tools_affected03 (1.047s/RSS54992896B/44before-afterMATCH);not a final8suite. Original7PASS/1testListingFAIL retained. T01 actualmetadata provenance before numericimports,T02 entry-live ownedatomic disappearance/finalstrictscan,T03 honestmode/truthscope verified. Runtime347pins/29dependencyentry-METADATA MATCH;complete dynamic/native andsystemsite bootstrap coverage UNKNOWN. Actual draft profile fullmetadataCLI PASS5.117s/no scientificpayload,900s F4joint2step lr.003/reserve120s draft only. Source/helper writersALLSTOP;one saved-audit preparer source/metadata-only in disjointwork scope. Next inspectedrawbytes/private sourcecheckpoint thenfinalNEWcard/oneLOCALinvocation;serverOFFLINE.

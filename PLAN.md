@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version13.51 / 2026-10-23 / D343 computational study closure;local training-cost next. D211 whole-project reanchor retained.
+Version13.52 / 2026-10-23 / D344 one finite LOCAL F4 training-resource freeze. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
 Current hub V029 01a16927-feec-7d32-8402-c2bccf87d611; predecessorV028 ALLshared/index/Git/server/source/test activity STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
@@ -55,7 +55,13 @@ Correct a concrete issue in a NEW version and charge all fitting work.
 
 ## L2 — Active D253 algorithm/paradigm rebuild
 
-### D343 current: computational path accepted;executor checks then training cost
+### D344 current:one prospective LOCAL F4 training-resource qualification
+
+D344 / 2026-10-23T15:13:40.786608+00:00: ONE NEW LOCAL F4/G128/dynamicK4R2w16/seed41 joint2step training-resource card frozen SHAe8230d20dab381549a75eb3f9cd7b2ed7c40d3b9723fc6c26786daf945d008d0/88892B. Source2ae9847/treecafe1cff PRIVATE55RAWfiles independentlyMATCH;finalpureCLI PASS4.828s. F=A1/B1/C1/D1 all1129supports,lr.003,exportreserve120s;common900s/RSS3758096384B/GPUallocated+reserved4294967296B/output8589934592B. Freshbank/ownexport/drop/publicload/A1savedH-onlyprediction;zeroheldRNA/callback/efficacyscore. Released/reservedONCE,not yetinvoked atthisrecord. Allscientificsource/testwritersSTOP;one disjoint saved-auditprepareronly. No oldcardretry/capextension/serverprobe;finalmainlineuser-owned. Same solePLAN/repo;root28/app18,nextreview30/20,nodue.
+
+Card: protocols/IMAGE_STUDY_F4_TRAIN_RESOURCE_LOCAL_20261023_v001.json
+
+### D343 historical: computational path accepted;executor checks then training cost
 
 D343 / 2026-10-23T14:58:03.614307+00:00: Study computational intake accepted: six distinct contracts with exact same-production01/02/03 PASS reused plus ONLY04/05/06 newly executed PASS in workflow_affected02;not a final six-method suite. Affected supervisor111.563s/sampledRSS953638912B/output3543358B/48before-afterMATCH. Six independent2step fits/export-drop-publicreload,all24inventedpredictions beforeone truth,freshprocessnewH/model-free savedscore andpartialpublicstate passed. Original45/source8/core/v002/oldoutputs preserved. NEW tools T01-T03 corrected including active-writer-at-scan-entry exit window;source-only checks remain pending. Root next exact metadata release then one prospective LOCAL F4/G128/dynamicK4R2w16/seed41 joint2step resource900s/RSS3.5GiB/GPU4GiB/output8GiB,lr.003/reserve120s draft only. No actualtrainingcard/job/realheldtruth/efficacy. ServerOFFLINE;finalmainlineuser-owned.
 

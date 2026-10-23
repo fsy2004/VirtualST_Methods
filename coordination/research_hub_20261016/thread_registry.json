@@ -543,7 +543,7 @@
     "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_FINAL_IDENTITY_ACK",
     "accepted_utc": "2026-10-23T14:38:58.657322+00:00",
     "decision": "D181",
-    "latest_decision": "D346",
+    "latest_decision": "D348",
     "continuation_receipt": "manifests/continuation_20261023_hub_v028.json",
     "predecessor_thread_id": "01a16897-9746-78c3-8c9a-ec2f2fffcfe7",
     "predecessor_canonical_writes": "PERMANENT_ALL_SHARED_INDEX_GIT_SERVER_SOURCE_TEST_AND_EXECUTION_STOPPED",
@@ -4882,22 +4882,39 @@
     "result": "manifests/image_study_f4_train_resource_local_20261023_result_v001.json"
   },
   "hub029_grouped_D346": {
-    "status": "RELEASED_ONCE_NOT_YET_INVOKED",
+    "status": "PERMANENTLY_CLOSED_SOURCE_FAULT_PREFIT_OWNED_STOP",
     "card": "protocols/IMAGE_STUDY_GROUPED_F4H4_LOCAL_20261023_v001.json",
     "sha256": "44d55eee98b6c3bd83e8a379ec29d48364a05f4f3ebbeefe0b97ac0ec2ddb45b",
     "output": "work/research_hub_20261016/image_study_grouped_local_v001/run01",
     "steps_per_arm": 8,
     "common_seconds": 7200,
-    "no_retry": true
+    "no_retry": true,
+    "result": "manifests/image_study_grouped_f4h4_local_20261023_result_v001.json"
   },
   "hub029_grouped_saved_auditor": {
     "agent": "/root/train_resource_saved_audit",
     "model": "gpt-6.1-sol",
     "effort": "ultra",
-    "status": "SOURCE_ONLY_PREPARING_DISJOINT_GROUPED_SAVED_CHECKER_NO_EXECUTION",
+    "status": "PREPARING_NEW_V002_SAVED_CHECKER_FOR_6_FRESH_FACTORY_PHASES_NO_EXECUTION",
     "writes": [
-      "work/research_hub_20261016/hub029_grouped_saved_audit_v001.py",
-      "knowledge/research_hub_20261016/image_context_study_v001/grouped_saved_audit_contract_v001.json"
+      "work/research_hub_20261016/hub029_grouped_saved_audit_v002.py",
+      "knowledge/research_hub_20261016/image_context_study_v001/grouped_saved_audit_contract_v002.json"
     ]
+  },
+  "hub029_factory_repair_D347": {
+    "status": "NEW_V002_SOURCE_ACCEPTED_TARGETED3PASS_ALLSTOP",
+    "Astra_author": "/root/executor_repairs_v002",
+    "Astra_newtools": [
+      "tools/research_hub_20261016/profile_image_study_local_v002.py",
+      "tools/research_hub_20261016/supervise_image_study_local_v002.py"
+    ],
+    "Sol_verifier": "/root/executor_verification_v002",
+    "Sol_newtest": "tests/research_hub_20261016/image_context_study_v001/test_executor_factory_v001.py",
+    "preserved": "Allv001tools/cards/source40/outputs;allpassed6study+8metadatacontracts remainversionbound",
+    "no_actual_card_v002": true,
+    "Astra_status": "PERMANENT_ALLSTOP",
+    "Sol_status": "PERMANENT_ALLSTOP",
+    "source_intake": "knowledge/research_hub_20261016/image_context_study_v001/executor_factory_source_intake_v002.json",
+    "CPU_output": "work/research_hub_20261016/image_context_study_v001/executor_factory01"
   }
 }

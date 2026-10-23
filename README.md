@@ -1,3 +1,9 @@
+# Current entry / D348 / PLAN13.56
+
+The actual grouped factory lifecycle is repaired in NEWv002 executors and passed3targetedCPUcontracts using the realfactoryfunction/System interface. The earliergroupedv001 was stoppedbeforefit duringprefixpreparation;its source/card/output remainfrozen. ONE real F4two-step resourcequalifier remainsPASS;no heldutility resultyet. Next is a NEWsame-data/8step/7200s six-arm card,withallfreshfactory costs charged. See[factoryintake](knowledge/research_hub_20261016/image_context_study_v001/executor_factory_source_intake_v002.json),[STATE](STATE.md),[PLAN](PLAN.md). ServerOFFLINE;V029 solehub;finalmainlineuser-owned.
+
+Earlier dated entries below are historical.
+
 # Current entry / D346 / PLAN13.54
 
 ONE real F4 joint2step local training-resource qualification passed497.203s/2commits/zeroheldtruth,with owned state/publicreload/A1savedprediction and independent saved-byte audit. The next exact LOCAL six-arm F4/H4 comparison is frozen at8steps each/common7200s;all24predictions precede once heldtruth. This remains adaptive development;no utility outcome yet. See[resource result](manifests/image_study_f4_train_resource_local_20261023_result_v001.json),[grouped card](protocols/IMAGE_STUDY_GROUPED_F4H4_LOCAL_20261023_v001.json),[STATE](STATE.md),[PLAN](PLAN.md). ServerOFFLINE;V029 solehub;finalmainlineuser-owned.

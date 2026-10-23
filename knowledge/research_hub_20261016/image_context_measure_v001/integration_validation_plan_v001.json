@@ -1,0 +1,103 @@
+{
+  "schema": "virtualst.image_context_measure.integration_validation_plan.v001",
+  "decision": "D331",
+  "status": "PLAN_ONLY_NOT_EXECUTED_NO_REAL_CARD",
+  "owner": "/root/sol_image_integration",
+  "requested_model": "gpt-6.1-sol/ultra",
+  "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "write_scope": ["knowledge/research_hub_20261016/image_context_measure_v001/integration_validation_plan_v001.json"],
+  "execution_scope_this_phase": "Read source and small metadata; no imports, AST, compilation, numeric work, fit, RGB/count/weight payload access, GPU or server. Later tests require root to grant an exact NEW harness/source scope after constructor STOP.",
+  "evidence_policy": {
+    "frozen_reference": "knowledge/research_hub_20261016/innovation_reassessment_20261023/source_intake_v001.json",
+    "reuse": "D330 accepted 13 distinct constructed contracts: 12 unchanged-production PASS reused and one affected PASS; no final13 rerun. Reuse settled core equations, loss weighting, masks, old-state allocation and original dense persistence evidence.",
+    "new_frontier": "Actual RGB file and native geometry through retained ImageEngine/RoleTail into new full-scene sparse evaluator, selected-image gradient/update, full saved image ancestry, fresh-process restore and previously unseen RGB. Compare the NEW evaluator/replay to the frozen reference where composition adds behavior.",
+    "limits": "Invented RGB/Tiny tests establish software and computational conduct only. They do not invoke actual Kaiko weights or establish full-WSI scalability, physical capture, finer truth, efficacy, superiority or clinical value."
+  },
+  "inspected_interfaces": [
+    {"path": "src/virtualst/native_context_measure_v001/contracts.py", "facts": "HOnlyCase requires CPU float64 features, nonnegative fixed overlap and fixed row-stochastic full-scene neighbors; features may retain autograd. TrainingCase requires exact core HOnlyCase, counts and mask plus patient ID."},
+    {"path": "src/virtualst/native_context_measure_v001/model.py", "facts": "MolecularMeasure normalizes profiles over all saved genes and subsets only after native means. It can be composed unchanged; sibling sparse row evaluator must independently match these equations."},
+    {"path": "src/virtualst/native_context_measure_v001/learning.py", "facts": "Existing fit reconstructs a core-only model and optimizes its parameters. It cannot by itself train a separately owned RoleTail."},
+    {"path": "src/virtualst/native_response_optimized_v001/imaging.py", "facts": "ImageEngine authenticates source/bank ancestry, freezes prefix and prepares detached CPU32 complete197 tokens in bounded chunks. RoleTail owns distinct selected block11/norm; eval policy does not imply requires_grad false. tokens returns differentiable CPU64 after float32-device computation. forward pools local late tokens and uses frozen context prefix CLS. prepare finally closes foundation; new RGB needs a new genuine engine from saved ancestry."},
+    {"path": "src/virtualst/native_response_optimized_v001/source.py", "facts": "HCase owns source IDs/ordered support geometry and file pins. HOnlySession has no assay member/accessor. SourceSession.H_only creates a separate H-only session, but deployment must also drop all remaining fit/assay references. aligned_read preserves requested gene order and missing NaN/false."},
+    {"path": "src/virtualst/native_response_optimized_v001/adapters.py", "facts": "hcase_her2st opens only image/selection pins and never looks up counts. retained_kaiko_factory is a lazy offline closure and calls pinned load_base only on invocation."},
+    {"path": "src/virtualst/he_st_tokens_v001/loader.py", "facts": "Actual initial factory uses pinned timm1.0.30 vit_base_patch16_224,num_classes=0,dynamic_img_size=True,pretrained=False; strict weights_only=True/map_location=cpu load, no network/fallback. Architecture-only restore must use explicit saved ancestry without original pretrained payload."},
+    {"path": "knowledge/research_hub_20261016/image_context_measure_v001/image_system_design_v001.md", "facts": "Constructor proposal uses native-support atoms T=N and identity A; sparse geometric graph built over full scene, feature-covector image replay, joint tail/core update and fullbackbone+tail+decoder prediction bundle. Source/interface names remain provisional until final source STOP."}
+  ],
+  "critical_assumptions": [
+    "Identity A is an explicit native-support output mode, not a physical capture kernel. Feature pooling weights within each crop are image-bag averages and do not redefine native count units.",
+    "All support IDs, source rows, centers/components, bank rows, count rows and output rows remain one exact ordered mapping; gene panel is fit-defined and all-gene softmax precedes query slicing.",
+    "Image chunks remain detached immutable cached prefix inputs; current selected-tail outputs must be recomputed after updates. Persisting cached final features cannot replace a trainable/deployable image path.",
+    "Full-scene graph precedes output subsets. A sparse sender contributes feature gradients even when only a receiver count is observed; local-only and frozen contextual prefix CLS are distinct from this graph operation.",
+    "Replay sees the same selected-tail parameters/buffers, eval flags, chunks and decoder state as its feature-covector pass. No update occurs between row blocks/replay chunks; rollback must restore tail, core and optimizer coherently.",
+    "Saving new-RGB prediction requires full frozen ancestry plus selected learned tail and core state/flags; original weight path, a live engine, a training bank or a resident fit object cannot be a hidden restore dependency.",
+    "Source pins, safe member names, dtype/shape/count/byte admission and closed metadata must be validated before model/factory construction; recomputed hashes alone must not legitimize malformed structure."
+  ],
+  "invented_fixture": {
+    "encoder": "Small timm-shaped nn.Module with12 blocks,196 patch positions,one CLS, small embedding; explicit constructed_fake=True/base kind constructed_fake. Use real production ImageEngine, ImageBank, RoleTail, SourceSession/HOnlySession and NEW public fit/save/load/predict APIs. Do not monkeypatch molecular forward or replace encoder features with supplied numeric features in the integration workflow.",
+    "inputs": "Write tiny deterministic RGB PNGs and TSV selections as NEW temporary fixture files with full source pins. Include edge padding, at least two row chunks, one isolated component and stable geometric tie. Include two patients and unequal slide/observed-entry counts in a separate gradient case; observed zero and missing NaN/false must traverse actual fit adapter.",
+    "context_law": "At least two RGB scenes have the same query support crop and twice-side context crop, while a farther same-component neighbor crop changes color and lies in the declared sparse graph. Counts at query reverse a simple integer gene ratio, e.g.16:4 versus4:16, with same total20. This isolates the NEW full-scene image-neighbor path from direct local/context-crop leakage. A third/new RGB scene is reserved for restore prediction, without an available RNA accessor.",
+    "truth_boundaries": "Keep invented training targets in separate fit scenes/readers. Deployment gets an H-only object graph and an access trap for any count/depth/teacher lookup. Child fresh process receives only predictor directory, new RGB/selection and explicit architecture fixture; no fit objects/assay paths are arguments.",
+    "nondegeneracy": "Choose explicit deterministic nonzero parameters for equality/FD checks. Confirm the RGB perturbation changes relevant prefix/late features; a degenerate Tiny encoder or norm that erases the signal invalidates the test rather than proving a model limitation."
+  },
+  "contracts": [
+    {
+      "id": "ICM01_PUBLIC_RGB_NATIVE_MAPPING",
+      "purpose": "One genuine complete invented-RGB workflow through final production API.",
+      "checks": ["initial genuine Tiny factory invocation counted once per new engine; no hidden pretrained/network load", "RGB->rendered local/context views->complete prefix bank->own selected tail->CPU64 features->native-support counts", "support/gene row-order and component mapping including edge crop; explicit identity-A/observed-count labels", "bad source support/count/panel/geometry shape rejected before loss/partial fitted-state publication"],
+      "pass": "Returned prediction has exact requested IDs/order, finite positive full-panel native means; required stage/work receipts are actual, not inferred."
+    },
+    {
+      "id": "ICM02_SPARSE_FULLSCENE_FROZEN_DENSE_ORACLE",
+      "purpose": "Verify NEW sparse graph/native row evaluator, reusing frozen math core.",
+      "checks": ["independently materialize tiny graph P and identity A, compare NEW assembled features/means/loss to unchanged MolecularMeasure for dynamic,fixed,local,direct plus distinct fixed-wide programs", "fullG normalization and component-mass accounting; arbitrary row/gene permutations/subsets equal corresponding full output", "changing unrequested neighbor RGB changes query prediction in deliberately context-active model, while query local/context crop is unchanged", "graph excludes other components, deterministic tie by support ID, isolated fallback and row sums exact within float64 tolerance"],
+      "pass": "Tight CPU64 dense/sparse agreement and full-scene-first subset behavior; no old13 suite rerun."
+    },
+    {
+      "id": "ICM03_SELECTED_IMAGE_DENSE_REPLAY_AND_FD",
+      "purpose": "Independent image-to-count derivative and exact joint replay contract.",
+      "checks": ["tiny differentiable dense chain retains actual RoleTail graph across all scene features; compare to production feature-leaf/covector replay for decoder and every selected tail parameter", "selected nonzero block11 and norm entries checked by centered FD over epsilon ladder suited to float32, e.g.1e-2,3e-3,1e-3; record derivative magnitudes and both errors, predeclare tolerance after source dtype review", "include observed receiver with unobserved neighbor sender so detached sender covectors fail", "unequal patient/observed-entry denominators and row chunk partitions yield same full loss/gradients; allG profile dependency retained", "verify exact requires_grad roster, finite nonzero selected-image gradients, no prefix grads/changes, no tail/template alias and cached prefix bytes unchanged"],
+      "pass": "Dense/replay normwise errors within declared float32 bridge tolerance and FD convergence agrees for nonzero image derivatives. CPU64 core tolerance is reported separately. Unchanged old state/flags is checked around replay."
+    },
+    {
+      "id": "ICM04_FINITE_RGB_TO_COUNT_LEARNING",
+      "purpose": "Meaningful new behavior through public joint image fit, not gradient existence alone.",
+      "checks": ["finite prospectively bounded deterministic fit on RGB context law; record initial/final native objective and ordered scene/query means", "require material predeclared loss reduction and correct ordering/reversal of query gene ratios across RGB scenes; tune no thresholds after outcomes", "selected tail has actual nonzero accepted update, prefix stays frozen; head-only cached-fit path is inadmissible", "fresh untrained model and local-only ablation provide diagnostic anchors only, without superiority claim; fixedwide/direct remain known expressivity comparisons", "attempt/commit/reject/backward/replay/factory/prepare accounting is explicit; steps0 never counts as learnability"],
+      "pass": "Jointfit actually returns finite learned RGB-dependent native counts and an updated selected image state. No real-data efficacy conclusion."
+    },
+    {
+      "id": "ICM05_SAVE_DROP_FRESH_RELOAD_NEW_RGB_HONLY",
+      "purpose": "Saved predictor is sufficient for new image deployment.",
+      "checks": ["save all frozen ancestry, distinct tail/core, exact state names/shapes/dtypes/values, requires_grad/eval flags, fit panel and render/graph/source identity", "same-process reload and fresh child process reload both equal reference prediction; create a previously unseen RGB bank using saved ancestry", "delete/drop all fit objects/readers/optimizer/live engine/bank references and GC; original pretrained fixture accessor deliberately unavailable after export", "child receives no RNA path; any count/target-depth/teacher lookup throws; artifact closed allowlist contains no training arrays, assay payloads, optimizer or fitcase pickle", "row/gene subsets on new RGB equal full output slicing, preserving full graph and fullG normalization; predictions do not depend on query ordering/batch partition"],
+      "pass": "All states/flags match and newRGB means agree within declared dtype tolerance, same and fresh process, zero truth access. Persistence is prediction-only; optimizer resume is not claimed."
+    },
+    {
+      "id": "ICM06_PREFLIGHT_FACTORY_AND_MUTATION_BOUNDARIES",
+      "purpose": "Protect critical new persistence and source boundary before expensive work.",
+      "checks": ["counted poison factory remains at0 for source hash/architecture pin mismatch, invalid state shape/dtype/key, hostile file path, missing/extra/partial member, excessive declared allocation and wrong dtype/device policy", "test authenticated but structurally malformed metadata by updating fixture hash inventory as necessary, so structural checks are exercised", "valid constructed restore invokes only the declared architecture factory with explicit saved state and flags; initial training retained factory versus restore architecture-only factory are distinguished", "mutate source RGB/selection snapshot or bank member during admitted use and require invalidation before successful output publication", "injected nonfinite gradient or proposal failure leaves exact accepted tail/core/optimizer state or a failclosed unusable result; no half-updated predictor"],
+      "pass": "Negative cases reject at the claimed stage, factory invocation is exactly accounted, prior accepted predictor remains unchanged and usable when transactional contract promises it."
+    }
+  ],
+  "execution_admission_later": {
+    "required_before_execution": ["Astra constructor/source final filenames/API and STOP receipt", "root grants disjoint NEW fixture/test/runner/report paths", "root pins actual source closure and finite CPU-only Tiny test budget", "test specifications bind exact API, tolerances, seed/steps and thresholds before results"],
+    "proposed_constructed_budget": "One NEW bounded CPU-only grouped harness; no oldrun retry. Parent chooses actual common wall/RSS/output limits after source size review. Child fresh-process scope included in same bound; no GPU/model weights/real payload.",
+    "repair_policy": "Preserve first failure receipts and source pins. Repair only concrete NEW implementation/test mismatch in owned scope; rerun only affected contracts plus necessary dependencies. Do not erase errors or count duplicate PASS as distinct evidence."
+  },
+  "future_local_real_qualification": {
+    "status": "METADATA_PROPOSAL_ONLY_NOT_RELEASED_NOT_INVOKED",
+    "goal": "After constructed integration maturity, qualify actual existing image/source/Kaiko shape, saved newRGB capability and resource footprint. This is distinct from efficacy and from actual jointfit resource qualification.",
+    "existing_metadata": {
+      "inventory": "manifests/native_response_optimized_local_20261020_inputs_v001.json",
+      "existing_weight": {"path": "data/encoders/kaiko-vitb16/0.0.1/vitb16.pth", "stat_bytes_now": 343240902, "expected_sha256_from_loader": "a7fce9a8bd97f4ab005facde9059489461ae085f91f2ece102f71a6d602a3c78", "fresh_payload_hash": false},
+      "existing_runtime": "data/runtime/b13_pkgs/timm/models/vision_transformer.py exists by current stat,218502B; license exists17818B. Installed/runtime import/ABI/device availability not checked here.",
+      "preferred_H_only_case": {"case_id": "A1", "supports_from_saved_inventory": 348, "image_dimensions_wh_from_saved_inventory": [6954,7435], "image": "work/research_20260929/her2st_cohort_inputs/A1/9769_C1_HE_small.jpg", "image_stat_bytes_now": 28071304, "selection": "work/research_20260930/her2st_metadata/data/ST-spotfiles/A1_selection.tsv", "selection_stat_bytes_now": 12879},
+      "alternative_fewer_supports": "C1 has177 supports but larger9252x9932 image by inventory; fewer supports does not minimize fullRGB decode memory. B1 has295 supports/9260x9912. A1 image has the smallest decoded area among these three.",
+      "metadata_limits": "Paths and byte sizes were stat-checked only. Saved dimensions/support counts and SHA256 are historical manifest declarations to authenticate inside any later real card; no raw selections/images/counts/weights decoded or hashed this phase."
+    },
+    "minimal_forward_persistence_only": ["Freeze one NEW finite local card/output/source/runtime/resource identity, actual retained_kaiko_factory initial load and architecture-only saved restore; do not reuse old cards/output.", "Construct A1 through hcase_her2st with an H-only mapping that contains image/selection but no counts key. Use all348 native supports and fullscene graph before output subsets.", "Use an explicitly initialized or already fitted compatible NEW head/tail; disclose steps0 or its exact fit ancestry. A steps0 head qualifies only forward/persistence resources, never training/learning.", "Run actual Kaiko prefix and selected tail/fullscene native means, save/drop/preflight/reload and H-only subset prediction with original pretrained weight inaccessible to restore after saving full ancestry.", "Measure common deadline, owned-process RSS, CUDA allocator allocated/reserved only if chosen, bank/checkpoint/output disk, factory/base-load/render/prefix/tail counts, framework opaque stages and source hash work. No truth/heldRNA/efficacy read or metric."],
+    "if_actual_training_resources_required": "A separate scope must explicitly freeze an allowed fit-source/count subset or full fit scene, native fit-only panel, one small finite jointupdate schedule and actual selected-tail optimizer memory; then deploy A1 H-only after dropping assays. Do not silently call H-only forward qualification evidence of actual training resource/learnability.",
+    "budget_reference_only": "Old D326 had sampled ownedtreeRSS2278006784B, CUDA allocated549312512/reserved627048448B, sampled output1879101730B under1200s/3.5GiB/4GiB/8GiB, but supervisor terminal failed and model differs. These are historical planning anchors, not a new budget guarantee or overall PASS.",
+    "new_costs_to_admit": "Fullbackbone checkpoint, extra restored copy and peak restoration workspace; selected-tail/core optimizer and rollback copies if fitted; O(N*d) features/covectors, O(N*k) graph and block logits plus fullRGB decode. Graph O(N^2) time is still bounded only for exact fullsceneN, not arbitraryWSI.",
+    "dependencies": "Metadata shows existing raw H inputs, weights and pinned runtime sufficient to propose a local qualifier. No newdata/download/install/server assumed or authorized. Actual runtime/device suitability and source/shape admission must be checked by the later released card.",
+    "claim_boundary": "Actual Kaiko invocation would establish actual encoder/input integration at exact saved scene/shape. Tiny only establishes constructed behavior. Neither supports finer-resolution truth, independent confirmation, fullWSI performance or scientific efficacy."
+  }
+}

@@ -120,5 +120,35 @@
       "status": "PERMANENT_ALLSTOP"
     }
   ],
-  "current_dispatch": []
+  "current_dispatch": [],
+  "D331_completed_dispatch": [
+    {
+      "task": "/root/astra_image_system",
+      "model": "gpt-6-astra",
+      "reasoning_effort": "low",
+      "files": [
+        "knowledge/research_hub_20261016/image_context_measure_v001/image_system_design_v001.md",
+        "knowledge/research_hub_20261016/image_context_measure_v001/image_system_design_v001.json"
+      ],
+      "status": "PERMANENT_ALLSTOP"
+    },
+    {
+      "task": "/root/astra_image_interfaces",
+      "model": "gpt-6-astra",
+      "reasoning_effort": "low",
+      "files": [
+        "knowledge/research_hub_20261016/image_context_measure_v001/existing_image_interfaces_v001.json"
+      ],
+      "status": "PERMANENT_ALLSTOP"
+    },
+    {
+      "task": "/root/sol_image_integration",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "ultra",
+      "files": [
+        "knowledge/research_hub_20261016/image_context_measure_v001/integration_validation_plan_v001.json"
+      ],
+      "status": "PERMANENT_ALLSTOP"
+    }
+  ]
 }

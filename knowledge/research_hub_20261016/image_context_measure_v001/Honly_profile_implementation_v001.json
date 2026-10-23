@@ -1,0 +1,65 @@
+{
+  "schema": "virtualst.Honly_profile_implementation.v001",
+  "required_plan_fields": [
+    "qualification_id",
+    "total_seconds=300",
+    "max_process_RSS_bytes=3758096384",
+    "max_gpu_allocator_bytes=4294967296",
+    "max_output_bytes=8589934592",
+    "output_directory",
+    "monitor fixed .2/5/20",
+    "device=cuda:0",
+    "python executable/version3.12.5/implementationCPython",
+    "source_pins",
+    "execution_scripts",
+    "external_source_pins",
+    "base_reference",
+    "weight_pin",
+    "runtime packages six plus dependencies29/declared_user_site/dependency_binding_policy/torch_cuda/isolated_timm_root",
+    "runtime_metadata_pins count347",
+    "case_ids=[A1]",
+    "support_count=348",
+    "model_config feature_dim1536/programs4/rank2/width16/modedynamic/seed41",
+    "graph_k=8",
+    "training_steps=0",
+    "genes ordered128",
+    "requested_gene_indices unique8",
+    "limits full native Limits fields",
+    "input_manifest pin",
+    "panel_metadata_pin",
+    "panel_genes_key_path"
+  ],
+  "status": "SOURCE_ONLY_STOPPED_UNEXECUTED",
+  "limits": [
+    "No AST/import/compile/test/runtime execution performed",
+    "No scientific qualification or accuracy result",
+    "Pure validate hashes source/runtime pins but never image/selection/weight numerical payload",
+    "347 interpreted as runtime_metadata_pins count pending root confirmation"
+  ],
+  "stages": [
+    "metadata-only schema validation",
+    "common-clock runtime and source hashes",
+    "A1 image/selection only plus inherited panel metadata",
+    "strict retained factory",
+    "full A1 RGB native graph untrained G128 prediction",
+    "own export/drop/gc",
+    "pre-factory preflight/layout then architecture-only reload",
+    "new RGB prepare full prediction and 8-gene postscene subset",
+    "end source and input hashes",
+    "result and externally admitted terminal"
+  ],
+  "reuse": "Source-equivalent copied v003 Context, runtime binding, supervisor identity-bound sampled monitor and post-write terminal admission; no old fit execution/import",
+  "source_pins": [
+    {
+      "path": "tools/research_hub_20261016/profile_context_image_Honly_local_v001.py",
+      "sha256": "359f4cf29ec6712c057458f9f35d7a1b710420676ecb6ed80df50ec9a66b1534",
+      "bytes": 42865
+    },
+    {
+      "path": "tools/research_hub_20261016/supervise_context_image_Honly_local_v001.py",
+      "sha256": "96b5cc4cd57e9da98102472860f0f69f9007e723afe446238e01c3809bbf3706",
+      "bytes": 29247
+    }
+  ],
+  "plan_schema": "virtualst.context_image_Honly.local_qualification.plan.v001"
+}

@@ -1,0 +1,50 @@
+{
+  "reuse_frontier": "Reuse strict source/H-only/assay/image bank and owned late tail; new sibling must supply scene computation, train/deploy boundary, own model export/reload and independent controls",
+  "api": {
+    "prepare": "prepare(HOnlySession,case_ids,directory,deadline) -> ImageBank; closes foundation finally",
+    "export": "image_spec tail_state_spec exact keys/shapes; original blocks.11.* -> block.* and norm.* -> norm.*; no buffers allowed",
+    "panel": "aligned_read(reader,start,stop,genes) requested order CPU64 Y/bool M, absent genes NaN/false; exact HCase and assay support order",
+    "tail": "new_tail(state=None,trainable=True); CPU float32 exact block./norm. state; survives foundation close",
+    "runtime": "data/runtime/b13_pkgs",
+    "features": "local/context CPU float32 N,197,D; weights CPU float64 N,196; geometry N,2; rgb N,6",
+    "native_identity": "Coherent for one learned token per original support, A=I; requires new sibling full-scene operator. Existing image engine alone gives local plus 2x context, not full-scene interaction.",
+    "factory": "adapters.retained_kaiko_factory(root,*,device,ledger,seed=20261017); loader.base_reference()",
+    "read": "ImageBank.rows(cid,start,stop); bounded row_block",
+    "gradient": "RoleTail.tokens -> CPU float64 N,197,D with gradient through transfer to float32 block11/norm; forward -> N,2D weighted spatial mean plus frozen context CLS",
+    "constructor": "timm1.0.30 vit_base_patch16_224,num_classes=0,dynamic_img_size=True,pretrained=False",
+    "flags": "RoleTail.train always eval; requires_grad independently selected",
+    "engine": "ImageEngine(factory,*,device,base_reference,limits,ledger)",
+    "retained_weight": "data/encoders/kaiko-vitb16/0.0.1/vitb16.pth",
+    "geometry": "HCase centers_xy CPU64[N,2], component_ids CPUint64[N], support_ids; nominal side_pixels; actual pixel coordinates; physical_MPP and capture_kernel UNKNOWN"
+  },
+  "status": "SOURCE_ONLY_COMPLETE_STOPPED",
+  "schema": "virtualst.existing_image_interfaces.v001",
+  "unqualified_costs": [
+    "actual retained factory/runtime availability unexecuted",
+    "full foundation and original source hashes",
+    "PIL resident decode/workspace RSS unknown",
+    "prefix and selected-tail transfers/forward/backward",
+    "disk image bank writes/whole leaf reads/full pass validation",
+    "scene graph and all retained activations",
+    "own export reload time/storage"
+  ],
+  "pins": [
+    {
+      "path": "src/virtualst/native_response_optimized_v001/imaging.py",
+      "sha256": "5bbb9ed18f58bca3feacd5320b4657627fb21758fe85b2bf9ef2b4f55eeb5fff"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/source.py",
+      "sha256": "5f7528461dc9ca54bd1f5c1234feada0880586032ab822b0360b2996977ae3f0"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/adapters.py",
+      "sha256": "8b1d7599f287000f24b95db4da90c75b52ddfd163b03d4c8991c51f4bff8ff09"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/loader.py",
+      "sha256": "81363eb962f9053ca91bd5a930135ed25932c2c99b27e00f1d591d78bf270b50"
+    }
+  ],
+  "prohibited_actions_performed": false
+}

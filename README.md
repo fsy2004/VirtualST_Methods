@@ -1,6 +1,8 @@
-# Current entry / D330 / PLAN13.40
+# Current entry / D337 / PLAN13.45
 
-Astra/low constructed and coded the context-conditioned native molecular-measure reference;Sol/ultra independently verified13distinct contracts with explicit reuse. This is dense H-feature/geometry reference computation, not real prediction efficacy or fullWSI integration. See [current plan](PLAN.md), [state](STATE.md), [review](knowledge/research_hub_20261016/project_reanchor_hub027_v001.md) and [intake](knowledge/research_hub_20261016/innovation_reassessment_20261023/source_intake_v001.json). D326 complete child/alpha0/supervisorFAIL and all older results remain frozen. No scientificcard/job/server access;finalmainline user-owned.
+NEW `image_context_measure_v002` completes constructed RGB/native-context count learning and saved H-only deployment. The original fixed180-step learning thresholds are met; inherited NumPy codec failure is repaired with explicit zero-fit state migration and bit-exact fresh-process newRGB. Source intake documents heterogeneous evidence and preserved errors, not a final all-PASS rerun. See [plan](PLAN.md),[state](STATE.md),[intake](knowledge/research_hub_20261016/image_context_measure_v002/source_intake_v001.json).
+
+Next is one prospective zero-training A1 H-only resource qualification; its draft has passed metadata-only validation but is not released. Actual image scaling and scientific usefulness remain separate. Existing core13PASS and all old adverse/resource results remain frozen. Sole hub V028; serverOFFLINE; final mainline user-owned.
 
 Dated entries below are historical.
 

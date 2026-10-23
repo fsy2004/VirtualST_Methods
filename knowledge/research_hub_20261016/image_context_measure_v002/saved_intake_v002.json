@@ -1,0 +1,48 @@
+{
+  "schema": "virtualst.image_context_measure.saved_intake.v002",
+  "status": "SAVED_ONLY_VERIFIED_PARTIAL_RESULT",
+  "oldrun": "work/research_hub_20261016/image_context_measure_v002/constructed_repair01",
+  "verified": {
+    "executed36_RAW_snapshot_mismatch": [],
+    "bundle_vs_executed32_source_mismatch": [],
+    "native_objective_initial": 11.539837518977698,
+    "native_objective_final": -9.968865373710413,
+    "objective_threshold": 9.231870015182158,
+    "reversal_a0": 3.9989234489248138,
+    "reversal_b0": 3.99950952013559,
+    "MSE_recomputed": 8.968815856869455E-06,
+    "MSE_saved": 8.968815856869455E-06,
+    "step_sequence_0_to179": true,
+    "fit_receipts": 180,
+    "joint_attempts": 180,
+    "joint_commits": 180,
+    "selected_tail_states_changed_vs_owned_ancestry": [
+      "tail.block.fc.bias",
+      "tail.block.fc.weight",
+      "tail.block.norm.bias",
+      "tail.block.norm.weight",
+      "tail.norm.bias",
+      "tail.norm.weight"
+    ],
+    "current_vs_saved_source_changes": [
+      "image_context_measure_v002/persistence.py"
+    ]
+  },
+  "counts": {
+    "method_count": 5,
+    "passed": 3,
+    "errors": 2,
+    "failures": 0,
+    "elapsed_seconds": 127.5,
+    "sampled_ownedtree_RSS_peak_bytes": 528326656
+  },
+  "method01": "PASS independent new literalrows/isometry/excessrank/G1",
+  "method02": "PASS fulljoint core/tail gradients FD replay samegradmode and selectedtail update/frozenprefix",
+  "method03": "PASS actualoptimizerpoststep rollback/model flags optimizer",
+  "method04": "RGB endpoint independently satisfies original thresholds at original180/.03/rank2/seed332; whole method ERROR at publicload before publicroundtrip due NumPyprivateAPI",
+  "method05": "ERROR first authenticatedwrongshape test at header read; remainingpreflight/mutation unmeasured",
+  "codec_error": "AttributeError numpy.lib.format._read_array_header; local NumPypublicproxy exports read_array_header_1_0/read_array_header_2_0",
+  "retained": "Old3PASS2ERROR,source36RAWsnapshot,oldpredictor/meta/learning preserved; no retry of180fit",
+  "next": "Explicit zero-fit oldstate migration with strict reader-only semantic diff, publicnewsave/load/freshH-only, necessarypreflight/NPY1NPY2/unsupportedversion/cachemutation",
+  "scope": "Invented computational result only. Terminal oldv001 failure cause and real scientific utility remain UNKNOWN."
+}

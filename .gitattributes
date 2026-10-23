@@ -609,3 +609,18 @@ tests/research_hub_20261016/energy_ownfit_qualifier_v003/** -text
 # D329 context-conditioned native measure source and independent verification.
 src/virtualst/native_context_measure_v001/** -text
 tests/research_hub_20261016/native_context_measure_v001/** -text
+
+# D335 preserve original failed image integration and NEW repaired source/test/tool bytes.
+src/virtualst/image_context_measure_v001/** -text
+tests/research_hub_20261016/image_context_measure_v001/** -text
+tools/research_hub_20261016/profile_context_image_Honly_local_v001.py -text
+tools/research_hub_20261016/supervise_context_image_Honly_local_v001.py -text
+src/virtualst/image_context_measure_v002/** -text
+tests/research_hub_20261016/image_context_measure_v002/** -text
+tools/research_hub_20261016/profile_context_image_Honly_local_v002.py -text
+tools/research_hub_20261016/supervise_context_image_Honly_local_v002.py -text
+
+# D337 source-linked design/contract raw bytes.
+knowledge/research_hub_20261016/image_context_measure_v001/** -text
+knowledge/research_hub_20261016/image_context_measure_v002/** -text
+coordination/research_hub_20261016/IMAGE_CONTEXT_MEASURE_SOURCE_v001.md -text

@@ -1,0 +1,45 @@
+{
+  "validation": "PENDING",
+  "execution": "NONE",
+  "diagnostic_sha256": "68115253e3b760b5df08f08092ce271cd91dbd0c4efcc372948357bf30661399",
+  "source_pins": [
+    {
+      "sha256": "cb95e8552a9e7e71b819bdee239fcab3f9b9f2af9a1c221f8ca2f73eaeede0f5",
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\src\\virtualst\\image_context_measure_v002\\__init__.py"
+    },
+    {
+      "sha256": "344ac6a73bcc64f7d8c2bea0c701e7680f659f735c7a8e33b7b32a99fd4e9457",
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\src\\virtualst\\image_context_measure_v002\\adapters.py"
+    },
+    {
+      "sha256": "06129935d311e6b9296bf6f7436350c3fa94fa3a36ebd6509796d6290109a86e",
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\src\\virtualst\\image_context_measure_v002\\contracts.py"
+    },
+    {
+      "sha256": "287e2172c8a176477421a34f5d65bd750a85cfcc9bf9047d93a818884f7acfb0",
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\src\\virtualst\\image_context_measure_v002\\geometry.py"
+    },
+    {
+      "sha256": "c615ab5964c896b726c241d0b95974445040ee89bf3332596fc0a0e5e6abc7de",
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\src\\virtualst\\image_context_measure_v002\\layout.py"
+    },
+    {
+      "sha256": "218efbb57efc301f3a879113b8cfe45f58a85488bf9fefaa28fece57cfb621d0",
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\src\\virtualst\\image_context_measure_v002\\model.py"
+    },
+    {
+      "sha256": "92a4f8530b6cc8e7753e2143147c9e355c5f0d7b9e79b54c4e9608b576224fba",
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\src\\virtualst\\image_context_measure_v002\\persistence.py"
+    },
+    {
+      "sha256": "2a6d5d0f3c0e0be19dfe71a1b64878c45a54c2b4e055308b6a8a44c8fd7e536c",
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\src\\virtualst\\image_context_measure_v002\\training.py"
+    }
+  ],
+  "status": "SOURCE_ONLY_ALLSTOP",
+  "terminal_cause": "UNKNOWN",
+  "diagnostic": "work/research_hub_20261016/image_context_measure_v002/initial_diagnosis01/diagnostic.json",
+  "closure_correction": "Explicit four eager-import dependencies added to bundle source_pins; no scientific parameter change",
+  "codec_previous_sha256": "a6fb2cf21e144bf5bb69e7af7d6e26c58723b79db0eebea868082a00fd4b8b27",
+  "codec_correction": "Public NPY header readers for explicit versions 1.0 and 2.0; others rejected; source-only"
+}

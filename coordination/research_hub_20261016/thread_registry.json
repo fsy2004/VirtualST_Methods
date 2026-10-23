@@ -535,24 +535,24 @@
     }
   },
   "central_hub": {
-    "thread_id": "01a16927-feec-7d32-8402-c2bccf87d611",
+    "thread_id": "01a169b5-4adf-7bb0-abc9-b9d6a4d72806",
     "host": "local",
     "scope_spec": "coordination/research_hub_20261016/HUB_BOOTSTRAP.md",
-    "canonical_ownership": "SOLE_CANONICAL_OWNER_V029_AFTER_D341_ACK",
-    "title": "VirtualST 项目中枢 V029：本地学习与最小验证",
+    "canonical_ownership": "SOLE_CANONICAL_OWNER_V030_AFTER_D350_ACK",
+    "title": "VirtualST 项目中枢 V030：时钟修复与本地六臂验证",
     "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_FINAL_IDENTITY_ACK",
-    "accepted_utc": "2026-10-23T14:38:58.657322+00:00",
+    "accepted_utc": "2026-10-23T17:12:29.398836+00:00",
     "decision": "D181",
-    "latest_decision": "D349",
-    "continuation_receipt": "manifests/continuation_20261023_hub_v028.json",
-    "predecessor_thread_id": "01a16897-9746-78c3-8c9a-ec2f2fffcfe7",
+    "latest_decision": "D350",
+    "continuation_receipt": "manifests/continuation_20261024_hub_v029.json",
+    "predecessor_thread_id": "01a16927-feec-7d32-8402-c2bccf87d611",
     "predecessor_canonical_writes": "PERMANENT_ALL_SHARED_INDEX_GIT_SERVER_SOURCE_TEST_AND_EXECUTION_STOPPED",
     "actual_run_ownership": {
       "release": "manifests/query_pilot_development_20261017_release_v001.json",
       "output_dir": "work/method_construction_20261016/query_pilot_v001/actual_run01",
       "status": "NUMERICAL_COMPLETE_INDEPENDENTLY_VERIFIED_CLI_EXIT1_PRESERVED"
     },
-    "registered_utc": "2026-10-23T14:38:58.657322+00:00",
+    "registered_utc": "2026-10-23T17:12:29.398836+00:00",
     "actual_sampling_run_ownership": {
       "release": "manifests/query_sampling_development_20261017_release_v001.json",
       "config_sha256": "4ba3ed3265a68d712552d1b531e5e303edd7c4561b33dda8668bc05645fa6263",
@@ -1122,6 +1122,13 @@
       "status": "PERMANENT_ALL_SHARED_SOURCE_TEST_INDEX_GIT_SERVER_EXECUTION_STOPPED",
       "replaced_by": "01a16927-feec-7d32-8402-c2bccf87d611",
       "receipt": "manifests/continuation_20261023_hub_v028.json"
+    },
+    {
+      "thread_id": "01a16927-feec-7d32-8402-c2bccf87d611",
+      "role": "central_hub",
+      "status": "PERMANENT_ALL_SHARED_SOURCE_TEST_INDEX_GIT_SERVER_EXECUTION_STOPPED",
+      "replaced_by": "01a169b5-4adf-7bb0-abc9-b9d6a4d72806",
+      "receipt": "manifests/continuation_20261024_hub_v029.json"
     }
   ],
   "continuing_user_authority_20261017": {
@@ -1854,23 +1861,23 @@
   },
   "pending_hub_continuation": {
     "status": "TRANSFERRED_PREDECESSOR_FROZEN",
-    "event": "HUB_V028_20261023_OBSERVED_AUTOMATIC_COMPACTION",
-    "receipt": "manifests/continuation_20261023_hub_v028.json",
-    "predecessor_thread_id": "01a16897-9746-78c3-8c9a-ec2f2fffcfe7",
-    "child_thread_id": "01a16927-feec-7d32-8402-c2bccf87d611",
+    "event": "HUB_V029_20261024_OBSERVED_AUTOMATIC_COMPACTION",
+    "receipt": "manifests/continuation_20261024_hub_v029.json",
+    "predecessor_thread_id": "01a16927-feec-7d32-8402-c2bccf87d611",
+    "child_thread_id": "01a169b5-4adf-7bb0-abc9-b9d6a4d72806",
     "root_create_calls": 1,
     "all_source_helpers_stopped": true,
     "joint_project_review_due_after_ack": false,
-    "creation_confirmed_utc": "2026-10-23T14:27:00.113238+00:00",
-    "D246_creation_count_after": 18,
-    "registered_utc": "2026-10-23T14:38:58.657322+00:00",
+    "creation_confirmed_utc": "2026-10-23T17:01:18.136443+00:00",
+    "D246_creation_count_after": 19,
+    "registered_utc": "2026-10-23T17:12:29.398836+00:00",
     "readonly_ready_received": true,
     "readonly_ready": {
-      "path": "work/research_hub_20261016/hub028_child_readonly_READY.json",
-      "bytes": 458179,
-      "sha256": "a71afec304f0da174c6b7784df0252750a18a76e0a779226236942caa9113323"
+      "path": "work/research_hub_20261016/hub029_child_readonly_READY.json",
+      "bytes": 491907,
+      "sha256": "cba438d15dd8d2f46122272db80810d9b589a53a0e55a7f59b5b7e4ead81a199"
     },
-    "sidebar_items_verified": 62,
+    "sidebar_items_verified": 63,
     "sidebar_child_membership_verified": true
   },
   "method_role_history": [
@@ -4918,13 +4925,75 @@
     "CPU_output": "work/research_hub_20261016/image_context_study_v001/executor_factory01"
   },
   "hub029_grouped_v002_D349": {
-    "status": "RELEASED_ONCE_NOT_YET_INVOKED",
+    "status": "CLOSED_BOOTSTRAP_CLOCK_FLOAT_REJECTION_NO_SCIENTIFIC_ADMISSION",
     "card": "protocols/IMAGE_STUDY_GROUPED_F4H4_LOCAL_20261024_v002.json",
     "sha256": "702687b951845a01bd4d6cc52f8cee29f267e99d92c9fce3e2dad1755ff2de03",
     "source_commit": "b91ab766f8701ae97bc894792ee844a4ee382bcc",
     "output": "work/research_hub_20261016/image_study_grouped_local_v002/run01",
     "common_seconds": 7200,
     "steps_per_arm": 8,
-    "no_retry": true
-  }
+    "no_retry": true,
+    "result": "manifests/image_study_grouped_f4h4_local_20261024_result_v002.json",
+    "invocation": "manifests/image_study_grouped_f4h4_local_20261024_invocation_v002.json",
+    "launch_id": "8ae23a2c10544ee3beacfa0794355510",
+    "no_job": true
+  },
+  "hub029_clock_repair_D350": {
+    "status": "ALLSTOP_SOURCE_ONLY_UNTESTED",
+    "author": "/root/executor_repairs_v002",
+    "verifier": "/root/executor_verification_v002",
+    "clock_plan_and_review": "ABSENT",
+    "draft_test_files": "PRESENT_UNEXECUTED",
+    "next_actions": [
+      "After final actual-ID ACK verify final manifest/canonical pins/immutable READY and sole owner; preserve every old source/card/output. No old PID polls or oldcard retries.",
+      "Complete source-only review of NEW v003 clock source and two saved unexecuted clock test/runner drafts; create missing validation_plan_clock_v001.json and source_review_clock_v001.json. Requested Astra-low code / Sol-ultra verification. Root alone freezes exact63pins and releases one STD-only30s/256MiB/4MiB executor_clock01 after all writersSTOP. Actual old/new main+argparse+Context sentinel reproduce failed tuple and boundary negatives; no scientific imports/models/fits.",
+      "Reuse accepted factory3CPU/study6distinct/metadata8distinct and realF4two-step resource evidence with version-bound source equivalence; do not rerun those suites or repeat GPU resource qualification for a clock-only change.",
+      "Adapt saved-only group auditor in NEW v003 sibling/contract for exactv003tool pins, preserving preparedv001/v002. Source-only; no actualgroupaudit before terminal. Existing saved checker uses11phases initial4+6freshfactories+finalsource, sixindependentstates/24predseal/onceheldtruth/model-free math.fsum score; bankpayloadSHA is not independentlyread bydefault.",
+      "After targetedclock acceptance inspect scoped private smalltext/rawbyte checkpoint, freeze ONE NEWv003 groupedcard/newexclusiveoutput image_study_grouped_local_v003/run01; same source40/F4H4/G128/seed41/lr.003/8steps perarm/900sfit/common7200/exportreserve600/RSS3758096384/GPU4294967296/output8589934592. Sixfreshfactory+weight costs charged within unchangedcommonbudget, no epsilon/capextension.",
+      "Follow that one NEWownedinvocation toterminal, all24savedpredictions before onceheldtruth, independent saved-only allcase/group/control/cost report. rawMSE mean source/patient-equal case-relative improvement strictly>20percent minimum/~30target versus frozen_image_direct PRIMARY. Allstrongcontrols report/no extra strongestgate; all8adaptive, globaldonor/pretraining/clinicalF-H identitylimits unresolved. Finalscientificmainline user-owned; serverOFFLINE/no probes/credentials/install/download."
+    ],
+    "owner_after_ACK": "01a169b5-4adf-7bb0-abc9-b9d6a4d72806",
+    "old_root_and_helpers": "PERMANENT_ALLSTOP",
+    "readonly_ready": {
+      "path": "work/research_hub_20261016/hub029_child_readonly_READY.json",
+      "bytes": 491907,
+      "sha256": "cba438d15dd8d2f46122272db80810d9b589a53a0e55a7f59b5b7e4ead81a199"
+    }
+  },
+  "hub030_clock_and_audit_D351": {
+  "root": "01a169b5-4adf-7bb0-abc9-b9d6a4d72806",
+  "status": "CLOCK_ACCEPTED_AUDITOR_PREPARED_ALL_SCIENTIFIC_SOURCE_TEST_WRITERS_STOPPED",
+  "clock_verifier": {
+    "agent": "/root/clock_verify_v003",
+    "model": "gpt-6.1-sol",
+    "effort": "ultra",
+    "writes": [
+      "knowledge/research_hub_20261016/image_context_study_v001/validation_plan_clock_v001.json",
+      "knowledge/research_hub_20261016/image_context_study_v001/source_review_clock_v001.json"
+    ]
+  },
+  "saved_auditor": {
+    "agent": "/root/saved_audit_v003",
+    "model": "gpt-6-astra",
+    "effort": "low",
+    "writes": [
+      "work/research_hub_20261016/hub030_grouped_saved_audit_v003.py",
+      "knowledge/research_hub_20261016/image_context_study_v001/grouped_saved_audit_contract_v003.json"
+    ]
+  },
+  "no_scientific_source_change": true,
+  "old_roles": "PERMANENT_ALLSTOP",
+  "root_release_only": true
+},
+  "hub030_clock_D351": {
+  "status": "CLOCK3PASS_ALL_SCIENTIFIC_SOURCE_TEST_WRITERS_STOPPED_PENDING_PRIVATE_CHECKPOINT",
+  "root": "01a169b5-4adf-7bb0-abc9-b9d6a4d72806",
+  "intake": "knowledge/research_hub_20261016/image_context_study_v001/executor_clock_source_intake_v003.json",
+  "actual_clock_output": "work/research_hub_20261016/image_context_study_v001/executor_clock01",
+  "unchanged_scientific_source40": true,
+  "next": "NEWv003 groupedcard and one finite LOCAL invocation after exact private source checkpoint",
+  "oldcards": "PERMANENTLY_CLOSED_NO_RETRY",
+  "server": "OFFLINE",
+  "scientific_process": null
+}
 }

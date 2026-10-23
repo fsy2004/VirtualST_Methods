@@ -1,0 +1,33 @@
+{
+  "pins": [
+    {
+      "bytes": 54498,
+      "path": "tools/research_hub_20261016/profile_image_study_local_v003.py",
+      "sha256": "9624d92c110743896eb9f8dc263d6d3154a3753555b93f05d1183d0776c23201"
+    },
+    {
+      "bytes": 30983,
+      "path": "tools/research_hub_20261016/supervise_image_study_local_v003.py",
+      "sha256": "6c07fd7eea8fd5c16584c45f51a19cccde0d853586676a15aa846c0cbc8de13a"
+    }
+  ],
+  "change": "Replace subtractive 0 < deadline-started <= 7200 with absolute started < deadline <= started+7200; version own tool path constants only",
+  "status": "SOURCE_ONLY_UNTESTED_ALLSTOP",
+  "schema": "virtualst.executor_clock_repair.v003",
+  "execution": {
+    "tests": 0,
+    "compile": 0,
+    "weights": 0,
+    "imports": 0,
+    "numeric": 0,
+    "GPU": 0,
+    "AST": 0,
+    "models": 0
+  },
+  "preserved": "Finite/future checks, postvalidation exact parent deadline and launch lease, schema v001, factory helper, source40, data, hyperparameters and caps",
+  "owner": "/root/executor_repairs_v002",
+  "frozen": "All v001/v002 tools, cards, outputs and test59 untouched",
+  "requested_reasoning": "low",
+  "evidence": "Root-reported closed v002 launch rejected valid addition-based deadline due subtraction rounding; independent Sol targeted check pending",
+  "requested_model": "gpt-6-astra"
+}

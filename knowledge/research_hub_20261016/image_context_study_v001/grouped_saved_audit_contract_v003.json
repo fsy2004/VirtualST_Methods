@@ -1,0 +1,97 @@
+{
+  "schema": "virtualst.image_study.saved_grouped_audit_contract.v003",
+  "status": "PREPARED_SOURCE_ONLY_UNEXECUTED_WAIT_ROOT_ACTUAL_JOB_TERMINAL",
+  "owner": "/root/saved_audit_v003",
+  "root": "01a169b5-4adf-7bb0-abc9-b9d6a4d72806",
+  "requested_configuration": "Source adaptation requested gpt-6-astra/low; independent source review requested gpt-6.1-sol/ultra; configuration records do not attest hidden runtime identity",
+  "audit_script": "work/research_hub_20261016/hub030_grouped_saved_audit_v003.py",
+  "prospective_card": "protocols/IMAGE_STUDY_GROUPED_F4H4_LOCAL_20261024_v003.json",
+  "prospective_output": "work/research_hub_20261016/image_study_grouped_local_v003/run01",
+  "card_binding_status": "Prospective path only; card not created at preparation. ROOT must supply exact final frozen card SHA256 and metadata at actual audit; no card hash is inferred or invented.",
+  "preparation_authority": "Only source text and standard-library metadata reads/hash; writes limited to these two NEW files. Existing resource audit/script/result and all scientific source/tool/test/canonical/Git/app files remain untouched.",
+  "execution_gate": "ROOT explicitly confirms the exact grouped actual invocation terminal and provides frozen card SHA256, launch_id, invocation/before-after metadata and outer supervisor events. --actual-job-terminal is an authority assertion, never a PID/server probe.",
+  "runtime_dependencies": "Standard library only, including JSON/hash/struct/array/math; no NumPy, Torch, scientific project imports, AST/eval, model loads, fit, inference or CUDA",
+  "runtime_writes": "None; a NEW JSON audit is emitted only to stdout for ROOT to preserve outside the immutable actual output.",
+  "frozen_study": {
+    "mode": "grouped_effect",
+    "F": ["A1", "B1", "C1", "D1"],
+    "H": ["E1", "F1", "G2", "H1"],
+    "F_supports": {"A1": 348, "B1": 295, "C1": 177, "D1": 309},
+    "genes": 128,
+    "arms": {
+      "dynamic": {"mode": "dynamic", "programs": 4, "frozen_image": false},
+      "fixed_smallK": {"mode": "fixed", "programs": 4, "frozen_image": false},
+      "fixed_wideK": {"mode": "fixed", "programs": 7, "frozen_image": false},
+      "local_dynamic": {"mode": "local", "programs": 4, "frozen_image": false},
+      "flexible_context_direct": {"mode": "direct", "programs": 4, "frozen_image": false},
+      "frozen_image_direct": {"mode": "direct", "programs": 4, "frozen_image": true}
+    },
+    "shared_model": "feature_dim1536/rank2/width16/seed41; matched inherited fit-only G128 and common initialization",
+    "training": "8 joint attempts/8 commits/0 rollbacks per arm if complete; Adam lr.003; F rows9032 per arm; image replay9032 except primary frozen image0;48 total commits",
+    "limits": "Common7200s;900s per-arm fit;600s common export reserve; sampled RSS3758096384B/CUDA allocated+reserved allocator4294967296B/output file lengths8589934592B; no retry or cap extension",
+    "primary": "dynamic versus own frozen_image_direct; full native RAW MSE case-relative improvement, equal cases within patient, equal patients within source, then equal sources",
+    "minimum": "strictly greater than20percent",
+    "target": "approximately30percent, reported descriptively as at-or-above30percent",
+    "adaptivity": "All8 source cases historical/adaptive; no untouched validation, source generalization or final scientific mainline claim"
+  },
+  "mandatory_saved_read_order": [
+    "Authenticate frozen card and source/tool/runtime pins, ROOT before-after40source+2tool arrays and exact once invocation/clock/resource receipts",
+    "Require exact11 phase receipts: original first4, six repeated grouped_fresh_factory_and_weight_binding, final source verification. Complete fresh attempts/returns must both equal6; each repeated phase must show one outer weight authentication, one retained loader/construction/release and bound source/license/weight loader receipts within original common7200s.",
+    "Authenticate study/plan.json axes and source/patient/reported-patient/alias identity, exact F4/H4 order, split/panel/data pins",
+    "Independently hash and inspect all6 owned study/model directories and exact150 ancestry+27 model tensors each; architecture-specific dimensions, trainability and active/effective parameter counts; frozen primary tail unchanged",
+    "Authenticate complete24 prediction seal, exact plan hash and model provenance reports; full prediction file SHA256, NPY1/2 float64 axes, finite strict positivity",
+    "Only after complete prediction seal+6model validation: inspect the once truth marker and8-file saved truth seal, then read only study/truth__H__counts.npy and study/truth__H__observed.npy",
+    "Check saved H4 panel counts/mask axes, native nonnegative observed integers, explicit observed zero, NaN iff missing, bool raw bytes0/1, source metadata pins and exact native support IDs",
+    "Independently recompute all24 RAW MSE,24 case-relative improvements and6 hierarchical source/patient/case aggregates; compare study/scores.json and child result, including all returned fit cost receipts",
+    "Report audit integrity/completeness separately from observed adaptive primary threshold outcome; preserve all partial/error receipts and unknown work"
+  ],
+  "source_and_persistence_checks": [
+    "Same on-disk plan/result SCHEMA virtualst.image_study.local.plan.v001; NEW v003 executor filenames and exact immutable source pins, not the closed v001 entrypoints",
+    "37 primary project sources+3 external project sources=40 executing project sources,2 execution scripts,347 runtime identity pins and29 dependency origins",
+    "Public persistence source_pins glob41 source files;9 nonexecuted he_st_tokens files beyond execution40 are current-RAW provenance only, outside historical ROOT before-after42 unless separately supplied",
+    "Each own outer study.json and inner bundle.json closed inventory; every model/ancestry member full SHA256, byte/header/dtype/shape and canonical saved filename",
+    "Independent Kaiko150 and per-arm model27 layouts, dynamic/fixed/direct flags, local192 structurally unused elements, frozen-image optimizer/tail exclusion separately from runtime trainability",
+    "Ancestry payload identities independently reconstruct frozen prefix/initial tail; saved own final tail and frozen-primary tail hashes independently reconstructed from NPY payloads",
+    "Shared F4/H4 H-only bank metadata identity, source H identities, exact support cover and six-member shard headers/layout/inventory; default bank payload SHA explicitly NOT independently verified; optional --hash-bank-payloads performs all full-file hashes"
+  ],
+  "truth_boundary": {
+    "readable_after_terminal_and_complete_seal": "Only saved128-gene H4 panel truth arrays plus small saved conversion assay.json metadata",
+    "never_open_numeric": "Original source RNA/count archives and held_truth/{H}/counts.npy or observed.npy full native-assay numeric copies; original weights/data; prior job payloads",
+    "source_authenticity_limit": "Saved conversion metadata and source pinned executable path bind the saved panel; auditor does not independently redo original RNA ingestion or original image geometry construction",
+    "temporal_limit": "Source control flow+exclusive once marker+saved mtime order corroborate seal-before-truth. mtime alone is not tamper-proof temporal attestation. No reconstruction of unrecorded access or opaque work."
+  },
+  "arithmetic": {
+    "mse": "math.fsum((prediction-truth)^2 on observed entries)/number_observed",
+    "relative": "1-arm_case_raw_mse/frozen_image_direct_case_raw_mse; all reference MSE strictly positive",
+    "grouping": "Mean cases within patient, mean patients within source, mean sources; original IDs and all case values retained",
+    "saved_numeric_comparison": "rtol1e-10/atol1e-12 to allow independent math.fsum versus saved NumPy summation",
+    "cost": "Reported per-arm actual attempts/commits/rollbacks/rows/replay rows/fit_seconds and independent active/effective parameter counts; additionally report six fresh-factory measured walls, per-phase outer weight hash bytes, loader source/license/weight hash bytes, constructor/checkpoint events and release costs. Retain native cumulative/nested ledger without summing snapshots/ancestors/gauges or nested loader walls with factory walls. Do not impose an old exact global factory count."
+  },
+  "v003_executor_pins": [
+    {"path": "tools/research_hub_20261016/profile_image_study_local_v003.py", "bytes": 54498, "sha256": "9624d92c110743896eb9f8dc263d6d3154a3753555b93f05d1183d0776c23201"},
+    {"path": "tools/research_hub_20261016/supervise_image_study_local_v003.py", "bytes": 30983, "sha256": "6c07fd7eea8fd5c16584c45f51a19cccde0d853586676a15aa846c0cbc8de13a"}
+  ],
+  "fresh_factory_cost_evidence": {
+    "phase_sequence": "first4 +6 grouped_fresh_factory_and_weight_binding +final_source_verification_and_import_inventory =11",
+    "complete_counts": "grouped_fresh_factory_attempts=6 and grouped_fresh_factory_returns=6; per-phase deltas1, cumulative1..6",
+    "outer_weight_authentication": "Each phase qualifier_IO_delta has one raw pin hash attempt/return, zero failures, exactly343240902 weight bytes read",
+    "loader_authentication": "One bound retained_factory native event per phase with exactly3 dependency hash records: pinned vision_transformer source, original license and weight; model_initializations1/base_loads1 plus constructor, checkpoint and strict150-state receipt",
+    "constructor_layout": "Expected loaded tensor parameter count derived independently from the retained Kaiko150-tensor layout",
+    "binding": "Loader event monotonic time falls inside the saved factory phase interval; ordered association to6arms derives from frozen workflow order, as repeated phase receipts have no explicit arm field",
+    "common_clock": "All six cumulative phase endpoints strictly below7200s from original start; no reset, extension or additional fit",
+    "unknown": "torch.load checkpoint deserialization read bytes, physical I/O/cache and opaque constructor internals remain UNKNOWN where not recorded",
+    "global_factory_counts": "Record actual image/retained factory counts without requiring the old total count; public save/load constructors remain separately included in the native ledger"
+  },
+  "result_states": {
+    "PASS_SAVED_GROUPED_AUDIT": "All required saved identities/bytes/layouts/once/resource/arithmetic checks pass. Observed adaptive primary may pass or miss the minimum; that is a separate endpoint result.",
+    "INCONCLUSIVE_SAVED_GROUPED_AUDIT": "Partial actual job or required evidence missing; preserve original errors, returned work and UNKNOWN post-snapshot work. Partial job remains inconclusive even if integrity mismatches are separately reported.",
+    "FAIL_SAVED_CONTRACT_MISMATCH": "Complete actual job has a definite saved byte/schema/layout/resource/identity/arithmetic mismatch; no rerun, repair or artifact mutation",
+    "INCONCLUSIVE_AUDITOR_BOUNDARY_ERROR": "Auditor cannot safely establish its read boundary; original outputs untouched"
+  },
+  "required_cli_after_terminal": ["--actual-job-terminal", "--plan", "--plan-sha256", "--output", "--launch-id"],
+  "metadata_cli_for_complete_evidence": ["--invocation ROOT_manifest", "--before-pins ROOT_40source_2tool_JSON", "--after-pins ROOT_40source_2tool_JSON", "--supervisor-events ROOT_outer_stdout_JSONL"],
+  "source_only_validation_status": "No imports, AST parsing, compilation, tests, numeric fixture execution, actual grouped output reads, truth reads or audit execution during preparation",
+  "prelaunch_source_note": "ROOT D347 intake corrects chronology: groupedv001 had already launched before the source finding arrived; ROOT identity-terminated it during cold prefix. The closed v001 receipt records an anticipated source-supported factory defect, not an observed factory exception; no fit/held/score work reported. Original v001 output and prepared audit bytes remain immutable. ROOT reports CPU01 actual nested-factory targeted checks passed3; new v002 tools use a charged fresh live foundation per arm, bind shared-bank image_spec and close each foundation after independent System ancestry/tail construction. This auditor has not executed those checks or a model.",
+  "root_post_stop_help_authority": "After this writer STOP, ROOT may run python -s -B auditor_v003.py --help as a standard-library syntax/CLI check only. --help exits in argparse before Audit construction or any actual-output read. No actual saved audit before ROOT grouped-job-terminal authorization.",
+  "server": "OFFLINE_NO_PROBES_CONNECTIONS_CREDENTIALS"
+}

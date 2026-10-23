@@ -1,3 +1,10 @@
+# D350 / Current continuation
+
+Sole hub V030 01a169b5-4adf-7bb0-abc9-b9d6a4d72806 owns source, tests and canonical records after the final actual-ID ACK. V029 and its helpers are permanently ALLSTOP.
+Read [STATE.md](STATE.md) for current clock-only repair and [continuation receipt](manifests/continuation_20261024_hub_v029.json) for verified ownership/pins. Complete the pending exact metadata clock validation, then continue the same bounded local grouped plan; preserve all closed versions and results.
+
+Earlier dated records below are historical.
+
 # D343 / Image preparation and atomic-output verification
 
 ImageEngine.prepare releases its foundation: prepare all F+H H-only scenes once, or use a fresh engine;assemble fitting counts only for F. Preserve executed fixtures and use NEW affected plans/outputs when repairing tests. For sampled owned output scans,capture live-writer status at scan entry so a final atomic rename followed by child exit does not misclassify a stale iterator;always retain an independent strict final scan after writers stop. Current study6distinct=3reused+3affected andexecutor8distinct=7reused+1affected;no final combined-suite or scientific utility claim.

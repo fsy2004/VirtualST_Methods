@@ -1,3 +1,14 @@
+# D351 / Current clock closure
+
+NEWv003 clock-only executor accepted by3 targeted stdlib contracts;63source/test pins unchanged. Existing factory/study/metadata/resource evidence reused. Next NEW finite LOCAL grouped6arm freeze;no utility result yet. See STATE/PLAN13.59 and executor_clock_source_intake_v003.json. Oldcards/outputs remainclosed;serverOFFLINE.
+
+# D350 / Current continuation
+
+Sole hub V030 01a169b5-4adf-7bb0-abc9-b9d6a4d72806 owns source, tests and canonical records after the final actual-ID ACK. V029 and its helpers are permanently ALLSTOP.
+Read [STATE.md](STATE.md) for current clock-only repair and [continuation receipt](manifests/continuation_20261024_hub_v029.json) for verified ownership/pins. Complete the pending exact metadata clock validation, then continue the same bounded local grouped plan; preserve all closed versions and results.
+
+Earlier dated records below are historical.
+
 # Current entry / D348 / PLAN13.56
 
 The actual grouped factory lifecycle is repaired in NEWv002 executors and passed3targetedCPUcontracts using the realfactoryfunction/System interface. The earliergroupedv001 was stoppedbeforefit duringprefixpreparation;its source/card/output remainfrozen. ONE real F4two-step resourcequalifier remainsPASS;no heldutility resultyet. Next is a NEWsame-data/8step/7200s six-arm card,withallfreshfactory costs charged. See[factoryintake](knowledge/research_hub_20261016/image_context_study_v001/executor_factory_source_intake_v002.json),[STATE](STATE.md),[PLAN](PLAN.md). ServerOFFLINE;V029 solehub;finalmainlineuser-owned.

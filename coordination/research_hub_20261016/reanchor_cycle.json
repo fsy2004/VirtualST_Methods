@@ -3,7 +3,7 @@
   "scope": "central_hub_lineage_project_level; worker-role recoveries remain separate",
   "direct_user_instruction_date": "2026-10-17",
   "cadence_observed_compactions": 5,
-  "observed_event_count": 28,
+  "observed_event_count": 29,
   "observed_events": [
     {
       "event": "HUB_V001_20261017_OBSERVED_AUTOMATIC_COMPACTION",
@@ -167,6 +167,12 @@
       "receipt": "manifests/continuation_20261023_hub_v028.json",
       "recorded_observed_event": true,
       "recorded_utc": "2026-10-23T14:25:28.235623+00:00"
+    },
+    {
+      "event": "HUB_V029_20261024_OBSERVED_AUTOMATIC_COMPACTION",
+      "receipt": "manifests/continuation_20261024_hub_v029.json",
+      "recorded_observed_event": true,
+      "recorded_utc": "2026-10-23T16:59:27.464255+00:00"
     }
   ],
   "current_review": "COMPLETE_ROOT25_APP15_D318",
@@ -230,7 +236,7 @@
     "cadence_confirmed_new_conversations": 5,
     "scope": "All newly created VirtualST app chats across roles after adoption",
     "count_at_adoption": 0,
-    "confirmed_creation_count": 18,
+    "confirmed_creation_count": 19,
     "last_completed_review_creation_count": 15,
     "next_due_creation_count": 20,
     "creations": [
@@ -413,6 +419,16 @@
         "created_utc": "2026-10-23T14:27:00.113238+00:00",
         "actual_tool_result_confirmed": true,
         "title": "VirtualST 项目中枢 V029：本地学习与最小验证"
+      },
+      {
+        "creation_number": 19,
+        "thread_id": "01a169b5-4adf-7bb0-abc9-b9d6a4d72806",
+        "host": "local",
+        "role": "CENTRAL_HUB_V030",
+        "event": "HUB_V029_20261024_OBSERVED_AUTOMATIC_COMPACTION",
+        "created_utc": "2026-10-23T17:01:18.136443+00:00",
+        "actual_tool_result_confirmed": true,
+        "title": "VirtualST 项目中枢 V030：时钟修复与本地六臂验证"
       }
     ],
     "historical_total_before_adoption": "UNKNOWN_NOT_BACKFILLED_FROM_SIDEBAR",

@@ -1,0 +1,362 @@
+{
+  "schema": "virtualst.image_context_study.executor_clock.source_review.v001",
+  "status": "SOURCE_TEXT_REVIEW_COMPLETE_PREPARED_UNEXECUTED_ROOT_FINITE_RELEASE_REQUIRED",
+  "owner": "/root/clock_verify_v003",
+  "recorded_utc": "2026-10-24T01:21:57.1254191+08:00",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "ownership": "Only source_review_clock_v001.json and validation_plan_clock_v001.json; no source/test/canonical/Git/card writes",
+  "execution": {
+    "AST": 0,
+    "imports": 0,
+    "compile": 0,
+    "tests": 0,
+    "model": 0,
+    "data": 0,
+    "weights": 0,
+    "GPU": 0,
+    "PID_checks": 0,
+    "server": 0
+  },
+  "method": "PowerShell file/text/JSON/size/SHA256 inspection and exact v002-v003 no-index textual diff; no Python or reviewed source was executed",
+  "repair_pin": {
+    "path": "knowledge/research_hub_20261016/image_context_study_v001/executor_clock_repair_v003.json",
+    "bytes": 1348,
+    "sha256": "d5b877700be629a7ad5bdc9bd80d313e07cffe6030867f0557d3f7aec8018e57"
+  },
+  "closed_v002_result_pin": {
+    "path": "manifests/image_study_grouped_f4h4_local_20261024_result_v002.json",
+    "bytes": 18432,
+    "sha256": "5ab559b966a9e7d953a6153000eb2961532c099007228a563a1a558637a93ab9"
+  },
+  "new_source_and_test_pins": [
+    {
+      "path": "tools/research_hub_20261016/profile_image_study_local_v003.py",
+      "bytes": 54498,
+      "sha256": "9624d92c110743896eb9f8dc263d6d3154a3753555b93f05d1183d0776c23201"
+    },
+    {
+      "path": "tools/research_hub_20261016/supervise_image_study_local_v003.py",
+      "bytes": 30983,
+      "sha256": "6c07fd7eea8fd5c16584c45f51a19cccde0d853586676a15aa846c0cbc8de13a"
+    },
+    {
+      "path": "tests/research_hub_20261016/image_context_study_v001/test_executor_clock_v001.py",
+      "bytes": 11313,
+      "sha256": "6a8bd18a453e550750ad8c97df901b84233696292974b18b63b8fbaffe85db3c"
+    },
+    {
+      "path": "tests/research_hub_20261016/image_context_study_v001/run_executor_clock_bounded_v001.py",
+      "bytes": 11267,
+      "sha256": "6d577d913c7287a261a0b817bddda558bbafc7c7313455ac5264f689e8427395"
+    }
+  ],
+  "old_tool_pins": [
+    {
+      "path": "tools/research_hub_20261016/profile_image_study_local_v001.py",
+      "bytes": 52939,
+      "sha256": "9ce39959925ae380752677ecea3f4be70d77524a5a5aa1e53418fccb9b807158"
+    },
+    {
+      "path": "tools/research_hub_20261016/profile_image_study_local_v002.py",
+      "bytes": 54492,
+      "sha256": "f164b3ea9c14c8db70733635c3132536c6f95113a49326aeefe5ebd04b615ae5"
+    },
+    {
+      "path": "tools/research_hub_20261016/supervise_image_study_local_v001.py",
+      "bytes": 30983,
+      "sha256": "e4543e9662ed2e4fad682f77d732ab5e40aec24ab20efde75ee0ec45be624121"
+    },
+    {
+      "path": "tools/research_hub_20261016/supervise_image_study_local_v002.py",
+      "bytes": 30983,
+      "sha256": "08f0a1990c923c9899e28944bc2239b24f3bcef573e9a835423cbcb75011f363"
+    }
+  ],
+  "standards_findings": [],
+  "specification_findings": [
+    {
+      "id": "CLOCK-RUNNER-P2-TERMINAL-RECEIPT",
+      "priority": "P2",
+      "location": "tests/research_hub_20261016/image_context_study_v001/run_executor_clock_bounded_v001.py:157-168; disk():68",
+      "finding": "supervisor_terminal is written before final wall/output admission. A postwrite wall overrun can leave terminal.success=true with terminal_admission_failure.json and failed stdout/exit. disk() raises at output>4MiB before final>OUTPUT branch, so that terminal scan failure may exit without the admission marker",
+      "root_disposition": "Reported to sole root; root accepts as an explicit receipt limitation for ONE targeted metadata run, with conjunctive postwrite readback. No source/test edit or expanded validation requested",
+      "affects_clock_guard": false,
+      "release_blocker": false
+    }
+  ],
+  "concrete_edits_required": false,
+  "source_delta": {
+    "profile": "Exactly PROFILE/SUPERVISOR own-version constants plus one main guard: not 0 < deadline-started <= 7200 -> not started < deadline <= started+7200",
+    "supervisor": "Exactly PROFILE/SUPERVISOR own-version constants",
+    "normalized_full_profile_text_MATCH": true,
+    "normalized_full_supervisor_text_MATCH": true,
+    "unchanged_complete_text_blocks": [
+      "Context",
+      "validate_plan",
+      "fresh_grouped_system",
+      "execute"
+    ],
+    "scientific_source40_by_path_bytes_SHA256_MATCH_checkpoint": true,
+    "prior59_by_order_bytes_SHA256_MATCH_factory_plan": true,
+    "baseline_checkpoint_pin": {
+      "path": "knowledge/research_hub_20261016/image_context_study_v001/compaction_checkpoint_hub029.json",
+      "bytes": 104151,
+      "sha256": "5a6f81b24a9a0390f825687a673905f6c47c40a616c01ce7f5fa292d79f0bc0b"
+    },
+    "baseline_factory_plan_pin": {
+      "path": "knowledge/research_hub_20261016/image_context_study_v001/validation_plan_factory_v001.json",
+      "bytes": 15032,
+      "sha256": "e10b769f8f78b3dd583bd2330f71575a2388e9773ed18b7b632769d42a071d08"
+    },
+    "no_epsilon_or_deadline_cap_extension": true,
+    "source40_note": "Checkpoint source40 is stored in a different path order; compared by exact path after ordinal sorting, not by raw array order"
+  },
+  "clock_contract": {
+    "source_location": "tools/research_hub_20261016/profile_image_study_local_v003.py:899-919",
+    "failed_tuple_from_closed_saved_record": {
+      "started": 26528.671,
+      "deadline": 33728.671,
+      "subtraction": 7200.000000000004,
+      "addition_equal": true,
+      "old_subtractive_guard": false,
+      "absolute_guard": true
+    },
+    "admitted_boundary": "Finite started < deadline <= started+7200; reject future starts when time.monotonic() < started",
+    "post_Context_unchanged": "Context.guard enforces expiry; launch identity/parent/clock lease is checked, then exact deadline == started+ctx.plan[total_seconds] after validate_plan",
+    "postplan_scope": "900s resource mode and7200s grouped mode exact binding retained; pre-Context sentinel does not execute post-plan binding",
+    "launch_and_caps": "No renewal, epsilon, cap extension, source40/data/panel/seed/lr/steps change; factory/execute/Context/validate_plan text unchanged"
+  },
+  "new_checks": [
+    {
+      "name": "01_exact_source_delta_and_AST_function_identity",
+      "lines": "test_executor_clock_v001.py:59-95",
+      "scope": "Prospective runtime will assert exact normalized text and AST identity of every non-main function/class, including fresh_grouped_system/execute/Context/validate_plan, plus main guard ordering and unchanged exact post-plan binding"
+    },
+    {
+      "name": "02_two_NEW_stdlib_help_CLIs",
+      "lines": "test_executor_clock_v001.py:96-105",
+      "scope": "Two actual NEW --help subprocesses, explicit frozen Python -S -s -B -X utf8; each <=5s within parent common30s"
+    },
+    {
+      "name": "03_actual_old_NEW_main_argparse_clock_boundaries",
+      "lines": "test_executor_clock_v001.py:106-155",
+      "scope": "Actual imported v002/v003 main and argparse; injected Context constructor sentinel terminates before any Context body/plan/scientific admission; validate_plan/read_json/execute/pinned forbidden"
+    }
+  ],
+  "boundary_cases": {
+    "count": 15,
+    "positive": [
+      "original failed26528.671/33728.671 addition7200",
+      "resource900",
+      "cross32768_7200",
+      "cross32768_900",
+      "large_clock7200",
+      "large_clock900"
+    ],
+    "negative": [
+      "one_ULP_above7200",
+      "large_one_ULP_above7200",
+      "reversed",
+      "zero_duration",
+      "nan_start",
+      "inf_start",
+      "nan_deadline",
+      "inf_deadline",
+      "future_start"
+    ],
+    "old_failure_expected": "Original tuple rejected by v002 before Context; v003 reaches constructor sentinel with exact unchanged arguments",
+    "output_proof": "Before/after output-file size/SHA snapshots equal for each old/new main call; worker verifies forbidden module roots absent",
+    "injection_limit": "No actual Context constructor body, post-plan runtime admission, real scientific execution or model-resource work is exercised"
+  },
+  "runner_review": {
+    "lines": "run_executor_clock_bounded_v001.py:16-174",
+    "source_path_count": 63,
+    "independent_enumeration": "Manual enumeration crosschecked with runner text; final list independently rebuilt by PowerShell regex of literal package/oldtest lists plus explicit helper/tool names, then StringComparer.Ordinal sorting matching Python sorted for these ASCII paths; did not call independent_paths",
+    "breakdown": {
+      "scientific_source": 40,
+      "old_fixture_tests": 13,
+      "factory_tests_runner": 2,
+      "old_tools": 4,
+      "clock_test_runner": 2,
+      "new_tools": 2
+    },
+    "runtime_entries": "Existing explicit Python executable, system-site psutil/__init__.py and psutil dist-info METADATA rehashed without importing them",
+    "release": "Root-only exact plan-SHA release; all production/test writers stopped; exact exclusive executor_clock01",
+    "bootstrap": "Clock starts before parser/metadata/source/runtime hashing; -S -s required; only explicit existing systemsite appended without .pth processing; worker receives no such path",
+    "resource_scope": "30.0s common wall /268435456 sampled aggregate owned-tree RSS bytes /4194304 output bytes; explicit creation-time identities for only newly owned descendants",
+    "exit": "Requires3 successful checks, exit0, before/after63 equality, wall/RSS pass, strict final output scan and postwrite wall admission; failed/expired result remains failure"
+  },
+  "reuse_policy": {
+    "factory3": "Reuse exact saved3CPU factory contracts on v002. The whole fresh_grouped_system and execute blocks are text-identical in v003; NEW clock tests provide only affected admission/path proof",
+    "factory_intake_pin": {
+      "path": "knowledge/research_hub_20261016/image_context_study_v001/executor_factory_source_intake_v002.json",
+      "bytes": 16660,
+      "sha256": "f1205ddae851b368d62fd660e4cf0aee13d4e47cc2bdafb4754a471b16e11f52"
+    },
+    "factory_evidence_pins": [
+      {
+        "path": "knowledge/research_hub_20261016/image_context_study_v001/executor_factory_repair_v002.json",
+        "bytes": 2084,
+        "sha256": "3161737c6c5e6914496b82f2685ed2e36b43df558d448bbc65f2334751634f32"
+      },
+      {
+        "path": "knowledge/research_hub_20261016/image_context_study_v001/source_review_factory_v001.json",
+        "bytes": 8584,
+        "sha256": "9ae14bbf62375983d55086ea0a8a9e5f98af1f47f0a12b4afed39e7e62d3d706"
+      },
+      {
+        "path": "knowledge/research_hub_20261016/image_context_study_v001/validation_plan_factory_v001.json",
+        "bytes": 15032,
+        "sha256": "e10b769f8f78b3dd583bd2330f71575a2388e9773ed18b7b632769d42a071d08"
+      },
+      {
+        "path": "work/research_hub_20261016/image_context_study_v001/executor_factory01/test_result.json",
+        "bytes": 19833,
+        "sha256": "ba7108b7360f7d142ce0e9fe3151e9c3cc8cc2c13f54f710c5e5c7643dc78240"
+      },
+      {
+        "path": "work/research_hub_20261016/image_context_study_v001/executor_factory01/supervisor_terminal.json",
+        "bytes": 23751,
+        "sha256": "8907edb80cac5812f0a7c34fe7ecbb1850727c21bb62293584421717b686b54f"
+      }
+    ],
+    "study6": "Reuse3 passed methods01/02/03 from constructed_run01 plus3 affected04/05/06 from workflow_affected02; six distinct contracts, not a new combined suite",
+    "metadata8": "Reuse7 passed checks from tools_affected02 plus corrected T02-only PASS from tools_affected03; original failure retained, not8 passes from one suite",
+    "reused_study_and_metadata_receipts": [
+      {
+        "run": "constructed_run01",
+        "test_result_pin": {
+          "path": "work/research_hub_20261016/image_context_study_v001/constructed_run01/test_result.json",
+          "bytes": 72057,
+          "sha256": "eea68366ed37a6939c4efbfefa19aa3286895b565cb354171c8463af486b4707"
+        },
+        "supervisor_terminal_pin": {
+          "path": "work/research_hub_20261016/image_context_study_v001/constructed_run01/supervisor_terminal.json",
+          "bytes": 18462,
+          "sha256": "f5737ff849e79916270f4462ee9791927a06e777ca3dfe1a27996c25e0cd2c65"
+        },
+        "testsRun": 6,
+        "successful": false,
+        "failures": 1,
+        "errors": 2,
+        "source_before_after_match": true,
+        "observation_keys": [
+          "literal_dense",
+          "elapsed_methods",
+          "rollback",
+          "common_initialization"
+        ],
+        "reused_scope": "Only methods01/02/03 passed; original04/06fixture ERROR and05dependent FAIL preserved"
+      },
+      {
+        "run": "workflow_affected02",
+        "test_result_pin": {
+          "path": "work/research_hub_20261016/image_context_study_v001/workflow_affected02/test_result.json",
+          "bytes": 20074,
+          "sha256": "9895b195e05b900138831167872049e604f556eaa98a95a1c390c74d00c9ee06"
+        },
+        "supervisor_terminal_pin": {
+          "path": "work/research_hub_20261016/image_context_study_v001/workflow_affected02/supervisor_terminal.json",
+          "bytes": 19743,
+          "sha256": "80f3fc58ab5c698e085663cee64caf84c8571fe88fd0f2723e22a1408aa3162d"
+        },
+        "testsRun": 3,
+        "successful": true,
+        "failures": 0,
+        "errors": 0,
+        "source_before_after_match": true,
+        "observation_keys": [
+          "serial_workflow",
+          "elapsed_methods",
+          "saved_schema",
+          "partial_workflow"
+        ],
+        "reused_scope": "Only affected04/05/06 passed under corrected fixture; scientific source40 unchanged"
+      },
+      {
+        "run": "tools_affected02",
+        "test_result_pin": {
+          "path": "work/research_hub_20261016/image_context_study_v001/tools_affected02/test_result.json",
+          "bytes": 8312,
+          "sha256": "aa1618c622a0c7052d8545079f1f18eae559bac793b4729c7b6fb5a9927ab243"
+        },
+        "supervisor_terminal_pin": {
+          "path": "work/research_hub_20261016/image_context_study_v001/tools_affected02/supervisor_terminal.json",
+          "bytes": 17428,
+          "sha256": "78f35cf1322fe17ecc41eba8c89cad6d31c3e3ec371308742d0deecbb391740c"
+        },
+        "testsRun": 8,
+        "successful": false,
+        "failures": 1,
+        "errors": 0,
+        "source_before_after_match": true,
+        "observation_keys": [
+          "two_stdlib_help_clis",
+          "recursive_project_closure",
+          "T01_execute_provenance_before_numerical_import",
+          "mode_caps_and_launch_lease",
+          "actual_loader_weight_binding",
+          "T03_mode_truth_receipts",
+          "explicit_dependency_append_bootstrap_boundary"
+        ],
+        "reused_scope": "Seven metadata checks passed; T02 Listing fixture failure preserved"
+      },
+      {
+        "run": "tools_affected03",
+        "test_result_pin": {
+          "path": "work/research_hub_20261016/image_context_study_v001/tools_affected03/test_result.json",
+          "bytes": 769,
+          "sha256": "665800bb8d812163ab9f2e5942427abea69a14ec164aa158313f8d15f02c0488"
+        },
+        "supervisor_terminal_pin": {
+          "path": "work/research_hub_20261016/image_context_study_v001/tools_affected03/supervisor_terminal.json",
+          "bytes": 17425,
+          "sha256": "a0d64346acdd5f989b3e7077ba07e70bba7a20b0abcbc67d123ed54e17c33463"
+        },
+        "testsRun": 1,
+        "successful": true,
+        "failures": 0,
+        "errors": 0,
+        "source_before_after_match": true,
+        "observation_keys": [
+          "T02_actual_nested_scan_and_callsites"
+        ],
+        "reused_scope": "Corrected T02-only PASS; together eight heterogeneous metadata passes"
+      }
+    ],
+    "F4_two_step_resource": {
+      "result_pin": {
+        "path": "manifests/image_study_f4_train_resource_local_20261023_result_v001.json",
+        "bytes": 4478,
+        "sha256": "d8d53fbfcf9881305db0bc13bd8d1f01e4517d2a622647118f01d4bb44578d20"
+      },
+      "status": "COMPLETE_PASS_INDEPENDENT_SAVED_VERIFIED",
+      "optimizer_attempts": 2,
+      "optimizer_commits": 2,
+      "held_truth_calls": 0,
+      "scope": "Existing F4 joint2step source40 computational/resource evidence only; no repeated GPU qualification; v003 clock-only text change does not remeasure throughput or six fresh factory costs"
+    },
+    "rerun": "No factory/study/metadata suite rerun and no actual F4 resource rerun requested by this clock plan"
+  },
+  "limitations": [
+    "Review is source-only; new clock checks remain UNEXECUTED until sole root exact byte-pinned release",
+    "The sentinel establishes pre-Context clock admission only; actual scientific payload/model/fit/heldtruth/score are excluded",
+    "Same-version receipts support only their original computational scopes; no scientific utility, clinical, grouped completion or new training budget claim",
+    "RSS is sampled, not a continuous maximum; descendant discovery races and unobserved short-lived process peaks remain possible",
+    "Runtime3 pins do not attest full psutil native binary/dynamic imports or inherited OS runtime; existing347runtime29dependency audit is reused, not rerun",
+    "Scientific actual -s systemsite opaque bootstrap remains UNKNOWN; this metadata harness uses -S -s and explicit monitor append without .pth",
+    "Whole30s is admission deadline; identity-bound termination and failure reporting can finish after cap, with no renewed work allowance",
+    "No installs/downloads/server probes/credentials/old PID polls/old-card retries; v001/v002 sources/cards/outputs remain frozen",
+    "Runner terminal success alone is insufficient: root must conjoin actual exit/stdout/test report, no admission-failure marker, strict final disk and actual postwrite time; final disk exception is a failure even if earlier terminal says success"
+  ],
+  "allstop": true,
+  "stop_status": "PERMANENT_ALLSTOP_AFTER_OWNED_TWO_FILE_DELIVERY",
+  "independent_readonly_spec_review": {
+    "agent": "/root/clock_verify_v003/clock_static_spec",
+    "scope": "Fixed six files textual inspection only; no writes or Python/import/AST/tests/runtime",
+    "clock_spec_findings": 0,
+    "receipt_caveats": 1,
+    "status": "PERMANENT_ALLSTOP"
+  },
+  "root_acceptance_disposition": "Require process exit0, terminal.success, test_result.successful, stdout.success all true; no terminal_admission_failure; actual postwrite elapsed<30.0; final strict disk<=4194304 and all63 afterhash MATCH. No runner repair or expanded validation."
+}

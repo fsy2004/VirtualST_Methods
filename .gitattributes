@@ -624,3 +624,12 @@ tools/research_hub_20261016/supervise_context_image_Honly_local_v002.py -text
 knowledge/research_hub_20261016/image_context_measure_v001/** -text
 knowledge/research_hub_20261016/image_context_measure_v002/** -text
 coordination/research_hub_20261016/IMAGE_CONTEXT_MEASURE_SOURCE_v001.md -text
+
+# D342 preserve exact matched-study source, tests and local executor bytes.
+src/virtualst/image_context_study_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+tests/research_hub_20261016/image_context_study_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+tools/research_hub_20261016/profile_image_study_local_v001.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+tools/research_hub_20261016/supervise_image_study_local_v001.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+knowledge/research_hub_20261016/image_context_study_v001/** -text
+coordination/research_hub_20261016/IMAGE_CONTEXT_STUDY_SOURCE_v001.json -text
+coordination/research_hub_20261016/IMAGE_CONTEXT_STUDY_REPAIR_v002.json -text

@@ -278,7 +278,7 @@
   "created_utc": "2026-10-16T23:32:04.345168+08:00",
   "user_authority_thread": "01a144e4-c50e-7713-8be6-eea9fd8787db",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "D331_IMAGE_NATIVE_SUPPORT_INTEGRATION_IN_PROGRESS",
+  "coordination_status": "D341_V029_SOLE_OWNER_PARTIAL_CPU_LOCAL_MINIMUM_CONTINUATION",
   "launching_thread": "01a144e4-c50e-7713-8be6-eea9fd8787db",
   "method_worker": {
     "thread_id": "01a14d5b-d9f9-77d1-b009-1565ef7d96b0",
@@ -535,24 +535,24 @@
     }
   },
   "central_hub": {
-    "thread_id": "01a16897-9746-78c3-8c9a-ec2f2fffcfe7",
+    "thread_id": "01a16927-feec-7d32-8402-c2bccf87d611",
     "host": "local",
     "scope_spec": "coordination/research_hub_20261016/HUB_BOOTSTRAP.md",
-    "canonical_ownership": "SOLE_CANONICAL_OWNER_V028_AFTER_D333_ACK",
-    "title": "VirtualST 项目中枢 V028：RGB 条件学习修复与验证",
+    "canonical_ownership": "SOLE_CANONICAL_OWNER_V029_AFTER_D341_ACK",
+    "title": "VirtualST 项目中枢 V029：本地学习与最小验证",
     "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_FINAL_IDENTITY_ACK",
-    "accepted_utc": "2026-10-23T11:55:41.645985+00:00",
+    "accepted_utc": "2026-10-23T14:38:58.657322+00:00",
     "decision": "D181",
-    "latest_decision": "D339",
-    "continuation_receipt": "manifests/continuation_20261023_hub_v027.json",
-    "predecessor_thread_id": "01a1624d-3b1f-7f30-83d3-05dd476c6f40",
+    "latest_decision": "D343",
+    "continuation_receipt": "manifests/continuation_20261023_hub_v028.json",
+    "predecessor_thread_id": "01a16897-9746-78c3-8c9a-ec2f2fffcfe7",
     "predecessor_canonical_writes": "PERMANENT_ALL_SHARED_INDEX_GIT_SERVER_SOURCE_TEST_AND_EXECUTION_STOPPED",
     "actual_run_ownership": {
       "release": "manifests/query_pilot_development_20261017_release_v001.json",
       "output_dir": "work/method_construction_20261016/query_pilot_v001/actual_run01",
       "status": "NUMERICAL_COMPLETE_INDEPENDENTLY_VERIFIED_CLI_EXIT1_PRESERVED"
     },
-    "registered_utc": "2026-10-23T11:55:41.645985+00:00",
+    "registered_utc": "2026-10-23T14:38:58.657322+00:00",
     "actual_sampling_run_ownership": {
       "release": "manifests/query_sampling_development_20261017_release_v001.json",
       "config_sha256": "4ba3ed3265a68d712552d1b531e5e303edd7c4561b33dda8668bc05645fa6263",
@@ -777,7 +777,7 @@
       "status": "FROZEN34PINS_SOURCE_CONTRACT_ACCEPTED"
     }
   ],
-  "last_hub_reconciled_utc": "2026-10-22T06:39:57.937676+00:00",
+  "last_hub_reconciled_utc": "2026-10-23T14:38:58.657322+00:00",
   "latest_private_sync": {
     "receipt": "work/research_hub_20261016/private_sync_hub026_runtime_v002.json",
     "status": "COMPLETE_EXACT_SAME_COMMIT_REMOTE_RAW15_VERIFIED",
@@ -1115,6 +1115,13 @@
       "successor": "01a16897-9746-78c3-8c9a-ec2f2fffcfe7",
       "receipt": "manifests/continuation_20261023_hub_v027.json",
       "registered_utc": "2026-10-23T11:55:41.645985+00:00"
+    },
+    {
+      "thread_id": "01a16897-9746-78c3-8c9a-ec2f2fffcfe7",
+      "role": "central_hub",
+      "status": "PERMANENT_ALL_SHARED_SOURCE_TEST_INDEX_GIT_SERVER_EXECUTION_STOPPED",
+      "replaced_by": "01a16927-feec-7d32-8402-c2bccf87d611",
+      "receipt": "manifests/continuation_20261023_hub_v028.json"
     }
   ],
   "continuing_user_authority_20261017": {
@@ -1152,9 +1159,9 @@
     "method_v012_membership_verified": true,
     "hub_v008_membership_verified": true,
     "hub_v009_membership_verified": true,
-    "item_count": 61,
+    "item_count": 62,
     "child_membership_verified": true,
-    "checked_utc": "2026-10-23T11:50:02.731537+00:00",
+    "checked_utc": "2026-10-23T14:38:58.657322+00:00",
     "hub_v016_membership_verified": true,
     "hub_v018_membership_verified": true,
     "hub_v019_membership_verified": true,
@@ -1847,24 +1854,24 @@
   },
   "pending_hub_continuation": {
     "status": "TRANSFERRED_PREDECESSOR_FROZEN",
-    "event": "HUB_V027_20261023_OBSERVED_AUTOMATIC_COMPACTION",
-    "receipt": "manifests/continuation_20261023_hub_v027.json",
-    "predecessor_thread_id": "01a1624d-3b1f-7f30-83d3-05dd476c6f40",
-    "child_thread_id": "01a16897-9746-78c3-8c9a-ec2f2fffcfe7",
+    "event": "HUB_V028_20261023_OBSERVED_AUTOMATIC_COMPACTION",
+    "receipt": "manifests/continuation_20261023_hub_v028.json",
+    "predecessor_thread_id": "01a16897-9746-78c3-8c9a-ec2f2fffcfe7",
+    "child_thread_id": "01a16927-feec-7d32-8402-c2bccf87d611",
     "root_create_calls": 1,
     "all_source_helpers_stopped": true,
     "joint_project_review_due_after_ack": false,
-    "creation_confirmed_utc": "2026-10-23T11:49:18.609968+00:00",
-    "D246_creation_count_after": 17,
-    "sidebar_items_verified": 61,
-    "sidebar_child_membership_verified": true,
-    "registered_utc": "2026-10-23T11:55:41.645985+00:00",
+    "creation_confirmed_utc": "2026-10-23T14:27:00.113238+00:00",
+    "D246_creation_count_after": 18,
+    "registered_utc": "2026-10-23T14:38:58.657322+00:00",
     "readonly_ready_received": true,
     "readonly_ready": {
-      "path": "work/research_hub_20261016/hub027_child_readonly_READY.json",
-      "bytes": 345702,
-      "sha256": "e7ecda8c1afc5af42cd64092ba99dd50518713664df487e7563fde289b534ad8"
-    }
+      "path": "work/research_hub_20261016/hub028_child_readonly_READY.json",
+      "bytes": 458179,
+      "sha256": "a71afec304f0da174c6b7784df0252750a18a76e0a779226236942caa9113323"
+    },
+    "sidebar_items_verified": 62,
+    "sidebar_child_membership_verified": true
   },
   "method_role_history": [
     {
@@ -2326,9 +2333,9 @@
   "sidebar": {
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST 方法研究",
-    "item_count": 57,
+    "item_count": 62,
     "child_membership_verified": true,
-    "checked_utc": "2026-10-21T11:59:11.247890+00:00"
+    "checked_utc": "2026-10-23T14:38:58.657322+00:00"
   },
   "current_native_micro_v002": {
     "status": "COMPLETE_VERIFIED_TARGET_MET_DIRECTION_DISCUSSION",
@@ -4712,5 +4719,155 @@
       "bytes": 41923,
       "sha256": "5f8e964c9254493f5cf7207648745089570e81add43654ed89319fc202945604"
     }
+  },
+  "hub028_study_D340": {
+    "schema": "virtualst.image_context_study.source_contract.v001",
+    "decision": "D340",
+    "authority": "Direct user continue;minimum validation locally when feasible;D285/D328 continuous authority",
+    "recorded_utc": "2026-10-23T13:44:04.300799+00:00",
+    "owner": "01a16897-9746-78c3-8c9a-ec2f2fffcfe7",
+    "status": "PARTIAL_CPU_3PASS_2TESTERROR_1DEPENDENTFAIL_ALL_HELPERS_STOPPED",
+    "frozen": [
+      "src/virtualst/image_context_measure_v001",
+      "src/virtualst/image_context_measure_v002",
+      "all old actual cards/outputs",
+      "current core13PASS and source_intake95d978fa"
+    ],
+    "goal": "Complete efficient same-objective training and independent matched study locally,with lawful H-only deployment and one grouped real comparison after finite budget/source freeze",
+    "scopes": [
+      {
+        "task": "/root/astra_study_implementation",
+        "model": "gpt-6-astra",
+        "effort": "low",
+        "writes": [
+          "src/virtualst/image_context_study_v001/*.py",
+          "knowledge/research_hub_20261016/image_context_study_v001/construction_v001.md",
+          "knowledge/research_hub_20261016/image_context_study_v001/implementation_v001.json"
+        ],
+        "objective": "Coherent complete new study package: contracts,data/init/z-covector-cut finite trainer,independent arms,own provenance/public state,fitting/prediction sealing/once truth/saved scoring; preserve current forward function",
+        "status": "PERMANENT_ALLSTOP_BEFORE_D341_TRANSFER"
+      },
+      {
+        "task": "/root/astra_local_data_intake",
+        "model": "gpt-6-astra",
+        "effort": "low",
+        "writes": [
+          "knowledge/research_hub_20261016/image_context_study_v001/local_data_interfaces_v001.json"
+        ],
+        "objective": "Source/metadata-only exact local F/H assay/image/panel/identity/cache API and minimum runtime-budget feasibility intake;no payload/model/numerical execution",
+        "status": "PERMANENT_ALLSTOP_BEFORE_D341_TRANSFER"
+      },
+      {
+        "task": "/root/sol_study_verification",
+        "model": "gpt-6.1-sol",
+        "effort": "ultra",
+        "writes": [
+          "tests/research_hub_20261016/image_context_study_v001/*.py",
+          "knowledge/research_hub_20261016/image_context_study_v001/validation_plan_v001.json",
+          "knowledge/research_hub_20261016/image_context_study_v001/source_review_v001.json"
+        ],
+        "objective": "Independent literal z-cut gradient/update/init/rollback plus complete invented serial-fit/save/drop/reload/allpred seal/once truth/saved rescore;prepare only until all source STOP and root finite release",
+        "status": "PERMANENT_ALLSTOP_BEFORE_D341_TRANSFER"
+      }
+    ],
+    "root_scope": "Canonical/plan/index/card/budget/coordination/Git;no production scientific code authoring",
+    "requirements": [
+      "Astra-low constructs/codes;Sol-ultra verifies;no fallback",
+      "Keep positive observed-count mean,rawMSE source/patient-equal mean case-relative primary>20minimum/~30target;all8cases adaptive",
+      "DynamicK4,fixedK4,fixedwideK7,no-supportgraph dynamic,flexiblecontextdirect width16 independent fits;explicit prospective credible primary comparator before real outcomes",
+      "Common initial shared tensors and responsible train-only countscale initialization;do not leave identical-program symmetry or conditional-route stationary defect",
+      "z cut preserves same-fullG equations/patientmask denominators/selected image gradient,old-state step and append-only actualwork ledger",
+      "Complete finite deadline/partial-state/export interface; no extra fitting after deadline merely for diagnostics",
+      "All arm/held predictions sealed before once-only heldtruth;independent saved-only arithmetic;serialize actual predictions",
+      "Original-data/support/gene/patient/alias/source binding;lazy held-RNA provider unavailable to fit/prediction",
+      "No actual data/weights/model/test/scientific execution by authors before explicit root finite release;metadata/source text allowed",
+      "No server probes,credentials,install/download;no old jobs/cards retry",
+      "Final scientificmainline remains user-owned;ordinary scope needs no new human phase gate"
+    ],
+    "local_executor_scope": {
+      "task": "/root/astra_local_executor",
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "writes": [
+        "tools/research_hub_20261016/profile_image_study_local_v001.py",
+        "tools/research_hub_20261016/supervise_image_study_local_v001.py",
+        "knowledge/research_hub_20261016/image_context_study_v001/local_executor_v001.json"
+      ],
+      "mode": "SOURCE_ONLY_NO_EXECUTION",
+      "purpose": "Actual source/data/runtime/card bounded adapters for one new F-only joint2step resource qualification then one future6armgroup;no actualcard now",
+      "status": "PERMANENT_ALLSTOP_SOURCE_ONLY_UNTESTED_THREE_OPEN_FINDINGS"
+    },
+    "checkpoint": "knowledge/research_hub_20261016/image_context_study_v001/compaction_checkpoint_hub028.json",
+    "successor_owner": "01a16927-feec-7d32-8402-c2bccf87d611",
+    "predecessor_all_shared_activity": "PERMANENT_ALLSTOP"
+  },
+  "hub029_study_repair_D342": {
+    "schema": "virtualst.image_study.repair_scopes.v002",
+    "decision": "D342",
+    "root": "01a16927-feec-7d32-8402-c2bccf87d611",
+    "status": "COMPUTATIONAL_AND_METADATA_ACCEPTED_ALL_SOURCE_TEST_WRITERS_STOPPED",
+    "final_transfer_manifest": "manifests/continuation_20261023_hub_v028.json",
+    "scopes": [
+      {
+        "agent": "/root/workflow_fixture_v002",
+        "model": "gpt-6.1-sol",
+        "effort": "ultra",
+        "files": [
+          "tests/research_hub_20261016/image_context_study_v001/_fixtures_v002.py",
+          "tests/research_hub_20261016/image_context_study_v001/test_constructed_v002.py",
+          "tests/research_hub_20261016/image_context_study_v001/run_bounded_v002.py",
+          "knowledge/research_hub_20261016/image_context_study_v001/validation_plan_v002.json",
+          "knowledge/research_hub_20261016/image_context_study_v001/fixture_repair_v002.json"
+        ],
+        "status": "PERMANENT_ALLSTOP"
+      },
+      {
+        "agent": "/root/executor_repairs_v002",
+        "model": "gpt-6-astra",
+        "effort": "low",
+        "files": [
+          "tools/research_hub_20261016/profile_image_study_local_v001.py",
+          "tools/research_hub_20261016/supervise_image_study_local_v001.py",
+          "knowledge/research_hub_20261016/image_context_study_v001/local_executor_repair_v002.json"
+        ],
+        "status": "PERMANENT_ALLSTOP",
+        "recoverable_original": "work/research_hub_20261016/hub029_executor_before_v002"
+      },
+      {
+        "agent": "/root/executor_verification_v002",
+        "model": "gpt-6.1-sol",
+        "effort": "ultra",
+        "files": [
+          "tests/research_hub_20261016/image_context_study_v001/test_local_executor_v002.py",
+          "tests/research_hub_20261016/image_context_study_v001/run_tools_bounded_v002.py",
+          "knowledge/research_hub_20261016/image_context_study_v001/source_review_tools_v002.json",
+          "knowledge/research_hub_20261016/image_context_study_v001/validation_plan_tools_v002.json"
+        ],
+        "status": "PERMANENT_ALLSTOP"
+      }
+    ],
+    "frozen": "Original45 executed files/source8/core/v002/oldoutputs unchanged; oldtools original bytes retained before narrow edits",
+    "next": "Affected04/05/06 and puretools checks after STOP; one prospective900s LOCAL F4 joint2step training-cost card then feasible grouped6arm; no actualcard now",
+    "server": "OFFLINE_NO_PROBES_CREDENTIALS_INSTALL_DOWNLOAD",
+    "new_compaction_or_app_creation": false,
+    "CPU_affected_result": {
+      "status": "COMPLETE_PASS3",
+      "output": "work/research_hub_20261016/image_context_study_v001/workflow_affected02",
+      "source_intake": "knowledge/research_hub_20261016/image_context_study_v001/source_intake_v002.json",
+      "whole_seconds": 111.563,
+      "sampled_RSS_bytes": 953638912,
+      "before_after48": "MATCH"
+    },
+    "executor_intake": "knowledge/research_hub_20261016/image_context_study_v001/executor_source_intake_v003.json"
+  },
+  "hub029_saved_resource_audit": {
+    "agent": "/root/train_resource_saved_audit",
+    "model": "gpt-6.1-sol",
+    "effort": "ultra",
+    "status": "PREPARING_DISJOINT_STDLIB_SAVED_ONLY_CONTRACT_NO_EXECUTION",
+    "writes": [
+      "work/research_hub_20261016/hub029_train_resource_saved_audit_v001.py",
+      "knowledge/research_hub_20261016/image_context_study_v001/train_resource_saved_audit_contract_v001.json"
+    ]
   }
 }

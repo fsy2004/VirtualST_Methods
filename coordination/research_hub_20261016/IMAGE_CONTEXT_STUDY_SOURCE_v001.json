@@ -1,0 +1,71 @@
+{
+  "schema": "virtualst.image_context_study.source_contract.v001",
+  "decision": "D340",
+  "authority": "Direct user continue;minimum validation locally when feasible;D285/D328 continuous authority",
+  "recorded_utc": "2026-10-23T13:44:04.300799+00:00",
+  "owner": "01a16897-9746-78c3-8c9a-ec2f2fffcfe7",
+  "status": "SOURCE_ONLY_MATURATION_NO_NEW_MODEL_EXECUTION",
+  "frozen": [
+    "src/virtualst/image_context_measure_v001",
+    "src/virtualst/image_context_measure_v002",
+    "all old actual cards/outputs",
+    "current core13PASS and source_intake95d978fa"
+  ],
+  "goal": "Complete efficient same-objective training and independent matched study locally,with lawful H-only deployment and one grouped real comparison after finite budget/source freeze",
+  "scopes": [
+    {
+      "task": "/root/astra_study_implementation",
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "writes": [
+        "src/virtualst/image_context_study_v001/*.py",
+        "knowledge/research_hub_20261016/image_context_study_v001/construction_v001.md",
+        "knowledge/research_hub_20261016/image_context_study_v001/implementation_v001.json"
+      ],
+      "objective": "Coherent complete new study package: contracts,data/init/z-covector-cut finite trainer,independent arms,own provenance/public state,fitting/prediction sealing/once truth/saved scoring; preserve current forward function"
+    },
+    {
+      "task": "/root/astra_local_data_intake",
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "writes": [
+        "knowledge/research_hub_20261016/image_context_study_v001/local_data_interfaces_v001.json"
+      ],
+      "objective": "Source/metadata-only exact local F/H assay/image/panel/identity/cache API and minimum runtime-budget feasibility intake;no payload/model/numerical execution"
+    },
+    {
+      "task": "/root/sol_study_verification",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "writes": [
+        "tests/research_hub_20261016/image_context_study_v001/*.py",
+        "knowledge/research_hub_20261016/image_context_study_v001/validation_plan_v001.json",
+        "knowledge/research_hub_20261016/image_context_study_v001/source_review_v001.json"
+      ],
+      "objective": "Independent literal z-cut gradient/update/init/rollback plus complete invented serial-fit/save/drop/reload/allpred seal/once truth/saved rescore;prepare only until all source STOP and root finite release"
+    }
+  ],
+  "root_scope": "Canonical/plan/index/card/budget/coordination/Git;no production scientific code authoring",
+  "requirements": [
+    "Astra-low constructs/codes;Sol-ultra verifies;no fallback",
+    "Keep positive observed-count mean,rawMSE source/patient-equal mean case-relative primary>20minimum/~30target;all8cases adaptive",
+    "DynamicK4,fixedK4,fixedwideK7,no-supportgraph dynamic,flexiblecontextdirect width16 independent fits;explicit prospective credible primary comparator before real outcomes",
+    "Common initial shared tensors and responsible train-only countscale initialization;do not leave identical-program symmetry or conditional-route stationary defect",
+    "z cut preserves same-fullG equations/patientmask denominators/selected image gradient,old-state step and append-only actualwork ledger",
+    "Complete finite deadline/partial-state/export interface; no extra fitting after deadline merely for diagnostics",
+    "All arm/held predictions sealed before once-only heldtruth;independent saved-only arithmetic;serialize actual predictions",
+    "Original-data/support/gene/patient/alias/source binding;lazy held-RNA provider unavailable to fit/prediction",
+    "No actual data/weights/model/test/scientific execution by authors before explicit root finite release;metadata/source text allowed",
+    "No server probes,credentials,install/download;no old jobs/cards retry",
+    "Final scientificmainline remains user-owned;ordinary scope needs no new human phase gate"
+  ],
+  "primary_reference": "frozen-image context-direct width16,self-built matched reference;canonical flags;optimizer excludes tail",
+  "mandatory_arm_count": 6,
+  "local_hardware_metadata_only": {
+    "GPU": "NVIDIA GeForce RTX4060Laptop",
+    "VRAM_MiB": 8188,
+    "free_VRAM_MiB_snapshot": 4515,
+    "free_C_bytes_snapshot": 195716567040,
+    "no_training_throughput_claim": true
+  }
+}

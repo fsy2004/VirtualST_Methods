@@ -1,3 +1,11 @@
+# Current entry / D343 / PLAN13.51
+
+The NEW matched image-study computational path is accepted: six distinct contracts with three same-production passes reused and only affected04-06 executed successfully. Six independent invented fits,public export/drop/reload,24 predictions before once truth,and fresh-process H-only/saved-only scoring passed. Two local executors now have eight targeted metadata contracts through seven reused plus one affected pass;original fixture failures remain preserved.
+
+See [study intake](knowledge/research_hub_20261016/image_context_study_v001/source_intake_v002.json),[executor intake](knowledge/research_hub_20261016/image_context_study_v001/executor_source_intake_v003.json),[STATE](STATE.md) and[PLAN](PLAN.md). Next is ONE prospective LOCAL F4 joint2step training-cost qualification with a fresh bank/output;no actualtraining card or invocation yet. No real utility/independentconfirmation claim. ServerOFFLINE;V029 sole hub;final scientific mainline user-owned.
+
+Earlier dated entries below are historical.
+
 # Current entry / D339 / PLAN13.47
 
 The RGB/native-context learner is computationally accepted. ONE real zero-training A1 H-only resource qualification now completed223.281s child/226.546s postwrite supervisor event,with full348x128 andsubset348x8 execution equality,export/drop/reload,and independent38/38savedchecks. See [result](manifests/context_image_Honly_local_qualification_20261023_result_v002.json),[STATE](STATE.md),[PLAN](PLAN.md). SampledRSS1.925GB/GPUallocated0.487GB/reserved0.562GB/output1.229GB;untrained decoder,no efficacy.

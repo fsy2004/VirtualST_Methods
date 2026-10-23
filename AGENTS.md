@@ -1,3 +1,21 @@
+# D343 / Image preparation and atomic-output verification
+
+ImageEngine.prepare releases its foundation: prepare all F+H H-only scenes once, or use a fresh engine;assemble fitting counts only for F. Preserve executed fixtures and use NEW affected plans/outputs when repairing tests. For sampled owned output scans,capture live-writer status at scan entry so a final atomic rename followed by child exit does not misclassify a stale iterator;always retain an independent strict final scan after writers stop. Current study6distinct=3reused+3affected andexecutor8distinct=7reused+1affected;no final combined-suite or scientific utility claim.
+
+Earlier dated records below are historical.
+
+# D341 / Final sole-owner registration
+
+D341 FINAL ACTUAL-ID REGISTRATION / 2026-10-23T14:38:58.657322+00:00: immutable child READ_ONLY READY independently verified with106critical,45executedlive+45RAWsnapshot,7core,14groups796frozen authorityoccurrences and20historicalactualpins;8unchangedpreparationcanonical+2creationpins MATCH. Sole hub V029 01a16927-feec-7d32-8402-c2bccf87d611; predecessor V028 01a16897-9746-78c3-8c9a-ec2f2fffcfe7 permanently ALL shared/source/test/canonical/index/Git/server writes and execution STOPPED after this final registration. Currentstudy remains PARTIAL computational validation:01/02/03PASS,04/06fixture doubleprepareERROR before workflowfit,05dependentFAIL;original45/output retained. Newtools remain SOURCE_ONLY_UNTESTED/threeopenfindings/drafttargetedchecks anddelayedclosureaudit unfinished. No model job/actualtrainingcard/heldtruth/score. Allhelpers/readonlydescendant PERMANENT_ALLSTOP. Next ONLYNEWfixture/newplan/affected04-06 withsameproductionPASSreuse,executorprovenance/scan/receipt repairs andfocusedchecks,then ONE LOCAL F4 joint2step train_resource cost qualification before prospectivegrouped6arm. Same solePLAN13.49/repo;root28/review25/next30,APP18/review15/next20,no reviewdue;sidebar62/membertrue. ServerOFFLINE/no probes/credentials;alloldcardsclosed/no retry/no oldPIDpoll;finalscientificmainline user-owned. HEAD0e37d998/tree1be0f9c2 privateprior72RAWverified;currentD340-D341 UNCOMMITTED,newstudyattrs/privatecheckpoint pending. No scientific source/test/tool/card/data/result change in final transfer.
+
+Earlier preparation and scientific evidence below are preserved.
+
+# D341 / Current local minimum-validation frontier
+
+D341 / 2026-10-23T14:25:28.235623+00:00: actual V028 automatic compaction observed after ONE NEW CPU constructed_run01 CLOSED exit1,58.110s/sampledRSS536018944B/all45before-afterMATCH. Six methods:01/02/03PASS;04/06 TEST fixture double-prepare Foundation released ERROR before workflow fit;05 dependent missing seal FAIL. Preserve45RAWsnapshot and original output. NEWstudy8 exact source has literal gradients/Adam/rollback/commoninit proof,not complete six-arm workflow. All source/tool/test/review helpers including readonly descendant ALLSTOP;no job. NEWactualtools source-only/UNTESTED,three concrete open review issues and delayed closure review unfinished. No realtraining card/job/heldtruth/efficacy. Next onlyNEWfixture/newplan/affected04-06,executor binding/scan/receipt repairs,then ONE finite localF4 joint2step training-cost card before grouped6arm budget. SolePLAN13.49/repo retained;root28/review25/next30,app17beforechild->18/review15/next20,no due review. ServerOFFLINE/no probes/credentials;oldcards foreverclosed/finalmainline user-owned. HEAD0e37d998/tree1be0f9c2 privateprior72RAWverified;currentD340-D341 UNCOMMITTED. ONE V029 via manifests/continuation_20261023_hub_v028.json READ_ONLY until immutableREADY/finalactual-ID ACK.
+
+Earlier dated records below are historical.
+
 # D339 / Resource boundary and next-study continuation
 
 The real zero-training A1 H-only qualifier passed its recorded resource contract;see current STATE/result manifest. It establishes forward/state-reload feasibility,not trained utility or a training budget. Preserve closed output and original errors. For next matched-study work read matched_study_root_intake_v001.json under the current image_context_measure_v002 knowledge folder. Keep rawMSE primary,explicit control capacity and all-source prediction sealing;reportedpatient/alias identity remains authoritative. Ordinary responsible repair continues under existing user authorization.

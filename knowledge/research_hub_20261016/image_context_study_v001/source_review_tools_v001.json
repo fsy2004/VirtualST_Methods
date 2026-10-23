@@ -1,0 +1,126 @@
+{
+  "schema": "virtualst.image_context_study.actual_tools.source_review.v001",
+  "status": "ACTUAL_COMPACTION_CHECKPOINT_ALLSTOP_UNFINISHED",
+  "owner": "/root/sol_study_verification",
+  "authority": "Root actual compaction message; stop source/test/execution and preserve checkpoint for V029",
+  "scientific_execution": 0,
+  "imports": 0,
+  "compile": 0,
+  "tests": 0,
+  "writes": [
+    "tests/research_hub_20261016/image_context_study_v001/test_local_executor_v001.py",
+    "knowledge/research_hub_20261016/image_context_study_v001/source_review_tools_v001.json",
+    "knowledge/research_hub_20261016/image_context_study_v001/validation_plan_tools_v001.json"
+  ],
+  "current_metadata_pins": [
+    {
+      "path": "tools/research_hub_20261016/profile_image_study_local_v001.py",
+      "bytes": 50415,
+      "sha256": "b0b2f38fce4ce333027d14cb58c4e9299b9d8af13f4cf5b6beef92b373070ead",
+      "metadata_stable_during_hash": true
+    },
+    {
+      "path": "tools/research_hub_20261016/supervise_image_study_local_v001.py",
+      "bytes": 29487,
+      "sha256": "640c1225dfe78dbffd38d79cedecb5ab4558ad138be8e09b2593b9b26a47204a",
+      "metadata_stable_during_hash": true
+    },
+    {
+      "path": "tests/research_hub_20261016/image_context_study_v001/test_local_executor_v001.py",
+      "bytes": 13958,
+      "sha256": "d6ab9ef5a599a530fe4502f143dd3291bfd2e2e47223b6b75368c3d200d8d558",
+      "metadata_stable_during_hash": true
+    }
+  ],
+  "initial_reviewed_tool_pins": [
+    {
+      "sha256": "b0b2f38fce4ce333027d14cb58c4e9299b9d8af13f4cf5b6beef92b373070ead",
+      "path": "tools/research_hub_20261016/profile_image_study_local_v001.py",
+      "bytes": 50415
+    },
+    {
+      "sha256": "640c1225dfe78dbffd38d79cedecb5ab4558ad138be8e09b2593b9b26a47204a",
+      "path": "tools/research_hub_20261016/supervise_image_study_local_v001.py",
+      "bytes": 29487
+    }
+  ],
+  "supported_findings": [
+    {
+      "minimum_repair": "NEW tools only: authenticate and read small upstream metadata, traverse declared panel key, verify ordered genes and exact upstream panel/input provenance agrees with authenticated interfaces; no original payload in pure validation",
+      "status": "Reported to root and Astra; repair not verified before compaction",
+      "finding": "input_manifest and panel_metadata_pin are shape/path-checked but not actually authenticated or read; panel key path is declared but unused. execute authenticates local interfaces and compares its genes with plan genes, without comparing the interfaces upstream panel pin/key against the card or actual pinned metadata contents",
+      "impact": "A wrong declared upstream panel/source-manifest pin may accompany unchanged interface genes and proceed to fitting; provenance assertion is not enforced",
+      "observed_source": "profile_image_study_local_v001.py initial receipt b0b2f38f",
+      "id": "T01",
+      "location": "validate_plan lines 360-369; execute lines 715-723 and StudyPlan construction",
+      "severity": "P1"
+    },
+    {
+      "minimum_repair": "Ignore only disappearing owned paths during live-writer sampled scans, count the race, retain other OSError failures; after child writers stop require a stable final scan",
+      "status": "Reported to root and Astra; repair not verified before compaction",
+      "finding": "Owned os.scandir traversal and entry.stat do not narrowly handle FileNotFoundError during atomic owned staging-directory rename",
+      "impact": "Legitimate public save atomic rename may abort the supervisor, matching the previously recorded D333 scan race",
+      "observed_source": "supervise_image_study_local_v001.py initial receipt 640c1225",
+      "id": "T02",
+      "location": "scan_output lines 286-319",
+      "severity": "P1"
+    },
+    {
+      "id": "T03",
+      "severity": "P2",
+      "observed_source": "Both tool initial pins independently matched by child",
+      "location": "supervise_image_study_local_v001.py:523; profile_image_study_local_v001.py:515; grouped OnceHeldTruth lines 792-796",
+      "finding": "Progress and supervisor receipts unconditionally describe resource-only/no held truth while grouped mode actually wires the once-only held truth provider",
+      "impact": "Grouped actual information use can be incorrectly labelled in durable monitoring/terminal provenance",
+      "minimum_repair": "NEW tools only: derive scientific scope and truth-consumed status from mode and actual marker/result",
+      "status": "Independent read-only child finding; not repaired/executed before compaction"
+    }
+  ],
+  "prepared_tests": [
+    "Two stdlib-only --help CLIs",
+    "Independent AST recursive project source closure including package initializers and imports nested in lazy held ingestion; expected combined 40 project Python paths",
+    "Reject wrong mode and swapped 900/7200 caps before source/payload hashing",
+    "Reject missing recursive source and changed complete base reference",
+    "Injected stdlib import boundaries reach actual execute loader/weight binding rejection before numerical factory or payload"
+  ],
+  "unfinished": [
+    "No AST parse/import/compile/test performed on draft",
+    "No bounded root-release metadata supervisor implemented yet",
+    "T01 input/panel provenance, T02 atomic disappearing-owned-path scan handling and T03 mode-specific scope require final-source correction/review",
+    "Complete runtime347/dependency29 late-import and pre-launch user-site/bootstrap audit remains unfinished",
+    "Final NEW tool metadata closure/pins and finite release remain unfrozen; do not execute draft"
+  ],
+  "core_cpu_result_from_root_message": {
+    "passed": [
+      "01",
+      "02",
+      "03"
+    ],
+    "dependent_failure": "05 missing predictions_sealed",
+    "run": "constructed_run01",
+    "closed": true,
+    "before_after_45_match": true,
+    "continuation": "Prepare only NEW fixture/workflow validation source, one initial shared bank prepare for fit+held, NEW plan/output; rerun only 04/05/06 under root finite release; do not rerun passed 01/02/03 or old accepted suites",
+    "scientific_source_change_required": false,
+    "frozen_files": "Original 45 source/test files and original CPU plan/review permanently retain executed bytes",
+    "exit_code": 1,
+    "sampled_aggregate_RSS_peak_bytes": 536018944,
+    "failed": [
+      "04",
+      "06"
+    ],
+    "elapsed_seconds": 58.11,
+    "cause": "Test fixture template.prepare called a second time for held scenes after first F-only prepare released the foundation"
+  },
+  "read_only_child": {
+    "reply_requested_without_tools": true,
+    "interrupted_by_parent": true,
+    "task": "/root/sol_study_verification/executor_readonly_review",
+    "status": "FINAL_ANSWER_ALLSTOP_NO_TOOL_OR_WRITE_AFTER_INTERRUPT",
+    "reported_findings": [
+      "T02 independently supported for both own save staging rename and concurrent .pending metadata replace",
+      "T03 grouped progress/supervisor scope misstates resource-only/no held truth"
+    ]
+  },
+  "execution_boundary": "ALLSTOP after saving this checkpoint; no scientific source, old test, original plan/review or actual output mutated"
+}

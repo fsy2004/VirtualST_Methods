@@ -1,0 +1,41 @@
+{
+  "schema": "virtualst.image_context_study.actual_tools.validation_plan.v001",
+  "status": "UNFINISHED_UNRELEASED_ACTUAL_COMPACTION_ALLSTOP",
+  "actual_runs": 0,
+  "owner": "/root/sol_study_verification",
+  "draft_test_pin": {
+    "path": "tests/research_hub_20261016/image_context_study_v001/test_local_executor_v001.py",
+    "bytes": 13958,
+    "sha256": "d6ab9ef5a599a530fe4502f143dd3291bfd2e2e47223b6b75368c3d200d8d558",
+    "metadata_stable_during_hash": true
+  },
+  "current_tool_metadata_pins": [
+    {
+      "path": "tools/research_hub_20261016/profile_image_study_local_v001.py",
+      "bytes": 50415,
+      "sha256": "b0b2f38fce4ce333027d14cb58c4e9299b9d8af13f4cf5b6beef92b373070ead",
+      "metadata_stable_during_hash": true
+    },
+    {
+      "path": "tools/research_hub_20261016/supervise_image_study_local_v001.py",
+      "bytes": 29487,
+      "sha256": "640c1225dfe78dbffd38d79cedecb5ab4558ad138be8e09b2593b9b26a47204a",
+      "metadata_stable_during_hash": true
+    }
+  ],
+  "planned_caps": {
+    "output_bytes": 4194304,
+    "sampled_aggregate_owned_tree_RSS_bytes": 268435456,
+    "whole_seconds": 30
+  },
+  "allowed_scope": "Stdlib CLI/source/metadata and injected-boundary rejection only; no scientific imports, real payload/weights/model/GPU/server",
+  "required_before_release": [
+    "Collect existing child review and inspect final tools after all their writers STOP",
+    "Complete explicit bounded metadata supervisor/release guard",
+    "Freeze NEW full named closure, including lazy held ingestion and all changed test/tool files",
+    "Add affected input/panel provenance and atomic-owned-rename checks after correction",
+    "Root explicit NEW finite metadata release"
+  ],
+  "commands": "No command is authorized by this unfinished checkpoint",
+  "immutable_core_reuse": "Original constructed_run01 and 45 executed files/CPU plan/review remain unchanged; future workflow fixture repair uses NEW files/plan/output and only affected 04/05/06"
+}

@@ -1,3 +1,42 @@
+# D343 / Computational closure;one local training-cost next
+
+D343 executor closure / 2026-10-23T15:06:58.629677+00:00: Eight distinct NEW metadata contracts accepted through7same-production PASS reused from tools_affected02 plus1affected T02 PASS in tools_affected03 (1.047s/RSS54992896B/44before-afterMATCH);not a final8suite. Original7PASS/1testListingFAIL retained. T01 actualmetadata provenance before numericimports,T02 entry-live ownedatomic disappearance/finalstrictscan,T03 honestmode/truthscope verified. Runtime347pins/29dependencyentry-METADATA MATCH;complete dynamic/native andsystemsite bootstrap coverage UNKNOWN. Actual draft profile fullmetadataCLI PASS5.117s/no scientificpayload,900s F4joint2step lr.003/reserve120s draft only. Source/helper writersALLSTOP;one saved-audit preparer source/metadata-only in disjointwork scope. Next inspectedrawbytes/private sourcecheckpoint thenfinalNEWcard/oneLOCALinvocation;serverOFFLINE.
+
+Study intake: knowledge/research_hub_20261016/image_context_study_v001/source_intake_v002.json
+Executor intake: knowledge/research_hub_20261016/image_context_study_v001/executor_source_intake_v003.json
+
+Earlier dated entries below are historical.
+
+# D343 / Computational study closure;local training cost next
+
+D343 / 2026-10-23T14:58:03.614307+00:00: Study computational intake accepted: six distinct contracts with exact same-production01/02/03 PASS reused plus ONLY04/05/06 newly executed PASS in workflow_affected02;not a final six-method suite. Affected supervisor111.563s/sampledRSS953638912B/output3543358B/48before-afterMATCH. Six independent2step fits/export-drop-publicreload,all24inventedpredictions beforeone truth,freshprocessnewH/model-free savedscore andpartialpublicstate passed. Original45/source8/core/v002/oldoutputs preserved. NEW tools T01-T03 corrected including active-writer-at-scan-entry exit window;source-only checks remain pending. Root next exact metadata release then one prospective LOCAL F4/G128/dynamicK4R2w16/seed41 joint2step resource900s/RSS3.5GiB/GPU4GiB/output8GiB,lr.003/reserve120s draft only. No actualtrainingcard/job/realheldtruth/efficacy. ServerOFFLINE;finalmainlineuser-owned.
+
+Source intake: knowledge/research_hub_20261016/image_context_study_v001/source_intake_v002.json
+
+Earlier records below are historical.
+
+# D342 / Local affected repair in progress
+
+D342 / 2026-10-23T14:43:05.423324+00:00: V029 verified final D341 manifest/10canonical/immutableREADY/soleowner. Continue existing local minimum-validation plan with three disjoint source-only scopes: NEW workflowfixture04/06 repair and affected04-06 plan; two NEW executor T01 provenance/T02 owned atomic-scan/T03 truthful scope repairs; independent puretools/late-import/runtime closure preparation. Original45 executed files/source8/core/v002 and oldoutputs retained. Root alone releases exact bounded affected checks after writersSTOP, then ONE prospective900s F4/G128/dynamicK4R2w16/seed41 joint2step training-cost card before feasible grouped6arm. No actualcard/job/heldtruth/score now. Same solePLAN/repo;root28/app18,no reviewdue. ServerOFFLINE/no probes/credentials/install/download; user-owned finalmainline.
+
+Earlier records below are historical.
+
+# D341 / Final sole-owner registration
+
+D341 FINAL ACTUAL-ID REGISTRATION / 2026-10-23T14:38:58.657322+00:00: immutable child READ_ONLY READY independently verified with106critical,45executedlive+45RAWsnapshot,7core,14groups796frozen authorityoccurrences and20historicalactualpins;8unchangedpreparationcanonical+2creationpins MATCH. Sole hub V029 01a16927-feec-7d32-8402-c2bccf87d611; predecessor V028 01a16897-9746-78c3-8c9a-ec2f2fffcfe7 permanently ALL shared/source/test/canonical/index/Git/server writes and execution STOPPED after this final registration. Currentstudy remains PARTIAL computational validation:01/02/03PASS,04/06fixture doubleprepareERROR before workflowfit,05dependentFAIL;original45/output retained. Newtools remain SOURCE_ONLY_UNTESTED/threeopenfindings/drafttargetedchecks anddelayedclosureaudit unfinished. No model job/actualtrainingcard/heldtruth/score. Allhelpers/readonlydescendant PERMANENT_ALLSTOP. Next ONLYNEWfixture/newplan/affected04-06 withsameproductionPASSreuse,executorprovenance/scan/receipt repairs andfocusedchecks,then ONE LOCAL F4 joint2step train_resource cost qualification before prospectivegrouped6arm. Same solePLAN13.49/repo;root28/review25/next30,APP18/review15/next20,no reviewdue;sidebar62/membertrue. ServerOFFLINE/no probes/credentials;alloldcardsclosed/no retry/no oldPIDpoll;finalscientificmainline user-owned. HEAD0e37d998/tree1be0f9c2 privateprior72RAWverified;currentD340-D341 UNCOMMITTED,newstudyattrs/privatecheckpoint pending. No scientific source/test/tool/card/data/result change in final transfer.
+
+Earlier preparation and scientific evidence below are preserved.
+
+# D341 / Partial CPU validation and verified continuation
+
+D341 / 2026-10-23T14:25:28.235623+00:00: actual V028 automatic compaction observed after ONE NEW CPU constructed_run01 CLOSED exit1,58.110s/sampledRSS536018944B/all45before-afterMATCH. Six methods:01/02/03PASS;04/06 TEST fixture double-prepare Foundation released ERROR before workflow fit;05 dependent missing seal FAIL. Preserve45RAWsnapshot and original output. NEWstudy8 exact source has literal gradients/Adam/rollback/commoninit proof,not complete six-arm workflow. All source/tool/test/review helpers including readonly descendant ALLSTOP;no job. NEWactualtools source-only/UNTESTED,three concrete open review issues and delayed closure review unfinished. No realtraining card/job/heldtruth/efficacy. Next onlyNEWfixture/newplan/affected04-06,executor binding/scan/receipt repairs,then ONE finite localF4 joint2step training-cost card before grouped6arm budget. SolePLAN13.49/repo retained;root28/review25/next30,app17beforechild->18/review15/next20,no due review. ServerOFFLINE/no probes/credentials;oldcards foreverclosed/finalmainline user-owned. HEAD0e37d998/tree1be0f9c2 privateprior72RAWverified;currentD340-D341 UNCOMMITTED. ONE V029 via manifests/continuation_20261023_hub_v028.json READ_ONLY until immutableREADY/finalactual-ID ACK.
+
+Earlier dated records below are historical.
+
+# D340 / Local minimum validation:study source maturation
+
+D340 / 2026-10-23T13:44:04.300799+00:00: direct user continues and prefers minimum LOCAL validation when feasible. Register coherent NEW image_context_study_v001 implementation plus disjoint metadata-data intake and independent verification preparation. Complete efficient same-objective z-covector training,train-only common countscale/independent matched arms,finite partial-state/deadline/publicstate and allpred-before-oncetruth/savedscore workflow. All old accepted source/card/result immutable. Source-only maturation now;no new model/actualstudy release. Choose prospective local budget from concrete necessary cost evidence,not H-only forward success. ServerOFFLINE;ordinary authorization persists;no new app/compaction event.
+
 # D339 / RGB learning repaired; real H-only resource qualifier PASS
 
 D339 / 2026-10-23T12:58:32.607932+00:00: ONE NEW real A1 H-only resource qualification COMPLETE/independentlysaved-verified38/38MATCH. Child223.281s;supervisor record226.171s/postwrite stdout226.546s,terminal admissionTRUE/exit0. Full348x128 andsubset348x8 execution equalityTRUE;untraineddecoder/training0/optimizer0/no countpayload/no efficacy. Sampled aggregateRSS1924997120B,CUDAallocated486720512B/reserved562036736B,postwrite output1229086116B. Ownexport150ancestry+27model arrays allSHA/headers/independentlayout/flagsMATCH;41bundlesource pins covercard32repoPython,347runtime/29deps bound. Real predicted numbers/importinventory not serialized;independent bankpayload fullSHA unavailable,header/source/internalruntime checks retained;sampling/opaqueOS workspace UNKNOWN. No model replay or retry. All jobs/helpers ALLSTOP. Matched5arm/z-cut design FULL-read/rootaccepted internally with rawMSE primary/singlecandidate F4H4/seed41 and explicit API gaps;no study source or realfitting release. ServerOFFLINE,no concrete serverdependency established;finalmainlineuser-owned. Root27/app17,next30/20,no due review.

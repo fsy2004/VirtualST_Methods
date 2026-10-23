@@ -1,0 +1,167 @@
+{
+  "schema": "virtualst.image_context_study.source_review.v001",
+  "status": "INDEPENDENT_SOURCE_REVIEW_AND_TEST_PREPARATION_COMPLETE_UNEXECUTED_ALLSTOP",
+  "reviewer": "/root/sol_study_verification",
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "ultra",
+  "hidden_runtime_attested": false,
+  "execution_count": 0,
+  "scope": "NEW image_context_study_v001 mechanisms only; old accepted evidence remains version-bound",
+  "supported_repairs": [
+    {
+      "id": "V01",
+      "finding": "Local no-graph active capacity counted structurally unused context/product columns",
+      "test": "test_03_fit_only_common_mean_symmetry_and_next_step_alive",
+      "resolution": "training.py now separates optimizer tensor size, runtime flags, structurally unused elements and effective decoder/total capacity"
+    },
+    {
+      "id": "V02",
+      "finding": "Prediction dtype/shape/finite/positive validation occurred after truth access",
+      "test": "test_04_six_arm_serial_public_seal_once_truth_saved_score; test_05_saved_outer_and_prediction_truth_schema_rejections",
+      "resolution": "workflow.validate_seal now checks every held/arm prediction and owned model/plan provenance before provider"
+    },
+    {
+      "id": "V03",
+      "finding": "Partial or errored control fit could proceed to truth and scoring",
+      "test": "test_06_partial_fit_exports_rollback_state_without_truth",
+      "resolution": "Owned partial state and actual fit receipt are saved; workflow returns inconclusive without consuming truth"
+    },
+    {
+      "id": "V04",
+      "finding": "Truth seal lacked exact inventory; native integer/missingness contracts were incomplete",
+      "test": "test_05_saved_outer_and_prediction_truth_schema_rejections",
+      "resolution": "Exact held counts/mask inventory, integer observed counts and NaN missingness enforced in saved score"
+    },
+    {
+      "id": "V05",
+      "finding": "Primary aggregation averaged patients without source hierarchy",
+      "test": "test_04_six_arm_serial_public_seal_once_truth_saved_score",
+      "resolution": "Equal case within patient, equal patient within source, equal source"
+    },
+    {
+      "id": "V06",
+      "finding": "Root independently found constant initializer inconsistent with actual patient-total-entry denominators and overly restrictive missingness",
+      "test": "test_03_fit_only_common_mean_symmetry_and_next_step_alive",
+      "resolution": "mu_g=sum_p(s_pg/den_p)/sum_p(n_pg/den_p), with fitting-wide gene support and positive floor"
+    },
+    {
+      "id": "V07",
+      "finding": "Root independently found min-gene scaling made all program contrast degenerate with one zero/rare gene",
+      "test": "test_03_fit_only_common_mean_symmetry_and_next_step_alive",
+      "resolution": "Relative-base bounded program/gene centered perturbation preserves mixture and row simplexes"
+    },
+    {
+      "id": "V08",
+      "finding": "Plan omitted authenticated original image/geometry source identity",
+      "resolution": "StudyPlan requires H_identity and workflow compares source.identity before factory",
+      "test": "test_04_six_arm_serial_public_seal_once_truth_saved_score; test_06_partial_fit_exports_rollback_state_without_truth"
+    },
+    {
+      "id": "V09",
+      "finding": "New outer persistence admitted metadata and members through full read_bytes before size guards",
+      "resolution": "Current outer stdlib preflight admits metadata/member/count/total bytes before one-MiB streaming digests, load passes limits, saved workflow/scorer remain model-import-free",
+      "test": "test_04_six_arm_serial_public_seal_once_truth_saved_score; test_05_saved_outer_and_prediction_truth_schema_rejections",
+      "empirical_validation": "NOT_RUN"
+    },
+    {
+      "id": "V10",
+      "finding": "Author identified Windows str(relative_path) backslashes incompatible with normalized outer inventory",
+      "resolution": "save and preflight now use model/+member.name consistently",
+      "test": "test_04_six_arm_serial_public_seal_once_truth_saved_score",
+      "empirical_validation": "NOT_RUN"
+    },
+    {
+      "id": "V11",
+      "finding": "Authenticated image-bank exit guard could exceed deadline after optimizer step but before recorded commit",
+      "resolution": "training.fit now checks the shared deadline after ExitStack closes and before incrementing commit, rolling back numerical/Adam/RNG state on overrun",
+      "test": "test_02_failure_deadline_rollback_keeps_actual_work endlease_deadline",
+      "empirical_validation": "NOT_RUN"
+    },
+    {
+      "id": "V12",
+      "finding": "Study factory/preparation/export needed a common deadline distinct from fit-only arm deadline",
+      "resolution": "workflow accepts common_deadline/export_reserve_seconds, checks before/after factory and later prediction/seal/truth admission, returns inconclusive without truth when insufficient",
+      "test": "test_06_partial_fit_exports_rollback_state_without_truth global before_factory/after_factory",
+      "empirical_validation": "NOT_RUN"
+    }
+  ],
+  "pending_source_questions": [],
+  "independent_derivations": [
+    "z-cut: downstream u=sum_block dL/dz; encoder single J_E transpose u and old-state tail J_tail transpose feature covector equal literal dense gradient",
+    "Constant mean uses total observed-entry denominator per patient, not per-gene patient mean",
+    "Program contrast must preserve per-program simplex and across-program mean while remaining useful with a rare/zero gene",
+    "The frozen-image primary excludes tail from optimizer and VJP while keeping canonical v002 requires_grad/eval flags"
+  ],
+  "execution_boundary": "ALL production and test writers must explicitly STOP; root alone issues a NEW byte-pinned finite release; no scientific import, compile, test, numeric, payload, weight, GPU or server work performed",
+  "science_limits": [
+    "Invented checks establish computational conduct only",
+    "Real A1 H-only zero-training resource PASS is not a fitting budget or efficacy proof",
+    "All eight existing adaptive HER2ST cases remain adaptive",
+    "Primary reference is prospectively own frozen-image context-direct width16 matched reference; no official reproduction claim",
+    "raw MSE case-relative source/patient-equal primary strictly >20 percent minimum and approximately 30 percent target retained"
+  ],
+  "source_pins": [
+    {
+      "path": "src/virtualst/image_context_study_v001/__init__.py",
+      "bytes": 86,
+      "sha256": "9792edd732bfccde8d0550f0c8f35392499b835fd999563452cf3ccb773fcd7c"
+    },
+    {
+      "path": "src/virtualst/image_context_study_v001/contracts.py",
+      "bytes": 2171,
+      "sha256": "8aa28514dd46f140155efb084a4fb8cb56ca14abbd72a7676bf02b6d2ceaa707"
+    },
+    {
+      "path": "src/virtualst/image_context_study_v001/data.py",
+      "bytes": 2895,
+      "sha256": "7a14ddf115f7929d8bededa4d7144cacbc71045664c6c9aa0def0253cb918894"
+    },
+    {
+      "path": "src/virtualst/image_context_study_v001/initialization.py",
+      "bytes": 3380,
+      "sha256": "d9d420d5c08dc25cd4d9b5a36cb7314cb05d3a6acc65238d210e11e4219fab14"
+    },
+    {
+      "path": "src/virtualst/image_context_study_v001/model.py",
+      "bytes": 854,
+      "sha256": "f7aa09f21059abe90e4200f5670dfbe7a2c99462fe3e0ef62e02e78f7f2369f0"
+    },
+    {
+      "path": "src/virtualst/image_context_study_v001/persistence.py",
+      "bytes": 3189,
+      "sha256": "acf44a9bece98b3974ea2e6795b5b3245926886161c53937ce4349a0fa2ad22c"
+    },
+    {
+      "path": "src/virtualst/image_context_study_v001/training.py",
+      "bytes": 6408,
+      "sha256": "2947ee21a22e28f597d7703e2b5164b6aa4014d836312021078a79f3a0c3593f"
+    },
+    {
+      "path": "src/virtualst/image_context_study_v001/workflow.py",
+      "bytes": 11429,
+      "sha256": "de6391d335e3e069f5f274a8f52ba38fad7b406b58effc41604edd3002454a6c"
+    }
+  ],
+  "test_pins": [
+    {
+      "path": "tests/research_hub_20261016/image_context_study_v001/_fixtures_v001.py",
+      "bytes": 5628,
+      "sha256": "ef5187a93b88603fde58a53e339d53a9409b4be43de07a718ce31b6879ec2c76"
+    },
+    {
+      "path": "tests/research_hub_20261016/image_context_study_v001/_oracles_v001.py",
+      "bytes": 3443,
+      "sha256": "7664487d9f99d2481aa5c22d049d15d21b0ef0a4d9777a65a5d98ec45e3d5036"
+    },
+    {
+      "path": "tests/research_hub_20261016/image_context_study_v001/run_bounded_v001.py",
+      "bytes": 11446,
+      "sha256": "fef19d53a28362576a72fbcdadadf1c915cd0af114f9549e02b92f2bec42cec7"
+    },
+    {
+      "path": "tests/research_hub_20261016/image_context_study_v001/test_constructed_v001.py",
+      "bytes": 42896,
+      "sha256": "0317fde14e027fdd497a58bbb0c94c0f16d904b189fdc83275ef9ce56a5b95eb"
+    }
+  ]
+}

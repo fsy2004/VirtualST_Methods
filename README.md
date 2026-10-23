@@ -1,3 +1,11 @@
+# Current entry / D339 / PLAN13.47
+
+The RGB/native-context learner is computationally accepted. ONE real zero-training A1 H-only resource qualification now completed223.281s child/226.546s postwrite supervisor event,with full348x128 andsubset348x8 execution equality,export/drop/reload,and independent38/38savedchecks. See [result](manifests/context_image_Honly_local_qualification_20261023_result_v002.json),[STATE](STATE.md),[PLAN](PLAN.md). SampledRSS1.925GB/GPUallocated0.487GB/reserved0.562GB/output1.229GB;untrained decoder,no efficacy.
+
+Next: complete the [matched-study source design](knowledge/research_hub_20261016/image_context_measure_v002/matched_study_root_intake_v001.json),then one prospectivegrouped real efficacy comparison when mature. Real numerical predictions were not serialized by this resourceprofile;execution equality andstate/header checks are the saved evidence. All old failures/cards remain frozen;serverOFFLINE;no new scientificfitting release.
+
+Dated entries below are historical.
+
 # Current entry / D337 / PLAN13.45
 
 NEW `image_context_measure_v002` completes constructed RGB/native-context count learning and saved H-only deployment. The original fixed180-step learning thresholds are met; inherited NumPy codec failure is repaired with explicit zero-fit state migration and bit-exact fresh-process newRGB. Source intake documents heterogeneous evidence and preserved errors, not a final all-PASS rerun. See [plan](PLAN.md),[state](STATE.md),[intake](knowledge/research_hub_20261016/image_context_measure_v002/source_intake_v001.json).

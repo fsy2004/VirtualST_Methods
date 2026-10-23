@@ -1,0 +1,43 @@
+{
+  "schema": "virtualst.context_image_Honly.invocation.v002",
+  "decision": "D338",
+  "status": "CLOSED_PASS_RESOURCE_ONLY_NO_RETRY",
+  "recorded_utc": "2026-10-23T12:41:04.173342+00:00",
+  "card": {
+    "path": "protocols/CONTEXT_IMAGE_HONLY_LOCAL_QUALIFICATION_20261023_v002.json",
+    "bytes": 86266,
+    "sha256": "e3605eff87fa3764af2eb7073483b4e811bc61a281975c70ad43c154f4ae8fa2"
+  },
+  "release": "manifests/context_image_Honly_local_qualification_20261023_release_v002.json",
+  "output": "work/research_hub_20261016/context_image_Honly_local_v002/run01",
+  "source_commit": "bd6fb98b18587e4ba1336ecc11520f175d1f94d1",
+  "allowed_invocations": 1,
+  "actual_calls_reserved": 1,
+  "no_retry": true,
+  "process": null,
+  "launched_utc": "2026-10-23T12:41:42.517875+00:00",
+  "actual_supervisor_calls": 1,
+  "terminal": {
+    "path": "work/research_hub_20261016/context_image_Honly_local_v002/run01/supervisor_terminal.json",
+    "bytes": 189903,
+    "sha256": "bbff074649c9e91b810dfdaa12f542deab325f0f284a05d62a034f5a7d808388"
+  },
+  "supervisor_seconds": 226.17100000000028,
+  "supervisor_complete": true,
+  "child_exit_code": 0,
+  "independent_audit": {
+    "path": "work/research_hub_20261016/hub028_Honly_saved_audit_v002.json",
+    "bytes": 41923,
+    "sha256": "5f8e964c9254493f5cf7207648745089570e81add43654ed89319fc202945604"
+  },
+  "audited_preclose_invocation_snapshot": {
+    "path": "work/research_hub_20261016/hub028_Honly_invocation_preclose_v002.json",
+    "bytes": 1142,
+    "sha256": "9223cb34324285c412e7a2e457169e3580c878093c0a3778a64ac75e37c0d4bf"
+  },
+  "result": {
+    "path": "manifests/context_image_Honly_local_qualification_20261023_result_v002.json",
+    "bytes": 9160,
+    "sha256": "b082423b4acaabca5c18e6b132f6ac6f6719bd60371094b8928dddaaccada767"
+  }
+}

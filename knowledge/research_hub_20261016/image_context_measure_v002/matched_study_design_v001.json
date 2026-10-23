@@ -1,0 +1,62 @@
+{
+  "data_pin": null,
+  "minimum_strictly_greater_than": 0.2,
+  "source_modification": false,
+  "training_budget": null,
+  "schema": "virtualst.matched_study_design.v001",
+  "target_approximately": 0.3,
+  "independent_confirmation": false,
+  "panel_pin": null,
+  "arms": [
+    "dynamic",
+    "fixed_smallK",
+    "fixed_wideK",
+    "local_dynamic",
+    "flexible_context_direct"
+  ],
+  "split_pin": null,
+  "truth_policy": "seal_all_predictions_then_once_grouped_truth_saved_only_score",
+  "input_pins": [
+    {
+      "sha256": "218efbb57efc301f3a879113b8cfe45f58a85488bf9fefaa28fece57cfb621d0",
+      "path": "src/virtualst/image_context_measure_v002/model.py"
+    },
+    {
+      "sha256": "2a6d5d0f3c0e0be19dfe71a1b64878c45a54c2b4e055308b6a8a44c8fd7e536c",
+      "path": "src/virtualst/image_context_measure_v002/training.py"
+    },
+    {
+      "sha256": "95d978fae5e26e1e0c6a68824b5666f5e93eb6ff0ca32213a801607bc663518f",
+      "path": "knowledge/research_hub_20261016/image_context_measure_v002/source_intake_v001.json"
+    },
+    {
+      "sha256": "95b521f97693685bf6226517fe887339c158fe7253341a28a9dbc78cb186e3b8",
+      "path": "knowledge/research_hub_20261016/innovation_reassessment_20261023/original_operations_v001.md"
+    },
+    {
+      "sha256": "91a9adaaba70006bb21da53a3615d862374b5281dae77d7e269730595e46616d",
+      "path": "knowledge/model_policy.json"
+    }
+  ],
+  "resource_result": "RAW_COMPLETE_TRUE_RESOURCE_ONLY_INDEPENDENT_SAVED_AUDIT_PENDING",
+  "optional_covector_cut": "DESIGN_ONLY_NOT_ADOPTED",
+  "primary": "D217_PLAN_patient_source_equal_mean_case_relative_RAW_MSE_improvement_against_registered_reference",
+  "status": "DESIGN_ONLY_UNRELEASED_ALLSTOP",
+  "immediate_candidate": "single_group_fixed_registered_F4_training_H4_candidate_paired_seed41_NOT_FROZEN",
+  "resource_root_report": {
+    "stdout_postwrite_seconds": 226.546,
+    "supervisor_prewrite_seconds": 226.171,
+    "child_seconds": 223.281,
+    "gpu_reserved_bytes": 562036736,
+    "gpu_allocated_bytes": 486720512,
+    "output_event_bytes": 1229086116,
+    "training_budget_inferred": false,
+    "rss_bytes": 1924997120
+  },
+  "independence": "eight adaptive HER2ST cases; patient and alias grouping requires existing manifest",
+  "pending_source_candidates": [
+    "independent direct_width for decoder capacity matching",
+    "train-only common panel count-scale initialization",
+    "optional z covector cut"
+  ]
+}

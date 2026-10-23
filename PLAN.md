@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version13.45 / 2026-10-23 / D337 RGB computational closure and prospective H-only resources. D211 whole-project reanchor retained.
+Version13.47 / 2026-10-23 / D339 real H-only resource closure;matched-study source frontier. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
 Current hub V028 01a16897-9746-78c3-8c9a-ec2f2fffcfe7; predecessorV027 ALLshared/index/Git/server/source activity STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
@@ -55,7 +55,17 @@ Correct a concrete issue in a NEW version and charge all fitting work.
 
 ## L2 — Active D253 algorithm/paradigm rebuild
 
-### D337 current: complete RGB learning/deployment computation; resource qualification next
+### D339 current: real H-only resource closure;matched learning/study integration next
+
+D339 / 2026-10-23T12:58:32.607932+00:00: ONE NEW real A1 H-only resource qualification COMPLETE/independentlysaved-verified38/38MATCH. Child223.281s;supervisor record226.171s/postwrite stdout226.546s,terminal admissionTRUE/exit0. Full348x128 andsubset348x8 execution equalityTRUE;untraineddecoder/training0/optimizer0/no countpayload/no efficacy. Sampled aggregateRSS1924997120B,CUDAallocated486720512B/reserved562036736B,postwrite output1229086116B. Ownexport150ancestry+27model arrays allSHA/headers/independentlayout/flagsMATCH;41bundlesource pins covercard32repoPython,347runtime/29deps bound. Real predicted numbers/importinventory not serialized;independent bankpayload fullSHA unavailable,header/source/internalruntime checks retained;sampling/opaqueOS workspace UNKNOWN. No model replay or retry. All jobs/helpers ALLSTOP. Matched5arm/z-cut design FULL-read/rootaccepted internally with rawMSE primary/singlecandidate F4H4/seed41 and explicit API gaps;no study source or realfitting release. ServerOFFLINE,no concrete serverdependency established;finalmainlineuser-owned. Root27/app17,next30/20,no due review.
+
+Next: root intake matched_study_root_intake_v001.json governs the coherent NEW study/learning source contract,including explicit active parameters,train-only initialization gaps,finite partial-state/deadline/work accounting,all predictions sealed before once truth,and saved-only arithmetic. Preserve current acceptedv002 and all previousactualoutputs. No real fitting card is released from a zero-step resource result.
+
+### D338 historical: one exact LOCAL H-only resource qualification
+
+D338 / 2026-10-23T12:41:04.173342+00:00: exact NEW H-only resource card e3605eff87fa3764af2eb7073483b4e811bc61a281975c70ad43c154f4ae8fa2 frozen and finalpureCLI PASS4.5s; released/reserved ONCE,not launched at this administrative record. Sourcebd6fb98/treeeb8366f private65RAWfiles verified;32source=29+3externalPython,2tools,347runtime/29dependency andvision/license bound. ActualA1/all348supports/G128/subset8,k8,dynamicK4R2w16seed41,untrained/steps0/optimizer0/no countpayload/no efficacy. Total300s/RSS3758096384B/GPUallocator4294967296B/output8589934592B,NEWexclusive output. All source/test/review writers PERMANENT_ALLSTOP,no oldcard/PID retry;serverOFFLINE/finalmainlineuser-owned.
+
+### D337 historical: complete RGB learning/deployment computation; resource qualification next
 
 D337 / 2026-10-23T12:36:47.002616+00:00: NEW image_context_measure_v002 computational source accepted by independent saved-only intake95d978fa/32actual-source closure/own8/verification7/tool2. Complete RGB->sparse native context->linear balanced conditional gene response->patient-balanced learning->own state/newRGB deployment. Original180steps/.03/rank2/seed332 now has MSE8.968815856869455e-06 and querymeans[15.9927202,3.9992564,~0]/[4.0005090,16.0000738,~0]. Original run5methods=3PASS2NumPycodecERROR retained;01-03 exact unaffected math/training reuse and savedlearning thresholds accepted. PublicNPY1/2 codec repair followed ONE zero-fit explicit migration,codec_affected02 threegroupsPASS29.687s/RSS882106368B;73tensor bytes identical,oldsourceartifact untouched,same+freshprocessnewRGB exact,RNA/base loads0. codec01 prelaunch blankline-admission failure retained;0science. Puretools3groupsPASS1.797s and2actual draft metadataCLI PASS. No final5PASS/7PASS claim. All helpers ALLSTOP/no job. H-only actual remains DRAFT,notreleased/invoked;root next inspected source sync then exact one resource-only LOCAL A1/full348/G128/subset8/steps0/no countpayload/no efficacy with300s/RSS3.5GiB/GPU4GiB/output8GiB. Core13PASS and all prioractual/796authority evidence frozen;serverOFFLINE/finalmainlineuser-owned. Root27/app17,next30/20,no reviewdue.
 

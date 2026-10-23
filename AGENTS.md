@@ -1,3 +1,7 @@
+# D339 / Resource boundary and next-study continuation
+
+The real zero-training A1 H-only qualifier passed its recorded resource contract;see current STATE/result manifest. It establishes forward/state-reload feasibility,not trained utility or a training budget. Preserve closed output and original errors. For next matched-study work read matched_study_root_intake_v001.json under the current image_context_measure_v002 knowledge folder. Keep rawMSE primary,explicit control capacity and all-source prediction sealing;reportedpatient/alias identity remains authoritative. Ordinary responsible repair continues under existing user authorization.
+
 # D337 / Current RGB source and evidence reuse
 
 For the image/native learner use `src/virtualst/image_context_measure_v002` and its [source intake](knowledge/research_hub_20261016/image_context_measure_v002/source_intake_v001.json). It completes constructed RGB learning/deployment; current STATE/PLAN govern the pending real H-only resource card. Keep v001 failures and exact executed versions. A codec-only change reuses saved learned tensors through an explicitly authenticated derived artifact and actual public save/load; retain both old and new provenance. Use installed NumPy public NPY1/2 readers with explicit version rejection. Initial signal retention is distinct from an identified terminal failure cause, and constructed learning is distinct from real scientific utility.

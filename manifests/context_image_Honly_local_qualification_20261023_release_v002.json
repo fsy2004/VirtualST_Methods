@@ -1,0 +1,30 @@
+{
+  "schema": "virtualst.context_image_Honly.release.v002",
+  "decision": "D338",
+  "recorded_utc": "2026-10-23T12:41:04.173342+00:00",
+  "authority": "Continuing direct user D285/D328/D333 and completed D337 source intake; root release only, no extra human gate",
+  "card": {
+    "path": "protocols/CONTEXT_IMAGE_HONLY_LOCAL_QUALIFICATION_20261023_v002.json",
+    "bytes": 86266,
+    "sha256": "e3605eff87fa3764af2eb7073483b4e811bc61a281975c70ad43c154f4ae8fa2"
+  },
+  "source_commit": "bd6fb98b18587e4ba1336ecc11520f175d1f94d1",
+  "source_intake": {
+    "path": "knowledge/research_hub_20261016/image_context_measure_v002/source_intake_v001.json",
+    "bytes": 22476,
+    "sha256": "95d978fae5e26e1e0c6a68824b5666f5e93eb6ff0ca32213a801607bc663518f"
+  },
+  "allowed_invocations": 1,
+  "mode": "LOCAL_H_ONLY_RESOURCE_QUALIFICATION",
+  "source_test_helpers": "PERMANENT_ALLSTOP",
+  "scope": "ActualA1/348native supports/G128/fullscene->subset8,untrained decoder/steps0/optimizer0/no countpayload/no efficacy",
+  "caps": {
+    "total_seconds": 300,
+    "max_process_RSS_bytes": 3758096384,
+    "max_gpu_allocator_bytes": 4294967296,
+    "max_output_bytes": 8589934592
+  },
+  "no_retry": true,
+  "old_cards": "PERMANENTLY_CLOSED",
+  "server": "OFFLINE_NO_PROBES_CONNECTIONS_CREDENTIALS"
+}

@@ -1,0 +1,110 @@
+{
+  "schema": "virtualst.image_study.train_resource.result.v001",
+  "decision": "D345",
+  "recorded_utc": "2026-10-23T15:35:13.989931+00:00",
+  "status": "COMPLETE_PASS_INDEPENDENT_SAVED_VERIFIED",
+  "invocations": 1,
+  "no_retry": true,
+  "card": {
+    "path": "protocols/IMAGE_STUDY_F4_TRAIN_RESOURCE_LOCAL_20261023_v001.json",
+    "bytes": 88892,
+    "sha256": "e8230d20dab381549a75eb3f9cd7b2ed7c40d3b9723fc6c26786daf945d008d0"
+  },
+  "release": {
+    "path": "manifests/image_study_f4_train_resource_local_20261023_release_v001.json",
+    "bytes": 9399,
+    "sha256": "c41b8a1139d7c000a1cd5820cd308c709a1ef171ced9cc0d2398310de5e8cf3b"
+  },
+  "invocation": {
+    "path": "manifests/image_study_f4_train_resource_local_20261023_invocation_v001.json",
+    "bytes": 17190,
+    "sha256": "beec9cb67a394fc2e21c6e82f7b1aa8a5a3952443d0a45f8d8304d4207fa3fad"
+  },
+  "raw_child": {
+    "path": "work/research_hub_20261016/image_study_train_resource_v001/run01/result.json",
+    "bytes": 160200,
+    "sha256": "f56fc15b546d5fa6e2065109bd5bf3faba741f1a2f778c3519f5e19213ae080f"
+  },
+  "raw_supervisor": {
+    "path": "work/research_hub_20261016/image_study_train_resource_v001/run01/supervisor_terminal.json",
+    "bytes": 300160,
+    "sha256": "a9d4814e4111e410d16cca429d07bf8033fc684c769607e8122528bc488c5de3"
+  },
+  "raw_parent_stdout": {
+    "path": "work/research_hub_20261016/hub029_train_resource_supervisor_stdout_v001.txt",
+    "bytes": 11682,
+    "sha256": "e488d019a9a01c4ed30fbeeb654f0437d96ffd0c83318267cdea7d42f3c63fd2"
+  },
+  "independent_saved_audit": {
+    "path": "work/research_hub_20261016/hub029_train_resource_saved_audit_v001.json",
+    "bytes": 2383929,
+    "sha256": "18dd864b95e3dbd07455758948d3cd983a1c6e22122184b543243937405deef7"
+  },
+  "independent_auditor_source": {
+    "path": "work/research_hub_20261016/hub029_train_resource_saved_audit_v001.py",
+    "bytes": 47305,
+    "sha256": "0dd49f161a52e15b819726afe806820d25d835d9574c1916c1aa3664243da89c"
+  },
+  "saved_check_counts": {
+    "FAIL": 0,
+    "INCONCLUSIVE": 0,
+    "PASS": 2775
+  },
+  "times": {
+    "child_seconds": 494.53099999999904,
+    "supervisor_preterminal_write_seconds": 496.6409999999996,
+    "supervisor_postwrite_stdout_seconds": 497.20300000000134,
+    "phases": {
+      "runtime_and_source_admission": 24.625,
+      "source_authentication_H_geometry": 1.875,
+      "cold_factory_and_shared_prefix": 148.01600000000326,
+      "F_only_assay_authentication_and_panel": 83.875,
+      "common_count_initialization": 0.5939999999973224,
+      "joint_forward_backward_Adam_two_steps": 154.96900000000096,
+      "own_export_drop_public_reload": 12.96900000000096,
+      "A1_trainingcase_H_only_prediction": 29.593000000000757,
+      "final_source_verification_and_import_inventory": 28.75
+    },
+    "joint_seconds_per_step": 77.48450000000048
+  },
+  "resources": {
+    "sampled_aggregate_RSS_peak_bytes": 2466254848,
+    "CUDA_allocator_allocated_peak_bytes": 486720512,
+    "CUDA_allocator_reserved_peak_bytes": 597688320,
+    "postwrite_output_bytes": 1763157283,
+    "bank_header_and_file_bytes": 1389448096,
+    "owned_NPY_bytes": 371803888,
+    "continuous_or_OS_peak": "UNKNOWN"
+  },
+  "work": {
+    "actual_fit_calls": 1,
+    "optimizer_attempts": 2,
+    "optimizer_commits": 2,
+    "optimizer_rollbacks": 0,
+    "rows": 2258,
+    "image_replay_rows": 2258,
+    "held_truth_calls": 0,
+    "efficacy_scores": 0
+  },
+  "binding": {
+    "project_source40_and_tools2_before_after_MATCH": true,
+    "public_owned_ancestry_arrays": 150,
+    "public_model_arrays": 27,
+    "complete_layout_and_flags": "MATCH",
+    "A1_saved_prediction_shape": [
+      348,
+      128
+    ],
+    "A1_prediction_finite_positive": true,
+    "source_commit": "2ae9847c0459912e6bbf2462acb41206853ac04d",
+    "card_commit": "e30006fdcec931c1e25d34155c1492832d1ed3d0"
+  },
+  "limits": [
+    "Real resource-only F4 fit and lawful saved A1 trainingcase deployment;no heldRNA/utility/independentconfirmation",
+    "Bank headers/layout verified;bank payload SHA NOT_INDEPENDENTLY_VERIFIED",
+    "Runtime source/entry/METADATA and29deps MATCH;opaque binaries/systemsite bootstrap coverageUNKNOWN",
+    "2775 audit items include per-array/member/header checks;not2775independent scientific experiments"
+  ],
+  "next": "Freeze ONE feasible six-arm F4/H4 grouped8step card from measured77.4845s/step,sharedbank/output metadata and prospective conservative reserves;no outcome-dependent change",
+  "server": "OFFLINE"
+}

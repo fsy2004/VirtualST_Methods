@@ -1,0 +1,54 @@
+{
+  "schema": "virtualst.image_study.saved_resource_audit_contract.v001",
+  "status": "PREPARED_SOURCE_ONLY_UNEXECUTED_WAIT_ROOT_ACTUAL_JOB_TERMINAL",
+  "owner": "/root/train_resource_saved_audit",
+  "root": "01a16927-feec-7d32-8402-c2bccf87d611",
+  "requested_configuration": "gpt-6.1-sol/ultra verification; no hidden runtime identity claim",
+  "audit_script": "work/research_hub_20261016/hub029_train_resource_saved_audit_v001.py",
+  "prospective_card": "protocols/IMAGE_STUDY_F4_TRAIN_RESOURCE_LOCAL_20261023_v001.json",
+  "prospective_output": "work/research_hub_20261016/image_study_train_resource_v001/run01",
+  "preparation_authority": "Source text, standard-library metadata reads/hash and these two owned files only; no source/tool/test/canonical/Git/app writes and no execution before ROOT actual-job-terminal message",
+  "execution_gate": "ROOT must explicitly confirm exact actual invocation terminal and supply final card SHA256, launch_id and saved metadata paths. --actual-job-terminal is a CLI authority assertion, not a PID probe.",
+  "imports": "Python standard library only; no AST/eval, NumPy, Torch, project, model, data, weights or CUDA access",
+  "writes": "None at audit runtime; report JSON stdout only. ROOT may save stdout to a separately owned NEW receipt.",
+  "hard_contract": {
+    "mode": "train_resource",
+    "fit_ids": ["A1", "B1", "C1", "D1"],
+    "support_count": 1129,
+    "genes": 128,
+    "model": "dynamic K4 R2 width16 feature_dim1536 seed41",
+    "training": "exact2 attempts/2 commits/0 rollbacks, joint2step Adam lr.003; rows2258/image_replay_rows2258 only on full completion",
+    "resources": "900s shared clock, sampled aggregate RSS3758096384B, CUDA allocated+reserved high-water4294967296B, output file lengths8589934592B,120s export reserve",
+    "closed_sources": "37 primary project source +3 external project source =40;2 tool scripts;347 runtime identity pins;29 dependency origins",
+    "saved_prediction": "A1 training-case H-only prediction, float64 C-order NPY1/2, shape348x128, all finite and strictly positive"
+  },
+  "independent_checks": [
+    "Exact frozen card hash, output, schedule/caps/model/panel and ROOT-specific launch identity/clock lease; no old job PID use",
+    "Current RAW full source/tool/runtime identity pin hashes; ROOT before/after40source+2tool pin arrays plus returned admission phase receipts; no continuous immutability or historical byte snapshot claim",
+    "Supervisor/child launch binding, common start/deadline and actual terminal/error/partial status without retry or repair",
+    "Supervisor sampled RSS/output, child allocator peaks, snapshot arithmetic, sampling limits and external final post-write/post-scan admission event when supplied",
+    "Exact9 phase sequence, preserved cumulative and nested work counters/unknown entries; no ancestor/snapshot summation; partial receipts remain truthful",
+    "training_receipt exact committed work and independent active parameter layout/counts; raw partial losses/errors retained",
+    "Genuine source public save/load path: own_export_drop_public_reload returned and later A1 prediction returned; same-process evidence only",
+    "Every trained_bundle outer member full SHA256; current own/public source provenance; complete ancestry/model inventory, member bytes/header/dtype/shape, independent Kaiko+decoder layout/trainability flags and ancestry-payload-derived frozen-prefix/initial-tail identities",
+    "shared_bank complete JSON identity/member roster/shape/dtype/size/NPYheader and1129F supports/A1348; default payload hashes explicitly not independently verified; optional --hash-bank-payloads performs every full saved bank file hash",
+    "Saved A1 prediction payload finite positivity and axes using stdlib struct only; no original counts/held truth or scientific endpoint",
+    "Full exclusive-output regular-file inventory/lengths, no held-truth/score artifacts, original failure/partial receipts retained"
+  ],
+  "result_states": {
+    "PASS_SAVED_RESOURCE_QUALIFICATION": "Actual terminal complete, every required independent check passes; resource/implementation conduct only",
+    "INCONCLUSIVE_SAVED_RESOURCE_QUALIFICATION": "Partial actual qualification or missing required saved evidence, preserving original errors/unknown work; partial qualification remains inconclusive even if saved-integrity mismatch checks are separately reported; no scientific rejection inferred",
+    "FAIL_SAVED_CONTRACT_MISMATCH": "A definite saved byte/schema/layout/arithmetic identity mismatch; no model rerun or artifact mutation",
+    "INCONCLUSIVE_AUDITOR_BOUNDARY_ERROR": "Auditor cannot safely establish its own read boundary; original outputs untouched"
+  },
+  "required_cli_after_terminal": ["--actual-job-terminal", "--plan", "--plan-sha256", "--output", "--launch-id"],
+  "metadata_cli_for_complete_evidence": ["--invocation ROOT_manifest", "--before-pins ROOT_42pin_JSON", "--after-pins ROOT_42pin_JSON", "--supervisor-events ROOT_outer_stdout_JSONL"],
+  "known_limits": [
+    "No fitting, inference, model load, import replay, CUDA probing, source mutation, original input/weight payload read, held truth or score",
+    "No claim of total-device GPU/physical allocated disk/continuous process extrema; startup RSS and opaque unrecorded work remain UNKNOWN",
+    "No scientific utility, efficacy, trained advantage, final mainline selection, trainer resume or fresh-process public-load claim",
+    "Public persistence source_pins globs41 files, including9 nonexecuted he_st_tokens sources outside the execution40. Current RAW comparison verifies this saved provenance map; ROOT before/after42 snapshot applies to the40 executing sources+2tools only.",
+    "Source-only preparation has not been imported, compiled, AST-parsed, tested or run; preparation is not validation"
+  ],
+  "server": "OFFLINE_NO_PROBES_CONNECTIONS_CREDENTIALS"
+}

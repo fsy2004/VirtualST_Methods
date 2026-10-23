@@ -1,0 +1,62 @@
+{
+  "schema": "virtualst.image_study.grouped_budget.v001",
+  "recorded_utc": "2026-10-23T15:39:33.921017+00:00",
+  "status": "PROSPECTIVE_BEFORE_GROUPED_OUTCOMES",
+  "resource_result": {
+    "path": "manifests/image_study_f4_train_resource_local_20261023_result_v001.json",
+    "bytes": 4478,
+    "sha256": "d8d53fbfcf9881305db0bc13bd8d1f01e4517d2a622647118f01d4bb44578d20"
+  },
+  "measured": {
+    "F_supports": 1129,
+    "H_supports": 2358,
+    "F_joint_two_steps_seconds": 154.969,
+    "seconds_per_step": 77.48450000000048,
+    "F_cold_factory_prefix_seconds": 148.016,
+    "F_assay_panel_seconds": 83.875,
+    "own_export_public_load_seconds": 12.969,
+    "A1_predict348_seconds": 29.593,
+    "F_bank_file_bytes": 1389448096,
+    "one_owned_NPY_bytes": 371803888
+  },
+  "prospective": {
+    "arms": 6,
+    "steps_per_arm": 8,
+    "total_optimizer_commits_if_complete": 48,
+    "lr": 0.003,
+    "seed": 41,
+    "fit_seconds_per_arm": 900,
+    "total_seconds": 7200,
+    "export_reserve_seconds": 600,
+    "RSS_bytes": 3758096384,
+    "GPU_allocator_bytes": 4294967296,
+    "output_bytes": 8589934592
+  },
+  "rule": "floor(900/(measured_mean_step_seconds*1.35))=8;fixed equally acrosssixarms beforeanygroupedheldtruth",
+  "working_extrapolation": {
+    "base_six_arm_training_seconds": 3719.256000000023,
+    "planning_step_factor": 1.35,
+    "nominal_all8_prefix_seconds": 457.1583631532329,
+    "nominal_24_predictions_seconds": 1203.1085172413793,
+    "nominal_six_exports_seconds": 77.814,
+    "nominal_all8_bank_file_bytes": 4291413207.0434012,
+    "nominal_six_owned_NPY_bytes": 2230823328
+  },
+  "uncertainties": [
+    "1.35 is a prospective planning allowance,not a statistical bound",
+    "All8prefixbank/24held predictions/onceheldconversion are unmeasured;linear native-support extrapolation is a working assumption",
+    "Held original complete-gene count dimensions remainunread;outputheadroom/onceconversioncost unknown",
+    "Eightcommittedsteps do not certify optimization convergence;report finite curves/cost/controlcapacity honestly",
+    "Common7200s and allcaps strict;lateexpiry savespartial/inconclusive,no retry/capextension/hiddenfits;noheldtruth unlessall24predseal"
+  ],
+  "scientific": {
+    "primary": "rawMSE source-patient-equal mean case-relative improvement over frozen_image_direct",
+    "minimum_strictly_greater_than": 0.2,
+    "target_approximately": 0.3,
+    "all_controls_reported": true,
+    "no_strongest_internal_gate": true,
+    "all8_cases_adaptive": true,
+    "final_mainline_user_owned": true
+  },
+  "server": "OFFLINE"
+}

@@ -4147,3 +4147,18 @@ Intake: knowledge/research_hub_20261016/image_context_study_v001/executor_source
 D344 / 2026-10-23T15:13:40.786608+00:00: ONE NEW LOCAL F4/G128/dynamicK4R2w16/seed41 joint2step training-resource card frozen SHAe8230d20dab381549a75eb3f9cd7b2ed7c40d3b9723fc6c26786daf945d008d0/88892B. Source2ae9847/treecafe1cff PRIVATE55RAWfiles independentlyMATCH;finalpureCLI PASS4.828s. F=A1/B1/C1/D1 all1129supports,lr.003,exportreserve120s;common900s/RSS3758096384B/GPUallocated+reserved4294967296B/output8589934592B. Freshbank/ownexport/drop/publicload/A1savedH-onlyprediction;zeroheldRNA/callback/efficacyscore. Released/reservedONCE,not yetinvoked atthisrecord. Allscientificsource/testwritersSTOP;one disjoint saved-auditprepareronly. No oldcardretry/capextension/serverprobe;finalmainlineuser-owned. Same solePLAN/repo;root28/app18,nextreview30/20,nodue.
 
 Card: protocols/IMAGE_STUDY_F4_TRAIN_RESOURCE_LOCAL_20261023_v001.json
+
+
+### D344 / ONE actual local resource invocation
+
+D344 current running / 2026-10-23T15:16:54.529738+00:00: Exact carde8230d20 invoked ONCE;supervisor36632/create1792768477.424857,child46652/create1792768482.041213,exec69943,launch06ef07f1d9874cfa9ca72a88003f31b5. Follow SAME ownedprocess/artifacts toterminal;no reinvocation/retry/source/card/capchange. F4joint2step resource-only,zeroheldRNA/callback/efficacyscore. Source2ae9847/private55RAWMATCH;cardcommite30006f privateHEADMATCH. ServerOFFLINE. Saved-audit preparationdisjoint;no othermodel/taskrelease.
+
+
+## D345 / Real local F4 training-resource qualification PASS
+
+D345 / 2026-10-23T15:35:13.989931+00:00: ONE exact LOCAL F4joint2step resourcequalification CLOSEDPASS;child494.531s,supervisorprewrite496.641s/postwrite497.203s/exit0. Twoattempt2commit0rollback;all40source+2toolsbefore-afterMATCH. SampledRSS2466254848B/CUDAallocated486720512B/reserved597688320B/output1763157283B. Own150ancestry+27model arrays fullSHA/header/layout/flags andsavedA1348x128finitepositive independentlyverified;2775saveditemsPASS,0FAIL/INCONCLUSIVE;bankpayloadSHA not independentlyread. Joint2step154.969s=77.4845s/step,prepare148.016s/Fassay83.875s/export-load12.969s/A1predict29.593s. No heldtruth/score/efficacy. Alljobs/helpersSTOPPED. Source2ae9847/private55RAW;carde30006f/privatecard+release2RAW. Next ONE prospective8step-per-arm grouped6arm F4/H4/seed41/7200s/local,all24predictions beforeonceTruth,crediblefrozenimageprimary/rawMSE>20minimum/~30target/all8adaptive;prospective resourceextrapolation notguarantee. ServerOFFLINE/finalmainlineuser-owned.
+
+
+## D346 / One finite prospective local six-arm grouped comparison
+
+D346 / 2026-10-23T15:46:32.352520+00:00: Exact ONE NEW LOCAL grouped six-arm F4/H4 card44d55eee/98809B frozen/released/reservedONCE,notinvoked atthisrecord;finalpureCLI PASS4.657s. Same source2ae9847/37source+3externalproject/2tools/347runtime29deps;G128/seed41/lr.003/commoninit;8steps each=48commits ifcomplete,900sfitperarm/common7200s/exportreserve600s/RSS3.5GiB/GPU4GiB/output8GiB. Step rulefloor(900/(77.4845*1.35))=8 fromactualF-onlyresourcebeforegroupedoutcomes;scaling/prediction/heldconversion costs are uncertainprospectiveextrapolations,not throughputguarantees/convergence. F1129/H2358 all3487supports;dynamicK4,fixedK4,fixedK7,localdynamic,contextdirect,frozenimagecontextdirect PRIMARY;allstrongcontrolsreported/noaddedstrongestgate. All24savedpredictions seal/validate beforeonceheldtruth/saved-onlyscore;rawMSE source-patient-equalcase-relative>20minimum/~30target,all8adaptive. Source/model/testwritersSTOP;one disjoint grouped savedcheckerprepareronly. No oldcardretry/serverprobe/finalmainline selection.

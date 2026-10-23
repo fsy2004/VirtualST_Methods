@@ -1,3 +1,9 @@
+# Current entry / D346 / PLAN13.54
+
+ONE real F4 joint2step local training-resource qualification passed497.203s/2commits/zeroheldtruth,with owned state/publicreload/A1savedprediction and independent saved-byte audit. The next exact LOCAL six-arm F4/H4 comparison is frozen at8steps each/common7200s;all24predictions precede once heldtruth. This remains adaptive development;no utility outcome yet. See[resource result](manifests/image_study_f4_train_resource_local_20261023_result_v001.json),[grouped card](protocols/IMAGE_STUDY_GROUPED_F4H4_LOCAL_20261023_v001.json),[STATE](STATE.md),[PLAN](PLAN.md). ServerOFFLINE;V029 solehub;finalmainlineuser-owned.
+
+Earlier dated entries below are historical.
+
 # Current entry / D343 / PLAN13.51
 
 The NEW matched image-study computational path is accepted: six distinct contracts with three same-production passes reused and only affected04-06 executed successfully. Six independent invented fits,public export/drop/reload,24 predictions before once truth,and fresh-process H-only/saved-only scoring passed. Two local executors now have eight targeted metadata contracts through seven reused plus one affected pass;original fixture failures remain preserved.

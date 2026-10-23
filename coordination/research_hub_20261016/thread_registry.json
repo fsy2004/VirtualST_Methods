@@ -543,7 +543,7 @@
     "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_FINAL_IDENTITY_ACK",
     "accepted_utc": "2026-10-23T14:38:58.657322+00:00",
     "decision": "D181",
-    "latest_decision": "D344",
+    "latest_decision": "D346",
     "continuation_receipt": "manifests/continuation_20261023_hub_v028.json",
     "predecessor_thread_id": "01a16897-9746-78c3-8c9a-ec2f2fffcfe7",
     "predecessor_canonical_writes": "PERMANENT_ALL_SHARED_INDEX_GIT_SERVER_SOURCE_TEST_AND_EXECUTION_STOPPED",
@@ -4864,20 +4864,40 @@
     "agent": "/root/train_resource_saved_audit",
     "model": "gpt-6.1-sol",
     "effort": "ultra",
-    "status": "PREPARING_DISJOINT_STDLIB_SAVED_ONLY_CONTRACT_NO_EXECUTION",
+    "status": "PERMANENT_ALLSTOP_ROOT_EXECUTED_SAVED_AUDIT_PASS",
     "writes": [
       "work/research_hub_20261016/hub029_train_resource_saved_audit_v001.py",
       "knowledge/research_hub_20261016/image_context_study_v001/train_resource_saved_audit_contract_v001.json"
     ]
   },
   "hub029_train_resource_D344": {
-    "status": "RELEASED_ONCE_NOT_YET_INVOKED",
+    "status": "CLOSED_RESOURCE_PASS_INDEPENDENTLY_SAVED_VERIFIED",
     "card": "protocols/IMAGE_STUDY_F4_TRAIN_RESOURCE_LOCAL_20261023_v001.json",
     "card_sha256": "e8230d20dab381549a75eb3f9cd7b2ed7c40d3b9723fc6c26786daf945d008d0",
     "release": "manifests/image_study_f4_train_resource_local_20261023_release_v001.json",
     "output": "work/research_hub_20261016/image_study_train_resource_v001/run01",
     "common_seconds": 900,
     "source_commit": "2ae9847c0459912e6bbf2462acb41206853ac04d",
+    "no_retry": true,
+    "result": "manifests/image_study_f4_train_resource_local_20261023_result_v001.json"
+  },
+  "hub029_grouped_D346": {
+    "status": "RELEASED_ONCE_NOT_YET_INVOKED",
+    "card": "protocols/IMAGE_STUDY_GROUPED_F4H4_LOCAL_20261023_v001.json",
+    "sha256": "44d55eee98b6c3bd83e8a379ec29d48364a05f4f3ebbeefe0b97ac0ec2ddb45b",
+    "output": "work/research_hub_20261016/image_study_grouped_local_v001/run01",
+    "steps_per_arm": 8,
+    "common_seconds": 7200,
     "no_retry": true
+  },
+  "hub029_grouped_saved_auditor": {
+    "agent": "/root/train_resource_saved_audit",
+    "model": "gpt-6.1-sol",
+    "effort": "ultra",
+    "status": "SOURCE_ONLY_PREPARING_DISJOINT_GROUPED_SAVED_CHECKER_NO_EXECUTION",
+    "writes": [
+      "work/research_hub_20261016/hub029_grouped_saved_audit_v001.py",
+      "knowledge/research_hub_20261016/image_context_study_v001/grouped_saved_audit_contract_v001.json"
+    ]
   }
 }

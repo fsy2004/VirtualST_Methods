@@ -1,3 +1,11 @@
+# D354 / Current result and source frontier
+
+For current image-method work read STATE.md and the D354 root intake in knowledge/research_hub_20261016/image_context_study_v001/post_grouped_reconstruction_root_intake_v001.json. The v003 study is closed and independently verified below its fixed primary minimum; the new mechanism is mathematical only.
+For saved masked panels, retain exact support order and unique original genes; verify assay-absent requested columns as NaN/false. Preserve observed zero values. The accepted v004 audit and focused regression document this boundary.
+For supervisor clock admission use the same absolute start+cap boundary as the parent, with exact plan/lease binding; subtraction may round above the cap. See executor_clock_source_intake_v003.json.
+
+Earlier dated records below are historical.
+
 # D350 / Current continuation
 
 Sole hub V030 01a169b5-4adf-7bb0-abc9-b9d6a4d72806 owns source, tests and canonical records after the final actual-ID ACK. V029 and its helpers are permanently ALLSTOP.

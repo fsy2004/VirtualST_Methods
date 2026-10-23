@@ -1,3 +1,9 @@
+# Current / D354 / PLAN13.62
+
+The single local v003 six-arm study completed in 73.04 minutes and passed the independent saved-only audit (10061 checks). The dynamic primary gain was -20.0871 percent versus frozen-image direct. The best fixed K7 control gained 17.2120 percent, below the strict >20 percent minimum. These are adaptive results. See the [complete case/control/cost result](manifests/image_study_grouped_f4h4_local_20261024_result_v003.json) and [current state](STATE.md).
+
+The next internal candidate is positive native-count projection with group-held-out morphology training. Its [mathematics and interface intake](knowledge/research_hub_20261016/image_context_study_v001/post_grouped_reconstruction_root_intake_v001.json) is complete; source implementation and utility remain unmeasured. The user retains final mainline choice. Server remains offline; original cards, outputs and failed-checker evidence are preserved.
+
 # D351 / Current clock closure
 
 NEWv003 clock-only executor accepted by3 targeted stdlib contracts;63source/test pins unchanged. Existing factory/study/metadata/resource evidence reused. Next NEW finite LOCAL grouped6arm freeze;no utility result yet. See STATE/PLAN13.59 and executor_clock_source_intake_v003.json. Oldcards/outputs remainclosed;serverOFFLINE.

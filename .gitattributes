@@ -639,3 +639,6 @@ tools/research_hub_20261016/supervise_image_study_local_v002.py -text whitespace
 # D351 preserve NEW clock-only executor bytes; old versions remain frozen.
 tools/research_hub_20261016/profile_image_study_local_v003.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 tools/research_hub_20261016/supervise_image_study_local_v003.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# D353 byte-identical recoverable saved-verification sources.
+tools/research_hub_20261016/saved_grouped_verification_snapshot_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

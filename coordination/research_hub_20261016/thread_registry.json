@@ -4961,39 +4961,76 @@
     }
   },
   "hub030_clock_and_audit_D351": {
-  "root": "01a169b5-4adf-7bb0-abc9-b9d6a4d72806",
-  "status": "CLOCK_ACCEPTED_AUDITOR_PREPARED_ALL_SCIENTIFIC_SOURCE_TEST_WRITERS_STOPPED",
-  "clock_verifier": {
-    "agent": "/root/clock_verify_v003",
-    "model": "gpt-6.1-sol",
-    "effort": "ultra",
-    "writes": [
-      "knowledge/research_hub_20261016/image_context_study_v001/validation_plan_clock_v001.json",
-      "knowledge/research_hub_20261016/image_context_study_v001/source_review_clock_v001.json"
-    ]
+    "root": "01a169b5-4adf-7bb0-abc9-b9d6a4d72806",
+    "status": "CLOCK_ACCEPTED_AUDITOR_PREPARED_ALL_SCIENTIFIC_SOURCE_TEST_WRITERS_STOPPED",
+    "clock_verifier": {
+      "agent": "/root/clock_verify_v003",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "writes": [
+        "knowledge/research_hub_20261016/image_context_study_v001/validation_plan_clock_v001.json",
+        "knowledge/research_hub_20261016/image_context_study_v001/source_review_clock_v001.json"
+      ]
+    },
+    "saved_auditor": {
+      "agent": "/root/saved_audit_v003",
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "writes": [
+        "work/research_hub_20261016/hub030_grouped_saved_audit_v003.py",
+        "knowledge/research_hub_20261016/image_context_study_v001/grouped_saved_audit_contract_v003.json"
+      ]
+    },
+    "no_scientific_source_change": true,
+    "old_roles": "PERMANENT_ALLSTOP",
+    "root_release_only": true
   },
-  "saved_auditor": {
-    "agent": "/root/saved_audit_v003",
-    "model": "gpt-6-astra",
-    "effort": "low",
-    "writes": [
-      "work/research_hub_20261016/hub030_grouped_saved_audit_v003.py",
-      "knowledge/research_hub_20261016/image_context_study_v001/grouped_saved_audit_contract_v003.json"
-    ]
-  },
-  "no_scientific_source_change": true,
-  "old_roles": "PERMANENT_ALLSTOP",
-  "root_release_only": true
-},
   "hub030_clock_D351": {
-  "status": "CLOCK3PASS_ALL_SCIENTIFIC_SOURCE_TEST_WRITERS_STOPPED_PENDING_PRIVATE_CHECKPOINT",
-  "root": "01a169b5-4adf-7bb0-abc9-b9d6a4d72806",
-  "intake": "knowledge/research_hub_20261016/image_context_study_v001/executor_clock_source_intake_v003.json",
-  "actual_clock_output": "work/research_hub_20261016/image_context_study_v001/executor_clock01",
-  "unchanged_scientific_source40": true,
-  "next": "NEWv003 groupedcard and one finite LOCAL invocation after exact private source checkpoint",
-  "oldcards": "PERMANENTLY_CLOSED_NO_RETRY",
-  "server": "OFFLINE",
-  "scientific_process": null
-}
+    "status": "CLOCK3PASS_ALL_SCIENTIFIC_SOURCE_TEST_WRITERS_STOPPED_PENDING_PRIVATE_CHECKPOINT",
+    "root": "01a169b5-4adf-7bb0-abc9-b9d6a4d72806",
+    "intake": "knowledge/research_hub_20261016/image_context_study_v001/executor_clock_source_intake_v003.json",
+    "actual_clock_output": "work/research_hub_20261016/image_context_study_v001/executor_clock01",
+    "unchanged_scientific_source40": true,
+    "next": "NEWv003 groupedcard and one finite LOCAL invocation after exact private source checkpoint",
+    "oldcards": "PERMANENTLY_CLOSED_NO_RETRY",
+    "server": "OFFLINE",
+    "scientific_process": null
+  },
+  "hub030_grouped_D352": {
+    "status": "COMPLETE_INDEPENDENT_SAVED_VERIFIED_PRIMARY_BELOW_MINIMUM",
+    "card": "protocols/IMAGE_STUDY_GROUPED_F4H4_LOCAL_20261024_v003.json",
+    "invocation": "manifests/image_study_grouped_f4h4_local_20261024_invocation_v003.json",
+    "process": {
+      "status": "TERMINAL_EXIT0",
+      "launch_id": "06f8b00535fc45e6bfc5a999a539c72c",
+      "supervisor_pid": 47092,
+      "supervisor_create_time": 1792776658.9937592,
+      "child_pid": 4132,
+      "child_create_time": 1792776661.6825137,
+      "exec_session_id": 52289,
+      "started_monotonic": 29349.156,
+      "deadline_monotonic": 36549.156,
+      "output": "work/research_hub_20261016/image_study_grouped_local_v003/run01",
+      "no_retry": true,
+      "no_cap_extension": true
+    },
+    "all_writers": "PERMANENT_ALLSTOP",
+    "actual_invocation_count": 1,
+    "final_result": "manifests/image_study_grouped_f4h4_local_20261024_result_v003.json"
+  },
+  "hub030_final_D354": {
+    "status": "GROUPED_V003_VERIFIED_NEGATIVE_MATH_RECONSTRUCTION_SOURCE_PENDING",
+    "root": "01a169b5-4adf-7bb0-abc9-b9d6a4d72806",
+    "result": "manifests/image_study_grouped_f4h4_local_20261024_result_v003.json",
+    "primary_improvement": -0.20087104626272476,
+    "best_control_improvement": 0.17212037860570714,
+    "reconstruction_intake": "knowledge/research_hub_20261016/image_context_study_v001/post_grouped_reconstruction_root_intake_v001.json",
+    "scientific_process": null,
+    "all_helpers": "PERMANENT_ALLSTOP",
+    "source40": "UNCHANGED",
+    "new_source_implementation": "NOT_STARTED",
+    "new_scientific_card": "NONE",
+    "server": "OFFLINE",
+    "final_mainline": "USER_OWNED"
+  }
 }

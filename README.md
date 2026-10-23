@@ -1,3 +1,9 @@
+# Current entry / D330 / PLAN13.40
+
+Astra/low constructed and coded the context-conditioned native molecular-measure reference;Sol/ultra independently verified13distinct contracts with explicit reuse. This is dense H-feature/geometry reference computation, not real prediction efficacy or fullWSI integration. See [current plan](PLAN.md), [state](STATE.md), [review](knowledge/research_hub_20261016/project_reanchor_hub027_v001.md) and [intake](knowledge/research_hub_20261016/innovation_reassessment_20261023/source_intake_v001.json). D326 complete child/alpha0/supervisorFAIL and all older results remain frozen. No scientificcard/job/server access;finalmainline user-owned.
+
+Dated entries below are historical.
+
 # D318 current / PLAN13.30 / V026
 
 D318 / 2026-10-22T04:52:54.514432+00:00: combined actual-source full-stack review COMPLETE root25/app15; next30/20. Three new reviewers PERMANENT_ALLSTOP; source39/796authority/20actual MATCH. Current energyA1 computationally accepted, no new real fit. Generic current pointers and reading summary reconciled; original depths/UNKNOWNs/old negative outcomes retained. Next NEW prospective LOCAL resource-only public ownfit profile/supervisor with NEW B+C bank/output, all prior-stage fitting charged, exact external/runtime/data/resource freeze before one invocation. No card released here; serverOFFLINE, finalmainline user-owned.

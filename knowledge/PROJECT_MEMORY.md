@@ -1,3 +1,7 @@
+# D328 current routing / 2026-10-23
+
+knowledge/model_policy.json governs current roles: Astra/low for scientific construction/code; Sol/ultra for verification. Root coordination/continuation remainsSol/ultra. Dated routing below is historical. Current research/evidence/nextstep: PLAN.md and STATE.md.
+
 > D210 authority update, 2026-10-17: PLAN/STATE/registry alone define current
 > work. The dated method/unfit/current claims below are historical lessons;
 > consult their original source and later supersession. Whole-project mapping:

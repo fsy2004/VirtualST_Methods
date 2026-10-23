@@ -1,0 +1,25 @@
+{
+  "schema": "virtualst.reassessment.bounded_inventory.v001",
+  "recorded_utc": "2026-10-23T09:34:05.375930+00:00",
+  "decision": "D328",
+  "source_baseline_commit": "c772cb0d62a7f99b8347ce854689460d4504eab9",
+  "file_counts": {
+    "src": 434,
+    "tests": 335,
+    "protocols": 81,
+    "manifests": 300,
+    "knowledge": 638,
+    "literature": 439,
+    "docs": 18
+  },
+  "read_scope": "Reuse D318 bounded full-stack review plus currentD326-D327 evidence;counts are inventory only,not whole-content reading or methodcounts",
+  "no_new_compaction_or_chat": true,
+  "construction_and_code": "gpt-6-astra/low",
+  "verification": "gpt-6.1-sol/ultra",
+  "changed_since_last_review": [
+    "D326 actual one resourcefitchildcomplete alpha0 with supervisorFAIL",
+    "D327 monitor-only source fix",
+    "D328 directuser modelrouting and constructive review"
+  ],
+  "frozen_science_preserved": true
+}

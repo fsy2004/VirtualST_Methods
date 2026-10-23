@@ -1,3 +1,5 @@
+Current D328 routing: see knowledge/model_policy.json. Astra/low constructs and codes; Sol/ultra verifies. Explore complete useful mechanisms before assessment; concrete shortcomings feed a repair. Dated routing below is historical.
+
 # Constructive method-development prompt
 
 Use when exploring or revising a VirtualST method. User criterion: substantially improving an existing method counts as innovation. Familiar foundations remain eligible. Current goal is useful task gain, with new formulation and improved existing formulation both open.
@@ -13,7 +15,7 @@ Use when exploring or revising a VirtualST method. User criterion: substantially
 
 ## Resume prompt
 
-Continue the same VirtualST improvement goal. Read the current principles, PLAN/STATE and exact pending method/source. Follow knowledge/model_policy.json: routine gpt-6.1-sol/ultra; key innovation/new-direction gpt-6-astra/ultra only. Preserve the user's correction that improving known methods is innovation. Advance the mathematical/algorithmic construction and the current implementation frontier; read missing sources that can improve it. Keep records concise for AI retrieval. Ask material decisions in conversation; complete ordinary authorized work directly.
+Continue the same VirtualST improvement goal. Read the current principles, PLAN/STATE and exact pending method/source. Follow knowledge/model_policy.json: Astra/low for scientific construction/code and Sol/ultra for verification; rootcoordination/continuation remainsSol/ultra. Preserve the user's correction that improving known methods is innovation. Advance the mathematical/algorithmic construction and the current implementation frontier; read missing sources that can improve it. Keep records concise for AI retrieval. Ask material decisions in conversation; complete ordinary authorized work directly.
 
 
 ## Learn from implementation and transfer mechanisms

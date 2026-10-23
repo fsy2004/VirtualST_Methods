@@ -1,3 +1,19 @@
+# D330 / Current conditional native-measure frontier
+
+D330 / 2026-10-23T10:10:34.705045+00:00: user-triggered constructive review COMPLETE;Astra/low authored context-conditioned lowrank geneprofile deformation and NEWsixfile native_context_measure_v001 reference;Sol/ultra verified13distinct constructedPASS=12sameproductionPASS reused+1affectedPASS,no final13suite. Initial13=12PASS1testexceptiontypeERROR retained;source6 unchangedacrossruns. Forward/mass/fullG/context-subset/patientmask/independentgrad/oldQ/finitelearning/publicfit-safe reload/newH verified. Knownlaw dynamicK1MSE1.978e-11,fixedK1/localK1=36,fixedK2=2.216e-10,contextdirect5.569e-12;this demonstrates the conditionaloperation,not superiority or realutility. Sourceclosure7. Initialcodec2staticissues fixed byAstra beforeexecution;originalbytesretained. Complete dense Hfeature/geometry reference only;realpatch/WSI/physicalintegration/scientificefficacypending. CurrentprimaryMethods showdynamicgeneconditioning established;innovation is a particular structurednativecount improvement hypothesis,notfirstpriority. No newrealcard/dataweights/CUDA/server;allhelpersSTOPPED. Samehub/repo/PLAN,root26/app16/cadencesunchanged;finalmainlineuser-owned.
+
+Current authority:PLAN13.40/STATE;modelpolicy D328 Astra-low construction/code,Sol-ultra verification. Sourceintake knowledge/research_hub_20261016/innovation_reassessment_20261023/source_intake_v001.json. No actualcompaction event was observed in this round and no appchat created.
+
+Earlier records below are historical.
+
+# D328 / User-triggered constructive reassessment
+
+D328 / 2026-10-23T09:31:11.660021+00:00: direct user requests another plan/innovation/validation reconciliation. NEW explicit routing: gpt-6-astra/low for brainstorming, algorithm/model/paradigm innovation AND code; gpt-6.1-sol/ultra for verification. This supersedes olderastra/ultra androutinecoding routing for these scopes; rootcoordination/continuation and other requirements unchanged. Construct promising complete operations first, then test/repair concrete issues; procedural or speculative boundaries do not veto generation. Same H&E-to-native expression goal, preserved original evidence and user-owned finalmainline; frozenruns remainfrozen,serverOFFLINE. This is a user-triggered review, NOT a compaction/appcreation event or inferred cadence trigger.
+
+Scopes: coordination/research_hub_20261016/thread_registry.json#hub027_reassessment_D328. Same hub/repo, no new chat/compaction.
+
+Earlier records below are historical.
+
 # D326-D327 / Actual child complete, supervisor failure preserved, NEW monitor correction
 
 D326 / 2026-10-22T07:15:58.793463+00:00: exact ONE resource-only v002 carda71fc403 child COMPLETE1097.156s/exit0,13phase returns,onepublic predictor/ownouter pairedtensor+energyproof1each/dropGC/two-layerload/A1H-only348supports128fullgenes->8subset. Optimizer3attempt3commit/0recordedrollback,axis1/atlas1. alpha0 baselinebranch selected; NO new-H residualsolve and no efficacy/heldRNA/truthcallback. Supervisor rawFAIL/commandexit1/1098.437s because boundchild exited between alive() and children(), raising NoSuchProcess; terminaladmissionfalse, strict overallqualificationNOTPASS. SampledownedtreeRSS2278006784B,independentchildRSS2303447040B,CUDAallocated549312512B/reserved627048448B,disk1879101730B; samplesnottruepeak,opaque/physicaldiskUNKNOWN. Source39/card/v002executors unchanged; all output frozen/no retry. Independent audit51/52 hadone descriptor-versus-scalar checkererror; ROOT actual properinner.state_specs comparisons plusS/W MATCH; immutableaudit andexactprecloseinvocationsnapshot retained. No model/payload replay. No process remains/serverOFFLINE/finalmainlineuser-owned.

@@ -29,7 +29,7 @@ On observing an actual automatic-compaction summary during ongoing work:
 Unknown context percentage or elapsed time is not evidence of actual compaction.
 No heartbeat automation is needed. This user authorization persists across the
 current long-running VirtualST project. Model routing is knowledge/model_policy.json;
-key innovation may use6-astra/ultra, routine continuation uses6.1-sol/ultra only.
+D328 construction/code uses6-astra/low and verification6.1-sol/ultra; routine continuation remains6.1-sol/ultra. See current model policy.
 
 
 ## D181 dedicated hub topology supersession

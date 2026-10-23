@@ -1,11 +1,11 @@
 # VirtualST research plan
 
-Version13.38 / 2026-10-22 / D326 saved child work and strict supervisor failure; D327 monitor repair. D211 whole-project reanchor retained.
+Version13.40 / 2026-10-23 / D330 constructive review and conditional native-measure reference intake. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
 Current hub V027 01a1624d-3b1f-7f30-83d3-05dd476c6f40; predecessorV026 ALLshared/index/Git/server/source activity STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
-Chinese conversation; English project records. Routine gpt-6.1-sol/ultra;
-key innovation only gpt-6-astra/ultra; no fallback/runtime attestation.
+Chinese conversation; English project records. Construction/code gpt-6-astra/low;
+verification/root coordination gpt-6.1-sol/ultra; no fallback/runtime attestation.
 
 ## L0 — Main question and useful outcome
 
@@ -54,6 +54,25 @@ Do not rescue old candidates with more steps/rank/data/caps or rewrite old outco
 Correct a concrete issue in a NEW version and charge all fitting work.
 
 ## L2 — Active D253 algorithm/paradigm rebuild
+
+### D330 current: conditional native-count reference accepted
+
+D330 / 2026-10-23T10:10:34.705045+00:00: user-triggered constructive review COMPLETE;Astra/low authored context-conditioned lowrank geneprofile deformation and NEWsixfile native_context_measure_v001 reference;Sol/ultra verified13distinct constructedPASS=12sameproductionPASS reused+1affectedPASS,no final13suite. Initial13=12PASS1testexceptiontypeERROR retained;source6 unchangedacrossruns. Forward/mass/fullG/context-subset/patientmask/independentgrad/oldQ/finitelearning/publicfit-safe reload/newH verified. Knownlaw dynamicK1MSE1.978e-11,fixedK1/localK1=36,fixedK2=2.216e-10,contextdirect5.569e-12;this demonstrates the conditionaloperation,not superiority or realutility. Sourceclosure7. Initialcodec2staticissues fixed byAstra beforeexecution;originalbytesretained. Complete dense Hfeature/geometry reference only;realpatch/WSI/physicalintegration/scientificefficacypending. CurrentprimaryMethods showdynamicgeneconditioning established;innovation is a particular structurednativecount improvement hypothesis,notfirstpriority. No newrealcard/dataweights/CUDA/server;allhelpersSTOPPED. Samehub/repo/PLAN,root26/app16/cadencesunchanged;finalmainlineuser-owned.
+
+Next: complete the same declared image/native-support interface and bounded full-scene implementation; compare fixedprofile/smallK and wideK, local-only, flexiblecontextual direct and same-forward optimizers under matched information. Only then freeze ONE grouped real comparison with credible primary and original >20minimum/~30target. Preserve alloldoutcomes and actualdata/source/assay limits. No new scientificcard released;no extraordinaryapproval.
+
+Review: knowledge/research_hub_20261016/project_reanchor_hub027_v001.md
+Intake: knowledge/research_hub_20261016/innovation_reassessment_20261023/source_intake_v001.json
+
+Earlier dated labels below are historical.
+
+### D328 current: constructive reassessment and implementation
+
+D328 / 2026-10-23T09:31:11.660021+00:00: direct user requests another plan/innovation/validation reconciliation. NEW explicit routing: gpt-6-astra/low for brainstorming, algorithm/model/paradigm innovation AND code; gpt-6.1-sol/ultra for verification. This supersedes olderastra/ultra androutinecoding routing for these scopes; rootcoordination/continuation and other requirements unchanged. Construct promising complete operations first, then test/repair concrete issues; procedural or speculative boundaries do not veto generation. Same H&E-to-native expression goal, preserved original evidence and user-owned finalmainline; frozenruns remainfrozen,serverOFFLINE. This is a user-triggered review, NOT a compaction/appcreation event or inferred cadence trigger.
+
+Complete current evidence/novel-operation reconciliation, constructive alternatives and a recommended complete mechanism, then NEW disjoint code and Sol verification. Group real validation after mechanism maturation;no real card or scientific invocation released here.
+
+Earlier dated entries below are historical.
 
 ### D326-D327 current: saved resource work, monitor race repaired separately
 

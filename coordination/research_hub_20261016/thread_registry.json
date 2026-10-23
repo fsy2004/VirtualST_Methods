@@ -278,7 +278,7 @@
   "created_utc": "2026-10-16T23:32:04.345168+08:00",
   "user_authority_thread": "01a144e4-c50e-7713-8be6-eea9fd8787db",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "D327_NO_JOB_V002_CHILD_COMPLETE_SUPERVISORFAIL_NEW_MONITOR_SOURCE_ACCEPTED",
+  "coordination_status": "D330_REVIEW_AND_REFERENCE_COMPUTATION_COMPLETE_NO_REAL_CARD",
   "launching_thread": "01a144e4-c50e-7713-8be6-eea9fd8787db",
   "method_worker": {
     "thread_id": "01a14d5b-d9f9-77d1-b009-1565ef7d96b0",
@@ -543,7 +543,7 @@
     "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_FINAL_IDENTITY_ACK",
     "accepted_utc": "2026-10-22T06:39:57.937676+00:00",
     "decision": "D181",
-    "latest_decision": "D327",
+    "latest_decision": "D330",
     "continuation_receipt": "manifests/continuation_20261022_hub_v026.json",
     "predecessor_thread_id": "01a161c3-797e-7403-b26d-43a0760277ec",
     "predecessor_canonical_writes": "ALL_SHARED_INDEX_GIT_SERVER_SOURCE_STOPPED_AFTER_THIS_FINAL_IDENTITY_REGISTRATION",
@@ -680,7 +680,7 @@
   "project_match": "No matching saved project in actual list_projects; local projectless chats",
   "models": {
     "routine": "gpt-6.1-sol/ultra",
-    "critical_reasoning": "gpt-6-astra/ultra",
+    "critical_reasoning": "gpt-6-astra/low",
     "fallback": false,
     "current_original_math_dispatch": {
       "task": "/root/next_original_math",
@@ -694,7 +694,10 @@
       "status": "COMPLETE_STOPPED_ACCEPTED_FOR_IMPLEMENTATION",
       "scope": "knowledge/research_hub_20261016/query_next_construction_v001.md/+json only; no scientificfit",
       "artifact_sha256": "571a584c30785ac110fefbf09878cd8b1c0410a466641284039554541d164a03"
-    }
+    },
+    "scientific_algorithm_model_code": "gpt-6-astra/low",
+    "verification": "gpt-6.1-sol/ultra",
+    "authority": "D328 latest directuser;dated completeddispatches retain historicrequestedmodels"
   },
   "public_crc_large_download_authorized": false,
   "no_new_automation": true,
@@ -4452,6 +4455,72 @@
       "path": "work/research_hub_20261016/hub027_energy_ownfit_saved_audit_root_correction_v002.json",
       "bytes": 1922,
       "sha256": "4c7ce6575ffa73dc2740fa235935be5451c25e1e555ea7b424946047cc888536"
+    }
+  },
+  "hub027_reassessment_D328": {
+    "authority": "Current direct user2026-10-23",
+    "status": "COMPLETE_ROOT_INTAKE_ALLSTOP",
+    "root": "Canonical/plan/policy/Git/integration only",
+    "scopes": [
+      {
+        "task": "/root/astra_reconstruction",
+        "model": "gpt-6-astra/low",
+        "files": [
+          "knowledge/research_hub_20261016/innovation_reassessment_20261023/construction_v001.md",
+          "knowledge/research_hub_20261016/innovation_reassessment_20261023/construction_v001.json"
+        ],
+        "status": "PERMANENT_ALLSTOP"
+      },
+      {
+        "task": "/root/sol_evidence_review",
+        "model": "gpt-6.1-sol/ultra",
+        "files": [
+          "knowledge/research_hub_20261016/innovation_reassessment_20261023/evidence_validation_v001.json"
+        ],
+        "status": "PERMANENT_ALLSTOP"
+      },
+      {
+        "task": "/root/astra_prior_operations",
+        "model": "gpt-6-astra/low",
+        "files": [
+          "knowledge/research_hub_20261016/innovation_reassessment_20261023/original_operations_v001.md",
+          "knowledge/research_hub_20261016/innovation_reassessment_20261023/original_operations_v001.json"
+        ],
+        "status": "PERMANENT_ALLSTOP"
+      }
+    ],
+    "no_new_scientific_card": true,
+    "server": "OFFLINE",
+    "source_slice": {
+      "decision": "D329",
+      "contract": {
+        "path": "coordination/research_hub_20261016/NATIVE_CONTEXT_MEASURE_SOURCE_v001.md",
+        "bytes": 3968,
+        "sha256": "c7884bd80f1b97c4fbeca8a74f37692e337dea3a0c8d356375ce2ddf9add55de"
+      },
+      "constructor": "/root/astra_reconstruction",
+      "requested_model": "gpt-6-astra/low",
+      "verification": "/root/sol_evidence_review gpt-6.1-sol/ultra",
+      "status": "CONSTRUCTED_REFERENCE_INTAKE_ACCEPTED",
+      "source_scope": "src/virtualst/native_context_measure_v001/{__init__,contracts,model,objective,learning,persistence}.py",
+      "science_run": false,
+      "intake": {
+        "path": "knowledge/research_hub_20261016/innovation_reassessment_20261023/source_intake_v001.json",
+        "bytes": 15351,
+        "sha256": "95163355e16e632da939ece541f01daf7a5d07b2a71813bfacb5ab331aba8c91"
+      },
+      "validation": {
+        "path": "work/research_hub_20261016/context_measure_v001/validation_receipt_v001.json",
+        "bytes": 21020,
+        "sha256": "181d01e9905b79509c13c7cd7ef3b4d49880cb60ac06651da0532dba7a9a06d3"
+      }
+    },
+    "manual_review": "knowledge/research_hub_20261016/project_reanchor_hub027_v001.md",
+    "math_verifier": {
+      "task": "/root/sol_math_contracts",
+      "requested_model": "gpt-6.1-sol/ultra",
+      "scope": "ONLY NEW test_gradient_contracts.py and optionalworkmathplan",
+      "status": "PERMANENT_ALLSTOP"
     }
   }
 }

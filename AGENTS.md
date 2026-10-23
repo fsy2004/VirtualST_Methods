@@ -1,3 +1,7 @@
+# D328 / Current model and constructive-work routing
+
+See knowledge/model_policy.json: Astra/low owns scientific brainstorming, algorithm/model/paradigm construction and code; Sol/ultra verifies. Complete promising mechanisms before critique; turn concrete limitations into repairs. This current user instruction supersedes dated routing below. Other scientific/resource/continuation authorizations persist.
+
 # D318 current review boundary
 
 Joint actual-source review COMPLETE root25/app15; next root30/app20. All historical and three new review helpers PERMANENT_ALLSTOP. Current source is accepted native_response_energy_replay_v001; next exact NEW LOCAL resource-only qualifier source/budget freeze, no actual card/job released. knowledge/research_hub_20261016/project_reanchor_hub026_v001.md records classifications and reading limits. Dated rules below retain authority; newest PLAN/STATE/registry govern execution.
@@ -23,7 +27,7 @@ packets; distinguish the effective predictive response operator from identified
 causal biology. Keep native observed counts, H-only deployment and GROUPED real
 validation, with ordinary authorized progress and final mainline user-owned.
 
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a1624d-3b1f-7f30-83d3-05dd476c6f40 under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Mainline/routine delegates use gpt-6.1-sol/ultra; only key innovation/new-direction reasoning uses gpt-6-astra/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; central hub owner01a1624d-3b1f-7f30-83d3-05dd476c6f40 under D181/D184 role succession. Active role/scope authority: coordination/research_hub_20261016/thread_registry.json. Preserve unrelated edits and historical sources. Model routing: knowledge/model_policy.json. Root coordination/continuation uses gpt-6.1-sol/ultra; scientific construction and code use gpt-6-astra/low; verification uses gpt-6.1-sol/ultra. No substitution/fallback; independent root runtime identity unavailable. Chinese conversation; English project records for AI retrieval.
 
 ## Conversation creation review / D246
 

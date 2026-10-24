@@ -6,8 +6,9 @@ Authority: [PLAN](../PLAN.md), [STATE](../STATE.md), [project.json](../knowledge
 |---|---|---|
 | Research and source selection | PLAN, project.json, thread_registry | One goal/plan and nonoverlapping writer scopes -> selected current internal task |
 | H-only native feature boundary | virtualst.stagewise_native_risk.FixedFeatures | Fixed image/context/native recipe, ordered feature and support IDs -> immutable descriptors; real image extraction remains external to the current molecular slice |
-| Current internal spatial estimator | virtualst.molecular_spatial_field | Fmean budgets + whole-scene image scores and fixed/adaptive molecular/native-PC rank1 loadings -> positive allocation and Fgroup-transfer shrinkage; no fieldHutility yet |
-| Separate scene-mean estimator | virtualst.scene_budget | Full-scene image mean/SD and one fitting native-mean target per reported group -> clipped ridge mean budget with held-group shrinkage; not yet coupled to allocation |
+| Current internal molecular operation | virtualst.molecular_exchange_field | Gene-specific image evidence and dynamic/static/identity signed exchange -> positive whole-scene native allocation; three constructed contracts pass, measured utility unknown |
+| Retained rank1 control | virtualst.molecular_spatial_field | Same-rank molecular/native-PC loading -> fixed-budget allocation; F-only learned molecular loses PC, no fieldHutility |
+| Separate scene-mean estimator | virtualst.scene_budget | Full-scene image mean/SD and one fitting native-mean target per reported group -> clipped ridge mean budget with held-group shrinkage; F-only mean prediction checked separately; not coupled to allocation |
 | Measured/native IO | molecular_bank_io, cached_native_io | Explicit raw units/IDs/F-only scales/support masks and sealed score reads |
 | Strong native expression path | molecular_native_measure.fit_measure and direct Model | Fitting counts/masks/groups -> positive H-only native predictor |
 | Molecular reference operation | MolecularBank, regulatory_response_bank | Declared molecular profiles or constructed positive regulator production/decay dynamics -> response observables before native mixtures; actual biological parameters/operator remain a future evidence dependency |

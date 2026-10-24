@@ -310,3 +310,44 @@ alter the running rank-one implementation or prescribe an H run per edit.
 ### Bounded new-source distinction (2026-10-25)
 
 Freshly checked [Tracing causal cascades underlying biological state changes](https://www.nature.com/articles/s41592-026-03273-w): published22October2026, explicitly a Research Briefing, not the primary Methods article. Its main link is Zhang et al., [CauTrigger: deciphering biological system state transitions by hierarchical causal decomposition](https://www.nature.com/articles/s41592-026-03274-9), an Article published the same day. The accessible primary abstract describes a hierarchical latent-variable model with do-calculus and separation of causal/spurious factors; the page exposes data/code availability but gates the Methods behind subscription. Reading depth here is article type, abstract, availability and main-link verification only; no derivation, identification assumptions or code were inspected. It does not presently justify replacing section13's associative signed-exchange operation or labeling its gates causal. A future causal extension would need the actual identification assumptions and suitable regulatory-layer observations; existing response signs plus native prediction loss supply neither. This bounded lead changes source classification, not the selected computation or its execution status.
+
+### Section13 implementation refinement (2026-10-25; not executed)
+
+The independent `src/virtualst/molecular_exchange_field.py` now implements the
+same two-channel operation in its algebraically equivalent G-dimensional signed
+form. Each row constructs its own G-by-G operator; reverse propagation rebuilds
+that row's operator and includes the gate-to-hidden path. No N-by-G-by-G tensors
+are retained. With frozen features of dimension F and hidden width H, working
+memory is O(N(F+H+G)+G^2), excluding input/optimizer state; graph work is
+O(N G^2 K), K=2, in addition to network/gradient work. The explicit positive lift
+is available only for small inspection checks.
+
+To match the existing ordinary free-gene computation, gene evidence has no extra
+gene intercept and W starts at zero (the current adaptive rank-one source uses
+tiny random W and therefore differs). U uses the same seeded initialization as
+the old free-gene arm. Dynamic/static modes have FH+H+HG+4H+1 stored parameters;
+identity stores the same schema but its 4H+1 gate parameters are inactive. Static
+mode uses an all-ones context so its learned edge gate is H-independent; dynamic
+mode uses the actual hidden vector. B starts at zero and gate logit at logit(.1).
+Ridge applies to U,a,W,B, excluding the gate logit; identity excludes B as well.
+Reference descriptor scale uses only supported nonzero positive-budget genes
+within the fold, and unsupported ratios are sanitized to zero. All-zero or
+empty reference graphs are exact identity; zero-budget genes cannot exchange.
+
+The fitted artifact saves ratio/support and reconstructs its deterministic graph
+on reload; no teacher/targets are persisted in prediction state. Separate result
+persistence retains histories and crossfit predictions/baselines/mask plus row,
+group, scene and gene IDs. Three authored constructed checks cover the full
+masked joint derivative, positive-lift equivalence/bounds/identity, and a tiny
+transfer-fit/persistence/full-scene-slicing/stalled contract. Neither these tests
+nor any model execution has been run by the implementation contributor. Ordinary
+free-gene and same-information MLP remain required substantive comparators; the
+latter is not implemented or silently treated as covered by identity exchange.
+
+Pre-execution review repair: pair-strength normalization now uses log-domain
+pair masses and log-summed degrees, preserving the specified graph for extreme
+finite mixed-scale ratios; descriptor scaling touches active genes only.
+Crossfit training evidence additionally saves frozen native targets, enabling
+independent masked raw-risk rescoring without original-input reads. Prediction
+artifacts remain target-free. These contracts are added inside the same three
+authored tests; no tests or models were executed during this repair.

@@ -1,12 +1,33 @@
 {
   "schema": "virtualst.project_components.v1",
   "date": "2026-10-24",
-  "authority": "D371-D381 source-linked measured negatives, predictive rank1 construction and separate scene budget; no field H utility",
+  "authority": "D383 completed F-only rank comparison and constructed signed-exchange source; current scientific utility unknown",
   "active": [
+    {
+      "id": "method:molecular_exchange_field",
+      "path": "src/virtualst/molecular_exchange_field.py",
+      "status": "CURRENT_INTERNAL_CONSTRUCTED_CHECKS_PASS",
+      "purpose": "Gene-specific image evidence with H-conditioned signed molecular exchange inside whole-scene native allocation",
+      "inputs": [
+        "complete identified fixed image-feature scenes",
+        "fitting-only native counts/masks/reported groups",
+        "external dimensionless molecular ratios and reference support"
+      ],
+      "outputs": [
+        "positive expected native count scenes preserving declared means",
+        "prediction-only state and separate training targets/masks/ordered CF arrays"
+      ],
+      "dependencies": [
+        "mod:virtualst.molecular_exchange_field"
+      ],
+      "spec": "knowledge/methods/molecular_grounded_virtualst/math_ai_transfer.md",
+      "manifest": "knowledge/methods/molecular_grounded_virtualst/construction.json",
+      "scientific_gain": "UNMEASURED; internal candidate, final mainline user-owned"
+    },
     {
       "id": "method:molecular_spatial_field",
       "path": "src/virtualst/molecular_spatial_field.py",
-      "status": "CURRENT_INTERNAL_MATH_AND_F_RUNTIME_H_UTILITY_UNMEASURED",
+      "status": "RETAINED_F_ONLY_CONTROL_LEARNED_MOLECULAR_LOSES_PC",
       "purpose": "Whole-scene positive allocation with fixed group-mean budgets; fixed/adaptive unit-L2 rank1 molecular or native-PC loading and group-cross-fitted spatial shrinkage",
       "inputs": [
         "complete identified H feature scenes",
@@ -26,7 +47,7 @@
       ],
       "spec": "knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md",
       "manifest": "knowledge/methods/molecular_grounded_virtualst/construction.json",
-      "scientific_gain": "No H utility established; freegene stronger in F-only comparison"
+      "scientific_gain": "Adaptive F-only before-transfer MSE5.17334 loses same-rank PC5.12338; no fieldHutility"
     },
     {
       "id": "method:molecular_native_measure",
@@ -1799,7 +1820,7 @@
     {
       "id": "mod:virtualst.scene_budget",
       "path": "src/virtualst/scene_budget.py",
-      "status": "INTERNAL_CONSTRUCTED_CHECKS_PASS_REAL_F_NOT_YET_EXECUTED",
+      "status": "F_ONLY_COMPLETE_SEPARATE_MEAN_OPERATION",
       "purpose": "Image-only full-scene gene-mean budget estimator with equal-group supervision and held-group shrinkage",
       "interfaces": [
         "BudgetConfig",
@@ -1821,15 +1842,54 @@
         "mod:virtualst.stagewise_native_risk"
       ],
       "contract": "knowledge/methods/molecular_grounded_virtualst/math_ai_transfer.md",
-      "evidence": "work/research_hub_20261016/molecular_native_measure/predictable_structure_tests_attempt01.json",
+      "evidence": "knowledge/methods/molecular_grounded_virtualst/construction.json",
       "tests": [
         "tests/molecular_native_measure/test_predictable_structure.py"
       ],
       "source_lifecycle": "CURRENT_SCOPED_RESEARCH_SOURCE",
       "selection": "SEPARATE_OPERATION_NOT_COUPLED_TO_ALLOCATION",
-      "scientific_evidence": "Two constructed budget boundary checks PASS within five-test batch; measured-transfer gain unknown",
+      "scientific_evidence": "Adaptive group candidateMSE1.15462 vsbaseline1.15712; eta-selectedrisk notindependent assessment; no allocationcoupling",
       "source_files": 1,
       "source_bytes": 9378
+    },
+    {
+      "id": "mod:virtualst.molecular_exchange_field",
+      "path": "src/virtualst/molecular_exchange_field.py",
+      "status": "CURRENT_INTERNAL_CONSTRUCTED_CHECKS_PASS",
+      "purpose": "Gene-specific image evidence with H-conditioned signed molecular exchange inside whole-scene native allocation",
+      "interfaces": [
+        "ExchangeGraph",
+        "build_graph",
+        "exchange_scores",
+        "exchange_objective_gradient",
+        "MolecularExchangeField",
+        "fit_exchange_field",
+        "fit_transfer_exchange_field",
+        "save_exchange_result"
+      ],
+      "inputs": [
+        "complete identified fixed image-feature scenes",
+        "fitting-only native counts/masks/reported groups",
+        "external dimensionless molecular ratios and reference support"
+      ],
+      "outputs": [
+        "positive expected native count scenes preserving declared means",
+        "prediction-only state and separate training targets/masks/ordered CF arrays"
+      ],
+      "dependencies": [
+        "mod:virtualst.molecular_spatial_field",
+        "mod:virtualst.stagewise_native_risk"
+      ],
+      "contract": "knowledge/methods/molecular_grounded_virtualst/math_ai_transfer.md",
+      "evidence": "knowledge/methods/molecular_grounded_virtualst/construction.json",
+      "tests": [
+        "tests/molecular_native_measure/test_molecular_exchange.py"
+      ],
+      "source_lifecycle": "CURRENT_SCOPED_RESEARCH_SOURCE",
+      "selection": "INTERNAL_CONSTRUCTION_NOT_FINAL_MAINLINE",
+      "scientific_evidence": "Three constructed contracts PASS0.409s; no measured exchange utility",
+      "source_files": 1,
+      "source_bytes": 15468
     }
   ],
   "parse_errors": [],

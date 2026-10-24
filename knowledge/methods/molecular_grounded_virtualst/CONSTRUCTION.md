@@ -1,5 +1,7 @@
 # Mean-budget molecular spatial fields for native VirtualST
 
+Current D383 implementation frontier: molecular_exchange_field.py and [math_ai_transfer section13](math_ai_transfer.md#13-d381-next-operation-image-conditioned-signed-molecular-exchange-2026-10-25). This document retains the rank-one construction and its source-linked history; current manifest/project pointers govern execution.
+
 Current constructive frontier,2026-10-24. The first measured molecular-program
 transfer into H learning failed against the constant fitting-group gene mean.
 The operation preserves a lawful expected native-count budget for each gene

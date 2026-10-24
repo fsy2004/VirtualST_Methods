@@ -7,7 +7,7 @@ Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. One PLAN and active implementa
 - At real continuation read full mandate/current PLAN, then current principles, STATE and relevant original evidence. PROJECT_MAP/components support targeted retrieval.
 - Scientific brainstorm, failure mechanisms, algorithm/model design and code: **gpt-6-astra/low**. Verification/root coordination:6.1-sol/ultra. Delegation fork none; no fallback/substitution or hidden-runtime assertion.
 - Complete a useful changed operation before concentrated real validation. Improving known methods is eligible innovation. Keep fitting/deployment inputs, native counts/masks, patient/source units, finite work and all outcomes explicit.
-- Constructed contracts and finite certificates prove their tested scope. Utility/confirmation/causal/publication claims need corresponding evidence. Current frontier: `knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md`; implemented stagewise_native_risk remains a reusable baseline. Use PLAN14.4 and actual outcomes for the next lean operation.
+- Constructed contracts and finite certificates prove their tested scope. Utility/confirmation/causal/publication claims need corresponding evidence. Current frontier: `knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md`; implemented stagewise_native_risk remains a reusable baseline. Use PLAN14.6 and actual outcomes for the next lean operation.
 - User owns final mainline/material resources. Ordinary authorized work proceeds. Server OFFLINE; demonstrate concrete need before server connection/task.
 
 ## Lean records and versions — D363

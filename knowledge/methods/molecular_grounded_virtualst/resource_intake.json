@@ -1,0 +1,95 @@
+{
+  "schema": "virtualst.molecular_resource_intake.v1",
+  "checked_date": "2026-10-24",
+  "status": "routes_only_ALLSTOP",
+  "purpose": "Small measured molecular banks to test response sensitivity; no acquisition or scientific execution authorized by this record.",
+  "local_evidence": {
+    "scope": "Searched manifests/ and knowledge/ JSON/Markdown for GSE96583|GSE133344|NormanWeissman|Kang18; no matching resource records. Read native_response_optimization_v001/local_resource_intake_v001.json: existing H-only B1 profile, not a molecular perturbation bank.",
+    "availability": "UNKNOWN outside inspected indexes; absence of indexed match is not absence on disk",
+    "frontier": "CONSTRUCTION.md reviewed; R8 nonlinear approximately matched linear and R11 response-sensitivity benefits are constructed evidence only."
+  },
+  "resources": [
+    {
+      "resourceID": "geo:GSE96583:batch2",
+      "role": "First donor-aware measured control/response bank; preferable first biological sensitivity question if PBMC context is acceptable.",
+      "species": "Homo sapiens",
+      "tissue_celltype": "Peripheral blood PBMC mixture; SLE donor samples in source experiment, not breast tissue",
+      "assay_units": "10x droplet scRNA-seq gene-by-cell counts; original batch2 matrices; downstream normalized B0/Bp must declare common mass. No H&E or native spatial captured-count calibration.",
+      "control_perturbation_GRN": "Batch2 samples 2.1/2.2 untreated versus 6-hour IFN-beta stimulation. No measured GRN coefficients or exact Jacobian.",
+      "source": {
+        "accession": "GSE96583",
+        "version": "GEO last update 2019-05-15, metadata inspected 2026-10-24",
+        "metadata": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96583&targ=self&form=text&view=full",
+        "locations": [
+          "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM2560248",
+          "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM2560249"
+        ],
+        "extraction_files": "GSM2560248_2.1.mtx.gz and GSM2560249_2.2.mtx.gz with GSE96583_batch2.genes.tsv.gz and GSE96583_batch2.total.tsne.df.tsv.gz; filenames corroborated by upstream muscData preparation script, individual file availability not freshly verified",
+        "script": "https://github.com/HelenaLC/muscData/blob/master/inst/scripts/make-data_Kang18.R"
+      },
+      "size_bytes": null,
+      "license_access": {
+        "access": "GEO series public; metadata read without authentication",
+        "license": "UNKNOWN: explicit dataset reuse license not found in inspected series metadata"
+      },
+      "smallest_useful_extraction": "One annotated lineage, both conditions, retain donor IDs and all available donors; small predeclared shared gene panel. Construct donor-level reference profiles before mixture simulation; donor split for evaluation.",
+      "operation": "Fit a small molecular baseline-to-response regression from matched donor/lineage distributions, derive model J in declared normalized coordinates, and compare full versus diagonal sensitivity at fixed H learner; this molecular source alone cannot test H benefit.",
+      "tiny_discriminating_question": "Does a full response-sensitivity metric improve held-donor IFN response reconstruction over its diagonal using an otherwise identical molecular predictor?",
+      "compatibility_mismatch": "Supports measured state-dependent response scenarios. Unpaired cells require distribution/group pairing, not fictitious before-after cell pairs. Blood/IFN is a context transfer test only; H&E-to-native counts still needs separate paired tissue evidence. No causal patient-specific response claim.",
+      "existinglocalstatus": "UNKNOWN; no matching entries in scoped local indexes",
+      "remainingneededinfo": [
+        "Exact donor/condition/celltype annotation schema and quality flags",
+        "Verify count matrix row/column identity and individual file bytes before any acquisition",
+        "Explicit reuse terms if needed for redistribution",
+        "Tissue relevance to selected VirtualST target and count-to-bank scaling"
+      ]
+    },
+    {
+      "resourceID": "scperturb:NormanWeissman2019:zenodo13350497",
+      "role": "Measured genetic response bank for nonlinear-versus-matched-linear operator discrimination",
+      "species": "Homo sapiens",
+      "tissue_celltype": "K562 chronic myelogenous leukemia cell line (GSM3906020 metadata)",
+      "assay_units": "Original GEO UMI-collapsed cellranger gene-barcode counts. Harmonized H5AD layer/X placement and normalization require inspection; do not assume its X is counts.",
+      "control_perturbation_GRN": "Pooled CRISPR activation/overexpression of genes alone and in combinations; guide identity table supplied. Exact control labels pending file inspection. Perturbation effects, not a signed GRN/Jacobian ground truth.",
+      "source": {
+        "accession": "GSE133344",
+        "geo_version": "last update 2020-04-23",
+        "geo": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133344",
+        "sample_metadata": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3906020&targ=self&form=text&view=full",
+        "official_harmonization_paper": "https://www.nature.com/articles/s41592-023-02144-y",
+        "pinned_record": "https://zenodo.org/records/13350497",
+        "version": "1.4",
+        "metadata_API": "https://zenodo.org/api/records/13350497",
+        "file": "NormanWeissman2019_filtered.h5ad",
+        "location": "https://zenodo.org/api/records/13350497/files/NormanWeissman2019_filtered.h5ad/content",
+        "checksum": "md5:c870e6967d91c017d9da827bab183cd6"
+      },
+      "size_bytes": 698680199,
+      "license_access": {
+        "access": "open",
+        "license": "CC-BY-4.0",
+        "evidence": "Zenodo API record13350497 metadata.access_right=open and metadata.license.id=cc-by-4.0; applies to harmonized record, not inferred for every upstream artifact"
+      },
+      "smallest_useful_extraction": "A control plus two single perturbations and their observed double, restricted shared genes; labels and adequate guide/replicate coverage must be verified first. Extract from one harmonized file; no official remote row-subset endpoint verified, so small analytical subset does not imply small transfer.",
+      "operation": "Build measured B0/Bp and fit same-training-mixture linear/nonlinear response operators; compare held perturbation/guide response before allowing learned J to weight H risk.",
+      "tiny_discriminating_question": "For one measured combinatorial response, does nonlinear closure predict held response better than the matched linear operator at identical training mixtures?",
+      "compatibility_mismatch": "Real intervention labels address the synthetic-supplier gap. A cell-line population lacks tissue H&E, patient units and spatial count calibration; guide-split results are cell-line mechanism evidence only. Finite perturbations constrain responses, not exact infinitesimal J; model-derived derivatives need held-response validation.",
+      "existinglocalstatus": "UNKNOWN; no matching entries in scoped local indexes",
+      "remainingneededinfo": [
+        "H5AD count layer, gene IDs, control labels and guide/replicate schema",
+        "Exact small combination chosen from actual labels",
+        "Transfer/acquisition authorization: file is approximately699MB, not a tiny download",
+        "Independent response split and native-count coordinate transform"
+      ]
+    }
+  ],
+  "decision": "Two concrete routes suffice. Do not download either now. Kang offers donor-aware biological response; Norman offers genetic-combination nonlinearity. Neither alone validates H&E response maps. No further survey or model shopping.",
+  "actions": {
+    "dataset_payload_downloads": 0,
+    "model_downloads": 0,
+    "paper_payload_downloads": 0,
+    "installs": 0,
+    "server_connections": 0,
+    "science_runs": 0
+  }
+}

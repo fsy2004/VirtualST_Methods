@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version14.4 / D365-D368 /2026-10-24. One repo and H&E-to-native-expression goal. Scientific thinking/code: Astra/low; coordination/verification:6.1-sol/ultra. No fallback/runtime attestation.
+Version14.6 / D365-D370 /2026-10-24. One repo and H&E-to-native-expression goal. Scientific thinking/code: Astra/low; coordination/verification:6.1-sol/ultra. No fallback/runtime attestation.
 
 ## L0 — Useful outcome
 
@@ -25,8 +25,9 @@ D368 current candidate: weighted joint basal/response quantization plus H-condit
 3. DONE D367: original molecular and conditional-observable source transfer, R0-R4 internal revisions, lean molecular_native_measure implementation (04bb1a5), and one coherent response-metric alternative. Source/reading limits live in the construction record.
 4. DONE: single two-fit known-law discriminator,1.976s. Native MSE25.9394% worse than direct; response MSE13.9121% better than direct+same-known-operator. Exact nonlinear/affine and alias witnesses retained. Independent saved arithmetic checked; real utility UNKNOWN, compression untested.
 5. DONE D368: weighted joint quantization and frozen direct-plus-molecular residual bridge; one12→K3,4fit×250step test in2.118s. Native shared-direct output unchanged; response MSE10.1438% below direct+operator and15.1717% below weighted-basal bridge. Oracle native distortion worsened115.8425%, learned response remains7.1953×oracle. Saved arithmetic independently checked; these are one known-law result, not real utility.
-6. NEXT internal operation: response dictionary optimized through codes recoverable from basal observables, with fixed K and frozen direct branch. Separate representation recoverability from H prediction; complete objective/solver/query before one decisive check. Keep the response-metric alternative available; no seed/cap rescue.
-7. Prepare a small real panel-transfer/response-relevant comparison when a mature useful mechanism and legitimate molecular bank are available. Broader validation follows evidence; preserve endpoints/data-use history and human ownership of final mainline/material resources.
+6. DONE/ITERATING: R8 native-mixture-trained recoverable scenario operator and R9 finite regulator production/decay supplier implemented at cede50b. One3fit/750step/1.333s check nearly ties a strong matched linear map; H prediction error dominates. DONE R11: frozen response-sensitivity metric changes actual H-native training. One1.607s,1000-update matched continuation test: full versus identity native/response6.4222%/45.5209% lower, versus diagonal7.4286%/13.7077% lower. Saved model/matrix/arithmetic checks passed; one adaptive construction only.
+7. DONE D369 full-project organization:15area routes/46source nodes, current knowledge/architecture/context entrypoints, protected data/recovery and decisive failure links reconciled; eight small navigation/index regressions PASS. All807reading rows byte-identical. Current method prose29271B with older full versions in Git. Existing component/index schema and stable IDs retained; no data/source relocation.
+8. NEXT: inspect measured molecular-source unit/control/gene schema and prepare a captured-native observation bridge for one small feasibility question. resource_intake.json records Kang IFN (bytes/terms unknown) and Norman genetic perturbations (698680199B,official CC-BY4.0); no payload acquired. Define tissue/assay relevance before a paired H test. Continue complete mechanistic alternatives when data exposes a responsible limitation; broader validation follows useful evidence and material resources/mainline remain user-owned.
 
 ## Resources and continuity
 

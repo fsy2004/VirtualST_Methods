@@ -8,7 +8,9 @@ Current facts: STATE/PLAN/project.json. Detailed pre-reset local notes are archi
 - Capture failed trials, gradient/work/phase and last accepted state before raising. Missing diagnostics remain UNKNOWN. A valid stalled predictor is distinct from meaningful learning gain.
 - Preserve negative outcomes, required prediction/truth and source versions; avoid full source/pinset/foundation copies per event. Git IDs and indexed byte recovery supply provenance.
 - Data/weights/licenses/current converted inputs are protected, including raw sources under work/. Verified duplicates go to Recycle Bin only; never empty it by routine cleanup.
-- Current method: knowledge/methods/stagewise_native_risk/METHOD.md. Scientific thought/code uses requested Astra/low minimum; verification/root coordination Sol/ultra. No hidden runtime claim or automatic fallback.
+- Current method and next operation resolve through knowledge/project.json and the sole PLAN. Molecular construction is under knowledge/methods/molecular_grounded_virtualst/; stagewise_native_risk is a reusable baseline. Scientific thought/code uses requested Astra/low minimum; verification/root coordination Sol/ultra. Requested settings are configuration, not hidden-runtime telemetry.
 - Read current compact mandate/plan at a real continuation and retrieve only relevant history. Do not restart old queues or manufacture a compaction event.
 
 Legacy API reuse: use canonical virtualst imports to avoid duplicate class identities; inspect the actual call contract. HOnlySession expects a case-ID mapping, and ImageBank.case_identity returns a string. Construct System before ImageEngine.prepare releases the foundation. A forward-only resource result is not a full-fit budget or efficacy result.
+
+- Navigation lessons from D369: distinguish source lifecycle, scientific evidence and current selection; a mixed package container cannot freeze its active children. Read old registries as dated snapshots. Resolve active spec/manifest dynamically, preserve manual index rows and finish metadata validation before authoritative index writes.

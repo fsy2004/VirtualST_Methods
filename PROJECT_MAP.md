@@ -6,7 +6,7 @@
 |---|---|---|
 | `USER_RESEARCH_PROMPT.md`, `protocols/RESEARCH_PRINCIPLES_20261014.md` | Full mandate and direct-user principles | Authority |
 | `PLAN.md`, `STATE.md`, `HANDOFF_N3.md` | One plan, actual state and continuation | Active, compact |
-| `knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md` | Molecular observable measure, primary source transfer and current next operation | Weighted compression/bridge; known-law response signal, native tradeoff retained; no real utility result |
+| `knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md` | Molecular supplier, native-mixture scenario and response-sensitivity H learning | Current matched H-learning signal; prior losses retained; real utility UNKNOWN |
 | `knowledge/methods/stagewise_native_risk/METHOD.md` | Complete finite learner and implementation frontier | Fixed-descriptor baseline,14 constructed tests |
 | `knowledge/research_hub_20261016/project_reset_20261024/failure_reassessment_v001.md` | Nine-lineage evidence; causes versus hypotheses | Current reassessment |
 | `src/`, `tests/` | Earlier implementations/contracts | Frozen references unless selected in PLAN; versions in Git |

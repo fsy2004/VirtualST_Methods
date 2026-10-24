@@ -2,14 +2,14 @@
   "schema": "virtualst.molecular_construction.v1",
   "date": "2026-10-24",
   "method_id": "molecular_native_measure",
-  "status": "RESPONSE_SUSCEPTIBILITY_H_LEARNING_SOURCE_READY",
+  "status": "CONSTRUCTED_MOLECULAR_SENSITIVITY_H_LEARNING_SIGNAL_REAL_UTILITY_UNKNOWN",
   "scientific_efficacy": "UNKNOWN",
   "response_causality": "NOT_ESTABLISHED",
   "real_data_execution": false,
   "foundation_weights_loaded": false,
   "current_operation": "Frozen H-anchor molecular Jacobian pullback shapes native H regression; full/diagonal/identity same-start continuation",
-  "equation": "h_p(H,g)=sum_k softplus(MLP_theta(H))_k B_p[k,g]",
-  "basal_training": "observed-only equal-group raw native risk plus one ridge penalty; finite Adam; actual raw-risk checkpoint selection",
+  "equation": "M(H)=I+kappa*J(H)J(H)^T/s; minimize observed native e^T M e/(2 D N_d) with fixed H-only anchor and molecular operator",
+  "basal_training": "Observed-only H-native quadratic under frozen SPD molecular response metric; same-anchor full gradients/Adam; scheduled own-metric checkpoint selection, raw native risk separately reported",
   "molecular_bank": "explicit positive fixed-scale B_p=E_ref[D(T_p(S))|state k]; actual foundation/operator provenance required before real use",
   "changed_operation": [
     "nonlinear molecular response before mixture expectation",
@@ -42,8 +42,8 @@
   ],
   "alternative": "response-observable output metric for native image representation learning",
   "prototype": "src/virtualst/molecular_native_measure.py",
-  "discriminator": "tests/molecular_native_measure/run_discriminator.py",
-  "small_test": "two 250-step fits on24 native supports;17 unseen H supports; nonlinear response versus same-amplitude mean-latent plug-in and same-sized direct-plus-known-operator; affine control and basal-alias losing regime",
+  "discriminator": "tests/molecular_native_measure/run_metric_discriminator.py",
+  "small_test": "one reference linear solve with zero Adam updates;250anchor+3same-start250continuations; identity/diagonal/full;1000totalAdam",
   "compression_status": "single frozen fixed-K known-law discriminator executed; real utility UNKNOWN",
   "peer_integration": "math_ai_transfer.md: conditional observable expectation, basal alias, direct-plus-known-operator control, future image-predictable basis and scene/local alternatives",
   "run": {
@@ -66,14 +66,14 @@
     ]
   },
   "interpretation": "Known-law aggregation signal; native head loses to direct; small response advantage over strong direct-plus-operator; no real molecular foundation or causal efficacy evidence",
-  "next": "Root commits frozen R11 source and one distinct small H-learning discriminator; source/run history unchanged",
-  "source_trace": "CONSTRUCTION.md#source-trace-and-reading-limits",
-  "decision": "D368",
+  "next": "Prepare a legitimate measured molecular response basis, gene units and captured-native observation bridge for one narrow feasibility question; retain full/diagonal/identity controls. Final mainline/material resources remain user-owned.",
+  "source_trace": "knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md",
+  "decision": "D370",
   "independent_check": {
-    "scope": "saved arithmetic only; zero refits/suite reruns",
-    "report": "work/research_hub_20261016/molecular_native_measure/independent_result_check.json",
-    "sha256": "b06c272d6de342926ffd3f5f7a56f4666022e123fef53ef2f680b35874c7ab65",
-    "status": "PASS_SAVED_ARITHMETIC_ONLY"
+    "report": "work/research_hub_20261016/molecular_native_measure/metric_independent_check.json",
+    "sha256": "b48b31769ff6eb73b5034539a8c0013045862adbb8347db08c92a0b2a1031c62",
+    "status": "PASS_NARROW_SAVED_ARITHMETIC_AND_PREDICTION_REPLAY",
+    "scope": "52 saved arithmetic/matrix checks and saved model replay; zero refits or suite repeats"
   },
   "current_iteration": {
     "objective": "sum rho_j weighted standardized basal and response quantization error at fixed K",
@@ -308,11 +308,81 @@
     ]
   },
   "sensitivity_discriminator": {
-    "status": "PREDECLARED_NOT_EXECUTED",
+    "status": "EXECUTED_ONCE",
     "path": "tests/molecular_native_measure/run_metric_discriminator.py",
     "h_fits": 4,
     "steps_each": 250,
     "operator_updates": 0,
     "seed": 17
-  }
+  },
+  "sensitivity_run": {
+    "source_commit": "9f98fc0ca515cdb47be695ddc4b4d7c43e98eb74",
+    "path": "work/research_hub_20261016/molecular_native_measure/metric_discriminator/run01",
+    "exit_code": 0,
+    "wall_seconds": 1.6068598,
+    "predeclared": {
+      "reference_rows": 64,
+      "reference_operator_adam_steps": 0,
+      "h_train_rows": 32,
+      "h_new_rows": 23,
+      "anchor_steps": 250,
+      "continuation_arms": 3,
+      "steps_each": 250,
+      "total_adam_updates": 1000,
+      "hidden": 8,
+      "seed": 17,
+      "kappa": 1.0,
+      "metric_scale": 67.10346587370884,
+      "metric": "I+JJ^T / mean_trace(JJ^T)/G; evaluated at frozen H-only anchor; reference operator is linear",
+      "optimizer": "Adam moments restart equally for all continuations; baseline params/scalers shared",
+      "selection": "Each arm minimum scheduled training metric risk; no held target selection"
+    },
+    "reference_true_basal_mse": 1.6868354996074029e-06,
+    "arms": {
+      "identity": {
+        "native_mse": 1.5361881020401613e-05,
+        "response_mse": 0.0013158467796221117,
+        "raw_negative_entries": 0,
+        "start_native_raw_risk": 8.580787232942823e-05
+      },
+      "diagonal": {
+        "native_mse": 1.5528896456001836e-05,
+        "response_mse": 0.0008307367869031908,
+        "raw_negative_entries": 0,
+        "start_native_raw_risk": 8.580787232942823e-05
+      },
+      "full_molecular": {
+        "native_mse": 1.4375315135421312e-05,
+        "response_mse": 0.0007168617067146061,
+        "raw_negative_entries": 0,
+        "start_native_raw_risk": 8.580787232942823e-05
+      }
+    }
+  },
+  "current_interpretation": "Full molecular metric improves finite held native and response error beyond equal-work identity and strong diagonal in one constructed law. Not extra continuation versus anchor alone. R8 negligible matched-linear gain and R9 pooled-reanchor caveat retained; real molecular utility unknown.",
+  "historical_full_constructions": {
+    "pre_recoverability": "078bc4b705b9514dfb820a25b5d017082f50ef7e",
+    "recoverable": "cede50b3998187cfc09825084ff8b8a4689a0ff8",
+    "sensitivity_full_history": "9f98fc0ca515cdb47be695ddc4b4d7c43e98eb74"
+  },
+  "current_document": {
+    "path": "CONSTRUCTION.md",
+    "purpose": "Single concise current regulator supplier, native-mixture scenario and H-sensitivity learner; earlier full constructions preserved in Git",
+    "bytes": 29271
+  },
+  "initial_measure_equation": "h_p(H,g)=sum_k softplus(MLP_theta(H))_k B_p[k,g]",
+  "initial_discriminator": "tests/molecular_native_measure/run_discriminator.py",
+  "initial_small_test": "two 250-step fits on24 native supports;17 unseen H supports; nonlinear response versus same-amplitude mean-latent plug-in and same-sized direct-plus-known-operator; affine control and basal-alias losing regime",
+  "initial_independent_check": {
+    "scope": "saved arithmetic only; zero refits/suite reruns",
+    "report": "work/research_hub_20261016/molecular_native_measure/independent_result_check.json",
+    "sha256": "b06c272d6de342926ffd3f5f7a56f4666022e123fef53ef2f680b35874c7ab65",
+    "status": "PASS_SAVED_ARITHMETIC_ONLY"
+  },
+  "current_run": {
+    "record_pointer": "/sensitivity_run",
+    "source_commit": "9f98fc0ca515cdb47be695ddc4b4d7c43e98eb74",
+    "path": "work/research_hub_20261016/molecular_native_measure/metric_discriminator/run01"
+  },
+  "resource_intake": "knowledge/methods/molecular_grounded_virtualst/resource_intake.json"
 }

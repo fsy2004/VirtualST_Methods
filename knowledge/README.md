@@ -1,32 +1,29 @@
-# Canonical knowledge entry
+# Current knowledge entry
 
-This is the current English retrieval overlay for the entire VirtualST project. Source records stay at their original paths. Begin with `project.json`, then retrieve by stable direction/evidence/material ID. A path or hash establishes identity, not that a paper was fully read or a result scientifically validated.
+Start with [project.json](project.json), [the sole plan](../PLAN.md) and [STATE](../STATE.md). Current method selection, ownership and next work live there. This page routes retrieval; source records and historical paths retain their identities.
 
-## Read order
+| Need | Read | Meaning |
+|---|---|---|
+| Mandate or user steering | [USER_RESEARCH_PROMPT](../USER_RESEARCH_PROMPT.md), [principles](../protocols/RESEARCH_PRINCIPLES_20261014.md) | Scope, resources and constructive scientific priorities |
+| Active mechanism | current_recommendation.spec/manifest in project.json | Full equations, source, executed/unknown states and current next operation |
+| Molecular construction | [CONSTRUCTION](methods/molecular_grounded_virtualst/CONSTRUCTION.md), [manifest](methods/molecular_grounded_virtualst/construction.json) | Current candidate; original molecular/math sources and separate known-law outcomes |
+| Reusable finite learner | [stagewise implementation](methods/stagewise_native_risk/implementation.json) | Constructed software baseline and exact evidence limits |
+| Module, area or dependency | [project_components](project_components.json), [PROJECT_MAP](../PROJECT_MAP.md) | Stable IDs, mixed/active/frozen status, inputs/outputs and evidence routes |
+| A consequential decision | [decision_index](decision_index.jsonl) -> exact source section | Manual and historical locators preserved; current decisions supersede dated queues |
+| What was actually read | [reading_index](reading_index.jsonl) -> original source/depth | Title groups and manual provenance; counts are lookup rows, not independent studies |
+| Failure or prior comparator | [failure map](research_hub_20261016/project_reset_20261024/failure_reassessment_v001.md) | Distinguishes utility negatives, computational contracts, throughput failure and unknown causes |
+| Data, execution or recovery | Original manifests/protocols and [storage catalogue](../manifests/artifact_storage_catalogue.jsonl) | Assay/source identity, immutable runs, retained bytes and restore dependencies |
 
-0. Current D152 entry: `direction_discovery_20261012.md/.json`, its three primary-source packages, `asset_reuse_20261012.json/.md`, `../manifests/asset_cleanup_20261012.json`, independent critique and root resolutions. D149/D150 source-bound recommendation remains historical, not the current mainline choice.
-1. `../USER_RESEARCH_PROMPT.md` and the entire `../PLAN.md` recover the mandate and current phase.
-2. `project.json` specifies authority, owner, registries, historical scope and release boundaries.
-3. `directions.jsonl` reconciles 59 historical A/N/B/C/M/other navigation records plus four proposed reformulations; `history_audit.md` explains consequential counterexamples and coverage.
-4. `evidence.jsonl` binds selected decisive outcomes to source fields and hashes. Follow each record to its canonical source. `data.jsonl` separates source identity, roles, assay/support, rights and overlap limitations.
-5. `materials.jsonl` locates every versioned/pending source with path, size, hash and coarse role, plus ignored asset groups. `repository_audit.json` contains complete inventory counts, large assets, dependencies and language/entry drift.
-6. `../literature/paradigm_reset_20261012/` contains fresh CS/VirtualST/root primary-source records, actual search logs and synthesis. Prior studies and reading registries remain canonical historical inputs.
-7. `recommendation.json` and `recommendation.md` define the proposed direction/targets, alternatives and decisive tests. User selection and resources remain explicit dependencies; proposals are not results.
+## Bounded queries
 
-## Retrieval contracts
+From the sole repository, `python tools/project_context.py` returns current pointers; active spec/manifest come from project.json. `--component ID` returns one named component/area; `--decision Dxxx` retrieves its original section. `--refresh-decisions` merges decision locators after actual decision edits and retains manual/history rows.
 
-Material IDs `MAT-<path hash>` identify paths, not immutable versions; `sha256` identifies bytes. `LOCAL-<root>` denotes excluded local asset groups; its untracked full per-file inventory is retained in `../work/paradigm_reset_20261012/all_materials.jsonl`. Ignored files are inventoried by metadata without decoding scientific arrays or rehashing all large payloads. Existing source manifests retain their original large-file pins.
+The reading-index builder preserves ungenerated/manual rows and accepts an explicit `--date YYYY-MM-DD`; it reads source metadata and writes prepared index/summary files. Use it when a title-source refresh is needed, after checking current writer scopes. A summary-only metadata correction can preserve the existing index byte-for-byte.
 
-Direction records describe parent hypotheses and variant histories. Do not count each repair as an independent scientific success/failure. Evidence status distinguishes measured adaptive utility failure, computational failure, computational uncertainty, exact alias/absorption, source-only, untested work and retained historical scope. Read the detailed source qualifications before making a claim.
+## Historical snapshots
 
-The historical 18-family ledger is not the full count of project directions. The six original AI-discovery templates fix N3/M1 and a query-independent native field; they remain closed provenance, not reset defaults. Current author/critic questions are in project.json and the CS synthesis. Historical coordination/task registries, old output summaries and frozen protocols may contain obsolete queue/model/owner instructions. They preserve provenance; the active root mandate/rules/plan/state and this overlay govern retrieval and execution.
+The D152 discovery/recommendation, directions.jsonl, evidence.jsonl, data.jsonl, materials.jsonl and repository_audit.json remain dated navigation/evidence snapshots. Their recorded source versions, pending choices and old queues are interpreted in that date's context. Current modules and outcomes are routed through project.json/components.
 
-## Language and preservation
+`tools/project_knowledge.py inventory` and `validate` reconstruct the older20261012 overlay. Inventory walks/hashes its declared repository scope and overwrites snapshot outputs; validate writes a dated validation receipt and uses historical recommendations/baselines. Read those modes for historical reconstruction rather than using them as current generic maintenance.
 
-All current explanatory entry points and new records are English. Original Chinese snapshots and literal source labels, user-selected sidebar names, IDs and frozen byte-bound records retain their exact bytes. Their English mappings are in these registries; translation does not replace authority. No raw source, scientific array, frozen result, code or card was rewritten for this organization.
-
-## Rebuild and verify
-
-Run `python tools/project_knowledge.py inventory` from the repository root to refresh path/size inventory, tracked-source hashes and dependency metadata. Run `python tools/project_knowledge.py validate` after all records exist to check JSON/IDs/local paths and unexpected changes to frozen tracked bytes. These are organization checks, not scientific evaluation. The inventory snapshot excludes its own generated registry/audit and scratch files to avoid recursive self-hashes; Git binds the final files.
-
-No background automation or old scientific queue is active. Read `../protocols/DIRECTION_DISCOVERY_20261012_v001.md` for the completed current discovery; a numerical phase requires a new prospective actual contract and applicable authorization. Both dated20261012 scratch trees are excluded from self-indexing.
+Current explanations are English. Original language, source versions, read-depth qualifications, negative results and raw/weight/license resources remain traceable through original paths and Git. Read [retention](../docs/PROJECT_RETENTION.md) for storage actions.

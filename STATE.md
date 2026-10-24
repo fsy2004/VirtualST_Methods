@@ -1,13 +1,13 @@
-# Current state — D368 /2026-10-24
+# Current state — D370 /2026-10-24
 
-D366 priority continues: original molecular/math-AI construction and internal algorithm iteration; prior art/one finite failure do not veto directions. Small fast decisive checks, broader evidence after meaningful positive signal. PLAN14.4 applies.
+Current priority remains molecular-mechanism/math-AI algorithm construction, sustained internal iteration and small decisive checks. Prior art/one finite failure do not veto useful improvement. PLAN14.6 applies; final mainline/resources remain user-owned.
 
-Current source304ee8a: weighted joint basal-response quantization and frozen direct native-expression bridge, separately count-supervised H amplitude model. One predeclared12states→K3 known-law test,4fits×250Adam/2.1176s: response MSE0.006102931 versus direct+same operator0.006791887 (10.1438% lower), versus weighted-basal bridge15.1717% lower. Native shared-direct predictions exactly unchanged; no clipping. Independent saved arithmetic/source check PASS, no refits/suite reruns. construction.json holds source/run/negative details.
+R11 source9f98fc0 changes actual H-native training with a frozen molecular susceptibility metric. One same-anchor/equal-work identity/diagonal/full test (1.6069s,1000totalAdam) gives full native/response MSE6.4222%/45.5209% lower than identity and7.4286%/13.7077% lower than diagonal. Saved arithmetic/matrix and native/query replay checked with zero refits/suite repeats. Only adaptive known-law evidence; no real tissue/foundation/causal benefit established. Current concise CONSTRUCTION29271B and construction.json hold equations, source trace and every distinct run.
 
-Tradeoff retained: weighted-joint oracle native error115.8425% higher than basal compression; learned response7.1953×oracle. Remaining dictionary/conditional-mixture/H-learning gap is not attributed solely to optimization. Next: optimize response dictionary through basal-recoverable codes and improve H-code learning, fixed K/frozen direct. Complete the operation before another tiny discriminator. Real-tissue efficacy and causal response UNKNOWN.
+R8 nonlinear nearly tied a strong matched linear map; R9 production/decay demonstration includes pooled reanchoring. D367 native loss/response signal and D368 oracle tradeoff/H-learning gap remain unchanged. D353 real negatives/fixed-wide signal and8adaptive cases/1source/4reported-group donor/pretraining/clinical F-H limits remain in failure map.
 
-All source/test/verification writers stopped. D365 stagewise baseline (e6f787a,14constructed checks) and D367 first two-state result (04bb1a5) remain exact; no repeated unchanged checks. Prior D353 dynamic -20.0871%, fixed-wide +17.2120%,8adaptive cases/1source/4reported groups and donor/pretraining/clinical F-H limits remain unchanged.
+D369 full-project component organization complete:15areas/46source nodes, mixed/active/frozen/source-evidence roles separated, six navigation/generator fixes integrated,8tool regressions PASS0.475s.807reading rows (787generated-ID title+15curated-title+5provenance) remain byte-identical; summary metadata reconciled. No payload scan/move/deletion;23historical inventory errors retained.
 
-Server OFFLINE; no install/download/server, old card or real scientific run. No deletion this round; D363 Recycle Bin recovery retained, never emptied. Root32/app22,next35/25 unchanged.
+Next: a legitimate measured response basis and captured-native observation bridge. resource_intake records Kang IFN and Norman genetic perturbations; Normalization/layers/genes/tissue mapping still need inspection. No dataset/model payload downloaded; server OFFLINE. All scoped writers stopped. Root32/app22,next35/25 unchanged; this was a user-driven review, not compaction/chat creation.
 
-Private synchronization entry: work/research_hub_20261016/private_sync_hub033_D368.json. Actual receipt/Git/API defines completed target; previous c28072f synchronization is verified.
+Private sync authority: work/research_hub_20261016/private_sync_hub033_D369_D370.json plus actual Git/API. Prior078bc4b sync verified.

@@ -11,8 +11,8 @@
   "excluded_active_writer_prefixes": [],
   "index": {
     "path": "knowledge/reading_index.jsonl",
-    "bytes": 621942,
-    "sha256": "f76d83994318b61bca2af0b520ed09a83a7b86b589be56bf8316ccb4b58f1b67"
+    "bytes": 623095,
+    "sha256": "b8af022dc112e8acbfc32187a7193c347bf689a66f5d8d71abe18fcb06c60624"
   },
   "source_pins": [
     {
@@ -651,12 +651,16 @@
     "original_title_observations": 1852,
     "original_normalized_title_groups": 787
   },
-  "index_rows": 802,
+  "index_rows": 807,
   "missing_observation_sources": [],
-  "reconciliation": "D318 summary-only refresh from actual preserved index802 rows/1890 linked observations/104source paths; original generator not rerun, manually added records retained. No full-read/depth/coverage/study-count upgrade.",
-  "current_total_rows": 805,
-  "manual_provenance_rows": 3,
-  "metadata_reconciled_utc": "2026-10-24T02:04:45.425442+00:00",
+  "reconciliation": "D369 summary-only reconciliation:807 actual rows=802 title-shaped rows (787 generated IDs+15 curated IDs)+5 provenance records;1890 observations/104source paths. Index bytes unchanged; no generator rerun or reading-depth upgrade.",
+  "current_total_rows": 807,
+  "manual_provenance_rows": 5,
+  "metadata_reconciled_utc": "2026-10-24T10:47:10.347878+00:00",
   "manual_rows_preserved": true,
-  "metadata_limit": "Generator titlegroups802/linkedobservations1890/source104 preserved;3manualprovenance records notpaper counts; no depth upgrade/generatorrerun"
+  "metadata_limit": "Source title-generation snapshot/pins retain their dated semantics. Curated IDs and provenance remain exact. Current method selective reading is additionally traced in CONSTRUCTION.md.",
+  "curated_title_rows": 15,
+  "generated_id_title_rows": 787,
+  "nongenerated_records_preserved": 20,
+  "metadata_reconciled_date": "2026-10-24"
 }

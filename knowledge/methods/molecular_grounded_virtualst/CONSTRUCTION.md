@@ -296,8 +296,8 @@ foundation was evaluated, and no causal response claim follows from this run.
 
 ## Current complete iteration: weighted quantization and a basal-exact bridge
 
-The post-D367 operation is implemented in the same module and awaits its first
-small discriminator. It changes both the compressed information and the native
+The post-D367 operation is implemented in the same module; its first small
+discriminator is recorded below. It changes both the compressed information and the native
 learning bridge. There is no new source package or revision-specific clone.
 
 **R5 — optimize the compression objective.** Let rho_j>0 be declared reference
@@ -388,13 +388,76 @@ correction, rho and source ID). `assemble_bridge` performs no fitting;
 All foundational weights remain external. The artifact is a lean trusted-local
 prototype, not a new production persistence framework.
 
-The next single independent discriminator uses12 reference states compressed to
+The prespecified single independent discriminator used12 reference states compressed to
 K=3, declared nonuniform rho,32 training and23 unseen native supports. It fits
 weighted basal-only, weighted joint and equal-reference joint amplitude models
 plus one shared direct model (250 steps each). It separately reports reference
 distortion, oracle cluster-summed amplitudes, learned queries, the basal-exact
 bridge, direct+same operator and within-cluster mixture shift. No winner is
 required; no real bank, biological effect or material resource is claimed.
+
+## Compression outcome and the next learning-bridge iteration
+
+Root executed the single four-fit discriminator at source
+`304ee8a4ab04c8b8db6f8e341bbb2b162765afe9`, exit0, wall2.1176336s.
+Evidence: `work/research_hub_20261016/molecular_native_measure/compression_discriminator/run01/`
+contains result.json, predictions.npz, stdout.txt and execution.json. This update
+read the saved result; no source, seed, cap or run changed. D367 remains separate.
+
+| Constructed result | Weighted basal | Weighted joint | Equal-reference joint |
+|---|---:|---:|---:|
+| Common-rho joint reference distortion | .98378524 | .51053828 | .93775174 |
+| Oracle mass response MSE | .05259038 | .00381491 | .01910025 |
+| Learned measure response MSE | .08046822 | .02744941 | .10675719 |
+| Basal-exact bridge response MSE | .00719445 | .00610293 | .02841450 |
+
+The strong direct+same-operator response MSE was .00679189. Weighted joint
+compression therefore retained useful query information in this known law, and
+its bridge improved response error while preserving exactly the shared direct
+native MSE .0003870760553928414. Every bridge's maximum native difference was0;
+raw response negative-entry count was0, so clipping did not explain this result.
+The weighted-joint standalone measure native MSE was .00030239417671349393.
+These are finite constructed outcomes, not real tissue or pretrained molecular
+benefit.
+
+The tradeoff remains visible: oracle basal MSE was .00367816 for weighted joint
+versus .00170410 for weighted basal. Reference geometry and the query mixture
+distribution are different objects. The joint model's learned-versus-oracle
+response MSE was .02214234, while oracle response MSE was only .00381491. Errors
+do not add because their cross term can be negative. This gap cannot yet be
+assigned exclusively to optimization: basal fitting against an approximate
+cluster dictionary can deliberately change amplitudes away from the actual
+cluster sums to compensate for within-cluster basal distortion. For the worst
+concentrated state, even weighted joint compression had response MSE .74086644.
+Reference-weighted compression gain and conditional-mixture loss both survive.
+
+The next useful constructive step is a **basal-recoverable response dictionary**.
+Current quantization evaluates an oracle cluster membership, but deployment must
+infer coefficients through basal expression. Align the reference objective with
+that inference: for each reference state j, obtain a regularized positive basal
+code a*(b_j;C_0), then optimize response reconstruction
+
+    sum_j rho_j [||a*(b_j;C_0) C_0-b_j||²
+                  + gamma ||a*(b_j;C_0) C_p-B_p[j]||²].
+
+Keep the same state budget and the frozen direct basal branch. Unlike merely
+increasing training steps, this changes which compressed response states can be
+recovered from the information available to the image learner. One internally
+developable route is a small strongly regularized code solve plus task-driven
+dictionary updates using the previously read active-set derivatives; another is
+a fixed observable projection with response directions weighted by basal
+recoverability. The derivative/finite solver and query state must be completed
+before choosing a new check. Neither route may treat true reference cluster
+membership as available on query H.
+
+If the reference-only basal codes already fail to recover query observables, the
+responsible repair is the bank/representation or additional legitimate molecular
+supervision. If reference codes succeed but H fitting fails, code-target teaching
+or image-predictable observable coordinates directly address the remaining
+learning bridge. This is one focused mechanism question, not a broad guard or
+benchmark queue. A real-bank feasibility step would need an existing licensed
+basal reference with compatible genes/units and a separately justified response
+operator; no ready bank, weights, download or real-data execution is assumed.
 
 ## Source trace and reading limits
 

@@ -2,7 +2,7 @@
   "schema": "virtualst.molecular_construction.v1",
   "date": "2026-10-24",
   "method_id": "molecular_native_measure",
-  "status": "WEIGHTED_QUANTIZATION_AND_BASAL_EXACT_BRIDGE_SOURCE_READY",
+  "status": "CONSTRUCTED_WEIGHTED_COMPRESSION_AND_BRIDGE_SIGNAL_H_LEARNING_GAP",
   "scientific_efficacy": "UNKNOWN",
   "response_causality": "NOT_ESTABLISHED",
   "real_data_execution": false,
@@ -40,7 +40,7 @@
   "prototype": "src/virtualst/molecular_native_measure.py",
   "discriminator": "tests/molecular_native_measure/run_discriminator.py",
   "small_test": "two 250-step fits on24 native supports;17 unseen H supports; nonlinear response versus same-amplitude mean-latent plug-in and same-sized direct-plus-known-operator; affine control and basal-alias losing regime",
-  "compression_status": "weighted iterative objective implemented; first compression discriminator not executed",
+  "compression_status": "single frozen fixed-K known-law discriminator executed; real utility UNKNOWN",
   "peer_integration": "math_ai_transfer.md: conditional observable expectation, basal alias, direct-plus-known-operator control, future image-predictable basis and scene/local alternatives",
   "run": {
     "source_commit": "04bb1a5e12bd8c9aa9e480a67743a90924f6a223",
@@ -62,9 +62,9 @@
     ]
   },
   "interpretation": "Known-law aggregation signal; native head loses to direct; small response advantage over strong direct-plus-operator; no real molecular foundation or causal efficacy evidence",
-  "next": "Root freezes source identity then executes the one small predeclared compression discriminator; no real-data or old-queue execution",
+  "next": "Develop response dictionary through codes recoverable from basal observables, separating dictionary information loss from H-code learning; retain fixed K and frozen direct branch. Previous runs remain immutable; ordinary internal iteration continues under D366.",
   "source_trace": "CONSTRUCTION.md#source-trace-and-reading-limits",
-  "decision": "D367",
+  "decision": "D368",
   "independent_check": {
     "scope": "saved arithmetic only; zero refits/suite reruns",
     "report": "work/research_hub_20261016/molecular_native_measure/independent_result_check.json",
@@ -93,7 +93,7 @@
   },
   "compression_discriminator": {
     "path": "tests/molecular_native_measure/run_compression_discriminator.py",
-    "status": "PREDECLARED_NOT_EXECUTED",
+    "status": "EXECUTED_ONCE",
     "reference_states": 12,
     "compressed_states": 3,
     "training_rows": 32,
@@ -114,5 +114,59 @@
       "clipping",
       "within-cluster mixture-shift losing case"
     ]
+  },
+  "compression_run": {
+    "source_commit": "304ee8a4ab04c8b8db6f8e341bbb2b162765afe9",
+    "path": "work/research_hub_20261016/molecular_native_measure/compression_discriminator/run01",
+    "executed_by": "root",
+    "exit_code": 0,
+    "wall_seconds": 2.1176336,
+    "direct_native_mse": 0.0003870760553928414,
+    "direct_response_mse": 0.006791886618606025,
+    "arms": {
+      "weighted_basal": {
+        "reference_joint_standardized_mse": 0.9837852417683666,
+        "oracle_mixture_basal_mse": 0.0017040964175976106,
+        "oracle_mixture_response_mse": 0.05259038107099916,
+        "learned_basal_mse": 0.0004464022254608564,
+        "learned_response_mse": 0.08046822224314086,
+        "learned_vs_oracle_response_mse": 0.005804680678947254,
+        "bridge_basal_mse": 0.0003870760553928414,
+        "bridge_response_mse": 0.007194450960754321,
+        "bridge_native_max_difference_from_shared_direct": 0.0,
+        "bridge_raw_response_negative_entries": 0
+      },
+      "weighted_joint": {
+        "reference_joint_standardized_mse": 0.5105382846754782,
+        "oracle_mixture_basal_mse": 0.0036781640601480452,
+        "oracle_mixture_response_mse": 0.003814910554278192,
+        "learned_basal_mse": 0.00030239417671349393,
+        "learned_response_mse": 0.027449405010804843,
+        "learned_vs_oracle_response_mse": 0.02214233910885236,
+        "bridge_basal_mse": 0.0003870760553928414,
+        "bridge_response_mse": 0.006102931046574569,
+        "bridge_native_max_difference_from_shared_direct": 0.0,
+        "bridge_raw_response_negative_entries": 0
+      },
+      "equal_reference_joint": {
+        "reference_joint_standardized_mse": 0.9377517410385118,
+        "oracle_mixture_basal_mse": 0.0036408614328618453,
+        "oracle_mixture_response_mse": 0.019100251661820045,
+        "learned_basal_mse": 0.0007243720421218902,
+        "learned_response_mse": 0.1067571893020181,
+        "learned_vs_oracle_response_mse": 0.04549328414632701,
+        "bridge_basal_mse": 0.0003870760553928414,
+        "bridge_response_mse": 0.028414504667180956,
+        "bridge_native_max_difference_from_shared_direct": 0.0,
+        "bridge_raw_response_negative_entries": 0
+      }
+    }
+  },
+  "compression_interpretation": "Weighted joint reference/response retention signal and small bridge response gain at exact frozen-direct native identity; oracle basal tradeoff and learned amplitude gap remain; no real tissue/foundation efficacy",
+  "compression_independent_check": {
+    "report": "work/research_hub_20261016/molecular_native_measure/compression_independent_check.json",
+    "sha256": "51255e4c1a1c38731dd246216373faced272dd6b92c756773de629498dc53151",
+    "scope": "one saved-result arithmetic/source identity check; no fit or suite rerun",
+    "status": "PASS_SAVED_ARITHMETIC_ONLY"
   }
 }

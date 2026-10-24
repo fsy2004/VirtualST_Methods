@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version14.3 / D365-D367 /2026-10-24. One repo and H&E-to-native-expression goal. Scientific thinking/code: Astra/low; coordination/verification:6.1-sol/ultra. No fallback/runtime attestation.
+Version14.4 / D365-D368 /2026-10-24. One repo and H&E-to-native-expression goal. Scientific thinking/code: Astra/low; coordination/verification:6.1-sol/ultra. No fallback/runtime attestation.
 
 ## L0 — Useful outcome
 
@@ -16,7 +16,7 @@ D366 prioritizes repeated algorithm construction from original mathematics/AI an
 
 D365 stagewise_native_risk is implemented at the frozen-descriptor layer, commit e6f787a. Four selection trajectories plus all-F refit, raw-mixture checkpoint commits, fold-local preprocessing, compact artifacts and failure statuses are constructed-verified:14tests and independent saved-state inspection. knowledge/methods/stagewise_native_risk/implementation.json records scope. Real utility remains UNKNOWN; image extraction/joint controls remain external. Reuse it without repeating unchanged checks.
 
-D366 current candidate: H-conditioned nonnegative molecular-state measure, with a basal/response dictionary operation producing native expression and additional response/new-gene queries. Astra/low owns its complete equations, molecular source transfer, internal alternatives/repairs, lean learning operation and one useful small discriminator. Detailed construction: knowledge/methods/molecular_grounded_virtualst/. No final scientific selection or causal utility claim follows from this candidate.
+D368 current candidate: weighted joint basal/response quantization plus H-conditioned molecular amplitudes and a frozen direct native-expression bridge. The direct fitted-gene output is preserved exactly while molecular residuals supply extra queries. Astra/low owns its complete equations, molecular source transfer, internal alternatives/repairs, lean learning operation and one useful small discriminator. Detailed construction: knowledge/methods/molecular_grounded_virtualst/. No final scientific selection or causal utility claim follows from this candidate.
 
 ## L3 — Immediate work
 
@@ -24,8 +24,9 @@ D366 current candidate: H-conditioned nonnegative molecular-state measure, with 
 2. DONE D365 minimal stagewise learner and14-test constructed batch/independent review. Retain one earlier tested snapshot plus Git source; no vNN clones.
 3. DONE D367: original molecular and conditional-observable source transfer, R0-R4 internal revisions, lean molecular_native_measure implementation (04bb1a5), and one coherent response-metric alternative. Source/reading limits live in the construction record.
 4. DONE: single two-fit known-law discriminator,1.976s. Native MSE25.9394% worse than direct; response MSE13.9121% better than direct+same-known-operator. Exact nonlinear/affine and alias witnesses retained. Independent saved arithmetic checked; real utility UNKNOWN, compression untested.
-5. NEXT internal construction: joint basal/response state compression with reference weights at fixed state budget, preserving response observables while improving native learning; consider the response-metric alternative if the fixed cone limits native fit. Reuse existing code and actual outcomes, not seed/cap rescue.
-6. With a mature useful signal, prepare a small real panel-transfer/response-relevant comparison and necessary molecular bank. Broader validation follows evidence; preserve endpoints/data-use history and human ownership of final mainline/material resources.
+5. DONE D368: weighted joint quantization and frozen direct-plus-molecular residual bridge; one12→K3,4fit×250step test in2.118s. Native shared-direct output unchanged; response MSE10.1438% below direct+operator and15.1717% below weighted-basal bridge. Oracle native distortion worsened115.8425%, learned response remains7.1953×oracle. Saved arithmetic independently checked; these are one known-law result, not real utility.
+6. NEXT internal operation: response dictionary optimized through codes recoverable from basal observables, with fixed K and frozen direct branch. Separate representation recoverability from H prediction; complete objective/solver/query before one decisive check. Keep the response-metric alternative available; no seed/cap rescue.
+7. Prepare a small real panel-transfer/response-relevant comparison when a mature useful mechanism and legitimate molecular bank are available. Broader validation follows evidence; preserve endpoints/data-use history and human ownership of final mainline/material resources.
 
 ## Resources and continuity
 

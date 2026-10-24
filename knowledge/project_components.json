@@ -1,22 +1,22 @@
 {
   "schema": "virtualst.project_components.v1",
   "date": "2026-10-24",
-  "authority": "D365-D367",
+  "authority": "D365-D368",
   "active": [
     {
       "id": "method:molecular_native_measure",
       "path": "src/virtualst/molecular_native_measure.py",
-      "status": "CONSTRUCTED_PROTOTYPE_KNOWN_LAW_SIGNAL_NATIVE_LOSS",
-      "purpose": "H-predicted positive molecular state measure integrated against basal/response queries",
+      "status": "WEIGHTED_COMPRESSION_BRIDGE_CONSTRUCTED_SIGNAL",
+      "purpose": "Weighted molecular observable quantization and native-preserving direct-plus-residual query bridge",
       "inputs": [
         "identified frozen H descriptors",
         "fit-boundary native counts/masks/groups",
         "declared positive molecular observable bank"
       ],
       "outputs": [
-        "basal/new-bank-gene expression",
-        "molecular response scenario queries",
-        "small state and actual learning history"
+        "exact shared-direct basal predictions",
+        "nonnegative molecular query predictions",
+        "weighted compression diagnostics and learning histories"
       ],
       "dependencies": [
         "virtualst.stagewise_native_risk.FixedFeatures and observed-entry reducers",

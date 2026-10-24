@@ -1,361 +1,307 @@
-# Molecular response geometry for native VirtualST
-
-Current construction, 2026-10-24. The measured conditional-map pilot was negative;
-the measured repair found a stable contrast/endpoint-shared PROGRAM direction;
-its H-learning transfer is still untested. It is neither a donor predictor nor
-a Jacobian. The broader useful
-operation is to learn native expression
-from H&E with an error geometry supplied by a molecular response model. Molecular
-interventions are evaluated on reference states before native mixtures are formed;
-a recoverable scenario operator connects basal native profiles to those response
-observables; its sensitivity then changes which H prediction errors the finite
-learner prioritizes. The latest small constructed comparison supports this last
-learning operation beyond both ordinary and diagonal-weighted continuation.
-Real-tissue utility, a legitimate pretrained molecular-bank benefit and causal
-response accuracy remain UNKNOWN. Final scientific mainline/resources are user-owned.
-
-This is one current mechanism, not a requirement to deploy every earlier prototype.
-Implementation remains `src/virtualst/molecular_native_measure.py`. The code includes
-reusable dictionary/bridge alternatives, but the current positive signal uses a
-linear reference-mixture response operator and a molecular pullback metric on the
-native H learner. No molecular weights, real data or server were used in these
-constructed runs. The regulatory dynamics supplier is implemented and illustrated
-with supplied parameters; it has not been fitted to biological perturbations.
-
-## 1. Target, information and useful change
-
-For reported group d, native support i and gene g, predict the expected observed
-captured count from lawful image/geometry inputs. Let Y be native counts, M the
-assay mask, O_d its observed entries and N_d=|O_d|. Multiple slides from one group
-share N_d. The unweighted fitting risk is
-
-    R(f)=1/2 sum_d sum_(i,g in O_d) (f_ig(H)-Y_dig)^2/(D N_d).
-
-Observed zeros are observations. Missing entries are selected before subtraction;
-NaN times zero is not masking. Reported groups are not automatically independent
-patients. Native count units do not identify absolute molecules, cell abundance,
-biological/technical decomposition or patient-specific intervention effects.
-
-`FixedFeatures` supplies immutable image/context descriptors with explicit feature
-order, base reference, native row identities and recipes. The image prefix and
-scene context are external to this small module. Context is computed on its lawful
-scene before row slicing, not recomputed from a query batch or RNA. Fitted scalers,
-gene panel and any supervised source adaptation belong inside F. Deployment uses
-H, saved fitted state and an optional named molecular query; held RNA, depth or
-calibration is absent.
-
-The consequential limitation identified by the last two constructed checks is
-specific: a good molecular readout can amplify a small native H error in a few
-coordinated gene directions. Adding a more flexible response decoder did not
-materially improve the strong matched linear readout. The current correction
-uses those molecular sensitivities while learning H, instead of merely applying
-the response operator after a generic native fit.
-
-A second useful dimension is an explicit response-scenario query attached to a
-native expression prediction. The query is conditional on the supplied predicted
-basal profile under a declared molecular reference mixture law. It is not silently
-identified with the true conditional response expectation given H. The distinction
-matters whenever the scenario function is nonlinear and H leaves basal uncertainty.
-
-## 2. Molecular supplier: production, decay and intervention before mixture
-
-A molecular bank has positive/zero profiles B_p[s,g], a finite basal state set s,
-query IDs p, gene IDs, fixed units and a source identity. Abstractly,
-
-    B_p[s,g]=E_ref[D_g(T_p(S)) | S belongs to reference state s],
-    T_0=identity.
-
-Evaluate the molecular operation and decoder before averaging a state's members.
-A generic masked-expression foundation model is not automatically a calibrated
-perturbation operator. An encoder can provide state geometry while actual reference
-expression supplies basal profiles; a separately justified response model supplies
-intervention profiles. State/reference definitions and provenance must be explicit.
-A hand-written bank is a constructed law, never a pretrained foundation artifact.
-
-The implemented mechanistic supplier uses positive basal reference x_s, regulatory
-matrix W[target,regulator], decay rates d>0 and intervention multipliers m_p>=0 on
-production. Anchor each basal state by
-
-    b_s=softplus_inverse(d*x_s)-W log(1+x_s),
-    dx/dt=m_p*softplus(b_s+W log(1+x))-d*x,  x(0)=x_s.
-
-Thus m=1 leaves x_s stationary. Setting m_g=0 blocks production of gene g; other
-multipliers express inhibition/overproduction. The same W propagates indirect
-changes. Dose, time and simultaneous production changes are actual operations,
-not unrelated labels added to a lookup table. They remain model-defined scenarios.
-
-`regulatory_response_bank` computes the declared number of Euler updates,
-
-    x_(t+1)=(1-dt*d)*x_t+dt*m_p*softplus(b_s+W log(1+x_t)),
-
-with dt*max(d)<=1, preserving nonnegativity. Its finite output defines B_p. A
-sufficient contraction condition is max_g m_g sum_j|W_gj|/d_g<1; the prototype does
-not assume this holds for every supplied W or claim an equilibrium theorem for
-all inputs. It checks finite trajectories, not biological stability. Separately
-normalizing each condition to a common total would instead define composition
-redistribution; that cannot be relabeled total transcription or viability.
-
-W, d and the intervention meaning need molecular evidence. Basal expression alone
-does not identify their dynamics. A complete external learning route is to fit
-masked perturbation/time observations using a declared regulatory support and
-backpropagate through the finite recurrence. For a parameter theta,
-
-    S_(t+1)=J_t S_t+partial_theta F_t,
-    J_t=diag(1-dt*d)
-        +dt diag(m_p sigmoid(v_t)) W diag(1/(1+x_t)).
-
-The derivative of the basal anchoring b_s must also be included. Molecular
-perturbation/time supervision supplies this signal; H-only correlations do not.
-This external fit is specified but not implemented or executed. Foundation
-representations may constrain support or context, while measured perturbations
-fit the operator. The currently executed witness used explicit constructed W/d.
-
-## 3. Native-mixture reference law and recoverable response operator
-
-Supply nonnegative reference mass rows A_ls and positive sampling weights omega_l.
-Their totals and mixture compositions are declared, not inferred from held RNA.
-For observed basal genes G_F, form
-
-    X_l=A_l B_0[:,G_F],        Y_lp=A_l B_p.
-
-Here intervention precedes mixture. The native reference sampling distribution is
-part of the model: using isolated cells in place of relevant mixtures can change
-the recovered map dramatically. Scale must be consistent across X, Y and the
-captured-native target. Expected total times expected composition is not generally
-the expected product; A represents their joint mass rather than separate factors.
-
-Compute a weighted minimum-norm linear readout using pinv with rcond=1e-10:
-
-    L_p=argmin_L sum_l omega_l ||X_l L-Y_lp||^2.
-
-A finite nonlinear residual is available when the data justify it:
-
-    z_l=tanh(standardize_ref(X_l) U+u),
-    g_p(X_l)=X_l L_p+[z_l V+v]_p,
-    L_ref=1/2 sum_l omega_l ||g(X_l)-Y_l||^2/(P G)
-          +rho ||theta||^2/2.
-
-The output residual starts at zero, so the strong weighted-linear solution is an
-evaluated initial option. Basal fitted columns are forced exactly to X, with zero
-residual derivative. Complete finite Adam gradients use prediction covector
-omega_l(g-Y)/(PG), ordinary linear/tanh backprop and one ridge penalty. Initial,
-every tenth and final steps are evaluated; minimum raw reference risk is retained,
-earlier ties winning. `fit_recoverable_operator` returns the operator and history.
-A steps=0 construction yields the actual weighted linear solution without an
-optimizer update; it is still counted as reference construction work.
-
-For frozen direct native prediction d(H), the scenario is max(g_p(d(H)),0).
-`predict_raw` exposes the unclipped operation. A reference-perfect g does not imply
-g_p(E[X|H])=E[g_p(X)|H]. The former is the implemented conditional scenario at a
-predicted basal profile; the latter would require a distribution/moment extension
-or valid observable supervision. An exact basal alias with different response
-mixtures is irreducible for a basal-only input. Molecular-grounded scenarios can
-still be useful while that uncertainty and their reference law remain explicit.
-
-The recoverability check found essentially no benefit from nonlinear capacity over
-the same-mixture linear solution. The current H-learning check therefore uses L,
-not a newly tuned nonlinear decoder. A possible future response-closed observable
-model would learn psi(T_p(s)) approximately psi(s)K_p on molecular transitions and
-then propagate mixture expectations linearly. Basal recoverability, closure error
-and positivity must be solved together before claiming such a dynamical H model.
-
-## 4. Current learner: molecular response sensitivity changes H fitting
-
-Fit a positive native anchor d_0(H) using the ordinary observed group risk. Freeze
-its parameters/scaler and the molecular operator. For each fitting H row compute
-the raw molecular Jacobian at the H-only anchor,
-
-    J_i = partial g_p(x)/partial x evaluated at x=d_0(H_i),
-    s = mean_F trace(J_i J_i^T)/G,
-    M_i = I+kappa J_i J_i^T/s,        kappa=1.
-
-Use s=1 when s<=1e-12. Zero susceptibility then gives the identity metric. For the
-current linear operator J_i=L_p. For the available nonlinear operator,
-
-    J_i=L_p+diag(1/scale) U diag(1-tanh^2) V_p.
-
-This is the raw-output Jacobian, not the derivative of the final nonnegative
-clipping. Query clipping is reported separately. The metric is computed once and
-stays frozen. A regulatory recurrence sensitivity could supply a later J; the
-current positive H-learning evidence uses the known mixture linear bank, not an
-inferred regulatory network.
-
-With observed gene subset O_i, minimize
-
-    R_M(theta)=1/2 sum_i e_i^T M_i[O_i,O_i] e_i/(D N_group(i))
-               +rho||theta||^2/2,
-    e_i=f_theta(H_i)[O_i]-Y_i[O_i].
-
-The prediction covector is M_i[O_i,O_i]e_i/(D N_group(i)). Implementation initializes
-missing residuals to zero, subtracts only observed values, multiplies by the full
-metric and masks unobserved covectors. This implements the eligible submatrix
-objective. It does not pretend to know missing components of a full molecular
-query residual. Observed zeros contribute normally; the penalty is applied once.
-
-For fixed fitted state M(H)>0 and complete observation, the unrestricted population
-minimizer remains E[Y|H]. Conditional on H the metric is deterministic, so the
-usual quadratic conditional-mean argument holds. This is not finite-sample
-independence of an anchor estimated from F labels, consistency of a finite neural
-optimizer or proof of generalization. Evaluating a nonlinear J at observed Y
-would make weighting response-dependent and can change that target; the current
-construction deliberately evaluates at d_0(H).
-
-The native positive head is
-
-    h=tanh(xU+u),  f=softplus(hV+v),  x=standardize_F(H).
-
-For output covector C, multiply by sigmoid(hV+v), then backpropagate through V and
-tanh. Existing dictionary heads use f=aB_0 and first multiply C by B_0^T. Complete
-row/group gradients are accumulated at one parameter state before Adam updates.
-No detached trainable scene context or iterative head differentiation is used.
-
-The matched comparison continues three copies of the exact same anchor parameters
-and scaler with reset optimizer moments: identity, diagonal(M), and full M. Each
-receives the same 250 additional updates and retains its minimum scheduled own
-metric risk, with unchanged step0 included. Raw native risk is recorded separately.
-This allows a native/response tradeoff rather than hiding one behind the earlier
-exact-output bridge. Full versus diagonal tests coordinated gene sensitivity
-beyond simple marginal reweighting. If diagonal were sufficient, that simpler
-repair would be a useful result.
-
-For a linear g, the additional quadratic is precisely ||(f-Y)L_p||^2/s. No treated
-RNA label is invented: molecular information determines the geometry of the error,
-and observed native F counts provide the H learning target. In finite capacity,
-this can direct effort toward a small but consequential molecularly sensitive
-native error. It is an improved training operation, not a claim of a new general
-weighted-regression theorem or unprecedented use of a gene program.
-
-## 5. Reusable alternatives and their costs
-
-The same module retains positive H mass a(H)=softplus(MLP(H)) and h_p=aB_p,
-weighted joint basal/response quantization, and the earlier basal-exact bridge
-q_p=dL_p+a(C_p-C_0L_p). These are reusable alternatives, not required branches of
-the current learner. Positive factorization is inherited; a is predictive mass,
-not identified cell counts. Quantization averages already-decoded responses with
-declared reference weights and finite weighted centroid/assignment updates. Its
-reference optimum can lose under within-cluster mixture shift. The bridge uses
-two paid H networks; fitted basal columns have L_0=I and correction0, while query
-corrections can be signed. Its a-head receives a separate native loss, not an
-identically zero bridge gradient.
-
-Exact prior derivations and outcomes remain in Git078bc4b705b9514dfb820a25b5d017082f50ef7e
-(through compression),cede50b3998187cfc09825084ff8b8a4689a0ff8(recoverability/dynamics),
-and9f98fc0ca515cdb47be695ddc4b4d7c43e98eb74(full R0-R11 record), with per-run links
-in construction.json. No duplicated source packages or old outcome tables are
-needed here. Familiar foundations and a finite failed configuration remain
-opportunities for useful improvement rather than automatic vetoes.
-
-## 6. Actual constructed evidence and its limits
-
-Latest source: `9f98fc0ca515cdb47be695ddc4b4d7c43e98eb74`. Root executed one metric
-discriminator, exit0, wall1.6068598s. Evidence directory:
-`work/research_hub_20261016/molecular_native_measure/metric_discriminator/run01/`.
-The result, predictions and small fitted states are retained. It used64 constructed
-reference mixtures,32 fitting H rows,23 unseen H rows, a250-step anchor and three
-250-step continuations:1000 Adam updates total. The reference linear operator
-required0 optimizer updates. Every arm started at F raw risk8.580787232942823e-5;
-selection used its training metric, never held targets. No response entries clipped.
-
-| Equal-work continuation | Held native MSE | Held response MSE |
-|---|---:|---:|
-| Identity | 1.5361881020401613e-5 | .0013158467796221117 |
-| Diagonal molecular metric | 1.5528896456001836e-5 | .0008307367869031908 |
-| Full molecular metric | 1.4375315135421312e-5 | .0007168617067146061 |
-
-This is a positive finite signal beyond the strong diagonal control, not merely
-extra continuation versus the earlier anchor. Full susceptibility improved both
-held quantities in this one constructed law. The unchanged true-basal reference
-response MSE was1.6868354996074029e-6. There is no evidence here of real tissue,
-real perturbations, pretraining benefit, independent patient generalization or
-causal accuracy. No seed/cap rescue or second metric run followed the result.
-
-Earlier results explain why this operation was chosen:
-
-- The first molecular-measure check lost native accuracy to a matched direct head;
-  response-before-mixture strongly beat pooled-state decoding, while direct plus
-  the same known operator was already strong. The positive-measure name alone
-  was not the useful increment.
-- Weighted joint compression retained reference response information at K=3 and
-  improved the earlier basal-exact bridge, while oracle native distortion worsened
-  and learned amplitudes remained far from oracle query performance. Within-cell
-  mixture shift remained a genuine losing regime.
-- Recoverability source cede50b gave same-mixture linear true-basal/H response MSE
-  1.6868354996074029e-6/.015440995198805978; nonlinear mixture training gave
-  1.9536019012412153e-6/.015432118743338387. There was no material matched-linear
-  gain, and true-basal nonlinear error was worse. Scaled pure-state training failed
-  badly; that supports mixture-support awareness, not nonlinear superiority.
-- The same run executed a no-fit regulatory witness. Intervene-before-mixture
-  versus pooled/reanchored MSE was.0006845982888144081, identity change0 and
-  zero-regulation commutation difference2.220446049250313e-16. The pooled comparator
-  recomputed its equilibrium offset; the gap combines anchoring and nonlinear
-  propagation, not a pure same-operator Jensen proof. Parameters were constructed.
-
-All exact earlier metrics, configurations and source IDs remain in construction.json
-and their saved result files; their immutable bytes are not duplicated here.
-Constructed samples establish only the designed computational law. A new response
-decoder, more epochs or a favorable seed is not the next useful question after the
-current H-learning signal.
-
-## 7. Actual interfaces and persisted state
-
-The small public operations are:
-
-- `MolecularBank`: fixed query/state/gene profiles, units and source identity.
-- `fit_measure`: native-supervised positive H measure; `compress_bank` optionally
-  returns assignments, reference weights/masses and distortion history.
-- `observable_projection`, `assemble_bridge`, `ObservableBridge`: the earlier
-  direct-plus-molecular residual query, with no hidden fitting during assembly.
-- `fit_recoverable_operator`, `RecoverableOperator`, `RecoveredModel`: explicit
-  reference-mixture fit, analytic raw Jacobian and H-only scenario wrapper.
-- `regulatory_response_bank`: supplied-parameter finite production/decay queries.
-- `response_pullback_metric`, `fit_metric_native`: frozen molecular sensitivity
-  and same-start native learning; raw/metric histories remain distinct.
-
-The current trained native predictor saves only its parameters, image scaler,
-feature/base identity, gene order, small bank/config and training gene list. It
-needs no metric, RNA or molecular operator to predict native counts. Optional
-scenario use saves the operator scaler, signed network, L_p, query/gene order and
-source/config alongside the direct predictor. A bridge directory stores its two
-small models and correction/projection arrays. No foundation weights or full
-reference closure is cloned into each artifact; future large banks should use
-immutable content references.
-
-Artifacts are trusted-local prototype NumPy archives with no pickle, not a new
-untrusted-archive security or trainer-resume framework. Actual image extraction,
-real molecular model loading, capture-unit adapters and full real-data integration
-remain external. The stable stagewise_native_risk package supplies an existing
-fold-local finite driver and failure receipts when integration is justified;
-this round did not rerun its unchanged14-test suite or clone its implementation.
-
-## 8. Earlier own mechanisms: precise difference and reuse
-
-The older `molecular_circuit.py` models a normalized hidden-tree prior with
-state-conditioned Poisson rates and exact masked posterior messages;
-`molecular_field.py` learns image-conditioned trees with training-only RNA teacher
-messages. `compiled_circuit.py` compiles exact depth/degree tensor inference.
-Molecular states, image teaching and efficient circuit computation already exist
-in this project. The current reference-mixture operator has no tree posterior or
-Poisson dependence law; those implementations remain useful if a future H
-conditional-distribution model needs them.
-
-`mean_preserving_circuit.py` anchors positive state rates to an independently
-fitted H mean with disjoint mean/dependence objectives. Protecting a mean is
-inherited. `balanced_program_circuit_20261016.md` adds an expected state-total
-margin through information projection; current variable-mass mixtures and
-production interventions do not inherit its total cancellation. The earlier
-`tissue_state_model_20261014.md` uses a monotone/skew H-spatial root with
-count-decoder-tied geometry and forward/adjoint solves. Network response and
-nonlinear state inference therefore are not new labels here. Current differences
-are the molecular intervention-before-mixture supplier, native-mixture scenario
-recovery and response-sensitivity transfer into ordinary finite H training.
-
-This comparison inspected first-level contracts/APIs and equations, not every old
-run. It establishes neither a full novelty audit nor scientific superiority.
-Fixed dictionaries, quantization, conditional observable regression, task-driven
-learning and positive heads are acknowledged foundations. The contribution to
-pursue is useful task behavior and computational learning, not component naming.
-
-## 9. Original source trace, reading depth and transfer
+# Mean-budget molecular spatial fields for native VirtualST
+
+Current constructive frontier,2026-10-24. The first measured molecular-program
+transfer into H learning failed against the constant fitting-group gene mean.
+The new positive operation preserves a lawful expected native-count budget for
+each gene over a complete H scene, while learning its spatial allocation through
+a bounded molecular program. Whole-scene derivatives, unchanged allocation and
+cross-group learned shrinkage are part of the operation. This is a constructed
+candidate, not a selected mainline or a new real-data release.
+
+The target remains expected observed captured expression from lawful H&E and
+geometry. A fixed fitting mean is a first-slice modeling restriction, not the true
+mean of every future tissue. The method does not conserve absolute molecules or
+identify biology/capture separately. Final scientific mainline and material
+resources remain user-owned. All prior positive/negative outcomes stay intact.
+
+## 1. Actual reason to reconstruct, without a causal story
+
+The completed H-development run at e4836ffad78be01dab4353e7c9228751b2f41899 sealed
+all28 H predictions before numerical H RNA. Equal-reported-Hgroup raw-count MSE
+was1.4648280041191726 for the F-gene mean,3.115780257035672 for the anchor,
+4.442312780076864 for identity continuation,4.588820243297471 for diagonal,
+5.14890596404548 for full contrast,9.056425798119905 for endpoint and
+3.758252409631067 for basal PC1. Full lost all four H groups to the mean and
+three to identity. Defined forward support existed for every molecular dimension.
+
+The earlier61722a8da48d9bac32ef895b34679b208e7d607e attempt failed on two NPZ key
+names before fitting/H truth; it is an unscored engineering attempt. The fix
+changed no model parameter. Completed runtime23.907s plus3.891s initial attempt
+was27.798s total, peak138,612,736 bytes,1,500 Adam updates and zero encoder passes.
+Exact inputs, configurations, arrays and outcomes are linked in construction.json
+and work/research_hub_20261016/molecular_native_measure/measured_program_h_pilot/.
+No original counts were reread for this reconstruction.
+
+The saved independent decomposition is
+work/research_hub_20261016/molecular_native_measure/measured_program_h_independent_check.json,
+SHA25643b7cef55787275b7208b22810bba6eeb10835b91dab1023926806c5d2fb3988.
+Full-minus-Fmean excess3.6841 decomposes algebraically into32.3691% mean-bias
+excess and67.6309% centered-error excess. Full-minus-identity excess.70659 is
+73.2502% mean-bias and26.7498% centered-error excess. These are error locations,
+not evidence of a capture mechanism. Preserving a mean removes only one failure
+mode; the majority excess versus the best constant is spatial/centered. The new
+operation therefore bounds spatial variation and learns whether it transfers
+across fitting groups, rather than claiming normalization alone solves the loss.
+
+Earlier evidence remains separate. R11's constructed full metric beat equal-work
+identity/diagonal in its known law, but did not establish measured H benefit.
+The Kang CD14 donor-response full ridge lost to the population mean
+(63.4631 versus24.2784 MSE). A subsequent held-donor program-direction check found
+contrast and stimulated endpoint essentially tied in captured energy
+(.99849676/.99848339). That supports a shared population axis, not a validated
+Jacobian or individual response amplitude. Oracle subspace error was not forecast
+error. Neither earlier result is erased or relabeled by this candidate.
+
+## 2. Lawful state, native units and the mean budget
+
+Let H_s be one complete scene's immutable image/context descriptors and native
+support identities. Its N_s supports are native assay units, not inferred cells.
+Let Y_dig and M_dig be fitting counts and assay mask in reported group d; all
+slides from that group share denominator N_d=sum M_dig. Observed zeros remain
+observed, missing values are selected before arithmetic, and spots are not donors.
+
+Fit the common gene anchor from fitting groups only:
+
+    mu_g = mean_d mean_(i observed for g in d) Y_dig.
+
+Every fitted gene must have observations in every fitting group in this first
+slice. Zero mu is allowed; that gene has zero predicted budget and zero allocation
+gradient. No positive floor invents count mass. This constant is exactly the
+strong F-mean predictor already retained in the real comparison.
+
+For a complete scene define logits s_ig(H_s), probabilities and count allocation
+
+    p_ig = exp(s_ig) / sum_(j in scene s) exp(s_jg),
+    m_ig = N_s mu_g p_ig.
+
+Use log-sum-exp stabilization. Then mean_(i in scene) m_ig=mu_g and m_ig>=0 for
+all fitted parameters and future scenes. Equal logits reproduce the constant.
+This is an expected native-count budget, not physical conservation of transcription.
+Changing the declared scene extent changes the model input and normalization.
+
+The model is fit by raw observed native risk, not by a conditional multinomial
+teaching target:
+
+    R(theta)=1/2 sum_d sum_observed (m_ig-Y_dig)^2/(D N_d)
+              +lambda_theta ||theta||^2/2.
+
+We do not replace E[total times composition|H] with a product of independently
+estimated expectations. The formula is a constrained parameterization of the
+native mean field. If the real conditional scene mean differs from mu, its error
+cannot be removed by redistribution. If mu were correct and sufficient allocation
+capacity were available, any positive field with that scene mean is representable.
+The fixed anchor assumption is explicit and may be replaced by the separately
+shrunk scene-mean alternative below; it is not a theorem about breast tissue.
+
+## 3. A molecular program changes spatial allocation, not the scene total
+
+Standardize descriptors using F only. The molecular first slice uses
+
+    h_i=tanh(x_i U+a),     q_i=tanh(h_i w),     s_ig=q_i l_g.
+
+There is one scalar morphology activation and one fixed molecular loading vector.
+Start w=0 so the full model is exactly the constant. For a native count-space
+program v, choose
+
+    r_g=v_g/mu_g where mu_g>0; r_g=0 when mu_g=v_g=0,
+    C=max_g |r_g|,    l_g=r_g/C (or zero loading if C=0).
+
+A nonzero requested displacement for a zero-budget gene is inconsistent with this
+model and is rejected. There is no per-gene epsilon that silently rotates v.
+Near uniform allocation, for a small activation perturbation,
+
+    delta m_ig = mu_g l_g (delta q_i-mean_scene delta q)
+               = (v_g/C)(delta q_i-mean_scene delta q).
+
+Thus the origin tangent follows the measured native count program up to a common
+scale. Directly using v as a logit loading would multiply it by mu again and
+change its direction. At finite activation the nonlinear field is not asserted
+to equal a linear molecular effect. A tiny mu can make C large and reduce
+amplitude efficiency; that is a real limitation rather than hidden rescaling.
+
+Since |q|<=1 and |l|<=1, scores lie in[-1,1], giving
+
+    exp(-2) <= m_ig/mu_g <= exp(2)   for positive mu_g.
+
+This limits spatial variance and how much budget can be assigned to unobserved
+training rows. It does not prove transfer. The ordinary allocation control uses
+s_i=tanh(h_i V) with an independent score per gene under the SAME scene budget
+and range bound. It has more output parameters and is deliberately a strong
+control. A measured contrast loading, the essentially equivalent endpoint loading,
+an ordinary free-gene allocation and the unchanged constant separate the value
+of molecular sharing from budget normalization. No special contrast superiority
+is assumed after the measured endpoint tie.
+
+For group-held fitting use an external dimensionless molecular ratio r from the
+source reference, not a direction pre-calibrated using all native F labels.
+Within each fold form v_fold=mu_fold*r and apply the loading rule. This keeps the
+mean/scaler/zero-budget support inside that fold. The source reference still
+requires an appropriate assay/context interpretation; a PBMC program does not
+become tissue-causal merely because it constrains a field.
+
+## 4. Complete whole-scene derivative and finite fit
+
+Let c_ig=partial R/partial m_ig, with c=w(m-Y) on observed entries and zero on
+unobserved entries. For each complete scene and gene accumulate
+
+    T_g=sum_i m_ig c_ig,
+    partial R/partial s_jg = m_jg c_jg - p_jg T_g.
+
+An unobserved row can have a NONZERO score derivative through the denominator.
+Ignoring that term, detaching a scene mean or normalizing separate row blocks
+would optimize a different function. Forward scores and the whole-scene sums
+are evaluated at one parameter state before the optimizer step. For the molecular
+network, sum the score covectors against l, multiply by(1-q^2), and backpropagate
+through w and the hidden tanh. For ordinary allocation apply the same chain per
+gene. Add the ridge derivative once per complete step, not once per row or scene.
+
+The finite source configuration is hidden8,steps100,learning_rate.01,seed17,
+ridge1e-6,checkpoint_every10,alpha_ridge0. These are construction defaults, not a
+new real-data budget or a tuned rescue. The source accepts an explicit finite
+configuration. Initialization and scheduled complete checkpoints are evaluated;
+raw field training uses the exact gradient above.
+
+At each checkpoint compare the uniform baseline b_ig=mu_g and the bounded field
+m_theta. Let v=m_theta-b, e=Y-b and observed equal-group inner product w. Set
+
+    A=<e,v>_w, B=<v,v>_w,
+    alpha=clip(A/(B+lambda_alpha),0,1), alpha=0 if B=0,
+    f=b+alpha v.
+
+Retain the evaluated checkpoint/coefficient with greatest admissible actual raw
+risk reduction, earlier ties winning. Reuse the existing stagewise line reducer:
+float64 actual improvement must exceed64*u64*max(1,|R_old|,|R_candidate|).
+The unchanged option alpha0 is always present. Positive convex mixing preserves
+both the scene budget and nonnegativity. No admissible update returns STALLED_VALID
+and the constant, not a forced learning success or an unlimited replacement loop.
+Training-risk descent and exact scalar arithmetic do not validate H transfer.
+
+## 5. Explicit spatial transfer control: group cross-fitting and shrinkage
+
+Most excess versus the best constant was centered error, so a scene-mean constraint
+alone is insufficient. The optional complete source wrapper learns an additional
+transfer coefficient from group-excluded F predictions. For each reported group d:
+
+1. Refit mu, feature scaler, loading support and the same finite field on F minus d.
+2. Predict every COMPLETE scene in d using only those fitted parameters and its H.
+3. Record the fold baseline b^(-d)=mu^(-d) and selected field f^(-d).
+
+Pool e=Y-b^(-d),v=f^(-d)-b^(-d) using equal-held-Fgroup observed weights and compute
+
+    gamma_CF=clip(<e,v>/(<v,v>+lambda_alpha),0,1),
+
+with the same actual finite-risk predicate and gamma0 option. Refit the same
+procedure on all F. If its selected coefficient is alpha_F, deploy
+
+    mu_all + gamma_CF * (f_all-mu_all),
+    equivalently alpha_final=gamma_CF*alpha_F.
+
+This is part of learning, not a generic posthoc review gate. Four fitting groups
+cost FOUR exclusion fits plus ONE all-F refit, not one. Every fold's source/scaler/
+mean is local. The external ratio r is fixed before these folds. Complete scenes
+cannot span different reported groups. Cross-fitted fitting outcomes legitimately
+select gamma, but these four groups are few and adaptive; no independent-generalization
+guarantee is claimed. A group-held average can still miss a harmful future case.
+
+With complete observation, sum_scene v_ig=0, so mean residual offsets do not enter
+the scalar covariance A; gamma targets transferable centered structure. Under
+missingness, that cancellation applies to the full scene, not necessarily the
+observed subset. The masked raw objective remains the specified target. The
+bounded field limits, but does not identify, allocation to unobserved supports.
+A valid gamma0 is a useful outcome when spatial transfer is unsupported.
+
+`fit_transfer_spatial_field` implements this D+1-fit procedure. It has NOT been
+executed in the present tiny analytic batch. The first component fit is likewise
+not evidence of useful learning merely because it returns a valid normalized
+field. No paired-H card or real-data rerun follows this version automatically.
+
+## 6. Deployment/state and the narrowly authorized internal check
+
+Implementation is ONLY the new `src/virtualst/molecular_spatial_field.py`, reusing
+FixedFeatures,NativeBatch,observed_weights,raw_risk and the existing scalar line
+reducer. Old R11,bank intake,cached input readers and real-run sources remain
+unchanged. Public operations:
+
+- program_loading(mu,v); allocate_scores(scores,scene_ids,mu);
+- allocation_score_gradient(m,p,covector,scene_ids);
+- spatial_objective_gradient(params,x,Y,mask,groups,scene_ids,mu,loading,ridge);
+- fit_spatial_field and optional fit_transfer_spatial_field;
+- SpatialField.predict_scene(features,scene_id,complete_row_ids).
+
+The caller supplies the complete native row-ID list from lawful scene metadata.
+A subset that omits rows from that declared list is rejected. Predict the full
+scene once and use ScenePrediction.select(row_ids) afterward. Recomputing a subset
+softmax is not the same query. As with all input contracts, a caller-supplied
+scene manifest must itself be truthful; naming a subset complete does not recover
+unseen context. No RNA, source response or per-query fit enters inference.
+
+The small artifact contains mu,feature scaler/order/base reference,gene order,
+fixed loading or ordinary mode,network tensors,final coefficient and configuration.
+It does not contain foundation weights, optimizer state or copied source closure.
+The runtime recomputes only image scores and scene normalization. Saved state
+supports prediction reload, not trainer resume. Failures during a future actual
+fit need its registered driver's receipts; this module does not clone the old
+execution framework or claim unexecuted error paths have passed.
+
+Root may execute ONE four-case analytic/constructed batch after source commit:
+scene budget/nonnegativity including zero mu and tangent loading; complete
+normalizer finite differences with an unobserved row; complete molecular parameter
+gradients; and full-scene/slice consistency plus a steps0 zero-target valid stall.
+No useful-fit assertion is forced. This checks the newly changed coupling and
+interfaces, not H accuracy or biological mechanism. The optional cross-group
+wrapper is source-complete but outside that batch's executed scope. No broader
+suite, data rerun, server, weight or installation is released.
+
+## 7. Alternative mean model, losing regimes and prior mechanisms
+
+A transferable fixed mu may be wrong. A complete alternative is a separately
+shrunk H-scene mean: summarize each complete scene by image-only descriptors z_s;
+fit a small positive mean predictor a_eta(z_s) to fitting-group observed mean
+counts; choose its shrinkage toward the constant using group-excluded predictions,
+then freeze it before allocation. Use
+
+    mu_s(H)=(1-eta_CF)mu_F+eta_CF a_eta(z_s),
+    m_ig=N_s mu_s,g(H) p_ig(H).
+
+Fit the mean branch by group-level mean squared error with F-local preprocessing
+and fixed ridge; obtain eta_CF from the same bounded quadratic line rule on
+excluded-group mean predictions, refit all F and store its parameters/scaler/
+coefficient. It costs its own group fits and must be counted. Separate fitting
+prevents allocation gradients from silently moving the mean anchor. This is a
+specified alternative, not implemented or tested here. Four F groups may support
+only eta0. No product-of-independent-expectations interpretation is asserted.
+
+Losing regimes are concrete. Real scene amplitude shift creates irreducible bias
+under fixed mu. Weak or mismatched morphology can worsen centered error even
+with the right budget. The molecular rank-one pattern can miss unrelated gene
+localization; ordinary allocation can win. Rare/tiny-mean genes may dominate the
+loading normalization and suppress useful amplitudes. Fine-scale sparse hotspots
+outside the exp(2) range cannot be represented in this slice. Query-dependent
+scene extent changes the normalization. Missing support expression cannot be
+reconstructed by the mean constraint. Cross-group gamma can still overfit a small
+adaptive F set. These motivate targeted mechanism changes, not a direction veto
+or an immediate seed/cap/panel search on the prior H outcome.
+
+The first-level earlier source was reread before this construction:
+`mean_preserving_circuit.py` I-projects latent-state emission rates at EACH native
+row to a prescribed H-only mean, with disjoint mean/dependence objectives.
+`compiled_circuit.py` compiles exact hidden-tree messages by depth/degree. The
+current normalization is across SPATIAL rows for each gene and learns a mean field;
+it is not a renamed latent-dependence circuit. The normalization principle and
+complete cross-row differentiation are inherited lessons. A hidden-tree count
+law is unnecessary for this first allocation and is not quietly imported.
+
+`balanced_program_circuit_20261016.md` preserves two expected state/gene margins;
+current native spatial budgets are a different constraint. Earlier B06 conditional
+allocation cancels a restricted common Poisson amplitude in a teaching likelihood;
+current fitting retains raw-count risk and a declared baseline, not a changed
+conditional estimand. The former tissue-state implicit operator jointly solves
+H-conditioned spatial count moments; this field is an explicit normalized
+forward map. Fixed programs,softmax allocation,convex mixing and cross-fitting are
+known foundations. Useful improvement of them is eligible; no new-general-theorem
+or biological conservation claim supplies missing scientific benefit.
+
+## 8. Original sources and precise reuse
 
 Selective primary reading; no independent reproduction/full novelty audit is
 claimed. Full source-reading detail is preserved at Git9f98fc0 and in the existing
@@ -403,320 +349,35 @@ math_ai_transfer.md peer note. Essential current transfers and limits:
   and code not audited. EDMD,Williams et al.,2015,peer pp1314-1316 section2.2/Eqs10-13,
   K=G^+A: response-closed observable alternative, not established molecular closure.
 
-## 10. Measured-bank intake and native coordinate bridge
+## 9. Molecular/input evidence retained without repeating the full history
 
-The next source is the separate official Kang GSE96583 batch2 count route, not a
-partial download of Norman. Resource inspection identifies six files totaling
-58,735,516 bytes: control GSM2560248_2.1 and6-hour IFN-beta GSM2560249_2.2 matrices,
-their barcodes, stable-gene TSV and combined donor/state annotation. Four complete official metadata files (1,138,666 bytes) are now locally available;
-The two complete expression matrices were subsequently acquired by root; total
-six-file transfer58,735,516 bytes. The scientific worker has not opened expression
-values or fit a measured response model. The annotation uses an R rowname barcode
-index and columns tsne1,tsne2,ind,stim,cluster,cell,multiplets. This
-identifies a donor-aware PBMC molecular pilot, not a tissue H&E cohort. Rights,
-filenames and acquisition evidence remain in resource_intake.json; this adapter
-work has read metadata only, with no expression intake or fitting.
+The molecular route is Kang GSE96583 batch2,8 donors and5,385 CD14+Monocyte
+singlets on the prespecified16gene panel. Six separate official files total
+58,735,516 bytes; explicit producer-supported313 stimulated barcode collision
+mapping is retained. Raw counts,condition/group/state joins,integer-like sparse
+values and F-only reference scale passed the tiny intake check and bounded pilot.
+All exact metadata,source hashes,rights and exclusion rules remain in
+resource_intake.json,construction.json and saved pilot receipts, not copied here.
 
-`src/virtualst/molecular_bank_io.py` is the separate lean intake adapter; the tested
-R11 learner remains unchanged. Installed NumPy/scipy/h5py/anndata were located
-read-only. The existing m1_visium_reader.py reads a frozen10x CSC H5 assay with
-native barcode joins, not this gene-by-cell MTX/annotation schema. Its explicit
-stable-ID join principle is reused. The new local MTX reader uses scipy, stable
-ENSEMBL IDs from gene TSV column1, explicit condition/group/state/barcode mapping,
-and a condition-plus-barcode join rather than row order. For the actual annotation
-set annotation_index_is_barcode=True, group_column=ind, condition column=stim and
-state_column=cell. Explicit metadata filters select cell=CD14+ Monocytes and
-multiplets=singlet. Root reconciled313 stimulated barcode collisions using the official muscData
-preparation ordering plus exact annotation order and condition coverage. The
-complete mapping is declared_stim_barcode_map.tsv, identity
-GSE96583_BATCH2_STIM_PRODUCER_UNIQUE_NAMES; annotation_identity.json records
-its evidence. The reader requires this COMPLETE bijective map explicitly. The adapter never guesses suffix changes, silently
-drops those cells or edits raw barcode files. Raw composite IDs are retained.
-Gene symbols are not substituted for
-stable IDs. A small explicit panel is selected before dense conversion. During the SAME
-MTX parse, intake_audit records full sparse shape/stored entries/dtype and checks
-all stored values are finite, nonnegative integers; implicit zeros stay zeros.
-Only selected genes/cells are scientifically analyzed; whole sparse value
-validation is not a whole-transcriptome outcome analysis or a second parse. The
-optional tiny-H5AD reader requires X,raw/X or a named layer and never falls back
-from an absent count layer. Neither reader acquires data.
+The count-coordinate intake can fit positive moment alignment D from native F
+and molecular F means. That alignment is not capture identification. A primal
+program maps v to vD before normalization; a dual source observable maps with
+D^-1, a different operation. The completed H pilot used a forward supported-
+dimension rule and retained all15 native genes; no unsupported dimension occurred.
+Its actual context transfer was PBMC/IFN to breast native expression, which failed
+in that finite learning comparison despite a stable source direction.
 
-`CountTable` declares raw counts, source/matrix identity, row/gene/group/condition/
-state IDs. Finite nonnegative integer values are necessary count plausibility,
-not proof that a misleading source declaration is truthful. Normalized/log data
-and contrasts are rejected as raw counts. Reference means have their own explicit
-common-scale units; signed query-minus-control contrasts are separately exposed
-as `ReferenceBank.contrasts`, never passed off as positive absolute profiles.
+The complete image-only Kaiko cache remains lawful raw feature input under its
+existing provenance, with no new encoder/weight operations. Native IDs were joined
+explicitly; six F count rows were NaN/false rather than zeros. Four F and four H
+reported groups are adaptive, with global patient/pretraining overlap unresolved.
+The former H prediction seal and truth arrays remain immutable. There is no new
+unseen confirmation set in this reconstruction.
 
-Fit one global reference scale from fitting control groups only:
-
-    c=T_ref / mean_(d in F_ref) mean_(cells in d,control) sum_(g in panel) Y_cg.
-
-The default T_ref=10,000 is a coordinate convention for this declared panel, not
-a full-transcriptome molecule total. Apply the SAME c to every cell, donor and
-condition, including held-source donors; do not recompute their controls or
-normalize stimulated cells to a new total. This preserves measured condition total
-shifts while retaining donor capture variation. An earlier group-specific scale
-idea was replaced because it would require a new held-group calibration. Count
-scale alone cannot distinguish a transcriptional effect from measurement capture.
-
-`build_reference_bank` forms measured means for every explicitly requested
-(group,lineage,condition). Each group::lineage is a bank state, its cell counts
-are recorded, and each condition must be present. Control and stimulated cells
-are paired as group distributions, never fictitious before/after cell pairs.
-For a balanced declared group-by-lineage grid, reference weights are equal over
-states and therefore equal over groups; no cell-abundance weighting silently gives
-a larger donor more influence. Missing combinations are explicit failures rather
-than imputed rows. The first pilot uses one lineage.
-
-The native bridge is an optional, separately fitted coordinate transport. On the
-common gene panel compute source control means s_g from F_ref and equal-group
-observed native F means n_g. Retain only genes observed in every native fitting
-group with positive n_g and s_g, recording exclusions. Define positive diagonal
-D_g=n_g/s_g. Then native row coordinates are y=x D. This is fitted mean alignment;
-it can absorb population composition and assay differences and is not identified
-capture correction. Source groups outside the fitted boundary cannot enter it.
-No held native expression or response participates in D.
-
-For identical ordered input/output panels,
-
-    L_native=D^-1 L_source D,
-    g_native(y)=g_source(y D^-1) D,
-    J_native=D^-1 J_source D.
-
-Thus y L_native=(x L_source)D exactly in row-vector convention. The molecular
-metric must use J_native in native units, not the untransformed reference J.
-For different panels the correct expression would be D_in^-1 L D_out; the first
-adapter deliberately supports a single common ordered panel. A changed global
-reference scalar c is canceled by the refitted D, an algebraic coordinate
-invariance rather than scientific calibration evidence. Unknown/zero genes are
-excluded, not assigned arbitrary positive floors. Save the small bridge's ordered
-panel,D,fit-group/source identity,control/native means and exclusion reasons;
-query transformation needs no RNA.
-
-## 11. First measured pilot, prospective scope and open choices
-
-Before expression outcomes, the primary source question is whether an empirical
-control-to-IFN response map transfers across donor distributions within one
-predeclared lineage. Choose the metadata-verified label CD14+ Monocytes and multiplets=singlet; retain all source
-donors with at least20 cells in each condition for that lineage. If fewer than4
-donors qualify, report insufficient donor support; do not silently choose a new
-lineage. This criterion is a small pilot feasibility choice, not independent
-clinical confirmation. The metadata-only donor ctrl/stim cell counts are:101 202/253;1015 779/671;
-1016 369/329;1039 126/165;107 209/169;1244 415/290;1256 390/375;1488 295/348.
-All8 satisfy the declared support threshold before RNA outcomes are inspected.
-The exact barcode map/source evidence is recorded before expression joins.
-
-Prespecify a small IFN-oriented symbol list for a tractable first panel:
-ISG15,IFIT1,IFIT2,IFIT3,IFI6,MX1,MX2,OAS1,OAS2,OAS3,STAT1,IRF7,IFITM1,IFITM3,
-RSAD2,USP18. Metadata inspection found all16 listed symbols with unique ENSEMBL IDs.
-Map symbols through the source TSV to those stable IDs; report
-ambiguous/absent entries. In each donor-held fold retain only genes with positive
-fitting control mean; held expression cannot select genes or scale. At least8
-eligible genes are required for this declared pilot; otherwise record infeasibility
-rather than substituting an outcome-selected panel. This panel is a chosen query
-scope, not a claim that those genes are exhaustive or causal regulators.
-
-Use leave-one-donor-out molecular comparison. Fit common control scale and response
-operator on the remaining donor profiles only; use the held donor CONTROL profile
-as its declared measured molecular input and score its observed stimulated profile
-on that fold's fixed panel. This is an RNA-input molecular-bank validation, not
-H-only inference. Cell rows estimate donor/state means and do not count as extra
-independent donors. Compare training-mean response, a regularized diagonal map and
-a matched full linear map. In each fold center inputs/outputs by fitting donor
-means, scale control-gene columns by their fitting standard deviations (constant
-columns use1), and minimize
-||Y_centered-Z B||_F^2/(2 n_F)+(lambda/2)||B||_F^2, lambda=1. Thus
-B=(Z^T Z+n_F lambda I)^(-1)Z^T Y_centered; diagonal coefficients use
-sum_i Z_ig^2+n_F lambda in their denominators. This is the donor-average
-sum-of-gene loss; held scoring separately averages squared errors over genes.
-The diagonal control restricts the same coefficient matrix to its diagonal; both
-include the fitted output intercept. This fixes the
-regularization and coordinate convention before outcomes.
-Report every donor, equal-donor MSE and observed cell counts; a median/aggregate
-advantage with severe donor losses is not hidden. The first useful criterion is a
-held-donor gain over both simple controls without deriving it from cell-level
-pseudo-replication. A null/loss points to reference recoverability or support,
-not automatic rejection of molecular grounding.
-
-ReferenceBank retains actual condition labels (ctrl/stim), including basal_query=ctrl;
-downstream queries must pass that explicit label rather than assuming a default
-string basal. No response model is yet selected or fit by this record. The acquired metadata
-and resource scope must be registered by root before actual extraction or fitting.
-The tiny retained fixture check covers raw/count identity, explicit joins,
-control-only scaling, fitting-only native calibration, masks and exact coordinate
-conjugation; it establishes arithmetic/intake conduct only. Kang PBMC/IFN does not
-supply tissue H&E, native spatial calibration or a true regulatory Jacobian.
-A subsequent H test requires a relevant paired tissue dataset and a justified
-observation bridge; moment alignment alone is not evidence of that relevance.
-
-Keep algorithm options open: measured state-specific susceptibility may improve
-on fixed linear geometry; an H conditional basal distribution could support
-response expectations; a response-closed observable basis could enable efficient
-time composition; simpler diagonal transfer may suffice. Prepare concrete source,
-unit and cost choices before material resource decisions. No download, model
-weights, server task, real-data fit, decoder/seed search or broad validation queue
-is released by this intake construction. Final mainline and material scope remain
-user-owned.
-
-## 12. First measured outcome and constructive reassessment
-
-The predeclared Kang CD14 singlet pilot completed once at source
-`ef414a7e7cb378f24822b2da58cb0031122f90c3`, protocol committed at `dc9051a` before
-counts/fits. Saved evidence: `work/research_hub_20261016/molecular_native_measure/kang_reference_pilot/run01/`.
-Root execution took9.219s, peak364,699,648 bytes,8 donors and5,385 singlets.
-The worker read only its saved small result/profiles, not the original matrices.
-
-Equal-donor original mean-UMI MSE was24.278423929506467(training mean),
-25.286520478325887(mean delta),878.1645230473017(identity),
-26.855441406816958(diagonal ridge),63.46313759602751(full ridge). Full won against
-the population mean in only2/8 donors. One fold used15 eligible genes and the
-others16, exactly the predeclared fitting-control rule. The input/identity/unit
-path succeeded; the full donor-conditional response hypothesis did not. This
-measured negative does not inherit or erase the R11 constructed signal, validate
-a full biological Jacobian, or justify a lambda/panel/donor/seed rescue.
-
-The responsible information issue is now sharper: stable population induction
-may exist while individual donor response amplitude is poorly predictable from
-the low-count basal panel. A full basal-to-response coefficient matrix can then
-fit donor variation without transferring. One finite result does not reject
-molecular grounding, but a new operation must use a more supportable molecular
-object rather than assume that conditional matrix is already trustworthy.
-
-## 13. Current repair: measured intervention-program geometry
-
-A transferable response direction is a different scientific object from a
-transferable donor-specific basal-to-stimulated map. For already measured
-donor/state means on the declared panel, compute fitting-only paired contrasts
-delta_d=mu_stim,d-mu_ctrl,d and v=mean_(d in F) delta_d. If v is nonzero, let
-u=v/||v|| and define M=I+kappa G uu^T, kappa=1. Its trace per gene matches the
-rank-one sensitivity convention. Exactly zero v supplies no identified direction;
-record that fact and return identity rather than inventing an axis.
-
-This is a finite measured displacement program, consistent with CellCap's use of
-shared activated/repressed programs, not an estimate of a local derivative, a
-causal regulatory edge or an individual's response amplitude. It may remain
-reproducible even when the attempted conditional regression fails. Conversely,
-strong IFN induction can make v almost the stimulated population endpoint. The
-endpoint direction is therefore a mandatory same-information comparator; a tie
-would support a simpler stable endpoint-program interpretation, not a special
-contrast advantage. Prior molecular program ideas remain eligible foundations.
-
-For native learning, first express the program in the intended native count
-coordinates. Under y=xD, a PRIMAL displacement transforms as v_native=v_source D;
-normalize it in native Euclidean coordinates before forming M. This is NOT the
-exact pullback of a fixed source scalar observable u_source: that dual coefficient
-would transform as D^-1 u_source. The current operation deliberately transports a
-primal response direction and builds a new native metric; it does not claim both
-equivalences. D must be fitted on the declared F boundary for the exact source
-coordinate convention. The present measured diagnostic uses original mean-UMI
-coordinates and identity D; no H-native calibration or real H benefit is inferred.
-
-The H learning operation is complete: freeze this reference-derived M and train
-the ordinary positive native head with the existing observed submatrix quadratic
-e_O^T M_OO e_O/(2 Dgroups N_group), full covector M_OO e_O/(Dgroups N_group), and
-one ridge penalty. It uses the same learner/finite checkpoint protocol described
-in section4, with a new provenance for its geometry. Population conditional-mean
-targeting for fixed SPD M is unchanged; finite capacity/native-query tradeoffs
-remain empirical. Prediction-only native state does not need response RNA or
-program estimation at query. The measured program has not yet been tested as an
-H teaching metric, and R11's toy gain is not attributed to it.
-
-`fit_contrast_program` in molecular_bank_io.py accepts unique donor-profile rows,
-ordered genes and explicit fitting donor IDs. It computes the equal-donor contrast
-mean only from F. `ContrastProgram` stores v, source/units/panel/boundary identity,
-exposes its unit direction, rank-one metric, explicit primal coordinate transport
-and small JSON persistence. Its `project` method uses a supplied held amplitude
-ONLY as a subspace diagnostic; it is not a forecast of an unmeasured response.
-No tested R11 source, prior pilot result or original MTX file is modified.
-
-The one saved-profile-only geometry check completed at source
-`22765483cb05bd77415696312bb8548a07386ba6` in0.9499251s; evidence is
-`work/research_hub_20261016/molecular_native_measure/kang_program_geometry/run01/`.
-All8 donors and original fold masks were retained. Equal-donor held contrast
-energy captured was .9984967627643208 for mean contrast, .9984833930170506 for
-stimulated endpoint mean, .8638998608827402 for basal PC1, .7131693569365454 for
-basal mean and .1665767644594988 for equal genes. Contrast and endpoint essentially
-tied: the useful supported object is a shared population response/endpoint axis,
-not a special contrast-specific advantage.
-
-Oracle residual MSE was1.0971921529351218 for contrast and1.1473469885265395 for
-endpoint. Those projections use the held response to obtain its amplitude. They
-MUST NOT be compared as forecast improvements against the previous mean-delta
-forecast MSE25.286520478325887. Stable direction and poor individual amplitude
-forecasting coexist; the original full-ridge negative remains unchanged. These
-are adaptive same-source molecular subspace observations, not causal or H-only
-efficacy evidence.
-
-## 14. Locked thin paired-H development comparison
-
-The actual route is now confirmed in h_image_intake.json: retained image-only
-Kaiko ViT-B/16 features for A1,B1,C1,D1,E1,F1,G2,H1,768 dimensions and3,487 native
-rows. The original encoder source/receipt says RNA_read=false. No backbone pass,
-image rendering, supervised historical wrapper or bank restoration is needed.
-Patient/global aliases and pretraining overlap remain unresolved; every case is
-historically adaptive development, not new confirmation.
-
-New `src/virtualst/cached_native_io.py` reads only raw image cache and selection
-metadata in its feature function. It reconciles exact ordered x-by-y spot IDs and
-pixel/grid geometry. A separate label function left-joins selected TSV count
-columns by spot ID; count row order differs in all cases. Missing F rows are
-A1:17x14,18x20; C1:18x20; D1:11x17,17x14,18x20. Retain them as NaN/false, not
-observed zero. Counts outside cache support or duplicate IDs fail. All1,129 F
-image rows can contribute to the image-only scaler, while1,123 have count rows.
-All2,358 H supports have count rows according to the metadata audit.
-
-Freeze F=A1/B1/C1/D1 and H=E1/F1/G2/H1 with the intake's reported group IDs. Use
-the15 common IFN genes, excluding USP18 solely by header availability; stable
-ENSEMBL order is explicitly mapped to unique count symbols. No outcome-selected
-gene, donor or source changes. Fit descriptor means/scales inside F only.
-The H reader requires a completed prediction-seal file and verifies all listed
-prediction-file hashes before opening count labels. The driver fixes all cases
-and arms and seals every predicted array before any H count read.
-
-The source is the previously measured eight-donor Kang profiles, not a reread or
-refit of the original MTX. Forward-only scale D_g is equal-Fgroup observed native
-mean divided by source control mean when the denominator is positive. Native
-mean0 gives D_g=0. A zero source control mean marks that geometry dimension
-unsupported and sets D_g=0. All15 native genes stay in prediction/scoring; there
-is no arbitrary floor or panel drop. This forward supported-dimension map is not
-an invertible coordinate conjugation. Record every unsupported dimension.
-
-Multiply measured contrast and stimulated endpoint vectors by D, then normalize
-in native count coordinates. Compute basal PC1 from centered source control
-profiles AFTER D. If an entire transported axis vanishes, use identity geometry
-and flag its secondary projection undefined; do not use an arbitrary SVD axis.
-For active axes M=I+15uu^T (kappa1); the diagonal arm retains diagonal(M_contrast).
-Five matched continuation arms are identity, diagonal contrast, full contrast,
-stimulated endpoint and basal PC1. Endpoint is essential because it nearly tied
-contrast in the measured molecular check.
-
-Use the unchanged R11 NumPy learner: one shared positive native anchor with
-hidden8,seed17,learning_rate.03,ridge1e-6,250 complete Adam steps, then five copies
-continued250 steps each from exactly that anchor/scaler with reset moments.
-Total1,500 Adam updates; no hyperparameter, seed or cap search. Each arm selects
-minimum scheduled own F metric risk, with the initial state included. Also
-report the zero-fit equal-Fgroup gene-mean predictor, so an apparent neural gain
-is not celebrated when all heads lose to a constant. It changes no neural budget.
-
-Save each small model/history, then all28 logical H predictions (four cases times
-anchor, five continuation arms and F-mean). Write prediction_seal.json with every
-case/arm and prediction hash before H labels. Only then score original raw counts.
-Primary: equal-reported-Hgroup mean squared error over observed native entries,
-with every group and all baselines retained. Secondary: contrast-axis projected
-native prediction error on complete panel rows, NOT measured IFN response truth.
-A null axis gives an undefined secondary score, not a favorable zero.
-
-The entire run is bounded to180 seconds/2GB owned RSS, CPU threads1, zero encoder
-forwards. All intake, shared anchor, five continuations, prediction/export and
-scoring count. On a budget/error stop retain completed small states/progress and
-partial status; do not restart or extend the cap. Input byte pins have already
-been checked in the intake record; no unrelated large weight/cache hashing occurs.
-
-This is a legitimate but cross-context molecular-geometry transfer test from
-PBMC/IFN to breast native expression. A gain could support that finite predictive
-operation; it would not establish patient-specific tissue perturbation accuracy
-or repair the negative donor-conditional RNA map. Contrast-versus-endpoint
-equivalence remains an informative outcome. The R11 toy gain is not assigned to
-this measured program before this comparison runs. Final mainline/material scope
-remains user-owned; old cards/results remain frozen.
+Historical complete derivations are recoverable in Git078bc4b,cede50b,9f98fc0 and
+the later exact bank/H source commits recorded in construction.json. The current
+file states one coherent new operation and its live alternatives; earlier full
+result tables and source closures need not accumulate here. A substantive future
+real comparison requires a matured operation and a new prospective question, not
+an automatic one-version-to-real-run cycle. Current work remains internal
+construction followed only by the bounded coupling check above.

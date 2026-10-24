@@ -2,9 +2,10 @@
 
 Current constructive frontier,2026-10-24. The first measured molecular-program
 transfer into H learning failed against the constant fitting-group gene mean.
-The new positive operation preserves a lawful expected native-count budget for
-each gene over a complete H scene, while learning its spatial allocation through
-a bounded molecular program. Whole-scene derivatives, unchanged allocation and
+The operation preserves a lawful expected native-count budget for each gene
+over a complete H scene. The current extension learns which bounded molecular
+loading is actually predictive from H, using an equal-rank ordinary control
+rather than comparing only a fixed rank-one prior with a free multi-gene head. Whole-scene derivatives, unchanged allocation and
 cross-group learned shrinkage are part of the operation. This is a constructed
 and F-internally trained candidate, not a selected mainline or a new H validation
 release.
@@ -94,51 +95,104 @@ capacity were available, any positive field with that scene mean is representabl
 The fixed anchor assumption is explicit and may be replaced by the separately
 shrunk scene-mean alternative below; it is not a theorem about breast tissue.
 
-## 3. A molecular program changes spatial allocation, not the scene total
+## 3. Current extension: task-adapted structure at matched rank
 
-Standardize descriptors using F only. The molecular first slice uses
+The earlier fixed molecular field lost to the free-gene field in F-only evidence,
+but those models had different output capacity. The present question separates
+reference usefulness from that rank difference. Every rank-one arm uses the same
+image architecture and scalar bounded activation,
 
-    h_i=tanh(x_i U+a),     q_i=tanh(h_i w),     s_ig=q_i l_g.
+    h_i=tanh(x_i U+a),  q_i=tanh(h_i w),  s_ig=q_i l_g.
 
-There is one scalar morphology activation and one fixed molecular loading vector.
-Start w=0 so the full model is exactly the constant. For a native count-space
-program v, choose
+The loading is now constrained to unit L2 norm on positive-budget genes. Thus
+|l_g|<=1 and the existing exp(-2)<=m_ig/mu_g<=exp(2) allocation bound remains.
+Fixed molecular, learned molecular and learned ordinary rank-one fields have the
+same scalar q and logit range. Learned molecular and ordinary fields each have
+G_active-1 loading degrees of freedom; the fixed reference has none. The free-gene
+head remains a stronger, explicitly larger-capacity comparison, not the only
+ordinary control. Old fixed-loading results used max-absolute normalization and
+remain historical; the newly matched fixed arm uses L2 like the adaptive arms.
 
-    r_g=v_g/mu_g where mu_g>0; r_g=0 when mu_g=v_g=0,
-    C=max_g |r_g|,    l_g=r_g/C (or zero loading if C=0).
+For a count-space direction v, conversion to log-allocation coordinates is
 
-A nonzero requested displacement for a zero-budget gene is inconsistent with this
-model and is rejected. There is no per-gene epsilon that silently rotates v.
-Near uniform allocation, for a small activation perturbation,
+    r_g=v_g/mu_g on mu_g>0; r_g=0 for zero budget,
+    l_0=r/||r||_2.
 
-    delta m_ig = mu_g l_g (delta q_i-mean_scene delta q)
-               = (v_g/C)(delta q_i-mean_scene delta q).
+Zero-budget genes cannot carry a nonzero count displacement. For the molecular
+initializer, use the fixed external response/control ratio and mask it only by
+fold-local budget support. This is equivalent to v_fold=mu_fold*r and avoids
+using an all-F native calibration inside excluded-group fits. If no direction
+exists, the initializer is zero, no arbitrary axis is invented, and the constant
+remains available. Near uniform allocation, delta m_ig=mu_g l_g times centered
+activation, so the initial molecular tangent follows v up to a common scale.
+It is not correct to feed count v directly as a dimensionless logit loading.
 
-Thus the origin tangent follows the measured native count program up to a common
-scale. Directly using v as a logit loading would multiply it by mu again and
-change its direction. At finite activation the nonlinear field is not asserted
-to equal a linear molecular effect. A tiny mu can make C large and reduce
-amplitude efficiency; that is a real limitation rather than hidden rescaling.
+The ordinary basal-PC initializer is fitted inside the same training boundary.
+Center observed native counts by their observed scene/gene mean, set missing
+residual entries to zero, weight by the existing equal-group observed-entry
+weights and take the leading right singular vector. This is a raw count-space
+axis; divide its positive-budget coordinates by mu and normalize to unit L2.
+Orient its largest-magnitude count coordinate positively for deterministic
+initialization. A numerically zero residual matrix supplies no direction. This
+uses only F native spatial variability, not H values or molecular response labels.
+It is an initializer, not a claim that RNA variance is image-predictable.
 
-Since |q|<=1 and |l|<=1, scores lie in[-1,1], giving
+The actual task-driven direction is learned through the image activation and
+whole-scene count objective:
 
-    exp(-2) <= m_ig/mu_g <= exp(2)   for positive mu_g.
+    L=R_native(m_theta,l)+lambda_theta||theta||^2/2
+      +beta||l-l_0||^2/2,   ||l||_2=1, l_g=0 if mu_g=0.
 
-This limits spatial variance and how much budget can be assigned to unobserved
-training rows. It does not prove transfer. The ordinary allocation control uses
-s_i=tanh(h_i V) with an independent score per gene under the SAME scene budget
-and range bound. It has more output parameters and is deliberately a strong
-control. A measured contrast loading, the essentially equivalent endpoint loading,
-an ordinary free-gene allocation and the unchanged constant separate the value
-of molecular sharing from budget normalization. No special contrast superiority
-is assumed after the measured endpoint tie.
+The fixed prospective beta is.01. Molecular and PC-anchored learned controls use
+the same beta, architecture, initialization distribution, loading norm, optimizer
+steps and coefficient selection. Their differing prior direction is the intended
+information difference. The API also permits beta0 as an explicitly declared
+ordinary alternative, not a hidden extra arm or post-outcome search. The reference
+penalty fixes one orientation of the (q,l) versus(-q,-l) sign symmetry; it does not
+identify a biological latent program.
 
-For group-held fitting use an external dimensionless molecular ratio r from the
-source reference, not a direction pre-calibrated using all native F labels.
-Within each fold form v_fold=mu_fold*r and apply the loading rule. This keeps the
-mean/scaler/zero-budget support inside that fold. The source reference still
-requires an appropriate assay/context interpretation; a PBMC program does not
-become tissue-causal merely because it constrains a field.
+A zero activation makes the data loading gradient zero at initialization and can
+leave a bilinear model at an unhelpful saddle. The matched rank-one arms therefore
+start w from the same seeded normal distribution with standard deviation.01,
+while the independent alpha0 predictor still contains the EXACT constant. No
+initial random allocation is forced to be accepted. Hidden weights/scalers and
+all other work are matched. This is a deliberate learning repair, not a seed sweep.
+
+Let G_ig=partial R/partial s_ig be the full normalizer covector from section4. The
+additional ambient derivative is
+
+    g_l=sum_i q_i G_i + beta(l-l_0).
+
+It changes direction only through variation correlated with the H activation;
+its supervision remains native counts. Image and loading derivatives are computed
+at the same parameter state. After the image Adam update is prepared, restrict
+g_l to active genes, project to the sphere tangent and retract:
+
+    g_tan=g_l-l(l^T g_l),
+    l_new=(l-eta g_tan)/||l-eta g_tan||_2.
+
+The loading step uses the same fixed learning rate as the image branch, with no
+new loading optimizer/search. Inactive gene coordinates stay zero; zero loading
+stays zero. The bound, scene mean and positivity hold after every retraction.
+Finite projected optimization need not find the global optimum. Checkpoint
+commit still uses actual native raw-risk reduction, not the prior objective.
+
+The result is a task-adapted predictive loading, not a validated biological or
+causal program. Save its initial reference, initialization boundary, prior weight,
+selected loading and log-loading alignment. A large rotation can be useful for
+prediction while weakening the biological reference interpretation. A loading
+with high source relevance may still be invisible to the current H representation;
+an ordinary learned axis may legitimately win. Tiny means can dominate coordinate
+conversion, and four adaptive groups can support unstable rotations. These are
+mechanism limitations to investigate, not claims erased by successful gradients.
+
+Mairal et al.'s task-driven dictionary learning provides the important transfer:
+learn a representation for its downstream predictive loss rather than reconstruct
+reference variance alone. Their elastic-net active-set derivative is not copied:
+our explicit H activation and scene normalizer give direct derivatives, with no
+differentiated inner coding solver. Known factor learning and sphere-constrained
+optimization are foundations; the proposed useful increment is image-predictable
+adaptation of measured structure under a protected native budget.
 
 ## 4. Complete whole-scene derivative and finite fit
 
@@ -226,7 +280,9 @@ unchanged. Public operations:
 - program_loading(mu,v); allocate_scores(scores,scene_ids,mu);
 - allocation_score_gradient(m,p,covector,scene_ids);
 - spatial_objective_gradient(params,x,Y,mask,groups,scene_ids,mu,loading,ridge);
-- fit_spatial_field and optional fit_transfer_spatial_field;
+- fit_spatial_field and fit_transfer_spatial_field for the retained fixed/free controls;
+- loading_initializer,adaptive_spatial_objective_gradient,project_loading;
+- fit_rank_one_spatial_field and fit_rank_one_transfer_field for matched learned structure;
 - SpatialField.predict_scene(features,scene_id,complete_row_ids).
 
 The caller supplies the complete native row-ID list from lawful scene metadata.
@@ -237,7 +293,10 @@ scene manifest must itself be truthful; naming a subset complete does not recove
 unseen context. No RNA, source response or per-query fit enters inference.
 
 The small artifact contains mu,feature scaler/order/base reference,gene order,
-fixed loading or ordinary mode,network tensors,final coefficient and configuration.
+fixed/learned loading or ordinary mode,network tensors,final coefficient and
+configuration. Adaptive fields also save reference/loading provenance. New
+cross-fit results expose full F predictions, baselines and masks for independent
+saved rescoring; earlier missing-CF-array limitations remain historical.
 It does not contain foundation weights, optimizer state or copied source closure.
 The runtime recomputes only image scores and scene normalization. Saved state
 supports prediction reload, not trainer resume. Failures during a future actual
@@ -280,7 +339,9 @@ scene-budget uncertainty. The rank-one measured response direction may be too
 restrictive or poorly aligned with morphology; its internal loss is not a reason
 to repeat seeds or another decoder. Develop an image-predictable molecular basis
 or the separately shrunk scene-mean alternative as a complete learning operation
-before a future concentrated H comparison. Existing constraints and alternatives
+before a future concentrated H comparison. The current rank-matched adaptation
+implements that next structure question but has not yet been evaluated. Existing
+constraints and alternatives
 remain inspectable; no extra fitting, broad suite, data rerun or resource action
 is released in this round.
 
@@ -299,8 +360,11 @@ Fit the mean branch by group-level mean squared error with F-local preprocessing
 and fixed ridge; obtain eta_CF from the same bounded quadratic line rule on
 excluded-group mean predictions, refit all F and store its parameters/scaler/
 coefficient. It costs its own group fits and must be counted. Separate fitting
-prevents allocation gradients from silently moving the mean anchor. This is a
-specified alternative, not implemented or tested here. Four F groups may support
+prevents allocation gradients from silently moving the mean anchor. The independently owned scene_budget.py now constructs a related clipped dual-
+ridge scene-mean alternative with fold-local preprocessing and five closed-form
+solves. It remains a separate branch, not an automatic change to this allocation
+comparison or a jointly validated predictor. Its actual execution evidence is
+recorded by its owner/root; the rank-adaptation arms keep the fixed mean budget. Four F groups may support
 only eta0. No product-of-independent-expectations interpretation is asserted.
 
 Losing regimes are concrete. Real scene amplitude shift creates irreducible bias

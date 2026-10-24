@@ -1,13 +1,13 @@
 # VirtualST operating rules
 
-Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. One PLAN and active implementation frontier. V033 root owns canonical records/indexes/Git. Chinese conversation, English files. Current PLAN/STATE/project.json govern; archived queues do not execute.
+Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. One PLAN and active implementation frontier. V034 root owns canonical records/indexes/Git after D380 actual-ID ACK; V033 is permanent ALLSTOP. Chinese conversation, English files. Current PLAN/STATE/project.json govern; archived queues do not execute.
 
 ## Science
 
 - At real continuation read full mandate/current PLAN, then current principles, STATE and relevant original evidence. PROJECT_MAP/components support targeted retrieval.
 - Scientific brainstorm, failure mechanisms, algorithm/model design and code: **gpt-6-astra/low**. Verification/root coordination:6.1-sol/ultra. Delegation fork none; no fallback/substitution or hidden-runtime assertion.
 - Complete a useful changed operation before concentrated real validation. Improving known methods is eligible innovation. Keep fitting/deployment inputs, native counts/masks, patient/source units, finite work and all outcomes explicit.
-- Constructed contracts and finite certificates prove their tested scope. Utility/confirmation/causal/publication claims need corresponding evidence. Current frontier: `knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md` and selected prototype in its manifest; stagewise_native_risk remains a reusable baseline. Use PLAN14.8 and actual outcomes for the next lean operation.
+- Constructed contracts and finite certificates prove their tested scope. Utility/confirmation/causal/publication claims need corresponding evidence. Current frontier: `knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md` and selected prototype in its manifest; stagewise_native_risk remains a reusable baseline. Use PLAN14.9 and actual outcomes for the next lean operation.
 - User owns final mainline/material resources. Ordinary authorized work proceeds. Server OFFLINE; demonstrate concrete need before server connection/task.
 
 ## Lean records and versions — D363
@@ -25,6 +25,6 @@ Read current thread registry before dispatch; independent scopes only. Root inte
 
 Authorized owned-private sync checks actual diff/staging/branch, sensitive patterns, bytes and relevant validation; verify account/private destination/remote result. No force/public/PR/contact/automation beyond scope. Raw data/weights/restricted papers/credentials remain outside Git.
 
-At an observed actual compaction save/verify a compact active checkpoint and create one successor under docs/agents/continuation.md. Root32/app22,next35/25 unchanged by D363. Reading old history creates no event.
+At an observed actual compaction save/verify a compact active checkpoint and create one successor under docs/agents/continuation.md. Root33/app23,next35/25; current continuation receipt governs actual counters. Reading old history creates no event.
 
 Exact old rules: `archive/project_reset_20261024/records_before_reset/AGENTS.md`. This current file supersedes repeated folder-copy/history/checkpoint workflows; original scientific outcomes and authorizations remain traceable.

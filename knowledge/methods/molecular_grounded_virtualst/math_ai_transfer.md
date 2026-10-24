@@ -165,3 +165,148 @@ The subsequently verified decomposition puts67.63% of full-versus-FMean excess i
 At the uniform field, the count tangent is mu_g times the logit loading. To represent mapped count direction v, use L_g=v_g/mu_g on positive means and zero on mean-zero/direction-zero coordinates, then normalize the entire loading by one common factor. This preserves the tangent direction; inserting independent per-gene floors would rotate it. Bounded program activation limits finite spatial contrasts, while the exact nonlinear allocation need not equal the linear tangent away from zero.
 
 A complete prospective transfer-control alternative is a group-cross-fitted amplitude. Fit the same field on each three-group F boundary and predict its excluded complete scene using that boundary's mean. With group-equal held residual e and candidate spatial direction v, compute alpha_CF=clip(sum(w*e*v)/(sum(w*v²)+lambda),0,1), including unchanged alpha0. Refit the field on all F and keep alpha_CF fixed for deployment. This uses four fitting-fold trajectories plus one refit; it is a genuine extra cost, not one fit. It addresses observed spatial variance without H-based rescue, though neither its small-group estimate nor the all-F refit is guaranteed to transfer. Current tiny construction tests do not implement or evaluate this prospective selector and do not require a learning gain.
+
+## 12. Separate image-only scene budgets
+
+The fixed field budget is now complemented by a small independent estimator in `src/virtualst/scene_budget.py`; this is source construction, not a newly measured gain. Its initial scope is explicit: one complete scene per reported group, one target row per group. Target gene means use observed native entries only. Scene image descriptors concatenate the mean and population SD of all frozen descriptor rows, including supports with absent RNA. Thus unequal numbers of spots do not turn into unequal donor replication.
+
+For each excluded F group, fit descriptor and gene-target mean/SD only on the remaining groups. Standardized descriptors are divided by sqrt(descriptor dimension), so uniformly duplicating all coordinates does not multiply the kernel scale. A fixed ridge1 solves the group-size dual system; no feature selection, nested nonlinear head or iteration-cap search is used. Transform predictions back to count coordinates and clip negatives to zero. The fold's pooled group mean is the constant comparison. Fit eta in[0,1] by the actual held-group raw-mean risk against that baseline, accepting only the existing finite improvement rule; eta0 is valid. Refit the same ridge on all F and deploy `(1-eta)*pooled_F + eta*positive_ridge(scene_H)`.
+
+Both the unshrunk closed-form candidate and pooled baseline are retained in cross-fitted arrays for direct comparison; histories record the fitting boundaries, scalers, scalar A/B/eta and work. Four F groups require five tiny linear solves and zero Adam updates. The fitted artifact stores only image descriptor/gene identity, scalers, coefficients, pooled counts, eta and configuration. Prediction uses the complete H scene and fixed state, with no RNA or per-query fitting. The output is an explicit gene-mean vector; an allocation module can consume it but cannot update its parameters or alter the budget through a shared trainable branch.
+
+This improves a concrete restriction: real scene mean shifts become representable while the strong constant mean remains available. It can still lose with four noisy/adaptive groups, shifts outside the descriptor support, or distinct tissue organizations sharing mean/SD. Its group-to-scene contract must be redesigned before treating multiple slides from one donor as independent targets. Cross-fitted shrinkage is not a generalization guarantee. Constant pooled means and the same unshrunk ridge are essential controls; any future richer scene representation must preserve that comparison and record its extra cost. No actual F or H run was performed while constructing this module.
+
+## 13. D381 next operation: image-conditioned signed molecular exchange (2026-10-25)
+
+**Decision, proposed and unexecuted.** After the current matched-rank discriminator,
+implement finite signed molecular exchange *inside* the native allocation map.
+This replaces a single shared loading with an image-dependent propagation
+operator acting on gene-specific evidence. It uses the existing measured response
+ratio and frozen H features; it requires no new molecular acquisition. Current
+rank-one and separate scene-budget source remain frozen. This section reports no
+new fit, test or efficacy result.
+
+Source reconstruction: [CellOracle original Methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC9946838/)
+uses context-specific gene models and propagation after perturbation; section9
+records the previously read Methods scope. [GEARS official source](https://raw.githubusercontent.com/snap-stanford/GEARS/master/gears/model.py)
+uses graph-refined gene representations and a cross-gene residual decoder;
+section1 records the previous code-reading scope. Their useful change is
+contextual propagation between genes instead of an independent readout. Our
+available Kang contrast is **not** their regulatory graph, intervention model,
+or evidence of a breast-tissue mechanism. The signed co-response graph below is
+a proposed associative inductive bias derived from that contrast. The finite
+positive lift and its derivatives below are our construction, not a claimed
+source theorem. Existing source-linked history and reading index are reused;
+no fresh full-paper reading or external evidence is claimed.
+
+### Object and internal revision
+
+A fixed endpoint cone again ties every prediction to the measured response; a
+signed linear smoothing penalty only changes the objective. Select instead a
+finite, H-conditioned signed exchange computation, with an ordinary full-gene
+input and exact identity endpoint. This permits context-dependent coactivation
+and opposite-direction activation while retaining directions absent from the
+reference. It is neither a perturbation forecast nor molecule conservation.
+
+Within each fitting fold, retain its active genes A={g:mu_g>0}, scalers and
+complete-scene contracts. Let r_g be the already available external dimensionless
+response/control contrast; use its existing missing/support mask. On supported
+nonzero pairs g<h set sigma_gh=sign(r_g*r_h) and
+
+    c_gh = |r_g*r_h| / max(1, max_g sum_(h != g) |r_g*r_h|).
+
+Unsupported/zero-reference genes have no reference edges and retain independent
+image prediction. This does not fabricate correlations from missing values.
+At H support i let h_i=tanh(x_i U+a), v_ig=tanh(h_i W_g+b_g), and lift the
+bounded gene evidence into two positive channels:
+
+    u_i,g,+^(0)=(1+v_ig)/2;  u_i,g,-^(0)=(1-v_ig)/2.
+
+Use symmetric edge descriptors e_gh=[1, |r_g-r_h|/s, |r_g+r_h|/s,
+|r_g*r_h|/s^2], with s=max_g |r_g| (all-zero r gives identity). An H-dependent
+gate a_i,gh=sigmoid(h_i^T B e_gh+b) learns which molecular relations can help
+predict native counts from that image context. c is fixed; B,b learn only from
+paired F raw-count loss. No RNA-derived context gate exists at deployment.
+
+Build a symmetric 2|A| graph: connect (g,+) to (h,+) and (g,-) to (h,-) when
+sigma=+1; connect (g,+) to (h,-) and (g,-) to (h,+) when sigma=-1. Each edge
+has weight w_i,gh=c_gh*a_i,gh. Let L_i be its graph Laplacian and
+
+    P_i=I-L_i/2;  u_i^(k+1)=P_i u_i^(k), k=0,1 (K=2 fixed),
+    z_ig=u_i,g,+^(2)-u_i,g,-^(2),
+    m_ig=N_scene * mu_g * softmax_scene(z_.g)_i.
+
+Rows of L have degree<=1 by construction, so P is nonnegative and stochastic;
+channels stay in[0,1], z stays in[-1,1], and the existing exp(+-2) allocation
+bound holds. Complementary channels remain complementary because the lifted
+operator commutes with channel swap and preserves constants. Two exchanges
+propagate signed, image-specific information along paths without an equilibrium
+solve. Native scene budgets are restored by the last normalization, not by
+claiming gene-space exchange represents biochemical conversion. With K finite,
+independent gene directions are attenuated selectively rather than projected
+onto a fixed response axis. No channel state is interpreted as expression count.
+
+### Complete learning and deployable state
+
+Minimize the existing observed-entry, equal-reported-group raw-count squared
+risk plus fixed ridge on U,W,B. Use the existing finite full-scene optimizer and
+checkpoint/constant-commit schedule; initialize U,W exactly as the corresponding
+free-gene control, B=0,b=logit(.1). Reference magnitudes are fixed before F folds;
+feature scalers and mu are fold-local. Keep K=2 and the same finite steps; no
+per-edge fitting targets or learned response labels are introduced. The ordinary
+identity propagation uses the same v and exact same parameter initialization.
+
+The complete-scene logit covector remains dR/dz_jg=m_jg*c_jg-p_jg*sum_i m_ig*c_ig.
+Lift it with opposite signs into the final two channels. Reverse through each
+exchange by du^(k)=P_i^T du^(k+1). For each lifted edge (a,b), its contribution is
+
+    dR/dw_ab = -1/2 sum_(k=0,1)
+                (du_a^(k+1)-du_b^(k+1))*(u_a^(k)-u_b^(k)).
+
+Sum both channel-copy edges for one gene pair; multiply by c_gh*a*(1-a),
+backpropagate through h^T B e+b, and add the independent v path into h. This
+includes the image dependence of the operator; detaching P is wrong. Mask RNA
+before residual arithmetic, but propagate all full-scene support logits.
+
+Use the existing group-excluded wrapper and its saved crossfit arrays to learn
+one spatial shrinkage against the constant, then refit once on all F. Keep the
+separate image-only scene-budget estimator fixed/independently fitted when
+composing it; no target means are read from H. Save gene IDs/support, r and c,
+edge descriptors/signs, scalers, U,W,B,b, K, mu, selected checkpoint and shrinkage,
+source/config identities, fold predictions and operation counts. Deployment is
+H features -> gene evidence -> two exchanges -> full-scene normalization ->
+frozen convex shrinkage; queries only slice the computed scene. No RNA, teacher,
+optimizer, eigendecomposition or molecular simulator is present at deployment.
+For G active genes the dense reference implementation costs O(N G^2 K) and
+O(G^2+N G K) streamed working state; do not claim the old rank-one runtime.
+
+### Decisive comparison, losing regime and implementation boundary
+
+Strong ordinary control: the current full-gene bounded allocation network with
+same image features, native loss, budget and crossfit rule. Strong same-information
+control: a shared gene-conditioned MLP receiving h_i, a learned gene embedding
+and the same r_g/sign/support values, producing bounded z directly, with disclosed
+matched or greater parameter/work allowance. It can use the entire measured
+program without forced exchange. Include identity exchange and H-independent
+exchange to distinguish molecular information from generic smoothing and
+context routing; these are one grouped comparison, not separate H studies.
+
+A credible loss is reference-transfer mismatch: IFN co-response in CD14 cells
+can merge unrelated breast-tissue image signals or suppress useful gene-specific
+variation. A noisy gate fitted to four groups can amplify this mismatch; the
+constant/shrinkage endpoint protects neither every future group nor the all-F
+refit. With weak molecular edges the extra computation may simply tie identity.
+A genuine gain must beat the strongest direct same-information alternative in
+native risk; lower graph energy is not evidence of utility or mechanism.
+
+Next code-ready scope, only after the current source/evidence boundary closes:
+a separate molecular_exchange_field module reusing existing fold/budget/risk and
+shrinkage interfaces, with the explicit two-step reverse pass above. First resolve
+positivity/bounds, signed-channel derivative and identity equivalence in one
+small constructed check; then integrate a single concentrated F-only comparison
+if the root judges the completed discriminator evidence supports it. Do not
+alter the running rank-one implementation or prescribe an H run per edit.
+
+### Bounded new-source distinction (2026-10-25)
+
+Freshly checked [Tracing causal cascades underlying biological state changes](https://www.nature.com/articles/s41592-026-03273-w): published22October2026, explicitly a Research Briefing, not the primary Methods article. Its main link is Zhang et al., [CauTrigger: deciphering biological system state transitions by hierarchical causal decomposition](https://www.nature.com/articles/s41592-026-03274-9), an Article published the same day. The accessible primary abstract describes a hierarchical latent-variable model with do-calculus and separation of causal/spurious factors; the page exposes data/code availability but gates the Methods behind subscription. Reading depth here is article type, abstract, availability and main-link verification only; no derivation, identification assumptions or code were inspected. It does not presently justify replacing section13's associative signed-exchange operation or labeling its gates causal. A future causal extension would need the actual identification assumptions and suitable regulatory-layer observations; existing response signs plus native prediction loss supply neither. This bounded lead changes source classification, not the selected computation or its execution status.

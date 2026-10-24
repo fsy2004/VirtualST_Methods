@@ -2,12 +2,12 @@
   "schema": "virtualst.molecular_construction.v1",
   "date": "2026-10-24",
   "method_id": "molecular_spatial_field",
-  "status": "INTERNAL_SPATIAL_FIELD_MATH_AND_F_RUNTIME_COMPLETE_REAL_H_GAIN_UNMEASURED",
+  "status": "TASK_ADAPTED_MOLECULAR_LOADING_RANK_MATCHED_SOURCE_READY",
   "scientific_efficacy": "UNKNOWN",
   "response_causality": "NOT_ESTABLISHED",
   "real_data_execution": true,
   "foundation_weights_loaded": false,
-  "current_operation": "Bounded whole-scene native-count allocation around Fmean; full coupled gradient, scalarconstant option and group-cross-fitted spatial shrinkage",
+  "current_operation": "Joint H-activation and unit-sphere loading adaptation under whole-scene native budget; matched ordinary PC rank-one control",
   "equation": "m=(1-alpha_F*gamma_CF)*mu_F+alpha_F*gamma_CF*Nscene*mu_F*softmax_scene(bounded morphology score); observed native raw risk with exact coupled normalizer gradient",
   "basal_training": "Finite full-gradient raw native fitting around F-only group mean budget; actual F scalar commit and group-excluded transfer shrinkage; all nuisance means/scalers re-estimated inside each F fold",
   "molecular_bank": "explicit positive fixed-scale B_p=E_ref[D(T_p(S))|state k]; actual foundation/operator provenance required before real use",
@@ -53,12 +53,12 @@
     "fits": 2,
     "exit_code": 0,
     "wall_seconds": 1.9762976,
-    "measure_native_mse": 1.1806448679445072e-05,
-    "direct_native_mse": 9.374706222737805e-06,
+    "measure_native_mse": 1.1806448679445072E-05,
+    "direct_native_mse": 9.374706222737805E-06,
     "measure_response_mse": 0.00015254678403721076,
     "direct_plus_known_operator_response_mse": 0.00017719891586159115,
     "pooled_state_response_mse": 2.504678435707793,
-    "measure_new_gene_mse": 1.5388817650715827e-05,
+    "measure_new_gene_mse": 1.5388817650715827E-05,
     "affine_control_agrees": true,
     "basal_alias_responses": [
       1,
@@ -66,7 +66,7 @@
     ]
   },
   "interpretation": "Prior measured RNA and H program-metric trials were negative. Current mean-budget field computation and F-only learning execute; ordinary free-gene control is stronger. No molecular advantage or current field H benefit is established.",
-  "next": "Continue internal image-predictable molecular structure, same-rank ordinary controls and scene-budget assumptions from actual failures; complete mechanism before later concentrated validation, no pairedHversion-loop",
+  "next": "Root/testauthor freeze exact small checks and modestF-only matched-rank discriminator before execution; noHretry/seedgrid or biologicalprogramclaim",
   "source_trace": "CONSTRUCTION.md#8-original-sources-and-precise-reuse",
   "decision": "D378",
   "independent_check": {
@@ -211,12 +211,12 @@
     "wall_seconds": 1.333029,
     "direct_native_mse": 0.00015846429503528896,
     "same_mixture_linear": {
-      "true_basal_response_mse": 1.6868354996074029e-06,
+      "true_basal_response_mse": 1.6868354996074029E-06,
       "h_response_mse": 0.015440995198805978
     },
     "operators": {
       "mixture_trained": {
-        "true_basal_response_mse": 1.9536019012412153e-06,
+        "true_basal_response_mse": 1.9536019012412153E-06,
         "h_response_mse": 0.015432118743338387,
         "h_vs_true_basal_response_mse": 0.01533119740711707,
         "native_mse": 0.00015846429503528896,
@@ -272,14 +272,14 @@
       ],
       "before_mixture_vs_pooled_mse": 0.0006845982888144081,
       "identity_max_change": 0.0,
-      "zero_regulation_commutation_max_difference": 2.220446049250313e-16,
+      "zero_regulation_commutation_max_difference": 2.220446049250313E-16,
       "interpretation": "The pooled comparator recomputes its equilibrium offset at pooled basal input; the gap includes this anchoring change and nonlinear propagation. Zero regulation gives affine production/decay and should commute. This is one mechanism illustration, not evidence of real perturbation validity."
     },
     "alias": {
-      "basal_max_difference": 4.440892098500626e-16,
+      "basal_max_difference": 4.440892098500626E-16,
       "response_mse_separation": 0.00044932243028525577,
       "equal_pair_minimum_average_mse": 0.00011233060757131394,
-      "model_prediction_max_difference": 1.7763568394002505e-15
+      "model_prediction_max_difference": 1.7763568394002505E-15
     }
   },
   "recoverability_interpretation": "No material nonlinear gain over same-mixture linear; true-basal worse. Pure-state failure supports native-mixture support. H-side response-sensitive error dominates; dynamics witness constructed with pooled reanchoring confound explicit.",
@@ -336,25 +336,25 @@
       "optimizer": "Adam moments restart equally for all continuations; baseline params/scalers shared",
       "selection": "Each arm minimum scheduled training metric risk; no held target selection"
     },
-    "reference_true_basal_mse": 1.6868354996074029e-06,
+    "reference_true_basal_mse": 1.6868354996074029E-06,
     "arms": {
       "identity": {
-        "native_mse": 1.5361881020401613e-05,
+        "native_mse": 1.5361881020401613E-05,
         "response_mse": 0.0013158467796221117,
         "raw_negative_entries": 0,
-        "start_native_raw_risk": 8.580787232942823e-05
+        "start_native_raw_risk": 8.580787232942823E-05
       },
       "diagonal": {
-        "native_mse": 1.5528896456001836e-05,
+        "native_mse": 1.5528896456001836E-05,
         "response_mse": 0.0008307367869031908,
         "raw_negative_entries": 0,
-        "start_native_raw_risk": 8.580787232942823e-05
+        "start_native_raw_risk": 8.580787232942823E-05
       },
       "full_molecular": {
-        "native_mse": 1.4375315135421312e-05,
+        "native_mse": 1.4375315135421312E-05,
         "response_mse": 0.0007168617067146061,
         "raw_negative_entries": 0,
-        "start_native_raw_risk": 8.580787232942823e-05
+        "start_native_raw_risk": 8.580787232942823E-05
       }
     }
   },
@@ -367,7 +367,7 @@
   "current_document": {
     "path": "CONSTRUCTION.md",
     "purpose": "Single concise current regulator supplier, native-mixture scenario and H-sensitivity learner; earlier full constructions preserved in Git",
-    "bytes": 25651
+    "bytes": 30172
   },
   "initial_measure_equation": "h_p(H,g)=sum_k softplus(MLP_theta(H))_k B_p[k,g]",
   "initial_discriminator": "tests/molecular_native_measure/run_discriminator.py",
@@ -641,7 +641,7 @@
       "hidden": 8,
       "seed": 17,
       "learning_rate": 0.03,
-      "ridge": 1e-06,
+      "ridge": 1E-06,
       "anchor_steps": 250,
       "steps_per_continuation": 250,
       "total_adam_steps": 1500
@@ -804,7 +804,7 @@
       "steps": 100,
       "learning_rate": 0.01,
       "seed": 17,
-      "ridge": 1e-06,
+      "ridge": 1E-06,
       "checkpoint_every": 10,
       "alpha_ridge": 0.0
     },
@@ -818,7 +818,7 @@
         "crossfit_actual_delta": 0.01305772591715737,
         "all_F_mse": 4.394181536290717,
         "constant_mse": 4.711842848704723,
-        "max_scene_budget_error": 2.220446049250313e-15
+        "max_scene_budget_error": 2.220446049250313E-15
       },
       "free_gene": {
         "gamma_CF": 0.306930209644816,
@@ -827,7 +827,7 @@
         "crossfit_actual_delta": 0.02879590850931546,
         "all_F_mse": 3.987068178675604,
         "constant_mse": 4.711842848704723,
-        "max_scene_budget_error": 2.4424906541753444e-15
+        "max_scene_budget_error": 2.4424906541753444E-15
       }
     }
   },
@@ -852,5 +852,40 @@
   },
   "prior_metric_equation": "M(H)=I+kappa*J(H)J(H)^T/s; minimize observed native e^T M e/(2 D N_d) with fixed H-only anchor and molecular operator",
   "prior_metric_training": "Observed-only H-native quadratic under frozen SPD molecular response metric; same-anchor full gradients/Adam; scheduled own-metric checkpoint selection, raw native risk separately reported",
-  "current_learning_driver": "tests/molecular_native_measure/run_spatial_f_internal.py"
+  "current_learning_driver": "tests/molecular_native_measure/run_predictable_structure_f_pilot.py",
+  "adaptive_loading": {
+    "module": "src/virtualst/molecular_spatial_field.py",
+    "rank": 1,
+    "same_rank_controls": [
+      "fixed molecular L2",
+      "learned molecular L2",
+      "learned F-basal-PC L2"
+    ],
+    "strong_control": "ordinaryfreegene largeroutputcapacity retained",
+    "objective": "native rawrisk+bodyridge+beta/2||l-l0||²;beta.01fixed",
+    "gradient": "ambientgl=sum_i q_i*fullscene_scorecovector_i+beta(l-l0), bodyandloading sameparameterstate",
+    "constraint": "unitL2 sphere onpositive-mu genes; tangentstep/retraction; zeroaxis remainszero",
+    "initialization": "same seeded body; V normal std.01 avoidszeroactivation loading saddle; alpha0 constantindependent",
+    "PC": "F-onlyscene-centered rawcountresiduals weightedgroup-equal; PCA countaxis convertedbyfoldmu thenL2normalized",
+    "prior": "externaldimensionless molecularresponse/control ratio, noallFnativecalibration insidefold",
+    "fit": "same100step defaults; bodyAdam/loadingprojectedgradient; selectednative risknotpriorobjective",
+    "crossfit": "group-excludedinitializers/means/scalers+allFrefit, D+1 fits; outputsCFpreds/bases/masks forrescore",
+    "state": "learnedloading+initialanchor/provenance/beta/logalignment; no biologicalidentificationclaim",
+    "scope": "Five targeted constructed checks PASS0.488s; matched-rank real F-only pilot prospectively fixed but not executed; older fixed-Linf result retains original interpretation"
+  },
+  "scene_budget_alternative": "independent scene_budget.py branch by peer, no automaticcoupling to loadingcomparison",
+  "predictable_structure_F": {
+    "card": "manifests/predictable_structure_f_pilot_20261024.json",
+    "status": "PROSPECTIVE_FIXED_NOT_EXECUTED",
+    "source_identity": "Exact frozen Git commit and raw source/driver hashes recorded by execution",
+    "work": "20fits/2000Adam/1000sphere + separate5dual solves",
+    "checks": "work/research_hub_20261016/molecular_native_measure/predictable_structure_tests_attempt01.json"
+  },
+  "next_internal_construction": {
+    "operation": "image-conditioned signed molecular exchange",
+    "spec": "knowledge/methods/molecular_grounded_virtualst/math_ai_transfer.md#13-d381-next-operation-image-conditioned-signed-molecular-exchange-2026-10-25",
+    "status": "MATH_COMPLETE_CODE_NOT_YET_IMPLEMENTED",
+    "resources": "Existing molecular ratio and image descriptors only",
+    "scientific_gain": "UNMEASURED"
+  }
 }

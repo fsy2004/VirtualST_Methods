@@ -1,13 +1,13 @@
 {
   "schema": "virtualst.project_components.v1",
   "date": "2026-10-24",
-  "authority": "D371-D378 measured inputs, real negatives and current spatial construction",
+  "authority": "D371-D381 source-linked measured negatives, predictive rank1 construction and separate scene budget; no field H utility",
   "active": [
     {
       "id": "method:molecular_spatial_field",
       "path": "src/virtualst/molecular_spatial_field.py",
       "status": "CURRENT_INTERNAL_MATH_AND_F_RUNTIME_H_UTILITY_UNMEASURED",
-      "purpose": "Mean-budget whole-scene molecular allocation with bounded morphology scores and group-transfer shrinkage",
+      "purpose": "Whole-scene positive allocation with fixed group-mean budgets; fixed/adaptive unit-L2 rank1 molecular or native-PC loading and group-cross-fitted spatial shrinkage",
       "inputs": [
         "complete identified H feature scenes",
         "fitting-only native counts/masks/groups",
@@ -16,7 +16,8 @@
       "outputs": [
         "positive expected native count field with fixed gene mean budget",
         "fullscene result then subset selection",
-        "small model and qualified training history"
+        "small model and qualified training history",
+        "saved crossfit predictions/baselines/masks for descriptive risk replay"
       ],
       "dependencies": [
         "mod:virtualst.molecular_spatial_field",
@@ -1765,14 +1766,19 @@
       "id": "mod:virtualst.molecular_spatial_field",
       "path": "src/virtualst/molecular_spatial_field.py",
       "status": "CURRENT_INTERNAL_MATH_AND_F_RUNTIME",
-      "purpose": "Mean-budget whole-scene molecular allocation with bounded morphology scores and group-transfer shrinkage",
+      "purpose": "Whole-scene positive allocation with fixed group-mean budgets; fixed/adaptive unit-L2 rank1 molecular or native-PC loading and group-cross-fitted spatial shrinkage",
       "interfaces": [
         "SpatialField",
         "ScenePrediction",
         "allocate_scores",
         "allocation_score_gradient",
         "fit_spatial_field",
-        "fit_transfer_spatial_field"
+        "fit_transfer_spatial_field",
+        "adaptive_spatial_objective_gradient",
+        "project_loading",
+        "loading_initializer",
+        "fit_rank_one_spatial_field",
+        "fit_rank_one_transfer_field"
       ],
       "dependencies": [
         "mod:virtualst.stagewise_native_risk"
@@ -1781,13 +1787,49 @@
       "evidence": "knowledge/methods/molecular_grounded_virtualst/construction.json",
       "tests": [
         "tests/molecular_native_measure/test_spatial_field.py",
-        "tests/molecular_native_measure/run_spatial_f_internal.py"
+        "tests/molecular_native_measure/run_spatial_f_internal.py",
+        "tests/molecular_native_measure/test_predictable_structure.py"
       ],
       "source_lifecycle": "CURRENT_SCOPED_RESEARCH_SOURCE",
       "selection": "CURRENT_DEPENDENCY_OR_CANDIDATE",
       "scientific_evidence": "Read exact evidence scope; computation is not H utility",
       "source_files": 1,
-      "source_bytes": 13401
+      "source_bytes": 25556
+    },
+    {
+      "id": "mod:virtualst.scene_budget",
+      "path": "src/virtualst/scene_budget.py",
+      "status": "INTERNAL_CONSTRUCTED_CHECKS_PASS_REAL_F_NOT_YET_EXECUTED",
+      "purpose": "Image-only full-scene gene-mean budget estimator with equal-group supervision and held-group shrinkage",
+      "interfaces": [
+        "BudgetConfig",
+        "SceneBudget",
+        "BudgetFit",
+        "scene_descriptor",
+        "fit_scene_budget"
+      ],
+      "inputs": [
+        "one full identified frozen image-feature scene per reported group",
+        "fitting-only observed native counts and masks"
+      ],
+      "outputs": [
+        "ordered nonnegative mean captured-count vector from image descriptors",
+        "held-group candidates/baselines/targets and zero-inclusive shrinkage eta",
+        "frozen scaler/ridge state"
+      ],
+      "dependencies": [
+        "mod:virtualst.stagewise_native_risk"
+      ],
+      "contract": "knowledge/methods/molecular_grounded_virtualst/math_ai_transfer.md",
+      "evidence": "work/research_hub_20261016/molecular_native_measure/predictable_structure_tests_attempt01.json",
+      "tests": [
+        "tests/molecular_native_measure/test_predictable_structure.py"
+      ],
+      "source_lifecycle": "CURRENT_SCOPED_RESEARCH_SOURCE",
+      "selection": "SEPARATE_OPERATION_NOT_COUPLED_TO_ALLOCATION",
+      "scientific_evidence": "Two constructed budget boundary checks PASS within five-test batch; measured-transfer gain unknown",
+      "source_files": 1,
+      "source_bytes": 9378
     }
   ],
   "parse_errors": [],

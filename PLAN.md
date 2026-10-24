@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version14.8 / D371-D378 /2026-10-24. Sole repository and H&E-to-native-expression goal. Scientific thinking/code Astra/low; coordination/verification6.1-sol/ultra. Requested routing is configuration, not runtime telemetry.
+Version14.11 / D382 internal iteration /2026-10-25. Sole repository and H&E-to-native-expression goal. Scientific thinking/code Astra/low; coordination/verification6.1-sol/ultra. Requested routing is configuration, not runtime telemetry.
 
 ## L0 — Useful outcome
 
@@ -24,11 +24,11 @@ Fixed mean is an explicit restriction; mean shifts remain a losing regime. Bound
 
 1. DONE: small official Kang source58735516B acquired, explicit313barcode map/raw-count units checked,3intakefixtures passed. RNA8donor-reference and realH4reported-group studies completed; all controls, negatives, masks and input/source identity retained. No larger alternative, install, server or new encoder forward.
 2. DONE:4analytic spatial checks and1targeted JSON scalar regression. F-only2families×(4group-excluded+1refit)=10fits/1000updates in19.203s; no H input/prediction/score. Freegene control better. Saved scalar/history/state checks passed, but missing saved CFprediction arrays limit independent rescore. This is internal learning evidence, not H validation.
-3. NEXT: develop image-predictable molecular structure versus same-rank ordinary controls and examine scene-budget assumptions. Complete objectives/derivatives/fit/query/state and losing cases; use only necessary internal checks. Preserve zero-progress/constant outcomes instead of forcing an update.
+3. IN PROGRESS D379: develop image-predictable adaptive molecular structure versus same-rank learned native controls, plus a separate group-shrunk image-only scene budget. Complete objectives/derivatives/fit/query/state and losing cases; use only necessary internal checks. Preserve zero-progress/constant outcomes instead of forcing an update. D382 freezes one20fit/2000Adam/1000sphere F-only pilot plus5separate budget solves in manifests/predictable_structure_f_pilot_20261024.json. Next complete operation is image-conditioned signed molecular exchange (math_ai_transfer section13); code/utility remain unexecuted.
 4. AFTER coherent maturation: prepare one concentrated prospective H-development comparison with strong Fmean/ordinary controls, exact source/inputs and finite cost. All current8HER2STcases are adaptive; globalpatient/clinicalFH/pretraining overlap unresolved. Independent confirmation requires genuinely new source/patient evidence before final claims.
 
 ## Resources and continuity
 
 Server OFFLINE. Protected raw inputs/weights/licenses, original caches, predictions/truth and recovery remain. Deletion uses Recycle Bin only, never empty it. D369 component-level organization:15areas, current semantic modules/IO/dependencies,807reading rows unchanged and historical snapshots explicitly dated. No whole historical payload rehash or source-copy packages.
 
-Root32/app22, cadence review30/20,next35/25 unchanged by this direct work. Source and evidence versions are Git/manifest identities. One PLAN and scoped nonoverlapping writers; latest actual private target is defined by work/research_hub_20261016/private_sync_hub033_D371_D378.json plus Git/API.
+V033 observed compaction transferred to sole V034 after actual-ID ACK: root33/app23, cadence review30/20,next35/25. D379 five targeted checks are complete; the next discriminator is F-only, prospectively fixed and saved-array-rescorable; no field H retry. Five targeted D379 checks PASS0.488s; one new F-only driver/card is prospectively fixed, with separate scene-budget accounting. Source and evidence versions are Git/manifest identities. One PLAN and scoped nonoverlapping writers; latest actual private target is defined by work/research_hub_20261016/private_sync_hub033_D371_D378.json plus Git/API.

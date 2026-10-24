@@ -1,15 +1,15 @@
 {
   "schema": "virtualst.molecular_construction.v1",
   "date": "2026-10-24",
-  "method_id": "molecular_native_measure",
-  "status": "MEAN_BUDGET_MOLECULAR_SPATIAL_FIELD_SOURCE_READY",
+  "method_id": "molecular_spatial_field",
+  "status": "INTERNAL_SPATIAL_FIELD_MATH_AND_F_RUNTIME_COMPLETE_REAL_H_GAIN_UNMEASURED",
   "scientific_efficacy": "UNKNOWN",
   "response_causality": "NOT_ESTABLISHED",
-  "real_data_execution": false,
+  "real_data_execution": true,
   "foundation_weights_loaded": false,
   "current_operation": "Bounded whole-scene native-count allocation around Fmean; full coupled gradient, scalarconstant option and group-cross-fitted spatial shrinkage",
-  "equation": "M(H)=I+kappa*J(H)J(H)^T/s; minimize observed native e^T M e/(2 D N_d) with fixed H-only anchor and molecular operator",
-  "basal_training": "Observed-only H-native quadratic under frozen SPD molecular response metric; same-anchor full gradients/Adam; scheduled own-metric checkpoint selection, raw native risk separately reported",
+  "equation": "m=(1-alpha_F*gamma_CF)*mu_F+alpha_F*gamma_CF*Nscene*mu_F*softmax_scene(bounded morphology score); observed native raw risk with exact coupled normalizer gradient",
+  "basal_training": "Finite full-gradient raw native fitting around F-only group mean budget; actual F scalar commit and group-excluded transfer shrinkage; all nuisance means/scalers re-estimated inside each F fold",
   "molecular_bank": "explicit positive fixed-scale B_p=E_ref[D(T_p(S))|state k]; actual foundation/operator provenance required before real use",
   "changed_operation": [
     "nonlinear molecular response before mixture expectation",
@@ -41,9 +41,9 @@
     "R11 H-only frozen response susceptibility pullback metric"
   ],
   "alternative": "response-observable output metric for native image representation learning",
-  "prototype": "src/virtualst/molecular_native_measure.py",
-  "discriminator": "tests/molecular_native_measure/run_metric_discriminator.py",
-  "small_test": "one reference linear solve with zero Adam updates;250anchor+3same-start250continuations; identity/diagonal/full;1000totalAdam",
+  "prototype": "src/virtualst/molecular_spatial_field.py",
+  "discriminator": "tests/molecular_native_measure/test_spatial_field.py",
+  "small_test": "4 analytic/constructed checks plus 1 targeted JSON regression; actual F-only two-family D+1 fitting path,10fits1000updates; no new H score",
   "compression_status": "single frozen fixed-K known-law discriminator executed; real utility UNKNOWN",
   "peer_integration": "math_ai_transfer.md: conditional observable expectation, basal alias, direct-plus-known-operator control, future image-predictable basis and scene/local alternatives",
   "run": {
@@ -65,15 +65,14 @@
       4
     ]
   },
-  "interpretation": "Known-law aggregation signal; native head loses to direct; small response advantage over strong direct-plus-operator; no real molecular foundation or causal efficacy evidence",
-  "next": "Root commits newfieldsource then4tiny analyticchecks only; sustainedinternalconstruction before any futurepairedHcard; no version-to-realrun release",
+  "interpretation": "Prior measured RNA and H program-metric trials were negative. Current mean-budget field computation and F-only learning execute; ordinary free-gene control is stronger. No molecular advantage or current field H benefit is established.",
+  "next": "Continue internal image-predictable molecular structure, same-rank ordinary controls and scene-budget assumptions from actual failures; complete mechanism before later concentrated validation, no pairedHversion-loop",
   "source_trace": "CONSTRUCTION.md#8-original-sources-and-precise-reuse",
-  "decision": "D370",
+  "decision": "D378",
   "independent_check": {
-    "report": "work/research_hub_20261016/molecular_native_measure/metric_independent_check.json",
-    "sha256": "b48b31769ff6eb73b5034539a8c0013045862adbb8347db08c92a0b2a1031c62",
-    "status": "PASS_NARROW_SAVED_ARITHMETIC_AND_PREDICTION_REPLAY",
-    "scope": "52 saved arithmetic/matrix checks and saved model replay; zero refits or suite repeats"
+    "report": "work/research_hub_20261016/molecular_native_measure/spatial_f_independent_check.json",
+    "sha256": "8861828f9412ab991c25793016f1623e02c13a6819a0dd0dae8cc0652ce28357",
+    "scope": "Saved scalar/history/state only; no originalinputs or CFrefit"
   },
   "current_iteration": {
     "objective": "sum rho_j weighted standardized basal and response quantization error at fixed K",
@@ -359,7 +358,7 @@
       }
     }
   },
-  "current_interpretation": "Measured-program H transfer fails: every neural arm loses to Fgene_mean; full loses all4Hgroups tomean and3/4toidentity. ConstructedR11 signal remains separate. No causal explanation from algebra until saveddecomposition available.",
+  "current_interpretation": "Complete scene coupling and F-onlyCF runtime verified; ordinaryfreegene allocation better than molecular. No newH access/gain, no molecularadvantage. Prior measuredHnegative and comparator-dependent mean/centered decomposition unchanged.",
   "historical_full_constructions": {
     "pre_recoverability": "078bc4b705b9514dfb820a25b5d017082f50ef7e",
     "recoverable": "cede50b3998187cfc09825084ff8b8a4689a0ff8",
@@ -368,7 +367,7 @@
   "current_document": {
     "path": "CONSTRUCTION.md",
     "purpose": "Single concise current regulator supplier, native-mixture scenario and H-sensitivity learner; earlier full constructions preserved in Git",
-    "bytes": 23675
+    "bytes": 25651
   },
   "initial_measure_equation": "h_p(H,g)=sum_k softplus(MLP_theta(H))_k B_p[k,g]",
   "initial_discriminator": "tests/molecular_native_measure/run_discriminator.py",
@@ -380,9 +379,10 @@
     "status": "PASS_SAVED_ARITHMETIC_ONLY"
   },
   "current_run": {
-    "record_pointer": "/sensitivity_run",
-    "source_commit": "9f98fc0ca515cdb47be695ddc4b4d7c43e98eb74",
-    "path": "work/research_hub_20261016/molecular_native_measure/metric_discriminator/run01"
+    "record_pointer": "/spatial_f_internal_run",
+    "source_commit": "3ed4af40076f44ada445cb6bf43aaef68563b527",
+    "path": "work/research_hub_20261016/molecular_native_measure/spatial_f_internal/run01",
+    "H_access": false
   },
   "resource_intake": "knowledge/methods/molecular_grounded_virtualst/resource_intake.json",
   "bank_intake": {
@@ -743,7 +743,7 @@
     "fit": "finiteAdam default100steps,hidden8,lr.01,seed17,ridge1e-6; actualrawrisk scalarcommit toconstant; alpha0validstall",
     "transfer": "optional group-excludedFfields then analyticgammaCF andallFrefit;D+1fits; externaldimensionlessprogramratio, foldlocalmu/scaler",
     "deployment": "full declared scene then slice; no queryRNA, no subsetrenormalization",
-    "artifact": "smallmu/scaler/loading/params/alpha/config, no weights or optimizer",
+    "artifact": "small fitted mean/scaler/loading/native-head parameters/alpha/config; no foundation weights or optimizer",
     "controls": [
       "constantFmean",
       "ordinaryboundedgeneallocation",
@@ -774,7 +774,7 @@
   },
   "spatial_analytic_batch": {
     "path": "tests/molecular_native_measure/test_spatial_field.py",
-    "status": "PREDECLARED_NOT_EXECUTED",
+    "status": "PASS_4_ANALYTIC_CHECKS",
     "checks": 4,
     "scope": [
       "scene countbudget/nonnegative/zero/tangent",
@@ -782,7 +782,75 @@
       "completeparametergradient",
       "fullscene-slice andvalidzerostepstall"
     ],
-    "transfer_wrapper": "sourcecomplete_NOT_EXECUTED",
-    "real_H_runs": 0
-  }
+    "transfer_wrapper": "subsequently executed separately onFonly; noHaccess",
+    "real_H_runs": 0,
+    "source_commit": "d2504c76d46f3501883d4399f80975d0a9a4ab12",
+    "wall_seconds": 0.46
+  },
+  "spatial_serialization_check": {
+    "source_commit": "3ed4af40076f44ada445cb6bf43aaef68563b527",
+    "status": "PASS_TARGETED_JSON_CHECK",
+    "change": "line_candidate bool/float serialization types only; numeric rules unchanged"
+  },
+  "spatial_f_internal_run": {
+    "source_commit": "3ed4af40076f44ada445cb6bf43aaef68563b527",
+    "path": "work/research_hub_20261016/molecular_native_measure/spatial_f_internal/run01",
+    "status": "COMPLETE",
+    "H_access": false,
+    "wall_seconds": 19.202999999994063,
+    "peak_owned_rss_bytes": 115326976,
+    "configuration": {
+      "hidden": 8,
+      "steps": 100,
+      "learning_rate": 0.01,
+      "seed": 17,
+      "ridge": 1e-06,
+      "checkpoint_every": 10,
+      "alpha_ridge": 0.0
+    },
+    "total_fits": 10,
+    "total_adam_updates": 1000,
+    "families": {
+      "molecular": {
+        "gamma_CF": 0.558086664652355,
+        "crossfit_half_risk_baseline": 2.6090408603638,
+        "crossfit_half_risk_selected": 2.5959831344466426,
+        "crossfit_actual_delta": 0.01305772591715737,
+        "all_F_mse": 4.394181536290717,
+        "constant_mse": 4.711842848704723,
+        "max_scene_budget_error": 2.220446049250313e-15
+      },
+      "free_gene": {
+        "gamma_CF": 0.306930209644816,
+        "crossfit_half_risk_baseline": 2.6090408603638,
+        "crossfit_half_risk_selected": 2.5802449518544845,
+        "crossfit_actual_delta": 0.02879590850931546,
+        "all_F_mse": 3.987068178675604,
+        "constant_mse": 4.711842848704723,
+        "max_scene_budget_error": 2.4424906541753444e-15
+      }
+    }
+  },
+  "prior_method_id": "molecular_native_measure",
+  "family_id": "molecular_grounded_virtualst",
+  "earlier_prototype": "src/virtualst/molecular_native_measure.py",
+  "real_data_scope": "Measured molecularRNA donorresponse and priorR11 actualHnegative; currentfieldF-onlyinternaltraining, nofieldHscore",
+  "latest_real_H_evidence": {
+    "manifest": "manifests/measured_program_h_pilot_20261024.json",
+    "outcome": "PRIMARY_NEGATIVE",
+    "independent_check": "work/research_hub_20261016/molecular_native_measure/measured_program_h_independent_check.json"
+  },
+  "current_evidence": {
+    "analytic_tests": 4,
+    "analytic_seconds": 0.46,
+    "source_commit": "d2504c76d46f3501883d4399f80975d0a9a4ab12",
+    "type_serialization_test": 1,
+    "type_fix_source": "3ed4af40076f44ada445cb6bf43aaef68563b527",
+    "F_only_run": "work/research_hub_20261016/molecular_native_measure/spatial_f_internal/run01",
+    "F_only_independent_check": "work/research_hub_20261016/molecular_native_measure/spatial_f_independent_check.json",
+    "scope_limit": "SavedCFpredictions absent; scalar algebra/state checked, CVMSE not independently rescored; nofieldHutility claim"
+  },
+  "prior_metric_equation": "M(H)=I+kappa*J(H)J(H)^T/s; minimize observed native e^T M e/(2 D N_d) with fixed H-only anchor and molecular operator",
+  "prior_metric_training": "Observed-only H-native quadratic under frozen SPD molecular response metric; same-anchor full gradients/Adam; scheduled own-metric checkpoint selection, raw native risk separately reported",
+  "current_learning_driver": "tests/molecular_native_measure/run_spatial_f_internal.py"
 }

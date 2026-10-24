@@ -14,3 +14,5 @@ Current facts: STATE/PLAN/project.json. Detailed pre-reset local notes are archi
 Legacy API reuse: use canonical virtualst imports to avoid duplicate class identities; inspect the actual call contract. HOnlySession expects a case-ID mapping, and ImageBank.case_identity returns a string. Construct System before ImageEngine.prepare releases the foundation. A forward-only resource result is not a full-fit budget or efficacy result.
 
 - Navigation lessons from D369: distinguish source lifecycle, scientific evidence and current selection; a mixed package container cannot freeze its active children. Read old registries as dated snapshots. Resolve active spec/manifest dynamically, preserve manual index rows and finish metadata validation before authoritative index writes.
+
+- D376-D378: realprogrammetric Hnegative differs from toy success; mean/centered decomposition is comparator-dependent. Current allocation preserves model budgets, not biology, and F-only transfer scores are training/selection rather than H validation. Keep strong constant/ordinary allocation and same-rank controls.

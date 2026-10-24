@@ -6,7 +6,8 @@ The new positive operation preserves a lawful expected native-count budget for
 each gene over a complete H scene, while learning its spatial allocation through
 a bounded molecular program. Whole-scene derivatives, unchanged allocation and
 cross-group learned shrinkage are part of the operation. This is a constructed
-candidate, not a selected mainline or a new real-data release.
+and F-internally trained candidate, not a selected mainline or a new H validation
+release.
 
 The target remains expected observed captured expression from lawful H&E and
 geometry. A fixed fitting mean is a first-slice modeling restriction, not the true
@@ -210,10 +211,10 @@ observed subset. The masked raw objective remains the specified target. The
 bounded field limits, but does not identify, allocation to unobserved supports.
 A valid gamma0 is a useful outcome when spatial transfer is unsupported.
 
-`fit_transfer_spatial_field` implements this D+1-fit procedure. It has NOT been
-executed in the present tiny analytic batch. The first component fit is likewise
-not evidence of useful learning merely because it returns a valid normalized
-field. No paired-H card or real-data rerun follows this version automatically.
+`fit_transfer_spatial_field` implements this D+1-fit procedure and was subsequently
+exercised once on F only, as recorded below. The analytic batch alone did not
+exercise cross-group training. A valid normalized field or training improvement
+does not establish H transfer. No paired-H card or H rerun follows automatically.
 
 ## 6. Deployment/state and the narrowly authorized internal check
 
@@ -243,14 +244,45 @@ supports prediction reload, not trainer resume. Failures during a future actual
 fit need its registered driver's receipts; this module does not clone the old
 execution framework or claim unexecuted error paths have passed.
 
-Root may execute ONE four-case analytic/constructed batch after source commit:
-scene budget/nonnegativity including zero mu and tangent loading; complete
-normalizer finite differences with an unobserved row; complete molecular parameter
-gradients; and full-scene/slice consistency plus a steps0 zero-target valid stall.
-No useful-fit assertion is forced. This checks the newly changed coupling and
-interfaces, not H accuracy or biological mechanism. The optional cross-group
-wrapper is source-complete but outside that batch's executed scope. No broader
-suite, data rerun, server, weight or installation is released.
+Four small analytic checks passed in0.460s at source
+`d2504c76d46f3501883d4399f80975d0a9a4ab12`: scene budget/nonnegative/zero-mean and
+tangent loading, complete normalizer derivative with an unobserved row, complete
+parameter gradients, and full-scene/slice consistency plus a zero-step valid stall.
+A targeted JSON serialization check also passed at3ed4af; the helper's bool/float
+serialization repair changed no numeric acceptance rule. These checks establish
+only their mathematical/interface scope.
+
+The separate F-only runtime path completed once at
+`3ed4af40076f44ada445cb6bf43aaef68563b527`, saved under
+`work/research_hub_20261016/molecular_native_measure/spatial_f_internal/run01/`.
+It used A-D only: molecular and ordinary free-gene families, each four excluded
+group fits plus one all-F refit,10 fits/1,000 updates total,19.203s wall and
+115,326,976-byte peak RSS. No H feature, count, inference or scoring access occurred.
+
+| F-internal quantity | Molecular | Ordinary free gene |
+|---|---:|---:|
+| Cross-fitted transfer coefficient | .558086664652355 | .306930209644816 |
+| Cross-fitted half-risk before shrinkage | 2.6090408603638 | 2.6090408603638 |
+| Selected cross-fitted half-risk | 2.5959831344466426 | 2.5802449518544845 |
+| All-F fitted MSE | 4.394181536290717 | 3.987068178675604 |
+
+The all-F constant MSE was4.711842848704723. Both all-F refits selected inner
+alpha1; the final coefficient is the cross-fitted shrinkage above. Maximum full
+scene mean-budget error across both families was2.4424906541753444e-15. Both
+runtime paths completed, but the ordinary free-gene control was better. This is
+internal fitting/transfer-coefficient evidence, not a molecular advantage or new
+H gain. These F groups are already adaptive; the cross-fitted risks are also used
+to learn the reported coefficient and are not independent validation estimates.
+
+The next constructive question is which molecular structure is actually
+image-predictable and useful relative to ordinary allocation, while respecting
+scene-budget uncertainty. The rank-one measured response direction may be too
+restrictive or poorly aligned with morphology; its internal loss is not a reason
+to repeat seeds or another decoder. Develop an image-predictable molecular basis
+or the separately shrunk scene-mean alternative as a complete learning operation
+before a future concentrated H comparison. Existing constraints and alternatives
+remain inspectable; no extra fitting, broad suite, data rerun or resource action
+is released in this round.
 
 ## 7. Alternative mean model, losing regimes and prior mechanisms
 

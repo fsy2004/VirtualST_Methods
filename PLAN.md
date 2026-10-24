@@ -1,36 +1,34 @@
 # VirtualST research plan
 
-Version14.6 / D365-D370 /2026-10-24. One repo and H&E-to-native-expression goal. Scientific thinking/code: Astra/low; coordination/verification:6.1-sol/ultra. No fallback/runtime attestation.
+Version14.8 / D371-D378 /2026-10-24. Sole repository and H&E-to-native-expression goal. Scientific thinking/code Astra/low; coordination/verification6.1-sol/ultra. Requested routing is configuration, not runtime telemetry.
 
 ## L0 — Useful outcome
 
-Build a substantial useful VirtualST improvement from lawful H&E/geometry: accuracy, data efficiency, transfer, total cost or a valuable molecular capability. Existing ideas remain eligible foundations. Final mainline/material resources are user-owned.
+Construct a substantial useful algorithm for expected observed captured spatial expression from lawful H&E/geometry, optionally adding well-defined molecular observables. Existing ideas remain eligible for improvement. Final scientific mainline/material resources are user-owned. Nature Methods is a design standard, not an achieved grade.
 
-## L1 — Learn and construct
+## L1 — Actual evidence and work priority
 
-The current failure map remains knowledge/research_hub_20261016/project_reset_20261024/failure_reassessment_v001.md. Finite negative results, incomplete resource runs and missing diagnostics keep their actual meanings. D353 dynamic -20.0871% and fixed-wide +17.2120% remain unchanged. One failed implementation does not reject a direction; prior art does not exclude substantial improvement. Eight cases are adaptive, one source/four reported groups; donor/pretraining/clinical F-H remain unresolved.
+Prior art and one finite failure do not veto a direction. Main effort is original molecular/math-AI learning and complete internal algorithm iterations; small decisive checks answer specific mechanism questions. Source/equations/code precede concentrated validation; an edit is not a new real-study trigger.
 
-D366 prioritizes repeated algorithm construction from original mathematics/AI and molecular foundations. Seek a new useful dimension like molecular virtual perturbation, with an actual changed training/inference operation. Complete and repair promising mechanisms before assessment. Use small, fast, decisive checks; broaden validation after a meaningful positive signal. Avoid general boundary/check expansion as a substitute for innovation.
+The failure map remains knowledge/research_hub_20261016/project_reset_20261024/failure_reassessment_v001.md. New measured-reference and H studies are in manifests/kang_cd14_reference_pilot_20261024.json and measured_program_h_pilot_20261024.json. Conditional fullridge lost the simple measured mean; real H full-program metricMSE5.14891 lost Fgene_mean1.46483 and identity4.44231. All28Hpredictions were sealed before numerical labels. These are finite adaptive negatives; R11's earlier synthetic gain stays synthetic.
 
-## L2 — Current frontier and reusable baseline
+Error decomposition is comparator-dependent: full-minus-Fmean excess32.37%meanbias/67.63%centered, versusidentity73.25%/26.75%. It locates error and does not identify capture/biology. Strong RNA program direction nearly ties endpoint mean; it is not a donor forecast or validated Jacobian.
 
-D365 stagewise_native_risk is implemented at the frozen-descriptor layer, commit e6f787a. Four selection trajectories plus all-F refit, raw-mixture checkpoint commits, fold-local preprocessing, compact artifacts and failure statuses are constructed-verified:14tests and independent saved-state inspection. knowledge/methods/stagewise_native_risk/implementation.json records scope. Real utility remains UNKNOWN; image extraction/joint controls remain external. Reuse it without repeating unchanged checks.
+## L2 — Current complete internal candidate
 
-D368 current candidate: weighted joint basal/response quantization plus H-conditioned molecular amplitudes and a frozen direct native-expression bridge. The direct fitted-gene output is preserved exactly while molecular residuals supply extra queries. Astra/low owns its complete equations, molecular source transfer, internal alternatives/repairs, lean learning operation and one useful small discriminator. Detailed construction: knowledge/methods/molecular_grounded_virtualst/. No final scientific selection or causal utility claim follows from this candidate.
+Current source src/virtualst/molecular_spatial_field.py and knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md: fixed F-only native gene budget, bounded morphology/program allocation over a declared full scene, complete masked cross-row derivatives, a convex constant option and group-cross-fitted spatial shrinkage. Ordinary gene-allocation is a strong capacity-disclosed control. Full scenes are normalized once; query subsets slice the resulting field.
 
-## L3 — Immediate work
+Fixed mean is an explicit restriction; mean shifts remain a losing regime. Bounded fields/group transfer selection also do not guarantee H gains. Molecular loading, ordinary same-rank structure and transferable/learnable mean budgets remain open design choices. Earlier mean-preserving circuits are credited/reused; current operation preserves spatial scene means rather than per-row latent-state means.
 
-1. DONE D363 reset/Recycle Bin recovery and failure map; old resource/backtracking queues stay stopped.
-2. DONE D365 minimal stagewise learner and14-test constructed batch/independent review. Retain one earlier tested snapshot plus Git source; no vNN clones.
-3. DONE D367: original molecular and conditional-observable source transfer, R0-R4 internal revisions, lean molecular_native_measure implementation (04bb1a5), and one coherent response-metric alternative. Source/reading limits live in the construction record.
-4. DONE: single two-fit known-law discriminator,1.976s. Native MSE25.9394% worse than direct; response MSE13.9121% better than direct+same-known-operator. Exact nonlinear/affine and alias witnesses retained. Independent saved arithmetic checked; real utility UNKNOWN, compression untested.
-5. DONE D368: weighted joint quantization and frozen direct-plus-molecular residual bridge; one12→K3,4fit×250step test in2.118s. Native shared-direct output unchanged; response MSE10.1438% below direct+operator and15.1717% below weighted-basal bridge. Oracle native distortion worsened115.8425%, learned response remains7.1953×oracle. Saved arithmetic independently checked; these are one known-law result, not real utility.
-6. DONE/ITERATING: R8 native-mixture-trained recoverable scenario operator and R9 finite regulator production/decay supplier implemented at cede50b. One3fit/750step/1.333s check nearly ties a strong matched linear map; H prediction error dominates. DONE R11: frozen response-sensitivity metric changes actual H-native training. One1.607s,1000-update matched continuation test: full versus identity native/response6.4222%/45.5209% lower, versus diagonal7.4286%/13.7077% lower. Saved model/matrix/arithmetic checks passed; one adaptive construction only.
-7. DONE D369 full-project organization:15area routes/46source nodes, current knowledge/architecture/context entrypoints, protected data/recovery and decisive failure links reconciled; eight small navigation/index regressions PASS. All807reading rows byte-identical. Current method prose29271B with older full versions in Git. Existing component/index schema and stable IDs retained; no data/source relocation.
-8. NEXT: inspect measured molecular-source unit/control/gene schema and prepare a captured-native observation bridge for one small feasibility question. resource_intake.json records Kang IFN (bytes/terms unknown) and Norman genetic perturbations (698680199B,official CC-BY4.0); no payload acquired. Define tissue/assay relevance before a paired H test. Continue complete mechanistic alternatives when data exposes a responsible limitation; broader validation follows useful evidence and material resources/mainline remain user-owned.
+## L3 — Immediate order
+
+1. DONE: small official Kang source58735516B acquired, explicit313barcode map/raw-count units checked,3intakefixtures passed. RNA8donor-reference and realH4reported-group studies completed; all controls, negatives, masks and input/source identity retained. No larger alternative, install, server or new encoder forward.
+2. DONE:4analytic spatial checks and1targeted JSON scalar regression. F-only2families×(4group-excluded+1refit)=10fits/1000updates in19.203s; no H input/prediction/score. Freegene control better. Saved scalar/history/state checks passed, but missing saved CFprediction arrays limit independent rescore. This is internal learning evidence, not H validation.
+3. NEXT: develop image-predictable molecular structure versus same-rank ordinary controls and examine scene-budget assumptions. Complete objectives/derivatives/fit/query/state and losing cases; use only necessary internal checks. Preserve zero-progress/constant outcomes instead of forcing an update.
+4. AFTER coherent maturation: prepare one concentrated prospective H-development comparison with strong Fmean/ordinary controls, exact source/inputs and finite cost. All current8HER2STcases are adaptive; globalpatient/clinicalFH/pretraining overlap unresolved. Independent confirmation requires genuinely new source/patient evidence before final claims.
 
 ## Resources and continuity
 
-Server OFFLINE. No install/large download/server task is released. Lean local construction and necessary tiny checks are authorized; no old real-data card resumes. Protect raw data/weights/licenses/predictions/truth/negative evidence. Deletion uses Recycle Bin only; never empty it.
+Server OFFLINE. Protected raw inputs/weights/licenses, original caches, predictions/truth and recovery remain. Deletion uses Recycle Bin only, never empty it. D369 component-level organization:15areas, current semantic modules/IO/dependencies,807reading rows unchanged and historical snapshots explicitly dated. No whole historical payload rehash or source-copy packages.
 
-Root32/app22; last cadence review30/20,next35/25. D366 is direct user steering, not an observed compaction/chat creation. The same sole repo, current plan and registered writer scopes continue.
+Root32/app22, cadence review30/20,next35/25 unchanged by this direct work. Source and evidence versions are Git/manifest identities. One PLAN and scoped nonoverlapping writers; latest actual private target is defined by work/research_hub_20261016/private_sync_hub033_D371_D378.json plus Git/API.

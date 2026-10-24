@@ -6,10 +6,12 @@ Authority: [PLAN](../PLAN.md), [STATE](../STATE.md), [project.json](../knowledge
 |---|---|---|
 | Research and source selection | PLAN, project.json, thread_registry | One goal/plan and nonoverlapping writer scopes -> selected current internal task |
 | H-only native feature boundary | virtualst.stagewise_native_risk.FixedFeatures | Fixed image/context/native recipe, ordered feature and support IDs -> immutable descriptors; real image extraction remains external to the current molecular slice |
+| Current internal spatial estimator | virtualst.molecular_spatial_field | Fmean budgets + whole-scene H/program scores -> positive allocation and Fgroup-transfer shrinkage; no fieldHutility yet |
+| Measured/native IO | molecular_bank_io, cached_native_io | Explicit raw units/IDs/F-only scales/support masks and sealed score reads |
 | Strong native expression path | molecular_native_measure.fit_measure and direct Model | Fitting counts/masks/groups -> positive H-only native predictor |
 | Molecular reference operation | MolecularBank, regulatory_response_bank | Declared molecular profiles or constructed positive regulator production/decay dynamics -> response observables before native mixtures; actual biological parameters/operator remain a future evidence dependency |
 | Molecular query learning | Current CONSTRUCTION and molecular_native_measure | Reference states/mixtures plus lawful fitting supervision -> observable compression or recoverable scenario operator; current manifest separates executed and unexecuted mechanisms |
-| Molecularly weighted H learning | response_pullback_metric, fit_metric_native | Frozen response susceptibility plus H-only anchor -> changed native H loss/gradients; full/diagonal/identity constructed evidence in current manifest |
+| Retained tested H-metric learner | response_pullback_metric, fit_metric_native | Frozen response susceptibility plus H-only anchor -> changed native H loss/gradients; constructed signal and actual15geneHprimarynegative retained in manifest |
 | Deployment/query | Frozen direct state and declared molecular readout | H descriptors -> native expression and modeled molecular scenario queries; exact estimand follows current construction |
 | Reusable finite training | virtualst.stagewise_native_risk | Fold-local observed-count risk, checkpoint mixtures and F4/refit -> compact predictor/status/receipts; constructed evidence preserved |
 | Evidence and recovery | Exact run/config/source manifests and storage catalogue | Actual results, failures and retained bytes -> source-linked interpretation and recoverable historical execution |

@@ -1,12 +1,36 @@
 {
   "schema": "virtualst.project_components.v1",
   "date": "2026-10-24",
-  "authority": "D369-D370 component organization and current molecular response geometry",
+  "authority": "D371-D378 measured inputs, real negatives and current spatial construction",
   "active": [
+    {
+      "id": "method:molecular_spatial_field",
+      "path": "src/virtualst/molecular_spatial_field.py",
+      "status": "CURRENT_INTERNAL_MATH_AND_F_RUNTIME_H_UTILITY_UNMEASURED",
+      "purpose": "Mean-budget whole-scene molecular allocation with bounded morphology scores and group-transfer shrinkage",
+      "inputs": [
+        "complete identified H feature scenes",
+        "fitting-only native counts/masks/groups",
+        "external dimensionless measured program ratio"
+      ],
+      "outputs": [
+        "positive expected native count field with fixed gene mean budget",
+        "fullscene result then subset selection",
+        "small model and qualified training history"
+      ],
+      "dependencies": [
+        "mod:virtualst.molecular_spatial_field",
+        "mod:virtualst.cached_native_io",
+        "mod:virtualst.molecular_bank_io"
+      ],
+      "spec": "knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md",
+      "manifest": "knowledge/methods/molecular_grounded_virtualst/construction.json",
+      "scientific_gain": "No H utility established; freegene stronger in F-only comparison"
+    },
     {
       "id": "method:molecular_native_measure",
       "path": "src/virtualst/molecular_native_measure.py",
-      "status": "RESPONSE_GEOMETRY_H_LEARNING_CONSTRUCTED_SIGNAL",
+      "status": "RETAINED_LEARNER_AND_COMPARATOR_REAL_H_PRIMARY_NEGATIVE",
       "purpose": "Molecular response geometry changes native H learning; regulatory supplier and scenario readouts retain their exact evidence scope",
       "inputs": [
         "identified frozen H descriptors",
@@ -23,8 +47,10 @@
         "legitimate molecular bank/units/operator for future real use"
       ],
       "spec": "knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md",
-      "manifest": "knowledge/methods/molecular_grounded_virtualst/construction.json",
-      "scientific_gain": "UNKNOWN"
+      "manifest": "manifests/measured_program_h_pilot_20261024.json",
+      "scientific_gain": "Tested15geneHconfiguration negative; whole direction not rejected",
+      "selection": "REUSABLE_BUILDING_BLOCK_AND_COMPARATOR",
+      "historical_spec": "9f98fc0ca515cdb47be695ddc4b4d7c43e98eb74:knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md"
     },
     {
       "id": "method:stagewise_native_risk",
@@ -46,7 +72,8 @@
       "manifest": "knowledge/methods/stagewise_native_risk/method.json",
       "scientific_gain": "UNKNOWN",
       "implementation": "knowledge/methods/stagewise_native_risk/implementation.json",
-      "source": "src/virtualst/stagewise_native_risk"
+      "source": "src/virtualst/stagewise_native_risk",
+      "checkpoint_serialization_fix": "3ed4af40076f44ada445cb6bf43aaef68563b527: scalarfloat/bool only, targetedregression passed; original14test source/evidence retained"
     }
   ],
   "resources": [
@@ -83,14 +110,34 @@
     {
       "id": "resource:molecular_response_routes",
       "path": "knowledge/methods/molecular_grounded_virtualst/resource_intake.json",
-      "status": "MEASURED_INPUT_ROUTES_METADATA_ONLY",
+      "status": "SMALL_KANG_ROUTE_ACQUIRED_LARGE_ALTERNATIVE_NOT_ACQUIRED_BY_THIS_WORK",
       "purpose": "Primary-source input candidates for a real molecular response basis and native-unit bridge",
       "inputs": "Official GEO/Zenodo metadata and scoped local-index lookup",
       "outputs": "Exact resource IDs, units, rights/bytes where verified, and unresolved compatibility",
-      "local_payload_state": "No payload acquired this round; availability outside inspected local indexes UNKNOWN",
+      "local_payload_state": "Kang sixofficialfiles present; other localavailability outside inspected indexes unknown",
       "dependencies": [
         "method:molecular_native_measure"
       ]
+    },
+    {
+      "id": "resource:kang18_batch2",
+      "path": "data/molecular_reference/geo-gse96583-batch2",
+      "status": "PROTECTED_ACQUIRED_MEASURED_REFERENCE",
+      "purpose": "Measured eight-donor control/IFN distributions and program direction",
+      "manifest": "knowledge/methods/molecular_grounded_virtualst/resource_intake.json",
+      "inputs": "Six complete officialGEO gz files58735516B; explicitderived barcode map",
+      "outputs": "Frozen rawcounts/metadata plus source-qualified bank inputs",
+      "scientific_scope": "CD14conditionalridge negative, stable axis≈endpoint; no tissue H efficacy"
+    },
+    {
+      "id": "resource:her2st_frozen_kaiko_cache",
+      "path": "knowledge/methods/molecular_grounded_virtualst/h_image_intake.json",
+      "payload_prefix": "work/m1_encoder_full_v001",
+      "status": "PROTECTED_PRESENT_IMAGE_ONLY_FEATURE_INPUT",
+      "purpose": "Raw frozen image descriptors aligned to original native supports",
+      "inputs": "OriginalKaiko producer/image/license/version records",
+      "outputs": "3487supports×768features;24image/count/selection inputpins18566553B",
+      "scientific_scope": "All8 adaptive;pretraining/patientidentity unresolved; actualHprogrammetric primarynegative"
     }
   ],
   "source_components": [
@@ -99,8 +146,8 @@
       "path": "src/virtualst",
       "status": "MIXED_CURRENT_AND_FROZEN_CONTAINER",
       "purpose": "Native-count method prototypes; historical experiment modules stay separate.",
-      "source_files": 32,
-      "source_bytes": 545753,
+      "source_files": 35,
+      "source_bytes": 590450,
       "interfaces": [
         "AllocationField",
         "AllocationFieldOptions",
@@ -125,7 +172,10 @@
       "source_count_scope": "Immediate Python files only; subpackages have their own stable nodes",
       "current_children": [
         "mod:virtualst.molecular_native_measure",
-        "mod:virtualst.stagewise_native_risk"
+        "mod:virtualst.stagewise_native_risk",
+        "mod:virtualst.molecular_bank_io",
+        "mod:virtualst.cached_native_io",
+        "mod:virtualst.molecular_spatial_field"
       ],
       "selection_authority": "knowledge/project.json and active rows; original siblings retain their versioned lifecycle"
     },
@@ -1649,6 +1699,95 @@
       ],
       "source_files": 2,
       "source_bytes": 29627
+    },
+    {
+      "id": "mod:virtualst.molecular_bank_io",
+      "path": "src/virtualst/molecular_bank_io.py",
+      "status": "CURRENT_MEASURED_DATA_AND_PROGRAM_SUPPORT",
+      "purpose": "Rawcount identity/joins, Fcontrol scale, native coordinate mapping and measured response-program geometry",
+      "interfaces": [
+        "CountTable",
+        "read_10x_mtx",
+        "fit_reference_scale",
+        "build_reference_bank",
+        "fit_native_transport",
+        "ContrastProgram",
+        "fit_contrast_program"
+      ],
+      "dependencies": [
+        "mod:virtualst.stagewise_native_risk",
+        "mod:virtualst.molecular_native_measure"
+      ],
+      "contract": "knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md",
+      "evidence": [
+        "manifests/kang_cd14_reference_pilot_20261024.json",
+        "work/research_hub_20261016/molecular_native_measure/kang_program_independent_check.json"
+      ],
+      "tests": [
+        "tests/molecular_native_measure/test_bank_io.py",
+        "tests/molecular_native_measure/run_kang_reference_pilot.py",
+        "tests/molecular_native_measure/run_kang_program_geometry.py"
+      ],
+      "source_lifecycle": "CURRENT_SCOPED_RESEARCH_SOURCE",
+      "selection": "CURRENT_DEPENDENCY_OR_CANDIDATE",
+      "scientific_evidence": "Read exact evidence scope; computation is not H utility",
+      "source_files": 1,
+      "source_bytes": 22341
+    },
+    {
+      "id": "mod:virtualst.cached_native_io",
+      "path": "src/virtualst/cached_native_io.py",
+      "status": "CURRENT_FROZEN_IMAGE_NATIVE_DATA_SEAM",
+      "purpose": "Image-only cache/geometry identity, keyed originalcountmask and prediction-seal-aware score intake",
+      "interfaces": [
+        "CachedCase",
+        "load_cached_case",
+        "combine_cached_features",
+        "read_native_panel",
+        "forward_program_scale"
+      ],
+      "dependencies": [
+        "mod:virtualst.stagewise_native_risk"
+      ],
+      "contract": "knowledge/methods/molecular_grounded_virtualst/h_image_intake.json",
+      "evidence": "manifests/measured_program_h_pilot_20261024.json",
+      "tests": [
+        "tests/molecular_native_measure/run_measured_program_h_pilot.py",
+        "tests/molecular_native_measure/run_spatial_f_internal.py"
+      ],
+      "source_lifecycle": "CURRENT_SCOPED_RESEARCH_SOURCE",
+      "selection": "CURRENT_DEPENDENCY_OR_CANDIDATE",
+      "scientific_evidence": "Read exact evidence scope; computation is not H utility",
+      "source_files": 1,
+      "source_bytes": 8955
+    },
+    {
+      "id": "mod:virtualst.molecular_spatial_field",
+      "path": "src/virtualst/molecular_spatial_field.py",
+      "status": "CURRENT_INTERNAL_MATH_AND_F_RUNTIME",
+      "purpose": "Mean-budget whole-scene molecular allocation with bounded morphology scores and group-transfer shrinkage",
+      "interfaces": [
+        "SpatialField",
+        "ScenePrediction",
+        "allocate_scores",
+        "allocation_score_gradient",
+        "fit_spatial_field",
+        "fit_transfer_spatial_field"
+      ],
+      "dependencies": [
+        "mod:virtualst.stagewise_native_risk"
+      ],
+      "contract": "knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md",
+      "evidence": "knowledge/methods/molecular_grounded_virtualst/construction.json",
+      "tests": [
+        "tests/molecular_native_measure/test_spatial_field.py",
+        "tests/molecular_native_measure/run_spatial_f_internal.py"
+      ],
+      "source_lifecycle": "CURRENT_SCOPED_RESEARCH_SOURCE",
+      "selection": "CURRENT_DEPENDENCY_OR_CANDIDATE",
+      "scientific_evidence": "Read exact evidence scope; computation is not H utility",
+      "source_files": 1,
+      "source_bytes": 13401
     }
   ],
   "parse_errors": [],
@@ -2106,7 +2245,7 @@
     },
     "current_method_prose": {
       "before_bytes": 49955,
-      "current_bytes": 29271,
+      "current_bytes": 25651,
       "old_full_history": "9f98fc0ca515cdb47be695ddc4b4d7c43e98eb74:knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md",
       "purpose": "Single coherent current mechanism; old full proposals preserved in Git, distinct run records retained"
     },
@@ -2124,5 +2263,12 @@
     "FROZEN": "preserved executed version eligible for source/mechanism reuse; not rejection of the whole direction",
     "MIXED_CONTAINER": "child-specific lifecycle/selection overrides container blanket status",
     "CLOSED_STUDY": "exact finite study status/endpoint retained; does not define all future constructions"
+  },
+  "evidence_roles": {
+    "synthetic_H_metric": "R11 matched toy signal only",
+    "measured_RNA_reference": "D373 conditionalfullridge primarynegative",
+    "measured_program_direction": "D374 stable but endpointtied; oraclegeometry notforecast",
+    "measured_H_metric": "D376 primarynegative vsstrongFmean andidentity",
+    "current_field": "D377math+D378F-only learning; noHfieldvalidation or molecularadvantage"
   }
 }

@@ -1,8 +1,8 @@
 {
   "schema": "virtualst.molecular_resource_intake.v1",
   "checked_date": "2026-10-24",
-  "status": "routes_only_ALLSTOP",
-  "purpose": "Small measured molecular banks to test response sensitivity; no acquisition or scientific execution authorized by this record.",
+  "status": "KANG_SMALL_OFFICIAL_ROUTE_ACQUIRED_METADATA_IDENTITY_VERIFIED",
+  "purpose": "Actual small public-reference acquisition, identity and unit/pilot readiness; final scientific direction and H efficacy remain unestablished",
   "local_evidence": {
     "scope": "Searched manifests/ and knowledge/ JSON/Markdown for GSE96583|GSE133344|NormanWeissman|Kang18; no matching resource records. Read native_response_optimization_v001/local_resource_intake_v001.json: existing H-only B1 profile, not a molecular perturbation bank.",
     "availability": "UNKNOWN outside inspected indexes; absence of indexed match is not absence on disk",
@@ -24,24 +24,28 @@
           "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM2560248",
           "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM2560249"
         ],
-        "extraction_files": "GSM2560248_2.1.mtx.gz and GSM2560249_2.2.mtx.gz with GSE96583_batch2.genes.tsv.gz and GSE96583_batch2.total.tsne.df.tsv.gz; filenames corroborated by upstream muscData preparation script, individual file availability not freshly verified",
+        "extraction_files": "Six individual official files verified by directory listing; exact sizes from GEO filelist for matrices/barcodes and HTTP HEAD Content-Length for gene/cell metadata. No archive needed.",
         "script": "https://github.com/HelenaLC/muscData/blob/master/inst/scripts/make-data_Kang18.R"
       },
-      "size_bytes": null,
+      "size_bytes": 58735516.0,
       "license_access": {
         "access": "GEO series public; metadata read without authentication",
-        "license": "UNKNOWN: explicit dataset reuse license not found in inspected series metadata"
+        "license": "GEO official disclaimer states NCBI places no restrictions on use or distribution of GEO data; FAQ describes public access/download/reuse. Explicit dataset-specific SPDX/CC license remains UNKNOWN. NCBI policy does not guarantee absence of third-party rights; this is public research access evidence, not an invented CC license.",
+        "evidence": [
+          "https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html",
+          "https://www.ncbi.nlm.nih.gov/geo/info/faq.html",
+          "https://www.ncbi.nlm.nih.gov/home/about/policies/"
+        ]
       },
       "smallest_useful_extraction": "One annotated lineage, both conditions, retain donor IDs and all available donors; small predeclared shared gene panel. Construct donor-level reference profiles before mixture simulation; donor split for evaluation.",
       "operation": "Fit a small molecular baseline-to-response regression from matched donor/lineage distributions, derive model J in declared normalized coordinates, and compare full versus diagonal sensitivity at fixed H learner; this molecular source alone cannot test H benefit.",
       "tiny_discriminating_question": "Does a full response-sensitivity metric improve held-donor IFN response reconstruction over its diagonal using an otherwise identical molecular predictor?",
       "compatibility_mismatch": "Supports measured state-dependent response scenarios. Unpaired cells require distribution/group pairing, not fictitious before-after cell pairs. Blood/IFN is a context transfer test only; H&E-to-native counts still needs separate paired tissue evidence. No causal patient-specific response claim.",
-      "existinglocalstatus": "UNKNOWN; no matching entries in scoped local indexes",
+      "existinglocalstatus": "Six official Kang files acquired exactly; metadata/barcode identity checked, count-panel parsing and molecular-reference pilot pending",
       "remainingneededinfo": [
-        "Exact donor/condition/celltype annotation schema and quality flags",
-        "Verify count matrix row/column identity and individual file bytes before any acquisition",
-        "Explicit reuse terms if needed for redistribution",
-        "Tissue relevance to selected VirtualST target and count-to-bank scaling"
+        "Actual donor/celltype/quality mapping column names and barcode join checks",
+        "Dataset-file checksums UNKNOWN; create local SHA256 after authorized acquisition",
+        "Tissue relevance and declared bank scaling"
       ]
     },
     {
@@ -83,13 +87,170 @@
       ]
     }
   ],
-  "decision": "Two concrete routes suffice. Do not download either now. Kang offers donor-aware biological response; Norman offers genetic-combination nonlinearity. Neither alone validates H&E response maps. No further survey or model shopping.",
+  "decision": "Use the bounded complete six-file Kang route for a donor-aware molecular-reference pilot. Norman remains an unacquired large alternative. No model installation/server or H study is part of this acquisition.",
   "actions": {
+    "dataset_payload_downloads": 6,
+    "model_downloads": 0,
+    "paper_payload_downloads": 0,
+    "installs": 0,
+    "server_connections": 0,
+    "science_runs": 0
+  },
+  "acquisition_plan": {
+    "recommended_resourceID": "geo:GSE96583:batch2",
+    "destination": "data/molecular_reference/geo-gse96583-batch2/",
+    "status": "COMPLETE_6_FULL_OFFICIAL_FILES_58735516B",
+    "reason": "Measured control/stimulated molecular expression with donor structure at about58.7MB; lower acquisition cost than Norman and appropriate first response-bank pilot. Does not resolve nonlinear combinatorial genetic response.",
+    "file_count": 6,
+    "total_bytes": 58735516.0,
+    "files": [
+      {
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2560nnn/GSM2560248/suppl/GSM2560248_2.1.mtx.gz",
+        "file": "GSM2560248_2.1.mtx.gz",
+        "bytes": 28545918
+      },
+      {
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2560nnn/GSM2560249/suppl/GSM2560249_2.2.mtx.gz",
+        "file": "GSM2560249_2.2.mtx.gz",
+        "bytes": 29050932
+      },
+      {
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2560nnn/GSM2560248/suppl/GSM2560248_barcodes.tsv.gz",
+        "file": "GSM2560248_barcodes.tsv.gz",
+        "bytes": 52904
+      },
+      {
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2560nnn/GSM2560249/suppl/GSM2560249_barcodes.tsv.gz",
+        "file": "GSM2560249_barcodes.tsv.gz",
+        "bytes": 52366
+      },
+      {
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96583/suppl/GSE96583_batch2.genes.tsv.gz",
+        "file": "GSE96583_batch2.genes.tsv.gz",
+        "bytes": 277054
+      },
+      {
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96583/suppl/GSE96583_batch2.total.tsne.df.tsv.gz",
+        "file": "GSE96583_batch2.total.tsne.df.tsv.gz",
+        "bytes": 756342
+      }
+    ],
+    "size_evidence": [
+      "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96583/suppl/filelist.txt",
+      "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2560nnn/GSM2560248/suppl/",
+      "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2560nnn/GSM2560249/suppl/",
+      "2026-10-24 HEAD Content-Length for the two batch2 series metadata files"
+    ],
+    "checksum": "Official checksum UNKNOWN; record local SHA256 after authorized download; do not pretend local SHA proves upstream integrity",
+    "schema_evidence": {
+      "verified": "Two MTX matrices cbind into counts; gene TSV columns ENSEMBL,SYMBOL; cell metadata supplies colData; tsne1,tsne2 excluded. Eight SLE donors and16 donor-condition samples described by preparation script.",
+      "source": "https://github.com/HelenaLC/muscData/blob/master/inst/scripts/make-data_Kang18.R",
+      "guide": "Not applicable: cytokine stimulation, no CRISPR guides",
+      "unknown": "Actual donor/celltype/stimulation/multiplet column names and cell-barcode matching await local metadata inspection; do not infer ordering from the script alone.",
+      "official_mapping": "GSM2560248=batch2 control, none; GSM2560249=batch2 IFN-beta stimulated (verify sample title/characteristic). GEO sample processing states CellRanger1.2,hg19,MTX gene-barcode matrices,barcodes.tsv cell barcodes,total.tsne.df.tsv mapping files. Actual mapping column names not read because metadata payload download remains unauthorized."
+    },
+    "first_pilot": [
+      "After approval, checksum and shape/schema inspection only first; integer nonnegative counts, unique barcodes, gene identifiers, eight-donor and two-condition mapping, doublet/ambiguous annotations and coverage. No H fitting at this step.",
+      "Use one lineage with complete donor-condition coverage. Predeclare the smallest shared gene panel and donor folds after metadata qualification, without looking at response performance. Preserve raw counts; normalize bank profiles once to a declared common molecular mass.",
+      "Then test held-donor measured IFN response reconstruction using matched linear versus nonlinear molecular operators at identical state/gene budget; only derive a sensitivity metric if response prediction is supported."
+    ],
+    "scientific_question": "Does the response operator reproduce held-donor lineage IFN response beyond an additive mean-response or matched linear reference? This is a molecular response test, not H&E efficacy.",
+    "license": "GEO official disclaimer states NCBI places no restrictions on use or distribution of GEO data; FAQ describes public access/download/reuse. Explicit dataset-specific SPDX/CC license remains UNKNOWN. NCBI policy does not guarantee absence of third-party rights; this is public research access evidence, not an invented CC license.",
+    "norman_alternative": {
+      "checksum": "md5:c870e6967d91c017d9da827bab183cd6",
+      "metadata_evidence": "https://zenodo.org/api/records/13350497",
+      "file_count": 1,
+      "version": "1.4",
+      "schema_evidence": "scPerturb data_access_and_preprocessing_JS.ipynb reads filtered_cell_identities.csv.gz and genes columns ensemble_id,gene_symbol; exact current H5AD control/guide columns and count layer remain UNKNOWN.",
+      "destination": "data/molecular_reference/scperturb-normanweissman2019-13350497/",
+      "total_bytes": 698680199,
+      "license": "CC-BY-4.0",
+      "access": "open",
+      "record": 13350497
+    },
+    "small_table_search": "Official scPerturb tree lists small effect/E-test tables, but these are distances/statistical summaries rather than gene-level control-response expression banks. No suitable separate small official profile table verified; no table payload was fetched.",
+    "prohibited_work_performed": false,
+    "first_pilot_status": "Source protocol locked to CD14+Monocytes singlets,8metadata-qualified donors,16predeclared genes; no expression outcomes/model fitting read yet"
+  },
+  "initial_route_review_actions": {
     "dataset_payload_downloads": 0,
     "model_downloads": 0,
     "paper_payload_downloads": 0,
     "installs": 0,
     "server_connections": 0,
     "science_runs": 0
+  },
+  "acquisition": {
+    "recorded_utc": "2026-10-24T11:43:46.426385+00:00",
+    "total_bytes": 58735516,
+    "files": [
+      {
+        "file": "GSM2560248_barcodes.tsv.gz",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2560nnn/GSM2560248/suppl/GSM2560248_barcodes.tsv.gz",
+        "bytes": 52904,
+        "sha256": "d58d8d55cbe4a12757207784b3bc9227bf200c9100ca15131176e9f8159c955e",
+        "status": "COMPLETE_FULL_OFFICIAL_FILE"
+      },
+      {
+        "file": "GSM2560249_barcodes.tsv.gz",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2560nnn/GSM2560249/suppl/GSM2560249_barcodes.tsv.gz",
+        "bytes": 52366,
+        "sha256": "9bb38e080dfae81036fbcd9902c6c6254a4466aa85f70705479be3b2d6679d55",
+        "status": "COMPLETE_FULL_OFFICIAL_FILE"
+      },
+      {
+        "file": "GSE96583_batch2.genes.tsv.gz",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96583/suppl/GSE96583_batch2.genes.tsv.gz",
+        "bytes": 277054,
+        "sha256": "93aa4e9b530ef9d6411ca129b416324c5cc1cc5a01a1fa6ed4f4a845480ed3ca",
+        "status": "COMPLETE_FULL_OFFICIAL_FILE"
+      },
+      {
+        "file": "GSE96583_batch2.total.tsne.df.tsv.gz",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96583/suppl/GSE96583_batch2.total.tsne.df.tsv.gz",
+        "bytes": 756342,
+        "sha256": "1d57e72e92ca8695250e88cc0f1c3fa8c0be1175d974f8b427c58f1274dc6c09",
+        "status": "COMPLETE_FULL_OFFICIAL_FILE"
+      },
+      {
+        "file": "GSM2560248_2.1.mtx.gz",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2560nnn/GSM2560248/suppl/GSM2560248_2.1.mtx.gz",
+        "bytes": 28545918,
+        "sha256": "32add28a0b3397d9ef3f220b7a6a55e98e60fe7b66fe48d0986d634df8ca0013",
+        "status": "COMPLETE_FULL_OFFICIAL_FILE"
+      },
+      {
+        "file": "GSM2560249_2.2.mtx.gz",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2560nnn/GSM2560249/suppl/GSM2560249_2.2.mtx.gz",
+        "bytes": 29050932,
+        "sha256": "8aecc98a7ac4957bbc2570f87ebe8ce97332a5bcdbf557d40bd5aabfd287bdc5",
+        "status": "COMPLETE_FULL_OFFICIAL_FILE"
+      }
+    ],
+    "metadata_receipt": "data/molecular_reference/geo-gse96583-batch2/metadata_acquisition.json",
+    "matrix_receipt": "data/molecular_reference/geo-gse96583-batch2/matrix_acquisition.json",
+    "annotation_identity": "data/molecular_reference/geo-gse96583-batch2/annotation_identity.json",
+    "matrix_headers": [
+      {
+        "file": "GSM2560248_2.1.mtx.gz",
+        "format": "%%MatrixMarket matrix coordinate real general",
+        "rows": 35635,
+        "columns": 14619,
+        "nnz": 8732747,
+        "scope": "Header only; count values not read by this metadata step"
+      },
+      {
+        "file": "GSM2560249_2.2.mtx.gz",
+        "format": "%%MatrixMarket matrix coordinate real general",
+        "rows": 35635,
+        "columns": 14446,
+        "nnz": 8838098,
+        "scope": "Header only; count values not read by this metadata step"
+      }
+    ],
+    "authorization_basis": "Ongoing public-data methods research mandate and current explicit continuous-advancement request; bounded small independent official artifacts with existing local dependencies, not a transfer of the699MB alternative",
+    "official_checksum": "Unavailable; local SHA256 records received byte identity only",
+    "upstream_public_access": "GEO public download/use policy verified in original source record",
+    "protection": "Original .gz inputs retained unchanged under ignored data/molecular_reference"
   }
 }

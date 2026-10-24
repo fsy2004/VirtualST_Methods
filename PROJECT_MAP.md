@@ -6,13 +6,15 @@
 |---|---|---|
 | `USER_RESEARCH_PROMPT.md`, `protocols/RESEARCH_PRINCIPLES_20261014.md` | Full mandate and direct-user principles | Authority |
 | `PLAN.md`, `STATE.md`, `HANDOFF_N3.md` | One plan, actual state and continuation | Active, compact |
-| `knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md` | Molecular supplier, native-mixture scenario and response-sensitivity H learning | Current matched H-learning signal; prior losses retained; real utility UNKNOWN |
+| `knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md` | Current mean-budget molecular spatial field and source/evidence history | Internal math/F-only runtime; measured prior H negative; field H utility UNKNOWN |
 | `knowledge/methods/stagewise_native_risk/METHOD.md` | Complete finite learner and implementation frontier | Fixed-descriptor baseline,14 constructed tests |
 | `knowledge/research_hub_20261016/project_reset_20261024/failure_reassessment_v001.md` | Nine-lineage evidence; causes versus hypotheses | Current reassessment |
 | `src/`, `tests/` | Earlier implementations/contracts | Frozen references unless selected in PLAN; versions in Git |
 | `knowledge/project_components.json` | Module IDs, source/intake pointers and dependencies | Navigation, not efficacy evidence |
 | `manifests/`, `protocols/`, `experiments/` | Data/version/run/endpoint authority | Preserve negatives and adaptive-use history |
 | `literature/`, `knowledge/reading_index.jsonl` | Original reading with depth/version | Reuse before searching |
+| `data/molecular_reference/geo-gse96583-batch2/` | Six original public count/metadata files plus declared identity map | Protected measured reference; not H validation |
+| `work/m1_encoder_full_v001/` | Lawful frozen image-only descriptors | Protected existing current inputs; no encoder rerun |
 | `data/` | Shared inputs, encoder weights/licenses and runtime | Protected |
 | `work/research_20260929`, `work/research_20260930`, `work/research_20261001/ncche_root_inputs` | Acquired original inputs despite work name | Protected |
 | `work/.../native_response_optimized_local_actual_v002/run01/original_assays/` | Native F assay inputs | Protected |

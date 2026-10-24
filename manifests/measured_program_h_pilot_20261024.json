@@ -3,7 +3,7 @@
   "study_id": "KANG_PROGRAM_H_NATIVE_DEVELOPMENT_20261024",
   "decision": "D375",
   "registered_utc": "2026-10-24T12:44:02.870498+00:00",
-  "status": "REGISTERED_ENGINEERING_RETRY_SAME_SCIENTIFIC_CONTRACT",
+  "status": "COMPLETE_PRIMARY_NATIVE_NEGATIVE",
   "source_commit": "e4836ffad78be01dab4353e7c9228751b2f41899",
   "script": "tests/molecular_native_measure/run_measured_program_h_pilot.py",
   "script_sha256": "6edea32b2609e68c604dfd95cad77068afe62a9fd9d6616b2928eb7ae20ad1b2",
@@ -71,7 +71,7 @@
   "checkpoint_rule": "minimum scheduled own-F-metric risk perarm inclstep0; no H selection",
   "primary": "Equal-reported-Hgroup mean raw observed native count MSE across fixed15genes; report all4groups/all7arms and compareFmean",
   "secondary": "Contrast-projected native count error only; not measured tissueIFN response",
-  "truth_rule": "All7arms\u00d74H complete predictions saved+hashseal before any H count numerical reader; held headers/spot IDs/input byte hashes previously inspected as metadata",
+  "truth_rule": "All7arms×4H complete predictions saved+hashseal before any H count numerical reader; held headers/spot IDs/input byte hashes previously inspected as metadata",
   "output": "work/research_hub_20261016/molecular_native_measure/measured_program_h_pilot/run02",
   "budget": {
     "wall_seconds": 176.1090000000113,
@@ -98,8 +98,58 @@
       "output": "work/research_hub_20261016/molecular_native_measure/measured_program_h_pilot/run01",
       "scientific_outcome": "unscored pre-fit serialization error; no H numeric labels accessed",
       "reason": "duplicate endpoint/basal_pc1 axis and metric keyword names in geometry archive"
+    },
+    {
+      "schema": "virtualst.bounded_H_native_execution.v1",
+      "study": "KANG_PROGRAM_H_NATIVE_DEVELOPMENT_20261024",
+      "attempt": 2,
+      "status": "COMPLETE",
+      "exit_code": 0,
+      "budget_stop": null,
+      "wall_seconds": 23.906999999991967,
+      "prior_attempt_wall_seconds": 3.8909999999887077,
+      "peak_owned_rss_bytes": 138612736,
+      "rss_sample_seconds": 0.2,
+      "source_commit": "e4836ffad78be01dab4353e7c9228751b2f41899",
+      "output": "work/research_hub_20261016/molecular_native_measure/measured_program_h_pilot/run02",
+      "total_study_wall_seconds": 27.797999999980675
     }
   ],
   "source_change": "Only geometry NPZ key namespace corrected; panel/models/seed/loss/steps/score unchanged",
-  "total_study_wall_seconds": 180
+  "total_study_wall_seconds": 180,
+  "completion": {
+    "result": "work\\research_hub_20261016\\molecular_native_measure\\measured_program_h_pilot\\run02\\result.json",
+    "result_sha256": "a947989a386c72683678a592e4e07fc1a7feef6729e96f195ec7e054ddb46e8b",
+    "equal_group_native_mse": {
+      "Fgene_mean": 1.4648280041191726,
+      "anchor": 3.115780257035672,
+      "identity": 4.442312780076864,
+      "diagonal_contrast": 4.588820243297471,
+      "full_contrast": 5.14890596404548,
+      "endpoint": 9.056425798119905,
+      "basal_pc1": 3.758252409631067
+    },
+    "execution": {
+      "schema": "virtualst.bounded_H_native_execution.v1",
+      "study": "KANG_PROGRAM_H_NATIVE_DEVELOPMENT_20261024",
+      "attempt": 2,
+      "status": "COMPLETE",
+      "exit_code": 0,
+      "budget_stop": null,
+      "wall_seconds": 23.906999999991967,
+      "prior_attempt_wall_seconds": 3.8909999999887077,
+      "peak_owned_rss_bytes": 138612736,
+      "rss_sample_seconds": 0.2,
+      "source_commit": "e4836ffad78be01dab4353e7c9228751b2f41899",
+      "output": "work/research_hub_20261016/molecular_native_measure/measured_program_h_pilot/run02",
+      "total_study_wall_seconds": 27.797999999980675
+    },
+    "independent_check": "work/research_hub_20261016/molecular_native_measure/measured_program_h_independent_check.json",
+    "current_method_outcome": "No useful native H gain in this finite adaptive15gene comparison; F gene mean best",
+    "H_prediction_seal": {
+      "path": "work\\research_hub_20261016\\molecular_native_measure\\measured_program_h_pilot\\run02\\prediction_seal.json",
+      "sha256": "922f4e1dec952a071a4d282688ed209bb3ac4cf717d0fc78024399d0ebd8cc34"
+    },
+    "science_changes_during_retry": false
+  }
 }

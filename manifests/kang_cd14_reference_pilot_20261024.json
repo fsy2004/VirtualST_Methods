@@ -3,7 +3,7 @@
   "study_id": "KANG18_CD14_RESPONSE_DONOR_LODO_20261024",
   "decision": "D372",
   "registered_utc": "2026-10-24T11:51:34.119706+00:00",
-  "status": "REGISTERED_BEFORE_COUNT_INTAKE_AND_FITTING",
+  "status": "COMPLETE",
   "scientific_scope": "Measured RNA-input donor response reference only; no H&E model, tissue efficacy, capture identity or final mainline decision",
   "resource": "GSE96583:batch2",
   "input_directory": "data/molecular_reference/geo-gse96583-batch2",
@@ -120,5 +120,38 @@
     "seconds": 4.371,
     "exit_code": 0,
     "log": "work/research_hub_20261016/molecular_native_measure/bank_io_tests_attempt01.txt"
+  },
+  "registered_protocol_version": "dc9051a26a73534fd50ed99a87c2fe59495ce2db:manifests/kang_cd14_reference_pilot_20261024.json",
+  "completion": {
+    "execution": {
+      "schema": "virtualst.bounded_reference_execution.v1",
+      "study": "KANG18_CD14_RESPONSE_DONOR_LODO_20261024",
+      "source_commit": "ef414a7e7cb378f24822b2da58cb0031122f90c3",
+      "exit_code": 0,
+      "status": "COMPLETE",
+      "budget_stop": null,
+      "wall_seconds": 9.218999999997322,
+      "peak_owned_rss_bytes": 364699648,
+      "argv": [
+        "tests/molecular_native_measure/run_kang_reference_pilot.py",
+        "--data-root",
+        "data/molecular_reference/geo-gse96583-batch2",
+        "--output",
+        "work/research_hub_20261016/molecular_native_measure/kang_reference_pilot/run01"
+      ],
+      "output": "work/research_hub_20261016/molecular_native_measure/kang_reference_pilot/run01"
+    },
+    "result": "work/research_hub_20261016/molecular_native_measure/kang_reference_pilot/run01/result.json",
+    "result_sha256": "f56be676d893f630e953343c3a99fae3b13c50f2550c77a87ede497d63035ef9",
+    "profiles_predictions_sha256": "157c17a8fd71179f05d0ccd0e763d1f0e0ed7e37bfce968661d6f75ed6ec348c",
+    "equal_donor_mse": {
+      "training_mean": 24.278423929506467,
+      "mean_delta": 25.286520478325887,
+      "identity": 878.1645230473017,
+      "diagonal_ridge": 26.855441406816958,
+      "full_ridge": 63.46313759602751
+    },
+    "independent_check": "work/research_hub_20261016/molecular_native_measure/kang_reference_independent_check.json",
+    "primary_outcome": "Full ridge loses to simpler measured donor response controls; no H efficacy or conditional Jacobian validation"
   }
 }

@@ -1,0 +1,85 @@
+{
+  "schema": "virtualst.measured_program_H_development.v1",
+  "study_id": "KANG_PROGRAM_H_NATIVE_DEVELOPMENT_20261024",
+  "decision": "D375",
+  "registered_utc": "2026-10-24T12:44:02.870498+00:00",
+  "status": "REGISTERED_BEFORE_H_COUNT_VALUES_AND_MODEL_OUTCOMES",
+  "source_commit": "61722a8da48d9bac32ef895b34679b208e7d607e",
+  "script": "tests/molecular_native_measure/run_measured_program_h_pilot.py",
+  "script_sha256": "1c64410ec27adfabee8b926b16c4c89d985601bc4e23a0ddb8372ccfae395028",
+  "input_intake": {
+    "path": "knowledge/methods/molecular_grounded_virtualst/h_image_intake.json",
+    "sha256": "559e98ac1d7a367e7d5323800b0404e966928f9d476cc543cd62aad6e494803b"
+  },
+  "measured_program_input": "work/research_hub_20261016/molecular_native_measure/kang_reference_pilot/run01/profiles_predictions.npz",
+  "measured_program_sha256": "157c17a8fd71179f05d0ccd0e763d1f0e0ed7e37bfce968661d6f75ed6ec348c",
+  "fit_cases": [
+    "A1",
+    "B1",
+    "C1",
+    "D1"
+  ],
+  "held_development_cases": [
+    "E1",
+    "F1",
+    "G2",
+    "H1"
+  ],
+  "panel_symbols": [
+    "ISG15",
+    "IFIT1",
+    "IFIT2",
+    "IFIT3",
+    "IFI6",
+    "MX1",
+    "MX2",
+    "OAS1",
+    "OAS2",
+    "OAS3",
+    "STAT1",
+    "IRF7",
+    "IFITM1",
+    "IFITM3",
+    "RSAD2"
+  ],
+  "panel_rule": "Fixed common15 externalIFN symbols from originalcountheader availability; excludeUSP18 beforevalues; uniqueKangENSEMBLmap; retain all native genes and true observed zeros",
+  "support_rule": "All3487image supports;6missingFcountrows NaN/false;2358H countrows reportedpresent, freshkeyedjoinchecks; no roworder assumption",
+  "reported_groups": "FourF/fourHsource-reported groups; globaldonor/clinicalFHidentity and pretraining overlap unresolved; all8historicallyadaptive",
+  "features": "Existing rawfrozen image-only KaikoViT-B/16 .0.0.1 descriptors,768dims; noencoder forward orweightcopy; F-only descriptor scaler",
+  "molecular_geometry": "Measured8donorCD14 contrast/endpoint and centeredcontrolPC in supported forward-primal native coordinates; D from equalFgroup means/sourcecontrolmeans; zero/unsupported dimensions logged and kept in native loss; no inverse/capture/Jacobian claim",
+  "arms": [
+    "anchor",
+    "Fgene_mean",
+    "identity",
+    "diagonal_contrast",
+    "full_contrast",
+    "endpoint",
+    "basal_pc1"
+  ],
+  "model": {
+    "hidden": 8,
+    "seed": 17,
+    "learning_rate": 0.03,
+    "ridge": 1e-06,
+    "anchor_steps": 250,
+    "continuation_arms": 5,
+    "steps_each": 250,
+    "total_adam_steps": 1500,
+    "threads": 1,
+    "trainable_parameters_each": 6287
+  },
+  "checkpoint_rule": "minimum scheduled own-F-metric risk perarm inclstep0; no H selection",
+  "primary": "Equal-reported-Hgroup mean raw observed native count MSE across fixed15genes; report all4groups/all7arms and compareFmean",
+  "secondary": "Contrast-projected native count error only; not measured tissueIFN response",
+  "truth_rule": "All7arms\u00d74H complete predictions saved+hashseal before any H count numerical reader; held headers/spot IDs/input byte hashes previously inspected as metadata",
+  "output": "work/research_hub_20261016/molecular_native_measure/measured_program_h_pilot/run01",
+  "budget": {
+    "wall_seconds": 180,
+    "rss_bytes": 2000000000,
+    "encoder_forwards": 0,
+    "total_adam_steps": 1500
+  },
+  "failure_rule": "Preserve partialmodel/progress/error/deadline; nocap/seed/gene/thresholdrescue; incomplete study not scored as primary success",
+  "authorization_basis": "Ongoing direct continuous VirtualST method research; one bounded local development comparison using existing protected inputs and measured reference, no new resource/download/install/server or final-mainline selection",
+  "scientific_scope": "Adaptive development one source/four reported H groups; not independent confirmation, clinical generalization or causal response"
+}

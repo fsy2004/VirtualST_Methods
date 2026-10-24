@@ -84,3 +84,25 @@ Astra/low sourceef414a7 adds explicit rawcount intake, commonF-control scale and
 ## D372 / 2026-10-24 / First measured molecular donor-response pilot registered
 
 StudyKANG18_CD14_RESPONSE_DONOR_LODO_20261024 is prospectively registered in manifests/kang_cd14_reference_pilot_20261024.json before matrix expression extraction or model outcomes. Sourceef414a7;8donor-heldfolds,5fixedmean/delta/identity/diagonal/fullridge arms,16metadata-selectedIFNgenes withF-control-positiveeligibility,lambda1donor-averageobjective,originalmeanUMIscore. All cases/controls/failures retained; no outcome-selected genes/donors or parameter rescue. This is a tiny molecular-reference test under ongoing work authorization, not a released pairedH/clinical confirmation study. Local budget180s/2GB, no neural fitting/server.
+
+## D373 / 2026-10-24 / Measured donor-response operator negative retained
+
+The first realRNA reference pilot completed once9.219s/peak364699648B/exit0 at sourceef414a7, prospectivecarddc9051a. Both fullraw sparse matrices parsed once,17570845 stored entries verified finite/nonnegative/integer despite MatrixMarket real format. Explicit barcodejoin retained5385CD14singlets (2785ctrl/2600stim),8donors; oneFfold15genes, others16 under the locked rule. No H images/model were involved.
+
+Equal-donor originalmeanUMI MSE: trainingmean24.2784239295,delta25.2865204783,identity878.1645230473,diagonalridge26.8554414068,fullridge63.4631375960. Full is161.3973%worse than trainingmean and136.3139%worse than diagonal, winning2/8 and1/8 respective donors.40donor errors/5means/F-onlyeligibility/scales and source/protocol identity independently matched from tiny savedprofiles without rawMTX reparse or modelrefit. Legal observed zeros corrected an overstrict checker; scientific data/results unchanged.
+
+This rejects benefit of the tested donor-conditioned fullridge, not molecular grounding. A stable population response can coexist with weak individual amplitude predictability. The R11 synthetic H-learning gain remains synthetic and is not relabeled measured evidence. Rawdata/failedchecker/source/output retained; no λ/gene/donor/seed/cap rescue.
+
+## D374 / 2026-10-24 / Measured response-program geometry and native task bridge
+
+Astra/low source2276548 replaces the unsupported conditional-Jacobian interpretation with a measured equal-Fdonor contrast direction. Program metric is I+kappa*G*u*uT,rank1/kappa1; forward-primal native transport vD is distinguished from a source scalar observable dual pullback. One saved-profile-only8donor-held diagnostic,original15/16masks,0.9499251s,compares contrastmean/equalgenes/basalmean/basalPC1/stimulatedmean. Held contrast amplitude is oracle projection, not predicted response/H error.
+
+Captured heldcontrast energy: contrast0.9984967627643208,stimulatedmean0.9984833930170506,basalPC10.8638998608827402,basalmean0.7131693569365454,equalgenes0.1665767644594988. Contrast versus endpoint difference0.00133697percentagepoints and cosines>=0.9999818 mean nearly the same axis: no response-label-specific novelty or donor forecast gain claimed. Stable molecular program orientation is the supported inner operation.
+
+Existing local rawimage-only Kaiko descriptors and original HER2ST counts provide a concrete next H-development route with no new acquisition/encoder work:8cachedcases/3487supports/768dimensions,24inputfiles18566553B match priorpins. All countorder requires spotIDjoin;6Fsupport rows absent require NaN/false masks;15header-commongenes excludeUSP18. PairedHproposal retains five matched metrics plus anchor/Fgene-mean, F-only scaling/forwardprogramtransport and allpredictionseals before H countvalues. All8cases historically adaptive, reported patient/pretraining/globalidentity unresolved. A new prospective local card will fix code/panel/cost/score before execution; old cards remain frozen.
+
+## D375 / 2026-10-24 / Prospective local H-native measured-program development pilot
+
+Register KANG_PROGRAM_H_NATIVE_DEVELOPMENT_20261024 before current H count-values/model outcomes. New thin source61722a8 reuses existingrawimage-only Kaiko cache with explicit feature/selection geometry and spotIDcountjoin; oldsupervisedwrappers/cards stay frozen. Fixed15common IFN genes/768features,4F A-D and4H E1/F1/G2/H1,6FmissingRNArows NaNfalse. F-only descriptor scaler and forward programD; zero/unsupported coordinates retain ordinary native loss and all15scoredgenes.
+
+Five same-anchor/equal250update metrics I/diagcontrast/fullcontrast/endpoint/sourcebasalPC plus250anchor total1500Adam,hidden8/seed17/lr.03/ridge1e-6,threads1; Fgene-mean adds no optimizer work. All28logicalHpredictions saved+hashed before Hnumerical countreader, then rawobservednativeMSE averaged over4reportedHgroups primary; programprojection secondary is not tissueperturbationtruth.180s/2GB localbudget/zeroencoderforward. Exactinput/protocolcard manifests/measured_program_h_pilot_20261024.json; all8 cases historicallyadaptive/globalpatient-pretrainingunknown, notconfirmation orfinalmainline choice.

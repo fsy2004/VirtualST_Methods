@@ -2,12 +2,12 @@
   "schema": "virtualst.molecular_construction.v1",
   "date": "2026-10-24",
   "method_id": "molecular_native_measure",
-  "status": "MIXTURE_RECOVERABLE_OPERATOR_AND_REGULATORY_SUPPLIER_SOURCE_READY",
+  "status": "RESPONSE_SUSCEPTIBILITY_H_LEARNING_SOURCE_READY",
   "scientific_efficacy": "UNKNOWN",
   "response_causality": "NOT_ESTABLISHED",
   "real_data_execution": false,
   "foundation_weights_loaded": false,
-  "current_operation": "Nonlinear reference-mixture response residual operator at predicted native basal profile; positive regulatory production/decay supplier before mixture",
+  "current_operation": "Frozen H-anchor molecular Jacobian pullback shapes native H regression; full/diagonal/identity same-start continuation",
   "equation": "h_p(H,g)=sum_k softplus(MLP_theta(H))_k B_p[k,g]",
   "basal_training": "observed-only equal-group raw native risk plus one ridge penalty; finite Adam; actual raw-risk checkpoint selection",
   "molecular_bank": "explicit positive fixed-scale B_p=E_ref[D(T_p(S))|state k]; actual foundation/operator provenance required before real use",
@@ -37,7 +37,8 @@
     "R7 optional residual-aware state allocation",
     "R8 mixture-trained recoverable residual code",
     "R9 molecular positive production-decay intervention supplier",
-    "R10 response-closed observable dynamical alternative"
+    "R10 response-closed observable dynamical alternative",
+    "R11 H-only frozen response susceptibility pullback metric"
   ],
   "alternative": "response-observable output metric for native image representation learning",
   "prototype": "src/virtualst/molecular_native_measure.py",
@@ -65,7 +66,7 @@
     ]
   },
   "interpretation": "Known-law aggregation signal; native head loses to direct; small response advantage over strong direct-plus-operator; no real molecular foundation or causal efficacy evidence",
-  "next": "Root commits final source then executes one tiny recoverability discriminator; no biological efficacy or old real-data queue release",
+  "next": "Root commits frozen R11 source and one distinct small H-learning discriminator; source/run history unchanged",
   "source_trace": "CONSTRUCTION.md#source-trace-and-reading-limits",
   "decision": "D368",
   "independent_check": {
@@ -191,7 +192,7 @@
   },
   "recoverable_discriminator": {
     "path": "tests/molecular_native_measure/run_recoverable_discriminator.py",
-    "status": "PREDECLARED_NOT_EXECUTED",
+    "status": "EXECUTED_ONCE",
     "reference_mixture_rows": 64,
     "pure_reference_rows": 64,
     "fits": 3,
@@ -203,5 +204,115 @@
       "true-basal versus H-predicted basal input",
       "exact alias losing regime"
     ]
+  },
+  "recoverable_run": {
+    "source_commit": "cede50b3998187cfc09825084ff8b8a4689a0ff8",
+    "path": "work/research_hub_20261016/molecular_native_measure/recoverable_discriminator/run01",
+    "exit_code": 0,
+    "wall_seconds": 1.333029,
+    "direct_native_mse": 0.00015846429503528896,
+    "same_mixture_linear": {
+      "true_basal_response_mse": 1.6868354996074029e-06,
+      "h_response_mse": 0.015440995198805978
+    },
+    "operators": {
+      "mixture_trained": {
+        "true_basal_response_mse": 1.9536019012412153e-06,
+        "h_response_mse": 0.015432118743338387,
+        "h_vs_true_basal_response_mse": 0.01533119740711707,
+        "native_mse": 0.00015846429503528896,
+        "max_native_difference_from_shared_direct": 0.0,
+        "raw_response_negative_entries": 0,
+        "raw_response_minimum": 1.0915426881732035
+      },
+      "pure_state_trained": {
+        "true_basal_response_mse": 0.11534347511459557,
+        "h_response_mse": 0.14439589464841368,
+        "h_vs_true_basal_response_mse": 0.02249638164850138,
+        "native_mse": 0.00015846429503528896,
+        "max_native_difference_from_shared_direct": 0.0,
+        "raw_response_negative_entries": 0,
+        "raw_response_minimum": 0.8998876965199418
+      }
+    },
+    "regulatory_witness": {
+      "estimand": "Finite constructed production/decay response with state-specific basal equilibrium offsets; not a biological or causal estimate",
+      "parameters": {
+        "regulation_target_by_regulator": [
+          [
+            0.0,
+            1.2
+          ],
+          [
+            -0.8,
+            0.0
+          ]
+        ],
+        "decay": [
+          0.7,
+          1.1
+        ],
+        "dt": 0.15,
+        "steps": 8,
+        "production_multiplier": [
+          0.25,
+          1.0
+        ],
+        "mixture_weight": [
+          0.35,
+          0.65
+        ]
+      },
+      "integrated_response": [
+        1.189565654054293,
+        1.4321168109685272
+      ],
+      "pooled_reanchored_response": [
+        1.1902013513855823,
+        1.469114006355905
+      ],
+      "before_mixture_vs_pooled_mse": 0.0006845982888144081,
+      "identity_max_change": 0.0,
+      "zero_regulation_commutation_max_difference": 2.220446049250313e-16,
+      "interpretation": "The pooled comparator recomputes its equilibrium offset at pooled basal input; the gap includes this anchoring change and nonlinear propagation. Zero regulation gives affine production/decay and should commute. This is one mechanism illustration, not evidence of real perturbation validity."
+    },
+    "alias": {
+      "basal_max_difference": 4.440892098500626e-16,
+      "response_mse_separation": 0.00044932243028525577,
+      "equal_pair_minimum_average_mse": 0.00011233060757131394,
+      "model_prediction_max_difference": 1.7763568394002505e-15
+    }
+  },
+  "recoverability_interpretation": "No material nonlinear gain over same-mixture linear; true-basal worse. Pure-state failure supports native-mixture support. H-side response-sensitive error dominates; dynamics witness constructed with pooled reanchoring confound explicit.",
+  "sensitivity_iteration": {
+    "revision": "R11",
+    "metric": "M(H)=I+kappa*J_raw(d0(H))*J_raw(d0(H))^T/s; kappa1",
+    "scale": "mean_F trace(JJ^T)/G; fallback1 at<=1e-12",
+    "objective": "observed e_O^T M_OO e_O/(2 D N_group) plus one ridge penalty",
+    "gradient": "observed covector M_OO e_O/(D N_group), exact positive-network backprop",
+    "target": "conditional-mean target preserved for fixed H-only SPD metric under full observation; no finite-sample independence/generalization theorem",
+    "jacobian_semantics": "raw response operator, not clipped query; next run uses fixed same-mixture linear L",
+    "checkpoint": "minimum scheduled arm-specific metric risk, raw native risk separately",
+    "state": "ordinary prediction-only native Model; no metric/molecular operator required for deployment",
+    "controls": [
+      "full pullback",
+      "diagonal same metric",
+      "identity"
+    ],
+    "budget": "recompute baseline250 then3continuations250,1000total updates; weighted linear construction0updates",
+    "limitations": [
+      "finite native-response tradeoff",
+      "partial-mask loss not full missing query error",
+      "molecular operator validity remains assumed",
+      "regulatory susceptibility extension not exercised"
+    ]
+  },
+  "sensitivity_discriminator": {
+    "status": "PREDECLARED_NOT_EXECUTED",
+    "path": "tests/molecular_native_measure/run_metric_discriminator.py",
+    "h_fits": 4,
+    "steps_each": 250,
+    "operator_updates": 0,
+    "seed": 17
   }
 }

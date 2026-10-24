@@ -58,15 +58,17 @@ def _amplitudes(params, x):
     return np.logaddexp(0., logits), hidden, logits
 
 
-def objective_gradient(params, x, y, mask, groups, dictionary, ridge=0.):
+def objective_gradient(params, x, y, mask, groups, dictionary, ridge=0., metric=None):
     """Whole-boundary native raw risk; mask before subtraction; one ridge term."""
     weights = observed_weights(y, mask, groups)
     mask = np.asarray(mask, bool)
     amplitudes, hidden, logits = _amplitudes(params, x)
     pred = amplitudes @ dictionary
-    delta = np.zeros_like(pred)
-    delta[mask] = weights[mask] * (pred[mask] - np.asarray(y)[mask])
-    raw = raw_risk(y, pred, mask, groups)
+    error = np.zeros_like(pred)
+    error[mask] = pred[mask] - np.asarray(y)[mask]
+    pulled = error if metric is None else np.einsum('nij,nj->ni', metric, error)
+    delta = weights * pulled
+    raw = float(.5 * np.sum(weights * error * pulled))
     dz = (delta @ dictionary.T) * np.exp(-np.logaddexp(0., -logits))
     dh = (dz @ params[2].T) * (1 - hidden * hidden)
     grads = (x.T @ dh, dh.sum(0), hidden.T @ dz, dz.sum(0))
@@ -407,6 +409,19 @@ class RecoverableOperator:
                 out[:, j] = pred[:, self.gene_ids.index(gene)]
         return out
 
+    def jacobian(self, basal, query='basal'):
+        """Jacobian of RAW query outputs, [row,input_gene,output_gene]."""
+        basal = np.asarray(basal, dtype=float)
+        u, a, v, _ = self.params
+        hidden = np.tanh(((basal - self.mean) / self.scale) @ u + a)
+        qi = self.query_ids.index(query)
+        head = v[:, qi * len(self.gene_ids):(qi + 1) * len(self.gene_ids)]
+        jac = self.projection[qi][None] + np.einsum('ih,nh,hg->nig', u / self.scale[:, None], 1-hidden*hidden, head)
+        if query == self.basal_query:
+            for j, gene in enumerate(self.observed_gene_ids):
+                jac[:, :, self.gene_ids.index(gene)] = np.eye(len(self.observed_gene_ids))[:, j]
+        return jac
+
     def save(self, path):
         meta = dict(query_ids=self.query_ids, gene_ids=self.gene_ids, observed_gene_ids=self.observed_gene_ids,
                     basal_query=self.basal_query, source_id=self.source_id, config=asdict(self.config))
@@ -550,3 +565,74 @@ def regulatory_response_bank(basal_profiles, regulation, decay, interventions, d
         queries.append(name)
     return MolecularBank(np.stack(values), tuple(queries), tuple(state_ids), tuple(gene_ids), source_id,
                          'fixed-reference expression; production/decay finite time')
+
+
+def response_pullback_metric(operator, basal, query='response', kappa=1.):
+    """Freeze raw molecular susceptibility at H-only anchor basal predictions.
+
+    operator may be a fixed linear readout [input_gene,output_gene] or a fitted
+    RecoverableOperator. Returns (immutable metric[N,G,G], scalar normalization).
+    No observed training RNA is used to construct the metric.
+    """
+    basal = np.asarray(basal, dtype=float)
+    if not np.isfinite(kappa) or kappa < 0 or basal.ndim != 2:
+        raise ValueError('pullback configuration')
+    if isinstance(operator, RecoverableOperator):
+        jac = operator.jacobian(basal, query)
+    else:
+        linear = np.asarray(operator, dtype=float)
+        if linear.ndim != 2 or linear.shape[0] != basal.shape[1]:
+            raise ValueError('linear readout shape')
+        jac = np.broadcast_to(linear, (len(basal), *linear.shape))
+    gram = np.einsum('nig,njg->nij', jac, jac)
+    scale = float(np.trace(gram, axis1=1, axis2=2).mean() / basal.shape[1])
+    if not np.isfinite(scale) or not np.isfinite(gram).all():
+        raise ValueError('nonfinite molecular susceptibility')
+    if scale <= 1e-12:
+        scale = 1.
+    return frozen(np.eye(basal.shape[1])[None] + kappa * gram / scale), scale
+
+
+def fit_metric_native(features, targets, mask, groups, gene_ids, anchor_model, metric, config=Config()):
+    """Same-start continuation of a positive native head under a frozen H metric.
+
+    Select minimum scheduled metric risk; report raw risk separately. Optimizer
+    moments restart equally in all comparison arms. The output is the ordinary
+    prediction-only Model and needs neither metric nor molecular operator at H.
+    """
+    anchor_model.amplitudes(features)  # Validate the existing H identity contract.
+    y, mask = np.asarray(targets, float), np.asarray(mask, bool)
+    observed_weights(y, mask, groups)
+    metric = np.asarray(metric, float)
+    if metric.shape != (len(y), y.shape[1], y.shape[1]) or not np.isfinite(metric).all():
+        raise ValueError('frozen metric shape/values')
+    if not np.allclose(metric, metric.transpose(0, 2, 1)) or np.linalg.eigvalsh(metric).min() <= 0:
+        raise ValueError('symmetric positive-definite metric required')
+    idx = [anchor_model.bank.gene_ids.index(g) for g in gene_ids]
+    dictionary = anchor_model.bank.values[anchor_model.bank.query_ids.index(anchor_model.bank.basal_query)][:, idx]
+    x = (features.values - anchor_model.mean) / anchor_model.scale
+    params = tuple(np.array(p, copy=True) for p in anchor_model.params)
+    first, second = [np.zeros_like(p) for p in params], [np.zeros_like(p) for p in params]
+    history, best, best_risk = [], None, float('inf')
+    for step in range(config.steps + 1):
+        objective, grads = objective_gradient(params, x, y, mask, groups, dictionary, config.ridge, metric)
+        if step % 10 == 0 or step == config.steps:
+            pred = _amplitudes(params, x)[0] @ dictionary
+            penalty = config.ridge / 2 * sum(float(np.sum(p*p)) for p in params)
+            score = objective - penalty
+            history.append(dict(step=step, metric_risk=score, raw_risk=raw_risk(y,pred,mask,groups),
+                                gradient_norm=float(np.sqrt(sum(np.sum(g*g) for g in grads)))))
+            if score < best_risk:
+                best_risk, best = score, tuple(frozen(p) for p in params)
+        if step == config.steps:
+            break
+        updated = []
+        for j, (p, g) in enumerate(zip(params, grads)):
+            first[j] = .9*first[j]+.1*g
+            second[j] = .999*second[j]+.001*g*g
+            updated.append(p-config.learning_rate*(first[j]/(1-.9**(step+1))) /
+                           (np.sqrt(second[j]/(1-.999**(step+1)))+1e-8))
+        params = tuple(updated)
+    model = Model(best, anchor_model.mean, anchor_model.scale, anchor_model.feature_ids,
+                  anchor_model.base_reference, anchor_model.bank, config, tuple(gene_ids))
+    return FitResult(model, history)

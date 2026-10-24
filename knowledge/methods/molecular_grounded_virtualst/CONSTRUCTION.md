@@ -431,7 +431,7 @@ cluster sums to compensate for within-cluster basal distortion. For the worst
 concentrated state, even weighted joint compression had response MSE .74086644.
 Reference-weighted compression gain and conditional-mixture loss both survive.
 
-The next useful constructive step is a **basal-recoverable response dictionary**.
+The post-compression constructive target was a **basal-recoverable response dictionary**.
 Current quantization evaluates an oracle cluster membership, but deployment must
 infer coefficients through basal expression. Align the reference objective with
 that inference: for each reference state j, obtain a regularized positive basal
@@ -550,7 +550,7 @@ off; the current R8 scenario operator supplies a practical intermediate operatio
 not proof of a closed H-observable dynamical system. This path remains open
 alongside improved dictionary learning, with no final mainline selection.
 
-The next single check predeclares64 mixture reference rows versus64 scaled pure
+The executed recoverability check predeclared64 mixture reference rows versus64 scaled pure
 rows, two250-step K=3 operator fits, and one250-step shared direct H fit. Assess
 true-basal input separately from H-predicted basal input; preserve the same-mixture
 linear control and an exact alias losing case. The actual dynamics generator is
@@ -558,6 +558,100 @@ available for a tiny no-fit illustration only; the first recoverability result
 must not be called an inferred-regulatory-network result. Save operator scaler,
 signed parameters, L_p, query/gene order and source/config; an H artifact includes
 that operator and its frozen direct model. No RNA enters deployment.
+
+## Recoverability outcome: the remaining error is on the H side
+
+Root ran the single frozen recoverability discriminator at
+`cede50b3998187cfc09825084ff8b8a4689a0ff8`, exit0, wall1.333029s. Saved evidence is
+`work/research_hub_20261016/molecular_native_measure/recoverable_discriminator/run01/`.
+This update read result.json before any further source change.
+
+| Response MSE | True basal input | H-predicted basal input |
+|---|---:|---:|
+| Same-mixture linear | 1.6868354996074029e-6 | .015440995198805978 |
+| Mixture-trained nonlinear | 1.9536019012412153e-6 | .015432118743338387 |
+| Scaled-pure-state nonlinear | .11534347511459557 | .14439589464841368 |
+
+There is no material nonlinear advantage over the strong same-mixture linear
+operator in this construction; its true-basal error was worse. The pure-reference
+failure supports matching native mixture support, not superiority over that
+linear control. Native output remained exactly the shared direct result,
+MSE .00015846429503528896, and clipping affected no response entries. The
+mixture operator's H-versus-true-basal response MSE was .01533119740711707: the
+useful repair target is H prediction in response-sensitive directions, not a
+further redundant response decoder. These errors are not an additive decomposition.
+
+The no-fit regulatory witness executed the supplied production/decay model:
+intervene-before-mixture versus pooled/reanchored MSE .0006845982888144081,
+identity change0, zero-regulation commutation difference2.220446049250313e-16.
+The pooled case recomputed its basal equilibrium offset, so the gap combines
+anchoring and nonlinear propagation, not a pure same-operator Jensen proof.
+This is an actual constructed molecular operation, not evidence of inferred
+regulation or biological intervention accuracy. The alias witness remains a
+losing case: identical basal inputs cannot reveal distinct response mixtures.
+
+## Current R11: molecular susceptibility shapes H learning
+
+The latest outcome locates a consequential error: a nearly adequate reference
+response operator amplifies small native H errors. Complete the earlier response
+metric alternative at the actual H learner. Freeze an already fitted anchor
+d_0(H), molecular response g_p, and their input gene order. Compute its **raw-output**
+Jacobian at the H-only anchor, J_i=partial g_p/partial x evaluated at d_0(H_i), and
+
+    s=mean_F trace(J_i J_i^T)/G,
+    M_i=I+kappa J_i J_i^T/s,  kappa=1.
+
+Use s=1 if s<=1e-12; zero sensitivity then yields the identity metric. For the
+current linear g(x)=xL, J=L exactly. The nonlinear available derivative is
+L+diag(1/scale) U diag(1-tanh²) V_p. It differentiates raw scenario output, not the
+piecewise clipped count query; clipping is reported when actual queries are
+scored. A regulatory trajectory sensitivity could later supply J, but the next
+check uses the empirically adequate same-mixture linear L, not a fitted GRN.
+
+For each observed row-panel O_i, form e_i=f_theta(H_i)-Y_i only on O_i and minimize
+
+    R_M=1/2 sum_i e_i^T M_i[O_i,O_i] e_i/(D N_group(i)),
+
+plus one ridge penalty. Its prediction covector is
+M_i[O_i,O_i]e_i/(D N_group(i)); the existing positive head's exact derivatives then
+train H. In code, missing residual entries are initialized to zero, observed
+values are subtracted, the matrix product runs, and unobserved covectors are
+masked out. With partial panels this is the eligible submatrix loss, not the
+full unobserved molecular query error.
+
+For fixed fitted state M(H)>0, the unrestricted complete-observation population
+minimizer remains E[Y|H]: conditioning on H makes the metric deterministic. This
+is a target identity, not finite-sample independence of an anchor trained using
+F labels or a proof of generalization. Evaluating a nonlinear J at observed Y
+would instead create response-dependent weighting and need not preserve that
+target. Our construction uses d_0(H), and never updates the metric while fitting.
+
+All arms start from the same frozen baseline parameters/scaler and reset Adam
+moments. The full M, diagonal(M), and identity objectives receive the same finite
+250 additional steps. Keep minimum scheduled objective for each arm, with the
+unchanged initial state included, while separately recording raw native risk.
+The full metric tests cross-gene molecular directions; the diagonal control tests
+whether simple marginal reweighting explains a gain. A native/response tradeoff
+is an actual result rather than hidden by the old exact-output bridge. This is a
+new learned native predictor, so it can improve or worsen basal accuracy.
+
+The positive contribution is finite-capacity allocation of H prediction effort
+to molecularly sensitive native errors, rather than another decoder of already
+accurate basal values. For linear g, the added quadratic is exactly the squared
+response error (f-Y)L scaled by s, with no invented treated-RNA label. Molecular
+biology supplies the direction and strength of the error geometry; native F
+counts still supply all H learning targets. The same geometry could transfer
+state-specific regulatory susceptibilities when legitimately fitted dynamics
+exist. No regulatory learning or real biological gain is claimed in this check.
+
+`response_pullback_metric` returns the frozen metric and normalization;
+`fit_metric_native` returns the existing ordinary Model and metric/raw history.
+Prediction-only persistence needs just its usual H model, not J, M, training RNA
+or a molecular model. The discriminator recomputes the baseline once because the
+earlier run did not save parameters; it constructs the same-mixture linear
+operator with zero optimizer updates. Total paid work is one250-step baseline
+plus three250-step continuations, all fixed before outcomes. No seed/cap search,
+nonlinear operator refit, generic suite or real-data run is added.
 
 ## Reconciliation with earlier project molecular mechanisms
 

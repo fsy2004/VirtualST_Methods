@@ -125,14 +125,14 @@ calibration step or copied foundation weights. The future large-bank adapter can
 replace embedded profiles with an immutable content reference; this tiny prototype
 persists its small numerical bank for reproducibility.
 
-## Response-aware compression is part of the changed operation
+## Initial response-aware compression and its repair target
 
 Reference molecular states should not be merged solely because their basal latent
 means are similar. Form a feature for each state from standardized B_0 and the
 standardized response differences {B_p-B_0}, weighting the latter by sqrt(gamma).
 Deterministic farthest-point representatives and nearest-center assignment define
 K compact groups. Within each group, average the already decoded B_p profiles.
-This is the prototype `compress_bank` operation. gamma=0 is the matched basal-only
+This was the initial `compress_bank` operation. gamma=0 is the matched basal-only
 compression, not a separate incomparable architecture.
 
 Compression preserves a response mode if it keeps states with different molecular
@@ -287,12 +287,114 @@ information at comparable basal approximation/learning error; a basal degradatio
 would motivate an image-predictable observable basis or Construction B's response
 metric, not a larger generic validation queue.
 
-This is an algorithm design target, not a newly launched run. The current
-`compress_bank` is an equal-weight reference coreset and remains untested. Its
-next internal revision should use the bank's actual reference weights and expose
+This was the algorithm design target after D367, not a second run. That version of
+`compress_bank` was an equal-weight reference coreset and remained untested. Its
+next internal revision uses the bank's actual reference weights and exposes
 the basal/response tradeoff before fitting H; there is no reason to assume equal
 reference weight matches every native mixture. No real bank or pretrained
 foundation was evaluated, and no causal response claim follows from this run.
+
+## Current complete iteration: weighted quantization and a basal-exact bridge
+
+The post-D367 operation is implemented in the same module and awaits its first
+small discriminator. It changes both the compressed information and the native
+learning bridge. There is no new source package or revision-specific clone.
+
+**R5 — optimize the compression objective.** Let rho_j>0 be declared reference
+state masses, normalized to sum1; these are actual construction weights in the
+next invented bank, not estimated clinical prevalence. Let b_j be the basal
+profile, r_j the concatenated response contrasts. Standardize each coordinate by
+its rho-weighted standard deviation and divide each block by the square root of
+its dimension. Near-zero coordinates are omitted numerically. Optimize
+
+    J(c,C) = sum_j rho_j (||S_b(b_j-C_b,c(j))||²
+                           + gamma ||S_r(r_j-C_r,c(j))||²).
+
+The derivative for a fixed cell is2 sum_(j:c(j)=k)rho_j(C_k-z_j), giving its weighted
+mean. For fixed centers each state goes to its nearest center. Weighted
+farthest-point initialization starts from the largest-mass state; up to30
+assignment/centroid updates retain the minimum evaluated J, earlier ties winning.
+An empty center splits a non-singleton cell deterministically. This is a finite
+local solution of a specified rate/distortion problem, not a global optimum.
+Each output query centroid averages the already decoded B_p with the same rho.
+`return_info=True` exposes assignment, cluster masses, weights, distortion and
+iteration history so compression error can be separated from H learning.
+
+The weighted centroid/partition operation comes directly from least-squares
+quantization. Its role here is to allocate a fixed molecular-state budget to
+basal and response observables. Merely appending a weight parameter to the old
+one-pass partition would not have minimized this objective. A reference-optimal
+partition can still lose for a native mixture concentrated at a within-cluster
+extreme; the small discriminator retains that case without another fit.
+
+**R6 — keep native learning outside the compressed cone.** A compressed positive
+dictionary can bias basal counts, as the first run's native loss motivated us to
+investigate. Learn a direct positive native model d(H) on fitting genes G_F and
+freeze it. Separately learn a(H) with the original legitimate observed native
+objective R(a C_0,G_F,Y). Both use finite complete gradients and recorded schedules.
+There is no fictitious response label or shared hidden gradient. Reusing exactly
+the fitted direct model makes the following basal equality operational, not a
+claim that two independently optimized networks happen to train equally well.
+
+On the full reference bank, compute the weighted linear readout
+
+    L_p = argmin_L sum_j rho_j ||B_0[j,G_F] L - B_p[j,:]||²,
+    E_p = C_p - C_0[:,G_F] L_p,
+    q_p(H) = d(H) L_p + a(H) E_p,
+    prediction_p(H) = max(q_p(H),0) elementwise.
+
+The minimum-norm solve uses a pseudoinverse with rcond=1e-10. For basal fitted
+columns set L_0[:,G_F]=I and E_0[:,G_F]=0 exactly. Consequently prediction_0,G_F=d
+for every H, independently of compressed-head training. There are two paid image
+networks, not a free improvement in capacity or cost; the discriminator shares
+one direct fit across compression arms and accounts for each amplitude fit.
+
+The molecular head supplies only the part of the compressed observable absent
+from the direct linear readout. E can be signed; q is not a positive-mixture
+measure. The final nonnegative projection supplies count semantics, and
+`predict_raw` permits reporting how often it clips. Basal fitted genes are already
+positive and unchanged. For new bank genes or responses, clipping can introduce
+bias; neither latent mass semantics nor a causal guarantee is assigned to this
+hybrid residual. The weighted projection is the same operator given to the
+strong direct-only comparator, so the added response residual must earn its gain.
+
+The a-head is trained by a real F count loss through C_0, not by the identically
+zero basal bridge residual. Basal-null modes of C_0 remain underidentified. Its
+query contribution is useful only insofar as state amplitudes learned from the
+basal panel carry the residual observable. In a full-rank invertible two-state
+bank with all response observables linear in observed basal columns, E vanishes
+and the bridge reduces to direct+known operator. This is the intended honest
+limiting case, not a reason to drop the construction.
+
+**R7 — optional residual-aware allocation.** `projection_genes=G_F` replaces r_j
+in the compression geometry by B_p[j]-B_0[j,G_F]L_p. It allocates states to query
+information the direct branch does not already explain. Full response contrasts
+remain the default for the first compression comparison; residual-aware allocation
+is a complete implemented alternative, not an unreported extra search arm.
+
+Mairal et al.'s task-driven dictionary formulation motivates choosing a dictionary
+for its downstream output rather than input reconstruction alone. Their elastic-net
+active-set derivative is not copied into this prototype: discrete weighted
+quantization is fixed before ordinary native network fits, avoiding a new
+differentiated inner solver. A future learned H-predictable quantizer remains a
+substantive possible iteration if reference distortion and learned query error
+disagree.
+
+Deployment uses the saved direct model, compressed amplitude model, L_p and E_p;
+no full reference-state inference or RNA input runs per H query. A bridge artifact
+is a small directory with direct.npz, measure.npz and bridge.npz (projection,
+correction, rho and source ID). `assemble_bridge` performs no fitting;
+`fit_observable_bridge` fits two models or only a when a direct model is supplied.
+All foundational weights remain external. The artifact is a lean trusted-local
+prototype, not a new production persistence framework.
+
+The next single independent discriminator uses12 reference states compressed to
+K=3, declared nonuniform rho,32 training and23 unseen native supports. It fits
+weighted basal-only, weighted joint and equal-reference joint amplitude models
+plus one shared direct model (250 steps each). It separately reports reference
+distortion, oracle cluster-summed amplitudes, learned queries, the basal-exact
+bridge, direct+same operator and within-cluster mixture shift. No winner is
+required; no real bank, biological effect or material resource is claimed.
 
 ## Source trace and reading limits
 
@@ -334,6 +436,18 @@ foundation was evaluated, and no causal response claim follows from this run.
   peer note is integrated in this construction. Conditional observable expectation
   motivates the measure; empirical signed RKHS coefficients and their assumptions
   are not positivity or causal guarantees for this finite neural prototype.
+- Lloyd,1982, *Least Squares Quantization in PCM*, IEEE IT28:129-137,
+  [primary paper scan](https://pzs.dstu.dp.ua/ComputerGraphics/ic/bibl/lloyd-1982.pdf).
+  Current reading: problem formulation and indexed pp130-131, sectionsIV-V,
+  centroid/nearest partition equations; peer independently read these pages.
+  The weighted discrete multivariate objective above is our direct adaptation of
+  those least-squares conditions, not a novel quantizer theorem.
+- Mairal, Bach, Ponce,2012, *Task-Driven Dictionary Learning*, TPAMI34:791-804,
+  [author paper](https://www.di.ens.fr/~fbach/taskdriven_mairal2012.pdf).
+  Fresh selected reading: section3.1-3.2, section4.1 Proposition1/Eqs16-17 and
+  section4.2 Algorithm1. Transfer: representation optimized for a downstream task;
+  its elastic-net active-set differentiation and assumptions are not asserted for
+  the finite quantizer/network learner here. No experimental reproduction.
 
 Original source inspection is selective and not a full novelty audit. The earlier
 State entry was abstract/README-only; no unseen State Methods claim is used.

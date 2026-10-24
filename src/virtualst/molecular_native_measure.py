@@ -181,32 +181,184 @@ def fit_measure(features, targets, mask, groups, gene_ids, bank, config=Config()
                            bank, config, tuple(gene_ids)), history)
 
 
-def compress_bank(bank, n_states, response_weight=1.):
-    """Response-aware partition; average decoded responses, never decode mean state.
+def _reference_weights(bank, reference_weights):
+    weights = np.ones(len(bank.state_ids)) if reference_weights is None else np.asarray(reference_weights, dtype=float)
+    if weights.shape != (len(bank.state_ids),) or not np.isfinite(weights).all() or (weights <= 0).any():
+        raise ValueError('positive finite declared reference weights required')
+    return weights / weights.sum()
 
-    Equal reference-state weights are explicit. This is a finite coreset choice,
-    not a theorem that every image-conditioned within-cluster mixture is equal.
+
+def observable_projection(bank, gene_ids, reference_weights=None):
+    """Weighted minimum-norm projection from observed basal genes to every query.
+
+    Basal fitted-gene readouts are exact identities, including rank-deficient
+    reference cases; other readouts use the declared finite pseudoinverse.
     """
-    if not 1 <= n_states <= len(bank.state_ids) or response_weight < 0:
+    weights = _reference_weights(bank, reference_weights)
+    indices = [bank.gene_ids.index(g) for g in gene_ids]
+    qi = bank.query_ids.index(bank.basal_query)
+    basal = bank.values[qi][:, indices]
+    inverse = np.linalg.pinv(np.sqrt(weights[:, None]) * basal, rcond=1e-10)
+    projection = np.stack([inverse @ (np.sqrt(weights[:, None]) * values) for values in bank.values])
+    projection[qi][:, indices] = np.eye(len(indices))
+    return frozen(projection)
+
+
+def compress_bank(bank, n_states, response_weight=1., reference_weights=None,
+                  return_info=False, iterations=30, projection_genes=None):
+    """Finite weighted observable quantization with exact centroid updates.
+
+    The distortion is weighted standardized basal error plus response_weight
+    times standardized response error. Optional projection_genes makes the
+    latter the part unexplained by a linear basal readout. Every query centroid
+    averages decoded values before deployment, using the same declared weights.
+    """
+    if (not 1 <= n_states <= len(bank.state_ids) or not np.isfinite(response_weight)
+            or response_weight < 0 or iterations < 1):
         raise ValueError('compression configuration')
+    weights = _reference_weights(bank, reference_weights)
     basal = bank.values[bank.query_ids.index(bank.basal_query)]
-    response = (bank.values - basal[None]).transpose(1, 0, 2).reshape(len(bank.state_ids), -1)
-    def normalize(a):
-        scale = a.std(0)
-        return (a - a.mean(0)) / np.where(scale > 0, scale, 1.)
-    geometry = np.concatenate([normalize(basal), np.sqrt(response_weight) * normalize(response)], axis=1)
-    chosen = [0]
-    distance = np.sum((geometry - geometry[0]) ** 2, axis=1)
+    if projection_genes is None:
+        residual = bank.values - basal[None]
+    else:
+        indices = [bank.gene_ids.index(g) for g in projection_genes]
+        projection = observable_projection(bank, projection_genes, weights)
+        residual = bank.values - np.einsum('kg,pgj->pkj', basal[:, indices], projection)
+    response = residual.transpose(1, 0, 2).reshape(len(bank.state_ids), -1)
+
+    def normalize(values):
+        mean = weights @ values
+        scale = np.sqrt(weights @ ((values - mean) ** 2))
+        # Ignore numerically zero projection residuals instead of amplifying noise.
+        scale = np.where(scale > 1e-10 * max(1., float(np.abs(values).max())), scale, np.inf)
+        return (values - mean) / scale / np.sqrt(max(1, values.shape[1]))
+
+    b_geometry, r_geometry = normalize(basal), normalize(response)
+    geometry = np.concatenate([b_geometry, np.sqrt(response_weight) * r_geometry], axis=1)
+    chosen = [int(np.argmax(weights))]
+    distance = np.sum((geometry - geometry[chosen[0]]) ** 2, axis=1)
     for _ in range(1, n_states):
-        distance[chosen] = -1
-        new = int(np.argmax(distance))
+        score = weights * distance
+        score[chosen] = -1
+        new = int(np.argmax(score))
         chosen.append(new)
         distance = np.minimum(distance, np.sum((geometry - geometry[new]) ** 2, axis=1))
-    assignment = np.argmin(np.sum((geometry[:, None] - geometry[chosen][None]) ** 2, axis=2), axis=1)
-    # Retain a representative in an otherwise empty identical-state cluster.
-    for j, index in enumerate(chosen):
-        assignment[index] = j
-    values = np.stack([bank.values[:, assignment == j].mean(1) for j in range(n_states)], axis=1)
-    return MolecularBank(values, bank.query_ids, tuple('cluster:' + str(j) for j in range(n_states)),
-                         bank.gene_ids, bank.source_id + f'|response_coreset:{n_states}:{response_weight}',
-                         bank.units, bank.basal_query)
+    centers = geometry[chosen].copy()
+    history, best = [], None
+    for iteration in range(iterations):
+        distances = np.sum((geometry[:, None] - centers[None]) ** 2, axis=2)
+        assignment = np.argmin(distances, axis=1)
+        # Split a non-singleton cell for empty centers; ties are deterministic.
+        for empty in range(n_states):
+            if not np.any(assignment == empty):
+                sizes = np.bincount(assignment, minlength=n_states)
+                eligible = sizes[assignment] > 1
+                score = weights * distances[np.arange(len(weights)), assignment]
+                score[~eligible] = -1
+                assignment[int(np.argmax(score))] = empty
+        centers = np.stack([np.average(geometry[assignment == j], axis=0, weights=weights[assignment == j])
+                            for j in range(n_states)])
+        objective = float(np.sum(weights[:, None] * (geometry - centers[assignment]) ** 2))
+        history.append(dict(iteration=iteration, objective=objective))
+        if best is None or objective < best[0]:
+            best = (objective, assignment.copy())
+        if iteration and np.array_equal(assignment, previous):
+            break
+        previous = assignment.copy()
+    assignment = best[1]
+    values = np.stack([np.average(bank.values[:, assignment == j], axis=1, weights=weights[assignment == j])
+                       for j in range(n_states)], axis=1)
+    masses = np.bincount(assignment, weights=weights, minlength=n_states)
+    def distortion(values):
+        centers = np.stack([np.average(values[assignment == j], axis=0, weights=weights[assignment == j])
+                            for j in range(n_states)])
+        return float(np.sum(weights[:, None] * (values - centers[assignment]) ** 2))
+    info = dict(assignment=assignment.tolist(), reference_weights=weights.tolist(), cluster_masses=masses.tolist(),
+                history=history, objective=best[0], basal_distortion=distortion(b_geometry),
+                response_distortion=distortion(r_geometry), projection_genes=projection_genes)
+    compressed = MolecularBank(values, bank.query_ids, tuple('cluster:' + str(j) for j in range(n_states)),
+                               bank.gene_ids, bank.source_id + '|weighted_observable_quantization',
+                               bank.units, bank.basal_query)
+    return (compressed, info) if return_info else compressed
+
+
+@dataclass(frozen=True)
+class ObservableBridge:
+    direct: Model
+    measure: Model
+    projection: np.ndarray
+    correction: np.ndarray
+    reference_weights: np.ndarray
+    full_source_id: str
+
+    def __post_init__(self):
+        for name in ('projection', 'correction', 'reference_weights'):
+            object.__setattr__(self, name, frozen(getattr(self, name)))
+
+    def amplitudes(self, features):
+        return self.measure.amplitudes(features)
+
+    def predict_raw(self, features, query='basal'):
+        qi = self.measure.bank.query_ids.index(query)
+        direct = self.direct.predict(features, gene_ids=self.measure.training_genes)
+        return direct @ self.projection[qi] + self.amplitudes(features) @ self.correction[qi]
+
+    def predict(self, features, query='basal', gene_ids=None):
+        # Signed observable residuals are allowed internally. Query counts are
+        # projected onto the nonnegative orthant; basal fitted genes are unchanged.
+        pred = np.maximum(self.predict_raw(features, query), 0.)
+        if gene_ids is None:
+            return pred
+        result = np.full((len(pred), len(gene_ids)), np.nan)
+        for j, gene in enumerate(gene_ids):
+            if gene in self.measure.bank.gene_ids:
+                result[:, j] = pred[:, self.measure.bank.gene_ids.index(gene)]
+        return result
+
+    def save(self, path):
+        path = Path(path)
+        path.mkdir(parents=True, exist_ok=True)
+        self.direct.save(path / 'direct.npz')
+        self.measure.save(path / 'measure.npz')
+        np.savez_compressed(path / 'bridge.npz', projection=self.projection, correction=self.correction,
+                            reference_weights=self.reference_weights, full_source_id=np.array(self.full_source_id))
+
+    @classmethod
+    def load(cls, path):
+        path = Path(path)
+        with np.load(path / 'bridge.npz', allow_pickle=False) as data:
+            return cls(Model.load(path / 'direct.npz'), Model.load(path / 'measure.npz'),
+                       data['projection'], data['correction'], data['reference_weights'], str(data['full_source_id']))
+
+
+def assemble_bridge(direct_model, measure_model, full_bank, reference_weights=None):
+    """No fitting: freeze direct native predictions and add molecular residuals."""
+    if (measure_model.bank.gene_ids != full_bank.gene_ids or measure_model.bank.query_ids != full_bank.query_ids
+            or direct_model.base_reference != measure_model.base_reference):
+        raise ValueError('bridge bank/feature identities')
+    genes = measure_model.training_genes
+    if any(g not in direct_model.bank.gene_ids for g in genes):
+        raise ValueError('direct model lacks fitted genes')
+    projection = observable_projection(full_bank, genes, reference_weights)
+    indices = [full_bank.gene_ids.index(g) for g in genes]
+    qi = full_bank.query_ids.index(full_bank.basal_query)
+    basal = measure_model.bank.values[qi][:, indices]
+    correction = measure_model.bank.values - np.einsum('kg,pgj->pkj', basal, projection)
+    correction[qi][:, indices] = 0.
+    return ObservableBridge(direct_model, measure_model, projection, correction,
+                            _reference_weights(full_bank, reference_weights), full_bank.source_id)
+
+
+def fit_observable_bridge(features, targets, mask, groups, gene_ids, full_bank, compressed_bank,
+                          reference_weights=None, config=Config(), direct_model=None):
+    """Two honest native fits, or one additional fit when direct state is supplied."""
+    direct_history = []
+    if direct_model is None:
+        identity = MolecularBank(np.eye(len(gene_ids))[None], ('basal',), tuple(gene_ids), tuple(gene_ids),
+                                 'direct_native_identity', full_bank.units)
+        fitted = fit_measure(features, targets, mask, groups, gene_ids, identity, config)
+        direct_model, direct_history = fitted.model, fitted.history
+    measure = fit_measure(features, targets, mask, groups, gene_ids, compressed_bank, config)
+    result = FitResult(assemble_bridge(direct_model, measure.model, full_bank, reference_weights), measure.history)
+    result.direct_history = direct_history
+    return result

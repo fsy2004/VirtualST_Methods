@@ -2,12 +2,12 @@
   "schema": "virtualst.molecular_construction.v1",
   "date": "2026-10-24",
   "method_id": "molecular_native_measure",
-  "status": "CONSTRUCTED_KNOWN_LAW_SIGNAL_NATIVE_LOSS",
+  "status": "WEIGHTED_QUANTIZATION_AND_BASAL_EXACT_BRIDGE_SOURCE_READY",
   "scientific_efficacy": "UNKNOWN",
   "response_causality": "NOT_ESTABLISHED",
   "real_data_execution": false,
   "foundation_weights_loaded": false,
-  "current_operation": "H-only unnormalized positive state measure integrated against response-indexed molecular observables",
+  "current_operation": "Weighted joint basal/response quantization plus frozen direct native head and separately count-supervised molecular observable residual",
   "equation": "h_p(H,g)=sum_k softplus(MLP_theta(H))_k B_p[k,g]",
   "basal_training": "observed-only equal-group raw native risk plus one ridge penalty; finite Adam; actual raw-risk checkpoint selection",
   "molecular_bank": "explicit positive fixed-scale B_p=E_ref[D(T_p(S))|state k]; actual foundation/operator provenance required before real use",
@@ -31,13 +31,16 @@
     "positive mixture",
     "unnormalized native measure",
     "response-aware coreset",
-    "reject unjustified teacher tower identity"
+    "reject unjustified teacher tower identity",
+    "R5 weighted iterative observable quantization",
+    "R6 frozen direct native plus separately supervised molecular residual",
+    "R7 optional residual-aware state allocation"
   ],
   "alternative": "response-observable output metric for native image representation learning",
   "prototype": "src/virtualst/molecular_native_measure.py",
   "discriminator": "tests/molecular_native_measure/run_discriminator.py",
   "small_test": "two 250-step fits on24 native supports;17 unseen H supports; nonlinear response versus same-amplitude mean-latent plug-in and same-sized direct-plus-known-operator; affine control and basal-alias losing regime",
-  "compression_status": "implemented; not exercised by first two-state discriminator",
+  "compression_status": "weighted iterative objective implemented; first compression discriminator not executed",
   "peer_integration": "math_ai_transfer.md: conditional observable expectation, basal alias, direct-plus-known-operator control, future image-predictable basis and scene/local alternatives",
   "run": {
     "source_commit": "04bb1a5e12bd8c9aa9e480a67743a90924f6a223",
@@ -59,7 +62,7 @@
     ]
   },
   "interpretation": "Known-law aggregation signal; native head loses to direct; small response advantage over strong direct-plus-operator; no real molecular foundation or causal efficacy evidence",
-  "next": "Internally develop joint basal/response coreset with reference weights at fixed state budget and improve native learning bridge under D366; this run remains immutable.",
+  "next": "Root freezes source identity then executes the one small predeclared compression discriminator; no real-data or old-queue execution",
   "source_trace": "CONSTRUCTION.md#source-trace-and-reading-limits",
   "decision": "D367",
   "independent_check": {
@@ -67,5 +70,49 @@
     "report": "work/research_hub_20261016/molecular_native_measure/independent_result_check.json",
     "sha256": "b06c272d6de342926ffd3f5f7a56f4666022e123fef53ef2f680b35874c7ab65",
     "status": "PASS_SAVED_ARITHMETIC_ONLY"
+  },
+  "current_iteration": {
+    "objective": "sum rho_j weighted standardized basal and response quantization error at fixed K",
+    "optimizer": "deterministic weighted farthest initialization and up to30 nearest-assignment/weighted-centroid updates; retain best objective",
+    "reference_weights": "explicit positive declared construction state weights, not clinical prevalence",
+    "bridge": "q_p=d L_p+a(C_p-C_0 L_p), nonnegative projection at output; basal fitted genes exactly d",
+    "amplitude_supervision": "separate observed native raw-risk fit aC0 to F counts; direct model frozen and reused",
+    "projection": "full reference weighted minimum-norm least squares with pinv rcond1e-10; basal fitted columns identity",
+    "limitations": [
+      "basal-null amplitudes underidentified",
+      "signed query residual may need nonnegative clipping",
+      "reference-optimal cells can lose under within-cell native mixture shift",
+      "two paid networks per bridge; no equal-capacity claim"
+    ],
+    "optional_alternative": "compression geometry can use residual responses after basal projection; not an extra first-run arm",
+    "artifact": "direct.npz,measure.npz,bridge.npz small directory; foundation external",
+    "source_reading": [
+      "Lloyd1982 pp130-131 sectionsIV-V",
+      "Mairal2012 sections3.1-3.2,4.1 Proposition1,4.2 Algorithm1"
+    ]
+  },
+  "compression_discriminator": {
+    "path": "tests/molecular_native_measure/run_compression_discriminator.py",
+    "status": "PREDECLARED_NOT_EXECUTED",
+    "reference_states": 12,
+    "compressed_states": 3,
+    "training_rows": 32,
+    "query_rows": 23,
+    "fits": 4,
+    "steps_per_fit": 250,
+    "arms": [
+      "weighted basal gamma0",
+      "weighted joint gamma1",
+      "equal-reference joint gamma1",
+      "shared direct plus same full known operator"
+    ],
+    "reports": [
+      "reference distortion",
+      "oracle cluster-summed amplitudes",
+      "learned native and response",
+      "basal-exact bridge",
+      "clipping",
+      "within-cluster mixture-shift losing case"
+    ]
   }
 }

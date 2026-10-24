@@ -1,259 +1,30 @@
 {
-  "schema": "virtualst.explicit_model_policy.v1",
-  "date": "2026-10-23",
-  "authority": "D328 direct user in current V027: astra low for brainstorming/algorithm/model/paradigm/code;6.1-sol ultra for verification;other requirements unchanged",
+  "schema": "virtualst.explicit_model_policy.v2",
+  "date": "2026-10-24",
+  "authority": "D328 plus direct-user D363 reaffirmation",
   "routine": {
     "model": "gpt-6.1-sol",
     "reasoning_effort": "ultra"
-  },
-  "critical_new_direction": {
-    "model": "gpt-6-astra",
-    "reasoning_effort": "low"
-  },
-  "allowed_models": [
-    "gpt-6.1-sol",
-    "gpt-6-astra"
-  ],
-  "automatic_fallback_allowed": false,
-  "routing": "Astra/low constructs and codes scientific algorithms/models/paradigms. Sol/ultra verifies. Routine root coordination/continuation remains6.1-sol/ultra. No substitution/fallback; requested settings are not hidden runtime attestation.",
-  "runtime_attestation": "Root runtime identity is not independently exposed. Tool dispatch records verify requested agent settings, not hidden runtime identity.",
-  "D180_completed_dispatch": [
-    {
-      "task": "/root/next_constructive_math",
-      "model": "gpt-6-astra",
-      "reasoning_effort": "ultra",
-      "purpose": "critical methods-template mathematical construction; finalizing before V008"
-    },
-    {
-      "task": "/root/allocation_estimator",
-      "model": "gpt-6.1-sol",
-      "reasoning_effort": "ultra",
-      "purpose": "foundation-method quantitative template reading COMPLETE_STOPPED"
-    },
-    {
-      "task": "/root/precision_freeze",
-      "model": "gpt-6.1-sol",
-      "reasoning_effort": "ultra",
-      "purpose": "close VirtualST quantitative template reading COMPLETE_STOPPED"
-    }
-  ],
-  "D181_hub_completed_dispatch": [
-    {
-      "task": "/root/sync_scope_audit",
-      "model": "gpt-6.1-sol",
-      "reasoning_effort": "ultra",
-      "scope": "Read-only completed-file/sync and local asset/query feasibility audits; stopped"
-    },
-    {
-      "task": "/root/moment_query_math",
-      "model": "gpt-6-astra",
-      "reasoning_effort": "ultra",
-      "scope": "Independent critical original second-moment derivation; no writes or fits; stopped"
-    }
-  ],
-  "D240_completed_dispatch": [
-    {
-      "task": "/root/fusion_saved_diagnosis",
-      "model": "gpt-6.1-sol",
-      "reasoning_effort": "ultra",
-      "purpose": "saved actual cost/curve evidence only"
-    },
-    {
-      "task": "/root/fusion_next_math",
-      "model": "gpt-6-astra",
-      "reasoning_effort": "ultra",
-      "purpose": "critical substantial new fused training/estimator mechanism"
-    }
-  ],
-  "D241_completed_checker_dispatch": [
-    {
-      "task": "/root/native_psd_saved_checker",
-      "model": "gpt-6.1-sol",
-      "reasoning_effort": "ultra",
-      "purpose": "NEW four-arm saved-only checker source and invented fixtures"
-    }
-  ],
-  "previous_policy_D170": {
-    "date": "2026-10-16",
-    "authority": "Direct user instruction in owner conversation on2026-10-16",
-    "critical_new_direction": {
-      "model": "gpt-6-astra",
-      "reasoning_effort": "ultra"
-    },
-    "routing": "Use6-astra only for key innovation/new-direction reasoning; routine implementation, reading, coordination and continuation use6.1-sol. Preserve exact effortultra."
   },
   "algorithm_model_paradigm_and_code": {
     "model": "gpt-6-astra",
     "reasoning_effort": "low"
   },
+  "scientific_thinking_and_failure_mechanisms": {
+    "model": "gpt-6-astra",
+    "reasoning_effort": "low",
+    "meaning": "minimum available reasoning effort"
+  },
   "verification": {
     "model": "gpt-6.1-sol",
     "reasoning_effort": "ultra"
   },
-  "D328_completed_dispatch": [
-    {
-      "task": "/root/astra_reconstruction",
-      "model": "gpt-6-astra",
-      "reasoning_effort": "low",
-      "scope": "Complete new constructive mechanism packet; code after disjoint scope release",
-      "status": "PERMANENT_ALLSTOP"
-    },
-    {
-      "task": "/root/sol_evidence_review",
-      "model": "gpt-6.1-sol",
-      "reasoning_effort": "ultra",
-      "scope": "Saved-only current evidence and staged validation plan",
-      "status": "PERMANENT_ALLSTOP"
-    },
-    {
-      "task": "/root/astra_prior_operations",
-      "model": "gpt-6-astra",
-      "reasoning_effort": "low",
-      "scope": "Original method operations to task-specific constructive transfers",
-      "status": "PERMANENT_ALLSTOP"
-    },
-    {
-      "task": "/root/sol_math_contracts",
-      "model": "gpt-6.1-sol",
-      "reasoning_effort": "ultra",
-      "scope": "Four independent mathematical contracts",
-      "status": "PERMANENT_ALLSTOP"
-    }
+  "allowed_models": [
+    "gpt-6.1-sol",
+    "gpt-6-astra"
   ],
-  "current_dispatch": [
-    {
-      "task": "/root/astra_projection_resource_design",
-      "model": "gpt-6-astra",
-      "effort": "low",
-      "scope": "NEW profile code",
-      "status": "ALLSTOP_SOURCE_ONLY_UNTESTED"
-    },
-    {
-      "task": "/root/astra_fixture_identity_repair",
-      "model": "gpt-6-astra",
-      "effort": "low",
-      "scope": "NEW supervisor code",
-      "status": "ALLSTOP_SOURCE_ONLY_UNTESTED"
-    },
-    {
-      "task": "/root/sol_resource_executor_checks",
-      "model": "gpt-6.1-sol",
-      "effort": "ultra",
-      "scope": "NEW executor review and focused test preparation",
-      "status": "PREPARATION_NO_EXECUTION"
-    }
-  ],
-  "D331_completed_dispatch": [
-    {
-      "task": "/root/astra_image_system",
-      "model": "gpt-6-astra",
-      "reasoning_effort": "low",
-      "files": [
-        "knowledge/research_hub_20261016/image_context_measure_v001/image_system_design_v001.md",
-        "knowledge/research_hub_20261016/image_context_measure_v001/image_system_design_v001.json"
-      ],
-      "status": "PERMANENT_ALLSTOP"
-    },
-    {
-      "task": "/root/astra_image_interfaces",
-      "model": "gpt-6-astra",
-      "reasoning_effort": "low",
-      "files": [
-        "knowledge/research_hub_20261016/image_context_measure_v001/existing_image_interfaces_v001.json"
-      ],
-      "status": "PERMANENT_ALLSTOP"
-    },
-    {
-      "task": "/root/sol_image_integration",
-      "model": "gpt-6.1-sol",
-      "reasoning_effort": "ultra",
-      "files": [
-        "knowledge/research_hub_20261016/image_context_measure_v001/integration_validation_plan_v001.json"
-      ],
-      "status": "PERMANENT_ALLSTOP"
-    }
-  ],
-  "D358_math_completed_dispatch": [
-    {
-      "task": "/root/astra_projection_memory_math",
-      "model": "gpt-6-astra",
-      "effort": "low",
-      "status": "ALLSTOP"
-    },
-    {
-      "task": "/root/sol_projection_checks",
-      "model": "gpt-6.1-sol",
-      "effort": "ultra",
-      "status": "ALLSTOP"
-    }
-  ],
-  "D358_source_completed_dispatch": [
-    {
-      "task": "astra_projection_stats_v002",
-      "model": "gpt-6-astra",
-      "reasoning_effort": "low",
-      "status": "ALLSTOP"
-    },
-    {
-      "task": "astra_projection_replay_v002",
-      "model": "gpt-6-astra",
-      "reasoning_effort": "low",
-      "status": "ALLSTOP"
-    },
-    {
-      "task": "astra_projection_head_v002",
-      "model": "gpt-6-astra",
-      "reasoning_effort": "low",
-      "status": "ALLSTOP"
-    },
-    {
-      "task": "astra_projection_training_v002",
-      "model": "gpt-6-astra",
-      "reasoning_effort": "low",
-      "status": "ALLSTOP"
-    },
-    {
-      "task": "astra_projection_dictionary_v002",
-      "model": "gpt-6-astra",
-      "reasoning_effort": "low",
-      "status": "ALLSTOP"
-    },
-    {
-      "task": "astra_projection_driver_v002",
-      "model": "gpt-6-astra",
-      "reasoning_effort": "low",
-      "status": "ALLSTOP"
-    },
-    {
-      "task": "astra_projection_public_v002",
-      "model": "gpt-6-astra",
-      "reasoning_effort": "low",
-      "status": "ALLSTOP"
-    }
-  ],
-  "D359_affected_preparation_completed_dispatch": [
-    {
-      "task": "/root/sol_projection_v002_checks",
-      "model": "gpt-6.1-sol",
-      "reasoning_effort": "ultra",
-      "status": "PERMANENT_ALLSTOP",
-      "affected_executions": 0
-    }
-  ],
-  "D361_completed_dispatch": [
-    {
-      "task": "/root/astra_fixture_identity_repair",
-      "scope": "fixture-only NEW3",
-      "model": "gpt-6-astra",
-      "effort": "low",
-      "status": "ALLSTOP"
-    },
-    {
-      "task": "/root/sol_v002_saved_intake",
-      "scope": "saved failure,fixture plan/review and savedPASS intake",
-      "model": "gpt-6.1-sol",
-      "effort": "ultra",
-      "status": "ALLSTOP"
-    }
-  ]
+  "fork_turns": "none",
+  "automatic_fallback_allowed": false,
+  "runtime_attestation": "Requested settings are not independently verified hidden runtime identity",
+  "history": "archive/project_reset_20261024/records_before_reset/knowledge/model_policy.json"
 }

@@ -1,0 +1,28 @@
+# Project map
+
+`knowledge/project.json` is the compact machine entry; `knowledge/project_components.json` classifies source modules/dependencies. Load only the component relevant to the current question.
+
+| Location | Purpose and boundary | Status |
+|---|---|---|
+| `USER_RESEARCH_PROMPT.md`, `protocols/RESEARCH_PRINCIPLES_20261014.md` | Full mandate and direct-user principles | Authority |
+| `PLAN.md`, `STATE.md`, `HANDOFF_N3.md` | One plan, actual state and continuation | Active, compact |
+| `knowledge/methods/stagewise_native_risk/METHOD.md` | Complete finite learner and implementation frontier | Internal, unimplemented |
+| `knowledge/research_hub_20261016/project_reset_20261024/failure_reassessment_v001.md` | Nine-lineage evidence; causes versus hypotheses | Current reassessment |
+| `src/`, `tests/` | Earlier implementations/contracts | Frozen references unless selected in PLAN; versions in Git |
+| `knowledge/project_components.json` | Module IDs, source/intake pointers and dependencies | Navigation, not efficacy evidence |
+| `manifests/`, `protocols/`, `experiments/` | Data/version/run/endpoint authority | Preserve negatives and adaptive-use history |
+| `literature/`, `knowledge/reading_index.jsonl` | Original reading with depth/version | Reuse before searching |
+| `data/` | Shared inputs, encoder weights/licenses and runtime | Protected |
+| `work/research_20260929`, `work/research_20260930`, `work/research_20261001/ncche_root_inputs` | Acquired original inputs despite work name | Protected |
+| `work/.../native_response_optimized_local_actual_v002/run01/original_assays/` | Native F assay inputs | Protected |
+| `work/.../energy_ownfit_local_qualification_v002/run01/ownfit/deployment/forward/metadata.json` | Ordered gene-panel provenance | Protected |
+| `archive/project_reset_20261024/` | Exact old records, compressed inventory and recovery | Historical, indexed |
+| `manifests/artifact_storage_catalogue.jsonl` | Old logical paths to retained bytes/recipes | Storage entry |
+| `tools/project_context.py` | Small context and bounded decision lookup | Stdlib only |
+| `tools/project_artifact_archive.py` | Verify, locate and restore declared payloads | Never permanently deletes |
+
+A bank with recycled duplicate members is a recovery capsule, not a live loadable training directory. Locate or restore missing bytes through its catalogue before a frozen consumer is needed. Restoration does not reopen an old card.
+
+The inventory observed103,866 non-Git files/33,497,135,819B, with23 errors and3 reparse paths skipped; totals are a lower bound. Large reports are losslessly compressed in `archive/project_reset_20261024/inventory/`. This snapshot is not a monitor.
+
+When reusing a legacy source interface, read its contract/intake and the short lessons in `knowledge/PROJECT_MEMORY.md` before wiring its caller.

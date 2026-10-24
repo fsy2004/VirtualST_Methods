@@ -1,0 +1,21 @@
+{
+  "schema": "virtualst.project_cleanup.verified.v001",
+  "recorded_utc": "2026-10-24T05:43:16.594123+00:00",
+  "duplicate_bank_payloads_sent_to_RecycleBin": 16882,
+  "duplicate_bank_payload_bytes": 13010815312,
+  "RecycleBin_metadata_and_payload_verified": 16882,
+  "retained_unique_payloads": 4286,
+  "retained_unique_bytes": 4290206960,
+  "retained_SHA_basis": "Fullprepare+fullverify+freshcanonicalSHA duringrecycle,4286canonicalchecks; postcloseexists/sizeallMATCH",
+  "bank_manifests_retained": 9,
+  "permanent_deletions": 0,
+  "RecycleBin_emptied": false,
+  "raw_data_weights_active_inputs_predictions_truth": "NOT_CHANGED",
+  "directory_reduction_is_not_physical_free_space_claim": true,
+  "result_receipt": "work/research_hub_20261016/project_reset_20261024/bank_recycle_result.json",
+  "recovery_catalogue": {
+    "path": "archive/project_reset_20261024/closed_bank_payload_catalogue.json.gz",
+    "bytes": 358123,
+    "sha256": "f6d77baf3cac1f311a15d7cc6fb199af735f479db8333284e0cba06cc60a67de"
+  }
+}

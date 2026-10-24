@@ -1,0 +1,1639 @@
+{
+  "schema": "virtualst.project_components.v1",
+  "date": "2026-10-24",
+  "authority": "D363",
+  "active": [
+    {
+      "id": "method:stagewise_native_risk",
+      "path": "knowledge/methods/stagewise_native_risk",
+      "status": "ACTIVE_INTERNAL_CONSTRUCTION_NOT_IMPLEMENTED",
+      "purpose": "Finite residual-directed positive experts with analytic native-risk convex-mixture commits",
+      "inputs": [
+        "lawful H&E/native geometry",
+        "fit-boundary native counts/masks/groups"
+      ],
+      "outputs": [
+        "H-only positive native expected counts",
+        "compact base reference/deltas/status/receipt"
+      ],
+      "dependencies": [
+        "protected shared encoder/data contracts only, exact implementation seam pending"
+      ],
+      "spec": "knowledge/methods/stagewise_native_risk/METHOD.md",
+      "manifest": "knowledge/methods/stagewise_native_risk/method.json",
+      "scientific_gain": "UNKNOWN"
+    }
+  ],
+  "resources": [
+    {
+      "id": "resource:raw_and_runtime",
+      "path": "data",
+      "status": "PROTECTED_SHARED",
+      "inputs": "public source acquisition and pinned licenses",
+      "outputs": "raw inputs,base weights,current runtime",
+      "manifest": "manifests/native_response_optimized_local_20261020_inputs_v001.json"
+    },
+    {
+      "id": "resource:legacy_raw_inputs",
+      "paths": [
+        "work/research_20260929",
+        "work/research_20260930",
+        "work/research_20261001/ncche_root_inputs"
+      ],
+      "status": "PROTECTED_INPUTS_DESPITE_WORK_PATH"
+    },
+    {
+      "id": "evidence:failure_reset",
+      "path": "knowledge/research_hub_20261016/project_reset_20261024/failure_reassessment_v001.json",
+      "status": "FACTUAL_NINE_LINEAGE_MAP",
+      "outputs": "Known outcomes versus causes/hypotheses/unknowns"
+    },
+    {
+      "id": "storage:closed_banks",
+      "path": "archive/project_reset_20261024/closed_bank_payload_catalogue.json.gz",
+      "status": "RECOVERY_CATALOGUE",
+      "inputs": "21168 full-hash verified derived payloads",
+      "outputs": "logical path/canonical byte recovery; no scientific cache reuse permission"
+    }
+  ],
+  "source_components": [
+    {
+      "id": "mod:virtualst",
+      "path": "src/virtualst",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Native-count method prototypes; historical experiment modules stay separate.",
+      "source_files": 31,
+      "source_bytes": 513224,
+      "interfaces": [
+        "AllocationField",
+        "AllocationFieldOptions",
+        "AllocationQueryState",
+        "BandImageCache",
+        "CanonicalLayout",
+        "CanonicalTree",
+        "ChildBucket",
+        "CircuitPosterior",
+        "CircuitState",
+        "CompiledBandField",
+        "CompiledTree",
+        "ConservedFlow",
+        "CountObservation",
+        "CountQueryEstimator",
+        "CrossFitGeometry",
+        "FeatureScaler"
+      ],
+      "dependencies": [],
+      "contract_sources": [],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.fused_native_v001",
+      "path": "src/virtualst/fused_native_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Native mean anchored selective reference/lognormal fusion, source v001.",
+      "source_files": 7,
+      "source_bytes": 109292,
+      "interfaces": [
+        "AtomicCase",
+        "BankView",
+        "Control",
+        "DiagonalPosterior",
+        "Fields",
+        "FitResult",
+        "FusionModel",
+        "ReferenceBank",
+        "SelectionResult",
+        "expected_intensity",
+        "fit_model",
+        "gaussian_kl",
+        "jensen_elbo_bound",
+        "load_h_only",
+        "patient_mse",
+        "prior_covariance"
+      ],
+      "dependencies": [],
+      "contract_sources": [
+        "src/virtualst/fused_native_v001/contracts.py"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.he_st_measure_status_v002",
+      "path": "src/virtualst/he_st_measure_status_v002",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Status-only GEM repair; v001 mathematical classes and execution stay frozen.",
+      "source_files": 2,
+      "source_bytes": 2273,
+      "interfaces": [
+        "fit_gem"
+      ],
+      "dependencies": [
+        "mod:virtualst.he_st_measure_v001"
+      ],
+      "contract_sources": [],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.he_st_measure_v001",
+      "path": "src/virtualst/he_st_measure_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Constructed H-to-native-expression measure; no actual-data release.",
+      "source_files": 13,
+      "source_bytes": 122522,
+      "interfaces": [
+        "AllocationStats",
+        "FitOptions",
+        "FitResult",
+        "FrozenCost",
+        "ImageInputs",
+        "IndependentReferenceResult",
+        "InitializationReceipt",
+        "MeasureModel",
+        "NativeMeanModel",
+        "ProfileResult",
+        "SupportOperator",
+        "TinyRawImageEncoder",
+        "TrainingRecord",
+        "analytic_pixel_oracle",
+        "file_pin",
+        "fit_bp"
+      ],
+      "dependencies": [],
+      "contract_sources": [
+        "src/virtualst/he_st_measure_v001/card.py",
+        "src/virtualst/he_st_measure_v001/contract.py"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.he_st_native_execution_v001",
+      "path": "src/virtualst/he_st_native_execution_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Unreleased native engineering execution source; lazy heavy dependencies.",
+      "source_files": 12,
+      "source_bytes": 146818,
+      "interfaces": [
+        "ActualRuntime",
+        "ArtifactStore",
+        "CaseBinding",
+        "CaseImage",
+        "ExecutionError",
+        "ExecutionLedger",
+        "ExecutionPermit",
+        "FitData",
+        "FixtureBackend",
+        "FixtureTruth",
+        "Ledger",
+        "LoopResult",
+        "ObservationGate",
+        "RealBackend",
+        "TorchCostHooks",
+        "Truth"
+      ],
+      "dependencies": [
+        "mod:virtualst",
+        "mod:virtualst.he_st_measure_v001",
+        "mod:virtualst.he_st_native_geometry_v001",
+        "mod:virtualst.he_st_native_learner_v001",
+        "mod:virtualst.he_st_tokens_v001"
+      ],
+      "contract_sources": [
+        "src/virtualst/he_st_native_execution_v001/card.py",
+        "src/virtualst/he_st_native_execution_v001/contracts.py"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.he_st_native_geometry_v001",
+      "path": "src/virtualst/he_st_native_geometry_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Pure H-only global-window image-bag geometry; no pixel or RNA reader.",
+      "source_files": 2,
+      "source_bytes": 17381,
+      "interfaces": [
+        "Atom",
+        "GeometryLimits",
+        "ImageBagGeometry",
+        "WindowGather",
+        "build_geometry",
+        "geometry_from_json"
+      ],
+      "dependencies": [
+        "mod:virtualst.he_st_measure_v001"
+      ],
+      "contract_sources": [],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.he_st_native_learner_v001",
+      "path": "src/virtualst/he_st_native_learner_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Shared global native learner source; no real fitting release.",
+      "source_files": 8,
+      "source_bytes": 114222,
+      "interfaces": [
+        "BudgetExceeded",
+        "Example",
+        "ForwardPass",
+        "GlobalBatch",
+        "ImageInput",
+        "LearnerBudget",
+        "MILHead",
+        "NativeLearner",
+        "PrefixCache",
+        "ProfileHead",
+        "ReplayMismatch",
+        "SelectedStateMismatch",
+        "StepOutcome",
+        "WindowEncoder",
+        "bp_step",
+        "charge"
+      ],
+      "dependencies": [
+        "mod:virtualst.he_st_measure_v001",
+        "mod:virtualst.he_st_native_geometry_v001"
+      ],
+      "contract_sources": [
+        "src/virtualst/he_st_native_learner_v001/contracts.py"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.he_st_native_micro_v001",
+      "path": "src/virtualst/he_st_native_micro_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Finite three-arm native micro comparison; distinct from the frozen five-arm job.",
+      "source_files": 8,
+      "source_bytes": 71942,
+      "interfaces": [
+        "FixtureBackend",
+        "MicroBackend",
+        "MicroPermit",
+        "initial_objective",
+        "launch",
+        "load_card",
+        "load_fitting",
+        "load_image",
+        "main",
+        "observation_gate",
+        "prepare_card",
+        "prepare_support_plan",
+        "run_pipeline",
+        "validate_release"
+      ],
+      "dependencies": [
+        "mod:virtualst",
+        "mod:virtualst.he_st_native_execution_v001",
+        "mod:virtualst.he_st_native_geometry_v001",
+        "mod:virtualst.he_st_native_learner_v001"
+      ],
+      "contract_sources": [
+        "src/virtualst/he_st_native_micro_v001/card.py"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.he_st_native_micro_v002",
+      "path": "src/virtualst/he_st_native_micro_v002",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "NEW micro v002: sealed cache sessions and verified block-scaled transactions.",
+      "source_files": 10,
+      "source_bytes": 134950,
+      "interfaces": [
+        "ArtifactStore",
+        "BytesPrefixCache",
+        "CacheIntegrityError",
+        "MicroBackend",
+        "MicroPermit",
+        "SafeWindowEncoder",
+        "bound_commit",
+        "bp_step",
+        "effective_source_pins",
+        "effective_sources",
+        "file_pin",
+        "finalize_provenance",
+        "launch",
+        "load_card",
+        "load_verified",
+        "main"
+      ],
+      "dependencies": [
+        "mod:virtualst",
+        "mod:virtualst.he_st_native_execution_v001",
+        "mod:virtualst.he_st_native_learner_v001",
+        "mod:virtualst.he_st_native_micro_v001"
+      ],
+      "contract_sources": [
+        "src/virtualst/he_st_native_micro_v002/card.py"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.he_st_native_solver_v001",
+      "path": "src/virtualst/he_st_native_solver_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Unselected source-only CPU64 native-count head/profile solver.",
+      "source_files": 3,
+      "source_bytes": 34323,
+      "interfaces": [
+        "Evaluation",
+        "HeadProblem",
+        "HeadState",
+        "LinearResult",
+        "NumericalFailure",
+        "SolverBudget",
+        "StepResult",
+        "WorkLedger",
+        "armijo_step",
+        "pcg",
+        "profile_bias",
+        "solve_head"
+      ],
+      "dependencies": [
+        "mod:virtualst.he_st_measure_v001"
+      ],
+      "contract_sources": [],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.he_st_tokens_v001",
+      "path": "src/virtualst/he_st_tokens_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Tensor-only local/context token interface; no biological fitting release.",
+      "source_files": 11,
+      "source_bytes": 97020,
+      "interfaces": [
+        "CallBudget",
+        "HOnlyTokenModel",
+        "NativeScoreRecord",
+        "NativeTokenAdapter",
+        "TensorCosts",
+        "TokenGeometry",
+        "TokenHOnlyInputs",
+        "TokenSnapshot",
+        "base_reference",
+        "collect_preflight",
+        "create_inputs",
+        "freeze_card",
+        "hash_file",
+        "load_base",
+        "load_card",
+        "load_inputs"
+      ],
+      "dependencies": [
+        "mod:virtualst.he_st_measure_v001"
+      ],
+      "contract_sources": [
+        "src/virtualst/he_st_tokens_v001/card.py",
+        "src/virtualst/he_st_tokens_v001/contract.py"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.image_context_measure_v001",
+      "path": "src/virtualst/image_context_measure_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "RGB/native-support model; actual execution requires an explicit resource release.",
+      "source_files": 8,
+      "source_bytes": 21348,
+      "interfaces": [
+        "FitScene",
+        "Graph",
+        "ImageNativeMeasure",
+        "Scene",
+        "System",
+        "architecture_factory",
+        "build_graph",
+        "expected",
+        "fit",
+        "kaiko_layout",
+        "load",
+        "preflight",
+        "retained_system",
+        "save",
+        "source_pins",
+        "validate_layout"
+      ],
+      "dependencies": [
+        "mod:virtualst.he_st_tokens_v001",
+        "mod:virtualst.native_context_measure_v001",
+        "mod:virtualst.native_response_optimized_v001"
+      ],
+      "contract_sources": [
+        "src/virtualst/image_context_measure_v001/contracts.py"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.image_context_measure_v002",
+      "path": "src/virtualst/image_context_measure_v002",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "RGB/native-support model; actual execution requires an explicit resource release.",
+      "source_files": 8,
+      "source_bytes": 22319,
+      "interfaces": [
+        "FitScene",
+        "Graph",
+        "ImageNativeMeasure",
+        "Scene",
+        "System",
+        "architecture_factory",
+        "build_graph",
+        "expected",
+        "fit",
+        "kaiko_layout",
+        "load",
+        "preflight",
+        "retained_system",
+        "save",
+        "source_pins",
+        "validate_layout"
+      ],
+      "dependencies": [
+        "mod:virtualst.he_st_tokens_v001",
+        "mod:virtualst.native_context_measure_v001",
+        "mod:virtualst.native_response_optimized_v001"
+      ],
+      "contract_sources": [
+        "src/virtualst/image_context_measure_v002/contracts.py"
+      ],
+      "evidence_refs": [
+        "knowledge/research_hub_20261016/image_context_measure_v002/initial_diagnostic_saved_intake_v001.json",
+        "knowledge/research_hub_20261016/image_context_measure_v002/matched_study_root_intake_v001.json",
+        "knowledge/research_hub_20261016/image_context_measure_v002/saved_intake_v002.json",
+        "knowledge/research_hub_20261016/image_context_measure_v002/source_intake_v001.json"
+      ]
+    },
+    {
+      "id": "mod:virtualst.image_context_study_v001",
+      "path": "src/virtualst/image_context_study_v001",
+      "status": "CLOSED_REAL_PRIMARY_BELOW_MINIMUM",
+      "purpose": "Matched image study. Importing this package does not import numerical runtimes.",
+      "source_files": 8,
+      "source_bytes": 30412,
+      "interfaces": [
+        "OnceHeldTruth",
+        "StudyPlan",
+        "active_parameters",
+        "file_hash",
+        "fit",
+        "fit_scenes",
+        "initialize_common",
+        "load",
+        "panel_arrays",
+        "preflight",
+        "rows_from_z",
+        "run_study",
+        "save",
+        "score_saved",
+        "source_pins",
+        "state_hash"
+      ],
+      "dependencies": [
+        "mod:virtualst.image_context_measure_v002",
+        "mod:virtualst.native_response_optimized_v001"
+      ],
+      "contract_sources": [
+        "src/virtualst/image_context_study_v001/contracts.py"
+      ],
+      "evidence_refs": [
+        "knowledge/research_hub_20261016/image_context_study_v001/executor_clock_source_intake_v003.json",
+        "knowledge/research_hub_20261016/image_context_study_v001/executor_factory_source_intake_v002.json",
+        "knowledge/research_hub_20261016/image_context_study_v001/executor_source_intake_v003.json",
+        "knowledge/research_hub_20261016/image_context_study_v001/post_grouped_reconstruction_root_intake_v001.json",
+        "knowledge/research_hub_20261016/image_context_study_v001/source_intake_v002.json"
+      ],
+      "scientific_result": "manifests/image_study_grouped_f4h4_local_20261024_result_v003.json"
+    },
+    {
+      "id": "mod:virtualst.image_native_projection_v001",
+      "path": "src/virtualst/image_native_projection_v001",
+      "status": "FROZEN_CONSTRUCTED_REFERENCE",
+      "purpose": "Source-only image-native variable projection implementation.",
+      "source_files": 7,
+      "source_bytes": 40572,
+      "interfaces": [
+        "HeadConfig",
+        "HeadResult",
+        "ProjectionConfig",
+        "ProjectionFeatures",
+        "ProjectionPredictor",
+        "ProjectionTrainingError",
+        "System",
+        "fit_native",
+        "load",
+        "load_system",
+        "save",
+        "solve_head",
+        "source_pins"
+      ],
+      "dependencies": [
+        "mod:virtualst.image_context_measure_v002",
+        "mod:virtualst.native_response_optimized_v001"
+      ],
+      "contract_sources": [
+        "src/virtualst/image_native_projection_v001/contracts.py"
+      ],
+      "evidence_refs": [
+        "knowledge/research_hub_20261016/image_native_projection_v001/bounded_projection_learning_root_intake_v001.json",
+        "knowledge/research_hub_20261016/image_native_projection_v001/source_intake_v001.json"
+      ],
+      "scientific_result": "knowledge/research_hub_20261016/image_native_projection_v001/source_intake_v001.json",
+      "real_utility": "UNKNOWN"
+    },
+    {
+      "id": "mod:virtualst.image_native_projection_v002",
+      "path": "src/virtualst/image_native_projection_v002",
+      "status": "FROZEN_CONSTRUCTED_CONTRACTS_WITH_UNRESOLVED_WRAPPER_FIT",
+      "purpose": "Source-only v002 projection route.",
+      "source_files": 8,
+      "source_bytes": 41380,
+      "interfaces": [
+        "Problem",
+        "ProjectionPredictor",
+        "System",
+        "WorkCounter",
+        "basis_from_values",
+        "build_problem",
+        "capture_values",
+        "compile_stats",
+        "evaluate_outer",
+        "fit_native",
+        "fixed_scaler",
+        "load_system",
+        "native_evaluate",
+        "preflight",
+        "solve_head",
+        "source_pins"
+      ],
+      "dependencies": [
+        "mod:virtualst.image_native_projection_v001",
+        "mod:virtualst.native_response_optimized_v001"
+      ],
+      "contract_sources": [],
+      "evidence_refs": [
+        "knowledge/research_hub_20261016/image_native_projection_v002/source_intake_v001.json"
+      ],
+      "scientific_result": "knowledge/research_hub_20261016/image_native_projection_v002/source_intake_v001.json",
+      "real_utility": "UNKNOWN"
+    },
+    {
+      "id": "mod:virtualst.method_construction_20261016",
+      "path": "src/virtualst/method_construction_20261016",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Isolated reference-mean/query-design construction; no scientific fit implied.",
+      "source_files": 7,
+      "source_bytes": 78473,
+      "interfaces": [
+        "AcquisitionChoice",
+        "AnchorFitResult",
+        "AnchorLossResult",
+        "ArmijoOptions",
+        "CompletionBudgetExceeded",
+        "CompletionResult",
+        "MeanBridge",
+        "MeanCompatibility",
+        "MeanGeometry",
+        "PositiveImageCoefficientHead",
+        "QuerySupport",
+        "ReferenceMeanDictionary",
+        "ReferencePanelResult",
+        "ReferencePanelStep",
+        "ReferenceSupport",
+        "TrainingTraceEntry"
+      ],
+      "dependencies": [
+        "mod:virtualst.method_construction_20261016.h_only_arrangement_v001",
+        "mod:virtualst.method_construction_20261016.relative_moment_v001"
+      ],
+      "contract_sources": [],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.method_construction_20261016.direct_query",
+      "path": "src/virtualst/method_construction_20261016/direct_query",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Pure observed-query construction; no clinical panel or real-data runner.",
+      "source_files": 4,
+      "source_bytes": 65481,
+      "interfaces": [
+        "BaseCoefficient",
+        "DirectedKernelTerm",
+        "FiniteAtomReadout",
+        "FixedQuery",
+        "GaussianPSDKernel",
+        "LognormalReadout",
+        "NativeField",
+        "QueryFeatureBatch",
+        "QueryPrediction",
+        "QueryResult",
+        "QueryRisk",
+        "ResidualRidge",
+        "RidgeFit",
+        "SparseLinearForm",
+        "corrected_count_query",
+        "finite_law_query"
+      ],
+      "dependencies": [],
+      "contract_sources": [],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.method_construction_20261016.h_only_arrangement_adapter_v001",
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_adapter_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Isolated arrangement pipeline; import performs no I/O, release or fitting.",
+      "source_files": 7,
+      "source_bytes": 106854,
+      "interfaces": [
+        "ArrangementInputs",
+        "CountsFrame",
+        "FilePin",
+        "GlobalPredictionBarrier",
+        "NativeROI",
+        "PipelineBudget",
+        "SectionDesign",
+        "VerifiedArrangementRelease",
+        "WeightedFitError",
+        "WeightedTrainingSection",
+        "compile_section_design",
+        "configuration_binding",
+        "file_pin",
+        "fit_weighted",
+        "load_inputs",
+        "native_cardinal_edges"
+      ],
+      "dependencies": [
+        "mod:virtualst.method_construction_20261016.h_only_arrangement_v001"
+      ],
+      "contract_sources": [],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.method_construction_20261016.h_only_arrangement_v001",
+      "path": "src/virtualst/method_construction_20261016/h_only_arrangement_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Source-only H-only arrangement alternative; importing opens no data or models.",
+      "source_files": 9,
+      "source_bytes": 84625,
+      "interfaces": [
+        "AntisymmetricDirectNet",
+        "ArrangementNet",
+        "ArrangementPrediction",
+        "DeploymentModel",
+        "FitOptions",
+        "HOnlySection",
+        "HScaler",
+        "InputAncestry",
+        "OverlapKernel",
+        "PPMLFitOptions",
+        "PPMLFitResult",
+        "PPMLProfile",
+        "PreparedArrangement",
+        "ProfileOptions",
+        "Quartet",
+        "TrainingSection"
+      ],
+      "dependencies": [],
+      "contract_sources": [
+        "src/virtualst/method_construction_20261016/h_only_arrangement_v001/contract.py"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.method_construction_20261016.query_adaptive_v002",
+      "path": "src/virtualst/method_construction_20261016/query_adaptive_v002",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Two-round RNA-adaptive endpoint querying; construction namespace only.",
+      "source_files": 12,
+      "source_bytes": 208206,
+      "interfaces": [
+        "AcquisitionResult",
+        "AdaptiveCounts",
+        "AdaptiveDirectROI",
+        "AdaptiveHistory",
+        "AdaptiveInputs",
+        "AdaptivePrediction",
+        "AdaptiveRunOptions",
+        "ContrastTrainingROI",
+        "DirectState",
+        "FeatureScaler",
+        "MomentFitOptions",
+        "MomentState",
+        "PreparedContext",
+        "PreparedMomentPolicy",
+        "PreparedPairFeatures",
+        "SequentialAcquisition"
+      ],
+      "dependencies": [
+        "mod:virtualst.method_construction_20261016.query_pilot_v001",
+        "mod:virtualst.method_construction_20261016.query_sampling_v001"
+      ],
+      "contract_sources": [
+        "src/virtualst/method_construction_20261016/query_adaptive_v002/contract.py"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.method_construction_20261016.query_joint_design_v001",
+      "path": "src/virtualst/method_construction_20261016/query_joint_design_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Joint endpoint design; numerical modules load only when explicitly requested.",
+      "source_files": 10,
+      "source_bytes": 146575,
+      "interfaces": [
+        "JointDirectModel",
+        "JointDirectROI",
+        "JointInputs",
+        "JointOptions",
+        "JointPopulation",
+        "JointPrediction",
+        "JointRequest",
+        "JointRunOptions",
+        "JointSolution",
+        "MomentFitOptions",
+        "MomentImageROI",
+        "MomentState",
+        "MomentTrainingROI",
+        "PreparedJointLaw",
+        "RiskEngine",
+        "SourceMomentModel"
+      ],
+      "dependencies": [
+        "mod:virtualst.method_construction_20261016.query_pilot_v001",
+        "mod:virtualst.method_construction_20261016.query_sampling_v001"
+      ],
+      "contract_sources": [],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.method_construction_20261016.query_pilot_v001",
+      "path": "src/virtualst/method_construction_20261016/query_pilot_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Prospective six-gene pilot construction; real-data execution is not released.",
+      "source_files": 9,
+      "source_bytes": 153636,
+      "interfaces": [
+        "ActualInputs",
+        "ActualPilotOptions",
+        "ArmMetrics",
+        "BarrierViolation",
+        "CenterQuery",
+        "CountCoverage",
+        "EligibilityEntry",
+        "FilePin",
+        "HeldTruthGate",
+        "PilotBudget",
+        "PilotDraftOptions",
+        "PilotImageCase",
+        "PilotNumericalOptions",
+        "PilotQueryLabels",
+        "PilotQueryPlan",
+        "PredictionBarrier"
+      ],
+      "dependencies": [
+        "mod:virtualst",
+        "mod:virtualst.method_construction_20261016",
+        "mod:virtualst.method_construction_20261016.direct_query"
+      ],
+      "contract_sources": [
+        "src/virtualst/method_construction_20261016/query_pilot_v001/contract.py"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.method_construction_20261016.query_sampling_v001",
+      "path": "src/virtualst/method_construction_20261016/query_sampling_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Constructed graph-endpoint sampling and sparse-RNA-assisted query reconstruction.",
+      "source_files": 10,
+      "source_bytes": 190024,
+      "interfaces": [
+        "AcquisitionRequest",
+        "CompiledDesign",
+        "DirectConditionalAdapter",
+        "DirectConditionalQueryRegressor",
+        "DirectConditionalRidge",
+        "DirectTrainingROI",
+        "EdgeFeatureRecord",
+        "EdgeFeatureScaler",
+        "EdgeScalerCost",
+        "EdgeScalerRecord",
+        "EndpointCounts",
+        "FiniteObservationDesign",
+        "FitCost",
+        "FittingRecord",
+        "FrozenEdgeHelper",
+        "HOnlyQueryContext"
+      ],
+      "dependencies": [
+        "mod:virtualst",
+        "mod:virtualst.method_construction_20261016.query_pilot_v001"
+      ],
+      "contract_sources": [],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.method_construction_20261016.relative_moment_v001",
+      "path": "src/virtualst/method_construction_20261016/relative_moment_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Constructed relative cross-moment estimation; no scientific release.",
+      "source_files": 9,
+      "source_bytes": 130069,
+      "interfaces": [
+        "AssociationFit",
+        "BalanceError",
+        "BalanceOptions",
+        "BalanceResult",
+        "CenteredKernelNet",
+        "CrossfitOptions",
+        "DirectionalPairNet",
+        "EndpointTransposeDirectNet",
+        "ExpectedMomentSection",
+        "FiniteCountLaw",
+        "FitOptions",
+        "FixedBalancedProgram",
+        "FixedZeroAssociation",
+        "FoldSpec",
+        "FrozenMargins",
+        "KernelModel"
+      ],
+      "dependencies": [
+        "mod:virtualst.method_construction_20261016.h_only_arrangement_v001"
+      ],
+      "contract_sources": [
+        "src/virtualst/method_construction_20261016/relative_moment_v001/contract.py"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.native_context_measure_v001",
+      "path": "src/virtualst/native_context_measure_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Context-conditioned native measure: dense reference backend.",
+      "source_files": 6,
+      "source_bytes": 17672,
+      "interfaces": [
+        "FitConfig",
+        "HOnlyCase",
+        "MeasureSpec",
+        "MolecularMeasure",
+        "TrainingCase",
+        "allocation_loss",
+        "digest",
+        "fit",
+        "load",
+        "marginal_loss",
+        "regularizer",
+        "save",
+        "tensor",
+        "weights"
+      ],
+      "dependencies": [],
+      "contract_sources": [
+        "src/virtualst/native_context_measure_v001/contracts.py"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.native_envelope_v001",
+      "path": "src/virtualst/native_envelope_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Fixed-dictionary native reference-risk envelope; internal construction only.",
+      "source_files": 9,
+      "source_bytes": 126105,
+      "interfaces": [
+        "BasisState",
+        "CalibrationCase",
+        "CertificateResult",
+        "CoefficientFit",
+        "EnvelopeFitConfig",
+        "EnvelopeFitResult",
+        "EnvelopeTrainingCheckpoint",
+        "GeneOperators",
+        "NativeEnvelopePredictor",
+        "ScenarioBank",
+        "SolverConfig",
+        "architecture_state_spec",
+        "array_identity",
+        "basis_values",
+        "build_gene_operators",
+        "certify_coefficients"
+      ],
+      "dependencies": [
+        "mod:virtualst.native_query_v001",
+        "mod:virtualst.native_relation_v002"
+      ],
+      "contract_sources": [
+        "src/virtualst/native_envelope_v001/contracts.py"
+      ],
+      "evidence_refs": [
+        "knowledge/research_hub_20261016/native_envelope_v001/source_intake_v001.json"
+      ]
+    },
+    {
+      "id": "mod:virtualst.native_joint_controls_v001",
+      "path": "src/virtualst/native_joint_controls_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Separate native-regression and fixed-extra-image-read explanation controls.",
+      "source_files": 5,
+      "source_bytes": 107947,
+      "interfaces": [
+        "ControlCalibrationCase",
+        "ControlDictionary",
+        "ControlEnvelopeFitConfig",
+        "ControlEnvelopeTrainingCheckpoint",
+        "ControlFitResult",
+        "ControlScenarioBank",
+        "ControlTrainingCheckpoint",
+        "NativeExplanationPredictor",
+        "accumulate_control_gradients",
+        "checked_kind",
+        "compile_control_dictionary",
+        "compile_control_scenarios",
+        "decompose_control_batch",
+        "dictionary_identity_from_state",
+        "dictionary_state_spec",
+        "fit_control"
+      ],
+      "dependencies": [
+        "mod:virtualst.native_envelope_v001",
+        "mod:virtualst.native_joint_operator_v001",
+        "mod:virtualst.native_query_v001",
+        "mod:virtualst.native_relation_v002"
+      ],
+      "contract_sources": [
+        "src/virtualst/native_joint_controls_v001/contracts.py"
+      ],
+      "evidence_refs": [
+        "knowledge/research_hub_20261016/native_joint_controls_v001/source_intake_v001.json"
+      ]
+    },
+    {
+      "id": "mod:virtualst.native_joint_operator_v001",
+      "path": "src/virtualst/native_joint_operator_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Native image inference with a learned joint morphology-expression operator.",
+      "source_files": 10,
+      "source_bytes": 166082,
+      "interfaces": [
+        "BasisState",
+        "CompiledJointState",
+        "ContrastMoments",
+        "EncodedJoint",
+        "FitResult",
+        "JointCalibrationCase",
+        "JointEnvelopeFitConfig",
+        "JointEnvelopeFitResult",
+        "JointEnvelopeTrainingCheckpoint",
+        "JointOperatorConfig",
+        "JointScenarioBank",
+        "JointSolveState",
+        "NativeJointOperatorModel",
+        "NativeJointOperatorPredictor",
+        "TrainingCheckpoint",
+        "accumulate_joint_gradients"
+      ],
+      "dependencies": [
+        "mod:virtualst.native_envelope_v001",
+        "mod:virtualst.native_query_v001",
+        "mod:virtualst.native_relation_v001",
+        "mod:virtualst.native_relation_v002"
+      ],
+      "contract_sources": [
+        "src/virtualst/native_joint_operator_v001/contracts.py"
+      ],
+      "evidence_refs": [
+        "knowledge/research_hub_20261016/native_joint_operator_v001/math_intake_v001.json",
+        "knowledge/research_hub_20261016/native_joint_operator_v001/source_intake_v001.json"
+      ]
+    },
+    {
+      "id": "mod:virtualst.native_paradigm_v001",
+      "path": "src/virtualst/native_paradigm_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Composed native molecular-image paradigm; independent modules, explicit evidence.",
+      "source_files": 8,
+      "source_bytes": 159214,
+      "interfaces": [
+        "ArmFitResult",
+        "CalibrationCheckpoint",
+        "CaseIdentity",
+        "FittedArmHandle",
+        "FullFDirectPredictor",
+        "HOnlyBundleWriter",
+        "NativeStudyPlan",
+        "NativeTruth",
+        "NativeViewRecipe",
+        "NativeViewResult",
+        "ParadigmFitConfig",
+        "PredictionWriter",
+        "PreparedBundle",
+        "TrainingPopulation",
+        "WorkLedger",
+        "admit_fitting_cases"
+      ],
+      "dependencies": [
+        "mod:virtualst.native_envelope_v001",
+        "mod:virtualst.native_joint_controls_v001",
+        "mod:virtualst.native_joint_operator_v001",
+        "mod:virtualst.native_query_v001",
+        "mod:virtualst.native_relation_v002"
+      ],
+      "contract_sources": [
+        "src/virtualst/native_paradigm_v001/contracts.py"
+      ],
+      "evidence_refs": [
+        "knowledge/research_hub_20261016/native_paradigm_v001/biological_paradigm_root_intake_v001.json",
+        "knowledge/research_hub_20261016/native_paradigm_v001/data_evaluation_intake_hub019.json"
+      ]
+    },
+    {
+      "id": "mod:virtualst.native_psd_v001",
+      "path": "src/virtualst/native_psd_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Positive-quadratic native mean projection; no scientific utility implied.",
+      "source_files": 7,
+      "source_bytes": 81654,
+      "interfaces": [
+        "FitResult",
+        "NativeMoments",
+        "NativePSDModel",
+        "PSDControl",
+        "PSDResult",
+        "compile_moments",
+        "concatenate_moments",
+        "fit_model",
+        "load_h_only",
+        "native_cotangent",
+        "project_psd",
+        "reference_values",
+        "save_h_only",
+        "solve_psd"
+      ],
+      "dependencies": [
+        "mod:virtualst.fused_native_v001"
+      ],
+      "contract_sources": [],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.native_query_v001",
+      "path": "src/virtualst/native_query_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Native continuous gene-query learning; no actual-run release on import.",
+      "source_files": 8,
+      "source_bytes": 106143,
+      "interfaces": [
+        "EncodedNative",
+        "FitConfig",
+        "FitResult",
+        "FittedPreprocessing",
+        "NativeHOnlyBatch",
+        "NativeImageEncoder",
+        "NativePrefixCache",
+        "NativeQueryModel",
+        "NativeTrainingCase",
+        "QueryConfig",
+        "QueryOutput",
+        "align_case",
+        "canonical",
+        "checked_ids",
+        "fit_model",
+        "fit_preprocessing"
+      ],
+      "dependencies": [],
+      "contract_sources": [
+        "src/virtualst/native_query_v001/contracts.py"
+      ],
+      "evidence_refs": [
+        "knowledge/research_hub_20261016/native_query_v001/source_intake_v001.json"
+      ]
+    },
+    {
+      "id": "mod:virtualst.native_relation_v001",
+      "path": "src/virtualst/native_relation_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "PMRI native molecular relation induction; no actual study is released.",
+      "source_files": 7,
+      "source_bytes": 94575,
+      "interfaces": [
+        "CompiledRelationState",
+        "EncodedRelation",
+        "FitConfig",
+        "FitResult",
+        "NativeRelationModel",
+        "RelationConfig",
+        "RelationMoments",
+        "TrainingCheckpoint",
+        "accumulate_gradients",
+        "accumulate_moments",
+        "compile_codes",
+        "fit_model",
+        "fit_preprocessing",
+        "load_h_only",
+        "moment_vjp",
+        "prediction_identity_from_state"
+      ],
+      "dependencies": [
+        "mod:virtualst.native_query_v001"
+      ],
+      "contract_sources": [
+        "src/virtualst/native_relation_v001/contracts.py"
+      ],
+      "evidence_refs": [
+        "knowledge/research_hub_20261016/native_relation_v001/source_intake_v001.json"
+      ]
+    },
+    {
+      "id": "mod:virtualst.native_relation_v002",
+      "path": "src/virtualst/native_relation_v002",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Nonzero-start PMRI with probe-matched H-only controls; no real-study release.",
+      "source_files": 7,
+      "source_bytes": 51841,
+      "interfaces": [
+        "EncodedRelation",
+        "FitConfig",
+        "FitResult",
+        "NativeRelationModel",
+        "TrainingCheckpoint",
+        "accumulate_gradients",
+        "compile_codes",
+        "fit_model",
+        "load_h_only",
+        "prediction_identity_from_state",
+        "prediction_state_spec",
+        "save_h_only"
+      ],
+      "dependencies": [
+        "mod:virtualst.native_query_v001",
+        "mod:virtualst.native_relation_v001"
+      ],
+      "contract_sources": [
+        "src/virtualst/native_relation_v002/contracts.py"
+      ],
+      "evidence_refs": [
+        "knowledge/research_hub_20261016/native_relation_v002/source_intake_v001.json"
+      ]
+    },
+    {
+      "id": "mod:virtualst.native_response_energy_replay_v001",
+      "path": "src/virtualst/native_response_energy_replay_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "A1 complete native scalar-energy replay with owned H-only provenance.",
+      "source_files": 5,
+      "source_bytes": 90804,
+      "interfaces": [
+        "CheckedEnergyReplayDeployment",
+        "EnergyReplayConfig",
+        "EnergyReplayFitResult",
+        "capture_scale_tape",
+        "current_source_pins",
+        "fit_native_energy_replay",
+        "joint_energy_replay",
+        "load_h_only",
+        "native_backward_replay",
+        "preflight_energy_resources",
+        "preflight_h_only",
+        "replay_scale_case_vjps",
+        "save_h_only",
+        "seal_fit_result",
+        "validate_replay_proof"
+      ],
+      "dependencies": [
+        "mod:virtualst.native_response_field_v001",
+        "mod:virtualst.native_response_metric_v001",
+        "mod:virtualst.native_response_optimized_v001",
+        "mod:virtualst.native_response_tensor_metric_v001"
+      ],
+      "contract_sources": [
+        "src/virtualst/native_response_energy_replay_v001/contracts.py"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.native_response_field_v001",
+      "path": "src/virtualst/native_response_field_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Unreleased local-field learning/deployment source; checks remain pending.",
+      "source_files": 9,
+      "source_bytes": 123408,
+      "interfaces": [
+        "CheckedFieldDeployment",
+        "FieldPredictor",
+        "FieldResidualPredictor",
+        "FieldSpec",
+        "FieldTrainingConfig",
+        "bounded",
+        "bundle_state_spec",
+        "check_field_contract",
+        "cpu64",
+        "current_source_pins",
+        "effective_blocks",
+        "field_coordinates",
+        "field_nu_binding",
+        "field_raw_blocks",
+        "fit_native_field",
+        "gene_correction"
+      ],
+      "dependencies": [
+        "mod:virtualst.native_response_optimized_v001",
+        "mod:virtualst.native_response_v002"
+      ],
+      "contract_sources": [
+        "src/virtualst/native_response_field_v001/contracts.py"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.native_response_metric_v001",
+      "path": "src/virtualst/native_response_metric_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Native-risk shared-response metric learning with owned training provenance.",
+      "source_files": 5,
+      "source_bytes": 95594,
+      "interfaces": [
+        "CheckedMetricDeployment",
+        "MetricConfig",
+        "MetricFitResult",
+        "build_metric_proposal",
+        "current_source_pins",
+        "fit_native_metric",
+        "joint_metric",
+        "load_h_only",
+        "preflight_h_only",
+        "preflight_metric_resources",
+        "save_h_only",
+        "seal_fit_result",
+        "validate_metric_proof"
+      ],
+      "dependencies": [
+        "mod:virtualst.native_response_field_v001",
+        "mod:virtualst.native_response_optimized_v001"
+      ],
+      "contract_sources": [
+        "src/virtualst/native_response_metric_v001/contracts.py"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.native_response_optimized_v001",
+      "path": "src/virtualst/native_response_optimized_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Owned residual-native preparation, finite fitting and H-only deployment.",
+      "source_files": 12,
+      "source_bytes": 266658,
+      "interfaces": [
+        "CheckedDeployment",
+        "DirectPredictor",
+        "DirectoryAssay",
+        "FitConfig",
+        "HCase",
+        "HOnlySession",
+        "ImageBank",
+        "ImageChunk",
+        "ImageEngine",
+        "IncompleteFit",
+        "Ledger",
+        "Limits",
+        "PanelCache",
+        "Predictor",
+        "Preparation",
+        "PreparedCase"
+      ],
+      "dependencies": [
+        "mod:virtualst.he_st_tokens_v001",
+        "mod:virtualst.native_response_v002"
+      ],
+      "contract_sources": [
+        "src/virtualst/native_response_optimized_v001/contracts.py"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.native_response_stream_v001",
+      "path": "src/virtualst/native_response_stream_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Finite-gradient native response replay; original assay/cold preparation resident.",
+      "source_files": 5,
+      "source_bytes": 79545,
+      "interfaces": [
+        "IncompleteReplay",
+        "PrefixStore",
+        "PreparedSlide",
+        "RGBViewSource",
+        "ResidentViewSource",
+        "StreamLimits",
+        "StreamTrainingCase",
+        "backward_native",
+        "denominators",
+        "loss_native",
+        "predict_native",
+        "step_native"
+      ],
+      "dependencies": [
+        "mod:virtualst.native_paradigm_v001",
+        "mod:virtualst.native_query_v001",
+        "mod:virtualst.native_response_v002"
+      ],
+      "contract_sources": [
+        "src/virtualst/native_response_stream_v001/contracts.py"
+      ],
+      "evidence_refs": [
+        "knowledge/research_hub_20261016/native_response_stream_v001/source_intake_v001.json"
+      ]
+    },
+    {
+      "id": "mod:virtualst.native_response_study_v001",
+      "path": "src/virtualst/native_response_study_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Finite own-family comparisons with sealed prediction and saved-only evidence.",
+      "source_files": 5,
+      "source_bytes": 69060,
+      "interfaces": [
+        "PredictionWriter",
+        "StudyConfig",
+        "StudyLedger",
+        "StudyPlan",
+        "checked_arm",
+        "checked_sha",
+        "evaluate_saved_predictions",
+        "preflight_prediction_set",
+        "run_study",
+        "score_saved"
+      ],
+      "dependencies": [
+        "mod:virtualst.native_paradigm_v001",
+        "mod:virtualst.native_response_v002"
+      ],
+      "contract_sources": [
+        "src/virtualst/native_response_study_v001/contracts.py"
+      ],
+      "evidence_refs": [
+        "knowledge/research_hub_20261016/native_response_study_v001/fullslide_root_intake_v001.json",
+        "knowledge/research_hub_20261016/native_response_study_v001/source_intake_v001.json"
+      ]
+    },
+    {
+      "id": "mod:virtualst.native_response_tensor_metric_v001",
+      "path": "src/virtualst/native_response_tensor_metric_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Current-response partial-trace tensor learning with owned provenance.",
+      "source_files": 5,
+      "source_bytes": 108619,
+      "interfaces": [
+        "CheckedTensorMetricDeployment",
+        "TensorMetricConfig",
+        "TensorMetricFitResult",
+        "build_tensor_proposal",
+        "current_source_pins",
+        "fit_native_tensor_metric",
+        "joint_tensor_metric",
+        "load_h_only",
+        "preflight_h_only",
+        "preflight_tensor_resources",
+        "save_h_only",
+        "seal_fit_result",
+        "validate_tensor_proof"
+      ],
+      "dependencies": [
+        "mod:virtualst.native_response_field_v001",
+        "mod:virtualst.native_response_metric_v001",
+        "mod:virtualst.native_response_optimized_v001"
+      ],
+      "contract_sources": [
+        "src/virtualst/native_response_tensor_metric_v001/contracts.py"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.native_response_v001",
+      "path": "src/virtualst/native_response_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Native tissue-response inversion; source and scientific acceptance are separate.",
+      "source_files": 10,
+      "source_bytes": 137917,
+      "interfaces": [
+        "NativeResponseModel",
+        "NativeResponseSlide",
+        "ObservationState",
+        "ResponseConfig",
+        "ResponseFitConfig",
+        "ResponseFitResult",
+        "ResponsePreparation",
+        "ResponseTrainingCase",
+        "adjoint_response",
+        "align_case",
+        "apply_response",
+        "build_graph",
+        "checked_ids",
+        "construction_costs",
+        "deadline_check",
+        "fit_observation_state"
+      ],
+      "dependencies": [
+        "mod:virtualst.native_query_v001",
+        "mod:virtualst.native_relation_v001"
+      ],
+      "contract_sources": [
+        "src/virtualst/native_response_v001/contracts.py"
+      ],
+      "evidence_refs": [
+        "knowledge/research_hub_20261016/native_response_v001/source_intake_v001.json"
+      ]
+    },
+    {
+      "id": "mod:virtualst.native_response_v002",
+      "path": "src/virtualst/native_response_v002",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Native tissue-response inversion; source and scientific acceptance are separate.",
+      "source_files": 10,
+      "source_bytes": 148626,
+      "interfaces": [
+        "IncompleteResponseAdjoint",
+        "NativeResponseModel",
+        "NativeResponseSlide",
+        "ObservationState",
+        "ResponseConfig",
+        "ResponseFitConfig",
+        "ResponseFitResult",
+        "ResponsePreparation",
+        "ResponseTrainingCase",
+        "adjoint_response",
+        "align_case",
+        "apply_response",
+        "build_graph",
+        "checked_ids",
+        "construction_costs",
+        "deadline_check"
+      ],
+      "dependencies": [
+        "mod:virtualst.native_query_v001",
+        "mod:virtualst.native_relation_v001"
+      ],
+      "contract_sources": [
+        "src/virtualst/native_response_v002/contracts.py"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "mod:virtualst.native_transfer_v001",
+      "path": "src/virtualst/native_transfer_v001",
+      "status": "FROZEN_RESEARCH_REFERENCE",
+      "purpose": "Patient-predictive native regression with explicit H-only context.",
+      "source_files": 7,
+      "source_bytes": 98757,
+      "interfaces": [
+        "BoundaryData",
+        "ContextPack",
+        "FitResult",
+        "HierarchicalResult",
+        "NativePreprocessor",
+        "NativeTransferModel",
+        "build_boundary",
+        "fit_model",
+        "fit_preprocessing",
+        "load_h_only",
+        "make_context",
+        "native_support_vectors",
+        "save_h_only",
+        "select_panel",
+        "solve_hierarchical"
+      ],
+      "dependencies": [
+        "mod:virtualst.fused_native_v001"
+      ],
+      "contract_sources": [],
+      "evidence_refs": []
+    }
+  ],
+  "parse_errors": [],
+  "interpretation": "Static module navigation and declared interfaces, not scientific efficacy grading. Historical source remains in place because dependencies cross versions; no blind moves/renames.",
+  "legacy_entrypoints": {
+    "id": "legacy:src_standalone",
+    "path": "src",
+    "status": "FROZEN_LEGACY_ENTRYPOINTS_NOT_AN_ACTIVE_QUEUE",
+    "purpose": "Earlier N1/N3 analysis/training/check scripts; locate scientific scope through decision/source indexes",
+    "python_files": 116,
+    "source_inventory": [
+      "src/audit_data_contract.py",
+      "src/build_registry.py",
+      "src/c11_report_paths.py",
+      "src/c12_report_planner.py",
+      "src/c13_common_preparation.py",
+      "src/c13_report_planner.py",
+      "src/c14_c7_learned_comparison.py",
+      "src/c14_error_law_tilt.py",
+      "src/c15_nativefield_adapter.py",
+      "src/c15_nativefield_adapter_r2.py",
+      "src/c15_nativefield_relation.py",
+      "src/c15_population_headroom.py",
+      "src/c16_common_moments.py",
+      "src/c16_common_moments_r2.py",
+      "src/c16_common_moments_r3.py",
+      "src/c16_common_moments_r4.py",
+      "src/c17_split_energy.py",
+      "src/c17_split_energy_r2.py",
+      "src/c17_split_energy_r3.py",
+      "src/c17_split_energy_r4.py",
+      "src/c7_lift_mixture.py",
+      "src/c7b_native_query_comparison.py",
+      "src/c9_order_reporting.py",
+      "src/draw_method_architecture.py",
+      "src/evidence_provenance.py",
+      "src/feature_io.py",
+      "src/frozen_kaiko_encoder.py",
+      "src/m1_aligned_relation_data_v1.py",
+      "src/m1_aligned_relation_v1.py",
+      "src/m1_aligned_relation_v2.py",
+      "src/m1_bounded_partition_data.py",
+      "src/m1_bounded_partition_learner.py",
+      "src/m1_bounded_partition_learner_v2.py",
+      "src/m1_coefficient_law.py",
+      "src/m1_count_controls.py",
+      "src/m1_count_field.py",
+      "src/m1_count_measurement.py",
+      "src/m1_guarded_mean_cached_data.py",
+      "src/m1_guarded_mean_learner.py",
+      "src/m1_her2st_data.py",
+      "src/m1_her2st_encoder.py",
+      "src/m1_her2st_geometry.py",
+      "src/m1_historical_row_comparator_v1.py",
+      "src/m1_joint_metric_field_data.py",
+      "src/m1_operator_field.py",
+      "src/m1_query_risk_affine.py",
+      "src/m1_query_risk_affine_data.py",
+      "src/m1_registration.py",
+      "src/m1_registration_direct.py",
+      "src/m1_registration_evaluator.py",
+      "src/m1_relational_field.py",
+      "src/m1_relative_risk_data.py",
+      "src/m1_relative_risk_learner.py",
+      "src/m1_relative_risk_learner_v2.py",
+      "src/m1_resource_probe.py",
+      "src/m1_soft_reference_data.py",
+      "src/m1_soft_reference_learner.py",
+      "src/m1_soft_transport.py",
+      "src/m1_tumor_distance.py",
+      "src/m1_visium_measurement.py",
+      "src/m1_visium_reader.py",
+      "src/measure_m1_query_risk_affine_resources.py",
+      "src/method_contract.py",
+      "src/method_training.py",
+      "src/n1_benchmark.py",
+      "src/n1_conditional_field.py",
+      "src/n1_product_moment.py",
+      "src/n1_relations.py",
+      "src/n3_completion_search.py",
+      "src/n3_field_oracle.py",
+      "src/n3_generic_qp.py",
+      "src/n3_joint_field.py",
+      "src/n3_pipeline.py",
+      "src/n3_reporting.py",
+      "src/n3_scalar_frontier.py",
+      "src/n3_semantic_budget.py",
+      "src/r0_geometry.py",
+      "src/r0_readout.py",
+      "src/reconcile_literature_refresh_v002.py",
+      "src/run_b05_behavior.py",
+      "src/run_b09_joint_field.py",
+      "src/run_b10_scalar_frontier.py",
+      "src/run_b11_completion_search.py",
+      "src/run_bounded_local.py",
+      "src/run_c12_report_planner.py",
+      "src/run_c13_report_planner.py",
+      "src/run_c9_order_reporting.py",
+      "src/run_feature_behavior.py",
+      "src/run_feature_experiment.py",
+      "src/run_m1_aligned_relation_historical_v1.py",
+      "src/run_m1_aligned_relation_real_v1.py",
+      "src/run_m1_aligned_relation_real_v2.py",
+      "src/run_m1_aligned_relation_resource_v1.py",
+      "src/run_m1_bounded_partition_real.py",
+      "src/run_m1_bounded_partition_real_v2.py",
+      "src/run_m1_count_field_knownlaw.py",
+      "src/run_m1_count_measurement.py",
+      "src/run_m1_guarded_mean_real_v1.py",
+      "src/run_m1_guarded_mean_resource.py",
+      "src/run_m1_joint_metric_field_real.py",
+      "src/run_m1_operator_knownlaw.py",
+      "src/run_m1_query_risk_affine_real.py",
+      "src/run_m1_registration_knownlaw.py",
+      "src/run_m1_relative_risk_real.py",
+      "src/run_m1_relative_risk_real_v2.py",
+      "src/run_m1_relative_risk_resource.py",
+      "src/run_m1_soft_reference_real.py",
+      "src/run_m1_tumor_gradient_measurement.py",
+      "src/run_m1_visium_measurement.py",
+      "src/run_m1a_her2st.py",
+      "src/run_method_behavior.py",
+      "src/run_r0_stnet.py",
+      "src/search_metadata.py",
+      "src/server_preflight.py",
+      "src/stnet_input.py",
+      "src/verify_project.py"
+    ],
+    "input_output_authority": "Existing method/data contracts and original decision/config records; not inferred from file names"
+  }
+}

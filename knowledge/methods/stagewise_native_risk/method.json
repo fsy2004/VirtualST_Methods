@@ -1,0 +1,99 @@
+{
+  "schema": "virtualst.current_method.v1",
+  "method_id": "stagewise_native_risk",
+  "status": "CURRENT_INTERNAL_CONSTRUCTION_ALLSTOP",
+  "date": "2026-10-24",
+  "mainline": "USER_OWNED_NOT_SELECTED",
+  "implementation": "NOT_IMPLEMENTED",
+  "scientific_gain": "UNKNOWN",
+  "scientific_card": "NONE",
+  "report": {
+    "path": "knowledge/methods/stagewise_native_risk/METHOD.md",
+    "bytes": 15934,
+    "sha256": "39441a7caf3c4436862ddb933f34036c047706cc663e9df14cf5c3bf7c89211c"
+  },
+  "estimand": "H-only conditional expected observed captured native counts",
+  "initial_architecture": "fixed frozen prefix and fixed context; positive small nonlinear experts",
+  "core": {
+    "risk": "R=0.5 sum_observed (Y-m)^2/(D*N_d), N_d includes all slides in group",
+    "training": "finite residual-directed Q with stop-gradient previous predictions; one anchor penalty per complete step",
+    "checkpoint_selection": "greatest actual admissible scalar-mixture raw-risk improvement among evaluated checkpoints; earlier tie; unchanged option",
+    "coefficient": "clip(A/(B+lambda),0,1); alpha=0 when B=0",
+    "finite_acceptance": "actual float64 risk reduction >64*u64*max(1,abs(Rold),abs(Rcandidate))",
+    "no_descent": "STALLED_VALID; terminate and pad later selection prefixes",
+    "selection": "fold-local baseline panel scalers; equal-group validation; tie smaller K; all-F refit",
+    "F4_trajectories": 5,
+    "stage_ceiling": 3,
+    "guarantee": "fixed fitting risk only; no nonlinear convergence/generalization guarantee",
+    "deployment": "base reference plus retained small experts and global convex mixture; H-only",
+    "artifact": "one base reference, recipe, panel/scaler, small deltas/coefficients, status and compact receipt"
+  },
+  "controls": [
+    "D353 fixed-wide",
+    "frozen direct/ridge/NNLS",
+    "beta1 stagewise ensemble",
+    "matched joint positive-expert mixture with full budget"
+  ],
+  "excluded_initial": [
+    "PLN/reference",
+    "response inverse",
+    "PSD/NNLS profiling",
+    "patient-meta gradients",
+    "trainable global context",
+    "conditional molecular teaching"
+  ],
+  "diagnostics": [
+    "Q,A,B,alpha",
+    "predicted and actual delta with tolerance",
+    "baseline and terminal raw risk",
+    "gradient norm and total work",
+    "phase and error",
+    "last accepted small-state reference"
+  ],
+  "source_provenance": [
+    {
+      "path": "knowledge/research_hub_20261016/project_reset_20261024/innovation_reset_v001.md",
+      "bytes": 27502,
+      "sha256": "4445df0089b2192062f56b8aa3529b0dcc3a68e37329ac334598bacedfcc7530"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/project_reset_20261024/innovation_reset_v001.json",
+      "bytes": 7809,
+      "sha256": "640ca82f1294ba7a9edc631fc878674565fd2e4fdbecef17ba040ddb8cae886c"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/project_reset_20261024/innovation_constructive_review_v001.md",
+      "bytes": 15291,
+      "sha256": "06efa12825a2cda212ce8e686aae10f6aa3e27b81d44c1ec1c1cd312bcf183f1"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/project_reset_20261024/innovation_constructive_review_v001.json",
+      "bytes": 3435,
+      "sha256": "91f3b9d050fb84e2074fffb402ef2b3494bd01d100b48c07bfec4e38ecc0f5db"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/project_reset_20261024/failure_reassessment_v001.md",
+      "bytes": 12716,
+      "sha256": "36da890a106d00dd05bf3ae94b4b3cbe2b3dadb6ad342f8543da17924b6bebd0"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/project_reset_20261024/failure_reassessment_v001.json",
+      "bytes": 5551,
+      "sha256": "fcad3181b2a04d27f204f2da7c3aad5132944601cdf34da459c8ec15a0d14c5c"
+    }
+  ],
+  "supersedes_draft_choices": [
+    "lowest Q checkpoint selection",
+    "unspecified trainable global context gradient"
+  ],
+  "execution": {
+    "model": 0,
+    "tests": 0,
+    "payload": 0,
+    "weights": 0,
+    "source": 0,
+    "Git": 0,
+    "server": 0
+  },
+  "next": "Implement smallest complete fixed-context finite algorithm under root scope, then concentrated comparison after maturation; no per-version real run"
+}

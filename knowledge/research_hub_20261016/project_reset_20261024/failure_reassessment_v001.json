@@ -1,0 +1,131 @@
+{
+  "schema": "virtualst.failure_reassessment.v001",
+  "status": "ALLSTOP_SAVED_EVIDENCE_ONLY",
+  "owner": "/root/astra_failure_reassessment",
+  "canonical_owner": "V032",
+  "scientific_mainline": "USER_OWNED",
+  "new_execution": 0,
+  "original_payload_reads": 0,
+  "source_edits": 0,
+  "report": "knowledge/research_hub_20261016/project_reset_20261024/failure_reassessment_v001.md",
+  "evidence": [
+    {
+      "path": "knowledge/research_hub_20261016/native_micro_actual_result_v010.json",
+      "bytes": 76038,
+      "sha256": "4ea6cd6ae45908b04443aedcfc431e794d56f945ebf65cc3aa3e41fa60931155"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_micro_v002_actual_result_v010.json",
+      "bytes": 186857,
+      "sha256": "c177b09a5e8550314d2d4d04d50337c6b1906554c715a54aeb6d03c294d0257e"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/fusion_saved_diagnosis_v002.json",
+      "bytes": 137973,
+      "sha256": "4a7a57e3837cf335e8934691975cd955b6ed2616df53fdaca909158ba2ab69fa"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_psd_actual_result_v001.json",
+      "bytes": 93166,
+      "sha256": "15cc2c968eb1a8a11225315ce001ef1db38512b58e5e15aa5eb82b27750ef317"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_transfer_actual_result_v001.json",
+      "bytes": 212251,
+      "sha256": "aded6af8669760746316673e96449e6c5e9f6a4390a4b6a8978c0358e31e8cf1"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_transfer_saved_diagnosis_v001.json",
+      "bytes": 18790,
+      "sha256": "fe8bec0341ceabd52148880d653cd4934bad475513dfefe674c86518c8634473"
+    },
+    {
+      "path": "work/method_construction_20261016/native_transfer_v001/learning_packet/equal_H_independent_scale/run001/result.json",
+      "bytes": 431344,
+      "sha256": "5915415e0c978a334fab141140cf4e83abf0059df9be17c40007d2aeb4a099f1"
+    },
+    {
+      "path": "manifests/native_response_optimized_local_actual_20261021_result_v002.json",
+      "bytes": 10259,
+      "sha256": "ef527f0e602b6e22c7d1a50832e53d098bfe0650f736e6bb4b1de6a89b05ee56"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/image_context_study_v001/grouped_v003_failure_evidence_v001.json",
+      "bytes": 8036,
+      "sha256": "2b4443692ef78082d0c96ec6f95fe7150c7be7e3f6e3919fc75b783468224063"
+    },
+    {
+      "path": "work/research_hub_20261016/hub030_grouped_saved_audit_v004.json",
+      "bytes": 8078131,
+      "sha256": "dec2150462d1215a2476035fae426ac5ce89c49a33822c2f8b0bee76077b047e"
+    },
+    {
+      "path": "work/research_hub_20261016/hub030_saved_diagnosis_run01/report.json",
+      "bytes": 421663,
+      "sha256": "00ccf614976ab0cfedd0cee2e60a6b139ecb209fe11b439a25712ff1ae19ed87"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/image_native_projection_v002/source_intake_v001.json",
+      "bytes": 29583,
+      "sha256": "ed6e251fde60014a9945a566fa548d9fab75402d3c0889ef6584bc3963951857"
+    },
+    {
+      "path": "work/research_hub_20261016/hub032_resource_executor_verifier/constructed_executor_affected_run01/integration/integration_result.json",
+      "bytes": 2299,
+      "sha256": "dcd856ab337715b9d37a74753c2e2541d3ae119787cec006781062f5aa1b5e72"
+    },
+    {
+      "path": "work/research_hub_20261016/hub032_resource_executor_verifier/constructed_executor_affected_run01/validation_result.json",
+      "bytes": 38872,
+      "sha256": "f691038a9e5be81d2228e2926150e458ca09b2309bf7042ed8435eb318977e68"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v002/fit.py",
+      "bytes": 5916,
+      "sha256": "8dff98b1b01fcd01debafc05180b1c9cc18ff5466bd363cb17a4ac457c744d69"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v002/training.py",
+      "bytes": 6581,
+      "sha256": "39676eb20deb2b7ca945f27280a916318d5de1f34a59d4781949fe4e464585dd"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v002/head.py",
+      "bytes": 4485,
+      "sha256": "037fdf52049226b30dfafa5d3b71bdde8d6321124ea80a725d5d4b511c43f9f6"
+    },
+    {
+      "path": "tests/research_hub_20261016/projection_train_resource_local_v001/test_execute_invented_v002.py",
+      "bytes": 13938,
+      "sha256": "0330d6ff8b2698c0dc9c8681ed34868cdfa4862669beef90ceab31580b61a44f"
+    },
+    {
+      "path": "tools/research_hub_20261016/profile_projection_train_resource_local_v002.py",
+      "bytes": 56428,
+      "sha256": "93e8fc679583630c30e8d3c1dd9a5571a423cfd52cc5289e46d804d639cfde8a"
+    }
+  ],
+  "classification": [
+    "finite_scientific_utility_failure",
+    "comparator_dependent_positive",
+    "incomplete_throughput_no_score",
+    "constructed_information_limit",
+    "constructed_computational_success",
+    "interface_bug",
+    "finite_learning_acceptance_failure_unknown_cause"
+  ],
+  "next_scientific_questions": [
+    "H_predictable_scene_mean_and_centered_local_field",
+    "observation_nuisance_vs_morphology_conditional_expectation",
+    "representation_learning_with_complete_finite_state_diagnostics"
+  ],
+  "prohibited_inferences": [
+    "no_H_signal",
+    "residual_decomposition_is_causal",
+    "head_certificate_is_full_learner_optimum",
+    "fake8_pass_proves_full768",
+    "metadata_pass_proves_actual_wrapper_success"
+  ],
+  "memory_routing_only": "MEMORY.md:18-20; live knowledge/model_policy.json supersedes historical effort",
+  "coverage": "Targeted cross-lineage, not exhaustive repository historical audit"
+}

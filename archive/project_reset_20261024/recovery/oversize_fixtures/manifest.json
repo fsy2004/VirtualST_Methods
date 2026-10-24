@@ -1,0 +1,96 @@
+{
+  "schema": "virtualst.artifact_recovery_capsule.v001",
+  "created_utc": "2026-10-24T04:52:49.766561+00:00",
+  "authority": "Direct user project cleanup request2026-10-24",
+  "files": [
+    {
+      "capsule_id": "RESET20261024-OVERSIZE-01",
+      "logical_path": "work/method_construction_20261016/fused_native_v001/persistence_v014/run002/cases/cases_urye411b/artifact_0002/state.npz",
+      "bytes": 268435457,
+      "sha256": "6dedf1b1f547ccdcc412b31fe5cecb8d20650723af873c6382495f33911f765e",
+      "storage_kind": "prefix_zero_tail",
+      "prefix_path": "archive/project_reset_20261024/recovery/oversize_fixtures/01.prefix.bin",
+      "prefix_bytes": 7368,
+      "prefix_sha256": "d0430669454b4f9a84bd5ac82e251f5ec7d7515dcc42bb3fa07b96b7a26fc52b",
+      "tail": "zero bytes from offset7368 to declared EOF",
+      "source_code": {
+        "path": "tests/fused_native_v001/test_persistence.py",
+        "sha256": "4f59dbd24267a486faa023f0fd2a0dd9ebbb7626d7c4f51f1eb96e030d195964",
+        "line": 232,
+        "literal": "handle.truncate(p.MAX_ARCHIVE_BYTES + 1)",
+        "mode": "r+b preserves original ZIP prefix; do not reconstruct with all zeros"
+      },
+      "reconstruction_verified": true,
+      "status": "RECYCLED_COMPLETE_FILE_PREFIX_RECONSTRUCTION_RETAINED",
+      "allocated_bytes": 4096,
+      "recycled_full_file_path": "archive/project_reset_20261024/recovery/oversize_fixtures/whole_files/01.original_reconstructible_fixture.npz",
+      "recycle_payload_verified": true
+    },
+    {
+      "capsule_id": "RESET20261024-OVERSIZE-02",
+      "logical_path": "work/method_construction_20261016/fused_native_v001/persistence_v014/run003/cases/cases_cjl1hgxy/artifact_0001/state.npz",
+      "bytes": 268435457,
+      "sha256": "ba810a5c43041ca4040dfe1b3ffd53bc871a4d7f8c3cb56348a2bc13418cc031",
+      "storage_kind": "prefix_zero_tail",
+      "prefix_path": "archive/project_reset_20261024/recovery/oversize_fixtures/02.prefix.bin",
+      "prefix_bytes": 7368,
+      "prefix_sha256": "1a939b8f594236d607866902bfc8775650731d96097988f46d861cd85f921d75",
+      "tail": "zero bytes from offset7368 to declared EOF",
+      "source_code": {
+        "path": "tests/fused_native_v001/test_persistence.py",
+        "sha256": "4f59dbd24267a486faa023f0fd2a0dd9ebbb7626d7c4f51f1eb96e030d195964",
+        "line": 232,
+        "literal": "handle.truncate(p.MAX_ARCHIVE_BYTES + 1)",
+        "mode": "r+b preserves original ZIP prefix; do not reconstruct with all zeros"
+      },
+      "reconstruction_verified": true,
+      "status": "RECYCLED_COMPLETE_FILE_PREFIX_RECONSTRUCTION_RETAINED",
+      "allocated_bytes": 4096,
+      "recycled_full_file_path": "archive/project_reset_20261024/recovery/oversize_fixtures/whole_files/03.original_reconstructible_fixture.npz",
+      "recycle_payload_verified": true
+    }
+  ],
+  "scope": "Only2 generated oversize persistence-test leaves; scientificinputs/results untouched",
+  "source_inventory": {
+    "path": "work/research_hub_20261016/project_reset_20261024/storage_inventory/oversize_fixture_accounting.json",
+    "sha256": "0d6fcbf3da6577268fd97cc5f17af6658a857f0ac3adeec6cad1aa59e450f224"
+  },
+  "original_bytes": 536870914,
+  "retained_prefix_bytes": 14736,
+  "archived_utc": "2026-10-24T04:56:06.715935+00:00",
+  "deleted_files": 0,
+  "delete_auto_review": "REJECTED_BLOCKED_BY_POLICY; full-byte move+lossless NTFS compression used",
+  "original_artifact_logical_bytes": 536870914,
+  "archived_original_allocated_bytes": 8192,
+  "historical_logical_paths_resolve_via": "manifests/artifact_storage_catalogue.jsonl",
+  "recycle_verified_utc": "2026-10-24T05:02:04.986296+00:00",
+  "recycled_files": 4,
+  "permanent_deletions": 0,
+  "recycle_verification": [
+    {
+      "original_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\archive\\project_reset_20261024\\recovery\\oversize_fixtures\\whole_files\\01.original_reconstructible_fixture.npz",
+      "recycle_metadata_exists": true,
+      "recycle_payload_exists": true,
+      "logical_bytes": 268435457
+    },
+    {
+      "original_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\archive\\project_reset_20261024\\recovery\\oversize_fixtures\\whole_files\\04.temporary_reconstruction_check.npz",
+      "recycle_metadata_exists": true,
+      "recycle_payload_exists": true,
+      "logical_bytes": 268435457
+    },
+    {
+      "original_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\archive\\project_reset_20261024\\recovery\\oversize_fixtures\\whole_files\\02.temporary_reconstruction_check.npz",
+      "recycle_metadata_exists": true,
+      "recycle_payload_exists": true,
+      "logical_bytes": 268435457
+    },
+    {
+      "original_path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\archive\\project_reset_20261024\\recovery\\oversize_fixtures\\whole_files\\03.original_reconstructible_fixture.npz",
+      "recycle_metadata_exists": true,
+      "recycle_payload_exists": true,
+      "logical_bytes": 268435457
+    }
+  ],
+  "recovery_note": "Recycle Bin plus exact prefix+zero-tail recipe; source payload SHA was roundtrip verified before recycling. Recycle Bin is not emptied."
+}

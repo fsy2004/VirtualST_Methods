@@ -375,7 +375,7 @@ GLOSSARY.md -text
 # Durable context and administrative utilities keep exact pinned bytes
 knowledge/PROJECT_MEMORY.md -text
 tools/build_reading_index.py -text
-tools/project_context.py -text
+tools/project_context.py -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
 
 # D164 exact executed prototype, checks and source-bound increment
 src/virtualst/*.py -text
@@ -658,3 +658,23 @@ coordination/research_hub_20261016/IMAGE_NATIVE_PROJECTION_SOURCE_v002.json -tex
 # D361 NEW projection resource executors retain source bytes before validation.
 tools/research_hub_20261016/profile_projection_train_resource_local_v001.py -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
 tools/research_hub_20261016/supervise_projection_train_resource_local_v001.py -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+
+# D363 exact archived records and lean navigation/recovery sources.
+.gitignore -text whitespace=cr-at-eol
+archive/project_reset_20261024/records_before_reset/** -text whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab,cr-at-eol
+archive/project_reset_20261024/*.json.gz -text -diff
+tools/project_artifact_archive.py -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+tools/project_context.py -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+tests/project_artifact_archive/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+tests/project_context/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+tests/research_hub_20261016/projection_train_resource_local_v001/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+tools/research_hub_20261016/profile_projection_train_resource_local_v002.py -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+tools/research_hub_20261016/supervise_projection_train_resource_local_v002.py -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+
+# D363 hash-referenced research prose and recovery metadata keep exact bytes.
+archive/project_reset_20261024/** -text
+knowledge/methods/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+knowledge/research_hub_20261016/project_reset_20261024/** -text
+docs/PROJECT_RETENTION.md -text
+PROJECT_MAP.md -text
+archive/project_reset_20261024/inventory/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol

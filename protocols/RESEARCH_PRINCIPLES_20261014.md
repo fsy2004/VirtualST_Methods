@@ -132,3 +132,8 @@ final scientific mainline remains the user's.
 ## D328 / Construct before assessment; current role routing
 
 D328 / 2026-10-23T09:31:11.660021+00:00: direct user requests another plan/innovation/validation reconciliation. NEW explicit routing: gpt-6-astra/low for brainstorming, algorithm/model/paradigm innovation AND code; gpt-6.1-sol/ultra for verification. This supersedes olderastra/ultra androutinecoding routing for these scopes; rootcoordination/continuation and other requirements unchanged. Construct promising complete operations first, then test/repair concrete issues; procedural or speculative boundaries do not veto generation. Same H&E-to-native expression goal, preserved original evidence and user-owned finalmainline; frozenruns remainfrozen,serverOFFLINE. This is a user-triggered review, NOT a compaction/appcreation event or inferred cadence trigger.
+
+
+## D363 / 2026-10-24 / Lean project and scientific reset
+
+Direct user requires whole-project organization, Recycle Bin cleanup, lean future artifacts, renewed innovation/failure reasoning and an updated plan. Scientific thinking/code uses gpt-6-astra/low (minimum available effort); verification/root coordination uses6.1-sol/ultra. Current PLAN14.0 and docs/PROJECT_RETENTION.md supersede repeated history/checkpoint/source-copy workflows. Preserve negatives/source identity through Git and indexed recovery; retrieve history as needed. Never empty Bin, restart old queues or infer a compaction/chat event. Final mainline/material resources remain user-owned.

@@ -1,0 +1,114 @@
+{
+  "schema": "virtualst.projection.resource_source_contract.v002",
+  "status": "NEW_VERSIONED_SESSION_MAPPING_FIX_AFFECTED_INTEGRATION_PENDING",
+  "root_owner": "01a16bf1-fdf1-7933-920c-9f519d8719f9",
+  "recorded_utc": "2026-10-24T04:26:00.056228+00:00",
+  "accepted_design": {
+    "path": "knowledge/research_hub_20261016/image_native_projection_v002/local_resource_integration_v002.md",
+    "bytes": 14402,
+    "sha256": "e87352b40290eff7a1927b67d3fd7ae2935fbead59666cbbee72e533a3706de6"
+  },
+  "design_record": {
+    "path": "knowledge/research_hub_20261016/image_native_projection_v002/local_resource_integration_v002.json",
+    "bytes": 1411,
+    "sha256": "5f5fad7f988ecad5eba5e80795484feb7ebff463e2c2403a149f20c0fbafdd37"
+  },
+  "immutable_science": "src/virtualst/image_native_projection_v002 eightfiles; original tests/cards/outputs remain immutable",
+  "new_files": {
+    "profile": "tools/research_hub_20261016/profile_projection_train_resource_local_v002.py",
+    "supervisor": "tools/research_hub_20261016/supervise_projection_train_resource_local_v002.py"
+  },
+  "schema_and_caps": {
+    "schema": "virtualst.projection_train_resource.local.plan.v001",
+    "mode": "projection_train_resource",
+    "total_seconds": 1800,
+    "fit_cutoff_seconds": 1200,
+    "export_reserve_seconds": 600,
+    "max_process_RSS_bytes": 3758096384,
+    "max_gpu_allocator_bytes": 4294967296,
+    "max_output_bytes": 8589934592
+  },
+  "cli": {
+    "supervisor": [
+      "--repo",
+      "--plan",
+      "--output",
+      "--record(optional)",
+      "--script(optional)",
+      "--validate-plan-only"
+    ],
+    "child": [
+      "--repo",
+      "--plan",
+      "--output",
+      "--started-monotonic",
+      "--deadline-monotonic",
+      "--launch-id",
+      "--supervisor-pid",
+      "--supervisor-create-time",
+      "--validate-plan-only"
+    ],
+    "clock": "One started before authentication/imports; absolute deadline=started+1800; fit_deadline=started+1200; no subtraction admission epsilon"
+  },
+  "profile_interface": "stdlib-only module load; validate_plan(repo,plan_path,output,*,guard=lambda:None,io=None)->(plan,plan_pin), supports inherited supervisor IO counters; main and Context with exactclock/lease; delay ALL project/science imports/payload until execute",
+  "scientific_call": "exact v002 System constructed before prepare/engineclose; prepareF4 once NEWbank; F-only fit_scenes; fitonce outer1; own save/drop/publicload/A1full+subset agreement; no oldStudy/RoleTail/fit substitution",
+  "fitting": {
+    "F": [
+      "A1",
+      "B1",
+      "C1",
+      "D1"
+    ],
+    "supports": 1129,
+    "genes": 128,
+    "panel": "existing B-only exact unique orderedG128 and provenance, no recomputation",
+    "groups": 4,
+    "held_truth_calls": 0,
+    "source_data_reads": "Only authenticatedF4native_original_counts; preserve zeros/missingNaNfalse",
+    "head_steps": 16,
+    "outer_steps": 1,
+    "row_block": 4,
+    "seed": 41,
+    "frozen_width": 8,
+    "learned_width": 8,
+    "graph_k": 8
+  },
+  "evidence_required": [
+    "actual source recursively closed plus2newtoolpins",
+    "Fimage-selection-convertedassay chain/livebindings",
+    "runtime347/dependencies29 template re-resolved to actual new imports, not inherited asautomatic proof",
+    "full base_reference/Kaiko constructor/license/weightsbinding beforefactory; no fallback",
+    "allhead/scaler/hash/descriptor/predicate/forward/backward/export/factory workcharged",
+    "savedpartialfailure receipts and successfulcompletedallFownartifact only",
+    "actualorigin/dtype/device/allocator processsample flags",
+    "execution method exactlyone outer strictdecrease transaction or INCOMPLETE/DEGENERATE truthfully"
+  ],
+  "reuse": "Eight metadata PASS may be reused only with exact function/subblock equivalence; run ONLY affected actualexecute integration in NEW output after all STOP, retain original failure",
+  "root_release": "NEW exact bounded constructed_executor release and affected source plan before actual test; old run/source/plan/output remain frozen",
+  "author_limits": "Only assigned NEWfiles/workreceipt; no imports/AST/compile/tests/models/numerics/Git/canonical/realdataweights/network/server/install/download/extraagents",
+  "routes": {
+    "source": "gpt-6-astra/low",
+    "verification": "gpt-6.1-sol/ultra",
+    "no_fallback": true
+  },
+  "server": "OFFLINE",
+  "full768_RSS_speed_utility": "UNKNOWN",
+  "final_scientific_mainline": "USER_OWNED",
+  "decision": "D362",
+  "previous_contract": {
+    "path": "coordination/research_hub_20261016/PROJECTION_TRAIN_RESOURCE_SOURCE_v001.json",
+    "bytes": 4333,
+    "sha256": "9f694b0f966d2b88db772364ec5e6b60fcc304c65ae0e98ab71eec5d29ff7884"
+  },
+  "previous_execution": {
+    "output": "work/research_hub_20261016/hub032_resource_executor_verifier/constructed_executor_run01",
+    "status": "CLOSED_METADATA8PASS_INTEGRATION1ERROR",
+    "source55_RAW": "work/research_hub_20261016/hub032_resource_executor_source55",
+    "root_saved_failure": {
+      "path": "work/research_hub_20261016/hub032_resource_executor_failure_saved_check_v001.json",
+      "bytes": 26934,
+      "sha256": "2748c73ec283d4c322691aa5e4567fb83f28351f0c833507bb5a1f66278b93c9"
+    }
+  },
+  "narrow_change": "HOnlySession({case_id: HCase}) mapping fixes caller interface; otherwise same scientific config and executor bodies; new file-name constants bind v002 paths"
+}

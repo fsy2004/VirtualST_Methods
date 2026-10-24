@@ -221,55 +221,25 @@ this can direct effort toward a small but consequential molecularly sensitive
 native error. It is an improved training operation, not a claim of a new general
 weighted-regression theorem or unprecedented use of a gene program.
 
-## 5. Reusable alternatives, their role and honest costs
+## 5. Reusable alternatives and their costs
 
-The same module retains an H-conditioned unnormalized positive measure
+The same module retains positive H mass a(H)=softplus(MLP(H)) and h_p=aB_p,
+weighted joint basal/response quantization, and the earlier basal-exact bridge
+q_p=dL_p+a(C_p-C_0L_p). These are reusable alternatives, not required branches of
+the current learner. Positive factorization is inherited; a is predictive mass,
+not identified cell counts. Quantization averages already-decoded responses with
+declared reference weights and finite weighted centroid/assignment updates. Its
+reference optimum can lose under within-cluster mixture shift. The bridge uses
+two paid H networks; fitted basal columns have L_0=I and correction0, while query
+corrections can be signed. Its a-head receives a separate native loss, not an
+identically zero bridge gradient.
 
-    a(H)=softplus(MLP(H)),     h_p(H)=a(H) B_p.
-
-Its basal operation is known positive fixed-dictionary factorization; H amortizes
-the coefficients rather than query RNA deconvolution. Actual raw native risk
-trains a, and gene outputs available in the bank can be queried even when absent
-from paired training. Unknown genes remain NaN. Fixed bank scales remove arbitrary
-rescaling ambiguity; coefficients are predictive captured masses, not identified
-cell counts. The response-before-mixture operation preserves information that a
-single mean-latent plug-in can lose, but cannot invent unobserved response modes.
-
-Weighted joint quantization compresses a richer reference bank at fixed K. With
-positive declared rho_s, standardized basal b_s and response contrast r_s, it
-minimizes
-
-    sum_s rho_s [||b_s-C_b,c(s)||^2+gamma||r_s-C_r,c(s)||^2].
-
-Nearest assignment and weighted centroids alternate for at most30 iterations,
-retaining the best evaluated objective. Weighting, coordinate normalization and
-empty-cell splitting are explicit. Every query centroid averages already decoded
-profiles. This is classical least-squares quantization adapted to molecular
-observables; it is a finite local solution, not a global optimality claim.
-`projection_genes` can instead allocate capacity to response residuals unexplained
-by basal linear readouts. Reference-optimal compression need not be optimal for
-an H-conditioned mixture concentrated within a cluster.
-
-The earlier basal-exact bridge is
-
-    q_p=d(H)L_p+a(H)(C_p-C_0 L_p),    prediction=max(q_p,0).
-
-Set basal fitted columns L_0=I and correction0, preserving the frozen direct output
-exactly. The a-head receives a separate native count loss through C_0; it cannot
-learn from an identically zero basal bridge residual. Correction terms are signed,
-so the resulting query is not a pure positive measure. It costs two H networks.
-In a full-rank two-state bank all response observables can reduce to the known
-linear readout; that limiting case is retained as a strong control. This bridge
-is an alternative for scenario queries, not the currently claimed H accuracy gain.
-
-Earlier construction alternatives and losing regimes remain recoverable without
-copying their complete text into this current file. Full derivations and outcome
-tables are in Git at 078bc4b705b9514dfb820a25b5d017082f50ef7e (through weighted
-compression), cede50b3998187cfc09825084ff8b8a4689a0ff8 (recoverability/dynamics), and
-9f98fc0ca515cdb47be695ddc4b4d7c43e98eb74 (full accumulated R0-R11 record).
-`construction.json` keeps exact source/run references. Prior art or a failed finite
-configuration is an invitation to repair the responsible computation, not an
-automatic veto; these candidates are not a locked scientific mainline.
+Exact prior derivations and outcomes remain in Git078bc4b705b9514dfb820a25b5d017082f50ef7e
+(through compression),cede50b3998187cfc09825084ff8b8a4689a0ff8(recoverability/dynamics),
+and9f98fc0ca515cdb47be695ddc4b4d7c43e98eb74(full R0-R11 record), with per-run links
+in construction.json. No duplicated source packages or old outcome tables are
+needed here. Familiar foundations and a finite failed configuration remain
+opportunities for useful improvement rather than automatic vetoes.
 
 ## 6. Actual constructed evidence and its limits
 
@@ -383,96 +353,204 @@ pursue is useful task behavior and computational learning, not component naming.
 
 ## 9. Original source trace, reading depth and transfer
 
-The following is selective primary-source reading, with no independent paper
-reproduction or full-literature novelty claim. Prior detailed records remain in
-Git and the existing peer `math_ai_transfer.md`; no new paper collection is needed.
+Selective primary reading; no independent reproduction/full novelty audit is
+claimed. Full source-reading detail is preserved at Git9f98fc0 and in the existing
+math_ai_transfer.md peer note. Essential current transfers and limits:
 
-- **CPA**, Lotfollahi et al.,2023, DOI10.15252/msb.202211517.
-  [Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC10258562/) indexed Methods/Training
-  and [official model.py](https://raw.githubusercontent.com/facebookresearch/CPA/main/cpa/model.py)
-  lines310-459 were read. Dose-scaled latent condition addition followed by
-  nonlinear decoding motivates a response supplier. Original prediction consumes
-  molecular expression; it is not an H-only bridge. Direct full paper open was
-  challenged; no full supplement reading is claimed.
-- **CellCap**, Xu et al., inspected2024 preprint DOI10.1101/2024.03.14.585078.
-  [Primary text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10979976/) sections2.1,
-  4.1,4.1.1-4.1.2,4.1.6 indexed text read. State-dependent response amplitudes and
-  linear-decoder interpretation inform observable design. Missing displayed
-  equations and supplement were not fully read; no identifiability result imported.
-- **CellOT**, Bunne et al.,2023, DOI10.1038/s41592-023-01969-x.
-  Prior full-core reading is indexed in
-  `literature/direction_discovery_20261012/adjacent_sources.jsonl`.
-  [Official implementation](https://raw.githubusercontent.com/bunnech/cellot/main/cellot/models/cellot.py)
-  lines94-139 freshly read. Molecular transport losses are useful foundations;
-  they do not identify a cross-modal H-to-RNA coupling. Publisher reopen failed.
-- **scGPT**, Cui et al.,2024, DOI10.1038/s41592-024-02201-0.
-  [Generation source](https://raw.githubusercontent.com/bowang-lab/scGPT/main/scgpt/model/generation_model.py)
-  forward192-224, pred_perturb271-321, decoder344-404 read. Gene values and
-  perturbation flags enter that operator; explicit-zero sampling may enter its
-  output. Neither native count calibration nor perturbation validity follows
-  from an available generation API. No weights were loaded.
-- **scFoundation**, Hao et al.,2024, DOI10.1038/s41592-024-02305-7.
-  [Official README](https://github.com/biomap-research/scFoundation/blob/main/model/README.md)
-  and [embedding code](https://github.com/biomap-research/scFoundation/blob/main/model/get_embedding.py)
-  input/output/loading sections read. Gene alignment, normalization and depth
-  tokens constrain reuse; inspected expression output is marked not recommended.
-  Encoder geometry plus measured profiles is a possible bank route, not an
-  established ready resource or automatic count decoder.
-- **Conditional embeddings**, Song et al.,ICML2009,
-  [original paper](https://icml.cc/2009/papers/538.pdf). Peer read pp1-4,
-  sections2-4/Eqs1-9. Conditional expectations of observables motivate the measure;
-  signed RKHS coefficients and their function-space assumptions do not supply
-  positivity, causality or a tower-property guarantee for the present neural map.
-- **Lloyd quantization**,1982, IEEE IT28:129-137,
-  [primary scan](https://pzs.dstu.dp.ua/ComputerGraphics/ic/bibl/lloyd-1982.pdf).
-  Problem formulation and pp130-131 sectionsIV-V centroid/partition equations
-  read, independently by peer as well. Weighted finite observable clustering is
-  our task adaptation of those least-squares conditions.
-- **Task-driven dictionary learning**, Mairal et al.,2012, TPAMI34:791-804,
-  [author paper](https://www.di.ens.fr/~fbach/taskdriven_mairal2012.pdf).
-  Sections3.1-3.2,4.1 Proposition1/Eqs16-17 and4.2 Algorithm1 read. Representation
-  should serve its downstream task. The paper's elastic-net active-set derivatives
-  are not claimed as the algorithm of the current ordinary finite neural fit.
-- **CellOracle**, Kamimoto et al.,2023, DOI10.1038/s41586-022-05688-9,
-  [primary article](https://www.nature.com/articles/s41586-022-05688-9).
-  Indexed GRN inference/signal propagation and Extended Data1 read; peer read
-  PMC9946838. [Official source](https://raw.githubusercontent.com/morris-lab/CellOracle/master/celloracle/trajectory/oracle_core.py)
-  simulate_shift lines595-788 inspected. Context-specific regulatory coefficients
-  and perturbation propagation motivate the molecular supplier. Our positive
-  production/decay recurrence is a different proposed parameterization, not a
-  reproduction or validation of inferred regulatory biology.
-- **RENGE**,2023,
-  [primary article](https://www.nature.com/articles/s42003-023-05594-4).
-  Main methodological description/Fig1c indexed text read only: time-indexed
-  regulation-order propagation separates direct and indirect effects. Its full
-  derivation/code were not audited. **EDMD**, Williams et al.,2015: peer primary
-  pp1314-1316 section2.2/Eqs10-13 read, K=G^+A; exact trace in math_ai_transfer.md.
-  It motivates response-closed observables, not an already verified molecular
-  closure or H-conditional dynamical model.
+- CPA,DOI10.15252/msb.202211517: indexed Methods/Training plus
+  [official model.py](https://raw.githubusercontent.com/facebookresearch/CPA/main/cpa/model.py)
+  lines310-459. Dose-scaled condition addition and decoding; original query needs
+  molecular input. Full direct paper open was challenged.
+- CellCap,inspected2024preprint DOI10.1101/2024.03.14.585078:
+  [primary text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10979976/) sections2.1,
+  4.1.1-4.1.2,4.1.6 indexed text. State-dependent response amplitudes; missing
+  displayed equations/supplement not fully read, no identifiability result imported.
+- CellOT,DOI10.1038/s41592-023-01969-x: prior full-core index
+  literature/direction_discovery_20261012/adjacent_sources.jsonl;
+  [official source](https://raw.githubusercontent.com/bunnech/cellot/main/cellot/models/cellot.py)
+  lines94-139 freshly read. Molecular transport does not identify H-to-RNA coupling.
+- scGPT,DOI10.1038/s41592-024-02201-0:
+  [generation source](https://raw.githubusercontent.com/bowang-lab/scGPT/main/scgpt/model/generation_model.py)
+  forward192-224,pred_perturb271-321,decoder344-404. Gene values/perturbation flags
+  and possible sampling enter; no automatic native calibration or perturbation truth.
+- scFoundation,DOI10.1038/s41592-024-02305-7:
+  [README](https://github.com/biomap-research/scFoundation/blob/main/model/README.md)
+  and get_embedding.py input/output/loading sections. Gene/depth conventions
+  constrain reuse; expression output marked not recommended. No weights loaded.
+- Song et al.,ICML2009,
+  [conditional embeddings](https://icml.cc/2009/papers/538.pdf),peer pp1-4,
+  sections2-4/Eqs1-9. Observable expectations motivate the measure; signed RKHS
+  coefficients do not supply positivity, causality or a neural tower identity.
+- Lloyd,1982,[primary scan](https://pzs.dstu.dp.ua/ComputerGraphics/ic/bibl/lloyd-1982.pdf),
+  pp130-131 sectionsIV-V centroid/partition conditions. Weighted observable
+  compression is their task adaptation, not a new quantizer theorem.
+- Mairal et al.,2012,
+  [Task-Driven Dictionary Learning](https://www.di.ens.fr/~fbach/taskdriven_mairal2012.pdf),
+  sections3.1-3.2,4.1 Proposition1/Eqs16-17,4.2 Algorithm1. Downstream-task geometry
+  motivates learning; its elastic-net active-set solver is not the current trainer.
+- CellOracle,DOI10.1038/s41586-022-05688-9:
+  [article](https://www.nature.com/articles/s41586-022-05688-9) GRN/signal-propagation
+  Methods and ED1; peer PMC9946838;
+  [official oracle_core.py](https://raw.githubusercontent.com/morris-lab/CellOracle/master/celloracle/trajectory/oracle_core.py)
+  lines595-788. Regulatory propagation motivates the supplier; our production/decay
+  recurrence is a different proposed parameterization, not inferred biology.
+- RENGE,[primary article](https://www.nature.com/articles/s42003-023-05594-4),main
+  description/Fig1c only: time-indexed regulation-order propagation; full derivation
+  and code not audited. EDMD,Williams et al.,2015,peer pp1314-1316 section2.2/Eqs10-13,
+  K=G^+A: response-closed observable alternative, not established molecular closure.
 
-## 10. Next useful step and open algorithm choices
+## 10. Measured-bank intake and native coordinate bridge
 
-Prepare the smallest legitimate molecular-bank/observation bridge needed to ask
-whether this learning geometry helps an actual native expression problem. The
-necessary ingredients are a permitted basal reference with compatible gene IDs,
-recorded state weights and scale; a separately justified response source or
-regulatory model with meaningful condition/time/dose; and a fitting-boundary
-adapter from its measurement convention to expected native captured expression.
-Normalization cannot be chosen from held RNA or assumed equivalent across assays.
-Existing manifests are routing evidence, not proof that such a bank is ready.
-No download, model-weight load, server task or real-data run is released here.
+The next source is the separate official Kang GSE96583 batch2 count route, not a
+partial download of Norman. Resource inspection identifies six files totaling
+58,735,516 bytes: control GSM2560248_2.1 and6-hour IFN-beta GSM2560249_2.2 matrices,
+their barcodes, stable-gene TSV and combined donor/state annotation. Four complete official metadata files (1,138,666 bytes) are now locally available;
+The two complete expression matrices were subsequently acquired by root; total
+six-file transfer58,735,516 bytes. The scientific worker has not opened expression
+values or fit a measured response model. The annotation uses an R rowname barcode
+index and columns tsne1,tsne2,ind,stim,cluster,cell,multiplets. This
+identifies a donor-aware PBMC molecular pilot, not a tissue H&E cohort. Rights,
+filenames and acquisition evidence remain in resource_intake.json; this adapter
+work has read metadata only, with no expression intake or fitting.
 
-The next narrow feasibility question is whether a legitimate source produces a
-stable, image-relevant sensitivity geometry after this observation bridge, while
-matched identity and diagonal controls remain strong. Prepare concrete source,
-unit and cost choices before resource decisions. Broader validation follows a
-useful signal; more generic guards or another decoder/seed search do not answer
-this molecular-transfer question.
+`src/virtualst/molecular_bank_io.py` is the separate lean intake adapter; the tested
+R11 learner remains unchanged. Installed NumPy/scipy/h5py/anndata were located
+read-only. The existing m1_visium_reader.py reads a frozen10x CSC H5 assay with
+native barcode joins, not this gene-by-cell MTX/annotation schema. Its explicit
+stable-ID join principle is reused. The new local MTX reader uses scipy, stable
+ENSEMBL IDs from gene TSV column1, explicit condition/group/state/barcode mapping,
+and a condition-plus-barcode join rather than row order. For the actual annotation
+set annotation_index_is_barcode=True, group_column=ind, condition column=stim and
+state_column=cell. Explicit metadata filters select cell=CD14+ Monocytes and
+multiplets=singlet. Root reconciled313 stimulated barcode collisions using the official muscData
+preparation ordering plus exact annotation order and condition coverage. The
+complete mapping is declared_stim_barcode_map.tsv, identity
+GSE96583_BATCH2_STIM_PRODUCER_UNIQUE_NAMES; annotation_identity.json records
+its evidence. The reader requires this COMPLETE bijective map explicitly. The adapter never guesses suffix changes, silently
+drops those cells or edits raw barcode files. Raw composite IDs are retained.
+Gene symbols are not substituted for
+stable IDs. A small explicit panel is selected before dense conversion. During the SAME
+MTX parse, intake_audit records full sparse shape/stored entries/dtype and checks
+all stored values are finite, nonnegative integers; implicit zeros stay zeros.
+Only selected genes/cells are scientifically analyzed; whole sparse value
+validation is not a whole-transcriptome outcome analysis or a second parse. The
+optional tiny-H5AD reader requires X,raw/X or a named layer and never falls back
+from an absent count layer. Neither reader acquires data.
 
-Algorithm choices remain open: state-dependent regulatory susceptibilities may
-improve over the current fixed linear geometry; a reliable H conditional basal
-model could support response expectations rather than plug-in scenarios; a
-basal-recoverable, response-closed basis could enable efficient time composition;
-or the simpler diagonal transfer may prove adequate on real data. None is selected
-merely because code exists. Preserve earlier positive/negative evidence, compare
-actual changed operations, and let the user own final mainline/material scope.
+`CountTable` declares raw counts, source/matrix identity, row/gene/group/condition/
+state IDs. Finite nonnegative integer values are necessary count plausibility,
+not proof that a misleading source declaration is truthful. Normalized/log data
+and contrasts are rejected as raw counts. Reference means have their own explicit
+common-scale units; signed query-minus-control contrasts are separately exposed
+as `ReferenceBank.contrasts`, never passed off as positive absolute profiles.
+
+Fit one global reference scale from fitting control groups only:
+
+    c=T_ref / mean_(d in F_ref) mean_(cells in d,control) sum_(g in panel) Y_cg.
+
+The default T_ref=10,000 is a coordinate convention for this declared panel, not
+a full-transcriptome molecule total. Apply the SAME c to every cell, donor and
+condition, including held-source donors; do not recompute their controls or
+normalize stimulated cells to a new total. This preserves measured condition total
+shifts while retaining donor capture variation. An earlier group-specific scale
+idea was replaced because it would require a new held-group calibration. Count
+scale alone cannot distinguish a transcriptional effect from measurement capture.
+
+`build_reference_bank` forms measured means for every explicitly requested
+(group,lineage,condition). Each group::lineage is a bank state, its cell counts
+are recorded, and each condition must be present. Control and stimulated cells
+are paired as group distributions, never fictitious before/after cell pairs.
+For a balanced declared group-by-lineage grid, reference weights are equal over
+states and therefore equal over groups; no cell-abundance weighting silently gives
+a larger donor more influence. Missing combinations are explicit failures rather
+than imputed rows. The first pilot uses one lineage.
+
+The native bridge is an optional, separately fitted coordinate transport. On the
+common gene panel compute source control means s_g from F_ref and equal-group
+observed native F means n_g. Retain only genes observed in every native fitting
+group with positive n_g and s_g, recording exclusions. Define positive diagonal
+D_g=n_g/s_g. Then native row coordinates are y=x D. This is fitted mean alignment;
+it can absorb population composition and assay differences and is not identified
+capture correction. Source groups outside the fitted boundary cannot enter it.
+No held native expression or response participates in D.
+
+For identical ordered input/output panels,
+
+    L_native=D^-1 L_source D,
+    g_native(y)=g_source(y D^-1) D,
+    J_native=D^-1 J_source D.
+
+Thus y L_native=(x L_source)D exactly in row-vector convention. The molecular
+metric must use J_native in native units, not the untransformed reference J.
+For different panels the correct expression would be D_in^-1 L D_out; the first
+adapter deliberately supports a single common ordered panel. A changed global
+reference scalar c is canceled by the refitted D, an algebraic coordinate
+invariance rather than scientific calibration evidence. Unknown/zero genes are
+excluded, not assigned arbitrary positive floors. Save the small bridge's ordered
+panel,D,fit-group/source identity,control/native means and exclusion reasons;
+query transformation needs no RNA.
+
+## 11. First measured pilot, prospective scope and open choices
+
+Before expression outcomes, the primary source question is whether an empirical
+control-to-IFN response map transfers across donor distributions within one
+predeclared lineage. Choose the metadata-verified label CD14+ Monocytes and multiplets=singlet; retain all source
+donors with at least20 cells in each condition for that lineage. If fewer than4
+donors qualify, report insufficient donor support; do not silently choose a new
+lineage. This criterion is a small pilot feasibility choice, not independent
+clinical confirmation. The metadata-only donor ctrl/stim cell counts are:101 202/253;1015 779/671;
+1016 369/329;1039 126/165;107 209/169;1244 415/290;1256 390/375;1488 295/348.
+All8 satisfy the declared support threshold before RNA outcomes are inspected.
+The exact barcode map/source evidence is recorded before expression joins.
+
+Prespecify a small IFN-oriented symbol list for a tractable first panel:
+ISG15,IFIT1,IFIT2,IFIT3,IFI6,MX1,MX2,OAS1,OAS2,OAS3,STAT1,IRF7,IFITM1,IFITM3,
+RSAD2,USP18. Metadata inspection found all16 listed symbols with unique ENSEMBL IDs.
+Map symbols through the source TSV to those stable IDs; report
+ambiguous/absent entries. In each donor-held fold retain only genes with positive
+fitting control mean; held expression cannot select genes or scale. At least8
+eligible genes are required for this declared pilot; otherwise record infeasibility
+rather than substituting an outcome-selected panel. This panel is a chosen query
+scope, not a claim that those genes are exhaustive or causal regulators.
+
+Use leave-one-donor-out molecular comparison. Fit common control scale and response
+operator on the remaining donor profiles only; use the held donor CONTROL profile
+as its declared measured molecular input and score its observed stimulated profile
+on that fold's fixed panel. This is an RNA-input molecular-bank validation, not
+H-only inference. Cell rows estimate donor/state means and do not count as extra
+independent donors. Compare training-mean response, a regularized diagonal map and
+a matched full linear map. In each fold center inputs/outputs by fitting donor
+means, scale control-gene columns by their fitting standard deviations (constant
+columns use1), and minimize
+||Y_centered-Z B||_F^2/(2 n_F)+(lambda/2)||B||_F^2, lambda=1. Thus
+B=(Z^T Z+n_F lambda I)^(-1)Z^T Y_centered; diagonal coefficients use
+sum_i Z_ig^2+n_F lambda in their denominators. This is the donor-average
+sum-of-gene loss; held scoring separately averages squared errors over genes.
+The diagonal control restricts the same coefficient matrix to its diagonal; both
+include the fitted output intercept. This fixes the
+regularization and coordinate convention before outcomes.
+Report every donor, equal-donor MSE and observed cell counts; a median/aggregate
+advantage with severe donor losses is not hidden. The first useful criterion is a
+held-donor gain over both simple controls without deriving it from cell-level
+pseudo-replication. A null/loss points to reference recoverability or support,
+not automatic rejection of molecular grounding.
+
+ReferenceBank retains actual condition labels (ctrl/stim), including basal_query=ctrl;
+downstream queries must pass that explicit label rather than assuming a default
+string basal. No response model is yet selected or fit by this record. The acquired metadata
+and resource scope must be registered by root before actual extraction or fitting.
+The tiny retained fixture check covers raw/count identity, explicit joins,
+control-only scaling, fitting-only native calibration, masks and exact coordinate
+conjugation; it establishes arithmetic/intake conduct only. Kang PBMC/IFN does not
+supply tissue H&E, native spatial calibration or a true regulatory Jacobian.
+A subsequent H test requires a relevant paired tissue dataset and a justified
+observation bridge; moment alignment alone is not evidence of that relevance.
+
+Keep algorithm options open: measured state-specific susceptibility may improve
+on fixed linear geometry; an H conditional basal distribution could support
+response expectations; a response-closed observable basis could enable efficient
+time composition; simpler diagonal transfer may suffice. Prepare concrete source,
+unit and cost choices before material resource decisions. No download, model
+weights, server task, real-data fit, decoder/seed search or broad validation queue
+is released by this intake construction. Final mainline and material scope remain
+user-owned.

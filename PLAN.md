@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version16.0 / D385 /2026-10-25. One repository and H&E-to-native expected captured-expression goal. Astra/low scientific construction/code; Sol/ultra coordination/verification. No hidden runtime identity claim.
+Version16.1 / D386 /2026-10-25. One repository and H&E-to-native expected captured-expression goal. Astra/low scientific construction/code; Sol/ultra coordination/verification. No hidden runtime identity claim.
 
 ## L0 — Useful outcome
 
@@ -30,4 +30,6 @@ BLEEP Methods/code informed the reference-profile operation. Retrieval is establ
 
 Server OFFLINE; no install/largeNorman/newencoder/deletion/Bin emptying. Originals/cache/weights/truth/predictions protected. Rawreference bank is fitted state with explicit storage cost, not extra deployed RNA.
 
-V034 sole owner; V033/old writers permanentALLSTOP. Scientific sources frozen; saved-output verifier prepares independently. Root33/app23,next35/25 unchanged; no compaction/chat event. Current routing54source nodes/15areas; one new BLEEP reading observation gives808rows with original807bytes preserved. Routine private target resolved by work/research_hub_20261016/private_sync_hub034_D384_D386.json and Git/API. No final mainline/resource decision inferred.
+V034 sole owner; V033/old writers permanentALLSTOP. Scientific sources frozen; saved-output verifier prepares independently. Root33/app23,next35/25 unchanged; no compaction/chat event. Current routing54source nodes/15areas; one new BLEEP reading observation gives808rows with original807bytes preserved. Routine private target resolved by work/research_hub_20261016/private_sync_hub034_D384_D387.json and Git/API. No final mainline/resource decision inferred.
+
+D386 IO-only completion: firstlaunch1931e0f stopped82.688s/observedpeak178036736B on progress-file WinError5 after2retrievalarms/10fits complete. Directfold0 discarded56updates/57gradients; no optimizerstate exported. Originalrun01/status/tmp/logs/models remain immutable. Newmanualcompletion fixes only bounded metadata replace retry, reusesbothfinishedarms andrunsdirect5fits atidentical100steps/seed17. Remainingactivewall217.312s preservesoriginal300s total; canonical15fits1500updates plusdiscard56updates mustbeaccountedseparately (actualattemptedfits16, actualupdates1556 iffinished). No scientificoutcomeusedforrescue/configchange. Windowslockregression oldRED Win5/newGREEN completed; freeze IOcard before continuation; no liveprogressreads duringnewphase.

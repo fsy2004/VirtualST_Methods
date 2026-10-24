@@ -1006,7 +1006,7 @@
   },
   "native_retrieval_F": {
     "card": "manifests/native_retrieval_f_pilot_20261025.json",
-    "status": "PROSPECTIVE_FIXED_NOT_EXECUTED",
+    "status": "FAILED_PARTIAL_IO_ONLY_COMPLETION_IN_PREPARATION",
     "arms": [
       "molecular_native_retrieval",
       "fixed_image_retrieval",
@@ -1018,7 +1018,29 @@
       "rss_bytes": 2000000000,
       "threads": 1
     },
-    "scope": "Four originalFgroups/same15genes, noH/Kang/newencoder; pretransfer rawCV descriptive andpostgamma selectionrisk"
+    "scope": "Four originalFgroups/same15genes, noH/Kang/newencoder; pretransfer rawCV descriptive andpostgamma selectionrisk",
+    "original_source_commit": "1931e0f85224999f623a92d35c5512f03ce5f135",
+    "first_launch": {
+      "status": "FAILED_PARTIAL",
+      "elapsed_seconds": 82.688,
+      "observed_peak_rss_bytes": 178036736,
+      "completed_fits": 10,
+      "completed_adam_updates": 1000,
+      "discarded_direct_updates": 56,
+      "discarded_direct_gradients": 57,
+      "error": "Windows PermissionError5 replacing progress JSON; concurrent-reader class supported; actualholder unverified",
+      "status_path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/status.json",
+      "failed_progress_tmp": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/progress.json.tmp"
+    },
+    "completion_card": "manifests/native_retrieval_f_pilot_20261025_io_completion.json",
+    "completion_policy": "Manual IO-only amendment, reuses2complete retrievalarms unchanged; onlyoriginaldirect5fits repeatedafterpartialfoldlost, no numericalsettings/outcomebasedchange; cumulativeactivewall<=300s; discarded56updates separatelyaccounted",
+    "io_regression": {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_io_regression.json",
+      "sha256": "6c098cd355ce82e5c658967e22570cd72bbfbac870b7d2ef9e309692430b9661",
+      "old": "RED_WinError5",
+      "new": "GREEN_same80ms_readerlock"
+    },
+    "completion_status": "IO_WRITE_REGRESSION_PASS_CARD_FIXED_BEFORE_COMPLETION"
   },
   "retained_exchange_evidence": {
     "exchange_checks": "work/research_hub_20261016/molecular_native_measure/molecular_exchange_tests_attempt01.json",

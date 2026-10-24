@@ -1,0 +1,318 @@
+{
+  "schema": "virtualst.native_retrieval_io_completion.v1",
+  "registered_utc": "2026-10-24T17:17:04.6626477Z",
+  "status": "PROSPECTIVE_MANUAL_IO_AMENDMENT_NOT_EXECUTED",
+  "original_study": "NATIVE_RETRIEVAL_F_PILOT_20261025",
+  "original_source_commit": "1931e0f85224999f623a92d35c5512f03ce5f135",
+  "original_driver": {
+    "path": "tests/molecular_native_measure/run_native_retrieval_f_pilot.py",
+    "sha256": "2170ee512e9e2db8e27246fd17a4502bf7ab3d12bea4d2209d98ee53ddbf785c"
+  },
+  "original_card": {
+    "path": "manifests/native_retrieval_f_pilot_20261025.json",
+    "sha256": "b8d34521c460a2a1b7dcf1804b1400ae05381d1bebe21d590310700b38730cd6"
+  },
+  "driver": {
+    "path": "tests/molecular_native_measure/continue_native_retrieval_f_pilot.py",
+    "sha256": "811162ecd2e7f760df4d1528d8808592fa0bd51e3185cc9898a1a5699c4fe1bc"
+  },
+  "io_regression": {
+    "path": "tests/molecular_native_measure/test_native_retrieval_io.py",
+    "sha256": "7e5b5ae1c7dab499896c7eb2e77945b32a455755fde516386009aa3ff8d7ab75"
+  },
+  "source_pins": [
+    {
+      "path": "src/virtualst/__init__.py",
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/cached_native_io.py",
+      "sha256": "6bcb64c9b5c06aeb808394791c00a0b6d21e004d0d6d78aa0ff65d1ffced472e"
+    },
+    {
+      "path": "src/virtualst/molecular_spatial_field.py",
+      "sha256": "e797f3338db45987a5f9a752eeb821bf65125acbd5e75f57c6d4a4dfd89d7409"
+    },
+    {
+      "path": "src/virtualst/direct_native_field.py",
+      "sha256": "9a564b6f769cbccc7e804275684ba24db372d8df3001ecc1203cee4def9be0b5"
+    },
+    {
+      "path": "src/virtualst/native_measure_retrieval.py",
+      "sha256": "7a5a641ce8825e48805d35b2318c0f08b9e1cdb5428d88334fd3f90726273448"
+    },
+    {
+      "path": "src/virtualst/stagewise_native_risk/__init__.py",
+      "sha256": "ead2f76063796345b6768b28590c3d8153ce7cb5bd5994b9c530bb322bffdc37"
+    },
+    {
+      "path": "src/virtualst/stagewise_native_risk/core.py",
+      "sha256": "c15acc71ce47851e1aebb4c7fd8e00ae7d80e0a0fdcd70bdb99854e618f13dbc"
+    },
+    {
+      "path": "tests/molecular_native_measure/run_native_retrieval_f_pilot.py",
+      "sha256": "2170ee512e9e2db8e27246fd17a4502bf7ab3d12bea4d2209d98ee53ddbf785c"
+    },
+    {
+      "path": "manifests/native_retrieval_f_pilot_20261025.json",
+      "sha256": "b8d34521c460a2a1b7dcf1804b1400ae05381d1bebe21d590310700b38730cd6"
+    },
+    {
+      "path": "tests/molecular_native_measure/test_native_retrieval_io.py",
+      "sha256": "7e5b5ae1c7dab499896c7eb2e77945b32a455755fde516386009aa3ff8d7ab75"
+    }
+  ],
+  "original_output": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01",
+  "original_status": {
+    "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/status.json",
+    "sha256": "ba6dc5403e5b8ec1754b2d8aa581f55597266b17e31a59a5014a73365cd2b4e6"
+  },
+  "original_partial_work": {
+    "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/progress.json.tmp",
+    "sha256": "431a71d43ceb51838f0706cd03ee9a433ef6de3879ff68c5bd512f342b587a88"
+  },
+  "retained_files": [
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/common_fold_baselines.npz",
+      "sha256": "1cb8f5b758104c4281e45da820a9e2116beba14660a7195c75df6397792b9d0d"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/direct_native_mlp/fold_0_checkpoint_progress.jsonl",
+      "sha256": "c4e8d0e638b67bdeb4535ac5d5689deef45eda0f3d6723c82910222f6abad215"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/fixed_image_retrieval/all_F_unshrunk_checkpoint_progress.jsonl",
+      "sha256": "2560a68da1d8e69fd40da5bd3480e975f8447802c5f6ebd6e8283f8b2f93bbc3"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/fixed_image_retrieval/all_F_unshrunk_history.json",
+      "sha256": "c02ac7cdd92f5215ecaa9cb1eeb28b7515af65498f597240fb9443622496568b"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/fixed_image_retrieval/all_F_unshrunk_model.npz",
+      "sha256": "aaf7e40123b7442d27b5968bdd4d89d91efb358e46a09981b5b0f5c87c22c09a"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/fixed_image_retrieval/crossfit_partial.npz",
+      "sha256": "96dcf60efa55c7654eeec9687b3f7c17cd90f78a5a6dccc894836386bdaa6dc9"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/fixed_image_retrieval/crossfit.npz",
+      "sha256": "3eea4e915833e4a53dd922b1a58868072e752ff2abe400367f98ea3bba482ee6"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/fixed_image_retrieval/fold_0_checkpoint_progress.jsonl",
+      "sha256": "97ba5dbf59358141ecb531b3c16bc1b74f9a3a3d77a13fb372139556512c8ae4"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/fixed_image_retrieval/fold_0_history.json",
+      "sha256": "60ab8969c0461298866b563c9d0e5c73dbfb6212342456e0dc259d585f2a601a"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/fixed_image_retrieval/fold_0_model.npz",
+      "sha256": "17fe12e67888e206dfd8c8415f08009e621aa0b8677a3afcaf9a8fd526cd9e9b"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/fixed_image_retrieval/fold_1_checkpoint_progress.jsonl",
+      "sha256": "29dce52cfeef71dc77cd5381ab20aa4658fd4b077ea90cc06139a70d88145937"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/fixed_image_retrieval/fold_1_history.json",
+      "sha256": "cbde265ef8fb71606e01bc6a54ec225e6ec1ba6f394c4029752d6c49cd1404d3"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/fixed_image_retrieval/fold_1_model.npz",
+      "sha256": "1fee03718437a1151d1a984eb7e1a4d95c4ae9defa6a383a519562dad462429f"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/fixed_image_retrieval/fold_2_checkpoint_progress.jsonl",
+      "sha256": "a6a5ccfb52cc4e919f01671599971d77f5b9c77d883671fc062856845c60300a"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/fixed_image_retrieval/fold_2_history.json",
+      "sha256": "2b0994c7901176e4b6db28e9e10fb6dc12f4e1135f39a587e219e88d64be04e4"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/fixed_image_retrieval/fold_2_model.npz",
+      "sha256": "604e80081ab15810bfbf7c174c02c205beb6c554da28d2b01a96859e5c9c3877"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/fixed_image_retrieval/fold_3_checkpoint_progress.jsonl",
+      "sha256": "700f261c6f16f5d79c237ccd4f01eaf570b48f1374ea4c6e6df158bc9995091f"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/fixed_image_retrieval/fold_3_history.json",
+      "sha256": "76243cb9f2cdc02096c196b2ae41d534de55d82255400571e3fd88db35b4f194"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/fixed_image_retrieval/fold_3_model.npz",
+      "sha256": "2aade9c649fcce85f85c2fcc4fb2ee4ec584649c2aa4457c655b380bbdfe70c1"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/fixed_image_retrieval/model.npz",
+      "sha256": "6bf753983b5e9f8715727526a07d61e68f47fa414c6f20d1d55d507c03954cdf"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/fixed_image_retrieval/result.json",
+      "sha256": "e91cfcdda7f748ffddbf883f0ef92e620f1f07c233d42026108a72a974777ece"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/input_audits.json",
+      "sha256": "d2b6168a14d1a684907766befc3b1c2fa4a73d6a5fdaf89aa691e8cc6d6f81ea"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/molecular_native_retrieval/all_F_unshrunk_checkpoint_progress.jsonl",
+      "sha256": "d50da83a104271524896a8cb9825e0f35550bb67b7c5fc4a414fe753e5ca6acc"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/molecular_native_retrieval/all_F_unshrunk_history.json",
+      "sha256": "f30dcc6ba0da5271bf3167cb5f3709bd6edc39ae1206847c91d6987358deb2ab"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/molecular_native_retrieval/all_F_unshrunk_model.npz",
+      "sha256": "a6d6f0903b8dbc30371b5422cefe29417d2540104e05d3052168e3f48dce74e5"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/molecular_native_retrieval/crossfit_partial.npz",
+      "sha256": "602ba0ad142927458faef09737cfec64d3d943f720d63460d5c827015458100e"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/molecular_native_retrieval/crossfit.npz",
+      "sha256": "cc99a12fbe7ad503df8132f776a3f6b6eabf9b9f7b8f606ec7115930068eae10"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/molecular_native_retrieval/fold_0_checkpoint_progress.jsonl",
+      "sha256": "a87bf490008afd0b645215c09601c841127469b28749491ebb0e27fc86762f17"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/molecular_native_retrieval/fold_0_history.json",
+      "sha256": "a3bb2a1f8fcccc103d089c87537c807c4d82d7223b0b5bc376d4c40d67fb5d6e"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/molecular_native_retrieval/fold_0_model.npz",
+      "sha256": "682e879539b8b6a14fa5f3c4420698dae6ab18ad2fcc01e17b87ae9b67f1e46a"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/molecular_native_retrieval/fold_1_checkpoint_progress.jsonl",
+      "sha256": "2002874a57b7457103ac26bd4c6b81f18f1d06bf9c7c2dbaa14b49964b80f4fe"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/molecular_native_retrieval/fold_1_history.json",
+      "sha256": "37351c262e1c897748f0c2f7170c1bf1b7dbe4a2c38a4d7361c3d34b3094f2d2"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/molecular_native_retrieval/fold_1_model.npz",
+      "sha256": "77308ccb542de7b48870c60c58e188a788cbdab03e28e221793f57916b20af25"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/molecular_native_retrieval/fold_2_checkpoint_progress.jsonl",
+      "sha256": "64eb74972d62abb7c0f4c6f6cbadaa2b0752b21e04bf2ed74c51db349bf0cf18"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/molecular_native_retrieval/fold_2_history.json",
+      "sha256": "d54fc7df2992b1c85d26a63edc7fd51eedf0b4fbce6988174c7b841d653ef025"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/molecular_native_retrieval/fold_2_model.npz",
+      "sha256": "4d65cb4295c36782d633a3d76d5a964166a32d424381915825abe480f062455d"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/molecular_native_retrieval/fold_3_checkpoint_progress.jsonl",
+      "sha256": "819ac4e7c0989276959047793e2be1f9800032a47c81d663dbbee01b2cd9dc32"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/molecular_native_retrieval/fold_3_history.json",
+      "sha256": "6389aaaca4bbb8cf9558098b139f5095e8efb8a82d6f6cc60b38b93cfacdc778"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/molecular_native_retrieval/fold_3_model.npz",
+      "sha256": "26253d9b8fd4e7a298b99b0bd4d8f0d7ba86f735e6b179e9426ffa175b705b5e"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/molecular_native_retrieval/model.npz",
+      "sha256": "64fd4f6d2a73a89ccb54095ee15da36885a4573dd8aa9ba7debccfc68700a8b8"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/molecular_native_retrieval/result.json",
+      "sha256": "d298c1340e87fb9760477fff570abdc55d845e405bf78fddccf1bf5e8df1d4b0"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/native_inputs.npz",
+      "sha256": "57acffac016c41bc06ed0b9ff9a318e686edc28ac2971543bb7aa6528843d9df"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/progress.json",
+      "sha256": "1e2e8c07bf9c735d9aa084fc628320560605ed836d2ebfc4c002a22b35eee750"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/progress.json.tmp",
+      "sha256": "431a71d43ceb51838f0706cd03ee9a433ef6de3879ff68c5bd512f342b587a88"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/status.json",
+      "sha256": "ba6dc5403e5b8ec1754b2d8aa581f55597266b17e31a59a5014a73365cd2b4e6"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/stderr.txt",
+      "sha256": "de0474b6faef3c1bf6de08b311f2bb1a340bb42a82e6a990f3cba078c499373d"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/worker_error.txt",
+      "sha256": "b310cc115152a0744c7baaaa614f0febd03bccb6413dd3412bb519b4810ea315"
+    },
+    {
+      "path": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/worker_failure.json",
+      "sha256": "241b689bdc5e50a862ebd5a820a5cc84a82c7c26be0b2568177cc0488fce9961"
+    }
+  ],
+  "retained_arms": [
+    "molecular_native_retrieval",
+    "fixed_image_retrieval"
+  ],
+  "original_active_wall_seconds": 82.6880000000092,
+  "original_peak_worker_rss_bytes": 178036736,
+  "direct_arm": {
+    "family": "direct",
+    "disclosure": "hidden32 two-softplus native countnetwork; gene-specific head, nonconstantmean/unboundedpositivecandidate; no referencebank and ordinary supervised full-fitting-group objective, not episodic work",
+    "config": {
+      "seed": 17,
+      "checkpoint_every": 10,
+      "hidden": 32,
+      "alpha_ridge": 0.0,
+      "learning_rate": 0.01,
+      "steps": 100,
+      "ridge": 1E-06
+    },
+    "name": "direct_native_mlp"
+  },
+  "limits": {
+    "process_sample_seconds": 0.1,
+    "wall_seconds": 217.3119999999908,
+    "rss_bytes": 2000000000,
+    "completion_adam_updates": 500,
+    "completion_fits": 5,
+    "cumulative_active_wall_seconds": 300,
+    "completion_joint_backwards": 505,
+    "threads": 1
+  },
+  "continuation_policy": "Explicit manually authorized IO-only amendment after diagnosed WinError5 atomic replace failure; not automatic scientific rescue. Original2completed retrievalarms are immutable referenced artifacts and are never rerun. Only originaldirectarm5fits repeats unchanged100step/seed17/lr.01/H32 configuration. Originalpartial directfold0 completed56Adam/57gradients is retained and disclosed as discarded computational work; optimizer state absent so exact resume is impossible. No endpoint/panel/seed/cap/model change, metric-based redesign or outcome selection. No live root reads during completion phase. All original status/log/tmp/result bytes retained.",
+  "write_repair": "Only replace PermissionError on Windows with winerror5 or32 retries at10ms intervals for atmost1second, additionally limited by whole-phase monotonicdeadline. Other or permanent errors rethrow. Original worker imported byte-identically and write hook substituted; originalcard phase view only selectsdirectarm/output/remaininglimits.",
+  "expected_work": {
+    "canonical_complete_model_fits": 15,
+    "discarded_direct_adam_updates": 56,
+    "actual_adam_updates_including_discarded": 1556,
+    "canonical_joint_backwards": 1515,
+    "attempted_model_fits": 16,
+    "discarded_direct_joint_backwards": 57,
+    "actual_completed_joint_backwards": 1572,
+    "canonical_adam_updates": 1500
+  },
+  "accounting": "Actual oldprogress.tmp fields and frozen status crosschecked beforefit andassembly. Remaining activewall is300 minus actualold82.6880000000092, approximately217.312seconds; verification/preprocessing/newfits/prediction/saving/assembly/retries charged. No extension. Assembly references arm artifact_root andresultSHA; retained bank/model/CF arrays not copied. Newmodelreceipts checked; retained allfilesSHA includes prior arrays andpartialfailure artifacts.",
+  "regression": "One Windows CreateFileW GENERIC_READ/shareREAD/no shareDELETE reader holds target80ms thenTimer releases. Same success assertion oldwriter should RED/newwriter GREEN via NATIVE_RETRIEVAL_WRITE_IMPL=old/new. Workspace work/native_retrieval_io_regression temporary files only; no science. Root runs regression before freeze; contributor does not execute.",
+  "freeze_rule": "Rootcommits exact amendmentdriver/test/card andoriginalsource identities beforeany newnumericalfit. RawGitblob mustequalworkingbytes; exactSHA checks forsource/originalartifacts. Originalfrozen card noautomaticresume remains unchanged; this separately authorized amendment supplies one explicitcompletion.",
+  "output": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run02_io_completion"
+}

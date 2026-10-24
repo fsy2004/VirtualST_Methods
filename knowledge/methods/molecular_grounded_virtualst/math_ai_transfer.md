@@ -351,3 +351,231 @@ Crossfit training evidence additionally saves frozen native targets, enabling
 independent masked raw-risk rescoring without original-input reads. Prediction
 artifacts remain target-free. These contracts are added inside the same three
 authored tests; no tests or models were executed during this repair.
+
+## 14. Cross-group native molecular-measure retrieval (2026-10-25)
+
+**Selected next construction; no execution.** Replace program-constrained
+allocation by a positive conditional expectation over the existing paired F
+native molecular profiles, with image-predicted amplitude. Learn the query and
+molecular-key maps by whole-group-excluded native prediction tasks. This changes
+the observation/readout and learning procedure, not the rank or exchange gate.
+Section13 remains a completed computational candidate with no measured utility.
+
+### Why this change, and what the reference actually supplies
+
+The retained rank-one change reduces the primary MSE only0.3414%, remains behind
+learnedPC, and mixes gains and losses across groups/genes. Root's saved-only
+`rank1_gain_scope_20261025.json` attributes the small net change algebraically to
+centered improvement partly offset by mean-bias increase; this does not identify
+its cause. A PBMC CD14 IFN ratio is one condition-averaged vector. Its pairwise
+products do not supply tissue cell-state frequencies, regulatory directionality,
+a breast-tissue reference atlas, or additional independent expression programs.
+Learning around it can help, but cannot create those missing observations.
+
+Three coherent alternatives were considered. Continuing signed exchange changes
+coupling but retains an unrelated associative reference and fixed bounded scene
+allocation. A tissue-reference positive factor model would supply genuine
+molecular states, but a suitable breast reference and capture bridge have not
+been verified here; PBMC must not silently fill that role. Select a third option:
+use the already paired native F transcript profiles themselves as the molecular
+measure and learn their image-conditional expectation across reported groups.
+This uses actual joint native gene variation, permits scene means and positive
+amplitudes to change, and avoids acquiring a new atlas before a useful operation
+exists. The current15-gene IFN panel still cannot establish comprehensive cell
+states or cell fractions. Here a reference atom is an observed assay support,
+not an inferred cell, donor, or perturbation state.
+
+### Original computation learned and changed
+
+Fresh bounded primary reading: [BLEEP original NeurIPS2023 paper](https://papers.nips.cc/paper_files/paper/2023/file/df656d6ed77b565e8dcdfbf568aead0a-Paper-Conference.pdf),
+Methods3.1–3.2 and Algorithm1, printed pp3–5; [official models.py](https://raw.githubusercontent.com/bowang-lab/BLEEP/main/models.py),
+lines7–73 and209–215 on mutable main. Its paired modality projections use a
+similarity-adjusted bidirectional contrastive loss; Algorithm1 retrieves nearby
+reference profiles and averages them. The reported preprocessing uses normalized
+expression. Code variants differ in temperature placement, so no universal
+formula is copied from the repository. The attempted inference.py URL returned
+404; no inference-code reproduction is claimed. Transfer the reference-profile
+readout, but replace contrastive alignment with the actual group-excluded raw
+native prediction loss and add a separately parameterized positive amplitude.
+Retrieval/conditional expectation is established machinery, not a novelty claim.
+
+### Complete mathematical object and lawful inputs
+
+Use the retained frozen image descriptors X, raw native count matrix Y, assay
+mask M, ordered gene/support IDs and source-reported fitting groups. Observed
+zero counts remain zero; NaNs are excluded before arithmetic. No image encoder,
+external ratio, response target or new molecular dataset is needed. Groups remain
+reported groups because global patient identities are unresolved. Spots are not
+independent donors.
+
+A support bank S contains fitting profiles (Y_j,M_j,group_j). Rows with no
+observed genes are excluded from its atoms but retain their lawful image support
+when needed elsewhere. Require each bank group to observe every requested gene;
+otherwise report an unsupported split/panel, not an invented count. Construct
+molecular key inputs T_j by centering/scaling log1p(Y_jg) on observed entries,
+using equal-group observed moments, filling missing standardized entries with
+zero and concatenating M_j. This transform is only key geometry: reference values
+and predicted outcomes always use original count units. All-zero scale uses1.
+
+For key dimension r (initial construction r=8), define
+
+    q_i = standardized(X_i) U + a;       k_j = T_j V + c,
+    s_ij = -||q_i-k_j||^2/(2r),
+    b_ijg^d = softmax_(j in S_d with M_jg=1)(s_ij),
+    v_ig^d = sum_(j in S_d observed g) b_ijg^d Y_jg,
+    v_ig = mean_(d in bank groups) v_ig^d,
+    t_i = softplus(q_i beta + b0)/log(2),     m_ig=t_i*v_ig.
+
+Each group supplies one normalized reference expectation, regardless of its spot
+count. Complete-profile banks use one common mixture for all genes; with missing
+entries, the displayed gene-specific conditional normalization is the defined
+estimator and is not falsely called one common full-profile distribution.
+Use per-gene masked log-sum-exp directly, avoiding underflow in a ratio of tiny
+probabilities. q and k are linear, unbounded coordinates; retrieval is nonlinear
+and has no imposed exp(+-2) output contrast. No query-scene normalization fixes
+its mean. Scalar t gives positive extrapolation along a retrieved profile, while
+composition stays within the appropriate group-averaged reference envelope.
+It is a predicted captured-count amplitude, not identifiable capture efficiency,
+cell number or biological total RNA. Zero-support count genes remain zero.
+
+### Group-excluded training, gradients and nested assessment
+
+For a fit on group set F, form one training episode per d in F: the query rows
+are d and its bank is F\{d}. Fit that episode's image and molecular-key scalers
+only on its bank groups. Query RNA enters only the observed native loss; it is
+never a bank atom or a query encoder input. Shared parameters theta=(U,a,V,c,
+beta,b0) minimize
+
+    L(theta) = 1/2 sum_d sum_(i,g observed in d)
+                   (m_ig^(bank F\d)-Y_ig)^2/(|F| N_d)
+               + lambda/2 (||U||^2+||a||^2+||V||^2+||c||^2+||beta||^2).
+
+N_d is the number of observed entries in query group d, matching current native
+risk. Initialize U,V independently with seeded normal scale1/sqrt(input width),
+a=c=beta=0,b0=0, so t=1. Use one finite full-episode gradient accumulation and
+Adam schedule, with the existing fixed checkpoints and no molecular-query loss,
+contrastive warm-up, teacher fitting or inner solver. Exact steps/seed/ridge are
+finite configuration fields; no efficacy-based expansion is part of the method.
+
+For native covector e_ig=w_ig(m_ig-Y_ig), let D_S be the number of bank groups.
+The score derivative contributed by bank group d is
+
+    dL/ds_ij = (t_i/D_S) sum_(g observed at j)
+                 e_ig b_ijg^d (Y_jg-v_ig^d),
+    dL/dt_i = sum_g e_ig v_ig,
+    dL/dq_i|scores = -sum_j (dL/ds_ij)(q_i-k_j)/r,
+    dL/dk_j = sum_i (dL/ds_ij)(q_i-k_j)/r.
+
+Add the amplitude path `(dL/dt_i)*sigmoid(q_i beta+b0)/log(2)` to beta,b0
+and q_i through beta. Reverse q into U,a and keys into V,c, summing shared-bank
+key gradients across queries/episodes, then add ridge once. All key-map and
+query-map derivatives are joint; freezing learned keys during the backward pass
+would optimize a different model. Chunking queries is exact because complete
+reference normalizers are retained, and parameters update after all episodes.
+
+At checkpoints compare episode predictions against their bank-only pooled gene
+means and choose the existing finite analytic convex commit alpha in[0,1],
+including alpha0, under the same actual-improvement predicate. This is episodic
+training selection, not held validation. Deployment candidate and commit are
+refitted on all groups using the same learning rule; the final inference bank
+and scalers are then built from all those fitting groups.
+
+For an outer held F group h, train theta, checkpoints and alpha on F\{h} only,
+whose own episodes use banks F\{h,d}. Predict h once with bank F\{h}; every
+ancestor, scaler and key excludes h. Save these predictions, bank-only means,
+raw targets, masks and IDs. They support the existing outer-CF transfer shrinkage
+gamma followed by one all-F refit. Its selected risk is selection risk, and the
+all-F refit is not guaranteed to transfer. With four F groups this is five model
+fits, containing4*3+4=16 distinct training episode banks, not16 separate fits.
+Never evaluate an all-F reference bank on its own atoms as a generalization score.
+
+### Deployment, state, work and strong comparison
+
+Deploy `(1-alpha_F*gamma)*mu_F + alpha_F*gamma*m(H; saved F bank)` using only H
+and fitted state. Save feature/base identity, gene IDs, scalers, theta, final
+molecular keys, original-count reference values/masks and reported-group IDs,
+mu_F, alpha/gamma and configuration. These reference values are explicit fitted
+training ancestors, not RNA from the deployed scene. Separate training evidence
+contains all histories and outer-CF arrays/targets. No query RNA, count-derived
+query size factor, optimizer or external molecular model is invoked. Row queries
+are intrinsically slice-consistent because there is no scene denominator.
+
+With Q query rows, R bank atoms and G genes, pair/reduction work is
+O(Q R (r+G)) plus encoders. Query blocks of B rows use O(BR+BG+R(r+G)) working
+memory; never materialize Q*R*G or retain every episode's autodiff tape. Manually
+accumulate/recompute block derivatives before the shared update. Stored theta has
+(F*r+r)+(2G*r+r)+(r+1) parameters; the O(RG) measured bank is additional model
+state, not free capacity. The first implementation should keep the full modest
+existing F bank, avoiding untested clustering/compression and new prototype fits.
+
+The strongest ordinary comparator must also be allowed nonconstant means and
+unbounded positive outputs: a directly trained softplus native-count network on
+the same frozen H, F labels and group weighting. The old bounded free-gene field
+alone is insufficient. A second simple comparator uses the same bank, group
+normalization, masks, amplitude/commit and episodes but fixed image-to-image
+Gaussian retrieval; it isolates learning a molecular key geometry from ordinary
+smoothing. A fixed molecular-PCA key variant distinguishes learned molecular
+geometry from merely using the reference envelope. All arms receive the same
+native information and disclose parameter, bank and full work costs; no advantage
+is attributed to extra RNA available only to the proposed arm.
+
+The plausible gain is a jointly learned, tissue-native conditional molecular
+measure with less output-wise estimation and no forced global mean, not a promised
+percentage. It loses when the15-gene bank lacks relevant variation, image and
+molecular profiles are weakly linked, unseen tissue lies outside its composition
+envelope, or four-group training learns batch/capture associations. t can amplify
+count noise; group exclusion does not identify nuisance versus biology. A direct
+head can extrapolate gene composition that the measure cannot. The narrow IFN
+panel cannot justify a cell-state mechanism even after an accuracy gain.
+
+**Next implementation:** independent `native_measure_retrieval.py` with the
+above bank boundary, manual block reverse pass, episodic fit, outer-CF wrapper
+and explicit reference-backed inference artifact. Necessary constructed questions
+are joint key/query/amplitude derivatives, excluded-bank/scaler provenance, and
+save/reload/masked-zero behavior; group them before one coherent comparison.
+No new data/resource is necessary to implement this operation. A broader tissue
+panel from protected local HER2ST counts is a separate prospective input change,
+requiring F-only panel definition and matched controls; it is not silently added
+to the old15-gene endpoint. A tissue atlas is not required or acquired here.
+
+### Section14 implementation boundary (2026-10-25; authored, not executed)
+
+`src/virtualst/native_measure_retrieval.py` implements the complete operation.
+`ReferenceBank` stores observed raw reference values/masks, transformed molecular
+inputs, source/atom/excluded-row IDs and all scalers; all-missing rows are omitted
+as atoms but remain in the bank-only image scaler population. Image moments are
+also equal-group weighted. The explicit linear maps include biases, as specified;
+no artificial positive count floor is added. `NativeMeasureRetrieval.predict`
+accepts only FixedFeatures and returns a row-selectable ScenePrediction without
+a scene normalizer. Saved reference counts are declared training ancestors;
+outer-query targets reside only in the separate evidence file.
+
+The same module implements `image_kernel`: fixed standardized image-to-image
+Gaussian distances divided by2F, using exactly the same group-normalized raw
+bank, masks, learned positive amplitude, episodic checkpoints and outer wrapper.
+It retains the same seeded U,a,beta,b0 amplitude path; molecular V,c are explicitly
+inactive and excluded from ridge. Thus it is a meaningful simple retrieval
+control, not a comparator stripped of the candidate's amplitude or reference
+information. Dynamic score distance is divided by2r. Molecular parameters number
+(F+2G)r+3r+1; image-kernel active parameters are Fr+2r+1, with the unused V,c
+retained in the shared persistence schema and separately counted.
+
+The implementation caches preprocessed episode banks (not autodiff tapes).
+Consequently total training storage additionally includes the sum of episode
+bank sizes: O(sum_e R_e G + N F) in molecular mode, and
+O(sum_e R_e(F+G)+N F) in image-kernel mode, plus parameter/optimizer and current
+block/key state. Within an episode the working block is O(BR+BG+Rr) for molecular
+mode; fixed image-kernel keys add O(RF). Pair scoring work is O(QRr) or O(QRF),
+respectively, plus O(QRG) masked expectation reductions; reverse recomputes those
+probabilities without a Q*R*G tensor. Exact pair-score counts, episode-bank counts,
+backwards, updates/checkpoints, outer forward pairs and active/stored parameters
+are recorded; pair counts are not FLOP or wall-time claims. Outer result objects
+also retain their fold fitted states for separate save/reload and provenance.
+
+Three authored constructed checks cover all six joint parameter blocks and block
+invariance; actual nested exclusion/scalers under changed held targets; and tiny
+fit/persistence/query-slicing, masked zeros, the fixed-kernel path and a stalled
+constant. No tests/models/data readers were executed by the implementer. Unknown
+utility and the need for the independent unbounded direct-native comparator are
+unchanged. Public APIs are fit_retrieval_field, fit_transfer_retrieval_field,
+NativeMeasureRetrieval.predict/save/load and save_retrieval_result.

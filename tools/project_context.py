@@ -74,11 +74,40 @@ def decision(identifier,root=ROOT,max_chars=6000):
                 remaining=max(0,remaining-len(text)); break
     return dict(decision=identifier,matches=hits,text_character_limit=max_chars)
 def context_packet(root=ROOT,refreshed=None):
-    p=project(root); present=[name for name in POINTERS if path(root,name).is_file()]
-    return dict(phase=p.get('phase'),status=p.get('status'),model=p.get('model'),current_method=p.get('current_recommendation'),next=p.get('immediate_next'),pins=[pin(name,root) for name in present],missing_pointers=[name for name in POINTERS if name not in present],decision_index=INDEX,decision_index_refreshed=refreshed,scientific_execution=False)
+    p=project(root); names=list(POINTERS)
+    current=p.get('current_recommendation') or {}
+    if not isinstance(current,dict): raise ValueError('Current recommendation must be an object')
+    for key in ('spec','manifest'):
+        name=current.get(key)
+        if name is not None:
+            if not isinstance(name,str) or not name.strip(): raise ValueError('Current method pointer must be a nonempty relative path')
+            path(root,name)  # Validate before probing or reading the active source.
+            names.append(name)
+    names=list(dict.fromkeys(names)); present=[name for name in names if path(root,name).is_file()]
+    return dict(phase=p.get('phase'),status=p.get('status'),model=p.get('model'),current_method=p.get('current_recommendation'),next=p.get('immediate_next'),pins=[pin(name,root) for name in present],missing_pointers=[name for name in names if name not in present],decision_index=INDEX,decision_index_refreshed=refreshed,scientific_execution=False)
+def component(identifier,root=ROOT,max_chars=6000):
+    if not isinstance(identifier,str) or not identifier or len(identifier)>256 or not 1<=max_chars<=100000:
+        raise ValueError('Invalid component or character bound')
+    source=project(root).get('canonical_indexes',{}).get('components','knowledge/project_components.json')
+    registry=json.loads(path(root,source).read_text(encoding='utf-8-sig'))
+    matches=[]; remaining=max_chars; total=0
+    for section in ('active','resources','source_components','area_routes'):
+        for row in registry.get(section,[]):
+            if isinstance(row,dict) and row.get('id')==identifier:
+                total+=1
+                encoded=json.dumps(row,ensure_ascii=False)
+                if len(encoded)<=remaining:
+                    matches.append(dict(source=source,section=section,row=row)); remaining-=len(encoded)
+                elif remaining:
+                    matches.append(dict(source=source,section=section,row_text=encoded[:remaining],truncated=True)); remaining=0
+    return dict(component=identifier,matches=matches,total_matches=total,
+                duplicate_id=total>1,truncated=total>len(matches) or any(m.get('truncated') for m in matches),
+                row_character_limit=max_chars,policy='Return every matching stable ID across declared sections; duplicates remain explicit.')
+
 def main():
-    parser=argparse.ArgumentParser(); parser.add_argument('--refresh-decisions',action='store_true'); parser.add_argument('--decision'); parser.add_argument('--max-chars',type=int,default=6000); args=parser.parse_args()
+    parser=argparse.ArgumentParser(); parser.add_argument('--refresh-decisions',action='store_true'); parser.add_argument('--decision'); parser.add_argument('--component'); parser.add_argument('--max-chars',type=int,default=6000); args=parser.parse_args()
+    if args.decision and args.component: parser.error('Choose --decision or --component')
     count=refresh_decisions() if args.refresh_decisions else None
-    result=decision(args.decision,max_chars=args.max_chars) if args.decision else context_packet(refreshed=count)
+    result=component(args.component,max_chars=args.max_chars) if args.component else decision(args.decision,max_chars=args.max_chars) if args.decision else context_packet(refreshed=count)
     print(json.dumps(result,ensure_ascii=False,indent=2))
 if __name__=='__main__': main()

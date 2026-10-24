@@ -61,4 +61,37 @@ class ContextTests(unittest.TestCase):
         hit=context.decision('D1',self.root)['matches'][0]
         self.assertFalse(hit['indexed_section_matches'])
         self.assertEqual(hit['stale_hash_count'],2)
+    def test_runtime_current_method_pointers_and_safe_resolution(self):
+        settings=context.project(self.root)
+        settings['current_recommendation']=dict(spec='knowledge/new-method.md',manifest='knowledge/new-method.json')
+        (self.root/'knowledge/new-method.md').write_text('active construction')
+        def save_settings():
+            (self.root/'knowledge/project.json').write_text(json.dumps(settings))
+        save_settings()
+        packet=context.context_packet(self.root)
+        self.assertEqual(next(p for p in packet['pins'] if p['path']=='knowledge/new-method.md'),
+                         context.pin('knowledge/new-method.md',self.root))
+        self.assertIn('knowledge/new-method.json',packet['missing_pointers'])
+        self.assertIn('knowledge/methods/stagewise_native_risk/METHOD.md',packet['missing_pointers'])
+        settings['current_recommendation']['spec']='knowledge/replacement.md'; save_settings()
+        packet=context.context_packet(self.root)
+        self.assertIn('knowledge/replacement.md',packet['missing_pointers'])
+        self.assertFalse(any(p['path']=='knowledge/new-method.md' for p in packet['pins']))
+        settings['current_recommendation']['spec']='../outside.md'; save_settings()
+        with self.assertRaises(ValueError): context.context_packet(self.root)
+    def test_bounded_component_lookup_reports_duplicates_and_missing(self):
+        registry=dict(active=[dict(id='mod:example',status='active')],
+                      resources=[dict(id='other',purpose='irrelevant')],
+                      source_components=[dict(id='mod:example',path='src/example.py')],
+                      area_routes=[dict(id='area:src',path='src/')])
+        (self.root/'knowledge/project_components.json').write_text(json.dumps(registry))
+        found=context.component('mod:example',self.root)
+        self.assertEqual([m['section'] for m in found['matches']],['active','source_components'])
+        self.assertTrue(found['duplicate_id'])
+        self.assertEqual(found['total_matches'],2)
+        self.assertFalse(found['truncated'])
+        self.assertEqual(context.component('missing',self.root)['matches'],[])
+        limited=context.component('mod:example',self.root,10)
+        self.assertTrue(limited['truncated'])
+        self.assertLessEqual(sum(len(m.get('row_text','')) for m in limited['matches']),10)
 if __name__=='__main__': unittest.main(verbosity=2)

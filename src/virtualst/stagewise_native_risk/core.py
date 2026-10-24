@@ -217,11 +217,11 @@ def line_candidate(y, previous, expert_predictions, mask, groups, ridge=0.):
     candidate = np.array(previous, dtype=np.float64, copy=True)
     candidate[mask] = (1 - alpha) * np.asarray(previous)[mask] + alpha * h[mask]
     risk = raw_risk(y, candidate, mask, groups)
-    tolerance = 64 * np.finfo(np.float64).eps * max(1., abs(old), abs(risk))
+    tolerance = float(64 * np.finfo(np.float64).eps * max(1., abs(old), abs(risk)))
     actual = old - risk
     return dict(A=A, B=B, alpha=alpha, old_risk=old, candidate_risk=risk,
                 predicted_delta=alpha * A - alpha * alpha * B / 2,
-                actual_delta=actual, tolerance=tolerance, admissible=actual > tolerance)
+                actual_delta=actual, tolerance=tolerance, admissible=bool(actual > tolerance))
 
 
 def select_checkpoint(trials):

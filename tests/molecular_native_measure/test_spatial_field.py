@@ -1,5 +1,6 @@
 """One tiny constructed batch for the new complete-scene allocation operation."""
 import unittest
+import json
 import numpy as np
 from virtualst.stagewise_native_risk import BaseReference, FixedFeatures, NativeBatch
 from virtualst import molecular_spatial_field as field
@@ -74,6 +75,7 @@ class SpatialFieldTests(unittest.TestCase):
             model.predict_scene(subset,scene_id='a',complete_row_ids=features.row_ids)
         batch=NativeBatch(features,np.zeros((3,2)),np.ones((3,2),bool),('group',)*3,('g0','g1'),features.row_ids)
         result=field.fit_spatial_field(batch,('a',)*3,config)
+        json.dumps(result.history,allow_nan=False)
         self.assertEqual(result.status,'STALLED_VALID')
         self.assertEqual(result.model.alpha,0.)
         np.testing.assert_array_equal(result.model.predict_scene(features,scene_id='a',complete_row_ids=features.row_ids).values,np.zeros((3,2)))

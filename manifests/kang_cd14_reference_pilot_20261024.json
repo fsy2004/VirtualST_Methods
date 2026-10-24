@@ -1,0 +1,124 @@
+{
+  "schema": "virtualst.measured_molecular_reference_pilot.v1",
+  "study_id": "KANG18_CD14_RESPONSE_DONOR_LODO_20261024",
+  "decision": "D372",
+  "registered_utc": "2026-10-24T11:51:34.119706+00:00",
+  "status": "REGISTERED_BEFORE_COUNT_INTAKE_AND_FITTING",
+  "scientific_scope": "Measured RNA-input donor response reference only; no H&E model, tissue efficacy, capture identity or final mainline decision",
+  "resource": "GSE96583:batch2",
+  "input_directory": "data/molecular_reference/geo-gse96583-batch2",
+  "source_commit": "ef414a7e7cb378f24822b2da58cb0031122f90c3",
+  "script": "tests/molecular_native_measure/run_kang_reference_pilot.py",
+  "script_sha256": "66475ee95a1d8a20d3bfdcae7b9f0398a298e153d8d43d98dbee47a37d267688",
+  "source_inputs": [
+    {
+      "file": "GSM2560248_barcodes.tsv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2560nnn/GSM2560248/suppl/GSM2560248_barcodes.tsv.gz",
+      "bytes": 52904,
+      "sha256": "d58d8d55cbe4a12757207784b3bc9227bf200c9100ca15131176e9f8159c955e",
+      "status": "COMPLETE_FULL_OFFICIAL_FILE"
+    },
+    {
+      "file": "GSM2560249_barcodes.tsv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2560nnn/GSM2560249/suppl/GSM2560249_barcodes.tsv.gz",
+      "bytes": 52366,
+      "sha256": "9bb38e080dfae81036fbcd9902c6c6254a4466aa85f70705479be3b2d6679d55",
+      "status": "COMPLETE_FULL_OFFICIAL_FILE"
+    },
+    {
+      "file": "GSE96583_batch2.genes.tsv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96583/suppl/GSE96583_batch2.genes.tsv.gz",
+      "bytes": 277054,
+      "sha256": "93aa4e9b530ef9d6411ca129b416324c5cc1cc5a01a1fa6ed4f4a845480ed3ca",
+      "status": "COMPLETE_FULL_OFFICIAL_FILE"
+    },
+    {
+      "file": "GSE96583_batch2.total.tsne.df.tsv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96583/suppl/GSE96583_batch2.total.tsne.df.tsv.gz",
+      "bytes": 756342,
+      "sha256": "1d57e72e92ca8695250e88cc0f1c3fa8c0be1175d974f8b427c58f1274dc6c09",
+      "status": "COMPLETE_FULL_OFFICIAL_FILE"
+    },
+    {
+      "file": "GSM2560248_2.1.mtx.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2560nnn/GSM2560248/suppl/GSM2560248_2.1.mtx.gz",
+      "bytes": 28545918,
+      "sha256": "32add28a0b3397d9ef3f220b7a6a55e98e60fe7b66fe48d0986d634df8ca0013",
+      "status": "COMPLETE_FULL_OFFICIAL_FILE"
+    },
+    {
+      "file": "GSM2560249_2.2.mtx.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2560nnn/GSM2560249/suppl/GSM2560249_2.2.mtx.gz",
+      "bytes": 29050932,
+      "sha256": "8aecc98a7ac4957bbc2570f87ebe8ce97332a5bcdbf557d40bd5aabfd287bdc5",
+      "status": "COMPLETE_FULL_OFFICIAL_FILE"
+    }
+  ],
+  "annotation_mapping": "data/molecular_reference/geo-gse96583-batch2/annotation_identity.json",
+  "lineage": "CD14+ Monocytes",
+  "quality": "singlet",
+  "donors": [
+    "101",
+    "1015",
+    "1016",
+    "1039",
+    "107",
+    "1244",
+    "1256",
+    "1488"
+  ],
+  "minimum_cells_each_condition": 20,
+  "panel_symbols": [
+    "ISG15",
+    "IFIT1",
+    "IFIT2",
+    "IFIT3",
+    "IFI6",
+    "MX1",
+    "MX2",
+    "OAS1",
+    "OAS2",
+    "OAS3",
+    "STAT1",
+    "IRF7",
+    "IFITM1",
+    "IFITM3",
+    "RSAD2",
+    "USP18"
+  ],
+  "panel_rule": "Unique stable gene mapping from headerless official TSV; F-control-positive per fold;>=8 eligible, never held-out outcome gene selection",
+  "normalization": "One equal-F-donor control-derived panel scale shared unchanged with all conditions and held donor; held scores undo factor to original mean UMI per selected cell",
+  "folds": "8 leave-one-donor-out; cells estimate donor-condition means and are not extra independent donors",
+  "comparators": [
+    "training_mean",
+    "mean_delta",
+    "identity",
+    "diagonal_ridge",
+    "full_ridge"
+  ],
+  "ridge": {
+    "lambda_value": 1,
+    "objective": "||Y_centered-ZB||_F^2/(2*nF)+lambda*||B||_F^2/2",
+    "solve_penalty": "nF*lambda",
+    "input_center_scale": "F donor controls only; constant std1",
+    "target_center": "F stimulated means only"
+  },
+  "primary_score": "Equal-donor average of observed-panel raw mean-UMI MSE; report each donor and every control",
+  "output": "work/research_hub_20261016/molecular_native_measure/kang_reference_pilot/run01",
+  "budget": {
+    "wall_seconds": 180,
+    "rss_bytes": 2000000000,
+    "paired_H_fits": 0,
+    "neural_fits": 0,
+    "donor_folds": 8,
+    "arms_each": 5
+  },
+  "authorization_basis": "Continued public-data method research mandate and direct ongoing advancement instruction; small locally acquired full official reference; no installs/server/large alternative or paired-H run",
+  "failure_policy": "Preserve ERROR/intake/status; no gene/donor/threshold/lambda/seed rescue",
+  "fixture_evidence": {
+    "tests": 3,
+    "seconds": 4.371,
+    "exit_code": 0,
+    "log": "work/research_hub_20261016/molecular_native_measure/bank_io_tests_attempt01.txt"
+  }
+}

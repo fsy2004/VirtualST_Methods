@@ -1,0 +1,94 @@
+{
+  "schema": "virtualst.continuation.v2.lean",
+  "event": "HUB_V032_20261024_OBSERVED_AUTOMATIC_COMPACTION",
+  "parent_thread_id": "01a16bf1-fdf1-7933-920c-9f519d8719f9",
+  "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "status": "TRANSFERRED_PREDECESSOR_FROZEN",
+  "child_thread_id": "01a16d21-6cc3-74a3-adac-b2e01268b163",
+  "create_calls": 1,
+  "checkpoint": {
+    "path": "work/research_hub_20261016/hub032_compaction_checkpoint.json",
+    "bytes": 5469,
+    "sha256": "102d6955db7af8c5aef1a69ce356a2779fa35368b2ea6568eb080433f02e75a4"
+  },
+  "initial_active_pins_count": 21,
+  "requested_child_model": "gpt-6.1-sol",
+  "requested_child_effort": "ultra",
+  "source_base_commit": "1cdab64a814ec4f2163f46df520b1d2ccecb4777",
+  "historical_pinsets_copied": false,
+  "prior_receipt": "manifests/continuation_20261024_hub_v031.json",
+  "ready_path": "work/research_hub_20261016/hub032_child_readonly_READY.json",
+  "final_ack": true,
+  "child_host": "local",
+  "child_entry_directory": "C:/Users/fsy/Documents/Codex/2026-10-24/virtualst-central-hub-v033-20261024",
+  "ready": {
+    "path": "work/research_hub_20261016/hub032_child_readonly_READY.json",
+    "bytes": 5975,
+    "sha256": "4dddb0fb6964453e5421b2f8e08c77447158ce61c186664e5c0d75294f8ee9a5",
+    "all21_initial_pins_MATCH": true
+  },
+  "final_canonical_pins": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 3730,
+      "sha256": "9115a6275af4206d954a7bac87aeb5be7771e166ea21ca50ae81aa90afb31186"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 5115,
+      "sha256": "03bff18b2e46b6ffdf5b41837ec6b73cfe34e1e51b2570a30c1f714efba0870e"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 1810,
+      "sha256": "a04b90fe7001ee31ec3ca0c41e72822e8039458d29e14feb8a898b4579d8e0fa"
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "bytes": 3036,
+      "sha256": "28b153991d3edc26af1389619d038c7e022cd3c425db7a01783003ff68afd5e2"
+    },
+    {
+      "path": "DECISIONS.md",
+      "bytes": 3655,
+      "sha256": "a7179aa73e64035035bdb73500dd6a268f9a6848a59312892bb977ea6b0f3801"
+    },
+    {
+      "path": "knowledge/project.json",
+      "bytes": 3092,
+      "sha256": "dd56345631846b7adb2cb6d2e9e21ec52c9e2b7bee0d62ca50db0bd2be4c0b54"
+    },
+    {
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "bytes": 2388,
+      "sha256": "ae368c9ab6e3845d0d2a9ee4ce2f0b30d9bcebca0173a0e3f815efd60aca32cf"
+    },
+    {
+      "path": "coordination/research_hub_20261016/reanchor_cycle.json",
+      "bytes": 1090,
+      "sha256": "d440899534c014bff9c39ff6823038f52f588cd8f6abbc43d83f3fe8fb2bd385"
+    },
+    {
+      "path": "knowledge/decision_index.jsonl",
+      "bytes": 146253,
+      "sha256": "5c581516fa2079fcb1b1d0534af1c16833c8519e9b0c07278b7941a7df1f8e2e"
+    }
+  ],
+  "source_and_scientific_writers": "ALLSTOP",
+  "parent_shared_writes": "PERMANENT_ALLSTOP",
+  "root_event_count": 32,
+  "confirmed_app_creation_count": 22,
+  "next_review_root": 35,
+  "next_review_app": 25,
+  "factual_independent_verification": {
+    "METHOD": "MATCH",
+    "provenance": "6/6MATCH",
+    "prior_sync_local_HEAD_blobs": "74/74MATCH",
+    "recovery_catalogue": "MATCH",
+    "fresh_network_or_Bin_payload_audit": false
+  },
+  "final_ack_prepared_utc": "2026-10-24T17:04:31.954724+08:00",
+  "remaining": "Astra/low core and constructed tests dispatched under non-overlapping scopes; Sol/ultra independent verifier; real-data run remains unreleased",
+  "final_ack_received_utc": "2026-10-24T09:07:22.0268961Z",
+  "successor_verified_final_canonical_pins": "9/9 bytes and SHA256 MATCH before any successor edits; received FINAL_ACK actual child ID verified"
+}

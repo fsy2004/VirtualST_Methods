@@ -1,16 +1,20 @@
 {
   "schema": "virtualst.current_method.v1",
   "method_id": "stagewise_native_risk",
-  "status": "CURRENT_INTERNAL_CONSTRUCTION_ALLSTOP",
+  "status": "IMPLEMENTED_CONSTRUCTED_VERIFIED_REUSABLE_BASELINE",
   "date": "2026-10-24",
   "mainline": "USER_OWNED_NOT_SELECTED",
-  "implementation": "NOT_IMPLEMENTED",
+  "implementation": {
+    "source": "src/virtualst/stagewise_native_risk",
+    "commit": "e6f787ad193dab28d89f41cfdbdcc2624ac0905b",
+    "record": "knowledge/methods/stagewise_native_risk/implementation.json"
+  },
   "scientific_gain": "UNKNOWN",
   "scientific_card": "NONE",
   "report": {
     "path": "knowledge/methods/stagewise_native_risk/METHOD.md",
-    "bytes": 15934,
-    "sha256": "39441a7caf3c4436862ddb933f34036c047706cc663e9df14cf5c3bf7c89211c"
+    "bytes": 16109,
+    "sha256": "d69a5af0de3f925b73fc1575a53dfe31efbb5161dcec7180ee696242bbf01e95"
   },
   "estimand": "H-only conditional expected observed captured native counts",
   "initial_architecture": "fixed frozen prefix and fixed context; positive small nonlinear experts",
@@ -86,7 +90,8 @@
     "lowest Q checkpoint selection",
     "unspecified trainable global context gradient"
   ],
-  "execution": {
+  "next": "D366 molecular-foundation and math/AI algorithm construction; this package remains a reusable fixed-descriptor baseline. No real utility or causal response claim.",
+  "initial_math_record_execution": {
     "model": 0,
     "tests": 0,
     "payload": 0,
@@ -94,6 +99,5 @@
     "source": 0,
     "Git": 0,
     "server": 0
-  },
-  "next": "Implement smallest complete fixed-context finite algorithm under root scope, then concentrated comparison after maturation; no per-version real run"
+  }
 }

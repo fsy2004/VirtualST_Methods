@@ -1,0 +1,38 @@
+{
+  "schema": "virtualst.stagewise_implementation.v1",
+  "decision": "D365",
+  "date": "2026-10-24",
+  "status": "CONSTRUCTED_SOFTWARE_VERIFIED",
+  "source": "src/virtualst/stagewise_native_risk",
+  "source_commit": "e6f787ad193dab28d89f41cfdbdcc2624ac0905b",
+  "source_pinset": "work/research_hub_20261016/stagewise_native_risk/source_pinset_e6f787a.json",
+  "scope": "Fixed frozen descriptors/context to native observed counts; no real image extraction adapter or joint scientific control implemented",
+  "tests": {
+    "final_count": 14,
+    "seconds": 1.437,
+    "exit_code": 0,
+    "stdout": "work/research_hub_20261016/stagewise_native_risk/constructed_batch/test_attempt02.txt",
+    "earlier_attempt": "work/research_hub_20261016/stagewise_native_risk/constructed_batch/attempt01.json"
+  },
+  "independent": {
+    "report": "work/research_hub_20261016/stagewise_native_risk/independent_verification.json",
+    "sha256": "89af33799ca34d5153ef18c1ae01eafb884185b2c73a5763a94d7d8c721cc726",
+    "status": "PASS_CONSTRUCTED_SOFTWARE_SCOPE_NO_REMAINING_BLOCKER",
+    "saved_npz": 16,
+    "saved_jsonl": 8,
+    "events": 67,
+    "verifier_fits": 0
+  },
+  "repairs": [
+    "prediction-changing epsilon in state identity",
+    "preserve terminal receipt and last persisted state on save failure",
+    "fold coverage and full validation/export costs",
+    "preflight failure input identity",
+    "final-work deadline status and attempted/returned accounting"
+  ],
+  "retention": "Git source history; one exact initial uncommitted tested snapshot; tiny constructed artifacts retained; no deletion or weight/source-tree copies",
+  "scientific_gain": "UNKNOWN",
+  "real_scientific_runs": 0,
+  "server": "OFFLINE",
+  "next": "Reusable finite-learning baseline; D366 prioritizes molecular-foundation and math/AI algorithm construction, then small fast decisive checks"
+}

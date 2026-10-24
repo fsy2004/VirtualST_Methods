@@ -137,3 +137,8 @@ D328 / 2026-10-23T09:31:11.660021+00:00: direct user requests another plan/innov
 ## D363 / 2026-10-24 / Lean project and scientific reset
 
 Direct user requires whole-project organization, Recycle Bin cleanup, lean future artifacts, renewed innovation/failure reasoning and an updated plan. Scientific thinking/code uses gpt-6-astra/low (minimum available effort); verification/root coordination uses6.1-sol/ultra. Current PLAN14.0 and docs/PROJECT_RETENTION.md supersede repeated history/checkpoint/source-copy workflows. Preserve negatives/source identity through Git and indexed recovery; retrieve history as needed. Never empty Bin, restart old queues or infer a compaction/chat event. Final mainline/material resources remain user-owned.
+
+
+## D366 / 2026-10-24 / Constructive molecular and math-AI iteration
+
+Direct user reiterates: prior use of an idea never excludes our useful improvement; one failed finite implementation does not establish that a direction is wrong. Prioritize extensive algorithm brainstorming and internal iteration, learning transferable mathematics/AI at multiple stages. Prefer a concrete molecular-foundation operation that can add a useful dimension or paradigm to VirtualST, analogous to molecular virtual-perturbation methods. Complete and improve viable mechanisms; use small, fast, decisive checks of the current hypothesis. Defer broad generic guard/check/evidence expansion until a meaningful positive signal warrants larger validation. This changes effort priority, not the obligation to report actual results honestly. Existing model routing remains Astra/low for scientific thinking/code and Sol/ultra for verification. Final mainline/material resources remain user-owned.

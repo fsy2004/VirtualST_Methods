@@ -1,6 +1,6 @@
 # Stagewise native-risk learning
 
-CURRENT construction, 2026-10-24; internal mathematical frontier, not implemented or empirically selected. Final scientific mainline is user-owned. No scientific card/run is released. This file incorporates the reset and constructive review; their original records remain unchanged. Requested Astra/low routing is configuration, not runtime attestation.
+CURRENT construction, 2026-10-24; D365 fixed-descriptor implementation and 14 constructed contracts verified at e6f787a; real utility remains unknown. See implementation.json. This is a reusable baseline under the D366 molecular-method frontier, not a selected scientific mainline. Final scientific mainline is user-owned. No scientific card/run is released. This file incorporates the reset and constructive review; their original records remain unchanged. Requested Astra/low routing is configuration, not runtime attestation.
 
 ## Purpose and lawful target
 

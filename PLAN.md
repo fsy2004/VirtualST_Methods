@@ -1,35 +1,33 @@
 # VirtualST research plan
 
-Version14.0 / D363 / user-directed project reset,2026-10-24. One repository and H&E-to-native expression goal retained. Old queues STOPPED. Scientific thinking/code: **gpt-6-astra/low**; verification/root coordination:6.1-sol/ultra. No fallback or runtime attestation.
+Version14.2 / D365-D366 /2026-10-24. One repo and H&E-to-native-expression goal. Scientific thinking/code: Astra/low; coordination/verification:6.1-sol/ultra. No fallback/runtime attestation.
 
 ## L0 — Useful outcome
 
-Predict expected observed captured expression on declared native supports from lawful H&E/geometry and fitted state. Seek a substantial accuracy, data-efficiency, transfer or total-cost improvement. Improving known methods counts. Final scientific mainline/material resources remain user-owned. Keep assay units, fit boundaries and patient/source inference explicit; no absolute-molecule, fine-cell, causal or journal-grade claim.
+Build a substantial useful VirtualST improvement from lawful H&E/geometry: accuracy, data efficiency, transfer, total cost or a valuable molecular capability. Existing ideas remain eligible foundations. Final mainline/material resources are user-owned.
 
-## L1 — Evidence and course correction
+## L1 — Learn and construct
 
-The [failure map](knowledge/research_hub_20261016/project_reset_20261024/failure_reassessment_v001.md) controls this reset. D230's +45.14% relative screen is comparator-dependent; old BP absolute MSE was lower. Fusion/PSD/patient-meta had negative finite primary results. A7200s comparison was unscored throughput failure. D353 dynamic -20.0871% and fixed-wide +17.2120% are retained; the latter is positive evidence below strict>20%. The95.9593% gene-mean residual component is algebraic, not a capture diagnosis. Tiny projection contracts do not establish real usefulness. The latest fake wrapper fit exhausted backtracking; missing trial receipts leave its numerical cause unknown.
+The current failure map remains knowledge/research_hub_20261016/project_reset_20261024/failure_reassessment_v001.md. Finite negative results, incomplete resource runs and missing diagnostics keep their actual meanings. D353 dynamic -20.0871% and fixed-wide +17.2120% remain unchanged. One failed implementation does not reject a direction; prior art does not exclude substantial improvement. Eight cases are adaptive, one source/four reported groups; donor/pretraining/clinical F-H remain unresolved.
 
-Replace the repair/version-to-real-screen cycle with complete internal mechanism construction, meaningful losing cases and then one grouped prospective discriminator. Eight existing cases remain adaptive; one source/four reported groups do not establish donor independence. Old endpoints, exclusions, budgets and negatives stay unchanged. The >20% minimum/~30% intended gain is a historical project target; any future endpoint/comparator/cost criterion must be prospective.
+D366 prioritizes repeated algorithm construction from original mathematics/AI and molecular foundations. Seek a new useful dimension like molecular virtual perturbation, with an actual changed training/inference operation. Complete and repair promising mechanisms before assessment. Use small, fast, decisive checks; broaden validation after a meaningful positive signal. Avoid general boundary/check expansion as a substitute for innovation.
 
-## L2 — Current internal construction
+## L2 — Current frontier and reusable baseline
 
-Build the [stagewise native-risk learner](knowledge/methods/stagewise_native_risk/METHOD.md) after Astra/low construction and constructive review. Freeze accepted predictions; train one residual-directed positive expert with fixed context; evaluate complete checkpoints; select the best actual raw-risk convex-mixture update. Coefficient: `clip(A/(B+lambda),0,1)` with an unchanged option. Valid zero progress yields a stalled prefix; errors/deadlines retain distinct status and diagnostics. The first slice excludes differentiated finite heads and coupled updates of every expert.
+D365 stagewise_native_risk is implemented at the frozen-descriptor layer, commit e6f787a. Four selection trajectories plus all-F refit, raw-mixture checkpoint commits, fold-local preprocessing, compact artifacts and failure statuses are constructed-verified:14tests and independent saved-state inspection. knowledge/methods/stagewise_native_risk/implementation.json records scope. Real utility remains UNKNOWN; image extraction/joint controls remain external. Reuse it without repeating unchanged checks.
 
-It uses a frozen image prefix/context and small nonlinear experts; no raw-pixel adaptation claim. Group-local baseline/panel/scalers, prefix padding, all-F refit and compact base-reference-plus-delta state are integral. F4 means four selection trajectories plus one refit; all costs count. Training-risk nonincrease is not a generalization theorem. Stagewise, matched joint-expert and strong fixed-wide/direct controls need matched information/capacity and honest total budgets.
+D366 current candidate: H-conditioned nonnegative molecular-state measure, with a basal/response dictionary operation producing native expression and additional response/new-gene queries. Astra/low owns its complete equations, molecular source transfer, internal alternatives/repairs, lean learning operation and one useful small discriminator. Detailed construction: knowledge/methods/molecular_grounded_virtualst/. No final scientific selection or causal utility claim follows from this candidate.
 
-Functional boosting is credited. Useful gain and novelty are unestablished. Conditional count teaching already exists in B06 and remains optional later initialization; it is excluded from this active slice.
+## L3 — Immediate work
 
-## L3 — Executable order
+1. DONE D363 reset/Recycle Bin recovery and failure map; old resource/backtracking queues stay stopped.
+2. DONE D365 minimal stagewise learner and14-test constructed batch/independent review. Retain one earlier tested snapshot plus Git source; no vNN clones.
+3. IN PROGRESS: two Astra/low scopes learn original molecular and math/AI mechanisms, internally revise complete constructions, and implement one lean positive operation. Root maintains plan/index/Git.
+4. Run one small decisive constructed discriminator after source freeze, with a meaningful simple comparator and losing regime. Record actual positives/failures; repair the responsible operation when warranted. Do not add broad check matrices before a useful signal.
+5. When a mature mechanism and useful signal exist, prepare a fair finite real comparison and needed resources. Preserve old endpoints/data-use history. Broad validation follows evidence; final mainline/material resources remain human decisions.
 
-1. Finish file reset: verify duplicates, send reviewed copies to Recycle Bin, retain unique bytes and path maps, compress inventory and shorten entries without erasing history. Do not empty Bin.
-2. Close the failure/innovation ledger and record the current mechanism and open hypotheses. No old resource card/repair queue resumes.
-3. Next Astra/low implementation: smallest complete fixed-context baseline/expert, masked raw/Q reducers, scalar checkpoint selector, grouped finite driver, compact artifact and failure receipt. Reuse necessary data/ID interfaces only. Preserve source versions in Git, not full workflow clones per exception.
-4. One construction batch settles line arithmetic, missing/zero entries, immutable accepted state, checkpoint selection, valid stall/error, fold-local provenance/padding, matched initialization and H-only roundtrip. Include legitimate no-progress cases; do not force generic success. Capture failed trials/last accepted small state.
-5. After maturity and feasibility, freeze one fair finite real discriminator. Separate learning/representation, selection cost and observation variation; report all cases/controls/costs. New independent confirmation and material direction/resources remain user-owned.
+## Resources and continuity
 
-## Boundaries
+Server OFFLINE. No install/large download/server task is released. Lean local construction and necessary tiny checks are authorized; no old real-data card resumes. Protect raw data/weights/licenses/predictions/truth/negative evidence. Deletion uses Recycle Bin only; never empty it.
 
-This reset releases no scientific run, download/install, server task or final direction. Server OFFLINE. Revise hypotheses only to the extent saved evidence supports. Inadequate useful increment returns to mechanism work; no threshold/seed/cap rescue.
-
-Historical PLAN13.70/D001-D362 remain exact in `archive/project_reset_20261024/records_before_reset/`. Root31/app21, cadence review30/20, next35/25 unchanged; D363 is user-triggered, not a compaction/chat event.
+Root32/app22; last cadence review30/20,next35/25. D366 is direct user steering, not an observed compaction/chat creation. The same sole repo, current plan and registered writer scopes continue.

@@ -13,3 +13,24 @@ Replace repeated history headers, copied workflows, repeated pinsets/foundation 
 Only verified duplicates/rebuildable test material go to Recycle Bin, with recovery first and no Bin emptying. Maintenance receipts give actual counts. Inventory is a lower bound with23 errors. Pre-reset records/path maps are preserved once. Next work follows PLAN14.0 and knowledge/methods/stagewise_native_risk/METHOD.md; no model/server/install/download/public/final-mainline decision is automatic.
 
 Completion:16,882 verified duplicate derived payloads/13,010,815,312B sent to Recycle Bin; all Bin metadata/payloads verified,4,286 unique payloads/4,290,206,960B retained. Full historical13record hashes and14groups796source occurrences plus19failure authorities remain MATCH. A real archived-member locate/restore roundtrip passed. No new scientific run or mainline selection.
+
+
+## D364 / 2026-10-24 / Observed V032 compaction and authorized continuation
+
+The runtime supplied an actual automatic-compaction summary in V032. The user then requested continued advancement. Under the existing continuity contract this event creates exactly one V033 successor, with the same sole repository and PLAN14.0. This is distinct from D363, which was not an event. Current workers and scientific/maintenance processes are stopped. Read-only child restoration precedes final actual-ID ownership ACK.
+
+Next work is the Astra/low smallest complete stagewise native-risk implementation, followed by one meaningful constructed batch and independent Sol/ultra verification. Old wrapper repair queues stay cancelled. No scientific real-data run, server, download/install or final-mainline decision is released. Preserve lean records and Recycle Bin-only cleanup.
+
+Actual V033 created once: 01a16d21-6cc3-74a3-adac-b2e01268b163. Read-only READY verified checkpoint and21critical pins, correct source baseline and restricted write scope. Parent V032 permanently stops shared writes after final actual-ID ACK. Root32/app22,next35/25; old method/literature roles unchanged/frozen. Factual verification separately matched METHOD/sixprovenance/catalogue and74localHEADblobs; no new network/Bin-payload audit. No scientific direction/endpoint/card changed. Successor owns current implementation and pending administrative private sync.
+
+## D365 / 2026-10-24 / Fixed-descriptor stagewise learner implemented
+
+Astra/low implemented the current fixed-descriptor positive baseline/expert, native raw/Q learning, analytic mixture checkpoint commits, F4 plus all-F selection/refit, compact state and failure diagnostics. Source/test commit e6f787ad193dab28d89f41cfdbdcc2624ac0905b. Final14 constructed tests passed in1.437s; initial12-test pass is preserved with its exact single uncommitted snapshot. Independent Sol/ultra source/raw-blob,16saved NPZ,8JSONL/67events and H-only prediction inspection passed without fitting. Report and limits: knowledge/methods/stagewise_native_risk/implementation.json.
+
+Concrete review repairs addressed epsilon identity, saved-state/receipt failures, complete validation/export costs, preflight boundary identity and final-work deadline status. No further generic checks are needed for this unchanged version. No real image adapter/joint scientific control or efficacy result is established. Preserve it as a reusable finite-learning baseline; no permanent deletion, installs, downloads, server use or real scientific run occurred.
+
+## D366 / 2026-10-24 / User prioritizes molecular-foundation and math-AI algorithms
+
+The user explicitly reiterates that prior art is a foundation for improvement and one failed implementation does not reject the direction. Seek improved mathematical/AI ideas across stages and preferably a molecular-foundation VirtualST capability/paradigm, analogous to molecular virtual-perturbation methods. Main effort goes into brainstorming and internal algorithm iterations. Use small, fast and decisive hypothesis checks; expand general rigor/evidence after a useful positive signal. Preserve truthful distinctions between a construction, finite failure and scientific utility.
+
+Two scoped Astra/low tasks now develop complete molecular and math-AI operations and original-source learning. Current constructive lead is an H-predicted nonnegative molecular-state measure with basal/response dictionary queries; it is an internal candidate, not a selected mainline or causal result. Ordinary lean local implementation and a single targeted constructed discriminator proceed under continuing authority; no new blanket approval stage, copied workflows or broad check suite. Previous source/results and negative outcomes remain available. Root32/app22,next35/25 unchanged; this direct steering is not a compaction/chat event.

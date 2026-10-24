@@ -1,12 +1,12 @@
 {
   "schema": "virtualst.project_components.v1",
   "date": "2026-10-24",
-  "authority": "D363",
+  "authority": "D365 implementation and D366 direct-user priority",
   "active": [
     {
       "id": "method:stagewise_native_risk",
       "path": "knowledge/methods/stagewise_native_risk",
-      "status": "ACTIVE_INTERNAL_CONSTRUCTION_NOT_IMPLEMENTED",
+      "status": "IMPLEMENTED_CONSTRUCTED_VERIFIED_BASELINE",
       "purpose": "Finite residual-directed positive experts with analytic native-risk convex-mixture commits",
       "inputs": [
         "lawful H&E/native geometry",
@@ -17,11 +17,13 @@
         "compact base reference/deltas/status/receipt"
       ],
       "dependencies": [
-        "protected shared encoder/data contracts only, exact implementation seam pending"
+        "Identified immutable FixedFeatures from external frozen image/context extractor; real image adapter not wired"
       ],
       "spec": "knowledge/methods/stagewise_native_risk/METHOD.md",
       "manifest": "knowledge/methods/stagewise_native_risk/method.json",
-      "scientific_gain": "UNKNOWN"
+      "scientific_gain": "UNKNOWN",
+      "implementation": "knowledge/methods/stagewise_native_risk/implementation.json",
+      "source": "src/virtualst/stagewise_native_risk"
     }
   ],
   "resources": [

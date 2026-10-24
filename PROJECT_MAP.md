@@ -6,7 +6,7 @@
 |---|---|---|
 | `USER_RESEARCH_PROMPT.md`, `protocols/RESEARCH_PRINCIPLES_20261014.md` | Full mandate and direct-user principles | Authority |
 | `PLAN.md`, `STATE.md`, `HANDOFF_N3.md` | One plan, actual state and continuation | Active, compact |
-| `knowledge/methods/stagewise_native_risk/METHOD.md` | Complete finite learner and implementation frontier | Internal, unimplemented |
+| `knowledge/methods/stagewise_native_risk/METHOD.md` | Complete finite learner and implementation frontier | Fixed-descriptor baseline,14 constructed tests |
 | `knowledge/research_hub_20261016/project_reset_20261024/failure_reassessment_v001.md` | Nine-lineage evidence; causes versus hypotheses | Current reassessment |
 | `src/`, `tests/` | Earlier implementations/contracts | Frozen references unless selected in PLAN; versions in Git |
 | `knowledge/project_components.json` | Module IDs, source/intake pointers and dependencies | Navigation, not efficacy evidence |

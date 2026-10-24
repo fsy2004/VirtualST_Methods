@@ -362,3 +362,191 @@ def fit_observable_bridge(features, targets, mask, groups, gene_ids, full_bank, 
     result = FitResult(assemble_bridge(direct_model, measure.model, full_bank, reference_weights), measure.history)
     result.direct_history = direct_history
     return result
+
+
+@dataclass(frozen=True)
+class RecoverableOperator:
+    """Reference-mixture conditional scenario at supplied basal values, not E[Yp|H]."""
+    params: tuple
+    mean: np.ndarray
+    scale: np.ndarray
+    projection: np.ndarray
+    query_ids: tuple
+    gene_ids: tuple
+    observed_gene_ids: tuple
+    basal_query: str
+    source_id: str
+    config: Config
+
+    def __post_init__(self):
+        object.__setattr__(self, 'params', tuple(frozen(p) for p in self.params))
+        for name in ('mean', 'scale', 'projection'):
+            object.__setattr__(self, name, frozen(getattr(self, name)))
+
+    def predict_raw(self, basal, query='basal'):
+        basal = np.asarray(basal, dtype=float)
+        if basal.ndim != 2 or basal.shape[1] != len(self.observed_gene_ids) or not np.isfinite(basal).all():
+            raise ValueError('operator basal matrix/order')
+        u, a, v, b = self.params
+        residual = (np.tanh((basal - self.mean) / self.scale @ u + a) @ v + b)
+        residual = residual.reshape(len(basal), len(self.query_ids), len(self.gene_ids))
+        qi = self.query_ids.index(query)
+        result = basal @ self.projection[qi] + residual[:, qi]
+        if query == self.basal_query:
+            for j, gene in enumerate(self.observed_gene_ids):
+                result[:, self.gene_ids.index(gene)] = basal[:, j]
+        return result
+
+    def predict(self, basal, query='basal', gene_ids=None):
+        pred = np.maximum(self.predict_raw(basal, query), 0.)
+        if gene_ids is None:
+            return pred
+        out = np.full((len(pred), len(gene_ids)), np.nan)
+        for j, gene in enumerate(gene_ids):
+            if gene in self.gene_ids:
+                out[:, j] = pred[:, self.gene_ids.index(gene)]
+        return out
+
+    def save(self, path):
+        meta = dict(query_ids=self.query_ids, gene_ids=self.gene_ids, observed_gene_ids=self.observed_gene_ids,
+                    basal_query=self.basal_query, source_id=self.source_id, config=asdict(self.config))
+        path = Path(path)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with path.open('wb') as handle:
+            np.savez_compressed(handle, **{f'p{i}': p for i, p in enumerate(self.params)},
+                                mean=self.mean, scale=self.scale, projection=self.projection,
+                                metadata=np.array(json.dumps(meta)))
+
+    @classmethod
+    def load(cls, path):
+        with np.load(path, allow_pickle=False) as data:
+            meta = json.loads(str(data['metadata']))
+            return cls(tuple(data[f'p{i}'] for i in range(4)), data['mean'], data['scale'], data['projection'],
+                       tuple(meta['query_ids']), tuple(meta['gene_ids']), tuple(meta['observed_gene_ids']),
+                       meta['basal_query'], meta['source_id'], Config(**meta['config']))
+
+
+@dataclass
+class OperatorFit:
+    operator: RecoverableOperator
+    history: list
+
+
+def fit_recoverable_operator(bank, reference_amplitudes, reference_weights, observed_gene_ids, config=Config()):
+    """Fit response codes from basal mixtures, using reference molecular outcomes.
+
+    The caller supplies mixture masses and their sampling weights explicitly.
+    No H rows or held molecular observations enter this reference fit.
+    """
+    amplitudes = np.asarray(reference_amplitudes, dtype=float)
+    weights = np.asarray(reference_weights, dtype=float)
+    if (amplitudes.ndim != 2 or amplitudes.shape[1] != len(bank.state_ids)
+            or not np.isfinite(amplitudes).all() or (amplitudes < 0).any()
+            or weights.shape != (len(amplitudes),) or not np.isfinite(weights).all() or (weights <= 0).any()):
+        raise ValueError('explicit nonnegative mixtures and positive sampling weights required')
+    weights = weights / weights.sum()
+    indices = [bank.gene_ids.index(g) for g in observed_gene_ids]
+    qi = bank.query_ids.index(bank.basal_query)
+    basal = amplitudes @ bank.values[qi][:, indices]
+    targets = np.einsum('mk,pkj->mpj', amplitudes, bank.values)
+    inverse = np.linalg.pinv(np.sqrt(weights[:, None]) * basal, rcond=1e-10)
+    projection = np.stack([inverse @ (np.sqrt(weights[:, None]) * targets[:, p]) for p in range(len(bank.query_ids))])
+    projection[qi][:, indices] = np.eye(len(indices))
+    residual_targets = (targets - np.einsum('mg,pgj->mpj', basal, projection)).reshape(len(basal), -1)
+    fixed = np.array([qi * len(bank.gene_ids) + j for j in indices])
+    residual_targets[:, fixed] = 0.
+    mean = weights @ basal
+    scale = np.sqrt(weights @ ((basal - mean) ** 2))
+    scale = np.where(scale > 0, scale, 1.)
+    x = (basal - mean) / scale
+    rng = np.random.default_rng(config.seed)
+    params = (rng.normal(0, 1 / np.sqrt(x.shape[1]), (x.shape[1], config.hidden)), np.zeros(config.hidden),
+              np.zeros((config.hidden, residual_targets.shape[1])), np.zeros(residual_targets.shape[1]))
+    first, second = [np.zeros_like(p) for p in params], [np.zeros_like(p) for p in params]
+    history, best, best_loss = [], None, float('inf')
+    for step in range(config.steps + 1):
+        u, a, v, b = params
+        hidden = np.tanh(x @ u + a)
+        pred = hidden @ v + b
+        pred[:, fixed] = 0.
+        error = pred - residual_targets
+        raw = float(np.sum(weights[:, None] * error * error) / (2 * error.shape[1]))
+        cov = weights[:, None] * error / error.shape[1]
+        cov[:, fixed] = 0.
+        dh = (cov @ v.T) * (1 - hidden * hidden)
+        grads = (x.T @ dh, dh.sum(0), hidden.T @ cov, cov.sum(0))
+        grads = tuple(g + config.ridge * p for g, p in zip(grads, params))
+        if not np.isfinite(raw) or any(not np.isfinite(g).all() for g in grads):
+            raise FloatingPointError('nonfinite recoverable operator fit')
+        if step % 10 == 0 or step == config.steps:
+            history.append(dict(step=step, raw_risk=raw, gradient_norm=float(np.sqrt(sum(np.sum(g*g) for g in grads)))))
+            if raw < best_loss:
+                best_loss, best = raw, tuple(frozen(p) for p in params)
+        if step == config.steps:
+            break
+        updated = []
+        for j, (p, g) in enumerate(zip(params, grads)):
+            first[j] = .9 * first[j] + .1 * g
+            second[j] = .999 * second[j] + .001 * g*g
+            updated.append(p - config.learning_rate * (first[j] / (1-.9**(step+1))) /
+                           (np.sqrt(second[j] / (1-.999**(step+1))) + 1e-8))
+        params = tuple(updated)
+    return OperatorFit(RecoverableOperator(best, mean, scale, projection, bank.query_ids, bank.gene_ids,
+                                          tuple(observed_gene_ids), bank.basal_query, bank.source_id, config), history)
+
+
+@dataclass(frozen=True)
+class RecoveredModel:
+    direct: Model
+    operator: RecoverableOperator
+
+    def predict_raw(self, features, query='basal'):
+        basal = self.direct.predict(features, gene_ids=self.operator.observed_gene_ids)
+        return self.operator.predict_raw(basal, query)
+
+    def predict(self, features, query='basal', gene_ids=None):
+        basal = self.direct.predict(features, gene_ids=self.operator.observed_gene_ids)
+        return self.operator.predict(basal, query, gene_ids)
+
+    def save(self, path):
+        path = Path(path)
+        path.mkdir(parents=True, exist_ok=True)
+        self.direct.save(path / 'direct.npz')
+        self.operator.save(path / 'operator.npz')
+
+    @classmethod
+    def load(cls, path):
+        return cls(Model.load(Path(path) / 'direct.npz'), RecoverableOperator.load(Path(path) / 'operator.npz'))
+
+
+def regulatory_response_bank(basal_profiles, regulation, decay, interventions, dt, gene_ids, state_ids,
+                             source_id='constructed-regulatory-dynamics'):
+    """Finite positive production/decay intervention trajectories, before mixing.
+
+    regulation[target,regulator]; each intervention=(production_multiplier,steps).
+    Parameters are supplied, not inferred from observational H or basal counts.
+    """
+    basal, regulation, decay = np.asarray(basal_profiles, float), np.asarray(regulation, float), np.asarray(decay, float)
+    if (basal.shape != (len(state_ids), len(gene_ids)) or regulation.shape != (len(gene_ids), len(gene_ids))
+            or decay.shape != (len(gene_ids),) or not np.isfinite(basal).all() or (basal <= 0).any()
+            or not np.isfinite(regulation).all() or not np.isfinite(decay).all() or (decay <= 0).any()
+            or not np.isfinite(dt) or dt <= 0 or dt * decay.max() > 1):
+        raise ValueError('positive finite dynamics and dt*max(decay)<=1 required')
+    production = basal * decay
+    offset = production + np.log(-np.expm1(-production)) - np.log1p(basal) @ regulation.T
+    values, queries = [basal.copy()], ['basal']
+    for name, (multiplier, steps) in interventions.items():
+        multiplier = np.asarray(multiplier, float)
+        if (name == 'basal' or multiplier.shape != decay.shape or not np.isfinite(multiplier).all()
+                or (multiplier < 0).any() or not isinstance(steps, int) or steps < 0):
+            raise ValueError('intervention multiplier/steps')
+        state = basal.copy()
+        for _ in range(steps):
+            synthesis = np.logaddexp(0., offset + np.log1p(state) @ regulation.T)
+            state = state * (1 - dt * decay) + dt * multiplier * synthesis
+        if not np.isfinite(state).all():
+            raise FloatingPointError('nonfinite regulatory trajectory')
+        values.append(state)
+        queries.append(name)
+    return MolecularBank(np.stack(values), tuple(queries), tuple(state_ids), tuple(gene_ids), source_id,
+                         'fixed-reference expression; production/decay finite time')

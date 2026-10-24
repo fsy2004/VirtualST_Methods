@@ -459,6 +459,130 @@ benchmark queue. A real-bank feasibility step would need an existing licensed
 basal reference with compatible genes/units and a separately justified response
 operator; no ready bank, weights, download or real-data execution is assumed.
 
+## Current R8-R10: recoverable scenarios and a molecular dynamical supplier
+
+**R8 — learn from native reference mixtures.** An oracle cluster sum is not a
+basal-recoverable code. A nonlinear code inferred from an isolated cell also need
+not commute with native aggregation. Instead supply explicit reference mass rows
+A_lj>=0 and sampling weights omega_l>0. Construct X_l=A_l B_0,G_F and
+Y_lp=A_l B_p. The molecular intervention acts on each state before these mixtures
+are formed. Mass sampling is part of the reference law: a softmax composition
+multiplied by an explicit positive total is used in the small discriminator;
+neither total nor composition is estimated from held RNA.
+
+Fit L_p by weighted least squares on these **mixture** pairs. Standardize X with
+the same omega; train a K-dimensional signed observable code
+
+    z_l=tanh(standardize(X_l) U+u),
+    g_p(X_l)=X_l L_p + [z_l V+v]_p,
+    loss=1/2 sum_l omega_l ||g(X_l)-Y_l||²/(P G)+rho||theta||²/2.
+
+The linear output starts at zero, so the unchanged weighted-linear operator is
+an evaluated initial option. The residual covector is omega_l(g-Y)/(PG), followed
+by ordinary linear and tanh derivatives as in Construction A (without softplus
+at the residual output). Finite Adam and minimum scheduled raw reference error
+select the state. Basal fitted columns are forced exactly to X, with zero
+residual derivative. The tiny prototype uses the existing Config and exposes
+`fit_recoverable_operator`, `RecoverableOperator` and `RecoveredModel`.
+
+The same frozen direct H model provides d(H). Query=max(g_p(d(H)),0), with raw
+values exposed for clipping diagnostics. This is explicitly a **reference-mixture
+scenario conditional on the supplied predicted basal profile**. Nonlinear
+g_p(E[X|H]) is generally not E[g_p(X)|H]; no tower-property or H-conditional response
+expectation claim is made. Reference mixture training fixes the per-cell/native
+aggregation mismatch, not the remaining uncertainty about X given H. The useful
+capability is a nonlinear molecular scenario operator attached to a calibrated
+native image predictor. The pure-state-trained operator and mixture-trained
+linear readout are strong, informative controls.
+
+A future expectation-target extension would infer a distribution over basal X
+from H or teach H the reference-defined observable targets on permissible fitting
+RNA, then average g over that distribution. Such supervision has its own noise
+and transport assumptions; it is not silently present here. Exact basal aliases
+with different responses remain indistinguishable to g.
+
+**R9 — replace a lookup-table interpretation with regulatory intervention
+dynamics.** Let x_s>0 be the basal molecular state, W[target,regulator] a supplied
+regulatory matrix, d>0 molecular decay rates and m_p>=0 intervention multipliers
+on gene production. Define state-specific basal production offset
+
+    b_s=softplus_inverse(d*x_s)-W log(1+x_s),
+    dx/dt=m_p*softplus(b_s+W log(1+x))-d*x,  x(0)=x_s.
+
+At m=1, x_s is exactly stationary. m_g=0 blocks production of gene g; inhibition
+and overproduction alter its multiplier. Effects propagate through W, so dose,
+elapsed time, indirect response and combinations become computable queries rather
+than unrelated dictionary labels. Euler steps
+
+    x_(t+1)=(1-dt*d)*x_t+dt*m_p*softplus(b_s+W log(1+x_t))
+
+preserve nonnegativity for dt*max(d)<=1. A sufficient contraction condition is
+max_g m_g sum_j |W_gj|/d_g<1; the prototype does not require or claim it for every
+supplied W. It runs only the declared finite steps and returns B_p[s]=x_T.
+`regulatory_response_bank` implements this operation before native mixing. These
+are regulatory-production scenarios on a fixed expression scale, not absolute
+molecule or viability predictions.
+
+W, d and intervention semantics require a legitimate molecular source. Basal
+expression alone cannot identify their dynamics. An external learning route uses
+observed perturbation/time responses with a fixed regulatory support, minimizes
+their masked response loss, and differentiates the complete finite recurrence.
+For any parameter theta, S_(t+1)=J_t S_t+partial_theta F_t, including the derivative
+of the basal-anchoring offset b_s. Here
+
+    J_t=diag(1-dt*d)+dt diag(m_p sigmoid(v_t)) W diag(1/(1+x_t)).
+
+Time-resolved perturbation supervision, not an H-only gene correlation, supplies
+that learning signal. This external dynamics fit is specified but not implemented
+or claimed executed. The current generator receives explicit constructed
+parameters; no molecular foundation weights or inferred biological GRN is faked.
+Foundation representations can constrain regulatory support or state context,
+while measured perturbations fit the actual operator.
+
+**R10 — response closure as a next complete paradigm.** Peer EDMD reading suggests
+lifting cell states to observables psi so intervention/time propagation satisfies
+psi(T_p(s)) approximately psi(s)K_p. Then native mixture expectations propagate
+linearly: E[psi(T_p(S))]=E[psi(S)]K_p, with approximation error measured on the
+reference law. Train K_p on molecular before/after pairs and learn H expectations
+of basal-recoverable psi. Composed time/dose queries would reuse operators rather
+than evaluate each reference cell. Closure, recoverability and positivity trade
+off; the current R8 scenario operator supplies a practical intermediate operation,
+not proof of a closed H-observable dynamical system. This path remains open
+alongside improved dictionary learning, with no final mainline selection.
+
+The next single check predeclares64 mixture reference rows versus64 scaled pure
+rows, two250-step K=3 operator fits, and one250-step shared direct H fit. Assess
+true-basal input separately from H-predicted basal input; preserve the same-mixture
+linear control and an exact alias losing case. The actual dynamics generator is
+available for a tiny no-fit illustration only; the first recoverability result
+must not be called an inferred-regulatory-network result. Save operator scaler,
+signed parameters, L_p, query/gene order and source/config; an H artifact includes
+that operator and its frozen direct model. No RNA enters deployment.
+
+## Reconciliation with earlier project molecular mechanisms
+
+Bounded first-level source/equation review before the recoverability run:
+
+| Existing project object | Actual earlier operation | Current difference/reuse |
+|---|---|---|
+| `molecular_circuit.py` | Normalized hidden-tree prior, state-conditioned Poisson rates, exact masked evidence/posterior messages | Reuse the distinction between H-only prior and training RNA. Current reference-mixture response regression has no tree posterior or Poisson joint count law. |
+| `molecular_field.py` | Image-conditioned molecular trees, native graph region hierarchy, separate teacher/student fitting and training-only RNA messages | Molecular teaching and image-conditioned states are already established here. Current targets are explicit reference-mixture intervention observables; the operator consumes predicted basal profiles and does not fit a patient RNA teacher. |
+| `compiled_circuit.py` | Depth/degree tensor compilation of exact tree inference with differentiable message passes | A reusable implementation foundation if a future distributional H model needs it. Current finite regulatory time steps and small response network do not use or replace tree compilation. |
+| `mean_preserving_circuit.py` | I-projected positive state rates preserve a separately fitted H-only mean; disjoint mean/dependence objectives | Protecting the mean is inherited. Current basal identity uses frozen direct outputs and zero residual fitted-gene columns; auxiliary information is response prediction rather than count dependence. |
+| `balanced_program_circuit_20261016.md` | Two-margin information projection preserves gene means and each state's expected panel total; latent variation is compositional | Current unnormalized mixtures allow variable native mass. Production interventions may alter molecular totals; no two-margin or total-cancellation claim is reused. |
+| `tissue_state_model_20261014.md` | H-conditioned monotone/skew tissue-state root, count-decoder-tied geometry and shared forward/adjoint solve; later frozen-base residual directions | CellOracle-inspired response and nonlinear state operators were already explored. Current production/decay dynamics acts on molecular reference states under explicit interventions, before mixtures; H inference uses a finite learned scenario operator, not a spatial implicit root. |
+
+Thus molecular states, teaching, mean anchoring, positive programs, network response
+and nonlinear operators are not newly invented concepts in this project. The
+current changed computation is the intervention-before-mixture molecular supplier
+plus native-mixture-trained recoverable observable code, evaluated at the frozen
+H-predicted basal profile. Its potential gain is query recoverability and
+dose/time response structure under a declared molecular law. Existing components
+remain useful alternatives and controls; this comparison neither proves novelty
+nor vetoes improving a familiar mechanism. Review scope was module contracts,
+initial public APIs and the displayed first-level equations, not every historical
+implementation, run or theorem.
+
 ## Source trace and reading limits
 
 - CPA: Lotfollahi et al., 2023, DOI 10.15252/msb.202211517.
@@ -511,6 +635,22 @@ operator; no ready bank, weights, download or real-data execution is assumed.
   section4.2 Algorithm1. Transfer: representation optimized for a downstream task;
   its elastic-net active-set differentiation and assumptions are not asserted for
   the finite quantizer/network learner here. No experimental reproduction.
+- CellOracle: Kamimoto et al.,2023, DOI10.1038/s41586-022-05688-9,
+  [primary paper](https://www.nature.com/articles/s41586-022-05688-9), indexed GRN
+  inference/signal-propagation Methods and Extended Data1 read; peer independently
+  read PMC9946838. [Official oracle_core.py](https://raw.githubusercontent.com/morris-lab/CellOracle/master/celloracle/trajectory/oracle_core.py)
+  `simulate_shift`/`__simulate_shift` lines595-788 inspected. It fits context-specific
+  regulatory coefficients using molecular inputs and propagates perturbations;
+  our positive production/decay recurrence is a proposed different dynamical
+  parameterization, not a reproduction of that algorithm.
+- RENGE: [primary paper](https://www.nature.com/articles/s42003-023-05594-4),2023,
+  main methodological description and Fig1c indexed text read: time-indexed
+  regulation-order propagation distinguishes direct/indirect effects. Only those
+  sections were read; no full derivation or implementation reproduction claimed.
+- Williams et al.,2015 EDMD, peer primary read pp1314-1316, section2.2/Eqs10-13:
+  least-squares lifted observable transition K=G^+A. Current peer trace is in
+  math_ai_transfer.md. Its molecular closure/recoverability application above is
+  our construction, not an imported biological validation result.
 
 Original source inspection is selective and not a full novelty audit. The earlier
 State entry was abstract/README-only; no unseen State Methods claim is used.

@@ -2,12 +2,12 @@
   "schema": "virtualst.molecular_construction.v1",
   "date": "2026-10-24",
   "method_id": "molecular_native_measure",
-  "status": "CONSTRUCTED_WEIGHTED_COMPRESSION_AND_BRIDGE_SIGNAL_H_LEARNING_GAP",
+  "status": "MIXTURE_RECOVERABLE_OPERATOR_AND_REGULATORY_SUPPLIER_SOURCE_READY",
   "scientific_efficacy": "UNKNOWN",
   "response_causality": "NOT_ESTABLISHED",
   "real_data_execution": false,
   "foundation_weights_loaded": false,
-  "current_operation": "Weighted joint basal/response quantization plus frozen direct native head and separately count-supervised molecular observable residual",
+  "current_operation": "Nonlinear reference-mixture response residual operator at predicted native basal profile; positive regulatory production/decay supplier before mixture",
   "equation": "h_p(H,g)=sum_k softplus(MLP_theta(H))_k B_p[k,g]",
   "basal_training": "observed-only equal-group raw native risk plus one ridge penalty; finite Adam; actual raw-risk checkpoint selection",
   "molecular_bank": "explicit positive fixed-scale B_p=E_ref[D(T_p(S))|state k]; actual foundation/operator provenance required before real use",
@@ -34,7 +34,10 @@
     "reject unjustified teacher tower identity",
     "R5 weighted iterative observable quantization",
     "R6 frozen direct native plus separately supervised molecular residual",
-    "R7 optional residual-aware state allocation"
+    "R7 optional residual-aware state allocation",
+    "R8 mixture-trained recoverable residual code",
+    "R9 molecular positive production-decay intervention supplier",
+    "R10 response-closed observable dynamical alternative"
   ],
   "alternative": "response-observable output metric for native image representation learning",
   "prototype": "src/virtualst/molecular_native_measure.py",
@@ -62,7 +65,7 @@
     ]
   },
   "interpretation": "Known-law aggregation signal; native head loses to direct; small response advantage over strong direct-plus-operator; no real molecular foundation or causal efficacy evidence",
-  "next": "Develop response dictionary through codes recoverable from basal observables, separating dictionary information loss from H-code learning; retain fixed K and frozen direct branch. Previous runs remain immutable; ordinary internal iteration continues under D366.",
+  "next": "Root commits final source then executes one tiny recoverability discriminator; no biological efficacy or old real-data queue release",
   "source_trace": "CONSTRUCTION.md#source-trace-and-reading-limits",
   "decision": "D368",
   "independent_check": {
@@ -168,5 +171,37 @@
     "sha256": "51255e4c1a1c38731dd246216373faced272dd6b92c756773de629498dc53151",
     "scope": "one saved-result arithmetic/source identity check; no fit or suite rerun",
     "status": "PASS_SAVED_ARITHMETIC_ONLY"
+  },
+  "recoverable_iteration": {
+    "revision": "R8-R10",
+    "training": "Explicit reference A, positive mixture sampling weights omega, X=A B0 and Yp=A Bp; weighted linear Lp plus K-dimensional tanh signed residual; finite Adam",
+    "estimand": "Reference-mixture conditional scenario evaluated at predicted basal d(H), not E[response|H]",
+    "basal_identity": "Same frozen direct fitted-gene predictions exactly preserved",
+    "zero_residual_initialization": "weighted linear baseline included as first evaluated checkpoint",
+    "molecular_dynamics": "dx/dt=m_p*softplus(b_s+W log1p(x))-d*x; b_s anchors basal; finite positive Euler dt*max(d)<=1",
+    "dynamics_learning": "External perturbation/time supervision and full recurrence sensitivity specified, not implemented; parameters supplied explicitly in prototype",
+    "future_paradigm": "Basal-recoverable response-closed observable dynamics via molecular intervention operators",
+    "persistence": "operator parameters/scaler/projection/query order/source/config plus frozen direct model",
+    "limitations": [
+      "Nonlinear predicted-basal plugin differs from H conditional expectation",
+      "Basal aliases remain underidentified",
+      "Reference mixture law and scale require legitimate molecular provenance",
+      "No actual molecular weights or inferred GRN used"
+    ]
+  },
+  "recoverable_discriminator": {
+    "path": "tests/molecular_native_measure/run_recoverable_discriminator.py",
+    "status": "PREDECLARED_NOT_EXECUTED",
+    "reference_mixture_rows": 64,
+    "pure_reference_rows": 64,
+    "fits": 3,
+    "steps_each": 250,
+    "operator_hidden": 3,
+    "controls": [
+      "same-mixture weighted linear",
+      "scaled pure-state operator",
+      "true-basal versus H-predicted basal input",
+      "exact alias losing regime"
+    ]
   }
 }

@@ -41,7 +41,7 @@
       "operation": "Fit a small molecular baseline-to-response regression from matched donor/lineage distributions, derive model J in declared normalized coordinates, and compare full versus diagonal sensitivity at fixed H learner; this molecular source alone cannot test H benefit.",
       "tiny_discriminating_question": "Does a full response-sensitivity metric improve held-donor IFN response reconstruction over its diagonal using an otherwise identical molecular predictor?",
       "compatibility_mismatch": "Supports measured state-dependent response scenarios. Unpaired cells require distribution/group pairing, not fictitious before-after cell pairs. Blood/IFN is a context transfer test only; H&E-to-native counts still needs separate paired tissue evidence. No causal patient-specific response claim.",
-      "existinglocalstatus": "Six official Kang files acquired exactly; metadata/barcode identity checked, count-panel parsing and molecular-reference pilot pending",
+      "existinglocalstatus": "Six officialKang filespresentprotected; fullstoredvalue/rawcount andbarcodeauditscomplete; measured donor pilot and programgeometry completed. See measured_source_use forqualified scientific outcomes.",
       "remainingneededinfo": [
         "Actual donor/celltype/quality mapping column names and barcode join checks",
         "Dataset-file checksums UNKNOWN; create local SHA256 after authorized acquisition",
@@ -170,7 +170,7 @@
     },
     "small_table_search": "Official scPerturb tree lists small effect/E-test tables, but these are distances/statistical summaries rather than gene-level control-response expression banks. No suitable separate small official profile table verified; no table payload was fetched.",
     "prohibited_work_performed": false,
-    "first_pilot_status": "Source protocol locked to CD14+Monocytes singlets,8metadata-qualified donors,16predeclared genes; no expression outcomes/model fitting read yet"
+    "first_pilot_status": "COMPLETE:8donor CD14 RNA reference fullridge negative versustrainingmean; actualHprogrammetric likewise negative. NewspatialfieldF-onlytrainingcomplete; nofieldHscore."
   },
   "initial_route_review_actions": {
     "dataset_payload_downloads": 0,
@@ -252,5 +252,14 @@
     "official_checksum": "Unavailable; local SHA256 records received byte identity only",
     "upstream_public_access": "GEO public download/use policy verified in original source record",
     "protection": "Original .gz inputs retained unchanged under ignored data/molecular_reference"
+  },
+  "actions_scope": "Route review and file acquisition only; scientific executions are recorded separately below",
+  "measured_source_use": {
+    "RNA_reference_manifest": "manifests/kang_cd14_reference_pilot_20261024.json",
+    "RNA_reference_outcome": "FULL_RIDGE_PRIMARY_NEGATIVE_VS_MEAN",
+    "program_geometry": "Stable direction essentially tied endpoint; oracleprojection, notforecast",
+    "H_development_manifest": "manifests/measured_program_h_pilot_20261024.json",
+    "H_development_outcome": "PROGRAM_METRIC_PRIMARY_NEGATIVE_VS_FMEAN_AND_IDENTITY",
+    "current_candidate_scope": "Mean-budget spatialfield math/F-onlylearning only; nofieldHutilityclaim"
   }
 }

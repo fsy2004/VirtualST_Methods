@@ -3,7 +3,7 @@
   "scope": "central_hub_lineage_project_level; worker-role recoveries remain separate",
   "direct_user_instruction_date": "2026-10-17",
   "cadence_observed_compactions": 5,
-  "observed_event_count": 30,
+  "observed_event_count": 31,
   "observed_events": [
     {
       "event": "HUB_V001_20261017_OBSERVED_AUTOMATIC_COMPACTION",
@@ -179,6 +179,12 @@
       "receipt": "manifests/continuation_20261024_hub_v030.json",
       "recorded_observed_event": true,
       "recorded_utc": "2026-10-24T01:05:13.946250+00:00"
+    },
+    {
+      "event": "HUB_V031_20261024_OBSERVED_AUTOMATIC_COMPACTION",
+      "receipt": "manifests/continuation_20261024_hub_v031.json",
+      "recorded_observed_event": true,
+      "recorded_utc": "2026-10-24T03:21:37.950171+00:00"
     }
   ],
   "current_review": "COMPLETE_D356_ROOT30_APP20",
@@ -242,7 +248,7 @@
     "cadence_confirmed_new_conversations": 5,
     "scope": "All newly created VirtualST app chats across roles after adoption",
     "count_at_adoption": 0,
-    "confirmed_creation_count": 20,
+    "confirmed_creation_count": 21,
     "last_completed_review_creation_count": 20,
     "next_due_creation_count": 25,
     "creations": [
@@ -445,6 +451,16 @@
         "created_utc": "2026-10-24T01:06:21.371850+00:00",
         "actual_tool_result_confirmed": true,
         "title": "VirtualST 项目中枢 V031：正值投影与表征学习改进"
+      },
+      {
+        "creation_number": 21,
+        "thread_id": "01a16bf1-fdf1-7933-920c-9f519d8719f9",
+        "host": "local",
+        "role": "CENTRAL_HUB_V032",
+        "event": "HUB_V031_20261024_OBSERVED_AUTOMATIC_COMPACTION",
+        "created_utc": "2026-10-24T03:26:50.461529+00:00",
+        "actual_tool_result_confirmed": true,
+        "title": "VirtualST 项目中枢 V032：有界投影验证与资源整合"
       }
     ],
     "historical_total_before_adoption": "UNKNOWN_NOT_BACKFILLED_FROM_SIDEBAR",

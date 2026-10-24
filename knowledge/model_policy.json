@@ -120,7 +120,29 @@
       "status": "PERMANENT_ALLSTOP"
     }
   ],
-  "current_dispatch": [],
+  "current_dispatch": [
+    {
+      "task": "/root/astra_projection_resource_design",
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "scope": "NEW profile code",
+      "status": "ALLSTOP_SOURCE_ONLY_UNTESTED"
+    },
+    {
+      "task": "/root/astra_fixture_identity_repair",
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "scope": "NEW supervisor code",
+      "status": "ALLSTOP_SOURCE_ONLY_UNTESTED"
+    },
+    {
+      "task": "/root/sol_resource_executor_checks",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "scope": "NEW executor review and focused test preparation",
+      "status": "PREPARATION_NO_EXECUTION"
+    }
+  ],
   "D331_completed_dispatch": [
     {
       "task": "/root/astra_image_system",
@@ -160,6 +182,75 @@
     },
     {
       "task": "/root/sol_projection_checks",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "status": "ALLSTOP"
+    }
+  ],
+  "D358_source_completed_dispatch": [
+    {
+      "task": "astra_projection_stats_v002",
+      "model": "gpt-6-astra",
+      "reasoning_effort": "low",
+      "status": "ALLSTOP"
+    },
+    {
+      "task": "astra_projection_replay_v002",
+      "model": "gpt-6-astra",
+      "reasoning_effort": "low",
+      "status": "ALLSTOP"
+    },
+    {
+      "task": "astra_projection_head_v002",
+      "model": "gpt-6-astra",
+      "reasoning_effort": "low",
+      "status": "ALLSTOP"
+    },
+    {
+      "task": "astra_projection_training_v002",
+      "model": "gpt-6-astra",
+      "reasoning_effort": "low",
+      "status": "ALLSTOP"
+    },
+    {
+      "task": "astra_projection_dictionary_v002",
+      "model": "gpt-6-astra",
+      "reasoning_effort": "low",
+      "status": "ALLSTOP"
+    },
+    {
+      "task": "astra_projection_driver_v002",
+      "model": "gpt-6-astra",
+      "reasoning_effort": "low",
+      "status": "ALLSTOP"
+    },
+    {
+      "task": "astra_projection_public_v002",
+      "model": "gpt-6-astra",
+      "reasoning_effort": "low",
+      "status": "ALLSTOP"
+    }
+  ],
+  "D359_affected_preparation_completed_dispatch": [
+    {
+      "task": "/root/sol_projection_v002_checks",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "ultra",
+      "status": "PERMANENT_ALLSTOP",
+      "affected_executions": 0
+    }
+  ],
+  "D361_completed_dispatch": [
+    {
+      "task": "/root/astra_fixture_identity_repair",
+      "scope": "fixture-only NEW3",
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "status": "ALLSTOP"
+    },
+    {
+      "task": "/root/sol_v002_saved_intake",
+      "scope": "saved failure,fixture plan/review and savedPASS intake",
       "model": "gpt-6.1-sol",
       "effort": "ultra",
       "status": "ALLSTOP"

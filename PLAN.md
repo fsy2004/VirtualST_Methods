@@ -1,8 +1,8 @@
 # VirtualST research plan
 
-Version13.66 / D358 bounded projection learning math accepted; NEW sibling v002 source. D211 whole-project reanchor retained.
+Version13.69 / D361 bounded v002 computational intake accepted; NEW full768 resource executors under review. D211 whole-project reanchor retained.
 Sole repository: C:/Users/fsy/Desktop/VirtualST_Methods.
-Current hub V031 01a16b71-99e3-7553-96ba-82a30396ef32; predecessorV030 ALLshared/index/Git/server/source/test activity STOPPED.
+Current hub V032 01a16bf1-fdf1-7933-920c-9f519d8719f9; predecessorV031 permanently ALL shared/source/test/canonical/index/Git/server writes and execution STOPPED.
 Authority: USER_RESEARCH_PROMPT.md and protocols/RESEARCH_PRINCIPLES_20261014.md.
 Chinese conversation; English project records. Construction/code gpt-6-astra/low;
 verification/root coordination gpt-6.1-sol/ultra; no fallback/runtime attestation.
@@ -55,7 +55,35 @@ Correct a concrete issue in a NEW version and charge all fitting work.
 
 ## L2 — Active D253 algorithm/paradigm rebuild
 
-### D358 current: bounded projection learning NEW source
+### D361 current: computational closure and full768 resource integration
+
+D361 / 2026-10-24T04:01:37.272038+00:00: Bounded projection v002 computational intake accepted: six DISTINCT necessary contracts = five original positive-path/version-bound PASS + one copied-fixture affected03 PASS across THREE total executions. Both earlier ERROR outcomes remain immutable. The final single-method invocation exited0 at31.828s, sampled owned RSS491343872B, 72 plan/launch/before/after/live/RAW pins MATCH; independent Sol saved-only audit PASS. Cached forward error0, named tail VJP max1.52587890625e-5, FD difference0.00220061094933 within original tolerance; cache/parameter/bank/runtime/eval guards all completed. Source8 frozen including replay4bbb6019; only NEW fixture line396 corrects str64 identity injection. Original67 RAW,69 RAW,876 original files,85 intermediate failed files and prior v00159live/RAW/8PASS retained. Original public artifacts remain bound to original hashes; no silent migration. New source intake: knowledge/research_hub_20261016/image_native_projection_v002/source_intake_v001.json. Fake8dim CPU evidence only; full768/RSS/speed/utility UNKNOWN. Next NEW full768 resource executor pair is authored SOURCE_ONLY_UNTESTED; Sol review/focused preparation pending, no resource card or real invocation. Prospective F4/G128/1129 supports/one outer transaction, total1800s/fit cutoff1200/reserve600/RSS3.5GiB/GPU4GiB/output8GiB; no held truth/score. D353 negative results and user-owned final mainline retained. Server OFFLINE. Root31/app21, D356 joint review complete, next35/25.
+
+1. Preserve all three executed versions and both failures; do not rerun the six-method suite or old real cards.
+2. Finish source review and necessary focused NEW resource-executor contracts after all authors STOP.
+3. Reconcile exact source/runtime/F-only data/panel/base-reference identities; inspect and privately sync small text.
+4. Only then freeze one prospective LOCAL resource-only card with the declared limits and follow its sole owned invocation to terminal. Retain incomplete work honestly; no caps/seed/roster rescue.
+5. Continue useful native-count method construction. Scientific utility remains unmeasured for this version; final mainline stays with the user.
+
+
+### D360 current: NEW identity fixture correction only
+
+D360 / 2026-10-24T03:43:10.033089+00:00: V032 verified final D359 manifest/10canonical/immutableREADY/soleowner; V031 permanentlyALLSTOP. ONE exact affected03_run01 CLOSED1ERROR/0FAIL at16.438s,sampledownedRSS491696128B,69before-afterMATCH. Purecache mismatch and parameter-state guard reached; later TEST altered-case-identity fixture incorrectly calls dict() on actual string SHA, raising before bank/runtime/eval checks. No production numeric fault established; replay4bbb6019 unchanged. Preserve original5PASS1ERROR/67RAW/876outputs and this69-source failedrun forever. Astra-low authors NEW exacttestcopy with only type-preserving identity perturbation plus NEWdispatcher/supervisor; Sol-ultra savedfailure audit; separate Astra-low full768 resource design-only. No new science/card/job,serverOFFLINE. Next only NEW03fixture plan/review/release afterALLSTOP,same300s/RSS3758096384/output67108864,then independentlysaved intake and inspectedprivate smalltext sync. Full768/resource/utilityUNKNOWN; finalmainlineuser-owned. root31/app21 reviewD356complete,next35/25.
+
+
+### D359 current: repaired cleanup; ONLY affected03 pending
+
+D359 / 2026-10-24T03:21:37.950171+00:00: Actual V031 automatic compaction observed after bounded projection v002 ONE six-method constructed run CLOSED exit1:5PASS/1ERROR, supervisor76.234s, sampled owned RSS935071744B, original67 before/after MATCH. Pure cached-CLS mismatch escaped ImageBank.lease, invalidated a valid source bank, and cleanup masked it. Astra-low repaired ONLY replay.py failure cleanup (4bbb6019); positive numerical primitives/order unchanged. Sol-ultra prepared NEW affected03 dispatcher/runner/plan/review:69pins, ONLY exact original03,300s/RSS3758096384B/output67108864B,new exclusive constructed_affected03_run01;0affected executions. All source/test authors ALLSTOP; no model/environment job. Freeze original67 RAW/output and acceptedv00159/8PASS; preserve D353 negative primary-20.0871046263percent/bestwide+17.2120378606percent. ONE V032 successor via manifests/continuation_20261024_hub_v031.json;READ_ONLY until immutable READY/final actual-ID ACK. Same sole repo/PLAN13.67;root31/review30/next35,app20 before child->21/review20/next25,no due review. ServerOFFLINE/no probes/connections/credentials/install/download; oldcards/PIDs permanentlyclosed; final scientific mainline user-owned. HEAD54ea0cc75758770b24eaaa5d3b40d69937691c45 private38RAW verified; v002/currentmetadata uncommitted.
+
+1. After explicit final actual-ID ACK verify final manifest/canonical pins/immutable READY/sole owner. Retain all frozen sources/results and original5PASS+1ERROR; no old suite/card/PID retry.
+2. Read accepted D358 finite-route mathematics/root intake, exact current replay.py, affected plan/review and original03. All writers are STOP. Rehash current69 and pending RAW69; snapshot is pending, not executed. Original67 executed snapshot remains immutable.
+3. Root alone issue exact six-field release for planSHA c67f7047300adda15029a398338fb589a6efaade1ce62b07ec174681a7f6b1a5; launch ONLY run_bounded_affected03_v001.py with -s -B -X utf8 (NO -S) and exclusive constructed_affected03_run01. Same300s/3.5GiB/64MiB. No affected release or invocation exists yet.
+4. Follow this one NEW affected method to terminal and independently saved-verify. If PASS report six DISTINCT contracts=5 prior unchanged-behavior PASS+1 affected PASS across two executions; never final six-method suite. Affected failure preserves outputs and receives responsible NEW correction, no tolerance/seed/cap rescue.
+5. Complete v002 source intake with exact version/reuse/work/precision/resource/public ancestry limits. Prior public artifacts stay pinned to original source; repaired hash does not silently migrate them. Reconcile canonical/index, then inspected authorized owned-private small-text sync with actual RAW-byte verification.
+6. Continue full768/image/native resource-study integration: bound actual source/hash/descriptor/head/predicate work and prepare one NEW prospective finite LOCAL resource card only after mechanism maturity. Full768,opaqueRSS,wholefit speedup and useful gain remain UNKNOWN. Native scans still cost work; tiny fake8dim checks are computational only.
+7. Sustain positive native-count projection/group-held-out morphology TRAINING. Astra-low constructs/codes;Sol-ultra verifies,root owns canonical/index/Git,no fallback/runtime attestation. Local minimum validation when feasible under existing authority; finalmainline/material resources user-owned;serverOFFLINE.
+
+### D358 historical: bounded projection learning NEW source
 
 D358 / 2026-10-24T02:17:05.940672+00:00: Bounded projection learning FULLmath+authoritativefinite-route closure/root+Solaccepted INTERNALonly; NEW image_native_projection_v002 source frontier. Sharedoldstate descriptorvalues ->sequentialfold fullcovectors ->orderedfloat64aggregate/originalcast/onechunk tailVJP; maskedH/r quadratics +finiteglobalPG/numericL reverse. GramG candidate/majorizer versus nativeQ/G predicates/final explicitlyfixed; primitive-faithfullocalstatADreplay, not mergedrealadjoint masqueradingasnumericVJP. Trustonce, sourcecache/endhash/rollback/finalallF state complete. Newfloatingroute notv001bit/branchidentity; native predicate scanwork retained, backend/RSS/full768/gains UNKNOWN. Freeze v001source7/59RAW/8PASS andoldnegative evidence. Next disjointAstra-low v002source thenSol-ultra necessaryconstructed checks, laterprospectiveLOCALresource/groupedrealstudy aftermaturity. No newrealcard/server/rawpayload/ordinaryapproval. SolePLAN13.66/V031/root30app20reviewcomplete,next35/25; finalmainlineuser-owned.
 

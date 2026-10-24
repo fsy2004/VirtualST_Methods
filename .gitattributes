@@ -648,3 +648,13 @@ src/virtualst/image_native_projection_v001/** -text whitespace=blank-at-eol,-bla
 tests/research_hub_20261016/image_native_projection_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 knowledge/research_hub_20261016/image_native_projection_v001/** -text
 coordination/research_hub_20261016/IMAGE_NATIVE_PROJECTION_SOURCE_v001.json -text
+
+# D358 bounded sibling and changed-behavior checks are separately version-pinned.
+src/virtualst/image_native_projection_v002/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+tests/research_hub_20261016/image_native_projection_v002/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+knowledge/research_hub_20261016/image_native_projection_v002/** -text
+coordination/research_hub_20261016/IMAGE_NATIVE_PROJECTION_SOURCE_v002.json -text
+
+# D361 NEW projection resource executors retain source bytes before validation.
+tools/research_hub_20261016/profile_projection_train_resource_local_v001.py -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+tools/research_hub_20261016/supervise_projection_train_resource_local_v001.py -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol

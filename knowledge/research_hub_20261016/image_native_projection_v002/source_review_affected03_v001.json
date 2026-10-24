@@ -1,0 +1,152 @@
+{
+  "schema": "virtualst.image_native_projection.source_review.affected03.v002",
+  "status": "AFFECTED03_SOURCE_PREPARATION_COMPLETE_UNEXECUTED_ALLSTOP",
+  "owner": "/root/sol_projection_v002_checks",
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "ultra",
+  "hidden_runtime_attested": false,
+  "scope": "Read repaired replay source and exact diff against preserved executed67 snapshot, original03, saved first results and new dispatcher/supervisor. No imports,AST,compile,tests,models or new numerics by verifier; saved-result arithmetic and raw source hashing only.",
+  "repaired_source_pin": {
+    "path": "src/virtualst/image_native_projection_v002/replay.py",
+    "bytes": 8172,
+    "sha256": "4bbb60194cd92179e983146fbf96755ba27f17521032178cadb769ee190df890"
+  },
+  "new_dispatcher_supervisor_pins": [
+    {
+      "path": "tests/research_hub_20261016/image_native_projection_v002/dispatch_affected03_v001.py",
+      "bytes": 2392,
+      "sha256": "22d82a645a01082b07267710e46e1a0734acf1da8fbb5e45aae6f868b46b629d"
+    },
+    {
+      "path": "tests/research_hub_20261016/image_native_projection_v002/run_bounded_affected03_v001.py",
+      "bytes": 11145,
+      "sha256": "4b51e1d06262ee1c793fa9a979a6fa745c494e031764577f222c4859c1f1309e"
+    }
+  ],
+  "plan": {
+    "path": "knowledge/research_hub_20261016/image_native_projection_v002/validation_plan_affected03_v001.json",
+    "bytes": 23338,
+    "sha256": "c67f7047300adda15029a398338fb589a6efaade1ce62b07ec174681a7f6b1a5"
+  },
+  "original_executed67_snapshot": "work/research_hub_20261016/hub031_projection_v002_executed_source67",
+  "original67_snapshot_against_original_plan": "ALL_MATCH",
+  "original_first_before_after_against_original_plan": "67+67 ALL_MATCH",
+  "current_vs_original67_changed_paths": [
+    "src/virtualst/image_native_projection_v002/replay.py"
+  ],
+  "other_original66_RAW": "ALL_MATCH",
+  "immutable_original_test_and_runner": "Same raw bytes; original03 method is imported and invoked without copied or modified assertions",
+  "repair_review": {
+    "original_primary_failure": "RuntimeError: Cached CLS mismatch",
+    "original_observed_error": "finally check() reads invalidated bank.identity and replaces primary with ValueError: Invalidated image bank",
+    "necessary_second_gap": "Merely preserving primary leaves bank invalidated and prevents later original03 guards from running; pure cached mismatch must not escape through valid source bank lease",
+    "final_fix": "Record only Cached CLS mismatch, break replay view/chunk loop, normally exit current bank lease including end authentication, then raise that original RuntimeError. Do not reset bank invalidation state. Actual read/hash/source errors still traverse lease failure/invalidation.",
+    "primary_preservation": "On any failure, secondary cleanup guard failure is appended as a note and cannot replace the primary exception; normal success still runs the guard before returning",
+    "positive_path_reuse": "Compared exact old/new source: no tensor forward,cast,autograd VJP,parameter accumulation primitive or ordering change on successful paths. Additional None/break tests have no tensor arithmetic. Five previous PASS remain saved evidence from their executed source, not new runs.",
+    "original03_follow_on": "Existing parameter-state,bank identity,runtime policy and eval-mode assertions remain unchanged and reuse the still-valid bank after the pure-cache rejection"
+  },
+  "dispatcher_review": {
+    "original_import": "import test_constructed_v001 as original",
+    "globals": "Sets original.ARTIFACTS and clears original.OBS before constructing the original test instance; original RecordingResult therefore writes to the new output directory",
+    "selection": "unittest.TestSuite contains exactly original.ConstructedTests(original03_name); no default loader of all six",
+    "report": "Standard test_result fields plus exact method name,original raw source hash/runtime/imports; includes imported original test module and new dispatcher paths in actual closure",
+    "supervisor": "Existing verified algorithm copied to NEW sibling; command points to dispatcher; independent closure extends67 to69; admission requires exact original03 list and terminal requires testsRun==1 plus matching report method list"
+  },
+  "saved_first_evidence": {
+    "records": [
+      {
+        "path": "work/research_hub_20261016/image_native_projection_v002/constructed_run01/test_result.json",
+        "bytes": 133732,
+        "sha256": "d08fbe6e156d9b7df1b9eefda7fcfce3aed22aa6fa5748fdfc1d5c92b3fde161"
+      },
+      {
+        "path": "work/research_hub_20261016/image_native_projection_v002/constructed_run01/stderr.txt",
+        "bytes": 3400,
+        "sha256": "8194cc8c6e3e604083b771ca8c74808c1d138c30a66805f3f85ffcd5437d69ff"
+      },
+      {
+        "path": "work/research_hub_20261016/image_native_projection_v002/constructed_run01/supervisor_terminal.json",
+        "bytes": 26600,
+        "sha256": "0d374095933202e14ab4a3106a351152a2544d1e357b098dcb43a11335ca8fe3"
+      }
+    ],
+    "status": "5PASS+1ERROR, not six PASS; preserve original cleanup error and all output",
+    "PASS_methods": [
+      "01",
+      "02",
+      "04",
+      "05",
+      "06"
+    ],
+    "ERROR_method": "03",
+    "elapsed_seconds": 76.23399999999674,
+    "sampled_aggregate_RSS_peak_bytes": 935071744,
+    "samples": 732,
+    "sampled_output_peak_bytes": 2270725,
+    "strict_final_output_bytes_before_terminal": 2270840,
+    "complete_gradient": {
+      "E_named_gradient_max_abs_error": 1.3877787807814457E-16,
+      "tail_named_gradient_max_abs_error": 1.1920928955078125E-06,
+      "E_FD": {
+        "VJP": -0.0923413035929405,
+        "centralFD": -0.0923413033815379
+      },
+      "tail_bias_FD": {
+        "VJP": 0.07837607711553574,
+        "centralFD": 0.07786056690950449
+      },
+      "FD_branch_clamp_sets": "Both recorded stable and within original predeclared bounds",
+      "actual_work": {
+        "descriptor_captures": 1,
+        "cache_shared_pointer_accesses": 12,
+        "tail_replay_calls": 1,
+        "descriptor_read_rows": 11,
+        "descriptor_view_rows": 44,
+        "replay_read_rows": 11,
+        "replay_view_rows": 22,
+        "dictionary_forward_rows": 33,
+        "dictionary_replay_rows": 33
+      },
+      "graph_observations": {
+        "saved_references": 1344,
+        "live_references_at_return": 0,
+        "peak_reference_bytes": 126848,
+        "max_saved_array_bytes": 12608
+      },
+      "limits": "Saved reference bytes may include aliases and omit opaque workspace/RSS; these are tiny source observations only"
+    },
+    "actual_fit": {
+      "baseline": 2.2605637801149783,
+      "terminal": 2.2569323648142277,
+      "failure_after_accepted_proposal_restores_parameters_buffers_flags_modes": true
+    },
+    "public": {
+      "original_reload_exact": true,
+      "fresh_new_H_exact": true,
+      "parent_RNA_base_reads": [
+        0,
+        0
+      ],
+      "fresh_RNA_base_reads": [
+        0,
+        0
+      ],
+      "reload_fit_dispatch": "bounded_projection.v002",
+      "stale_predictor_invalidated": true,
+      "atomic_serialization_and_deadline_failures_unpublished": true
+    }
+  },
+  "actual_affected_execution": 0,
+  "new_method_count": 1,
+  "named_RAW_closure_count": 69,
+  "reuse_and_completion": "Keep original five PASS and exact attempted67 source as separate evidence. Only after affected03 PASS may root report six DISTINCT necessary contracts from two executions; no final six-method suite or six new PASS is claimed.",
+  "open_blocking_findings_for_affected_preparation": [],
+  "limits": [
+    "Affected source/harness preparation is unexecuted and does not establish affected03 PASS",
+    "Only failure cleanup differs; no numerical changes or old method reruns",
+    "Old public artifact source pins remain its executed version; no implicit migration/reload compatibility claim with new replay hash",
+    "Original fake8dim scope and all full768/opaque-resource/scientific-utility limits persist",
+    "No real payload,real weights,network,server,card,Git/canonical/index write or original result modification"
+  ],
+  "stop": "All NEW dispatcher/supervisor/affected plan/review writes STOP after final hashes. Repaired source author STOP. Root alone releases and runs the exact affected method."
+}

@@ -1,0 +1,126 @@
+{
+  "schema": "virtualst.image_native_projection.source_review.affected03_identity.v001",
+  "status": "SOURCE_PREPARATION_REVIEW_COMPLETE_UNEXECUTED_ALLSTOP",
+  "recorded_utc": "2026-10-24T03:52:38.688329+00:00",
+  "owner": "/root/sol_v002_saved_intake",
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "ultra",
+  "hidden_runtime_attested": false,
+  "scope": "Saved-only failed affected03 audit plus NEW copied fixture/harness source review and exact72pin validation plan. Python -s -S -B stdlib hashes/JSON/source text only; no scientific imports,AST,compile,tests,model,numeric execution or new output reads.",
+  "authorization": "Root explicitly extended this verifier write scope to this review,validation_plan_affected03_identity_v001.json and original own work scope;no source/test/index/Git edits.",
+  "plan": {
+    "path": "knowledge/research_hub_20261016/image_native_projection_v002/validation_plan_affected03_identity_v001.json",
+    "bytes": 28588,
+    "sha256": "7578db24a6573f3144cb6330a19bc08465c444d4937c24009115a361ce31359b"
+  },
+  "new_files": [
+    {
+      "path": "tests/research_hub_20261016/image_native_projection_v002/test_constructed_identity_v002.py",
+      "bytes": 51741,
+      "sha256": "6f5bddcf6fe777471802e3a632341c81d14eede900b5aa9501f1cd3056b85c4e"
+    },
+    {
+      "path": "tests/research_hub_20261016/image_native_projection_v002/dispatch_affected03_v002.py",
+      "bytes": 2529,
+      "sha256": "027aa2278c81be5acdf4c8f25682e533bc413075f4169b8e5933998c7770deef"
+    },
+    {
+      "path": "tests/research_hub_20261016/image_native_projection_v002/run_bounded_affected03_v002.py",
+      "bytes": 11472,
+      "sha256": "5fc2b193d056b4b922518bb73a0451411a451030e8b952da5cb17239d6e7667c"
+    }
+  ],
+  "unchanged_original_test": {
+    "path": "tests/research_hub_20261016/image_native_projection_v002/test_constructed_v001.py",
+    "bytes": 51730,
+    "sha256": "ded6401eeda8e7a784d615916104ec8b5c75461988e20cc9a4ea38cd2f8385ed"
+  },
+  "prior_failed_saved_intake": {
+    "path": "work/research_hub_20261016/hub032_v002_saved_intake/saved_failure_intake_v002.json",
+    "bytes": 7258,
+    "sha256": "36bc6ea9b8241693207388e48ec273809e2f5165cb4e50c5ee67742d99f05656"
+  },
+  "prior_failed_per_pin": {
+    "path": "work/research_hub_20261016/hub032_v002_saved_intake/saved_failure_per_pin_v002.json",
+    "bytes": 894225,
+    "sha256": "1e7e2224586464a3293363ad0050b96e91f01b63ff8697f69904e7f06a4c4e8d"
+  },
+  "preparation_per_pin": {
+    "path": "work/research_hub_20261016/hub032_v002_saved_intake/identity_preparation_per_pin_v001.json",
+    "bytes": 47063,
+    "sha256": "bbf886ac89753802460b8000f39a89c1e7d8715438b797c07a04cef7a3cbd923"
+  },
+  "failure_contract_diagnosis": {
+    "saved_result": "constructed_affected03_run01 CLOSED exit1:1method,0assertion failures,1ERROR.16.437999999994645s/RSS491696128B;supervisor failure null;69before-afterMATCH.",
+    "cause": "Frozen original fixture line396 calls dict() on ImageBank.case_identity str64. Actual case_identity returns stored source identity (imaging.py381-385); saved bank.json all five identities str64. Replay state_identity stable_id accepts the string.",
+    "reached": "Numerical/cache forward,VJP,FD and work assertions completed before line398;pure Cached CLS mismatch RuntimeError and parameter Old state mismatch RuntimeError were caught as expected. Detailed cache numerics not saved because final OBS assignment is below fixture failure.",
+    "missing": "Bank identity rejection,runtime-policy and all-eval guards uncompleted;not a production scientific-method failure or complete affected03PASS."
+  },
+  "fixture_review": {
+    "full_file_raw_line_count": 818,
+    "exact_changed_raw_lines": [
+      396
+    ],
+    "old_line": "            result=dict(case_identity(cid)); result['constructed_changed_source']=True; return result",
+    "new_line": "            return hashlib.sha256((case_identity(cid)+'|constructed_changed_source').encode('utf8')).hexdigest()",
+    "numerical_config_assertion_tolerance_lines": "Byte-equivalent everywhere else,including all numerical primitives,seed/config,FD steps,thresholds,work assertions and assertion order.",
+    "contract": "SHA256 of original source identity string plus fixed constructed sentinel returns a changed str64 identity without assuming mapping,mutating bank metadata or resetting invalidation flags.",
+    "provenance": "A copied fixture-only revision. Dispatcher imports test_constructed_identity_v002 and reports original_method_reused_without_copy=false,fixture_test_source pin and fixture_change. It does not claim exact original method unchanged."
+  },
+  "harness_review": {
+    "dispatcher": "TestSuite contains exactly one named03 from copied module;shared module ARTIFACTS/OBS and RecordingResult belong to that copied module. No other methods,fits or fresh child selected.",
+    "named_closure": "72unique sorted paths:exact immutable old69 plus NEW test/dispatcher/runner3. Manually reconstructed independent_paths order equals plan and live hashes;no source function executed.",
+    "run_root": "Only constructed_affected03_identity_run01;exclusive mkdir exist_ok=false;new dispatcher-v002 chosen. Old outputs never targets.",
+    "release": "Exact six-field dict(stage=constructed,approved=true,all_production_sources_stopped=true,all_test_sources_stopped=true,run_name=constructed_affected03_identity_run01,plan_sha256=SHA256(raw plan)). No extra/missing field admitted.",
+    "runtime": "Explicit Python312 path;-s -B -X utf8;existing user_site appended without .pth;CPU/thread environment1;no installation/download. Actual runtime versions/determinism must be saved by root execution.",
+    "caps": {
+      "whole_seconds": 300,
+      "sampled_aggregate_owned_tree_RSS_bytes": 3758096384,
+      "output_bytes": 67108864
+    },
+    "monitoring": "Whole clock includes supervisor admission/imports/exact03/final accounting;50ms sampled RSS over supervisor+PID/create-time-owned descendants;scan writer status captured at entry;strict final scan;72before-after;actual imports checked within72;exacttestsRun1/method gate."
+  },
+  "frozen_recheck": {
+    "projection_v002_original_executed_RAW67": {
+      "count": 67,
+      "matches": 67
+    },
+    "projection_v002_pending_RAW69": {
+      "count": 69,
+      "matches": 69
+    },
+    "projection_v002_original_output": {
+      "count": 876,
+      "matches": 876
+    },
+    "intermediate_failed85": {
+      "count": 85,
+      "matches": 85
+    }
+  },
+  "prior_public_binding": "Original public manifest63hashes bind original executed source,including replay13241234. Current production replay4bbb6019 differs only failure cleanup. No silentmigration,fresh public reload compatibility or final combined-source full-suite claim.",
+  "positive_operation_reuse": "Five original positive-path/version-bound PASS remain saved evidence;production69 unchanged by NEW3;successful replay numeric operations unchanged by failure cleanup. Prior five not rerun or newly measured.",
+  "actual_identity_execution_count": 0,
+  "new_method_count": 1,
+  "named_source_test_closure_count": 72,
+  "new72_RAW_written_by_verifier": false,
+  "subagent_dispatch_and_stop": {
+    "task": "/root/sol_v002_saved_intake/identity_harness_readonly",
+    "fork_turns": "none",
+    "requested_model": "gpt-6.1-sol",
+    "requested_reasoning_effort": "ultra",
+    "dispatch_basis": "Actual collaboration.spawn_agent call recorded in this delegated verification session; requested settings do not attest hidden runtime identity.",
+    "scope": "Strict read-only NEW3 vs frozen originals source/hash/JSON text review; no writes,scientific imports,AST,compile,tests,numerics,models,network,outputs or further agents.",
+    "status": "FINAL_ANSWER_RECEIVED_EXPLICIT_ALLSTOP",
+    "final_report": "No blocking finding. NEW3 pins MATCH; byte diff only testline396;72unique=old69+NEW3 sorted;single03;exact exclusive identity run;300s/RSS3758096384/output67108864;six-field release binds current plan hash. Three stdlib source/hash/text calls;zero writes,execution,new-output reads or child agents. ALLSTOP."
+  },
+  "open_blocking_findings_for_preparation": [],
+  "completion_rule": "Only after future identity affected03PASS and independent saved audit may root report six DISTINCT necessary contracts = five original positive-path/version-boundPASS +one fixture-revised affectedPASS across THREE total executions including intermediateERROR. No final six-method suite or six newlyexecutedPASS.",
+  "limits": [
+    "Prepared source/plan review is unexecuted and establishes no affected03PASS.",
+    "Original67RAW,previous69RAW,876original output files and85intermediate failed files are preserved and independently hash-rechecked;both errors stay recorded.",
+    "Tiny invented RGB/counts/fake8dim;full768,unsampled/opaque resources,speedup,convergence and scientificutility remainUNKNOWN.",
+    "No realpayload/weights,server/network/install/download,oldPIDpolling,actualscientificcard,canonical/index/Git/source/test edit or prior-five/full-suite rerun."
+  ],
+  "stop": "NEW fixture author reported ALLSTOP to root. This verifier and its read-only descendant ALLSTOP after final hashes;root alone may freeze NEW72RAW,write exactfinite release and execute only named affected03. No release or execution by verifier."
+}

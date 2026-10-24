@@ -1,3 +1,21 @@
+# Current D361 / Bounded projection computational intake
+
+Six distinct necessary contracts are accepted with five original positive-path passes reused and one fixture-revised affected pass; both failures are retained. See [source intake](knowledge/research_hub_20261016/image_native_projection_v002/source_intake_v001.json) and STATE.md. Full768 training-resource executors are source-only and under independent review; no new real card or utility result exists.
+
+Earlier dated records below are historical.
+
+# D359 final / V032 sole continuation
+
+Current owner 01a16bf1-fdf1-7933-920c-9f519d8719f9; next ONLY original03 affected validation after final ACK. See STATE/HANDOFF. V031 is permanently ALLSTOP.
+
+Earlier dated records below are historical.
+
+# Current D359 / bounded projection continuation
+
+Current v002 has five prior constructed PASS and one cleanup ERROR; only original03 affected validation is prepared. Read STATE.md and HANDOFF_N3.md for exact next work and preserved evidence. No real utility/full768 claim.
+
+Earlier dated records below are historical.
+
 # Current / D358 / PLAN13.66 / V031
 
 NEW positive native projection/group-held-out morphology TRAINING has one complete8-PASS constructed intake in knowledge/research_hub_20261016/image_native_projection_v001/source_intake_v001.json. This establishes computational behavior on fake8dim, not real utility/full768 scaling. Existing negative v003 remains frozen. D358 accepted bounded-memory cache/replay/sufficient-quadratic mathematics; NEW siblingv002 source follows knowledge/research_hub_20261016/image_native_projection_v001/bounded_projection_learning_root_intake_v001.json. No realcard/server release. Root owns canonical/Git; Astra-low constructs/codes and Sol-ultra verifies.

@@ -1,3 +1,21 @@
+# Current D361 / Bounded projection and resource frontier
+
+For projection work use [source intake](knowledge/research_hub_20261016/image_native_projection_v002/source_intake_v001.json), current STATE and PLAN. It records six distinct contracts, both failures and exact version reuse. ImageBank.case_identity is a source-identity string; perturb the same type in fixtures. NEW full768 resource executors require their own source/identity closure and focused checks before a prospective card. Server OFFLINE; V032 owns canonical/index/Git.
+
+Earlier dated records below are historical.
+
+# Current / D359 final / V032 sole owner
+
+D359 FINAL ACTUAL-ID REGISTRATION / 2026-10-24T03:37:53.494648+00:00: Immutable V032 READ_ONLY READY independently verified; sole hub V032 01a16bf1-fdf1-7933-920c-9f519d8719f9. Predecessor V031 01a16b71-99e3-7553-96ba-82a30396ef32 permanently ALL shared/source/test/canonical/index/Git/server writes AND execution STOPPED after this final registration. 185critical/current69+pendingRAW69/original67RAW/v00159live+59RAW/first876outputs/old59+RAW59/45+RAW45/source40/tools2each/core7/history20/14groups796orderedoccurrences/8unchangedpreparationcanonical+2creationpins MATCH. Current v002 remains5priorPASS+1ERROR, replay failure-cleanup repair and exact original03-only69pin plan prepared/unexecuted/unreleased. Next ONLY affected03 then independent saved verification and v002 source intake; if PASS report5reused+1affected distinct, not final6suite. All writers/helpers PERMANENT_ALLSTOP,no job/realcard/retry/server. Same solePLAN13.67/repo;root31/review30/next35,app21/review20/next25,no due review;sidebar65/membertrue. Frozen v0018PASS and D353 negative primary-20.0871percent/bestwide+17.2120percent retained;full768/resource/utility UNKNOWN;finalscientificmainline user-owned. HEAD54ea0cc75758770b24eaaa5d3b40d69937691c45 privateprior38RAW verified;v002/D359 remainUNCOMMITTED,authorized inspected private sync pending successor. No scientific source/test/card/data/result change in final transfer.
+
+Earlier dated records below are historical.
+
+# Current / D359 / PLAN13.67 / V031 actual continuation
+
+For current continuation read STATE.md and knowledge/research_hub_20261016/image_native_projection_v002/compaction_checkpoint_hub031.json. Bounded v002 is5PASS/1ERROR with replay failure-cleanup repair; ONLY exact affected03 is prepared and unexecuted. Preserve executed67/output and acceptedv00159/8PASS. Child V032 stays READ_ONLY until registered actual ID and final explicit ACK. Astra-low source/Sol-ultra verification;serverOFFLINE. All dated entries below are historical.
+
+Earlier dated records below are historical.
+
 # Current / D358 / PLAN13.66 / V031
 
 NEW positive native projection/group-held-out morphology TRAINING has one complete8-PASS constructed intake in knowledge/research_hub_20261016/image_native_projection_v001/source_intake_v001.json. This establishes computational behavior on fake8dim, not real utility/full768 scaling. Existing negative v003 remains frozen. D358 accepted bounded-memory cache/replay/sufficient-quadratic mathematics; NEW siblingv002 source follows knowledge/research_hub_20261016/image_native_projection_v001/bounded_projection_learning_root_intake_v001.json. No realcard/server release. Root owns canonical/Git; Astra-low constructs/codes and Sol-ultra verifies.

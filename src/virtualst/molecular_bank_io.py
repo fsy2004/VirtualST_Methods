@@ -336,3 +336,93 @@ def fit_native_bridge(native_counts, mask, native_groups, gene_ids, fit_groups, 
     return NativeBridge(tuple(selected), np.asarray(native_means)/source_means, fit_groups,
                         reference_bank.scale.fit_groups, reference_bank.scale.source_id, dropped,
                         np.asarray(native_means), np.asarray(source_means))
+
+
+@dataclass(frozen=True)
+class ContrastProgram:
+    """Population intervention displacement geometry, not a response Jacobian.
+
+    The axis is a primal gene-expression change. Its held-amplitude projection
+    is a subspace diagnostic, never a forecast of an unmeasured donor response.
+    """
+    mean_contrast: np.ndarray
+    gene_ids: tuple
+    fit_groups: tuple
+    source_id: str
+    units: str
+    transport_id: str = 'identity'
+
+    def __post_init__(self):
+        object.__setattr__(self, 'mean_contrast', frozen(self.mean_contrast))
+        object.__setattr__(self, 'gene_ids', tuple(self.gene_ids))
+        object.__setattr__(self, 'fit_groups', tuple(self.fit_groups))
+        if self.mean_contrast.shape != (len(self.gene_ids),) or not np.isfinite(self.mean_contrast).all():
+            raise ValueError('finite program in the ordered gene coordinates required')
+
+    @property
+    def identifiable_direction(self):
+        return bool(np.linalg.norm(self.mean_contrast) > 0)
+
+    @property
+    def direction(self):
+        norm = float(np.linalg.norm(self.mean_contrast))
+        return frozen(self.mean_contrast / norm if norm > 0 else np.zeros_like(self.mean_contrast))
+
+    def metric(self, kappa=1.):
+        if not np.isfinite(kappa) or kappa < 0:
+            raise ValueError('nonnegative finite program weight required')
+        u = self.direction
+        return frozen(np.eye(len(u)) + kappa * len(u) * np.outer(u,u))
+
+    def project(self, contrast):
+        """Oracle held-amplitude projection for geometry assessment only."""
+        contrast = np.asarray(contrast,float)
+        if contrast.shape[-1] != len(self.gene_ids):
+            raise ValueError('program gene order/shape')
+        u = self.direction
+        return np.expand_dims(contrast @ u,-1) * u
+
+    def transport_primal(self, gene_ids, diagonal, output_units, mapping_id):
+        """Map v to vD then normalize in destination Euclidean count geometry.
+
+        Caller supplies D for these exact source coordinates. This is distinct
+        from pulling back a fixed source scalar observable via D^-1 u.
+        """
+        diagonal = np.asarray(diagonal,float)
+        if (tuple(gene_ids) != self.gene_ids or diagonal.shape != self.mean_contrast.shape
+                or not np.isfinite(diagonal).all() or (diagonal <= 0).any()
+                or not output_units or not mapping_id):
+            raise ValueError('explicit positive ordered coordinate map required')
+        return ContrastProgram(self.mean_contrast * diagonal, self.gene_ids, self.fit_groups,
+                               self.source_id, output_units, mapping_id)
+
+    def save(self,path):
+        data=asdict(self)
+        data['mean_contrast']=data['mean_contrast'].tolist()
+        path=Path(path); path.parent.mkdir(parents=True,exist_ok=True)
+        path.write_text(json.dumps(data,indent=2)+'\n',encoding='utf8')
+
+    @classmethod
+    def load(cls,path):
+        return cls(**json.loads(Path(path).read_text(encoding='utf8')))
+
+
+def fit_contrast_program(control, stimulated, groups, gene_ids, fit_groups, source_id,
+                         units='original_mean_umi'):
+    """Equal-donor mean intervention contrast on declared fitting rows only.
+
+    Inputs are already measured donor/state means. Cells are not additional
+    inference units, and no basal-to-stimulated individual regression is fit.
+    """
+    control, stimulated = np.asarray(control,float), np.asarray(stimulated,float)
+    groups, gene_ids, fit_groups = tuple(groups), tuple(gene_ids), tuple(fit_groups)
+    if (control.shape != stimulated.shape or control.shape != (len(groups),len(gene_ids))
+            or len(set(groups)) != len(groups) or len(set(gene_ids)) != len(gene_ids)
+            or not fit_groups or len(set(fit_groups)) != len(fit_groups)
+            or not set(fit_groups).issubset(groups) or not source_id or not units):
+        raise ValueError('unique donor/profile identities and explicit fitting boundary required')
+    rows = [groups.index(g) for g in fit_groups]
+    if (not np.isfinite(control[rows]).all() or not np.isfinite(stimulated[rows]).all()
+            or (control[rows] < 0).any() or (stimulated[rows] < 0).any()):
+        raise ValueError('finite nonnegative fitting donor mean profiles required')
+    return ContrastProgram((stimulated[rows]-control[rows]).mean(0),gene_ids,fit_groups,source_id,units)

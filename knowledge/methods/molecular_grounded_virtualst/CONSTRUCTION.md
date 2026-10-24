@@ -1,6 +1,9 @@
 # Molecular response geometry for native VirtualST
 
-Current construction, 2026-10-24. The useful operation is to learn native expression
+Current construction, 2026-10-24. The measured conditional-map pilot was negative;
+the current repair tests a stable intervention-contrast PROGRAM as learning
+geometry, without calling it a donor predictor or Jacobian. The broader useful
+operation is to learn native expression
 from H&E with an error geometry supplied by a molecular response model. Molecular
 interventions are evaluated on reference states before native mixtures are formed;
 a recoverable scenario operator connects basal native profiles to those response
@@ -554,3 +557,93 @@ unit and cost choices before material resource decisions. No download, model
 weights, server task, real-data fit, decoder/seed search or broad validation queue
 is released by this intake construction. Final mainline and material scope remain
 user-owned.
+
+## 12. First measured outcome and constructive reassessment
+
+The predeclared Kang CD14 singlet pilot completed once at source
+`ef414a7e7cb378f24822b2da58cb0031122f90c3`, protocol committed at `dc9051a` before
+counts/fits. Saved evidence: `work/research_hub_20261016/molecular_native_measure/kang_reference_pilot/run01/`.
+Root execution took9.219s, peak364,699,648 bytes,8 donors and5,385 singlets.
+The worker read only its saved small result/profiles, not the original matrices.
+
+Equal-donor original mean-UMI MSE was24.278423929506467(training mean),
+25.286520478325887(mean delta),878.1645230473017(identity),
+26.855441406816958(diagonal ridge),63.46313759602751(full ridge). Full won against
+the population mean in only2/8 donors. One fold used15 eligible genes and the
+others16, exactly the predeclared fitting-control rule. The input/identity/unit
+path succeeded; the full donor-conditional response hypothesis did not. This
+measured negative does not inherit or erase the R11 constructed signal, validate
+a full biological Jacobian, or justify a lambda/panel/donor/seed rescue.
+
+The responsible information issue is now sharper: stable population induction
+may exist while individual donor response amplitude is poorly predictable from
+the low-count basal panel. A full basal-to-response coefficient matrix can then
+fit donor variation without transferring. One finite result does not reject
+molecular grounding, but a new operation must use a more supportable molecular
+object rather than assume that conditional matrix is already trustworthy.
+
+## 13. Current repair: measured intervention-program geometry
+
+A transferable response direction is a different scientific object from a
+transferable donor-specific basal-to-stimulated map. For already measured
+donor/state means on the declared panel, compute fitting-only paired contrasts
+delta_d=mu_stim,d-mu_ctrl,d and v=mean_(d in F) delta_d. If v is nonzero, let
+u=v/||v|| and define M=I+kappa G uu^T, kappa=1. Its trace per gene matches the
+rank-one sensitivity convention. Exactly zero v supplies no identified direction;
+record that fact and return identity rather than inventing an axis.
+
+This is a finite measured displacement program, consistent with CellCap's use of
+shared activated/repressed programs, not an estimate of a local derivative, a
+causal regulatory edge or an individual's response amplitude. It may remain
+reproducible even when the attempted conditional regression fails. Conversely,
+strong IFN induction can make v almost the stimulated population endpoint. The
+endpoint direction is therefore a mandatory same-information comparator; a tie
+would support a simpler stable endpoint-program interpretation, not a special
+contrast advantage. Prior molecular program ideas remain eligible foundations.
+
+For native learning, first express the program in the intended native count
+coordinates. Under y=xD, a PRIMAL displacement transforms as v_native=v_source D;
+normalize it in native Euclidean coordinates before forming M. This is NOT the
+exact pullback of a fixed source scalar observable u_source: that dual coefficient
+would transform as D^-1 u_source. The current operation deliberately transports a
+primal response direction and builds a new native metric; it does not claim both
+equivalences. D must be fitted on the declared F boundary for the exact source
+coordinate convention. The present measured diagnostic uses original mean-UMI
+coordinates and identity D; no H-native calibration or real H benefit is inferred.
+
+The H learning operation is complete: freeze this reference-derived M and train
+the ordinary positive native head with the existing observed submatrix quadratic
+e_O^T M_OO e_O/(2 Dgroups N_group), full covector M_OO e_O/(Dgroups N_group), and
+one ridge penalty. It uses the same learner/finite checkpoint protocol described
+in section4, with a new provenance for its geometry. Population conditional-mean
+targeting for fixed SPD M is unchanged; finite capacity/native-query tradeoffs
+remain empirical. Prediction-only native state does not need response RNA or
+program estimation at query. The measured program has not yet been tested as an
+H teaching metric, and R11's toy gain is not attributed to it.
+
+`fit_contrast_program` in molecular_bank_io.py accepts unique donor-profile rows,
+ordered genes and explicit fitting donor IDs. It computes the equal-donor contrast
+mean only from F. `ContrastProgram` stores v, source/units/panel/boundary identity,
+exposes its unit direction, rank-one metric, explicit primal coordinate transport
+and small JSON persistence. Its `project` method uses a supplied held amplitude
+ONLY as a subspace diagnostic; it is not a forecast of an unmeasured response.
+No tested R11 source, prior pilot result or original MTX file is modified.
+
+The distinct tiny question is: does an F-only program direction capture a held
+donor's measured contrast shape better than generic/endpoint directions? Use ONLY
+the saved8-donor raw_profiles and original fold_masks from the completed pilot.
+For every donor-held fold compare five rank-one axes: mean contrast, equal-gene,
+fitting basal mean, fitting basal PC1 and fitting stimulated mean. All use the
+same eligible genes, original count coordinates and unit norm; no donor, panel,
+regularization or seed is rescued. Orient PC1 using F information only if a signed
+shape score is reported; the projection metric itself is sign invariant.
+
+Report held contrast-energy capture ||(delta_held dot u)u||^2/||delta_held||^2,
+normalized shape error and all donor values. The amplitude delta_held dot u is an
+ORACLE used to assess a subspace, so these are not response forecast MSEs. Zero
+contrast/axis receives an undefined/null directional score rather than a favorable
+substitution. This source and these donors have already been inspected: the
+question is adaptive exploratory mechanism work, not independent confirmation.
+A stable axis would justify preparing a narrow H transfer comparison; failure or
+endpoint equivalence would redirect the representation without invalidating the
+prior negative or introducing an automatic broad validation campaign.

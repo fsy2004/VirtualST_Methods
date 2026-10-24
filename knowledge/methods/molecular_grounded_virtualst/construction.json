@@ -2,12 +2,12 @@
   "schema": "virtualst.molecular_construction.v1",
   "date": "2026-10-24",
   "method_id": "molecular_native_measure",
-  "status": "MEASURED_BANK_INTAKE_AND_NATIVE_COORDINATE_BRIDGE_SOURCE_READY",
+  "status": "MEASURED_INTERVENTION_PROGRAM_GEOMETRY_SOURCE_READY",
   "scientific_efficacy": "UNKNOWN",
   "response_causality": "NOT_ESTABLISHED",
   "real_data_execution": false,
   "foundation_weights_loaded": false,
-  "current_operation": "Frozen H-anchor molecular Jacobian pullback shapes native H regression; full/diagonal/identity same-start continuation",
+  "current_operation": "F-only equal-donor intervention contrast defines a primal response program; rank-one native learning metric, not conditional donor predictor or Jacobian",
   "equation": "M(H)=I+kappa*J(H)J(H)^T/s; minimize observed native e^T M e/(2 D N_d) with fixed H-only anchor and molecular operator",
   "basal_training": "Observed-only H-native quadratic under frozen SPD molecular response metric; same-anchor full gradients/Adam; scheduled own-metric checkpoint selection, raw native risk separately reported",
   "molecular_bank": "explicit positive fixed-scale B_p=E_ref[D(T_p(S))|state k]; actual foundation/operator provenance required before real use",
@@ -66,7 +66,7 @@
     ]
   },
   "interpretation": "Known-law aggregation signal; native head loses to direct; small response advantage over strong direct-plus-operator; no real molecular foundation or causal efficacy evidence",
-  "next": "Root freezes intake source then tiny retained fixtures only; approvedpayload acquisition/registered extraction scope required before measuredpilot. Tested R11 module unchanged.",
+  "next": "Root commits final program source then one small saved-profile directional-transfer check; no new data or oldpilot retune",
   "source_trace": "knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md",
   "decision": "D370",
   "independent_check": {
@@ -368,7 +368,7 @@
   "current_document": {
     "path": "CONSTRUCTION.md",
     "purpose": "Single concise current regulator supplier, native-mixture scenario and H-sensitivity learner; earlier full constructions preserved in Git",
-    "bytes": 35422
+    "bytes": 41833
   },
   "initial_measure_equation": "h_p(H,g)=sum_k softplus(MLP_theta(H))_k B_p[k,g]",
   "initial_discriminator": "tests/molecular_native_measure/run_discriminator.py",
@@ -422,7 +422,7 @@
     "audit": "Same mmread parse records fullshape/storedentries/dtype and validates allstored countsfinite/nonnegative/integer; scientificanalysis onlyselectedpanel/cells; no secondparse"
   },
   "measured_pilot": {
-    "status": "PROSPECTIVE_NOT_RELEASED",
+    "status": "EXECUTED_ONCE_COMPLETE_NEGATIVE_FULL_MAP",
     "source": "Kang GSE96583 batch2",
     "lineage": "CD14+ Monocytes; multiplets=singlet; exact metadata labelverified",
     "groups": "all donors with>=20cells percondition in lineage, minimum4donors",
@@ -507,5 +507,52 @@
       "RSAD2": "ENSG00000134321",
       "USP18": "ENSG00000184979"
     }
+  },
+  "measured_run": {
+    "source_commit": "ef414a7e7cb378f24822b2da58cb0031122f90c3",
+    "protocol_commit": "dc9051a",
+    "path": "work/research_hub_20261016/molecular_native_measure/kang_reference_pilot/run01",
+    "wall_seconds": 9.218999999997322,
+    "peak_owned_rss_bytes": 364699648,
+    "status": "COMPLETE",
+    "donors": 8,
+    "selected_singlets": 5385,
+    "equal_donor_raw_mean_umi_mse": {
+      "training_mean": 24.278423929506467,
+      "mean_delta": 25.286520478325887,
+      "identity": 878.1645230473017,
+      "diagonal_ridge": 26.855441406816958,
+      "full_ridge": 63.46313759602751
+    },
+    "full_better_than_mean_donors": 2,
+    "eligible_genes_by_held_donor": {
+      "101": 16,
+      "1015": 15,
+      "1016": 16,
+      "1039": 16,
+      "107": 16,
+      "1244": 16,
+      "1256": 16,
+      "1488": 16
+    }
+  },
+  "measured_interpretation": "Intake/identity/scale path completed but full donor-conditional response map loses to population mean; no measured full-Jacobian support and no transfer of R11 constructed gain. Do not retune lambda/panel/donors/seed.",
+  "program_geometry": {
+    "module": "src/virtualst/molecular_bank_io.py",
+    "equations": "v=mean_F(mu_stim-mu_ctrl);u=v/||v||;M=I+kappa*G*u*uT,kappa1",
+    "zero_rule": "zero v means direction unidentifiable, metric identity; directional scores null",
+    "coordinates": "primal v_native=v_source D then nativeEuclidean normalization; explicitly not dual D^-1u sourceobservable pullback",
+    "current_diagnostic_coordinates": "originalmeanUMI,identityD; no nativeH calibration",
+    "learning": "frozen M in existing native observed quadratic, covectorM_OOe, no responseforecast claim",
+    "source_state": "v,geneorder,fitdonorIDs,units,sourceID,transportID",
+    "controls": [
+      "equalgene",
+      "Fbasalmean",
+      "FbasalPC1",
+      "Fstimulatedmean"
+    ],
+    "diagnostic": "8donorLODO,originalsavedfoldmasks;oracleheldamplitude energycapture/shape, not forecast",
+    "data_use": "saved profiles only; adaptive same-source exploratory; no MTX reread",
+    "H_efficacy": "UNTESTED; R11toy gain not attributedtoactualprogram"
   }
 }

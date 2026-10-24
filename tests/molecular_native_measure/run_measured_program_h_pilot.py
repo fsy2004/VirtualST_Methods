@@ -93,8 +93,8 @@ def execute(args):
         coordinate_transport=transport,arms=ARMS,fit_cases=F,held_cases=H,
         limits=dict(adam_updates=1500,wall_seconds=180,rss_bytes=2_000_000_000,threads=1),
         interpretation='All cases adaptive development; donor independence/pretraining overlap unknown. MeasuredPBMC program transfer to breast tissue is an assumption, not a validatedJacobian.'))
-    np.savez_compressed(args.output/'geometry.npz',scale=d,contrast=contrast,endpoint=endpoint,basal_pc1=pc,
-                        **{name:matrix for name,matrix in matrices.items()})
+    np.savez_compressed(args.output/'geometry.npz',scale=d,axis_contrast=contrast,axis_endpoint=endpoint,axis_basal_pc1=pc,
+                        **{'metric_'+name:matrix for name,matrix in matrices.items()})
     bank=MolecularBank(np.eye(g)[None],('basal',),gene_ids,gene_ids,'native-positive-identity-head')
     cfg=Config(hidden=8,steps=250,learning_rate=.03,seed=17,ridge=1e-6)
     check(); anchor=fit_measure(train,targets,mask,groups,gene_ids,bank,cfg)

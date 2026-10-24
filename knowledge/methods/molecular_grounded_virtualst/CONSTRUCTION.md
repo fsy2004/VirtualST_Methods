@@ -1,8 +1,9 @@
 # Molecular response geometry for native VirtualST
 
 Current construction, 2026-10-24. The measured conditional-map pilot was negative;
-the current repair tests a stable intervention-contrast PROGRAM as learning
-geometry, without calling it a donor predictor or Jacobian. The broader useful
+the measured repair found a stable contrast/endpoint-shared PROGRAM direction;
+its H-learning transfer is still untested. It is neither a donor predictor nor
+a Jacobian. The broader useful
 operation is to learn native expression
 from H&E with an error geometry supplied by a molecular response model. Molecular
 interventions are evaluated on reference states before native mixtures are formed;
@@ -629,21 +630,93 @@ and small JSON persistence. Its `project` method uses a supplied held amplitude
 ONLY as a subspace diagnostic; it is not a forecast of an unmeasured response.
 No tested R11 source, prior pilot result or original MTX file is modified.
 
-The distinct tiny question is: does an F-only program direction capture a held
-donor's measured contrast shape better than generic/endpoint directions? Use ONLY
-the saved8-donor raw_profiles and original fold_masks from the completed pilot.
-For every donor-held fold compare five rank-one axes: mean contrast, equal-gene,
-fitting basal mean, fitting basal PC1 and fitting stimulated mean. All use the
-same eligible genes, original count coordinates and unit norm; no donor, panel,
-regularization or seed is rescued. Orient PC1 using F information only if a signed
-shape score is reported; the projection metric itself is sign invariant.
+The one saved-profile-only geometry check completed at source
+`22765483cb05bd77415696312bb8548a07386ba6` in0.9499251s; evidence is
+`work/research_hub_20261016/molecular_native_measure/kang_program_geometry/run01/`.
+All8 donors and original fold masks were retained. Equal-donor held contrast
+energy captured was .9984967627643208 for mean contrast, .9984833930170506 for
+stimulated endpoint mean, .8638998608827402 for basal PC1, .7131693569365454 for
+basal mean and .1665767644594988 for equal genes. Contrast and endpoint essentially
+tied: the useful supported object is a shared population response/endpoint axis,
+not a special contrast-specific advantage.
 
-Report held contrast-energy capture ||(delta_held dot u)u||^2/||delta_held||^2,
-normalized shape error and all donor values. The amplitude delta_held dot u is an
-ORACLE used to assess a subspace, so these are not response forecast MSEs. Zero
-contrast/axis receives an undefined/null directional score rather than a favorable
-substitution. This source and these donors have already been inspected: the
-question is adaptive exploratory mechanism work, not independent confirmation.
-A stable axis would justify preparing a narrow H transfer comparison; failure or
-endpoint equivalence would redirect the representation without invalidating the
-prior negative or introducing an automatic broad validation campaign.
+Oracle residual MSE was1.0971921529351218 for contrast and1.1473469885265395 for
+endpoint. Those projections use the held response to obtain its amplitude. They
+MUST NOT be compared as forecast improvements against the previous mean-delta
+forecast MSE25.286520478325887. Stable direction and poor individual amplitude
+forecasting coexist; the original full-ridge negative remains unchanged. These
+are adaptive same-source molecular subspace observations, not causal or H-only
+efficacy evidence.
+
+## 14. Locked thin paired-H development comparison
+
+The actual route is now confirmed in h_image_intake.json: retained image-only
+Kaiko ViT-B/16 features for A1,B1,C1,D1,E1,F1,G2,H1,768 dimensions and3,487 native
+rows. The original encoder source/receipt says RNA_read=false. No backbone pass,
+image rendering, supervised historical wrapper or bank restoration is needed.
+Patient/global aliases and pretraining overlap remain unresolved; every case is
+historically adaptive development, not new confirmation.
+
+New `src/virtualst/cached_native_io.py` reads only raw image cache and selection
+metadata in its feature function. It reconciles exact ordered x-by-y spot IDs and
+pixel/grid geometry. A separate label function left-joins selected TSV count
+columns by spot ID; count row order differs in all cases. Missing F rows are
+A1:17x14,18x20; C1:18x20; D1:11x17,17x14,18x20. Retain them as NaN/false, not
+observed zero. Counts outside cache support or duplicate IDs fail. All1,129 F
+image rows can contribute to the image-only scaler, while1,123 have count rows.
+All2,358 H supports have count rows according to the metadata audit.
+
+Freeze F=A1/B1/C1/D1 and H=E1/F1/G2/H1 with the intake's reported group IDs. Use
+the15 common IFN genes, excluding USP18 solely by header availability; stable
+ENSEMBL order is explicitly mapped to unique count symbols. No outcome-selected
+gene, donor or source changes. Fit descriptor means/scales inside F only.
+The H reader requires a completed prediction-seal file and verifies all listed
+prediction-file hashes before opening count labels. The driver fixes all cases
+and arms and seals every predicted array before any H count read.
+
+The source is the previously measured eight-donor Kang profiles, not a reread or
+refit of the original MTX. Forward-only scale D_g is equal-Fgroup observed native
+mean divided by source control mean when the denominator is positive. Native
+mean0 gives D_g=0. A zero source control mean marks that geometry dimension
+unsupported and sets D_g=0. All15 native genes stay in prediction/scoring; there
+is no arbitrary floor or panel drop. This forward supported-dimension map is not
+an invertible coordinate conjugation. Record every unsupported dimension.
+
+Multiply measured contrast and stimulated endpoint vectors by D, then normalize
+in native count coordinates. Compute basal PC1 from centered source control
+profiles AFTER D. If an entire transported axis vanishes, use identity geometry
+and flag its secondary projection undefined; do not use an arbitrary SVD axis.
+For active axes M=I+15uu^T (kappa1); the diagonal arm retains diagonal(M_contrast).
+Five matched continuation arms are identity, diagonal contrast, full contrast,
+stimulated endpoint and basal PC1. Endpoint is essential because it nearly tied
+contrast in the measured molecular check.
+
+Use the unchanged R11 NumPy learner: one shared positive native anchor with
+hidden8,seed17,learning_rate.03,ridge1e-6,250 complete Adam steps, then five copies
+continued250 steps each from exactly that anchor/scaler with reset moments.
+Total1,500 Adam updates; no hyperparameter, seed or cap search. Each arm selects
+minimum scheduled own F metric risk, with the initial state included. Also
+report the zero-fit equal-Fgroup gene-mean predictor, so an apparent neural gain
+is not celebrated when all heads lose to a constant. It changes no neural budget.
+
+Save each small model/history, then all28 logical H predictions (four cases times
+anchor, five continuation arms and F-mean). Write prediction_seal.json with every
+case/arm and prediction hash before H labels. Only then score original raw counts.
+Primary: equal-reported-Hgroup mean squared error over observed native entries,
+with every group and all baselines retained. Secondary: contrast-axis projected
+native prediction error on complete panel rows, NOT measured IFN response truth.
+A null axis gives an undefined secondary score, not a favorable zero.
+
+The entire run is bounded to180 seconds/2GB owned RSS, CPU threads1, zero encoder
+forwards. All intake, shared anchor, five continuations, prediction/export and
+scoring count. On a budget/error stop retain completed small states/progress and
+partial status; do not restart or extend the cap. Input byte pins have already
+been checked in the intake record; no unrelated large weight/cache hashing occurs.
+
+This is a legitimate but cross-context molecular-geometry transfer test from
+PBMC/IFN to breast native expression. A gain could support that finite predictive
+operation; it would not establish patient-specific tissue perturbation accuracy
+or repair the negative donor-conditional RNA map. Contrast-versus-endpoint
+equivalence remains an informative outcome. The R11 toy gain is not assigned to
+this measured program before this comparison runs. Final mainline/material scope
+remains user-owned; old cards/results remain frozen.

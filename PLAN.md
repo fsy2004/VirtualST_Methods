@@ -1,35 +1,34 @@
 # VirtualST research plan
 
-Version16.1 / D386 /2026-10-25. One repository and H&E-to-native expected captured-expression goal. Astra/low scientific construction/code; Sol/ultra coordination/verification. No hidden runtime identity claim.
+Version17.0 / D387 /2026-10-25. One repository, one H&E-to-native expected captured-expression goal. Astra/low scientific construction/code; Sol/ultra coordination/verification. Requested routing is not hidden runtime telemetry.
 
 ## L0 — Useful outcome
 
-Develop a substantial useful algorithm from molecular/math-AI foundations. Prior art supplies strong foundations and controls. Final scientific mainline/material resources remain user-owned; Nature Methods is a design standard.
+Construct a substantial useful algorithm using molecular/math-AI foundations. A tiny change behind ordinary controls is inadequate evidence. Known methods remain eligible for substantial improvement. Final scientific mainline/material resources are user-owned; Nature Methods is a design standard.
 
-## L1 — Current correction and evidence
+## L1 — Actual outcome and limits
 
-User correctly challenges the tiny gain: learned rank1 molecular improves fixed0.3414% but loses same-rankPC0.9750%. In saved F arithmetic A/C worsen and B/D improve; centered-error reduction partly offsets increased mean bias. These identities are comparator-dependent and do not establish a cause or information limit. No useful molecular increment is established.
+User challenges rank1 gain0.3414%, which loses same-rankPC0.9750%. Saved arithmetic shows group/gene cancellation, not a failure cause. The completed new3arm native-retrieval comparison also fails: pre-transfer rawMSE molecular6.61736818, fixedimage9.55521289, strongdirect10.11537476 versus mean5.21808172. ALL3arms lose mean inALL4groups. Moleculargamma.0504144 nearly switches it off; selected5.21412647 is adaptive selection risk, not useful efficacy. No seed/cap/panel rescue or new H run.
 
-Prior measured negatives remain: Kang fullridge63.4631 vs mean24.2784; response direction nearly endpoint. Real H fullmetric5.14891 loses Fmean1.46483/identity4.44231; all28predictions sealed before labels. All8cases adaptive, clinical/globalpatient/pretraining unknown. No new H result or independent confirmation.
+Training objectives decreased, but final gradients do not certify convergence. Saved inner/final scaler ratios change query/key coordinates as the bank changes; this is a verified definition shift, not a proven cause. Fifteen IFN genes/four reported groups do not establish complete tissue states or independent patients.
 
-## L2 — Substantial changed operation
+Prior measured negatives remain: Kang fullridge63.4631 vs mean24.2784; response direction nearly endpoint. H fullmetric5.14891 vs Fmean1.46483, with28predictions sealed before truth. All8cases adaptive; clinical/globalpatient/pretraining unknown. Retain all original inputs/outcomes and frozen source/cards.
 
-Current src/virtualst/native_measure_retrieval.py and math_ai_transfer.md section14 learn H queries, native molecular keys and positive captured-count amplitude under whole-group-excluded raw-count prediction tasks. Fitted native profiles/masks are explicit model ancestors. No query RNA, fixed scene mean or exp(+-2) allocation restriction is used. Joint block reverse, nested outer exclusion, constant/checkpoint/transfer commit and model/CF evidence persistence are complete.
+## L2 — Next complete construction, not implemented
 
-BLEEP Methods/code informed the reference-profile operation. Retrieval is established machinery; our proposed change is task-trained native-count episodic geometry and amplitude. Native supports are not identified cells/causal states, and the current15gene panel is narrow. Strong controls are same-bank fixed-image retrieval with the same amplitude and an unbounded positive direct head (hidden32,25103parameters vs6409stored retrievalparameters plus its bank). Preprocessing, capacity, regularization and internal work differences are disclosed.
+Math/source reconstruction is in math_ai_transfer.md section14 post-pilot. Proposed source_marginal_count_field learns H-conditioned positive program masses and count-program profiles. A group-by-gene Gamma multiplier is analytically integrated from the Poisson count observation law. One fit-local image chart is used throughout; no changing referencebank or scalar-only amplitude. Deployment returns the fitted prior marginal mean, without query RNA or target-source posterior fitting.
+
+Exact grouped likelihood, mean/dispersion derivatives, finite training/init, persisted state, computational cost and losing regimes are specified. This is a statistical group-effect assumption, not identified capture/biology. Its effect on useful raw prediction is unknown. Strong controls are the same mean under ordinary Poisson, independent-entry NB, the strong raw-MSE direct head and Fmean.
 
 ## L3 — Immediate order
 
-1. DONE: saved-only gain-scope arithmetic; all groups/genes and negative contributions retained.
-2. DONE: same-information bounded directcontrol and unbounded directnative source with3constructed checks each0.574s/0.485s. Retained exchange remains constructed-only.
-3. DONE: native retrieval original3checks1.007s; exact fixed-imagecache and complete-profile reduction revision3checks0.933s, originaltestedsource preserved in33cc87d. Joint derivatives, real nested exclusions, masks/zeros and prediction/persistence checked. No efficacy follows.
-4. FIXED D385: one prospective F-only3arm comparison under manifests/native_retrieval_f_pilot_20261025.json. Original A-D/same15genes, seed17/lr.01/100steps,3arms x5fits=15fits1500Adam; two retrievals each16episodebanks. Fixed300s/2GB/threads1 includes verification/preprocessing/prediction/save. Allsource/driver/card committed raw-byte exact before first numerical read. One fresh run01; no H/Kang/newencoder/newpanel, seed/cap rescue or allF-on-own-bank generalization score.
-5. AFTER: independently recompute saved pre-transfer raw groupMSE and post-gamma selection risk, state/bank/provenance/work. Preserve all positive/negative/incomplete outcomes, then revise the concrete algorithm by evidence. Concentrate validation after coherent construction, not per edit.
+1. DONE: full native-retrieval operation, fixedimage bank and larger unbounded direct control; targeted derivative/exclusion/persistence checks. Same-information bounded control retained for earlier exchange.
+2. DONE: one prospectively fixed4F/15gene/3arm study. Original10retrievalfits complete before Windows progress-file lock interrupteddirectfold0. Logged IO-only amendment reuses bothfinishedarms and completes onlydirect5fits with identicalsettings. Canonical15fits1500Adam1515gradients; actual16attempts1556Adam1572gradients includesdiscarded56/57prefix. Cumulativeactive95.766s/observedpeak178036736B underoriginal300s/2GB.49originalfiles preserved. WindowsoldwriterRED/newwriterGREEN regression passed; no live progress reads duringcompletion.
+3. DONE: independent saved-only bank/episode/keys/mean/risk/work/source check PASS; root also recomputedMSE/alpha. No feature-forward/optimizer replay or independentpatient/causal conclusion.
+4. NEXT: Astra implement source_marginal_count_field, exact count-law/positive-program gradients and unseen-group marginal query. Resolve integration, derivatives and inference/persistence on constructed inputs; compare complete mechanisms internally before another concentrated real study. The failed15geneendpoint remains unchanged; a broader relevant panel needs its own prospective definition.
 
 ## Resources and continuity
 
-Server OFFLINE; no install/largeNorman/newencoder/deletion/Bin emptying. Originals/cache/weights/truth/predictions protected. Rawreference bank is fitted state with explicit storage cost, not extra deployed RNA.
+Server OFFLINE. No installs/largeNorman/newencoder/deletion/Binemptying. Protected raw/cache/weights/truth/predictions/sourceversions retained. No final-mainline or resource change.
 
-V034 sole owner; V033/old writers permanentALLSTOP. Scientific sources frozen; saved-output verifier prepares independently. Root33/app23,next35/25 unchanged; no compaction/chat event. Current routing54source nodes/15areas; one new BLEEP reading observation gives808rows with original807bytes preserved. Routine private target resolved by work/research_hub_20261016/private_sync_hub034_D384_D387.json and Git/API. No final mainline/resource decision inferred.
-
-D386 IO-only completion: firstlaunch1931e0f stopped82.688s/observedpeak178036736B on progress-file WinError5 after2retrievalarms/10fits complete. Directfold0 discarded56updates/57gradients; no optimizerstate exported. Originalrun01/status/tmp/logs/models remain immutable. Newmanualcompletion fixes only bounded metadata replace retry, reusesbothfinishedarms andrunsdirect5fits atidentical100steps/seed17. Remainingactivewall217.312s preservesoriginal300s total; canonical15fits1500updates plusdiscard56updates mustbeaccountedseparately (actualattemptedfits16, actualupdates1556 iffinished). No scientificoutcomeusedforrescue/configchange. Windowslockregression oldRED Win5/newGREEN completed; freeze IOcard before continuation; no liveprogressreads duringnewphase.
+V034 sole owner; V033/old writers permanentALLSTOP, allcurrent contributors stopped, no scientific job. Root33/app23,next35/25 unchanged; no new compaction/chat event.54source nodes/15areas,809readingrows include2bounded provenance additions withoriginal807rows exact. Actualprivate target: work/research_hub_20261016/private_sync_hub034_D384_D387.json plus Git/API.

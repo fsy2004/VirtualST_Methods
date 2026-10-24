@@ -11,8 +11,8 @@
   "excluded_active_writer_prefixes": [],
   "index": {
     "path": "knowledge/reading_index.jsonl",
-    "bytes": 624446,
-    "sha256": "8858ffca9a686a6ec81f573f58c08f044a52b4ad867b81a34ae106cff4459a02"
+    "bytes": 625501,
+    "sha256": "174e8991ccbad6bc56cfe4677f5e59cae0fa44e491ebea5c0f9a4041352ed34c"
   },
   "source_pins": [
     {
@@ -651,16 +651,16 @@
     "original_title_observations": 1852,
     "original_normalized_title_groups": 787
   },
-  "index_rows": 808,
+  "index_rows": 809,
   "missing_observation_sources": [],
-  "reconciliation": "D384 appends one bounded BLEEP Methods/code reading provenance observation for existing study BLEEP_XIE_2023. Original807rows remain exact;802title-shaped rows/787generated+15curated title rows unchanged;6provenance rows. No title-source rebuild or independent-study count upgrade.",
-  "current_total_rows": 808,
-  "manual_provenance_rows": 6,
-  "metadata_reconciled_utc": "2026-10-24T16:45:58.071184+00:00",
+  "reconciliation": "D384/D387 append two bounded primary-reading provenance observations (BLEEP Methods/code and Lopez technical-report count law). Original807rows exact;802title-shaped rows unchanged;7provenance rows. No title-source rebuild or independent-study/complete-reading count upgrade.",
+  "current_total_rows": 809,
+  "manual_provenance_rows": 7,
+  "metadata_reconciled_utc": "2026-10-24T17:42:07.849839+00:00",
   "manual_rows_preserved": true,
   "metadata_limit": "Title-generation snapshot/pins and1890title observations retain their dated semantics. New partial primary reading is explicitly scoped in manual observation READ_BLEEP_NATIVE_RISK_20261025.",
   "curated_title_rows": 15,
   "generated_id_title_rows": 787,
-  "nongenerated_records_preserved": 21,
+  "nongenerated_records_preserved": 22,
   "metadata_reconciled_date": "2026-10-25"
 }

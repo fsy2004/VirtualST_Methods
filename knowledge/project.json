@@ -3,21 +3,22 @@
   "id": "VirtualST",
   "repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
   "owner_thread": "01a16e93-7136-7781-8c91-8f5efa69ca93",
-  "phase": "CROSS_GROUP_NATIVE_MOLECULAR_MEASURE_RETRIEVAL",
-  "status": "NATIVE_RETRIEVAL_FAILED_PARTIAL_IO_COMPLETION_PREPARATION",
+  "phase": "SOURCE_MARGINAL_COUNT_OPERATION_CONSTRUCTION",
+  "status": "NATIVE_RETRIEVAL_PRIMARY_NEGATIVE_NEXT_COUNT_MODEL_SPEC_ONLY",
   "model": {
     "model": "gpt-6.1-sol",
     "reasoning_effort": "ultra"
   },
   "current_recommendation": {
-    "method_id": "native_measure_retrieval",
+    "method_id": "source_marginal_count_field",
     "spec": "knowledge/methods/molecular_grounded_virtualst/math_ai_transfer.md",
     "manifest": "knowledge/methods/molecular_grounded_virtualst/construction.json",
-    "source": "src/virtualst/native_measure_retrieval.py",
-    "status": "INTERNAL_CONSTRUCTION_NOT_FINAL_MAINLINE",
+    "source": null,
+    "planned_source": "src/virtualst/source_marginal_count_field.py",
+    "status": "SPEC_ONLY_NOT_IMPLEMENTED_NOT_FINAL_MAINLINE",
     "real_gain": "NOT_ESTABLISHED"
   },
-  "immediate_next": "Reproduce/fix metadata reader-replace lock; freeze manualIOcompletioncard; reusecompleted2arms andfinishonlydirect withinremaining217.312s, noconfig/seed/panelchange.",
+  "immediate_next": "Astra/low implement exact source-marginal count/program operation and necessary constructed integration/gradient/unseen-query checks; no repeatedsamepanel realtrial or Hrescue.",
   "authority": [
     "USER_RESEARCH_PROMPT.md",
     "protocols/RESEARCH_PRINCIPLES_20261014.md",
@@ -81,11 +82,11 @@
   },
   "continuation": "manifests/continuation_20261024_hub_v033.json",
   "active_frontier": {
-    "topic": "native_molecular_measure_retrieval",
-    "status": "COMPLETE_OPERATION_AND_STRONG_CONTROLS_PROSPECTIVE_F_ONLY_COMPARISON",
+    "topic": "native_count_observation_reconstruction",
+    "status": "CODE_READY_SPEC_AFTER_SCOPED_NEGATIVE",
     "final_mainline": "USER_OWNED"
   },
-  "latest_decision": "D386",
+  "latest_decision": "D387",
   "resource_intake": "knowledge/methods/molecular_grounded_virtualst/resource_intake.json",
   "previous_main_benchmark_result": {
     "manifest": "manifests/image_study_grouped_f4h4_local_20261024_result_v003.json",
@@ -93,5 +94,13 @@
     "fixed_wide_percent": 17.2120378606,
     "primary_minimum": "strict >20% in that study"
   },
-  "last_molecular_reference_result": "manifests/kang_cd14_reference_pilot_20261024.json"
+  "last_molecular_reference_result": "manifests/kang_cd14_reference_pilot_20261024.json",
+  "last_native_F_result": {
+    "result": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run02_io_completion/assembled_result.json",
+    "primary": "NEGATIVE",
+    "molecular_mse": 6.617368180341515,
+    "mean_mse": 5.218081720727601,
+    "all_4groups_worse": true,
+    "independent_check": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_independent_check.json"
+  }
 }

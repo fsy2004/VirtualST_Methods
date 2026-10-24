@@ -602,3 +602,132 @@ tests were extended with an explicit gene-wise forward reference, a complete-ban
 joint derivative check, and cached-versus-uncached fixed-kernel equivalence. This
 revision has not been executed by its author;33cc87d preserves the previously
 root-tested version. No measured study or new dataset was invoked.
+
+### Post-pilot reconstruction: marginalize source-level count variation (2026-10-25)
+
+**Observed negative, not a direction veto.** Saved molecular `result.json` in
+`work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01/`
+reports pre-transfer MSE6.61736818 versus mean5.21808172, worse in all four groups.
+Image retrieval9.55521289 and direct10.11537476 are also worse. Gamma.0504144
+nearly switches molecular retrieval off; its selected5.21412647 is not a useful
+validated gain. Independent saved verification is recorded in
+`work/research_hub_20261016/molecular_native_measure/native_retrieval_f_independent_check.json`.
+No H result, changed panel or new model execution is introduced here.
+
+Bounded saved-only audit read fold histories/models and native_inputs, with no
+feature forward or fit. Molecular fold objectives decrease from
+3.11669/1.64291/3.46236/3.05622 to.77546/.41525/.53726/.76589; final gradient norms
+remain.1721/1.6307/1.9247/4.5976. This demonstrates finite training progress, not
+optimization completion. The held loss therefore cannot be explained simply by
+"nothing learned", nor assigned entirely to an optimizer or information limit.
+All16845 observed saved count entries are nonnegative integers.
+
+There is a concrete **definition shift**, not a verified implementation bug:
+training episodes use two-group scalers/banks inside an outer three-group fit,
+whereas its deployed predictor uses the three-group scalers/bank. Across these
+saved folds, inner/final image-SD ratios span.5171–1.1824 and molecular-SD ratios
+.3513–1.2163. A fixed U,V therefore maps a given raw observation to different
+query/key coordinates after the bank changes; bank normalization also changes.
+This is lawful and was implemented as specified, but is not an invariant chart.
+It may matter; no counterfactual replay establishes that it caused the loss.
+A scalar amplitude also moves every gene together and can magnify reference-count
+noise. Fifteen IFN genes and four reported groups do not establish tissue-state,
+capture or causal mechanisms, and this failure does not prove H lacks signal.
+
+**Internal choice.** Fixing charts alone is an informative repair but leaves
+point-valued noisy reference atoms and scalar amplitude intact. More reference
+atoms/contrastive training retain that observation problem. Select a different
+complete object: an H-conditioned positive molecular-program count process with
+analytically marginalized group-by-gene multiplicative variation. It changes the
+count observation/learning law, removes changing-bank coordinates and replaces
+the single amplitude by jointly learned program masses. This is a proposed
+statistical source effect, not an identified technical/capture effect.
+
+Primary reconstruction: Lopez's [Berkeley author technical report](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2018/Archive/EECS-2018-21.pdf),
+Chapter3 §§3.3–3.4, PDF pp15–17, Fig3.4 and equation3.1, freshly read for the
+Gamma–Poisson integration and neural count mean. It marginalizes count-level
+latent variables in a generative single-cell model; its RNA inference encoder
+and library-size inference are not lawful H-only query inputs. Nature2018
+metadata was accessible, PMC hit CAPTCHA; no fresh full published-Methods claim.
+The shared group effect and exact grouped likelihood below are our derivation,
+not a scVI result imported to tissue supports. BLEEP remains the preceding
+reference-readout foundation, not a sufficient count observation model.
+
+For each active gene g and observed native support i in reported group d, use
+
+    h_i=tanh(x_i U+a), A_ik=softplus(h_i W_k+b_k),
+    B_kg=softmax_g(C_k), mu_ig=sum_k A_ik B_kg,
+    u_dg ~ Gamma(shape=kappa, rate=kappa),
+    Y_dig | u_dg,H ~ Poisson(u_dg*mu_ig).
+
+One fold-wide image scaler is fitted on all its training groups and used
+unchanged during that fit and held deployment. No episode-wise key coordinates
+or reference lookup remain. B rows are positive normalized *count programs*,
+learned from paired native counts, not named cell types or PBMC programs. A is
+unbounded panel-count mass; the resulting scene mean is free. Initial K=3 is a
+finite construction choice, not an estimated number of biological states.
+Genes with all-zero fitting counts are explicitly inactive with prediction0.
+Missing assays are omitted before sums; observed zeros contribute exposure.
+
+Let T_dg=sum_observed Y_dig and S_dg=sum_observed mu_ig. Integrating u exactly
+gives negative log likelihood, up to the fixed sum log(Y!):
+
+    ell_dg = lgamma(kappa)-lgamma(kappa+T_dg)-kappa*log(kappa)
+             +(kappa+T_dg)*log(kappa+S_dg)
+             -sum_observed Y_dig*log(mu_ig).
+
+Fit sum_d sum_g ell_dg/(D*N_d), with N_d observed-entry count, plus fixed parameter
+ridge. This is equal-group composite likelihood, not the old raw-MSE objective.
+The marginal count law has E[Y_ig|H]=mu_ig and
+Cov(Y_ig,Y_jg|H)=mu_ig*mu_jg/kappa for distinct supports in one group. Thus many
+same-group count deviations are not silently treated as independent support for
+an image effect. Equivalently, the group gene total follows a negative binomial
+and its conditional allocation is multinomial; no observed total is supplied at
+prediction. Conditional Poisson independence is an assumption, not a finding
+about the actual spatial dependence.
+
+The observed-entry mean covector is exactly
+
+    d ell_dg/d mu_ig = (kappa+T_dg)/(kappa+S_dg) - Y_dig/mu_ig.
+
+Backpropagate through A and B: dA=c B^T, dB=A^T c, followed by softplus and row
+softmax derivatives and the H network. With kappa=exp(rho), the rho derivative is
+kappa times `psi(kappa)-psi(kappa+T)-log(kappa)-1+log(kappa+S)
++(kappa+T)/(kappa+S)`. Learn one shared dispersion parameter rather than claiming
+four groups identify a separate dispersion for every gene. Stable log-gamma,
+digamma, log-softplus and positive log-sum-exp mean evaluation are required.
+Use a finite full-group Adam schedule and record all finite outcomes; no latent
+optimizer, variational sampling, larger cap or rho grid is part of this operation.
+Initialize kappa1, small seeded deviations of B around the fitting mean profile,
+and masses around fitting panel total/K; symmetry must not leave all K programs
+identical. Select the fixed-schedule checkpoint by the declared marginal objective;
+report native raw MSE separately, since likelihood improvement does not guarantee
+its improvement. Preserve the constant predictor as an actual comparator.
+
+At deployment integrate the unseen group effect under its fitted prior, returning
+mu(H), never the training posterior mean (kappa+T)/(kappa+S). Save the one scaler,
+U,a,W,b,C,rho, active genes, base/feature identity and finite fit history. Training
+posterior source effects may be saved only as diagnostics. All outer-held states
+exclude that group's observations and use the same training chart at prediction.
+There is no RNA bank, target-size factor, new source posterior fit or target RNA
+at inference. The model also supplies a conditional covariance under its stated
+law; calibration remains unverified. Work is O(N(FH+HK+KG)) per step plus grouped
+reductions, with no quadratic reference-pair cost or hidden nested fits.
+
+Strong controls isolate the actual change: the same mean parameterization under
+ordinary Poisson likelihood (kappa→infinity); independent per-entry NB with the
+same marginal mean/dispersion but no shared group covariance; the strong direct
+raw-MSE head and Fmean. This is not merely swapping a loss and claiming biology:
+the proposed contribution is explicit group-structured observation marginalization
+with deployable H-only native means. It may lose if source shifts are predictable
+biology that the random effect absorbs, if remaining spatial/count noise violates
+the law, if three positive programs restrict gene composition, or if four groups
+cannot estimate transferable effects. A relevant broader native panel could make
+program interpretation less narrow, but would be a separate prospective input
+change; the failed15-gene endpoint remains intact.
+
+**Next technical step:** implement an independent source_marginal_count_field
+with exact grouped likelihood/gradient and positive program mean; first resolve
+its integration, derivative and unseen-group inference contracts on constructed
+inputs. No new real study, source edit or scientific claim is released by this
+post-pilot note. This selects a code-ready internal operation, not a final mainline.

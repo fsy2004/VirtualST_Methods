@@ -6,7 +6,8 @@ Authority: [PLAN](../PLAN.md), [STATE](../STATE.md), [project.json](../knowledge
 |---|---|---|
 | Research and source selection | PLAN, project.json, thread_registry | One goal/plan and nonoverlapping writer scopes -> selected current internal task |
 | H-only native feature boundary | virtualst.stagewise_native_risk.FixedFeatures | Fixed image/context/native recipe, ordered feature and support IDs -> immutable descriptors; real image extraction remains external to the current molecular slice |
-| Current native molecular-measure operation | virtualst.native_measure_retrieval | H-only queries and explicit fitted native-profile bank -> raw native expectations with learned keys/amplitude, group-excluded tasks/nested outerCF; prospective utility unknown |
+| Current construction, spec only | math_ai_transfer section14 post-pilot | Proposed positive molecularprogram means and exact shared group-effect count marginalization; code not implemented |
+| Latest tested native retrieval | virtualst.native_measure_retrieval | H-only queries plus fitted native bank -> raw expectedcounts; F-only pre-transfer all4groups worsemean, retained negative comparator |
 | Strong unbounded direct control | virtualst.direct_native_field | F-only scaled H descriptors -> independent positive native counts with changing means, no reference bank |
 | Retained exchange/control | molecular_exchange_field and gene_conditioned_field | Molecular exchange or same-information direct bounded allocation; constructed-only evidence |
 | Retained rank1 control | virtualst.molecular_spatial_field | Same-rank molecular/native-PC loading -> fixed-budget allocation; F-only learned molecular loses PC, no fieldHutility |

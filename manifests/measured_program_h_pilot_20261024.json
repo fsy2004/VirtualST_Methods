@@ -3,10 +3,10 @@
   "study_id": "KANG_PROGRAM_H_NATIVE_DEVELOPMENT_20261024",
   "decision": "D375",
   "registered_utc": "2026-10-24T12:44:02.870498+00:00",
-  "status": "REGISTERED_BEFORE_H_COUNT_VALUES_AND_MODEL_OUTCOMES",
-  "source_commit": "61722a8da48d9bac32ef895b34679b208e7d607e",
+  "status": "REGISTERED_ENGINEERING_RETRY_SAME_SCIENTIFIC_CONTRACT",
+  "source_commit": "e4836ffad78be01dab4353e7c9228751b2f41899",
   "script": "tests/molecular_native_measure/run_measured_program_h_pilot.py",
-  "script_sha256": "1c64410ec27adfabee8b926b16c4c89d985601bc4e23a0ddb8372ccfae395028",
+  "script_sha256": "6edea32b2609e68c604dfd95cad77068afe62a9fd9d6616b2928eb7ae20ad1b2",
   "input_intake": {
     "path": "knowledge/methods/molecular_grounded_virtualst/h_image_intake.json",
     "sha256": "559e98ac1d7a367e7d5323800b0404e966928f9d476cc543cd62aad6e494803b"
@@ -72,14 +72,34 @@
   "primary": "Equal-reported-Hgroup mean raw observed native count MSE across fixed15genes; report all4groups/all7arms and compareFmean",
   "secondary": "Contrast-projected native count error only; not measured tissueIFN response",
   "truth_rule": "All7arms\u00d74H complete predictions saved+hashseal before any H count numerical reader; held headers/spot IDs/input byte hashes previously inspected as metadata",
-  "output": "work/research_hub_20261016/molecular_native_measure/measured_program_h_pilot/run01",
+  "output": "work/research_hub_20261016/molecular_native_measure/measured_program_h_pilot/run02",
   "budget": {
-    "wall_seconds": 180,
+    "wall_seconds": 176.1090000000113,
     "rss_bytes": 2000000000,
     "encoder_forwards": 0,
     "total_adam_steps": 1500
   },
   "failure_rule": "Preserve partialmodel/progress/error/deadline; nocap/seed/gene/thresholdrescue; incomplete study not scored as primary success",
   "authorization_basis": "Ongoing direct continuous VirtualST method research; one bounded local development comparison using existing protected inputs and measured reference, no new resource/download/install/server or final-mainline selection",
-  "scientific_scope": "Adaptive development one source/four reported H groups; not independent confirmation, clinical generalization or causal response"
+  "scientific_scope": "Adaptive development one source/four reported H groups; not independent confirmation, clinical generalization or causal response",
+  "registered_protocol_version": "863a3a57925ec626feb2f610c669e565ac9da3cf:manifests/measured_program_h_pilot_20261024.json",
+  "registered_source_commit": "61722a8da48d9bac32ef895b34679b208e7d607e",
+  "attempts": [
+    {
+      "schema": "virtualst.bounded_H_native_execution.v1",
+      "study": "KANG_PROGRAM_H_NATIVE_DEVELOPMENT_20261024",
+      "status": "ERROR",
+      "exit_code": 1,
+      "budget_stop": null,
+      "wall_seconds": 3.8909999999887077,
+      "peak_owned_rss_bytes": 134098944,
+      "rss_sample_seconds": 0.2,
+      "source_commit": "61722a8da48d9bac32ef895b34679b208e7d607e",
+      "output": "work/research_hub_20261016/molecular_native_measure/measured_program_h_pilot/run01",
+      "scientific_outcome": "unscored pre-fit serialization error; no H numeric labels accessed",
+      "reason": "duplicate endpoint/basal_pc1 axis and metric keyword names in geometry archive"
+    }
+  ],
+  "source_change": "Only geometry NPZ key namespace corrected; panel/models/seed/loss/steps/score unchanged",
+  "total_study_wall_seconds": 180
 }

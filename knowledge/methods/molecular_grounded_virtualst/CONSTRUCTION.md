@@ -5,7 +5,8 @@ models supply a reusable **family of molecular observables**; an H&E model learn
 their native-support mixing measure. This can predict basal expression and query
 how the same inferred mixture would express a different molecular response.
 Scientific efficacy and response validity remain UNKNOWN. The single module is a
-constructed mechanism prototype; no molecular weights or real data were loaded.
+constructed mechanism prototype; one frozen two-fit discriminator has run. No
+molecular weights or real data were loaded.
 The existing stagewise learner remains a reusable baseline, not the final method.
 
 ## Useful operation and why it is worth constructing
@@ -243,6 +244,55 @@ query information, not that molecular foundation grounding helps real tissue.
 After that signal the next useful step is a small existing-data panel-transfer
 test with a real molecular bank, not an immediate broad checklist or benchmark.
 No weights/downloads/server or real-data run is authorized by this document.
+
+## First constructed outcome and next algorithm iteration
+
+Root ran the single discriminator once at source
+`04bb1a5e12bd8c9aa9e480a67743a90924f6a223`; exit0, measured wall1.9762976s.
+Authoritative saved evidence is
+`work/research_hub_20261016/molecular_native_measure/constructed_discriminator/run01/`
+(`result.json`, `predictions.npz`, `stdout.txt`). The result was reread for this
+update; no code, seed, cap or fitting change followed it.
+
+| Held constructed quantity | Molecular measure | Matched comparison |
+|---|---:|---:|
+| Basal native MSE | 1.1806448679445072e-5 | direct:9.374706222737805e-6 |
+| Response MSE | 1.5254678403721076e-4 | direct+known operator:1.7719891586159115e-4 |
+| Response MSE, same learned amplitudes | 1.5254678403721076e-4 | pooled-state decoding:2.504678435707793 |
+| Bank gene absent from fitting panel, MSE | 1.5388817650715827e-5 | no new-gene comparator in this check |
+
+The measure lost basal accuracy to the direct head, while its response error was
+slightly lower than the strong direct-plus-known-operator control. The much larger
+pooled-state error demonstrates the intended nonlinear aggregation distinction
+under the supplied molecular law. It does not demonstrate that a positive
+mixture parameterization is generally better: the direct head plus the same
+known operator was already strong and produced no negative inferred amplitudes
+in this case. The exact square witness was1 versus0 and the affine control agreed.
+The retained basal-alias case admitted response1 or4 at identical basal counts.
+These findings support keeping observable expectation and improving its learning
+bridge; they neither establish real molecular-foundation benefit nor reject
+molecular grounding because the current native head lost.
+
+The next constructive operation is **joint basal/response coreset learning**.
+The present two-state invertible basal bank gives the direct model an exact
+linear route to all query outputs. Its central unsolved question is therefore
+which information a compact bank should preserve, rather than another seed or
+longer fit. For a richer reference bank and a fixed smaller K, construct centers
+using basal-profile error plus response-observable error, with the same normalized
+coordinate scale and fixed prototype budget. Average decoded responses within
+each center as now, and learn the H amplitudes against the resulting basal bank.
+Compare this response-aware compression to basal-only compression and the strong
+direct-plus-operator route. A useful gain would be retention of nonlinear query
+information at comparable basal approximation/learning error; a basal degradation
+would motivate an image-predictable observable basis or Construction B's response
+metric, not a larger generic validation queue.
+
+This is an algorithm design target, not a newly launched run. The current
+`compress_bank` is an equal-weight reference coreset and remains untested. Its
+next internal revision should use the bank's actual reference weights and expose
+the basal/response tradeoff before fitting H; there is no reason to assume equal
+reference weight matches every native mixture. No real bank or pretrained
+foundation was evaluated, and no causal response claim follows from this run.
 
 ## Source trace and reading limits
 

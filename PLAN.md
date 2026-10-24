@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version14.2 / D365-D366 /2026-10-24. One repo and H&E-to-native-expression goal. Scientific thinking/code: Astra/low; coordination/verification:6.1-sol/ultra. No fallback/runtime attestation.
+Version14.3 / D365-D367 /2026-10-24. One repo and H&E-to-native-expression goal. Scientific thinking/code: Astra/low; coordination/verification:6.1-sol/ultra. No fallback/runtime attestation.
 
 ## L0 — Useful outcome
 
@@ -22,9 +22,10 @@ D366 current candidate: H-conditioned nonnegative molecular-state measure, with 
 
 1. DONE D363 reset/Recycle Bin recovery and failure map; old resource/backtracking queues stay stopped.
 2. DONE D365 minimal stagewise learner and14-test constructed batch/independent review. Retain one earlier tested snapshot plus Git source; no vNN clones.
-3. IN PROGRESS: two Astra/low scopes learn original molecular and math/AI mechanisms, internally revise complete constructions, and implement one lean positive operation. Root maintains plan/index/Git.
-4. Run one small decisive constructed discriminator after source freeze, with a meaningful simple comparator and losing regime. Record actual positives/failures; repair the responsible operation when warranted. Do not add broad check matrices before a useful signal.
-5. When a mature mechanism and useful signal exist, prepare a fair finite real comparison and needed resources. Preserve old endpoints/data-use history. Broad validation follows evidence; final mainline/material resources remain human decisions.
+3. DONE D367: original molecular and conditional-observable source transfer, R0-R4 internal revisions, lean molecular_native_measure implementation (04bb1a5), and one coherent response-metric alternative. Source/reading limits live in the construction record.
+4. DONE: single two-fit known-law discriminator,1.976s. Native MSE25.9394% worse than direct; response MSE13.9121% better than direct+same-known-operator. Exact nonlinear/affine and alias witnesses retained. Independent saved arithmetic checked; real utility UNKNOWN, compression untested.
+5. NEXT internal construction: joint basal/response state compression with reference weights at fixed state budget, preserving response observables while improving native learning; consider the response-metric alternative if the fixed cone limits native fit. Reuse existing code and actual outcomes, not seed/cap rescue.
+6. With a mature useful signal, prepare a small real panel-transfer/response-relevant comparison and necessary molecular bank. Broader validation follows evidence; preserve endpoints/data-use history and human ownership of final mainline/material resources.
 
 ## Resources and continuity
 

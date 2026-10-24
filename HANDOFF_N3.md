@@ -1,10 +1,10 @@
-# V033 anchored handoff — D366
+# V033 anchored handoff — D367
 
 Owner 01a16d21-6cc3-74a3-adac-b2e01268b163; V032 01a16bf1-fdf1-7933-920c-9f519d8719f9 permanently stops canonical/source/test/index/Git/server writing after actual-ID FINAL_ACK. Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; Documents/Codex is chat entry only. Read full mandate and sole PLAN14.0 separately, then current principles/STATE.
 
 Latest user: continue advancement after whole-project organization, failure reassessment and innovation reset; use gpt-6-astra/low for scientific thought/code, gpt-6.1-sol/ultra for root/verification. No fallback/runtime attestation. Recycle Bin-only deletion; never empty it. Final mainline/material resources remain user-owned.
 
-IMMEDIATE: follow PLAN14.2/D366. Prior art and one finite failure do not veto useful improvement. Concentrate on original molecular/math-AI algorithm construction and internal revisions; tiny decisive checks, broader evidence after useful signal. Two Astra/low scopes own knowledge/methods/molecular_grounded_virtualst/ construction/transfer records and the lean molecular_native_measure source/discriminator. No competing canonical writer.
+IMMEDIATE: follow PLAN14.3/D366-D367. Prior art and one finite failure do not veto useful improvement. Concentrate on original molecular/math-AI algorithm construction and internal revisions; tiny decisive checks, broader evidence after useful signal. Molecular-native-measure source04bb1a5 and one1.976s known-law discriminator are complete; native loss/response gain are preserved in construction.json. Next internal operation is fixed-budget joint basal-response compression/reference weights and native learning bridge. Compression is untested. All scientific writers stopped; root retains sole canonical ownership.
 
 D365 baseline completed: src/virtualst/stagewise_native_risk at e6f787a,14constructed checks PASS1.437s plus independent saved-state/source review. implementation.json records exact limits. Reuse fixed-descriptor learner without generic rechecking; real utility unknown. Latest mainline remains user-owned.
 

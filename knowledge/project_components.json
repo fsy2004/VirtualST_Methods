@@ -1,8 +1,31 @@
 {
   "schema": "virtualst.project_components.v1",
   "date": "2026-10-24",
-  "authority": "D365 implementation and D366 direct-user priority",
+  "authority": "D365-D367",
   "active": [
+    {
+      "id": "method:molecular_native_measure",
+      "path": "src/virtualst/molecular_native_measure.py",
+      "status": "CONSTRUCTED_PROTOTYPE_KNOWN_LAW_SIGNAL_NATIVE_LOSS",
+      "purpose": "H-predicted positive molecular state measure integrated against basal/response queries",
+      "inputs": [
+        "identified frozen H descriptors",
+        "fit-boundary native counts/masks/groups",
+        "declared positive molecular observable bank"
+      ],
+      "outputs": [
+        "basal/new-bank-gene expression",
+        "molecular response scenario queries",
+        "small state and actual learning history"
+      ],
+      "dependencies": [
+        "virtualst.stagewise_native_risk.FixedFeatures and observed-entry reducers",
+        "legitimate molecular bank/units/operator for future real use"
+      ],
+      "spec": "knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md",
+      "manifest": "knowledge/methods/molecular_grounded_virtualst/construction.json",
+      "scientific_gain": "UNKNOWN"
+    },
     {
       "id": "method:stagewise_native_risk",
       "path": "knowledge/methods/stagewise_native_risk",

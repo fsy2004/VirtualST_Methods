@@ -1,13 +1,13 @@
 {
   "schema": "virtualst.thread_registry.v2",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "D366_CONSTRUCTIVE_MOLECULAR_METHOD_ITERATION",
+  "coordination_status": "D367_PROTOTYPE_COMPLETE_NEXT_INTERNAL_COMPRESSION",
   "central_hub": {
     "thread_id": "01a16d21-6cc3-74a3-adac-b2e01268b163",
     "host": "local",
     "title": "VirtualST 项目中枢 V033：分阶段原生风险学习实现",
     "canonical_ownership": "SOLE_CANONICAL_SOURCE_TEST_INDEX_GIT_OWNER_V033_AFTER_D364_ACK",
-    "latest_decision": "D366",
+    "latest_decision": "D367",
     "status": "SOLE_ACTIVE_OWNER",
     "continuation_receipt": "manifests/continuation_20261024_hub_v032.json",
     "predecessor_thread_id": "01a16bf1-fdf1-7933-920c-9f519d8719f9",
@@ -30,18 +30,20 @@
   "current_scientific_process": null,
   "resource_repair_queue": "CANCELLED_BY_DIRECT_USER_D363_RESET",
   "current_scientific_frontier": {
-    "method_id": "molecular_grounded_virtualst",
-    "status": "ASTRA_LOW_CONSTRUCTION_IN_PROGRESS",
+    "method_id": "molecular_native_measure",
+    "status": "KNOWN_LAW_SIGNAL_NATIVE_LOSS_REAL_GAIN_UNKNOWN",
     "baseline": "src/virtualst/stagewise_native_risk",
     "implementation_evidence": "knowledge/methods/stagewise_native_risk/implementation.json",
-    "real_gain": "UNKNOWN"
+    "real_gain": "UNKNOWN",
+    "spec": "knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md",
+    "manifest": "knowledge/methods/molecular_grounded_virtualst/construction.json"
   },
   "maintenance_job": null,
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/thread_registry.json",
   "model_policy": "knowledge/model_policy.json",
-  "latest_decision": "D366",
+  "latest_decision": "D367",
   "maintenance_completion": "archive/project_reset_20261024/cleanup_summary.json",
-  "source_agents": "STAGEWISE_SOURCE_TESTS_FROZEN; TWO_ASTRA_LOW_CONSTRUCTION_WRITERS",
+  "source_agents": "ALLSTOP",
   "sidebar": {
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST 方法研究"
@@ -52,15 +54,15 @@
       "id": "/root/stagewise_core",
       "requested_model": "gpt-6-astra",
       "effort": "low",
-      "write_scope": "knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md and construction.json",
-      "status": "MOLECULAR_ALGORITHM_CONSTRUCTION"
+      "write_scope": "knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md,construction.json; src/virtualst/molecular_native_measure.py",
+      "status": "COMPLETED_ALLSTOP"
     },
     {
       "id": "/root/stagewise_tests",
       "requested_model": "gpt-6-astra",
       "effort": "low",
-      "write_scope": "knowledge/methods/molecular_grounded_virtualst/math_ai_transfer.md",
-      "status": "PRIMARY_MATH_AI_CONSTRUCTION"
+      "write_scope": "knowledge/methods/molecular_grounded_virtualst/math_ai_transfer.md; tests/molecular_native_measure/run_discriminator.py",
+      "status": "COMPLETED_ALLSTOP"
     },
     {
       "id": "/root/stagewise_verify",

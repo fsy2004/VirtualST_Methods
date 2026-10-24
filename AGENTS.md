@@ -1,3 +1,21 @@
+# Current / D358 / PLAN13.66 / V031
+
+NEW positive native projection/group-held-out morphology TRAINING has one complete8-PASS constructed intake in knowledge/research_hub_20261016/image_native_projection_v001/source_intake_v001.json. This establishes computational behavior on fake8dim, not real utility/full768 scaling. Existing negative v003 remains frozen. D358 accepted bounded-memory cache/replay/sufficient-quadratic mathematics; NEW siblingv002 source follows knowledge/research_hub_20261016/image_native_projection_v001/bounded_projection_learning_root_intake_v001.json. No realcard/server release. Root owns canonical/Git; Astra-low constructs/codes and Sol-ultra verifies.
+
+Earlier dated entries below are historical.
+
+# Current / D356 / PLAN13.64 / V031
+
+Joint root30/app20 review is complete; next35/25. See knowledge/research_hub_20261016/project_reanchor_hub031_v001.md and the sole PLAN/STATE. D353 v003 remains a verified negative adaptive result. D354 accepted positive native projection/group-held-out morphology TRAINING is next for NEW isolated source implementation, followed by necessary constructed checks. Root V031 owns canonical/index/Git; Astra-low constructs/codes, Sol-ultra verifies. Server OFFLINE, final mainline user-owned.
+
+All dated entries below are historical; their old pending queues do not execute.
+
+# D355 / Sole V031 owner; due review then implementation
+
+D355 FINAL ACTUAL-ID REGISTRATION / 2026-10-24T01:14:26.500504+00:00: immutable V031 READ_ONLY READY independently verified; sole hubV031 01a16b71-99e3-7553-96ba-82a30396ef32. V030 01a169b5-4adf-7bb0-abc9-b9d6a4d72806 permanently ALL shared/source/test/canonical/index/Git/server writes and execution STOPPED after this final registration. All preserved source/evidence groups and original ordered14groups796occurrences MATCH; current40science+v003tools2 unchanged. D353 verified primary -20.0871percent/bestwide+17.2120percent remains frozen; D354 positive projection/group-trained morphology remains mathematical/UNIMPLEMENTED. No job/realcard/retry/server. Root30/review25 and app20/review15 JOINT REVIEW DUE: complete bounded actual-source full-stack classification/per-part plans after ACK before new science/direction release, then IMPLEMENT accepted D354 withAstra-low/Sol-ultra. Same solePLAN13.63/repo; finalmainlineuser-owned. Current transfer records UNCOMMITTED atop 3a0658bb7f04c06027bd141624ca0e8fa75fd288; prior finalprivate24RAWreceipt preserved, scoped inspected sync authorized.
+
+Earlier dated records below are historical.
+
 # D354 / Current result and source frontier
 
 For current image-method work read STATE.md and the D354 root intake in knowledge/research_hub_20261016/image_context_study_v001/post_grouped_reconstruction_root_intake_v001.json. The v003 study is closed and independently verified below its fixed primary minimum; the new mechanism is mathematical only.

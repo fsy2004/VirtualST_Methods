@@ -1,0 +1,122 @@
+{
+  "schema": "virtualst.hub031.bounded_review_receipts.v001",
+  "decision": "D356",
+  "root_readcoverage": "knowledge/research_hub_20261016/project_reanchor_hub031_v001.md",
+  "code_reviewer": {
+    "task": "/root/readonly_pin_audit",
+    "requested": "gpt-6.1-sol/ultra",
+    "status": "STOP",
+    "full": [
+      "src/virtualst/image_context_study_v001/*.py (8files)",
+      "src/virtualst/image_context_measure_v002/*.py (8files)",
+      "src/virtualst/native_context_measure_v001/model.py"
+    ],
+    "selected": {
+      "src/virtualst/native_response_optimized_v001/imaging.py": [
+        [
+          142,
+          194
+        ],
+        [
+          311,
+          346
+        ],
+        [
+          364,
+          479
+        ]
+      ],
+      "src/virtualst/native_context_measure_v001/contracts.py": [
+        [
+          1,
+          47
+        ]
+      ],
+      "knowledge/research_hub_20261016/project_reanchor_hub027_v001.md": [
+        [
+          1,
+          24
+        ],
+        [
+          27,
+          45
+        ],
+        [
+          58,
+          65
+        ]
+      ],
+      "knowledge/research_hub_20261016/image_context_study_v001/post_grouped_reconstruction_v001.md": [
+        [
+          1,
+          24
+        ],
+        [
+          51,
+          75
+        ]
+      ]
+    },
+    "findings": [
+      "RoleTail.forward not required bothviewCLS; newadapter necessary",
+      "oldfullF RNAmean/Poissontrainer/headschema incompatible with newfoldNNLS",
+      "Graph/Scene/Bank auth and fullscene-subset engineering reusable"
+    ],
+    "operations": "zero writes/imports/tests/payload/network"
+  },
+  "evidence_reviewer": {
+    "task": "/root/review_evidence_parts",
+    "requested": "gpt-6.1-sol/ultra",
+    "status": "PERMANENT_ALLSTOP",
+    "full": [
+      "knowledge/research_hub_20261016/project_reanchor_hub026_v001.md",
+      "knowledge/research_hub_20261016/project_reanchor_hub027_v001.md",
+      "knowledge/model_policy.json",
+      "knowledge/research_hub_20261016/image_context_study_v001/post_grouped_reconstruction_root_intake_v001.json"
+    ],
+    "selected": {
+      "STATE.md": [
+        [
+          1,
+          130
+        ]
+      ],
+      "README.md": [
+        [
+          1,
+          90
+        ]
+      ],
+      "docs/ARCHITECTURE.md": [
+        [
+          1,
+          80
+        ]
+      ],
+      "docs/tasks/T8-he-st-measure.md": [
+        [
+          1,
+          24
+        ]
+      ],
+      "knowledge/reading_index_summary.json": [
+        [
+          1,
+          80
+        ]
+      ]
+    },
+    "field_selected": [
+      "D353resultstatus/childseconds/primary/all6/audit/limits/resources",
+      "localdatainterfaces schema/cache/held/panelorigin/A1metadata",
+      "registryownership/STOP/currentprocess andcyclecounterfields"
+    ],
+    "findings": [
+      "No basis to reopen direction or prolong review; implement D354",
+      "architecture/T8/README/currentprivate pointers andreadingsummary stale; root reconciled",
+      "adaptive1source4reportedgroups notindependentdonors; oldcostnotnewmechanismproof"
+    ],
+    "operations": "zero writes/imports/tests/payload/network"
+  },
+  "limits": "Selected/truncated output is not fullcontent; sourcefile inventory notmethod/papercount; no new originalpaper reread"
+}

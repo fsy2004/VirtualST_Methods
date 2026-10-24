@@ -1,0 +1,1050 @@
+{
+  "schema": "virtualst.image_native_projection.source_intake.v001",
+  "decision": "D357",
+  "recorded_utc": "2026-10-24T02:04:45.425442+00:00",
+  "status": "COMPLETE_EIGHT_NEW_CONSTRUCTED_CONTRACTS_NO_SCIENTIFIC_VALIDATION",
+  "source_package": "src/virtualst/image_native_projection_v001",
+  "source_contract": {
+    "path": "coordination/research_hub_20261016/IMAGE_NATIVE_PROJECTION_SOURCE_v001.json",
+    "bytes": 1603,
+    "sha256": "7005dfe9f706e4f1d04b4628d657d3fe3690c5d933137d6618b46c0f0aba39c2"
+  },
+  "accepted_math": {
+    "path": "knowledge/research_hub_20261016/image_context_study_v001/post_grouped_reconstruction_root_intake_v001.json",
+    "bytes": 3409,
+    "sha256": "7c1e71e2dfe39bdfa6d010a385af2882029eec0e780b0677bd3a6a93ee34ed0b"
+  },
+  "sources": [
+    {
+      "path": "src/virtualst/__init__.py",
+      "bytes": 83,
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/__init__.py",
+      "bytes": 80,
+      "sha256": "e5d79315ff987d1db94dcfec61b02b05f315a2d11c8883a9e4b306570b986a95"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/card.py",
+      "bytes": 16162,
+      "sha256": "b3a4d236088ebee27fc3862b67409dfd458ea4d23cbad8fb8c2a859c38f829ba"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/checks.py",
+      "bytes": 3887,
+      "sha256": "73a4f916d0b30af0671848cfc268bfde6c309a9c28d9724e2735f60c5ec29ba0"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/contract.py",
+      "bytes": 5364,
+      "sha256": "de890ac801879a86f31c60e48790f6249c723f406fc1a985a7929475ca42db82"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/geometry.py",
+      "bytes": 5043,
+      "sha256": "3ffd878d41b310d8ef6717c8465341e0d903d7db48b75bccf4e492e92e47e232"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/inputs.py",
+      "bytes": 3980,
+      "sha256": "9f2cc6196e7be3d77aa2edf08265e625c7e9dd227cf15ff2c47fd3708386bd1f"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/loader.py",
+      "bytes": 8252,
+      "sha256": "81363eb962f9053ca91bd5a930135ed25932c2c99b27e00f1d591d78bf270b50"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/model.py",
+      "bytes": 11009,
+      "sha256": "d6cb5cd48b162ebcd5a68d6bc6ec0241f9479c330480a1e224eefb004706b4d8"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/persistence.py",
+      "bytes": 18777,
+      "sha256": "2a9d4e5e970ee61494b2874f0e8b58fc684bf3d255e13ff8eaba35346954c640"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/preflight.py",
+      "bytes": 3529,
+      "sha256": "1c8ba742e90c181240cf4ec52091729e14d4e3d376a4da158e145e3fc0391d4d"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/probe.py",
+      "bytes": 20937,
+      "sha256": "1a6649acde6dad2bc6b613fb72154bcdf816e82d3a89e0e35b39e26ddc09acd5"
+    },
+    {
+      "path": "src/virtualst/image_context_measure_v002/__init__.py",
+      "bytes": 419,
+      "sha256": "cb95e8552a9e7e71b819bdee239fcab3f9b9f2af9a1c221f8ca2f73eaeede0f5"
+    },
+    {
+      "path": "src/virtualst/image_context_measure_v002/adapters.py",
+      "bytes": 2646,
+      "sha256": "344ac6a73bcc64f7d8c2bea0c701e7680f659f735c7a8e33b7b32a99fd4e9457"
+    },
+    {
+      "path": "src/virtualst/image_context_measure_v002/contracts.py",
+      "bytes": 2347,
+      "sha256": "06129935d311e6b9296bf6f7436350c3fa94fa3a36ebd6509796d6290109a86e"
+    },
+    {
+      "path": "src/virtualst/image_context_measure_v002/geometry.py",
+      "bytes": 1099,
+      "sha256": "287e2172c8a176477421a34f5d65bd750a85cfcc9bf9047d93a818884f7acfb0"
+    },
+    {
+      "path": "src/virtualst/image_context_measure_v002/layout.py",
+      "bytes": 4043,
+      "sha256": "c615ab5964c896b726c241d0b95974445040ee89bf3332596fc0a0e5e6abc7de"
+    },
+    {
+      "path": "src/virtualst/image_context_measure_v002/model.py",
+      "bytes": 2700,
+      "sha256": "218efbb57efc301f3a879113b8cfe45f58a85488bf9fefaa28fece57cfb621d0"
+    },
+    {
+      "path": "src/virtualst/image_context_measure_v002/persistence.py",
+      "bytes": 6008,
+      "sha256": "92a4f8530b6cc8e7753e2143147c9e355c5f0d7b9e79b54c4e9608b576224fba"
+    },
+    {
+      "path": "src/virtualst/image_context_measure_v002/training.py",
+      "bytes": 3057,
+      "sha256": "2a6d5d0f3c0e0be19dfe71a1b64878c45a54c2b4e055308b6a8a44c8fd7e536c"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v001/__init__.py",
+      "bytes": 399,
+      "sha256": "38952a02c30dca0164acf61b339c6b6e56697bd79b71351448b077bd4d726654"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v001/adapters.py",
+      "bytes": 7097,
+      "sha256": "0584068731f1b5427e36978a9a7a6f1fd7d00b306aeb56035f6c1425e525e36c"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v001/contracts.py",
+      "bytes": 1628,
+      "sha256": "adadd69785b057c7cd5cc585fc19dc2198ddd964fd6d75b590de997b941a97f9"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v001/features.py",
+      "bytes": 6131,
+      "sha256": "60124c371757f5af8bbf1f114b82ff8464c463debfbc54b24524f403a3d31682"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v001/head.py",
+      "bytes": 4563,
+      "sha256": "7e26603115c8650a8530d5579928506f6c8eb38f047e12902e0d97d8ef6bb637"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v001/persistence.py",
+      "bytes": 11862,
+      "sha256": "3a8de2d727ea3221ec5fb5c5133a600b910e5e3807ad1be69d53e4b8b335ecfd"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v001/training.py",
+      "bytes": 8892,
+      "sha256": "de9ae95a3430b4f157048cc4c22c059fae6d78fb596e350a3168803891b36ba3"
+    },
+    {
+      "path": "src/virtualst/native_context_measure_v001/__init__.py",
+      "bytes": 423,
+      "sha256": "79a3481eef1ac3234b31d4ebf3b655243758a64e4c07519c827a09cf09530fea"
+    },
+    {
+      "path": "src/virtualst/native_context_measure_v001/contracts.py",
+      "bytes": 4280,
+      "sha256": "dda97bf23e33ecb1eb9b37b2417d441a4acc5412cea0bf89bb76c994044af65c"
+    },
+    {
+      "path": "src/virtualst/native_context_measure_v001/learning.py",
+      "bytes": 3734,
+      "sha256": "dc8ff8a190dbb99f6c54d5d88c60b38949918737c1b79ef0f3ccb9aa17096542"
+    },
+    {
+      "path": "src/virtualst/native_context_measure_v001/model.py",
+      "bytes": 2860,
+      "sha256": "6887b1682ab2e93c14c3395d99c9688da9c9dc72c3b2a64869c959ed381100ef"
+    },
+    {
+      "path": "src/virtualst/native_context_measure_v001/objective.py",
+      "bytes": 2130,
+      "sha256": "21d969c44f3f640121a181e1f674d823c5caf328da46ef2640b287037f05acc9"
+    },
+    {
+      "path": "src/virtualst/native_context_measure_v001/persistence.py",
+      "bytes": 4245,
+      "sha256": "847192d6cb14df8e3bdc1b676651a8d8b3d0fa40f3742895d208a85871a2e1c6"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/__init__.py",
+      "bytes": 725,
+      "sha256": "f2aca8f130535bd0d21c1a0fadf2dc5ffd6a9e824960782e5416cb5e4fe48642"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/adapters.py",
+      "bytes": 12724,
+      "sha256": "8b1d7599f287000f24b95db4da90c75b52ddfd163b03d4c8991c51f4bff8ff09"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/assay_cache.py",
+      "bytes": 20422,
+      "sha256": "49ad0412f23d5b483cf575a06ecef205801904f8b50e3e04085070f342289d36"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/contracts.py",
+      "bytes": 5038,
+      "sha256": "57030dd4ef2696fda0ea16ea7c3b3634dbf8e04339595cdba1f62782567a5eb3"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/imaging.py",
+      "bytes": 37617,
+      "sha256": "5bbb9ed18f58bca3feacd5320b4657627fb21758fe85b2bf9ef2b4f55eeb5fff"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/learning.py",
+      "bytes": 26970,
+      "sha256": "ce43cb807d8fe5db2efc2e9d133660913a319333f300a667cf9340bd7593059a"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/model.py",
+      "bytes": 35792,
+      "sha256": "48470e7a42b45cb714c6d8ef517d3f66facf94434a59a62bc4631d308b64b442"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/operator.py",
+      "bytes": 15385,
+      "sha256": "2a303f730c485385938b8d6027b2aff6ee21da1bfa8546d1e824e2633b13971e"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/persistence.py",
+      "bytes": 25410,
+      "sha256": "d90968944ba79b175ed8411672d2e12cc0eb7df35181b6b24f58013b42522347"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/preparation.py",
+      "bytes": 29610,
+      "sha256": "7d936e54560a56f7e21235588d348f5e9a5234d77f84307f4c38555a9f936f0f"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/source.py",
+      "bytes": 36614,
+      "sha256": "5f7528461dc9ca54bd1f5c1234feada0880586032ab822b0360b2996977ae3f0"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/study.py",
+      "bytes": 20351,
+      "sha256": "f6375dbf5da77f7b0004d898dcaf1dfe358f2efc32886620148fdd7fce061a0d"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/__init__.py",
+      "bytes": 87,
+      "sha256": "4f947b10e0d363a6a2be6115739010e27e4b45840d4e3a04e1b037d3a646e913"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/contracts.py",
+      "bytes": 11540,
+      "sha256": "117164757ee8d1c35b8b2ca8ed65baabb93cb202bf385557ca8dbede868f2f10"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/geometry.py",
+      "bytes": 2993,
+      "sha256": "be8cc5ce28dc6caec8766cdb0d129729e8e6270eaa7e2c4790661bfb72009f11"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/model.py",
+      "bytes": 23999,
+      "sha256": "d2433964513ea45039ea12d2c3fc52eef4db52dddd022a6510ed3cdd00368e38"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/observations.py",
+      "bytes": 19488,
+      "sha256": "88700f2bb8ddb88d70cdb7200c1aca3adc3f35963a356e87b6464a9b68a4c27f"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/operator.py",
+      "bytes": 7467,
+      "sha256": "261ef58f24dd669c4d1635b63a09097249f46a537f23a6f3348e6d925f4f43ab"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/persistence.py",
+      "bytes": 17783,
+      "sha256": "861dc8ed7ecf42981e98e9343db0a7eb26890564f3f5e5407460008983dff4ec"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/preprocessing.py",
+      "bytes": 21015,
+      "sha256": "8b1e7de1a26fdb4592f092d0602dee8d7a3b4591278aa03d38bc193172fc50df"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/solver.py",
+      "bytes": 24938,
+      "sha256": "3c3bf30db1104a3b07e5ef6cf650eb371acc3bf0caf7133b35f77ee2f788f02c"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/training.py",
+      "bytes": 19316,
+      "sha256": "5f26865d9afb2869e4827badcccc4728b4a998496accb7412e253a5cbc944387"
+    }
+  ],
+  "source_test_closure59": [
+    {
+      "path": "src/virtualst/__init__.py",
+      "bytes": 83,
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/__init__.py",
+      "bytes": 80,
+      "sha256": "e5d79315ff987d1db94dcfec61b02b05f315a2d11c8883a9e4b306570b986a95"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/card.py",
+      "bytes": 16162,
+      "sha256": "b3a4d236088ebee27fc3862b67409dfd458ea4d23cbad8fb8c2a859c38f829ba"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/checks.py",
+      "bytes": 3887,
+      "sha256": "73a4f916d0b30af0671848cfc268bfde6c309a9c28d9724e2735f60c5ec29ba0"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/contract.py",
+      "bytes": 5364,
+      "sha256": "de890ac801879a86f31c60e48790f6249c723f406fc1a985a7929475ca42db82"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/geometry.py",
+      "bytes": 5043,
+      "sha256": "3ffd878d41b310d8ef6717c8465341e0d903d7db48b75bccf4e492e92e47e232"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/inputs.py",
+      "bytes": 3980,
+      "sha256": "9f2cc6196e7be3d77aa2edf08265e625c7e9dd227cf15ff2c47fd3708386bd1f"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/loader.py",
+      "bytes": 8252,
+      "sha256": "81363eb962f9053ca91bd5a930135ed25932c2c99b27e00f1d591d78bf270b50"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/model.py",
+      "bytes": 11009,
+      "sha256": "d6cb5cd48b162ebcd5a68d6bc6ec0241f9479c330480a1e224eefb004706b4d8"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/persistence.py",
+      "bytes": 18777,
+      "sha256": "2a9d4e5e970ee61494b2874f0e8b58fc684bf3d255e13ff8eaba35346954c640"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/preflight.py",
+      "bytes": 3529,
+      "sha256": "1c8ba742e90c181240cf4ec52091729e14d4e3d376a4da158e145e3fc0391d4d"
+    },
+    {
+      "path": "src/virtualst/he_st_tokens_v001/probe.py",
+      "bytes": 20937,
+      "sha256": "1a6649acde6dad2bc6b613fb72154bcdf816e82d3a89e0e35b39e26ddc09acd5"
+    },
+    {
+      "path": "src/virtualst/image_context_measure_v002/__init__.py",
+      "bytes": 419,
+      "sha256": "cb95e8552a9e7e71b819bdee239fcab3f9b9f2af9a1c221f8ca2f73eaeede0f5"
+    },
+    {
+      "path": "src/virtualst/image_context_measure_v002/adapters.py",
+      "bytes": 2646,
+      "sha256": "344ac6a73bcc64f7d8c2bea0c701e7680f659f735c7a8e33b7b32a99fd4e9457"
+    },
+    {
+      "path": "src/virtualst/image_context_measure_v002/contracts.py",
+      "bytes": 2347,
+      "sha256": "06129935d311e6b9296bf6f7436350c3fa94fa3a36ebd6509796d6290109a86e"
+    },
+    {
+      "path": "src/virtualst/image_context_measure_v002/geometry.py",
+      "bytes": 1099,
+      "sha256": "287e2172c8a176477421a34f5d65bd750a85cfcc9bf9047d93a818884f7acfb0"
+    },
+    {
+      "path": "src/virtualst/image_context_measure_v002/layout.py",
+      "bytes": 4043,
+      "sha256": "c615ab5964c896b726c241d0b95974445040ee89bf3332596fc0a0e5e6abc7de"
+    },
+    {
+      "path": "src/virtualst/image_context_measure_v002/model.py",
+      "bytes": 2700,
+      "sha256": "218efbb57efc301f3a879113b8cfe45f58a85488bf9fefaa28fece57cfb621d0"
+    },
+    {
+      "path": "src/virtualst/image_context_measure_v002/persistence.py",
+      "bytes": 6008,
+      "sha256": "92a4f8530b6cc8e7753e2143147c9e355c5f0d7b9e79b54c4e9608b576224fba"
+    },
+    {
+      "path": "src/virtualst/image_context_measure_v002/training.py",
+      "bytes": 3057,
+      "sha256": "2a6d5d0f3c0e0be19dfe71a1b64878c45a54c2b4e055308b6a8a44c8fd7e536c"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v001/__init__.py",
+      "bytes": 399,
+      "sha256": "38952a02c30dca0164acf61b339c6b6e56697bd79b71351448b077bd4d726654"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v001/adapters.py",
+      "bytes": 7097,
+      "sha256": "0584068731f1b5427e36978a9a7a6f1fd7d00b306aeb56035f6c1425e525e36c"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v001/contracts.py",
+      "bytes": 1628,
+      "sha256": "adadd69785b057c7cd5cc585fc19dc2198ddd964fd6d75b590de997b941a97f9"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v001/features.py",
+      "bytes": 6131,
+      "sha256": "60124c371757f5af8bbf1f114b82ff8464c463debfbc54b24524f403a3d31682"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v001/head.py",
+      "bytes": 4563,
+      "sha256": "7e26603115c8650a8530d5579928506f6c8eb38f047e12902e0d97d8ef6bb637"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v001/persistence.py",
+      "bytes": 11862,
+      "sha256": "3a8de2d727ea3221ec5fb5c5133a600b910e5e3807ad1be69d53e4b8b335ecfd"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v001/training.py",
+      "bytes": 8892,
+      "sha256": "de9ae95a3430b4f157048cc4c22c059fae6d78fb596e350a3168803891b36ba3"
+    },
+    {
+      "path": "src/virtualst/native_context_measure_v001/__init__.py",
+      "bytes": 423,
+      "sha256": "79a3481eef1ac3234b31d4ebf3b655243758a64e4c07519c827a09cf09530fea"
+    },
+    {
+      "path": "src/virtualst/native_context_measure_v001/contracts.py",
+      "bytes": 4280,
+      "sha256": "dda97bf23e33ecb1eb9b37b2417d441a4acc5412cea0bf89bb76c994044af65c"
+    },
+    {
+      "path": "src/virtualst/native_context_measure_v001/learning.py",
+      "bytes": 3734,
+      "sha256": "dc8ff8a190dbb99f6c54d5d88c60b38949918737c1b79ef0f3ccb9aa17096542"
+    },
+    {
+      "path": "src/virtualst/native_context_measure_v001/model.py",
+      "bytes": 2860,
+      "sha256": "6887b1682ab2e93c14c3395d99c9688da9c9dc72c3b2a64869c959ed381100ef"
+    },
+    {
+      "path": "src/virtualst/native_context_measure_v001/objective.py",
+      "bytes": 2130,
+      "sha256": "21d969c44f3f640121a181e1f674d823c5caf328da46ef2640b287037f05acc9"
+    },
+    {
+      "path": "src/virtualst/native_context_measure_v001/persistence.py",
+      "bytes": 4245,
+      "sha256": "847192d6cb14df8e3bdc1b676651a8d8b3d0fa40f3742895d208a85871a2e1c6"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/__init__.py",
+      "bytes": 725,
+      "sha256": "f2aca8f130535bd0d21c1a0fadf2dc5ffd6a9e824960782e5416cb5e4fe48642"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/adapters.py",
+      "bytes": 12724,
+      "sha256": "8b1d7599f287000f24b95db4da90c75b52ddfd163b03d4c8991c51f4bff8ff09"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/assay_cache.py",
+      "bytes": 20422,
+      "sha256": "49ad0412f23d5b483cf575a06ecef205801904f8b50e3e04085070f342289d36"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/contracts.py",
+      "bytes": 5038,
+      "sha256": "57030dd4ef2696fda0ea16ea7c3b3634dbf8e04339595cdba1f62782567a5eb3"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/imaging.py",
+      "bytes": 37617,
+      "sha256": "5bbb9ed18f58bca3feacd5320b4657627fb21758fe85b2bf9ef2b4f55eeb5fff"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/learning.py",
+      "bytes": 26970,
+      "sha256": "ce43cb807d8fe5db2efc2e9d133660913a319333f300a667cf9340bd7593059a"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/model.py",
+      "bytes": 35792,
+      "sha256": "48470e7a42b45cb714c6d8ef517d3f66facf94434a59a62bc4631d308b64b442"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/operator.py",
+      "bytes": 15385,
+      "sha256": "2a303f730c485385938b8d6027b2aff6ee21da1bfa8546d1e824e2633b13971e"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/persistence.py",
+      "bytes": 25410,
+      "sha256": "d90968944ba79b175ed8411672d2e12cc0eb7df35181b6b24f58013b42522347"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/preparation.py",
+      "bytes": 29610,
+      "sha256": "7d936e54560a56f7e21235588d348f5e9a5234d77f84307f4c38555a9f936f0f"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/source.py",
+      "bytes": 36614,
+      "sha256": "5f7528461dc9ca54bd1f5c1234feada0880586032ab822b0360b2996977ae3f0"
+    },
+    {
+      "path": "src/virtualst/native_response_optimized_v001/study.py",
+      "bytes": 20351,
+      "sha256": "f6375dbf5da77f7b0004d898dcaf1dfe358f2efc32886620148fdd7fce061a0d"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/__init__.py",
+      "bytes": 87,
+      "sha256": "4f947b10e0d363a6a2be6115739010e27e4b45840d4e3a04e1b037d3a646e913"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/contracts.py",
+      "bytes": 11540,
+      "sha256": "117164757ee8d1c35b8b2ca8ed65baabb93cb202bf385557ca8dbede868f2f10"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/geometry.py",
+      "bytes": 2993,
+      "sha256": "be8cc5ce28dc6caec8766cdb0d129729e8e6270eaa7e2c4790661bfb72009f11"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/model.py",
+      "bytes": 23999,
+      "sha256": "d2433964513ea45039ea12d2c3fc52eef4db52dddd022a6510ed3cdd00368e38"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/observations.py",
+      "bytes": 19488,
+      "sha256": "88700f2bb8ddb88d70cdb7200c1aca3adc3f35963a356e87b6464a9b68a4c27f"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/operator.py",
+      "bytes": 7467,
+      "sha256": "261ef58f24dd669c4d1635b63a09097249f46a537f23a6f3348e6d925f4f43ab"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/persistence.py",
+      "bytes": 17783,
+      "sha256": "861dc8ed7ecf42981e98e9343db0a7eb26890564f3f5e5407460008983dff4ec"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/preprocessing.py",
+      "bytes": 21015,
+      "sha256": "8b1e7de1a26fdb4592f092d0602dee8d7a3b4591278aa03d38bc193172fc50df"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/solver.py",
+      "bytes": 24938,
+      "sha256": "3c3bf30db1104a3b07e5ef6cf650eb371acc3bf0caf7133b35f77ee2f788f02c"
+    },
+    {
+      "path": "src/virtualst/native_response_v002/training.py",
+      "bytes": 19316,
+      "sha256": "5f26865d9afb2869e4827badcccc4728b4a998496accb7412e253a5cbc944387"
+    },
+    {
+      "path": "tests/native_response_optimized_v001/_fixtures.py",
+      "bytes": 3797,
+      "sha256": "760421c191c96e032f60ae8b4d0a7f2117cd2ddc9a1628d81be49c782e2164fe"
+    },
+    {
+      "path": "tests/research_hub_20261016/image_native_projection_v001/fixtures_v001.py",
+      "bytes": 5057,
+      "sha256": "b8c95a6bbad5bf3deb304a898ef9ff3e36a545a83d69e34408fca81d0b486c66"
+    },
+    {
+      "path": "tests/research_hub_20261016/image_native_projection_v001/run_bounded_v001.py",
+      "bytes": 10521,
+      "sha256": "3a89a326341033d66e77f7a2d93336b8c73018a868461fcb06bd459d3093091c"
+    },
+    {
+      "path": "tests/research_hub_20261016/image_native_projection_v001/test_constructed_v001.py",
+      "bytes": 37655,
+      "sha256": "d7c5b47aea1322ac86b5f32b4c6f568dde15584c9eb02f1f9e4a07d07f0aa65c"
+    }
+  ],
+  "new_source7": [
+    {
+      "path": "src/virtualst/image_native_projection_v001/__init__.py",
+      "bytes": 399,
+      "sha256": "38952a02c30dca0164acf61b339c6b6e56697bd79b71351448b077bd4d726654"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v001/adapters.py",
+      "bytes": 7097,
+      "sha256": "0584068731f1b5427e36978a9a7a6f1fd7d00b306aeb56035f6c1425e525e36c"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v001/contracts.py",
+      "bytes": 1628,
+      "sha256": "adadd69785b057c7cd5cc585fc19dc2198ddd964fd6d75b590de997b941a97f9"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v001/features.py",
+      "bytes": 6131,
+      "sha256": "60124c371757f5af8bbf1f114b82ff8464c463debfbc54b24524f403a3d31682"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v001/head.py",
+      "bytes": 4563,
+      "sha256": "7e26603115c8650a8530d5579928506f6c8eb38f047e12902e0d97d8ef6bb637"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v001/persistence.py",
+      "bytes": 11862,
+      "sha256": "3a8de2d727ea3221ec5fb5c5133a600b910e5e3807ad1be69d53e4b8b335ecfd"
+    },
+    {
+      "path": "src/virtualst/image_native_projection_v001/training.py",
+      "bytes": 8892,
+      "sha256": "de9ae95a3430b4f157048cc4c22c059fae6d78fb596e350a3168803891b36ba3"
+    }
+  ],
+  "new_fixture_test_supervisor3": [
+    {
+      "path": "tests/research_hub_20261016/image_native_projection_v001/fixtures_v001.py",
+      "bytes": 5057,
+      "sha256": "b8c95a6bbad5bf3deb304a898ef9ff3e36a545a83d69e34408fca81d0b486c66"
+    },
+    {
+      "path": "tests/research_hub_20261016/image_native_projection_v001/run_bounded_v001.py",
+      "bytes": 10521,
+      "sha256": "3a89a326341033d66e77f7a2d93336b8c73018a868461fcb06bd459d3093091c"
+    },
+    {
+      "path": "tests/research_hub_20261016/image_native_projection_v001/test_constructed_v001.py",
+      "bytes": 37655,
+      "sha256": "d7c5b47aea1322ac86b5f32b4c6f568dde15584c9eb02f1f9e4a07d07f0aa65c"
+    }
+  ],
+  "evidence": {
+    "plan": {
+      "path": "knowledge/research_hub_20261016/image_native_projection_v001/validation_plan_v001.json",
+      "bytes": 20987,
+      "sha256": "bf56f3bdcfb635e3c51397eaacff5c66301531764f8162fdcb5038a392a13cf7"
+    },
+    "source_review": {
+      "path": "knowledge/research_hub_20261016/image_native_projection_v001/source_review_v001.json",
+      "bytes": 5590,
+      "sha256": "57ee5fe6215f40267f1097368c285d657566aa12926afcb1be21ef8297500fad"
+    },
+    "terminal": {
+      "path": "work/research_hub_20261016/image_native_projection_v001/constructed_run01/supervisor_terminal.json",
+      "bytes": 23524,
+      "sha256": "a42ff78eb95527702e7db65d6fc9d127cc54f372d7e18a1e16959f9de8b01596"
+    },
+    "test_result": {
+      "path": "work/research_hub_20261016/image_native_projection_v001/constructed_run01/test_result.json",
+      "bytes": 13294,
+      "sha256": "ed819f092383cecb3bc0a12f3967d1a261aa25fd13121a02639f1b93a925206b"
+    },
+    "checkpoint": {
+      "path": "work/research_hub_20261016/image_native_projection_v001/constructed_run01/checkpoint.json",
+      "bytes": 10402,
+      "sha256": "b223acc813bfbae235f13d378e7b8f718b7c7de9fb37fa73fe18502b5e0671a9"
+    },
+    "RAW_snapshot": "work/research_hub_20261016/hub031_projection_executed_source59",
+    "unadmitted_root_command_error": {
+      "path": "work/research_hub_20261016/hub031_constructed_unadmitted_bootstrap_v001.json",
+      "bytes": 700,
+      "sha256": "4673ffafa2cd5e908863069740931f8b96c511f4fa90fc9901e3061828830147"
+    }
+  },
+  "accepted_contracts": {
+    "distinct": 8,
+    "executed_in_one_set": 8,
+    "PASS": 8,
+    "FAIL": 0,
+    "ERROR": 0,
+    "SKIP": 0,
+    "same_version_reused": 0,
+    "old_suites_run": 0,
+    "methods": [
+      "test_01_literal_masked_zero_start_NNLS_and_empty_gene_outer_error",
+      "test_02_actual_finite_solver_VJP_and_numeric_L_derivative",
+      "test_03_head_monotone_final_residual_and_numerical_failure",
+      "test_04_actual_two_view_CLS_and_fold_initial_fixed_scalers",
+      "test_05_frozen_dictionary_tail_VJP_and_scene_moment_crosssupport",
+      "test_06_actual_group_denominators_empty_fold_gene_and_independent_allF_refit",
+      "test_07_allfold_same_state_descent_and_deadline_rollback",
+      "test_08_public_RGB_fit_save_drop_load_and_fresh_process_new_H"
+    ]
+  },
+  "execution": {
+    "one_admitted_invocation": true,
+    "unadmitted_wrong_root_minus_S_attempts": 1,
+    "test_seconds": 61.93699999999808,
+    "supervisor_seconds": 74.54699999999866,
+    "sampled_aggregate_owned_RSS_peak_bytes": 911884288,
+    "strict_final_output_bytes_before_terminal": 2034371,
+    "postwrite_actual_file_bytes": 2057895,
+    "source59_before_after_live_RAW_matches": true,
+    "actual_project_imports": [
+      "src/virtualst/__init__.py",
+      "src/virtualst/he_st_tokens_v001/__init__.py",
+      "src/virtualst/he_st_tokens_v001/loader.py",
+      "src/virtualst/image_context_measure_v002/__init__.py",
+      "src/virtualst/image_context_measure_v002/adapters.py",
+      "src/virtualst/image_context_measure_v002/contracts.py",
+      "src/virtualst/image_context_measure_v002/geometry.py",
+      "src/virtualst/image_context_measure_v002/layout.py",
+      "src/virtualst/image_context_measure_v002/model.py",
+      "src/virtualst/image_context_measure_v002/persistence.py",
+      "src/virtualst/image_context_measure_v002/training.py",
+      "src/virtualst/image_native_projection_v001/__init__.py",
+      "src/virtualst/image_native_projection_v001/adapters.py",
+      "src/virtualst/image_native_projection_v001/contracts.py",
+      "src/virtualst/image_native_projection_v001/features.py",
+      "src/virtualst/image_native_projection_v001/head.py",
+      "src/virtualst/image_native_projection_v001/persistence.py",
+      "src/virtualst/image_native_projection_v001/training.py",
+      "src/virtualst/native_context_measure_v001/__init__.py",
+      "src/virtualst/native_context_measure_v001/contracts.py",
+      "src/virtualst/native_context_measure_v001/learning.py",
+      "src/virtualst/native_context_measure_v001/model.py",
+      "src/virtualst/native_context_measure_v001/objective.py",
+      "src/virtualst/native_context_measure_v001/persistence.py",
+      "src/virtualst/native_response_optimized_v001/__init__.py",
+      "src/virtualst/native_response_optimized_v001/adapters.py",
+      "src/virtualst/native_response_optimized_v001/assay_cache.py",
+      "src/virtualst/native_response_optimized_v001/contracts.py",
+      "src/virtualst/native_response_optimized_v001/imaging.py",
+      "src/virtualst/native_response_optimized_v001/learning.py",
+      "src/virtualst/native_response_optimized_v001/model.py",
+      "src/virtualst/native_response_optimized_v001/operator.py",
+      "src/virtualst/native_response_optimized_v001/persistence.py",
+      "src/virtualst/native_response_optimized_v001/preparation.py",
+      "src/virtualst/native_response_optimized_v001/source.py",
+      "src/virtualst/native_response_optimized_v001/study.py",
+      "src/virtualst/native_response_v002/__init__.py",
+      "src/virtualst/native_response_v002/operator.py",
+      "src/virtualst/native_response_v002/solver.py"
+    ],
+    "runtime": {
+      "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+      "torch": "2.6.0+cu124",
+      "numpy": "2.4.6",
+      "CPU_only": true,
+      "threads": 1,
+      "interop_threads": 1
+    }
+  },
+  "observations": {
+    "head_literal": {
+      "final_objective": 1.597446960261678,
+      "literal_objective": 1.597446960261678,
+      "zero_start_proven_by_one_step": true,
+      "observed_zero_retained": true,
+      "empty_gene_B_zero": true,
+      "unsupported_gene_outer_error": 12.215050000000002,
+      "unsupported_gene_head_and_basis_derivative_exactly_zero": true,
+      "work": [
+        "head_objective_gradient",
+        "head_backtrack_trial",
+        "head_objective_gradient",
+        "head_objective_gradient"
+      ]
+    },
+    "finite_solver_VJP": {
+      "comparisons": [
+        {
+          "steps": 1,
+          "VJP": 0.034208356217586514,
+          "centralFD": 0.03420835625878027,
+          "target_VJP": 0.010286388512027934,
+          "target_centralFD": 0.010286388463232043,
+          "masked_target_gradient_zero": true,
+          "branches": [
+            [
+              0,
+              0,
+              true
+            ]
+          ]
+        },
+        {
+          "steps": 4,
+          "VJP": -0.13387663330659902,
+          "centralFD": -0.13387663322372845,
+          "target_VJP": 0.007322884678827267,
+          "target_centralFD": 0.007322884743032887,
+          "masked_target_gradient_zero": true,
+          "branches": [
+            [
+              0,
+              0,
+              true
+            ],
+            [
+              1,
+              0,
+              true
+            ],
+            [
+              2,
+              0,
+              true
+            ],
+            [
+              3,
+              0,
+              true
+            ]
+          ]
+        }
+      ],
+      "detached_L_surrogate": 0.1524445705644529,
+      "numeric_L_difference": 0.11823621434686639,
+      "dtype": "float64",
+      "FD_step": 2e-06,
+      "tolerance": "abs2e-6+relative2e-5, stable observed branch/active decisions"
+    },
+    "head_final_state": {
+      "accepted_objectives": [
+        2.572968296429538,
+        1.696151089722388,
+        1.4264177873048933,
+        1.3398340841842988,
+        1.309106897085924,
+        1.2959146033625415,
+        1.2886372536604074,
+        1.2836822457415993,
+        1.2798817322010665,
+        1.2768098543334145,
+        1.2742757299013985,
+        1.2721693710156032
+      ],
+      "final_objective": 1.2721693710156032,
+      "residual": 0.059575775108167806,
+      "status": "MAX_STEPS",
+      "finite_failure_guards": true
+    },
+    "image_adapter": {
+      "fake_embedding_dim": 8,
+      "production_embedding_dim": 768,
+      "views": 2,
+      "tokens_per_view": 197,
+      "descriptor_dim": 32,
+      "positive_phi_dim": 5,
+      "exact_manual_both_view_CLS": true,
+      "fold_only_initial_scaler": true,
+      "initial_scaler_unchanged_after_tail_update": true,
+      "counts_from_F_only_source": true,
+      "charged": {
+        "branch_view_rows": 108,
+        "materialized_rows": 27
+      }
+    },
+    "feature_VJP": {
+      "frozen_C_transmits_tail_gradient": 28.177490234375,
+      "moment_crosssupport": [
+        {
+          "column": 1,
+          "other_support": 2,
+          "coordinate": 0,
+          "VJP": 0.09410604863383819,
+          "centralFD": 0.0941060486203682
+        },
+        {
+          "column": 2,
+          "other_support": 2,
+          "coordinate": 1,
+          "VJP": 0.1877426532966985,
+          "centralFD": 0.1877426532570503
+        }
+      ],
+      "identity_context_isolates_scene_moments": true,
+      "mean_and_second_moment_both_live": true
+    },
+    "fold_and_refit": {
+      "groups": [
+        "A",
+        "B",
+        "C"
+      ],
+      "observed_entry_denominators": {
+        "A": 12,
+        "B": 5,
+        "C": 6
+      },
+      "excluded_group_labels_absent_from_head": true,
+      "unsupported_gene_outer_error": 0.5522277777777779,
+      "independently_recomputed_outer": 2.328592982384455,
+      "terminal_objective": 2.328592982384455,
+      "own_allF_scaler": true,
+      "independent_final_zero_start_head_exact": true,
+      "final_residual": 0.5673396605358431,
+      "work": {
+        "scaler_calls": 4,
+        "initial_descriptor_pass": 12,
+        "outer_objectives": 1,
+        "head_calls": 4,
+        "feature_pass": 16,
+        "head_objective_gradient": 28,
+        "head_backtrack_trial": 12,
+        "final_return_admission": 1
+      }
+    },
+    "outer_training": {
+      "all_fold_same_state_round_hashes": [
+        "ad69f21522e52dc58561f9d2f6bb1abd6c426a076224f30a9ab6632c898186d3",
+        "6e30f3108fbd6224c68d9fdff8a2223903dd63428098d4af90dc9059b25d6ed6",
+        "6e30f3108fbd6224c68d9fdff8a2223903dd63428098d4af90dc9059b25d6ed6"
+      ],
+      "trials": [
+        {
+          "iteration": 0,
+          "trial": 0,
+          "baseline_objective": 2.2605637801149783,
+          "objective": 2.2569323648142277,
+          "accepted": true
+        }
+      ],
+      "final_objective": 2.2569323648142277,
+      "criterion": "TRAINING_OUTER_LOSS",
+      "deadline_failure_keeps_latest_accepted_state": true,
+      "full_scene_subset_exact": true,
+      "work": {
+        "scaler_calls": 4,
+        "initial_descriptor_pass": 12,
+        "outer_boundaries": 1,
+        "outer_objectives": 3,
+        "head_calls": 10,
+        "feature_pass": 40,
+        "head_objective_gradient": 70,
+        "head_backtrack_trial": 30,
+        "outer_baseline_admission": 1,
+        "outer_trials": 1,
+        "outer_candidate_admission": 1,
+        "final_return_admission": 1
+      },
+      "frozen_initial_scaler_calls": 4
+    },
+    "public_roundtrip": {
+      "parent_calls": {
+        "RNA": 0,
+        "base": 0,
+        "factory": 2
+      },
+      "fresh_receipt": {
+        "calls": {
+          "RNA": 0,
+          "base": 0,
+          "factory": 2
+        },
+        "new_H_only": true,
+        "own_public_bundle": true,
+        "subset_exact_from_full_scene": true,
+        "actual_project_imports": [
+          "src/virtualst/__init__.py",
+          "src/virtualst/he_st_tokens_v001/__init__.py",
+          "src/virtualst/he_st_tokens_v001/loader.py",
+          "src/virtualst/image_context_measure_v002/__init__.py",
+          "src/virtualst/image_context_measure_v002/adapters.py",
+          "src/virtualst/image_context_measure_v002/contracts.py",
+          "src/virtualst/image_context_measure_v002/geometry.py",
+          "src/virtualst/image_context_measure_v002/layout.py",
+          "src/virtualst/image_context_measure_v002/model.py",
+          "src/virtualst/image_context_measure_v002/persistence.py",
+          "src/virtualst/image_context_measure_v002/training.py",
+          "src/virtualst/image_native_projection_v001/__init__.py",
+          "src/virtualst/image_native_projection_v001/adapters.py",
+          "src/virtualst/image_native_projection_v001/contracts.py",
+          "src/virtualst/image_native_projection_v001/features.py",
+          "src/virtualst/image_native_projection_v001/head.py",
+          "src/virtualst/image_native_projection_v001/persistence.py",
+          "src/virtualst/image_native_projection_v001/training.py",
+          "src/virtualst/native_context_measure_v001/__init__.py",
+          "src/virtualst/native_context_measure_v001/contracts.py",
+          "src/virtualst/native_context_measure_v001/learning.py",
+          "src/virtualst/native_context_measure_v001/model.py",
+          "src/virtualst/native_context_measure_v001/objective.py",
+          "src/virtualst/native_context_measure_v001/persistence.py",
+          "src/virtualst/native_response_optimized_v001/__init__.py",
+          "src/virtualst/native_response_optimized_v001/adapters.py",
+          "src/virtualst/native_response_optimized_v001/assay_cache.py",
+          "src/virtualst/native_response_optimized_v001/contracts.py",
+          "src/virtualst/native_response_optimized_v001/imaging.py",
+          "src/virtualst/native_response_optimized_v001/learning.py",
+          "src/virtualst/native_response_optimized_v001/model.py",
+          "src/virtualst/native_response_optimized_v001/operator.py",
+          "src/virtualst/native_response_optimized_v001/persistence.py",
+          "src/virtualst/native_response_optimized_v001/preparation.py",
+          "src/virtualst/native_response_optimized_v001/source.py",
+          "src/virtualst/native_response_optimized_v001/study.py",
+          "src/virtualst/native_response_v002/__init__.py",
+          "src/virtualst/native_response_v002/operator.py",
+          "src/virtualst/native_response_v002/solver.py"
+        ]
+      },
+      "H_after_export_and_drop": true,
+      "exact_fresh_process_prediction": true,
+      "original_model_public_reload_exact": true,
+      "persisted_graph_k_used_by_default": true,
+      "changed_graph_rejected_before_engine_prepare": true,
+      "original_bundle_unchanged": true,
+      "rejected_before_factory": [
+        "huge_config",
+        "frozen_flag",
+        "missing_flag",
+        "final_axes",
+        "extra_metadata",
+        "wrong_dictionary_dtype"
+      ],
+      "native_held_prediction_shape": [
+        3,
+        3
+      ],
+      "new_prediction_shape": [
+        3,
+        3
+      ]
+    }
+  },
+  "work_scope": {
+    "complete_fit_native_calls_proven": 3,
+    "expired_deadline_fit_calls_proven": 1,
+    "known_complete_fit_head_calls": 24,
+    "total_head_calls_across_FD_and_all_tests": "Not added from prospective upperbounds; see actual individual traces",
+    "committed_outer_proposals_proven": 2,
+    "scientific_fits": 0,
+    "real_RNA_image_weight_payloads": 0,
+    "partial_opaque_kernel_work": "UNKNOWN_UNINSTRUMENTED"
+  },
+  "actual_objective": "Outer=0.5/P sum_p observed SSE_p/N_p + trust/2*||theta-theta0||^2; inner finite masked ridge NNLS with numeric curvature differentiated; final all-F independent initial scaler/zero-head refit",
+  "boundaries": [
+    "Constructed fake8dim,2views197tokens,4Fcases/3groups/11rows/G3, not retained768/fullscale resource proof",
+    "Final head MAX_STEPS/residual retained; no exactargmin/envelope/neural-convergence claim",
+    "Group-held-out criterion is TRAINING objective, not unbiased validation",
+    "59 includes55named source raw-provenance closure plus1retainedTiny and3newchecks; actual import union39, no old suite run",
+    "Fullsize memory/throughput UNKNOWN: descriptors retainchunkgraphs/repeatedfoldfeatures; next bounded-memory mathematical construction then NEW sibling if mature",
+    "D353 oldnegative and all8adaptive/1source4reportedgroups/donor-pretraining-clinicalF-H limits preserved",
+    "No new real card or server; finalmainline user-owned"
+  ],
+  "independent_verification": "Root exact59 + savedcriticalfacts MATCH; Sol saved-only audit reported59plan/launch/before/after/live/RAW +39imports +751samples +73bundlemembers MATCH; full receipt follows"
+}

@@ -1,3 +1,15 @@
+# Current / D358 / PLAN13.66 / V031
+
+NEW positive native projection/group-held-out morphology TRAINING has one complete8-PASS constructed intake in knowledge/research_hub_20261016/image_native_projection_v001/source_intake_v001.json. This establishes computational behavior on fake8dim, not real utility/full768 scaling. Existing negative v003 remains frozen. D358 accepted bounded-memory cache/replay/sufficient-quadratic mathematics; NEW siblingv002 source follows knowledge/research_hub_20261016/image_native_projection_v001/bounded_projection_learning_root_intake_v001.json. No realcard/server release. Root owns canonical/Git; Astra-low constructs/codes and Sol-ultra verifies.
+
+Earlier dated entries below are historical.
+
+# Current / D356 / PLAN13.64 / V031
+
+Joint root30/app20 review is complete; next35/25. See knowledge/research_hub_20261016/project_reanchor_hub031_v001.md and the sole PLAN/STATE. D353 v003 remains a verified negative adaptive result. D354 accepted positive native projection/group-held-out morphology TRAINING is next for NEW isolated source implementation, followed by necessary constructed checks. Root V031 owns canonical/index/Git; Astra-low constructs/codes, Sol-ultra verifies. Server OFFLINE, final mainline user-owned.
+
+All dated entries below are historical; their old pending queues do not execute.
+
 # D343 current:local training-cost frontier
 
 D343 / 2026-10-23T14:58:03.614307+00:00: Study computational intake accepted: six distinct contracts with exact same-production01/02/03 PASS reused plus ONLY04/05/06 newly executed PASS in workflow_affected02;not a final six-method suite. Affected supervisor111.563s/sampledRSS953638912B/output3543358B/48before-afterMATCH. Six independent2step fits/export-drop-publicreload,all24inventedpredictions beforeone truth,freshprocessnewH/model-free savedscore andpartialpublicstate passed. Original45/source8/core/v002/oldoutputs preserved. NEW tools T01-T03 corrected including active-writer-at-scan-entry exit window;source-only checks remain pending. Root next exact metadata release then one prospective LOCAL F4/G128/dynamicK4R2w16/seed41 joint2step resource900s/RSS3.5GiB/GPU4GiB/output8GiB,lr.003/reserve120s draft only. No actualtrainingcard/job/realheldtruth/efficacy. ServerOFFLINE;finalmainlineuser-owned.

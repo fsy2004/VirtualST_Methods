@@ -150,5 +150,19 @@
       ],
       "status": "PERMANENT_ALLSTOP"
     }
+  ],
+  "D358_math_completed_dispatch": [
+    {
+      "task": "/root/astra_projection_memory_math",
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "status": "ALLSTOP"
+    },
+    {
+      "task": "/root/sol_projection_checks",
+      "model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "status": "ALLSTOP"
+    }
   ]
 }

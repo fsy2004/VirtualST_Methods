@@ -1,3 +1,15 @@
+# Current / D358 / PLAN13.66 / V031
+
+NEW positive native projection/group-held-out morphology TRAINING has one complete8-PASS constructed intake in knowledge/research_hub_20261016/image_native_projection_v001/source_intake_v001.json. This establishes computational behavior on fake8dim, not real utility/full768 scaling. Existing negative v003 remains frozen. D358 accepted bounded-memory cache/replay/sufficient-quadratic mathematics; NEW siblingv002 source follows knowledge/research_hub_20261016/image_native_projection_v001/bounded_projection_learning_root_intake_v001.json. No realcard/server release. Root owns canonical/Git; Astra-low constructs/codes and Sol-ultra verifies.
+
+Earlier dated entries below are historical.
+
+# Current / D356 / PLAN13.64 / V031
+
+Joint root30/app20 review is complete; next35/25. See knowledge/research_hub_20261016/project_reanchor_hub031_v001.md and the sole PLAN/STATE. D353 v003 remains a verified negative adaptive result. D354 accepted positive native projection/group-held-out morphology TRAINING is next for NEW isolated source implementation, followed by necessary constructed checks. Root V031 owns canonical/index/Git; Astra-low constructs/codes, Sol-ultra verifies. Server OFFLINE, final mainline user-owned.
+
+All dated entries below are historical; their old pending queues do not execute.
+
 # D318 current / PLAN13.30 / V026
 
 D318 / 2026-10-22T04:52:54.514432+00:00: combined actual-source full-stack review COMPLETE root25/app15; next30/20. Three new reviewers PERMANENT_ALLSTOP; source39/796authority/20actual MATCH. Current energyA1 computationally accepted, no new real fit. Generic current pointers and reading summary reconciled; original depths/UNKNOWNs/old negative outcomes retained. Next NEW prospective LOCAL resource-only public ownfit profile/supervisor with NEW B+C bank/output, all prior-stage fitting charged, exact external/runtime/data/resource freeze before one invocation. No card released here; serverOFFLINE, finalmainline user-owned.

@@ -1,3 +1,49 @@
+# D358 / Bounded projection learning source frontier
+
+D358 / 2026-10-24T02:17:05.940672+00:00: Bounded projection learning FULLmath+authoritativefinite-route closure/root+Solaccepted INTERNALonly; NEW image_native_projection_v002 source frontier. Sharedoldstate descriptorvalues ->sequentialfold fullcovectors ->orderedfloat64aggregate/originalcast/onechunk tailVJP; maskedH/r quadratics +finiteglobalPG/numericL reverse. GramG candidate/majorizer versus nativeQ/G predicates/final explicitlyfixed; primitive-faithfullocalstatADreplay, not mergedrealadjoint masqueradingasnumericVJP. Trustonce, sourcecache/endhash/rollback/finalallF state complete. Newfloatingroute notv001bit/branchidentity; native predicate scanwork retained, backend/RSS/full768/gains UNKNOWN. Freeze v001source7/59RAW/8PASS andoldnegative evidence. Next disjointAstra-low v002source thenSol-ultra necessaryconstructed checks, laterprospectiveLOCALresource/groupedrealstudy aftermaturity. No newrealcard/server/rawpayload/ordinaryapproval. SolePLAN13.66/V031/root30app20reviewcomplete,next35/25; finalmainlineuser-owned.
+
+Math intake: knowledge/research_hub_20261016/image_native_projection_v001/bounded_projection_learning_root_intake_v001.json
+
+Earlier dated records below are historical.
+
+# D357 / Projection learning computational path complete
+
+D357 / 2026-10-24T02:04:45.425442+00:00: NEW image_native_projection_v001 seven-source computational intake COMPLETE: ONE admitted8-method set8PASS/0FAIL/0ERROR/0SKIP, no versionreuse/oldsuitemeasured. Supervisor74.547s/test61.937s/sampledownedtreeRSS911884288B;59plan/before/after/live/RAW MATCH,39actualimportswithinclosure. ActualbothviewCLS/foldfixedscalers/maskedNNLS/fullfiniteVJP inclnumericL/missinggene/allfoldsamestate/descent/deadlinerollback/finalallFrefit/publicownancestry/drop/load/freshnewH passed;RNA/basecalls0. Threecompleteconstructedfits+oneexpiredinput,24knowntrainingheadcalls/twooutercommits, no scientificfit. FinalheadMAX_STEPS/residualretained, no convergence/efficacyclaim. Firstrootunplanned-S psutil failure beforechild/outputdir preserved separately; exactplannedflags yielded soleadmittedrun, no sourcechange. Freeze source7/59RAW and evidence. Next Astra-low MATH-only boundedprojectionlearning (casecache/featurecutVJP+tailreplay/headquadraticstatistics) before NEW sibling; full768/memory/resource/utility UNKNOWN. Same solePLAN13.65/repo/V031,root30/app20reviewCOMPLETE,next35/25;serverOFFLINE/finalmainlineuser-owned.
+
+Intake: knowledge/research_hub_20261016/image_native_projection_v001/source_intake_v001.json
+
+Earlier dated records below are historical.
+
+# D356 / Joint review complete; D354 implementation next
+
+D356 / 2026-10-24T01:27:53.758765+00:00: Joint full-stack actual-source review COMPLETE root30/app20; next35/25. Reused D318/D330 plus D331-D355 delta with honest bounded coverage; source40/oldtools/cards/outputs frozen. Material seam: old RoleTail is local196 weighted pooling plus frozen contextCLS, so NEW dual-view block/norm CLS1536 adapter is required. Old full-F RNA initializer/Poisson trainer/bundle cannot serve new zero-fold NNLS. Implement accepted D354 positive native projection/group-held-out morphology TRAINING now; Astra-low source/API, Sol-ultra necessary constructed verification, no fallback. Same sole PLAN13.64/repo/V031; no newrealcard/sciencejob/server; finalmainline user-owned.
+
+Review: knowledge/research_hub_20261016/project_reanchor_hub031_v001.md
+
+Earlier dated records below are historical.
+
+# D355 / Sole V031 owner; due review then implementation
+
+D355 FINAL ACTUAL-ID REGISTRATION / 2026-10-24T01:14:26.500504+00:00: immutable V031 READ_ONLY READY independently verified; sole hubV031 01a16b71-99e3-7553-96ba-82a30396ef32. V030 01a169b5-4adf-7bb0-abc9-b9d6a4d72806 permanently ALL shared/source/test/canonical/index/Git/server writes and execution STOPPED after this final registration. All preserved source/evidence groups and original ordered14groups796occurrences MATCH; current40science+v003tools2 unchanged. D353 verified primary -20.0871percent/bestwide+17.2120percent remains frozen; D354 positive projection/group-trained morphology remains mathematical/UNIMPLEMENTED. No job/realcard/retry/server. Root30/review25 and app20/review15 JOINT REVIEW DUE: complete bounded actual-source full-stack classification/per-part plans after ACK before new science/direction release, then IMPLEMENT accepted D354 withAstra-low/Sol-ultra. Same solePLAN13.63/repo; finalmainlineuser-owned. Current transfer records UNCOMMITTED atop 3a0658bb7f04c06027bd141624ca0e8fa75fd288; prior finalprivate24RAWreceipt preserved, scoped inspected sync authorized.
+
+Earlier dated records below are historical.
+
+# D355 / Actual continuation; accepted implementation next
+
+D355 / 2026-10-24T01:05:13.946250+00:00: Actual V030 automatic compaction observed while continuing direct user request to improve. D353 six-arm v003 CLOSED/independently saved verified primary -20.0871046263percent; best fixed-wide +17.2120378606percent below strict>20. D354 accepted positive native projection/group-held-out morphology TRAINING is still UNIMPLEMENTED/UNVALIDATED. No new source/test/card/fit/job. All old helpers ALLSTOP; one read-only transfer verifier only. Same sole repo/PLAN13.63. Root30/review25 and pending child app20/review15 make combined full-stack review DUE AFTER atomic ACK, before new scientific/direction release. One V031 successor only via manifests/continuation_20261024_hub_v030.json; read-only until immutable READY and final actual-ID ACK. Next due review then Astra-low coherent implementation/Sol-ultra necessary constructed checks; no plan-only stop. Old evidence immutable/serverOFFLINE/final mainline user-owned.
+
+Next actions:
+
+1. After final actual-ID ACK verify manifest final canonical pins, immutable READY and sole owner. First satisfy combined due root30/app20 full-stack classification and per-part objectives using actual sources, existing prior reviews and D328-D354 deltas; record honest read coverage. No new science/direction release before this due review.
+2. Continue latest direct user request: keep improving by IMPLEMENTING accepted D354 positive native raw-count conditional NNLS projection and group-held-out morphology TRAINING. Read full accepted MD/JSON and root intake; a plan-only reply is insufficient. Preserve existing negative result and immutable source siblings.
+3. After due review, dispatch scientific source/API contract and coherent NEW isolated package to requested gpt-6-astra/low, verification to gpt-6.1-sol/ultra, fork none and disjoint file scopes. Root owns canonical/index/Git. No fallback or claim of hidden runtime identity.
+4. Implement both pinned two-view 197x768 frozen/trainable late-tail CLS1536 branches, fixed fold-initial F-only scalers, local/context/contrast/product/full-scene H-only moment coordinates, positive dictionary and zero-start masked patient-balanced ridge NNLS finite solver. Differentiate all executed numeric operations including any feature-dependent step/L; only discrete branch choices fixed. No detached-step exact-VJP claim.
+5. Complete same-state full-fold outer gradients, bounded representation proposals with actual refit/decrease acceptance, distinct all-F scaler/zero-head refit, full final-state receipt and strict H-only public save/load/predict. All-missing inner genes stay B0/predict epsilon while outer error retained. Finite numerical guards and all work charged; conditional convexity only.
+6. Use only necessary constructed equation/gradient/fold leakage/final refit/H-only roundtrip checks after source maturity and writers STOP. Preserve all old checks and version-bound evidence. Group real validation only after mechanism maturity and a NEW prospective finite card; no old-card/PID retry, no convergence/efficacy claim.
+7. Server remains OFFLINE: no probes/connections/credentials/install/download. All eight current cases adaptive, one source/four reported patient groups, donor/pretraining/clinical F-H unresolved. Final scientific mainline is user-owned. Inspected private scoped synchronization remains authorized; current transfer-only changes uncommitted.
+
+Earlier dated records below are historical.
+
 # D354 / Verified negative study; internal learning reconstruction
 
 D354 / 2026-10-23T19:22:16.6831907+00:00: Astra-low completepost_grouped_reconstruction_v001 MD/JSON FULLroot/Sol reviewed;INTERNALMATHEMATICALCANDIDATE accepted,UNIMPLEMENTED/UNVALIDATED/no newcard. Positive nativeconditionalrawcountNNLShead +group-held-out morphologyTRAINING (frozen/trainableHdescriptors,local/context+Hscene-momentpositivebasis,fold-onlyfixedscalers/zeroheads,finiteactualsolverVJP,fullfoldsame-state outerdecrease,independentallFrefit/strictH-onlystate). Strictconvex/uniqueonlyhead;differentiateactualnumericL/step orlabelsurrogate,branchboundariesqualified. Preserve D248-D252negativeknownlearner/equalHhidden-scale failure,envelopeconstructedonly,D230curvaturelimits;newusefulgain unmeasured. Next exactNEWsourcecontract/coherentlearning-state implementation andnecessaryconstructedproof;validationgroupedaftermaturity. AllhelpersPERMANENT_ALLSTOP;no science/server/reviewcampaign. SolePLAN13.62/repo/rootV030;root29/app19,next30/20,noreviewdue;finalmainlineuser-owned.

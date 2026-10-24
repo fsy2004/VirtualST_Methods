@@ -642,3 +642,9 @@ tools/research_hub_20261016/supervise_image_study_local_v003.py -text whitespace
 
 # D353 byte-identical recoverable saved-verification sources.
 tools/research_hub_20261016/saved_grouped_verification_snapshot_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# D356 NEW projection source and necessary constructed checks retain exact bytes.
+src/virtualst/image_native_projection_v001/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+tests/research_hub_20261016/image_native_projection_v001/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+knowledge/research_hub_20261016/image_native_projection_v001/** -text
+coordination/research_hub_20261016/IMAGE_NATIVE_PROJECTION_SOURCE_v001.json -text

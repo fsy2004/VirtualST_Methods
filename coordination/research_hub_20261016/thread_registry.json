@@ -278,7 +278,7 @@
   "created_utc": "2026-10-16T23:32:04.345168+08:00",
   "user_authority_thread": "01a144e4-c50e-7713-8be6-eea9fd8787db",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "D341_V029_SOLE_OWNER_PARTIAL_CPU_LOCAL_MINIMUM_CONTINUATION",
+  "coordination_status": "D355_V031_SOLE_OWNER_JOINT_FULL_STACK_REVIEW_DUE_THEN_IMPLEMENT_D354",
   "launching_thread": "01a144e4-c50e-7713-8be6-eea9fd8787db",
   "method_worker": {
     "thread_id": "01a14d5b-d9f9-77d1-b009-1565ef7d96b0",
@@ -535,24 +535,24 @@
     }
   },
   "central_hub": {
-    "thread_id": "01a169b5-4adf-7bb0-abc9-b9d6a4d72806",
+    "thread_id": "01a16b71-99e3-7553-96ba-82a30396ef32",
     "host": "local",
     "scope_spec": "coordination/research_hub_20261016/HUB_BOOTSTRAP.md",
-    "canonical_ownership": "SOLE_CANONICAL_OWNER_V030_AFTER_D350_ACK",
-    "title": "VirtualST 项目中枢 V030：时钟修复与本地六臂验证",
+    "canonical_ownership": "SOLE_CANONICAL_SOURCE_TEST_INDEX_GIT_OWNER_V031_AFTER_D355_ACK",
+    "title": "VirtualST 项目中枢 V031：正值投影与表征学习改进",
     "status": "SOLE_ACTIVE_SUCCESSOR_AFTER_EXPLICIT_FINAL_IDENTITY_ACK",
-    "accepted_utc": "2026-10-23T17:12:29.398836+00:00",
+    "accepted_utc": "2026-10-24T01:14:26.500504+00:00",
     "decision": "D181",
-    "latest_decision": "D350",
-    "continuation_receipt": "manifests/continuation_20261024_hub_v029.json",
-    "predecessor_thread_id": "01a16927-feec-7d32-8402-c2bccf87d611",
+    "latest_decision": "D355",
+    "continuation_receipt": "manifests/continuation_20261024_hub_v030.json",
+    "predecessor_thread_id": "01a169b5-4adf-7bb0-abc9-b9d6a4d72806",
     "predecessor_canonical_writes": "PERMANENT_ALL_SHARED_INDEX_GIT_SERVER_SOURCE_TEST_AND_EXECUTION_STOPPED",
     "actual_run_ownership": {
       "release": "manifests/query_pilot_development_20261017_release_v001.json",
       "output_dir": "work/method_construction_20261016/query_pilot_v001/actual_run01",
       "status": "NUMERICAL_COMPLETE_INDEPENDENTLY_VERIFIED_CLI_EXIT1_PRESERVED"
     },
-    "registered_utc": "2026-10-23T17:12:29.398836+00:00",
+    "registered_utc": "2026-10-24T01:14:26.500504+00:00",
     "actual_sampling_run_ownership": {
       "release": "manifests/query_sampling_development_20261017_release_v001.json",
       "config_sha256": "4ba3ed3265a68d712552d1b531e5e303edd7c4561b33dda8668bc05645fa6263",
@@ -1129,6 +1129,13 @@
       "status": "PERMANENT_ALL_SHARED_SOURCE_TEST_INDEX_GIT_SERVER_EXECUTION_STOPPED",
       "replaced_by": "01a169b5-4adf-7bb0-abc9-b9d6a4d72806",
       "receipt": "manifests/continuation_20261024_hub_v029.json"
+    },
+    {
+      "thread_id": "01a169b5-4adf-7bb0-abc9-b9d6a4d72806",
+      "role": "central_hub",
+      "status": "PERMANENT_ALL_SHARED_SOURCE_TEST_INDEX_GIT_SERVER_EXECUTION_STOPPED",
+      "replaced_by": "01a16b71-99e3-7553-96ba-82a30396ef32",
+      "receipt": "manifests/continuation_20261024_hub_v030.json"
     }
   ],
   "continuing_user_authority_20261017": {
@@ -1166,9 +1173,9 @@
     "method_v012_membership_verified": true,
     "hub_v008_membership_verified": true,
     "hub_v009_membership_verified": true,
-    "item_count": 62,
+    "item_count": 64,
     "child_membership_verified": true,
-    "checked_utc": "2026-10-23T14:38:58.657322+00:00",
+    "checked_utc": "2026-10-24T01:14:26.500504+00:00",
     "hub_v016_membership_verified": true,
     "hub_v018_membership_verified": true,
     "hub_v019_membership_verified": true,
@@ -1180,7 +1187,8 @@
     "hub_v025_membership_verified": true,
     "hub_v026_membership_verified": true,
     "hub_v027_membership_verified": true,
-    "hub_v028_membership_verified": true
+    "hub_v028_membership_verified": true,
+    "hub_v031_membership_verified": true
   },
   "literature_role_history": [
     {
@@ -1861,24 +1869,22 @@
   },
   "pending_hub_continuation": {
     "status": "TRANSFERRED_PREDECESSOR_FROZEN",
-    "event": "HUB_V029_20261024_OBSERVED_AUTOMATIC_COMPACTION",
-    "receipt": "manifests/continuation_20261024_hub_v029.json",
-    "predecessor_thread_id": "01a16927-feec-7d32-8402-c2bccf87d611",
-    "child_thread_id": "01a169b5-4adf-7bb0-abc9-b9d6a4d72806",
+    "event": "HUB_V030_20261024_OBSERVED_AUTOMATIC_COMPACTION",
+    "receipt": "manifests/continuation_20261024_hub_v030.json",
+    "predecessor_thread_id": "01a169b5-4adf-7bb0-abc9-b9d6a4d72806",
+    "child_thread_id": "01a16b71-99e3-7553-96ba-82a30396ef32",
     "root_create_calls": 1,
     "all_source_helpers_stopped": true,
-    "joint_project_review_due_after_ack": false,
-    "creation_confirmed_utc": "2026-10-23T17:01:18.136443+00:00",
-    "D246_creation_count_after": 19,
-    "registered_utc": "2026-10-23T17:12:29.398836+00:00",
+    "joint_project_review_due_after_ack": true,
+    "creation_confirmed_utc": "2026-10-24T01:06:21.371850+00:00",
+    "D246_creation_count_after": 20,
+    "registered_utc": "2026-10-24T01:14:26.500504+00:00",
     "readonly_ready_received": true,
     "readonly_ready": {
-      "path": "work/research_hub_20261016/hub029_child_readonly_READY.json",
-      "bytes": 491907,
-      "sha256": "cba438d15dd8d2f46122272db80810d9b589a53a0e55a7f59b5b7e4ead81a199"
-    },
-    "sidebar_items_verified": 63,
-    "sidebar_child_membership_verified": true
+      "path": "work/research_hub_20261016/hub030_child_readonly_READY.json",
+      "bytes": 288302,
+      "sha256": "f271d8261ddcd78ab394eccc1a0b92d139de4e4ebd5a69be2b4ed7caa049bdd7"
+    }
   },
   "method_role_history": [
     {
@@ -2340,9 +2346,10 @@
   "sidebar": {
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST 方法研究",
-    "item_count": 62,
+    "item_count": 64,
     "child_membership_verified": true,
-    "checked_utc": "2026-10-23T14:38:58.657322+00:00"
+    "checked_utc": "2026-10-24T01:14:26.500504+00:00",
+    "hub_v031_membership_verified": true
   },
   "current_native_micro_v002": {
     "status": "COMPLETE_VERIFIED_TARGET_MET_DIRECTION_DISCUSSION",
@@ -5032,5 +5039,88 @@
     "new_scientific_card": "NONE",
     "server": "OFFLINE",
     "final_mainline": "USER_OWNED"
+  },
+  "hub030_transfer_verifier": {
+    "task": "/root/hub030_transfer_verify",
+    "requested_model": "gpt-6.1-sol",
+    "effort": "ultra",
+    "scope": "read-only exact pins and mandatory recovery assistance",
+    "writes": 0,
+    "status": "PERMANENT_ALLSTOP"
+  },
+  "hub031_review_D356": {
+    "status": "COMPLETE_ROOT30_APP20",
+    "review": {
+      "decision": "D356",
+      "plan_version": "13.64",
+      "root_count": 30,
+      "creation_count": 20,
+      "intake": "knowledge/research_hub_20261016/project_reanchor_hub031_v001.md",
+      "pin": {
+        "path": "knowledge/research_hub_20261016/project_reanchor_hub031_v001.md",
+        "bytes": 6353,
+        "sha256": "2346014192f46108fd25cb734a6437255370ce816657e96bab71bcfbfec1635a"
+      },
+      "completed_utc": "2026-10-24T01:27:53.758765+00:00",
+      "coverage": [
+        "actualcode/interfaces",
+        "positiveoperation/math",
+        "qualifiedreading/gaps",
+        "data-assay-patient",
+        "runtime/resources",
+        "outcomes/adverse/UNKNOWN",
+        "ownership/dependencies",
+        "Git/navigation"
+      ],
+      "changed_plan": "Implement accepted D354 NEW projection/morphology learning package; necessary constructed checks after source maturity; no real card yet",
+      "limits": "Bounded review with inherited inventory; no exhaustive source/paper read, new scientific result or settled-suite rerun"
+    },
+    "root": "01a16b71-99e3-7553-96ba-82a30396ef32",
+    "scientific_release": false
+  },
+  "hub031_current_scopes": {
+    "root": "01a16b71-99e3-7553-96ba-82a30396ef32",
+    "canonical_index_Git": "SOLE_OWNER",
+    "source7_test3": "ALL_WRITERS_STOPPED_FROZEN_AFTER_EIGHTPASS",
+    "saved_verifier": "STOP_INDEPENDENT_SAVED_MATCH",
+    "current_math": {
+      "task": "/root/astra_projection_memory_math",
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "paths": [
+        "knowledge/research_hub_20261016/image_native_projection_v001/bounded_projection_learning_v001.md",
+        "knowledge/research_hub_20261016/image_native_projection_v001/bounded_projection_learning_v001.json"
+      ],
+      "status": "COMPLETE_ROOT_SOL_ACCEPTED_ALLSTOP_D358"
+    },
+    "scientific_process": null,
+    "server": "OFFLINE"
+  },
+  "hub031_source_initial_helper": {
+    "task": "/root/astra_projection_source",
+    "status": "STOPPED_NO_FILES_NO_EXECUTION",
+    "reason": "Context consumed by historical recovery; reassigned narrower context with same requested Astra-low, no fallback"
+  },
+  "hub031_computational_check": {
+    "status": "COMPLETE_8PASS_NO_SCIENCE",
+    "plan": "knowledge/research_hub_20261016/image_native_projection_v001/validation_plan_v001.json",
+    "release": "work/research_hub_20261016/hub031_projection_constructed_release_v001.json",
+    "output": "work/research_hub_20261016/image_native_projection_v001/constructed_run01",
+    "methods": 8,
+    "sourcepins": 59,
+    "caps": {
+      "whole_seconds": 300,
+      "sampled_aggregate_owned_tree_RSS_bytes": 3758096384,
+      "output_bytes": 67108864
+    },
+    "scientific_payloads": 0,
+    "supervisor_seconds": 74.54699999999866,
+    "result_intake": "knowledge/research_hub_20261016/image_native_projection_v001/source_intake_v001.json",
+    "process": null
+  },
+  "hub031_D358": {
+    "status": "MATH_ACCEPTED_NEW_SIBLING_SOURCE_NEXT",
+    "intake": "knowledge/research_hub_20261016/image_native_projection_v001/bounded_projection_learning_root_intake_v001.json",
+    "scientific_release": false
   }
 }

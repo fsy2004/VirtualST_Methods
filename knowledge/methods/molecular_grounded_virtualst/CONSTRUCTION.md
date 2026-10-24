@@ -1,0 +1,298 @@
+# Molecular observable measures for VirtualST
+
+Current constructive frontier, 2026-10-24. Molecular foundation and perturbation
+models supply a reusable **family of molecular observables**; an H&E model learns
+their native-support mixing measure. This can predict basal expression and query
+how the same inferred mixture would express a different molecular response.
+Scientific efficacy and response validity remain UNKNOWN. The single module is a
+constructed mechanism prototype; no molecular weights or real data were loaded.
+The existing stagewise learner remains a reusable baseline, not the final method.
+
+## Useful operation and why it is worth constructing
+
+Ordinary VirtualST learns a finite vector of gene outputs. A model predicting one
+average molecular latent and then running a nonlinear decoder discards mixture
+information: E[D(T_p(S))|H] generally differs from D(T_p(E[S|H])). Mixed native
+supports can have the same average basal state and different responses. We learn
+an H-conditioned measure and integrate the requested molecular observable against
+it. A gene or intervention becomes a query to a shared state representation.
+
+The immediate useful dimensions are a smaller molecularly structured expression
+head, transfer to genes present in the molecular bank but absent from the paired
+training panel, and conditional response-scenario maps using a legitimate
+response operator. These are concrete proposed capabilities; none has measured
+real-tissue utility yet. A failed finite fit would diagnose its representation,
+bank, supervision or optimization rather than reject the direction. Familiar
+factorization, mixture learning and perturbation models are foundations to use
+and improve, not reasons to discard it.
+
+## Primary learning and the change transferred
+
+The source trace below records fresh reading rather than treating metadata as a
+full Methods read. CPA encodes molecular observations, adds dose-scaled condition
+embeddings, and decodes. CellCap explicitly makes response amplitude depend on
+basal state. CellOT fits a transport map between molecular distributions. scGPT's
+perturbation interface reads basal gene values and perturbation flags. These
+operations establish useful molecular response machinery, but their molecular
+input must be replaced by a learned H-only bridge for this task.
+
+The mathematical transfer is conditional expectation of **observable functions**,
+not just conditional expectation of a latent coordinate. Song et al.'s conditional
+mean embedding is a source of this view. A positive finite measure is chosen here
+instead of its unrestricted signed empirical coefficients, because native counts
+and response profiles have a positive mixture interpretation.
+
+## Construction A: image-conditioned molecular measure
+
+Let H_i contain fixed lawful image and scene-context descriptors for native support
+i. The current prototype reuses `FixedFeatures` identity and preprocessing. There
+is no trainable scene mean, input RNA or held calibration at deployment. A later
+image-tail adapter can replace the small network without changing the operator.
+
+Choose K molecular reference states, full bank gene set G*, and finite query set
+P containing basal query 0. For state k, define
+
+    B_p[k,g] = E_ref[D_g(T_p(S)) | S in state k],   B_p >= 0.
+
+The expectation is computed **after** the molecular operator/decoder. D may be
+an expression decoder calibrated using actual molecular reference measurements;
+T_0 is identity. For a response query, T_p must come from a model trained or
+validated against the corresponding perturbation data. A generic masked-expression
+foundation model or an arbitrary latent direction is not automatically such a
+response model. An encoder can supply molecular state geometry while measured
+reference expression supplies B_0. That is a valid foundation-informed bank; its
+actual source must be named rather than calling a hand-written matrix pretrained.
+
+All B values use one fixed, recorded scale. One convenient convention normalizes
+basal reference profiles to a declared common molecular total and uses the same
+scale for the corresponding response profiles. If both conditions are separately
+normalized to the same total, the query is a composition redistribution at fixed
+reference mass, not a prediction of total transcription or proliferation. Bank
+column calibration across assays is an explicit transfer assumption. State-wise
+scaling is fixed before fitting; learning arbitrary rescalings of both a and B
+would leave their product uninterpretable.
+
+For x_i = standardize_F(H_i), train
+
+    t_i = tanh(x_i U + u),
+    a_i = softplus(t_i V + v),
+    h_p(i,g) = sum_k a_ik B_p[k,g].
+
+The coefficients are **unnormalized nonnegative expected captured masses**, not
+cell probabilities or identified cell counts. We do not factor E[total times
+composition | H] into E[total|H] E[composition|H]. Variable native support size,
+visible density and morphology can change a. Physical cell interpretation would
+require additional measurement assumptions. The fitted sum is the operative
+quantity.
+
+For observed fitting counts Y and mask M, use the existing equal-reported-group
+native risk, with all slides of group d sharing N_d:
+
+    L(theta) = 1/2 sum_(d,i,g:M) (h_0(i,g)-Y_dig)^2/(D N_d)
+               + rho/2 ||theta||^2.
+
+Missing entries are selected out before subtraction; zero counts remain observed.
+No response target is invented. The ordinary basal fit estimates a from paired
+H and native expression because the observed columns of B_0 constrain a. When
+these columns separate the molecular states and morphology predicts their masses,
+the same a can evaluate new bank observables. This supplies a direct trainable
+bridge to p=0 expression, rather than an auxiliary representation with no native
+calibration.
+
+For complete-batch residual R_ig = w_ig(h_0-Y)_ig on observed entries and zero
+elsewhere, the implementation uses
+
+    G_a = R B_0,observed^T,
+    G_logits = G_a sigmoid(logits),
+    G_V = t^T G_logits;  G_v = sum_i G_logits,
+    G_U = x^T [(G_logits V^T) * (1-t^2)];  G_u = row sum,
+
+and adds rho theta once. Finite Adam uses this complete gradient. Every tenth
+step, initialization and the last step evaluate actual raw risk; minimum raw risk
+selects the retained state, earlier ties winning. The default finite configuration
+is hidden=8, steps=300, learning_rate=.03, seed=0, ridge=1e-6, with values recorded
+by the caller before the small discriminator. No claim of global optimization is
+made. The single prototype does not copy the grouped driver or fit transaction
+machinery; a real comparison would reuse rather than recreate those components.
+
+Deployment computes H amplitudes once, then multiplies by B_p for each requested
+query/gene. New-gene prediction means a gene already in the bank, not an arbitrary
+unrepresented gene. Unknown genes are NaN. The small artifact contains image
+scaler/order/recipe, amplitude-network parameters, bank profiles/query/state/gene
+IDs, units/source ID and configuration. It contains no inference RNA, hidden
+calibration step or copied foundation weights. The future large-bank adapter can
+replace embedded profiles with an immutable content reference; this tiny prototype
+persists its small numerical bank for reproducibility.
+
+## Response-aware compression is part of the changed operation
+
+Reference molecular states should not be merged solely because their basal latent
+means are similar. Form a feature for each state from standardized B_0 and the
+standardized response differences {B_p-B_0}, weighting the latter by sqrt(gamma).
+Deterministic farthest-point representatives and nearest-center assignment define
+K compact groups. Within each group, average the already decoded B_p profiles.
+This is the prototype `compress_bank` operation. gamma=0 is the matched basal-only
+compression, not a separate incomparable architecture.
+
+Compression preserves a response mode if it keeps states with different molecular
+responses distinct. It can improve query fidelity at the same state budget, while
+introducing a bias if the H-conditioned within-group state distribution differs
+from the bank's equal-reference weighting. This is a tractable design tradeoff to
+learn from, not a universal guarantee. A next refinement would learn coreset
+weights from fitting-boundary image predictability or use response-observable
+singular directions; neither is silently included in this first implementation.
+
+Basal h_0=aB_0 is a known positive fixed-dictionary factorization. Deconvolution
+methods infer coefficients from query RNA; here the coefficients are amortized
+from H and frozen at query time. D353 already used positive amplitudes and gene
+programs. The proposed useful increment is the response-indexed molecular bank,
+the response-preserving compression, and integrating each response over an
+image-conditioned mass measure. Positivity or a new name alone supplies no claim
+of novelty. The direct stagewise model is an appropriate native-count comparator;
+its architecture is not weakened to manufacture a gain.
+
+## Internal revisions and an alternative worth developing
+
+**R0 — one molecular latent.** Predict z(H) and decode D(T_p(z)). This is cheap but
+loses higher conditional moments. Example S in {-1,0,1}: a point at 0 and a half
+mixture at -1/+1 have identical E[S]=0, while E[S^2] is 0 versus 1. A nonlinear
+response can distinguish them. A mean-latent model cannot reconstruct that
+distinction merely by becoming more precise about E[S].
+
+**R1 — positive state mixture.** Predict a distribution over states and average
+their decoded responses. This repairs the order of operations. It still loses
+native amplitude if normalized weights are used alone.
+
+**R2 — unnormalized measure and native fitting.** Predict a directly. This removes
+the unjustified total/composition factorization and learns raw native scale from
+F. It makes basal prediction a complete supervised operation.
+
+**R3 — response-aware coreset.** Preserve variation relevant to molecular queries
+while keeping K small. Basal-only compression can erase response distinctions even
+when its basal reconstruction is accurate. The equal-weight cluster approximation
+is explicit and can itself lose; constructive iteration should replace its
+responsible assumption if that happens.
+
+**R4 — avoid an unearned teacher theorem.** One could train an RNA teacher to
+estimate response observables and distill them into H. But E[E[r(S)|Y]|H] need not
+equal E[r(S)|H]. Such teaching is legitimate as a biased auxiliary objective, or
+under stated sufficiency assumptions, not as an automatic tower-property proof.
+The first implementation therefore learns a through the basal native likelihood
+surrogate directly. If actual paired state/response annotations become available,
+they can supervise observable moments without changing deployment inputs.
+
+**Construction B — molecular response metric for image learning.** A different
+complete path can use the same molecular bank without constraining the deployed
+expression head to its positive cone. Let C contain reference response contrasts
+or decoder directional derivatives in gene space. For a support's observed panel,
+define P=C_M(C_M^T C_M+lambda I)^(-1)C_M^T. Train the ordinary positive image head
+f_theta using
+
+    L_B = 1/2 sum_d,i (f-Y)_M^T [I+kappa P_i] (f-Y)_M/(D N_d).
+
+Its output covector is [I+kappa P_i](f-Y)_M/(D N_d); ordinary full backprop learns
+the image representation. C and masks are fixed inside F. This emphasizes
+molecularly response-relevant expression combinations, while native raw risk
+chooses the checkpoint. No RNA teacher or intervention input appears at query;
+the final output is a normal native expression head. The proposed gain is more
+sample-efficient morphology learning of coordinated molecular changes. It can
+lose if the response directions are noisy, mismatched or uninformative in H.
+This is output-metric transfer, related to multivariate regression and task-aware
+representation learning, not a claim to infer perturbation outcomes. It remains
+a coherent alternative, not a mandatory extra module in Construction A.
+
+## What can lose and what should change next
+
+If distinct states have identical observed B_0 rows and different B_p rows, basal
+counts alone do not identify their response mixing. Morphology may contain a cue,
+but an unsupervised response coordinate has no reason to attach that cue to the
+correct molecular state. Add valid paired molecular supervision, change the
+observed gene panel, or restrict the response functional to supported directions;
+do not present a model-selected latent solution as causal truth.
+
+If the atlas misses the relevant state or its capture profile differs, the fixed
+cone can bias p=0 expression. A response-bank update from legitimate reference
+measurements, an image-predictable adaptive basis, or Construction B is a direct
+repair. If the small optimizer fails to approach a known representable solution,
+fix parameterization/initialization or use a shallow convex amplitude model before
+spending on a large real screen. If the molecular response itself is incorrect,
+better image fitting cannot rescue that query. These are useful mechanism
+questions; none makes one finite failure a verdict on molecular grounding.
+
+## One small decisive discriminator
+
+Use a tiny explicit molecular state bank with a nonlinear query and identifiable
+basal profiles. Generate native mixtures whose H covariates resolve state mass,
+fit on basal counts only, and hold out mixture combinations plus one bank gene.
+Compare the learned measure with mean-latent plug-in using the same learned
+amplitudes, and a same-sized direct native predictor. Give the direct predictor
+the same known molecular linear readout through the inverse identifiable basal
+matrix; it can tie or win. Report basal held MSE and nonlinear-query MSE without
+requiring an improvement. Include the affine-query control, where the
+expectation/plug-in gap should vanish when the latent expectation is correctly
+known, and the basal-alias construction, where the response is underdetermined.
+The script uses two states, 24 training supports, 17 unseen H supports and two
+250-step fits with hidden=8, learning_rate=.03, seed=17, ridge=1e-6. Compression is
+implemented but is not exercised by this two-state discriminator; its comparative
+value remains a next mechanism question. These are linked conditions of one
+mechanism discriminator, not a broad new verification suite.
+
+The test is allowed to show no learning gain or a losing regime. A positive signal
+would establish that this finite operation learns and preserves the constructed
+query information, not that molecular foundation grounding helps real tissue.
+After that signal the next useful step is a small existing-data panel-transfer
+test with a real molecular bank, not an immediate broad checklist or benchmark.
+No weights/downloads/server or real-data run is authorized by this document.
+
+## Source trace and reading limits
+
+- CPA: Lotfollahi et al., 2023, DOI 10.15252/msb.202211517.
+  [Primary paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC10258562/) indexed
+  Methods/Training equations inspected; full direct open was challenged.
+  [Official code](https://raw.githubusercontent.com/facebookresearch/CPA/main/cpa/model.py),
+  `compute_drug_embeddings_`, `predict`, `update`, lines310-459 freshly inspected.
+  Transfer: condition addition followed by decoding; caller must still supply
+  basal molecular expression in that original interface. No CPA reproduction.
+- CellCap: Xu et al., bioRxiv 2024.03.14.585078 (the inspected version is a
+  preprint). [Primary Methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC10979976/),
+  sections2.1,4.1,4.1.1-4.1.2 and4.1.6 indexed text read. Transfer: state-dependent
+  response amplitude, explicit response programs, linear-decoder interpretation;
+  its encoder is RNA-input. Full supplement and missing displayed equations not
+  read; no stronger identifiability claim imported.
+- CellOT: Bunne et al., 2023, DOI10.1038/s41592-023-01969-x. Prior local reading
+  `literature/direction_discovery_20261012/adjacent_sources.jsonl` contains full-core
+  reading coverage and limitations. [Official source](https://raw.githubusercontent.com/bunnech/cellot/main/cellot/models/cellot.py),
+  lines94-139 freshly read: convex-potential transport losses and squared-distance
+  evaluation. Transport on molecular data does not itself identify an H-to-RNA
+  coupling. Publisher full text could not be freshly reopened.
+- scGPT: Cui et al.,2024, DOI10.1038/s41592-024-02201-0.
+  [Official generation source](https://raw.githubusercontent.com/bowang-lab/scGPT/main/scgpt/model/generation_model.py),
+  forward lines192-224, `pred_perturb`271-321, affine expression decoder344-404
+  freshly read. Molecular gene values and perturbation flags enter the operator;
+  output can include explicit-zero sampling. No claim that this code alone gives
+  calibrated native counts or unseen-intervention truth. Publisher open failed.
+- scFoundation: Hao et al.,2024, DOI10.1038/s41592-024-02305-7.
+  [Official README](https://github.com/biomap-research/scFoundation/blob/main/model/README.md)
+  and [get_embedding.py](https://github.com/biomap-research/scFoundation/blob/main/model/get_embedding.py)
+  indexed input/output/loading sections read. Gene alignment, normalization and
+  read-depth tokens affect its interface; expression output is marked not
+  recommended in inspected code. Use an encoder/state geometry plus measured
+  profiles unless a decoder is independently justified; no weights loaded.
+- Song, Huang, Smola, Fukumizu,2009,
+  [Hilbert Space Embeddings of Conditional Distributions](https://icml.cc/2009/papers/538.pdf).
+  Peer primary read: sections2-4, Eq2/Eq5/Definition3/Theorem5/Eq6; exact current
+  peer note is integrated in this construction. Conditional observable expectation
+  motivates the measure; empirical signed RKHS coefficients and their assumptions
+  are not positivity or causal guarantees for this finite neural prototype.
+
+Original source inspection is selective and not a full novelty audit. The earlier
+State entry was abstract/README-only; no unseen State Methods claim is used.
+
+Peer integration: `math_ai_transfer.md` independently supplied the conditional
+observable view, explicit nonlinear-averaging witness, supervised image-predictable
+observable compression, and scene/local alternative. Its strongest critique was
+that a basal-null response direction cannot be learned just because H contains a
+cue; the current native-only fit and losing example make that limitation concrete.
+The direct-plus-known-operator control tests whether any gain comes from the
+measure parameterization or merely the supplied molecular dictionary. Those
+outcomes can guide a better construction rather than gatekeep the direction.

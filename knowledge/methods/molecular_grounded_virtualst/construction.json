@@ -1,0 +1,30 @@
+{
+  "schema": "virtualst.molecular_construction.v1",
+  "date": "2026-10-24",
+  "method_id": "molecular_native_measure",
+  "status": "CONSTRUCTED_PROTOTYPE_NOT_EXECUTED",
+  "scientific_efficacy": "UNKNOWN",
+  "response_causality": "NOT_ESTABLISHED",
+  "real_data_execution": false,
+  "foundation_weights_loaded": false,
+  "current_operation": "H-only unnormalized positive state measure integrated against response-indexed molecular observables",
+  "equation": "h_p(H,g)=sum_k softplus(MLP_theta(H))_k B_p[k,g]",
+  "basal_training": "observed-only equal-group raw native risk plus one ridge penalty; finite Adam; actual raw-risk checkpoint selection",
+  "molecular_bank": "explicit positive fixed-scale B_p=E_ref[D(T_p(S))|state k]; actual foundation/operator provenance required before real use",
+  "changed_operation": [
+    "nonlinear molecular response before mixture expectation",
+    "response-aware reference-state compression",
+    "unnormalized image-conditioned mass avoids factorized total/composition expectation",
+    "query bank genes absent from paired training panel"
+  ],
+  "known_foundations": ["positive dictionary factorization", "amortized mixture inference", "conditional observable embeddings", "CPA", "CellOT", "CellCap", "molecular foundation encoders"],
+  "internal_revisions": ["mean latent plug-in", "positive mixture", "unnormalized native measure", "response-aware coreset", "reject unjustified teacher tower identity"],
+  "alternative": "response-observable output metric for native image representation learning",
+  "prototype": "src/virtualst/molecular_native_measure.py",
+  "discriminator": "tests/molecular_native_measure/run_discriminator.py",
+  "small_test": "two 250-step fits on24 native supports;17 unseen H supports; nonlinear response versus same-amplitude mean-latent plug-in and same-sized direct-plus-known-operator; affine control and basal-alias losing regime",
+  "compression_status": "implemented; not exercised by first two-state discriminator",
+  "peer_integration": "math_ai_transfer.md: conditional observable expectation, basal alias, direct-plus-known-operator control, future image-predictable basis and scene/local alternatives",
+  "next": "freeze code and one lean discriminator; root stores source identity before tiny local execution; iterate mechanism from actual outcome",
+  "source_trace": "CONSTRUCTION.md#source-trace-and-reading-limits"
+}

@@ -682,3 +682,7 @@ archive/project_reset_20261024/inventory/** -text whitespace=blank-at-eol,-blank
 # D365 active stagewise learner and constructed contracts retain executed bytes.
 src/virtualst/stagewise_native_risk/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
 tests/stagewise_native_risk/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+
+# D366 lean molecular operation and one discriminator retain executed bytes.
+src/virtualst/molecular_native_measure.py -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+tests/molecular_native_measure/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol

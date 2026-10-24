@@ -1,0 +1,98 @@
+# Molecular observables conditioned on histology
+
+Construction notes, 2026-10-24. Owner: math/AI-transfer contributor; integration owner: scientific construction lead. Proposal only; no source/test/model/data execution. The frozen stagewise implementation remains reusable. A finite failed configuration is evidence for repairing its computation, not a veto on this direction.
+
+## 1. Bottleneck and productive transfer
+
+The current failure map identifies two useful targets: complex nested optimization consumed finite work without consistent native-count benefit, and D353 excess was concentrated algebraically in gene-mean errors. This suggests learning a compact molecularly meaningful output structure with explicit scene and local prediction. It does not establish the biological cause of those errors.
+
+The promising change is to predict **conditional molecular observables**, including response observables, rather than one molecular latent point. Histology is incomplete information about molecular state. Averages of nonlinear molecular responses need not equal responses of an averaged state. A finite observable representation can carry the information required by selected gene/pathway/perturbation queries without repeatedly running a molecular foundation model on every image support.
+
+New primary reading:
+
+- Song et al., ICML 2009, [original paper](https://icml.cc/2009/papers/538.pdf), read rendered pp1–4, §§2–4, equations1–9 and start of dynamics section. Conditional feature expectations permit linear readout of function expectations; the conditional operator is estimated with regularization. The paper explicitly qualifies its function-space assumption and allows signed empirical coefficients. Transfer: use a finite learned molecular observable bank and image-conditioned expectation regression. Its distributional consistency theorem is not asserted for four correlated fitting groups.
+- GEARS [official model.py](https://raw.githubusercontent.com/snap-stanford/GEARS/master/gears/model.py), read entire199-line file on current mutable branch. Gene and perturbation embeddings are graph-refined; perturbation embeddings are summed and passed through an MLP; a cross-gene decoder produces a residual added to input expression. Transfer: represent intervention composition before nonlinear response decoding and share gene geometry. Its actual forward uses basal expression; it is not already an H-only predictor. Paper full-text access failed here, so no claim of a fresh complete paper audit.
+- scGPT [official model.py](https://raw.githubusercontent.com/bowang-lab/scGPT/main/scgpt/model/model.py), read initialization, `_encode`, `generate`, and forward sections through line402. It combines gene and expression embeddings, obtains a cell embedding, and offers gene-conditioned generation. Transfer: reuse a molecular gene/state coordinate system and a decoder, while supplying image-predicted state statistics. Presence of a generation method alone does not establish native captured-count calibration or perturbation validity.
+
+Historical routing inspected: `knowledge/reading_index.jsonl` entries for conditional mean embeddings, Geneformer, CellOT and perturbation literature; no new full-paper claim for those historical entries. Current evidence reused from `knowledge/research_hub_20261016/project_reset_20261024/failure_reassessment_v001.md`. These sources motivate the computation below; the formulas and proposed repairs are this construction.
+
+## 2. Complete finite observable learner
+
+Let X contain lawful local H&E descriptors, fixed neighborhood geometry, and scene descriptors. Let S be a molecular state represented by an available frozen molecular encoder/decoder pair. Native supports may contain mixtures of cell states; S can instead denote a finite mixture state if the source model supports that operation. Let D_g(s) be its baseline molecular readout and T_p a separately learned molecular response operator for query p. Define
+
+    f_(p,g)(s) = D_g(T_p(s)),        T_0(s)=s.
+
+Choose a finite declared query bank P0 and molecular states s_j from permitted molecular training/reference material. Form a matrix F[j,(p,g)]=f_(p,g)(s_j). Center by molecular-reference means and compress F with a weighted low-rank factorization F≈Psi A. Then psi(s_j)=Psi[j,:] is a response-aware observable code, not necessarily the molecular model's own latent. The weights can emphasize the fitted native gene panel plus a small biological query set. Retain a constant coordinate.
+
+For a molecular conditional distribution q(s|X),
+
+    u(X)=E_q[psi(S)|X],
+    r_(p,g)(X)=a_(p,g)^T u(X)+b_(p,g).
+
+This is a finite approximation to conditional function expectation. Approximation error has two separable parts: molecular function-bank compression and image prediction of u. If a readout residual satisfies |f-a^T psi-b|≤epsilon on the represented states, its expectation error is at most epsilon there. This elementary bound does not certify unrepresented states or the underlying molecular model.
+
+Two practical parameterizations:
+
+1. **Small positive prototype measure.** Keep J molecular prototypes and predict pi(X)=softmax(h_phi(X)), with u(X)=sum_j pi_j(X)psi(s_j). Decode each prototype response once, then use matrix multiplication per query. The same pi is reused across all queries. This preserves joint consistency and positivity when prototype count readouts are nonnegative. Its convex envelope is enlarged by adding genuinely missing molecular states or context-dependent local decoder adapters, not by calling an exhausted mixture optimizer a scientific failure.
+2. **Moment regression.** Predict u directly using a small H encoder and ridge/linear readouts. This is cheaper and need not enforce every moment as a valid distribution. Use for native prediction and finite query readouts when full generative sampling is unnecessary. A nonnegative native decoder supplies the raw-count prediction. The two parameterizations are alternatives, not required simultaneous branches.
+
+Training information determines the attainable target. With paired native RNA, compute a training-only molecular teacher code t_i from permitted RNA preprocessing and, where available, posterior mixtures. Train the H network with
+
+    L = R_native(m_phi) + gamma sum_i omega_i ||u_phi(X_i)-t_i||^2_K
+        + lambda ||adapter||^2.
+
+Here R_native is the existing observed-entry, equal-reported-group squared-count risk. K weights observable coordinates by readout importance and reliability. Native observation masking happens before subtraction. Teacher representations do not replace captured-count labels. Molecular outputs can be normalized/log-like; calibrate a positive native count bridge on fitting data:
+
+    m_ig = softplus(b_g + q_g^T u_phi(X_i) + r_g^T h_phi(X_i)) + epsilon.
+
+The residual term preserves capacity when the molecular bank misses morphology-predictable biology. An initial comparison can use a linear positive decoder or the existing small positive expert; no differentiated iterative head is needed. Fit finite Adam steps with a fixed checkpoint schedule. At deployment compute X, then u/h and native or molecular-query readout; RNA, teacher extraction and optimizer are absent.
+
+For a response scenario, use the molecular readout a_(p,g)^T u+b directly, or apply the fitted basal count bridge only if its invariance across the queried intervention is declared. A normalized molecular response is not silently relabeled an absolute native captured-count change.
+
+## 3. Make the molecular basis learnable from H
+
+A high-variance molecular coordinate may encode technical variation or cell-state detail invisible to the current H representation. Regressing all coordinates equally can waste scarce optimization capacity. Use a small supervised compression inside the fitting boundary.
+
+Let Z be centered H features, T the teacher observable matrix, and W row weights reflecting the actual group design. Whiten teacher covariance with C_T=T^TWT+rho I. Compute
+
+    B = C_T^(-1/2) T^T W Z (Z^T W Z + lambda I)^(-1) Z^T W T C_T^(-1/2).
+
+The leading eigenvectors V define coordinates T C_T^(-1/2)V that are relatively predictable from Z. This is an explicit finite-dimensional supervised-subspace transfer, closely related to classical multivariate regression/correlation machinery; no novelty of that machinery is claimed. Use shrinkage and very small rank. Since Z may itself improve, this basis is an initialization or occasional outer refresh, not a constantly differentiated eigenproblem.
+
+Repair the danger of discarding useful but initially invisible molecular axes: preserve a small residual native head and retain a few prespecified response coordinates regardless of initial image predictability. Improve morphology features with the retained teacher targets, then refresh only when a useful learned representation exists. A low initial association is not proof that richer image/context features cannot predict the coordinate.
+
+The native output bridge learns cross-gene sharing through molecular geometry. Gene-query completion becomes a plausible new capability when a gene's molecular loading is known, although missing-gene count calibration requires explicit information. This can improve the familiar basal prediction task before any intervention scenario is deployed.
+
+## 4. Scene/local factorization that survives query deployment
+
+Represent u_i = u_scene(X_scene) + u_local(X_i, neighborhood) - mean_scene u_local. Both scene operations use H only. During fitting, teach the scene and centered local components separately, with raw native risk still supervising their sum. The centering population is the declared complete native scene, not the arbitrary minibatch.
+
+This prevents a local branch from learning an unstable scene offset by accident and makes scene-mean error directly trainable. Molecular coordinates share information between gene means. For masked panels, compute teacher scene summaries only over their observed support and record coordinate eligibility; do not manufacture missing assay values. If a coordinate cannot be reliably estimated from that panel, omit its teacher loss while retaining the supervised native pathway.
+
+The proposal is a feature/learning decomposition, not a claim that scene means identify capture efficiency. It addresses the observed error location while allowing morphology-correlated capture and composition signals to contribute to prediction.
+
+## 5. Response composition, counterexamples and repairs
+
+**Nonlinear averaging is the central constructive issue.** Suppose S is equally likely -1 or +1 conditional on X and f_p(s)=s^2. The true conditional response is1; a point-latent predictor E[S|X]=0 followed by f_p returns0. A two-prototype measure, or the additional moment E[S^2|X], solves it. For affine f_p the two approaches agree. This gives a small decisive test of the changed computation.
+
+**Basal aliasing is not cured by a larger decoder.** For D(s)=s, a point mass at0 and the symmetric two-point mixture have the same basal mean but different squared-response expectation. Basal count fit alone cannot select between these distributions. Useful repairs are: paired H/molecular-state-mixture teacher supervision; external response-trained structure; richer native gene panels that distinguish the states; or return the response range over the fitted basal-equivalent mixtures. Choose the first available source that supplies genuine information rather than adding arbitrary certainty. A model-derived scenario can still be useful for hypothesis generation while the response target remains unmeasured.
+
+**Perturbation combinations.** A purely additive latent operator may miss interactions. Following the transferable GEARS operation, use a set-invariant query embedding c(P)=MLP(sum_p e_p), then response readouts conditioned on c(P). An explicit pairwise term sum_(p<q) e_p^T A(s)e_q is a smaller alternative when only a few combinations matter. Train these operators on molecular perturbation data; H learns the basal state measure. Non-additivity in the operator does not by itself establish patient-specific causal transport.
+
+**Molecular state shift.** A fixed prototype bank can miss tumor or disease states. Add native residual capacity first; inspect whether error concentrates outside the bank. If so, introduce a few learned local state anchors initialized from fitting RNA and regularized toward the reference, or use the moment model. This repairs the bank limitation without abandoning molecular structure at the first miss.
+
+**Finite sample behavior.** A failing teacher-distillation configuration can mean teacher mismatch, loss imbalance, rank choice, or optimization starvation. Distinguish these through the single changed operation: compare native-only, same-sized random/ordinary expression basis, and response-aware molecular basis with matched H features. An apparent gain over a weakened baseline is insufficient; a negative finite result motivates a targeted mechanism change.
+
+## 6. Smallest decisive progression
+
+No run is released by this note. First use a tiny known-mixture construction: H determines mixture weights, two states share a basal moment, and a nonlinear response distinguishes them. Compare point-latent and expectation-of-response prediction, plus affine-response control. This tests aggregation and the information supplied by teacher moments, not biological efficacy.
+
+Then the first useful data question is narrow: can a compact molecular observable teacher improve native prediction or sample efficiency with the existing H features at matched finite work? Preserve the strongest available fixed/direct native comparator; include ordinary low-rank expression structure so the molecular contribution is visible. Teacher-code prediction error and gene-mean/local error decomposition explain a result, but native performance is the main answer. Only after a useful basal/representation signal should response scenarios be expanded and judged against appropriate response evidence.
+
+Recommended integration: start with a response-aware molecular observable bank plus scene/local H prediction and native residual decoder. Retain prototype expectation as the coherent response deployment option. The scientific increment is a shared H-conditioned molecular expectation representation that answers basal and response queries, with nonlinear aggregation performed in molecular output space. This is a construction to improve, not a selected mainline or a claim of causal patient simulation.
+
+## 7. Owner integration: unnormalized native measure
+
+The scientific owner selected a leaner first operation for construction: positive unnormalized amplitudes a_k(H), with h_p(H,g)=sum_k a_k(H)B_p[k,g]+epsilon. B_p is the molecular prototype response expectation. Native basal counts train amplitudes directly, so this first slice needs no invented response teacher. This is a productive refinement of the normalized-prototype alternative above: it jointly models total captured amplitude and composition and avoids replacing E[total times composition|H] by a product of separate conditional means. Fix dictionary units/normalization because rescaling a and B otherwise leaves basal prediction unchanged.
+
+The accompanying single discriminator compares a finite native-measure learner with a same-sized direct positive native head followed by the same known molecular linear response map. The latter can tie or win; that result would locate the gain in the supplied response structure rather than attribute it to mixture parameterization alone. A response-before-pooling comparison uses the same learned amplitudes to isolate nonlinear aggregation. An exact basal-null example retains the underidentified response regime. These are small constructed learning/operation questions, with no real biological or causal outcome claimed.

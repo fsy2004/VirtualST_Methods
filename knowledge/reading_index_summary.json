@@ -11,8 +11,8 @@
   "excluded_active_writer_prefixes": [],
   "index": {
     "path": "knowledge/reading_index.jsonl",
-    "bytes": 623095,
-    "sha256": "b8af022dc112e8acbfc32187a7193c347bf689a66f5d8d71abe18fcb06c60624"
+    "bytes": 624446,
+    "sha256": "8858ffca9a686a6ec81f573f58c08f044a52b4ad867b81a34ae106cff4459a02"
   },
   "source_pins": [
     {
@@ -651,16 +651,16 @@
     "original_title_observations": 1852,
     "original_normalized_title_groups": 787
   },
-  "index_rows": 807,
+  "index_rows": 808,
   "missing_observation_sources": [],
-  "reconciliation": "D369 summary-only reconciliation:807 actual rows=802 title-shaped rows (787 generated IDs+15 curated IDs)+5 provenance records;1890 observations/104source paths. Index bytes unchanged; no generator rerun or reading-depth upgrade.",
-  "current_total_rows": 807,
-  "manual_provenance_rows": 5,
-  "metadata_reconciled_utc": "2026-10-24T10:47:10.347878+00:00",
+  "reconciliation": "D384 appends one bounded BLEEP Methods/code reading provenance observation for existing study BLEEP_XIE_2023. Original807rows remain exact;802title-shaped rows/787generated+15curated title rows unchanged;6provenance rows. No title-source rebuild or independent-study count upgrade.",
+  "current_total_rows": 808,
+  "manual_provenance_rows": 6,
+  "metadata_reconciled_utc": "2026-10-24T16:45:58.071184+00:00",
   "manual_rows_preserved": true,
-  "metadata_limit": "Source title-generation snapshot/pins retain their dated semantics. Curated IDs and provenance remain exact. Current method selective reading is additionally traced in CONSTRUCTION.md.",
+  "metadata_limit": "Title-generation snapshot/pins and1890title observations retain their dated semantics. New partial primary reading is explicitly scoped in manual observation READ_BLEEP_NATIVE_RISK_20261025.",
   "curated_title_rows": 15,
   "generated_id_title_rows": 787,
-  "nongenerated_records_preserved": 20,
-  "metadata_reconciled_date": "2026-10-24"
+  "nongenerated_records_preserved": 21,
+  "metadata_reconciled_date": "2026-10-25"
 }

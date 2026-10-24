@@ -1,0 +1,252 @@
+{
+  "schema": "virtualst.native_retrieval_f_pilot.v1",
+  "study_id": "NATIVE_RETRIEVAL_F_PILOT_20261025",
+  "registered_utc": "2026-10-24T16:56:48.4465093Z",
+  "status": "PROSPECTIVE_SOURCE_FROZEN_NOT_EXECUTED",
+  "driver": {
+    "path": "tests/molecular_native_measure/run_native_retrieval_f_pilot.py",
+    "sha256": "2170ee512e9e2db8e27246fd17a4502bf7ab3d12bea4d2209d98ee53ddbf785c"
+  },
+  "source_pins": [
+    {
+      "path": "src/virtualst/__init__.py",
+      "sha256": "0fc327396ab3f0354861d01834edac0305dcba1aeca4f11b5bb64700a5c9f060"
+    },
+    {
+      "path": "src/virtualst/cached_native_io.py",
+      "sha256": "6bcb64c9b5c06aeb808394791c00a0b6d21e004d0d6d78aa0ff65d1ffced472e"
+    },
+    {
+      "path": "src/virtualst/molecular_spatial_field.py",
+      "sha256": "e797f3338db45987a5f9a752eeb821bf65125acbd5e75f57c6d4a4dfd89d7409"
+    },
+    {
+      "path": "src/virtualst/direct_native_field.py",
+      "sha256": "9a564b6f769cbccc7e804275684ba24db372d8df3001ecc1203cee4def9be0b5"
+    },
+    {
+      "path": "src/virtualst/native_measure_retrieval.py",
+      "sha256": "7a5a641ce8825e48805d35b2318c0f08b9e1cdb5428d88334fd3f90726273448"
+    },
+    {
+      "path": "src/virtualst/stagewise_native_risk/__init__.py",
+      "sha256": "ead2f76063796345b6768b28590c3d8153ce7cb5bd5994b9c530bb322bffdc37"
+    },
+    {
+      "path": "src/virtualst/stagewise_native_risk/core.py",
+      "sha256": "c15acc71ce47851e1aebb4c7fd8e00ae7d80e0a0fdcd70bdb99854e618f13dbc"
+    }
+  ],
+  "freeze_rule": "Before first numerical read root commits this card, driver and exact frozen source. Runtime requires currentHEAD equals supplied source_commit, exact rawGitblob==workingbytes for all source/card/driver, plus source/driver SHA256 matches pins. No normalization.",
+  "cases": [
+    {
+      "group_id": "HER2ST_2021_A",
+      "pins": {
+        "features": {
+          "path": "work/m1_encoder_full_v001/A1.npz",
+          "bytes": 1000317,
+          "sha256": "4db2a72f791f2c7c82f8de414263ba990867a70dfd2974c077e75ce41eb2a92b",
+          "recorded_hash_matches": true
+        },
+        "counts": {
+          "path": "work/research_20260929/her2st_cohort_inputs/A1/A1.tsv.gz",
+          "bytes": 1033376,
+          "sha256": "d91035e5d8a9c4ce7865e4c61446deec1a7318602d41b3220e9fcb3ce7e41fe3",
+          "recorded_hash_matches": true
+        },
+        "selection": {
+          "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/A1_selection.tsv",
+          "bytes": 12879,
+          "sha256": "e5f79223be2ea2aebb082c4759059ab7079b0132052d0944209048ac57788c5d",
+          "recorded_hash_matches": true
+        }
+      },
+      "case_id": "A1"
+    },
+    {
+      "group_id": "HER2ST_2021_B",
+      "pins": {
+        "features": {
+          "path": "work/m1_encoder_full_v001/B1.npz",
+          "bytes": 848085,
+          "sha256": "5f0c508cfae96a3edd756c76798aea350f4216a0a9540e43f05d72ffa448309e",
+          "recorded_hash_matches": true
+        },
+        "counts": {
+          "path": "data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1.tsv.gz",
+          "bytes": 657516,
+          "sha256": "97b3abf2676c596ac7dd53829780005724cab62a6f676697516006481a443f74",
+          "recorded_hash_matches": true
+        },
+        "selection": {
+          "path": "data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1_selection.tsv",
+          "bytes": 10794,
+          "sha256": "7ea9963677db80199db928d763b0b34ea1015fb7452e85ac7b21d42ee15c3875",
+          "recorded_hash_matches": true
+        }
+      },
+      "case_id": "B1"
+    },
+    {
+      "group_id": "HER2ST_2021_C",
+      "pins": {
+        "features": {
+          "path": "work/m1_encoder_full_v001/C1.npz",
+          "bytes": 509249,
+          "sha256": "b31e662849211ac5de7b73fbb50c92aa61173c6d3000b99e67835752b5dc072e",
+          "recorded_hash_matches": true
+        },
+        "counts": {
+          "path": "work/research_20260929/her2st_cohort_inputs/C1/C1.tsv.gz",
+          "bytes": 752999,
+          "sha256": "8383130eebf0f9f8186f006ed6b704149ba62303605a312a9080fa9901be9c20",
+          "recorded_hash_matches": true
+        },
+        "selection": {
+          "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/C1_selection.tsv",
+          "bytes": 6631,
+          "sha256": "9a5187c98d2c312064057d3bad192d4a19105b5135ff2b68f5e4547cade0954d",
+          "recorded_hash_matches": true
+        }
+      },
+      "case_id": "C1"
+    },
+    {
+      "group_id": "HER2ST_2021_D",
+      "pins": {
+        "features": {
+          "path": "work/m1_encoder_full_v001/D1.npz",
+          "bytes": 888064,
+          "sha256": "68208afacf1b0546e615576a65006058bbd0741f02be19332d9271646d54ce28",
+          "recorded_hash_matches": true
+        },
+        "counts": {
+          "path": "work/research_20260929/her2st_cohort_inputs/D1/D1.tsv.gz",
+          "bytes": 1251370,
+          "sha256": "8fe13d29763b3f6a9e85322dae97e05c4ca42b57cef4b1077c88b9b7b6a980ac",
+          "recorded_hash_matches": true
+        },
+        "selection": {
+          "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/D1_selection.tsv",
+          "bytes": 11444,
+          "sha256": "7ba7843b52ddc2b147ee968fe9466a5d1fa0d884b51def292ce340d88da034eb",
+          "recorded_hash_matches": true
+        }
+      },
+      "case_id": "D1"
+    }
+  ],
+  "symbols": [
+    "ISG15",
+    "IFIT1",
+    "IFIT2",
+    "IFIT3",
+    "IFI6",
+    "MX1",
+    "MX2",
+    "OAS1",
+    "OAS2",
+    "OAS3",
+    "STAT1",
+    "IRF7",
+    "IFITM1",
+    "IFITM3",
+    "RSAD2"
+  ],
+  "gene_ids": [
+    "ENSG00000187608",
+    "ENSG00000185745",
+    "ENSG00000119922",
+    "ENSG00000119917",
+    "ENSG00000126709",
+    "ENSG00000157601",
+    "ENSG00000183486",
+    "ENSG00000089127",
+    "ENSG00000111335",
+    "ENSG00000111331",
+    "ENSG00000115415",
+    "ENSG00000185507",
+    "ENSG00000185885",
+    "ENSG00000142089",
+    "ENSG00000134321"
+  ],
+  "base_reference": {
+    "feature_recipe": "Kaiko ViT-B/16 0.0.1",
+    "content_id": "a7fce9a8bd97f4ab005facde9059489461ae085f91f2ece102f71a6d602a3c78",
+    "context_recipe": "frozen-native-crop-no-added-context",
+    "native_recipe": "Frozen image-only inference; one native array-pitch square crop, bicubic224,RGB mean/std0.5; no RNA read, no outcome fit per source/receipt. Existing raw embeddings retained, independent of all-F supervised learner."
+  },
+  "input_scope": "Original F A1/B1/C1/D1 only; same15gene panel/frozen768dimKaiko descriptors/original raw native counts and masks. Retained metadata pins copied, numerics not reread during construction. No H artifact/feature/count/prediction, Kang reader, new encoder, panelchange or resource acquisition.",
+  "arms": [
+    {
+      "family": "retrieval",
+      "disclosure": "learned8dim imagequery/molecularkey, positive amplitude, equalbankgroup expectation; native labels used as explicit fitted bank",
+      "config": {
+        "steps": 100,
+        "seed": 17,
+        "mode": "molecular",
+        "checkpoint_every": 10,
+        "learning_rate": 0.01,
+        "alpha_ridge": 0.0,
+        "block_rows": 64,
+        "latent": 8,
+        "ridge": 1E-06
+      },
+      "name": "molecular_native_retrieval"
+    },
+    {
+      "family": "retrieval",
+      "disclosure": "fixedGaussian geometry uses ALL768 standardized image features, never8dim truncation; latent8 image projection used for learned amplitude path; samebank/groups/masks/episodes",
+      "config": {
+        "steps": 100,
+        "seed": 17,
+        "mode": "image_kernel",
+        "checkpoint_every": 10,
+        "learning_rate": 0.01,
+        "alpha_ridge": 0.0,
+        "block_rows": 64,
+        "latent": 8,
+        "ridge": 1E-06
+      },
+      "name": "fixed_image_retrieval"
+    },
+    {
+      "family": "direct",
+      "disclosure": "hidden32 two-softplus native countnetwork; gene-specific head, nonconstantmean/unboundedpositivecandidate; no referencebank and ordinary supervised full-fitting-group objective, not episodic work",
+      "config": {
+        "seed": 17,
+        "checkpoint_every": 10,
+        "hidden": 32,
+        "alpha_ridge": 0.0,
+        "learning_rate": 0.01,
+        "steps": 100,
+        "ridge": 1E-06
+      },
+      "name": "direct_native_mlp"
+    }
+  ],
+  "primary": "Descriptive pre-transfer outer-CV equal-reported-group raw observed-entry MSE for all3arms against common fold-local native gene means; compare molecular with both fixed-image samebank and stronger-capacity direct. Save all4group scores. No efficacy/publication threshold.",
+  "selection": "Perfit finite checkpoints0,10,...100 retain constant alpha0 and choose using training-only loss. Retrieval uses source-excluded episodes, direct uses ordinary fitting-group loss. Outer4predictions then select one gamma; aftergamma score is explicitly SELECTION risk. Refit onceallF, finalalpha=refitalpha*gamma. Do not score all-F bank on own atoms as generalization.",
+  "fold_boundary": "Outer held group excluded from parameters, checkpoints, image/molecular scalers and every bank ancestor. Inner retrieval episodes exclude own query group. Reference rows with no observations excluded as atoms, original NaN/false targets retained. Each bank group must observe everygene or fail; no zero fill in loss. Direct image scaler is existing row-weighted fitting scaler; retrieval scaler is bank-only equalgroup moments: disclose this difference, not identical preprocessing claim.",
+  "limits": {
+    "episode_banks_per_retrieval_arm": 16,
+    "retrieval_final_inference_banks_total": 10,
+    "steps_per_fit": 100,
+    "joint_backwards": 1515,
+    "model_fits": 15,
+    "process_sample_seconds": 0.1,
+    "rss_bytes": 2000000000,
+    "encoder_forwards": 0,
+    "adam_updates": 1500,
+    "repeats": 0,
+    "wall_seconds": 300,
+    "retrieval_episode_banks_total": 32,
+    "threads": 1
+  },
+  "work": "Each3arm has4outerfits+1allFrefit. Retrieval each has4*3+4=16episodebanks, not16fits. All input/source verification, scalers/caches, gradients, predictions, serialization/hash and diagnostics charged to300s. Actual objectivecalls/pair-score calls+paircoordinates/probability reductions/bank constructions are transparent instrumentation; preserve optimized source work fields incl cachework. Completed optimizer updates separate from in-progress exact lower bound and fixed100 upper bound. If killed within an operation, its unfinished work remains unknown, never zero inferred. Fixed-image mixturecache builds and bytes are tracked explicitly, source summaries preserve fixed_mixture_build_pairs/builds/cache_bytes. Cumulative cachebytes is construction total, not simultaneous RSS. During an interrupted gradient, last durable pair counters are a lower bound; in-progress block work is unknown. Cache preparation flushes completed block pair work. Retained complete-gradient/checkpoint counters are never relabeled full-fit completion.",
+  "capacity": "Defaultdirect25103parameters (F768,H32,G15); molecularretrieval6409storedparameters plus explicit O(RG)nativebank; imagekernel has same storedschema but inactive molecularkeyparameters and O(RF)imagekeys/atoms. Save actualparameterbytes/referencearraybytes/keybytes/serializedbytes for each model. Not equalcapacity/regularization/trainingwork. No hidden external RNA advantage; all labels from sameF.",
+  "outputs": "One fresh exclusive run01; shared native_inputs targets/mask/row/group/scene/gene IDs and input audits; common foldmean arrays. Percompletedfit model and history once; percheckpoint loss/gradient diagnostics flushed duringfit. Every completedfold partialCF saved. Perarm fullCF predictions/baselines/selected/targets/masks/IDs; allFrefit and finalgamma model, metric/model/cost summaries without duplicate histories. Inference bank counts/masks/keys are required modelstate, not gratuitous rawcopy.",
+  "failure_rule": "Windows parent samples childPeakWorkingSet every0.1s and enforces300s/2GB; persist FAILED_PARTIAL beforekill, retain completedfold/checkpoint evidence. Runtime unmeasured untilthisrun. Deadline/incompletefit is computational incompletion, not molecular scientificfailure. No automaticresume/seed/cap/step/panel/control rescue; no Hiteration.",
+  "interpretation": "F-only adaptive development on4source-reportedgroups, not independent confirmation. All8HER2STcases historically adaptive and globalpatient/pretraining identity unresolved. Pre-transfer outerCV is primary descriptive comparison; gamma-selected outerCV is selectionrisk. Constant/zero alpha is valid; no count/capture/causal claims.",
+  "output": "work/research_hub_20261016/molecular_native_measure/native_retrieval_f_pilot/run01"
+}

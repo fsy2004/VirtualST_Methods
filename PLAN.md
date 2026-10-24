@@ -1,34 +1,33 @@
 # VirtualST research plan
 
-Version15.0 / D383 /2026-10-25. One repository, one H&E-to-native-expression goal. Astra/low scientific construction/code; Sol/ultra coordination/verification. Requested routing is configuration, not hidden runtime telemetry.
+Version16.0 / D385 /2026-10-25. One repository and H&E-to-native expected captured-expression goal. Astra/low scientific construction/code; Sol/ultra coordination/verification. No hidden runtime identity claim.
 
 ## L0 — Useful outcome
 
-Construct a substantial useful algorithm for expected observed captured spatial expression from lawful H&E/geometry, optionally using well-defined molecular training information. Known methods remain eligible for substantial improvement. Final scientific mainline/material resources are user-owned; Nature Methods is a design standard.
+Develop a substantial useful algorithm from molecular/math-AI foundations. Prior art supplies strong foundations and controls. Final scientific mainline/material resources remain user-owned; Nature Methods is a design standard.
 
-## L1 — Actual evidence and priority
+## L1 — Current correction and evidence
 
-Main effort is original molecular/math-AI learning and complete internal algorithm iterations. Use small decisive checks for specific equations/interfaces; concentrate real validation after coherent maturation. An edit is not a new H study trigger.
+User correctly challenges the tiny gain: learned rank1 molecular improves fixed0.3414% but loses same-rankPC0.9750%. In saved F arithmetic A/C worsen and B/D improve; centered-error reduction partly offsets increased mean bias. These identities are comparator-dependent and do not establish a cause or information limit. No useful molecular increment is established.
 
-Preserve measured negatives: Kang donor fullridge63.4631 vs mean24.2784; response direction nearly ties stimulated endpoint. Prior real H full-program MSE5.14891 loses Fmean1.46483/identity4.44231, all28predictions sealed before labels. Error decompositions are comparator-dependent algebra, not capture/biological mechanisms. Sources and full results remain in their original manifests and the failure map.
+Prior measured negatives remain: Kang fullridge63.4631 vs mean24.2784; response direction nearly endpoint. Real H fullmetric5.14891 loses Fmean1.46483/identity4.44231; all28predictions sealed before labels. All8cases adaptive, clinical/globalpatient/pretraining unknown. No new H result or independent confirmation.
 
-D382 fixed F-only comparison completed once29.704s:20fits/2000Adam/1000sphere; separate5budget solves. Before final transfer selection, MSE fixedmolecular5.19105965, learnedmolecular5.17333659, same-rank learnedPC5.12338352. Molecular adaptation helps its fixed version0.3414% but losesPC0.9750%; no unique molecular utility. Unshrunk scene-budget MSE1.15461956 vs baseline1.15711742 is a small separate change. Saved arrays independently rescore; selected-CV risk remains selection risk. No field H gain.
+## L2 — Substantial changed operation
 
-## L2 — Current complete internal operation
+Current src/virtualst/native_measure_retrieval.py and math_ai_transfer.md section14 learn H queries, native molecular keys and positive captured-count amplitude under whole-group-excluded raw-count prediction tasks. Fitted native profiles/masks are explicit model ancestors. No query RNA, fixed scene mean or exp(+-2) allocation restriction is used. Joint block reverse, nested outer exclusion, constant/checkpoint/transfer commit and model/CF evidence persistence are complete.
 
-Source src/virtualst/molecular_exchange_field.py; math/derivatives in knowledge/methods/molecular_grounded_virtualst/math_ai_transfer.md section13; current manifest construction.json. Gene-specific bounded image evidence passes through two image-conditioned signed molecular exchanges, then whole-scene native allocation. An equivalent signedG implementation preserves the positive2G lift and streams each graph. Dynamic/static/identity branches, exact masked joint reverse pass, finite checkpoint/constant selection, fold-local means/scalers, group transfer/refit and separate model/training-evidence persistence are implemented.
-
-The measured ratio supplies an associative inductive bias, not a GRN/intervention truth. Zero/unsupported reference genes keep independent evidence. Fixed mean budgets and reference-transfer mismatch remain losing regimes; the separate learned budget is not automatically composed. Ordinary freegene and a direct same-information gene-conditioned predictor are strong comparators; the latter remains unimplemented.
+BLEEP Methods/code informed the reference-profile operation. Retrieval is established machinery; our proposed change is task-trained native-count episodic geometry and amplitude. Native supports are not identified cells/causal states, and the current15gene panel is narrow. Strong controls are same-bank fixed-image retrieval with the same amplitude and an unbounded positive direct head (hidden32,25103parameters vs6409stored retrievalparameters plus its bank). Preprocessing, capacity, regularization and internal work differences are disclosed.
 
 ## L3 — Immediate order
 
-1. DONE: five loading/budget mathematical checks0.488s, frozen source identity retained.
-2. DONE: one prospectively fixed F-only rank/mean-budget discriminator; original targets/masks/order,24model states and pre/postshrink CF arrays retained. Independent saved-only arithmetic PASS after a documented checker-field repair; no model rerun.
-3. DONE: signed-exchange module plus three necessary constructed checks0.409s. Root review repaired missing savedCFtargets and extreme finite reference normalization before execution. Checks include joint derivatives, signed-lift equivalence/bounds/identity and tiny transfer/save/reload/fullscene query. These are computational evidence, not utility.
-4. NEXT: complete the strong same-information direct comparator and internally mature exchange learning/controls. Prepare one concentrated prospective comparison only when it answers a concrete remaining mechanism question. No per-version H/F trial or generic suite expansion.
+1. DONE: saved-only gain-scope arithmetic; all groups/genes and negative contributions retained.
+2. DONE: same-information bounded directcontrol and unbounded directnative source with3constructed checks each0.574s/0.485s. Retained exchange remains constructed-only.
+3. DONE: native retrieval original3checks1.007s; exact fixed-imagecache and complete-profile reduction revision3checks0.933s, originaltestedsource preserved in33cc87d. Joint derivatives, real nested exclusions, masks/zeros and prediction/persistence checked. No efficacy follows.
+4. FIXED D385: one prospective F-only3arm comparison under manifests/native_retrieval_f_pilot_20261025.json. Original A-D/same15genes, seed17/lr.01/100steps,3arms x5fits=15fits1500Adam; two retrievals each16episodebanks. Fixed300s/2GB/threads1 includes verification/preprocessing/prediction/save. Allsource/driver/card committed raw-byte exact before first numerical read. One fresh run01; no H/Kang/newencoder/newpanel, seed/cap rescue or allF-on-own-bank generalization score.
+5. AFTER: independently recompute saved pre-transfer raw groupMSE and post-gamma selection risk, state/bank/provenance/work. Preserve all positive/negative/incomplete outcomes, then revise the concrete algorithm by evidence. Concentrate validation after coherent construction, not per edit.
 
 ## Resources and continuity
 
-Server OFFLINE. No install, large Norman acquisition, new encoder, deletion or Bin emptying. Protected originals/cache/weights/truth/predictions and all negatives remain. All8HER2STcases are adaptive; source-patient/clinicalFH/pretraining identity unresolved, with no independent confirmation.
+Server OFFLINE; no install/largeNorman/newencoder/deletion/Bin emptying. Originals/cache/weights/truth/predictions protected. Rawreference bank is fitted state with explicit storage cost, not extra deployed RNA.
 
-V034 owns shared writes after verified D380 ACK; V033/old writers permanentALLSTOP. All current scoped contributors stopped. Root33/app23,next35/25; no new compaction/chat event. AI routing now includes51source-component rows and15area routes;807reading rows unchanged. Version identity is Git/raw source hash, not copied trees. Routine private-sync target is resolved by work/research_hub_20261016/private_sync_hub034_D381_D383.json and actual Git/API.
+V034 sole owner; V033/old writers permanentALLSTOP. Scientific sources frozen; saved-output verifier prepares independently. Root33/app23,next35/25 unchanged; no compaction/chat event. Current routing54source nodes/15areas; one new BLEEP reading observation gives808rows with original807bytes preserved. Routine private target resolved by work/research_hub_20261016/private_sync_hub034_D384_D386.json and Git/API. No final mainline/resource decision inferred.

@@ -579,3 +579,26 @@ constant. No tests/models/data readers were executed by the implementer. Unknown
 utility and the need for the independent unbounded direct-native comparator are
 unchanged. Public APIs are fit_retrieval_field, fit_transfer_retrieval_field,
 NativeMeasureRetrieval.predict/save/load and save_retrieval_result.
+
+### Exact redundant-work removal after tested freeze33cc87d (2026-10-25)
+
+Fixed image-kernel episodes now cache their immutable native mixture once during
+bank preparation, in query blocks; Adam still learns the same amplitude from the
+same loss. Cache storage is exactly N_query*G float64 values per fit, in addition
+to the already disclosed bank/scaler storage. Fixed-mixture pair-build work is
+recorded separately and occurs once per episode; its per-objective pair-score
+count is zero. Dynamic molecular-key pair scores remain per objective. Outer
+held predictions use their own fitted banks and their pair counts remain separate.
+The outer wrapper reports summed build/pair counts and maximum per-fit cache
+bytes, not a sum misrepresented as peak resident memory.
+
+For reference groups whose atom masks are complete, one shared probability
+matrix now multiplies the whole native profile matrix. Its reverse uses the
+algebraically equivalent joint contraction over genes. Partially observed groups
+retain the original per-gene masked normalizers and derivative. This changes
+neither the definition of the conditional molecular measure nor group weights,
+scalers, fitted states, objective, initialization or stopping. The existing three
+tests were extended with an explicit gene-wise forward reference, a complete-bank
+joint derivative check, and cached-versus-uncached fixed-kernel equivalence. This
+revision has not been executed by its author;33cc87d preserves the previously
+root-tested version. No measured study or new dataset was invoked.

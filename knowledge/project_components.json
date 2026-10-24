@@ -1,12 +1,33 @@
 {
   "schema": "virtualst.project_components.v1",
   "date": "2026-10-24",
-  "authority": "D383 completed F-only rank comparison and constructed signed-exchange source; current scientific utility unknown",
+  "authority": "D385 native-measure construction/directcontrols and prospective F-only comparison; no new efficacy yet",
   "active": [
+    {
+      "id": "method:native_measure_retrieval",
+      "path": "src/virtualst/native_measure_retrieval.py",
+      "status": "NATIVE_MEASURE_SOURCE_READY_PROSPECTIVE_F_ONLY_STUDY_FIXED",
+      "purpose": "Cross-group raw native-risk learned query/molecular-key/amplitude with explicit fitted reference bank",
+      "inputs": [
+        "fixed H descriptors",
+        "fitting-only nativecounts/masks andwholegroupepisodes"
+      ],
+      "outputs": [
+        "positive nativepredictions with variablemean/amplitude",
+        "explicit fitted referencebank and separateCF evidence"
+      ],
+      "dependencies": [
+        "mod:virtualst.native_measure_retrieval",
+        "mod:virtualst.direct_native_field"
+      ],
+      "spec": "knowledge/methods/molecular_grounded_virtualst/math_ai_transfer.md",
+      "manifest": "knowledge/methods/molecular_grounded_virtualst/construction.json",
+      "scientific_gain": "UNKNOWN; prospectiveFonlystudyfixed"
+    },
     {
       "id": "method:molecular_exchange_field",
       "path": "src/virtualst/molecular_exchange_field.py",
-      "status": "CURRENT_INTERNAL_CONSTRUCTED_CHECKS_PASS",
+      "status": "RETAINED_CONSTRUCTED_ONLY_CANDIDATE",
       "purpose": "Gene-specific image evidence with H-conditioned signed molecular exchange inside whole-scene native allocation",
       "inputs": [
         "complete identified fixed image-feature scenes",
@@ -1890,6 +1911,119 @@
       "scientific_evidence": "Three constructed contracts PASS0.409s; no measured exchange utility",
       "source_files": 1,
       "source_bytes": 15468
+    },
+    {
+      "id": "mod:virtualst.gene_conditioned_field",
+      "path": "src/virtualst/gene_conditioned_field.py",
+      "status": "CONSTRUCTED_CHECKS_PASS_PROSPECTIVE_UTILITY_UNKNOWN",
+      "purpose": "Strong direct same-information bounded control for retained exchange",
+      "interfaces": [
+        "GeneConditionedField",
+        "fit_gene_conditioned_field",
+        "fit_transfer_gene_conditioned_field",
+        "save_gene_conditioned_result"
+      ],
+      "inputs": [
+        "fixed image descriptors and ordered IDs",
+        "fitting-only nativecounts/masks/reportedgroups"
+      ],
+      "outputs": [
+        "H-only query nativepredictions and modelstate",
+        "separate fold models/CF targets masksIDs andhistory"
+      ],
+      "dependencies": [
+        "mod:virtualst.molecular_spatial_field",
+        "mod:virtualst.stagewise_native_risk"
+      ],
+      "contract": "knowledge/methods/molecular_grounded_virtualst/math_ai_transfer.md",
+      "evidence": "knowledge/methods/molecular_grounded_virtualst/construction.json",
+      "tests": [
+        "tests/molecular_native_measure/test_gene_conditioned_field.py"
+      ],
+      "source_lifecycle": "CURRENT_SCOPED_RESEARCH_SOURCE",
+      "selection": "INTERNAL_CANDIDATE_OR_CONTROL",
+      "scientific_evidence": "Constructedchecksonly; realstudyprospectivelyfixed separately",
+      "source_files": 1,
+      "source_bytes": 16417,
+      "verification_receipts": [
+        "work/research_hub_20261016/molecular_native_measure/gene_conditioned_tests_attempt01.json"
+      ]
+    },
+    {
+      "id": "mod:virtualst.direct_native_field",
+      "path": "src/virtualst/direct_native_field.py",
+      "status": "CONSTRUCTED_CHECKS_PASS_PROSPECTIVE_UTILITY_UNKNOWN",
+      "purpose": "Strong unbounded positive direct native count network, pointquery and nonconstantmeans",
+      "interfaces": [
+        "DirectNativeField",
+        "fit_direct_native_field",
+        "fit_transfer_direct_native_field",
+        "save_direct_native_result"
+      ],
+      "inputs": [
+        "fixed image descriptors and ordered IDs",
+        "fitting-only nativecounts/masks/reportedgroups"
+      ],
+      "outputs": [
+        "H-only query nativepredictions and modelstate",
+        "separate fold models/CF targets masksIDs andhistory"
+      ],
+      "dependencies": [
+        "mod:virtualst.molecular_spatial_field",
+        "mod:virtualst.stagewise_native_risk"
+      ],
+      "contract": "knowledge/methods/molecular_grounded_virtualst/math_ai_transfer.md",
+      "evidence": "knowledge/methods/molecular_grounded_virtualst/construction.json",
+      "tests": [
+        "tests/molecular_native_measure/test_direct_native_field.py"
+      ],
+      "source_lifecycle": "CURRENT_SCOPED_RESEARCH_SOURCE",
+      "selection": "INTERNAL_CANDIDATE_OR_CONTROL",
+      "scientific_evidence": "Constructedchecksonly; realstudyprospectivelyfixed separately",
+      "source_files": 1,
+      "source_bytes": 12276,
+      "verification_receipts": [
+        "work/research_hub_20261016/molecular_native_measure/direct_native_tests_attempt01.json"
+      ]
+    },
+    {
+      "id": "mod:virtualst.native_measure_retrieval",
+      "path": "src/virtualst/native_measure_retrieval.py",
+      "status": "CONSTRUCTED_CHECKS_PASS_PROSPECTIVE_UTILITY_UNKNOWN",
+      "purpose": "Cross-group raw native-risk learned query/molecular-key/amplitude with explicit fitted reference bank",
+      "interfaces": [
+        "ReferenceBank",
+        "RetrievalConfig",
+        "NativeMeasureRetrieval",
+        "fit_retrieval_field",
+        "fit_transfer_retrieval_field",
+        "save_retrieval_result"
+      ],
+      "inputs": [
+        "fixed image descriptors and ordered IDs",
+        "fitting-only nativecounts/masks/reportedgroups"
+      ],
+      "outputs": [
+        "H-only query nativepredictions and modelstate",
+        "separate fold models/CF targets masksIDs andhistory"
+      ],
+      "dependencies": [
+        "mod:virtualst.molecular_spatial_field",
+        "mod:virtualst.stagewise_native_risk"
+      ],
+      "contract": "knowledge/methods/molecular_grounded_virtualst/math_ai_transfer.md",
+      "evidence": "knowledge/methods/molecular_grounded_virtualst/construction.json",
+      "tests": [
+        "tests/molecular_native_measure/test_native_measure_retrieval.py"
+      ],
+      "source_lifecycle": "CURRENT_SCOPED_RESEARCH_SOURCE",
+      "selection": "INTERNAL_CANDIDATE_OR_CONTROL",
+      "scientific_evidence": "Constructedchecksonly; realstudyprospectivelyfixed separately",
+      "source_files": 1,
+      "source_bytes": 25922,
+      "verification_receipts": [
+        "work/research_hub_20261016/molecular_native_measure/native_retrieval_tests_attempt02.json"
+      ]
     }
   ],
   "parse_errors": [],
@@ -2372,5 +2506,11 @@
     "measured_program_direction": "D374 stable but endpointtied; oraclegeometry notforecast",
     "measured_H_metric": "D376 primarynegative vsstrongFmean andidentity",
     "current_field": "D377math+D378F-only learning; noHfieldvalidation or molecularadvantage"
+  },
+  "current_reading_metadata": {
+    "index_rows": 808,
+    "unchanged_original_rows": 807,
+    "added_observation": "READ_BLEEP_NATIVE_RISK_20261025",
+    "scope": "Existingstudy primaryMethods/code partial, no independentstudy/depthupgradeelsewhere"
   }
 }

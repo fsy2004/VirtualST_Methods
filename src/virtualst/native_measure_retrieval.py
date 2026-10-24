@@ -140,12 +140,18 @@ class RetrievalEpisode:
     indices: np.ndarray
     query_ids: tuple
     query_group: str
+    fixed_mixture: object = None
 
     def __post_init__(self):
         for name in ('x','targets'): object.__setattr__(self,name,frozen(getattr(self,name)))
         object.__setattr__(self,'mask',_immutable(self.mask,bool))
         object.__setattr__(self,'indices',_immutable(self.indices,int))
         if self.query_group in self.bank.groups or set(self.query_ids)&set(self.bank.source_row_ids): raise ValueError('query group/rows present in reference bank')
+        if self.fixed_mixture is not None:
+            mixture=frozen(self.fixed_mixture)
+            if self.bank.image_atoms is None or mixture.shape!=self.targets.shape or not np.isfinite(mixture).all() or (mixture<0).any():
+                raise ValueError('fixed image mixture cache')
+            object.__setattr__(self,'fixed_mixture',mixture)
 
 
 def prepare_episodes(batch,config=RetrievalConfig()):
@@ -156,8 +162,15 @@ def prepare_episodes(batch,config=RetrievalConfig()):
     for group in groups:
         query=np.array([g==group for g in batch.groups]); bank=build_reference_bank(_subset(batch,~query),config.mode)
         x=(batch.features.values[query]-bank.image_mean)/bank.image_scale
-        episodes.append(RetrievalEpisode(bank,x,batch.targets[query],batch.mask[query],np.flatnonzero(query),
-                                        tuple(r for r,k in zip(batch.row_ids,query) if k),group))
+        episode=RetrievalEpisode(bank,x,batch.targets[query],batch.mask[query],np.flatnonzero(query),
+                                 tuple(r for r,k in zip(batch.row_ids,query) if k),group)
+        if config.mode=='image_kernel':
+            mixture=np.empty_like(episode.targets)
+            for start in range(0,len(x),config.block_rows):
+                sl=slice(start,start+config.block_rows)
+                mixture[sl]=_mixture(_scores(x[sl],bank.image_atoms),bank)
+            episode=replace(episode,fixed_mixture=mixture)
+        episodes.append(episode)
     return tuple(episodes)
 
 
@@ -190,18 +203,26 @@ def _mixture(scores,bank):
     value=np.zeros((len(scores),len(bank.gene_ids)))
     for group in bank.groups:
         rows=np.array([d==group for d in bank.atom_groups])
+        if bank.mask[rows].all():
+            columns=np.flatnonzero(rows)
+            value+=(_probability(scores,columns)@bank.counts[columns])/len(bank.groups)
+            continue
         for g in range(len(bank.gene_ids)):
             columns=np.flatnonzero(rows & bank.mask[:,g])
             value[:,g]+=_probability(scores,columns)@bank.counts[columns,g]/len(bank.groups)
     return value
 
 
-def _forward_block(params,x,bank,keys,mode):
+def _forward_block(params,x,bank,keys,mode,fixed_mixture=None):
     q=x@params[0]+params[1]
     amp_logit=q@params[4]+params[5][0]
     amplitude=np.logaddexp(0.,amp_logit)/np.log(2.)
-    scores=_scores(x if mode=='image_kernel' else q,keys)
-    mixture=_mixture(scores,bank)
+    if fixed_mixture is None:
+        scores=_scores(x if mode=='image_kernel' else q,keys)
+        mixture=_mixture(scores,bank)
+    else:
+        if mode!='image_kernel': raise ValueError('only fixed image geometry may be cached')
+        scores=None; mixture=fixed_mixture
     pred=amplitude[:,None]*mixture
     if not np.isfinite(pred).all(): raise FloatingPointError('nonfinite native prediction')
     return pred,q,amp_logit,amplitude,scores,mixture
@@ -222,7 +243,8 @@ def retrieval_objective_gradient(params,episodes,config):
         if not denominator: raise ValueError('empty query group observations')
         for start in range(0,len(ep.x),config.block_rows):
             sl=slice(start,start+config.block_rows); x=ep.x[sl]; mask=ep.mask[sl]
-            pred,q,amp_logit,amp,scores,v=_forward_block(params,x,ep.bank,keys,config.mode)
+            cached=None if ep.fixed_mixture is None else ep.fixed_mixture[sl]
+            pred,q,amp_logit,amp,scores,v=_forward_block(params,x,ep.bank,keys,config.mode,cached)
             predictions[ep.indices[sl]]=pred
             cov=np.zeros_like(pred); residual=pred[mask]-ep.targets[sl][mask]
             cov[mask]=residual/denominator
@@ -234,6 +256,13 @@ def retrieval_objective_gradient(params,episodes,config):
                 ds=np.zeros_like(scores)
                 for group in ep.bank.groups:
                     rows=np.array([d==group for d in ep.bank.atom_groups])
+                    if ep.bank.mask[rows].all():
+                        columns=np.flatnonzero(rows)
+                        prob=_probability(scores,columns); vals=ep.bank.counts[columns]
+                        vg=prob@vals
+                        weighted_cov=cov*amp[:,None]/len(ep.bank.groups)
+                        ds[:,columns]+=prob*(weighted_cov@vals.T-np.sum(weighted_cov*vg,axis=1)[:,None])
+                        continue
                     for g in range(G):
                         columns=np.flatnonzero(rows & ep.bank.mask[:,g])
                         prob=_probability(scores,columns); vals=ep.bank.counts[columns,g]
@@ -349,10 +378,16 @@ def fit_retrieval_field(batch,config=RetrievalConfig()):
         params=tuple(new)
     bank=build_reference_bank(batch,config.mode)
     model=NativeMeasureRetrieval(best,bank,_keys(best,bank,config.mode),best_alpha,config)
+    bank_pairs=sum(len(e.x)*len(e.bank.atom_ids) for e in episodes)
+    dynamic_pairs=bank_pairs if config.mode=='molecular' else 0
+    fixed_build_pairs=bank_pairs if config.mode=='image_kernel' else 0
     work=dict(model_fits=1,adam_updates=config.steps,joint_backwards=config.steps+1,
               episode_banks=len(episodes),final_inference_banks=1,checkpoints=checkpoints,
-              pair_scores_per_objective=sum(len(e.x)*len(e.bank.atom_ids) for e in episodes),
-              total_pair_scores=(config.steps+1)*sum(len(e.x)*len(e.bank.atom_ids) for e in episodes),
+              pair_scores_per_objective=dynamic_pairs,
+              fixed_mixture_build_pairs=fixed_build_pairs,
+              fixed_mixture_builds=len(episodes) if config.mode=='image_kernel' else 0,
+              fixed_mixture_cache_bytes=sum(e.fixed_mixture.nbytes for e in episodes if e.fixed_mixture is not None),
+              total_pair_scores=(config.steps+1)*dynamic_pairs+fixed_build_pairs,
               query_blocks_per_objective=sum((len(e.x)+config.block_rows-1)//config.block_rows for e in episodes),
               stored_parameters=sum(p.size for p in params),
               active_parameters=sum(p.size for j,p in enumerate(params) if config.mode=='molecular' or j not in (2,3)),
@@ -380,7 +415,8 @@ def fit_transfer_retrieval_field(batch,config=RetrievalConfig()):
     model=replace(refit.model,alpha=refit.model.alpha*gamma)
     history=[dict(event='outer_group_transfer',folds=folds,transfer_alpha=gamma,**trial),
              dict(event='all_F_refit',refit_alpha=refit.model.alpha,selected_step=refit.selected_step,history=refit.history)]
-    work={key:sum(w[key] for w in works) for key in ('model_fits','adam_updates','joint_backwards','episode_banks','final_inference_banks','checkpoints','total_pair_scores')}
+    work={key:sum(w[key] for w in works) for key in ('model_fits','adam_updates','joint_backwards','episode_banks','final_inference_banks','checkpoints','total_pair_scores','fixed_mixture_build_pairs','fixed_mixture_builds')}
+    work['max_fit_fixed_mixture_cache_bytes']=max(w['fixed_mixture_cache_bytes'] for w in works)
     work.update(outer_prediction_pairs=sum(sum(g==group for g in batch.groups)*len(state.bank.atom_ids) for group,state in zip(groups,states)),
                 outer_predictions=len(batch.row_ids),mode=config.mode,
                 cost_note='training pair-score count separate from outer forward pairs; no solver/encoder passes')

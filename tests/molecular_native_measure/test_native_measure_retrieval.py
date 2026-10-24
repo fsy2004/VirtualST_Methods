@@ -46,6 +46,24 @@ class NativeMeasureRetrievalTests(unittest.TestCase):
         np.testing.assert_allclose(pred,other[2],rtol=1e-13,atol=1e-13)
         for a,b in zip(grads,other[1]): np.testing.assert_allclose(a,b,rtol=1e-12,atol=1e-13)
         self.assertTrue((pred>=0).all())
+        # Complete-profile fast path equals the explicit gene-wise definition.
+        complete=NativeBatch(batch.features,np.where(batch.mask,batch.targets,0.),np.ones_like(batch.mask),
+                             batch.groups,batch.gene_ids,batch.row_ids)
+        full_episodes=nr.prepare_episodes(complete,config); ep=full_episodes[0]
+        scores=nr._scores(ep.x@params[0]+params[1],nr._keys(params,ep.bank,'molecular'))
+        explicit=np.zeros((len(ep.x),3))
+        for group in ep.bank.groups:
+            for g in range(3):
+                columns=np.flatnonzero(np.array([d==group for d in ep.bank.atom_groups]) & ep.bank.mask[:,g])
+                logits=scores[:,columns]; weights=np.exp(logits-logits.max(1,keepdims=True))
+                weights/=weights.sum(1,keepdims=True)
+                explicit[:,g]+=(weights@ep.bank.counts[columns,g])/len(ep.bank.groups)
+        np.testing.assert_allclose(nr._mixture(scores,ep.bank),explicit,rtol=1e-13,atol=1e-13)
+        _,fast_grads,_=nr.retrieval_objective_gradient(params,full_episodes,config)
+        directions=tuple(rng.normal(size=p.shape) for p in params)
+        plus=tuple(p+1e-6*d for p,d in zip(params,directions)); minus=tuple(p-1e-6*d for p,d in zip(params,directions))
+        finite=(nr.retrieval_objective_gradient(plus,full_episodes,config)[0]-nr.retrieval_objective_gradient(minus,full_episodes,config)[0])/2e-6
+        self.assertAlmostEqual(sum(float(np.sum(g*d)) for g,d in zip(fast_grads,directions)),finite,delta=6e-8)
 
     def test_actual_nested_exclusions_and_held_target_isolation(self):
         batch=fixture(); config=nr.RetrievalConfig(latent=2,steps=1,checkpoint_every=1,block_rows=2)
@@ -114,6 +132,17 @@ class NativeMeasureRetrievalTests(unittest.TestCase):
         _,grads,_=nr.retrieval_objective_gradient(simple.model.params,episodes,image_config)
         np.testing.assert_array_equal(grads[2],np.zeros_like(grads[2]))
         np.testing.assert_array_equal(grads[3],np.zeros_like(grads[3]))
+        self.assertEqual(simple.work['pair_scores_per_objective'],0)
+        self.assertEqual(simple.work['fixed_mixture_builds'],3)
+        self.assertEqual(simple.work['total_pair_scores'],simple.work['fixed_mixture_build_pairs'])
+        self.assertEqual(simple.work['fixed_mixture_cache_bytes'],batch.targets.nbytes)
+        cache_params=list(simple.model.params); cache_params[4]=np.array([.1,-.2]); cache_params[5]=np.array([.3])
+        cached=nr.retrieval_objective_gradient(cache_params,episodes,image_config)
+        uncached=nr.retrieval_objective_gradient(cache_params,tuple(replace(e,fixed_mixture=None) for e in episodes),image_config)
+        self.assertAlmostEqual(cached[0],uncached[0],delta=1e-13)
+        np.testing.assert_array_equal(cached[2],uncached[2])
+        for g,h in zip(cached[1],uncached[1]): np.testing.assert_allclose(g,h,rtol=1e-13,atol=1e-13)
+        self.assertTrue(all(not e.fixed_mixture.flags.writeable for e in episodes))
         zero=NativeBatch(batch.features,np.zeros_like(batch.targets),np.ones_like(batch.mask),batch.groups,batch.gene_ids,batch.row_ids)
         stalled=nr.fit_retrieval_field(zero,config)
         self.assertEqual(stalled.status,'STALLED_VALID'); self.assertEqual(stalled.model.alpha,0.)

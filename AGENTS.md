@@ -1,6 +1,6 @@
 # VirtualST operating rules
 
-Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. One PLAN and active implementation frontier. V034 root owns canonical records/indexes/Git after D380 actual-ID ACK; V033 is permanent ALLSTOP. Chinese conversation, English files. Current PLAN/STATE/project.json govern; archived queues do not execute.
+Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. One PLAN and active implementation frontier. V035 root owns canonical/source/test/index/Git upon D390 actual-ID FINAL_ACK; V034/V033 predecessors are permanent ALLSTOP after delivery. Chinese conversation, English files. Current PLAN/STATE/project.json govern; archived queues do not execute.
 
 ## Science
 
@@ -27,6 +27,6 @@ Read current thread registry before dispatch; independent scopes only. Root inte
 
 Authorized owned-private sync checks actual diff/staging/branch, sensitive patterns, bytes and relevant validation; verify account/private destination/remote result. No force/public/PR/contact/automation beyond scope. Raw data/weights/restricted papers/credentials remain outside Git.
 
-At an observed actual compaction save/verify a compact active checkpoint and create one successor under docs/agents/continuation.md. Actual V034 compaction observed; root34/app23 before successor, next35/25; current continuation receipt governs actual counters. Reading old history creates no event.
+At an observed actual compaction save/verify a compact active checkpoint and create one successor under docs/agents/continuation.md. Actual V034 compaction transferred once to V035; root34/app24, next35/25. Receipt manifests/continuation_20261026_hub_v034.json governs counters and actual-ID ACK. Reading old history creates no event.
 
 Exact old rules: `archive/project_reset_20261024/records_before_reset/AGENTS.md`. This current file supersedes repeated folder-copy/history/checkpoint workflows; original scientific outcomes and authorizations remain traceable.

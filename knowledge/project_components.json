@@ -1,12 +1,12 @@
 {
   "schema": "virtualst.project_components.v1",
-  "date": "2026-10-24",
-  "authority": "D389 all-indexedlineage review/readdepth andfullunimplemented molecularformation/capture workingconstruction",
+  "date": "2026-10-26",
+  "authority": "D391 generic full-operator implementation/inputcontracts and targeted invented checks; D389 bounded reconstruction retained",
   "active": [
     {
       "id": "method:state_dependent_molecular_formation_capture",
       "path": "knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md",
-      "status": "FULL_MATH_WORKING_CONSTRUCTION_UNIMPLEMENTED_UNVALIDATED",
+      "status": "IMPLEMENTED_CONSTRUCTED_VERIFIED_SCIENTIFICALLY_UNVALIDATED",
       "purpose": "Conditional stochastic molecularformation on tissue support, separatecapture, same-law posterior/Hprior andmeanrisk learner",
       "inputs": [
         "rawH/microdomainfeatures",
@@ -14,14 +14,19 @@
         "trainingnativecounts/masks"
       ],
       "outputs": [
-        "completeworkingmath/algorithm, no source/validatedpredictionyet"
+        "Full generic stochastic formation/capture learner and H-only prior prediction",
+        "Declared sparse geometry/capture input construction; actual atomfeatures remain pending",
+        "Targeted invented derivative/transaction/reload evidence; no real efficacy"
       ],
       "dependencies": [
-        "history:all_registered_attempts_20261025"
+        "history:all_registered_attempts_20261025",
+        "mod:virtualst.formation_capture"
       ],
       "spec": "knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md",
       "manifest": "knowledge/methods/molecular_grounded_virtualst/construction.json",
-      "scientific_gain": "UNMEASURED"
+      "scientific_gain": "UNMEASURED",
+      "source": "src/virtualst/formation_capture/",
+      "checks": "work/research_hub_20261016/formation_capture_construction/computational_checks.json"
     },
     {
       "id": "method:source_marginal_count_field",
@@ -2080,6 +2085,106 @@
       "verification_receipts": [
         "work/research_hub_20261016/molecular_native_measure/native_retrieval_tests_attempt02.json"
       ]
+    },
+    {
+      "id": "mod:virtualst.formation_capture",
+      "path": "src/virtualst/formation_capture/core.py",
+      "status": "IMPLEMENTED_CONSTRUCTED_VERIFIED_SCIENTIFICALLY_UNVALIDATED",
+      "purpose": "Full random state-dependent molecular formation, matrix-free finite-volume PCG and implicit adjoints, separate fixed sparse capture",
+      "inputs": [
+        "lawful fixed atomfeatures/areas/localedges/J/C",
+        "joint capacity/composition latent draws"
+      ],
+      "outputs": [
+        "positive atom measure/native count rates",
+        "prior distribution and complete first-order gradients",
+        "finite primal/adjoint work counters"
+      ],
+      "interfaces": [
+        "FormationCapture",
+        "SolverConfig",
+        "NumericalFailure"
+      ],
+      "dependencies": [
+        "mod:virtualst.formation_capture.inputs"
+      ],
+      "contract": "knowledge/methods/molecular_grounded_virtualst/COMPUTATION.md",
+      "evidence": "work/research_hub_20261016/formation_capture_construction/computational_checks.json",
+      "tests": [
+        "work/research_hub_20261016/formation_capture_construction/core_check.py"
+      ],
+      "source_lifecycle": "CURRENT_INTERNAL_CONSTRUCTED_ONLY",
+      "selection": "CURRENT_IMPLEMENTATION_FRONTIER",
+      "scientific_evidence": "No real-data fitting or utility result"
+    },
+    {
+      "id": "mod:virtualst.formation_capture.inputs",
+      "path": "src/virtualst/formation_capture/inputs.py",
+      "status": "IMPLEMENTED_CONSTRUCTED_VERIFIED_INPUT_PRODUCER_STILL_PENDING",
+      "purpose": "Lawful atom/query/training identities, relative-area grid, sparse declared capture integration and fitting-only scaling",
+      "inputs": [
+        "explicit supplied atomdescriptors and metadata",
+        "image-coordinate grid/declared footprints",
+        "training-only nativecounts/masks/groups"
+      ],
+      "outputs": [
+        "QueryInputs",
+        "TrainingScene",
+        "GridGeometry",
+        "CaptureGeometry",
+        "FeatureScaler"
+      ],
+      "interfaces": [
+        "QueryInputs",
+        "TrainingScene",
+        "SceneMetadata",
+        "rectangular_microdomains",
+        "rectangular_capture",
+        "fit_feature_scaler"
+      ],
+      "dependencies": [],
+      "contract": "knowledge/methods/molecular_grounded_virtualst/INPUT_CONTRACT.md",
+      "evidence": "work/research_hub_20261016/formation_capture_construction/computational_checks.json",
+      "tests": [
+        "work/research_hub_20261016/formation_capture_construction/check_input_contract.py"
+      ],
+      "source_lifecycle": "CURRENT_INTERNAL_CONSTRUCTED_ONLY",
+      "scientific_evidence": "No actual atomfeature acquisition or calibrated capture"
+    },
+    {
+      "id": "mod:virtualst.formation_capture.learner",
+      "path": "src/virtualst/formation_capture/learner.py",
+      "status": "IMPLEMENTED_CONSTRUCTED_VERIFIED_SCIENTIFICALLY_UNVALIDATED",
+      "purpose": "Same-Poisson posterior/H-prior learner with two independent mean-risk branches, finite transactions and H-only persistence/query",
+      "inputs": [
+        "FormationCapture and fitting-only TrainingScenes",
+        "prospective schedule/rho/identity and fitting scaler"
+      ],
+      "outputs": [
+        "Predictor",
+        "separate terminal training state",
+        "MC native means/covariance and shared-event unions",
+        "finite work/failure receipts"
+      ],
+      "interfaces": [
+        "Schedule",
+        "initialize_model",
+        "fit",
+        "FitResult",
+        "Predictor",
+        "Prediction"
+      ],
+      "dependencies": [
+        "mod:virtualst.formation_capture",
+        "mod:virtualst.formation_capture.inputs"
+      ],
+      "contract": "knowledge/methods/molecular_grounded_virtualst/COMPUTATION.md",
+      "evidence": "work/research_hub_20261016/formation_capture_construction/computational_checks.json",
+      "tests": [
+        "work/research_hub_20261016/formation_capture_construction/learner_small_check.py"
+      ],
+      "source_lifecycle": "CURRENT_INTERNAL_CONSTRUCTED_ONLY",
+      "scientific_evidence": "Two tiny invented fit invocations: intentional rollback and one completed finite schedule; no real gain"
     }
   ],
   "parse_errors": [],

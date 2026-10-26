@@ -2,7 +2,7 @@
   "schema": "virtualst.molecular_construction.v1",
   "date": "2026-10-25",
   "method_id": "state_dependent_molecular_formation_capture",
-  "status": "FULL_MATH_WORKING_CONSTRUCTION_UNIMPLEMENTED_UNVALIDATED",
+  "status": "FULL_FINITE_GENERIC_IMPLEMENTATION_CONSTRUCTED_CHECKS_PASS_SCIENTIFICALLY_UNVALIDATED",
   "scientific_efficacy": "NO_NEW_EFFICACY_RESULT",
   "response_causality": "NOT_ESTABLISHED",
   "real_data_execution": false,
@@ -1240,5 +1240,23 @@
     "source_trace": "CONSTRUCTION.md#8-original-sources-and-precise-reuse"
   },
   "historical_real_data_execution": true,
-  "real_data_execution_scope": "Current D388/D389 operator has no implementation/run; retained nested prior runs are historical, not execution of currentmethod"
+  "real_data_execution_scope": "Current D388/D389 operator has no implementation/run; retained nested prior runs are historical, not execution of currentmethod",
+  "implementation": {
+    "decision": "D391",
+    "date": "2026-10-26",
+    "source": "src/virtualst/formation_capture/",
+    "computation": "knowledge/methods/molecular_grounded_virtualst/COMPUTATION.md",
+    "inputs": "knowledge/methods/molecular_grounded_virtualst/INPUT_CONTRACT.md",
+    "checks": "work/research_hub_20261016/formation_capture_construction/computational_checks.json",
+    "source_pinset": "work/research_hub_20261016/formation_capture_construction/source_pin_v001.json",
+    "status": "GENERIC_FULL_OPERATOR_IMPLEMENTED_TARGETED_INVENTED_CHECKS_PASS",
+    "real_data_fit": false,
+    "actual_atom_feature_producer": "PENDING_NOT_ACQUIRED",
+    "capture": "Explicit supplied convention and sparse rectangle-integral producer; physical calibration UNKNOWN",
+    "limits": [
+      "First-order finite-PCG implicit gradients",
+      "No automatic training-resume API",
+      "No scientific utility or calibration result"
+    ]
+  }
 }

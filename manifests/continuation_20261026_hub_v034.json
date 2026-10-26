@@ -3,7 +3,7 @@
   "event": "HUB_V034_20261026_OBSERVED_AUTOMATIC_COMPACTION",
   "parent_thread_id": "01a16e93-7136-7781-8c91-8f5efa69ca93",
   "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
-  "status": "FINAL_ACK_PREPARED_DELIVERY_PENDING",
+  "status": "FINAL_ACK_RECEIVED_ACCEPTED_V035_SOLE_OWNER",
   "child_thread_id": "01a1768c-c596-7430-bd7a-51d543082be3",
   "create_calls": 1,
   "checkpoint": {
@@ -15,9 +15,9 @@
   "requested_child_effort": "ultra",
   "source_base_commit": "7e49aba74273521e58e2762c51ae861881b11c92",
   "source_and_scientific_writers": "ALLSTOP",
-  "parent_shared_writes": "PERMANENT_ALLSTOP_UPON_SUCCESSFUL_ACK_DELIVERY",
+  "parent_shared_writes": "PERMANENT_ALLSTOP",
   "ready_path": "work/research_hub_20261016/hub034_child_readonly_READY.json",
-  "final_ack": false,
+  "final_ack": true,
   "root_event_count": 34,
   "confirmed_app_creation_count": 24,
   "next_review_root": 35,
@@ -86,5 +86,16 @@
       "sha256": "8e6e0cda57844734b022b3f2f37237a15ce5f22bc1bfac93d50f97722d57d5a9"
     }
   ],
-  "final_ack_prepared_utc": "2026-10-26T04:59:01.369934+00:00"
+  "final_ack_prepared_utc": "2026-10-26T12:59:01.369934+08:00",
+  "acceptance": {
+    "actual_child_thread_id": "01a1768c-c596-7430-bd7a-51d543082be3",
+    "actual_parent_thread_id": "01a16e93-7136-7781-8c91-8f5efa69ca93",
+    "received_utc": "2026-10-26T05:01:19.4251860+00:00",
+    "delivery": "Actual-ID FINAL_ACK received in successor from parent; no reply required",
+    "final_pin_check": "9/9 SHA256 AND BYTES MATCH BEFORE ACCEPTANCE",
+    "final_owner_commit": "2fe7f3e4252501a73cff90ed0490d65eb3b56eef",
+    "head_at_acceptance": "2fe7f3e4252501a73cff90ed0490d65eb3b56eef",
+    "source_equation_experiment_changes_during_acceptance": "NONE",
+    "sole_owner": "V035"
+  }
 }

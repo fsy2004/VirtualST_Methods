@@ -686,3 +686,11 @@ tests/stagewise_native_risk/** -text whitespace=blank-at-eol,-blank-at-eof,space
 # D366 lean molecular operation and one discriminator retain executed bytes.
 src/virtualst/molecular_native_measure.py -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
 tests/molecular_native_measure/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+
+# D391 full formation-capture source and targeted check evidence retain executed bytes.
+src/virtualst/formation_capture/** -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+work/research_hub_20261016/formation_capture_construction/core_check.py -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+work/research_hub_20261016/formation_capture_construction/check_input_contract.py -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+work/research_hub_20261016/formation_capture_construction/learner_small_check.py -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+work/research_hub_20261016/formation_capture_construction/source_pin_v001.json -text
+work/research_hub_20261016/formation_capture_construction/computational_checks.json -text

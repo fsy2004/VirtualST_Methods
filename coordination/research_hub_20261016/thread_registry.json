@@ -1,17 +1,17 @@
 {
   "schema": "virtualst.thread_registry.v2",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "V035_VERIFIED_READY_FINAL_ACK_PREPARED_NO_COMPETING_WRITERS",
+  "coordination_status": "V035_SOLE_ACTIVE_OWNER_AFTER_VERIFIED_ACTUAL_ID_FINAL_ACK",
   "central_hub": {
     "thread_id": "01a1768c-c596-7430-bd7a-51d543082be3",
     "host": "local",
     "title": "VirtualST 项目中枢 V035：分子形成与空间捕获范式",
-    "canonical_ownership": "SOLE_CANONICAL_SOURCE_TEST_INDEX_GIT_OWNER_V035_ON_D390_FINAL_ACK",
-    "latest_decision": "D390",
-    "status": "READONLY_READY_VERIFIED_OWNER_UPON_FINAL_ACK",
+    "canonical_ownership": "SOLE_CANONICAL_SOURCE_TEST_INDEX_GIT_OWNER_V035_AFTER_D390_FINAL_ACK",
+    "latest_decision": "D391",
+    "status": "SOLE_ACTIVE_OWNER_FINAL_ACK_ACCEPTED",
     "continuation_receipt": "manifests/continuation_20261026_hub_v034.json",
     "predecessor_thread_id": "01a16e93-7136-7781-8c91-8f5efa69ca93",
-    "predecessor_canonical_writes": "PERMANENT_ALLSTOP_UPON_ACK_DELIVERY"
+    "predecessor_canonical_writes": "PERMANENT_ALLSTOP"
   },
   "method_worker": {
     "thread_id": "01a14d5b-d9f9-77d1-b009-1565ef7d96b0",
@@ -31,18 +31,20 @@
   "resource_repair_queue": "CANCELLED_BY_DIRECT_USER_D363_RESET",
   "current_scientific_frontier": {
     "method_id": "state_dependent_molecular_formation_capture",
-    "status": "FULL_MATH_WORKING_CONSTRUCTION_UNIMPLEMENTED_UNVALIDATED",
+    "status": "FULL_GENERIC_IMPLEMENTATION_CONSTRUCTED_CHECKS_PASS_SCIENTIFICALLY_UNVALIDATED",
     "spec": "knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md",
     "manifest": "knowledge/methods/molecular_grounded_virtualst/construction.json",
     "latest_prior_F_primary": "NEGATIVE",
-    "new_validation": "NONE"
+    "new_validation": "NONE",
+    "source": "src/virtualst/formation_capture/",
+    "constructed_checks": "work/research_hub_20261016/formation_capture_construction/computational_checks.json"
   },
   "maintenance_job": null,
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/thread_registry.json",
   "model_policy": "knowledge/model_policy.json",
-  "latest_decision": "D390",
+  "latest_decision": "D391",
   "maintenance_completion": "archive/project_reset_20261024/cleanup_summary.json",
-  "source_agents": "ALLSTOP_NO_SCIENTIFIC_EXECUTION",
+  "source_agents": "ALL_THREE_V035_CONSTRUCTION_WRITERS_COMPLETE_FROZEN",
   "sidebar": {
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST 方法研究"
@@ -132,6 +134,27 @@
       "effort": "ultra",
       "write_scope": "work/research_hub_20261016/hub034_d389_factual_check.json only",
       "status": "COMPLETE_ALLSTOP_14_FACTUAL_ITEMS_PASS_WITH_SCOPE_LIMITS"
+    },
+    {
+      "id": "/root/formation_core",
+      "requested_model": "gpt-6-astra",
+      "effort": "low",
+      "write_scope": "NEW src/virtualst/formation_capture/core.py, __init__.py; knowledge/methods/molecular_grounded_virtualst/COMPUTATION.md; scoped invented core check only",
+      "status": "COMPLETE_SOURCE_FROZEN_TARGETED_INVENTED_CHECKS_PASS"
+    },
+    {
+      "id": "/root/formation_inputs",
+      "requested_model": "gpt-6-astra",
+      "effort": "low",
+      "write_scope": "NEW src/virtualst/formation_capture/inputs.py; knowledge/methods/molecular_grounded_virtualst/INPUT_CONTRACT.md; scoped invented input check only",
+      "status": "COMPLETE_SOURCE_FROZEN_TARGETED_INVENTED_CHECKS_PASS"
+    },
+    {
+      "id": "/root/formation_learner",
+      "requested_model": "gpt-6-astra",
+      "effort": "low",
+      "write_scope": "NEW src/virtualst/formation_capture/learner.py; scoped invented learner/persistence check only",
+      "status": "COMPLETE_SOURCE_FROZEN_TARGETED_INVENTED_CHECKS_PASS"
     }
   ]
 }

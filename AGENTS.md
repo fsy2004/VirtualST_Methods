@@ -1,13 +1,13 @@
 # VirtualST operating rules
 
-Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. One PLAN and active implementation frontier. V035 root owns canonical/source/test/index/Git upon D390 actual-ID FINAL_ACK; V034/V033 predecessors are permanent ALLSTOP after delivery. Chinese conversation, English files. Current PLAN/STATE/project.json govern; archived queues do not execute.
+Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. One PLAN and active implementation frontier. V035 root owns canonical/source/test/index/Git after received D390 actual-ID FINAL_ACK and matched final9pins; V034/V033 predecessors are permanent ALLSTOP. Chinese conversation, English files. Current PLAN/STATE/project.json govern; archived queues do not execute.
 
 ## Science
 
 - At real continuation read full mandate/current PLAN, then current principles, STATE and relevant original evidence. PROJECT_MAP/components support targeted retrieval.
 - Scientific brainstorm, failure mechanisms, algorithm/model design and code: **gpt-6-astra/low**. Verification/root coordination:6.1-sol/ultra. Delegation fork none; no fallback/substitution or hidden-runtime assertion.
 - Complete a useful changed operation before concentrated real validation. Improving known methods is eligible innovation. Keep fitting/deployment inputs, native counts/masks, patient/source units, finite work and all outcomes explicit.
-- D388 construction-first reset: derive the molecular/tissue/capture object and complete H-only learning/inference before validation. Read original designs/code/theory across indexed attempts; keep finite-construction failures separate from idea viability. Current CONSTRUCTION.md is an integrated full mathematical working draft, unimplemented/unvalidated; prior count-model spec is a retained alternative, not a default queue. PLAN18.1 governs. Preserve nonlinear state dependence and same-law posterior/prior learning during full implementation; no newfit/card/routine suite during this reconstruction.
+- D388 construction-first reset: derive the molecular/tissue/capture object and complete H-only learning/inference before real validation. Read original designs/code/theory across indexed attempts; keep finite-construction failures separate from idea viability. D391 implements full CONSTRUCTION.md in src/virtualst/formation_capture/ with targeted invented checks; scientific efficacy remains unvalidated and actual atom-feature acquisition pending. Prior count-model spec is a retained alternative. PLAN18.2 governs. Preserve nonlinear state dependence and same-law posterior/prior learning; no new real fit/card/routine suite during this reconstruction.
 - User owns final mainline/material resources. Ordinary authorized work proceeds. Server OFFLINE; demonstrate concrete need before server connection/task.
 
 ## Lean records and versions — D363

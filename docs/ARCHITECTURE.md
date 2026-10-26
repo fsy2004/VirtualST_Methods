@@ -5,8 +5,8 @@ Authority: [PLAN](../PLAN.md), [STATE](../STATE.md), [project.json](../knowledge
 | Boundary | Current source/entry | Inputs -> outputs / status |
 |---|---|---|
 | Research and source selection | PLAN, project.json, thread_registry | One goal/plan and nonoverlapping writer scopes -> selected current internal task |
-| H-only native feature boundary | virtualst.stagewise_native_risk.FixedFeatures | Fixed image/context/native recipe, ordered feature and support IDs -> immutable descriptors; real image extraction remains external to the current molecular slice |
-| Current construction, spec only | CONSTRUCTION.md Sections3-8 | H-only microdomain prior -> stochastic state-dependent formation -> separate capture/counts; same-law training posterior and full nonlinear prior integration; complete math, no code or efficacy |
+| H-only microdomain input boundary | virtualst.formation_capture.inputs | Supplied lawful atomfeatures/identities -> distinct QueryInputs/TrainingScene, relative-area grid and explicit sparse capture convention; actual atomfeature acquisition remains pending |
+| Full current generic operation | virtualst.formation_capture.core / learner; CONSTRUCTION.md / COMPUTATION.md | Random microdomain capacity/composition -> state-dependent formation -> separate native Poisson capture; same-law posterior/H-prior training and nonlinear MC prediction; implemented with targeted invented checks, no real efficacy |
 | Reconstruction and closest prior art | reconstruction_20261025/history.jsonl, molecular_foundation.md, theory_transfer.md, coverage.json |92 registered history entries at declared read depth; molecular mechanism and exact theory transfer, not complete paper/source reads |
 | Latest tested native retrieval | virtualst.native_measure_retrieval | H-only queries plus fitted native bank -> raw expectedcounts; F-only pre-transfer all4groups worsemean, retained negative comparator |
 | Strong unbounded direct control | virtualst.direct_native_field | F-only scaled H descriptors -> independent positive native counts with changing means, no reference bank |
@@ -16,9 +16,9 @@ Authority: [PLAN](../PLAN.md), [STATE](../STATE.md), [project.json](../knowledge
 | Measured/native IO | molecular_bank_io, cached_native_io | Explicit raw units/IDs/F-only scales/support masks and sealed score reads |
 | Strong native expression path | molecular_native_measure.fit_measure and direct Model | Fitting counts/masks/groups -> positive H-only native predictor |
 | Molecular reference operation | MolecularBank, regulatory_response_bank | Declared molecular profiles or constructed positive regulator production/decay dynamics -> response observables before native mixtures; actual biological parameters/operator remain a future evidence dependency |
-| Molecular query learning | Current CONSTRUCTION and molecular_native_measure | Reference states/mixtures plus lawful fitting supervision -> observable compression or recoverable scenario operator; current manifest separates executed and unexecuted mechanisms |
+| Retained molecular query learning | historical CONSTRUCTION at7e49aba and molecular_native_measure | Reference states/mixtures plus lawful fitting supervision -> observable compression or recoverable scenario operator; retained historical mechanisms/results |
 | Retained tested H-metric learner | response_pullback_metric, fit_metric_native | Frozen response susceptibility plus H-only anchor -> changed native H loss/gradients; constructed signal and actual15geneHprimarynegative retained in manifest |
-| Deployment/query | Frozen direct state and declared molecular readout | H descriptors -> native expression and modeled molecular scenario queries; exact estimand follows current construction |
+| Current deployment/query | virtualst.formation_capture.learner.Predictor | Fresh lawful atomfeatures/geometry/assay -> full joint prior-draw formation and native count mean, MC error/shared-event covariance; separate persisted state contains no q/RNA |
 | Reusable finite training | virtualst.stagewise_native_risk | Fold-local observed-count risk, checkpoint mixtures and F4/refit -> compact predictor/status/receipts; constructed evidence preserved |
 | Evidence and recovery | Exact run/config/source manifests and storage catalogue | Actual results, failures and retained bytes -> source-linked interpretation and recoverable historical execution |
 

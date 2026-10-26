@@ -6,7 +6,8 @@
 |---|---|---|
 | `USER_RESEARCH_PROMPT.md`, `protocols/RESEARCH_PRINCIPLES_20261014.md` | Full mandate and direct-user principles | Authority |
 | `PLAN.md`, `STATE.md`, `HANDOFF_N3.md` | One plan, actual state and continuation | Active, compact |
-| `knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md` | Current mean-budget molecular spatial field and source/evidence history | Internal math/F-only runtime; measured prior H negative; field H utility UNKNOWN |
+| `knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md` | Current stochastic molecular formation/capture equations, learner and inference | Full math working draft; unimplemented/unvalidated; not final mainline |
+| `knowledge/methods/molecular_grounded_virtualst/reconstruction_20261025/` | Historical design-to-execution audit, primary molecular/theory learning and read limits |92 entries; bounded coverage, not92 independent trials |
 | `knowledge/methods/stagewise_native_risk/METHOD.md` | Complete finite learner and implementation frontier | Fixed-descriptor baseline,14 constructed tests |
 | `knowledge/research_hub_20261016/project_reset_20261024/failure_reassessment_v001.md` | Nine-lineage evidence; causes versus hypotheses | Current reassessment |
 | `src/`, `tests/` | Earlier implementations/contracts | Frozen references unless selected in PLAN; versions in Git |

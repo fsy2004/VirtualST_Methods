@@ -1,34 +1,34 @@
 # VirtualST research plan
 
-Version17.0 / D387 /2026-10-25. One repository, one H&E-to-native expected captured-expression goal. Astra/low scientific construction/code; Sol/ultra coordination/verification. Requested routing is not hidden runtime telemetry.
+Version18.1 / D389 /2026-10-26. Molecular-paradigm construction after direct-user D388. One repository and H&E-to-native captured-expression goal. Scientific review/construction/code: Astra/low; root coordination/verification:6.1-sol/ultra; fork none, no fallback or runtime-identity claim.
 
-## L0 — Useful outcome
+## L0 — Scientific demand
 
-Construct a substantial useful algorithm using molecular/math-AI foundations. A tiny change behind ordinary controls is inadequate evidence. Known methods remain eligible for substantial improvement. Final scientific mainline/material resources are user-owned; Nature Methods is a design standard.
+Build a useful paradigm from molecular formation, tissue morphology/feedback and spatial capture. Main effort goes to original-source learning, complete mathematical/computational construction and internal repair. A failed finite predictor constrains the operation actually executed; construction inadequacy is evidenced in some cases, not proven as the sole cause of all failures. Final scientific mainline and material resources remain user-owned.
 
-## L1 — Actual outcome and limits
+## L1 — Whole-project reconstruction completed at declared depth
 
-User challenges rank1 gain0.3414%, which loses same-rankPC0.9750%. Saved arithmetic shows group/gene cancellation, not a failure cause. The completed new3arm native-retrieval comparison also fails: pre-transfer rawMSE molecular6.61736818, fixedimage9.55521289, strongdirect10.11537476 versus mean5.21808172. ALL3arms lose mean inALL4groups. Moleculargamma.0504144 nearly switches it off; selected5.21412647 is adaptive selection risk, not useful efficacy. No seed/cap/panel rescue or new H run.
+The D388 review covers15 area routes,54 source paths and116 legacy entrypoint paths by metadata;92 registered historical entries by design/actual-operation/theory/evidence mapping. These are not92 independent methods or experiments. Consequential A1-A3 trainers, C15 contraction, native query/relation/envelope, energy and molecular/native histories were targeted; earlier source-reviewed audits were reused at recorded depth. Reading index821 records includes12 new bounded primary-source provenance rows, not821 complete paper reads. Coverage and read limits: knowledge/methods/molecular_grounded_virtualst/reconstruction_20261025/coverage.json. Full row history is history.jsonl there.
 
-Training objectives decreased, but final gradients do not certify convergence. Saved inner/final scaler ratios change query/key coordinates as the bank changes; this is a verified definition shift, not a proven cause. Fifteen IFN genes/four reported groups do not establish complete tissue states or independent patients.
+Preserve positive fragments and all negatives in their original endpoints. C15 broad GMRF was explicitly absent from its finite R0 augmented-ridge implementation. The recent native-retrieval3 arms lose commonmean in all4 groups; the prior RNA/H/rank1 negatives remain exact. The old group-Gamma count proposal is a retained statistical alternative, not the default queue.
 
-Prior measured negatives remain: Kang fullridge63.4631 vs mean24.2784; response direction nearly endpoint. H fullmetric5.14891 vs Fmean1.46483, with28predictions sealed before truth. All8cases adaptive; clinical/globalpatient/pretraining unknown. Retain all original inputs/outcomes and frozen source/cards.
+## L2 — Current full mathematical working construction
 
-## L2 — Next complete construction, not implemented
+CONSTRUCTION.md specifies state-dependent molecular formation and capture: image-defined microdomains -> random capacity/composition -> state-dependent emission, contact/finite-volume field and receiver occupancy -> positive multigene formation -> separate native capture/count law. Training RNA updates a posterior under the SAME observation law and teaches the H-conditioned prior; H-only deployment averages complete nonlinear realizations. State dependence must remain in sender, receiver and gene formation.
 
-Math/source reconstruction is in math_ai_transfer.md section14 post-pilot. Proposed source_marginal_count_field learns H-conditioned positive program masses and count-program profiles. A group-by-gene Gamma multiplier is analytically integrated from the Poisson count observation law. One fit-local image chart is used throughout; no changing referencebank or scalar-only amplitude. Deployment returns the fitted prior marginal mean, without query RNA or target-source posterior fitting.
+The integrated specification includes area-consistent mass units; dimensionless occupancy gain and exact scale gauge; group-normalized ELBO plus fixed-coefficient native prior-mean risk; two independent Monte Carlo branches to avoid the unintended variance penalty; full posterior/prior/field/normalization derivatives; finite fitting/query/state and shared-event covariance. Three Astra/low streams cross-challenged historical overlap and theory transfer. The limited final independent math reread found no remaining substantive inconsistency in Sections4-10; this is source-level review, not a numerical proof or efficacy result.
 
-Exact grouped likelihood, mean/dispersion derivatives, finite training/init, persisted state, computational cost and losing regimes are specified. This is a statistical group-effect assumption, not identified capture/biology. Its effect on useful raw prediction is unknown. Strong controls are the same mean under ordinary Poisson, independent-entry NB, the strong raw-MSE direct head and Fmean.
+Current status is UNIMPLEMENTED, UNVALIDATED and NOT final mainline. Ordinary global GNN/DeepSets/atom-head controls, generic same-law formation and deterministic-latent reductions are specified; additivity, H-only prediction and posterior-to-prior teaching alone are existing foundations, not new claims. No molecular identity, kinetics, causal mechanism, calibrated uncertainty or super-resolution truth is inferred.
 
-## L3 — Immediate order
+## L3 — Next authorized construction work
 
-1. DONE: full native-retrieval operation, fixedimage bank and larger unbounded direct control; targeted derivative/exclusion/persistence checks. Same-information bounded control retained for earlier exchange.
-2. DONE: one prospectively fixed4F/15gene/3arm study. Original10retrievalfits complete before Windows progress-file lock interrupteddirectfold0. Logged IO-only amendment reuses bothfinishedarms and completes onlydirect5fits with identicalsettings. Canonical15fits1500Adam1515gradients; actual16attempts1556Adam1572gradients includesdiscarded56/57prefix. Cumulativeactive95.766s/observedpeak178036736B underoriginal300s/2GB.49originalfiles preserved. WindowsoldwriterRED/newwriterGREEN regression passed; no live progress reads duringcompletion.
-3. DONE: independent saved-only bank/episode/keys/mean/risk/work/source check PASS; root also recomputedMSE/alpha. No feature-forward/optimizer replay or independentpatient/causal conclusion.
-4. NEXT: Astra implement source_marginal_count_field, exact count-law/positive-program gradients and unseen-group marginal query. Resolve integration, derivatives and inference/persistence on constructed inputs; compare complete mechanisms internally before another concentrated real study. The failed15geneendpoint remains unchanged; a broader relevant panel needs its own prospective definition.
+1. After the actual-compaction ownership transfer, recover this complete operator and build its full finite computational interfaces with Astra/low. Keep mathematical construction open to concrete repairs before coding choices harden; do not contract it to a scalar, fixed bank, mean-latent plug-in or point head for a quick pilot.
+2. Resolve the declared image-coordinate atom/features, lawful training input and fixed capture-convention interfaces. Existing768-dimensional spot descriptors are not atom/cell features. No new encoder forward or feature acquisition is silently released by a document update.
+3. Implement the same-law posterior/prior learner, complete nonlinear expectation/gradients, positive normalized parameters, finite work counters, H-only prediction and persisted state. Code does not yet exist; select source paths prospectively. Necessary small checks should answer concrete implementation/mathematical questions after the core is built.
+4. No new real study/card/fit, old-run repeat or routine test suite is released for this reconstruction. Mature the full implementation and useful operation before a later concentrated real-data comparison. Do not auto-resume an archived queue.
 
-## Resources and continuity
+## Inputs, resources and continuation
 
-Server OFFLINE. No installs/largeNorman/newencoder/deletion/Binemptying. Protected raw/cache/weights/truth/predictions/sourceversions retained. No final-mainline or resource change.
+RawH JPEGs for8 HER2ST sections exist by metadata/stat (11 paths with aliases). Known pitch200um; capture diameter, JPEGmpp and registration remain unverified. Use declared C/convention and sensitivity, not a fabricated100um footprint or physical inverse. Four adaptive F groups/15 IFN genes are recent pilot scope, not the whole project or a chosen new panel.
 
-V034 sole owner; V033/old writers permanentALLSTOP, allcurrent contributors stopped, no scientific job. Root33/app23,next35/25 unchanged; no new compaction/chat event.54source nodes/15areas,809readingrows include2bounded provenance additions withoriginal807rows exact. Actualprivate target: work/research_hub_20261016/private_sync_hub034_D384_D387.json plus Git/API.
+ServerOFFLINE; no install, large Norman acquisition, new encoder, deletion or Bin emptying. All data/cache/weights/licenses/truth/predictions and positive/negative evidence stay protected. Routine reviewed owned-private Git sync is authorized. One actual V034 compaction has now occurred; save/verify one lean checkpoint and create one successor under docs/agents/continuation.md. Before creation root34/app23, next cadence35/25. The direct-user D389 review is recorded separately and does not reset cadence counters.

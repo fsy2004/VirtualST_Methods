@@ -6,7 +6,7 @@ Start with [project.json](project.json), [the sole plan](../PLAN.md) and [STATE]
 |---|---|---|
 | Mandate or user steering | [USER_RESEARCH_PROMPT](../USER_RESEARCH_PROMPT.md), [principles](../protocols/RESEARCH_PRINCIPLES_20261014.md) | Scope, resources and constructive scientific priorities |
 | Active mechanism | current_recommendation.spec/manifest in project.json | Full equations, source, executed/unknown states and current next operation |
-| Molecular construction | [CONSTRUCTION](methods/molecular_grounded_virtualst/CONSTRUCTION.md), [manifest](methods/molecular_grounded_virtualst/construction.json) | Count-law spec in math_ai_transfer section14 post-pilot; negative native retrieval, retained exchange/rank1 and exact evidence scopes |
+| Molecular construction | [CONSTRUCTION](methods/molecular_grounded_virtualst/CONSTRUCTION.md), [manifest](methods/molecular_grounded_virtualst/construction.json) | Integrated stochastic formation/capture and same-law H-only learning; full math unimplemented/unvalidated. [Review coverage](methods/molecular_grounded_virtualst/reconstruction_20261025/coverage.json) routes92 history entries and original-source read limits; prior negative retrieval/exchange/rank1 records retained |
 | Reusable finite learner | [stagewise implementation](methods/stagewise_native_risk/implementation.json) | Constructed software baseline and exact evidence limits |
 | Module, area or dependency | [project_components](project_components.json), [PROJECT_MAP](../PROJECT_MAP.md) | Stable IDs, mixed/active/frozen status, inputs/outputs and evidence routes |
 | A consequential decision | [decision_index](decision_index.jsonl) -> exact source section | Manual and historical locators preserved; current decisions supersede dated queues |

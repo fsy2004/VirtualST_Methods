@@ -1,7 +1,7 @@
 {
   "schema": "virtualst.project_components.v1",
-  "date": "2026-10-26",
-  "authority": "D391 generic full-operator implementation/inputcontracts and targeted invented checks; D389 bounded reconstruction retained",
+  "date": "2026-10-29",
+  "authority": "D396 two-outcome work breakdown; preserved D389/D391 evidence and unexecuted D392/D395 source",
   "active": [
     {
       "id": "method:state_dependent_molecular_formation_capture",
@@ -178,6 +178,86 @@
       "dependencies": [],
       "spec": "knowledge/methods/molecular_grounded_virtualst/reconstruction_20261025/coverage.json",
       "scientific_gain": "REVIEW_NOT_VALIDATION"
+    },
+    {
+      "id": "method:plural_native_image_learning",
+      "path": "knowledge/methods/native_image_learning/methods.json",
+      "purpose": "Complete ordered H native learners and independent strong controls for concentrated real comparison",
+      "inputs": [
+        "lawful H native evidence and fixed context",
+        "fitting-only native counts/assay contract"
+      ],
+      "outputs": [
+        "M/K/F/Q/S fitted H-only predictors, currently source only"
+      ],
+      "dependencies": [
+        "mod:virtualst.native_image_learning"
+      ],
+      "status": "SOURCE_PRESENT_UNEXECUTED_INTEGRATION_PENDING",
+      "source": "src/virtualst/native_image_learning/",
+      "spec": "knowledge/methods/molecular_grounded_virtualst/LEARNING_SYNTHESIS.md"
+    },
+    {
+      "id": "method:formation_capture_evolution",
+      "path": "knowledge/methods/molecular_grounded_virtualst/EVOLUTION.md",
+      "purpose": "Retained D392 multiscale cooperative count-law alternative",
+      "inputs": [
+        "lawful declared source evidence",
+        "fitting native counts"
+      ],
+      "outputs": [
+        "complete proposed evolved operator"
+      ],
+      "dependencies": [
+        "mod:virtualst.formation_capture"
+      ],
+      "status": "FROZEN_UNEXECUTED_ALTERNATIVE"
+    },
+    {
+      "id": "coordination:two_outcome_work_packages",
+      "path": "coordination/research_hub_20261016/WORK_PACKAGES_D396.md",
+      "purpose": "Dependency-aware scientific work ownership and completion evidence for outcomes A/B",
+      "inputs": [
+        "latest user mandate",
+        "source-linked failure and method learning"
+      ],
+      "outputs": [
+        "W0-W7 responsibilities and acceptance"
+      ],
+      "dependencies": [
+        "method:plural_native_image_learning"
+      ],
+      "status": "ACTIVE_D396"
+    },
+    {
+      "id": "evidence:original_case_learning_d394",
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/",
+      "purpose": "Original VST/crossfield cases, historical lessons, source/resource audits and prospective comparison design",
+      "inputs": [
+        "original papers/public code/reviews",
+        "selected historical source/results"
+      ],
+      "outputs": [
+        "bounded source-linked records; no new efficacy"
+      ],
+      "dependencies": [],
+      "status": "RETAINED_ORIGINAL_LEARNING_AND_UNEXECUTED_CHECKERS"
+    },
+    {
+      "id": "evidence:ai_discovery_and_failure_learning_d396",
+      "path": "work/research_hub_20261016/d396_project_reorganization/",
+      "purpose": "Original AI discovery workflow, whole indexed failure audit and molecular construction",
+      "inputs": [
+        "official OpenAI/Anthropic research",
+        "92 indexed historical entries and selected original evidence"
+      ],
+      "outputs": [
+        "scientific design/workflow/implementation priorities"
+      ],
+      "dependencies": [
+        "coordination:two_outcome_work_packages"
+      ],
+      "status": "IN_PROGRESS_SEPARATE_AGENT_REPORTS"
     }
   ],
   "resources": [
@@ -2669,9 +2749,12 @@
     "current_field": "D377math+D378F-only learning; noHfieldvalidation or molecularadvantage"
   },
   "current_reading_metadata": {
-    "index_rows": 821,
+    "index_rows": 838,
     "unchanged_prior_rows": 809,
     "D388_primary_observations": 12,
-    "scope": "Exactdepth/access/version innotes, notfullcoverage/studycount"
+    "scope": "Source/depth observations; repeated versions and artifacts are not independent studies",
+    "D394_case_ledgers": "work/research_hub_20261016/paradigm_evolution_20261026/{literature_vst,literature_transfer,failure_lessons}.md/jsonl; not yet merged as independent study counts",
+    "prior_rows_preserved": 821,
+    "D394_D396_appended_observations": 17
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema": "virtualst.reanchor_cycle.v2",
-  "observed_event_count": 34,
+  "observed_event_count": 35,
   "last_completed_project_review_count": 30,
   "next_due_after_this_review": 35,
   "conversation_creation_review": {
@@ -18,16 +18,22 @@
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/reanchor_cycle.json",
   "each_actual_compaction_recovery_retained": true,
   "last_event": {
-    "id": "HUB_V034_20261026_OBSERVED_AUTOMATIC_COMPACTION",
-    "parent_thread_id": "01a16e93-7136-7781-8c91-8f5efa69ca93",
-    "unique_child_thread_id": "01a1768c-c596-7430-bd7a-51d543082be3",
-    "receipt": "manifests/continuation_20261026_hub_v034.json",
-    "observed_basis": "Actual current runtime automatic-compaction summary; one successful actual-ID child creation and read-only restoration"
+    "id": "HUB_V035_20261029_OBSERVED_AUTOMATIC_COMPACTION",
+    "parent_thread_id": "01a1768c-c596-7430-bd7a-51d543082be3",
+    "unique_child_thread_id": null,
+    "receipt": "manifests/continuation_20261029_hub_v035.json",
+    "observed_basis": "Actual automatic-compaction summary received before D396 user steering; no successor created yet"
   },
   "previous_manual_review": {
     "decision": "D369",
     "authority": "direct user2026-10-24",
     "coverage": "15-area component/metadata organization plus molecular algorithm original-source construction; exact bounded coverage in components/factual audit",
     "compaction_or_creation_event": false
+  },
+  "due_review": {
+    "root_count": 35,
+    "app_count_after_one_successor": 25,
+    "status": "DUE_AFTER_ATOMIC_TRANSFER_BEFORE_NEXT_SCIENTIFIC_RELEASE",
+    "current_manual_work": "D396 recovery, original-method study and classified failure audit in progress; not yet claimed full cadence review"
   }
 }

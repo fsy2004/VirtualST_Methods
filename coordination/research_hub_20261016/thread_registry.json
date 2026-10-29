@@ -7,7 +7,7 @@
     "host": "local",
     "title": "VirtualST 项目中枢 V035：分子形成与空间捕获范式",
     "canonical_ownership": "SOLE_CANONICAL_SOURCE_TEST_INDEX_GIT_OWNER_V035_AFTER_D390_FINAL_ACK",
-    "latest_decision": "D391",
+    "latest_decision": "D396",
     "status": "SOLE_ACTIVE_OWNER_FINAL_ACK_ACCEPTED",
     "continuation_receipt": "manifests/continuation_20261026_hub_v034.json",
     "predecessor_thread_id": "01a16e93-7136-7781-8c91-8f5efa69ca93",
@@ -42,15 +42,157 @@
   "maintenance_job": null,
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/thread_registry.json",
   "model_policy": "knowledge/model_policy.json",
-  "latest_decision": "D391",
+  "latest_decision": "D396",
   "maintenance_completion": "archive/project_reset_20261024/cleanup_summary.json",
-  "source_agents": "ALL_THREE_V035_CONSTRUCTION_WRITERS_COMPLETE_FROZEN",
+  "source_agents": "D392_NEW_SOURCES_FROZEN_UNEXECUTED_D394_ORIGINAL_METHOD_AND_PROJECT_LEARNING_ACTIVE",
   "sidebar": {
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST 方法研究"
   },
   "handoff_factual_verifier": "completed read-only ALLSTOP: METHOD and6provenance MATCH; cleanup catalogue MATCH; local74HEAD blobs MATCH against prior remote receipt; no fresh network/Bin payload audit",
   "collaboration_scopes": [
+    {
+      "id": "/root/f_discriminator",
+      "requested_model": "gpt-6-astra",
+      "effort": "low",
+      "write_scope": "NEW continue_native_retrieval_f_pilot.py/test_native_retrieval_io.py/io_completion card only",
+      "status": "COMPLETE_ALLSTOP"
+    },
+    {
+      "id": "/root/formation_core",
+      "requested_model": "gpt-6-astra",
+      "effort": "low",
+      "write_scope": "NEW src/virtualst/formation_capture/core.py, __init__.py; knowledge/methods/molecular_grounded_virtualst/COMPUTATION.md; scoped invented core check only",
+      "status": "COMPLETE_SOURCE_FROZEN_TARGETED_INVENTED_CHECKS_PASS"
+    },
+    {
+      "id": "/root/formation_inputs",
+      "requested_model": "gpt-6-astra",
+      "effort": "low",
+      "write_scope": "NEW src/virtualst/formation_capture/inputs.py; knowledge/methods/molecular_grounded_virtualst/INPUT_CONTRACT.md; scoped invented input check only",
+      "status": "COMPLETE_SOURCE_FROZEN_TARGETED_INVENTED_CHECKS_PASS"
+    },
+    {
+      "id": "/root/formation_learner",
+      "requested_model": "gpt-6-astra",
+      "effort": "low",
+      "write_scope": "NEW src/virtualst/formation_capture/learner.py; scoped invented learner/persistence check only",
+      "status": "COMPLETE_SOURCE_FROZEN_TARGETED_INVENTED_CHECKS_PASS"
+    },
+    {
+      "id": "/root/handoff_factual_check",
+      "requested_model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "write_scope": "work/research_hub_20261016/hub034_d389_factual_check.json only",
+      "status": "COMPLETE_ALLSTOP_14_FACTUAL_ITEMS_PASS_WITH_SCOPE_LIMITS"
+    },
+    {
+      "id": "/root/learning_paradigms",
+      "requested_model": "gpt-6-astra",
+      "effort": "low",
+      "write_scope": "NEW native_image_learning/shared_function.py,function_fit.py and owned LEARNING_SYNTHESIS/transfer ledger; no execution",
+      "status": "ABSENT_FROM_CURRENT_LIVE_AGENT_INVENTORY_PARTIAL_SOURCE_PRESERVED_UNEXECUTED",
+      "previous_scopes": [
+        {
+          "write_scope": "work/research_hub_20261016/paradigm_evolution_20261026/learning.md only initially",
+          "status": "D392_COMPLETE_FROZEN_SOURCE_UNEXECUTED",
+          "decision": "D392"
+        }
+      ],
+      "additional_control_scope": "native_image_learning/quadratic_function.py and owned F fit/factory/checker/canonical changes only",
+      "last_recorded_status": "FULL_F_GLOBAL_FUNCTION_IMPLEMENTATION"
+    },
+    {
+      "id": "/root/molecular_foundations",
+      "requested_model": "gpt-6-astra",
+      "effort": "low",
+      "write_scope": "work/research_hub_20261016/paradigm_reconstruction_20261025/molecular_foundation.md",
+      "status": "COMPLETE_ALLSTOP"
+    },
+    {
+      "id": "/root/molecular_operation",
+      "requested_model": "gpt-6-astra",
+      "effort": "low",
+      "write_scope": "native_measure_retrieval.py/test_native_measure_retrieval.py and section14 only",
+      "status": "COMPLETE_ALLSTOP"
+    },
+    {
+      "id": "/root/molecular_paradigms",
+      "requested_model": "gpt-6-astra",
+      "effort": "low",
+      "write_scope": "work/research_hub_20261016/paradigm_evolution_20261026/prospective_native_comparison.md/json only next; S source remains frozen",
+      "status": "ABSENT_FROM_CURRENT_LIVE_AGENT_INVENTORY_PARTIAL_SOURCE_PRESERVED_UNEXECUTED",
+      "previous_scopes": [
+        {
+          "write_scope": "work/research_hub_20261016/paradigm_evolution_20261026/molecular.md only initially",
+          "status": "D392_COMPLETE_FROZEN_SOURCE_UNEXECUTED",
+          "decision": "D392"
+        }
+      ],
+      "freeze": {
+        "total_shape_sha256": "c8fe93621c6c063bfe0d4a26893b80058e7e397b08f8593d9b2eb16ffdd2ae3c",
+        "profile_fit_sha256": "fb72b0836a21a9828b98c787178667109482c8ea08eba001cb3af17f3c6aae8a",
+        "execution": "NONE"
+      },
+      "next_write_scope": "work/research_hub_20261016/paradigm_evolution_20261026/prefix_spatial_bridge.md only initially; no code/data execution",
+      "additional_write_scope": "owned S source/checker coordinated contract amendment only; refreeze with updated SHA",
+      "bridge": "work/research_hub_20261016/paradigm_evolution_20261026/prefix_spatial_bridge.md:CONDITIONALLY_FEASIBLE_NOT_ADMITTED",
+      "last_recorded_status": "S_CONTRACT_AMENDED_FROZEN_PROSPECTIVE_E0_COMPARISON_DESIGN"
+    },
+    {
+      "id": "/root/molecular_resources",
+      "requested_model": "gpt-6-astra",
+      "effort": "low",
+      "write_scope": "resource_intake.json and h_image_intake.json",
+      "status": "COMPLETED_ALLSTOP"
+    },
+    {
+      "id": "/root/morphology_paradigms",
+      "requested_model": "gpt-6-astra",
+      "effort": "low",
+      "write_scope": "native_image_learning/native_fit.py,cache_io.py plus owned __init__/evidence/encoder compatible fixes and own case ledger; no execution",
+      "status": "ABSENT_FROM_CURRENT_LIVE_AGENT_INVENTORY_PARTIAL_SOURCE_PRESERVED_UNEXECUTED",
+      "previous_scopes": [
+        {
+          "write_scope": "work/research_hub_20261016/paradigm_evolution_20261026/morphology.md only initially",
+          "status": "D392_COMPLETE_FROZEN_SOURCE_UNEXECUTED",
+          "decision": "D392"
+        }
+      ],
+      "actual_capacity_retry": {
+        "model": "gpt-6-astra",
+        "effort": "low",
+        "wait_seconds": 5,
+        "same_configuration": true,
+        "outcome": "RESUMED_SAME_AGENT_PARTIAL_SOURCE_PRESERVED"
+      },
+      "additional_write_scope": "native_image_learning/observation.py shared validator + own native M source/schema/checker amendments",
+      "additional_control_scope": "native_image_learning/pretrained_tail.py and owned common/M/reader compatible source-only changes; existing admitted original tensors only, no load/execution now",
+      "program_control_scope": "owned PositiveNativeHead/native_fit K7 fixed-program mode or new program_head.py; full fit/query/persist/source-only",
+      "last_recorded_status": "M_NATIVE_FIT_CACHE_IO_AND_COMMON_STATIC_REVIEW_UNEXECUTED",
+      "last_observed_error": "Prior automatic summary reports usage limit; distinct from model-at-capacity. New account snapshot ordinary usage allowed."
+    },
+    {
+      "id": "/root/paradigm_history",
+      "requested_model": "gpt-6-astra",
+      "effort": "low",
+      "write_scope": "work/research_hub_20261016/paradigm_reconstruction_20261025/history_review.json",
+      "status": "COMPLETE_ALLSTOP"
+    },
+    {
+      "id": "/root/predictable_tests",
+      "requested_model": "gpt-6-astra",
+      "effort": "low",
+      "write_scope": "tests/molecular_native_measure/test_predictable_structure.py and specific F-only driver if registered",
+      "status": "SOURCE_FROZEN_ALLSTOP"
+    },
+    {
+      "id": "/root/restore_git_audit",
+      "requested_model": "gpt-6.1-sol",
+      "effort": "ultra",
+      "write_scope": "work/molecular_native_measure saved native-retrieval checker/report only",
+      "status": "COMPLETE_ALLSTOP"
+    },
     {
       "id": "/root/stagewise_core",
       "requested_model": "gpt-6-astra",
@@ -73,55 +215,6 @@
       "status": "COMPLETED_ALLSTOP"
     },
     {
-      "id": "/root/molecular_resources",
-      "requested_model": "gpt-6-astra",
-      "effort": "low",
-      "write_scope": "resource_intake.json and h_image_intake.json",
-      "status": "COMPLETED_ALLSTOP"
-    },
-    {
-      "id": "/root/predictable_tests",
-      "requested_model": "gpt-6-astra",
-      "effort": "low",
-      "write_scope": "tests/molecular_native_measure/test_predictable_structure.py and specific F-only driver if registered",
-      "status": "SOURCE_FROZEN_ALLSTOP"
-    },
-    {
-      "id": "/root/f_discriminator",
-      "requested_model": "gpt-6-astra",
-      "effort": "low",
-      "write_scope": "NEW continue_native_retrieval_f_pilot.py/test_native_retrieval_io.py/io_completion card only",
-      "status": "COMPLETE_ALLSTOP"
-    },
-    {
-      "id": "/root/molecular_operation",
-      "requested_model": "gpt-6-astra",
-      "effort": "low",
-      "write_scope": "native_measure_retrieval.py/test_native_measure_retrieval.py and section14 only",
-      "status": "COMPLETE_ALLSTOP"
-    },
-    {
-      "id": "/root/restore_git_audit",
-      "requested_model": "gpt-6.1-sol",
-      "effort": "ultra",
-      "write_scope": "work/molecular_native_measure saved native-retrieval checker/report only",
-      "status": "COMPLETE_ALLSTOP"
-    },
-    {
-      "id": "/root/paradigm_history",
-      "requested_model": "gpt-6-astra",
-      "effort": "low",
-      "write_scope": "work/research_hub_20261016/paradigm_reconstruction_20261025/history_review.json",
-      "status": "COMPLETE_ALLSTOP"
-    },
-    {
-      "id": "/root/molecular_foundations",
-      "requested_model": "gpt-6-astra",
-      "effort": "low",
-      "write_scope": "work/research_hub_20261016/paradigm_reconstruction_20261025/molecular_foundation.md",
-      "status": "COMPLETE_ALLSTOP"
-    },
-    {
       "id": "/root/theory_reconstruction",
       "requested_model": "gpt-6-astra",
       "effort": "low",
@@ -129,32 +222,87 @@
       "status": "COMPLETE_ALLSTOP"
     },
     {
-      "id": "/root/handoff_factual_check",
+      "id": "/root/readonly_blob_verify",
       "requested_model": "gpt-6.1-sol",
       "effort": "ultra",
-      "write_scope": "work/research_hub_20261016/hub034_d389_factual_check.json only",
-      "status": "COMPLETE_ALLSTOP_14_FACTUAL_ITEMS_PASS_WITH_SCOPE_LIMITS"
+      "write_scope": "work/research_hub_20261016/paradigm_evolution_20261026/existing_image_information.json only; no tensors/pixels/weights opened",
+      "status": "COMPLETE_EXISTING_H_RESOURCE_METADATA_AUDIT",
+      "completed_factual_audit": "work/research_hub_20261016/paradigm_evolution_20261026/d394_factual_audit.json",
+      "actual_capacity_retry": {
+        "requested_model": "gpt-6.1-sol",
+        "effort": "ultra",
+        "wait_seconds": 5,
+        "same_configuration": true,
+        "outcome": "COMPLETED_AFTER_RETRY",
+        "receipt": "work/research_hub_20261016/paradigm_evolution_20261026/existing_image_information.json"
+      }
     },
     {
-      "id": "/root/formation_core",
+      "id": "/root/molecular_discovery_d396",
       "requested_model": "gpt-6-astra",
       "effort": "low",
-      "write_scope": "NEW src/virtualst/formation_capture/core.py, __init__.py; knowledge/methods/molecular_grounded_virtualst/COMPUTATION.md; scoped invented core check only",
-      "status": "COMPLETE_SOURCE_FROZEN_TARGETED_INVENTED_CHECKS_PASS"
+      "write_scope": "work/research_hub_20261016/d396_project_reorganization/molecular_discovery.md/json",
+      "status": "COMPLETE_REPORTS_FROZEN_ALLSTOP_NO_SCIENTIFIC_EXECUTION"
     },
     {
-      "id": "/root/formation_inputs",
-      "requested_model": "gpt-6-astra",
-      "effort": "low",
-      "write_scope": "NEW src/virtualst/formation_capture/inputs.py; knowledge/methods/molecular_grounded_virtualst/INPUT_CONTRACT.md; scoped invented input check only",
-      "status": "COMPLETE_SOURCE_FROZEN_TARGETED_INVENTED_CHECKS_PASS"
+      "id": "/root/ai_math_workflow_d396",
+      "requested_model": "gpt-6.1-sol",
+      "effort": "high",
+      "write_scope": "work/research_hub_20261016/d396_project_reorganization/ai_math_workflow.md/jsonl",
+      "status": "COMPLETE_REPORTS_FROZEN_ALLSTOP_NO_SCIENTIFIC_EXECUTION"
     },
     {
-      "id": "/root/formation_learner",
-      "requested_model": "gpt-6-astra",
-      "effort": "low",
-      "write_scope": "NEW src/virtualst/formation_capture/learner.py; scoped invented learner/persistence check only",
-      "status": "COMPLETE_SOURCE_FROZEN_TARGETED_INVENTED_CHECKS_PASS"
+      "id": "/root/failure_plan_audit_d396",
+      "requested_model": "gpt-6.1-sol",
+      "effort": "high",
+      "write_scope": "work/research_hub_20261016/d396_project_reorganization/failure_plan_audit.md/json",
+      "status": "COMPLETE_REPORTS_FROZEN_ALLSTOP_NO_SCIENTIFIC_EXECUTION"
     }
-  ]
+  ],
+  "capacity_retry": {
+    "authority": "D393 direct user",
+    "same_requested_model": true,
+    "same_effort": true,
+    "fallback": false,
+    "retry_backoff_seconds": [
+      5,
+      15,
+      30,
+      60
+    ],
+    "meaning": "Retry model-at-capacity errors automatically; continue independent authorized work; no failed dispatch is assumed running"
+  },
+  "local_resource_facts": {
+    "checked_date": "2026-10-26",
+    "ram_gib": 15.7,
+    "gpu": "NVIDIA GeForce RTX4060Laptop",
+    "gpu_memory_mib": 8188,
+    "physical_cores": 24,
+    "logical_processors": 32,
+    "scope": "Read-only hardware metadata, no model/encoder execution"
+  },
+  "coordinated_source_amendment": {
+    "status": "UNEXECUTED_COMMON_OBSERVATION_CONTRACT_FIX",
+    "keys": [
+      "assay_id",
+      "count_unit_id",
+      "capture_convention_id"
+    ],
+    "shared_owner": "/root/morphology_paradigms",
+    "shared_source": "src/virtualst/native_image_learning/observation.py",
+    "meaning": "Separate immutable observation metadata, not H features or physical calibration; M/S/F fit/save/query/scorer identity",
+    "execution": "NONE",
+    "user_phase_approval": "NOT_REQUIRED"
+  },
+  "strong_control_source_gaps": {
+    "current": "M/K7 proper-tail and independent Q/F APIs are present; semantic and integrated computational closure still unexecuted",
+    "remaining": [
+      "selected native-count and geometry parsing",
+      "common source identity adapter across model families",
+      "sealed delayed-truth study controller",
+      "independent saved-only scorer"
+    ],
+    "authority": "D396 failure audit static source inspection, pending root integration",
+    "scientific_execution": "NONE"
+  }
 }

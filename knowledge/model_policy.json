@@ -1,14 +1,15 @@
 {
   "schema": "virtualst.explicit_model_policy.v2",
-  "date": "2026-10-24",
-  "authority": "D328 plus direct-user D363 reaffirmation",
+  "date": "2026-10-29",
+  "authority": "D396 direct-user model and role revision; supersedes D328/D363 routing",
   "routine": {
     "model": "gpt-6.1-sol",
-    "reasoning_effort": "ultra"
+    "reasoning_effort": "high"
   },
   "algorithm_model_paradigm_and_code": {
-    "model": "gpt-6-astra",
-    "reasoning_effort": "low"
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "meaning": "Organization, implementation and integration; Astra/low supplies deep innovation"
   },
   "scientific_thinking_and_failure_mechanisms": {
     "model": "gpt-6-astra",
@@ -17,11 +18,18 @@
   },
   "verification": {
     "model": "gpt-6.1-sol",
-    "reasoning_effort": "ultra"
+    "reasoning_effort": "high"
+  },
+  "optional_visual_document_work": {
+    "model": "gpt-6.1-terra",
+    "reasoning_effort": "high",
+    "selection": "Use for a concrete visual-reasoning, technical-drawing, computer-use or writing task when useful; not automatic fallback",
+    "official_source": "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
   },
   "allowed_models": [
     "gpt-6.1-sol",
-    "gpt-6-astra"
+    "gpt-6-astra",
+    "gpt-6.1-terra"
   ],
   "fork_turns": "none",
   "automatic_fallback_allowed": false,

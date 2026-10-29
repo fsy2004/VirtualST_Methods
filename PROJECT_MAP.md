@@ -6,6 +6,10 @@
 |---|---|---|
 | `USER_RESEARCH_PROMPT.md`, `protocols/RESEARCH_PRINCIPLES_20261014.md` | Full mandate and direct-user principles | Authority |
 | `PLAN.md`, `STATE.md`, `HANDOFF_N3.md` | One plan, actual state and continuation | Active, compact |
+| `coordination/research_hub_20261016/WORK_PACKAGES_D396.md` | Two connected outcomes; W0-W7 full subproblem owners, dependencies and acceptance | Current decomposition of the sole PLAN |
+| `knowledge/methods/molecular_grounded_virtualst/LEARNING_SYNTHESIS.md`, `knowledge/methods/native_image_learning/methods.json`, `src/virtualst/native_image_learning/` | Full M/K/F/Q/S learners, original image-only tail and strong control interfaces | Source authored, unexecuted; whole-study integration pending |
+| `work/research_hub_20261016/paradigm_evolution_20261026/` | D392 alternatives, D394 original-case learning, resource/factual audits and prospective E0 design | Depth and unexecuted status explicit |
+| `work/research_hub_20261016/d396_project_reorganization/` | Official AI-discovery practice, whole indexed failure audit and molecular response reconstruction | Source-linked research inputs, no real efficacy |
 | `knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md`, `COMPUTATION.md`, `INPUT_CONTRACT.md` | Full math, finite computation and lawful input/geometry contracts | Generic implementation; targeted invented checks passed; scientifically unvalidated |
 | `src/virtualst/formation_capture/` | Full stochastic core, same-law learner/H-only query and declared sparse geometry/C | Active internal construction; actual atomfeatures/calibrated assay pending |
 | `knowledge/methods/molecular_grounded_virtualst/reconstruction_20261025/` | Historical design-to-execution audit, primary molecular/theory learning and read limits |92 entries; bounded coverage, not92 independent trials |

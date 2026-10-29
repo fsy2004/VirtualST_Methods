@@ -1,6 +1,6 @@
 # Continue after an observed actual compaction
 
-One repository, one active plan and one hub. Requested root/continuation6.1-sol/ultra; scientific thought/code6-astra/low; verification6.1-sol/ultra. No fallback/runtime-identity assertion.
+One repository, one active plan and one hub. D396 requested root/continuation6.1-sol/high; deep innovation6-astra/low; implementation/verification6.1-sol/high; optional6.1-terra/high for evidenced visual/computer-use/writing work. Exact routing: knowledge/model_policy.json. No automatic fallback/runtime-identity assertion.
 
 1. On a real automatic-compaction summary, reread full USER_RESEARCH_PROMPT and current compact PLAN separately; then current principles, STATE, HANDOFF and live Git. Recover user corrections, scientific question, failures and unfinished task.
 2. Stop writers or safely finish/cancel current maintenance/model work. Preserve accepted/partial status. Save one compact active checkpoint: owner/roles, source commit or one dirty pinset, active data/config/evidence references, negative-result ledger and exact next task. Do not copy every old pinset/source tree/history.

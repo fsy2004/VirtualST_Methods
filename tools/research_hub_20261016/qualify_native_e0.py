@@ -287,6 +287,10 @@ def qualify(*, design, inputs, identity, source_pins_map, output, allocator, dev
     from virtualst.native_image_learning.study_controller import ActualLearners, atomic_json
     from virtualst.native_image_learning.study_identity import StudySceneIdentity, prediction_identity
     from virtualst.native_image_learning.study_inputs import F_CASES
+    updates=design['resources'].get('qualification_updates')
+    policy=design['resources'].get('qualification_policy_id')
+    if updates!=12 or policy!='family_max11_margin2_v1':
+        raise ValueError('prospectively fixed twelve-update family pricing policy required')
     started = time.monotonic()
     preparation = time.monotonic()
     for case in F_CASES:
@@ -302,18 +306,18 @@ def qualify(*, design, inputs, identity, source_pins_map, output, allocator, dev
         torch.cuda.reset_peak_memory_stats(device)
         fit_start = time.monotonic()
         with CommitTimer(allocator) as timer:
-            result, schedule = learner.fit(family, config, 41, F_CASES, 3)
+            result, schedule = learner.fit(family, config, 41, F_CASES, updates)
         fit_elapsed = time.monotonic()-fit_start
         folder = output/family
         folder.mkdir(exist_ok=False)
         receipt = result.receipt
         atomic_json(folder/"fit_receipt.json", receipt)
         if (receipt.get("status") != "completed_finite_schedule" or receipt.get("failure") or
-                receipt["work"]["steps_committed"] != 3 or len(timer.times) != 3):
+                receipt["work"]["steps_committed"] != updates or len(timer.times) != updates):
             # Preserve failed predictor/optimizer when the actual API returned one.
             result.predictor.save(folder/"failed_predictor.pt")
             result.save_training(folder/"failed_training.pt")
-            raise RuntimeError("qualification requires all three accepted updates for "+family)
+            raise RuntimeError("qualification requires all twelve accepted updates for "+family)
         export_start = time.monotonic()
         result.predictor.save(folder/"predictor.pt")
         result.save_training(folder/"training.pt")
@@ -334,24 +338,34 @@ def qualify(*, design, inputs, identity, source_pins_map, output, allocator, dev
             fit_elapsed_seconds=fit_elapsed, export_seconds=export_elapsed, reload_query_seconds=reload_query,
             first_commit_from_fit_start_seconds=timer.times[0]-fit_start,
             complete_update2_seconds=timer.times[1]-timer.times[0], complete_update3_seconds=timer.times[2]-timer.times[1],
-            terminal_packaging_seconds=fit_start+fit_elapsed-timer.times[2], allocator=event,
+            steady_complete_update_seconds=[b-a for a,b in zip(timer.times,timer.times[1:])],
+            complete_updates=updates,
+            terminal_packaging_seconds=fit_start+fit_elapsed-timer.times[-1], allocator=event,
             retained_prediction_shape=list(envelope.mean.shape), H_count_reads=0,
-            interpretation="only two steady observations, not a p95 or convergence result")
+            interpretation="eleven complete steady observations; maximum is finite pricing, not a timing quantile or convergence result")
         observations.append(timing)
         atomic_json(folder/"timing.json", timing)
         del predictor, prediction, envelope
         gc.collect()
         torch.cuda.empty_cache()
-    # Worst observed complete update across actual four families; retain full
-    # records rather than treating their very different work as one typical fit.
-    steady = max(max(x["complete_update2_seconds"], x["complete_update3_seconds"]) for x in observations)
-    setup = preparation + max(x["first_commit_from_fit_start_seconds"] + x["terminal_packaging_seconds"] + x["export_seconds"] for x in observations)
-    budget = lambda updates: max(1800., 4*updates*steady + 2*setup + 600.)
-    inner, final = budget(200), budget(600)
-    # All32 inner/12 final plus48 serial predictor loads/queries, admission and
-    # explicit600s metadata/scoring reserve. Costs are finite pricing, not a claim
-    # that2 samples predict a reliable tail probability.
-    projected = 32*inner + 12*final + 48*max(x["reload_query_seconds"] for x in observations) + 4*preparation + 600
+    # This NEW policy is frozen before outcomes. Previous global4x/3update
+    # qualifier failures remain failures. All families retain200/600 updates;
+    # only the finite estimator of their different wall costs changes.
+    prices={}
+    for x in observations:
+        sf=max(x['steady_complete_update_seconds'])
+        af=preparation+x['first_commit_from_fit_start_seconds']+x['terminal_packaging_seconds']+x['export_seconds']
+        prices[x['family']]={phase:max(1800.,2*n*sf+2*af+600.) for phase,n in [('inner',200),('final',600)]}
+    steady=max(max(x['steady_complete_update_seconds']) for x in observations)
+    setup=preparation+max(x['first_commit_from_fit_start_seconds']+x['terminal_packaging_seconds']+x['export_seconds'] for x in observations)
+    inner=max(x['inner'] for x in prices.values())
+    final=max(x['final'] for x in prices.values())
+    projected=sum(8*x['inner']+3*x['final'] for x in prices.values())+48*max(x['reload_query_seconds'] for x in observations)+4*preparation+600
+    atomic_json(output/'resource_projection.json',dict(qualification_policy_id=policy,
+        complete_updates_per_family=updates,steady_samples_per_family=updates-1,
+        update_margin=2.,family_fit_seconds=prices,projected_total_seconds=projected,
+        unchanged_hard_limits=dict(per_fit_seconds=21600,total_seconds=259200),
+        observed_maximum_not_quantile=True,previous_global4x_failures_reclassified=False))
     if max(inner, final) > 21600 or projected > 259200:
         raise RuntimeError("full200/600-update comparison does not fit prospective caps")
     if any(json.loads(r).get("phase") == "sealed_truth" for r in inputs.attempt_receipts):
@@ -360,6 +374,7 @@ def qualify(*, design, inputs, identity, source_pins_map, output, allocator, dev
         source_pins=source_pins_map, H_truth_accesses=0, owned_process_tree_supervisor="ACTIVE",
         supervisor_launch_id=launch["launch_id"], unit_batch_size=design['resources']['unit_batch_size'],
         max_retained_encoder_scenes=design['resources'].get('max_retained_encoder_scenes',0),
+        qualification_policy_id=policy,family_fit_seconds=prices,
         inner_fit_seconds=inner, final_fit_seconds=final, projected_total_seconds=projected,
         preparation_seconds=preparation, tsteady_seconds=steady, tsetup_seconds=setup,
         observations=observations, elapsed_seconds=time.monotonic()-started,

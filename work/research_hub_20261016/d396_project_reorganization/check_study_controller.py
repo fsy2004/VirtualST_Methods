@@ -102,6 +102,8 @@ def run_check(*, design, root, original_tail_loader, source_pins,
         owned_process_tree_supervisor=owned_process_tree_supervisor, unit_batch_size=design['resources']['unit_batch_size'],
         inner_fit_seconds=21600, final_fit_seconds=21600, projected_total_seconds=259200,
         max_retained_encoder_scenes=design['resources'].get('max_retained_encoder_scenes',0),
+        qualification_policy_id=design['resources'].get('qualification_policy_id'),
+        family_fit_seconds={f:dict(inner=21600,final=21600) for f in FAMILIES},
         source_pins=source_pins)
     audit = run_study(design, inputs, identity, output, source_pins=source_pins,
                       qualification=q, device=device, mode='INVENTED_COMPUTATIONAL_ONLY')

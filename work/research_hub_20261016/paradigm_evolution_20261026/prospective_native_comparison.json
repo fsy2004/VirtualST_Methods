@@ -322,7 +322,7 @@
     "inner_steps": 200,
     "final_steps": 600,
     "steps_status": "PROPOSED_FREEZE_AFTER_CONSISTENT_APIS_AND_RESOURCE_PRICING_NOT_EXECUTION",
-    "fit_time_rule": "max(1800,4*T*max(qualification_step2,step3)+2*setup+600), must fit perfit6h andglobal72h",
+    "fit_time_rule": "B_f(T)=max(1800,2*T*max(observed complete intervals2..12 for family f)+2*family_setup+600); everyfamily still full200/600; perfit6h/global72h hardcaps",
     "unit_batch_size": 48,
     "static_preoptimizer_admission_fallback": 24,
     "checkpoint_local": true,
@@ -330,7 +330,12 @@
     "chunk_policy_revision": "D399 resource-only reconstruction after qualification_run01 time rejection; all information/steps/controls unchanged; proposed48 under176562432byte staging; GPU/throughput unqualified",
     "validation_policy": "Complete owned admission then fail-closed metadata/storage/version guards; no repeated prefix value scans; full=True explicit unchanged-object numeric recheck",
     "max_retained_encoder_scenes": 4,
-    "graph_reuse_policy": "FirstK canonical accepted unchanged-state encoder roots, once-only consume before mutation, no terminalretention; candidate4 requires measuredRAM/GPU and equality. K0reference does fullreplay. Same inputs/precision/200600updates/control inventory."
+    "graph_reuse_policy": "FirstK canonical accepted unchanged-state encoder roots, once-only consume before mutation, no terminalretention; candidate4 requires measuredRAM/GPU and equality. K0reference does fullreplay. Same inputs/precision/200600updates/control inventory.",
+    "qualification_policy_id": "family_max11_margin2_v1",
+    "qualification_updates": 12,
+    "qualification_update_margin": 2,
+    "projection_rule": "sum_f[8*B_f(200)+3*B_f(600)]+48*max_reloadquery+4*preparation+600",
+    "qualification_policy_scope": "NEW prospective estimate after all3 old global4x tests failed; no retroactive pass, no model/input/precision/update/control/primary changes; maximumof11 is not a timing quantile"
   },
   "admission_limits": {
     "max_members": 4500,
@@ -360,7 +365,7 @@
     "inner_fits": 32,
     "final_fits": 12,
     "qualification_fits": 4,
-    "qualification_updates": 12,
+    "qualification_updates": 48,
     "seed_prediction_fields": 48,
     "ensemble_prediction_fields": 16,
     "constant_prediction_fields": 4,

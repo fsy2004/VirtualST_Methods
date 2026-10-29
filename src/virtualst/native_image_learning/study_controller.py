@@ -149,7 +149,10 @@ class ActualLearners:
         state, provenance = self.original
         source = OriginalTailProvenance.from_dict(provenance).to_dict()
         origin = json.dumps(source, sort_keys=True)
-        budget = self.qualification['inner_fit_seconds' if steps == d['resources']['inner_steps'] else 'final_fit_seconds']
+        phase = 'final' if tuple(cases)==tuple(FIT_IDS) else 'inner'
+        per_family = self.qualification.get('family_fit_seconds',{}).get(family)
+        budget = (per_family[phase] if per_family is not None else
+                  self.qualification[phase+'_fit_seconds'])
         if family in ('M', 'K7'):
             head = dict(hidden=64, n_genes=128, head_width=128, pooling='moments',
                         kind=('generic' if config == 0 else 'total_profile') if family == 'M' else 'fixed_program',
@@ -224,6 +227,14 @@ def run_study(design, inputs, identity, output, *, source_pins, qualification, d
         raise ValueError('qualification must bind the same frozen dependency union')
     if q.get('max_retained_encoder_scenes',0) != d['resources'].get('max_retained_encoder_scenes',0):
         raise ValueError('qualification and study graph-retention policies differ')
+    if q.get('qualification_policy_id') != d['resources'].get('qualification_policy_id'):
+        raise ValueError('qualification timing policy differs from the frozen design')
+    if mode=='REAL_ADAPTIVE':
+        prices=q.get('family_fit_seconds',{})
+        if set(prices)!=set(FAMILIES) or any(set(v)!=set(('inner','final')) or
+                any(not isinstance(t,(int,float)) or isinstance(t,bool) or not 0<t<=21600 for t in v.values())
+                for v in prices.values()):
+            raise ValueError('complete bounded per-family fit prices required')
     if not source_pins or any(digest(p) != h for p, h in source_pins.items()):
         raise ValueError('frozen dependency bytes differ')
     output = Path(output).resolve()

@@ -62,6 +62,8 @@ def fit_keys():
 
 
 def validate_design(d):
+    if d['resources'].get('qualification_policy_id')!='family_max11_margin2_v1' or d['resources'].get('qualification_updates')!=12:
+        raise ValueError('frozen twelve-update family resource policy required')
     mode = d.get('execution_mode', 'REAL_ADAPTIVE')
     expected_steps = (2, 2) if mode == 'INVENTED_COMPUTATIONAL_ONLY' else (200, 600)
     if mode not in ('REAL_ADAPTIVE', 'INVENTED_COMPUTATIONAL_ONLY') or (d['resources']['inner_steps'], d['resources']['final_steps']) != expected_steps:
@@ -175,6 +177,11 @@ def verify_prediction_seal(root, seal=None):
             raise ValueError('incomplete required finite schedule: ' + key)
         if schedule.get('max_retained_encoder_scenes',0) != design['resources'].get('max_retained_encoder_scenes',0):
             raise ValueError('fit did not use the frozen encoder graph policy')
+        qualification=read_json(root/'qualification.json')
+        phase='inner' if key.startswith('inner/') else 'final'
+        price=qualification.get('family_fit_seconds',{}).get(fit['family'],{}).get(phase)
+        if price is not None and schedule['max_seconds']!=price:
+            raise ValueError('fit deadline differs from the sealed family resource price')
         if not (receipt.get('terminal_objective') or receipt.get('terminal_accepted_objective')):
             raise ValueError('missing accepted terminal objective')
         for name_key in ('checkpoint', 'training_state'):

@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version19.2 / D400 /2026-10-29. One repository, one plan, two connected research outcomes. Deep innovation gpt-6-astra/low; organization, implementation and verification gpt-6.1-sol/high; optional gpt-6.1-terra/high for evidenced visual/computer-use/writing work. Fork none; no automatic fallback or runtime-identity claim. Work breakdown and completion contracts: coordination/research_hub_20261016/WORK_PACKAGES_D396.md.
+Version19.3 / D401 /2026-10-29. One repository, one plan, two connected research outcomes. Deep innovation gpt-6-astra/low; organization, implementation and verification gpt-6.1-sol/high; optional gpt-6.1-terra/high for evidenced visual/computer-use/writing work. Fork none; no automatic fallback or runtime-identity claim. Work breakdown and completion contracts: coordination/research_hub_20261016/WORK_PACKAGES_D396.md.
 
 ## L0 — Molecular mechanism and substantial useful improvement
 
@@ -45,3 +45,5 @@ ServerOFFLINE; no install, large acquisition, new real foundation encoder/atom e
 D399 active reconstruction: full44/68 invented interface and R-C derivative/persistence checks passed at unionv005; actual four-family3update qualifier completed without Htruth but failed unchanged runtime price (worst13.532s). Complete owned evidence admission/version guards and uniform batch48 computational staging now replace repeated payload scans/batch8; no information/panel/precision/step/control reduction. Native contextual captured-stock plus same-calibration generic operator is authored as a separate native-index candidate, not E1 atoms or an automatically added real arm. Next collectively frozen necessary cache/native/FQ derivative/interface check, then actual resource requalification; keep the existing concentrated four-family comparison and two-goal authority.
 
 D400 immediate LOCAL slice: complete and verify exact accepted-postobjective encoder graph reuse for all M/K7/F/Q at unchanged model/input/dispatch state. DefaultK0reference, proposedfirstK4 topriceactualmemory; no information/precision/step/control reduction. Two-update constructed pipeline verifies actualoriginal14 graph consumption. Serverpermission remains pending andserverOFFLINE; sourceproof/resourcefeasibility/real>=20% remain separate.
+
+D401 next: new twelve-update family-specific resource estimator (fixed2x observed max+setup/reserve), prospectively recorded after oldglobal4x failure. Full200/600updates/controls/precision/hard6h72h limits unchanged; priorfailures retained. If newqualificationfails, retain it and diagnose concretecost or waitfor material resource choice, not arbitrarymargin reduction.

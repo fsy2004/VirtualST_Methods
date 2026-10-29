@@ -5,14 +5,95 @@ native crop descriptors/prefixes remain native-index evidence, never atom mass.
 """
 from __future__ import annotations
 
-from dataclasses import dataclass, field, asdict, replace
+from dataclasses import dataclass, field, asdict, replace, fields, is_dataclass
 import math
+import threading
+import weakref
 from typing import Sequence
 import torch
 from torch import Tensor
 
 
 MODES = ("native_descriptor", "native_prefix", "ordered_patch", "ordered_tokens")
+
+
+# Cache no tensor payload and add no dataclass/persistence fields. Entries are
+# scoped to an owning object's lifetime, never a caller-supplied content label.
+_ADMITTED = {}
+_ADMISSION_LOCK = threading.RLock()
+
+
+def _tensor_guard(value: Tensor, *, identity=True):
+    try:
+        version = value._version
+    except RuntimeError as exc:
+        raise ValueError("fixed evidence requires version-tracked owned tensors") from exc
+    common = (id(value) if identity else None, version, value.requires_grad,
+              value.dtype, value.device, value.layout, tuple(value.shape))
+    if value.layout == torch.sparse_coo:
+        return common + (value.is_coalesced(), value._nnz(),
+            _tensor_guard(value._indices(), identity=False),
+            _tensor_guard(value._values(), identity=False))
+    if value.layout != torch.strided:
+        raise ValueError("fixed evidence guards require strided or sparse COO tensors")
+    storage = value.untyped_storage()
+    return common + (tuple(value.stride()), value.storage_offset(), value.data_ptr(),
+                     storage.data_ptr(), storage.nbytes(), storage._cdata,
+                     value.is_conj(), value.is_neg())
+
+
+def _field_guard(value):
+    if isinstance(value, Tensor):
+        return ("tensor", _tensor_guard(value))
+    if is_dataclass(value):
+        return ("dataclass", type(value), id(value), _object_guard(value))
+    if isinstance(value, tuple):
+        # Admitted tuples contain immutable scalar IDs/shapes/provenance. Keep
+        # their identity and value; tuple identity makes normal reuse O(1).
+        return ("tuple", id(value), value)
+    if value is None or type(value) in (str, int, float, bool):
+        return (type(value), value)
+    raise ValueError("unsupported mutable evidence metadata")
+
+
+def _object_guard(owner):
+    return tuple((f.name, _field_guard(getattr(owner, f.name))) for f in fields(owner))
+
+
+def _validate_owned(owner, numeric_validation, *, full=False):
+    """Full initial integrity, then fail-closed ownership/version guards.
+
+    full=True rescans only the SAME unchanged admission. Mutation is rejected,
+    even if still numerically valid, rather than silently re-admitted. A caller
+    deliberately constructing new evidence must use its normal cloning factory.
+    PyTorch .data, raw-storage/NumPy/foreign pointer writes that bypass version
+    counters and hostile private cache edits are outside this cooperative API.
+    """
+    if type(full) is not bool:
+        raise ValueError("explicit full revalidation boolean required")
+    key = id(owner)
+    with _ADMISSION_LOCK:
+        entry = _ADMITTED.get(key)
+        before = _object_guard(owner)
+        if entry is not None and entry["reference"]() is owner:
+            if entry["rejected"] or before != entry["guard"]:
+                entry["rejected"] = True
+                raise ValueError("admitted fixed evidence changed; construct a new owned object")
+            if not full:
+                return "guard"
+        numeric_validation()
+        after = _object_guard(owner)
+        if after != before:
+            if entry is not None:
+                entry["rejected"] = True
+            raise ValueError("fixed evidence changed during complete validation")
+        def release(reference):
+            with _ADMISSION_LOCK:
+                current = _ADMITTED.get(key)
+                if current is not None and current["reference"] is reference:
+                    del _ADMITTED[key]
+        _ADMITTED[key] = dict(reference=weakref.ref(owner, release), guard=after, rejected=False)
+        return "full"
 
 
 def _ids(ids: tuple[str, ...], n: int, name: str) -> None:
@@ -23,7 +104,10 @@ def _ids(ids: tuple[str, ...], n: int, name: str) -> None:
 def _fixed(value: Tensor, name: str, cap: int) -> Tensor:
     if not isinstance(value, Tensor) or value.requires_grad or value.numel() > cap:
         raise ValueError(f"{name}: fixed tensor within storage cap required")
-    return value.detach().clone()
+    # Owned clones must retain ordinary version counters even when a caller
+    # constructs query evidence inside inference_mode.
+    with torch.inference_mode(False):
+        return value.detach().clone()
 
 
 @dataclass(frozen=True)
@@ -119,10 +203,13 @@ class SceneGeometry:
             c = self.capture
             if not isinstance(c, Tensor) or c.layout != torch.sparse_coo or not c.is_coalesced() or c.requires_grad or c._nnz() > self.limits.max_capture_nnz:
                 raise ValueError("C0 must be fixed coalesced sparse COO within nnz cap")
-            object.__setattr__(self, "capture", c.detach().clone())
+            object.__setattr__(self, "capture", _fixed(c, "capture", self.limits.max_native * self.limits.max_units))
         self.validate()
 
-    def validate(self):
+    def validate(self, *, full=False):
+        return _validate_owned(self, self._validate_full, full=full)
+
+    def _validate_full(self):
         if self.source_kind not in ("native_index", "microdomain"):
             raise ValueError("source_kind must distinguish native indices from tissue microdomains")
         u, i = len(self.unit_ids), len(self.native_ids)
@@ -215,7 +302,10 @@ class NativePrefixAux:
             object.__setattr__(self, name, _fixed(getattr(self, name), name, 10_000_000))
         self.validate()
 
-    def validate(self):
+    def validate(self, *, full=False):
+        return _validate_owned(self, self._validate_full, full=full)
+
+    def _validate_full(self):
         n = len(self.native_ids)
         _ids(self.native_ids, n, "exact prefix auxiliary IDs")
         for name, shape in (("weights", (n, 196)), ("geometry", (n, 2)), ("rgb", (n, 6))):
@@ -255,10 +345,13 @@ class SceneEvidence:
             if self.grid_shape is None or len(self.grid_shape) != 2 or any(isinstance(k, bool) or not isinstance(k, int) or k < 1 for k in self.grid_shape):
                 raise ValueError("native prefix requires explicit patch grid shape")
             if self.positions is None:
-                pos = self.prefix_positions(self.values, self.grid_shape)
+                with torch.inference_mode(False):
+                    pos = self.prefix_positions(self.values, self.grid_shape)
                 object.__setattr__(self, "positions", pos)
             if self.halo_values is not None and self.halo_positions is None:
-                object.__setattr__(self, "halo_positions", self.prefix_positions(self.halo_values, self.grid_shape))
+                with torch.inference_mode(False):
+                    pos = self.prefix_positions(self.halo_values, self.grid_shape)
+                object.__setattr__(self, "halo_positions", pos)
         self.validate()
 
     @staticmethod
@@ -303,8 +396,11 @@ class SceneEvidence:
                 if positions.ndim != 2 or not torch.equal(positions, expected):
                     raise ValueError("native prefix positions must match its declared fixed token layout")
 
-    def validate(self):
-        self.geometry.validate()
+    def validate(self, *, full=False):
+        return _validate_owned(self, self._validate_full, full=full)
+
+    def _validate_full(self):
+        self.geometry.validate(full=True)
         self.identity.validate()
         supplied = [getattr(self, n) for n in ("values", "valid", "positions", "halo_values", "halo_valid", "halo_positions")]
         if sum(x.numel() for x in supplied if isinstance(x, Tensor)) > self.geometry.limits.max_values:
@@ -317,7 +413,7 @@ class SceneEvidence:
         if self.mode == "native_prefix" and self.identity.supervision_ancestry == "fitting_rna":
             raise ValueError("native_prefix route admits original image-only prefixes, not RNA-trained tail activations")
         if self.prefix_auxiliary is not None:
-            self.prefix_auxiliary.validate()
+            self.prefix_auxiliary.validate(full=True)
             if self.mode != "native_prefix" or self.prefix_auxiliary.native_ids != self.geometry.native_ids or self.prefix_auxiliary.weights.device != self.values.device:
                 raise ValueError("exact auxiliary statistics belong only to the same native prefix rows")
         self._validate_values(self.values, self.valid, self.positions, halo=False)

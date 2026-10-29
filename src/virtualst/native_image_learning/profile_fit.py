@@ -307,6 +307,8 @@ def _source_pins():
            Path(__file__).with_name("observation.py"),
            Path(__file__).with_name("pretrained_tail.py"),
            Path(__file__).with_name("contextual_response.py"),
+           Path(__file__).with_name("native_contextual.py"),
+           Path(__file__).with_name("native_fit.py"),
            Path(__file__).parent.parent/"formation_capture"/"core.py",
            Path(__file__).parent.parent/"formation_capture"/"cooperative.py"]
     return {p.relative_to(Path(__file__).parent.parent).as_posix():dict(bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in paths}
@@ -317,7 +319,8 @@ def _contract(scene):
     # IDs label individual complete queries; recipes must remain comparable.
     return dict(evidence=scene.recipe_contract(),source_kind=g.source_kind,
                 capture_kind=g.capture_kind,reference_area_px2=g.reference_area_px2,
-                contact_recipe="row_normalized_supplied_undirected_graph")
+                contact_recipe=("native_index_statistical_graph_no_atom_area" if g.source_kind=="native_index"
+                                else "row_normalized_supplied_undirected_graph"))
 
 
 def _json(value):
@@ -466,8 +469,21 @@ class SProfilePredictor:
         if normalize_observation_contract(saved["observation_contract"])!=normalize_observation_contract(saved["identity"].get("observation_contract")):
             raise ValueError("saved observation target and source identity disagree")
         with torch.random.fork_rng(devices=[]):
-            from .contextual_response import model_from_config
-            model=model_from_config(saved["config"]).to(dtype=dtype,device=device)
+            native_schemas={
+                "native_contextual_calibrated_v1":"virtualst.native_image_learning.native_contextual.predictor.v1",
+                "native_contextual_generic_calibrated_v1":"virtualst.native_image_learning.native_contextual_generic.predictor.v1"}
+            native_family=saved["config"].get("model_family")
+            if native_family in native_schemas:
+                if cls.schema!=native_schemas[native_family]:
+                    raise ValueError("native contextual state requires its distinct predictor schema")
+                from .native_contextual import model_from_config as native_model_from_config
+                model=native_model_from_config(saved["config"])
+            else:
+                if cls.schema!=SProfilePredictor.schema:
+                    raise ValueError("source-measure state requires its own predictor schema")
+                from .contextual_response import model_from_config
+                model=model_from_config(saved["config"])
+            model=model.to(dtype=dtype,device=device)
         model.load_state_dict(saved["state"],strict=True)
         if not _finite(model.state_dict()): raise ValueError("nonfinite saved model state")
         return cls(model,scaler=EvidenceScaler.from_dict(saved["scaler"]),gene_ids=tuple(saved["gene_ids"]),
@@ -520,7 +536,8 @@ def fit_profiled(model:TotalShapeModel, scenes:Sequence[STrainingScene], *,
     scaler_factory=EvidenceScaler.fit if schedule.scaler_mode=="fitted" else EvidenceScaler.identity
     scaler=scaler_factory([s.evidence for s in scenes],fit_scene_ids=ids,
                          fit_group_ids=groups,scaler_id=identity["source_identity"]+":S_fit_scaler")
-    density,initialization=native_density_initialization(scenes,weights,floor=schedule.initialization_floor)
+    calibration_initialization=getattr(current,"calibration_initialization",native_density_initialization)
+    density,initialization=calibration_initialization(scenes,weights,floor=schedule.initialization_floor)
     density=density.to(device=current.density_coefficients.device,dtype=current.density_coefficients.dtype)
     initial=density[:,None].expand(-1,current.coefficient_count).clone().detach()
     pins=_source_pins()
@@ -611,7 +628,8 @@ def fit_profiled(model:TotalShapeModel, scenes:Sequence[STrainingScene], *,
     receipt["accepted_objective"]=value
     receipt["model_work"]=current.work_snapshot()
     receipt["scientific_efficacy"]="UNMEASURED"
-    predictor=None if accepted is None else SProfilePredictor(current,scaler=scaler,gene_ids=panel,
+    predictor_type=getattr(current,"predictor_class",SProfilePredictor)
+    predictor=None if accepted is None else predictor_type(current,scaler=scaler,gene_ids=panel,
         contract=contract,identity=identity,initialization=initialization,schedule=schedule,
         receipt=receipt,source_pins=pins)
     return SProfileFitResult(predictor,_json(receipt))

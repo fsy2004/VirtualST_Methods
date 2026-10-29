@@ -1,22 +1,28 @@
 {
   "schema": "virtualst.plural_native_image_learning.v1",
-  "date": "2026-10-26",
+  "date": "2026-10-29",
   "decision": "D395",
-  "status": "SOURCE_AUTHORING_UNEXECUTED_NO_EFFICACY_RESULT",
+  "status": "SUPERVISED_CONSTRUCTED_INTERFACE_CHECKS_IN_PROGRESS_NO_REAL_EFFICACY",
   "spec": "knowledge/methods/molecular_grounded_virtualst/LEARNING_SYNTHESIS.md",
   "source": "src/virtualst/native_image_learning/",
   "source_paths_present": [
     "src/virtualst/native_image_learning/__init__.py",
     "src/virtualst/native_image_learning/cache_io.py",
+    "src/virtualst/native_image_learning/contextual_response.py",
     "src/virtualst/native_image_learning/encoder.py",
     "src/virtualst/native_image_learning/evidence.py",
     "src/virtualst/native_image_learning/function_fit.py",
+    "src/virtualst/native_image_learning/native_contextual.py",
     "src/virtualst/native_image_learning/native_fit.py",
     "src/virtualst/native_image_learning/observation.py",
     "src/virtualst/native_image_learning/pretrained_tail.py",
     "src/virtualst/native_image_learning/profile_fit.py",
     "src/virtualst/native_image_learning/quadratic_function.py",
+    "src/virtualst/native_image_learning/saved_scoring.py",
     "src/virtualst/native_image_learning/shared_function.py",
+    "src/virtualst/native_image_learning/study_controller.py",
+    "src/virtualst/native_image_learning/study_identity.py",
+    "src/virtualst/native_image_learning/study_inputs.py",
     "src/virtualst/native_image_learning/total_shape.py"
   ],
   "target": "Expected retained native captured-count vector conditional on lawful H/evidence/geometry/declared assay",
@@ -93,16 +99,6 @@
     "bridge": "prefix_spatial_bridge.md",
     "prospective_comparison": "prospective_native_comparison.md/json:DESIGN_ONLY"
   },
-  "execution": {
-    "new_source_imports": 0,
-    "new_checkers_run": 0,
-    "new_real_fits": 0,
-    "new_real_data_payload_reads": 0,
-    "new_encoder_or_replay_runs": 0,
-    "new_material_acquisition": 0,
-    "scientific_gain": "UNMEASURED",
-    "goal_20percent": "ACTIVE_NOT_ACHIEVED"
-  },
   "previous": {
     "D391": "eb41d58:generic formation implementation with3 invented computation checks, no real efficacy",
     "D392": "EVOLUTION.md/five new modules and checkers FROZEN_UNEXECUTED retained alternative"
@@ -131,5 +127,39 @@
     "status": "R-C_R-U_DESIGN_COMPLETE_SOURCE_IMPLEMENTING",
     "E1": "NOT_ADMITTED",
     "measured_gain": false
+  },
+  "execution_authoring_snapshot": {
+    "new_source_imports": 0,
+    "new_checkers_run": 0,
+    "new_real_fits": 0,
+    "new_real_data_payload_reads": 0,
+    "new_encoder_or_replay_runs": 0,
+    "new_material_acquisition": 0,
+    "scientific_gain": "UNMEASURED",
+    "goal_20percent": "ACTIVE_NOT_ACHIEVED"
+  },
+  "current_execution": {
+    "scope": "INVENTED_MATH_AND_FULL_INTERFACE_ONLY",
+    "run": "work/research_hub_20261016/native_e0_concentrated_20261029/invented_run05",
+    "original14": "SELECTED_VERIFIED_ORIGINAL_IMAGE_ONLY",
+    "contextual_math_persistence": "PASS_AT_RUN03_04_SAME_SOURCE",
+    "whole44fit68field": "COMPLETE_SUPERVISOR_VERIFIED_231.75seconds",
+    "real_prefix_reads": "SELECTED_QUALIFICATION_ADMISSION_IN_PROGRESS",
+    "real_count_reads": "F_ONLY_QUALIFICATION_ADMISSION_IN_PROGRESS",
+    "new_real_fits": "QUALIFICATION_ONLY_TRACKED_IN_RUN_RECEIPTS",
+    "goal_20percent": "NOT_ACHIEVED",
+    "resource_qualification_run": "work/research_hub_20261016/native_e0_concentrated_20261029/qualification_run01",
+    "real_comparison": "NOT_STARTED",
+    "resource_qualification_run01_outcome": "ALL4_COMPLETE3UPDATES_NO_H_TRUTH_TIME_PRICE_REJECTED"
+  },
+  "native_contextual_candidate": {
+    "source": "src/virtualst/native_image_learning/native_contextual.py",
+    "spec": "knowledge/methods/molecular_grounded_virtualst/E0_CONTEXTUAL_CALIBRATION.md",
+    "status": "COMPLETE_CANDIDATE_AND_GENERIC_SOURCE_AUTHORED_UNEXECUTED",
+    "input": "native_index E0; no atom/area/capture fiction",
+    "learning": "finite restarted context recurrence plus crossgene contextual stock response and differentiated finite nonnegative calibration",
+    "fitter": "shared profile_fit transaction through explicit native callbacks and distinct schemas",
+    "actual_comparison_arm_added": false,
+    "real_gain": "UNMEASURED"
   }
 }

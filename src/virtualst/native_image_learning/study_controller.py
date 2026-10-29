@@ -216,7 +216,7 @@ def run_study(design, inputs, identity, output, *, source_pins, qualification, d
     required_status = 'QUALIFIED' if mode == 'REAL_ADAPTIVE' else 'CONSTRUCTED_INPUTS_ADMITTED'
     if q.get('status') != required_status or q.get('H_truth_accesses') != 0 or q.get('owned_process_tree_supervisor') != 'ACTIVE':
         raise ValueError('actual no-truth qualification and active resource supervisor required')
-    if q['unit_batch_size'] not in (8, 4) or not 0 < q['inner_fit_seconds'] <= 21600 or not 0 < q['final_fit_seconds'] <= 21600 or q['projected_total_seconds'] > 259200:
+    if q['unit_batch_size'] != d['resources']['unit_batch_size'] or not 0 < q['inner_fit_seconds'] <= 21600 or not 0 < q['final_fit_seconds'] <= 21600 or q['projected_total_seconds'] > 259200:
         raise ValueError('full required work exceeds prospective resource limits')
     if q.get('source_pins') != source_pins:
         raise ValueError('qualification must bind the same frozen dependency union')

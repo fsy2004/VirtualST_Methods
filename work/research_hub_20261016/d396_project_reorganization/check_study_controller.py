@@ -99,7 +99,7 @@ def run_check(*, design, root, original_tail_loader, source_pins,
     else:
         raise AssertionError('ordinary supervision exposed H truth')
     q = dict(status='CONSTRUCTED_INPUTS_ADMITTED', H_truth_accesses=0,
-        owned_process_tree_supervisor=owned_process_tree_supervisor, unit_batch_size=8,
+        owned_process_tree_supervisor=owned_process_tree_supervisor, unit_batch_size=design['resources']['unit_batch_size'],
         inner_fit_seconds=21600, final_fit_seconds=21600, projected_total_seconds=259200,
         source_pins=source_pins)
     audit = run_study(design, inputs, identity, output, source_pins=source_pins,

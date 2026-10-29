@@ -295,7 +295,7 @@ def qualify(*, design, inputs, identity, source_pins_map, output, allocator, dev
     # Largest H scene F1 images only; no call to held supervision/truth provider.
     held = inputs.evidence("F1")
     preparation = time.monotonic()-preparation
-    admission = dict(unit_batch_size=8, inner_fit_seconds=3600, final_fit_seconds=3600)
+    admission = dict(unit_batch_size=design['resources']['unit_batch_size'], inner_fit_seconds=3600, final_fit_seconds=3600)
     learner = ActualLearners(inputs, identity, design, admission, device=device)
     observations = []
     for family, config in (("M", 0), ("F", 0), ("Q", 0), ("K7", 1)):
@@ -358,7 +358,7 @@ def qualify(*, design, inputs, identity, source_pins_map, output, allocator, dev
         raise ValueError("qualification accessed H truth")
     result = dict(schema="virtualst.native_e0.qualification.v1", status="QUALIFIED",
         source_pins=source_pins_map, H_truth_accesses=0, owned_process_tree_supervisor="ACTIVE",
-        supervisor_launch_id=launch["launch_id"], unit_batch_size=8,
+        supervisor_launch_id=launch["launch_id"], unit_batch_size=design['resources']['unit_batch_size'],
         inner_fit_seconds=inner, final_fit_seconds=final, projected_total_seconds=projected,
         preparation_seconds=preparation, tsteady_seconds=steady, tsetup_seconds=setup,
         observations=observations, elapsed_seconds=time.monotonic()-started,
@@ -418,6 +418,25 @@ def main(argv=None):
             # Explicit path in the frozen union; no arbitrary module plugin.
             import tempfile
             from contextlib import redirect_stdout
+            joint_scratch = run_root/"invented_joint_scratch"
+            joint_scratch.mkdir(exist_ok=False)
+            # Process-local scratch for every selected mathematical fixture.
+            tempfile.tempdir = str(joint_scratch)
+            for name in ("check_evidence_validation", "check_native_contextual"):
+                selected = inside(root, "work/research_hub_20261016/d396_project_reorganization/"+name+".py")
+                if str(selected) not in pins:
+                    raise ValueError("selected computational joint missing from source union: "+name)
+                spec = importlib.util.spec_from_file_location("native_e0_"+name, selected)
+                selected_module = importlib.util.module_from_spec(spec)
+                spec.loader.exec_module(selected_module)
+                selected_started = time.monotonic()
+                with (run_root/(name+".log")).open("x", encoding="utf-8") as log:
+                    with redirect_stdout(log):
+                        selected_result = selected_module.run_check()
+                atomic_json(run_root/(name+"_result.json"), dict(
+                    status="COMPLETED_NO_EXCEPTION", result=selected_result,
+                    checker_sha256=pins[str(selected)], elapsed_seconds=time.monotonic()-selected_started,
+                    scope="INVENTED_COMPUTATIONAL_ONLY_NO_EFFICACY"))
             contextual = inside(root, "work/research_hub_20261016/d396_project_reorganization/check_contextual_response.py")
             if str(contextual) not in pins:
                 raise ValueError("contextual response checker missing from frozen union")
@@ -441,6 +460,24 @@ def main(argv=None):
                 elapsed_seconds=time.monotonic()-contextual_started,
                 scope="INVENTED_CPU_DERIVATIVES_PERSISTENCE_ONLY", scientific_efficacy="UNMEASURED")
             atomic_json(run_root/"contextual_response_result.json", contextual_receipt)
+            # One independent retained-fullgraph oracle for the actual streamed
+            # F and separately indefinite-Q gradients; no old main/test suite.
+            joint = inside(root, "work/research_hub_20261016/paradigm_evolution_20261026/check_shared_function.py")
+            if str(joint) not in pins:
+                raise ValueError("selected F/Q derivative oracle missing from source union")
+            spec = importlib.util.spec_from_file_location("native_e0_function_joint", joint)
+            joint_module = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(joint_module)
+            joint_started = time.monotonic()
+            with (run_root/"function_joint.log").open("x", encoding="utf-8") as log:
+                with redirect_stdout(log):
+                    joint_module.math_and_streaming_check()
+                    joint_module.independent_quadratic_check()
+            atomic_json(run_root/"function_joint_result.json", dict(
+                status="COMPLETED_NO_EXCEPTION", checker_sha256=pins[str(joint)],
+                functions=["math_and_streaming_check", "independent_quadratic_check"],
+                elapsed_seconds=time.monotonic()-joint_started,
+                scope="INVENTED_FULLGRAPH_GRADIENT_ORACLE_ONLY_NO_EFFICACY"))
             checker = inside(root, "work/research_hub_20261016/d396_project_reorganization/check_study_controller.py")
             if str(checker) not in pins:
                 raise ValueError("invented checker missing from frozen union")

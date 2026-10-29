@@ -1,0 +1,81 @@
+{
+  "schema": "virtualst.function_joint_review.v1",
+  "date": "2026-10-29",
+  "status": "STATIC_CHAIN_CLOSED_ONE_TARGETED_NUMERICAL_JOINT_CHECK_RECOMMENDED",
+  "scope": "E0 F native-moment risk and independently fitted Q native-quadratic risk; current frozen source, no source changes and no scientific execution",
+  "decision": {
+    "actual_source_derivative_defect_found": false,
+    "material_unmeasured_joint": "Numerical equality of the manually detached leaf/anchor-scatter/full-scene-replay adjoint against a separately retained complete encoder-anchor computation graph for all trainable F/Q parameters",
+    "one_small_check_before_real_comparison_recommended": true,
+    "reason": "The reused same-version44fit/68field check tests complete execution, finite gradients/updates, prediction sealing and saved arithmetic. It does not construct a second gradient oracle. The reviewed authored checker does construct that oracle, but no current-version execution receipt for its mathematical sections was supplied or found in the narrowly searched design records. This is an evidence gap, not a demonstrated mathematical error or a reason to stop the currently running no-H-truth qualifier.",
+    "extra_full_suite_or_refit_recommended": false,
+    "do_not_interrupt_running_qualification": true,
+    "check_execution_authority": "Root alone may select/invoke the one bounded invented mathematical check after the running qualification; reviewer executed none. Existing frozen learner sources remain untouched."
+  },
+  "source_identity": {
+    "frozen_union": "work/research_hub_20261016/d396_project_reorganization/native_e0_source_union_v005.json",
+    "union_sha256_from_saved_launch_metadata": "cffa1cdeca1bd06c0a4c2c339f6cc296f09973d6c66c3b476127822d02ef4fea",
+    "model_source_sha256_from_union": {
+      "src/virtualst/native_image_learning/function_fit.py": "5db0ff6c3cf1ed005a6116ebc1b178023e54a6fc80ee7dffd7cb8843547fa6fd",
+      "src/virtualst/native_image_learning/shared_function.py": "8d95c7db2cb4f86ab24281f81ab8ce8e321f02780c8633f174857dc30ecf620a",
+      "src/virtualst/native_image_learning/quadratic_function.py": "b3fee092f56a651533b3b19bbb6ec3cbaf5cde836a75d6dd9b3aaf1077dd73ad",
+      "src/virtualst/native_image_learning/encoder.py": "9d8d7d0c06baab2f852ed7d1cfa3d39fa07efc19fa7a4a0d62ee6e0dd9b2ec5e"
+    },
+    "limitation": "Recorded pins read from frozen metadata; no new source hashing, import or runtime verification performed in this review. Root owns the live same-union freeze/monitor."
+  },
+  "chain_rule_derivation": {
+    "objects": "X_j(theta)=features(encoder_theta(H_j)) on the entire fixed scene; Z=P X stacks the fixed fitting-only anchor rows; psi denotes non-encoder kernel/loading/intercept/function parameters; J=sum_l ell_l(X_l,Z;psi)+Omega(theta,psi). Masks and group weights are fixed supervision metadata.",
+    "leaf_partial_derivatives": "Holding leaves X and Z independently, per-scene backward accumulates gX_j=partial ell_j/partial X_j and gZ=sum_l partial ell_l/partial Z, plus sum_l partial ell_l/partial psi. prepare_basis is rebuilt per scene with the same anchors and unchanged parameters, so the K_ZZ Cholesky/triangular-solve and K_XZ direct kernel derivatives are included in each partial.",
+    "scatter": "Since Z=P X, dJ/dX_j=gX_j+P_j^T gZ. function_fit.py:541 adds each anchor covector to the selected complete-scene feature row before replay. Anchor refs are fixed identities; no derivative of discrete anchor selection is part of the declared finite estimator.",
+    "replay": "sum_j D_theta X_j^T (gX_j+P_j^T gZ) is evaluated by backward of sum(replay_j*covector_j) at unchanged theta. Each replay recomputes the whole scene, not only its anchor row, so local/context/neighbor/full-summary dependence and shared-scene/global-summary terms remain in D_theta X_j.",
+    "regularizer": "Omega.backward is called once after data replay. F Omega=eta*KL(q(u)||N(0,I)); Q Omega=eta/2*(||linear||_F^2+||symmetric_Q||_F^2), with the symmetric matrix Frobenius norm counting off-diagonals twice. Optional parameter_l2 supplies direct parameter gradients once; current E0 F/Q sets it to0.",
+    "no_hidden_learned_context_path": "feature_override replaces all differentiable morphology inputs used by moments/quadratic_mean. Remaining context consumers in E0 observe validate native source/native axes and return source means directly; geometry coordinates/full-domain size are fixed. Detached cached context tensors therefore do not leave an un-replayed learned path in the actual E0 objective.",
+    "dtype_and_state": "features includes the encoder-to-kernel cast and full-summary expansion; replay calls the same features method, so the cast and shared-summary Jacobians are part of replay. Cache instance/parameter-version/scene membership checks and unchanged-state exact replay checks prevent stale-theta reuse. These are source-level properties; numerical equivalence remains the selected oracle question.",
+    "counterfactual_demonstrating_materiality_not_actual_defect": "For scalar X_a=theta, X_b=2theta, Z=X_a and ell_b=0.5*(X_b*Z)^2, the complete derivative is8*theta^3. Replaying direct feature covectors alone gives4*theta^3; the scattered anchor covector supplies the other4*theta^3. The reviewed source includes this term. A finite successful fit alone would not distinguish the incomplete estimator in this counterfactual."
+  },
+  "F_Q_identity_derivation": {
+    "F": "Let a=K_XZ L_ZZ^{-T}, S=C C^T, m be whitened function means and lambda the gene loadings. The F log expected native source mean is b + sum_r lambda_gr*a_r^T m_r + sum_r lambda_gr^2*(0.5*amplitude_r^2 + 0.5*a_r^T(S_r-I)a_r). E0 observe is identity.",
+    "constrained_identity": "shared_function.quadratic_mean uses Q_r=(S_r-I)/2, hence exactly the same mean algebra and, within that same F parameterization, the same derivative. This is a sanity identity, not a distinct competitor.",
+    "independent_Q": "quadratic_function.quadratic_mean replaces Q by unconstrained learned symmetric coefficients and uses coefficient ridge instead of F KL. Copying F mean for an identity fixture does not define the production Q fit. Q's derivative wrt its own packed coefficients is not claimed identical to F's derivative wrt covariance coordinates.",
+    "source_verdict": "The inspected mean formulas, symmetric reconstruction and Frobenius regularizer match these definitions. No fresh scientific result or biological distribution calibration follows."
+  },
+  "minimal_existing_checker_route": {
+    "path": "work/research_hub_20261016/paradigm_evolution_20261026/check_shared_function.py",
+    "selected_sections": [
+      {
+        "callable": "math_and_streaming_check",
+        "lines": "74-129",
+        "relevance": "Two invented complete scenes; anchor rows drawn from both scenes; nonzero function mean initialization; streamed gradient versus separately rebuilt full encoder/anchor graph on every named parameter; F moments versus its constrained-quadratic mean and gradient identity.",
+        "minor_extra": "This existing function also checks count_bound, outside the current E0 primary. It remains a small invented algebra branch, not a new real fit or required scientific arm."
+      },
+      {
+        "callable": "independent_quadratic_check",
+        "lines": "164-212",
+        "relevance": "Q is explicitly made indefinite outside the F covariance constraint, then its streamed gradient is compared with a separately retained full encoder/anchor graph, including every Q/encoder/kernel parameter and Q coefficient ridge."
+      }
+    ],
+    "one_invocation": "Invoke only those two existing mathematical callables in one bounded CPU float64 invented check, capture their returned maxima and current source identities, and preserve the receipt. Do not call main, measure_adapter_check, fitting/persistence fixtures or a full study again.",
+    "tolerances": "Reuse the authored gradient comparison rtol2e-7/atol2e-9 and F identity mean rtol1e-10/atol1e-11. Do not weaken tolerances in response to failure.",
+    "independence_scope": "The direct full-graph topology and manually accumulated data objective are independent of _stream_gradient leaf/scatter/replay. Both arms reuse the actual model kernel/mean primitives and _regularizer; thus this checks the selected adjoint joint, not every primitive against an external mathematical oracle. The regularizer/identity formulas were separately derived statically above.",
+    "fixture_limits": "Small-adapter CPU float64 invented tensors, not proper-tail production GPU arithmetic. The same-version44actual-fit check already exercises production proper-tail dispatch, checkpoint replay and mixed precision operationally. Do not relabel either evidence source as a full numerical proof of all floating-point regimes.",
+    "checker_not_in_v005_entries": "The reviewed old authored checker is not an entry in source_union_v005. If root invokes the selected sections, record its own source hash separately and verify imported learner sources against unchangedv005; no existing scientific source change or qualification restart is proposed."
+  },
+  "evidence_separation": {
+    "tested_reused": "Parent explicitly reports same-source-unionv005 whole44fit68field invented check complete after deterministic CUDA index_add repair with no tolerance weakening. Reviewer relies on that bounded report and did not reopen tensor outputs or rerun it.",
+    "source_proved": "Explicit first-order chain factorization and F-to-constrained-quadratic identity, assuming differentiable primitive semantics and unchanged deterministic model state; direct inspection found all required paths.",
+    "not_tested_by_reviewer": "No numerical gradient equality, finite differences, model execution, arrays, weights, real qualifier objectives or H truth inspected/executed.",
+    "scientific_status": "No efficacy, convergence,20percent achievement, calibrated uncertainty or independent-confirmation claim."
+  },
+  "read_depth": {
+    "fresh_targeted_source": [
+      "function_fit.py feature cache, anchor map, scene data term, regularizer, diagnostics, evaluation and complete_stream_gradient sections",
+      "shared_function.py features/feature_input, anchor gather, kernel/basis/whitening, E0 observe, moments/constrained quadratic, count-bound and initialization sections",
+      "quadratic_function.py complete current source",
+      "encoder.py complete-scene forward/checkpoint/context/full-summary source section",
+      "check_shared_function.py complete authored checker source",
+      "source_union_v005 and invented_launch_v005 source/runtime identity metadata; study_controller actual production F/Q feature settings"
+    ],
+    "limits": "Not a full repository review, not a rerun of historical math checkers, not a fresh runtime attestation, and no running qualification outcome inspection.",
+    "writes": ["work/research_hub_20261016/d396_project_reorganization/function_joint_review.json"]
+  }
+}

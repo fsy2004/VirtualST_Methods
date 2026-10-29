@@ -7,7 +7,7 @@
     "host": "local",
     "title": "VirtualST 项目中枢 V036：分子机制与学习范式分工推进",
     "canonical_ownership": "SOLE_CANONICAL_SOURCE_TEST_INDEX_GIT_OWNER_V036_AFTER_D397_FINAL_ACK",
-    "latest_decision": "D398",
+    "latest_decision": "D399",
     "status": "SOLE_ACTIVE_OWNER_FINAL_ACK_ACCEPTED",
     "continuation_receipt": "manifests/continuation_20261029_hub_v035.json",
     "predecessor_thread_id": "01a1768c-c596-7430-bd7a-51d543082be3",
@@ -42,7 +42,7 @@
   "maintenance_job": null,
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/thread_registry.json",
   "model_policy": "knowledge/model_policy.json",
-  "latest_decision": "D398",
+  "latest_decision": "D399",
   "maintenance_completion": "archive/project_reset_20261024/cleanup_summary.json",
   "source_agents": "D392_NEW_SOURCES_FROZEN_UNEXECUTED_D394_ORIGINAL_METHOD_AND_PROJECT_LEARNING_ACTIVE",
   "sidebar": {
@@ -262,29 +262,29 @@
       "requested_model": "gpt-6.1-sol",
       "effort": "high",
       "id": "/root/study_inputs",
-      "write_scope": "Frozen study_inputs.py/study_identity.py; NEW supervisor/qualifier and resource contract",
-      "status": "COMPLETE_ALLSTOP_SOURCE_FROZEN"
+      "write_scope": "evidence.py/encoder.py owned validation cache + new scoped check/report",
+      "status": "COMPLETE_ALLSTOP_NEW_SOURCE_RECONSTRUCTION_FROZEN"
     },
     {
       "requested_model": "gpt-6.1-sol",
       "effort": "high",
       "id": "/root/study_controller",
       "write_scope": "NEW study_controller.py/saved_scoring.py + owned contract/checker",
-      "status": "COMPLETE_ALLSTOP_SOURCE_FROZEN"
+      "status": "COMPLETE_ALLSTOP_NEW_SOURCE_RECONSTRUCTION_FROZEN"
     },
     {
       "requested_model": "gpt-6-astra",
       "effort": "low",
       "id": "/root/molecular_construct",
       "write_scope": "NEW CONTEXTUAL_RESPONSE.md and owned contract JSON",
-      "status": "COMPLETE_ALLSTOP_SOURCE_FROZEN"
+      "status": "COMPLETE_ALLSTOP_NEW_SOURCE_RECONSTRUCTION_FROZEN"
     },
     {
       "id": "/root/contextual_implementation",
       "requested_model": "gpt-6.1-sol",
       "effort": "high",
-      "write_scope": "NEW contextual_response.py and owned implementation/checker only",
-      "status": "COMPLETE_ALLSTOP_SOURCE_FROZEN"
+      "write_scope": "NEW native_contextual.py and owned check/report; root integrates profile_fit seams",
+      "status": "COMPLETE_ALLSTOP_NEW_SOURCE_RECONSTRUCTION_FROZEN"
     }
   ],
   "capacity_retry": {
@@ -346,5 +346,12 @@
     "thread_id": "01a1768c-c596-7430-bd7a-51d543082be3",
     "status": "PERMANENT_ALLSTOP_ON_FINAL_ACK_DISPATCH",
     "canonical_checkpoint_commit": "025ada8e062b2f955b8ee3452e7ba46e86d9ea21"
+  },
+  "last_qualification": {
+    "run": "work/research_hub_20261016/native_e0_concentrated_20261029/qualification_run01",
+    "outcome": "ALL4_THREEUPDATES_RELOAD_DONE_RESOURCE_TIME_REJECTED",
+    "H_truth_accesses": 0,
+    "worst_update_seconds": 13.532,
+    "new_real_comparison": "NOT_STARTED"
   }
 }

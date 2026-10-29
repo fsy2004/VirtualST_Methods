@@ -193,7 +193,8 @@ class ImageEvidenceEncoder(nn.Module):
                         staged_value_bytes=0, checkpoint_calls=0, checkpoint_recomputations=0,
                         recompute_input_value_visits=0, recompute_attention_pairs=0,
                         recompute_convolution_sites=0, late_tail_attempts=0, late_tail_returns=0,
-                        late_tail_rows=0, late_tail_recompute_rows=0, late_tail_mac_estimate=0)
+                        late_tail_rows=0, late_tail_recompute_rows=0, late_tail_mac_estimate=0,
+                        evidence_guard_checks=0, evidence_full_validations=0)
         self._in_recompute = False
 
     def parameter_versions(self) -> tuple[int, ...]:
@@ -443,7 +444,8 @@ class ImageEvidenceEncoder(nn.Module):
 
     def forward(self, scene: SceneEvidence, scaler: EvidenceScaler, *, encoder_state_id: str = "live") -> EncodedScene:
         self.work["encode_attempts"] += 1
-        scene.validate()
+        admission = scene.validate()
+        self.work["evidence_guard_checks" if admission == "guard" else "evidence_full_validations"] += 1
         self.require_material_ready()
         if scene.mode != self.mode or scene.feature_width != self.input_width or not isinstance(encoder_state_id, str) or not encoder_state_id:
             raise ValueError("encoder/evidence mode or width/state identity mismatch")

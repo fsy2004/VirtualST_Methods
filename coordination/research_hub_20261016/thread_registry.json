@@ -7,7 +7,7 @@
     "host": "local",
     "title": "VirtualST 项目中枢 V036：分子机制与学习范式分工推进",
     "canonical_ownership": "SOLE_CANONICAL_SOURCE_TEST_INDEX_GIT_OWNER_V036_AFTER_D397_FINAL_ACK",
-    "latest_decision": "D399",
+    "latest_decision": "D400",
     "status": "SOLE_ACTIVE_OWNER_FINAL_ACK_ACCEPTED",
     "continuation_receipt": "manifests/continuation_20261029_hub_v035.json",
     "predecessor_thread_id": "01a1768c-c596-7430-bd7a-51d543082be3",
@@ -42,7 +42,7 @@
   "maintenance_job": null,
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/thread_registry.json",
   "model_policy": "knowledge/model_policy.json",
-  "latest_decision": "D399",
+  "latest_decision": "D400",
   "maintenance_completion": "archive/project_reset_20261024/cleanup_summary.json",
   "source_agents": "D392_NEW_SOURCES_FROZEN_UNEXECUTED_D394_ORIGINAL_METHOD_AND_PROJECT_LEARNING_ACTIVE",
   "sidebar": {
@@ -262,15 +262,15 @@
       "requested_model": "gpt-6.1-sol",
       "effort": "high",
       "id": "/root/study_inputs",
-      "write_scope": "evidence.py/encoder.py owned validation cache + new scoped check/report",
-      "status": "COMPLETE_ALLSTOP_NEW_SOURCE_RECONSTRUCTION_FROZEN"
+      "write_scope": "native_fit.py plus native_graph_reuse.md/check_native_graph_reuse.py",
+      "status": "EXACT_GRAPH_REUSE_SOURCE_COMPLETE_ALLSTOP_UNEXECUTED"
     },
     {
       "requested_model": "gpt-6.1-sol",
       "effort": "high",
       "id": "/root/study_controller",
-      "write_scope": "NEW study_controller.py/saved_scoring.py + owned contract/checker",
-      "status": "COMPLETE_ALLSTOP_NEW_SOURCE_RECONSTRUCTION_FROZEN"
+      "write_scope": "function_fit.py plus function_graph_reuse.md/check_function_graph_reuse.py",
+      "status": "EXACT_GRAPH_REUSE_SOURCE_COMPLETE_ALLSTOP_UNEXECUTED"
     },
     {
       "requested_model": "gpt-6-astra",
@@ -359,5 +359,12 @@
     "server_authorized": false,
     "server": "OFFLINE",
     "ordinary_local_work": "AUTHORIZED"
+  },
+  "local_construction_frontier": {
+    "operation": "exact accepted-postobjective encoder graph reuse",
+    "max_proposed_retained_scenes": 4,
+    "memory_admission": "PENDING_ACTUAL_QUALIFICATION",
+    "full_objective_information_steps_controls": "PRESERVED",
+    "server_authorization": "PENDING_ASYNC_USER_CHOICE"
   }
 }

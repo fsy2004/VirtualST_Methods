@@ -160,7 +160,8 @@ class ActualLearners:
             schedule = NativeSchedule(steps=steps, learning_rate=.001, parameter_l2=1e-6,
                 normalization='identity', adaptation='all', native_initialization='empirical_mean',
                 tail_lr_factor=.01, objective='poisson_mean' if family == 'K7' and config == 1 else 'native_mse',
-                program_contrast=.1, max_seconds=budget)
+                program_contrast=.1, max_seconds=budget,
+                max_retained_encoder_scenes=d['resources'].get('max_retained_encoder_scenes',0))
             result = fit_native(model, scenes, schedule=schedule, initialization=ancestry,
                                 identity=self.identity.native_identity())
         else:
@@ -176,7 +177,8 @@ class ActualLearners:
             schedule = FunctionSchedule(steps=steps, learning_rate=.001, tail_lr_factor=.01,
                 objective='native', eta=(.001, .01)[config], parameter_l2=0,
                 mean_form='moments' if family == 'F' else 'quadratic', normalization='identity', seed=seed,
-                density_floor=1e-6, initial_mean_perturbation=.001, max_seconds=budget)
+                density_floor=1e-6, initial_mean_perturbation=.001, max_seconds=budget,
+                max_retained_encoder_scenes=d['resources'].get('max_retained_encoder_scenes',0))
             key = (tuple(cases), seed)
             result = fit_function(model, scenes, schedule=schedule, source_identity=self.identity.function_identity(),
                 initialization_ancestry=ancestry, anchor_refs=self.anchor_plans.get(key))
@@ -207,7 +209,7 @@ def run_study(design, inputs, identity, output, *, source_pins, qualification, d
         raise ValueError('explicit real/adaptive or invented computational scope required')
     d['execution_mode'] = mode
     if mode == 'INVENTED_COMPUTATIONAL_ONLY':
-        d['resources']['inner_steps'] = d['resources']['final_steps'] = 1
+        d['resources']['inner_steps'] = d['resources']['final_steps'] = 2
         d['scope'] = 'INVENTED_COMPUTATIONAL_ONLY_NO_EFFICACY_INTERPRETATION'
     validate_design(d)
     if mode == 'REAL_ADAPTIVE' and (d['resources']['inner_steps'] != 200 or d['resources']['final_steps'] != 600):
@@ -220,6 +222,8 @@ def run_study(design, inputs, identity, output, *, source_pins, qualification, d
         raise ValueError('full required work exceeds prospective resource limits')
     if q.get('source_pins') != source_pins:
         raise ValueError('qualification must bind the same frozen dependency union')
+    if q.get('max_retained_encoder_scenes',0) != d['resources'].get('max_retained_encoder_scenes',0):
+        raise ValueError('qualification and study graph-retention policies differ')
     if not source_pins or any(digest(p) != h for p, h in source_pins.items()):
         raise ValueError('frozen dependency bytes differ')
     output = Path(output).resolve()

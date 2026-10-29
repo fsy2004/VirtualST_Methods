@@ -2,7 +2,7 @@
 
 Caller supplies the root-frozen dependency pins and an admitted ORIGINAL14 tail
 loader. No fake pretrained state or bypass of the original-tail guard is used.
-This check performs 44 actual one-step fits and publishes all 68 fields. It is
+This check performs 44 actual two-step fits and publishes all 68 fields. It is
 expensive (real parameter/checkpoint dimensions), and is never an efficacy run.
 """
 from __future__ import annotations
@@ -101,10 +101,19 @@ def run_check(*, design, root, original_tail_loader, source_pins,
     q = dict(status='CONSTRUCTED_INPUTS_ADMITTED', H_truth_accesses=0,
         owned_process_tree_supervisor=owned_process_tree_supervisor, unit_batch_size=design['resources']['unit_batch_size'],
         inner_fit_seconds=21600, final_fit_seconds=21600, projected_total_seconds=259200,
+        max_retained_encoder_scenes=design['resources'].get('max_retained_encoder_scenes',0),
         source_pins=source_pins)
     audit = run_study(design, inputs, identity, output, source_pins=source_pins,
                       qualification=q, device=device, mode='INVENTED_COMPUTATIONAL_ONLY')
     assert audit['computational_complete'] and 'metric_pass' not in audit and 'primary_improvement' not in audit
+    # Two updates are required here: one-step fits never consume an accepted
+    # postobjective graph and therefore cannot verify production reuse.
+    for receipt_path in (output/'fits').rglob('receipt.json'):
+        fit = read_json(receipt_path)
+        expected = min(design['resources'].get('max_retained_encoder_scenes',0), len(fit['fit_cases']))
+        key = ('accepted_encoder_roots_consumed' if fit['family'] in ('M','K7')
+               else 'retained_encoder_graphs_consumed')
+        assert fit['receipt']['work'][key] == expected, (fit['fit_key'], key)
     seal = verify_prediction_seal(output)
     assert len(seal['fields']) == 68 and len(seal['fits']) == 44
     assert read_json(output/'state.json')['truth_provider_calls'] == 1
@@ -157,7 +166,7 @@ def run_check(*, design, root, original_tail_loader, source_pins,
     else:
         raise AssertionError('prediction seal accepted changed field bytes')
     result = dict(status='INVENTED_COMPUTATIONAL_INTERFACE_CHECK_COMPLETE',
-        actual_fit_calls=44, one_step_each=True, sealed_prediction_fields=68,
+        actual_fit_calls=44, steps_per_fit=2, actual_update_calls=88, sealed_prediction_fields=68,
         held_truth_attempts=1, original_tail_guard='UNCHANGED', metric_or_efficacy_claim=False,
         limitations='44 invented fitting problems; no real count/prefix/pixel or efficacy result')
     atomic_json(root/'check_receipt.json', result)

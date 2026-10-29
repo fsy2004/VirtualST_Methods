@@ -359,6 +359,7 @@ def qualify(*, design, inputs, identity, source_pins_map, output, allocator, dev
     result = dict(schema="virtualst.native_e0.qualification.v1", status="QUALIFIED",
         source_pins=source_pins_map, H_truth_accesses=0, owned_process_tree_supervisor="ACTIVE",
         supervisor_launch_id=launch["launch_id"], unit_batch_size=design['resources']['unit_batch_size'],
+        max_retained_encoder_scenes=design['resources'].get('max_retained_encoder_scenes',0),
         inner_fit_seconds=inner, final_fit_seconds=final, projected_total_seconds=projected,
         preparation_seconds=preparation, tsteady_seconds=steady, tsetup_seconds=setup,
         observations=observations, elapsed_seconds=time.monotonic()-started,
@@ -422,7 +423,8 @@ def main(argv=None):
             joint_scratch.mkdir(exist_ok=False)
             # Process-local scratch for every selected mathematical fixture.
             tempfile.tempdir = str(joint_scratch)
-            for name in ("check_evidence_validation", "check_native_contextual"):
+            for name in ("check_evidence_validation", "check_native_contextual",
+                         "check_native_graph_reuse", "check_function_graph_reuse"):
                 selected = inside(root, "work/research_hub_20261016/d396_project_reorganization/"+name+".py")
                 if str(selected) not in pins:
                     raise ValueError("selected computational joint missing from source union: "+name)
@@ -432,7 +434,8 @@ def main(argv=None):
                 selected_started = time.monotonic()
                 with (run_root/(name+".log")).open("x", encoding="utf-8") as log:
                     with redirect_stdout(log):
-                        selected_result = selected_module.run_check()
+                        selected_result = (selected_module.run_check(output=run_root/name)
+                                           if name=="check_function_graph_reuse" else selected_module.run_check())
                 atomic_json(run_root/(name+"_result.json"), dict(
                     status="COMPLETED_NO_EXCEPTION", result=selected_result,
                     checker_sha256=pins[str(selected)], elapsed_seconds=time.monotonic()-selected_started,

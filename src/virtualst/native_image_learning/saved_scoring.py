@@ -63,7 +63,7 @@ def fit_keys():
 
 def validate_design(d):
     mode = d.get('execution_mode', 'REAL_ADAPTIVE')
-    expected_steps = (1, 1) if mode == 'INVENTED_COMPUTATIONAL_ONLY' else (200, 600)
+    expected_steps = (2, 2) if mode == 'INVENTED_COMPUTATIONAL_ONLY' else (200, 600)
     if mode not in ('REAL_ADAPTIVE', 'INVENTED_COMPUTATIONAL_ONLY') or (d['resources']['inner_steps'], d['resources']['final_steps']) != expected_steps:
         raise ValueError('declared mode and finite fitting steps differ')
     if tuple(d['cohort']['fit_ids']) != FIT_IDS or tuple(d['cohort']['evaluation_ids']) != HELD_IDS:
@@ -173,6 +173,8 @@ def verify_prediction_seal(root, seal=None):
         steps = design['resources']['inner_steps' if key.startswith('inner/') else 'final_steps']
         if schedule['steps'] != steps or receipt['status'] != 'completed_finite_schedule' or receipt.get('failure') is not None or receipt['work']['steps_committed'] != steps or len(receipt['history']) != steps:
             raise ValueError('incomplete required finite schedule: ' + key)
+        if schedule.get('max_retained_encoder_scenes',0) != design['resources'].get('max_retained_encoder_scenes',0):
+            raise ValueError('fit did not use the frozen encoder graph policy')
         if not (receipt.get('terminal_objective') or receipt.get('terminal_accepted_objective')):
             raise ValueError('missing accepted terminal objective')
         for name_key in ('checkpoint', 'training_state'):

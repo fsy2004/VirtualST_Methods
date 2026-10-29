@@ -328,7 +328,9 @@
     "checkpoint_local": true,
     "no_shortened_control_pass": true,
     "chunk_policy_revision": "D399 resource-only reconstruction after qualification_run01 time rejection; all information/steps/controls unchanged; proposed48 under176562432byte staging; GPU/throughput unqualified",
-    "validation_policy": "Complete owned admission then fail-closed metadata/storage/version guards; no repeated prefix value scans; full=True explicit unchanged-object numeric recheck"
+    "validation_policy": "Complete owned admission then fail-closed metadata/storage/version guards; no repeated prefix value scans; full=True explicit unchanged-object numeric recheck",
+    "max_retained_encoder_scenes": 4,
+    "graph_reuse_policy": "FirstK canonical accepted unchanged-state encoder roots, once-only consume before mutation, no terminalretention; candidate4 requires measuredRAM/GPU and equality. K0reference does fullreplay. Same inputs/precision/200600updates/control inventory."
   },
   "admission_limits": {
     "max_members": 4500,
@@ -364,7 +366,8 @@
     "constant_prediction_fields": 4,
     "total_prediction_fields_before_truth": 68,
     "truth_provider_calls": 1,
-    "invented_pipeline_invocations": 1
+    "invented_pipeline_invocations": 1,
+    "invented_optimizer_updates": 88
   },
   "output_plan": {
     "root": "work/research_hub_20261016/native_e0_concentrated_20261026/run01",

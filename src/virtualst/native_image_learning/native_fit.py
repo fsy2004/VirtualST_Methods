@@ -18,7 +18,7 @@ from typing import Any, Sequence
 import torch
 from torch import Tensor
 
-from .evidence import SceneEvidence, EvidenceScaler, _ids
+from .evidence import SceneEvidence, EvidenceScaler, _ids, _object_guard, _tensor_guard
 from .encoder import DirectNativeModel, native_mean_risk, _indices
 from .observation import ObservationContract, normalize_observation_contract
 
@@ -77,8 +77,11 @@ class NativeSchedule:
     tail_lr_factor: float = .1
     objective: str = "native_mse"
     program_contrast: float = .1
+    max_retained_encoder_scenes: int = 0
 
     def __post_init__(self):
+        if type(self.max_retained_encoder_scenes) is not int or not 0 <= self.max_retained_encoder_scenes <= 4:
+            raise ValueError("retained encoder scene budget must be integer0..4")
         if isinstance(self.steps, bool) or not isinstance(self.steps, int) or self.steps < 1:
             raise ValueError("positive finite optimizer step budget required")
         if not (math.isfinite(self.learning_rate) and self.learning_rate > 0) or not (math.isfinite(self.parameter_l2) and self.parameter_l2 >= 0):
@@ -196,6 +199,86 @@ def _identity(value: dict) -> dict:
     value = dict(value)
     value["observation_contract"] = normalize_observation_contract(value["observation_contract"])
     return json.loads(json.dumps(value, allow_nan=False))
+
+
+def _native_dispatch_guard():
+    return (torch.is_grad_enabled(), torch.is_inference_mode_enabled(),
+        torch.is_autocast_enabled("cuda"), torch.is_autocast_enabled("cpu"),
+        torch.get_autocast_dtype("cuda"), torch.get_autocast_dtype("cpu"),
+        torch.get_float32_matmul_precision(), torch.backends.cuda.matmul.allow_tf32,
+        torch.backends.cudnn.allow_tf32, torch.backends.cudnn.benchmark,
+        torch.backends.cudnn.deterministic, torch.are_deterministic_algorithms_enabled(),
+        torch.backends.cuda.flash_sdp_enabled(), torch.backends.cuda.mem_efficient_sdp_enabled(),
+        torch.backends.cuda.math_sdp_enabled(), torch.backends.cuda.cudnn_sdp_enabled())
+
+
+def _native_graph_guard(model, scaler, scene):
+    """Metadata/version identity only; no parameter SHA or prefix traversal.
+
+    RNG is irrelevant under this source-pinned deterministic module contract:
+    zero-dropout attention/MLPs, no augmentation, no mutable running statistics.
+    Unknown custom stochastic behavior/hostile .data writes are unsupported.
+    """
+    scene.validate()
+    for module in model.modules():
+        if isinstance(module, torch.nn.modules.dropout._DropoutNd) and module.p != 0:
+            raise ValueError("accepted graph reuse forbids stochastic dropout")
+        if isinstance(module, torch.nn.MultiheadAttention) and module.dropout != 0:
+            raise ValueError("accepted graph reuse requires zero attention dropout")
+        if isinstance(module, torch.nn.modules.batchnorm._BatchNorm) and module.training:
+            raise ValueError("accepted graph reuse forbids changing running statistics")
+    scalar_attributes = tuple((name, tuple(sorted((key, value) for key, value in vars(module).items()
+        if value is None or type(value) in (str, int, float, bool)))) for name, module in model.named_modules())
+    # Bound-method objects are recreated on attribute access; inspect the stable
+    # instance override slot and registered callback entries instead.
+    operations = tuple((name, id(type(module).forward), id(vars(module).get("forward")),
+        tuple((kind, tuple((key, id(callback)) for key, callback in getattr(module, kind, {}).items()))
+              for kind in ("_forward_pre_hooks", "_forward_hooks", "_backward_pre_hooks", "_backward_hooks")),
+        tuple((kind, tuple(getattr(module, kind, {}).items())) for kind in
+              ("_forward_pre_hooks_with_kwargs", "_forward_hooks_with_kwargs", "_forward_hooks_always_called")))
+        for name, module in model.named_modules())
+    return (id(model), tuple((name, id(module), type(module), module.training) for name, module in model.named_modules()), scalar_attributes, operations,
+        tuple((name, _tensor_guard(p)) for name, p in model.named_parameters()),
+        tuple((name, _tensor_guard(b)) for name, b in model.named_buffers()),
+        json.dumps(dict(model=model.config, encoder=model.encoder.config, head=model.head.config,
+                        scaler=scaler.to_dict()), sort_keys=True, allow_nan=False),
+        id(scaler), _object_guard(scene), _native_dispatch_guard())
+
+
+class NativeAcceptedContexts:
+    """Volatile first-K accepted encoder roots; consume once, never serialize.
+
+    All model parameters, including the recomputed head, are guarded. Counter and
+    .grad writes are permitted; parameter/buffer/config/input/dispatch writes are
+    not. The caller drops every old generation before optimizer mutation.
+    """
+    def __init__(self):
+        self.roots = {}
+        self.states = {}
+
+    def add(self, model, scaler, scene, context):
+        key = scene.identity.scene_id
+        if key in self.states:
+            raise ValueError("duplicate accepted scene root")
+        guard = _native_graph_guard(model, scaler, scene)
+        self.roots[key] = (context, guard, _object_guard(context))
+        self.states[key] = "LIVE"
+
+    def consume(self, model, scaler, scene):
+        key = scene.identity.scene_id
+        if self.states.get(key) != "LIVE":
+            raise ValueError("accepted encoder root stale, absent or already consumed")
+        context, guard, context_guard = self.roots.pop(key)
+        self.states[key] = "CONSUMED"  # A failed guard cannot retry the tape.
+        if guard != _native_graph_guard(model, scaler, scene) or context_guard != _object_guard(context):
+            raise ValueError("accepted encoder root model/input/dispatch changed")
+        model.encoder.assert_current(context)
+        return context
+
+    def clear(self):
+        for key in self.roots:
+            self.states[key] = "INVALID"
+        self.roots.clear()
 
 
 def _source_pins() -> dict[str, str]:
@@ -509,7 +592,10 @@ def fit_native(model: DirectNativeModel, scenes: Sequence[NativeTrainingScene], 
                 backwards_attempted=0, backwards_returned=0, snapshot_attempts=0,
                 snapshot_returns=0, scene_visits=0, observed_entry_visits=0,
                 postupdate_evaluations_attempted=0, postupdate_evaluations_returned=0,
-                supervision_staged_bytes=0,
+                supervision_staged_bytes=0, accepted_encoder_roots_created=0,
+                accepted_encoder_roots_committed=0,
+                accepted_encoder_roots_consumed=0, accepted_encoder_replay_forwards_saved=0,
+                live_encoder_roots_peak=0, live_encoder_roots_terminal=0,
                 initialization_hash_bytes=sum(x.numel() * x.element_size() for x in private.state_dict().values()),
                 fitting_preflight_visits=len(scenes), scaler_scene_visits=len(scenes))
     history = []
@@ -542,6 +628,10 @@ def fit_native(model: DirectNativeModel, scenes: Sequence[NativeTrainingScene], 
         score = (rate - counts[observed] * rate.log()).sum()
         return score, raw_risk
 
+    accepted_contexts = NativeAcceptedContexts()
+    proposed_contexts = None
+    context = post_context = post_mean = None
+    mean = term = score_term = raw_term = None
     try:
         for step in range(schedule.steps):
             phase = "prestep"
@@ -555,7 +645,13 @@ def fit_native(model: DirectNativeModel, scenes: Sequence[NativeTrainingScene], 
                 if expired():
                     raise TimeoutError("native fitting deadline reached before scene")
                 work["scene_visits"] += 1
-                mean = private(scene.evidence, scaler, encoder_state_id=f"step:{step}")
+                if accepted_contexts.states.get(scene.evidence.identity.scene_id) == "LIVE":
+                    context = accepted_contexts.consume(private, scaler, scene.evidence)
+                    mean = private.mean_from_context(context)
+                    work["accepted_encoder_roots_consumed"] += 1
+                    work["accepted_encoder_replay_forwards_saved"] += 1
+                else:
+                    mean = private(scene.evidence, scaler, encoder_state_id=f"step:{step}")
                 score_term, raw_term = data_risk(mean, scene)
                 weight = 1 / (len(groups) * groups[scene.group_id])
                 term = weight * score_term
@@ -569,6 +665,8 @@ def fit_native(model: DirectNativeModel, scenes: Sequence[NativeTrainingScene], 
                 term.backward()
                 work["backwards_returned"] += 1
                 del mean, term, score_term, raw_term
+                context = None
+            accepted_contexts.clear()
             phase = "complete_gradient"
             penalty = .5 * schedule.parameter_l2 * sum(p.detach().square().sum() for p in params)
             loss_value = score_value + float(penalty)
@@ -598,19 +696,30 @@ def fit_native(model: DirectNativeModel, scenes: Sequence[NativeTrainingScene], 
                 raise TimeoutError("deadline exceeded in optimizer return")
             phase = "postupdate_native_objective"
             work["postupdate_evaluations_attempted"] += 1
-            with torch.no_grad():
+            proposed_contexts = NativeAcceptedContexts()
+            # K0 and retained paths deliberately share grad-enabled deterministic
+            # dispatch. Acceptance metrics use detached head outputs; only the
+            # selected encoder roots survive for the next complete update.
+            with torch.enable_grad():
                 post_terms, post_scores = [], []
-                for scene in scenes:
+                for scene_number, scene in enumerate(scenes):
                     if expired():
                         raise TimeoutError("deadline exceeded during postupdate verification")
                     work["scene_visits"] += 1
-                    post_mean = private(scene.evidence, scaler, encoder_state_id=f"poststep:{step}")
-                    post_score, post_raw = data_risk(post_mean, scene)
+                    post_context = private.encoder(scene.evidence, scaler, encoder_state_id=f"poststep:{step}")
+                    post_mean = private.mean_from_context(post_context)
+                    post_score, post_raw = data_risk(post_mean.detach(), scene)
                     post_terms.append(post_raw / (len(groups) * groups[scene.group_id]))
                     post_scores.append(post_score / (len(groups) * groups[scene.group_id]))
                     work["observed_entry_visits"] += int(scene.observed.sum())
+                    if step + 1 < schedule.steps and scene_number < schedule.max_retained_encoder_scenes:
+                        proposed_contexts.add(private, scaler, scene.evidence, post_context)
+                        work["accepted_encoder_roots_created"] += 1
+                        work["live_encoder_roots_peak"] = max(work["live_encoder_roots_peak"], len(proposed_contexts.roots))
+                    post_context = post_mean = None
+                    del post_score, post_raw
                 post_risk = torch.stack(post_terms).sum()
-                post_objective = torch.stack(post_scores).sum() + .5 * schedule.parameter_l2 * sum(p.square().sum() for p in params)
+                post_objective = torch.stack(post_scores).sum() + .5 * schedule.parameter_l2 * sum(p.detach().square().sum() for p in params)
                 if not _finite(post_objective):
                     raise FloatingPointError("nonfinite postupdate native objective")
                 metrics = dict(native_risk=float(post_risk), objective=float(post_objective))
@@ -626,13 +735,27 @@ def fit_native(model: DirectNativeModel, scenes: Sequence[NativeTrainingScene], 
                 raise TimeoutError("deadline exceeded while preparing state commit")
             history.append(event)
             accepted = proposed
+            work["accepted_encoder_roots_committed"] += len(proposed_contexts.roots)
+            accepted_contexts = proposed_contexts
+            proposed_contexts = None
             work["steps_committed"] += 1
-    except (FloatingPointError, RuntimeError, ValueError, TimeoutError) as exc:
+    except (FloatingPointError, RuntimeError, ValueError, TimeoutError, MemoryError) as exc:
+        accepted_contexts.clear()
+        if proposed_contexts is not None:
+            proposed_contexts.clear()
+        context = post_context = post_mean = None
+        mean = term = score_term = raw_term = None
         private.load_state_dict(accepted["model"])
         optimizer.load_state_dict(accepted["optimizer"])
         status = "deadline_last_finite_state" if isinstance(exc, TimeoutError) else "numerical_failure_last_finite_state"
         failure = dict(type=type(exc).__name__, message=str(exc), phase=phase, step=step)
     finally:
+        accepted_contexts.clear()
+        if proposed_contexts is not None:
+            proposed_contexts.clear()
+        context = post_context = post_mean = None
+        mean = term = score_term = raw_term = None
+        work["live_encoder_roots_terminal"] = len(accepted_contexts.roots)
         optimizer.zero_grad(set_to_none=True)
     receipt = dict(status=status, failure=failure, history=history, work=work,
                    model_work=private.work_snapshot(), elapsed_seconds=time.monotonic() - started,

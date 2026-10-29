@@ -1,9 +1,9 @@
 """Complete finite global-function learning, streamed anchor adjoints and query.
 
 Input tensors are supplied, never loaded here. CPU prefix banks are not copied as
-a whole to the model device or double precision. The common encoder owns exact
-bounded local staging; this learner retains at most one full-scene encoder graph
-at a time and replays the anchor covector through complete fitting contexts.
+a whole to the model device or double precision. Optional volatile first-K
+accepted-state encoder graphs replace their next replay, with complete covectors;
+K=0 preserves serial replay. Retained graph memory requires actual qualification.
 """
 from __future__ import annotations
 
@@ -98,8 +98,11 @@ class FunctionSchedule:
     max_feature_cache_bytes: int = 256*1024**2
     anchor_replay_rtol: float = 0.
     anchor_replay_atol: float = 0.
+    max_retained_encoder_scenes: int = 0
 
     def __post_init__(self):
+        if type(self.max_retained_encoder_scenes) is not int or not 0 <= self.max_retained_encoder_scenes <= 4:
+            raise ValueError('max_retained_encoder_scenes must be an integer from0 through4')
         for name in ('steps', 'max_fit_units', 'max_fit_evidence_bytes', 'max_native_values', 'max_feature_cache_bytes'):
             value = getattr(self, name)
             if isinstance(value, bool) or not isinstance(value, int) or value < 1:
@@ -347,53 +350,184 @@ def _select_anchors(scenes, n_inducing, generator, work):
     return tuple(refs)
 
 
+def _hook_maps(owner):
+    names = ('_forward_pre_hooks', '_forward_hooks', '_forward_pre_hooks_with_kwargs',
+             '_forward_hooks_with_kwargs', '_forward_hooks_always_called',
+             '_backward_pre_hooks', '_backward_hooks', '_post_accumulate_grad_hooks')
+    return tuple((name, tuple((k, v if type(v) is bool else id(v))
+                             for k, v in (getattr(owner, name, None) or {}).items())) for name in names)
+
+
+def _tensor_ownership(value):
+    """Version/storage metadata only: no prefix/parameter byte scans."""
+    pointer = (value._indices().data_ptr(), value._values().data_ptr()) if value.layout == torch.sparse_coo else value.data_ptr()
+    return (id(value), value._version, pointer, tuple(value.shape), str(value.dtype),
+            str(value.device), str(value.layout), value.requires_grad,
+            tuple(value.stride()) if value.layout == torch.strided else None, _hook_maps(value))
+
+
+def _ownership(value):
+    if isinstance(value, Tensor):
+        return ('tensor', _tensor_ownership(value))
+    if is_dataclass(value):
+        return (type(value).__qualname__, id(value), tuple((f.name, _ownership(getattr(value, f.name))) for f in fields(value)))
+    if isinstance(value, Mapping):
+        return tuple((k, _ownership(v)) for k, v in sorted(value.items()))
+    if isinstance(value, (tuple, list)):
+        return tuple(_ownership(v) for v in value)
+    if value is None or isinstance(value, (str, int, float, bool)):
+        return value
+    raise ValueError('unsupported mutable object in retained encoder graph identity')
+
+
+def _graph_dispatch(model):
+    devices = sorted({p.device.index for p in model.parameters() if p.device.type == 'cuda'})
+    cuda_rng = tuple((d, torch.cuda.get_rng_state(d).cpu().numpy().tobytes()) for d in devices)
+    rng = (torch.random.get_rng_state().numpy().tobytes(), cuda_rng)
+    cuda = torch.backends.cuda
+    flags = (torch.is_grad_enabled(), torch.is_inference_mode_enabled(),
+        torch.is_autocast_enabled('cpu'), torch.is_autocast_enabled('cuda'),
+        torch.is_autocast_cache_enabled(),
+        str(torch.get_autocast_dtype('cpu')), str(torch.get_autocast_dtype('cuda')),
+        torch.are_deterministic_algorithms_enabled(), torch.is_deterministic_algorithms_warn_only_enabled(),
+        cuda.matmul.allow_tf32, cuda.matmul.allow_fp16_reduced_precision_reduction,
+        cuda.matmul.allow_bf16_reduced_precision_reduction, cuda.flash_sdp_enabled(),
+        cuda.mem_efficient_sdp_enabled(), cuda.math_sdp_enabled(),
+        getattr(cuda, 'cudnn_sdp_enabled', lambda: None)(), torch.backends.mha.get_fastpath_enabled(),
+        torch.backends.cudnn.enabled, torch.backends.mkldnn.enabled,
+        torch.backends.cudnn.allow_tf32, torch.backends.cudnn.benchmark, torch.backends.cudnn.deterministic,
+        torch.get_float32_matmul_precision(), torch.get_num_threads())
+    global_hooks = torch.nn.modules.module
+    hooks = tuple((name, tuple((k, v if type(v) is bool else id(v))
+                               for k, v in (getattr(global_hooks, name, None) or {}).items()))
+                  for name in ('_global_forward_pre_hooks', '_global_forward_hooks',
+                    '_global_forward_hooks_with_kwargs', '_global_forward_hooks_always_called',
+                    '_global_backward_pre_hooks', '_global_backward_hooks'))
+    return (flags, hooks), rng
+
+
+def _graph_identity(model, scenes, scaler, work=None):
+    """Exact ownership/version and deterministic-dispatch contract, not a hash."""
+    dispatch = _graph_dispatch(model)
+    if work is not None:
+        work['retained_encoder_guard_checks'] += 1
+        work['retained_encoder_guard_rng_state_bytes'] += len(dispatch[1][0])+sum(len(v) for _,v in dispatch[1][1])
+    return (id(model), tuple((n, _tensor_ownership(p)) for n, p in model.named_parameters()),
+        tuple((n, _tensor_ownership(b)) for n, b in model.named_buffers()),
+        tuple((n, id(m), id(type(m).forward), id(vars(m)['forward']) if 'forward' in vars(m) else None,
+               _hook_maps(m), m.training,
+               tuple(sorted((k, v) for k, v in vars(m).items()
+                            if not k.startswith('_') and type(v) in (str, int, float, bool, type(None)))))
+              for n, m in model.named_modules()),
+        _ownership(model.config), _ownership(model.encoder.config), _ownership(scaler),
+        tuple(_ownership(s) for s in scenes), dispatch)
+
+
+@dataclass
+class AcceptedEncoderGraphs:
+    """Volatile one-use roots, never attached to a model or persisted state."""
+    roots: list
+    identity: tuple
+    feature_ownership: tuple
+    root_ownership: tuple
+    status: str = 'LIVE'
+    consumed_scenes: list = field(default_factory=list)
+
+    def __getstate__(self):
+        raise TypeError('volatile accepted encoder graphs cannot be serialized or deep-copied')
+
+    def invalidate(self, work, reason):
+        remaining = sum(root is not None for root in self.roots)
+        self.roots[:] = [None] * len(self.roots)
+        work['retained_encoder_graphs_invalidated'] += remaining
+        self.status = 'INVALID'
+
+
 @dataclass(frozen=True)
 class FunctionFeatureCache:
-    """Small fixed-theta function inputs only; no raw prefix or encoder tape."""
+    """Detached complete-scene inputs and optional nonserializable live roots."""
     contexts: tuple[EncodedScene, ...]
     features: tuple[Tensor, ...]
     scene_ids: tuple[str, ...]
     model_instance: int
     parameter_versions: tuple[int, ...]
     logical_bytes: int
+    encoder_graphs: AcceptedEncoderGraphs | None = field(default=None, repr=False, compare=False)
+
+    def invalidate_graphs(self, work, reason):
+        if self.encoder_graphs is not None:
+            self.encoder_graphs.invalidate(work, reason)
 
 
-def _feature_cache(model, scenes, scaler, schedule, work, expired=None):
+def _cached_ownership(contexts, features):
+    return (tuple(_ownership(c) for c in contexts), tuple(_tensor_ownership(x) for x in features))
+
+
+def _feature_cache(model, scenes, scaler, schedule, work, expired=None, *, retain_encoder_graphs=False):
     start_versions = model.parameter_versions()
     contexts, inputs, total_bytes = [], [], 0
-    for scene in scenes:
-        _clock(expired)
-        work['feature_refresh_scene_attempts'] += 1
-        # Same deterministic differentiable dispatch; immediately detach the
-        # low-dimensional outputs and discard this scene's encoder graph.
+    k = min(schedule.max_retained_encoder_scenes, len(scenes)) if retain_encoder_graphs else 0
+    roots = [None] * len(scenes)
+    with torch.enable_grad():
+        identity = _graph_identity(model, scenes, scaler, work) if k else None
+    try:
+        for j, scene in enumerate(scenes):
+            _clock(expired)
+            work['feature_refresh_scene_attempts'] += 1
+            # Identical grad-enabled dispatch at K0/K>0. Only ownership differs.
+            with torch.enable_grad():
+                live = model.encoder(scene.evidence, scaler, encoder_state_id='fitting_current_state')
+                x = model.features(live)
+            detached = {f.name: getattr(live, f.name).detach()
+                        for f in fields(live) if isinstance(getattr(live, f.name), Tensor)}
+            context = replace(live, **detached)
+            if j < k:
+                if x.grad_fn is None or not x.requires_grad:
+                    raise ValueError('retained encoder feature requires a live differentiable root')
+                roots[j] = x
+                work['retained_encoder_graphs_created'] += 1
+                work['retained_encoder_root_values'] += x.numel()
+                work['retained_encoder_graph_peak_scenes'] = max(work['retained_encoder_graph_peak_scenes'], j+1)
+            x = x.detach()
+            total_bytes += _tensor_bytes(context)+_tensor_bytes(x)
+            if total_bytes > schedule.max_feature_cache_bytes:
+                raise ValueError('low-dimensional complete-scene feature cache exceeds declared cap')
+            contexts.append(context)
+            inputs.append(x)
+            work['feature_refresh_scene_returns'] += 1
+            work['feature_cache_values_generated'] += x.numel()
+            del live, detached
+            _clock(expired)
         with torch.enable_grad():
-            live = model.encoder(scene.evidence, scaler, encoder_state_id='fitting_current_state')
-            x = model.features(live)
-        detached = {f.name: getattr(live, f.name).detach()
-                    for f in fields(live) if isinstance(getattr(live, f.name), Tensor)}
-        context = replace(live, **detached)
-        x = x.detach()
-        # Logical tensor-value bytes are a conservative count when views alias.
-        total_bytes += _tensor_bytes(context)+_tensor_bytes(x)
-        if total_bytes > schedule.max_feature_cache_bytes:
-            raise ValueError('low-dimensional complete-scene feature cache exceeds declared cap')
-        contexts.append(context)
-        inputs.append(x)
-        work['feature_refresh_scene_returns'] += 1
-        work['feature_cache_values_generated'] += x.numel()
-        del live, detached
-        _clock(expired)
+            if k and _graph_identity(model, scenes, scaler, work) != identity:
+                raise ValueError('retained encoder refresh changed semantic state or RNG')
+    except BaseException:
+        work['retained_encoder_graphs_invalidated'] += sum(r is not None for r in roots)
+        roots.clear()
+        x = live = context = detached = None
+        raise
     if model.parameter_versions() != start_versions:
+        roots.clear()
         raise ValueError('parameters changed while full fitting contexts were encoded')
     work['feature_cache_peak_logical_bytes'] = max(work['feature_cache_peak_logical_bytes'], total_bytes)
     return FunctionFeatureCache(tuple(contexts), tuple(inputs),
-        tuple(s.evidence.identity.scene_id for s in scenes), id(model), start_versions, total_bytes)
+        tuple(s.evidence.identity.scene_id for s in scenes), id(model), start_versions, total_bytes,
+        AcceptedEncoderGraphs(roots, identity, _cached_ownership(contexts, inputs),
+            tuple(_tensor_ownership(r) if r is not None else None for r in roots)) if k else None)
 
 
-def _validate_cache(model, scenes, cache):
+def _validate_cache(model, scenes, cache, scaler=None, work=None):
     if (cache.model_instance != id(model) or cache.parameter_versions != model.parameter_versions()
             or cache.scene_ids != tuple(s.evidence.identity.scene_id for s in scenes)):
         raise ValueError('full-context function inputs are stale or have different fitting membership')
+    graphs = cache.encoder_graphs
+    if graphs is not None:
+        if graphs.status != 'LIVE':
+            raise ValueError('retained encoder graph is consumed, invalid or already in use')
+        with torch.enable_grad():
+            if (scaler is None or graphs.identity != _graph_identity(model, scenes, scaler, work) or
+                    graphs.feature_ownership != _cached_ownership(cache.contexts, cache.features)):
+                raise ValueError('retained encoder graph semantic state, input ownership or RNG changed')
 
 
 def _anchor_rows(cache, refs):
@@ -476,10 +610,20 @@ def _diagnostics(total, native, bound, regularizer, penalty, schedule):
             'parameter_penalty': penalty}
 
 
-def _evaluate_no_grad(model, scenes, refs, scaler, groups, schedule, work, expired=None):
+def _evaluate_no_grad(model, scenes, refs, scaler, groups, schedule, work, expired=None, *, retain_encoder_graphs=False):
     work['objective_evaluations_attempted'] += 1
     with torch.no_grad():
-        cache = _feature_cache(model, scenes, scaler, schedule, work, expired)
+        cache = _feature_cache(model, scenes, scaler, schedule, work, expired,
+                               retain_encoder_graphs=retain_encoder_graphs)
+        try:
+            return _evaluate_cached(model, scenes, refs, scaler, groups, schedule, work, expired, cache)
+        except BaseException:
+            cache.invalidate_graphs(work, 'postobjective_failed')
+            raise
+
+
+def _evaluate_cached(model, scenes, refs, scaler, groups, schedule, work, expired, cache):
+    with torch.no_grad():
         anchors = _cached_anchors(model, cache, refs)
         basis = model.prepare_basis(anchors)
         total, native, bound = 0., 0., 0.
@@ -510,7 +654,21 @@ def _stream_gradient(model, scenes, refs, scaler, groups, schedule, work, expire
     encoder adjoint per scene. This is not a stop-gradient estimator.
     """
     cache = feature_cache if feature_cache is not None else _feature_cache(model, scenes, scaler, schedule, work, expired)
-    _validate_cache(model, scenes, cache)
+    completed = False
+    try:
+        _validate_cache(model, scenes, cache, scaler, work)
+        if cache.encoder_graphs is not None:
+            cache.encoder_graphs.status = 'IN_USE'
+        result = _stream_gradient_cached(model, scenes, refs, scaler, groups, schedule, work, expired, cache)
+        completed = True
+        return result
+    finally:
+        cache.invalidate_graphs(work, 'gradient_finished' if completed else 'gradient_failed')
+        if completed and cache.encoder_graphs is not None:
+            cache.encoder_graphs.status = 'CONSUMED'
+
+
+def _stream_gradient_cached(model, scenes, refs, scaler, groups, schedule, work, expired, cache):
     x_leaves = [x.detach().requires_grad_(True) for x in cache.features]
     anchors = _cached_anchors(model, cache, refs).detach().requires_grad_(True)
     total, native, bound = 0., 0., 0.
@@ -544,20 +702,42 @@ def _stream_gradient(model, scenes, refs, scaler, groups, schedule, work, expire
         if expired():
             raise TimeoutError('deadline reached before anchor-context adjoint replay')
         work['encoder_adjoint_scene_attempts'] += 1
-        context = model.encoder(scene.evidence, scaler, encoder_state_id='fitting_same_state_full_feature_replay')
-        replay = model.features(context)
-        difference = (replay.detach()-cache.features[j]).abs()
-        work['replay_values_compared'] += difference.numel()
-        work['max_replay_absolute_error'] = max(work['max_replay_absolute_error'], float(difference.max()))
-        relative = difference/cache.features[j].abs().clamp_min(1.)
-        work['max_replay_unit_relative_error'] = max(work['max_replay_unit_relative_error'], float(relative.max()))
-        if not torch.allclose(replay.detach(), cache.features[j],
-                              rtol=schedule.anchor_replay_rtol, atol=schedule.anchor_replay_atol):
-            work['replay_checks_failed'] += 1
-            raise FunctionNumericalFailure('complete feature replay differs at unchanged model state')
-        (replay*covectors[j]).sum().backward()
-        work['encoder_adjoint_scene_returns'] += 1
-        del replay, context
+        graphs = cache.encoder_graphs
+        if graphs is not None and (graphs.identity != _graph_identity(model, scenes, scaler, work) or
+                graphs.feature_ownership != _cached_ownership(cache.contexts, cache.features)):
+            raise ValueError('retained encoder graph semantic state changed before consumption')
+        retained = graphs is not None and graphs.roots[j] is not None
+        if graphs is not None and graphs.root_ownership[j] is not None and not retained:
+            raise ValueError('retained canonical scene root was removed before its consumption')
+        if retained:
+            # Complete direct+anchor covectors are final before any root is used.
+            if _tensor_ownership(graphs.roots[j]) != graphs.root_ownership[j]:
+                raise ValueError('retained canonical scene root ownership changed')
+            replay = graphs.roots[j]
+            graphs.roots[j] = None
+            graphs.consumed_scenes.append(j)
+            work['retained_encoder_graphs_consumed'] += 1
+        else:
+            context = model.encoder(scene.evidence, scaler, encoder_state_id='fitting_same_state_full_feature_replay')
+            replay = model.features(context)
+            work['encoder_replay_scene_forwards'] += 1
+            del context
+        try:
+            difference = (replay.detach()-cache.features[j]).abs()
+            work['replay_values_compared'] += difference.numel()
+            work['max_replay_absolute_error'] = max(work['max_replay_absolute_error'], float(difference.max()))
+            relative = difference/cache.features[j].abs().clamp_min(1.)
+            work['max_replay_unit_relative_error'] = max(work['max_replay_unit_relative_error'], float(relative.max()))
+            if not torch.allclose(replay.detach(), cache.features[j],
+                                  rtol=schedule.anchor_replay_rtol, atol=schedule.anchor_replay_atol):
+                work['replay_checks_failed'] += 1
+                raise FunctionNumericalFailure('complete feature replay differs at unchanged model state')
+            (replay*covectors[j]).sum().backward()
+            work['encoder_adjoint_scene_returns'] += 1
+            if retained:
+                work['retained_encoder_graph_consumption_returns'] += 1
+        finally:
+            replay = None
     regularizer, regularizer_info, penalty = _regularizer(model, schedule)
     if not _finite(regularizer):
         raise FunctionNumericalFailure('nonfinite global regularizer')
@@ -860,6 +1040,11 @@ def fit_function(model: SharedFunctionModel, scenes: Sequence[FunctionTrainingSc
     work = {key: 0 for key in ('anchor_random_permutation_values', 'feature_refresh_scene_attempts',
         'feature_refresh_scene_returns', 'feature_cache_values_generated', 'feature_cache_peak_logical_bytes',
         'feature_cache_peak_retained_bound_bytes',
+        'retained_encoder_graphs_created', 'retained_encoder_root_values',
+        'retained_encoder_graph_peak_scenes',
+        'retained_encoder_guard_checks', 'retained_encoder_guard_rng_state_bytes',
+        'retained_encoder_graphs_consumed', 'retained_encoder_graph_consumption_returns',
+        'retained_encoder_graphs_invalidated', 'encoder_replay_scene_forwards',
         'encoder_adjoint_scene_attempts', 'encoder_adjoint_scene_returns', 'anchor_covectors_scattered',
         'replay_values_compared', 'replay_checks_failed', 'max_replay_absolute_error', 'max_replay_unit_relative_error',
         'objective_scene_attempts', 'objective_scene_returns', 'objective_evaluations_attempted',
@@ -894,6 +1079,7 @@ def fit_function(model: SharedFunctionModel, scenes: Sequence[FunctionTrainingSc
                         'lr': group['lr'], 'parameters': sum(p.numel() for p in group['params'])}
                        for group in parameter_groups]
     history, phase, step = [], 'initial_objective', -1
+    accepted_cache = after_cache = None
 
     def expired():
         return schedule.max_seconds is not None and time.monotonic()-start >= schedule.max_seconds
@@ -925,6 +1111,8 @@ def fit_function(model: SharedFunctionModel, scenes: Sequence[FunctionTrainingSc
         work['feature_cache_peak_retained_bound_bytes'] = accepted_cache.logical_bytes
         del initial_candidate, initial_cache, initial_anchors
     except (RuntimeError, ValueError, FloatingPointError, TimeoutError, MemoryError) as exc:
+        if accepted_cache is not None:
+            accepted_cache.invalidate_graphs(work, 'initial_state_failed')
         raise FunctionInitialStateFailure('no accepted initial function state: '+str(exc),
             {'phase': phase, 'work': copy.deepcopy(work), 'nested_work': private.work_snapshot(),
              'elapsed_seconds': time.monotonic()-start, 'source_identity': source_identity}) from exc
@@ -951,12 +1139,15 @@ def fit_function(model: SharedFunctionModel, scenes: Sequence[FunctionTrainingSc
             if expired():
                 raise TimeoutError('finite deadline exceeded before optimizer return')
             phase = 'optimizer'
+            # Every retained tape has been consumed/dropped before mutation.
+            accepted_cache.invalidate_graphs(work, 'before_optimizer_mutation')
             optimizer.step()
             work['steps_returned'] += 1
             if not _finite(private.state_dict()) or not _finite(optimizer.state_dict()):
                 raise FunctionNumericalFailure('nonfinite optimizer proposal')
             phase = 'candidate_objective'
-            after_anchors, after, after_cache = _evaluate_no_grad(private, scenes, refs, scaler, groups, schedule, work, expired)
+            after_anchors, after, after_cache = _evaluate_no_grad(private, scenes, refs, scaler, groups, schedule, work, expired,
+                retain_encoder_graphs=step+1 < schedule.steps)
             work['feature_cache_peak_retained_bound_bytes'] = max(work['feature_cache_peak_retained_bound_bytes'],
                                                                   accepted_cache.logical_bytes+after_cache.logical_bytes)
             if expired():
@@ -971,10 +1162,14 @@ def fit_function(model: SharedFunctionModel, scenes: Sequence[FunctionTrainingSc
             history.append(event)
             accepted = candidate
             accepted_cache = after_cache
+            after_cache = None
             work['steps_committed'] += 1
-            del candidate, after_cache, after_anchors
+            del candidate, after_anchors
     except (RuntimeError, ValueError, FloatingPointError, TimeoutError, MemoryError) as exc:
         failure = {'type': type(exc).__name__, 'message': str(exc), 'phase': phase, 'step': step}
+        for cache in (accepted_cache, after_cache):
+            if cache is not None:
+                cache.invalidate_graphs(work, 'before_rollback')
         try:
             work['restore_tensor_bytes'] += _tensor_bytes(accepted['model'])+_tensor_bytes(accepted['optimizer'])
             private.load_state_dict(accepted['model'])
@@ -985,6 +1180,10 @@ def fit_function(model: SharedFunctionModel, scenes: Sequence[FunctionTrainingSc
                  'nested_work': private.work_snapshot()}) from rollback
         status = 'deadline_last_finite_state' if isinstance(exc, TimeoutError) else 'numerical_failure_last_finite_state'
     finally:
+        for cache in (accepted_cache, after_cache):
+            if cache is not None:
+                cache.invalidate_graphs(work, 'fitting_exit')
+        accepted_cache = after_cache = None
         optimizer.zero_grad(set_to_none=True)
     receipt = {'status': status, 'failure': failure, 'history': history,
         'initial_objective': initial_diagnostics, 'terminal_accepted_objective': accepted['diagnostics'],
@@ -1002,7 +1201,11 @@ def fit_function(model: SharedFunctionModel, scenes: Sequence[FunctionTrainingSc
         'native_density_initialization': density_receipt, 'anchor_selection': selection,
         'anchor_refs': [list(x) for x in refs],
         'rng_streams': {'anchors': schedule.seed, 'initial_mean': schedule.seed+1},
-        'gradient_method': 'kernel_feature_leaf_gradients_plus_scattered_anchor_covectors_one_full_scene_replay',
+        'gradient_method': 'kernel_feature_leaf_gradients_plus_scattered_anchor_covectors_canonical_full_scene_adjoint',
+        'encoder_graph_reuse': {'max_retained_encoder_scenes': schedule.max_retained_encoder_scenes,
+            'selection': 'first_K_canonical_fitting_scenes_nonfinal_postobjective_only',
+            'initial_and_terminal_retention': False, 'live_graphs_serialized': False,
+            'memory_status': 'root_values_counted_graph_saved_tensor_peak_requires_resource_measurement'},
         'factorization_cost': 'streamed_gradient_refactors_R_M_by_M_blocks_per_scene; no_RM_by_RM_factor',
         'mean_equivalence': ('Gaussian_quadratic_equivalent_is_identity_not_independent_competitor'
                             if type(private) is SharedFunctionModel else

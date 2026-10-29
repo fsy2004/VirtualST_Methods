@@ -3,15 +3,15 @@
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
   "coordination_status": "V035_SOLE_ACTIVE_OWNER_AFTER_VERIFIED_ACTUAL_ID_FINAL_ACK",
   "central_hub": {
-    "thread_id": "01a1768c-c596-7430-bd7a-51d543082be3",
+    "thread_id": "01a186ed-417b-7921-89f7-9e0850b42dd7",
     "host": "local",
-    "title": "VirtualST 项目中枢 V035：分子形成与空间捕获范式",
-    "canonical_ownership": "SOLE_CANONICAL_SOURCE_TEST_INDEX_GIT_OWNER_V035_AFTER_D390_FINAL_ACK",
-    "latest_decision": "D396",
-    "status": "SOLE_ACTIVE_OWNER_FINAL_ACK_ACCEPTED",
-    "continuation_receipt": "manifests/continuation_20261026_hub_v034.json",
-    "predecessor_thread_id": "01a16e93-7136-7781-8c91-8f5efa69ca93",
-    "predecessor_canonical_writes": "PERMANENT_ALLSTOP"
+    "title": "VirtualST 项目中枢 V036：分子机制与学习范式分工推进",
+    "canonical_ownership": "SOLE_CANONICAL_SOURCE_TEST_INDEX_GIT_OWNER_V036_ON_D397_FINAL_ACK_DISPATCH",
+    "latest_decision": "D397",
+    "status": "FINAL_ACK_PREPARED_WAITING_DISPATCH",
+    "continuation_receipt": "manifests/continuation_20261029_hub_v035.json",
+    "predecessor_thread_id": "01a1768c-c596-7430-bd7a-51d543082be3",
+    "predecessor_canonical_writes": "PERMANENT_ALLSTOP_AFTER_FINAL_ACK_DISPATCH"
   },
   "method_worker": {
     "thread_id": "01a14d5b-d9f9-77d1-b009-1565ef7d96b0",
@@ -42,7 +42,7 @@
   "maintenance_job": null,
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/thread_registry.json",
   "model_policy": "knowledge/model_policy.json",
-  "latest_decision": "D396",
+  "latest_decision": "D397",
   "maintenance_completion": "archive/project_reset_20261024/cleanup_summary.json",
   "source_agents": "D392_NEW_SOURCES_FROZEN_UNEXECUTED_D394_ORIGINAL_METHOD_AND_PROJECT_LEARNING_ACTIVE",
   "sidebar": {
@@ -304,5 +304,19 @@
     ],
     "authority": "D396 failure audit static source inspection, pending root integration",
     "scientific_execution": "NONE"
+  },
+  "pending_successor": {
+    "thread_id": "01a186ed-417b-7921-89f7-9e0850b42dd7",
+    "host": "local",
+    "title": "VirtualST 项目中枢 V036：分子机制与学习范式分工推进",
+    "requested_model": "gpt-6.1-sol",
+    "effort": "high",
+    "status": "READ_ONLY_READY_VERIFIED_47_OF_47_FINAL_ACK_PREPARED",
+    "receipt": "manifests/continuation_20261029_hub_v035.json"
+  },
+  "predecessor_v035": {
+    "thread_id": "01a1768c-c596-7430-bd7a-51d543082be3",
+    "status": "PERMANENT_ALLSTOP_ON_FINAL_ACK_DISPATCH",
+    "canonical_checkpoint_commit": "025ada8e062b2f955b8ee3452e7ba46e86d9ea21"
   }
 }

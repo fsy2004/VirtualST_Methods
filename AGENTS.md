@@ -1,6 +1,6 @@
 # VirtualST operating rules
 
-Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. One PLAN and active implementation frontier. V035 root owns canonical/source/test/index/Git after received D390 actual-ID FINAL_ACK and matched final9pins; V034/V033 predecessors are permanent ALLSTOP. Chinese conversation, English files. Current PLAN/STATE/project.json govern; archived queues do not execute.
+Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. One PLAN and active implementation frontier. V036 root owns canonical/source/test/index/Git on D397 actual-ID FINAL_ACK dispatch after47/47 READY verification; V035/V034/V033 predecessors are permanent ALLSTOP after their transfers. Chinese conversation, English files. Current PLAN/STATE/project.json govern; archived queues do not execute.
 
 ## Science
 

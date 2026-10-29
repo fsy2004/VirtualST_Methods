@@ -1,0 +1,903 @@
+{
+  "schema": "virtualst.private_sync.receipt.v2",
+  "decision": "D396",
+  "branch": "main",
+  "local_commit": "025ada8e062b2f955b8ee3452e7ba46e86d9ea21",
+  "expected_remote_parent": "eb41d58cc95b9bfaacb92cb281c2dfa517abf600",
+  "pin_commit": "025ada8e062b2f955b8ee3452e7ba46e86d9ea21",
+  "scientific_execution": "NONE",
+  "new_scientific_source_status": "UNEXECUTED",
+  "local_tracking_ref_updated": false,
+  "index_or_commit_writes": false,
+  "credentials_or_private_author_identity_logged": false,
+  "strategy": "Exact Git objects; GraphQL updateRefs beforeOid CAS; force=false",
+  "limits": {
+    "changed_paths": 100,
+    "individual_blob_bytes": 1048576,
+    "total_blob_bytes": 8388608,
+    "api_attempts": 2,
+    "api_timeout_seconds": 40,
+    "deadline_seconds": 900,
+    "workers": 4,
+    "progress_rows": 400
+  },
+  "ref_update_attempted": true,
+  "initial_tracked_dirty_sha256": {
+    "coordination/research_hub_20261016/reanchor_cycle.json": "f255dfbf6e6c76dbcab6f23015259c09ddd1e8947007532ab904677b48a12dda",
+    "coordination/research_hub_20261016/thread_registry.json": "4f777692534e83f6331103c9485a40c842552c8e751baee4344badae3ee43a74",
+    "manifests/continuation_20261029_hub_v035.json": "d7dc970b4aaa96dcae2fed03ccbd425f281e340ef8c6eb224adaa8a045b45886"
+  },
+  "initial_untracked_paths": [],
+  "expected_local_tree": "c0c23b09946cae0f1b5776c6df5a579031cd5056",
+  "expected_parent_tree": "5a314e1430a447222a4378c95cb0599fb032abc7",
+  "original_author_timezone": "+08:00",
+  "original_committer_timezone": "+08:00",
+  "local_message_sha256": "5ffe257bc73b7c7549fda6a36c5c155f6185bd8806b7c1362f6b964f1b28c64b",
+  "changed_paths": 68,
+  "unique_upload_bytes": 2346957,
+  "checkpoint_pins": 47,
+  "checkpoint_pins_in_changes": 42,
+  "checkpoint_pin_scientific_execution_implied": false,
+  "private": true,
+  "authenticated_owner_verified": true,
+  "initial_remote_head": "eb41d58cc95b9bfaacb92cb281c2dfa517abf600",
+  "uploaded_blob_sha_matches": 68,
+  "created_remote_tree": "c0c23b09946cae0f1b5776c6df5a579031cd5056",
+  "created_remote_commit": "025ada8e062b2f955b8ee3452e7ba46e86d9ea21",
+  "remote_created_commit_tree": "c0c23b09946cae0f1b5776c6df5a579031cd5056",
+  "remote_head_immediately_before_update": "eb41d58cc95b9bfaacb92cb281c2dfa517abf600",
+  "ref_update_strategy": "GraphQL updateRefs beforeOid lease; force=false",
+  "status": "COMPLETE_VERIFIED",
+  "remote_head": "025ada8e062b2f955b8ee3452e7ba46e86d9ea21",
+  "remote_commit_tree": "c0c23b09946cae0f1b5776c6df5a579031cd5056",
+  "recovered_unique_blob_matches": 73,
+  "recovered_blob_results": [
+    {
+      "path": ".gitattributes",
+      "blob": "c60c58def29729c745317b7f4a0f8e053de542a1",
+      "bytes": 45644,
+      "sha256": "d7961e10363c603b4741170c163f845d5f510001ef9104fb1f8382e7c95b94e8",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "AGENTS.md",
+      "blob": "5def38a1b4434e8c0b96753de20948c7bada07e5",
+      "bytes": 5192,
+      "sha256": "64c657ecedacf536eefec12eb8dee19f7ed7f85b5b698b0831c4b5ddcd80eeb4",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "DECISIONS.md",
+      "blob": "2a2000c69a307157abb876227b1d371b6005f86c",
+      "bytes": 58161,
+      "sha256": "6f23cb34b5933f5274e3381abef31a8787c3ad58b555cc254cd76f8ed91d9e28",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "blob": "309f412d2f3f5f1bb9df1132d0bfb0df4216bbb4",
+      "bytes": 8245,
+      "sha256": "bf19273a46165829bc90f7aa434fd4451f5deefc3cfd29d2c288089264666261",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "PLAN.md",
+      "blob": "2e2a677381e2b646998004a3a19f5a769e372493",
+      "bytes": 9653,
+      "sha256": "1b41b5be500709148e07c0fe0ce59f4d341a8b5f36a1614c187e4c8d9a7fac50",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "PROJECT_MAP.md",
+      "blob": "5713802bf6bf88de2bda7cabbdd16ced48c045cf",
+      "bytes": 4775,
+      "sha256": "4fdde199af3ce6312b473e70a3e2f37d19c877a3fdcb4622d89e221eb64759ee",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "README.md",
+      "blob": "0f454e1703719f172888e6754ede49a83a7a74fd",
+      "bytes": 3186,
+      "sha256": "3edf03dcd6b8e72c27110bbcd7f809f0ab84e6060af08bb56a902d3ddad12120",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "STATE.md",
+      "blob": "205c528c2662122ea9f65e859fd9261fca1c6765",
+      "bytes": 4250,
+      "sha256": "35f2dcfbffeeb01d8b34c56280ea4c02a6e78d93d180ab0a94d3fab273bf6c6b",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "coordination/research_hub_20261016/WORK_PACKAGES_D396.md",
+      "blob": "b78cda94aeee70c590fc94380523931e6ef7b139",
+      "bytes": 5979,
+      "sha256": "5288954a06891be11b121a1668d2658fc7bc34203ed2c265419c089db4c5c41c",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "coordination/research_hub_20261016/reanchor_cycle.json",
+      "blob": "67265a063647fae3b02a52af2cb4cea01b9d0bd1",
+      "bytes": 1918,
+      "sha256": "a3c74075d09a9a38f64bf9969e9c2bff4ad7c943bd612197c9af9c42935e7e25",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "blob": "9ede31d543d2c1d2c60de6fedb7e8777b4861d78",
+      "bytes": 14008,
+      "sha256": "ff2b37a4190e657ef716359b9887b83b3890cc0ebbdf61ff0b6c79727ce3c91a",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "docs/agents/continuation.md",
+      "blob": "8a9a97d47414c53a5e50659bd3144e97d26b5787",
+      "bytes": 2175,
+      "sha256": "244f759d9e618436acd52dbf3c1ae29ed2e7e64791eecf08e3440d30e4f9670f",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "knowledge/decision_index.jsonl",
+      "blob": "9cd36953cf97d5e29d6224e2e978dcce819c54bc",
+      "bytes": 161125,
+      "sha256": "e9bd75c5091c1982aa665a37444ff587b1377f8bf25123d471a2249ffd584d24",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "knowledge/methods/molecular_grounded_virtualst/EVOLUTION.md",
+      "blob": "dd5370858eb92697d9096e6268bdc20694cc57e8",
+      "bytes": 21740,
+      "sha256": "ad3eec9ceb8291a325ff8b992867a4ed48b8445f1afb8cd512b0424678924ec7",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "knowledge/methods/molecular_grounded_virtualst/LEARNING_SYNTHESIS.md",
+      "blob": "0e6533b184a82aa1700d4015de25e2ec70012fa9",
+      "bytes": 62636,
+      "sha256": "f18ca03a704b533e15bed41d5680d9dbcfb01f3eed6d3442a12607208a3a08ea",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "knowledge/methods/native_image_learning/methods.json",
+      "blob": "104ebc3773271874774de8ba4ead6aa18f560fe0",
+      "bytes": 5189,
+      "sha256": "9002ef79f8a2fdb407feaa82e9416737b148af86ada9387750e74f503bba0a9f",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "knowledge/model_policy.json",
+      "blob": "b747810dc03b7f04eade8e3efdb4a07861fb4fa4",
+      "bytes": 1375,
+      "sha256": "e3bb2e749eee11e7ca11cba3bbe63e52a2787b2d038ba0dc5e54a3a649f570d6",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "knowledge/project.json",
+      "blob": "d6ddc16fb1b15a3583b7eac5debb32474a90385d",
+      "bytes": 7889,
+      "sha256": "622cfd678c6e9a7db1e77709c7228622074b4b0dc4fe94127c43e0db1f75e767",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "knowledge/project_components.json",
+      "blob": "36f1fa0b4583bc6e2024c9f8c46d24970fbca44c",
+      "bytes": 103078,
+      "sha256": "d78a2f23adb9fa149c2429701c0a2db120a292671267580ec5711a46af0d7004",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "knowledge/reading_index.jsonl",
+      "blob": "ee35a97da6336bcead240a394d623d80e1df9e53",
+      "bytes": 646160,
+      "sha256": "137606c16b3eb724c68dd23b79523da127e09632c902918e6fc8bcafa25d4c52",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "manifests/continuation_20261029_hub_v035.json",
+      "blob": "8c9e043c478bef7b14ac803203aa24486d213300",
+      "bytes": 1068,
+      "sha256": "7e187e6f557e7ff650877f8f7a7af7874979724dd6b519a0cf228a5988c1d098",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "protocols/RESEARCH_PRINCIPLES_20261014.md",
+      "blob": "fb0d08136d91fde856e644675377af88ccfe18a0",
+      "bytes": 15493,
+      "sha256": "e21996c13d06cbfcf8dd98b1c03dfde9fef22d2583dd6c3ed876c679de9fa1e2",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "src/virtualst/formation_capture/cooperative.py",
+      "blob": "843b20b3bcaff33a6e15c8e47f4b8efb962d00e1",
+      "bytes": 9963,
+      "sha256": "084f84e83b70119bd47c0586109f12c540fb0dd15dba8c0925adbd4ea1bbe3a5",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "src/virtualst/formation_capture/count_law.py",
+      "blob": "03e2b43f11375d6ef092e2fa7e788cafd3d5781d",
+      "bytes": 14070,
+      "sha256": "228214461c34a2ccf96674e80369a011b3d99a6be4e3834767b64790e20a61da",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "src/virtualst/formation_capture/evidence.py",
+      "blob": "8489b25969326e2a9564f7c83bd781ad44bb3d57",
+      "bytes": 2967,
+      "sha256": "a048e2c57cf3529a4a071948158af03313f92db6bd9659f81579d7a1de626730",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "src/virtualst/formation_capture/evolved.py",
+      "blob": "3b4554df28d02ecdaff1d49aec201b1876d0a1a6",
+      "bytes": 28617,
+      "sha256": "da7e23a28da0782cb0018e0d92a837e2fa8da9d8dbfd540883ac34a896d4acaa",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "src/virtualst/formation_capture/hierarchy.py",
+      "blob": "18823fe84dcdda90217cf1b712083abba1b9b8f3",
+      "bytes": 22985,
+      "sha256": "7515a3a7931d4f76396fff53d253765900e48e8cb4c06c7b0f3b5a56457c0033",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/__init__.py",
+      "blob": "de8f28ac8e6020a194b6eb1632ca193190de3a90",
+      "bytes": 1566,
+      "sha256": "1f013732632679f4adaba03ffb723f7e75cc3bfcba2be60cd2350190365366d3",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/cache_io.py",
+      "blob": "28ed43cbd8ce0d38b0dba39adf7ac2fe49e0dbd9",
+      "bytes": 35881,
+      "sha256": "843e20494539d08eced19591466e43ac0d307c30a4c5dbbf7d04155608af494a",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/encoder.py",
+      "blob": "832031302e53879df51732d9a86b819601d8bcef",
+      "bytes": 41374,
+      "sha256": "9d8d7d0c06baab2f852ed7d1cfa3d39fa07efc19fa7a4a0d62ee6e0dd9b2ec5e",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/evidence.py",
+      "blob": "967a75a7cd2c3ba0739d639c18aa9f77070fe212",
+      "bytes": 32803,
+      "sha256": "d420ff945a4c42dd680286cc60e6c069943d2951aca650d3e455bfc250efc37a",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/function_fit.py",
+      "blob": "5cf99573d48d7f86f8b2de59469aa990ed2b6b66",
+      "bytes": 59076,
+      "sha256": "5db0ff6c3cf1ed005a6116ebc1b178023e54a6fc80ee7dffd7cb8843547fa6fd",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/native_fit.py",
+      "blob": "5088b9b12ae131c024492b1257b00328307a70cc",
+      "bytes": 38640,
+      "sha256": "d026e313db99174ba0cf93236496af5f64055409fbab65f2b398ec510c3fd421",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/observation.py",
+      "blob": "51e192c239f10bece92b1487c7ec3f9afceac92e",
+      "bytes": 1841,
+      "sha256": "520a4a898f94d85f276d716f7ff6c5fdcf6e5b0f6ae0be64c177b22259669145",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/pretrained_tail.py",
+      "blob": "6a70d2c3ca7cbdc25cf55f82be873f9d6668b1aa",
+      "bytes": 9871,
+      "sha256": "b6a38b6206f8c0fd334a1b70e724435eb155a6bf17f7433b5de739566bd78b8a",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/profile_fit.py",
+      "blob": "9c89c959c277f0d1ef6c2902c137cf30c2cc5695",
+      "bytes": 32828,
+      "sha256": "fb72b0836a21a9828b98c787178667109482c8ea08eba001cb3af17f3c6aae8a",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/quadratic_function.py",
+      "blob": "515578ca1758bbd79aa432308f862180fd269cfc",
+      "bytes": 7426,
+      "sha256": "b3fee092f56a651533b3b19bbb6ec3cbaf5cde836a75d6dd9b3aaf1077dd73ad",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/shared_function.py",
+      "blob": "1cf52a78503d8a3e3f123627fbdc689736dcaa19",
+      "bytes": 26470,
+      "sha256": "8d95c7db2cb4f86ab24281f81ab8ce8e321f02780c8633f174857dc30ecf620a",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/total_shape.py",
+      "blob": "cec5e8d0a74f1e5b35483f2582805af376cb3aa4",
+      "bytes": 16746,
+      "sha256": "c8fe93621c6c063bfe0d4a26893b80058e7e397b08f8593d9b2eb16ffdd2ae3c",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/d396_project_reorganization/PLAN18.5_before_D396.md",
+      "blob": "2da44cdedc9ca71b3015a6b54ad2f83c073bb9f7",
+      "bytes": 8101,
+      "sha256": "fbd86ae0768912522743b09049e7c12bddabbb3f9c0908f264cd3a56eb6b36c8",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/d396_project_reorganization/ai_math_workflow.jsonl",
+      "blob": "c818eecc7f5046ef2d49eca052b9691a42b111e6",
+      "bytes": 13359,
+      "sha256": "231fc79678d16b6dc5122afcceead216fb69385fdc51f55efbc363360b43d558",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/d396_project_reorganization/ai_math_workflow.md",
+      "blob": "90b3604915efa30e2f7aeccfdf1196ff62b78c38",
+      "bytes": 21846,
+      "sha256": "3ec0bcbfecb37a63efb4fa3eca1dba189bfc0b3868582eb5ee30349de6e530ca",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/d396_project_reorganization/failure_plan_audit.json",
+      "blob": "c066b332226159a866d903c6e1c06e204b3f3d79",
+      "bytes": 171147,
+      "sha256": "e88fc8e59f9529d46f5f6b42a3c0605fa659cfe822644899fe73dc1af28b8862",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/d396_project_reorganization/failure_plan_audit.md",
+      "blob": "0aa63a48f3955c95cc625ecc93c3b08d0e55bbe1",
+      "bytes": 18145,
+      "sha256": "7f3668e73ac9c88fe6e5d603c893837e2467368c102d4a85476968fe67b8329b",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/d396_project_reorganization/molecular_discovery.json",
+      "blob": "296de8136934974bea637e73c134ef606b4b1a3c",
+      "bytes": 570,
+      "sha256": "3bc8997a82a00ea06909e1c5c052151dd2c8a0e371798dea135144578e8b3066",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/d396_project_reorganization/molecular_discovery.md",
+      "blob": "f7cd84f6ccb6daef2d1edda7a658c063a63400d9",
+      "bytes": 10950,
+      "sha256": "1b8cccd177147c551b34685052889af9d27c8342acd6a9c2cc1ad0459312d628",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/hub035_compaction_checkpoint.json",
+      "blob": "17610917678c4f8f8289e79b12906535ad408321",
+      "bytes": 11379,
+      "sha256": "373df54348979806ac365cec1e92377304f3e7786f76a9af0d0f385f5f8344a7",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/check_common_information.py",
+      "blob": "a2b0230b289907d13fb65d1ec155b5721e0cc01b",
+      "bytes": 5619,
+      "sha256": "7e0589c09545cec389789facc1702de784b3a975a6a8d6c770aa8c502716f34b",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/check_cooperative.py",
+      "blob": "0c2ddf74eca1c67892624309ca4450355ff26240",
+      "bytes": 4121,
+      "sha256": "4610143db1afc0178861e6e235ae751dd801dac20a199ddbdef64ee1f600e07a",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/check_evolved.py",
+      "blob": "1b7539277b553e1ede2b5ae0444287be6f977f8b",
+      "bytes": 10197,
+      "sha256": "1bbf7734b87dc7418c2d58c689cbebb0979497a40567f38afc251a6df9cb9b04",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/check_hierarchy.py",
+      "blob": "23d0c299e5afd0747f243bc53a55b7cc08ff98a7",
+      "bytes": 4456,
+      "sha256": "e7185633a61e0188395996d0233add96c53a1f28aed0b29036d23d3fce367e84",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/check_native_pipeline.py",
+      "blob": "ce64150050178a5c966d63f56d6b0bc85bafddc2",
+      "bytes": 7956,
+      "sha256": "eb87438e8ca25fe93a4ea0d924a6fc4d4a56cd92d1f26cfa039c367cbd139d09",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/check_shared_function.py",
+      "blob": "96abda2074f8e98a4e5b4bc34be077695a6c3a8b",
+      "bytes": 18783,
+      "sha256": "a86b950eb5f6a5890673dfbcfc2276b9025169b1dbf43c92560abb58ff216767",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/check_total_shape.py",
+      "blob": "2ebe21ee66237f09c5f35f32cc03e870f2faaeb8",
+      "bytes": 6535,
+      "sha256": "cc60af23a923b689cacbf6553c6b005f074209877a0702de5766bd41a7f7b471",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/d394_factual_audit.json",
+      "blob": "b05aca6a718ae3b21e34fc0b0f6bb136f5ef28fa",
+      "bytes": 14612,
+      "sha256": "14744d2e61b0c067fb444086acf0851e7a21b96274fc650844ade153ca4e46ed",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/existing_image_information.json",
+      "blob": "88a151915cefe707fe5eedc47c6002cc4a20e80e",
+      "bytes": 19024,
+      "sha256": "ff25e619e8622d3c5a9a1f8ebf12dc278b95990d5c2dddc49c223747b9a05fb4",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/failure_lessons.jsonl",
+      "blob": "32d3a37ad9d2e88fc0b7faa1895b15a631c78aed",
+      "bytes": 15925,
+      "sha256": "84ae7c7645fefa0be7a76e9d8127fa91659bbd32dd839631e1f9414e1e2abb60",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/failure_lessons.md",
+      "blob": "33af5fab73f7025f28dd69adb6c2b779220358b8",
+      "bytes": 64074,
+      "sha256": "3c8ddd33730dfcf49012a453edde4ae06a91947ea13ce8dba2c96e59ffeebd1b",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/learning.md",
+      "blob": "de4cb303d08b3e3aaa5e0b121c80a7bc5e7eb0b4",
+      "bytes": 41620,
+      "sha256": "18152a5ad8b1c17ec5ab4282fd88b7699be96db81b7f0e8fbf0d953983352051",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/literature_transfer.jsonl",
+      "blob": "627220d631409cfb5e7889b5d1d48f9b48c28ad3",
+      "bytes": 21225,
+      "sha256": "4cf37d81705b24ec234aad67975bf97cb3feb059757e753a7f4b1a8b3c0ead29",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/literature_transfer.md",
+      "blob": "fc8e35c34518f21fec1a1efec52e086c21980f2c",
+      "bytes": 42865,
+      "sha256": "b93409a6bcc44e181a980ab383ff7449279b5d008fad4a409d35483737778be0",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/literature_vst.jsonl",
+      "blob": "7135d2f184506a650e4b4a40578d017ec772a07a",
+      "bytes": 18427,
+      "sha256": "6bb15c0d266c5cda38e849a5594d77e587689e5271c35c714a95719f2703c65e",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/literature_vst.md",
+      "blob": "d6cd700e07442d9d1c792309d1524dc24ca3e89f",
+      "bytes": 85129,
+      "sha256": "e885601a7c7e97212b0de3cae16766f12716a6acf5d5ec988348054636936380",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/molecular.md",
+      "blob": "d855ee68d8e3e042333d3bbda807585d4341a3a6",
+      "bytes": 26686,
+      "sha256": "cc675ce0a873f354b0469c27c40f2ff08df1eb004106e18409b4ac7b70471e4d",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/morphology.md",
+      "blob": "53cab0da3bb62c2ea181ec099ab4826839c1add9",
+      "bytes": 32022,
+      "sha256": "51b6b3e5182a4c9d124b4b707ea42dd790f1b9514850d3165286df185c8467f7",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/prefix_spatial_bridge.md",
+      "blob": "f9366fe5ad244ca2f2e53568d63d70778416aae5",
+      "bytes": 30440,
+      "sha256": "4e87d6abeee996f51cf4023f33272a19e6bdaebffbf325361ba0a630c5da5362",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/prospective_native_comparison.json",
+      "blob": "9c5c228d919775f79f59a6f52ac4adce5165b60f",
+      "bytes": 10652,
+      "sha256": "7ec2ddba08b015ed3c77b968accdd5ab0101622523fa4f01d48c36b2037b3c6b",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/prospective_native_comparison.md",
+      "blob": "82a566af8a5143d5bb99ab48b24dd57cb199b7ca",
+      "bytes": 39029,
+      "sha256": "4de0fe26698cbb1d5ee3d4483670cf9fa4af43f067856e72caa6a6549d92a0aa",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "blob": "f02ec4871119320eb4518759223d012cbd9ee531",
+      "bytes": 32877,
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "src/virtualst/formation_capture/__init__.py",
+      "blob": "b24157f59810a97100923dca32511bbe1ecf5720",
+      "bytes": 209,
+      "sha256": "ac39e85a7ac7fca221c8a54fecffbb5b9a53b1024390ea89a58d345bbbcb46db",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "src/virtualst/formation_capture/core.py",
+      "blob": "26886d190a1292b7a039b69415e1942f4465c2ac",
+      "bytes": 14535,
+      "sha256": "1698de371e0a12ef29178eca578a4bac8f09e03c7fd08eed05c637d02fd3453d",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "src/virtualst/formation_capture/inputs.py",
+      "blob": "7783ea54821ab89e72108a8e1c71f32c34b3b4a2",
+      "bytes": 21081,
+      "sha256": "de9e9f0d1daa86e931cfe41b4e4298d3e7a806b1ee08105d17a81c60cd0d4767",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    },
+    {
+      "path": "src/virtualst/formation_capture/learner.py",
+      "blob": "62fecdea30760ec911e677a3c5e6973d87c191f4",
+      "bytes": 29219,
+      "sha256": "cb0c67be1d4b88e394b4f65cca176d3440176d3fa75b36fd5234e1edc85c070d",
+      "status": "EXACT_RAW_BYTE_MATCH"
+    }
+  ],
+  "verified_checkpoint_pin_matches": 47,
+  "checkpoint_pin_results": [
+    {
+      "path": "AGENTS.md",
+      "blob": "5def38a1b4434e8c0b96753de20948c7bada07e5",
+      "sha256": "64c657ecedacf536eefec12eb8dee19f7ed7f85b5b698b0831c4b5ddcd80eeb4",
+      "bytes": 5192,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "PLAN.md",
+      "blob": "2e2a677381e2b646998004a3a19f5a769e372493",
+      "sha256": "1b41b5be500709148e07c0fe0ce59f4d341a8b5f36a1614c187e4c8d9a7fac50",
+      "bytes": 9653,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "STATE.md",
+      "blob": "205c528c2662122ea9f65e859fd9261fca1c6765",
+      "sha256": "35f2dcfbffeeb01d8b34c56280ea4c02a6e78d93d180ab0a94d3fab273bf6c6b",
+      "bytes": 4250,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "blob": "309f412d2f3f5f1bb9df1132d0bfb0df4216bbb4",
+      "sha256": "bf19273a46165829bc90f7aa434fd4451f5deefc3cfd29d2c288089264666261",
+      "bytes": 8245,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "blob": "f02ec4871119320eb4518759223d012cbd9ee531",
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "bytes": 32877,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "knowledge/model_policy.json",
+      "blob": "b747810dc03b7f04eade8e3efdb4a07861fb4fa4",
+      "sha256": "e3bb2e749eee11e7ca11cba3bbe63e52a2787b2d038ba0dc5e54a3a649f570d6",
+      "bytes": 1375,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "docs/agents/continuation.md",
+      "blob": "8a9a97d47414c53a5e50659bd3144e97d26b5787",
+      "sha256": "244f759d9e618436acd52dbf3c1ae29ed2e7e64791eecf08e3440d30e4f9670f",
+      "bytes": 2175,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "coordination/research_hub_20261016/WORK_PACKAGES_D396.md",
+      "blob": "b78cda94aeee70c590fc94380523931e6ef7b139",
+      "sha256": "5288954a06891be11b121a1668d2658fc7bc34203ed2c265419c089db4c5c41c",
+      "bytes": 5979,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "knowledge/methods/molecular_grounded_virtualst/EVOLUTION.md",
+      "blob": "dd5370858eb92697d9096e6268bdc20694cc57e8",
+      "sha256": "ad3eec9ceb8291a325ff8b992867a4ed48b8445f1afb8cd512b0424678924ec7",
+      "bytes": 21740,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "knowledge/methods/molecular_grounded_virtualst/LEARNING_SYNTHESIS.md",
+      "blob": "0e6533b184a82aa1700d4015de25e2ec70012fa9",
+      "sha256": "f18ca03a704b533e15bed41d5680d9dbcfb01f3eed6d3442a12607208a3a08ea",
+      "bytes": 62636,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "knowledge/methods/native_image_learning/methods.json",
+      "blob": "104ebc3773271874774de8ba4ead6aa18f560fe0",
+      "sha256": "9002ef79f8a2fdb407feaa82e9416737b148af86ada9387750e74f503bba0a9f",
+      "bytes": 5189,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "src/virtualst/formation_capture/__init__.py",
+      "blob": "b24157f59810a97100923dca32511bbe1ecf5720",
+      "sha256": "ac39e85a7ac7fca221c8a54fecffbb5b9a53b1024390ea89a58d345bbbcb46db",
+      "bytes": 209,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "src/virtualst/formation_capture/cooperative.py",
+      "blob": "843b20b3bcaff33a6e15c8e47f4b8efb962d00e1",
+      "sha256": "084f84e83b70119bd47c0586109f12c540fb0dd15dba8c0925adbd4ea1bbe3a5",
+      "bytes": 9963,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "src/virtualst/formation_capture/core.py",
+      "blob": "26886d190a1292b7a039b69415e1942f4465c2ac",
+      "sha256": "1698de371e0a12ef29178eca578a4bac8f09e03c7fd08eed05c637d02fd3453d",
+      "bytes": 14535,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "src/virtualst/formation_capture/count_law.py",
+      "blob": "03e2b43f11375d6ef092e2fa7e788cafd3d5781d",
+      "sha256": "228214461c34a2ccf96674e80369a011b3d99a6be4e3834767b64790e20a61da",
+      "bytes": 14070,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "src/virtualst/formation_capture/evidence.py",
+      "blob": "8489b25969326e2a9564f7c83bd781ad44bb3d57",
+      "sha256": "a048e2c57cf3529a4a071948158af03313f92db6bd9659f81579d7a1de626730",
+      "bytes": 2967,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "src/virtualst/formation_capture/evolved.py",
+      "blob": "3b4554df28d02ecdaff1d49aec201b1876d0a1a6",
+      "sha256": "da7e23a28da0782cb0018e0d92a837e2fa8da9d8dbfd540883ac34a896d4acaa",
+      "bytes": 28617,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "src/virtualst/formation_capture/hierarchy.py",
+      "blob": "18823fe84dcdda90217cf1b712083abba1b9b8f3",
+      "sha256": "7515a3a7931d4f76396fff53d253765900e48e8cb4c06c7b0f3b5a56457c0033",
+      "bytes": 22985,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "src/virtualst/formation_capture/inputs.py",
+      "blob": "7783ea54821ab89e72108a8e1c71f32c34b3b4a2",
+      "sha256": "de9e9f0d1daa86e931cfe41b4e4298d3e7a806b1ee08105d17a81c60cd0d4767",
+      "bytes": 21081,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "src/virtualst/formation_capture/learner.py",
+      "blob": "62fecdea30760ec911e677a3c5e6973d87c191f4",
+      "sha256": "cb0c67be1d4b88e394b4f65cca176d3440176d3fa75b36fd5234e1edc85c070d",
+      "bytes": 29219,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/__init__.py",
+      "blob": "de8f28ac8e6020a194b6eb1632ca193190de3a90",
+      "sha256": "1f013732632679f4adaba03ffb723f7e75cc3bfcba2be60cd2350190365366d3",
+      "bytes": 1566,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/cache_io.py",
+      "blob": "28ed43cbd8ce0d38b0dba39adf7ac2fe49e0dbd9",
+      "sha256": "843e20494539d08eced19591466e43ac0d307c30a4c5dbbf7d04155608af494a",
+      "bytes": 35881,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/encoder.py",
+      "blob": "832031302e53879df51732d9a86b819601d8bcef",
+      "sha256": "9d8d7d0c06baab2f852ed7d1cfa3d39fa07efc19fa7a4a0d62ee6e0dd9b2ec5e",
+      "bytes": 41374,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/evidence.py",
+      "blob": "967a75a7cd2c3ba0739d639c18aa9f77070fe212",
+      "sha256": "d420ff945a4c42dd680286cc60e6c069943d2951aca650d3e455bfc250efc37a",
+      "bytes": 32803,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/function_fit.py",
+      "blob": "5cf99573d48d7f86f8b2de59469aa990ed2b6b66",
+      "sha256": "5db0ff6c3cf1ed005a6116ebc1b178023e54a6fc80ee7dffd7cb8843547fa6fd",
+      "bytes": 59076,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/native_fit.py",
+      "blob": "5088b9b12ae131c024492b1257b00328307a70cc",
+      "sha256": "d026e313db99174ba0cf93236496af5f64055409fbab65f2b398ec510c3fd421",
+      "bytes": 38640,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/observation.py",
+      "blob": "51e192c239f10bece92b1487c7ec3f9afceac92e",
+      "sha256": "520a4a898f94d85f276d716f7ff6c5fdcf6e5b0f6ae0be64c177b22259669145",
+      "bytes": 1841,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/pretrained_tail.py",
+      "blob": "6a70d2c3ca7cbdc25cf55f82be873f9d6668b1aa",
+      "sha256": "b6a38b6206f8c0fd334a1b70e724435eb155a6bf17f7433b5de739566bd78b8a",
+      "bytes": 9871,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/profile_fit.py",
+      "blob": "9c89c959c277f0d1ef6c2902c137cf30c2cc5695",
+      "sha256": "fb72b0836a21a9828b98c787178667109482c8ea08eba001cb3af17f3c6aae8a",
+      "bytes": 32828,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/quadratic_function.py",
+      "blob": "515578ca1758bbd79aa432308f862180fd269cfc",
+      "sha256": "b3fee092f56a651533b3b19bbb6ec3cbaf5cde836a75d6dd9b3aaf1077dd73ad",
+      "bytes": 7426,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/shared_function.py",
+      "blob": "1cf52a78503d8a3e3f123627fbdc689736dcaa19",
+      "sha256": "8d95c7db2cb4f86ab24281f81ab8ce8e321f02780c8633f174857dc30ecf620a",
+      "bytes": 26470,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "src/virtualst/native_image_learning/total_shape.py",
+      "blob": "cec5e8d0a74f1e5b35483f2582805af376cb3aa4",
+      "sha256": "c8fe93621c6c063bfe0d4a26893b80058e7e397b08f8593d9b2eb16ffdd2ae3c",
+      "bytes": 16746,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "work/research_hub_20261016/d396_project_reorganization/ai_math_workflow.jsonl",
+      "blob": "c818eecc7f5046ef2d49eca052b9691a42b111e6",
+      "sha256": "231fc79678d16b6dc5122afcceead216fb69385fdc51f55efbc363360b43d558",
+      "bytes": 13359,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "work/research_hub_20261016/d396_project_reorganization/ai_math_workflow.md",
+      "blob": "90b3604915efa30e2f7aeccfdf1196ff62b78c38",
+      "sha256": "3ec0bcbfecb37a63efb4fa3eca1dba189bfc0b3868582eb5ee30349de6e530ca",
+      "bytes": 21846,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "work/research_hub_20261016/d396_project_reorganization/failure_plan_audit.json",
+      "blob": "c066b332226159a866d903c6e1c06e204b3f3d79",
+      "sha256": "e88fc8e59f9529d46f5f6b42a3c0605fa659cfe822644899fe73dc1af28b8862",
+      "bytes": 171147,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "work/research_hub_20261016/d396_project_reorganization/failure_plan_audit.md",
+      "blob": "0aa63a48f3955c95cc625ecc93c3b08d0e55bbe1",
+      "sha256": "7f3668e73ac9c88fe6e5d603c893837e2467368c102d4a85476968fe67b8329b",
+      "bytes": 18145,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "work/research_hub_20261016/d396_project_reorganization/molecular_discovery.json",
+      "blob": "296de8136934974bea637e73c134ef606b4b1a3c",
+      "sha256": "3bc8997a82a00ea06909e1c5c052151dd2c8a0e371798dea135144578e8b3066",
+      "bytes": 570,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "work/research_hub_20261016/d396_project_reorganization/molecular_discovery.md",
+      "blob": "f7cd84f6ccb6daef2d1edda7a658c063a63400d9",
+      "sha256": "1b8cccd177147c551b34685052889af9d27c8342acd6a9c2cc1ad0459312d628",
+      "bytes": 10950,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/d394_factual_audit.json",
+      "blob": "b05aca6a718ae3b21e34fc0b0f6bb136f5ef28fa",
+      "sha256": "14744d2e61b0c067fb444086acf0851e7a21b96274fc650844ade153ca4e46ed",
+      "bytes": 14612,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/existing_image_information.json",
+      "blob": "88a151915cefe707fe5eedc47c6002cc4a20e80e",
+      "sha256": "ff25e619e8622d3c5a9a1f8ebf12dc278b95990d5c2dddc49c223747b9a05fb4",
+      "bytes": 19024,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/prospective_native_comparison.md",
+      "blob": "82a566af8a5143d5bb99ab48b24dd57cb199b7ca",
+      "sha256": "4de0fe26698cbb1d5ee3d4483670cf9fa4af43f067856e72caa6a6549d92a0aa",
+      "bytes": 39029,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/prospective_native_comparison.json",
+      "blob": "9c5c228d919775f79f59a6f52ac4adce5165b60f",
+      "sha256": "7ec2ddba08b015ed3c77b968accdd5ab0101622523fa4f01d48c36b2037b3c6b",
+      "bytes": 10652,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/prefix_spatial_bridge.md",
+      "blob": "f9366fe5ad244ca2f2e53568d63d70778416aae5",
+      "sha256": "4e87d6abeee996f51cf4023f33272a19e6bdaebffbf325361ba0a630c5da5362",
+      "bytes": 30440,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/check_common_information.py",
+      "blob": "a2b0230b289907d13fb65d1ec155b5721e0cc01b",
+      "sha256": "7e0589c09545cec389789facc1702de784b3a975a6a8d6c770aa8c502716f34b",
+      "bytes": 5619,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/check_native_pipeline.py",
+      "blob": "ce64150050178a5c966d63f56d6b0bc85bafddc2",
+      "sha256": "eb87438e8ca25fe93a4ea0d924a6fc4d4a56cd92d1f26cfa039c367cbd139d09",
+      "bytes": 7956,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/check_shared_function.py",
+      "blob": "96abda2074f8e98a4e5b4bc34be077695a6c3a8b",
+      "sha256": "a86b950eb5f6a5890673dfbcfc2276b9025169b1dbf43c92560abb58ff216767",
+      "bytes": 18783,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    },
+    {
+      "path": "work/research_hub_20261016/paradigm_evolution_20261026/check_total_shape.py",
+      "blob": "2ebe21ee66237f09c5f35f32cc03e870f2faaeb8",
+      "sha256": "cc60af23a923b689cacbf6553c6b005f074209877a0702de5766bd41a7f7b471",
+      "bytes": 6535,
+      "status": "EXACT_BYTE_MATCH_NO_EXECUTION_CLAIM"
+    }
+  ],
+  "local_head_unchanged": true,
+  "tracked_dirty_preserved": true,
+  "api_temporary_failures": [],
+  "completed_utc": "2026-10-29T09:18:12.791671+00:00"
+}

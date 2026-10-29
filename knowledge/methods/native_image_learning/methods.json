@@ -113,5 +113,23 @@
     "model-family identity adapters",
     "sealed delayed-truth controller",
     "independent saved-only scoring"
-  ]
+  ],
+  "study_integration": {
+    "status": "FOUR_BRIDGES_AUTHORED_UNEXECUTED_RESOURCE_DRIVER_IMPLEMENTING",
+    "sources": [
+      "src/virtualst/native_image_learning/study_inputs.py",
+      "src/virtualst/native_image_learning/study_identity.py",
+      "src/virtualst/native_image_learning/study_controller.py",
+      "src/virtualst/native_image_learning/saved_scoring.py"
+    ],
+    "check": "work/research_hub_20261016/d396_project_reorganization/check_study_controller.py",
+    "source_freeze": "PENDING_FULL_DEPENDENCY_UNION_AND_RESOURCE_DRIVER",
+    "executed": false
+  },
+  "contextual_construction": {
+    "spec": "knowledge/methods/molecular_grounded_virtualst/CONTEXTUAL_RESPONSE.md",
+    "status": "R-C_R-U_DESIGN_COMPLETE_SOURCE_IMPLEMENTING",
+    "E1": "NOT_ADMITTED",
+    "measured_gain": false
+  }
 }

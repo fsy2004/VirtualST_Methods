@@ -1,12 +1,12 @@
 {
   "schema": "virtualst.reanchor_cycle.v2",
   "observed_event_count": 35,
-  "last_completed_project_review_count": 30,
-  "next_due_after_this_review": 35,
+  "last_completed_project_review_count": 35,
+  "next_due_after_this_review": 40,
   "conversation_creation_review": {
     "confirmed_creation_count": 25,
-    "last_completed_review_creation_count": 20,
-    "next_due_creation_count": 25
+    "last_completed_review_creation_count": 25,
+    "next_due_creation_count": 30
   },
   "manual_review": {
     "decision": "D389",
@@ -35,7 +35,8 @@
   "due_review": {
     "root_count": 35,
     "app_count_after_one_successor": 25,
-    "status": "DUE_AFTER_ATOMIC_TRANSFER_BEFORE_NEXT_SCIENTIFIC_RELEASE",
-    "current_manual_work": "D396 recovery, original-method study and classified failure audit in progress; not yet claimed full cadence review"
+    "status": "COMPLETE_RECORDED_BOUNDED_COVERAGE",
+    "current_manual_work": "D396 recovery, original-method study and classified failure audit in progress; not yet claimed full cadence review",
+    "record": "work/research_hub_20261016/d396_project_reorganization/hub036_integrated_review.json"
   }
 }

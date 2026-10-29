@@ -6,9 +6,9 @@
     "thread_id": "01a186ed-417b-7921-89f7-9e0850b42dd7",
     "host": "local",
     "title": "VirtualST 项目中枢 V036：分子机制与学习范式分工推进",
-    "canonical_ownership": "SOLE_CANONICAL_SOURCE_TEST_INDEX_GIT_OWNER_V036_ON_D397_FINAL_ACK_DISPATCH",
-    "latest_decision": "D397",
-    "status": "FINAL_ACK_PREPARED_WAITING_DISPATCH",
+    "canonical_ownership": "SOLE_CANONICAL_SOURCE_TEST_INDEX_GIT_OWNER_V036_AFTER_D397_FINAL_ACK",
+    "latest_decision": "D398",
+    "status": "SOLE_ACTIVE_OWNER_FINAL_ACK_ACCEPTED",
     "continuation_receipt": "manifests/continuation_20261029_hub_v035.json",
     "predecessor_thread_id": "01a1768c-c596-7430-bd7a-51d543082be3",
     "predecessor_canonical_writes": "PERMANENT_ALLSTOP_AFTER_FINAL_ACK_DISPATCH"
@@ -42,7 +42,7 @@
   "maintenance_job": null,
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/thread_registry.json",
   "model_policy": "knowledge/model_policy.json",
-  "latest_decision": "D397",
+  "latest_decision": "D398",
   "maintenance_completion": "archive/project_reset_20261024/cleanup_summary.json",
   "source_agents": "D392_NEW_SOURCES_FROZEN_UNEXECUTED_D394_ORIGINAL_METHOD_AND_PROJECT_LEARNING_ACTIVE",
   "sidebar": {
@@ -257,6 +257,34 @@
       "effort": "high",
       "write_scope": "work/research_hub_20261016/d396_project_reorganization/failure_plan_audit.md/json",
       "status": "COMPLETE_REPORTS_FROZEN_ALLSTOP_NO_SCIENTIFIC_EXECUTION"
+    },
+    {
+      "requested_model": "gpt-6.1-sol",
+      "effort": "high",
+      "id": "/root/study_inputs",
+      "write_scope": "Frozen study_inputs.py/study_identity.py; NEW supervisor/qualifier and resource contract",
+      "status": "INPUT_IDENTITY_FROZEN_UNEXECUTED_RESOURCE_SUPERVISOR_QUALIFIER_IMPLEMENTING"
+    },
+    {
+      "requested_model": "gpt-6.1-sol",
+      "effort": "high",
+      "id": "/root/study_controller",
+      "write_scope": "NEW study_controller.py/saved_scoring.py + owned contract/checker",
+      "status": "SOURCE_COMPLETE_AUTHORED_UNEXECUTED_PENDING_COLLECTIVE_FREEZE"
+    },
+    {
+      "requested_model": "gpt-6-astra",
+      "effort": "low",
+      "id": "/root/molecular_construct",
+      "write_scope": "NEW CONTEXTUAL_RESPONSE.md and owned contract JSON",
+      "status": "COMPLETE_FROZEN_TWO_RESPONSE_ALTERNATIVES_SOLVER_JOINT_NO_EXECUTION"
+    },
+    {
+      "id": "/root/contextual_implementation",
+      "requested_model": "gpt-6.1-sol",
+      "effort": "high",
+      "write_scope": "NEW contextual_response.py and owned implementation/checker only",
+      "status": "IMPLEMENTING_SOURCE_NO_EXECUTION"
     }
   ],
   "capacity_retry": {
@@ -311,7 +339,7 @@
     "title": "VirtualST 项目中枢 V036：分子机制与学习范式分工推进",
     "requested_model": "gpt-6.1-sol",
     "effort": "high",
-    "status": "READ_ONLY_READY_VERIFIED_47_OF_47_FINAL_ACK_PREPARED",
+    "status": "FINAL_ACK_ACCEPTED",
     "receipt": "manifests/continuation_20261029_hub_v035.json"
   },
   "predecessor_v035": {

@@ -3,14 +3,14 @@
   "event": "HUB_V035_20261029_OBSERVED_AUTOMATIC_COMPACTION",
   "parent_thread_id": "01a1768c-c596-7430-bd7a-51d543082be3",
   "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
-  "status": "FINAL_ACK_PREPARED_WAITING_VERIFIED_SYNC_AND_DISPATCH",
+  "status": "FINAL_ACK_ACCEPTED_V036_SOLE_OWNER",
   "child_thread_id": "01a186ed-417b-7921-89f7-9e0850b42dd7",
   "create_calls": 1,
   "requested_child_model": "gpt-6.1-sol",
   "requested_child_effort": "high",
   "source_and_scientific_writers": "ALLSTOP",
-  "parent_shared_writes": "PERMANENT_ALLSTOP_ON_FINAL_ACK_DISPATCH",
-  "final_ack": false,
+  "parent_shared_writes": "PERMANENT_ALLSTOP",
+  "final_ack": true,
   "root_event_count": 35,
   "confirmed_app_creation_count": 25,
   "next_review_root": 35,
@@ -86,5 +86,15 @@
       "bytes": 2032,
       "sha256": "f8ee890d0913d05ca4b470d5f8b2b6e10541c6073bc99891c79c055bebc90901"
     }
-  ]
+  ],
+  "acceptance": {
+    "child_thread_id": "01a186ed-417b-7921-89f7-9e0850b42dd7",
+    "parent_thread_id": "01a1768c-c596-7430-bd7a-51d543082be3",
+    "accepted_at": "2026-10-29T17:27:28.2910907+08:00",
+    "final_commit": "1bda2dd2691425c8679f364585c69ed7cf4008bd",
+    "final_tree": "1eda1f3a171c769f5b75be03f40dc50ac817c9e8",
+    "live_pins": 9,
+    "commit_blob_matches": 9,
+    "goal": "New child goal created active; parent usageLimited unchanged"
+  }
 }

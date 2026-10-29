@@ -245,6 +245,11 @@ def _objective(model,scenes,scaler,weights,initial,schedule,work,deadline):
         del loss,c
     if schedule.theta_penalty:
         values.append(.5*schedule.theta_penalty*math.fsum(float(p.square().sum()) for p in model.parameters()))
+    if callable(getattr(model,"regularization_loss",None)):
+        regularizer=model.regularization_loss()
+        if regularizer.ndim!=0 or not bool(torch.isfinite(regularizer)):
+            raise FloatingPointError("nonfinite scalar model regularizer")
+        values.append(float(regularizer))
     total=math.fsum(values)
     if not math.isfinite(total): raise FloatingPointError("nonfinite total native objective")
     _clock(deadline)
@@ -253,10 +258,12 @@ def _objective(model,scenes,scaler,weights,initial,schedule,work,deadline):
 
 @torch.enable_grad()
 def _gradient(model,scenes,scaler,weights,initial,schedule,work,deadline):
-    """Replay full H/fields per gene block, release its tape, sum exact gradients.
+    """Replay full H/fields per gene block and sum finite-profile gradients.
 
     Parameters never change during this sum. Every repeated encoder/field/adjoint
     is counted. This trades extra computation for bounded profile backward memory.
+    Field implicit adjoints retain their residual-qualified equation-gradient
+    meaning; this does not differentiate finite PCG iteration trajectories.
     """
     work["profile_gradient_calls"]+=1
     parameters=list(model.parameters())
@@ -277,6 +284,17 @@ def _gradient(model,scenes,scaler,weights,initial,schedule,work,deadline):
     if schedule.theta_penalty:
         values.append(.5*schedule.theta_penalty*math.fsum(float(p.detach().square().sum()) for p in parameters))
         gradients=[g+schedule.theta_penalty*p.detach() for g,p in zip(gradients,parameters)]
+    if callable(getattr(model,"regularization_loss",None)):
+        regularizer=model.regularization_loss()
+        if regularizer.ndim!=0 or not bool(torch.isfinite(regularizer)):
+            raise FloatingPointError("nonfinite scalar model regularizer")
+        values.append(float(regularizer.detach()))
+        if regularizer.requires_grad:
+            partial=torch.autograd.grad(regularizer,parameters,allow_unused=True)
+            if not all(g is None or bool(torch.isfinite(g).all()) for g in partial):
+                raise FloatingPointError("nonfinite model regularizer gradient")
+            gradients=[g if p is None else g+p.detach() for g,p in zip(gradients,partial)]
+            work["model_regularization_backward_calls"]=work.get("model_regularization_backward_calls",0)+1
     total=math.fsum(values)
     if not math.isfinite(total) or not _finite(gradients):
         raise FloatingPointError("nonfinite summed profile objective/gradient")
@@ -287,6 +305,8 @@ def _source_pins():
     paths=[Path(__file__),Path(__file__).with_name("total_shape.py"),
            Path(__file__).with_name("encoder.py"),Path(__file__).with_name("evidence.py"),
            Path(__file__).with_name("observation.py"),
+           Path(__file__).with_name("pretrained_tail.py"),
+           Path(__file__).with_name("contextual_response.py"),
            Path(__file__).parent.parent/"formation_capture"/"core.py",
            Path(__file__).parent.parent/"formation_capture"/"cooperative.py"]
     return {p.relative_to(Path(__file__).parent.parent).as_posix():dict(bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in paths}
@@ -401,7 +421,8 @@ class SProfilePredictor:
             # Keep the trained deterministic forward dispatch; this builds and
             # discards a tape but performs no backward or query optimization.
             with torch.enable_grad():
-                result=self.model(scene,self.scaler,native_ids=native_ids,gene_indices=indices).detach()
+                predict_mean=getattr(self.model,"predict_mean",self.model)
+                result=predict_mean(scene,self.scaler,native_ids=native_ids,gene_indices=indices).detach()
             status="RETURNED"
         finally:
             self.last_prediction_receipt=dict(status=status,elapsed_seconds=time.perf_counter()-started,
@@ -445,7 +466,8 @@ class SProfilePredictor:
         if normalize_observation_contract(saved["observation_contract"])!=normalize_observation_contract(saved["identity"].get("observation_contract")):
             raise ValueError("saved observation target and source identity disagree")
         with torch.random.fork_rng(devices=[]):
-            model=TotalShapeModel(**saved["config"]).to(dtype=dtype,device=device)
+            from .contextual_response import model_from_config
+            model=model_from_config(saved["config"]).to(dtype=dtype,device=device)
         model.load_state_dict(saved["state"],strict=True)
         if not _finite(model.state_dict()): raise ValueError("nonfinite saved model state")
         return cls(model,scaler=EvidenceScaler.from_dict(saved["scaler"]),gene_ids=tuple(saved["gene_ids"]),

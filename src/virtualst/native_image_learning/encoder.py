@@ -6,7 +6,7 @@ pooling. Source features/full summaries never consume C0; capture views do.
 from __future__ import annotations
 
 from dataclasses import dataclass
-from contextlib import contextmanager, nullcontext
+from contextlib import nullcontext
 import hashlib
 import json
 import math
@@ -107,6 +107,23 @@ class _OrderedBlock(nn.Module):
         tokens = tokens + update
         tokens = tokens + self.ffn(self.norm2(tokens))
         return torch.where(valid[..., None] > 0, tokens, torch.zeros_like(tokens))
+
+
+class _RecomputeContext:
+    """Reusable checkpoint bookkeeping for retained graphs and repeat VJPs."""
+    def __init__(self, encoder):
+        self.encoder = encoder
+        self.previous = []
+
+    def __enter__(self):
+        self.previous.append(self.encoder._in_recompute)
+        self.encoder._in_recompute = True
+        self.encoder.work["checkpoint_recomputations"] += 1
+        return self
+
+    def __exit__(self, exc_type, exc, traceback):
+        self.encoder._in_recompute = self.previous.pop()
+        return False
 
 
 class ImageEvidenceEncoder(nn.Module):
@@ -263,15 +280,11 @@ class ImageEvidenceEncoder(nn.Module):
         if self._in_recompute:
             self.work["recompute_attention_pairs"] += work
 
-    @contextmanager
     def _recompute_context(self):
-        previous = self._in_recompute
-        self._in_recompute = True
-        self.work["checkpoint_recomputations"] += 1
-        try:
-            yield
-        finally:
-            self._in_recompute = previous
+        # torch's nonreentrant checkpoint retains this context object and may
+        # re-enter it for another VJP on a retained graph. A generator context
+        # manager is single-use and fails on that valid second backward.
+        return _RecomputeContext(self)
 
     def _preflight_local_work(self, scene: SceneEvidence, parameter: Tensor):
         n = scene.values.shape[0]

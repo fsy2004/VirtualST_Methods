@@ -78,9 +78,16 @@ def main():
     torch.testing.assert_close(full.q.sum(1),torch.ones_like(full.normalization),rtol=1e-12,atol=1e-12)
     pieces=[model.shapes(evidence,scaler,gene_start=k,gene_stop=k+1).q for k in range(3)]
     torch.testing.assert_close(full.q,torch.cat(pieces,-1),rtol=1e-10,atol=1e-12)
-    probe=torch.arange(full.q.numel(),dtype=full.q.dtype).reshape_as(full.q).sin()
+    # Probe the COMPLETE mean, including mixture and conditional-total inputs.
+    # q alone intentionally excludes mixture_net/basis_net parameters.
+    coefficients=torch.arange(1,7,dtype=full.q.dtype).reshape(3,2)
+    probe=torch.arange(6,dtype=full.q.dtype).reshape(2,3).sin()
+    def probe_loss(shapes):
+        total=coefficients@shapes.basis
+        mean=(shapes.mixture[:,None,None]*shapes.q).sum(0)*total[None,:]
+        return (mean*probe).sum()
     parameters=list(model.parameters())
-    gradient=torch.autograd.grad((full.q*probe).sum()+model.regularization_loss(),parameters)
+    gradient=torch.autograd.grad(probe_loss(full)+model.regularization_loss(),parameters)
     assert all(torch.isfinite(g).all() for g in gradient)
     # Full model finite difference at a response parameter; field tolerance here
     # does not turn the implicit adjoint into a trajectory derivative theorem.
@@ -90,7 +97,7 @@ def main():
     values=[]
     for sign in (-1,1):
         with torch.no_grad(): parameter[0,0,0]=original+sign*epsilon
-        values.append(float((model.shapes(evidence,scaler).q*probe).sum().detach()))
+        values.append(float(probe_loss(model.shapes(evidence,scaler)).detach()))
     with torch.no_grad(): parameter[0,0,0]=original
     beta_index=next(i for i,p in enumerate(parameters) if p is parameter)
     torch.testing.assert_close(gradient[beta_index][0,0,0],parameter.new_tensor((values[1]-values[0])/(2*epsilon)),rtol=2e-4,atol=2e-7)

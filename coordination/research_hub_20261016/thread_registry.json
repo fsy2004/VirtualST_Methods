@@ -1,13 +1,13 @@
 {
   "schema": "virtualst.thread_registry.v2",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "V035_SOLE_ACTIVE_OWNER_AFTER_VERIFIED_ACTUAL_ID_FINAL_ACK",
+  "coordination_status": "V036_SOLE_OWNER_ACTUAL_COMPACTION_SUCCESSOR_PENDING",
   "central_hub": {
     "thread_id": "01a186ed-417b-7921-89f7-9e0850b42dd7",
     "host": "local",
     "title": "VirtualST 项目中枢 V036：分子机制与学习范式分工推进",
     "canonical_ownership": "SOLE_CANONICAL_SOURCE_TEST_INDEX_GIT_OWNER_V036_AFTER_D397_FINAL_ACK",
-    "latest_decision": "D401",
+    "latest_decision": "D403",
     "status": "SOLE_ACTIVE_OWNER_FINAL_ACK_ACCEPTED",
     "continuation_receipt": "manifests/continuation_20261029_hub_v035.json",
     "predecessor_thread_id": "01a1768c-c596-7430-bd7a-51d543082be3",
@@ -26,25 +26,8 @@
     "status": "COMPLETE_STOPPED_V014_PATIENT_TRANSFER_PACKET_ACCEPTED"
   },
   "authorized_internal_messages": true,
-  "scientific_environment_jobs_pending": true,
-  "current_scientific_process": {
-    "schema": "virtualst.live_study_owner.v1",
-    "verified_at": "2026-10-29T12:57:59.115633+00:00",
-    "run_root": "work/research_hub_20261016/native_e0_concentrated_20261029/study_run01",
-    "exec_session_id": 13277,
-    "supervisor_pid": 35128,
-    "supervisor_create_time": 1793278416.8161006,
-    "child_pid": 31892,
-    "child_create_time": 1793278417.0562816,
-    "source_union": "work/research_hub_20261016/d396_project_reorganization/native_e0_source_union_v009.json",
-    "source_commit": "4a4fa7a",
-    "release": "work/research_hub_20261016/d396_project_reorganization/native_e0_real_release_v001.json",
-    "qualification": "work/research_hub_20261016/native_e0_concentrated_20261029/qualification_run04/supervisor_result.json",
-    "phase": "fit/inner/M/0/A1",
-    "H_truth": "SEALED",
-    "source_writes": "ALLSTOP_WHILE_RUNNING",
-    "restart": "FORBIDDEN_ON_OBSERVATION_TIMEOUT; verify same PID/create-time or same execsession, never reset run. No verified optimizer resume API."
-  },
+  "scientific_environment_jobs_pending": false,
+  "current_scientific_process": null,
   "resource_repair_queue": "CANCELLED_BY_DIRECT_USER_D363_RESET",
   "current_scientific_frontier": {
     "method_id": "state_dependent_molecular_formation_capture",
@@ -59,7 +42,7 @@
   "maintenance_job": null,
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/thread_registry.json",
   "model_policy": "knowledge/model_policy.json",
-  "latest_decision": "D401",
+  "latest_decision": "D403",
   "maintenance_completion": "archive/project_reset_20261024/cleanup_summary.json",
   "source_agents": "D392_NEW_SOURCES_FROZEN_UNEXECUTED_D394_ORIGINAL_METHOD_AND_PROJECT_LEARNING_ACTIVE",
   "sidebar": {
@@ -351,13 +334,9 @@
     "scientific_execution": "NONE"
   },
   "pending_successor": {
-    "thread_id": "01a186ed-417b-7921-89f7-9e0850b42dd7",
-    "host": "local",
-    "title": "VirtualST 项目中枢 V036：分子机制与学习范式分工推进",
-    "requested_model": "gpt-6.1-sol",
-    "effort": "high",
-    "status": "FINAL_ACK_ACCEPTED",
-    "receipt": "manifests/continuation_20261029_hub_v035.json"
+    "thread_id": null,
+    "status": "ONE_CREATION_PENDING_CURRENT_ACTUAL_EVENT",
+    "receipt": "manifests/continuation_20261029_hub_v036.json"
   },
   "predecessor_v035": {
     "thread_id": "01a1768c-c596-7430-bd7a-51d543082be3",
@@ -372,16 +351,35 @@
     "prior_global4x_failures": "UNCHANGED"
   },
   "pending_resource_choice": {
-    "proposal": "work/research_hub_20261016/d396_project_reorganization/native_e0_remote_resource_proposal.json",
+    "status": "ANSWERED_DIRECT_USER_LOCAL_COMPLETE_COMPUTATION_OPTIMIZATION",
     "server_authorized": false,
     "server": "OFFLINE",
-    "ordinary_local_work": "AUTHORIZED"
+    "answer": "Continue LOCAL complete computational optimization; server OFFLINE; old study now terminal and not restarted"
   },
   "local_construction_frontier": {
     "operation": "exact accepted-postobjective encoder graph reuse",
     "max_proposed_retained_scenes": 4,
-    "memory_admission": "PENDING_ACTUAL_QUALIFICATION",
+    "memory_admission": "QUALIFICATION04_COMPLETE_HISTORICAL_V009",
     "full_objective_information_steps_controls": "PRESERVED",
-    "server_authorization": "PENDING_ASYNC_USER_CHOICE"
+    "server_authorization": "NOT_AUTHORIZED_DIRECT_USER_LOCAL_ONLY"
+  },
+  "last_terminal_scientific_run": {
+    "run": "work/research_hub_20261016/native_e0_concentrated_20261029/study_run01",
+    "terminal_authority": "supervisor_result.json",
+    "status": "FAILED_IO_MONITOR_OWNED_TMP_STAT_RACE",
+    "elapsed_seconds": 1741.672,
+    "H_truth_calls": 0,
+    "complete_fit_keys": [
+      "inner/M/0/A1"
+    ],
+    "interrupted_fit": "inner/M/0/B1",
+    "old_queue_restarted": false
+  },
+  "minimum_pilot_status": "NOT_LAUNCHED_HELD_CONSTRUCTION_INCOMPLETE_DIRECT_USER",
+  "d403_scientific_nodes": {
+    "P0": "OPEN_CONSTRUCTION",
+    "A_CAL": "OPEN_CONSTRUCTION",
+    "production": "NARROW_JOINT_PASS_NOT_SCIENCE",
+    "workers": "ALL3_VISIBLE_AGENTS_COMPLETE_NO_WRITERS"
   }
 }

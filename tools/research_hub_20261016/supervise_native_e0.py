@@ -10,6 +10,8 @@ import json
 import os
 from pathlib import Path
 import shutil
+import re
+import stat
 import subprocess
 import sys
 import time
@@ -17,7 +19,8 @@ import traceback
 import uuid
 
 GIB = 1024**3
-CAPS = {"invented": (3600, 8*GIB), "qualification": (3600, 512*1024**2), "study": (72*3600, 8*GIB)}
+CAPS = {"invented": (3600, 8*GIB), "qualification": (3600, 512*1024**2),
+        "study": (72*3600, 8*GIB), "pilot": (12*3600, 8*GIB)}
 GPU_CAP = int(6.5*GIB)
 
 
@@ -103,12 +106,42 @@ def source_pins(root, union):
 
 
 def output_bytes(root):
+    """Sample owned output lengths; tolerate only declared publication races.
+
+    A UUID temporary can vanish after enumeration when its writer atomically
+    publishes it. Immutable artifacts disappearing remain an integrity error.
+    A final scan after child exit still admits the actual complete file set.
+    """
+    root=Path(root)
+    def transient(path):
+        relative=path.relative_to(root)
+        return (bool(re.fullmatch(r'.+\.(?:json|pt)\.[0-9a-f]{32}\.(?:tmp|partial)',path.name))
+                or bool(relative.parts and relative.parts[0] in ('invented_joint_scratch','contextual_scratch')))
     total = 0
-    for path in root.rglob("*"):
-        if path.is_symlink() or (hasattr(path, "is_junction") and path.is_junction()):
-            raise ValueError("output aliases forbidden")
-        if path.is_file():
-            total += path.stat().st_size
+    pending=[root]
+    while pending:
+        directory=pending.pop()
+        try:
+            with os.scandir(directory) as entries:
+                for entry in entries:
+                    path=Path(entry.path)
+                    try:
+                        info=entry.stat(follow_symlinks=False)
+                    except FileNotFoundError:
+                        if transient(path):
+                            continue
+                        raise
+                    if stat.S_ISLNK(info.st_mode) or getattr(info,'st_file_attributes',0)&0x400:
+                        raise ValueError("output aliases forbidden")
+                    if stat.S_ISDIR(info.st_mode):
+                        pending.append(path)
+                    elif stat.S_ISREG(info.st_mode):
+                        total+=info.st_size
+                    else:
+                        raise ValueError("nonregular output member forbidden")
+        except FileNotFoundError:
+            if not transient(directory):
+                raise
     return total
 
 
@@ -207,7 +240,11 @@ def supervise(*, repository_root, config_path, output, mode):
             raise TimeoutError("bootstrap wall cap")
         env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1", NATIVE_E0_SUPERVISOR=str(output/"supervisor_active.json"))
         with (output/"child.log").open("xb") as log, (output/"samples.jsonl").open("xb") as sample_file:
-            command = [str(executable), "-B", str(inside(root, "tools/research_hub_20261016/qualify_native_e0.py")),
+            entry=("tools/research_hub_20261016/native_increment_pilot.py" if mode=="pilot"
+                   else "tools/research_hub_20261016/qualify_native_e0.py")
+            if str(inside(root,entry)) not in pins:
+                raise ValueError("fixed mode entrypoint missing from source union")
+            command = [str(executable), "-B", str(inside(root, entry)),
                        "--repo", str(root), "--config", str(output/"launch_config.json"), "--run-root", str(output), "--mode", mode]
             child = subprocess.Popen(command, cwd=root, env=env, stdout=log, stderr=subprocess.STDOUT,
                 creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0)
@@ -234,8 +271,9 @@ def supervise(*, repository_root, config_path, output, mode):
                               device_total_GPU_bytes=total_gpu, processes=len(owned))
                 sample_file.write((json.dumps(sample)+"\n").encode())
                 sample_file.flush()
-                if mode == "study" and (output/"study"/"state.json").exists():
-                    phase = read_json(output/"study"/"state.json").get("phase", "")
+                state_directory="pilot" if mode=="pilot" else "study"
+                if mode in ("study","pilot") and (output/state_directory/"state.json").exists():
+                    phase = read_json(output/state_directory/"state.json").get("phase", "")
                     if phase.startswith("fit/"):
                         if phase != fit_phase:
                             fit_phase, fit_started = phase, time.monotonic()

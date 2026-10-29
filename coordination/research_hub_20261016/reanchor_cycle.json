@@ -1,6 +1,6 @@
 {
   "schema": "virtualst.reanchor_cycle.v2",
-  "observed_event_count": 35,
+  "observed_event_count": 36,
   "last_completed_project_review_count": 35,
   "next_due_after_this_review": 40,
   "conversation_creation_review": {
@@ -18,13 +18,13 @@
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/reanchor_cycle.json",
   "each_actual_compaction_recovery_retained": true,
   "last_event": {
-    "id": "HUB_V035_20261029_OBSERVED_AUTOMATIC_COMPACTION",
-    "parent_thread_id": "01a1768c-c596-7430-bd7a-51d543082be3",
-    "unique_child_thread_id": "01a186ed-417b-7921-89f7-9e0850b42dd7",
-    "receipt": "manifests/continuation_20261029_hub_v035.json",
-    "observed_basis": "Actual automatic-compaction summary; exactly one successful create_thread returning actual V036 threadID",
-    "read_only_ready_verified": true,
-    "final_ack_prepared": true
+    "id": "HUB_V036_20261029_OBSERVED_AUTOMATIC_COMPACTION",
+    "parent_thread_id": "01a186ed-417b-7921-89f7-9e0850b42dd7",
+    "unique_child_thread_id": null,
+    "receipt": "manifests/continuation_20261029_hub_v036.json",
+    "observed_basis": "Actual automatic context-compaction summary observed in current V036; not an old handoff flag",
+    "read_only_ready_verified": false,
+    "final_ack_prepared": false
   },
   "previous_manual_review": {
     "decision": "D369",

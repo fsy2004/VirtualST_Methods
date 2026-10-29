@@ -1,19 +1,91 @@
-# V036 current handoff — D399 /2026-10-29
+# V036 continuation checkpoint — D403 / 2026-10-29
 
-Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; V03601a186ed-417b-7921-89f7-9e0850b42dd7 sole owner after D397 actual-ID ACK. V035/V034/V033 permanentALLSTOP. No actual new compaction is claimed. Root/app counters35/25, integrated review completed with actual bounded coverage; next40/30. User routing remains Sol/high organization+implementation+verification, Astra/low deepinnovation, optional Terra/high evidenced visual task; no fallback/runtimeidentity claims.
+SOLE repo C:/Users/fsy/Desktop/VirtualST_Methods. The projectless chat directory is
+placement only. One PLAN and canonical writer; no clone/worktree. V036 remains
+owner until actual-ID FINAL_ACK; successor READ_ONLY until then. Policy is live
+knowledge/model_policy.json: Sol/high organization/implementation/verification,
+Astra/low deep innovation; optional Terra/high for evidenced relevant work. No
+automatic fallback or hidden-runtime identity claims. Chinese chat, English files.
 
-Read full USER_RESEARCH_PROMPT then current PLAN separately at a real continuation, then principles/STATE/latest decisions/Git. PLAN19.1 retains two connected goals and real>=20% native raw MSE gain against strongest distinct matched-information control; NOT ACHIEVED. Current app child goal was created active, not a resumed parent usageLimited goal. No Htruth/real efficacy comparison opened; F/H remains adaptive development.
+An ACTUAL new automatic-compaction summary is observed in V036 now. Receipt
+manifests/continuation_20261029_hub_v036.json records exactly one child. Root36,
+app25 before creation; prior35/25 review complete, next40/30. Read FULL mandate
+and FULL PLAN separately, then principles/STATE/liveGit and this checkpoint.
 
-Current scientific source identity is d396_project_reorganization/native_e0_source_union_v007.json (31sourcepins), code5d4833b. Original 47pin V035 checkpoint and D397 final9pin transfer remain historical immutable recovery; do not compare their old canonical bytes to newer decisions as if unchanged. All scientific source/doc writers STOPPED. No current science or maintenance process. Last actual benchmark/runtime receipts are in work/research_hub_20261016/native_e0_concentrated_20261029/.
+LATEST HUMAN: '我之前要求的你都完成了吗。为什么又开始做验证了'. Answer: NO,
+sustained broad/small scientific innovation and actual integration are incomplete.
+Preparing real S0 validation was premature. New pilot NEVER launched and is HELD.
+Continue scientific operation construction, original-method study, independent
+counterexamples/repair and integration; stop advancing validation preparation.
+Do not translate production/software success into scientific maturity. Both original
+goals including >=20% real grouped native-count MSE gain versus strongest distinct
+matched-information reference persist ACTIVE/UNPROVEN; no ordinary approval stage.
 
-Invented_run07 COMPLETE supervisor212.906s,44 actual1step fits/68fields, fullseal/delayedtruth/savedonlychecker and original14strictguard. New admission weakownership/storage/version/mutation/reference check, native candidate+genericfiniteCD/persistence, R-C fullfield/profile checks and selected independent F/Q fullgraphgradient oracles passed. Failures preserved inrun01-06: importbinding; q-onlyfixtureunusedtotalparams; nondeterministicCUDAindex_add (fixedallarms withdeterminism,zero replay tolerance retained); WindowsliveJSONsharing (1000actualwrites/72513reads regressionpass); retainedgraph checkpointcontextnowreusable. No software check is efficacy.
+No scientific process. Old study_run01 terminal supervisor FAILED1741.672s due
+allocator.json.UUID.tmp enumeration/stat race; supervisor35128/child31892 absent,
+Htruth0, stale child RUNNING nonauthoritative. Full200step M0/A1 preserved; M/B1
+interrupted. No resume/restart. The44fit M/F/Q/K7 study contains no novel native
+candidate and cannot establish OUR innovation. v00933source/code4a4fa7a immutable;
+qualification04 passed new prospectively fixed per-family max11intervals2x price
+projection70.19h; older4x failures remain FAILED. No outcomes reclassified.
 
-Actual qualification_run01/run02 each completed4families*3updates/save/load/largestH F1imagequery without Htruth. Run02 batch48 and guardedadmission preserves all information/precision/gradients, but max completeupdate10.906s stillfails unchanged4x/6h/72h price (run0113.532s). RAM/GPU/output fit. Original selectedF4/G128counts and F4/F1prefixes were actuallyadmitted; otherHarray/truth integrity unknown. No parameter/control/step/panel was weakened. These are resource faults, not scientificdirection negatives.
+Current scientific node records (not a finished method):
+- work/research_hub_20261016/d403_innovation_reanchor/innovation_decomposition.md/json:
+  problem/paradigm/statobject/algorithm/model/engineering/evidence and alternatives.
+- paradigm_direction.md/json: P0 found negative-multinomial mixture already a mixed-
+  Poisson restriction and marginalization already in count_law. Positive operation
+  now conditional spatial allocation learning against scene-scale nuisance followed
+  by native mean-risk total/coupling. OPEN: original conditional-count Methods,
+  decoder equivalence, nonuniform capture and finite-stage washout/learnability.
+- calibration_learning_node.md/json: bounded H-gene amplitude a=exp(ell-k),
+  k_g=.5log sum_d w_dg exp(2ell_dg), finite nonnegative CD from fixedc0. Full pullback
+  B_dg-nu_dg sum_e B_eg; B contains full finite-CD/Q+amplitude paths. Fixed equalgroup
+  eligible-scene weights; one-eligible-scene gene bypassa=1 in train AND query.
+  Query uses saved finaltraining k, fullcanonicaldomain, no query recenter/RNA.
+  Scene total/N prototype hull and gene-global q cancellation are correctly scoped.
+  OPEN: shape-driven design scale/ridge shrinkage, H-learnability/fewgroup overfit,
+  generic absorption and exact global-adjoint replay operation. Not implemented.
+- blind_amplitude_joint.md/json: independent fullfinite-CD/globalnormalizer review;
+  owner critically integrated repairs and boundedell/hull-scope corrections.
 
-Pending MATERIAL resource question was asked via async tool: existing user-started server inspection, missing selectedinputsync (~4.264GB),1h invented+1hqualifier+72hfixedcomparison max74GPUhours. Exact card d396_project_reorganization/native_e0_remote_resource_proposal.json. Server OFFLINE and unapproved until explicit user reply. Never infer authorization from waiting. Continue independent alreadyauthorized local construction if useful. New exact_graph_reuse.md/json analytically closes selective first-scene accepted-postobjective graph reuse; no implementation/memory/speedclaim. Avoid silently relaxingtime/precision/controls to call qualificationpass.
+Production enabler ONLY: native_contextual.py/profile_fit.py actual original14
+encoder32/context64 clean complete initialization, full finite gradients then
+.01tail direction, matchingtheta/c rollback, v2distinct candidate/generic loaders.
+d403_native_production/source_freeze.json + joint_result.json PASS17pins, actual
+original14 and tiny invented H/counts only, both2attempted/2accepted. No real gain.
+M loader-bound native_fit/encoder/evidence/cache_io/__init__/observation/pretrained_tail
+unchanged. Owned IOscanner regression passed400publications/274scans, unexpected
+immutable loss/permission/aliases error. New pilot CLI is preserved UNEXECUTED:
+d403_minimum_increment/release_prepared.json status NOT_RELEASED_CONSTRUCTION_
+INCOMPLETE_BY_DIRECT_USER_CORRECTION, launch_prepared.json/contract/draft are NOT
+permission or scientific maturity. It proposes S0/G0 vs old completeM0+constant
+singleadaptive F/A1, not strongestreference proof/final20%. Do not launch it.
 
-New method source: contextual_response.py R-C(E1only) and native_contextual.py candidate+generic(nativeindex statistical capturedstock,finite restartedattention/response + differentiatedfiniteCD). Shared profilefitterhooks/predictorschemas preserve S guards. R-U/directtotal/refinement are designs; new native candidate not automaticallyadded toexisting4familyrealstudy. Keep both goals and user-owned finalmainline. Existing prospectiveG128,F4/H4,M/F/Q/K7/C,32inner+12finalfits,3seeds,68fields,200/600updates and primary equalgroup riskratio remain; actualresourcequalification is missing. Original14proper imageonly ancestry is strict; no ownRNAtrainedtail, oldqueue, atom relabeling or newencoder/extraction.
+Completed history/skill/research work with scope limits:
+- d403_recent_dialogue_distillation/history_coverage.json,lessons.md/json: latest50
+  inventory ALL42VirtualST indexed,157user-role records and selected original
+  corrections/lastfinals (not fresh fulltoolbody read42);8unrelated redacted.
+- d403_ai_innovation_practice/primary_research.md/jsonl,workflow_transfer.json:
+  original OpenAI/Claude/AlphaEvolve/FunSearch/co-scientist sources,8queries/12routes;
+  full readable appendices/code vs accessfailures explicit. Long thinking is concrete
+  changed operations and independent repair; neither company claims nor proof/code
+  verification establishes biological effect.
+- Personal .agents skills: scientific-brainstorming/SKILL.md+construction-learning,
+  engineering-workflow/references/research-engineering.md, context-compression and
+  dispatching-parallel-agents SKILL.md changed (5files),6file recoverable backup in
+  d403_skill_revision_backup/manifest.json. Metadata/link checks and independent
+  d403_skill_forward_test/results.md/json passed at routing/technicalcase scope.
+  Small forward-test clarifications included; no new skill proliferation/globalmemory.
 
-Private sync through7773ce9/tree d3b037f is actualverified via ghGitData+GraphQLCAS forcefalse afternormalGittransportfailed. All8originalcommits/157rawreadbacks/31sourcepins MATCH; aggregate hub036_private_sync/private_sync_hub036_D399.json. Root independentlyverified remote ref/tree and updated only origin/main trackingref. State-only finalsync receipt pointer is in project.json; inspect actualreceipt beforeclaiming itcompleted. Rawarrays/weights/optimizercheckpoints stay outofGit andallfailedruns retained. Server/install/largeacquisition/newencoder/realatomextraction/delete/Binempty/publicrelease/contact remain unapproved.
+Resources LOCAL only, server OFFLINE, no install/large acquisition/newencoder/
+realatomextraction/delete/Binempty/public/contact. No real-H truth opened. Preserve
+all original scientific negatives/positive fragments, F/H adaptive use and unknown
+donor/pretraining independence. E0crops not E1physicalatoms; pitch200um alone does
+not resolve diameter/mpp/registration. Full objective/controls/precision retained.
 
-D401 LIVE JOB ADDENDUM (takes precedence over older no-job snapshots): study_run01 is ACTUALLYRUNNING, execsession13277, supervisor35128/create1793278416.8161006, child31892/create1793278417.0562816, sourceunionv009/code4a4fa7a; exacthandlesalsoin study_run01/root_live_handle.json. All33scientificsourcesFROZEN; no restart/optimizer-resume/recode. Qualifier_run04 completed12updates/family withHtruth0 and NEWfamily-specific max11intervals2x estimator projection70.19h; oldglobal4x failedrecordsretained. Actualfixed32inner+12final,200/600updates,all68predictionfieldsbeforetruth, strongestdistinctprimary>=20%; noresultyet. ServerOFFLINE/localauthorizationonly. Poll SAME confirmedhandle or exactPID/create-time; an expiredobservationisnotterminal. Finalscorerandallrequiredarms/source/resource/integritymustcompletebeforeanypositiveclaim. CurrentSTATE/registry/release are authoritative; no newcompactionevent.
+Next: after verified atomic transfer resume P0 and A-CAL with whole-operation owners,
+originalMethods and independent constructive challenge. Resolve actual mathematical
+joints and integrate a usable complete learning/query mechanism before validation
+preparation. No fixed rounds/drafts/agentcount/tokenquota/sleep makes it mature.
+Scientific goal remains active. Last private actual ba403aa; current checkpoint is
+local pending fresh private sync. Do not claim private sync without remote evidence.

@@ -73,6 +73,7 @@ class ProfileSchedule:
     max_statistic_values: int = 20_000_000
     profile_gene_chunk: int = 64
     max_profile_tape_values: int = 80_000_000
+    tail_direction_multiplier: float = .01
 
     def __post_init__(self):
         for k in ("outer_steps","coordinate_sweeps","backtracks","max_statistic_values","profile_gene_chunk","max_profile_tape_values"):
@@ -86,6 +87,23 @@ class ProfileSchedule:
             raise ValueError("invalid deterministic outer objective settings")
         if self.scaler_mode not in ("fitted","identity") or self.max_seconds is not None and (not math.isfinite(self.max_seconds) or self.max_seconds<=0):
             raise ValueError("invalid normalization/deadline")
+        if not math.isfinite(self.tail_direction_multiplier) or self.tail_direction_multiplier<=0:
+            raise ValueError("positive tail direction multiplier required")
+
+
+@torch.no_grad()
+def apply_profile_direction(parameters,before,gradients,roles,rate):
+    """Scale COMPLETE gradients once; apply rounded updates in each role dtype."""
+    if not (len(parameters)==len(before)==len(gradients)==len(roles)):
+        raise ValueError("exhaustive aligned role direction required")
+    changed=False
+    for p,p0,g,role in zip(parameters,before,gradients,roles):
+        multiplier=role["multiplier"]
+        if not math.isfinite(multiplier) or multiplier<=0:
+            raise ValueError("strictly positive finite direction role required")
+        p.copy_(p0-rate*multiplier*g)
+        changed=changed or not torch.equal(p,p0)
+    return changed
 
 
 def _finite(x):
@@ -244,7 +262,7 @@ def _objective(model,scenes,scaler,weights,initial,schedule,work,deadline):
         kkt=max(kkt,residual)
         del loss,c
     if schedule.theta_penalty:
-        values.append(.5*schedule.theta_penalty*math.fsum(float(p.square().sum()) for p in model.parameters()))
+        values.append(.5*schedule.theta_penalty*math.fsum(float(p.double().square().sum()) for p in model.parameters()))
     if callable(getattr(model,"regularization_loss",None)):
         regularizer=model.regularization_loss()
         if regularizer.ndim!=0 or not bool(torch.isfinite(regularizer)):
@@ -282,7 +300,7 @@ def _gradient(model,scenes,scaler,weights,initial,schedule,work,deadline):
         del loss,c,partial
         _clock(deadline)
     if schedule.theta_penalty:
-        values.append(.5*schedule.theta_penalty*math.fsum(float(p.detach().square().sum()) for p in parameters))
+        values.append(.5*schedule.theta_penalty*math.fsum(float(p.detach().double().square().sum()) for p in parameters))
         gradients=[g+schedule.theta_penalty*p.detach() for g,p in zip(gradients,parameters)]
     if callable(getattr(model,"regularization_loss",None)):
         regularizer=model.regularization_loss()
@@ -442,6 +460,8 @@ class SProfilePredictor:
         path.parent.mkdir(parents=True,exist_ok=True)
         if self.source_pins!=_source_pins():
             raise ValueError("source changed since this predictor was fitted/loaded")
+        if callable(getattr(self.model,"production_state",None)) and self.model.production_state()!=self.receipt.get("production_state"):
+            raise ValueError("terminal production model mutated after fitting/loading")
         payload=dict(schema=self.schema,config=copy.deepcopy(self.model.config),state=_cpu(self.model.state_dict()),
                      scaler=self.scaler.to_dict(),gene_ids=self.gene_ids,contract=self.contract,
                      identity=self.identity,initialization=self.initialization,schedule=asdict(self.schedule),
@@ -470,8 +490,8 @@ class SProfilePredictor:
             raise ValueError("saved observation target and source identity disagree")
         with torch.random.fork_rng(devices=[]):
             native_schemas={
-                "native_contextual_calibrated_v1":"virtualst.native_image_learning.native_contextual.predictor.v1",
-                "native_contextual_generic_calibrated_v1":"virtualst.native_image_learning.native_contextual_generic.predictor.v1"}
+                "native_contextual_calibrated_v1":"virtualst.native_image_learning.native_contextual.predictor.v2",
+                "native_contextual_generic_calibrated_v1":"virtualst.native_image_learning.native_contextual_generic.predictor.v2"}
             native_family=saved["config"].get("model_family")
             if native_family in native_schemas:
                 if cls.schema!=native_schemas[native_family]:
@@ -483,7 +503,13 @@ class SProfilePredictor:
                     raise ValueError("source-measure state requires its own predictor schema")
                 from .contextual_response import model_from_config
                 model=model_from_config(saved["config"])
-            model=model.to(dtype=dtype,device=device)
+            if callable(getattr(model,"apply_precision_policy",None)):
+                model.apply_precision_policy(device)
+                expected=model.precision_state()["state_dtypes"]
+                if {name:str(t.dtype) for name,t in saved["state"].items()}!=expected:
+                    raise ValueError("saved production state dtypes differ from explicit role policy")
+            else:
+                model=model.to(dtype=dtype,device=device)
         model.load_state_dict(saved["state"],strict=True)
         if not _finite(model.state_dict()): raise ValueError("nonfinite saved model state")
         return cls(model,scaler=EvidenceScaler.from_dict(saved["scaler"]),gene_ids=tuple(saved["gene_ids"]),
@@ -526,18 +552,29 @@ def fit_profiled(model:TotalShapeModel, scenes:Sequence[STrainingScene], *,
         if scene.gene_ids!=panel or _json(_contract(scene.evidence))!=contract:
             raise ValueError("same full panel and explicit evidence/area recipe required")
     if len(panel)!=model.n_genes: raise ValueError("model/panel mismatch")
+    production_initialization=None
+    if callable(getattr(model,"validate_fit_initialization",None)):
+        production_initialization=model.validate_fit_initialization(groups)
     _clock(deadline)
     current=copy.deepcopy(model)
     current.reset_work();current.eval()  # shared encoder contains no dropout
     params=list(current.parameters())
     if not all(p.requires_grad for p in params):
         raise ValueError("full joint S fit requires all model paths trainable; frozen controls must be named separately")
+    if callable(getattr(current,"parameter_multipliers",None)):
+        roles=current.parameter_multipliers(schedule.tail_direction_multiplier)
+    else:
+        roles=[dict(name=name,role="unscaled_theta",multiplier=1.,dtype=str(p.dtype),values=p.numel()) for name,p in current.named_parameters()]
+    if [r["name"] for r in roles]!=[name for name,_ in current.named_parameters()]:
+        raise ValueError("parameter roles must exhaustively preserve actual parameter order")
     weights=_group_weights(scenes)
     scaler_factory=EvidenceScaler.fit if schedule.scaler_mode=="fitted" else EvidenceScaler.identity
     scaler=scaler_factory([s.evidence for s in scenes],fit_scene_ids=ids,
                          fit_group_ids=groups,scaler_id=identity["source_identity"]+":S_fit_scaler")
     calibration_initialization=getattr(current,"calibration_initialization",native_density_initialization)
     density,initialization=calibration_initialization(scenes,weights,floor=schedule.initialization_floor)
+    if production_initialization is not None:
+        initialization["production_initialization"]=production_initialization
     density=density.to(device=current.density_coefficients.device,dtype=current.density_coefficients.dtype)
     initial=density[:,None].expand(-1,current.coefficient_count).clone().detach()
     pins=_source_pins()
@@ -561,6 +598,8 @@ def fit_profiled(model:TotalShapeModel, scenes:Sequence[STrainingScene], *,
                  group_weights=weights,objective="masked group-normalized raw mean half-risk + prototype-average ridge + theta penalty",
                  projection_zero_derivative=0,coefficient_order="component_major_l_times_M_plus_m",
                  finite_inner_envelope=False,source_pins=pins)
+    receipt["parameter_roles"]=roles
+    receipt["acceptance_rule"]="strict_full_finite_objective_decrease_at_fixed_c0_J; no_Armijo_claim"
     accepted=None
     value=None
     try:
@@ -577,7 +616,8 @@ def fit_profiled(model:TotalShapeModel, scenes:Sequence[STrainingScene], *,
             work["outer_attempts"]+=1
             baseline,c,kkt,grads=_gradient(current,scenes,scaler,weights,initial,schedule,work,deadline)
             _clock(deadline)
-            grad_norm=float(torch.sqrt(sum(g.square().sum() for g in grads)))
+            grad_norm=math.sqrt(math.fsum(float(g.detach().double().square().sum()) for g in grads))
+            direction_product=math.fsum(r["multiplier"]*float(g.detach().double().square().sum()) for g,r in zip(grads,roles))
             del c
             before=accepted
             parameter_before=[p.detach().clone() for p in params]
@@ -589,7 +629,12 @@ def fit_profiled(model:TotalShapeModel, scenes:Sequence[STrainingScene], *,
                 rate=schedule.learning_rate*schedule.shrink**trial
                 with torch.no_grad():
                     work["parameter_trial_values"]+=sum(p.numel() for p in params)
-                    for p,p0,grad in zip(params,parameter_before,grads): p.copy_(p0-rate*grad)
+                    changed=apply_profile_direction(params,parameter_before,grads,roles,rate)
+                    if not changed:
+                        work["rejected_trials"]+=1
+                        receipt["history"].append(dict(event="rounded_unchanged_trial_rejected",step=step,trial=trial))
+                        _restore(current,before,work)
+                        continue
                     try:
                         test,candidate,kkt_trial=_objective(current,scenes,scaler,weights,initial,schedule,work,deadline)
                         test_value=float(test)
@@ -610,6 +655,7 @@ def fit_profiled(model:TotalShapeModel, scenes:Sequence[STrainingScene], *,
                     work["accepted_updates"]+=1
                     receipt["history"].append(dict(event="accepted",step=step,trial=trial,learning_rate=rate,
                         objective=value,previous_objective=baseline,gradient_norm=grad_norm,kkt_residual=kkt_trial))
+                    receipt["history"][-1]["gradient_dot_positive_scaled_gradient"]=direction_product
                     break
                 work["rejected_trials"]+=1
                 receipt["history"].append(dict(event="objective_trial_rejected",step=step,trial=trial,objective=test_value))
@@ -628,6 +674,8 @@ def fit_profiled(model:TotalShapeModel, scenes:Sequence[STrainingScene], *,
     receipt["accepted_objective"]=value
     receipt["model_work"]=current.work_snapshot()
     receipt["scientific_efficacy"]="UNMEASURED"
+    if accepted is not None and callable(getattr(current,"production_state",None)):
+        receipt["production_state"]=current.production_state()
     predictor_type=getattr(current,"predictor_class",SProfilePredictor)
     predictor=None if accepted is None else predictor_type(current,scaler=scaler,gene_ids=panel,
         contract=contract,identity=identity,initialization=initialization,schedule=schedule,

@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import copy
 import math
-from dataclasses import dataclass
+from dataclasses import dataclass, replace, asdict
 from itertools import combinations
 
 import torch
@@ -17,7 +17,7 @@ from torch.nn import functional as F
 from torch.utils.checkpoint import checkpoint
 
 from .encoder import ImageEvidenceEncoder, _indices
-from .native_fit import NativeTrainingScene
+from .native_fit import NativeTrainingScene, NativeInitialization, bind_native_initialization, _model_fingerprint
 from .profile_fit import SProfilePredictor, ProfileSchedule, fit_profiled
 from .total_shape import ShapeOutput
 
@@ -56,10 +56,13 @@ class NativeContextModel(nn.Module):
                  minimum_normalization=1e-30, gene_chunk=64, native_chunk=128,
                  checkpoint_response=True, graph_recipe_id=None,
                  max_context_values=30_000_000, max_response_values=8_000_000,
-                 max_native_values=30_000_000, model_family=MODEL_FAMILY):
+                 max_native_values=30_000_000, model_family=MODEL_FAMILY,
+                 precision_policy="encoder32_context64_v1"):
         super().__init__()
         if model_family != MODEL_FAMILY or encoder.get("mode") not in ("native_descriptor","native_prefix"):
             raise ValueError("explicit native contextual family and native evidence required")
+        if precision_policy!="encoder32_context64_v1":
+            raise ValueError("explicit mixed-role precision policy required")
         dimensions=locals().copy()
         for name in ("n_genes","components","basis_count","n_states","n_channels","component_width","hidden","recurrence_steps","gene_chunk","native_chunk","max_context_values","max_response_values","max_native_values"):
             value=dimensions[name]
@@ -128,6 +131,79 @@ class NativeContextModel(nn.Module):
     def predictor_class(self):
         return NativeContextPredictor
 
+    def refresh_config(self):
+        self.config["encoder"]=copy.deepcopy(self.encoder.config)
+        return self.config
+
+    def apply_precision_policy(self,device="cpu"):
+        # Role casts are explicit; no autocast/loss scaling is used.
+        self.to(device=device,dtype=torch.float64)
+        self.encoder.to(device=device,dtype=torch.float32)
+        self.refresh_config()
+        return self
+
+    def precision_state(self):
+        state={name:str(value.dtype) for name,value in self.state_dict().items()}
+        for name,value in self.state_dict().items():
+            expected=torch.float32 if name.startswith("encoder.") else torch.float64
+            if value.is_floating_point() and value.dtype!=expected:
+                raise ValueError("native production precision role mismatch: "+name)
+        return dict(policy=self.config["precision_policy"],state_dtypes=state)
+
+    def _context_view(self,context):
+        self.encoder.assert_current(context)
+        # Frozen dataclass replacement keeps actual identity/version binding;
+        # cast remains in autograd. Geometry is fixed and is not relabeled.
+        fields={name:getattr(context,name).to(dtype=torch.float64) for name in
+            ("unit_features","native_features","native_second_moment","native_geometry_features",
+             "full_summary","capture_summary","summary_features")}
+        return replace(context,**fields)
+
+    def validate_fit_initialization(self,groups):
+        self.precision_state()
+        binding=getattr(self,"initialization_binding",None)
+        if not isinstance(binding,NativeInitialization):
+            raise ValueError("complete production initialization binding required")
+        construction=getattr(self,"clean_initialization_receipt",None)
+        if not isinstance(construction,dict) or construction.get("state_sha256")!=binding.state_sha256 or bool(self.coefficients_ready):
+            raise ValueError("initializer-created clean complete state required; relabeling arbitrary fitted state is forbidden")
+        binding.validate(groups)
+        if tuple(groups)!=getattr(self,"initialization_fit_scope",None):
+            raise ValueError("initialization binding belongs to another actual fit scope")
+        if binding.state_sha256!=_model_fingerprint(self):
+            raise ValueError("complete model changed after clean initialization binding")
+        if self.encoder.prefix_backbone=="kaiko_block11":
+            if binding.supervision_ancestry!="image_only":
+                raise ValueError("proper tail must be freshly image-only initialized")
+            self.encoder.require_original_initial_tail()
+        elif binding.supervision_ancestry!="fresh":
+            raise ValueError("fixture initialization must be explicitly fresh")
+        return dict(binding=asdict(binding),construction=copy.deepcopy(construction),fit_scope=list(groups),precision=self.precision_state(),
+                    material=self.encoder.require_material_ready())
+
+    def parameter_multipliers(self,tail_factor):
+        if tail_factor!=.01:
+            raise ValueError("native production tail direction multiplier must be .01")
+        roles=[]
+        seen=set()
+        aliases=list(self.named_parameters(remove_duplicate=False))
+        if len({id(p) for _,p in aliases})!=len(aliases):
+            raise ValueError("aliased parameters prevent a disjoint role partition")
+        for name,p in self.named_parameters():
+            if id(p) in seen or not p.requires_grad:
+                raise ValueError("production parameters must be exhaustive, disjoint and trainable")
+            seen.add(id(p))
+            role=self.encoder.parameter_role(name[len("encoder."):]) if name.startswith("encoder.") else "context_response"
+            roles.append(dict(name=name,role=role,multiplier=tail_factor if role=="pretrained_tail" else 1.,
+                              dtype=str(p.dtype),values=p.numel()))
+        if len(seen)!=len(list(self.parameters())):
+            raise ValueError("parameter role partition incomplete")
+        return roles
+
+    def production_state(self):
+        return dict(precision=self.precision_state(),terminal_sha256=_model_fingerprint(self),
+                    material=self.encoder.require_material_ready())
+
     def reset_work(self):
         self.encoder.reset_work()
         self.work=dict(context_calls=0,recurrence_steps=0,edge_channel_visits=0,
@@ -147,6 +223,7 @@ class NativeContextModel(nn.Module):
         return .5*self.modulation_penalty*(self.modulation_bound*torch.tanh(self.raw_modulation)).square().mean()
 
     def native_context(self, context):
+        context=self._context_view(context)
         self.encoder.assert_current(context)
         if context.source_kind!="native_index" or context.atom_features is not None:
             raise ValueError("statistical native context cannot consume/fabricate atoms")
@@ -179,7 +256,7 @@ class NativeContextModel(nn.Module):
         return coefficients
 
     def _propagate(self,context,t):
-        x=context.unit_features
+        x=context.unit_features.to(dtype=torch.float64)
         n=x.shape[0]
         l,_,k=t.shape
         # Fixed undirected graph -> directed receiver/source rows. Self edges
@@ -190,7 +267,8 @@ class NativeContextModel(nn.Module):
         target,neighbor=torch.cat((target,isolated)),torch.cat((neighbor,isolated))
         if target.numel()*(2*x.shape[1]+1+k)>self.max_context_values:
             raise ValueError("complete neighbor-attention feature cap exceeded")
-        distance=(context.geometry.unit_coordinates[target]-context.geometry.unit_coordinates[neighbor]).square().sum(-1,keepdim=True).sqrt()
+        coordinates=context.geometry.unit_coordinates.to(device=x.device,dtype=x.dtype)
+        distance=(coordinates[target]-coordinates[neighbor]).square().sum(-1,keepdim=True).sqrt()
         edge_features=torch.cat((x[target],x[neighbor],torch.log1p(distance)),-1)
         score=self.attention_bound*torch.tanh(self.edge_net(edge_features))
         # Subtract one constant independent of row; exact row-stochastic P.
@@ -220,6 +298,7 @@ class NativeContextModel(nn.Module):
         return torch.einsum("lnsq,nsqg->lng",coefficients,b)
 
     def shape_from_context(self,context,*,gene_start=0,gene_stop=None):
+        context=self._context_view(context)
         gene_stop=self.n_genes if gene_stop is None else gene_stop
         if not 0<=gene_start<gene_stop<=self.n_genes:
             raise ValueError("native response gene block outside calibrated panel")
@@ -329,11 +408,25 @@ class NativeContextModel(nn.Module):
 
 
 class NativeContextPredictor(SProfilePredictor):
-    schema="virtualst.native_image_learning.native_contextual.predictor.v1"
+    schema="virtualst.native_image_learning.native_contextual.predictor.v2"
 
     def __init__(self,model,**kwargs):
         if not isinstance(model,NativeContextModel):
             raise ValueError("native contextual schema requires its exact family")
+        production=kwargs["receipt"].get("production_state")
+        if not isinstance(production,dict) or model.production_state()!=production:
+            raise ValueError("saved terminal precision/material/state identity mismatch")
+        if "production_initialization" not in kwargs["initialization"]:
+            raise ValueError("saved complete initialization ancestry absent")
+        ancestry=kwargs["initialization"]["production_initialization"]
+        bound=dict(ancestry["binding"])
+        bound["fit_group_ids"]=tuple(bound["fit_group_ids"])
+        binding=NativeInitialization(**bound)
+        binding.validate(tuple(kwargs["scaler"].fit_group_ids))
+        if ancestry.get("construction",{}).get("state_sha256")!=binding.state_sha256:
+            raise ValueError("saved clean-construction receipt and complete initialization digest disagree")
+        if tuple(ancestry["fit_scope"])!=tuple(kwargs["scaler"].fit_group_ids) or binding.seed!=kwargs["receipt"].get("initialization_seed"):
+            raise ValueError("saved initialization scope/seed differs from fitted state")
         super().__init__(model,**kwargs)
 
 
@@ -372,6 +465,7 @@ class NativeGenericContextModel(NativeContextModel):
         return .5*self.modulation_penalty*self.generic_gene.weight.square().mean()
 
     def shape_from_context(self,context,*,gene_start=0,gene_stop=None):
+        context=self._context_view(context)
         self.encoder.assert_current(context)
         if context.source_kind!="native_index" or context.atom_features is not None:
             raise ValueError("generic native shape requires native indices")
@@ -402,7 +496,7 @@ class NativeGenericContextModel(NativeContextModel):
 
 
 class NativeGenericContextPredictor(NativeContextPredictor):
-    schema="virtualst.native_image_learning.native_contextual_generic.predictor.v1"
+    schema="virtualst.native_image_learning.native_contextual_generic.predictor.v2"
 
 
 def model_from_config(config):
@@ -415,7 +509,7 @@ def model_from_config(config):
     raise ValueError("unknown native contextual family")
 
 
-def initialize_native_contextual(*,seed,config,dtype=torch.float64,device="cpu"):
+def initialize_native_contextual(*,seed,config,dtype=torch.float32,device="cpu"):
     if isinstance(seed,bool) or not isinstance(seed,int) or not 0<=seed<2**63 or dtype not in (torch.float32,torch.float64):
         raise ValueError("explicit seed and supported precision required")
     with torch.random.fork_rng(devices=[]):
@@ -426,16 +520,49 @@ def initialize_native_contextual(*,seed,config,dtype=torch.float64,device="cpu")
     return model
 
 
+def prepare_native_production(*,seed,config,original_state,provenance,fit_group_ids,source_identity,device="cpu"):
+    """Strict original14 installation BEFORE rolecast/refresh/complete binding."""
+    model=initialize_native_contextual(seed=seed,config=config,dtype=torch.float32,device=device)
+    if model.encoder.prefix_backbone!="kaiko_block11":
+        raise ValueError("production requires the strict original proper-tail route")
+    model.encoder.initialize_original_tail(original_state,provenance)
+    model.encoder.require_original_initial_tail()
+    model.apply_precision_policy(device)
+    model.initialization_binding=bind_native_initialization(model,supervision_ancestry="image_only",source_identity=source_identity,seed=seed)
+    model.clean_initialization_receipt=dict(operation="new_seeded_model_strict_original14_then_rolecast_then_complete_bind",
+        state_sha256=model.initialization_binding.state_sha256,material=model.encoder.require_material_ready())
+    model.initialization_fit_scope=tuple(fit_group_ids)
+    model.validate_fit_initialization(tuple(fit_group_ids))
+    return model
+
+
+def prepare_native_fixture(*,seed,config,fit_group_ids,source_identity,device="cpu"):
+    """Explicit freshly created small fixture; never claims original-tail ancestry."""
+    model=initialize_native_contextual(seed=seed,config=config,dtype=torch.float32,device=device)
+    if model.encoder.prefix_backbone=="kaiko_block11":
+        raise ValueError("random proper tail cannot be qualified as a fixture")
+    model.apply_precision_policy(device)
+    model.initialization_binding=bind_native_initialization(model,supervision_ancestry="fresh",source_identity=source_identity,seed=seed)
+    model.clean_initialization_receipt=dict(operation="new_seeded_small_fixture_then_rolecast_then_complete_bind",
+        state_sha256=model.initialization_binding.state_sha256,material=model.encoder.require_material_ready())
+    model.initialization_fit_scope=tuple(fit_group_ids)
+    return model
+
+
 def fit_native_contextual(model,scenes,*,schedule=ProfileSchedule(),identity):
     """Typed adapter to shared finite-CD objective/transaction; no copied learner."""
     if not isinstance(model,NativeContextModel) or not scenes or not all(isinstance(s,NativeContextTrainingScene) for s in scenes):
         raise ValueError("native contextual model and typed native training scenes required")
+    for scene in scenes:
+        patient=scene.evidence.identity.patient_id
+        if patient is not None and patient!=scene.group_id:
+            raise ValueError("known patient identity must match the independent fitting group")
     result=fit_profiled(model,scenes,schedule=schedule,identity=identity)
     if result.predictor is not None:
         fitted=result.predictor.model
         coefficients=fitted.density_coefficients
         coefficient_penalty=.5*schedule.coefficient_penalty*float(coefficients.square().sum())/fitted.coefficient_count
-        theta_penalty=.5*schedule.theta_penalty*math.fsum(float(p.detach().square().sum()) for p in fitted.parameters())
+        theta_penalty=.5*schedule.theta_penalty*math.fsum(float(p.detach().double().square().sum()) for p in fitted.parameters())
         model_penalty=float(fitted.regularization_loss().detach())
         decomposition=dict(half_raw_risk=result.receipt["accepted_objective"]-coefficient_penalty-theta_penalty-model_penalty,
             coefficient_penalty=coefficient_penalty,theta_penalty=theta_penalty,model_penalty=model_penalty,

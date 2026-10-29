@@ -1,49 +1,110 @@
 # VirtualST research plan
 
-Version19.3 / D401 /2026-10-29. One repository, one plan, two connected research outcomes. Deep innovation gpt-6-astra/low; organization, implementation and verification gpt-6.1-sol/high; optional gpt-6.1-terra/high for evidenced visual/computer-use/writing work. Fork none; no automatic fallback or runtime-identity claim. Work breakdown and completion contracts: coordination/research_hub_20261016/WORK_PACKAGES_D396.md.
+Version20.0 / D403 /2026-10-29. One repository, one active plan and one owner.
+Sol/high organizes/implements/verifies; Astra/low owns deep scientific innovation.
+Actual routing is knowledge/model_policy.json; requested settings are not hidden-runtime evidence.
 
-## L0 — Molecular mechanism and substantial useful improvement
+## L0 — Two connected outcomes, still UNPROVEN
 
-Outcome A: construct a new useful H&E-to-spatial-transcriptome algorithm from molecular transcription/formation, tissue morphology/spatial interaction and assay observation. Outcome B: improve the learning/inference method or paradigm substantially and produce a minimal real grouped demonstration of at least20% gain against the strongest matched-information control. Develop these in connected work packages; the prediction improvement and molecular interpretation have their own evidence. Improving a known method substantially is eligible innovation. D393 autonomous progress and exact-model/effort capacity retry persist. D394/D396 require original-method/project learning and sustained internal construction before concentrated experiments. The goal is NOT achieved. Scientific mainline and material resources remain user-owned.
+A useful H&E-to-native-ST algorithm grounded in molecular/tissue/observation
+formation, and a substantial method/learning improvement with minimally checked
+real grouped native-count MSE gain >=20% against the strongest distinct matched-
+information reference. Known foundations remain eligible for useful improvement.
+Small checks, source, resource admission and baseline ranking cannot complete it.
+Prediction gain and molecular mechanism have separate evidence.
 
-The achievement criterion will use a prospectively fixed real grouped native-count MSE comparison against the strongest matched-information control, with all group outcomes and adaptive/independence limits. Current prospective design favors a global equal-reported-group risk ratio; mean-case-relative improvement is separately reported. Neither toy computation, fit loss, published PCC/normalized MSE nor a weaker comparator can satisfy20%. Final endpoint/panel/roles/budgets must be frozen before new outcomes; no new ordinary phase approval is added.
+Latest direct user requires minimum REAL incremental discrimination of OUR
+innovation, substantial internal construction/reflection, big-direction innovation
+plus small whole-operation innovation and integration, and recent-dialogue
+extraction distilled into used skills. Every ACTUAL context compaction retains
+one verified fresh continuation, same sole repo/goal/current policy/ownership.
+No current compaction event is invented from history, compressed logs or age.
 
-## L1 — Learn original constructions and preserve actual evidence
+## L1 — Distinguish the objects and sustain owners
 
-D396 explicitly asks how OpenAI and Claude drive AI mathematical discoveries. W1 reads official research and actual prompt/proof/project artifacts, separates company reports from independently verified results, and transfers constructive parallel exploration, independent derivation/counterexample work, dependency-aware attention and durable state into this project. It does not transplant theorem-checking into biological validation. W0 maps the whole indexed failure history, with fresh selected evidence versus reused/indexed-only depth stated. Outputs live once in work/research_hub_20261016/d396_project_reorganization/.
+The scientific problem/estimand is H-only native captured expression. A paradigm
+organizes the problem/information/inference; an algorithm specifies finite
+learning/query; a model defines parameterized maps. Production and evidence enable
+and evaluate the operation. Keep these classifications explicit in node records.
 
-D388/D389 reconstruction remains dated15area/54source/116legacy metadata,92 historical entries at explicit fresh/reused depths,821 reading rows before D394 additions. It is not92 independent methods or exhaustive fresh reading. All earlier positive/negative outcomes remain recoverable.
+P0 broad direction: compare full response/formation learning with alternatives
+such as joint whole-scene total/allocation count laws; exact prior equivalence and
+H-learnability remain open. Read actual original Methods/code before claiming
+novelty. Do not lock root's favorite native model because its source exists.
 
-D394 source learning now covers6 substantial VirtualST cases,4 crossfield case families, historical source/result rereads and selected original iBOT/DINOv2/scVI methods. Primary papers, operative code, public revisions and review responses are separated from unknown private development chronology. Full records: work/research_hub_20261016/paradigm_evolution_20261026/{literature_vst,literature_transfer,failure_lessons}.md/jsonl. The bounded independent d394_factual_audit.json verifies selected historical/public-path facts. Learning must change full algorithms/information/validation order, not become a bibliography or a rapid variant-test loop.
+A-CAL small whole scientific node: native shared response + finite calibration;
+prototype-hull/normalization/cross-scene amplitude constructions, counterexamples,
+blind derivatives and owner repair are in d403_innovation_reanchor/. Current RMS
+amplitude branch is OPEN_CONSTRUCTION, not an implementation or release.
 
-Preserve corrections: C15 deliberately selected four-column ridge and did not test its broad GMRF; D172 soft count-MSE improved raw in the aggregate but only2/4 groups and still lost constant squared-error prediction, while deviance worsened4/4; D353 fixed-wide had7,115,239 active parameters including the trainable image tail and a positive17.212% case-relative fragment, below its prior strict20% criterion. A finite negative constrains its actual operation, not every possible reconstruction.
+PROD enabler: native candidate AND same-calibration generic require actual original14
+ancestry, encoder32/context64, complete finite-J gradients/.01taildirection,
+matched theta/c transactions and mixed saved-only schema. Source authored in
+native_contextual.py/profile_fit.py; one narrow actual-original14/invented-input
+joint PASSED, with no real RNA/images and no efficacy evidence. Engineering closure is not innovation/efficacy.
 
-## L2 — Complete plural objects, then faithful implementation
+Owners continue while consequential scientific joints have a concrete resolving
+operation. Keep source→operation→counterexample→repair→changed-consumer records.
+Use independent reconstruction/competitor work, integrate real corrections and
+preserve branches. No fixed draft/agent/token/round quota triggers validation.
 
-Mathematical authority: knowledge/methods/molecular_grounded_virtualst/LEARNING_SYNTHESIS.md. The shared ordered H object preserves local structure, neighbor/full-domain context and fitting-only preprocessing. E0 native descriptors/prefix remain native-index information; E1 disjoint image supports are a separate measure contract.
+## L2 — Minimum REAL increment before expanded comparison
 
-M is a strong ordinary native-mean learner. K7 retains the learned fixed-program positive decoder as a fresh controlled transfer, with proper original image-only tail initialization and adequate fitting opportunity. F-R is a global regularized morphology-function distribution; F-L is its explicit count-bound transfer. Global fitted q is legitimate state; a target-RNA scene q is not query input. An independently learned unconstrained quadratic kernel control Q is required; the exact same-estimator quadratic identity is only a sanity reference. No calibrated Bayesian uncertainty claim is made for F-R/Q.
+After coherent mechanism construction and actual production closure, freeze the
+smallest grouped development contrast capable of detecting useful increment in
+OUR candidate: strong independent same-information reference, SAME-calibration
+mechanism-generic/operation-removal control, full lawful inputs/native target and
+adequate finite fitting opportunity. Unknown reference ranking must be established
+from fitting-only or genuinely comparable evidence, not a weak hand-picked loser.
 
-S-a/S-b jointly learn full component formation/spatial shape and H-conditioned native density through a fixed-calibrated finite nonnegative block. Full sender/receiver/field/configuration, C0 normalization, Kronecker statistics and actual finite-solver derivatives remain. S source is frozen UNEXECUTED after the three-key observation-contract amendment. Source-measure S cannot silently consume overlapping native crops as atoms. Its reference-crop spatial bridge is conditionally feasible, not admitted or physically calibrated.
+A limited pilot signal is not the final >=20% result or independent confirmation.
+Keep all required group/control outcomes, early-stall/optimization incompleteness,
+resource/I/O failures and true scientific losses distinct. No new H outcome has
+been opened. The old adaptive F/H usage/panel/source/donor/pretraining limitations
+remain. Final primary is fixed before its executed comparison; do not substitute
+mean-relative for risk-ratio gain or change panel/controls after outcomes.
 
-D391 formation_capture/core+inputs+learner at eb41d58 has three old invented computational checks, no real efficacy. D392 EVOLUTION/five new modules and their checkers remain recoverable FROZEN_UNEXECUTED alternatives; they are not the locked answer and their checks are not automatically run.
+The old four-family44fit/68field study was an infrastructure/strong-reference
+procedure; it did NOT contain the new native candidate. It cannot establish OUR
+innovation. Its scientific run01 is terminal IOFAULT, not a scientific negative;
+it is not restarted by this plan. Preserve its full200stepM/A1 checkpoint and
+interrupted nextfit, all source/releases and supervisor evidence. No Htruth read.
 
-## L3 — Current concrete construction and next evidence
+## L3 — Current concrete work and evidence
 
-1. W0/W1/W2 are explicitly delegated independent research scopes: Sol/high historical failure/implementation audit; Sol/high official AI-discovery learning; Astra/low molecular construction. Prior V035 scientific writers are absent in the current live agent inventory. Preserve their partial source. D396 reports must change a concrete method or work dependency, not merely add references.
-2. W2/W3 complete molecular mechanism and morphology information; W4 closes full native_image_learning chains under Sol/high implementation, with Astra/low for deep reconstruction. Retain strong M/K/F/Q controls and complete S rather than selecting a family because its code exists. Fit/query/atomic persistence, actual work/failure state and source identity are parts of the learner. observation.py keeps assay_id/count_unit_id/capture_convention_id outside H features and consistent across fit/save/query/scoring.
-3. Preserve whole information and gradients within local15.70GiB RAM/8188MiB GPU: CPU prefix staging, local chunk/checkpoint, S gene-block full replay, F scene streaming/anchor-adjoint replay. Count transfers/recomputation. New sources are authored/unexecuted or under static closure, with no Python scientific process.
-4. W5 after complete source closure resolves only concrete mathematical/integrated questions at the whole learner interface. W6 finalizes prospective_native_comparison.md/json and selected real-input admission from actual APIs. These are ordinary authorized dependencies. Mathematical/invented checks establish computational behavior; the real comparison establishes measured development benefit.
-5. W6 seals all required H predictions before once-only held truth access and independent saved-only scoring. Strong same-information M/F/Q/K and constant remain eligible, with every required control/scene completed. F-only grouped selection, clean initializer ancestry and terminal objective/cost diagnosis address earlier incomplete optimization. Existing F/H is adaptive development. Preserve each failed study and reconstruct the responsible operation when necessary. W7 expands independent evidence after a meaningful result; its distant design remains provisional.
+1. Recent50 inventory: all42 VirtualST original sessions located/indexed, keyraw
+   human corrections and outcomes distilled at explicit depth;8 unrelated chats
+   redacted index-only. No claim of full fresh tool-body reading in42logs.
+2. Fresh original AI-discovery learning covers OpenAI/Claude and AlphaEvolve,
+   FunSearch/co-scientist with source/process/access limits. Transfer actual
+   whole-problem ownership, search memory and independent counterexample/repair;
+   software/proof/company reports do not validate biological usefulness.
+3. Existing scientific-brainstorming/construction-learning, research-engineering,
+   context-compression and dispatch skills backed up and revised. Four format
+   validations, link checks and independent three-case forward test completed;
+   static validity is not scientific success. Preserve UI auto-discovery/licenses.
+4. Production joint and owned temporary-file scan regression are complete at
+   their narrow scope; no additional validation campaign is released. The scanner repair is metadata-only:400publications/274scans pass,
+   unexpectedmissing/permission/alias failures remain rejected. No bigstudy restart.
+5. Integrate broad direction + small-node blind repair before selecting exact
+   candidate/pilot. Record the next minimal REAL contrast with named data/controls,
+   endpoint/roles/budget/initializers/source and failure interpretation; then execute
+   under existing LOCAL authority without a new ordinary approval stage.
 
-## Inputs, resources and continuity
+## Resource, continuity and original evidence
 
-Existing metadata/stat audit locates original Kaiko image-only native-prefix local/context[N,197,768] for8cases/3487 supports, with logical missing members mapped to present same-size canonical files. This is not payload-integrity/ready-load evidence and is not an atom/cell cache. Old RNA-trained F4/B-C tails are distinct from original image-only ancestry and cannot contaminate held inner groups. RawH8sections/11aliaspaths remain protected. Pitch200um is known; capture diameter/JPEGmpp/registration remain UNKNOWN, with declared convention/sensitivity rather than invented100um.
+User explicitly chose LOCAL complete computational optimization; serverOFFLINE.
+No install/large acquisition/newencoder/realatomextraction/delete/Binempty/public
+release/contact authorized. Preserve15.70GiBRAM/8188MiBGPU full-information design.
+Native overlapping crops are E0 information, not E1 physical atoms; pitch200um,
+diameter/mpp/registration UNKNOWN. All original positives/negatives remain indexed,
+including C15 deliberate ridge, D172mixed endpoints/groups and D35317.212%fragment.
 
-ServerOFFLINE; no install, large acquisition, new real foundation encoder/atom extraction, deletion or Bin emptying is released by this plan. Local existing-input work needed for the goal proceeds in its explicit frozen scope; count adapter/late-block work. Reviewed owned-private sync is authorized. V036 actualID01a186ed-417b-7921-89f7-9e0850b42dd7 is sole owner after accepted D397 actual-ID FINAL_ACK; V035/V034/V033 permanentALLSTOP after transfer. One actual V035 compaction and exactly one V036 creation are confirmed: root35/app25. Both integrated cadence reviews completed at35/25 with bounded current/reused coverage: d396_project_reorganization/hub036_integrated_review.json; next40/30. Reading/manual review creates no event. V036 get_goal returned null and create_goal established a new active goal; parent usageLimited remains historical and not complete. No goal resumption is claimed.
+V03601a186ed-417b-7921-89f7-9e0850b42dd7 sole owner; predecessors permanentALLSTOP.
+Actual counters36/25 before one successor; prior35/25 review completed; next40/30. Current terminal supervisor
+FAILED after1741.672s on owned allocatorUUID.tmp path.stat race; samechildPIDgone,
+Htruth0. A stale RUNNING childstate is not live evidence. Preserve the old run,
+sourceunionv009/code4a4fa7a and private checkpointba403aa. New production refinement passed only its17source narrow joint; the held pilot
+entrypoint is unexecuted. Do not claim either passed historical33source checks.
 
-D399 active reconstruction: full44/68 invented interface and R-C derivative/persistence checks passed at unionv005; actual four-family3update qualifier completed without Htruth but failed unchanged runtime price (worst13.532s). Complete owned evidence admission/version guards and uniform batch48 computational staging now replace repeated payload scans/batch8; no information/panel/precision/step/control reduction. Native contextual captured-stock plus same-calibration generic operator is authored as a separate native-index candidate, not E1 atoms or an automatically added real arm. Next collectively frozen necessary cache/native/FQ derivative/interface check, then actual resource requalification; keep the existing concentrated four-family comparison and two-goal authority.
-
-D400 immediate LOCAL slice: complete and verify exact accepted-postobjective encoder graph reuse for all M/K7/F/Q at unchanged model/input/dispatch state. DefaultK0reference, proposedfirstK4 topriceactualmemory; no information/precision/step/control reduction. Two-update constructed pipeline verifies actualoriginal14 graph consumption. Serverpermission remains pending andserverOFFLINE; sourceproof/resourcefeasibility/real>=20% remain separate.
-
-D401 next: new twelve-update family-specific resource estimator (fixed2x observed max+setup/reserve), prospectively recorded after oldglobal4x failure. Full200/600updates/controls/precision/hard6h72h limits unchanged; priorfailures retained. If newqualificationfails, retain it and diagnose concretecost or waitfor material resource choice, not arbitrarymargin reduction.
+LATEST DIRECT USER OVERRIDE: validationpreparation waspremature; no realpilot release until sustained broad/small innovation andintegration actuallyclosed. CurrentS0prepared configuration explicitlyHELD,notlaunched. Continue OPENscientificnodes; production/softwarepass isnotmaturity. Preserve originalgoals andoldfailures, no ordinaryhumanapprovalstageintroduced.

@@ -28,6 +28,8 @@ Read current thread registry before dispatch; independent scopes only. Root inte
 
 Authorized owned-private sync checks actual diff/staging/branch, sensitive patterns, bytes and relevant validation; verify account/private destination/remote result. No force/public/PR/contact/automation beyond scope. Raw data/weights/restricted papers/credentials remain outside Git.
 
-At an observed actual compaction save/verify a compact active checkpoint and create one successor under docs/agents/continuation.md. V035 now observed one actual compaction: root35/app24 before successor; both integrated cadence triggers due at35/25 after atomic transfer. Receipt manifests/continuation_20261029_hub_v035.json tracks this event. Reading old history creates no event.
+At an observed actual compaction save/verify a compact active checkpoint and create one successor under docs/agents/continuation.md. V036 now observed one actual compaction, root36/app25 before exactly one successor; prior35/25 review complete, next40/30. Receipt manifests/continuation_20261029_hub_v036.json deduplicates this event. Historical flags create no event.
+
+D403 latest human correction: sustain broad-direction and small whole-mechanism construction, independent counterexample/repair and actual integration. The prepared S0 real pilot is HELD and NEVER launched. Production/code checks do not establish scientific maturity; current action is scientific construction, with original two goals unchanged.
 
 Exact old rules: `archive/project_reset_20261024/records_before_reset/AGENTS.md`. This current file supersedes repeated folder-copy/history/checkpoint workflows; original scientific outcomes and authorizations remain traceable.

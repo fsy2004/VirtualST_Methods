@@ -348,10 +348,16 @@
     "canonical_checkpoint_commit": "025ada8e062b2f955b8ee3452e7ba46e86d9ea21"
   },
   "last_qualification": {
-    "run": "work/research_hub_20261016/native_e0_concentrated_20261029/qualification_run01",
-    "outcome": "ALL4_THREEUPDATES_RELOAD_DONE_RESOURCE_TIME_REJECTED",
+    "run": "work/research_hub_20261016/native_e0_concentrated_20261029/qualification_run02",
+    "outcome": "ALL4_THREEUPDATES_RELOAD_DONE_TIME_PRICE_REJECTED",
+    "worst_update_seconds": 10.906,
     "H_truth_accesses": 0,
-    "worst_update_seconds": 13.532,
-    "new_real_comparison": "NOT_STARTED"
+    "source_union": "work/research_hub_20261016/d396_project_reorganization/native_e0_source_union_v007.json"
+  },
+  "pending_resource_choice": {
+    "proposal": "work/research_hub_20261016/d396_project_reorganization/native_e0_remote_resource_proposal.json",
+    "server_authorized": false,
+    "server": "OFFLINE",
+    "ordinary_local_work": "AUTHORIZED"
   }
 }

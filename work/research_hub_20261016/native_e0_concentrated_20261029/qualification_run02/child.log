@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\tools\research_hub_20261016\qualify_native_e0.py", line 529, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\tools\research_hub_20261016\qualify_native_e0.py", line 502, in main
+    result = qualify(design=design, inputs=inputs, identity=identity, source_pins_map=pins,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\tools\research_hub_20261016\qualify_native_e0.py", line 356, in qualify
+    raise RuntimeError("full200/600-update comparison does not fit prospective caps")
+RuntimeError: full200/600-update comparison does not fit prospective caps

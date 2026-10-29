@@ -100,8 +100,8 @@ Native overlapping crops are E0 information, not E1 physical atoms; pitch200um,
 diameter/mpp/registration UNKNOWN. All original positives/negatives remain indexed,
 including C15 deliberate ridge, D172mixed endpoints/groups and D35317.212%fragment.
 
-V03601a186ed-417b-7921-89f7-9e0850b42dd7 sole owner; predecessors permanentALLSTOP.
-Actual counters36/25 before one successor; prior35/25 review completed; next40/30. Current terminal supervisor
+V03701a18825-2c92-7441-86fe-a9016b6d6e27 sole owner on FINAL_ACK; predecessorsALLSTOP.
+Actual counters36/26 after one successor; prior35/25 review completed; next40/30. Current terminal supervisor
 FAILED after1741.672s on owned allocatorUUID.tmp path.stat race; samechildPIDgone,
 Htruth0. A stale RUNNING childstate is not live evidence. Preserve the old run,
 sourceunionv009/code4a4fa7a and private checkpointba403aa. New production refinement passed only its17source narrow joint; the held pilot

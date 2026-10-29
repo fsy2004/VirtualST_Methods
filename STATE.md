@@ -46,11 +46,12 @@ realatomextraction/delete/Binempty/publicrelease/contact. E0crops are not E1atom
 diameter/mpp/registration unknown, globaldonor/pretraining overlap unresolved;
 F/H adaptive development, no independent confirmation claim.
 
-V036 remains sole writer pending actual-ID READY/FINAL_ACK. All3 currently visible
-subagents COMPLETE; no competing writers. One ACTUAL compaction now observed,
-counter36/app25 before one required successor; next integrated reviews40/30.
-Receipt manifests/continuation_20261029_hub_v036.json deduplicates this event.
-Last verified private commit ba403aa; newer work must not be called remotely synced.
-Next scientific work after atomic transfer: resume sustained P0/A-CAL original
-learning, derive a complete operation resolving the identified joints, independently
-challenge/repair and integrate. Do not infer validation release from prepared files.
+V03701a18825-2c92-7441-86fe-a9016b6d6e27 becomes sole writer on actual-ID
+FINAL_ACK dispatch; V036 then permanent ALLSTOP. Child READ_ONLY_READY41/41 and
+root independent41/41 MATCH. Actual counter36/app26, next reviews40/30; exactly
+one successor created. Receipt manifests/continuation_20261029_hub_v036.json.
+Checkpoint aa3f74b privately verified exact commit/tree/15changedrawblobs; final
+ownership commit sync requires its fresh receipt, no stale blanket sync claim.
+Next scientific work: resume sustained P0/A-CAL original learning, derive complete
+operations resolving the identified joints, independently challenge/repair and
+integrate. Prepared pilot remains HELD, not permission to launch validation.

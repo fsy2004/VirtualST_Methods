@@ -1,16 +1,16 @@
 {
   "schema": "virtualst.thread_registry.v2",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "V036_SOLE_OWNER_ACTUAL_COMPACTION_SUCCESSOR_PENDING",
+  "coordination_status": "V037_SOLE_OWNER_ON_FINAL_ACK_DISPATCH_V036_PERMANENT_ALLSTOP",
   "central_hub": {
-    "thread_id": "01a186ed-417b-7921-89f7-9e0850b42dd7",
+    "thread_id": "01a18825-2c92-7441-86fe-a9016b6d6e27",
     "host": "local",
-    "title": "VirtualST 项目中枢 V036：分子机制与学习范式分工推进",
-    "canonical_ownership": "SOLE_CANONICAL_SOURCE_TEST_INDEX_GIT_OWNER_V036_AFTER_D397_FINAL_ACK",
+    "title": "VirtualST 项目中枢 V037：持续机制创新与独立修复整合",
+    "canonical_ownership": "SOLE_CANONICAL_SOURCE_TEST_INDEX_GIT_OWNER_V037_ON_ACTUAL_ID_FINAL_ACK",
     "latest_decision": "D403",
-    "status": "SOLE_ACTIVE_OWNER_FINAL_ACK_ACCEPTED",
-    "continuation_receipt": "manifests/continuation_20261029_hub_v035.json",
-    "predecessor_thread_id": "01a1768c-c596-7430-bd7a-51d543082be3",
+    "status": "FINAL_ACK_PREPARED_OWNERSHIP_EFFECTIVE_ON_DISPATCH",
+    "continuation_receipt": "manifests/continuation_20261029_hub_v036.json",
+    "predecessor_thread_id": "01a186ed-417b-7921-89f7-9e0850b42dd7",
     "predecessor_canonical_writes": "PERMANENT_ALLSTOP_AFTER_FINAL_ACK_DISPATCH"
   },
   "method_worker": {
@@ -334,8 +334,12 @@
     "scientific_execution": "NONE"
   },
   "pending_successor": {
-    "thread_id": null,
-    "status": "ONE_CREATION_PENDING_CURRENT_ACTUAL_EVENT",
+    "thread_id": "01a18825-2c92-7441-86fe-a9016b6d6e27",
+    "host": "local",
+    "title": "VirtualST 项目中枢 V037：持续机制创新与独立修复整合",
+    "requested_model": "gpt-6.1-sol",
+    "effort": "high",
+    "status": "READ_ONLY_READY41_MATCH_FINAL_ACK_PREPARED",
     "receipt": "manifests/continuation_20261029_hub_v036.json"
   },
   "predecessor_v035": {
@@ -381,5 +385,10 @@
     "A_CAL": "OPEN_CONSTRUCTION",
     "production": "NARROW_JOINT_PASS_NOT_SCIENCE",
     "workers": "ALL3_VISIBLE_AGENTS_COMPLETE_NO_WRITERS"
+  },
+  "predecessor_v036": {
+    "thread_id": "01a186ed-417b-7921-89f7-9e0850b42dd7",
+    "status": "PERMANENT_ALLSTOP_ON_FINAL_ACK_DISPATCH",
+    "canonical_checkpoint_commit": "aa3f74b74fed97c908f3c0a59d184900aca9a124"
   }
 }

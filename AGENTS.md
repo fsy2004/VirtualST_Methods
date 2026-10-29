@@ -1,6 +1,6 @@
 # VirtualST operating rules
 
-Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. One PLAN and active implementation frontier. V036 root owns canonical/source/test/index/Git on D397 actual-ID FINAL_ACK dispatch after47/47 READY verification; V035/V034/V033 predecessors are permanent ALLSTOP after their transfers. Chinese conversation, English files. Current PLAN/STATE/project.json govern; archived queues do not execute.
+Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. One PLAN and active implementation frontier. V037 owns canonical/source/test/index/Git on actual-ID FINAL_ACK dispatch after41/41 READY verification; V036 and earlier predecessors are permanent ALLSTOP after their transfers. Chinese conversation, English files. Current PLAN/STATE/project.json govern; archived queues do not execute.
 
 ## Science
 
@@ -28,7 +28,7 @@ Read current thread registry before dispatch; independent scopes only. Root inte
 
 Authorized owned-private sync checks actual diff/staging/branch, sensitive patterns, bytes and relevant validation; verify account/private destination/remote result. No force/public/PR/contact/automation beyond scope. Raw data/weights/restricted papers/credentials remain outside Git.
 
-At an observed actual compaction save/verify a compact active checkpoint and create one successor under docs/agents/continuation.md. V036 now observed one actual compaction, root36/app25 before exactly one successor; prior35/25 review complete, next40/30. Receipt manifests/continuation_20261029_hub_v036.json deduplicates this event. Historical flags create no event.
+At an observed actual compaction save/verify a compact active checkpoint and create one successor under docs/agents/continuation.md. V036 now observed one actual compaction, root36/app26 after exactly one successor; prior35/25 review complete, next40/30. Receipt manifests/continuation_20261029_hub_v036.json deduplicates this event. Historical flags create no event.
 
 D403 latest human correction: sustain broad-direction and small whole-mechanism construction, independent counterexample/repair and actual integration. The prepared S0 real pilot is HELD and NEVER launched. Production/code checks do not establish scientific maturity; current action is scientific construction, with original two goals unchanged.
 

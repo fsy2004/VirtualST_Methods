@@ -1,15 +1,15 @@
 # V036 continuation checkpoint — D403 / 2026-10-29
 
 SOLE repo C:/Users/fsy/Desktop/VirtualST_Methods. The projectless chat directory is
-placement only. One PLAN and canonical writer; no clone/worktree. V036 remains
-owner until actual-ID FINAL_ACK; successor READ_ONLY until then. Policy is live
+placement only. One PLAN and canonical writer; no clone/worktree. V03701a18825-2c92-7441-86fe-a9016b6d6e27 becomes sole owner on actual-ID
+FINAL_ACK dispatch; V036 then permanent ALLSTOP. Child41/41 and root41/41 MATCH. Policy is live
 knowledge/model_policy.json: Sol/high organization/implementation/verification,
 Astra/low deep innovation; optional Terra/high for evidenced relevant work. No
 automatic fallback or hidden-runtime identity claims. Chinese chat, English files.
 
 An ACTUAL new automatic-compaction summary is observed in V036 now. Receipt
 manifests/continuation_20261029_hub_v036.json records exactly one child. Root36,
-app25 before creation; prior35/25 review complete, next40/30. Read FULL mandate
+app26 after exactly one creation; prior35/25 review complete, next40/30. Read FULL mandate
 and FULL PLAN separately, then principles/STATE/liveGit and this checkpoint.
 
 LATEST HUMAN: '我之前要求的你都完成了吗。为什么又开始做验证了'. Answer: NO,
@@ -87,5 +87,5 @@ Next: after verified atomic transfer resume P0 and A-CAL with whole-operation ow
 originalMethods and independent constructive challenge. Resolve actual mathematical
 joints and integrate a usable complete learning/query mechanism before validation
 preparation. No fixed rounds/drafts/agentcount/tokenquota/sleep makes it mature.
-Scientific goal remains active. Last private actual ba403aa; current checkpoint is
-local pending fresh private sync. Do not claim private sync without remote evidence.
+Scientific goal remains active. Checkpoint aa3f74b is privately verified exact commit/tree/15changedrawblobs;
+final ownership-commit sync has its own later receipt. Do not claim private sync without remote evidence.

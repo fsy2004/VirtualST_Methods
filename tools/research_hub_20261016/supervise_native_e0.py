@@ -30,7 +30,37 @@ def write_json(path, value):
 
 
 def read_json(path, cap=16*1024**2):
-    with Path(path).open("rb") as stream:
+    # A live telemetry reader must allow the writer's atomic rename/delete.
+    # Python's ordinary Windows open does not request FILE_SHARE_DELETE.
+    if os.name == "nt":
+        import ctypes
+        import msvcrt
+        from ctypes import wintypes
+        kernel = ctypes.WinDLL("kernel32", use_last_error=True)
+        kernel.CloseHandle.argtypes = (wintypes.HANDLE,)
+        kernel.CloseHandle.restype = wintypes.BOOL
+        create = kernel.CreateFileW
+        create.argtypes = (wintypes.LPCWSTR, wintypes.DWORD, wintypes.DWORD,
+                           wintypes.LPVOID, wintypes.DWORD, wintypes.DWORD, wintypes.HANDLE)
+        create.restype = wintypes.HANDLE
+        deadline = time.monotonic()+1.
+        while True:
+            handle = create(str(Path(path)), 0x80000000, 0x1|0x2|0x4, None, 3, 0x80, None)
+            if handle != ctypes.c_void_p(-1).value:
+                break
+            code = ctypes.get_last_error()
+            if code not in (5,32,33) or time.monotonic()>=deadline:
+                raise ctypes.WinError(code)
+            time.sleep(.005)
+        try:
+            fd = msvcrt.open_osfhandle(handle, os.O_RDONLY|os.O_BINARY)
+        except BaseException:
+            kernel.CloseHandle(handle)
+            raise
+        stream = os.fdopen(fd, "rb")
+    else:
+        stream = Path(path).open("rb")
+    with stream:
         raw = stream.read(cap+1)
     if len(raw) > cap:
         raise ValueError("metadata byte cap")

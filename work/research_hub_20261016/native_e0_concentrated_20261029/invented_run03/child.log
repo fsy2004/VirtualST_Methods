@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\tools\research_hub_20261016\qualify_native_e0.py", line 485, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\tools\research_hub_20261016\qualify_native_e0.py", line 443, in main
+    result = module.run_check(design=design, root=run_root/"invented", original_tail_loader=tail,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\work\research_hub_20261016\d396_project_reorganization\check_study_controller.py", line 105, in run_check
+    audit = run_study(design, inputs, identity, output, source_pins=source_pins,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\src\virtualst\native_image_learning\study_controller.py", line 299, in run_study
+    checkpoint = fit_one(key, family, config, 41, cases, d['resources']['inner_steps'])
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\src\virtualst\native_image_learning\study_controller.py", line 279, in fit_one
+    raise RuntimeError('required fit incomplete; saved last state: '+key)
+RuntimeError: required fit incomplete; saved last state: inner/F/0/A1

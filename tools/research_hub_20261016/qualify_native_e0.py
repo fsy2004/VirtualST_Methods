@@ -388,7 +388,12 @@ def main(argv=None):
     metadata_pin(root, config, config["design"])
     design = read_json(inside(root, config["design"]))
     sys.path.insert(0, str(root/"src"))
+    # All families share deterministic CUDA reductions. The actual neighbor
+    # replay discriminator found float32 index_add atomics varied at fixed H
+    # and parameters; do not hide this by widening F/Q replay tolerances.
+    os.environ["CUBLAS_WORKSPACE_CONFIG"] = ":4096:8"
     import torch
+    torch.use_deterministic_algorithms(True)
     from virtualst.native_image_learning.study_controller import atomic_json, run_study
     from virtualst.native_image_learning.study_identity import StudySourceIdentity, identity_digest
     device = "cuda:"+str(config.get("gpu_device_index", 0))
@@ -402,7 +407,9 @@ def main(argv=None):
     admission.mkdir(exist_ok=False)
     allocator = Allocator(run_root, launch, device)
     atomic_json(run_root/"runtime.json", dict(runtime, executable=sys.executable, version=sys.version,
-        cuda_runtime=torch.version.cuda, device_name=torch.cuda.get_device_name(device), launch_id=launch["launch_id"]))
+        cuda_runtime=torch.version.cuda, device_name=torch.cuda.get_device_name(device), launch_id=launch["launch_id"],
+        deterministic_algorithms=torch.are_deterministic_algorithms_enabled(),
+        cublas_workspace_config=os.environ["CUBLAS_WORKSPACE_CONFIG"]))
     inputs = None
     try:
         allocator.start_polling()

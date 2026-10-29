@@ -1,0 +1,22 @@
+{
+  "scope": "INVENTED_OPERATOR_ONLY_NO_EFFICACY",
+  "operation": "actual ImageEvidenceEncoder._neighbors",
+  "source_sha256": "9d8d7d0c06baab2f852ed7d1cfa3d39fa07efc19fa7a4a0d62ee6e0dd9b2ec5e",
+  "runtime_torch": "2.6.0+cu124",
+  "records": [
+    {
+      "deterministic_algorithms": false,
+      "repeats": 64,
+      "unequal_replays": 63,
+      "max_absolute_difference": 1.1920928955078125e-07
+    },
+    {
+      "deterministic_algorithms": true,
+      "repeats": 64,
+      "unequal_replays": 0,
+      "max_absolute_difference": 0.0
+    }
+  ],
+  "peak_allocated_bytes": 958976,
+  "real_inputs_read": false
+}

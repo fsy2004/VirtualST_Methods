@@ -26,8 +26,25 @@
     "status": "COMPLETE_STOPPED_V014_PATIENT_TRANSFER_PACKET_ACCEPTED"
   },
   "authorized_internal_messages": true,
-  "scientific_environment_jobs_pending": false,
-  "current_scientific_process": null,
+  "scientific_environment_jobs_pending": true,
+  "current_scientific_process": {
+    "schema": "virtualst.live_study_owner.v1",
+    "verified_at": "2026-10-29T12:57:59.115633+00:00",
+    "run_root": "work/research_hub_20261016/native_e0_concentrated_20261029/study_run01",
+    "exec_session_id": 13277,
+    "supervisor_pid": 35128,
+    "supervisor_create_time": 1793278416.8161006,
+    "child_pid": 31892,
+    "child_create_time": 1793278417.0562816,
+    "source_union": "work/research_hub_20261016/d396_project_reorganization/native_e0_source_union_v009.json",
+    "source_commit": "4a4fa7a",
+    "release": "work/research_hub_20261016/d396_project_reorganization/native_e0_real_release_v001.json",
+    "qualification": "work/research_hub_20261016/native_e0_concentrated_20261029/qualification_run04/supervisor_result.json",
+    "phase": "fit/inner/M/0/A1",
+    "H_truth": "SEALED",
+    "source_writes": "ALLSTOP_WHILE_RUNNING",
+    "restart": "FORBIDDEN_ON_OBSERVATION_TIMEOUT; verify same PID/create-time or same execsession, never reset run. No verified optimizer resume API."
+  },
   "resource_repair_queue": "CANCELLED_BY_DIRECT_USER_D363_RESET",
   "current_scientific_frontier": {
     "method_id": "state_dependent_molecular_formation_capture",
@@ -348,10 +365,11 @@
     "canonical_checkpoint_commit": "025ada8e062b2f955b8ee3452e7ba46e86d9ea21"
   },
   "last_qualification": {
-    "run": "work/research_hub_20261016/native_e0_concentrated_20261029/qualification_run03",
-    "outcome": "ALL4_COMPLETE3UPDATES_GRAPHUSE_CONFIRMED_OLD4X_PRICE_FAILED",
-    "worst_update_seconds": 9.391,
-    "H_truth_accesses": 0
+    "run": "work/research_hub_20261016/native_e0_concentrated_20261029/qualification_run04",
+    "policy": "family_max11_margin2_v1",
+    "status": "COMPLETE_QUALIFIED_12UPDATES_EACH_NO_H_TRUTH",
+    "projected_seconds": 252678.7800000138,
+    "prior_global4x_failures": "UNCHANGED"
   },
   "pending_resource_choice": {
     "proposal": "work/research_hub_20261016/d396_project_reorganization/native_e0_remote_resource_proposal.json",

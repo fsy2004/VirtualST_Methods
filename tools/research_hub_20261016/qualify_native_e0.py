@@ -10,6 +10,7 @@ import copy
 import gc
 import hashlib
 import importlib.metadata
+import importlib.util
 import json
 import os
 from pathlib import Path
@@ -408,7 +409,6 @@ def main(argv=None):
         tail = original_tail_loader(root, config, design, source_id, admission)
         if args.mode == "invented":
             # Explicit path in the frozen union; no arbitrary module plugin.
-            import importlib.util
             import tempfile
             from contextlib import redirect_stdout
             contextual = inside(root, "work/research_hub_20261016/d396_project_reorganization/check_contextual_response.py")

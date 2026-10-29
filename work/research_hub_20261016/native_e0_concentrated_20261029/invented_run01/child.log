@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\tools\research_hub_20261016\qualify_native_e0.py", line 485, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\Users\fsy\Desktop\VirtualST_Methods\tools\research_hub_20261016\qualify_native_e0.py", line 383, in main
+    runtime = {name: importlib.metadata.version(name) for name in ("torch", "numpy", "psutil")}
+                     ^^^^^^^^^
+UnboundLocalError: cannot access local variable 'importlib' where it is not associated with a value

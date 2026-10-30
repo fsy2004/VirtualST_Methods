@@ -1,3 +1,8 @@
+CURRENT V039 / PLAN21.6: work/research_hub_20261016/d405_integration_v039.md
+contains implemented controls/programme learner, independent repairs and the
+ongoing whole conditional-allocation learning operation. No real gain/release.
+Earlier V038 version scopes below remain preserved.
+
 # D405: complete construction and applied discovery learning
 
 2026-10-31. Sole owner V038; PLAN21.4. Both complete goals ACTIVE/UNPROVEN:

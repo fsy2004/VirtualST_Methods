@@ -1,3 +1,15 @@
+V039 current construction / D405 / PLAN21.6 /2026-10-31
+Both complete goals ACTIVE/UNPROVEN. Verified atomic transfer accepted7 finalpins.
+New full-H Gamma/programme prototype14 invented checks; same-param marginal
+NB control28; exact SMALL discrete-source reference20 after independent repairs.
+No real benefit, adequate scientific fitting or memory admission follows.
+Source-free conditional allocation now covers unknown-emission activity and
+ALL-panel native means with separate H-only total; implementation in progress.
+Current authoritative frontier/limitations: work/research_hub_20261016/d405_integration_v039.md.
+NEXT: integrate complete conditional learner and meaningful strong free-head
+controls, resolve useful learning assumptions; no old engineering/realpilot release.
+LOCAL/serverOFFLINE,7parked unchanged,root38/app28,next40/30; no new event.
+Earlier bodies below retain historical scope.
 FINAL TRANSFER /2026-10-31: V039 01a18e51-a8ab-7540-9878-c93a01ae34b2 becomes sole canonical/source/
 index/Git owner ON actual-ID FINAL_ACK dispatch. V038 01a18d4e-65ba-7f81-b3ad-e31230d300d2 is then permanent
 ALLSTOP. Both independently matched37 critical+7 parked pins. Root38/app28,

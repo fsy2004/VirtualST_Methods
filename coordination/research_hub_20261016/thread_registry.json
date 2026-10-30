@@ -8,7 +8,7 @@
     "title": "VirtualST 项目中枢 V039：完整创新与程序共活动学习",
     "canonical_ownership": "SOLE_OWNER_V039_ON_ACTUAL_ID_FINAL_ACK_DISPATCH",
     "latest_decision": "D405",
-    "status": "READY_VERIFIED_OWNER_ON_FINAL_ACK_DISPATCH",
+    "status": "SOLE_OWNER_V039_D405_CONSTRUCTION_ACTIVE",
     "continuation_receipt": "manifests/continuation_20261031_hub_v038.json",
     "predecessor_thread_id": "01a18d4e-65ba-7f81-b3ad-e31230d300d2",
     "predecessor_canonical_writes": "PERMANENT_ALLSTOP_AFTER_FINAL_ACK_DISPATCH"
@@ -516,6 +516,51 @@
       "scope": "d405_blind_mechanism.md/json",
       "status": "SCOPED_WRITER_STOPPED_INITIAL_BLIND_THEN_COMPARISON",
       "effort": "low"
+    }
+  ],
+  "v039_scopes": [
+    {
+      "id": "/root/programme_learning",
+      "status": "COMPLETED_STOPPED",
+      "files": [
+        "work/research_hub_20261016/d405_programme_learning_v039.md",
+        "work/research_hub_20261016/d405_programme_learning_v039.json"
+      ],
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "purpose": "Complete scientific learning mechanism and constructive source-confounding repair"
+    },
+    {
+      "id": "/root/joint_controls",
+      "status": "COMPLETED_STOPPED_CONTROLS_AND_READONLY_REVIEW",
+      "files": [
+        "work/research_hub_20261016/d405_joint_controls_v039.py",
+        "work/research_hub_20261016/d405_joint_controls_v039_check.py",
+        "work/research_hub_20261016/d405_joint_controls_v039_result.json",
+        "work/research_hub_20261016/d405_joint_controls_v039_result.md"
+      ],
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "purpose": "Same-parameter per-gene marginal teacher removal"
+    },
+    {
+      "id": "/root/programme_prototype",
+      "status": "RUNNING_ALLOCATION_IMPLEMENTATION_ORIGINAL_PROGRAMME_SOURCE_FROZEN",
+      "files": [
+        "work/research_hub_20261016/d405_programme_model_v039.py",
+        "work/research_hub_20261016/d405_programme_fit_v039.py",
+        "work/research_hub_20261016/d405_programme_source_v039.md",
+        "work/research_hub_20261016/d405_programme_source_v039.json"
+      ],
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "purpose": "Whole alternative finite profiled variational learning/query prototype",
+      "current_files": [
+        "work/research_hub_20261016/d405_allocation_model_v039.py",
+        "work/research_hub_20261016/d405_allocation_fit_v039.py",
+        "work/research_hub_20261016/d405_allocation_source_v039.md",
+        "work/research_hub_20261016/d405_allocation_source_v039.json"
+      ]
     }
   ]
 }

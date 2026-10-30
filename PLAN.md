@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version21.5 / D405 complete innovation and applied discovery practice. One repository, one active plan and one owner.
+Version21.6 / D405 complete learning mechanisms and source-uncertainty repair. One repository, one active plan and one owner.
 Sol/high organizes/implements/verifies; Astra/low owns deep scientific innovation.
 Actual routing is knowledge/model_policy.json; requested settings are not hidden-runtime evidence.
 
@@ -143,6 +143,18 @@ it is not restarted by this plan. Preserve its full200stepM/A1 checkpoint and
 interrupted nextfit, all source/releases and supervisor evidence. No Htruth read.
 
 ## L3 — Current concrete work and evidence
+CURRENT V039: whole Gamma/programme finite learner and SAME-param marginal NB
+teacher control now exist with14 and28 named invented checks respectively.
+Exact small discrete-source reference has20 checks after independent shape/
+overflow repairs; it is NOT a continuous-Gamma solver or full H learner.
+A source-free conditional allocation alternative now closes unknown-emission
+activity -> ALL-panel native means with a separate H-only total, and is being
+implemented with strong free-native-head controls. The cancellation requires
+complete auxiliary blocks and scalar/programme independence; real applicability
+is unverified. This sustains complete science/repair, not real release.
+Current operation/evidence/next consumer: work/research_hub_20261016/d405_integration_v039.md.
+Both goals ACTIVE/UNPROVEN, resource/held/failure boundaries unchanged.
+V038 checkpoint below retains its historical version scope.
 
 CURRENT V038 checkpoint: the complete private joint-NB teacher plus SEPARATE
 native A f has a full whole-H CPU prototype and41 named constructed-source checks.

@@ -1,0 +1,168 @@
+{
+  "scope": "Invented H/counts only; actual full prototype conduct, no scientific efficacy",
+  "source_pins": {
+    "d405_programme_model_v039.py": "4a4b459b1e3556b2f99c837ad8cfc1101ff497b9cba4591d27bcc1f6c606613a",
+    "d405_programme_fit_v039.py": "c9ddcc595ed2c66df738cbf45e4ad7dfd040db6e95c63938c17da24cb0fa8eec"
+  },
+  "checks": [
+    {
+      "name": "production_partition_vs_independent_enumeration",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "production_marginals_vs_enumeration",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "production_edge_marginal_vs_enumeration",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "full_native_risk_with_missing_rows_vs_enumeration",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "full_source_weighted_ELBO_vs_augmented_enumeration",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "complete_production_objective_vs_independent_enumeration",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "actual_q_tree_gradient_vs_central_difference",
+      "error": 1.8235066150069706e-13,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "actual_finite_fit_complete_objective_nondecrease_rejected",
+      "initial": 1.5927024640305811,
+      "final": 1.5757229296787345,
+      "passed": true
+    },
+    {
+      "name": "every_transaction_nonincreasing",
+      "passed": true
+    },
+    {
+      "name": "fresh_process_new_H_prediction_only_reload",
+      "error": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "target_subset_retains_full_H_context",
+      "error": 2.3883117705736367e-12,
+      "tolerance": 2e-06,
+      "passed": true
+    },
+    {
+      "name": "query_artifact_excludes_fitting_private_tensors",
+      "passed": true
+    },
+    {
+      "name": "edge_zero_control_prior_edges_exact_zero",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "one_programme_empty_edge_objective_finite",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "finite_report": {
+    "initial_objective": 1.5927024640305811,
+    "final_objective": 1.5757229296787345,
+    "components": {
+      "native_risk": 1.397957812569699,
+      "weighted_negative_elbo": 1.7691452676204313,
+      "ridge": 0.0008505903469923599
+    },
+    "events": [
+      {
+        "outer": 0,
+        "phase": "qT_then_profile_xi",
+        "source_index": 0,
+        "before": 1.5927024640305811,
+        "proposal": 1.5852827932356162,
+        "after": 1.5852827932356162,
+        "accepted": true
+      },
+      {
+        "outer": 0,
+        "phase": "qT_then_profile_xi",
+        "source_index": 1,
+        "before": 1.5852827932356162,
+        "proposal": 1.5757244082447408,
+        "after": 1.5757244082447408,
+        "accepted": true
+      },
+      {
+        "outer": 0,
+        "sweep": 0,
+        "field_index": 0,
+        "phase": "q_tree",
+        "before": 1.5757244082447408,
+        "after": 1.5757244082394928,
+        "accepted": true,
+        "trials": 1,
+        "step": 0.001,
+        "proposals": [
+          1.5757244082394928
+        ]
+      },
+      {
+        "outer": 0,
+        "sweep": 0,
+        "field_index": 1,
+        "phase": "q_tree",
+        "before": 1.5757244082394928,
+        "after": 1.575724408235639,
+        "accepted": true,
+        "trials": 1,
+        "step": 0.001,
+        "proposals": [
+          1.575724408235639
+        ]
+      },
+      {
+        "outer": 0,
+        "model_step": 0,
+        "phase": "model",
+        "before": 1.575724408235639,
+        "after": 1.5757229296787345,
+        "accepted": true,
+        "trials": 1,
+        "step": 0.001,
+        "proposals": [
+          1.5757229296787345
+        ]
+      }
+    ],
+    "training_signatures": [
+      "6e9b0ee25d3277b098afcaa480d0d6b46a7d221624382b253336ff1cb69265d5",
+      "6d7c66bdd444252a2e8116ce03bab8d2cfe08f2999d151b65297352d0d53ec2e"
+    ],
+    "final_r": [
+      3.0000005975933113,
+      3.0000001203262188,
+      3.0000018086260662
+    ],
+    "status": "finite budget exhausted; no global optimum or scientific gain claimed"
+  }
+}

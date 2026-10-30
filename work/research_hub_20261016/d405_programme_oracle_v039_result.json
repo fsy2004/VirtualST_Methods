@@ -1,0 +1,99 @@
+{
+  "schema": "d405.programme_oracle.v1",
+  "scope": "Invented finite algebra only; no fit/data/scientific gain",
+  "source_sha256": "4e61c42cead183d17be98198eab61ea9a810cd9075a4635dad01fa3866e15bab",
+  "checks": [
+    {
+      "name": "chain_partition_vs_full_enumeration",
+      "max_error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "node_moments_vs_enumeration",
+      "max_error": 1.1102230246251565e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "edge_moments_vs_enumeration",
+      "max_error": 2.7755575615628914e-17,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "tilted_native_mean_vs_enumeration",
+      "max_error": 1.3322676295501878e-15,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "tilted_second_moment_vs_enumeration",
+      "max_error": 1.7763568394002505e-15,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "spin_binary_partition_with_offset",
+      "max_error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "profile_equals_augmented_optimum",
+      "max_error": 1.7763568394002505e-15,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "profile_gradient_B_vs_augmented",
+      "max_error": 2.220446049250313e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "profile_gradient_expected_log_rate_vs_augmented",
+      "max_error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "profile_gradient_dispersion_vs_augmented",
+      "max_error": 2.220446049250313e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "profile_B_envelope",
+      "max_error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "dispersion_all_terms_vs_central_difference",
+      "max_error": 6.298937760274015e-11,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "sequential_global_update_then_local_reprofile_nondecrease",
+      "initial": -9.689179824413424,
+      "intermediate": -9.34399062967306,
+      "final": -9.342813987011946,
+      "passed": true
+    },
+    {
+      "name": "confounded_conditional_count_law_invariant",
+      "max_error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "conditional_law_does_not_identify_population_native_mean",
+      "native_mean_disagreement": 4.0,
+      "passed": true,
+      "limitation": "Transformed fixed realized T need not obey same mean-one Gamma population prior. Counterexample concerns conditional fit; it does not refute identification under a correct replicated population law."
+    }
+  ],
+  "passed": true
+}

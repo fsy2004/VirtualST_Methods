@@ -1,0 +1,46 @@
+{
+  "schema": "d405.programme.source.v039",
+  "status": "UNSELECTED_SOURCE_PROTOTYPE_OPEN_SCIENTIFIC_CONSTRUCTION",
+  "authority": "PLAN21.5 D405 current Transition3-4; V039 root sole canonical/Git owner",
+  "implementation": {
+    "d405_programme_model_v039.py": "4a4b459b1e3556b2f99c837ad8cfc1101ff497b9cba4591d27bcc1f6c606613a",
+    "d405_programme_fit_v039.py": "c9ddcc595ed2c66df738cbf45e4ad7dfd040db6e95c63938c17da24cb0fa8eec"
+  },
+  "consumed_dependencies_sha256": {
+    "d405_joint_teacher_model.py": "f947af59a5ab48c4c875a31aa516f285d522a35843e8a31a271b534ef98b3a67",
+    "d405_joint_teacher_fit.py": "f98e948321bd6752a6892228d0f16461445a67044eaa287aee7b3911dd50c57b",
+    "d405_compositional_programs.md": "a936c37c3039d9634440ad683d1120c085ae0de224122e5e68ef6b9c72304682"
+  },
+  "consumed_root_algebra_evidence": {
+    "d405_programme_oracle_v039.py": "4e61c42cead183d17be98198eab61ea9a810cd9075a4635dad01fa3866e15bab",
+    "d405_programme_oracle_v039_result.json": "e78e56b213324ea6693b96d15a57c89f2ef1c6f94eeccd8d20474c39612d641f4",
+    "reported_checks": 15,
+    "reported_passed": true,
+    "scope": "Invented finite algebra only; source owner read output and did not rerun"
+  },
+  "owner_execution": {
+    "syntax": "AST parsing both implementation files passed",
+    "import": "NOT_EXECUTED_BY_OWNER",
+    "mathematical_or_interface_tests": "ROOT_OR_INDEPENDENT_CHECKER_OWNS",
+    "scientific_fit": "NOT_EXECUTED",
+    "real_data_labels": "NOT_ACCESSED",
+    "server_install_download_extraction": "NOT_PERFORMED"
+  },
+  "prediction_state": {
+    "schema": "d405.programme.predictor.v039",
+    "inputs": "full HField and saved state; optional target_ids",
+    "contains": ["encoder", "node_edge_heads", "b", "W", "frozen_scaler", "panel", "config", "ancestry"],
+    "excludes": ["training_counts", "training_masks", "q_tree", "source_Gamma_posteriors", "local_dispersion_r", "optimizer"],
+    "source_byte_pins": "external source manifest; fitted artifact ancestry identifies source filenames"
+  },
+  "actual_controls": ["ProgrammeFitSpec(alpha=0)", "ProgrammeConfig(edge_zero=true)"],
+  "limits": [
+    "finite local projected optimization; no global optimum guarantee",
+    "variational approximation can bias H-edge learning",
+    "source_H_transport_and_mean_one_independence_unproven",
+    "tree_programme_identifiability_and_ordering_unproven",
+    "no_memory_or_runtime_qualification",
+    "no_real_native_MSE_gain_or_20percent_claim",
+    "E0_crops_not_cells"
+  ]
+}

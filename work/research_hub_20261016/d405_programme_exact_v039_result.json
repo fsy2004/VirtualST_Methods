@@ -1,0 +1,298 @@
+{
+  "scope": "exact finite-discrete source count algebra only; no scientific fitting or gain",
+  "checks": [
+    {
+      "name": "full_T_Z1_Z2_enumeration_likelihood",
+      "error": 8.881784197001252e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "frozen_exact_surrogate_tangent",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "tangent_gradient_eta",
+      "error": 8.326672684688674e-17,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "tangent_gradient_edges",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "tangent_gradient_b",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "tangent_gradient_W",
+      "error": 1.6653345369377348e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "tangent_gradient_dispersion",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "frozen_surrogate_upper_bound_changed_parameters",
+      "gap": 0.028593321202741606,
+      "passed": true
+    },
+    {
+      "name": "source_shared_likelihood_distinct_from_per_spot_source_mix",
+      "difference": 0.00829215002626249,
+      "passed": true
+    },
+    {
+      "name": "all_missing_source_loglik_zero",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "all_missing_source_posterior_is_source_prior",
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "all_missing_config_posterior_is_H_prior",
+      "error": 5.551115123125783e-17,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "non_mean_one_source_prior_rejected",
+      "passed": true
+    },
+    {
+      "name": "rank_two_intercept_rejected",
+      "passed": true
+    },
+    {
+      "name": "rank_two_source_scale_rejected",
+      "passed": true
+    },
+    {
+      "name": "finite_derived_overflow_rejected",
+      "passed": true
+    },
+    {
+      "name": "impossible_states_outside_full_support_contract_rejected",
+      "passed": true
+    },
+    {
+      "name": "finite_terms_overflow_source_sum_rejected",
+      "passed": true
+    },
+    {
+      "name": "finite_terms_overflow_source_posterior_rejected",
+      "passed": true
+    },
+    {
+      "name": "subnormal_shape_rejected",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "source_pins": {
+    "d405_programme_exact_v039.py": "ab81ec4ff54a1678c48e9ba69109c5b9f2c559b9b62d4fa20212d86369727c6a",
+    "d405_programme_exact_v039_check.py": "9920653b8bf735ed495bc24cc87fe6d40647c991d2da8096e958f4dec4ae6c28"
+  },
+  "attempts": [
+    {
+      "scope": "exact finite-discrete source count algebra only; no scientific fitting or gain",
+      "checks": [
+        {
+          "name": "full_T_Z1_Z2_enumeration_likelihood",
+          "error": 8.881784197001252e-16,
+          "tolerance": 1e-10,
+          "passed": true
+        },
+        {
+          "name": "frozen_exact_surrogate_tangent",
+          "error": 0.0,
+          "tolerance": 1e-10,
+          "passed": true
+        },
+        {
+          "name": "tangent_gradient_eta",
+          "error": 8.326672684688674e-17,
+          "tolerance": 1e-10,
+          "passed": true
+        },
+        {
+          "name": "tangent_gradient_edges",
+          "error": 2.7755575615628914e-17,
+          "tolerance": 1e-10,
+          "passed": true
+        },
+        {
+          "name": "tangent_gradient_b",
+          "error": 1.1102230246251565e-16,
+          "tolerance": 1e-10,
+          "passed": true
+        },
+        {
+          "name": "tangent_gradient_W",
+          "error": 1.6653345369377348e-16,
+          "tolerance": 1e-10,
+          "passed": true
+        },
+        {
+          "name": "tangent_gradient_dispersion",
+          "error": 1.1102230246251565e-16,
+          "tolerance": 1e-10,
+          "passed": true
+        },
+        {
+          "name": "frozen_surrogate_upper_bound_changed_parameters",
+          "gap": 0.028593321202741606,
+          "passed": true
+        },
+        {
+          "name": "source_shared_likelihood_distinct_from_per_spot_source_mix",
+          "difference": 0.00829215002626249,
+          "passed": true
+        },
+        {
+          "name": "all_missing_source_loglik_zero",
+          "error": 1.1102230246251565e-16,
+          "tolerance": 1e-10,
+          "passed": true
+        },
+        {
+          "name": "all_missing_source_posterior_is_source_prior",
+          "error": 0.0,
+          "tolerance": 1e-10,
+          "passed": true
+        },
+        {
+          "name": "all_missing_config_posterior_is_H_prior",
+          "error": 5.551115123125783e-17,
+          "tolerance": 1e-10,
+          "passed": true
+        },
+        {
+          "name": "non_mean_one_source_prior_rejected",
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "source_pins": {
+        "d405_programme_exact_v039.py": "5b597d2972d321031766ed053d68a2948ad7e6c3c6e2e2df7afcf890e872d772",
+        "d405_programme_exact_v039_check.py": "2678d8c1caf59f5f03243a446313601c2ffd7a52c9862930ba84490dc63614f1"
+      }
+    },
+    {
+      "scope": "exact finite-discrete source count algebra only; no scientific fitting or gain",
+      "checks": [
+        {
+          "name": "full_T_Z1_Z2_enumeration_likelihood",
+          "error": 8.881784197001252e-16,
+          "tolerance": 1e-10,
+          "passed": true
+        },
+        {
+          "name": "frozen_exact_surrogate_tangent",
+          "error": 0.0,
+          "tolerance": 1e-10,
+          "passed": true
+        },
+        {
+          "name": "tangent_gradient_eta",
+          "error": 8.326672684688674e-17,
+          "tolerance": 1e-10,
+          "passed": true
+        },
+        {
+          "name": "tangent_gradient_edges",
+          "error": 2.7755575615628914e-17,
+          "tolerance": 1e-10,
+          "passed": true
+        },
+        {
+          "name": "tangent_gradient_b",
+          "error": 1.1102230246251565e-16,
+          "tolerance": 1e-10,
+          "passed": true
+        },
+        {
+          "name": "tangent_gradient_W",
+          "error": 1.6653345369377348e-16,
+          "tolerance": 1e-10,
+          "passed": true
+        },
+        {
+          "name": "tangent_gradient_dispersion",
+          "error": 1.1102230246251565e-16,
+          "tolerance": 1e-10,
+          "passed": true
+        },
+        {
+          "name": "frozen_surrogate_upper_bound_changed_parameters",
+          "gap": 0.028593321202741606,
+          "passed": true
+        },
+        {
+          "name": "source_shared_likelihood_distinct_from_per_spot_source_mix",
+          "difference": 0.00829215002626249,
+          "passed": true
+        },
+        {
+          "name": "all_missing_source_loglik_zero",
+          "error": 1.1102230246251565e-16,
+          "tolerance": 1e-10,
+          "passed": true
+        },
+        {
+          "name": "all_missing_source_posterior_is_source_prior",
+          "error": 0.0,
+          "tolerance": 1e-10,
+          "passed": true
+        },
+        {
+          "name": "all_missing_config_posterior_is_H_prior",
+          "error": 5.551115123125783e-17,
+          "tolerance": 1e-10,
+          "passed": true
+        },
+        {
+          "name": "non_mean_one_source_prior_rejected",
+          "passed": true
+        },
+        {
+          "name": "rank_two_intercept_rejected",
+          "passed": true
+        },
+        {
+          "name": "rank_two_source_scale_rejected",
+          "passed": true
+        },
+        {
+          "name": "finite_derived_overflow_rejected",
+          "passed": true
+        },
+        {
+          "name": "impossible_states_outside_full_support_contract_rejected",
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "source_pins": {
+        "d405_programme_exact_v039.py": "ab0b43724be0d52b76c74f923be662b68aa30455a5273a4f454d55a9b3855672",
+        "d405_programme_exact_v039_check.py": "7b803fb475e90cd3d1c4823337d212130bb2ca34dd34a635ed9f774674d58b40"
+      }
+    }
+  ]
+}

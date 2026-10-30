@@ -1,3 +1,51 @@
+V038 actual compaction checkpoint / D405 / PLAN21.5 / 2026-10-31
+Both full goals ACTIVE/UNPROVEN: useful molecular/tissue/observation-grounded
+H-only native-ST and prospectively frozen REAL grouped native-count MSE gain
+>=20% against the strongest distinct same-information reference plus controls.
+Latest human rejects small constructions/edits and requests complete innovation,
+fresh online discovery practice/prompts, continuous work while asleep.
+
+CURRENT: private joint-NB teachers train whole-H common f; separate native A f.
+Private source emissions are discarded at query. Unknown-emission mean/gauge
+derivations and source-private affine PGF/GMM rival replace gifted-emission claims.
+Full CPU mixed-precision prototype now exists in d405_joint_teacher_{model,fit}.py.
+41 named frozen constructed-source checks PASS, preserving initial checker FAIL;
+source hashes f947af59/f98e9483 unchanged during execution. Three NNLS sweeps did
+NOT converge (.025404 KKT). No real fit/benefit or resource admission follows.
+Gene-streamed exact GEM is derived but UNIMPLEMENTED. Same-param marginal teacher,
+RNA projection, AR/flat-gate and covariance-GMM controls remain UNIMPLEMENTED.
+
+UNSELECTED WHOLE ALTERNATIVE: overlapping H-conditioned tree programmes with
+analytic partition-ratio native means, global source and local Gamma factors,
+finite profiled variational learner. Ising coactivity bridge changes native mean
+while auxiliary marginals remain fixed. This is unimplemented, not a stacked
+module or biological identification. Full current integration:
+work/research_hub_20261016/d405_scientific_integration.md.
+
+Actual substrate recovered from21 existing metadata/text records: original
+HER2ST eight individuals A-H/36 sections, ONE cohort, printed ST/UMI counts;
+selected8 sections include STNet aliases. F=A1/B1/C1/D1; H=E1/F1/G2/H1, all adaptive.
+TrainingField.source_id must bind PATIENT isolation_key, not common catalogue ID.
+3487 H nodes; six F rows lack counts; every count order differs. No real arrays
+or fresh labels opened. Actual payload/assay-stage equivalence, missingness,
+grid-vs-pixel recipe, capture calibration and pretraining overlap remain open.
+Primary Sec30/32 technical rings do not justify exclusion or explain missing rows.
+Historical15-gene real methods lose to mean; adaptive128 fixed17.21% is nonprimary.
+
+NEXT: continue substantive complete learning mechanisms and constructive repairs;
+independently check programme identities and unknown/private-source learning,
+implement meaningful same-information teaching controls if selecting that route.
+Production input bindings/adequate optimization remain necessary later; do not
+resume old encoder/calibration wrap-up,44fit terminal IOFAULT or HELD S0 pilot.
+LOCAL only; server OFFLINE; no installs/large downloads/new encoder/atom extraction/
+deletion/Binempty/publication/contact. E0 crops are not cells. Seven parked dirty
+source files preserved byte-for-byte. All scoped scientific writers completed.
+
+OBSERVED current V038 automatic compaction (not inferred historical flags).
+Parent V038 owns shared writes until actual-ID FINAL_ACK; successor READ_ONLY
+except its READY receipt. Root38; app27 before exactly one successor, then28.
+Prior35/25 review done; next40/30. Previous body below is historical where superseded.
+
 V038 D405 complete scientific innovation / PLAN21.4 /2026-10-31
 Both full goals ACTIVE/UNPROVEN; earlier small changes insufficient by user.
 Fresh official discovery practice/public prompts/firsthand experience read and

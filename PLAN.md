@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version21.4 / D405 complete innovation and applied discovery practice. One repository, one active plan and one owner.
+Version21.5 / D405 complete innovation and applied discovery practice. One repository, one active plan and one owner.
 Sol/high organizes/implements/verifies; Astra/low owns deep scientific innovation.
 Actual routing is knowledge/model_policy.json; requested settings are not hidden-runtime evidence.
 
@@ -143,6 +143,24 @@ it is not restarted by this plan. Preserve its full200stepM/A1 checkpoint and
 interrupted nextfit, all source/releases and supervisor evidence. No Htruth read.
 
 ## L3 — Current concrete work and evidence
+
+CURRENT V038 checkpoint: the complete private joint-NB teacher plus SEPARATE
+native A f has a full whole-H CPU prototype and41 named constructed-source checks.
+Unknown-emission/gauge and control-variate derivations support a possible shared
+functional benefit; actual usefulness remains UNPROVEN. Exact gene streaming is
+derived, not implemented. Same-parameter per-gene marginal teacher and strong
+same-information RNA projection/AR/flat/GMM controls are still missing.
+The new unselected overlapping-programme tree alternative has exact native means
+and Gamma/tree variational learning, not source or biological validation.
+Existing metadata now resolve eight selected HER2ST individuals in ONE cohort,
+STNet rehosts, exact patient isolation keys and six absent F count rows. This
+does not admit actual payloads or MAR/capture assumptions. See CURRENT integration
+and d405_existing_opportunity; preserve prior primary negatives/adaptive usage.
+Next: sustain complete mechanism learning and independent constructive repairs,
+not old engineering/real-pilot preparation. Both full goals/resource limits remain.
+Observed V038 compaction: root38, app27 before one successor28, next reviews40/30.
+The previous L3 paragraphs remain historical where superseded by this current note.
+
 
 CURRENT D405 /2026-10-31: sustain complete positive H/tissue/molecular and AI
 learning-operation construction. Fresh independent owners start from the whole

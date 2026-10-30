@@ -10,6 +10,136 @@ source-risk and reference work was real but did not fulfil complete innovation.
 The following is substantial whole-operation construction, not a declaration
 that an original useful method or either final outcome has been achieved.
 
+## Current observable-mean frontier (supersedes A's earlier density-mean identity)
+
+The implemented prototype now uses source-private joint count teachers
+q_d(Y|H)=sum_kl f_k(H)rho_dkl product_g NB(Y_g;mu_dklg,phi_dklg), and a SEPARATE
+native functional m(H)=A f(H). Private teacher means may differ by source.
+No unseen-source density is invented, no source means are unconditionally
+averaged, and no target RNA/source-private posterior enters query. The stronger
+earlier per-source mean-conservation model remains a bounded alternative, not
+the current source implementation.
+
+Unknown-emission learning is now stated in observable terms. In the two-regime
+case with source emissions fixed across H, an unchanged conditional law can hide
+only affine local gate changes on informative within-source H support; law-
+preserving gauges leave the native mean unchanged. Private dependence is useful
+only through a real shared-function restriction. The independent control-variate
+count example demonstrates such help with entirely unknown private-factor law;
+it does not establish invariant genes in tissue. Source-private affine-PGF heads
+u_d(H)=C_d f(H) are a complete strong competitor/initializer; their absolute
+levels must not be clustered as if source-invariant. Query discards C_d.
+
+Actual source files d405_joint_teacher_model.py and d405_joint_teacher_fit.py
+implement the full declared H network, keyed count/mask joins, separate mean,
+private NB teachers, shared PGF initialization, finite composite GEM, native-head
+solver and actual native-only/identity-PGF/constant APIs. Their canonical import
+path and exact pins are in d405_joint_teacher_source.md/json. This is a new
+algorithm prototype; original parked source remains untouched. It is CPU-only
+and has not been admitted to real data or broad-panel resources.
+
+d405_joint_teacher_check_result.json/md reports41 named constructed-source checks,
+including dense-versus-streaming full-H attention/gradients, mixed precision,
+independent count objectives, actual finite GEM, shared initialization and fresh-
+process H-only reload. d405_joint_teacher_check_attempts.json preserves the first
+checker failure: it compared different batch sizes at1e-12. The named correction
+kept1e-12 for identical query shapes (error0) and the PREEXISTING float32 batch
+tolerance2e-6 for different shapes (error4.45e-8). Model/fit source bytes were
+unchanged. Three diagnostic NNLS sweeps did not converge (residual.0254); source
+passage is not adequate scientific fitting, a benchmark or useful gain.
+
+The earlier d405_count_core_result.json checks a restricted shared-emission,
+linear-gate core only; it does not certify the full prototype or private models.
+Gene-streamed exact GEM derivatives are now derived in the molecular record:
+all genes form the posterior, gate/rho terms count once, all gene gradients
+accumulate before global clipping/projection, and full surrogate/objective
+acceptance remains. This removes large intermediate activations without dropping
+H or genes; it is NOT implemented or memory-qualified. Native and logf adjoints
+avoid dividing by an underflowed probability. Data/parameter/H-graph memory remains.
+
+Current required comparisons go beyond native-only: SAME-parameter per-gene
+marginal likelihood removes only gene coupling, with gene-specific posteriors;
+source-private RNA projection/distillation, proper joint AR, flat gates, direct
+joint-PGF (identity/GMM), constant and actual global-H/coordinate controls remain.
+Magic/PEKA already teach H from RNA and use a separate output head; this is not
+our novelty claim. Their external RNA foundation resources are not silently
+imported into an equal-information transfer. See d405_closest_teachers.md/jsonl.
+Only native-only, identity-PGF and constant controls are implemented so far.
+
+## Recovered actual scientific substrate (metadata/text only)
+
+d405_existing_opportunity.json/md currently hashes21 existing metadata/text
+records. Root reread original HER2ST XML Sec2,23,29: eight reported individuals
+A-H,36 study sections, original printed oligo(dT) ST and UMI-filtered counts.
+Selected A1/B1/C1/D1/E1/F1/G2/H1 map to those people in ONE cohort. E-H have known
+STNet rehosts; they are not additional independent people. Global further aliases,
+pretraining exposure and retained-export numeric equivalence remain unresolved.
+The source-paper RNA/deconvolution recurrences are not H-function transfer proof.
+
+Crucial actual binding: TrainingField.source_id must use the metadata's patient
+isolation_key (e.g. HER2ST_2021_A), NOT source_id_recorded, which is the SAME
+cohort-catalogue label for all cases. F_fitting means A1/B1/C1/D1; patient F1 is
+in H_development, not the F training role. All eight have adaptive historical use.
+Keep all3487 H nodes; six F nodes lack count rows (1129 features/1123 count rows),
+and every count order differs. Keyed joins preserve unobserved rows and zeros.
+Header sizes do not certify a broad measured panel or actual count values.
+
+Cached feature metadata contain grid_xy int64 and pixel_xy float64; selection
+metadata distinguish x/y, refined coordinates and pixel coordinates. A future
+adapter must freeze one coordinate recipe in feature identity and verify actual
+payloads. Logical array coordinates do not prove JPEG mpp, registration, diameter
+or cell identity. The current prototype has no production data/observation-identity
+adapter; supplied metadata IDs alone do not certify units or numerical ancestry.
+
+Root also read original Sec30/32: the paper's analysis removes low-feature spots
+and some genes, and flags21 genes with technical ring patterns not reproduced in
+all tissue replicates. Which processing stage the retained exports represent,
+and why these six rows are missing, remain UNVERIFIED. Thus MAR is not certified.
+A bounded coordinate-private teacher variant is specified but unselected and
+unimplemented; it cannot identify technical versus biological patterns. Actual
+coordinate-only controls need explicit coordinate features: zeroing H in the
+current relative-attention network leaves constant values constant and is not
+a strong coordinate model. No frozen source was changed for that observation.
+
+Closest existing15-gene grouped retrieval/program studies lose to gene means;
+the wider fixed-panel17.21% fragment is adaptive/nonprimary and amplitude-
+dominated. These are exact prior scopes, not evidence the new operation works or
+fails. No current cross-gene/source H-function-law measurement is available.
+
+## Compositional programme alternative (unimplemented)
+
+d405_compositional_programs.md/json constructs a complete alternative: overlapping
+binary programmes with H-conditioned node AND edge potentials, a bounded-tree
+prior, conditional Poisson rates exp(b_g+W_g Z), mean-one global source Gamma and
+gene/site Gamma factors. The native mean is exactly
+
+    m_g(H)=exp(b_g) Z_prior(eta(H)+W_g)/Z_prior(eta(H)).
+
+Exponential tilting supports exact prior and tree-q moments. A two-program Ising
+law keeps auxiliary marginals fixed while coactivity c(H) changes a target mean
+by exp(b0)[cosh(u)cosh(v)+c(H)sinh(u)sinh(v)]. This is a model-family functional
+bridge, not known programmes supplied to a learner or a real20% result. Programmes
+modulate whole-capture means; they are not multiplicative molecules or identified
+cells/regulatory causes. The model is a compact restricted2^P-state mixture.
+
+Finite variational learning has analytic expected count terms, sequential global
+and local Gamma coordinates, and tree-q optimization. Profiling local Gamma is
+an exact optimization WITHIN the variational family, not true NB likelihood.
+Source weights multiply the WHOLE source ELBO, with source Gamma KL once; query
+uses new-source priors, never fitted source/RNA posterior. Native means remain
+analytic, while private factors add real irreducible risk. No clipping of log
+rates is used to fake these identities. This alternative is not source-authored,
+run, selected or scientifically superior. It is not automatically stacked with
+the private-teacher prototype.
+
+NEXT: sustain the useful whole-method bridge and comparison, complete missing
+same-information controls and actual input/assay bindings, and independently
+check the compositional learning identities before implementation if chosen.
+Count-gene streaming and real-data fitting adequacy remain necessary concerns;
+green constructed checks do not release S0/old44fit or complete either goal.
+
+## Preserved first D405 integration (historical where superseded above)
+
 ## Applied source learning
 
 Fresh official OpenAI guidance/process accounts, public scientist-agent prompts,

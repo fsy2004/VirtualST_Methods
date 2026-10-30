@@ -1,0 +1,348 @@
+{
+  "schema": "d405.joint_teacher.independent_source_check.v1",
+  "status": "PASS_FROZEN_CONSTRUCTED_SOURCE_CHECK_ONLY",
+  "phase": "frozen constructed source check",
+  "script_sha256": "7be01887b60ebd95a5564d2fe4919a017b69e2608b289e297bba1978bc3c6571",
+  "source_pins": {
+    "d405_joint_teacher_model.py": "f947af59a5ab48c4c875a31aa516f285d522a35843e8a31a271b534ef98b3a67",
+    "d405_joint_teacher_fit.py": "f98e948321bd6752a6892228d0f16461445a67044eaa287aee7b3911dd50c57b"
+  },
+  "source_after": {
+    "d405_joint_teacher_model.py": "f947af59a5ab48c4c875a31aa516f285d522a35843e8a31a271b534ef98b3a67",
+    "d405_joint_teacher_fit.py": "f98e948321bd6752a6892228d0f16461445a67044eaa287aee7b3911dd50c57b"
+  },
+  "settings": {
+    "invented_fields": "A19+A3/source inventedA; B7/source inventedB",
+    "G": 3,
+    "feature_dim": 768,
+    "K": 2,
+    "L": 2,
+    "seed": 405,
+    "CPU_threads": 1,
+    "initializer_steps": 1,
+    "outer_steps_per_API": 1,
+    "inner_steps": 1,
+    "backtracks": 3,
+    "nnls_sweeps": 3,
+    "query_chunk": 5,
+    "key_chunk": 7,
+    "geometry_chunk": 5,
+    "compute_cap_seconds": 60,
+    "scientific_benefit_measured": false
+  },
+  "checks": [
+    {
+      "name": "source pin d405_joint_teacher_model.py",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "AST d405_joint_teacher_model.py",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "source pin d405_joint_teacher_fit.py",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "AST d405_joint_teacher_fit.py",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "keyed join all19 H nodes / two missing rows",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "permuted rows+genes observed zero retained",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "independent source-equal scaler all H",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "actual 16 other neighbors+self, deterministic ties",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "actual full specified architecture",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "dense all-key attention vs streaming value",
+      "status": "PASS",
+      "detail": 4.9234087473593036e-08
+    },
+    {
+      "name": "dense all-key attention vs streaming gradients",
+      "status": "PASS",
+      "detail": 1.1920928955078125e-07
+    },
+    {
+      "name": "float32 H, float64 native and nonzero gradient paths",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "query subset and reordered batches preserve full H context",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "support permutation preserves keyed prediction",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "new full H batching invariant",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "predictor export excludes teacher/counts/RNA/train state",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "fresh process predictor-only reload",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "fresh process new H same2-query exact persistence",
+      "status": "PASS",
+      "detail": {
+        "same_shape_max_abs_diff": 0.0,
+        "full20_vs_query2_max_abs_diff": 4.452864210691132e-08,
+        "child_dtype": "torch.float64",
+        "parent_dtype": "torch.float64",
+        "CPU_threads": 1,
+        "query_chunk": 5,
+        "key_chunk": 7,
+        "strict_persistence_atol_rtol": 1e-12,
+        "frozen_batch_atol_rtol": 2e-06
+      }
+    },
+    {
+      "name": "fresh2 query vs full20 subset float32 batching tolerance",
+      "status": "PASS",
+      "detail": {
+        "same_shape_max_abs_diff": 0.0,
+        "full20_vs_query2_max_abs_diff": 4.452864210691132e-08,
+        "child_dtype": "torch.float64",
+        "parent_dtype": "torch.float64",
+        "CPU_threads": 1,
+        "query_chunk": 5,
+        "key_chunk": 7,
+        "strict_persistence_atol_rtol": 1e-12,
+        "frozen_batch_atol_rtol": 2e-06
+      }
+    },
+    {
+      "name": "reject stored dtype",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "reject stored bounds",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "reject stored identity",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "reject stored trainingkey",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "independent scalar lgamma joint/posterior A19",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "independent scalar lgamma joint/posterior A3",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "independent scalar lgamma joint/posterior B7",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "independent observed-entry/source and vector/source objective",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "native expectation is separate A f, differs teacher mean",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "native A and private-count gradients nonzero float64",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "full R+alpha NLL+penalty one GEM monotonic independent evaluator",
+      "status": "PASS",
+      "detail": {
+        "before": 3.903639860788936,
+        "after": 3.0381898275559722,
+        "gradient_step": {
+          "old": 4.015228482088984,
+          "gradient_norm": 3.5172706642425084,
+          "trials": [
+            {
+              "step": 0.02,
+              "objective": 3.8390761195928294
+            }
+          ],
+          "accepted": true,
+          "new": 3.8390761195928294
+        },
+        "head": {
+          "kind": "bounded_native_head_coordinate_solver",
+          "accepted": true,
+          "before": 3.8390761195928294,
+          "after": 3.150803019980626,
+          "proposed_after": 3.150803019980626,
+          "total_gene_sweeps": 8,
+          "max_projected_gradient_residual_proposal": 0.0035913395937416936,
+          "converged_proposal": false
+        }
+      }
+    },
+    {
+      "name": "count posterior remains frozen",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "fixed-f NNLS independent gradient/KKT report",
+      "status": "PASS",
+      "detail": {
+        "independent_residual": 0.002596435735183533,
+        "receipt": {
+          "kind": "bounded_native_head_coordinate_solver",
+          "accepted": true,
+          "before": 2.62569501476072,
+          "after": 2.6254445073709514,
+          "proposed_after": 2.6254445073709514,
+          "total_gene_sweeps": 7,
+          "max_projected_gradient_residual_proposal": 0.002596435735183533,
+          "converged_proposal": false
+        }
+      }
+    },
+    {
+      "name": "exact risk-optimal constant with unequal gene masks",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "same warm actual native/PGF/joint/alpha0 API restore hashes",
+      "status": "PASS",
+      "detail": {
+        "warm_hash": "e406f73db90f8fc89cd46942f3c96b8313e3c23cdc642f3fbee095d73817dc4b",
+        "actual_restore_hashes": [
+          "e406f73db90f8fc89cd46942f3c96b8313e3c23cdc642f3fbee095d73817dc4b",
+          "e406f73db90f8fc89cd46942f3c96b8313e3c23cdc642f3fbee095d73817dc4b",
+          "e406f73db90f8fc89cd46942f3c96b8313e3c23cdc642f3fbee095d73817dc4b",
+          "e406f73db90f8fc89cd46942f3c96b8313e3c23cdc642f3fbee095d73817dc4b"
+        ]
+      }
+    },
+    {
+      "name": "alpha0 routes native exactly",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "actual API GEM independent full composite and receipt",
+      "status": "PASS",
+      "detail": {
+        "before": 3.204563133933137,
+        "after": 3.0245740052379473,
+        "receipt": {
+          "outer": 0,
+          "actual_observed_composite_before": 3.204563133934249,
+          "proposed_actual_observed_composite_after": 3.024574005237917,
+          "actual_observed_composite_after": 3.024574005237917,
+          "outer_accepted": true,
+          "steps": [
+            {
+              "old": 3.3161521714058813,
+              "gradient_norm": 1.8838252460019616,
+              "trials": [
+                {
+                  "step": 0.02,
+                  "objective": 3.254673234888366
+                }
+              ],
+              "accepted": true,
+              "new": 3.254673234888366
+            }
+          ],
+          "native_head": {
+            "kind": "bounded_native_head_coordinate_solver",
+            "accepted": true,
+            "before": 3.254673234888366,
+            "after": 3.13695652960171,
+            "proposed_after": 3.13695652960171,
+            "total_gene_sweeps": 8,
+            "max_projected_gradient_residual_proposal": 0.025404029951860974,
+            "converged_proposal": false
+          }
+        }
+      }
+    },
+    {
+      "name": "warm rejects actual H mutation with same claimed SHA",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "warm rejects actual coordinates mutation with same claimed SHA",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "warm rejects actual counts mutation with same claimed SHA",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "unchanged final source pin d405_joint_teacher_model.py",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "unchanged final source pin d405_joint_teacher_fit.py",
+      "status": "PASS",
+      "detail": null
+    }
+  ],
+  "error": null,
+  "wall_seconds": 10.011610299996391,
+  "compute_seconds": 6.63751830000183,
+  "limits": [
+    "Only named deterministic synthetic wiring properties; no real arrays or learned checkpoints",
+    "No scientific adequacy, convergence, novelty, resource admission or improvement claim",
+    "Useful H-only prediction and >=20 percent REAL grouped gain remain UNPROVEN"
+  ],
+  "synthetic_artifact": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_joint_teacher_check_synthetic_predictor.pt"
+}

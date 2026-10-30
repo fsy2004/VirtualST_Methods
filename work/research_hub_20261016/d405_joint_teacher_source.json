@@ -1,0 +1,210 @@
+{
+  "schema": "virtualst.d405_joint_teacher_source_authoring.v1",
+  "status": "CURRENT_FROZEN_CONSTRUCTED_CHECKS_PASS_SCIENTIFIC_GAIN_UNPROVEN",
+  "scientific_execution": false,
+  "source_imports_executed": false,
+  "AST_or_syntax_checks_executed": false,
+  "model_calls": 0,
+  "model_fits": 0,
+  "real_array_or_label_reads": 0,
+  "invented_scientific_runs": 0,
+  "source_owner": "d405_count_core_current_whole_operation_slice",
+  "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "plan": "PLAN21.4/D405",
+  "current_operation": "source-private nested joint-NB predictive teacher supervising whole-H common simplex f, separate native m=A f",
+  "not_implemented_as_current": "exact per-source mean-conserving teacher branch; earlier restricted shared-emission core is unchanged",
+  "goals": {
+    "useful_H_only_native_ST": "UNPROVEN",
+    "real_grouped_gain_at_least20percent": "UNPROVEN",
+    "innovation_or_maturity_proof": false
+  },
+  "specification_snapshot": [
+    {
+      "path": "work/research_hub_20261016/d405_molecular_operation.md",
+      "sha256": "0b45a03ad13fa6c24573c6d57234619d53811142f4040b054d088adb95c80dcb",
+      "read_depth": "ACTIVE POINTER, declared whole-H architecture, fixed probe/missingness boundaries, final Current transition/private teachers/shared native mean section; historical branch superseded explicitly"
+    },
+    {
+      "path": "work/research_hub_20261016/d405_molecular_operation.json",
+      "sha256": "7c7786398fa2c95c131d099fe6f6fc7c211f04b94d706eaa421f9e6869e30d58",
+      "read_depth": "full current pointer and unresolved interface"
+    }
+  ],
+  "authored_sources": [
+    {
+      "path": "work/research_hub_20261016/d405_joint_teacher_model.py",
+      "sha256": "f947af59a5ab48c4c875a31aa516f285d522a35843e8a31a271b534ef98b3a67",
+      "purpose": "actual finite full-field H encoder, separate native head, masked private NB teacher and predictor-only state/query boundary",
+      "canonical_import": "work.research_hub_20261016.d405_joint_teacher_model"
+    },
+    {
+      "path": "work/research_hub_20261016/d405_joint_teacher_fit.py",
+      "sha256": "f98e948321bd6752a6892228d0f16461445a67044eaa287aee7b3911dd50c57b",
+      "purpose": "private affine-PGF initializer, actual-count source seeds, complete finite composite GEM/MM and actual matched native/PGF controls",
+      "canonical_import": "work.research_hub_20261016.d405_joint_teacher_fit"
+    },
+    {
+      "path": "work/research_hub_20261016/d405_joint_teacher_source.md",
+      "sha256": "b89eab43fefdc86c1c75fe6b06b444dd81d924489c9c0ca7567c063c4c61ce1a",
+      "purpose": "complete reviewable source contract, finite operations, precision, limitations and unexecuted status"
+    }
+  ],
+  "inputs": {
+    "H": "all full-field nodes, unique support IDs, frozen image-only descriptor recipe/payload identity, CPU float32 Nx768, recorded positions float64 Nx2",
+    "fitting": "TrainingField with explicit source isolation key, ordered panel, float64 captured counts and Boolean masks; no original data reader",
+    "alignment": "keyed left join; retain every H node, missing rows/genes NaN/false, observed zeros retained; observed indexing before arithmetic",
+    "partition": "exact fitting-source set, explicit excluded sources, source-group provenance; scaler/probe availability/seeds/teacher built from fitting sources only",
+    "working_mask_model": "MAR/ignorable conditional on admitted H and fitting source, unverified",
+    "unknown": "global independent-donor certification, H-function transport, capture calibration, actual current array numerical validity and broad common panel are not supplied by this source"
+  },
+  "architecture": {
+    "feature_dim": 768,
+    "width": 64,
+    "local_attention_blocks": 2,
+    "heads": 4,
+    "nearest_other_neighbors": 16,
+    "self_included": true,
+    "feedforward_width": 128,
+    "distance_tie_break": "support ID",
+    "default_K": 4,
+    "default_L": 2,
+    "geometry_query_chunk": 64,
+    "cross_attention_query_chunk": 64,
+    "cross_attention_key_chunk": 256,
+    "cross_attention": "all field keys, differentiable online softmax, mathematically exact up to float32 arithmetic; no top-k field truncation",
+    "precision": "H network float32; logits explicitly cast to float64 before logsoftmax; native A/count PGF teachers/NB posterior/native losses float64; gradients traverse casts",
+    "feature_scaler": "fitting-only source-equal descriptor moments; no held descriptors; float64 moments/frozen float32 mean and scale; floor1e-5",
+    "feature_preservation_guarantee": false,
+    "measured_memory_or_resource_admission": false,
+    "foundation_encoder_or_extraction_implemented_or_loaded": false
+  },
+  "query": {
+    "API": "predict_from_state(predictor_artifact,HField,target_ids=None)",
+    "output": "analytic float64 native mean exp(logf) @ A.T",
+    "query_RNA": false,
+    "query_source_ID": false,
+    "private_teacher_required": false,
+    "retained_reference_counts": false,
+    "new_source_density": "UNSPECIFIED; m is not claimed mean of q_new"
+  },
+  "finite_algorithm": {
+    "initializer": "fixed RNA-independent singleton/pair, optional triple probe bank; source-private affine C_d f plus same native A f; private C discarded for count candidate",
+    "probe_bandwidths_native": [
+      0.001,
+      0.01,
+      0.1,
+      1.0
+    ],
+    "probe_budget": 64,
+    "probe_candidate_enumeration_cap": 1000000,
+    "unavailable_probe": "coordinate retained; no fabricated zero target; fitting-mask-only availability ledger; fixed family denominators",
+    "outer_fold_boundary": "recreate initializer and learner inside each admitted training fold; no held-source C/count teacher fitted; no source-fold study executed here",
+    "count_seeding": "actual observed fitting counts, common f_k soft weights, deterministic masked log-count projection weighted-quantile fine bins, smoothed occupancies and native moment/pseudocount estimates, source-equal shared log templates and bounded private deviations; never PGF inversion",
+    "objective": "R_native + alpha NLL_private + P; full frozen posterior surrogate R_native + alpha Q_frozen + P",
+    "normalization": "source-equal observed-vector likelihood; source-equal observed-entry native MSE; penalties once",
+    "all_parameter_step": "complete gradients over H/f, A, shared and private count templates; projected finite backtracking, exact old-tensor fallback",
+    "outer_transaction": "also recompute actual observed J and restore predictor/teacher jointly if finite-precision J rises/nonfinite",
+    "fixed_f_A_solver": "bounded quadratic cyclic coordinates with exact source/entry weights and same A penalty, finite100sweeps/gene, projected-gradient/KKT diagnostic1e-8; full-objective acceptance and old-A fallback; no innovation claim",
+    "constant_control": "risk-optimal constant gene means nested as equal A columns; handles unequal gene/source masks with actual entry-risk weights",
+    "defaults": {
+      "seed": 405,
+      "initializer_steps": 50,
+      "outer_steps": 20,
+      "inner_steps": 2,
+      "backtracks": 12,
+      "initial_step": 0.02,
+      "gradient_cap": 5.0,
+      "alpha": 0.1,
+      "PGF_weight": 0.1,
+      "predictor_L2_sum": 1e-06,
+      "shared_teacher_L2_mean": 1e-05,
+      "private_teacher_L2_mean": 0.001,
+      "pseudocount": 0.5,
+      "A_bounds": [
+        0.0,
+        100000.0
+      ],
+      "NB_mean_bounds": [
+        1e-06,
+        100000.0
+      ],
+      "NB_shape_bounds": [
+        0.001,
+        10000.0
+      ],
+      "H_parameter_bounds": [
+        -8.0,
+        8.0
+      ],
+      "private_deviation_bounds": [
+        -3.0,
+        3.0
+      ],
+      "zero_private_bound_option": "shared-teacher nested restriction"
+    },
+    "actual_fits_or_work_cost": "NONE; finite choices are source knobs, not resource measurements or known adequate optimization budgets",
+    "global_convergence_claim": false
+  },
+  "implemented_actual_control_APIs": [
+    "fit_native_only: identical H/f/A, identical verified warm-start bundle, native risk plus same predictor penalty",
+    "fit_identity_pgf_control: source-private affine-PGF teacher with identity weighting, same H/native head, same warm C/state and actual objective",
+    "pure_gene_mean_state: complete constant native control for declared observed-entry risk"
+  ],
+  "unimplemented_comparisons": [
+    "covariance-weighted GMM",
+    "proper conditional joint-count AR",
+    "unconstrained flat KL-gate private teacher with same native head",
+    "soft contrastive RNA teacher/native direct head",
+    "source-private RNA projection teacher, prompted by Magic/PEKA prior art",
+    "no-PGF initialization comparison"
+  ],
+  "prior_art_boundary": "Root reports Magic/PEKA already RNA-teacher plus independent mean head; this source authors the current operation and establishes no novelty or benefit.",
+  "state_separation": {
+    "predictor_only": "config, panel, feature identities/ancestry, fitted scaler, H-network tensors, A; strict schema/dtype/shape/finite/bound validation on reload",
+    "training_only": "private teacher templates/deviations/rho/means/shapes or PGF C, source map, partition, initializer/probe recipe and actual returned finite trace",
+    "automatic_file_IO": false,
+    "trainer_resume_certified": false
+  },
+  "pending_root_checks_after_freeze": [
+    "syntax and canonical import identity",
+    "full-field/target-subset and exact-chunk attention value/gradient agreement",
+    "keyed alignment, all-H-node retention, missing/observed-zero contracts",
+    "independent masked NB joint/posterior and central differences",
+    "one preset full-composite GEM transaction and fallback",
+    "native-head bounded solver KKT and constant-profile nesting",
+    "same warm-start ancestry in actual native/PGF controls",
+    "predictor-only export/reload/new-H query without private state or query RNA"
+  ],
+  "remaining_integration_seams": [
+    "approved bounded artifact writer and interrupted-checkpoint transaction/resume",
+    "complete scientific comparison implementations and actual admitted source partition",
+    "resource feasibility and meaningful concentrated real validation remain unmeasured"
+  ],
+  "writer_status": "STOPPED_BEFORE_ANY_EXECUTION; root may inspect/freeze then authorize named checks",
+  "root_static_review_repair": {
+    "status": "SOURCE_REPAIRED_BEFORE_FIRST_EXECUTION_UNEXECUTED",
+    "origin": "Root static source inspection",
+    "changes": [
+      "Warm-start training signature now includes actual supplied H feature and recorded-position bytes with dtype/shape tags, independently of the supplied feature SHA label; not original-file hash verification",
+      "Reject nonfinite NB mean/shape bounds and nonintegral/nonpositive K/L/chunk counts; reject bool counts",
+      "Require nonempty string source and panel IDs across training/predictor/partition/private teacher interfaces"
+    ],
+    "math_or_architecture_changed": false,
+    "imports_AST_model_calls_or_fits": 0,
+    "old_core_and_results_touched": false,
+    "writer": "STOPPED_AFTER_SCOPED_SOURCE_REPAIR"
+  },
+  "authoring_status_preserved": "SOURCE_AUTHORED_UNEXECUTED_PENDING_ROOT_REVIEW",
+  "root_validation": {
+    "record": "work/research_hub_20261016/d405_joint_teacher_check_result.json",
+    "attempts": "work/research_hub_20261016/d405_joint_teacher_check_attempts.json",
+    "named_checks": 41,
+    "scope": "Invented tensors only; original failed checker retained; no adequate scientific fitting/resource admission",
+    "source_pins": {
+      "d405_joint_teacher_model.py": "f947af59a5ab48c4c875a31aa516f285d522a35843e8a31a271b534ef98b3a67",
+      "d405_joint_teacher_fit.py": "f98e948321bd6752a6892228d0f16461445a67044eaa287aee7b3911dd50c57b"
+    },
+    "nnls_three_sweeps_converged": false
+  },
+  "historical_fields_notice": "Execution counters above describe original authoring only; root_validation is current evidence. No tested Python source changed for this status update."
+}

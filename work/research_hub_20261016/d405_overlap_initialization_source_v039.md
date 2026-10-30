@@ -1,179 +1,131 @@
-# D405 overlap non-oracle spectral/cube initialization bridge
+# D405 V039 spectral initializer for NEW spin LOW/HIGH law
 
-Status **UNSELECTED SOURCE PROTOTYPE / OPEN SCIENTIFIC CONSTRUCTION**. This new
-module implements the current spectral section of
-`d405_programme_learning_v039.md`. Frozen overlap model/fit and all earlier
-sources remain untouched. The owner performed AST parsing only, no imports,
-fits, real data/label access, installations, downloads, server or Git actions.
-Root/independent checker owns mathematical and integrated evidence for the new
-pinned bytes. Earlier overlap25 checks are historical prerequisites and do not
-validate this initializer.
+Status UNSELECTED SOURCE PROTOTYPE / OPEN SCIENTIFIC CONSTRUCTION. This record
+supersedes its binary-chain initializer description. Immutable old sources,
+overlap25/initializer33 checks and FIRSTFAIL receipts are at Git
+903aaef4e3709faf0b7a736f330fd7159f5fd489. The first initializer A48B... actually
+passed21 constructed checks before an admitted H-warm receipt TypeError;
+all three loop indices were repaired to phase_iteration while step remains
+learning rate. That history is preserved, not reused as current-law evidence.
+Owner performed AST parsing only on this revision; no import, fit, data/labels,
+server, install, download or Git operation.
 
-Root/independent checker actually executed the first initializer revision
-`a48b9609ef1b2a5e29e9f481ab549a66a93bb74d62daadfd4678628920210392`:
-21 constructed checks passed before the admitted H-warm branch raised TypeError.
-Its receipt construction used `dict(step=loop_index, **event)` while an accepted
-`_warm_step` event already supplied `step=learning_rate`; H/B/total sites shared
-the collision. This FIRSTFAIL is preserved and is not an efficacy result. The
-current source repairs all three sites by naming the loop index
-`phase_iteration`, retaining `step` for the actual learning rate. The owner
-did not run tests or fits after repair; new-byte integrated checks are pending.
+## Unchanged non-oracle moment/recovery boundary
 
-## Actual factorial operation and source boundary
+factorial_moments validates the actual fitting PartitionContract, panel,
+source exclusion and signatures. Only fully observed fixed A blocks with N>=3
+enter moments. ALL orders use the SAME eligible rows/weights: row means within
+source followed by equal ACTIVE-source averaging. Zero-eligible sources are
+reported and do not become fabricated zero observations. Complete A rows with
+N<3/N0 remain available to later conditional fitting. Native risk always keeps
+all observed original panel entries and source denominators.
 
-The caller supplies canonical fitting TrainingFields, PartitionContract and a
-fixed ordered auxiliary block. The inherited partition validates source
-isolation, panel/feature recipe, observations and source denominators. Training
-signatures are recorded before and checked after moment accumulation and every
-whole initialization/fit. No held/source-query input is accepted. N>=3 and the
-ENTIRE auxiliary block observed are mandatory for moments only. Conditional H
-warm fitting uses every complete auxiliary row, including N<3 and N0. Native
-warm/GEM risk retains original full-panel observation denominators and masks.
+The actual corrected moments remain
 
-For every eligible row, the accumulator computes
+    M1=y/N,
+    M2=(outer(y,y)-diag(y))/(N*(N-1)),
+    M3_eta=[outer(y,y)*(eta'y-eta_row-eta_col)
+             -diag(y*(eta'y)-2*eta*y)]/[N*(N-1)*(N-2)].
 
-    M1_i = y/N,
-    M2_i = (outer(y,y)-diag(y))/(N*(N-1)),
-    M3_eta_i = [outer(y,y)*(eta'y-eta[:,None]-eta[None,:])
-                -diag(y*(eta'y)-2*eta*y)]/[N*(N-1)*(N-2)].
+Only a finite saved contraction bank and dense A by A second moments are
+stored, not an A cubed tensor. The contraction seed/list, active weights,
+source row counts and exact fitting signatures are retained. Conditional
+selection must preserve common emissions; source averaging cannot repair an
+incorrect latent-dependent mask/total selection law.
 
-Repeated indices therefore receive the factorial corrections. The module
-allocates dense M2 and a finite C by A by A contracted-M3 bank, never an A cubed
-tensor. Each source's SAME eligible rows and SAME normalized row weights are
-used for every order and contraction. Active sources are averaged equally;
-zero-N3 sources are reported and excluded from this moment normalization.
-Neither missing auxiliary genes nor ineligible sources are fabricated as zero
-observations. Saved seeded finite contraction directions are independent of
-counts; caller-provided directions are retained exactly. Their values and all
-source eligibility/count/weight records are retained in initializer evidence.
+Spectral admission checks eligible source/row counts, K<=A, M2 rank and
+negative eigenmass, finite contraction gaps, column sums, interior composition
+and weight floors, actual tiny-simplex projection displacement, and reconstruction
+of M1/M2/EVERY saved M3 contraction. No ridge manufactures rank. Candidate
+contractions use a fixed reconstruction/gap/index score. Failure returns the
+ACTUAL original seeded model unchanged, with its reason. Invalid data/contract
+is an error, not falsely called a scientific fallback.
 
-This pooled spectral law still assumes shared emissions and eligibility that
-introduces no extra programme-dependent selection beyond H/total. Source
-weighting cannot repair a wrong selection law. Descriptors remain native
-supports; E0 crops are not cells.
+## Binary cube geometry converted BEFORE NEW spin admission
 
-## Spectral admission and actual failure behavior
+P<=3/K<=8 remains the finite initializer cap (model enumeration P<=6 is a
+separate cap). Enumerate base/singleton choices, generate binary subset sums,
+solve exact one-to-one assignment by bitmask DP, and refit binary logratios.
+Full candidates are P1=2, P2=24, P3=1680; default cap2000 covers P3. Cap
+exhaustion produces actual seeded fallback even if partial search found a fit.
+No scipy/install or heuristic duplicate nearest assignment is used.
 
-`recover_spectral` symmetrizes M2, records ALL eigenvalues and negative mass,
-rejects excessive negative mass or a deficient top-K eigenvalue, and whitens
-only admitted positive leading directions. No ridge is added to manufacture
-rank. Each saved contraction is symmetrized, diagonalized and tested for an
-eigenvalue gap. Unwhitened column sums recover candidate compositions and
-weights; tiny sums, negative entries beyond tolerance and tiny weights reject
-the contraction. Tiny admitted composition errors may move to the declared
-positive floor and renormalize, with actual max displacement recorded.
-Weights likewise normalize with recorded displacement. Such projection changes
-the empirical identities and is never called exact recovery.
+The refit is then converted BEFORE coefficient admission/projection:
 
-Each candidate must reconstruct M1, M2 and EVERY saved contracted M3 within the
-declared relative residual bound, not only the diagonalized contraction.
-Admitted contractions rank by (maximum reconstruction residual, negative gap,
-saved index), a fixed criterion independent of held outcomes. Repeated gaps,
-rank failure, positivity/projection failure and all-rejected contractions have
-explicit reasons. Spectral rank requires K<=|A|; this differs from a universal
-identification promise and is particularly fragile for weak overlapping effects.
+    v_spin = v_binary + .5*sum_p U_binary[:,p],
+    U_spin = .5*U_binary.
 
-The complete `make_warm_start` wrapper keeps the original seeded overlap model
-unchanged when admission fails. It reports `SEEDED_FALLBACK` and the actual
-reason, not successful spectral recovery. P>3, insufficient auxiliary rank,
-oversize dense blocks and failed cube reconstruction also take this actual
-fallback. Malformed contracts/data are errors rather than scientific fallback.
+Rank and new symmetric spin degree-family bounds are checked on these SPIN
+coefficients, not old binary boxes. The cube residual uses [1,2z-1] times
+projected spin coefficients. Both coefficient displacement and log-ratio
+FUNCTIONAL displacement are recorded for admitted starts, and maximum attempted
+displacements/bound-rejection counts remain visible on failed/capped searches.
+Projection beyond the declared tiny threshold rejects rather than claiming
+unchanged recovered emissions. v/U returned by reconstruct_cube now have SPIN
+semantics; callers must not convert them a second time.
 
-## Finite unknown hypercube reconstruction
+Materially tied assignments are tested modulo signed axis permutations using
+a declared coefficient tolerance. Gauge copies are recorded and do not consume
+repeated fitting starts; approximately different fits beyond that tolerance
+remain separate representatives up to the finite tie cap. The new all-pair
+prior and degree-invariant bounds/penalties close this gauge family, removing
+the old named-chain ambiguity. This is a model/objective invariance statement,
+not automatic invariance of every finite optimizer trajectory.
 
-For admitted interior composition rows, form nonreference log ratios. P<=3,
-K<=8 is the ACTUAL cube/assignment cap. Enumerate every base and ordered P
-singleton-neighbor tuple, construct subset sums and solve the K-point one-to-one
-assignment by exact bitmask dynamic programming. It uses no scipy dependency,
-installation or heuristic nearest-neighbor duplication. Refit v/U against the
-assigned binary design; test full column rank, natural-coefficient projection
-displacement and maximum log-ratio cube residual. Deterministic sorting retains
-materially tied assignments up to a fixed cap and records how many existed.
-Retained alternative coefficient tensors remain training-private evidence;
-`assignment_index` selects a declared retained start. It does not confer
-biological labels or automatically select a mainline.
+## Complete finite warm learning and fair comparison
 
-Full candidate counts are 2 for P1, 24 for P2, and 1680 for P3. Search evaluates
-at most the configured cap; reaching the cap before completion yields explicit
-`cube_search_cap_exhausted` and actual seeded fallback, even if a partial search
-encountered an attractive fit. The default2000 covers the full P3 search.
-Assignment costs O(K*2^K) per candidate (dense K by K costs), plus small least
-squares/SVD; the full search is not claimed scalable to P6. Natural v/U boxes
-and rank tests may reject a geometrically plausible but inadmissible cube.
-Axis complements/permutations remain finite assignment ambiguity. For P3 a
-selected axis assignment also selects the fixed named chain interpretation;
-other retained ties are competing finite starts, not automatically equivalent
-H-dependent tree fits. Higher-P tree transformations are not implemented.
+make_warm_start initializes directly in the NEW spin law. After spectral/cube
+admission it inserts admitted SPIN v/U, starts NEW spin singleton/all-pair heads
+uniform, and performs declared finite H conditional fitting with v/U FIXED.
+No old nonlinear binary H model is converted or silently reused. Then actual
+native b/W GN/QP and total-map warm steps run, followed by fit_from_warm using the
+current full exact conditional-GEM/native objective and degree penalties.
+B response W/b are directly initialized/fitted SPIN coefficients; auxiliary
+geometry alone does not recover unknown B emissions. Each phase uses finite
+projected backtracking with incumbent fallback and records actual attempts,
+accepted/stalled outcomes, iteration index and learning rate.
+The B warm stage actually calls current native_gn_blocks, not legacy small-step
+b/W gradient descent. It uses exact source-weighted native Jacobians, scalar
+trace damping, finite simultaneous box-QP iterations, projected-KKT diagnostics
+and original native objective Armijo acceptance. U/H remain fixed for this
+phase. fit_from_warm also runs native_steps B GN visits at every outer iteration;
+its joint EM/GD steps update only H/prior/A/total, under the same full objective.
+Both pooled and HIGH arms receive this identical solver family and all actual
+warm/fit matrix, cache, QP, retry and full-F work is charged.
 
-## Complete warm fitting and frozen-GEM connection
+parameter_penalty is the SAME degree-family metric as full GEM: actual prior
+head parameter norm, emission/native Walsh coefficient norm, and common
+encoder/total ridge. HIGH is disjoint and not penalized twice. No function-norm
+or observed-H-risk equivalence is asserted for prior head parameter penalties.
 
-`make_warm_start` first initializes the admitted seeded overlap model from
-fitting H/counts. After spectral/cube admission it inserts recovered bounded
-v/U and starts the prior uniform. It then actually performs these separately
-budgeted finite operations:
+paired_flat_warm copies every shared H/scaler/configuration/Walsh/LOW/total
+tensor and keeps all disjoint HIGH tensors zero. Exact fingerprint includes
+config, panel/block, scalers and all deterministic basis/degree tensors.
+Training signatures/partition must match before full GEM; a consumed/mutated
+warm model cannot silently pass its original fingerprint. All moment, cube,
+warm and GEM work is charged to both comparisons. No extra raw-flat start is
+silently granted. Prediction artifacts contain current Walsh schema/basis and
+plain initializer ancestry, excluding private moment arrays/counts/posteriors.
+Old binary schema is explicitly rejected; recover its loader at Git903aaef.
 
-1. H encoder/node/edge conditional-likelihood updates with v/U FIXED. Every
-   complete A row participates; exact configuration probabilities enter. Each
-   projected backtracking trial lowers the phase objective or restores the
-   incumbent. If initializer fit alpha0, this H-teacher phase is skipped.
-2. Native b/W updates with fixed H and auxiliary geometry, optimizing the full
-   original native MSE plus declared ridge (only B parameters can change).
-3. Total-head updates with the same native objective (only d parameters can
-   change, so the variable native part is A). No observed total is an input to
-   the H-only map at prediction.
+Any final alpha0 after spectral/auxiliary warm information is labelled
+WARMSTART_ONLY_TEACHING rather than overall no-auxiliary/native-only. Actual
+conditional warm steps (skipped when initializer alpha0), native warm steps,
+RNA-consumption scope and initializer fit specification are saved in ancestry.
+The original seeded alpha0 path remains the separate no-spectral-warm comparison.
 
-Unknown B responses are learned from fitting B counts, never inferred from
-auxiliary geometry alone. Each phase records attempted steps, accepted/stalled
-outcomes and finite proposals; admission does not imply warm convergence.
-Uniform prior/head initialization does not supply true activities. The H phase
-can begin through head gradients and subsequently update encoder gradients.
-No labels/known state emissions are accepted as initialization arguments.
+## Costs, failure and scientific limits
 
-`fit_from_warm` validates the exact source partition, original training
-signatures and a hash of ALL warm model tensors, deterministic configuration,
-config/panel/block metadata and H scaler values/identity. It then actually runs
-the frozen overlap exact-posterior `_step` with the full native/conditional EM
-objective for the declared finite GEM budget. It returns the existing strict
-H-only prediction artifact with initializer/phase ancestry and a separate fit
-report. Private moments, recovered composition tables, posteriors and original
-counts are not inserted into prediction tensors. A consumed/mutated warm
-model cannot silently pass the same fingerprint for a second new fit.
+Dense auxiliary cap128, contractions<=64, P<=3 and finite candidate/step caps
+bound the source. Storage includes O(S*C*A^2) source moment accumulators,
+O(K^2) Walsh basis and full nK posteriors; no empirical RAM/runtime qualification
+is claimed. Exact DP costs O(K*2^K) per candidate, with explicit full search
+counts. Warm/GEM uses actual K enumeration and all-pair/HIGH costs, plus H
+attention/gradients/backtracking. Spectral failure is an initialization result,
+not a negative biological finding or scientific gain.
 
-## Fair flat reference and teaching-control interpretation
-
-`paired_flat_warm` constructs a flat-capable predictor, copies EVERY shared
-H/preprocessing/configuration/emission/native/total tensor, and leaves every
-flat residual table/head at zero. It preserves exact fitting signatures,
-source eligibility and initializer records. The entire moment/cube/H/B/total
-work is charged to both arms. Actual full-objective equality is a required
-independent check, not a source-only claim of execution. `make_warm_start` with
-free_flat config uses this same structured projected warm state automatically.
-An additional raw-flat spectral start is NOT implemented or silently granted.
-
-After spectral or conditional warm information, final GEM alpha0 is explicitly
-`WARMSTART_ONLY_TEACHING`, not overall no-auxiliary/native-only learning. Even
-when the conditional warm phase is skipped, moment/emission initialization
-uses fitting auxiliary RNA. The report records RNA consumption, initialization
-fit specification, actual H/B/total step counts and signatures. The original
-seeded `fit_overlap(alpha=0)` is the distinct native-loss-only comparison; it
-does not receive hidden spectral/conditional warm steps. Same-start comparisons
-must charge all initialization costs to both methods.
-
-## Costs and unresolved scientific joints
-
-Default dense auxiliary cap128, finite contractions<=64 and P<=3 bound the
-implementation. Moment storage is O(C*A²) plus per-source accumulators, not
-O(A³). Row accumulation costs O(n*C*A²); eigendecomposition/whitening costs
-O(A³+C*K³+C*A²K). All original H/conditional/native graphs, nK responsibilities
-and finite warm/GEM backtracking remain charged. No empirical memory or runtime
-qualification follows. Small discarded negative eigenmass, projected simplex
-displacements and finite search work are visible rather than repaired silently.
-
-Rank/gap insufficiency, weak states, count noise, few independent sources,
-near-cube ambiguity, nonshared composition and source/H transport can invalidate
-the useful initializer or its target bridge. Source-level covariance and actual
-overlap support remain the evidence units; spectral algebra cannot establish
-unknown biological programmes or real prediction gain. Stable observable
-hypercube geometry and improved source-group native functional estimation are
-still consequential open learning questions. No real scientific fit, ≥20%
-gain, mainline selection or broad scientific success is claimed.
+Stable emission rank/gaps, overlap support, informative hypercube geometry,
+source-level native Jacobian/row-space directions, correct scalar cancellation
+and target transport remain unproven. Auxiliary-null bits and unsupported query
+functionals survive this basis repair. E0 crops are not cells. No actual
+scientific fit, broad success, mainline selection or >=20% result is claimed.

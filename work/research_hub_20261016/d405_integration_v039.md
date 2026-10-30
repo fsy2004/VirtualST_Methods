@@ -1,8 +1,41 @@
 # D405 V039 current integration
 
-2026-10-31. Sole owner V039 after actual-ID FINAL_ACK and 7 final pins verified.
-Both complete goals ACTIVE/UNPROVEN; PLAN21.6. No real arrays, labels or scientific
-fits opened. Old44fit terminal IOFAULT and S0 HELD remain unchanged.
+2026-10-31. Sole owner V039 after actual-ID FINAL_ACK and7 final pins verified.
+Both complete goals ACTIVE/UNPROVEN; PLAN21.8. Scoped F input audit has now read
+existing F values; held H arrays/labels remain sealed and scientific fits NONE.
+Old44fit terminal IOFAULT and S0 HELD remain unchanged.
+
+CURRENT factual frontier: new all-Walsh law/nativeGN source bc862d91/f75bbfb9
+passes21 independent gauge/native properties. Current initializer7d37be9c
+passes37 complete warm/continuation properties, retaining old FAIL21/PASS33.
+Distinct covariance-PGF reference26f54739 passes29 properties. These are invented
+conduct, not real effect, adequate fitting or scientific maturity certificates.
+
+F ONLY payload audit d405_fitting_payload_v039.md/json now independently binds
+17,193,023 raw stored counts (finite/nonnegative/integer) to converted assays,
+with exact row/mask agreement. All1129 H nodes remain;6 absent count rows give
+92,630 NaN/false entries. Ensembl numeric-row indices cannot substitute for the
+retained symbol-TSV namespace. The old128 panel was BCD-RNA-selected; it cannot
+be silently treated as outer-F-independent preprocessing. All F/H remain adaptive.
+
+Full-information recovery d405_full_information_recovery_v039.md/json verifies
+3408/3408 F logical members against1431 existing physical aliases/headers/SHA,
+1,389,195,568 opaque bytes, no unresolved bytes. No restore/copy/Bin/extraction
+or token numeric decoding occurred. Actual old pathname absence is NOT loss of
+retained content. A1's Honly directory name denotes image-only prediction, not
+held H patient identity. Shared geometry/weights aliases do not merge people.
+
+The pooled768 recipe is label-free at its audited source/receipt but differs
+from complete local/context197+2312 architecture and does not satisfy its input
+contract. The next source operation is an explicit FULL-H frontend/learner and
+same-information reference adapter using existing original14 ancestry, both
+complete197 roles, shared original tail, local weighted mean/std, late context
+CLS and8 H-side values, then learned shared map/context/Walsh. It must preserve
+tail gradients/replay, fitting-only normalization, all-node query semantics,
+strict full-input persistence and actual resource limits. Its four new source
+files are being authored; no full-H integration/resource/real fit is yet claimed.
+
+The paragraphs below preserve intermediate operation scopes and their history.
 
 CURRENT sustained-science transition: nuisance-conditioned overlapping programme
 learner now implemented at52a911ec/99701800 with25 root invented checks. It uses

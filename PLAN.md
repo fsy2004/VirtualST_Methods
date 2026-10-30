@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version21.6 / D405 complete learning mechanisms and source-uncertainty repair. One repository, one active plan and one owner.
+Version21.8 / D405 complete gauge-stable learner and fitting-input closure. One repository, one active plan and one owner.
 Sol/high organizes/implements/verifies; Astra/low owns deep scientific innovation.
 Actual routing is knowledge/model_policy.json; requested settings are not hidden-runtime evidence.
 
@@ -143,20 +143,26 @@ it is not restarted by this plan. Preserve its full200stepM/A1 checkpoint and
 interrupted nextfit, all source/releases and supervisor evidence. No Htruth read.
 
 ## L3 — Current concrete work and evidence
-CURRENT V039: whole Gamma/programme finite learner and SAME-param marginal NB
-teacher control now exist with14 and28 named invented checks respectively.
-Exact small discrete-source reference has20 checks after independent shape/
-overflow repairs; it is NOT a continuous-Gamma solver or full H learner.
-A source-free conditional allocation alternative now closes unknown-emission
-activity -> ALL-panel native means with a separate H-only total, and is being
-implemented with45 invented checks including an actual nested generic response.
-Unknown-emission precision/usefulness and complete overlapping conditional
-programme learning remain scientific OPEN; code closure is not broad innovation.
-The cancellation requires
-complete auxiliary blocks and scalar/programme independence; real applicability
-is unverified. This sustains complete science/repair, not real release.
-Current operation/evidence/next consumer: work/research_hub_20261016/d405_integration_v039.md.
-Both goals ACTIVE/UNPROVEN, resource/held/failure boundaries unchanged.
+CURRENT V039: a complete sourcefree, UNKNOWN-emission H-only native learner now
+uses all-LOW/HIGH Walsh coordinates, all-pair H prior, exact K inference,
+degree-symmetric bounds/penalties, nonredundant pooling and native GN/box-QP.
+It includes actual spectral/cube/H-B-total initialization and fair flat controls.
+Current source checks21 gauge/native +37 initializer/warm PASS; prior binary
+FIRSTFAIL21/PASS33 remain historical. Distinct covariance-PGF reference29 PASS.
+These prove named invented behavior only; utility and real20% remain UNPROVEN.
+Complete mathematical/finite learning and strong-reference construction now make
+INPUT closure the resolving next operation; more arithmetic cannot establish
+actual assay/native semantics or observable geometry. Authorize scoped READ_ONLY
+inspection of existing F_fitting A1-D1 payloads/keys/masks/count values for data
+identity, rawinteger status, source/coordinate/panel/assay ancestry and fitting-only
+observability summaries. LOCAL only; bounded/streamed reads; no images/encoder
+extraction, acquisition/install/server/newresource. H arrays/labels stay sealed.
+This is NOT a scientific fit/card release or finalmainline selection. No model
+ranking or20% claim from F audit; all F/H historical adaptive use preserved.
+Only after actual input/assay closure and fitting adequacy/budget can one new
+prospective minimum REAL grouped contrast be frozen. Do not restart old44fit/S0.
+Current source/constraints: work/research_hub_20261016/d405_integration_v039.md.
+Both full goals ACTIVE/UNPROVEN; original resource/failure boundaries persist.
 V038 checkpoint below retains its historical version scope.
 
 CURRENT V038 checkpoint: the complete private joint-NB teacher plus SEPARATE

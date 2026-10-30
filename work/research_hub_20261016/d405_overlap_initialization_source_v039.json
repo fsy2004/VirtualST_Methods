@@ -1,49 +1,42 @@
 {
-  "schema": "d405.overlap.initialization.source.v039",
-  "status": "UNSELECTED_SOURCE_PROTOTYPE_OPEN_SCIENTIFIC_CONSTRUCTION",
-  "implementation_sha256": {
-    "d405_overlap_initialization_v039.py": "b7d0f136e95530e2372ebd6ba016f3566755772b1fdfc13852e6730f4d1fc3d0"
+  "schema": "d405.overlap.walsh.initialization.source.v039",
+  "status": "UNSELECTED_NEW_SPIN_LAW_INITIALIZER_OPEN_SCIENTIFIC_CONSTRUCTION",
+  "implementation_sha256": {"d405_overlap_initialization_v039.py": "7d37be9cd6f3f167688a3c84c89e72ede9a4cc8f25828e5d674de1831d7d52d2"},
+  "dependencies_sha256": {
+    "d405_overlap_model_v039.py": "bc862d91d4974950ec3a1fd012f6e6d74c49d8b9bc3df31883e966c5f9514da2",
+    "d405_overlap_fit_v039.py": "f75bbfb9afaee18bf5b6de16006f8a40098af649e5654aa428363ab3db11fdb4",
+    "d405_programme_learning_v039.md": "6cce2d97f05514c6f2fcf7d9bfcb762060243e668dc7a9a1306d0b470b64d2a4"
   },
-  "consumed_dependencies_sha256": {
-    "d405_overlap_model_v039.py": "52a911ec12d71e23ef166a61ad7c152d64efb62bcc2d537d3cd5c08a7e08df63",
-    "d405_overlap_fit_v039.py": "99701800ebd16daf8c10629e1feda0a5d75487113798cb0fc73802ac1c213326",
-    "d405_programme_learning_v039.md": "745310e8e6613e55e9a96c36bedee29ac907fcb36a27cd34e5abac07e09fb1a4"
+  "history": {
+    "immutable_old_law_commit": "903aaef4e3709faf0b7a736f330fd7159f5fd489",
+    "old_checks": "overlap25/initializer33; not current-law evidence",
+    "FIRSTFAIL": "A48B... actual21 checks before duplicate step receipt TypeError; three sites repaired phase_iteration while step remains learning rate"
   },
-  "owner_execution": {
-    "syntax": "original revision AST passed; repair left for independent checker with no owner execution",
-    "import_fit_data_labels": "NOT_EXECUTED_OR_ACCESSED",
-    "install_download_server_Git": "NOT_PERFORMED",
-    "integrated_checks": "ROOT_OR_INDEPENDENT_CHECKER_OWNS"
-  },
-  "preserved_first_failure": {
-    "source_sha256": "a48b9609ef1b2a5e29e9f481ab549a66a93bb74d62daadfd4678628920210392",
-    "actual_independent_checks_before_failure": 21,
-    "failure": "admitted H warm branch TypeError from duplicate step key in dict construction; B/total sites likewise affected",
-    "repair": "all three outer loop indices renamed phase_iteration; actual learning-rate step retained",
-    "new_source_check_status": "PENDING_ROOT_OR_INDEPENDENT_CHECKER"
-  },
-  "public_APIs": ["factorial_row", "factorial_moments", "recover_spectral", "reconstruct_cube", "make_warm_start", "paired_flat_warm", "fit_from_warm"],
-  "moment_contract": {
-    "rows": "entire ordered A block observed and N>=3",
-    "orders": "same source/row weights for M1, M2, all saved contractedM3",
-    "source_weights": "each active source equal after eligible-row averaging; zeroeligible sources reported",
-    "storage": "dense M2 plus finite contractedM3 bank; no A^3 tensor",
-    "correction": "M3_eta=[outer(y,y)*(eta_y-eta_row-eta_col)-diag(y*eta_y-2*eta*y)]/(N*(N-1)*(N-2))"
-  },
-  "spectral_admission": ["minimum active sources/rows", "M2 rank and negative mass", "contraction eigenvalue gap", "unwhitened column sum", "positivity/weight floors", "recorded tiny projection displacement", "M1/M2/EVERY contractedM3 reconstruction"],
+  "owner_execution": {"AST": "three current Python files passed", "imports_fits_data_labels_resources_Git": "NOT_PERFORMED", "independent_current_checks": "PENDING_ROOT"},
+  "APIs": ["factorial_row", "factorial_moments", "recover_spectral", "reconstruct_cube", "make_warm_start", "paired_flat_warm", "fit_from_warm"],
+  "moments": "unchanged corrected M1/M2/contractedM3; same fullA/N>=3 source-active weights for every order; zeroeligible reported",
+  "spectral_admission": "rank/negative mass/gap/positivity/projection and ALL-order/contraction reconstruction; actual seeded fallback on failure",
   "cube": {
     "P_cap": 3,
     "K_cap": 8,
-    "assignment": "exact deterministic bitmask DP; no scipy",
-    "complete_candidate_counts": {"P1": 2, "P2": 24, "P3": 1680},
-    "default_candidate_cap": 2000,
-    "ties": "material ties retained to declared cap with coefficient tensors in training-private evidence",
-    "cap_failure": "actual seeded fallback, not partial-search success"
+    "full_candidates": {"P1": 2, "P2": 24, "P3": 1680},
+    "default_cap": 2000,
+    "assignment": "exact deterministic bitmask DP",
+    "conversion_BEFORE_bounds": "v_spin=v_binary+.5sumU_binary; U_spin=.5U_binary",
+    "projection": "coefficient and logratio functional displacement recorded for admitted starts AND attempted bound failures",
+    "gauge": "signed permutations deduplicated to tolerance; approximate distinct fits retained to finite tie cap",
+    "cap_failure": "original seeded model unchanged; not partial-search success"
   },
-  "actual_warm_fit": ["H conditional updates with v/U fixed", "B native b/W updates", "A native total-head updates", "frozen full exact-GEM from returned warm state"],
-  "fallback": "original seeded model unchanged on rank/gap/positivity/reconstruction/cube admission failure; exact reason preserved",
-  "flat_fairness": "all shared tensors/preprocessing/configuration/signatures copied; residuals0; entire init work charged to both; no extra raw-flat start",
-  "alpha0_interpretation": "after spectral/conditional initialization: WARMSTART_ONLY_TEACHING, not overall no-auxiliary/native-only",
-  "warm_identity": "exact fitting signatures plus model/preprocessing/config/panel/block fingerprint",
-  "limits": ["rank/gap/cube stability may fail", "source/mask selection and transport unverified", "P<=3 exponential exact search", "no empirical memory qualification", "no scientific fit/gain/mainline selection", "E0 crops not cells"]
+  "warm_fit": {
+    "H": "NEW all-single/all-pair SPIN heads; uniform then actual conditional fit with v/U fixed; no old nonlinear H model conversion",
+    "B": "actual native_gn_blocks helper, both pooled/HIGH arms; exact original weights/J, simultaneous box QP, native full-risk Armijo",
+    "total": "actual A native total-map finite projected steps",
+    "full_GEM": "fit_from_warm actually runs H/prior/A/total EM/GD plus native_steps GN/QP at EVERY outer iteration",
+    "phase_records": "actual steps/RNA consumption/initializer fit spec/finite KKT-trials and failures retained"
+  },
+  "flat_fairness": "every shared LOW/H/scaler/basis/state copied; HIGH0; entire initialization work charged; no extra raw-flat start",
+  "alpha0": "after moment/conditional warm learning: WARMSTART_ONLY_TEACHING, not overall native-only",
+  "prediction": "NEW Walsh schema/basis/degree contracts; private moment/count/posterior tensors excluded; old binary schema rejected",
+  "strict_identity": "fitting signatures/partition + model/preprocessing/config/panel/block/Walsh fingerprint",
+  "limits": ["spectral/cube and source/native identification can fail", "no empirical RAM/runtime qualification", "no scientific fit/mainline/20percent result", "E0 crops not cells"]
 }

@@ -16,7 +16,7 @@ from work.research_hub_20261016.d405_overlap_model_v039 import (
 )
 from work.research_hub_20261016.d405_overlap_fit_v039 import (
     OverlapFitSpec, PartitionContract, initialize, eligibility, conditional_logjoint,
-    denominators, exact_posteriors, full_objective, _step, training_signature, field_identity,
+    denominators, exact_posteriors, full_objective, parameter_penalty, native_gn_blocks, _step, training_signature, field_identity,
 )
 
 
@@ -42,6 +42,7 @@ class SpectralSpec:
     cube_candidates: int = 2000
     cube_ties: int = 4
     tie_tolerance: float = 1e-7
+    gauge_tolerance: float = 1e-9
     h_steps: int = 5
     b_steps: int = 5
     total_steps: int = 5
@@ -59,7 +60,7 @@ class SpectralSpec:
         for name in ('rank_floor', 'negative_mass_tolerance', 'gap_floor', 'column_sum_floor',
                      'probability_floor', 'weight_floor', 'negativity_tolerance', 'projection_tolerance',
                      'reconstruction_tolerance', 'cube_tolerance', 'cube_rank_floor',
-                     'natural_projection_tolerance', 'tie_tolerance'):
+                     'natural_projection_tolerance', 'tie_tolerance', 'gauge_tolerance'):
             if not math.isfinite(getattr(self, name)) or getattr(self, name) <= 0:
                 raise ValueError('positive finite admission tolerance '+name)
 
@@ -262,36 +263,52 @@ def reconstruct_cube(pi, P, auxiliary_bound, spec=None):
     K = len(pi)
     z = torch.tensor(list(itertools.product((0., 1.), repeat=P)), dtype=torch.float64)
     design = torch.cat((torch.ones(K, 1, dtype=torch.float64), z), dim=1)
+    spin_design = torch.cat((torch.ones(K, 1, dtype=torch.float64), 2*z-1), dim=1)
     # Fixed full-rank binary design: reusable exact least-squares map.
     pseudoinverse = torch.linalg.pinv(design)
     points = torch.log(pi[:, 1:])-torch.log(pi[:, :1])
     required = K*math.perm(K-1, P)
     tried, admissible = 0, []
+    bound_rejections, max_coefficient_displacement, max_functional_displacement = 0, 0., 0.
     for base in range(K):
         for neighbors in itertools.permutations([i for i in range(K) if i != base], P):
             if tried >= spec.cube_candidates:
                 return dict(admitted=False, reason='cube_search_cap_exhausted', candidates=tried,
-                            required_candidates=required, ties=[])
+                            required_candidates=required, ties=[], natural_bound_rejections=bound_rejections,
+                            maximum_coefficient_projection_displacement=max_coefficient_displacement,
+                            maximum_functional_projection_displacement=max_functional_displacement)
             tried += 1
             axes = points[list(neighbors)]-points[base]
             generated = points[base]+z@axes
             _, assignment = _assignment_dp(((generated[:, None, :]-points[None, :, :])**2).sum(-1))
             coef = pseudoinverse@points[list(assignment)]
-            singular = torch.linalg.svdvals(coef[1:].T)
+            # Cube geometry is reconstructed in binary coordinates, but the
+            # CURRENT bounded/penalized model is SPIN Walsh. Convert BEFORE
+            # any natural-bound admission/projection, not after binary boxes.
+            spin_coef = torch.cat((coef[:1]+.5*coef[1:].sum(0, keepdim=True), .5*coef[1:]), 0)
+            singular = torch.linalg.svdvals(spin_coef[1:].T)
             if len(singular) < P or float(singular[-1]) < spec.cube_rank_floor:
                 continue
-            projected = coef.clamp(-auxiliary_bound, auxiliary_bound)
-            displacement = float((projected-coef).abs().max())
+            projected = spin_coef.clamp(-auxiliary_bound, auxiliary_bound)
+            displacement = float((projected-spin_coef).abs().max())
+            functional_displacement = float((spin_design@projected-design@coef).abs().max())
+            max_coefficient_displacement = max(max_coefficient_displacement, displacement)
+            max_functional_displacement = max(max_functional_displacement, functional_displacement)
             if displacement > spec.natural_projection_tolerance:
+                bound_rejections += 1
                 continue
-            residual = float((design@projected-points[list(assignment)]).abs().max())
+            residual = float((spin_design@projected-points[list(assignment)]).abs().max())
             if residual <= spec.cube_tolerance:
                 admissible.append(dict(residual=residual, assignment=assignment, base=base, neighbors=neighbors,
                                        v=projected[0], U=projected[1:].T, projection_displacement=displacement,
+                                       functional_projection_displacement=functional_displacement,
+                                       coordinate_law='SPIN v=v_binary+.5sum(U_binary), U=.5U_binary; bounds assessed after conversion',
                                        singular_values=singular.tolist()))
     if not admissible:
         return dict(admitted=False, reason='cube_fit_rank_or_natural_bounds_failed', candidates=tried,
-                    required_candidates=required, ties=[])
+                    required_candidates=required, ties=[], natural_bound_rejections=bound_rejections,
+                    maximum_coefficient_projection_displacement=max_coefficient_displacement,
+                    maximum_functional_projection_displacement=max_functional_displacement)
     admissible.sort(key=lambda row: (row['residual'], row['assignment'], row['base'], row['neighbors']))
     best = admissible[0]['residual']
     ties, seen = [], set()
@@ -301,8 +318,31 @@ def reconstruct_cube(pi, P, auxiliary_bound, spec=None):
         if row['assignment'] not in seen:
             ties.append(row)
             seen.add(row['assignment'])
+    # The NEW spin all-pair law/degree penalties are closed under signed bit
+    # permutations. Do not charge exact gauge copies as distinct cube starts.
+    representatives, gauge_copies = [], []
+    for row in ties:
+        matched = None
+        for j, ref in enumerate(representatives):
+            best_distance = float('inf')
+            for permutation in itertools.permutations(range(P)):
+                for signs in itertools.product((-1., 1.), repeat=P):
+                    transformed = row['U'][:, list(permutation)]*row['U'].new_tensor(signs)[None, :]
+                    distance = max(float((row['v']-ref['v']).abs().max()), float((transformed-ref['U']).abs().max()))
+                    best_distance = min(best_distance, distance)
+            if best_distance <= spec.gauge_tolerance:
+                matched = (j, best_distance)
+                break
+        if matched is None:
+            representatives.append(row)
+        else:
+            gauge_copies.append(dict(assignment=list(row['assignment']), representative=matched[0], coefficient_distance=matched[1]))
     return dict(admitted=True, reason='admitted', candidates=tried, required_candidates=required,
-                material_ties=len(ties), retained_ties=min(len(ties), spec.cube_ties), ties=ties[:spec.cube_ties])
+                material_ties=len(ties), gauge_classes=len(representatives), gauge_copies=gauge_copies,
+                retained_ties=min(len(representatives), spec.cube_ties), ties=representatives[:spec.cube_ties],
+                natural_bound_rejections=bound_rejections,
+                maximum_coefficient_projection_displacement=max_coefficient_displacement,
+                maximum_functional_projection_displacement=max_functional_displacement)
 
 
 def _model_hash(model):
@@ -352,7 +392,7 @@ def _conditional_warm_objective(model, fields, fit_spec):
     for field in fields:
         if complete[field.source_id]:
             value = value-torch.logsumexp(conditional_logjoint(model, field), 1).sum()/(len(sources)*complete[field.source_id])
-    return value+fit_spec.ridge*sum((p.to(torch.float64)**2).sum() for p in model.parameters())
+    return value+parameter_penalty(model, fit_spec)
 
 
 def _spectral_plain_report(spectral):
@@ -384,6 +424,7 @@ def make_warm_start(fields, contract, auxiliary, config=None, fit_spec=None, spe
                   RNA_consumption='fitting-only completeA/N>=3 factorials, all completeA conditional warm rows, observed B native warm targets and observed A total-map targets',
                   teaching_control='all spectral/moment/H-warm costs charged to both; alpha0 after this initialization is not overall no-auxiliary teaching',
                   actual_h_conditional_steps=0, actual_b_native_steps=0, actual_total_steps=0)
+    record['coordinate_law'] = 'NEW spin Walsh all-pair H heads; binary cube logratios converted before degree bounds; no conversion of old nonlinear H warm models'
     evidence = {}
     if config.programmes > 3 or len(auxiliary) < 2**config.programmes or len(auxiliary) > spectral_spec.auxiliary_cap:
         record['reason'] = 'spectral_P_rank_or_auxiliary_cap_unsupported'
@@ -408,6 +449,8 @@ def make_warm_start(fields, contract, auxiliary, config=None, fit_spec=None, spe
                 with torch.no_grad():
                     model.v.copy_(chosen['v'])
                     model.U.copy_(chosen['U'])
+                    # NEW spin all-pair H heads, uniform initially. No old
+                    # nonlinear binary H model is silently reinterpreted.
                     # Uniform initial state prior; then learn H from RNA-only
                     # conditional evidence with recovered emissions fixed.
                     for head in (model.node_head, model.edge_head):
@@ -417,6 +460,8 @@ def make_warm_start(fields, contract, auxiliary, config=None, fit_spec=None, spe
                     model.project_()
                 record.update(status='SPECTRAL_CUBE_ADMITTED', reason='admitted',
                               selected_assignment=list(chosen['assignment']), cube_residual=chosen['residual'],
+                              spin_coefficient_projection_displacement=chosen['projection_displacement'],
+                              spin_functional_projection_displacement=chosen['functional_projection_displacement'],
                               cube_tie_assignments=[list(row['assignment']) for row in cube['ties']],
                               spectral_weights=spectral['weights'].tolist(),
                               admission_is_initializer_only=True)
@@ -431,8 +476,8 @@ def make_warm_start(fields, contract, auxiliary, config=None, fit_spec=None, spe
                         lambda: _conditional_warm_objective(model, fields, fit_spec), fit_spec, 'H_conditional_U_v_fixed')))
                 native_spec = replace(fit_spec, alpha=0.)
                 for step in range(spectral_spec.b_steps if model.B else 0):
-                    record['warm_events'].append(dict(phase_iteration=step, **_warm_step(model, (model.b, model.W),
-                        lambda: full_objective(model, fields, native_spec), fit_spec, 'B_native_b_W')))
+                    record['warm_events'].extend(dict(phase_iteration=step, warm_stage='B_native_warm', **event)
+                        for event in native_gn_blocks(model, fields, native_spec))
                 for step in range(spectral_spec.total_steps):
                     record['warm_events'].append(dict(phase_iteration=step, **_warm_step(model, model.total_head.parameters(),
                         lambda: full_objective(model, fields, native_spec), fit_spec, 'A_native_total')))
@@ -488,6 +533,9 @@ def fit_from_warm(warm, fields, contract, fit_spec=None):
         for m in range(fit_spec.m_steps):
             q = exact_posteriors(model, fields) if fit_spec.alpha > 0 else None
             events.append(dict(outer=outer, m_step=m, **_step(model, fields, fit_spec, q)))
+        for native_step in range(fit_spec.native_steps):
+            events.extend(dict(outer=outer, native_step=native_step, **event)
+                for event in native_gn_blocks(model, fields, fit_spec))
     final, components = full_objective(model, fields, fit_spec, components=True)
     if signatures != [training_signature(t) for t in fields]:
         raise RuntimeError('full GEM fitting inputs mutated')

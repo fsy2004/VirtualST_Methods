@@ -1,0 +1,528 @@
+{
+  "scope": "invented conduct only; no real efficacy, admission, identification or20percent claim",
+  "source_pins": {
+    "d405_overlap_model_v039.py": "bc862d91d4974950ec3a1fd012f6e6d74c49d8b9bc3df31883e966c5f9514da2",
+    "d405_overlap_fit_v039.py": "f75bbfb9afaee18bf5b6de16006f8a40098af649e5654aa428363ab3db11fdb4",
+    "d405_overlap_initialization_v039.py": "7d37be9cd6f3f167688a3c84c89e72ede9a4cc8f25828e5d674de1831d7d52d2"
+  },
+  "checks": [
+    {
+      "name": "Walsh_basis_orthonormal_uniform_state_metric",
+      "error": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "name": "P3_nonredundant_allpair_dimensions",
+      "passed": true
+    },
+    {
+      "name": "allpair_high_prior_gauge_relabels_states",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "auxiliary_emissions_gauge_relabel_states",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "native_state_rates_gauge_relabel",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "all_native_outputs_gauge_invariant",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "degree_penalty_gauge_invariant",
+      "error": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "FULL_composite_gauge_invariant",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "native_GN_gradient_vs_complete_autograd",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "native_GN_matrix_symmetric_PSD",
+      "passed": true
+    },
+    {
+      "name": "native_gradient_signed_permutation_equivariance",
+      "error": 4.163336342344337e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "native_GN_curvature_equivariance",
+      "error": 5.204170427930421e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "finite_SIMULTANEOUS_QP_equivariance",
+      "error": 2.8622937353617317e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "QP_iterates_decrease_actual_quadratic",
+      "passed": true
+    },
+    {
+      "name": "native_GN_accepts_only_original_full_F_decrease",
+      "before": 2.0918480593194517,
+      "after": 2.0914975818233876,
+      "passed": true
+    },
+    {
+      "name": "actual_native_GN_transaction_gauge_equivariance",
+      "error": 4.440892098500626e-16,
+      "tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "name": "native_GN_diagnostics_record_QP_KKT",
+      "passed": true
+    },
+    {
+      "name": "Walsh_fresh_process_new_H_prediction",
+      "error": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "binary_schema_not_silently_reinterpreted",
+      "passed": true
+    },
+    {
+      "name": "actual_whole_Walsh_EM_and_native_GN_nonincrease",
+      "initial": 2.0907584459532687,
+      "final": 2.0905050028898193,
+      "passed": true
+    },
+    {
+      "name": "native_B_blocks_present_in_whole_finite_fit",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "native_events": [
+    {
+      "phase": "native_B_GN_QP",
+      "B_gene_index": 0,
+      "panel_gene": "g8",
+      "before": 2.0918480593194517,
+      "after": 2.0917224042383458,
+      "accepted": true,
+      "dimension": 8,
+      "observed_entries": 6,
+      "retries": [
+        {
+          "retry": 0,
+          "damping": 8.771731576841267e-05,
+          "QP": {
+            "status": "finite_QP_budget_exhausted",
+            "iterations": 24,
+            "scalar_step": 1.4564379895153732,
+            "projected_KKT": 0.0011687031312013613,
+            "quadratic": -0.00012706806798279928,
+            "history": [
+              -4.925566165580277e-05,
+              -5.279729470831902e-05,
+              -5.632396561315689e-05,
+              -5.983575577452474e-05,
+              -6.333274614721778e-05,
+              -6.68150172391013e-05,
+              -7.028264911357953e-05,
+              -7.373572139205139e-05,
+              -7.717431325635231e-05,
+              -8.059850345118306e-05,
+              -8.400837028652437e-05,
+              -8.74039916400391e-05,
+              -9.078544495946038e-05,
+              -9.415280726496705e-05,
+              -9.750615515154578e-05,
+              -0.00010084556479134015,
+              -0.00010417111193598663,
+              -0.00010748287191893823,
+              -0.00011078091965777422,
+              -0.00011406532965649839,
+              -0.00011733617600782339,
+              -0.00012059353239544357,
+              -0.00012383747209629428,
+              -0.00012706806798279928
+            ],
+            "matrix_eigenvalue_min": 8.971732729145253e-05,
+            "matrix_eigenvalue_max": 0.686606643879667
+          },
+          "direction_method": "simultaneous_box_QP",
+          "g_dot_d": -0.00017480798328007823,
+          "proposals": [
+            2.0917224042383458
+          ],
+          "status": "accepted"
+        }
+      ],
+      "work": {
+        "full_H_cache_fields": 2,
+        "K": 8,
+        "QP_matrix_dimension": 8,
+        "accumulation": "streamed supports, no n*d Jacobian persisted"
+      },
+      "accepted_step": 1.0,
+      "relative_decrease": 6.006893308820784e-05,
+      "reason": "original_full_objective_Armijo_accepted",
+      "retained_native_projected_gradient_norm": 0.001123163086840667,
+      "retained_mapping_step": 1.2713693772357684,
+      "approximate_native_box_stationarity": false,
+      "retained_bound_hits": 0,
+      "jacobian_gram_eigenvalues": [
+        -6.048827882428791e-20,
+        1.9575985053425613e-19,
+        1.8352166820250814e-14,
+        5.943943521583193e-12,
+        7.92175967504963e-12,
+        2.0997917952234017e-06,
+        6.410837252480283e-06,
+        0.3372995454935273
+      ],
+      "retained_components": {
+        "native_risk": 1.1705213031064547,
+        "conditional_loss": 9.202540087644822,
+        "ridge": 0.0009470923674086989
+      }
+    },
+    {
+      "phase": "native_B_GN_QP",
+      "B_gene_index": 1,
+      "panel_gene": "g9",
+      "before": 2.0917224042383458,
+      "after": 2.0914975818233876,
+      "accepted": true,
+      "dimension": 8,
+      "observed_entries": 6,
+      "retries": [
+        {
+          "retry": 0,
+          "damping": 0.0002119534163307777,
+          "QP": {
+            "status": "finite_QP_budget_exhausted",
+            "iterations": 24,
+            "scalar_step": 0.5950192401639695,
+            "projected_KKT": 0.0016896064100211366,
+            "quadratic": -0.0002258518521741007,
+            "history": [
+              -0.00015754376576346173,
+              -0.00016057130390885566,
+              -0.00016359351872882643,
+              -0.00016661042251525605,
+              -0.0001696220275305634,
+              -0.0001726283460077754,
+              -0.0001756293901505981,
+              -0.0001786251721334868,
+              -0.00018161570410171654,
+              -0.00018460099817145257,
+              -0.00018758106642982012,
+              -0.00019055592093497492,
+              -0.00019352557371617185,
+              -0.00019649003677383572,
+              -0.00019944932207962968,
+              -0.00020240344157652522,
+              -0.00020535240717887082,
+              -0.0002082962307724607,
+              -0.00021123492421460424,
+              -0.00021416849933419374,
+              -0.00021709696793177315,
+              -0.00022002034177960687,
+              -0.0002229386326217467,
+              -0.0002258518521741007
+            ],
+            "matrix_eigenvalue_min": 0.00021395344388544575,
+            "matrix_eigenvalue_max": 1.6806179237572723
+          },
+          "direction_method": "simultaneous_box_QP",
+          "g_dot_d": -0.0003811118418699498,
+          "proposals": [
+            2.0914975818233876
+          ],
+          "status": "accepted"
+        }
+      ],
+      "work": {
+        "full_H_cache_fields": 2,
+        "K": 8,
+        "QP_matrix_dimension": 8,
+        "accumulation": "streamed supports, no n*d Jacobian persisted"
+      },
+      "accepted_step": 1.0,
+      "relative_decrease": 0.00010748195578083933,
+      "reason": "original_full_objective_Armijo_accepted",
+      "retained_native_projected_gradient_norm": 0.0015771700847824791,
+      "retained_mapping_step": 0.4852471753088021,
+      "approximate_native_box_stationarity": false,
+      "retained_bound_hits": 0,
+      "jacobian_gram_eigenvalues": [
+        -7.845065298880228e-19,
+        -9.24432999862143e-20,
+        4.605723502643889e-14,
+        1.4403363108920267e-11,
+        1.7510398949168017e-11,
+        5.476178222148335e-06,
+        1.4711989997466843e-05,
+        0.822440728438079
+      ],
+      "retained_components": {
+        "native_risk": 1.1702930649215078,
+        "conditional_loss": 9.202540087644822,
+        "ridge": 0.0009505081373975638
+      }
+    }
+  ],
+  "finite_report": {
+    "initial_objective": 2.0907584459532687,
+    "final_objective": 2.0905050028898193,
+    "components": {
+      "native_risk": 1.170565728246929,
+      "conditional_loss": 9.190548310924603,
+      "ridge": 0.0008844435504297284
+    },
+    "events": [
+      {
+        "outer": 0,
+        "m_step": 0,
+        "accepted": true,
+        "before": 2.0907584459532687,
+        "after": 2.0906402865380307,
+        "surrogate_before": 2.090758445953269,
+        "surrogate_after": 2.090640286652162,
+        "trials": 1,
+        "step": 0.001,
+        "proposals": [
+          {
+            "surrogate": 2.090640286652162,
+            "actual": 2.0906402865380307
+          }
+        ]
+      },
+      {
+        "outer": 0,
+        "native_step": 0,
+        "phase": "native_B_GN_QP",
+        "B_gene_index": 0,
+        "panel_gene": "g8",
+        "before": 2.0906402865380307,
+        "after": 2.0905718860781626,
+        "accepted": true,
+        "dimension": 8,
+        "observed_entries": 6,
+        "retries": [
+          {
+            "retry": 0,
+            "damping": 8.74704840751601e-05,
+            "QP": {
+              "status": "finite_QP_budget_exhausted",
+              "iterations": 24,
+              "scalar_step": 1.4606227442938984,
+              "projected_KKT": 0.0006277456010597717,
+              "quadratic": -6.889941138493928e-05,
+              "history": [
+                -4.1750202872959166e-05,
+                -4.295652358958053e-05,
+                -4.416040413405758e-05,
+                -4.5361856804840816e-05,
+                -4.6560893832930503e-05,
+                -4.775752738224819e-05,
+                -4.8951769550006156e-05,
+                -5.014363236707494e-05,
+                -5.1333127798348826e-05,
+                -5.2520267743109197e-05,
+                -5.370506403538599e-05,
+                -5.4887528444317207e-05,
+                -5.606767267450631e-05,
+                -5.7245508366377645e-05,
+                -5.842104709653024e-05,
+                -5.959430037808899e-05,
+                -6.076527966105471e-05,
+                -6.193399633265152e-05,
+                -6.31004617176729e-05,
+                -6.426468707882539e-05,
+                -6.542668361707085e-05,
+                -6.658646247196626e-05,
+                -6.774403472200222e-05,
+                -6.889941138493928e-05
+              ],
+              "matrix_eigenvalue_min": 8.947048467715988e-05,
+              "matrix_eigenvalue_max": 0.6846394826498645
+            },
+            "direction_method": "simultaneous_box_QP",
+            "g_dot_d": -0.0001097750568886344,
+            "proposals": [
+              2.0905718860781626
+            ],
+            "status": "accepted"
+          }
+        ],
+        "work": {
+          "full_H_cache_fields": 2,
+          "K": 8,
+          "QP_matrix_dimension": 8,
+          "accumulation": "streamed supports, no n*d Jacobian persisted"
+        },
+        "accepted_step": 1.0,
+        "relative_decrease": 3.2717469527662707e-05,
+        "reason": "original_full_objective_Armijo_accepted",
+        "retained_native_projected_gradient_norm": 0.0006146975447305605,
+        "retained_mapping_step": 1.3770767455698003,
+        "approximate_native_box_stationarity": false,
+        "retained_bound_hits": 0,
+        "jacobian_gram_eigenvalues": [
+          -1.133709573880226e-20,
+          4.374403642557994e-20,
+          5.174280253843132e-15,
+          2.676272161825722e-13,
+          3.0323316202586427e-12,
+          8.023568589030456e-07,
+          2.4483386445525928e-06,
+          0.3354418554929664
+        ],
+        "retained_components": {
+          "native_risk": 1.1706327118057016,
+          "conditional_loss": 9.190548310924603,
+          "ridge": 0.0008843431800003484
+        }
+      },
+      {
+        "outer": 0,
+        "native_step": 0,
+        "phase": "native_B_GN_QP",
+        "B_gene_index": 1,
+        "panel_gene": "g9",
+        "before": 2.0905718860781626,
+        "after": 2.0905050028898193,
+        "accepted": true,
+        "dimension": 8,
+        "observed_entries": 6,
+        "retries": [
+          {
+            "retry": 0,
+            "damping": 0.00020620979787309835,
+            "QP": {
+              "status": "finite_QP_budget_exhausted",
+              "iterations": 24,
+              "scalar_step": 0.6117464851226544,
+              "projected_KKT": 0.0009452057918092297,
+              "quadratic": -6.714792068952395e-05,
+              "history": [
+                -4.093214860841799e-05,
+                -4.208425873056187e-05,
+                -4.3235235072158565e-05,
+                -4.43850799680625e-05,
+                -4.5533795747511374e-05,
+                -4.6681384734139704e-05,
+                -4.7827849245992764e-05,
+                -4.897319159554026e-05,
+                -5.011741408968992e-05,
+                -5.1260519029801086e-05,
+                -5.2402508711698536e-05,
+                -5.354338542568579e-05,
+                -5.4683151456558807e-05,
+                -5.582180908361942e-05,
+                -5.69593605806889e-05,
+                -5.809580821612116e-05,
+                -5.9231154252816415e-05,
+                -6.036540094823442e-05,
+                -6.149855055440778e-05,
+                -6.263060531795539e-05,
+                -6.376156748009554e-05,
+                -6.489143927665921e-05,
+                -6.602022293810336e-05,
+                -6.714792068952395e-05
+              ],
+              "matrix_eigenvalue_min": 0.00020820979943964529,
+              "matrix_eigenvalue_max": 1.634664071342398
+            },
+            "direction_method": "simultaneous_box_QP",
+            "g_dot_d": -0.00010708677085137156,
+            "proposals": [
+              2.0905050028898193
+            ],
+            "status": "accepted"
+          }
+        ],
+        "work": {
+          "full_H_cache_fields": 2,
+          "K": 8,
+          "QP_matrix_dimension": 8,
+          "accumulation": "streamed supports, no n*d Jacobian persisted"
+        },
+        "accepted_step": 1.0,
+        "relative_decrease": 3.199277135057906e-05,
+        "reason": "original_full_objective_Armijo_accepted",
+        "retained_native_projected_gradient_norm": 0.0009341853114560667,
+        "retained_mapping_step": 0.5759398307574032,
+        "approximate_native_box_stationarity": false,
+        "retained_bound_hits": 0,
+        "jacobian_gram_eigenvalues": [
+          -3.296992811678919e-20,
+          -3.850839052440799e-21,
+          1.2743994232711144e-14,
+          6.448214142907573e-13,
+          7.135300966054661e-12,
+          1.908983859067679e-06,
+          5.633779435625379e-06,
+          0.8066300112713124
+        ],
+        "retained_components": {
+          "native_risk": 1.170565728246929,
+          "conditional_loss": 9.190548310924603,
+          "ridge": 0.0008844435504297284
+        }
+      }
+    ],
+    "training_signatures": [
+      "ad518817b5e365d46b41499fce63fa3e6fb031924a66bba4b3bdbf5071aacf9c",
+      "498472b1b48423dc2a256cdb8c7e0541dc6cc0c590bf2e6713cd9339359954ea"
+    ],
+    "initialization": {
+      "complete_auxiliary_rows": 5,
+      "total_initializer": "fitting complete-A total",
+      "emission_initializer": "complete-A pooled logratios; floor; uniform fallback",
+      "latent_initializer": "NEW spin-law small nonzero singleton U/W and all-single/all-pair H heads; no known latent states",
+      "flat_initializer": "disjoint HIGH Walsh coefficients0; shared RNG restored; paired complete objective",
+      "unsupported_genes": [],
+      "panel_support": "inherited contract requires fitting observations for every gene"
+    },
+    "native_entries_by_source": {
+      "source_a": 29,
+      "source_b": 30
+    },
+    "eligible_by_source": {
+      "source_a": 2,
+      "source_b": 3
+    },
+    "no_eligible_teacher_sources": [],
+    "configurations": 8,
+    "flat_extra_parameters": 40,
+    "response_high_dimensions": 4,
+    "prior_high_dimensions": 1,
+    "penalty_metric": "actual signed head parameters for H prior; Walsh coefficient L2 for emissions/native, common encoder/total ridge",
+    "computation": "exact K enumeration including all pairs/HIGH; O(nK(P^2+A+B)) LOW, HIGH matrices charged separately",
+    "status": "finite budget exhausted; no scientific gain or global optimum claimed"
+  }
+}

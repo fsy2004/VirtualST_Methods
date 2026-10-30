@@ -1,49 +1,55 @@
 {
-  "schema": "d405.overlap.source.v039",
-  "status": "UNSELECTED_SOURCE_PROTOTYPE_OPEN_SCIENTIFIC_CONSTRUCTION",
-  "authority": "PLAN21.5 D405 standalone nuisance-conditioned overlapping-programme whole learner",
+  "schema": "d405.overlap.walsh.source.v039",
+  "status": "UNSELECTED_NEW_BOUNDED_SPIN_LAW_OPEN_SCIENTIFIC_CONSTRUCTION",
+  "immutable_old_law": {"commit": "903aaef4e3709faf0b7a736f330fd7159f5fd489", "scope": "old binary-chain overlap25/initializer33 and FIRSTFAIL; not evidence for current bytes"},
   "implementation_sha256": {
-    "d405_overlap_model_v039.py": "52a911ec12d71e23ef166a61ad7c152d64efb62bcc2d537d3cd5c08a7e08df63",
-    "d405_overlap_fit_v039.py": "99701800ebd16daf8c10629e1feda0a5d75487113798cb0fc73802ac1c213326"
+    "d405_overlap_model_v039.py": "bc862d91d4974950ec3a1fd012f6e6d74c49d8b9bc3df31883e966c5f9514da2",
+    "d405_overlap_fit_v039.py": "f75bbfb9afaee18bf5b6de16006f8a40098af649e5654aa428363ab3db11fdb4"
   },
-  "consumed_dependencies_sha256": {
+  "dependencies_sha256": {
     "d405_joint_teacher_model.py": "f947af59a5ab48c4c875a31aa516f285d522a35843e8a31a271b534ef98b3a67",
     "d405_joint_teacher_fit.py": "f98e948321bd6752a6892228d0f16461445a67044eaa287aee7b3911dd50c57b",
-    "d405_programme_learning_v039.md": "b3708ca35915d0c2baa62ebb455a443a5ce39b97f97778949976ab448c2c0095"
+    "d405_programme_learning_v039.md": "6cce2d97f05514c6f2fcf7d9bfcb762060243e668dc7a9a1306d0b470b64d2a4"
   },
-  "owner_execution": {
-    "syntax": "both Python files AST parse passed",
-    "import_fit_scientific_data_labels": "NOT_EXECUTED_OR_ACCESSED",
-    "server_install_download_Git": "NOT_PERFORMED",
-    "integrated_checks": "ROOT_OR_INDEPENDENT_CHECKER_OWNS"
+  "owner_execution": {"AST": "three current Python files passed", "import_fit_data_labels": "NOT_PERFORMED", "resources_Git": "NOT_PERFORMED", "independent_current_checks": "PENDING_ROOT"},
+  "coordinate_law": "x=2z-1; degree-ordered unscaled Walsh characters orthonormal under uniform configuration measure",
+  "prior_LOW": "ALL singleton and ALL pair H-dependent signed odd bounded heads; no constant",
+  "response_LOW": "auxiliary reference-gene logratio and B lograte constant plus singleton SPIN coefficients",
+  "HIGH": {
+    "response_degrees": ">=2 ONLY",
+    "prior_degrees": ">=3 ONLY",
+    "Dr": "K-P-1",
+    "Dp": "K-1-P-C(P,2)",
+    "P1": {"Dr": 0, "Dp": 0},
+    "P2": {"Dr": 1, "Dp": 0},
+    "P3": {"Dr": 4, "Dp": 1},
+    "extra_parameters": "Dr*(A-1+B)+(R+1)*Dp; prior term only if flat_prior",
+    "initialization": "all HIGH0, shared RNG restored, initial extra penalty0",
+    "bounds": "symmetric by family/degree; full sum-of-coefficients range validated"
   },
-  "finite_model": {
-    "P_max": 6,
-    "states": "all K=2^P lexicographic binary configurations",
-    "prior": "H-dependent bounded chain node and edge energies",
-    "auxiliary": "shared softmax(v+Uz), first ordered A row fixed0",
-    "native": "ALL original A+B genes; A=d(H)Epi, B exact enumerated exponential rates",
-    "B_tilt_equivalence": "exact structured mean identity; production here enumerates rather than claiming tilt cost",
-    "teacher": "exact full-block conditional multinomial mixture; N0 included",
-    "optimization": "finite tight conditional EM plus full native MSE and ridge; projected full-objective backtracking"
+  "penalties": {
+    "common_ridge": "encoder/total-map parameters only",
+    "LOW": ["prior_single_penalty", "prior_pair_penalty", "auxiliary_constant_penalty", "auxiliary_single_penalty", "native_constant_penalty", "native_single_penalty"],
+    "HIGH": ["prior_high_penalty", "auxiliary_high_penalty", "native_high_penalty"],
+    "HIGH_default": 0,
+    "metric": "H prior actual affine-head parameter L2; auxiliary/native Walsh coefficient L2; not observed-H risk",
+    "invariance": "same weights and boxes within degree preserve signed bit permutations"
   },
-  "controls": {
-    "native_only": "OverlapFitSpec(alpha=0)",
-    "edge_removal": "OverlapConfig(edge_zero=true); free_flat gate if enabled can still express interactions",
-    "strong_nested_flat": "OverlapConfig(free_flat=true), flat_prior defaulttrue",
-    "flat_extra_parameters": "K*(A-1)+K*B+(K-1)*(R+1), final term absent if flat_priorfalse",
-    "flat_pairing": "zero optional residuals, shared RNG restored, original structured energy retained, initial extra ridge0"
+  "finite_algorithm": {
+    "joint": "exact conditional E refresh; H/prior/A/total full-EM/GD; finite full-surrogate/full-objective backtracking",
+    "native": "actual per-B damped GN gradient/Gram; simultaneous projected box QP; original full-F Armijo",
+    "native_steps_default": 1,
+    "qp_steps_default": 32,
+    "damping": "floor1e-6 + relative.001*trace(G0)/d, powers10 finite retry cap3",
+    "KKT": "projected mapping norm with declared invariant scalar step; no exact inner/global optimum claim",
+    "fallback": "QP non-descent -> simultaneous PG; original full-F reject restores incumbent; finite retries",
+    "work": "all parameters/matrix/iterations/cache/full-F visits charged to both arms; no n*d Jacobian storage"
   },
-  "prediction_schema": "d405.overlap.predictor.v039",
-  "query_excludes": ["RNA", "N", "masks", "source_ID", "source_posteriors", "responsibilities", "optimizer"],
-  "eligibility": "complete fixed ordered auxiliary block only for teacher; every observed A+B entry for native risk; source without complete block teacher0",
-  "cost": "O(nK(P+A+B)) plus encoder per pass; full nK responsibilities; no actual memory qualification",
-  "limits": [
-    "joint scalar_nuisance_programme independence and mask_selection unverified",
-    "source_H_target_transport unverified",
-    "unknown_emission_hypercube_geometry stability and native identifiability unproven",
-    "finite local optimization and small_P exponential budget",
-    "no biological_latent_identification_or_real_20percent_gain",
-    "E0 crops not cells"
-  ]
+  "prediction": {
+    "schema": "d405.overlap.walsh.predictor.v039",
+    "old_binary_schema": "explicitly REJECTED with Git903aaef recovery pointer; no silent conversion",
+    "saved": "exact spin/configuration/Walsh tensors, subset degrees/order, degree-bound/head contract, active LOW/HIGH, H scaler, total map, panel/A, ancestry/penalties",
+    "query": "full HField plus optional target IDs; no RNA,N,mask,source or posterior"
+  },
+  "limits": ["P<=6 with actual exponential-range admission", "source/mask/scalar independence and target transport unverified", "native row-space/Jacobian identification not implied", "no real fit or >=20percent evidence", "no empirical memory qualification", "E0 crops not cells"]
 }

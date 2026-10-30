@@ -1,0 +1,50 @@
+{
+  "schema": "d405.pgf_target_covariance.source.v039",
+  "status": "CONSTRUCTED_UNSELECTED",
+  "owned_files": ["d405_pgf_gmm_v039.py", "d405_pgf_gmm_source_v039.md", "d405_pgf_gmm_source_v039.json", "d405_pgf_gmm_v039_check.py", "d405_pgf_gmm_v039_result.json", "d405_pgf_gmm_v039_result.md"],
+  "canonical_import": "work.research_hub_20261016.d405_pgf_gmm_v039",
+  "APIs": ["WeightingSpec", "precision_from_targets", "make_weighting", "restore_shared", "weighted_composite", "fit_pgf_gmm", "fit_pgf_full", "fit_pgf_diagonal", "fit_pgf_identity"],
+  "pins": {
+    "d405_joint_teacher_model.py": "f947af59a5ab48c4c875a31aa516f285d522a35843e8a31a271b534ef98b3a67",
+    "d405_joint_teacher_fit.py": "f98e948321bd6752a6892228d0f16461445a67044eaa287aee7b3911dd50c57b",
+    "d405_pgf_gmm_v039.py": "26f54739abd2af7be1758ae1e8b90669d507ba9d9f91dfb3ab593896f2d1be8c",
+    "d405_pgf_gmm_v039_check.py": "6df67cedeba22a76c64cd23073d030c027ec0084e7f203bb69f56198e71265cb",
+    "d405_pgf_gmm_v039_result.json": "a1797de5b9e5103fe0f82b6ababac089a6afdec6b44d7879e07d229f99fbddd4",
+    "d405_pgf_gmm_v039_result.md": "b5080df3f91daeab56584521a004373f95825087e88ee21b9f3d5b46d8ec03e2"
+  },
+  "lawful_information": "original fitting-only fixed PGF bank; original full H/native panel/observed counts and patient-isolation contract; original shared f/A/scaler/privateC warm state",
+  "covariance": {
+    "blocks": "fitting source by nonempty fixed probe degree family",
+    "adequate_estimate": "same complete common rows; sample target covariance divisor n-1; PSD before shrinkage",
+    "full": "Sigma=(1-gamma)*Sigma0+gamma*diag(Sigma0)+epsilon*I;Omega=d*inverse(Sigma)/trace(inverse(Sigma))",
+    "diagonal": "same rows and diagonal covariance plus epsilon; fullgamma1 exactly matches",
+    "identity": "Omega=I, same objective/normalization",
+    "insufficient": "declared available-probe diagonal or identity; too-few per-probe values use variance1",
+    "numerical_failure": "explicit failure reason and identity fallback",
+    "fixed": true,
+    "interpretation": "target covariance across common available fitting rows, unconditioned on H/current residuals; availability may select population",
+    "not_established": "efficient conditional residual GMM, instrument validity, between-source covariance or uncertainty inference",
+    "defaults": {"mode":"full", "shrinkage":0.25, "jitter":0.001, "minimum_common_rows":3, "minimum_probe_rows":2, "insufficient":"diagonal"}
+  },
+  "objective": {
+    "native": "original source-equal observed-entry squared native count risk",
+    "moment": "sum_s,b,i r_i^T Omega_sb r_i / (S*F*N_s*d_b), r only observed-probe residuals; N_s all H supports",
+    "penalties": "original predictor sum-of-squares and privateC mean-square coefficients",
+    "legacy_difference": "new identity retains all-H denominator; legacy identity divides each probe by available row count; no equivalence under arbitrary missingness",
+    "zero_weight": "not claimed exact native-only branch; existing native-only API is separate"
+  },
+  "fit": "original bounded full-composite gradient/backtracking and native NNLS; outer complete-objective acceptance restores predictor andC together; fixed weights",
+  "query": "strict unchanged original predictor-only schema and HField; C/Omega/probes/targets/source maps discarded from query",
+  "finite_evidence": {
+    "attempt_pass_counts": [27,29],
+    "latest_passed": true,
+    "latest_compute_seconds": 4.72374190000119,
+    "full_initial_final": [1.044074005455363,0.9679957885951471],
+    "diagonal_initial_final": [1.0442240947452246,0.9681512174207477],
+    "identity_initial_final": [1.0426211556161256,0.9665035362586304],
+    "meaning": "tiny invented conduct only; different objective values do not rank methods; no scientific inference"
+  },
+  "cost": "original warm fit plus covariance n*d^2+d^3 by source/family; fixed precision storage sum d^2; each objective n*d^2 plus H/native/backward/line-search/NNLS work",
+  "boundaries": "no original arrays, scientific fit/rank, held counts, server, install, large acquisition, Git or pilot; original source and parked files unchanged",
+  "scientific_goals": "both UNPROVEN; no >=20percent evidence"
+}

@@ -1,162 +1,191 @@
-# D405 V039 nuisance-conditioned overlapping-programme source
+# D405 V039 current all-Walsh conditional programme law
 
-Status **UNSELECTED SOURCE PROTOTYPE / OPEN SCIENTIFIC CONSTRUCTION**. Standalone
-implementation of the current sustained whole-operation transition in
-`d405_programme_learning_v039.md`; not stacked with the Gamma/tree or one-bit
-allocation prototypes. Only four new overlap files were authored. Existing
-programme/allocation sources, original modules and Git were untouched. Only AST
-parsing was executed; no import, fit, real data/labels, extraction, installation,
-download, server or scientific execution was performed. Root/independent
-checker owns actual integrated checks of these pinned bytes. Source existence
-does not select a scientific mainline or prove broad useful innovation.
+Status UNSELECTED SOURCE PROTOTYPE / OPEN SCIENTIFIC CONSTRUCTION. This is a
+NEW bounded statistical law, replacing the former binary fixed-chain source.
+The immutable older law and its overlap25/initializer33 constructed checks,
+including preserved FIRSTFAIL history, remain recoverable at Git commit
+903aaef4e3709faf0b7a736f330fd7159f5fd489. They do not validate these new bytes.
+Owner verification is AST parsing only; no imports, fits, scientific data,
+labels, installs, downloads, servers or Git actions were executed.
 
-## Complete scientific operation
+## Whole operation and actual basis repair
 
-The predictor reuses actual canonical HField, TrainingField, FeatureScaler,
-WholeHEncoder and PartitionContract. Native supports, recorded geometry, local
-attention and all-key full-field context are retained; target-ID queries still
-encode the complete supplied H. The reused H encoder returns a learned simplex
-f, and bounded affine-plus-tanh heads provide BOTH node eta(H) and chain-edge
-J(H) potentials. A separate positive bounded total head d(H) acts on the same
-learned H representation. This is an explicit restricted H map; E0 descriptors
-are not cells and unlabelled statistical programmes are not biological atoms.
+The actual canonical HField/TrainingField/FeatureScaler/WholeHEncoder and
+PartitionContract remain the interfaces. Every supplied native H node and its
+recorded geometry, local context and all-key whole-field attention are retained.
+The learned H representation f is a simplex. E0 descriptors are not cells.
 
-For declared P<=6, all K=2^P configurations are enumerated lexicographically,
-leftmost bit slowest. Their normalized probabilities are the exact bounded
-chain energy softmax. The ordered fixed auxiliary block A may contain any
-number >=2 of original panel genes; B contains EVERY remaining gene. Auxiliary
-composition has shared unknown logits v+Uz, with the first ordered A row fixed
-identically at zero to remove the softmax shift gauge. Unknown U and W are
-small seeded nonzero values; no programme labels, known rates or emissions are
-given to learning. Native all-panel prediction is
+Configurations z are all lexicographic binary tuples, P<=6, K=2^P. Actual
+coefficients use spins x=2z-1 and Walsh characters chi_S(x)=product(x_p,p in S).
+The saved degree order is constant, singletons, all pairs, then higher degrees,
+with lexicographic subsets within degree. Characters are orthonormal under the
+uniform configuration measure. The deterministic states, spin mapping, subset
+mask, degree vector and full K by K basis are actual saved/validated tensors.
 
-    m_A = d(H) sum_z p(z|H) softmax_A(v+Uz),
-    m_Bg = sum_z p(z|H) exp(b_g+W_g z).
+H produces a signed bounded coefficient for EVERY singleton and EVERY pair,
+using per-coefficient affine rows followed by odd bound*tanh(raw/bound). There
+is no fitted constant prior energy and no fixed chain. Auxiliary reference-gene
+log ratios are v_a+U_a*x with reference A row fixed exactly0. Native B log rates
+are b_g+W_g*x. U/v/W/b are now SPIN coefficients despite retaining API names.
+The auxiliary scalar-total map d(H)>0 remains a separate bounded H head.
 
-For structured mode the B expression is exactly the tilted tree-partition
-mean, exp[b+A(eta+W,J)-A(eta,J)]. This implementation deliberately enumerates B
-as well as A, so it also admits unrestricted flat state responses through the
-same integration API. It does not claim the O(nP|B|) tilt implementation cost.
-No log-rate or prediction clipping is performed; parameter boxes restrict the
-actual model before scoring. Natural-rate/energy ranges have explicit finite
-caps. Auxiliary predicted total equals d(H); query never uses measured N,
-source multiplier, count, mask or private posterior.
+Native predictions retain every original panel gene/order:
 
-## Teacher, full objective and finite learning
+    m_A = d(H) sum_x p(x|H) pi(x),
+    m_Bg = sum_x p(x|H) exp(b_g+W_g*x).
 
-The conditional teacher is the exact K-component Multinomial(N,pi(z)) mixture.
-Eligibility requires the ENTIRE fixed A block observed. Missing A genes are not
-zeros and partial totals are never normalized into a fabricated teacher.
-N=0 remains eligible and supplies conditional probability one. Native MSE uses
-ALL original observed A+B entries including observed zeros and partial-A rows.
-Within each source it divides by that source's original observed-entry count,
-then averages sources equally. Conditional NLL averages complete rows within
-each source, then averages the original source set equally. A source lacking
-complete A rows contributes zero teacher by a fixed convention; its native
-weight does not change. Inherited PartitionContract requires some fitting
-observations for every reported gene and nonempty native entries per source;
-entirely unmeasured panel genes are refused, not silently inferred.
+All current energies, conditional mixtures and native expectations use exact
+K-state enumeration. No tree-partition or linear-time inference claim applies.
+Symmetric degree-family bounds are part of the new law, not rate clipping.
+The validator bounds actual coefficient sums, including the number of HIGH
+features, before admitting exponential ranges. Some large-P/full-HIGH choices
+therefore require smaller bounds rather than silently clipping rates.
 
-This source-free allocation channel assumes conditionally independent programme
-states across supports, JOINT conditional independence of the nuisance scalar
-vector and programme vector given H/source, programme-independent auxiliary
-total, and the same scalar capture/dispersion across A genes. Integrating a
-shared source scalar may correlate totals while leaving the allocation product
-intact. Gene-specific capture or independent per-gene Gamma noise violates this
-simple cancellation. Complete-block selection must preserve the conditional
-law. A native mean also requires the scalar conditional mean d(H); B needs its
-separate conditional mean-one nuisance law. Source/H transport is unproven.
-There are no source-private composition offsets whose new-source mean would
-silently become undefined.
+Signed bit permutations sign/permute Walsh coefficients only WITHIN degree.
+All pairs exist, all corresponding head rows have the same capacity/bounds,
+and every family/degree has symmetric boxes and coordinate-independent L2.
+This repairs the old orientation-dependent binary boxes/ridge. Simultaneous
+transformation of ALL auxiliary/native/prior coefficients plus state indexing
+preserves the regularized statistical law. This is not a claim that arbitrary
+finite optimization trajectories or fixed random seeds are equivariant.
 
-The fitting initializer uses fitting-only source-equal H preprocessing, seeded
-small node/edge/U/W weights, zero potential biases, pooled complete-A logratios
-relative to the reference gene with a fixed floor (uniform fallback), d from
-complete-A total means (declared positive fallback), and b from masked fitting
-B means. Bounds are applied before evaluating the objective. No held counts,
-witness bits or known component assignments enter. Unknown latent meanings,
-component permutations and hypercube embeddings are not certified by seeding.
+## Nonredundant hard/soft/flat pooling and actual penalties
 
-Every finite M step refreshes the exact normalized K-state posterior, forms
-the negative conditional EM surrogate INCLUDING q*log(q), and jointly updates
-all H/potential/composition/total/native parameters by projected gradient with
-bounded backtracking. Each trial includes the SAME full-panel native MSE and
-sum-of-squares parameter penalty. Both the surrogate and actual full objective
-must be finite and nonincreasing before accepting a changed proposal.
-Likelihood-only multinomial MLE updates are not substituted. Rejected or
-exhausted trials restore the incumbent and record their reason. Nonfinite
-gradients retain the incumbent; a nonfinite initializer raises. The finite
-budget is explicit; no global-optimum or stationarity guarantee follows.
+Hard sharing is free_flat=False. free_flat=True adds ONLY response/emission
+Walsh degrees>=2, Dr=K-P-1 per nonreference A/B row, and optionally prior
+Walsh degrees>=3, Dp=K-1-P-C(P,2). It does not add duplicate constants,
+singletons, pairs or reference-state energy tables. P1 has Dr=Dp=0. P2 has
+Dr=1,Dp=0; P3 has Dr=4,Dp=1. HIGH coefficients start exactly0. Optional head
+construction restores RNG, so common initialization and complete initial
+objective including penalties match between arms.
 
-## Strong sufficient-K flat competitor and removals
+FitSpec explicitly selects prior_single_penalty, prior_pair_penalty,
+auxiliary_constant_penalty, auxiliary_single_penalty, native_constant_penalty,
+native_single_penalty, prior_high_penalty, auxiliary_high_penalty and
+native_high_penalty. Every value is finite nonnegative. LOW defaults1e-6;
+HIGH defaults0. Common ridge applies ONLY to encoder/total-map parameters.
+HIGH is not charged again through common ridge. H penalties use actual affine
+head parameter norm; they are NOT fitting-H-averaged coefficient-function norms.
+Emission/native penalties are degree-family Walsh coefficient norms. Uniform
+configuration coefficient/function norm equivalence does not equal native risk.
+LOW penalties match both arms; zero HIGH penalty supplies the bounded flat
+reference, finite positive HIGH penalties supply soft pooling, and hard absence
+is exact sharing. A large finite penalty is not hard absence.
 
-`OverlapConfig(free_flat=True)` retains EVERY structured parameter and operation
-and adds: a K by (|A|-1) auxiliary-logit residual table (reference A row still0),
-a K by |B| native-lograte residual table, and by default a (K-1)-output affine
-energy head on f (reference configuration0 energy residual0). Optional
-`flat_prior=False` freezes only this added gate route; it does not silently
-claim a fully released prior. All optional coefficients start exactly0 and
-optional head construction forks/restores the RNG. Thus same-seed shared
-parameters, initial native/teacher predictions and complete initial objective
-including ridge are paired. Extra parameters add exactly0 initial ridge.
+Additional parameters are Dr*(|A|-1+|B|)+(R+1)*Dp, final term only when
+flat_prior=True. HIGH prior heads have the same odd coefficient architecture
+and parameter bound within degree. flat_prior=False is an explicit restricted
+reference. All active tensors are updated in finite blocks on the same objective;
+there is no privileged latent/known-emission input. If chosen degrees and
+penalties coincide, the models are the same estimator.
 
-Zero residual retains the complete structured family at its original bounds.
-Nonzero residuals release every state emission/lograte and configuration
-energy within their declared finite boxes, keeping the original tree energy
-route as a retained subfamily. This is a substantive sufficient-K flat rival,
-not an artificial P-state mixture. It has more parameters and finite work;
-no universal categorical-map approximation, free capacity matching or better
-finite optimizer is claimed. The affine energy residual is bounded by twice
-its coefficient bound because f is a simplex; existing tree energy remains
-bounded separately. The report counts actual optional parameters:
+## Observation, full objective and finite fit
 
-    K*(|A|-1) + K*|B| + (K-1)*(R+1)  [last term only if flat_prior].
+The fixed ordered auxiliary block has at least two original panel genes.
+Teacher eligibility requires ALL A counts observed. N0 remains eligible with
+conditional probability1; partial totals are not fabricated from missing genes.
+The teacher is exact Multinomial(N,pi(x)) mixed by H prior probabilities. Full
+native MSE uses every observed A+B entry and original source denominators;
+conditional NLL averages eligible rows per source. Each original source has
+equal weight, and no-eligible sources contribute zero teacher by fixed rule.
+The inherited partition refuses an entirely unmeasured panel gene.
 
-`OverlapFitSpec(alpha=0)` is actual native-only teaching removal.
-`OverlapConfig(edge_zero=True)` removes structured prior edges; with free_flat
-enabled its additional configuration gate can still encode interactions, which
-is stated explicitly rather than called a globally independent prior.
-These controls supply lawful comparisons, not scientific results. The earlier
-same-teacher smooth native residual control remains in its frozen one-bit
-allocation source and is not stacked into this alternative.
+The finite learner initializes directly in the NEW spin law from fitting H and
+counts, with unknown small nonzero U/W and all-single/all-pair H head weights.
+It never claims exact conversion of an old nonlinear binary H model. At every
+step exact responsibilities are refreshed. Tight conditional EM includes the
+entropy constant plus SAME all-panel native MSE and the degree penalties.
+Joint EM/GD steps change H/prior/A/total parameters; native b/W/HIGH-lograte
+parameters instead receive the actual damped GN/QP block described below.
+Projected backtracking accepts only finite nonincrease of surrogate AND actual
+full objective, otherwise restores the incumbent. No multinomial likelihood-only
+coefficient update, rate clipping, hidden unbounded search or optimum claim is
+used. alpha0 removes the teacher during this seeded fitting API. edge_zero
+removes ALL LOW pair heads; enabled prior HIGH terms can still add dependence.
 
-## Persistence and cost
+## Persistence, initializer bridge and work
 
-The strict prediction artifact contains H preprocessing, H/potential/total
-heads, ordered full panel and A partition, v/U/b/W, canonical configuration order
-and reference gauge, optional flat residual tables/head, bounds and fitting
-ancestry. It excludes counts, masks, responsibilities, observed totals, source
-posteriors and optimizer state. Reload checks exact key closure, dtype, shape,
-finiteness, CPU location, parameter-specific bounds and equality of deterministic
-configuration/edge-statistic buffers. Query requires HField only; target IDs
-retain complete supplied H context. This is prediction persistence, not
-training resume; caller file serialization/publication is outside the no-IO
-learner. Exact source bytes are pinned by the external JSON; artifact ancestry
-records implementation filenames.
+The new artifact schema is d405.overlap.walsh.predictor.v039. It saves original
+panel/A order, H preprocessing, config/degree-bound/head contract, exact basis,
+all active LOW/HIGH tensors, total map and fitting ancestry/penalties. It
+excludes counts, masks, N, responsibilities, source posteriors and optimizer.
+The old d405.overlap.predictor.v039 schema is explicitly REJECTED with a
+recovery pointer to Git903aaef; binary coefficients are not silently relabelled.
+Reload checks exact tensor/basis closure, types, shapes, finiteness, bounds,
+subset order and degree metadata. Query takes only full HField plus optional
+target IDs, preserving full H context. Persistence is not training resume.
 
-Enumeration costs O(nK(P+|A|+|B|)) per pass plus the full H encoder, with reusable
-O(K(|A|+|B|+P)) state tables and O(nK) responsibilities. Gene blocking avoids a
-single n*K*|B| broadcast, but the implementation retains complete-field
-responsibility tensors and autograd graphs. It does not claim streamed nK
-storage, arbitrary-P scalability or actual memory/runtime qualification.
-Flat mode adds its table storage, O(nKR) gate work, and charged gradients/trials;
-finite backtracking multiplies objective passes for every mode.
+The separate initializer still computes unchanged source-weighted factorial
+moments and binary cube geometry, then converts recovered coefficients via
+v_spin=v_binary+.5*sum(U_binary), U_spin=.5*U_binary BEFORE new-bound admission.
+It records coefficient and log-ratio functional projection displacement. It
+creates new spin all-pair H heads and then performs finite fitting. Paired flat
+warm state copies every LOW/basis/preprocessing tensor with HIGH0. Initializer
+alpha0 after auxiliary moments/warm fitting remains WARMSTART_ONLY_TEACHING.
 
-## Consequential open scientific joints
+LOW costs include O(nK*P^2+nK*(|A|+|B|)) plus H, table generation and fitting.
+HIGH adds O(K*Dr*(|A|+|B|)) table work and O(nK*Dp+nR*Dp) prior work, plus
+actual gradients/backtracking and selected initialization. Full nK posterior
+and dense K by K basis storage remain charged. No empirical memory/runtime
+qualification or arbitrary-P scaling follows.
 
-The useful restriction is shared log-ratio and log-native effects across
-overlapping configurations, allowing response pooling under correct reusable
-effects. H-dependent coactivity must have actual repeated fitting support;
-absent combinations do not determine held-H J. Unknown K-component multinomial
-mixtures can be weakly identified or equivalent at small totals, redundant
-bits/hypercube embeddings may preserve observables, and auxiliary identifiability
-does not by itself identify B means. Sufficient mixture moment conditions in
-the construction record are population assumptions, not finite-source evidence.
-Gene-specific capture, source-varying composition, wrong target transport or
-misspecified sharing can defeat the candidate. The flat rival contains the
-structured family, so there is no information/expressivity advantage over it;
-any gain must be finite-sample regularization/optimization under a useful shared
-geometry. No >=20% gain, scientific mainline selection, resource admission or
-biological programme identification is claimed. The next unresolved joint is
-stable unknown-emission geometry and source-group native utility, not another
-arithmetic identity.
+## Actual native B GN/QP learning closure (both arms)
+
+At every outer iteration, native_steps (default1) visits every B gene after
+the H/prior/A/total EM/GD steps. Spectral initialization b_steps calls the SAME
+native_gn_blocks helper. Both hard and HIGH/flat arms have identical solver
+family/knobs; flat dimensions and work are charged rather than declared matched
+merely by equal outer counts. native_steps0 explicitly disables this block.
+
+For a fixed actual whole-H prior and allowed constant/single/HIGH Walsh basis,
+theta_g contains all active B coefficients. Stream observed supports to form
+J_i=sum_x p_i(x)*exp(theta_g'chi(x))*chi(x), exactly m_i E_tilt[chi]. Original
+weight1/(S*original_allpanel_observed_entries_in_source) is used without a
+gene-specific denominator. Gradient2 sum weight*(m-y)J+2Lambda*theta and
+curvature2 sum weight*JJ'+2Lambda are exact for native MSE/GN respectively.
+The true Hessian has an additional possibly indefinite residual term: no
+convexity/global optimum is claimed.
+
+Positive scalar damping is floor+relative*trace(curvature)/dimension, retried
+by finite powers10. qp_steps defaults32, retry cap defaults3, damping floor
+1e-6, relative.001, projected-KKT tolerance1e-6. The box QP starts direction0
+and uses SIMULTANEOUS projected iterations with scalar1/lambda_max(G). Every
+retained inner iterate must decrease its ACTUAL quadratic. This is neither
+coordinate-order descent nor projection of an unconstrained GN solve.
+Scalar damping/steps, degree boxes/penalties and norm diagnostics commute with
+signed permutations. Numerical eigendecomposition failures are recorded.
+
+A non-descent/stalled QP falls back to a simultaneous native projected-gradient
+direction with an invariant positive scalar spectral-bound step. A direction
+must have finite negative original g'd. Finite backtracking then checks Armijo
+decrease of the ORIGINAL full composite objective (default Armijo1e-4),
+recomputing actual full means/penalties, never accepting just a quadratic gain.
+Rejected trials restore theta; damping retries are bounded and exhausted work
+retains the incumbent. Since B does not affect teacher/A/H, this is a valid
+native block of the same estimator, including at alpha0.
+
+Reports retain original F/components, exact source weights, QP history/KKT,
+damping/retries, accepted/rejected full-F trials, bound hits, retained native
+projected-gradient mapping and Jacobian-Gram eigenvalues. Small approximate
+box stationarity is distinguished from finite budget/stall/numerical failure;
+none is a scientific certificate. Prior caches are built from actual full H
+and valid only within this H-fixed native visit. No n-by-d Jacobian is stored.
+For d allowed directions the work is O(nK*d+n*d^2) accumulation plus finite
+O(d^2) QP iterations/eigen O(d^3), and full-F backtracking, with O(d^2+K*d)
+extra coefficient work storage and existing nK/H state. No actual RAM/runtime
+qualification is claimed.
+
+## Assumptions and remaining useful-learning questions
+
+Conditional scalar cancellation still requires JOINT nuisance/programme-vector
+independence given H/source, programme-independent A total, shared scalar
+capture across A genes, and complete-block selection preserving the law. B
+requires its own conditional mean-one nuisance law; source/H transport is
+unverified. Gene-specific source capture, auxiliary-null bits, missing overlap
+support or absent native row-space/Jacobian directions are not repaired by
+Walsh closure or ridge. Spectral rank/cube admission is not biological identity.
+The flat law contains shared LOW at HIGH0, so any benefit must come from useful
+finite-source pooling/optimization rather than exclusive information or
+expressivity. Stable unknown emissions, native identification on supported H
+and real grouped native risk remain unresolved. No scientific mainline,
+resource release, real fit or >=20% gain is claimed.

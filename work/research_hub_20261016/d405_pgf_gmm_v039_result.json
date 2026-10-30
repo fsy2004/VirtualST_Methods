@@ -1,0 +1,619 @@
+{
+  "attempts": [
+    {
+      "schema": "d405.pgf_gmm.independent_source_check.v039",
+      "checks": [
+        {
+          "name": "unchanged dependency d405_joint_teacher_model.py",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "unchanged dependency d405_joint_teacher_fit.py",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "independent pair-difference covariance and scalar2x2 inverse",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "SPD precision normalized trace equals block dimension",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "fullgamma1 exactly diagonal and identity exactly I",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "insufficient common rows use actual available-probe variances",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "unavailable probes use declared identity variance no fabricated targets",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "explicit insufficient identity fallback",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "constant targets regularized without inversion failure",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "independent complete native weighted quadratic mask penalties",
+          "passed": true,
+          "detail": {
+            "actual": 1.044074005455363,
+            "reference": 1.0440740054553632
+          }
+        },
+        {
+          "name": "independent complete quadratic gradient every actual parameter",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "unobserved target sentinels excluded before residual arithmetic",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "source-degree blocks have common versus fallback provenance",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "all fixed blocks SPD trace normalized and detached",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "fullgamma1 diagonal weights identical even with fallback masks",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "all weighting controls share exact f A H scaler C initializer",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual full diagonal identity finite objective and NNLS acceptance",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "gamma1 full actual finite fitted predictor and C equal diagonal",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "original shared warm bundle remains unmodified",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "legacy availability normalization deliberately differs under masks",
+          "passed": true,
+          "detail": {
+            "new_identity": 1.0426211556161256,
+            "legacy_identity": 1.0478899172569376
+          }
+        },
+        {
+          "name": "full outer native composite rejects and restores every parameter",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "held source cannot enter covariance fitting",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "shared warm rejects changed fitting RNA signature",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "original fixed probe bank cannot be replaced",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "query artifacts retain exactly original strict native predictor schema",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "query rejects count-bearing TrainingField",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "fresh process full diagonal identity save reload new H only",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "source_pins": {
+        "d405_joint_teacher_model.py": "f947af59a5ab48c4c875a31aa516f285d522a35843e8a31a271b534ef98b3a67",
+        "d405_joint_teacher_fit.py": "f98e948321bd6752a6892228d0f16461445a67044eaa287aee7b3911dd50c57b",
+        "d405_pgf_gmm_v039.py": "26f54739abd2af7be1758ae1e8b90669d507ba9d9f91dfb3ab593896f2d1be8c",
+        "d405_pgf_gmm_v039_check.py": "c95d5ed94c1195a4b71e05dcef87e6ac4a5ba62491aa2e35551b8dc03ebd4228"
+      },
+      "scope": "tiny invented CPU fitting-interface checks; no real arrays, held counts, scientific ranking, data/resources or server",
+      "scientific_goal_status": "UNPROVEN; construction is not20percent evidence",
+      "finite_fit_reports": {
+        "full": {
+          "trace": [
+            {
+              "outer": 0,
+              "before": 1.044074005455363,
+              "proposed": 0.9679957885951471,
+              "after": 0.9679957885951471,
+              "accepted": true,
+              "steps": [
+                {
+                  "old": 1.044074005455363,
+                  "gradient_norm": 2.960862070263124,
+                  "trials": [
+                    {
+                      "step": 0.02,
+                      "objective": 0.9711600192720873
+                    }
+                  ],
+                  "accepted": true,
+                  "new": 0.9711600192720873
+                }
+              ],
+              "native_head": {
+                "kind": "bounded_native_head_coordinate_solver",
+                "accepted": true,
+                "before": 0.9711600192720873,
+                "after": 0.9679957885951471,
+                "proposed_after": 0.9679957885951471,
+                "total_gene_sweeps": 3,
+                "max_projected_gradient_residual_proposal": 0.0,
+                "converged_proposal": true
+              }
+            }
+          ],
+          "initial": 1.044074005455363,
+          "final": 0.9679957885951471,
+          "components": {
+            "native_risk": 0.9541779650903919,
+            "weighted_moment_loss": 0.12722515065693743,
+            "penalty": 0.0010953084390615054
+          }
+        },
+        "diagonal": {
+          "trace": [
+            {
+              "outer": 0,
+              "before": 1.0442240947452246,
+              "proposed": 0.9681512174207477,
+              "after": 0.9681512174207477,
+              "accepted": true,
+              "steps": [
+                {
+                  "old": 1.0442240947452246,
+                  "gradient_norm": 2.96096194792879,
+                  "trials": [
+                    {
+                      "step": 0.02,
+                      "objective": 0.9713150588202113
+                    }
+                  ],
+                  "accepted": true,
+                  "new": 0.9713150588202113
+                }
+              ],
+              "native_head": {
+                "kind": "bounded_native_head_coordinate_solver",
+                "accepted": true,
+                "before": 0.9713150588202113,
+                "after": 0.9681512174207477,
+                "proposed_after": 0.9681512174207477,
+                "total_gene_sweeps": 3,
+                "max_projected_gradient_residual_proposal": 0.0,
+                "converged_proposal": true
+              }
+            }
+          ],
+          "initial": 1.0442240947452246,
+          "final": 0.9681512174207477,
+          "components": {
+            "native_risk": 0.9541878561686792,
+            "weighted_moment_loss": 0.12868053523876358,
+            "penalty": 0.0010953077281922689
+          }
+        },
+        "identity": {
+          "trace": [
+            {
+              "outer": 0,
+              "before": 1.0426211556161256,
+              "proposed": 0.9665035362586304,
+              "after": 0.9665035362586304,
+              "accepted": true,
+              "steps": [
+                {
+                  "old": 1.0426211556161256,
+                  "gradient_norm": 2.9603537634749775,
+                  "trials": [
+                    {
+                      "step": 0.02,
+                      "objective": 0.9696648145062924
+                    }
+                  ],
+                  "accepted": true,
+                  "new": 0.9696648145062924
+                }
+              ],
+              "native_head": {
+                "kind": "bounded_native_head_coordinate_solver",
+                "accepted": true,
+                "before": 0.9696648145062924,
+                "after": 0.9665035362586304,
+                "proposed_after": 0.9665035362586304,
+                "total_gene_sweeps": 3,
+                "max_projected_gradient_residual_proposal": 0.0,
+                "converged_proposal": true
+              }
+            }
+          ],
+          "initial": 1.0426211556161256,
+          "final": 0.9665035362586304,
+          "components": {
+            "native_risk": 0.9541129704537301,
+            "weighted_moment_loss": 0.11295273952619171,
+            "penalty": 0.0010952918522810547
+          }
+        }
+      },
+      "deliberate_rejection_trace": [
+        {
+          "outer": 0,
+          "before": 1.044074005455363,
+          "proposed": 9999756678.946205,
+          "after": 1.044074005455363,
+          "accepted": false,
+          "steps": [
+            {
+              "accepted": true,
+              "deliberate_harmful_proposal": true
+            }
+          ],
+          "native_head": {
+            "deliberate_noop": true
+          }
+        }
+      ],
+      "compute_seconds": 5.231340700003784,
+      "passed": true
+    },
+    {
+      "schema": "d405.pgf_gmm.independent_source_check.v039",
+      "checks": [
+        {
+          "name": "unchanged dependency d405_joint_teacher_model.py",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "unchanged dependency d405_joint_teacher_fit.py",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "independent pair-difference covariance and scalar2x2 inverse",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "SPD precision normalized trace equals block dimension",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "fullgamma1 exactly diagonal and identity exactly I",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "insufficient common rows use actual available-probe variances",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "unavailable probes use declared identity variance no fabricated targets",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "explicit insufficient identity fallback",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "constant targets regularized without inversion failure",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "independent complete native weighted quadratic mask penalties",
+          "passed": true,
+          "detail": {
+            "actual": 1.044074005455363,
+            "reference": 1.0440740054553632
+          }
+        },
+        {
+          "name": "independent complete quadratic gradient every actual parameter",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "unobserved target sentinels excluded before residual arithmetic",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "source-degree blocks have common versus fallback provenance",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "all fixed blocks SPD trace normalized and detached",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "fullgamma1 diagonal weights identical even with fallback masks",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual full weighting supplies distinct correlated-probe operation",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "all weighting controls share exact f A H scaler C initializer",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual full diagonal identity finite objective and NNLS acceptance",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "target precision remains exact fixed fitted state throughout learning",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "gamma1 full actual finite fitted predictor and C equal diagonal",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "original shared warm bundle remains unmodified",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "legacy availability normalization deliberately differs under masks",
+          "passed": true,
+          "detail": {
+            "new_identity": 1.0426211556161256,
+            "legacy_identity": 1.0478899172569376
+          }
+        },
+        {
+          "name": "full outer native composite rejects and restores every parameter",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "held source cannot enter covariance fitting",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "shared warm rejects changed fitting RNA signature",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "original fixed probe bank cannot be replaced",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "query artifacts retain exactly original strict native predictor schema",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "query rejects count-bearing TrainingField",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "fresh process full diagonal identity save reload new H only",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "source_pins": {
+        "d405_joint_teacher_model.py": "f947af59a5ab48c4c875a31aa516f285d522a35843e8a31a271b534ef98b3a67",
+        "d405_joint_teacher_fit.py": "f98e948321bd6752a6892228d0f16461445a67044eaa287aee7b3911dd50c57b",
+        "d405_pgf_gmm_v039.py": "26f54739abd2af7be1758ae1e8b90669d507ba9d9f91dfb3ab593896f2d1be8c",
+        "d405_pgf_gmm_v039_check.py": "6df67cedeba22a76c64cd23073d030c027ec0084e7f203bb69f56198e71265cb"
+      },
+      "scope": "tiny invented CPU fitting-interface checks; no real arrays, held counts, scientific ranking, data/resources or server",
+      "scientific_goal_status": "UNPROVEN; construction is not20percent evidence",
+      "finite_fit_reports": {
+        "full": {
+          "trace": [
+            {
+              "outer": 0,
+              "before": 1.044074005455363,
+              "proposed": 0.9679957885951471,
+              "after": 0.9679957885951471,
+              "accepted": true,
+              "steps": [
+                {
+                  "old": 1.044074005455363,
+                  "gradient_norm": 2.960862070263124,
+                  "trials": [
+                    {
+                      "step": 0.02,
+                      "objective": 0.9711600192720873
+                    }
+                  ],
+                  "accepted": true,
+                  "new": 0.9711600192720873
+                }
+              ],
+              "native_head": {
+                "kind": "bounded_native_head_coordinate_solver",
+                "accepted": true,
+                "before": 0.9711600192720873,
+                "after": 0.9679957885951471,
+                "proposed_after": 0.9679957885951471,
+                "total_gene_sweeps": 3,
+                "max_projected_gradient_residual_proposal": 0.0,
+                "converged_proposal": true
+              }
+            }
+          ],
+          "initial": 1.044074005455363,
+          "final": 0.9679957885951471,
+          "components": {
+            "native_risk": 0.9541779650903919,
+            "weighted_moment_loss": 0.12722515065693743,
+            "penalty": 0.0010953084390615054
+          }
+        },
+        "diagonal": {
+          "trace": [
+            {
+              "outer": 0,
+              "before": 1.0442240947452246,
+              "proposed": 0.9681512174207477,
+              "after": 0.9681512174207477,
+              "accepted": true,
+              "steps": [
+                {
+                  "old": 1.0442240947452246,
+                  "gradient_norm": 2.96096194792879,
+                  "trials": [
+                    {
+                      "step": 0.02,
+                      "objective": 0.9713150588202113
+                    }
+                  ],
+                  "accepted": true,
+                  "new": 0.9713150588202113
+                }
+              ],
+              "native_head": {
+                "kind": "bounded_native_head_coordinate_solver",
+                "accepted": true,
+                "before": 0.9713150588202113,
+                "after": 0.9681512174207477,
+                "proposed_after": 0.9681512174207477,
+                "total_gene_sweeps": 3,
+                "max_projected_gradient_residual_proposal": 0.0,
+                "converged_proposal": true
+              }
+            }
+          ],
+          "initial": 1.0442240947452246,
+          "final": 0.9681512174207477,
+          "components": {
+            "native_risk": 0.9541878561686792,
+            "weighted_moment_loss": 0.12868053523876358,
+            "penalty": 0.0010953077281922689
+          }
+        },
+        "identity": {
+          "trace": [
+            {
+              "outer": 0,
+              "before": 1.0426211556161256,
+              "proposed": 0.9665035362586304,
+              "after": 0.9665035362586304,
+              "accepted": true,
+              "steps": [
+                {
+                  "old": 1.0426211556161256,
+                  "gradient_norm": 2.9603537634749775,
+                  "trials": [
+                    {
+                      "step": 0.02,
+                      "objective": 0.9696648145062924
+                    }
+                  ],
+                  "accepted": true,
+                  "new": 0.9696648145062924
+                }
+              ],
+              "native_head": {
+                "kind": "bounded_native_head_coordinate_solver",
+                "accepted": true,
+                "before": 0.9696648145062924,
+                "after": 0.9665035362586304,
+                "proposed_after": 0.9665035362586304,
+                "total_gene_sweeps": 3,
+                "max_projected_gradient_residual_proposal": 0.0,
+                "converged_proposal": true
+              }
+            }
+          ],
+          "initial": 1.0426211556161256,
+          "final": 0.9665035362586304,
+          "components": {
+            "native_risk": 0.9541129704537301,
+            "weighted_moment_loss": 0.11295273952619171,
+            "penalty": 0.0010952918522810547
+          }
+        }
+      },
+      "deliberate_rejection_trace": [
+        {
+          "outer": 0,
+          "before": 1.044074005455363,
+          "proposed": 9999756678.946205,
+          "after": 1.044074005455363,
+          "accepted": false,
+          "steps": [
+            {
+              "accepted": true,
+              "deliberate_harmful_proposal": true
+            }
+          ],
+          "native_head": {
+            "deliberate_noop": true
+          }
+        }
+      ],
+      "compute_seconds": 4.723741900001187,
+      "passed": true
+    }
+  ],
+  "latest_passed": true
+}

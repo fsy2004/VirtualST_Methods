@@ -1,16 +1,17 @@
-V039 current construction / D405 / PLAN21.6 /2026-10-31
-Both complete goals ACTIVE/UNPROVEN. Verified atomic transfer accepted7 finalpins.
-New full-H Gamma/programme prototype14 invented checks; same-param marginal
-NB control28; exact SMALL discrete-source reference20 after independent repairs.
-No real benefit, adequate scientific fitting or memory admission follows.
-Source-free conditional allocation now covers unknown-emission activity and
-ALL-panel native means with separate H-only total; source45 invented checks pass.
-Generic free-B remains nonnested; actual nested_B now includes candidate with
-zero initial prediction/objective/ridge difference and live zero-point gradients.
-Current authoritative frontier/limitations: work/research_hub_20261016/d405_integration_v039.md.
-NEXT: sustain overlapping/coactivity conditional learning with unknown emissions
-and strong generic competitors; broad useful innovation remains OPEN.
-LOCAL/serverOFFLINE,7parked unchanged,root38/app28,next40/30; no new event.
+V039 current science / D405 / PLAN21.8 /2026-10-31
+Both full goals ACTIVE/UNPROVEN. Current NEW Walsh all-pair/LOW-HIGH method and
+nativeGN/QP passes21gauge/native checks; full unknown-emission initializer37;
+strong distinct covariancePGF reference29. All are invented conduct evidence,
+not scientific gain/fitting adequacy/biological identification. Old binary
+FAIL21/PASS33 and source903aaef preserved, not recertified as newlaw.
+The complete finite method and fair controls now exist under explicit unknown
+assumptions. F_fitting A1-D1 READ_ONLY payload/unit/key/mask/ancestry audit active;
+H arrays/labels sealed; no real fit/card launched and old44fit/S0 unchanged.
+Audit actualFlabelaccess in d405_fitting_payload_v039.md/json when finalized.
+768descriptor vs197token recipes must not be conflated or silently narrow the
+full-information contract. Actual count/feature provenance controls next action.
+Current source/evidence/consumer: work/research_hub_20261016/d405_integration_v039.md.
+LOCAL/serverOFFLINE,7parked retained;root38/app28,next40/30; no new event.
 Earlier bodies below retain historical scope.
 FINAL TRANSFER /2026-10-31: V039 01a18e51-a8ab-7540-9878-c93a01ae34b2 becomes sole canonical/source/
 index/Git owner ON actual-ID FINAL_ACK dispatch. V038 01a18d4e-65ba-7f81-b3ad-e31230d300d2 is then permanent

@@ -27,7 +27,7 @@ RESULT=HERE/'d405_overlap_initialization_v039_result.json'
 MD=HERE/'d405_overlap_initialization_v039_result.md'
 SOURCE_NAMES=('d405_joint_teacher_model.py','d405_joint_teacher_fit.py','d405_overlap_model_v039.py',
               'd405_overlap_fit_v039.py','d405_overlap_initialization_v039.py',Path(__file__).name)
-FROZEN_INITIALIZER='b7d0f136e95530e2372ebd6ba016f3566755772b1fdfc13852e6730f4d1fc3d0'
+FROZEN_INITIALIZER='7d37be9cd6f3f167688a3c84c89e72ede9a4cc8f25828e5d674de1831d7d52d2'
 
 
 def hfield(name,n,shift=0):
@@ -181,14 +181,17 @@ def main(receipt):
     ck('unordered recovered emission cube assigned within complete finite cap',cube['admitted'] and cube['candidates']==24 and cube['required_candidates']==24)
     if cube['admitted']:
         chosen=cube['ties'][0]
-        reconstructed=torch.cat((torch.zeros(4,1,dtype=torch.float64),chosen['v'][None,:]+z@chosen['U'].T),dim=1).softmax(1)
-        ck('independent cube logratio assignment and refit',close(reconstructed,recovered['pi'][list(chosen['assignment'])],1e-8) and len(set(chosen['assignment']))==4 and min(chosen['singular_values'])>spec.cube_rank_floor)
+        reconstructed=torch.cat((torch.zeros(4,1,dtype=torch.float64),chosen['v'][None,:]+(2*z-1)@chosen['U'].T),dim=1).softmax(1)
+        ck('independent SPIN cube logratio assignment and refit',close(reconstructed,recovered['pi'][list(chosen['assignment'])],1e-8) and len(set(chosen['assignment']))==4 and min(chosen['singular_values'])>spec.cube_rank_floor)
+    spin_bound_cube=I.reconstruct_cube(recovered['pi'],2,2.,replace(spec,cube_tolerance=1e-7))
+    ck('cube converts binary to spin before natural-bound admission',spin_bound_cube['admitted'] and max(float(tie['U'].abs().max()) for tie in spin_bound_cube['ties'])<2. and max(float(tie['functional_projection_displacement']) for tie in spin_bound_cube['ties'])<1e-12)
+    ck('cube signed-bit gauge copies not charged as distinct starts',cube['gauge_classes']==1 and cube['retained_ties']==1 and cube['material_ties']>cube['retained_ties'] and len(cube['gauge_copies'])==cube['material_ties']-cube['gauge_classes'])
     cap=I.reconstruct_cube(recovered['pi'],2,4.,replace(spec,cube_candidates=1))
     ck('cube finite search cap rejects rather than partial success',not cap['admitted'] and cap['reason']=='cube_search_cap_exhausted' and cap['candidates']==1)
     rankcube=I.reconstruct_cube(torch.full((4,4),.25,dtype=torch.float64),2,4.,spec)
     ck('genuine cube axes rank deficiency rejected',not rankcube['admitted'] and rankcube['reason']=='cube_fit_rank_or_natural_bounds_failed')
     boundcube=I.reconstruct_cube(recovered['pi'],2,.01,spec)
-    ck('cube natural bounds rejection no silent clipping',not boundcube['admitted'] and boundcube['reason']=='cube_fit_rank_or_natural_bounds_failed')
+    ck('spin cube natural and functional projection rejection recorded',not boundcube['admitted'] and boundcube['reason']=='cube_fit_rank_or_natural_bounds_failed' and boundcube['natural_bound_rejections']>0 and boundcube['maximum_coefficient_projection_displacement']>0 and boundcube['maximum_functional_projection_displacement']>0)
     negative_pi=recovered['pi'].clone();negative_pi[0,0]=-.1
     ck('noninterior cube rejected',I.reconstruct_cube(negative_pi,2,4.,spec)['reason']=='noninterior_cube_compositions')
     rejects('auxiliary dense moment cap enforced',lambda:I.factorial_moments(fields,contract,aux,replace(spec,auxiliary_cap=3)))
@@ -200,6 +203,15 @@ def main(receipt):
     ck('actual make-warm fallback exact original seed state',fallback['report']['status']=='SEEDED_FALLBACK' and I._model_hash(seeded)==fallback['model_hash'] and not fallback['report']['warm_events'])
     overcap=I.make_warm_start(fields,contract,aux,config,fit,replace(spec,auxiliary_cap=3))
     ck('unsupported moment cap whole-pipeline fallback exact seed',overcap['report']['reason']=='spectral_P_rank_or_auxiliary_cap_unsupported' and I._model_hash(overcap['model'])==I._model_hash(seeded))
+    # P2 has one genuine response/auxiliary HIGH character but no prior HIGH.
+    # This checks the altered flat warm interface at nonempty residual size;
+    # the separately admitted quadrature below is intentionally still P1.
+    fallback_flat=I.paired_flat_warm(fallback)
+    ck('P2 fallback warm pairs genuine disjoint Walsh HIGH tensors',fallback_flat['model'].Dr==1 and fallback_flat['model'].Dp==0 and fallback_flat['model'].flat_gate is None and bool((fallback_flat['model'].flat_auxiliary==0).all()) and bool((fallback_flat['model'].flat_lograte==0).all()) and all(torch.equal(fallback['model'](t.h),fallback_flat['model'](t.h)) for t in fields) and torch.equal(F.full_objective(fallback['model'],fields,fit),F.full_objective(fallback_flat['model'],fields,fit)))
+    fallback_final=I.fit_from_warm(fallback,fields,contract,fit)
+    fallback_flat_final=I.fit_from_warm(fallback_flat,fields,contract,fit)
+    receipt['P2_fallback_continuation_reports']=[plain(result['report']) for result in (fallback_final,fallback_flat_final)]
+    ck('P2 structured flat continuation uses actual native GN dimensions',all(result['report']['final_objective']<=result['report']['initial_objective'] for result in (fallback_final,fallback_flat_final)) and [next(event['dimension'] for event in result['report']['events'] if event.get('phase')=='native_B_GN_QP') for result in (fallback_final,fallback_flat_final)]==[3,4])
     # This finite quadrature deliberately equals one population law. It settles
     # ADMITTED warm path conduct; the empirical fixture above remains fallback.
     qfields,qcontract,qaux=exact_count_fixture()
@@ -210,7 +222,13 @@ def main(receipt):
     if warm['report']['status']!='SPECTRAL_CUBE_ADMITTED':
         return
     phases=[event['phase'] for event in warm['report']['warm_events']]
-    ck('actual H B total warm phases attempted with bounded outcomes',phases==['H_conditional_U_v_fixed','B_native_b_W','A_native_total'] and all(event['phase_iteration']==0 and event['trials']<=fit.backtracks and (not event['accepted'] or (event['after']<=event['before'] and event['step']>0)) for event in warm['report']['warm_events']))
+    def valid_warm_event(event):
+        if event['phase_iteration']!=0 or event['after']>event['before']:
+            return False
+        if event['phase']=='native_B_GN_QP':
+            return event['warm_stage']=='B_native_warm' and event['dimension']==2 and len(event['retries'])<=fit.native_damping_retries and all(retry['QP']['iterations']<=fit.qp_steps and len(retry['proposals'])<=fit.backtracks for retry in event['retries']) and (not event['accepted'] or event['accepted_step']>0)
+        return event['trials']<=fit.backtracks and (not event['accepted'] or event['step']>0)
+    ck('actual H native-GN B total warm phases have current bounded receipts',phases==['H_conditional_U_v_fixed','native_B_GN_QP','A_native_total'] and all(valid_warm_event(event) for event in warm['report']['warm_events']))
     ck('admitted warm emissions reflect recovered geometry not true seed',close(torch.sort(warm['model'].auxiliary_logprob().exp()[:,0]).values,torch.tensor([.25,.75],dtype=torch.float64),1e-8))
     flat=I.paired_flat_warm(warm)
     ck('actual paired-flat warm preserves all shared parameters and predictions',all(torch.equal(value,flat['model'].state_dict()[name]) for name,value in warm['model'].state_dict().items()) and all(torch.equal(warm['model'](t.h),flat['model'](t.h)) for t in qfields))
@@ -221,12 +239,12 @@ def main(receipt):
     flat_final=I.fit_from_warm(flat,qfields,qcontract,fit)
     receipt['structured_continuation_report']=plain(final['report'])
     receipt['flat_continuation_report']=plain(flat_final['report'])
-    ck('actual full objective finite structured and flat continuation',all(result['report']['final_objective']<=result['report']['initial_objective'] and len(result['report']['events'])==1 for result in (final,flat_final)))
+    ck('actual full objective finite GEM plus GN continuation',all(result['report']['final_objective']<=result['report']['initial_objective'] and len(result['report']['events'])==2 and result['report']['events'][1]['phase']=='native_B_GN_QP' and all(event['after']<=event['before'] for event in result['report']['events']) for result in (final,flat_final)))
     native_warm=I.make_warm_start(qfields,qcontract,qaux,qconfig,replace(fit,alpha=0.),spec)
     native_final=I.fit_from_warm(native_warm,qfields,qcontract,replace(fit,alpha=0.))
     receipt['alpha0_warm_report']=plain(native_final['report'])
     ck('alpha0 warm consumption correctly labelled warmstart-only',native_warm['report']['actual_h_conditional_steps']==0 and 'WARMSTART_ONLY_TEACHING' in native_final['report']['teaching_control'] and native_final['report']['components']['conditional_loss']==0.)
-    ck('native-only seed route remains separate source API',F.fit_overlap is not I.fit_from_warm and 'alpha=0 is native-only removal' in F.fit_overlap.__doc__)
+    ck('native-only seed route remains separate source API',F.fit_overlap is not I.fit_from_warm and 'alpha=0 removes the fitting teacher' in F.fit_overlap.__doc__)
     newh=hfield('new_H',3,3)
     predictions=[M.predict_from_state(result['prediction_state'],newh) for result in (final,flat_final)]
     ck('saved structured flat new-H original full native panel',all(tuple(value.shape)==(3,len(qcontract.panel)) and bool(torch.isfinite(value).all()) and bool((value>0).all()) for value in predictions))
@@ -245,7 +263,7 @@ print(json.dumps([predict_from_state(s,h).tolist() for s in p['states']]))
     loaded=json.loads(child_result.stdout) if child_result.returncode==0 else []
     ck('fresh-process complete warm-fit-save-reload structured and flat new-H',child_result.returncode==0 and len(loaded)==2 and all(close(value,torch.tensor(saved,dtype=torch.float64),1e-12) for value,saved in zip(predictions,loaded)),child_result.stderr[-1000:] or None)
     rejects('prediction RNA TrainingField rejected',lambda:M.predict_from_state(final['prediction_state'],qfields[0]))
-    receipt['conduct_scope']='population moment success, designed exact-count warm-branch conduct, and separate ordinary-count fallback; none is scientific recovery or utility'
+    receipt['conduct_scope']='NEW spin/Walsh bounds, penalties and GN warm/continuation; population moment success, designed exact-count admitted warm and separate ordinary-count fallback; no old nonlinear binary-model equivalence or scientific recovery/utility'
     receipt['compute_seconds']=time.perf_counter()-started
 
 
@@ -259,6 +277,6 @@ if __name__=='__main__':
     prior['attempts'].append(receipt);prior['latest_passed']=receipt['passed']
     RESULT.write_text(json.dumps(prior,indent=2,allow_nan=False)+'\n',encoding='utf-8')
     failures=[row['name'] for row in receipt['checks'] if not row['passed']]
-    MD.write_text('# D405 overlap initializer independent source check\n\n'+f"Latest {'PASS' if receipt['passed'] else 'FAIL'}; {sum(row['passed'] for row in receipt['checks'])}/{len(receipt['checks'])} targeted checks; {len(prior['attempts'])} preserved attempts.\n\n"+'Ordered molecule tuple enumeration checks every factorial correction. UNKNOWN population emissions are recovered from moments only, then assigned to a cube. Ordinary tiny counts retain their honest seed fallback. A separate predeclared32-row exact quadrature exercises actual admitted H/B/total warm phases and full structured/paired-flat continuation plus fresh-process H-only reload. The quadrature is designed algebra, not a random recovery win.\n\n'+'Alpha0 continuation after RNA-consuming initialization is warmstart-only teaching, not overall native-only. The inherited original seeded native-only API remains separate. Full source pins, all rejections/fallbacks and finite phase/continuation outcomes are in JSON. No scientific benefit, latent biological identification or >=20% endpoint is established.\n'+('\nFailed: '+', '.join(failures)+'\n' if failures else ''),encoding='utf-8')
+    MD.write_text('# D405 overlap initializer independent source check\n\n'+f"Latest {'PASS' if receipt['passed'] else 'FAIL'}; {sum(row['passed'] for row in receipt['checks'])}/{len(receipt['checks'])} targeted checks; {len(prior['attempts'])} preserved attempts.\n\n"+'Ordered molecule tuple enumeration checks every factorial correction. UNKNOWN population emissions are recovered from moments only, then assigned to a cube. Binary geometry converts to the NEW spin bounds before admission; actual functional projection and signed-bit gauge deduplication are checked. Ordinary tiny counts retain honest fallback. P2 fallback paired-flat continuation exercises genuine HIGH residuals; P1 exact32-row quadrature exercises admitted H/native-GN B/total warm phases and full GEM+GN continuation with fresh-process H-only reload. The quadrature is designed algebra, not a random recovery win.\n\n'+'Old binary FAIL21 and PASS33 records remain pinned to their old source versions, not recertified as the new nonlinear spin law. Old GD-only warm receipt expectations were updated to the actual new GN/QP branch. Alpha0 continuation after RNA-consuming initialization remains warmstart-only teaching. Full source pins, all rejections/fallbacks and finite outcomes are in JSON. No scientific benefit, latent biological identification or >=20% endpoint is established.\n'+('\nFailed: '+', '.join(failures)+'\n' if failures else ''),encoding='utf-8')
     print(json.dumps(dict(passed=receipt['passed'],checks=len(receipt['checks']),failed=failures,failure=receipt.get('failure')),indent=2))
     sys.exit(0 if receipt['passed'] else 1)

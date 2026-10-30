@@ -1,0 +1,49 @@
+{
+  "schema": "d405.overlap.initialization.source.v039",
+  "status": "UNSELECTED_SOURCE_PROTOTYPE_OPEN_SCIENTIFIC_CONSTRUCTION",
+  "implementation_sha256": {
+    "d405_overlap_initialization_v039.py": "b7d0f136e95530e2372ebd6ba016f3566755772b1fdfc13852e6730f4d1fc3d0"
+  },
+  "consumed_dependencies_sha256": {
+    "d405_overlap_model_v039.py": "52a911ec12d71e23ef166a61ad7c152d64efb62bcc2d537d3cd5c08a7e08df63",
+    "d405_overlap_fit_v039.py": "99701800ebd16daf8c10629e1feda0a5d75487113798cb0fc73802ac1c213326",
+    "d405_programme_learning_v039.md": "745310e8e6613e55e9a96c36bedee29ac907fcb36a27cd34e5abac07e09fb1a4"
+  },
+  "owner_execution": {
+    "syntax": "original revision AST passed; repair left for independent checker with no owner execution",
+    "import_fit_data_labels": "NOT_EXECUTED_OR_ACCESSED",
+    "install_download_server_Git": "NOT_PERFORMED",
+    "integrated_checks": "ROOT_OR_INDEPENDENT_CHECKER_OWNS"
+  },
+  "preserved_first_failure": {
+    "source_sha256": "a48b9609ef1b2a5e29e9f481ab549a66a93bb74d62daadfd4678628920210392",
+    "actual_independent_checks_before_failure": 21,
+    "failure": "admitted H warm branch TypeError from duplicate step key in dict construction; B/total sites likewise affected",
+    "repair": "all three outer loop indices renamed phase_iteration; actual learning-rate step retained",
+    "new_source_check_status": "PENDING_ROOT_OR_INDEPENDENT_CHECKER"
+  },
+  "public_APIs": ["factorial_row", "factorial_moments", "recover_spectral", "reconstruct_cube", "make_warm_start", "paired_flat_warm", "fit_from_warm"],
+  "moment_contract": {
+    "rows": "entire ordered A block observed and N>=3",
+    "orders": "same source/row weights for M1, M2, all saved contractedM3",
+    "source_weights": "each active source equal after eligible-row averaging; zeroeligible sources reported",
+    "storage": "dense M2 plus finite contractedM3 bank; no A^3 tensor",
+    "correction": "M3_eta=[outer(y,y)*(eta_y-eta_row-eta_col)-diag(y*eta_y-2*eta*y)]/(N*(N-1)*(N-2))"
+  },
+  "spectral_admission": ["minimum active sources/rows", "M2 rank and negative mass", "contraction eigenvalue gap", "unwhitened column sum", "positivity/weight floors", "recorded tiny projection displacement", "M1/M2/EVERY contractedM3 reconstruction"],
+  "cube": {
+    "P_cap": 3,
+    "K_cap": 8,
+    "assignment": "exact deterministic bitmask DP; no scipy",
+    "complete_candidate_counts": {"P1": 2, "P2": 24, "P3": 1680},
+    "default_candidate_cap": 2000,
+    "ties": "material ties retained to declared cap with coefficient tensors in training-private evidence",
+    "cap_failure": "actual seeded fallback, not partial-search success"
+  },
+  "actual_warm_fit": ["H conditional updates with v/U fixed", "B native b/W updates", "A native total-head updates", "frozen full exact-GEM from returned warm state"],
+  "fallback": "original seeded model unchanged on rank/gap/positivity/reconstruction/cube admission failure; exact reason preserved",
+  "flat_fairness": "all shared tensors/preprocessing/configuration/signatures copied; residuals0; entire init work charged to both; no extra raw-flat start",
+  "alpha0_interpretation": "after spectral/conditional initialization: WARMSTART_ONLY_TEACHING, not overall no-auxiliary/native-only",
+  "warm_identity": "exact fitting signatures plus model/preprocessing/config/panel/block fingerprint",
+  "limits": ["rank/gap/cube stability may fail", "source/mask selection and transport unverified", "P<=3 exponential exact search", "no empirical memory qualification", "no scientific fit/gain/mainline selection", "E0 crops not cells"]
+}

@@ -4,6 +4,43 @@
 Both complete goals ACTIVE/UNPROVEN; PLAN21.6. No real arrays, labels or scientific
 fits opened. Old44fit terminal IOFAULT and S0 HELD remain unchanged.
 
+CURRENT sustained-science transition: nuisance-conditioned overlapping programme
+learner now implemented at52a911ec/99701800 with25 root invented checks. It uses
+all K=2^P configurations, shared auxiliary log ratios, exact all-panel native
+means and an equally initialized sufficient-K flat reference. It remains the
+older BINARY/CHAIN bounded object, not the newly derived gauge-stable law below.
+
+The unknown-emission initializer is implemented at b7d0f136. Its actual full
+pipeline covers source-weighted factorial moments, spectral admission, finite
+cube reconstruction, H/B/total warm fitting, paired flat initialization and GEM
+continuation. First actual attempt failed after21 passed properties because
+phase-loop `step` duplicated the accepted learning-rate key. Fixed phase keys
+preserve that failure; affected full check now33 PASS. Population recovery,
+deterministic32-row quadrature admission and ordinary-count fallback are separate
+evidence scopes. No random-count recovery rate or useful effect is claimed.
+Warm-initialized alpha0 is WARMSTART_ONLY_TEACHING; it is not a no-teacher learner.
+
+Independent d405_overlap_review_v039.md/json supplies equal source-joint auxiliary
+laws with different supported-H B means, native row-space/local-Jacobian
+conditions and a nonredundant Walsh soft-pooling repair. Source labels/programme
+names do not identify target means. Native supervision and actual group/support
+conditions remain necessary.
+
+The CURRENT preferred mathematical operation in d405_programme_learning_v039.md
+now repairs the WHOLE parameterization: all-pair spin prior, all LOW/HIGH Walsh
+emission/response coefficients, symmetric degree bounds and degreewise L2.
+Binary(0,1) and complemented(1,-1) encode the same rate law but have ridge norms1
+and2; spin(.5,+/-.5) has the same norm in either orientation. Arbitrary axis
+permutation also breaks a fixed chain already at P=3. All-pair prior plus Walsh
+degree pooling closes these gauges. Exact K enumeration remains; no tree-linear
+cost is claimed. Pure high-order residuals avoid raw-flat duplicate-norm effects.
+This is a DIFFERENT bounded statistical law from the frozen binary source.
+
+NEXT: implement this concrete whole-method repair and propagate spectral
+binary-to-spin conversion/admission through the actual initializer and strong
+flat counterpart. Then resolve useful unknown-emission/native stability rather
+than treating code/test closure as the two-outcome result. No real release.
+
 ## Changed complete operations
 
 1. `d405_joint_controls_v039.py` now supplies actual same-parameter per-gene

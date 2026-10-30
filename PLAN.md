@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version20.4 / D403 V037 frozen-target learning integration. One repository, one active plan and one owner.
+Version21.1 / D404 scientific objects and constructive repair. One repository, one active plan and one owner.
 Sol/high organizes/implements/verifies; Astra/low owns deep scientific innovation.
 Actual routing is knowledge/model_policy.json; requested settings are not hidden-runtime evidence.
 
@@ -20,12 +20,48 @@ extraction distilled into used skills. Every ACTUAL context compaction retains
 one verified fresh continuation, same sole repo/goal/current policy/ownership.
 No current compaction event is invented from history, compressed logs or age.
 
+D404 latest human asks whether prior requirements were actually completed and
+whether thinking has opened beyond the old route. Answer: NO. Recent graph,
+teacher and RMS work mostly extended the inherited encoder/response/calibration
+spine. Local operation changes and engineering closure do not fulfil sustained
+broad-direction innovation. Stop current engineering wrap-up, resource/validation
+preparation and automatic narrowing to that spine. Preserve all branches/dirty
+work; they are candidates and evidence, not the default scientific answer.
+
+CURRENT scientific work starts again from histology formation, tissue/molecular
+variation and native-ST observation, then constructs materially different complete
+learning/query operations. Read original Methods and reconstruct their actual
+problem transformations. Distinguish task, paradigm, algorithm and model; compare
+complete alternatives and improve them through independent counterexamples and
+actual repairs. Existing methods remain eligible starting points. No fixed number
+of branches/reports makes this complete, and no new ordinary approval gate exists.
+
 ## L1 — Distinguish the objects and sustain owners
 
 The scientific problem/estimand is H-only native captured expression. A paradigm
 organizes the problem/information/inference; an algorithm specifies finite
 learning/query; a model defines parameterized maps. Production and evidence enable
 and evaluate the operation. Keep these classifications explicit in node records.
+
+ACTIVE D404 alternatives (not a stack):
+- Molecular-scene memory: persist admitted fitting H/RNA fields/masks; infer joint
+  query correspondences, partial matching and complete native predictions. Repair
+  composition mismatch, null-dependent gradients, representation-scale penalties,
+  overlap scoring and finite initialization. It has no target RNA input, but its
+  fitted artifact explicitly retains reference RNA. Not merely a new response head.
+- Joint molecular/image inverse: fit shared/private tissue-observation laws;
+  query H updates a molecular prior and integrates count means. The declared linear
+  Gaussian branch uses exact conditioning and analytic bounded-lognormal means,
+  replacing unnecessary high-dimensional importance sampling. Nuisance overlap,
+  correlated image evidence and likelihood misspecification remain active joints.
+
+Root scientific integration: work/research_hub_20261016/d404_scientific_integration.md.
+Original FGW/Pamona/MVAE Methods are learning foundations, not novelty claims or
+evidence of usefulness. Same-feature conditional/local/registration/factor models
+remain strong comparisons; function-class containment alone is not a novelty veto.
+No engineering or real validation is released by these specifications.
+
+Retained D403 branches below are history/comparisons, not the active default:
 
 P0 total/allocation law and formation expert substantially overlap known methods
 and actual source. Retain conditional allocation as a learning OPTION, not a
@@ -103,16 +139,15 @@ interrupted nextfit, all source/releases and supervisor evidence. No Htruth read
 4. Production joint and owned temporary-file scan regression are complete at
    their narrow scope; no additional validation campaign is released. The scanner repair is metadata-only:400publications/274scans pass,
    unexpectedmissing/permission/alias failures remain rejected. No bigstudy restart.
-5. Integrate broad direction + small-node blind repair before selecting exact
-   candidate/pilot. Record the next minimal REAL contrast with named data/controls,
-   endpoint/roles/budget/initializers/source and failure interpretation; then execute
-   under existing LOCAL authority without a new ordinary approval stage.
-6. V037 next: close complete real-input feature/target application and teacher+
-   student work pricing, grouped outer exclusion and strongest-control contracts.
-   Positive teacher/provider/student paths pass12 invented checks; few-group bias
-   and useful increment remain unproven. Preserve raw endpoint, alpha0, identical
-   teacher for generic and equal-work raw opportunity. No automatic pilot release
-   from source/tests; avoid reopening resolved joints as generic audits.
+5. ACTIVE D404: reopen the scientific problem decomposition and complete method
+   alternatives without requiring them to fit the existing encoder/response/CD
+   interface. Original Methods learning must change the scientific operation,
+   not only supply another familiar component or local repair.
+6. Independently reconstruct and repair the promising whole operations; integrate
+   substantive changes into a coherent own method. Old graph/RMS/teacher and the
+   uncommitted replay/application work are preserved but cease to drive the queue.
+   Only later return to the smallest real increment after scientific construction
+   and actual integration close. Original >=20% criterion is unchanged.
 
 ## Resource, continuity and original evidence
 

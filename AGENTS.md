@@ -4,6 +4,13 @@ Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. One PLAN and active implementa
 
 ## Science
 
+- D404 latest human rejects continued anchoring to the inherited encoder/response/
+  calibration route. PLAN21.1 scientific reconstruction takes priority. Preserve
+  dirty engineering branches but stop their wrap-up/resource/validation queue.
+  Complete alternative scientific objects/learning/query operations from original
+  tissue/molecular/observation Methods, with independent constructive repair.
+  A report, new module or source check is not broad innovation or maturity.
+
 - At real continuation read full mandate/current PLAN, then current principles, STATE and relevant original evidence. PROJECT_MAP/components support targeted retrieval.
 - D396 routing: **gpt-6-astra/low** for deep innovation; **gpt-6.1-sol/high** for organization, implementation, integration and verification. Optional **gpt-6.1-terra/high** for a concrete visual/computer-use/writing advantage. Exact policy: knowledge/model_policy.json. Delegation fork none; no automatic fallback or hidden-runtime assertion.
 - Complete a useful changed operation before concentrated real validation. Improving known methods is eligible innovation. Keep fitting/deployment inputs, native counts/masks, patient/source units, finite work and all outcomes explicit.

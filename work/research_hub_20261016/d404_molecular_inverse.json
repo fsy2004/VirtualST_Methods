@@ -1,0 +1,24 @@
+{
+  "id": "d404_molecular_inverse",
+  "status": "OPEN_CONSTRUCTION",
+  "operation": "exact Gaussian shared-private H inverse with analytic native-count mean; optional known-window PSD observation covariance",
+  "supersedes": [
+    "finite query importance sampling",
+    "orthogonality as necessary overlap repair"
+  ],
+  "query_target_RNA": false,
+  "scientific_runs": 0,
+  "source_edits": 0,
+  "covariance_geometry": "requires actual H window metadata; no RNA support interpretation",
+  "finite_large_field": "deterministic lowrank covariance model plus exact Woodbury/block solve for that approximate model",
+  "comparators": [
+    "shared/private probabilistic factor",
+    "same-covariance conditional factor",
+    "same-feature conditional GLM",
+    "independent-view inverse"
+  ],
+  "remaining_joint": "covariance identifiability, actual geometry availability, finite resource fit, empirical gain",
+  "efficacy": "UNPROVEN",
+  "closest_source_depth": "STFlow finalPDF Methods3.1-3.3 Algorithms1-2 evaluation AppendixA; STPath original fulltextXML Methodology/pretraining/masking/prompt distinction; no code audit",
+  "preferred_solve": "bounded exact nr latent Cholesky for separable K tensor Sigma; verified lowrank precision downdates; fullK retained"
+}

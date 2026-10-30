@@ -308,3 +308,17 @@ Recent50inventory includesALL42VirtualSToriginalsessions (11JSONL/31zstd) with15
 Largejointtotal/allocation-countlaw direction and smallA-CAL RMSamplitude/finiteCD node remainOPEN_CONSTRUCTION; blindreview repairs are integratedwithout assumingreviewerisalwaysright. Nativeproductionprecision/ancestry/rolelearning/loader source authored separatelyasengineeringnotnovelty. PLAN20.0 governs minimumREAL candidate+strongmatched+mechanismcontrol aftermaturity; exactpilot isnotreleasedyet. Localonly/no materialscopechange/no newordinaryapprovalgate. Currentuser andolderfailures preserved; scientificgoalUNPROVEN.
 
 D403 direct human follow-up: prior requirements are NOT fully complete. RealS0 pilot preparation was premature; it NEVER launched and is now explicitly HELD. Stop advancing validation preparation, continue sustained broad/small whole-operation innovation, independent counterexample/repair and integration. Production17source joint passed at original14/invented-input scope only; science remains unproved. An actual V036 automatic-compaction summary is now observed; save/verify one continuation receipt, root36/app25 before child, next40/30, no competing writers.
+
+## D404 / Direct human challenges continued anchoring to the old route
+
+Human: "你还是沿着之前的思路在走，我前面要求的你有都做到吗，思路有打开吗".
+Root acknowledges incomplete compliance: recent graph, RMS and teacher changes
+mainly extended the inherited encoder/response/calibration framework. Source,
+tests and local mathematical repairs did not fulfil the requested broad-direction
+opening and sustained whole-mechanism construction. Stop engineering wrap-up and
+resource/validation preparation. Preserve all work; no pilot or old study restart.
+PLAN21.0 resumes scientific problem reformulation from tissue/molecular/observation
+foundations, original Methods learning, complete alternative algorithms and
+independent constructive repair. No novelty veto on known foundations, no new
+ordinary approval stage, no scientific success or fresh compaction event claimed.
+Both connected goals and the original >=20% real grouped criterion remain active.

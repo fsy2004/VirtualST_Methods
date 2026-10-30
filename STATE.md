@@ -1,5 +1,27 @@
 # Current state — D403 / 2026-10-29
 
+LATEST DIRECT HUMAN D404: "你还是沿着之前的思路在走，我前面要求的你有都做到吗，思路有打开吗".
+Not all requirements are complete. Recent work remained anchored to the inherited
+encoder/response/calibration spine; local graph/teacher/RMS changes are not a
+completed broad scientific reconstruction. PLAN21.1 takes priority over the next
+tasks below. Stop engineering wrap-up and resource/validation preparation now.
+Reopen complete scientific objects/learning/query alternatives from H&E/tissue/
+molecular/measurement foundations, with original Methods and independent repair.
+Preserve every result and current dirty source; no rollback, pilot or old-queue
+restart. Both goals remain ACTIVE/UNPROVEN, >=20% real criterion unchanged.
+The following D403 details retain their historical scope, not the current queue.
+
+CURRENT D404 progress: two competing scientific objects now have finite operation
+specifications: full molecular-scene correspondence memory, and joint shared/
+private molecular-image inverse inference. Original FGW/Pamona/MVAE Methods read
+at explicit depths. Constructive repairs include Pearson column scale invariance,
+correct null-dependent structural derivatives, overlap/fallback states, exact
+Gaussian H conditioning and analytic count means instead of collapsed importance
+sampling/MAP. No source/empirical run, no useful gain or maturity claimed.
+Next: continue whole-operation learning/inference repairs and correlated-H
+observation modelling, not old engineering/input/runtime preparation.
+Current plan21.1; exact derivations in work/research_hub_20261016/d404_scientific_integration.md.
+
 V037 has accepted actual-ID FINAL_ACK; V036 is permanent ALLSTOP. Final7 canonical
 pins MATCH, active goal explicitly carries both complete outcomes. Acceptance:
 work/research_hub_20261016/hub037_acceptance.json. No new compaction event.

@@ -1,5 +1,20 @@
 # V037 current construction — D403
 
+D404 latest human correction supersedes the next-task queue below: continued
+anchoring to the inherited encoder/response/calibration route has NOT fulfilled
+the broad innovation request. PLAN21.0 reopens complete scientific formulations
+from tissue/molecular/observation foundations and original Methods. Engineering
+wrap-up/resource/validation preparation stopped; dirty work preserved. Both full
+goals remain active/unproven, no pilot or old queue restart, no new compaction.
+
+Current D404 science: PLAN21.1 and d404_scientific_integration.md. Two alternative
+whole operations (not stacked) are being constructed: count-bearing molecular
+scene correspondence, and shared/private joint molecular-image inverse inference.
+Independent exact repairs now include partial matching/null gradients/Pearson
+column invariance and Gaussian posterior/count means replacing naive importance
+sampling. Continue correspondence learning/scoring and correlated-image evidence
+modelling. No source or real validation is released by these specifications.
+
 Actual-ID FINAL_ACK accepted; V037 01a18825-2c92-7441-86fe-a9016b6d6e27 is sole
 owner, V036 permanent ALLSTOP.7 final canonical pins matched; full active goal
 created. Same repo/policy/PLAN20.4. Counters36/26, next40/30; no new event inferred.

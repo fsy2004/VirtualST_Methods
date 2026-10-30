@@ -1,0 +1,16 @@
+{
+  "schema": "d404.scene_transfer.construction.v1",
+  "status": "OPEN_CONSTRUCTION",
+  "preferred_operation": "anchored partial whole-scene transfer with explicit fallback state",
+  "column_penalty": "rho sum_j (c_j-b_j)^2/b_j; b_j positive",
+  "structural_gradient": "2(Cq_squared r)_i+2(Cr_squared c)_j-4(Cq P Cr_transpose)_ij; real P only",
+  "update": "finite prior-relative exponentiated gradient; exact full query row masses including null",
+  "scene_admission": "m >= saved m_min; rejected scenes represented by fallback, all query rows retained",
+  "scene_score": "unary/m + lambda Q/m^2 + eta(1-m)",
+  "all_rejected_behavior": "output fitted H-only fallback for every native row",
+  "training": "donor-excluded episodes; bounded finite unrolled updates; finite fitting-only threshold candidates; deterministic ties",
+  "repaired_counterexamples": ["forced composition under balanced columns", "missing RNA misread as zero", "reference-size entropy bias", "tiny-match score collapse", "duplicate-column penalty scaling", "wrong balanced gradient under null"],
+  "open_joints": ["finite initialization and local minima", "compatible scene scoring under capture heterogeneity", "null preference rejects useful scenes", "strong contextual attention equivalence and usefulness"],
+  "scientific_execution": false,
+  "mainline_selected": false
+}

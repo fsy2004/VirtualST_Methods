@@ -1,3 +1,29 @@
+CURRENT V037 ACTUAL COMPACTION CHECKPOINT / D404 / PLAN21.3
+The user's requirements are NOT all fulfilled. Broad thinking has started changing,
+but no useful new scientific method or real >=20% gain is established. Old engineering
+and real-pilot preparation remain PARKED/HELD; dirty source is preserved.
+New frozen synthetic learning completed once each: scene11.33s, inverse52.74s.
+Scene informative gamma0 throughout13 iterates: improvement entirely local, fresh
+count MSE26.7510 vs contextual26.5428. No correspondence contribution. Noisy case
+shows shrinkage, not real efficacy. Exact-profile gradient dead zone is genuine;
+finite entropy-interior proposal continuation is specified but UNEXECUTED; final
+incumbent still uses ORIGINAL hard-profile objective. Inverse mean error improves
+in declared shared-signal law (.332855 vs factor.474152), loses to constant under
+no H signal, and worsens to5.284867 under stain transport flip. Endpoint is MEAN
+ESTIMATION_ERROR, not observed count MSE; no real20% inference. Do not tune viewed
+fresh cases or hand the learner oracle causal features. Strong constant/control
+and native irreducible-risk accounting remain open diagnostic refinements.
+All scoped writers stopped. Two alternatives remain OPEN_CONSTRUCTION, not stacked.
+Actual observed compaction is new V037 event, root37/app26 before one successor;
+next reviews40/30. Receipt manifests/continuation_20261030_hub_v037.json. V037 owns
+shared writing until actual-ID FINAL_ACK; successor READ_ONLY until that dispatch.
+Same sole Desktop/VirtualST_Methods repo, full mandate, model policy and resource
+limits. Exact next task is complete scientific learning/transport reconstruction
+with independent constructive challenge, not old source wrap-up or real validation.
+Evidence: d404_scene_learning_result.json/md, d404_inverse_learning_result.json/md,
+d404_scientific_reformulation.md/json; directory work/research_hub_20261016/.
+Previous status below is historical where inconsistent with this checkpoint.
+
 # V037 current construction — D403
 
 D404 latest human correction supersedes the next-task queue below: continued

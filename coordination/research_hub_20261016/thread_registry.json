@@ -1,14 +1,14 @@
 {
   "schema": "virtualst.thread_registry.v2",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "V037_SOLE_OWNER_V036_PERMANENT_ALLSTOP",
+  "coordination_status": "V037_PREPARING_ONE_ACTUAL_COMPACTION_SUCCESSOR_ALL_SCOPED_WRITERS_STOPPED",
   "central_hub": {
     "thread_id": "01a18825-2c92-7441-86fe-a9016b6d6e27",
     "host": "local",
     "title": "VirtualST 项目中枢 V037：持续机制创新与独立修复整合",
     "canonical_ownership": "SOLE_CANONICAL_SOURCE_TEST_INDEX_GIT_OWNER_V037_ON_ACTUAL_ID_FINAL_ACK",
     "latest_decision": "D404",
-    "status": "SOLE_OWNER_ACCEPTED_FINAL_ACK_RECEIVED",
+    "status": "OWNER_UNTIL_FINAL_ACK",
     "continuation_receipt": "manifests/continuation_20261029_hub_v036.json",
     "predecessor_thread_id": "01a186ed-417b-7921-89f7-9e0850b42dd7",
     "predecessor_canonical_writes": "PERMANENT_ALLSTOP_AFTER_FINAL_ACK_DISPATCH"
@@ -432,14 +432,14 @@
       "model": "gpt-6-astra",
       "effort": "low",
       "scope": "d404_scientific_reformulation.md/json",
-      "status": "SUSTAINED_WHOLE_SCENE_CORRESPONDENCE_CONSTRUCTION"
+      "status": "STOPPED_FOR_ACTUAL_V037_COMPACTION"
     },
     {
       "id": "/root/d404_independent_discovery",
       "model": "gpt-6-astra",
       "effort": "low",
       "scope": "d404_molecular_inverse.md/json",
-      "status": "SUSTAINED_JOINT_INVERSE_CONSTRUCTION"
+      "status": "STOPPED_FOR_ACTUAL_V037_COMPACTION"
     }
   ],
   "d404_mathematical_checks": [
@@ -447,14 +447,14 @@
       "id": "/root/d404_scene_math_core",
       "requested_model": "gpt-6.1-sol",
       "effort": "high",
-      "status": "COMPLETE_SMALL_NAMED_MATH_ONLY",
+      "status": "COMPLETE_FROZEN_MATH_AND_LEARNING_STOPPED_WRITER",
       "scope": "d404_math_scene.py/result.json/md"
     },
     {
       "id": "/root/d404_inverse_math_core",
       "requested_model": "gpt-6.1-sol",
       "effort": "high",
-      "status": "COMPLETE_SMALL_NAMED_MATH_ONLY",
+      "status": "COMPLETE_FROZEN_MATH_AND_LEARNING_STOPPED_WRITER",
       "scope": "d404_math_inverse.py/result.json/md"
     }
   ]

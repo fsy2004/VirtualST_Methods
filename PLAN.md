@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version21.2 / D404 complete learning operations. One repository, one active plan and one owner.
+Version21.3 / D404 finite-learning failures and reconstruction. One repository, one active plan and one owner.
 Sol/high organizes/implements/verifies; Astra/low owns deep scientific innovation.
 Actual routing is knowledge/model_policy.json; requested settings are not hidden-runtime evidence.
 
@@ -136,6 +136,24 @@ interrupted nextfit, all source/releases and supervisor evidence. No Htruth read
 
 ## L3 — Current concrete work and evidence
 
+CURRENT D404 finite-learning feedback supersedes older next-task statements.
+Frozen synthetic runs only: scene informative case gamma0 throughout13 iterates,
+so improvement is entirely local learning; fresh count MSE26.7510 vs contextual
+26.5428. No useful correspondence contribution established. Exact profiling creates
+a joint-only gradient dead zone; entropy-interior finite proposal continuation is
+now specified, with ORIGINAL hard-profile objective alone selecting the incumbent.
+Repair is UNEXECUTED and does not guarantee a useful reachable joint branch.
+Inverse shared-signal mean error .332855 vs direct factor .474152, but no-H loses
+to constant and stain-shift error worsens1.90140->5.28487. These are conditional-
+mean errors, NOT observed native-count MSE or real20% gains. Finite optimization
+and transport nonidentifiability remain distinct. Exact records:
+work/research_hub_20261016/d404_{scene,inverse}_learning_result.json/md.
+
+Next scientific work: construct and independently challenge the complete learning
+mechanism that resolves useful joint learning and nuisance/transport estimation;
+retain losing cases and same-information competitors. Do not merely rerun these
+viewed seeds until a win, resume old engineering, or prepare real validation.
+
 1. Recent50 inventory: all42 VirtualST original sessions located/indexed, keyraw
    human corrections and outcomes distilled at explicit depth;8 unrelated chats
    redacted index-only. No claim of full fresh tool-body reading in42logs.
@@ -170,7 +188,7 @@ diameter/mpp/registration UNKNOWN. All original positives/negatives remain index
 including C15 deliberate ridge, D172mixed endpoints/groups and D35317.212%fragment.
 
 V03701a18825-2c92-7441-86fe-a9016b6d6e27 sole owner on FINAL_ACK; predecessorsALLSTOP.
-Actual counters36/26 after one successor; prior35/25 review completed; next40/30. Current terminal supervisor
+Actual V037 compaction observed: root37, app26 before its single successor; prior35/25 review completed; next40/30. Current terminal supervisor
 FAILED after1741.672s on owned allocatorUUID.tmp path.stat race; samechildPIDgone,
 Htruth0. A stale RUNNING childstate is not live evidence. Preserve the old run,
 sourceunionv009/code4a4fa7a and private checkpointba403aa. New production refinement passed only its17source narrow joint; the held pilot

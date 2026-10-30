@@ -5,7 +5,7 @@ Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. One PLAN and active implementa
 ## Science
 
 - D404 latest human rejects continued anchoring to the inherited encoder/response/
-  calibration route. PLAN21.1 scientific reconstruction takes priority. Preserve
+  calibration route. PLAN21.3 scientific reconstruction takes priority. Preserve
   dirty engineering branches but stop their wrap-up/resource/validation queue.
   Complete alternative scientific objects/learning/query operations from original
   tissue/molecular/observation Methods, with independent constructive repair.
@@ -40,3 +40,9 @@ At an observed actual compaction save/verify a compact active checkpoint and cre
 D403 latest human correction: sustain broad-direction and small whole-mechanism construction, independent counterexample/repair and actual integration. The prepared S0 real pilot is HELD and NEVER launched. Production/code checks do not establish scientific maturity; current action is scientific construction, with original two goals unchanged.
 
 Exact old rules: `archive/project_reset_20261024/records_before_reset/AGENTS.md`. This current file supersedes repeated folder-copy/history/checkpoint workflows; original scientific outcomes and authorizations remain traceable.
+
+CURRENT V037 observed actual compaction: root37/app26 before one successor, next40/30.
+Receipt manifests/continuation_20261030_hub_v037.json deduplicates this new event.
+All scoped writers stopped. Synthetic learning failures now govern PLAN21.3;
+old engineering/resource/real-validation queues remain stopped. V037 owns until
+actual-ID FINAL_ACK, after which it is permanent ALLSTOP.

@@ -28,5 +28,8 @@
   "preferred_output": "l + gamma_group*(j-l), same bank, exact profiled bounded scalar gamma",
   "gamma_profile": "clip(sum W delta(Y-l)/(sum W delta^2+lambda_group),0,1); lambda_group>0 in count^2 units",
   "finite_learning": "B bounded theta updates through finite inference; exact gamma profile each iteration; earliest best fitting objective; save theta and reprofiled gamma",
-  "claim_boundary": "fixed-theta fitting risk no worse than own local branch; no held-group guarantee, real gain or covariance preservation"
+  "claim_boundary": "fixed-theta fitting risk no worse than own local branch; no held-group guarantee, real gain or covariance preservation",
+  "continuation_repair": "Finite entropy-interior gamma proposal trajectory; original exact hard-profile F0 alone selects incumbent; final saved gamma is hard-profiled; no execution authorized",
+  "actual_feedback": "d404_scene_learning_result.md/json: informative gamma0 all13 iterates; local-only improvement; scene fresh26.751 vs contextual26.5428; synthetic only",
+  "writer_status": "STOPPED after V037 actual-compaction request; no further writes without successor dispatch"
 }

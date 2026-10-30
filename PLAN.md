@@ -43,7 +43,7 @@ organizes the problem/information/inference; an algorithm specifies finite
 learning/query; a model defines parameterized maps. Production and evidence enable
 and evaluate the operation. Keep these classifications explicit in node records.
 
-ACTIVE D404 alternatives (not a stack):
+Preserved D404 alternatives (not a stack or selected defaults; current work in L3):
 - Molecular-scene memory: persist admitted fitting H/RNA fields/masks; infer joint
   query correspondences, partial matching and complete native predictions. Repair
   composition mismatch, null-dependent gradients, representation-scale penalties,
@@ -136,7 +136,24 @@ interrupted nextfit, all source/releases and supervisor evidence. No Htruth read
 
 ## L3 — Current concrete work and evidence
 
-CURRENT D404 finite-learning feedback supersedes older next-task statements.
+CURRENT V038 continuation /2026-10-31: source-replicated predictive output
+regularization is a complete candidate under conditional-OLS/source assumptions;
+weighted mr.mash and marginalized source-effect GLS are strengthened references,
+not renamed innovations. The independent predictive-sharing oracle verifies only
+named identities (no scientific run). Proper comparisons include existing noise-
+aware covariance deconvolution, PCM crosspartition moments, adaptive RRR and full-
+field prediction. New total-risk derivations show why coefficient-variance gains
+need not deliver the raw-count endpoint. NEXT construct the actual useful H/tissue/
+molecular approximation or learning change against those strong operations;
+neither a fixed-feature shrinkage formula nor repeated source/solver repairs
+completes broad innovation. Preserve all earlier alternatives as usable candidates,
+comparisons and scoped failures; known foundations are eligible for improvement.
+Exact current operations/reviews: d404_scientific_integration.md and
+d404_{whole,transport}_reconstruction_v038.md/json in the existing work directory.
+Both full goals ACTIVE/UNPROVEN, old engineering/44fit/S0 still held. No new
+real fitting, fresh-label access, data/resource acquisition or runtime admission.
+
+Preserved D404 finite-learning feedback:
 Frozen synthetic runs only: scene informative case gamma0 throughout13 iterates,
 so improvement is entirely local learning; fresh count MSE26.7510 vs contextual
 26.5428. No useful correspondence contribution established. Exact profiling creates

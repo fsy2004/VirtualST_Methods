@@ -1,6 +1,54 @@
 # D404 scientific integration: changed objects and actual repairs
 
-## V038 current construction frontier (supersedes the next-task queue below)
+## V038 current predictive-learning frontier
+
+Both full goals remain ACTIVE/UNPROVEN. This continuation changes learning
+operations and strengthens their references; it does not establish a useful
+algorithm, broad-direction maturity or the real >=20% endpoint. No previous
+candidate was rejected merely because its foundation is known.
+
+CURRENT candidate: source-replicated H-predictive output regularization, specified
+in d404_transport_reconstruction_v038.md/json. Raw-Y source OLS includes constants;
+only slope coefficients enter the common H-only probe metric. Independent-source
+cross-products remove self-noise inflation in expectation under a shared conditional
+operator. A positive full-rank regularizer and final masked generalized ridge give
+the saved H-only native mean. Common-rank/mask/source assumptions and nonlinear
+spectral-selection bias remain explicit. Actual source/donor independence is UNKNOWN.
+
+The earlier heterogeneous sharing proposal was reconciled with weighted mr.mash:
+its Gibbs expression is algebraically a working weighted Gaussian update. It is a
+strong reference, not a renamed innovation. Its exact augmented-label objective,
+escape responsibilities and duplicate-prior corrections are preserved in
+d404_whole_reconstruction_v038.md and d404_predictive_sharing_review_v038.md.
+The subsequent source-effect GLS construction is also retained as a strong
+mechanistic reference. It accounts for correlated information and source-precision
+saturation, but uses conventional mixed-effects fitting and the same H basis.
+
+Independent finite identity oracle d404_predictive_sharing_oracle_v038.py ran once:
+eight source-sign configurations with different designs, masks and within-source
+correlation confirm the conditional cross-product identity; independent two-gene
+integration confirms the mixture coordinate equations. Exact records/hashes are
+in d404_predictive_sharing_review_v038.json. It is a mathematical prerequisite,
+not training/benefit/biological evidence or a verified implementation of these models.
+
+Native-risk accounting now also covers the source-effect reference: the per-native
+target risk is F_query + coefficient variance + squared bias. Small coefficient
+variance gain may give little total risk reduction. The homogeneous intercept
+submodel's limits do not bound a multifeature/full-field algorithm or real tissue.
+Review: d404_source_effect_gain_review_v038.md. Random zero-mean source coefficients
+can be admissible replicated errors; a realized negative spectrum alone does not
+refute a shared superpopulation conditional mean.
+
+NEXT scientific task: resolve the actual approximation/information opportunity
+relative to a strong full-field predictor and noise-aware adaptive shrinkage;
+construct a materially changed complete H/tissue/molecular learning operation
+where needed. Current fixed-basis estimation mechanisms have not changed available
+H information or established sufficient reducible native risk. Retain all prior
+scene/inverse/tree/moment alternatives, losing regimes and positive fragments;
+do not force a stack or let reference construction replace our innovation goal.
+Old engineering/44fit/S0 preparation remains held. No real outcomes were opened.
+
+## V038 earlier algebraic frontier (historical)
 
 Both full goals remain ACTIVE/UNPROVEN. V038 accepted actual-ID FINAL_ACK and
 verified final7 canonical pins; V037 is permanent ALLSTOP. PLAN21.3 remains the

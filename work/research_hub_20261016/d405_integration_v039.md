@@ -64,11 +64,17 @@ remain unverified. No arbitrary real gene block is admitted by this construction
 
 ## Current work and next consumer
 
-The conditional learner is being source-authored in separate
+The conditional learner is implemented separately in
 `d405_allocation_{model,fit,source}_v039` files; it is NOT stacked into either
-Gamma programme or private-NB teacher and not yet executed. Root next integrates
-the actual full-panel finite learner, independently checks its hard joint and
-completes strong direct/removal counterparts. Same-source-law exact-versus-
+Gamma programme or private-NB teacher. Independent allocation checker32 properties
+PASS on tiny invented inputs. Same seeded H/activity/total/emissions and initial
+full-panel native functions are paired across restricted/free_B controls.
+Actual finite composite1.1240374344->1.1238619282 and rejection restoration
+establish conduct only. The free_B sigmoid-linear head is a distinct generic
+competitor, NOT a proven superset of the affine-activity family; its ridge cost
+also differs. Do not rank learners from these finite invented objective values.
+Root next constructs a genuinely nested generic response control and resolves
+the UNKNOWN-emission finite-precision native-risk bridge. Same-source-law exact-versus-
 variational comparison is needed before attributing any effect to posterior
 approximation. Keep developing useful mechanisms, not a routine code-test queue.
 
@@ -76,3 +82,18 @@ Original joint-NB source and all7 parked dirty files remain unchanged. No curren
 reference ranking is established, and no scientific prototype/check/report
 constitutes either full goal. Resources remain LOCAL/serverOFFLINE; no new
 encoder/extraction/install/large download/deletion/publication/contact.
+
+## Primary-source learning in this continuation
+
+Fresh targeted queries on2026-10-31 located Baker's1994 multinomial-Poisson
+paper and Gruen's2006 mixture thesis; direct retrieval failed (inaccessible/
+timeout), so neither is claimed fully read. Read Tsodikov and Chefo2008,
+[Generalized Self-Consistency](https://pmc.ncbi.nlm.nih.gov/articles/PMC2516948/),
+Introduction and Fake Mixture equations1-11. Their transformation/profile and
+artificial-mixture construction are known computational foundations. Its formal
+complete-data expression is not generally a normalized conditional probability;
+do not import ordinary latent-variable EM justification from that expression.
+Our two-state binomial construction instead has normalized conditional emissions
+and a genuine posterior; its composite native-risk updates need their OWN tight
+surrogate derivation and acceptance. The three-moment recovery remains an
+explicit local derivation, not a fresh theorem attributed to an unread source.

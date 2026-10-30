@@ -4,7 +4,8 @@ New full-H Gamma/programme prototype14 invented checks; same-param marginal
 NB control28; exact SMALL discrete-source reference20 after independent repairs.
 No real benefit, adequate scientific fitting or memory admission follows.
 Source-free conditional allocation now covers unknown-emission activity and
-ALL-panel native means with separate H-only total; implementation in progress.
+ALL-panel native means with separate H-only total; source32 invented checks pass.
+Generic free-B is nonnested; actual nested control/unknown-emission precision OPEN.
 Current authoritative frontier/limitations: work/research_hub_20261016/d405_integration_v039.md.
 NEXT: integrate complete conditional learner and meaningful strong free-head
 controls, resolve useful learning assumptions; no old engineering/realpilot release.

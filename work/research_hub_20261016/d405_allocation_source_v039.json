@@ -1,0 +1,48 @@
+{
+  "schema": "d405.allocation.source.v039",
+  "status": "UNSELECTED_SOURCE_PROTOTYPE_OPEN_SCIENTIFIC_CONSTRUCTION",
+  "authority": "PLAN21.5 D405 FINAL all-panel conditional-allocation standalone alternative",
+  "implementation_sha256": {
+    "d405_allocation_model_v039.py": "833823b5311173bb9186b92bac70faa037c8c66eb631bcf5f00cbd3ce9098b63",
+    "d405_allocation_fit_v039.py": "c29c0be6ffefe79ebfb7fca9309ee565ab319f10eb8bb1524167d62841c78405"
+  },
+  "consumed_dependencies_sha256": {
+    "d405_joint_teacher_model.py": "f947af59a5ab48c4c875a31aa516f285d522a35843e8a31a271b534ef98b3a67",
+    "d405_joint_teacher_fit.py": "f98e948321bd6752a6892228d0f16461445a67044eaa287aee7b3911dd50c57b",
+    "d405_programme_learning_v039.md": "38cdea4cb21f437492ad8d1d4cb13adc4a9955bb7c17b3988bc4c85207364628"
+  },
+  "owner_execution": {
+    "syntax": "initial revision AST passed; paired-initializer repair awaiting independent checker",
+    "import_or_fit": "NOT_EXECUTED",
+    "real_data_labels_server_install_download_Git": "NOT_PERFORMED",
+    "integrated_checks": "ROOT_OR_INDEPENDENT_CHECKER_OWNS"
+  },
+  "prediction": {
+    "schema": "d405.allocation.predictor.v039",
+    "all_original_panel_genes": true,
+    "learned_emissions_retained": true,
+    "auxiliary_total_from_H_only": true,
+    "excludes": ["counts", "masks", "posteriors", "source_scale", "optimizer"],
+    "source_hashes": "external companion manifest; artifact records implementation filenames"
+  },
+  "actual_controls": ["AllocationFitSpec(alpha=0)", "AllocationConfig(free_B=true)"],
+  "paired_initializer": {
+    "shared": "optional free-head construction forks/restores RNG; same seed exact common H/activity/total/emission tensors",
+    "B": "c0=c1 and free-head zero weights; common fitting-derived projected-intercept constant means",
+    "restriction": "common initial B means respect the attainable raw-bound free-head range; no held calibration"
+  },
+  "eligibility": {
+    "teacher": "entire fixed ordered two-gene A block observed; N=0 included",
+    "native": "ALL observed A+B entries; source-equal native observed-entry MSE",
+    "empty_teacher_source": "zero teacher by fixed convention; unchanged native source weight",
+    "unmeasured_panel_gene": "inherited PartitionContract refuses absent fitting observations"
+  },
+  "limits": [
+    "joint nuisance_programme independence and block_shared capture unverified",
+    "programme_independent auxiliary total unverified",
+    "target source_H_transport law unverified",
+    "finite local fitting and unknown_emission stability unproven",
+    "no real_native_MSE_or_20percent_claim",
+    "E0 crops not cells"
+  ]
+}

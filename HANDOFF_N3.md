@@ -2,10 +2,21 @@
 
 Actual-ID FINAL_ACK accepted; V037 01a18825-2c92-7441-86fe-a9016b6d6e27 is sole
 owner, V036 permanent ALLSTOP.7 final canonical pins matched; full active goal
-created. Same repo/policy/PLAN20.1. Counters36/26, next40/30; no new event inferred.
+created. Same repo/policy/PLAN20.2. Counters36/26, next40/30; no new event inferred.
 
 Current work/remaining consumer joints are in
 work/research_hub_20261016/d403_innovation_reanchor/integration_v037.md.
+Latest finite-learning evidence: finite_learning_joint_v037.json in that folder.
+Physical ridge plus bounded RMS gives finite-objective coefficient/query bounds.
+Finite fit-mean-c0 outer transactions and native_amplitude_persistence.py saved-only
+schema pass actual descriptor/new-H/fresh-process checks, including failure rollback
+and saved fitting-guard rejection. GraphResponseModel now supplies bounded exact
+nonlinear receiver/gene messages on all canonical graph edges+self; its raw f
+connects to finite calibration with amplitude retained and full gradients.
+Next: complete graph outer/saved predictor and new learner original14 seams;
+continue useful-mechanism construction, no real pilot preparation or release.
+Earlier V037 integration baseline below is retained at its original limited scope.
+
 New amplitude_calibration.py and native_amplitude_operation.py connect global
 RMS eligibility, finite CD/full metric derivatives and deterministic scene replay
 to ACTUAL contextual/generic producers and H-only query.7 invented checks PASS;

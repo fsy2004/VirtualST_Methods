@@ -34,5 +34,28 @@
     },
     "final_root_verification_required_for_live_source": true
   },
+  "fit_persistence_review_20261030": {
+    "source_edits": false,
+    "tests_or_science_executed_by_reviewer": false,
+    "transaction_defect_observed_repaired": "Unexpected trial exception now restores tensor snapshot before rethrow",
+    "new_findings_sent_to_root": [
+      {"id":"F2","finding":"Fixed supervision hash omits H evidence/geometry/scaler; inter-evaluation objective can drift","repair":"Bind full finite objective input identity"},
+      {"id":"F3","finding":"ProfileSchedule statistic/tape caps unused","repair":"Enforce actual replay/statistic budgets or use an explicit distinct schedule contract"},
+      {"id":"P1","finding":"Source identity minted at wrapper construction rather than inherited from calibration","repair":"Bind sources at operation/evaluation and carry identity into state/receipt/save"},
+      {"id":"P2","finding":"Saved bypass need not agree with eligibility; mode/c0 semantic contract unchecked","repair":"Validate eligibility/bypass/k and mode-specific fixed initializer"},
+      {"id":"P3","finding":"Operative scalar changes hashed but not reconstructed by serialized config","repair":"Reject runtime/config drift before publication or save/restore operative scalar map"}
+    ],
+    "physical_nonzero_c0_units_consistent": true,
+    "initial_five_findings_have_observed_live_source_repairs": true,
+    "followup_P4_F4_repairs_observed_on_final_reread": true,
+    "remaining_asserted_defects_after_final_reread": [],
+    "followup_findings_sent_to_root": [
+      {"id":"P4","finding":"Unrestricted numeric_state can overwrite private saved-only guard and initial identity","repair":"Whitelist exact runtime scalar path/key set; set saved-only flag after scalar restoration"},
+      {"id":"F4","finding":"results retains unused Gram/metric/amplitude across all gene blocks despite per-block admission","repair":"Retain only consumed coefficient/RMS/bypass/objective fields"}
+    ],
+    "energy_zero_c0_units_consistent": true,
+    "normal_loaded_predictor_fresh_fit_bypass_identified": false,
+    "source_was_live_edited_by_root": true
+  },
   "open_joint": "Choose lawful fixed H reference and coefficient units matching the intended deployment prediction geometry; no benefit claim"
 }

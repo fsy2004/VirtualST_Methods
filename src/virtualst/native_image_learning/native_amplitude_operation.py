@@ -6,8 +6,11 @@ not wired to the production CLI or its saved-predictor schema. No run on import.
 from __future__ import annotations
 
 from dataclasses import dataclass
+from pathlib import Path
 import hashlib
 import json
+import copy
+import time
 
 import torch
 from torch import Tensor, nn
@@ -21,16 +24,31 @@ from .native_contextual import NativeContextModel
 from .profile_fit import _group_weights, _contract
 
 
+def operation_source_pins():
+    from .profile_fit import _source_pins
+    pins=_source_pins()
+    for name in ('amplitude_calibration.py','native_amplitude_operation.py','native_amplitude_persistence.py'):
+        raw=Path(__file__).with_name(name).read_bytes()
+        pins['native_image_learning/'+name]=dict(bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest())
+    return pins
+
+
+_IMPORTED_SOURCE_PINS=operation_source_pins() # source metadata only, no input/model material
+
+
+def runtime_scalars(module):
+    return {path:{key:value for key,value in vars(child).items()
+             if not key.startswith('_') and key not in ('training','initial_parameter_identity','initialization_seed')
+             and isinstance(value,(str,int,float,bool,type(None)))} for path,child in module.named_modules()}
+
+
 def parameter_identity(module):
     """Bind parameters AND prediction buffers/config, excluding work counters."""
     digest = hashlib.sha256()
     digest.update(json.dumps(module.base.config,sort_keys=True,allow_nan=False).encode())
     digest.update(str(module.amplitude.rho_max).encode())
     # Public scalar bounds can otherwise drift independently of copied configs.
-    for path, child in module.named_modules():
-        scalars={key:value for key,value in vars(child).items()
-                 if not key.startswith('_') and key!='training'
-                 and isinstance(value,(str,int,float,bool,type(None)))}
+    for path,scalars in runtime_scalars(module).items():
         digest.update(json.dumps([path,scalars],sort_keys=True,allow_nan=False).encode())
     for name, value in module.state_dict().items():
         digest.update(name.encode())
@@ -59,6 +77,8 @@ class NativeAmplitudeState:
     ridge: float
     sweeps: int
     objective: float
+    initial_coefficients: Tensor
+    execution_source_pins: dict
 
 
 class NativeAmplitudeOperation(nn.Module):
@@ -80,6 +100,9 @@ class NativeAmplitudeOperation(nn.Module):
         self.fit_groups = fit_groups
         self.head_seed = seed
         self.initial_parameter_identity = parameter_identity(self)
+        self.execution_source_pins=copy.deepcopy(_IMPORTED_SOURCE_PINS)
+        if self.execution_source_pins!=operation_source_pins():
+            raise ValueError('loaded operation source differs from current file bytes')
 
     def parameter_multipliers(self):
         base_roles = self.base.parameter_multipliers(.01)
@@ -97,17 +120,24 @@ class NativeAmplitudeOperation(nn.Module):
                                  scene.observed[:, first:last], raw_weight)
 
     def calibration_and_gradient(self, scenes, scaler, *, metric_mode: str,
-                                 ridge: float, sweeps: int, gene_chunk: int = 64):
+                                 ridge: float, sweeps: int, gene_chunk: int = 64,
+                                 initial_coefficients: Tensor | None = None,
+                                 max_statistic_values=20_000_000,max_profile_tape_values=80_000_000):
         """No parameter update; return a matched complete calibration state/VJP.
 
-        All branches currently use explicit zero c0. Coefficient-mode callers
-        wanting historical nonzero c0 must keep the historical learner; this
-        bridge does not silently claim that trajectory or its opportunity.
+        Zero c0 is the default. Physical coefficient mode also accepts a fixed
+        fitting-only c0; the outer learner obtains it from the actual base's
+        native calibration initializer. Covariant energy modes require zero.
         ridge is lambda_c/P for coefficient mode, dimensionless lambda_pred for
         prediction_energy; these are different priors, not the same tuning unit.
         """
         if not scenes or gene_chunk < 1:
             raise ValueError("full fitting scenes and positive gene block required")
+        if self.execution_source_pins!=operation_source_pins():
+            raise ValueError('source changed since complete operation construction')
+        g=min(gene_chunk,self.base.n_genes);p=self.base.coefficient_count;d=len(scenes)
+        if g*p*p>max_statistic_values or g*p*p*(d+sweeps+3)+4*d*g+d*p>max_profile_tape_values:
+            raise ValueError('declared finite statistic/profile tape budget exceeded')
         groups = tuple(dict.fromkeys(scene.group_id for scene in scenes))
         if groups != self.fit_groups or scaler.fit_group_ids != groups:
             raise ValueError("exact fitting ancestry and scaler membership required")
@@ -130,17 +160,24 @@ class NativeAmplitudeOperation(nn.Module):
             raise ValueError("every admitted panel gene requires fitting observations")
         amplitude_weights = eligible_scene_weights(eligibility, [s.group_id for s in scenes])
         parameters = list(self.parameters())
+        if initial_coefficients is None:
+            initial_coefficients=next(self.amplitude.parameters()).new_zeros(self.base.n_genes,self.base.coefficient_count)
+        if initial_coefficients.shape!=(self.base.n_genes,self.base.coefficient_count) or initial_coefficients.requires_grad:
+            raise ValueError("fixed full-panel coefficient initialization required")
         gradients = [torch.zeros_like(p) for p in parameters]
         results = []
         for first in range(0, self.base.n_genes, gene_chunk):
             last = min(first+gene_chunk, self.base.n_genes)
-            c0 = next(self.amplitude.parameters()).new_zeros(last-first, self.base.coefficient_count)
+            c0 = initial_coefficients[first:last]
             result, partial = replay_calibration(
                 lambda d: self.statistics(scenes[d], scaler, weights[scenes[d].group_id], first, last),
                 len(scenes), amplitude_weights[:, first:last].to(c0), c0,
                 ridge=ridge, sweeps=sweeps, parameters=parameters, metric_mode=metric_mode)
             gradients = [g+v for g,v in zip(gradients,partial)]
-            results.append(result)
+            # Retain prediction state only, not every gene block's Gram/metric
+            # or D-by-G amplitude diagnostics under a per-block tape budget.
+            results.append((result.coefficients,result.log_rms,result.bypass,float(result.objective)))
+            del result,partial
         # Existing molecular/generic regularizers retain all finite paths. No
         # trainable parameter is updated between global blocks or this gradient.
         regularizer = self.base.regularization_loss()
@@ -150,11 +187,129 @@ class NativeAmplitudeOperation(nn.Module):
                      for g,p,v in zip(gradients,parameters,local)]
         if stamp != parameter_identity(self):
             raise ValueError("parameters changed during full calibration")
-        state = NativeAmplitudeState(torch.cat([r.coefficients for r in results]),
-            torch.cat([r.log_rms for r in results]),torch.cat([r.bypass for r in results]),
+        state = NativeAmplitudeState(torch.cat([r[0] for r in results]),
+            torch.cat([r[1] for r in results]),torch.cat([r[2] for r in results]),
             stamp,scaler_identity(scaler),groups,genes,contract.to_dict(),evidence_contract,amplitude_weights,
-            metric_mode,ridge,sweeps,sum(float(r.objective) for r in results)+float(regularizer.detach()))
+            metric_mode,ridge,sweeps,sum(r[3] for r in results)+float(regularizer.detach()),
+            initial_coefficients.detach().clone(),copy.deepcopy(self.execution_source_pins))
         return state, gradients
+
+    def fit_finite(self, scenes, scaler, *, schedule, metric_mode='coefficient',
+                   prediction_penalty=None):
+        """Finite full-objective transactions; no experiment or CLI is launched.
+
+        Coefficient mode retains original physical lambda_c/P, fit-mean c0,
+        exact finite J and proper-tail .01 direction. Energy modes use zero c0
+        and a separately specified dimensionless penalty with no /P.
+        """
+        from .profile_fit import ProfileSchedule, apply_profile_direction
+        if getattr(self,'_prediction_only',False):
+            raise ValueError('saved-only predictor cannot be relabeled as fresh fitting initialization')
+        if not isinstance(schedule,ProfileSchedule) or schedule.theta_penalty!=0:
+            raise ValueError("explicit schedule; this operation has model penalty only, no extra theta penalty")
+        if parameter_identity(self)!=self.initial_parameter_identity:
+            raise ValueError("outer fitting requires the complete fresh bound initialization")
+        weights=_group_weights(scenes)
+        if metric_mode=='coefficient':
+            if prediction_penalty is not None:
+                raise ValueError("physical coefficient prior has its own units")
+            mean,initial_receipt=self.base.calibration_initialization(scenes,weights,
+                floor=schedule.initialization_floor)
+            initial=mean.to(next(self.amplitude.parameters()))[:,None].repeat(1,self.base.coefficient_count)
+            ridge=schedule.coefficient_penalty/self.base.coefficient_count
+        else:
+            if prediction_penalty is None or not 0<prediction_penalty<float('inf'):
+                raise ValueError("separately declared positive dimensionless prediction penalty required")
+            initial=next(self.amplitude.parameters()).new_zeros(self.base.n_genes,self.base.coefficient_count)
+            initial_receipt={'definition':'explicit_zero_c0_changed_learning_opportunity'}
+            ridge=prediction_penalty
+        started=time.perf_counter()
+        deadline=None if schedule.max_seconds is None else started+schedule.max_seconds
+        calls=0
+        def supervision_identity():
+            digest=hashlib.sha256()
+            for scene in scenes:
+                digest.update(json.dumps([scene.group_id,scene.gene_ids,scene.native_ids]).encode())
+                for value in (scene.counts,scene.observed):
+                    digest.update(value.detach().cpu().contiguous().numpy().tobytes())
+            return digest.hexdigest()
+        supervision_stamp=supervision_identity()
+        from dataclasses import fields,is_dataclass
+        def evidence_versions(value):
+            if isinstance(value,Tensor): return (id(value),value._version,str(value.dtype),tuple(value.shape))
+            if is_dataclass(value): return tuple((f.name,evidence_versions(getattr(value,f.name))) for f in fields(value))
+            if isinstance(value,(tuple,list)): return tuple(evidence_versions(v) for v in value)
+            if isinstance(value,dict): return tuple((key,evidence_versions(v)) for key,v in sorted(value.items()))
+            return value
+        evidence_stamp=tuple(evidence_versions(scene.evidence) for scene in scenes)
+        def evaluate():
+            nonlocal calls
+            if deadline is not None and time.perf_counter()>=deadline:
+                raise TimeoutError('whole finite learner deadline')
+            if supervision_identity()!=supervision_stamp:
+                raise ValueError('fitting supervision changed within the fixed finite objective')
+            if tuple(evidence_versions(scene.evidence) for scene in scenes)!=evidence_stamp:
+                raise ValueError('fixed fitting H/design object or tensor version changed')
+            calls+=1
+            state,gradients=self.calibration_and_gradient(scenes,scaler,metric_mode=metric_mode,
+                ridge=ridge,sweeps=schedule.coordinate_sweeps,gene_chunk=schedule.profile_gene_chunk,
+                initial_coefficients=initial,max_statistic_values=schedule.max_statistic_values,
+                max_profile_tape_values=schedule.max_profile_tape_values)
+            if supervision_identity()!=supervision_stamp:
+                raise ValueError('fitting supervision changed during objective evaluation')
+            if tuple(evidence_versions(scene.evidence) for scene in scenes)!=evidence_stamp:
+                raise ValueError('fixed fitting H/design changed during objective evaluation')
+            if deadline is not None and time.perf_counter()>=deadline:
+                raise TimeoutError('completed evaluation exceeded original deadline; not accepted')
+            if not all(bool(torch.isfinite(g).all()) for g in gradients):
+                raise FloatingPointError('nonfinite complete finite-calibration gradient')
+            return state,gradients
+        accepted,gradients=evaluate() # failure here returns no invented fitted state
+        history=[dict(event='initial',objective=accepted.objective)]
+        parameters=list(self.parameters())
+        roles=self.parameter_multipliers()
+        if [role['name'] for role in roles]!=[name for name,_ in self.named_parameters()]:
+            raise ValueError('complete ordered disjoint parameter-role partition required')
+        status='FINITE_STEPS_COMPLETE'
+        attempted=0;committed=0
+        for step in range(schedule.outer_steps):
+            snapshot=copy.deepcopy(self.state_dict())
+            before=[p.detach().clone() for p in parameters]
+            succeeded=False
+            for trial in range(schedule.backtracks):
+                attempted+=1
+                rate=schedule.learning_rate*schedule.shrink**trial
+                self.load_state_dict(snapshot)
+                try:
+                    changed=apply_profile_direction(parameters,before,gradients,roles,rate)
+                    if not changed:
+                        history.append(dict(event='rounded_zero_direction',step=step,trial=trial));break
+                    proposed,new_gradients=evaluate()
+                except (TimeoutError,FloatingPointError) as error:
+                    history.append(dict(event=type(error).__name__,step=step,trial=trial,reason=str(error)))
+                    if isinstance(error,TimeoutError):
+                        status='TIMEOUT_LAST_ACCEPTED';break
+                    continue
+                except BaseException:
+                    self.load_state_dict(snapshot)
+                    raise
+                if proposed.objective<accepted.objective-schedule.min_decrease:
+                    history.append(dict(event='accepted',step=step,trial=trial,objective=proposed.objective,
+                                        previous_objective=accepted.objective))
+                    accepted,gradients=proposed,new_gradients
+                    committed+=1;succeeded=True;break
+                history.append(dict(event='rejected',step=step,trial=trial,objective=proposed.objective))
+            if not succeeded:
+                self.load_state_dict(snapshot)
+                if status!='TIMEOUT_LAST_ACCEPTED': status='STALLED_NOT_CONVERGENCE'
+                break
+        if parameter_identity(self)!=accepted.parameter_identity:
+            raise ValueError('terminal theta/coefficient/RMS transaction mismatch')
+        return accepted,dict(status=status,attempted=attempted,accepted=committed,
+            full_calibration_gradient_evaluations=calls,history=history,initialization=initial_receipt,
+            metric_mode=metric_mode,ridge=ridge,finite_sweeps=schedule.coordinate_sweeps,
+            supervision_identity=supervision_stamp,
+            elapsed_seconds=time.perf_counter()-started,scientific_efficacy='UNMEASURED',pilot_released=False)
 
     def predict(self, evidence, scaler, state: NativeAmplitudeState, *, native_ids=None,
                 gene_ids=None, requested_contract=None):

@@ -143,6 +143,28 @@ class AmplitudeCalibrationTests(unittest.TestCase):
                 metric_mode='prediction_energy',ridge=.2,sweeps=2,gene_chunk=1)
             self.assertEqual(len(gradient),len(list(operation.parameters())))
             self.assertTrue(all(bool(torch.isfinite(g).all()) for g in gradient))
+            if family==MODEL_FAMILY and rank==1:
+                import copy
+                from virtualst.native_image_learning.graph_response import GraphResponseModel
+                graph=GraphResponseModel(encoder=copy.deepcopy(base.encoder),n_genes=2,
+                    graph_recipe_id='fixed_invented_graph',hidden=4,message_rank=2,gene_width=2,
+                    receiver_chunk=1,gene_chunk=1,checkpoint_response=True).apply_precision_policy()
+                def graph_scene(d):
+                    response=graph.shapes(scenes[d].evidence,scaler).raw_response
+                    return native_statistics(response,response.new_ones(1),response.new_zeros(2),
+                        scenes[d].counts,scenes[d].observed,1/12)
+                graph_state,graph_gradients=replay_calibration(graph_scene,2,
+                    torch.full((2,2),.5,dtype=torch.float64),torch.ones((2,1),dtype=torch.float64),
+                    ridge=.1,sweeps=2,parameters=list(graph.parameters()))
+                self.assertTrue(all(bool(torch.isfinite(g).all()) for g in graph_gradients))
+                self.assertGreater(sum(float(g.abs().sum()) for g in graph_gradients),0)
+                response=graph.shapes(scenes[0].evidence,scaler)
+                torch.testing.assert_close(response.raw_response,response.probability*response.amplitude)
+                dense=GraphResponseModel(**dict(graph.config,receiver_chunk=3,gene_chunk=2,
+                    checkpoint_response=False)).apply_precision_policy()
+                dense.load_state_dict(graph.state_dict())
+                torch.testing.assert_close(response.raw_response,dense.shapes(scenes[0].evidence,scaler).raw_response,
+                    atol=1e-12,rtol=1e-12)
             full=operation.predict(scenes[0].evidence,scaler,state)
             subset=operation.predict(scenes[0].evidence,scaler,state,native_ids=('2','0'),gene_ids=('g2',))
             torch.testing.assert_close(subset,full[[2,0],1:2])
@@ -163,6 +185,76 @@ class AmplitudeCalibrationTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,'stale'):
                 operation.predict(scenes[0].evidence,scaler,state)
             buffer.copy_(before_buffer)
+            from virtualst.native_image_learning.profile_fit import ProfileSchedule
+            if family==MODEL_FAMILY and rank==1:
+                from unittest.mock import patch
+                from virtualst.native_image_learning.native_amplitude_operation import parameter_identity
+                original=operation.calibration_and_gradient
+                calls=[0]
+                def injected_trial_failure(*args,**kwargs):
+                    calls[0]+=1
+                    if calls[0]==2: raise ValueError('injected uncommitted trial error')
+                    return original(*args,**kwargs)
+                before=parameter_identity(operation)
+                with patch.object(operation,'calibration_and_gradient',side_effect=injected_trial_failure):
+                    with self.assertRaisesRegex(ValueError,'uncommitted trial'):
+                        operation.fit_finite(scenes,scaler,schedule=ProfileSchedule(
+                            outer_steps=1,coordinate_sweeps=2,backtracks=2,learning_rate=.001,profile_gene_chunk=1))
+                self.assertEqual(calls[0],2)
+                self.assertEqual(parameter_identity(operation),before)
+                with self.assertRaisesRegex(ValueError,'budget'):
+                    operation.fit_finite(scenes,scaler,schedule=ProfileSchedule(
+                        outer_steps=1,profile_gene_chunk=1,max_statistic_values=1))
+            fitted,receipt=operation.fit_finite(scenes,scaler,schedule=ProfileSchedule(
+                outer_steps=2,coordinate_sweeps=2,backtracks=3,learning_rate=.001,profile_gene_chunk=1))
+            self.assertGreater(receipt['accepted'],0)
+            accepted_losses=[entry['objective'] for entry in receipt['history'] if entry['event'] in ('initial','accepted')]
+            self.assertTrue(all(a>b for a,b in zip(accepted_losses,accepted_losses[1:])))
+            self.assertTrue(bool(torch.isfinite(operation.predict(scenes[0].evidence,scaler,fitted)).all()))
+            from virtualst.native_image_learning.native_amplitude_persistence import SavedAmplitudePredictor
+            import tempfile
+            from pathlib import Path
+            import subprocess,sys
+            with tempfile.TemporaryDirectory() as folder:
+                path=Path(folder)/'predictor.pt'
+                predictor=SavedAmplitudePredictor(operation,fitted,scaler,receipt)
+                predictor.save(path)
+                restored=SavedAmplitudePredictor.load(path)
+                if family==MODEL_FAMILY and rank==1:
+                    payload=torch.load(path,weights_only=True)
+                    payload['numeric_state']['']['_prediction_only']=False
+                    altered=Path(folder)/'bad_guard.pt'
+                    torch.save(payload,altered)
+                    with self.assertRaisesRegex(ValueError,'whitelist'):
+                        SavedAmplitudePredictor.load(altered)
+                    payload=torch.load(path,weights_only=True)
+                    payload['calibration']['bypass']=~payload['calibration']['bypass']
+                    torch.save(payload,Path(folder)/'bad_bypass.pt')
+                    with self.assertRaisesRegex(ValueError,'bypass'):
+                        SavedAmplitudePredictor.load(Path(folder)/'bad_bypass.pt')
+                with self.assertRaisesRegex(ValueError,'saved-only'):
+                    restored.operation.fit_finite(scenes,scaler,schedule=ProfileSchedule(outer_steps=1))
+                novel=replace(scenes[0].evidence,values=scenes[0].evidence.values+.07,
+                    identity=replace(scenes[0].evidence.identity,scene_id='novel_without_RNA'))
+                expected=predictor.predict(novel)
+                torch.testing.assert_close(restored.predict(novel),expected)
+                with self.assertRaises(FileExistsError): predictor.save(path)
+                if family==MODEL_FAMILY and rank==1:
+                    torch.save(novel,Path(folder)/'query.pt')
+                    code="""import sys,torch
+from pathlib import Path
+from virtualst.native_image_learning.native_amplitude_persistence import SavedAmplitudePredictor
+from virtualst.native_image_learning.evidence import SceneEvidence,SceneGeometry,EvidenceIdentity,EvidenceLimits
+torch.set_num_threads(2)
+folder=Path(sys.argv[1])
+with torch.serialization.safe_globals([SceneEvidence,SceneGeometry,EvidenceIdentity,EvidenceLimits]):
+    evidence=torch.load(folder/'query.pt',weights_only=True)
+loaded=SavedAmplitudePredictor.load(folder/'predictor.pt')
+torch.save(loaded.predict(evidence),folder/'prediction.pt')
+"""
+                    completed=subprocess.run([sys.executable,'-c',code,folder],capture_output=True,text=True)
+                    self.assertEqual(completed.returncode,0,completed.stderr)
+                    torch.testing.assert_close(torch.load(Path(folder)/'prediction.pt',weights_only=True),expected)
             with torch.no_grad(): next(operation.amplitude.parameters()).add_(.01)
             with self.assertRaisesRegex(ValueError,'stale'):
                 operation.predict(scenes[0].evidence,scaler,state)

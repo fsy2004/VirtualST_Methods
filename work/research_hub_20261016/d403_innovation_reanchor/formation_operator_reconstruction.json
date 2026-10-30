@@ -1,0 +1,34 @@
+{
+  "schema": "formation.operator.v1",
+  "status": "OPEN_CONSTRUCTION",
+  "operation": "graph_supported_gene_receiver_conditioned_nonlinear_message_integral",
+  "replacement": "pooled_exposure_then_response",
+  "query": [
+    "H",
+    "full_native_U",
+    "coordinates",
+    "gene_panel"
+  ],
+  "mean": "c_g * sum_j softmax_j(a_ijg) * softplus(eta_ig+t_g*q_ig^T*(v_j-mean_U(v)))",
+  "calibration": "basis1 finite_J differentiated nonnegative native risk",
+  "consumer": "sibling ShapeOutput producer preserving raw amplitude",
+  "strongest_generic": "algebraically identical gene-query nonlinear-value cross-attention",
+  "cost": "exact O(E*G*d), fixed canonical graph plus declared self edges, block replay",
+  "helpful_example": "equal first and second moments; neighborhoods (-1,-1,1,1) and (-sqrt2,0,0,sqrt2)",
+  "harmful_example": "truth responds only to sender mean",
+  "repair": "t_g=0 nests pooled response",
+  "unresolved": [
+    "existing encoder second moments may absorb counterexample",
+    "few-group learnability",
+    "unknown spatial capture",
+    "exact pairwise work feasibility"
+  ],
+  "source": {
+    "url": "https://arxiv.org/html/1901.05761",
+    "depth": "Methods2.1-2.2 lines54-82"
+  },
+  "scientific_execution": false,
+  "pilot_release": false,
+  "backward": "dr=delta*w; da=delta*w*(r-f); preserve mean, summary, encoder and finite calibration derivatives",
+  "support": "exact fixed canonical graph; no topk or sampling"
+}

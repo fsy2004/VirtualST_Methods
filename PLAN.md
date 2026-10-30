@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version20.1 / D403 V037 construction reconciliation. One repository, one active plan and one owner.
+Version20.2 / D403 V037 finite-learning integration. One repository, one active plan and one owner.
 Sol/high organizes/implements/verifies; Astra/low owns deep scientific innovation.
 Actual routing is knowledge/model_policy.json; requested settings are not hidden-runtime evidence.
 
@@ -39,7 +39,12 @@ blind derivatives and owner repair are in d403_innovation_reanchor/. Global RMS/
 finite-CD replay and actual contextual/generic consumers are now source-integrated
 at invented-descriptor scope. Physical coefficient prior stays valid; full native
 prediction-energy prior is a distinct constructed alternative, not a required fix.
-Near-collapse query amplification, outer learning and saved reload remain OPEN.
+Positive physical coefficient ridge and bounded amplitude analytically prevent
+inverse-column-scale divergence at accepted finite objective. Finite outer
+transactions and distinct saved-only reload now pass invented descriptor/new-H/
+fresh-process checks. Actual original14 integration and scientific use remain OPEN.
+Exact bounded graph nonlinear-response source is an alternative raw-design producer;
+its finite-core gradients are connected, full outer/saved predictor still OPEN.
 
 PROD enabler: native candidate AND same-calibration generic require actual original14
 ancestry, encoder32/context64, complete finite-J gradients/.01taildirection,
@@ -94,11 +99,12 @@ interrupted nextfit, all source/releases and supervisor evidence. No Htruth read
    candidate/pilot. Record the next minimal REAL contrast with named data/controls,
    endpoint/roles/budget/initializers/source and failure interpretation; then execute
    under existing LOCAL authority without a new ordinary approval stage.
-6. V037 next: resolve response-before-aggregation's existing second-moment path
-   and representation equivalence, refine exact feasible operator, and resolve
-   A-CAL collapse/reference-prior learning. Complete outer finite transactions and
-   saved-only reload of the selected operation. New 7-check mathematical/descriptor
-   evidence is narrow; original14 bridge and scientific benefit remain untested.
+6. V037 next: integrate exact graph-supported bounded response as an alternative
+   raw-design learner/query producer; preserve generic nonlinear message equivalence
+   and finite representation limits. Complete its outer/saved state seam and the
+   new learners' original14 route. A-CAL physical-prior stability/finite learning/
+   reload are constructed at invented scope; do not reopen these resolved joints
+   as generic audits or turn their completion into real validation preparation.
 
 ## Resource, continuity and original evidence
 

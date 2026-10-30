@@ -6,17 +6,20 @@ work/research_hub_20261016/hub037_acceptance.json. No new compaction event.
 
 Both outcomes remain UNPROVEN: a useful molecular/tissue/observation-grounded
 H-only native-ST algorithm, and >=20% real grouped native-count MSE improvement
-against the strongest distinct matched-information control. PLAN20.1 governs.
+against the strongest distinct matched-information control. PLAN20.2 governs.
 
 V037 substantive change: P0 count-law/formation experts substantially duplicate
 known/source operations; conditional learning is now an OPTION, not broad innovation.
-New response-before-aggregation construction is OPEN pending existing-moment-path
-equivalence and exact cost. A-CAL global RMS/finite-CD/statistic-adjoint replay
-now connects actual contextual AND generic source consumers.7 targeted invented
-math/descriptor checks pass; independent source-review repairs integrated.
-Physical coefficient prior stays valid; full prediction-energy prior is a distinct
-alternative. Near-collapse query amplification, outer optimizer, saved reload and
-actual-original14 bridge remain OPEN. No production CLI/pilot route changed.
+Exact graph-supported response-before-aggregation source now retains full original
+H context and bounded eta/query/value maps. It connects raw f to finite calibration
+without deleting amplitude; generic nonlinear message model remains equivalent.
+A-CAL now has physical-prior stability bound, fitting-mean c0, finite full-objective
+transactions/rollback and distinct saved-only H query reload.7 targeted checks include
+actual contextual/generic descriptors, graph-core gradients/block invariance and
+new-H fresh-process reload. Independent source repairs integrated. No real data.
+Next OPEN: graph alternative's complete outer/saved predictor, new learner actual
+original14 route, substantive useful mechanism and actual scientific gain.
+No production CLI/pilot route changed; full-energy prior remains only alternative.
 Exact evidence/next joints: d403_innovation_reanchor/integration_v037.md and
 computational_joint_v037.json. Later D403 paragraphs retain pre-transfer context.
 

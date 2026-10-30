@@ -15,7 +15,7 @@
   "limits": "LOCAL only serverOFFLINE; existing data/feature/mask/source/pretraining/capture unknowns preserved; no material resources or new raw labels",
   "parked_dirty": "7/7 byte pins unchanged and excluded",
   "continuity": "root37/app27 unchanged, nextreview40/30, no observed new compaction",
-  "private_sync": "New checkpoint local; prior push failures, last parent-proven remote cc78ca7; bounded retry later",
+  "private_sync": "Scientific checkpoint1b7d14b PRIVATE verified by full remoteSHA; separate later status notes",
   "pins": [
     {
       "path": "AGENTS.md",
@@ -29,13 +29,13 @@
     },
     {
       "path": "STATE.md",
-      "bytes": 12135,
-      "sha256": "5e10e17463c4de5084e96861a1b41aaf894b0b560729f0e1bb967c80843ca91e"
+      "bytes": 12170,
+      "sha256": "044a6f96b156294e0c5370979968ef332a69fb395d241b82295790246764e432"
     },
     {
       "path": "HANDOFF_N3.md",
-      "bytes": 15253,
-      "sha256": "b3d739341c6440871873a4018ba2ba106d2556a851c3f8d87792880a7a081b23"
+      "bytes": 15288,
+      "sha256": "ae4bda593598ca2f92ee184259bb1595be3c0a1378c3784bf760f6411fc6afd5"
     },
     {
       "path": "DECISIONS.md",
@@ -44,8 +44,8 @@
     },
     {
       "path": "knowledge/project.json",
-      "bytes": 12598,
-      "sha256": "c330f9ab190cb438e28e6cf0d4c578749c673487e63b099b5f2c25da803a2811"
+      "bytes": 12583,
+      "sha256": "b870912fc310723cce22c10a238ed1d67c89e6864cc68988a4f80e1f7f4d561f"
     },
     {
       "path": "knowledge/decision_index.jsonl",
@@ -112,5 +112,6 @@
       "bytes": 18573,
       "sha256": "00aa7ce5c8a10121f2e69b450ce4447d9513ea404d8bfe1c49e0f218c42fd55e"
     }
-  ]
+  ],
+  "verified_scientific_commit": "1b7d14b76e77e0120dc61dac0fe4bd472926dcde"
 }

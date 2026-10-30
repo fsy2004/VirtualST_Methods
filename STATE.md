@@ -12,7 +12,7 @@ controls; sustain full mechanisms, not another local head/estimator queue.
 No scientific program, new raw labels/resources, old44fit/S0 or server opened.
 Sole owner V038; root37/app27 and nextreview40/30 unchanged; scoped writers stopped.
 Current index work/research_hub_20261016/d405_scientific_integration.md.
-Private sync pending network; last parent-proven remote cc78ca7.
+Scientific checkpoint1b7d14b verified on PRIVATE remote; later status notes local until their sync.
 
 FINAL TRANSFER: V038 01a18d4e-65ba-7f81-b3ad-e31230d300d2 is sole owner ON actual-ID FINAL_ACK dispatch. V037 01a18825-2c92-7441-86fe-a9016b6d6e27 then permanent ALLSTOP. Child and root independently matched30 critical+7 parked pins; root37/app27; next40/30. New checkpoint LOCAL e0eb984; private sync failed network, prior remote cc78ca7. PLAN21.3 and full goals persist.
 

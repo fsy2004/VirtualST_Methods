@@ -9,8 +9,24 @@
   "scene_score": "unary/m + lambda Q/m^2 + eta(1-m)",
   "all_rejected_behavior": "output fitted H-only fallback for every native row",
   "training": "donor-excluded episodes; bounded finite unrolled updates; finite fitting-only threshold candidates; deterministic ties",
-  "repaired_counterexamples": ["forced composition under balanced columns", "missing RNA misread as zero", "reference-size entropy bias", "tiny-match score collapse", "duplicate-column penalty scaling", "wrong balanced gradient under null"],
-  "open_joints": ["finite initialization and local minima", "compatible scene scoring under capture heterogeneity", "null preference rejects useful scenes", "strong contextual attention equivalence and usefulness"],
+  "repaired_counterexamples": [
+    "forced composition under balanced columns",
+    "missing RNA misread as zero",
+    "reference-size entropy bias",
+    "tiny-match score collapse",
+    "duplicate-column penalty scaling",
+    "wrong balanced gradient under null"
+  ],
+  "open_joints": [
+    "finite initialization and local minima",
+    "compatible scene scoring under capture heterogeneity",
+    "null preference rejects useful scenes",
+    "strong contextual attention equivalence and usefulness"
+  ],
   "scientific_execution": false,
-  "mainline_selected": false
+  "mainline_selected": false,
+  "preferred_output": "l + gamma_group*(j-l), same bank, exact profiled bounded scalar gamma",
+  "gamma_profile": "clip(sum W delta(Y-l)/(sum W delta^2+lambda_group),0,1); lambda_group>0 in count^2 units",
+  "finite_learning": "B bounded theta updates through finite inference; exact gamma profile each iteration; earliest best fitting objective; save theta and reprofiled gamma",
+  "claim_boundary": "fixed-theta fitting risk no worse than own local branch; no held-group guarantee, real gain or covariance preservation"
 }

@@ -441,5 +441,21 @@
       "scope": "d404_molecular_inverse.md/json",
       "status": "SUSTAINED_JOINT_INVERSE_CONSTRUCTION"
     }
+  ],
+  "d404_mathematical_checks": [
+    {
+      "id": "/root/d404_scene_math_core",
+      "requested_model": "gpt-6.1-sol",
+      "effort": "high",
+      "status": "COMPLETE_SMALL_NAMED_MATH_ONLY",
+      "scope": "d404_math_scene.py/result.json/md"
+    },
+    {
+      "id": "/root/d404_inverse_math_core",
+      "requested_model": "gpt-6.1-sol",
+      "effort": "high",
+      "status": "COMPLETE_SMALL_NAMED_MATH_ONLY",
+      "scope": "d404_math_inverse.py/result.json/md"
+    }
   ]
 }

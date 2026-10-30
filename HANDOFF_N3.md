@@ -2,18 +2,24 @@
 
 D404 latest human correction supersedes the next-task queue below: continued
 anchoring to the inherited encoder/response/calibration route has NOT fulfilled
-the broad innovation request. PLAN21.0 reopens complete scientific formulations
+the broad innovation request. PLAN21.2 reopens complete scientific formulations
 from tissue/molecular/observation foundations and original Methods. Engineering
 wrap-up/resource/validation preparation stopped; dirty work preserved. Both full
 goals remain active/unproven, no pilot or old queue restart, no new compaction.
 
-Current D404 science: PLAN21.1 and d404_scientific_integration.md. Two alternative
+Current D404 science: PLAN21.2, d404_scientific_integration.md and
+d404_learning_operation.md. Two alternative
 whole operations (not stacked) are being constructed: count-bearing molecular
 scene correspondence, and shared/private joint molecular-image inverse inference.
 Independent exact repairs now include partial matching/null gradients/Pearson
 column invariance and Gaussian posterior/count means replacing naive importance
 sampling. Continue correspondence learning/scoring and correlated-image evidence
-modelling. No source or real validation is released by these specifications.
+modelling. New restricted math cores d404_math_scene.py/d404_math_inverse.py now
+check finite derivatives, independent Gaussian oracles and count moments on tiny
+synthetic inputs. Results/failed-check repairs: d404_learning_math_integration.json.
+This is not real fitting, production or scientific benefit. Next: nontrivial finite
+learning and honest failure cases of the NEW operators. Parked engineering,
+resource qualification and real validation remain stopped.
 
 Actual-ID FINAL_ACK accepted; V037 01a18825-2c92-7441-86fe-a9016b6d6e27 is sole
 owner, V036 permanent ALLSTOP.7 final canonical pins matched; full active goal

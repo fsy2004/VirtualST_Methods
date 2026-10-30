@@ -3,7 +3,7 @@
 LATEST DIRECT HUMAN D404: "你还是沿着之前的思路在走，我前面要求的你有都做到吗，思路有打开吗".
 Not all requirements are complete. Recent work remained anchored to the inherited
 encoder/response/calibration spine; local graph/teacher/RMS changes are not a
-completed broad scientific reconstruction. PLAN21.1 takes priority over the next
+completed broad scientific reconstruction. PLAN21.2 takes priority over the next
 tasks below. Stop engineering wrap-up and resource/validation preparation now.
 Reopen complete scientific objects/learning/query alternatives from H&E/tissue/
 molecular/measurement foundations, with original Methods and independent repair.
@@ -20,7 +20,17 @@ Gaussian H conditioning and analytic count means instead of collapsed importance
 sampling/MAP. No source/empirical run, no useful gain or maturity claimed.
 Next: continue whole-operation learning/inference repairs and correlated-H
 observation modelling, not old engineering/input/runtime preparation.
-Current plan21.1; exact derivations in work/research_hub_20261016/d404_scientific_integration.md.
+Current plan21.2; exact derivations in work/research_hub_20261016/d404_scientific_integration.md.
+Learning closure now explicit in d404_learning_operation.md: native observed-count
+noise changes correspondence risk; preferred bounded contrast has exact profiling.
+The inverse Gaussian variational expectation is analytic, with all prior mean/
+covariance gradients and a finite deterministic theta/phi schedule. No biological
+gene-network identity or real gain claimed. Two NEW restricted mathematical cores
+now execute on tiny synthetic tensors: scene finite-map/profiled-risk derivatives
+match central differences; inverse posterior/evidence/count moments/KL match
+independent oracles. Results/repairs: d404_learning_math_integration.json.
+No real fit/production/scientific benefit. Next: nontrivial finite learning and
+honest failure cases of NEW operators, not old engineering/resource/real validation.
 
 V037 has accepted actual-ID FINAL_ACK; V036 is permanent ALLSTOP. Final7 canonical
 pins MATCH, active goal explicitly carries both complete outcomes. Acceptance:

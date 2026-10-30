@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version21.1 / D404 scientific objects and constructive repair. One repository, one active plan and one owner.
+Version21.2 / D404 complete learning operations. One repository, one active plan and one owner.
 Sol/high organizes/implements/verifies; Astra/low owns deep scientific innovation.
 Actual routing is knowledge/model_policy.json; requested settings are not hidden-runtime evidence.
 
@@ -56,10 +56,21 @@ ACTIVE D404 alternatives (not a stack):
   correlated image evidence and likelihood misspecification remain active joints.
 
 Root scientific integration: work/research_hub_20261016/d404_scientific_integration.md.
+Preferred learning closure: work/research_hub_20261016/d404_learning_operation.md.
+Scene transfer now learns count-noise-aware contrast through an exact bounded
+profiled coefficient and finite correspondence gradients. Geometric correctness
+alone can copy reference shot noise and lose native MSE. Joint inverse now uses
+analytic Gaussian count moments/KL and fixed finite deterministic theta/phi updates;
+an exact variational objective is not exact marginal likelihood. Gene-indexed
+precision remains an optional estimation prior, not automatic mean expressivity.
 Original FGW/Pamona/MVAE Methods are learning foundations, not novelty claims or
 evidence of usefulness. Same-feature conditional/local/registration/factor models
 remain strong comparisons; function-class containment alone is not a novelty veto.
 No engineering or real validation is released by these specifications.
+The next necessary mathematical construction may use a small executable form of
+these NEW operators solely to check the named finite gradients/projections/moments.
+It must not resume the parked encoder/CD engineering queue, qualify real resources,
+prepare a pilot, or substitute invented arithmetic for useful scientific evidence.
 
 Retained D403 branches below are history/comparisons, not the active default:
 

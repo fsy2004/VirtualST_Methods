@@ -20,5 +20,11 @@
   "remaining_joint": "covariance identifiability, actual geometry availability, finite resource fit, empirical gain",
   "efficacy": "UNPROVEN",
   "closest_source_depth": "STFlow finalPDF Methods3.1-3.3 Algorithms1-2 evaluation AppendixA; STPath original fulltextXML Methodology/pretraining/masking/prompt distinction; no code audit",
-  "preferred_solve": "bounded exact nr latent Cholesky for separable K tensor Sigma; verified lowrank precision downdates; fullK retained"
+  "preferred_solve": "bounded exact nr latent Cholesky for separable K tensor Sigma; verified lowrank precision downdates; fullK retained",
+  "learning": "deterministic case-equal analytic conditionalELBO + eta normalized imageEvidence - gamma nativeMSE; free per-case diagonal-plus-lowrank Gaussian q; fixed finite simultaneous fullbatch Adam",
+  "mean_gauge": "nativeMSE cannot identify private logvariance/intercept; count factorial moments may constrain under assumptions; no biological identity claim",
+  "count_moment_source": "Chiquet Mariadassou Robin ICML2019 Sections2.1,3.1-3.2 equations1-6; no code audit; clipped moments owner algebra",
+  "molecular_alternative": "gene-indexed PLN precision with lowrank noisy H observation, analytic H-only moments; retained nondefault due finite-group precision-estimation risk; association not regulatory network",
+  "image_evidence": "normalized Gaussian logpX via logdetR+logdetKz+logdetQ and Woodbury quadratic; exact bounded latent solves, full theta paths",
+  "gene_precision_mean_limit": "full joint covariance does not enlarge primary mean beyond matched Bcross,Kproj,diagSigma conditional factor; only constrained finite estimation advantage remains hypothetical"
 }

@@ -8,7 +8,7 @@
     "title": "VirtualST 项目中枢 V038：重构完整学习机制与迁移假设",
     "canonical_ownership": "SOLE_OWNER_V038_ON_ACTUAL_ID_FINAL_ACK",
     "latest_decision": "D404",
-    "status": "READY_VERIFIED_FINAL_ACK_PREPARED",
+    "status": "FINAL_ACK_ACCEPTED_FINAL7_MATCH_SCIENTIFIC_CONSTRUCTION_ACTIVE",
     "continuation_receipt": "manifests/continuation_20261030_hub_v037.json",
     "predecessor_thread_id": "01a18825-2c92-7441-86fe-a9016b6d6e27",
     "predecessor_canonical_writes": "PERMANENT_ALLSTOP_AFTER_FINAL_ACK_DISPATCH"
@@ -373,7 +373,7 @@
     "host": "local",
     "requested_model": "gpt-6.1-sol",
     "effort": "high",
-    "status": "READY_VERIFIED_FINAL_ACK_PREPARED"
+    "status": "TRANSFER_COMPLETE_V038_SOLE_OWNER"
   },
   "predecessor_v035": {
     "thread_id": "01a1768c-c596-7430-bd7a-51d543082be3",
@@ -438,6 +438,20 @@
       "effort": "low",
       "scope": "d404_molecular_inverse.md/json",
       "status": "STOPPED_FOR_ACTUAL_V037_COMPACTION"
+    },
+    {
+      "id": "/root/whole_reconstruction",
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "scope": "d404_whole_reconstruction_v038.md/json only",
+      "status": "SCOPED_WRITER_STOPPED_COMPLETE_OPERATION_OPEN_SCIENTIFIC_GAIN"
+    },
+    {
+      "id": "/root/transport_reconstruction",
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "scope": "d404_transport_reconstruction_v038.md/json only",
+      "status": "SCOPED_WRITER_STOPPED_COMPLETE_OPERATION_OPEN_SCIENTIFIC_GAIN"
     }
   ],
   "d404_mathematical_checks": [
@@ -460,5 +474,16 @@
     "thread_id": "01a18825-2c92-7441-86fe-a9016b6d6e27",
     "status": "PERMANENT_ALLSTOP_ON_FINAL_ACK_DISPATCH",
     "checkpoint_commit": "e0eb984"
+  },
+  "v038_independent_review": {
+    "owner": "/root/risk_oracle_review",
+    "status": "STOPPED_NAMED_RISK_TRANSPORT_MOMENT_TREE_REVIEWS_COMPLETE",
+    "records": [
+      "d404_native_risk_review_v038.json",
+      "d404_transport_independent_review_v038.md",
+      "d404_moment_budget_independent_review_v038.md",
+      "d404_tree_field_independent_review_v038.md"
+    ],
+    "scope": "mathematical construction and known counterexamples, no efficacy"
   }
 }

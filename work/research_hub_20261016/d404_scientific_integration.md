@@ -1,5 +1,66 @@
 # D404 scientific integration: changed objects and actual repairs
 
+## V038 current construction frontier (supersedes the next-task queue below)
+
+Both full goals remain ACTIVE/UNPROVEN. V038 accepted actual-ID FINAL_ACK and
+verified final7 canonical pins; V037 is permanent ALLSTOP. PLAN21.3 remains the
+single plan. Existing scene/inverse are replaceable alternatives/comparisons,
+not the framework into which all further work must fit.
+
+Two complete NEW learning/query constructions are now under independent challenge:
+
+- d404_whole_reconstruction_v038.md/json: native mean learning with an
+  observation-second-moment budget. Factorial correction changes the FIRST mean
+  fit, not only second-moment query labels. The selected operation is a finite
+  convex interior objective with a spectral slack and nonnegative H-prototype
+  coefficients, not RNA PCA, an inverse-covariance metric or radial amplitude
+  shrink. Source/mean/covariance variants and their counterexamples remain history.
+  Conditional count covariance diag(Lambda), common population measure, finite
+  moment precision and useful benefit beyond RRR/raw/generic-budget controls are
+  substantive open scientific assumptions. Positive barriers bias boundary truths.
+- d404_transport_reconstruction_v038.md/json: a normalized hierarchical
+  stationary reversible correlated-field law, with tissue-state tree transitions, conditional
+  autoregressive H observations and exact finite sum-product queried through
+  H only. Native risk trains the complete posterior-mean operation. It replaces
+  finite plug-in composition, whose calibrated coefficients change with field
+  size even under correct emissions. Conditional independent hierarchy is a
+  removal/comparison; identical fitted model/query parameters are an equivalence
+  control, never a distinct competitor. The declared tree/field prior is a model,
+  not demonstrated capture geometry, biological states or real posterior truth.
+  Shared residual V and Q(d)=(1-r(d)^2)V repair arbitrary computational-root
+  dependence. An exact repeated-descriptor odds9->81 counterexample retracts
+  the broad de-duplication claim; conditional innovations do not identify aliases.
+
+Independent exact counterexamples caused real operation changes, not just added
+warnings. Reviews: d404_transport_independent_review_v038.md and
+d404_moment_budget_independent_review_v038.md; correlated-field review is tracked
+in d404_tree_field_independent_review_v038.md and integrated. Closest established foundations remain eligible improvements, while
+ordinary mixture adjustment, direct full-field regression, low-rank estimators,
+old count_operator and generic observation-budget controls remain strong rivals.
+No strongest real-reference ranking has been established here.
+
+Root no-refit diagnostic d404_native_risk_diagnostic_v038.md/json adds the
+common mixed-count irreducible risk to stored excess errors from the frozen
+inverse construction: shared-signal gain becomes4.39693% expected count risk,
+not a20% observed/real result. d404_native_risk_review_v038.json independently
+checks this limited mathematical accounting. Original inverse input/terminal
+arrays were not serialized; seed reconstruction is not their byte verification.
+
+Next scientific consumer: moment estimation precision/bias and observable count
+channel under group dependence; tree-family statistical estimation and support/
+prior misspecification against equally informed strong direct and same-family
+likelihood estimators. The scalar independent-Poisson contrast variance2mu^2 is
+exact in its named law; sample-size opportunity comparisons are scaling heuristics,
+not a theorem for dependent native tissue or a gain claim.
+
+No new scientific fitting, real data, source release or resource/pilot preparation.
+The only new execution is the named posthoc synthetic-law risk accounting and its
+independent numerical oracle. Continue statistical gain/observation assumptions
+and complete constructive challenges. Do not make a short specification or these
+checks trigger a real run, or force the two new alternatives into a stack.
+
+## Preserved earlier D404 integration
+
 Status OPEN_CONSTRUCTION. Engineering, resource qualification and real validation
 remain stopped under the latest direct human correction. No data or scientific
 program was run. These are competing scientific operations, not modules to stack

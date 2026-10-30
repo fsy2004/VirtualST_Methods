@@ -1,0 +1,23 @@
+{
+  "status": "OPEN_CONSTRUCTION_FINITE_OPERATION_CLOSED",
+  "selected_operation": "nonnegative_H_prototype_native_mean_factorial_moment_slack_barrier",
+  "objective": "native_MSE_plus_ridge_minus_tau_logdet(M-BprimeQB)_plus_box_barriers",
+  "finite_solver": "fixed_T_exact_gradient_finite_SPD_box_Armijo_backtracking",
+  "radial_variant": "superseded_as_main_solver; amplitude_damage_counterexample_preserved",
+  "same_measure": "M_and_Q_same_groups_sites_panel_weights",
+  "saved_query": "positive_partition_basis_times_B",
+  "scientific_increment": "shot_noise_corrected_moment_slack_regularization_of_first_mean",
+  "bias": "positive_barrier_penalizes_even_population_compatible_boundary_mean",
+  "strong_controls": [
+    "same_barrier_raw_moment",
+    "same_barrier_generic_shrinkage_moment",
+    "adequately_fitted_unconstrained_nonlinear_and_reduced_rank"
+  ],
+  "real_runs": false,
+  "synthetic_runs": false,
+  "goals": "UNPROVEN",
+  "remaining": "count_premise_moment_estimation_statistical_gain_and_real_evidence",
+  "statistical_derivation": "exact corrected contrast variance 2mu^2 in stated iid Poisson analytic law; single-slope m>>n^2 and high-dimensional opportunity are scaling heuristics under named independent design, not general theorems; adaptive ridge remains strong",
+  "slack_selection": "fitting_only_group_directional_moment_SE_scales_plus_no_budget; not_confidence_bound",
+  "independent_review": "d404_moment_budget_independent_review_v038.md; same-measure, finite-underestimation and barrier-bias limits retained"
+}

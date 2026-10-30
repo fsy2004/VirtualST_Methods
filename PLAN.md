@@ -154,6 +154,30 @@ mechanism that resolves useful joint learning and nuisance/transport estimation;
 retain losing cases and same-information competitors. Do not merely rerun these
 viewed seeds until a win, resume old engineering, or prepare real validation.
 
+V038 keeps a separate whole-problem reconstruction that may replace BOTH D404
+alternatives. New owners must confront old formation/graph/memory equivalences,
+derive complete lawful learning/query operations, and return constructive repairs
+under explicit estimable assumptions. They are not assigned just gamma/nuisance
+patches. Root native-risk diagnostic (no refit) adds the common mixed-count floor:
+shared-signal inverse/factor excess .332855/.474152 translates to only4.39693%
+expected native-risk gain on frozen synthetic H. It is not observed count MSE or
+real evidence. Original inverse terminal states/inputs were not serialized;
+source/seed reconstruction is distinct from stored-array/predictor verification.
+Record: work/research_hub_20261016/d404_native_risk_diagnostic_v038.md/json.
+
+V038 completed two different finite learning/query specifications and actual
+independent constructive repairs (not source implementations or a selected stack):
+factorial-second-moment slack regularization of the FIRST native mean; and a
+stationary reversible switching-tree observation law with finite composition
+posterior, exact tree marginals and endpoint-oriented learning. Preserve finite
+plug-in coefficient transport, arbitrary-root and duplicate-evidence failures.
+Their current operations/controls are in d404_{whole,transport}_reconstruction_v038
+and named independent reviews. NEXT: resolve the useful statistical change:
+moment-budget precision/bias against strongest direct and generic estimators;
+and state/observation/prior estimation under real support dependence for the tree
+family. Count-channel/mask/source assumptions remain unverified. No implementation
+or real validation follows merely from these complete algebraic specifications.
+
 1. Recent50 inventory: all42 VirtualST original sessions located/indexed, keyraw
    human corrections and outcomes distilled at explicit depth;8 unrelated chats
    redacted index-only. No claim of full fresh tool-body reading in42logs.

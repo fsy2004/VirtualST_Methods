@@ -32,7 +32,7 @@ def source_pins():
 
 
 def validate_state(operation,state,scaler):
-    if state.execution_source_pins!=operation.execution_source_pins or state.execution_source_pins!=source_pins():
+    if state.execution_source_pins!=operation.execution_source_pins or state.execution_source_pins!=operation._operation_source_pins():
         raise ValueError('execution source changed since the actual calibration')
     if parameter_identity(operation)!=state.parameter_identity or scaler_identity(scaler)!=state.scaler_identity:
         raise ValueError('saved terminal model/scaler/calibration state mismatch')
@@ -63,6 +63,9 @@ def validate_state(operation,state,scaler):
 
 class SavedAmplitudePredictor:
     def __init__(self,operation,state,scaler,receipt):
+        from .native_contextual import NativeContextModel
+        if not isinstance(operation,NativeAmplitudeOperation) or not isinstance(operation.base,NativeContextModel) or not isinstance(getattr(operation,'amplitude',None),SharedLogAmplitude):
+            raise ValueError('distinct A-CAL operation required for this saved predictor schema')
         validate_state(operation,state,scaler)
         self.operation,self.state,self.scaler=operation,state,scaler
         self.receipt=copy.deepcopy(receipt)
@@ -74,7 +77,7 @@ class SavedAmplitudePredictor:
 
     def save(self,path):
         validate_state(self.operation,self.state,self.scaler)
-        if self.source_pins!=source_pins():
+        if self.source_pins!=self.operation._operation_source_pins():
             raise ValueError('source changed after this prediction state was bound')
         path=Path(path)
         path.parent.mkdir(parents=True,exist_ok=True)

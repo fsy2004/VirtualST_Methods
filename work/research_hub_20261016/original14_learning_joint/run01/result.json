@@ -1,0 +1,227 @@
+{
+  "status": "PASS_SCOPED_ORIGINAL14_LEARNING_RELOAD",
+  "cases": [
+    {
+      "family": "native_contextual_calibrated_v1",
+      "status": "PASS_ORIGINAL14_INVENTED_ONLY",
+      "receipt": {
+        "status": "FINITE_STEPS_COMPLETE",
+        "attempted": 1,
+        "accepted": 1,
+        "full_calibration_gradient_evaluations": 2,
+        "history": [
+          {
+            "event": "initial",
+            "objective": 0.46856644084675325
+          },
+          {
+            "event": "accepted",
+            "step": 0,
+            "trial": 0,
+            "objective": 0.46856638773625897,
+            "previous_objective": 0.46856644084675325
+          }
+        ],
+        "initialization": {
+          "definition": "group_weighted_observed_native_count_mean",
+          "count_unit": "count_per_native_reference",
+          "raw_mean": [
+            3.0,
+            2.5,
+            2.0
+          ],
+          "initialized_mean": [
+            3.0,
+            2.5,
+            2.0
+          ],
+          "positive_floor": 1e-06,
+          "floored_gene_indices": []
+        },
+        "metric_mode": "coefficient",
+        "ridge": 0.005,
+        "finite_sweeps": 2,
+        "supervision_identity": "fe79b6038de34a5705300d7af14f55f81c91459a568f54f1dcea54ae2a9ece64",
+        "elapsed_seconds": 5.269210599999951,
+        "scientific_efficacy": "UNMEASURED",
+        "pilot_released": false
+      },
+      "encoder_precision": "float32",
+      "response_precision": "float64",
+      "tail_direction": 0.01,
+      "query_inputs": "INVENTED_H_ONLY_NO_RNA",
+      "reload": "PASS_NEW_H",
+      "source_pins": {
+        "native_image_learning/profile_fit.py": {
+          "bytes": 38797,
+          "sha256": "95fa8752b07eff860eb67dadf1af3c34e200767e690b9ad80ed88883bd993cae"
+        },
+        "native_image_learning/total_shape.py": {
+          "bytes": 16746,
+          "sha256": "c8fe93621c6c063bfe0d4a26893b80058e7e397b08f8593d9b2eb16ffdd2ae3c"
+        },
+        "native_image_learning/encoder.py": {
+          "bytes": 42119,
+          "sha256": "16e78ee7ddbc996ec8c0e580ae993b97ccd7e6bbc506b5481f9804905d4b5d09"
+        },
+        "native_image_learning/evidence.py": {
+          "bytes": 37171,
+          "sha256": "18add4d38345ee2c2587879374426c1e50f055f1dc6b77e6a4104e1b8363395e"
+        },
+        "native_image_learning/observation.py": {
+          "bytes": 1841,
+          "sha256": "520a4a898f94d85f276d716f7ff6c5fdcf6e5b0f6ae0be64c177b22259669145"
+        },
+        "native_image_learning/pretrained_tail.py": {
+          "bytes": 9871,
+          "sha256": "b6a38b6206f8c0fd334a1b70e724435eb155a6bf17f7433b5de739566bd78b8a"
+        },
+        "native_image_learning/contextual_response.py": {
+          "bytes": 23041,
+          "sha256": "7b7a1c7399e2ce6925015a5f6dbf99417eda33f792a720706338f8e065c95618"
+        },
+        "native_image_learning/native_contextual.py": {
+          "bytes": 34462,
+          "sha256": "a59354fca2be82464ebaef919ed30d7ec634097bd9249600dde24b80cdefd70b"
+        },
+        "native_image_learning/native_fit.py": {
+          "bytes": 46016,
+          "sha256": "c96f2d7cdcb82fbba037891dfe6a05fdd515de76e6467940fea2714b683a7d9c"
+        },
+        "formation_capture/core.py": {
+          "bytes": 14535,
+          "sha256": "1698de371e0a12ef29178eca578a4bac8f09e03c7fd08eed05c637d02fd3453d"
+        },
+        "formation_capture/cooperative.py": {
+          "bytes": 9963,
+          "sha256": "084f84e83b70119bd47c0586109f12c540fb0dd15dba8c0925adbd4ea1bbe3a5"
+        },
+        "native_image_learning/amplitude_calibration.py": {
+          "bytes": 13288,
+          "sha256": "de90076b04eacba47c3b6b861a1ca2e1dfb35842a5cf076e431a032b5cf23ce4"
+        },
+        "native_image_learning/native_amplitude_operation.py": {
+          "bytes": 20174,
+          "sha256": "88fbc12ab49858949c48b78f55beb198aebae093b3c629722d25294ea411c72e"
+        },
+        "native_image_learning/native_amplitude_persistence.py": {
+          "bytes": 8631,
+          "sha256": "d1d18aff8b5f533cf6550300bdf214c91090731df26fabbb5b6ba7578622d494"
+        }
+      }
+    },
+    {
+      "family": "native_contextual_generic_calibrated_v1",
+      "status": "PASS_ORIGINAL14_INVENTED_ONLY",
+      "receipt": {
+        "status": "FINITE_STEPS_COMPLETE",
+        "attempted": 1,
+        "accepted": 1,
+        "full_calibration_gradient_evaluations": 2,
+        "history": [
+          {
+            "event": "initial",
+            "objective": 0.46935480401072666
+          },
+          {
+            "event": "accepted",
+            "step": 0,
+            "trial": 0,
+            "objective": 0.46935461085608615,
+            "previous_objective": 0.46935480401072666
+          }
+        ],
+        "initialization": {
+          "definition": "group_weighted_observed_native_count_mean",
+          "count_unit": "count_per_native_reference",
+          "raw_mean": [
+            3.0,
+            2.5,
+            2.0
+          ],
+          "initialized_mean": [
+            3.0,
+            2.5,
+            2.0
+          ],
+          "positive_floor": 1e-06,
+          "floored_gene_indices": []
+        },
+        "metric_mode": "coefficient",
+        "ridge": 0.005,
+        "finite_sweeps": 2,
+        "supervision_identity": "fe79b6038de34a5705300d7af14f55f81c91459a568f54f1dcea54ae2a9ece64",
+        "elapsed_seconds": 3.5917328000000452,
+        "scientific_efficacy": "UNMEASURED",
+        "pilot_released": false
+      },
+      "encoder_precision": "float32",
+      "response_precision": "float64",
+      "tail_direction": 0.01,
+      "query_inputs": "INVENTED_H_ONLY_NO_RNA",
+      "reload": "PASS_NEW_H",
+      "source_pins": {
+        "native_image_learning/profile_fit.py": {
+          "bytes": 38797,
+          "sha256": "95fa8752b07eff860eb67dadf1af3c34e200767e690b9ad80ed88883bd993cae"
+        },
+        "native_image_learning/total_shape.py": {
+          "bytes": 16746,
+          "sha256": "c8fe93621c6c063bfe0d4a26893b80058e7e397b08f8593d9b2eb16ffdd2ae3c"
+        },
+        "native_image_learning/encoder.py": {
+          "bytes": 42119,
+          "sha256": "16e78ee7ddbc996ec8c0e580ae993b97ccd7e6bbc506b5481f9804905d4b5d09"
+        },
+        "native_image_learning/evidence.py": {
+          "bytes": 37171,
+          "sha256": "18add4d38345ee2c2587879374426c1e50f055f1dc6b77e6a4104e1b8363395e"
+        },
+        "native_image_learning/observation.py": {
+          "bytes": 1841,
+          "sha256": "520a4a898f94d85f276d716f7ff6c5fdcf6e5b0f6ae0be64c177b22259669145"
+        },
+        "native_image_learning/pretrained_tail.py": {
+          "bytes": 9871,
+          "sha256": "b6a38b6206f8c0fd334a1b70e724435eb155a6bf17f7433b5de739566bd78b8a"
+        },
+        "native_image_learning/contextual_response.py": {
+          "bytes": 23041,
+          "sha256": "7b7a1c7399e2ce6925015a5f6dbf99417eda33f792a720706338f8e065c95618"
+        },
+        "native_image_learning/native_contextual.py": {
+          "bytes": 34462,
+          "sha256": "a59354fca2be82464ebaef919ed30d7ec634097bd9249600dde24b80cdefd70b"
+        },
+        "native_image_learning/native_fit.py": {
+          "bytes": 46016,
+          "sha256": "c96f2d7cdcb82fbba037891dfe6a05fdd515de76e6467940fea2714b683a7d9c"
+        },
+        "formation_capture/core.py": {
+          "bytes": 14535,
+          "sha256": "1698de371e0a12ef29178eca578a4bac8f09e03c7fd08eed05c637d02fd3453d"
+        },
+        "formation_capture/cooperative.py": {
+          "bytes": 9963,
+          "sha256": "084f84e83b70119bd47c0586109f12c540fb0dd15dba8c0925adbd4ea1bbe3a5"
+        },
+        "native_image_learning/amplitude_calibration.py": {
+          "bytes": 13288,
+          "sha256": "de90076b04eacba47c3b6b861a1ca2e1dfb35842a5cf076e431a032b5cf23ce4"
+        },
+        "native_image_learning/native_amplitude_operation.py": {
+          "bytes": 20174,
+          "sha256": "88fbc12ab49858949c48b78f55beb198aebae093b3c629722d25294ea411c72e"
+        },
+        "native_image_learning/native_amplitude_persistence.py": {
+          "bytes": 8631,
+          "sha256": "d1d18aff8b5f533cf6550300bdf214c91090731df26fabbb5b6ba7578622d494"
+        }
+      }
+    }
+  ],
+  "real_RNA_or_images": false,
+  "scientific_gain": "UNMEASURED",
+  "pilot": "HELD_NEVER_LAUNCHED",
+  "initializer_scope": "EXISTING_ADMITTED_ORIGINAL14_ONLY_NO_DOWNLOAD"
+}

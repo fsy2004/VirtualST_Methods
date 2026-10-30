@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version20.2 / D403 V037 finite-learning integration. One repository, one active plan and one owner.
+Version20.3 / D403 V037 graph and learning-target integration. One repository, one active plan and one owner.
 Sol/high organizes/implements/verifies; Astra/low owns deep scientific innovation.
 Actual routing is knowledge/model_policy.json; requested settings are not hidden-runtime evidence.
 
@@ -44,7 +44,12 @@ inverse-column-scale divergence at accepted finite objective. Finite outer
 transactions and distinct saved-only reload now pass invented descriptor/new-H/
 fresh-process checks. Actual original14 integration and scientific use remain OPEN.
 Exact bounded graph nonlinear-response source is an alternative raw-design producer;
-its finite-core gradients are connected, full outer/saved predictor still OPEN.
+its full outer learner and distinct saved predictor now pass invented descriptor/
+fresh-process checks. Separate original14 joints cover candidate, generic and graph
+at their named source versions. No scientific utility is inferred from these.
+H-conditioned group-cross-fitted cross-gene target smoothing is a new OPEN learning
+operation; consistent Z calibration/outer loss replaces the withdrawn mixed Y/Z
+proposal. Raw Y remains the original native endpoint; alpha0 nests the raw learner.
 
 PROD enabler: native candidate AND same-calibration generic require actual original14
 ancestry, encoder32/context64, complete finite-J gradients/.01taildirection,
@@ -99,12 +104,12 @@ interrupted nextfit, all source/releases and supervisor evidence. No Htruth read
    candidate/pilot. Record the next minimal REAL contrast with named data/controls,
    endpoint/roles/budget/initializers/source and failure interpretation; then execute
    under existing LOCAL authority without a new ordinary approval stage.
-6. V037 next: integrate exact graph-supported bounded response as an alternative
-   raw-design learner/query producer; preserve generic nonlinear message equivalence
-   and finite representation limits. Complete its outer/saved state seam and the
-   new learners' original14 route. A-CAL physical-prior stability/finite learning/
-   reload are constructed at invented scope; do not reopen these resolved joints
-   as generic audits or turn their completion into real validation preparation.
+6. V037 next: independently reconstruct and implement the frozen raw-Y/Z training
+   target interface and group/gene-excluded teacher, resolving finite calibration
+   dependence, teacher bias and few-group selection. Preserve raw native endpoint,
+   alpha0 and same-teacher generic/equal-work raw controls. Graph whole learner and
+   original14 interface joints are constructed, not scientific maturity. Do not
+   reopen resolved software joints as generic audits or prepare a real pilot now.
 
 ## Resource, continuity and original evidence
 

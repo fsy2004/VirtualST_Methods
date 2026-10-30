@@ -1,0 +1,22 @@
+{
+  "schema": "learning.mechanism.v1",
+  "status": "OPEN_CONSTRUCTION",
+  "operation": "group_cross_fitted_H_conditioned_cross_gene_teacher_target_smoothing",
+  "teacher_fit": "leave independent group out; target gene block excluded from RNA inputs",
+  "teacher_target": "raw native counts",
+  "student_target": "Z=(1-alpha)Y+alpha*stopgrad(t)",
+  "calibration_target": "Z consistently for initialization and all finite J steps; full derivative",
+  "query": "unchanged H-only student; no teacher or RNA dependency",
+  "ideal_identity": "E[E[Y|H,Y_other]|H]=E[Y|H]",
+  "finite_risk": "deliberately biased surrogate learner; no unbiased native gradient claim; alpha0 exactly original learner",
+  "control": "identical distillation on generic student and compute-matched raw-risk student",
+  "integration": "immutable raw_Y and Z provider; train wholly on Z; original native evaluation on raw_Y",
+  "source": {
+    "url": "https://arxiv.org/html/1901.11365",
+    "depth": "definitions and propositions1-2 lines80-105"
+  },
+  "pilot_released": false,
+  "scientific_runs": 0,
+  "supersedes": "mixed raw-Y calibration and Z outer loss withdrawn",
+  "scalar_derivation": "E surrogate=(s-1)^2*m^2+(s-1+alpha)^2*v; gradient difference versus raw=2*sprime*alpha*v"
+}

@@ -46,7 +46,7 @@ def parameter_identity(module):
     """Bind parameters AND prediction buffers/config, excluding work counters."""
     digest = hashlib.sha256()
     digest.update(json.dumps(module.base.config,sort_keys=True,allow_nan=False).encode())
-    digest.update(str(module.amplitude.rho_max).encode())
+    digest.update(module._calibration_identity().encode())
     # Public scalar bounds can otherwise drift independently of copied configs.
     for path,scalars in runtime_scalars(module).items():
         digest.update(json.dumps([path,scalars],sort_keys=True,allow_nan=False).encode())
@@ -101,7 +101,7 @@ class NativeAmplitudeOperation(nn.Module):
         self.head_seed = seed
         self.initial_parameter_identity = parameter_identity(self)
         self.execution_source_pins=copy.deepcopy(_IMPORTED_SOURCE_PINS)
-        if self.execution_source_pins!=operation_source_pins():
+        if self.execution_source_pins!=self._operation_source_pins():
             raise ValueError('loaded operation source differs from current file bytes')
 
     def parameter_multipliers(self):
@@ -110,6 +110,27 @@ class NativeAmplitudeOperation(nn.Module):
             dict(name='amplitude.'+name, role='shared_log_amplitude', multiplier=1.,
                  dtype=str(value.dtype), values=value.numel())
             for name, value in self.amplitude.named_parameters()]
+
+    def _calibration_identity(self):
+        return str(self.amplitude.rho_max)
+
+    def _calibration_template(self):
+        return next(self.amplitude.parameters())
+
+    def _operation_source_pins(self):
+        return operation_source_pins()
+
+    def _fixed_initial(self,scenes,weights,schedule,metric_mode,prediction_penalty):
+        if metric_mode=='coefficient':
+            if prediction_penalty is not None:
+                raise ValueError('physical coefficient prior has its own units')
+            mean,receipt=self.base.calibration_initialization(scenes,weights,floor=schedule.initialization_floor)
+            initial=mean.to(self._calibration_template())[:,None].repeat(1,self.base.coefficient_count)
+            return initial,receipt,schedule.coefficient_penalty/self.base.coefficient_count
+        if prediction_penalty is None or not 0<prediction_penalty<float('inf'):
+            raise ValueError('separately declared positive dimensionless prediction penalty required')
+        initial=self._calibration_template().new_zeros(self.base.n_genes,self.base.coefficient_count)
+        return initial,{'definition':'explicit_zero_c0_changed_learning_opportunity'},prediction_penalty
 
     def statistics(self, scene, scaler, raw_weight, first=0, last=None):
         scene.validate()
@@ -133,7 +154,7 @@ class NativeAmplitudeOperation(nn.Module):
         """
         if not scenes or gene_chunk < 1:
             raise ValueError("full fitting scenes and positive gene block required")
-        if self.execution_source_pins!=operation_source_pins():
+        if self.execution_source_pins!=self._operation_source_pins():
             raise ValueError('source changed since complete operation construction')
         g=min(gene_chunk,self.base.n_genes);p=self.base.coefficient_count;d=len(scenes)
         if g*p*p>max_statistic_values or g*p*p*(d+sweeps+3)+4*d*g+d*p>max_profile_tape_values:
@@ -161,7 +182,7 @@ class NativeAmplitudeOperation(nn.Module):
         amplitude_weights = eligible_scene_weights(eligibility, [s.group_id for s in scenes])
         parameters = list(self.parameters())
         if initial_coefficients is None:
-            initial_coefficients=next(self.amplitude.parameters()).new_zeros(self.base.n_genes,self.base.coefficient_count)
+            initial_coefficients=self._calibration_template().new_zeros(self.base.n_genes,self.base.coefficient_count)
         if initial_coefficients.shape!=(self.base.n_genes,self.base.coefficient_count) or initial_coefficients.requires_grad:
             raise ValueError("fixed full-panel coefficient initialization required")
         gradients = [torch.zeros_like(p) for p in parameters]
@@ -210,19 +231,7 @@ class NativeAmplitudeOperation(nn.Module):
         if parameter_identity(self)!=self.initial_parameter_identity:
             raise ValueError("outer fitting requires the complete fresh bound initialization")
         weights=_group_weights(scenes)
-        if metric_mode=='coefficient':
-            if prediction_penalty is not None:
-                raise ValueError("physical coefficient prior has its own units")
-            mean,initial_receipt=self.base.calibration_initialization(scenes,weights,
-                floor=schedule.initialization_floor)
-            initial=mean.to(next(self.amplitude.parameters()))[:,None].repeat(1,self.base.coefficient_count)
-            ridge=schedule.coefficient_penalty/self.base.coefficient_count
-        else:
-            if prediction_penalty is None or not 0<prediction_penalty<float('inf'):
-                raise ValueError("separately declared positive dimensionless prediction penalty required")
-            initial=next(self.amplitude.parameters()).new_zeros(self.base.n_genes,self.base.coefficient_count)
-            initial_receipt={'definition':'explicit_zero_c0_changed_learning_opportunity'}
-            ridge=prediction_penalty
+        initial,initial_receipt,ridge=self._fixed_initial(scenes,weights,schedule,metric_mode,prediction_penalty)
         started=time.perf_counter()
         deadline=None if schedule.max_seconds is None else started+schedule.max_seconds
         calls=0

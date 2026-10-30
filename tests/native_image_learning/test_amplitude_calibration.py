@@ -110,6 +110,7 @@ class AmplitudeCalibrationTests(unittest.TestCase):
                 torch.zeros((1,1),dtype=x.dtype),ridge=.1,sweeps=2,parameters=[x])
 
     def test_actual_contextual_and_generic_consume_global_amplitude(self):
+        from dataclasses import replace
         from virtualst.native_image_learning.native_contextual import (
             prepare_native_fixture, NativeContextTrainingScene, MODEL_FAMILY, GENERIC_FAMILY)
         from virtualst.native_image_learning.native_amplitude_operation import NativeAmplitudeOperation
@@ -165,6 +166,53 @@ class AmplitudeCalibrationTests(unittest.TestCase):
                 dense.load_state_dict(graph.state_dict())
                 torch.testing.assert_close(response.raw_response,dense.shapes(scenes[0].evidence,scaler).raw_response,
                     atol=1e-12,rtol=1e-12)
+                from virtualst.native_image_learning.native_graph_operation import prepare_graph_fixture,NativeGraphOperation
+                from virtualst.native_image_learning.native_graph_persistence import SavedGraphPredictor
+                from virtualst.native_image_learning.profile_fit import ProfileSchedule
+                import tempfile
+                from pathlib import Path
+                graph_base=prepare_graph_fixture(seed=8,config=graph.config,fit_group_ids=groups,
+                    source_identity='INVENTED_GRAPH_COMPLETE_FRESH')
+                original_eta=graph_base.eta_bound
+                graph_base.eta_bound+=.01
+                with self.assertRaisesRegex(ValueError,'initialization'):
+                    NativeGraphOperation(graph_base,fit_groups=groups)
+                graph_base.eta_bound=original_eta
+                graph_op=NativeGraphOperation(graph_base,fit_groups=groups)
+                graph_fitted,graph_receipt=graph_op.fit_finite(scenes,scaler,schedule=ProfileSchedule(
+                    outer_steps=2,coordinate_sweeps=2,backtracks=3,learning_rate=.001,profile_gene_chunk=1))
+                self.assertGreater(graph_receipt['accepted'],0)
+                graph_prediction=SavedGraphPredictor(graph_op,graph_fitted,scaler,graph_receipt)
+                from virtualst.native_image_learning.native_amplitude_persistence import SavedAmplitudePredictor as AcalOnlyPredictor
+                with self.assertRaisesRegex(ValueError,'A-CAL'):
+                    AcalOnlyPredictor(graph_op,graph_fitted,scaler,graph_receipt)
+                graph_query=replace(scenes[0].evidence,values=scenes[0].evidence.values+.07,
+                    identity=replace(scenes[0].evidence.identity,scene_id='novel_graph_H_only'))
+                graph_expected=graph_prediction.predict(graph_query)
+                with tempfile.TemporaryDirectory() as graph_folder:
+                    graph_file=Path(graph_folder)/'graph.pt'
+                    graph_prediction.save(graph_file)
+                    graph_reloaded=SavedGraphPredictor.load(graph_file)
+                    torch.testing.assert_close(graph_reloaded.predict(graph_query),graph_expected)
+                    torch.testing.assert_close(graph_reloaded.predict(graph_query,native_ids=('2',),gene_ids=('g2',)),
+                        graph_expected[2:,1:2])
+                    with self.assertRaisesRegex(ValueError,'saved-only'):
+                        graph_reloaded.operation.fit_finite(scenes,scaler,schedule=ProfileSchedule(outer_steps=1))
+                    import subprocess,sys
+                    torch.save(graph_query,Path(graph_folder)/'graph_query.pt')
+                    graph_code="""import sys,torch
+from pathlib import Path
+from virtualst.native_image_learning.native_graph_persistence import SavedGraphPredictor
+from virtualst.native_image_learning.evidence import SceneEvidence,SceneGeometry,EvidenceIdentity,EvidenceLimits
+torch.set_num_threads(2)
+folder=Path(sys.argv[1])
+with torch.serialization.safe_globals([SceneEvidence,SceneGeometry,EvidenceIdentity,EvidenceLimits]):
+    query=torch.load(folder/'graph_query.pt',weights_only=True)
+torch.save(SavedGraphPredictor.load(folder/'graph.pt').predict(query),folder/'graph_prediction.pt')
+"""
+                    child=subprocess.run([sys.executable,'-c',graph_code,graph_folder],capture_output=True,text=True)
+                    self.assertEqual(child.returncode,0,child.stderr)
+                    torch.testing.assert_close(torch.load(Path(graph_folder)/'graph_prediction.pt',weights_only=True),graph_expected)
             full=operation.predict(scenes[0].evidence,scaler,state)
             subset=operation.predict(scenes[0].evidence,scaler,state,native_ids=('2','0'),gene_ids=('g2',))
             torch.testing.assert_close(subset,full[[2,0],1:2])

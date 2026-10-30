@@ -57,5 +57,20 @@
     "normal_loaded_predictor_fresh_fit_bypass_identified": false,
     "source_was_live_edited_by_root": true
   },
+  "graph_operation_protocol_review": {
+    "source_edits_or_runs_by_reviewer": false,
+    "old_original14_receipt_not_used_to_verify_new_graph_sources": true,
+    "raw_f_scalar_objective_formula_consistent": true,
+    "finite_gradient_analytic_joint": "s=sum Wf2; t=sum Wfy; exact scalar c=max(0,t/(s+lambda)); positive branch dL=.5c2 ds-c dt",
+    "findings": [
+      {"id":"G1","finding":"Fresh graph fingerprint omitted operative scalar changes","repair_observed":true,"repair":"Initializer records runtime_scalars and validators compare it"},
+      {"id":"G2","finding":"Runtime scalar drift allowed publication of graph state rejected on reload","repair_observed":true,"repair":"Saved validator rejects drift against initial operative scalar record"},
+      {"id":"G3","finding":"A-CAL wrapper accepts graph via common validator but cannot save it","repair":"Guard A-CAL wrapper protocol separately from common validator","repair_observed":true},
+      {"id":"G4","finding":"Graph import can rebind changed shared-kernel disk source to old inherited class","repair":"Compare imported shared module pin snapshot before graph source union binding","repair_observed":true}
+    ],
+    "additional_NameError_comment": "False finding corrected: valid function-local NativeContextModel import precedes guard; no import repair established or required",
+    "remaining_asserted_scoped_defects": [],
+    "execution_results_not_transferred_across_source_versions": true
+  },
   "open_joint": "Choose lawful fixed H reference and coefficient units matching the intended deployment prediction geometry; no benefit claim"
 }

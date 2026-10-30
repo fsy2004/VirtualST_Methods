@@ -4,6 +4,15 @@ Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. One PLAN and active implementa
 
 ## Science
 
+- D405/2026-10-31: the user rejects small constructions/edits as insufficient.
+  Sustain complete scientific innovation from the whole H/tissue/molecular task.
+  Freshly study official AI-discovery practice and public prompts/firsthand
+  experience, then apply the useful operations to construction. Current dispatch
+  and read-depth records: work/research_hub_20261016/d405_discovery_practice.md
+  and d405_discovery_prompts.md. Whole-operation owners may replace inherited
+  objects; preserve valid intermediates and failures. Prompt/report completion
+  is not scientific gain. Continue authorized work while the user is away.
+
 - D404 latest human rejects continued anchoring to the inherited encoder/response/
   calibration route. PLAN21.3 scientific reconstruction takes priority. Preserve
   dirty engineering branches but stop their wrap-up/resource/validation queue.
@@ -35,16 +44,13 @@ Read current thread registry before dispatch; independent scopes only. Root inte
 
 Authorized owned-private sync checks actual diff/staging/branch, sensitive patterns, bytes and relevant validation; verify account/private destination/remote result. No force/public/PR/contact/automation beyond scope. Raw data/weights/restricted papers/credentials remain outside Git.
 
-At an observed actual compaction save/verify a compact active checkpoint and create one successor under docs/agents/continuation.md. V036 now observed one actual compaction, root36/app26 after exactly one successor; prior35/25 review complete, next40/30. Receipt manifests/continuation_20261029_hub_v036.json deduplicates this event. Historical flags create no event.
+At an observed actual compaction save/verify a compact active checkpoint and create one successor under docs/agents/continuation.md. Current counters and review cadence are in coordination/research_hub_20261016/reanchor_cycle.json. The latest completed transfer receipt is manifests/continuation_20261030_hub_v037.json. Historical flags create no new event.
 
 D403 latest human correction: sustain broad-direction and small whole-mechanism construction, independent counterexample/repair and actual integration. The prepared S0 real pilot is HELD and NEVER launched. Production/code checks do not establish scientific maturity; current action is scientific construction, with original two goals unchanged.
 
 Exact old rules: `archive/project_reset_20261024/records_before_reset/AGENTS.md`. This current file supersedes repeated folder-copy/history/checkpoint workflows; original scientific outcomes and authorizations remain traceable.
 
-CURRENT V037 observed actual compaction: root37/app26 before one successor, next40/30.
-Receipt manifests/continuation_20261030_hub_v037.json deduplicates this new event.
-All scoped writers stopped. Synthetic learning failures now govern PLAN21.3;
-old engineering/resource/real-validation queues remain stopped. V037 owns until
-actual-ID FINAL_ACK, after which it is permanent ALLSTOP.
-
-V037 event transfer: exactly one V038 created; actual counters37/27, next40/30.
+Completed V037 event transfer: exactly one V038 created and actual-ID FINAL_ACK
+accepted. V038 is sole owner; V037 is permanent ALLSTOP. Current science follows
+D405/PLAN21.4, preserving synthetic failures and stopped old engineering/resource/
+real-validation queues. This continuation work creates no compaction/chat event.

@@ -1,5 +1,10 @@
 # D404 scientific integration: changed objects and actual repairs
 
+CURRENT D405/PLAN21.4 supersedes this queue after the direct human correction.
+Read d405_scientific_integration.md for complete joint-count/H-representation and
+empirical neural-process construction, applied discovery prompts and open joints.
+This file preserves prior construction/evidence; it is not an execution queue.
+
 ## V038 current predictive-learning frontier
 
 Both full goals remain ACTIVE/UNPROVEN. This continuation changes learning

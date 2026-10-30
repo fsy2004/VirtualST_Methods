@@ -322,3 +322,24 @@ foundations, original Methods learning, complete alternative algorithms and
 independent constructive repair. No novelty veto on known foundations, no new
 ordinary approval stage, no scientific success or fresh compaction event claimed.
 Both connected goals and the original >=20% real grouped criterion remain active.
+
+## D405 / 2026-10-31 / Complete innovation and applied AI-discovery learning
+
+Direct human says improvement is too small, simple constructions/modifications
+are insufficient, and requests complete substantive innovation plus fresh online
+study of how OpenAI/others guide AI innovation, including public experience and
+prompts. Continue the project autonomously while the user sleeps. Root agrees
+that estimator/reference/math-boundary progress has not fulfilled this request.
+PLAN21.4 keeps the full useful molecular/tissue/observation H-only native-ST
+goal and prospective real grouped native-count gain >=20% versus strongest
+distinct same-information plus generic/removal controls, all ACTIVE/UNPROVEN.
+
+Fresh source learning must alter scientific construction: independent whole-task
+owners can replace inherited objects, retain valid intermediates, and use exact
+original methods and constructive independent challenges. Public prompts that
+preserve a parent idea or restrict architecture are context-specific and are not
+copied as the current full-discovery instruction. Reports, prompts and check
+counts cannot certify innovation. Preserve all failures/dirty source and use the
+same sole repo/current live model policy. LOCAL/serverOFFLINE and existing
+material boundaries persist; no old engineering/44fit/S0 queue is reopened.
+This is direct steering, not an observed compaction or app-chat creation.

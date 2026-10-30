@@ -1,17 +1,18 @@
-V038 predictive-learning construction / PLAN21.3 / D404 /2026-10-31
-Both complete goals ACTIVE/UNPROVEN. No useful method/real20% established.
-Current candidate: source-replicated predictive slope U-statistic regularizer.
-Weighted mr.mash and marginalized source-effect GLS are strong references;
-known weighted-Gaussian/crosspartition identities are not new discoveries.
-One named finite predictive-sharing oracle passed; it is not a learning run.
-Raw-risk gain includes target private/count floor, not coefficient error alone.
-NEXT: complete a useful H/tissue/molecular approximation or learning change
-against noise-aware adaptive sharing and strongest full-field prediction.
-All prior scene/inverse/tree/moment branches and counterexamples preserved.
-No old engineering/44fit/S0 preparation, real fitting or new truth was opened.
-Sole owner V038; predecessors ALLSTOP. Root37/app27, nextreview40/30 unchanged.
-Evidence work/research_hub_20261016/d404_scientific_integration.md.
-Private remote last parent-proof cc78ca7; newer commits local pending network.
+V038 D405 complete scientific innovation / PLAN21.4 /2026-10-31
+Both full goals ACTIVE/UNPROVEN; earlier small changes insufficient by user.
+Fresh official discovery practice/public prompts/firsthand experience read and
+applied to whole-operation ownership, blind reconstruction and actual repair.
+Current candidate: joint count structure trains whole-H representation; exact
+masked posterior, analytic native mean, finite composite GEM/MM. Same-marginal
+NB dependence witness establishes a learning bridge, not learned/real20% gain.
+Alternative: empirical gene-by-excluded-source neural process; taskprior unproved.
+Original EVOLUTION, HME, BLEEP, STFlow/CNP comparisons and failures preserved.
+NEXT: learned-emission/capture/initialization joint and strong joint-teaching
+controls; sustain full mechanisms, not another local head/estimator queue.
+No scientific program, new raw labels/resources, old44fit/S0 or server opened.
+Sole owner V038; root37/app27 and nextreview40/30 unchanged; scoped writers stopped.
+Current index work/research_hub_20261016/d405_scientific_integration.md.
+Private sync pending network; last parent-proven remote cc78ca7.
 
 FINAL TRANSFER: V038 01a18d4e-65ba-7f81-b3ad-e31230d300d2 is sole owner ON actual-ID FINAL_ACK dispatch. V037 01a18825-2c92-7441-86fe-a9016b6d6e27 then permanent ALLSTOP. Child and root independently matched30 critical+7 parked pins; root37/app27; next40/30. New checkpoint LOCAL e0eb984; private sync failed network, prior remote cc78ca7. PLAN21.3 and full goals persist.
 

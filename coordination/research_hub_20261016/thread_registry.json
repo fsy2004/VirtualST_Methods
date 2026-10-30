@@ -7,8 +7,8 @@
     "host": "local",
     "title": "VirtualST 项目中枢 V038：重构完整学习机制与迁移假设",
     "canonical_ownership": "SOLE_OWNER_V038_ON_ACTUAL_ID_FINAL_ACK",
-    "latest_decision": "D404",
-    "status": "FINAL_ACK_ACCEPTED_FINAL7_MATCH_SCIENTIFIC_CONSTRUCTION_ACTIVE",
+    "latest_decision": "D405",
+    "status": "SOLE_OWNER_D405_COMPLETE_DISCOVERY_ACTIVE",
     "continuation_receipt": "manifests/continuation_20261030_hub_v037.json",
     "predecessor_thread_id": "01a18825-2c92-7441-86fe-a9016b6d6e27",
     "predecessor_canonical_writes": "PERMANENT_ALLSTOP_AFTER_FINAL_ACK_DISPATCH"
@@ -42,7 +42,7 @@
   "maintenance_job": null,
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/thread_registry.json",
   "model_policy": "knowledge/model_policy.json",
-  "latest_decision": "D404",
+  "latest_decision": "D405",
   "maintenance_completion": "archive/project_reset_20261024/cleanup_summary.json",
   "source_agents": "D392_NEW_SOURCES_FROZEN_UNEXECUTED_D394_ORIGINAL_METHOD_AND_PROJECT_LEARNING_ACTIVE",
   "sidebar": {
@@ -487,5 +487,35 @@
       "d404_source_effect_gain_review_v038.md"
     ],
     "scope": "mathematical construction and known counterexamples, no efficacy"
-  }
+  },
+  "d405_owners": [
+    {
+      "model": "gpt-6-astra",
+      "status": "SCOPED_WRITER_STOPPED_ROOT_INTEGRATED_SCIENTIFIC_GOAL_OPEN",
+      "id": "/root/d405_molecular_operation",
+      "effort": "low",
+      "scope": "d405_molecular_operation.md/json"
+    },
+    {
+      "model": "gpt-6-astra",
+      "status": "SCOPED_WRITER_STOPPED_ROOT_INTEGRATED_SCIENTIFIC_GOAL_OPEN",
+      "id": "/root/d405_learning_paradigm",
+      "effort": "low",
+      "scope": "d405_learning_paradigm.md/json"
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "status": "SCOPED_WRITER_STOPPED_ROOT_INTEGRATED_SCIENTIFIC_GOAL_OPEN",
+      "id": "/root/d405_prompt_research",
+      "effort": "high",
+      "scope": "d405_discovery_practice.md/jsonl and d405_discovery_prompts.md"
+    },
+    {
+      "id": "/root/d405_blind_mechanism",
+      "model": "gpt-6-astra",
+      "scope": "d405_blind_mechanism.md/json",
+      "status": "SCOPED_WRITER_STOPPED_INITIAL_BLIND_THEN_COMPARISON",
+      "effort": "low"
+    }
+  ]
 }

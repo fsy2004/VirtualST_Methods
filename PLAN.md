@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version21.3 / D404 finite-learning failures and reconstruction. One repository, one active plan and one owner.
+Version21.4 / D405 complete innovation and applied discovery practice. One repository, one active plan and one owner.
 Sol/high organizes/implements/verifies; Astra/low owns deep scientific innovation.
 Actual routing is knowledge/model_policy.json; requested settings are not hidden-runtime evidence.
 
@@ -20,7 +20,15 @@ extraction distilled into used skills. Every ACTUAL context compaction retains
 one verified fresh continuation, same sole repo/goal/current policy/ownership.
 No current compaction event is invented from history, compressed logs or age.
 
-D404 latest human asks whether prior requirements were actually completed and
+D405 latest human says the improvements are far too small and simple
+constructions/modifications are insufficient. They require complete substantive
+innovation, fresh online study of how OpenAI/others guide AI discovery plus
+public experience/prompts, and continuous autonomous work while they sleep.
+This supersedes the fixed-feature estimator queue. Both full outcomes remain
+UNPROVEN. Useful known-method improvement remains eligible; a new name, prompt,
+head, covariance recipe, report or mathematical check does not fulfil the goal.
+
+D404 previously asked whether prior requirements were actually completed and
 whether thinking has opened beyond the old route. Answer: NO. Recent graph,
 teacher and RMS work mostly extended the inherited encoder/response/calibration
 spine. Local operation changes and engineering closure do not fulfil sustained
@@ -136,7 +144,21 @@ interrupted nextfit, all source/releases and supervisor evidence. No Htruth read
 
 ## L3 — Current concrete work and evidence
 
-CURRENT V038 continuation /2026-10-31: source-replicated predictive output
+CURRENT D405 /2026-10-31: sustain complete positive H/tissue/molecular and AI
+learning-operation construction. Fresh independent owners start from the whole
+task/information contract, develop a complete operation, and then retrieve exact
+history/strong methods to preserve useful intermediates and repair real joints.
+Use actual public discovery prompts/practice at their verified scope; remove
+parent-architecture anchoring, quota/report stopping and assumed self-ranked
+scientific success. Root integrates actual changed equations and counterexamples.
+Current owned records: d405_molecular_operation.md/json and
+d405_learning_paradigm.md/json; practice d405_discovery_practice.md/jsonl and
+d405_discovery_prompts.md. These remain OPEN_CONSTRUCTION, with no real release.
+Old estimator/sharing/GLS nodes remain references or candidates with exact prior
+scope, not an architecture for every new method. Both full goals/resource limits
+unchanged; no ordinary approval gate or new compaction event is introduced.
+
+Preserved V038 predictive-learning continuation /2026-10-31: source-replicated predictive output
 regularization is a complete candidate under conditional-OLS/source assumptions;
 weighted mr.mash and marginalized source-effect GLS are strengthened references,
 not renamed innovations. The independent predictive-sharing oracle verifies only

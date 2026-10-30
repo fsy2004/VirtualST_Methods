@@ -1,0 +1,48 @@
+{
+  "id": "D405_molecular_operation",
+  "status": "OPEN_CONSTRUCTION",
+  "document": "work/research_hub_20261016/d405_molecular_operation.md",
+  "operation": "CURRENT: hierarchical joint-count supervision of trainable whole-H representation with analytic native mean; prior flow retained as alternative",
+  "query": "H-only trainable set representation; analytic sum_k pi_k sum_l rho_kl mu_klg",
+  "target_contract": "Observed-mask likelihood with measured support per reported gene; ignorable mask assumption unverified",
+  "sources_read": [
+    "https://arxiv.org/html/2210.02747v2",
+    "https://arxiv.org/html/2506.05361v1",
+    "https://github.com/Graph-and-Geometric-Learning/STFlow",
+    "https://www.cs.toronto.edu/~hinton/absps/hme.pdf",
+    "https://papers.neurips.cc/paper_files/paper/2023/file/df656d6ed77b565e8dcdfbf568aead0a-Paper-Conference.pdf"
+  ],
+  "official_code_read": [
+    "stflow/app/flow/train.py",
+    "stflow/data/normalize_utils.py",
+    "stflow/flow/interpolant.py",
+    "stflow/app/flow/test.py"
+  ],
+  "source_pin": "main mutable, commit unverified",
+  "comparators": [
+    "Same-H native-only identical analytic-mean architecture",
+    "Proper joint-count autoregressive learner",
+    "Unconstrained flat KL-gate mixture",
+    "Direct H native mean with joint-PGF auxiliary",
+    "BLEEP-style soft contrastive RNA teacher: native reference average and native-risk direct head"
+  ],
+  "unresolved": [
+    "learned-emission nuisance uncertainty",
+    "source/capture confounding of joint structure",
+    "mask ignorability",
+    "real native-risk opportunity and gain"
+  ],
+  "scientific_execution": false,
+  "real_gain_evidence": false,
+  "goal20percent": "ACTIVE_UNPROVEN",
+  "finite_learning": "Generalized EM/MM: exact observed-mask posterior; finite full-surrogate-decreasing steps for NLL+beta original analytic native MSE+penalty; old iterate fallback",
+  "positive_bridge": "Strict-positive nested NB witness with identical auxiliary univariate marginals and distinct joint dependence; known-emission gate information only, learned-emission benefit unresolved",
+  "history_compared": "knowledge/methods/molecular_grounded_virtualst/EVOLUTION.md sections3-5: joint-law-to-H learning already present; new finite posterior/analytic mean/composite MM organization",
+  "initialization": "Fixed RNA-independent native-scale probe bank, identical coordinates across fitting folds; fitting-mask-coordinated cross-fitting explicitly qualified; all outer held data excluded; OOF H-probe coarse seeds then learned fine components",
+  "historical_comparators": [
+    "Native-mean adapted STFlow",
+    "Risk-only gated ODE with matched checkpoint training"
+  ],
+  "encoder": "Width64 two local self-attention blocks,4heads,FF128,16neighbors; target cross-attention to full field; no feature-preservation claim",
+  "writer_status": "STOPPED_SCOPE_COMPLETE_PENDING_ROOT_INTEGRATION"
+}

@@ -1,0 +1,65 @@
+{
+  "schema": "d405.full197.source.v039",
+  "status": "UNSELECTED_SOURCE_PROTOTYPE_OPEN_SCIENTIFIC_CONSTRUCTION",
+  "implementation_sha256": {
+    "d405_full_h_v039.py": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
+    "d405_full_h_fit_v039.py": "c68f0261b6bf18ff25cb6924cfa97181f35cbfa828ec9912631dc84cbe203bee"
+  },
+  "consumed_dependencies_sha256": {
+    "pretrained_tail.py": "b6a38b6206f8c0fd334a1b70e724435eb155a6bf17f7433b5de739566bd78b8a",
+    "encoder.py": "16e78ee7ddbc996ec8c0e580ae993b97ccd7e6bbc506b5481f9804905d4b5d09",
+    "cache_io.py": "843e20494539d08eced19591466e43ac0d307c30a4c5dbbf7d04155608af494a",
+    "d405_overlap_model_v039.py": "bc862d91d4974950ec3a1fd012f6e6d74c49d8b9bc3df31883e966c5f9514da2",
+    "d405_overlap_fit_v039.py": "f75bbfb9afaee18bf5b6de16006f8a40098af649e5654aa428363ab3db11fdb4",
+    "d405_pgf_gmm_v039.py": "26f54739abd2af7be1758ae1e8b90669d507ba9d9f91dfb3ab593896f2d1be8c",
+    "d405_programme_learning_v039.md": "da1cc8cb916462dc982e3ed62f9143307128e336f79abf8d9a83c49aea69aa28"
+  },
+  "owner_execution": {
+    "AST": "both new Python sources passed",
+    "import_original14_tokens_weights_models_forward_fit_tests": "NOT_EXECUTED",
+    "images_encoder_extraction_install_download_server_Git": "NOT_PERFORMED",
+    "independent_checks": "ROOT_OWNS_NOT_CLAIMED"
+  },
+  "input": {
+    "type": "FullHField, NO pooled features facade",
+    "roles": {"local": "CPU32[n,197,768]", "context": "CPU32[n,197,768]", "weights": "CPU64[n,196]", "geometry": "CPU64[n,2]", "rgb": "CPU64[n,6]"},
+    "providers": ["TensorRoleProvider explicitly CONSTRUCTED and default rejected", "AliasRoleProvider exact F-only recovery SHA/header/layout/ID binding"],
+    "raw_signature": "all raw role ancestors, IDs/positions/recipe plus count-mask/value ancestry",
+    "held_scope": "E1/F1/G2/H1 cannot be opened by current file provider"
+  },
+  "frontend": {
+    "material": "caller-injected actual original14 state plus verified OriginalTailProvenance; no fabricated original state",
+    "context_policy": "shared_tail",
+    "raw_normalization": "NONE before original tail",
+    "derived": "all196 late local weighted mean/std + full-context late CLS + geometry2 + local/context RGB means6 =2312",
+    "scaler": "fixed initial-original-tail fitting-source-equal H-only derived2312 moments",
+    "projection_context": "trainable2312->768 tanh then shared full-universe local16/exact all-key attention",
+    "training": "real autograd through tail/projection/context, checkpointed; tail delta bound around original",
+    "shared_initialization_guard": "complete frontend state/config/original/scaler/recipe fingerprint verified before cloning",
+    "CPU_default": true,
+    "optional_CUDA": "CPU master parameters; one-field differentiable functional_call CUDA copies; raw chunks staged; CPU derived output; no AMP/fp16/cache across updates"
+  },
+  "Walsh_pipeline": {
+    "warm": "make_full_walsh_warm: actual sameweight factorials, pure spectral/spin cube, Hconditional Ufixed, BGN, totalwarm",
+    "legacy_signature_gap_repair": "new typed moment accumulator calls exact factorial_row; no legacy .features shim",
+    "fallback": "rank/gap/positivity/reconstruction/cube/cap failure retains original seeded model with reason",
+    "flat": "paired_full_flat_warm copies ALL learned fullfront/LOW and adds HIGH0; initializer charged to both",
+    "continue": "fit_full_walsh_from_warm strict full state/raw/RNA signatures; exact EM/native degree penalties plus GN"
+  },
+  "PGF_pipeline": {
+    "warm": "make_full_pgf_warm actually uses FitSpec.initializer_steps identityPGF/native objective and native NNLS",
+    "shared_bundle": "learned fullfront/A plus private C, bank, source map, count/raw signatures",
+    "continuations": "full/diagonal/identity covariance weighting restores SAME warm bundle",
+    "gradient_cap": "ONE joint float64 norm over active CPU master params; factor min(1,cap/norm), diagnostics recorded; Walsh uncapped",
+    "native_from_warm": "WARMSTART_ONLY_TEACHING",
+    "clean_native": "separate shared H-only front/native count-mean start; NO PGF targets/head/warm"
+  },
+  "cache_guard": "native-only scoped cache; all non-native parameters, buffers/scalers, raw provider/position versions and metadata; cleared on exit; no stale total/H updates",
+  "prediction": {
+    "schema": "d405.full197.predictor.v039",
+    "retains": "original14 + learned front/tail/body, exact recipe/scaler/context/numeric metadata and ancestry",
+    "excludes": "raw fitting banks/providers, RNA/masks/posteriors, private PGF C/weights/reference paths, optimizer",
+    "newH": "same full raw recipe; no target RNA/library total/source state; missing prefix blocks, no pooled fallback"
+  },
+  "limits": ["actual original14 material injection not executed by owner", "runtime/gradient/reload checks pending root", "no16GBhost/8GBGPU admission", "full-context/checkpoint/raw staging work charged", "pretraining/source transport/scalar cancellation unknown", "E0 crops not cells", "no real fit/scientific gain/mainline selection"]
+}

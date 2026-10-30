@@ -1,0 +1,2814 @@
+{
+  "attempts": [
+    {
+      "schema": "d405.full197.independent_constructed_check.v039",
+      "checks": [
+        {
+          "name": "frozen source d405_full_h_v039.py",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "frozen source d405_full_h_fit_v039.py",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual original14 material identity verified",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "all H nodes missing and partial counts retained",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual source-equal initial-tail2312 normalization on full H",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "normalizer fitting boundary exact field signatures",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "shared frontend changed after sealing rejected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "checkpoint versus direct actual full frontend gradients",
+          "passed": true,
+          "detail": {
+            "max_relative_error": 0.0
+          }
+        },
+        {
+          "name": "complete original tail projection context gradients live and finite",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "all197 context tokens participate through shared tail before CLS",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "fixed H cache rejects changed normalizer buffer",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "fixed H cache rejects changed raw position version",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "cache unconditionally cleared after contexts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual FULL typed spectral cube admitted no latent input",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "full preferred H B GN total warm actually attempted",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual learned full front and LOW paired with zero HIGH",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual full preferred and paired continuation finite objectives",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual full PGF initializer steps and native head executed",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "configured common PGF gradient cap honored",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "full diagonal identity restore SAME full front A C bank",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual three covariance references full input finite objectives",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "warmstart-only and clean native controls have honest distinct history",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "original14 ancestor identity separated from bounded learned tail",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "full context before query slicing from saved state",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "artifacts exclude fitting providers RNA teachers and totals",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "fresh process weights-only two-kind full query without fitting provider RNA",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "execution sources unchanged through constructed check",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "pid": 19452,
+      "source_pins": {
+        "d405_full_h_v039.py": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
+        "d405_full_h_fit_v039.py": "c68f0261b6bf18ff25cb6924cfa97181f35cbfa828ec9912631dc84cbe203bee",
+        "d405_full_h_v039_check.py": "19929c9f48437f6f79ca6a53f13d41df3ca9c60dc811e96b3763d97d7a66135a",
+        "d405_full_h_original14_v039.py": "6162697b30425ddad6a76dfb1095b6a7f7534cba915cde1bb0fdfc95e712cd63"
+      },
+      "scope": "actual original14 material+constructed full raw197 roles/counts only; no F/H numerical arrays, held RNA, scientific fit/rank or hardware admission",
+      "scientific_goal_status": "both UNPROVEN",
+      "runtime": {
+        "torch": "2.6.0+cu124",
+        "device": "cuda:0",
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "cuda_free_total_bytes": [
+          7451181056,
+          8585216000
+        ]
+      },
+      "phase": "saved_learned_vs_original14_and_new_fullH_query",
+      "original14_receipt": {
+        "authorization_id": "D405_EXISTING_ORIGINAL14_BOUNDED_INTERFACE_READ",
+        "source_identity": "D405_FULL_H_ORIGINAL14_INTERFACE_CONSTRUCTION",
+        "file_bytes_read": 28359424,
+        "file_hash_bytes": 28359424,
+        "raw_parameter_hash_bytes": 28357632,
+        "selected_members": 14,
+        "initial_tail_identity": "49d56553767d448045ff70a678b7e1ef99856da07c1300e22824325a8dd663e0",
+        "status": "SELECTED_ORIGINAL_MATERIAL_VERIFIED_NO_ENCODER_EXECUTION",
+        "scope": "existing original14 only; no model forward or raw tokens/RNA/held arrays"
+      },
+      "full_config": {
+        "representation": 3,
+        "unit_batch": 4,
+        "checkpoint_tail": true,
+        "tail_trainable": true,
+        "allow_constructed": true,
+        "context_policy": "shared_tail",
+        "device": "cuda:0",
+        "attention_backend": "sdpa",
+        "parameter_bound": 8.0,
+        "tail_delta_bound": 0.1,
+        "scaler_floor": 1e-05,
+        "std_epsilon": 1e-12
+      },
+      "walsh_warm_report": {
+        "status": "SPECTRAL_CUBE_ADMITTED",
+        "reason": "admitted",
+        "spectral_spec": {
+          "seed": 405039,
+          "contractions": 3,
+          "auxiliary_cap": 128,
+          "minimum_sources": 1,
+          "minimum_rows": 8,
+          "rank_floor": 1e-07,
+          "negative_mass_tolerance": 1e-06,
+          "gap_floor": 1e-06,
+          "column_sum_floor": 1e-08,
+          "probability_floor": 1e-08,
+          "weight_floor": 1e-06,
+          "negativity_tolerance": 1e-06,
+          "projection_tolerance": 1e-05,
+          "reconstruction_tolerance": 0.05,
+          "cube_tolerance": 0.05,
+          "cube_rank_floor": 1e-06,
+          "natural_projection_tolerance": 1e-06,
+          "cube_candidates": 2000,
+          "cube_ties": 4,
+          "tie_tolerance": 1e-07,
+          "gauge_tolerance": 1e-09,
+          "h_steps": 1,
+          "b_steps": 1,
+          "total_steps": 1
+        },
+        "warm_events": [
+          {
+            "phase": "full_H_conditional_U_fixed",
+            "phase_iteration": 0,
+            "accepted": true,
+            "before": 1.4686652721611513,
+            "after": 1.4686652693115463,
+            "trials": [
+              {
+                "step": 0.0001,
+                "objective": 1.4686652693115463
+              }
+            ],
+            "gradient_norm": 0.005371857569690212,
+            "gradient_factor": 1.0
+          },
+          {
+            "warm_stage": "full_B_GN",
+            "phase_iteration": 0,
+            "phase": "native_B_GN_QP",
+            "B_gene_index": 0,
+            "panel_gene": "B",
+            "before": 1.0425212410183033,
+            "after": 1.0423064841282292,
+            "accepted": true,
+            "dimension": 2,
+            "observed_entries": 25,
+            "retries": [
+              {
+                "retry": 0,
+                "damping": 0.0012050467929845396,
+                "QP": {
+                  "status": "approximate_QP_box_stationarity",
+                  "iterations": 2,
+                  "scalar_step": 0.41505889577971183,
+                  "projected_KKT": 2.5403828851441378e-08,
+                  "quadratic": -0.00021466035562763802,
+                  "history": [
+                    -0.0002146603556273696,
+                    -0.00021466035562763802
+                  ],
+                  "matrix_eigenvalue_min": 0.0012070467929849687,
+                  "matrix_eigenvalue_max": 2.4092966327620635
+                },
+                "direction_method": "simultaneous_box_QP",
+                "g_dot_d": -0.00042932071125473926,
+                "proposals": [
+                  1.0423064841282292
+                ],
+                "status": "accepted"
+              }
+            ],
+            "work": {
+              "full_H_cache_fields": 2,
+              "K": 2,
+              "QP_matrix_dimension": 2,
+              "accumulation": "streamed supports, no n*d Jacobian persisted"
+            },
+            "accepted_step": 1.0,
+            "relative_decrease": 0.00020599761580333852,
+            "reason": "original_full_objective_Armijo_accepted",
+            "retained_native_projected_gradient_norm": 0.00022692539089908732,
+            "retained_mapping_step": 0.4119225827460159,
+            "approximate_native_box_stationarity": false,
+            "retained_bound_hits": 0,
+            "jacobian_gram_eigenvalues": [
+              2.0968470015869656e-16,
+              1.1722619017104128
+            ],
+            "retained_components": {
+              "native_risk": 0.9521026165036024,
+              "conditional_loss": 0.0,
+              "ridge": 0.09020386762462686
+            }
+          },
+          {
+            "phase": "full_total_native",
+            "phase_iteration": 0,
+            "accepted": true,
+            "before": 1.0423064841282292,
+            "after": 1.0423064032554916,
+            "trials": [
+              {
+                "step": 0.0001,
+                "objective": 1.0423064032554916
+              }
+            ],
+            "gradient_norm": 0.028440161711667154,
+            "gradient_factor": 1.0
+          }
+        ],
+        "actual_h_steps": 1,
+        "actual_B_passes": 1,
+        "actual_total_steps": 1,
+        "RNA_consumption": "fitting-only factorial moments, completeA conditional warm, observed nativeB/total; no oracle",
+        "alpha0_semantics": "any moment/H warm ancestry remains auxiliary teaching even if later alpha0",
+        "moments_metadata": {
+          "active_sources": [
+            "constructed_patient0",
+            "constructed_patient1"
+          ],
+          "eligible_rows": 24,
+          "eligible_N3_by_source": {
+            "constructed_patient0": 8,
+            "constructed_patient1": 16
+          },
+          "complete_A_by_source": {
+            "constructed_patient0": 8,
+            "constructed_patient1": 16
+          },
+          "zero_eligible_sources": [],
+          "signatures": [
+            "6c416b6b3cca1a4dbcf962f7e092f878438b1e1b670ef72fe8a817dd3039b106",
+            "d0a4205fa67238e89493e1f2ea718bd0fdb5df9093a75fafe2760cb54aae8b26"
+          ],
+          "weighting": "same fullA/N>=3 rows all orders, source-equal ACTIVE source row means"
+        },
+        "saved_contractions": [
+          [
+            -0.6320027790158155,
+            0.7749661201086705
+          ],
+          [
+            0.20471386723523835,
+            -0.9788218594624831
+          ],
+          [
+            0.7653302626741408,
+            -0.643637777818495
+          ]
+        ],
+        "spectral": {
+          "admitted": true,
+          "reason": "admitted",
+          "contractions": [
+            {
+              "index": 0,
+              "admitted": true,
+              "reason": null,
+              "eigenvalues": [
+                -0.2802605542346942,
+                0.4232238953275488
+              ],
+              "gap": 0.703484449562243,
+              "projection_displacement": 1.1102230246251565e-16,
+              "raw_weight_sum": 0.9999999999999998,
+              "reconstruction_relative_errors": [
+                0.0,
+                2.6926863520719046e-16,
+                5.054150801465867e-16,
+                3.3886049850898737e-16,
+                6.190044642433514e-16
+              ]
+            },
+            {
+              "index": 1,
+              "admitted": true,
+              "reason": null,
+              "eigenvalues": [
+                -0.6829379277880525,
+                -0.0911700644391919
+              ],
+              "gap": 0.5917678633488606,
+              "projection_displacement": 1.1102230246251565e-16,
+              "raw_weight_sum": 0.9999999999999998,
+              "reconstruction_relative_errors": [
+                0.0,
+                1.3191415199864766e-16,
+                6.11152143538736e-16,
+                3.9450288565663177e-16,
+                6.142701349784826e-16
+              ]
+            },
+            {
+              "index": 2,
+              "admitted": true,
+              "reason": null,
+              "eigenvalues": [
+                -0.2913957676953361,
+                0.4130882525509821
+              ],
+              "gap": 0.7044840202463182,
+              "projection_displacement": 2.220446049250313e-16,
+              "raw_weight_sum": 0.9999999999999996,
+              "reconstruction_relative_errors": [
+                7.850462293418875e-17,
+                1.3191415199864766e-16,
+                2.451623247322814e-16,
+                1.769641238292713e-16,
+                5.93113280587784e-16
+              ]
+            }
+          ],
+          "negative_eigenvalue_mass": 0.0,
+          "M2_eigenvalues": [
+            0.12499999999999997,
+            0.5
+          ],
+          "selected_contraction": 2,
+          "reconstruction_score": 5.93113280587784e-16
+        },
+        "cube": {
+          "admitted": true,
+          "reason": "admitted",
+          "candidates": 2,
+          "required_candidates": 2,
+          "material_ties": 2,
+          "gauge_classes": 1,
+          "gauge_copies": [
+            {
+              "assignment": [
+                1,
+                0
+              ],
+              "representative": 0,
+              "coefficient_distance": 2.220446049250313e-16
+            }
+          ],
+          "retained_ties": 1,
+          "natural_bound_rejections": 0,
+          "maximum_coefficient_projection_displacement": 0.0,
+          "maximum_functional_projection_displacement": 0.0
+        },
+        "assignment_index": 0,
+        "assignment": [
+          0,
+          1
+        ],
+        "spin_projection_displacement": 0.0,
+        "functional_projection_displacement": 0.0
+      },
+      "walsh_continuation": {
+        "initial_objective": 1.1801525417541714,
+        "final_objective": 1.180152425751345,
+        "components": {
+          "native_risk": 0.9521024201763933,
+          "conditional_loss": 1.37846138087082,
+          "ridge": 0.09020386748786963
+        },
+        "events": [
+          {
+            "outer": 0,
+            "joint_step": 0,
+            "accepted": true,
+            "before": 1.1801525417541714,
+            "after": 1.180152436736738,
+            "trials": [
+              {
+                "step": 0.0001,
+                "objective": 1.180152436736738
+              }
+            ],
+            "gradient_norm": 0.03241403955081308,
+            "gradient_factor": 1.0
+          },
+          {
+            "outer": 0,
+            "native_visit": 0,
+            "phase": "native_B_GN_QP",
+            "B_gene_index": 0,
+            "panel_gene": "B",
+            "before": 1.1801524367367222,
+            "after": 1.180152425751345,
+            "accepted": true,
+            "dimension": 2,
+            "observed_entries": 25,
+            "retries": [
+              {
+                "retry": 0,
+                "damping": 0.00117326367156299,
+                "QP": {
+                  "status": "approximate_QP_box_stationarity",
+                  "iterations": 2,
+                  "scalar_step": 0.4263122283067932,
+                  "projected_KKT": 2.1536070505973378e-08,
+                  "quadratic": -1.09798802376949e-08,
+                  "history": [
+                    -1.0979880039560873e-08,
+                    -1.09798802376949e-08
+                  ],
+                  "matrix_eigenvalue_min": 0.0011752636715651522,
+                  "matrix_eigenvalue_max": 2.3456986067975407
+                },
+                "direction_method": "simultaneous_box_QP",
+                "g_dot_d": -2.1959760079121747e-08,
+                "proposals": [
+                  1.180152425751345
+                ],
+                "status": "accepted"
+              }
+            ],
+            "work": {
+              "full_H_cache_fields": 2,
+              "K": 2,
+              "QP_matrix_dimension": 2,
+              "accumulation": "streamed supports, no n*d Jacobian persisted"
+            },
+            "accepted_step": 1.0,
+            "relative_decrease": 9.30843925966407e-09,
+            "reason": "original_full_objective_Armijo_accepted",
+            "retained_native_projected_gradient_norm": 1.2375926582713522e-07,
+            "retained_mapping_step": 0.4120096883382377,
+            "approximate_native_box_stationarity": true,
+            "retained_bound_hits": 0,
+            "jacobian_gram_eigenvalues": [
+              1.081166406402545e-15,
+              1.1720343981659336
+            ],
+            "retained_components": {
+              "native_risk": 0.9521024201763933,
+              "conditional_loss": 1.37846138087082,
+              "ridge": 0.09020386748786963
+            }
+          }
+        ],
+        "frontend_work": {
+          "raw_batches": 64,
+          "tail_role_rows": 486,
+          "current_front_forwards": 16,
+          "functional_tail_state_copy_bytes": 453722128,
+          "tail_input_transfer_bytes": 294516000
+        },
+        "initialization": {
+          "status": "SPECTRAL_CUBE_ADMITTED",
+          "reason": "admitted",
+          "spectral_spec": {
+            "seed": 405039,
+            "contractions": 3,
+            "auxiliary_cap": 128,
+            "minimum_sources": 1,
+            "minimum_rows": 8,
+            "rank_floor": 1e-07,
+            "negative_mass_tolerance": 1e-06,
+            "gap_floor": 1e-06,
+            "column_sum_floor": 1e-08,
+            "probability_floor": 1e-08,
+            "weight_floor": 1e-06,
+            "negativity_tolerance": 1e-06,
+            "projection_tolerance": 1e-05,
+            "reconstruction_tolerance": 0.05,
+            "cube_tolerance": 0.05,
+            "cube_rank_floor": 1e-06,
+            "natural_projection_tolerance": 1e-06,
+            "cube_candidates": 2000,
+            "cube_ties": 4,
+            "tie_tolerance": 1e-07,
+            "gauge_tolerance": 1e-09,
+            "h_steps": 1,
+            "b_steps": 1,
+            "total_steps": 1
+          },
+          "warm_events": [
+            {
+              "phase": "full_H_conditional_U_fixed",
+              "phase_iteration": 0,
+              "accepted": true,
+              "before": 1.4686652721611513,
+              "after": 1.4686652693115463,
+              "trials": [
+                {
+                  "step": 0.0001,
+                  "objective": 1.4686652693115463
+                }
+              ],
+              "gradient_norm": 0.005371857569690212,
+              "gradient_factor": 1.0
+            },
+            {
+              "warm_stage": "full_B_GN",
+              "phase_iteration": 0,
+              "phase": "native_B_GN_QP",
+              "B_gene_index": 0,
+              "panel_gene": "B",
+              "before": 1.0425212410183033,
+              "after": 1.0423064841282292,
+              "accepted": true,
+              "dimension": 2,
+              "observed_entries": 25,
+              "retries": [
+                {
+                  "retry": 0,
+                  "damping": 0.0012050467929845396,
+                  "QP": {
+                    "status": "approximate_QP_box_stationarity",
+                    "iterations": 2,
+                    "scalar_step": 0.41505889577971183,
+                    "projected_KKT": 2.5403828851441378e-08,
+                    "quadratic": -0.00021466035562763802,
+                    "history": [
+                      -0.0002146603556273696,
+                      -0.00021466035562763802
+                    ],
+                    "matrix_eigenvalue_min": 0.0012070467929849687,
+                    "matrix_eigenvalue_max": 2.4092966327620635
+                  },
+                  "direction_method": "simultaneous_box_QP",
+                  "g_dot_d": -0.00042932071125473926,
+                  "proposals": [
+                    1.0423064841282292
+                  ],
+                  "status": "accepted"
+                }
+              ],
+              "work": {
+                "full_H_cache_fields": 2,
+                "K": 2,
+                "QP_matrix_dimension": 2,
+                "accumulation": "streamed supports, no n*d Jacobian persisted"
+              },
+              "accepted_step": 1.0,
+              "relative_decrease": 0.00020599761580333852,
+              "reason": "original_full_objective_Armijo_accepted",
+              "retained_native_projected_gradient_norm": 0.00022692539089908732,
+              "retained_mapping_step": 0.4119225827460159,
+              "approximate_native_box_stationarity": false,
+              "retained_bound_hits": 0,
+              "jacobian_gram_eigenvalues": [
+                2.0968470015869656e-16,
+                1.1722619017104128
+              ],
+              "retained_components": {
+                "native_risk": 0.9521026165036024,
+                "conditional_loss": 0.0,
+                "ridge": 0.09020386762462686
+              }
+            },
+            {
+              "phase": "full_total_native",
+              "phase_iteration": 0,
+              "accepted": true,
+              "before": 1.0423064841282292,
+              "after": 1.0423064032554916,
+              "trials": [
+                {
+                  "step": 0.0001,
+                  "objective": 1.0423064032554916
+                }
+              ],
+              "gradient_norm": 0.028440161711667154,
+              "gradient_factor": 1.0
+            }
+          ],
+          "actual_h_steps": 1,
+          "actual_B_passes": 1,
+          "actual_total_steps": 1,
+          "RNA_consumption": "fitting-only factorial moments, completeA conditional warm, observed nativeB/total; no oracle",
+          "alpha0_semantics": "any moment/H warm ancestry remains auxiliary teaching even if later alpha0",
+          "moments_metadata": {
+            "active_sources": [
+              "constructed_patient0",
+              "constructed_patient1"
+            ],
+            "eligible_rows": 24,
+            "eligible_N3_by_source": {
+              "constructed_patient0": 8,
+              "constructed_patient1": 16
+            },
+            "complete_A_by_source": {
+              "constructed_patient0": 8,
+              "constructed_patient1": 16
+            },
+            "zero_eligible_sources": [],
+            "signatures": [
+              "6c416b6b3cca1a4dbcf962f7e092f878438b1e1b670ef72fe8a817dd3039b106",
+              "d0a4205fa67238e89493e1f2ea718bd0fdb5df9093a75fafe2760cb54aae8b26"
+            ],
+            "weighting": "same fullA/N>=3 rows all orders, source-equal ACTIVE source row means"
+          },
+          "saved_contractions": [
+            [
+              -0.6320027790158155,
+              0.7749661201086705
+            ],
+            [
+              0.20471386723523835,
+              -0.9788218594624831
+            ],
+            [
+              0.7653302626741408,
+              -0.643637777818495
+            ]
+          ],
+          "spectral": {
+            "admitted": true,
+            "reason": "admitted",
+            "contractions": [
+              {
+                "index": 0,
+                "admitted": true,
+                "reason": null,
+                "eigenvalues": [
+                  -0.2802605542346942,
+                  0.4232238953275488
+                ],
+                "gap": 0.703484449562243,
+                "projection_displacement": 1.1102230246251565e-16,
+                "raw_weight_sum": 0.9999999999999998,
+                "reconstruction_relative_errors": [
+                  0.0,
+                  2.6926863520719046e-16,
+                  5.054150801465867e-16,
+                  3.3886049850898737e-16,
+                  6.190044642433514e-16
+                ]
+              },
+              {
+                "index": 1,
+                "admitted": true,
+                "reason": null,
+                "eigenvalues": [
+                  -0.6829379277880525,
+                  -0.0911700644391919
+                ],
+                "gap": 0.5917678633488606,
+                "projection_displacement": 1.1102230246251565e-16,
+                "raw_weight_sum": 0.9999999999999998,
+                "reconstruction_relative_errors": [
+                  0.0,
+                  1.3191415199864766e-16,
+                  6.11152143538736e-16,
+                  3.9450288565663177e-16,
+                  6.142701349784826e-16
+                ]
+              },
+              {
+                "index": 2,
+                "admitted": true,
+                "reason": null,
+                "eigenvalues": [
+                  -0.2913957676953361,
+                  0.4130882525509821
+                ],
+                "gap": 0.7044840202463182,
+                "projection_displacement": 2.220446049250313e-16,
+                "raw_weight_sum": 0.9999999999999996,
+                "reconstruction_relative_errors": [
+                  7.850462293418875e-17,
+                  1.3191415199864766e-16,
+                  2.451623247322814e-16,
+                  1.769641238292713e-16,
+                  5.93113280587784e-16
+                ]
+              }
+            ],
+            "negative_eigenvalue_mass": 0.0,
+            "M2_eigenvalues": [
+              0.12499999999999997,
+              0.5
+            ],
+            "selected_contraction": 2,
+            "reconstruction_score": 5.93113280587784e-16
+          },
+          "cube": {
+            "admitted": true,
+            "reason": "admitted",
+            "candidates": 2,
+            "required_candidates": 2,
+            "material_ties": 2,
+            "gauge_classes": 1,
+            "gauge_copies": [
+              {
+                "assignment": [
+                  1,
+                  0
+                ],
+                "representative": 0,
+                "coefficient_distance": 2.220446049250313e-16
+              }
+            ],
+            "retained_ties": 1,
+            "natural_bound_rejections": 0,
+            "maximum_coefficient_projection_displacement": 0.0,
+            "maximum_functional_projection_displacement": 0.0
+          },
+          "assignment_index": 0,
+          "assignment": [
+            0,
+            1
+          ],
+          "spin_projection_displacement": 0.0,
+          "functional_projection_displacement": 0.0
+        },
+        "initializer_frontend_work": {
+          "raw_batches": 40,
+          "tail_role_rows": 324,
+          "current_front_forwards": 10,
+          "functional_tail_state_copy_bytes": 283576330,
+          "tail_input_transfer_bytes": 196344000
+        },
+        "alpha0_semantics": "full conditional GEM",
+        "status": "finite budget exhausted; actual scientific benefit UNMEASURED"
+      },
+      "flat_continuation": {
+        "initial_objective": 1.1801525417541714,
+        "final_objective": 1.180152425751345,
+        "components": {
+          "native_risk": 0.9521024201763933,
+          "conditional_loss": 1.37846138087082,
+          "ridge": 0.09020386748786963
+        },
+        "events": [
+          {
+            "outer": 0,
+            "joint_step": 0,
+            "accepted": true,
+            "before": 1.1801525417541714,
+            "after": 1.180152436736738,
+            "trials": [
+              {
+                "step": 0.0001,
+                "objective": 1.180152436736738
+              }
+            ],
+            "gradient_norm": 0.03241403955081308,
+            "gradient_factor": 1.0
+          },
+          {
+            "outer": 0,
+            "native_visit": 0,
+            "phase": "native_B_GN_QP",
+            "B_gene_index": 0,
+            "panel_gene": "B",
+            "before": 1.1801524367367222,
+            "after": 1.180152425751345,
+            "accepted": true,
+            "dimension": 2,
+            "observed_entries": 25,
+            "retries": [
+              {
+                "retry": 0,
+                "damping": 0.00117326367156299,
+                "QP": {
+                  "status": "approximate_QP_box_stationarity",
+                  "iterations": 2,
+                  "scalar_step": 0.4263122283067932,
+                  "projected_KKT": 2.1536070505973378e-08,
+                  "quadratic": -1.09798802376949e-08,
+                  "history": [
+                    -1.0979880039560873e-08,
+                    -1.09798802376949e-08
+                  ],
+                  "matrix_eigenvalue_min": 0.0011752636715651522,
+                  "matrix_eigenvalue_max": 2.3456986067975407
+                },
+                "direction_method": "simultaneous_box_QP",
+                "g_dot_d": -2.1959760079121747e-08,
+                "proposals": [
+                  1.180152425751345
+                ],
+                "status": "accepted"
+              }
+            ],
+            "work": {
+              "full_H_cache_fields": 2,
+              "K": 2,
+              "QP_matrix_dimension": 2,
+              "accumulation": "streamed supports, no n*d Jacobian persisted"
+            },
+            "accepted_step": 1.0,
+            "relative_decrease": 9.30843925966407e-09,
+            "reason": "original_full_objective_Armijo_accepted",
+            "retained_native_projected_gradient_norm": 1.2375926582713522e-07,
+            "retained_mapping_step": 0.4120096883382377,
+            "approximate_native_box_stationarity": true,
+            "retained_bound_hits": 0,
+            "jacobian_gram_eigenvalues": [
+              1.081166406402545e-15,
+              1.1720343981659336
+            ],
+            "retained_components": {
+              "native_risk": 0.9521024201763933,
+              "conditional_loss": 1.37846138087082,
+              "ridge": 0.09020386748786963
+            }
+          }
+        ],
+        "frontend_work": {
+          "raw_batches": 64,
+          "tail_role_rows": 486,
+          "current_front_forwards": 16,
+          "functional_tail_state_copy_bytes": 453722128,
+          "tail_input_transfer_bytes": 294516000
+        },
+        "initialization": {
+          "status": "SPECTRAL_CUBE_ADMITTED",
+          "reason": "admitted",
+          "spectral_spec": {
+            "seed": 405039,
+            "contractions": 3,
+            "auxiliary_cap": 128,
+            "minimum_sources": 1,
+            "minimum_rows": 8,
+            "rank_floor": 1e-07,
+            "negative_mass_tolerance": 1e-06,
+            "gap_floor": 1e-06,
+            "column_sum_floor": 1e-08,
+            "probability_floor": 1e-08,
+            "weight_floor": 1e-06,
+            "negativity_tolerance": 1e-06,
+            "projection_tolerance": 1e-05,
+            "reconstruction_tolerance": 0.05,
+            "cube_tolerance": 0.05,
+            "cube_rank_floor": 1e-06,
+            "natural_projection_tolerance": 1e-06,
+            "cube_candidates": 2000,
+            "cube_ties": 4,
+            "tie_tolerance": 1e-07,
+            "gauge_tolerance": 1e-09,
+            "h_steps": 1,
+            "b_steps": 1,
+            "total_steps": 1
+          },
+          "warm_events": [
+            {
+              "phase": "full_H_conditional_U_fixed",
+              "phase_iteration": 0,
+              "accepted": true,
+              "before": 1.4686652721611513,
+              "after": 1.4686652693115463,
+              "trials": [
+                {
+                  "step": 0.0001,
+                  "objective": 1.4686652693115463
+                }
+              ],
+              "gradient_norm": 0.005371857569690212,
+              "gradient_factor": 1.0
+            },
+            {
+              "warm_stage": "full_B_GN",
+              "phase_iteration": 0,
+              "phase": "native_B_GN_QP",
+              "B_gene_index": 0,
+              "panel_gene": "B",
+              "before": 1.0425212410183033,
+              "after": 1.0423064841282292,
+              "accepted": true,
+              "dimension": 2,
+              "observed_entries": 25,
+              "retries": [
+                {
+                  "retry": 0,
+                  "damping": 0.0012050467929845396,
+                  "QP": {
+                    "status": "approximate_QP_box_stationarity",
+                    "iterations": 2,
+                    "scalar_step": 0.41505889577971183,
+                    "projected_KKT": 2.5403828851441378e-08,
+                    "quadratic": -0.00021466035562763802,
+                    "history": [
+                      -0.0002146603556273696,
+                      -0.00021466035562763802
+                    ],
+                    "matrix_eigenvalue_min": 0.0012070467929849687,
+                    "matrix_eigenvalue_max": 2.4092966327620635
+                  },
+                  "direction_method": "simultaneous_box_QP",
+                  "g_dot_d": -0.00042932071125473926,
+                  "proposals": [
+                    1.0423064841282292
+                  ],
+                  "status": "accepted"
+                }
+              ],
+              "work": {
+                "full_H_cache_fields": 2,
+                "K": 2,
+                "QP_matrix_dimension": 2,
+                "accumulation": "streamed supports, no n*d Jacobian persisted"
+              },
+              "accepted_step": 1.0,
+              "relative_decrease": 0.00020599761580333852,
+              "reason": "original_full_objective_Armijo_accepted",
+              "retained_native_projected_gradient_norm": 0.00022692539089908732,
+              "retained_mapping_step": 0.4119225827460159,
+              "approximate_native_box_stationarity": false,
+              "retained_bound_hits": 0,
+              "jacobian_gram_eigenvalues": [
+                2.0968470015869656e-16,
+                1.1722619017104128
+              ],
+              "retained_components": {
+                "native_risk": 0.9521026165036024,
+                "conditional_loss": 0.0,
+                "ridge": 0.09020386762462686
+              }
+            },
+            {
+              "phase": "full_total_native",
+              "phase_iteration": 0,
+              "accepted": true,
+              "before": 1.0423064841282292,
+              "after": 1.0423064032554916,
+              "trials": [
+                {
+                  "step": 0.0001,
+                  "objective": 1.0423064032554916
+                }
+              ],
+              "gradient_norm": 0.028440161711667154,
+              "gradient_factor": 1.0
+            }
+          ],
+          "actual_h_steps": 1,
+          "actual_B_passes": 1,
+          "actual_total_steps": 1,
+          "RNA_consumption": "fitting-only factorial moments, completeA conditional warm, observed nativeB/total; no oracle",
+          "alpha0_semantics": "any moment/H warm ancestry remains auxiliary teaching even if later alpha0",
+          "moments_metadata": {
+            "active_sources": [
+              "constructed_patient0",
+              "constructed_patient1"
+            ],
+            "eligible_rows": 24,
+            "eligible_N3_by_source": {
+              "constructed_patient0": 8,
+              "constructed_patient1": 16
+            },
+            "complete_A_by_source": {
+              "constructed_patient0": 8,
+              "constructed_patient1": 16
+            },
+            "zero_eligible_sources": [],
+            "signatures": [
+              "6c416b6b3cca1a4dbcf962f7e092f878438b1e1b670ef72fe8a817dd3039b106",
+              "d0a4205fa67238e89493e1f2ea718bd0fdb5df9093a75fafe2760cb54aae8b26"
+            ],
+            "weighting": "same fullA/N>=3 rows all orders, source-equal ACTIVE source row means"
+          },
+          "saved_contractions": [
+            [
+              -0.6320027790158155,
+              0.7749661201086705
+            ],
+            [
+              0.20471386723523835,
+              -0.9788218594624831
+            ],
+            [
+              0.7653302626741408,
+              -0.643637777818495
+            ]
+          ],
+          "spectral": {
+            "admitted": true,
+            "reason": "admitted",
+            "contractions": [
+              {
+                "index": 0,
+                "admitted": true,
+                "reason": null,
+                "eigenvalues": [
+                  -0.2802605542346942,
+                  0.4232238953275488
+                ],
+                "gap": 0.703484449562243,
+                "projection_displacement": 1.1102230246251565e-16,
+                "raw_weight_sum": 0.9999999999999998,
+                "reconstruction_relative_errors": [
+                  0.0,
+                  2.6926863520719046e-16,
+                  5.054150801465867e-16,
+                  3.3886049850898737e-16,
+                  6.190044642433514e-16
+                ]
+              },
+              {
+                "index": 1,
+                "admitted": true,
+                "reason": null,
+                "eigenvalues": [
+                  -0.6829379277880525,
+                  -0.0911700644391919
+                ],
+                "gap": 0.5917678633488606,
+                "projection_displacement": 1.1102230246251565e-16,
+                "raw_weight_sum": 0.9999999999999998,
+                "reconstruction_relative_errors": [
+                  0.0,
+                  1.3191415199864766e-16,
+                  6.11152143538736e-16,
+                  3.9450288565663177e-16,
+                  6.142701349784826e-16
+                ]
+              },
+              {
+                "index": 2,
+                "admitted": true,
+                "reason": null,
+                "eigenvalues": [
+                  -0.2913957676953361,
+                  0.4130882525509821
+                ],
+                "gap": 0.7044840202463182,
+                "projection_displacement": 2.220446049250313e-16,
+                "raw_weight_sum": 0.9999999999999996,
+                "reconstruction_relative_errors": [
+                  7.850462293418875e-17,
+                  1.3191415199864766e-16,
+                  2.451623247322814e-16,
+                  1.769641238292713e-16,
+                  5.93113280587784e-16
+                ]
+              }
+            ],
+            "negative_eigenvalue_mass": 0.0,
+            "M2_eigenvalues": [
+              0.12499999999999997,
+              0.5
+            ],
+            "selected_contraction": 2,
+            "reconstruction_score": 5.93113280587784e-16
+          },
+          "cube": {
+            "admitted": true,
+            "reason": "admitted",
+            "candidates": 2,
+            "required_candidates": 2,
+            "material_ties": 2,
+            "gauge_classes": 1,
+            "gauge_copies": [
+              {
+                "assignment": [
+                  1,
+                  0
+                ],
+                "representative": 0,
+                "coefficient_distance": 2.220446049250313e-16
+              }
+            ],
+            "retained_ties": 1,
+            "natural_bound_rejections": 0,
+            "maximum_coefficient_projection_displacement": 0.0,
+            "maximum_functional_projection_displacement": 0.0
+          },
+          "assignment_index": 0,
+          "assignment": [
+            0,
+            1
+          ],
+          "spin_projection_displacement": 0.0,
+          "functional_projection_displacement": 0.0,
+          "flat_reference": "ALL learned shared fullfront/LOW copied; HIGH0; entire spectral/warm work charged to both"
+        },
+        "initializer_frontend_work": {
+          "raw_batches": 40,
+          "tail_role_rows": 324,
+          "current_front_forwards": 10,
+          "functional_tail_state_copy_bytes": 283576330,
+          "tail_input_transfer_bytes": 196344000
+        },
+        "alpha0_semantics": "full conditional GEM",
+        "status": "finite budget exhausted; actual scientific benefit UNMEASURED"
+      },
+      "PGF_warm_report": {
+        "kind": "full197_identity_PGF_native_shared_warm",
+        "initializer_steps": 1,
+        "initial_objective": 1.0551884319158675,
+        "final_objective": 1.0392220816709816,
+        "trace": [
+          {
+            "initializer_iteration": 0,
+            "accepted": true,
+            "before": 1.0551884319158675,
+            "after": 1.0551509781550696,
+            "trials": [
+              {
+                "step": 0.0001,
+                "objective": 1.0551509781550696
+              }
+            ],
+            "gradient_norm": 0.6237908285108807,
+            "gradient_factor": 1.0
+          }
+        ],
+        "native_head": {
+          "kind": "bounded_native_head_coordinate_solver",
+          "accepted": true,
+          "before": 1.0551509781550696,
+          "after": 1.0392220816709816,
+          "proposed_after": 1.0392220816709816,
+          "total_gene_sweeps": 24,
+          "max_projected_gradient_residual_proposal": 0.0066294053432433,
+          "converged_proposal": false
+        },
+        "frontend_work": {
+          "raw_batches": 72,
+          "tail_role_rows": 594,
+          "current_front_forwards": 18,
+          "functional_tail_state_copy_bytes": 510437394,
+          "tail_input_transfer_bytes": 359964000
+        },
+        "RNA_teaching": true,
+        "inheritance": "native loss after this warm is WARMSTART_ONLY_TEACHING, not overall native-only"
+      },
+      "PGF_modes": {
+        "full": {
+          "initial": 1.0344487156375368,
+          "final": 0.9848473673734228,
+          "teaching": "FULL_PGF_TEACHING"
+        },
+        "diagonal": {
+          "initial": 1.0368927751115242,
+          "final": 0.9873066861697738,
+          "teaching": "FULL_PGF_TEACHING"
+        },
+        "identity": {
+          "initial": 1.0379024278554123,
+          "final": 0.9883041678385002,
+          "teaching": "FULL_PGF_TEACHING"
+        }
+      },
+      "fresh_query_child_pid": 35592,
+      "cuda_fixture_peak_allocated_bytes": 290748416,
+      "cuda_fixture_peak_reserved_bytes": 346030080,
+      "compute_seconds": 38.859840899996925,
+      "source_pins_after": {
+        "d405_full_h_v039.py": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
+        "d405_full_h_fit_v039.py": "c68f0261b6bf18ff25cb6924cfa97181f35cbfa828ec9912631dc84cbe203bee"
+      },
+      "passed": true
+    },
+    {
+      "schema": "d405.full197.independent_constructed_check.v039",
+      "checks": [
+        {
+          "name": "frozen source d405_full_h_v039.py",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "frozen source d405_full_h_fit_v039.py",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual original14 material identity verified",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "all H nodes missing and partial counts retained",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual source-equal initial-tail2312 normalization on full H",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "normalizer fitting boundary exact field signatures",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "shared frontend changed after sealing rejected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "checkpoint versus direct actual full frontend gradients",
+          "passed": true,
+          "detail": {
+            "max_relative_error": 0.0
+          }
+        },
+        {
+          "name": "complete original tail projection context gradients live and finite",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "all197 context tokens participate through shared tail before CLS",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "fixed H cache rejects changed normalizer buffer",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "fixed H cache rejects changed raw position version",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "cache unconditionally cleared after contexts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual FULL typed spectral cube admitted no latent input",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "full preferred H B GN total warm actually attempted",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual learned full front and LOW paired with zero HIGH",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual full preferred and paired continuation finite objectives",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "P2 full-input rank-unsupported fallback pairs actual zero HIGH",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual full-H HIGH response can change B while preserving A",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual full-H P2 pooled HIGH GN continuations preserve full objectives",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual full PGF initializer steps and native head executed",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "configured common PGF gradient cap honored",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "full diagonal identity restore SAME full front A C bank",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual three covariance references full input finite objectives",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "warmstart-only and clean native controls have honest distinct history",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "original14 ancestor identity separated from bounded learned tail",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "full context before query slicing from saved state",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "artifacts exclude fitting providers RNA teachers and totals",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "fresh process weights-only HIGH-Walsh and PGF full query without fitting provider RNA",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "execution sources unchanged through constructed check",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "pid": 20456,
+      "source_pins": {
+        "d405_full_h_v039.py": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
+        "d405_full_h_fit_v039.py": "c68f0261b6bf18ff25cb6924cfa97181f35cbfa828ec9912631dc84cbe203bee",
+        "d405_full_h_v039_check.py": "329abd5479bc090cd7fd24cbdf2bd2258561f247c2a1cfb121c0f7fa39d1fddd",
+        "d405_full_h_original14_v039.py": "6162697b30425ddad6a76dfb1095b6a7f7534cba915cde1bb0fdfc95e712cd63"
+      },
+      "scope": "actual original14 material+constructed full raw197 roles/counts only; no F/H numerical arrays, held RNA, scientific fit/rank or hardware admission",
+      "scientific_goal_status": "both UNPROVEN",
+      "runtime": {
+        "torch": "2.6.0+cu124",
+        "device": "cuda:0",
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "cuda_free_total_bytes": [
+          7451181056,
+          8585216000
+        ]
+      },
+      "phase": "saved_learned_vs_original14_and_new_fullH_query",
+      "original14_receipt": {
+        "authorization_id": "D405_EXISTING_ORIGINAL14_BOUNDED_INTERFACE_READ",
+        "source_identity": "D405_FULL_H_ORIGINAL14_INTERFACE_CONSTRUCTION",
+        "file_bytes_read": 28359424,
+        "file_hash_bytes": 28359424,
+        "raw_parameter_hash_bytes": 28357632,
+        "selected_members": 14,
+        "initial_tail_identity": "49d56553767d448045ff70a678b7e1ef99856da07c1300e22824325a8dd663e0",
+        "status": "SELECTED_ORIGINAL_MATERIAL_VERIFIED_NO_ENCODER_EXECUTION",
+        "scope": "existing original14 only; no model forward or raw tokens/RNA/held arrays"
+      },
+      "full_config": {
+        "representation": 3,
+        "unit_batch": 4,
+        "checkpoint_tail": true,
+        "tail_trainable": true,
+        "allow_constructed": true,
+        "context_policy": "shared_tail",
+        "device": "cuda:0",
+        "attention_backend": "sdpa",
+        "parameter_bound": 8.0,
+        "tail_delta_bound": 0.1,
+        "scaler_floor": 1e-05,
+        "std_epsilon": 1e-12
+      },
+      "walsh_warm_report": {
+        "status": "SPECTRAL_CUBE_ADMITTED",
+        "reason": "admitted",
+        "spectral_spec": {
+          "seed": 405039,
+          "contractions": 3,
+          "auxiliary_cap": 128,
+          "minimum_sources": 1,
+          "minimum_rows": 8,
+          "rank_floor": 1e-07,
+          "negative_mass_tolerance": 1e-06,
+          "gap_floor": 1e-06,
+          "column_sum_floor": 1e-08,
+          "probability_floor": 1e-08,
+          "weight_floor": 1e-06,
+          "negativity_tolerance": 1e-06,
+          "projection_tolerance": 1e-05,
+          "reconstruction_tolerance": 0.05,
+          "cube_tolerance": 0.05,
+          "cube_rank_floor": 1e-06,
+          "natural_projection_tolerance": 1e-06,
+          "cube_candidates": 2000,
+          "cube_ties": 4,
+          "tie_tolerance": 1e-07,
+          "gauge_tolerance": 1e-09,
+          "h_steps": 1,
+          "b_steps": 1,
+          "total_steps": 1
+        },
+        "warm_events": [
+          {
+            "phase": "full_H_conditional_U_fixed",
+            "phase_iteration": 0,
+            "accepted": true,
+            "before": 1.4686652721611513,
+            "after": 1.4686652693115463,
+            "trials": [
+              {
+                "step": 0.0001,
+                "objective": 1.4686652693115463
+              }
+            ],
+            "gradient_norm": 0.005371857569690212,
+            "gradient_factor": 1.0
+          },
+          {
+            "warm_stage": "full_B_GN",
+            "phase_iteration": 0,
+            "phase": "native_B_GN_QP",
+            "B_gene_index": 0,
+            "panel_gene": "B",
+            "before": 1.0425212410183033,
+            "after": 1.0423064841282292,
+            "accepted": true,
+            "dimension": 2,
+            "observed_entries": 25,
+            "retries": [
+              {
+                "retry": 0,
+                "damping": 0.0012050467929845396,
+                "QP": {
+                  "status": "approximate_QP_box_stationarity",
+                  "iterations": 2,
+                  "scalar_step": 0.41505889577971183,
+                  "projected_KKT": 2.5403828851441378e-08,
+                  "quadratic": -0.00021466035562763802,
+                  "history": [
+                    -0.0002146603556273696,
+                    -0.00021466035562763802
+                  ],
+                  "matrix_eigenvalue_min": 0.0012070467929849687,
+                  "matrix_eigenvalue_max": 2.4092966327620635
+                },
+                "direction_method": "simultaneous_box_QP",
+                "g_dot_d": -0.00042932071125473926,
+                "proposals": [
+                  1.0423064841282292
+                ],
+                "status": "accepted"
+              }
+            ],
+            "work": {
+              "full_H_cache_fields": 2,
+              "K": 2,
+              "QP_matrix_dimension": 2,
+              "accumulation": "streamed supports, no n*d Jacobian persisted"
+            },
+            "accepted_step": 1.0,
+            "relative_decrease": 0.00020599761580333852,
+            "reason": "original_full_objective_Armijo_accepted",
+            "retained_native_projected_gradient_norm": 0.00022692539089908732,
+            "retained_mapping_step": 0.4119225827460159,
+            "approximate_native_box_stationarity": false,
+            "retained_bound_hits": 0,
+            "jacobian_gram_eigenvalues": [
+              2.0968470015869656e-16,
+              1.1722619017104128
+            ],
+            "retained_components": {
+              "native_risk": 0.9521026165036024,
+              "conditional_loss": 0.0,
+              "ridge": 0.09020386762462686
+            }
+          },
+          {
+            "phase": "full_total_native",
+            "phase_iteration": 0,
+            "accepted": true,
+            "before": 1.0423064841282292,
+            "after": 1.0423064032554916,
+            "trials": [
+              {
+                "step": 0.0001,
+                "objective": 1.0423064032554916
+              }
+            ],
+            "gradient_norm": 0.028440161711667154,
+            "gradient_factor": 1.0
+          }
+        ],
+        "actual_h_steps": 1,
+        "actual_B_passes": 1,
+        "actual_total_steps": 1,
+        "RNA_consumption": "fitting-only factorial moments, completeA conditional warm, observed nativeB/total; no oracle",
+        "alpha0_semantics": "any moment/H warm ancestry remains auxiliary teaching even if later alpha0",
+        "moments_metadata": {
+          "active_sources": [
+            "constructed_patient0",
+            "constructed_patient1"
+          ],
+          "eligible_rows": 24,
+          "eligible_N3_by_source": {
+            "constructed_patient0": 8,
+            "constructed_patient1": 16
+          },
+          "complete_A_by_source": {
+            "constructed_patient0": 8,
+            "constructed_patient1": 16
+          },
+          "zero_eligible_sources": [],
+          "signatures": [
+            "6c416b6b3cca1a4dbcf962f7e092f878438b1e1b670ef72fe8a817dd3039b106",
+            "d0a4205fa67238e89493e1f2ea718bd0fdb5df9093a75fafe2760cb54aae8b26"
+          ],
+          "weighting": "same fullA/N>=3 rows all orders, source-equal ACTIVE source row means"
+        },
+        "saved_contractions": [
+          [
+            -0.6320027790158155,
+            0.7749661201086705
+          ],
+          [
+            0.20471386723523835,
+            -0.9788218594624831
+          ],
+          [
+            0.7653302626741408,
+            -0.643637777818495
+          ]
+        ],
+        "spectral": {
+          "admitted": true,
+          "reason": "admitted",
+          "contractions": [
+            {
+              "index": 0,
+              "admitted": true,
+              "reason": null,
+              "eigenvalues": [
+                -0.2802605542346942,
+                0.4232238953275488
+              ],
+              "gap": 0.703484449562243,
+              "projection_displacement": 1.1102230246251565e-16,
+              "raw_weight_sum": 0.9999999999999998,
+              "reconstruction_relative_errors": [
+                0.0,
+                2.6926863520719046e-16,
+                5.054150801465867e-16,
+                3.3886049850898737e-16,
+                6.190044642433514e-16
+              ]
+            },
+            {
+              "index": 1,
+              "admitted": true,
+              "reason": null,
+              "eigenvalues": [
+                -0.6829379277880525,
+                -0.0911700644391919
+              ],
+              "gap": 0.5917678633488606,
+              "projection_displacement": 1.1102230246251565e-16,
+              "raw_weight_sum": 0.9999999999999998,
+              "reconstruction_relative_errors": [
+                0.0,
+                1.3191415199864766e-16,
+                6.11152143538736e-16,
+                3.9450288565663177e-16,
+                6.142701349784826e-16
+              ]
+            },
+            {
+              "index": 2,
+              "admitted": true,
+              "reason": null,
+              "eigenvalues": [
+                -0.2913957676953361,
+                0.4130882525509821
+              ],
+              "gap": 0.7044840202463182,
+              "projection_displacement": 2.220446049250313e-16,
+              "raw_weight_sum": 0.9999999999999996,
+              "reconstruction_relative_errors": [
+                7.850462293418875e-17,
+                1.3191415199864766e-16,
+                2.451623247322814e-16,
+                1.769641238292713e-16,
+                5.93113280587784e-16
+              ]
+            }
+          ],
+          "negative_eigenvalue_mass": 0.0,
+          "M2_eigenvalues": [
+            0.12499999999999997,
+            0.5
+          ],
+          "selected_contraction": 2,
+          "reconstruction_score": 5.93113280587784e-16
+        },
+        "cube": {
+          "admitted": true,
+          "reason": "admitted",
+          "candidates": 2,
+          "required_candidates": 2,
+          "material_ties": 2,
+          "gauge_classes": 1,
+          "gauge_copies": [
+            {
+              "assignment": [
+                1,
+                0
+              ],
+              "representative": 0,
+              "coefficient_distance": 2.220446049250313e-16
+            }
+          ],
+          "retained_ties": 1,
+          "natural_bound_rejections": 0,
+          "maximum_coefficient_projection_displacement": 0.0,
+          "maximum_functional_projection_displacement": 0.0
+        },
+        "assignment_index": 0,
+        "assignment": [
+          0,
+          1
+        ],
+        "spin_projection_displacement": 0.0,
+        "functional_projection_displacement": 0.0
+      },
+      "walsh_continuation": {
+        "initial_objective": 1.1801525417541714,
+        "final_objective": 1.180152425751345,
+        "components": {
+          "native_risk": 0.9521024201763933,
+          "conditional_loss": 1.37846138087082,
+          "ridge": 0.09020386748786963
+        },
+        "events": [
+          {
+            "outer": 0,
+            "joint_step": 0,
+            "accepted": true,
+            "before": 1.1801525417541714,
+            "after": 1.180152436736738,
+            "trials": [
+              {
+                "step": 0.0001,
+                "objective": 1.180152436736738
+              }
+            ],
+            "gradient_norm": 0.03241403955081308,
+            "gradient_factor": 1.0
+          },
+          {
+            "outer": 0,
+            "native_visit": 0,
+            "phase": "native_B_GN_QP",
+            "B_gene_index": 0,
+            "panel_gene": "B",
+            "before": 1.1801524367367222,
+            "after": 1.180152425751345,
+            "accepted": true,
+            "dimension": 2,
+            "observed_entries": 25,
+            "retries": [
+              {
+                "retry": 0,
+                "damping": 0.00117326367156299,
+                "QP": {
+                  "status": "approximate_QP_box_stationarity",
+                  "iterations": 2,
+                  "scalar_step": 0.4263122283067932,
+                  "projected_KKT": 2.1536070505973378e-08,
+                  "quadratic": -1.09798802376949e-08,
+                  "history": [
+                    -1.0979880039560873e-08,
+                    -1.09798802376949e-08
+                  ],
+                  "matrix_eigenvalue_min": 0.0011752636715651522,
+                  "matrix_eigenvalue_max": 2.3456986067975407
+                },
+                "direction_method": "simultaneous_box_QP",
+                "g_dot_d": -2.1959760079121747e-08,
+                "proposals": [
+                  1.180152425751345
+                ],
+                "status": "accepted"
+              }
+            ],
+            "work": {
+              "full_H_cache_fields": 2,
+              "K": 2,
+              "QP_matrix_dimension": 2,
+              "accumulation": "streamed supports, no n*d Jacobian persisted"
+            },
+            "accepted_step": 1.0,
+            "relative_decrease": 9.30843925966407e-09,
+            "reason": "original_full_objective_Armijo_accepted",
+            "retained_native_projected_gradient_norm": 1.2375926582713522e-07,
+            "retained_mapping_step": 0.4120096883382377,
+            "approximate_native_box_stationarity": true,
+            "retained_bound_hits": 0,
+            "jacobian_gram_eigenvalues": [
+              1.081166406402545e-15,
+              1.1720343981659336
+            ],
+            "retained_components": {
+              "native_risk": 0.9521024201763933,
+              "conditional_loss": 1.37846138087082,
+              "ridge": 0.09020386748786963
+            }
+          }
+        ],
+        "frontend_work": {
+          "raw_batches": 64,
+          "tail_role_rows": 486,
+          "current_front_forwards": 16,
+          "functional_tail_state_copy_bytes": 453722128,
+          "tail_input_transfer_bytes": 294516000
+        },
+        "initialization": {
+          "status": "SPECTRAL_CUBE_ADMITTED",
+          "reason": "admitted",
+          "spectral_spec": {
+            "seed": 405039,
+            "contractions": 3,
+            "auxiliary_cap": 128,
+            "minimum_sources": 1,
+            "minimum_rows": 8,
+            "rank_floor": 1e-07,
+            "negative_mass_tolerance": 1e-06,
+            "gap_floor": 1e-06,
+            "column_sum_floor": 1e-08,
+            "probability_floor": 1e-08,
+            "weight_floor": 1e-06,
+            "negativity_tolerance": 1e-06,
+            "projection_tolerance": 1e-05,
+            "reconstruction_tolerance": 0.05,
+            "cube_tolerance": 0.05,
+            "cube_rank_floor": 1e-06,
+            "natural_projection_tolerance": 1e-06,
+            "cube_candidates": 2000,
+            "cube_ties": 4,
+            "tie_tolerance": 1e-07,
+            "gauge_tolerance": 1e-09,
+            "h_steps": 1,
+            "b_steps": 1,
+            "total_steps": 1
+          },
+          "warm_events": [
+            {
+              "phase": "full_H_conditional_U_fixed",
+              "phase_iteration": 0,
+              "accepted": true,
+              "before": 1.4686652721611513,
+              "after": 1.4686652693115463,
+              "trials": [
+                {
+                  "step": 0.0001,
+                  "objective": 1.4686652693115463
+                }
+              ],
+              "gradient_norm": 0.005371857569690212,
+              "gradient_factor": 1.0
+            },
+            {
+              "warm_stage": "full_B_GN",
+              "phase_iteration": 0,
+              "phase": "native_B_GN_QP",
+              "B_gene_index": 0,
+              "panel_gene": "B",
+              "before": 1.0425212410183033,
+              "after": 1.0423064841282292,
+              "accepted": true,
+              "dimension": 2,
+              "observed_entries": 25,
+              "retries": [
+                {
+                  "retry": 0,
+                  "damping": 0.0012050467929845396,
+                  "QP": {
+                    "status": "approximate_QP_box_stationarity",
+                    "iterations": 2,
+                    "scalar_step": 0.41505889577971183,
+                    "projected_KKT": 2.5403828851441378e-08,
+                    "quadratic": -0.00021466035562763802,
+                    "history": [
+                      -0.0002146603556273696,
+                      -0.00021466035562763802
+                    ],
+                    "matrix_eigenvalue_min": 0.0012070467929849687,
+                    "matrix_eigenvalue_max": 2.4092966327620635
+                  },
+                  "direction_method": "simultaneous_box_QP",
+                  "g_dot_d": -0.00042932071125473926,
+                  "proposals": [
+                    1.0423064841282292
+                  ],
+                  "status": "accepted"
+                }
+              ],
+              "work": {
+                "full_H_cache_fields": 2,
+                "K": 2,
+                "QP_matrix_dimension": 2,
+                "accumulation": "streamed supports, no n*d Jacobian persisted"
+              },
+              "accepted_step": 1.0,
+              "relative_decrease": 0.00020599761580333852,
+              "reason": "original_full_objective_Armijo_accepted",
+              "retained_native_projected_gradient_norm": 0.00022692539089908732,
+              "retained_mapping_step": 0.4119225827460159,
+              "approximate_native_box_stationarity": false,
+              "retained_bound_hits": 0,
+              "jacobian_gram_eigenvalues": [
+                2.0968470015869656e-16,
+                1.1722619017104128
+              ],
+              "retained_components": {
+                "native_risk": 0.9521026165036024,
+                "conditional_loss": 0.0,
+                "ridge": 0.09020386762462686
+              }
+            },
+            {
+              "phase": "full_total_native",
+              "phase_iteration": 0,
+              "accepted": true,
+              "before": 1.0423064841282292,
+              "after": 1.0423064032554916,
+              "trials": [
+                {
+                  "step": 0.0001,
+                  "objective": 1.0423064032554916
+                }
+              ],
+              "gradient_norm": 0.028440161711667154,
+              "gradient_factor": 1.0
+            }
+          ],
+          "actual_h_steps": 1,
+          "actual_B_passes": 1,
+          "actual_total_steps": 1,
+          "RNA_consumption": "fitting-only factorial moments, completeA conditional warm, observed nativeB/total; no oracle",
+          "alpha0_semantics": "any moment/H warm ancestry remains auxiliary teaching even if later alpha0",
+          "moments_metadata": {
+            "active_sources": [
+              "constructed_patient0",
+              "constructed_patient1"
+            ],
+            "eligible_rows": 24,
+            "eligible_N3_by_source": {
+              "constructed_patient0": 8,
+              "constructed_patient1": 16
+            },
+            "complete_A_by_source": {
+              "constructed_patient0": 8,
+              "constructed_patient1": 16
+            },
+            "zero_eligible_sources": [],
+            "signatures": [
+              "6c416b6b3cca1a4dbcf962f7e092f878438b1e1b670ef72fe8a817dd3039b106",
+              "d0a4205fa67238e89493e1f2ea718bd0fdb5df9093a75fafe2760cb54aae8b26"
+            ],
+            "weighting": "same fullA/N>=3 rows all orders, source-equal ACTIVE source row means"
+          },
+          "saved_contractions": [
+            [
+              -0.6320027790158155,
+              0.7749661201086705
+            ],
+            [
+              0.20471386723523835,
+              -0.9788218594624831
+            ],
+            [
+              0.7653302626741408,
+              -0.643637777818495
+            ]
+          ],
+          "spectral": {
+            "admitted": true,
+            "reason": "admitted",
+            "contractions": [
+              {
+                "index": 0,
+                "admitted": true,
+                "reason": null,
+                "eigenvalues": [
+                  -0.2802605542346942,
+                  0.4232238953275488
+                ],
+                "gap": 0.703484449562243,
+                "projection_displacement": 1.1102230246251565e-16,
+                "raw_weight_sum": 0.9999999999999998,
+                "reconstruction_relative_errors": [
+                  0.0,
+                  2.6926863520719046e-16,
+                  5.054150801465867e-16,
+                  3.3886049850898737e-16,
+                  6.190044642433514e-16
+                ]
+              },
+              {
+                "index": 1,
+                "admitted": true,
+                "reason": null,
+                "eigenvalues": [
+                  -0.6829379277880525,
+                  -0.0911700644391919
+                ],
+                "gap": 0.5917678633488606,
+                "projection_displacement": 1.1102230246251565e-16,
+                "raw_weight_sum": 0.9999999999999998,
+                "reconstruction_relative_errors": [
+                  0.0,
+                  1.3191415199864766e-16,
+                  6.11152143538736e-16,
+                  3.9450288565663177e-16,
+                  6.142701349784826e-16
+                ]
+              },
+              {
+                "index": 2,
+                "admitted": true,
+                "reason": null,
+                "eigenvalues": [
+                  -0.2913957676953361,
+                  0.4130882525509821
+                ],
+                "gap": 0.7044840202463182,
+                "projection_displacement": 2.220446049250313e-16,
+                "raw_weight_sum": 0.9999999999999996,
+                "reconstruction_relative_errors": [
+                  7.850462293418875e-17,
+                  1.3191415199864766e-16,
+                  2.451623247322814e-16,
+                  1.769641238292713e-16,
+                  5.93113280587784e-16
+                ]
+              }
+            ],
+            "negative_eigenvalue_mass": 0.0,
+            "M2_eigenvalues": [
+              0.12499999999999997,
+              0.5
+            ],
+            "selected_contraction": 2,
+            "reconstruction_score": 5.93113280587784e-16
+          },
+          "cube": {
+            "admitted": true,
+            "reason": "admitted",
+            "candidates": 2,
+            "required_candidates": 2,
+            "material_ties": 2,
+            "gauge_classes": 1,
+            "gauge_copies": [
+              {
+                "assignment": [
+                  1,
+                  0
+                ],
+                "representative": 0,
+                "coefficient_distance": 2.220446049250313e-16
+              }
+            ],
+            "retained_ties": 1,
+            "natural_bound_rejections": 0,
+            "maximum_coefficient_projection_displacement": 0.0,
+            "maximum_functional_projection_displacement": 0.0
+          },
+          "assignment_index": 0,
+          "assignment": [
+            0,
+            1
+          ],
+          "spin_projection_displacement": 0.0,
+          "functional_projection_displacement": 0.0
+        },
+        "initializer_frontend_work": {
+          "raw_batches": 40,
+          "tail_role_rows": 324,
+          "current_front_forwards": 10,
+          "functional_tail_state_copy_bytes": 283576330,
+          "tail_input_transfer_bytes": 196344000
+        },
+        "alpha0_semantics": "full conditional GEM",
+        "status": "finite budget exhausted; actual scientific benefit UNMEASURED"
+      },
+      "flat_continuation": {
+        "initial_objective": 1.1801525417541714,
+        "final_objective": 1.180152425751345,
+        "components": {
+          "native_risk": 0.9521024201763933,
+          "conditional_loss": 1.37846138087082,
+          "ridge": 0.09020386748786963
+        },
+        "events": [
+          {
+            "outer": 0,
+            "joint_step": 0,
+            "accepted": true,
+            "before": 1.1801525417541714,
+            "after": 1.180152436736738,
+            "trials": [
+              {
+                "step": 0.0001,
+                "objective": 1.180152436736738
+              }
+            ],
+            "gradient_norm": 0.03241403955081308,
+            "gradient_factor": 1.0
+          },
+          {
+            "outer": 0,
+            "native_visit": 0,
+            "phase": "native_B_GN_QP",
+            "B_gene_index": 0,
+            "panel_gene": "B",
+            "before": 1.1801524367367222,
+            "after": 1.180152425751345,
+            "accepted": true,
+            "dimension": 2,
+            "observed_entries": 25,
+            "retries": [
+              {
+                "retry": 0,
+                "damping": 0.00117326367156299,
+                "QP": {
+                  "status": "approximate_QP_box_stationarity",
+                  "iterations": 2,
+                  "scalar_step": 0.4263122283067932,
+                  "projected_KKT": 2.1536070505973378e-08,
+                  "quadratic": -1.09798802376949e-08,
+                  "history": [
+                    -1.0979880039560873e-08,
+                    -1.09798802376949e-08
+                  ],
+                  "matrix_eigenvalue_min": 0.0011752636715651522,
+                  "matrix_eigenvalue_max": 2.3456986067975407
+                },
+                "direction_method": "simultaneous_box_QP",
+                "g_dot_d": -2.1959760079121747e-08,
+                "proposals": [
+                  1.180152425751345
+                ],
+                "status": "accepted"
+              }
+            ],
+            "work": {
+              "full_H_cache_fields": 2,
+              "K": 2,
+              "QP_matrix_dimension": 2,
+              "accumulation": "streamed supports, no n*d Jacobian persisted"
+            },
+            "accepted_step": 1.0,
+            "relative_decrease": 9.30843925966407e-09,
+            "reason": "original_full_objective_Armijo_accepted",
+            "retained_native_projected_gradient_norm": 1.2375926582713522e-07,
+            "retained_mapping_step": 0.4120096883382377,
+            "approximate_native_box_stationarity": true,
+            "retained_bound_hits": 0,
+            "jacobian_gram_eigenvalues": [
+              1.081166406402545e-15,
+              1.1720343981659336
+            ],
+            "retained_components": {
+              "native_risk": 0.9521024201763933,
+              "conditional_loss": 1.37846138087082,
+              "ridge": 0.09020386748786963
+            }
+          }
+        ],
+        "frontend_work": {
+          "raw_batches": 64,
+          "tail_role_rows": 486,
+          "current_front_forwards": 16,
+          "functional_tail_state_copy_bytes": 453722128,
+          "tail_input_transfer_bytes": 294516000
+        },
+        "initialization": {
+          "status": "SPECTRAL_CUBE_ADMITTED",
+          "reason": "admitted",
+          "spectral_spec": {
+            "seed": 405039,
+            "contractions": 3,
+            "auxiliary_cap": 128,
+            "minimum_sources": 1,
+            "minimum_rows": 8,
+            "rank_floor": 1e-07,
+            "negative_mass_tolerance": 1e-06,
+            "gap_floor": 1e-06,
+            "column_sum_floor": 1e-08,
+            "probability_floor": 1e-08,
+            "weight_floor": 1e-06,
+            "negativity_tolerance": 1e-06,
+            "projection_tolerance": 1e-05,
+            "reconstruction_tolerance": 0.05,
+            "cube_tolerance": 0.05,
+            "cube_rank_floor": 1e-06,
+            "natural_projection_tolerance": 1e-06,
+            "cube_candidates": 2000,
+            "cube_ties": 4,
+            "tie_tolerance": 1e-07,
+            "gauge_tolerance": 1e-09,
+            "h_steps": 1,
+            "b_steps": 1,
+            "total_steps": 1
+          },
+          "warm_events": [
+            {
+              "phase": "full_H_conditional_U_fixed",
+              "phase_iteration": 0,
+              "accepted": true,
+              "before": 1.4686652721611513,
+              "after": 1.4686652693115463,
+              "trials": [
+                {
+                  "step": 0.0001,
+                  "objective": 1.4686652693115463
+                }
+              ],
+              "gradient_norm": 0.005371857569690212,
+              "gradient_factor": 1.0
+            },
+            {
+              "warm_stage": "full_B_GN",
+              "phase_iteration": 0,
+              "phase": "native_B_GN_QP",
+              "B_gene_index": 0,
+              "panel_gene": "B",
+              "before": 1.0425212410183033,
+              "after": 1.0423064841282292,
+              "accepted": true,
+              "dimension": 2,
+              "observed_entries": 25,
+              "retries": [
+                {
+                  "retry": 0,
+                  "damping": 0.0012050467929845396,
+                  "QP": {
+                    "status": "approximate_QP_box_stationarity",
+                    "iterations": 2,
+                    "scalar_step": 0.41505889577971183,
+                    "projected_KKT": 2.5403828851441378e-08,
+                    "quadratic": -0.00021466035562763802,
+                    "history": [
+                      -0.0002146603556273696,
+                      -0.00021466035562763802
+                    ],
+                    "matrix_eigenvalue_min": 0.0012070467929849687,
+                    "matrix_eigenvalue_max": 2.4092966327620635
+                  },
+                  "direction_method": "simultaneous_box_QP",
+                  "g_dot_d": -0.00042932071125473926,
+                  "proposals": [
+                    1.0423064841282292
+                  ],
+                  "status": "accepted"
+                }
+              ],
+              "work": {
+                "full_H_cache_fields": 2,
+                "K": 2,
+                "QP_matrix_dimension": 2,
+                "accumulation": "streamed supports, no n*d Jacobian persisted"
+              },
+              "accepted_step": 1.0,
+              "relative_decrease": 0.00020599761580333852,
+              "reason": "original_full_objective_Armijo_accepted",
+              "retained_native_projected_gradient_norm": 0.00022692539089908732,
+              "retained_mapping_step": 0.4119225827460159,
+              "approximate_native_box_stationarity": false,
+              "retained_bound_hits": 0,
+              "jacobian_gram_eigenvalues": [
+                2.0968470015869656e-16,
+                1.1722619017104128
+              ],
+              "retained_components": {
+                "native_risk": 0.9521026165036024,
+                "conditional_loss": 0.0,
+                "ridge": 0.09020386762462686
+              }
+            },
+            {
+              "phase": "full_total_native",
+              "phase_iteration": 0,
+              "accepted": true,
+              "before": 1.0423064841282292,
+              "after": 1.0423064032554916,
+              "trials": [
+                {
+                  "step": 0.0001,
+                  "objective": 1.0423064032554916
+                }
+              ],
+              "gradient_norm": 0.028440161711667154,
+              "gradient_factor": 1.0
+            }
+          ],
+          "actual_h_steps": 1,
+          "actual_B_passes": 1,
+          "actual_total_steps": 1,
+          "RNA_consumption": "fitting-only factorial moments, completeA conditional warm, observed nativeB/total; no oracle",
+          "alpha0_semantics": "any moment/H warm ancestry remains auxiliary teaching even if later alpha0",
+          "moments_metadata": {
+            "active_sources": [
+              "constructed_patient0",
+              "constructed_patient1"
+            ],
+            "eligible_rows": 24,
+            "eligible_N3_by_source": {
+              "constructed_patient0": 8,
+              "constructed_patient1": 16
+            },
+            "complete_A_by_source": {
+              "constructed_patient0": 8,
+              "constructed_patient1": 16
+            },
+            "zero_eligible_sources": [],
+            "signatures": [
+              "6c416b6b3cca1a4dbcf962f7e092f878438b1e1b670ef72fe8a817dd3039b106",
+              "d0a4205fa67238e89493e1f2ea718bd0fdb5df9093a75fafe2760cb54aae8b26"
+            ],
+            "weighting": "same fullA/N>=3 rows all orders, source-equal ACTIVE source row means"
+          },
+          "saved_contractions": [
+            [
+              -0.6320027790158155,
+              0.7749661201086705
+            ],
+            [
+              0.20471386723523835,
+              -0.9788218594624831
+            ],
+            [
+              0.7653302626741408,
+              -0.643637777818495
+            ]
+          ],
+          "spectral": {
+            "admitted": true,
+            "reason": "admitted",
+            "contractions": [
+              {
+                "index": 0,
+                "admitted": true,
+                "reason": null,
+                "eigenvalues": [
+                  -0.2802605542346942,
+                  0.4232238953275488
+                ],
+                "gap": 0.703484449562243,
+                "projection_displacement": 1.1102230246251565e-16,
+                "raw_weight_sum": 0.9999999999999998,
+                "reconstruction_relative_errors": [
+                  0.0,
+                  2.6926863520719046e-16,
+                  5.054150801465867e-16,
+                  3.3886049850898737e-16,
+                  6.190044642433514e-16
+                ]
+              },
+              {
+                "index": 1,
+                "admitted": true,
+                "reason": null,
+                "eigenvalues": [
+                  -0.6829379277880525,
+                  -0.0911700644391919
+                ],
+                "gap": 0.5917678633488606,
+                "projection_displacement": 1.1102230246251565e-16,
+                "raw_weight_sum": 0.9999999999999998,
+                "reconstruction_relative_errors": [
+                  0.0,
+                  1.3191415199864766e-16,
+                  6.11152143538736e-16,
+                  3.9450288565663177e-16,
+                  6.142701349784826e-16
+                ]
+              },
+              {
+                "index": 2,
+                "admitted": true,
+                "reason": null,
+                "eigenvalues": [
+                  -0.2913957676953361,
+                  0.4130882525509821
+                ],
+                "gap": 0.7044840202463182,
+                "projection_displacement": 2.220446049250313e-16,
+                "raw_weight_sum": 0.9999999999999996,
+                "reconstruction_relative_errors": [
+                  7.850462293418875e-17,
+                  1.3191415199864766e-16,
+                  2.451623247322814e-16,
+                  1.769641238292713e-16,
+                  5.93113280587784e-16
+                ]
+              }
+            ],
+            "negative_eigenvalue_mass": 0.0,
+            "M2_eigenvalues": [
+              0.12499999999999997,
+              0.5
+            ],
+            "selected_contraction": 2,
+            "reconstruction_score": 5.93113280587784e-16
+          },
+          "cube": {
+            "admitted": true,
+            "reason": "admitted",
+            "candidates": 2,
+            "required_candidates": 2,
+            "material_ties": 2,
+            "gauge_classes": 1,
+            "gauge_copies": [
+              {
+                "assignment": [
+                  1,
+                  0
+                ],
+                "representative": 0,
+                "coefficient_distance": 2.220446049250313e-16
+              }
+            ],
+            "retained_ties": 1,
+            "natural_bound_rejections": 0,
+            "maximum_coefficient_projection_displacement": 0.0,
+            "maximum_functional_projection_displacement": 0.0
+          },
+          "assignment_index": 0,
+          "assignment": [
+            0,
+            1
+          ],
+          "spin_projection_displacement": 0.0,
+          "functional_projection_displacement": 0.0,
+          "flat_reference": "ALL learned shared fullfront/LOW copied; HIGH0; entire spectral/warm work charged to both"
+        },
+        "initializer_frontend_work": {
+          "raw_batches": 40,
+          "tail_role_rows": 324,
+          "current_front_forwards": 10,
+          "functional_tail_state_copy_bytes": 283576330,
+          "tail_input_transfer_bytes": 196344000
+        },
+        "alpha0_semantics": "full conditional GEM",
+        "status": "finite budget exhausted; actual scientific benefit UNMEASURED"
+      },
+      "P2_continuations": [
+        {
+          "initial_objective": 1.1904514263031618,
+          "final_objective": 1.1902535483385126,
+          "components": {
+            "native_risk": 0.9537976288639025,
+            "conditional_loss": 1.462532499634626,
+            "ridge": 0.09020266951114764
+          },
+          "events": [
+            {
+              "outer": 0,
+              "joint_step": 0,
+              "accepted": true,
+              "before": 1.1904514263031618,
+              "after": 1.1904475702858088,
+              "trials": [
+                {
+                  "step": 0.0001,
+                  "objective": 1.1904475702858088
+                }
+              ],
+              "gradient_norm": 0.1973568326442426,
+              "gradient_factor": 1.0
+            },
+            {
+              "outer": 0,
+              "native_visit": 0,
+              "phase": "native_B_GN_QP",
+              "B_gene_index": 0,
+              "panel_gene": "B",
+              "before": 1.1904475665437875,
+              "after": 1.1902535483385126,
+              "accepted": true,
+              "dimension": 3,
+              "observed_entries": 25,
+              "retries": [
+                {
+                  "retry": 0,
+                  "damping": 0.000801766347793072,
+                  "QP": {
+                    "status": "finite_QP_budget_exhausted",
+                    "iterations": 8,
+                    "scalar_step": 0.4161303503921737,
+                    "projected_KKT": 4.582704864545537e-05,
+                    "quadratic": -0.00019396211281985055,
+                    "history": [
+                      -0.00019395566366280215,
+                      -0.0001939565868216719,
+                      -0.00019395750936294676,
+                      -0.00019395843128704003,
+                      -0.00019395935259436457,
+                      -0.00019396027328533302,
+                      -0.00019396119336035757,
+                      -0.00019396211281985055
+                    ],
+                    "matrix_eigenvalue_min": 0.0008037919904892533,
+                    "matrix_eigenvalue_max": 2.4030931631340278
+                  },
+                  "direction_method": "simultaneous_box_QP",
+                  "g_dot_d": -0.0003879168625740801,
+                  "proposals": [
+                    1.1902535483385126
+                  ],
+                  "status": "accepted"
+                }
+              ],
+              "work": {
+                "full_H_cache_fields": 2,
+                "K": 4,
+                "QP_matrix_dimension": 3,
+                "accumulation": "streamed supports, no n*d Jacobian persisted"
+              },
+              "accepted_step": 1.0,
+              "relative_decrease": 0.000162979211119866,
+              "reason": "original_full_objective_Armijo_accepted",
+              "retained_native_projected_gradient_norm": 0.00020026655557664922,
+              "retained_mapping_step": 0.41766278485695785,
+              "approximate_native_box_stationarity": false,
+              "retained_bound_hits": 0,
+              "jacobian_gram_eigenvalues": [
+                1.2501641406120544e-08,
+                1.7654317256973005e-06,
+                1.1709919417870143
+              ],
+              "retained_components": {
+                "native_risk": 0.9537976288639025,
+                "conditional_loss": 1.462532499634626,
+                "ridge": 0.09020266951114764
+              }
+            }
+          ],
+          "frontend_work": {
+            "raw_batches": 64,
+            "tail_role_rows": 486,
+            "current_front_forwards": 16,
+            "functional_tail_state_copy_bytes": 453722128,
+            "tail_input_transfer_bytes": 294516000
+          },
+          "initialization": {
+            "status": "SEEDED_FALLBACK",
+            "reason": "spectral_P_rank_or_auxiliary_cap_unsupported",
+            "spectral_spec": {
+              "seed": 405039,
+              "contractions": 3,
+              "auxiliary_cap": 128,
+              "minimum_sources": 1,
+              "minimum_rows": 8,
+              "rank_floor": 1e-07,
+              "negative_mass_tolerance": 1e-06,
+              "gap_floor": 1e-06,
+              "column_sum_floor": 1e-08,
+              "probability_floor": 1e-08,
+              "weight_floor": 1e-06,
+              "negativity_tolerance": 1e-06,
+              "projection_tolerance": 1e-05,
+              "reconstruction_tolerance": 0.05,
+              "cube_tolerance": 0.05,
+              "cube_rank_floor": 1e-06,
+              "natural_projection_tolerance": 1e-06,
+              "cube_candidates": 2000,
+              "cube_ties": 4,
+              "tie_tolerance": 1e-07,
+              "gauge_tolerance": 1e-09,
+              "h_steps": 1,
+              "b_steps": 1,
+              "total_steps": 1
+            },
+            "warm_events": [],
+            "actual_h_steps": 0,
+            "actual_B_passes": 0,
+            "actual_total_steps": 0,
+            "RNA_consumption": "fitting-only factorial moments, completeA conditional warm, observed nativeB/total; no oracle",
+            "alpha0_semantics": "any moment/H warm ancestry remains auxiliary teaching even if later alpha0"
+          },
+          "initializer_frontend_work": {
+            "raw_batches": 0,
+            "tail_role_rows": 0,
+            "current_front_forwards": 0,
+            "functional_tail_state_copy_bytes": 0,
+            "tail_input_transfer_bytes": 0
+          },
+          "alpha0_semantics": "full conditional GEM",
+          "status": "finite budget exhausted; actual scientific benefit UNMEASURED"
+        },
+        {
+          "initial_objective": 1.1904514263031618,
+          "final_objective": 1.1902535424495015,
+          "components": {
+            "native_risk": 0.9537976229794525,
+            "conditional_loss": 1.4625324995420597,
+            "ridge": 0.090202669515843
+          },
+          "events": [
+            {
+              "outer": 0,
+              "joint_step": 0,
+              "accepted": true,
+              "before": 1.1904514263031618,
+              "after": 1.1904475701659256,
+              "trials": [
+                {
+                  "step": 0.0001,
+                  "objective": 1.1904475701659256
+                }
+              ],
+              "gradient_norm": 0.19735992682372575,
+              "gradient_factor": 1.0
+            },
+            {
+              "outer": 0,
+              "native_visit": 0,
+              "phase": "native_B_GN_QP",
+              "B_gene_index": 0,
+              "panel_gene": "B",
+              "before": 1.1904475664241394,
+              "after": 1.1902535424495015,
+              "accepted": true,
+              "dimension": 4,
+              "observed_entries": 25,
+              "retries": [
+                {
+                  "retry": 0,
+                  "damping": 0.0006017573758401468,
+                  "QP": {
+                    "status": "finite_QP_budget_exhausted",
+                    "iterations": 8,
+                    "scalar_step": 0.416038599976496,
+                    "projected_KKT": 4.585445851335487e-05,
+                    "quadratic": -0.0001939838778329349,
+                    "history": [
+                      -0.0001939763135807857,
+                      -0.00019397739581817906,
+                      -0.00019397847751180275,
+                      -0.00019397955866193008,
+                      -0.00019398063926883406,
+                      -0.00019398171933278767,
+                      -0.0001939827988540637,
+                      -0.0001939838778329349
+                    ],
+                    "matrix_eigenvalue_min": 0.0006019240139506981,
+                    "matrix_eigenvalue_max": 2.403623125490026
+                  },
+                  "direction_method": "simultaneous_box_QP",
+                  "g_dot_d": -0.0003879591173238602,
+                  "proposals": [
+                    1.1902535424495015
+                  ],
+                  "status": "accepted"
+                }
+              ],
+              "work": {
+                "full_H_cache_fields": 2,
+                "K": 4,
+                "QP_matrix_dimension": 4,
+                "accumulation": "streamed supports, no n*d Jacobian persisted"
+              },
+              "accepted_step": 1.0,
+              "relative_decrease": 0.0001629840575176833,
+              "reason": "original_full_objective_Armijo_accepted",
+              "retained_native_projected_gradient_norm": 0.00019754211093635124,
+              "retained_mapping_step": 0.41080447966385614,
+              "approximate_native_box_stationarity": false,
+              "retained_bound_hits": 0,
+              "jacobian_gram_eigenvalues": [
+                6.437441187236161e-14,
+                1.3811342964597072e-08,
+                2.0024186050752895e-06,
+                1.171333843671173
+              ],
+              "retained_components": {
+                "native_risk": 0.9537976229794525,
+                "conditional_loss": 1.4625324995420597,
+                "ridge": 0.090202669515843
+              }
+            }
+          ],
+          "frontend_work": {
+            "raw_batches": 64,
+            "tail_role_rows": 486,
+            "current_front_forwards": 16,
+            "functional_tail_state_copy_bytes": 453722128,
+            "tail_input_transfer_bytes": 294516000
+          },
+          "initialization": {
+            "status": "SEEDED_FALLBACK",
+            "reason": "spectral_P_rank_or_auxiliary_cap_unsupported",
+            "spectral_spec": {
+              "seed": 405039,
+              "contractions": 3,
+              "auxiliary_cap": 128,
+              "minimum_sources": 1,
+              "minimum_rows": 8,
+              "rank_floor": 1e-07,
+              "negative_mass_tolerance": 1e-06,
+              "gap_floor": 1e-06,
+              "column_sum_floor": 1e-08,
+              "probability_floor": 1e-08,
+              "weight_floor": 1e-06,
+              "negativity_tolerance": 1e-06,
+              "projection_tolerance": 1e-05,
+              "reconstruction_tolerance": 0.05,
+              "cube_tolerance": 0.05,
+              "cube_rank_floor": 1e-06,
+              "natural_projection_tolerance": 1e-06,
+              "cube_candidates": 2000,
+              "cube_ties": 4,
+              "tie_tolerance": 1e-07,
+              "gauge_tolerance": 1e-09,
+              "h_steps": 1,
+              "b_steps": 1,
+              "total_steps": 1
+            },
+            "warm_events": [],
+            "actual_h_steps": 0,
+            "actual_B_passes": 0,
+            "actual_total_steps": 0,
+            "RNA_consumption": "fitting-only factorial moments, completeA conditional warm, observed nativeB/total; no oracle",
+            "alpha0_semantics": "any moment/H warm ancestry remains auxiliary teaching even if later alpha0",
+            "flat_reference": "ALL learned shared fullfront/LOW copied; HIGH0; entire spectral/warm work charged to both"
+          },
+          "initializer_frontend_work": {
+            "raw_batches": 0,
+            "tail_role_rows": 0,
+            "current_front_forwards": 0,
+            "functional_tail_state_copy_bytes": 0,
+            "tail_input_transfer_bytes": 0
+          },
+          "alpha0_semantics": "full conditional GEM",
+          "status": "finite budget exhausted; actual scientific benefit UNMEASURED"
+        }
+      ],
+      "PGF_warm_report": {
+        "kind": "full197_identity_PGF_native_shared_warm",
+        "initializer_steps": 1,
+        "initial_objective": 1.0551884319158675,
+        "final_objective": 1.0392220816709816,
+        "trace": [
+          {
+            "initializer_iteration": 0,
+            "accepted": true,
+            "before": 1.0551884319158675,
+            "after": 1.0551509781550696,
+            "trials": [
+              {
+                "step": 0.0001,
+                "objective": 1.0551509781550696
+              }
+            ],
+            "gradient_norm": 0.6237908285108807,
+            "gradient_factor": 1.0
+          }
+        ],
+        "native_head": {
+          "kind": "bounded_native_head_coordinate_solver",
+          "accepted": true,
+          "before": 1.0551509781550696,
+          "after": 1.0392220816709816,
+          "proposed_after": 1.0392220816709816,
+          "total_gene_sweeps": 24,
+          "max_projected_gradient_residual_proposal": 0.0066294053432433,
+          "converged_proposal": false
+        },
+        "frontend_work": {
+          "raw_batches": 72,
+          "tail_role_rows": 594,
+          "current_front_forwards": 18,
+          "functional_tail_state_copy_bytes": 510437394,
+          "tail_input_transfer_bytes": 359964000
+        },
+        "RNA_teaching": true,
+        "inheritance": "native loss after this warm is WARMSTART_ONLY_TEACHING, not overall native-only"
+      },
+      "PGF_modes": {
+        "full": {
+          "initial": 1.0344487156375368,
+          "final": 0.9848473673734228,
+          "teaching": "FULL_PGF_TEACHING"
+        },
+        "diagonal": {
+          "initial": 1.0368927751115242,
+          "final": 0.9873066861697738,
+          "teaching": "FULL_PGF_TEACHING"
+        },
+        "identity": {
+          "initial": 1.0379024278554123,
+          "final": 0.9883041678385002,
+          "teaching": "FULL_PGF_TEACHING"
+        }
+      },
+      "fresh_query_child_pid": 36304,
+      "cuda_fixture_peak_allocated_bytes": 290599936,
+      "cuda_fixture_peak_reserved_bytes": 346030080,
+      "compute_seconds": 45.4704442000002,
+      "source_pins_after": {
+        "d405_full_h_v039.py": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
+        "d405_full_h_fit_v039.py": "c68f0261b6bf18ff25cb6924cfa97181f35cbfa828ec9912631dc84cbe203bee"
+      },
+      "passed": true
+    }
+  ],
+  "latest_passed": true,
+  "additional_targeted_gradient_cap_probe": {
+    "name": "active common gradient clip mixed CPU32/64 parameters",
+    "passed": true,
+    "input": [
+      1,
+      2
+    ],
+    "objective": "0.5*(p^2+q^2)",
+    "gradient_cap": 0.1,
+    "initial_step": 0.1,
+    "expected_common_factor": 0.044721359549995794,
+    "actual_parameter_values": [
+      0.9955278635025024,
+      1.9910557280900008
+    ],
+    "receipt": {
+      "accepted": true,
+      "before": 2.5,
+      "after": 2.47768931968493,
+      "trials": [
+        {
+          "step": 0.1,
+          "objective": 2.47768931968493
+        }
+      ],
+      "gradient_norm": 2.23606797749979,
+      "gradient_factor": 0.044721359549995794
+    },
+    "scope": "targeted changed helper branch, no frontend or scientific fit"
+  }
+}

@@ -162,6 +162,17 @@ ranking or20% claim from F audit; all F/H historical adaptive use preserved.
 Only after actual input/assay closure and fitting adequacy/budget can one new
 prospective minimum REAL grouped contrast be frozen. Do not restart old44fit/S0.
 Current source/constraints: work/research_hub_20261016/d405_integration_v039.md.
+Full-H adapter now has30 actual ORIGINAL14/constructed197 interface checks,
+including preferred warm+HIGH/reference persistence. Actual F1129 ID/provider
+bindings and cleanoriginal14 bytes verified. Next authorized bounded H-only
+resource probe: existing A1+B1+D1 (largest3 F bynative-node count952), full197
+roles/shared originaltail/currentWalsh128-output shape, noRNA/prediction scores,
+nooptimizer/parameter update. Decode existing F prefixes only, no newprefix
+extraction/images/encoder/download/server. ExplicitCUDA0 float32 unit_batch4,
+checkpointing; preflight>=4GiB freeGPU/5GiB availablehost, ownGPUcap60%, finite
+240s deadline and observedRAM/GPU/time. Ifnotadmitted, reportexactfailure; do not
+reduceHsupport/tokens toclaimgreen. HheldE-H stayssealed, C1excluded fromnorm.
+This is numerical/resource evidence only; no scientificfit/cardrelease.
 Both full goals ACTIVE/UNPROVEN; original resource/failure boundaries persist.
 V038 checkpoint below retains its historical version scope.
 

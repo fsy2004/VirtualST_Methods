@@ -1,0 +1,1852 @@
+{
+  "attempts": [
+    {
+      "schema": "d405.conditional_moment.independent_check.v039",
+      "checks": [
+        {
+          "name": "frozen dependency d405_full_h_v039.py",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "frozen dependency d405_full_h_fit_v039.py",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "frozen dependency d405_full_native_solver_v039.py",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "same A8 deterministic64directions and192actual targets",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "all singletons pairs and no constant full direction",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "ordered molecule enumeration conditional_source0",
+          "passed": true,
+          "detail": {
+            "max_error": 0.0,
+            "scalar_targets_compared": 384
+          }
+        },
+        {
+          "name": "full A order eligibility N0 masks and boundedness conditional_source0",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "ordered molecule enumeration conditional_source1",
+          "passed": true,
+          "detail": {
+            "max_error": 0.0,
+            "scalar_targets_compared": 512
+          }
+        },
+        {
+          "name": "full A order eligibility N0 masks and boundedness conditional_source1",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "large-count stable product agrees exact integer rational",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "without-replacement conditional moment population identity",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "budget cannot silently discard singleton pair information",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "pid": 36732,
+      "source_pins": {
+        "d405_full_h_v039.py": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
+        "d405_full_h_fit_v039.py": "0a173fbccd5ade1e4d244bd16b39779106175c4a94d8b9d5185047b606671590",
+        "d405_full_native_solver_v039.py": "004a9f4cfd6a7db1fe71a4715724b3e763826adeee310316042b2558ab3f5cfa",
+        "d405_conditional_moment_v039.py": "40dd7cacf679bc19586353db4e724f0472d3a4db1f241b2ac190f888415f2470",
+        "d405_conditional_moment_v039_check.py": "84db70e5f8369efc156ca3ec713013f27599d310c5483059618535a9f8ba4551"
+      },
+      "scope": "only invented A8 count/full197 fields plus actual bounded original14; no F/H numeric data or real fit/ranking/resource admission",
+      "teacher_feature_count": "64directions x3orders =192 targets, NOT64probes and NOT equal feature count to legacy64PGF",
+      "scientific_goal_status": "both UNPROVEN",
+      "phase": "real_original14_plus_constructed_full197_only",
+      "passed": false,
+      "failure": "Traceback (most recent call last):\n  File \"C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_conditional_moment_v039_check.py\", line 248, in <module>\n    try:main(receipt);receipt['passed']=True\n        ^^^^^^^^^^^^^\n  File \"C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_conditional_moment_v039_check.py\", line 171, in main\n    torch.cuda.reset_peak_memory_stats(0)\n  File \"C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\torch\\cuda\\memory.py\", line 370, in reset_peak_memory_stats\n    return torch._C._cuda_resetPeakMemoryStats(device)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Invalid device argument \n"
+    },
+    {
+      "schema": "d405.conditional_moment.independent_check.v039",
+      "checks": [
+        {
+          "name": "frozen dependency d405_full_h_v039.py",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "frozen dependency d405_full_h_fit_v039.py",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "frozen dependency d405_full_native_solver_v039.py",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "same A8 deterministic64directions and192actual targets",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "all singletons pairs and no constant full direction",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "ordered molecule enumeration conditional_source0",
+          "passed": true,
+          "detail": {
+            "max_error": 0.0,
+            "scalar_targets_compared": 384
+          }
+        },
+        {
+          "name": "full A order eligibility N0 masks and boundedness conditional_source0",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "ordered molecule enumeration conditional_source1",
+          "passed": true,
+          "detail": {
+            "max_error": 0.0,
+            "scalar_targets_compared": 512
+          }
+        },
+        {
+          "name": "full A order eligibility N0 masks and boundedness conditional_source1",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "large-count stable product agrees exact integer rational",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "without-replacement conditional moment population identity",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "budget cannot silently discard singleton pair information",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual full conditional warm native batched head and192targets",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "generic predictor has no programme hypercube decoder",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "independent all-panel native conditional quadratic penalties",
+          "passed": true,
+          "detail": {
+            "actual": 0.6496165729845995,
+            "reference": 0.6496165729845995
+          }
+        },
+        {
+          "name": "independent complete frontend A C objective gradient",
+          "passed": true,
+          "detail": {
+            "max_relative_error": 0.0
+          }
+        },
+        {
+          "name": "source order precision fixed SPD with actual eligible fallback",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "fullgamma1 exactly diagonal with same moment masks",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "unobserved moment sentinel never enters arithmetic",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "declared per-output independent native and encoder penalties",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "weight modes share exact initialized full front A C",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual all-panel finite continuation original composite guards",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "native solver covers every original panel gene with observed masks",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "shared warm and fixed precision not refitted by continuation",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual changed RNA count signature rejects warm",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "held source cannot enter weighting",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "same original full native output panel no target N input",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "C Omega targets discarded from prediction artifact",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "fresh process weights-only full identity reference query without RNA total",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "source dependencies stayed frozen during check",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "pid": 13492,
+      "source_pins": {
+        "d405_full_h_v039.py": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
+        "d405_full_h_fit_v039.py": "0a173fbccd5ade1e4d244bd16b39779106175c4a94d8b9d5185047b606671590",
+        "d405_full_native_solver_v039.py": "004a9f4cfd6a7db1fe71a4715724b3e763826adeee310316042b2558ab3f5cfa",
+        "d405_conditional_moment_v039.py": "40dd7cacf679bc19586353db4e724f0472d3a4db1f241b2ac190f888415f2470",
+        "d405_conditional_moment_v039_check.py": "f550c366b735a261b35719db2b4f962e694b168762abe10375da1ce6d973e9db"
+      },
+      "scope": "only invented A8 count/full197 fields plus actual bounded original14; no F/H numeric data or real fit/ranking/resource admission",
+      "teacher_feature_count": "64directions x3orders =192 targets, NOT64probes and NOT equal feature count to legacy64PGF",
+      "scientific_goal_status": "both UNPROVEN",
+      "phase": "native_predictor_artifact_and_new_fullH_query",
+      "runtime": {
+        "torch": "2.6.0+cu124",
+        "device": "cuda:0",
+        "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "cuda_free_total_bytes": [
+          7451181056,
+          8585216000
+        ]
+      },
+      "original14_receipt": {
+        "authorization_id": "D405_EXISTING_ORIGINAL14_BOUNDED_INTERFACE_READ",
+        "source_identity": "D405_FULL_H_ORIGINAL14_INTERFACE_CONSTRUCTION",
+        "file_bytes_read": 28359424,
+        "file_hash_bytes": 28359424,
+        "raw_parameter_hash_bytes": 28357632,
+        "selected_members": 14,
+        "initial_tail_identity": "49d56553767d448045ff70a678b7e1ef99856da07c1300e22824325a8dd663e0",
+        "status": "SELECTED_ORIGINAL_MATERIAL_VERIFIED_NO_ENCODER_EXECUTION",
+        "scope": "existing original14 only; no model forward or raw tokens/RNA/held arrays"
+      },
+      "fit_spec": {
+        "seed": 405,
+        "initializer_steps": 1,
+        "outer_steps": 1,
+        "inner_steps": 1,
+        "backtracks": 2,
+        "initial_step": 0.0001,
+        "gradient_cap": 5.0,
+        "alpha": 0.1,
+        "pgf_weight": 0.1,
+        "predictor_penalty": 1e-06,
+        "template_penalty": 1e-05,
+        "private_penalty": 0.001,
+        "nnls_sweeps": 100,
+        "nnls_kkt_tolerance": 1e-08,
+        "pseudocount": 0.5,
+        "maximum_probes": 64,
+        "probe_candidate_cap": 1000000,
+        "include_triples": false,
+        "native_solver": "batched",
+        "native_gene_block": 4,
+        "native_row_block": 2,
+        "native_qp_steps": 6,
+        "native_guard_tolerance": 1e-09,
+        "native_A_penalty": 0.01,
+        "encoder_penalty": 1e-06,
+        "native_A_normalization": "per_output",
+        "probe_recipe": "auto"
+      },
+      "warm_report": {
+        "initial_objective": 0.6588208884198478,
+        "final_objective": 0.649044466305492,
+        "initializer_steps": 1,
+        "events": [
+          {
+            "initializer_iteration": 0,
+            "accepted": true,
+            "before": 0.6588208884198478,
+            "after": 0.6588205012307992,
+            "trials": [
+              {
+                "step": 0.0001,
+                "objective": 0.6588205012307992
+              }
+            ],
+            "gradient_norm": 0.062341470733327575,
+            "gradient_factor": 1.0
+          }
+        ],
+        "native_head": {
+          "kind": "batched_masked_native_A_projected_NNLS",
+          "accepted": true,
+          "before": 0.6588205012307992,
+          "after": 0.649044466305492,
+          "proposed_after": 0.649044466305492,
+          "predicted_separable_after": 0.6490444663054922,
+          "effective_A_penalty": 0.0009090909090909091,
+          "full_guard_tolerance": 1.658820501230799e-09,
+          "blocks": [
+            {
+              "begin": 0,
+              "stop": 4,
+              "valid": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "observed_entries": [
+                8,
+                8,
+                8,
+                8
+              ],
+              "original_Fg_before": [
+                0.05861611155050969,
+                0.11429111388466168,
+                0.05079604606019721,
+                0.12475413522957277
+              ],
+              "original_Fg_after": [
+                0.05784018173135837,
+                0.11426038633137107,
+                0.048534595975713336,
+                0.12458149717559572
+              ],
+              "iterations": [
+                6,
+                6,
+                6,
+                6
+              ],
+              "projected_KKT": [
+                0.002115390902943993,
+                0.00036207250817196714,
+                0.003681417573219309,
+                0.0007281196449934963
+              ],
+              "approximate_stationarity": [
+                false,
+                false,
+                false,
+                false
+              ],
+              "bound_hits": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "begin": 4,
+              "stop": 8,
+              "valid": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "observed_entries": [
+                8,
+                8,
+                8,
+                8
+              ],
+              "original_Fg_before": [
+                0.07666575630364775,
+                0.05079604220182495,
+                0.008343354749484621,
+                0.03150052353652877
+              ],
+              "original_Fg_after": [
+                0.07648423786463815,
+                0.0468500995921695,
+                0.007979346486875769,
+                0.031146738672655494
+              ],
+              "iterations": [
+                6,
+                6,
+                6,
+                6
+              ],
+              "projected_KKT": [
+                0.0009950080015869469,
+                0.003392259070941932,
+                0.000701549560138473,
+                0.0009583618220494927
+              ],
+              "approximate_stationarity": [
+                false,
+                false,
+                false,
+                false
+              ],
+              "bound_hits": [
+                0,
+                1,
+                1,
+                0
+              ]
+            },
+            {
+              "begin": 8,
+              "stop": 11,
+              "valid": [
+                true,
+                true,
+                true
+              ],
+              "observed_entries": [
+                7,
+                8,
+                8
+              ],
+              "original_Fg_before": [
+                0.0,
+                0.04175966311583596,
+                0.0
+              ],
+              "original_Fg_after": [
+                0.0,
+                0.0400696278765789,
+                0.0
+              ],
+              "iterations": [
+                1,
+                6,
+                1
+              ],
+              "projected_KKT": [
+                0.0,
+                0.0031808761622663935,
+                0.0
+              ],
+              "approximate_stationarity": [
+                true,
+                false,
+                true
+              ],
+              "bound_hits": [
+                2,
+                0,
+                2
+              ]
+            }
+          ],
+          "work": {
+            "gene_block": 4,
+            "row_block": 2,
+            "full_composite_evaluations": 2,
+            "transient": "gene_block*K*K + row_block*gene_block + row_block*K, float64",
+            "actual_H_cache_fields": 2,
+            "Python_gene_coordinate_loops": 0
+          },
+          "status": "finite monotone per-gene quadratic budgets with full-F rollback guard, not exact NNLS convergence"
+        },
+        "frontend_work": {
+          "raw_batches": 25,
+          "tail_role_rows": 120,
+          "current_front_forwards": 10,
+          "functional_tail_state_copy_bytes": 283576330,
+          "tail_input_transfer_bytes": 72720000
+        },
+        "teaching": "conditional moment RNA warm; later beta0 is WARMSTART_ONLY_TEACHING",
+        "auxiliary": [
+          "a0",
+          "a1",
+          "a2",
+          "a3",
+          "a4",
+          "a5",
+          "a6",
+          "a7"
+        ],
+        "directions": 64,
+        "targets": 192
+      },
+      "mode_reports": {
+        "full": {
+          "initial_objective": 0.6496165729845995,
+          "final_objective": 0.6447977285142594,
+          "components": {
+            "native_risk": 0.5246258745112419,
+            "conditional_moment_loss": 0.11415436947088363,
+            "penalty": 0.10875641705592916,
+            "native_A_penalty": 0.0009090909090909091,
+            "encoder_penalty": 1e-06
+          },
+          "events": [
+            {
+              "outer": 0,
+              "before": 0.6496165729845995,
+              "after": 0.6447977285142594,
+              "proposed": 0.6447977285142594,
+              "accepted": true,
+              "joint_steps": [
+                {
+                  "accepted": true,
+                  "before": 0.6496165729845995,
+                  "after": 0.6476903699194725,
+                  "trials": [
+                    {
+                      "step": 0.0001,
+                      "objective": 0.6506866358863955
+                    },
+                    {
+                      "step": 5e-05,
+                      "objective": 0.6476903699194725
+                    }
+                  ],
+                  "gradient_norm": 33.31576259839291,
+                  "gradient_factor": 0.15007911000786128
+                }
+              ],
+              "native_head": {
+                "kind": "batched_masked_native_A_projected_NNLS",
+                "accepted": true,
+                "before": 0.6476903699194725,
+                "after": 0.6447977285142594,
+                "proposed_after": 0.6447977285142594,
+                "predicted_separable_after": 0.6447977285142593,
+                "effective_A_penalty": 0.0009090909090909091,
+                "full_guard_tolerance": 1.6476903699194726e-09,
+                "blocks": [
+                  {
+                    "begin": 0,
+                    "stop": 4,
+                    "valid": [
+                      true,
+                      true,
+                      true,
+                      true
+                    ],
+                    "observed_entries": [
+                      8,
+                      8,
+                      8,
+                      8
+                    ],
+                    "original_Fg_before": [
+                      0.057416153490399,
+                      0.1142041706049773,
+                      0.04748575489657497,
+                      0.1245024529027201
+                    ],
+                    "original_Fg_after": [
+                      0.0563508467963984,
+                      0.11402415161590984,
+                      0.04681433782801971,
+                      0.12431395438510462
+                    ],
+                    "iterations": [
+                      6,
+                      6,
+                      6,
+                      6
+                    ],
+                    "projected_KKT": [
+                      0.0024663961341936523,
+                      0.001017726380666357,
+                      5.010849801021166e-05,
+                      0.0010390942538129337
+                    ],
+                    "approximate_stationarity": [
+                      false,
+                      false,
+                      false,
+                      false
+                    ],
+                    "bound_hits": [
+                      0,
+                      0,
+                      1,
+                      0
+                    ]
+                  },
+                  {
+                    "begin": 4,
+                    "stop": 8,
+                    "valid": [
+                      true,
+                      true,
+                      true,
+                      true
+                    ],
+                    "observed_entries": [
+                      8,
+                      8,
+                      8,
+                      8
+                    ],
+                    "original_Fg_before": [
+                      0.07685754103538689,
+                      0.045765937159776934,
+                      0.007900096190663017,
+                      0.031195887389601884
+                    ],
+                    "original_Fg_after": [
+                      0.07661670017440651,
+                      0.04572583631735617,
+                      0.007864798508796601,
+                      0.03116356678838139
+                    ],
+                    "iterations": [
+                      6,
+                      6,
+                      6,
+                      6
+                    ],
+                    "projected_KKT": [
+                      0.0011678384606655559,
+                      1.0986461371489585e-05,
+                      3.697215577595436e-05,
+                      0.0004150934113403964
+                    ],
+                    "approximate_stationarity": [
+                      false,
+                      false,
+                      false,
+                      false
+                    ],
+                    "bound_hits": [
+                      0,
+                      1,
+                      1,
+                      0
+                    ]
+                  },
+                  {
+                    "begin": 8,
+                    "stop": 11,
+                    "valid": [
+                      true,
+                      true,
+                      true
+                    ],
+                    "observed_entries": [
+                      7,
+                      8,
+                      8
+                    ],
+                    "original_Fg_before": [
+                      0.0,
+                      0.04049617844418946,
+                      0.0
+                    ],
+                    "original_Fg_after": [
+                      0.0,
+                      0.04005733829470324,
+                      0.0
+                    ],
+                    "iterations": [
+                      1,
+                      6,
+                      1
+                    ],
+                    "projected_KKT": [
+                      0.0,
+                      0.0015437697475509397,
+                      0.0
+                    ],
+                    "approximate_stationarity": [
+                      true,
+                      false,
+                      true
+                    ],
+                    "bound_hits": [
+                      2,
+                      0,
+                      2
+                    ]
+                  }
+                ],
+                "work": {
+                  "gene_block": 4,
+                  "row_block": 2,
+                  "full_composite_evaluations": 2,
+                  "transient": "gene_block*K*K + row_block*gene_block + row_block*K, float64",
+                  "actual_H_cache_fields": 2,
+                  "Python_gene_coordinate_loops": 0
+                },
+                "status": "finite monotone per-gene quadratic budgets with full-F rollback guard, not exact NNLS convergence"
+              }
+            }
+          ],
+          "initializer": {
+            "initial_objective": 0.6588208884198478,
+            "final_objective": 0.649044466305492,
+            "initializer_steps": 1,
+            "events": [
+              {
+                "initializer_iteration": 0,
+                "accepted": true,
+                "before": 0.6588208884198478,
+                "after": 0.6588205012307992,
+                "trials": [
+                  {
+                    "step": 0.0001,
+                    "objective": 0.6588205012307992
+                  }
+                ],
+                "gradient_norm": 0.062341470733327575,
+                "gradient_factor": 1.0
+              }
+            ],
+            "native_head": {
+              "kind": "batched_masked_native_A_projected_NNLS",
+              "accepted": true,
+              "before": 0.6588205012307992,
+              "after": 0.649044466305492,
+              "proposed_after": 0.649044466305492,
+              "predicted_separable_after": 0.6490444663054922,
+              "effective_A_penalty": 0.0009090909090909091,
+              "full_guard_tolerance": 1.658820501230799e-09,
+              "blocks": [
+                {
+                  "begin": 0,
+                  "stop": 4,
+                  "valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "observed_entries": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "original_Fg_before": [
+                    0.05861611155050969,
+                    0.11429111388466168,
+                    0.05079604606019721,
+                    0.12475413522957277
+                  ],
+                  "original_Fg_after": [
+                    0.05784018173135837,
+                    0.11426038633137107,
+                    0.048534595975713336,
+                    0.12458149717559572
+                  ],
+                  "iterations": [
+                    6,
+                    6,
+                    6,
+                    6
+                  ],
+                  "projected_KKT": [
+                    0.002115390902943993,
+                    0.00036207250817196714,
+                    0.003681417573219309,
+                    0.0007281196449934963
+                  ],
+                  "approximate_stationarity": [
+                    false,
+                    false,
+                    false,
+                    false
+                  ],
+                  "bound_hits": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "begin": 4,
+                  "stop": 8,
+                  "valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "observed_entries": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "original_Fg_before": [
+                    0.07666575630364775,
+                    0.05079604220182495,
+                    0.008343354749484621,
+                    0.03150052353652877
+                  ],
+                  "original_Fg_after": [
+                    0.07648423786463815,
+                    0.0468500995921695,
+                    0.007979346486875769,
+                    0.031146738672655494
+                  ],
+                  "iterations": [
+                    6,
+                    6,
+                    6,
+                    6
+                  ],
+                  "projected_KKT": [
+                    0.0009950080015869469,
+                    0.003392259070941932,
+                    0.000701549560138473,
+                    0.0009583618220494927
+                  ],
+                  "approximate_stationarity": [
+                    false,
+                    false,
+                    false,
+                    false
+                  ],
+                  "bound_hits": [
+                    0,
+                    1,
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "begin": 8,
+                  "stop": 11,
+                  "valid": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "observed_entries": [
+                    7,
+                    8,
+                    8
+                  ],
+                  "original_Fg_before": [
+                    0.0,
+                    0.04175966311583596,
+                    0.0
+                  ],
+                  "original_Fg_after": [
+                    0.0,
+                    0.0400696278765789,
+                    0.0
+                  ],
+                  "iterations": [
+                    1,
+                    6,
+                    1
+                  ],
+                  "projected_KKT": [
+                    0.0,
+                    0.0031808761622663935,
+                    0.0
+                  ],
+                  "approximate_stationarity": [
+                    true,
+                    false,
+                    true
+                  ],
+                  "bound_hits": [
+                    2,
+                    0,
+                    2
+                  ]
+                }
+              ],
+              "work": {
+                "gene_block": 4,
+                "row_block": 2,
+                "full_composite_evaluations": 2,
+                "transient": "gene_block*K*K + row_block*gene_block + row_block*K, float64",
+                "actual_H_cache_fields": 2,
+                "Python_gene_coordinate_loops": 0
+              },
+              "status": "finite monotone per-gene quadratic budgets with full-F rollback guard, not exact NNLS convergence"
+            },
+            "frontend_work": {
+              "raw_batches": 25,
+              "tail_role_rows": 120,
+              "current_front_forwards": 10,
+              "functional_tail_state_copy_bytes": 283576330,
+              "tail_input_transfer_bytes": 72720000
+            },
+            "teaching": "conditional moment RNA warm; later beta0 is WARMSTART_ONLY_TEACHING",
+            "auxiliary": [
+              "a0",
+              "a1",
+              "a2",
+              "a3",
+              "a4",
+              "a5",
+              "a6",
+              "a7"
+            ],
+            "directions": 64,
+            "targets": 192
+          },
+          "frontend_work": {
+            "raw_batches": 40,
+            "tail_role_rows": 180,
+            "current_front_forwards": 16,
+            "functional_tail_state_copy_bytes": 453722128,
+            "tail_input_transfer_bytes": 109080000
+          },
+          "teaching_scope": "CONDITIONAL_MOMENT_TEACHING",
+          "targets_eligibility": "full fixed auxiliary observed,N>=order;N0 excluded, observed zeros retained",
+          "private_training_state": {
+            "storage": "NON_GIT_PRIVATE_ONLY",
+            "canonical_json_sha256": "f0d83adb72dc0131767dbeea1515104be1b91dd5cbfad5ed13fcbfd3f14e50cb",
+            "reason": "private teacher parameters and repeated covariance tensors omitted; checks/scalar outcomes retained"
+          },
+          "scientific_status": "UNSELECTED generic reference; no programme geometry or efficacy claim"
+        },
+        "identity": {
+          "initial_objective": 0.649044466305492,
+          "final_objective": 0.6442280922919017,
+          "components": {
+            "native_risk": 0.5246148153677219,
+            "conditional_moment_loss": 0.10852837164677502,
+            "penalty": 0.10876043975950217,
+            "native_A_penalty": 0.0009090909090909091,
+            "encoder_penalty": 1e-06
+          },
+          "events": [
+            {
+              "outer": 0,
+              "before": 0.649044466305492,
+              "after": 0.6442280922919017,
+              "proposed": 0.6442280922919017,
+              "accepted": true,
+              "joint_steps": [
+                {
+                  "accepted": true,
+                  "before": 0.649044466305492,
+                  "after": 0.6471194593289805,
+                  "trials": [
+                    {
+                      "step": 0.0001,
+                      "objective": 0.6501091030515486
+                    },
+                    {
+                      "step": 5e-05,
+                      "objective": 0.6471194593289805
+                    }
+                  ],
+                  "gradient_norm": 33.256066990109744,
+                  "gradient_factor": 0.1503485063789108
+                }
+              ],
+              "native_head": {
+                "kind": "batched_masked_native_A_projected_NNLS",
+                "accepted": true,
+                "before": 0.6471194593289805,
+                "after": 0.6442280922919017,
+                "proposed_after": 0.6442280922919017,
+                "predicted_separable_after": 0.6442280922919014,
+                "effective_A_penalty": 0.0009090909090909091,
+                "full_guard_tolerance": 1.6471194593289808e-09,
+                "blocks": [
+                  {
+                    "begin": 0,
+                    "stop": 4,
+                    "valid": [
+                      true,
+                      true,
+                      true,
+                      true
+                    ],
+                    "observed_entries": [
+                      8,
+                      8,
+                      8,
+                      8
+                    ],
+                    "original_Fg_before": [
+                      0.05741570489579011,
+                      0.11420478283249405,
+                      0.04748413504497542,
+                      0.12450279308698264
+                    ],
+                    "original_Fg_after": [
+                      0.05635053625127619,
+                      0.1140277525120031,
+                      0.04681019396164494,
+                      0.12431526173430948
+                    ],
+                    "iterations": [
+                      6,
+                      6,
+                      6,
+                      6
+                    ],
+                    "projected_KKT": [
+                      0.0024635931687694832,
+                      0.001008052207462397,
+                      5.0933342190460505e-05,
+                      0.0010352549876284957
+                    ],
+                    "approximate_stationarity": [
+                      false,
+                      false,
+                      false,
+                      false
+                    ],
+                    "bound_hits": [
+                      0,
+                      0,
+                      1,
+                      0
+                    ]
+                  },
+                  {
+                    "begin": 4,
+                    "stop": 8,
+                    "valid": [
+                      true,
+                      true,
+                      true,
+                      true
+                    ],
+                    "observed_entries": [
+                      8,
+                      8,
+                      8,
+                      8
+                    ],
+                    "original_Fg_before": [
+                      0.07685750002410809,
+                      0.04575938147712772,
+                      0.007900111430302535,
+                      0.031195980180171445
+                    ],
+                    "original_Fg_after": [
+                      0.07661664315026352,
+                      0.04571746103387151,
+                      0.00786527869897373,
+                      0.031163858020890722
+                    ],
+                    "iterations": [
+                      6,
+                      6,
+                      6,
+                      6
+                    ],
+                    "projected_KKT": [
+                      0.0011667876945701376,
+                      1.1387860286542158e-05,
+                      3.63258441033003e-05,
+                      0.00041366928406371426
+                    ],
+                    "approximate_stationarity": [
+                      false,
+                      false,
+                      false,
+                      false
+                    ],
+                    "bound_hits": [
+                      0,
+                      1,
+                      1,
+                      0
+                    ]
+                  },
+                  {
+                    "begin": 8,
+                    "stop": 11,
+                    "valid": [
+                      true,
+                      true,
+                      true
+                    ],
+                    "observed_entries": [
+                      7,
+                      8,
+                      8
+                    ],
+                    "original_Fg_before": [
+                      0.0,
+                      0.04049547233622172,
+                      0.0
+                    ],
+                    "original_Fg_after": [
+                      0.0,
+                      0.04005750890786137,
+                      0.0
+                    ],
+                    "iterations": [
+                      1,
+                      6,
+                      1
+                    ],
+                    "projected_KKT": [
+                      0.0,
+                      0.0015415595003129723,
+                      0.0
+                    ],
+                    "approximate_stationarity": [
+                      true,
+                      false,
+                      true
+                    ],
+                    "bound_hits": [
+                      2,
+                      0,
+                      2
+                    ]
+                  }
+                ],
+                "work": {
+                  "gene_block": 4,
+                  "row_block": 2,
+                  "full_composite_evaluations": 2,
+                  "transient": "gene_block*K*K + row_block*gene_block + row_block*K, float64",
+                  "actual_H_cache_fields": 2,
+                  "Python_gene_coordinate_loops": 0
+                },
+                "status": "finite monotone per-gene quadratic budgets with full-F rollback guard, not exact NNLS convergence"
+              }
+            }
+          ],
+          "initializer": {
+            "initial_objective": 0.6588208884198478,
+            "final_objective": 0.649044466305492,
+            "initializer_steps": 1,
+            "events": [
+              {
+                "initializer_iteration": 0,
+                "accepted": true,
+                "before": 0.6588208884198478,
+                "after": 0.6588205012307992,
+                "trials": [
+                  {
+                    "step": 0.0001,
+                    "objective": 0.6588205012307992
+                  }
+                ],
+                "gradient_norm": 0.062341470733327575,
+                "gradient_factor": 1.0
+              }
+            ],
+            "native_head": {
+              "kind": "batched_masked_native_A_projected_NNLS",
+              "accepted": true,
+              "before": 0.6588205012307992,
+              "after": 0.649044466305492,
+              "proposed_after": 0.649044466305492,
+              "predicted_separable_after": 0.6490444663054922,
+              "effective_A_penalty": 0.0009090909090909091,
+              "full_guard_tolerance": 1.658820501230799e-09,
+              "blocks": [
+                {
+                  "begin": 0,
+                  "stop": 4,
+                  "valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "observed_entries": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "original_Fg_before": [
+                    0.05861611155050969,
+                    0.11429111388466168,
+                    0.05079604606019721,
+                    0.12475413522957277
+                  ],
+                  "original_Fg_after": [
+                    0.05784018173135837,
+                    0.11426038633137107,
+                    0.048534595975713336,
+                    0.12458149717559572
+                  ],
+                  "iterations": [
+                    6,
+                    6,
+                    6,
+                    6
+                  ],
+                  "projected_KKT": [
+                    0.002115390902943993,
+                    0.00036207250817196714,
+                    0.003681417573219309,
+                    0.0007281196449934963
+                  ],
+                  "approximate_stationarity": [
+                    false,
+                    false,
+                    false,
+                    false
+                  ],
+                  "bound_hits": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "begin": 4,
+                  "stop": 8,
+                  "valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "observed_entries": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "original_Fg_before": [
+                    0.07666575630364775,
+                    0.05079604220182495,
+                    0.008343354749484621,
+                    0.03150052353652877
+                  ],
+                  "original_Fg_after": [
+                    0.07648423786463815,
+                    0.0468500995921695,
+                    0.007979346486875769,
+                    0.031146738672655494
+                  ],
+                  "iterations": [
+                    6,
+                    6,
+                    6,
+                    6
+                  ],
+                  "projected_KKT": [
+                    0.0009950080015869469,
+                    0.003392259070941932,
+                    0.000701549560138473,
+                    0.0009583618220494927
+                  ],
+                  "approximate_stationarity": [
+                    false,
+                    false,
+                    false,
+                    false
+                  ],
+                  "bound_hits": [
+                    0,
+                    1,
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "begin": 8,
+                  "stop": 11,
+                  "valid": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "observed_entries": [
+                    7,
+                    8,
+                    8
+                  ],
+                  "original_Fg_before": [
+                    0.0,
+                    0.04175966311583596,
+                    0.0
+                  ],
+                  "original_Fg_after": [
+                    0.0,
+                    0.0400696278765789,
+                    0.0
+                  ],
+                  "iterations": [
+                    1,
+                    6,
+                    1
+                  ],
+                  "projected_KKT": [
+                    0.0,
+                    0.0031808761622663935,
+                    0.0
+                  ],
+                  "approximate_stationarity": [
+                    true,
+                    false,
+                    true
+                  ],
+                  "bound_hits": [
+                    2,
+                    0,
+                    2
+                  ]
+                }
+              ],
+              "work": {
+                "gene_block": 4,
+                "row_block": 2,
+                "full_composite_evaluations": 2,
+                "transient": "gene_block*K*K + row_block*gene_block + row_block*K, float64",
+                "actual_H_cache_fields": 2,
+                "Python_gene_coordinate_loops": 0
+              },
+              "status": "finite monotone per-gene quadratic budgets with full-F rollback guard, not exact NNLS convergence"
+            },
+            "frontend_work": {
+              "raw_batches": 25,
+              "tail_role_rows": 120,
+              "current_front_forwards": 10,
+              "functional_tail_state_copy_bytes": 283576330,
+              "tail_input_transfer_bytes": 72720000
+            },
+            "teaching": "conditional moment RNA warm; later beta0 is WARMSTART_ONLY_TEACHING",
+            "auxiliary": [
+              "a0",
+              "a1",
+              "a2",
+              "a3",
+              "a4",
+              "a5",
+              "a6",
+              "a7"
+            ],
+            "directions": 64,
+            "targets": 192
+          },
+          "frontend_work": {
+            "raw_batches": 40,
+            "tail_role_rows": 180,
+            "current_front_forwards": 16,
+            "functional_tail_state_copy_bytes": 453722128,
+            "tail_input_transfer_bytes": 109080000
+          },
+          "teaching_scope": "CONDITIONAL_MOMENT_TEACHING",
+          "targets_eligibility": "full fixed auxiliary observed,N>=order;N0 excluded, observed zeros retained",
+          "private_training_state": {
+            "storage": "NON_GIT_PRIVATE_ONLY",
+            "canonical_json_sha256": "696d813324adf2a432973a9e6af6b86e91cbb4f0a6c9c04156cc6b29e7343f75",
+            "reason": "private teacher parameters and repeated covariance tensors omitted; checks/scalar outcomes retained"
+          },
+          "scientific_status": "UNSELECTED generic reference; no programme geometry or efficacy claim"
+        },
+        "diagonal": {
+          "initial_objective": 0.6505374143534837,
+          "final_objective": 0.6457178664266157,
+          "components": {
+            "native_risk": 0.5246304046636703,
+            "conditional_moment_loss": 0.12332859443167599,
+            "penalty": 0.10875460231977768,
+            "native_A_penalty": 0.0009090909090909091,
+            "encoder_penalty": 1e-06
+          },
+          "events": [
+            {
+              "outer": 0,
+              "before": 0.6505374143534837,
+              "after": 0.6457178664266157,
+              "proposed": 0.6457178664266157,
+              "accepted": true,
+              "joint_steps": [
+                {
+                  "accepted": true,
+                  "before": 0.6505374143534837,
+                  "after": 0.6486115529420899,
+                  "trials": [
+                    {
+                      "step": 0.0001,
+                      "objective": 0.6516112410334971
+                    },
+                    {
+                      "step": 5e-05,
+                      "objective": 0.6486115529420899
+                    }
+                  ],
+                  "gradient_norm": 33.338518073360525,
+                  "gradient_factor": 0.1499766722983197
+                }
+              ],
+              "native_head": {
+                "kind": "batched_masked_native_A_projected_NNLS",
+                "accepted": true,
+                "before": 0.6486115529420899,
+                "after": 0.6457178664266157,
+                "proposed_after": 0.6457178664266157,
+                "predicted_separable_after": 0.6457178664266155,
+                "effective_A_penalty": 0.0009090909090909091,
+                "full_guard_tolerance": 1.64861155294209e-09,
+                "blocks": [
+                  {
+                    "begin": 0,
+                    "stop": 4,
+                    "valid": [
+                      true,
+                      true,
+                      true,
+                      true
+                    ],
+                    "observed_entries": [
+                      8,
+                      8,
+                      8,
+                      8
+                    ],
+                    "original_Fg_before": [
+                      0.057416478052038034,
+                      0.11420381249615301,
+                      0.047486538255097195,
+                      0.12450223838433461
+                    ],
+                    "original_Fg_after": [
+                      0.056351374180785035,
+                      0.11402204426800967,
+                      0.046816283735741725,
+                      0.12431315778021529
+                    ],
+                    "iterations": [
+                      6,
+                      6,
+                      6,
+                      6
+                    ],
+                    "projected_KKT": [
+                      0.0024673354661035726,
+                      0.0010231994378991512,
+                      4.973523441405841e-05,
+                      0.0010412243900148586
+                    ],
+                    "approximate_stationarity": [
+                      false,
+                      false,
+                      false,
+                      false
+                    ],
+                    "bound_hits": [
+                      0,
+                      0,
+                      1,
+                      0
+                    ]
+                  },
+                  {
+                    "begin": 4,
+                    "stop": 8,
+                    "valid": [
+                      true,
+                      true,
+                      true,
+                      true
+                    ],
+                    "observed_entries": [
+                      8,
+                      8,
+                      8,
+                      8
+                    ],
+                    "original_Fg_before": [
+                      0.07685765068175825,
+                      0.045768824379092014,
+                      0.00790006635305693,
+                      0.03119587396883894
+                    ],
+                    "original_Fg_after": [
+                      0.07661663382061353,
+                      0.045729534622048235,
+                      0.007864552054241991,
+                      0.031163484927663743
+                    ],
+                    "iterations": [
+                      6,
+                      6,
+                      6,
+                      6
+                    ],
+                    "projected_KKT": [
+                      0.0011687543169976178,
+                      1.080686538837057e-05,
+                      3.727087338266919e-05,
+                      0.0004155829760847807
+                    ],
+                    "approximate_stationarity": [
+                      false,
+                      false,
+                      false,
+                      false
+                    ],
+                    "bound_hits": [
+                      0,
+                      1,
+                      1,
+                      0
+                    ]
+                  },
+                  {
+                    "begin": 8,
+                    "stop": 11,
+                    "valid": [
+                      true,
+                      true,
+                      true
+                    ],
+                    "observed_entries": [
+                      7,
+                      8,
+                      8
+                    ],
+                    "original_Fg_before": [
+                      0.0,
+                      0.040496450070044376,
+                      0.0
+                    ],
+                    "original_Fg_after": [
+                      0.0,
+                      0.04005718073561976,
+                      0.0
+                    ],
+                    "iterations": [
+                      1,
+                      6,
+                      1
+                    ],
+                    "projected_KKT": [
+                      0.0,
+                      0.0015448114696641026,
+                      0.0
+                    ],
+                    "approximate_stationarity": [
+                      true,
+                      false,
+                      true
+                    ],
+                    "bound_hits": [
+                      2,
+                      0,
+                      2
+                    ]
+                  }
+                ],
+                "work": {
+                  "gene_block": 4,
+                  "row_block": 2,
+                  "full_composite_evaluations": 2,
+                  "transient": "gene_block*K*K + row_block*gene_block + row_block*K, float64",
+                  "actual_H_cache_fields": 2,
+                  "Python_gene_coordinate_loops": 0
+                },
+                "status": "finite monotone per-gene quadratic budgets with full-F rollback guard, not exact NNLS convergence"
+              }
+            }
+          ],
+          "initializer": {
+            "initial_objective": 0.6588208884198478,
+            "final_objective": 0.649044466305492,
+            "initializer_steps": 1,
+            "events": [
+              {
+                "initializer_iteration": 0,
+                "accepted": true,
+                "before": 0.6588208884198478,
+                "after": 0.6588205012307992,
+                "trials": [
+                  {
+                    "step": 0.0001,
+                    "objective": 0.6588205012307992
+                  }
+                ],
+                "gradient_norm": 0.062341470733327575,
+                "gradient_factor": 1.0
+              }
+            ],
+            "native_head": {
+              "kind": "batched_masked_native_A_projected_NNLS",
+              "accepted": true,
+              "before": 0.6588205012307992,
+              "after": 0.649044466305492,
+              "proposed_after": 0.649044466305492,
+              "predicted_separable_after": 0.6490444663054922,
+              "effective_A_penalty": 0.0009090909090909091,
+              "full_guard_tolerance": 1.658820501230799e-09,
+              "blocks": [
+                {
+                  "begin": 0,
+                  "stop": 4,
+                  "valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "observed_entries": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "original_Fg_before": [
+                    0.05861611155050969,
+                    0.11429111388466168,
+                    0.05079604606019721,
+                    0.12475413522957277
+                  ],
+                  "original_Fg_after": [
+                    0.05784018173135837,
+                    0.11426038633137107,
+                    0.048534595975713336,
+                    0.12458149717559572
+                  ],
+                  "iterations": [
+                    6,
+                    6,
+                    6,
+                    6
+                  ],
+                  "projected_KKT": [
+                    0.002115390902943993,
+                    0.00036207250817196714,
+                    0.003681417573219309,
+                    0.0007281196449934963
+                  ],
+                  "approximate_stationarity": [
+                    false,
+                    false,
+                    false,
+                    false
+                  ],
+                  "bound_hits": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "begin": 4,
+                  "stop": 8,
+                  "valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "observed_entries": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "original_Fg_before": [
+                    0.07666575630364775,
+                    0.05079604220182495,
+                    0.008343354749484621,
+                    0.03150052353652877
+                  ],
+                  "original_Fg_after": [
+                    0.07648423786463815,
+                    0.0468500995921695,
+                    0.007979346486875769,
+                    0.031146738672655494
+                  ],
+                  "iterations": [
+                    6,
+                    6,
+                    6,
+                    6
+                  ],
+                  "projected_KKT": [
+                    0.0009950080015869469,
+                    0.003392259070941932,
+                    0.000701549560138473,
+                    0.0009583618220494927
+                  ],
+                  "approximate_stationarity": [
+                    false,
+                    false,
+                    false,
+                    false
+                  ],
+                  "bound_hits": [
+                    0,
+                    1,
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "begin": 8,
+                  "stop": 11,
+                  "valid": [
+                    true,
+                    true,
+                    true
+                  ],
+                  "observed_entries": [
+                    7,
+                    8,
+                    8
+                  ],
+                  "original_Fg_before": [
+                    0.0,
+                    0.04175966311583596,
+                    0.0
+                  ],
+                  "original_Fg_after": [
+                    0.0,
+                    0.0400696278765789,
+                    0.0
+                  ],
+                  "iterations": [
+                    1,
+                    6,
+                    1
+                  ],
+                  "projected_KKT": [
+                    0.0,
+                    0.0031808761622663935,
+                    0.0
+                  ],
+                  "approximate_stationarity": [
+                    true,
+                    false,
+                    true
+                  ],
+                  "bound_hits": [
+                    2,
+                    0,
+                    2
+                  ]
+                }
+              ],
+              "work": {
+                "gene_block": 4,
+                "row_block": 2,
+                "full_composite_evaluations": 2,
+                "transient": "gene_block*K*K + row_block*gene_block + row_block*K, float64",
+                "actual_H_cache_fields": 2,
+                "Python_gene_coordinate_loops": 0
+              },
+              "status": "finite monotone per-gene quadratic budgets with full-F rollback guard, not exact NNLS convergence"
+            },
+            "frontend_work": {
+              "raw_batches": 25,
+              "tail_role_rows": 120,
+              "current_front_forwards": 10,
+              "functional_tail_state_copy_bytes": 283576330,
+              "tail_input_transfer_bytes": 72720000
+            },
+            "teaching": "conditional moment RNA warm; later beta0 is WARMSTART_ONLY_TEACHING",
+            "auxiliary": [
+              "a0",
+              "a1",
+              "a2",
+              "a3",
+              "a4",
+              "a5",
+              "a6",
+              "a7"
+            ],
+            "directions": 64,
+            "targets": 192
+          },
+          "frontend_work": {
+            "raw_batches": 40,
+            "tail_role_rows": 180,
+            "current_front_forwards": 16,
+            "functional_tail_state_copy_bytes": 453722128,
+            "tail_input_transfer_bytes": 109080000
+          },
+          "teaching_scope": "CONDITIONAL_MOMENT_TEACHING",
+          "targets_eligibility": "full fixed auxiliary observed,N>=order;N0 excluded, observed zeros retained",
+          "private_training_state": {
+            "storage": "NON_GIT_PRIVATE_ONLY",
+            "canonical_json_sha256": "124620ff21c5a36d05f1a48f8b652c0cbede3704a5e675e6f842c860b3a322a6",
+            "reason": "private teacher parameters and repeated covariance tensors omitted; checks/scalar outcomes retained"
+          },
+          "scientific_status": "UNSELECTED generic reference; no programme geometry or efficacy claim"
+        }
+      },
+      "child_pid": 15564,
+      "CUDA_fixture_peak_allocated_bytes": 225612288,
+      "CUDA_fixture_peak_reserved_bytes": 253755392,
+      "compute_seconds": 19.551921300000686,
+      "source_pins_after": {
+        "d405_full_h_v039.py": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
+        "d405_full_h_fit_v039.py": "0a173fbccd5ade1e4d244bd16b39779106175c4a94d8b9d5185047b606671590",
+        "d405_full_native_solver_v039.py": "004a9f4cfd6a7db1fe71a4715724b3e763826adeee310316042b2558ab3f5cfa"
+      },
+      "passed": true
+    }
+  ],
+  "latest_passed": true,
+  "repair_history": [
+    {
+      "scope": "checker only; source/solver files unchanged",
+      "initial_outcome": "FAIL after12 passing properties; before original14 read and before new module fit",
+      "cause": "torch.cuda.reset_peak_memory_stats called before CUDA lazy context initialization",
+      "repair": "get_device_name and mem_get_info initialize explicit cuda:0 before resetting fixture counters",
+      "subsequent_outcome": "PASS30 with actual original14/constructed full197 warm,all-panel batched native head and fresh-process query"
+    }
+  ],
+  "artifact_retention": {
+    "original_full_receipt_sha256": "da64dc9076b70caf61889f9da5ee89fddee976fafc66d4efc71e40d0b556ea9",
+    "original_private_copy": "non_git_private_checkpoints/da64dc9076b70caf61889f9da5ee89fddee976fafc66d4efc71e40d0b556ea9_d405_conditional_moment_v039_result.json",
+    "scope": "Raw original retained locally; no teacher/model tensor values in tracked receipt"
+  }
+}

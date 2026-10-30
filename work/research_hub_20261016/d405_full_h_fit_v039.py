@@ -15,18 +15,90 @@ from work.research_hub_20261016.d405_full_h_v039 import (
 )
 from work.research_hub_20261016.d405_overlap_model_v039 import OverlapConfig
 from work.research_hub_20261016.d405_overlap_fit_v039 import (
-    OverlapFitSpec, full_objective, exact_posteriors, native_gn_blocks, conditional_logjoint,
-    denominators as walsh_denominators, parameter_penalty,
+    OverlapFitSpec, full_objective as legacy_walsh_objective, exact_posteriors, native_gn_blocks as legacy_B_GN, conditional_logjoint,
+    denominators as walsh_denominators, parameter_penalty as legacy_walsh_penalty,
 )
 from work.research_hub_20261016.d405_joint_teacher_model import ModelConfig
 from work.research_hub_20261016.d405_joint_teacher_fit import (
-    PartitionContract, FitSpec, PrivatePGFTeacher, fixed_probe_bank,
-    equal_source_gene_mean, update_A_nnls, native_risk, predictor_penalty, probe_targets, pgf_composite,
+    PartitionContract, FitSpec, PrivatePGFTeacher,
+    equal_source_gene_mean, update_A_nnls as legacy_A_nnls, native_risk, predictor_penalty as legacy_predictor_penalty,
+    probe_targets, pgf_composite as legacy_pgf_composite,
 )
-from work.research_hub_20261016.d405_pgf_gmm_v039 import WeightingSpec, make_weighting, weighted_composite
+from work.research_hub_20261016.d405_pgf_gmm_v039 import WeightingSpec, make_weighting, weighted_composite as legacy_weighted_composite
 from work.research_hub_20261016.d405_overlap_initialization_v039 import (
     SpectralSpec, factorial_row, saved_contractions, recover_spectral, reconstruct_cube,
 )
+from work.research_hub_20261016.d405_full_native_solver_v039 import (
+    FullFitSpec, FullWalshFitSpec, bounded_probe_bank, effective_A_penalty,
+    effective_encoder_penalty, scaled_walsh_spec, native_B_batched, update_A_batched,
+)
+
+
+def _pgf_spec(value):
+    return FullFitSpec(**value) if set(value)-set(FitSpec.__dataclass_fields__) else FitSpec(**value)
+
+
+def _walsh_spec(value):
+    return FullWalshFitSpec(**value) if set(value)-set(OverlapFitSpec.__dataclass_fields__) else OverlapFitSpec(**value)
+
+
+def fixed_probe_bank(panel,spec):
+    return bounded_probe_bank(panel,spec)
+
+
+def predictor_penalty(model,spec):
+    # Exact legacy value/path if no new independent ridge is requested.
+    if (getattr(spec,'native_A_penalty',None) is None and getattr(spec,'encoder_penalty',None) is None
+            and getattr(spec,'native_A_normalization','none')=='none'):
+        return legacy_predictor_penalty(model,spec)
+    lam_A=effective_A_penalty(spec,len(model.panel));lam_H=effective_encoder_penalty(spec)
+    return lam_A*model.A.square().sum()+lam_H*sum(p.to(torch.float64).square().sum()
+        for name,p in model.named_parameters() if name!='A')
+
+
+def _legacy_head_metric(spec):
+    return (getattr(spec,'native_A_penalty',None) is None and getattr(spec,'encoder_penalty',None) is None
+            and getattr(spec,'native_A_normalization','none')=='none')
+
+
+def pgf_composite(model,teacher,fields,targets,spec):
+    if _legacy_head_metric(spec):return legacy_pgf_composite(model,teacher,fields,targets,spec)
+    from dataclasses import replace
+    # Construct data/private loss with ZERO old predictor ridge, then add the
+    # actual independent H/A penalties. No subtractive gradient cancellation.
+    return legacy_pgf_composite(model,teacher,fields,targets,replace(spec,predictor_penalty=0.))+predictor_penalty(model,spec)
+
+
+def weighted_composite(model,teacher,fields,targets,weighting,spec,components=False):
+    if _legacy_head_metric(spec):return legacy_weighted_composite(model,teacher,fields,targets,weighting,spec,components=components)
+    from dataclasses import replace
+    value,parts=legacy_weighted_composite(model,teacher,fields,targets,weighting,replace(spec,predictor_penalty=0.),components=True)
+    penalty=predictor_penalty(model,spec);value=value+penalty
+    parts['penalty']+=float(penalty.detach())
+    parts['effective_A_penalty']=effective_A_penalty(spec,len(model.panel))
+    parts['effective_encoder_penalty']=effective_encoder_penalty(spec)
+    return (value,parts) if components else value
+
+
+def parameter_penalty(model,spec):
+    return legacy_walsh_penalty(model,scaled_walsh_spec(spec,len(model.panel)))
+
+
+def full_objective(model,fields,spec,posterior=None,components=False):
+    return legacy_walsh_objective(model,fields,scaled_walsh_spec(spec,len(model.panel)),posterior,components)
+
+
+def native_gn_blocks(model,fields,spec):
+    if getattr(spec,'native_solver','legacy')=='batched':
+        return [native_B_batched(model,fields,spec,lambda:full_objective(model,fields,spec))]
+    return legacy_B_GN(model,fields,scaled_walsh_spec(spec,len(model.panel)))
+
+
+def update_A_nnls(model,fields,spec,objective):
+    if getattr(spec,'native_solver','legacy')=='batched':
+        return update_A_batched(model,fields,spec,objective)
+    from dataclasses import replace
+    return legacy_A_nnls(model,fields,replace(spec,predictor_penalty=effective_A_penalty(spec,len(model.panel))),objective)
 
 
 @dataclass(frozen=True)
@@ -251,14 +323,16 @@ def _state_signature(state):
 
 
 def make_full_walsh_warm(fields, contract, shared, auxiliary, *, config=None, spec=None,
-                         spectral_spec=None, contractions=None, assignment_index=0):
+                         spectral_spec=None, contractions=None, assignment_index=0, init_policy='spectral'):
     from dataclasses import replace
     fields = tuple(fields)
     config = config or OverlapConfig(representation=shared['front'].full_config.representation)
-    spec = spec or OverlapFitSpec()
+    spec = spec or FullWalshFitSpec()
     spectral_spec = spectral_spec or SpectralSpec()
     config.validate(); spec.validate()
     spectral_spec.validate()
+    if init_policy not in ('spectral','native_first_moment_seed'):
+        raise ValueError('explicit complete spectral or clean native first-moment seed policy')
     front = _clone_front(shared, fields, contract)
     signatures = [training_signature(t) for t in fields]
     with torch.random.fork_rng(devices=[]):
@@ -282,11 +356,17 @@ def make_full_walsh_warm(fields, contract, shared, auxiliary, *, config=None, sp
                 values = torch.cat([t.counts[:, g][t.observed[:, g]] for t in fields])
                 model.b[j] = values.mean().clamp_min(spec.initialization_floor).log()
             model.project_()
-    report = dict(status='SEEDED_FALLBACK', reason=None, spectral_spec=asdict(spectral_spec),
+    report = dict(status='SEEDED_FALLBACK', reason=None, spectral_spec=asdict(spectral_spec),init_policy=init_policy,
                   warm_events=[], actual_h_steps=0, actual_B_passes=0, actual_total_steps=0,
                   RNA_consumption='fitting-only factorial moments, completeA conditional warm, observed nativeB/total; no oracle',
                   alpha0_semantics='any moment/H warm ancestry remains auxiliary teaching even if later alpha0')
-    if config.programmes>3 or len(auxiliary)<2**config.programmes or len(auxiliary)>spectral_spec.auxiliary_cap:
+    if init_policy=='native_first_moment_seed':
+        if contractions is not None or assignment_index!=0:
+            raise ValueError('clean native-first seed has no spectral contraction/assignment selection')
+        report.update(status='NATIVE_FIRST_MOMENT_SEED',reason='explicit clean policy, not spectral failure',
+            RNA_consumption='native first moments only for A composition/total and B rates; no factorial or H conditional teacher warm',
+            alpha0_semantics='CLEAN_NATIVE_NO_CONDITIONAL_OR_SPECTRAL_TEACHING')
+    elif config.programmes>3 or len(auxiliary)<2**config.programmes or len(auxiliary)>spectral_spec.auxiliary_cap:
         report['reason']='spectral_P_rank_or_auxiliary_cap_unsupported'
     else:
         moments=_full_moments(fields,contract,auxiliary,spectral_spec,contractions)
@@ -373,7 +453,7 @@ def paired_full_flat_warm(warm, *, flat_prior=True):
 
 def fit_full_walsh_from_warm(warm, fields, contract, *, spec=None):
     fields=tuple(fields); contract.validate(fields)
-    spec=spec or OverlapFitSpec(**warm['initializer_spec']); spec.validate()
+    spec=spec or _walsh_spec(warm['initializer_spec']); spec.validate()
     signatures=[training_signature(t) for t in fields]
     if (warm.get('schema')!='d405.full197.walsh.warm.v039' or warm['partition']!=asdict(contract)
             or signatures!=warm['training_signatures'] or _state_signature(warm['prediction_state'])!=warm['state_signature']):
@@ -410,14 +490,20 @@ def fit_full_walsh_from_warm(warm, fields, contract, *, spec=None):
                 report=dict(initial_objective=initial, final_objective=float(final.detach()), components=parts,
                             events=events, frontend_work=copy.deepcopy(front.work),
                             initialization=copy.deepcopy(warm['initialization_report']), initializer_frontend_work=warm['frontend_work'],
-                            alpha0_semantics='WARMSTART_ONLY_TEACHING if spectral/H warm consumed auxiliary RNA' if not spec.alpha else 'full conditional GEM',
+                            alpha0_semantics=('CLEAN_NATIVE_NO_CONDITIONAL_OR_SPECTRAL_TEACHING'
+                                if warm['initialization_report'].get('init_policy')=='native_first_moment_seed' else
+                                'WARMSTART_ONLY_TEACHING if spectral/H warm consumed auxiliary RNA') if not spec.alpha else 'full conditional GEM',
                             status='finite budget exhausted; actual scientific benefit UNMEASURED'))
 
 
-def fit_full_walsh(fields, contract, shared, auxiliary, *, config=None, spec=None, spectral_spec=None, contractions=None, assignment_index=0):
+def fit_full_walsh(fields, contract, shared, auxiliary, *, config=None, spec=None, spectral_spec=None, contractions=None, assignment_index=0, init_policy='spectral'):
     warm=make_full_walsh_warm(fields,contract,shared,auxiliary,config=config,spec=spec,
-        spectral_spec=spectral_spec,contractions=contractions,assignment_index=assignment_index)
+        spectral_spec=spectral_spec,contractions=contractions,assignment_index=assignment_index,init_policy=init_policy)
     return fit_full_walsh_from_warm(warm,fields,contract,spec=spec)
+
+
+def make_full_walsh_seeded(fields,contract,shared,auxiliary,**kwargs):
+    return make_full_walsh_warm(fields,contract,shared,auxiliary,init_policy='native_first_moment_seed',**kwargs)
 
 
 def _pgf_warm_signature(warm):
@@ -435,7 +521,7 @@ def make_full_pgf_warm(fields, contract, shared, *, config=None, spec=None):
     """
     fields=tuple(fields)
     config=config or ModelConfig(K=shared['front'].full_config.representation)
-    spec=spec or FitSpec(); spec.validate(); config.validate()
+    spec=spec or FullFitSpec(); spec.validate(); config.validate()
     bank=fixed_probe_bank(contract.panel,spec)
     front=_clone_front(shared,fields,contract)
     signatures=[training_signature(t) for t in fields]
@@ -478,7 +564,7 @@ def _restore_full_pgf_warm(warm,fields,contract):
     if (warm.get('schema')!='d405.full197.pgf.warm.v039' or warm['partition']!=asdict(contract)
             or warm['training_signatures']!=[training_signature(t) for t in fields]
             or warm['warm_signature']!=_pgf_warm_signature(warm)
-            or warm['bank']!=fixed_probe_bank(contract.panel,FitSpec(**warm['initializer_spec']))
+            or warm['bank']!=fixed_probe_bank(contract.panel,_pgf_spec(warm['initializer_spec']))
             or tuple(warm['source_map_training_only'])!=tuple(sorted(contract.fitting_sources))):
         raise ValueError('strict shared full PGF warm C/front/A/raw/partition identity differs')
     model=predictor_from_state(warm['prediction_state'])
@@ -500,7 +586,7 @@ def fit_full_pgf(fields, contract, shared=None, *, config=None, spec=None, weigh
     if warm is None and not native_only:
         if shared is None: raise ValueError('full shared original frontend or existing PGF warm required')
         warm=make_full_pgf_warm(fields,contract,shared,config=config,spec=spec)
-    spec = spec or (FitSpec(**warm['initializer_spec']) if warm is not None else FitSpec())
+    spec = spec or (_pgf_spec(warm['initializer_spec']) if warm is not None else FullFitSpec())
     weighting_spec = weighting_spec or WeightingSpec()
     spec.validate(); weighting_spec.validate()
     if native_only:

@@ -9,6 +9,7 @@ import os
 from pathlib import Path
 import time
 import traceback
+import argparse
 from types import SimpleNamespace
 import psutil
 import torch
@@ -18,11 +19,15 @@ from work.research_hub_20261016.d405_full_h_v039 import (
 from work.research_hub_20261016.d405_overlap_model_v039 import OverlapConfig
 
 ROOT=Path(__file__).resolve().parents[2];FOLDER=Path(__file__).resolve().parent
-TARGET=FOLDER/'d405_full_h_resource_v039_result.json'
+parser=argparse.ArgumentParser()
+parser.add_argument('--outputs',type=int,choices=(128,13538),default=128)
+OUTPUTS=parser.parse_args().outputs
+TARGET=FOLDER/('d405_full_h_resource_v039_result.json' if OUTPUTS==128 else 'd405_full_h_resource_fullpanel_v039_result.json')
+if TARGET.exists():raise RuntimeError('immutable completed probe path exists; do not overwrite/restart')
 start=time.monotonic();deadline=start+240
 result=dict(schema='d405.full_h_resource.v039',pid=os.getpid(),
     scope='actual F image-prefix numerical/resource probe, artificial scalar adjoint; no RNA/no optimizer/no scientific score',
-    cases=['A1','B1','D1'],expected_nodes=952,H_held_arrays_read=False,
+    cases=['A1','B1','D1'],expected_nodes=952,output_gene_count=OUTPUTS,H_held_arrays_read=False,
     RNA_read=False,optimizer_steps=0,phases=[],status='STARTED',source_pins={})
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def save():
@@ -69,13 +74,13 @@ try:
     result['normalizer_sources']=[t.source_id for t in fields]
     phase('full_initial_H_only_normalization_done')
     model=FullWalshPredictor(OverlapConfig(programmes=3,representation=8,free_flat=True),
-        tuple(f'RUNTIME_ONLY_G{i}' for i in range(128)),tuple(f'RUNTIME_ONLY_G{i}' for i in range(8)),front)
+        tuple(f'RUNTIME_ONLY_G{i}' for i in range(OUTPUTS)),tuple(f'RUNTIME_ONLY_G{i}' for i in range(8)),front)
     with torch.no_grad():
         model.U.normal_(0,.02);model.W.normal_(0,.02)
         model.flat_auxiliary.normal_(0,.01);model.flat_lograte.normal_(0,.01)
         model.project_()
     parameter_signature=tuple((n,p._version) for n,p in model.named_parameters())
-    adj=torch.linspace(-.3,.3,128,dtype=torch.float64)
+    adj=torch.linspace(-.3,.3,OUTPUTS,dtype=torch.float64)
     score=torch.zeros((),dtype=torch.float64);shapes={}
     for field in fields:
         prediction=model(field.h)
@@ -83,7 +88,7 @@ try:
         shapes[field.h.field_id]=list(prediction.shape)
         score=score+(prediction*adj).mean()/len(fields)
     result['prediction_shapes_only']=shapes
-    phase('full_three_source_128_output_forward_done')
+    phase('full_three_source_'+str(OUTPUTS)+'_output_forward_done')
     parameters=[p for p in model.parameters() if p.requires_grad]
     gradients=torch.autograd.grad(score,parameters,allow_unused=True)
     if any(g is not None and not bool(torch.isfinite(g).all()) for g in gradients):raise FloatingPointError('nonfinite full image gradient')

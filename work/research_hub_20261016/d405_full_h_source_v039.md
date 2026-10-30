@@ -10,6 +10,89 @@ parsing only: no source imports, raw token/weight/model loads, forwards, fits,
 new images, extraction, install/download/server or Git action occurred.
 Runtime correctness/resources and useful scientific gain remain unverified.
 
+The previously tested fullH30 and bounded actual-image probe are preserved at
+Git `1b19acfc61747d2b844f9547d50af0aed9c8bf40`. Current full-panel learning
+changes below have only AST evidence from this author. The full197 model/input
+module itself is unchanged; no preserved test is silently promoted to the new
+probe/solver/ridge behavior.
+
+## Current full-panel closure (no reduction to128)
+
+The fixed original panel is never shortened by these APIs. The motivating
+F-only header intersection has13538 symbols, with about91 million pairs;
+this is header metadata, not RNA-mean gene selection. Bounded probe count does
+not bound the number of native outputs or remove gene/mask rows.
+
+`d405_full_native_solver_v039.py` supplies FullFitSpec and FullWalshFitSpec.
+Both default to native_solver=legacy for compatibility; native_solver=batched
+explicitly activates the new solvers. Block defaults are gene64, row128 and
+native_qp_steps64; these are finite source defaults, not a frozen scientific
+hyperparameter selection/resource admission. Protocol ownership chooses actual
+penalties, budgets and modes before real execution.
+
+For small candidate probe families, probe_recipe=auto returns the EXACT legacy
+bank dictionary. When family count exceeds the declared legacy enumeration cap,
+it uses the versioned rank_unrank_v1 recipe, never enumerating all pairs or
+triples. The fixed ordered panel hash and seed choose an offset/coprime modular
+stride; at most1024 coprime-search attempts, then declared stride1 fallback.
+Unique bounded ranks are mapped to lexicographic combinations by integer
+binary-search unranking in O(degree*log G) per probe. Bandwidths retain the
+original ID-hash grid. Bank recipe/ranks/seed/panel hash are saved and checked
+on restoration. It receives no counts/masks or expression ranks; temporal
+`selected_before_count_values` is an algorithmic input-independence flag, not
+a pristine-data claim about historically adaptive F.
+
+Batched native B caches the actual full-H prior once while H is fixed. All B
+genes are visited in blocks. Exact weighted residual/Jacobian/Gram arithmetic
+uses row_block by gene_block by D temporary tensors and each original source
+weight1/(S*ALL observed native entries in source). Per-gene damped box QPs use
+simultaneous scalar-step projected iterations; native original Fg is evaluated
+for each proposed gene, with independent Armijo acceptance. No Python loop
+per gene calls full-H/full-panel F. The global identity F=constant+sum_g Fg is
+tracked, followed by TWO actual full-composite evaluations and full rollback
+on nonfinite/increased F or a separability discrepancy. Gene/mask/endpoint
+weights are unchanged. Retry/QP/KKT/stall/bound work is reported per block.
+
+Batched native A forms each gene's exact masked Hessian/rhs using the same
+cached full f and original source-entry weights. Simultaneous scalar-step
+projected NNLS updates are monotone per original gene quadratic; the solver
+has no cyclic Python axis/gene-coordinate loops. Fixed QP budgets report actual
+projected KKT and approximate stationarity separately from exhaustion/rejection.
+Two full-F evaluations validate the complete candidate and roll back all A on
+failure. A PGF teacher is constant in this block, so its original loss is
+retained through that full objective. No convergence certificate is invented.
+
+The PGF/native A ridge is now EXPLICITLY separable from encoder ridge:
+native_A_penalty=None and encoder_penalty=None recover legacy predictor_penalty.
+native_A_normalization=per_output divides ONLY A's effective lambda by original
+full G. Defaults none preserve the old law. Objective AND legacy/batched native
+Hessian use that SAME effective lambda; the old ridge is not accidentally
+retained in one solver. Encoder/total/tail penalty remains independently set.
+Custom objectives build data/private losses with zero legacy predictor ridge
+then add the actual new H/A metric, avoiding subtractive gradient cancellation.
+Walsh native_coef_normalization=per_output similarly divides its constant,
+singleton and HIGH B penalties by full G in BOTH objective and solvers; all
+other degree penalties remain unchanged. This scalar normalization preserves
+signed-bit-permutation invariance. No numeric penalty choice is frozen here.
+
+For B dimension D, per-block accumulation costs O(N*K*Gblock*D+N*Gblock*D^2),
+plus eigendecompositions/finite QP matrix-vector work and original-Fg trials;
+memory includes row_block*Gblock*D plus Gblock*D^2 and K*Gblock float64 values.
+A costs O(N*G*K^2) accumulation with Gblock*K^2 Hessians, row_block*Gblock and
+row_block*K buffers, plus finite Gblock*K^2 iteration work. All original counts
+and existing full-H caches/model state remain additional. No16GB/8GB guarantee
+or scientific success follows from these arithmetic bounds.
+
+`init_policy=native_first_moment_seed` (or make_full_walsh_seeded) is a REAL clean
+same-architecture native initialization: native A composition/total and B first
+moments plus declared RNG only. It never calls factorial moments, spectral/cube
+admission or H-conditional teacher warm, and is NOT an engineered spectral
+failure. Continuing it with alpha0 is labelled
+CLEAN_NATIVE_NO_CONDITIONAL_OR_SPECTRAL_TEACHING. The complete spectral path
+and its WARMSTART_ONLY_TEACHING semantics remain separately available. This
+removal does not alter the input universe, state family, native endpoint or
+mainline-selection status.
+
 ## Actual input and exact alias binding
 
 FullHField requires a canonical full native universe, finite CPU float64 pixel

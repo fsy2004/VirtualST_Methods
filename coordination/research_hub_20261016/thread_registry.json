@@ -566,5 +566,24 @@
         "work/research_hub_20261016/d405_full_h_source_v039.json"
       ]
     }
-  ]
+  ],
+  "v039_last_qualification": {
+    "run": "fit_only_qualification_v039/run01",
+    "status": "WORKER_FAILED_STOPPED_BEFORE_MODEL_FIT",
+    "supervisor_pid": 26224,
+    "worker_pid": 15604,
+    "reason": "post-data freeRAM5GiB gate",
+    "model_updates": 0,
+    "recovery": "oldrun preserved; noautomaticretry"
+  },
+  "v039_last_fullpanel_resource": {
+    "pid": 29748,
+    "status": "ROOT_TERMINATED_AFTER_BACKWARD_EXCEEDED240S",
+    "observed_seconds": 497.47,
+    "forward_complete_seconds": 21.078,
+    "backward_completed": false,
+    "RNA_read": false,
+    "resource_admitted": false,
+    "next": "linear gene assembly repair plus external budget supervisor"
+  }
 }

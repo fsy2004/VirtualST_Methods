@@ -1,0 +1,130 @@
+{
+  "schema": "d405.full_h_resource.v039",
+  "pid": 29748,
+  "scope": "actual F image-prefix numerical/resource probe, artificial scalar adjoint; no RNA/no optimizer/no scientific score",
+  "cases": [
+    "A1",
+    "B1",
+    "D1"
+  ],
+  "expected_nodes": 952,
+  "output_gene_count": 13538,
+  "H_held_arrays_read": false,
+  "RNA_read": false,
+  "optimizer_steps": 0,
+  "phases": [
+    {
+      "name": "preflight_admitted",
+      "seconds": 0.07799999999406282
+    },
+    {
+      "name": "actual_F_fields_bound_no_token_values_yet",
+      "seconds": 0.2649999999994179
+    },
+    {
+      "name": "original14_verified",
+      "seconds": 0.5149999999994179
+    },
+    {
+      "name": "full_initial_H_only_normalization_done",
+      "seconds": 10.23399999999674
+    },
+    {
+      "name": "full_three_source_13538_output_forward_done",
+      "seconds": 21.077999999994063
+    }
+  ],
+  "status": "TERMINATED_OWNED_PROCESS_AFTER_240S_BUDGET_DURING_BACKWARD",
+  "source_pins": {
+    "d405_full_h_v039.py": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
+    "d405_full_h_fit_v039.py": "0a173fbccd5ade1e4d244bd16b39779106175c4a94d8b9d5185047b606671590",
+    "d405_overlap_model_v039.py": "bc862d91d4974950ec3a1fd012f6e6d74c49d8b9bc3df31883e966c5f9514da2"
+  },
+  "preflight": {
+    "gpu_free_bytes": 7451181056,
+    "gpu_total_bytes": 8585216000,
+    "host_available_bytes": 5488906240,
+    "unit_batch": 4,
+    "checkpoint_tail": true,
+    "gpu_allocator_fraction": 0.6,
+    "deadline_seconds": 240
+  },
+  "elapsed_seconds": 21.077999999994063,
+  "host_process_memory": {
+    "rss": 2621509632,
+    "vms": 4813680640,
+    "num_page_faults": 2615992,
+    "peak_wset": 2628784128,
+    "wset": 2621509632,
+    "peak_paged_pool": 7966016,
+    "paged_pool": 7956544,
+    "peak_nonpaged_pool": 77896,
+    "nonpaged_pool": 77424,
+    "pagefile": 4813680640,
+    "peak_pagefile": 4821549056,
+    "private": 4813680640
+  },
+  "nodes": {
+    "full197:A1": 348,
+    "full197:B1": 295,
+    "full197:D1": 309
+  },
+  "original14_read": {
+    "authorization_id": "D405_EXISTING_ORIGINAL14_BOUNDED_INTERFACE_READ",
+    "source_identity": "D405_FULL_H_ORIGINAL14_INTERFACE_CONSTRUCTION",
+    "file_bytes_read": 28359424,
+    "file_hash_bytes": 28359424,
+    "raw_parameter_hash_bytes": 28357632,
+    "selected_members": 14,
+    "initial_tail_identity": "49d56553767d448045ff70a678b7e1ef99856da07c1300e22824325a8dd663e0",
+    "status": "SELECTED_ORIGINAL_MATERIAL_VERIFIED_NO_ENCODER_EXECUTION",
+    "scope": "existing original14 only; no model forward or raw tokens/RNA/held arrays"
+  },
+  "F_token_numeric_decode": true,
+  "normalizer_sources": [
+    "HER2ST_2021_A",
+    "HER2ST_2021_B",
+    "HER2ST_2021_D"
+  ],
+  "prediction_shapes_only": {
+    "full197:A1": [
+      348,
+      13538
+    ],
+    "full197:B1": [
+      295,
+      13538
+    ],
+    "full197:D1": [
+      309,
+      13538
+    ]
+  },
+  "authoritative_terminal": true,
+  "elapsed_observed_at_stop": 497.46987986564636,
+  "observed_memory_before_stop": {
+    "rss": 2829946880,
+    "vms": 4905930752,
+    "num_page_faults": 2833251,
+    "peak_wset": 3017043968,
+    "wset": 2829946880,
+    "peak_paged_pool": 7966016,
+    "paged_pool": 7961216,
+    "peak_nonpaged_pool": 80544,
+    "nonpaged_pool": 80416,
+    "pagefile": 4905930752,
+    "peak_pagefile": 5156233216,
+    "private": 4905930752
+  },
+  "observed_cpu_before_stop": {
+    "user": 173.5625,
+    "system": 3.765625,
+    "children_user": 0.0,
+    "children_system": 0.0
+  },
+  "backward_completed": false,
+  "all_gradients_finite": "UNVERIFIED",
+  "resource_admitted": false,
+  "reason": "forward completed; per-gene view/stack assembly suspected O(N*G^2) backward; source repair pending; no smaller input substituted",
+  "deadline_enforcement_gap": "worker only checked deadline around reads/end; root verified and terminated exact owned process; new probe needs external supervisor"
+}

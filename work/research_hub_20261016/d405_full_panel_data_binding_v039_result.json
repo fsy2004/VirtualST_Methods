@@ -1,0 +1,68 @@
+{
+  "schema": "d405.full_panel_input_binding.v039",
+  "scope": "technical F-only real count input join; no model fit/prediction/ranking",
+  "panel_sha256": "0f2ae3e22978267821df71d63e1c2bd64a9cf397c7beee938bb788aaa0e43df8",
+  "audit_sha256": "d50abc6583eab2713f55a0972d8bfd463a0a2329004d273964f2bce123b078c4",
+  "cases": [
+    {
+      "case": "A1",
+      "source_id": "HER2ST_2021_A",
+      "shape": [
+        348,
+        13538
+      ],
+      "observed_entries": 4684148,
+      "missing_entries": 27076,
+      "allmissing_H_nodes": 2,
+      "NaN_exactly_unobserved": true,
+      "observed_zero_entries": 3888781
+    },
+    {
+      "case": "B1",
+      "source_id": "HER2ST_2021_B",
+      "shape": [
+        295,
+        13538
+      ],
+      "observed_entries": 3993710,
+      "missing_entries": 0,
+      "allmissing_H_nodes": 0,
+      "NaN_exactly_unobserved": true,
+      "observed_zero_entries": 3522605
+    },
+    {
+      "case": "C1",
+      "source_id": "HER2ST_2021_C",
+      "shape": [
+        177,
+        13538
+      ],
+      "observed_entries": 2382688,
+      "missing_entries": 13538,
+      "allmissing_H_nodes": 1,
+      "NaN_exactly_unobserved": true,
+      "observed_zero_entries": 1741134
+    },
+    {
+      "case": "D1",
+      "source_id": "HER2ST_2021_D",
+      "shape": [
+        309,
+        13538
+      ],
+      "observed_entries": 4142628,
+      "missing_entries": 40614,
+      "allmissing_H_nodes": 3,
+      "NaN_exactly_unobserved": true,
+      "observed_zero_entries": 3066687
+    }
+  ],
+  "H_payloads_read": false,
+  "scientific_fit": false,
+  "RNA_values_read": true,
+  "historical_adaptive": true,
+  "total_H_nodes": 1129,
+  "total_observed_entries": 15203174,
+  "total_missing_entries": 81228,
+  "passed": true
+}

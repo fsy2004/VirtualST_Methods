@@ -1,3 +1,13 @@
+CURRENT V039 EXECUTION FACTS /2026-10-31
+Run01 fitting-only qualification TERMINAL before any model/front fit: memory
+gate after count binding/A8; supervisor26224/worker15604 exit1, no warm/model.
+Full13538 H-only probe29748 terminated at497.47s after240s budget exceeded in
+backward; forward21.078s complete, gradients/resource NOTadmitted. No RNA/noopt.
+Gene-by-gene view/stack output assembly has quadratic backward scale; exact
+linear assembly and external supervisor are resolving next steps. No input
+reduction, oldfailures/rawinputs/7parked retained. No live compute/rootjob now.
+Primary/held scores NONE, C1/E-H sealed. Two FULL goals ACTIVE/UNPROVEN.
+
 V039 current science / D405 / PLAN21.8 /2026-10-31
 Both full goals ACTIVE/UNPROVEN. Current NEW Walsh all-pair/LOW-HIGH method and
 nativeGN/QP passes21gauge/native checks; full unknown-emission initializer37;

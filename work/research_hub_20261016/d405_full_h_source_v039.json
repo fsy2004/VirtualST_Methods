@@ -3,7 +3,27 @@
   "status": "UNSELECTED_SOURCE_PROTOTYPE_OPEN_SCIENTIFIC_CONSTRUCTION",
   "implementation_sha256": {
     "d405_full_h_v039.py": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
-    "d405_full_h_fit_v039.py": "c68f0261b6bf18ff25cb6924cfa97181f35cbfa828ec9912631dc84cbe203bee"
+    "d405_full_h_fit_v039.py": "0a173fbccd5ade1e4d244bd16b39779106175c4a94d8b9d5185047b606671590",
+    "d405_full_native_solver_v039.py": "004a9f4cfd6a7db1fe71a4715724b3e763826adeee310316042b2558ab3f5cfa"
+  },
+  "immutable_previous_scope": {
+    "commit": "1b19acfc61747d2b844f9547d50af0aed9c8bf40",
+    "evidence": "root reports fullH30 plus actual952-image bounded probe; not evidence for new full-panel solvers/probe recipe/ridge"
+  },
+  "full_panel_closure": {
+    "preservation": "ALL original panel outputs/masks/source weights; NO shrink to128 or RNA-mean selection",
+    "new_specs": ["FullFitSpec", "FullWalshFitSpec"],
+    "solver_default": "legacy",
+    "optional_batched": "native_solver=batched; native_gene_block64/native_row_block128/native_qp_steps64 source defaults, not selected scientific hyperparameters",
+    "probes": "auto smallG EXACT legacy dictionary; largeG rank_unrank_v1 seeded ordered-ID hash/coprime-rank traversal/lex unranking, NO all-pair/triple enumeration",
+    "probe_signature": "saved version/ordered panel SHA/seed/family sizes/ranks/offset/stride; no count argument",
+    "B": "row/gene-block vectorized exact J/Gram; per-gene damped simultaneous QP + ORIGINAL Fg Armijo; global const+sumFg then two full-F guard/rollback",
+    "A": "batched exact masked Hessian/rhs; monotone per-gene projected NNLS scalar iterations; two full-F guard/rollback; no cyclic Python gene-axis CD",
+    "A_ridge": "native_A_penalty None->legacy predictor_penalty; encoder_penalty independently None->legacy; optional native_A_normalization per_output divides A lambda by fullG in BOTH objective/solver",
+    "Walsh_ridge": "native_coef_normalization per_output divides B constant/single/HIGH penalties by fullG in BOTH objective/solver",
+    "defaults_compatibility": "None/none retains old metric; no penalty/hyperparameter selection here",
+    "clean_control": "make_full_walsh_seeded or init_policy=native_first_moment_seed bypasses actual moments/cube/Hteacher; alpha0 clean same architecture, not forced failure",
+    "work": "explicit blocked dimensions/KKT/iterations/retries; no empirical RAM/time or convergence claim"
   },
   "consumed_dependencies_sha256": {
     "pretrained_tail.py": "b6a38b6206f8c0fd334a1b70e724435eb155a6bf17f7433b5de739566bd78b8a",
@@ -15,7 +35,7 @@
     "d405_programme_learning_v039.md": "da1cc8cb916462dc982e3ed62f9143307128e336f79abf8d9a83c49aea69aa28"
   },
   "owner_execution": {
-    "AST": "both new Python sources passed",
+    "AST": "fullH model/fit and NEW native solver sources passed; no import or execution of changed algorithms",
     "import_original14_tokens_weights_models_forward_fit_tests": "NOT_EXECUTED",
     "images_encoder_extraction_install_download_server_Git": "NOT_PERFORMED",
     "independent_checks": "ROOT_OWNS_NOT_CLAIMED"
@@ -51,7 +71,7 @@
     "shared_bundle": "learned fullfront/A plus private C, bank, source map, count/raw signatures",
     "continuations": "full/diagonal/identity covariance weighting restores SAME warm bundle",
     "gradient_cap": "ONE joint float64 norm over active CPU master params; factor min(1,cap/norm), diagnostics recorded; Walsh uncapped",
-    "native_from_warm": "WARMSTART_ONLY_TEACHING",
+    "native_from_warm": "WARMSTART_ONLY_TEACHING; explicit native_first_moment_seed Walsh alpha0 is a separate clean same-architecture path",
     "clean_native": "separate shared H-only front/native count-mean start; NO PGF targets/head/warm"
   },
   "cache_guard": "native-only scoped cache; all non-native parameters, buffers/scalers, raw provider/position versions and metadata; cleared on exit; no stale total/H updates",

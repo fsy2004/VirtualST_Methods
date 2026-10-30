@@ -1,0 +1,26 @@
+{
+  "schema": "native.teacher_source.v1",
+  "date": "2026-10-30",
+  "status": "SOURCE_AUTHORED_SYNTAX_ONLY",
+  "scientific_status": "OPEN_CONSTRUCTION",
+  "role": "compressed_H_positive_cross_gene_teacher_BASELINE_and_signed_capable_target_provider",
+  "preferred_residual_bridge_implemented": false,
+  "provider_api": ["target(scene, first=0, last=None)", "validate(scenes)", "provenance()", "identity()", "training_receipts()", "is_raw"],
+  "generator": "generate_crossfit_targets(scenes, *, alpha, features=None, gene_blocks=None, schedule=None, fit_group_ids)",
+  "endpoint": "original_Y",
+  "target_spaces": ["original_raw_counts", "nonnegative_surrogate", "signed_surrogate"],
+  "alpha0": "RawTrainingTargets immediately; teacher/config/features not consulted; student is_raw branch preserves original count initializer",
+  "teacher_scope": "whole held-out group excluded from every teacher fit; exact fitting set; target gene block excluded from every RNA input/transformation",
+  "teacher_objective": "original-unit masked block count MSE, mean of independent-group risks",
+  "teacher_algorithm": "CPU float64 positive low-rank MLP; finite deterministic full-objective gradient and transactional backtracking",
+  "failure_receipt": "TeacherFitError.receipt plus last accepted small CPU teacher state when available",
+  "query_dependency": "student H only; no teacher, RNA or Z",
+  "verification": {"kind": "ast.parse", "files": 2, "imports_executed": 0, "tests": 0, "fits": 0, "encoder_executions": 0, "real_data_reads": 0, "weight_reads": 0, "scientific_runs": 0},
+  "source_pins": {
+    "src/virtualst/native_image_learning/training_targets.py": {"bytes": 7229, "sha256": "056bd0d616407dbd9b182a4d689ba57d2308ffcd2dfca722614764d5139dd505"},
+    "src/virtualst/native_image_learning/crossfit_teacher.py": {"bytes": 19381, "sha256": "64919ec4a8cfcae44a9a73a6e5d40b806b53202c3c00c1bfa87850a613bfb9a5"}
+  },
+  "limits": ["Compressed H is not proven sufficient for full student image information", "Finite teacher bias remains", "No unbiased native-gradient, biological-denoising or efficacy claim", "Residual bridge estimator/exclusion DAG remains open", "External feature construction, student and nested-selection work must be included in comparisons"],
+  "pilot": "HELD",
+  "resource": "LOCAL_ONLY_SERVER_OFFLINE"
+}

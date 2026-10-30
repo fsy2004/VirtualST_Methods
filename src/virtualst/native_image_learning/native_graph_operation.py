@@ -115,13 +115,14 @@ class NativeGraphOperation(NativeAmplitudeOperation):
     The shared learner's four narrow protocol hooks keep source/initialization
     and coefficient-template semantics explicit. No copied outer optimizer.
     """
-    def __init__(self, base: GraphResponseModel, *, fit_groups: tuple[str, ...]):
+    def __init__(self, base: GraphResponseModel, *, fit_groups: tuple[str, ...],training_targets=None):
         nn.Module.__init__(self)
         if not isinstance(base, GraphResponseModel):
             raise ValueError('actual complete graph response model required')
         self.base_initialization = _validate_initialization(base, fit_groups)
         self.base = base
         self.fit_groups = fit_groups
+        self._training_targets=training_targets
         self.initial_parameter_identity = parameter_identity(self)
         self.execution_source_pins = copy.deepcopy(_IMPORTED_SOURCE_PINS)
         if self.execution_source_pins != operation_source_pins():
@@ -146,7 +147,7 @@ class NativeGraphOperation(NativeAmplitudeOperation):
         for scene in scenes:
             scene.validate()
             mask = scene.observed.to(device='cpu', dtype=torch.float64)
-            y = scene.counts.to(device='cpu', dtype=torch.float64)
+            y = self._training_target(scene).to(device='cpu', dtype=torch.float64)
             numerator += weights[scene.group_id]*(mask*y).sum(0)
             denominator += weights[scene.group_id]*mask.sum(0)
         if bool((denominator <= 0).any()):
@@ -155,12 +156,13 @@ class NativeGraphOperation(NativeAmplitudeOperation):
         if not bool(torch.isfinite(raw).all()):
             raise FloatingPointError('nonfinite graph fitting mean')
         initialized = raw.clamp_min(schedule.initialization_floor)
-        receipt = dict(definition='group_weighted_observed_native_count_mean_numeric_initializer',
+        receipt = dict(definition='group_weighted_observed_native_training_target_mean_numeric_initializer',
             raw_mean=raw.tolist(), initialized_coefficients=initialized.tolist(),
             positive_floor=schedule.initialization_floor,
             coefficient_unit='count_per_raw_response_unit', response_unit='bounded_dimensionless_model_response',
             interpretation='fixed numeric initializer in declared coefficient units; no homogeneous-count identity',
-            ridge_unit='native_weighted_count_squared_per_coefficient_squared')
+            ridge_unit='native_weighted_count_squared_per_coefficient_squared',
+            target_provenance=self._target_provenance())
         return initialized.to(self._calibration_template())[:, None], receipt, schedule.coefficient_penalty
 
     def parameter_multipliers(self):
@@ -181,7 +183,7 @@ class NativeGraphOperation(NativeAmplitudeOperation):
         raw = self.base.native_design(context, first, last)
         # basis=1 and ell=0 are constants: calibration sees RAW f, never f/sum f.
         return native_statistics(raw, raw.new_ones(1), raw.new_zeros(raw.shape[1]),
-                                 scene.counts[:, first:last], scene.observed[:, first:last], raw_weight)
+                                 self._training_target(scene,first,last), scene.observed[:, first:last], raw_weight)
 
     def fit_finite(self, scenes, scaler, *, schedule, metric_mode='coefficient', prediction_penalty=None):
         if not scenes or not all(isinstance(s, NativeContextTrainingScene) for s in scenes):

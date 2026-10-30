@@ -27,7 +27,8 @@ from .profile_fit import _group_weights, _contract
 def operation_source_pins():
     from .profile_fit import _source_pins
     pins=_source_pins()
-    for name in ('amplitude_calibration.py','native_amplitude_operation.py','native_amplitude_persistence.py'):
+    for name in ('amplitude_calibration.py','native_amplitude_operation.py','native_amplitude_persistence.py',
+                 'training_targets.py','crossfit_teacher.py'):
         raw=Path(__file__).with_name(name).read_bytes()
         pins['native_image_learning/'+name]=dict(bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest())
     return pins
@@ -79,12 +80,13 @@ class NativeAmplitudeState:
     objective: float
     initial_coefficients: Tensor
     execution_source_pins: dict
+    training_target_provenance: dict
 
 
 class NativeAmplitudeOperation(nn.Module):
     """Shared calibrator; molecular versus generic difference stays in base."""
     def __init__(self, base: NativeContextModel, *, rank: int, seed: int,
-                 fit_groups: tuple[str, ...], rho_max: float = 1.):
+                 fit_groups: tuple[str, ...], rho_max: float = 1.,training_targets=None):
         super().__init__()
         if not isinstance(base, NativeContextModel):
             raise ValueError("actual contextual or contextual-generic native base required")
@@ -99,6 +101,7 @@ class NativeAmplitudeOperation(nn.Module):
         self.amplitude.to(device=next(base.parameters()).device)
         self.fit_groups = fit_groups
         self.head_seed = seed
+        self._training_targets=training_targets
         self.initial_parameter_identity = parameter_identity(self)
         self.execution_source_pins=copy.deepcopy(_IMPORTED_SOURCE_PINS)
         if self.execution_source_pins!=self._operation_source_pins():
@@ -120,11 +123,66 @@ class NativeAmplitudeOperation(nn.Module):
     def _operation_source_pins(self):
         return operation_source_pins()
 
+    def _training_target(self,scene,first=0,last=None):
+        provider=getattr(self,'_training_targets',None)
+        if provider is None or provider.is_raw:
+            return scene.counts[:,first:last]
+        target=provider.target(scene,first,last)
+        expected=scene.counts[:,first:last]
+        observed=scene.observed[:,first:last]
+        space=provider.provenance().get('target_space')
+        if space not in ('nonnegative_surrogate','signed_surrogate'):
+            raise ValueError('explicit frozen surrogate target space required')
+        if not isinstance(target,Tensor) or target.requires_grad or target.shape!=expected.shape or not target.is_floating_point() or not bool(torch.isfinite(target).all()) or bool((target[~observed]!=0).any()):
+            raise ValueError('fixed finite real native-scale targets with original missingness required')
+        if space!='signed_surrogate' and bool((target<0).any()):
+            raise ValueError('negative training target needs explicit signed surrogate provenance')
+        return target
+
+    def bind_training_targets(self,provider,scenes):
+        if getattr(self,'_prediction_only',False) or parameter_identity(self)!=self.initial_parameter_identity:
+            raise ValueError('training targets bind only to a complete fresh student')
+        if tuple(dict.fromkeys(scene.group_id for scene in scenes))!=self.fit_groups:
+            raise ValueError('target provider and student fitting groups disagree')
+        provider.validate(scenes)
+        provenance=provider.provenance()
+        if provenance.get('endpoint')!='original_Y': raise ValueError('raw original Y endpoint required')
+        self._training_targets=provider
+
+    def _target_provenance(self):
+        provider=getattr(self,'_training_targets',None)
+        if provider is None:
+            return dict(kind='raw_native_counts',training_target='original_Y',endpoint='original_Y',target_space='original_raw_counts')
+        return copy.deepcopy(provider.provenance())
+
+    def _validate_training_targets(self,scenes):
+        provider=getattr(self,'_training_targets',None)
+        if provider is not None:
+            provider.validate(scenes)
+
+    def _target_mean_initialization(self,scenes,weights,floor):
+        numerator=torch.zeros(self.base.n_genes,dtype=torch.float64)
+        denominator=torch.zeros_like(numerator)
+        for scene in scenes:
+            scene.validate()
+            mask=scene.observed.to(device='cpu',dtype=torch.float64)
+            target=self._training_target(scene).to(device='cpu',dtype=torch.float64)
+            numerator+=weights[scene.group_id]*(mask*target).sum(0)
+            denominator+=weights[scene.group_id]*mask.sum(0)
+        if bool((denominator<=0).any()): raise ValueError('every gene requires observed fitting target')
+        raw=numerator/denominator
+        return raw.clamp_min(floor),dict(definition='group_weighted_frozen_Z_mean',unfloored_target_mean=raw.tolist(),
+            positive_floor=floor,target_provenance=self._target_provenance())
+
     def _fixed_initial(self,scenes,weights,schedule,metric_mode,prediction_penalty):
         if metric_mode=='coefficient':
             if prediction_penalty is not None:
                 raise ValueError('physical coefficient prior has its own units')
-            mean,receipt=self.base.calibration_initialization(scenes,weights,floor=schedule.initialization_floor)
+            provider=getattr(self,'_training_targets',None)
+            if provider is None or provider.is_raw:
+                mean,receipt=self.base.calibration_initialization(scenes,weights,floor=schedule.initialization_floor)
+            else:
+                mean,receipt=self._target_mean_initialization(scenes,weights,schedule.initialization_floor)
             initial=mean.to(self._calibration_template())[:,None].repeat(1,self.base.coefficient_count)
             return initial,receipt,schedule.coefficient_penalty/self.base.coefficient_count
         if prediction_penalty is None or not 0<prediction_penalty<float('inf'):
@@ -137,7 +195,7 @@ class NativeAmplitudeOperation(nn.Module):
         shape = self.base.shapes(scene.evidence, scaler, gene_start=first, gene_stop=last)
         qbar = (shape.mixture[:, None, None]*shape.q).sum(0)
         ell = self.amplitude(shape.context.full_summary, first, last)
-        return native_statistics(qbar, shape.basis, ell, scene.counts[:, first:last],
+        return native_statistics(qbar, shape.basis, ell, self._training_target(scene,first,last),
                                  scene.observed[:, first:last], raw_weight)
 
     def calibration_and_gradient(self, scenes, scaler, *, metric_mode: str,
@@ -154,6 +212,8 @@ class NativeAmplitudeOperation(nn.Module):
         """
         if not scenes or gene_chunk < 1:
             raise ValueError("full fitting scenes and positive gene block required")
+        self._validate_training_targets(scenes)
+        target_provenance=self._target_provenance()
         if self.execution_source_pins!=self._operation_source_pins():
             raise ValueError('source changed since complete operation construction')
         g=min(gene_chunk,self.base.n_genes);p=self.base.coefficient_count;d=len(scenes)
@@ -208,11 +268,14 @@ class NativeAmplitudeOperation(nn.Module):
                      for g,p,v in zip(gradients,parameters,local)]
         if stamp != parameter_identity(self):
             raise ValueError("parameters changed during full calibration")
+        self._validate_training_targets(scenes)
+        if target_provenance!=self._target_provenance():
+            raise ValueError('frozen training target identity changed during finite calibration')
         state = NativeAmplitudeState(torch.cat([r[0] for r in results]),
             torch.cat([r[1] for r in results]),torch.cat([r[2] for r in results]),
             stamp,scaler_identity(scaler),groups,genes,contract.to_dict(),evidence_contract,amplitude_weights,
             metric_mode,ridge,sweeps,sum(r[3] for r in results)+float(regularizer.detach()),
-            initial_coefficients.detach().clone(),copy.deepcopy(self.execution_source_pins))
+            initial_coefficients.detach().clone(),copy.deepcopy(self.execution_source_pins),target_provenance)
         return state, gradients
 
     def fit_finite(self, scenes, scaler, *, schedule, metric_mode='coefficient',
@@ -231,6 +294,8 @@ class NativeAmplitudeOperation(nn.Module):
         if parameter_identity(self)!=self.initial_parameter_identity:
             raise ValueError("outer fitting requires the complete fresh bound initialization")
         weights=_group_weights(scenes)
+        self._validate_training_targets(scenes)
+        target_provenance=self._target_provenance()
         initial,initial_receipt,ridge=self._fixed_initial(scenes,weights,schedule,metric_mode,prediction_penalty)
         started=time.perf_counter()
         deadline=None if schedule.max_seconds is None else started+schedule.max_seconds
@@ -239,7 +304,7 @@ class NativeAmplitudeOperation(nn.Module):
             digest=hashlib.sha256()
             for scene in scenes:
                 digest.update(json.dumps([scene.group_id,scene.gene_ids,scene.native_ids]).encode())
-                for value in (scene.counts,scene.observed):
+                for value in (scene.counts,scene.observed,self._training_target(scene)):
                     digest.update(value.detach().cpu().contiguous().numpy().tobytes())
             return digest.hexdigest()
         supervision_stamp=supervision_identity()
@@ -253,6 +318,9 @@ class NativeAmplitudeOperation(nn.Module):
         evidence_stamp=tuple(evidence_versions(scene.evidence) for scene in scenes)
         def evaluate():
             nonlocal calls
+            self._validate_training_targets(scenes)
+            if target_provenance!=self._target_provenance():
+                raise ValueError('frozen target provenance changed within fixed outer objective')
             if deadline is not None and time.perf_counter()>=deadline:
                 raise TimeoutError('whole finite learner deadline')
             if supervision_identity()!=supervision_stamp:
@@ -314,10 +382,37 @@ class NativeAmplitudeOperation(nn.Module):
                 break
         if parameter_identity(self)!=accepted.parameter_identity:
             raise ValueError('terminal theta/coefficient/RMS transaction mismatch')
+        # Same-state diagnostics preserve original Y as the native endpoint.
+        # These H-only passes do not select or refit an accepted surrogate step.
+        raw_mse=None;target_mse=None;diagnostics_status='SKIPPED_DEADLINE';diagnostic_visits=0
+        if deadline is None or time.perf_counter()<deadline:
+            try:
+                self._validate_training_targets(scenes)
+                raw_total=0.;target_total=0.
+                for scene in scenes:
+                    if deadline is not None and time.perf_counter()>=deadline: break
+                    diagnostic_visits+=1
+                    prediction=self.predict(scene.evidence,scaler,accepted,
+                        requested_contract=scene.observation_contract)
+                    if deadline is not None and time.perf_counter()>=deadline: break
+                    mask=scene.observed.to(prediction.device)
+                    y=scene.counts.to(prediction)
+                    z=self._training_target(scene).to(prediction)
+                    raw_total+=weights[scene.group_id]*float((prediction-y)[mask].square().sum())
+                    target_total+=weights[scene.group_id]*float((prediction-z)[mask].square().sum())
+                else:
+                    raw_mse=raw_total;target_mse=target_total;diagnostics_status='COMPLETE'
+            except Exception as error:
+                diagnostics_status='FAILED_'+type(error).__name__
         return accepted,dict(status=status,attempted=attempted,accepted=committed,
             full_calibration_gradient_evaluations=calls,history=history,initialization=initial_receipt,
             metric_mode=metric_mode,ridge=ridge,finite_sweeps=schedule.coordinate_sweeps,
             supervision_identity=supervision_stamp,
+            training_target_provenance=target_provenance,
+            objective_semantics=('original native-unit half-risk + penalties' if getattr(self,'_training_targets',None) is None or self._training_targets.is_raw else 'frozen surrogate native-unit half-risk + penalties'),
+            endpoint='original_Y',
+            diagnostic_raw_native_group_mse=raw_mse,diagnostic_training_target_group_mse=target_mse,
+            diagnostics_status=diagnostics_status,diagnostic_H_only_query_visits=diagnostic_visits,
             elapsed_seconds=time.perf_counter()-started,scientific_efficacy='UNMEASURED',pilot_released=False)
 
     def predict(self, evidence, scaler, state: NativeAmplitudeState, *, native_ids=None,

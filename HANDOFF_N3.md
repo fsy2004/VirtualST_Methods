@@ -2,7 +2,7 @@
 
 Actual-ID FINAL_ACK accepted; V037 01a18825-2c92-7441-86fe-a9016b6d6e27 is sole
 owner, V036 permanent ALLSTOP.7 final canonical pins matched; full active goal
-created. Same repo/policy/PLAN20.3. Counters36/26, next40/30; no new event inferred.
+created. Same repo/policy/PLAN20.4. Counters36/26, next40/30; no new event inferred.
 
 Current work/remaining consumer joints are in
 work/research_hub_20261016/d403_innovation_reanchor/integration_v037.md.
@@ -16,10 +16,15 @@ connects to finite calibration with amplitude retained and full gradients.
 Graph outer learner and distinct saved-only predictor now connected; original14
 candidate/generic and graph joints pass at their OWN source versions. Latest
 metadata guards have descriptor/fresh-process evidence; do not relabel pinsets.
-Exact current integration: graph_learning_integration_v037.md +
-graph_learning_joint_v037.json. Next: H-conditioned group/gene-excluded teacher,
-immutable raw-Y/Z provider and coherent Z calibration/outer loss; raw Y remains
-endpoint. Tower identity alone does not prove unbiased finite student gradient.
+Exact current integration: teacher_learning_integration_v037.md +
+teacher_learning_joint_v037.json. Positive group/cross-gene teacher, actual fresh
+H0 builder and immutable raw-Y/Z provider now feed initialization/CD/outer loss
+consistently; raw integer Y stays endpoint.12 invented checks PASS, alpha0 exact,
+same provider candidate/generic/graph and teacher-free saved query verified.
+H0 is compressed; full residual bridge withdrawn as default after cost/equivalence
+analysis, not silently stacked. Signed surrogate support exists for justified use.
+Next: complete real-input feature/target application, teacher+student work pricing,
+grouped outer exclusion and strongest-control contract. No real gain is established.
 Continue useful-mechanism construction, no real pilot preparation or release.
 Earlier V037 integration baseline below is retained at its original limited scope.
 

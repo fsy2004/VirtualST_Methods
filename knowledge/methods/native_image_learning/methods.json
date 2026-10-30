@@ -187,10 +187,16 @@
     "pilot": "HELD_NEVER_LAUNCHED"
   },
   "teacher_learning": {
-    "status": "OPEN_CONSTRUCTION_NOT_IMPLEMENTED",
+    "status": "IMPLEMENTED_CONSTRUCTION_REAL_GAIN_UNPROVEN",
     "contract": "work/research_hub_20261016/d403_innovation_reanchor/learning_mechanism_reconstruction.json",
     "target": "Z for initialization/calibration/outer loss; original Y is endpoint",
     "query": "H-only student, no teacher/RNA",
-    "claim": "No unbiased finite-gradient or actual benefit claim"
+    "claim": "No unbiased finite-gradient or actual benefit claim",
+    "sources": [
+      "src/virtualst/native_image_learning/training_targets.py",
+      "src/virtualst/native_image_learning/crossfit_teacher.py"
+    ],
+    "evidence": "work/research_hub_20261016/d403_innovation_reanchor/teacher_learning_joint_v037.json",
+    "teacher_information": "compressed fresh H0; full H sufficiency unproven; bridge not default"
   }
 }

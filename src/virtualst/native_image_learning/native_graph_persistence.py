@@ -20,7 +20,7 @@ from .native_fit import NativeInitialization
 from .profile_fit import _cpu
 
 
-SCHEMA = 'virtualst.native_graph_raw_response.saved_predictor.v1'
+SCHEMA = 'virtualst.native_graph_raw_response.saved_predictor.v2'
 
 
 def validate_state(operation, state, scaler):

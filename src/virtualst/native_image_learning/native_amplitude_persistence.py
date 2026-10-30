@@ -19,19 +19,25 @@ from .native_contextual import model_from_config
 from .profile_fit import _source_pins, _cpu
 
 
-SCHEMA='virtualst.native_amplitude.saved_predictor.v1'
+SCHEMA='virtualst.native_amplitude.saved_predictor.v2'
 
 
 def source_pins():
-    pins=_source_pins()
-    for name in ('amplitude_calibration.py','native_amplitude_operation.py','native_amplitude_persistence.py'):
-        path=Path(__file__).with_name(name)
-        raw=path.read_bytes()
-        pins['native_image_learning/'+name]=dict(bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest())
-    return pins
+    return operation_source_pins()
 
 
 def validate_state(operation,state,scaler):
+    import json
+    if not isinstance(state.training_target_provenance,dict):
+        raise ValueError('saved training target provenance required')
+    json.dumps(state.training_target_provenance,allow_nan=False)
+    if state.training_target_provenance.get('endpoint')!='original_Y' or state.training_target_provenance.get('target_space') not in ('original_raw_counts','nonnegative_surrogate','signed_surrogate'):
+        raise ValueError('saved target provenance must retain original Y endpoint and explicit target space')
+    teacher_pins=state.training_target_provenance.get('metadata',{}).get('teacher_execution_source_pins',{})
+    provider_pins=state.training_target_provenance.get('provider_execution_source_pins',{})
+    for name,pin in dict(provider_pins,**teacher_pins).items():
+        if state.execution_source_pins.get(name)!=pin:
+            raise ValueError('saved teacher/provider executed source differs from student provenance')
     if state.execution_source_pins!=operation.execution_source_pins or state.execution_source_pins!=operation._operation_source_pins():
         raise ValueError('execution source changed since the actual calibration')
     if parameter_identity(operation)!=state.parameter_identity or scaler_identity(scaler)!=state.scaler_identity:

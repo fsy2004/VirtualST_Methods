@@ -72,5 +72,25 @@
     "remaining_asserted_scoped_defects": [],
     "execution_results_not_transferred_across_source_versions": true
   },
+  "frozen_targets_teacher_review": {
+    "source_edits_or_tests_or_data_by_reviewer": false,
+    "teacher_interpretation": "compressed-H biased baseline; residual bridge withdrawn",
+    "held_group_and_whole_target_block_exclusion_source_coherent": true,
+    "alpha0_teacher_configuration_bypass_source_coherent": true,
+    "raw_Y_preserved_signed_Z_requires_explicit_target_space": true,
+    "Z_consistent_through_initial_CD_outer_objective": true,
+    "saved_query_provider_object_dependency_identified": false,
+    "T1_T2_T3_repairs_observed_on_targeted_reread": true,
+    "remaining_asserted_T1_T2_T3_defects": [],
+    "fresh_student_feature_helper_read_scope": "Actual fresh image-only encoder and exact outer H/scaler scope; no count/mask access in helper; compressed H0 explicitly includes inner held H",
+    "parent_reported_tests_not_executed_by_reviewer": true,
+    "residual_bridge_remains_withdrawn_and_not_default": true,
+    "findings_sent_to_root": [
+      {"id":"T1","finding":"Full fitting-scene diagnostics continue after deadline and may discard accepted return on diagnostic error","repair":"Budget/skip diagnostics; preserve accepted transaction"},
+      {"id":"T2","finding":"Teacher-generated Z metadata lacks inherited executed teacher-source identity","repair":"Teacher import-time execution pins checked around generation and inherited into provider provenance"},
+      {"id":"T3","finding":"Statistics ignore provider gene-slice API and clone whole-panel Z each block","repair":"Pass first/last through target hook to provider and validate matching slices"}
+    ],
+    "benefit_or_scientific_maturity_claim": false
+  },
   "open_joint": "Choose lawful fixed H reference and coefficient units matching the intended deployment prediction geometry; no benefit claim"
 }

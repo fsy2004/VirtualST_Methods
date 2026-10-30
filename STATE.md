@@ -6,7 +6,7 @@ work/research_hub_20261016/hub037_acceptance.json. No new compaction event.
 
 Both outcomes remain UNPROVEN: a useful molecular/tissue/observation-grounded
 H-only native-ST algorithm, and >=20% real grouped native-count MSE improvement
-against the strongest distinct matched-information control. PLAN20.3 governs.
+against the strongest distinct matched-information control. PLAN20.4 governs.
 
 V037 substantive change: P0 count-law/formation experts substantially duplicate
 known/source operations; conditional learning is now an OPTION, not broad innovation.
@@ -21,12 +21,16 @@ Graph alternative now has full finite learner and distinct saved-only query; act
 original14 candidate/generic and graph joints pass at their named source versions,
 with invented H/counts only. Latest7-check descriptor/fresh-process evidence also
 covers subsequent metadata guards; no cross-version execution claim.
-Next OPEN: H-conditioned group-cross-fitted cross-gene teacher and immutable raw-Y/Z
-consumer, useful bias/variance mechanism under few groups and actual scientific gain.
-Use Z consistently for initialization/calibration/outer loss; raw Y stays endpoint.
+Positive group/cross-gene teacher and immutable raw-Y/Z consumer are now implemented.
+Actual fresh H-only feature builder, consistent Z initialization/CD/outer loss,
+alpha0 exact raw equivalence, candidate/generic/graph shared targets and target-free
+saved query pass12 invented checks. Teacher/provider execution source pins retained.
+H0 compression bias remains; full residual bridge withdrawn as default, not stacked.
+Next OPEN: complete real-input target/feature application, full teacher/student
+resource and grouped/control contracts, useful few-group gain. Raw Y stays endpoint.
 No production CLI/pilot route changed; full-energy prior remains only alternative.
 Exact evidence/next joints: d403_innovation_reanchor/integration_v037.md and
-graph_learning_integration_v037.md. Later D403 paragraphs retain pre-transfer context.
+teacher_learning_integration_v037.md. Later D403 paragraphs retain pre-transfer context.
 
 LATEST HUMAN CORRECTION: requested sustained broad-direction and small-mechanism
 innovation, counterexample/repair and integration are NOT complete. Preparing the

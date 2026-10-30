@@ -7,8 +7,11 @@ as a separate alternative; it is not stacked with the Gamma programme learner.
 All four programme source/record files remain untouched. No scientific fit,
 real-data/label access, extraction, install, download, server or Git operation
 was performed. AST parsing of the initial two-file revision was executed by
-this owner; the subsequent paired-initializer repair is left to the independent
-checker without owner imports/tests/fits. Source existence is not scientific
+this owner. Root reports the paired-initializer revision preserved with 32
+constructed checks at commit `8cc6dc1c71a4f8798a3a9b88fb1b0aa1d9ed45dc`.
+That is historical evidence for its pinned bytes. The current nested-response
+extension is left to independent checking without owner imports/tests/fits.
+Source existence is not scientific
 mainline selection or either requested scientific result.
 
 ## Actual whole operation and inputs
@@ -95,8 +98,10 @@ is claimed. There is no unbounded search, rate clipping or gradient clipping.
 `AllocationFitSpec(alpha=0)` removes conditional teaching while retaining the
 same native map. `AllocationConfig(free_B=True)` keeps the same activity/total/A
 head and conditional teacher architecture but replaces B's affine-activity head
-with a free positive bounded head on the shared H simplex. It is an actual
-operation-removal control. Freeing every A+B native head is not implemented.
+with an independent positive bounded head on the shared H simplex. This is a
+distinct NONNESTED rival: a sigmoid-affine f head need not contain the complete
+tied sigmoid-activity/affine-coefficient family. It is not an exact containment
+or operation-removal control. Freeing every A+B native head is not implemented.
 The optional free-head constructor uses a forked/restored RNG so that identical
 seeds produce identical shared H/activity/total/emission tensors across modes.
 Both B heads start at the same constant fitting-derived prediction (up to
@@ -106,6 +111,50 @@ modes use its attainable projected-intercept mean to preserve pairing. In the
 restricted head c0=c1 initially; unknown auxiliary emissions/activity retain
 nonzero seeded signal, and subsequent coefficient gradients may split c0/c1.
 This changes initialization, not the model/objective. No control ranking is known.
+
+### Substantive nested-response extension (current source)
+
+`AllocationConfig(nested_B=True)` is exclusive with `free_B`. It retains ALL
+tied H/a/d/p/c parameters, teacher and full-panel prediction semantics, and adds
+one affine residual per B gene on concat(f,a). Its coefficients and intercepts
+start at exactly zero; optional construction forks/restores the RNG. There are
+no random hidden residual features or weights. Shared seeded parameter bytes,
+initial predictions and initial complete objective including ridge are therefore
+paired with the tied candidate. The global ridge charges every residual
+coefficient, adding exactly zero at initialization.
+
+For base mu0=(1-a)c0+a*c1, range U-L and x=(mu0-L)/(U-L), the actual operation is
+
+    den = x+(1-x)*exp(-r)
+    mu = mu0+(U-L)*x*(1-x)*[-expm1(-r)]/den.
+
+This equals the declared rational odds tilt x/den without evaluating logit(x).
+The correction is EXACTLY zero at residual0 and both endpoints; it retains a
+nonzero interior residual gradient (U-L)*x*(1-x) at zero. There is no zero-value
+branch that discards this gradient, no clipping and no partition identity
+change. Every tied function is represented by zero residual. Endpoints cannot
+be escaped: the nested class is not universally flexible or an unrestricted
+generic predictor.
+
+Let R be the simplex representation dimension and h the number of B genes.
+The new head adds h*(R+2) trainable coefficients/intercepts, and O(n*h*(R+1))
+arithmetic per objective pass beyond the same H encoder/teacher. Extra finite
+backtracking, gradients and tensors remain charged. Its separate coefficient
+bound is positive, default2 and capped20; because sum f=1 and a<=1-eps,
+abs(r)<=bound*(3-eps). The rational denominator is at least
+exp(-bound*(3-eps))>0 over x in [0,1]. No hidden rate clipping is used.
+The fit report records actual extra parameter count and residual bound.
+
+All existing initialize/fit/state/reload/new-H APIs support the new mode;
+projection and strict reload validate the residual-specific coefficient bound.
+Residual tensors are prediction state because they change native B means.
+Counts, masks and responsibilities remain excluded. The SAME full objective
+and tight conditional-EM surrogate accept or reject joint model/residual
+updates. This permits fitting-only choices including zero teaching/residual,
+but does not claim a better finite optimizer or real MSE benefit. A separately
+charged fitted-candidate warm start is not implemented; this finite learner
+starts paired with the candidate's initial state. Scientific source selection
+and any real study remain held under root ownership.
 
 `fit_allocation` returns strict prediction state plus a separate fit report.
 State contains original panel/A partition, encoder, activity/total heads,

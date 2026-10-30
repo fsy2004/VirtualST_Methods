@@ -87,6 +87,13 @@ def reference(predictor, fields, spec, frozen=None):
                         val = c.mean_lower+(c.mean_upper-c.mean_lower)*torch.sigmoid(predictor.free_B_head.weight[b]@f[i]+predictor.free_B_head.bias[b])
                     else:
                         val = (1-a[i])*predictor.c[b,0]+a[i]*predictor.c[b,1]
+                        if c.nested_B:
+                            features = torch.cat((f[i],a[i,None]))
+                            residual = predictor.nested_B_head.weight[b]@features+predictor.nested_B_head.bias[b]
+                            x = (val-c.mean_lower)/(c.mean_upper-c.mean_lower)
+                            # Independent direct odds form; production uses the
+                            # cancellation-safe expm1 correction instead.
+                            val = c.mean_lower+(c.mean_upper-c.mean_lower)*x/(x+(1-x)*torch.exp(-residual))
                 cols.append(val)
                 if bool(t.observed[i,g]):
                     native = native+(val-t.counts[i,g])**2/(len(sources)*E[t.source_id])
@@ -246,6 +253,61 @@ print(json.dumps(predict_from_state(p['state'],HField(**p['H'])).tolist()))
     missing_actual=(.75*m0+.25*m1)/(m0+m1)
     ck('arbitrary missing-gene renormalization counterexample retained',abs(missing_actual-.5935175523841687)<1e-14 and abs(missing_actual-.5)>.09,{'actual':missing_actual,'naive_original_gate':.5})
     ck('gene-private Gamma conditional is not multinomial',all(abs((1/3)-v)>.08 for v in (.25,.5,.25)),{'actual_N2_Y1_probabilities':[1/3]*3,'binomial':[.25,.5,.25]})
+    # Changed source: actual nested residual branch, tested separately from the
+    # older independent sigmoid head (which remains a nonnested rival).
+    nested_config=replace(config,nested_B=True)
+    nested,_=F.initialize(fields,contract,auxiliary,nested_config,spec)
+    common,_=F.initialize(fields,contract,auxiliary,config,spec)
+    ck('nested control same actual common parameter seeds',all(torch.equal(nested.state_dict()[name],x) for name,x in common.state_dict().items()))
+    ck('nested residual weights and biases exactly zero',all(bool((parameter==0).all()) for parameter in nested.nested_B_head.parameters()))
+    nvalue,nparts=F.full_objective(nested,fields,spec,components=True)
+    cvalue,cparts=F.full_objective(common,fields,spec,components=True)
+    ck('nested zero exact native prediction objective and ridge containment',all(torch.equal(nested(t.h),common(t.h)) for t in fields) and torch.equal(nvalue,cvalue) and nparts==cparts)
+    rejects('independent and nested B modes exclusive',lambda:replace(config,nested_B=True,free_B=True).validate())
+    base=torch.tensor([config.mean_lower,1.,7.,config.mean_upper],dtype=torch.float64,requires_grad=True)
+    zero=torch.zeros_like(base,requires_grad=True)
+    response=M.nested_bounded_response(base,zero,config.mean_lower,config.mean_upper)
+    dx,dr=torch.autograd.grad(response.sum(),(base,zero))
+    xx=(base.detach()-config.mean_lower)/(config.mean_upper-config.mean_lower)
+    ck('zero residual branch retains analytic nonzero interior derivative',torch.equal(response,base) and close(dx,torch.ones_like(dx)) and close(dr,(config.mean_upper-config.mean_lower)*xx*(1-xx)) and bool((dr[1:-1]>0).all()))
+    base2=torch.tensor([config.mean_lower,1.,7.,config.mean_upper],dtype=torch.float64,requires_grad=True)
+    res2=torch.tensor([-5.,-2.,3.,5.],dtype=torch.float64,requires_grad=True)
+    response2=M.nested_bounded_response(base2,res2,config.mean_lower,config.mean_upper)
+    xx=(base2-config.mean_lower)/(config.mean_upper-config.mean_lower)
+    denominator=xx+(1-xx)*torch.exp(-res2)
+    odds=config.mean_lower+(config.mean_upper-config.mean_lower)*xx/denominator
+    derivative=torch.autograd.grad(response2.sum(),res2)[0]
+    analytic=(config.mean_upper-config.mean_lower)*xx*(1-xx)*torch.exp(-res2)/denominator**2
+    ck('perturbed rational expm1 response and analytic residual derivative',close(response2,odds) and close(derivative,analytic))
+    gridbase=torch.tensor([config.mean_lower,1.,7.,config.mean_upper],dtype=torch.float64)[:,None].expand(4,5)
+    gridr=torch.tensor([-60.,-1.,0.,1.,60.],dtype=torch.float64)[None,:].expand(4,5)
+    grid=M.nested_bounded_response(gridbase,gridr,config.mean_lower,config.mean_upper)
+    ck('nested response bounds and exact x0 x1 endpoint values',bool(torch.isfinite(grid).all()) and bool((grid>=config.mean_lower-1e-12).all()) and bool((grid<=config.mean_upper+1e-12).all()) and torch.equal(grid[0],gridbase[0]) and torch.equal(grid[-1],gridbase[-1]))
+    nparams=tuple(nested.parameters())
+    ng=torch.autograd.grad(F.full_objective(nested,fields,spec),nparams,allow_unused=True)
+    independent_nested=reference(nested,fields,spec)[0]
+    nr=torch.autograd.grad(independent_nested,nparams,allow_unused=True)
+    residual_grads=[g for (name,_),g in zip(nested.named_parameters(),ng) if name.startswith('nested_B_head.')]
+    ck('nested zero residual full objective gradient is live and independently correct',all((left is None and right is None) or (left is not None and right is not None and close(left,right)) for left,right in zip(ng,nr)) and any(float(g.abs().max())>1e-8 for g in residual_grads))
+    original_native=[nested(t.h).detach() for t in fields]
+    original_teacher=[F.conditional_logjoint(nested,t).detach() for t in fields]
+    with torch.no_grad():
+        nested.nested_B_head.bias.fill_(.2)
+        nested.nested_B_head.weight[0,0]=.1
+    changed_native=[nested(t.h).detach() for t in fields]
+    ck('perturbed nested residual changes B only and leaves A teacher intact',any(not close(left[:,list(nested.B)],right[:,list(nested.B)]) for left,right in zip(original_native,changed_native)) and all(torch.equal(left[:,list(nested.A)],right[:,list(nested.A)]) for left,right in zip(original_native,changed_native)) and all(torch.equal(joint,F.conditional_logjoint(nested,t)) for joint,t in zip(original_teacher,fields)))
+    perturbed_reference=reference(nested,fields,spec)[0]
+    ck('perturbed nested complete objective independently reconstructed',close(F.full_objective(nested,fields,spec),perturbed_reference))
+    nested_output=F.fit_allocation(fields,contract,auxiliary,nested_config,spec)
+    receipt['nested_B_fit_report']=nested_output['report']
+    ck('actual nested finite fit accepts changes with full objective decrease',nested_output['report']['response_control']=='nested_B' and nested_output['report']['initial_objective']==output['report']['initial_objective'] and nested_output['report']['final_objective']<=nested_output['report']['initial_objective'] and any(event['accepted'] for event in nested_output['report']['events']) and any(bool((value!=0).any()) for name,value in nested_output['prediction_state']['predictor_tensors'].items() if name.startswith('nested_B_head.')))
+    nested_saved=M.predictor_from_state(nested_output['prediction_state'])
+    ck('nested saved residual tensor closure and configuration retained',nested_saved.config.nested_B and all(torch.equal(nested_saved.state_dict()[name],value) for name,value in nested_output['prediction_state']['predictor_tensors'].items() if name.startswith('nested_B_head.')))
+    payload['state']=nested_output['prediction_state']
+    buffer=io.BytesIO();torch.save(payload,buffer)
+    result=subprocess.run([sys.executable,'-c',child],input=base64.b64encode(buffer.getvalue()).decode(),text=True,capture_output=True,cwd=HERE.parents[1],timeout=25)
+    ck('fresh process nested finite-fit saved-state new-H prediction',result.returncode==0 and close(torch.tensor(json.loads(result.stdout),dtype=torch.float64),M.predict_from_state(nested_output['prediction_state'],newh)),result.stderr[-1000:] or None)
+    receipt['nested_scope']='strict function containment via zero residual; not an actual tied-fit warm-start or optimum/usefulness claim'
     receipt['compute_seconds']=time.perf_counter()-started
 
 
@@ -267,6 +329,7 @@ if __name__=='__main__':
                   +f"Latest: {'PASS' if receipt['passed'] else 'FAIL'}; {sum(row['passed'] for row in receipt['checks'])}/{len(receipt['checks'])} checks. Preserved attempts: {len(prior['attempts'])}.\n\n"
                   +'Complete source-balanced native A+B risk, conditional binomial likelihood, tight surrogate, gradients, actual finite controls, rejection restoration, saved p ancestors and fresh-process H-only prediction are checked on tiny invented counts. Joint shared-scalar/Gamma cancellation and arbitrary missing-gene failure are independently reconstructed.\n\n'
                   +('Failed properties: '+', '.join(failures)+'.\n\n' if failures else '')
+                  +'The changed nested_B branch additionally checks exact zero prediction/objective/ridge containment, common seeds, live analytic residual derivative, endpoint bounds, B-only perturbation, actual finite updates, and fresh-process nested prediction. free_B remains a distinct nonnested comparator. Strict function containment is not a claim of an implemented tied-fit warm-start, better algorithmic optimum, or usefulness.\n\n'
                   +'Exact source pins and all finite accepted/rejected outcomes are in JSON. No scientific benefit, real fit, selection, original-panel adequacy or >=20% endpoint is established.\n',encoding='utf-8')
     print(json.dumps({'passed':receipt['passed'],'checks':len(receipt['checks']),'failed':failures,'failure':receipt.get('failure')},indent=2))
     sys.exit(0 if receipt['passed'] else 1)

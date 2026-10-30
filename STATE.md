@@ -4,11 +4,12 @@ New full-H Gamma/programme prototype14 invented checks; same-param marginal
 NB control28; exact SMALL discrete-source reference20 after independent repairs.
 No real benefit, adequate scientific fitting or memory admission follows.
 Source-free conditional allocation now covers unknown-emission activity and
-ALL-panel native means with separate H-only total; source32 invented checks pass.
-Generic free-B is nonnested; actual nested control/unknown-emission precision OPEN.
+ALL-panel native means with separate H-only total; source45 invented checks pass.
+Generic free-B remains nonnested; actual nested_B now includes candidate with
+zero initial prediction/objective/ridge difference and live zero-point gradients.
 Current authoritative frontier/limitations: work/research_hub_20261016/d405_integration_v039.md.
-NEXT: integrate complete conditional learner and meaningful strong free-head
-controls, resolve useful learning assumptions; no old engineering/realpilot release.
+NEXT: sustain overlapping/coactivity conditional learning with unknown emissions
+and strong generic competitors; broad useful innovation remains OPEN.
 LOCAL/serverOFFLINE,7parked unchanged,root38/app28,next40/30; no new event.
 Earlier bodies below retain historical scope.
 FINAL TRANSFER /2026-10-31: V039 01a18e51-a8ab-7540-9878-c93a01ae34b2 becomes sole canonical/source/

@@ -153,6 +153,7 @@ def initialize(fields, contract, auxiliary, config, spec):
                            unsupported_genes=[], eligibility='full fixed A pair observed; N=0 included',
                            B_initializer='paired constant fitting means mapped through projected free-head intercept; c0=c1',
                            paired_shared_initialization='exact identical H/activity/total/emission tensors at same seed across free_B modes',
+                           nested_residual_initialization='zero affine weights and biases; common H/a/d/p/c tensors unchanged',
                            panel_support='inherited PartitionContract requires some fitting observations per gene')
 
 
@@ -193,7 +194,9 @@ def fit_allocation(fields, contract, auxiliary, config=None, spec=None):
     """Finite exact conditional EM + full native-risk projected M steps.
 
     alpha=0 is native-only removal. free_B=True supplies actual free positive
-    B-head control while keeping the same shared H/activity/total/A teacher.
+    B-head distinct NONNESTED rival with shared H/activity/total/A teacher.
+    nested_B=True instead retains c and adds a zero-initialized bounded affine
+    residual on (f,a), nesting the candidate at EXACTLY zero extra ridge.
     No data selection, external IO, scientific run or source inference occurs.
     """
     config, spec = config or AllocationConfig(), spec or AllocationFitSpec()
@@ -225,4 +228,8 @@ def fit_allocation(fields, contract, auxiliary, config=None, spec=None):
                             eligible_by_source=eligible, native_entries_by_source=entries,
                             no_eligible_teacher_sources=[s for s in sources if eligible[s] == 0],
                             p= predictor.emissions().detach().tolist(), initialization=init,
+                            response_control=('nested_B' if config.nested_B else 'independent_free_B' if config.free_B else 'tied_B'),
+                            nested_extra_parameters=(len(predictor.B)*(config.representation+2) if config.nested_B else 0),
+                            nested_residual_absolute_upper_bound=(config.residual_parameter_bound*(3-config.probability_floor) if config.nested_B else 0.),
+                            nested_extra_work='O(n*|B|*(representation+1)) per pass; same H/teacher plus finite backtracking',
                             status='finite budget exhausted; no global optimum/scientific utility claimed'))

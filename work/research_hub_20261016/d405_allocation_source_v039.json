@@ -3,16 +3,16 @@
   "status": "UNSELECTED_SOURCE_PROTOTYPE_OPEN_SCIENTIFIC_CONSTRUCTION",
   "authority": "PLAN21.5 D405 FINAL all-panel conditional-allocation standalone alternative",
   "implementation_sha256": {
-    "d405_allocation_model_v039.py": "833823b5311173bb9186b92bac70faa037c8c66eb631bcf5f00cbd3ce9098b63",
-    "d405_allocation_fit_v039.py": "c29c0be6ffefe79ebfb7fca9309ee565ab319f10eb8bb1524167d62841c78405"
+    "d405_allocation_model_v039.py": "871998b5c97bd18b9067c58e2517d9d2ac9bfae148c379cf60fd92267d383322",
+    "d405_allocation_fit_v039.py": "efe633c6056c074ef4dbae8b28ba9a598bec9b5ae8a08d11e3d762d6ad490cf3"
   },
   "consumed_dependencies_sha256": {
     "d405_joint_teacher_model.py": "f947af59a5ab48c4c875a31aa516f285d522a35843e8a31a271b534ef98b3a67",
     "d405_joint_teacher_fit.py": "f98e948321bd6752a6892228d0f16461445a67044eaa287aee7b3911dd50c57b",
-    "d405_programme_learning_v039.md": "38cdea4cb21f437492ad8d1d4cb13adc4a9955bb7c17b3988bc4c85207364628"
+    "d405_programme_learning_v039.md": "a3b0ad6939d1e4f6f4febe3dbf4555c0a5332608058a7e0157e5f42dcd0e4d8c"
   },
   "owner_execution": {
-    "syntax": "initial revision AST passed; paired-initializer repair awaiting independent checker",
+    "syntax": "historical initial revision AST passed; current nested extension NOT_EXECUTED awaiting independent checker",
     "import_or_fit": "NOT_EXECUTED",
     "real_data_labels_server_install_download_Git": "NOT_PERFORMED",
     "integrated_checks": "ROOT_OR_INDEPENDENT_CHECKER_OWNS"
@@ -25,7 +25,23 @@
     "excludes": ["counts", "masks", "posteriors", "source_scale", "optimizer"],
     "source_hashes": "external companion manifest; artifact records implementation filenames"
   },
-  "actual_controls": ["AllocationFitSpec(alpha=0)", "AllocationConfig(free_B=true)"],
+  "actual_controls": ["AllocationFitSpec(alpha=0)", "AllocationConfig(free_B=true) distinct NONNESTED rival", "AllocationConfig(nested_B=true) actual nested residual control"],
+  "historical_evidence": {
+    "commit": "8cc6dc1c71a4f8798a3a9b88fb1b0aa1d9ed45dc",
+    "scope": "root reports original32 constructed checks preserved for pre-nested bytes; not current-source evidence"
+  },
+  "nested_response": {
+    "exclusive_with": "free_B",
+    "architecture": "zero-initialized bounded affine residual per B gene on concat(simplex f, activity a)",
+    "computation": "base+(U-L)*x*(1-x)*[-expm1(-r)]/[x+(1-x)*exp(-r)]",
+    "zero_residual": "exact base value and initial extra ridge0; nonzero interior residual gradient retained",
+    "parameters": "|B|*(representation+2)",
+    "extra_work": "O(n*|B|*(representation+1)) per pass plus gradients/backtracking",
+    "residual_bound": "coefficient_bound*(3-probability_floor); coefficient bound default2 capped20",
+    "denominator_lower_bound": "exp(-coefficient_bound*(3-probability_floor)) positive",
+    "boundary_limit": "base endpoints remain fixed for all residuals",
+    "warm_start_at_completed_tied_fit": "NOT_IMPLEMENTED"
+  },
   "paired_initializer": {
     "shared": "optional free-head construction forks/restores RNG; same seed exact common H/activity/total/emission tensors",
     "B": "c0=c1 and free-head zero weights; common fitting-derived projected-intercept constant means",

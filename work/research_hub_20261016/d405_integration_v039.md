@@ -73,8 +73,30 @@ Actual finite composite1.1240374344->1.1238619282 and rejection restoration
 establish conduct only. The free_B sigmoid-linear head is a distinct generic
 competitor, NOT a proven superset of the affine-activity family; its ridge cost
 also differs. Do not rank learners from these finite invented objective values.
-Root next constructs a genuinely nested generic response control and resolves
-the UNKNOWN-emission finite-precision native-risk bridge. Same-source-law exact-versus-
+The new nested_B control now uses a bounded zero-initialized affine residual
+with rational odds tilt. Stable -expm1(-r) correction gives EXACT zero-residual
+predictions/objective/initial ridge while retaining the nonzero interior gradient.
+It preserves the entire candidate family, adds |B|*(R+2) explicitly charged
+parameters, and cannot escape an exactly saturated endpoint. Allocation checker
+now passes45 properties at871998b5/efe633c6, retaining original32 evidence at
+833823b5/c29c0be6. Actual nested finite fit and fresh-process new-H reload pass;
+these are NOT scientific rankings or proof that an optimizer finds the nested
+family's best predictor. Completed tied-fit warm start is not implemented.
+
+UNKNOWN-emission precision now includes source-level factorial-moment covariance,
+nuisance-adjusted information and joint sandwich propagation through activity AND
+native amplitudes, including covariance terms. These are conditional regular
+asymptotics, not eight-patient effect estimates. A correctly regularized nested
+same-teacher rival may entirely erase the tied model's benefit.
+
+NEXT scientific owner sustains the complete overlapping/coactivity learning
+operation under source-free conditional observation, including unknown shared
+emissions and ALL-panel native means. The one-programme rank-two learner and
+Gamma/tree learner remain separately valid constructed candidates, not a selected
+stack. The owner may reconstruct the observation/learning law when necessary;
+code/control completion is not broad innovation or usefulness. Exact current
+transitions remain in d405_programme_learning_v039.md/json (active owned files).
+Same-source-law exact-versus-
 variational comparison is needed before attributing any effect to posterior
 approximation. Keep developing useful mechanisms, not a routine code-test queue.
 

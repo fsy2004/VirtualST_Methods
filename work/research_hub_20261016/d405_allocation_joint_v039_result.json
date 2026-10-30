@@ -365,6 +365,530 @@
       },
       "compute_seconds": 4.282596299999568,
       "passed": true
+    },
+    {
+      "schema": "d405.allocation.independent_source_check.v1",
+      "checks": [
+        {
+          "name": "independent complete source-weighted native A+B binomial mixture ridge objective",
+          "passed": true,
+          "detail": {
+            "actual": 1.1240374344055155,
+            "reference": 1.1240374344055157
+          }
+        },
+        {
+          "name": "independent native maps and original gene order",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "independent binomial joints and exact responsibilities including N0",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "native risk unchanged for no-eligible source",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "A pair sums exactly to predicted H-only total",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "ordered unknown emissions interior and separated",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "tight full objective value",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "complete independent objective gradient all production parameters",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "tight complete surrogate gradient all production parameters",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "off-point complete surrogate majorization and independent entropy",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "shared emissions receive actual native-A gradient",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "missing sentinels never read in complete objective",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "partial A and allmissing rows excluded only from teacher",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "N0 likelihood exactly1 and posterior equals activity",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "held patient fitting contract rejected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "query rejects TrainingField with RNA",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "free-B control identical actual shared initializer tensors",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "free-B control initial full-panel native predictions matched",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "free-B actual full positive head objective",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "complete finite objective monotonicity and declared step budgets",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "fitting targets remain unmodified including missing NaNs",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "finite harmful proposal rejected with exact full-state restoration",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "alpha0 actual native removal never touches teacher",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "free-B control actual initialize-fit-native interface",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "p0 p1 remain saved lawful prediction ancestors",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "query subset uses whole field context without RNA total",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "saved emissions materially affect A query but not B at fixed H",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "query artifact rejects posterior nuisance insertion",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "fresh process saved-state full new-H prediction",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "joint source scalar and block-shared Gamma cancel given full totals",
+          "passed": true,
+          "detail": {
+            "conditional_allocation": 0.10090499999999998,
+            "integrated_joint_ratios": [
+              0.10090499999999994,
+              0.10090500000000009
+            ]
+          }
+        },
+        {
+          "name": "arbitrary missing-gene renormalization counterexample retained",
+          "passed": true,
+          "detail": {
+            "actual": 0.5935175523841687,
+            "naive_original_gate": 0.5
+          }
+        },
+        {
+          "name": "gene-private Gamma conditional is not multinomial",
+          "passed": true,
+          "detail": {
+            "actual_N2_Y1_probabilities": [
+              0.3333333333333333,
+              0.3333333333333333,
+              0.3333333333333333
+            ],
+            "binomial": [
+              0.25,
+              0.5,
+              0.25
+            ]
+          }
+        },
+        {
+          "name": "nested control same actual common parameter seeds",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "nested residual weights and biases exactly zero",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "nested zero exact native prediction objective and ridge containment",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "independent and nested B modes exclusive",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "zero residual branch retains analytic nonzero interior derivative",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "perturbed rational expm1 response and analytic residual derivative",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "nested response bounds and exact x0 x1 endpoint values",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "nested zero residual full objective gradient is live and independently correct",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "perturbed nested residual changes B only and leaves A teacher intact",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "perturbed nested complete objective independently reconstructed",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "actual nested finite fit accepts changes with full objective decrease",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "nested saved residual tensor closure and configuration retained",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "fresh process nested finite-fit saved-state new-H prediction",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "source_pins": {
+        "d405_joint_teacher_model.py": "f947af59a5ab48c4c875a31aa516f285d522a35843e8a31a271b534ef98b3a67",
+        "d405_joint_teacher_fit.py": "f98e948321bd6752a6892228d0f16461445a67044eaa287aee7b3911dd50c57b",
+        "d405_allocation_model_v039.py": "871998b5c97bd18b9067c58e2517d9d2ac9bfae148c379cf60fd92267d383322",
+        "d405_allocation_fit_v039.py": "efe633c6056c074ef4dbae8b28ba9a598bec9b5ae8a08d11e3d762d6ad490cf3",
+        "d405_allocation_joint_v039_check.py": "6aa68bca5f609ce4865e220b8d993f586c034b114b6b93a65c50a9f622615599"
+      },
+      "scope": "tiny invented CPU whole-H conduct only; no real data, fit, held panel, tuning or scientific endpoint",
+      "scientific_goal_status": "UNPROVEN; no score toward >=20 percent real goal",
+      "finite_fit_report": {
+        "initial_objective": 1.1240374344055155,
+        "final_objective": 1.1238619281535733,
+        "components": {
+          "native_risk": 1.0609393615105893,
+          "conditional_loss": 0.6208330196732375,
+          "ridge": 0.0008392646756603955
+        },
+        "events": [
+          {
+            "outer": 0,
+            "m_step": 0,
+            "accepted": true,
+            "before": 1.1240374344055155,
+            "after": 1.1239495858791992,
+            "surrogate_before": 1.1240374344055155,
+            "surrogate_after": 1.1239495858830884,
+            "trials": 1,
+            "step": 0.001,
+            "proposals": [
+              {
+                "surrogate": 1.1239495858830884,
+                "actual": 1.1239495858791992
+              }
+            ]
+          },
+          {
+            "outer": 1,
+            "m_step": 0,
+            "accepted": true,
+            "before": 1.1239495858791992,
+            "after": 1.1238619281535733,
+            "surrogate_before": 1.1239495858791992,
+            "surrogate_after": 1.1238619281574724,
+            "trials": 1,
+            "step": 0.001,
+            "proposals": [
+              {
+                "surrogate": 1.1238619281574724,
+                "actual": 1.1238619281535733
+              }
+            ]
+          }
+        ],
+        "training_signatures": [
+          "4b51fd0db20352af68a4a457c0402240ee955752ddffae8b699cc5191d634ae9",
+          "8d33b4c452fb0294f6962bdcc520b1e4ee007f393537ab368da5e08c40936eba",
+          "e013593475268e71943cee5c4585f1e6dd6c40e64fd5b6a8d87cf5eeb2edacc2"
+        ],
+        "eligible_by_source": {
+          "invented_patientA": 2,
+          "invented_patientB": 2,
+          "invented_patientC": 0
+        },
+        "native_entries_by_source": {
+          "invented_patientA": 11,
+          "invented_patientB": 8,
+          "invented_patientC": 3
+        },
+        "no_eligible_teacher_sources": [
+          "invented_patientC"
+        ],
+        "p": [
+          0.3628255607057892,
+          0.7670723944543412
+        ],
+        "initialization": {
+          "complete_auxiliary_initialization_rows": 4,
+          "total_initializer": "fitting complete-block mean",
+          "unsupported_genes": [],
+          "eligibility": "full fixed A pair observed; N=0 included",
+          "B_initializer": "paired constant fitting means mapped through projected free-head intercept; c0=c1",
+          "paired_shared_initialization": "exact identical H/activity/total/emission tensors at same seed across free_B modes",
+          "nested_residual_initialization": "zero affine weights and biases; common H/a/d/p/c tensors unchanged",
+          "panel_support": "inherited PartitionContract requires some fitting observations per gene"
+        },
+        "response_control": "tied_B",
+        "nested_extra_parameters": 0,
+        "nested_residual_absolute_upper_bound": 0.0,
+        "nested_extra_work": "O(n*|B|*(representation+1)) per pass; same H/teacher plus finite backtracking",
+        "status": "finite budget exhausted; no global optimum/scientific utility claimed"
+      },
+      "rejection_event": {
+        "accepted": false,
+        "before": 1.1240374344055155,
+        "after": 1.1240374344055155,
+        "trials": 1,
+        "proposals": [
+          {
+            "surrogate": 216.45750370178837,
+            "actual": 216.41728294868554
+          }
+        ],
+        "reason": "finite_line_search_stalled"
+      },
+      "free_B_fit_report": {
+        "initial_objective": 1.124034457055033,
+        "final_objective": 1.1237409862896763,
+        "components": {
+          "native_risk": 1.0608213946054317,
+          "conditional_loss": 0.6208330195873186,
+          "ridge": 0.0008362897255128473
+        },
+        "events": [
+          {
+            "outer": 0,
+            "m_step": 0,
+            "accepted": true,
+            "before": 1.124034457055033,
+            "after": 1.1238875001714432,
+            "surrogate_before": 1.124034457055033,
+            "surrogate_after": 1.1238875001753323,
+            "trials": 1,
+            "step": 0.001,
+            "proposals": [
+              {
+                "surrogate": 1.1238875001753323,
+                "actual": 1.1238875001714432
+              }
+            ]
+          },
+          {
+            "outer": 1,
+            "m_step": 0,
+            "accepted": true,
+            "before": 1.1238875001714432,
+            "after": 1.1237409862896763,
+            "surrogate_before": 1.1238875001714432,
+            "surrogate_after": 1.1237409862935752,
+            "trials": 1,
+            "step": 0.001,
+            "proposals": [
+              {
+                "surrogate": 1.1237409862935752,
+                "actual": 1.1237409862896763
+              }
+            ]
+          }
+        ],
+        "training_signatures": [
+          "4b51fd0db20352af68a4a457c0402240ee955752ddffae8b699cc5191d634ae9",
+          "8d33b4c452fb0294f6962bdcc520b1e4ee007f393537ab368da5e08c40936eba",
+          "e013593475268e71943cee5c4585f1e6dd6c40e64fd5b6a8d87cf5eeb2edacc2"
+        ],
+        "eligible_by_source": {
+          "invented_patientA": 2,
+          "invented_patientB": 2,
+          "invented_patientC": 0
+        },
+        "native_entries_by_source": {
+          "invented_patientA": 11,
+          "invented_patientB": 8,
+          "invented_patientC": 3
+        },
+        "no_eligible_teacher_sources": [
+          "invented_patientC"
+        ],
+        "p": [
+          0.3628255607057892,
+          0.7670723944543412
+        ],
+        "initialization": {
+          "complete_auxiliary_initialization_rows": 4,
+          "total_initializer": "fitting complete-block mean",
+          "unsupported_genes": [],
+          "eligibility": "full fixed A pair observed; N=0 included",
+          "B_initializer": "paired constant fitting means mapped through projected free-head intercept; c0=c1",
+          "paired_shared_initialization": "exact identical H/activity/total/emission tensors at same seed across free_B modes",
+          "nested_residual_initialization": "zero affine weights and biases; common H/a/d/p/c tensors unchanged",
+          "panel_support": "inherited PartitionContract requires some fitting observations per gene"
+        },
+        "response_control": "independent_free_B",
+        "nested_extra_parameters": 0,
+        "nested_residual_absolute_upper_bound": 0.0,
+        "nested_extra_work": "O(n*|B|*(representation+1)) per pass; same H/teacher plus finite backtracking",
+        "status": "finite budget exhausted; no global optimum/scientific utility claimed"
+      },
+      "nested_B_fit_report": {
+        "initial_objective": 1.1240374344055155,
+        "final_objective": 1.1237016677653215,
+        "components": {
+          "native_risk": 1.0607791010443557,
+          "conditional_loss": 0.6208330204409718,
+          "ridge": 0.0008392646768686023
+        },
+        "events": [
+          {
+            "outer": 0,
+            "m_step": 0,
+            "accepted": true,
+            "before": 1.1240374344055155,
+            "after": 1.1238692271976827,
+            "surrogate_before": 1.1240374344055155,
+            "surrogate_after": 1.1238692272015718,
+            "trials": 1,
+            "step": 0.001,
+            "proposals": [
+              {
+                "surrogate": 1.1238692272015718,
+                "actual": 1.1238692271976827
+              }
+            ]
+          },
+          {
+            "outer": 1,
+            "m_step": 0,
+            "accepted": true,
+            "before": 1.1238692271976827,
+            "after": 1.1237016677653215,
+            "surrogate_before": 1.1238692271976827,
+            "surrogate_after": 1.1237016677692195,
+            "trials": 1,
+            "step": 0.001,
+            "proposals": [
+              {
+                "surrogate": 1.1237016677692195,
+                "actual": 1.1237016677653215
+              }
+            ]
+          }
+        ],
+        "training_signatures": [
+          "4b51fd0db20352af68a4a457c0402240ee955752ddffae8b699cc5191d634ae9",
+          "8d33b4c452fb0294f6962bdcc520b1e4ee007f393537ab368da5e08c40936eba",
+          "e013593475268e71943cee5c4585f1e6dd6c40e64fd5b6a8d87cf5eeb2edacc2"
+        ],
+        "eligible_by_source": {
+          "invented_patientA": 2,
+          "invented_patientB": 2,
+          "invented_patientC": 0
+        },
+        "native_entries_by_source": {
+          "invented_patientA": 11,
+          "invented_patientB": 8,
+          "invented_patientC": 3
+        },
+        "no_eligible_teacher_sources": [
+          "invented_patientC"
+        ],
+        "p": [
+          0.3628255607057892,
+          0.7670723944543412
+        ],
+        "initialization": {
+          "complete_auxiliary_initialization_rows": 4,
+          "total_initializer": "fitting complete-block mean",
+          "unsupported_genes": [],
+          "eligibility": "full fixed A pair observed; N=0 included",
+          "B_initializer": "paired constant fitting means mapped through projected free-head intercept; c0=c1",
+          "paired_shared_initialization": "exact identical H/activity/total/emission tensors at same seed across free_B modes",
+          "nested_residual_initialization": "zero affine weights and biases; common H/a/d/p/c tensors unchanged",
+          "panel_support": "inherited PartitionContract requires some fitting observations per gene"
+        },
+        "response_control": "nested_B",
+        "nested_extra_parameters": 10,
+        "nested_residual_absolute_upper_bound": 5.98,
+        "nested_extra_work": "O(n*|B|*(representation+1)) per pass; same H/teacher plus finite backtracking",
+        "status": "finite budget exhausted; no global optimum/scientific utility claimed"
+      },
+      "nested_scope": "strict function containment via zero residual; not an actual tied-fit warm-start or optimum/usefulness claim",
+      "compute_seconds": 9.00479500000074,
+      "passed": true
     }
   ],
   "latest_passed": true,

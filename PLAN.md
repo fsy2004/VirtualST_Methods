@@ -149,8 +149,9 @@ Exact small discrete-source reference has20 checks after independent shape/
 overflow repairs; it is NOT a continuous-Gamma solver or full H learner.
 A source-free conditional allocation alternative now closes unknown-emission
 activity -> ALL-panel native means with a separate H-only total, and is being
-implemented with32 invented checks and an independent free-B head control.
-Strictly nested generic response and unknown-emission precision remain OPEN.
+implemented with45 invented checks including an actual nested generic response.
+Unknown-emission precision/usefulness and complete overlapping conditional
+programme learning remain scientific OPEN; code closure is not broad innovation.
 The cancellation requires
 complete auxiliary blocks and scalar/programme independence; real applicability
 is unverified. This sustains complete science/repair, not real release.

@@ -25,18 +25,25 @@ class AllocationConfig:
     total_lower: float = .0001
     total_upper: float = 10000.
     free_B: bool = False
+    nested_B: bool = False
+    residual_parameter_bound: float = 2.
 
     def validate(self):
         if type(self.representation) is not int or not 1 <= self.representation <= 128:
             raise ValueError('bounded positive representation size')
         for k in ('parameter_bound', 'probability_floor', 'emission_gap', 'mean_lower',
-                  'mean_upper', 'total_lower', 'total_upper'):
+                  'mean_upper', 'total_lower', 'total_upper', 'residual_parameter_bound'):
             if not math.isfinite(getattr(self, k)) or getattr(self, k) <= 0:
                 raise ValueError('positive finite bounds required')
         if not 0 < self.probability_floor < .5 or self.emission_gap >= 1-2*self.probability_floor:
             raise ValueError('ordered interior emission feasibility')
-        if self.mean_lower >= self.mean_upper or self.total_lower >= self.total_upper or type(self.free_B) is not bool:
+        if (self.mean_lower >= self.mean_upper or self.total_lower >= self.total_upper
+                or type(self.free_B) is not bool or type(self.nested_B) is not bool):
             raise ValueError('ordered mean bounds and boolean control')
+        if self.free_B and self.nested_B:
+            raise ValueError('independent free_B and nested_B are exclusive alternatives')
+        if self.residual_parameter_bound > 20.:
+            raise ValueError('finite residual coefficient cap <=20 keeps exp bounded')
 
     def encoder_config(self):
         return ModelConfig(K=self.representation, parameter_bound=self.parameter_bound)
@@ -63,6 +70,11 @@ class AllocationPredictor(nn.Module):
         with torch.random.fork_rng(devices=[]):
             self.free_B_head = (nn.Linear(config.representation, len(self.B), dtype=torch.float64)
                                 if config.free_B and self.B else None)
+            self.nested_B_head = (nn.Linear(config.representation+1, len(self.B), dtype=torch.float64)
+                                  if config.nested_B and self.B else None)
+            if self.nested_B_head is not None:
+                nn.init.zeros_(self.nested_B_head.weight)
+                nn.init.zeros_(self.nested_B_head.bias)
 
     def emissions(self):
         eps, gap = self.config.probability_floor, self.config.emission_gap
@@ -91,6 +103,9 @@ class AllocationPredictor(nn.Module):
                       if self.B else f.new_empty((len(f), 0)))
         else:
             target = (1-a[:, None])*self.c[:, 0]+a[:, None]*self.c[:, 1]
+            if self.nested_B_head is not None:
+                residual = self.nested_B_head(torch.cat((f, a[:, None]), dim=1))
+                target = nested_bounded_response(target, residual, self.config.mean_lower, self.config.mean_upper)
         cols = {self.A[j]: aux[:, j] for j in range(2)}
         cols.update({g: target[:, j] for j, g in enumerate(self.B)})
         return torch.stack([cols[g] for g in range(len(self.panel))], dim=1)
@@ -103,8 +118,25 @@ class AllocationPredictor(nn.Module):
         for name, p in self.named_parameters():
             if name == 'c':
                 p.clamp_(self.config.mean_lower, self.config.mean_upper)
+            elif name.startswith('nested_B_head.'):
+                p.clamp_(-self.config.residual_parameter_bound, self.config.residual_parameter_bound)
             else:
                 p.clamp_(-self.config.parameter_bound, self.config.parameter_bound)
+
+
+def nested_bounded_response(base, residual, lower, upper):
+    """Smooth rational odds tilt, exact zero-residual containment.
+
+    x/[x+(1-x)exp(-r)]-x equals
+    x*(1-x)*[-expm1(-r)]/[x+(1-x)exp(-r)]. The latter is exactly zero at
+    r=0 without branching away its NONZERO interior residual derivative.
+    Endpoints stay fixed; no logit(0), logit(1), or prediction clipping.
+    """
+    x = (base-lower)/(upper-lower)
+    exponential = torch.exp(-residual)
+    denominator = x+(1-x)*exponential
+    difference = x*(1-x)*(-torch.expm1(-residual))/denominator
+    return base+(upper-lower)*difference
 
 
 def prediction_state(predictor, ancestry):
@@ -141,7 +173,8 @@ def predictor_from_state(state):
     for name, target in predictor.state_dict().items():
         x = tensors[name]
         c = predictor.config
-        lower, upper = (c.mean_lower, c.mean_upper) if name == 'c' else (-c.parameter_bound, c.parameter_bound)
+        bound = c.residual_parameter_bound if name.startswith('nested_B_head.') else c.parameter_bound
+        lower, upper = (c.mean_lower, c.mean_upper) if name == 'c' else (-bound, bound)
         if (type(x) is not torch.Tensor or x.dtype != target.dtype or x.shape != target.shape
                 or x.device.type != 'cpu' or not bool(torch.isfinite(x).all())
                 or not bool(((x >= lower) & (x <= upper)).all())):

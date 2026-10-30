@@ -1,6 +1,6 @@
 # VirtualST operating rules
 
-Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. One PLAN and active implementation frontier. V037 owns canonical/source/test/index/Git on actual-ID FINAL_ACK dispatch after41/41 READY verification; V036 and earlier predecessors are permanent ALLSTOP after their transfers. Chinese conversation, English files. Current PLAN/STATE/project.json govern; archived queues do not execute.
+Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. One PLAN and active implementation frontier. V038 01a18d4e-65ba-7f81-b3ad-e31230d300d2 owns canonical/source/test/index/Git on actual-ID FINAL_ACK dispatch after30 critical+7 parked READY verification; V037 and earlier predecessors are permanent ALLSTOP after their transfers. Chinese conversation, English files. Current PLAN/STATE/project.json govern; archived queues do not execute.
 
 ## Science
 
@@ -46,3 +46,5 @@ Receipt manifests/continuation_20261030_hub_v037.json deduplicates this new even
 All scoped writers stopped. Synthetic learning failures now govern PLAN21.3;
 old engineering/resource/real-validation queues remain stopped. V037 owns until
 actual-ID FINAL_ACK, after which it is permanent ALLSTOP.
+
+V037 event transfer: exactly one V038 created; actual counters37/27, next40/30.

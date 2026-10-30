@@ -3,7 +3,7 @@
   "event": "HUB_V037_20261030_OBSERVED_AUTOMATIC_COMPACTION",
   "parent_thread_id": "01a18825-2c92-7441-86fe-a9016b6d6e27",
   "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
-  "status": "CREATED_ONE_CHILD_WAITING_READ_ONLY_READY",
+  "status": "FINAL_ACK_PREPARED_V038_OWNER_ON_DISPATCH",
   "child_thread_id": "01a18d4e-65ba-7f81-b3ad-e31230d300d2",
   "create_calls": 1,
   "requested_child_model": "gpt-6.1-sol",
@@ -19,7 +19,60 @@
     "sha256": "257262bfa1ccdc95dd8178ed25bc49122c558ef8ab5987521ebfcfc0f0dab58a"
   },
   "active_pins_count": 30,
-  "final_ack": false,
+  "final_ack": true,
   "goal": "Useful molecular/tissue/observation-grounded H-only native-ST algorithm plus >=20% real grouped native-count MSE reduction versus strongest distinct matched-information reference and fair generic/removal controls. ACTIVE/UNPROVEN.",
-  "child_host": "local"
+  "child_host": "local",
+  "final_ack_prepared": true,
+  "child_ready": {
+    "path": "work/research_hub_20261016/hub037_child_readonly_READY.json",
+    "bytes": 12741,
+    "sha256": "b4c0d1fe4e48c9a089255c61752a89ead2fd4b329f72a86c11fd21eb48729982"
+  },
+  "ready_verified": {
+    "actual_ids": true,
+    "child_critical_matches": 30,
+    "root_critical_matches": 30,
+    "child_parked_matches": 7,
+    "root_parked_matches": 7,
+    "mismatches": []
+  },
+  "parent_shared_writes": "PERMANENT_ALLSTOP_ON_FINAL_ACK_DISPATCH",
+  "private_sync": "NEW_CHECKPOINT_LOCAL_ONLY_PUSH_FAILED_NETWORK_PRIOR_REMOTE_cc78ca7",
+  "final_canonical_pins": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 6595,
+      "sha256": "3bbbdc3cd6c40ab9633e472f08edf3eea82259643e80df6f45a63cb6990da089"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 14148,
+      "sha256": "35f12539d897b85bd73d2b94288d9e49fe90b2c5296ea73cc4b48c9555662ff2"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 10983,
+      "sha256": "3a4302ffc02bc85f27c47f9a187474c6f0de231533af31a316cef3ad64f6f8de"
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "bytes": 14101,
+      "sha256": "64bc3d64721ed33eb315481b00400c7ce48a7e14da1a1815f57cbfa4d013e60c"
+    },
+    {
+      "path": "knowledge/project.json",
+      "bytes": 10185,
+      "sha256": "ae4ac81f5df4b769cdab2efe771ff22b86b6c16c5dacb7b045b2a784fb5a491f"
+    },
+    {
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "bytes": 20608,
+      "sha256": "18e9cd53748deab22f621788ae4c7ec6e7c8cc67b721d181a493fe1c763a93f1"
+    },
+    {
+      "path": "coordination/research_hub_20261016/reanchor_cycle.json",
+      "bytes": 2089,
+      "sha256": "048b0f9a51a53de3a6a3b29e94b58a0d5b6cd60c670daef928ab9fbd6f1e7630"
+    }
+  ]
 }

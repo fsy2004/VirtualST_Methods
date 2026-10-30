@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version20.0 / D403 /2026-10-29. One repository, one active plan and one owner.
+Version20.1 / D403 V037 construction reconciliation. One repository, one active plan and one owner.
 Sol/high organizes/implements/verifies; Astra/low owns deep scientific innovation.
 Actual routing is knowledge/model_policy.json; requested settings are not hidden-runtime evidence.
 
@@ -27,15 +27,19 @@ organizes the problem/information/inference; an algorithm specifies finite
 learning/query; a model defines parameterized maps. Production and evidence enable
 and evaluate the operation. Keep these classifications explicit in node records.
 
-P0 broad direction: compare full response/formation learning with alternatives
-such as joint whole-scene total/allocation count laws; exact prior equivalence and
-H-learnability remain open. Read actual original Methods/code before claiming
-novelty. Do not lock root's favorite native model because its source exists.
+P0 total/allocation law and formation expert substantially overlap known methods
+and actual source. Retain conditional allocation as a learning OPTION, not a
+completed broad innovation. Reconstruct response-before-aggregation as an OPEN
+alternative; resolve existing moment-path equivalence and exact cost before any
+integration choice. Read actual original Methods/code; no source-existence lock.
 
 A-CAL small whole scientific node: native shared response + finite calibration;
 prototype-hull/normalization/cross-scene amplitude constructions, counterexamples,
-blind derivatives and owner repair are in d403_innovation_reanchor/. Current RMS
-amplitude branch is OPEN_CONSTRUCTION, not an implementation or release.
+blind derivatives and owner repair are in d403_innovation_reanchor/. Global RMS/
+finite-CD replay and actual contextual/generic consumers are now source-integrated
+at invented-descriptor scope. Physical coefficient prior stays valid; full native
+prediction-energy prior is a distinct constructed alternative, not a required fix.
+Near-collapse query amplification, outer learning and saved reload remain OPEN.
 
 PROD enabler: native candidate AND same-calibration generic require actual original14
 ancestry, encoder32/context64, complete finite-J gradients/.01taildirection,
@@ -90,6 +94,11 @@ interrupted nextfit, all source/releases and supervisor evidence. No Htruth read
    candidate/pilot. Record the next minimal REAL contrast with named data/controls,
    endpoint/roles/budget/initializers/source and failure interpretation; then execute
    under existing LOCAL authority without a new ordinary approval stage.
+6. V037 next: resolve response-before-aggregation's existing second-moment path
+   and representation equivalence, refine exact feasible operator, and resolve
+   A-CAL collapse/reference-prior learning. Complete outer finite transactions and
+   saved-only reload of the selected operation. New 7-check mathematical/descriptor
+   evidence is narrow; original14 bridge and scientific benefit remain untested.
 
 ## Resource, continuity and original evidence
 

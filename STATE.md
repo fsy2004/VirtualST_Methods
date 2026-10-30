@@ -1,8 +1,24 @@
 # Current state — D403 / 2026-10-29
 
+V037 has accepted actual-ID FINAL_ACK; V036 is permanent ALLSTOP. Final7 canonical
+pins MATCH, active goal explicitly carries both complete outcomes. Acceptance:
+work/research_hub_20261016/hub037_acceptance.json. No new compaction event.
+
 Both outcomes remain UNPROVEN: a useful molecular/tissue/observation-grounded
 H-only native-ST algorithm, and >=20% real grouped native-count MSE improvement
-against the strongest distinct matched-information control. PLAN20.0 governs.
+against the strongest distinct matched-information control. PLAN20.1 governs.
+
+V037 substantive change: P0 count-law/formation experts substantially duplicate
+known/source operations; conditional learning is now an OPTION, not broad innovation.
+New response-before-aggregation construction is OPEN pending existing-moment-path
+equivalence and exact cost. A-CAL global RMS/finite-CD/statistic-adjoint replay
+now connects actual contextual AND generic source consumers.7 targeted invented
+math/descriptor checks pass; independent source-review repairs integrated.
+Physical coefficient prior stays valid; full prediction-energy prior is a distinct
+alternative. Near-collapse query amplification, outer optimizer, saved reload and
+actual-original14 bridge remain OPEN. No production CLI/pilot route changed.
+Exact evidence/next joints: d403_innovation_reanchor/integration_v037.md and
+computational_joint_v037.json. Later D403 paragraphs retain pre-transfer context.
 
 LATEST HUMAN CORRECTION: requested sustained broad-direction and small-mechanism
 innovation, counterexample/repair and integration are NOT complete. Preparing the
@@ -46,12 +62,12 @@ realatomextraction/delete/Binempty/publicrelease/contact. E0crops are not E1atom
 diameter/mpp/registration unknown, globaldonor/pretraining overlap unresolved;
 F/H adaptive development, no independent confirmation claim.
 
-V03701a18825-2c92-7441-86fe-a9016b6d6e27 becomes sole writer on actual-ID
-FINAL_ACK dispatch; V036 then permanent ALLSTOP. Child READ_ONLY_READY41/41 and
+V03701a18825-2c92-7441-86fe-a9016b6d6e27 is sole writer after actual-ID
+FINAL_ACK receipt; V036 permanent ALLSTOP. Child READ_ONLY_READY41/41 and
 root independent41/41 MATCH. Actual counter36/app26, next reviews40/30; exactly
 one successor created. Receipt manifests/continuation_20261029_hub_v036.json.
-Checkpoint aa3f74b privately verified exact commit/tree/15changedrawblobs; final
-ownership commit sync requires its fresh receipt, no stale blanket sync claim.
+Checkpoint aa3f74b and final ownership e9f980f have parent private-sync proofs.
+New V037 changes are LOCAL pending fresh sync; no blanket remote claim.
 Next scientific work: resume sustained P0/A-CAL original learning, derive complete
 operations resolving the identified joints, independently challenge/repair and
 integrate. Prepared pilot remains HELD, not permission to launch validation.

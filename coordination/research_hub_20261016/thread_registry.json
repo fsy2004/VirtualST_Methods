@@ -1,14 +1,14 @@
 {
   "schema": "virtualst.thread_registry.v2",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "V037_SOLE_OWNER_ON_FINAL_ACK_DISPATCH_V036_PERMANENT_ALLSTOP",
+  "coordination_status": "V037_SOLE_OWNER_V036_PERMANENT_ALLSTOP",
   "central_hub": {
     "thread_id": "01a18825-2c92-7441-86fe-a9016b6d6e27",
     "host": "local",
     "title": "VirtualST 项目中枢 V037：持续机制创新与独立修复整合",
     "canonical_ownership": "SOLE_CANONICAL_SOURCE_TEST_INDEX_GIT_OWNER_V037_ON_ACTUAL_ID_FINAL_ACK",
     "latest_decision": "D403",
-    "status": "FINAL_ACK_PREPARED_OWNERSHIP_EFFECTIVE_ON_DISPATCH",
+    "status": "SOLE_OWNER_ACCEPTED_FINAL_ACK_RECEIVED",
     "continuation_receipt": "manifests/continuation_20261029_hub_v036.json",
     "predecessor_thread_id": "01a186ed-417b-7921-89f7-9e0850b42dd7",
     "predecessor_canonical_writes": "PERMANENT_ALLSTOP_AFTER_FINAL_ACK_DISPATCH"
@@ -285,6 +285,20 @@
       "effort": "high",
       "write_scope": "NEW native_contextual.py and owned check/report; root integrates profile_fit seams",
       "status": "COMPLETE_ALLSTOP_NEW_SOURCE_RECONSTRUCTION_FROZEN"
+    },
+    {
+      "id": "/root/p0_operation",
+      "requested_model": "gpt-6-astra",
+      "effort": "low",
+      "write_scope": "d403_innovation_reanchor/p0_finite_learning.md/json and formation_operator_reconstruction.md/json ONLY",
+      "status": "ACTIVE_BROAD_OPERATOR_REPAIR_NO_REAL_EXECUTION"
+    },
+    {
+      "id": "/root/acal_operation",
+      "requested_model": "gpt-6-astra",
+      "effort": "low",
+      "write_scope": "d403_innovation_reanchor/calibration_metric_operation.md/json ONLY",
+      "status": "COMPLETE_SCOPED_MATH_REPORT_NO_REAL_EXECUTION"
     }
   ],
   "capacity_retry": {
@@ -339,7 +353,7 @@
     "title": "VirtualST 项目中枢 V037：持续机制创新与独立修复整合",
     "requested_model": "gpt-6.1-sol",
     "effort": "high",
-    "status": "READ_ONLY_READY41_MATCH_FINAL_ACK_PREPARED",
+    "status": "ACCEPTED_FINAL_ACK_RECEIVED",
     "receipt": "manifests/continuation_20261029_hub_v036.json"
   },
   "predecessor_v035": {
@@ -381,10 +395,10 @@
   },
   "minimum_pilot_status": "NOT_LAUNCHED_HELD_CONSTRUCTION_INCOMPLETE_DIRECT_USER",
   "d403_scientific_nodes": {
-    "P0": "OPEN_CONSTRUCTION",
-    "A_CAL": "OPEN_CONSTRUCTION",
+    "P0": "CONDITIONAL_LEARNING_OPTION_KNOWN_SOURCE_OVERLAP_BROAD_OPERATOR_RECONSTRUCTION_OPEN",
+    "A_CAL": "GLOBAL_REPLAY_PRODUCER_QUERY_SOURCE_INVENTED_PASS_OUTER_LEARNING_OPEN",
     "production": "NARROW_JOINT_PASS_NOT_SCIENCE",
-    "workers": "ALL3_VISIBLE_AGENTS_COMPLETE_NO_WRITERS"
+    "workers": "P0_BROAD_OPERATOR_OWNER_ACTIVE_ACAL_AND_INDEPENDENT_COMPLETE_NO_REAL_EXECUTION"
   },
   "predecessor_v036": {
     "thread_id": "01a186ed-417b-7921-89f7-9e0850b42dd7",

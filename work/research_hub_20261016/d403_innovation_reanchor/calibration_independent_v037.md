@@ -1,0 +1,140 @@
+# Independent calibration reconstruction V037
+
+Status: OPEN_CONSTRUCTION; mathematical reconstruction only. No data, weights, scientific execution, source edits, experiment design or validation preparation. The current calibration owner's report and new implementation were not read. Applicable live AGENTS.md, model policy and scientific-brainstorming skill were read. Parent reports FINAL_ACK; ownership remains with parent.
+
+## Fixed object and the limited invariance claim
+
+For each gene, let A[(d,i),m]=a[d,g] q[d,i,g] N[d] h[d,m], with positive q summing to one within a scene, simplex h, and fixed native N. The fitting loss retains the original raw equalgroup observation weights W and native response y. On a fixed eligible scene set E_g with fixed normalized weights w, k=0.5 log(sum_E w exp(2 ell)), a=exp(ell-k). Thus sum_E w a^2=1. This fixes only a global scene multiplier on that reference set. It does not fix column norms, angles, W-weighted norms, or prediction shrinkage.
+
+Example: two eligible scenes, w=(1/2,1/2), one examined design column before calibration (1,2). Both a=(sqrt(3/2),sqrt(1/2)) and its reversal have RMS one. Their unweighted squared design norms are respectively 3.5 and 6.5, compared with 5 at a=(1,1). Ordinary coefficient ridge therefore has different effective shrinkage. Suppressing a's total scale is not a repair of this issue.
+
+For |E_g|<2, a=1 identically at fitting AND query, with zero calibration derivative. Store this branch flag; do not infer it from query availability. For |E_g|>=2, query uses the saved fitting normalizer k and the saved H-only ell map. It does not recompute k or a metric from query outcomes or masks.
+
+## Constructive counterexamples
+
+1. **Collinear basis and diagonal metric.** With W=1, y=1, A=[1,1], lambda=1, regularizer c^T diag(A^TWA)c gives the converged prediction 2/3. A single identical column gives 1/2. From zero, exactly one ordered sweep gives c=(1/2,1/4), prediction 3/4. The full prediction Gram regularizer c^T A^TWA c gives prediction 1/2 with either one or two columns, including after that one sweep. Diagonal normalization is a legitimate different learner, but it treats duplicate columns as additional regularization capacity. Nonnegative collinearity already suffices; no negative coefficients are needed.
+
+2. **Availability-induced metric collapse with a legal simplex.** Two H scenes, one cell each, q=N=1, h_1=(t,1-t), h_2=(1,0). Only scene 1 has this gene's fitting outcome, y_1=1 and W=1. Thus |E_g|=1 and calibration MUST bypass. For A_obs=[t,1-t], lambda=1 and current diagonal metric diag(A_obs^T W A_obs), one sweep from zero gives c_1=1/(2t), c_2=1/[4(1-t)] for 0<t<1. Query at the already fixed unlabeled scene 2 predicts 1/(2t), diverging as t tends to zero. At t=0 an exact null-column skip instead gives query prediction zero: the finite operation is discontinuous. The same first-coordinate problem occurs for the current full observation Gram. A fixed lawful H reference including scene 2 sees that column and avoids that unobserved-direction collapse. If all reference values of a column vanish, full reference Gram alone still needs an explicit null-state convention or positive anchor.
+
+3. **Masks change the prior.** For a fixed column x=(1,2), normalized availability weights (1,0) give x^TWx=1, whereas (1/2,1/2) give 2.5. Calling either a physical H prior hides an availability choice. W can legally define an observed-design-normalized learner; it cannot simultaneously be described as an availability-independent reference geometry. Fixed reference R=(1/2)I gives 2.5 in both cases, while the data term still uses the respective original W. Missingness and equalgroup weighting belong to the declared observation contract, not an implicit claim of universal geometry.
+
+4. **Ridge gates have true ties.** A single-column Q=2, b=0 and c0=0 produces z=0 at the nonnegative gate. The objective has a directional kink as b crosses zero. Autodiff must use a declared convention, e.g. derivative zero at the tie; there is no unique classical gradient there. With nonnegative y and A, zero outcomes and exact zero residual correlations still make such ties possible.
+
+5. **Single-eligible query bypass.** One eligible fitting scene, a_train=1, scalar A_train=1, y=1, lambda=1 gives c=1/2. At a query with qv=1 and ell_query-ell_train=log(2), the correct bypass predicts 1/2. Accidentally activating calibration only at query predicts 1. Storing k without the eligibility branch is insufficient.
+
+## A viable positive repair
+
+Choose BEFORE outcome fitting a finite lawful H reference support, fixed nonnegative row weights R_ref, and a fixed dimensioned positive-definite anchor G_* in the canonical coefficient coordinates. R_ref does not switch with the current observed-gene mask. It may use fixed fitting-available H scenes and predictions q, and must not pull in future query outcomes. Define B(theta) on that support using the same a,q,N,h maps, and
+
+    K(theta) = B(theta)^T R_ref B(theta) + epsilon G_*,  epsilon > 0.
+    L(c;theta) = 0.5 (A_obs c-y)^T W (A_obs c-y)
+                 + 0.5 lambda c^T K(theta)c,  lambda > 0.
+
+This is a prediction-space penalty with a small declared coefficient anchor. It controls predictions on the reference support, includes cross-column cancellations/redundancy, and has strictly positive coordinate curvature even when columns vanish. It changes the learner; it must receive its own lambda/epsilon/state identity. It is not algebraically equivalent to ordinary coefficient ridge or diagonal observed-design ridge.
+
+A possible dimensioned G_* is diag(B_*^T R_ref B_*), where B_* is built once from fixed q,N, a=1 and uniform h=1/M. If q>0, N>0 and reference mass is nonzero this diagonal is positive. If those conditions are not guaranteed, declare positive physical coefficient units directly; do not silently add a unitless numerical floor. Uniform h is an explicit canonical choice, not a uniquely determined biological prior. It depends on M. A positive anchor breaks exact invariance to duplication/redundant basis expansion; this tradeoff must be stated. For duplicate unit columns and G_*=I, converged prediction is 1/[1+lambda(1+epsilon/M)], compared with 1/[1+lambda(1+epsilon)] for one column.
+
+If strict positive definiteness is unnecessary, epsilon=0 is a separate viable finite operation: nonnull reference/data columns have Q_jj>0; genuinely null columns with Q_jj=b_j=0 are fixed at zero and skipped. Collinear Q may be singular but a fixed finite CD schedule is still deterministic. This PSD variant preserves stronger prediction geometry but can have unbounded coefficients and discontinuity at collapse; it cannot inherit the anchored variant's robustness claims. If Q_jj=0 but b_j is numerically nonzero, reject the invalid state rather than divide by a threshold.
+
+## Exact finite learner, gradient and saved state
+
+For each gene form Q=A_obs^T W A_obs + lambda K and b=A_obs^T W y. Restart EVERY fitting evaluation at the same declared c0, preferably zero. Perform exactly J cyclic sweeps in a saved fixed coordinate order, with no warm start or convergence stopping:
+
+    r_j = (Q c-b)_j                       # current in-sweep c
+    z_j = c_j-r_j/Q_jj
+    c_j <- max(0,z_j)
+
+With positive anchor all Q_jj>0. Persist c^J for query. A zero initializer avoids introducing an extra coefficient scale. An arbitrary nonzero fixed c0 is a different finite learner; its units and coordinate transform are part of the state.
+
+Retain differentiation through every sweep and every dependency of Q,b,K, including B, h, ell and k. For the just-updated coordinate, under a differential d,
+
+    dz_j = dc_j - dr_j/Q_jj + r_j dQ_jj/Q_jj^2,
+    dr_j = (dQ c + Q dc - db)_j,
+    dc_j(new) = 1[z_j>0] dz_j             # chosen zero derivative at ties
+
+Here all right-hand c and dc are the pre-update current in-sweep states. This is finite unrolling, not an optimum/envelope or implicit-converged gradient. An outer objective evaluated at c^J must include the dc^J path. Q construction must not detach its diagonal or penalty merely because they resemble a preconditioner.
+
+For |E_g|>=2, pi_d=w_d exp(2ell_d)/sum_E w exp(2ell), dk=sum_E pi_d dell_d, and da_d=a_d(dell_d-dk). Query uses saved k; fitting differentiates the fitting normalizer. Fixed w, eligibility and R_ref have no derivative. At |E_g|<2, a=1 and da=0 everywhere, including query.
+
+For a true positive diagonal coordinate reparameterization S, A'=AS, B'=BS, c'=S^-1c, G_*'=S G_* S, Q'=SQS, b'=Sb, c0'=S^-1c0. The same coordinate order, exact arithmetic, J and gate convention give c'^J=S^-1c^J step by step and identical predictions/outer values. This is coordinate covariance. Holding epsilon I fixed in both coordinates invalidates it. Replacing h or ell changes rows, relative allocation or column angles in general; it is a model change and can change predictions/shrinkage. Neither current diagonal metric nor full reference Gram proves otherwise.
+
+Save: q/v/a map identities and H parameters; E_g and w; explicit bypass flags; k; reference-support/weight identities; G_* and its coefficient units; lambda and epsilon; exact J/order; c0 recipe; gate/null policy; numeric precision; resulting c^J. Query applies the saved coefficient and fitting calibration branch/normalizer. It fits no metric, reruns no CD and uses no outcome/mask to recalibrate.
+
+## Small executable analytic fixture (not executed here)
+
+The following standard-library snippet settles only the finite-CD/geometry joint above; it is not a scientific benefit test. No data or files are read or written.
+
+```python
+from math import isclose
+
+def cd(Q, b, J=1, c0=None):
+    c = list(c0 if c0 is not None else [0.0]*len(b))
+    for _ in range(J):
+        for j in range(len(b)):
+            if Q[j][j] == 0:
+                assert b[j] == 0 and c[j] == 0
+                continue
+            r = sum(Q[j][k]*c[k] for k in range(len(b))) - b[j]
+            c[j] = max(0.0, c[j] - r/Q[j][j])
+    return c
+
+diag = cd([[2.,1.],[1.,2.]], [1.,1.])
+gram = cd([[2.,2.],[2.,2.]], [1.,1.])
+assert diag == [.5,.25] and gram == [.5,0.]
+assert isclose(sum(cd([[2.,1.],[1.,2.]], [1.,1.], 80)), 2/3)
+
+# Legal two-scene simplex, one eligible outcome, a=1 by bypass.
+t = .01
+K = [[t*t,t*(1-t)],[t*(1-t),(1-t)**2]]
+Qd = [[K[0][0]*2,K[0][1]],[K[1][0],K[1][1]*2]]
+collapsed = cd(Qd,[t,1-t])
+assert isclose(collapsed[0],50.)  # query design [1,0]
+
+# Fixed H reference includes both scenes, R_ref=I for simple arithmetic.
+# K_ref=K + [[1,0],[0,0]], epsilon=.1, G_*=I, lambda=1.
+Qr = [[2*K[0][0]+1.1,2*K[0][1]],
+      [2*K[1][0],2*K[1][1]+.1]]
+repaired = cd(Qr,[t,1-t])
+assert isclose(repaired[0],t/(2*t*t+1.1))
+assert repaired[0] < .01
+
+# Finite schedule coordinate covariance, including nonzero c0 transport.
+S=[3.,.25]; Q=[[2.,.6],[.6,1.5]]; b=[1.,.8]; c0=[.1,.2]
+base=cd(Q,b,3,c0)
+Qs=[[S[i]*Q[i][j]*S[j] for j in range(2)] for i in range(2)]
+scaled=cd(Qs,[S[i]*b[i] for i in range(2)],3,
+          [c0[i]/S[i] for i in range(2)])
+assert all(isclose(base[i],S[i]*scaled[i],rel_tol=1e-12) for i in range(2))
+assert .5 == .5*1. and .5 != .5*2.  # bypass query must keep a=1
+print('analytic geometry/CD fixture passed')
+```
+
+Next unresolved scientific joint: the lawful fixed H reference and coefficient units must represent the intended deployment prediction geometry. Mathematics alone cannot choose that reference or establish an improvement. No real pilot or broader validation is prepared by this reconstruction.
+
+## Incremental source review, 2026-10-30
+
+Parent subsequently authorized reading the new amplitude source and tests. This section is that concrete review; the initial reconstruction above preceded those reads. No owner report was read and no source was edited. No executable fixture was run by this independent reviewer. Source files were being repaired by root during review, so findings below distinguish the first-read defect from the observed repair. Root alone owns integration/checks.
+
+The built-in Gram assembly is correct: scene statistics yield K_g=sum_d s_dg (a_dg v_d)(a_dg v_d)^T, b_g=sum_d t_dg a_dg v_d. `prediction_energy` uses full K, not its diagonal, and Q=(1+ridge)K. `coefficient` retains its separate identity-metric prior. The built-in exact-null branch sets a solver-only unit diagonal while preserving the original objective, and zero initialization makes null coefficients remain zero. Nonzero collinear columns need no inverse and do not invalidate the finite cyclic operation. These checks do not establish a fixed availability-independent reference prior: prediction_energy still uses the original W-defined Gram, as declared by the actual formula.
+
+### Defects found and repairs observed during this review
+
+1. **Stale prediction buffers and scalar configuration.** The first-read `parameter_identity` in native_amplitude_operation.py hashed only named parameters. A change to `base.configurations` or `configuration_pairs`, or to `amplitude.rho_max`/a base response bound, changes q/ell while old coefficients and k remain accepted. Exact repair: hash prediction-affecting buffers and operative scalar/configuration state alongside parameters, excluding counters. A reread observed root's state_dict/config/scalar implementation. This fixes the concrete omitted-state paths; do not retain the old parameters-only identity description.
+
+2. **Scaler swap under unchanged groups.** The first-read state contained only fit-group membership and checked only scaler.fit_group_ids. `dataclasses.replace(scaler, mean=tuple(m+1 for m in scaler.mean))` preserves ancestry/recipe but changes every normalized H input; predict accepted old c/k. Exact repair: save a canonical hash/full dictionary of scaler.to_dict(), compare it on query, and bind the exact ordered fitting scene IDs during fitting. A reread observed these repairs in root's source.
+
+3. **Constant regularizer raises for legal contextual response_rank=0.** NativeContextModel.regularization_loss returns a constant zero tensor in that configuration. Unconditional autograd.grad(...,allow_unused=True) still raises because the output has no grad_fn. Exact repair: if regularizer.requires_grad is false, use None/zero gradients for every supplied parameter; otherwise differentiate normally. Root's reread contains this branch. Existing first-read consumer test used response_rank=1 and could not expose it.
+
+4. **Custom metric direct parameter path was omitted.** A custom builder may return gram+alpha I with alpha a supplied trainable parameter. The original replay took covectors only with respect to detached scene-statistic leaves, so alpha's direct objective/CD derivative was silently lost. Exact repair: get autograd.grad(objective, active_leaves+parameters, allow_unused=True) once, seed gradients with direct parameter derivatives, then add replay scene VJPs. These direct and replay paths are disjoint because scene leaves were detached. Root's reread contains this repair.
+
+### Additional concrete defects sent to root
+
+5. **Panel-width mismatch.** At native_amplitude_operation.py `genes=scenes[0].gene_ids`, validate `len(genes)==self.base.n_genes` before chunking. The first-read implementation only compares gene IDs between scenes. A three-gene fitting panel with a two-gene base silently fits the first two and stores three state.gene_ids; full query returns two columns and a query for the third gene indexes beyond the returned tensor. This is an API correctness error, not a general panel-reordering concern. Reject the mismatch before any forward/calibration.
+
+6. **Replay checks omit squared_target.** In amplitude_calibration.py the first pass stores all five statistics, but replay compares only squared_shape, target_shape, basis and log_amplitude. With two equal-q cells, y=(1,3) and y=(2,2) have identical target_shape but different squared_target. A stateful callback may switch between them without rejection, returning a stale objective (the derivative may still coincide). Exact repair: compare stat.squared_target against rows[d][2] as well, while continuing to apply VJPs only to the four differentiable outputs. No extra y gradient is needed.
+
+7. **Absolute PSD tolerance admits a negative penalty at small scale.** A builder returning 1e-20*[[1,-2],[-2,1]] passes either the initial absolute -1e-12 threshold or the reread `64*eps*max(1,maxabs(metric))`. With data Gram=1e-22*ones, Q has positive diagonals but negative curvature along the feasible nonnegative direction (1,1); coordinate_solve runs, so its positive-diagonal check does not repair the false PSD promise. Exact repair: treat the zero matrix separately and use a relative eigenvalue tolerance scaled by the metric's actual nonzero norm and dimension, without max(1,...). Validate nonnegative s before treating a caller-supplied sufficient-statistic Gram as PSD. A stricter alternative is a custom factor F interface defining K=F^TF, which guarantees PSD structurally. Built-in identity/diagonal/full Gram choices do not exhibit this specific malicious/invalid-builder problem.
+
+The last hash capture was amplitude_calibration.py `BE86C8571240F96A1E476E726AAE656D9CAE1D548EF51D47B3E83051A1E04D58`, native_amplitude_operation.py `4E92F356F31DCBBCCAE4991A058A88ED16E6C3EBF3EEB436E9F4FE346D34ABCF`, test_amplitude_calibration.py `5B4EAD0DBBAC784AF1BDF301BFC1AA37ADD7A8A60102705A5884A7C41C53BE82`. Files were live-edited by root; these hashes identify the capture, not a tested/frozen release. Items 5-7 were reported against the named functions before further root repair and require root's final verification.
+
+Final targeted reread observed root's repairs for items 5-7: panel-width check at native_amplitude_operation.py:115; nonnegative sufficient-statistic admission at amplitude_calibration.py:150; relative PSD tolerance `64*p*eps*maxabs(metric)` at line 177; and squared_target replay equality at line 232. All seven specific defects now have observed source repairs. No remaining defect from this review is asserted against that reread. Root's behavioral checks, not this read-only inspection, establish execution evidence. The earlier hashes deliberately remain labeled captures rather than hashes of the subsequent repaired state.

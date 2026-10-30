@@ -1,4 +1,30 @@
-# V036 continuation checkpoint — D403 / 2026-10-29
+# V037 current construction — D403
+
+Actual-ID FINAL_ACK accepted; V037 01a18825-2c92-7441-86fe-a9016b6d6e27 is sole
+owner, V036 permanent ALLSTOP.7 final canonical pins matched; full active goal
+created. Same repo/policy/PLAN20.1. Counters36/26, next40/30; no new event inferred.
+
+Current work/remaining consumer joints are in
+work/research_hub_20261016/d403_innovation_reanchor/integration_v037.md.
+New amplitude_calibration.py and native_amplitude_operation.py connect global
+RMS eligibility, finite CD/full metric derivatives and deterministic scene replay
+to ACTUAL contextual/generic producers and H-only query.7 invented checks PASS;
+original14, outer optimizer, coherent file reload and scientific usefulness are
+NOT established. Source review's7 concrete bugs repaired. No CLI release.
+
+P0 count-law/expert formulation is downgraded to conditional-learning option
+because actual source/known methods already provide most of it. Broad alternative
+formation_operator_reconstruction.md/json moves nonlinear response before sender
+aggregation; second-moment-path equivalence, finite representation and exact cost
+still need resolution. A-CAL physical coefficient prior is valid; full-energy
+prior is a constructed alternative, not a universal correction. Resolve collapse
+versus fixed-reference/anchored prior before selecting a mature learner.
+
+Both full goals ACTIVE/UNPROVEN. Continue scientific construction and integration;
+pilot HELD NEVER launched, old44fit not restarted. Latest private proven commit
+e9f980f (V036 final transfer); new V037 work is local until explicit fresh sync proof.
+
+## Preserved V036 transfer basis (historical ownership below superseded)
 
 SOLE repo C:/Users/fsy/Desktop/VirtualST_Methods. The projectless chat directory is
 placement only. One PLAN and canonical writer; no clone/worktree. V03701a18825-2c92-7441-86fe-a9016b6d6e27 becomes sole owner on actual-ID

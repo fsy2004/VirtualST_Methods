@@ -532,7 +532,7 @@
     },
     {
       "id": "/root/joint_controls",
-      "status": "COMPLETED_STOPPED_PGF29_AND_WALSH_INITIALIZER37",
+      "status": "RUNNING_INDEPENDENT_FULL_H_SOURCE_REVIEW_NO_EXECUTION",
       "files": [
         "work/research_hub_20261016/d405_joint_controls_v039.py",
         "work/research_hub_20261016/d405_joint_controls_v039_check.py",
@@ -541,11 +541,15 @@
       ],
       "model": "gpt-6.1-sol",
       "effort": "high",
-      "purpose": "Same-parameter per-gene marginal teacher removal"
+      "purpose": "Same-parameter per-gene marginal teacher removal",
+      "current_files": [
+        "work/research_hub_20261016/d405_full_h_review_v039.md",
+        "work/research_hub_20261016/d405_full_h_review_v039.json"
+      ]
     },
     {
       "id": "/root/programme_prototype",
-      "status": "RUNNING_READONLY_EXISTING_F_PAYLOAD_AUDIT_NO_H_OR_REALFIT",
+      "status": "RUNNING_FULL_INFORMATION_FRONTEND_AND_LEARNER_SOURCE",
       "files": [
         "work/research_hub_20261016/d405_programme_model_v039.py",
         "work/research_hub_20261016/d405_programme_fit_v039.py",
@@ -556,8 +560,10 @@
       "effort": "high",
       "purpose": "Whole alternative finite profiled variational learning/query prototype",
       "current_files": [
-        "work/research_hub_20261016/d405_fitting_payload_v039.md",
-        "work/research_hub_20261016/d405_fitting_payload_v039.json"
+        "work/research_hub_20261016/d405_full_h_v039.py",
+        "work/research_hub_20261016/d405_full_h_fit_v039.py",
+        "work/research_hub_20261016/d405_full_h_source_v039.md",
+        "work/research_hub_20261016/d405_full_h_source_v039.json"
       ]
     }
   ]

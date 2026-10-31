@@ -2,8 +2,9 @@
 
 Status: COMPLETE FINITE CONSTRUCTED OPERATION; both scientific goals ACTIVE_UNPROVEN.
 No real prefix/count/held data, scientific fit, card release or mainline selection.
-The prior complete frozen-native version is recoverable at Git1103cc4; the result
-JSON retains compact failed/intermediate source identities and check counts.
+Frozen-native source is recoverable at Git1103cc4 and the complete two-route
+profiled source with failed conditional H updates at Git3f22565. The result JSON
+retains failed/intermediate source identities and check counts.
 
 ## Actual changed learning operation
 
@@ -48,7 +49,7 @@ Training counts, source-private targets and fitting emission arrays are excluded
 
 ## Final constructed evidence and honest failure
 
-45 assertions PASS in57.750 seconds on CPU, seven relevant source hashes unchanged.
+46 assertions PASS in81.031 seconds on CPU, eight relevant source hashes unchanged.
 All inputs are five constructed full197 H nodes, two unequal source sizes, three
 native genes and one missing auxiliary entry, plus verified ORIGINAL14 only.
 Actual initial prior-function maximum difference is0.11774994, beyond different
@@ -66,28 +67,62 @@ interrupted work is correctly marked measured, not fabricated as lost work.
 
 | Constructed mode | Head refits attempted/returned/committed | Gradient returned | Full-H forwards | Tail-role rows | Final native H mapping |
 |---|---:|---:|---:|---:|---:|
-| Staged learned X | 4/4/2 | 2 | 54 | 270 | 36.6328 |
+| Staged learned X | 5/5/2 | 2 | 88 | 440 | 15.3184 |
 | Direct two routes | 5/5/2 | 2 | 32 | 160 | 100.0321 |
 
 Forward/row totals include initialization diagnostics, conditional teacher work,
 all returned refits and outer/final native gradients; original shared normalization
-is recorded separately. OS process peaks after these modes were2,741,460,992 and
-2,970,132,480 bytes and INCLUDE earlier activity in the same process. These are
+is recorded separately. OS process peaks after these modes were2,758,582,272 and
+3,008,811,008 bytes and INCLUDE earlier activity in the same process. These are
 constructed CPU work observations, not full-panel feasibility or fair scientific
 budget admission. Native mappings are NONCONVERGED finite-budget diagnostics.
 
-Crucial retained teacher failure: on the fixed seed405 pair, allocation objective
-5.939005 ->3.924563 improves through emission M, while the H gradient norm700.571
-fails all six declared steps0.1 through0.003125. Thus conditional H updates are
-**0 accepted**, the T function remains its clean initial function, and staged/direct
-initial native objective8.30541555 is exactly equal. The new profile checks prove
-learned-native/refit/persistence/rollback seams; they do NOT establish conditional
-H learning or useful teacher contribution for this seed. No fixture or step grid
-was changed to manufacture a teacher win. The earlier frozen-version accepted
-conditional tail update remains historical evidence of that different start only.
+## Actual conditional classifier repair
 
-Resolving frontier for root: independently reconstruct conditional H update scales
-or trust-region curvature against actual allocation likelihood, preserving this
-failure. Scientific comparison still needs adequate finite fitting/selection and
-matched grouped real evidence. No training arithmetic above establishes useful
-H-only prediction, molecular recovery, an independent cohort result or real20% gain.
+Default `teacher_h_policy=profiled_affine_gate` replaces uniform all-parameter H
+steps with a convex FINAL-affine head block; `legacy_full_gradient` retains the
+old policy explicitly. Safe pre-hooks capture penultimate FP32 hidden inputs on
+whole H domains, never bypassing full197/context. The pure CPU64 solver receives
+fixed q, original source-complete-row weights and matching head ridge
+teacher_front_ridge / TOTAL non-tail parameter count, including bias. N0 H weights
+are zero with unchanged denominators/eta (exact collapsed augmentation), with
+informative/zero source counts reported. This full197 fixture contains positive N;
+no separate whole197 N0 execution is claimed from the pure solver's checks.
+
+Head QP iterations use frozen hidden only, avoiding raw fullH replay per inner
+step. Shadow candidates are rounded to actual FP32 W/b and replayed with SAME
+per-field GEMM batch shape; actual source CE plus unchanged full frontend penalty
+must decrease. Full original teacher likelihood then guards the head/GEM. Each
+upstream proposal excludes the final head, recomputes hidden, reprofiles that head
+with q FIXED and checks actual surrogate/original loss before joint acceptance.
+Rejected/expired states restore both upstream/head and emission transaction. Cache
+signatures include upstream/buffers/raw domains, and forward hooks are removed in
+finally. Entry and final-diagnostic deadline guards retain the last accepted GEM.
+
+SAME seed405 and SAME counts now give an accepted conditional classifier update:
+actual FP32 soft-label CE0.6471286645 ->0.09110963044; original allocation objective
+AFTER emission update3.924562563 ->3.298261777. The full EM objective is
+5.939005060 ->3.298261777. This is actual H classifier learning, not emission-only
+progress. Seed405 head attempts/returns/commits are7/7/1; upstream6/6/0. Six trial
+head improvements are discarded with rejected upstream states. The standalone
+start reports heads9/9/1 and upstream8/8/0. Pure-head HVP work is8,064 and10,368,
+respectively, without corresponding fullH-per-HVP traversals.
+
+The ideal FP64 head still has projected KKT0.00077391 and normalized box-linear
+residual0.12585 in the seed405 first block: finite-head adequacy is NOT established.
+Its receipt retains ideal fixed-hidden scope; it is not a continuous FP32 source
+certificate. Actual upstream GD STILL STALLS:0/6 accepted for seed405, final full H
+mapping about1.0. No full generalized Gauss-Newton/trust-region upstream operator
+has been implemented. Old step/count fixtures were not tuned to manufacture a win.
+The prior3f22565 emission-only failure remains recoverable, while the new actual
+classifier repair resolves precisely that accepted-H-update seam.
+
+Both learned-native modes still accept actual full197 updates, and the direct
+control updates both original-tail routes. Fresh-process H-only reload equality,
+immutable snapshot and the returned-trial deadline rollback remain verified.
+This is finite computational learning/persistence evidence, not useful biological
+states, scientific maturity, grouped prediction gain or real20% improvement.
+The next scientific frontier is adequate upstream/native optimization plus fair
+complete grouped evidence. Any paired-route raw-input storage sharing/resource
+probe is separate future authorization; the older single-route probe is not a
+two-route memory certificate.

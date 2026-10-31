@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version21.8 / D405 complete gauge-stable learner and fitting-input closure. One repository, one active plan and one owner.
+Version21.10 / D405 staged native learning and actual conditional-H repair. One repository, one active plan and one owner.
 Sol/high organizes/implements/verifies; Astra/low owns deep scientific innovation.
 Actual routing is knowledge/model_policy.json; requested settings are not hidden-runtime evidence.
 
@@ -143,16 +143,29 @@ it is not restarted by this plan. Preserve its full200stepM/A1 checkpoint and
 interrupted nextfit, all source/releases and supervisor evidence. No Htruth read.
 
 ## L3 — Current concrete work and evidence
-CURRENT V039 TERMINAL: same full13538/952 actualA1/B1/D1 fitting-only run02
-completed C+conditionalMomentR32 in fresh workers509.266s/900s. No heldnumeric,
-prediction, score or primaryranking; no livejob. Two diagnostic steps do NOT prove
-adequate fitting. Current native/GPU-tail gradients and accepted transactions run;
-exact evidence/interpretation d405_fit_only_terminal_v039.md/json. NEXT resolve
-complete finite-learning adequacy/scales/constraints and fair full controls, then
-freeze numeric/stop/work prospective grouped native-count contrast. All later L3
-input/resource/pre-fit statements below retain historical scope. Both goals active.
-One observed event39/single successor29; nextreviews40/30 not yet due.
-
+CURRENT V040: complete staged unknown-emission teacher/native directional estimator
+and equally initialized native-trained two-route generic now implemented. Shared
+original14/scalers, independent405/406 adapters, full native masks/zeros/lambda/G,
+profiled native refit/acceptance, saved-only newH/freshprocess and deadline rollback
+have46 constructed checks. Same seed405 teacher H stall is preserved at3f22565 and
+repaired by convex fixed-hidden affine profiling (17pure checks + ACTUAL FP32
+replay/original likelihood acceptance). Upstream0/6 still stalls; fullGGN is
+DERIVED_NOT_IMPLEMENTED, head/native stationarity not established. No real gain.
+Full2314 originaltail frozen ridge19 checks supplies a strong simple comparator,
+not a replacement for native-trained fullH. Exact projection equivalence includes
+transformed penalty AND coupled boxes; coordinate changes alone are not innovation.
+All-panel total-conditioned posterior targets remain a separate OPEN alternative,
+with oldD403 crossfit/YZ history reconciled, not a stacked default or new mainline.
+Actual oldrun02 reconstruction d405_fit_adequacy_v040 preserves all optimization
+failures, real input boundaries and denominator semantics. No ranking/20% inference.
+NEXT exact immutable raw-role sharing for two differentiated full197 routes and
+ONE relevant image-only memory admission, then complete equal fitting adequacy/
+finite work BEFORE a prospectively frozen real grouped contrast. Current new
+three-arm driver/card is DRAFT_NOT_FROZEN, no run or automatic nextstage. Existing
+single-route resource evidence does not certify the new two-route operation.
+Both full goals ACTIVE/UNPROVEN; known foundations eligible; mainline user-owned.
+Current construction: d405_learning_operation_v040; current source/check: staged
+native v040 and full descriptor ridge v040. V039 paragraphs below are history.
 CURRENT V039: a complete sourcefree, UNKNOWN-emission H-only native learner now
 uses all-LOW/HIGH Walsh coordinates, all-pair H prior, exact K inference,
 degree-symmetric bounds/penalties, nonredundant pooling and native GN/box-QP.

@@ -1,0 +1,41 @@
+{
+  "schema": "d405.conditional_gate_solver_constructed.v040",
+  "status": "PASS",
+  "count": 17,
+  "checks": [
+    "exact_objective_and_gradient_against_independent_autograd",
+    "exact_matrix_free_Hessian_against_autograd",
+    "trace_Lipschitz_bounds_direction_curvature",
+    "zero_ridge_softmax_common_logit_gauge_is_singular",
+    "two_class_analytic_soft_label_intercept_optimum",
+    "box_boundary_optimum_nonzero_unconstrained_gradient",
+    "N0_omission_keeps_original_weights_no_renormalization",
+    "actual_ideal_CE_plus_weight_and_bias_ridge_monotone_finite_work",
+    "FP64_candidate_is_not_claimed_actual_FP32_teacher_acceptance",
+    "all_zero_weights_no_division_or_fabricated_information",
+    "all_zero_weights_positive_ridge_prior_only",
+    "empty_N_has_explicit_constant_objective",
+    "large_degenerate_hidden_curvature_scaled_feasible_descent",
+    "invalid_q_fail_closed",
+    "negative_weights_fail_closed",
+    "nonfinite_hidden_fail_closed",
+    "invalid_box_incumbent_fail_closed"
+  ],
+  "elapsed_seconds": 0.3396749000021373,
+  "model_loads": false,
+  "real_arrays": false,
+  "real_fits": false,
+  "prior_attempts": [
+    {
+      "status": "FAILED_BOUNDARY_RESIDUAL",
+      "reason": "torch.where with scalar bounds used default FP32; fixed explicit full_like FP64 bounds in residual"
+    }
+  ],
+  "full_H_integration": false,
+  "actual_FP32_acceptance": false,
+  "scientific_status": "Both full goals ACTIVE_UNPROVEN",
+  "hashes": {
+    "d405_conditional_gate_solver_v040_check.py": "f79476b170d5f4114cf7fb487c26ec307efa4135bee79a541440d618d27b32c6",
+    "d405_conditional_gate_solver_v040.py": "f2a4b9f633a0a76b43a849f303e6fa8af2817498355eeda7f56030358fc84e6c"
+  }
+}

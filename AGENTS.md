@@ -1,14 +1,18 @@
-FINAL TRANSFER PREPARED /2026-10-31: V040 01a18f5c-38a6-7731-953c-439f1de72f06 becomes sole
-canonical/source/index/Git owner ON actual-ID FINAL_ACK dispatch. V039 01a18e51-a8ab-7540-9878-c93a01ae34b2
-then PERMANENT ALLSTOP; all earlier predecessors remain ALLSTOP. Exactly one
-successor for actual V039 automatic compaction;32 critical+7 parked pins matched
-independently by parent and child. Root39/app29, next reviews40/30, prior35/25done.
-PLAN21.8/D405 full two goals ACTIVE/UNPROVEN; new fitting-only run02 complete,
-509.266s, no livejob/heldscores/ranking, two-step adequacy UNESTABLISHED.
-Receipt manifests/continuation_20261031_hub_v039.json. Historical owner paragraphs
-below are superseded, not new events. Full nexttask is sustained useful scientific
-learning/control adequacy and prospective grouped real comparison, not paperwork.
+# Current authority — V040 / D405
 
+V040 01a18f5c-38a6-7731-953c-439f1de72f06 is the sole canonical/source/index/Git
+owner after actual-ID FINAL_ACK received. V039 and all predecessors are permanent
+ALLSTOP. Final8 canonical+7 parked pins matched; receipt:
+`manifests/continuation_20261031_hub_v039.json`. Root39/app29, next reviews40/30,
+prior35/25 completed. This update is neither a compaction nor an app creation.
+
+Read current `STATE.md` and the sole `PLAN.md` for the live scientific operation,
+source/check version and next task. Both full outcomes remain ACTIVE/UNPROVEN:
+useful H/tissue/molecular/native-observation H-only algorithm and prospectively
+frozen real grouped raw-count MSE reduction >=20% against strongest distinct
+same-information reference and fair generic/removal controls. Continue substantive
+construction and repairs; source/qualification reports do not complete the goals.
+Historical transfer paragraphs below preserve provenance, not current ownership.
 FINAL TRANSFER /2026-10-31: V039 01a18e51-a8ab-7540-9878-c93a01ae34b2 becomes sole canonical/source/
 index/Git owner ON actual-ID FINAL_ACK dispatch. V038 01a18d4e-65ba-7f81-b3ad-e31230d300d2 is then permanent
 ALLSTOP. Both independently matched37 critical+7 parked pins. Root38/app28,
@@ -19,7 +23,7 @@ Receipt: manifests/continuation_20261031_hub_v038.json. No new event is implied.
 
 # VirtualST operating rules
 
-Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. One PLAN and active implementation frontier. V038 01a18d4e-65ba-7f81-b3ad-e31230d300d2 owns canonical/source/test/index/Git on actual-ID FINAL_ACK dispatch after30 critical+7 parked READY verification; V037 and earlier predecessors are permanent ALLSTOP after their transfers. Chinese conversation, English files. Current PLAN/STATE/project.json govern; archived queues do not execute.
+Sole repo C:/Users/fsy/Desktop/VirtualST_Methods. One PLAN and active implementation frontier. Current ownership is defined at this file's top and in the live thread registry; all predecessor writers remain stopped. Chinese conversation, English files. Current PLAN/STATE/project.json govern; archived queues do not execute.
 
 ## Science
 
@@ -63,13 +67,13 @@ Read current thread registry before dispatch; independent scopes only. Root inte
 
 Authorized owned-private sync checks actual diff/staging/branch, sensitive patterns, bytes and relevant validation; verify account/private destination/remote result. No force/public/PR/contact/automation beyond scope. Raw data/weights/restricted papers/credentials remain outside Git.
 
-At an observed actual compaction save/verify a compact active checkpoint and create one successor under docs/agents/continuation.md. Current counters and review cadence are in coordination/research_hub_20261016/reanchor_cycle.json. The latest completed transfer receipt is manifests/continuation_20261030_hub_v037.json. Historical flags create no new event.
+At an observed actual compaction save/verify a compact active checkpoint and create one successor under docs/agents/continuation.md. Current counters and review cadence are in coordination/research_hub_20261016/reanchor_cycle.json. The latest completed transfer receipt is manifests/continuation_20261031_hub_v039.json. Historical flags create no new event.
 
 D403 latest human correction: sustain broad-direction and small whole-mechanism construction, independent counterexample/repair and actual integration. The prepared S0 real pilot is HELD and NEVER launched. Production/code checks do not establish scientific maturity; current action is scientific construction, with original two goals unchanged.
 
 Exact old rules: `archive/project_reset_20261024/records_before_reset/AGENTS.md`. This current file supersedes repeated folder-copy/history/checkpoint workflows; original scientific outcomes and authorizations remain traceable.
 
-Completed V037 event transfer: exactly one V038 created and actual-ID FINAL_ACK
+Historical V037 event transfer: exactly one V038 created and actual-ID FINAL_ACK
 accepted. V038 is sole owner; V037 is permanent ALLSTOP. Current science follows
 D405/PLAN21.4, preserving synthetic failures and stopped old engineering/resource/
 real-validation queues. This continuation work creates no compaction/chat event.

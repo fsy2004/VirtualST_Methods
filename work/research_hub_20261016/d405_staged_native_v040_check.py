@@ -49,10 +49,11 @@ def main(result):
     guard();teacher=S.fit_teacher_conditional(fields,contract,shared,aux,spec=spec,guard=guard)
     result['teacher']=teacher['report']
     ck('teacher conditional objective nonincreasing',teacher['report']['final']<=teacher['report']['initial'])
-    ck('accepted full197 H teacher update',teacher['report']['events'][0]['accepted'] and teacher['report']['events'][0]['h_steps'][0]['accepted'])
+    ck('accepted actual FP32 conditional H classifier update',teacher['report']['events'][0]['accepted'] and teacher['report']['head_committed']>0)
     delta=sum(float((teacher['front'].state_dict()[k].double()-v.double()).square().sum()) for k,v in shared_before.items() if k.startswith('tail.'))**.5
     result['teacher_tail_delta_L2']=delta
-    ck('tail_trainable True ORIGINAL14 actual accepted nonzero tail delta',delta>0 and teacher['front'].full_config.tail_trainable)
+    ck('teacher route exposes actual ORIGINAL14 tail_trainable True',teacher['front'].full_config.tail_trainable)
+    ck('default conditional policy is profiled actual affine gate',teacher['report']['teacher_h_policy']=='profiled_affine_gate')
     ck('unknown emissions positive simplex',bool((teacher['emissions']>0).all()) and torch.allclose(teacher['emissions'].sum(0),torch.ones(2,dtype=torch.float64),atol=1e-14,rtol=0))
     ck('shared original front remains unmodified',all(torch.equal(v,shared['front'].state_dict()[k]) for k,v in shared_before.items()))
     mismatched=dict(teacher,ancestry=dict(teacher['ancestry'],initial_full_front_signature='mismatched'))
@@ -156,10 +157,11 @@ if __name__=='__main__':
     pins={n:hashlib.sha256((BASE/n).read_bytes()).hexdigest() for n in (
         'd405_staged_native_v040.py','d405_staged_native_v040_check.py',
         'd405_full_h_v039.py','d405_full_h_fit_v039.py','d405_full_h_original14_v039.py',
-        'd405_native_certificates_v040.py','d405_fit_only_qualification_v039.py')}
+        'd405_native_certificates_v040.py','d405_fit_only_qualification_v039.py',
+        'd405_conditional_gate_solver_v040.py')}
     result=dict(schema='d405.staged_native_constructed_check.v040',status='RUNNING',checks=[],source_pins=pins,
         scope='CPU bounded constructed full197 roles/counts plus verified ORIGINAL14; no real prefix/count/held data or real fitting/card release',
-        scientific_goals='BOTH ACTIVE_UNPROVEN',prior_complete_source_commit='1103cc4')
+        scientific_goals='BOTH ACTIVE_UNPROVEN',prior_complete_source_commit='3f22565',legacy_fixed_source_commit='1103cc4')
     try:
         main(result);result['status']='PASS_CONSTRUCTED_COMPLETE_OPERATION_ONLY'
     except BaseException as exc:

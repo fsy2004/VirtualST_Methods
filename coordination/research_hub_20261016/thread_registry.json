@@ -5,10 +5,10 @@
   "central_hub": {
     "thread_id": "01a18f5c-38a6-7731-953c-439f1de72f06",
     "host": "local",
-    "title": "VirtualST \u9879\u76ee\u4e2d\u67a2 V040\uff1a\u5b8c\u6574\u65b9\u6cd5\u5b66\u4e60\u4e0e\u771f\u5b9e\u589e\u91cf",
+    "title": "VirtualST 项目中枢 V040：完整方法学习与真实增量",
     "canonical_ownership": "SOLE_OWNER_V040_ON_ACTUAL_ID_FINAL_ACK_DISPATCH",
     "latest_decision": "D405",
-    "status": "READONLY_READY_FINAL_ACK_PREPARED",
+    "status": "ACTIVE_FINAL_ACK_RECEIVED_FINAL8_PLUS7_MATCH",
     "continuation_receipt": "manifests/continuation_20261031_hub_v039.json",
     "predecessor_thread_id": "01a18e51-a8ab-7540-9878-c93a01ae34b2",
     "predecessor_canonical_writes": "PERMANENT_ALLSTOP_AFTER_FINAL_ACK_DISPATCH"
@@ -16,13 +16,13 @@
   "method_worker": {
     "thread_id": "01a14d5b-d9f9-77d1-b009-1565ef7d96b0",
     "host": "local",
-    "title": "VirtualST \u65b9\u6cd5 V015\uff1a\u60a3\u8005\u8fc1\u79fb\u4f30\u8ba1\u5668\u6536\u5c3e",
+    "title": "VirtualST 方法 V015：患者迁移估计器收尾",
     "status": "STANDBY_FROZEN_NO_SOURCE_EDIT_TEST_FIT_PENDING"
   },
   "literature_worker": {
     "thread_id": "01a14d2c-e1d0-7891-8e1d-c8eb429ae6fe",
     "host": "local",
-    "title": "VirtualST \u6587\u732e V004\uff1a\u60a3\u8005\u8fc1\u79fb\u7406\u8bba\u6574\u5408",
+    "title": "VirtualST 文献 V004：患者迁移理论整合",
     "status": "COMPLETE_STOPPED_V014_PATIENT_TRANSFER_PACKET_ACCEPTED"
   },
   "authorized_internal_messages": true,
@@ -47,7 +47,7 @@
   "source_agents": "D392_NEW_SOURCES_FROZEN_UNEXECUTED_D394_ORIGINAL_METHOD_AND_PROJECT_LEARNING_ACTIVE",
   "sidebar": {
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
-    "name": "VirtualST \u65b9\u6cd5\u7814\u7a76"
+    "name": "VirtualST 方法研究"
   },
   "handoff_factual_verifier": "completed read-only ALLSTOP: METHOD and6provenance MATCH; cleanup catalogue MATCH; local74HEAD blobs MATCH against prior remote receipt; no fresh network/Bin payload audit",
   "collaboration_scopes": [
@@ -593,5 +593,52 @@
     "thread_id": "01a18e51-a8ab-7540-9878-c93a01ae34b2",
     "status": "PERMANENT_ALLSTOP_ON_FINAL_ACK_DISPATCH",
     "scientific_commit": "6de11e078a8e0b5cb94eb9fe019faabe245e7000"
-  }
+  },
+  "v040_scopes": [
+    {
+      "id": "/root/fit_adequacy",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "status": "COMPLETE_STOPPED_AFFINE_REPAIR_46_CHECKS",
+      "files": [
+        "d405_staged_native_v040.py",
+        "d405_staged_native_v040_check.py",
+        "d405_staged_native_v040_result.json",
+        "d405_staged_native_v040.md"
+      ],
+      "purpose": "Complete staged learned-X/direct-native two-route learning; now profiled affine conditional teacher repair"
+    },
+    {
+      "id": "/root/learning_operation",
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "status": "COMPLETE_STOPPED_CONDITIONAL_CURVATURE_DERIVATION",
+      "files": [
+        "d405_learning_operation_v040.md",
+        "d405_learning_operation_v040.json"
+      ],
+      "purpose": "Complete useful learning-operation construction and constructive repair, not maturity by report"
+    },
+    {
+      "id": "/root/native_certificates",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "status": "ACTIVE_DRAFT_FITTING_ONLY_DRIVER_NO_DATA_READS",
+      "files": [
+        "d405_native_certificates_v040.py",
+        "d405_native_certificates_v040_check.py",
+        "d405_native_certificates_v040_result.json",
+        "d405_native_certificates_v040.md",
+        "d405_conditional_gate_solver_v040.py",
+        "d405_conditional_gate_solver_v040_check.py",
+        "d405_conditional_gate_solver_v040_result.json",
+        "d405_conditional_gate_solver_v040.md",
+        "d405_staged_fit_only_v040.py",
+        "d405_staged_fit_only_v040_DRAFT.json",
+        "d405_staged_fit_only_v040.md"
+      ],
+      "purpose": "Objective-scale native quadratic excess certificate and honest local nonlinear diagnostic"
+    }
+  ],
+  "v040_verified_private_source": "1103cc432a50d058c51285117aa1d33912e78b4c"
 }

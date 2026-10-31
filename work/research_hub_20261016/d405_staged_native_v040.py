@@ -36,11 +36,18 @@ class StagedSpec:
     profile_gradient_cap: float = 10.
     teacher_route_seed: int = 405
     native_route_seed: int = 406
+    teacher_h_policy: str = 'profiled_affine_gate'
+    teacher_head_outer_steps: int = 12
+    teacher_head_qp_steps: int = 48
+    teacher_head_backtracks: int = 16
 
     def validate(self):
+        if self.teacher_h_policy not in ('profiled_affine_gate','legacy_full_gradient'):
+            raise ValueError('explicit conditional H optimizer policy')
         if self.native_penalty_normalization not in ('per_output','raw'):
             raise ValueError('explicit native penalty normalization')
-        for name in ('teacher_steps','h_steps','backtracks','native_steps','native_gene_block','profile_steps'):
+        for name in ('teacher_steps','h_steps','backtracks','native_steps','native_gene_block','profile_steps',
+                     'teacher_head_outer_steps','teacher_head_qp_steps','teacher_head_backtracks'):
             if type(getattr(self,name)) is not int or not 1 <= getattr(self,name) <= 10000:
                 raise ValueError('finite positive work budget '+name)
         for name in ('h_step','emission_eta','start_perturbation','projection_ridge',
@@ -96,7 +103,7 @@ def _front_penalty(front,spec):
     return spec.teacher_front_ridge*(tail/max(nt,1)+adapter/max(na,1))
 
 
-def fit_teacher_conditional(fields,contract,shared,auxiliary,*,spec=StagedSpec(),guard=lambda:None,prior_start_prepared=False):
+def _fit_teacher_legacy(fields,contract,shared,auxiliary,*,spec=StagedSpec(),guard=lambda:None,prior_start_prepared=False):
     """One fixed nonsymmetric start; exact E and pseudocount emission M.
 
     Allocation NLL omits parameter-independent multinomial coefficient. Complete
@@ -191,6 +198,229 @@ def fit_teacher_conditional(fields,contract,shared,auxiliary,*,spec=StagedSpec()
         frontend_work=copy.deepcopy(front.work),
         certificate_scope='local raw frontend projected mapping only, emissions held fixed; finite EM budget not joint convergence',
         ridge_recipe='lambdaH*(mean squared delta-to-originaltail + mean squared projection/context parameters)'),ancestry=ancestry)
+
+
+def _gate_cache_signature(front,fields):
+    head_ids={id(p) for p in front.context.gate[-1].parameters()}
+    return (tuple((name,id(p),p._version) for name,p in front.named_parameters() if id(p) not in head_ids),
+        tuple((name,id(b),b._version) for name,b in front.named_buffers()),
+        tuple(H._FullCacheMixin._field_versions(t.h) for t in fields))
+
+
+@torch.no_grad()
+def capture_gate_hidden(front,fields,rows,qs):
+    """Capture the actual final Linear input on each COMPLETE H domain.
+
+    Full field hidden matrices are retained for actual FP32 GEMM batch shape;
+    complete-A selected rows feed only the FP64 ideal subproblem. Cache lifetime
+    ends on ANY upstream/scaler/raw/context change, including rollback versions.
+    """
+    gate=front.context.gate[-1]
+    if not isinstance(gate,torch.nn.Linear) or gate.weight.dtype!=torch.float32 or gate.bias is None:
+        raise ValueError('actual FP32 final affine gate with bias required')
+    chunks=[];hidden=[];labels=[];weights=[];positives=[];source_rows=[]
+    for field,(mask,y,w),q in zip(fields,rows,qs):
+        captured=[]
+        def hook(module,args):
+            value=args[0]
+            if value.dtype!=torch.float32 or value.device.type!='cpu':raise ValueError('CPU32 actual gate hidden')
+            captured.append(value.detach().clone())
+        handle=gate.register_forward_pre_hook(hook)
+        try:full_logp=front(field.h)
+        finally:handle.remove()
+        if len(captured)!=1 or captured[0].shape!=(len(field.h.support_ids),gate.in_features):
+            raise RuntimeError('one complete-domain affine invocation expected')
+        h=captured[0];cached=torch.log_softmax(gate(h).double(),1)
+        if not torch.equal(cached,full_logp):raise RuntimeError('cached FP32 affine replay differs from actual full197 source')
+        positive=y.sum(1)>0
+        chunks.append(dict(hidden=h,mask=mask,q=q.detach(),weight=w,positive=positive))
+        hidden.append(h[mask].double());labels.append(q.detach());weights.append(torch.full((len(y),),w,dtype=torch.float64));positives.append(positive)
+        source_rows.append(dict(source=field.source_id,complete_A_rows=len(y),positive_N_rows=int(positive.sum()),
+            zero_N_rows=int((~positive).sum()),original_row_weight=w))
+    return dict(chunks=chunks,hidden=torch.cat(hidden),q=torch.cat(labels),rowweights=torch.cat(weights),
+        positive_N=torch.cat(positives),signature=_gate_cache_signature(front,fields),source_rows=source_rows)
+
+
+def _cached_soft_objective(front,fields,cache,spec):
+    if cache['signature']!=_gate_cache_signature(front,fields):
+        raise ValueError('stale conditional hidden cache after upstream/raw/scaler change')
+    value=_front_penalty(front,spec)
+    for chunk in cache['chunks']:
+        logp=torch.log_softmax(front.context.gate[-1](chunk['hidden']).double(),1)[chunk['mask']]
+        positive=chunk['positive']
+        value=value-chunk['weight']*(chunk['q'][positive]*logp[positive]).sum()
+    return value
+
+
+def _profile_gate(front,fields,rows,qs,spec,guard):
+    """Pure FP64 convex proposal -> rounded actual FP32 cached-CE transaction."""
+    from work.research_hub_20261016.d405_conditional_gate_solver_v040 import solve_conditional_gate,GateSolveSpec
+    guard();cache=capture_gate_hidden(front,fields,rows,qs);gate=front.context.gate[-1]
+    oldW=gate.weight.detach().clone();oldb=gate.bias.detach().clone()
+    denominator=sum(p.numel() for name,p in front.named_parameters() if not name.startswith('tail.'))
+    ridge=spec.teacher_front_ridge/denominator
+    before=float(_cached_soft_objective(front,fields,cache,spec).detach());committed=False;trials=[]
+    try:
+        solved=solve_conditional_gate(cache['hidden'],cache['q'],cache['rowweights'],oldW.double(),oldb.double(),
+            parameter_bound=front.full_config.parameter_bound,ridge=ridge,positive_N=cache['positive_N'],
+            spec=GateSolveSpec(outer_steps=spec.teacher_head_outer_steps,qp_steps=spec.teacher_head_qp_steps,
+                               backtracks=spec.teacher_head_backtracks))
+        guard()
+        for trial in range(spec.teacher_head_backtracks):
+            step=2**(-trial)
+            with torch.no_grad():
+                gate.weight.copy_((oldW.double()+step*(solved['W']-oldW.double())).float())
+                gate.bias.copy_((oldb.double()+step*(solved['b']-oldb.double())).float())
+                actual=float(_cached_soft_objective(front,fields,cache,spec))
+            changed=not torch.equal(oldW,gate.weight) or not torch.equal(oldb,gate.bias)
+            guard();accept=math.isfinite(actual) and actual<=before and changed
+            trials.append(dict(step=step,actual_FP32_surrogate=actual,accepted=accept))
+            if accept:committed=True;break
+        receipt=dict(accepted=committed,before=before,after=actual if committed else before,
+            actual_FP32_decrease=before-actual if committed else 0.,rounding_trials=trials,
+            ideal_FP64_solver=solved['receipt'],head_ridge=ridge,head_ridge_denominator=denominator,
+            source_rows=cache['source_rows'],positive_N_weights_renormalized=False,
+            cache_scope='complete-domain actual FP32 hidden, frozen upstream only; no fullH per QP iteration',
+            full_teacher_original_guard='performed by enclosing GEM/upstream transaction')
+        return receipt
+    finally:
+        if not committed:
+            with torch.no_grad():gate.weight.copy_(oldW);gate.bias.copy_(oldb)
+
+
+def _fit_teacher_profiled(fields,contract,shared,auxiliary,*,spec,guard,prior_start_prepared):
+    fields=tuple(fields);contract.validate(fields);spec.validate()
+    if len(auxiliary)<2 or len(set(auxiliary))!=len(auxiliary) or not set(auxiliary)<=set(contract.panel):
+        raise ValueError('ordered unique full-A block inside panel')
+    front=copy.deepcopy(shared['front']);front.work={k:0 for k in front.work}
+    K=front.full_config.representation
+    if K<2:raise ValueError('at least two teacher states')
+    rows=_teacher_rows(fields,auxiliary)
+    with torch.no_grad():
+        pooled=sum(w*y.sum(0) for _,y,w in rows)+spec.emission_eta
+        a=torch.arange(len(auxiliary),dtype=torch.float64)[:,None]+1;k=torch.arange(K,dtype=torch.float64)[None,:]+1
+        pi=(pooled.log()[:,None]+spec.start_perturbation*torch.sin(a*k)).softmax(0)
+        if not prior_start_prepared:front.context.gate[-1].bias.add_(torch.linspace(-.02,.02,K))
+        front.project_()
+    def objective():
+        value=-spec.emission_eta*pi.log().sum()+_front_penalty(front,spec)
+        for t,(mask,y,w) in zip(fields,rows):value=value-w*torch.logsumexp(front(t.h)[mask]+y@pi.log(),1).sum()
+        return value
+    def soft_objective(qs):
+        value=_front_penalty(front,spec)
+        for t,(mask,y,w),q in zip(fields,rows,qs):
+            positive=y.sum(1)>0
+            value=value-w*(q[positive]*front(t.h)[mask][positive]).sum()
+        return value
+    guard();initial=float(objective().detach());events=[];head_receipts=[]
+    head_attempted=head_completed=up_attempted=up_completed=0
+    has_information=any(bool((y.sum(1)>0).any()) for m,y,w in rows)
+    status='FINITE_GEM_BUDGET' if has_information else ('PRIOR_ONLY_NO_CONDITIONAL_INFORMATION' if spec.teacher_front_ridge else 'NO_CONDITIONAL_INFORMATION')
+    for iteration in range(spec.teacher_steps):
+        try:guard()
+        except TimeoutError as exc:
+            status='BUDGET_STOPPED_LAST_ACCEPTED_GEM_RETAINED'
+            retained=events[-1]['after'] if events else initial
+            events.append(dict(iteration=iteration,accepted=False,before=retained,after=retained,reason=str(exc)))
+            break
+        old={k:v.detach().clone() for k,v in front.state_dict().items()};oldpi=pi.clone()
+        before=float(objective().detach());committed=False
+        try:
+            guard()
+            with torch.no_grad():
+                qs=[torch.softmax(front(t.h)[m]+y@pi.log(),1) for t,(m,y,w) in zip(fields,rows)]
+                numerator=sum(w*(y.T@q) for (m,y,w),q in zip(rows,qs))+spec.emission_eta
+                pi=numerator/numerator.sum(0,keepdim=True)
+            steps=[]
+            for inner in range(spec.h_steps if has_information or spec.teacher_front_ridge else 0):
+                # Convex head profiling changes classifier even if upstream stalls.
+                guard();head_before={k:v.detach().clone() for k,v in front.context.gate[-1].state_dict().items()}
+                full_before=float(objective().detach());head_attempted+=1
+                hr=_profile_gate(front,fields,rows,qs,spec,guard);head_completed+=1
+                full_after=float(objective().detach());guard()
+                full_accepted=math.isfinite(full_after) and full_after<=full_before
+                if not full_accepted:front.context.gate[-1].load_state_dict(head_before)
+                hr.update(original_before=full_before,original_after=full_after if full_accepted else full_before,
+                    actual_full_teacher_guard=full_accepted,accepted=hr['accepted'] and full_accepted,
+                    phase='fixed_upstream_head',iteration=iteration,inner=inner)
+                head_receipts.append(hr)
+                # Finite upstream GD is retained; full GGN is NOT implemented.
+                head_ids={id(p) for p in front.context.gate[-1].parameters()}
+                params=tuple(p for p in front.parameters() if p.requires_grad and id(p) not in head_ids)
+                up_old={k:v.detach().clone() for k,v in front.state_dict().items()}
+                value=soft_objective(qs);baseline=float(value.detach());original=float(objective().detach())
+                gradients=torch.autograd.grad(value,params,allow_unused=True)
+                if any(g is not None and not bool(torch.isfinite(g).all()) for g in gradients):raise FloatingPointError('conditional upstream gradient')
+                oldp=[p.detach().clone() for p in params];accepted=False;trials=[]
+                norm=math.sqrt(sum(float(g.double().square().sum()) for g in gradients if g is not None))
+                for backtrack in range(spec.backtracks):
+                    guard();up_attempted+=1;step=spec.h_step*2**(-backtrack)
+                    front.load_state_dict(up_old)
+                    with torch.no_grad():
+                        for p,x,g in zip(params,oldp,gradients):p.copy_(x if g is None else x-step*g)
+                        front.project_()
+                    head_attempted+=1;trial_head=_profile_gate(front,fields,rows,qs,spec,guard);head_completed+=1
+                    with torch.no_grad():actual=float(soft_objective(qs));actual_original=float(objective())
+                    up_completed+=1;guard()
+                    changed=any(not torch.equal(p,x) for p,x in zip(params,oldp))
+                    accepted=changed and math.isfinite(actual) and actual<=baseline and math.isfinite(actual_original) and actual_original<=original
+                    trial_head.update(phase='upstream_trial_head',iteration=iteration,inner=inner,trial=backtrack,
+                        upstream_transaction_accepted=accepted)
+                    head_receipts.append(trial_head)
+                    trials.append(dict(step=step,surrogate=actual,original_objective=actual_original,accepted=accepted))
+                    if accepted:break
+                if not accepted:front.load_state_dict(up_old)
+                steps.append(dict(accepted=accepted,kind='upstream_GD_with_refitted_affine_head',before=baseline,
+                    after=actual if accepted else baseline,gradient_norm=norm,trials=trials))
+            guard();after=float(objective().detach());guard();committed=math.isfinite(after) and after<=before
+            events.append(dict(iteration=iteration,before=before,after=after if committed else before,accepted=committed,h_steps=steps))
+        except TimeoutError as exc:
+            status='BUDGET_STOPPED_LAST_ACCEPTED_GEM_RETAINED';events.append(dict(iteration=iteration,accepted=False,before=before,after=before,reason=str(exc)))
+        finally:
+            if not committed:front.load_state_dict(old);pi=oldpi
+        if status.startswith('BUDGET_STOPPED'):break
+    final_mapping=None
+    if not status.startswith('BUDGET_STOPPED'):
+        try:
+            guard();params=tuple(p for p in front.parameters() if p.requires_grad)
+            final=objective();gradients=torch.autograd.grad(final,params,allow_unused=True);guard()
+            saved=[p.detach().clone() for p in params]
+            try:
+                with torch.no_grad():
+                    for p,x,g in zip(params,saved,gradients):p.copy_(x if g is None else x-spec.h_step*g)
+                    front.project_();final_mapping=max(float(((x-p)/spec.h_step).abs().max()) for p,x in zip(params,saved))
+            finally:
+                with torch.no_grad():
+                    for p,x in zip(params,saved):p.copy_(x)
+            guard()
+        except TimeoutError:
+            status='BUDGET_STOPPED_LAST_ACCEPTED_GEM_RETAINED';final_mapping=None
+    ancestry=F._ancestry(shared,fields,contract,spec,'profiled_affine_conditional_teacher_v040');ancestry['auxiliary']=list(auxiliary)
+    informative=[dict(source=t.source_id,complete_rows=len(y),positive_N_rows=int((y.sum(1)>0).sum()),
+        zero_N_rows=int((y.sum(1)==0).sum()),original_complete_row_weight=w) for t,(m,y,w) in zip(fields,rows)]
+    return dict(front=front,emissions=pi.detach(),ancestry=ancestry,report=dict(initial=initial,
+        final=events[-1]['after'] if events else initial,events=events,status=status,teacher_h_policy=spec.teacher_h_policy,
+        head_receipts=head_receipts,head_attempted=head_attempted,head_completed=head_completed,
+        head_locally_accepted=sum(r['accepted'] for r in head_receipts),
+        head_committed=sum(r['accepted'] and events[r['iteration']]['accepted'] and
+            (r['phase']=='fixed_upstream_head' or r.get('upstream_transaction_accepted',False)) for r in head_receipts),
+        upstream_attempted=up_attempted,upstream_completed=up_completed,
+        upstream_committed=sum(s['accepted'] for e in events if e['accepted'] for s in e['h_steps']),
+        conditional_head_committed=sum(r['accepted'] and r['phase']=='fixed_upstream_head' and events[r['iteration']]['accepted'] for r in head_receipts),
+        informative_source_rows=informative,all_zero_sources=[r['source'] for r in informative if r['positive_N_rows']==0],
+        zero_N_policy='integrated latent Z: omit N0 H CE with ORIGINAL complete-row denominator; no renormalization',
+        final_front_projected_mapping_max=final_mapping,mapping_step=spec.h_step,
+        frontend_work=copy.deepcopy(front.work),tail_trainable=front.full_config.tail_trainable,
+        initialization='same frozen single pooled/nonsymmetric start, no spectral/panel retry',
+        objective='original source-equal complete-A NLL + unchanged emission/front penalties',
+        certificate_scope='FP64 fixed-hidden ideal head receipt plus actual FP32 head/full original GEM acceptance; no continuous FP32 or joint convergence claim',
+        upstream_policy='finite raw-gradient steps excluding final affine; reprofile head with FIXED q every trial; full GGN NOT IMPLEMENTED'))
+
+
+def fit_teacher_conditional(fields,contract,shared,auxiliary,*,spec=StagedSpec(),guard=lambda:None,prior_start_prepared=False):
+    spec.validate()
+    operation=_fit_teacher_legacy if spec.teacher_h_policy=='legacy_full_gradient' else _fit_teacher_profiled
+    return operation(fields,contract,shared,auxiliary,spec=spec,guard=guard,prior_start_prepared=prior_start_prepared)
 
 
 def _features(teacher_front,native_front,fields):

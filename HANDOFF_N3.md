@@ -1,3 +1,17 @@
+# Verified current authority: V043 / 2026-11-01
+
+V043 01a192cf-2fe8-7b32-b0df-0bfe778c0c84 is sole owner after actual-ID FINAL_ACK and
+independent final8 + parked7 verification and same-journal epoch4/revision224 replay.
+V042 01a1917d-0459-71d1-9e6c-2128341ea36b and ALL predecessors are permanent ALLSTOP.
+Sole repo/PLAN21.19/full goals unchanged; historical ownership below is provenance.
+Next D407_POST_CONSISTENCY_SUBSTANTIVE_RECONSTRUCTION: original Methods, whole
+H/tissue/molecular/native operation and finite learning, NEW adaptive version.
+Frozen A1/B1/D1 retained without retry/tuning; full3 primary unavailable; two-case
+13.5529percent descriptive only. Both scientific goals, confirmation/manuscript/repro
+ACTIVE_UNPROVEN. No data/server expansion; OS2GiB/private3GiB; C1/EH sealed.
+Receipt work/research_hub_20261016/hub043_takeover_verified.json. Root42/app32;
+next reviews45/35. No new compaction or app creation event.
+
 # VirtualST state / V042 D407 / PLAN21.19
 
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods main. Owner 01a1917d-0459-71d1-9e6c-2128341ea36b,

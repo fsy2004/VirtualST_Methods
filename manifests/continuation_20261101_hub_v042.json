@@ -3,7 +3,7 @@
   "event": "HUB_V042_20261101_OBSERVED_AUTOMATIC_COMPACTION",
   "parent_thread_id": "01a1917d-0459-71d1-9e6c-2128341ea36b",
   "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
-  "status": "FINAL_TRANSFER_PREPARED_CHILD_READY39_PLUS7_VERIFIED",
+  "status": "ACTUAL_ACK_EPOCH4_INDEPENDENTLY_VERIFIED",
   "create_calls": 1,
   "child_thread_id": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
   "checkpoint": {
@@ -21,7 +21,7 @@
     "root": 45,
     "app": 35
   },
-  "final_ack_dispatched": false,
+  "final_ack_dispatched": true,
   "scientific_checkpoint_commit": "2b8a5863aa87053de21db964494192620e33f50e",
   "private_sync": "REMOTE_2b8a586_VERIFIED",
   "child_host": "local",
@@ -47,7 +47,7 @@
     "new_owner": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
     "new_epoch": 4,
     "receipt_path": "manifests/d406_graph_owner_transfer_v042_v043.json",
-    "status": "PENDING_ACTUAL_ACK_DISPATCH"
+    "status": "VERIFIED_SAME_JOURNAL_EPOCH4"
   },
   "final_canonical_pins": [
     {
@@ -90,5 +90,6 @@
       "bytes": 2135,
       "sha256": "4c9be2e66c544a289ff30479aa6970f563149b194a77b7230263914e757ff37e"
     }
-  ]
+  ],
+  "takeover_receipt": "work/research_hub_20261016/hub043_takeover_verified.json"
 }

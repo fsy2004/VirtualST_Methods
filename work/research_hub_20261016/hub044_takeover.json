@@ -1,0 +1,402 @@
+{
+  "schema": "virtualst.takeover.v044",
+  "status": "VERIFIED_ACTUAL_ACK_FINAL_PINS_OWNER_EPOCH5",
+  "actual_thread_id": "01a1942c-6b0d-7571-a01d-3fa877ee1380",
+  "epoch": 5,
+  "revision": 306,
+  "head": "408e3ebc619f6e1def91dad68de5039d6f846cd1fb3113cd1236fc013f478aac",
+  "critical_matches": 69,
+  "parked_matches": 7,
+  "canonical_overrides": 8,
+  "checks": [
+    {
+      "group": "critical_pins",
+      "path": "USER_RESEARCH_PROMPT.md",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "PLAN.md",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "STATE.md",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "HANDOFF_N3.md",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "AGENTS.md",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "docs/agents/continuation.md",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "knowledge/model_policy.json",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "knowledge/project.json",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "coordination/research_hub_20261016/reanchor_cycle.json",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "tools/research_hub_20261016/scientific_loop_graph.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "protocols/d407_count_native_minimum_v043g.json",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "protocols/d407_patient_operator_minimum_v043f.json",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "protocols/d407_joint_native_minimum_v043e_run03.json",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d407_count_native_local_v043g/run01/supervisor_terminal.json",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d407_whole_histology_local_v043d/run01/H_bank/bank.json",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/d407_count_native_constructed_v043g/check_8e7f5dfc875c/receipt.json",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/__init__.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/amplitude_calibration.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/cache_io.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/contextual_response.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/crossfit_teacher.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/encoder.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/encoder_replay_cache.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/evidence.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/fitting_application.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/function_fit.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/graph_response.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/native_amplitude_operation.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/native_amplitude_persistence.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/native_contextual.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/native_fit.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/native_graph_operation.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/native_graph_persistence.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/observation.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/pretrained_tail.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/profile_fit.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/quadratic_function.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/saved_scoring.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/shared_function.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/study_controller.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/study_identity.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/study_inputs.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/total_shape.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "src/virtualst/native_image_learning/training_targets.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d405_full_h_original14_v039.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d405_full_h_v039.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d405_joint_teacher_model.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d405_overlap_model_v039.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d406_count_context_qualification_v041.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d406_worker_contract_v042.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d407_minimum_runner_v043b.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d407_whole_histology_runner_v043d.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d407_whole_histology_v043d.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d407_joint_native_v043e.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d407_joint_native_runner_v043e.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d407_patient_operator_v043f.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d407_patient_operator_runner_v043f.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d407_count_native_v043g.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d407_count_native_runner_v043g.py",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d407_spectral_native_result_v043b.json",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d407_occurrence_native_result_v043c.json",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d407_whole_histology_result_v043d.json",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d407_joint_native_result_v043e.json",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d407_patient_operator_result_v043f.json",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d407_A1_strong_reference_correction_v043g.json",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d407_frozen_prediction_family_bound_v043g.json",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d407_H_information_audit_v043g.json",
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d407_training_gene_support_audit_v043g.json",
+      "match": true
+    },
+    {
+      "group": "parked_dirty_pins",
+      "path": "src/virtualst/native_image_learning/amplitude_calibration.py",
+      "match": true
+    },
+    {
+      "group": "parked_dirty_pins",
+      "path": "src/virtualst/native_image_learning/crossfit_teacher.py",
+      "match": true
+    },
+    {
+      "group": "parked_dirty_pins",
+      "path": "src/virtualst/native_image_learning/native_amplitude_operation.py",
+      "match": true
+    },
+    {
+      "group": "parked_dirty_pins",
+      "path": "src/virtualst/native_image_learning/native_graph_operation.py",
+      "match": true
+    },
+    {
+      "group": "parked_dirty_pins",
+      "path": "src/virtualst/native_image_learning/encoder_replay_cache.py",
+      "match": true
+    },
+    {
+      "group": "parked_dirty_pins",
+      "path": "src/virtualst/native_image_learning/fitting_application.py",
+      "match": true
+    },
+    {
+      "group": "parked_dirty_pins",
+      "path": "tests/native_image_learning/test_teacher_targets.py",
+      "match": true
+    }
+  ],
+  "ack_receipt": "manifests/d406_graph_owner_transfer_v043_v044.json",
+  "local_commit": "bda26524168fd769f3a015237a5717d6b17873f6",
+  "remote": "Last verified327985390dd502dcc7c5a159e293847fb465b2c2; newer push failed",
+  "predecessors": "PERMANENT_ALLSTOP",
+  "root_count": 43,
+  "app_count": 33,
+  "next_reviews": "45/35",
+  "mission": "BOTH ACTIVE_UNPROVEN with independent confirmation manuscript reproducibility",
+  "next": "Source-equivalent strict convex head acceleration and fresh cold-theta G run02; unchanged controls/thresholds/input"
+}

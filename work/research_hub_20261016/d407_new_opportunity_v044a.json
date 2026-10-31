@@ -1,0 +1,26 @@
+{
+  "status": "ROOT_AUTHORIZED_BEFORE_G_QUERY_SCORES",
+  "owner": "01a1942c-6b0d-7571-a01d-3fa877ee1380",
+  "epoch": 5,
+  "previous": "8d8ed442b85a604403722d122fcfacf923cb05b155a06e588435175b29f43e0a",
+  "numerical_change_only": true,
+  "all_arms_matched": true,
+  "cold_theta": true,
+  "card": {
+    "path": "protocols/d407_count_native_minimum_v044a_run02.json",
+    "sha256": "4e55e6e5be9e6e3656f9502e4e5912c80acd7ebcc27b4aacc46380ed5097d2ed",
+    "bytes": 28101
+  },
+  "verification": {
+    "path": "work/d407_count_native_constructed_v044a/check_70e3f9f80a35/receipt.json",
+    "sha256": "937a034101cc122a6c59aca7c8ca5fbb7b0289b447c8bf090d2ba9e391409ee1",
+    "bytes": 31013
+  },
+  "job": {
+    "card_sha": "4e55e6e5be9e6e3656f9502e4e5912c80acd7ebcc27b4aacc46380ed5097d2ed",
+    "source_sha": "9e1a314e4a91cb2a28d9e030cb770cf9f8a2bd8e2aa57366047a5f6adefd6075",
+    "input_sha": "0d8bd2de9c24cefde0f147413f96b84783b84d2f9f30b425944e4ead159f4994",
+    "config_sha": "ffaf6d98f7b223b1d5a2cb1f42b7680e59697fd17cab1ace50ea29e034476173",
+    "protocol_id": "D407_RELATIVE_COUNT_POISSON_NATIVE_V044A_RUN02"
+  }
+}

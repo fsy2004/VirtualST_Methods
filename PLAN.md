@@ -1,3 +1,19 @@
+# V044 active continuation / epoch5 / PLAN21.29
+
+Actual ACK, final69 critical (8 canonical overrides) and parked7 pins, same-journal
+OWNER_TRANSFER revision306 independently verified. Sole owner V044
+01a1942c-6b0d-7571-a01d-3fa877ee1380; V043 and predecessors permanent ALLSTOP.
+Root43/app33; next reviews45/35. No new compaction or app creation inferred.
+Current action: source-equivalent strict-convex beta warm cache, independent
+cold/warm full-gradient and prediction checks, then explicit new G run02 with cold
+theta seed405, unchanged100accepted/240total/300worker/12probe1e-4, strong controls.
+Independent cold/warm/full-gradient/transaction/saved-query checks and fresh epoch5
+caller identity PASS. New run02 ACTIVE: controller32488, exec71783, card4e55e6e5.
+Observe the original job; score only after all5/all3 prediction seals. Frozen G run01
+is optimization incomplete/no score. Both scientific goals and confirmation,
+manuscript/repro remain ACTIVE_UNPROVEN. Local/sealed/parked limits unchanged.
+Takeover record: work/research_hub_20261016/hub044_takeover.json.
+
 # VirtualST research plan
 
 # V043 actual compaction checkpoint / PLAN21.28 / epoch4

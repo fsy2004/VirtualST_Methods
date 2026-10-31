@@ -5,7 +5,16 @@ ALLSTOP. Child READONLY until ACK/final canonical overrides/parked7/epoch5 verif
 Both full goals and precise next count-head numerical repair remain ACTIVE_UNPROVEN.
 No source/model/scoring job; no replay. manifests/continuation_20261101_hub_v043.json.
 
-# Current observed V043 compaction / 2026-11-01
+# Current V044 owner / 2026-11-01
+
+V044 01a1942c-6b0d-7571-a01d-3fa877ee1380 owns the same journal epoch5 after
+independently verified actual ACK/final pins/transfer revision306. V043 and all
+predecessors are permanent ALLSTOP. Root43/app33; next reviews45/35. Current
+STATE/PLAN21.29 govern count-head equivalent acceleration, independent checks
+and a fresh cold-theta G opportunity; old G run01 remains frozen/no score.
+Takeover evidence: work/research_hub_20261016/hub044_takeover.json.
+
+## Historical V043 transfer checkpoint
 
 V043 01a192cf-2fe8-7b32-b0df-0bfe778c0c84 sole owner epoch4 pending actual-ID
 FINAL_ACK and one same-journal transfer to one actual successor epoch5; then V043

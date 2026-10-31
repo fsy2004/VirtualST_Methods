@@ -1,16 +1,16 @@
 {
   "schema": "virtualst.thread_registry.v2",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "ALL_WRITERS_STOPPED_NO_JOBS",
+  "coordination_status": "V044_COUNT_G_RUN02_ACTIVE_SOURCE_FROZEN",
   "central_hub": {
-    "thread_id": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
+    "thread_id": "01a1942c-6b0d-7571-a01d-3fa877ee1380",
     "host": "local",
-    "title": "VirtualST central hub V043 substantive reconstruction",
-    "canonical_ownership": "OWNER_EPOCH4_PENDING_ATOMIC_TRANSFER",
+    "title": "VirtualST central hub V044 count-native minimum",
+    "canonical_ownership": "OWNER_EPOCH5_VERIFIED_ACTUAL_ACK",
     "latest_decision": "D407",
-    "status": "FINAL_ACK_PREPARED_ALLSTOP_ON_DISPATCH",
+    "status": "ACTIVE",
     "continuation_receipt": "manifests/continuation_20261101_hub_v043.json",
-    "predecessor_thread_id": "01a1917d-0459-71d1-9e6c-2128341ea36b",
+    "predecessor_thread_id": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
     "predecessor_canonical_writes": "PERMANENT_ALLSTOP"
   },
   "method_worker": {
@@ -26,8 +26,16 @@
     "status": "COMPLETE_STOPPED_V014_PATIENT_TRANSFER_PACKET_ACCEPTED"
   },
   "authorized_internal_messages": true,
-  "scientific_environment_jobs_pending": false,
-  "current_scientific_process": null,
+  "scientific_environment_jobs_pending": true,
+  "current_scientific_process": {
+    "controller_pid": 32488,
+    "controller_creation": "2026-11-01T07:06:59.281404+08:00",
+    "exec_session": 71783,
+    "attempt": "3dfeec309c0b1d5ab3ae59a805b04b743d80effe9511fd55d1818af455c421a9",
+    "output": "work/research_hub_20261016/d407_count_native_local_v044a/run02",
+    "card_sha256": "4e55e6e5be9e6e3656f9502e4e5912c80acd7ebcc27b4aacc46380ed5097d2ed",
+    "query_score": "NOT_OPENED_ALL_PREDICTIONS_REQUIRED_FIRST"
+  },
   "resource_repair_queue": "CANCELLED_BY_DIRECT_USER_D363_RESET",
   "current_scientific_frontier": {
     "status": "COUNT_G_OPTIMIZATION_INCOMPLETE_NO_SCORE",
@@ -38,7 +46,7 @@
   "model_policy": "knowledge/model_policy.json",
   "latest_decision": "D407",
   "maintenance_completion": "archive/project_reset_20261024/cleanup_summary.json",
-  "source_agents": "V043D_TWO_SCIENTIFIC_AUTHORS_AND_SCOPED_SOL_IMPLEMENTATION_ACTIVE",
+  "source_agents": "COUNT_IMPLEMENTER_AND_VERIFIER_ALLSTOP; TWO_ASTRA_DOCUMENT_ONLY_WHOLE_CONSTRUCTION_OWNERS_ACTIVE",
   "sidebar": {
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST 方法研究"
@@ -314,6 +322,34 @@
       "effort": "high",
       "write_scope": "NEW training_targets.py/crossfit_teacher.py and scoped teacher_source.md/json",
       "status": "COMPLETE_STOPPED_WRITER_ROOT_INTEGRATED"
+    },
+    {
+      "id": "/root/count_head_acceleration",
+      "requested_model": "gpt-6.1-sol",
+      "effort": "high",
+      "write_scope": "new d407_count_native_v044a.py + acceleration note only",
+      "status": "COMPLETE_SOURCE_FROZEN_ALLSTOP"
+    },
+    {
+      "id": "/root/cold_warm_verification",
+      "requested_model": "gpt-6.1-sol",
+      "effort": "high",
+      "write_scope": "new check_v044a.py and own constructed output only",
+      "status": "COMPLETE_SOURCE_FROZEN_ALLSTOP"
+    },
+    {
+      "id": "/root/whole_method_next",
+      "requested_model": "gpt-6-astra",
+      "effort": "low",
+      "write_scope": "d407_whole_next_v044.md/json only",
+      "status": "ACTIVE_DOCUMENT_ONLY_NO_NUMERIC"
+    },
+    {
+      "id": "/root/whole_next_challenge",
+      "requested_model": "gpt-6-astra",
+      "effort": "low",
+      "write_scope": "d407_whole_next_challenge_v044.md/json and d407_scene_reconstruction_v044.md/json only",
+      "status": "ACTIVE_DOCUMENT_ONLY_NO_NUMERIC"
     }
   ],
   "capacity_retry": {

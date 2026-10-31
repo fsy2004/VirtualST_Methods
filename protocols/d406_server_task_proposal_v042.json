@@ -1,0 +1,154 @@
+{
+  "schema": "virtualst.server_task_proposal.v042",
+  "id": "D406_F3_CURRENT_STREAMED_SERVER_QUALIFICATION_V042",
+  "status": "PREPARED_REVIEWABLE_NOT_EXECUTABLE_NOT_AUTHORIZED",
+  "owner": "01a1917d-0459-71d1-9e6c-2128341ea36b",
+  "epoch": 3,
+  "source_snapshot": [
+    {
+      "path": "work/research_hub_20261016/d406_count_context_qualification_v041.py",
+      "bytes": 38711,
+      "sha256": "fe97e230f147a8cba44513953f28941360323df01f1cb08e83be7237439a9875"
+    },
+    {
+      "path": "work/research_hub_20261016/d405_countfield_whole_v040.py",
+      "bytes": 62992,
+      "sha256": "864b25f6933cf6f85a4ba4b6bef2fdfe0f9ecbcd5b98e0e16e461a7eae5728c2"
+    },
+    {
+      "path": "work/research_hub_20261016/d405_countfield_context_v040.py",
+      "bytes": 37180,
+      "sha256": "ab978f5df9cdf265f618c08080b89ea7707d89a8c68fcfbd0dbe06023ac1ed69"
+    },
+    {
+      "path": "work/research_hub_20261016/d406_fit_control_v041.py",
+      "bytes": 9055,
+      "sha256": "e0704a7d3d87deb76e0485e70775afdf08a6c70013a880bd9ec9d73a232c0c6c"
+    },
+    {
+      "path": "work/research_hub_20261016/d406_teacher_H_solver_v041.py",
+      "bytes": 16672,
+      "sha256": "ab290b5d240094f59b8aba2e12985b916cd5303bbba87f8d8d3cf7d1db855c5d"
+    },
+    {
+      "path": "work/research_hub_20261016/d406_adaptive_native_head_v041.py",
+      "bytes": 12691,
+      "sha256": "d9e6bdd9273ec4dfdace7bf94365273a141c37d1e1ef55b4158580ef515a3770"
+    }
+  ],
+  "source_basis": "Scientific033a6dc; metadata1a791bd; current source hashes authoritative",
+  "purpose": "Test actual full-field streamed-memory execution and fitting adequacy; no held/query comparison or efficacy claim",
+  "host": {
+    "endpoint": null,
+    "server_currently": "OFFLINE",
+    "suggested_RAM_GiB": 32,
+    "RAM_basis": "Operational headroom recommendation, not measured minimum; unchanged fit private cap8GiB plus OS reserve2GiB",
+    "GPU": "CUDA GPU with >=4GiB actually free for fresh original14 H preparation; 8GiB VRAM practical option",
+    "runtime": "Existing Python/PyTorch CUDA compatible runtime to inspect before use; installs not authorized",
+    "storage": "Exact total unknown until selected dependency closure inventoried; do not upload entire repository work/"
+  },
+  "data": {
+    "cases": [
+      "A1",
+      "B1",
+      "D1"
+    ],
+    "H": 952,
+    "observed_rows": 947,
+    "genes": 13538,
+    "entries": 12820486,
+    "descriptor_width": 2314,
+    "precision": "FP64 count/body; original frozen image frontend unchanged",
+    "sealed": [
+      "C1",
+      "E1",
+      "F1",
+      "G2",
+      "H1"
+    ],
+    "inventory": "work/research_hub_20261016/hub042_server_input_inventory.json",
+    "missing": "NaN/false; measured zero retained; all H retained"
+  },
+  "arms": [
+    "Canonical shared Count teacher then candidate native learner",
+    "Same exact teacher unrestricted contextual GNN",
+    "Full2314 descriptor ridge"
+  ],
+  "count_spec": {
+    "states": 8,
+    "seed": 405,
+    "native_ridge": 0.01,
+    "native_kl_delta": 0.05,
+    "teacher_steps": 40,
+    "teacher_h_steps": 4,
+    "backtracks": 10,
+    "native_steps": 100,
+    "native_qp_steps": 4096,
+    "gene_block": 64,
+    "teacher_h_solver": "compact_pqn",
+    "teacher_h_inner_steps": 64,
+    "teacher_h_memory": 8,
+    "teacher_h_quadratic_steps": 30,
+    "teacher_h_armijo_trials": 20,
+    "teacher_h_max_calls": 500000
+  },
+  "context_spec": {
+    "seed": 405,
+    "native_ridge": 0.01,
+    "distill_steps": 100,
+    "native_steps": 100,
+    "backtracks": 10,
+    "native_qp_steps": 4096,
+    "gene_block": 64
+  },
+  "caps": {
+    "Hprepare_seconds": 300,
+    "resource_seconds": 240,
+    "fitting_seconds": 5400,
+    "fit_phase_seconds": {
+      "bind": 300,
+      "teacher": 1200,
+      "count": 900,
+      "context": 1800,
+      "ridge": 600
+    },
+    "total_compute_ceiling_seconds": 5940,
+    "fit_private_bytes": 8589934592,
+    "OS_available_floor_bytes": 2147483648,
+    "fit_startup_default_bytes": 5368709120,
+    "resource_private_bytes": 3221225472,
+    "torch_threads": 1,
+    "retry": false,
+    "resume": false
+  },
+  "sequence": [
+    "Inspect user-provided host/runtime/storage and explicit connection/computation/transfer authorization",
+    "Preserve one canonical repo/graph; external server is bounded worker only, no second owner or graph bootstrap",
+    "Resolve selected input/source closure and exact transport bytes/licenses, verify hashes on arrival; no sealed numeric payload transfer",
+    "Repair explicit V041 owner/epoch2 execution guard for actual V042/epoch3 with a narrow non-scientific contract check; never impersonate predecessor",
+    "Fresh source-bound H-only preparation (300s) OR independently prove exact producer subclosure of old prepared bytes; no changing old manifest or ancestry",
+    "Fresh current streamed primitive resource price (240s, synthetic full952x13538 counts, no optimizer/real RNA)",
+    "Freeze separate new fitting-only card after actual resource evidence and same-source prepared seal; cold seed405, no oldfit02 resume",
+    "Run bounded F3 full candidate/unrestricted/ridge fitting qualification (<=5400s); collect accepted-state diagnostics and all arm opportunity",
+    "Return terminal receipts; assess adequacy before any distinct prospectively frozen grouped native comparison"
+  ],
+  "known_portability_work": [
+    "Driver currently hardcodes OWNER=V041 and epoch2; cannot run new V042 card unchanged",
+    "Linux sample_child returns RSS fallback without peak_RSS_bytes/OS_peak_commit_bytes required by resource wrapper; implement and test honest Linux measurement schema or use verified Windows runtime",
+    "Resolve Windows paths/physical aliases and source dependency imports for server namespace; preserve logical mapping",
+    "Old prepared source map differs from streamed driver/solver; no whole-source admission by inheritance"
+  ],
+  "scientific_limits": [
+    "Resource nonadmission is not method loss",
+    "Primitive resource price is not full optimizer peak bound",
+    "Fitting qualification does not establish >=20percent or independent confirmation",
+    "Original useful operation and patient grouped endpoint/strong distinct controls/confirmation/manuscript/repro all ACTIVE_UNPROVEN"
+  ],
+  "authorization": {
+    "connection": false,
+    "compute": false,
+    "install": false,
+    "transfer": false
+  },
+  "next_user_action": "Open a host with suggested32GiB RAM and provide current host/runtime details privately; connection/computation require explicit authorization. No historical SSc endpoint."
+}

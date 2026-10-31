@@ -1,13 +1,13 @@
-# VirtualST current state: V041 / D406 / PLAN21.15
+# VirtualST current state: V042 / D406 / PLAN21.15
 
-V042 01a1917d-0459-71d1-9e6c-2128341ea36b is the sole successor, READONLY until actual-ID
-FINAL_ACK plus graph epoch3/finalpins verified. V041 01a19081-3bfd-7892-8b14-23aafb13e512
+V042 01a1917d-0459-71d1-9e6c-2128341ea36b is sole owner: actual-ID FINAL_ACK, final pins and
+replayed journal OWNER_TRANSFER epoch3/revision95 independently VERIFIED. V041 01a19081-3bfd-7892-8b14-23aafb13e512
 permanent ALLSTOP after its single graph transfer. No other writer.
 All predecessors are permanently stopped. Sole repository Desktop/VirtualST_Methods,
 main; no worktree or copy. Requested Sol/high implementation/verification and
 Astra/low innovation per live model policy; no hidden-runtime attestation.
 Actual automatic compaction observed in V041: root41/app31 after ONE
-successor creation. Prior40/30 review complete; next45/35. Graph94 is a separate count.
+successor creation. Prior40/30 review complete; next45/35. Graph95 is a separate count.
 All actors stopped; no model/resource job live.
 
 ## Authoritative current status: NO model job running
@@ -127,3 +127,14 @@ bytes preserved and never staged. Private pushes previously failed on GitHub443;
 scientific033a6dc952581dffb6f7860d3290252581f082ac PRIVATE remote verified;
 final ownership metadata sync is a separate snapshot. Short detail paths resolve under
 work/research_hub_20261016/. SAME scientific_loop graph/onePLAN/oneowner.
+
+## V042 current resource decision
+
+Actual Windows API available 399073280 bytes at 2026-10-31T10:32:51.193129+00:00, below2GiB OS floor.
+No Hprep/resource/fit launched; apps untouched. Current exact streamed solver
+remains unpriced on real full input. Reviewable server task is
+protocols/d406_server_task_proposal_v042.json; input inventory is metadata-only
+and incomplete for transfer. Suggested32GiB RAM is headroom, not a measured
+minimum. V041-owner guard and Linux telemetry schema need narrow implementation
+before any server execution. Server remains OFFLINE/unapproved; no endpoint used.
+All scientific goals and original failures preserved.

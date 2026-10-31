@@ -1,3 +1,11 @@
+# V042 verified current authority
+
+Actual FINAL_ACK + independent finalpins + replayed same-journal epoch3/revision95
+verified. V042 01a1917d-0459-71d1-9e6c-2128341ea36b sole owner; V041 permanent ALLSTOP.
+Takeover receipt: work/research_hub_20261016/hub042_takeover_verified.json.
+Root41/app31, next reviews45/35; no new compaction or review event.
+Historical transfer-preparation paragraphs below retain provenance only.
+
 # FINAL TRANSFER PREPARED V041 -> V042
 
 Actual successor 01a1917d-0459-71d1-9e6c-2128341ea36b independently matched32 critical+7 parked pins.

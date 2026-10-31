@@ -1,0 +1,61 @@
+{
+  "schema": "d405.full_descriptor_ridge_constructed.v040",
+  "status": "PASS",
+  "checks": [
+    "independent_primal_dual_unequal_source_entries_masks_and_zero_gene",
+    "identical_masks_share_factorization_all_native_H_rows_recorded",
+    "augmented_unpenalized_intercept_exact_gene_0",
+    "augmented_unpenalized_intercept_exact_gene_1",
+    "augmented_unpenalized_intercept_exact_gene_2",
+    "augmented_unpenalized_intercept_exact_gene_3",
+    "native_ridge_original_gradient_small",
+    "unmeasured_gene_fail_closed",
+    "zero_ridge_fail_closed",
+    "constant_counts_intercept_not_penalized",
+    "authorized_actual_original14_identity",
+    "full2312_original_descriptor_plus_declared_H_XY",
+    "saved_original_normalization_exact",
+    "H_only_new_input_every_native_node_then_slice",
+    "actual_full197_tail_traversed",
+    "weights_only_original14_scaler_head_persistence_new_query",
+    "saved_state_contains_no_training_counts_or_raw_H",
+    "nonoriginal_trained_tail_rejected",
+    "pooled768_field_facade_rejected"
+  ],
+  "count": 19,
+  "elapsed_seconds": 3.093029199997545,
+  "runtime": "CPU float64 head / actual ORIGINAL14 float32 tail",
+  "original14_receipt": {
+    "authorization_id": "D405_EXISTING_ORIGINAL14_BOUNDED_INTERFACE_READ",
+    "source_identity": "D405_FULL_H_ORIGINAL14_INTERFACE_CONSTRUCTION",
+    "file_bytes_read": 28359424,
+    "file_hash_bytes": 28359424,
+    "raw_parameter_hash_bytes": 28357632,
+    "selected_members": 14,
+    "initial_tail_identity": "49d56553767d448045ff70a678b7e1ef99856da07c1300e22824325a8dd663e0",
+    "status": "SELECTED_ORIGINAL_MATERIAL_VERIFIED_NO_ENCODER_EXECUTION",
+    "scope": "existing original14 only; no model forward or raw tokens/RNA/held arrays"
+  },
+  "real_prefix_arrays": false,
+  "real_RNA": false,
+  "held_H": false,
+  "real_fits": false,
+  "scope": "constructed full197 adapter/persistence and exact native ridge contracts only",
+  "prior_attempts": [
+    {
+      "status": "FAILED_CHECK_ASSERTION",
+      "phase": "constant_intercept",
+      "reason": "checker demanded bit-exact weighted-mean 7; corrected to 1e-12 floating arithmetic tolerance; solver unchanged"
+    },
+    {
+      "status": "FAILED_INTERFACE_GUARD",
+      "phase": "original_tail_identity",
+      "reason": "state_dict includes qualification buffer beyond original14; compare exact named_parameters instead"
+    }
+  ],
+  "scientific_status": "Both full goals ACTIVE_UNPROVEN; source/reference is not scientific result",
+  "hashes": {
+    "d405_full_descriptor_ridge_v040_check.py": "e32c98fdb5ef574480fae1bfaa275e1980fed13c5cb74e8d2ddb68428c3eb7d6",
+    "d405_full_descriptor_ridge_v040.py": "3dd1b3f2febd148dc8bd6a235890ae2e205bee870a10dbfaca626e001d330d9e"
+  }
+}

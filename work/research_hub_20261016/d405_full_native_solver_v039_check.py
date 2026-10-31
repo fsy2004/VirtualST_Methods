@@ -106,6 +106,16 @@ for g in range(len(panel)):
 ck('batched_A_vs_exhaustive_box_active_set_oracle',native.A,torch.stack(expected),2e-5)
 ck('A_penalty_exact_panel_dimension_normalization',ridge,.07/19,0.)
 ck('observed_allzero_gene_not_dropped_or_fabricated',native.A[0],torch.zeros(3),2e-5)
+for label,event,count,scope in (
+    ('A',evA,len(panel),'fixed_H_conditional_quadratic_excess'),
+    ('B',event,len(model.B),'local_first_order_only_NO_global_excess_bound')):
+    certificate=event['native_certificate']
+    checks.append(dict(name=label+'_integrated_certificate_covers_actual_retained_head',
+        passed=certificate['outputs']==count and certificate['applies_to_retained_state']==event['accepted']
+            and certificate['scope']==scope and certificate['numerator_sum']>=0
+            and certificate['reference_energy_sum']>0))
+    ck(label+'_certificate_block_sums_match_solver_summary',certificate['numerator_sum'],
+        sum(b['native_certificate']['numerator_sum'] for b in event['blocks']))
 for n in names:
     if hashlib.sha256((ROOT/n).read_bytes()).hexdigest()!=pins[n]:raise RuntimeError('source changed during solver check')
 result=dict(scope='invented solver conduct; no full-H/RNA scientific fit or real gain',source_pins=pins,

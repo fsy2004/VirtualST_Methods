@@ -1,0 +1,25 @@
+{
+  "schema": "d405.native_certificate_constructed_checks.v040",
+  "status": "PASS",
+  "checks": [
+    "independent_active_set_exact_constrained_excess_upper_bound",
+    "boundary_nonzero_gradient_exact_stationarity",
+    "guaranteed_positive_ridge_box_minorant_removes_large_U_conservatism",
+    "original_masks_unequal_source_weights_and_ridge_units",
+    "all_zero_counts_nonzero_incumbent_is_not_converged",
+    "rank_deficient_and_identically_flat_without_positive_ridge",
+    "objective_scaling_and_257_output_replication_no_1_over_G_false_convergence",
+    "large_count_cancellation_guard_and_loss_independent_scale",
+    "nonlinear_feasible_descent_zero_loss_scale_replication_and_stationary_maximum_scope",
+    "indefinite_asymmetric_nonfinite_infeasible_zero_scale_invalid_inputs_rejected"
+  ],
+  "count": 10,
+  "real_data": false,
+  "real_fits": false,
+  "held_scores": false,
+  "scientific_status": "Both full goals ACTIVE_UNPROVEN; numerical enabler only",
+  "hashes": {
+    "d405_native_certificates_v040_check.py": "bda4fb61a91e4c157eda6aa482a4920601e35a2881091c8b3db0d4e54fdfec03",
+    "d405_native_certificates_v040.py": "a5bf44d4492332030662c0493dd8115e1918a86cea9b7bde9659fd70a54e3f13"
+  }
+}

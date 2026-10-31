@@ -9,6 +9,7 @@ import hashlib
 import json
 import math
 import torch
+from work.research_hub_20261016.d405_native_certificates_v040 import quadratic_box_certificate, local_box_certificate
 from work.research_hub_20261016.d405_joint_teacher_fit import FitSpec, fixed_probe_bank
 from work.research_hub_20261016.d405_overlap_fit_v039 import OverlapFitSpec
 
@@ -137,6 +138,22 @@ def _source_weights(fields):
     sources=sorted({t.source_id for t in fields})
     entries={s:sum(int(t.observed.sum()) for t in fields if t.source_id==s) for s in sources}
     return {s:1./(len(sources)*entries[s]) for s in sources}
+
+
+def _certificate_numbers(summary):
+    """Keep compact diagnostics in original objective units, never state arrays."""
+    return {k:v.item() if isinstance(v,torch.Tensor) else v for k,v in summary.items()}
+
+
+def _certificate_total(blocks, retained, scope):
+    summaries=[b['native_certificate'] for b in blocks]
+    return dict(scope=scope,applies_to_retained_state=retained,
+        outputs=sum(s['outputs'] for s in summaries),
+        numerator_sum=sum(s['numerator_sum'] for s in summaries),
+        reference_energy_sum=sum(s['reference_energy_sum'] for s in summaries),
+        maximum_output_normalized=max((s['maximum_output_normalized'] for s in summaries),default=0.),
+        normalized_sum=sum(s['numerator_sum'] for s in summaries)/max(sum(s['reference_energy_sum'] for s in summaries),1e-300),
+        interpretation='conditional fixed-H bound for A; local first-order evidence only for nonlinear B; no whole-model convergence or scientific efficacy')
 
 
 @torch.no_grad()
@@ -278,16 +295,23 @@ def native_B_batched(model,fields,spec,objective):
         alpha=1/(retained_matrix.abs().sum(2).amax(1)+damping0).clamp_min(1e-300)
         projected=torch.maximum(-bounds,torch.minimum(bounds,chosen-alpha[:,None]*retained_gradient))
         kkt=((chosen-projected)/alpha[:,None]).abs().amax(1)
+        unit=torch.zeros(len(chosen),dtype=torch.float64)
+        for field in fields:
+            unit+=weights[field.source_id]*field.observed[:,list(model.B[begin:stop])].sum(0)
+        certificate=local_box_certificate(chosen,retained_gradient,-bounds,bounds,
+            step=alpha,reference_energy=chosen_loss,objective_unit=unit,observed_entries=observed)
         blocks.append(dict(begin=begin,stop=stop,dimension=theta.shape[1],observed_entries=observed.tolist(),
             accepted=accepted.tolist(),original_Fg_before=loss.tolist(),original_Fg_after=chosen_loss.tolist(),
             retained_projected_KKT=kkt.tolist(),approximate_stationarity=(kkt<=spec.native_kkt_tolerance).tolist(),
-            bound_hits=(chosen.abs()>=bounds[None]-1e-12).sum(1).tolist(),retries=retries))
+            bound_hits=(chosen.abs()>=bounds[None]-1e-12).sum(1).tolist(),retries=retries,
+            native_certificate=_certificate_numbers(certificate['summary'])))
     after=float(objective())
     guard=getattr(spec,'native_guard_tolerance',1e-9)*(1+abs(before))
     accepted_global=math.isfinite(after) and after<=before and abs(after-expected)<=guard
     if not accepted_global:
         for name,value in old.items():getattr(model,name).copy_(value)
     return dict(kind='batched_B_GN_original_gene_objectives',accepted=accepted_global,before=before,
+        native_certificate=_certificate_total(blocks,accepted_global,'local_first_order_only_NO_global_excess_bound'),
         after=after if accepted_global else before,proposed_after=after if math.isfinite(after) else None,
         predicted_separable_after=expected,full_guard_tolerance=guard,blocks=blocks,genes=len(model.B),
         effective_penalty_by_allowed_direction=penalty.tolist(),
@@ -340,15 +364,20 @@ def update_A_batched(model,fields,spec,objective):
         gradient=2*(torch.einsum('gkl,gl->gk',H,a)-rhs)
         projected=(a-alpha[:,None]*gradient).clamp(0.,model.config.A_upper)
         kkt=((a-projected)/alpha[:,None]).abs().amax(1)
+        certificate=quadratic_box_certificate(a,H,rhs,constant,0.,model.config.A_upper,
+            reference_amplitude=1.,observed_entries=observed,
+            ridge_lower_bound=torch.full((G,),lam,dtype=torch.float64))
         model.A[begin:stop].copy_(a);expected+=float((loss-initial).sum())
         blocks.append(dict(begin=begin,stop=stop,valid=valid.tolist(),observed_entries=observed.tolist(),
             original_Fg_before=initial.tolist(),original_Fg_after=loss.tolist(),iterations=iterations.tolist(),
             projected_KKT=kkt.tolist(),approximate_stationarity=(kkt<=spec.nnls_kkt_tolerance).tolist(),
-            bound_hits=((a<=1e-12)|(a>=model.config.A_upper-1e-12)).sum(1).tolist()))
+            bound_hits=((a<=1e-12)|(a>=model.config.A_upper-1e-12)).sum(1).tolist(),
+            native_certificate=_certificate_numbers(certificate['summary'])))
     after=float(objective());guard=getattr(spec,'native_guard_tolerance',1e-9)*(1+abs(before))
     accepted=math.isfinite(after) and after<=before and abs(after-expected)<=guard
     if not accepted:model.A.copy_(old)
     return dict(kind='batched_masked_native_A_projected_NNLS',accepted=accepted,before=before,
+        native_certificate=_certificate_total(blocks,accepted,'fixed_H_conditional_quadratic_excess'),
         after=after if accepted else before,proposed_after=after if math.isfinite(after) else None,
         predicted_separable_after=expected,effective_A_penalty=lam,full_guard_tolerance=guard,blocks=blocks,
         work=dict(gene_block=block,row_block=rows,full_composite_evaluations=2,

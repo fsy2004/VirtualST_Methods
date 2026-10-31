@@ -1,0 +1,327 @@
+{
+  "schema": "d405.staged_native_constructed_check.v040",
+  "status": "PASS_CONSTRUCTED_COMPLETE_OPERATION_ONLY",
+  "checks": [
+    "teacher conditional objective nonincreasing",
+    "accepted full197 H teacher update",
+    "tail_trainable True ORIGINAL14 actual accepted nonzero tail delta",
+    "unknown emissions positive simplex",
+    "shared original front remains unmodified",
+    "teacher shared-initial-front mismatch rejected before native fit",
+    "all native output genes solved through blocks",
+    "native bounded quadratic actual monotonic acceptance",
+    "native final conditional solver certificate",
+    "nonnegative deployment cannot raise constructed raw-count risk",
+    "no training targets/private emissions in prediction state",
+    "global approximate residual orthogonality eps A",
+    "projection equals unprojected generic with transformed coefficients",
+    "projection equals unprojected generic with transformed coefficients",
+    "directional penalty equals exact transformed generic penalty",
+    "implemented generic penalty matrix equals complete native penalty",
+    "per-output penalties preserve full-panel scale",
+    "clean removal has identical parameter dimensions",
+    "clean removal teacher front retains initial tail",
+    "weights-only saved reload unseen full197 H prediction exact",
+    "query full-domain identity slicing after complete context",
+    "deployed predictions nonnegative finite",
+    "strict deployment rejects training-array field",
+    "no source/private/RNA argument at H-only query",
+    "native source-entry mask weights exact risk"
+  ],
+  "source_pins": {
+    "d405_staged_native_v040.py": "c88f56ed2334612e0f7a6b63aa2fc2e8e1307693fbd7c2a5d136448eecfb917c",
+    "d405_staged_native_v040_check.py": "58acb3090e987dac2d702cdb031cd16155304e7bdecf00bb7c16dee0f13bd440",
+    "d405_full_h_v039.py": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
+    "d405_full_h_fit_v039.py": "0a173fbccd5ade1e4d244bd16b39779106175c4a94d8b9d5185047b606671590",
+    "d405_full_h_original14_v039.py": "6162697b30425ddad6a76dfb1095b6a7f7534cba915cde1bb0fdfc95e712cd63",
+    "d405_native_certificates_v040.py": "a5bf44d4492332030662c0493dd8115e1918a86cea9b7bde9659fd70a54e3f13"
+  },
+  "scope": "CPU bounded constructed full197 roles/counts plus verified ORIGINAL14; no real prefix/count/held data or real fitting/card release",
+  "scientific_goals": "BOTH ACTIVE_UNPROVEN",
+  "original14": {
+    "selected_members": 14,
+    "initial_tail_identity": "49d56553767d448045ff70a678b7e1ef99856da07c1300e22824325a8dd663e0"
+  },
+  "teacher": {
+    "initial": 6.025790977033214,
+    "final": 3.9759197779242603,
+    "events": [
+      {
+        "iteration": 0,
+        "before": 6.025790977033214,
+        "after": 3.9759197779242603,
+        "accepted": true,
+        "h_steps": [
+          {
+            "accepted": true,
+            "before": 0.7326449507779552,
+            "after": 0.6996028279237098,
+            "gradient_norm": 1133.464561002369,
+            "trials": [
+              {
+                "step": 0.1,
+                "objective": 0.6996028279237098
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "initialization": "fixed pooled molecule composition + nonsymmetric count-independent logit perturbation; one start, no spectral/panel retries",
+    "objective": "source-equal complete-A allocation NLL, multinomial constant omitted, -eta sum log pi + declared frontend ridge",
+    "spectral_recovery_claim": false,
+    "tail_trainable": true,
+    "final_front_projected_mapping_max": 13.822559356689453,
+    "mapping_step": 0.1,
+    "final_front_bound_occupancy": {
+      "tail": {
+        "bound_hits": 241442,
+        "denominator": 7089408
+      },
+      "projection_context": {
+        "bound_hits": 0,
+        "denominator": 1913746
+      }
+    },
+    "certificate_scope": "local raw frontend projected mapping only, emissions held fixed; finite EM budget not joint convergence",
+    "ridge_recipe": "lambdaH*(mean squared delta-to-originaltail + mean squared projection/context parameters)"
+  },
+  "teacher_tail_delta_L2": 73.5921371148645,
+  "candidate_native": {
+    "blocks": [
+      {
+        "begin": 0,
+        "stop": 2,
+        "initial": 22.854166666666664,
+        "final": 6.149444213172361,
+        "direct_solves": 2,
+        "max_iterations": 0,
+        "max_projected_KKT": 0.0,
+        "failing_genes": 0,
+        "bound_hits": 0,
+        "bound_denominator": 6,
+        "certificate": {
+          "outputs": 2,
+          "numerator_sum": 4.447749094325858e-07,
+          "reference_energy_sum": 23.50947342036507,
+          "normalized_sum": 1.89189651966981e-08,
+          "maximum_output_normalized": 2.1550648956586603e-08,
+          "zero_reference_outputs": 0.0,
+          "observed_entries_sum": 9.0,
+          "observed_outputs": 2.0
+        }
+      },
+      {
+        "begin": 2,
+        "stop": 3,
+        "initial": 14.208333333333332,
+        "final": 4.338575774070753,
+        "direct_solves": 1,
+        "max_iterations": 0,
+        "max_projected_KKT": 0.0,
+        "failing_genes": 0,
+        "bound_hits": 0,
+        "bound_denominator": 3,
+        "certificate": {
+          "outputs": 1,
+          "numerator_sum": 2.4257410645859894e-07,
+          "reference_energy_sum": 14.567439449521226,
+          "normalized_sum": 1.6651801251631177e-08,
+          "maximum_output_normalized": 1.6651801251631177e-08,
+          "zero_reference_outputs": 0.0,
+          "observed_entries_sum": 5.0,
+          "observed_outputs": 1.0
+        }
+      }
+    ],
+    "native_preclip_risk": 9.44966215648233,
+    "native_deployed_risk": 9.44966215648233,
+    "penalty": 1.0383578307607926,
+    "objective": 10.488019987243122,
+    "effective_teacher_penalty": 0.0003333333333333333,
+    "effective_residual_penalty": 0.0033333333333333335,
+    "native_penalty_normalization": "per_output",
+    "intercept": "unpenalized but bounded by coefficient_bound, not unconstrained ordinary ridge when box active",
+    "fitting_scope": "STAGED_FIXED_NATIVE_X; clean native route frozen; teacher stage separate; clean frozen removal is not strongest native-trained two-route generic",
+    "parameter_dimensions": {
+      "teacher_K": 2,
+      "native_X": 1,
+      "fullridge_coefficients": 9,
+      "projection": 1,
+      "two_fullfronts": true
+    }
+  },
+  "clean_removal_native": {
+    "blocks": [
+      {
+        "begin": 0,
+        "stop": 2,
+        "initial": 22.854166666666664,
+        "final": 6.829469028987748,
+        "direct_solves": 2,
+        "max_iterations": 0,
+        "max_projected_KKT": 0.0,
+        "failing_genes": 0,
+        "bound_hits": 0,
+        "bound_denominator": 6,
+        "certificate": {
+          "outputs": 2,
+          "numerator_sum": 4.451950629462087e-07,
+          "reference_energy_sum": 23.51089623786637,
+          "normalized_sum": 1.893569085763659e-08,
+          "maximum_output_normalized": 2.156792860492685e-08,
+          "zero_reference_outputs": 0.0,
+          "observed_entries_sum": 9.0,
+          "observed_outputs": 2.0
+        }
+      },
+      {
+        "begin": 2,
+        "stop": 3,
+        "initial": 14.208333333333332,
+        "final": 4.715123045786527,
+        "direct_solves": 1,
+        "max_iterations": 0,
+        "max_projected_KKT": 0.0,
+        "failing_genes": 0,
+        "bound_hits": 0,
+        "bound_denominator": 3,
+        "certificate": {
+          "outputs": 1,
+          "numerator_sum": 2.427795960316378e-07,
+          "reference_energy_sum": 14.568211112692621,
+          "normalized_sum": 1.6665024562975682e-08,
+          "maximum_output_normalized": 1.6665024562975682e-08,
+          "zero_reference_outputs": 0.0,
+          "observed_entries_sum": 5.0,
+          "observed_outputs": 1.0
+        }
+      }
+    ],
+    "native_preclip_risk": 11.501586615570808,
+    "native_deployed_risk": 11.501586615570808,
+    "penalty": 0.043005459203474594,
+    "objective": 11.544592074774283,
+    "effective_teacher_penalty": 0.0003333333333333333,
+    "effective_residual_penalty": 0.0033333333333333335,
+    "native_penalty_normalization": "per_output",
+    "intercept": "unpenalized but bounded by coefficient_bound, not unconstrained ordinary ridge when box active",
+    "fitting_scope": "STAGED_FIXED_NATIVE_X; clean native route frozen; teacher stage separate; clean frozen removal is not strongest native-trained two-route generic",
+    "parameter_dimensions": {
+      "teacher_K": 2,
+      "native_X": 1,
+      "fullridge_coefficients": 9,
+      "projection": 1,
+      "two_fullfronts": true
+    }
+  },
+  "saved_bytes": 128869690,
+  "elapsed_seconds": 14.014999999999418,
+  "source_bytes_unchanged": true,
+  "prior_attempts": [
+    {
+      "status": "FAILED_CONSTRUCTED_SEAM",
+      "source_pins": {
+        "d405_staged_native_v040.py": "6210ed91dea3fc3675b375298c41290dd91a7a7b36a1d685dc276a7bd32dd09c",
+        "d405_staged_native_v040_check.py": "6242c94e5b392ce35f69b9d221c3ab02ec245396cd0cca439cbc24c88bdd14a4"
+      },
+      "error": "AttributeError(\"'Sequential' object has no attribute 'bias'\")",
+      "checks": []
+    },
+    {
+      "status": "PASS_CONSTRUCTED_COMPLETE_OPERATION_ONLY",
+      "source_pins": {
+        "d405_staged_native_v040.py": "6c6dacaa313ce917669e233c8f61d22952c2aa4fcb7e086fe8225e46c323e5e8",
+        "d405_staged_native_v040_check.py": "ba2afbd2d7a76cb37e8e0523d022f63490f9889b5eb77767bd13e7db66f995cd"
+      },
+      "checks": [
+        "teacher conditional objective nonincreasing",
+        "accepted full197 H teacher update",
+        "tail_trainable True ORIGINAL14 actual accepted nonzero tail delta",
+        "unknown emissions positive simplex",
+        "shared original front remains unmodified",
+        "all native output genes solved through blocks",
+        "native bounded quadratic actual monotonic acceptance",
+        "native final conditional solver certificate",
+        "nonnegative deployment cannot raise constructed raw-count risk",
+        "no training targets/private emissions in prediction state",
+        "global approximate residual orthogonality eps A",
+        "projection equals unprojected generic with transformed coefficients",
+        "projection equals unprojected generic with transformed coefficients",
+        "directional penalty equals exact transformed generic penalty",
+        "clean removal has identical parameter dimensions",
+        "clean removal teacher front retains initial tail",
+        "weights-only saved reload unseen full197 H prediction exact",
+        "query full-domain identity slicing after complete context",
+        "deployed predictions nonnegative finite",
+        "strict deployment rejects training-array field",
+        "no source/private/RNA argument at H-only query",
+        "native source-entry mask weights exact risk"
+      ]
+    },
+    {
+      "status": "PASS_CONSTRUCTED_COMPLETE_OPERATION_ONLY",
+      "source_pins": {
+        "d405_staged_native_v040.py": "495d3ba7d577a1585979c3e2aa74b2fba7f718f0508ed4afd22ece51409c4de8",
+        "d405_staged_native_v040_check.py": "ba2afbd2d7a76cb37e8e0523d022f63490f9889b5eb77767bd13e7db66f995cd"
+      },
+      "checks": [
+        "teacher conditional objective nonincreasing",
+        "accepted full197 H teacher update",
+        "tail_trainable True ORIGINAL14 actual accepted nonzero tail delta",
+        "unknown emissions positive simplex",
+        "shared original front remains unmodified",
+        "all native output genes solved through blocks",
+        "native bounded quadratic actual monotonic acceptance",
+        "native final conditional solver certificate",
+        "nonnegative deployment cannot raise constructed raw-count risk",
+        "no training targets/private emissions in prediction state",
+        "global approximate residual orthogonality eps A",
+        "projection equals unprojected generic with transformed coefficients",
+        "projection equals unprojected generic with transformed coefficients",
+        "directional penalty equals exact transformed generic penalty",
+        "clean removal has identical parameter dimensions",
+        "clean removal teacher front retains initial tail",
+        "weights-only saved reload unseen full197 H prediction exact",
+        "query full-domain identity slicing after complete context",
+        "deployed predictions nonnegative finite",
+        "strict deployment rejects training-array field",
+        "no source/private/RNA argument at H-only query",
+        "native source-entry mask weights exact risk"
+      ]
+    },
+    {
+      "status": "PASS_CONSTRUCTED_COMPLETE_OPERATION_ONLY",
+      "source_pins": {
+        "d405_staged_native_v040.py": "8918e838a7245f1016c9ef924d762cbb7fe1d47d6cc0c62f09d50a80040496a9",
+        "d405_staged_native_v040_check.py": "a2478b62464b0ae54f6820192b355a6273a2968c5201dac5c9aa5d9b6d51a7cf"
+      },
+      "checks": [
+        "teacher conditional objective nonincreasing",
+        "accepted full197 H teacher update",
+        "tail_trainable True ORIGINAL14 actual accepted nonzero tail delta",
+        "unknown emissions positive simplex",
+        "shared original front remains unmodified",
+        "all native output genes solved through blocks",
+        "native bounded quadratic actual monotonic acceptance",
+        "native final conditional solver certificate",
+        "nonnegative deployment cannot raise constructed raw-count risk",
+        "no training targets/private emissions in prediction state",
+        "global approximate residual orthogonality eps A",
+        "projection equals unprojected generic with transformed coefficients",
+        "projection equals unprojected generic with transformed coefficients",
+        "directional penalty equals exact transformed generic penalty",
+        "implemented generic penalty matrix equals complete native penalty",
+        "per-output penalties preserve full-panel scale",
+        "clean removal has identical parameter dimensions",
+        "clean removal teacher front retains initial tail",
+        "weights-only saved reload unseen full197 H prediction exact",
+        "query full-domain identity slicing after complete context",
+        "deployed predictions nonnegative finite",
+        "strict deployment rejects training-array field",
+        "no source/private/RNA argument at H-only query",
+        "native source-entry mask weights exact risk"
+      ]
+    }
+  ]
+}

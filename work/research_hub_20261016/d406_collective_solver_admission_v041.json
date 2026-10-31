@@ -1,0 +1,141 @@
+{
+  "owner": "01a19081-3bfd-7892-8b14-23aafb13e512",
+  "epoch": 2,
+  "node": {
+    "id": "COLLECTIVE_CURRENT_SOLVER_INTEGRATION_V041",
+    "semantic": {
+      "estimand": "native_raw_count_MSE",
+      "information": [
+        "CONSTRUCTED_INTERFACE_ONLY"
+      ],
+      "predictive_operation": "SAME_CountContextNative",
+      "learning_operation": "AtomicTeacher_AdaptiveSharedHead_Integrated",
+      "truth_conditions": [
+        "same_teacher",
+        "same_head_accuracy",
+        "H_only_query",
+        "final_source_matched"
+      ]
+    },
+    "unresolved_joint": "New teacher and adaptive head were checked separately; actualC/G consumers must share complete numerical contracts at one finalsource before realfitting.",
+    "owner": {
+      "id": "01a19081-3bfd-7892-8b14-23aafb13e512",
+      "role": "implementation",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "write_scope": [
+        "work/research_hub_20261016/d405_countfield_whole_v040.py",
+        "work/research_hub_20261016/d405_countfield_context_v040.py",
+        "work/research_hub_20261016/d406_count_context_qualification_v041.py",
+        "protocols/d406_count_context_fit_qualification_v041.json",
+        "work/research_hub_20261016/d406_collective_solver_v041_check.py",
+        "work/research_hub_20261016/d406_collective_solver_v041_result.json",
+        "work/research_hub_20261016/d406_collective_solver_v041.md"
+      ]
+    },
+    "required_inputs": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_teacher_solver_implementation_finish_v041.json",
+        "sha256": "3eb3228971c1c2cc1ce29c2760523f23cae7e1adb051cd1a98fd32ad1937e364",
+        "bytes": 1006,
+        "scope": "23_TARGETED_CHECKS_SCOPE",
+        "artifact_id": "ACTUAL_TEACHER_SOURCE_FINISH"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_adaptive_head_finish_v041.json",
+        "sha256": "18a803ce39cb0b2c49cd883e3ecdd0e5f58d1b0d0c9a193e48f58201590ca51f",
+        "bytes": 992,
+        "scope": "22_PURE_OPERATOR_CHECKS_SCOPE",
+        "artifact_id": "ACTUAL_ADAPTIVE_HEAD_FINISH"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_adaptive_native_head_v041.py",
+        "sha256": "d9e6bdd9273ec4dfdace7bf94365273a141c37d1e1ef55b4158580ef515a3770",
+        "bytes": 12691,
+        "scope": "FROZEN_PURE_TENSOR_MODULE",
+        "artifact_id": "CANONICAL_ADAPTIVE_HEAD"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\coordination\\research_hub_20261016\\d406_actions\\collective_solver_integration_v041.json",
+        "sha256": "0114771d1171bd84789674e709d23ff39d3acee0562d525628061e487aa8b5d9",
+        "bytes": 1535,
+        "scope": "ROOT_ACTUAL_PUBLIC_CONSUMER_INTEGRATION",
+        "artifact_id": "ROOT_INTEGRATION_ACTION"
+      }
+    ],
+    "source_pins": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_countfield_whole_v040.py",
+        "sha256": "1ba2ec57b08a37199d119dea43be4e55e0da11f703c6997d3b61968933167205",
+        "bytes": 62281,
+        "scope": "BEFORE_ROOT_HEAD_INTEGRATION_AT_GIT0BAB188",
+        "artifact_id": "COLLECTIVE_C_SOURCE"
+      }
+    ],
+    "assumptions": [
+      "SOURCE_CHECK_NOT_SCIENTIFIC_GAIN"
+    ],
+    "controls": [
+      "UNCONTROLLED_LEGACY",
+      "SAME_SIGNED_TEACHER",
+      "CURRENT_DIRECT_HEAD_CERTIFICATE"
+    ],
+    "premise": {
+      "id": "CollectiveCurrentSolvers",
+      "version_sha": "3de94dc7b434943e5b5204016e688fead088d2162f3f276c937a76749adaa74c"
+    },
+    "output_contract": {
+      "kind": "SOURCE_TEST",
+      "scope": "ACTUAL_PUBLIC_COLLECTIVE_CURRENT_SOLVER_INTERFACE_CONSTRUCTED"
+    },
+    "permitted_information": {
+      "numeric_cases": [],
+      "query_inputs": [
+        "H"
+      ]
+    },
+    "budget": {
+      "seconds": 1800,
+      "bytes": 3221225472,
+      "fit_calls": 0
+    },
+    "action": "REPAIR_SOURCE",
+    "route": "INTEGRATION",
+    "required": true,
+    "status": "OPEN"
+  },
+  "job": {
+    "card_sha": "0114771d1171bd84789674e709d23ff39d3acee0562d525628061e487aa8b5d9",
+    "source_sha": "1ba2ec57b08a37199d119dea43be4e55e0da11f703c6997d3b61968933167205",
+    "input_sha": "9917ed0467f96e0e2a89e555b775f66f0e4436d9d28ae753dd01ab6740c4802a",
+    "config_sha": "3de94dc7b434943e5b5204016e688fead088d2162f3f276c937a76749adaa74c"
+  },
+  "admission": {
+    "kind": "ACTION_ADMITTED",
+    "attempt": {
+      "id": "189d4046cc669e8ed26e1ec32e28b9a0b7309c2e3bf5e0af6fc753002786ac9a",
+      "admission_event_id": "V041.begin.CollectiveSolvers",
+      "node_id": "COLLECTIVE_CURRENT_SOLVER_INTEGRATION_V041",
+      "node_version": "15a4b9346957dd8fc90adc97e989474660d107fa2ce86b35b28054b90648b793",
+      "semantic_key": "0f1fe23e4d934886be7e733732f5df95963bf5641a944c1b5512993205d23e7a",
+      "premise_key": "aa4403b40dc3efd2a8768e434c9bcbaff82b41727b90430adfc10291e8c15bb4",
+      "job": {
+        "card_sha": "0114771d1171bd84789674e709d23ff39d3acee0562d525628061e487aa8b5d9",
+        "source_sha": "1ba2ec57b08a37199d119dea43be4e55e0da11f703c6997d3b61968933167205",
+        "input_sha": "9917ed0467f96e0e2a89e555b775f66f0e4436d9d28ae753dd01ab6740c4802a",
+        "config_sha": "3de94dc7b434943e5b5204016e688fead088d2162f3f276c937a76749adaa74c"
+      },
+      "job_key": "eb943123805699b9757358a62006fb3e2ec5ff2b1c4183f764cc7235dcc37a4d",
+      "ordinal": 1,
+      "status": "RESERVED",
+      "real_fit": false,
+      "parent_versions": {}
+    },
+    "dispatch_allowed": true,
+    "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+  },
+  "source_before_ref": {
+    "sha256": "1ba2ec57b08a37199d119dea43be4e55e0da11f703c6997d3b61968933167205",
+    "scope": "IMMUTABLE_GIT0BAB188_COUNT"
+  }
+}

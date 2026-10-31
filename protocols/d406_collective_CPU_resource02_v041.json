@@ -1,0 +1,34 @@
+{
+  "schema": "d406.current_CPU_resource_authority.v1",
+  "owner": "01a19081-3bfd-7892-8b14-23aafb13e512",
+  "epoch": 2,
+  "status": "ROOT_FROZEN",
+  "mode": "RESOURCE_ONLY_SYNTHETIC_COUNTS",
+  "source_hashes": {
+    "d406_count_context_qualification_v041.py": "bcc4bf6c1b9461678e6dbf7865859946b99be69e8fde4152f3cf0945c9b28fee",
+    "d405_countfield_whole_v040.py": "864b25f6933cf6f85a4ba4b6bef2fdfe0f9ecbcd5b98e0e16e461a7eae5728c2",
+    "d405_countfield_context_v040.py": "ab978f5df9cdf265f618c08080b89ea7707d89a8c68fcfbd0dbe06023ac1ed69",
+    "d406_fit_control_v041.py": "e0704a7d3d87deb76e0485e70775afdf08a6c70013a880bd9ec9d73a232c0c6c",
+    "d406_teacher_H_solver_v041.py": "0ea6ff9b2dbc95756e674bf786b548a1c7b6af911dbdf92fd8066837c4622805",
+    "d406_adaptive_native_head_v041.py": "d9e6bdd9273ec4dfdace7bf94365273a141c37d1e1ef55b4158580ef515a3770"
+  },
+  "wrapper_sha256": "510879d10e2cbce4242e5378fd8f056ff903470bf131fcab57689fd3b4a05630",
+  "prepared_directory": "work/research_hub_20261016/current_count_context_v041/prep03",
+  "prepared_manifest_sha256": "8d27562e9a317ad778ba4f1b8d7e5e16302d5553fdaccb9f9a3608a77e0dcc18",
+  "output_directory": "work/research_hub_20261016/current_count_context_v041/resource02",
+  "hard_seconds": 240,
+  "private_bytes": 3221225472,
+  "live_available_bytes": 2147483648,
+  "torch_threads": 1,
+  "H_supports": 952,
+  "synthetic_count_shape": [
+    952,
+    13538
+  ],
+  "real_RNA_reads": 0,
+  "optimizer_updates": 0,
+  "head_solves": 0,
+  "fit_admission": false,
+  "basis": "Fresh Hproducer at final collective source; same reviewed no-update/noRNA primitive scope, no optimizertrajectory guarantee.",
+  "goals": "BOTH_ACTIVE_UNPROVEN"
+}

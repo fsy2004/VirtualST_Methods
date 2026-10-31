@@ -1,19 +1,12 @@
 # VirtualST research plan
 
-Version21.14 / D406 actual F3 feedback -> same-law finite-learning reconstruction.
-One repo/PLAN/owner V041, requested Sol/high implementation and Astra/low innovation.
-
-CURRENT fit01 is TERMINAL_RESOURCE_STOP (982.312s), neverrestart; teacher20EM/
-80H returned but freshHgap55.101 fails adequacy, Countinitialhead stopped;G/ridge0.
-Sampler growthbug fixed (10000calls0cache/0privategrowth),14contractsPASS; exact
-actualfixedH allgene head now42.062s/PASSconditionalbound only. NEXT code-ready
-weighted outerGEM + monotoneSPG/PQN Hsolver and certificate-based early head exit
-forbothC/G, targeted source validation, then explicit NEW qualified fitting-only
-opportunity with preserved old evidence/all-arm cost. No heldscore/ranking20% yet.
-Broader additive whole alternative remains unselected/unimplemented. Full2goals
-and confirmation/manuscript/repro remainACTIVE_UNPROVEN. See STATE exactsource/data.
-Historical L3 paragraphs below retain provenance; this CURRENT frontier overrides
-their completed/queued status and does not reopen old44/S0.
+Version21.14 / D406 actual F3feedback -> collective finitelearning execution.
+ONE realNEWfit02 RUNNING exec59208/parent42788 after finalcollective sourcefreeze.
+AtomicweightedGEM+compactPQN/sharedadaptivehead16jointchecks, freshHprep03/CPUprice02
+complete. Allsources/cardsfrozen; watchSAMEhandle, neverrestartoldfit01. Full2goals
+remainACTIVE_UNPROVEN. Exactlimits/provenance inSTATE/livehandle/admission.
+Afterterminal auditactualteacher/native/G/ridge adequacy beforeprospectivegrouped
+comparison; no heldC1/EH scores or20%adjudication. HistoricalL3belowprovenance.
 
 ## L0 — Two connected outcomes, still UNPROVEN
 D406 latest direct human extends discovery engineering from prompts to actual

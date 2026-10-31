@@ -1,0 +1,135 @@
+{
+  "owner": "01a19081-3bfd-7892-8b14-23aafb13e512",
+  "epoch": 2,
+  "node": {
+    "id": "COLLECTIVE_CPU_RESOURCE02_V041",
+    "semantic": {
+      "estimand": "native_raw_count_MSE",
+      "information": [
+        "CURRENT_F3_H",
+        "SYNTHETIC_COUNTS_ONLY"
+      ],
+      "predictive_operation": "CollectiveCurrentCountContextCPU64",
+      "learning_operation": "NoUpdatePrimitivePrice",
+      "truth_conditions": [
+        "full952x13538",
+        "currentsource",
+        "noRNA_updates_score"
+      ]
+    },
+    "unresolved_joint": "Obtain current-source resource seal after changed solver dependencies before any new actual fitting.",
+    "owner": {
+      "id": "01a19081-3bfd-7892-8b14-23aafb13e512",
+      "role": "implementation",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "write_scope": [
+        "work/research_hub_20261016/current_count_context_v041/resource02"
+      ]
+    },
+    "required_inputs": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\protocols\\d406_collective_CPU_resource02_v041.json",
+        "sha256": "b1d6cd8d127e766625323c315f1f1edb1860d1d96a3f5375ce241f390d26f53a",
+        "bytes": 1715,
+        "scope": "ROOT240S_SYNTHETIC_NO_RNA",
+        "artifact_id": "COLLECTIVE_CPU_CARD02"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\current_count_context_v041\\prep03\\prepared.json",
+        "sha256": "8d27562e9a317ad778ba4f1b8d7e5e16302d5553fdaccb9f9a3608a77e0dcc18",
+        "bytes": 1379,
+        "scope": "PRIVATE_CURRENT_F3_H_PRODUCER",
+        "artifact_id": "COLLECTIVE_H_MANIFEST"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_collective_H_prep03_finish_v041.json",
+        "sha256": "312e90a2bfa6371e676c42e93844266307f9e9ad48c35fe24e1b8c579ba0f771",
+        "bytes": 1486,
+        "scope": "ACTUAL_COLLECTIVE_SOURCE_INPUT",
+        "artifact_id": "ACTUAL_NEW_H_FINISH"
+      }
+    ],
+    "source_pins": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_count_context_qualification_v041.py",
+        "sha256": "bcc4bf6c1b9461678e6dbf7865859946b99be69e8fde4152f3cf0945c9b28fee",
+        "bytes": 38667,
+        "scope": "FINAL_COLLECTIVE_PRIMITIVES",
+        "artifact_id": "COLLECTIVE_CPU_CURRENT_SOURCE"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_current_resource_worker_v041.py",
+        "sha256": "510879d10e2cbce4242e5378fd8f056ff903470bf131fcab57689fd3b4a05630",
+        "bytes": 3412,
+        "scope": "ROOT_HARD_RESOURCE_WRAPPER",
+        "artifact_id": "REVIEWED_RESOURCE_WRAPPER"
+      }
+    ],
+    "assumptions": [
+      "NOT_OPTIMIZER_TRAJECTORY_BOUND"
+    ],
+    "controls": [
+      "FULL_H_G",
+      "NO_RNA_OR_UPDATES"
+    ],
+    "premise": {
+      "id": "CurrentCollectivePrice02",
+      "version_sha": "845a6f024781b7c763e10bbb51f837ffb49abbea66ead7a1a4b6108efe266d28"
+    },
+    "output_contract": {
+      "kind": "RESOURCE",
+      "scope": "ACTUAL_COLLECTIVE_CPU_FULLSHAPE_PRIMITIVES02"
+    },
+    "permitted_information": {
+      "numeric_cases": [
+        "A1",
+        "B1",
+        "D1"
+      ],
+      "query_inputs": [
+        "H"
+      ]
+    },
+    "budget": {
+      "seconds": 240,
+      "bytes": 3221225472,
+      "fit_calls": 0
+    },
+    "action": "RESOURCE_PROBE",
+    "route": "INTEGRATION",
+    "required": true,
+    "status": "OPEN"
+  },
+  "job": {
+    "card_sha": "b1d6cd8d127e766625323c315f1f1edb1860d1d96a3f5375ce241f390d26f53a",
+    "source_sha": "bcc4bf6c1b9461678e6dbf7865859946b99be69e8fde4152f3cf0945c9b28fee",
+    "input_sha": "a6b07e23d3dfdbc4bba80d2fe44cf9935fb7240c9778b6ef9d404e71e5d3051c",
+    "config_sha": "845a6f024781b7c763e10bbb51f837ffb49abbea66ead7a1a4b6108efe266d28"
+  },
+  "admission": {
+    "kind": "ACTION_ADMITTED",
+    "attempt": {
+      "id": "f2f4556017c5fc2e35c06b09aba030032e7f433dcc047f52e59a845eac9b794c",
+      "admission_event_id": "V041.begin.CollectiveCPU02",
+      "node_id": "COLLECTIVE_CPU_RESOURCE02_V041",
+      "node_version": "5c5e6ad0aa2a4045866b6ecbe4057e3b4ed904a6ecd72023f45a84f63b46378c",
+      "semantic_key": "15b45353cb3ab6f3226ad97b6e85e3ffc0ee2eb546c69d817fd6e4162aba276c",
+      "premise_key": "a7bd3e843dc9757f63ea4fbe5ff3a23ebee2b7ffccbe36f7d6a2f1c51d0efb45",
+      "job": {
+        "card_sha": "b1d6cd8d127e766625323c315f1f1edb1860d1d96a3f5375ce241f390d26f53a",
+        "source_sha": "bcc4bf6c1b9461678e6dbf7865859946b99be69e8fde4152f3cf0945c9b28fee",
+        "input_sha": "a6b07e23d3dfdbc4bba80d2fe44cf9935fb7240c9778b6ef9d404e71e5d3051c",
+        "config_sha": "845a6f024781b7c763e10bbb51f837ffb49abbea66ead7a1a4b6108efe266d28"
+      },
+      "job_key": "69f80c6e57374ccc203ae58df8eea815f9541e170d86aa1fedf0e9f7b7ca95d9",
+      "ordinal": 1,
+      "status": "RESERVED",
+      "real_fit": false,
+      "parent_versions": {}
+    },
+    "dispatch_allowed": true,
+    "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+  },
+  "output": "work/research_hub_20261016/current_count_context_v041/resource02"
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "d406.root_new_fitting_opportunity.v1",
+  "owner": "01a19081-3bfd-7892-8b14-23aafb13e512",
+  "epoch": 2,
+  "status": "ROOT_ADMITTED_ONE_NEW_FITTING_ONLY",
+  "protocol_id": "D406_COLLECTIVE_CURRENT_F3_FITTING_ONLY_V041_02",
+  "source_hashes": {
+    "d406_count_context_qualification_v041.py": "bcc4bf6c1b9461678e6dbf7865859946b99be69e8fde4152f3cf0945c9b28fee",
+    "d405_countfield_whole_v040.py": "864b25f6933cf6f85a4ba4b6bef2fdfe0f9ecbcd5b98e0e16e461a7eae5728c2",
+    "d405_countfield_context_v040.py": "ab978f5df9cdf265f618c08080b89ea7707d89a8c68fcfbd0dbe06023ac1ed69",
+    "d406_fit_control_v041.py": "e0704a7d3d87deb76e0485e70775afdf08a6c70013a880bd9ec9d73a232c0c6c",
+    "d406_teacher_H_solver_v041.py": "0ea6ff9b2dbc95756e674bf786b548a1c7b6af911dbdf92fd8066837c4622805",
+    "d406_adaptive_native_head_v041.py": "d9e6bdd9273ec4dfdace7bf94365273a141c37d1e1ef55b4158580ef515a3770"
+  },
+  "basis": "Preserved failedfit01 actualresource and teacherHgap55; constant-memory sampler, atomicweightedGEM/compactPQN and sameaccuracy adaptivehead now collectively verified. New cold teacher/reset run, neveroldjobresume. CurrentHprep03/currentCPUprice02 exactsource/input completed.",
+  "output": "work/research_hub_20261016/current_count_context_v041/fit02",
+  "cases": [
+    "A1",
+    "B1",
+    "D1"
+  ],
+  "full_input": {
+    "H_supports": 952,
+    "observed_rows": 947,
+    "genes": 13538,
+    "entries": 12820486,
+    "width": 2314
+  },
+  "prepared_directory": "work/research_hub_20261016/current_count_context_v041/prep03",
+  "prepared_manifest_sha256": "8d27562e9a317ad778ba4f1b8d7e5e16302d5553fdaccb9f9a3608a77e0dcc18",
+  "source_work_history": "Previous935.421s teacher/failedCount34.031s andconditionalhead42.062s retained as dated development work; no native/G/ridge scientificcomparison. New teacher is physically fitted once andfullycharged perarm, shareddeduplicated identity.",
+  "startup_gate": 3758096384,
+  "startup_available_before_admission": 3869306880,
+  "startup_rationale": "Current primitive RSS~1GB; guarded3.5GiB startup leaves1.5GiB beyond unchanged2GiB OSreserve, not a trajectory guarantee. Prior5GiB wasproposal; exact newreceipt boundbeforeanynewfitting outcomes.",
+  "hard_seconds": 5400,
+  "private_bytes": 8589934592,
+  "live_available_bytes": 2147483648,
+  "no_control_drop": true,
+  "no_held_queries_or_scores": true,
+  "no_scientific_ranking": true,
+  "no_auto_retry_or_resume": true,
+  "goals": "BOTH_ACTIVE_UNPROVEN"
+}

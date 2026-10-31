@@ -1,0 +1,34 @@
+{
+  "status": "PREPARED_H_ONLY",
+  "source_hashes": {
+    "d406_count_context_qualification_v041.py": "bcc4bf6c1b9461678e6dbf7865859946b99be69e8fde4152f3cf0945c9b28fee",
+    "d405_countfield_whole_v040.py": "864b25f6933cf6f85a4ba4b6bef2fdfe0f9ecbcd5b98e0e16e461a7eae5728c2",
+    "d405_countfield_context_v040.py": "ab978f5df9cdf265f618c08080b89ea7707d89a8c68fcfbd0dbe06023ac1ed69",
+    "d406_fit_control_v041.py": "e0704a7d3d87deb76e0485e70775afdf08a6c70013a880bd9ec9d73a232c0c6c",
+    "d406_teacher_H_solver_v041.py": "0ea6ff9b2dbc95756e674bf786b548a1c7b6af911dbdf92fd8066837c4622805",
+    "d406_adaptive_native_head_v041.py": "d9e6bdd9273ec4dfdace7bf94365273a141c37d1e1ef55b4158580ef515a3770"
+  },
+  "features": {
+    "file": "features.pt",
+    "sha256": "4956f56b427a41f271401e51634d2a1876d108ec70e026d487dec382ca025fae",
+    "bytes": 17662664
+  },
+  "front": {
+    "file": "front.pt",
+    "sha256": "a30a4003c61cbf9e4cdfc0dfcbca8d3a641e7bff713f80bd1323de354c5026cb",
+    "bytes": 28404646
+  },
+  "raw_work": {
+    "raw_batches": 239,
+    "tail_role_rows": 1904,
+    "current_front_forwards": 0,
+    "functional_tail_state_copy_bytes": 85072899,
+    "tail_input_transfer_bytes": 1153824000
+  },
+  "gpu_peak_allocated_bytes": 71345152,
+  "gpu_peak_reserved_bytes": 90177536,
+  "RNA_reads": 0,
+  "descriptor_derivations": 3,
+  "fit_admission": false,
+  "trainer_resume": false
+}

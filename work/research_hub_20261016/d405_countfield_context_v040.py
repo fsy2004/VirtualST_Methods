@@ -148,6 +148,17 @@ def native_objective(net,c,fields,trees,weights,spec,control=None):
 @controlled_fit
 @torch.no_grad()
 def refit_native(net,fields,trees,weights,spec,warm=None,control=None):
+    if control is not None:
+        if spec.native_qp_steps>4096:raise ValueError('controlled head declared cap4096')
+        from work.research_hub_20261016.d406_adaptive_native_head_v041 import refit_native_head
+        features=[C._checked(control,'context.head.field',net,f.h,t,native_only=True,control=control) for f,t in zip(fields,trees)]
+        coefficients,summary=refit_native_head(features,[f.y for f in fields],[f.mask for f in fields],
+            [f.source for f in fields],weights,ridge=spec.native_ridge,upper=spec.native_upper,
+            gene_block=spec.gene_block,warm=warm,max_sweeps=4096,control=control)
+        summary.update(backend='adaptive_native_head_v041',guarded_excess=summary['guarded_excess_upper_bound'],
+            normalized_sum=summary['aggregate_normalized'],worst_output=summary['maximum_output_normalized'],
+            effective_ridge=summary['effective_penalty'])
+        return coefficients,summary
     K=net.K;G=fields[0].y.shape[1];lam=spec.native_ridge/G
     features=[C._checked(control,"context.head.field",net,f.h,t,native_only=True,control=control) for f,t in zip(fields,trees)]
     coefficients=torch.zeros(K,G,dtype=torch.float64) if warm is None else warm.clone();reports=[]

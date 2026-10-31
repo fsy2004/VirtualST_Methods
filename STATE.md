@@ -1,108 +1,113 @@
-# VirtualST current state — V041 / D406 / PLAN21.13
+# VirtualST current state: V041 / D406 / PLAN21.14
 
-Sole owner V04101a19081-3bfd-7892-8b14-23aafb13e512; Desktop/VirtualST_Methods
-main only, no worktree. FINAL_ACK/final8+parked7/same graph epoch2 transfer was
-verified; all predecessors permanentALLSTOP. Sol/high implementation/verification,
-Astra/low deep innovation per live policy, no hidden-runtime identity claim.
+V041 (01a19081-3bfd-7892-8b14-23aafb13e512) is the sole owner of canonical
+records, source, indexes and Git. All predecessors are permanently stopped.
+Repository: C:/Users/fsy/Desktop/VirtualST_Methods, main; no worktree or copy.
+Requested routing is Sol/high for implementation/verification and Astra/low for
+deep innovation. Live policy is knowledge/model_policy.json; it is not runtime
+attestation. Root40/app30 review is complete with declared reading limits; next
+reviews are45/35. Graph revision87 is not a compaction/chat counter.
 
-## Authoritative current status
-NO model/numerical job running. Former exec45901/parent30964 is TERMINAL_EXIT1,
-all owned children gone. fit01/supervisor_terminal.json is authoritative; never
-restart old fit01 from stale RUNNING or the prior live-handle snapshot.
-Actual fit01: fullF3 binding8.234s; shared teacher returned935.421s/20EM/80acceptedH;
-Count initial native head RESOURCE_STOP34.031s when available2144092160<2GiB.
-GNN/ridge never started. No native comparison, held/query score or20% adjudication.
-Teacher actual freshH gap55.101 (unary55.030), emission improvement0, status
-OPTIMIZATION_INCOMPLETE. Returned teacher is not adequate merely because20steps
-completed. Exact diagnostics d406_teacher_actual_adequacy_v041.json; terminal
-record d406_F3_fit01_terminal_v041.json. All accepted teacher states and inputs
-preserved, no trainer resume or retroactive pass.
+## Live operation: follow the SAME fit02, never restart fit01
 
-Concrete sampler bug independently reproduced with NO model/data: each10000
-calls created20002 cached ctypes pointer types and~154MB extra private memory.
-Fixed with stable ctypes structures/independent typed WinDLL wrappers. Afterfix
-bothQ/helper10000calls have0 pointer/private growth;14 relevant controls PASS.
-Record d406_sampler_fix_finish_v041.json. OS2GiB reserve was not weakened.
-Current Qefaca242e11d2ea87a557ced6be903cafafd788d8655a39b93fa65c997c4512a;
-helper e0704a7d3d87deb76e0485e70775afdf08a6c70013a880bd9ec9d73a232c0c6c.
-Count0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a
-and context40eac3b8a8c307d6191f2693e915d9bef55db865ea750e91a4a8d0be9c45b1a4
-scientific source unchanged. Current samplers have14 targeted checks; old
-Count11/context10 and driver26/runtime13 remain source-scoped history.
+A new, prospectively frozen F3 fitting-only qualification is running under
+exec session59208, supervisor PID42788. The last live tool and WMI observations
+confirmed it; a RUNNING file alone is not liveness. Exact source map, card hash,
+output and next check are in d406_collective_fit02_live_v041.json.
+Card: protocols/d406_collective_actual_F3_fit02_v041.json.
+Output: current_count_context_v041/fit02. The parent owns fresh serial workers
+for bind, teacher, Count, unrestricted context and full2314 ridge. Child PIDs
+change between phases. Bind has returned952 H supports,947 measured count rows,
+13538 genes and12820486 observed entries; teacher is now running.
 
-Afterfix ONE separately frozen actual fixedH head check completed42.062s on the
-EXACT original data and accepted teacher theta; all13538 genes/12820486 observed
-entries covered. Conditional head excess bound1.169e-15, aggregate2.413e-16,
-worst5.241e-15 pass original head criteria. Peakcommit1.923GB; no H update, no
-wholemodel adequacy or ranking. All212 blocks still used256 sweeps despite near
-machine precision; certificate-based early exit can save work without lowering
-accuracy. Receipt d406_actual_head_finish_v041.json. Its journal summary had a
-211-block text typo corrected in root receipt;212 from actual sweep list governs.
+All bound source, cards and inputs are FROZEN. All source agents are stopped.
+Poll the SAME session/actual parent until supervisor_terminal.json is final.
+An observation timeout is not termination and never permits another launch.
+The new teacher starts cold at seed405; old teacher initialization is explicitly
+unsupported. Old fit01 is terminal and is not resumed. Neither are old44/S0.
 
-## Complete next scientific/algorithm work
-Astra derived code-ready same-law conditional H solver contract:
-d406_teacher_H_optimizer_contract_v041.md/json, root assessment/finish record.
-Exact accepted posterior plus SAME fixed weights/anchors makes weighted EM bound
-tangent. Closed emission and many surrogate-decreasing H steps may form one atomic
-original-objective commit; inner original objectives need not be monotone.
-Final original guard and rollback BOTH blocks remain essential. Proposed monotone
-SPG/constrainedPQN, compressed D-mixed sufficient statistics, feasible descent,
-bounded work, fresh certificates/diagnostics and explicit new same-law initialization
-from old accepted theta/cT (never trainer resume). Keep raw original bounds and
-accuracy; no relabeling gap55 as adequate. Source surrogate is nonnegative discrete
-cross-entropy plus penalty; root corrected one report phrase suggesting otherwise.
+The shared teacher is fitted once and signed for both native learners. New H
+learning uses compressed exact posterior statistics, compact constrained PQN
+with monotone SPG fallback, and one atomic original-objective outer commit after
+emission/H-surrogate improvement. Both blocks roll back on failure; inner states
+are provisional. Original fresh FW1e-3 and emission1e-4 criteria remain.
+Count/G now share an adaptive conditional head: certificate at0,4,8,...4096,
+with original aggregate1e-4, worst1e-3 and raw-bound1e-3*Rscale requirements.
+No mandatory256-sweep minimum. Default no-control legacy behavior is preserved.
 
-NEXT implement teacher solver/public+controlled integration and adaptive exact
-head certificates for BOTHCount/G, with targeted mathematical/transaction checks.
-Then separately freeze a resource/adequacy-qualified new fitting-only opportunity,
-with all-arm costs and same canonical teacher, BEFORE fair grouped discrimination.
-Old teacher may serve only a source-explicit, data/law/anchor-verified NEW initializer;
-its old producer/failed diagnostics remain. Current artifacts are not a resumed job.
+Caps:5400s global; bind300/teacher1200/Count900/context1800/ridge600; private
+memory8GiB, available OS memory floor2GiB and administrative reserve15s.
+Before outcomes, root froze3.5GiB startup using current-source/current-input
+resource evidence and a recorded estimate, not an optimizer-trajectory guarantee.
+This qualifier produces no held/query predictions, scientific ranking or20%
+adjudication. Returned objects or step counts never prove adequate fitting.
 
-A parallel independent whole-operation reconstruction returned an unselected
-additive nonnegative activity/NB-mixture/native-risk alternative, with explicit
-lowrank/state-expansion equivalences and losing regimes. Source/model unimplemented,
-no new data or result seen, no mainline change. Details d406_whole_observation_*
-records. Fixed mean-one D alone does not force constant native means: current
-independent cN/simplex hull restriction and teacher-likelihood bias are distinct.
-Preserve this broader alternative while resolving actual optimization defects;
-known foundations are eligible, and resource/finite errors do not reject a method.
+## Actual evidence and failures retained
 
-## Scientific mandate and boundaries
-Both full outcomes ACTIVE_UNPROVEN: useful substantial molecular/tissue/native-
-observation H-only method; prospectively fixed patient-grouped raw-countMSE
->=20% versus strongest DISTINCT same-information reference with fairgeneric/removal.
-Original Methods/sustained complete construction, independent confirmation,
-manuscript/repro remain open. No source, math, check, resource, fitting-only result
-or graph execution completes these. NatureMethods is a design standard only.
+fit01 terminated after982.312s. Teacher returned935.421s/20 EM/80 accepted H
+steps, but fresh H gap55.101 (unary55.030) failed adequacy; emission gain was0.
+Count's initial head stopped34.031s when available memory fell below2GiB;
+GNN/ridge never started. Teacher checkpoints, raw inputs and failure are protected.
+Details: d406_F3_fit01_terminal_v041.json and d406_teacher_actual_adequacy_v041.json.
 
-ONE historically adaptive HER2ST cohort, eight source-paper individuals, not eight
-cohorts. F=A1/B1/C1/D1; CURRENT C1/E1/F1/G2/H1 numerics sealed. ActualF3=A1/B1/D1
-952H/947 measuredrows/13538 export-QC-conditioned genes/12820486 observed entries.
-All H preserved, missingNaN/false, observed0=true. Not whole-genome; pretraining,
-global donor linkage/physical capture calibration and export missingness limits
-persist. Current method and latent regimes are not identified biological states.
-Exact primary protocols/d406_countfield_endpoint.json is1-mean_patient(R_C)/
-mean_patient(R_R), original observed-entry raw-countMSE. Full comparison remains
-DRAFT; strongest distinct ranking UNKNOWN. Adequate unrestricted/clean/anchored/
-removal and full-fold opportunity required; no oldpanel or adaptive data made clean.
+A real sampler defect was reproduced without model/data:10000 calls created
+20002 cached ctypes pointer types and about154MB extra private memory. Stable
+per-process types and independent WinDLL signatures fixed both sampler entries:
+10000 calls now add0 types/0 private memory;14 related contracts passed. The
+2GiB OS floor was retained. Exact same-data/fixed-teacher conditional head then
+completed42.062s over all13538 genes/12820486 entries with valid bounds, without
+H updates or a model comparison. All212 blocks used256 sweeps and oversolved
+near machine precision; this motivated certified early exit. Its root receipt
+corrects a211-block journal-summary typo; the actual212-entry sweep list governs.
 
-Hprep01 preserved failed9.719s/2GiB cap. Repaired Hprep02 completed22.812s with
-all952H/full197/original14, source-equal2314; peakprivate2.421GB/RSS1.081GB,
-RNA/updates/scores0. Private prepared manifest SHA21286bfbeb918cbb7b2d874bf49c7eb9
-5b383901543693ecb3873687e1e12940. Current CPU64 primitive price16.218s/8actual
-operations uses SAMEH + synthetic952x13538 counts, no realRNA/updates/headsolve;
-peakcommit2.145GB/RSS1.001GB, not optimizer trajectory bound. These made the
-before-outcome3.5GiB startup opportunity explicit; actual runtime still stopped,
-and no failure is reclassified by changing a threshold. All original4x/old44/S0
-terminal/held records preserved and never restarted.
+Independent H solver23 and adaptive head22 constructed checks are preserved at
+their exact versions. Root's final-source public C/G collective16 checks passed
+in0.750s: same signed teacher, shared head, masks/zeros, clean ancestry, saved-only
+new-H/subset query, teacher-at-query traps and cancellation without partial heads.
+These are implementation checks, not biological validation or real gain.
+Hprep03 completed17.781s with all952 H/full197/original14, no RNA or updates.
+Current CPU resource02 completed15.718s using that SAME H plus synthetic full
+952x13538 counts, no RNA, updates or head solve. It is a primitive price only.
+The exact producer and source hashes are frozen in the fit02 card/receipts.
 
-Root40/app30 integrated review completed at explicit targeted fresh/reused depth,
-next45/35; graph revision is not compaction count. Broad current literature gaps
-remain. LOCAL/serverOFFLINE; no install/large download/newencoder/prefix/realatom
-extraction/delete/Binempty/publication/contact. Seven parked dirty src/test bytes
-preserved/neverstage. Raw arrays/weights/private snapshots stay local/ignored.
-Latest local commit63edf11; private push was blocked by GitHub443 network errors,
-last live remote3cfdbf6, not claimed synchronized. Ordinary private sync may retry.
-All short detail paths under work/research_hub_20261016/. Same canonical graph
-coordination/research_hub_20261016/scientific_loop, epoch2; never bootstrap.
+Astra's separate complete additive-activity/NB-mixture/native-risk alternative
+remains unselected and unimplemented, with explicit low-rank/state-expansion
+equivalences and losing regimes. Mean-one D alone does not force constant native
+means; finite simplex hull and teacher-likelihood bias are distinct. The same-law
+GEM/PQN derivation, not a direction rejection, drove the current solver repair.
+Original EM paper access failed; the identity was derived explicitly. Root noted
+that this H surrogate is nonnegative discrete cross-entropy plus penalty.
+
+## Full mandate and boundaries
+
+Both goals remain ACTIVE_UNPROVEN: a useful substantial molecular/tissue/native-
+observation H-only method, and prospectively fixed real patient-grouped original
+raw-count MSE gain>=20% against the strongest DISTINCT same-information reference,
+with fair generic/removal controls. Improving known foundations is eligible.
+Independent confirmation, manuscript and reproducibility remain required. No
+framework, proof, test, resource or fitting-only result completes these goals.
+
+ONE historically adaptive HER2ST cohort; eight source-paper individuals, not
+eight cohorts. F=A1/B1/C1/D1; C1/E1/F1/G2/H1 numerics remain sealed. The13538-gene
+panel is conditional on export/QC, not whole-genome or outcome-independent panel
+selection. Missing is NaN/false; measured zero stays observed; all H supports
+remain. Pretraining overlap, global donor linkage, physical capture calibration
+and export missingness limits persist. Latent regimes are not identified cells.
+Primary protocols/d406_countfield_endpoint.json is
+1-mean_patient(R_candidate)/mean_patient(R_reference), with observed-entry raw
+MSE. The comparison remains DRAFT; strongest reference ranking is UNKNOWN.
+Adequate clean/anchored/removal controls and full-fold opportunity precede the
+prospective grouped contrast. Adaptive data never become clean confirmation.
+
+After the SAME run terminates, independently inspect all actual teacher fresh
+residuals, head bounds, GNN local/trust/stall diagnostics, completed work and all
+required arms. Separate optimization/resource/IO incompleteness from scientific
+loss. Repair the concrete joint or freeze the smallest fair real grouped contrast;
+do not automatically restart, retune or claim the endpoint from fitting risk.
+
+LOCAL/server OFFLINE. No install, large download, new encoder/prefix/real-atom
+extraction, deletion/Bin emptying, public release or external contact. Seven parked
+dirty source/test files remain byte-preserved and never staged. Arrays, weights,
+features and private checkpoints stay local/ignored. Prior private push failed
+on GitHub443; remote sync is not claimed. Short detail paths above resolve under
+work/research_hub_20261016/. Use the SAME scientific_loop graph, epoch2.

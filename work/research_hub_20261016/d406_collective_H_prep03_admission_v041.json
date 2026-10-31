@@ -1,0 +1,129 @@
+{
+  "owner": "01a19081-3bfd-7892-8b14-23aafb13e512",
+  "epoch": 2,
+  "node": {
+    "id": "COLLECTIVE_H_ONLY_PREP03_V041",
+    "semantic": {
+      "estimand": "native_raw_count_MSE",
+      "information": [
+        "F3_H_ONLY",
+        "NO_RNA",
+        "ORIGINAL_FULL197"
+      ],
+      "predictive_operation": "FrozenOriginal2314",
+      "learning_operation": "NewCollectiveSourceHOnlyPreparation",
+      "truth_conditions": [
+        "all952supports",
+        "original14",
+        "same_H_normalization"
+      ]
+    },
+    "unresolved_joint": "Produce exact H-only input at collectively sealed current solver version without silently bypassing old execution-source bindings.",
+    "owner": {
+      "id": "01a19081-3bfd-7892-8b14-23aafb13e512",
+      "role": "implementation",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "write_scope": [
+        "work/research_hub_20261016/current_count_context_v041/prep03"
+      ]
+    },
+    "required_inputs": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\protocols\\d406_collective_H_prep03_v041.json",
+        "sha256": "d84623aaf8c4c2d11abdf001731ff74fd1ef4e5c95380a129d3e53d3f7bb6c60",
+        "bytes": 9274,
+        "scope": "ROOT300S_H_ONLY_FROZEN",
+        "artifact_id": "FROZEN_PREP03_CARD"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\coordination\\research_hub_20261016\\d406_actions\\collective_H_prep03_v041.json",
+        "sha256": "cc5a4d23fff314437ec5027c7dae9722689061bce96186170e1801c1492fdd33",
+        "bytes": 1596,
+        "scope": "ONE_EXPLICIT_H_ONLY_PREP",
+        "artifact_id": "ROOT_PREP03_AUTHORITY"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_collective_solver_finish_v041.json",
+        "sha256": "9cefaec3f13f3b0856b176b45468ad4ea58c69f2b1c7f33e4105f1151c5be0e2",
+        "bytes": 1561,
+        "scope": "FINAL_PUBLIC_INTERFACE_CHECKS",
+        "artifact_id": "COLLECTIVE_ACTUAL16"
+      }
+    ],
+    "source_pins": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_count_context_qualification_v041.py",
+        "sha256": "bcc4bf6c1b9461678e6dbf7865859946b99be69e8fde4152f3cf0945c9b28fee",
+        "bytes": 38667,
+        "scope": "FINAL_COLLECTIVE_DRIVER",
+        "artifact_id": "COLLECTIVE_H_PREP_DRIVER"
+      }
+    ],
+    "assumptions": [
+      "PREP_NOT_FIT_ADMISSION"
+    ],
+    "controls": [
+      "ALL_F3_H",
+      "NO_RNA_OR_PARAMETER_UPDATE"
+    ],
+    "premise": {
+      "id": "CollectiveHPrep03",
+      "version_sha": "450b1469c9229c1802569438e5eada00126bc08f3a15a6d6e595ada1cd9a4ff5"
+    },
+    "output_contract": {
+      "kind": "RESOURCE",
+      "scope": "ACTUAL_COLLECTIVE_SOURCE_H_ONLY_PREP03"
+    },
+    "permitted_information": {
+      "numeric_cases": [
+        "A1",
+        "B1",
+        "D1"
+      ],
+      "query_inputs": [
+        "H"
+      ]
+    },
+    "budget": {
+      "seconds": 300,
+      "bytes": 3221225472,
+      "fit_calls": 0
+    },
+    "action": "RESOURCE_PROBE",
+    "route": "INTEGRATION",
+    "required": true,
+    "status": "OPEN"
+  },
+  "job": {
+    "card_sha": "d84623aaf8c4c2d11abdf001731ff74fd1ef4e5c95380a129d3e53d3f7bb6c60",
+    "source_sha": "bcc4bf6c1b9461678e6dbf7865859946b99be69e8fde4152f3cf0945c9b28fee",
+    "input_sha": "a68aeb30e792572280ff8ab8bcc3d35fb0586b3b1912494590cd81098bb196e8",
+    "config_sha": "ca4dd4f0a76ad89119f2744489859a71316fd960755199cb414fc8abb3e1365d"
+  },
+  "admission": {
+    "kind": "ACTION_ADMITTED",
+    "attempt": {
+      "id": "d1de776ee4e817b392a1e9ed76177b03fd95badfd8e03b6e3cd7f9592e99925a",
+      "admission_event_id": "V041.begin.CollectiveHPrep03",
+      "node_id": "COLLECTIVE_H_ONLY_PREP03_V041",
+      "node_version": "a56d0870d4afdd86dbd861892dee80d2e10f1c7721596968673202e31014336a",
+      "semantic_key": "8d6772551cc76f04089039593dd4968f9060b6f4e7f8be6e58a787765d24fa52",
+      "premise_key": "24adac1cf93f8bff02ea4d126186f998ecffa611ae809253678dbffe9b62f7c0",
+      "job": {
+        "card_sha": "d84623aaf8c4c2d11abdf001731ff74fd1ef4e5c95380a129d3e53d3f7bb6c60",
+        "source_sha": "bcc4bf6c1b9461678e6dbf7865859946b99be69e8fde4152f3cf0945c9b28fee",
+        "input_sha": "a68aeb30e792572280ff8ab8bcc3d35fb0586b3b1912494590cd81098bb196e8",
+        "config_sha": "ca4dd4f0a76ad89119f2744489859a71316fd960755199cb414fc8abb3e1365d"
+      },
+      "job_key": "65c5f8224788aca2b7fb3809aef154420429970bb7a092afaaf737918d6b2034",
+      "ordinal": 1,
+      "status": "RESERVED",
+      "real_fit": false,
+      "parent_versions": {}
+    },
+    "dispatch_allowed": true,
+    "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+  },
+  "output": "work/research_hub_20261016/current_count_context_v041/prep03"
+}

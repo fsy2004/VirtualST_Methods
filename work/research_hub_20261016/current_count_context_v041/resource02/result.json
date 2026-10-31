@@ -1,0 +1,130 @@
+{
+  "status": "RESOURCE_PRIMITIVES_ONLY",
+  "events": [
+    {
+      "primitive": "current_Count_geometry",
+      "seconds": 2.813000000009197,
+      "memory": {
+        "private_bytes": 1645813760,
+        "RSS_bytes": 557273088,
+        "peak_RSS_bytes": 581734400,
+        "OS_peak_commit_bytes": 1666826240,
+        "available_bytes": 3278393344
+      }
+    },
+    {
+      "primitive": "current_Count_gamma_prior_synthetic",
+      "seconds": 0.125,
+      "memory": {
+        "private_bytes": 1629003776,
+        "RSS_bytes": 543256576,
+        "peak_RSS_bytes": 581734400,
+        "OS_peak_commit_bytes": 1666826240,
+        "available_bytes": 3283750912
+      }
+    },
+    {
+      "primitive": "current_Count_initial_parameters",
+      "seconds": 0.13999999999941792,
+      "memory": {
+        "private_bytes": 1657909248,
+        "RSS_bytes": 565616640,
+        "peak_RSS_bytes": 581734400,
+        "OS_peak_commit_bytes": 1666826240,
+        "available_bytes": 3262656512
+      }
+    },
+    {
+      "primitive": "current_Count_E_fullG_synthetic",
+      "seconds": 3.2969999999913853,
+      "memory": {
+        "private_bytes": 1759952896,
+        "RSS_bytes": 662114304,
+        "peak_RSS_bytes": 713240576,
+        "OS_peak_commit_bytes": 1819308032,
+        "available_bytes": 3155619840
+      }
+    },
+    {
+      "primitive": "current_Count_frozen_q_H_surrogate_backward",
+      "seconds": 1.25,
+      "memory": {
+        "private_bytes": 1675104256,
+        "RSS_bytes": 595636224,
+        "peak_RSS_bytes": 713240576,
+        "OS_peak_commit_bytes": 1819308032,
+        "available_bytes": 3210993664
+      }
+    },
+    {
+      "primitive": "current_Count_native_fullG_backward_synthetic",
+      "seconds": 2.1570000000065193,
+      "memory": {
+        "private_bytes": 1745776640,
+        "RSS_bytes": 652812288,
+        "peak_RSS_bytes": 785170432,
+        "OS_peak_commit_bytes": 1894236160,
+        "available_bytes": 3157078016
+      }
+    },
+    {
+      "primitive": "current_G_composite_KL_backward_synthetic",
+      "seconds": 0.9529999999940628,
+      "memory": {
+        "private_bytes": 1973923840,
+        "RSS_bytes": 834314240,
+        "peak_RSS_bytes": 846229504,
+        "OS_peak_commit_bytes": 1992282112,
+        "available_bytes": 2987692032
+      }
+    },
+    {
+      "primitive": "current_G_native_fullG_backward_synthetic",
+      "seconds": 1.3280000000086147,
+      "memory": {
+        "private_bytes": 2069770240,
+        "RSS_bytes": 935133184,
+        "peak_RSS_bytes": 956940288,
+        "OS_peak_commit_bytes": 2095263744,
+        "available_bytes": 2893488128
+      }
+    }
+  ],
+  "source_hashes": {
+    "d406_count_context_qualification_v041.py": "bcc4bf6c1b9461678e6dbf7865859946b99be69e8fde4152f3cf0945c9b28fee",
+    "d405_countfield_whole_v040.py": "864b25f6933cf6f85a4ba4b6bef2fdfe0f9ecbcd5b98e0e16e461a7eae5728c2",
+    "d405_countfield_context_v040.py": "ab978f5df9cdf265f618c08080b89ea7707d89a8c68fcfbd0dbe06023ac1ed69",
+    "d406_fit_control_v041.py": "e0704a7d3d87deb76e0485e70775afdf08a6c70013a880bd9ec9d73a232c0c6c",
+    "d406_teacher_H_solver_v041.py": "0ea6ff9b2dbc95756e674bf786b548a1c7b6af911dbdf92fd8066837c4622805",
+    "d406_adaptive_native_head_v041.py": "d9e6bdd9273ec4dfdace7bf94365273a141c37d1e1ef55b4158580ef515a3770"
+  },
+  "prepared_manifest_sha256": "8d27562e9a317ad778ba4f1b8d7e5e16302d5553fdaccb9f9a3608a77e0dcc18",
+  "H_supports": 952,
+  "synthetic_count_shape": [
+    952,
+    13538
+  ],
+  "synthetic_all_true_masks": true,
+  "real_RNA_reads": 0,
+  "optimizer_updates": 0,
+  "head_solves": 0,
+  "stored_models": 0,
+  "scientific_scores": 0,
+  "fit_admission": false,
+  "trajectory_bound": false,
+  "elapsed_seconds": 15.718000000008033,
+  "observed_peaks": {
+    "private_bytes": 2092564480,
+    "RSS_bytes": 952004608,
+    "OS_peak_commit_bytes": 2095263744
+  },
+  "final_memory": {
+    "private_bytes": 2069893120,
+    "RSS_bytes": 934612992,
+    "peak_RSS_bytes": 956940288,
+    "OS_peak_commit_bytes": 2095263744,
+    "available_bytes": 2894782464
+  },
+  "wrapper_sha256": "510879d10e2cbce4242e5378fd8f056ff903470bf131fcab57689fd3b4a05630",
+  "card_sha256": "b1d6cd8d127e766625323c315f1f1edb1860d1d96a3f5375ce241f390d26f53a"
+}

@@ -1,12 +1,16 @@
 # Current VirtualST continuation — V040 / D406 / PLAN21.13
 
-Owner V040 01a18f5c-38a6-7731-953c-439f1de72f06; V039 and ALL predecessors
-PERMANENT ALLSTOP. Sole Desktop/VirtualST_Methods main. Actual V040 automatic
-compaction observed in current runtime: root40; app29 before ONE successor30.
-Both broad integrated reviews40/30 are DUE after atomic transfer, BEFORE any new
-scientific release. Prior reviews35/25 complete; no new review is claimed here.
-Sol/high organization/implementation/verification, Astra/low deep innovation;
-requested settings are not hidden-runtime attestation. One PLAN/owner.
+V041 01a19081-3bfd-7892-8b14-23aafb13e512 becomes sole owner only AFTER actual-ID FINAL_ACK
+and same canonical graph owner epoch2 are BOTH verified. V040 01a18f5c-38a6-7731-953c-439f1de72f06
+retains only the final graph-metadata transaction after ACK dispatch; no science,
+canonical or Git writes then. V040 is PERMANENT ALLSTOP immediately after that
+transaction; V039 and all earlier predecessors stay ALLSTOP. Sole Desktop/
+VirtualST_Methods main. ONE actual V040 automatic compaction -> ONE V041 successor.
+Parent/child independently matched30 critical+7 parked pins; final pins are in
+manifests/continuation_20261031_hub_v040.json. Root40/app30; both broad integrated
+reviews are DUE after atomic transfer, BEFORE new scientific release. Prior35/25
+complete. Sol/high organization/implementation/verification, Astra/low deep
+innovation. Requested settings are not runtime attestation. One PLAN/owner.
 
 ## Full mandate and direct steering
 Both full scientific goals ACTIVE/UNPROVEN: useful substantial molecular/tissue/
@@ -30,7 +34,8 @@ metadata checks PASS. No service/API credential/install/daemon/automation.
 
 ACTUAL canonical graph (never bootstrap another):
 coordination/research_hub_20261016/scientific_loop/events.jsonl; state.json is cache.
-Owner V040 epoch1 pending actual single-child transfer; all scientific goals OPEN.
+Pretransfer owner V040 epoch1; actual FINAL_ACK then one metadata event transfers
+the SAME graph to actual V041 epoch2. Child waits for that event. Goals stay OPEN.
 Root actually reserved, dispatched and finished THREE research actions:
 1 SAME teacher consumer: G138e -> da5ad992; Count2be unchanged. G delegates the
   authoritative bundle producer/validator, owns detached copy. C/G share one
@@ -88,8 +93,8 @@ probe does NOT admit current CPU64 tree/attention fitting workload.
 Staged learner/profile/callbacks/full2314 ridge are retained alternatives;
 staged3arm5400s driver remains DRAFT/unlaunched, not automatic scientific queue.
 Seven parked src/test files byte-preserved/neverstage. Rawarrays/.pt/weights/
-privateC/Omega ignored/local. Last verified owned-private sync1103cc4 before current
-snapshot; verify live Git/remote rather than inheriting this timestamped fact.
+privateC/Omega ignored/local. Owned-private remote27b821a was verified by live gh/fetch/push/ls-remote;
+final ownership metadata is a separate snapshot. Verify live Git at continuation.
 
 ## Exact next work, not a narrowed goal
 After atomic single-child transfer perform DUE full integrated reviews40/30 at

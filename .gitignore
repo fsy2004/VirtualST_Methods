@@ -160,3 +160,6 @@ Thumbs.db
 archive/project_reset_20261024/recovery/oversize_fixtures/whole_files/
 archive/project_reset_20261024/recovery/oversize_fixtures/*.bin
 archive/project_reset_20261024/artifact_blobs/
+
+# Local OS writer lease; journal/state are versioned.
+/coordination/research_hub_20261016/scientific_loop/writer.lock

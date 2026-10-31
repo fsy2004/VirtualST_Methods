@@ -1,6 +1,8 @@
 # VirtualST research plan
 
 Version21.13 / D406 deep discovery loops/graphs applied to whole-count tissue-field innovation. One repository, one active plan and one owner.
+V041 actual ownership starts only after FINAL_ACK + canonical graph epoch2;
+receipt manifests/continuation_20261031_hub_v040.json. Root40/app30 reviews DUE.
 Sol/high organizes/implements/verifies; Astra/low owns deep scientific innovation.
 Actual routing is knowledge/model_policy.json; requested settings are not hidden-runtime evidence.
 

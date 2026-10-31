@@ -1,13 +1,19 @@
-FINAL TRANSFER PREPARED /2026-10-31: V040 01a18f5c-38a6-7731-953c-439f1de72f06 becomes sole
-canonical/source/index/Git owner ON actual-ID FINAL_ACK dispatch. V039 01a18e51-a8ab-7540-9878-c93a01ae34b2
-then PERMANENT ALLSTOP; all earlier predecessors remain ALLSTOP. Exactly one
-successor for actual V039 automatic compaction;32 critical+7 parked pins matched
-independently by parent and child. Root39/app29, next reviews40/30, prior35/25done.
-PLAN21.8/D405 full two goals ACTIVE/UNPROVEN; new fitting-only run02 complete,
-509.266s, no livejob/heldscores/ranking, two-step adequacy UNESTABLISHED.
-Receipt manifests/continuation_20261031_hub_v039.json. Historical owner paragraphs
-below are superseded, not new events. Full nexttask is sustained useful scientific
-learning/control adequacy and prospective grouped real comparison, not paperwork.
+FINAL TRANSFER PREPARED /2026-10-31: actual V040 compaction creates exactly ONE
+V041 01a19081-3bfd-7892-8b14-23aafb13e512, sole Desktop/VirtualST_Methods main.
+Parent V040 01a18f5c-38a6-7731-953c-439f1de72f06; all earlier owners ALLSTOP.
+Independent30 critical+7 parked pins matched. Receipt:
+manifests/continuation_20261031_hub_v040.json. Root40/app30; BOTH integrated reviews
+DUE after transfer BEFORE new scientific release; prior35/25complete.
+The new research graph requires atomic two-phase handoff: dispatch actual-ID
+FINAL_ACK with all scientific/canonical/Git writes stopped; successor waits READONLY.
+Parent may perform ONLY one final graph metadata transfer using its existing epoch1
+lease and actual dispatched ACK receipt. On that event child is owner epoch2 and
+parent permanent ALLSTOP. Child verifies ACK, final pins and epoch2 before writing.
+This final graph-only transaction is the explicit narrow exception to step5's
+ordinary stop-on-ACK rule; it prevents competing writers and fabricated ACK flags.
+No source/fit/tool effect is replayed. Both scientific goals and full mandate remain
+ACTIVE_UNPROVEN. Three D406 actual research actions closed, next actual adequacy
+consumer and fair real discrimination remain OPEN; no model job or held score.
 
 # Continue after an observed actual compaction
 

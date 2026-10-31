@@ -1,18 +1,23 @@
-# Current authority — V040 / D405
+# Current authority — V041 / D406 / PLAN21.13
 
-V040 01a18f5c-38a6-7731-953c-439f1de72f06 is the sole canonical/source/index/Git
-owner after actual-ID FINAL_ACK received. V039 and all predecessors are permanent
-ALLSTOP. Final8 canonical+7 parked pins matched; receipt:
-`manifests/continuation_20261031_hub_v039.json`. Root39/app29, next reviews40/30,
-prior35/25 completed. This update is neither a compaction nor an app creation.
+V041 01a19081-3bfd-7892-8b14-23aafb13e512 takes sole canonical/source/index/Git
+ownership only after actual-ID FINAL_ACK plus same graph owner epoch2 are verified.
+V040 01a18f5c-38a6-7731-953c-439f1de72f06 then permanent ALLSTOP; all earlier
+predecessors stay ALLSTOP. Final transfer metadata defines one exceptional parent
+graph-only transaction after ACK dispatch, with successor still read-only until
+its commit. No competing writer or scientific execution is permitted in between.
+Parent/child independently matched30 critical+7 parked pins; final canonical pins:
+`manifests/continuation_20261031_hub_v040.json`. Actual root40/app30, BOTH broad
+integrated reviews DUE before new science release; prior35/25 complete.
 
-Read current `STATE.md` and the sole `PLAN.md` for the live scientific operation,
-source/check version and next task. Both full outcomes remain ACTIVE/UNPROVEN:
-useful H/tissue/molecular/native-observation H-only algorithm and prospectively
-frozen real grouped raw-count MSE reduction >=20% against strongest distinct
-same-information reference and fair generic/removal controls. Continue substantive
-construction and repairs; source/qualification reports do not complete the goals.
-Historical transfer paragraphs below preserve provenance, not current ownership.
+Read STATE/sole PLAN and live graph for exact scientific operation and next work.
+D406 requires deep actual discovery loop/graph transfer PLUS all prior requirements.
+Three actual graph actions complete at scoped evidence only. Both full useful
+H/tissue/molecular/native H-only method and real grouped raw-count>=20% strongest
+DISTINCT same-information/generic/removal goals ACTIVE/UNPROVEN. Continue full
+innovation/repairs, fair real evidence, independent confirmation and manuscript.
+Source/report/graph tests are not scientific completion. Historical ownership
+paragraphs below are provenance and cannot reactivate an old owner.
 FINAL TRANSFER /2026-10-31: V039 01a18e51-a8ab-7540-9878-c93a01ae34b2 becomes sole canonical/source/
 index/Git owner ON actual-ID FINAL_ACK dispatch. V038 01a18d4e-65ba-7f81-b3ad-e31230d300d2 is then permanent
 ALLSTOP. Both independently matched37 critical+7 parked pins. Root38/app28,
@@ -67,7 +72,7 @@ Read current thread registry before dispatch; independent scopes only. Root inte
 
 Authorized owned-private sync checks actual diff/staging/branch, sensitive patterns, bytes and relevant validation; verify account/private destination/remote result. No force/public/PR/contact/automation beyond scope. Raw data/weights/restricted papers/credentials remain outside Git.
 
-At an observed actual compaction save/verify a compact active checkpoint and create one successor under docs/agents/continuation.md. Current counters and review cadence are in coordination/research_hub_20261016/reanchor_cycle.json. The latest completed transfer receipt is manifests/continuation_20261031_hub_v039.json. Historical flags create no new event.
+At an observed actual compaction save/verify a compact active checkpoint and create one successor under docs/agents/continuation.md. Current counters and review cadence are in coordination/research_hub_20261016/reanchor_cycle.json. The current transfer receipt is manifests/continuation_20261031_hub_v040.json. Historical flags create no new event.
 
 D403 latest human correction: sustain broad-direction and small whole-mechanism construction, independent counterexample/repair and actual integration. The prepared S0 real pilot is HELD and NEVER launched. Production/code checks do not establish scientific maturity; current action is scientific construction, with original two goals unchanged.
 

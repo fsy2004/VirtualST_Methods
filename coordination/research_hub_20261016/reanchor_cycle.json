@@ -1,10 +1,10 @@
 {
   "schema": "virtualst.reanchor_cycle.v2",
-  "observed_event_count": 39,
+  "observed_event_count": 40,
   "last_completed_project_review_count": 35,
   "next_due_after_this_review": 40,
   "conversation_creation_review": {
-    "confirmed_creation_count": 29,
+    "confirmed_creation_count": 30,
     "last_completed_review_creation_count": 25,
     "next_due_creation_count": 30
   },
@@ -18,13 +18,16 @@
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/reanchor_cycle.json",
   "each_actual_compaction_recovery_retained": true,
   "last_event": {
-    "id": "HUB_V039_20261031_OBSERVED_AUTOMATIC_COMPACTION",
-    "parent_thread_id": "01a18e51-a8ab-7540-9878-c93a01ae34b2",
-    "unique_child_thread_id": "01a18f5c-38a6-7731-953c-439f1de72f06",
-    "receipt": "manifests/continuation_20261031_hub_v039.json",
-    "observed_basis": "Actual runtime automatic-compaction summary delivered to V039",
+    "id": "HUB_V040_20261031_OBSERVED_AUTOMATIC_COMPACTION",
+    "parent_thread_id": "01a18f5c-38a6-7731-953c-439f1de72f06",
+    "unique_child_thread_id": "01a19081-3bfd-7892-8b14-23aafb13e512",
+    "receipt": "manifests/continuation_20261031_hub_v040.json",
+    "observed_basis": "Actual runtime automatic-compaction summary delivered to V040",
+    "child_create_calls": 1,
     "read_only_ready_verified": true,
-    "final_ack_prepared": true
+    "final_ack_prepared": true,
+    "final_ack_dispatched": false,
+    "graph_transfer": "PENDING_ACTUAL_ACK"
   },
   "previous_manual_review": {
     "decision": "D369",
@@ -33,10 +36,10 @@
     "compaction_or_creation_event": false
   },
   "due_review": {
-    "root_count": 35,
-    "app_count_after_one_successor": 25,
-    "status": "COMPLETE_RECORDED_BOUNDED_COVERAGE",
-    "current_manual_work": "D396 recovery, original-method study and classified failure audit in progress; not yet claimed full cadence review",
-    "record": "work/research_hub_20261016/d396_project_reorganization/hub036_integrated_review.json"
+    "root_count": 40,
+    "app_count_after_one_successor": 30,
+    "status": "DUE_AFTER_ATOMIC_TRANSFER_BEFORE_NEW_SCIENTIFIC_RELEASE",
+    "prior_complete": "35/25",
+    "scope": "Fresh integrated project/original Methods/source/evidence review with honest reused/fresh coverage; no invented completion."
   }
 }

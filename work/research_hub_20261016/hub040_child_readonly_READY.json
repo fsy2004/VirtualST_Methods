@@ -1,0 +1,375 @@
+{
+  "schema": "virtualst.child_readonly_READY.v1",
+  "status": "READY_READONLY_WAIT_FINAL_ACK_AND_GRAPH_EPOCH2",
+  "child_thread_id": "01a19081-3bfd-7892-8b14-23aafb13e512",
+  "parent_thread_id": "01a18f5c-38a6-7731-953c-439f1de72f06",
+  "verified_at": "2026-10-31T05:52:04.3457163Z",
+  "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "head": "27b821a9746cea5a43b21323b66961d663a7c8f2",
+  "branch": "main",
+  "checkpoint_sha256": "0bcddcc66f644b8324bde4118c82d91aa2d350ab0ccdca69b01e28cc57c05e13",
+  "critical_matches": 30,
+  "critical_total": 30,
+  "parked_matches": 7,
+  "parked_total": 7,
+  "pins": [
+    {
+      "group": "critical_pins",
+      "path": "USER_RESEARCH_PROMPT.md",
+      "expected_sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "current_sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "expected_bytes": 32877,
+      "current_bytes": 32877,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "PLAN.md",
+      "expected_sha256": "bba8146cd2b3030325c0ccb9fb58c333fa80aeeffcc9585d9123bd317bd8a3d2",
+      "current_sha256": "bba8146cd2b3030325c0ccb9fb58c333fa80aeeffcc9585d9123bd317bd8a3d2",
+      "expected_bytes": 27259,
+      "current_bytes": 27259,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "STATE.md",
+      "expected_sha256": "88b98144669376f3b93ac7776064788ef8708c4fe22c7ab9a00e65310f3bf280",
+      "current_sha256": "88b98144669376f3b93ac7776064788ef8708c4fe22c7ab9a00e65310f3bf280",
+      "expected_bytes": 7726,
+      "current_bytes": 7726,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "HANDOFF_N3.md",
+      "expected_sha256": "88b98144669376f3b93ac7776064788ef8708c4fe22c7ab9a00e65310f3bf280",
+      "current_sha256": "88b98144669376f3b93ac7776064788ef8708c4fe22c7ab9a00e65310f3bf280",
+      "expected_bytes": 7726,
+      "current_bytes": 7726,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "AGENTS.md",
+      "expected_sha256": "54b57d3d8926df4441eb39ce2ab3072efe7b1fac1a6655cedb186c99988a512d",
+      "current_sha256": "54b57d3d8926df4441eb39ce2ab3072efe7b1fac1a6655cedb186c99988a512d",
+      "expected_bytes": 8560,
+      "current_bytes": 8560,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "knowledge/model_policy.json",
+      "expected_sha256": "e3bb2e749eee11e7ca11cba3bbe63e52a2787b2d038ba0dc5e54a3a649f570d6",
+      "current_sha256": "e3bb2e749eee11e7ca11cba3bbe63e52a2787b2d038ba0dc5e54a3a649f570d6",
+      "expected_bytes": 1375,
+      "current_bytes": 1375,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "protocols/RESEARCH_PRINCIPLES_20261014.md",
+      "expected_sha256": "e21996c13d06cbfcf8dd98b1c03dfde9fef22d2583dd6c3ed876c679de9fa1e2",
+      "current_sha256": "e21996c13d06cbfcf8dd98b1c03dfde9fef22d2583dd6c3ed876c679de9fa1e2",
+      "expected_bytes": 15493,
+      "current_bytes": 15493,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "knowledge/project.json",
+      "expected_sha256": "4993e611167857e448dd6a008a874830b31f90226c734d1ecd0b2221eb882e1d",
+      "current_sha256": "4993e611167857e448dd6a008a874830b31f90226c734d1ecd0b2221eb882e1d",
+      "expected_bytes": 18926,
+      "current_bytes": 18926,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "expected_sha256": "fa497d04bf8f87414b1d4e555380ad2dcea80b43e9e4d1a6a7948615c99d31e0",
+      "current_sha256": "fa497d04bf8f87414b1d4e555380ad2dcea80b43e9e4d1a6a7948615c99d31e0",
+      "expected_bytes": 28297,
+      "current_bytes": 28297,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "coordination/research_hub_20261016/reanchor_cycle.json",
+      "expected_sha256": "01bf3672f1bd3949e90016ad18d2f55396b930ebaf6843ab2396eec9a93937f5",
+      "current_sha256": "01bf3672f1bd3949e90016ad18d2f55396b930ebaf6843ab2396eec9a93937f5",
+      "expected_bytes": 1939,
+      "current_bytes": 1939,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "tools/research_hub_20261016/scientific_loop_graph.py",
+      "expected_sha256": "6fd9102843b3725272d10c8f9ea4e60e27065c5c7c25108a38d01dc0b7928b60",
+      "current_sha256": "6fd9102843b3725272d10c8f9ea4e60e27065c5c7c25108a38d01dc0b7928b60",
+      "expected_bytes": 56881,
+      "current_bytes": 56881,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "tools/research_hub_20261016/scientific_loop_graph.md",
+      "expected_sha256": "0cd1de1b0e703372de8fe0f10f35f393178d177ac6c63d2029a1aa612694ec57",
+      "current_sha256": "0cd1de1b0e703372de8fe0f10f35f393178d177ac6c63d2029a1aa612694ec57",
+      "expected_bytes": 15181,
+      "current_bytes": 15181,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "coordination/research_hub_20261016/scientific_loop/events.jsonl",
+      "expected_sha256": "b3b30ab8247e7e3cc0abfa3d075bd5ad85efc630688d08ef7e9f3f706674ae15",
+      "current_sha256": "b3b30ab8247e7e3cc0abfa3d075bd5ad85efc630688d08ef7e9f3f706674ae15",
+      "expected_bytes": 53902,
+      "current_bytes": 53902,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "coordination/research_hub_20261016/scientific_loop/state.json",
+      "expected_sha256": "168153832c2aeb257935e6da7a783d7f52e2e1a4e18023d3d889bb7ed353ccbf",
+      "current_sha256": "168153832c2aeb257935e6da7a783d7f52e2e1a4e18023d3d889bb7ed353ccbf",
+      "expected_bytes": 50572,
+      "current_bytes": 50572,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d405_countfield_whole_v040.py",
+      "expected_sha256": "2be7204f7244aac02b846fd33662f4064059ff98325f232110bd8d878011240a",
+      "current_sha256": "2be7204f7244aac02b846fd33662f4064059ff98325f232110bd8d878011240a",
+      "expected_bytes": 46873,
+      "current_bytes": 46873,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d405_countfield_whole_v040_result.json",
+      "expected_sha256": "c506a9db74d8b70cd9712adab7070a4a40d0d64be8c654deb1fa28699615da42",
+      "current_sha256": "c506a9db74d8b70cd9712adab7070a4a40d0d64be8c654deb1fa28699615da42",
+      "expected_bytes": 11975,
+      "current_bytes": 11975,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d405_countfield_context_v040.py",
+      "expected_sha256": "da5ad992a4e52d05e9551739722ee16840c787a0b11f8a977b7943252f143b08",
+      "current_sha256": "da5ad992a4e52d05e9551739722ee16840c787a0b11f8a977b7943252f143b08",
+      "expected_bytes": 19986,
+      "current_bytes": 19986,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d405_countfield_context_v040_result.json",
+      "expected_sha256": "9f939879e8ad48c82578c3e0c81018ea5a45b0b887b70339d047f3b5c091e790",
+      "current_sha256": "9f939879e8ad48c82578c3e0c81018ea5a45b0b887b70339d047f3b5c091e790",
+      "expected_bytes": 13841,
+      "current_bytes": 13841,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d405_native_certificates_v040.py",
+      "expected_sha256": "a5bf44d4492332030662c0493dd8115e1918a86cea9b7bde9659fd70a54e3f13",
+      "current_sha256": "a5bf44d4492332030662c0493dd8115e1918a86cea9b7bde9659fd70a54e3f13",
+      "expected_bytes": 10750,
+      "current_bytes": 10750,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d405_full_descriptor_ridge_v040.py",
+      "expected_sha256": "3dd1b3f2febd148dc8bd6a235890ae2e205bee870a10dbfaca626e001d330d9e",
+      "current_sha256": "3dd1b3f2febd148dc8bd6a235890ae2e205bee870a10dbfaca626e001d330d9e",
+      "expected_bytes": 12538,
+      "current_bytes": 12538,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d406_countfield_adequacy_v040.md",
+      "expected_sha256": "42686a39744036bd7a83cbd3aa678c0f369adc75174012afd789a401e772e4cc",
+      "current_sha256": "42686a39744036bd7a83cbd3aa678c0f369adc75174012afd789a401e772e4cc",
+      "expected_bytes": 14701,
+      "current_bytes": 14701,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d406_countfield_adequacy_v040.json",
+      "expected_sha256": "a163c2491f6b8632b7d4d5245ff6d35be3df9c3bc2cad46caa3985536e399c7d",
+      "current_sha256": "a163c2491f6b8632b7d4d5245ff6d35be3df9c3bc2cad46caa3985536e399c7d",
+      "expected_bytes": 1452,
+      "current_bytes": 1452,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d406_actual_adequacy_finish_v040.json",
+      "expected_sha256": "17b2317dbb4597131c17fb97eac7c8f01c21e6ea191e2e7eb1daf1f2b9edb682",
+      "current_sha256": "17b2317dbb4597131c17fb97eac7c8f01c21e6ea191e2e7eb1daf1f2b9edb682",
+      "expected_bytes": 1175,
+      "current_bytes": 1175,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d406_actual_loop_application_v040.md",
+      "expected_sha256": "164e7542f62c29b7560b772ca8c0a06c8169b7b542e0dbd4abeffe08061cbd31",
+      "current_sha256": "164e7542f62c29b7560b772ca8c0a06c8169b7b542e0dbd4abeffe08061cbd31",
+      "expected_bytes": 4622,
+      "current_bytes": 4622,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d406_graph_engine_result_v040.json",
+      "expected_sha256": "79b5675fa02fd41c78d69cf4161a64b8bb19c085e811e553a2c6ac0163a93f85",
+      "current_sha256": "79b5675fa02fd41c78d69cf4161a64b8bb19c085e811e553a2c6ac0163a93f85",
+      "expected_bytes": 4247,
+      "current_bytes": 4247,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d406_live_graph_v040.py",
+      "expected_sha256": "07fbd119342f4fb49becc94b04e75a37182d8765e70a25f328ad0afd7927bcf0",
+      "current_sha256": "07fbd119342f4fb49becc94b04e75a37182d8765e70a25f328ad0afd7927bcf0",
+      "expected_bytes": 23827,
+      "current_bytes": 23827,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d406_requirements_graph_v040.md",
+      "expected_sha256": "619118720432b7da451150eb68d4c9b796642d9cbb8194022a6864d6460e6845",
+      "current_sha256": "619118720432b7da451150eb68d4c9b796642d9cbb8194022a6864d6460e6845",
+      "expected_bytes": 10014,
+      "current_bytes": 10014,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "work/research_hub_20261016/d406_discovery_loops_v040.md",
+      "expected_sha256": "b813e923eb47e44a47ea188d6c7d43f00e23bac203c3508fdf5f649d79d6f07d",
+      "current_sha256": "b813e923eb47e44a47ea188d6c7d43f00e23bac203c3508fdf5f649d79d6f07d",
+      "expected_bytes": 22610,
+      "current_bytes": 22610,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "protocols/d406_countfield_endpoint.json",
+      "expected_sha256": "217795cec343860df8c6325d6b4adacee40284731e72726cc37f81ec8520360b",
+      "current_sha256": "217795cec343860df8c6325d6b4adacee40284731e72726cc37f81ec8520360b",
+      "expected_bytes": 1001,
+      "current_bytes": 1001,
+      "match": true
+    },
+    {
+      "group": "critical_pins",
+      "path": "protocols/d406_countfield_fair_comparison_v040.json",
+      "expected_sha256": "1b7f65521ebe1750747cfbd78340c5b35d38ef041f1054bec6abe392efbe2bb2",
+      "current_sha256": "1b7f65521ebe1750747cfbd78340c5b35d38ef041f1054bec6abe392efbe2bb2",
+      "expected_bytes": 4108,
+      "current_bytes": 4108,
+      "match": true
+    },
+    {
+      "group": "parked_dirty_pins",
+      "path": "src/virtualst/native_image_learning/amplitude_calibration.py",
+      "expected_sha256": "2704f68ed1b1b814a624158e15f63dab17f10fbb4b1643cf8f3eea98444a1225",
+      "current_sha256": "2704f68ed1b1b814a624158e15f63dab17f10fbb4b1643cf8f3eea98444a1225",
+      "expected_bytes": 13390,
+      "current_bytes": 13390,
+      "match": true
+    },
+    {
+      "group": "parked_dirty_pins",
+      "path": "src/virtualst/native_image_learning/crossfit_teacher.py",
+      "expected_sha256": "faad20afae58fb4ca6cc65a3bd835ffd4f525aa6920cca144fd3224dd0ad3498",
+      "current_sha256": "faad20afae58fb4ca6cc65a3bd835ffd4f525aa6920cca144fd3224dd0ad3498",
+      "expected_bytes": 23672,
+      "current_bytes": 23672,
+      "match": true
+    },
+    {
+      "group": "parked_dirty_pins",
+      "path": "src/virtualst/native_image_learning/native_amplitude_operation.py",
+      "expected_sha256": "bec3b94c09332508c66072a65419c4e7a2982658387f64abb51046f4850657eb",
+      "current_sha256": "bec3b94c09332508c66072a65419c4e7a2982658387f64abb51046f4850657eb",
+      "expected_bytes": 28191,
+      "current_bytes": 28191,
+      "match": true
+    },
+    {
+      "group": "parked_dirty_pins",
+      "path": "src/virtualst/native_image_learning/native_graph_operation.py",
+      "expected_sha256": "64461cdbc773ec93cfc82970d6278f8b17517ebc6e568df3435d44763280f859",
+      "current_sha256": "64461cdbc773ec93cfc82970d6278f8b17517ebc6e568df3435d44763280f859",
+      "expected_bytes": 13311,
+      "current_bytes": 13311,
+      "match": true
+    },
+    {
+      "group": "parked_dirty_pins",
+      "path": "src/virtualst/native_image_learning/encoder_replay_cache.py",
+      "expected_sha256": "d095c3f7f85dd136e6dc1dc8b870af796fb39686f9afd1bac0849705ba2c9bae",
+      "current_sha256": "d095c3f7f85dd136e6dc1dc8b870af796fb39686f9afd1bac0849705ba2c9bae",
+      "expected_bytes": 10090,
+      "current_bytes": 10090,
+      "match": true
+    },
+    {
+      "group": "parked_dirty_pins",
+      "path": "src/virtualst/native_image_learning/fitting_application.py",
+      "expected_sha256": "45d9d0980f1c257339577bf34bab38de47ffd2b881dacf00ca8685bca24ad0c9",
+      "current_sha256": "45d9d0980f1c257339577bf34bab38de47ffd2b881dacf00ca8685bca24ad0c9",
+      "expected_bytes": 9726,
+      "current_bytes": 9726,
+      "match": true
+    },
+    {
+      "group": "parked_dirty_pins",
+      "path": "tests/native_image_learning/test_teacher_targets.py",
+      "expected_sha256": "95e92e27f2a16716558a8e3eded8824a8c04c528481463b20bd63a0977672571",
+      "current_sha256": "95e92e27f2a16716558a8e3eded8824a8c04c528481463b20bd63a0977672571",
+      "expected_bytes": 15721,
+      "current_bytes": 15721,
+      "match": true
+    }
+  ],
+  "full_read": [
+    "USER_RESEARCH_PROMPT.md",
+    "PLAN.md",
+    "AGENTS.md",
+    "protocols/RESEARCH_PRINCIPLES_20261014.md",
+    "knowledge/model_policy.json",
+    "STATE.md",
+    "HANDOFF_N3.md",
+    "docs/agents/continuation.md",
+    "manifests/continuation_20261031_hub_v040.json"
+  ],
+  "scientific_writes": 0,
+  "canonical_source_index_git_graph_writes": 0,
+  "new_scientific_processes": 0,
+  "new_delegations": 0,
+  "process_observation": "Get-Process python/pythonw returned none; only read-only shell/tool operations used",
+  "only_write": "work/research_hub_20261016/hub040_child_readonly_READY.json",
+  "next_tasks": [
+    "Wait for actual-ID FINAL_ACK; independently verify final canonical pins and same graph child owner epoch2 before any further write",
+    "Complete due root40/app30 integrated project/original Methods/source/evidence review with honest new/reused depth",
+    "Extend existing graph, never bootstrap; implement minimal Count/GNN FitControl deadline/memory/progress/accepted checkpoint plus convex H/native head diagnostics; constructed rollback/cancellation checks",
+    "Root assess fitting-only F3 candidate/same-teacher unrestricted generic/full2314 ridge qualification with actual CPU64 and adequate fair opportunity;5400 seconds remains proposed not admitted",
+    "Continue full useful whole-operation innovation and prospective grouped native raw-count strongest-distinct >=20% comparison, independent confirmation/manuscript/reproduction; both goals ACTIVE_UNPROVEN"
+  ],
+  "limits": "LOCAL/serverOFFLINE; C1/EH numerical seal; no real fit/held score now; seven parked neverstage; old44/S0 neverrestart; no install/download/extraction/delete/public/contact"
+}

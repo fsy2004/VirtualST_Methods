@@ -1,17 +1,17 @@
 {
   "schema": "virtualst.thread_registry.v2",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "V040_SOLE_OWNER_ON_ACTUAL_ID_FINAL_ACK_V039_PERMANENT_ALLSTOP",
+  "coordination_status": "V041_PENDING_FINAL_ACK_AND_GRAPH_EPOCH2_V040_FINAL_GRAPH_ONLY_TRANSACTION",
   "central_hub": {
-    "thread_id": "01a18f5c-38a6-7731-953c-439f1de72f06",
+    "thread_id": "01a19081-3bfd-7892-8b14-23aafb13e512",
     "host": "local",
-    "title": "VirtualST 项目中枢 V040：完整方法学习与真实增量",
-    "canonical_ownership": "SOLE_OWNER_V040_ON_ACTUAL_ID_FINAL_ACK_DISPATCH",
+    "title": "VirtualST 中枢 V041：深度循环与完整方法创新",
+    "canonical_ownership": "SOLE_OWNER_ON_FINAL_ACK_PLUS_GRAPH_EPOCH2",
     "latest_decision": "D406",
-    "status": "ACTIVE_FINAL_ACK_RECEIVED_FINAL8_PLUS7_MATCH",
-    "continuation_receipt": "manifests/continuation_20261031_hub_v039.json",
-    "predecessor_thread_id": "01a18e51-a8ab-7540-9878-c93a01ae34b2",
-    "predecessor_canonical_writes": "PERMANENT_ALLSTOP_AFTER_FINAL_ACK_DISPATCH"
+    "status": "READONLY_READY_VERIFIED_AWAIT_FINAL_BARRIER",
+    "continuation_receipt": "manifests/continuation_20261031_hub_v040.json",
+    "predecessor_thread_id": "01a18f5c-38a6-7731-953c-439f1de72f06",
+    "predecessor_canonical_writes": "STOP_AT_FINAL_ACK_ONLY_ONE_GRAPH_METADATA_EVENT_ALLOWED_THEN_PERMANENT_ALLSTOP"
   },
   "method_worker": {
     "thread_id": "01a14d5b-d9f9-77d1-b009-1565ef7d96b0",
@@ -30,21 +30,19 @@
   "current_scientific_process": null,
   "resource_repair_queue": "CANCELLED_BY_DIRECT_USER_D363_RESET",
   "current_scientific_frontier": {
-    "method_id": "state_dependent_molecular_formation_capture",
-    "status": "FULL_GENERIC_IMPLEMENTATION_CONSTRUCTED_CHECKS_PASS_SCIENTIFICALLY_UNVALIDATED",
-    "spec": "knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md",
-    "manifest": "knowledge/methods/molecular_grounded_virtualst/construction.json",
-    "latest_prior_F_primary": "NEGATIVE",
-    "new_validation": "NONE",
-    "source": "src/virtualst/formation_capture/",
-    "constructed_checks": "work/research_hub_20261016/formation_capture_construction/computational_checks.json"
+    "method_id": "whole_native_countfield_unselected",
+    "status": "COMPLETE_CONSTRUCTION_UNPROVEN_REAL_GAIN",
+    "source": "work/research_hub_20261016/d405_countfield_whole_v040.py",
+    "reference": "work/research_hub_20261016/d405_countfield_context_v040.py",
+    "actual_application": "work/research_hub_20261016/d406_actual_loop_application_v040.md",
+    "next": "DUE review then consume finite adequacy derivation in bounded actual fitting"
   },
   "maintenance_job": null,
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/thread_registry.json",
   "model_policy": "knowledge/model_policy.json",
   "latest_decision": "D406",
   "maintenance_completion": "archive/project_reset_20261024/cleanup_summary.json",
-  "source_agents": "D392_NEW_SOURCES_FROZEN_UNEXECUTED_D394_ORIGINAL_METHOD_AND_PROJECT_LEARNING_ACTIVE",
+  "source_agents": "ALL_V040_SCOPED_ACTORS_COMPLETE_STOPPED_NO_JOB",
   "sidebar": {
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST 方法研究"
@@ -647,6 +645,9 @@
     "real_fit_calls": 0,
     "held_scores": 0,
     "adequacy_status": "VERIFIED_SCOPED_DERIVATION_NOT_MEASURED_ADEQUACY",
-    "live_jobs": 0
+    "live_jobs": 0,
+    "transfer": "PENDING_ACTUAL_FINAL_ACK_AND_SINGLE_OWNER_METADATA_EVENT",
+    "next_owner": "01a19081-3bfd-7892-8b14-23aafb13e512",
+    "next_epoch": 2
   }
 }

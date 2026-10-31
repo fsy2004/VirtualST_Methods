@@ -7,7 +7,7 @@ All predecessors are permanently stopped. Sole repository Desktop/VirtualST_Meth
 main; no worktree or copy. Requested Sol/high implementation/verification and
 Astra/low innovation per live model policy; no hidden-runtime attestation.
 Actual automatic compaction observed in V041: root41/app31 after ONE
-successor creation. Prior40/30 review complete; next45/35. Graph95 is a separate count.
+successor creation. Prior40/30 review complete; next45/35. Graph98 is a separate count.
 All actors stopped; no model/resource job live.
 
 ## Authoritative current status: NO model job running
@@ -45,7 +45,7 @@ with only initial accepted state. Peak commit1.927GB/RSS0.830GB; Count/G/ridge0.
 Thus no conclusion about new-solver convergence or scientific loss is available.
 Details d406_collective_fit02_terminal_v041.json. No held/query scores or ranking.
 
-## Current exact low-memory solver source
+## V041 low-memory source evidence (version-specific history)
 
 A narrow exact fieldwise gradient repair now retains ONE field autograd tape.
 Every field, original weight, precision, topology, constraint and global penalty
@@ -128,13 +128,34 @@ scientific033a6dc952581dffb6f7860d3290252581f082ac PRIVATE remote verified;
 final ownership metadata sync is a separate snapshot. Short detail paths resolve under
 work/research_hub_20261016/. SAME scientific_loop graph/onePLAN/oneowner.
 
-## V042 current resource decision
+## V042 current execution frontier
 
-Actual Windows API available 399073280 bytes at 2026-10-31T10:32:51.193129+00:00, below2GiB OS floor.
-No Hprep/resource/fit launched; apps untouched. Current exact streamed solver
-remains unpriced on real full input. Reviewable server task is
-protocols/d406_server_task_proposal_v042.json; input inventory is metadata-only
-and incomplete for transfer. Suggested32GiB RAM is headroom, not a measured
-minimum. V041-owner guard and Linux telemetry schema need narrow implementation
-before any server execution. Server remains OFFLINE/unapproved; no endpoint used.
-All scientific goals and original failures preserved.
+Offline portability is IMPLEMENTED and VERIFIED_SCOPED in the SAME graph98.
+Actual execution identity comes from ACK/transfer event95/epoch3; oldowner cards
+are rejected. Linux RSS/private commit are never equated: private commit is null,
+with separately labelled conservative VmSize cap under original numeric limits.
+Visible cgroup-v2 ancestor headroom constrains available RAM; unknown/unsupported
+metrics stop execution. Linux actual runtime behavior remains untested.
+
+18 stdlib checks PASS at current exact sources, including actual FitControl AST,
+identity negatives, Linux fixtures, actual card interfaces with compute mocked.
+Default worker byte/identity preflight actually passed with Torch NOT imported.
+No real fit/resource runtime/server computation occurred. Failed earlier fixture
+receipt is preserved. Scientific equations/FP64/panel/arms/primary unchanged.
+
+Selected fresh-H producer transport:1056files/1329006051bytes, actual streamed
+SHA256 for each selected file; original14 exactly14. F3 only; no C1/EH payloads.
+This supersedes the earlier partial1218-file inventory for execution scope.
+Entry:work/research_hub_20261016/hub042_worker_entry.py (check-only by default).
+Manifest:work/research_hub_20261016/hub042_worker_transport_manifest.json.
+Task:protocols/d406_server_task_proposal_v042.json. Explicit server grant remains
+TEMPLATE/false; no server/transfer/install authorized or performed.
+
+Next receive actual host/authorization, inspect existing runtime and namespace,
+root-admit one bounded job in same graph, stage selected files, run explicit
+byte-pinned grant with fresh Hprep300s/resource240s/fitting5400s. Keep OS2GiB,
+fit8GiB cap, fullinputs and all arms. Linux mapped runtime may hit conservative
+VmSize cap; actual resources remain unknown and no budget relaxation is implied.
+Never resume fit01/fit02 or alter old manifests. Both scientific outcomes,
+ongoing full method construction/repair, fair real evidence, confirmation,
+manuscript and reproducibility remain ACTIVE_UNPROVEN.

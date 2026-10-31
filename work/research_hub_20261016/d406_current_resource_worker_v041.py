@@ -25,6 +25,7 @@ def main():
     card = json.loads(card_path.read_text(encoding='utf-8'))
     if card['wrapper_sha256'] != Q.sha(__file__):
         raise ValueError('resource wrapper source drift')
+    Q.validate_identity(ROOT,card)
     Q.checked_sources(card['source_hashes'])
     directory = Q.owned(card['output_directory'])
     if not args.worker:
@@ -45,12 +46,11 @@ def main():
     import torch
     from work.research_hub_20261016.d406_fit_control_v041 import FitControl
     torch.set_num_threads(1)
-    peaks = {'private_bytes': 0, 'RSS_bytes': 0, 'OS_peak_commit_bytes': 0}
+    peaks = {}
 
     def sample():
         value = Q.stdlib_memory()
-        for k in peaks:
-            peaks[k] = max(peaks[k], value[k])
+        Q.update_peaks(peaks,value)
         return value
 
     ctl = FitControl(deadline=args.deadline, memory_limit_bytes=3*Q.GIB,

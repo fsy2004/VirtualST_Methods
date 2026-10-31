@@ -8,7 +8,9 @@ User chooses LOW_MEMORY_LOCAL_FIRST; server only if local remains infeasible.
 Exact streamed resource selector passes4 tiny synthetic contracts. Latest task
 WindowsAPI latest399073280bytes, below2GiB OS floor; no actualjob launched.
 V042 takeover verified graph epoch3/rev95; concrete server proposal and remaining
-portability/source closure are in protocols/d406_server_task_proposal_v042.json.
+offline portability/selected source-input closure are now IMPLEMENTED with18
+stdlib checks and actual perfile hashes; graph98 records scoped completion.
+Exact server task is protocols/d406_server_task_proposal_v042.json.
 Server remains OFFLINE; no connection/compute/transfer authorized.
 Preserve apps; after actual V041 compaction exactly one verified V042 continues
 the same full task with separately frozen NEW cards; oldjobs never resume.

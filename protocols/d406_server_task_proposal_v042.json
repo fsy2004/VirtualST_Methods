@@ -1,42 +1,47 @@
 {
   "schema": "virtualst.server_task_proposal.v042",
   "id": "D406_F3_CURRENT_STREAMED_SERVER_QUALIFICATION_V042",
-  "status": "PREPARED_REVIEWABLE_NOT_EXECUTABLE_NOT_AUTHORIZED",
+  "status": "OFFLINE_IMPLEMENTED_BYTE_VERIFIED_SERVER_AUTH_PENDING",
   "owner": "01a1917d-0459-71d1-9e6c-2128341ea36b",
   "epoch": 3,
   "source_snapshot": [
     {
       "path": "work/research_hub_20261016/d406_count_context_qualification_v041.py",
-      "bytes": 38711,
-      "sha256": "fe97e230f147a8cba44513953f28941360323df01f1cb08e83be7237439a9875"
+      "sha256": "ee7a1a563eee4ddea36e701abaa9678695cab3b0ee7d303e9cd3c5d492e26bc8",
+      "bytes": 38957
+    },
+    {
+      "path": "work/research_hub_20261016/d406_worker_contract_v042.py",
+      "sha256": "8ebed132019a0b36d1df8489b7e1263e7ceb325f4b87543a1908b2dc4faa0bb8",
+      "bytes": 7010
     },
     {
       "path": "work/research_hub_20261016/d405_countfield_whole_v040.py",
-      "bytes": 62992,
-      "sha256": "864b25f6933cf6f85a4ba4b6bef2fdfe0f9ecbcd5b98e0e16e461a7eae5728c2"
+      "sha256": "864b25f6933cf6f85a4ba4b6bef2fdfe0f9ecbcd5b98e0e16e461a7eae5728c2",
+      "bytes": 62992
     },
     {
       "path": "work/research_hub_20261016/d405_countfield_context_v040.py",
-      "bytes": 37180,
-      "sha256": "ab978f5df9cdf265f618c08080b89ea7707d89a8c68fcfbd0dbe06023ac1ed69"
+      "sha256": "ab978f5df9cdf265f618c08080b89ea7707d89a8c68fcfbd0dbe06023ac1ed69",
+      "bytes": 37180
     },
     {
       "path": "work/research_hub_20261016/d406_fit_control_v041.py",
-      "bytes": 9055,
-      "sha256": "e0704a7d3d87deb76e0485e70775afdf08a6c70013a880bd9ec9d73a232c0c6c"
+      "sha256": "b4e016971029dc807e756962547ede36b6b75171837cf3686da73ec6d88ae0bb",
+      "bytes": 9037
     },
     {
       "path": "work/research_hub_20261016/d406_teacher_H_solver_v041.py",
-      "bytes": 16672,
-      "sha256": "ab290b5d240094f59b8aba2e12985b916cd5303bbba87f8d8d3cf7d1db855c5d"
+      "sha256": "ab290b5d240094f59b8aba2e12985b916cd5303bbba87f8d8d3cf7d1db855c5d",
+      "bytes": 16672
     },
     {
       "path": "work/research_hub_20261016/d406_adaptive_native_head_v041.py",
-      "bytes": 12691,
-      "sha256": "d9e6bdd9273ec4dfdace7bf94365273a141c37d1e1ef55b4158580ef515a3770"
+      "sha256": "d9e6bdd9273ec4dfdace7bf94365273a141c37d1e1ef55b4158580ef515a3770",
+      "bytes": 12691
     }
   ],
-  "source_basis": "Scientific033a6dc; metadata1a791bd; current source hashes authoritative",
+  "source_basis": "Current exact source plus18-check receipt and graph98; no old frozen card/source map relabeled",
   "purpose": "Test actual full-field streamed-memory execution and fitting adequacy; no held/query comparison or efficacy claim",
   "host": {
     "endpoint": null,
@@ -66,8 +71,11 @@
       "G2",
       "H1"
     ],
-    "inventory": "work/research_hub_20261016/hub042_server_input_inventory.json",
-    "missing": "NaN/false; measured zero retained; all H retained"
+    "inventory": "work/research_hub_20261016/hub042_worker_transport_manifest.json",
+    "missing": "NaN/false; measured zero retained; all H retained",
+    "transport_files": 1056,
+    "transport_bytes": 1329006051,
+    "transport_manifest_sha256": "9d2b9abf5a6a10f10bd48e48a2adf396781203fd260bf52278b3d823d30f3d9b"
   },
   "arms": [
     "Canonical shared Count teacher then candidate native learner",
@@ -122,22 +130,14 @@
     "resume": false
   },
   "sequence": [
-    "Inspect user-provided host/runtime/storage and explicit connection/computation/transfer authorization",
-    "Preserve one canonical repo/graph; external server is bounded worker only, no second owner or graph bootstrap",
-    "Resolve selected input/source closure and exact transport bytes/licenses, verify hashes on arrival; no sealed numeric payload transfer",
-    "Repair explicit V041 owner/epoch2 execution guard for actual V042/epoch3 with a narrow non-scientific contract check; never impersonate predecessor",
-    "Fresh source-bound H-only preparation (300s) OR independently prove exact producer subclosure of old prepared bytes; no changing old manifest or ancestry",
-    "Fresh current streamed primitive resource price (240s, synthetic full952x13538 counts, no optimizer/real RNA)",
-    "Freeze separate new fitting-only card after actual resource evidence and same-source prepared seal; cold seed405, no oldfit02 resume",
-    "Run bounded F3 full candidate/unrestricted/ridge fitting qualification (<=5400s); collect accepted-state diagnostics and all arm opportunity",
-    "Return terminal receipts; assess adequacy before any distinct prospectively frozen grouped native comparison"
+    "Receive explicit current server/selected transfer/computation authorization; inspect existing runtime without installation",
+    "Root admits one new bounded worker action in SAME canonical graph; server receives selected worker namespace, no graph bootstrap",
+    "Stage only exact manifest records preserving target paths; verify external manifest SHA and every member hash before runtime",
+    "Run worker entry default byte/identity preflight; then use exact pinned grant for one fresh source-bound Hprep300s -> current synthetic resource240s -> separate new fitting card5400s",
+    "Resource or phase failure stops all next phases, no retry/resume; return actual receipts to root",
+    "Root assesses all arms/accepted-state/adequacy before any separately frozen held comparison"
   ],
-  "known_portability_work": [
-    "Driver currently hardcodes OWNER=V041 and epoch2; cannot run new V042 card unchanged",
-    "Linux sample_child returns RSS fallback without peak_RSS_bytes/OS_peak_commit_bytes required by resource wrapper; implement and test honest Linux measurement schema or use verified Windows runtime",
-    "Resolve Windows paths/physical aliases and source dependency imports for server namespace; preserve logical mapping",
-    "Old prepared source map differs from streamed driver/solver; no whole-source admission by inheritance"
-  ],
+  "known_portability_work": [],
   "scientific_limits": [
     "Resource nonadmission is not method loss",
     "Primitive resource price is not full optimizer peak bound",
@@ -150,5 +150,21 @@
     "install": false,
     "transfer": false
   },
-  "next_user_action": "Open a host with suggested32GiB RAM and provide current host/runtime details privately; connection/computation require explicit authorization. No historical SSc endpoint."
+  "next_user_action": "Open a host with suggested32GiB RAM and provide current host/runtime details privately; connection/computation require explicit authorization. No historical SSc endpoint.",
+  "resolved_offline": [
+    "Actual ACK/event95 identity certificate validates owner/epoch; old epoch2 rejected before Torch",
+    "Linux private commit unavailable is explicit null; cap uses separately labelled conservative VmSize envelope with same numeric limit. Missing/inconsistent metrics stop. Host availability is constrained by visible cgroup-v2 ancestor headroom; unsupported controller mapping stops.",
+    "POSIX repo-relative target names and original logical->physical H aliases are explicit, actual source closure31files and selected input bytes all rehashed",
+    "Fresh current-source H producer selected; original14 exact14members selected; old prepared source map not inherited",
+    "Default check-only worker entry validates pins and identity without Torch; explicit externally pinned server grant required for any execution; new cards frozen per phase; original source/card templates remain immutable"
+  ],
+  "remaining_unknowns": [
+    "User-provided endpoint, host namespace and server connection/selected-transfer/computation authorization",
+    "Target existing Python/PyTorch/CUDA/GPU/free RAM/cgroup-v2 accounting and license/data transfer suitability",
+    "Actual current streamed primitive RSS/virtual envelope and full optimizer trajectory; Linux VmSize guard may reject mapped-runtime overhead even with sufficient physical RAM",
+    "Scientific adequacy, distinct strongest reference ranking, real patient-grouped gain and independent confirmation remain unproven"
+  ],
+  "execution_entry": "work/research_hub_20261016/hub042_worker_entry.py",
+  "tests": "work/research_hub_20261016/hub042_offline_contract_result.json",
+  "graph_finish": "work/research_hub_20261016/hub042_offline_finish.json"
 }

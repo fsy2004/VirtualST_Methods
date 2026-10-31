@@ -1,0 +1,104 @@
+{
+  "node": {
+    "action": "REPAIR_SOURCE",
+    "assumptions": [
+      "NO_TORCH_IMPORT_OR_REAL_FIT"
+    ],
+    "budget": {
+      "bytes": 2147483648,
+      "fit_calls": 0,
+      "seconds": 3600
+    },
+    "controls": [
+      "OLD_OWNER_REJECTION",
+      "LINUX_MISSING_METRIC_FAIL_CLOSED",
+      "F3_ONLY_MANIFEST"
+    ],
+    "id": "V042_OFFLINE_PORTABILITY",
+    "output_contract": {
+      "kind": "SOURCE_TEST",
+      "scope": "OFFLINE_EXECUTION_PORTABILITY"
+    },
+    "owner": {
+      "effort": "high",
+      "id": "01a1917d-0459-71d1-9e6c-2128341ea36b",
+      "model": "gpt-6.1-sol",
+      "role": "implementation",
+      "write_scope": [
+        "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016",
+        "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\protocols"
+      ]
+    },
+    "permitted_information": {
+      "numeric_cases": [],
+      "query_inputs": [
+        "H"
+      ]
+    },
+    "premise": {
+      "id": "CompleteAuthorizedOfflinePreparation",
+      "version_sha": "9097e0bce7fd6d10a99e7007979af8cf34f66a3ab353b64d28bc20fcc57fcbb0"
+    },
+    "premise_key": "5fffeb9f9e7cd692289866653a119d01a18f1d1a65f83a281c55b4d653188858",
+    "required": true,
+    "required_inputs": [
+      {
+        "artifact_id": "OWNER_TRANSFER",
+        "bytes": 1574,
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\manifests\\d406_graph_owner_transfer_v041_v042.json",
+        "scope": "OFFLINE_EXECUTION_PORTABILITY",
+        "sha256": "f82a99eeb344b8e9cbe23daa3719b0b710a900b4aeb16fdb8a9652b029b5f3f9"
+      }
+    ],
+    "route": "INTEGRATION",
+    "semantic": {
+      "estimand": "native_raw_count_MSE",
+      "information": [
+        "F3_METADATA_AND_BYTE_HASH_ONLY"
+      ],
+      "learning_operation": "ValidatedWorkerIdentityAndHonestMemory",
+      "predictive_operation": "UnchangedFullCountContextRidge",
+      "truth_conditions": [
+        "no_sealed_numeric_read",
+        "no_budget_weakening"
+      ]
+    },
+    "semantic_key": "79f834a07cad8a0613622f8ae33a93cd6da22baa49b415c97656c9382a9c94b2",
+    "source_pins": [
+      {
+        "artifact_id": "EXECUTION_DRIVER",
+        "bytes": 38711,
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\hub042_offline_before_driver.py",
+        "scope": "OFFLINE_EXECUTION_PORTABILITY",
+        "sha256": "fe97e230f147a8cba44513953f28941360323df01f1cb08e83be7237439a9875"
+      }
+    ],
+    "status": "OPEN",
+    "unresolved_joint": "Complete exact offline worker identity, platform memory and selected input closure before server authorization.",
+    "version": "e3288f6878cb412efba1c68ec51b3c43fe64ed758d02148400f4b0879e0bf088"
+  },
+  "admission": {
+    "kind": "ACTION_ADMITTED",
+    "attempt": {
+      "id": "8911669854be80930a06c3f8c2327758a9b13bb2976d59833df747a00eb84f55",
+      "admission_event_id": "V042.offline.begin",
+      "node_id": "V042_OFFLINE_PORTABILITY",
+      "node_version": "e3288f6878cb412efba1c68ec51b3c43fe64ed758d02148400f4b0879e0bf088",
+      "semantic_key": "79f834a07cad8a0613622f8ae33a93cd6da22baa49b415c97656c9382a9c94b2",
+      "premise_key": "5fffeb9f9e7cd692289866653a119d01a18f1d1a65f83a281c55b4d653188858",
+      "job": {
+        "card_sha": "504f72fe5c13569f530255dbb1640f1507ae121e5041549bde6296b50dc31219",
+        "source_sha": "fe97e230f147a8cba44513953f28941360323df01f1cb08e83be7237439a9875",
+        "input_sha": "f82a99eeb344b8e9cbe23daa3719b0b710a900b4aeb16fdb8a9652b029b5f3f9",
+        "config_sha": "4f883bb39cdf5bbacfaf74b0b482d49281df934164117c927738ec5a7d2e242d"
+      },
+      "job_key": "00210ea942c80a9d96846442cb955485fd4f86635e335805142f099239fca7b3",
+      "ordinal": 1,
+      "status": "RESERVED",
+      "real_fit": false,
+      "parent_versions": {}
+    },
+    "dispatch_allowed": true,
+    "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+  }
+}

@@ -40,12 +40,14 @@ if os.name=='nt':
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
 if str(ROOT) not in sys.path: sys.path.insert(0, str(ROOT))
-OWNER = '01a19081-3bfd-7892-8b14-23aafb13e512'
+from work.research_hub_20261016.d406_worker_contract_v042 import (
+    validate_identity, linux_memory, linux_available, budget_usage, update_peaks)
 CASES = ('A1', 'B1', 'D1')
 PINNED = {
+    'd406_worker_contract_v042.py': '8ebed132019a0b36d1df8489b7e1263e7ceb325f4b87543a1908b2dc4faa0bb8',
     'd405_countfield_whole_v040.py': '864b25f6933cf6f85a4ba4b6bef2fdfe0f9ecbcd5b98e0e16e461a7eae5728c2',
     'd405_countfield_context_v040.py': 'ab978f5df9cdf265f618c08080b89ea7707d89a8c68fcfbd0dbe06023ac1ed69',
-    'd406_fit_control_v041.py': 'e0704a7d3d87deb76e0485e70775afdf08a6c70013a880bd9ec9d73a232c0c6c',
+    'd406_fit_control_v041.py': 'b4e016971029dc807e756962547ede36b6b75171837cf3686da73ec6d88ae0bb',
     'd406_teacher_H_solver_v041.py': 'ab290b5d240094f59b8aba2e12985b916cd5303bbba87f8d8d3cf7d1db855c5d',
     'd406_adaptive_native_head_v041.py': 'd9e6bdd9273ec4dfdace7bf94365273a141c37d1e1ef55b4158580ef515a3770'}
 PHASES = {'bind': 300, 'teacher': 1200, 'count': 900, 'context': 1800, 'ridge': 600}
@@ -117,8 +119,8 @@ def read_card(path, expected_sha, mode):
     card = json.loads(p.read_text(encoding='utf-8-sig'))
     if card.get('status') != 'ROOT_FROZEN' or card.get('root_execution_approved') is not True:
         raise ValueError('DRAFT/no execution authorization')
-    if card.get('owner') != OWNER or card.get('epoch') != 2 or card.get('mode') != mode:
-        raise ValueError('owner/epoch/mode differs')
+    validate_identity(ROOT,card)
+    if card.get('mode') != mode: raise ValueError('execution mode differs')
     if tuple(card.get('fitting_cases', [])) != CASES or card.get('held_numeric_reads') != 0:
         raise ValueError('F3-only fitting boundary')
     checked_sources(card['source_hashes'])
@@ -324,10 +326,11 @@ def run_resource_only(prepared_directory, prepared_manifest_sha256, admission, c
     optimization adequacy or startup admission evidence. Never reads real RNA.
     Caller supplies separately sealed240s/process3GiB/live2GiB admission.
     """
+    validate_identity(ROOT,admission)
     import torch
     from work.research_hub_20261016 import d405_countfield_whole_v040 as C
     from work.research_hub_20261016 import d405_countfield_context_v040 as G
-    if admission.get('owner')!=OWNER or admission.get('status')!='ROOT_FROZEN' or admission.get('mode')!='RESOURCE_ONLY_SYNTHETIC_COUNTS' or admission.get('real_RNA_reads')!=0:
+    if admission.get('status')!='ROOT_FROZEN' or admission.get('mode')!='RESOURCE_ONLY_SYNTHETIC_COUNTS' or admission.get('real_RNA_reads')!=0:
         raise ValueError('separate root resource-only admission required')
     checked_sources(admission['source_hashes'])
     if control.deadline is None or control.deadline>time.monotonic()+240 or control.memory_limit_bytes!=3*GIB or control.min_available_bytes!=2*GIB:
@@ -394,12 +397,12 @@ def worker(card, directory, phase, deadline, prepared_directory=None):
     # This receipt must precede Torch, native modules and every model/data import.
     phase_dir=directory/phase; phase_dir.mkdir()
     stage_marker(phase_dir,'IMPORTING_RUNTIME',deadline)
-    started=time.monotonic();peak=0;journal=None;FitStopped=None
+    started=time.monotonic();peak=0;peaks={};journal=None;FitStopped=None
     identity=dict(source_hashes=card['source_hashes'],card_sha256=card['_card_sha256'],phase=phase,
                   input_sha=card.get('prepared_manifest_sha256'),spec_sha=canonical({k:card.get(k) for k in ('count_spec','context_spec','front_config')}))
     def sample():
         nonlocal peak
-        value=stdlib_memory(); peak=max(peak,value['private_bytes']); return value
+        value=stdlib_memory(); peak=max(peak,budget_usage(value));update_peaks(peaks,value);return value
     try:
         import torch
         stage_marker(phase_dir,'TORCH_IMPORTED',deadline)
@@ -434,13 +437,13 @@ def worker(card, directory, phase, deadline, prepared_directory=None):
             control.check('returned.before_save'); out['artifact']=save_new(directory/(phase+'.pt'),payload)
         control.check('worker.return'); checked_sources(card['source_hashes'])
         out.update(status=out.get('status','RETURNED_FITTING_ONLY'),phase=phase,source_hashes=card['source_hashes'],elapsed_seconds=time.monotonic()-started,
-                   sampled_private_peak_bytes=peak,memory=sample(),held_numeric_reads=0,query_predictions=0,scores=0,adequacy='NOT_ADJUDICATED',next_stage='NONE_AUTOMATIC')
+                   sampled_private_peak_bytes=peak if os.name=='nt' else None,sampled_budget_peak_bytes=peak,observed_peaks=peaks,memory=sample(),held_numeric_reads=0,query_predictions=0,scores=0,adequacy='NOT_ADJUDICATED',next_stage='NONE_AUTOMATIC')
         atomic_json(phase_dir/'result.json',out,deadline); return 0
     except BaseException as exc:
         terminal=exc.terminal if FitStopped is not None and isinstance(exc,FitStopped) else 'IO_FAILURE' if (journal and journal.fatal) or isinstance(exc,OSError) else 'FAILED'
         # Terminal receipt has a bounded administrative reserve; no scientific work.
         atomic_json(phase_dir/'result.json',dict(status=terminal,phase=phase,error=repr(exc),elapsed_seconds=time.monotonic()-started,
-            sampled_private_peak_bytes=peak,memory=sample(),accepted=journal.count if journal else 0,source_hashes=card['source_hashes'],
+            sampled_private_peak_bytes=peak if os.name=='nt' else None,sampled_budget_peak_bytes=peak,observed_peaks=peaks,memory=sample(),accepted=journal.count if journal else 0,source_hashes=card['source_hashes'],
             last_stage=json.loads((phase_dir/'progress.json').read_text(encoding='utf-8-sig')).get('stage'),next_stage='NONE_AUTOMATIC'))
         return 1
 
@@ -451,7 +454,7 @@ def host_available_bytes():
         s=_WinMemoryStatus();s.length=ctypes.sizeof(s)
         if not _WIN_GLOBAL_MEMORY_STATUS_EX(ctypes.byref(s)):raise OSError('GlobalMemoryStatusEx')
         return int(s.available)
-    return next(int(line.split()[1])*1024 for line in Path('/proc/meminfo').read_text(encoding='ascii').splitlines() if line.startswith('MemAvailable:'))
+    return linux_available()
 
 
 def stdlib_memory():
@@ -476,8 +479,8 @@ def sample_child(pid,detail=False):
             return dict(private_bytes=int(c.private),RSS_bytes=int(c.ws),peak_RSS_bytes=int(c.peak_ws),OS_peak_commit_bytes=int(c.peak_pagefile)) if detail else int(c.private)
         finally:
             _WIN_CLOSE_HANDLE(handle)
-    rss=int(Path('/proc/%d/statm'%pid).read_text(encoding='ascii').split()[1])*os.sysconf('SC_PAGE_SIZE')
-    return dict(private_bytes=rss,RSS_bytes=rss,measurement='Linux_RSS_fallback_not_Windows_private_commit') if detail else rss
+    result=linux_memory(pid)
+    return result if detail else budget_usage(result)
 
 
 def terminate_owned(child):
@@ -512,8 +515,8 @@ def supervise(command, phase_dir, deadline, private_limit, available_floor, *, s
             if child.poll() is None: terminate_owned(child)
             child.wait(timeout=5)
             # This final record overrides any stale worker RUNNING/RETURNED data.
-            result=dict(status=status,returncode=child.returncode,owned_pid=child.pid,sampled_private_peak_bytes=peak,
-                        error=detail,restart=False,terminal=True)
+            result=dict(status=status,returncode=child.returncode,owned_pid=child.pid,sampled_private_peak_bytes=peak if os.name=='nt' else None,
+                        sampled_budget_peak_bytes=peak,budget_basis='WINDOWS_PRIVATE_COMMIT' if os.name=='nt' else 'LINUX_VMSIZE_CONSERVATIVE_ENVELOPE',error=detail,restart=False,terminal=True)
             atomic_json(terminal_path,result)
     return result
 

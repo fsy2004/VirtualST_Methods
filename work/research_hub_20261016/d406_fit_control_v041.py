@@ -50,10 +50,10 @@ def process_memory_bytes():
         status=_WinMemoryStatus();status.length=ctypes.sizeof(status)
         if not _WIN_GLOBAL_MEMORY_STATUS_EX(ctypes.byref(status)):raise OSError('GlobalMemoryStatusEx')
         return dict(private_bytes=int(counters.private),available_bytes=int(status.available))
-    # Linux resident pages; callers can provide an exact platform sampler.
-    resident=int(Path('/proc/self/statm').read_text().split()[1])*os.sysconf('SC_PAGE_SIZE')
-    available=next(int(line.split()[1])*1024 for line in Path('/proc/meminfo').read_text().splitlines() if line.startswith('MemAvailable:'))
-    return dict(private_bytes=resident,available_bytes=available)
+    from work.research_hub_20261016.d406_worker_contract_v042 import linux_memory, linux_available
+    sample=linux_memory(os.getpid())
+    sample['available_bytes']=linux_available()
+    return sample
 
 
 class FitControl:
@@ -85,12 +85,12 @@ class FitControl:
         if self.memory_limit_bytes is not None or self.min_available_bytes is not None:
             try:
                 sample=self.memory_sample()
-                used=sample['private_bytes'] if isinstance(sample,dict) else sample
+                used=sample.get('budget_used_bytes',sample.get('private_bytes')) if isinstance(sample,dict) else sample
                 available=sample.get('available_bytes') if isinstance(sample,dict) else None
                 if not isinstance(used,(int,float)) or used<0 or not __import__('math').isfinite(used):raise ValueError('invalid private memory sample')
                 if self.min_available_bytes is not None and (not isinstance(available,(int,float)) or available<0 or not __import__('math').isfinite(available)):raise ValueError('unavailable host memory sample')
             except Exception as exc:self.stop('RESOURCE_STOP',phase,repr(exc))
-            if (self.memory_limit_bytes is not None and used>self.memory_limit_bytes) or (self.min_available_bytes is not None and available<self.min_available_bytes):self.stop('RESOURCE_STOP',phase,dict(private_bytes=used,available_bytes=available))
+            if (self.memory_limit_bytes is not None and used>self.memory_limit_bytes) or (self.min_available_bytes is not None and available<self.min_available_bytes):self.stop('RESOURCE_STOP',phase,dict(budget_used_bytes=used,budget_basis=sample.get('budget_basis','WINDOWS_PRIVATE_COMMIT') if isinstance(sample,dict) else 'CALLER_DECLARED',available_bytes=available))
 
     def emit(self, event):
         # Numeric/short identity metadata only, capped per event and in total.

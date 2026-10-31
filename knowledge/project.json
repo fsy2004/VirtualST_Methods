@@ -362,10 +362,13 @@
     }
   },
   "v042_current": {
-    "status": "SOLE_OWNER_NO_JOB",
+    "status": "OFFLINE_PACKAGE_VERIFIED_NO_MODEL_JOB",
     "takeover": "work/research_hub_20261016/hub042_takeover_verified.json",
     "resource": "work/research_hub_20261016/hub042_local_resource_status.json",
     "server_proposal": "protocols/d406_server_task_proposal_v042.json",
-    "goals": "BOTH_ACTIVE_UNPROVEN"
+    "goals": "BOTH_ACTIVE_UNPROVEN",
+    "offline_finish": "work/research_hub_20261016/hub042_offline_finish.json",
+    "transport": "work/research_hub_20261016/hub042_worker_transport_manifest.json",
+    "graph_revision": 98
   }
 }

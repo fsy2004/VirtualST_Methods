@@ -1,3 +1,10 @@
+FINAL TRANSFER PREPARED V043 -> V044: actual successor 01a1942c-6b0d-7571-a01d-3fa877ee1380
+independently READY69+7, no mismatches. Root43/app33; next45/35. V043 owns epoch4
+until actual-ID FINAL_ACK and one graph-only OWNER_TRANSFER epoch5, then permanent
+ALLSTOP. Child READONLY until ACK/final canonical overrides/parked7/epoch5 verified.
+Both full goals and precise next count-head numerical repair remain ACTIVE_UNPROVEN.
+No source/model/scoring job; no replay. manifests/continuation_20261101_hub_v043.json.
+
 # Current observed V043 compaction / 2026-11-01
 
 V043 01a192cf-2fe8-7b32-b0df-0bfe778c0c84 sole owner epoch4 pending actual-ID

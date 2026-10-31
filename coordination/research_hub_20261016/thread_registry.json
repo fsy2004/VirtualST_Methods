@@ -8,7 +8,7 @@
     "title": "VirtualST central hub V043 substantive reconstruction",
     "canonical_ownership": "OWNER_EPOCH4_PENDING_ATOMIC_TRANSFER",
     "latest_decision": "D407",
-    "status": "STOPPED_FOR_ACTUAL_COMPACTION",
+    "status": "FINAL_ACK_PREPARED_ALLSTOP_ON_DISPATCH",
     "continuation_receipt": "manifests/continuation_20261101_hub_v043.json",
     "predecessor_thread_id": "01a1917d-0459-71d1-9e6c-2128341ea36b",
     "predecessor_canonical_writes": "PERMANENT_ALLSTOP"
@@ -363,12 +363,8 @@
     "scientific_execution": "NONE"
   },
   "pending_successor": {
-    "thread_id": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
-    "host": "local",
-    "requested_model": "gpt-6.1-sol",
-    "effort": "high",
-    "status": "READONLY_READY_VERIFIED_FINAL_ACK_PREPARED",
-    "event": "HUB_V042_20261101_OBSERVED_AUTOMATIC_COMPACTION"
+    "thread_id": "01a1942c-6b0d-7571-a01d-3fa877ee1380",
+    "status": "INDEPENDENT_READY69_PARKED7_READONLY_UNTIL_ACTUAL_ACK_EPOCH5"
   },
   "predecessor_v035": {
     "thread_id": "01a1768c-c596-7430-bd7a-51d543082be3",

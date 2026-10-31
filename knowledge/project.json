@@ -71,7 +71,12 @@
     "transport": "normal fastforward noforce",
     "scope": "complete V040 source/contracts/three actual graph cycles; final owner metadata separate"
   },
-  "continuation": "manifests/continuation_20261101_hub_v042.json",
+  "continuation": {
+    "parent_thread_id": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
+    "child_thread_id": "01a1942c-6b0d-7571-a01d-3fa877ee1380",
+    "receipt": "manifests/continuation_20261101_hub_v043.json",
+    "status": "READONLY_READY_FINAL_ACK_PREPARED_EPOCH4_UNTIL_FINAL_GRAPH_TRANSFER"
+  },
   "active_frontier": {
     "topic": "whole_native_countfield_learning_and_same_teacher_contextual_reference",
     "status": "OPEN_COMPLETE_OPERATION_AND_DEEP_D406_ENGINEERING_NO_REAL_GAIN",

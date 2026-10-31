@@ -45,8 +45,10 @@ def validate_card(card,path,expected,deadline):
     if not review.get('source_commit') or not card.get('solver_check_receipts'):raise ValueError('ROOT source version and equality-check pins required')
     if tuple(card['H_cases'])!=TRIO or card['native_nodes']!=952 or card['synthetic_count_rows']!=952 or card['panel_gene_count']!=13538:
         raise ValueError('exact full H952/nativeG13538 synthetic952 rows')
-    if card['budget']['hardwall_seconds']!=240 or card['budget']['free_RAM_min_bytes']<5*GIB or card['budget']['free_GPU_min_bytes']<4*GIB or card['budget']['cuda_allocator_fraction']!=.6:
-        raise ValueError('240s and5/4GiB admission policy')
+    if (card['budget']['hardwall_seconds']!=240 or card['budget']['free_RAM_min_bytes']<4*GIB
+            or card['budget'].get('live_OS_reserve_bytes',0)<1.5*GIB
+            or card['budget']['free_GPU_min_bytes']<4*GIB or card['budget']['cuda_allocator_fraction']!=.6):
+        raise ValueError('240s H-only4GiB startup plus continuous1.5GiB OS reserve and4GiB GPU policy')
     if card['route_seeds']!=[405,406] or card['representation']!=8 or card['unit_batch']!=4 or card['checkpoint_tail'] is not True:
         raise ValueError('paired original405406 R8 unit4 checkpoint')
     if card['RNA_values_read'] or card['optimizer_steps']!=0 or card['query_predictions']!=0 or card['held_numeric_reads']!=0 or card['automatic_retry']:
@@ -83,6 +85,8 @@ def worker(args,card,card_sha,directory):
         optimizer_steps=0,teacher_fits=0,native_solves=0,held_numeric_reads=0,query_predictions=0,phases=phases)
     def guard():
         if time.monotonic()>=deadline:raise TimeoutError('original240s setup+forward+backward deadline')
+        if Q.host_memory()['free_bytes']<card['budget']['live_OS_reserve_bytes']:
+            raise MemoryError('live H-only OS reserve breached; stop without admission')
     def memory():
         free,total=torch.cuda.mem_get_info(0)
         return dict(host=Q.host_memory(),GPU_free_bytes=free,GPU_total_bytes=total,
@@ -102,7 +106,7 @@ def worker(args,card,card_sha,directory):
         torch.cuda.init();torch.cuda.set_device(0);torch.cuda.set_per_process_memory_fraction(.6,0)
         torch.cuda.reset_peak_memory_stats(0);torch.set_num_threads(card['runtime']['torch_threads'])
         mark('initial_resource_gate');m=memory()
-        if m['host']['free_bytes']<card['budget']['free_RAM_min_bytes'] or m['GPU_free_bytes']<card['budget']['free_GPU_min_bytes']:raise MemoryError('initial5GiBhost/4GiBGPU gate failed')
+        if m['host']['free_bytes']<card['budget']['free_RAM_min_bytes'] or m['GPU_free_bytes']<card['budget']['free_GPU_min_bytes']:raise MemoryError('initial H-only4GiBhost/4GiBGPU gate failed')
         metadata={p['id']:p for p in card['metadata_pins']}
         panel_data=Q.read_json(Q.owned(metadata['panel']['path']));panel=tuple(panel_data['genes'])
         if len(panel)!=13538 or len(set(panel))!=13538:raise ValueError('complete header-symbol panel required')
@@ -200,15 +204,15 @@ def worker(args,card,card_sha,directory):
 
 def stop_owned(child):
     if child.poll() is not None:return
-    if os.name=='nt':subprocess.run(['taskkill','/PID',str(child.pid),'/T','/F'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=10,creationflags=subprocess.CREATE_NO_WINDOW)
+    if os.name=='nt':child.terminate()  # exact owned Popen handle; worker creates no children
     else:os.killpg(child.pid,signal.SIGKILL)
-    try:child.wait(timeout=5)
-    except subprocess.TimeoutExpired:child.kill();child.wait(timeout=5)
+    try:child.wait(timeout=3)
+    except subprocess.TimeoutExpired:child.kill();child.wait(timeout=2)
 
 
 def supervisor(args,card,card_sha,started):
     deadline=started+240;output=Q.owned(card['output_directory'])
-    if output!=Q.owned('work/research_hub_20261016/paired_h_probe_v040/run01'):raise ValueError('one exclusive new paired probe output only')
+    if output!=Q.owned('work/research_hub_20261016/paired_h_probe_v040/run02'):raise ValueError('one separately frozen new run02; run01 remains immutable')
     output.mkdir(parents=True,exist_ok=False)
     Q.atomic_json(output/'frozen_invocation.json',dict(card=card,card_sha256=card_sha,supervisor_pid=os.getpid(),deadline=deadline))
     cmd=[sys.executable,str(Path(__file__)),'--card',str(Q.owned(args.card)),'--expected-card-sha',card_sha,'--execute','--_worker','--_deadline',str(deadline)]
@@ -219,8 +223,12 @@ def supervisor(args,card,card_sha,started):
     def drain():
         with (output/'owned_stdout.log').open('x',encoding='utf-8') as log:
             for line in child.stdout:log.write(line);log.flush()
-    reader=threading.Thread(target=drain,daemon=True);reader.start();last=None
+    reader=threading.Thread(target=drain,daemon=True);reader.start();last=None;resource_stop=None
     while child.poll() is None and time.monotonic()<deadline:
+        available=Q.host_memory()['free_bytes']
+        if available<card['budget']['live_OS_reserve_bytes']:
+            resource_stop=dict(available_host_bytes=available,reserve_bytes=card['budget']['live_OS_reserve_bytes'])
+            stop_owned(child);break
         try:last=Q.read_json(output/'progress.json',live=True).get('phase')
         except (OSError,ValueError):pass
         time.sleep(.2)
@@ -229,9 +237,12 @@ def supervisor(args,card,card_sha,started):
     reader.join(timeout=2)
     terminal=dict(status='OWNED_PAIRED_PROBE_TERMINAL',supervisor_pid=os.getpid(),owned_child_pid=child.pid,
         returncode=child.returncode,timed_out=timed_out,last_phase=last,hard_seconds=240,
-        elapsed_global_seconds=time.monotonic()-started,card_sha256=card_sha,next_stage='NONE_AUTOMATIC')
+        elapsed_global_seconds=time.monotonic()-started,card_sha256=card_sha,next_stage='NONE_AUTOMATIC',live_resource_stop=resource_stop)
     Q.atomic_json(output/'supervisor.json',terminal)
     if timed_out:Q.atomic_json(output/'progress.json',dict(terminal,status='HARDWALL_TERMINAL'))
+    if resource_stop:
+        Q.atomic_json(output/'progress.json',dict(terminal,status='LIVE_OS_RESERVE_TERMINAL'))
+        return 125
     return 124 if timed_out else child.returncode
 
 

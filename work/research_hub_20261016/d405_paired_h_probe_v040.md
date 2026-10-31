@@ -50,3 +50,20 @@ they are not a source freeze and ROOT must refresh after the cache owner stops.
 
 Driver SHA256:3d76436b14b0e85d090fb808b19755908c41ee2c7cf7c98ade77599d9e489cce.
 Card SHA256:513cee0b5422bf90d0e33ac5c32bbeacb0c5e492db3e0e2d64fda4be80298841.
+
+## Root prospective resource-only revision after run01
+
+Run01 stopped at initial CUDA/runtime resource gate in4.485s: available host
+5178478592 bytes <5GiB; no image/RNA/model-parameter load or backward occurred.
+Its frozen card and terminal records are immutable at2613582. This is admission
+failure, not measured paired memory cost or a method loss.
+
+A separately frozen run02 retains ALL952 H supports/full197/full13538 synthetic
+shape, precision, original240s, no optimizer/RNA and ownGPU60percent. Its image-
+measurement startup floor is4GiB with an ENFORCED1.5GiB available-system reserve,
+checked at batch/phase boundaries and every0.2s by the owned-process supervisor;
+reserve breach stops only that process. This is an explicit prospective policy
+for measurement without optimizer/head fitting; the separate real-fitting draft
+is unchanged. No paired resource admission is inferred from cache arithmetic.
+The one worker creates no child processes; termination uses its exact Popen
+handle with a bounded5s administrative wait, avoiding PID-reuse targeting.

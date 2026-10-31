@@ -427,3 +427,15 @@ resource fallback from prohibited expansion without advantage. Server remains
 OFFLINE/unapproved; user cannot free local memory now, no repeated question or
 application closure. Exact remaining task/current hashes preserved for safe
 resource change, no old-card replay or new model/seed/panel search.
+
+D407 first LOCAL measured increment update: after actual RAM recovery and
+substantive native Count/G learning repairs at unchanged model/objective/
+constraints/thresholds/data/seed, all5 models qualified and A1 ROI36/hash256
+predictions sealed before target access. Independent saved-only fsum passed.
+C rawMSE1.4897356 vs predeclared pool bestG0 1.8875812 ->21.077%; vs same-
+capacity cleanCountC0 5.7183928 ->73.948% removal gain. Current min passes its
+limited development screen. It is not full197/13538/grouped final proof or
+independent confirmation; all original scientific goals remain UNPROVEN.
+Old exact-minimum server fallback is obsolete/PARKED, no server request or
+job authorized/launched. Next frozen-method local consistency retains locked
+B1 thenD1 order and fold-only fitting; no retuning from A1 outcome.

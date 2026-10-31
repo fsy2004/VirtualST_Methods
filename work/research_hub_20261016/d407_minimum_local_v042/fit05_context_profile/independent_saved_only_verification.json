@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "source": "ONLY_SAVED_PREDICTIONS_SCORE_PACKAGE_MODELS_AS_OPAQUE_BYTES_AND_METADATA",
+  "original_input_reads": 0,
+  "model_imports": 0,
+  "fits": 0,
+  "parameters_updated": 0,
+  "sum_method": "independent_python_math_fsum_squared_errors",
+  "risks": {
+    "C": 1.489735617446498,
+    "C0": 5.718392754315342,
+    "GU": 3.201579803321547,
+    "G0": 1.8875812082084933,
+    "R": 9.763605852889201
+  },
+  "reference_winner": "G0",
+  "gain": 0.21077005271714444,
+  "removal_gain": 0.7394835084871916,
+  "observed_entries": 9216,
+  "measured_zero_entries": 7295,
+  "predictions_sealed_before_scoring": true,
+  "source_seal_sha": "a685b779122385add6e7342fad468be4283aa54338480379f890a1581e3a9a69",
+  "saved_package_sha": "ab79d91f5a62668512c67da492a2e0f324093fe8e210da84134fc76bd1721d0b",
+  "scientific_scope": "ONE_ADAPTIVE_PATIENT_SMALL_ROI_HASH256_DEVELOPMENT_ONLY",
+  "full_goals": "BOTH_ACTIVE_UNPROVEN"
+}

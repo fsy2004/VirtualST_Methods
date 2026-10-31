@@ -1,0 +1,111 @@
+{
+  "node": {
+    "action": "REPAIR_SOURCE",
+    "assumptions": [
+      "EXACT_EXPONENTIAL_FAMILY_MOMENTS"
+    ],
+    "budget": {
+      "seconds": 1800,
+      "bytes": 3221225472,
+      "fit_calls": 0
+    },
+    "controls": [
+      "EXISTING_AD_GRADIENT",
+      "POTTS_AND_FULLPAIR",
+      "WEIGHTS_PENALTY_ONCE"
+    ],
+    "id": "D407_NATIVE_PROFILE_IMPLEMENTATION",
+    "output_contract": {
+      "kind": "SOURCE_TEST",
+      "scope": "NATIVE_PROFILE_SAME_MODEL_OBJECTIVE"
+    },
+    "owner": {
+      "id": "01a1917d-0459-71d1-9e6c-2128341ea36b",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "role": "implementation",
+      "write_scope": [
+        "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016"
+      ]
+    },
+    "permitted_information": {
+      "numeric_cases": [],
+      "query_inputs": [
+        "H"
+      ]
+    },
+    "premise": {
+      "id": "NativeFixedStepFailureWithHeadAlreadyAdequate",
+      "version_sha": "3847df0c0f2e0552796c99c80737559246ecbbca1b343daa96708ffb247be860"
+    },
+    "premise_key": "fcaf9e6d10f44b732b141dafb6196bab0b071f2d654d1fd94d22d0bb28fb2ed1",
+    "required": true,
+    "required_inputs": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_native_profile_learning_v042.md",
+        "sha256": "8471079bf060de4642939faf153ffd37d27654db608502003c814a36d418fd6e",
+        "bytes": 9848,
+        "scope": "PROPOSED_NATIVE_OPERATION",
+        "artifact_id": "NATIVE_PROFILE_OPERATION"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_C0_native_bottleneck_v042.json",
+        "sha256": "4de99b78d1752369317fadf07567382c1528c944e22912221ad884ca7779033c",
+        "bytes": 4800,
+        "scope": "NATIVE_LEARNING",
+        "artifact_id": "ACTUAL_NATIVE_C0_BOTTLENECK"
+      }
+    ],
+    "route": "INTEGRATION",
+    "semantic": {
+      "estimand": "native_raw_count_MSE",
+      "information": [
+        "UNCHANGED_FROZEN_Q_H_FIELDS"
+      ],
+      "learning_operation": "ExactCompiledMomentGradient",
+      "predictive_operation": "UNCHANGED_COUNT_FIELD",
+      "truth_conditions": [
+        "same_values_gradients",
+        "same_constraint_penalties",
+        "no_AD_tree_tape"
+      ]
+    },
+    "semantic_key": "aa4b77da2cf8795e048c7099ecf870d833e415baf6127edc6ea8c430d86a9c6f",
+    "source_pins": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_native_profile_learning_v042.md",
+        "sha256": "8471079bf060de4642939faf153ffd37d27654db608502003c814a36d418fd6e",
+        "bytes": 9848,
+        "scope": "NATIVE_PROFILE_IMPLEMENTATION",
+        "artifact_id": "NATIVE_OPERATION_INPUT"
+      }
+    ],
+    "status": "OPEN",
+    "unresolved_joint": "Same-model native Count projected spectral/profile consumer, exact cached native objective and head/atomic/probe guards; matched C and C0",
+    "version": "d5bd0c866677b0cd682907541ad4918697f6d2efd408c4c1417d5e16220ce1b0"
+  },
+  "admission": {
+    "kind": "ACTION_ADMITTED",
+    "attempt": {
+      "id": "4d235e78ae6dc553ec8753c6f8698112b92dd3ffc1cf09a3609f35ebe410b20c",
+      "admission_event_id": "D407.native_profile_impl.begin",
+      "node_id": "D407_NATIVE_PROFILE_IMPLEMENTATION",
+      "node_version": "dec092f0fa88d996a158302f83f2d0eac473ae2beeb9992b9949e665c67b0c85",
+      "semantic_key": "aa4b77da2cf8795e048c7099ecf870d833e415baf6127edc6ea8c430d86a9c6f",
+      "premise_key": "696b7238c6fe7d47c718d10899638a3dc17f0ad2407e40e770a61e116648ab3b",
+      "job": {
+        "card_sha": "4e8758499b41de21fb7f21651644e57059ed1659976ee99310dd922cf91a9fc9",
+        "source_sha": "8471079bf060de4642939faf153ffd37d27654db608502003c814a36d418fd6e",
+        "input_sha": "4de99b78d1752369317fadf07567382c1528c944e22912221ad884ca7779033c",
+        "config_sha": "8102e9d6a496cf021377664be7c89eb338244b0a9a5664d647f3716466312149"
+      },
+      "job_key": "85138d7aaa8dda9bc1eaaa5c2bb14c7cd190619a3abfdd706039e80b03e69373",
+      "ordinal": 1,
+      "status": "RESERVED",
+      "real_fit": false,
+      "parent_versions": {}
+    },
+    "dispatch_allowed": true,
+    "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+  }
+}

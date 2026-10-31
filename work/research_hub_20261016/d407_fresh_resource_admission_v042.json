@@ -1,0 +1,144 @@
+{
+  "node": {
+    "action": "REAL_FIT",
+    "assumptions": [
+      "D407_LOCAL_SMALL_REAL_FIRST"
+    ],
+    "budget": {
+      "bytes": 3221225472,
+      "fit_calls": 3,
+      "seconds": 420
+    },
+    "controls": [
+      "CLEAN_COUNT",
+      "CONTEXT_UNCONSTRAINED",
+      "CONTEXT_CLEAN",
+      "RIDGE"
+    ],
+    "id": "D407_COMPLETE_REMAINING_COLD_ARMS",
+    "output_contract": {
+      "kind": "REAL_DEVELOPMENT",
+      "scope": "MINIMUM_LOCAL_REAL_RESULT"
+    },
+    "owner": {
+      "effort": "high",
+      "id": "01a1917d-0459-71d1-9e6c-2128341ea36b",
+      "model": "gpt-6.1-sol",
+      "role": "implementation",
+      "write_scope": [
+        "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016",
+        "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\protocols"
+      ]
+    },
+    "permitted_information": {
+      "numeric_cases": [
+        "B1",
+        "D1",
+        "A1"
+      ],
+      "query_inputs": [
+        "H"
+      ]
+    },
+    "premise": {
+      "id": "SameUnscoredContrast_ActualExternalRAMRecovery",
+      "version_sha": "9ef8617b112f3a0b46ac62b16bccbb8daea5fc59d56ad5745a32a9852811a252"
+    },
+    "premise_key": "410ebb87b0846976602f7f8a6aeb47246c1b065209ada1c200cf5c15d397df96",
+    "required": true,
+    "required_inputs": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\protocols\\d407_remaining_fresh_resource_v042.json",
+        "sha256": "d0e8df7f14c291259735a406b7b11c84db4c91a28b67b06b040c141d665c23d5",
+        "bytes": 959878,
+        "scope": "SAME_MINIMUM_REMAINING_ARMS",
+        "artifact_id": "FRESH_RESOURCE_REMAINDER_CARD"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_resource_change_opportunity_v042.json",
+        "sha256": "9ef8617b112f3a0b46ac62b16bccbb8daea5fc59d56ad5745a32a9852811a252",
+        "bytes": 971,
+        "scope": "RESOURCE_OPPORTUNITY",
+        "artifact_id": "ACTUAL_EXTERNAL_RAM_CHANGE"
+      }
+    ],
+    "resource_evidence_scope": "Earlier604H primitive pass is historical baseline only; actual ROI job must enforce its OWN OS2GiB/private3GiB/600s guards; no optimizer trajectory inheritance.",
+    "retry_rule": "Old card remains consumed. Fresh source-bound card only after implemented changed finite learning operation and necessary source check; no replay/resume or budget-only extension.",
+    "route": "REAL_DISCRIMINATION",
+    "semantic": {
+      "estimand": "native_raw_count_MSE",
+      "information": [
+        "D407_LOCAL_SMALL_FIRST"
+      ],
+      "learning_operation": "D407_LOCAL_MINIMUM_REAL_INCREMENT",
+      "predictive_operation": "H_ONLY_NATIVE_COUNT",
+      "truth_conditions": [
+        "same_information",
+        "raw_count_mask_zero",
+        "no_server_without_eligible_evidence"
+      ]
+    },
+    "semantic_key": "ff74da4ef3748844b4f30e92c81994d462b1bc1d6e36d3f4868b52b0302323b5",
+    "source_pins": [
+      {
+        "artifact_id": "ISOLATED_REMAINING_EXECUTOR",
+        "bytes": 8769,
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_remaining_arms_v042.py",
+        "scope": "SAME_MINIMUM_REMAINING_ARMS",
+        "sha256": "64e3743fec15538c1e4f1f99b0f684441935f45a57c5fd97d70d47db3d248458"
+      }
+    ],
+    "status": "OPEN",
+    "unresolved_joint": "Same source/qualified dependencies and cold remaining arms at independently verified new RAM opportunity; preserve all historical waiting, no consumed-card replay",
+    "version": "caed395b0b30e712ae86ed01043bfa935dc25ec665f25fd4e4975877ef09f3aa"
+  },
+  "admission": {
+    "kind": "ACTION_ADMITTED",
+    "attempt": {
+      "id": "8b7b9f64334758009a48a11b71139d71d127daf12236d741b7fc73c10012b2d0",
+      "admission_event_id": "D407.fresh_local_RAM.remaining_begin",
+      "node_id": "D407_COMPLETE_REMAINING_COLD_ARMS",
+      "node_version": "209d0036d1425e50d66a6fb3bffcb1e8a5338b9dab855f5bdf6cd5f30fd7a43d",
+      "semantic_key": "ff74da4ef3748844b4f30e92c81994d462b1bc1d6e36d3f4868b52b0302323b5",
+      "premise_key": "a81664b1de4de52c40ede33d14748e7e636c017359b038ab8d44f240fe81f441",
+      "job": {
+        "card_sha": "d0e8df7f14c291259735a406b7b11c84db4c91a28b67b06b040c141d665c23d5",
+        "source_sha": "64e3743fec15538c1e4f1f99b0f684441935f45a57c5fd97d70d47db3d248458",
+        "input_sha": "1c61907057884eb7f59b57064f85cef4bf55359f527ae874406dfd98324fb041",
+        "config_sha": "b33e6357e1f254a7bb8168edd0f2621f9c0e37735cd0121162e9a84cb8a15206",
+        "protocol_id": "D407_MINI_COUNT_HASH256_POOLED768_V042_ROI6"
+      },
+      "job_key": "580a6ffe4973376654881317240f5c053b56b92fb0222ca1fa5683b0eba72f5f",
+      "ordinal": 2,
+      "status": "RESERVED",
+      "real_fit": true,
+      "parent_versions": {
+        "D407_REQUIREMENT_V1": "4a251885b13999b278a36dabe80f96efa2de1b8a8574001e1097a923fc2022c2",
+        "D407_STATE_CURVATURE_LEARNING": "d5bd0c866677b0cd682907541ad4918697f6d2efd408c4c1417d5e16220ce1b0"
+      }
+    },
+    "dispatch_allowed": true,
+    "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+  },
+  "resource": {
+    "schema": "d407.actual_external_resource_change.v1",
+    "utc": "2026-10-31T14:08:12.091492+00:00",
+    "measurement": "Actual independent Q.host_available_bytes GlobalMemoryStatusEx",
+    "available_bytes": 3846213632,
+    "threshold_bytes": 2691149824,
+    "prior_terminal_available_bytes": 1235161088,
+    "other_apps_changed": false,
+    "source_model_data_seed_panel_ROI_thresholds_unchanged": true,
+    "history": {
+      "prior_qualified_run_actual_worker_seconds": 148.5,
+      "old_remaining_declared_wall_budget_seconds": 451,
+      "old_remaining_wait_observed_file_wall_seconds": 431.4878206253052,
+      "old_wait_time_source": "original directory birth timestamp to immutable terminal mtime; not monotonic profiler",
+      "old_wait_start_utc": "2026-10-31T13:14:49.077272+00:00",
+      "old_wait_terminal_utc": "2026-10-31T13:22:00.565093+00:00",
+      "old_remaining_numeric_phases": [],
+      "new_wall_budget_seconds": 420,
+      "historical_wall_not_claimed_within_600": true
+    }
+  }
+}

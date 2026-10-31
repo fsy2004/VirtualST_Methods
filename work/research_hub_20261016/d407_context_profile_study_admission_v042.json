@@ -1,0 +1,137 @@
+{
+  "node": {
+    "action": "REAL_FIT",
+    "assumptions": [
+      "D407_LOCAL_SMALL_REAL_FIRST"
+    ],
+    "budget": {
+      "seconds": 300,
+      "bytes": 3221225472,
+      "fit_calls": 2
+    },
+    "controls": [
+      "CLEAN_COUNT",
+      "CONTEXT_UNCONSTRAINED",
+      "CONTEXT_CLEAN",
+      "RIDGE"
+    ],
+    "id": "D407_SAME_MINIMUM_CONTEXT_PROFILE_COMPARISON",
+    "output_contract": {
+      "kind": "REAL_DEVELOPMENT",
+      "scope": "MINIMUM_LOCAL_REAL_RESULT"
+    },
+    "owner": {
+      "effort": "high",
+      "id": "01a1917d-0459-71d1-9e6c-2128341ea36b",
+      "model": "gpt-6.1-sol",
+      "role": "implementation",
+      "write_scope": [
+        "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016",
+        "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\protocols"
+      ]
+    },
+    "permitted_information": {
+      "numeric_cases": [
+        "B1",
+        "D1",
+        "A1"
+      ],
+      "query_inputs": [
+        "H"
+      ]
+    },
+    "premise": {
+      "id": "ActualUnqualifiedGUAndCheckedComposedColdRepair",
+      "version_sha": "b19601d933fe7e96f07fd92f7b76c34bd1992949ce891ba9280e46c87b7d1066"
+    },
+    "premise_key": "f3934ac60ee05278366ed2fb524f391a5fd578a17544858aeb814d197debffc7",
+    "required": true,
+    "required_inputs": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\protocols\\d407_context_profile_study_v042.json",
+        "sha256": "b19601d933fe7e96f07fd92f7b76c34bd1992949ce891ba9280e46c87b7d1066",
+        "bytes": 19399,
+        "scope": "SAME_MINIMUM_CONTEXT_PROFILE_REAL_RESULT",
+        "artifact_id": "EXACT_CONTEXT_PROFILE_STUDY_CARD"
+      }
+    ],
+    "resource_evidence_scope": "Earlier604H primitive pass is historical baseline only; actual ROI job must enforce its OWN OS2GiB/private3GiB/600s guards; no optimizer trajectory inheritance.",
+    "retry_rule": "Old card remains consumed. Fresh source-bound card only after implemented changed finite learning operation and necessary source check; no replay/resume or budget-only extension.",
+    "route": "REAL_DISCRIMINATION",
+    "semantic": {
+      "estimand": "native_raw_count_MSE",
+      "information": [
+        "D407_LOCAL_SMALL_FIRST"
+      ],
+      "learning_operation": "D407_LOCAL_MINIMUM_REAL_INCREMENT",
+      "predictive_operation": "H_ONLY_NATIVE_COUNT",
+      "truth_conditions": [
+        "same_information",
+        "raw_count_mask_zero",
+        "no_server_without_eligible_evidence"
+      ]
+    },
+    "semantic_key": "ff74da4ef3748844b4f30e92c81994d462b1bc1d6e36d3f4868b52b0302323b5",
+    "source_pins": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_context_profile_study_v042.py",
+        "sha256": "f4d48b68333c54c834ba9bedc6cbc80be5d4ea7afdfb716dbbe9e8c2108c5fd6",
+        "bytes": 7327,
+        "scope": "SAME_MINIMUM_CONTEXT_PROFILE_REAL_RESULT",
+        "artifact_id": "CONTEXT_PROFILE_STUDY_EXECUTOR"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_context_profile_solver_v042.py",
+        "sha256": "e0d270367ed2bf4401dbce4317fb5b74218fd2b75cad95bde5897e7dce9b3089",
+        "bytes": 9357,
+        "scope": "CONTEXT_PROFILE_SAME_MODEL",
+        "artifact_id": "CONTEXT_PROFILE_PRODUCER"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_countfield_context_v040.py",
+        "sha256": "ab978f5df9cdf265f618c08080b89ea7707d89a8c68fcfbd0dbe06023ac1ed69",
+        "bytes": 37180,
+        "scope": "CONTEXT_PROFILE_SAME_MODEL",
+        "artifact_id": "UNCHANGED_CONTEXT_MODEL_SOURCE"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_safe_metadata_v042.py",
+        "sha256": "88ab59199181796fd92c4812badc6b3fb6f32044f9b85697736bc3b5354fdbc1",
+        "bytes": 462,
+        "scope": "CONTEXT_PROFILE_SAME_MODEL",
+        "artifact_id": "TAGGED_METADATA_ONLY"
+      }
+    ],
+    "status": "OPEN",
+    "unresolved_joint": "Complete same5-arm fixed real minimum with matched GU/G0 profile learning; qualified C/C0/R/teacher strictly reused",
+    "version": "9a34f983b747b2d6da3c1f9a0b6df6da9f15354d9ed6f53a3b472e9401b06065"
+  },
+  "admission": {
+    "kind": "ACTION_ADMITTED",
+    "attempt": {
+      "id": "d39cea038f5e7a012e6208e0ec86baa597c3b11f92cd4a2cec7be8aab68de3b3",
+      "admission_event_id": "D407.context_profile_study.begin",
+      "node_id": "D407_SAME_MINIMUM_CONTEXT_PROFILE_COMPARISON",
+      "node_version": "351eb26c220fe4e2669b427dd4ad1779c0855cbac828e45cf0748fa9c01165c9",
+      "semantic_key": "ff74da4ef3748844b4f30e92c81994d462b1bc1d6e36d3f4868b52b0302323b5",
+      "premise_key": "6e8fb1b269411bb882e250fce000c1fe5d9e787f64c9f10969385a7a227de6f4",
+      "job": {
+        "card_sha": "b19601d933fe7e96f07fd92f7b76c34bd1992949ce891ba9280e46c87b7d1066",
+        "source_sha": "f4d48b68333c54c834ba9bedc6cbc80be5d4ea7afdfb716dbbe9e8c2108c5fd6",
+        "input_sha": "1c61907057884eb7f59b57064f85cef4bf55359f527ae874406dfd98324fb041",
+        "config_sha": "3edc35377eea1ad5888bee32542219fd88497b00f21517b49712ac6d74ace96c",
+        "protocol_id": "D407_MINI_COUNT_HASH256_POOLED768_V042_ROI6"
+      },
+      "job_key": "ba7b4b792e6fdd4da8e0f32f2ff61375d066ce1b1b4676efabb8d39c80a08b3e",
+      "ordinal": 1,
+      "status": "RESERVED",
+      "real_fit": true,
+      "parent_versions": {
+        "D407_REQUIREMENT_V1": "4a251885b13999b278a36dabe80f96efa2de1b8a8574001e1097a923fc2022c2",
+        "D407_CONTEXT_PROFILE_IMPLEMENTATION": "a82ee4656b3c6538a82fccc915d23ffc1209a8c913338b550958447fbd2f39c0"
+      }
+    },
+    "dispatch_allowed": true,
+    "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+  }
+}

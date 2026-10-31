@@ -1,33 +1,36 @@
 # VirtualST research plan
 
-Version21.17 / D407 LOCAL small real increment after substantive learning repair.
-Both full scientific goals/confirmation/manuscript/repro remain ACTIVE_UNPROVEN.
-Same graph182/owner epoch3, root41/app31 and nextreviews45/35 unchanged.
+Version21.18 / D407 first minimum LOCAL real increment MEASURED.
+Both full scientific goals/independent confirmation/manuscript/repro UNPROVEN.
+Same graph214/owner epoch3, root41/app31/nextreviews45/35 unchanged.
 
-Construction/necessary checks -> minimum LOCAL real increment -> expansion only
-on actual advantage; exact-minimum fallback only on actual resource inability.
-OldallF3/full13538/99min qualification stays HELD, not automatic prerequisites.
+Fixed small-input A1 patient-out/ROI36/hash256/seed405 five-arm LOCAL study
+completed: C rawMSE1.4897356 vs frozen pool best cleanGNN1.8875812, gain21.077%;
+C0-removal gain73.948%. All5 met original declared head/local criteria, H-only
+predictions sealed before queryRNA, independent saved-only fsum PASS.
+This is ONE adaptive source individual/ROI and conditional small gene panel,
+not full-input/grouped final success, independent confirmation or global ranking.
 
-Fixed minimum: H-only-selected complete6x6-grid ROIs36H each, hash256 genes,
-frozen pooled768+2 geometry, B1/D1 train72H/A1 query36H, seed405,5 arms.
-Raw count/mask/zeros/FP64, train2-only scaler and all ROI supports retained.
-Small adaptive input variant does not discharge full-input/final evidence.
+Necessary learning was actually constructed/repaired: same-law state-curvature
+original-coordinate teacher and separate monotone native-profile Count/G
+consumers. No theta penalty added; original constraints/weights/FP64/probes/
+seed/ROI/panel/model capacities preserved. Same new learner matched C/C0 and
+GU/G0; strict canonical teacher/data/spec/byte lineage retained. Full failed
+optimization/resource/metadata history and honest wall budgets remain.
 
-State-curvature original-coordinate block proximal learning + exact moments
-was actually constructed/implemented/checked without objective/constraint/
-threshold change. Teacher andC qualified; ridge returned on this same minimum.
-C0 then hit actual OS2GiB reserve despite stable~1.55GB private memory. A
-separate remaining-only cold controller waited within original remaining451s,
-then ended with no numeric child atavailable1.235GB. No queryRNA/score/gain.
+D407: construction/checks -> minimum LOCAL true increment -> proportionate
+next evidence only on signal. Small local gate now has measured scoped signal.
+Old minimum resource fallback PARKED because completed locally. Server/full-data
+expansion still HELD/unapproved; oldfullF3/13538/99min not automatic queue.
 
-Current numerical jobs ALL TERMINAL, cards consumed. Preserve returned
-qualified teacher/C/R; do not restart or load partial C0 state. Finish only
-missing C0/GU/G0 plus saved-query/score at a fresh, safely admitted resource
-opportunity. User cannot free local memory now: no app closure/floor change.
-Server expansion still blocked by absent gain. Exact-minimum fallback has
-actual resource evidence but is HELD without explicit connection/transfer/
-compute authorization; no automatic request/queue. No install/new encoder/
-prefix, no C1/EH or old44/S0. See STATE and current source/resource records.
+Next prepare locked B1 thenD1 local grouped consistency, SAME frozen method/
+ROIs/panel/seed/reference pool, fold-specific training preprocessing/teacher;
+freeze proper new cards before outcome access. No source/hyper/ROI/genes/
+reference switching to maximize A1 result. Aggregate uses ratio of equal
+patient mean risks and min aggregate reference risk, not mean per-case minima.
+No new numerical fold/server job launched yet. C1/EH and old44/S0 remain sealed/
+frozen. Detailed result/provenance/limits: STATE, HANDOFF and
+work/research_hub_20261016/d407_A1_ROI256_development_result_v042.json.
 Historical L3 below is provenance where superseded by current D407 frontier.
 
 ## L0 — Two connected outcomes, still UNPROVEN

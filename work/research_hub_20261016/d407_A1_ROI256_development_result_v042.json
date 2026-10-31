@@ -1,0 +1,204 @@
+{
+  "kind": "REAL_DEVELOPMENT",
+  "synthetic": false,
+  "comparison": {
+    "protocol_sha": "b19601d933fe7e96f07fd92f7b76c34bd1992949ce891ba9280e46c87b7d1066",
+    "panel_sha": "e3beff483d7bdf84c4f23f1980d4ecbf9c43e6b549716f7e29329ca722499405",
+    "information_sha": "26c9c40e4c41062ad1ac464ec0ce424404a661cc73686cd23ef797fbbfbfaf42",
+    "reference_identity": "cda4ea585a0a16f234e89010ec909de8fb2736a274380eb1001d703dd6e5be82",
+    "candidate_source_sha": "0845829bd20e008f5a64af20aafa2d3db37f92f6d4b971871a47a124b79cfd16",
+    "reference_source_sha": "5c87ab6c9a826805bfad7722a0958a73ec068a173f0da28ba9be10b2135acfc2",
+    "estimand": "native_raw_count_MSE",
+    "units": "raw_count_squared",
+    "direction": "lower",
+    "aggregation": "equal_independent_group_mean",
+    "group_unit": "patient",
+    "target_transform": "none",
+    "candidate_metric": "native_raw_count_MSE",
+    "reference_metric": "native_raw_count_MSE",
+    "candidate_units": "raw_count_squared",
+    "reference_units": "raw_count_squared",
+    "candidate_by_group": {
+      "HER2ST_SOURCE_INDIVIDUAL_A1_ROI6_HASH256": 1.489735617446498
+    },
+    "reference_by_group": {
+      "HER2ST_SOURCE_INDIVIDUAL_A1_ROI6_HASH256": 1.8875812082084933
+    },
+    "prospective": true,
+    "prospective_scope": "Source/card/panel/ROI/reference/criteria fixed before THIS query result; historically adaptive development material",
+    "independent_groups": false,
+    "strongest_distinct_reference": false,
+    "matched_information": true,
+    "adequate_fitting": true,
+    "fitting_scope": "Original finite local/head qualification, not global nonconvex optimization proof",
+    "controls_complete": true,
+    "reference_pool": [
+      "GU",
+      "G0",
+      "R"
+    ],
+    "reference_winner": "G0",
+    "patient_count": 1,
+    "ROI_count": 1,
+    "genes": 256,
+    "H": 36,
+    "measured_zero_entries": 7295,
+    "observed_entries": 9216,
+    "scope": "SMALL_INPUT_ADAPTIVE_DEVELOPMENT_NOT_FULL_PANEL_OR_CONFIRMATION"
+  },
+  "score": {
+    "status": "ACTUAL_ADAPTIVE_SMALL_ROI_RESULT",
+    "risks": {
+      "C": 1.489735617446498,
+      "C0": 5.718392754315342,
+      "GU": 3.2015798033215472,
+      "G0": 1.8875812082084933,
+      "R": 9.763605852889201
+    },
+    "reference_pool": [
+      "GU",
+      "G0",
+      "R"
+    ],
+    "conservative_reference": 1.8875812082084933,
+    "gain": 0.21077005271714444,
+    "removal_gain": 0.7394835084871916,
+    "advance": true,
+    "query": "A1",
+    "genes": 256,
+    "H": 36,
+    "raw_observed_entries": 9216,
+    "observed_zero_entries": 7295,
+    "scope": "ONE adaptive patient-out complete small ROI and hash panel; no full-panel/independent confirmation",
+    "final_goals": "BOTH_ACTIVE_UNPROVEN",
+    "saved_only_recheck": "PASS"
+  },
+  "qualifications": {
+    "C": {
+      "status": "QUALIFIED_RETURNED_MODEL",
+      "seconds": 4.422000000005937,
+      "probe": {
+        "scope": "UNCHANGED fixed-head original .05/backtrack feasible decrease diagnostic; no global KKT",
+        "feasible_trials": 10,
+        "maximum_raw_risk_scaled_decrease": 5.642461458400542e-13
+      }
+    },
+    "C0": {
+      "status": "QUALIFIED_RETURNED_MODEL",
+      "seconds": 17.625,
+      "probe": {
+        "scope": "UNCHANGED fixed-head original .05/backtrack feasible decrease diagnostic; no global KKT",
+        "feasible_trials": 10,
+        "maximum_raw_risk_scaled_decrease": 6.0752979612356345e-05
+      }
+    },
+    "GU": {
+      "status": "QUALIFIED_RETURNED_MODEL",
+      "seconds": 20.328000000008615,
+      "diagnostic": {
+        "scope": "local_projected_fixed_head_NO_global_neural_convergence",
+        "step": 0.02,
+        "objective_units": "raw_count_MSE",
+        "objective_scale": 1.885768745866402,
+        "feasible_linear_descent": 0.00017624610835098497,
+        "projected_delta_L2": 0.0018774776075947506,
+        "maximum_relative_box_step": 9.563020534291908e-06,
+        "native_f_gradient_norm": 0.030058568008627874,
+        "auxiliary_gradient_norm": 0.0,
+        "raw_risk_scaled_descent": 9.346114614388205e-05
+      },
+      "native_attempts": 86,
+      "native_attempt_cap": 100,
+      "cold_prefix": {
+        "spec": {
+          "width": 64,
+          "heads": 4,
+          "query_chunk": 64,
+          "key_chunk": 128,
+          "distill_steps": 100,
+          "native_steps": 1,
+          "backtracks": 10,
+          "step": 0.02,
+          "parameter_bound": 8.0,
+          "native_upper": 10000.0,
+          "native_ridge": 0.01,
+          "native_qp_steps": 4096,
+          "gene_block": 64,
+          "trust_delta": 0.05,
+          "seed": 405
+        },
+        "distillation_steps_returned": 100,
+        "native_attempts": 1,
+        "original_source": "UNCHANGED_CONTEXT_PRODUCER"
+      }
+    },
+    "G0": {
+      "status": "QUALIFIED_RETURNED_MODEL",
+      "seconds": 13.203000000008615,
+      "diagnostic": {
+        "scope": "local_projected_fixed_head_NO_global_neural_convergence",
+        "step": 0.02,
+        "objective_units": "raw_count_MSE",
+        "objective_scale": 1.885768745866402,
+        "feasible_linear_descent": 0.00017368145424708831,
+        "projected_delta_L2": 0.0018637674439000611,
+        "maximum_relative_box_step": 9.937036909989615e-06,
+        "native_f_gradient_norm": 0.04274934714519469,
+        "auxiliary_gradient_norm": 0.0,
+        "raw_risk_scaled_descent": 9.210114157836023e-05
+      },
+      "native_attempts": 86,
+      "native_attempt_cap": 100,
+      "cold_prefix": {
+        "spec": {
+          "width": 64,
+          "heads": 4,
+          "query_chunk": 64,
+          "key_chunk": 128,
+          "distill_steps": 100,
+          "native_steps": 1,
+          "backtracks": 10,
+          "step": 0.02,
+          "parameter_bound": 8.0,
+          "native_upper": 10000.0,
+          "native_ridge": 0.01,
+          "native_qp_steps": 4096,
+          "gene_block": 64,
+          "trust_delta": 0.05,
+          "seed": 405
+        },
+        "distillation_steps_returned": 0,
+        "native_attempts": 1,
+        "original_source": "UNCHANGED_CONTEXT_PRODUCER"
+      }
+    }
+  },
+  "saved_only_check": {
+    "status": "PASS",
+    "source": "ONLY_SAVED_PREDICTIONS_SCORE_PACKAGE_MODELS_AS_OPAQUE_BYTES_AND_METADATA",
+    "original_input_reads": 0,
+    "model_imports": 0,
+    "fits": 0,
+    "parameters_updated": 0,
+    "sum_method": "independent_python_math_fsum_squared_errors",
+    "risks": {
+      "C": 1.489735617446498,
+      "C0": 5.718392754315342,
+      "GU": 3.201579803321547,
+      "G0": 1.8875812082084933,
+      "R": 9.763605852889201
+    },
+    "reference_winner": "G0",
+    "gain": 0.21077005271714444,
+    "removal_gain": 0.7394835084871916,
+    "observed_entries": 9216,
+    "measured_zero_entries": 7295,
+    "predictions_sealed_before_scoring": true,
+    "source_seal_sha": "a685b779122385add6e7342fad468be4283aa54338480379f890a1581e3a9a69",
+    "saved_package_sha": "ab79d91f5a62668512c67da492a2e0f324093fe8e210da84134fc76bd1721d0b",
+    "scientific_scope": "ONE_ADAPTIVE_PATIENT_SMALL_ROI_HASH256_DEVELOPMENT_ONLY",
+    "full_goals": "BOTH_ACTIVE_UNPROVEN"
+  },
+  "metadata_inf": "Tagged only; model native unboundedness unchanged",
+  "current_scientific_goals": "BOTH_ACTIVE_UNPROVEN"
+}

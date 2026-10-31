@@ -1,0 +1,104 @@
+{
+  "node": {
+    "action": "REPAIR_SOURCE",
+    "assumptions": [
+      "EXACT_EXPONENTIAL_FAMILY_MOMENTS"
+    ],
+    "budget": {
+      "bytes": 3221225472,
+      "fit_calls": 0,
+      "seconds": 1800
+    },
+    "controls": [
+      "EXISTING_AD_GRADIENT",
+      "POTTS_AND_FULLPAIR",
+      "WEIGHTS_PENALTY_ONCE"
+    ],
+    "id": "D407_CONTEXT_PROFILE_IMPLEMENTATION",
+    "output_contract": {
+      "kind": "SOURCE_TEST",
+      "scope": "CONTEXT_PROFILE_SAME_MODEL"
+    },
+    "owner": {
+      "effort": "high",
+      "id": "01a1917d-0459-71d1-9e6c-2128341ea36b",
+      "model": "gpt-6.1-sol",
+      "role": "implementation",
+      "write_scope": [
+        "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016"
+      ]
+    },
+    "permitted_information": {
+      "numeric_cases": [],
+      "query_inputs": [
+        "H"
+      ]
+    },
+    "premise": {
+      "id": "ActualGUNativeGradientAndInfMetadataBoundary",
+      "version_sha": "86869ee30bfaab0fa27c0fb6e015d4a49a7695f470a657a6fce457dbdbc7e24e"
+    },
+    "premise_key": "7018b3249d243490caadb8f8d48fc5964b4f2b6a1461d0718c69fee5c59ef8cd",
+    "required": true,
+    "required_inputs": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_GU_saved_model_qualification_v042.json",
+        "sha256": "3b473464f48674783b817df86339cf05b86b550510230d7b68ba63270a0559e7",
+        "bytes": 5617,
+        "scope": "CONTEXT_NATIVE_PROFILE",
+        "artifact_id": "ACTUAL_CONTEXT_RESIDUAL"
+      }
+    ],
+    "route": "INTEGRATION",
+    "semantic": {
+      "estimand": "native_raw_count_MSE",
+      "information": [
+        "UNCHANGED_FROZEN_Q_H_FIELDS"
+      ],
+      "learning_operation": "ExactCompiledMomentGradient",
+      "predictive_operation": "UNCHANGED_COUNT_FIELD",
+      "truth_conditions": [
+        "same_values_gradients",
+        "same_constraint_penalties",
+        "no_AD_tree_tape"
+      ]
+    },
+    "semantic_key": "aa4b77da2cf8795e048c7099ecf870d833e415baf6127edc6ea8c430d86a9c6f",
+    "source_pins": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_countfield_context_v040.py",
+        "sha256": "ab978f5df9cdf265f618c08080b89ea7707d89a8c68fcfbd0dbe06023ac1ed69",
+        "bytes": 37180,
+        "scope": "CONTEXT_NATIVE_PROFILE",
+        "artifact_id": "CONTEXT_PROFILE_PRODUCER"
+      }
+    ],
+    "status": "OPEN",
+    "unresolved_joint": "Cold composed context prefix1+profile remaining99, exact original objective/box/head/local criterion, safe tagged infinity metadata",
+    "version": "fba5f8696640ccd9a273e40ba08663151d99b9d9c27291758157cedf1764c49f"
+  },
+  "admission": {
+    "kind": "ACTION_ADMITTED",
+    "attempt": {
+      "id": "987f97de96e5ea03fb5cd32d68dca8079f412d216fab830ba7d76511957edc7a",
+      "admission_event_id": "D407.context_profile.begin",
+      "node_id": "D407_CONTEXT_PROFILE_IMPLEMENTATION",
+      "node_version": "2bfc4b529c274257c28b546a6e2c0e91b94b0fe9f91cac5c16c8aa9e69084c3d",
+      "semantic_key": "aa4b77da2cf8795e048c7099ecf870d833e415baf6127edc6ea8c430d86a9c6f",
+      "premise_key": "05833af030a3c83485d0c9a2e6e1eca52a26ec36c27c6764cf4458b0a364f59e",
+      "job": {
+        "card_sha": "e9fea2f98d61ba007626a09ff16d2ee0edd50e9295793267d8607826938dda1e",
+        "source_sha": "ab978f5df9cdf265f618c08080b89ea7707d89a8c68fcfbd0dbe06023ac1ed69",
+        "input_sha": "3b473464f48674783b817df86339cf05b86b550510230d7b68ba63270a0559e7",
+        "config_sha": "8102e9d6a496cf021377664be7c89eb338244b0a9a5664d647f3716466312149"
+      },
+      "job_key": "96eb76b76d382f72f4cfa53d55580cc2c5067b8a1402f9c90ccec3864e3e00f4",
+      "ordinal": 1,
+      "status": "RESERVED",
+      "real_fit": false,
+      "parent_versions": {}
+    },
+    "dispatch_allowed": true,
+    "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+  }
+}

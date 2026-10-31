@@ -1,0 +1,183 @@
+{
+  "status": "QUALIFIED_RETURNED_MODEL",
+  "arm": "C",
+  "state": {
+    "file": "C.pt",
+    "sha256": "ed253d0dca9c2ad81f0afc835659a1897f9b93c2c97e8cbea65a2c17f2860b22",
+    "bytes": 74320
+  },
+  "report": {
+    "teacher": {
+      "status": "QUALIFIED_SHARED_TEACHER_REUSED",
+      "bundle_identity": "22305d1f8a8882d012cbfd96315ea6aa1d3068bf60a2ef1d88bc4f9bcac4fe9a"
+    },
+    "native": {
+      "initial": 1.8352580705427053,
+      "final": 1.8352580705427053,
+      "events": [],
+      "certificate": {
+        "outputs": 256,
+        "observed_entries": 18176,
+        "guarded_excess_upper_bound": 7.525077383246761e-05,
+        "reference_energy": 5.009416877292718,
+        "maximum_output_normalized": 0.0007289885858143789,
+        "aggregate_normalized": 1.5021862958455961e-05,
+        "effective_penalty": 3.90625e-05,
+        "raw_risk_scale": 1.8857687458664016,
+        "worst_gene_index": 228,
+        "blocks": [
+          {
+            "begin": 0,
+            "end": 64,
+            "outputs": 64,
+            "observed_entries": 4544,
+            "sweeps": 8,
+            "certificate_probes": [
+              0,
+              4,
+              8
+            ],
+            "direct_candidates_selected": 27,
+            "accepted_gene_updates": 452,
+            "guarded_excess_upper_bound": 1.813730915645037e-05,
+            "reference_energy": 1.1190805648092907,
+            "aggregate_normalized": 1.620733102405479e-05,
+            "maximum_output_normalized": 0.00044061163606597993,
+            "worst_gene_index": 31,
+            "worst_gene_upper_bound": 2.440737750018553e-06,
+            "worst_gene_reference_energy": 0.005539430986913523,
+            "maximum_raw_upper_bound_gene_index": 31,
+            "maximum_raw_upper_bound": 2.440737750018553e-06,
+            "block_adequate": true
+          },
+          {
+            "begin": 64,
+            "end": 128,
+            "outputs": 64,
+            "observed_entries": 4544,
+            "sweeps": 16,
+            "certificate_probes": [
+              0,
+              4,
+              8,
+              16
+            ],
+            "direct_candidates_selected": 22,
+            "accepted_gene_updates": 931,
+            "guarded_excess_upper_bound": 4.923557273969525e-08,
+            "reference_energy": 1.9292058128251635,
+            "aggregate_normalized": 2.5521161305021053e-08,
+            "maximum_output_normalized": 1.2367061195909205e-06,
+            "worst_gene_index": 83,
+            "worst_gene_upper_bound": 9.335102458674285e-09,
+            "worst_gene_reference_energy": 0.007548359558342094,
+            "maximum_raw_upper_bound_gene_index": 85,
+            "maximum_raw_upper_bound": 1.2262396217608887e-08,
+            "block_adequate": true
+          },
+          {
+            "begin": 128,
+            "end": 192,
+            "outputs": 64,
+            "observed_entries": 4544,
+            "sweeps": 8,
+            "certificate_probes": [
+              0,
+              4,
+              8
+            ],
+            "direct_candidates_selected": 28,
+            "accepted_gene_updates": 441,
+            "guarded_excess_upper_bound": 2.5803559727323352e-05,
+            "reference_energy": 0.8217994388172273,
+            "aggregate_normalized": 3.139885294210113e-05,
+            "maximum_output_normalized": 0.0006675548340806758,
+            "worst_gene_index": 144,
+            "worst_gene_upper_bound": 3.4484928647111803e-06,
+            "worst_gene_reference_energy": 0.005165857078183364,
+            "maximum_raw_upper_bound_gene_index": 131,
+            "maximum_raw_upper_bound": 4.366082532572337e-06,
+            "block_adequate": true
+          },
+          {
+            "begin": 192,
+            "end": 256,
+            "outputs": 64,
+            "observed_entries": 4544,
+            "sweeps": 8,
+            "certificate_probes": [
+              0,
+              4,
+              8
+            ],
+            "direct_candidates_selected": 22,
+            "accepted_gene_updates": 481,
+            "guarded_excess_upper_bound": 3.12606693759542e-05,
+            "reference_energy": 1.139331060841037,
+            "aggregate_normalized": 2.7437739960216695e-05,
+            "maximum_output_normalized": 0.0007289885858143789,
+            "worst_gene_index": 228,
+            "worst_gene_upper_bound": 4.8687353631731845e-06,
+            "worst_gene_reference_energy": 0.006678753903580189,
+            "maximum_raw_upper_bound_gene_index": 228,
+            "maximum_raw_upper_bound": 4.8687353631731845e-06,
+            "block_adequate": true
+          }
+        ],
+        "worst_blocks": [
+          {
+            "gene_index": 31,
+            "ratio": 0.00044061163606597993
+          },
+          {
+            "gene_index": 83,
+            "ratio": 1.2367061195909205e-06
+          },
+          {
+            "gene_index": 144,
+            "ratio": 0.0006675548340806758
+          },
+          {
+            "gene_index": 228,
+            "ratio": 0.0007289885858143789
+          }
+        ],
+        "sweeps": [
+          8,
+          16,
+          8,
+          8
+        ],
+        "declared_sweep_cap": 4096,
+        "total_sweeps": 40,
+        "certificate_calls": 13,
+        "direct_solve_batches": 4,
+        "quadratic_gene_sweeps": 2560,
+        "status": "HEAD_ADEQUATE",
+        "scope": "fixed current H-only gamma bounded convex raw-native coefficient solve",
+        "backend": "same_adaptive_native_head_v041_cached_features"
+      },
+      "minimum_local_probe": {
+        "scope": "UNCHANGED fixed-head original .05/backtrack feasible decrease diagnostic; no global KKT",
+        "feasible_trials": 10,
+        "maximum_raw_risk_scaled_decrease": 5.642461458400542e-13
+      },
+      "status": "LOCAL_FINITE_DIAGNOSTICS_QUALIFIED"
+    },
+    "optimizer": {
+      "source_sha": "d9a1ad381e8ceb0a6605ee2b0835af79269dda573c3fee7d92b06349a8d51523",
+      "secant": "heuristic_inexact_profile_NOT_exact_Hessian",
+      "probe_every5": true,
+      "outer_cap": 100,
+      "alpha_min": 1e-06,
+      "alpha_max": 100.0,
+      "original_objective_Armijo": true,
+      "original_head_criteria": true
+    },
+    "scientific_status": "BOTH_ACTIVE_UNPROVEN"
+  },
+  "cold_seed405": true,
+  "partial_prior_state_loaded": false,
+  "seconds": 4.422000000005937,
+  "query_RNA_reads": 0
+}

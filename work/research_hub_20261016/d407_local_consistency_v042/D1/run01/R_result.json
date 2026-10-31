@@ -1,0 +1,45 @@
+{
+  "status": "QUALIFIED_RETURNED_MODEL",
+  "phase": "R",
+  "query": "D1",
+  "train": [
+    "A1",
+    "B1"
+  ],
+  "state": {
+    "file": "R.pt",
+    "sha256": "0d6fec44f892dc8cce5f4b18c8d952497dc40ce52251faa3885abe2402ceff1b",
+    "bytes": 1581080
+  },
+  "report": {
+    "objective": "original source-entry masked raw-count SSE + ridge/G * slope norm squared; intercept unpenalized",
+    "ridge": 0.01,
+    "effective_penalty": 3.90625e-05,
+    "native_rows": 72,
+    "outputs": 256,
+    "observed_entries": 18432,
+    "observed_zero_entries": 15319,
+    "source_entries": {
+      "HER2ST_2021_A": 9216,
+      "HER2ST_2021_B": 9216
+    },
+    "all_native_H_rows_used": true,
+    "mask_patterns": 1,
+    "factorizations": 1,
+    "groups": [
+      {
+        "outputs": 256,
+        "observed_rows": 72,
+        "solve_dimension": 72,
+        "method": "dual",
+        "objective": 0.002023330891425411
+      }
+    ],
+    "original_objective": 0.002023330891425411,
+    "max_slope_gradient": 1.0293144375034258e-16,
+    "max_intercept_gradient": 1.108342611482252e-17,
+    "gene_chunk": 128
+  },
+  "seconds": 6.3289999999979045,
+  "query_numeric_target_read": false
+}

@@ -1,0 +1,217 @@
+{
+  "node": {
+    "action": "REAL_FIT",
+    "assumptions": [
+      "D407_LOCAL_SMALL_REAL_FIRST"
+    ],
+    "budget": {
+      "seconds": 600,
+      "bytes": 3221225472,
+      "fit_calls": 6
+    },
+    "controls": [
+      "CLEAN_COUNT",
+      "CONTEXT_UNCONSTRAINED",
+      "CONTEXT_CLEAN",
+      "RIDGE"
+    ],
+    "id": "D407_LOCKED_LOCAL_FOLD_B1",
+    "output_contract": {
+      "kind": "REAL_DEVELOPMENT",
+      "scope": "LOCKED_LOCAL_FOLD_REAL_RESULT"
+    },
+    "owner": {
+      "effort": "high",
+      "id": "01a1917d-0459-71d1-9e6c-2128341ea36b",
+      "model": "gpt-6.1-sol",
+      "role": "implementation",
+      "write_scope": [
+        "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016",
+        "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\protocols"
+      ]
+    },
+    "permitted_information": {
+      "numeric_cases": [
+        "B1",
+        "D1",
+        "A1"
+      ],
+      "query_inputs": [
+        "H"
+      ]
+    },
+    "premise": {
+      "id": "JointFrozenSameMethodB1ThenD1_NoOutcomeSelection",
+      "version_sha": "2852c2a91e339724caca20363ff0f16d9e28a7f312338d302d2ea012cc5415f9"
+    },
+    "premise_key": "6e8fb1b269411bb882e250fce000c1fe5d9e787f64c9f10969385a7a227de6f4",
+    "required": true,
+    "required_inputs": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\protocols\\d407_B1_local_consistency_v042.json",
+        "sha256": "9ebc0208792c4f5ed1bb56ccf33ae4c4546ab75245bbb7469ffa4a5779417745",
+        "bytes": 10159,
+        "scope": "LOCKED_LOCAL_FOLD_REAL_RESULT",
+        "artifact_id": "FROZEN_B1_CARD"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\protocols\\d407_B1_D1_joint_freeze_v042.json",
+        "sha256": "2852c2a91e339724caca20363ff0f16d9e28a7f312338d302d2ea012cc5415f9",
+        "bytes": 9901,
+        "scope": "BEFORE_BOTH_OUTCOMES",
+        "artifact_id": "JOINT_B1_D1_FREEZE"
+      }
+    ],
+    "resource_evidence_scope": "Earlier604H primitive pass is historical baseline only; actual ROI job must enforce its OWN OS2GiB/private3GiB/600s guards; no optimizer trajectory inheritance.",
+    "retry_rule": "Old card remains consumed. Fresh source-bound card only after implemented changed finite learning operation and necessary source check; no replay/resume or budget-only extension.",
+    "route": "REAL_DISCRIMINATION",
+    "semantic": {
+      "estimand": "native_raw_count_MSE",
+      "information": [
+        "D407_LOCAL_SMALL_FIRST"
+      ],
+      "learning_operation": "D407_LOCAL_MINIMUM_REAL_INCREMENT",
+      "predictive_operation": "H_ONLY_NATIVE_COUNT",
+      "truth_conditions": [
+        "same_information",
+        "raw_count_mask_zero",
+        "no_server_without_eligible_evidence"
+      ]
+    },
+    "semantic_key": "ff74da4ef3748844b4f30e92c81994d462b1bc1d6e36d3f4868b52b0302323b5",
+    "source_pins": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_fold_consistency_v042.py",
+        "sha256": "687400aa8572190a93622c34c321adba96cbe703aef8d3105f625cc62afbc934",
+        "bytes": 14654,
+        "scope": "LOCKED_LOCAL_FOLD_REAL_RESULT",
+        "artifact_id": "LOCKED_FOLD_EXECUTOR"
+      },
+      {
+        "path": "work/research_hub_20261016/d407_minimum_fit_v042.py",
+        "sha256": "09c5434d50e19e432ff0dcb12dba20bfcbf35b557cec7149d369824bf9e35176",
+        "artifact_id": "METHOD_d407_minimum_fit_v042.py",
+        "scope": "FROZEN_A1_METHOD_UNCHANGED"
+      },
+      {
+        "path": "work/research_hub_20261016/d407_minimum_data_v042.py",
+        "sha256": "8d55a691d245079d2b25130a9ef2065b4f52b2e496b36abcb04bb3c2665d0172",
+        "artifact_id": "METHOD_d407_minimum_data_v042.py",
+        "scope": "FROZEN_A1_METHOD_UNCHANGED"
+      },
+      {
+        "path": "work/research_hub_20261016/d405_full_descriptor_ridge_v040.py",
+        "sha256": "3dd1b3f2febd148dc8bd6a235890ae2e205bee870a10dbfaca626e001d330d9e",
+        "artifact_id": "METHOD_d405_full_descriptor_ridge_v040.py",
+        "scope": "FROZEN_A1_METHOD_UNCHANGED"
+      },
+      {
+        "path": "work/research_hub_20261016/d406_count_context_qualification_v041.py",
+        "sha256": "ee7a1a563eee4ddea36e701abaa9678695cab3b0ee7d303e9cd3c5d492e26bc8",
+        "artifact_id": "METHOD_d406_count_context_qualification_v041.py",
+        "scope": "FROZEN_A1_METHOD_UNCHANGED"
+      },
+      {
+        "path": "work/research_hub_20261016/d406_worker_contract_v042.py",
+        "sha256": "8ebed132019a0b36d1df8489b7e1263e7ceb325f4b87543a1908b2dc4faa0bb8",
+        "artifact_id": "METHOD_d406_worker_contract_v042.py",
+        "scope": "FROZEN_A1_METHOD_UNCHANGED"
+      },
+      {
+        "path": "work/research_hub_20261016/d405_countfield_whole_v040.py",
+        "sha256": "4c1c284147086014fbcf3eb317f0c2acf68c1349f0c354ca51d266a8d798921c",
+        "artifact_id": "METHOD_d405_countfield_whole_v040.py",
+        "scope": "FROZEN_A1_METHOD_UNCHANGED"
+      },
+      {
+        "path": "work/research_hub_20261016/d405_countfield_context_v040.py",
+        "sha256": "ab978f5df9cdf265f618c08080b89ea7707d89a8c68fcfbd0dbe06023ac1ed69",
+        "artifact_id": "METHOD_d405_countfield_context_v040.py",
+        "scope": "FROZEN_A1_METHOD_UNCHANGED"
+      },
+      {
+        "path": "work/research_hub_20261016/d406_fit_control_v041.py",
+        "sha256": "b4e016971029dc807e756962547ede36b6b75171837cf3686da73ec6d88ae0bb",
+        "artifact_id": "METHOD_d406_fit_control_v041.py",
+        "scope": "FROZEN_A1_METHOD_UNCHANGED"
+      },
+      {
+        "path": "work/research_hub_20261016/d406_teacher_H_solver_v041.py",
+        "sha256": "26921489cfa93694b0ee661e25bccc0886c4c05202b7b795a04e532a1c3a3913",
+        "artifact_id": "METHOD_d406_teacher_H_solver_v041.py",
+        "scope": "FROZEN_A1_METHOD_UNCHANGED"
+      },
+      {
+        "path": "work/research_hub_20261016/d406_adaptive_native_head_v041.py",
+        "sha256": "d9e6bdd9273ec4dfdace7bf94365273a141c37d1e1ef55b4158580ef515a3770",
+        "artifact_id": "METHOD_d406_adaptive_native_head_v041.py",
+        "scope": "FROZEN_A1_METHOD_UNCHANGED"
+      },
+      {
+        "path": "work/research_hub_20261016/d407_exact_h_moments_v042.py",
+        "sha256": "0c7cfbebb5026d415990b4b8a457e16072f0a18e46c66cbb804d159ed4960841",
+        "artifact_id": "METHOD_d407_exact_h_moments_v042.py",
+        "scope": "FROZEN_A1_METHOD_UNCHANGED"
+      },
+      {
+        "path": "work/research_hub_20261016/d407_gram_h_solver_v042.py",
+        "sha256": "4927148ed49aaed0a84cd63a2b24f72f9294a4d81d8cc9d586d3768d8af07c3d",
+        "artifact_id": "METHOD_d407_gram_h_solver_v042.py",
+        "scope": "FROZEN_A1_METHOD_UNCHANGED"
+      },
+      {
+        "path": "work/research_hub_20261016/d407_native_profile_solver_v042.py",
+        "sha256": "d9a1ad381e8ceb0a6605ee2b0835af79269dda573c3fee7d92b06349a8d51523",
+        "artifact_id": "METHOD_d407_native_profile_solver_v042.py",
+        "scope": "FROZEN_A1_METHOD_UNCHANGED"
+      },
+      {
+        "path": "work/research_hub_20261016/d407_context_profile_study_v042.py",
+        "sha256": "f4d48b68333c54c834ba9bedc6cbc80be5d4ea7afdfb716dbbe9e8c2108c5fd6",
+        "artifact_id": "METHOD_d407_context_profile_study_v042.py",
+        "scope": "FROZEN_A1_METHOD_UNCHANGED"
+      },
+      {
+        "path": "work/research_hub_20261016/d407_context_profile_solver_v042.py",
+        "sha256": "e0d270367ed2bf4401dbce4317fb5b74218fd2b75cad95bde5897e7dce9b3089",
+        "artifact_id": "METHOD_d407_context_profile_solver_v042.py",
+        "scope": "FROZEN_A1_METHOD_UNCHANGED"
+      },
+      {
+        "path": "work/research_hub_20261016/d407_safe_metadata_v042.py",
+        "sha256": "88ab59199181796fd92c4812badc6b3fb6f32044f9b85697736bc3b5354fdbc1",
+        "artifact_id": "METHOD_d407_safe_metadata_v042.py",
+        "scope": "FROZEN_A1_METHOD_UNCHANGED"
+      }
+    ],
+    "status": "OPEN",
+    "unresolved_joint": "Fixed same-method local patient-out B1 raw-MSE with fresh train2 learned preprocessing/teacher; no retuning",
+    "version": "351eb26c220fe4e2669b427dd4ad1779c0855cbac828e45cf0748fa9c01165c9",
+    "locked_order_index": 0
+  },
+  "admission": {
+    "kind": "ACTION_ADMITTED",
+    "attempt": {
+      "id": "299855508ea84acea46d201a2efa9f01cd5ad6d937dc4dd64bcc1e230de84302",
+      "admission_event_id": "D407.locked_B1.begin",
+      "node_id": "D407_LOCKED_LOCAL_FOLD_B1",
+      "node_version": "cdff221535bf9bf9ea44e1f2ab1a9dc5138b3aa0793f82449a45630ad61eb922",
+      "semantic_key": "ff74da4ef3748844b4f30e92c81994d462b1bc1d6e36d3f4868b52b0302323b5",
+      "premise_key": "4a1b36d6d4a4a5d480ad582308d233fb872b7f26a099aede23ee9155d5297ace",
+      "job": {
+        "card_sha": "9ebc0208792c4f5ed1bb56ccf33ae4c4546ab75245bbb7469ffa4a5779417745",
+        "source_sha": "687400aa8572190a93622c34c321adba96cbe703aef8d3105f625cc62afbc934",
+        "input_sha": "a840df13aa5b556dd545da57bdf199a09c7e0745e31134d64ea8448d82a154c8",
+        "config_sha": "730a87418250fee695c46331eeeabbe58ad0fe3a66da80bbb62b1f468291141c",
+        "protocol_id": "D407_LOCKED_B1_LOCAL_CONSISTENCY"
+      },
+      "job_key": "aa93ab4c3ea51b6d58e2e20dcfd0f9c9bb918eb28104a24fd3e51098a7044a78",
+      "ordinal": 1,
+      "status": "RESERVED",
+      "real_fit": true,
+      "parent_versions": {}
+    },
+    "dispatch_allowed": true,
+    "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+  }
+}

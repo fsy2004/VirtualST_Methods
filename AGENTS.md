@@ -1,20 +1,18 @@
-## D407 current priority (2026-10-31)
+# V042 current authority / D407 PLAN21.19
 
-PLAN21.18 and protocols/d407_local_increment_requirement_v042.json govern:
-complete method -> minimum discriminating LOCAL real increment -> scale/server
-only on advantage, or actual resource impossibility of THAT minimum. Smaller
-honest development inputs/panel are permitted; full final goals retained.
-Engineering/qualification/toy/18tests and old fullF3 failures cannot unlock server.
-Negative/no gain returns to mechanism/learning; no automatic larger queue.
-Same sole owner/graph epoch3; C1/EH sealed, parked7 protected.
+V042 01a1917d-0459-71d1-9e6c-2128341ea36b sole owner, same scientific_loop epoch3/revision223;
+V041 and all predecessors permanent ALLSTOP. Frozen B1/D1 local consistency
+is INCOMPLETE: A1gain21.077percent,D1gain4.136percent,B1optimizationNA;
+two-case descriptive13.5529percent, full3primary unavailable. Full goals unproven.
+NEXT substantive whole-method/finite-learning reconstruction as NEW adaptive
+version; no frozen-fold retry/tuning or server/data expansion. Exact STATE/PLAN.
+D407 minimum LOCAL real increment first remains controlling; C1/EH sealed,
+old44/S0 never restart; parked7 protected. User cannot close apps; do not repeat.
 
-# V042 verified current authority
-
-Actual FINAL_ACK + independent finalpins + replayed same-journal epoch3/revision95
-verified. V042 01a1917d-0459-71d1-9e6c-2128341ea36b sole owner; V041 permanent ALLSTOP.
-Takeover receipt: work/research_hub_20261016/hub042_takeover_verified.json.
-Root41/app31, next reviews45/35; no new compaction or review event.
-Historical transfer-preparation paragraphs below retain provenance only.
+Actual V042 compaction observed: root42/app31 before ONE successor32, next45/35.
+Prepare/verify checkpoint and exactly one V043 under docs/agents/continuation.md.
+V043 READONLY until actual-ID FINAL_ACK plus same-journal owner epoch4; V042 then
+permanent ALLSTOP. Historical ownership paragraphs below are provenance only.
 
 # FINAL TRANSFER PREPARED V041 -> V042
 

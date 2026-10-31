@@ -1,37 +1,46 @@
 # VirtualST research plan
 
-Version21.18 / D407 first minimum LOCAL real increment MEASURED.
-Both full scientific goals/independent confirmation/manuscript/repro UNPROVEN.
-Same graph214/owner epoch3, root41/app31/nextreviews45/35 unchanged.
+Version21.19 / D407 frozen local consistency INCOMPLETE, no stable20percent claim.
+Both full scientific goals/independent confirmation/manuscript/repro ACTIVE_UNPROVEN.
+Same scientific_loop epoch3/revision223; V042 sole owner pending atomic transfer.
 
-Fixed small-input A1 patient-out/ROI36/hash256/seed405 five-arm LOCAL study
-completed: C rawMSE1.4897356 vs frozen pool best cleanGNN1.8875812, gain21.077%;
-C0-removal gain73.948%. All5 met original declared head/local criteria, H-only
-predictions sealed before queryRNA, independent saved-only fsum PASS.
-This is ONE adaptive source individual/ROI and conditional small gene panel,
-not full-input/grouped final success, independent confirmation or global ranking.
+## Current L3 frontier
 
-Necessary learning was actually constructed/repaired: same-law state-curvature
-original-coordinate teacher and separate monotone native-profile Count/G
-consumers. No theta penalty added; original constraints/weights/FP64/probes/
-seed/ROI/panel/model capacities preserved. Same new learner matched C/C0 and
-GU/G0; strict canonical teacher/data/spec/byte lineage retained. Full failed
-optimization/resource/metadata history and honest wall budgets remain.
+Both B1 thenD1 cards were jointly frozen before outcomes. Same method bytes,
+seed405, H-selected ROI36, hash256 genes, pooled768+XY770D, raw counts/masks/zeros,
+five arms and finite thresholds; fold-specific train2 H-only scalers and teachers.
+No source or hyperparameter change after B1. All consumed cards terminal, no retry.
 
-D407: construction/checks -> minimum LOCAL true increment -> proportionate
-next evidence only on signal. Small local gate now has measured scoped signal.
-Old minimum resource fallback PARKED because completed locally. Server/full-data
-expansion still HELD/unapproved; oldfullF3/13538/99min not automatic queue.
+A1 risks C1.48973561745/C0 5.71839275432/GU3.20157980332/G0 1.88758120821/R9.76360585289.
+D1 risks C4.32911424848/C0 4.46854101434/GU4.51586901137/G0 4.84353193437/R5.14982303287.
+A1 gain21.077percent (bestG0); D1 gain4.136percent (bestGU), removal3.120percent.
+B1 teacher CALL_BUDGET_EXHAUSTED499993/500000,125.344s, freshgap115.6995 and
+emissionrelative.013047; OPTIMIZATION_INCOMPLETE, query/score never entered.
+No scientific loss imputed. Complete3patient primary is UNAVAILABLE.
+Two available-case descriptive meanC2.90942493297 vs aggregate bestG0 3.36555657129,
+gain13.5529percent. This is not full3 primary; no stitched per-case winner/mean gain.
+Saved-only fsum independent recomputation PASS; all frozen source/parked7 hashes match.
 
-Next prepare locked B1 thenD1 local grouped consistency, SAME frozen method/
-ROIs/panel/seed/reference pool, fold-specific training preprocessing/teacher;
-freeze proper new cards before outcome access. No source/hyper/ROI/genes/
-reference switching to maximize A1 result. Aggregate uses ratio of equal
-patient mean risks and min aggregate reference risk, not mean per-case minima.
-No new numerical fold/server job launched yet. C1/EH and old44/S0 remain sealed/
-frozen. Detailed result/provenance/limits: STATE, HANDOFF and
-work/research_hub_20261016/d407_A1_ROI256_development_result_v042.json.
-Historical L3 below is provenance where superseded by current D407 frontier.
+NEXT D407_POST_CONSISTENCY_SUBSTANTIVE_RECONSTRUCTION: return to substantive
+whole H/tissue/molecular/native learning and finite algorithm construction,
+with original Methods and independent constructive challenge. Preserve useful
+operations and actual B1/D1 evidence, build a NEW adaptive development version.
+Do not tune/retry the frozen folds, swap panel/seed/patient/threshold or fill B1
+from training loss. No data/server expansion; server stays OFFLINE/unapproved.
+Memory question answered 'temporarily inconvenient'; do not repeat or close apps.
+OS2GiB reserve/private3GiB cap unchanged. C1/E1/F1/G2/H1 SEALED; old44/S0 never restart.
+
+This is one historically adaptive cohort, small ROI/conditional panel, not full
+input/complete-patient risk/independent confirmation/population inference/SOTA proof.
+Both useful substantial method and real grouped>=20percent strongest distinct
+matched-information goals remain open, with manuscript/repro and independent
+confirmation. Source/graph/tests/resource success does not prove these outcomes.
+Result: work/research_hub_20261016/d407_local_consistency_result_v042.json.
+
+Actual V042 runtime automatic compaction observed. Root42/app31 before exactly
+one successor32; prior review40/30 complete, next45/35 unchanged. All writers/jobs
+stopped for verified handoff; V043 READONLY until actual-ID ACK plus same-journal
+owner epoch4. Historical sections below retain full mandate and earlier work.
 
 ## L0 — Two connected outcomes, still UNPROVEN
 D406 latest direct human extends discovery engineering from prompts to actual

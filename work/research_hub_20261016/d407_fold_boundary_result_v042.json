@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "scope": "NUMPY_SCALER_EXCLUSION_AND_AST_ACTUAL_CASE_DISPATCH_NOT_FITTING_PROOF",
+  "checks": [
+    {
+      "query": "B1",
+      "train": [
+        "A1",
+        "D1"
+      ],
+      "query_perturbation_leaves_scaler_identical": true
+    },
+    {
+      "query": "D1",
+      "train": [
+        "A1",
+        "B1"
+      ],
+      "query_perturbation_leaves_scaler_identical": true
+    }
+  ],
+  "source_sha256": "687400aa8572190a93622c34c321adba96cbe703aef8d3105f625cc62afbc934",
+  "seconds": 0.0,
+  "modelimports": 0,
+  "real_fits": 0,
+  "original_input_reads": 0
+}

@@ -1,0 +1,65 @@
+{
+  "status": "TRAIN2_ONLY_INPUT",
+  "artifact": {
+    "file": "fold_input.npz",
+    "sha256": "521fa5a01335f7662470d1dd695311881e94d1588c6ea7e00baff5ca41e592d7",
+    "bytes": 865618
+  },
+  "train": [
+    "A1",
+    "B1"
+  ],
+  "query": "D1",
+  "normalization_fitting_cases": [
+    "A1",
+    "B1"
+  ],
+  "query_numeric_target_read": false,
+  "original_inputs": [
+    {
+      "path": "work/m1_encoder_full_v001/A1.npz",
+      "sha256": "4db2a72f791f2c7c82f8de414263ba990867a70dfd2974c077e75ce41eb2a92b",
+      "bytes": 1000317
+    },
+    {
+      "path": "work/research_hub_20261016/native_response_optimized_local_actual_v002/run01/original_assays/A1/assay.json",
+      "sha256": "1a09b1b8190c713d571b0b75055c6f200d04873d18907fdff1ba43680b9a934b",
+      "bytes": 179713
+    },
+    {
+      "path": "work/research_hub_20261016/native_response_optimized_local_actual_v002/run01/original_assays/A1/counts.npy",
+      "sha256": "590b5ed8c0a6a505c83ab62189a33247128a72a4317829efed3e12aea88594b4",
+      "bytes": 41885408
+    },
+    {
+      "path": "work/research_hub_20261016/native_response_optimized_local_actual_v002/run01/original_assays/A1/observed.npy",
+      "sha256": "d00a9cba1d47256fd4b08f8404f17e0e737e0d01f4ccb3ffe8936b2f457933bb",
+      "bytes": 5235788
+    },
+    {
+      "path": "work/m1_encoder_full_v001/B1.npz",
+      "sha256": "5f0c508cfae96a3edd756c76798aea350f4216a0a9540e43f05d72ffa448309e",
+      "bytes": 848085
+    },
+    {
+      "path": "work/research_hub_20261016/native_response_optimized_local_actual_v002/run01/original_assays/B1/assay.json",
+      "sha256": "a7b0d61ce8e36d0b584621eeca6708a753fe2a72267c1f73b6ff9191b006a1d0",
+      "bytes": 172665
+    },
+    {
+      "path": "work/research_hub_20261016/native_response_optimized_local_actual_v002/run01/original_assays/B1/counts.npy",
+      "sha256": "0ebe4fc21b5050693b3e5c334f7dc0cb4b9b5e75c970ecf908b25ebaabf47917",
+      "bytes": 35657368
+    },
+    {
+      "path": "work/research_hub_20261016/native_response_optimized_local_actual_v002/run01/original_assays/B1/observed.npy",
+      "sha256": "9bae6f06952669c79500036ee7cdaf007a8f363988694193cca158330641ef8e",
+      "bytes": 4457283
+    },
+    {
+      "path": "work/m1_encoder_full_v001/D1.npz",
+      "sha256": "68208afacf1b0546e615576a65006058bbd0741f02be19332d9271646d54ce28",
+      "bytes": 888064
+    }
+  ]
+}

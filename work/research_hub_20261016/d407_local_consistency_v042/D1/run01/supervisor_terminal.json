@@ -1,0 +1,112 @@
+{
+  "status": "COMPLETE_FROZEN_LOCAL_FOLD",
+  "phases": [
+    {
+      "phase": "R",
+      "status": "CHILD_EXITED",
+      "returncode": 0,
+      "owned_pid": 11744,
+      "sampled_private_peak_bytes": 1524383744,
+      "sampled_budget_peak_bytes": 1524383744,
+      "budget_basis": "WINDOWS_PRIVATE_COMMIT",
+      "error": null,
+      "restart": false,
+      "terminal": true
+    },
+    {
+      "phase": "teacher",
+      "status": "CHILD_EXITED",
+      "returncode": 0,
+      "owned_pid": 41308,
+      "sampled_private_peak_bytes": 1497489408,
+      "sampled_budget_peak_bytes": 1497489408,
+      "budget_basis": "WINDOWS_PRIVATE_COMMIT",
+      "error": null,
+      "restart": false,
+      "terminal": true
+    },
+    {
+      "phase": "C",
+      "status": "CHILD_EXITED",
+      "returncode": 0,
+      "owned_pid": 45500,
+      "sampled_private_peak_bytes": 1489797120,
+      "sampled_budget_peak_bytes": 1489797120,
+      "budget_basis": "WINDOWS_PRIVATE_COMMIT",
+      "error": null,
+      "restart": false,
+      "terminal": true
+    },
+    {
+      "phase": "C0",
+      "status": "CHILD_EXITED",
+      "returncode": 0,
+      "owned_pid": 34592,
+      "sampled_private_peak_bytes": 1493864448,
+      "sampled_budget_peak_bytes": 1493864448,
+      "budget_basis": "WINDOWS_PRIVATE_COMMIT",
+      "error": null,
+      "restart": false,
+      "terminal": true
+    },
+    {
+      "phase": "GU",
+      "status": "CHILD_EXITED",
+      "returncode": 0,
+      "owned_pid": 21404,
+      "sampled_private_peak_bytes": 1533382656,
+      "sampled_budget_peak_bytes": 1533382656,
+      "budget_basis": "WINDOWS_PRIVATE_COMMIT",
+      "error": null,
+      "restart": false,
+      "terminal": true
+    },
+    {
+      "phase": "G0",
+      "status": "CHILD_EXITED",
+      "returncode": 0,
+      "owned_pid": 28864,
+      "sampled_private_peak_bytes": 1522765824,
+      "sampled_budget_peak_bytes": 1522765824,
+      "budget_basis": "WINDOWS_PRIVATE_COMMIT",
+      "error": null,
+      "restart": false,
+      "terminal": true
+    },
+    {
+      "phase": "query",
+      "status": "CHILD_EXITED",
+      "returncode": 0,
+      "owned_pid": 33404,
+      "sampled_private_peak_bytes": 1488199680,
+      "sampled_budget_peak_bytes": 1488199680,
+      "budget_basis": "WINDOWS_PRIVATE_COMMIT",
+      "error": null,
+      "restart": false,
+      "terminal": true
+    }
+  ],
+  "result": {
+    "status": "ACTUAL_ADAPTIVE_SMALL_ROI_RESULT",
+    "query": "D1",
+    "train": [
+      "A1",
+      "B1"
+    ],
+    "risks": {
+      "C": 4.32911424848425,
+      "C0": 4.468541014339735,
+      "GU": 4.515869011368107,
+      "G0": 4.8435319343687375,
+      "R": 5.149823032865391
+    },
+    "observed_entries": 8960,
+    "measured_zero_entries": 6251,
+    "H": 36,
+    "genes": 256,
+    "panel_sha": "e3beff483d7bdf84c4f23f1980d4ecbf9c43e6b549716f7e29329ca722499405",
+    "saved_only_fsum": "PASS",
+    "scope": "ONE_ADAPTIVE_SOURCE_INDIVIDUAL_SMALL_ROI_NOT_CONFIRMATION",
+    "full_goals": "BOTH_ACTIVE_UNPROVEN"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "status": "QUALIFIED_RETURNED_MODEL",
+  "phase": "C",
+  "query": "D1",
+  "train": [
+    "A1",
+    "B1"
+  ],
+  "state": {
+    "file": "C.pt",
+    "sha256": "dfc8c6ac8c7e6dfd55eae8f2f9f11f4a187b96cbd02b661083140ec748c30ed8",
+    "bytes": 74320
+  },
+  "report": {
+    "teacher": {
+      "status": "QUALIFIED_SHARED_TEACHER_REUSED",
+      "bundle_identity": "a1b1faebbbd28124b01857792c1a89ed109622a7293fe29480977b511b76ee7d"
+    },
+    "native": {
+      "initial": 0.6645766262315165,
+      "final": 0.6645766262315165,
+      "events": [],
+      "certificate": {
+        "outputs": 256,
+        "observed_entries": 18432,
+        "guarded_excess_upper_bound": 2.6704475946349977e-06,
+        "reference_energy": 2.597686184585486,
+        "maximum_output_normalized": 4.016530683492004e-05,
+        "aggregate_normalized": 1.0280100846981723e-06,
+        "effective_penalty": 3.90625e-05,
+        "raw_risk_scale": 1.0,
+        "worst_gene_index": 180,
+        "blocks": [
+          {
+            "begin": 0,
+            "end": 64,
+            "outputs": 64,
+            "observed_entries": 4608,
+            "sweeps": 8,
+            "certificate_probes": [
+              0,
+              4,
+              8
+            ],
+            "direct_candidates_selected": 25,
+            "accepted_gene_updates": 451,
+            "guarded_excess_upper_bound": 6.177565850732052e-07,
+            "reference_energy": 0.6893249749658159,
+            "aggregate_normalized": 8.961761252068956e-07,
+            "maximum_output_normalized": 2.1095011168311634e-05,
+            "worst_gene_index": 55,
+            "worst_gene_upper_bound": 1.5766319764971628e-07,
+            "worst_gene_reference_energy": 0.0074739565858374015,
+            "maximum_raw_upper_bound_gene_index": 55,
+            "maximum_raw_upper_bound": 1.5766319764971628e-07,
+            "block_adequate": true
+          },
+          {
+            "begin": 64,
+            "end": 128,
+            "outputs": 64,
+            "observed_entries": 4608,
+            "sweeps": 8,
+            "certificate_probes": [
+              0,
+              4,
+              8
+            ],
+            "direct_candidates_selected": 25,
+            "accepted_gene_updates": 504,
+            "guarded_excess_upper_bound": 3.5514674474946586e-07,
+            "reference_energy": 0.8840949402435938,
+            "aggregate_normalized": 4.0170656858596273e-07,
+            "maximum_output_normalized": 8.379544432955208e-06,
+            "worst_gene_index": 82,
+            "worst_gene_upper_bound": 4.4443576055874225e-08,
+            "worst_gene_reference_energy": 0.005303817696948513,
+            "maximum_raw_upper_bound_gene_index": 120,
+            "maximum_raw_upper_bound": 4.447926869380711e-08,
+            "block_adequate": true
+          },
+          {
+            "begin": 128,
+            "end": 192,
+            "outputs": 64,
+            "observed_entries": 4608,
+            "sweeps": 8,
+            "certificate_probes": [
+              0,
+              4,
+              8
+            ],
+            "direct_candidates_selected": 25,
+            "accepted_gene_updates": 453,
+            "guarded_excess_upper_bound": 6.271978752536421e-07,
+            "reference_energy": 0.5852125617713715,
+            "aggregate_normalized": 1.0717436983156785e-06,
+            "maximum_output_normalized": 4.016530683492004e-05,
+            "worst_gene_index": 180,
+            "worst_gene_upper_bound": 2.1956678727041206e-07,
+            "worst_gene_reference_energy": 0.0054665781136151795,
+            "maximum_raw_upper_bound_gene_index": 180,
+            "maximum_raw_upper_bound": 2.1956678727041206e-07,
+            "block_adequate": true
+          },
+          {
+            "begin": 192,
+            "end": 256,
+            "outputs": 64,
+            "observed_entries": 4608,
+            "sweeps": 8,
+            "certificate_probes": [
+              0,
+              4,
+              8
+            ],
+            "direct_candidates_selected": 23,
+            "accepted_gene_updates": 461,
+            "guarded_excess_upper_bound": 1.0703463895586845e-06,
+            "reference_energy": 0.43905370760470486,
+            "aggregate_normalized": 2.4378484249638863e-06,
+            "maximum_output_normalized": 3.094664193548028e-05,
+            "worst_gene_index": 232,
+            "worst_gene_upper_bound": 2.3968867219632296e-07,
+            "worst_gene_reference_energy": 0.0077452239469485125,
+            "maximum_raw_upper_bound_gene_index": 232,
+            "maximum_raw_upper_bound": 2.3968867219632296e-07,
+            "block_adequate": true
+          }
+        ],
+        "worst_blocks": [
+          {
+            "gene_index": 55,
+            "ratio": 2.1095011168311634e-05
+          },
+          {
+            "gene_index": 82,
+            "ratio": 8.379544432955208e-06
+          },
+          {
+            "gene_index": 180,
+            "ratio": 4.016530683492004e-05
+          },
+          {
+            "gene_index": 232,
+            "ratio": 3.094664193548028e-05
+          }
+        ],
+        "sweeps": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "declared_sweep_cap": 4096,
+        "total_sweeps": 32,
+        "certificate_calls": 12,
+        "direct_solve_batches": 4,
+        "quadratic_gene_sweeps": 2048,
+        "status": "HEAD_ADEQUATE",
+        "scope": "fixed current H-only gamma bounded convex raw-native coefficient solve",
+        "backend": "same_adaptive_native_head_v041_cached_features"
+      },
+      "minimum_local_probe": {
+        "scope": "UNCHANGED fixed-head original .05/backtrack feasible decrease diagnostic; no global KKT",
+        "feasible_trials": 10,
+        "maximum_raw_risk_scaled_decrease": 2.942091015256665e-14
+      },
+      "status": "LOCAL_FINITE_DIAGNOSTICS_QUALIFIED"
+    },
+    "optimizer": {
+      "source_sha": "d9a1ad381e8ceb0a6605ee2b0835af79269dda573c3fee7d92b06349a8d51523",
+      "secant": "heuristic_inexact_profile_NOT_exact_Hessian",
+      "probe_every5": true,
+      "outer_cap": 100,
+      "alpha_min": 1e-06,
+      "alpha_max": 100.0,
+      "original_objective_Armijo": true,
+      "original_head_criteria": true
+    },
+    "scientific_status": "BOTH_ACTIVE_UNPROVEN"
+  },
+  "seconds": 5.75,
+  "query_numeric_target_read": false
+}

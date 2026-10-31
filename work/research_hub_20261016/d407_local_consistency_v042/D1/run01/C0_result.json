@@ -1,0 +1,582 @@
+{
+  "status": "QUALIFIED_RETURNED_MODEL",
+  "phase": "C0",
+  "query": "D1",
+  "train": [
+    "A1",
+    "B1"
+  ],
+  "state": {
+    "file": "C0.pt",
+    "sha256": "0771e2351b0268ca7a7093e9e74e5bc97acce2168e124e8ae70d3c94d847d9e8",
+    "bytes": 74192
+  },
+  "report": {
+    "teacher": {
+      "status": "DIRECT_NATIVE_REMOVAL_NO_TEACHER",
+      "bundle_identity": null
+    },
+    "native": {
+      "initial": 0.6871086662793101,
+      "final": 0.39449926314027084,
+      "events": [
+        {
+          "outer": 0,
+          "accepted": true,
+          "after": 0.6115368150614989,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 0,
+              "held": 0.6221642975238012,
+              "after": 0.6115368150614989,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.05
+        },
+        {
+          "outer": 1,
+          "accepted": true,
+          "after": 0.5503947204604508,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 0,
+              "held": 0.596614786663021,
+              "after": 0.5503947204604508,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.13577915279848643
+        },
+        {
+          "outer": 2,
+          "accepted": true,
+          "after": 0.5206252324043281,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 0,
+              "held": 0.5268294464362795,
+              "after": 0.5206252324043281,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.12004189481872561
+        },
+        {
+          "outer": 3,
+          "accepted": true,
+          "after": 0.4759489448114098,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 0,
+              "held": 0.485862730320608,
+              "after": 0.4759489448114098,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.2592259143064505
+        },
+        {
+          "outer": 4,
+          "accepted": true,
+          "after": 0.45415682855336403,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 0,
+              "held": 0.46597818700804833,
+              "after": 0.45415682855336403,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.19847330186497986
+        },
+        {
+          "outer": 5,
+          "accepted": true,
+          "after": 0.4426210576328895,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 1,
+              "held": 0.44907777778754937,
+              "after": 0.4426210576328895,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.3646718983847665
+        },
+        {
+          "outer": 6,
+          "accepted": true,
+          "after": 0.4355316609930389,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 0,
+              "held": 0.43775999439526125,
+              "after": 0.4355316609930389,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.07622138096323686
+        },
+        {
+          "outer": 7,
+          "accepted": true,
+          "after": 0.4310010988579351,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 0,
+              "held": 0.43156176664358,
+              "after": 0.4310010988579351,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.0939204886933609
+        },
+        {
+          "outer": 8,
+          "accepted": true,
+          "after": 0.4277471310913508,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 0,
+              "held": 0.42783414021988114,
+              "after": 0.4277471310913508,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.08228669990152948
+        },
+        {
+          "outer": 9,
+          "accepted": true,
+          "after": 0.4137351434209858,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 0,
+              "held": 0.41649452860879305,
+              "after": 0.4137351434209858,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.5819022194378876
+        },
+        {
+          "outer": 10,
+          "accepted": true,
+          "after": 0.4110283304061572,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 1,
+              "held": 0.4128524542939737,
+              "after": 0.4110283304061572,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.15950142296272618
+        },
+        {
+          "outer": 11,
+          "accepted": true,
+          "after": 0.4098606810621228,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 0,
+              "held": 0.40995381913261125,
+              "after": 0.4098606810621228,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.07298171017199334
+        },
+        {
+          "outer": 12,
+          "accepted": true,
+          "after": 0.40914578070689706,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 0,
+              "held": 0.409168125670773,
+              "after": 0.40914578070689706,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.05772329438641251
+        },
+        {
+          "outer": 13,
+          "accepted": true,
+          "after": 0.4043664054415311,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 0,
+              "held": 0.4044934462511912,
+              "after": 0.4043664054415311,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.4931657985729049
+        },
+        {
+          "outer": 14,
+          "accepted": true,
+          "after": 0.4033350101582084,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 1,
+              "held": 0.40362913190797683,
+              "after": 0.4033350101582084,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.3711265723323914
+        },
+        {
+          "outer": 15,
+          "accepted": true,
+          "after": 0.402615559064347,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 1,
+              "held": 0.4028499088594574,
+              "after": 0.402615559064347,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.22848806307461092
+        },
+        {
+          "outer": 16,
+          "accepted": true,
+          "after": 0.40206816602389756,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 0,
+              "held": 0.402107980743423,
+              "after": 0.40206816602389756,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.059095890030930825
+        },
+        {
+          "outer": 17,
+          "accepted": true,
+          "after": 0.4016286896255102,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 0,
+              "held": 0.4016286956753574,
+              "after": 0.4016286896255102,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.08590063072486467
+        },
+        {
+          "outer": 18,
+          "accepted": true,
+          "after": 0.4012603670232491,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 0,
+              "held": 0.4012603854115576,
+              "after": 0.4012603670232491,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.0768725139102122
+        },
+        {
+          "outer": 19,
+          "accepted": true,
+          "after": 0.39783830375580165,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 0,
+              "held": 0.3991850965432232,
+              "after": 0.39783830375580165,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 1.0672982320601085
+        },
+        {
+          "outer": 20,
+          "accepted": true,
+          "after": 0.3970058797567241,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 1,
+              "held": 0.39758666330020087,
+              "after": 0.3970058797567241,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.14312348562493038
+        },
+        {
+          "outer": 21,
+          "accepted": true,
+          "after": 0.3967771106225646,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 0,
+              "held": 0.39680519803453584,
+              "after": 0.3967771106225646,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.0748779055010692
+        },
+        {
+          "outer": 22,
+          "accepted": true,
+          "after": 0.39661621005423553,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 0,
+              "held": 0.39664053666066634,
+              "after": 0.39661621005423553,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.06111797977485813
+        },
+        {
+          "outer": 23,
+          "accepted": true,
+          "after": 0.39481780216867546,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 0,
+              "held": 0.3957092708036299,
+              "after": 0.39481780216867546,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.9370400249014521
+        },
+        {
+          "outer": 24,
+          "accepted": true,
+          "after": 0.39449926314027084,
+          "trials": [
+            {
+              "route": "SPECTRAL_PROFILE_PROPOSAL",
+              "trial": 1,
+              "held": 0.3947506603990576,
+              "after": 0.39449926314027084,
+              "KL": 0.0,
+              "accepted": true
+            }
+          ],
+          "alpha": 0.2646728366398812
+        }
+      ],
+      "certificate": {
+        "outputs": 256,
+        "observed_entries": 18432,
+        "guarded_excess_upper_bound": 6.438360447567157e-05,
+        "reference_energy": 2.0750468407048026,
+        "maximum_output_normalized": 0.0003419918002445501,
+        "aggregate_normalized": 3.102754271021818e-05,
+        "effective_penalty": 3.90625e-05,
+        "raw_risk_scale": 1.0,
+        "worst_gene_index": 153,
+        "blocks": [
+          {
+            "begin": 0,
+            "end": 64,
+            "outputs": 64,
+            "observed_entries": 4608,
+            "sweeps": 4,
+            "certificate_probes": [
+              0,
+              4
+            ],
+            "direct_candidates_selected": 7,
+            "accepted_gene_updates": 256,
+            "guarded_excess_upper_bound": 1.87260662276416e-05,
+            "reference_energy": 0.5586651389956451,
+            "aggregate_normalized": 3.351930328301293e-05,
+            "maximum_output_normalized": 0.0002494518941507034,
+            "worst_gene_index": 59,
+            "worst_gene_upper_bound": 2.3972112523985767e-06,
+            "worst_gene_reference_energy": 0.009609914009914594,
+            "maximum_raw_upper_bound_gene_index": 34,
+            "maximum_raw_upper_bound": 1.1021291278935325e-05,
+            "block_adequate": true
+          },
+          {
+            "begin": 64,
+            "end": 128,
+            "outputs": 64,
+            "observed_entries": 4608,
+            "sweeps": 4,
+            "certificate_probes": [
+              0,
+              4
+            ],
+            "direct_candidates_selected": 6,
+            "accepted_gene_updates": 256,
+            "guarded_excess_upper_bound": 2.3576244174368434e-05,
+            "reference_energy": 0.753435104273423,
+            "aggregate_normalized": 3.129167202410119e-05,
+            "maximum_output_normalized": 0.0001828533765614836,
+            "worst_gene_index": 112,
+            "worst_gene_upper_bound": 6.659578607164112e-07,
+            "worst_gene_reference_energy": 0.00364203206547015,
+            "maximum_raw_upper_bound_gene_index": 111,
+            "maximum_raw_upper_bound": 1.8194110565105705e-05,
+            "block_adequate": true
+          },
+          {
+            "begin": 128,
+            "end": 192,
+            "outputs": 64,
+            "observed_entries": 4608,
+            "sweeps": 4,
+            "certificate_probes": [
+              0,
+              4
+            ],
+            "direct_candidates_selected": 2,
+            "accepted_gene_updates": 256,
+            "guarded_excess_upper_bound": 7.104129480270282e-06,
+            "reference_energy": 0.4545527258012007,
+            "aggregate_normalized": 1.5628834845833228e-05,
+            "maximum_output_normalized": 0.0003419918002445501,
+            "worst_gene_index": 153,
+            "worst_gene_upper_bound": 1.2084366173489226e-06,
+            "worst_gene_reference_energy": 0.003533525121025705,
+            "maximum_raw_upper_bound_gene_index": 153,
+            "maximum_raw_upper_bound": 1.2084366173489226e-06,
+            "block_adequate": true
+          },
+          {
+            "begin": 192,
+            "end": 256,
+            "outputs": 64,
+            "observed_entries": 4608,
+            "sweeps": 4,
+            "certificate_probes": [
+              0,
+              4
+            ],
+            "direct_candidates_selected": 8,
+            "accepted_gene_updates": 253,
+            "guarded_excess_upper_bound": 1.4977164593391253e-05,
+            "reference_energy": 0.308393871634534,
+            "aggregate_normalized": 4.8565052586842995e-05,
+            "maximum_output_normalized": 0.0003408768890497441,
+            "worst_gene_index": 194,
+            "worst_gene_upper_bound": 1.5928659020907772e-06,
+            "worst_gene_reference_energy": 0.004672848037692372,
+            "maximum_raw_upper_bound_gene_index": 229,
+            "maximum_raw_upper_bound": 2.783851860414044e-06,
+            "block_adequate": true
+          }
+        ],
+        "worst_blocks": [
+          {
+            "gene_index": 59,
+            "ratio": 0.0002494518941507034
+          },
+          {
+            "gene_index": 112,
+            "ratio": 0.0001828533765614836
+          },
+          {
+            "gene_index": 153,
+            "ratio": 0.0003419918002445501
+          },
+          {
+            "gene_index": 194,
+            "ratio": 0.0003408768890497441
+          }
+        ],
+        "sweeps": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "declared_sweep_cap": 4096,
+        "total_sweeps": 16,
+        "certificate_calls": 8,
+        "direct_solve_batches": 4,
+        "quadratic_gene_sweeps": 1024,
+        "status": "HEAD_ADEQUATE",
+        "scope": "fixed current H-only gamma bounded convex raw-native coefficient solve",
+        "backend": "same_adaptive_native_head_v041_cached_features"
+      },
+      "minimum_local_probe": {
+        "scope": "UNCHANGED fixed-head original .05/backtrack feasible decrease diagnostic; no global KKT",
+        "feasible_trials": 10,
+        "maximum_raw_risk_scaled_decrease": 9.336583275815213e-05
+      },
+      "status": "LOCAL_FINITE_DIAGNOSTICS_QUALIFIED"
+    },
+    "optimizer": {
+      "source_sha": "d9a1ad381e8ceb0a6605ee2b0835af79269dda573c3fee7d92b06349a8d51523",
+      "secant": "heuristic_inexact_profile_NOT_exact_Hessian",
+      "probe_every5": true,
+      "outer_cap": 100,
+      "alpha_min": 1e-06,
+      "alpha_max": 100.0,
+      "original_objective_Armijo": true,
+      "original_head_criteria": true
+    },
+    "scientific_status": "BOTH_ACTIVE_UNPROVEN"
+  },
+  "seconds": 13.562000000005355,
+  "query_numeric_target_read": false
+}

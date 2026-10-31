@@ -439,3 +439,17 @@ independent confirmation; all original scientific goals remain UNPROVEN.
 Old exact-minimum server fallback is obsolete/PARKED, no server request or
 job authorized/launched. Next frozen-method local consistency retains locked
 B1 thenD1 order and fold-only fitting; no retuning from A1 outcome.
+
+
+## D407 frozen local consistency / 2026-11-01
+
+B1 and D1 jointly frozen before outcomes; no numerical method change between folds.
+B1 teacher call budget exhausted499993, freshgap115.6995, emissionrelative.013047;
+OPTIMIZATION_INCOMPLETE, no query/score. D1 complete gain4.1355percent vsGU,
+not A1 magnitude21.077percent. Full3patient primary unavailable. Available2case
+descriptive risk-ratio gain13.5529percent vs aggregateG0, no stitched winners.
+Independent saved-only fsum PASS. Stable20percent remains unproven; no expansion/
+server. Next substantive method and finite-learning reconstruction as new adaptive
+version, preserving frozen failures/outcomes and all original goals.
+Actual V042 automatic compaction observed, root42/app31 before exactly one32;
+next reviews45/35 unchanged. User cannot close apps; no repeated memory request.

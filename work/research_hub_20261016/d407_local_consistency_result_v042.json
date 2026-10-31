@@ -1,0 +1,129 @@
+{
+  "status": "FROZEN_CONSISTENCY_INCOMPLETE_NO_THREE_PATIENT_PRIMARY",
+  "order": [
+    "A1",
+    "B1",
+    "D1"
+  ],
+  "rows": {
+    "A1": {
+      "status": "COMPLETE_SCORED_SAVED_ONLY_PASS",
+      "risks": {
+        "C": 1.489735617446498,
+        "C0": 5.718392754315342,
+        "GU": 3.201579803321547,
+        "G0": 1.8875812082084933,
+        "R": 9.763605852889201
+      },
+      "observed_entries": 9216,
+      "measured_zeros": 7295,
+      "seal_sha": "a685b779122385add6e7342fad468be4283aa54338480379f890a1581e3a9a69",
+      "package_sha": "ab79d91f5a62668512c67da492a2e0f324093fe8e210da84134fc76bd1721d0b"
+    },
+    "B1": {
+      "status": "OPTIMIZATION_INCOMPLETE_NOT_SCORED",
+      "risks": {
+        "C": null,
+        "C0": null,
+        "GU": null,
+        "G0": null,
+        "R": null
+      },
+      "stage": "teacher",
+      "teacher_status": "CALL_BUDGET_EXHAUSTED",
+      "fresh_diagnostics": {
+        "gap": 115.69947514434034,
+        "parts": {
+          "unary": 115.55801902450187,
+          "mix": 0.0023498174001642513,
+          "edge": 0.13910630243831304
+        },
+        "scope": "fixed_q_convex_H_only_NO_global_GEM_certificate",
+        "floating_not_interval": true,
+        "normalized_gap": 115.69947514434034,
+        "fresh_q": true,
+        "emission_surrogate_gain": 2.25883540861129,
+        "emission_relative_gain": 0.013047091468484253,
+        "emission_max_displacement": 1.7056484750130192,
+        "outer_GEM_nonconvex": true,
+        "criterion": "unchanged_FW1e-3_and_emission1e-4",
+        "additional_bound_used": false,
+        "H_movement_squared": 122.4369308934793,
+        "supported_stationary_initialization": false
+      },
+      "work": {
+        "original_objective_calls": 6,
+        "posterior_field_inferences": 12,
+        "count_tree_sum_products": 96,
+        "emission_statistic_fields": 12,
+        "surrogate_value_calls": 784,
+        "surrogate_gradient_calls": 257,
+        "prior_tree_inferences": 3136,
+        "emission_proposals": 6,
+        "state_metric_factorizations": 472,
+        "state_metric_proposals": 528,
+        "state_gram_matvecs": 236792,
+        "projections": 29124,
+        "state_metric_linear_solves": 228768,
+        "total_budgeted_calls": 499993
+      },
+      "seconds": 125.34399999999732,
+      "query_numeric_target_read": false
+    },
+    "D1": {
+      "status": "COMPLETE_SCORED_SAVED_ONLY_PASS",
+      "risks": {
+        "C": 4.32911424848425,
+        "C0": 4.468541014339734,
+        "GU": 4.515869011368108,
+        "G0": 4.843531934368737,
+        "R": 5.149823032865391
+      },
+      "observed_entries": 8960,
+      "measured_zeros": 6251,
+      "seal_sha": "0be6aac3f3467479b8830393084a72de53c98d14e9dd9e432df57e4f129abb2d",
+      "package_sha": "667242c7e9f69abfb8d4887a4c431a57c32a9f97a7d84ee82fc0138681dc1b0f"
+    }
+  },
+  "three_patient_primary": null,
+  "three_patient_missing": [
+    "B1"
+  ],
+  "available_case_descriptive_only": {
+    "cases": [
+      "A1",
+      "D1"
+    ],
+    "arm_mean_risks": {
+      "C": 2.909424932965374,
+      "C0": 5.093466884327539,
+      "GU": 3.8587244073448272,
+      "G0": 3.365556571288615,
+      "R": 7.456714442877296
+    },
+    "reference_winner_by_aggregate_mean": "G0",
+    "gain": 0.13552933330982342,
+    "removal_gain": 0.4287928047755456,
+    "formula": "1-mean_patient(RC)/min_reference_arm(mean_patient(Rref))",
+    "not_three_patient_primary": true,
+    "not_mean_relative_gains": true,
+    "not_stitched_percase_reference_minima": true
+  },
+  "per_case_descriptive": {
+    "A1": {
+      "reference_winner": "G0",
+      "gain": 0.21077005271714444,
+      "removal_gain": 0.7394835084871916
+    },
+    "D1": {
+      "reference_winner": "GU",
+      "gain": 0.041355221423324595,
+      "removal_gain": 0.031201854343074875
+    }
+  },
+  "source_freeze_sha": "2852c2a91e339724caca20363ff0f16d9e28a7f312338d302d2ea012cc5415f9",
+  "verification": "Independent saved-only math.fsum, original_input_reads/modelimports/refits0; no method change between frozen folds",
+  "scope": "ONE_ADAPTIVE_COHORT_SMALL_ROI_HASH256_NO_EXTERNAL_CONFIRMATION_OR_POPULATION_SIGNIFICANCE",
+  "full_goals": "BOTH_ACTIVE_UNPROVEN",
+  "next": "No expansion/server. Return to substantive method/finite-learning reconstruction as NEW adaptive development version; preserve this frozen study and never fill B1 with training loss."
+}

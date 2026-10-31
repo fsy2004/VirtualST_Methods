@@ -1,6 +1,6 @@
 {
   "schema": "virtualst.reanchor_cycle.v2",
-  "observed_event_count": 41,
+  "observed_event_count": 42,
   "last_completed_project_review_count": 40,
   "next_due_after_this_review": 45,
   "conversation_creation_review": {
@@ -18,16 +18,13 @@
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/reanchor_cycle.json",
   "each_actual_compaction_recovery_retained": true,
   "last_event": {
-    "id": "HUB_V041_20261031_OBSERVED_AUTOMATIC_COMPACTION",
-    "parent_thread_id": "01a19081-3bfd-7892-8b14-23aafb13e512",
-    "unique_child_thread_id": "01a1917d-0459-71d1-9e6c-2128341ea36b",
-    "receipt": "manifests/continuation_20261031_hub_v041.json",
-    "observed_basis": "Actual runtime automatic-compaction summary delivered to V041",
-    "child_create_calls": 1,
-    "read_only_ready_verified": true,
-    "final_ack_prepared": true,
-    "final_ack_dispatched": true,
-    "graph_transfer": "VERIFIED_SINGLE_EPOCH2_TO3_EVENT_REV95"
+    "id": "HUB_V042_20261101_OBSERVED_AUTOMATIC_COMPACTION",
+    "parent_thread_id": "01a1917d-0459-71d1-9e6c-2128341ea36b",
+    "receipt": "manifests/continuation_20261101_hub_v042.json",
+    "observed_basis": "Actual runtime automatic-compaction summary delivered to V042",
+    "child_create_calls": 0,
+    "unique_child_thread_id": null,
+    "final_ack_dispatched": false
   },
   "previous_manual_review": {
     "decision": "D369",

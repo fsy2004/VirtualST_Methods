@@ -1,0 +1,53 @@
+{
+  "kind": "REAL_DEVELOPMENT",
+  "synthetic": false,
+  "comparison": {
+    "protocol_sha": "fdd703fbecfb6ecfc7d88f18af9e1a242706e4518f7b5bb2eb49eeee3bbc9bf6",
+    "panel_sha": "e3beff483d7bdf84c4f23f1980d4ecbf9c43e6b549716f7e29329ca722499405",
+    "information_sha": "efd5ad53998308475a8da325fd113f24eb5644e61a9147ee4cf412bbc55f7be5",
+    "reference_identity": "780e677ab32edb44feb1f2db63b136c851568f0ba56eeedf4ab03ba76618bdcd",
+    "candidate_source_sha": "09c5434d50e19e432ff0dcb12dba20bfcbf35b557cec7149d369824bf9e35176",
+    "reference_source_sha": "8e191312a13287e12f5ed3ae22f4c55b1f42aeb319b0aad0a72d228f8b93012b",
+    "estimand": "native_raw_count_MSE",
+    "units": "raw_count_squared",
+    "direction": "lower",
+    "aggregation": "equal_independent_group_mean",
+    "group_unit": "patient",
+    "target_transform": "none",
+    "candidate_metric": "native_raw_count_MSE",
+    "reference_metric": "native_raw_count_MSE",
+    "candidate_units": "raw_count_squared",
+    "reference_units": "raw_count_squared",
+    "candidate_by_group": {
+      "HER2ST_D1_ROI6_HASH256": 4.32911424848425
+    },
+    "reference_by_group": {
+      "HER2ST_D1_ROI6_HASH256": 4.515869011368107
+    },
+    "prospective": true,
+    "independent_groups": false,
+    "strongest_distinct_reference": false,
+    "matched_information": true,
+    "adequate_fitting": true,
+    "controls_complete": true
+  },
+  "scope": "Prospectively frozen local fold of historically adaptive cohort; finite local criteria only",
+  "score": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_local_consistency_v042\\D1\\run01\\score_result.json",
+    "sha256": "7afb9563560bab3f3911c224c4e584066347667491213a7f65cee8534bfaff4b",
+    "bytes": 576,
+    "scope": "raw count score"
+  },
+  "seal": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_local_consistency_v042\\D1\\run01\\prediction_seal.json",
+    "sha256": "0be6aac3f3467479b8830393084a72de53c98d14e9dd9e432df57e4f129abb2d",
+    "bytes": 329,
+    "scope": "H-only prediction seal"
+  },
+  "verification": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_local_consistency_result_v042.json",
+    "sha256": "128b2fe6febe38797d43bbf4c01cf35427a1562025979cca50a36315d20a9e87",
+    "bytes": 4503,
+    "scope": "saved-only independent recomputation"
+  }
+}

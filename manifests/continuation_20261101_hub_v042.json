@@ -1,0 +1,25 @@
+{
+  "schema": "virtualst.continuation.v3.lean",
+  "event": "HUB_V042_20261101_OBSERVED_AUTOMATIC_COMPACTION",
+  "parent_thread_id": "01a1917d-0459-71d1-9e6c-2128341ea36b",
+  "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "status": "PREPARED_BEFORE_SINGLE_CREATE",
+  "create_calls": 0,
+  "child_thread_id": null,
+  "checkpoint": {
+    "path": "work/research_hub_20261016/hub042_compaction_checkpoint.json",
+    "bytes": 10963,
+    "sha256": "26b2cf15d14a51daac6cd5775142fdad4aa8056440487b5cebf3d0be8e8919c6"
+  },
+  "critical_pins_count": 39,
+  "parked_pins_count": 7,
+  "root_event_count": 42,
+  "app_count_before_creation": 31,
+  "requested_child_model": "gpt-6.1-sol",
+  "requested_child_effort": "high",
+  "next_reviews": {
+    "root": 45,
+    "app": 35
+  },
+  "final_ack_dispatched": false
+}

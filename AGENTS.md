@@ -1,3 +1,14 @@
+FINAL TRANSFER PREPARED /2026-10-31: V040 01a18f5c-38a6-7731-953c-439f1de72f06 becomes sole
+canonical/source/index/Git owner ON actual-ID FINAL_ACK dispatch. V039 01a18e51-a8ab-7540-9878-c93a01ae34b2
+then PERMANENT ALLSTOP; all earlier predecessors remain ALLSTOP. Exactly one
+successor for actual V039 automatic compaction;32 critical+7 parked pins matched
+independently by parent and child. Root39/app29, next reviews40/30, prior35/25done.
+PLAN21.8/D405 full two goals ACTIVE/UNPROVEN; new fitting-only run02 complete,
+509.266s, no livejob/heldscores/ranking, two-step adequacy UNESTABLISHED.
+Receipt manifests/continuation_20261031_hub_v039.json. Historical owner paragraphs
+below are superseded, not new events. Full nexttask is sustained useful scientific
+learning/control adequacy and prospective grouped real comparison, not paperwork.
+
 FINAL TRANSFER /2026-10-31: V039 01a18e51-a8ab-7540-9878-c93a01ae34b2 becomes sole canonical/source/
 index/Git owner ON actual-ID FINAL_ACK dispatch. V038 01a18d4e-65ba-7f81-b3ad-e31230d300d2 is then permanent
 ALLSTOP. Both independently matched37 critical+7 parked pins. Root38/app28,

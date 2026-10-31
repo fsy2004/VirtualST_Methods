@@ -143,6 +143,16 @@ it is not restarted by this plan. Preserve its full200stepM/A1 checkpoint and
 interrupted nextfit, all source/releases and supervisor evidence. No Htruth read.
 
 ## L3 — Current concrete work and evidence
+CURRENT V039 TERMINAL: same full13538/952 actualA1/B1/D1 fitting-only run02
+completed C+conditionalMomentR32 in fresh workers509.266s/900s. No heldnumeric,
+prediction, score or primaryranking; no livejob. Two diagnostic steps do NOT prove
+adequate fitting. Current native/GPU-tail gradients and accepted transactions run;
+exact evidence/interpretation d405_fit_only_terminal_v039.md/json. NEXT resolve
+complete finite-learning adequacy/scales/constraints and fair full controls, then
+freeze numeric/stop/work prospective grouped native-count contrast. All later L3
+input/resource/pre-fit statements below retain historical scope. Both goals active.
+One observed event39/single successor29; nextreviews40/30 not yet due.
+
 CURRENT V039: a complete sourcefree, UNKNOWN-emission H-only native learner now
 uses all-LOW/HIGH Walsh coordinates, all-pair H prior, exact K inference,
 degree-symmetric bounds/penalties, nonredundant pooling and native GN/box-QP.

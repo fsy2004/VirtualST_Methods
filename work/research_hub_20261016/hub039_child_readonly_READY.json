@@ -1,0 +1,398 @@
+{
+  "schema": "virtualst.child_readonly_ready.v1",
+  "status": "READONLY_READY_WAITING_ACTUAL_ID_FINAL_ACK",
+  "actual_thread_id": "01a18f5c-38a6-7731-953c-439f1de72f06",
+  "parent_thread_id": "01a18e51-a8ab-7540-9878-c93a01ae34b2",
+  "checkpoint_sha256": "cc3d0c81d62dcf8e093da05e0634ed04542d594aecbab9183e1dfe7fdb640f19",
+  "checkpoint_sha_match": true,
+  "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "full_read": [
+    "USER_RESEARCH_PROMPT.md",
+    "PLAN.md",
+    "protocols/RESEARCH_PRINCIPLES_20261014.md",
+    "AGENTS.md",
+    "docs/agents/continuation.md",
+    "knowledge/model_policy.json",
+    "STATE.md",
+    "HANDOFF_N3.md",
+    "manifests/continuation_20261031_hub_v039.json",
+    "work/research_hub_20261016/hub039_compaction_checkpoint.json"
+  ],
+  "critical_count": 32,
+  "parked_count": 7,
+  "match_count": 39,
+  "pin_details": [
+    {
+      "kind": "critical_pins",
+      "path": "USER_RESEARCH_PROMPT.md",
+      "expected_bytes": 32877,
+      "actual_bytes": 32877,
+      "expected_sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "actual_sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "PLAN.md",
+      "expected_bytes": 22658,
+      "actual_bytes": 22658,
+      "expected_sha256": "ba456402e77cd3f59c31009948877c1ca38b06a0cce7a400a6ed913d32e4541c",
+      "actual_sha256": "ba456402e77cd3f59c31009948877c1ca38b06a0cce7a400a6ed913d32e4541c",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "knowledge/model_policy.json",
+      "expected_bytes": 1375,
+      "actual_bytes": 1375,
+      "expected_sha256": "e3bb2e749eee11e7ca11cba3bbe63e52a2787b2d038ba0dc5e54a3a649f570d6",
+      "actual_sha256": "e3bb2e749eee11e7ca11cba3bbe63e52a2787b2d038ba0dc5e54a3a649f570d6",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "protocols/RESEARCH_PRINCIPLES_20261014.md",
+      "expected_bytes": 15493,
+      "actual_bytes": 15493,
+      "expected_sha256": "e21996c13d06cbfcf8dd98b1c03dfde9fef22d2583dd6c3ed876c679de9fa1e2",
+      "actual_sha256": "e21996c13d06cbfcf8dd98b1c03dfde9fef22d2583dd6c3ed876c679de9fa1e2",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_overlap_model_v039.py",
+      "expected_bytes": 14683,
+      "actual_bytes": 14683,
+      "expected_sha256": "02dbebd9c23fc676d52e20dcc9a98d73551341d2989f94357f4c6b1c26dfa93a",
+      "actual_sha256": "02dbebd9c23fc676d52e20dcc9a98d73551341d2989f94357f4c6b1c26dfa93a",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_overlap_fit_v039.py",
+      "expected_bytes": 26472,
+      "actual_bytes": 26472,
+      "expected_sha256": "f75bbfb9afaee18bf5b6de16006f8a40098af649e5654aa428363ab3db11fdb4",
+      "actual_sha256": "f75bbfb9afaee18bf5b6de16006f8a40098af649e5654aa428363ab3db11fdb4",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_overlap_initialization_v039.py",
+      "expected_bytes": 31611,
+      "actual_bytes": 31611,
+      "expected_sha256": "7d37be9cd6f3f167688a3c84c89e72ede9a4cc8f25828e5d674de1831d7d52d2",
+      "actual_sha256": "7d37be9cd6f3f167688a3c84c89e72ede9a4cc8f25828e5d674de1831d7d52d2",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_full_h_v039.py",
+      "expected_bytes": 36187,
+      "actual_bytes": 36187,
+      "expected_sha256": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
+      "actual_sha256": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_full_h_fit_v039.py",
+      "expected_bytes": 40839,
+      "actual_bytes": 40839,
+      "expected_sha256": "0a173fbccd5ade1e4d244bd16b39779106175c4a94d8b9d5185047b606671590",
+      "actual_sha256": "0a173fbccd5ade1e4d244bd16b39779106175c4a94d8b9d5185047b606671590",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_full_native_solver_v039.py",
+      "expected_bytes": 20195,
+      "actual_bytes": 20195,
+      "expected_sha256": "004a9f4cfd6a7db1fe71a4715724b3e763826adeee310316042b2558ab3f5cfa",
+      "actual_sha256": "004a9f4cfd6a7db1fe71a4715724b3e763826adeee310316042b2558ab3f5cfa",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_conditional_moment_v039.py",
+      "expected_bytes": 18050,
+      "actual_bytes": 18050,
+      "expected_sha256": "40dd7cacf679bc19586353db4e724f0472d3a4db1f241b2ac190f888415f2470",
+      "actual_sha256": "40dd7cacf679bc19586353db4e724f0472d3a4db1f241b2ac190f888415f2470",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_pgf_gmm_v039.py",
+      "expected_bytes": 13102,
+      "actual_bytes": 13102,
+      "expected_sha256": "26f54739abd2af7be1758ae1e8b90669d507ba9d9f91dfb3ab593896f2d1be8c",
+      "actual_sha256": "26f54739abd2af7be1758ae1e8b90669d507ba9d9f91dfb3ab593896f2d1be8c",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_full_h_original14_v039.py",
+      "expected_bytes": 1859,
+      "actual_bytes": 1859,
+      "expected_sha256": "6162697b30425ddad6a76dfb1095b6a7f7534cba915cde1bb0fdfc95e712cd63",
+      "actual_sha256": "6162697b30425ddad6a76dfb1095b6a7f7534cba915cde1bb0fdfc95e712cd63",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_full_h_input_binding_v039.py",
+      "expected_bytes": 2615,
+      "actual_bytes": 2615,
+      "expected_sha256": "b06ba1b018ad60bdc5451294994c48309233770dbd5411cbbb9d56295a56c3c6",
+      "actual_sha256": "b06ba1b018ad60bdc5451294994c48309233770dbd5411cbbb9d56295a56c3c6",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_full_panel_data_v039.py",
+      "expected_bytes": 5834,
+      "actual_bytes": 5834,
+      "expected_sha256": "10cec37f3479fa340f669692c02c0361ede41d66c365a36bbe6f3c54aeecfb08",
+      "actual_sha256": "10cec37f3479fa340f669692c02c0361ede41d66c365a36bbe6f3c54aeecfb08",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_common_panel_v039.json",
+      "expected_bytes": 197073,
+      "actual_bytes": 197073,
+      "expected_sha256": "0f2ae3e22978267821df71d63e1c2bd64a9cf397c7beee938bb788aaa0e43df8",
+      "actual_sha256": "0f2ae3e22978267821df71d63e1c2bd64a9cf397c7beee938bb788aaa0e43df8",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_full_information_recovery_v039.json",
+      "expected_bytes": 7286595,
+      "actual_bytes": 7286595,
+      "expected_sha256": "e8307ebf57415bd40ef5d58bfab4553e6a34801190dbc190e640f9adc1936a6f",
+      "actual_sha256": "e8307ebf57415bd40ef5d58bfab4553e6a34801190dbc190e640f9adc1936a6f",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_fit_only_qualification_v039.py",
+      "expected_bytes": 36967,
+      "actual_bytes": 36967,
+      "expected_sha256": "fadd068482aa0ede3de12ec912fef4955e0852be0e9381a7c79355052fa4e41b",
+      "actual_sha256": "fadd068482aa0ede3de12ec912fef4955e0852be0e9381a7c79355052fa4e41b",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_fit_only_qualification_retry_v039.json",
+      "expected_bytes": 32318,
+      "actual_bytes": 32318,
+      "expected_sha256": "733b2284b3b4930f60524583ab8be21854aea5966d553c6cf57b5b58890dbf6b",
+      "actual_sha256": "733b2284b3b4930f60524583ab8be21854aea5966d553c6cf57b5b58890dbf6b",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_fit_only_retry_review_v039.md",
+      "expected_bytes": 8136,
+      "actual_bytes": 8136,
+      "expected_sha256": "dc5da2f053400150054cd9914488236180426a02803f850899961108accabfa3",
+      "actual_sha256": "dc5da2f053400150054cd9914488236180426a02803f850899961108accabfa3",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_fit_only_retry_review_v039.json",
+      "expected_bytes": 5285,
+      "actual_bytes": 5285,
+      "expected_sha256": "b38dc808cd2304b255429c0dfe7435d29307d94b437dee4298fb1af34f21a72a",
+      "actual_sha256": "b38dc808cd2304b255429c0dfe7435d29307d94b437dee4298fb1af34f21a72a",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_full_native_solver_v039_result.json",
+      "expected_bytes": 36717,
+      "actual_bytes": 36717,
+      "expected_sha256": "29feb4ab2408a14b8806268ba9320d635e0189846efeae559931c49298e044df",
+      "actual_sha256": "29feb4ab2408a14b8806268ba9320d635e0189846efeae559931c49298e044df",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_conditional_moment_v039_result.json",
+      "expected_bytes": 63634,
+      "actual_bytes": 63634,
+      "expected_sha256": "667b9421b8efe0e4b77fc8a7f7fd8df5d8d5425bee10789e61b7b167bc7cc053",
+      "actual_sha256": "667b9421b8efe0e4b77fc8a7f7fd8df5d8d5425bee10789e61b7b167bc7cc053",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_full_h_v039_result.json",
+      "expected_bytes": 101610,
+      "actual_bytes": 101610,
+      "expected_sha256": "966cdbb3a013cf6058a545123c5c38c694de735886c39cb869b8bdaff49e93d0",
+      "actual_sha256": "966cdbb3a013cf6058a545123c5c38c694de735886c39cb869b8bdaff49e93d0",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_full_panel_data_binding_v039_result.json",
+      "expected_bytes": 1808,
+      "actual_bytes": 1808,
+      "expected_sha256": "7ff6b57b74d3f467e5ec3b74658305352368930ec552140bde98b8b3f667cd91",
+      "actual_sha256": "7ff6b57b74d3f467e5ec3b74658305352368930ec552140bde98b8b3f667cd91",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_full_h_resource_fullpanel_v039_result_attempt02.json",
+      "expected_bytes": 4168,
+      "actual_bytes": 4168,
+      "expected_sha256": "0dac4480af2c0e3d8e568f19b33ff6a95f34499b5f0119f37537e860e00d697d",
+      "actual_sha256": "0dac4480af2c0e3d8e568f19b33ff6a95f34499b5f0119f37537e860e00d697d",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_full_h_resource_fullpanel_v039_attempt02_supervisor.json",
+      "expected_bytes": 495,
+      "actual_bytes": 495,
+      "expected_sha256": "97ba02c300b2b53cfca7a1e43cd6da190d4f9fac77ceb04843b618e81dc3762c",
+      "actual_sha256": "97ba02c300b2b53cfca7a1e43cd6da190d4f9fac77ceb04843b618e81dc3762c",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_programme_learning_v039.md",
+      "expected_bytes": 77723,
+      "actual_bytes": 77723,
+      "expected_sha256": "da1cc8cb916462dc982e3ed62f9143307128e336f79abf8d9a83c49aea69aa28",
+      "actual_sha256": "da1cc8cb916462dc982e3ed62f9143307128e336f79abf8d9a83c49aea69aa28",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_programme_learning_v039.json",
+      "expected_bytes": 5430,
+      "actual_bytes": 5430,
+      "expected_sha256": "dfb566ac66037fef43c521d4d6ca2b6dbce60a2427aa3d5c77187f2dc34c3987",
+      "actual_sha256": "dfb566ac66037fef43c521d4d6ca2b6dbce60a2427aa3d5c77187f2dc34c3987",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_real_increment_protocol_v039.md",
+      "expected_bytes": 18114,
+      "actual_bytes": 18114,
+      "expected_sha256": "e80a1340053251df9318eb9f4c9c62bbc66d799928a8dbe3bc5d07238fad9186",
+      "actual_sha256": "e80a1340053251df9318eb9f4c9c62bbc66d799928a8dbe3bc5d07238fad9186",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_real_increment_protocol_v039.json",
+      "expected_bytes": 1786,
+      "actual_bytes": 1786,
+      "expected_sha256": "c6d7cdda66b682b1f64ebcba41207fe650d26c2283ecbf50d7a0ee10e8f1dc5a",
+      "actual_sha256": "c6d7cdda66b682b1f64ebcba41207fe650d26c2283ecbf50d7a0ee10e8f1dc5a",
+      "match": true
+    },
+    {
+      "kind": "critical_pins",
+      "path": "work/research_hub_20261016/d405_integration_v039.md",
+      "expected_bytes": 12746,
+      "actual_bytes": 12746,
+      "expected_sha256": "0b0804d5693bc10ec4705d6ef981482bce70e2a651e33cb4926d8367c0d6b16f",
+      "actual_sha256": "0b0804d5693bc10ec4705d6ef981482bce70e2a651e33cb4926d8367c0d6b16f",
+      "match": true
+    },
+    {
+      "kind": "parked_dirty_pins",
+      "path": "src/virtualst/native_image_learning/amplitude_calibration.py",
+      "expected_bytes": 13390,
+      "actual_bytes": 13390,
+      "expected_sha256": "2704f68ed1b1b814a624158e15f63dab17f10fbb4b1643cf8f3eea98444a1225",
+      "actual_sha256": "2704f68ed1b1b814a624158e15f63dab17f10fbb4b1643cf8f3eea98444a1225",
+      "match": true
+    },
+    {
+      "kind": "parked_dirty_pins",
+      "path": "src/virtualst/native_image_learning/crossfit_teacher.py",
+      "expected_bytes": 23672,
+      "actual_bytes": 23672,
+      "expected_sha256": "faad20afae58fb4ca6cc65a3bd835ffd4f525aa6920cca144fd3224dd0ad3498",
+      "actual_sha256": "faad20afae58fb4ca6cc65a3bd835ffd4f525aa6920cca144fd3224dd0ad3498",
+      "match": true
+    },
+    {
+      "kind": "parked_dirty_pins",
+      "path": "src/virtualst/native_image_learning/native_amplitude_operation.py",
+      "expected_bytes": 28191,
+      "actual_bytes": 28191,
+      "expected_sha256": "bec3b94c09332508c66072a65419c4e7a2982658387f64abb51046f4850657eb",
+      "actual_sha256": "bec3b94c09332508c66072a65419c4e7a2982658387f64abb51046f4850657eb",
+      "match": true
+    },
+    {
+      "kind": "parked_dirty_pins",
+      "path": "src/virtualst/native_image_learning/native_graph_operation.py",
+      "expected_bytes": 13311,
+      "actual_bytes": 13311,
+      "expected_sha256": "64461cdbc773ec93cfc82970d6278f8b17517ebc6e568df3435d44763280f859",
+      "actual_sha256": "64461cdbc773ec93cfc82970d6278f8b17517ebc6e568df3435d44763280f859",
+      "match": true
+    },
+    {
+      "kind": "parked_dirty_pins",
+      "path": "src/virtualst/native_image_learning/encoder_replay_cache.py",
+      "expected_bytes": 10090,
+      "actual_bytes": 10090,
+      "expected_sha256": "d095c3f7f85dd136e6dc1dc8b870af796fb39686f9afd1bac0849705ba2c9bae",
+      "actual_sha256": "d095c3f7f85dd136e6dc1dc8b870af796fb39686f9afd1bac0849705ba2c9bae",
+      "match": true
+    },
+    {
+      "kind": "parked_dirty_pins",
+      "path": "src/virtualst/native_image_learning/fitting_application.py",
+      "expected_bytes": 9726,
+      "actual_bytes": 9726,
+      "expected_sha256": "45d9d0980f1c257339577bf34bab38de47ffd2b881dacf00ca8685bca24ad0c9",
+      "actual_sha256": "45d9d0980f1c257339577bf34bab38de47ffd2b881dacf00ca8685bca24ad0c9",
+      "match": true
+    },
+    {
+      "kind": "parked_dirty_pins",
+      "path": "tests/native_image_learning/test_teacher_targets.py",
+      "expected_bytes": 15721,
+      "actual_bytes": 15721,
+      "expected_sha256": "95e92e27f2a16716558a8e3eded8824a8c04c528481463b20bd63a0977672571",
+      "actual_sha256": "95e92e27f2a16716558a8e3eded8824a8c04c528481463b20bd63a0977672571",
+      "match": true
+    }
+  ],
+  "mismatches": [],
+  "full_goals": [
+    "ACTIVE_UNPROVEN: useful molecular/tissue/observation-grounded H-only native-ST algorithm; sustained complete innovation and substantive repairs, useful improvement of known foundations eligible.",
+    "ACTIVE_UNPROVEN: prospectively frozen REAL grouped raw native-count MSE reduction >=20% against strongest DISTINCT same-information reference and fair generic/removal controls; sources/prompts/synthetic/resource/qualification evidence do not complete either goal."
+  ],
+  "ownership": "Parent V039 retains canonical/source/cards/Git/job ownership until actual-ID FINAL_ACK. No goal, source edits, agents, fits or numeric arrays read before ACK. Seven parked files preserved and not staged.",
+  "job_understanding": "Parent terminal message: run02 both fresh workers exit0,509.266s/900s; owned22276/33412/36824 absent,session99523 terminal. Never restart. Full A1/B1/D1 only952nodes/947countrows/13538genes; two optimizer steps are NOT adequacy or ranking. R recursive bound-hit sum808843 has no final denominator. Read terminal records and finalpins after parent supplies them. No automatic nextstage.",
+  "next_after_ack": "Assume sole ownership, establish both full active goals with no token budget; continue complete learner/control fitting adequacy and numerical/work protocol, only then prospectively freeze grouped raw-count contrast. Sustain scientific construction; no small-iteration or review-paperwork substitute.",
+  "constraints": "LOCAL/serverOFFLINE; C1/E-H numeric and ALL held/queryscores forbidden under qualification. Old44fit IOFAULT and S0 HELD never restart. No install/large download/newencoder/prefix or realatom extraction/delete/Binempty/publication/contact. F/H adaptive, one HER2ST cohort,13538 export not fullgenome,old128panel not outerindependent,pretrainingUNKNOWN.",
+  "live_head": "6de11e078a8e0b5cb94eb9fe019faabe245e7000",
+  "live_branch": "main",
+  "live_status": [
+    " M src/virtualst/native_image_learning/amplitude_calibration.py",
+    " M src/virtualst/native_image_learning/crossfit_teacher.py",
+    " M src/virtualst/native_image_learning/native_amplitude_operation.py",
+    " M src/virtualst/native_image_learning/native_graph_operation.py",
+    " M tests/native_image_learning/test_teacher_targets.py",
+    "?? src/virtualst/native_image_learning/encoder_replay_cache.py",
+    "?? src/virtualst/native_image_learning/fitting_application.py"
+  ],
+  "counters": "root39/app29 after this one creation; next40/30,prior35/25done; no new event inferred."
+}

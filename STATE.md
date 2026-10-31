@@ -1,3 +1,14 @@
+FINAL TRANSFER PREPARED /2026-10-31: V040 01a18f5c-38a6-7731-953c-439f1de72f06 becomes sole
+canonical/source/index/Git owner ON actual-ID FINAL_ACK dispatch. V039 01a18e51-a8ab-7540-9878-c93a01ae34b2
+then PERMANENT ALLSTOP; all earlier predecessors remain ALLSTOP. Exactly one
+successor for actual V039 automatic compaction;32 critical+7 parked pins matched
+independently by parent and child. Root39/app29, next reviews40/30, prior35/25done.
+PLAN21.8/D405 full two goals ACTIVE/UNPROVEN; new fitting-only run02 complete,
+509.266s, no livejob/heldscores/ranking, two-step adequacy UNESTABLISHED.
+Receipt manifests/continuation_20261031_hub_v039.json. Historical owner paragraphs
+below are superseded, not new events. Full nexttask is sustained useful scientific
+learning/control adequacy and prospective grouped real comparison, not paperwork.
+
 CURRENT TERMINAL QUALIFICATION /2026-10-31:
 Run02 BOTH_FRESH_ARM_WORKERS_COMPLETED_NO_NEXT_STAGE, both exit0,509.266s/900s.
 Same full input binding+A8. No live process (owned22276/33412/36824 absent).
@@ -52,17 +63,12 @@ Original14 identity49d56553767d448045ff70a678b7e1ef99856da07c1300e22824325a8dd66
 F/H historically adaptive; E1/F1/G2/H1 arrays/RNA sealed during current work,
 pretraining overlap UNKNOWN. E0 supports are not cells.
 
-CURRENT run02 fitting-only qualification: frozen retrycard733b2284 and runnerfadd0684,
-supervisor22276, execsession99523, fresh Cworker33412 completed, Rworker36824 active
-in R.continue_fixed_diagnostic_fit at last check. SAME original900s deadline from
-2026-10-31T00:20:33.966571Z; no restart from observation yield/stale RUNNING.
-Full A1/B1/D1 only952 nodes/947 countrows/13538 genes/12,820,486 observed entries;
-C1/E-H numeric and ALL held/query scores forbidden. Same fitting-only A8/signatures
-must match across arms. Source/card/data FROZEN during job. This is actual real-RNA
-optimization qualification, NOT primary comparison, ranking, 20% adjudication or
-adequacy proof. Terminal supervisor/result overrides stale progress. Read exact
-run02 outputs before acting; poll owned session, do not duplicate. Completed .pt
-weights/private matrices stay ignored/local. No automatic next stage.
+Qualification run02 TERMINAL: full sameA1/B1/D1 inputs, both fresh workers exit0,
+509.266s/900s. No livejob; no C1/E-H numeric, held predictions/scores/ranking or
+20percent adjudication. Source/card pins unchanged. Full diagnostic source and
+data scopes retained in d405_fit_only_terminal_v039.md/json and run02 receipts.
+Weights/private matrices remain ignored/local. Two steps do not establish fitting
+adequacy, final stationarity or useful gain. Never restart oldrun/staleprogress.
 
 Resource/failure ledger: fullG image-only attempt1 timed out in quadratic backward
 and owned29748 terminated497s; not admitted. Exact linear gene assembly02db matches
@@ -72,7 +78,7 @@ GPU251344384B, no RNA/optimizer. Run01 qualification failed14.172s at postbindin
 4078317056B, fresh processes and original global900s. All old failures preserved.
 Old44fit terminal IOFAULT, S0 HELD/NEVER_LAUNCHED; never restart these queues.
 
-NEXT: finish same live qualification, inspect terminal execution/accepted updates,
+NEXT: inspect preserved terminal execution/accepted updates,
 KKT/step/stall/work diagnostics without declaring fitting adequacy from 2steps.
 Then resolve actual finite learning adequacy/fair complete controls and numeric
 protocol/budget BEFORE prospective four-F grouped native-count contrast. Preserve
@@ -82,7 +88,7 @@ One adaptive cohort/4 patients is not external confirmation; mainline still user
 LOCAL only/server OFFLINE. No installs/large downloads/new encoder/prefix extraction/
 real atom extraction/deletion/Binempty/public release/contact. Seven parked dirty
 files pinned in hub039_compaction_checkpoint.json: preserve bytes, do not stage.
-Latest private verified checkpoint9265e67; retryrunner/status changes not yet synced.
+Scientific execution checkpoint6de11e078a8e0b5cb94eb9fe019faabe245e7000 private remote verified; final ownership sync checked separately.
 Raw arrays, weights, private C/Omega and paper PDFs stay outside Git.
 Older exact state/handoff bodies retained once at ignored non_git_private_checkpoints/
 hub039_prelean/ plus Git9265e67 and indexed historical records; not an execution queue.

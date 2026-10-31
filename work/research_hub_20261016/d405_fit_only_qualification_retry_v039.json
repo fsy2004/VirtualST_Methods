@@ -1,0 +1,696 @@
+{
+  "schema": "d405.fit_only_qualification.v039",
+  "status": "ROOT_FROZEN_FITTING_ONLY",
+  "root_execution_approved": true,
+  "required_solver_checks": "ROOT_CONFIRMED",
+  "solver_check_receipts": [
+    {
+      "path": "work/research_hub_20261016/d405_full_native_solver_v039_result.json",
+      "sha256": "29feb4ab2408a14b8806268ba9320d635e0189846efeae559931c49298e044df",
+      "bytes": 36717
+    },
+    {
+      "path": "work/research_hub_20261016/d405_conditional_moment_v039_result.json",
+      "sha256": "667b9421b8efe0e4b77fc8a7f7fd8df5d8d5425bee10789e61b7b167bc7cc053",
+      "bytes": 63634
+    },
+    {
+      "path": "work/research_hub_20261016/d405_full_h_v039_result.json",
+      "sha256": "966cdbb3a013cf6058a545123c5c38c694de735886c39cb869b8bdaff49e93d0",
+      "bytes": 101610
+    },
+    {
+      "path": "work/research_hub_20261016/d405_full_panel_data_binding_v039_result.json",
+      "sha256": "7ff6b57b74d3f467e5ec3b74658305352368930ec552140bde98b8b3f667cd91",
+      "bytes": 1808
+    }
+  ],
+  "qualification_id": "D405_FIT_ONLY_FULL13538_TRIO_ADB_V039",
+  "purpose": "FIRST real RNA optimization only after ROOT freeze; actual-data/software/work/fit diagnostics ONLY, not primary endpoint/tuning/scientific ranking/20percent adjudication",
+  "repository_root": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "output_directory": "work/research_hub_20261016/fit_only_qualification_v039/run02",
+  "fresh_output_required": true,
+  "no_automatic_retry": true,
+  "no_automatic_next_stage": true,
+  "old44fit_S0_restart": false,
+  "fitting_cases": [
+    "A1",
+    "B1",
+    "D1"
+  ],
+  "forbidden_numeric_cases": [
+    "C1",
+    "E1",
+    "F1",
+    "G2",
+    "H1"
+  ],
+  "excluded_source_keys": [
+    "HER2ST_2021_C",
+    "STNET_HER2ST_BC23567",
+    "STNET_HER2ST_BC23810",
+    "STNET_HER2ST_BC23903",
+    "STNET_HER2ST_BC24044",
+    "HER2ST_2021_E",
+    "HER2ST_2021_F",
+    "HER2ST_2021_G",
+    "HER2ST_2021_H"
+  ],
+  "grouping_provenance": "original HER2ST source-paper patients; A1/B1/D1 largest fitting trio; C1 and E-H RNA/query scores not opened in this stage; metadata/header availability remains historical/adaptive",
+  "panel_gene_count": 13538,
+  "expected_native_nodes": 952,
+  "expected_observed_native_entries": 12820486,
+  "expected_count_rows": 947,
+  "expected_missing_native_rows": 5,
+  "panel_rule": "existing F-four header intersection13538; NO RNA-mean selection, no 128 reduction, original symbols/order/masks/zeros/nodes",
+  "auxiliary": {
+    "size": 8,
+    "scope": "loaded fitting trio ONLY",
+    "rule": "source-equal observed detection DESC; source-equal within-source population count variance DESC; exact symbol ASC",
+    "shared_by_arms": true,
+    "variance_denominator": "observed count n, not n-1",
+    "gene_block": 256,
+    "no_threshold_or_holdout_selection": true
+  },
+  "seed": 405,
+  "budget": {
+    "wall_seconds": 900,
+    "execution": "FRESH OWNED C worker then FRESH OWNED R worker, serial, SAME original900s global deadline including repeated imports/reads/selection",
+    "cuda_allocator_fraction": 0.6,
+    "free_RAM_min_bytes": 5368709120,
+    "free_GPU_min_bytes": 4294967296,
+    "resource_gate": "startup5GiB/GPU4GiB per fresh worker; postbinding matched incremental host need+explicit extras/reserve, GPU4GiB; no reusable RSS credit or input reduction",
+    "termination": "terminate only owned Popen child at deadline; bounded5s administrative wait then kill if needed; no new compute-stage extension",
+    "unit_batch": 4,
+    "checkpoint_tail": true,
+    "device": "cuda:0",
+    "precision": "float32 original shared tail/projection/context; float64 moments/native; no AMP/fp16",
+    "failure_capture_reserve_seconds": 5,
+    "postbinding_host_gate": {
+      "recipe": "matched_fullG_increment_plus_training_extras_v1",
+      "probe_matched_ctor_RSS_bytes": 684879872,
+      "probe_peak_RSS_bytes": 2605944832,
+      "probe_increment_bytes": 1921064960,
+      "state_unit_upper_bytes": 75497472,
+      "live_state_copy_budget": 8,
+      "state_constructor_save_budget_bytes": 603979776,
+      "state_basis": "largest R32 fullfront original+learned14/projection/context/scalers/nativeA/privateC ~68.1MB;72MiB slot times8 bounds extra commonfront/working model/warm/restore/old-parameter/gradient/serialization copies beyond probe. Conservative budget, not measured training theorem",
+      "additional_native_loss_arrays": 4,
+      "additional_RNA_native_loss_workspace_bytes": 412421632,
+      "RNA_basis": "four ADDITIONAL N*G float64 gather/residual/square/adjoint workspaces beyond artificial linear scalar probe; original counts+mask already resident are NOT added again",
+      "R32_solver_teacher_workspace_bytes": 67108864,
+      "R32_basis": "64MiB envelope: 8*64*32*32*8 matrix buffers(4MiB)+4*128*64*32*8 row work(8MiB)+6*952*192*8 moment targets(8.37MiB)+6*3*3*64*64*8 covariance work(1.69MiB)+4*13538*24*8 extra head work(9.92MiB), remaining margin/receipts; no whole-G squared tensor",
+      "OS_allocator_unmeasured_reserve_bytes": 1073741824,
+      "reserve_basis": "1GiB explicit fragmentation/OS/unmeasured-real-loss overhead reserve; probe is H-only and does not certify actual RNA training",
+      "required_postbinding_free_bytes": 4078317056,
+      "formula": "(2605944832-684879872)+8*72MiB+4*952*13538*8+64MiB+1GiB =4078317056 bytes (~3.798GiB)",
+      "counts_masks_resident_bytes": 115993584,
+      "resident_counts_masks_added_again_bytes": 0,
+      "reusable_RSS_credit_bytes": 0,
+      "baseline_rule": "record actual postbinding current/peak RSS and actual availableRAM; compare free RAM to NEW incremental requirement. Fresh arm process means no prior-arm allocator recycling assumption",
+      "qualification_limit": "proposed measured-increment gate with reserves; NOT whole-training resource success or scientific admission"
+    }
+  },
+  "runtime": {
+    "python": "3.12",
+    "torch_version": "2.6.0+cu124",
+    "torch_threads": 4,
+    "no_install": true,
+    "no_server": true
+  },
+  "arms": [
+    {
+      "id": "C",
+      "method": "full197 Walsh overlapping conditional programme",
+      "P": 3,
+      "R": 8,
+      "fit_spec": {
+        "seed": 405,
+        "outer_steps": 2,
+        "m_steps": 1,
+        "native_steps": 1,
+        "backtracks": 6,
+        "alpha": 0.1,
+        "ridge": 1e-06,
+        "native_constant_penalty": 1e-05,
+        "native_single_penalty": 1e-05,
+        "native_high_penalty": 1e-05,
+        "native_coef_normalization": "per_output",
+        "native_solver": "batched",
+        "native_gene_block": 64,
+        "native_row_block": 128,
+        "native_qp_steps": 64,
+        "qp_steps": 64
+      },
+      "spectral_spec": {
+        "seed": 405039,
+        "h_steps": 1,
+        "b_steps": 1,
+        "total_steps": 1,
+        "minimum_rows": 8
+      },
+      "model": "hard LOW sharing; learned all-single/all-pair H prior, all13538 native outputs"
+    },
+    {
+      "id": "R",
+      "method": "strong generic full197 conditional-moment native reference",
+      "R": 32,
+      "fit_spec": {
+        "seed": 405,
+        "initializer_steps": 2,
+        "outer_steps": 2,
+        "inner_steps": 1,
+        "backtracks": 6,
+        "gradient_cap": 5.0,
+        "pgf_weight": 0.1,
+        "native_A_penalty": 1e-05,
+        "native_A_normalization": "per_output",
+        "encoder_penalty": 1e-06,
+        "predictor_penalty": 1e-06,
+        "native_solver": "batched",
+        "native_gene_block": 64,
+        "native_row_block": 128,
+        "native_qp_steps": 64,
+        "nnls_sweeps": 64
+      },
+      "direction_spec": {
+        "seed": 405039,
+        "maximum_directions": 64,
+        "maximum_subset_candidates": 4096,
+        "native_initialization_gene_block": 256
+      },
+      "weighting": {
+        "mode": "full",
+        "shrinkage": 0.25,
+        "jitter": 0.001
+      },
+      "targets": 192,
+      "model": "same selected A8/source RNA/full raw inputs; independent native A*f; generic private moment C*f, no programme geometry"
+    }
+  ],
+  "diagnostics_only": {
+    "native_TRAIN_terms": true,
+    "method_norms": true,
+    "KKT_bounds_and_stalls": true,
+    "time_and_memory": true,
+    "no_held_predictions": true,
+    "no_held_scores": true,
+    "no_relative_method_gain": true,
+    "no_winner_selection": true,
+    "no_20percent_judgment": true,
+    "numbers": "fixed diagnostic qualification values ONLY; not scientific hyperparameter/mainline selection",
+    "paired_input_check": "parent compares BOTH independently recomputed input_binding and A8 selection dictionaries/signatures BEFORE aggregate; no method ranking"
+  },
+  "artifact_policy": {
+    "location": "fresh ignored work/research_hub_20261016/fit_only_qualification_v039/run02; C/R fresh workers; no Git weights/data",
+    "completed_phases": "per-arm C/ and R/ original frontend, warm, fit and prediction parameter state; process exit between arms; completed artifacts retained on any failure",
+    "interrupted": "terminal progress/failure always published on Python exception; owned external supervisor terminal overrides stale RUNNING after hard kill; last completed phases preserved; no next arm after failure",
+    "prediction_state_not_prediction": "parameter artifact only; NO held or query prediction arrays/scores saved",
+    "no_disk_cleanup": true
+  },
+  "target_bank_manifest": "work/research_hub_20261016/energy_ownfit_local_qualification_v002/run01/ownfit/image_bank/bank.json",
+  "source_pins": [
+    {
+      "path": "work/research_hub_20261016/d405_fit_only_qualification_v039.py",
+      "sha256": "fadd068482aa0ede3de12ec912fef4955e0852be0e9381a7c79355052fa4e41b",
+      "bytes": 36967
+    },
+    {
+      "path": "work/research_hub_20261016/d405_full_h_v039.py",
+      "sha256": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
+      "bytes": 36187
+    },
+    {
+      "path": "work/research_hub_20261016/d405_full_h_fit_v039.py",
+      "sha256": "0a173fbccd5ade1e4d244bd16b39779106175c4a94d8b9d5185047b606671590",
+      "bytes": 40839
+    },
+    {
+      "path": "work/research_hub_20261016/d405_full_native_solver_v039.py",
+      "sha256": "004a9f4cfd6a7db1fe71a4715724b3e763826adeee310316042b2558ab3f5cfa",
+      "bytes": 20195
+    },
+    {
+      "path": "work/research_hub_20261016/d405_conditional_moment_v039.py",
+      "sha256": "40dd7cacf679bc19586353db4e724f0472d3a4db1f241b2ac190f888415f2470",
+      "bytes": 18050
+    },
+    {
+      "path": "work/research_hub_20261016/d405_full_panel_data_v039.py",
+      "sha256": "10cec37f3479fa340f669692c02c0361ede41d66c365a36bbe6f3c54aeecfb08",
+      "bytes": 5834
+    },
+    {
+      "path": "work/research_hub_20261016/d405_full_h_original14_v039.py",
+      "sha256": "6162697b30425ddad6a76dfb1095b6a7f7534cba915cde1bb0fdfc95e712cd63",
+      "bytes": 1859
+    },
+    {
+      "path": "work/research_hub_20261016/d405_overlap_model_v039.py",
+      "sha256": "02dbebd9c23fc676d52e20dcc9a98d73551341d2989f94357f4c6b1c26dfa93a",
+      "bytes": 14683
+    },
+    {
+      "path": "work/research_hub_20261016/d405_overlap_fit_v039.py",
+      "sha256": "f75bbfb9afaee18bf5b6de16006f8a40098af649e5654aa428363ab3db11fdb4",
+      "bytes": 26472
+    },
+    {
+      "path": "work/research_hub_20261016/d405_overlap_initialization_v039.py",
+      "sha256": "7d37be9cd6f3f167688a3c84c89e72ede9a4cc8f25828e5d674de1831d7d52d2",
+      "bytes": 31611
+    },
+    {
+      "path": "work/research_hub_20261016/d405_joint_teacher_model.py",
+      "sha256": "f947af59a5ab48c4c875a31aa516f285d522a35843e8a31a271b534ef98b3a67",
+      "bytes": 20200
+    },
+    {
+      "path": "work/research_hub_20261016/d405_joint_teacher_fit.py",
+      "sha256": "f98e948321bd6752a6892228d0f16461445a67044eaa287aee7b3911dd50c57b",
+      "bytes": 31559
+    },
+    {
+      "path": "work/research_hub_20261016/d405_pgf_gmm_v039.py",
+      "sha256": "26f54739abd2af7be1758ae1e8b90669d507ba9d9f91dfb3ab593896f2d1be8c",
+      "bytes": 13102
+    },
+    {
+      "path": "src/virtualst/native_image_learning/pretrained_tail.py",
+      "sha256": "b6a38b6206f8c0fd334a1b70e724435eb155a6bf17f7433b5de739566bd78b8a",
+      "bytes": 9871
+    },
+    {
+      "path": "src/virtualst/native_image_learning/cache_io.py",
+      "sha256": "843e20494539d08eced19591466e43ac0d307c30a4c5dbbf7d04155608af494a",
+      "bytes": 35881
+    },
+    {
+      "path": "src/virtualst/native_image_learning/evidence.py",
+      "sha256": "18add4d38345ee2c2587879374426c1e50f055f1dc6b77e6a4104e1b8363395e",
+      "bytes": 37171
+    },
+    {
+      "path": "src/virtualst/native_image_learning/__init__.py",
+      "sha256": "1f013732632679f4adaba03ffb723f7e75cc3bfcba2be60cd2350190365366d3",
+      "bytes": 1566
+    }
+  ],
+  "metadata_pins": [
+    {
+      "path": "work/research_hub_20261016/d405_common_panel_v039.json",
+      "sha256": "0f2ae3e22978267821df71d63e1c2bd64a9cf397c7beee938bb788aaa0e43df8",
+      "bytes": 197073,
+      "id": "panel"
+    },
+    {
+      "path": "work/research_hub_20261016/d405_fitting_payload_v039.json",
+      "sha256": "d50abc6583eab2713f55a0972d8bfd463a0a2329004d273964f2bce123b078c4",
+      "bytes": 183912,
+      "id": "F_audit"
+    },
+    {
+      "path": "work/research_hub_20261016/d405_full_information_recovery_v039.json",
+      "sha256": "e8307ebf57415bd40ef5d58bfab4553e6a34801190dbc190e640f9adc1936a6f",
+      "bytes": 7286595,
+      "id": "recovery"
+    },
+    {
+      "path": "work/research_hub_20261016/energy_ownfit_local_qualification_v002/run01/ownfit/image_bank/bank.json",
+      "sha256": "26fa1f1b2e1b264ac984b8a67d81f5defa1b1e0c301cf37114ca5fefd58c23f3",
+      "bytes": 306757,
+      "id": "target_bank"
+    },
+    {
+      "path": "work/research_hub_20261016/image_study_grouped_local_v003/run01/study/fixed_wideK/model/bundle.json",
+      "sha256": "beb23f458c22ded2dcca5d795d0b505ba18c3af398ab07e3726d18607e6990df",
+      "bytes": 42820,
+      "id": "original14_ancestry"
+    },
+    {
+      "path": "work/research_hub_20261016/image_study_grouped_local_v003/run01/shared_bank/bank.json",
+      "sha256": "2b5b1d75fcc671bcdb502c318a2862f5ffe7d974e11c162bba4d1e0b10a61313",
+      "bytes": 938654,
+      "id": "original14_prefix_metadata"
+    },
+    {
+      "path": "work/research_hub_20261016/d405_full_h_original14_v039_read.json",
+      "sha256": "c6e753f8f1b7f9072dccc7dd402d9b1b77ba4daa91921b1c68f5caf99cab323d",
+      "bytes": 539,
+      "id": "original14_prior_read_receipt"
+    },
+    {
+      "id": "runtime_ignore_policy",
+      "path": ".gitignore",
+      "bytes": 6738,
+      "sha256": "44bbef761d7ba842d67f72fe4dd292596e551ef982729e2f9e4736d2e3e416af"
+    }
+  ],
+  "fitting_input_pins": [
+    {
+      "path": "work/m1_encoder_full_v001/A1.npz",
+      "sha256": "4db2a72f791f2c7c82f8de414263ba990867a70dfd2974c077e75ce41eb2a92b",
+      "bytes": 1000317,
+      "case_id": "A1",
+      "role": "original_features",
+      "pin_origin": "immutable F audit; runtime verifies, author did not reopen numeric arrays"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/A1/A1.tsv.gz",
+      "sha256": "d91035e5d8a9c4ce7865e4c61446deec1a7318602d41b3220e9fcb3ce7e41fe3",
+      "bytes": 1033376,
+      "case_id": "A1",
+      "role": "original_counts",
+      "pin_origin": "immutable F audit; runtime verifies, author did not reopen numeric arrays"
+    },
+    {
+      "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/A1_selection.tsv",
+      "sha256": "e5f79223be2ea2aebb082c4759059ab7079b0132052d0944209048ac57788c5d",
+      "bytes": 12879,
+      "case_id": "A1",
+      "role": "original_selection",
+      "pin_origin": "immutable F audit; runtime verifies, author did not reopen numeric arrays"
+    },
+    {
+      "path": "work/research_hub_20261016/native_response_optimized_local_actual_v002/run01/original_assays/A1/assay.json",
+      "sha256": "1a09b1b8190c713d571b0b75055c6f200d04873d18907fdff1ba43680b9a934b",
+      "bytes": 179713,
+      "case_id": "A1",
+      "role": "converted_manifest"
+    },
+    {
+      "path": "work/research_hub_20261016/native_response_optimized_local_actual_v002/run01/original_assays/A1/counts.npy",
+      "sha256": "590b5ed8c0a6a505c83ab62189a33247128a72a4317829efed3e12aea88594b4",
+      "bytes": 41885408,
+      "case_id": "A1",
+      "role": "converted_counts",
+      "pin_origin": "immutable F audit; runtime verifies"
+    },
+    {
+      "path": "work/research_hub_20261016/native_response_optimized_local_actual_v002/run01/original_assays/A1/observed.npy",
+      "sha256": "d00a9cba1d47256fd4b08f8404f17e0e737e0d01f4ccb3ffe8936b2f457933bb",
+      "bytes": 5235788,
+      "case_id": "A1",
+      "role": "converted_observed",
+      "pin_origin": "immutable F audit; runtime verifies"
+    },
+    {
+      "path": "work/m1_encoder_full_v001/B1.npz",
+      "sha256": "5f0c508cfae96a3edd756c76798aea350f4216a0a9540e43f05d72ffa448309e",
+      "bytes": 848085,
+      "case_id": "B1",
+      "role": "original_features",
+      "pin_origin": "immutable F audit; runtime verifies, author did not reopen numeric arrays"
+    },
+    {
+      "path": "data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1.tsv.gz",
+      "sha256": "97b3abf2676c596ac7dd53829780005724cab62a6f676697516006481a443f74",
+      "bytes": 657516,
+      "case_id": "B1",
+      "role": "original_counts",
+      "pin_origin": "immutable F audit; runtime verifies, author did not reopen numeric arrays"
+    },
+    {
+      "path": "data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1_selection.tsv",
+      "sha256": "7ea9963677db80199db928d763b0b34ea1015fb7452e85ac7b21d42ee15c3875",
+      "bytes": 10794,
+      "case_id": "B1",
+      "role": "original_selection",
+      "pin_origin": "immutable F audit; runtime verifies, author did not reopen numeric arrays"
+    },
+    {
+      "path": "work/research_hub_20261016/native_response_optimized_local_actual_v002/run01/original_assays/B1/assay.json",
+      "sha256": "a7b0d61ce8e36d0b584621eeca6708a753fe2a72267c1f73b6ff9191b006a1d0",
+      "bytes": 172665,
+      "case_id": "B1",
+      "role": "converted_manifest"
+    },
+    {
+      "path": "work/research_hub_20261016/native_response_optimized_local_actual_v002/run01/original_assays/B1/counts.npy",
+      "sha256": "0ebe4fc21b5050693b3e5c334f7dc0cb4b9b5e75c970ecf908b25ebaabf47917",
+      "bytes": 35657368,
+      "case_id": "B1",
+      "role": "converted_counts",
+      "pin_origin": "immutable F audit; runtime verifies"
+    },
+    {
+      "path": "work/research_hub_20261016/native_response_optimized_local_actual_v002/run01/original_assays/B1/observed.npy",
+      "sha256": "9bae6f06952669c79500036ee7cdaf007a8f363988694193cca158330641ef8e",
+      "bytes": 4457283,
+      "case_id": "B1",
+      "role": "converted_observed",
+      "pin_origin": "immutable F audit; runtime verifies"
+    },
+    {
+      "path": "work/m1_encoder_full_v001/D1.npz",
+      "sha256": "68208afacf1b0546e615576a65006058bbd0741f02be19332d9271646d54ce28",
+      "bytes": 888064,
+      "case_id": "D1",
+      "role": "original_features",
+      "pin_origin": "immutable F audit; runtime verifies, author did not reopen numeric arrays"
+    },
+    {
+      "path": "work/research_20260929/her2st_cohort_inputs/D1/D1.tsv.gz",
+      "sha256": "8fe13d29763b3f6a9e85322dae97e05c4ca42b57cef4b1077c88b9b7b6a980ac",
+      "bytes": 1251370,
+      "case_id": "D1",
+      "role": "original_counts",
+      "pin_origin": "immutable F audit; runtime verifies, author did not reopen numeric arrays"
+    },
+    {
+      "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/D1_selection.tsv",
+      "sha256": "7ba7843b52ddc2b147ee968fe9466a5d1fa0d884b51def292ce340d88da034eb",
+      "bytes": 11444,
+      "case_id": "D1",
+      "role": "original_selection",
+      "pin_origin": "immutable F audit; runtime verifies, author did not reopen numeric arrays"
+    },
+    {
+      "path": "work/research_hub_20261016/native_response_optimized_local_actual_v002/run01/original_assays/D1/assay.json",
+      "sha256": "b8dbc22f64099d380a9efac0ff183fa1d843eb1cc2c05d782254c99c3df2715a",
+      "bytes": 181042,
+      "case_id": "D1",
+      "role": "converted_manifest"
+    },
+    {
+      "path": "work/research_hub_20261016/native_response_optimized_local_actual_v002/run01/original_assays/D1/counts.npy",
+      "sha256": "eeddc2dd2fee598aebfbfde78368fd7cb68892c721587f789c8e4b5ebd4e8f11",
+      "bytes": 38714120,
+      "case_id": "D1",
+      "role": "converted_counts",
+      "pin_origin": "immutable F audit; runtime verifies"
+    },
+    {
+      "path": "work/research_hub_20261016/native_response_optimized_local_actual_v002/run01/original_assays/D1/observed.npy",
+      "sha256": "8aad83abecab30c7cbceb2df114f34e84f1e73476830743a2dee30e0189d98b0",
+      "bytes": 4839377,
+      "case_id": "D1",
+      "role": "converted_observed",
+      "pin_origin": "immutable F audit; runtime verifies"
+    }
+  ],
+  "original14_material_pins": [
+    {
+      "path": "work/research_hub_20261016/image_study_grouped_local_v003/run01/study/fixed_wideK/model/ancestry_36.npy",
+      "sha256": "67820acfe61e0debccd62c782bf9c5d5f18993709d018a7d55850047eda80497",
+      "bytes": 3200,
+      "original_key": "blocks.11.attn.proj.bias",
+      "pin_origin": "exact ORIGINAL ancestry metadata; author did not read weight bytes"
+    },
+    {
+      "path": "work/research_hub_20261016/image_study_grouped_local_v003/run01/study/fixed_wideK/model/ancestry_37.npy",
+      "sha256": "b66261b2e167881cd73d8699ea90b1d81bea88a091f42d44546f3cf06d0a15ef",
+      "bytes": 2359424,
+      "original_key": "blocks.11.attn.proj.weight",
+      "pin_origin": "exact ORIGINAL ancestry metadata; author did not read weight bytes"
+    },
+    {
+      "path": "work/research_hub_20261016/image_study_grouped_local_v003/run01/study/fixed_wideK/model/ancestry_38.npy",
+      "sha256": "59c3c62908ff5fe24caa4cb6994b67a478317f28b4b3042d9f01aea336183712",
+      "bytes": 9344,
+      "original_key": "blocks.11.attn.qkv.bias",
+      "pin_origin": "exact ORIGINAL ancestry metadata; author did not read weight bytes"
+    },
+    {
+      "path": "work/research_hub_20261016/image_study_grouped_local_v003/run01/study/fixed_wideK/model/ancestry_39.npy",
+      "sha256": "2650e27e8c11fbf029aecb2da2200066e25816da101f7097059a5a0eae029fde",
+      "bytes": 7078016,
+      "original_key": "blocks.11.attn.qkv.weight",
+      "pin_origin": "exact ORIGINAL ancestry metadata; author did not read weight bytes"
+    },
+    {
+      "path": "work/research_hub_20261016/image_study_grouped_local_v003/run01/study/fixed_wideK/model/ancestry_40.npy",
+      "sha256": "851204221453c68a6c0d580b8415e8c944134468bbc06c06764a569c94076999",
+      "bytes": 12416,
+      "original_key": "blocks.11.mlp.fc1.bias",
+      "pin_origin": "exact ORIGINAL ancestry metadata; author did not read weight bytes"
+    },
+    {
+      "path": "work/research_hub_20261016/image_study_grouped_local_v003/run01/study/fixed_wideK/model/ancestry_41.npy",
+      "sha256": "be765bd3e7aa05ff2a329a27a2bc2c46688cd80e49ec85daadc4b7b8256b7450",
+      "bytes": 9437312,
+      "original_key": "blocks.11.mlp.fc1.weight",
+      "pin_origin": "exact ORIGINAL ancestry metadata; author did not read weight bytes"
+    },
+    {
+      "path": "work/research_hub_20261016/image_study_grouped_local_v003/run01/study/fixed_wideK/model/ancestry_42.npy",
+      "sha256": "630c46a5865318352fee7837489b23014cc0c836b47d65d4440f3873628290ef",
+      "bytes": 3200,
+      "original_key": "blocks.11.mlp.fc2.bias",
+      "pin_origin": "exact ORIGINAL ancestry metadata; author did not read weight bytes"
+    },
+    {
+      "path": "work/research_hub_20261016/image_study_grouped_local_v003/run01/study/fixed_wideK/model/ancestry_43.npy",
+      "sha256": "53d86afe82b0a45f8b941f0bf087583539d0b3b568437ff48a713e35c392e682",
+      "bytes": 9437312,
+      "original_key": "blocks.11.mlp.fc2.weight",
+      "pin_origin": "exact ORIGINAL ancestry metadata; author did not read weight bytes"
+    },
+    {
+      "path": "work/research_hub_20261016/image_study_grouped_local_v003/run01/study/fixed_wideK/model/ancestry_44.npy",
+      "sha256": "2240e32ad930b4eb867909001a93cee86e7488b7920f159918885e5e256ca2fb",
+      "bytes": 3200,
+      "original_key": "blocks.11.norm1.bias",
+      "pin_origin": "exact ORIGINAL ancestry metadata; author did not read weight bytes"
+    },
+    {
+      "path": "work/research_hub_20261016/image_study_grouped_local_v003/run01/study/fixed_wideK/model/ancestry_45.npy",
+      "sha256": "e28d9dc05392ac2774b2c3b3cda8a0ac2fe2e43f437147d9ca9752c42ab3ed28",
+      "bytes": 3200,
+      "original_key": "blocks.11.norm1.weight",
+      "pin_origin": "exact ORIGINAL ancestry metadata; author did not read weight bytes"
+    },
+    {
+      "path": "work/research_hub_20261016/image_study_grouped_local_v003/run01/study/fixed_wideK/model/ancestry_46.npy",
+      "sha256": "f595cf56cc0eefc80df9bbda978688d555bc832aaf0eaa7c62a82544c985390d",
+      "bytes": 3200,
+      "original_key": "blocks.11.norm2.bias",
+      "pin_origin": "exact ORIGINAL ancestry metadata; author did not read weight bytes"
+    },
+    {
+      "path": "work/research_hub_20261016/image_study_grouped_local_v003/run01/study/fixed_wideK/model/ancestry_47.npy",
+      "sha256": "6a1c8e2650973d1d914c8e55725d41ab9b083d4684dbab8321e86887bf5d2ce4",
+      "bytes": 3200,
+      "original_key": "blocks.11.norm2.weight",
+      "pin_origin": "exact ORIGINAL ancestry metadata; author did not read weight bytes"
+    },
+    {
+      "path": "work/research_hub_20261016/image_study_grouped_local_v003/run01/study/fixed_wideK/model/ancestry_145.npy",
+      "sha256": "152b79d98fe412957481a37a39b05e6ea7d7f65ec3784c33e4f73ad535609733",
+      "bytes": 3200,
+      "original_key": "norm.bias",
+      "pin_origin": "exact ORIGINAL ancestry metadata; author did not read weight bytes"
+    },
+    {
+      "path": "work/research_hub_20261016/image_study_grouped_local_v003/run01/study/fixed_wideK/model/ancestry_146.npy",
+      "sha256": "c186eed9e70a3a2fb205733f681c6b72e6c37857977602b1a546bd9c61a09535",
+      "bytes": 3200,
+      "original_key": "norm.weight",
+      "pin_origin": "exact ORIGINAL ancestry metadata; author did not read weight bytes"
+    }
+  ],
+  "prefix_material_binding": {
+    "recovery_sha256": "e8307ebf57415bd40ef5d58bfab4553e6a34801190dbc190e640f9adc1936a6f",
+    "cases": [
+      "A1",
+      "B1",
+      "D1"
+    ],
+    "roles": [
+      "local",
+      "context",
+      "weights",
+      "geometry",
+      "rgb"
+    ],
+    "verification": "every actual physical member SHA/header verified by public exact alias provider before numeric use; complete member mapping resides in pinned recovery JSON",
+    "no_new_extraction": true,
+    "no_768_fallback": true,
+    "content_aliases": "identical F geometry/weights aliases preserve TARGET case identity; no C1 RNA/query consumption"
+  },
+  "original_material": {
+    "loader": "d405_full_h_original14_v039.load_original14",
+    "selected_members": 14,
+    "initial_tail_identity": "49d56553767d448045ff70a678b7e1ef99856da07c1300e22824325a8dd663e0",
+    "original_parameter_bytes": 28357632,
+    "material": "existing original image-only ancestry, never fitted role-tail/model namespace"
+  },
+  "input_adaptation": "all F/H historically adaptive; this first fitting-only optimization does not become clean validation; C1 numeric/score arrays untouched by this qualification",
+  "author_actions": {
+    "source_metadata_only": true,
+    "AST_passed": true,
+    "models_imported": 0,
+    "numeric_arrays_read": 0,
+    "original14_read": 0,
+    "forwards": 0,
+    "fits": 0,
+    "executions": 0
+  },
+  "freeze_instructions": "ROOT reviews measured host formula/lifecycle and current compact source-check receipts, then sets ROOT_FROZEN_FITTING_ONLY / approved true / checks ROOT_CONFIRMED, recomputes NEW card SHA and explicitly runs. No auto-retry. Original run01/card remain unchanged.",
+  "root_freeze_scope": "Existing LOCAL full13538 fitting-only software/work/optimization qualification; fixed diagnostic numerics; no primary experiment/score/ranking/20percent decision; no new data/model/extraction/server",
+  "worker_lifecycle": "FRESH_OWNED_PROCESS_PER_ARM_SERIAL_ONE_GLOBAL_DEADLINE",
+  "retry_of": {
+    "output": "work/research_hub_20261016/fit_only_qualification_v039/run01",
+    "original_frozen_card_sha256": "e73a47b11be5283a694e22b606228e114e64bff81af5b489a06f7d590323cbbf",
+    "original_card": "work/research_hub_20261016/d405_fit_only_qualification_v039.json",
+    "classification": "NoFittingStarted",
+    "optimizer_steps": 0,
+    "warm_checkpoints": 0,
+    "terminal": "supervisor26224/worker15604 exit1 in14.172s; repeated absolute5GiB gate after binding/A8",
+    "preserve": "entire run01, original frozen invocation/card and old executed source Gitdc551a7e287137c90a5fc3c8d3ffc8e4b3419349 immutable",
+    "repairs": "controller/host gate only plus separately tested linear column assembly02db; no data/model numeric/budget/input reductions"
+  },
+  "resource_evidence": {
+    "completed_fullG_probe": {
+      "path": "work/research_hub_20261016/d405_full_h_resource_fullpanel_v039_result_attempt02.json",
+      "sha256": "0dac4480af2c0e3d8e568f19b33ff6a95f34499b5f0119f37537e860e00d697d",
+      "bytes": 4168
+    },
+    "completed_fullG_supervisor": {
+      "path": "work/research_hub_20261016/d405_full_h_resource_fullpanel_v039_attempt02_supervisor.json",
+      "sha256": "97ba02c300b2b53cfca7a1e43cd6da190d4f9fac77ceb04843b618e81dc3762c",
+      "bytes": 495
+    },
+    "required_linear_body_sha256": "02dbebd9c23fc676d52e20dcc9a98d73551341d2989f94357f4c6b1c26dfa93a",
+    "measured_scope": "ACTUAL952 nodes/full13538 outputs/all original14 full H forward+checkpoint backward, finite gradients, unchanged parameters, noRNA/nooptimizer",
+    "measured_GPU_peak_allocated_bytes": 251344384,
+    "measured_GPU_peak_reserved_bytes": 289406976,
+    "measured_worker_seconds": 24.656000000002678,
+    "measured_supervisor_seconds": 29.14100000000326,
+    "old_failed_partial_peak": "NOT USED: old497.47s incomplete backward/partial3.017GB is not an upper bound",
+    "R32_scope": "not directly measured; extra state/teacher/solver envelope+reserve explicit; actual qualification can still fail without reducing inputs"
+  },
+  "resource_evidence_pins": [
+    {
+      "path": "work/research_hub_20261016/d405_full_h_resource_fullpanel_v039_result_attempt02.json",
+      "sha256": "0dac4480af2c0e3d8e568f19b33ff6a95f34499b5f0119f37537e860e00d697d",
+      "bytes": 4168,
+      "id": "completed_fullG_probe"
+    },
+    {
+      "path": "work/research_hub_20261016/d405_full_h_resource_fullpanel_v039_attempt02_supervisor.json",
+      "sha256": "97ba02c300b2b53cfca7a1e43cd6da190d4f9fac77ceb04843b618e81dc3762c",
+      "bytes": 495,
+      "id": "completed_fullG_supervisor"
+    },
+    {
+      "path": "work/research_hub_20261016/d405_gene_assembly_v039_result.json",
+      "sha256": "bd0f373c891951c0e282d7c97f497ef1495d83a84ea63363aa518630f7d36996",
+      "bytes": 327,
+      "id": "linear_assembly_equivalence"
+    },
+    {
+      "path": "work/research_hub_20261016/fit_only_qualification_v039/run01/supervisor.json",
+      "sha256": "76ad7642ed8ac986210aa6b46fa4be4d8a3ce22b1ddb8ec542f33655d2eef1b9",
+      "bytes": 402,
+      "id": "preserved_NoFittingStarted_supervisor"
+    },
+    {
+      "path": "work/research_hub_20261016/fit_only_qualification_v039/run01/failure.json",
+      "sha256": "8e0108745521a25b222e870af5600a96fec4107c9048e1892608d3de113831fd",
+      "bytes": 1466,
+      "id": "preserved_NoFittingStarted_failure"
+    }
+  ],
+  "root_retry_review": "actual formula and lifecycle inspected; independent review found no blocking defect; original run01/card preserved; no primary/ranking/20percent release"
+}

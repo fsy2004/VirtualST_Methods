@@ -1,0 +1,41 @@
+{
+  "status": "BOTH_FRESH_ARM_WORKERS_COMPLETED_NO_NEXT_STAGE",
+  "supervisor_pid": 22276,
+  "owned_arm_workers": [
+    {
+      "arm": "C",
+      "owned_worker_pid": 33412,
+      "returncode": 0,
+      "elapsed_global_seconds": 186.81200000000536,
+      "timed_out": false,
+      "last_progress": {
+        "phase": "COMPLETE",
+        "arm": "C",
+        "status": "COMPLETE",
+        "owned_pid": 33412
+      },
+      "lifecycle": "process terminated before another arm may start; no allocator reuse credit"
+    },
+    {
+      "arm": "R",
+      "owned_worker_pid": 36824,
+      "returncode": 0,
+      "elapsed_global_seconds": 509.25,
+      "timed_out": false,
+      "last_progress": {
+        "phase": "COMPLETE",
+        "arm": "R",
+        "status": "COMPLETE",
+        "owned_pid": 36824
+      },
+      "lifecycle": "process terminated before another arm may start; no allocator reuse credit"
+    }
+  ],
+  "elapsed_serial_seconds": 509.26600000000326,
+  "original_global_seconds": 900,
+  "last_progress": null,
+  "completed_phase_artifacts_preserved": true,
+  "active_interrupted_phase_unverified": true,
+  "next_stage": "NONE_AUTOMATIC",
+  "card_sha256": "733b2284b3b4930f60524583ab8be21854aea5966d553c6cf57b5b58890dbf6b"
+}

@@ -22,7 +22,7 @@ from datetime import datetime, timezone
 
 ROOT=Path(__file__).resolve().parents[2]
 if str(ROOT) not in sys.path:sys.path.insert(0,str(ROOT))
-DEFAULT_CARD='work/research_hub_20261016/d405_fit_only_qualification_v039.json'
+DEFAULT_CARD='work/research_hub_20261016/d405_fit_only_qualification_retry_v039.json'
 TRIO=('A1','B1','D1')
 FORBIDDEN=('C1','E1','F1','G2','H1')
 GIB=1024**3
@@ -95,6 +95,56 @@ def host_memory():
     return dict(total_bytes=info['MemTotal'],free_bytes=info['MemAvailable'],RSS_bytes=None,peak_RSS_bytes=peak)
 
 
+def postbinding_headroom(card):
+    """Matched successful image increment + explicit NOT-yet-resident extras.
+
+    Counts/masks already loaded at the measured postbinding baseline are NOT
+    added again. No reusable-RSS credit: every arm gets a fresh OS process.
+    This is a conservative qualification gate, not a training-memory theorem.
+    """
+    policy=card['budget']['postbinding_host_gate']
+    if policy['recipe']!='matched_fullG_increment_plus_training_extras_v1':
+        raise ValueError('explicit evidence-based host gate recipe required')
+    increment=policy['probe_peak_RSS_bytes']-policy['probe_matched_ctor_RSS_bytes']
+    if increment!=1921064960:raise ValueError('matched completed fullG image increment changed')
+    nodes,genes=card['expected_native_nodes'],card['panel_gene_count']
+    state=policy['live_state_copy_budget']*policy['state_unit_upper_bytes']
+    RNA=policy['additional_native_loss_arrays']*nodes*genes*8
+    solver=policy['R32_solver_teacher_workspace_bytes']
+    reserve=policy['OS_allocator_unmeasured_reserve_bytes']
+    required=increment+state+RNA+solver+reserve
+    if (policy['state_unit_upper_bytes']<72*1024**2 or policy['live_state_copy_budget']<8
+            or policy['additional_native_loss_arrays']<4 or solver<64*1024**2 or reserve<GIB
+            or policy['required_postbinding_free_bytes']!=required):
+        raise ValueError('qualification extras/reserve were omitted or arithmetic differs')
+    return dict(required_free_bytes=required,image_increment_bytes=increment,
+        additional_state_constructor_save_bytes=state,additional_RNA_native_loss_bytes=RNA,
+        additional_R32_solver_teacher_bytes=solver,unmeasured_safety_reserve_bytes=reserve,
+        already_resident_counts_masks_bytes=nodes*genes*9,
+        resident_data_added_to_requirement_bytes=0,reusable_RSS_credit_bytes=0,
+        interpretation='actual free RAM after binding compared with NEW incremental work; no counts double-count or allocator reuse assumption')
+
+
+def validate_completed_probe(card):
+    evidence=card['resource_evidence']
+    result=read_json(owned(evidence['completed_fullG_probe']['path']))
+    supervisor=read_json(owned(evidence['completed_fullG_supervisor']['path']))
+    if (result.get('status')!='PASS_FULL_H_RESOURCE_SCOPE_ONLY_NO_SCIENTIFIC_FIT'
+            or result.get('output_gene_count')!=13538 or sum(result['nodes'].values())!=952
+            or result.get('all_gradients_finite') is not True or result.get('parameters_unchanged') is not True
+            or result.get('RNA_read') is not False or result.get('optimizer_steps')!=0
+            or supervisor.get('status')!='OWNED_CHILD_TERMINAL' or supervisor.get('returncode')!=0
+            or supervisor.get('owned_child_pid')!=result.get('pid') or supervisor.get('hard_seconds')!=240):
+        raise ValueError('only COMPLETED externally bounded fullG backward can ground this retry gate')
+    baseline=next(p['rss_bytes'] for p in result['phases'] if p['name']=='original14_verified')
+    peak=result['host_process_memory']['peak_wset']
+    policy=card['budget']['postbinding_host_gate']
+    if (baseline!=policy['probe_matched_ctor_RSS_bytes'] or peak!=policy['probe_peak_RSS_bytes']
+            or result['source_pins']['d405_overlap_model_v039.py']!=evidence['required_linear_body_sha256']):
+        raise ValueError('successful probe baseline/peak/source binding differs')
+    postbinding_headroom(card)
+
+
 def validate_card(card,path,expected):
     if Path.cwd().resolve()!=ROOT:raise ValueError('invoke from original sole repository CWD')
     if Path(card['repository_root']).resolve()!=ROOT:raise ValueError('qualification names a different repository')
@@ -111,10 +161,12 @@ def validate_card(card,path,expected):
             or card['budget']['free_RAM_min_bytes']<5*GIB or card['budget']['free_GPU_min_bytes']<4*GIB):
         raise ValueError('fixed bounded qualification resource contract')
     if [x['id'] for x in card['arms']]!=['C','R']:raise ValueError('two serial declared arms only')
+    if card.get('worker_lifecycle')!='FRESH_OWNED_PROCESS_PER_ARM_SERIAL_ONE_GLOBAL_DEADLINE':
+        raise ValueError('fresh per-arm lifetime required; no unproven reusable RSS credit')
     if not card.get('solver_check_receipts'):raise ValueError('ROOT must pin the required source-check receipts')
     if any(pin.get('case_id') not in TRIO for pin in card['fitting_input_pins']):
         raise ValueError('a forbidden numeric case appears in the runtime input-pin scope')
-    for section in ('source_pins','metadata_pins','fitting_input_pins','original14_material_pins','solver_check_receipts'):
+    for section in ('source_pins','metadata_pins','fitting_input_pins','original14_material_pins','solver_check_receipts','resource_evidence_pins'):
         for pin in card[section]:
             source=owned(pin['path'])
             if not source.is_file() or sha(source)!=pin['sha256']:raise ValueError('changed pin: '+pin['path'])
@@ -122,6 +174,7 @@ def validate_card(card,path,expected):
         raise ValueError('runner itself must be source-pinned')
     ignore=(ROOT/'.gitignore').read_text(encoding='utf-8-sig')
     if '/work/' not in ignore or '*.pt' not in ignore:raise ValueError('private runtime states must stay ignored, never Git-staged')
+    validate_completed_probe(card)
     return actual
 
 
@@ -234,7 +287,8 @@ def worker(args,card,card_sha,run_dir):
     from work.research_hub_20261016.d405_pgf_gmm_v039 import WeightingSpec
     from work.research_hub_20261016.d405_full_h_original14_v039 import load_original14
     from work.research_hub_20261016.d405_full_panel_data_v039 import load_fitting_counts
-    deadline=args._deadline;started=time.monotonic();phase='runtime';arm='NONE';artifacts=[]
+    deadline=args._deadline;started=time.monotonic();phase='runtime';arm=args._arm;artifacts=[]
+    if arm not in ('C','R'):raise ValueError('one explicit owned worker arm only')
     last_pulse=[0.]
     stop_watchdog=threading.Event();budget_interrupt=[False]
     def interruption_watchdog():
@@ -264,7 +318,7 @@ def worker(args,card,card_sha,run_dir):
         atomic_json(run_dir/'progress.json',value,deadline);emit(phase,arm=arm,status=status,remaining=value['deadline_remaining_seconds'])
     def set_phase(name):
         nonlocal phase
-        guard();phase=name;pulse()
+        phase=name;pulse();guard()
     def checkpoint(name,payload):
         guard();record=tensor_save(run_dir/name,dict(card_sha256=card_sha,payload=payload),torch)
         artifacts.append(record);pulse();guard()
@@ -276,8 +330,10 @@ def worker(args,card,card_sha,run_dir):
         torch.cuda.set_per_process_memory_fraction(card['budget']['cuda_allocator_fraction'],0)
         torch.cuda.reset_peak_memory_stats(0)  # AFTER initialization, unlike old checker failure.
         torch.set_num_threads(card['runtime']['torch_threads'])
+        set_phase(arm+'.initial_5GiB_resource_gate')
         if host_memory()['free_bytes']<card['budget']['free_RAM_min_bytes'] or torch.cuda.mem_get_info(0)[0]<card['budget']['free_GPU_min_bytes']:
             raise MemoryError('initial free RAM>=5GiB and GPU>=4GiB gate failed')
+        preflight_memory=memory()
         set_phase('load_original14')
         original,origin,receipt=load_original14(run_dir/'original14_receipt.json')
         set_phase('bind_TRIO_FULL13538')
@@ -311,12 +367,19 @@ def worker(args,card,card_sha,run_dir):
                      unobserved_entries=nodes*len(panel)-entries,auxiliary=list(auxiliary),
                      training_signatures=[F.training_signature(t) for t in fields],held_numeric_reads=0)
         atomic_json(run_dir/'input_binding.json',binding,deadline)
+        set_phase(arm+'.postbinding_incremental_resource_gate')
+        gate=postbinding_headroom(card);postbinding_memory=memory()
+        gate.update(postbinding_baseline_RSS_bytes=postbinding_memory['host']['RSS_bytes'],
+                    postbinding_peak_RSS_bytes=postbinding_memory['host']['peak_RSS_bytes'],
+                    actual_free_bytes=postbinding_memory['host']['free_bytes'],
+                    actual_GPU_free_bytes=postbinding_memory['GPU_free_bytes'],
+                    accepted=postbinding_memory['host']['free_bytes']>=gate['required_free_bytes']
+                             and postbinding_memory['GPU_free_bytes']>=card['budget']['free_GPU_min_bytes'])
+        atomic_json(run_dir/'postbinding_resource_gate.json',dict(card_sha256=card_sha,**gate),deadline)
+        if not gate['accepted']:
+            raise MemoryError('postbinding matched-increment + quantified training extras/reserve gate failed; inputs/budget unchanged')
         summaries={}
-        for arm_card in card['arms']:
-            arm=arm_card['id']
-            gc.collect();torch.cuda.empty_cache()
-            if host_memory()['free_bytes']<card['budget']['free_RAM_min_bytes'] or torch.cuda.mem_get_info(0)[0]<card['budget']['free_GPU_min_bytes']:
-                raise MemoryError('free RAM/GPU gate failed before next arm; do not reduce inputs or continue')
+        for arm_card in [next(a for a in card['arms'] if a['id']==arm)]:
             set_phase(arm+'.initial_original_full_frontend')
             full_config=H.FullHConfig(representation=arm_card['R'],unit_batch=4,checkpoint_tail=True,
                 tail_trainable=True,allow_constructed=False,context_policy='shared_tail',device='cuda:0',attention_backend='sdpa')
@@ -356,6 +419,8 @@ def worker(args,card,card_sha,run_dir):
         guard();phase='COMPLETE'
         result=dict(status='FITTING_ONLY_QUALIFICATION_COMPLETED',card_sha256=card_sha,owned_pid=os.getpid(),binding=binding,
             auxiliary_selection=selection,arms=summaries,artifacts=artifacts,memory=memory(),
+            preflight_memory=preflight_memory,postbinding_memory=postbinding_memory,postbinding_gate=gate,
+            worker_lifecycle='fresh process for this arm only; repeated binding/selection/imports charged globally',
             elapsed_worker_seconds=time.monotonic()-started,scientific_fit_interpretation='first real RNA optimization, fitting-only technical qualification; not independent scientific validation',
             held_numeric_reads=0,held_predictions=0,held_scores=0,scientific_ranking='NONE',twenty_percent_adjudication='NOT_PERFORMED',next_stage='NONE_AUTOMATIC')
         atomic_json(run_dir/'result.json',result,deadline);pulse('COMPLETE');stop_watchdog.set();return 0
@@ -370,6 +435,11 @@ def worker(args,card,card_sha,run_dir):
         try:failure['memory']=memory()
         except BaseException:pass
         atomic_json(run_dir/'failure.json',failure)
+        # Terminal receipt replaces stale RUNNING even when the failure occurs
+        # at a gate, and does not need a working CUDA context or spare deadline.
+        atomic_json(run_dir/'progress.json',dict(status='FAILED_TERMINAL',phase=phase,arm=arm,
+            owned_pid=os.getpid(),card_sha256=card_sha,error_type=type(exc).__name__,error=str(exc),
+            completed_artifacts=artifacts,authoritative_failure='failure.json',next_stage='NONE_AUTOMATIC'))
         emit('FAILED',arm=arm,error_type=type(exc).__name__,error=str(exc));return 1
 
 
@@ -382,36 +452,81 @@ def supervisor(args,card,card_sha,started):
     deadline=started+900
     output=owned(card['output_directory'])
     allowed=owned('work/research_hub_20261016/fit_only_qualification_v039')
-    if not output.is_relative_to(allowed) or output.name!='run01':raise ValueError('ROOT-defined fresh run01 only')
+    if not output.is_relative_to(allowed) or output.name!='run02':raise ValueError('ROOT-defined fresh run02 only; run01 immutable')
     output.mkdir(parents=True,exist_ok=False)
-    atomic_json(output/'frozen_invocation.json',dict(card_sha256=card_sha,card=card,supervisor_pid=os.getpid(),status='OWNED_SERIAL_WORKER_START'))
-    cmd=[sys.executable,str(Path(__file__)), '--card',str(owned(args.card)),'--execute','--expected-card-sha',card_sha,
-         '--_worker','--_deadline',str(deadline)]
-    child=subprocess.Popen(cmd,cwd=ROOT,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,encoding='utf-8',bufsize=1)
-    emit('SUPERVISOR_OWNED_WORKER',child_pid=child.pid,supervisor_pid=os.getpid(),deadline_seconds=900)
-    def drain():
-        with (output/'owned_worker_stdout.log').open('x',encoding='utf-8') as log:
-            for line in child.stdout:log.write(line);log.flush();print(line,end='',flush=True)
-    reader=threading.Thread(target=drain,daemon=True);reader.start();last=None
-    while child.poll() is None and time.monotonic()<deadline:
+    atomic_json(output/'frozen_invocation.json',dict(card_sha256=card_sha,card=card,supervisor_pid=os.getpid(),
+        status='FRESH_SERIAL_ARM_WORKERS_START',original_global_deadline_monotonic=deadline))
+    receipts=[];results={};first_binding=None;first_selection=None
+    def finish(status,returncode,last=None):
+        value=dict(status=status,supervisor_pid=os.getpid(),owned_arm_workers=receipts,
+            elapsed_serial_seconds=time.monotonic()-started,original_global_seconds=900,
+            last_progress=last,completed_phase_artifacts_preserved=True,
+            active_interrupted_phase_unverified=True,next_stage='NONE_AUTOMATIC',card_sha256=card_sha)
+        atomic_json(output/'supervisor.json',value)
+        atomic_json(output/'progress.json',dict(value,phase='TERMINAL',terminal=True))
+        emit(status,elapsed=value['elapsed_serial_seconds'])
+        return returncode
+    for arm in ('C','R'):
+        if time.monotonic()>=deadline:return finish('WALL_BUDGET_STOPPED_BEFORE_NEXT_ARM',124)
+        arm_dir=output/arm;arm_dir.mkdir(exist_ok=False)
+        cmd=[sys.executable,str(Path(__file__)), '--card',str(owned(args.card)),'--execute','--expected-card-sha',card_sha,
+             '--_worker','--_arm',arm,'--_deadline',str(deadline)]
+        child=subprocess.Popen(cmd,cwd=ROOT,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,encoding='utf-8',bufsize=1)
+        emit('SUPERVISOR_FRESH_OWNED_ARM',arm=arm,child_pid=child.pid,supervisor_pid=os.getpid(),global_remaining=deadline-time.monotonic())
+        def drain(stream=child.stdout,directory=arm_dir):
+            with (directory/'owned_worker_stdout.log').open('x',encoding='utf-8') as log:
+                for line in stream:log.write(line);log.flush();print(line,end='',flush=True)
+        reader=threading.Thread(target=drain,daemon=True);reader.start();last=None
+        while child.poll() is None and time.monotonic()<deadline:
+            try:
+                progress=read_json(arm_dir/'progress.json',live=True)
+                last=dict(phase=progress.get('phase'),arm=progress.get('arm'),status=progress.get('status'),owned_pid=child.pid)
+                atomic_json(output/'progress.json',dict(status='ARM_RUNNING',supervisor_pid=os.getpid(),
+                    active=last,original_global_remaining_seconds=max(0.,deadline-time.monotonic())),deadline)
+            except (OSError,ValueError):pass
+            time.sleep(.2)
+        timed_out=child.poll() is None
+        if timed_out:
+            # Exact owned handle only. This hard deadline also covers a C++
+            # backward which cannot reach an ordinary Python read/end check.
+            child.terminate()
+            try:child.wait(timeout=5)
+            except subprocess.TimeoutExpired:child.kill();child.wait(timeout=5)
+        reader.join(timeout=2)
+        receipt=dict(arm=arm,owned_worker_pid=child.pid,returncode=child.returncode,
+            elapsed_global_seconds=time.monotonic()-started,timed_out=timed_out,last_progress=last,
+            lifecycle='process terminated before another arm may start; no allocator reuse credit')
+        receipts.append(receipt);atomic_json(arm_dir/'supervisor.json',receipt)
+        if timed_out:
+            atomic_json(arm_dir/'progress.json',dict(status='WALL_BUDGET_TERMINAL',phase='TERMINAL',arm=arm,
+                owned_pid=child.pid,returncode=child.returncode,completed_artifacts_preserved=True,next_stage='NONE_AUTOMATIC'))
+            return finish('WALL_BUDGET_STOPPED_NO_NEXT_ARM_OR_STAGE',124,last)
+        if child.returncode!=0:
+            # failure.json, exit code and this terminal record supersede any
+            # stale RUNNING snapshot. Never continue the other arm on failure.
+            atomic_json(arm_dir/'progress.json',dict(status='WORKER_FAILED_TERMINAL',phase='TERMINAL',arm=arm,
+                owned_pid=child.pid,returncode=child.returncode,authoritative_failure='failure.json',next_stage='NONE_AUTOMATIC'))
+            return finish('WORKER_FAILED_STOPPED_NO_NEXT_ARM_OR_STAGE',child.returncode or 1,last)
         try:
-            progress=read_json(output/'progress.json',live=True)
-            last=dict(phase=progress.get('phase'),arm=progress.get('arm'),status=progress.get('status'))
-        except (OSError,ValueError):pass
-        time.sleep(.2)
-    timed_out=child.poll() is None
-    if timed_out:
-        # Exact process handle created above; never enumerate/kill siblings.
-        child.terminate()
-        try:child.wait(timeout=5)
-        except subprocess.TimeoutExpired:child.kill();child.wait(timeout=5)
-    reader.join(timeout=2)
-    status='WALL_BUDGET_STOPPED_NO_NEXT_STAGE' if timed_out else 'WORKER_COMPLETED' if child.returncode==0 else 'WORKER_FAILED_STOPPED'
-    atomic_json(output/'supervisor.json',dict(status=status,owned_worker_pid=child.pid,supervisor_pid=os.getpid(),
-        returncode=child.returncode,elapsed_serial_seconds=time.monotonic()-started,last_progress=last,
-        completed_phase_artifacts_preserved=True,active_interrupted_phase_unverified=True,next_stage='NONE_AUTOMATIC'))
-    emit(status,owned_worker_pid=child.pid,elapsed=time.monotonic()-started)
-    return 124 if timed_out else child.returncode
+            result=read_json(arm_dir/'result.json')
+            if result['status']!='FITTING_ONLY_QUALIFICATION_COMPLETED' or set(result['arms'])!={arm}:
+                raise ValueError('fresh arm worker did not complete its exact declared arm')
+            binding=result['binding'];selection=result['auxiliary_selection']
+            if first_binding is None:first_binding=binding;first_selection=selection
+            elif binding!=first_binding or selection!=first_selection:
+                raise ValueError('independent arm inputs/A8/signatures differ; do not aggregate or rank')
+            results[arm]=result
+        except BaseException as exc:
+            atomic_json(output/'aggregate_failure.json',dict(status='FAILED_INPUT_OR_SELECTION_IDENTITY',arm=arm,error=repr(exc)))
+            return finish('AGGREGATE_IDENTITY_FAILED_NO_NEXT_STAGE',1,last)
+    aggregate=dict(status='FITTING_ONLY_QUALIFICATION_COMPLETED',card_sha256=card_sha,
+        worker_lifecycle=card['worker_lifecycle'],owned_workers=receipts,input_binding_identical=True,
+        A8_selection_identical=True,binding=first_binding,auxiliary_selection=first_selection,
+        arms={arm:results[arm]['arms'][arm] for arm in ('C','R')},
+        elapsed_serial_seconds=time.monotonic()-started,held_numeric_reads=0,held_predictions=0,held_scores=0,
+        scientific_ranking='NONE',twenty_percent_adjudication='NOT_PERFORMED',next_stage='NONE_AUTOMATIC')
+    atomic_json(output/'result.json',aggregate)
+    return finish('BOTH_FRESH_ARM_WORKERS_COMPLETED_NO_NEXT_STAGE',0)
 
 
 def main():
@@ -419,15 +534,18 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--card',default=DEFAULT_CARD);p.add_argument('--execute',action='store_true')
     p.add_argument('--expected-card-sha');p.add_argument('--_worker',action='store_true',help=argparse.SUPPRESS)
+    p.add_argument('--_arm',choices=('C','R'),help=argparse.SUPPRESS)
     p.add_argument('--_deadline',type=float,help=argparse.SUPPRESS);args=p.parse_args()
     path=owned(args.card);card=read_json(path)
     if not args.execute:
         emit('DRAFT_NOT_RUN',status=card.get('status'),instruction='ROOT must inspect/freeze; no models/data imported');return 0
     card_sha=validate_card(card,path,args.expected_card_sha)
     if args._worker:
-        if args._deadline is None or not 0<args._deadline-time.monotonic()<=900:
+        if args._deadline is None or args._arm is None or not 0<args._deadline-time.monotonic()<=900:
             raise ValueError('owned original supervisor deadline required')
-        return worker(args,card,card_sha,owned(card['output_directory']))
+        arm_dir=owned(card['output_directory'])/args._arm
+        if not arm_dir.is_dir():raise ValueError('owned fresh arm directory must be created by supervisor')
+        return worker(args,card,card_sha,arm_dir)
     return supervisor(args,card,card_sha,invocation_started)
 
 

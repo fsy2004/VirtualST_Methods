@@ -1,0 +1,27 @@
+{
+  "schema": "virtualst.continuation.v3.lean",
+  "event": "HUB_V039_20261031_OBSERVED_AUTOMATIC_COMPACTION",
+  "parent_thread_id": "01a18e51-a8ab-7540-9878-c93a01ae34b2",
+  "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "status": "SINGLE_CHILD_CREATED_READONLY_PARENT_OWNS",
+  "create_calls": 1,
+  "child_thread_id": "01a18f5c-38a6-7731-953c-439f1de72f06",
+  "checkpoint": {
+    "path": "work/research_hub_20261016/hub039_compaction_checkpoint.json",
+    "bytes": 9105,
+    "sha256": "cc3d0c81d62dcf8e093da05e0634ed04542d594aecbab9183e1dfe7fdb640f19"
+  },
+  "critical_pins_count": 32,
+  "parked_pins_count": 7,
+  "root_event_count": 39,
+  "app_count_before_creation": 28,
+  "goal": "Both full outcomes in STATE remain ACTIVE_UNPROVEN; no scope narrowing to qualification or handoff",
+  "requested_child_model": "gpt-6.1-sol",
+  "requested_child_effort": "high",
+  "next_reviews": {
+    "root": 40,
+    "app": 30
+  },
+  "child_host": "local",
+  "confirmed_app_creation_count": 29
+}

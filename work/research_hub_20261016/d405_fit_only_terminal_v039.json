@@ -1,0 +1,205 @@
+{
+  "schema": "d405.fitting_only_qualification_terminal.v039",
+  "status": "FITTING_ONLY_QUALIFICATION_COMPLETED",
+  "run": "work/research_hub_20261016/fit_only_qualification_v039/run02",
+  "source_card_frozen": true,
+  "pins": [
+    {
+      "path": "work/research_hub_20261016/fit_only_qualification_v039/run02/frozen_invocation.json",
+      "bytes": 33235,
+      "sha256": "0a784c730fd0676bd0c447dd825a0702894a86b00825f7a7cb1dc6b6c52c17ec"
+    },
+    {
+      "path": "work/research_hub_20261016/fit_only_qualification_v039/run02/result.json",
+      "bytes": 8479,
+      "sha256": "c82378028149bf3cebbeb190131675d3babdb45f5a6962dbc2f68284941fa0f5"
+    },
+    {
+      "path": "work/research_hub_20261016/fit_only_qualification_v039/run02/supervisor.json",
+      "bytes": 1231,
+      "sha256": "0f38b0e28ce05327093e22051055743d91d2489a3df1c97e78c40518c41811d9"
+    }
+  ],
+  "elapsed_seconds": 509.26600000000326,
+  "owned_worker_pids": [
+    33412,
+    36824
+  ],
+  "supervisor_pid": 22276,
+  "processes_absent_live_CIM_check": true,
+  "inputs": {
+    "cases": [
+      "A1",
+      "B1",
+      "D1"
+    ],
+    "source_ids": [
+      "HER2ST_2021_A",
+      "HER2ST_2021_B",
+      "HER2ST_2021_D"
+    ],
+    "nodes": 952,
+    "genes": 13538,
+    "observed_native_entries": 12820486,
+    "unobserved_entries": 67690,
+    "auxiliary": [
+      "TMSB10",
+      "RACK1",
+      "GAPDH",
+      "AP000769.1",
+      "FAU",
+      "CALR",
+      "KRT19",
+      "EEF2"
+    ],
+    "training_signatures": [
+      "62bb96bd8c30d585db911ef7a18dc897477a3d45a9de965d1bc0d1c634a065de",
+      "ed9979f0dea8bd4a486abe80fdb1f78036c1546215760eeee4611b78587208a9",
+      "d56c9815b63ee8c8313decd7241c83b6858e47827431b24361bf209730e5ad6e"
+    ],
+    "held_numeric_reads": 0
+  },
+  "input_binding_identical": true,
+  "A8_selection_identical": true,
+  "held_numeric_reads": 0,
+  "held_predictions": 0,
+  "held_scores": 0,
+  "scientific_ranking": "NONE",
+  "twenty_percent_adjudication": "NOT_PERFORMED",
+  "fitting_adequacy": "UNESTABLISHED_TWO_FIXED_DIAGNOSTIC_OUTER_STEPS_ONLY",
+  "diagnostics": {
+    "C": {
+      "status": "FINITE_FITTING_ONLY_COMPLETED",
+      "R": 8,
+      "initial_train_composite": 5.223580331701662,
+      "final_train_composite": 5.21920545453,
+      "native_TRAIN_components": {
+        "native_risk": 2.548984224037178,
+        "conditional_loss": 25.79930222307933,
+        "ridge": 0.09029100818488849
+      },
+      "method_norms": {
+        "state_tensor_groups": {
+          "body_native_teacher_parameters": {
+            "elements": 54211,
+            "max_abs": 9.97051955490979,
+            "L2": 286.8582174555075
+          },
+          "scaler": {
+            "elements": 4624,
+            "max_abs": 11.064080462018055,
+            "L2": 88.21153767174276
+          },
+          "tail": {
+            "elements": 7089408,
+            "max_abs": 10.253992080688477,
+            "L2": 298.5325630328268
+          },
+          "projection": {
+            "elements": 1776384,
+            "max_abs": 0.02079736441373825,
+            "L2": 15.999894080604815
+          },
+          "whole_H_context": {
+            "elements": 137752,
+            "max_abs": 1.0000005960464478,
+            "L2": 28.69083382545607
+          }
+        },
+        "tail_delta_L2": 0.00010324849013291381,
+        "interpretation": "fitting-state scale/bounds diagnostics, not latent identification or scientific efficacy"
+      },
+      "solver_diagnostics": {
+        "accepted_flags": 27064,
+        "rejected_flags": 0,
+        "max_finite_projected_KKT": 0.0015172850501302916,
+        "bound_hits": 0,
+        "native_solver_receipts": 2
+      },
+      "memory": {
+        "host": {
+          "total_bytes": 16858472448,
+          "free_bytes": 2847920128,
+          "RSS_bytes": 3214319616,
+          "peak_RSS_bytes": 3361357824
+        },
+        "GPU_free_bytes": 7124025344,
+        "GPU_total_bytes": 8585216000,
+        "own_GPU_allocated_bytes": 17039360,
+        "own_GPU_reserved_bytes": 293601280,
+        "own_GPU_peak_allocated_bytes": 254250496,
+        "own_GPU_peak_reserved_bytes": 293601280
+      },
+      "scope": "training diagnostics only; no held predictions/scores, method ranking, tuning or20percent adjudication"
+    },
+    "R": {
+      "status": "FINITE_FITTING_ONLY_COMPLETED",
+      "R": 32,
+      "initial_train_composite": 2.398610938762448,
+      "final_train_composite": 2.3091527761743498,
+      "native_TRAIN_components": {
+        "native_risk": 2.201730208863907,
+        "conditional_moment_loss": 0.13025162075872462,
+        "penalty": 0.0943974052345704,
+        "native_A_penalty": 7.386615452799528e-10,
+        "encoder_penalty": 1e-06
+      },
+      "method_norms": {
+        "state_tensor_groups": {
+          "body_native_teacher_parameters": {
+            "elements": 433216,
+            "max_abs": 547.1459323047825,
+            "L2": 2308.897369370386
+          },
+          "scaler": {
+            "elements": 4624,
+            "max_abs": 11.064080462018055,
+            "L2": 88.21153767174276
+          },
+          "tail": {
+            "elements": 7089408,
+            "max_abs": 10.253992080688477,
+            "L2": 298.5325580001052
+          },
+          "projection": {
+            "elements": 1776384,
+            "max_abs": 0.020803183317184448,
+            "L2": 15.999892948668563
+          },
+          "whole_H_context": {
+            "elements": 139312,
+            "max_abs": 1.0000180006027222,
+            "L2": 28.836613335387668
+          }
+        },
+        "tail_delta_L2": 0.002377330897486595,
+        "interpretation": "fitting-state scale/bounds diagnostics, not latent identification or scientific efficacy"
+      },
+      "solver_diagnostics": {
+        "accepted_flags": 9,
+        "rejected_flags": 0,
+        "max_finite_projected_KKT": 1.0310707367751767e-05,
+        "bound_hits": 808843,
+        "native_solver_receipts": 3
+      },
+      "memory": {
+        "host": {
+          "total_bytes": 16858472448,
+          "free_bytes": 3037253632,
+          "RSS_bytes": 3201163264,
+          "peak_RSS_bytes": 3323346944
+        },
+        "GPU_free_bytes": 7124025344,
+        "GPU_total_bytes": 8585216000,
+        "own_GPU_allocated_bytes": 17039360,
+        "own_GPU_reserved_bytes": 293601280,
+        "own_GPU_peak_allocated_bytes": 254536704,
+        "own_GPU_peak_reserved_bytes": 293601280
+      },
+      "scope": "training diagnostics only; no held predictions/scores, method ranking, tuning or20percent adjudication"
+    }
+  },
+  "diagnostic_limit": "acceptance flags and bound hits recursively sum heterogeneous report fields; not comparable arm iteration counts or final bound-hit proportions; KKT is maximum across encountered finite values, not final stationarity",
+  "next": "Inspect preserved phase reports for scale/steps/stall/constraints and complete control fitting adequacy, then freeze prospective grouped protocol/work; no automatic nextstage",
+  "weights": "Completed phase .pt preserved ignored/local; no arrays/weights/privateC/Omega in this receipt"
+}

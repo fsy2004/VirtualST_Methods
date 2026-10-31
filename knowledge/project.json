@@ -68,10 +68,10 @@
     "status": "VERIFIED_REMOTE7773ce9_SOURCE31_MATCH"
   },
   "last_private_sync": {
-    "status": "PREVIOUS903_VERIFIED_NEW662_LOCAL_PUSH_TIMEOUT",
-    "verified_commit": "903aaef4e3709faf0b7a736f330fd7159f5fd489",
-    "new_local_science_commit": "662cae9b55f10902b6a0d6d7767524359df29a7f",
-    "receipt": "work/research_hub_20261016/hub039_private_sync.json"
+    "status": "VERIFIED_OWNED_PRIVATE",
+    "verified_commit": "9265e67c2e491d01826b8d7132340966d7c04e08",
+    "verified_remote_sha": "9265e67c2e491d01826b8d7132340966d7c04e08",
+    "transport": "HTTP2 normal fastforward, noforce"
   },
   "continuation": "manifests/continuation_20261031_hub_v038.json",
   "active_frontier": {
@@ -244,7 +244,7 @@
   "v039_current": {
     "frontier": "work/research_hub_20261016/d405_integration_v039.md",
     "plan": "PLAN21.8/D405",
-    "status": "COMPLETE_NEW_WALSH_LAW_CHECKED_FULL_H_INTERFACE_OPEN",
+    "status": "REAL_FITTING_ONLY_RUN02_COMPLETE_BOTH_GOALS_UNPROVEN",
     "science": {
       "conditional_allocation": "full unknownemission spectral/cube/warm/GEM37; historicalFAIL21/PASS33 preserved",
       "marginal_teacher": "implemented;28invented checks",
@@ -253,20 +253,32 @@
       "programme": "NEW allLOW/HIGH Walsh/allpair law nativeGN/QP;21gauge/nativechecks"
     },
     "goals": "Both complete outcomes ACTIVE_UNPROVEN",
-    "local_science_checkpoint": "662cae9b55f10902b6a0d6d7767524359df29a7f",
-    "private_remote_last_live_verified": "903aaef4e3709faf0b7a736f330fd7159f5fd489",
-    "sync": "new662local/pushtimeout;903liveverified;fullHsourceactive notclaimed synced",
-    "new_raw_arrays_labels_scientific_fits": false,
-    "active_scientific_next": "complete common FULL197local/context original14 frontend/fit/save/query;768prototype notfullinformation admission; realgrouped20% UNPROVEN",
+    "local_science_checkpoint": "9265e67c2e491d01826b8d7132340966d7c04e08",
+    "private_remote_last_live_verified": "9265e67c2e491d01826b8d7132340966d7c04e08",
+    "sync": "checkpoint9265privateverified; active retryrunner notclaimed synced",
+    "new_raw_arrays_labels_scientific_fits": "F_ABD fitting-only qualification completed;C1_EH numeric and heldscores NONE",
+    "active_scientific_next": "Complete native/control learning adequacy and prospective numeric/work freeze before real grouped comparison",
     "distinct_reference": "source-private covariancePGF/full-diagonal-identity;29inventedchecks;not efficientconditionalresidualGMM",
     "fitting_input_audit": "F A1-D1 count values audited twice technicalQC;17,193,023 entries integer/nonnegative/finite; old128BCDpanel ancestry notouter-independent; heldHsealed",
     "full_information_recovery": "3408/3408 logicalF members exact existing aliases;1431 physicalfiles/1,389,195,568 bytes opaquehashed;no missingbytes/restore/extraction/tokenvalues",
     "actual_data_access": {
       "F_count_values": "technicalaudit",
       "F_768_features": "technicalaudit",
-      "F_full_tokens": "opaquehash/header only, no numericdecode",
+      "F_full_tokens": "A1/B1/D1 numeric in resource/qualification;C1 binding earlier IDs only",
       "H_arrays_labels": "SEALED",
-      "scientific_fits": "NONE"
-    }
+      "scientific_fits": "RUN02_FITTING_ONLY_COMPLETE_NOT_PRIMARY_NOT_ADEQUACY"
+    },
+    "qualification_run01": "terminal14.172s PRE-FIT memorygate, no modelopt; failure/oldcard preserved",
+    "fullpanel_resource": "oldquadraticbackwardfailed/terminated497s; exactlineargeneassembly02db actualfull952x13538 fwdback29.141s externalbudget, peakRSS2605944832/GPU251344384;noRNA/opt",
+    "qualification_run02": {
+      "run": "work/research_hub_20261016/fit_only_qualification_v039/run02",
+      "status": "FITTING_ONLY_QUALIFICATION_COMPLETED",
+      "elapsed_seconds": 509.26600000000326,
+      "held_scores": 0,
+      "fitting_adequacy": "UNESTABLISHED",
+      "next_stage": "NONE_AUTOMATIC",
+      "receipt": "work/research_hub_20261016/d405_fit_only_terminal_v039.json"
+    },
+    "scientific_environment_jobs_pending": false
   }
 }

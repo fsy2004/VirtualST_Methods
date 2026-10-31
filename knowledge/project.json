@@ -292,10 +292,10 @@
     "scientific_environment_jobs_pending": false
   },
   "current_canonical_owner": {
-    "thread_id": "01a19081-3bfd-7892-8b14-23aafb13e512",
-    "starts": "FINAL_ACK_RECEIVED_FINAL8_PLUS7_AND_JOURNAL_EPOCH2_VERIFIED",
-    "predecessor": "01a18f5c-38a6-7731-953c-439f1de72f06",
-    "predecessor_after_dispatch": "PERMANENT_ALLSTOP_AFTER_REV24"
+    "thread_id": "01a1917d-0459-71d1-9e6c-2128341ea36b",
+    "starts": "ONLY_AFTER_ACTUAL_FINAL_ACK_AND_EPOCH3_AND_FINALPINS_VERIFIED",
+    "predecessor": "01a19081-3bfd-7892-8b14-23aafb13e512",
+    "predecessor_after_dispatch": "ONE_GRAPH_METADATA_TRANSFER_THEN_PERMANENT_ALLSTOP"
   },
   "v040_current": {
     "plan": "21.12",
@@ -323,7 +323,7 @@
     "canonical_graph_owner_after_transfer": "01a19081-3bfd-7892-8b14-23aafb13e512",
     "canonical_graph_epoch_after_transfer": 2
   },
-  "ownership_barrier": "SATISFIED_FINAL_ACK_FINAL8_PLUS7_GRAPH_OWNER_EPOCH2_REV24",
+  "ownership_barrier": "PENDING_ACTUAL_ACK_PLUS_EPOCH3",
   "v041_current": {
     "plan": "21.15",
     "status": "EXACT_STREAM18_SELECTOR4_COMPLETE_NO_MODEL_JOB_LOCAL_FIRST",
@@ -358,6 +358,21 @@
     },
     "H_solver_sha": "ab290b5d240094f59b8aba2e12985b916cd5303bbba87f8d8d3cf7d1db855c5d",
     "current_source_map": {
+      "d406_count_context_qualification_v041.py": "fe97e230f147a8cba44513953f28941360323df01f1cb08e83be7237439a9875",
+      "d405_countfield_whole_v040.py": "864b25f6933cf6f85a4ba4b6bef2fdfe0f9ecbcd5b98e0e16e461a7eae5728c2",
+      "d405_countfield_context_v040.py": "ab978f5df9cdf265f618c08080b89ea7707d89a8c68fcfbd0dbe06023ac1ed69",
+      "d406_fit_control_v041.py": "e0704a7d3d87deb76e0485e70775afdf08a6c70013a880bd9ec9d73a232c0c6c",
+      "d406_teacher_H_solver_v041.py": "ab290b5d240094f59b8aba2e12985b916cd5303bbba87f8d8d3cf7d1db855c5d",
+      "d406_adaptive_native_head_v041.py": "d9e6bdd9273ec4dfdace7bf94365273a141c37d1e1ef55b4158580ef515a3770"
+    }
+  },
+  "v042_current": {
+    "plan": "21.15",
+    "status": "READONLY_READY_VERIFIED_PENDING_FINAL_TRANSFER",
+    "scientific_jobs": 0,
+    "goals": "BOTH_ACTIVE_UNPROVEN",
+    "next": "User chooses low-memory local first; actual API683728896bytes <2GiB OSfloor. Recheck after verified transfer; fresh current-source Hprep/resource/newfit only if safely admitted; preserve full panel/precision/controls. Server OFFLINE.",
+    "source_map": {
       "d406_count_context_qualification_v041.py": "fe97e230f147a8cba44513953f28941360323df01f1cb08e83be7237439a9875",
       "d405_countfield_whole_v040.py": "864b25f6933cf6f85a4ba4b6bef2fdfe0f9ecbcd5b98e0e16e461a7eae5728c2",
       "d405_countfield_context_v040.py": "ab978f5df9cdf265f618c08080b89ea7707d89a8c68fcfbd0dbe06023ac1ed69",

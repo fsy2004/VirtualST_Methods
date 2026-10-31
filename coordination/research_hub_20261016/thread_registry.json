@@ -1,17 +1,17 @@
 {
   "schema": "virtualst.thread_registry.v2",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "V041_ACTUAL_COMPACTION_PREPARING_SINGLE_V042_READONLY",
+  "coordination_status": "V042_READY_FINAL_OWNER_TRANSFER_PREPARED",
   "central_hub": {
-    "thread_id": "01a19081-3bfd-7892-8b14-23aafb13e512",
+    "thread_id": "01a1917d-0459-71d1-9e6c-2128341ea36b",
     "host": "local",
-    "title": "VirtualST 中枢 V041：深度循环与完整方法创新",
-    "canonical_ownership": "SOLE_OWNER_FINAL_ACK_AND_GRAPH_EPOCH2_VERIFIED",
+    "title": "VirtualST central hub V042 low-memory continuation",
+    "canonical_ownership": "PENDING_FINAL_ACK_AND_EPOCH3_READONLY",
     "latest_decision": "D406",
-    "status": "ACTIVE_TAKEOVER_VERIFIED_REVIEW40_30_COMPLETE",
-    "continuation_receipt": "manifests/continuation_20261031_hub_v040.json",
-    "predecessor_thread_id": "01a18f5c-38a6-7731-953c-439f1de72f06",
-    "predecessor_canonical_writes": "PERMANENT_ALLSTOP_AFTER_OWNER_TRANSFER_REV24"
+    "status": "INDEPENDENT32_PLUS7_READY_VERIFIED",
+    "continuation_receipt": "manifests/continuation_20261031_hub_v041.json",
+    "predecessor_thread_id": "01a19081-3bfd-7892-8b14-23aafb13e512",
+    "predecessor_canonical_writes": "STOP_AFTER_ACK_EXCEPT_SINGLE_GRAPH_METADATA_TRANSFER"
   },
   "method_worker": {
     "thread_id": "01a14d5b-d9f9-77d1-b009-1565ef7d96b0",
@@ -646,9 +646,9 @@
     "held_scores": 0,
     "adequacy_status": "VERIFIED_SCOPED_DERIVATION_NOT_MEASURED_ADEQUACY",
     "live_jobs": 0,
-    "transfer": "PENDING_ACTUAL_FINAL_ACK_AND_SINGLE_OWNER_METADATA_EVENT",
-    "next_owner": "01a19081-3bfd-7892-8b14-23aafb13e512",
-    "next_epoch": 2,
+    "transfer": "PENDING_ACTUAL_ACK_THEN_SINGLE_TRANSFER",
+    "next_owner": "01a1917d-0459-71d1-9e6c-2128341ea36b",
+    "next_epoch": 3,
     "review40_30": "work/research_hub_20261016/hub041_integrated_review.json",
     "current_attempt": null,
     "current_status": "STREAMED_SELECTOR4_COMPLETE_HOST_API_BELOW_OS_FLOOR",

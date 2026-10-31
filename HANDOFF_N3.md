@@ -1,11 +1,13 @@
 # VirtualST current state: V041 / D406 / PLAN21.15
 
-V04101a19081-3bfd-7892-8b14-23aafb13e512 owns canonical records/source/indexes/Git.
+V042 01a1917d-0459-71d1-9e6c-2128341ea36b is the sole successor, READONLY until actual-ID
+FINAL_ACK plus graph epoch3/finalpins verified. V041 01a19081-3bfd-7892-8b14-23aafb13e512
+permanent ALLSTOP after its single graph transfer. No other writer.
 All predecessors are permanently stopped. Sole repository Desktop/VirtualST_Methods,
 main; no worktree or copy. Requested Sol/high implementation/verification and
 Astra/low innovation per live model policy; no hidden-runtime attestation.
-Actual automatic compaction observed in V041: root41/app30 before ONE
-successor31. Prior40/30 review complete; next45/35. Graph94 is a separate count.
+Actual automatic compaction observed in V041: root41/app31 after ONE
+successor creation. Prior40/30 review complete; next45/35. Graph94 is a separate count.
 All actors stopped; no model/resource job live.
 
 ## Authoritative current status: NO model job running
@@ -122,6 +124,6 @@ EM primary access failed and the weighted identity was explicitly derived.
 LOCAL/server OFFLINE; no install/large download/newencoder/prefix/real-atom
 extraction/delete/Binempty/publication/contact. Seven parked dirty source/test
 bytes preserved and never staged. Private pushes previously failed on GitHub443;
-last verified remote3cfdbf6, local committed through6ff2920 before current
-selector/continuation snapshot, not claimed synced. Short detail paths resolve under
+scientific033a6dc952581dffb6f7860d3290252581f082ac PRIVATE remote verified;
+final ownership metadata sync is a separate snapshot. Short detail paths resolve under
 work/research_hub_20261016/. SAME scientific_loop graph/onePLAN/oneowner.

@@ -1,3 +1,13 @@
+# FINAL TRANSFER PREPARED V041 -> V042
+
+Actual successor 01a1917d-0459-71d1-9e6c-2128341ea36b independently matched32 critical+7 parked pins.
+V041 01a19081-3bfd-7892-8b14-23aafb13e512 stays sole owner epoch2 until actual-ID FINAL_ACK dispatch plus
+ONE final graph-only OWNER_TRANSFER epoch3. V042 remains READONLY until ACK,
+final8+7 pins and exact same journal epoch3 verified. Parent then permanent
+ALLSTOP. No scientific/source/Git/index write after ACK; only the single metadata
+transfer receipt/journal exception. Full goals ACTIVE_UNPROVEN; latest user
+LOW_MEMORY_LOCAL_FIRST. Root41/app31; review40/30 complete, next45/35.
+
 # V041 observed compaction / continuation preparation
 
 Actual V041 automatic compaction observed; all writers/jobs stopped. Root41/app30

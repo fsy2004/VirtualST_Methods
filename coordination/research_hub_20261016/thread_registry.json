@@ -8,7 +8,7 @@
     "title": "VirtualST central hub V042 low-memory continuation",
     "canonical_ownership": "VERIFIED_ACTUAL_ACK_AND_REPLAYED_EPOCH3",
     "latest_decision": "D407",
-    "status": "COMPACTION_PREPARATION_ALL_SCIENTIFIC_WRITERS_STOPPED",
+    "status": "STOP_ON_ACK_EXCEPT_FINAL_GRAPH_TRANSFER_THEN_PERMANENT_ALLSTOP",
     "continuation_receipt": "manifests/continuation_20261031_hub_v041.json",
     "predecessor_thread_id": "01a19081-3bfd-7892-8b14-23aafb13e512",
     "predecessor_canonical_writes": "PERMANENT_ALLSTOP"
@@ -369,11 +369,12 @@
     "scientific_execution": "NONE"
   },
   "pending_successor": {
-    "thread_id": null,
-    "event": "HUB_V042_20261101_OBSERVED_AUTOMATIC_COMPACTION",
-    "status": "NOT_CREATED",
+    "thread_id": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
+    "host": "local",
     "requested_model": "gpt-6.1-sol",
-    "effort": "high"
+    "effort": "high",
+    "status": "READONLY_READY_VERIFIED_FINAL_ACK_PREPARED",
+    "event": "HUB_V042_20261101_OBSERVED_AUTOMATIC_COMPACTION"
   },
   "predecessor_v035": {
     "thread_id": "01a1768c-c596-7430-bd7a-51d543082be3",

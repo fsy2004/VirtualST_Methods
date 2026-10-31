@@ -3,9 +3,9 @@
   "event": "HUB_V042_20261101_OBSERVED_AUTOMATIC_COMPACTION",
   "parent_thread_id": "01a1917d-0459-71d1-9e6c-2128341ea36b",
   "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
-  "status": "PREPARED_BEFORE_SINGLE_CREATE",
-  "create_calls": 0,
-  "child_thread_id": null,
+  "status": "FINAL_TRANSFER_PREPARED_CHILD_READY39_PLUS7_VERIFIED",
+  "create_calls": 1,
+  "child_thread_id": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
   "checkpoint": {
     "path": "work/research_hub_20261016/hub042_compaction_checkpoint.json",
     "bytes": 10963,
@@ -21,5 +21,74 @@
     "root": 45,
     "app": 35
   },
-  "final_ack_dispatched": false
+  "final_ack_dispatched": false,
+  "scientific_checkpoint_commit": "2b8a5863aa87053de21db964494192620e33f50e",
+  "private_sync": "REMOTE_2b8a586_VERIFIED",
+  "child_host": "local",
+  "confirmed_app_creation_count": 32,
+  "child_ready": {
+    "path": "work/research_hub_20261016/hub042_child_readonly_READY.json",
+    "bytes": 21239,
+    "sha256": "ddb7aa6adb09d3a1fd483652bf2559151c40ecb8efe17dc452dadabc2995a02b"
+  },
+  "ready_verified": {
+    "parent_critical_matches": 39,
+    "child_critical_matches": 39,
+    "parent_parked_matches": 7,
+    "child_parked_matches": 7,
+    "mismatches": []
+  },
+  "parent_shared_writes": "STOP_ON_ACK_EXCEPT_ONE_GRAPH_TRANSFER_THEN_PERMANENT_ALLSTOP",
+  "final_ack_prepared": true,
+  "graph_transfer": {
+    "directory": "coordination/research_hub_20261016/scientific_loop",
+    "old_owner": "01a1917d-0459-71d1-9e6c-2128341ea36b",
+    "old_epoch": 3,
+    "new_owner": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
+    "new_epoch": 4,
+    "receipt_path": "manifests/d406_graph_owner_transfer_v042_v043.json",
+    "status": "PENDING_ACTUAL_ACK_DISPATCH"
+  },
+  "final_canonical_pins": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 12056,
+      "sha256": "e3c73e1c6f7ea71119d5745a1d6b61b66fc58f809fbd50f168ac2f8165a4b1ec"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 29766,
+      "sha256": "1e2908e3f2ae0cb629726014403f542ea4946fea0aace61f791307e6fd78277d"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 5575,
+      "sha256": "f462561b4cd49521aa77f986c2e574f299ac4745062b9511c7854258b61ab08b"
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "bytes": 5575,
+      "sha256": "f462561b4cd49521aa77f986c2e574f299ac4745062b9511c7854258b61ab08b"
+    },
+    {
+      "path": "docs/agents/continuation.md",
+      "bytes": 4433,
+      "sha256": "ce4714b92aad40a7b2e3ae04065692a43e60c50f9f1979ed3724936af7fea821"
+    },
+    {
+      "path": "knowledge/project.json",
+      "bytes": 29071,
+      "sha256": "cb3c98aab68849d2dfad6f1d6a42527a29429e3473ad8ec9d5b8ddb12b9daf53"
+    },
+    {
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "bytes": 37969,
+      "sha256": "a1f03cb55884821e476b7b0f3fe3b129a1f8a960d4cc0eb61c0c32ea71a02516"
+    },
+    {
+      "path": "coordination/research_hub_20261016/reanchor_cycle.json",
+      "bytes": 2135,
+      "sha256": "4c9be2e66c544a289ff30479aa6970f563149b194a77b7230263914e757ff37e"
+    }
+  ]
 }

@@ -1,0 +1,457 @@
+{
+  "schema": "virtualst.child_readonly_ready.v1",
+  "status": "READY_READ_ONLY_NOT_OWNER",
+  "event": "HUB_V042_20261101_OBSERVED_AUTOMATIC_COMPACTION",
+  "utc": "2026-10-31T16:37:28.585345+00:00",
+  "actual_thread_id": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
+  "parent_actual_thread_id": "01a1917d-0459-71d1-9e6c-2128341ea36b",
+  "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "checkpoint_sha256": "26b2cf15d14a51daac6cd5775142fdad4aa8056440487b5cebf3d0be8e8919c6",
+  "full_reads": [
+    "USER_RESEARCH_PROMPT.md",
+    "PLAN.md",
+    "AGENTS.md",
+    "STATE.md",
+    "HANDOFF_N3.md",
+    "knowledge/model_policy.json",
+    "docs/agents/continuation.md",
+    "manifests/continuation_20261101_hub_v042.json",
+    "work/research_hub_20261016/hub042_compaction_checkpoint.json",
+    "protocols/d407_local_increment_requirement_v042.json"
+  ],
+  "pin_checks": {
+    "critical_pins": [
+      {
+        "path": "USER_RESEARCH_PROMPT.md",
+        "expected_bytes": 32877,
+        "actual_bytes": 32877,
+        "expected_sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+        "actual_sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+        "match": true
+      },
+      {
+        "path": "PLAN.md",
+        "expected_bytes": 29766,
+        "actual_bytes": 29766,
+        "expected_sha256": "1e2908e3f2ae0cb629726014403f542ea4946fea0aace61f791307e6fd78277d",
+        "actual_sha256": "1e2908e3f2ae0cb629726014403f542ea4946fea0aace61f791307e6fd78277d",
+        "match": true
+      },
+      {
+        "path": "STATE.md",
+        "expected_bytes": 5327,
+        "actual_bytes": 5327,
+        "expected_sha256": "a63fa916ccdfdf55c5a069ee872e2256a20589ffdb46eee8d19ecb10881acee5",
+        "actual_sha256": "a63fa916ccdfdf55c5a069ee872e2256a20589ffdb46eee8d19ecb10881acee5",
+        "match": true
+      },
+      {
+        "path": "HANDOFF_N3.md",
+        "expected_bytes": 5327,
+        "actual_bytes": 5327,
+        "expected_sha256": "a63fa916ccdfdf55c5a069ee872e2256a20589ffdb46eee8d19ecb10881acee5",
+        "actual_sha256": "a63fa916ccdfdf55c5a069ee872e2256a20589ffdb46eee8d19ecb10881acee5",
+        "match": true
+      },
+      {
+        "path": "AGENTS.md",
+        "expected_bytes": 11094,
+        "actual_bytes": 11094,
+        "expected_sha256": "f2b8f82ba719dba57339e6e8589f52081282cc7f2c4eabc783808acf4bd33391",
+        "actual_sha256": "f2b8f82ba719dba57339e6e8589f52081282cc7f2c4eabc783808acf4bd33391",
+        "match": true
+      },
+      {
+        "path": "knowledge/model_policy.json",
+        "expected_bytes": 1375,
+        "actual_bytes": 1375,
+        "expected_sha256": "e3bb2e749eee11e7ca11cba3bbe63e52a2787b2d038ba0dc5e54a3a649f570d6",
+        "actual_sha256": "e3bb2e749eee11e7ca11cba3bbe63e52a2787b2d038ba0dc5e54a3a649f570d6",
+        "match": true
+      },
+      {
+        "path": "docs/agents/continuation.md",
+        "expected_bytes": 3471,
+        "actual_bytes": 3471,
+        "expected_sha256": "79ded188f68a2e1836bf145eb4e3741f1630161530639aed3e1b3df174436fc8",
+        "actual_sha256": "79ded188f68a2e1836bf145eb4e3741f1630161530639aed3e1b3df174436fc8",
+        "match": true
+      },
+      {
+        "path": "protocols/d407_local_increment_requirement_v042.json",
+        "expected_bytes": 1893,
+        "actual_bytes": 1893,
+        "expected_sha256": "1d70fe07d1ce4730e22cb4df903330a0f24af4c64cfde81a5192007148fea32a",
+        "actual_sha256": "1d70fe07d1ce4730e22cb4df903330a0f24af4c64cfde81a5192007148fea32a",
+        "match": true
+      },
+      {
+        "path": "protocols/d407_B1_D1_joint_freeze_v042.json",
+        "expected_bytes": 9901,
+        "actual_bytes": 9901,
+        "expected_sha256": "2852c2a91e339724caca20363ff0f16d9e28a7f312338d302d2ea012cc5415f9",
+        "actual_sha256": "2852c2a91e339724caca20363ff0f16d9e28a7f312338d302d2ea012cc5415f9",
+        "match": true
+      },
+      {
+        "path": "protocols/d407_B1_local_consistency_v042.json",
+        "expected_bytes": 10159,
+        "actual_bytes": 10159,
+        "expected_sha256": "9ebc0208792c4f5ed1bb56ccf33ae4c4546ab75245bbb7469ffa4a5779417745",
+        "actual_sha256": "9ebc0208792c4f5ed1bb56ccf33ae4c4546ab75245bbb7469ffa4a5779417745",
+        "match": true
+      },
+      {
+        "path": "protocols/d407_D1_local_consistency_v042.json",
+        "expected_bytes": 10159,
+        "actual_bytes": 10159,
+        "expected_sha256": "fdd703fbecfb6ecfc7d88f18af9e1a242706e4518f7b5bb2eb49eeee3bbc9bf6",
+        "actual_sha256": "fdd703fbecfb6ecfc7d88f18af9e1a242706e4518f7b5bb2eb49eeee3bbc9bf6",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_A1_ROI256_development_result_v042.json",
+        "expected_bytes": 7207,
+        "actual_bytes": 7207,
+        "expected_sha256": "1498886bdff161683130cce9a028d392a3b106022da11aff64e3a869dfaf3039",
+        "actual_sha256": "1498886bdff161683130cce9a028d392a3b106022da11aff64e3a869dfaf3039",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_local_consistency_result_v042.json",
+        "expected_bytes": 4503,
+        "actual_bytes": 4503,
+        "expected_sha256": "128b2fe6febe38797d43bbf4c01cf35427a1562025979cca50a36315d20a9e87",
+        "actual_sha256": "128b2fe6febe38797d43bbf4c01cf35427a1562025979cca50a36315d20a9e87",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_D1_fold_finish_v042.json",
+        "expected_bytes": 743,
+        "actual_bytes": 743,
+        "expected_sha256": "dde37bc7dda1c8b893557c620b5fdbcb34868bb549c335f2e420697770befe50",
+        "actual_sha256": "dde37bc7dda1c8b893557c620b5fdbcb34868bb549c335f2e420697770befe50",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_D1_real_machine_v042.json",
+        "expected_bytes": 2451,
+        "actual_bytes": 2451,
+        "expected_sha256": "565a8e4e7a3161a3d02f2d370ec92d52410ec7ceaa24ec2608409e907703db8b",
+        "actual_sha256": "565a8e4e7a3161a3d02f2d370ec92d52410ec7ceaa24ec2608409e907703db8b",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_consistency_saved_only_v042.py",
+        "expected_bytes": 4080,
+        "actual_bytes": 4080,
+        "expected_sha256": "ed6d2d217119b9e97945cc36bffd1e3666f48c8ef278e4c57e7c2b1f6fd9fec6",
+        "actual_sha256": "ed6d2d217119b9e97945cc36bffd1e3666f48c8ef278e4c57e7c2b1f6fd9fec6",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_B1_actual_input_boundary_v042.json",
+        "expected_bytes": 260,
+        "actual_bytes": 260,
+        "expected_sha256": "577b43554149957c14d5d06480a885042582b87791af6bfe5f587eba5efb7a68",
+        "actual_sha256": "577b43554149957c14d5d06480a885042582b87791af6bfe5f587eba5efb7a68",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_D1_actual_input_boundary_v042.json",
+        "expected_bytes": 224,
+        "actual_bytes": 224,
+        "expected_sha256": "c4e64a57502690a1475ac6254db78df944dbb23246cd96266622480f37384552",
+        "actual_sha256": "c4e64a57502690a1475ac6254db78df944dbb23246cd96266622480f37384552",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_fold_boundary_check_v042.py",
+        "expected_bytes": 1880,
+        "actual_bytes": 1880,
+        "expected_sha256": "3170008d3371b46999c5898d9c9424a294617e0e31780ba2cb7d4fd3ba5f173a",
+        "actual_sha256": "3170008d3371b46999c5898d9c9424a294617e0e31780ba2cb7d4fd3ba5f173a",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_fold_boundary_result_v042.json",
+        "expected_bytes": 613,
+        "actual_bytes": 613,
+        "expected_sha256": "e89920604df8b47f29324731b90a8a154f6f27c337b236d0cbeae9bef6eb560e",
+        "actual_sha256": "e89920604df8b47f29324731b90a8a154f6f27c337b236d0cbeae9bef6eb560e",
+        "match": true
+      },
+      {
+        "path": "coordination/research_hub_20261016/scientific_loop/events.jsonl",
+        "expected_bytes": 631687,
+        "actual_bytes": 631687,
+        "expected_sha256": "f7365ab445dece1d078aa0e8a733da55c512e6123f54bac0ea6c6032b20b7dcb",
+        "actual_sha256": "f7365ab445dece1d078aa0e8a733da55c512e6123f54bac0ea6c6032b20b7dcb",
+        "match": true
+      },
+      {
+        "path": "coordination/research_hub_20261016/scientific_loop/state.json",
+        "expected_bytes": 602395,
+        "actual_bytes": 602395,
+        "expected_sha256": "1ec1dee16075a0025e5a387659c8e69601927181150da2f96dbd49a02bc07cd6",
+        "actual_sha256": "1ec1dee16075a0025e5a387659c8e69601927181150da2f96dbd49a02bc07cd6",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_minimum_fit_v042.py",
+        "expected_bytes": 13827,
+        "actual_bytes": 13827,
+        "expected_sha256": "09c5434d50e19e432ff0dcb12dba20bfcbf35b557cec7149d369824bf9e35176",
+        "actual_sha256": "09c5434d50e19e432ff0dcb12dba20bfcbf35b557cec7149d369824bf9e35176",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_minimum_data_v042.py",
+        "expected_bytes": 6182,
+        "actual_bytes": 6182,
+        "expected_sha256": "8d55a691d245079d2b25130a9ef2065b4f52b2e496b36abcb04bb3c2665d0172",
+        "actual_sha256": "8d55a691d245079d2b25130a9ef2065b4f52b2e496b36abcb04bb3c2665d0172",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d405_full_descriptor_ridge_v040.py",
+        "expected_bytes": 12538,
+        "actual_bytes": 12538,
+        "expected_sha256": "3dd1b3f2febd148dc8bd6a235890ae2e205bee870a10dbfaca626e001d330d9e",
+        "actual_sha256": "3dd1b3f2febd148dc8bd6a235890ae2e205bee870a10dbfaca626e001d330d9e",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d406_count_context_qualification_v041.py",
+        "expected_bytes": 38957,
+        "actual_bytes": 38957,
+        "expected_sha256": "ee7a1a563eee4ddea36e701abaa9678695cab3b0ee7d303e9cd3c5d492e26bc8",
+        "actual_sha256": "ee7a1a563eee4ddea36e701abaa9678695cab3b0ee7d303e9cd3c5d492e26bc8",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d406_worker_contract_v042.py",
+        "expected_bytes": 7010,
+        "actual_bytes": 7010,
+        "expected_sha256": "8ebed132019a0b36d1df8489b7e1263e7ceb325f4b87543a1908b2dc4faa0bb8",
+        "actual_sha256": "8ebed132019a0b36d1df8489b7e1263e7ceb325f4b87543a1908b2dc4faa0bb8",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d405_countfield_whole_v040.py",
+        "expected_bytes": 63373,
+        "actual_bytes": 63373,
+        "expected_sha256": "4c1c284147086014fbcf3eb317f0c2acf68c1349f0c354ca51d266a8d798921c",
+        "actual_sha256": "4c1c284147086014fbcf3eb317f0c2acf68c1349f0c354ca51d266a8d798921c",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d405_countfield_context_v040.py",
+        "expected_bytes": 37180,
+        "actual_bytes": 37180,
+        "expected_sha256": "ab978f5df9cdf265f618c08080b89ea7707d89a8c68fcfbd0dbe06023ac1ed69",
+        "actual_sha256": "ab978f5df9cdf265f618c08080b89ea7707d89a8c68fcfbd0dbe06023ac1ed69",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d406_fit_control_v041.py",
+        "expected_bytes": 9037,
+        "actual_bytes": 9037,
+        "expected_sha256": "b4e016971029dc807e756962547ede36b6b75171837cf3686da73ec6d88ae0bb",
+        "actual_sha256": "b4e016971029dc807e756962547ede36b6b75171837cf3686da73ec6d88ae0bb",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d406_teacher_H_solver_v041.py",
+        "expected_bytes": 17970,
+        "actual_bytes": 17970,
+        "expected_sha256": "26921489cfa93694b0ee661e25bccc0886c4c05202b7b795a04e532a1c3a3913",
+        "actual_sha256": "26921489cfa93694b0ee661e25bccc0886c4c05202b7b795a04e532a1c3a3913",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d406_adaptive_native_head_v041.py",
+        "expected_bytes": 12691,
+        "actual_bytes": 12691,
+        "expected_sha256": "d9e6bdd9273ec4dfdace7bf94365273a141c37d1e1ef55b4158580ef515a3770",
+        "actual_sha256": "d9e6bdd9273ec4dfdace7bf94365273a141c37d1e1ef55b4158580ef515a3770",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_exact_h_moments_v042.py",
+        "expected_bytes": 3618,
+        "actual_bytes": 3618,
+        "expected_sha256": "0c7cfbebb5026d415990b4b8a457e16072f0a18e46c66cbb804d159ed4960841",
+        "actual_sha256": "0c7cfbebb5026d415990b4b8a457e16072f0a18e46c66cbb804d159ed4960841",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_gram_h_solver_v042.py",
+        "expected_bytes": 9862,
+        "actual_bytes": 9862,
+        "expected_sha256": "4927148ed49aaed0a84cd63a2b24f72f9294a4d81d8cc9d586d3768d8af07c3d",
+        "actual_sha256": "4927148ed49aaed0a84cd63a2b24f72f9294a4d81d8cc9d586d3768d8af07c3d",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_native_profile_solver_v042.py",
+        "expected_bytes": 10407,
+        "actual_bytes": 10407,
+        "expected_sha256": "d9a1ad381e8ceb0a6605ee2b0835af79269dda573c3fee7d92b06349a8d51523",
+        "actual_sha256": "d9a1ad381e8ceb0a6605ee2b0835af79269dda573c3fee7d92b06349a8d51523",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_context_profile_study_v042.py",
+        "expected_bytes": 7327,
+        "actual_bytes": 7327,
+        "expected_sha256": "f4d48b68333c54c834ba9bedc6cbc80be5d4ea7afdfb716dbbe9e8c2108c5fd6",
+        "actual_sha256": "f4d48b68333c54c834ba9bedc6cbc80be5d4ea7afdfb716dbbe9e8c2108c5fd6",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_context_profile_solver_v042.py",
+        "expected_bytes": 9357,
+        "actual_bytes": 9357,
+        "expected_sha256": "e0d270367ed2bf4401dbce4317fb5b74218fd2b75cad95bde5897e7dce9b3089",
+        "actual_sha256": "e0d270367ed2bf4401dbce4317fb5b74218fd2b75cad95bde5897e7dce9b3089",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_safe_metadata_v042.py",
+        "expected_bytes": 462,
+        "actual_bytes": 462,
+        "expected_sha256": "88ab59199181796fd92c4812badc6b3fb6f32044f9b85697736bc3b5354fdbc1",
+        "actual_sha256": "88ab59199181796fd92c4812badc6b3fb6f32044f9b85697736bc3b5354fdbc1",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_fold_consistency_v042.py",
+        "expected_bytes": 14654,
+        "actual_bytes": 14654,
+        "expected_sha256": "687400aa8572190a93622c34c321adba96cbe703aef8d3105f625cc62afbc934",
+        "actual_sha256": "687400aa8572190a93622c34c321adba96cbe703aef8d3105f625cc62afbc934",
+        "match": true
+      }
+    ],
+    "parked_dirty_pins": [
+      {
+        "path": "src/virtualst/native_image_learning/amplitude_calibration.py",
+        "expected_bytes": 13390,
+        "actual_bytes": 13390,
+        "expected_sha256": "2704f68ed1b1b814a624158e15f63dab17f10fbb4b1643cf8f3eea98444a1225",
+        "actual_sha256": "2704f68ed1b1b814a624158e15f63dab17f10fbb4b1643cf8f3eea98444a1225",
+        "match": true
+      },
+      {
+        "path": "src/virtualst/native_image_learning/crossfit_teacher.py",
+        "expected_bytes": 23672,
+        "actual_bytes": 23672,
+        "expected_sha256": "faad20afae58fb4ca6cc65a3bd835ffd4f525aa6920cca144fd3224dd0ad3498",
+        "actual_sha256": "faad20afae58fb4ca6cc65a3bd835ffd4f525aa6920cca144fd3224dd0ad3498",
+        "match": true
+      },
+      {
+        "path": "src/virtualst/native_image_learning/native_amplitude_operation.py",
+        "expected_bytes": 28191,
+        "actual_bytes": 28191,
+        "expected_sha256": "bec3b94c09332508c66072a65419c4e7a2982658387f64abb51046f4850657eb",
+        "actual_sha256": "bec3b94c09332508c66072a65419c4e7a2982658387f64abb51046f4850657eb",
+        "match": true
+      },
+      {
+        "path": "src/virtualst/native_image_learning/native_graph_operation.py",
+        "expected_bytes": 13311,
+        "actual_bytes": 13311,
+        "expected_sha256": "64461cdbc773ec93cfc82970d6278f8b17517ebc6e568df3435d44763280f859",
+        "actual_sha256": "64461cdbc773ec93cfc82970d6278f8b17517ebc6e568df3435d44763280f859",
+        "match": true
+      },
+      {
+        "path": "src/virtualst/native_image_learning/encoder_replay_cache.py",
+        "expected_bytes": 10090,
+        "actual_bytes": 10090,
+        "expected_sha256": "d095c3f7f85dd136e6dc1dc8b870af796fb39686f9afd1bac0849705ba2c9bae",
+        "actual_sha256": "d095c3f7f85dd136e6dc1dc8b870af796fb39686f9afd1bac0849705ba2c9bae",
+        "match": true
+      },
+      {
+        "path": "src/virtualst/native_image_learning/fitting_application.py",
+        "expected_bytes": 9726,
+        "actual_bytes": 9726,
+        "expected_sha256": "45d9d0980f1c257339577bf34bab38de47ffd2b881dacf00ca8685bca24ad0c9",
+        "actual_sha256": "45d9d0980f1c257339577bf34bab38de47ffd2b881dacf00ca8685bca24ad0c9",
+        "match": true
+      },
+      {
+        "path": "tests/native_image_learning/test_teacher_targets.py",
+        "expected_bytes": 15721,
+        "actual_bytes": 15721,
+        "expected_sha256": "95e92e27f2a16716558a8e3eded8824a8c04c528481463b20bd63a0977672571",
+        "actual_sha256": "95e92e27f2a16716558a8e3eded8824a8c04c528481463b20bd63a0977672571",
+        "match": true
+      }
+    ]
+  },
+  "graph": {
+    "owner": "01a1917d-0459-71d1-9e6c-2128341ea36b",
+    "owner_epoch": 3,
+    "revision": 223,
+    "head": "25783e3da39d4c35b09d879263cb93844dbadf8b0c0f78449a87d014fa1e4c22",
+    "journal_replayed": true,
+    "materialized_state_equal": true,
+    "attempt_status_counts": {
+      "FINISHED": 44
+    },
+    "reserved_or_running": 0
+  },
+  "git": {
+    "branch": "main",
+    "head": "2b8a5863aa87053de21db964494192620e33f50e",
+    "origin_tracking": "2b8a5863aa87053de21db964494192620e33f50e",
+    "staged_paths": [],
+    "status": "M coordination/research_hub_20261016/reanchor_cycle.json\n M coordination/research_hub_20261016/thread_registry.json\n M manifests/continuation_20261101_hub_v042.json\n M src/virtualst/native_image_learning/amplitude_calibration.py\n M src/virtualst/native_image_learning/crossfit_teacher.py\n M src/virtualst/native_image_learning/native_amplitude_operation.py\n M src/virtualst/native_image_learning/native_graph_operation.py\n M tests/native_image_learning/test_teacher_targets.py\n?? src/virtualst/native_image_learning/encoder_replay_cache.py\n?? src/virtualst/native_image_learning/fitting_application.py",
+    "fresh_remote_query": "FAILED_CONNECTION_RESET; prior parent sync receipt retained, not freshly verified"
+  },
+  "nojob": {
+    "observed_python_pytest_processes": [],
+    "observation": "Win32_Process query returned zero Python/pytest processes; graph no RESERVED/RUNNING; registry all current actors stopped"
+  },
+  "read_only": {
+    "sole_write": "work/research_hub_20261016/hub042_child_readonly_READY.json",
+    "canonical_source_git_index_graph_writes": false,
+    "dispatch": false,
+    "numerical_jobs": false,
+    "ownership_claim": false
+  },
+  "full_goals": "BOTH_ACTIVE_UNPROVEN: useful substantial H/tissue/molecular native H-only method; grouped rawMSE>=20percent strongest distinct matched-information plus generic/removal; independent confirmation/manuscript/repro",
+  "results_preserved": {
+    "A1gain": 0.21077005271714444,
+    "D1gain": 0.041355221423324595,
+    "B1": "OPTIMIZATION_INCOMPLETE_NOT_SCORED",
+    "three_patient_primary": null,
+    "available2_descriptive_gain": 0.13552933330982342
+  },
+  "latest_user": "Temporarily inconvenient to close apps; do not close or repeat memory question. D407 local real increment first remains.",
+  "boundaries": [
+    "C1/E1/F1/G2/H1 sealed",
+    "old44/S0 never restart",
+    "OS2GiB reserve,private3GiB cap",
+    "no server/install/acquisition/data expansion/publication/contact",
+    "no worktree/copy",
+    "parked7 untouched/un-staged"
+  ],
+  "counters": {
+    "root": 42,
+    "app_before": 31,
+    "app_after_one": 32,
+    "next_reviews": "45/35",
+    "prior_review": "40/30 complete"
+  },
+  "exact_next": "After verified atomic ownership, full-mandate whole method and finite-learning reconstruction as NEW adaptive version; frozen B1/D1 retained unchanged; no retry/tuning/expansion/server. Next graph D407_POST_CONSISTENCY_SUBSTANTIVE_RECONSTRUCTION.",
+  "takeover_requires": [
+    "Actual-ID FINAL_ACK received",
+    "Same journal OWNER_TRANSFER to actual child ID epoch4",
+    "Independently verify final canonical pins and parked7 and ACK receipt and epoch4 before writes"
+  ]
+}

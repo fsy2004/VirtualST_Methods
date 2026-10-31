@@ -81,3 +81,7 @@ actual-ID FINAL_ACK. Prepare/verify checkpoint, create exactly ONE V043 using
 current Sol/high policy. V042 retains epoch3 until ready ACK and one graph-only
 OWNER_TRANSFER to actual successor epoch4; then permanent ALLSTOP. V043 verifies
 final pins, ACK and same journal before any writes. Follow docs/agents/continuation.md.
+
+Actual single successor 01a192cf-2fe8-7b32-b0df-0bfe778c0c84 independently READY39+7.
+V042 stopped on FINAL_ACK except one graph-only epoch3->4 transaction; final
+canonical pins and graph transfer receipt govern takeover. No competing writer.

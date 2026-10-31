@@ -1,3 +1,17 @@
+# FINAL TRANSFER PREPARED V042 -> V043 / 2026-11-01
+
+Actual successor 01a192cf-2fe8-7b32-b0df-0bfe778c0c84, parent 01a1917d-0459-71d1-9e6c-2128341ea36b.
+Independent39 critical+7 parked pins matched. Root42/app32, prior review40/30
+complete, next45/35. PLAN21.19/full goals ACTIVE_UNPROVEN. Stable20percent not
+established: A1gain21.077percent,D1gain4.136percent,B1optimizationNA,full3primaryNA;
+available2 descriptive13.5529percent. No server/data expansion/frozenfold retry.
+All scientific/source/canonical/Git writers STOP on actual-ID FINAL_ACK dispatch.
+V042 retains graph epoch3 until ONE final graph-only transfer to V043 epoch4;
+then V042 permanent ALLSTOP. V043 stays READONLY until ACK, final pins/parked7
+and same-journal epoch4 verified. No source/fit effect is replayed.
+Receipt manifests/continuation_20261101_hub_v042.json. Historical flags create
+no new event. Exact next substantive method/finite-learning reconstruction in STATE.
+
 # V042 current authority / D407 PLAN21.19
 
 V042 01a1917d-0459-71d1-9e6c-2128341ea36b sole owner, same scientific_loop epoch3/revision223;

@@ -4,7 +4,7 @@
   "last_completed_project_review_count": 40,
   "next_due_after_this_review": 45,
   "conversation_creation_review": {
-    "confirmed_creation_count": 31,
+    "confirmed_creation_count": 32,
     "last_completed_review_creation_count": 30,
     "next_due_creation_count": 35
   },
@@ -22,9 +22,11 @@
     "parent_thread_id": "01a1917d-0459-71d1-9e6c-2128341ea36b",
     "receipt": "manifests/continuation_20261101_hub_v042.json",
     "observed_basis": "Actual runtime automatic-compaction summary delivered to V042",
-    "child_create_calls": 0,
-    "unique_child_thread_id": null,
-    "final_ack_dispatched": false
+    "child_create_calls": 1,
+    "unique_child_thread_id": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
+    "final_ack_dispatched": false,
+    "read_only_ready_verified": true,
+    "final_ack_prepared": true
   },
   "previous_manual_review": {
     "decision": "D369",

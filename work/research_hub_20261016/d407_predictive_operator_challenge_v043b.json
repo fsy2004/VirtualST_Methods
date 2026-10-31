@@ -1,0 +1,41 @@
+{
+  "id": "D407_PREDICTIVE_OPERATOR_CHALLENGE_V043B",
+  "status": "OPEN_CONSTRUCTION",
+  "operation": "H-conditioned complementary graph-filter native mean",
+  "equations": [
+    "T=(I+eta L)^-1",
+    "U=TX;V=(I-T)X",
+    "theta=(Z'WZ+R)^-1 Z'W(y-b)"
+  ],
+  "repair": "Do not use redundant X,U,V; use U,V with distinct declared penalties",
+  "controls": [
+    "full contextual same-information native learner",
+    "direct native ridge",
+    "high-pass removal",
+    "equal-penalty low/high control"
+  ],
+  "owner_review": "ACTUAL_OWNER_DRAFT_AND_SOURCE_READ_STATIC_MATH_REVIEW",
+  "unknowns": [
+    "real interface mean signal",
+    "finite data support",
+    "strongest reference ranking",
+    "production resource admission"
+  ],
+  "new_numeric_execution": false,
+  "full_goals": "BOTH_ACTIVE_UNPROVEN",
+  "primary_read": "Set Transformer sections3.1-3.3 equations6-16",
+  "owner_repairs": [
+    "epsilon Frobenius term ensures coefficient uniqueness and strong-convex gap",
+    "joint-nuclear same-design control",
+    "equal total-rank capacity control",
+    "separate nuclear norm penalizes reused output direction more than joint; preserve losing regime",
+    "prox accepted-iterate subgradient gap certificate"
+  ],
+  "source_findings": [
+    "Initial kernel eigen-inverse alpha conversion numerically fragile; direct whitened SPD correction requested",
+    "Raw_x fallback requires explicit raw input contract; runner reconstruction reported",
+    "Prose epsilon floors need match actual source",
+    "Weights prox subgradient and row-space reduction correct on static review"
+  ],
+  "kernel_repair_review": "UPDATED_SOURCE_DIRECT_WHITENED_SOLVE_AND_RKHS_GAP_BOUND_MATHEMATICALLY_VERIFIED_STATIC_ONLY"
+}

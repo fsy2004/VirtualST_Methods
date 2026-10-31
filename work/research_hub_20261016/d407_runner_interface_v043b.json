@@ -1,0 +1,201 @@
+{
+  "schema": "d407.minimum_runner_interface.v043b",
+  "status": "SOURCE_INTERFACE_ONLY_NOT_REAL_RELEASE",
+  "owner": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
+  "epoch": 4,
+  "purpose": "One prospective NEW adaptive three-patient minimum; frozen outcomes untouched. No hypergrid.",
+  "commands": {
+    "run": "python -B -m work.research_hub_20261016.d407_minimum_runner_v043b --mode run --card REPO_RELATIVE_CARD.json --sha EXTERNAL_CARD_SHA256",
+    "score": "python -B -m work.research_hub_20261016.d407_minimum_runner_v043b --mode score --card REPO_RELATIVE_CARD.json --sha SAME_EXTERNAL_CARD_SHA256",
+    "recheck": "python -B -m work.research_hub_20261016.d407_minimum_runner_v043b --mode recheck --output SAME_OUTPUT_DIRECTORY",
+    "constructed_check": "python -B -m work.research_hub_20261016.d407_minimum_runner_check_v043b"
+  },
+  "module_api": {
+    "fit": "fit(train_fields, config) -> (state, report)",
+    "train_fields": "list of exactly two dict(case,source,ids:tuple[str],x:float ndarray[n,d],raw_x:float ndarray[n,d-2],positions:float ndarray[n,2],y:float ndarray[n,G],mask:bool ndarray[n,G]); missing y may be NaN; masked observed zeros are data.",
+    "state": "exactly dict(arrays=dict[str,numpy.ndarray],meta=finite JSON). Arrays primitive finite numeric, ndim<=4. Include only deployment predictor and fitted preprocessing; training targets, optimizer, teachers and posterior targets remain outside state.",
+    "predict": "predict(state, query_h, config) -> finite nonnegative native-count ndarray[n,G]",
+    "query_h": "dict(case,ids:tuple[str],x:float ndarray[n,d],raw_x:float ndarray[n,d-2],positions:float ndarray[n,2]); NO y or mask. raw_x reconstructs first d-2 archived x columns using packet mean/scale; original x last2 are within-field relativeXY.",
+    "reports": "finite JSON with explicit status in accepted_statuses and every diagnostic_bounds scalar passing min/max. OPTIMIZATION_INCOMPLETE never accepted. Root must inspect model-specific scientific qualification, work counts, stop reason and accepted state consistency. Unknown diagnostics are not inferred."
+  },
+  "array_hash": "array_sha(array): SHA256(JSON([contiguous.dtype.str,list(shape)],separators=(comma,colon)) UTF8 + contiguous C-order bytes). Use actual stored dtype and ordered IDs/panel. Parent verifies packet SHA and these six arrays. Source feature-to-scale reconstruction is historical packet ancestry, not redone from model/assay payloads.",
+  "source_pins": "Include runner, Q/helper and all arm canonical module .py paths plus complete import dependency closure supplied by root. Every pinned byte is checked before child import. Root may pin interface/check as additional sources. No model import in parent run/score/recheck.",
+  "isolation": "Every fit/query is a distinct subprocess, no resume. Fit file contains only two training patients. Query file contains only H ids/x/positions and separate deployment state .npz/.json. Worker specs omit original truth audit/path, packet paths and parent card. Query fit symbol replaced by raising poison. This enforces API/process separation, not hostile-code filesystem containment; source review must confirm no independent file IO/import-time truth access.",
+  "resources": "single BLAS/NumPy thread env; Q.supervise hard timeout/private<=3GiB/OS available>=2GiB. Q.stdlib_memory captures worker returned memory. Child terminal failure stops further phases and no global seal/score occurs. Actual current root/epoch4 validated in root and children; execution identity transfer certificate required for actual cards. No graph writes.",
+  "score_boundary": "run never scores or opens truth audit. score first verifies global barrier and every arm/every patient SHA + ordered ids/panel. Then once-only root score process opens byte-pinned d405 audit, source counts and observed mask; no model imports/refits. Saved score package preserves y/mask/IDs/panel/predictions outside Git. Failure evidence preserved; output and score dir are exclusive.",
+  "endpoint": "Per-patient observed-entry raw count MSE with observed zeros. Unobserved entries excluded. Arithmetic patient mean per arm. Candidate gain=1-mean_patient(candidate)/min_reference_arm(mean_patient(reference)); no case-winner stitching or relative-gain averaging. Roles candidate/reference/removal are explicit. Removal arms reported separately, not eligible strongest-reference unless designated reference before run.",
+  "limits": "Adaptive already-inspected single cohort, 3 patients, ROI36/hash256 seed405; neither independent confirmation nor full scientific goals. Constructed boundary check is software conduct only. Runner validates packet ancestry hashes and declared train scaler cases; does not reconstruct original H to prove historical scaling.",
+  "example_card": {
+    "status": "ROOT_FROZEN_NEW_ADAPTIVE",
+    "root_execution_approved": true,
+    "owner": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
+    "epoch": 4,
+    "execution_identity": {
+      "path": "FILL_CURRENT_EXECUTION_IDENTITY.json",
+      "sha256": "FILL_SHA256"
+    },
+    "cases": [
+      "A1",
+      "B1",
+      "D1"
+    ],
+    "seed": 405,
+    "roi": 36,
+    "panel": [
+      "FILL_EXACT_ORDERED_256_GENES"
+    ],
+    "sources": {
+      "A1": "HER2ST_2021_A",
+      "B1": "HER2ST_2021_B",
+      "D1": "HER2ST_2021_D"
+    },
+    "output": "work/research_hub_20261016/d407_NEW_ADAPTIVE_EXCLUSIVE_OUTPUT",
+    "hard_seconds": 3600,
+    "fit_seconds": 300,
+    "query_seconds": 30,
+    "truth_audit": {
+      "path": "work/research_hub_20261016/d405_fitting_payload_v039.json",
+      "sha256": "FILL_SHA256"
+    },
+    "source_pins": [
+      {
+        "path": "work/research_hub_20261016/d407_minimum_runner_v043b.py",
+        "sha256": "FILL_SHA256"
+      },
+      {
+        "path": "work/research_hub_20261016/d406_count_context_qualification_v041.py",
+        "sha256": "FILL_SHA256"
+      },
+      {
+        "path": "work/research_hub_20261016/d406_worker_contract_v042.py",
+        "sha256": "FILL_SHA256"
+      },
+      {
+        "path": "work/research_hub_20261016/FILL_MODEL_MODULE.py",
+        "sha256": "FILL_SHA256"
+      }
+    ],
+    "arms": [
+      {
+        "id": "C",
+        "role": "candidate",
+        "module": "work.research_hub_20261016.FILL_MODEL_MODULE",
+        "config": {
+          "seed": 405
+        },
+        "accepted_statuses": [
+          "FILL_EXPLICIT_QUALIFIED_MODEL_STATUS"
+        ],
+        "diagnostic_bounds": [
+          {
+            "path": "FILL_REPORT_PATH",
+            "max": 1e-08
+          }
+        ]
+      },
+      {
+        "id": "R",
+        "role": "reference",
+        "module": "work.research_hub_20261016.FILL_MODEL_MODULE",
+        "config": {
+          "seed": 405
+        },
+        "accepted_statuses": [
+          "FILL_EXPLICIT_QUALIFIED_MODEL_STATUS"
+        ],
+        "diagnostic_bounds": [
+          {
+            "path": "FILL_REPORT_PATH",
+            "max": 1e-08
+          }
+        ]
+      },
+      {
+        "id": "C0",
+        "role": "removal",
+        "module": "work.research_hub_20261016.FILL_MODEL_MODULE",
+        "config": {
+          "seed": 405
+        },
+        "accepted_statuses": [
+          "FILL_EXPLICIT_QUALIFIED_MODEL_STATUS"
+        ],
+        "diagnostic_bounds": [
+          {
+            "path": "FILL_REPORT_PATH",
+            "max": 1e-08
+          }
+        ]
+      }
+    ],
+    "folds": {
+      "A1": {
+        "train": [
+          "B1",
+          "D1"
+        ],
+        "normalization_fitting_cases": [
+          "B1",
+          "D1"
+        ],
+        "packet": {
+          "path": "work/research_hub_20261016/d407_minimum_local_v042/input02_roi6/fold_input.npz",
+          "sha256": "FILL_SHA256"
+        },
+        "array_sha256": {
+          "panel": "FILL_SHA256",
+          "mean": "FILL_SHA256",
+          "scale": "FILL_SHA256",
+          "A1_ids": "FILL_SHA256",
+          "B1_ids": "FILL_SHA256",
+          "D1_ids": "FILL_SHA256"
+        }
+      },
+      "B1": {
+        "train": [
+          "A1",
+          "D1"
+        ],
+        "normalization_fitting_cases": [
+          "A1",
+          "D1"
+        ],
+        "packet": {
+          "path": "work/research_hub_20261016/d407_local_consistency_v042/B1/run01/fold_input.npz",
+          "sha256": "FILL_SHA256"
+        },
+        "array_sha256": {
+          "panel": "FILL_SHA256",
+          "mean": "FILL_SHA256",
+          "scale": "FILL_SHA256",
+          "A1_ids": "FILL_SHA256",
+          "B1_ids": "FILL_SHA256",
+          "D1_ids": "FILL_SHA256"
+        }
+      },
+      "D1": {
+        "train": [
+          "A1",
+          "B1"
+        ],
+        "normalization_fitting_cases": [
+          "A1",
+          "B1"
+        ],
+        "packet": {
+          "path": "work/research_hub_20261016/d407_local_consistency_v042/D1/run01/fold_input.npz",
+          "sha256": "FILL_SHA256"
+        },
+        "array_sha256": {
+          "panel": "FILL_SHA256",
+          "mean": "FILL_SHA256",
+          "scale": "FILL_SHA256",
+          "A1_ids": "FILL_SHA256",
+          "B1_ids": "FILL_SHA256",
+          "D1_ids": "FILL_SHA256"
+        }
+      }
+    }
+  },
+  "nested_scaling": "packet mean/scale must have shape(d-2,). Parent reconstructs raw_x=x[:,:d-2]*scale+mean. Models doing inner fitting must refit mean/scale from raw_x separately in each inner training scope and final two-training-patient scope, serialize those scalers, and apply saved scaler at query. Packet two-train-standardized x first block must not be treated as a fixed scaler in inner tuning. Original x last2 relativeXY retained."
+}

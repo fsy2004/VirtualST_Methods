@@ -1,0 +1,115 @@
+{
+  "id": "D407_NATIVE_MEAN_RECONSTRUCTION_V043B",
+  "status": "COMPLETE_MATHEMATICAL_OPERATION_PRODUCTION_UNVERIFIED",
+  "fit_calls": 0,
+  "method": "scale_specific_molecular_sharing",
+  "input_variant": "pooled768_relativeXY770",
+  "native_units": "raw_counts",
+  "weights": "M_pig/(P*N_p), N_p=sum_ig M_pig",
+  "graph": {
+    "symmetry": "union",
+    "ties": "ID",
+    "L": "(diag(degree)-A)/max(1,maxdegree)",
+    "bands": [
+      "T*(x/sqrt770)",
+      "(I-T)*(x/sqrt770)"
+    ],
+    "neighbors": 4,
+    "affinity": "exp(-Hdist2/(2*sigma2))",
+    "T": "inverse(I+L)",
+    "sigma2": "median positive fitting-edge squared H distance, fallback1"
+  },
+  "equations": {
+    "objective": ".5 sum w*(Y-b-sum D_s C_s)^2 + eps/2 sum||C_s||F² + sum lambda_s||C_s||*",
+    "baseline": "b_g=sum(w*y)/sum(w) fixed",
+    "query": "max(0,b+sum Zq_s Q_s C_s)",
+    "reduction": "Z_s=U diag(d) Q_s^T; D_s=Z_s Q_s; B_s=Q_s C_s; retain all thin vectors",
+    "certificate": "S=L*(Cold-Cnew)+gradf(Cnew)-gradf(Cold); gap<=||S||F²/(2eps)",
+    "gradient": "D_s^T(w*(sum D C-R))+eps*C_s",
+    "prox": "SVT(C_s-grad/L,lambda_s/L)"
+  },
+  "finite": {
+    "lambda_separate": "fraction*||D_s^T(w*R)||op",
+    "steps_max": 5000,
+    "ridge": "9 independent band pairs; max(1e-12,fraction_s*L_s)",
+    "fractions": [
+      0.05,
+      0.2,
+      0.8
+    ],
+    "lambda_joint": "fraction*||D^T(w*R)||op",
+    "selection": "inner leaveone fitting patient out; minimum mean raw risk; fixed config order ties",
+    "failure": "OPTIMIZATION_INCOMPLETE, never scientific loss",
+    "L0": "max(w)*||stacked D||op²",
+    "nuclear_epsilon": "max(1e-12,.03*L0)",
+    "gap": "1e-4*max(1,J0)"
+  },
+  "sources": [
+    {
+      "difference": "unsquared separate-band nuclear penalty",
+      "url": "https://home.ttic.edu/~argyriou/papers/mtl_feat.pdf",
+      "read": "sections2-3 eq1-7",
+      "transfer": "convex supervised shared-feature learning"
+    },
+    {
+      "difference": "native molecular block fitting, not node classifier",
+      "url": "https://arxiv.org/pdf/2006.07988",
+      "read": "section3",
+      "transfer": "retain both smooth and contrasting graph signal"
+    }
+  ],
+  "comparators": [
+    "same two-band joint nuclear",
+    "same two-band full multivariate ridge independent penalties",
+    "low-only nuclear removal",
+    "same low/high Gaussian native residual KRR,3 inner fractions"
+  ],
+  "assumptions": [
+    "within-scale predictable molecular structure",
+    "graph morphology captures useful tissue relation",
+    "separate shrinkage variance benefit exceeds bias",
+    "fitting support transfers"
+  ],
+  "limits": [
+    "not identified molecular programs",
+    "no gain theorem",
+    "shared directions across scales can favor joint control",
+    "unknown capture variation irreducible",
+    "few adaptive patients"
+  ],
+  "api": {
+    "state": "arrays numpy dict and meta JSON",
+    "predict": "predict(state,query_h,config)->numpy nxG",
+    "fit": "fit(train_fields,config)->(state,report)",
+    "query": "case/source/ids/x/positions; no y or mask"
+  },
+  "consumer": "root implementation and independent formula checks then prospectively frozen NEW all3 local discriminator",
+  "preserved": [
+    "A1/B1/D1 all3",
+    "seed405",
+    "ROI36",
+    "hash256",
+    "sealedC1/EH",
+    "OS2GiB/private3GiB",
+    "no server"
+  ],
+  "source_review": {
+    "verified": [
+      "masked patient-entry objective",
+      "exact rowspace reduction",
+      "accepted-point accelerated SVT certificate",
+      "sum-allgene ridge gap",
+      "NaN safe mask",
+      "raw_x fitting-only scaling",
+      "saved H-only query"
+    ],
+    "path": "work/research_hub_20261016/d407_spectral_native_v043b.py",
+    "repaired": "KRR weighted dual solve replaces inverse tiny eigenspectrum",
+    "next": "root runtime check then authorized NEW all3 local discriminator",
+    "sha256": "c2ea897f9fd712a50ed5116ae7a27820ee0bd3ec2ab0fd44516e11ab0c3ebf02",
+    "fit_calls": 0,
+    "arrays_read": false,
+    "persistence": "collapsed B=Q*C; external pinned runner spec binds panel/config",
+    "status": "PASS_SCOPED_SOURCE_FORMULAS_NO_RUNTIME"
+  }
+}

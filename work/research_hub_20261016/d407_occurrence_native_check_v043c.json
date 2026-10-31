@@ -1,0 +1,1767 @@
+{
+  "attempts": [
+    {
+      "status": "CONSTRUCTED_SOURCE_BEHAVIOR_PASS",
+      "scientific_evidence": false,
+      "real_arrays_read": false,
+      "checks": [
+        "native dual/eigenfeature optimum and nontrivial source residual-gap upper bound",
+        "exact native Kp=P K P solve matches independent primal with all observed zeros/masks; no-positive gene remains zero",
+        "masked numeric poison excluded; native zeros remain observations",
+        "public native/hurdle nine-choice inner full-patient-excluded pipelines qualify",
+        "actual inner1/final2 raw H normalizers and inherited-x poison invariance",
+        "query y/mask, training patient and missing raw H rejected",
+        "fixed positive gate floor .01 bounded in training/query; all-zero gene preserved",
+        "two fresh processes saved npz/json queries bit-identical with both fitting modules poisoned"
+      ],
+      "metrics": {
+        "direct_dual": {
+          "excess": 5.793751260467087e-31,
+          "objective": 0.5058630854896825,
+          "optimum": 0.5058630854896824,
+          "prediction_error": 2.7755575615628914e-16,
+          "gap_bound": 6.677684193537473e-36
+        },
+        "inexact_dual_certificate": {
+          "primal_excess": 0.0003761599999999756,
+          "gap_bound": 0.0027358801627832274
+        },
+        "conditional_native_primal": {
+          "occurrence": [
+            {
+              "excess": 5.7049016074324304e-33,
+              "objective": 0.034729035849853845,
+              "optimum": 0.03472903584985384,
+              "prediction_error": 3.122502256758253e-16
+            },
+            {
+              "excess": 8.930728281308292e-34,
+              "objective": 0.028284303072084887,
+              "optimum": 0.028284303072084887,
+              "prediction_error": 4.440892098500626e-16
+            },
+            {
+              "excess": 0.0,
+              "objective": 0.0,
+              "optimum": 0.0,
+              "prediction_error": 0.0
+            }
+          ],
+          "native": [
+            {
+              "excess": 6.845718477805796e-32,
+              "objective": 0.5155334820370403,
+              "optimum": 0.5155334820370403,
+              "prediction_error": 6.106226635438361e-16
+            },
+            {
+              "excess": 4.7874959635849184e-33,
+              "objective": 0.21154294679651725,
+              "optimum": 0.21154294679651728,
+              "prediction_error": 6.106226635438361e-16
+            }
+          ],
+          "gap_native": 7.197880856035412e-32,
+          "gap_occurrence": 9.281311007780395e-33,
+          "observed": 19,
+          "observed_zeros": 11,
+          "gate_min": 0.01,
+          "gate_max": 0.7743520124686346,
+          "certificate_scope": "Two conditional ridge solves, not joint gate/rate optimum; differences below roundoff reported, not inferred exact global science"
+        }
+      },
+      "modes": {
+        "native": {
+          "status": "QUALIFIED",
+          "grid_choices": 9,
+          "selected_fraction": [
+            0.8,
+            0.05
+          ],
+          "maximum_gap_ratio": 1.4973824265486833e-30,
+          "fresh_reload_max_error": 0.0,
+          "query_gate_min": 0.01,
+          "query_gate_max": 0.7253577183607401
+        },
+        "hurdle": {
+          "status": "QUALIFIED",
+          "grid_choices": 9,
+          "selected_fraction": [
+            0.2,
+            0.05
+          ],
+          "maximum_gap_ratio": 6.795742408831527e-31,
+          "fresh_reload_max_error": 0.0,
+          "query_gate_min": 0.01,
+          "query_gate_max": 0.7868045842766905
+        }
+      },
+      "normalizer_calls": [
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        }
+      ],
+      "returncode": 0,
+      "source_sha256": {
+        "d407_occurrence_native_v043c.py": "776a251d263c0d4ca1854e2a6635e49f0b30045244545396bbbe9fe7bb7a193b",
+        "d407_spectral_native_v043b.py": "4b7f689142184e551249b910c7c4a78fa0b5d097e46f7f4f040c296a913a2179",
+        "d407_minimum_runner_v043b.py": "b1515a81125da4c9cb94efbabe334e2ab2a12a04a10b0292211f3f028eb5f125"
+      },
+      "source_sha256_after": {
+        "d407_occurrence_native_v043c.py": "776a251d263c0d4ca1854e2a6635e49f0b30045244545396bbbe9fe7bb7a193b",
+        "d407_spectral_native_v043b.py": "4b7f689142184e551249b910c7c4a78fa0b5d097e46f7f4f040c296a913a2179",
+        "d407_minimum_runner_v043b.py": "b1515a81125da4c9cb94efbabe334e2ab2a12a04a10b0292211f3f028eb5f125"
+      },
+      "source_bytes": 6843,
+      "checker_sha256": "be3a5208466720294ea493cfa935aca5a54da1c6a1a7758fa29479d2b010298f",
+      "hard_seconds": 60,
+      "seconds": 2.735000000000582,
+      "output": "work/d407_occurrence_native_constructed_v043c/check_1c5314cf061d"
+    },
+    {
+      "status": "CONSTRUCTED_SOURCE_BEHAVIOR_PASS",
+      "scientific_evidence": false,
+      "real_arrays_read": false,
+      "checks": [
+        "native dual/eigenfeature optimum and nontrivial source residual-gap upper bound",
+        "exact native Kp=P K P solve matches independent primal with all observed zeros/masks; no-positive gene remains zero",
+        "masked numeric poison excluded; native zeros remain observations",
+        "public native/hurdle nine-choice inner full-patient-excluded pipelines qualify",
+        "actual inner1/final2 raw H normalizers and inherited-x poison invariance",
+        "query y/mask, training patient and missing raw H rejected",
+        "fixed positive gate floor .01 bounded in training/query; all-zero gene preserved",
+        "ordinary hurdle positive-mark >=1 support clamp exercised before gate product",
+        "unsupported mode, gate endpoints, empty/negative/nonfinite fraction grid rejected",
+        "two fresh processes saved npz/json queries bit-identical with both fitting modules poisoned"
+      ],
+      "metrics": {
+        "direct_dual": {
+          "excess": 5.793751260467087e-31,
+          "objective": 0.5058630854896825,
+          "optimum": 0.5058630854896824,
+          "prediction_error": 2.7755575615628914e-16,
+          "gap_bound": 6.677684193537473e-36
+        },
+        "inexact_dual_certificate": {
+          "primal_excess": 0.0003761599999999756,
+          "gap_bound": 0.0027358801627832274
+        },
+        "conditional_native_primal": {
+          "occurrence": [
+            {
+              "excess": 5.7049016074324304e-33,
+              "objective": 0.034729035849853845,
+              "optimum": 0.03472903584985384,
+              "prediction_error": 3.122502256758253e-16
+            },
+            {
+              "excess": 8.930728281308292e-34,
+              "objective": 0.028284303072084887,
+              "optimum": 0.028284303072084887,
+              "prediction_error": 4.440892098500626e-16
+            },
+            {
+              "excess": 0.0,
+              "objective": 0.0,
+              "optimum": 0.0,
+              "prediction_error": 0.0
+            }
+          ],
+          "native": [
+            {
+              "excess": 6.845718477805796e-32,
+              "objective": 0.5155334820370403,
+              "optimum": 0.5155334820370403,
+              "prediction_error": 6.106226635438361e-16
+            },
+            {
+              "excess": 4.7874959635849184e-33,
+              "objective": 0.21154294679651725,
+              "optimum": 0.21154294679651728,
+              "prediction_error": 6.106226635438361e-16
+            }
+          ],
+          "gap_native": 7.197880856035412e-32,
+          "gap_occurrence": 9.281311007780395e-33,
+          "observed": 19,
+          "observed_zeros": 11,
+          "gate_min": 0.01,
+          "gate_max": 0.7743520124686346,
+          "certificate_scope": "Two conditional ridge solves, not joint gate/rate optimum; differences below roundoff reported, not inferred exact global science"
+        }
+      },
+      "modes": {
+        "native": {
+          "status": "QUALIFIED",
+          "grid_choices": 9,
+          "selected_fraction": [
+            0.8,
+            0.05
+          ],
+          "maximum_gap_ratio": 1.4973824265486833e-30,
+          "fresh_reload_max_error": 0.0,
+          "query_gate_min": 0.01,
+          "query_gate_max": 0.7253577183607401
+        },
+        "hurdle": {
+          "status": "QUALIFIED",
+          "grid_choices": 9,
+          "selected_fraction": [
+            0.2,
+            0.05
+          ],
+          "maximum_gap_ratio": 6.795742408831527e-31,
+          "fresh_reload_max_error": 0.0,
+          "query_gate_min": 0.01,
+          "query_gate_max": 0.7868045842766905
+        }
+      },
+      "normalizer_calls": [
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        }
+      ],
+      "returncode": 0,
+      "source_sha256": {
+        "d407_occurrence_native_v043c.py": "112383ff16014d15128ebdb32fd2e3108095554a58ca47e034985a0f6a3fe4ff",
+        "d407_spectral_native_v043b.py": "4b7f689142184e551249b910c7c4a78fa0b5d097e46f7f4f040c296a913a2179",
+        "d407_minimum_runner_v043b.py": "b1515a81125da4c9cb94efbabe334e2ab2a12a04a10b0292211f3f028eb5f125"
+      },
+      "source_sha256_after": {
+        "d407_occurrence_native_v043c.py": "112383ff16014d15128ebdb32fd2e3108095554a58ca47e034985a0f6a3fe4ff",
+        "d407_spectral_native_v043b.py": "4b7f689142184e551249b910c7c4a78fa0b5d097e46f7f4f040c296a913a2179",
+        "d407_minimum_runner_v043b.py": "b1515a81125da4c9cb94efbabe334e2ab2a12a04a10b0292211f3f028eb5f125"
+      },
+      "source_bytes": 6874,
+      "checker_sha256": "d5cf9323eaf88bc531d349d7103e707bbb31afa363bc6a32afc83130f8c82d0b",
+      "hard_seconds": 60,
+      "seconds": 2.2339999999967404,
+      "output": "work/d407_occurrence_native_constructed_v043c/check_edf6a4654cc8"
+    }
+  ],
+  "status": "CONSTRUCTED_SOURCE_BEHAVIOR_PASS",
+  "scientific_evidence": false,
+  "latest_output": "work/d407_occurrence_native_constructed_v043c/check_edf6a4654cc8"
+}

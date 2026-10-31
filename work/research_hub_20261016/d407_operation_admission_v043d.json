@@ -1,0 +1,24 @@
+{
+  "kind": "ACTION_ADMITTED",
+  "attempt": {
+    "id": "dba084ce5bde8a2cfabd7ff6f105356ebe9d5ca4f3b98cdaae753424039bc663",
+    "admission_event_id": "V043d.begin_operation",
+    "node_id": "D407_WHOLE_HISTOLOGY_OPERATION_V043D",
+    "node_version": "52d66d1b8191e577800648f78c8226ba205d03d0a68e89ff80eb898dd6e63a4b",
+    "semantic_key": "2ad3fddae4ee0af89ace6978e23a0e3e0831af631f1d92319e37383cf68f8c6c",
+    "premise_key": "7e493e291e2651433e25fd379a45f8506c1039f7ece7e84531bd81da96ceb1a0",
+    "job": {
+      "card_sha": "a2332dcb7b8518acd5ba189f50cd0151b67c9d0217c28d491a588c969a551682",
+      "source_sha": "09c5434d50e19e432ff0dcb12dba20bfcbf35b557cec7149d369824bf9e35176",
+      "input_sha": "eac8f48cd24dcd9abf195a56c04864a8177a14b83a6e6bacbdc16c59de174581",
+      "config_sha": "7890f48d8ca6fcd74be632d76a829e3092b5fc61fe48cc1017ee658381fe6e9b"
+    },
+    "job_key": "24a5ebff40e4ea22d8f4bf82a22b04b7957a08441e70be158bd30c84e01460ff",
+    "ordinal": 1,
+    "status": "RESERVED",
+    "real_fit": false,
+    "parent_versions": {}
+  },
+  "dispatch_allowed": true,
+  "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+}

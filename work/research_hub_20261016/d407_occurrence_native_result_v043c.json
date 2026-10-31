@@ -1,0 +1,74 @@
+{
+  "kind": "REAL_DEVELOPMENT",
+  "synthetic": false,
+  "status": "ADEQUATE_REAL_NEGATIVE_NO_20PERCENT",
+  "comparison": {
+    "protocol_sha": "8dcf04f09861fdc3d4c64950c26339cefe17917ae671bfce36ac55d9a48390e2",
+    "panel_sha": "e3beff483d7bdf84c4f23f1980d4ecbf9c43e6b549716f7e29329ca722499405",
+    "information_sha": "0d8bd2de9c24cefde0f147413f96b84783b84d2f9f30b425944e4ead159f4994",
+    "reference_identity": "70e3b7bd8455c1e4a6a6da943fcfa441e410b58ca3aa9ede32dab85a110805b4",
+    "candidate_source_sha": "112383ff16014d15128ebdb32fd2e3108095554a58ca47e034985a0f6a3fe4ff",
+    "reference_source_sha": "112383ff16014d15128ebdb32fd2e3108095554a58ca47e034985a0f6a3fe4ff",
+    "estimand": "native_raw_count_MSE",
+    "units": "raw_count_squared",
+    "direction": "lower",
+    "aggregation": "equal_independent_group_mean",
+    "group_unit": "patient",
+    "target_transform": "none",
+    "candidate_metric": "native_raw_count_MSE",
+    "reference_metric": "native_raw_count_MSE",
+    "candidate_units": "raw_count_squared",
+    "reference_units": "raw_count_squared",
+    "candidate_by_group": {
+      "A1": 2.104583867198656,
+      "B1": 1.2502988680104778,
+      "D1": 4.1564755140500065
+    },
+    "reference_by_group": {
+      "A1": 1.9392130244771977,
+      "B1": 1.2302130048091118,
+      "D1": 4.163629146918855
+    },
+    "prospective": true,
+    "independent_groups": false,
+    "strongest_distinct_reference": false,
+    "matched_information": true,
+    "adequate_fitting": true,
+    "controls_complete": true,
+    "reference_scope": "Strongest aggregate among executed ordinary H/direct K, not global SOTA"
+  },
+  "risks": {
+    "A1": {
+      "C": 2.104583867198656,
+      "H": 1.9392130244771977,
+      "K": 2.1048630016367174
+    },
+    "B1": {
+      "C": 1.2502988680104778,
+      "H": 1.2302130048091118,
+      "K": 1.2502795781274958
+    },
+    "D1": {
+      "C": 4.1564755140500065,
+      "H": 4.163629146918855,
+      "K": 4.155995755285693
+    }
+  },
+  "patient_mean_risks": {
+    "C": 2.50378608308638,
+    "H": 2.4443517254017215,
+    "K": 2.503712778349969
+  },
+  "gain": -0.024314977696137552,
+  "removal_gain": -0.024314977696137552,
+  "model_fits_including_inner": 135,
+  "wrapper_fits": 9,
+  "fresh_queries": 9,
+  "all_fitting_qualified": true,
+  "sealed_before_score": true,
+  "independent_saved_only_fsum": "PASS",
+  "sampled_worker_private_peak_bytes": 80044032,
+  "outcome": "Occurrence-conditioned all-entry calibration did not beat ordinary two-part reference. Preserve adequate scientific negative; no source or scalar retry.",
+  "full_goals": "BOTH_ACTIVE_UNPROVEN_INCLUDING_CONFIRMATION_MANUSCRIPT_REPRO",
+  "next": "Whole histology/tissue/native operation reconstruction with original Methods; pooled failures do not prove H information absence. Existing full cached H may be inspected only for coherent new same-information method, no acquisitions/server."
+}

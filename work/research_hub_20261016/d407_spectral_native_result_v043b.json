@@ -1,0 +1,103 @@
+{
+  "kind": "REAL_DEVELOPMENT",
+  "synthetic": false,
+  "status": "ADEQUATE_REAL_NEGATIVE_NO_20PERCENT",
+  "comparison": {
+    "protocol_sha": "945563e8a574032b833c435755bd3a8b729ecf8ee7dd3bc3c9ee6abce5421c96",
+    "panel_sha": "e3beff483d7bdf84c4f23f1980d4ecbf9c43e6b549716f7e29329ca722499405",
+    "information_sha": "0d8bd2de9c24cefde0f147413f96b84783b84d2f9f30b425944e4ead159f4994",
+    "reference_identity": "0a40511e60132d4ca6ee3a82377aa5119020de121627ffe39714db8eb7b0415e",
+    "candidate_source_sha": "4b7f689142184e551249b910c7c4a78fa0b5d097e46f7f4f040c296a913a2179",
+    "reference_source_sha": "4b7f689142184e551249b910c7c4a78fa0b5d097e46f7f4f040c296a913a2179",
+    "estimand": "native_raw_count_MSE",
+    "units": "raw_count_squared",
+    "direction": "lower",
+    "aggregation": "equal_independent_group_mean",
+    "group_unit": "patient",
+    "target_transform": "none",
+    "candidate_metric": "native_raw_count_MSE",
+    "reference_metric": "native_raw_count_MSE",
+    "candidate_units": "raw_count_squared",
+    "reference_units": "raw_count_squared",
+    "candidate_by_group": {
+      "A1": 2.4939127469216253,
+      "B1": 1.249519397008936,
+      "D1": 4.159137586745534
+    },
+    "reference_by_group": {
+      "A1": 2.1048630016367174,
+      "B1": 1.2502795781274958,
+      "D1": 4.155995755285693
+    },
+    "prospective": true,
+    "independent_groups": false,
+    "strongest_distinct_reference": false,
+    "matched_information": true,
+    "adequate_fitting": true,
+    "controls_complete": true,
+    "reference_scope": "Strongest aggregate mean among prospectively fixed J/R/K, not proven strongest published/global reference"
+  },
+  "risks": {
+    "A1": {
+      "C": 2.4939127469216253,
+      "J": 2.5519007278023915,
+      "R": 2.6017521091186575,
+      "K": 2.1048630016367174,
+      "C0": 2.553523434320454
+    },
+    "B1": {
+      "C": 1.249519397008936,
+      "J": 1.2477621115864952,
+      "R": 1.0610470798649436,
+      "K": 1.2502795781274958,
+      "C0": 1.247841058385594
+    },
+    "D1": {
+      "C": 4.159137586745534,
+      "J": 4.129819618349398,
+      "R": 4.119755424715503,
+      "K": 4.155995755285693,
+      "C0": 4.134147482078604
+    }
+  },
+  "patient_mean_risks": {
+    "C": 2.634189910225365,
+    "J": 2.643160819246095,
+    "R": 2.594184871233035,
+    "K": 2.503712778349969,
+    "C0": 2.645170658261551
+  },
+  "gain": -0.052113458462030415,
+  "removal_gain": 0.004151243702137042,
+  "all_fitting_qualified": true,
+  "wrapper_fits": 15,
+  "model_fits_including_inner": 141,
+  "fresh_queries": 15,
+  "sealed_before_score": true,
+  "independent_saved_only_fsum": "PASS",
+  "sampled_worker_private_peak_bytes": 81772544,
+  "raw_saved_packages": {
+    "A1": {
+      "file": "A1_saved.npz",
+      "sha256": "34ccbd7fd15d6629531b9b85329be0ae704ecf88c4a919aabe355e88c5f8ad3c",
+      "observed": 9216,
+      "measured_zeros": 7295
+    },
+    "B1": {
+      "file": "B1_saved.npz",
+      "sha256": "34f52fc18979626f12c38a30e94d655689f64252fac57b466c961455b04399d3",
+      "observed": 9216,
+      "measured_zeros": 8024
+    },
+    "D1": {
+      "file": "D1_saved.npz",
+      "sha256": "4029440087e7afeba39a600ef8203fadf798bfe587ebaa09528044a688cf3f9c",
+      "observed": 8960,
+      "measured_zeros": 6251
+    }
+  },
+  "outcome": "Local scale-specific molecular-sharing hypothesis did not improve this paired grouped raw-count endpoint. Keep negative; no tuning/retry/expansion.",
+  "frozen_previous_study": "V042 A1/B1/D1 untouched; its B1 remains optimizationNA and its full3primary remains unavailable",
+  "full_goals": "BOTH_ACTIVE_UNPROVEN_INCLUDING_CONFIRMATION_MANUSCRIPT_REPRO",
+  "next": "Return to original Methods/whole native conditional mean construction, NEW version; no frozen v043b modification or replay."
+}

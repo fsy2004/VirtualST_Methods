@@ -1,0 +1,24 @@
+{
+  "kind": "ACTION_ADMITTED",
+  "attempt": {
+    "id": "c1d98df94ab2e4bd6f462f68073093b877dc2d24c034073cdda3ae94c7c0df61",
+    "admission_event_id": "V043b.begin_runner",
+    "node_id": "D407_MINIMUM_RUNNER_SOURCE_V043B",
+    "node_version": "d827dab771d2ce958845381447385164f888153b2b082d9b675e25be9096c8c6",
+    "semantic_key": "515efeffaa33f4095cc92ada1fe469023b9e037701ea0aafcca08555a92248e7",
+    "premise_key": "5e3de3e2430cb09a38060e765d6ccc6b47de58f79003b09c4e02f04e6b3d9354",
+    "job": {
+      "card_sha": "fde70cd830cd20a3bbbe2d78cd646b35d44864255bffcd185aa67573a5247e90",
+      "source_sha": "09c5434d50e19e432ff0dcb12dba20bfcbf35b557cec7149d369824bf9e35176",
+      "input_sha": "bd280aabfdf9af75847dbca4523cc163e01fefcb52c5c4e0ea1513a8f12a79de",
+      "config_sha": "7a60ceeeab393993704d5378a6fb0efd1f28a7d5299d8391342b129090adfbce"
+    },
+    "job_key": "69d7bcbc3a20095604f1a0b9fd7894cc79841da687cffad91f78e63ceed535d3",
+    "ordinal": 1,
+    "status": "RESERVED",
+    "real_fit": false,
+    "parent_versions": {}
+  },
+  "dispatch_allowed": true,
+  "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+}

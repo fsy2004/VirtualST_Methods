@@ -1,0 +1,24 @@
+{
+  "kind": "ACTION_ADMITTED",
+  "attempt": {
+    "id": "f73c02d3d802ab869cc072072a50c2c9c7232c9bf1dcf1f107b2495e171645bf",
+    "admission_event_id": "V043d.begin_repaired_probe02",
+    "node_id": "D407_ONE_SUPPORT_FULL_H_CPU_INPUT_PROBE02_V043D",
+    "node_version": "5c2e3f0b81fe231c169bd699c722481a39885236c324bfee2fb949b3fb476d5c",
+    "semantic_key": "c9992a7d77fd2c199a2efbf6504d8852ae67a248d62f6f834be07a50848e52d7",
+    "premise_key": "09c47f71a89cc85c35c35a89db64cdd69c09ad9643c2c2625708af691c2338ce",
+    "job": {
+      "card_sha": "0553167d69635bc64b5f99404a5c111949ffd64cfa125096540c5de03b24625e",
+      "source_sha": "f66e98e2b212df034cefa232e7cfbabab87c84c9f70a4eeac2b5ccff95b67b81",
+      "input_sha": "6b19428972598d737c3c465a4b0747f021a530922ec256e48a67b46f0ef91f17",
+      "config_sha": "bdf913e9a127918a62c87944ae09f6ed12ec3bccc1927c9db2c0b21bc84dd1f4"
+    },
+    "job_key": "4ac1b5ea3ef33543455f9b997935db1249288accb4bfad2af6d5664b51f78b6c",
+    "ordinal": 1,
+    "status": "RESERVED",
+    "real_fit": false,
+    "parent_versions": {}
+  },
+  "dispatch_allowed": true,
+  "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+}

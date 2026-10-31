@@ -1,0 +1,1189 @@
+{
+  "attempts": [
+    {
+      "status": "CONSTRUCTED_SOURCE_BEHAVIOR_PASS",
+      "scientific_evidence": false,
+      "real_arrays_read": false,
+      "checks": [
+        "zero-threshold identity and nonzero separate/joint SVT analytic optimum",
+        "raw_x controls patient-balanced normalization and relativeXY unchanged",
+        "lambda-zero compressed solution vs independent full-space masked ridge optimum and saved predictor",
+        "mask excludes unobserved numeric poison and measured zeros retained",
+        "all five public fit modes qualify on tiny two-patient native counts",
+        "actual inner1-to1/final2 normalization scopes independently checked",
+        "raw_x invariance to poisoned inherited x and query target/train-patient rejection",
+        "five fresh subprocess npz/json reloads equal saved predictor exactly; fit poisoned",
+        "finite solver budget reports OPTIMIZATION_INCOMPLETE"
+      ],
+      "metrics": {
+        "nonzero_joint_exact_svt": {
+          "objective_excess": 0.0,
+          "gap_bound": 0.0
+        },
+        "lambda_zero_fullspace": {
+          "objective_excess": 6.072919944699606e-13,
+          "gap_bound": 7.83539270626318e-13,
+          "max_coef_error": 2.658454253068321e-06,
+          "baseline": [
+            2.0243902439024395,
+            1.517241379310345
+          ],
+          "observed": 12,
+          "measured_zeros": 4
+        }
+      },
+      "public_modes": {
+        "separate": {
+          "status": "QUALIFIED",
+          "selected_fraction": 0.3,
+          "gap_bound": 1.0567651297330773e-08,
+          "fresh_reload_max_error": 0.0
+        },
+        "joint": {
+          "status": "QUALIFIED",
+          "selected_fraction": 0.3,
+          "gap_bound": 1.294988463231987e-08,
+          "fresh_reload_max_error": 0.0
+        },
+        "ridge": {
+          "status": "QUALIFIED",
+          "selected_fraction": [
+            0.3,
+            0.1
+          ],
+          "gap_bound": 1.374792246565656e-32,
+          "fresh_reload_max_error": 0.0
+        },
+        "kernel": {
+          "status": "QUALIFIED",
+          "selected_fraction": 0.1,
+          "gap_bound": 9.87504931277497e-31,
+          "fresh_reload_max_error": 0.0
+        },
+        "low": {
+          "status": "QUALIFIED",
+          "selected_fraction": 0.3,
+          "gap_bound": 2.416705446016372e-09,
+          "fresh_reload_max_error": 0.0
+        }
+      },
+      "normalizer_scope_calls": [
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        }
+      ],
+      "returncode": 0,
+      "source": {
+        "path": "work/research_hub_20261016/d407_spectral_native_v043b.py",
+        "sha256_before": "c2ea897f9fd712a50ed5116ae7a27820ee0bd3ec2ab0fd44516e11ab0c3ebf02",
+        "sha256_after": "c2ea897f9fd712a50ed5116ae7a27820ee0bd3ec2ab0fd44516e11ab0c3ebf02",
+        "bytes": 12478
+      },
+      "checker_sha256": "80bcb5078b2bd0c27fdfcdbf37d8c21935e50a5027b3ecf59479e8fc30d92c0b",
+      "output": "work/d407_spectral_native_constructed_v043b/check_96b438943053",
+      "seconds": 4.125,
+      "hard_seconds": 60
+    },
+    {
+      "status": "CONSTRUCTED_SOURCE_BEHAVIOR_PASS",
+      "scientific_evidence": false,
+      "real_arrays_read": false,
+      "checks": [
+        "zero-threshold identity and nonzero separate/joint SVT analytic optimum",
+        "raw_x controls patient-balanced normalization and relativeXY unchanged",
+        "lambda-zero compressed solution vs independent full-space masked ridge optimum and saved predictor",
+        "mask excludes unobserved numeric poison and measured zeros retained",
+        "all five public fit modes qualify on tiny two-patient native counts",
+        "actual inner1-to1/final2 normalization scopes independently checked",
+        "raw_x invariance to poisoned inherited x and query target/train-patient rejection",
+        "five fresh subprocess npz/json reloads equal saved predictor exactly; fit poisoned",
+        "finite solver budget reports OPTIMIZATION_INCOMPLETE"
+      ],
+      "metrics": {
+        "nonzero_joint_exact_svt": {
+          "objective_excess": 0.0,
+          "gap_bound": 0.0
+        },
+        "lambda_zero_fullspace": {
+          "objective_excess": 6.072919944699606e-13,
+          "gap_bound": 7.83539270626318e-13,
+          "max_coef_error": 2.658454253068321e-06,
+          "baseline": [
+            2.0243902439024395,
+            1.517241379310345
+          ],
+          "observed": 12,
+          "measured_zeros": 4
+        }
+      },
+      "public_modes": {
+        "separate": {
+          "status": "QUALIFIED",
+          "selected_fraction": 0.3,
+          "gap_bound": 1.0567651297330773e-08,
+          "fresh_reload_max_error": 0.0
+        },
+        "joint": {
+          "status": "QUALIFIED",
+          "selected_fraction": 0.3,
+          "gap_bound": 1.294988463231987e-08,
+          "fresh_reload_max_error": 0.0
+        },
+        "ridge": {
+          "status": "QUALIFIED",
+          "selected_fraction": [
+            0.3,
+            0.1
+          ],
+          "gap_bound": 1.374792246565656e-32,
+          "fresh_reload_max_error": 0.0
+        },
+        "kernel": {
+          "status": "QUALIFIED",
+          "selected_fraction": 0.1,
+          "gap_bound": 9.87504931277497e-31,
+          "fresh_reload_max_error": 0.0
+        },
+        "low": {
+          "status": "QUALIFIED",
+          "selected_fraction": 0.3,
+          "gap_bound": 2.416705446016372e-09,
+          "fresh_reload_max_error": 0.0
+        }
+      },
+      "normalizer_scope_calls": [
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_B"
+          ],
+          "mean": [
+            12.75,
+            5.0
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A"
+          ],
+          "mean": [
+            1.3333333333333333,
+            2.3333333333333335
+          ],
+          "status": "QUALIFIED"
+        },
+        {
+          "cases": [
+            "invented_A",
+            "invented_B"
+          ],
+          "mean": [
+            7.041666666666667,
+            3.666666666666667
+          ],
+          "status": "QUALIFIED"
+        }
+      ],
+      "returncode": 0,
+      "source": {
+        "path": "work/research_hub_20261016/d407_spectral_native_v043b.py",
+        "sha256_before": "4b7f689142184e551249b910c7c4a78fa0b5d097e46f7f4f040c296a913a2179",
+        "sha256_after": "4b7f689142184e551249b910c7c4a78fa0b5d097e46f7f4f040c296a913a2179",
+        "bytes": 12809
+      },
+      "checker_sha256": "80bcb5078b2bd0c27fdfcdbf37d8c21935e50a5027b3ecf59479e8fc30d92c0b",
+      "output": "work/d407_spectral_native_constructed_v043b/check_b81df22ac246",
+      "seconds": 3.687999999994645,
+      "hard_seconds": 60
+    }
+  ],
+  "status": "CONSTRUCTED_SOURCE_BEHAVIOR_PASS",
+  "scientific_evidence": false,
+  "latest_output": "work/d407_spectral_native_constructed_v043b/check_b81df22ac246"
+}

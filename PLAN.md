@@ -1,5 +1,30 @@
 # VirtualST research plan
 
+# Current V043D / PLAN21.23 / epoch4
+
+Sole owner01a192cf-2fe8-7b32-b0df-0bfe778c0c84; ALL predecessors permanent ALLSTOP.
+Latest actual user: continue sustained construction through a minimum real check.
+TWO new methods reached complete qualified all3 real tests with global seal before
+truth and independent saved-only fsum PASS; neither passed scientific increment:
+V043B scale-specific sharing C2.63418991023 vs K2.50371277835, gain-5.21135percent.
+V043C occurrence-native calibration C2.50378608309 vs H2.44435172540, gain-2.43150percent.
+Both are ADEQUATE_REAL_NEGATIVE, not solver/resource failure. Keep full outcomes,
+code and prospective cards unchanged; no retry/tuning. V042 frozen study unchanged.
+Results work/research_hub_20261016/d407_{spectral,occurrence}_native_result_v043{b,c}.json.
+
+NEXT V043D whole-histology/tissue/native operation construction from original
+Methods and actual prior source, independent challenge; no more pooled-head
+variations by default. Existing original197 local/context inputs and ORIGINAL14
+sources exist. Actual repaired ONE-support A1 H-only CPU probe02 PASSED, both197x768 roles,
+ORIGINAL14 unchanged; sampledprivate803430400B, OS2GiB preserved. Probe01 wrapper
+requires_grad guard fault/source retained. NoRNA/fit/benefit/fullminimumadmission.
+D authors own scoped md/json; Sol implementation owns NEW D source/check only.
+Both full scientific goals, independent confirmation/manuscript/repro ACTIVE_UNPROVEN.
+OS2GiB/private3GiB, no server/data acquisition/apps; C1/EH sealed, parked7 protected,
+old44/S0 neverrestart. Root42/app32, next45/35 unchanged; no new compaction event.
+
+### Preserved previous construction checkpoint
+
 ## Current V043 scientific frontier / PLAN21.20
 
 Verified sole owner V043 01a192cf-2fe8-7b32-b0df-0bfe778c0c84, epoch4/revision231.

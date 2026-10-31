@@ -1,9 +1,9 @@
 # Verified current authority: V043 / 2026-11-01
 
 V043 01a192cf-2fe8-7b32-b0df-0bfe778c0c84 is sole owner after actual-ID FINAL_ACK and
-independent final8 + parked7 verification and same-journal epoch4/revision224 replay; current graph revision231.
+independent final8 + parked7 verification and same-journal epoch4/revision224 replay; current graph is authoritative at epoch4.
 V042 01a1917d-0459-71d1-9e6c-2128341ea36b and ALL predecessors are permanent ALLSTOP.
-Sole repo/PLAN21.20/full goals unchanged; historical ownership below is provenance.
+Sole repo/PLAN21.23/full goals unchanged; historical ownership below is provenance.
 Next D407_POST_CONSISTENCY_SUBSTANTIVE_RECONSTRUCTION: original Methods, whole
 H/tissue/molecular/native operation and finite learning, NEW adaptive version.
 Frozen A1/B1/D1 retained without retry/tuning; full3 primary unavailable; two-case

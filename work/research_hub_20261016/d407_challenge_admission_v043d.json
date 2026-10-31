@@ -1,0 +1,24 @@
+{
+  "kind": "ACTION_ADMITTED",
+  "attempt": {
+    "id": "a747defc1a97bfa1f890b288eb0fce9e9d85f72937ad87aa5f43510041e7bed0",
+    "admission_event_id": "V043d.begin_challenge",
+    "node_id": "D407_WHOLE_HISTOLOGY_CHALLENGE_V043D",
+    "node_version": "c05b0b63b92d1bc0ed382c8d1c253b70976ebff6b9b6641a7a9a2c4ee452af1e",
+    "semantic_key": "4eea787288252f8eb2dd5c1ae48a452bd80c377817cacbe290fffbd20646ba12",
+    "premise_key": "1ea884d4667a84d0f56b826609a15756e37eed6daa1eb40eb54ddccc0da69a34",
+    "job": {
+      "card_sha": "a2332dcb7b8518acd5ba189f50cd0151b67c9d0217c28d491a588c969a551682",
+      "source_sha": "09c5434d50e19e432ff0dcb12dba20bfcbf35b557cec7149d369824bf9e35176",
+      "input_sha": "eac8f48cd24dcd9abf195a56c04864a8177a14b83a6e6bacbdc16c59de174581",
+      "config_sha": "7157aa0ebd79ffdf8480056622d150414b7019b33da1a8efc873e46367fdad2c"
+    },
+    "job_key": "ced1eb74175bc3c8ad571848a18bfb19985bec336db4815b525afd4e4e412655",
+    "ordinal": 1,
+    "status": "RESERVED",
+    "real_fit": false,
+    "parent_versions": {}
+  },
+  "dispatch_allowed": true,
+  "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+}

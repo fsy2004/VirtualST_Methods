@@ -1,3 +1,11 @@
+LATEST V039 /2026-10-31: Full13538/952 real-H probe attempt02 PASS after
+exact linear gene assembly02db; hard supervisor terminal29.141s, backward
+completed24.656s, peakRSS2605944832B, GPU251344384B, noRNA/nooptimizer.
+Run01 fitting qualification remains terminal BEFORE any model optimization.
+Matched image increment1921064960B informs a concrete new RAM/controller
+run02 proposal; originalrun01/card immutable. No live compute now; author
+preparing fresh bounded retrycard, not automatic rerun. Full goals UNPROVEN.
+
 CURRENT V039 EXECUTION FACTS /2026-10-31
 Run01 fitting-only qualification TERMINAL before any model/front fit: memory
 gate after count binding/A8; supervisor26224/worker15604 exit1, no warm/model.

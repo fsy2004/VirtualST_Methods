@@ -29,7 +29,7 @@
     "pretrained_tail.py": "b6a38b6206f8c0fd334a1b70e724435eb155a6bf17f7433b5de739566bd78b8a",
     "encoder.py": "16e78ee7ddbc996ec8c0e580ae993b97ccd7e6bbc506b5481f9804905d4b5d09",
     "cache_io.py": "843e20494539d08eced19591466e43ac0d307c30a4c5dbbf7d04155608af494a",
-    "d405_overlap_model_v039.py": "bc862d91d4974950ec3a1fd012f6e6d74c49d8b9bc3df31883e966c5f9514da2",
+    "d405_overlap_model_v039.py": "02dbebd9c23fc676d52e20dcc9a98d73551341d2989f94357f4c6b1c26dfa93a",
     "d405_overlap_fit_v039.py": "f75bbfb9afaee18bf5b6de16006f8a40098af649e5654aa428363ab3db11fdb4",
     "d405_pgf_gmm_v039.py": "26f54739abd2af7be1758ae1e8b90669d507ba9d9f91dfb3ab593896f2d1be8c",
     "d405_programme_learning_v039.md": "da1cc8cb916462dc982e3ed62f9143307128e336f79abf8d9a83c49aea69aa28"
@@ -39,6 +39,17 @@
     "import_original14_tokens_weights_models_forward_fit_tests": "NOT_EXECUTED",
     "images_encoder_extraction_install_download_server_Git": "NOT_PERFORMED",
     "independent_checks": "ROOT_OWNS_NOT_CLAIMED"
+  },
+  "subsequent_column_assembly_repair": {
+    "preserved_executed_source_and_failures_commit": "0971abe4de96b485661525b62f5a2850683694a9",
+    "old_body_sha256": "bc862d91d4974950ec3a1fd012f6e6d74c49d8b9bc3df31883e966c5f9514da2",
+    "new_body_sha256": "02dbebd9c23fc676d52e20dcc9a98d73551341d2989f94357f4c6b1c26dfa93a",
+    "scope": "ONLY native_from_maps output assembly: cat(aux,target) then inverse-column index_select; no schema/buffer/parameter/data changes",
+    "cost": "linear NG tensor assembly/backward plus GlogG temporary index sort, avoiding G dense SelectBackward scatters",
+    "qualification_run01": "terminal before frontend/model optimization at repeated5GiB gate; preserve full run and original frozen card",
+    "fullG_resource_probe": "forward21.078s; backward did not complete intended240s; root terminated497.47s; observed3.017GB is partial FAILED evidence, no training-memory upper bound",
+    "current_checks": "author AST ONLY; root independent equivalence and externally supervised fullG backward pending",
+    "RAM_retry": "WAIT successful fullG backward evidence; no threshold relaxation or automatic retry"
   },
   "input": {
     "type": "FullHField, NO pooled features facade",

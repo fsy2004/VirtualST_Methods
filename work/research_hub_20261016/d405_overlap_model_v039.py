@@ -146,9 +146,12 @@ class OverlapPredictor(nn.Module):
             # linear-time tree inference claim applies to this current law.
             pieces.append(probability@self.state_logrates(g, g+self.config.gene_block).exp())
         target = torch.cat(pieces, dim=1) if pieces else f.new_empty((len(f), 0))
-        cols = {g: aux[:, j] for j, g in enumerate(self.A)}
-        cols.update({g: target[:, j] for j, g in enumerate(self.B)})
-        return torch.stack([cols[g] for g in range(len(self.panel))], dim=1)
+        # One packed tensor and inverse column permutation. Per-gene views
+        # followed by stack create G SelectBackward dense N*G scatters.
+        # This equivalent assembly keeps the complete original panel linear.
+        packed = torch.cat((aux, target), dim=1)
+        inverse = torch.argsort(torch.tensor(self.A+self.B, dtype=torch.long, device=packed.device))
+        return packed.index_select(1, inverse)
 
     def forward(self, field, target_ids=None):
         return self.native_from_maps(*self.maps(field, target_ids))

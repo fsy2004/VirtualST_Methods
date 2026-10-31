@@ -549,7 +549,7 @@
     },
     {
       "id": "/root/programme_prototype",
-      "status": "RUNNING_FULL_INFORMATION_FRONTEND_AND_LEARNER_SOURCE",
+      "status": "RUNNING_QUALIFICATION_RUN02_EVIDENCE_BASED_MEMORY_REPAIR_AUTHORING_NO_EXECUTION",
       "files": [
         "work/research_hub_20261016/d405_programme_model_v039.py",
         "work/research_hub_20261016/d405_programme_fit_v039.py",
@@ -577,13 +577,16 @@
     "recovery": "oldrun preserved; noautomaticretry"
   },
   "v039_last_fullpanel_resource": {
-    "pid": 29748,
-    "status": "ROOT_TERMINATED_AFTER_BACKWARD_EXCEEDED240S",
-    "observed_seconds": 497.47,
-    "forward_complete_seconds": 21.078,
-    "backward_completed": false,
+    "status": "PASS_COMPLETE_13538_952_REAL_F_IMAGE_SCOPE_ONLY",
+    "supervisor_pid": 16740,
+    "worker_pid": 26192,
+    "elapsed_parent_seconds": 29.141,
+    "elapsed_worker_seconds": 24.656,
+    "peak_RSS_bytes": 2605944832,
+    "peak_GPU_allocated_bytes": 251344384,
     "RNA_read": false,
-    "resource_admitted": false,
-    "next": "linear gene assembly repair plus external budget supervisor"
+    "optimizer_steps": 0,
+    "linear_assembly_source": "02dbebd9c23fc676d52e20dcc9a98d73551341d2989f94357f4c6b1c26dfa93a",
+    "failed_first_attempt": "preserved_not_admitted"
   }
 }

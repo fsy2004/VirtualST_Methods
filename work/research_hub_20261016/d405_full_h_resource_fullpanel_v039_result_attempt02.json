@@ -1,0 +1,137 @@
+{
+  "schema": "d405.full_h_resource.v039",
+  "pid": 26192,
+  "scope": "actual F image-prefix numerical/resource probe, artificial scalar adjoint; no RNA/no optimizer/no scientific score",
+  "cases": [
+    "A1",
+    "B1",
+    "D1"
+  ],
+  "expected_nodes": 952,
+  "output_gene_count": 13538,
+  "H_held_arrays_read": false,
+  "RNA_read": false,
+  "optimizer_steps": 0,
+  "phases": [
+    {
+      "name": "preflight_admitted",
+      "seconds": 0.0940000000045984,
+      "rss_bytes": 553127936,
+      "peak_rss_bytes": 553127936,
+      "host_available_bytes": 5418651648
+    },
+    {
+      "name": "actual_F_fields_bound_no_token_values_yet",
+      "seconds": 0.28100000000267755,
+      "rss_bytes": 567930880,
+      "peak_rss_bytes": 587284480,
+      "host_available_bytes": 5401550848
+    },
+    {
+      "name": "original14_verified",
+      "seconds": 0.5469999999986612,
+      "rss_bytes": 684879872,
+      "peak_rss_bytes": 684879872,
+      "host_available_bytes": 5288370176
+    },
+    {
+      "name": "full_initial_H_only_normalization_done",
+      "seconds": 9.953000000001339,
+      "rss_bytes": 1056268288,
+      "peak_rss_bytes": 1061273600,
+      "host_available_bytes": 4906631168
+    },
+    {
+      "name": "full_three_source_13538_output_forward_done",
+      "seconds": 19.92199999999866,
+      "rss_bytes": 2594885632,
+      "peak_rss_bytes": 2602078208,
+      "host_available_bytes": 3477512192
+    },
+    {
+      "name": "full_original14_checkpoint_backward_done",
+      "seconds": 24.64100000000326,
+      "rss_bytes": 2263588864,
+      "peak_rss_bytes": 2605944832,
+      "host_available_bytes": 3791142912
+    }
+  ],
+  "status": "PASS_FULL_H_RESOURCE_SCOPE_ONLY_NO_SCIENTIFIC_FIT",
+  "source_pins": {
+    "d405_full_h_v039.py": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
+    "d405_full_h_fit_v039.py": "0a173fbccd5ade1e4d244bd16b39779106175c4a94d8b9d5185047b606671590",
+    "d405_overlap_model_v039.py": "02dbebd9c23fc676d52e20dcc9a98d73551341d2989f94357f4c6b1c26dfa93a"
+  },
+  "preflight": {
+    "gpu_free_bytes": 7451181056,
+    "gpu_total_bytes": 8585216000,
+    "host_available_bytes": 5418774528,
+    "unit_batch": 4,
+    "checkpoint_tail": true,
+    "gpu_allocator_fraction": 0.6,
+    "deadline_seconds": 240
+  },
+  "elapsed_seconds": 24.656000000002678,
+  "host_process_memory": {
+    "rss": 2264477696,
+    "vms": 4382507008,
+    "num_page_faults": 2668091,
+    "peak_wset": 2605944832,
+    "wset": 2264477696,
+    "peak_paged_pool": 7949536,
+    "paged_pool": 7944736,
+    "peak_nonpaged_pool": 80408,
+    "nonpaged_pool": 79872,
+    "pagefile": 4382507008,
+    "peak_pagefile": 4921147392,
+    "private": 4382507008
+  },
+  "nodes": {
+    "full197:A1": 348,
+    "full197:B1": 295,
+    "full197:D1": 309
+  },
+  "original14_read": {
+    "authorization_id": "D405_EXISTING_ORIGINAL14_BOUNDED_INTERFACE_READ",
+    "source_identity": "D405_FULL_H_ORIGINAL14_INTERFACE_CONSTRUCTION",
+    "file_bytes_read": 28359424,
+    "file_hash_bytes": 28359424,
+    "raw_parameter_hash_bytes": 28357632,
+    "selected_members": 14,
+    "initial_tail_identity": "49d56553767d448045ff70a678b7e1ef99856da07c1300e22824325a8dd663e0",
+    "status": "SELECTED_ORIGINAL_MATERIAL_VERIFIED_NO_ENCODER_EXECUTION",
+    "scope": "existing original14 only; no model forward or raw tokens/RNA/held arrays"
+  },
+  "F_token_numeric_decode": true,
+  "normalizer_sources": [
+    "HER2ST_2021_A",
+    "HER2ST_2021_B",
+    "HER2ST_2021_D"
+  ],
+  "prediction_shapes_only": {
+    "full197:A1": [
+      348,
+      13538
+    ],
+    "full197:B1": [
+      295,
+      13538
+    ],
+    "full197:D1": [
+      309,
+      13538
+    ]
+  },
+  "gradient_norm": 0.11199769169057863,
+  "all_gradients_finite": true,
+  "parameters_unchanged": true,
+  "frontend_work": {
+    "raw_batches": 478,
+    "tail_role_rows": 5712,
+    "current_front_forwards": 3,
+    "functional_tail_state_copy_bytes": 170145798,
+    "tail_input_transfer_bytes": 3461472000
+  },
+  "peak_cuda_allocated_bytes": 251344384,
+  "peak_cuda_reserved_bytes": 289406976
+}

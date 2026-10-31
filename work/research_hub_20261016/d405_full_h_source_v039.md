@@ -5,7 +5,8 @@ Python modules implement the full197 input adapter, complete Walsh initializer
 and learner, and a distinct native/covariance-PGF reference with its actual
 shared warm initializer. They do not instantiate the old response/calibration
 operation. Parked/original modules and all frozen Walsh/GMM/audit/recovery
-sources were read only and remain unchanged. Author verification was AST
+sources were read only during initial adapter construction. A later explicitly
+authorized single-file assembly repair is recorded below. Author verification was AST
 parsing only: no source imports, raw token/weight/model loads, forwards, fits,
 new images, extraction, install/download/server or Git action occurred.
 Runtime correctness/resources and useful scientific gain remain unverified.
@@ -15,6 +16,32 @@ Git `1b19acfc61747d2b844f9547d50af0aed9c8bf40`. Current full-panel learning
 changes below have only AST evidence from this author. The full197 model/input
 module itself is unchanged; no preserved test is silently promoted to the new
 probe/solver/ridge behavior.
+
+## Subsequent full-panel column-assembly repair
+
+Exact executed sources and actual failed receipts are preserved at Git
+`0971abe4de96b485661525b62f5a2850683694a9`. Qualification run01 exited before
+any frontend/model optimization at its repeated absolute5GiB RAM gate;
+its stale RUNNING progress cannot override terminal supervisor/failure records.
+The separate H-only actual952-by13538 resource probe completed forward at
+21.078s, failed to finish backward under its intended240s budget, and was
+terminated by root at497.47s. Its observed approximately3.017GB peak is PARTIAL
+failed-resource evidence, not an upper bound for fitting. No new RAM admission
+threshold or retry qualification is inferred from it.
+
+One specifically authorized edit changes ONLY native_from_maps column assembly
+in d405_overlap_model_v039.py: concatenate auxiliary/native blocks, compute the
+inverse original-panel column order, then index_select once. The old G individual
+target[:,j] views followed by stack could induce G dense N-by-G SelectBackward
+scatters. The new tensor assembly/backward is O(NG), plus O(G log G) temporary
+index sorting, preserving every original column. It adds no registered buffer,
+schema, parameter, normalization or data change. Forward/gradient equivalence
+and actual fullG backward require independent root checks; author ran AST only.
+New body SHA is
+`02dbebd9c23fc676d52e20dcc9a98d73551341d2989f94357f4c6b1c26dfa93a`.
+Historical checks at old body SHA are not current-byte evidence. Root's next
+resource probe uses an external owned supervisor; source/runner/core elsewhere
+remain frozen and original run01/card are untouched.
 
 ## Current full-panel closure (no reduction to128)
 

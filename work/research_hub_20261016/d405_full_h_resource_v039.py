@@ -21,8 +21,11 @@ from work.research_hub_20261016.d405_overlap_model_v039 import OverlapConfig
 ROOT=Path(__file__).resolve().parents[2];FOLDER=Path(__file__).resolve().parent
 parser=argparse.ArgumentParser()
 parser.add_argument('--outputs',type=int,choices=(128,13538),default=128)
-OUTPUTS=parser.parse_args().outputs
-TARGET=FOLDER/('d405_full_h_resource_v039_result.json' if OUTPUTS==128 else 'd405_full_h_resource_fullpanel_v039_result.json')
+parser.add_argument('--attempt',type=int,default=1)
+args=parser.parse_args();OUTPUTS=args.outputs
+if not 1<=args.attempt<=99:raise ValueError('explicit bounded fresh attempt')
+stem='d405_full_h_resource_v039_result' if OUTPUTS==128 else 'd405_full_h_resource_fullpanel_v039_result'
+TARGET=FOLDER/(stem+('' if args.attempt==1 else '_attempt'+str(args.attempt).zfill(2))+'.json')
 if TARGET.exists():raise RuntimeError('immutable completed probe path exists; do not overwrite/restart')
 start=time.monotonic();deadline=start+240
 result=dict(schema='d405.full_h_resource.v039',pid=os.getpid(),
@@ -35,7 +38,9 @@ def save():
     result['host_process_memory']=dict(psutil.Process().memory_info()._asdict())
     TARGET.write_text(json.dumps(result,indent=2)+'\n')
 def phase(name):
-    result['phases'].append(dict(name=name,seconds=time.monotonic()-start))
+    memory=psutil.Process().memory_info()
+    result['phases'].append(dict(name=name,seconds=time.monotonic()-start,rss_bytes=memory.rss,
+        peak_rss_bytes=getattr(memory,'peak_wset',memory.rss),host_available_bytes=psutil.virtual_memory().available))
     save();print(json.dumps(dict(pid=os.getpid(),phase=name,seconds=time.monotonic()-start)),flush=True)
 def checked_reader(reader):
     def read(a,b):

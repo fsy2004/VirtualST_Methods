@@ -40,6 +40,12 @@ class CountFieldSpec:
     teacher_steps:int=4
     teacher_h_steps:int=2
     teacher_step:float=.1
+    teacher_h_solver:str='legacy'
+    teacher_h_inner_steps:int=64
+    teacher_h_memory:int=8
+    teacher_h_quadratic_steps:int=30
+    teacher_h_armijo_trials:int=20
+    teacher_h_max_calls:int=500000
     backtracks:int=12
     native_steps:int=3
     native_h_step:float=.05
@@ -51,6 +57,10 @@ class CountFieldSpec:
     seed:int=405
 
     def validate(self):
+        if self.teacher_h_solver not in ('legacy','compact_pqn'):raise ValueError('explicit teacher H solver')
+        for name,cap in [('teacher_h_inner_steps',64),('teacher_h_memory',8),('teacher_h_quadratic_steps',30),('teacher_h_armijo_trials',20),('teacher_h_max_calls',2000000)]:
+            if type(getattr(self,name)) is not int or not 1<=getattr(self,name)<=cap:raise ValueError('finite new teacher cap '+name)
+        if self.teacher_h_solver=='compact_pqn' and self.teacher_steps>40:raise ValueError('new teacher outer cap40')
         for key in ('states','teacher_steps','teacher_h_steps','backtracks','native_steps','native_qp_steps','gene_block'):
             if type(getattr(self,key))!=int or not 1<=getattr(self,key)<=10000:raise ValueError('bounded integer '+key)
         if self.states>32:raise ValueError('at most32 discrete states')
@@ -481,6 +491,9 @@ def _fit_teacher_controlled(fields,theta,c,spec,trees,weights,prior,control):
 
 @controlled_fit
 def fit_teacher(fields,theta,c,spec,trees,weights,prior,control=None):
+    if spec.teacher_h_solver=='compact_pqn':
+        from work.research_hub_20261016.d406_teacher_H_solver_v041 import fit_teacher_atomic
+        return fit_teacher_atomic(__import__(__name__,fromlist=['']),fields,theta,c,spec,trees,weights,prior,control)
     if control is not None:return _fit_teacher_controlled(fields,theta,c,spec,trees,weights,prior,control)
     events=[];objective=float(teacher_objective(fields,theta,c,spec,trees,weights,prior));initial=objective
     if not math.isfinite(objective):raise FloatingPointError('nonfinite initial teacher objective')
@@ -614,7 +627,11 @@ def teacher_relevant_spec(spec):
     per-gene field reduction order is unchanged. Shared backtracks ARE relevant.
     """
     spec.validate()
-    return {k:v for k,v in asdict(spec).items() if not k.startswith('native_') and k!='gene_block'}
+    result={k:v for k,v in asdict(spec).items() if not k.startswith('native_') and k!='gene_block'}
+    if spec.teacher_h_solver=='compact_pqn':
+        from work.research_hub_20261016.d406_teacher_H_solver_v041 import source_sha
+        result['teacher_optimizer_source_sha256']=source_sha()
+    return result
 
 
 def _validate_fitting_fields(fields,panel,spec):
@@ -654,13 +671,14 @@ def teacher_targets(*,prior=None,post=None):
 
 
 @controlled_fit
-def prepare_teacher_bundle(fields,panel,*,spec=CountFieldSpec(),control=None):
+def prepare_teacher_bundle(fields,panel,*,spec=CountFieldSpec(),control=None,initializer_bundle=None):
     """Authoritative shared teacher; ONE complete fit, immutable content identity.
 
     Full report and work accounting live once here. Consumers report its charged
     shared cost plus their own incremental work; an external teacher is not free.
     This is a private fitting artifact, NOT deployment or trainer-resume state.
     """
+    if initializer_bundle is not None:raise ValueError('old teacher initialization is NOT implemented; exact old-producer/data/law/Gamma provenance required; never resume or relabel bundle')
     fields=_validate_fitting_fields(fields,panel,spec);identity=fitting_identity(fields,panel,spec);source=producer_sha()
     support,_=source_weights(fields);trees=[_checked(control,'geometry.field',geometry_trees,f.h,spec) for f in fields]
     prior=_checked(control,'prior',prepare_gamma_prior,fields,support,spec,control=control);prior['panel']=tuple(panel)
@@ -686,6 +704,12 @@ def prepare_teacher_bundle(fields,panel,*,spec=CountFieldSpec(),control=None):
             EM_E_field_posteriors=len(report['events'])*len(fields),
             final_H_diagnostic_surrogate_evaluations=len(report['events']),
             control_checks_so_far=control.checks,cooperative_checks=True)
+    if spec.teacher_h_solver=='compact_pqn':
+        work.update(report['solver_work'])
+        work['original_marginal_objective_evaluations']=report['solver_work'].get('original_objective_calls',0)
+        work['EM_E_field_posteriors']=report['solver_work'].get('posterior_field_inferences',0)
+        work['diagnostic_fresh_E_field_posteriors']=0
+        work['q_reuse']='each original evaluation returns exact q; accepted q reused for diagnostics and next outer; final bundle targets are charged separately'
     if producer_sha()!=source or fitting_identity(fields,panel,spec)!=identity:raise ValueError('producer or fitting fields mutated during teacher preparation')
     bundle=dict(schema=TEACHER_BUNDLE_SCHEMA,fitting_identity=identity,producer_sha=source,
         torch_version=str(torch.__version__),panel=tuple(panel),teacher_spec=teacher_relevant_spec(spec),

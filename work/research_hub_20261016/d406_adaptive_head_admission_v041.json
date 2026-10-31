@@ -1,0 +1,129 @@
+{
+  "owner": "01a19081-3bfd-7892-8b14-23aafb13e512",
+  "epoch": 2,
+  "node": {
+    "id": "ADAPTIVE_NATIVE_HEAD_OPERATOR_V041",
+    "semantic": {
+      "estimand": "native_raw_count_MSE",
+      "information": [
+        "FROZEN_SOURCE_AND_DIAGNOSTICS_NO_REAL_ARRAYS"
+      ],
+      "predictive_operation": "SAME_LAW_NATIVE_COUNT",
+      "learning_operation": "ADAPTIVE_NATIVE_HEAD_OPERATOR_V041",
+      "truth_conditions": [
+        "same_original_objective",
+        "finite_accepted_state",
+        "no_scope_shrink"
+      ]
+    },
+    "unresolved_joint": "Implement the concrete actual-feedback repair with bounded accuracy and exact source/consumer semantics: ADAPTIVE_NATIVE_HEAD_OPERATOR_V041",
+    "owner": {
+      "id": "/root/adaptive_head",
+      "role": "implementation",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "write_scope": [
+        "work/research_hub_20261016/d406_adaptive_native_head_v041.py",
+        "work/research_hub_20261016/d406_adaptive_native_head_v041_check.py",
+        "work/research_hub_20261016/d406_adaptive_native_head_v041_result.json",
+        "work/research_hub_20261016/d406_adaptive_native_head_v041.md"
+      ]
+    },
+    "required_inputs": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_actual_head_finish_v041.json",
+        "sha256": "aad3af1e48d604115415ce51178a5bf333526d9c9b021cee8a33ebd7176c437f",
+        "bytes": 1583,
+        "scope": "EXACT_RESOLVING_INPUT",
+        "artifact_id": "REF.0.ADAPTIVE_NATIVE_HEAD_OPERATOR_V041"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_native_certificates_v040.py",
+        "sha256": "a5bf44d4492332030662c0493dd8115e1918a86cea9b7bde9659fd70a54e3f13",
+        "bytes": 10750,
+        "scope": "EXACT_RESOLVING_INPUT",
+        "artifact_id": "REF.1.ADAPTIVE_NATIVE_HEAD_OPERATOR_V041"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\coordination\\research_hub_20261016\\d406_actions\\adaptive_native_head_operator_v041.json",
+        "sha256": "9c7889e50dfaa4d649a264a1fcc2f83bd2ad35c8afa12b91b5ffe24294ee6ebc",
+        "bytes": 2195,
+        "scope": "ROOT_SOURCE_AND_CONSTRUCTED_ONLY",
+        "artifact_id": "ACTION.ADAPTIVE_NATIVE_HEAD_OPERATOR_V041"
+      }
+    ],
+    "source_pins": [
+      {
+        "artifact_id": "NATIVE_HEAD_OPERATOR",
+        "sha256": "0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a",
+        "scope": "IMMUTABLE_GIT1AD65B5_COUNT_NATIVE_HEAD_SOURCE"
+      }
+    ],
+    "assumptions": [
+      "FULL_EM_NONCONVEX",
+      "CONDITIONAL_SUBPROBLEMS_ONLY"
+    ],
+    "controls": [
+      "OLD_OPERATOR",
+      "ORIGINAL_OBJECTIVE",
+      "UNRESTRICTED_GENERIC"
+    ],
+    "premise": {
+      "id": "ADAPTIVE_NATIVE_HEAD_OPERATOR_V041",
+      "version_sha": "d98283ac0a840ce7bc1ca17cd5f00a41fffafa8b9c5c937ec231b95db01ea825"
+    },
+    "output_contract": {
+      "kind": "SOURCE_TEST",
+      "scope": "ADAPTIVE_NATIVE_HEAD_OPERATOR_V041_CONSTRUCTED_CONTRACTS"
+    },
+    "permitted_information": {
+      "numeric_cases": [],
+      "query_inputs": [
+        "H"
+      ]
+    },
+    "budget": {
+      "seconds": 3600,
+      "bytes": 3221225472,
+      "fit_calls": 0
+    },
+    "action": "WHOLE_RECONSTRUCTION",
+    "route": "OPTIMIZATION_FAILURE",
+    "required": true,
+    "status": "OPEN"
+  },
+  "job": {
+    "card_sha": "9c7889e50dfaa4d649a264a1fcc2f83bd2ad35c8afa12b91b5ffe24294ee6ebc",
+    "source_sha": "0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a",
+    "input_sha": "44bc6273446fd2c8cdf7d14edac06f64ce3544c2c355ca7cf31d66247a9d9a18",
+    "config_sha": "d98283ac0a840ce7bc1ca17cd5f00a41fffafa8b9c5c937ec231b95db01ea825"
+  },
+  "admission": {
+    "kind": "ACTION_ADMITTED",
+    "attempt": {
+      "id": "2c62db2b7400a787d0694c947cdd7baf4c70105178528bb66aa1ce55beb1abc4",
+      "admission_event_id": "V041.begin.ADAPTIVE_NATIVE_HEAD_OPERATOR_V041",
+      "node_id": "ADAPTIVE_NATIVE_HEAD_OPERATOR_V041",
+      "node_version": "63381941ad95a8d2f519b3f9332b3cdd7c41150f83a59ee96d1f822d9d6fa3b4",
+      "semantic_key": "7df3f88d46b0e068c97c3fea3d0761c8d6522fa694647440f1be4c891932ceaa",
+      "premise_key": "5294016021f5667012cbdce5870f0e847234879c0f88d5ef52caf4901840b51c",
+      "job": {
+        "card_sha": "9c7889e50dfaa4d649a264a1fcc2f83bd2ad35c8afa12b91b5ffe24294ee6ebc",
+        "source_sha": "0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a",
+        "input_sha": "44bc6273446fd2c8cdf7d14edac06f64ce3544c2c355ca7cf31d66247a9d9a18",
+        "config_sha": "d98283ac0a840ce7bc1ca17cd5f00a41fffafa8b9c5c937ec231b95db01ea825"
+      },
+      "job_key": "10a8dbc57633069bc818170c247b7e5fceee7cfaf516df06422fcfd1a3470370",
+      "ordinal": 1,
+      "status": "RESERVED",
+      "real_fit": false,
+      "parent_versions": {}
+    },
+    "dispatch_allowed": true,
+    "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+  },
+  "source_before_ref": {
+    "sha256": "0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a",
+    "scope": "IMMUTABLE_GIT1AD65B5_COUNT_SOURCE"
+  }
+}

@@ -43,9 +43,10 @@ if str(ROOT) not in sys.path: sys.path.insert(0, str(ROOT))
 OWNER = '01a19081-3bfd-7892-8b14-23aafb13e512'
 CASES = ('A1', 'B1', 'D1')
 PINNED = {
-    'd405_countfield_whole_v040.py': '0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a',
+    'd405_countfield_whole_v040.py': '1ba2ec57b08a37199d119dea43be4e55e0da11f703c6997d3b61968933167205',
     'd405_countfield_context_v040.py': '40eac3b8a8c307d6191f2693e915d9bef55db865ea750e91a4a8d0be9c45b1a4',
-    'd406_fit_control_v041.py': 'e0704a7d3d87deb76e0485e70775afdf08a6c70013a880bd9ec9d73a232c0c6c'}
+    'd406_fit_control_v041.py': 'e0704a7d3d87deb76e0485e70775afdf08a6c70013a880bd9ec9d73a232c0c6c',
+    'd406_teacher_H_solver_v041.py': '0ea6ff9b2dbc95756e674bf786b548a1c7b6af911dbdf92fd8066837c4622805'}
 PHASES = {'bind': 300, 'teacher': 1200, 'count': 900, 'context': 1800, 'ridge': 600}
 GIB = 1024**3
 
@@ -152,7 +153,13 @@ def read_card(path, expected_sha, mode):
         if card['context_spec']['seed'] != 405 or card['context_spec']['native_ridge'] != .01 or card['ridge'] != .01:
             raise ValueError('same native lambda and seed')
         c,g=card['count_spec'],card['context_spec']
-        if c['teacher_steps']>200 or c['teacher_steps']*c['teacher_h_steps']*c['backtracks']>2000 or c['native_steps']*c['backtracks']>2000 or (g['native_steps']+g['distill_steps'])*g['backtracks']>2000 or max(c['native_qp_steps'],g['native_qp_steps'])>4096:
+        if c.get('teacher_h_solver','legacy')=='compact_pqn':
+            if not 1<=c['teacher_steps']<=40:raise ValueError('PQN outer cap40')
+            for key,limit in [('teacher_h_inner_steps',64),('teacher_h_memory',8),('teacher_h_quadratic_steps',30),('teacher_h_armijo_trials',20),('teacher_h_max_calls',2000000)]:
+                if type(c.get(key)) is not int or not 1<=c[key]<=limit:raise ValueError('explicit PQN total/inner work cap '+key)
+        elif c.get('teacher_h_solver','legacy')!='legacy' or c['teacher_steps']>200 or c['teacher_steps']*c['teacher_h_steps']*c['backtracks']>2000:
+            raise ValueError('finite legacy teacher work caps')
+        if c['native_steps']*c['backtracks']>2000 or (g['native_steps']+g['distill_steps'])*g['backtracks']>2000 or max(c['native_qp_steps'],g['native_qp_steps'])>4096:
             raise ValueError('finite objective/gradient/head work caps')
     else:
         if budget != dict(hard_seconds=300, startup_available_bytes=3*GIB, private_bytes=3*GIB, live_available_bytes=2*GIB,

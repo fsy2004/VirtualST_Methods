@@ -1,0 +1,122 @@
+{
+  "node": {
+    "action": "REAL_FIT",
+    "assumptions": [
+      "D407_LOCAL_SMALL_REAL_FIRST"
+    ],
+    "budget": {
+      "bytes": 3221225472,
+      "fit_calls": 6,
+      "seconds": 600
+    },
+    "controls": [
+      "CLEAN_COUNT",
+      "CONTEXT_UNCONSTRAINED",
+      "CONTEXT_CLEAN",
+      "RIDGE"
+    ],
+    "id": "D407_LOCAL_MINIMUM_REAL_INCREMENT",
+    "output_contract": {
+      "kind": "REAL_DEVELOPMENT",
+      "scope": "MINIMUM_LOCAL_REAL_RESULT"
+    },
+    "owner": {
+      "effort": "high",
+      "id": "01a1917d-0459-71d1-9e6c-2128341ea36b",
+      "model": "gpt-6.1-sol",
+      "role": "implementation",
+      "write_scope": [
+        "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016",
+        "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\protocols"
+      ]
+    },
+    "permitted_information": {
+      "numeric_cases": [
+        "B1",
+        "D1",
+        "A1"
+      ],
+      "query_inputs": [
+        "H"
+      ]
+    },
+    "premise": {
+      "id": "D407_EXACT_ROI6_WITH_OWN_LIVE_RESOURCE_GUARDS",
+      "version_sha": "a7864825351f32b91aed61bc0094035d8b3f818f70af0f59466e683e03c1cf96"
+    },
+    "premise_key": "79ee505467e275f53da96ecfac35bb68324ee10952d7dafb32ab6d57f38bbc6b",
+    "required": true,
+    "required_inputs": [
+      {
+        "artifact_id": "D407_REQUIREMENT_TEXT",
+        "bytes": 1893,
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\protocols\\d407_local_increment_requirement_v042.json",
+        "scope": "DIRECT_USER_REQUIREMENT_V1",
+        "sha256": "1d70fe07d1ce4730e22cb4df903330a0f24af4c64cfde81a5192007148fea32a"
+      },
+      {
+        "artifact_id": "EXACT_MINIMUM_REAL_CARD",
+        "bytes": 9750,
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\protocols\\d407_minimum_real_v042.json",
+        "scope": "LOCAL_ROI36_HASH256_REAL_RESULT",
+        "sha256": "a7864825351f32b91aed61bc0094035d8b3f818f70af0f59466e683e03c1cf96"
+      }
+    ],
+    "route": "REAL_DISCRIMINATION",
+    "semantic": {
+      "estimand": "native_raw_count_MSE",
+      "information": [
+        "D407_LOCAL_SMALL_FIRST"
+      ],
+      "learning_operation": "D407_LOCAL_MINIMUM_REAL_INCREMENT",
+      "predictive_operation": "H_ONLY_NATIVE_COUNT",
+      "truth_conditions": [
+        "same_information",
+        "raw_count_mask_zero",
+        "no_server_without_eligible_evidence"
+      ]
+    },
+    "semantic_key": "ff74da4ef3748844b4f30e92c81994d462b1bc1d6e36d3f4868b52b0302323b5",
+    "source_pins": [
+      {
+        "artifact_id": "MINIMUM_REAL_EXECUTOR",
+        "bytes": 13827,
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_minimum_fit_v042.py",
+        "scope": "LOCAL_ROI36_HASH256_REAL_RESULT",
+        "sha256": "09c5434d50e19e432ff0dcb12dba20bfcbf35b557cec7149d369824bf9e35176"
+      }
+    ],
+    "status": "OPEN",
+    "unresolved_joint": "Actual LOCAL train2/query1 completeROI36/hash256 same5-arm incremental raw-count MSE; not full input or confirmation",
+    "version": "0597b6b0b3b53da595638b7d319ff313774e48a3e6f2e4ec6af1422668213dd8",
+    "resource_evidence_scope": "Earlier604H primitive pass is historical baseline only; actual ROI job must enforce its OWN OS2GiB/private3GiB/600s guards; no optimizer trajectory inheritance."
+  },
+  "admission": {
+    "kind": "ACTION_ADMITTED",
+    "attempt": {
+      "id": "80ae4b61b101063aca8d4935074d90182891331ecf8d34d369ffc7d2d3311399",
+      "admission_event_id": "D407.local_minimum.actual_begin",
+      "node_id": "D407_LOCAL_MINIMUM_REAL_INCREMENT",
+      "node_version": "38a557de49e3e61edc3c64f61655dee3f832bc537b7061efbf450cb7edb816ec",
+      "semantic_key": "ff74da4ef3748844b4f30e92c81994d462b1bc1d6e36d3f4868b52b0302323b5",
+      "premise_key": "f15e6b618bf2600261c6c22fc874e644ba237bcc7aa6adab1e08af4995bd386e",
+      "job": {
+        "card_sha": "a7864825351f32b91aed61bc0094035d8b3f818f70af0f59466e683e03c1cf96",
+        "source_sha": "09c5434d50e19e432ff0dcb12dba20bfcbf35b557cec7149d369824bf9e35176",
+        "input_sha": "1c61907057884eb7f59b57064f85cef4bf55359f527ae874406dfd98324fb041",
+        "config_sha": "b328c25ddf899f4e5fbb38428ae22044803a419bbc5049d266ebcb34781a10e3",
+        "protocol_id": "D407_MINI_COUNT_HASH256_POOLED768_V042_ROI6"
+      },
+      "job_key": "42573b8b6f7e9a19561969a2a4c45c19596fb1fc8badbebc2d8e3f2a066636c8",
+      "ordinal": 1,
+      "status": "RESERVED",
+      "real_fit": true,
+      "parent_versions": {
+        "D407_REQUIREMENT_V1": "4a251885b13999b278a36dabe80f96efa2de1b8a8574001e1097a923fc2022c2",
+        "D407_MINIMUM_SOURCE_DATA_CLOSURE": "5b7e2fc9be992a2c5643e00c1ccd22b4ee1e276331dcef8b14f3e14ef278f14a"
+      }
+    },
+    "dispatch_allowed": true,
+    "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "d407.actual_local_minimum_live.v1",
+  "exec_session": 70357,
+  "supervisor_pid": 26960,
+  "supervisor_creation": "2026-10-31T19:48:28.823711+08:00",
+  "worker_pid": 18348,
+  "worker_creation": "2026-10-31T19:48:29.129819+08:00",
+  "minimum": "36H/ROI x3patients;72trainH/36queryH;256genes;770Hfeatures;5models/1sharedteacher",
+  "card": "protocols/d407_minimum_real_v042.json",
+  "card_sha256": "a7864825351f32b91aed61bc0094035d8b3f818f70af0f59466e683e03c1cf96",
+  "status": "TERMINAL_OPTIMIZATION_INCOMPLETE_NO_RESTART",
+  "output": "work/research_hub_20261016/d407_minimum_local_v042/fit01",
+  "liveness": "Actual exec70357 completed; authoritative supervisor terminal returned worker2; no next phase",
+  "source_writers": "STOPPED_CURRENT_CARD_AND_SOURCE_FROZEN",
+  "no_server": true,
+  "no_query_RNA_observed": true,
+  "goals": "BOTH_ACTIVE_UNPROVEN",
+  "next": "Finite learning reconstruction backed by actual teacher accepted diagnostic; no server reason",
+  "worker_live": false,
+  "query_RNA_reads": 0
+}

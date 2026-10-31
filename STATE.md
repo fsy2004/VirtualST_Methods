@@ -1,4 +1,4 @@
-# VirtualST current state: V042 / D406 / PLAN21.15
+# VirtualST current state: V042 / D407 / PLAN21.16
 
 V042 01a1917d-0459-71d1-9e6c-2128341ea36b is sole owner: actual-ID FINAL_ACK, final pins and
 replayed journal OWNER_TRANSFER epoch3/revision95 independently VERIFIED. V041 01a19081-3bfd-7892-8b14-23aafb13e512
@@ -128,34 +128,61 @@ scientific033a6dc952581dffb6f7860d3290252581f082ac PRIVATE remote verified;
 final ownership metadata sync is a separate snapshot. Short detail paths resolve under
 work/research_hub_20261016/. SAME scientific_loop graph/onePLAN/oneowner.
 
-## V042 current execution frontier
+## V042 CURRENT — D407 small LOCAL real increment first
 
-Offline portability is IMPLEMENTED and VERIFIED_SCOPED in the SAME graph98.
-Actual execution identity comes from ACK/transfer event95/epoch3; oldowner cards
-are rejected. Linux RSS/private commit are never equated: private commit is null,
-with separately labelled conservative VmSize cap under original numeric limits.
-Visible cgroup-v2 ancestor headroom constrains available RAM; unknown/unsupported
-metrics stop execution. Linux actual runtime behavior remains untested.
+No current Count patient-out raw-MSE increment is established. Engineering,
+18tests, graph98, allF3 qualifications and portable package do not answer utility.
+Latest original human correction is preserved verbatim in DECISIONS D407 and
+protocols/d407_local_increment_requirement_v042.json. PLAN21.16 governs.
 
-18 stdlib checks PASS at current exact sources, including actual FitControl AST,
-identity negatives, Linux fixtures, actual card interfaces with compute mocked.
-Default worker byte/identity preflight actually passed with Torch NOT imported.
-No real fit/resource runtime/server computation occurred. Failed earlier fixture
-receipt is preserved. Scientific equations/FP64/panel/arms/primary unchanged.
+SAME epoch3 graph146 has requirement VERIFIED_SCOPED;
+D407_LOCAL_MINIMUM_REAL_INCREMENT OPEN. Server expansion/fallback have separate
+blocked evidence gates. Prior allF3/13538/99min qualification stays HELD.
+No current server authorization, no connection/transfer/compute.
 
-Selected fresh-H producer transport:1056files/1329006051bytes, actual streamed
-SHA256 for each selected file; original14 exactly14. F3 only; no C1/EH payloads.
-This supersedes the earlier partial1218-file inventory for execution scope.
-Entry:work/research_hub_20261016/hub042_worker_entry.py (check-only by default).
-Manifest:work/research_hub_20261016/hub042_worker_transport_manifest.json.
-Task:protocols/d406_server_task_proposal_v042.json. Explicit server grant remains
-TEMPLATE/false; no server/transfer/install authorized or performed.
+Selected smallest input option: existing pooled frozen768 H features+geometry,
+predeclared hash256 genes from13538 IDs, B1/D1 train/A1 query, whole native H
+retained (604train/348query). Same5 arms C/C0/GU/G0/ridge, raw-count MSE and
+zero/mask semantics. Key Count latent tree/teacher/native operation retained.
+This is a small-input development variant, NOT the full197/13538 final method.
+No allF3-normalized cache reused. QueryA1 RNA remains unopened before5-way seal.
 
-Next receive actual host/authorization, inspect existing runtime and namespace,
-root-admit one bounded job in same graph, stage selected files, run explicit
-byte-pinned grant with fresh Hprep300s/resource240s/fitting5400s. Keep OS2GiB,
-fit8GiB cap, fullinputs and all arms. Linux mapped runtime may hit conservative
-VmSize cap; actual resources remain unknown and no budget relaxation is implied.
-Never resume fit01/fit02 or alter old manifests. Both scientific outcomes,
-ongoing full method construction/repair, fair real evidence, confirmation,
-manuscript and reproducibility remain ACTIVE_UNPROVEN.
+Next: bounded NumPy-only exact input/preprocessing closure, then freeze one
+finite local minimum and actually attempt under OS2GiB safety. Local runtime
+constant overhead is measured for THIS task; only its actual resource inability
+can justify server fallback. Optimizer/IO failure does not establish method loss
+or automatically justify server. Both full goals/ongoing original-method
+construction and repair/independent confirmation/manuscript/repro ACTIVE_UNPROVEN.
+
+
+## Actual D407 minimum terminal — no benefit result yet
+
+The first LOCAL real task used complete H-only6x6-grid ROIs:36H per patient,
+B1/D1 train72H, A1 query36H;768 frozen pooled image columns plus2 geometry,
+256 gene-name-hash-selected symbols, FP64/native count-mask-zero retained.
+Private input865618bytes; no new encoder/prefix/rawHprepare/allF3 scaler.
+Input closure0.828s; broader small-panel mandatory runtime/E/H gradient returned
+20.687s with1.532GB sampled privatepeak, so server was NOT necessary to begin.
+
+Actual exec70357/parent26960/worker18348 TERMINAL; no live job or restart.
+Ridge returned. Teacher stopped at180s phase deadline (worker187.907s total),
+after10 GEM updates,661 H gradients,1315 surrogate values,41950 compact
+matvecs. Last accepted fresh H gap27.9581 (unary27.8942), emissionrelative
+.00286967; unchanged criteria1e-3/1e-4 not met. Privatepeak1.544GB; no OS
+reserve failure. C/C0/GU/G0 never started; A1 RNA/score0. This is finite
+OPTIMIZATION_INCOMPLETE, NOT a scientific negative or a server fallback basis.
+
+SAME graph146 records D407.local_minimum.OPTIMIZATION_INCOMPLETE and routes
+to OPEN D407_FINITE_LEARNING_RECONSTRUCTION. Server expansion still needs real
+method advantage; server fallback still needs THIS minimum RESOURCE failure,
+which is absent. Readiness blocks both even with hypothetical server permission.
+Next reconstruct/repair actual finite teacher learning from saved scalar
+diagnostics/source; do not weaken criteria, extend only budget, change seed/
+panel/patient until a win or launch larger qualifications. Astra/low is the
+requested next scientific-reconstruction role, not an already dispatched agent.
+Both full scientific goals/confirmation/manuscript/repro remain ACTIVE_UNPROVEN.
+
+Current OPEN scientific continuation is D407_LOCAL_MINIMUM_AFTER_SUBSTANTIVE_REPAIR,
+blocked by D407_FINITE_LEARNING_RECONSTRUCTION. The first failed ROI card stays
+consumed and cannot replay. Fresh source/card follows an actual changed learning
+operation and necessary check, with same fixed small question; not budget only.

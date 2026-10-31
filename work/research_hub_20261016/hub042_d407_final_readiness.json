@@ -1,0 +1,1388 @@
+{
+  "revision": 146,
+  "owner": "01a1917d-0459-71d1-9e6c-2128341ea36b",
+  "epoch": 3,
+  "nodes": {
+    "D407_REQUIREMENT_V1": {
+      "status": "VERIFIED_SCOPED",
+      "reason": "root adopted matching already-executed scoped receipt; no new work/progress"
+    },
+    "D407_MINIMUM_SOURCE_DATA_CLOSURE": {
+      "status": "VERIFIED_SCOPED",
+      "reason": "root adopted matching already-executed scoped receipt; no new work/progress"
+    },
+    "D407_LOCAL_MINIMUM_REAL_INCREMENT": {
+      "status": "FAILED",
+      "failure": "OPTIMIZATION_INCOMPLETE",
+      "route": "OPTIMIZATION_FAILURE",
+      "reason": "Actual LOCAL36H/ROI x3 /256genes/770D task: ridge returned, teacher187.907s budget stop after10GEM;661H gradients. Privatepeak1.544GB and no OS reserve stop. Fresh teacher gap27.958/emissionrelative.00287 inadequate; C/C0/GU/G0 and queryRNA/score never started. Optimization incomplete, not method loss or server need."
+    },
+    "D407_LOCAL_ADVANTAGE_GATE": {
+      "status": "INVALIDATED",
+      "reason": "changed dependency version/contract"
+    },
+    "D407_MINIMUM_RESOURCE_IMPOSSIBLE_GATE": {
+      "status": "INVALIDATED",
+      "reason": "changed dependency version/contract"
+    },
+    "D407_SERVER_EXPANSION": {
+      "status": "INVALIDATED",
+      "reason": "changed dependency version/contract"
+    },
+    "D407_SERVER_MINIMUM_FALLBACK": {
+      "status": "INVALIDATED",
+      "reason": "changed dependency version/contract"
+    },
+    "D407_THIS_MINIMUM_RUNTIME": {
+      "status": "PARKED",
+      "reason": "root versioned operation"
+    },
+    "D407_FINITE_LEARNING_RECONSTRUCTION": {
+      "status": "OPEN",
+      "reason": "root versioned operation"
+    },
+    "D407_LOCAL_MINIMUM_AFTER_SUBSTANTIVE_REPAIR": {
+      "status": "OPEN",
+      "reason": "root versioned operation"
+    }
+  },
+  "ready_routes": {
+    "revision": 141,
+    "actions": [
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "ACTUAL_FIXED_H_HEAD_AFTER_SAMPLER_FIX_V041_01",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:FIXED_HEAD_C",
+          "STALE_PIN:FIXED_HEAD_CONTROL",
+          "STALE_PIN:FIXED_HEAD_Q",
+          "STALE_UPSTREAM_PIN:SAMPLER_MEMORY_FIX_V041",
+          "STALE_PARENT_SOURCE:SAMPLER_MEMORY_FIX_V041",
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Does the formerly interrupted full native head now finish with valid all-gene accuracy and stable actual memory after sampler repair?"
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "COLLECTIVE_ACTUAL_F3_FITTING_ONLY_V041_02",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:COLLECTIVE_REAL_FIT_SOURCE",
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Does improved finite-learning operation now obtain actual adequate bounded fullF3 candidate/generic/ridge fitting after preserved resource/incompleteH failures?"
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "COLLECTIVE_CPU_RESOURCE02_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:COLLECTIVE_CPU_CURRENT_SOURCE",
+          "STALE_PIN:REVIEWED_RESOURCE_WRAPPER"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Obtain current-source resource seal after changed solver dependencies before any new actual fitting."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "COLLECTIVE_CURRENT_SOLVER_INTEGRATION_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:FINAL.d406_count_context_qualification_v041.py",
+          "STALE_PIN:FINAL.d406_teacher_H_solver_v041.py",
+          "STALE_PIN:FINAL.d406_fit_control_v041.py",
+          "STALE_VERIFIED_RECEIPT:COLLECTIVE_CURRENT_SOLVER_INTEGRATION_V041"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "New teacher and adaptive head were checked separately; actualC/G consumers must share complete numerical contracts at one finalsource before realfitting."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "COLLECTIVE_H_ONLY_PREP03_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:COLLECTIVE_H_PREP_DRIVER"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Produce exact H-only input at collectively sealed current solver version without silently bypassing old execution-source bindings."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "CONTEXT_BOUNDED_FINITE_CONTROL_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:COUNT_CURRENT_CONTROL",
+          "STALE_PIN:SHARED_CONTROL",
+          "STALE_PIN:CONTEXT_SOURCE_V041",
+          "STALE_UPSTREAM_PIN:COUNT_BOUNDED_FINITE_CONTROL_V041",
+          "STALE_VERIFIED_RECEIPT:CONTEXT_BOUNDED_FINITE_CONTROL_V041",
+          "STALE_PARENT_SOURCE:COUNT_BOUNDED_FINITE_CONTROL_V041"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Strong distinct GNN must have the same bounded accepted-state fitting and head accuracy opportunity; in-place trials need exceptional rollback and truthful local/trust/stall diagnostics."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "CONTEXT_SHARED_CONSUMER",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:COUNT_SOURCE",
+          "STALE_PIN:CONTEXT_SOURCE",
+          "STALE_UPSTREAM_PIN:COUNT_SHARED_PRODUCER",
+          "STALE_VERIFIED_RECEIPT:CONTEXT_SHARED_CONSUMER",
+          "STALE_PARENT_SOURCE:COUNT_SHARED_PRODUCER"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "GNN still owns old duplicate teacher schema; C and G must consume the EXACT authoritative frozen teacher without refit or query leakage."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "COUNT_BOUNDED_FINITE_CONTROL_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:COUNT_BEFORE_V041",
+          "STALE_PIN:COUNT_CONTROL_HELPER",
+          "STALE_VERIFIED_RECEIPT:COUNT_BOUNDED_FINITE_CONTROL_V041"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Current Count fits cannot safely preserve accepted progress or distinguish fixed-q/head optimization incompleteness from merely exhausting steps."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "COUNT_SHARED_PRODUCER",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:COUNT_SOURCE"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Current scientific consumer: COUNT_SHARED_PRODUCER"
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "CURRENT_COUNT_CONTEXT_QUALIFICATION_DRIVER_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:CURRENT_COUNT",
+          "STALE_PIN:CURRENT_CONTEXT",
+          "STALE_PIN:CURRENT_CONTROL",
+          "STALE_PIN:CURRENT_QUALIFICATION_RUNNER",
+          "STALE_UPSTREAM_PIN:CONTEXT_BOUNDED_FINITE_CONTROL_V041",
+          "STALE_VERIFIED_RECEIPT:CURRENT_COUNT_CONTEXT_QUALIFICATION_DRIVER_V041",
+          "STALE_PARENT_SOURCE:CONTEXT_BOUNDED_FINITE_CONTROL_V041"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Old staged runner does not execute current Count/GNN; need actual current-source bounded fitting-only consumer and explicit resource/input admission."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "CURRENT_CPU64_RESOURCE_PRIMITIVES_V041_01",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:CURRENT_CPU_RUNNER",
+          "STALE_PIN:RESOURCE_WRAPPER",
+          "STALE_UPSTREAM_PIN:CURRENT_FULL2314_H_ONLY_PREP_V041_02",
+          "STALE_PARENT_SOURCE:CURRENT_FULL2314_H_ONLY_PREP_V041_02"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Old staged resource result does not price current Count/GNN CPU64 complete-field primitives; obtain actual source/input matched memory/time before any real fitting."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "CURRENT_DRIVER_RESOURCE_DIAGNOSTIC_REPAIR_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:CURRENT_RUNNER_RESOURCE_REPAIR",
+          "STALE_VERIFIED_RECEIPT:CURRENT_DRIVER_RESOURCE_DIAGNOSTIC_REPAIR_V041"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Actual Hprep exceeded a2GiB private ceiling before a stage receipt; diagnose and remove avoidable monitor/runtime overhead while keeping all scientific inputs and strict OS reserve."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "CURRENT_F3_ACTUAL_FITTING_QUALIFICATION_V041_01",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:CURRENT_F3_REAL_FIT_SOURCE",
+          "STALE_UPSTREAM_PIN:CURRENT_CPU64_RESOURCE_PRIMITIVES_V041_01",
+          "STALE_PARENT_SOURCE:CURRENT_CPU64_RESOURCE_PRIMITIVES_V041_01",
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Do actual current complete Count/GNN/ridge bodies have executable resource and finite fitting opportunity on full F3 native inputs, sufficient to design a fair grouped real contrast?"
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "CURRENT_FINITE_FITTING_ADEQUACY",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:COUNT_CURRENT_SOURCE",
+          "STALE_PIN:CONTEXT_CURRENT_SOURCE",
+          "STALE_PIN:FAIR_REAL_COMPARISON_DRAFT",
+          "STALE_UPSTREAM_PIN:TRUST_GEOMETRY_SEPARATION",
+          "STALE_PARENT_SOURCE:TRUST_GEOMETRY_SEPARATION"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Current complete bodies have no actual full-panel fitting adequacy or qualified strongest-reference result; define executable sufficient finite opportunity without mistaking tests/iterations for scientific benefit."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "CURRENT_FULL2314_H_ONLY_PREP_V041_01",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:CURRENT_RUNNER_PREP",
+          "STALE_UPSTREAM_PIN:CURRENT_COUNT_CONTEXT_QUALIFICATION_DRIVER_V041",
+          "STALE_PARENT_SOURCE:CURRENT_COUNT_CONTEXT_QUALIFICATION_DRIVER_V041"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Current separate CPU64 bodies need actual complete F3 original2314 descriptors and measured H-only preparation resources, not old staged-body evidence."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "CURRENT_FULL2314_H_ONLY_PREP_V041_02",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:CURRENT_RUNNER_H_PREP02",
+          "STALE_UPSTREAM_PIN:CURRENT_DRIVER_RESOURCE_DIAGNOSTIC_REPAIR_V041",
+          "STALE_PARENT_SOURCE:CURRENT_DRIVER_RESOURCE_DIAGNOSTIC_REPAIR_V041"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Can current complete F3 original H preparation finish under observed-runtime-informed private3GiB and unchanged OS2GiB reserve with precise stage evidence?"
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "D407_SERVER_EXPANSION",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PARENT_CONTRACT:D407_LOCAL_ADVANTAGE_GATE",
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "D407_SERVER_EXPANSION"
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "D407_SERVER_MINIMUM_FALLBACK",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PARENT_CONTRACT:D407_MINIMUM_RESOURCE_IMPOSSIBLE_GATE",
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "D407_SERVER_MINIMUM_FALLBACK"
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "EXACT_FIELD_STREAMED_H_GRADIENT_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:STREAM_MATCHED_DRIVER",
+          "STALE_VERIFIED_RECEIPT:EXACT_FIELD_STREAMED_H_GRADIENT_V041"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Reduce actualHautogradpeak by exact fieldseparability without shrinkinginformation or violating OSreserve."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "PRICE_CURRENT_STREAMED_H_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:STREAMED_PRICE_DRIVER",
+          "STALE_VERIFIED_RECEIPT:PRICE_CURRENT_STREAMED_H_V041"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Ensure next actual resourceprice invokes streamedH ratherthan legacyallfieldHgradient."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "SAMPLER_MEMORY_FIX_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:SAMPLER_RUNTIME_SOURCE",
+          "STALE_PIN:SAMPLER_FIXED_HELPER",
+          "STALE_VERIFIED_RECEIPT:SAMPLER_MEMORY_FIX_V041"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Frequent real head checks allocate ctypes classes/pointer types each call and grow sampler memory; remove this demonstrated overhead without weakening resource policy."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "TEACHER_CONDITIONAL_H_OPTIMIZER_CONTRACT_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:CURRENT_CONDITIONAL_H_SOURCE"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "How to obtain actual adequate H learning within bounded current Count GEM instead of ending20steps with residual55 and repeated costly NLL trials?"
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "TEACHER_H_SOLVER_IMPLEMENTATION_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:COUNT_H_SOLVER_SOURCE",
+          "STALE_PIN:EXTRA.d406_teacher_H_solver_v041.py",
+          "STALE_VERIFIED_RECEIPT:TEACHER_H_SOLVER_IMPLEMENTATION_V041"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Implement the concrete actual-feedback repair with bounded accuracy and exact source/consumer semantics: TEACHER_H_SOLVER_IMPLEMENTATION_V041"
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "TRUST_GEOMETRY_SEPARATION",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:COUNT_KL_OPERATOR",
+          "STALE_PIN:CONTEXT_KL_OPERATOR",
+          "STALE_UPSTREAM_PIN:CONTEXT_SHARED_CONSUMER",
+          "STALE_PARENT_SOURCE:CONTEXT_SHARED_CONSUMER"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Equal numeric trust deltas must not be treated as equal restrictions for joint versus composite teacher KL."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "WHOLE_OBSERVATION_RECONSTRUCTION_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:FROZEN_COUNT_WHOLE_OBSERVATION"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Which complete observation/learning operation improves native means under tissue/capture variation while confronting fixed-scale assumptions and strong generics?"
+      },
+      {
+        "kind": "PLANNED_ACTION",
+        "node_id": "D407_FINITE_LEARNING_RECONSTRUCTION",
+        "node_version": "ba38cdd84d89cbe71454c2ed065e18ebf0fb12ae013922d13d46f4d745a3cf05",
+        "semantic_key": "711c76d81a49366bf58f402dca350cda3045708f3c03770acdc0c67f0d1f57bd",
+        "unresolved_joint": "Repair actual finite teacher learning before rerunning the same localROI usefulness question; no budget/seed/panel/scale sweep",
+        "action": "DERIVE",
+        "route": "OPTIMIZATION_FAILURE",
+        "owner": {
+          "effort": "low",
+          "id": "01a1917d-0459-71d1-9e6c-2128341ea36b",
+          "model": "gpt-6-astra",
+          "role": "scientific_thinking",
+          "write_scope": [
+            "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016"
+          ]
+        },
+        "budget": {
+          "bytes": 268435456,
+          "fit_calls": 0,
+          "seconds": 3600
+        },
+        "required_inputs": [
+          {
+            "artifact_id": "ACTUAL_LOCAL_MINIMUM_ACCEPTED_STATE_DIAGNOSTIC",
+            "bytes": 8859,
+            "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_minimum_teacher_accepted_diagnostic_v042.json",
+            "scope": "FINITE_TEACHER_LEARNING",
+            "sha256": "3558a3cf84de429907e7fd6613c38ea523cfb19df50cb0e4a026d88eacd7a3ce"
+          }
+        ],
+        "output_contract": {
+          "kind": "DERIVATION",
+          "scope": "SUBSTANTIVE_FINITE_TEACHER_LEARNING_REPAIR"
+        },
+        "dispatch_allowed": false,
+        "source_pins": [
+          {
+            "artifact_id": "CURRENT_H_SOLVER",
+            "bytes": 16672,
+            "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_teacher_H_solver_v041.py",
+            "scope": "FINITE_TEACHER_LEARNING",
+            "sha256": "ab290b5d240094f59b8aba2e12985b916cd5303bbba87f8d8d3cf7d1db855c5d"
+          },
+          {
+            "artifact_id": "CURRENT_COUNT_MODEL",
+            "bytes": 62992,
+            "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_countfield_whole_v040.py",
+            "scope": "FINITE_TEACHER_LEARNING",
+            "sha256": "864b25f6933cf6f85a4ba4b6bef2fdfe0f9ecbcd5b98e0e16e461a7eae5728c2"
+          }
+        ],
+        "admissible_execution_source_sha": [
+          "864b25f6933cf6f85a4ba4b6bef2fdfe0f9ecbcd5b98e0e16e461a7eae5728c2",
+          "ab290b5d240094f59b8aba2e12985b916cd5303bbba87f8d8d3cf7d1db855c5d",
+          "52dc97f75d3f0f57258e4c80f275d034887d2f25bf7a1d0ab16c859f90244a62"
+        ],
+        "instruction": "Root reserves begin, ACTUALLY dispatches using existing tools, then finishes with pinned receipt"
+      },
+      {
+        "kind": "CHANGE_LOAD_BEARING_PREMISE",
+        "node_id": "V042_INCREMENT_SENTINEL_PREPARATION",
+        "route": "CONSTRUCTION",
+        "unresolved_joint": "Replace standalone allF3 fitting qualification priority with smallest direct development increment discriminator and exact unclosed source joints.",
+        "dispatch_allowed": false,
+        "reason": {
+          "status": "MAINTENANCE",
+          "attempt_id": "2b78250e3c222f70cd4ac9c1a7c38e34a9fbbb61b502f34befe74b42be5fb273",
+          "reason": "Static source audit exposed7 missing joints; full-panel sentinel recommendation is superseded by later D407 small-local-first instruction. No runtime/benefit proof."
+        }
+      }
+    ],
+    "held": [
+      {
+        "node_id": "ACTUAL_FIXED_H_HEAD_AFTER_SAMPLER_FIX_V041_01",
+        "reason": [
+          "STALE_PIN:FIXED_HEAD_C",
+          "STALE_PIN:FIXED_HEAD_CONTROL",
+          "STALE_PIN:FIXED_HEAD_Q",
+          "STALE_UPSTREAM_PIN:SAMPLER_MEMORY_FIX_V041",
+          "STALE_PARENT_SOURCE:SAMPLER_MEMORY_FIX_V041",
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "unresolved_joint": "Does the formerly interrupted full native head now finish with valid all-gene accuracy and stable actual memory after sampler repair?"
+      },
+      {
+        "node_id": "COLLECTIVE_ACTUAL_F3_FITTING_ONLY_V041_02",
+        "reason": [
+          "STALE_PIN:COLLECTIVE_REAL_FIT_SOURCE",
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "unresolved_joint": "Does improved finite-learning operation now obtain actual adequate bounded fullF3 candidate/generic/ridge fitting after preserved resource/incompleteH failures?"
+      },
+      {
+        "node_id": "COLLECTIVE_CPU_RESOURCE02_V041",
+        "reason": [
+          "STALE_PIN:COLLECTIVE_CPU_CURRENT_SOURCE",
+          "STALE_PIN:REVIEWED_RESOURCE_WRAPPER"
+        ],
+        "unresolved_joint": "Obtain current-source resource seal after changed solver dependencies before any new actual fitting."
+      },
+      {
+        "node_id": "COLLECTIVE_CURRENT_SOLVER_INTEGRATION_V041",
+        "reason": [
+          "STALE_PIN:FINAL.d406_count_context_qualification_v041.py",
+          "STALE_PIN:FINAL.d406_teacher_H_solver_v041.py",
+          "STALE_PIN:FINAL.d406_fit_control_v041.py",
+          "STALE_VERIFIED_RECEIPT:COLLECTIVE_CURRENT_SOLVER_INTEGRATION_V041"
+        ],
+        "unresolved_joint": "New teacher and adaptive head were checked separately; actualC/G consumers must share complete numerical contracts at one finalsource before realfitting."
+      },
+      {
+        "node_id": "COLLECTIVE_H_ONLY_PREP03_V041",
+        "reason": [
+          "STALE_PIN:COLLECTIVE_H_PREP_DRIVER"
+        ],
+        "unresolved_joint": "Produce exact H-only input at collectively sealed current solver version without silently bypassing old execution-source bindings."
+      },
+      {
+        "node_id": "CONTEXT_BOUNDED_FINITE_CONTROL_V041",
+        "reason": [
+          "STALE_PIN:COUNT_CURRENT_CONTROL",
+          "STALE_PIN:SHARED_CONTROL",
+          "STALE_PIN:CONTEXT_SOURCE_V041",
+          "STALE_UPSTREAM_PIN:COUNT_BOUNDED_FINITE_CONTROL_V041",
+          "STALE_VERIFIED_RECEIPT:CONTEXT_BOUNDED_FINITE_CONTROL_V041",
+          "STALE_PARENT_SOURCE:COUNT_BOUNDED_FINITE_CONTROL_V041"
+        ],
+        "unresolved_joint": "Strong distinct GNN must have the same bounded accepted-state fitting and head accuracy opportunity; in-place trials need exceptional rollback and truthful local/trust/stall diagnostics."
+      },
+      {
+        "node_id": "CONTEXT_SHARED_CONSUMER",
+        "reason": [
+          "STALE_PIN:COUNT_SOURCE",
+          "STALE_PIN:CONTEXT_SOURCE",
+          "STALE_UPSTREAM_PIN:COUNT_SHARED_PRODUCER",
+          "STALE_VERIFIED_RECEIPT:CONTEXT_SHARED_CONSUMER",
+          "STALE_PARENT_SOURCE:COUNT_SHARED_PRODUCER"
+        ],
+        "unresolved_joint": "GNN still owns old duplicate teacher schema; C and G must consume the EXACT authoritative frozen teacher without refit or query leakage."
+      },
+      {
+        "node_id": "COUNT_BOUNDED_FINITE_CONTROL_V041",
+        "reason": [
+          "STALE_PIN:COUNT_BEFORE_V041",
+          "STALE_PIN:COUNT_CONTROL_HELPER",
+          "STALE_VERIFIED_RECEIPT:COUNT_BOUNDED_FINITE_CONTROL_V041"
+        ],
+        "unresolved_joint": "Current Count fits cannot safely preserve accepted progress or distinguish fixed-q/head optimization incompleteness from merely exhausting steps."
+      },
+      {
+        "node_id": "COUNT_SHARED_PRODUCER",
+        "reason": [
+          "STALE_PIN:COUNT_SOURCE"
+        ],
+        "unresolved_joint": "Current scientific consumer: COUNT_SHARED_PRODUCER"
+      },
+      {
+        "node_id": "CURRENT_COUNT_CONTEXT_QUALIFICATION_DRIVER_V041",
+        "reason": [
+          "STALE_PIN:CURRENT_COUNT",
+          "STALE_PIN:CURRENT_CONTEXT",
+          "STALE_PIN:CURRENT_CONTROL",
+          "STALE_PIN:CURRENT_QUALIFICATION_RUNNER",
+          "STALE_UPSTREAM_PIN:CONTEXT_BOUNDED_FINITE_CONTROL_V041",
+          "STALE_VERIFIED_RECEIPT:CURRENT_COUNT_CONTEXT_QUALIFICATION_DRIVER_V041",
+          "STALE_PARENT_SOURCE:CONTEXT_BOUNDED_FINITE_CONTROL_V041"
+        ],
+        "unresolved_joint": "Old staged runner does not execute current Count/GNN; need actual current-source bounded fitting-only consumer and explicit resource/input admission."
+      },
+      {
+        "node_id": "CURRENT_CPU64_RESOURCE_PRIMITIVES_V041_01",
+        "reason": [
+          "STALE_PIN:CURRENT_CPU_RUNNER",
+          "STALE_PIN:RESOURCE_WRAPPER",
+          "STALE_UPSTREAM_PIN:CURRENT_FULL2314_H_ONLY_PREP_V041_02",
+          "STALE_PARENT_SOURCE:CURRENT_FULL2314_H_ONLY_PREP_V041_02"
+        ],
+        "unresolved_joint": "Old staged resource result does not price current Count/GNN CPU64 complete-field primitives; obtain actual source/input matched memory/time before any real fitting."
+      },
+      {
+        "node_id": "CURRENT_DRIVER_RESOURCE_DIAGNOSTIC_REPAIR_V041",
+        "reason": [
+          "STALE_PIN:CURRENT_RUNNER_RESOURCE_REPAIR",
+          "STALE_VERIFIED_RECEIPT:CURRENT_DRIVER_RESOURCE_DIAGNOSTIC_REPAIR_V041"
+        ],
+        "unresolved_joint": "Actual Hprep exceeded a2GiB private ceiling before a stage receipt; diagnose and remove avoidable monitor/runtime overhead while keeping all scientific inputs and strict OS reserve."
+      },
+      {
+        "node_id": "CURRENT_F3_ACTUAL_FITTING_QUALIFICATION_V041_01",
+        "reason": [
+          "STALE_PIN:CURRENT_F3_REAL_FIT_SOURCE",
+          "STALE_UPSTREAM_PIN:CURRENT_CPU64_RESOURCE_PRIMITIVES_V041_01",
+          "STALE_PARENT_SOURCE:CURRENT_CPU64_RESOURCE_PRIMITIVES_V041_01",
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "unresolved_joint": "Do actual current complete Count/GNN/ridge bodies have executable resource and finite fitting opportunity on full F3 native inputs, sufficient to design a fair grouped real contrast?"
+      },
+      {
+        "node_id": "CURRENT_FINITE_FITTING_ADEQUACY",
+        "reason": [
+          "STALE_PIN:COUNT_CURRENT_SOURCE",
+          "STALE_PIN:CONTEXT_CURRENT_SOURCE",
+          "STALE_PIN:FAIR_REAL_COMPARISON_DRAFT",
+          "STALE_UPSTREAM_PIN:TRUST_GEOMETRY_SEPARATION",
+          "STALE_PARENT_SOURCE:TRUST_GEOMETRY_SEPARATION"
+        ],
+        "unresolved_joint": "Current complete bodies have no actual full-panel fitting adequacy or qualified strongest-reference result; define executable sufficient finite opportunity without mistaking tests/iterations for scientific benefit."
+      },
+      {
+        "node_id": "CURRENT_FULL2314_H_ONLY_PREP_V041_01",
+        "reason": [
+          "STALE_PIN:CURRENT_RUNNER_PREP",
+          "STALE_UPSTREAM_PIN:CURRENT_COUNT_CONTEXT_QUALIFICATION_DRIVER_V041",
+          "STALE_PARENT_SOURCE:CURRENT_COUNT_CONTEXT_QUALIFICATION_DRIVER_V041"
+        ],
+        "unresolved_joint": "Current separate CPU64 bodies need actual complete F3 original2314 descriptors and measured H-only preparation resources, not old staged-body evidence."
+      },
+      {
+        "node_id": "CURRENT_FULL2314_H_ONLY_PREP_V041_02",
+        "reason": [
+          "STALE_PIN:CURRENT_RUNNER_H_PREP02",
+          "STALE_UPSTREAM_PIN:CURRENT_DRIVER_RESOURCE_DIAGNOSTIC_REPAIR_V041",
+          "STALE_PARENT_SOURCE:CURRENT_DRIVER_RESOURCE_DIAGNOSTIC_REPAIR_V041"
+        ],
+        "unresolved_joint": "Can current complete F3 original H preparation finish under observed-runtime-informed private3GiB and unchanged OS2GiB reserve with precise stage evidence?"
+      },
+      {
+        "node_id": "D407_LOCAL_ADVANTAGE_GATE",
+        "reason": [
+          "UNRESOLVED_PARENT:D407_LOCAL_MINIMUM_REAL_INCREMENT"
+        ],
+        "unresolved_joint": "D407_LOCAL_ADVANTAGE_GATE"
+      },
+      {
+        "node_id": "D407_LOCAL_MINIMUM_REAL_INCREMENT",
+        "reason": [
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "unresolved_joint": "Actual LOCAL train2/query1 completeROI36/hash256 same5-arm incremental raw-count MSE; not full input or confirmation"
+      },
+      {
+        "node_id": "D407_MINIMUM_RESOURCE_IMPOSSIBLE_GATE",
+        "reason": [
+          "UNRESOLVED_PARENT:D407_LOCAL_MINIMUM_REAL_INCREMENT"
+        ],
+        "unresolved_joint": "D407_MINIMUM_RESOURCE_IMPOSSIBLE_GATE"
+      },
+      {
+        "node_id": "D407_SERVER_EXPANSION",
+        "reason": [
+          "STALE_PARENT_CONTRACT:D407_LOCAL_ADVANTAGE_GATE",
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "unresolved_joint": "D407_SERVER_EXPANSION"
+      },
+      {
+        "node_id": "D407_SERVER_MINIMUM_FALLBACK",
+        "reason": [
+          "STALE_PARENT_CONTRACT:D407_MINIMUM_RESOURCE_IMPOSSIBLE_GATE",
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "unresolved_joint": "D407_SERVER_MINIMUM_FALLBACK"
+      },
+      {
+        "node_id": "EXACT_FIELD_STREAMED_H_GRADIENT_V041",
+        "reason": [
+          "STALE_PIN:STREAM_MATCHED_DRIVER",
+          "STALE_VERIFIED_RECEIPT:EXACT_FIELD_STREAMED_H_GRADIENT_V041"
+        ],
+        "unresolved_joint": "Reduce actualHautogradpeak by exact fieldseparability without shrinkinginformation or violating OSreserve."
+      },
+      {
+        "node_id": "PRICE_CURRENT_STREAMED_H_V041",
+        "reason": [
+          "STALE_PIN:STREAMED_PRICE_DRIVER",
+          "STALE_VERIFIED_RECEIPT:PRICE_CURRENT_STREAMED_H_V041"
+        ],
+        "unresolved_joint": "Ensure next actual resourceprice invokes streamedH ratherthan legacyallfieldHgradient."
+      },
+      {
+        "node_id": "SAMPLER_MEMORY_FIX_V041",
+        "reason": [
+          "STALE_PIN:SAMPLER_RUNTIME_SOURCE",
+          "STALE_PIN:SAMPLER_FIXED_HELPER",
+          "STALE_VERIFIED_RECEIPT:SAMPLER_MEMORY_FIX_V041"
+        ],
+        "unresolved_joint": "Frequent real head checks allocate ctypes classes/pointer types each call and grow sampler memory; remove this demonstrated overhead without weakening resource policy."
+      },
+      {
+        "node_id": "TEACHER_CONDITIONAL_H_OPTIMIZER_CONTRACT_V041",
+        "reason": [
+          "STALE_PIN:CURRENT_CONDITIONAL_H_SOURCE"
+        ],
+        "unresolved_joint": "How to obtain actual adequate H learning within bounded current Count GEM instead of ending20steps with residual55 and repeated costly NLL trials?"
+      },
+      {
+        "node_id": "TEACHER_H_SOLVER_IMPLEMENTATION_V041",
+        "reason": [
+          "STALE_PIN:COUNT_H_SOLVER_SOURCE",
+          "STALE_PIN:EXTRA.d406_teacher_H_solver_v041.py",
+          "STALE_VERIFIED_RECEIPT:TEACHER_H_SOLVER_IMPLEMENTATION_V041"
+        ],
+        "unresolved_joint": "Implement the concrete actual-feedback repair with bounded accuracy and exact source/consumer semantics: TEACHER_H_SOLVER_IMPLEMENTATION_V041"
+      },
+      {
+        "node_id": "TRUST_GEOMETRY_SEPARATION",
+        "reason": [
+          "STALE_PIN:COUNT_KL_OPERATOR",
+          "STALE_PIN:CONTEXT_KL_OPERATOR",
+          "STALE_UPSTREAM_PIN:CONTEXT_SHARED_CONSUMER",
+          "STALE_PARENT_SOURCE:CONTEXT_SHARED_CONSUMER"
+        ],
+        "unresolved_joint": "Equal numeric trust deltas must not be treated as equal restrictions for joint versus composite teacher KL."
+      },
+      {
+        "node_id": "V042_INCREMENT_SENTINEL_PREPARATION",
+        "reason": {
+          "status": "MAINTENANCE",
+          "attempt_id": "2b78250e3c222f70cd4ac9c1a7c38e34a9fbbb61b502f34befe74b42be5fb273",
+          "reason": "Static source audit exposed7 missing joints; full-panel sentinel recommendation is superseded by later D407 small-local-first instruction. No runtime/benefit proof."
+        },
+        "unresolved_joint": "Replace standalone allF3 fitting qualification priority with smallest direct development increment discriminator and exact unclosed source joints."
+      },
+      {
+        "node_id": "WHOLE_OBSERVATION_RECONSTRUCTION_V041",
+        "reason": [
+          "STALE_PIN:FROZEN_COUNT_WHOLE_OBSERVATION"
+        ],
+        "unresolved_joint": "Which complete observation/learning operation improves native means under tissue/capture variation while confronting fixed-scale assumptions and strong generics?"
+      }
+    ],
+    "goals": {
+      "useful_operation": "ACTIVE_UNPROVEN",
+      "real_gain_ge_20percent": "ACTIVE_UNPROVEN"
+    },
+    "external_dispatch_performed": false
+  },
+  "server_expansion_blockers": [
+    "STALE_PARENT_CONTRACT:D407_LOCAL_ADVANTAGE_GATE",
+    "REAL_FIT_NOT_AUTHORIZED"
+  ],
+  "server_fallback_blockers": [
+    "STALE_PARENT_CONTRACT:D407_MINIMUM_RESOURCE_IMPOSSIBLE_GATE",
+    "REAL_FIT_NOT_AUTHORIZED"
+  ],
+  "oldfullF3_failure_or18tests_eligible": false,
+  "local_optimization_failure_is_resource_failure": false,
+  "original_user_requirement": "protocols/d407_local_increment_requirement_v042.json",
+  "server_expansion_even_with_hypothetical_execution_permission": [
+    "STALE_PARENT_CONTRACT:D407_LOCAL_ADVANTAGE_GATE"
+  ],
+  "server_fallback_even_with_hypothetical_execution_permission": [
+    "STALE_PARENT_CONTRACT:D407_MINIMUM_RESOURCE_IMPOSSIBLE_GATE"
+  ],
+  "actual_minimum_failure": "OPTIMIZATION_INCOMPLETE",
+  "required_fallback_failure": "RESOURCE_NOT_ADMITTED",
+  "fallback_failure_type_match": false,
+  "next_open_repair": "D407_FINITE_LEARNING_RECONSTRUCTION",
+  "repair_agent": "NOT_DISPATCHED; Astra/low requested by live project policy for next scientific reconstruction",
+  "next_open_scientific_node": "D407_LOCAL_MINIMUM_AFTER_SUBSTANTIVE_REPAIR",
+  "current_ready_snapshot": {
+    "revision": 146,
+    "actions": [
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "ACTUAL_FIXED_H_HEAD_AFTER_SAMPLER_FIX_V041_01",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:FIXED_HEAD_C",
+          "STALE_PIN:FIXED_HEAD_CONTROL",
+          "STALE_PIN:FIXED_HEAD_Q",
+          "STALE_UPSTREAM_PIN:SAMPLER_MEMORY_FIX_V041",
+          "STALE_PARENT_SOURCE:SAMPLER_MEMORY_FIX_V041",
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Does the formerly interrupted full native head now finish with valid all-gene accuracy and stable actual memory after sampler repair?"
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "COLLECTIVE_ACTUAL_F3_FITTING_ONLY_V041_02",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:COLLECTIVE_REAL_FIT_SOURCE",
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Does improved finite-learning operation now obtain actual adequate bounded fullF3 candidate/generic/ridge fitting after preserved resource/incompleteH failures?"
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "COLLECTIVE_CPU_RESOURCE02_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:COLLECTIVE_CPU_CURRENT_SOURCE",
+          "STALE_PIN:REVIEWED_RESOURCE_WRAPPER"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Obtain current-source resource seal after changed solver dependencies before any new actual fitting."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "COLLECTIVE_CURRENT_SOLVER_INTEGRATION_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:FINAL.d406_count_context_qualification_v041.py",
+          "STALE_PIN:FINAL.d406_teacher_H_solver_v041.py",
+          "STALE_PIN:FINAL.d406_fit_control_v041.py",
+          "STALE_VERIFIED_RECEIPT:COLLECTIVE_CURRENT_SOLVER_INTEGRATION_V041"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "New teacher and adaptive head were checked separately; actualC/G consumers must share complete numerical contracts at one finalsource before realfitting."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "COLLECTIVE_H_ONLY_PREP03_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:COLLECTIVE_H_PREP_DRIVER"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Produce exact H-only input at collectively sealed current solver version without silently bypassing old execution-source bindings."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "CONTEXT_BOUNDED_FINITE_CONTROL_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:COUNT_CURRENT_CONTROL",
+          "STALE_PIN:SHARED_CONTROL",
+          "STALE_PIN:CONTEXT_SOURCE_V041",
+          "STALE_UPSTREAM_PIN:COUNT_BOUNDED_FINITE_CONTROL_V041",
+          "STALE_VERIFIED_RECEIPT:CONTEXT_BOUNDED_FINITE_CONTROL_V041",
+          "STALE_PARENT_SOURCE:COUNT_BOUNDED_FINITE_CONTROL_V041"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Strong distinct GNN must have the same bounded accepted-state fitting and head accuracy opportunity; in-place trials need exceptional rollback and truthful local/trust/stall diagnostics."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "CONTEXT_SHARED_CONSUMER",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:COUNT_SOURCE",
+          "STALE_PIN:CONTEXT_SOURCE",
+          "STALE_UPSTREAM_PIN:COUNT_SHARED_PRODUCER",
+          "STALE_VERIFIED_RECEIPT:CONTEXT_SHARED_CONSUMER",
+          "STALE_PARENT_SOURCE:COUNT_SHARED_PRODUCER"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "GNN still owns old duplicate teacher schema; C and G must consume the EXACT authoritative frozen teacher without refit or query leakage."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "COUNT_BOUNDED_FINITE_CONTROL_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:COUNT_BEFORE_V041",
+          "STALE_PIN:COUNT_CONTROL_HELPER",
+          "STALE_VERIFIED_RECEIPT:COUNT_BOUNDED_FINITE_CONTROL_V041"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Current Count fits cannot safely preserve accepted progress or distinguish fixed-q/head optimization incompleteness from merely exhausting steps."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "COUNT_SHARED_PRODUCER",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:COUNT_SOURCE"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Current scientific consumer: COUNT_SHARED_PRODUCER"
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "CURRENT_COUNT_CONTEXT_QUALIFICATION_DRIVER_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:CURRENT_COUNT",
+          "STALE_PIN:CURRENT_CONTEXT",
+          "STALE_PIN:CURRENT_CONTROL",
+          "STALE_PIN:CURRENT_QUALIFICATION_RUNNER",
+          "STALE_UPSTREAM_PIN:CONTEXT_BOUNDED_FINITE_CONTROL_V041",
+          "STALE_VERIFIED_RECEIPT:CURRENT_COUNT_CONTEXT_QUALIFICATION_DRIVER_V041",
+          "STALE_PARENT_SOURCE:CONTEXT_BOUNDED_FINITE_CONTROL_V041"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Old staged runner does not execute current Count/GNN; need actual current-source bounded fitting-only consumer and explicit resource/input admission."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "CURRENT_CPU64_RESOURCE_PRIMITIVES_V041_01",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:CURRENT_CPU_RUNNER",
+          "STALE_PIN:RESOURCE_WRAPPER",
+          "STALE_UPSTREAM_PIN:CURRENT_FULL2314_H_ONLY_PREP_V041_02",
+          "STALE_PARENT_SOURCE:CURRENT_FULL2314_H_ONLY_PREP_V041_02"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Old staged resource result does not price current Count/GNN CPU64 complete-field primitives; obtain actual source/input matched memory/time before any real fitting."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "CURRENT_DRIVER_RESOURCE_DIAGNOSTIC_REPAIR_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:CURRENT_RUNNER_RESOURCE_REPAIR",
+          "STALE_VERIFIED_RECEIPT:CURRENT_DRIVER_RESOURCE_DIAGNOSTIC_REPAIR_V041"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Actual Hprep exceeded a2GiB private ceiling before a stage receipt; diagnose and remove avoidable monitor/runtime overhead while keeping all scientific inputs and strict OS reserve."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "CURRENT_F3_ACTUAL_FITTING_QUALIFICATION_V041_01",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:CURRENT_F3_REAL_FIT_SOURCE",
+          "STALE_UPSTREAM_PIN:CURRENT_CPU64_RESOURCE_PRIMITIVES_V041_01",
+          "STALE_PARENT_SOURCE:CURRENT_CPU64_RESOURCE_PRIMITIVES_V041_01",
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Do actual current complete Count/GNN/ridge bodies have executable resource and finite fitting opportunity on full F3 native inputs, sufficient to design a fair grouped real contrast?"
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "CURRENT_FINITE_FITTING_ADEQUACY",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:COUNT_CURRENT_SOURCE",
+          "STALE_PIN:CONTEXT_CURRENT_SOURCE",
+          "STALE_PIN:FAIR_REAL_COMPARISON_DRAFT",
+          "STALE_UPSTREAM_PIN:TRUST_GEOMETRY_SEPARATION",
+          "STALE_PARENT_SOURCE:TRUST_GEOMETRY_SEPARATION"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Current complete bodies have no actual full-panel fitting adequacy or qualified strongest-reference result; define executable sufficient finite opportunity without mistaking tests/iterations for scientific benefit."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "CURRENT_FULL2314_H_ONLY_PREP_V041_01",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:CURRENT_RUNNER_PREP",
+          "STALE_UPSTREAM_PIN:CURRENT_COUNT_CONTEXT_QUALIFICATION_DRIVER_V041",
+          "STALE_PARENT_SOURCE:CURRENT_COUNT_CONTEXT_QUALIFICATION_DRIVER_V041"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Current separate CPU64 bodies need actual complete F3 original2314 descriptors and measured H-only preparation resources, not old staged-body evidence."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "CURRENT_FULL2314_H_ONLY_PREP_V041_02",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:CURRENT_RUNNER_H_PREP02",
+          "STALE_UPSTREAM_PIN:CURRENT_DRIVER_RESOURCE_DIAGNOSTIC_REPAIR_V041",
+          "STALE_PARENT_SOURCE:CURRENT_DRIVER_RESOURCE_DIAGNOSTIC_REPAIR_V041"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Can current complete F3 original H preparation finish under observed-runtime-informed private3GiB and unchanged OS2GiB reserve with precise stage evidence?"
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "D407_LOCAL_ADVANTAGE_GATE",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PARENT_CONTRACT:D407_LOCAL_MINIMUM_AFTER_SUBSTANTIVE_REPAIR"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "D407_LOCAL_ADVANTAGE_GATE"
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "D407_MINIMUM_RESOURCE_IMPOSSIBLE_GATE",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PARENT_CONTRACT:D407_LOCAL_MINIMUM_AFTER_SUBSTANTIVE_REPAIR"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "D407_MINIMUM_RESOURCE_IMPOSSIBLE_GATE"
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "D407_SERVER_EXPANSION",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PARENT_CONTRACT:D407_LOCAL_ADVANTAGE_GATE",
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "D407_SERVER_EXPANSION"
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "D407_SERVER_MINIMUM_FALLBACK",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PARENT_CONTRACT:D407_MINIMUM_RESOURCE_IMPOSSIBLE_GATE",
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "D407_SERVER_MINIMUM_FALLBACK"
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "EXACT_FIELD_STREAMED_H_GRADIENT_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:STREAM_MATCHED_DRIVER",
+          "STALE_VERIFIED_RECEIPT:EXACT_FIELD_STREAMED_H_GRADIENT_V041"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Reduce actualHautogradpeak by exact fieldseparability without shrinkinginformation or violating OSreserve."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "PRICE_CURRENT_STREAMED_H_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:STREAMED_PRICE_DRIVER",
+          "STALE_VERIFIED_RECEIPT:PRICE_CURRENT_STREAMED_H_V041"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Ensure next actual resourceprice invokes streamedH ratherthan legacyallfieldHgradient."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "SAMPLER_MEMORY_FIX_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:SAMPLER_RUNTIME_SOURCE",
+          "STALE_PIN:SAMPLER_FIXED_HELPER",
+          "STALE_VERIFIED_RECEIPT:SAMPLER_MEMORY_FIX_V041"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Frequent real head checks allocate ctypes classes/pointer types each call and grow sampler memory; remove this demonstrated overhead without weakening resource policy."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "TEACHER_CONDITIONAL_H_OPTIMIZER_CONTRACT_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:CURRENT_CONDITIONAL_H_SOURCE"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "How to obtain actual adequate H learning within bounded current Count GEM instead of ending20steps with residual55 and repeated costly NLL trials?"
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "TEACHER_H_SOLVER_IMPLEMENTATION_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:COUNT_H_SOLVER_SOURCE",
+          "STALE_PIN:EXTRA.d406_teacher_H_solver_v041.py",
+          "STALE_VERIFIED_RECEIPT:TEACHER_H_SOLVER_IMPLEMENTATION_V041"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Implement the concrete actual-feedback repair with bounded accuracy and exact source/consumer semantics: TEACHER_H_SOLVER_IMPLEMENTATION_V041"
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "TRUST_GEOMETRY_SEPARATION",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:COUNT_KL_OPERATOR",
+          "STALE_PIN:CONTEXT_KL_OPERATOR",
+          "STALE_UPSTREAM_PIN:CONTEXT_SHARED_CONSUMER",
+          "STALE_PARENT_SOURCE:CONTEXT_SHARED_CONSUMER"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Equal numeric trust deltas must not be treated as equal restrictions for joint versus composite teacher KL."
+      },
+      {
+        "kind": "REBIND_STALE_PREREQUISITE",
+        "node_id": "WHOLE_OBSERVATION_RECONSTRUCTION_V041",
+        "route": "STALE_PARENT",
+        "blockers": [
+          "STALE_PIN:FROZEN_COUNT_WHOLE_OBSERVATION"
+        ],
+        "dispatch_allowed": false,
+        "unresolved_joint": "Which complete observation/learning operation improves native means under tissue/capture variation while confronting fixed-scale assumptions and strong generics?"
+      },
+      {
+        "kind": "PLANNED_ACTION",
+        "node_id": "D407_FINITE_LEARNING_RECONSTRUCTION",
+        "node_version": "ba38cdd84d89cbe71454c2ed065e18ebf0fb12ae013922d13d46f4d745a3cf05",
+        "semantic_key": "711c76d81a49366bf58f402dca350cda3045708f3c03770acdc0c67f0d1f57bd",
+        "unresolved_joint": "Repair actual finite teacher learning before rerunning the same localROI usefulness question; no budget/seed/panel/scale sweep",
+        "action": "DERIVE",
+        "route": "OPTIMIZATION_FAILURE",
+        "owner": {
+          "effort": "low",
+          "id": "01a1917d-0459-71d1-9e6c-2128341ea36b",
+          "model": "gpt-6-astra",
+          "role": "scientific_thinking",
+          "write_scope": [
+            "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016"
+          ]
+        },
+        "budget": {
+          "bytes": 268435456,
+          "fit_calls": 0,
+          "seconds": 3600
+        },
+        "required_inputs": [
+          {
+            "artifact_id": "ACTUAL_LOCAL_MINIMUM_ACCEPTED_STATE_DIAGNOSTIC",
+            "bytes": 8859,
+            "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_minimum_teacher_accepted_diagnostic_v042.json",
+            "scope": "FINITE_TEACHER_LEARNING",
+            "sha256": "3558a3cf84de429907e7fd6613c38ea523cfb19df50cb0e4a026d88eacd7a3ce"
+          }
+        ],
+        "output_contract": {
+          "kind": "DERIVATION",
+          "scope": "SUBSTANTIVE_FINITE_TEACHER_LEARNING_REPAIR"
+        },
+        "dispatch_allowed": false,
+        "source_pins": [
+          {
+            "artifact_id": "CURRENT_H_SOLVER",
+            "bytes": 16672,
+            "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_teacher_H_solver_v041.py",
+            "scope": "FINITE_TEACHER_LEARNING",
+            "sha256": "ab290b5d240094f59b8aba2e12985b916cd5303bbba87f8d8d3cf7d1db855c5d"
+          },
+          {
+            "artifact_id": "CURRENT_COUNT_MODEL",
+            "bytes": 62992,
+            "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_countfield_whole_v040.py",
+            "scope": "FINITE_TEACHER_LEARNING",
+            "sha256": "864b25f6933cf6f85a4ba4b6bef2fdfe0f9ecbcd5b98e0e16e461a7eae5728c2"
+          }
+        ],
+        "admissible_execution_source_sha": [
+          "864b25f6933cf6f85a4ba4b6bef2fdfe0f9ecbcd5b98e0e16e461a7eae5728c2",
+          "ab290b5d240094f59b8aba2e12985b916cd5303bbba87f8d8d3cf7d1db855c5d",
+          "52dc97f75d3f0f57258e4c80f275d034887d2f25bf7a1d0ab16c859f90244a62"
+        ],
+        "instruction": "Root reserves begin, ACTUALLY dispatches using existing tools, then finishes with pinned receipt"
+      },
+      {
+        "kind": "CHANGE_LOAD_BEARING_PREMISE",
+        "node_id": "V042_INCREMENT_SENTINEL_PREPARATION",
+        "route": "CONSTRUCTION",
+        "unresolved_joint": "Replace standalone allF3 fitting qualification priority with smallest direct development increment discriminator and exact unclosed source joints.",
+        "dispatch_allowed": false,
+        "reason": {
+          "status": "MAINTENANCE",
+          "attempt_id": "2b78250e3c222f70cd4ac9c1a7c38e34a9fbbb61b502f34befe74b42be5fb273",
+          "reason": "Static source audit exposed7 missing joints; full-panel sentinel recommendation is superseded by later D407 small-local-first instruction. No runtime/benefit proof."
+        }
+      }
+    ],
+    "held": [
+      {
+        "node_id": "ACTUAL_FIXED_H_HEAD_AFTER_SAMPLER_FIX_V041_01",
+        "reason": [
+          "STALE_PIN:FIXED_HEAD_C",
+          "STALE_PIN:FIXED_HEAD_CONTROL",
+          "STALE_PIN:FIXED_HEAD_Q",
+          "STALE_UPSTREAM_PIN:SAMPLER_MEMORY_FIX_V041",
+          "STALE_PARENT_SOURCE:SAMPLER_MEMORY_FIX_V041",
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "unresolved_joint": "Does the formerly interrupted full native head now finish with valid all-gene accuracy and stable actual memory after sampler repair?"
+      },
+      {
+        "node_id": "COLLECTIVE_ACTUAL_F3_FITTING_ONLY_V041_02",
+        "reason": [
+          "STALE_PIN:COLLECTIVE_REAL_FIT_SOURCE",
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "unresolved_joint": "Does improved finite-learning operation now obtain actual adequate bounded fullF3 candidate/generic/ridge fitting after preserved resource/incompleteH failures?"
+      },
+      {
+        "node_id": "COLLECTIVE_CPU_RESOURCE02_V041",
+        "reason": [
+          "STALE_PIN:COLLECTIVE_CPU_CURRENT_SOURCE",
+          "STALE_PIN:REVIEWED_RESOURCE_WRAPPER"
+        ],
+        "unresolved_joint": "Obtain current-source resource seal after changed solver dependencies before any new actual fitting."
+      },
+      {
+        "node_id": "COLLECTIVE_CURRENT_SOLVER_INTEGRATION_V041",
+        "reason": [
+          "STALE_PIN:FINAL.d406_count_context_qualification_v041.py",
+          "STALE_PIN:FINAL.d406_teacher_H_solver_v041.py",
+          "STALE_PIN:FINAL.d406_fit_control_v041.py",
+          "STALE_VERIFIED_RECEIPT:COLLECTIVE_CURRENT_SOLVER_INTEGRATION_V041"
+        ],
+        "unresolved_joint": "New teacher and adaptive head were checked separately; actualC/G consumers must share complete numerical contracts at one finalsource before realfitting."
+      },
+      {
+        "node_id": "COLLECTIVE_H_ONLY_PREP03_V041",
+        "reason": [
+          "STALE_PIN:COLLECTIVE_H_PREP_DRIVER"
+        ],
+        "unresolved_joint": "Produce exact H-only input at collectively sealed current solver version without silently bypassing old execution-source bindings."
+      },
+      {
+        "node_id": "CONTEXT_BOUNDED_FINITE_CONTROL_V041",
+        "reason": [
+          "STALE_PIN:COUNT_CURRENT_CONTROL",
+          "STALE_PIN:SHARED_CONTROL",
+          "STALE_PIN:CONTEXT_SOURCE_V041",
+          "STALE_UPSTREAM_PIN:COUNT_BOUNDED_FINITE_CONTROL_V041",
+          "STALE_VERIFIED_RECEIPT:CONTEXT_BOUNDED_FINITE_CONTROL_V041",
+          "STALE_PARENT_SOURCE:COUNT_BOUNDED_FINITE_CONTROL_V041"
+        ],
+        "unresolved_joint": "Strong distinct GNN must have the same bounded accepted-state fitting and head accuracy opportunity; in-place trials need exceptional rollback and truthful local/trust/stall diagnostics."
+      },
+      {
+        "node_id": "CONTEXT_SHARED_CONSUMER",
+        "reason": [
+          "STALE_PIN:COUNT_SOURCE",
+          "STALE_PIN:CONTEXT_SOURCE",
+          "STALE_UPSTREAM_PIN:COUNT_SHARED_PRODUCER",
+          "STALE_VERIFIED_RECEIPT:CONTEXT_SHARED_CONSUMER",
+          "STALE_PARENT_SOURCE:COUNT_SHARED_PRODUCER"
+        ],
+        "unresolved_joint": "GNN still owns old duplicate teacher schema; C and G must consume the EXACT authoritative frozen teacher without refit or query leakage."
+      },
+      {
+        "node_id": "COUNT_BOUNDED_FINITE_CONTROL_V041",
+        "reason": [
+          "STALE_PIN:COUNT_BEFORE_V041",
+          "STALE_PIN:COUNT_CONTROL_HELPER",
+          "STALE_VERIFIED_RECEIPT:COUNT_BOUNDED_FINITE_CONTROL_V041"
+        ],
+        "unresolved_joint": "Current Count fits cannot safely preserve accepted progress or distinguish fixed-q/head optimization incompleteness from merely exhausting steps."
+      },
+      {
+        "node_id": "COUNT_SHARED_PRODUCER",
+        "reason": [
+          "STALE_PIN:COUNT_SOURCE"
+        ],
+        "unresolved_joint": "Current scientific consumer: COUNT_SHARED_PRODUCER"
+      },
+      {
+        "node_id": "CURRENT_COUNT_CONTEXT_QUALIFICATION_DRIVER_V041",
+        "reason": [
+          "STALE_PIN:CURRENT_COUNT",
+          "STALE_PIN:CURRENT_CONTEXT",
+          "STALE_PIN:CURRENT_CONTROL",
+          "STALE_PIN:CURRENT_QUALIFICATION_RUNNER",
+          "STALE_UPSTREAM_PIN:CONTEXT_BOUNDED_FINITE_CONTROL_V041",
+          "STALE_VERIFIED_RECEIPT:CURRENT_COUNT_CONTEXT_QUALIFICATION_DRIVER_V041",
+          "STALE_PARENT_SOURCE:CONTEXT_BOUNDED_FINITE_CONTROL_V041"
+        ],
+        "unresolved_joint": "Old staged runner does not execute current Count/GNN; need actual current-source bounded fitting-only consumer and explicit resource/input admission."
+      },
+      {
+        "node_id": "CURRENT_CPU64_RESOURCE_PRIMITIVES_V041_01",
+        "reason": [
+          "STALE_PIN:CURRENT_CPU_RUNNER",
+          "STALE_PIN:RESOURCE_WRAPPER",
+          "STALE_UPSTREAM_PIN:CURRENT_FULL2314_H_ONLY_PREP_V041_02",
+          "STALE_PARENT_SOURCE:CURRENT_FULL2314_H_ONLY_PREP_V041_02"
+        ],
+        "unresolved_joint": "Old staged resource result does not price current Count/GNN CPU64 complete-field primitives; obtain actual source/input matched memory/time before any real fitting."
+      },
+      {
+        "node_id": "CURRENT_DRIVER_RESOURCE_DIAGNOSTIC_REPAIR_V041",
+        "reason": [
+          "STALE_PIN:CURRENT_RUNNER_RESOURCE_REPAIR",
+          "STALE_VERIFIED_RECEIPT:CURRENT_DRIVER_RESOURCE_DIAGNOSTIC_REPAIR_V041"
+        ],
+        "unresolved_joint": "Actual Hprep exceeded a2GiB private ceiling before a stage receipt; diagnose and remove avoidable monitor/runtime overhead while keeping all scientific inputs and strict OS reserve."
+      },
+      {
+        "node_id": "CURRENT_F3_ACTUAL_FITTING_QUALIFICATION_V041_01",
+        "reason": [
+          "STALE_PIN:CURRENT_F3_REAL_FIT_SOURCE",
+          "STALE_UPSTREAM_PIN:CURRENT_CPU64_RESOURCE_PRIMITIVES_V041_01",
+          "STALE_PARENT_SOURCE:CURRENT_CPU64_RESOURCE_PRIMITIVES_V041_01",
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "unresolved_joint": "Do actual current complete Count/GNN/ridge bodies have executable resource and finite fitting opportunity on full F3 native inputs, sufficient to design a fair grouped real contrast?"
+      },
+      {
+        "node_id": "CURRENT_FINITE_FITTING_ADEQUACY",
+        "reason": [
+          "STALE_PIN:COUNT_CURRENT_SOURCE",
+          "STALE_PIN:CONTEXT_CURRENT_SOURCE",
+          "STALE_PIN:FAIR_REAL_COMPARISON_DRAFT",
+          "STALE_UPSTREAM_PIN:TRUST_GEOMETRY_SEPARATION",
+          "STALE_PARENT_SOURCE:TRUST_GEOMETRY_SEPARATION"
+        ],
+        "unresolved_joint": "Current complete bodies have no actual full-panel fitting adequacy or qualified strongest-reference result; define executable sufficient finite opportunity without mistaking tests/iterations for scientific benefit."
+      },
+      {
+        "node_id": "CURRENT_FULL2314_H_ONLY_PREP_V041_01",
+        "reason": [
+          "STALE_PIN:CURRENT_RUNNER_PREP",
+          "STALE_UPSTREAM_PIN:CURRENT_COUNT_CONTEXT_QUALIFICATION_DRIVER_V041",
+          "STALE_PARENT_SOURCE:CURRENT_COUNT_CONTEXT_QUALIFICATION_DRIVER_V041"
+        ],
+        "unresolved_joint": "Current separate CPU64 bodies need actual complete F3 original2314 descriptors and measured H-only preparation resources, not old staged-body evidence."
+      },
+      {
+        "node_id": "CURRENT_FULL2314_H_ONLY_PREP_V041_02",
+        "reason": [
+          "STALE_PIN:CURRENT_RUNNER_H_PREP02",
+          "STALE_UPSTREAM_PIN:CURRENT_DRIVER_RESOURCE_DIAGNOSTIC_REPAIR_V041",
+          "STALE_PARENT_SOURCE:CURRENT_DRIVER_RESOURCE_DIAGNOSTIC_REPAIR_V041"
+        ],
+        "unresolved_joint": "Can current complete F3 original H preparation finish under observed-runtime-informed private3GiB and unchanged OS2GiB reserve with precise stage evidence?"
+      },
+      {
+        "node_id": "D407_LOCAL_ADVANTAGE_GATE",
+        "reason": [
+          "STALE_PARENT_CONTRACT:D407_LOCAL_MINIMUM_AFTER_SUBSTANTIVE_REPAIR"
+        ],
+        "unresolved_joint": "D407_LOCAL_ADVANTAGE_GATE"
+      },
+      {
+        "node_id": "D407_LOCAL_MINIMUM_AFTER_SUBSTANTIVE_REPAIR",
+        "reason": [
+          "UNRESOLVED_PARENT:D407_FINITE_LEARNING_RECONSTRUCTION",
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "unresolved_joint": "Still-unproven LOCAL small real increment after a substantive finite-learning repair; same fixed ROI/panel/controls, not a new seed/patient or budget-only retry"
+      },
+      {
+        "node_id": "D407_LOCAL_MINIMUM_REAL_INCREMENT",
+        "reason": [
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "unresolved_joint": "Actual LOCAL train2/query1 completeROI36/hash256 same5-arm incremental raw-count MSE; not full input or confirmation"
+      },
+      {
+        "node_id": "D407_MINIMUM_RESOURCE_IMPOSSIBLE_GATE",
+        "reason": [
+          "STALE_PARENT_CONTRACT:D407_LOCAL_MINIMUM_AFTER_SUBSTANTIVE_REPAIR"
+        ],
+        "unresolved_joint": "D407_MINIMUM_RESOURCE_IMPOSSIBLE_GATE"
+      },
+      {
+        "node_id": "D407_SERVER_EXPANSION",
+        "reason": [
+          "STALE_PARENT_CONTRACT:D407_LOCAL_ADVANTAGE_GATE",
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "unresolved_joint": "D407_SERVER_EXPANSION"
+      },
+      {
+        "node_id": "D407_SERVER_MINIMUM_FALLBACK",
+        "reason": [
+          "STALE_PARENT_CONTRACT:D407_MINIMUM_RESOURCE_IMPOSSIBLE_GATE",
+          "REAL_FIT_NOT_AUTHORIZED"
+        ],
+        "unresolved_joint": "D407_SERVER_MINIMUM_FALLBACK"
+      },
+      {
+        "node_id": "EXACT_FIELD_STREAMED_H_GRADIENT_V041",
+        "reason": [
+          "STALE_PIN:STREAM_MATCHED_DRIVER",
+          "STALE_VERIFIED_RECEIPT:EXACT_FIELD_STREAMED_H_GRADIENT_V041"
+        ],
+        "unresolved_joint": "Reduce actualHautogradpeak by exact fieldseparability without shrinkinginformation or violating OSreserve."
+      },
+      {
+        "node_id": "PRICE_CURRENT_STREAMED_H_V041",
+        "reason": [
+          "STALE_PIN:STREAMED_PRICE_DRIVER",
+          "STALE_VERIFIED_RECEIPT:PRICE_CURRENT_STREAMED_H_V041"
+        ],
+        "unresolved_joint": "Ensure next actual resourceprice invokes streamedH ratherthan legacyallfieldHgradient."
+      },
+      {
+        "node_id": "SAMPLER_MEMORY_FIX_V041",
+        "reason": [
+          "STALE_PIN:SAMPLER_RUNTIME_SOURCE",
+          "STALE_PIN:SAMPLER_FIXED_HELPER",
+          "STALE_VERIFIED_RECEIPT:SAMPLER_MEMORY_FIX_V041"
+        ],
+        "unresolved_joint": "Frequent real head checks allocate ctypes classes/pointer types each call and grow sampler memory; remove this demonstrated overhead without weakening resource policy."
+      },
+      {
+        "node_id": "TEACHER_CONDITIONAL_H_OPTIMIZER_CONTRACT_V041",
+        "reason": [
+          "STALE_PIN:CURRENT_CONDITIONAL_H_SOURCE"
+        ],
+        "unresolved_joint": "How to obtain actual adequate H learning within bounded current Count GEM instead of ending20steps with residual55 and repeated costly NLL trials?"
+      },
+      {
+        "node_id": "TEACHER_H_SOLVER_IMPLEMENTATION_V041",
+        "reason": [
+          "STALE_PIN:COUNT_H_SOLVER_SOURCE",
+          "STALE_PIN:EXTRA.d406_teacher_H_solver_v041.py",
+          "STALE_VERIFIED_RECEIPT:TEACHER_H_SOLVER_IMPLEMENTATION_V041"
+        ],
+        "unresolved_joint": "Implement the concrete actual-feedback repair with bounded accuracy and exact source/consumer semantics: TEACHER_H_SOLVER_IMPLEMENTATION_V041"
+      },
+      {
+        "node_id": "TRUST_GEOMETRY_SEPARATION",
+        "reason": [
+          "STALE_PIN:COUNT_KL_OPERATOR",
+          "STALE_PIN:CONTEXT_KL_OPERATOR",
+          "STALE_UPSTREAM_PIN:CONTEXT_SHARED_CONSUMER",
+          "STALE_PARENT_SOURCE:CONTEXT_SHARED_CONSUMER"
+        ],
+        "unresolved_joint": "Equal numeric trust deltas must not be treated as equal restrictions for joint versus composite teacher KL."
+      },
+      {
+        "node_id": "V042_INCREMENT_SENTINEL_PREPARATION",
+        "reason": {
+          "status": "MAINTENANCE",
+          "attempt_id": "2b78250e3c222f70cd4ac9c1a7c38e34a9fbbb61b502f34befe74b42be5fb273",
+          "reason": "Static source audit exposed7 missing joints; full-panel sentinel recommendation is superseded by later D407 small-local-first instruction. No runtime/benefit proof."
+        },
+        "unresolved_joint": "Replace standalone allF3 fitting qualification priority with smallest direct development increment discriminator and exact unclosed source joints."
+      },
+      {
+        "node_id": "WHOLE_OBSERVATION_RECONSTRUCTION_V041",
+        "reason": [
+          "STALE_PIN:FROZEN_COUNT_WHOLE_OBSERVATION"
+        ],
+        "unresolved_joint": "Which complete observation/learning operation improves native means under tissue/capture variation while confronting fixed-scale assumptions and strong generics?"
+      }
+    ],
+    "goals": {
+      "useful_operation": "ACTIVE_UNPROVEN",
+      "real_gain_ge_20percent": "ACTIVE_UNPROVEN"
+    },
+    "external_dispatch_performed": false
+  }
+}

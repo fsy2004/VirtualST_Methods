@@ -1,0 +1,146 @@
+{
+  "status": "STATIC_SOURCE_AUDIT_COMPLETE_END_TO_END_SENTINEL_UNPROVEN",
+  "seconds": 0.15600000000267755,
+  "sources": {
+    "driver": {
+      "path": "work/research_hub_20261016/d406_count_context_qualification_v041.py",
+      "sha256": "ee7a1a563eee4ddea36e701abaa9678695cab3b0ee7d303e9cd3c5d492e26bc8",
+      "objects": [
+        {
+          "name": "normalize_once",
+          "line": 201,
+          "end_line": 228
+        },
+        {
+          "name": "prepare_h_only",
+          "line": 231,
+          "end_line": 270
+        },
+        {
+          "name": "fit_phase",
+          "line": 305,
+          "end_line": 319
+        },
+        {
+          "name": "execute",
+          "line": 524,
+          "end_line": 550
+        }
+      ]
+    },
+    "count": {
+      "path": "work/research_hub_20261016/d405_countfield_whole_v040.py",
+      "sha256": "864b25f6933cf6f85a4ba4b6bef2fdfe0f9ecbcd5b98e0e16e461a7eae5728c2",
+      "objects": [
+        {
+          "name": "fit_core",
+          "line": 761,
+          "end_line": 846
+        },
+        {
+          "name": "CountFieldNative",
+          "line": 849,
+          "end_line": 889
+        },
+        {
+          "name": "state",
+          "line": 872,
+          "end_line": 872
+        },
+        {
+          "name": "predict",
+          "line": 874,
+          "end_line": 889
+        }
+      ]
+    },
+    "context": {
+      "path": "work/research_hub_20261016/d405_countfield_context_v040.py",
+      "sha256": "ab978f5df9cdf265f618c08080b89ea7707d89a8c68fcfbd0dbe06023ac1ed69",
+      "objects": [
+        {
+          "name": "fit_core",
+          "line": 206,
+          "end_line": 271
+        },
+        {
+          "name": "ContextNative",
+          "line": 274,
+          "end_line": 301
+        },
+        {
+          "name": "predict",
+          "line": 288,
+          "end_line": 301
+        },
+        {
+          "name": "state",
+          "line": 366,
+          "end_line": 369
+        }
+      ]
+    },
+    "ridge": {
+      "path": "work/research_hub_20261016/d405_full_descriptor_ridge_v040.py",
+      "sha256": "3dd1b3f2febd148dc8bd6a235890ae2e205bee870a10dbfaca626e001d330d9e",
+      "objects": [
+        {
+          "name": "FullDescriptorRidge",
+          "line": 123,
+          "end_line": 173
+        },
+        {
+          "name": "predict",
+          "line": 140,
+          "end_line": 147
+        },
+        {
+          "name": "state",
+          "line": 149,
+          "end_line": 161
+        },
+        {
+          "name": "from_state",
+          "line": 164,
+          "end_line": 173
+        }
+      ]
+    },
+    "front": {
+      "path": "work/research_hub_20261016/d405_full_h_v039.py",
+      "sha256": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
+      "objects": [
+        {
+          "name": "fit_normalization",
+          "line": 407,
+          "end_line": 428
+        }
+      ]
+    }
+  },
+  "current_driver_cases": [
+    "A1",
+    "B1",
+    "D1"
+  ],
+  "reusable": [
+    "Complete H-only Count/context/ridge prediction entrypoints exist",
+    "Count teacher_enabled=False removal and context clean mode exist",
+    "Front source-equal normalization can take explicit fitting fields",
+    "Count/context states and full ridge state/from_state exist"
+  ],
+  "unclosed": [
+    "Current runner fixes all3 F cases for normalization and fitting; no train2/query1 card",
+    "Fresh raw2312 derivation/train2-only scaler/query transform joint; old allF3-normalized cache forbidden",
+    "Driver lacks clean Count and clean GNN arm dispatch",
+    "Attach train2 saved original adapter to all five deployment states; fresh-process complete new-query reload has not been exercised at current integrated version",
+    "No current driver patient-out predict/seal/score/save-only endpoint path",
+    "All-arm finite adequacy short-circuit and Count native feasible-direction diagnostic need explicit frozen criteria",
+    "Current full952x13538 resource price is not train2/query1 trajectory evidence"
+  ],
+  "real_fits": 0,
+  "query_RNA_reads": 0,
+  "torch_imported": false,
+  "scope": "AST_SIGNATURES_AND_OPERATIVE_CODE_INSPECTION_NOT_BEHAVIOR_OR_SCIENCE_PROOF",
+  "goals": "BOTH_ACTIVE_UNPROVEN"
+}

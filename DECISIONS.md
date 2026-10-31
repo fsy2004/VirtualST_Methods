@@ -368,3 +368,46 @@ authoritative COUNT teacher -> contextual consumer -> fair information/KL repair
 -> adequate opportunity -> prospective real grouped discrimination. Graph/software
 checks have scoped engineering credit; only qualifying actual evidence can close
 scientific requirements. Root owns integration and scientific claims.
+
+## D407 / 2026-10-31 / Small LOCAL real increment before scale or server
+
+Original direct user correction (verbatim): "先用小数据最小验证能有方法学优势再进入服务器，如果连最小验证都完不成才要服务器，重新审视项目，明确我们的目标，这个我已经重复很多很多次了，写进loopgraph里".
+
+The project drifted repeatedly from OUR real methodological increment into
+engineering, fitting qualification, full-panel resource and portable server
+preparation. These outputs preserve useful infrastructure but provide no current
+Count patient-out raw-MSE advantage. Re-read full USER_RESEARCH_PROMPT and PLAN.
+The two full goals, substantial H/tissue/molecular/native H-only construction and
+prospective grouped raw-count>=20percent strongest-distinct/fair controls, remain
+UNPROVEN; independent confirmation/manuscript/repro are retained.
+
+Order is complete method/necessary local checks -> smallest discriminating LOCAL
+real paired-data test -> scale/server only on credible measured advantage. The
+sole alternate server route needs actual resource/bounded-run impossibility of
+THIS MINIMUM itself. Old fullF3/13538/99min failures and18 source tests cannot
+unlock either route. Negative/no gain returns to construction and learning;
+resource/IO/optimization incomplete are distinct; no automatic sweep/expansion.
+
+D407 explicitly permits an honest smaller development panel/input/whole region
+retaining key algorithm/group/raw-count/mask/zero and strong/removal comparisons.
+No favorable-gene/zero filtering or final-goal reduction. Full13538/full197 is not
+a minimum gate. Current small option: existing frozen pooled768 H input plus
+within-field geometry, hash-fixed256 existing panel symbols, B1/D1 train/A1 query,
+whole native fields retained. This is a declared SMALL_INPUT_VARIANT, not proof
+of the original full-input method. No allF3 learned normalization is reused.
+
+D407 is versioned in the SAME epoch3 scientific_loop: requirement plus OPEN
+local minimum node, distinct advantage/resource-impossibility gates and separate
+blocked server expansion/fallback nodes. protocol:
+protocols/d407_local_increment_requirement_v042.json. PLAN21.16 governs.
+Original server99min package HELD; server remains OFFLINE/unapproved.
+
+D407 executed update: the first honest minimum uses whole H-only-selected6x6
+native-grid ROIs (36H each), hash-fixed256 genes and existing pooled768+geometry.
+All ROI supports/observed zeros/missing masks retained. Refit H scaler only on
+B1/D1 ROI H; A1 target closed. This reduced-input variant does not establish the
+full197/13538 method. Its865618B input was closed and an actual local fitting
+attempt was run. It ended teacher OPTIMIZATION_INCOMPLETE187.907s total, not
+resource stop; no candidate/reference score. The graph now routes to finite
+learning reconstruction, keeps both server branches blocked, and retains the
+failed card, accepted checkpoint, exact data/source IDs and closed query target.

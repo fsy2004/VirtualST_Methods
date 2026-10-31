@@ -1,3 +1,13 @@
+## D407 current priority (2026-10-31)
+
+PLAN21.16 and protocols/d407_local_increment_requirement_v042.json govern:
+complete method -> minimum discriminating LOCAL real increment -> scale/server
+only on advantage, or actual resource impossibility of THAT minimum. Smaller
+honest development inputs/panel are permitted; full final goals retained.
+Engineering/qualification/toy/18tests and old fullF3 failures cannot unlock server.
+Negative/no gain returns to mechanism/learning; no automatic larger queue.
+Same sole owner/graph epoch3; C1/EH sealed, parked7 protected.
+
 # V042 verified current authority
 
 Actual FINAL_ACK + independent finalpins + replayed same-journal epoch3/revision95

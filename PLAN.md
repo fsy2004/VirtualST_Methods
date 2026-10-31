@@ -1,21 +1,32 @@
 # VirtualST research plan
 
-Version21.15 / D406 actual feedback and exact finite-learning reconstruction.
-CURRENT fit02 is TERMINAL_RESOURCE_STOP, no convergence/comparison evidence;
-all sources stopped. Exact fieldwise H gradient now has18 affected checks with
-unchanged full information/objective/gradient and lower toy AD retention.
-User chooses LOW_MEMORY_LOCAL_FIRST; server only if local remains infeasible.
-Exact streamed resource selector passes4 tiny synthetic contracts. Latest task
-WindowsAPI latest399073280bytes, below2GiB OS floor; no actualjob launched.
-V042 takeover verified graph epoch3/rev95; concrete server proposal and remaining
-offline portability/selected source-input closure are now IMPLEMENTED with18
-stdlib checks and actual perfile hashes; graph98 records scoped completion.
-Exact server task is protocols/d406_server_task_proposal_v042.json.
-Server remains OFFLINE; no connection/compute/transfer authorized.
-Preserve apps; after actual V041 compaction exactly one verified V042 continues
-the same full task with separately frozen NEW cards; oldjobs never resume.
-Full two scientific goals, confirmation/manuscript/repro remain ACTIVE_UNPROVEN.
-See STATE/current source/results; historical L3 below is provenance.
+Version21.16 / D407 LOCAL small real methodological increment first.
+Both full scientific goals and confirmation/manuscript/repro remain UNPROVEN.
+Engineering/source/toy/qualification/resource/graph passage is not our increment.
+Current sole frontier: smallest discriminating LOCAL paired-real-data experiment,
+not allF3/full13538 qualification or server preparation. User permits a smaller
+honest input/panel while preserving key operation, group boundary, raw units,
+missing/zero semantics and strong distinct plus mechanism-removal controls.
+
+Current bounded option: existing frozen pooled768 H+relative geometry and a complete6x6-grid ROI
+per patient (36H each); hash-fixed256 export/QC panel genes; B1/D1 fitting,
+A1 complete ROI H query.
+Full Count tree/molecular-teacher/native operation and5-arm contrast retained.
+Actual LOCAL first attempt is TERMINAL_OPTIMIZATION_INCOMPLETE (teacher budget),
+not resource failure or method loss: no queryRNA or candidate/reference score.
+Next OPEN operation is finite teacher learning reconstruction; server routes
+remain blocked in SAME graph146. No old card restart or budget-only rerun.
+No new encoder/prefix/Hprepare/allF3 normalization, no query RNA before all5
+predictions seal. Input variant limitations are explicit, final full goal unchanged.
+
+Server expansion requires actual credible local methodological advantage;
+server fallback requires actual resource evidence for this minimum itself.
+OldfullF3 failures do not qualify. Negative/no gain returns to mechanism/learning;
+no automatic larger run or seed/patient/panel swapping. ServerOFFLINE/unapproved.
+Requirement protocols/d407_local_increment_requirement_v042.json; same graph
+epoch3 local minimum node OPEN, server routes blocked by separate typed edges.
+Counter41/app31 and nextreviews45/35 unchanged. Historical paragraphs below are
+provenance where superseded by D407, not an execution queue.
 
 ## L0 — Two connected outcomes, still UNPROVEN
 D406 latest direct human extends discovery engineering from prompts to actual

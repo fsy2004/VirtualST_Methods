@@ -1,0 +1,27 @@
+{
+  "schema": "d406.scientific_graph.owner_transfer.v1",
+  "old_actual_owner": "01a18f5c-38a6-7731-953c-439f1de72f06",
+  "new_actual_owner": "01a19081-3bfd-7892-8b14-23aafb13e512",
+  "old_epoch": 1,
+  "new_epoch": 2,
+  "graph_directory": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\coordination\\research_hub_20261016\\scientific_loop",
+  "prior_journal_head": "3e5c6af77d89ea906fa226dccde0b71d8d62747ceb947089312fab2fc6f5bb4a",
+  "verified_single_successor": true,
+  "successor_verified_ready": true,
+  "final_ack_dispatched": true,
+  "predecessor_allstop_after_event": true,
+  "actual_ack_dispatch": {
+    "tool": "mcp__codex_app__send_message_to_thread",
+    "accepted": true,
+    "isError": false,
+    "actual_destination_thread_id": "01a19081-3bfd-7892-8b14-23aafb13e512",
+    "trace": "Immediately preceding successful actual tool call in parent V040; returned actual threadId.",
+    "utc_recorded_after_dispatch": "2026-10-31T05:55:24.809332+00:00"
+  },
+  "successor_ready_sha256": "72da0d6cb2b1f49e50fbc4ce6e4abc24e840389ab0b759fac52144653c07e109",
+  "final_canonical_pinset": "manifests/continuation_20261031_hub_v040.json",
+  "scientific_snapshot": "27b821a9746cea5a43b21323b66961d663a7c8f2",
+  "final_prepared_owner_commit": "fa23776d96d084644a8fc46f7483ddc13ef61600",
+  "full_goal_status": "BOTH_ACTIVE_UNPROVEN",
+  "writes_after_event": "PARENT_PERMANENT_ALLSTOP_CHILD_SOLE_OWNER"
+}

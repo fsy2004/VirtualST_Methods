@@ -1,12 +1,12 @@
 {
   "schema": "virtualst.reanchor_cycle.v2",
   "observed_event_count": 40,
-  "last_completed_project_review_count": 35,
-  "next_due_after_this_review": 40,
+  "last_completed_project_review_count": 40,
+  "next_due_after_this_review": 45,
   "conversation_creation_review": {
     "confirmed_creation_count": 30,
-    "last_completed_review_creation_count": 25,
-    "next_due_creation_count": 30
+    "last_completed_review_creation_count": 30,
+    "next_due_creation_count": 35
   },
   "manual_review": {
     "decision": "D389",
@@ -26,8 +26,9 @@
     "child_create_calls": 1,
     "read_only_ready_verified": true,
     "final_ack_prepared": true,
-    "final_ack_dispatched": false,
-    "graph_transfer": "PENDING_ACTUAL_ACK"
+    "final_ack_dispatched": true,
+    "graph_transfer": "VERIFIED_SAME_GRAPH_CHILD_EPOCH2_REV24",
+    "takeover_receipt": "work/research_hub_20261016/hub041_takeover_verified.json"
   },
   "previous_manual_review": {
     "decision": "D369",
@@ -38,8 +39,9 @@
   "due_review": {
     "root_count": 40,
     "app_count_after_one_successor": 30,
-    "status": "DUE_AFTER_ATOMIC_TRANSFER_BEFORE_NEW_SCIENTIFIC_RELEASE",
+    "status": "COMPLETE_BOUNDED_INTEGRATED_REVIEW",
     "prior_complete": "35/25",
-    "scope": "Fresh integrated project/original Methods/source/evidence review with honest reused/fresh coverage; no invented completion."
+    "scope": "Fresh integrated project/original Methods/source/evidence review with honest reused/fresh coverage; no invented completion.",
+    "record": "work/research_hub_20261016/hub041_integrated_review.json"
   }
 }

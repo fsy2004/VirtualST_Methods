@@ -10,7 +10,7 @@
   ],
   "estimand": "native_raw_count_MSE",
   "target_transform": "none",
-  "primary_aggregation": "equal_patient_mean_risk_ratio_gain",
+  "primary_aggregation": "1 - mean_patient(R_candidate) / mean_patient(R_reference)",
   "panel": "common_export_available13538_conditional_on_historical_QC_NOT_wholegenome",
   "observations": "measured_zero_observed_missing_false_allHnativeSupports_retained",
   "current_sealed_numeric": [
@@ -87,5 +87,9 @@
   ],
   "real_fits_executed": 0,
   "held_scores_opened": 0,
-  "no_automatic_run": true
+  "no_automatic_run": true,
+  "primary_endpoint_authority": "protocols/d406_countfield_endpoint.json",
+  "review_clarification": "V041: candidate infinity-trust opportunity and unrestricted/clean same-teacher contextual controls retained; constraints may penalize latent changes without changing native mean.",
+  "baseline_provenance_followup": "work/research_hub_20261016/hub041_histology_code_followup.md",
+  "published_code_comparability": "Current Count/context/ridge are transparent own implementations, not reproduced published Hist2ST/HEST scores. Their transformed targets/PCC/section splits/regularization cannot define this raw-count grouped ranking."
 }

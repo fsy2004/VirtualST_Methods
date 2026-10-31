@@ -14,6 +14,8 @@ from pathlib import Path
 import torch
 from work.research_hub_20261016.d405_native_certificates_v040 import quadratic_box_certificate
 
+from work.research_hub_20261016.d406_fit_control_v041 import controlled_fit
+
 TEACHER_BUNDLE_SCHEMA='d405.countfield.shared_teacher.v040'
 
 
@@ -100,9 +102,9 @@ class CoreCounts:
 
 
 def geometry_trees(h,spec):
-    """O(R*n²) frontier Prim; same (distance,parentID,nodeID) historical ties.
+    """O(R*n**2) frontier Prim; same (distance,parentID,nodeID) historical ties.
 
-    Distance storage is O(n²), frontier O(n). No all-admitted cross product is
+    Distance storage is O(n**2), frontier O(n). No all-admitted cross product is
     rescanned each iteration, and no count-adaptive topology search occurs.
     """
     h.validate();trees=[];n=len(h.ids)
@@ -290,7 +292,7 @@ def theta_penalty(theta,spec):
     return spec.theta_ridge*(ordinary+edge)+extra
 
 
-def prepare_gamma_prior(fields,weights,spec):
+def prepare_gamma_prior(fields,weights,spec,control=None):
     """ONE fitting-only prior record in the SAME teacher source/support units.
 
     Anchored mu is the Gamma penalty MODE, not its distributional mean. Positive
@@ -299,6 +301,7 @@ def prepare_gamma_prior(fields,weights,spec):
     """
     G=fields[0].y.shape[1];exposure=torch.zeros(G,dtype=torch.float64);total=exposure.clone()
     for begin in range(0,G,spec.gene_block):
+        _check(control,"prior.gene.before")
         end=min(G,begin+spec.gene_block)
         for f,a in zip(fields,weights):
             mask=f.mask[:,begin:end]
@@ -324,14 +327,16 @@ def teacher_objective(fields,theta,c,spec,trees,weights,prior):
     return sum(a*(-count_posterior(f,theta,c,spec,t)['loglike']) for f,t,a in zip(fields,trees,weights))+gamma_penalty(c,spec,prior)+theta_penalty(theta,spec)
 
 
-def emission_proposal(fields,posts,weights,c,spec,prior):
+def emission_proposal(fields,posts,weights,c,spec,prior,control=None):
     numerator=torch.zeros_like(c);denominator=torch.zeros_like(c);d=c.new_tensor(spec.dgrid)
     for field,post,a in zip(fields,posts,weights):
+        _check(control,"teacher.emission.field.before")
         # r_ikq = sum_tree posterior(tree,q)*posterior(z_i|tree,q,Y)
         responsibility=sum(post['weights'][r,:,None,None]*torch.stack([v['nodes'] for v in row]) for r,row in enumerate(post['components']))
         y=torch.where(field.mask,field.y,0.);m=field.mask.double()
         numerator+=a*responsibility.sum(0).T@y
         denominator+=a*(responsibility*d[:,None,None]).sum(0).T@m
+        _check(control,"teacher.emission.field.after")
     return ((numerator+prior['log_power'][None])/(denominator+prior['tau'][None])).clamp(spec.emission_lower,spec.emission_upper)
 
 
@@ -358,7 +363,125 @@ def initial_parameters(fields,spec,prior,weights):
     return theta,c
 
 
-def fit_teacher(fields,theta,c,spec,trees,weights,prior):
+def _check(control,phase):
+    if control is not None:control.check(phase)
+
+
+def _checked(ctl,phase,fn,*args,**kwargs):
+    _check(ctl,phase+'.before');value=fn(*args,**kwargs);_check(ctl,phase+'.after');return value
+
+
+def _teacher_value(fields,theta,c,spec,trees,weights,prior,control):
+    value=gamma_penalty(c,spec,prior)+theta_penalty(theta,spec)
+    for f,t,a in zip(fields,trees,weights):
+        value=value-a*_checked(control,'teacher.objective.field',count_posterior,f,theta,c,spec,t)['loglike']
+    return value
+
+
+def _fresh_posts(fields,theta,c,spec,trees,control):
+    return [detached(_checked(control,'teacher.E.field',count_posterior,f,theta,c,spec,t)) for f,t in zip(fields,trees)]
+
+
+def _surrogate(fields,posts,theta,spec,trees,weights,control):
+    return sum(a*_checked(control,'teacher.H.field',expected_prior_nll,p,f.h,theta,spec,t) for f,p,t,a in zip(fields,posts,trees,weights))+theta_penalty(theta,spec)
+
+
+def h_support_gap(theta,gradients,spec):
+    """Support-function bound for THIS fixed-q convex linear-H subproblem only.
+
+    Floating arithmetic, not an interval certificate or global GEM bound.
+    Each centered-symmetric matrix has its own radius bound*sqrt(K-1).
+    """
+    total=0.;parts={}
+    for k,g in gradients.items():
+        if k!='edge':v=torch.where(g>=0,-spec.theta_bound,spec.theta_bound)
+        elif spec.interaction_family=='potts':
+            v=torch.where(g>=0,-spec.interaction_bound,spec.interaction_bound) if spec.states>1 else torch.zeros_like(g)
+        else:
+            C=centered_identity(spec.states);projected=C[None]@((g+g.transpose(1,2))/2)@C[None]
+            norm=projected.square().sum((1,2)).sqrt();radius=spec.interaction_bound*math.sqrt(spec.states-1)
+            v=-radius*projected/torch.where(norm>0,norm,torch.ones_like(norm))[:,None,None]
+        parts[k]=float((g*(theta[k]-v)).sum());total+=parts[k]
+    return dict(gap=max(0.,total),parts=parts,scope='fixed_q_convex_H_only_NO_global_GEM_certificate',floating_not_interval=True)
+
+
+def teacher_diagnostics(fields,theta,c,spec,trees,weights,prior,control=None):
+    posts=_fresh_posts(fields,theta,c,spec,trees,control)
+    active={k:v.detach().requires_grad_() for k,v in theta.items()}
+    loss=_surrogate(fields,posts,active,spec,trees,weights,control)
+    gs=torch.autograd.grad(loss,tuple(active.values()),allow_unused=True)
+    gradient={k:torch.zeros_like(v) if g is None else g for (k,v),g in zip(active.items(),gs)}
+    if any(not bool(torch.isfinite(g).all()) for g in gradient.values()):raise FloatingPointError('fresh H gradient')
+    result=h_support_gap(theta,gradient,spec);result['normalized_gap']=result['gap']/max(1.,abs(float(loss)))
+    proposal=_checked(control,'teacher.fresh_emission',emission_proposal,fields,posts,weights,c,spec,prior,control=control)
+    def emission_surrogate(x):
+        # Exact fixed-q Q difference: derivative at c determines S and E via
+        # the same sufficient statistics as the closed-form proposal.
+        numerator=torch.zeros_like(c);denominator=torch.zeros_like(c);d=c.new_tensor(spec.dgrid)
+        for f,p,a in zip(fields,posts,weights):
+            _check(control,'teacher.emission_diagnostic.field.before')
+            r=sum(p['weights'][j,:,None,None]*torch.stack([v['nodes'] for v in row]) for j,row in enumerate(p['components']))
+            numerator+=a*r.sum(0).T@torch.where(f.mask,f.y,0.)
+            denominator+=a*(r*d[:,None,None]).sum(0).T@f.mask.double()
+            _check(control,'teacher.emission_diagnostic.field.after')
+        return ((denominator+prior['tau'][None])*x-(numerator+prior['log_power'][None])*x.log()).sum()
+    gain=float(emission_surrogate(c)-emission_surrogate(proposal))
+    objective=float(_teacher_value(fields,theta,c,spec,trees,weights,prior,control))
+    result.update(fresh_q=True,emission_surrogate_gain=max(0.,gain),emission_relative_gain=max(0.,gain)/max(1.,abs(objective)),
+        emission_max_displacement=float((proposal-c).abs().max()),outer_GEM_nonconvex=True)
+    return result
+
+
+def _fit_teacher_controlled(fields,theta,c,spec,trees,weights,prior,control):
+    start_theta=detached(theta)
+    objective=float(_teacher_value(fields,theta,c,spec,trees,weights,prior,control));initial=objective;events=[]
+    if not math.isfinite(objective):raise FloatingPointError('initial teacher')
+    def accept(iteration,diagnostics=None):
+        control.accept(dict(kind='teacher',theta=theta,cT=c,prior=prior,spec=asdict(spec),objective=objective,iteration=iteration,diagnostics=diagnostics),phase='teacher.accepted',work=dict(iteration=iteration))
+    accept(-1)
+    for iteration in range(spec.teacher_steps):
+        posts=_fresh_posts(fields,theta,c,spec,trees,control);oldc=c
+        proposal=_checked(control,'teacher.emission',emission_proposal,fields,posts,weights,c,spec,prior,control=control);attempts=[]
+        for trial in range(spec.backtracks):
+            proposed=oldc+(.5**trial)*(proposal-oldc)
+            value=float(_teacher_value(fields,theta,proposed,spec,trees,weights,prior,control))
+            _check(control,'teacher.emission.trial.before_accept');ok=math.isfinite(value) and value<=objective
+            attempts.append(dict(block='emission',trial=trial,accepted=ok,objective=value))
+            control.emit(dict(phase='teacher.emission.trial',trial=trial,accepted=ok,finite=math.isfinite(value)))
+            if ok:c=proposed.detach();objective=value;break
+        for inner in range(spec.teacher_h_steps):
+            active={k:v.detach().requires_grad_() for k,v in theta.items()};loss=_surrogate(fields,posts,active,spec,trees,weights,control)
+            gs=torch.autograd.grad(loss,tuple(active.values()),allow_unused=True)
+            gs=tuple(torch.zeros_like(v) if g is None else g for v,g in zip(active.values(),gs))
+            if any(not bool(torch.isfinite(g).all()) for g in gs):raise FloatingPointError('teacher H gradient')
+            for trial in range(spec.backtracks):
+                _check(control,'teacher.H.trial.before')
+                candidate=project_theta({k:(theta[k]-spec.teacher_step*(.5**trial)*g).detach() for k,g in zip(theta,gs)},spec)
+                after_s=_surrogate(fields,posts,candidate,spec,trees,weights,control)
+                value=float(_teacher_value(fields,candidate,c,spec,trees,weights,prior,control))
+                _check(control,'teacher.H.trial.before_accept')
+                ok=bool(after_s<=loss.detach()) and math.isfinite(value) and value<=objective
+                attempts.append(dict(block='H',inner=inner,trial=trial,accepted=ok,objective=value,surrogate=float(after_s)))
+                control.emit(dict(phase='teacher.H.trial',trial=trial,accepted=ok,finite=math.isfinite(value)))
+                if ok:theta=candidate;objective=value;break
+        diagnostics=teacher_diagnostics(fields,theta,c,spec,trees,weights,prior,control)
+        events.append(dict(iteration=iteration,after=objective,trials=attempts,diagnostics=diagnostics))
+        movement=sum(float((theta[k]-start_theta[k]).square().sum()) for k in theta)
+        diagnostics['H_movement_squared']=movement
+        diagnostics['supported_stationary_initialization']=False
+        accept(iteration,diagnostics)
+        if movement>0 and diagnostics['normalized_gap']<=1e-3 and diagnostics['emission_relative_gain']<=1e-4:break
+    movement=sum(float((theta[k]-start_theta[k]).square().sum()) for k in theta)
+    diagnostics['H_movement_squared']=movement
+    diagnostics['supported_stationary_initialization']=False
+    status='LOCAL_STATIONARY_DIAGNOSTICS' if movement>0 and diagnostics['normalized_gap']<=1e-3 and diagnostics['emission_relative_gain']<=1e-4 else 'OPTIMIZATION_INCOMPLETE'
+    # Outer latent GEM remains nonconvex, even when the convex H diagnostic is small.
+    return theta,c,dict(initial=initial,final=objective,events=events,weighting='same fixed source/support weights for BOTH teacher GEM blocks; H never divided by G',fixed_scale_prior=True,diagnostics=diagnostics,status=status)
+
+
+@controlled_fit
+def fit_teacher(fields,theta,c,spec,trees,weights,prior,control=None):
+    if control is not None:return _fit_teacher_controlled(fields,theta,c,spec,trees,weights,prior,control)
     events=[];objective=float(teacher_objective(fields,theta,c,spec,trees,weights,prior));initial=objective
     if not math.isfinite(objective):raise FloatingPointError('nonfinite initial teacher objective')
     for iteration in range(spec.teacher_steps):
@@ -387,23 +510,29 @@ def fit_teacher(fields,theta,c,spec,trees,weights,prior):
     return theta,c,dict(initial=initial,final=objective,events=events,weighting='same fixed source/support weights for BOTH teacher GEM blocks; H never divided by G',fixed_scale_prior=True)
 
 
-def native_objective(fields,theta,c,spec,trees,weights):
+def native_objective(fields,theta,c,spec,trees,weights,control=None):
     value=c.new_zeros(())
     for f,t in zip(fields,trees):
-        gamma=prior_field(f.h,theta,spec,t)['gamma']
+        gamma=_checked(control,'native.objective.field',prior_field,f.h,theta,spec,t)['gamma']
         for start in range(0,c.shape[1],spec.gene_block):
+            _check(control,'native.objective.gene.before')
             end=start+spec.gene_block;mask=f.mask[:,start:end]
             error=(gamma@c[:,start:end]-torch.where(mask,f.y[:,start:end],0.))[mask]
             value=value+weights[f.source]*error.square().sum()
+            _check(control,"native.objective.gene.after")
     return value+(spec.native_ridge/c.shape[1])*c.square().sum()
 
 
+@controlled_fit
 @torch.no_grad()
-def refit_native(fields,theta,spec,trees,weights,warm=None):
+def refit_native(fields,theta,spec,trees,weights,warm=None,control=None):
     G=fields[0].y.shape[1];K=spec.states;lam=spec.native_ridge/G
-    gammas=[prior_field(f.h,theta,spec,t)['gamma'] for f,t in zip(fields,trees)]
+    gammas=[_checked(control,'native.head.field',prior_field,f.h,theta,spec,t)['gamma'] for f,t in zip(fields,trees)]
     coefficients=torch.zeros(K,G,dtype=torch.float64) if warm is None else warm.clone();summaries=[]
+    raw_scale=native_raw_risk_scale(fields,weights,control) if control is not None else None
+    sweep_counts=[];worst=[]
     for begin in range(0,G,spec.gene_block):
+        _check(control,'native.head.gene.before')
         end=min(G,begin+spec.gene_block);B=end-begin
         H=lam*torch.eye(K,dtype=torch.float64).repeat(B,1,1);rhs=torch.zeros(B,K,dtype=torch.float64);constant=torch.zeros(B,dtype=torch.float64);observed=torch.zeros(B,dtype=torch.long)
         for f,z in zip(fields,gammas):
@@ -415,16 +544,50 @@ def refit_native(fields,theta,spec,trees,weights,warm=None):
         solved=torch.linalg.solve(H,rhs[:,:,None]).squeeze(-1);feasible=(solved>=0).all(1)&(solved<=spec.native_upper).all(1)
         take=feasible&(quad(solved)<=quad(a));a=torch.where(take[:,None],solved,a)
         alpha=1/(2*torch.linalg.eigvalsh(H)[:,-1])
-        for _ in range(spec.native_qp_steps):
+        cap=max(spec.native_qp_steps,4096) if control is not None else spec.native_qp_steps
+        if control is not None and spec.native_qp_steps>4096:raise ValueError("controlled head declared cap4096")
+        for sweep in range(cap):
+            _check(control,"native.head.sweep.before")
             g=2*(torch.einsum('gij,gj->gi',H,a)-rhs)
             candidate=(a-alpha[:,None]*g).clamp(0,spec.native_upper)
             a=torch.where((quad(candidate)<=quad(a))[:,None],candidate,a)
+            _check(control,'native.head.sweep.after')
+            if control is not None and ((sweep+1)%min(spec.native_qp_steps,256)==0 or sweep+1==cap):
+                probe=quadratic_box_certificate(a,H,rhs,constant,0.,spec.native_upper,reference_amplitude=1.,observed_entries=observed,ridge_lower_bound=torch.full((B,),lam,dtype=torch.float64))
+                ps=probe['summary']
+                if float(ps['normalized_sum'])<=1e-4 and float(ps['maximum_output_normalized'])<=1e-3 and float(ps['numerator_sum'])<=1e-3*raw_scale*B/G:break
+        sweep_counts.append(sweep+1)
         cert=quadratic_box_certificate(a,H,rhs,constant,0.,spec.native_upper,reference_amplitude=1.,observed_entries=observed,ridge_lower_bound=torch.full((B,),lam,dtype=torch.float64))
+        if control is not None:
+            ratio=cert['guarded_excess_upper_bound']/cert['reference_energy'].clamp_min(torch.finfo(torch.float64).tiny)
+            worst.append(dict(gene_index=begin+int(ratio.argmax()),ratio=float(ratio.max())))
+        _check(control,'native.head.gene.after')
         coefficients[:,begin:end]=a.T;summaries.append({k:float(v) if isinstance(v,torch.Tensor) else v for k,v in cert['summary'].items()})
-    return coefficients,dict(outputs=G,observed_entries=sum(s['observed_entries_sum'] for s in summaries),
+    summary=dict(outputs=G,observed_entries=sum(s['observed_entries_sum'] for s in summaries),
         guarded_excess_upper_bound=sum(s['numerator_sum'] for s in summaries),reference_energy=sum(s['reference_energy_sum'] for s in summaries),
         maximum_output_normalized=max(s['maximum_output_normalized'] for s in summaries),effective_penalty=lam,
         scope='fixed current H-only gamma bounded convex raw-native coefficient solve')
+    if control is not None:
+        U=summary['guarded_excess_upper_bound'];E=summary['reference_energy']
+        adequate=U/max(E,torch.finfo(torch.float64).tiny)<=1e-4 and summary['maximum_output_normalized']<=1e-3 and U<=1e-3*raw_scale
+        summary.update(raw_risk_scale=raw_scale,aggregate_normalized=U/max(E,torch.finfo(torch.float64).tiny),worst_blocks=worst,sweeps=sweep_counts,declared_sweep_cap=4096,status='HEAD_ADEQUATE' if adequate else 'HEAD_INCOMPLETE')
+        if not adequate:control.stop('HEAD_INCOMPLETE','native.head',summary)
+    return coefficients,summary
+
+
+def native_raw_risk_scale(fields,weights,control=None):
+    G=fields[0].y.shape[1];num=torch.zeros(G,dtype=torch.float64);den=torch.zeros_like(num)
+    for f in fields:
+        _check(control,'native.risk_scale.field.before')
+        w=f.mask.double()*weights[f.source];num+=(w*torch.where(f.mask,f.y,0.)).sum(0);den+=w.sum(0)
+        _check(control,'native.risk_scale.field.after')
+    mean=num/den.clamp_min(torch.finfo(torch.float64).tiny);risk=0.
+    for f in fields:
+        _check(control,'native.risk_scale.residual.before')
+        risk+=weights[f.source]*float((torch.where(f.mask,f.y-mean,0.)**2).sum())
+        _check(control,'native.risk_scale.residual.after')
+    return max(1.,risk)
+
 
 
 def fingerprint(value):
@@ -490,7 +653,8 @@ def teacher_targets(*,prior=None,post=None):
     return detached(dict(tree=mass,conditional_nodes=torch.stack(nodes),pairs=pairs,node=sum(a*n for a,n in zip(mass,nodes))))
 
 
-def prepare_teacher_bundle(fields,panel,*,spec=CountFieldSpec()):
+@controlled_fit
+def prepare_teacher_bundle(fields,panel,*,spec=CountFieldSpec(),control=None):
     """Authoritative shared teacher; ONE complete fit, immutable content identity.
 
     Full report and work accounting live once here. Consumers report its charged
@@ -498,12 +662,13 @@ def prepare_teacher_bundle(fields,panel,*,spec=CountFieldSpec()):
     This is a private fitting artifact, NOT deployment or trainer-resume state.
     """
     fields=_validate_fitting_fields(fields,panel,spec);identity=fitting_identity(fields,panel,spec);source=producer_sha()
-    support,_=source_weights(fields);trees=[geometry_trees(f.h,spec) for f in fields]
-    prior=prepare_gamma_prior(fields,support,spec);prior['panel']=tuple(panel)
-    theta,cT=initial_parameters(fields,spec,prior,support)
-    theta,cT,report=fit_teacher(fields,theta,cT,spec,trees,support,prior)
-    full=[detached(prior_field(f.h,theta,spec,t)) for f,t in zip(fields,trees)]
-    qY=[teacher_targets(post=count_posterior(f,theta,cT,spec,t)) for f,t in zip(fields,trees)]
+    support,_=source_weights(fields);trees=[_checked(control,'geometry.field',geometry_trees,f.h,spec) for f in fields]
+    prior=_checked(control,'prior',prepare_gamma_prior,fields,support,spec,control=control);prior['panel']=tuple(panel)
+    theta,cT=_checked(control,'initial_parameters',initial_parameters,fields,spec,prior,support)
+    if control is not None:control.identity.update(count_source_sha=source,fitting_identity=identity,spec_identity=digest(asdict(spec)))
+    theta,cT,report=fit_teacher(fields,theta,cT,spec,trees,support,prior,control=control)
+    full=[detached(_checked(control,'teacher.targets.prior',prior_field,f.h,theta,spec,t)) for f,t in zip(fields,trees)]
+    qY=[teacher_targets(post=_checked(control,'teacher.targets.E',count_posterior,f,theta,cT,spec,t)) for f,t in zip(fields,trees)]
     p0=[teacher_targets(prior=p) for p in full]
     trials=[v for e in report['events'] for v in e['trials']]
     work=dict(teacher_fit_calls=1,GEM_events=len(report['events']),
@@ -515,6 +680,12 @@ def prepare_teacher_bundle(fields,panel,*,spec=CountFieldSpec()):
         final_qY_field_posteriors=len(fields),final_H_prior_fields=len(fields),
         producer_anchor_gene_block=spec.gene_block,full_report_stored_once='teacher_report',
         interpretation='actual successful finite teacher work counts; no wall/memory or convergence claim')
+    if control is not None:
+        work.update(original_marginal_objective_evaluations=1+len(trials)+len(report['events']),
+            diagnostic_fresh_E_field_posteriors=len(report['events'])*len(fields),
+            EM_E_field_posteriors=len(report['events'])*len(fields),
+            final_H_diagnostic_surrogate_evaluations=len(report['events']),
+            control_checks_so_far=control.checks,cooperative_checks=True)
     if producer_sha()!=source or fitting_identity(fields,panel,spec)!=identity:raise ValueError('producer or fitting fields mutated during teacher preparation')
     bundle=dict(schema=TEACHER_BUNDLE_SCHEMA,fitting_identity=identity,producer_sha=source,
         torch_version=str(torch.__version__),panel=tuple(panel),teacher_spec=teacher_relevant_spec(spec),
@@ -553,47 +724,59 @@ def validate_teacher_bundle(bundle,fields,panel,spec):
 validate_bundle=validate_teacher_bundle
 
 
-def fit_core(fields,panel,*,spec=CountFieldSpec(),teacher_enabled=True,teacher_bundle=None):
+@controlled_fit
+def fit_core(fields,panel,*,spec=CountFieldSpec(),teacher_enabled=True,teacher_bundle=None,control=None):
     if not teacher_enabled and teacher_bundle is not None:raise ValueError('clean native removal forbids teacher bundle ancestry')
     fields=_validate_fitting_fields(fields,panel,spec);G=fields[0].y.shape[1];D=fields[0].h.x.shape[1]
     support_weights,entry_weights=source_weights(fields);prepared_here=False;owned_bundle=None
     if teacher_enabled:
         prepared_here=teacher_bundle is None
-        supplied=prepare_teacher_bundle(fields,panel,spec=spec) if prepared_here else teacher_bundle
+        supplied=prepare_teacher_bundle(fields,panel,spec=spec,control=control) if prepared_here else teacher_bundle
         owned_bundle=validate_teacher_bundle(supplied,fields,panel,spec)
         theta=detached(owned_bundle['theta']);cT=owned_bundle['cT'].clone();prior=owned_bundle['prior'];trees=owned_bundle['trees']
         reference=owned_bundle['full_H_prior'];original_report=owned_bundle['teacher_report']
         teacher_report={k:original_report[k] for k in ('initial','final','weighting','fixed_scale_prior')}
         teacher_report.update(status='SHARED_TEACHER_FROZEN',full_report_reference='teacher_bundle.teacher_report',bundle_identity=owned_bundle['bundle_identity'])
     else:
-        trees=[geometry_trees(f.h,spec) for f in fields];prior=prepare_gamma_prior(fields,support_weights,spec);prior['panel']=tuple(panel)
-        theta,cT=initial_parameters(fields,spec,prior,support_weights)
+        trees=[_checked(control,'geometry.field',geometry_trees,f.h,spec) for f in fields];prior=_checked(control,'prior',prepare_gamma_prior,fields,support_weights,spec,control=control);prior['panel']=tuple(panel)
+        theta,cT=_checked(control,'initial_parameters',initial_parameters,fields,spec,prior,support_weights)
         teacher_report=dict(status='DIRECT_NATIVE_REMOVAL_NO_TEACHER',events=[])
         reference=[detached(prior_field(f.h,theta,spec,t)) for f,t in zip(fields,trees)]
+    if control is not None:
+        control.identity.update(count_source_sha=producer_sha(),fitting_identity=fitting_identity(fields,panel,spec),spec_identity=digest(asdict(spec)))
     frozen=detached(theta)
-    cN,certificate=refit_native(fields,theta,spec,trees,entry_weights)
-    value=float(native_objective(fields,theta,cN,spec,trees,entry_weights));events=[];initial=value
+    cN,certificate=refit_native(fields,theta,spec,trees,entry_weights,control=control)
+    value=float(native_objective(fields,theta,cN,spec,trees,entry_weights,control=control));events=[];initial=value
+    if control is not None and not math.isfinite(value):control.stop('NONFINITE','native.initial_objective')
+    def accept_native(outer):
+        if control is not None:control.accept(dict(kind='native',theta=theta,cN=cN,spec=asdict(spec),panel=tuple(panel),objective=value,certificate=certificate,outer=outer),phase='native.accepted',work=dict(outer=outer))
+    accept_native(-1)
     for outer in range(spec.native_steps):
+        _check(control,'native.outer.before')
         active={k:v.detach().requires_grad_() for k,v in theta.items()}
-        loss=native_objective(fields,active,cN.detach(),spec,trees,entry_weights)
+        loss=native_objective(fields,active,cN.detach(),spec,trees,entry_weights,control=control)
         gradients=torch.autograd.grad(loss,tuple(active.values()),allow_unused=True)
         gradients=tuple(torch.zeros_like(v) if g is None else g for v,g in zip(active.values(),gradients))
         if any(not bool(torch.isfinite(g).all()) for g in gradients):raise FloatingPointError('native H gradient')
         trials=[];committed=False
         for trial in range(spec.backtracks):
+            _check(control,'native.trial.before')
             candidate=project_theta({k:(theta[k]-spec.native_h_step*(.5**trial)*g).detach() for k,g in zip(theta,gradients)},spec)
-            kl=sum(a*augmented_prior_kl(r,f.h,candidate,spec,t) for f,r,t,a in zip(fields,reference,trees,support_weights))
-            held=float(native_objective(fields,candidate,cN,spec,trees,entry_weights))
+            kl=sum(a*_checked(control,'native.KL.field',augmented_prior_kl,r,f.h,candidate,spec,t) for f,r,t,a in zip(fields,reference,trees,support_weights))
+            held=float(native_objective(fields,candidate,cN,spec,trees,entry_weights,control=control))
             acceptable=math.isfinite(held) and held<=value and (not teacher_enabled or float(kl)<=spec.native_kl_delta)
             proposed_certificate=None
             if acceptable:
-                proposed,proposed_certificate=refit_native(fields,candidate,spec,trees,entry_weights,warm=cN)
-                after=float(native_objective(fields,candidate,proposed,spec,trees,entry_weights))
+                proposed,proposed_certificate=refit_native(fields,candidate,spec,trees,entry_weights,warm=cN,control=control)
+                after=float(native_objective(fields,candidate,proposed,spec,trees,entry_weights,control=control))
                 acceptable=math.isfinite(after) and after<=value
             else:after=held
             trials.append(dict(trial=trial,accepted=acceptable,native_objective=after,augmented_teacher_KL_per_support=float(kl),coefficient_certificate=proposed_certificate))
+            _check(control,'native.trial.before_accept')
+            if control is not None:control.emit(dict(phase='native.trial',trial=trial,accepted=acceptable))
             if acceptable:theta=candidate;cN=proposed;certificate=proposed_certificate;value=after;committed=True;break
         events.append(dict(outer=outer,accepted=committed,after=value,trials=trials))
+        if committed:accept_native(outer)
         if not committed:break
     schema='d405.poisson_countfield_native_fullpair.v040' if spec.interaction_family=='full_symmetric_centered' else 'd405.poisson_countfield_native_potts.v040'
     state=dict(schema=schema,panel=tuple(panel),theta=detached(theta),cN=cN.detach(),spec=asdict(spec),adapter=None,
@@ -623,6 +806,7 @@ def fit_core(fields,panel,*,spec=CountFieldSpec(),teacher_enabled=True,teacher_b
             zero_genes=int(prior['zero_gene'].sum()),zero_gene_numerical_floor_mass_per_support=int(prior['zero_gene'].sum())*spec.emission_lower,
             teacher_zero_gene_mass_min_state=float(cT[:,prior['zero_gene']].sum(1).min()),teacher_zero_gene_mass_max_state=float(cT[:,prior['zero_gene']].sum(1).max())),
         scientific_status='Both goals ACTIVE_UNPROVEN; same-teacher contextual GNN/reference remains a scientific-freeze dependency')
+    if control is not None:report['native']['status']='LINESEARCH_STALLED' if events and not events[-1]['accepted'] else 'FINITE_LOCAL_DIAGNOSTICS_ONLY'
     return dict(model=CountFieldNative(state),state=state,report=report,
         teacher_bundle=owned_bundle if prepared_here else None,
         private_teacher_checkpoint=(dict(theta=frozen,cT=cT.detach(),spec=owned_bundle['teacher_spec'],fixed_gamma_prior=detached(prior),
@@ -687,7 +871,8 @@ def _restore_adapter(state):
     return front
 
 
-def fit_full_countfield(fields,contract,original_shared_front,*,spec=CountFieldSpec(),teacher_enabled=True,teacher_bundle=None):
+@controlled_fit
+def fit_full_countfield(fields,contract,original_shared_front,*,spec=CountFieldSpec(),teacher_enabled=True,teacher_bundle=None,control=None):
     """Complete actual full197 adapter; only explicit invocation consumes H.
 
     FROZEN original tail BY DESIGN; this is not a trained-tail production claim.
@@ -701,7 +886,10 @@ def fit_full_countfield(fields,contract,original_shared_front,*,spec=CountFieldS
     if front.scaler_fitting_fields!=tuple(f.h.field_id for f in fields) or front.scaler_fitting_raw_signatures!=tuple(f.h.signature() for f in fields):raise ValueError('original normalization/fitting boundary')
     converted=[]
     with torch.no_grad():
-        for f in fields:converted.append(CoreCounts(CoreH(f.h.support_ids,f.h.positions,_features(front,f.h,'whole_field_relative_xy')),f.source_id,f.counts,f.observed,assay_id=f.h.field_id))
-    out=fit_core(converted,contract.panel,spec=spec,teacher_enabled=teacher_enabled,teacher_bundle=teacher_bundle)
+        for f in fields:
+            _check(control,'adapter.field.before')
+            converted.append(CoreCounts(CoreH(f.h.support_ids,f.h.positions,_features(front,f.h,'whole_field_relative_xy')),f.source_id,f.counts,f.observed,assay_id=f.h.field_id))
+            _check(control,'adapter.field.after')
+    out=fit_core(converted,contract.panel,spec=spec,teacher_enabled=teacher_enabled,teacher_bundle=teacher_bundle,control=control)
     out['state']['adapter']=_adapter_state(front);out['model']=CountFieldNative(out['state']);out['report']['full197_adapter_executed']=True
     return out

@@ -1,0 +1,475 @@
+{
+  "schema": "virtualst.hub041.evidence_review.v1",
+  "created_utc": "2026-10-31T06:04:19.668005+00:00",
+  "owner": "evidence_review",
+  "root": "01a19081-3bfd-7892-8b14-23aafb13e512",
+  "scope": "root40/app30 targeted integrated data/outcome/environment/provenance/index contribution",
+  "status": "COMPLETE_STOP_NO_EXECUTION_OR_CANONICAL_WRITES",
+  "goals": "BOTH_ACTIVE_UNPROVEN",
+  "current_sealed_numeric": [
+    "C1",
+    "E1",
+    "F1",
+    "G2",
+    "H1"
+  ],
+  "new_numerical_reads": 0,
+  "new_scientific_runs": 0,
+  "held_scores": 0,
+  "source_reads": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "07ae1adc3efa13353d3a1086c89ba9e2b636f2732cf99ec1584ee3f273e47745",
+      "bytes": 8991,
+      "read_depth": "Full authority text read in bounded segments; model clause supersession reconciled",
+      "new_vs_reused": "new read of existing authority"
+    },
+    {
+      "path": "USER_RESEARCH_PROMPT.md",
+      "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "bytes": 32877,
+      "read_depth": "Full authority text read in bounded segments; model clause supersession reconciled",
+      "new_vs_reused": "new read of existing authority"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "0e75e11ac6a8c7ae2bc1e8d52bbde2d9ba6398bf6ec3aef52ff46ff6ab4db6d2",
+      "bytes": 27418,
+      "read_depth": "Full authority text read in bounded segments; model clause supersession reconciled",
+      "new_vs_reused": "new read of existing authority"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "8e694c7687130d4dc023b54d0f14c0dea50bb7b36ed25addcb93f7a84065adfa",
+      "bytes": 8178,
+      "read_depth": "Full authority text read in bounded segments; model clause supersession reconciled",
+      "new_vs_reused": "new read of existing authority"
+    },
+    {
+      "path": "protocols/RESEARCH_PRINCIPLES_20261014.md",
+      "sha256": "e21996c13d06cbfcf8dd98b1c03dfde9fef22d2583dd6c3ed876c679de9fa1e2",
+      "bytes": 15493,
+      "read_depth": "Full authority text read in bounded segments; model clause supersession reconciled",
+      "new_vs_reused": "new read of existing authority"
+    },
+    {
+      "path": "knowledge/model_policy.json",
+      "sha256": "e3bb2e749eee11e7ca11cba3bbe63e52a2787b2d038ba0dc5e54a3a649f570d6",
+      "bytes": 1375,
+      "read_depth": "Full authority text read in bounded segments; model clause supersession reconciled",
+      "new_vs_reused": "new read of existing authority"
+    },
+    {
+      "path": "PROJECT_MAP.md",
+      "sha256": "4fdde199af3ce6312b473e70a3e2f37d19c877a3fdcb4622d89e221eb64759ee",
+      "bytes": 4775,
+      "read_depth": "Full authority text read in bounded segments; model clause supersession reconciled",
+      "new_vs_reused": "new read of existing authority"
+    },
+    {
+      "path": "knowledge/project.json",
+      "sha256": "7baff9e08b10915e32999541efb82ec3b8d4e49acbc9318f6fd88dfd20cd754a",
+      "bytes": 19582,
+      "read_depth": "Selected current owner/frontier/status/area/reading fields; not every historical row",
+      "new_vs_reused": "new targeted index audit"
+    },
+    {
+      "path": "knowledge/project_components.json",
+      "sha256": "2dc196085b878a7ccca35313fe4a1879b3718605997d20db3d7e9867cd5edf40",
+      "bytes": 103307,
+      "read_depth": "Selected current owner/frontier/status/area/reading fields; not every historical row",
+      "new_vs_reused": "new targeted index audit"
+    },
+    {
+      "path": "work/research_hub_20261016/d405_existing_opportunity.json",
+      "sha256": "0cc92d5a7e9f90167088bebbb25b374556141582a5194eaf0e81b8b69248ce5a",
+      "bytes": 74465,
+      "read_depth": "Primary-source recovery, all case identities, contracts, findings, unknowns; original cited scientific outcome scalars reused",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "work/research_20260929/endpoint/HER2ST_original_PMC8516894.xml",
+      "sha256": "0cb0892535b4f426c8622a3e8c7a2b8813351765ec8ca75ff15c5b8f56d14110",
+      "bytes": 203285,
+      "read_depth": "Original Sec2 first paragraph, Sec23 first paragraph, Sec29 first paragraph reread; not entire paper/supplement",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "work/m1_panel/raw/STNet_metadata_v5.csv",
+      "sha256": "997ba1b948fdff8529442a0c28f1f0a02cdb74c92b5bb3d21c4910244bb63e56",
+      "bytes": 7857,
+      "read_depth": "Header and12 primary rows for BC23567/23810/23903/24044",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "work/research_hub_20261016/d405_common_panel_v039.json",
+      "sha256": "0f2ae3e22978267821df71d63e1c2bd64a9cf397c7beee938bb788aaa0e43df8",
+      "bytes": 197073,
+      "read_depth": "Schema/status/eligibility/limitation/gene_count; no gene-value arrays",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "work/research_hub_20261016/d405_fitting_payload_v039.json",
+      "sha256": "d50abc6583eab2713f55a0972d8bfd463a0a2329004d273964f2bce123b078c4",
+      "bytes": 183912,
+      "read_depth": "Schema/access/assay semantics/ancestry/read limits/unknowns; existing numeric audit reused, not repeated",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "work/research_hub_20261016/d405_full_panel_data_binding_v039_result.json",
+      "sha256": "7ff6b57b74d3f467e5ec3b74658305352368930ec552140bde98b8b3f667cd91",
+      "bytes": 1808,
+      "read_depth": "Full four F-case scalar mask/shape/zero summaries; C1 historical metadata only",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "work/research_hub_20261016/d405_full_panel_data_binding_v039.py",
+      "sha256": "334050799370a19837732863819203318accf2643d5e57ff0a4232a40731addf",
+      "bytes": 2779,
+      "read_depth": "Full technical binding checker source; not executed/imported",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "work/research_hub_20261016/d405_full_panel_data_v039.py",
+      "sha256": "10cec37f3479fa340f669692c02c0361ede41d66c365a36bbe6f3c54aeecfb08",
+      "bytes": 5834,
+      "read_depth": "Loader keying/mask/integer checks and source/allowed-case contracts; text only",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "work/research_hub_20261016/d405_fit_only_terminal_v039.json",
+      "sha256": "448c002826166c491250877dd5f00d7a6ae863eda17f783a7777e0bed2e37b37",
+      "bytes": 7256,
+      "read_depth": "Full compact terminal identity/input/status/diagnostic caveats/pins",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "work/research_hub_20261016/fit_only_qualification_v039/run02/frozen_invocation.json",
+      "sha256": "0a784c730fd0676bd0c447dd825a0702894a86b00825f7a7cb1dc6b6c52c17ec",
+      "bytes": 33235,
+      "read_depth": "Selected input/metadata/source/resource/runtime/failure fields",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "work/research_hub_20261016/d405_fit_adequacy_v040.json",
+      "sha256": "18aa616814c7aca908e09745373e8e6a345a9085a76c9632dd86171c0bd45ab6",
+      "bytes": 37943,
+      "read_depth": "Selected original pins/gaps/final native/head/arm/work/resource scalar fields; no .pt report reloading",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "work/research_hub_20261016/d405_fit_adequacy_v040.md",
+      "sha256": "8aa4167366b87898b7e176dfb5a709abcab97a7d5c4b80158cdf0010047eaa4c",
+      "bytes": 8572,
+      "read_depth": "Full saved-report adequacy explanation; inherited report extraction reused",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/project_reset_20261024/failure_reassessment_v001.md",
+      "sha256": "36da890a106d00dd05bf3ae94b4b3cbe2b3dadb6ad342f8543da17924b6bebd0",
+      "bytes": 12716,
+      "read_depth": "Full nine-lineage historical map, preserving its dated scope",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/project_reset_20261024/failure_reassessment_v001.json",
+      "sha256": "fcad3181b2a04d27f204f2da7c3aad5132944601cdf34da459c8ec15a0d14c5c",
+      "bytes": 5551,
+      "read_depth": "Evidence path registry and coverage",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_micro_v002_actual_result_v010.json",
+      "sha256": "c177b09a5e8550314d2d4d04d50337c6b1906554c715a54aeb6d03c294d0257e",
+      "bytes": 186857,
+      "read_depth": "Primary and status fields; other micro comparisons reused from dated failure map",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/native_psd_actual_result_v001.json",
+      "sha256": "15cc2c968eb1a8a11225315ce001ef1db38512b58e5e15aa5eb82b27750ef317",
+      "bytes": 93166,
+      "read_depth": "Schema/status and result structure; scalar effect reused from dated failure map",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "manifests/image_study_grouped_f4h4_local_20261024_result_v003.json",
+      "sha256": "85df8e5f4a4a8c50a1df75c59c9302f16c9c90bccffc4f0e8b5f32d73714a7ff",
+      "bytes": 63533,
+      "read_depth": "Primary formula/reference/case effects/status/source group count",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "work/research_hub_20261016/native_e0_concentrated_20261029/study_run01/supervisor_result.json",
+      "sha256": "13c21aec3c2ae1a91ce7e8855656a5912d82da42bfac433308c19cd685ad6a66",
+      "bytes": 3052,
+      "read_depth": "Full original terminal error/resource/process/launch receipt",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "work/research_hub_20261016/native_e0_concentrated_20261029/study_run01/source_pins.json",
+      "sha256": "1f9510836bfbf50fec47cd50314ccd8786c8e14e3e5065f31348002d9189b073",
+      "bytes": 5776,
+      "read_depth": "Original frozen source SHA registry; no model bytes",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "work/research_hub_20261016/native_e0_concentrated_20261029/study_run01/launch_config.json",
+      "sha256": "9944bb4cf488bf8ea11cf9642680a36832813fe95842cac7b8f2ee2bf59fcbbd",
+      "bytes": 2887,
+      "read_depth": "Original config/source union/runtime and metadata identities",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "work/research_hub_20261016/native_e0_concentrated_20261029/study_run01/runtime.json",
+      "sha256": "11ac90d768c8c371943d6476ebf87bf71a6d72856e112990e5dda4775a08a4c4",
+      "bytes": 424,
+      "read_depth": "Full original runtime record; historical, not live runtime assertion",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "tools/research_hub_20261016/supervise_native_e0.py",
+      "sha256": "04ebd6204aeaf6ce434e9a80a2d67547deddfbd18f506e60b2ba5297e46a70eb",
+      "bytes": 16719,
+      "read_depth": "Current output_bytes transient-publication-race source segment; current version differs from executed receipt",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "work/research_hub_20261016/paired_h_probe_v040/run01/failure.json",
+      "sha256": "621a74fd84450fe9f4ecbcbdd44cce48f9f7cd148122cd1c3044ae2bd977aca0",
+      "bytes": 1851,
+      "read_depth": "Full failed startup receipt; no H arrays",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "work/research_hub_20261016/paired_h_probe_v040/run02/result.json",
+      "sha256": "af2643443d6ad53340f08d9765eb273b4aa59d5f1ac20f2e132c278f5d650298",
+      "bytes": 8446,
+      "read_depth": "Full original successful shape/backward-only receipt",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "work/research_hub_20261016/paired_h_probe_v040/run02/supervisor.json",
+      "sha256": "b8f6d425925ad33072d2185b0014b483deecfa84cc21cac4573387328321ff8b",
+      "bytes": 389,
+      "read_depth": "Full exact52.047s global terminal receipt",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "work/research_hub_20261016/paired_h_probe_v040/run02/frozen_invocation.json",
+      "sha256": "34617bc8a5ca85bed44c6694d347a53c6408b097abe2e78ebb06e124619fbae2",
+      "bytes": 14288,
+      "read_depth": "Budget4GiB/runtime/synthetic952/input and source pins; staged body identity",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "work/research_hub_20261016/d405_paired_h_probe_v040.py",
+      "sha256": "5c339a69a53335e66af1d265cb608f2bd9d7c4c008a34740608241018498c63b",
+      "bytes": 19616,
+      "read_depth": "Actual worker initial guard, synthetic-count construction, pair body/backward/state checksum paths",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "work/research_hub_20261016/hub041_root_source_review.json",
+      "sha256": "fb8ffd630e2fafd560b674b8fa8c077cc5d2e52347b01a3a85edf2012cd84b59",
+      "bytes": 3987,
+      "read_depth": "Root current resource observation and source review pointers; no duplicate hardware query",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "work/research_hub_20261016/hub041_takeover_verified.json",
+      "sha256": "d7b7b82b0a31cee59120a23bdf4e3ca401c54b17866c0a9ea37461cf021d8af8",
+      "bytes": 3861,
+      "read_depth": "Verified transfer identity/cadence/pins metadata",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    },
+    {
+      "path": "manifests/continuation_20261031_hub_v040.json",
+      "sha256": "cc0bff508b9b3dd1d596ec6b8220710de8054e48443738732bdab2cc89bf5333",
+      "bytes": 3733,
+      "read_depth": "Transfer schema/final canonical pins and ownership",
+      "new_vs_reused": "new metadata/source read; pre-existing scientific evidence reused"
+    }
+  ],
+  "case_mapping": [
+    {
+      "case_id": "A1",
+      "historical_role": "F_fitting_adaptive",
+      "paper_reported_individual": "A",
+      "isolation_key": "HER2ST_2021_A",
+      "STNet_alias_patient_replicate": null,
+      "feature_support_rows": 348,
+      "count_rows": 346,
+      "missing_count_rows": 2
+    },
+    {
+      "case_id": "B1",
+      "historical_role": "F_fitting_adaptive",
+      "paper_reported_individual": "B",
+      "isolation_key": "HER2ST_2021_B",
+      "STNet_alias_patient_replicate": null,
+      "feature_support_rows": 295,
+      "count_rows": 295,
+      "missing_count_rows": 0
+    },
+    {
+      "case_id": "C1",
+      "historical_role": "F_fitting_adaptive",
+      "paper_reported_individual": "C",
+      "isolation_key": "HER2ST_2021_C",
+      "STNet_alias_patient_replicate": null,
+      "feature_support_rows": 177,
+      "count_rows": 176,
+      "missing_count_rows": 1
+    },
+    {
+      "case_id": "D1",
+      "historical_role": "F_fitting_adaptive",
+      "paper_reported_individual": "D",
+      "isolation_key": "HER2ST_2021_D",
+      "STNet_alias_patient_replicate": null,
+      "feature_support_rows": 309,
+      "count_rows": 306,
+      "missing_count_rows": 3
+    },
+    {
+      "case_id": "E1",
+      "historical_role": "H_development_adaptive",
+      "paper_reported_individual": "E",
+      "isolation_key": "STNET_HER2ST_BC23567",
+      "STNet_alias_patient_replicate": [
+        "BC23567",
+        "D2"
+      ],
+      "feature_support_rows": 587,
+      "count_rows": 587,
+      "missing_count_rows": 0
+    },
+    {
+      "case_id": "F1",
+      "historical_role": "H_development_adaptive",
+      "paper_reported_individual": "F",
+      "isolation_key": "STNET_HER2ST_BC23810",
+      "STNet_alias_patient_replicate": [
+        "BC23810",
+        "D2"
+      ],
+      "feature_support_rows": 691,
+      "count_rows": 691,
+      "missing_count_rows": 0
+    },
+    {
+      "case_id": "G2",
+      "historical_role": "H_development_adaptive",
+      "paper_reported_individual": "G",
+      "isolation_key": "STNET_HER2ST_BC23903",
+      "STNet_alias_patient_replicate": [
+        "BC23903",
+        "C2"
+      ],
+      "feature_support_rows": 467,
+      "count_rows": 467,
+      "missing_count_rows": 0
+    },
+    {
+      "case_id": "H1",
+      "historical_role": "H_development_adaptive",
+      "paper_reported_individual": "H",
+      "isolation_key": "STNET_HER2ST_BC24044",
+      "STNet_alias_patient_replicate": [
+        "BC24044",
+        "D2"
+      ],
+      "feature_support_rows": 613,
+      "count_rows": 613,
+      "missing_count_rows": 0
+    }
+  ],
+  "areas": [
+    {
+      "area": "Data/source/assay/patient mapping",
+      "status": "ONE_ADAPTIVE_HER2ST_COHORT",
+      "next": "Carry exact patient isolation/alias map, support left joins, conditional export panel and observed-zero semantics into the prospective freeze.",
+      "dependency": "Current source/input consumer identity and root-authorized prospective fitting-only boundary.",
+      "owner": "V041 root/data integration",
+      "stop": "Any C1/E-H numeric opening, changed panel/assay, unknown alias promoted to independence, or missing-to-zero conversion."
+    },
+    {
+      "area": "Historical outcomes/failures",
+      "status": "PRESERVED_SCOPE_SPECIFIC",
+      "next": "Use fixed-wide/oldBP/mean and strongest current distinct references as useful adversaries; retain every failed/incomplete regime and comparator identity.",
+      "dependency": "Prospective endpoint and fair control fitting opportunity; no new reading of held arrays.",
+      "owner": "V041 root scientific integration",
+      "stop": "Never restart old44/S0; never pool cross-version percentages or call IOFAULT a method negative."
+    },
+    {
+      "area": "Environment/resource/provenance",
+      "status": "CURRENT_COUNT_GNN_NOT_ADMITTED",
+      "next": "Consume current Count/GNN hooks/diagnostics and root-assess exact CPU64 F3 bounded fitting-only qualification if live resources and declared envelope admit it.",
+      "dependency": "Root source integration, live host availability, exact current-body memory/deadline/accepted-state behavior and finite adequacy.",
+      "owner": "V041 root",
+      "stop": "Unavailable host gate, deadline/reserve breach, incomplete certificates; no smaller-input fallback or material-resource expansion inferred."
+    },
+    {
+      "area": "Indexes/navigation",
+      "status": "ACTIONABLE_STALE_FIELDS",
+      "next": "Root update current ownership/frontier pointers and add ordered corrective evidence links, preserving all old rows as dated provenance.",
+      "dependency": "Root integrates this scoped review with code/math/literature reviews; sole canonical writer.",
+      "owner": "V041 root index owner",
+      "stop": "No worker canonical/index writes, broad rebuild, historical/manual row loss or source-only readiness promotion."
+    },
+    {
+      "area": "Confirmation/manuscript/reproducibility",
+      "status": "ACTIVE_UNPROVEN",
+      "next": "Maintain exact claim-to-evidence boundaries; after useful prospective development evidence and selected mainline, freeze independent confirmation and complete manuscript/repro package.",
+      "dependency": "Real useful H-only method, >=20% strongest distinct fair comparison, independent patient/source material and pretraining uncertainty.",
+      "owner": "V041 root/user mainline",
+      "stop": "No clean-confirmation claim from adaptive HER2ST, no publication claim from checks, reports or resource probes."
+    }
+  ],
+  "index_corrections": [
+    {
+      "path": "knowledge/project.json",
+      "field": "current_canonical_owner.thread_id; v040_current.plan; d405_scientific_frontier.next",
+      "finding": "Owner remains V040; plan21.12 and PLAN21.5 next references trail live V041/21.13. Preserve as history and add authoritative current owner/frontier."
+    },
+    {
+      "path": "knowledge/project_components.json",
+      "field": "active; current_reading_metadata; latest_cadence_review",
+      "finding": "D396/2026-10-29 overlay foregrounds formation and older learners, and dated838 readings; add current Count/GNN construction/input/adequacy pointers, typed scopes and review40/30 coverage. Do not relabel old reading totals current or auto-rebuild historical rows."
+    },
+    {
+      "path": "PROJECT_MAP.md",
+      "field": "current scientific component routing",
+      "finding": "Current entry table still leads M/K/F/Q/S and older construction; add exact Count/GNN and d406 endpoint/adequacy/input receipt route, retaining those alternatives."
+    },
+    {
+      "path": "knowledge/research_hub_20261016/project_reset_20261024/failure_reassessment_v001.md",
+      "field": "Evidence map patient uncertainty",
+      "finding": "Dated unresolved reported donor passage now has newer primary eight-individual A-H source evidence. Preserve historical text with forward pointer to current source mapping; global/block aliases/pretrain still unknown."
+    },
+    {
+      "path": "work/research_hub_20261016/d405_existing_opportunity.json",
+      "field": "input_contract/findings F1/unknown broad panel",
+      "finding": "Its broad panel unknown is now partially resolved by F technical full13538 binding; amend navigation with newer audit, not retrofit complete panel or equivalence to held sources."
+    },
+    {
+      "path": "work/research_hub_20261016/d405_fitting_payload_v039.json",
+      "field": "unknowns token recoverability/prospective full197 binding",
+      "finding": "Subsequent recovery/input-binding receipts exist. Keep audit unknowns dated and link later recovery; payload validity and physical calibration are not automatically solved."
+    },
+    {
+      "path": "STATE.md; PLAN.md",
+      "field": "52.047s probe summary",
+      "finding": "Make explicit run02 passed its frozen4GiB host gate after run01 failed5GiB. It did not pass a5GiB gate, measure actual947 RNA rows, or admit current Count/GNN CPU64."
+    },
+    {
+      "path": "work/research_hub_20261016/d405_fit_only_terminal_v039.json",
+      "field": "diagnostics downstream usage",
+      "finding": "Retain original mixed/cumulative fields; downstream use final corrective d405_fit_adequacy_v040. R final bound303163/433216, not808843; warm C0/0/0."
+    }
+  ],
+  "report": "work/research_hub_20261016/hub041_evidence_review.md",
+  "coverage": "Targeted current authority/source/receipt review; not exhaustive storage, array, model or original-paper review.",
+  "memory_used": "MEMORY.md lines14-25 routing only; live policy supersedes historical preference; no memory write"
+}

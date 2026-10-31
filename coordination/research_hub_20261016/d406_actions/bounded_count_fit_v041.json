@@ -1,0 +1,26 @@
+{
+  "schema": "d406.actual_count_fit_control_action.v1",
+  "owner": "01a19081-3bfd-7892-8b14-23aafb13e512",
+  "executor": "/root/count_control",
+  "write_scope": [
+    "work/research_hub_20261016/d405_countfield_whole_v040.py",
+    "work/research_hub_20261016/d406_fit_control_v041.py",
+    "work/research_hub_20261016/d406_count_fit_control_v041_check.py",
+    "work/research_hub_20261016/d406_count_fit_control_v041_result.json",
+    "work/research_hub_20261016/d406_count_fit_control_v041.md"
+  ],
+  "status": "SOURCE_CONSTRUCTION_AND_INVENTED_CHECK_ONLY_NO_REAL_FIT",
+  "goal": "Consume existing finite-adequacy derivation in actual Count public fitting APIs; preserve last complete accepted state on deadline/memory/cancel/IO/failed trial.",
+  "requirements": [
+    "Minimal FitControl optional controller: monotonic deadlines, memory sampling, cancellation, bounded events and exact identities; snapshot only fully accepted small model state; no trainer resume.",
+    "Checks before and after E/field/gene/trial work and before acceptance; any stop carries last accepted snapshot and explicit terminal reason; checkpoint I/O failure stays IO_FAILURE.",
+    "Fresh-q convex H support-function gap on box/full symmetric-centered Frobenius ball; original objective and fixed-q surrogate checks remain. Outer GEM never globally certified.",
+    "Raw-risk-scale native head aggregate/worst bound, same fixed-subproblem continuation up to declared4096 sweeps when control enabled; caps and failure statuses explicit.",
+    "Default no-control path preserves existing finite operation and query schema; shared teacher source hash changes require new exact bundle; never reuse old source bundle.",
+    "Meaningful tiny constructed tests: controlled cancellation/deadline/memory stops during E/trial/head blocks salvage accepted coherent state, rejected-trial exclusion, IO failure, convex gap oracle and final-head criteria.",
+    "Public core and actual full adapter accept/propagate controller; no original14/model/real-array execution unless root later separately admits; authored adapter forwarding tested with constructed boundary."
+  ],
+  "limits": "LOCAL no real arrays/models/fit/held data/install/download/server; do not edit context/certificates/canonical/Git/graph; seven parked preserve",
+  "source_before": "2be7204f7244aac02b846fd33662f4064059ff98325f232110bd8d878011240a",
+  "max_constructed_test_seconds": 120
+}

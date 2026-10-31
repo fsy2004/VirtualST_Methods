@@ -1,28 +1,28 @@
 {
   "schema": "virtualst.thread_registry.v2",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "V041_PENDING_FINAL_ACK_AND_GRAPH_EPOCH2_V040_FINAL_GRAPH_ONLY_TRANSACTION",
+  "coordination_status": "V041_SOLE_OWNER_FINAL_ACK_AND_GRAPH_EPOCH2_VERIFIED_V040_PERMANENT_ALLSTOP",
   "central_hub": {
     "thread_id": "01a19081-3bfd-7892-8b14-23aafb13e512",
     "host": "local",
-    "title": "VirtualST 中枢 V041：深度循环与完整方法创新",
-    "canonical_ownership": "SOLE_OWNER_ON_FINAL_ACK_PLUS_GRAPH_EPOCH2",
+    "title": "VirtualST \u4e2d\u67a2 V041\uff1a\u6df1\u5ea6\u5faa\u73af\u4e0e\u5b8c\u6574\u65b9\u6cd5\u521b\u65b0",
+    "canonical_ownership": "SOLE_OWNER_FINAL_ACK_AND_GRAPH_EPOCH2_VERIFIED",
     "latest_decision": "D406",
-    "status": "READONLY_READY_VERIFIED_AWAIT_FINAL_BARRIER",
+    "status": "ACTIVE_TAKEOVER_VERIFIED_REVIEW40_30_COMPLETE",
     "continuation_receipt": "manifests/continuation_20261031_hub_v040.json",
     "predecessor_thread_id": "01a18f5c-38a6-7731-953c-439f1de72f06",
-    "predecessor_canonical_writes": "STOP_AT_FINAL_ACK_ONLY_ONE_GRAPH_METADATA_EVENT_ALLOWED_THEN_PERMANENT_ALLSTOP"
+    "predecessor_canonical_writes": "PERMANENT_ALLSTOP_AFTER_OWNER_TRANSFER_REV24"
   },
   "method_worker": {
     "thread_id": "01a14d5b-d9f9-77d1-b009-1565ef7d96b0",
     "host": "local",
-    "title": "VirtualST 方法 V015：患者迁移估计器收尾",
+    "title": "VirtualST \u65b9\u6cd5 V015\uff1a\u60a3\u8005\u8fc1\u79fb\u4f30\u8ba1\u5668\u6536\u5c3e",
     "status": "STANDBY_FROZEN_NO_SOURCE_EDIT_TEST_FIT_PENDING"
   },
   "literature_worker": {
     "thread_id": "01a14d2c-e1d0-7891-8e1d-c8eb429ae6fe",
     "host": "local",
-    "title": "VirtualST 文献 V004：患者迁移理论整合",
+    "title": "VirtualST \u6587\u732e V004\uff1a\u60a3\u8005\u8fc1\u79fb\u7406\u8bba\u6574\u5408",
     "status": "COMPLETE_STOPPED_V014_PATIENT_TRANSFER_PACKET_ACCEPTED"
   },
   "authorized_internal_messages": true,
@@ -45,7 +45,7 @@
   "source_agents": "ALL_V040_SCOPED_ACTORS_COMPLETE_STOPPED_NO_JOB",
   "sidebar": {
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
-    "name": "VirtualST 方法研究"
+    "name": "VirtualST \u65b9\u6cd5\u7814\u7a76"
   },
   "handoff_factual_verifier": "completed read-only ALLSTOP: METHOD and6provenance MATCH; cleanup catalogue MATCH; local74HEAD blobs MATCH against prior remote receipt; no fresh network/Bin payload audit",
   "collaboration_scopes": [
@@ -610,7 +610,7 @@
       "id": "/root/learning_operation",
       "model": "gpt-6-astra",
       "effort": "low",
-      "status": "ACTIVE_GRAPH_ADMITTED_CURRENT_FINITE_FITTING_ADEQUACY",
+      "status": "COMPLETE_STOPPED_DERIVATION_SCOPED_NO_LIVE_ACTOR",
       "files": [
         "d406_countfield_adequacy_v040.md",
         "d406_countfield_adequacy_v040.json"
@@ -634,8 +634,8 @@
   "v040_verified_private_source": "1103cc432a50d058c51285117aa1d33912e78b4c",
   "d406_actual_graph": {
     "directory": "coordination/research_hub_20261016/scientific_loop",
-    "root_owner": "01a18f5c-38a6-7731-953c-439f1de72f06",
-    "owner_epoch": 1,
+    "root_owner": "01a19081-3bfd-7892-8b14-23aafb13e512",
+    "owner_epoch": 2,
     "actual_consumer_attempt": "c4cb2ba43c7c7702737889137049be252bd75e9dfe6447861573bb233dc53c8a",
     "consumer_status": "VERIFIED_SCOPED_IMPLEMENTATION_RELIABILITY",
     "KL_attempt": "71fa6c23b1a8d473f3c85b349c93aeb36710168d296cb1b4bd21dc5dc78e8c6a",
@@ -648,6 +648,62 @@
     "live_jobs": 0,
     "transfer": "PENDING_ACTUAL_FINAL_ACK_AND_SINGLE_OWNER_METADATA_EVENT",
     "next_owner": "01a19081-3bfd-7892-8b14-23aafb13e512",
-    "next_epoch": 2
-  }
+    "next_epoch": 2,
+    "review40_30": "work/research_hub_20261016/hub041_integrated_review.json",
+    "current_attempt": null,
+    "current_status": "FIVE_SCOPED_ACTIONS_COMPLETE_ALL_ACTORS_STOPPED",
+    "Count_control": "VERIFIED_SCOPED11_CHECKS_NO_REAL_GAIN",
+    "revision": 31,
+    "context_control": "VERIFIED_SCOPED10_CHECKS_NO_REAL_GAIN"
+  },
+  "v041_scopes": [
+    {
+      "id": "/root/methods_review",
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "status": "COMPLETE_STOPPED_SCOPED_REVIEW",
+      "files": [
+        "work/research_hub_20261016/hub041_methods_review.md",
+        "work/research_hub_20261016/hub041_methods_review.json"
+      ]
+    },
+    {
+      "id": "/root/evidence_review",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "status": "COMPLETE_STOPPED_SCOPED_REVIEW",
+      "files": [
+        "work/research_hub_20261016/hub041_evidence_review.md",
+        "work/research_hub_20261016/hub041_evidence_review.json"
+      ]
+    },
+    {
+      "id": "/root/count_control",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "status": "COMPLETE_STOPPED_BOTH_SOURCE_CONSUMERS",
+      "admission": "work/research_hub_20261016/d406_context_control_admission_v041.json",
+      "attempt": "ceb1d1b879d6c30d1388af8669d7ffaf23ab6b6b1b51923b66c94968982b6d9c",
+      "write_scope": [
+        "work/research_hub_20261016/d405_countfield_context_v040.py",
+        "work/research_hub_20261016/d406_context_fit_control_v041_check.py",
+        "work/research_hub_20261016/d406_context_fit_control_v041_result.json",
+        "work/research_hub_20261016/d406_context_fit_control_v041.md"
+      ],
+      "completed_actions": [
+        {
+          "action": "COUNT_BOUNDED_FINITE_CONTROL_V041",
+          "status": "VERIFIED_SCOPED_SOURCE_TEST11",
+          "receipt": "work/research_hub_20261016/d406_count_control_finish_v041.json",
+          "count_sha": "0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a"
+        },
+        {
+          "action": "CONTEXT_BOUNDED_FINITE_CONTROL_V041",
+          "status": "VERIFIED_SCOPED_SOURCE_TEST10",
+          "receipt": "work/research_hub_20261016/d406_context_control_finish_v041.json",
+          "context_sha": "40eac3b8a8c307d6191f2693e915d9bef55db865ea750e91a4a8d0be9c45b1a4"
+        }
+      ]
+    }
+  ]
 }

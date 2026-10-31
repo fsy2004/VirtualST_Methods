@@ -1,0 +1,110 @@
+{
+  "schema": "virtualst.actual_takeover_verified.v1",
+  "actual_child_id": "01a19081-3bfd-7892-8b14-23aafb13e512",
+  "parent_id": "01a18f5c-38a6-7731-953c-439f1de72f06",
+  "final_ack_received": true,
+  "journal_replayed": true,
+  "revision": 24,
+  "owner_epoch": 2,
+  "journal_head": "3ca868e1940f2ace144b5ea097899e6d9db44e29595d18f2acd051972c3fa181",
+  "prior_head": "3e5c6af77d89ea906fa226dccde0b71d8d62747ceb947089312fab2fc6f5bb4a",
+  "final_canonical_matches": 8,
+  "parked_matches": 7,
+  "pins": [
+    {
+      "path": "AGENTS.md",
+      "current_sha256": "07ae1adc3efa13353d3a1086c89ba9e2b636f2732cf99ec1584ee3f273e47745",
+      "bytes": 8991,
+      "match": true
+    },
+    {
+      "path": "PLAN.md",
+      "current_sha256": "0e75e11ac6a8c7ae2bc1e8d52bbde2d9ba6398bf6ec3aef52ff46ff6ab4db6d2",
+      "bytes": 27418,
+      "match": true
+    },
+    {
+      "path": "STATE.md",
+      "current_sha256": "8e694c7687130d4dc023b54d0f14c0dea50bb7b36ed25addcb93f7a84065adfa",
+      "bytes": 8178,
+      "match": true
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "current_sha256": "8e694c7687130d4dc023b54d0f14c0dea50bb7b36ed25addcb93f7a84065adfa",
+      "bytes": 8178,
+      "match": true
+    },
+    {
+      "path": "docs/agents/continuation.md",
+      "current_sha256": "79ded188f68a2e1836bf145eb4e3741f1630161530639aed3e1b3df174436fc8",
+      "bytes": 3471,
+      "match": true
+    },
+    {
+      "path": "knowledge/project.json",
+      "current_sha256": "d6809510d9a61895243ae81fac91bdde48a0352e430e1ede1baae8c8bb1c86c4",
+      "bytes": 19189,
+      "match": true
+    },
+    {
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "current_sha256": "aca5aee176bca55af93b422d3548dbd09347dc7649758f43acff52adb124d370",
+      "bytes": 28345,
+      "match": true
+    },
+    {
+      "path": "coordination/research_hub_20261016/reanchor_cycle.json",
+      "current_sha256": "371eb6c72cb604f45504c9c4487c42718b67aa91914bb5ad8b2d0127fd2b8f8a",
+      "bytes": 2126,
+      "match": true
+    },
+    {
+      "path": "src/virtualst/native_image_learning/amplitude_calibration.py",
+      "current_sha256": "2704f68ed1b1b814a624158e15f63dab17f10fbb4b1643cf8f3eea98444a1225",
+      "bytes": 13390,
+      "match": true
+    },
+    {
+      "path": "src/virtualst/native_image_learning/crossfit_teacher.py",
+      "current_sha256": "faad20afae58fb4ca6cc65a3bd835ffd4f525aa6920cca144fd3224dd0ad3498",
+      "bytes": 23672,
+      "match": true
+    },
+    {
+      "path": "src/virtualst/native_image_learning/native_amplitude_operation.py",
+      "current_sha256": "bec3b94c09332508c66072a65419c4e7a2982658387f64abb51046f4850657eb",
+      "bytes": 28191,
+      "match": true
+    },
+    {
+      "path": "src/virtualst/native_image_learning/native_graph_operation.py",
+      "current_sha256": "64461cdbc773ec93cfc82970d6278f8b17517ebc6e568df3435d44763280f859",
+      "bytes": 13311,
+      "match": true
+    },
+    {
+      "path": "src/virtualst/native_image_learning/encoder_replay_cache.py",
+      "current_sha256": "d095c3f7f85dd136e6dc1dc8b870af796fb39686f9afd1bac0849705ba2c9bae",
+      "bytes": 10090,
+      "match": true
+    },
+    {
+      "path": "src/virtualst/native_image_learning/fitting_application.py",
+      "current_sha256": "45d9d0980f1c257339577bf34bab38de47ffd2b881dacf00ca8685bca24ad0c9",
+      "bytes": 9726,
+      "match": true
+    },
+    {
+      "path": "tests/native_image_learning/test_teacher_targets.py",
+      "current_sha256": "95e92e27f2a16716558a8e3eded8824a8c04c528481463b20bd63a0977672571",
+      "bytes": 15721,
+      "match": true
+    }
+  ],
+  "parent_status": "PERMANENT_ALLSTOP",
+  "reviews": "root40/app30 DUE; not yet completed",
+  "goals": "BOTH_ACTIVE_UNPROVEN",
+  "new_real_fits": 0,
+  "held_scores": 0
+}

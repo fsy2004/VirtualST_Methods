@@ -3,7 +3,7 @@
   "event": "HUB_V040_20261031_OBSERVED_AUTOMATIC_COMPACTION",
   "parent_thread_id": "01a18f5c-38a6-7731-953c-439f1de72f06",
   "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
-  "status": "FINAL_ACK_PREPARED_GRAPH_METADATA_FINALCOMMIT_BARRIER",
+  "status": "CHILD_TAKEOVER_VERIFIED_FINAL8_PLUS7_SAME_GRAPH_EPOCH2_REV24",
   "create_calls": 1,
   "child_thread_id": "01a19081-3bfd-7892-8b14-23aafb13e512",
   "checkpoint": {
@@ -40,7 +40,7 @@
   },
   "scientific_checkpoint_commit": "27b821a9746cea5a43b21323b66961d663a7c8f2",
   "private_sync": "SCIENTIFIC27b821a_PRIVATE_REMOTE_VERIFIED_FINALOWNERSHIP_SYNC_SEPARATE",
-  "parent_shared_writes": "FINAL_ACK_DISPATCH_STOPS_ALL_EXCEPT_SINGLE_GRAPH_METADATA_TRANSFER_THEN_PERMANENT_ALLSTOP",
+  "parent_shared_writes": "PERMANENT_ALLSTOP_AFTER_SINGLE_OWNER_TRANSFER_REV24",
   "final_ack_prepared": true,
   "graph_transfer": {
     "directory": "coordination/research_hub_20261016/scientific_loop",
@@ -49,7 +49,10 @@
     "new_owner": "01a19081-3bfd-7892-8b14-23aafb13e512",
     "new_epoch": 2,
     "receipt_path": "manifests/d406_graph_owner_transfer_v040_v041.json",
-    "status": "PENDING_ACTUAL_ACK_DISPATCH"
+    "status": "VERIFIED_BY_ACTUAL_SUCCESSOR",
+    "journal_revision": 24,
+    "journal_head": "3ca868e1940f2ace144b5ea097899e6d9db44e29595d18f2acd051972c3fa181",
+    "verification": "work/research_hub_20261016/hub041_takeover_verified.json"
   },
   "final_canonical_pins": [
     {

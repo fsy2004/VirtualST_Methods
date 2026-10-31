@@ -6,6 +6,9 @@
 |---|---|---|
 | `USER_RESEARCH_PROMPT.md`, `protocols/RESEARCH_PRINCIPLES_20261014.md` | Full mandate and direct-user principles | Authority |
 | `PLAN.md`, `STATE.md`, `HANDOFF_N3.md` | One plan, actual state and continuation | Active, compact |
+| `work/research_hub_20261016/hub041_integrated_review.json` | Root40/app30 integrated source/primary Methods/evidence review; exact fresh/reused depth | Current bounded review; no efficacy |
+| `work/research_hub_20261016/d405_countfield_whole_v040.md`, `d405_countfield_context_v040.md` | Current whole count-field candidate and distinct contextual native reference | Unselected construction; no real gain |
+| `coordination/research_hub_20261016/scientific_loop`, `tools/research_hub_20261016/scientific_loop_graph.md` | Same actual execution/evidence graph, V041 epoch2 | Five scoped actions; current finite-control checks only, next CPU64 qualification |
 | `coordination/research_hub_20261016/WORK_PACKAGES_D396.md` | Two connected outcomes; W0-W7 full subproblem owners, dependencies and acceptance | Current decomposition of the sole PLAN |
 | `knowledge/methods/molecular_grounded_virtualst/LEARNING_SYNTHESIS.md`, `knowledge/methods/native_image_learning/methods.json`, `src/virtualst/native_image_learning/` | Full M/K/F/Q/S learners, original image-only tail and strong control interfaces | Source authored, unexecuted; whole-study integration pending |
 | `work/research_hub_20261016/paradigm_evolution_20261026/` | D392 alternatives, D394 original-case learning, resource/factual audits and prospective E0 design | Depth and unexecuted status explicit |

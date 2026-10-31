@@ -4,6 +4,62 @@
   "authority": "D396 two-outcome work breakdown; preserved D389/D391 evidence and unexecuted D392/D395 source",
   "active": [
     {
+      "id": "method:conditional_native_countfield",
+      "path": "work/research_hub_20261016/d405_countfield_whole_v040.md",
+      "source": "work/research_hub_20261016/d405_countfield_whole_v040.py",
+      "status": "CURRENT_UNSELECTED_CONSTRUCTION_NO_REAL_GAIN",
+      "purpose": "Exact complete-field count teacher then distinct H-only native MSE learner",
+      "inputs": [
+        "Fitting H/counts/masks/source-assay IDs",
+        "frozen ORIGINAL14/full2314"
+      ],
+      "outputs": [
+        "H-only native expected captured counts",
+        "private shared teacher"
+      ],
+      "dependencies": [],
+      "evidence_dependencies": [
+        "reference:contextual_native_countfield",
+        "coordination:scientific_discovery_graph"
+      ],
+      "current_evidence": "work/research_hub_20261016/d406_count_control_finish_v041.json",
+      "tested_source_sha": "0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a"
+    },
+    {
+      "id": "reference:contextual_native_countfield",
+      "path": "work/research_hub_20261016/d405_countfield_context_v040.md",
+      "source": "work/research_hub_20261016/d405_countfield_context_v040.py",
+      "status": "STRONG_DISTINCT_CONSTRUCTED_RANK_UNKNOWN",
+      "purpose": "Same-teacher fullfield contextual native mean and clean/unrestricted controls",
+      "inputs": [
+        "same signed teacher fitting only",
+        "H-only query"
+      ],
+      "outputs": [
+        "distinct H-only native predictor"
+      ],
+      "dependencies": [
+        "method:conditional_native_countfield"
+      ],
+      "current_evidence": "work/research_hub_20261016/d406_context_control_finish_v041.json",
+      "tested_source_sha": "40eac3b8a8c307d6191f2693e915d9bef55db865ea750e91a4a8d0be9c45b1a4"
+    },
+    {
+      "id": "coordination:scientific_discovery_graph",
+      "path": "tools/research_hub_20261016/scientific_loop_graph.md",
+      "source": "tools/research_hub_20261016/scientific_loop_graph.py",
+      "status": "FIVE_SCOPED_ACTUAL_ACTIONS_EPOCH2_REV31_NO_SCIENTIFIC_GAIN",
+      "purpose": "Versioned actual research actions and typed evidence, one PLAN and writer",
+      "inputs": [
+        "source/config/input pins",
+        "actual root external action receipts"
+      ],
+      "outputs": [
+        "journal and scoped evidence"
+      ],
+      "dependencies": []
+    },
+    {
       "id": "method:state_dependent_molecular_formation_capture",
       "path": "knowledge/methods/molecular_grounded_virtualst/CONSTRUCTION.md",
       "status": "IMPLEMENTED_CONSTRUCTED_VERIFIED_SCIENTIFICALLY_UNVALIDATED",
@@ -2695,7 +2751,7 @@
     "index_rows_rewritten": false,
     "version_retrieval": "Existing row source pins/date plus Git history of the same path; path presence alone does not assert historical bytes."
   },
-  "latest_cadence_review": {"record": "work/research_hub_20261016/d396_project_reorganization/hub036_integrated_review.json", "root_count": 35, "app_count": 25, "status": "COMPLETE_BOUNDED_CURRENT_AND_REUSED_COVERAGE"},
+  "latest_cadence_review": {"record": "work/research_hub_20261016/hub041_integrated_review.json", "root_count": 40, "app_count": 30, "status": "COMPLETE_BOUNDED_NEW_AND_REUSED_COVERAGE"},
   "organization_review": {
     "decision": "D369",
     "date": "2026-10-24",
@@ -2750,12 +2806,18 @@
     "current_field": "D377math+D378F-only learning; noHfieldvalidation or molecularadvantage"
   },
   "current_reading_metadata": {
-    "index_rows": 838,
+    "index_rows": 844,
     "unchanged_prior_rows": 809,
     "D388_primary_observations": 12,
     "scope": "Source/depth observations; repeated versions and artifacts are not independent studies",
     "D394_case_ledgers": "work/research_hub_20261016/paradigm_evolution_20261026/{literature_vst,literature_transfer,failure_lessons}.md/jsonl; not yet merged as independent study counts",
     "prior_rows_preserved": 821,
-    "D394_D396_appended_observations": 17
-  }
+    "D394_D396_appended_observations": 17,
+    "V041_appended_observations": {
+      "count": 2,
+      "receipt": "work/research_hub_20261016/hub041_reading_append_receipt.json",
+      "original_bytes_preserved": true
+    }
+  },
+  "current_frontier_ids": ["method:conditional_native_countfield", "reference:contextual_native_countfield", "coordination:scientific_discovery_graph"]
 }

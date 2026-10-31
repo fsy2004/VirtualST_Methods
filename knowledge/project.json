@@ -292,10 +292,10 @@
     "scientific_environment_jobs_pending": false
   },
   "current_canonical_owner": {
-    "thread_id": "01a18f5c-38a6-7731-953c-439f1de72f06",
-    "starts": "FINAL_ACK_RECEIVED_FINAL8_PLUS7_MATCHED",
-    "predecessor": "01a18e51-a8ab-7540-9878-c93a01ae34b2",
-    "predecessor_after_dispatch": "PERMANENT_ALLSTOP"
+    "thread_id": "01a19081-3bfd-7892-8b14-23aafb13e512",
+    "starts": "FINAL_ACK_RECEIVED_FINAL8_PLUS7_AND_JOURNAL_EPOCH2_VERIFIED",
+    "predecessor": "01a18f5c-38a6-7731-953c-439f1de72f06",
+    "predecessor_after_dispatch": "PERMANENT_ALLSTOP_AFTER_REV24"
   },
   "v040_current": {
     "plan": "21.12",
@@ -307,7 +307,8 @@
     "fixed_staged": "fixed25/learned45/current46 actual original14/constructed assertions; conditional affine FP32 head now commits; upstreamGD0/6 stalls and native/head stationarity NOTestablished",
     "simple_strong_reference": "19 constructed full2314 ORIGINAL14 frozen direct ridge; not strongest by ranking",
     "pending": "Astra/low current scientific adequacy contract after actual shared-teacher and KL comparison repair",
-    "allpanel_alternative": "OPEN total-conditioned posterior compression; preserves total-state covariance under calibrated law; priorD403 crossfit/YZ history preserved; not selected or implemented"
+    "allpanel_alternative": "OPEN total-conditioned posterior compression; preserves total-state covariance under calibrated law; priorD403 crossfit/YZ history preserved; not selected or implemented",
+    "status": "HISTORICAL_VERSION_SNAPSHOT_CURRENT_ENTRY_v041_current"
   },
   "d406_latest": {
     "authority": "Directhuman deep loop and graph engineering, allpriorrequirements preserved",
@@ -322,5 +323,23 @@
     "canonical_graph_owner_after_transfer": "01a19081-3bfd-7892-8b14-23aafb13e512",
     "canonical_graph_epoch_after_transfer": 2
   },
-  "ownership_barrier": "FINAL_ACK_AND_SAME_GRAPH_EPOCH2_REQUIRED; V040 final graph-only metadata commit then permanent ALLSTOP"
+  "ownership_barrier": "SATISFIED_FINAL_ACK_FINAL8_PLUS7_GRAPH_OWNER_EPOCH2_REV24",
+  "v041_current": {
+    "plan": "21.13",
+    "status": "COUNT11_CONTEXT10_SCOPED_IMPLEMENTATION_COMPLETE_ALL_ACTORS_STOPPED",
+    "takeover_receipt": "work/research_hub_20261016/hub041_takeover_verified.json",
+    "goals": "BOTH_ACTIVE_UNPROVEN",
+    "new_real_fits": 0,
+    "held_scores": 0,
+    "next": "Current CPU64/F3 resource and finite fitting admission; one prospective fitting-only qualification if admitted; no new real fit/held outcome.",
+    "integrated_review": "work/research_hub_20261016/hub041_integrated_review.json",
+    "source_frontier": "work/research_hub_20261016/d405_countfield_whole_v040.py",
+    "distinct_reference": "work/research_hub_20261016/d405_countfield_context_v040.py",
+    "count_sha": "0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a",
+    "control_sha": "5c1939fb6c098be8cb02d2fcc602eb2a85afb44559ddd4d189a2ca296dad99f9",
+    "count_control": "work/research_hub_20261016/d406_count_control_finish_v041.json",
+    "context_control": "work/research_hub_20261016/d406_context_control_finish_v041.json",
+    "context_sha": "40eac3b8a8c307d6191f2693e915d9bef55db865ea750e91a4a8d0be9c45b1a4",
+    "histology_code_followup": "work/research_hub_20261016/hub041_histology_code_followup.md"
+  }
 }

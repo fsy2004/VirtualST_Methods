@@ -1,5 +1,18 @@
 # VirtualST research plan
 
+V041 progress: due40/30 integrated review completed with explicit fresh/reused
+primary Methods/source/evidence depth; current Count11/context10 constructed
+controls pass at0d02c7b/40eac3b, shared controller5c1939f. Actual graph epoch2/rev31,
+all actors stopped. NEXT root assess current CPU64/F3 resource and finite fitting
+opportunity, then one bounded fitting-only qualification if admitted; no real fit
+or held score yet. Full useful method/20%/confirmation/manuscript goals stay open.
+
+V041 verified FINAL_ACK/final8+7/same graph epoch2 revision24. Root40/app30
+review COMPLETE at work/research_hub_20261016/hub041_integrated_review.json:
+fresh targeted primary Methods/source/assay/evidence, explicit reused depth and
+remaining literature gaps. Next is actual finite-adequacy source consumer; no real
+fit/held score admitted. Probe52.047s passed4GiB, not5GiB, on a different staged body.
+
 Version21.13 / D406 deep discovery loops/graphs applied to whole-count tissue-field innovation. One repository, one active plan and one owner.
 V041 actual ownership starts only after FINAL_ACK + canonical graph epoch2;
 receipt manifests/continuation_20261031_hub_v040.json. Root40/app30 reviews DUE.
